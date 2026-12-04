@@ -25,7 +25,10 @@ Because $m_\mu\ne0$, the muon has a rest frame where $v/c=0$, so the velocity co
 
 ### 2. The arithmetic
 
-With $p=3.09$ GeV$/c$ and $m_\mu=105.66$ MeV, $\gamma=\sqrt{1+p^{2}/m_\mu^{2}c^{2}}=29.27$, and $v/c=\sqrt{1-1/\gamma^{2}}=0.99942$. The distance from light speed is $5.8\times10^{-4}$, and the relativistic parameter $p/(m_\mu c)$ is $29.3$.
+With $p=3.09$ GeV $/c$ and $m_\mu=105.66$ MeV, $\gamma=\sqrt{1+p^{2}/m_\mu^{2}c^{2}}=29.27$, and
+$v/c=\sqrt{1-1/\gamma^{2}}=0.99942$. The distance from light speed is $5.8\times10^{-4}$, and the
+relativistic parameter $p/(m_\mu c)$ is $29.3$. The square is $(v/c)^{2}=0.9988$, so the only small
+relativistic number the muon has is $1/\gamma^{2}=1.2\times10^{-3}$ .
 
 ### 3. Two verdicts at once
 
@@ -44,11 +47,18 @@ The ring that makes the anomaly measurable is the ring that makes the velocity e
 
 ### 5. An error bar without its process is undefined
 
-Quoting $(Z\alpha)^2=5.3\times10^{-5}$ for a muon in a ring is wrong twice: the number is hydrogenic, and the velocity expansion is unavailable. The right parameter for the ring is $\alpha/\pi$, quoted with the magnetic field as its process.
+Quoting $(Z\alpha)^2=5.3\times10^{-5}$ for a muon in a ring is wrong twice: the number is hydrogenic, and
+the velocity expansion is unavailable. The right parameter for the ring is $\alpha/\pi$, quoted with the
+magnetic field as its process. The same muon supplies $a_\mu$ at rest and a failed velocity series in
+flight, which is why an error bar quoted without its process is either too small or undefined.
 
 ### 6. The ring is a loop-corner experiment
 
-It measures $\omega_a=\omega_s-\omega_c=(e/m)a_\mu B$ and finds $a_\mu=1.1659\times10^{-3}$. The measurement is precise to about two parts in $10^{7}$, and the theory's uncertainty is dominated by the hadronic vacuum polarisation. The comparison is a loop test read through a strong-sector number.
+It measures $\omega_a=\omega_s-\omega_c=(e/m)a_\mu B$ and finds $a_\mu=1.1659\times10^{-3}$. The
+measurement is precise to about two parts in $10^{7}$, and the theory's uncertainty is dominated by the
+hadronic vacuum polarisation. The comparison is a loop test read through a strong-sector number. The ring's
+field is what makes the anomaly measurable, so the experiment that tests the loop corner is itself a
+relativistic apparatus.
 
 ### 7. The refusal
 

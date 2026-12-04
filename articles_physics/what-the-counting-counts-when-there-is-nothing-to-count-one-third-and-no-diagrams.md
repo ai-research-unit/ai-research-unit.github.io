@@ -137,6 +137,42 @@ equation's colour structure is the identity's.
 
 **The number.** Three copies, one equation, no mixing: the content reading of the corner in its most literal form.
 
+## The Applications
+
+The corner's number appears in print in four places, and in all four it is a statement about content.
+
+**The degeneracy.** Every quark field's density of states carries a factor $N_c=3$; the free energy carries it as a
+factor, and the entropy as $\ln3$ per field. Neither factor is corrected at any order, because $F=N_cF_1$ exactly.
+
+**The entropy ledger.** A colour-singlet state's colour entropy is $\ln3=1.0986$ nats when the three colours are
+equally populated, and $\ln3/3=0.366$ nats per colour. Both numbers are exact, and both are counted rather than
+computed: they are the logarithm of the size of the index set.
+
+**The absence of a correction.** A non-planar contribution would enter the free energy at relative order
+$1/N_c^{2}=0.111$, and it is absent: the coefficient is zero, not small. So the layer's $1/N$ correction to the free
+energy is not $11$ per cent, it is nothing at all, and the difference between those two statements is the difference
+between an approximation and an identity.
+
+**The one place the corner prints a correction.** The four-point function, where the connected piece is $1/N_c$ of
+the disconnected one. That is the only place in the group where $0.333$ multiplies something, and it multiplies a
+*known* term rather than a series.
+
+**What the applications refuse.** A statement about a truncation. Every number in the four entries above is a count
+of content: three colours, $\ln3$, zero, one third. None is the remainder of a discarded tower, which is why the
+article's claim — that this corner fails the requirement that a discarded piece be a term — can be checked by
+looking at what the numbers are made of.
+
+| number | what it counts | corrected at any order? |
+|---|---|---|
+| $N_c=3$ | the size of the colour index | no |
+| $\ln3=1.0986$ | the colour entropy of a singlet | no |
+| $1/N_c^{2}=0.111$ | a non-planar weight, absent | it is zero |
+| $1/N_c=0.333$ | the connected four-point fraction | no: it is the whole correction |
+
+**The bookkeeping's arithmetic.** $18$ quark field copies from six fields, $N_c^{2}=9$ colour pairings, $N_c^{2}-1=8$
+generators: the layer's colour content is a small integer arithmetic, and the corner's coordinate is one over one of
+its entries. That is the whole of the corner's distance.
+
 ## Checks
 
 1. The coordinate. $1/3=0.333$.
@@ -177,3 +213,4 @@ is deleted rather than never having existed.
 - [The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything](../articles_physics/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything.html). The same number read as content.
 - [The Informational Sector: Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html). The general counting.
 - [The Informational Sector in the Force-Free Layer: One Carrier, No Charge and the Cut](../articles_physics/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut.html). The layer's informational content.
+- [Entanglement at $1/N\to0$: What the Fluid Keeps and the Field Loses](../articles_physics/entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses.html). The same ratio read as an entanglement statement.

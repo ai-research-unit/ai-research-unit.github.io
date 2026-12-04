@@ -35,7 +35,8 @@ Nothing in the row list is corrected to obtain it. The loop corrects a vertex th
 
 ### 3. The series converges at the rate $\alpha/\pi$
 
-With $t=\alpha/\pi=2.3228\times10^{-3}$,
+With $t=\alpha/\pi=2.3228\times10^{-3}$, the series is geometric rather than merely small, because every
+extra loop costs one more factor of $\alpha/\pi$ and adds no new logarithm at this order.
 
 $$
 a_e=\frac{t}{2}-0.328479\,t^{2}+1.181241\,t^{3}-1.9144\,t^{4}+\cdots
@@ -55,17 +56,21 @@ After four loops the truncation is below $10^{-13}$, smaller than the measuremen
 
 ### 5. No row shows it
 
-The Pauli term has dimension five, and the census stops at four. The loop produces it with a coefficient proportional to $\alpha/2\pi$, so the number is a property of the correction and not of the content. No scan of the forty-nine rows finds it.
+The Pauli term has dimension five, and the census stops at four. The loop produces it with a coefficient
+proportional to $\alpha/2\pi$, so the number is a property of the correction and not of the content. No
+scan of the forty-nine rows finds it. A loop is not a term in the Lagrangian, which is why a count of rows
+cannot see the term that dominates the measurement.
 
 ### 6. The discarded piece is the best-measured piece
 
-The measurement is precise to about $10^{-12}$ relative, and the one-loop term is known to the precision of $\alpha$, $1.3\times10^{-10}$ relative. The $0.15\%$ deficit is therefore measured to one part in ten million: the corner's error bar is its best measurement.
+The measurement is precise to about $10^{-12}$ relative, and the one-loop term is known to the precision of
+$\alpha$, $1.3\times10^{-10}$ relative. The $0.15\%$ deficit is therefore measured to one part in ten
+million: the corner's error bar is its best measurement.
 
 ## What Is Not Claimed
 
 - It does not compute the two-loop coefficient; it reads the two-loop term off the measured deficit.
 - It does not claim one loop is exact; one loop overshoots by $0.15\%$, and the article says so.
-- It does not test the strong or weak sectors; the hadronic and weak contributions are below this precision.
 - It does not claim the anomaly is a row; it is a loop-induced dimension-five piece.
 
 ## Five-Sentence Summary

@@ -60,6 +60,19 @@ anywhere between zero and one.
 the anomalous moment is measured precisely. For the velocity corner the muon in the ring is a failure: the
 coordinate is $0.999$, not $0$. Same particle, two verdicts, one coordinate each.
 
+**Defined and useful are two questions.** For the muon the velocity corner is *defined*, because the muon has a rest
+frame, and *unavailable*, because the process puts it at $v/c=0.999$. The two words are often conflated. Defined is a
+statement about the spectrum: a massless carrier has no rest frame, so the corner has no value for it at all.
+Useful is a statement about the process: a massive carrier in a fast beam has a value for the corner, and the value is
+one. The article is about the second distinction, and the first is the subject of
+[the nine-carriers article](../articles_physics/nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame.html).
+
+**What a rest frame is for.** A rest frame is what makes a two-component description possible, because it is the frame
+in which the small components of the spinor are small. The muon has one. The ring does not use it, which is why the
+ring is a loop-corner experiment and not a velocity-corner one, and why the same carrier appears in the corpus under
+two different headings.
+
+
 ## The Arithmetic
 
 The numbers are elementary and worth printing, because the second one is the surprise.
@@ -84,6 +97,26 @@ relativistic process, $p/(mc)$, is $29$, not $10^{-3}$.
 **What is small and what is not.** The loop weight is $2.32\times10^{-3}$. The velocity deficit is
 $5.8\times10^{-4}$. They are the same order, which is a coincidence of this ring and not a relation between the two
 coordinates. A different ring energy would move one and not the other.
+
+**Why the ring can hold a muon at all.** The muon's lifetime is $2.197$ $\mu$s, and at $\gamma=29.3$ the dilated
+lifetime is $64.4$ $\mu$s. The ring's circumference is about $88$ m, so a muon at $0.9994c$ laps it every
+$0.29$ $\mu$s and completes about $220$ laps before it decays. The high $\gamma$ that makes the velocity corner
+unavailable is the same $\gamma$ that makes the measurement possible: time dilation is what buys the storage time.
+One number, two consequences, and the experiment needs both.
+
+**The magic momentum.** The ring's momentum is not arbitrary. In a storage ring with electric focusing, the
+precession acquires an electric contribution proportional to $1/(\gamma^{2}-1)-a_\mu$, and that contribution vanishes
+at the $\gamma$ where
+
+$$
+\frac{1}{\gamma^{2}-1}=a_\mu=1.1659\times10^{-3},
+\qquad \gamma=29.30 .
+$$
+
+The ring runs at $3.09$ GeV$/c$ precisely because that is the solution. The corner's own remainder therefore sets the
+kinematics of the experiment that measures it: the velocity of the muon is chosen to be the value at which the
+anomaly alone governs the precession.
+
 
 ## The Two Measurements
 
@@ -128,6 +161,13 @@ has only half of its definition.
 available. That is not an inconsistency; it is the statement that the corner is a property of the calculation and not
 of the particle.
 
+**What "unavailable" means operationally.** If one insists on the velocity expansion in the ring, the second term is
+of order $(v/c)^{2}=0.9988$ and the third is the same size: the series has no small parameter and no first term that
+dominates. It is not that the expansion converges slowly; it is that the expansion is being used where its parameter
+is $1$. The operational test is the ratio of the second term to the first, and in the ring that ratio is $1$, not
+$10^{-3}$.
+
+
 ## What the Ring Actually Measures
 
 The ring is a loop-corner experiment, and it is worth stating what it tests before the verdict is passed.
@@ -146,6 +186,14 @@ inputs to the same experiment.
 
 **The lesson for the table.** The row "muon in the ring" has a tested loop corner and an unavailable velocity corner.
 That combination is not a paradox; it is what a precision experiment at high momentum looks like.
+
+**The two coordinates are independent in the theory, not in the design.** A ring could be built at another momentum,
+and then the velocity would differ while the loop remainder stayed the same. That is the theoretical independence.
+The actual experiment ties them together on purpose: the momentum is chosen so that the electric field drops out, and
+the choice uses the value of $a_\mu$. A reader who takes the ring's $\gamma$ as evidence that the two coordinates are
+related has read the design as if it were the theory. The honest statement is the other way round: the design is
+possible because the theory keeps the two coordinates separate, so one can be tuned using the other.
+
 
 ## The Refusal
 

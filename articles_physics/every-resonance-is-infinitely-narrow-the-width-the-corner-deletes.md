@@ -68,6 +68,19 @@ themselves.
 statement is: with no vertex there is no decay, and the loop corner keeps the vertices. The widths are a property of
 the content at tree level, and the loop shifts them by a correction of order $\alpha_s/\pi$ or $\alpha/\pi$.
 
+**What the loop corner does to a width.** It corrects it. The hadronic width of the $Z$ receives a QCD correction
+that multiplies the tree value by $1+\alpha_s/\pi$ to leading order, with an order-one coefficient, so the strong
+remainder moves the width by about four per cent. That is the same size as the difference between the $Z$ and $W$
+ratios, which is why a precision $Z$ line shape is a strong-coupling measurement and not merely a counting
+exercise. The loop corner's remainder for an unstable state is therefore a correction of the standard size, and the
+width itself is tree level.
+
+**Which corner a width belongs to.** The width is a property of the content: it needs a vertex, and a vertex is a
+coupling times three or more fields. It is not a property of any of the six coordinates. That is why the width
+survives the loop corner, is zero at the de-gauged ray, and is finite but different at the decoupling corner. A
+reader who wants to attach a width to a corner has to say which corner, and the answer differs for each.
+
+
 ## The Four Widths
 
 The measured ratios span three orders, and none of them is a parameter.
@@ -95,6 +108,19 @@ $\Gamma/M$ one coordinate.
 is a colour-count and mixing-angle effect. That near-equality is a fact about the content, not a coincidence of
 definitions.
 
+**The width in the density's units.** Every one of the four ratios has the same shape,
+$\Gamma/M=g^{2}/(16\pi)\times(\text{phase space})\times(\text{count})$. For the $Z$, $g^{2}/16\pi$ is
+$8.4\times10^{-3}$ and the count of open fermion channels weighted by the vector and axial couplings is about three,
+which brings the ratio to $2.7\times10^{-2}$. For the top, $y_t^{2}/16\pi$ is $2.7\times10^{-2}$ and the phase space
+for a two-body decay with $m_W/m_t=0.47$ is $0.30$, which brings it to $8.2\times10^{-3}$. The ratios are small where
+the coupling squared is small and where the phase space is squeezed, and nowhere else.
+
+**Why the Higgs is the smallest.** Its ratio is $3.2\times10^{-5}$ because $y_b^{2}/16\pi$ is $1.4\times10^{-4}$ and
+the phase space is $0.23$. The Higgs is the one carrier whose width is small for a reason that has nothing to do with
+a gauge coupling: its dominant decay runs through the smallest Yukawa of the third family. That is why its width is
+three orders below the gauge bosons', and why the ratio spans $800$ across the four.
+
+
 ## What the Free Layer Looks Like
 
 At the free endpoint the propagators are the inverses of the quadratic operators, and every spectral line is sharp.
@@ -117,6 +143,13 @@ masses fixed. That moves the parameter count from nineteen to ten and the row co
 so it is a specialisation, not a limit at fixed content. The corpus keeps the two axes separate, and this article
 keeps them separate too.
 
+**What a delta function is not.** It is not a narrow Breit–Wigner. A Breit–Wigner of width $\Gamma$ has a peak value
+$1/(\pi M\Gamma)$ and tails that fall as $1/s$; a delta function has infinite peak and no tails. The free layer's
+line is the second, and the narrow-width approximation is the statement that a physical line is close to the second
+when $\Gamma/M$ is small. At the free endpoint "close" becomes "equal", which is the only place in the corpus where
+an approximation is an identity rather than a controlled error.
+
+
 ## Why the Ratio Is Not a Coordinate
 
 The width is a dial reading, and a dial reading cannot be turned.
@@ -138,6 +171,13 @@ with a measurement. It cannot be used to order a series in the density, because 
 **The nearest miss.** A reader might think the width is a corner because it is small and because it makes an
 approximation exact. Both are true, and both are properties of a solution. The corner test asks for a knob, and the
 width supplies a reading; that is enough to refuse it.
+
+**The other direction.** Suppose one tried to use $\Gamma/M$ as an expansion parameter anyway. The series would have
+to be uniform across carriers, and it is not: a correction of order $\Gamma/M$ is $2.7\times10^{-2}$ for the $Z$ and
+$3.2\times10^{-5}$ for the Higgs, an $800$-fold spread. An expansion parameter that changes by three orders between
+two rows of the same density cannot carry a single error bar. That is the operational reason the corpus refuses the
+coordinate, and it is stronger than the vocabulary argument.
+
 
 ## The Refusal
 

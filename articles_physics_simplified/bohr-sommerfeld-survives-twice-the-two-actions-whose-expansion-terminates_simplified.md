@@ -17,7 +17,10 @@ $$
 
 ### 1. The condition
 
-For a bound orbit with two smooth turning points, $\oint p\,dq=2\pi\hbar(n+\tfrac12)$. It reproduces the oscillator spectrum $\hbar\omega(n+\tfrac12)$ and the hydrogen spectrum $-13.6/n^{2}$ eV exactly.
+For a bound orbit with two smooth turning points, $\oint p\,dq=2\pi\hbar(n+\tfrac12)$. It reproduces the
+oscillator spectrum $\hbar\omega(n+\tfrac12)$ and the hydrogen spectrum $-13.6/n^{2}$ eV exactly. A wrong
+index would cost the zero-point energy: with $\gamma=0$ the oscillator ground state would be $0$ instead of
+$\tfrac12\hbar\omega$ .
 
 ### 2. The expansion is a series in $\hbar$
 
@@ -25,11 +28,18 @@ Writing the wavefunction as $\exp(iS/\hbar)$ and expanding $S=S_0+\hbar S_1+\cdo
 
 ### 3. Two potentials have a vanishing Schwarzian
 
-For the oscillator, $S_0'$ is the square root of a quadratic. For Coulomb, after the Langer replacement $l(l+1)\to(l+\tfrac12)^{2}$, $S_0'$ is the square root of a quadratic in $1/r$. In both cases the Schwarzian vanishes and every higher correction vanishes with it.
+For the oscillator, $S_0'$ is the square root of a quadratic. For Coulomb, after the Langer replacement
+$l(l+1)\to(l+\tfrac12)^{2}$, $S_0'$ is the square root of a quadratic in $1/r$. In both cases the
+Schwarzian vanishes and every higher correction vanishes with it. The pair is the pair of Bertrand's
+theorem: $1/r$ and $r^{2}$ are also the only central potentials whose bound orbits all close, and both facts
+come from the momentum being the square root of a quadratic.
 
 ### 4. The expansion stops, it does not merely converge
 
-When the Schwarzian is zero, all higher terms are powers of zero. The series terminates at the leading term, which is why the condition is exact and not approximate in these two cases.
+When the Schwarzian is zero, all higher terms are powers of zero. The series terminates at the leading term,
+which is why the condition is exact and not approximate in these two cases. The claim needs a qualifier: the
+Morse and Pöschl–Teller potentials are WKB-exact too, so two is a statement about power-law potentials and
+not about all potentials.
 
 | potential | Schwarzian | condition exact? |
 |---|---|---|

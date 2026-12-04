@@ -136,6 +136,46 @@ quantity. The others are empty for want of a symbol — a coupling that is zero,
 can be discussed. A quantity that is simply not in the theory cannot be discussed at all, which is why the article
 ends with a formula and not with a number.
 
+## The Force on a Trajectory from the Guidance Equation
+
+The corner's coordinate is a property of a trajectory, and the guidance equation supplies the trajectory, so the
+number can be computed without touching a single parameter of the layer.
+
+**The velocity field.** The guidance equation reads
+
+$$
+\mathbf v=\frac{\nabla S}{m},
+$$
+
+with $S$ the phase of the solution. For a plane wave $S=\mathbf p\cdot\mathbf x-Et$ and the field is uniform,
+$\mathbf v=\mathbf p/m$: every trajectory is a straight line at the same speed, and the speed is the momentum over the
+mass.
+
+**The corner in the trajectory's own terms.** With $\mathbf p=m\mathbf v$ the deleted term's relative size is
+
+$$
+\frac{|\mathbf p|^{4}/8m^{3}}{|\mathbf p|^{2}/2m}=\frac{\mathbf p^{2}}{4m^{2}}=\frac{v^{2}}{4c^{2}},
+$$
+
+so the number is a quarter of the square of the trajectory's speed, measured in units of $c$. Nothing else enters:
+not a coupling, not a charge, not a mass ratio. The layer's ten parameters are absent from the expression, and the
+only constant in it, $c$, belongs to the arena.
+
+**Why the trajectory can supply it and the theory cannot.** A trajectory is a solution, and a solution carries a
+velocity. The density is a functional of fields, and a field carries no velocity until a solution is chosen. That is
+the sense in which the corner's budget is empty for want of a quantity rather than a symbol: the symbol $v$ exists,
+and the quantity is supplied by the solution and not by the theory. QED's $(Z\alpha)^{2}$ is the opposite case, where
+a Coulomb problem supplies $Z$ from outside and the theory supplies $\alpha$ from inside.
+
+**The scale the corner prints.** At $v=0.1c$ the relative size is $2.5\times10^{-3}$; at $v=0.01c$ it is
+$2.5\times10^{-5}$. The number moves with the process and not with the carrier, so a single carrier can present
+every value of the corner's coordinate from $0$ to $1$ depending on how it is prepared. That is what it means for the
+corner's availability to be a property of the process.
+
+**What the trajectory refuses.** A velocity that the layer sets. In a bound problem the virial theorem relates $v$ to
+the binding energy and the theory does set it; here nothing does, so every statement about the corner's size is a
+statement about a chosen solution and never about the layer.
+
 ## Checks
 
 1. The ratio. $(p^{4}/8m^{3})/(p^{2}/2m)=p^{2}/4m^{2}$, and $p=mv$ at leading order gives $v^{2}/4$.
@@ -168,6 +208,9 @@ a formula, and the formula is the whole of what it can print.
 | $c$ | $2.998\times10^{8}$ m/s, in the arena |
 | $Z$ | the nuclear charge, absent here |
 | $\alpha$ | $7.297\times10^{-3}$, zero in the layer |
+| $\mathbf v$ | the guidance velocity, $\nabla S/m$ |
+| $S$ | the phase of the solution |
+| $v^{2}/4c^{2}$ | the deleted term's relative size |
 
 ## Further Reading
 
@@ -176,3 +219,4 @@ a formula, and the formula is the whole of what it can print.
 - [The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field](../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html). The corner stated as an equation rather than a series.
 - [The Free Effective Theory: The Leading Term and the Interaction-Sized Error](../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html). The truncation this corner prices.
 - [Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder](../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html). The comparison bar, which carries a coupling.
+- [The Corner the Parameters Cannot Price: $(Z\alpha)^{2}$ Is Hydrogen's](../articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s.html). The comparison case in which a problem supplies the missing symbol.

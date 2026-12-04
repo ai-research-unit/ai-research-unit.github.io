@@ -49,6 +49,27 @@ There is no sequence of theories, only a sequence of integers.
 limit a limit. Here nothing shrinks: the coupling is already zero and stays zero. The sequence $N_c=1,2,3,\dots$
 therefore has no parameter to vary except the print count.
 
+**The arithmetic the corner would have to move.** Take the layer's colour content as a list of integers and ask
+which of them $N_c\to\infty$ would change. The six quark fields become $6N_c$ copies; the density of states gains
+$N_c$; the free energy gains $N_c$; the entropy gains $\ln N_c$. Every one of those is a *count*, and a count is what
+content supplies. Not one of them is a coefficient, a weight or a remainder.
+
+**What a limit of content looks like when it is taken.** Letting $N_c\to\infty$ in the list above sends $6N_c$,
+$N_cF_1$ and $\ln N_c$ to infinity and leaves every ratio at its value. A limit in which every quantity either
+diverges or stays fixed, with nothing in between, is not an approximation to anything: it is a relabelling of how
+many times each field is printed. That is the sharpest form of the refusal, and it is why the article can grant the
+corner's coordinate without granting the corner.
+
+**The three particular cases as a ladder.** $N_c=1$ is a single copy, with the singlet equal to the field; $N_c=2$
+would be a copy count the layer does not use; $N_c=3$ is the layer's value; and $N_c\to\infty$ is the limit. The three
+finite rungs differ by integers in the print run and by nothing else, so the ladder is a ladder of counts and not of
+approximations.
+
+**The intensive ratios.** Every quantity that survives the limit unchanged is a ratio of two counts, and the ratio is
+fixed by the layer's content. A reader looking for a $1/N_c$ expansion will find ratios of integers; a reader looking
+for the planar approximation will find that every diagram is planar, because the set of diagrams is empty. The two
+readings agree only in the trivial sense that an empty set is planar at every order.
+
 ## The Informational Sector: Composition, Entanglement and Entropy
 
 The only $N$-dependence in the layer is the entropy, and the entropy is a count.

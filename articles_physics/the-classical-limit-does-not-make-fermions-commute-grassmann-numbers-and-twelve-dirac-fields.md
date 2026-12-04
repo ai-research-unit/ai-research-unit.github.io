@@ -148,6 +148,46 @@ field that generates them is odd. That is why a classical fermion can have a flu
 c-number part is zero, the field's square is zero, and the exchange sign is minus one. None of those is a
 measurement, and none of them is small.
 
+## Neighbouring Objects
+
+The graded algebra is the neighbour, and the corner hands the twelve fermions over to it rather than to the bosonic
+one.
+
+**The two brackets.** A classical bosonic theory is a phase space with a Poisson bracket; a classical fermionic
+theory is a graded space with an antibracket. The quantum-to-classical passage is one formula in both cases,
+
+$$
+[\hat F,\hat G]\ \longrightarrow\ i\hbar\,\{F,G\},
+\qquad
+\{\hat F,\hat G\}\ \longrightarrow\ i\hbar\,\{F,G\}_{\pm},
+$$
+
+and in both cases the right-hand side carries one power of $\hbar$ and vanishes at the corner. What does not vanish
+is the grading. The bracket's symmetry is
+
+$$
+\{F,G\}_{\pm}=-(-1)^{|F||G|}\{G,F\}_{\pm},
+$$
+
+which is a statement about the symbols and not about $\hbar$, and therefore a structure the corner cannot reach.
+
+**Why the twelve cannot become twelve commuting fields.** A commuting spinor and a Grassmann spinor have the same
+component count, four each, and the same Lorentz transformation law; they differ in what a product of two of them is.
+The corner's limit is a limit of the number system, not of the representation, so it produces the Grassmann field and
+never the commuting one. The forty-eight components are the same forty-eight; the algebra they generate is not.
+
+**The neighbour the corner does not reach.** A commuting classical spinor is a real object of the corpus. It is the
+label of a coherent state, and it is what the classical Dirac field of a condensate is. The corner does not produce
+it, because producing it would need the anticommutator to survive at order $\hbar^{0}$, and the anticommutator is
+$\hbar$ times the antibracket. The sharpest way to say that the two objects differ: one is the $\hbar\to0$ limit of a
+fermion, the other is a bosonised label for a state, and the two constructions pass through different limits.
+
+**The count that survives.** Twelve fermionic fields and thirteen bosonic ones is a fact about the roster, and the
+corner leaves it intact. The classification into two statistics is made by the grading, the grading is $\hbar$-free,
+and so the corner's only effect on the classification is to leave it exactly where it was. A corner that erased the
+grading would have produced a layer of twenty-five commuting fields, which is a different theory and not this one at
+a coarser resolution.
+
 ## Checks
 
 1. The bosonic count. $1$ photon $+8$ gluons $+2$ charged vectors $+1$ neutral vector $+1$ scalar $=13$.
@@ -184,6 +224,8 @@ cannot take a limit of a grading.
 | $\delta_{ab}$ | the component delta |
 | $\hbar$ | the quantum of action, the corner's coordinate |
 | $\mathbb Z_2$ | the grading that the corner cannot remove |
+| $\{F,G\}_{\pm}$ | the graded (super) Poisson bracket |
+| $\lvert F\rvert$ | the Grassmann parity, $0$ bosonic and $1$ fermionic |
 
 ## Further Reading
 
@@ -192,3 +234,4 @@ cannot take a limit of a grading.
 - [The Free Fields' Second Quantisation: The Field Operator and the Fock Space](../articles_physics/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html). The Fock space the corner collapses.
 - [The Collapse of the Fock Space: One History in Place of a Superposition](../articles_physics/the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition.html). The companion article, on the bosonic side.
 - [The Free Components: Maxwell, Proca, Dirac and Klein–Gordon](../articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html). The four leaves the carriers fall into.
+- [The Free Fields' Second Quantisation: The Field Operator and the Fock Space](../articles_physics/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html). The anticommutator whose vanishing the corner arranges.

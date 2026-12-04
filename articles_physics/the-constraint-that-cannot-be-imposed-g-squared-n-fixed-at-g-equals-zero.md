@@ -158,6 +158,43 @@ the rest of the equation is untouched.
 correction to the potential, not a source: it does not appear in the continuity equation, so it cannot change the
 flow's divergence. The refusal is structural.
 
+## Neighbouring Objects
+
+The neighbour is the master field, and its absence is the sharpest way to see what the corner has lost.
+
+**The master field.** In the strong sector the large-$N$ limit is a classical limit of a *different* theory: the
+colour-singlet sector is described by a single master matrix $M$, and the quantum average of any singlet is its value
+on $M$ at leading order. The object exists because the diagrammatic expansion organises into a saddle of an effective
+action for $M$ — a collective field whose equation of motion is a gap equation.
+
+**What the free layer has instead.** With no vertex there is no collective field to integrate in, no gap equation to
+solve, and no saddle to sit on. The master field of the free layer is the field itself: the singlet average is the
+Wick pairing, which is a two-point function and not the solution of any equation. A reader who expects a gap equation
+will find an identity, and the identity is [the next article's](../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html)
+subject.
+
+**The two things $N$ can be.** There is a difference between a theory with a *parameter* $N$ and a theory with an
+*expansion* in $1/N$, and the corner's failure is the collapse of the first onto the second:
+
+| reading of $N$ | where it lives | what varies with it |
+|---|---|---|
+| a parameter of the algebra | the colour index's range | the matrix sizes, $N^{2}-1$ generators |
+| a coordinate of a corner | the ratio of a correction to a leading term | the weight of a diagram |
+
+At $N=3$ the first reading gives $8$ generators and $9$ matrix entries; the second gives $1/3$ as the relative weight
+of a non-planar diagram. In the free layer the second reading has nothing to weigh, because the diagram it would
+weigh has weight $\lambda^{V}=0$.
+
+**The algebraic shadow of the corner.** The one place the ratio survives is the counting of independent components:
+the adjoint has $N^{2}-1=8$ entries and the singlet $1$, and $8/9$ of the matrix's entries are not colour neutral.
+That ratio is content and not a correction, and it does not tend anywhere as $N\to\infty$ — it tends to $1$, which is
+the statement that colour becomes classical.
+
+**What the neighbour refuses.** A large-$N$ limit of a *layer*. A limit of a theory's content is a limit of the
+content's bookkeeping, and bookkeeping has no saddle. That is why the article can state the corner's coordinate and
+deny the corner in one breath: the number is a ratio of matrix sizes, and no matrix in the layer is being summed
+over.
+
 ## Checks
 
 1. The product. $g^{2}N=0\times3=0$; the constraint $\lambda=\text{const}$ is satisfied by every $N$ at $\lambda=0$.
@@ -196,3 +233,4 @@ That is the degeneration the article records: a limit of the content where the d
 - [What the Counting Counts: When There Is Nothing to Count](../articles_physics/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams.html). The variable without the mechanism.
 - [The Informational Sector: Composition, Entanglement and Entropy](../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html). The content count.
 - [Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder](../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html). The expansion the free layer lacks.
+- [The Planar Limit and the Two Small Parameters at $N=3$](../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html). The weight $N^{2-2h}$ in its natural habitat.

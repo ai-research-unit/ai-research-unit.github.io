@@ -58,6 +58,20 @@ a parameter loop; the layer has no varying parameter. The eikonal phase is dynam
 A direction, a magnitude and a polarisation. The polarisation is the little-group label and it does not rotate,
 because there is no connection. That is the whole object: a line, a phase, and a constant vector.
 
+### 7. The stationary phase is exact for a quadratic action
+
+$$
+K(x,x')=\left(\frac{m}{2\pi i\hbar T}\right)^{3/2}
+\exp\!\left(\frac{i}{\hbar}\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right).
+$$
+
+For a quadratic action the stationary-phase evaluation is the integral, not an approximation to it, and the Van Vleck
+factor depends only on the endpoints. So the phase of the free propagator *is* the classical action, with no
+correction at any order.
+
+An interacting theory's same formula carries a series: the determinant's logarithm is one loop, the cubic terms two
+loops, each term a diagram. The layer's series stops at the first term, for the same reason its diagram is empty.
+
 ## What the Article Does Not Claim
 
 - It does not claim the Wilson line is trivial in QCD; it is trivial here because the field is absent.

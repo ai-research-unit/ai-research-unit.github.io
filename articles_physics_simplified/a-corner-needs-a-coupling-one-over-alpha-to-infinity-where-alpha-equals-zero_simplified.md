@@ -54,6 +54,19 @@ Three categories, three verdicts on one corner.
 The four coordinates $\hbar$, $v/c$, $\varepsilon$, $1/N$ are all ratios the layer can form. $1/\alpha$ is not.
 That is why the layer counts four corners and not five, seen from the coupling side.
 
+### 7. A coupling's only seat is a vertex, and the layer has none
+
+A coupling multiplies a term with three or more fields: $g_s$ the gluon vertices, $e$ the fermion-photon vertex,
+$y_f$ the Yukawa vertex, $\varpi$ the quartic. Every one of the layer's twenty-nine rows is quadratic, and a
+quadratic term's coefficient is a mass or a normalisation, never a coupling.
+
+So the seat is empty, and the corner $1/\alpha\to0$ has no $\alpha$ to invert: it is undefinable rather than
+unreached, and the argument does not depend on the value zero, only on the absence of the kind of term that could
+carry a value.
+
+What the layer does admit is mass corners, because a mass is a coefficient of a two-field term. Ten parameters, all
+on quadratic terms, so every corner that needs a three-field term is outside its reach.
+
 ## What the Article Does Not Claim
 
 - It does not claim the free theory is at strong coupling; it is at the other endpoint.

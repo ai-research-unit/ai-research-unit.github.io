@@ -50,6 +50,13 @@ group with a different content.
 **The consequence.** There is no continuous path from $SU(2)$ to $SU(3)$. The two are different theories, and no
 small change of a number connects them.
 
+**What "not a parameter" rules out, concretely.** A parameter can be varied and the variation computed: one
+takes $\partial/\partial\alpha_s$ and studies the flow. There is no derivative with respect to $N_c$, because
+$N_c$ indexes the algebra of the generators and the generators themselves change. On a lattice, changing $N_c$ means
+rewriting the group elements and the measure, not changing an input line. That is the operational meaning of the
+article's title: a number that cannot be differentiated cannot be fitted, and a number that cannot be fitted is not a
+parameter.
+
 ## Changing the Count Changes the Theory
 
 The table makes the difference explicit.
@@ -69,6 +76,13 @@ number of quark fields per flavour.
 **The reading.** A change of $N_c$ is a change of the content, not a change of a coupling. The corner that takes
 $N\to\infty$ is therefore a case of the content in disguise.
 
+**Two limits, both deformations of the content.** The 't Hooft limit holds $\lambda=g_s^{2}N$ fixed; the Veneziano
+limit holds $N_f/N$ fixed as both grow. Neither is a limit of a coupling. The Veneziano limit changes the number of
+flavours with $N$, which is a second deformation of the content, and it is the limit in which the Banks–Zaks fixed
+point is discussed. The corpus's corner is the 't Hooft one, and it should be named as such: a reader who takes "large
+$N$" to mean one limit will find the two give different physics, and both are cases of the content in the article's
+sense.
+
 ## A Case in Disguise
 
 The corpus distinguishes a corner from a case by what happens to the row count. The large-$N$ limit is the awkward
@@ -84,6 +98,13 @@ starting point, $N=3$, is a fact about the group. So the limit is a deformation 
 **Why it is still called a corner.** Because at fixed $\lambda$ the leading term is a well-defined theory with the
 same five fluid variables. The limit is a corner of the *description* and a case of the *content*, and the article's
 title is the tension between the two.
+
+**The parameter in units of the others.** Divide $1/N_c=0.333$ by the three smaller parameters and the ordering is
+a ladder: $8.9$ times the strong loop parameter $\alpha_s/\pi=3.75\times10^{-2}$, $574$ times the short-wavelength
+parameter $\Lambda_3/v=5.8\times10^{-4}$, and $6.3\times10^{3}$ times the non-relativistic parameter
+$(Z\alpha)^{2}=5.3\times10^{-5}$. The large-$N$ expansion is not merely the largest of the four; it is larger by an
+order of magnitude than the next one, which is why mixing it with the others in a single error budget would be
+misleading.
 
 ## Thirty-Three Per Cent
 
@@ -151,6 +172,13 @@ $10$–$20\%$. The $33\%$ parameter does not predict the error uniformly, which 
 
 **The lesson.** A large expansion parameter with small coefficients can work for a while and fail suddenly. The
 $\eta'$ is where it fails, and the failure is not visible from the parameter's size alone.
+
+**The expansion is asymptotic, not convergent.** The number of planar diagrams grows factorially, so the $1/N$
+series diverges at order $N$: beyond that order the terms grow and the series must be truncated. The best truncation
+is where the terms stop decreasing, which is at order $N\sim1/\lambda$, and the error there is of the order of the
+last term kept. That is the same structure as the loop expansion's divergence and a different cause: the loop series
+diverges because there are too many diagrams, and this one because there are too many topologies. Both are
+asymptotic series, and both are truncated rather than summed.
 
 ## The Refusal
 

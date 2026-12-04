@@ -47,6 +47,13 @@ dimension $-2$, and $G_F$ is that coefficient.
 **Why the precision matters.** The article's claim is that the most precise weak measurement is a measurement of a
 coefficient the cut removes. The precision is what makes the claim sharp.
 
+**What the dimension $-2$ means.** A fundamental coupling is dimensionless. A coefficient with a negative mass
+dimension cannot be fundamental, because its value depends on the unit used to state it: $G_F=1.166\times10^{-5}$
+GeV$^{-2}$ is $1.166\times10^{-2}$ TeV$^{-2}$, the same physics in two units. That is the tell. A number whose
+dimension is negative is a ratio of a dimensionless coupling to a power of a mass, and the mass is the scale of a
+particle that has been integrated out. The cut's first casualty is therefore identifiable by its units alone, before
+any calculation is done.
+
 ## The Coefficient
 
 In the tower, $G_F$ is the coefficient of a four-fermion operator.
@@ -62,6 +69,12 @@ is about $1.5\times10^{-4}$ GeV$^{-2}$, and the coupling factors bring it to $1.
 
 **What the cut does.** The cut removes the dimension-six operator and with it $G_F$. In the truncated display there is
 no four-fermion interaction and no $G_F$.
+
+**The fifth power as a check.** The width goes as $G_F^{2}m^{5}$, so the ratio of the tau and muon lifetimes is the
+fifth power of the mass ratio times the branching ratio. With $m_\tau/m_\mu=16.82$, the fifth power is $1.35\times10^{6}$, and the tau's lifetime of $2.9\times10^{-13}$ s divided by the muon's $2.197\times10^{-6}$ s is
+$1.3\times10^{-7}$. The product $1.35\times10^{6}\times1.3\times10^{-7}$ is $0.18$, which is the tau's electronic
+branching ratio. The fifth power is not an assumption; it is a relation between two measured lifetimes and one
+measured branching ratio, and it holds.
 
 ## The Matching
 
@@ -109,6 +122,12 @@ tower's first row, whose coefficient is $1/(\sqrt2\,v^{2})$.
 **The irony.** The cut removes the operator, and the display cannot describe muon decay without it. The removal is
 exact in form and, at low energy, incomplete in content.
 
+**Why the coefficient is measured better than the parameters.** A parameter is measured by comparing a prediction
+with data at the scale where it is defined. A coefficient is measured by a low-energy process that integrates the heavy
+particle out, and low-energy processes can be extremely clean. Muon decay has no hadronic ambiguity at all, a phase space known from $m_\mu$ to a part per million, and
+radiative corrections computed to two loops. That is why a coefficient of the tower can outrank the parameters that generate it, and why the article's
+title calls it a parameter of the display: in practice it functions as one even though the cut removes it.
+
 ## The Most Accurate Parameter
 
 $G_F$ is the weak sector's best-measured number, and the table shows the comparison.
@@ -143,6 +162,13 @@ coefficient is the first thing the cut deletes. That is the sense of "first".
 **The lesson.** A quantity can be the best-measured number in its sector and still be a function of other numbers.
 The cut's casualty is a parameter, not a measurement.
 
+**What a deviation would look like.** If $G_F$ extracted from muon decay differed from $1/(\sqrt2\,v^{2})$ with
+$v$ extracted from $m_W$ and $\alpha$, the difference would be a dimension-six coefficient from physics outside the
+density. The comparison is made at the level of the loop corrections, and the residual is parameterized by the oblique
+parameters $S$ and $T$. The agreement is at the $10^{-3}$ level, which is a test of the matching including its
+one-loop terms, and it is the same kind of test as the electron anomaly: a coefficient of the tower, compared with the
+function the density predicts for it.
+
 ## The Refusal
 
 The corner refuses three readings.
@@ -157,6 +183,12 @@ most precise weak number.
 
 **What remains.** A dimension-six coefficient, a function of $v$, measured to half a part per million, removed by
 the cut as an independent quantity. That is the article's content.
+
+**The scale hidden in a number everyone quotes.** $G_F$ is written in textbooks as a constant of nature, in the
+same list as $e$ and $\hbar$. It is not one: it is a coefficient whose dimension already says that a particle was
+removed to produce it, and whose value names the scale of that removal, $v=246$ GeV. The article's contribution to the
+corpus is to move $G_F$ from the column of constants to the column of matched coefficients, which is where its
+precision and its units both belong.
 
 ## What This Article Adds
 

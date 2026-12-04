@@ -49,6 +49,13 @@ also exact. The half-integer offset is the same $\tfrac12$ as in the hydrogen ca
 **What that means.** In two problems the corner's rule is the exact spectrum. The article asks why those two, and the
 answer is a property of the expansion, not of the rule.
 
+**Why a closed orbit is needed at all.** The condition integrates the momentum over a period, so it presupposes a
+period. In a central potential the bound orbits are closed only for $V\propto1/r$ and $V\propto r^{2}$: that is
+Bertrand's theorem, and it is the same pair that appears in the table below. The coincidence is worth naming. The two
+potentials whose WKB expansion terminates are the two whose classical orbits close, and both facts trace to the same
+property, that the momentum is the square root of a quadratic in the right variable. One statement is about the phase
+integral and the other about the orbit; the algebra behind them is one.
+
 ## The Expansion Stops
 
 The WKB expansion is a series in $\hbar$, and for two potentials the series terminates at its first term.
@@ -68,6 +75,13 @@ is a power of the Schwarzian. The expansion does not merely converge fast; it st
 
 **The third potential.** For $V\propto r^{4}$ the Schwarzian is nonzero, the series continues, and the condition is
 asymptotic. The corner is then approximately right, not exact.
+
+**What terminates means.** It does not mean that the series converges quickly. It means that every correction
+after the leading term is identically zero, because each is a power of the Schwarzian and the Schwarzian vanishes. For
+the oscillator and the Coulomb problem the exact wavefunctions are known, and their logarithms have exactly the form
+the eikonal ansatz assumes. For the quartic potential the first correction is nonzero and of relative size $1/n$ at
+level $n$, so the condition is right to a per cent at $n=100$ and wrong at $n=1$. The difference between the two
+columns is not a rate of convergence; it is zero versus nonzero.
 
 ## The Table
 
@@ -90,6 +104,13 @@ asymptotic expansion. It is approximately right and exactly wrong at the turning
 **What the table says.** Exactness is not a property of the rule; it is a property of the potential's Schwarzian
 and its turning-point count.
 
+**The claim needs a qualifier.** "Two and only two" is true among power-law potentials. It is false as a statement
+about all potentials, because the Morse potential and the Pöschl–Teller potential are also WKB-exact: their momenta
+are square roots of quadratics in a suitably transformed variable, so their Schwarzians vanish for the same reason.
+The honest form of the title is therefore "the two actions whose expansion terminates among the potentials a density
+generates", and the corpus's power-law potentials are the ones that matter here. A reader who quotes "two" without
+the qualifier has quoted a theorem about a family as if it were a theorem about all potentials.
+
 ## What Survives
 
 Two potentials survive, and the article's title is the count.
@@ -106,6 +127,13 @@ points.
 
 **Why the corpus cares.** The exactness of the corner in these two cases is the reason the old quantum theory worked
 where it did. It is also the reason the corner cannot be trusted elsewhere without an error estimate.
+
+**What a wrong Maslov index would cost.** For the oscillator the condition with $\gamma=\tfrac12$ gives
+$E_0=\tfrac12\hbar\omega$; with $\gamma=0$ it gives $E_0=0$, and the zero-point energy disappears from the
+spectrum entirely. For hydrogen the same error shifts the whole ladder, because $\gamma$ enters the index
+and not the series: the levels move by a fixed fraction of the binding rather than by a term that shrinks.
+The offset is therefore not a convention of the condition but the difference between the measured spectrum
+and a spectrum that does not exist.
 
 ## The Langer Correction
 
@@ -141,6 +169,12 @@ ratio of a commutator to an orbital term. The corpus should not identify them.
 **Why the number recurs.** Half-integers appear wherever a square root is taken across a turning point or a sign is
 flipped across a commutator. The recurrence is a fact about the algebra, not about a single corner.
 
+**The two halves are not one fact.** The Maslov $\tfrac12$ and the Thomas $\tfrac12$ are numerically equal and
+conceptually unrelated. The first counts the phase lost at a smooth turning point, a quarter cycle each for two
+turning points. The second is the ratio of the commutator of covariant derivatives to the orbital term in the Dirac
+square. Both arise from a square root and both land on $\tfrac12$, and neither constrains the other. The corpus should
+say so, because a reader who sees the same number twice will assume a relation.
+
 ## The Refusal
 
 The corner refuses three generalisations.
@@ -157,6 +191,12 @@ one turning point there is no offset, and for four turning points the rule chang
 
 **What remains.** The condition is exact for $r^{2}$ and $-1/r$, and the boundary of its exactness is the vanishing
 of the Schwarzian. That boundary can be drawn, and the article has drawn it.
+
+**One condition, three names.** The Bohr–Sommerfeld condition is the leading WKB quantization, is the quantisation
+of the adiabatic invariant $\oint p\,dq$, and is the old quantum theory's rule. Three names for one statement, and the
+article's exactness claim applies to all three equally: wherever the expansion terminates, the adiabatic invariant is
+exactly quantised, and wherever it does not, all three are asymptotic together. The corpus should use the names
+interchangeably only after saying which potential it is talking about.
 
 ## What This Article Adds
 

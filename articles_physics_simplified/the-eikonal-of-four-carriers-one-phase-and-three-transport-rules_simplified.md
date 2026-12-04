@@ -25,10 +25,16 @@ Write each field as $a(x)e^{iS(x)/\hbar}$, with a slowly varying amplitude and a
 
 ### 2. The phase equation is universal
 
-To leading order in $\hbar$ every carrier gives $g^{\mu\nu}\partial_\mu S\partial_\nu S=m^2c^2$, with $m=0$ for the photon and gluon. The mass and the spin enter only at the next order, so the phase does not know which carrier it belongs to.
+To leading order in $\hbar$ every carrier gives $g^{\mu\nu}\partial_\mu S\partial_\nu S=m^2c^2$, with $m=0$
+for the photon and gluon. The mass and the spin enter only at the next order, so the phase does not know
+which carrier it belongs to. The universality is of the equation's form, not of its solution:
+$(\partial S-eA)^{2}=m^{2}c^{2}$ contains the charge and the mass, so a scalar and a photon share a phase
+only when those agree.
 
 ### 3. Three transports
 
+The number of transport equations equals the number of components that can vary along the ray: the scalar
+contributes one, the spinor a matrix, the massless vector a parallel transport, the massive vector three.
 | carrier | on-shell components | transported quantity | closes? |
 |---|---|---|---|
 | scalar | $1$ | current $a^2\partial S$ | yes |
@@ -44,7 +50,10 @@ A massive vector has three polarisations and a massless one has two. The longitu
 
 ### 5. The Dirac field transports spin
 
-The spinor's amplitude is a spinor, and the transport propagates the spin density along the ray. The leading term is classical spin precession; the field gradient couples to the spin through the same commutator that gives the spin–orbit half, and the leading eikonal drops it.
+The spinor's amplitude is a spinor, and the transport propagates the spin density along the ray. The leading
+term is classical spin precession; the field gradient couples to the spin through the same commutator that
+gives the spin–orbit half, and the leading eikonal drops it. The dropped term is the commutator coupling to
+the spin, so the spinor's eikonal error is of order $\varepsilon/2$, not merely $\varepsilon$ .
 
 ### 6. The scalar closes
 

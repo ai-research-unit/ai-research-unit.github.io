@@ -17,7 +17,10 @@ $$
 
 ### 1. Matching is one computation
 
-Compute an amplitude above the threshold and the same amplitude below it, then choose the coefficients so the two agree. The two amplitudes are the same physical object in two descriptions, so the matching adds no physical input.
+Compute an amplitude above the threshold and the same amplitude below it, then choose the coefficients so
+the two agree. The two amplitudes are the same physical object in two descriptions, so the matching adds no
+physical input. The matching fixes the coefficients by an identity, not by data: the two amplitudes are the
+same object described twice, and no measurement enters.
 
 ### 2. The coefficients are functions
 
@@ -35,11 +38,17 @@ The count stays at nineteen because each added operator brings a determined coef
 
 ### 4. One propagator, all the coefficients
 
-The $W$ exchange gives $g^{2}/(q^{2}-m_W^{2})$. Expanding at low momentum gives a constant term, the dimension-six Fermi coefficient $G_F/\sqrt2=g^{2}/(8m_W^{2})$, then a $q^{2}/m_W^{4}$ term, the dimension-eight coefficient, and so on. One expansion produces the whole tower.
+The $W$ exchange gives $g^{2}/(q^{2}-m_W^{2})$. Expanding at low momentum gives a constant term, the
+dimension-six Fermi coefficient $G_F/\sqrt2=g^{2}/(8m_W^{2})$, then a $q^{2}/m_W^{4}$ term, the
+dimension-eight coefficient, and so on. One expansion produces the whole tower. The $n$ th term is
+$-g^{2}q^{2n}/m_W^{2n+2}$, so every coefficient in the tower is the same coupling over a power of the same
+mass.
 
 ### 5. A case moves the count
 
-Setting a Yukawa to zero deletes a row, and the count moves from nineteen to eighteen. The theory is then a different theory. That is a case.
+Setting a Yukawa to zero deletes a row, and the count moves from nineteen to eighteen. The theory is then a
+different theory. That is a case. A case deletes a row and moves the count from nineteen to eighteen; the
+tower adds rows whose coefficients are already functions and leaves the count alone.
 
 ### 6. A corner does not
 

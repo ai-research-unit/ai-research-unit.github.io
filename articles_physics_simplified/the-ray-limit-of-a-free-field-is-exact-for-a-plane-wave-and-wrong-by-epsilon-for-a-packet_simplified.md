@@ -66,6 +66,21 @@ $1/N_F=2.4\times10^{-8}$. The two parameters agree when the aperture is comparab
 The corner is better for heavier carriers, for the same reason the non-relativistic corner is: the mass is the
 theory-side scale.
 
+### 6. The transport equation is trivial when the ray is straight
+
+$$
+A(x)=a(x)\,e^{i\Phi(x)/\varepsilon},
+\qquad
+\partial\cdot\left(a^{2}\,\partial\Phi\right)=0 .
+$$
+
+With $\partial\Phi$ constant — which it is when no curvature bends the ray — the transport equation becomes
+$\partial\Phi\cdot\partial(a^{2})=0$: the amplitude is constant along the ray and unconstrained across it. No
+focusing, because focusing needs neighbouring rays to converge, and convergence is curvature.
+
+The polarisation is constant too, since with $F=0$ there is no birefringence. For a plane wave every correction
+vanishes; the whole remainder is the packet's diffraction, $O(\varepsilon)$.
+
 ## What the Article Does Not Claim
 
 - It does not claim the corner is uniformly good; it is exact on plane waves and approximate on packets.

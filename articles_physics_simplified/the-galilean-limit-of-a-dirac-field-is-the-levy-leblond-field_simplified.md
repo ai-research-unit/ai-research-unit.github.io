@@ -55,6 +55,18 @@ In the Dirac theory the negative branch is the antiparticle. In the Galilean lim
 
 A reader who says "twelve Schrödinger fields" has halved the layer's content. The corner's object is the four-component one.
 
+### 7. The contraction makes the mass a central charge
+
+The Galilei group is the $c\to\infty$ contraction of Poincaré, and in the contraction the mass becomes a central
+charge, $[K_{i},P_{j}]=iM\delta_{ij}$, that no Galilean transformation can change. A boost therefore multiplies the
+wave function by $\exp(i(m\mathbf u\cdot\mathbf x-\tfrac12mu^{2}t)/\hbar)$, whose phase depends on $m$: a
+superposition of two masses is not boost invariant. That is Bargmann's superselection rule, and the relativistic
+theory does not make it.
+
+Lévy–Leblond's equation is four-component and first order in both space and time; eliminating the small components
+with $\chi=(\boldsymbol\sigma\cdot\nabla/2m)\varphi$ leaves Schrödinger's two-component equation. The elimination is
+algebraic, so the limit of the equation is not the limit of the solution space.
+
 ## What the Article Does Not Claim
 
 - It does not claim the small component is unphysical; it is algebraic, not absent.

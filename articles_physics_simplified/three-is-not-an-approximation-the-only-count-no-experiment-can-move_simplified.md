@@ -19,7 +19,10 @@ $$
 
 ### 1. The count is the group
 
-The strong interaction is an $SU(3)$ gauge theory. The number of gluons is $N_c^{2}-1=8$, and $N_c$ is the group's dimension. It is part of the theory's definition, not a dial.
+The strong interaction is an $SU(3)$ gauge theory. The number of gluons is $N_c^{2}-1=8$, and $N_c$ is the
+group's dimension. It is part of the theory's definition, not a dial. There is no derivative with respect to
+$N_c$ : the generators change with the group, so the number cannot be varied, fitted or run, which is the
+operational content of not being a parameter.
 
 ### 2. Changing it changes the theory
 
@@ -33,10 +36,15 @@ A different $N$ means different vectors, different quark fields and a different 
 
 ### 3. A case in disguise
 
-A corner adds determined terms and keeps the count; a case deletes a row and moves the count. $N\to\infty$ is not a value of any parameter of the density, so the large-$N$ limit is a corner of the description and a case of the content.
+A corner adds determined terms and keeps the count; a case deletes a row and moves the count. $N\to\infty$
+is not a value of any parameter of the density, so the large-$N$ limit is a corner of the description and a
+case of the content. The 't Hooft and Veneziano limits are both deformations of the content, and the
+corpus's corner is the first: $\lambda=g_s^{2}N$ fixed, $N\to\infty$ .
 
 ### 4. Thirty-three per cent
 
+The ladder is steep: $1/N_c$ is $8.9$ times $\alpha_s/\pi$, $574$ times $\Lambda_3/v$ and $6.3\times10^{3}$
+times $(Z\alpha)^{2}$ .
 | corner | parameter | value | movable? |
 |---|---|---|---|
 | loop | $\alpha/\pi$ | $2.3\times10^{-3}$ | yes |

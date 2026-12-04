@@ -17,7 +17,10 @@ $$
 
 ### 1. The order of operations
 
-Take a colour-singlet observable, sum over the colour indices, then take $N\to\infty$ at fixed $\lambda=g_s^{2}N$. The sum removes the index, and the limit acts on a colourless number.
+Take a colour-singlet observable, sum over the colour indices, then take $N\to\infty$ at fixed
+$\lambda=g_s^{2}N$. The sum removes the index, and the limit acts on a colourless number. The limit is
+taken at fixed $\lambda=g_s^{2}N$ because at fixed $g_s$ every loop order grows without bound; fixed
+$\lambda$ makes each loop cost the same and leaves $N$ as the only large number.
 
 ### 2. Only singlets have a limit
 
@@ -25,7 +28,10 @@ A non-singlet correlator either vanishes or grows with $N$, so its limit is not 
 
 ### 3. The trace makes the index a number
 
-A closed quark line contributes $N$ after the trace, and the $N$ combines with $g_s^{2}$ to give $\lambda$. The index has become a power of $N$ that the normalisation absorbs.
+A closed quark line contributes $N$ after the trace, and the $N$ combines with $g_s^{2}$ to give $\lambda$ .
+The index has become a power of $N$ that the normalisation absorbs. The index survives as a multiplicative
+number: $R=N_c\sum Q_f^{2}=11N_c/9=3.67$, measured, and the fluid's normalisation absorbs exactly that
+factor.
 
 | topology | colour factor | in the limit |
 |---|---|---|
@@ -43,7 +49,9 @@ The colour distribution inside a hadron, the octet potential, colour conductivit
 
 ### 6. The index returns at $1/N$
 
-At finite $N$ the summed observables have $1/N$ corrections, and those corrections carry the index structure the leading term removed. The ratio $C_F/C_A=4/9$ appears there, not in the leading term.
+At finite $N$ the summed observables have $1/N$ corrections, and those corrections carry the index structure
+the leading term removed. The ratio $C_F/C_A=4/9$ appears there, not in the leading term. Non-planar
+diagrams are suppressed by $1/N^{2}$, so the leading correction to a singlet is $1/N=33\%$ at $N=3$ .
 
 ### 7. Colourlessness is a leading-order statement
 

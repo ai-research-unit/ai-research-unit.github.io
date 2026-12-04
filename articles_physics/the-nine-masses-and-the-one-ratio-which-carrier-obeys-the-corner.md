@@ -143,6 +143,46 @@ $v$: the hydrogen electron's speed is $\alpha c$, not $\sqrt{2T/m}$. The free la
 the only thing that can set $v$. That is the sense in which the free layer is the only place this can be said
 cleanly: there is nothing else to set it.
 
+## The Force on a Trajectory from the Guidance Equation
+
+The corner's coordinate is $v/c$, and the guidance equation is where $v$ comes from, so the article's ratio is a
+statement about trajectories and not about fields.
+
+**The velocity.** For a plane wave the guidance velocity is $\mathbf v=\mathbf p/m$, so at fixed kinetic energy
+$T$,
+
+$$
+\frac{v}{c}=\sqrt{\frac{2T}{mc^{2}}}\ \propto\ m^{-1/2},
+$$
+
+and the inverse square root is the whole of the ratio's origin. Two carriers at the same $T$ differ in $v$ by the
+square root of their mass ratio, which is why the electron and the top differ by $582=\sqrt{m_t/m_e}$ and not by
+$m_t/m_e=3.4\times10^{5}$.
+
+**The trajectory's own relativistic excess.** The same velocity fixes the Lorentz factor, and at small $v$,
+
+$$
+\gamma-1\approx\frac{v^{2}}{2c^{2}} .
+$$
+
+The corner's discarded term, whose relative size is $v^{2}/4c^{2}$, is therefore *half* the trajectory's own time
+dilation. A clock carried along the trajectory runs slow by exactly twice the amount the corner throws away. That is
+the cleanest statement of the corner's size that the layer admits: it is a fraction of an effect the trajectory
+already has.
+
+**The fixed-momentum case.** At fixed momentum the relation is $v/c=p/(mc)$, linear in $1/m$, and the ratio between
+the electron and the top becomes the mass ratio itself. So the same pair of carriers gives $582$ or
+$3.4\times10^{5}$ depending on which quantity is held fixed. The corner's availability is a property of the
+*process*: "at $1$ eV" and "at $1$ eV$/c$" are different preparations, and they give different answers.
+
+**The massless case.** For a neutrino $m=0$ and $v=c$ for every $T$, so $\gamma-1$ diverges and the corner is not
+merely inaccurate but unavailable. The trajectory has no rest frame to expand about, which is the trajectory-level
+statement of the absence the article's fourth check records.
+
+**What the trajectory refuses.** A velocity set by the layer. The layer supplies nine masses, and a mass fixes $v$
+only once a process supplies $T$ or $p$. The corner's domain is therefore the set of *preparations*, and the
+roster is only the menu from which a preparation is chosen.
+
 ## Checks
 
 1. The formula. $v/c=\sqrt{2T/(mc^{2})}$ at fixed $T$, so $v/c\propto m^{-1/2}$.
@@ -175,6 +215,9 @@ at all.
 | $582$ | $\sqrt{m_t/m_e}$, the electron-to-top ratio at $1$ eV |
 | $3.38\times10^{5}$ | $m_t/m_e$, the same ratio at fixed momentum |
 | $m_h$ | the scalar mass, outside the nine |
+| $T$ | the kinetic energy, the process's input |
+| $\gamma$ | the Lorentz factor, $1/\sqrt{1-v^{2}/c^{2}}$ |
+| $582$ | $\sqrt{m_t/m_e}$, the ratio at fixed $T$ |
 
 ## Further Reading
 
@@ -183,3 +226,4 @@ at all.
 - [Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html). The tower the coordinate multiplies.
 - [The Fields and Admissible Terms of the Free Layer](../articles_physics/the-fields-and-admissible-terms-of-the-free-layer.html). The ten parameters, counted.
 - [Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html). The other domain restriction.
+- [The Corner With No Theory-Side Number: $v^{2}/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). The same fraction, read as a property of the density rather than of the trajectory.

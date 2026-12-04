@@ -107,6 +107,15 @@ term $100.15\%$ of the measurement, with the measurement $99.85\%$ of the term, 
 measurement's uncertainty. The series has therefore been computed past the experimental precision, and the
 comparison is limited by $\alpha$ and by the measurement, not by the number of loops retained.
 
+**Why the series converges here.** The coefficients grow by a factor of about four per order, and $t$ is
+$2.3\times10^{-3}$, so the ratio of consecutive terms is near $10^{-2}$. The smallest term would be reached only
+around order $1/(4t)\approx100$, which is far beyond any computation. The series is therefore not asymptotic in any
+practical sense for this observable: the first four terms are already below the measurement's precision, and there is
+no optimal truncation to choose. That is the opposite of the strong sector's situation, where $\alpha_s/\pi$ is
+$3.75\times10^{-2}$ and the coefficients grow, so the series is asymptotic and its smallest term sits at order ten or
+so. The same corner, two sectors, two completely different series.
+
+
 ## Why No Row Shows It
 
 The anomaly is real, finite and measured, and the display has no row for it.
@@ -131,6 +140,20 @@ has to compute it and why no scan of the forty-nine rows can find it.
 the prediction is exact and empty. The corner is exact about a world with no charge, and the measured anomaly is the
 price of the charge the display carries.
 
+**Why the coefficient is a pure number.** The vertex correction is finite after the charge is renormalised. The
+divergence sits in the same form factor as the charge and is absorbed by $e$; the magnetic form factor at zero
+momentum is untouched by it, because the Pauli term is not the term the charge counterterm multiplies. Gauge
+invariance, in the form of the Ward identity, ties the divergent part to the charge and leaves the magnetic part
+finite. The coefficient $\tfrac12$ is therefore a number with no scale in it and no subtraction ambiguity: it is the
+same in every renormalisation scheme, which is why it can be compared with a measurement without a scheme label.
+
+**The one number the corner cannot move.** At $\alpha\to0$ the anomaly vanishes, and at $\alpha$ finite the first
+term is fixed. There is no corner in which $a_e$ takes any value between zero and $1.16\times10^{-3}$: the function is
+a series in one variable, and the corner is its endpoint. That is why the measurement is described as a test of the
+corner rather than of a parameter: the parameter is fixed, the series is fixed, and the only freedom is how many terms
+are kept.
+
+
 ## What the Precision Measures
 
 The comparison of $1.1614\times10^{-3}$ with $1.159652\times10^{-3}$ is a measurement of the corner's remainder, not
@@ -154,6 +177,15 @@ is the electromagnetic remainder alone.
 read without the strong one. That is why it is the best measurement of a loop remainder, and why
 [the two-couplings article](../articles_physics/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget.html)
 has to use a different process to make its point.
+
+**The hadronic piece at the current precision.** The electron's anomaly also receives a hadronic contribution of
+about $1.7\times10^{-12}$ absolute, or $1.5\times10^{-9}$ relative. That is six orders below the two-loop term, but it
+is now larger than the measurement's uncertainty, so it has to be included. It is computed from electron–positron
+data through a dispersion relation, and its own uncertainty of a few per cent is one of the limiting theory errors on
+$a_e$. The statement "the electron anomaly is purely electromagnetic" is therefore true of the loop structure at one
+and two loops and false at the current precision: the strong sector enters at three loops, through a photon that
+fluctuates into hadrons.
+
 
 ## The Refusal
 

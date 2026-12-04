@@ -157,6 +157,50 @@ layer can build from $\hbar$ is $\hbar/(mL)$, which is $\varepsilon$ up to $2\pi
 So the first corner, stated as a limit of $\hbar$, is really the third corner stated in different words. That is not
 a defect; it is the reason the plan counts four coordinates and not five.
 
+## The Field Equation
+
+The corner is invisible in the density, and it is equally invisible in the equations the density produces. What it
+changes is the dictionary between the two.
+
+**The four equations.** Varying the twenty-nine rows gives
+
+$$
+\partial_\mu G^a_{\mu\nu}=0,\qquad
+\partial_\mu F_{\mu\nu}=0,\qquad
+(i\gamma_\mu\partial_\mu-m_f)\psi_f=0,\qquad
+(\Box+m_h^2)h=0,
+$$
+
+with the Proca pair $\partial_\mu W^{\pm}_{\mu\nu}+M_W^{2}W^{\pm}_{\nu}=0$ beside them. Not one carries $\hbar$: every
+coefficient is a mass, a derivative or a pure number.
+
+**Why homogeneity settles it.** $\hbar$ has the dimensions of action, and no term of the density is an action. Each is
+an action *density*, and the volume element that turns it into an action belongs to the arena. A rescaling
+$\hbar\to\lambda\hbar$ therefore rescales the unit in which the exponent is measured and leaves every equation
+invariant. That is why the corner cannot be seen here: it is a change of unit and not a change of coefficient, and a
+change of unit cannot alter a ratio of two coefficients.
+
+**Where $\hbar$ does appear.** In the map from a solution to a measurement:
+
+$$
+\lambda_{\mathrm{dB}}=\frac{h}{p},\qquad
+\nu=\frac{E}{h},\qquad
+\lambda_m=\frac{\hbar}{m_fc}.
+$$
+
+Each is a definition, and each carries $\hbar$ alone. The distinction is exact and it is the article's spine: no row
+of the density carries $\hbar$ alone, while every entry of the dictionary does. A corner that changed the density
+would be a corner on the theory; a corner that changes only the dictionary is a corner on the reading.
+
+**The one combination the layer could measure.** $\alpha=e^{2}/(4\pi\epsilon_0\hbar c)$ isolates $\hbar$ at fixed $c$
+and $e$, and the ray sets $e=0$, so the layer's value of that combination is zero for a reason that has nothing to do
+with $\hbar$. The corpus's measurement of $\hbar$ is therefore not in the layer; it is in the display, through
+$\alpha$'s measured value and through the kilogram.
+
+**What the equation refuses.** A $\hbar$-dependent correction to a dispersion relation. The free dispersion is
+$E^{2}=p^{2}c^{2}+m^{2}c^{4}$ exactly, with no $\hbar$ and no correction, and the corner's remainder cannot bend it:
+the remainder is a constant added to the action, and a constant added to an action changes no equation of motion.
+
 ## Checks
 
 1. The row count. $4$ curvature rows $+12$ fermion kinetic rows $+9$ fermion mass rows $+2$ Proca masses $+1$
@@ -193,6 +237,9 @@ absent, and the absence is the content.
 | $\hbar c$ | $197.327$ MeV fm, the length-to-inverse-energy conversion |
 | $\hbar/(m_fc)$ | the Compton length of the carrier |
 | $\alpha$ | $e^{2}/(4\pi\epsilon_0\hbar c)=0$, the one $\hbar$-isolating combination |
+| $\lambda_{\mathrm{dB}}$ | $h/p$, the de Broglie wavelength |
+| $\nu$ | $E/h$, the frequency of a solution |
+| $\alpha$ | $e^{2}/(4\pi\epsilon_0\hbar c)$, zero here because $e=0$ |
 
 ## Further Reading
 
@@ -201,3 +248,4 @@ absent, and the absence is the content.
 - [The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves](../articles_physics/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves.html). What the corner leaves instead of a correction.
 - [The Zero Coefficient: Why the Free Layer Has No Beta Function](../articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html). The other parameter that is zero by absence.
 - [Origin of the Model: The De-Gauging](../articles_physics/origin-of-the-model-the-de-gauging.html). The move that removed the couplings and kept the masses.
+- [The Three Scales: $c$, $\hbar$ and $k_B$ as the Three Continuations](../articles_physics/the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html). Why the constant is a unit and not a coefficient.

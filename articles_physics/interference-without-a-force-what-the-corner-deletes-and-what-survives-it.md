@@ -147,6 +147,51 @@ for a heavier carrier.
 error appear together. Whether that region is resolved is a question for the detector, and that is the article's
 application to the plan: this corner's edge is in the apparatus.
 
+## The Density and the Action from the Force
+
+The cross term is not a term of the density. It is what bilinearity does to a sum, and that changes where the corner
+can delete it.
+
+**The intensity is bilinear.** The energy density of a solution is quadratic in the field,
+
+$$
+T_{00}=\tfrac12\left(|\dot A|^{2}+|\nabla A|^{2}\right),
+$$
+
+and a two-path solution is a sum, $A=A_1+A_2$. Substituting gives three pieces:
+
+$$
+|A|^{2}=|A_1|^{2}+|A_2|^{2}+2\,\mathrm{Re}\left(A_1^{*}A_2\right),
+$$
+
+the first two being the separate intensities and the third the cross term. The cross term is therefore not written
+into the density anywhere: it appears because the density is a square and the solution is a sum. That is why the
+corner can delete it without deleting a row.
+
+**What the corner does to each piece.** The separate intensities are transported along the two straight rays, and the
+transport is exact. The cross term needs the two fields to have overlapping support at the detector; in the strict
+ray limit the tubes are disjoint and the cross term is identically zero. So the corner keeps two of the three pieces
+exactly and removes the third exactly, which is the cleanest statement of what a ray limit is.
+
+**The visibility.** Write the two amplitudes with moduli $a_1,a_2$; the fringe visibility is
+
+$$
+\mathcal V=\frac{2a_1a_2}{a_1^{2}+a_2^{2}},
+$$
+
+which is $1$ at equal amplitudes and falls as the ratio departs from one. The corner's effect on $\mathcal V$ is total
+in the ray limit, and the effect is not a decrease of visibility but a disappearance of the pattern: the two terms
+that would interfere are in disjoint regions.
+
+**The energy bookkeeping.** The cross term integrates to zero over a full fringe period, so the total energy carried
+by the two paths is the sum of the separate energies whether or not the interference is resolved. That is why the
+corner can be exact for the energy and wrong for the pattern: the quantity it deletes is redistributed and not
+created or destroyed.
+
+**What the density refuses.** A cross term that survives on its own. There is no row whose coefficient multiplies
+$A_1^{*}A_2$, and there cannot be: the term is a consequence of the bilinear and not of the action. A reader who
+looks for the interference term in the density will not find it, and the absence is structural.
+
 ## Checks
 
 1. The Compton wavelength. $2\pi\lambda_m=2\pi\times3.862\times10^{-13}=2.427\times10^{-12}$ m.
@@ -184,6 +229,9 @@ the other corners in the plan, and it is the reason this article belongs to the 
 | $L,d$ | the apparatus's length and the slit separation |
 | $\Delta x$ | the fringe spacing |
 | $\Delta\varphi$ | the phase difference |
+| $A_1$, $A_2$ | the amplitudes on the two paths |
+| $\mathcal V$ | the fringe visibility, $2a_1a_2/(a_1^{2}+a_2^{2})$ |
+| $T_{00}$ | the energy density, bilinear in the field |
 
 ## Further Reading
 
@@ -192,3 +240,4 @@ the other corners in the plan, and it is the reason this article belongs to the 
 - [Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html). Why the optical case is outside.
 - [Wave–Particle Duality and the Count of Degrees of Freedom](../articles_physics/wave-particle-duality-and-the-count-of-degrees-of-freedom.html). The two-path content before the corner.
 - [The Free Particle and Wave Packets in Biquaternionic Form](../articles_physics/the-free-particle-and-wave-packets-in-biquaternionic-form.html). The packet whose overlap the corner deletes.
+- [Wave–Particle Duality and the Fourier Transform](../articles_physics/wave-particle-duality-and-the-fourier-transform.html). The two-path description whose cross term the corner removes.

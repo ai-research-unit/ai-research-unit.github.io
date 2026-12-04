@@ -49,6 +49,21 @@ one of them is a limit.
 The layer has four coordinates — $\hbar$, $v/c$, $\varepsilon$, $1/N$ — and one premise. The premise is the corner
 the other categories take as a limit, and a premise prints no number.
 
+### 7. The cases are the four leaves, taken one at a time
+
+| carrier | the distance in its propagator | the corner's value |
+|---|---|---|
+| the scalar | $1/m_h$ | exact at every energy |
+| one fermion | $1/m_f$ | exact at every energy |
+| one massive vector | $1/M$ | exact at every energy |
+| one massless vector | none | not stated |
+
+Each leaf's decoupling statement is its propagator's: the top's contribution to a low-energy process is suppressed by
+$(E/m_t)^{2}=3.3\times10^{-5}$ at $E=1$ GeV, a number the propagator prints rather than a number a cut-off supplies.
+
+There is no threshold, because a threshold is where a tower's lightest state goes on shell and the layer has no
+tower. What the display proves asymptotically, the layer assumes once and for all.
+
 ## What the Article Does Not Claim
 
 - It does not claim the layer is an effective theory; it claims the corner became the definition.

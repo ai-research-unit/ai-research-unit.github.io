@@ -53,6 +53,21 @@ census load-bearing.
 "The couplings were doing the cutting" is true of most rows and false of this one. An article that conflates the
 cuts mis-books the thirtieth row.
 
+### 7. The two neighbours are articles, not diagrams
+
+[The free effective theory](../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html)
+says the leading term is exact and the error is sized by an interaction that is not there; the present article is the
+operator-side version of that statement. [The dimension-six count](../articles_physics/the-dimension-six-operator-count-tr-f-cubed-and-its-siblings.html)
+enumerates the same operators in both theories, and the layer keeps none of them.
+
+| question | display | layer |
+|---|---|---|
+| what removes $h^{6}/\Lambda^{2}$ | suppression and census | the census alone |
+| is the truncation a choice? | yes, at accuracy target | no, it is a definition |
+
+A practitioner of the display can lower the cut-off and watch the truncated terms shrink. The layer's census either
+admits an operator or does not, and no numerical value moves.
+
 ## What the Article Does Not Claim
 
 - It does not claim the ray is unnecessary; it removes everything that carries a coupling.

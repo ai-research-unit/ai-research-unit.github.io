@@ -54,6 +54,26 @@ For a fermionic mode $N=a^{\dagger}a$ has eigenvalues $0$ and $1$, because $a^{\
 
 A free Dirac solution is a plane-wave expansion whose amplitudes $b$ and $d^{\dagger}$ are Grassmann numbers; the spinors $u$ and $v$ are ordinary complex vectors. The oddness sits in the amplitudes, not in the spinors, and every bilinear built from them is ordinary.
 
+### 7. The grading is the part that survives
+
+The quantum-to-classical passage is $[\hat F,\hat G]\to i\hbar\{F,G\}$ for bosons and
+$\{\hat F,\hat G\}\to i\hbar\{F,G\}_{\pm}$ for fermions: one power of $\hbar$ in both, vanishing at the corner. What
+does not vanish is the graded symmetry, $\{F,G\}_{\pm}=-(-1)^{|F||G|}\{G,F\}_{\pm}$, which is a statement about the
+symbols.
+
+A commuting spinor and a Grassmann spinor have the same four components and the same Lorentz transformation; they
+differ in what a product of two of them is. The corner limits the number system, not the representation, so it
+delivers the Grassmann field and never the commuting one.
+
+### 8. Forty-eight components, two algebras
+
+Twelve Dirac fields carry $12\times4=48$ components whether they are Grassmann-valued or commuting, and the Lorentz
+transformation acts identically on both. What differs is the product: Grassmann components anticommute, commuting ones
+do not, and the difference is what a two-point function is made of.
+
+So the corner's limit produces the forty-eight components with one algebra and not the other, and the choice is made
+by the $\hbar$ that multiplies the anticommutator rather than by the representation.
+
 ## What the Article Does Not Claim
 
 - It does not claim the classical fermion is unobservable; its bilinears are ordinary functions.

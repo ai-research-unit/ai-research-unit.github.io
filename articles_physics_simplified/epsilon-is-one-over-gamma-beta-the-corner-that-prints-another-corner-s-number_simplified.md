@@ -1,0 +1,86 @@
+# __$\varepsilon$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number__
+
+----> <a href="../articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** On the sixteen scalars the adiabatic ratio is a ratio of two lengths: the mode's de Broglie length over the Compton wavelength. That ratio is $mc/p=1/(\gamma\beta)$, so the short-wavelength corner and the velocity ratio are one coordinate, not two. The corner keeps the eikonal phase and the amplitude transport, but its small parameter is borrowed. The spin it is said to lose was never there: the eight Weyl fields have helicity, no mass and no rest frame, so the BMT equation has no carrier.
+
+$$
+\boxed{\;\varepsilon=\frac{\lambda}{\bar\lambda_C}=\frac{\lambda\,|\partial^{2}S|}{|\partial S|^{2}}
+=\frac{mc}{p}=\frac{1}{\gamma\beta}\quad\text{on the sixteen scalars},\qquad
+\bar\lambda_C=5.0\times10^{-21}\ \mathrm{m}\ \text{at }M_{\mathrm{VR}}\;}
+$$
+
+## Two Corners, One Interval
+
+| corner | coordinate | good when | which end of $\beta$ |
+|---|---|---|---|
+| short-wavelength | $\varepsilon=1/(\gamma\beta)$ | $\varepsilon\to0$ | $\beta\to1$ |
+| non-relativistic | $v/c=\beta$ | $\beta\to0$ | $\beta\to0$ |
+
+The map $\beta\mapsto1/(\gamma\beta)$ is monotone on $(0,1)$, so it reparametrises the interval rather than adding a second one. The two corners are good at opposite ends of the same coordinate.
+
+## The Load-Bearing Ideas
+
+### 1. Only one field has a ruler
+
+| sector | mass | intrinsic length | $\varepsilon$ defined? |
+|---|---|---|---|
+| connections | $0$ | none | no |
+| Weyl fields | $0$ | none | no |
+| scalars | $\mu_\Xi$ | $\bar\lambda_C=h/2\pi mc$ | yes |
+
+A corner needs a length to measure with, and only the massive scalar supplies one.
+
+### 2. The identity is three substitutions
+
+$$
+\varepsilon=\frac{\lambda}{L},\qquad \lambda=\frac{h/2\pi}{p},\qquad L=\bar\lambda_C=\frac{h/2\pi}{mc},
+$$
+
+so $\varepsilon=\lambda/\bar\lambda_C=mc/p$. The mass cancels: the ratio depends on $\beta$ and on nothing else.
+
+### 3. $mc/p$ is $1/(\gamma\beta)$, exactly
+
+The momentum is $p=\gamma mc\beta$, so $p/(mc)=\gamma\beta$ and $mc/p=1/(\gamma\beta)$. No approximation is involved and the identity holds at every speed.
+
+### 4. The limit runs backwards
+
+$\varepsilon\to0$ is $p\to\infty$, so it is $\beta\to1$: the short-wavelength corner is the ultra-relativistic end. The velocity corner $v/c\to0$ is $\beta\to0$, the opposite end of the same coordinate. The two corners are good at opposite speeds.
+
+### 5. The values depend on one column
+
+At $\beta=0.01$, $1/(\gamma\beta)=99.995$; at $0.9$ it is $0.484$; at $0.99$ it is $0.14$; at $0.99999$ it is $4.5\times10^{-3}$. The corner's error is $\varepsilon^{2}$, the amplitude's second derivative, so it is $2\%$ at $\beta=0.99$ and $2\times10^{-5}$ at $\beta=0.99999$.
+
+### 6. Redundant in the parameter, productive in the output
+
+The corner still produces the eikonal equation $(\partial S)^{2}=V'(A)/A$, the transport equation $\partial\cdot(A^{2}\partial S)=0$, and the phase $\chi=-2\pi/h\,v\int V\,dz$. Those are not a restatement of $\beta$. The parameter is borrowed; the products are not.
+
+### 7. The spin was absent before the limit
+
+The BMT equation needs a spin, a mass and a rest frame. Scalars have mass and frame but no spin; Weyl fields have spin but no mass and no frame; connections have helicity but no frame. So no sector carries a precessible spin, and the corner cannot be blamed for dropping one. What it does drop is interference, priced by $\varepsilon^{2}$.
+
+## What Is Not Claimed
+
+- It is not claimed that the corner is empty; it is redundant in its small parameter and productive in its equations.
+- It is not claimed that $\varepsilon$ is defined for the connections or the Weyl fields; it is one number for the scalars and no number for the rest.
+- It is not claimed that the velocity expansion and the WKB expansion are the same *calculation*; they share a coordinate, not an output.
+- It is not claimed that the spin loss is a cost of taking $\varepsilon\to0$; the carrier was missing at every $\varepsilon$.
+
+## Five-Sentence Summary
+
+1. The adiabatic ratio is the mode's de Broglie length over the Compton wavelength, and on the sixteen scalars that is $mc/p$.
+2. Since $p=\gamma mc\beta$, the ratio is $1/(\gamma\beta)$, the reciprocal of the velocity coordinate.
+3. So the short-wavelength corner and the velocity ratio are one coordinate, and the corner's "new" small parameter is a duplicate.
+4. The corner still does work: it produces the eikonal and transport equations, which no velocity expansion contains.
+5. The spin it is said to lose was never available, because massless Weyl fields have helicity and no rest frame.
+
+## One-Sentence Version
+
+On the only field with a length, the adiabatic ratio is mass over momentum, which is the reciprocal of the velocity ratio, so the short-wavelength corner renames another corner's number while keeping its own equations.
+
+## What This Simplification Omits
+
+- The definition of the variation scale $L$, the two-convention discussion, the table of sectors and BMT carriers, and the argument that a second adiabatic ratio would need a second scale.
+
+Kept: the three-substitution identity; the mass cancellation; the backwards limit; the $\varepsilon$ table; the redundant-parameter/productive-output split; the prior absence of spin.

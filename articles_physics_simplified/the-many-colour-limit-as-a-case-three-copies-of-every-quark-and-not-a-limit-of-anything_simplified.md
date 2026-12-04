@@ -56,6 +56,15 @@ the closure.
 A limit needs a continuously varying quantity and theories that differ in more than a label. The free layer has a
 label. The "many-colour limit" is a printing press.
 
+### 7. A limit in which everything diverges or nothing moves is a relabelling
+
+Let $N_c\to\infty$ in the layer's colour content: $6N_c$ quark copies, $N_cF_1$ free energy, $\ln N_c$ entropy. Every
+quantity either diverges or stays exactly fixed, with nothing in between. That is not an approximation to anything; it
+is a statement about how many times each field is printed.
+
+The finite rungs of the ladder, $N_c=1$, $2$, $3$, differ by integers in the print run and by nothing else. Every
+quantity that survives the limit is a ratio of two counts, and the ratio is fixed by the layer's content.
+
 ## What the Article Does Not Claim
 
 - It does not claim colour is unphysical; it is a multiplicity and a degeneracy.

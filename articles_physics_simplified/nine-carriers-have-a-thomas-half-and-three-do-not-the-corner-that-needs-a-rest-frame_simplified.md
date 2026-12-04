@@ -23,10 +23,15 @@ Thomas precession is the rotation of the comoving frame of an accelerating parti
 
 ### 2. The half needs a charge
 
-A neutral particle does not accelerate in an electric field, and the corpus's composite corner is the Coulomb spin–orbit term. So the corner needs both a nonzero mass and a nonzero charge. Its domain is the intersection of the two.
+A neutral particle does not accelerate in an electric field, and the corpus's composite corner is the
+Coulomb spin–orbit term. So the corner needs both a nonzero mass and a nonzero charge. Its domain is the
+intersection of the two. A carrier with mass and no charge satisfies one requirement and fails the other,
+which is why the two requirements are independent and the domain is their intersection.
 
 ### 3. Nine have both
 
+The half is $\tfrac12$ for all nine, but the clock it runs on is not: the Thomas precession in hydrogen is
+$5.4$ GHz, half the $10.9$ GHz splitting, and in a muonic atom it is $207$ times faster.
 | carrier | charge | mass in the minimal content | half |
 |---|---|---|---|
 | six quarks | nonzero | nonzero | defined |
@@ -37,7 +42,10 @@ The six quarks and three charged leptons share the property that makes the corne
 
 ### 4. Three have neither
 
-The minimal content has no right-handed neutrino, so the neutrino has no Yukawa coupling and no mass. A massless particle has no rest frame; a neutral one has no Coulomb acceleration. The corner is undefined for it.
+The minimal content has no right-handed neutrino, so the neutrino has no Yukawa coupling and no mass. A
+massless particle has no rest frame; a neutral one has no Coulomb acceleration. The corner is undefined for
+it. Nine is not a structural number like $N_c=3$ : it is twelve fermion fields minus three that fail the
+charge test, and a confirmed neutrino mass would make it twelve.
 
 ### 5. Undefined is not zero
 

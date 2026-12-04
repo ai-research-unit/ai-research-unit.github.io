@@ -134,6 +134,39 @@ it is present.
 $v^{2}/4$, $6.1\times10^{-12}$ and $0.333$; the premise prints nothing, and it prints nothing because it is not a
 limit.
 
+## The Particular Cases
+
+The corner that became the premise has cases, and the cases are the layer's four leaves taken one at a time.
+
+**The scalar.** Its mass is $m_h$ and its propagator is $1/(k^{2}+m_h^{2})$; there is no heavier partner to integrate
+out and no tower above it. A computation confined to energies below $m_h$ is exact, and one above $m_h$ is also
+exact: the two differ by which propagator is used and by nothing else.
+
+**The twelve fermions.** Each has a mass, and the heaviest, the top at $172.8$ GeV, is the one a practitioner of the
+display would integrate out first. Here the top's contribution to a low-energy process is its propagator's
+$1/m_t^{2}$-suppressed tail, and the suppression is $(E/m_t)^{2}=3.3\times10^{-5}$ at $E=1$ GeV — a number the
+propagator prints, not a number the cut-off supplies.
+
+**The nine vectors.** Six of them are massive images and three are massless, and none has a coupling to anything. A
+vector's decoupling statement is the Proca propagator's, and the Proca mass is the only distance in it.
+
+**Why the four leaves are the cases.** A leaf is a sector that decouples from the others at the level of the density,
+and the layer's leaves decouple exactly. So the layer's decoupling is a special case of the corner: it holds at every
+energy, for every pair, with no correction. A reader who wants the display's version must add the running and the
+tower, and those are what the display's $\Lambda$ is for.
+
+**What the cases refuse.** A threshold. A threshold is a place where a tower's lightest state goes on shell, and the
+layer has no tower. The layer's decoupling is not a limit taken at a scale; it is a property of every propagator at
+every scale, which is why the article says the corner became the premise: what the display proves asymptotically, the
+layer assumes once and for all.
+
+| carrier | the distance in its propagator | the corner's value |
+|---|---|---|
+| the scalar | $1/m_h$ | exact at every energy |
+| one fermion | $1/m_f$ | exact at every energy |
+| one massive vector | $1/M$ | exact at every energy |
+| one massless vector | none | not stated |
+
 ## Checks
 
 1. The rows. $\Lambda$ appears in $0$ of the $29$ rows.
@@ -164,6 +197,9 @@ silence read in two directions.
 | $d$ | an operator's mass dimension |
 | $\beta$ | the beta function, zero exactly |
 | $29$, $10$ | the row and parameter counts |
+| $(E/m_t)^{2}$ | $3.3\times10^{-5}$ at $E=1$ GeV |
+| leaf | a sector decoupled at the level of the density |
+| threshold | absent: there is no tower to cross it |
 
 ## Further Reading
 
@@ -172,3 +208,4 @@ silence read in two directions.
 - [The Zero Coefficient: Why the Free Layer Has No Beta Function](../articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html). The running that would give the corner a distance.
 - [The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section](../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html). The loop that would make an anomaly.
 - [Origin of the Model: The De-Gauging](../articles_physics/origin-of-the-model-the-de-gauging.html). The ray that is the other axiom.
+- [The Free Effective Theory: The Leading Term and the Interaction-Sized Error](../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html). The same premise stated from the truncation's side.

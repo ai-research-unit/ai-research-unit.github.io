@@ -151,6 +151,45 @@ what that deletion means for the fringes.
 **The limit of the application.** The corner is not an error bar on the layer. It is an error bar on the layer's use
 of a packet, and the number $6.1\times10^{-12}$ is the bar's height for one carrier at one apparatus.
 
+## The Field Equation
+
+The chain fixes the ray; the equation also fixes the amplitude, and the amplitude is where the corner's parameter is
+actually read.
+
+**The flux through a ray tube.** The transport equation has an integral form: for a bundle of rays of cross-section
+$A_\perp$ the quantity $a^{2}|\mathbf k|A_\perp$ is constant along the bundle. In a medium with a refractive index the
+bundle narrows and $a$ grows, which is focusing. Here the rays are parallel, $A_\perp$ is constant, and $a$ is
+constant. The amplitude's constancy is therefore a statement about the tube's geometry and not about the equation's
+being empty.
+
+**The slowness the corner measures.** The amplitude varies over the apparatus's scale $L$ and the phase over
+$\lambda_m$. Their ratio is the reciprocal of the corner,
+
+$$
+\frac{L}{\lambda_m}=\frac{1}{2\pi\varepsilon}=2.6\times10^{10},
+$$
+
+and the amplitude's *relative* change across one reduced wavelength is $\varepsilon L\,|\nabla a|/a\sim\varepsilon L/w$,
+with $w$ the packet's width. At $L=1$ cm and $w=1$ mm that is $6.1\times10^{-11}$: this number, and not the phase
+$1/\varepsilon=1.6\times10^{11}$, is what multiplies the leading correction. A large phase and a slow envelope are the
+two halves of the same statement, and only the second is small.
+
+**Why a plane wave is exact.** For a plane wave $a$ is constant everywhere, so the transport equation is satisfied
+identically at every order and every correction vanishes. The remainder is not small, it is zero. A packet has
+$\nabla a\neq0$, and its corrections are the diffraction terms, one power of $\varepsilon L/w$ each. This is the
+precise sense in which the corner is exact for a plane wave and wrong for a packet.
+
+**Where the error sits.** The leading correction to the field is the amplitude's gradient term,
+$\varepsilon L\,\nabla a/a$, and the leading correction to the *intensity* is its square. So an experiment that
+measures an intensity is quadratic in the corner's parameter while one that measures a phase is linear. The same
+statement appears in [the interference article](../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html)
+as the difference between a fringe position and a fringe contrast.
+
+**What the equation refuses.** A caustic. A caustic is a place where $A_\perp\to0$ and $a\to\infty$, and it needs
+neighbouring rays to converge; convergence needs curvature, and the layer's curvature is zero. The refusal is the
+same one the chain records about the symbol, read on the amplitude instead of on the phase: nothing focuses because
+nothing bends.
+
 ## Checks
 
 1. The electron's coordinate. $\varepsilon=3.862\times10^{-13}/(2\pi\times10^{-2})=6.1\times10^{-12}$.
@@ -182,6 +221,9 @@ depends on the object it is applied to.
 | $k_\mu$ | the wave vector |
 | $N_F$ | the Fresnel number $a^{2}/(\lambda L)$ |
 | $w$ | the packet's width |
+| $a(x)$ | the amplitude of the eikonal ansatz |
+| $\Phi$ | the eikonal phase, measured in units of $L$ |
+| $a^{2}\partial\Phi$ | the transported flux, divergence-free |
 
 ## Further Reading
 
@@ -189,3 +231,4 @@ depends on the object it is applied to.
 - [Interference Without a Force: What the Corner Deletes and What Survives It](../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html). The two-path version.
 - [The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix](../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html). The phase the ray carries.
 - [The Free Particle and Wave Packets in Biquaternionic Form](../articles_physics/the-free-particle-and-wave-packets-in-biquaternionic-form.html). The packet before the corner.
+- [The Neighbouring Objects of the Case With No Force](../articles_physics/the-neighbouring-objects-of-the-case-with-no-force.html). What sits next to the ray when the force is absent.

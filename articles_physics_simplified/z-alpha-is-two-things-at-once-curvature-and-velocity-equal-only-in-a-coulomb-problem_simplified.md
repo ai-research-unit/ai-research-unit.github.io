@@ -21,11 +21,17 @@ $Z\alpha$ is the Coulomb vertex strength, it is $v/c$ for the ground-state orbit
 
 ### 2. The action's gradient is the momentum
 
-For a stationary state $S=-Et+W(\mathbf x)$ and $\nabla W=\mathbf p$. The short-wavelength parameter is $\varepsilon(r)=p(r)/(m_ec)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha\hbar c/r$, so $\varepsilon=\sqrt{Z\alpha\lambda_C/r}$.
+For a stationary state $S=-Et+W(\mathbf x)$ and $\nabla W=\mathbf p$. The short-wavelength parameter is
+$\varepsilon(r)=p(r)/(m_ec)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha\hbar c/r$, so
+$\varepsilon=\sqrt{Z\alpha\lambda_C/r}$. The gradient is local and state-dependent, while the coupling is
+global and the same for every state: one is a function of position, the other a property of the vertex.
 
 ### 3. The Coulomb potential fixes the radius
 
-With $a_0=\lambda_C/(Z\alpha)$, the radius $r=a_0/Z$ gives $\varepsilon=Z\alpha$. The same radius gives $v/c=Z\alpha$ from $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$. The equality is the virial theorem plus the definition of $a_0$.
+With $a_0=\lambda_C/(Z\alpha)$, the radius $r=a_0/Z$ gives $\varepsilon=Z\alpha$. The same radius gives
+$v/c=Z\alpha$ from $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$. The equality is the virial theorem plus the
+definition of $a_0$. The work is done by the virial theorem: for $V\propto r^{k}$ the momentum scales as
+$p^{2}\propto r^{k}$, and only $k=-1$ makes $p$ fall as $1/\sqrt{r}$ from $Z\alpha$ at the Bohr radius.
 
 ### 4. The coincidence is only at the ground state
 
@@ -33,6 +39,8 @@ For level $n$ the radius is $n^{2}a_0/Z$, so $\varepsilon=Z\alpha/n$ while the c
 
 ### 5. Where the symbol fails
 
+At $Z=92$ the parameter is $0.67$ and the two readings still agree; what fails is the expansion that uses
+the agreement, so a high-$Z$ ion is where the coincidence survives and its use does not.
 | problem | coupling | $\varepsilon$ at the orbit | equal? |
 |---|---|---|---|
 | Coulomb, $n=1$ | $Z\alpha$ | $Z\alpha$ | yes |

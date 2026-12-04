@@ -57,6 +57,21 @@ At $N=3$, $1/N=0.333$ and $\ln3=1.0986$. At $N=1$, $1/N=1$ and $\ln1=0$: the lep
 
 A corner is a coordinate plus a deletion organised by it. Here both are present and they do not fit: the coordinate is content, the deletion is the quantum potential. The corner survives as a name and a number, and its distance no longer measures what it deletes.
 
+### 7. Every number in print is a count of content
+
+| number | what it counts | corrected? |
+|---|---|---|
+| $N_c=3$ | the size of the colour index | no |
+| $\ln3=1.0986$ | the colour entropy of a singlet | no |
+| $1/N_c^{2}=0.111$ | a non-planar weight, absent | it is zero |
+| $1/N_c=0.333$ | the connected four-point fraction | no |
+
+Each is the logarithm or the inverse of a small integer, and none is the remainder of a discarded tower. That is why
+this corner fails the requirement that a discarded piece be a term: there is no term, only arithmetic.
+
+The one place $0.333$ multiplies something is the connected four-point function, and what it multiplies is a known
+term rather than a series.
+
 ## What the Article Does Not Claim
 
 - It does not claim $1/N$ is undefined; it is a ratio of integers.

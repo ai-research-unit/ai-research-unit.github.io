@@ -56,6 +56,20 @@ A massive packet has a minimum spread, the Compton wavelength, and diffracts by 
 
 The eikonal approximation for photons works, but its expansion parameter is the apparatus's $\lambda/L$, not a theory's. That is the geometric-optics limit of a boundary-value problem, not this corner. Booking it as this corner would be the mistake the restricted domain exists to prevent.
 
+### 7. The chain decides whether the carrier has a length
+
+$$
+\Delta(k)=\frac{1}{k^{2}+m^{2}}\ \longrightarrow\ \frac{e^{-m|\mathbf x|}}{|\mathbf x|},
+\qquad
+\Delta(k)=\frac{1}{k^{2}}\ \longrightarrow\ \frac{1}{4\pi^{2}|\mathbf x|^{2}} .
+$$
+
+The mass is the only dimensionful parameter in a massive propagator, so it supplies $1/m$, the Compton length. A
+massless propagator is homogeneous of degree $-2$ and supplies no length at all.
+
+Sixteen carriers have a mass in their propagator, nine do not, and the nine are exactly the scale-invariant ones. The
+same fact read as a symmetry is conformal invariance: a conformal theory has no preferred length by construction.
+
 ## What the Article Does Not Claim
 
 - It does not claim the photon has no short-wavelength behaviour; it claims the behaviour is not this corner.

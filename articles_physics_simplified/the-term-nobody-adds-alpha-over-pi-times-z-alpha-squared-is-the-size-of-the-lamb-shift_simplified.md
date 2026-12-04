@@ -27,10 +27,15 @@ It is order $\alpha^3$ relative to the Born term: one power from $\alpha/\pi$ an
 
 ### 3. In hydrogen it is an energy
 
-Multiply by the binding: $13.6\ \mathrm{eV}\times1.24\times10^{-7}=1.7\times10^{-6}$ eV, or $407$ MHz. The measured Lamb shift is $1057$ MHz, or $4.4\times10^{-6}$ eV, so the product is $39\%$ of it.
+Multiply by the binding: $13.6\ \mathrm{eV}\times1.24\times10^{-7}=1.7\times10^{-6}$ eV, or $407$ MHz. The
+measured Lamb shift is $1057$ MHz, or $4.4\times10^{-6}$ eV, so the product is $39\%$ of it. The product is
+$1.2\times10^{-7}$ relative, which in hydrogen is $1.7\times10^{-6}$ eV against a Lamb shift of
+$4.4\times10^{-6}$ eV: the same order, smaller by a factor of $2.6$ .
 
 ### 4. The decomposition in three terms
 
+The two measured pieces are the Uehling term at $-27$ MHz and the vertex at $+1017$ MHz, and the mixed
+product's $407$ MHz sits between them, which is why it cannot be assigned to either.
 | term | size in hydrogen |
 |---|---|
 | Uehling | $-27$ MHz |
@@ -46,7 +51,10 @@ The two corners are quoted in different articles with different error bars, and 
 
 ### 6. The error bar is measured
 
-The Lamb shift is measured to about $10^{-5}$ relative, which is $10^{-2}$ MHz. The mixed term is computable from the two parameters far better than that. The composite's error bar is therefore dominated by the measurement, not by the truncation.
+The Lamb shift is measured to about $10^{-5}$ relative, which is $10^{-2}$ MHz. The mixed term is computable
+from the two parameters far better than that. The composite's error bar is therefore dominated by the
+measurement, not by the truncation. The error bar of the composite is therefore a measured quantity: the
+term is bounded by the precision of the Lamb shift, not by the precision of either factor.
 
 ### 7. The same product elsewhere
 

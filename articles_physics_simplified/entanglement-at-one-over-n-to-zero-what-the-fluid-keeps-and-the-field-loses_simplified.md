@@ -17,7 +17,11 @@ $$
 
 ### 1. Five variables replace a field
 
-The fluid keeps the number density $n$, the three-velocity $\mathbf u$ and the energy density $\varepsilon$: five functions of space and time. The field had infinitely many degrees of freedom.
+The fluid keeps the number density $n$, the three-velocity $\mathbf u$ and the energy density $\varepsilon$:
+five functions of space and time, where the field had infinitely many degrees of freedom. The corner has two
+independent suppressions: $1/\sqrt N$ in amplitude from the large-$N$ limit, and $(\lambda_C/\sigma)^{2}$
+for the quantum potential against the rest energy. The fluid is the leading term in both, with two different
+parameters.
 
 ### 2. The projection is the polar decomposition
 
@@ -33,6 +37,8 @@ For a one-dimensional Gaussian of width $\sigma$, the quantum potential at the c
 
 ### 5. What correlations survive
 
+A two-mode squeezed vacuum at $r=2$ has variances $e^{-2r}=0.018$ in $x_1-x_2$ and $p_1+p_2$ while each mode
+alone is thermal: the correlation is between the points and lives outside the five variables.
 | description | variables | entropy | non-local correlations |
 |---|---|---|---|
 | field | infinitely many | von Neumann | retained |
@@ -42,7 +48,10 @@ Density and velocity correlations survive; the phase's two-point function, the e
 
 ### 6. The entropy is the Boltzmann functional
 
-$S=-k_B\int n\ln n$ counts the one-particle distribution's configurations. It scales with the volume, while the field's entanglement entropy scales with the area, which is the sharpest sign that the two count different things.
+$S=-k_B\int n\ln n$ counts the one-particle distribution's configurations. It scales with the volume, while
+the field's entanglement entropy scales with the area, which is the sharpest sign that the two count
+different things. The lost information is countable: the entanglement entropy of one mode at $r=1$ is $1.6$
+nats, or $2.3$ bits, and the Boltzmann functional does not contain it.
 
 ### 7. The corner is about the description
 

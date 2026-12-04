@@ -172,6 +172,45 @@ has nothing to add: the determinant is the whole of it.
 boundary dependent, and then the constant is a force. In flat space with no boundaries it is unobservable. That is
 the exact sense in which the corner is invisible in the layer and visible in the apparatus.
 
+## The Solutions
+
+The corner's order-zero object is a solution, and in a Gaussian theory the solution is not an approximation to
+anything.
+
+**What the exponent exponentiates.** The exponential in the formula above carries $S[\phi_{\mathrm{cl}}]$, so the
+classical solution is the argument of the phase and not the first term of a series. With a source the solution is
+$K\phi=J$, and the action on it is $-\tfrac12\int J K^{-1}J$: quadratic in the source, which is the algebraic reason
+the saddle is exact. A quadratic exponent is a Gaussian, and a Gaussian's saddle-point formula *is* the integral. A
+theory with a vertex breaks the statement at both ends at once, because there the saddle is only the first term of
+one series and the determinant only the first term of another.
+
+**What the corner selects.** $h/2\pi\to0$ does not choose one solution. It declares the space of solutions to be the
+object, and that space is a vector space: the four leaves' solution spaces add freely, and a sum of two solutions is
+a solution. That is the precise sense in which the corner's one history is a choice of initial data and not a
+collapse. Nothing in the limit is nonlinear, so superposition survives inside the classical theory exactly as it
+survives inside the quantum one — a point the fourth article of this group states from the other side.
+
+**The boundary conditions.** The determinant depends on the boundary conditions attached to $K$: retarded, advanced
+and Feynman agree up to a solution of the homogeneous equation, and the constant they contribute differs by the same
+amount. Nothing else in the layer can tell them apart, because nothing else depends on them. That is the whole
+content of the phrase "observable only as a difference between two boundary conditions": the difference is a
+difference of two constants, and only a quantity that is itself a difference of two such constants — the Casimir
+energy of [the Regulator article](../articles_physics/the-free-regulator-the-vacuum-energy-and-the-casimir-difference.html)
+— can see it.
+
+**What a solution does not carry.** No solution carries a width, a lifetime or a branch. Those are properties of a
+transition amplitude, and the transition amplitude is the antisymmetric part of the two-point function, which is the
+fourth article's subject. A solution carries an energy, a momentum and a polarisation, and in the free layer those
+three exhaust it. A reader who expects the corner to hand back a particle with a lifetime has asked the corner for
+something the layer never had.
+
+| object | order in $h/2\pi$ | changes a row? | changes a solution? |
+|---|---|---|---|
+| the classical action $S_{\mathrm{cl}}$ | $0$ | no | yes: it is the solution |
+| the determinant $\det K^{-1/2}$ | $1$ | no | no: it multiplies by a constant |
+| a vertex correction | $\ge2$ | would | would |
+| the layer's remainder at order $\ge2$ | — | — | —: there is none |
+
 ## Checks
 
 1. The determinant's order. $\Gamma=S+\tfrac{\hbar}{2}\mathrm{Tr}\ln K+\mathcal O(\hbar^{2})$, and the
@@ -211,6 +250,9 @@ and the number is a zero.
 | $\mathcal E_0$ | the zero-point energy density |
 | $L$ | the plate separation in the Casimir comparison |
 | $\hbar$ | the quantum of action, the corner's coordinate |
+| $K$ | the fluctuation operator, field-independent here |
+| $S_{\mathrm{cl}}[J]$ | the classical action on the solution of $K\phi=J$ |
+| $Z[J]$ | the generating functional, a Gaussian in $J$ |
 
 ## Further Reading
 
@@ -219,3 +261,5 @@ and the number is a zero.
 - [The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section](../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html). The other side of the same emptiness.
 - [The Chain of the Free Layer: The Gaussian Functional and the Four Propagators](../articles_physics/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html). The determinant computed for the four leaves.
 - [The Density and the Action of the Free Layer: The Four Lines and the Quadratic Action](../articles_physics/the-density-and-the-action-of-the-free-layer.html). The rows the constant cannot shift.
+- [The Chain of the Free Layer: The Gaussian Functional and the Four Propagators](../articles_physics/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html). The generating functional whose Gaussian form makes the saddle exact.
+- [No Running: What the Free Layer Cannot Measure](../articles_physics/no-running-what-the-free-layer-cannot-measure.html). The counterterm side of the same silence.

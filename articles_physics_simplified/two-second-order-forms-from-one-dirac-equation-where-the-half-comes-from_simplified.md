@@ -27,13 +27,21 @@ The identity follows from $[D_\mu,D_\nu]=-ieF_{\mu\nu}$: the covariant derivativ
 
 ### 3. Two orders, two forms
 
-The projectors $P_\pm=\tfrac12(1\pm\gamma^{0})$ cut the spinor into large and small components. Eliminating one first gives the Pauli equation for the particle; eliminating the other first gives the antiparticle equation. The two forms have opposite signs on the spin term. They are one equation in two projections.
+The projectors $P_\pm=\tfrac12(1\pm\gamma^{0})$ cut the spinor into large and small components. Eliminating
+one first gives the Pauli equation for the particle; eliminating the other first gives the antiparticle
+equation. The two forms have opposite signs on the spin term. They are one equation in two projections. The
+two forms are degenerate in a free theory and split only through the field strength, which enters with
+opposite signs on the two branches: the asymmetry is the commutator, not the mass.
 
 ### 4. Three readings of the half
 
 The half is $(g-1)/2$ with $g=2$; it is the ratio of the antisymmetrised $\gamma$-product to the symmetric one; and it is the difference between the naive spin–orbit term and the Thomas precession. Three languages, one number.
 
 ### 5. The half is measurable
+
+A coefficient of $(g-2)/2$ would predict $25$ MHz instead of $10.9$ GHz, a factor $4.3\times10^{2}$ too
+small; the anomaly's own contribution, $12.6$ MHz, is resolved in the same line, so one measurement fixes
+the half and measures $\alpha$.
 
 | coefficient | value | predicted $2P$ splitting |
 |---|---|---|
@@ -49,7 +57,10 @@ The measured $g$ is $2.0023$, so the spin–orbit coefficient is $\tfrac12+0.001
 
 ### 7. It is not a convention
 
-A convention changes a sign or a normalisation and leaves observables alone. The half changes a predicted splitting by a factor of two, and the splitting is measured. The half is overdetermined by three derivations, which is why it is a fact.
+A convention changes a sign or a normalisation and leaves observables alone. The half changes a predicted
+splitting by a factor of two, and the splitting is measured. The half is overdetermined by three
+derivations, which is why it is a fact. The coefficient is overdetermined: the algebra, the Thomas
+precession and the measured splitting all give $\tfrac12$, and a convention cannot do that.
 
 ## What Is Not Claimed
 

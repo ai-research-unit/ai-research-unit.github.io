@@ -148,6 +148,38 @@ load-bearing role.
 this one. An article that conflates the two cuts will mis-book the thirtieth row, and the error is small only
 because the row is small in the display.
 
+## Neighbouring Objects
+
+Two neighbours sharpen the claim, and both are articles rather than diagrams: the free effective theory, and the
+dimension-six operator count.
+
+**The free effective theory.** [That article](../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html)
+asks what an effective theory is when every interaction is absent, and answers that its leading term is exact and its
+error is sized by the interaction that is not there. The present article is the operator-side statement of the same
+fact: a truncated density whose truncation is not doing numerical work.
+
+**The operator count.** [The dimension-six count](../articles_physics/the-dimension-six-operator-count-tr-f-cubed-and-its-siblings.html)
+enumerates the operators a gauge theory admits at dimension six. The layer admits the same operators and keeps none
+of them, and the reason is not that they are few but that the census forbids them. The count is therefore the same
+number in both theories, while the density's row count differs by everything above dimension four.
+
+**The comparison in one table.**
+
+| question | the display | the layer |
+|---|---|---|
+| what removes $h^{6}/\Lambda^{2}$ | the coupling suppression, and the census | the census alone |
+| how many dimension-six operators survive | none kept, all suppressed | none kept, all forbidden |
+| is the truncation a choice? | yes: an accuracy target | no: a definition |
+
+**Why the distinction has teeth.** A practitioner of the display can lower the cut-off, raise $\Lambda$, and watch
+the truncated terms shrink; the truncation is a knob. In the layer there is no knob: the census either admits an
+operator or does not, and no numerical value moves. That is why the article insists the two deletions must not be
+conflated — one is an approximation whose error can be estimated, the other is a definition with no error at all.
+
+**What the neighbours refuse.** A numerical argument for a truncation. No number in the layer estimates the size of
+the terms the census removes, because the terms are not small: they are absent. The estimate $(p/\Lambda)^{2}$ is a
+statement about the display's error, and in the layer it is a statement about a cut-off that appears in no row.
+
 ## Checks
 
 1. The operator's dimension. $[h]=1$, so $[h^{6}]=6>4$; the term $h^{6}/\Lambda^{2}$ has dimension four because the
@@ -182,6 +214,9 @@ be conflated.
 | $d$ | the mass dimension of an operator |
 | $29$ | the row count after the census |
 | $30$ | the row count after the ray alone |
+| $h^{6}/\Lambda^{2}$ | the layer's dimension-six scalar operator |
+| $\Lambda$ | the cut-off, in no row and no parameter |
+| census | the condition $[\mathcal O]\le4$ |
 
 ## Further Reading
 
@@ -190,3 +225,4 @@ be conflated.
 - [The Density and the Action of the Free Layer](../articles_physics/the-density-and-the-action-of-the-free-layer.html). The twenty-nine rows.
 - [Origin of the Model: The De-Gauging](../articles_physics/origin-of-the-model-the-de-gauging.html). Where the ray comes from.
 - [The Zero Coefficient: Why the Free Layer Has No Beta Function](../articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html). The other consequence of the ray.
+- [The Dimension-Six Operator Count: $\mathrm{tr}\,F^{3}$ and Its Siblings](../articles_physics/the-dimension-six-operator-count-tr-f-cubed-and-its-siblings.html). The operators the census removes.

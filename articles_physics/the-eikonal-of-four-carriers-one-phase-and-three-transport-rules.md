@@ -59,6 +59,17 @@ mass and the spin enter at the next order.
 **The classical orbit.** The phase's characteristics are the classical trajectories. One eikonal equation gives one
 family of rays, and the four carriers follow the same rays in the same background.
 
+**What "one phase" means precisely.** The phase is one scalar function of position because the leading-order
+equation is one scalar equation, $(\partial S-eA)^{2}=m^{2}c^{2}$. The phase does know the charge and the mass, through
+that equation; it does not know the spin. Universality here is universality of the *form* of the equation and of the
+rays it defines, not of the solution: a scalar and a photon in the same background obey the same equation only when
+their masses and charges are the same, and the mass term is what separates them.
+
+**Where the universality stops.** Put the four carriers in a medium with a refractive index. The photon's phase obeys
+$n^{2}\omega^{2}=k^{2}$, the scalar's obeys a different dispersion because it couples to the medium's density, and the
+rays separate. The one phase is one phase in the vacuum and in a metric, and it is four phases in a medium. That is
+worth saying because the corpus's eikonal articles are vacuum articles.
+
 ## Three Transports
 
 The next order in the expansion is the transport equation, and it depends on the carrier.
@@ -92,6 +103,13 @@ $\varepsilon$.
 | massless vector | $2$ | transverse polarisation | yes, parallel transport |
 | massive vector | $3$ | three polarisations | no, longitudinal suppressed |
 
+**The transport is a divergence condition.** Each transport equation is the statement that a current built from the
+amplitude is conserved along the ray. For the scalar the current is $a^{2}\partial^{\mu}S$ and the statement is one
+real equation. For the spinor the current carries a spin density and the statement is a matrix equation, because a
+spin density has more components than a scalar current. For the vector the current carries a polarisation and the
+statement is a condition on the polarisation's parallel transport. The pattern is: the number of transport equations
+equals the number of components that can vary along the ray, and only the scalar has one.
+
 ## The Vector Loses the Longitudinal Mode
 
 The massive vector's third polarisation is the article's sharpest example of a transport that is not universal.
@@ -113,6 +131,20 @@ the amplitude, not about the phase, which is why one phase can serve a two-compo
 **The massless case.** For the photon and the gluon there is no third component at any order, and the transport is
 two-dimensional exactly. The gluon's colour index is an extra label but not an extra polarisation.
 
+
+**How much data each transport carries.** Counting the real numbers that the amplitude contributes per ray makes the
+difference concrete, and the count is the article's cleanest single table.
+
+| carrier | real data per ray | what varies along the ray | closes? |
+|---|---|---|---|
+| scalar | $2$ (modulus, phase) | modulus | yes |
+| Dirac | $8$ (four complex) | spin density and modulus | no |
+| massless vector | $2$ (two transverse amplitudes) | polarisation angle | yes |
+| massive vector | $6$ (three complex) | three amplitudes | no |
+
+The counts are the on-shell degrees of freedom times two for the complex amplitude, and the last column is whether
+the leading transport is a closed equation for those data or needs the next order in $\varepsilon$ to close.
+
 ## The Dirac Field Transports Spin
 
 The spinor's transport is the one that carries the most structure, and it is where the eikonal's approximation is
@@ -130,6 +162,12 @@ transport is an approximation. The scalar's transport, by contrast, has no spin 
 **The comparison.** The scalar's one equation is exact for the eikonal ansatz; the Dirac's matrix equation is exact
 only in the leading eikonal limit. That is the precise sense in which the corner's exactness belongs to the scalar.
 
+**What the Dirac transport drops.** The dropped term is the field-gradient coupling to the spin, which is the same
+commutator $[D_\mu,D_\nu]$ that produces the spin–orbit half. Its size relative to the leading transport is
+$\varepsilon$ times the ratio of the spin precession rate to the orbital rate, which in a Coulomb field is
+$\varepsilon\times\tfrac12$. The eikonal's error for a spinor is therefore not merely of order $\varepsilon$; it is of
+order $\varepsilon/2$, and the half appears again in a third place.
+
 ## Why the Scalar Is Exact
 
 The scalar's transport is a conservation law, and a conservation law does not need a spin structure.
@@ -145,6 +183,13 @@ other three carriers the eikonal is an approximation whose error is the next ord
 
 **The honest scope.** "Exact" here means exact for the eikonal ansatz at leading order in $\hbar$, not exact for the
 full quantum theory. The scalar's leading eikonal has no truncation of its own transport; the others do.
+
+**A worked comparison.** In a Coulomb field the scalar's eikonal reproduces the exact Klein–Gordon phase, because
+the transport closes and the next order is a total derivative. The Dirac eikonal reproduces the exact phase but not
+the exact spin transport: the spin precession it predicts is the Thomas half, and the missing piece is the anomalous
+part. The vector's eikonal reproduces the geometric-optics limit of Maxwell's equations, which is exact only where the
+wavelength is small compared with the radius of curvature of the wavefront. Three carriers, three different senses of
+"exact", and one phase.
 
 ## The Refusal
 

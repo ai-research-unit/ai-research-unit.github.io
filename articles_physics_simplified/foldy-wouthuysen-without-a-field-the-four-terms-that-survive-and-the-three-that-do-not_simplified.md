@@ -57,6 +57,34 @@ The corner $v/c\to0$ and the ray $e\to0$ do not commute in an interacting theory
 
 At $1$ eV the electron has $v/c=1.98\times10^{-3}$, so the first correction is $v^{2}/4=9.8\times10^{-7}$ and the second is $v^{4}/8=1.9\times10^{-12}$. The tower converges fast, and every term of it is spin-blind.
 
+### 7. The reduction is a rotation, and the angle is the corner
+
+$$
+U=\exp\!\left(-\tfrac{\theta}{2}\beta\,\boldsymbol\alpha\cdot\hat{\mathbf p}\right),
+\qquad \tan\theta=\frac{|\mathbf p|}{m},
+\qquad UHU^{\dagger}=\beta\sqrt{m^{2}+\mathbf p^{2}} .
+$$
+
+The transformed Hamiltonian is diagonal exactly: no remainder, because $\beta$ and $\boldsymbol\alpha\cdot\hat{\mathbf p}$
+anticommute and square to one. A field would carry $\beta$-odd pieces the rotation cannot remove at any order.
+
+The angle is the corner: $\theta\approx|\mathbf p|/m\approx v/c$, and $\theta\to0$ is the identity, so at rest the
+Dirac Hamiltonian is already $\beta m$. Expanding the square root gives alternating signs, and no term carries a spin
+matrix, because $U$ commutes with $\boldsymbol\Sigma$.
+
+### 8. The four terms and the three, written out
+
+$$
+m,\qquad \frac{\mathbf p^{2}}{2m},\qquad -\frac{\mathbf p^{4}}{8m^{3}},\qquad +\frac{\mathbf p^{6}}{16m^{5}} .
+$$
+
+Those four survive, and their signs alternate because they are the expansion of a square root. The three that do not
+survive are the Darwin term, the spin–orbit term and the magnetic-moment term, and each carries an $\mathbf E$ or a
+$\mathbf B$.
+
+The split is not a coincidence of the algebra: the surviving four are even in $\beta$ and the vanishing three are odd,
+and the odd ones need a field to be nonzero.
+
 ## What the Article Does Not Claim
 
 - It does not claim the tower is truncated; the square root is exact and the title counts the terms the plan uses.

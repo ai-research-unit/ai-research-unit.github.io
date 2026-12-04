@@ -143,6 +143,37 @@ integers.
 title is the statement of that absence, and its content is the reason: the four coordinates are independent because
 the layer has no force to correlate them.
 
+## The Force on a Trajectory from the Guidance Equation
+
+The order-dependence a coordinate-based category uses to justify its extra corner is a property of trajectories, and
+the layer's trajectories are straight, so the justification has nothing to attach to.
+
+**What order-dependence needs.** Two limits fail to commute when a trajectory curves between them: the first limit
+changes the frame, and a curved trajectory changes the frame again. Formally the excess corner is the commutator of
+two one-parameter subgroups evaluated on a path, and the path must have a second derivative for the commutator to be
+nonzero. In the layer every trajectory is $\mathbf x=\mathbf v t+\mathbf x_0$, whose second derivative is zero, so
+every pair of limits commutes.
+
+**The count of pairs.** Four coordinates give six unordered pairs, and a composite corner would be attached to one of
+them. The layer attaches one to none: the six pairs are six commutators and all six vanish. The display's six
+coordinates give fifteen pairs, of which one is realised — the price is that the display's coordinates are not
+independent, and the realised pair is the one whose failure is measurable.
+
+**What the trajectory supplies instead.** The one thing the layer's trajectories do supply is a rate: the proper time
+$\tau$ along a straight line is $t/\gamma$, and $\gamma$ is fixed by $v$. So the trajectory has a clock but no
+curvature, and a clock without curvature cannot order two limits differently. That is the precise content of the
+claim that the price of this layer's arithmetic is the loss of order-dependence: the arithmetic is a count of
+commutators, and the layer has one clock and no commutator.
+
+**The four numbers.** $0$, $v^{2}/4$, $6.1\times10^{-12}$ and $0.333$ are the four corners' printed values, and not
+one of them is a commutator. The first is the vanishing of the excess, the second a ratio of velocities, the third a
+ratio of lengths, the fourth a ratio of counts. A category whose four corners print four ratios has no room for a
+fifth that would print a rotation angle.
+
+**What the trajectory refuses.** A frame that turns. The layer's frames are inertial and related by constant boosts,
+so the frame's orientation relative to the spin is constant and no Wigner rotation accumulates. The refusal is
+exactly the one the previous article states from the algebra's side.
+
 ## Checks
 
 1. The display's excess. $7-6=1$.
@@ -173,6 +204,9 @@ category uses to justify its extra corner.
 | $\varepsilon$ | $\lambda_m/(2\pi L)$, the length |
 | $1/N$ | the multiplicity's reciprocal |
 | $\mathbf a$ | the acceleration, zero here |
+| $\binom{4}{2}=6$ | the coordinate pairs, each a vanishing commutator |
+| $\tau$ | the proper time along a straight line, $t/\gamma$ |
+| excess | corners minus coordinates, $1$ wherever an acceleration exists |
 
 ## Further Reading
 
@@ -181,3 +215,4 @@ category uses to justify its extra corner.
 - [The Corner With No Theory-Side Number: $v^{2}/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). The speed corner.
 - [Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html). The length corner.
 - [The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$](../articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html). The multiplicity corner.
+- [The Exact Corners: Every Model Has Force-Free, Massless and the Closure That Adds No Row](../articles_physics/the-exact-corners-every-model-has-force-free-massless-and-the-closure-that-adds-no-row.html). The other corner-counting article of the corpus.

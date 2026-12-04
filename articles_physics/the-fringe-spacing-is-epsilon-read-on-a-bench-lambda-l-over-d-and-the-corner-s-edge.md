@@ -52,6 +52,12 @@ transport can be solved at leading order. The assertion is about the ratio, not 
 **Why a bench makes it measurable.** The ratio is dimensionless, and a detector measures a length. The bridge between
 them is the fringe spacing, which is the ratio multiplied by a geometric length.
 
+**The bench in numbers.** The same ratio can be read at three very different scales. For green light, a slit
+separation of $1$ mm and a screen at $1$ m, the parameter is $8\times10^{-8}$ and the fringes are half a millimetre
+apart. For an electron beam of $100$ eV, $\lambda=0.12$ nm, and with the same geometry the fringes are $1.2\times10^{-7}$ m apart: the bench has moved from millimetres to nanometres while the parameter has fallen by four orders.
+For a neutron beam at thermal energy the wavelength is $0.18$ nm and the geometry has to be microns. The corner is the
+same corner; the bench shrinks as the carrier gets heavier.
+
 ## The Fringe Spacing
 
 Young's two slits convert the phase ratio into a length on the screen.
@@ -79,6 +85,17 @@ $$
 The fringe spacing is $\varepsilon$ times a purely geometric factor $2\pi L^{2}/d$. That is the sense in which the
 spacing is the corner's parameter read on a bench.
 
+**Dimensional analysis of the spacing.** The only length the geometry supplies is $\lambda L/d$, and the only
+combination of $\lambda$, $L$ and $d$ with the dimension of length is that one, up to a numerical factor. The fringe
+spacing is therefore forced, and the factor $2\pi$ that appears when it is written as $\varepsilon$ times $L^{2}/d$ is
+the same $2\pi$ that sits in the definition of $\varepsilon$. That is why the identification is not an analogy: the two
+expressions are the same length written in two units.
+
+**A caution about the limit.** Sending $d\to\infty$ also sends $\Delta y\to0$, and it does so without turning any
+corner: a single slit has no fringes at all. The corner is $\lambda\to0$ at fixed geometry, which is $\varepsilon\to0$;
+the other limit removes the interference rather than resolving it. Two ways to make a pattern disappear, and only one
+of them is a corner.
+
 ## The Corner Is Exact When the Fringes Are Unresolved
 
 The eikonal is the ray-optics limit, and ray optics is exact when there are no fringes to resolve.
@@ -105,6 +122,12 @@ is a length printed by the apparatus, and the experimenter can read it without a
 
 The table's point is that $\varepsilon$ alone does not decide: the geometric factor $L^{2}/d$ does. A small
 $\varepsilon$ with a large apparatus can still resolve fringes.
+
+**The apparatus has its own $\varepsilon$.** A mirror figured flat to $\lambda/10$ changes the phase by a tenth of
+a cycle across its surface, so its own effective parameter is $0.1$, not $10^{-8}$. An optical bench is therefore full
+of wave-optics objects, and the corner is exact only for the part of the apparatus whose imperfections are small
+compared with the wavelength. The rule is that the corner's parameter must be smaller than the apparatus's, or the
+apparatus is the thing being measured.
 
 ## What a Measurement Would Look Like
 
@@ -147,6 +170,17 @@ moves. No parameter of the density moves. That is what it means for the edge to 
 **The contrast with other corners.** The non-relativistic corner's edge is a particle threshold; the decoupling
 corner's edge is a matching scale; this corner's edge is a resolution. The three are different kinds of object, and
 only this one is under the experimenter's control.
+
+**What the bench cannot reach.** A bench cannot send $\varepsilon$ to zero, because the wavelength is fixed by the
+source and the geometry is bounded by the room. With $L\le10$ m and $d\ge\lambda$ the fringe spacing cannot exceed
+$10$ m, and with a detector of millimetre pixels the usable range is perhaps six orders. The corner is asymptotic and
+no bench reaches it. What the bench can do is show the approach: the fringes widen as $\varepsilon$ grows, and the
+approach is visible, which is more than most corners offer.
+
+**Why that is still a test.** A corner that cannot be reached can still be tested, because the approach is
+quantitative. The prediction is $\Delta y\propto\varepsilon$, and the constant is geometric. A bench that measured the
+spacing at two wavelengths and found the ratio different from the ratio of wavelengths would have falsified the
+identification, and no such measurement exists.
 
 ## The Refusal
 

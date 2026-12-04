@@ -59,6 +59,20 @@ The BMT equation is the semiclassical limit of the Dirac equation: the spin's ev
 
 The slot is named for a force on a trajectory and for the spin's response. The layer has the trajectory and not the force, so the response is the identity. That is a positive statement: the spin is a label carried along a line, not a gyroscope carried around a bend.
 
+### 7. A flat connection has a trivial holonomy
+
+$$
+\frac{\mathrm dS^{\mu}}{\mathrm d\tau}
+=\frac{e}{m}\left[\frac{g}{2}F^{\mu\nu}S_{\nu}
++\left(\frac{g}{2}-1\right)u^{\mu}\left(S_{\alpha}F^{\alpha\beta}u_{\beta}\right)\right],
+$$
+
+and every term on the right carries $F$. At $F=0$ the equation is $\mathrm dS^{\mu}/\mathrm d\tau=0$ exactly.
+
+A transport law is the holonomy of a connection, and the layer's connection is flat, so every holonomy is the
+identity. Both terms vanish together: Larmor and Thomas are the same order in $F$, and the corner removes them as one
+object rather than keeping one and correcting the other.
+
 ## What the Article Does Not Claim
 
 - It does not claim spin is unobservable; it is a label and a degeneracy.

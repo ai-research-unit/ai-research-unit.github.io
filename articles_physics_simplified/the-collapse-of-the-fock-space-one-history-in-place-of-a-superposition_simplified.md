@@ -66,6 +66,20 @@ A propagator is an inverse, and an inverse does not need an amplitude. A cross s
 
 The particle interpretation. A solution is not a state with $n$ quanta; its energy is the integral of the stress tensor, not the sum of $\hbar\omega$ over occupied modes. The two agree in the mean and differ in the fluctuation, and the difference is the corner.
 
+### 7. The count per mode
+
+$$
+\operatorname{span}\{|0\rangle,|1\rangle,\dots\}\ \longrightarrow\ \mathbb{R}^{2}=\{(q,p)\},
+\qquad \infty\to2 .
+$$
+
+Nothing is truncated: every Fock state is a superposition of two coherent labels, and the corner keeps the labels.
+Ehrenfest's theorem is exact for the free field, so the mean obeys the classical equation with no correction, and the
+only thing a general state adds is a spread about that mean.
+
+The algebra of $N$ survives intact; what vanishes is $N$'s commutator with a bilinear, and a bilinear is what builds
+a transition amplitude.
+
 ## What the Article Does Not Claim
 
 - It does not claim the propagator changes; it claims the propagator was never the quantum part.

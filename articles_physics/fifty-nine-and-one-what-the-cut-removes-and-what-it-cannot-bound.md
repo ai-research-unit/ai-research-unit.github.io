@@ -57,6 +57,14 @@ suppressed by $1/\Lambda$ and dimension six by $1/\Lambda^{2}$ relative to the d
 **No last row.** The tower continues indefinitely. There is no dimension at which the list stops, which is why the
 cut is a choice and not a completion.
 
+**Where the fifty-nine comes from, and how firm it is.** The count is a count of a basis, and a basis is a choice.
+Operators that vanish by the equations of motion are removed, Fierz identities are used to remove duplicates, and
+whether the Hermitian conjugates and the baryon-number-violating operators are counted changes the answer. Different
+conventions in the literature give fifty-nine or eighty for one generation. The number forty-nine, by contrast, is
+fixed by the field content and by the requirement that each field get one canonical kinetic term; it does not depend on
+a basis. The article therefore has one number about the content and one number about a convention, and it should not
+present them in the same typeface without saying so.
+
 ## One
 
 The single dimension-five operator is the neutrino mass, and it is the tower's first casualty.
@@ -72,6 +80,12 @@ content's choice, and it is the choice the cut makes.
 
 **What the cut does not do.** It does not explain why the coefficient is small or why the scale is high. It removes
 the row and leaves the question.
+
+**Why the tower has no last row.** Power counting admits an operator of every dimension, and the suppression of
+dimension $d$ is $(E/\Lambda)^{d-4}$. Each floor is finite and the number of floors is not. The tower is therefore an
+expansion in inverse powers of a scale, not in a coupling: there is no small parameter that could be resummed, because
+the expansion is in $E/\Lambda$ and every new floor costs another power of it. That is why an effective theory is
+specified by a cutoff and a truncation rather than by a coupling and a loop order.
 
 ## Fifty-Nine
 
@@ -92,6 +106,12 @@ display; they are functions of the nineteen evaluated at the matching scale.
 removal is exact in form: the truncated Lagrangian is a perfectly defined theory. It is empty in content: no
 coefficient is bounded.
 
+**What the count becomes with flavour.** With three generations each operator carries flavour indices and the count
+grows into the thousands for the baryon-number-conserving set, and further when the baryon-number-violating operators
+are included. The coefficients are then matrices in flavour space, so the number of independent complex parameters is
+larger than the operator count. Fifty-nine is the count at the bottom of that ladder, and it is quoted because it is
+the number that can be written down, not because it is the number that matters for a flavour experiment.
+
 ## The Cut Bounds Nothing
 
 The cut removes sixty operators and constrains none of them.
@@ -108,6 +128,13 @@ tests do that indirectly, but the bound is on the coefficient, not on the cut.
 **Why the cut is still the premise.** The display is defined as the dimension-four truncation. The cut is what makes
 the forty-nine rows a theory rather than a term in an infinite series. The premise is exact in form and silent about
 its own error.
+
+**What $\Lambda$ has to be, if it is anything.** Experiment bounds the scale from below even though the density does
+not name it. Proton decay requires $\Lambda$ above about $10^{15}$ GeV for a baryon-number-violating dimension-six
+operator. A generic lepton-flavour-violating operator is bounded above $10^{4}$ TeV by the limit on $\mu\to e\gamma$.
+Precision electroweak tests bound the coefficients of four-fermion operators at the few-TeV scale. The cut names no
+scale; the measurements do, and the numbers they name span twelve orders. That spread is why the truncation's error
+bar cannot be a single number.
 
 ## Exact in Form, Empty in Content
 
@@ -148,6 +175,12 @@ measured entry.
 
 **The moral.** The cut removes the operators; the measurements bound them. The two operations are different, and
 only the second names a scale.
+
+**A worked bound.** The decay $\mu\to e\gamma$ has a branching ratio below $4.2\times10^{-13}$. A dimension-six
+operator coupling a muon, an electron and a photon contributes at order $(v/\Lambda)^{2}$ to the amplitude, and the
+bound translates into $\Lambda$ above a few thousand TeV for a coefficient of order one. The calculation is short, and
+its shape is the article's point: the bound is on a coefficient, and the coefficient is a function of $\Lambda$. The
+display contains neither, so the bound is a statement about the tower and not about any row of the density.
 
 ## The Refusal
 

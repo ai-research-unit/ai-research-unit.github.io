@@ -163,6 +163,50 @@ article](../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obe
 identity, and every spin-dependent term in the general reduction is a field term. The corner's cleanliness is the
 statement that the free Dirac Hamiltonian's spin dependence is entirely in the degeneracy of its spectrum.
 
+## The Field Equation
+
+The reduction is a rotation, and in the free case the rotation is available in closed form. That is what makes the
+corner's four surviving terms exact rather than approximate.
+
+**The rotation.** Write the free Hamiltonian as $H=m\beta+\boldsymbol\alpha\cdot\mathbf p$. The two operators $\beta$
+and $\boldsymbol\alpha\cdot\hat{\mathbf p}$ anticommute and square to one, so they span a plane, and a rotation in
+that plane diagonalises $H$:
+
+$$
+U=\exp\!\left(-\tfrac{\theta}{2}\,\beta\,\boldsymbol\alpha\cdot\hat{\mathbf p}\right),
+\qquad
+\tan\theta=\frac{|\mathbf p|}{m},
+\qquad
+UHU^{\dagger}=\beta\sqrt{m^{2}+\mathbf p^{2}} .
+$$
+
+The transformed Hamiltonian is diagonal in the Dirac index and even in $\beta$: the large and small components are
+separated exactly, with no remainder. A field would spoil this, because a field's potential carries $\beta$-odd
+pieces the rotation cannot remove at any finite order; the free case is the one case where the series terminates.
+
+**The angle is the corner.** $\theta=\arctan(|\mathbf p|/m)$ is small exactly when the momentum is small, and at small
+momentum $\theta\approx|\mathbf p|/m=\gamma v/c\approx v/c$. So the Foldy–Wouthuysen angle *is* the corner's
+coordinate, and the expansion of $\beta\sqrt{m^{2}+\mathbf p^{2}}$ in powers of $\mathbf p/m$ is the expansion in
+$v/c$. The corner $\theta\to0$ is the identity transformation: at rest the Dirac Hamiltonian is already
+$\beta m$ and nothing needs rotating.
+
+**The expansion.** Expanding the exact eigenvalue gives
+
+$$
+\beta\sqrt{m^{2}+\mathbf p^{2}}=\beta\left(m+\frac{\mathbf p^{2}}{2m}-\frac{\mathbf p^{4}}{8m^{3}}
++\frac{\mathbf p^{6}}{16m^{5}}-\cdots\right),
+$$
+
+and the signs alternate because the expansion is that of a square root. The first three terms are what the article
+keeps; the fourth is $O(v^{6}/c^{6})$ and is not kept. No term of this series carries a spin matrix, because
+$U$ commutes with the spin operator $\boldsymbol\Sigma$: the rotation mixes upper and lower components and leaves the
+spin direction alone. That is the structural reason the corner can keep a kinetic tower and lose every spin term at
+once.
+
+**What the equation refuses.** A Darwin term, a spin–orbit term or a magnetic-moment term. Each of the three is
+built from a $\beta$-odd operator times a field, and with the field absent each is identically zero rather than
+merely small — a distinction the next section takes up.
+
 ## Checks
 
 1. The square root. $\sqrt{m^{2}+p^{2}}=m(1+p^{2}/2m^{2}-p^{4}/8m^{4}+p^{6}/16m^{6}-\cdots)$, so the coefficients
@@ -200,6 +244,9 @@ energy and not of the spin.
 | $\mathbf E,\mathbf B$ | the electric and magnetic fields, both zero here |
 | $e$ | the charge, zero in the layer |
 | $m$ | the carrier mass, one of the ten |
+| $\theta$ | the Foldy–Wouthuysen angle, $\arctan(\lvert\mathbf p\rvert/m)$ |
+| $U$ | the rotation that diagonalises the free Hamiltonian |
+| $\boldsymbol\Sigma$ | the spin operator, untouched by $U$ |
 
 ## Further Reading
 
@@ -208,3 +255,4 @@ energy and not of the spin.
 - [The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field](../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html). The same corner stated without eliminating the small component.
 - [The Nine Masses and the One Ratio: Which Carrier Obeys the Corner](../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html). Where the expansion parameter comes from.
 - [The Corner With No Theory-Side Number: $v^{2}/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). What the coefficients can and cannot be priced at.
+- [Two Second-Order Forms from One Dirac Equation: Where the Half Comes From](../articles_physics/two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from.html). The same reduction written as a pair of second-order equations.

@@ -44,15 +44,25 @@ The loop corner sends $h/2\pi\to0$ at fixed couplings. The $Z$, the top and the 
 | top | $1.42$ GeV | $172.7$ GeV | $8.2\times10^{-3}$ |
 | Higgs | $4.07$ MeV | $125.25$ GeV | $3.2\times10^{-5}$ |
 
-They span a factor $800$, and the span is a fact about four carriers, not a budget.
+The quoted numbers are ratios, not widths in GeV, which is why they are pure numbers and can be read against a loop
+weight. They span a factor $800$, and the span is a fact about four carriers, not a budget.
 
 ### 6. The ratio is a reading, not a knob
 
-A coordinate needs a theory-side quantity that is not one of the nineteen. Here the width is computed from the parameters and the mass is one of them. Sending $\Gamma/M$ to zero is a statement about the spectrum, not a move on the density. The width justifies the narrow-width approximation; it cannot order a series.
+A coordinate needs a theory-side quantity that is not one of the nineteen. Here the width is computed from
+the parameters and the mass is one of them. Sending $\Gamma/M$ to zero is a statement about the spectrum,
+not a move on the density. The width justifies the narrow-width approximation; it cannot order a series. The
+width is a statement about the propagator: the pole moves off the real axis by $i\Gamma/2$, and at the
+corner it sits exactly on it, which is the narrow-width approximation's content.
 
 ### 7. The correction is priced by the loop weight
 
-The width itself is a tree number. The loop shifts it by a term of order $\alpha_s/\pi$ for a coloured final state and $\alpha/\pi$ for a leptonic one, which are the two weights of the same loop corner. That shift is the corner's remainder for an unstable state: a correction to a width, not the width.
+The width itself is a tree number. The loop shifts it by a term of order $\alpha_s/\pi$ for a coloured final
+state and $\alpha/\pi$ for a leptonic one, which are the two weights of the same loop corner. That shift is
+the corner's remainder for an unstable state: a correction to a width, not the width. The structure is one
+coupling squared, one loop factor and a count of open channels:
+$\Gamma/M=(g^{2}/16\pi)\times(\text{phasespace})\times(\text{count})$, and only the count differs between
+carriers.
 
 ## What Is Not Claimed
 

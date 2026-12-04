@@ -77,6 +77,18 @@ an electron have the same half.
 **Why the count is nine and not twelve.** Because the neutrinos have no charge. The corpus's phrase "nine massive
 species" is the same count: nine carriers with mass and charge, three with neither in the minimal content.
 
+**The half's value on the nine.** The coefficient is $\tfrac12$ for every Dirac fermion, but the *rate* it controls
+is not universal. For a circular orbit at $v=Z\alpha c$ the Thomas precession rate is
+$\Omega_T\approx(v^{2}/2c^{2})\,\omega_{\mathrm{orbit}}$, so the precession frequency is half the orbital frequency
+times $(Z\alpha)^{2}$. In hydrogen that is $5.4$ GHz, half of the $10.9$ GHz $2P$ splitting. For a muon in a muonic
+atom the charge is the same and the Bohr radius is $207$ times smaller, so the orbital frequency is larger by
+$207$ and the precession frequency with it. The half is the same number on all nine carriers; the clock it runs
+on is not.
+
+**The half is a ratio, not a coefficient of the content.** It carries no quantum numbers, no mixing and no mass
+dependence. That is why it can be stated once for twelve fields and why the article's subject is a domain rather
+than a value: the value is the same everywhere and the domain is not.
+
 ## Three
 
 The three are the neutrinos, and the corner does not apply to them.
@@ -94,6 +106,17 @@ article is written to prevent.
 **The density still contains them.** The three neutrinos are three of the twelve fermion fields. The density contains
 them, the row count includes them, and the corner still has no value for them. That combination is what makes this
 the one place in the corpus where a composite limit fails on a carrier the density carries.
+
+**Why nine is not a structural number.** $N_c=3$ is a property of the gauge group and a case of the content. Nine is
+not. It is twelve fermion fields minus the three that fail the charge test, and both numbers are conventions of the
+minimal content: a fourth generation would make it twelve of sixteen, and a right-handed neutrino would make it twelve
+of twelve once the mass is matched. A count that moves when the content moves is a bookkeeping count, and the corpus
+should not quote it as if it were $N_c$.
+
+**A carrier with mass and no charge.** Such a carrier has a rest frame and does not accelerate in a Coulomb field, so
+it satisfies the mass requirement and fails the charge requirement. The corner is undefined for it in this Coulomb
+problem, even though a frame exists. That is the cleanest way to see that the two requirements are independent, and it
+is the case a sterile neutrino would occupy.
 
 ## The Mass the Content Does Not Supply
 
@@ -113,6 +136,12 @@ tower is extended.
 
 **The honest statement.** In the density as displayed, the corner has nine carriers and not twelve. The three
 neutrinos are the exception, and the exception is traced to the one mass the minimal content does not supply.
+
+**What would move the count.** Three things, and each is a measurement rather than an argument. A confirmed
+neutrino mass moves the domain from nine to twelve. A confirmed sterile neutrino adds a carrier that fails the charge
+test. A fourth generation would add three or four more. The count is therefore an experimental quantity in the sense
+that its value depends on what the content turns out to be, and a fixed number of nine is a statement about the
+minimal content and not about the world.
 
 ## The Count with the Tower
 
@@ -144,6 +173,12 @@ unobservable. The domain statement and the observability statement are different
 is the only place in the corpus where a single dimension-five operator changes a corner's domain, and it is why the
 neutrino is the article's subject.
 
+**Three checks.** The first is the value: the half reproduces the measured $2P$ splitting of hydrogen, so the
+coefficient is not in doubt. The second is the domain: the corner is undefined for a massless carrier, and the
+statement is falsifiable by finding a massless charged fermion, which no experiment has. The third is the count: the
+nine agrees with the corpus's phrase "nine massive species", and the phrase and the table are the same statement in
+two languages.
+
 ## The Refusal
 
 The corner refuses three temptations.
@@ -159,6 +194,12 @@ input. The corner's domain follows the tower, not the parameter list.
 
 **What remains.** Nine carriers have the half; three do not; the three are the ones whose mass the minimal content
 does not supply. That is a statement about the density, and it is the article's whole content.
+
+**What the article refuses to call a failure.** The neutrino is not a gap in the theory. It is a carrier for which
+the corner has no value, and the absence has a cause: the mass that would give it a frame is supplied by a
+dimension-five operator that the minimal content does not have. Calling that a failure of the composite corner would
+be like calling the absence of a rest frame for the photon a failure of special relativity. The domain is part of the
+statement, and an article that states a coefficient without its domain has stated half of it.
 
 ## What This Article Adds
 

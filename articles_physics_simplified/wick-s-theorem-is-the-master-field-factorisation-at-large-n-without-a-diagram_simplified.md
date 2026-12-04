@@ -53,6 +53,21 @@ In QCD the master field is the $N\to\infty$ saddle: one configuration reproducin
 
 The identity holds at every $N_c$. The corner supplies the *name* — "large-$N$ factorisation" — and not the result. That is a different relation between corner and result from every other article in the series, and it is why this one is the element-to-fluid article.
 
+### 7. The series has two terms, and the second one is known
+
+With $\mathcal O=\sum_i\bar q_iq_i$ and $\langle\bar q_iq_j\rangle=\delta_{ij}G$,
+
+$$
+\langle\mathcal O\mathcal O\rangle=N_c^{2}G^{2}\mp N_cG^{2}
+=N_c^{2}G^{2}\left(1\mp\frac{1}{N_c}\right).
+$$
+
+The first term is disconnected and the second connected, so the connected piece is $O(N_c)$ and the relative size is
+$1/N_c=0.333$. Factorisation is asymptotic in the free theory too, with a coefficient that is exactly known.
+
+What differs from QCD is the length of the series: here it stops at the second term, because a Gaussian has no
+vertices to build a third. The free energy is separately exact, $F=N_cF_1$, with no correction at all.
+
 ## What the Article Does Not Claim
 
 - It does not claim QCD's factorisation is exact; there it is asymptotic.

@@ -65,6 +65,13 @@ the commutator, and the commutator is the field strength. There is no other sour
 antisymmetrisation of $\gamma^\mu\gamma^\nu$, which is the only Lorentz-invariant way to pair the indices. The
 coefficient of the spin coupling is therefore fixed once the Dirac equation is fixed.
 
+**Why the square is not the same equation twice.** The product
+$(i\not D+m)(i\not D-m)$ vanishes if either factor does, and the two factors are the particle and antiparticle
+branches. In a free theory the two branches have the same dispersion relation, $p^{2}=m^{2}$, and the square is
+degenerate. The field strength lifts the degeneracy: the commutator term adds $+e\sigma^{\mu\nu}F_{\mu\nu}/2$ to one
+branch and the same term with the opposite sign to the other, because the charge enters the covariant derivative with
+opposite sign. The two forms in the next section are that statement written in two-component language.
+
 ## The Two Forms
 
 The double cut is the projection onto two-component spinors, and it can be done in two orders. The two orders give
@@ -115,6 +122,23 @@ evidence that it is not a convention.
 $\tfrac12+0.00116$. The half is the $g=2$ part; the anomaly is the loop correction to it. The two are separate
 numbers, and the half is the larger.
 
+**The explicit coefficient.** Writing the spin–orbit term as
+$-(e/2m^{2})(1/r)(dV/dr)\mathbf S\cdot\mathbf L$, and using $g=2$ so that $\mathbf S=\boldsymbol\sigma/2$, the
+coefficient of $\mathbf S\cdot\mathbf L$ is
+
+$$
+\frac{1}{2m^{2}}\frac{1}{r}\frac{dV}{dr}\times\frac{g-1}{2}\Big|_{g=2}=\frac{1}{4m^{2}}\frac{1}{r}\frac{dV}{dr}.
+$$
+
+The $\tfrac12$ is visible twice: once as the $\tfrac12$ in $(g-1)/2$ and once as the $\tfrac12$ in $\mathbf S$ for a
+spin-one-half carrier. A reader who counts only one of them gets a coefficient twice too large. That double counting
+is the commonest error with this term, and it is why the article prints the coefficient in one place and refers to
+it.
+
+**The magnitude in hydrogen.** With $V=-Z\alpha/r$ the coefficient gives a $2P$ splitting of
+$\alpha^{4}m_ec^{2}/32$, which is $4.5\times10^{-5}$ eV, or $10.9$ GHz. That is the number the next section compares
+with the measurement, and it is the corner's remainder for a spin-one-half carrier in a Coulomb field.
+
 ## The Measurement
 
 The half is measurable because the spin–orbit term splits levels.
@@ -140,6 +164,12 @@ The table's first row is the convention a careless reduction would produce. The 
 alone. The half changes the predicted splitting by a factor of two, and the splitting is measured. A convention
 cannot do that.
 
+**Why the antiparticle form is not $m\to-m$.** Changing the sign of the mass in the particle equation changes the
+dispersion relation, so it does not give the antiparticle. The correct statement is that the two forms differ by the
+sign of the charge and the sign of the spin term together, which is charge conjugation. A positron in the same
+external potential therefore has a spin–orbit term of the same magnitude and the appropriate sign, and positronium's
+fine structure matches hydrogen's. The symmetry is a symmetry of the pair of forms, not of either form alone.
+
 ## The Non-Commutation
 
 The half is a consequence of non-commutation, and the non-commutation is worth stating as the article's mechanism.
@@ -157,6 +187,13 @@ identical and the half would be absent.
 
 **What the density supplies.** The density supplies $F_{\mu\nu}$ and the Dirac structure. It does not supply the
 half as a parameter; the half is computed from them. The measurement confirms the computation.
+
+**What a deviation from the half would look like.** Three numbers are worth comparing. With the coefficient
+at $\tfrac12$ the $2P$ splitting is $10.9$ GHz, which is the measured value. With the coefficient at $1$ —
+spin precession without the Thomas half, $g-1=1$ — it is $21.8$ GHz, exactly twice, and the measurement
+excludes it at once. With the coefficient at $(g-2)/2=1.16\times10^{-3}$ it would be $25$ MHz, a factor
+$4.3\times10^{2}$ too small. The measurement also resolves the anomaly's own contribution,
+$10.9\ \mathrm{GHz}\times1.16\times10^{-3}=12.6$ MHz, so the same line fixes the half and measures $\alpha$.
 
 ## The Refusal
 

@@ -143,6 +143,39 @@ halved the content.
 fields, not on Schrödinger fields. That is the article's application to the plan: the corner's object is the
 four-component one, and every statement about the corner's spin content has to be made there.
 
+## The Field Equation
+
+The Lévy-Leblond equation is the Galilean limit taken at the level of the equation rather than at the level of a
+dispersion relation, and the difference matters for the component count.
+
+**The group contraction.** The Galilei group is the $c\to\infty$ contraction of the Poincaré group. In the contraction
+the mass stops being a Casimir of the algebra built from momenta and becomes a *central charge*: the bracket
+$[K_{i},P_{j}]=iM\delta_{ij}$ survives while the rotations and translations do not change. Every Galilean field
+therefore carries a label $m$ that no Galilean transformation can change, and the label is exactly what a boost's
+phase depends on.
+
+**The superselection rule.** A boost of velocity $\mathbf u$ multiplies a wave function by
+$\exp(i(m\mathbf u\cdot\mathbf x-\tfrac12mu^{2}t)/\hbar)$. Because the phase depends on $m$, a superposition of two
+masses is not invariant under boosts: the relative phase is not a global phase. That is Bargmann's superselection
+rule, and it is a statement the relativistic theory does not make. The corner therefore does not merely change the
+equation; it adds a selection rule.
+
+**The equation.** Lévy–Leblond's equation is first order in $\partial_{t}$ and first order in $\partial_{i}$, has four
+components, and is Galilean covariant. Eliminating the two small components with
+$\chi=(\boldsymbol\sigma\cdot\nabla/2m)\varphi$ leaves the two-component Schrödinger equation. The elimination is
+algebraic and exact, and the ratio of the components is the corner's own small parameter,
+$\chi/\varphi\sim v/(2c)=9.9\times10^{-4}$ for the electron at $1$ eV.
+
+**Why Schrödinger is not the limit.** The limit of the *equation* is four-component; the limit of the *solution
+space* after elimination is two-component. The two statements differ by the elimination, which is a choice of
+variables and not a physical truncation. That is the factor of two in component count the article's claim rests on,
+and it is why a spin-$\tfrac12$ carrier's non-relativistic limit is not Schrödinger's equation.
+
+**What the equation refuses.** A spinless carrier. The four-component structure is forced by the first-order
+structure, and the first-order structure is what the spin needs; a two-component first-order equation in three
+dimensions does not exist for a nontrivial representation. The corner keeps the spin and drops only the
+antiparticles, which is the content of the next section.
+
 ## Checks
 
 1. The component count. Dirac $4$, Lévy–Leblond $4$, Schrödinger $2$; the factor between the last two is $2$.
@@ -179,6 +212,9 @@ count is part of its identity.
 | $E$ | the energy with the rest energy removed |
 | $\mathcal L_{\mathrm{Sch}}$ | the reduced Schrödinger Lagrangian |
 | $\mathcal L_{\mathrm{LL}}$ | its four-component Lévy–Leblond lift |
+| $\varphi$, $\chi$ | the large and small two-component pieces |
+| $K_{i}$ | the Galilean boost generator |
+| $M$ | the mass, a central charge of the Galilean algebra |
 
 ## Further Reading
 
@@ -187,3 +223,4 @@ count is part of its identity.
 - [Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html). The unreduced tower.
 - [The Klein–Gordon Equation in the Non-Quantum Limit](../articles_physics/the-klein-gordon-equation-in-the-non-quantum-limit.html). The scalar's one-component contrast.
 - [The Nine Masses and the One Ratio: Which Carrier Obeys the Corner](../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html). Which of the twelve obey.
+- [The Lagrangian and the Schrödinger Equation in the Non-Quantum Limit](../articles_physics/the-lagrangian-and-the-schrodinger-equation-in-the-non-quantum-limit.html). The two-component equation the elimination produces.

@@ -25,17 +25,18 @@ The corner sends $h/2\pi\to0$ once. The Gaussian determinant is one object, and 
 
 ### 2. The two rates
 
-$$
-\frac{\alpha_s}{\pi}=\frac{0.1179}{\pi}=3.75\times10^{-2},
-\qquad
-\frac{\alpha}{\pi}=\frac{0.007297}{\pi}=2.32\times10^{-3}.
-$$
+$$ \frac{\alpha_s}{\pi}=\frac{0.1179}{\pi}=3.75\times10^{-2}, \qquad
+\frac{\alpha}{\pi}=\frac{0.007297}{\pi}=2.32\times10^{-3}. $$ The two rates differ by the group factor
+$C_F=4/3$ and by the charge, so the ratio $16.2$ is a statement about the representation the relic is
+attached to, not about how well either is measured.
 
 The first is read at the $Z$ mass, the second at zero momentum, and the ratio is $16.2$. Each number is a rate at which the expansion approaches the same endpoint.
 
 ### 3. Errors add as squares
 
-The two couplings are independent coordinates, so the truncation error is
+The two couplings are independent coordinates, so the truncation error is Because the budgets add as
+squares, the smaller relic can never be recovered from the sum: it moves the total by $1/(16.2)^{2}$, which
+is four parts in a thousand of the larger one.
 
 $$
 \delta=\sqrt{\left(c_s\frac{\alpha_s}{\pi}\right)^{2}+\left(c_e\frac{\alpha}{\pi}\right)^{2}}.
@@ -54,7 +55,12 @@ The table is the whole budget: three rows, two independent remainders, and a tot
 
 ### 5. Precision does not transfer
 
-A decade of improvement in the electromagnetic term brings it to $2.32\times10^{-4}$ and the total to $3.754\times10^{-2}$: a $0.16\%$ change. The strong term is untouched because it is a different coupling at a different scale, and the limit of infinite electromagnetic precision is a budget that is entirely strong.
+A decade of improvement in the electromagnetic term brings it to $2.32\times10^{-4}$ and the total to
+$3.754\times10^{-2}$: a $0.16\%$ change. The strong term is untouched because it is a different coupling at
+a different scale, and the limit of infinite electromagnetic precision is a budget that is entirely strong.
+Precision transfers only when the same loop carries both relics at the same scale; at the $Z$ the
+electromagnetic relic is $2.32\times10^{-3}$ and at $1$ GeV the strong one has grown to about $0.1$, so the
+ratio is a function of the scale rather than a constant of the pair.
 
 ### 6. The refusals
 

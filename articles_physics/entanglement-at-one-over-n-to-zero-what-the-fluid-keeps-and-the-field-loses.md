@@ -49,6 +49,14 @@ terms of a derivative expansion.
 **What the corner asserts.** It asserts that at leading order every observable is a functional of the five
 variables. That is a statement about the description, not about the state.
 
+**Two suppressions, not one.** The large-$N$ limit suppresses the field's fluctuations by $1/\sqrt N$ in
+amplitude, and the derivative expansion suppresses gradients by the wavelength over the variation scale.
+They are independent. The quantum potential of a state of width $\sigma$ is $\hbar^{2}/(2m\sigma^{2})$ ,
+which is of the order of the kinetic energy at the uncertainty limit and small against the rest energy by
+$(\lambda_C/\sigma)^{2}$ . So the fluid description is the leading term in two expansions at once, with two
+different parameters, and an article that called them one parameter would be trading a coincidence of
+smallness for a derivation.
+
 ## What Is Deleted
 
 The quantum potential is the clearest name for what the projection removes.
@@ -66,6 +74,13 @@ is the entire entanglement of the field.
 **Why it is called non-local.** The term involves second derivatives of $\sqrt n$, so it depends on the amplitude in
 a neighbourhood. A local functional of $n$ and $\mathbf u$ cannot reproduce it.
 
+**The state the fluid cannot write.** Take two modes in a squeezed vacuum with squeezing parameter $r$. The
+correlations are in the combinations $x_1-x_2$ and $p_1+p_2$, whose variances are $e^{-2r}$ in units of the vacuum
+variance. At $r=2$ that is $0.018$, a factor of fifty-five below the vacuum, and it is the clearest laboratory object
+that no local density can describe: each mode alone is thermal, and the correlation is entirely between them. The
+fluid's five variables at each point cannot express a correlation between two points that leaves each point's own
+density unchanged. The state is not merely hard for the fluid; it is outside the fluid's vocabulary.
+
 ## Which Correlations Survive
 
 The fluid keeps the correlations that are functionals of the five variables, and deletes the rest.
@@ -81,6 +96,13 @@ gradient and loses the function, and the function is where the non-local correla
 
 **The honest statement.** The corner deletes the correlations that require more than the local density. It does not
 argue that they are small; it argues that they are not in the description.
+
+**Counting what is lost.** For the same squeezed state the entanglement entropy of one mode is
+$S=\cosh^{2}r\ln\cosh^{2}r-\sinh^{2}r\ln\sinh^{2}r$, which at $r=1$ is $1.6$ nats, or $2.3$ bits. That is the amount
+of information about one mode that is stored entirely in its correlation with the other, and it is exactly the
+information the fluid's description cannot hold. The Boltzmann functional of the marginal density is finite and
+positive, but it counts a different thing: the spread of the marginal, not its entanglement with anything else. Two
+numbers, both called entropy, and only one of them is deleted by the projection.
 
 ## The Entropy
 
@@ -105,6 +127,14 @@ difference is the corner's deletion, measured in bits.
 | field | infinitely many | von Neumann | retained |
 | fluid | $5$ per point | Boltzmann | deleted |
 | fluid at $1/N\to0$ | $5$ per point | Boltzmann | deleted at leading order |
+
+**The projection is exact; the deletion is not.** The Madelung rewriting is an identity: every solution of the
+Schrodinger equation is a solution of the fluid equations with the quantum potential included. Nothing is
+approximated by writing the field in terms of $n$ and $\theta$. What the corner does is drop $Q$, and that is where
+the physics changes. The distinction matters because it locates the approximation: the five variables are not a
+truncated description of the state, they are a complete rewriting of it, and the corner is the statement that the term
+coupling them to the non-local information is negligible. An article that said the fluid cannot represent
+entanglement would be wrong; the fluid represents it through $Q$, and the corner drops the term that carries it.
 
 ## The Quantum Potential in Numbers
 
@@ -159,6 +189,12 @@ are a choice, and the choice determines what can be asked.
 
 **What remains.** Five variables, one Boltzmann functional, and a deletion of everything that is not a local function
 of them. That is the informational content of the corner.
+
+**What would tell the two descriptions apart.** A measurement of a Bell inequality on two separated regions of the
+field cannot be reproduced by any assignment of local five-variable data, by construction. That is the sharpest test
+the article can name: the fluid's predictions and the field's differ most where the correlation is purely non-local,
+and the squeezed vacuum is the cheapest place to look. A fluid description that reproduced the fringe visibility of
+such a state would have to have kept $Q$, and then it would not be the corner's description.
 
 ## What This Article Adds
 

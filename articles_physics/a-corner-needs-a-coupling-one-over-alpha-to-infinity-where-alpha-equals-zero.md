@@ -147,6 +147,41 @@ the diagram count, and it is why the corner is undefinable rather than merely di
 statement about the definition of the solution set. The layer's solutions are the free ones because its equations
 are the free ones.
 
+## The Density and the Action from the Force
+
+The corner needs a seat, and the seat is the vertex. The layer's twenty-nine rows have none, which is the shortest
+proof that the corner is absent from the definition.
+
+**Where a coupling sits.** In the display a coupling multiplies a vertex: $g$ multiplies the three-gluon and
+quark-gluon vertices, $e$ the fermion-photon vertex, $y_f$ the Yukawa vertex, $\lambda$ the quartic. None of them
+multiplies a kinetic or a mass term, so a coupling's only seat is a term with three or more fields.
+
+**The layer's seat is empty.** Every row of the twenty-nine is quadratic in the fields, and a quadratic term's
+coefficient is a mass or a normalisation and not a coupling. So every coupling's seat is empty at once, and the ray
+does not have to be applied to each of them separately: it is applied to the *kind of term* a coupling needs.
+
+| display coupling | its seat | the layer |
+|---|---|---|
+| $g_s$ | the three-gluon and quark-gluon vertices | no vertex |
+| $g$ | the $WW\gamma$ and fermion-$W$ vertices | no vertex |
+| $g_{\mathrm Y}$ | the hypercharge vertices | no vertex |
+| $y_f$ | the Yukawa vertex | no vertex |
+| $\varpi$ | the quartic $h^{4}$ | no vertex |
+
+**Why that matters for the corner.** The strong-coupling corner is $1/\alpha\to0$, and $\alpha$ is the coefficient of
+a vertex. With no vertex there is no coefficient to invert, which is why the corner is undefinable rather than
+merely unreached. The argument is structural: it does not depend on the value zero, only on the absence of the kind
+of term that could carry a value.
+
+**The one coefficient the layer does have.** A mass is a coefficient of a quadratic term, and a mass can be made
+large or small. So the layer admits mass corners — the heavy-quark limit, the massless limit — and refuses coupling
+corners. That asymmetry is the article's cleanest summary: the layer has ten parameters and all of them sit on
+two-field terms, so every corner that needs a three-field term is outside its reach.
+
+**What the density refuses.** A coupling at all. Not a small one: any one. A reader who asks what the layer's $g$ is
+has asked for a coefficient of a term the density does not contain, and the answer "zero" is a courtesy rather than a
+description.
+
 ## Checks
 
 1. The electromagnetic value. $1/\alpha=137.036$, so $\alpha=7.297\times10^{-3}$.
@@ -177,6 +212,9 @@ sector, undefinable here.
 | $\alpha_s$ | the strong coupling, $0.1181$ at $M_Z$ |
 | $M_{\mathrm{VR}}$ | the scale above which the primordial phase's first form is stated |
 | $53$ | the display's vertex count, zero here |
+| $\varpi$ | the quartic self-coupling, zero here |
+| seat | the vertex a coupling would multiply |
+| mass corner | a limit taken on a quadratic coefficient, which the layer does admit |
 
 ## Further Reading
 
@@ -185,3 +223,4 @@ sector, undefinable here.
 - [Four Corners on Four Coordinates: The Only Category Without a Composite](../articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html). The count this article explains from the coupling side.
 - [The Zero Coefficient: Why the Free Layer Has No Beta Function](../articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html). The absent path in coupling space.
 - [Decoupling Without a Distance: The Corner That Became the Premise](../articles_physics/decoupling-without-a-distance-the-corner-that-became-the-premise.html). The other corner that is a definition.
+- [A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$](../articles_physics/a-bound-is-not-an-error-bar-the-weight-above-strong-coupling.html). The strong sector's version of the same corner.

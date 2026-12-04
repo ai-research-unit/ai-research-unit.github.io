@@ -149,6 +149,46 @@ one. This corner deletes a *part of a correlator* and leaves the correlator's ot
 be stated without touching a single row, and why it is the corner a reader is most likely to mistake for a
 truncation: the object that disappears is not small, it is absent from the algebra.
 
+## Origin of the Model
+
+The corner's origin is the correspondence principle, stated as a dimension count rather than as a slogan.
+
+**The count per mode.** A single bosonic mode's quantum state space is the Fock space, of countably infinite
+dimension; its classical state space is the phase plane, of dimension two. The corner replaces the first by the
+second, and the replacement is exact:
+
+$$
+\operatorname{span}\{|0\rangle,|1\rangle,|2\rangle,\dots\}\ \longrightarrow\ \mathbb{R}^{2}=\{(q,p)\},
+\qquad
+\infty\ \longrightarrow\ 2 .
+$$
+
+Nothing is truncated. The Fock space's basis is infinite, but every state in it is a superposition of two coherent
+labels, and the labels are what the corner keeps. That is why the corner is called a collapse of the Fock space and
+not a truncation of it: no basis vector is discarded, and the object that remains is not a subspace.
+
+**Ehrenfest, exactly.** For a free field the expectation values obey the classical equations with no correction term,
+
+$$
+\frac{\mathrm d}{\mathrm dt}\langle q\rangle=\frac{\langle p\rangle}{m},\qquad
+\frac{\mathrm d}{\mathrm dt}\langle p\rangle=-m\omega^{2}\langle q\rangle ,
+$$
+
+and the only thing a general state adds is a spread about the mean. The corner's $c$-number amplitudes are that
+mean, taken as the state. In an interacting theory the same two equations carry a force term and a correction, and
+the correction is where the corner's error would live; here it is absent because there is no force to average.
+
+**The number operator.** $[N,a]=-a$ and $[N,a^{\dagger}]=a^{\dagger}$ belong to the algebra and survive the corner
+untouched. What vanishes is the commutator of $N$ with a *bilinear*, because a bilinear is what builds a transition
+amplitude. That is why the collapse is visible in the two-point function and not in the algebra: the algebra keeps
+its shape and loses its matrix elements.
+
+**The one history.** A history is a trajectory in the phase plane; a superposition is a distribution over such
+trajectories. The corner keeps the first and drops the second, and the dropping is not a measurement. It is a
+restriction of the state space, and it applies to every state at once. That is the precise contrast with collapse in
+the measurement sense, which picks one history out of a superposition the theory still carries — a distinction the
+boxed equation of the introduction makes in the language of the two-point function.
+
 ## Checks
 
 1. The commutator. $[a_p,a_q^{\dagger}]=\hbar(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q)$, so the mode algebra is
@@ -186,6 +226,9 @@ gone with the algebra.
 | $[\phi,\phi]$ | the commutator function, the antisymmetric part |
 | $\{\phi,\phi\}$ | the Hadamard function, the symmetric part |
 | $G(x-y)$ | the classical Green's function |
+| $N$ | the number operator |
+| $a$, $a^{\dagger}$ | the annihilation and creation operators of one mode |
+| $(q,p)$ | the classical phase-plane coordinates of one mode |
 
 ## Further Reading
 
@@ -194,3 +237,4 @@ gone with the algebra.
 - [The Chain of the Free Layer: The Gaussian Functional and the Four Propagators](../articles_physics/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html). The inverses that survive.
 - [The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section](../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html). Why the numerator is absent.
 - [The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields](../articles_physics/the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields.html). The companion article, on what the corner cannot remove.
+- [The Empty Diagram: The Free $S$-Matrix and Why There Is No Cross Section](../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html). The amplitude the antisymmetric part would have supplied.

@@ -138,6 +138,41 @@ corner alone has a restricted domain.
 $N=1$. Again a trivial value, not an undefined one. The pattern holds: only the short-wavelength coordinate needs a
 mass to exist.
 
+## The Chain
+
+The corner's coordinate is a ratio, and a ratio needs two lengths. The apparatus supplies one; the chain decides
+whether the carrier supplies the other.
+
+**Where a length comes from.** The propagator of a massive carrier is
+
+$$
+\Delta(k)=\frac{1}{k^{2}+m^{2}}\quad\text{(Euclidean)},
+$$
+
+and the mass is the only dimensionful parameter in it. Fourier transforming gives a fall-off
+$e^{-m|\mathbf x|}/|\mathbf x|$, whose range is $1/m$: the carrier's Compton length. A massless carrier's propagator
+is $1/k^{2}$, which is homogeneous of degree $-2$ and has no scale at all. Fourier transforming it gives
+$1/(4\pi^{2}|\mathbf x|^{2})$, a power with no length in it.
+
+**The count.** Sixteen carriers have a mass in their propagator: the three massive vectors, the twelve fermions and the
+scalar. Nine do not: the photon and the eight gluons. The corner's domain is therefore $16$ of $25$, and the
+complement is exactly the set of carriers whose propagator is scale invariant.
+
+**The symmetry statement of the same fact.** A theory of massless carriers only is conformally invariant, and a
+conformal theory has no preferred length by construction: any length can be scaled away. That is the same statement
+as the propagator's homogeneity, read as a symmetry rather than as a Fourier transform. It is also why the massless
+limit's article can discuss the layer's scale invariance without ever meeting the corner: the two statements are one.
+
+**The apparatus's length is not enough.** A ratio needs two lengths of the *same kind*, and the apparatus's $L$ and
+the carrier's $\lambda_m$ are of the same kind only if both are wavelengths. $L$ is a length of the arena; $\lambda_m$
+is a length of the carrier. Dividing an arena length by a carrier length is exactly what the coordinate does, and
+with no carrier length there is nothing to divide.
+
+**What the chain refuses.** A ray limit for a massless carrier. A ray is the $\varepsilon\to0$ limit of a wave, and a
+wave with no wavelength has no such limit; the geometric-optics limit of a scale-invariant field is the field itself,
+unchanged. That is the precise sense in which the corner cannot be *stated* for the nine: not that it is hard, but
+that its coordinate does not exist.
+
 ## Checks
 
 1. The electron. $\lambda_e=3.862\times10^{-13}$ m gives
@@ -171,6 +206,9 @@ expansion parameter is the apparatus's, not the layer's.
 | $L$ | the apparatus's length |
 | $m$ | the carrier mass, absent for the nine massless vectors |
 | $\phi,A,S$ | the field, its envelope and its phase |
+| $\Delta(k)$ | the propagator of one carrier |
+| $16$ of $25$ | the carriers that carry a mass and so a length |
+| $9$ | the photon and the eight gluons |
 
 ## Further Reading
 
@@ -179,3 +217,4 @@ expansion parameter is the apparatus's, not the layer's.
 - [The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory](../articles_physics/the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory.html). The other corner that turns on the same length.
 - [The Photon as the Unbroken Mixture: One Null Direction, Three Parents](../articles_physics/the-photon-as-the-unbroken-mixture.html). The massless carrier's content.
 - [The Free Components: Maxwell, Proca, Dirac and Klein–Gordon](../articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html). The four leaves, two of which have a mass.
+- [Conformal Invariance and the Massless Limit in Biquaternionic Form](../articles_physics/conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html). The symmetry statement of the missing length.

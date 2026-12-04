@@ -46,6 +46,13 @@ limit is a function of $\lambda$ and the other parameters.
 **Why the order matters.** If the limit were taken before the sum, the index would still be there and the result
 would depend on it. The sum removes the index, and the limit then acts on a colourless number.
 
+**Why the coupling is held fixed as $\lambda$ and not as $g_s$.** A planar diagram with $L$ loops and no quark loop
+carries $N^{2}(g_s^{2}N)^{L}$. If $N$ grows at fixed $g_s$, the second factor grows without bound and every order
+contributes equally; the limit is then a strongly coupled theory with no expansion at all. Holding $\lambda=g_s^{2}N$
+fixed makes each loop cost the same $\lambda$ and leaves $N$ as the only large number, so the expansion is in $1/N$
+with $\lambda$ as its coupling. That is 't Hooft's observation, and it is the reason the limit exists as a limit
+rather than as a divergence.
+
 ## Singlet Observables
 
 The corner is defined on singlets, and the restriction is not a technicality.
@@ -61,6 +68,13 @@ large-$N$ limit is not the fluid's potential; the fluid describes the singlet se
 
 **The consequence.** The corner's domain is the singlet sector, and the colour index is summed on the way in. That
 is why it never appears on the way out.
+
+**Where $N$ appears as a number rather than an index.** The cleanest example is the ratio of hadronic to muonic
+cross sections in electron–positron annihilation, $R=N_c\sum_f Q_f^{2}$. Above the bottom threshold the sum of squared
+charges is $11/9$, so $R=11N_c/9$, which is $3.67$ for $N_c=3$ and is measured at that value. The index has become a
+multiplicative number, and the number is what the fluid's normalisation absorbs. A reader who wants to know what
+"forgetting the index" means in practice can look at $R$: the colour sum is a factor in front of a colourless
+function.
 
 ## The Fluid's Variables
 
@@ -111,6 +125,12 @@ become a power of $N$, which the normalisation absorbs.
 **The consequence for the fluid.** The fluid's variables are the leading colour factor's coefficients, and the
 coefficients are colourless. The algebra has turned the index into a number.
 
+**The size of what is dropped.** Non-planar diagrams are suppressed by $1/N^{2}$, and the leading correction to a
+singlet observable is $1/N$. For $N=3$ that is $33\%$: not a small correction, and the reason the corpus calls the
+$1/N$ expansion a warning rather than an error bar. Meson widths scale as $1/N$, so the same $33\%$ appears in the
+width-to-mass ratio, which the corpus already quotes at $2.7\times10^{-2}$ for the $Z$ and would quote at order $1/3$
+for a large-$N$ meson. The dropped terms are not a formality.
+
 ## Questions the Corner Cannot Answer
 
 The corner's silence on the index is a real limitation, and the article should name it.
@@ -146,6 +166,13 @@ the exactness of the leading term, not of the theory.
 **The table's moral.** The fluid is a leading-order description, and the colour index is a subleading effect. The
 corner forgets the index because the index is $1/N$-suppressed in every singlet observable.
 
+**Where the index comes back.** It comes back wherever the description is coupled to something coloured: a heavy
+quark in the fluid, a Wilson loop, a colour-octet source. None of those is a singlet observable, and each is outside
+the corner's domain. The index also comes back in the deconfinement transition, where the relevant order parameter is
+a colour-singlet Polyakov loop and the colour structure is what makes the transition a transition. The corner's
+silence is therefore a statement about its domain, not about the theory: the theory has the index, the fluid has
+summed it away.
+
 ## The Refusal
 
 The corner refuses three questions.
@@ -159,6 +186,13 @@ the corrections.
 
 **What remains.** One density, one velocity, one energy density, and a colour index that was summed before the limit
 was taken. That is the fluid's content.
+
+**A check the count passes.** Three independent numbers see the same index: the ratio $R=3.67$, the $\pi^0\to\gamma\gamma$
+rate, which goes as $N_c^{2}$ through the anomaly, and the $Z$ width's hadronic branching, which counts three
+neutrino species and three colours. All three are singlet observables, all three give $N_c=3$, and all three are
+computed by summing the index before comparing. That is what the article means by the order of operations being
+physics and not bookkeeping: the same sum is performed in three different processes, and it produces the same number
+each time.
 
 ## What This Article Adds
 

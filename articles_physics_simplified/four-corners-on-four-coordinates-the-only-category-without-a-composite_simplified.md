@@ -57,6 +57,17 @@ fails to commute.
 The layer cannot exhibit order-dependence. Its cards are four independent limits, and it has no card to show what
 the display shows with the Thomas half.
 
+### 7. A commutator needs a trajectory with a second derivative
+
+Order-dependence is a property of paths: two limits fail to commute when the path curves between them, so the excess
+corner is a commutator evaluated on a trajectory with nonzero curvature. The layer's trajectories are
+$\mathbf x=\mathbf v t+\mathbf x_0$, whose second derivative is zero, so all six commutators of the six coordinate
+pairs vanish.
+
+The count is therefore four on four: four coordinates, four corners, no composite. The layer's trajectory does supply
+a clock, $\tau=t/\gamma$, but a clock without curvature cannot order two limits differently. And none of the four
+printed numbers — $0$, $v^{2}/4$, $6.1\times10^{-12}$, $0.333$ — is a rotation angle.
+
 ## What the Article Does Not Claim
 
 - It does not claim the layer is simpler in content; it is simpler in corner structure.

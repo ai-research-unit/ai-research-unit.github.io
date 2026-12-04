@@ -59,6 +59,20 @@ The density has no row that couples a carrier to a background, so the equation o
 acceleration is zero by the equation, not by a cancellation. Of the fifty-three vertices the ray deleted, every one
 was a candidate for producing an acceleration.
 
+### 7. The half is the first commutator of BCH
+
+$$
+e^{A}e^{B}=\exp\!\left(A+B+\tfrac12[A,B]+\cdots\right),
+$$
+
+and the composite corner's $\tfrac12$ is that coefficient. The two generators that fail to commute are a boost $K$
+and the boost the velocity has turned into, $\dot K\propto a$; the commutator is a rotation about
+$\hat{\mathbf v}\times\mathbf a$.
+
+With no force there is no acceleration, so $\dot K=0$, the commutator vanishes and the series is $A+B$ exactly. For
+two small boosts at right angles, $\Omega\approx\tfrac12\theta_1\theta_2$ is $0.29°$ at $\theta=0.1$; the layer's
+value is zero. A composite corner needs two limits that fail to commute, so the count stays four on four.
+
 ## What the Article Does Not Claim
 
 - It does not claim Thomas precession is wrong; it claims it needs an acceleration.

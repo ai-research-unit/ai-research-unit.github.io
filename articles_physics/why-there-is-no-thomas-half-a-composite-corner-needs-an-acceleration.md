@@ -148,6 +148,41 @@ degenerate, and a degenerate composite is an intersection.
 
 The last row is the article's result, and it is a counting result rather than an approximation.
 
+## Origin of the Model
+
+The composite corner's origin is the Baker–Campbell–Hausdorff series, and the series' first commutator is the number
+the corner is named for.
+
+**The BCH series.** Two exponentials compose by
+
+$$
+e^{A}e^{B}=\exp\!\left(A+B+\tfrac12[A,B]+\tfrac1{12}[A,[A,B]]-\tfrac1{12}[B,[A,B]]+\cdots\right),
+$$
+
+and the corner's $\tfrac12$ is the coefficient of the first commutator. Everything the composite corner says is a
+statement about that commutator: it is nonzero, it is of the same order as the terms it corrects, and it is what makes
+the two limits not commute.
+
+**Which commutator.** The two exponentials that fail to commute are a boost $K$ and a boost along a direction the
+velocity has turned into. The turn is supplied by an acceleration, so the second generator is
+$\dot K\propto a$. The commutator is then $[K,\dot K]$, and it is a rotation about $\hat{\mathbf v}\times\mathbf a$.
+With no force there is no acceleration, $\dot K=0$, the commutator vanishes, and the BCH series is $A+B$ exactly.
+
+**The size.** For two small boosts of rapidities $\theta_1,\theta_2$ at angle $\phi$ the rotation angle is
+$\Omega\approx\tfrac12\theta_1\theta_2\sin\phi$. At $\theta_1=\theta_2=0.1$ and $\phi=\pi/2$ this is
+$\Omega=5.0\times10^{-3}$ rad $=0.29°$. The layer's value is zero, and the gap is the whole content of the missing
+half.
+
+**Why the count of corners is what it is.** Each coordinate of the display's six supplies one corner, and the
+seventh is the composite of two of them — the one that exists only because the two limits do not commute. The layer's
+four coordinates supply four corners and no composite, because the quantity that would make two of them fail to
+commute, an acceleration, is absent from every trajectory. The arithmetic of the corner count is therefore the
+arithmetic of the commutators, and the layer's commutator is zero.
+
+**What the origin refuses.** A corner that is composite in name only. A composite corner must be built from two
+limits that fail to commute; if they commute, the composite is one of the two and the count does not increase. The
+layer's count is four on four for that reason and not for a reason of taste.
+
 ## Checks
 
 1. The commutator. $[K_i,K_j]=-i\epsilon_{ijk}J_k$, so two non-collinear boosts close onto a rotation.
@@ -178,6 +213,9 @@ acceleration it multiplies is absent.
 | $\mathbf v$ | the velocity |
 | $\Omega$ | the Wigner or Thomas rotation angle |
 | $\theta$ | rapidity |
+| $K$ | the boost generator |
+| $\dot K$ | its rate of change, proportional to the acceleration |
+| $[K,\dot K]$ | the commutator that is the rotation |
 
 ## Further Reading
 
@@ -186,3 +224,4 @@ acceleration it multiplies is absent.
 - [The Force-Free Trajectory: The Guidance Equation With No Connection](../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html). The straight line.
 - [Four Corners on Four Coordinates: The Only Category Without a Composite](../articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html). The count this article explains.
 - [The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation in Biquaternionic Form](../articles_physics/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The equation with the $\tfrac12$ in it.
+- [The Wigner Rotation and the Information Content of a Boost](../articles_physics/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html). The same commutator without the acceleration.

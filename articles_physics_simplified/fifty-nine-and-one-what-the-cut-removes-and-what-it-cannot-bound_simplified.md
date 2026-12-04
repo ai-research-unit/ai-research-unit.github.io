@@ -21,7 +21,10 @@ $$
 
 ### 1. The tower has no last row
 
-Dimension four is the density, with forty-nine rows. Dimension five is one operator. Dimension six is fifty-nine. Dimension seven and above exist and are not counted. The list stops where the counting stops, not where the tower stops.
+Dimension four is the density, with forty-nine rows. Dimension five is one operator. Dimension six is
+fifty-nine. Dimension seven and above exist and are not counted. The list stops where the counting stops,
+not where the tower stops. The tower is an expansion in inverse powers of a scale, not in a coupling, so
+each new floor costs another power of $E/\Lambda$ and no small parameter can resum it.
 
 ### 2. The one is the neutrino mass
 
@@ -29,7 +32,10 @@ The dimension-five operator is $(L^{\dagger}\tilde H)(\tilde H^{\dagger}L)/\Lamb
 
 ### 3. The fifty-nine are the dimension-six basis
 
-In the standard basis, without flavour, there are fifty-nine independent operators: four-fermion, dipole and Higgs-modifying. With three generations the count grows to hundreds because of flavour indices.
+In the standard basis, without flavour, there are fifty-nine independent operators: four-fermion, dipole and
+Higgs-modifying. With three generations the count grows to hundreds because of flavour indices. Fifty-nine
+is a count of a basis and a basis is a choice: equations of motion, Fierz identities and Hermitian
+conjugates change it, which is why the literature also quotes eighty. The forty-nine is not a convention.
 
 | dimension | operators | suppression |
 |---|---|---|
@@ -44,7 +50,10 @@ Setting the sixty coefficients to zero removes every effect above dimension four
 
 ### 5. The cut bounds none of them
 
-The truncation error is of order $(E/\Lambda)^{2}$, and $\Lambda$ appears in no row and no parameter. The error is unknown, and the cut cannot bound it. A bound requires a measurement of a coefficient, and the cut makes no measurement.
+The truncation error is of order $(E/\Lambda)^{2}$, and $\Lambda$ appears in no row and no parameter. The
+error is unknown, and the cut cannot bound it. A bound requires a measurement of a coefficient, and the cut
+makes no measurement. Experiment supplies the scale the density does not: proton decay puts $\Lambda$ above
+$10^{15}$ GeV, and $\mu\to e\gamma$ puts it above a few thousand TeV, a spread of twelve orders.
 
 ### 6. Exact in form, empty in content
 

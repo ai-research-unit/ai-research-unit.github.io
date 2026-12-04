@@ -65,6 +65,15 @@ row; the correction changes its value and not its existence. The corner is there
 discarded piece is invisible in the density: there is no row to point at, only a number by which a row's coefficient
 moves.
 
+
+**Why the two rates differ.** Two things set a coupling's size at a scale: the value the coupling has there, and the
+way it runs to that scale. The strong coupling is asymptotically free, so it is large at low scales and small at high
+ones; the electromagnetic coupling is not, so it grows very slowly. At the $Z$ mass the two are read at the same
+energy, and there the strong coupling is sixteen times the electromagnetic one. The comparison is a comparison of two
+couplings at one scale, not of two theories, and it says nothing about which sector a given process is more sensitive
+to.
+
+
 ## The Budget of a Mixed Calculation
 
 A calculation that carries both relics has an error, and the error is a sum of two squares.
@@ -107,6 +116,14 @@ Drell–Yan cross section, a strong-interaction contribution to a weak decay rat
 electromagnetic loop, and each is priced by the same pair. The process decides the coefficients $c_s$ and $c_e$; it
 does not decide which is larger.
 
+
+**The scale decides the pair.** A process whose strong loop is read at $1$ GeV and whose electromagnetic loop is
+read at the electron mass carries a ratio near $100$, not $16.2$. A process at the $Z$ pole carries $16.2$. The pair
+of remainders is a function of the process's own scales, so "the strong sector spends the budget" is a statement
+about the electroweak-scale processes this corpus mostly discusses. At any scale where the strong coupling is above
+$0.3$ the third row of the table is the strong row to three digits, and at the $\tau$ mass the ratio is $45$.
+
+
 ## What Electromagnetic Precision Cannot Buy
 
 The asymmetry is not a statement about how well the two couplings are known. It is a statement about which square
@@ -136,6 +153,31 @@ by the expansion in $1/\alpha_s$.
 
 **The rule.** Quote the larger. A calculation that reports an electromagnetic error and omits the strong one has
 reported the smaller square and called it the budget.
+
+
+**A worked mixed number.** The muon's anomalous moment is $1.1659\times10^{-3}$. The purely electromagnetic part is
+$1.1658\times10^{-3}$; the hadronic part is about $6.9\times10^{-8}$, which is $0.006\%$ of the total; the weak part
+is $1.5\times10^{-9}$. The hadronic piece sits far below one strong loop's $3.75\times10^{-2}$ because it enters at
+two loops with two electromagnetic vertices attached, and each vertex costs $\alpha/\pi$. A strong loop's price is a
+ceiling on what a strong correction can cost, not a fixed surcharge on every mixed number.
+
+**What that does to the rule.** The rule holds where it applies: when a process carries one strong loop and one
+electromagnetic loop at the same order, quote the strong one. It does not license the claim that every hadronic
+contribution is four per cent of its observable. The distinction is the order at which the strong loop enters, and an
+honest budget names that order as well as the two couplings.
+
+**Why the mixed case is the common case.** Almost nothing in the content couples to one gauge group only. The quark
+carries colour and charge; the $W$ couples to both sectors through the mixing; the Higgs couples to the masses that
+the two sectors generate. A calculation that keeps both is the default, and a calculation that keeps one has to
+justify the omission. The corner's two-remainder budget is therefore not a special case but the ordinary one.
+
+**How the claim could fail.** The claim is that a mixed calculation is priced by its strong remainder. It would fail
+if some mixed observable were known to better than $3.75\times10^{-2}$ relative while carrying an uncancelled strong
+loop. The electron's anomalous moment is the near miss: it is known to $10^{-10}$ relative and carries no coloured
+loop at one order, so its budget is purely electromagnetic. The comparison of the electron's error bar with a
+hadronic one, at the same order, is the direct test of the rule, and it is a test that has already been run.
+
+
 
 ## The Refusal
 

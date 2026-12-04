@@ -72,6 +72,19 @@ with $\lambda_C=\hbar/(m_ec)$ the reduced Compton wavelength.
 **At the Bohr radius.** With $a_0=\lambda_C/(Z\alpha)$, the parameter at $r=a_0/Z$ is $\varepsilon=Z\alpha$. That is
 the ground-state value, and it is the number the corpus quotes.
 
+**What the curvature reading measures.** The short-wavelength expansion is an expansion in the curvature of the
+wavefront, not in its position. The relevant dimensionless ratio is the Compton wavelength over the length over which
+the phase changes by one radian, $\varepsilon=\lambda_C\,|\nabla^{2}W|/|\nabla W|$, which for a locally plane wave is
+the same as $|\nabla W|/(m_ec)$. The two expressions agree because the phase is the action and its second derivative
+is the rate at which the momentum turns. That is why the corner can be stated either as a momentum ratio or as a
+curvature ratio, and why the two statements are one statement in a Coulomb field.
+
+**Why $\varepsilon$ is not the coupling.** Both are dimensionless and both are small in hydrogen, and they are
+nonetheless different objects. $\varepsilon$ is local: it is a function of position, it varies along the orbit, and
+it depends on which state the carrier is in. The coupling is global: it is a property of the vertex, the same for
+every state and every radius. A symbol that is small for two reasons can be read as either, and the article's point is
+that only one of the readings survives when the problem changes.
+
 ## The Velocity Reading
 
 The velocity's ratio to $c$ is the same expression, and the equality is the virial theorem.
@@ -90,6 +103,13 @@ $r=a_0/Z$.
 **Why that is a coincidence of the potential.** In another potential the virial relation is different, and the radius
 at which $\varepsilon$ equals the coupling is not fixed by the coupling. The equality becomes an accident of the
 orbit rather than a property of the problem.
+
+**The virial theorem is doing the work.** For a power-law potential $V\propto r^{k}$ the virial theorem gives
+$2\langle T\rangle=k\langle V\rangle$, hence $p^{2}\propto r^{k}$. For the Coulomb problem $k=-1$ and
+$p^{2}\propto r^{-1}$, which is what makes $p$ fall as $1/\sqrt{r}$ and $\varepsilon$ fall as $1/\sqrt{r}$ from its
+value $Z\alpha$ at the Bohr radius. For the harmonic oscillator $k=2$ and $p^{2}\propto r^{2}$: the momentum grows
+outward instead of falling, and there is no radius at which $\varepsilon$ equals a coupling. The equality in hydrogen
+is the $k=-1$ case of a family, and the family has one member.
 
 ## Where They Part
 
@@ -115,6 +135,13 @@ anywhere except near the turning point. The corner is local and the coupling is 
 
 Only the first row has the coincidence, and the corpus quotes the first row's number.
 
+**Where the two readings visibly part.** In a hydrogen-like uranium ion the charge is $92$ and $Z\alpha=0.67$. The
+two readings still agree, because the agreement is kinematical: the orbit's velocity is $0.67c$ and the vertex
+strength is $0.67$. What fails is the expansion that uses the agreement. At $Z=92$ the parameter is not small, the
+non-relativistic series is worthless, and the exact Dirac solution is the only honest description. The coincidence
+therefore survives where its use fails, which is the clearest sign that the coincidence is a property of the Coulomb
+solution and not of the density.
+
 ## The Running Splits Even the Coulomb Case
 
 The coincidence holds at the atomic scale. It does not survive a change of scale, and the reason is that the coupling
@@ -137,6 +164,12 @@ atomic scale, and the velocity is evaluated at the orbit; both are $\alpha(0)$.
 **The lesson.** The equality of coupling and velocity is a statement about a low-energy Coulomb solution. It is not a
 statement about the symbol, and it is not a statement about the density.
 
+**Two symbols, one letter.** The corpus writes $Z\alpha$ for both the vertex strength and the orbital velocity, and
+the notation is safe only in the Coulomb ground state. A calculation that mixes scales should write the two out: a
+vertex factor evaluated at the momentum transfer, and a velocity ratio evaluated at the orbit. The article's Notation
+section records the two, and the recommendation is that any composite calculation print both numbers even when they
+are equal, so that the equality is visible as a result rather than assumed as a definition.
+
 ## The Refusal
 
 The corner refuses three generalisations of the symbol.
@@ -155,6 +188,13 @@ makes the three equal at one radius.
 **What remains.** In hydrogen the ground state has $\varepsilon=Z\alpha=7.3\times10^{-3}$ and the non-relativistic
 parameter is $5.3\times10^{-5}$. The two are related because the potential is Coulomb, and the relation is a fact
 about the potential.
+
+**The one place the three readings can be compared directly.** A highly charged ion is the only system where all
+three readings are experiments on the same object: the vertex strength is measured by the Lamb shift, the orbital
+velocity by the relativistic Doppler and by the binding energy, and the curvature by the diffraction of the ion's
+own electron cloud. At low $Z$ all three numbers agree to the accuracy of the expansion. At high $Z$ the first two
+still agree and the third's expansion has failed, which is the sequence the article predicts. A table of the three
+readings across $Z$ would be the direct test, and the corpus does not yet have one.
 
 ## What This Article Adds
 

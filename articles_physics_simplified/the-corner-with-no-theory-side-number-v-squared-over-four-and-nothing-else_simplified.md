@@ -58,6 +58,21 @@ An effective theory expands in $p/\Lambda$ with $\Lambda$ supplied by the theory
 
 The corner refuses an error bar independent of the process. Every other corner in the corpus supplies one; this one supplies the shape of an error bar and leaves its size to the experiment.
 
+### 7. The trajectory supplies $v$, and the theory supplies nothing
+
+$$
+\mathbf v=\frac{\nabla S}{m},
+\qquad
+\frac{|\mathbf p|^{4}/8m^{3}}{|\mathbf p|^{2}/2m}=\frac{\mathbf p^{2}}{4m^{2}}=\frac{v^{2}}{4c^{2}} .
+$$
+
+The number is a quarter of the square of the trajectory's speed in units of $c$, and no parameter of the layer enters
+it. A trajectory is a solution and carries a velocity; a density is a functional of fields and carries none until a
+solution is chosen. That is why the budget is empty for want of a quantity rather than a symbol.
+
+At $v=0.1c$ the relative size is $2.5\times10^{-3}$; at $v=0.01c$, $2.5\times10^{-5}$. The same carrier presents
+every value, depending on how it is prepared.
+
 ## What the Article Does Not Claim
 
 - It does not claim the correction is zero; it claims its value is set by the process.

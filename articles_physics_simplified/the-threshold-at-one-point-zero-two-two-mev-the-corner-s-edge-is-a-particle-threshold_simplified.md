@@ -23,7 +23,10 @@ The two-component reduction keeps the large components of the Dirac spinor and i
 
 ### 2. The edge is a number
 
-A photon of energy $\omega$ can make an electron–positron pair when $\omega\ge2m_ec^2=1.022$ MeV. The corner is used at $3.7$ keV and fails at $1.022$ MeV, a factor $2.8\times10^2$ in momentum. That wide window is why it is useful.
+A photon of energy $\omega$ can make an electron–positron pair when $\omega\ge2m_ec^2=1.022$ MeV. The corner
+is used at $3.7$ keV and fails at $1.022$ MeV, a factor $2.8\times10^2$ in momentum. That wide window is why
+it is useful. The edge is not a matching scale: it is $2m_ec^{2}=1.022$ MeV, a particle threshold that no
+choice of scheme can move.
 
 ### 3. Inapplicable is not inaccurate
 
@@ -41,6 +44,8 @@ The middle row is the one readers forget: a corner can degrade long before it fa
 
 ### 5. Only this corner has a particle ceiling
 
+The nearest thing to the edge in nature is a heavy ion: the Dirac $1S$ level dives into the negative
+continuum near $Z=173$ and the vacuum emits a positron, so the ceiling is a charge as well as an energy.
 | corner | ceiling | kind |
 |---|---|---|
 | loop | Landau pole | coupling breakdown |

@@ -57,6 +57,25 @@ The same numeral $0.333$ in both columns, and only one of them is a correction's
 
 Three colours per quark field, six quark fields, $18$ one-colour copies, and no vertex multiplies them. $N_c=3$ is content; $N_c\to\infty$ is a case of the content. With no vertex, nothing depends on $N$ except the degeneracy of print.
 
+### 7. The master field is absent, and the gap equation with it
+
+In the strong sector the large-$N$ limit is a saddle of an effective action for a collective matrix $M$, whose
+equation of motion is a gap equation. The free layer has no vertex, so there is no collective field to integrate in
+and no saddle: the master field of the layer is the field itself, and the singlet average is a Wick pairing.
+
+The two readings of $N$ separate here: as a *parameter* it fixes the range of the colour index ($N^{2}-1=8$
+generators); as a *coordinate* it weights a correction against a leading term. The second reading needs a diagram to
+weigh, and the layer's diagrams have weight $\lambda^{V}=0$.
+
+### 8. The constraint is vacuous, so nothing organises
+
+Holding $\lambda=g^{2}N$ fixed while $N\to\infty$ is what makes planarity a controlled statement. Set $g=0$ and the
+product is zero for every $N$: there is no $\lambda$ to hold, and the weight $N^{2-2h}\lambda^{V}$ is zero for every
+diagram with a vertex.
+
+The one surviving diagram is the one with none, which is the Gaussian determinant. So the topological expansion has a
+single term, and the constraint that was meant to organise it has nothing to organise.
+
 ## What the Article Does Not Claim
 
 - It does not claim the planar limit is wrong; it claims it cannot be stated without a coupling.

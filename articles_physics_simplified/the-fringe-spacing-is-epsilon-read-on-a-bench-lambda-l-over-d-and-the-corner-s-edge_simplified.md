@@ -19,7 +19,10 @@ $$
 
 ### 1. The parameter on a bench
 
-For green light at $500$ nm and a one-metre apparatus, $\varepsilon=5\times10^{-7}/(2\pi)=8\times10^{-8}$. The phase changes by $8\times10^{-8}$ of a cycle over the apparatus, and the corner is excellent.
+For green light at $500$ nm and a one-metre apparatus, $\varepsilon=5\times10^{-7}/(2\pi)=8\times10^{-8}$ .
+The phase changes by $8\times10^{-8}$ of a cycle over the apparatus, and the corner is excellent. The bench
+does not work at every scale: a $100$ eV electron has $\lambda=0.12$ nm and its fringes are $120$ nm apart,
+so the apparatus shrinks as the carrier gets heavier while the parameter falls by four orders.
 
 ### 2. The fringe spacing
 
@@ -31,11 +34,18 @@ Substituting $\lambda=2\pi L\varepsilon$ gives $\Delta y=(2\pi L^{2}/d)\varepsil
 
 ### 4. Exact when the fringes are unresolved
 
-The eikonal is ray optics, and ray optics is exact when the fringes are too fine for the detector. As $\varepsilon\to0$, $\Delta y\to0$ and the detector sees uniform intensity. The corner's error is the fringe spacing itself.
+The eikonal is ray optics, and ray optics is exact when the fringes are too fine for the detector. As
+$\varepsilon\to0$, $\Delta y\to0$ and the detector sees uniform intensity. The corner's error is the fringe
+spacing itself. Sending $d\to\infty$ also removes the fringes but turns no corner: the eikonal limit is
+$\lambda\to0$ at fixed geometry, and the other limit deletes the interference instead of resolving it.
 
 ### 5. The edge is a resolution
 
-The criterion is $\Delta y<\delta y$, so $\varepsilon<d\,\delta y/(2\pi L^{2})$. For $d=1$ mm, $\delta y=10$ $\mu$m and $L=1$ m, the bound is $1.6\times10^{-9}$. The bench's $8\times10^{-8}$ is above it, so the fringes are seen.
+The criterion is $\Delta y<\delta y$, so $\varepsilon<d\,\delta y/(2\pi L^{2})$. For $d=1$ mm,
+$\delta y=10$ $\mu$ m and $L=1$ m, the bound is $1.6\times10^{-9}$. The bench's $8\times10^{-8}$ is above
+it, so the fringes are seen. The apparatus has its own $\varepsilon$ : a mirror flat to $\lambda/10$ is a
+wave-optics object, so the corner is exact only where the bench's imperfections are smaller than the
+wavelength.
 
 | regime | $\varepsilon$ | $\Delta y$ at $L=1$ m, $d=1$ mm | what is seen |
 |---|---|---|---|

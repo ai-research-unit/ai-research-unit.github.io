@@ -58,6 +58,21 @@ A massless carrier has $v/c=1$ at every energy: there is no frame in which it is
 
 The scalar's mass would give $v/c=4.0\times10^{-6}$ at $1$ eV, but its non-relativistic limit is one component and has no spin to reduce. The corner's content for it is the kinetic tower alone, so it is not one of the nine.
 
+### 7. The ratio is a square root, and the corner is half a time dilation
+
+$$
+\frac{v}{c}=\sqrt{\frac{2T}{mc^{2}}}\ \propto\ m^{-1/2},
+\qquad
+\gamma-1\approx\frac{v^{2}}{2c^{2}} .
+$$
+
+So the electron and the top differ by $582=\sqrt{m_t/m_e}$ at fixed kinetic energy, and by the mass ratio itself at
+fixed momentum. The corner's discarded piece has relative size $v^{2}/4c^{2}$, which is exactly half the
+trajectory's own time dilation: a clock on the trajectory runs slow by twice what the corner throws away.
+
+For a neutrino $m=0$ and $v=c$ always, so the corner is unavailable rather than inaccurate: there is no rest frame
+to expand about.
+
 ## What the Article Does Not Claim
 
 - It does not claim a carrier-independent expansion parameter exists; there is none.

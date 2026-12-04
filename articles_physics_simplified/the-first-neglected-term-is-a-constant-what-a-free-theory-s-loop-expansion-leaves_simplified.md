@@ -60,6 +60,28 @@ Density, operator, determinant, vacuum energy. In electrodynamics the chain cont
 
 There is no order at which anything is left out. That is why this is the weakest corner in the layer and also the cleanest: it changes no formula, it prints one number, and the number is a zero.
 
+### 7. The saddle is exact, so the solution is not an approximation
+
+A Gaussian integral equals its saddle-point value,
+
+$$
+Z[J]=\exp\!\left(\frac{i}{\hbar}S_{\mathrm{cl}}[J]\right)\det K^{-1/2},
+$$
+
+and both factors are exact. "The classical solution" is therefore not the first term of a series; it is the object.
+
+$h/2\pi\to0$ does not pick one solution: it declares the space of solutions to be the answer. That space is linear, so
+superposition survives the corner, and the one history is a choice of initial data rather than a collapse.
+
+### 8. The determinant is a function of the operator, not of the solution
+
+$\det K^{-1/2}$ does not depend on the source, so no solution can see it and no equation can contain it. Whatever the
+constant is, it multiplies every amplitude by the same factor and cancels in every ratio.
+
+Its value depends on the boundary conditions attached to $K$. Retarded, advanced and Feynman agree up to a solution of
+the homogeneous equation, and the constant differs by the same amount. So the only quantity that can read it is a
+difference of two such constants, and the Casimir energy is that difference.
+
 ## What the Article Does Not Claim
 
 - It does not claim the vacuum energy is zero; it claims its absolute value is unobservable and its differences are not.

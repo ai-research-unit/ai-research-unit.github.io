@@ -153,6 +153,49 @@ trajectory has none, so the structure is zero for a reason independent of $F$: i
 the acceleration is zero. [The Thomas article](../articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html)
 is about the consequence for the corner count.
 
+## The Field Equation
+
+The BMT equation is a transport law, and a transport law with no curvature has one solution.
+
+**The equation.** With $S^{\mu}$ the spin four-vector and $u^{\mu}$ the four-velocity,
+
+$$
+\frac{\mathrm dS^{\mu}}{\mathrm d\tau}
+=\frac{e}{m}\left[\frac{g}{2}F^{\mu\nu}S_{\nu}
++\left(\frac{g}{2}-1\right)u^{\mu}\left(S_{\alpha}F^{\alpha\beta}u_{\beta}\right)\right],
+$$
+
+and every term on the right carries $F$. At $F=0$ the equation reads $\mathrm dS^{\mu}/\mathrm d\tau=0$, which is not
+an approximation and not a leading order: it is the whole equation.
+
+**The geometric reading.** A transport law of the form $\mathrm dS/\mathrm d\tau=\Omega\cdot S$ has a solution
+$S(\tau)=\mathcal P\exp(\int\Omega)\,S(0)$, and the path-ordered exponential is the holonomy of the connection
+$\Omega$ along the world line. In the layer the connection is flat — the frame is inertial and $F=0$ — so the
+holonomy of every loop is the identity and the holonomy of every open path is the identity as well. This is the same
+statement as [the eikonal article](../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html)
+makes about the phase: the path-ordering is vacuous because there is nothing to order.
+
+**One connection, two representations.** The eikonal phase is the $\mathrm{U}(1)$ holonomy of a transport along
+the world line, and the spin's rotation is the spin-one representation of the same transport. In the layer both are
+trivial for one reason: the connection vanishes, so every representation of it is the identity. That is why this
+article can cite the eikonal result without repeating its argument, and why the two statements are one statement in
+different dimensions of representation.
+
+**The frequency the corner would print.** Were $F$ present, the precession frequency would be an eigenvalue of
+$\Omega$: at $g=2$ and $B=1$ T it is $eB/m=1.76\times10^{11}$ rad/s, and with the anomaly it is $3.0\times10^{8}$
+rad/s at $1.45$ T. The corner prints zero, and the zero is not a small frequency: it is the absence of the operator
+whose eigenvalue a frequency would be.
+
+**The scale the layer cannot reach.** For a circular orbit of radius $r$ at speed $v$ the Thomas rate is
+$\Omega_{\mathrm T}\approx\tfrac12 av/c^{2}$ with $a=v^{2}/r$; at $v=0.5c$ and $r=1$ m this is
+$\Omega_{\mathrm T}=\tfrac12(2.25\times10^{16})(1.5\times10^{8})/(9\times10^{16})=1.9\times10^{7}$ rad/s. The
+layer's value is zero, and the gap between $1.9\times10^{7}$ and $0$ is the measure of what an accelerator supplies
+and a free trajectory does not.
+
+**What the equation refuses.** Precession as a phenomenon. A precessing spin needs a frame that rotates relative to
+the spin, and in the layer every inertial frame sees a constant $S$. The precession the slot is named for has nothing
+to act on, and the refusal is exact rather than approximate.
+
 ## Checks
 
 1. The trajectory. $\mathrm dp^{\mu}/\mathrm d\tau=eF^{\mu\nu}u_\nu=0$, so $p^{\mu}$ and $u^{\mu}$ are constant and
@@ -185,6 +228,9 @@ not the force, so the response is the identity: the spin that does not precess.
 | $g$ | the gyromagnetic ratio, $2$ at tree level |
 | $a$ | $(g-2)/2=1.166\times10^{-3}$ for the muon |
 | $\omega$ | the precession frequency |
+| $\tau$ | the proper time along the world line |
+| $\Omega_{\mathrm T}$ | the Thomas rate, $\tfrac12 av/c^{2}$ |
+| $\mathcal P\exp$ | the path-ordered exponential, the identity here |
 
 ## Further Reading
 
@@ -193,3 +239,4 @@ not the force, so the response is the identity: the spin that does not precess.
 - [Thomas Precession as a Biquaternion Rotor Effect](../articles_physics/thomas-precession-as-a-biquaternion-rotor-effect.html). The $g/2-1$ structure and its kinematic origin.
 - [Why There Is No Thomas Half: A Composite Corner Needs an Acceleration](../articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html). What the missing acceleration costs the corner count.
 - [Helicity in Biquaternionic Form](../articles_physics/helicity-in-biquaternionic-form.html). The conserved quantity the free solutions carry.
+- [The Force-Free Trajectory: The Guidance Equation With No Connection](../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html). The straight line the constant spin is carried along.

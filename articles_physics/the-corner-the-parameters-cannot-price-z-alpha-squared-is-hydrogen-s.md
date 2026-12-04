@@ -63,6 +63,27 @@ a relative $3\times10^{-6}$, which is the corner's remainder.
 digits, and the expansion parameter is $5.3\times10^{-5}$. No other corner in the corpus has all three. The
 comparison tests the corner at the level of its second-order remainder, not merely at the level of its first term.
 
+**The ledger of hydrogen's energies.** The five numbers that matter are spread over seven orders, and the table
+places each of them against the corner's parameter.
+
+| effect | size | relative to $13.6$ eV | what supplies it |
+|---|---|---|---|
+| reduced mass | $7.4\times10^{-3}$ eV | $5.4\times10^{-4}$ | the proton's mass |
+| fine structure | $4.5\times10^{-5}$ eV | $3.3\times10^{-6}$ | the corner's own remainder |
+| hyperfine splitting | $5.9\times10^{-6}$ eV | $4.3\times10^{-7}$ | the proton's magnetic moment |
+| Lamb splitting | $4.4\times10^{-6}$ eV | $3.2\times10^{-7}$ | the loop, at $Z\alpha$ order |
+| finite proton size | $4.6\times10^{-9}$ eV | $3.4\times10^{-10}$ | the proton's charge radius |
+
+**How to read the ledger.** The largest entry is a property of the proton's mass, not of the density's coupling. The
+second is the corner's own remainder and the reason the comparison is called a test of the second order. The third
+and fifth are properties of the proton's spin and size, and the fourth is the loop corner, which sits between them.
+Five entries, one of them the density's, three of them the proton's, and one of them shared.
+
+**What the table cannot show.** It cannot show a hydrogen atom. Each row is a correction to a solution, and the
+solution itself is the Coulomb problem with a point proton of mass $m_p$. The table's subject is the set of
+corrections, not the object they correct, and that distinction is the article's whole point.
+
+
 ## The Number Is About a Solution
 
 The corner's value is not a property of the density. It is a property of a solution of the density's equations, and
@@ -83,6 +104,14 @@ density does not own.
 
 **The two small numbers.** $(Z\alpha)^{2}=5.3\times10^{-5}$ is the electron's velocity squared, and $13.6\ \mathrm{eV}$ over $938\ \mathrm{MeV}$ is $1.4\times10^{-8}$, the binding over the proton mass. The first is the corner's parameter; the second is
 the ratio that makes the proton slow. Both are small, and only the first is a coordinate.
+
+**Why the number is not a parameter's value.** A parameter's value is a number the density states and a measurement
+fixes. $(Z\alpha)^{2}$ is neither: it is computed from a solution, and the solution needs a charge the density does
+not carry. The one way to make it a parameter's value is to add the proton as an external background field. Then
+$Z$ is a label on the background, the density is a density *in* a background, and the row count has not changed
+because a background is not a field of the content. The corpus's background-field article makes exactly this move for
+the one-loop calculation, and the move is legitimate as long as the background is declared.
+
 
 ## What the Density Can and Cannot State
 
@@ -108,6 +137,14 @@ another theory.
 **Why hydrogen is still the showcase.** Because its spectrum is measured best. The corner's value is the same in
 positronium, but positronium's annihilation and recoil complicate the comparison. Hydrogen is the cleanest
 experimental object and the least clean theoretical one, and the corner is used at both ends.
+
+**What the fourth row costs.** The deuteron is the cheapest extension of the table and it is not free. Its binding
+is $2.2$ MeV, so the binding over the deuteron mass is $1.2\times10^{-3}$, four orders above the proton's
+$1.4\times10^{-8}$. The reduced-mass correction is larger, the finite size is larger because the deuteron is bigger,
+and the magnetic moment is different. The corner's parameter is unchanged at $5.3\times10^{-5}$; the corrections
+around it are not. A table of corner values is therefore a table of one column, and the article should say so before
+a reader mistakes it for a table of accuracies.
+
 
 ## The Proton Enters Twice
 
@@ -136,6 +173,14 @@ third.
 None is a row, none is a parameter, and together they are the reason hydrogen is not in the density. The corner's
 parameter is the smallest of the three numbers, which is the precise sense in which the best-tested corner is also
 the most dependent on what the density does not contain.
+
+**The finite-size shift in numbers.** The charge radius gives a level shift of
+$(2/3)\pi Z\alpha\,|\psi(0)|^{2}r_p^{2}$, which for the $1S$ state is $4.6\times10^{-9}$ eV. That is two orders
+below the corner's fine structure and seven below the reduced-mass shift. The proton's size is therefore the smallest
+of the three imports in hydrogen, and the largest in muonic hydrogen, where the muon's Bohr radius is $207$ times
+smaller and the same radius shifts the levels by $5$ meV. One import, two atoms, two completely different
+consequences: that is what it means for the object to be outside the density.
+
 
 ## The Refusal
 

@@ -21,7 +21,10 @@ $G_F=1.1663787\times10^{-5}$ GeV$^{-2}$, measured to about half a part per milli
 
 ### 2. It is a dimension-six coefficient
 
-The four-fermion operators have coefficients of dimension $-2$, and $G_F$ is one of them. In the tower it is $c_6/\Lambda^{2}$, the low-energy residue of the $W$ exchange.
+The four-fermion operators have coefficients of dimension $-2$, and $G_F$ is one of them. In the tower it
+is $c_6/\Lambda^{2}$, the low-energy residue of the $W$ exchange. A coefficient with dimension $-2$ cannot
+be fundamental, because its value changes with the unit: $1.166\times10^{-5}$ GeV $^{-2}$ is
+$1.166\times10^{-2}$ TeV $^{-2}$. Negative dimension is the tell that a particle was removed.
 
 ### 3. The matching makes it a function
 
@@ -29,6 +32,8 @@ $G_F/\sqrt2=g^{2}/(8m_W^{2})$ and $m_W=gv/2$, so $G_F=1/(\sqrt2\,v^{2})$. With $
 
 ### 4. Measured better than its inputs
 
+The fifth power is a check, not an assumption: $(m_\tau/m_\mu)^{5}=1.35\times10^{6}$ times the lifetime
+ratio $1.3\times10^{-7}$ gives $0.18$, the tau's electronic branching ratio.
 | quantity | relative precision |
 |---|---|
 | $G_F$ | $5\times10^{-7}$ |
@@ -48,7 +53,10 @@ $v$ is a parameter of the display, and $G_F=1/(\sqrt2\,v^{2})$ survives as a fun
 
 ### 7. The first casualty
 
-The tower's leading dimension-six entry is the four-fermion operator, and its coefficient is the first thing the cut deletes. That is why $G_F$ is the cut's first casualty: a parameter of the old Fermi theory that the display does not carry as an input.
+The tower's leading dimension-six entry is the four-fermion operator, and its coefficient is the first thing
+the cut deletes. That is why $G_F$ is the cut's first casualty: a parameter of the old Fermi theory that the
+display does not carry as an input. The value names the scale it hides: $G_F=1/(\sqrt2\,v^{2})$ at $v=246$
+GeV, so the constant that sits beside $e$ and $\hbar$ is a mass in disguise.
 
 ## What Is Not Claimed
 
