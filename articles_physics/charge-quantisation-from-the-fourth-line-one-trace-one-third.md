@@ -173,7 +173,9 @@ The conversion between the last two is one number, $B-L=\sqrt{\tfrac{8}{3}}\,T^{
 |---|---|---|---|
 | $iD$ | $\operatorname{diag}(-3i,i,i,i)$ | $12$ | the array articles, and this one |
 | $B-L$ | $\operatorname{diag}(-1,\tfrac13,\tfrac13,\tfrac13)$ | $\tfrac43$ | the charge statements, and this one |
-| $T^{15}$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{24}$ | $\tfrac12$ | the connection articles and the running |
+| $T^{15}$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{24}$ | $\tfrac12$ | the running, and this article |
+
+The connection articles' basis element is $t_{15}=-D/\sqrt{24}$, the negative of this table's $T^{15}$. An overall sign of a $\mathrm{U}(1)$ generator is a relabelling of the charge, and the sign that fixes the quark at $+\tfrac13$ and the lepton at $-1$ is the table's: $B-L=D/3=\sqrt{8/3}\,T^{15}$, and the connection basis carries $B-L=-\sqrt{8/3}\,t_{15}$. No mass and no ratio moves.
 
 The displayed array in the corpus's own notation is $D$, not $iD$. The physics articles print $D=\operatorname{diag}(-3,1,1,1)$ and the generator is $iD$; the difference is the factor that makes the array anti-Hermitian, which the boson articles discuss and on which no charge statement depends. This article prints $D$ in its charge statements and $iD$ when it is speaking of the generator, and that is the whole of the convention.
 

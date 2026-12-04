@@ -105,9 +105,9 @@ which vanishes at $\rho=\mu$ and grows logarithmically above it.
 
 **The warning, with its numbers.** Everything above is on the identity background $\tfrac{\rho}{2}\mathbb 1$, which is not the model's vacuum. The vacuum is $vD$ with $\mathrm{tr}D=0$ and needs $\lambda_{1}<0$, so the two backgrounds sit in different branches of $\lambda_{1}$.
 
-**The size of the difference.** At $\lambda_{1}=-0.05$, $\lambda_{2}=0.1$, $\mu_{s}=0.5$ the vacuum's spectrum is $0^{6}\oplus(0.8)^{2}\oplus(1.6)^{6}\oplus(4.51,8.69)$ in units of $v^{2}$, giving $\sum m^{4}/v^{4}=112.5$ and $\mathcal C=0.178$ — against $0.0570\lambda_{1}^{2}=1.4\times10^{-4}$ for the identity background at the same $\lambda_{1}$.
+**The size of the difference.** At $\lambda_{1}=-0.05$, $\lambda_{2}=0.1$, $\mu_{s}=0.5$ with $\mu_{\Xi}=1$, the vacuum's spectrum is $0^{6}\oplus(0.4)^{8}\oplus(3.4,5.0)$ in units of $v^{2}$, giving $\sum m^{4}/v^{4}=37.8$ and $\mathcal C=0.060$ — against $0.0570\lambda_{1}^{2}=1.4\times10^{-4}$ for the identity background at the same $\lambda_{1}$, a factor of some four hundred.
 
-**Three orders of magnitude, and a different formula.** The vacuum's coefficient is $\mathcal C=\pi^{-2}\bigl[208\lambda_{1}^{2}+168\lambda_{1}\lambda_{2}+144\lambda_{2}^{2}+\mu_{s}(2\lambda_{1}v^{2}+\mu_{s})/v^{4}\bigr]$, which mixes $\lambda_{2}$ and the scalar mass parameter in a way the $\lambda_{2}=0$ slice cannot show.
+**Two and a half orders of magnitude, and a different formula.** The vacuum's coefficient is $\mathcal C=\tfrac{1}{4\pi^{2}}\bigl[145\lambda_{1}^{2}+168\lambda_{1}\lambda_{2}+144\lambda_{2}^{2}-16\lambda_{1}\mu_{s}/v^{2}+\mu_{s}^{2}/v^{4}\bigr]$, which mixes $\lambda_{2}$ and the scalar mass parameter in a way the $\lambda_{2}=0$ slice cannot show.
 
 **Why the article still leads with $0.0570$.** Because it is the parent's headline number and the fermion threshold is expressed against it, and because the identity background is where the Hessian diagonalises in one line. The vacuum's number is stated in the same breath so that no reader carries the small one to the wrong background — the error the parent's own correction paragraph exists to prevent.
 
@@ -152,7 +152,7 @@ which vanishes at $\rho=\mu$ and grows logarithmically above it.
 11. The coefficient is a sum over eigenvalues, $36=15\cdot\tfrac94+1\cdot\tfrac94$, not $16\cdot(\tfrac32\lambda_{1})^{2}$ read as one block.
 12. The doublet's row is exact and gives the ratio three, not four.
 13. The loop overtakes the tree at $8.96\,\mu$ for $\lambda_{1}=1$, and the crossover moves with $\lambda_{1}$.
-14. The identity background's coefficient is not the vacuum's: $0.178$ against $1.4\times10^{-4}$ at $\lambda_{1}=-0.05$.
+14. The identity background's coefficient is not the vacuum's: $0.060$ against $1.4\times10^{-4}$ at $\lambda_{1}=-0.05$, a factor of some four hundred.
 
 ## Summary
 

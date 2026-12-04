@@ -3561,6 +3561,123 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-neighbouring-objects-of-the-massless-traceless-case.html">The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not</a>
 <!-- seven corpus neighbours, three literature neighbours, and the tuned-versus-protected distinction. -->
 
+## Biquaternion Universe Primordial Model Massless-Scalar
+
+<!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
+     $\Xi=0$ and no gauge direction carries a mass. **The rule is the parent's rule with both scalar masses
+     zeroed**: $\mu_{\Xi}$ owns row $4$ and $\mu_{s}$ owns row $5$, so both rows are deleted and the display
+     falls to nine rows, seven types, eight constants and three blocks, with the ledger $15=10+5\to13=8+5$.
+     **The spectrum** is sixteen at zero: the fifteen traceless directions and the trace alike, with no massive
+     spectator. **The symmetry the deletions buy** is the classical dilatation — every surviving coefficient is
+     dimensionless — which $\mathrm{SU}(4)$ does not supply; at one loop it is anomalous, and the anomaly is what
+     lets the potential generate a scale. **The central question** is not the spectrum but the origin of every
+     scale: the tree potential has no nonzero minimum for generic quartics and chooses no direction, so the
+     one-loop potential must generate $v$, choose $\hat U$ and produce the masses, with $D$, the even split, the
+     identity and the mixed directions as candidates. **The one number** is not a mass: the identity-background
+     coefficient is $0.0570\,\lambda_{1}^{2}$ and the case's own computation is the all-massless one, which is
+     section 14's. **The count is twenty articles**, every one the case's own, each with a simplified twin. The
+     parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
+
+### Origin of the Model: The Massless-Scalar Value
+
+<a href="articles_physics/origin-of-the-model-the-massless-scalar-value.html">Origin of the Model: The Massless-Scalar Value</a>
+<!-- the two deletions, the four counts, the ledger $15\to13=8+5$, the sixteen zero modes, the dilatation, and the conventions of the category. -->
+
+### The Fields and Admissible Terms of the Massless-Scalar Case
+
+<a href="articles_physics/the-fields-and-admissible-terms-of-the-massless-scalar-case.html">The Fields and Admissible Terms of the Massless-Scalar Case</a>
+<!-- the roster and the census unchanged, the nine rows with gaps at four and five, and both blocks massless. -->
+
+### The Density and the Action of the Massless-Scalar Case
+
+<a href="articles_physics/the-density-and-the-action-of-the-massless-scalar-case.html">The Density and the Action of the Massless-Scalar Case</a>
+<!-- the nine-row action, the quartic on the full sixteen, the four reference values and the dilatation. -->
+
+### The Field Equation of the Massless-Scalar Case
+
+<a href="articles_physics/the-field-equation-of-the-massless-scalar-case.html">The Field Equation of the Massless-Scalar Case</a>
+<!-- the parent's three equations, the sixteen zero modes, and no mass term. -->
+
+### The Solutions of the Massless-Scalar Case
+
+<a href="articles_physics/the-solutions-of-the-massless-scalar-case.html">The Solutions of the Massless-Scalar Case</a>
+<!-- the tree spectrum, the flat directions, and the word Goldstone refused. -->
+
+### The Applications of the Massless-Scalar Case
+
+<a href="articles_physics/the-applications-of-the-massless-scalar-case.html">The Applications of the Massless-Scalar Case</a>
+<!-- the parent's processes, and the scalar mass insertions that move to one loop. -->
+
+### The Force on a Trajectory in the Massless-Scalar Case
+
+<a href="articles_physics/the-force-on-a-trajectory-in-the-massless-scalar-case.html">The Force on a Trajectory in the Massless-Scalar Case</a>
+<!-- both Wong terms survive, and the quartic's force acts on all sixteen directions. -->
+
+### The Promotion of the Massless-Scalar Case
+
+<a href="articles_physics/the-promotion-of-the-massless-scalar-case.html">The Promotion of the Massless-Scalar Case</a>
+<!-- the parent's ghosts, the massless sixteen, and the infrared problem the promotion inherits. -->
+
+### The Chain of the Massless-Scalar Case
+
+<a href="articles_physics/the-chain-of-the-massless-scalar-case.html">The Chain of the Massless-Scalar Case</a>
+<!-- the zero-mode determinant, its divergence, and the one-loop potential as the first nontrivial term. -->
+
+### The Diagram and the Cross Section of the Massless-Scalar Case
+
+<a href="articles_physics/the-diagram-and-the-cross-section-of-the-massless-scalar-case.html">The Diagram and the Cross Section of the Massless-Scalar Case</a>
+<!-- the parent's vertices, massless scalar propagators, and the sixteen-channel infrared. -->
+
+### The Regulator and the Subtraction of the Massless-Scalar Case
+
+<a href="articles_physics/the-regulator-and-the-subtraction-of-the-massless-scalar-case.html">The Regulator and the Subtraction of the Massless-Scalar Case</a>
+<!-- the absent mass counterterm, the infrared regulator, and the quartic counterterms. -->
+
+### The One-Loop Coefficient of the Massless-Scalar Case
+
+<a href="articles_physics/the-one-loop-coefficient-of-the-massless-scalar-case.html">The One-Loop Coefficient of the Massless-Scalar Case</a>
+<!-- $b_{0}=34/3$, the quartic running, the sixteen-component coefficient, and no mass at the origin. -->
+
+### What the Coefficient Is For in the Massless-Scalar Case
+
+<a href="articles_physics/what-the-coefficient-is-for-in-the-massless-scalar-case.html">What the Coefficient Is For in the Massless-Scalar Case</a>
+<!-- the transmutation formula, the generated scale, and why the coefficient is not a mass. -->
+
+### The Effective Theory of the Massless-Scalar Case
+
+<a href="articles_physics/the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case</a>
+<!-- the one-loop potential on the full sixteen, the selection rule, the candidate directions, the spectrum and the dilaton. -->
+
+### The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case
+
+<a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case</a>
+<!-- the inherited BRST complex and anomaly, and the scale anomaly that generates the mass scale. -->
+
+### The Fluid Equations of the Massless-Scalar Case
+
+<a href="articles_physics/the-fluid-equations-of-the-massless-scalar-case.html">The Fluid Equations of the Massless-Scalar Case</a>
+<!-- the chart unchanged, the massless sixteen, and the dilaton. -->
+
+### The Thermodynamics of the Massless-Scalar Case
+
+<a href="articles_physics/the-thermodynamics-of-the-massless-scalar-case.html">The Thermodynamics of the Massless-Scalar Case</a>
+<!-- the count $64$, the radiation-like sixteen, and the condensate's crossing. -->
+
+### The Informational Sector in the Massless-Scalar Case
+
+<a href="articles_physics/the-informational-sector-in-the-massless-scalar-case.html">The Informational Sector in the Massless-Scalar Case</a>
+<!-- the grading unchanged, and a fully degenerate ground state. -->
+
+### The Particular Cases and Approximations of the Massless-Scalar Case
+
+<a href="articles_physics/the-particular-cases-and-approximations-of-the-massless-scalar-case.html">The Particular Cases and Approximations of the Massless-Scalar Case</a>
+<!-- the five scalar leaves, the corner compositions, and each approximation's own bar. -->
+
+### The Neighbouring Objects of the Massless-Scalar Case
+
+<a href="articles_physics/the-neighbouring-objects-of-the-massless-scalar-case.html">The Neighbouring Objects of the Massless-Scalar Case</a>
+<!-- the eleven neighbours, and the tuned-versus-protected distinction. -->
+
 ## Biquaternion Universe Primordial Model Tree Level
 
 <!-- **Above VR only, and the corner of the loop coordinate.** *The Particular Cases and Approximations* states what the

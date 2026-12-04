@@ -2760,6 +2760,105 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics_simplified/the-neighbouring-objects-of-the-massless-traceless-case_simplified.html">The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not (simplified)</a>
 <!-- seven corpus neighbours, three literature neighbours, and the tuned-versus-protected distinction. -->
 
+## Biquaternion Universe Primordial Model Massless-Scalar
+
+<!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
+     $\Xi=0$ and no gauge direction carries a mass. **Both scalar masses are zeroed**: $\mu_{\Xi}$ owns row $4$
+     and $\mu_{s}$ owns row $5$, so the display falls to nine rows, seven types, eight constants and three
+     blocks, with the ledger $15\to13=8+5$. **The spectrum** is sixteen at zero, with no massive spectator. **The
+     deletions buy the classical dilatation**, which $\mathrm{SU}(4)$ does not supply; the one-loop anomaly is
+     what lets the potential generate a scale. **The central question** is the origin of every scale: the tree
+     potential has no nonzero minimum for generic quartics and no direction, so the one-loop potential must
+     generate $v$, choose $\hat U$ and produce the masses. **Twenty articles**, each with a simplified twin. -->
+
+### The action
+
+<!-- 3 articles. -->
+
+<a href="articles_physics_simplified/origin-of-the-model-the-massless-scalar-value_simplified.html">Origin of the Model: The Massless-Scalar Value (simplified)</a>
+<!-- the two deletions, the four counts, the ledger $15\to13=8+5$, the sixteen zero modes, and the dilatation. -->
+
+<a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-massless-scalar-case_simplified.html">The Fields and Admissible Terms of the Massless-Scalar Case (simplified)</a>
+<!-- the roster and the census unchanged, the nine rows with gaps at four and five, and both blocks massless. -->
+
+<a href="articles_physics_simplified/the-density-and-the-action-of-the-massless-scalar-case_simplified.html">The Density and the Action of the Massless-Scalar Case (simplified)</a>
+<!-- the nine-row action, the quartic on the full sixteen, the four reference values and the dilatation. -->
+
+### The equation and its solutions
+
+<!-- 2 articles. -->
+
+<a href="articles_physics_simplified/the-field-equation-of-the-massless-scalar-case_simplified.html">The Field Equation of the Massless-Scalar Case (simplified)</a>
+<!-- the parent's three equations, the sixteen zero modes, and no mass term. -->
+
+<a href="articles_physics_simplified/the-solutions-of-the-massless-scalar-case_simplified.html">The Solutions of the Massless-Scalar Case (simplified)</a>
+<!-- the tree spectrum, the flat directions, and the word Goldstone refused. -->
+
+### The applications
+
+<!-- 2 articles. -->
+
+<a href="articles_physics_simplified/the-applications-of-the-massless-scalar-case_simplified.html">The Applications of the Massless-Scalar Case (simplified)</a>
+<!-- the parent's processes, and the scalar mass insertions that move to one loop. -->
+
+<a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-massless-scalar-case_simplified.html">The Force on a Trajectory in the Massless-Scalar Case (simplified)</a>
+<!-- both Wong terms survive, and the quartic's force acts on all sixteen directions. -->
+
+### The quantum apparatus
+
+<!-- 4 articles. -->
+
+<a href="articles_physics_simplified/the-promotion-of-the-massless-scalar-case_simplified.html">The Promotion of the Massless-Scalar Case (simplified)</a>
+<!-- the parent's ghosts, the massless sixteen, and the infrared problem. -->
+
+<a href="articles_physics_simplified/the-chain-of-the-massless-scalar-case_simplified.html">The Chain of the Massless-Scalar Case (simplified)</a>
+<!-- the zero-mode determinant and the one-loop potential as the first nontrivial term. -->
+
+<a href="articles_physics_simplified/the-diagram-and-the-cross-section-of-the-massless-scalar-case_simplified.html">The Diagram and the Cross Section of the Massless-Scalar Case (simplified)</a>
+<!-- the parent's vertices, massless propagators, and the sixteen-channel infrared. -->
+
+<a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-massless-scalar-case_simplified.html">The Regulator and the Subtraction of the Massless-Scalar Case (simplified)</a>
+<!-- the absent mass counterterm, the infrared regulator, and the quartic counterterms. -->
+
+### The coefficient and the effective theory
+
+<!-- 4 articles. -->
+
+<a href="articles_physics_simplified/the-one-loop-coefficient-of-the-massless-scalar-case_simplified.html">The One-Loop Coefficient of the Massless-Scalar Case (simplified)</a>
+<!-- $b_{0}=34/3$, the quartic running, the sixteen-component coefficient, and no mass at the origin. -->
+
+<a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-massless-scalar-case_simplified.html">What the Coefficient Is For in the Massless-Scalar Case (simplified)</a>
+<!-- the transmutation formula, the generated scale, and why the coefficient is not a mass. -->
+
+<a href="articles_physics_simplified/the-effective-theory-of-the-massless-scalar-case_simplified.html">The Effective Theory of the Massless-Scalar Case (simplified)</a>
+<!-- the one-loop potential, the selection rule, the candidate directions, the spectrum and the dilaton. -->
+
+<a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case (simplified)</a>
+<!-- the inherited BRST complex and anomaly, and the scale anomaly. -->
+
+### The fluid, the thermodynamics and the informational shelf
+
+<!-- 3 articles. -->
+
+<a href="articles_physics_simplified/the-fluid-equations-of-the-massless-scalar-case_simplified.html">The Fluid Equations of the Massless-Scalar Case (simplified)</a>
+<!-- the chart unchanged, the massless sixteen, and the dilaton. -->
+
+<a href="articles_physics_simplified/the-thermodynamics-of-the-massless-scalar-case_simplified.html">The Thermodynamics of the Massless-Scalar Case (simplified)</a>
+<!-- the count $64$, the radiation-like sixteen, and the condensate's crossing. -->
+
+<a href="articles_physics_simplified/the-informational-sector-in-the-massless-scalar-case_simplified.html">The Informational Sector in the Massless-Scalar Case (simplified)</a>
+<!-- the grading unchanged, and a fully degenerate ground state. -->
+
+### The two ledgers
+
+<!-- 2 articles. -->
+
+<a href="articles_physics_simplified/the-particular-cases-and-approximations-of-the-massless-scalar-case_simplified.html">The Particular Cases and Approximations of the Massless-Scalar Case (simplified)</a>
+<!-- the five scalar leaves, the corner compositions, and each approximation's own bar. -->
+
+<a href="articles_physics_simplified/the-neighbouring-objects-of-the-massless-scalar-case_simplified.html">The Neighbouring Objects of the Massless-Scalar Case (simplified)</a>
+<!-- the eleven neighbours, and the tuned-versus-protected distinction. -->
+
 ## Biquaternion Universe Primordial Model Tree Level
 
 <!-- **Above VR only, and the corner of the loop coordinate.** *The Particular Cases and Approximations* states what the

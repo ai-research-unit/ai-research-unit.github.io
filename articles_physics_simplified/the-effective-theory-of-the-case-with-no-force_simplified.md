@@ -54,4 +54,4 @@ Fifteen traceless modes in the first bracket and one trace mode in the second, w
 
 Three and not four, because the doublet's radial mode is heavier than the matrix's uniform modes. The loop overtakes the tree at $\rho=8.96\mu$ for $\lambda_{1}=1$, and at $\lambda_{1}=0.1$ the crossover moves out to $3\times10^{9}\mu$.
 
-The identity background's coefficient is *not* the vacuum's: at $\lambda_{1}=-0.05$ the vacuum gives $\mathcal C=0.178$ against $1.4\times10^{-4}$. The article leads with the small number because the fermion threshold is expressed against it, and says the large one so nobody carries it to the wrong background.
+The identity background's coefficient is *not* the vacuum's: at $\lambda_{1}=-0.05$ the vacuum gives $\mathcal C=0.060$ against $1.4\times10^{-4}$, some four hundred times larger. The article leads with the small number because the fermion threshold is expressed against it, and says the large one so nobody carries it to the wrong background.

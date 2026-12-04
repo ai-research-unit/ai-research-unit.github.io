@@ -233,7 +233,7 @@ t_{15}=\frac{i(iD)}{\sqrt{24}}=-\frac{D}{\sqrt{24}}\ \ (\text{the vacuum directi
 $$
 The last of the three is a direction and not a sixteenth array. $A_{x}+A_{y}+A_{z}=D$, so
 $$
-t_{15}=-\frac{D}{\sqrt{24}}=-\frac{t_{x}+t_{y}+t_{z}}{\sqrt3},
+t_{15}=-\frac{D}{\sqrt{24}}=\frac{t_{x}+t_{y}+t_{z}}{\sqrt3},
 $$
 a combination of the three frame directions, normalised to $\operatorname{tr}(t_{15}^{2})=\tfrac12$. The fifteen are the twelve planes and the three $A_{j}$; the label $t_{15}$ is kept because the vacuum direction is what the potential and every mass term are written along. A display that lists the three frame directions and the sum as four items has sixteen arrays and fifteen generators, and no normalisation can repair a count.
 

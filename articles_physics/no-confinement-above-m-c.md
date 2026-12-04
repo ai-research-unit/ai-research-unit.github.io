@@ -136,6 +136,6 @@ So the phase is perturbative throughout its existence, with $\alpha_4/\pi=0.018$
 ## Further Reading
 
 - [The Primordial Coupling](the-primordial-coupling.html). The coefficient, the solution and the Landau pole this article's numbers come from.
-- [Asymptotic Freedom and the Running of the Strong Force](asymptotic-freedom-and-the-running-of-the-strong-coupling.html). The QCD comparison row, and the coefficient $11-\tfrac23N_f$ set beside $\tfrac{28}{3}$.
+- [Asymptotic Freedom and the Running of the Strong Force](asymptotic-freedom-and-the-running-of-the-strong-coupling.html). The QCD comparison row, and the coefficient $11-\tfrac23N_f$ set beside $\tfrac{34}{3}$ and the ladder that ends at $\tfrac{28}{3}$.
 - [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html). What happens at $M_{\mathrm{VR}}$, where this article's phase ends.
 - [The $\mathrm{SU}(4)$ Instanton](the-su4-instanton-a-matrix-transcription-outside-the-algebra.html). The non-perturbative effect that exists without confinement.
