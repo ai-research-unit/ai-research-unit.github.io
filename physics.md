@@ -1835,9 +1835,9 @@ repair, and the fifth column is where a reader sees all four. -->
      order is the generic architecture's**, from *Origin of the Model* to
      *The Particular Cases and Approximations*; the worked action, field equation, force, apparatus,
      applications, fluid and thermodynamics are in this category, and the separate particular-case
-     categories hold the approximations. **The count is 63 articles**: 24 from the old content
-     category, 28 from the old PMEFT category, 10 from the old relativistic quantum category, and
-     the origin article. -->
+     categories hold the approximations. **The count is 64 articles**: 24 from the old content
+     category, 28 from the old PMEFT category, 10 from the old relativistic quantum category, the
+     origin article, and the one on the phase's clock. -->
 
 ### Origin of the Model: SU(4) at Universe Creation
 
@@ -2409,6 +2409,34 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      and the gas is exact, at the vacuum, as in [the mean-field fluid](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html).
      **What the band cannot supply is the temperature itself**: $\rho_{k}$ is an amplitude and not an occupation, so the
      thermal parameter enters from outside the action. -->
+
+### The Clock: How Long the Phase Lasts
+
+<!-- **The section is the one place the phase is treated as a history rather than as an expression.** One article:
+     the duration above $M_{\mathrm{VR}}$, and the fact that the theory has no clock to give it. **The corpus's own
+     position is the section's premise**: a density is an amplitude and an occupation is a number, so the temperature
+     enters from outside the action, and the algebra carries no energy, no length and no time direction. **The
+     duration is therefore constructed from three imports** — a bath, radiation domination, and the content's state
+     count — and it is a conditional rather than a prediction. **The numbers**: $g_{*}=44$ from thirty vector and
+     fourteen fermion states, $t=5.8\times10^{-18}\ \mathrm{s}$ at $M_{\mathrm{VR}}$, $31.5$ e-folds from
+     $M_{\mathrm{P}}$, $2.2\times10^{12}$ interaction times and $8.2\times10^{10}$ equilibration times. **What it
+     decides**: thermal equilibrium by eleven orders, no instanton tunnelling ($5.2\times10^{-65}$), and therefore
+     the corpus's own statement that there is no cosmological relic of the unbroken phase, now derived and not
+     assumed. **What it does not decide**: not an inflation (thirty-one e-folds against sixty, and decelerating), not
+     a history for any approximation corner, and not proof that the phase was populated. -->
+
+<a href="articles_physics/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description.html">The Duration of the Primordial Phase: A Clock the Action Does Not Supply, Thirty-One E-Folds, and Why the Duration Is Not the Description</a>
+<!-- the phase as a history, and the honest count of what that costs: the action supplies no temperature and no cosmic
+     time, so the duration is assembled from a bath, radiation domination and $g_{*}=44$. The arithmetic,
+     $t=2.42g_{*}^{-1/2}(T/1\ \mathrm{MeV})^{-2}\ \mathrm{s}=5.8\times10^{-18}\ \mathrm{s}$ at
+     $M_{\mathrm{VR}}$ and $2.4\times10^{-45}\ \mathrm{s}$ at $M_{\mathrm{P}}$; the shape $t\propto T^{-2}$, so
+     the last decade of temperature costs ninety-nine per cent of the clock; thirty-one e-folds against
+     twenty-two from nucleosynthesis to today; and the two clocks that matter more than seconds, the interaction time
+     at the phase's own energy and the equilibration time, in which the phase is long. **Then the ledger of what a
+     duration decides**, since only a rate multiplied by it can reach order one: equilibration at
+     $\alpha_{4}^{2}M_{\mathrm{P}}/T=1.6\times10^{11}$, the instanton weight at $5.2\times10^{-65}$, and no decay
+     because nothing above $M_{\mathrm{VR}}$ is massive. What it does not do: inflation, a history for the corners,
+     or evidence that the phase existed. -->
 
 ### The Informational Sector: Composition, Entanglement and Entropy
 
@@ -3677,6 +3705,129 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <a href="articles_physics/the-neighbouring-objects-of-the-massless-scalar-case.html">The Neighbouring Objects of the Massless-Scalar Case</a>
 <!-- the eleven neighbours, and the tuned-versus-protected distinction. -->
+
+## Biquaternion Universe Primordial Model Degenerate-Scalar
+
+<!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
+     $\Xi=0$ and the scalar has **one mass**. **The rule is the parent's rule with $\mu_{s}$ deleted**:
+     $\mu_{s}$ owns row $5$, so the display falls from eleven to ten rows, the interaction types stay seven, the
+     constants fall from ten to nine, the blocks change from $1+2+4+3$ to $1+1+4+3$, and the ledger is
+     $15=10+5\to14=9+5$. **The spectrum** is
+     sixteen at $\mu_{\Xi}$ — the fifteen traceless directions and the trace alike — with the accidental
+     $\mathrm{O}(16)$ of the quadratic form exact at tree level. **The trace term buys** the trace a mass
+     $\mu_{\Xi}+4\mu_{s}$ and a split $4\mu_{s}$; the case deletes both and leaves the $\mathbf{15}\oplus\mathbf{1}$
+     split as a one-parameter deformation of the symmetric point. **The central question** is whether the
+     accidental $\mathrm{O}(16)$ survives the loop: no untuned, because the one-loop mass matrix is
+     $\mathrm{U}(4)$-block-diagonal with two values, the scalar tadpole contributing
+     $8\lambda_{1}+80\lambda_{3}+96\lambda_{4}$ (vanishing on $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$, with
+     $\lambda_{2}$ in the common shift only) and the gauge sector separating the blocks by $4g_{4}^{2}$.
+     **The one number** is the generated trace mass, a quarter of that split, so the deleted row is written back
+     with a logarithm. **What it is not**: not the massless-traceless case ($\mu_{\Xi}=0$), not the
+     massless-scalar case (both zero), not the no-self-coupling or no-potential leaf, not the
+     traceless-Yukawa, trace-Yukawa or force-free case, not the broken vacuum, and not the constraint
+     $\operatorname{tr}\Xi=0$. **The count is twenty articles**, each with a simplified twin, and the case is a
+     **value and not a limit**: $\mu_{s}=0$ is exact, so no number in the category carries a $\mu_{s}$ error bar. The
+     parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
+
+### Origin of the Model: The Degenerate-Scalar Value
+
+<a href="articles_physics/origin-of-the-model-the-degenerate-scalar-value.html">Origin of the Model: The Degenerate-Scalar Value</a>
+<!-- the one deletion, the four counts, the sixteen at $\mu_{\Xi}$, the accidental $\mathrm{O}(16)$, the value-not-limit rule and the conventions of the category. -->
+
+### The Fields and Admissible Terms of the Degenerate-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display
+
+<a href="articles_physics/the-fields-and-admissible-terms-of-the-degenerate-scalar-case.html">The Fields and Admissible Terms of the Degenerate-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display</a>
+<!-- the roster and the census unchanged, the ten rows with a gap at five, the scalar block $1+4$, and the term inventory of the case. -->
+
+### The Density and the Action of the Degenerate-Scalar Case: The Ten-Row Display at $\mu_{s}=0$ and the Accidental $\mathrm{O}(16)$
+
+<a href="articles_physics/the-density-and-the-action-of-the-degenerate-scalar-case.html">The Density and the Action of the Degenerate-Scalar Case: The Ten-Row Display at $\mu_{s}=0$ and the Accidental $\mathrm{O}(16)$</a>
+<!-- the ten-row action, $\operatorname{tr}\Xi^{2}$ and the sixteen rotations, the two invariants, and the absence of a $(\operatorname{tr}\Xi)^{2}$ term. -->
+
+### The Field Equation of the Degenerate-Scalar Case: Sixteen Degenerate Modes and a Trace Without a Trace Mass
+
+<a href="articles_physics/the-field-equation-of-the-degenerate-scalar-case.html">The Field Equation of the Degenerate-Scalar Case: Sixteen Degenerate Modes and a Trace Without a Trace Mass</a>
+<!-- the parent's three equations, the scalar's one quadratic coefficient, and the trace's equation without a trace mass. -->
+
+### The Solutions of the Degenerate-Scalar Case: Sixteen Modes at $\mu_{\Xi}$ and the Deformation Toward $\mathbf{15}\oplus\mathbf{1}$
+
+<a href="articles_physics/the-solutions-of-the-degenerate-scalar-case.html">The Solutions of the Degenerate-Scalar Case: Sixteen Modes at $\mu_{\Xi}$ and the Deformation Toward $\mathbf{15}\oplus\mathbf{1}$</a>
+<!-- the tree spectrum, the single sphere, the deformation parameter $\mu_{s}/\mu_{\Xi}$, the cone and the tuning that reaches the massless-scalar leaf. -->
+
+### The Applications of the Degenerate-Scalar Case: The Parent's Gauge and Yukawa Processes and a Scalar Sector With One Mass
+
+<a href="articles_physics/the-applications-of-the-degenerate-scalar-case.html">The Applications of the Degenerate-Scalar Case: The Parent's Gauge and Yukawa Processes and a Scalar Sector With One Mass</a>
+<!-- the seven vertex types unchanged, one mass on every scalar line, and the trace-as-distinct-particle processes absent by structure. -->
+
+### The Force on a Trajectory in the Degenerate-Scalar Case: The Parent's Wong Terms and Sixteen Equal Masses
+
+<a href="articles_physics/the-force-on-a-trajectory-in-the-degenerate-scalar-case.html">The Force on a Trajectory in the Degenerate-Scalar Case: The Parent's Wong Terms and Sixteen Equal Masses</a>
+<!-- the differentiated guidance equation, the two Wong terms surviving, and one quadratic coefficient on sixteen components. -->
+
+### The Promotion of the Degenerate-Scalar Case: Sixteen Massive Scalars and the Fock Space
+
+<a href="articles_physics/the-promotion-of-the-degenerate-scalar-case.html">The Promotion of the Degenerate-Scalar Case: Sixteen Massive Scalars and the Fock Space</a>
+<!-- the parent's ghosts and BRST, sixteen species at one mass, one propagator and a unique vacuum, and no infrared problem. -->
+
+### The Chain of the Degenerate-Scalar Case: A Gaussian Without Zero Modes and a Determinant That Splits at One Loop
+
+<a href="articles_physics/the-chain-of-the-degenerate-scalar-case.html">The Chain of the Degenerate-Scalar Case: A Gaussian Without Zero Modes and a Determinant That Splits at One Loop</a>
+<!-- the generating functional, the sixteenth power of one scalar Gaussian, the factorisation of scalar loops, and the one-loop potential at a background. -->
+
+### The Diagram and the Cross Section of the Degenerate-Scalar Case: Equal Scalar Propagators and the $\mathrm{O}(16)$ Limit
+
+<a href="articles_physics/the-diagram-and-the-cross-section-of-the-degenerate-scalar-case.html">The Diagram and the Cross Section of the Degenerate-Scalar Case: Equal Scalar Propagators and the $\mathrm{O}(16)$ Limit</a>
+<!-- the parent's rules with one mass, no massless scalar and no trace particle, the species traces $15$ and $1$, and LSZ at the matrix rung. -->
+
+### The Regulator and the Subtraction of the Degenerate-Scalar Case: The Trace Counterterm That Is Absent by Hand
+
+<a href="articles_physics/the-regulator-and-the-subtraction-of-the-degenerate-scalar-case.html">The Regulator and the Subtraction of the Degenerate-Scalar Case: The Trace Counterterm That Is Absent by Hand</a>
+<!-- dimensional regularisation at $M_{\mathrm{VR}}$, no infrared regulator, $\delta\mu_{s}$ absent by hand and not by symmetry, and the three sources that write it back. -->
+
+### The One-Loop Coefficient of the Degenerate-Scalar Case: The Parent's $b_{0}$ and the Two Mass Anomalous Dimensions
+
+<a href="articles_physics/the-one-loop-coefficient-of-the-degenerate-scalar-case.html">The One-Loop Coefficient of the Degenerate-Scalar Case: The Parent's $b_{0}$ and the Two Mass Anomalous Dimensions</a>
+<!-- $b_{0}=34/3$ with its arithmetic, the inherited quartic $\beta$ functions, the mixing of the two mass coefficients and the inhomogeneous flow of $\mu_{s}/\mu_{\Xi}$. -->
+
+### What the Coefficient Is For in the Degenerate-Scalar Case: The Scale $\mu_{\Xi}$ and the Deformation It Measures
+
+<a href="articles_physics/what-the-coefficient-is-for-in-the-degenerate-scalar-case.html">What the Coefficient Is For in the Degenerate-Scalar Case: The Scale $\mu_{\Xi}$ and the Deformation It Measures</a>
+<!-- the inherited gauge coefficient distinguishes nothing, no dimensional transmutation, and the ratio read at $\mu_{\Xi}$ as an instrument. -->
+
+### The Effective Theory of the Degenerate-Scalar Case: The One-Loop Lifting of the Sixteen and the Trace Mass It Generates
+
+<a href="articles_physics/the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case: The One-Loop Lifting of the Sixteen and the Trace Mass It Generates</a>
+<!-- the quartic tadpole, $V_{abcc}=(16\lambda_{1}+36\lambda_{2}+4\lambda_{3})\delta_{ab}+(8\lambda_{1}+80\lambda_{3}+96\lambda_{4})P_{ab}$, the split, the generated trace mass, the gauge piece and the tuning surface. -->
+
+### The Gauge Identity, the Anomaly and the Axioms of the Degenerate-Scalar Case: An Accidental $\mathrm{O}(16)$ That Is Not Gauged
+
+<a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-degenerate-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the Degenerate-Scalar Case: An Accidental $\mathrm{O}(16)$ That Is Not Gauged</a>
+<!-- the parent's Slavnov--Taylor identities and anomaly, the accidental symmetry of one term and of the measure, and the axioms with a mass gap. -->
+
+### The Fluid Equations of the Degenerate-Scalar Case: Sixteen Equal Masses and One Equation of State
+
+<a href="articles_physics/the-fluid-equations-of-the-degenerate-scalar-case.html">The Fluid Equations of the Degenerate-Scalar Case: Sixteen Equal Masses and One Equation of State</a>
+<!-- the parent's chart, one species and one equation of state, and the Boltzmann-suppressed trace that becomes an equal member. -->
+
+### The Thermodynamics of the Degenerate-Scalar Case: A Single Scalar Mass and No Trace Bath
+
+<a href="articles_physics/the-thermodynamics-of-the-degenerate-scalar-case.html">The Thermodynamics of the Degenerate-Scalar Case: A Single Scalar Mass and No Trace Bath</a>
+<!-- $g_{*}=60$ inherited, a single step at $\mu_{\Xi}$ instead of the parent's shoulder, and no phase transition claimed. -->
+
+### The Informational Sector in the Degenerate-Scalar Case: The Sixteen-Fold Degenerate Ground State
+
+<a href="articles_physics/the-informational-sector-in-the-degenerate-scalar-case.html">The Informational Sector in the Degenerate-Scalar Case: The Sixteen-Fold Degenerate Ground State</a>
+<!-- the grading unchanged, no preferred basis from the mass spectrum, and the $\mathbf{15}\oplus\mathbf{1}$ basis supplied by the loop. -->
+
+### The Particular Cases and Approximations of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule
+
+<a href="articles_physics/the-particular-cases-and-approximations-of-the-degenerate-scalar-case.html">The Particular Cases and Approximations of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule</a>
+<!-- the five leaves, the corners, the parent's approximations with their bars, and the value-not-limit rule. -->
+
+### The Neighbouring Objects of the Degenerate-Scalar Case: The Full Model, the Two Massless Leaves and the Deformation
+
+<a href="articles_physics/the-neighbouring-objects-of-the-degenerate-scalar-case.html">The Neighbouring Objects of the Degenerate-Scalar Case: The Full Model, the Two Massless Leaves and the Deformation</a>
+<!-- the neighbours with their separating numbers, the refusals, the deformation parameter and the open pole-mass question. -->
 
 ## Biquaternion Universe Primordial Model Tree Level
 
