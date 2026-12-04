@@ -15,7 +15,7 @@ $$
 
 **Why the answer is not obvious.** A deletion removes a structure the group admits, and a reader may expect the admitted count to fall with it. It does not, because the census counts the structures the group writes, and the group is unchanged. The deletion acts on the written list, not on the admissible one. This article separates the two lists and states which entries of each the case keeps.
 
-**Position.** The second article of *Biquaternion Universe Particle Primordial Model Traceless-Yukawa*. It cites [the content article](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html) and [the census](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html) for the roster and the ladder, and it adds the placement: which of the parent's rows survive at $y'=0$ and why no new term appears.
+**Position.** The second article of *Biquaternion Universe Particle Primordial Model Traceless-Yukawa*. It cites the parent for the roster and the ladder, and it adds the placement: which of the parent's rows survive at $y'=0$ and why no new term appears.
 
 ## The Roster
 
@@ -166,9 +166,5 @@ The traceless-Yukawa case changes no field and no rung of the census. It keeps f
 
 ## Further Reading
 
-- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html). The roster as the parent states it.
-- [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The ladder and the six zeros.
-- [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows.
-- [The Yukawa Block Above $M_{\mathrm{VR}}$](the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html). The two structures and the tie.
 - [The Density and the Action of the Traceless-Yukawa Case](the-density-and-the-action-of-the-traceless-yukawa-case.html). The ten rows written as one action.
 - [Biquaternion Universe Particle Primordial Model Traceless-Yukawa](../physics.html). The category.

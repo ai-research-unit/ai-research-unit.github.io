@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) writes eleven rows. Rows $10$ and $11$ are the two Yukawa structures, and each carries one coefficient. What is the model that remains when the trace-Yukawa coefficient $y'$ is set to zero and the traceless one is kept?
+**The question.** The parent's display writes eleven rows. Rows $10$ and $11$ are the two Yukawa structures, and each carries one coefficient. What is the model that remains when the trace-Yukawa coefficient $y'$ is set to zero and the traceless one is kept?
 
 **The answer.**
 
@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$ only: the group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, and no gauge direction carries a mass. The direction $D$ used below is a reference direction in the scalar's field space. It is not a vacuum expectation value, and no mass is computed in the phase.
 
-**Position.** The first article of *Biquaternion Universe Particle Primordial Model Traceless-Yukawa*. It cites the parent's premise ([The Primordial Model at Universe Creation](the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html)) and the parent's expression ([The Complete Lagrangian Density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html)), and it adds one thing: the reading of that expression at $y'=0$, with the counts that follow and the one number that follows them.
+**Position.** The first article of *Biquaternion Universe Particle Primordial Model Traceless-Yukawa*. It cites the parent's premise and the parent's expression, and it adds one thing: the reading of that expression at $y'=0$, with the counts that follow and the one number that follows them.
 
 ## The Display and the Row That Carries $y'$
 
@@ -45,7 +45,7 @@ Row $10$ contracts the traceless part, which is the $\mathbf{15}$. Row $11$ cont
 
 ## A Deletion, Not a Value
 
-The case tree states the lemma this article uses: zeroing an owned coefficient deletes exactly the rows it owns. The lemma is the row surgery's, stated and audited in [The Case as a Named Deletion](the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit.html); the primordial tree applies it to this display. Row $11$ is owned by $y'$ and by nothing else, so the deletion is one row and no remainder.
+The case tree states the lemma this article uses: zeroing an owned coefficient deletes exactly the rows it owns. The lemma is the case tree's, and the tree applies it to this display. Row $11$ is owned by $y'$ and by nothing else, so the deletion is one row and no remainder.
 
 **The move is exact.** A truncation deletes rows and owes an error bar, because it discards terms that the full theory would have supplied. This deletion discards nothing that the case claims: the case *is* the model without the trace structure. The remainder is zero, and the case owes no error bar.
 
@@ -106,11 +106,11 @@ $$
 
 **Why the matrix is traceless.** $\operatorname{tr}\mathbb M=y\operatorname{tr}\Xi_{0}=0$. The four eigenvalues sum to zero, which is the matrix statement of the same fact: one line carries $-3yv$ and three carry $+yv$.
 
-**The strongest objection.** A reader may say that a ratio of field-dependent eigenvalues is not a prediction. That is correct, and the article does not claim otherwise. The prediction is conditional on the direction: *if* the scalar sits on $D$, the ratio is $-3$. The potential's job is to say whether it sits there, and [the trace-direction article](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html) shows that it does not: the vacuum lies off the traceless line. The number is the operator's statement on the line, and its falsification is a separate statement about where the minimum sits.
+**The strongest objection.** A reader may say that a ratio of field-dependent eigenvalues is not a prediction. That is correct, and the article does not claim otherwise. The prediction is conditional on the direction: *if* the scalar sits on $D$, the ratio is $-3$. The potential's job is to say whether it sits there, and the trace-direction article shows that it does not: the vacuum lies off the traceless line. The number is the operator's statement on the line, and its falsification is a separate statement about where the minimum sits.
 
 ## The Fork
 
-Row $10$ is printed with the projector. The corpus's Yukawa block article computes masses from the matrix. The two operators are related exactly:
+Row $10$ is printed with the projector. The parent's Yukawa block computes masses from the matrix. The two operators are related exactly:
 
 $$
 y\,\bar\xi\,\Xi_{0}\,\xi
@@ -122,11 +122,11 @@ The identity follows from $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ 
 - **Row $10$ as printed.** $\mathbb M=y\Xi_{0}=yvD$: signed ratio $-3$, magnitude $3$, at every trace.
 - **The matrix operator.** $m_{\ell}=y(t-3v)$ and $m_{q}=y(t+v)$, so the signed ratio is $\kappa=(t-3v)/(t+v)=(\tau-3)/(\tau+1)$ with $\tau=t/v$, and it moves with the trace.
 
-The fork is inside that article as much as between the two: its display writes $\Xi_{0}$, and its mass formulas use $\Xi$. The two coincide at $\tau=0$, where $\Xi_{0}=\Xi=vD$. They differ at every other trace. They cannot both be right for the same $y'=0$ case, and the corpus contains both: the census prints $\Xi_{0}$, and the Yukawa block article's mass formulas use $\Xi$.
+The fork is inside the parent as much as between the two readings: the display writes $\Xi_{0}$, and the Yukawa block's mass formulas use $\Xi$. The two coincide at $\tau=0$, where $\Xi_{0}=\Xi=vD$. They differ at every other trace. They cannot both be right for the same $y'=0$ case, and the corpus contains both: the census prints $\Xi_{0}$, and the Yukawa block's mass formulas use $\Xi$.
 
 **The measurement that decides.** The corpus quotes $m_{e}/m_{d}=0.109$. The printed projector gives magnitude $3$, a factor $27$ away. The matrix operator gives $\lvert\kappa\rvert$, which equals $3$ at $\tau=0$ and at $\tau=-3$ and can be tuned elsewhere. So the measurement excludes the printed projector's exact ratio of $3$ by a factor $27$, and it does not rescue the matrix operator either, because the potential's vacuum sits at $\tau<0$ with $\lvert\kappa\rvert\ge2.1$. The fork and the falsification are two statements. This article states both and patches neither.
 
-**A second, smaller difference.** The census writes row $11$ as $y'(\operatorname{tr}\Xi)\bar\xi\xi$; the Yukawa block article writes $y'\,\tfrac14(\operatorname{tr}\Xi)\bar\xi\xi$. The two differ by a rescaling of the coefficient, $y'_{\mathrm{article}}=4y'_{\mathrm{census}}$. With the census normalization the masses are $m_{\ell}=-3yv+4y't$ and $m_{q}=+yv+4y't$, and the tie that reproduces $y\bar\xi\Xi\xi$ is $y'=\tfrac14y$. At $y'=0$ the factor is immaterial. This is why the fork is in row $10$ and not in $y'$.
+**A second, smaller difference.** The census writes row $11$ as $y'(\operatorname{tr}\Xi)\bar\xi\xi$; the Yukawa block writes $y'\,\tfrac14(\operatorname{tr}\Xi)\bar\xi\xi$. The two differ by a rescaling of the coefficient, $y'_{\mathrm{block}}=4y'_{\mathrm{census}}$. With the census normalization the masses are $m_{\ell}=-3yv+4y't$ and $m_{q}=+yv+4y't$, and the tie that reproduces $y\bar\xi\Xi\xi$ is $y'=\tfrac14y$. At $y'=0$ the factor is immaterial. This is why the fork is in row $10$ and not in $y'$.
 
 ## The Algebra That Does Not Move
 
@@ -166,7 +166,7 @@ The Yukawa branch of the case tree has three leaves, and this category is the mi
 | the traceless-Yukawa case | $10$ | $7$ | $8$ | $4$ | row $11$ |
 | the trace-Yukawa case | $10$ | $7$ | $8$ | $4$ | row $10$ |
 
-The order is the order of the two singlets. The traceless case keeps the $\mathbf{15}$ contraction; the trace case keeps the $\mathbf{1}$ contraction; the no-Yukawa case keeps neither. The tie is not a leaf. It is a coefficient relation inside the parent, and it is the object of the Yukawa block article's mass formulas.
+The order is the order of the two singlets. The traceless case keeps the $\mathbf{15}$ contraction; the trace case keeps the $\mathbf{1}$ contraction; the no-Yukawa case keeps neither. The tie is not a leaf. It is a coefficient relation inside the parent, and it is the object of the Yukawa block's mass formulas.
 
 The composition with the coupling branch gives one more corner: $g_{4}=0$ and $y'=0$, ten rows, two interaction types, seven phase constants. It is the force-free traceless-Yukawa corner, and it is the only corner of this category that loses the gauge sector.
 
@@ -203,9 +203,6 @@ The traceless-Yukawa case is the primordial display read at $y'=0$. The coeffici
 
 ## Further Reading
 
-- [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The expression this article reads at $y'=0$.
 - [The Fields and Admissible Terms of the Traceless-Yukawa Case](the-fields-and-admissible-terms-of-the-traceless-yukawa-case.html). The roster and the ten rows.
 - [The Density and the Action of the Traceless-Yukawa Case](the-density-and-the-action-of-the-traceless-yukawa-case.html). The action written once.
-- [The Yukawa Block Above $M_{\mathrm{VR}}$](the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html). The two structures and the three numbers.
-- [The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html). Where the potential's minimum sits, and why the ratio is falsified.
 - [Biquaternion Universe Particle Primordial Model Traceless-Yukawa](../physics.html). The category.

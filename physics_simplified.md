@@ -2534,9 +2534,10 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      is $3$. The ratio is independent of $t$ and of $y$. **The fork.** The printed row and the matrix operator
      $y\bar\xi\Xi\xi$ differ by a quarter of the trace and coincide only at $\tau=0$; a measurement of
      $m_{\ell}/m_{q}$ decides, and the corpus's $m_{e}/m_{d}=0.109$ excludes the printed ratio of $3$ by a
-     factor $27$. **Three articles so far**, and the sections after them are empty with their reasons
-     stated: the classical half is where the deletion's statement is, and the quantum chain is what a second
-     Yukawa value would need in order to be followed that far. -->
+     factor $27$. **Twenty articles**, each with a simplified twin, in six groups: the action, the equation
+     and its solutions, the quantum apparatus, the applications, the fluid and the thermodynamics, and the
+     informational shelf with the two ledgers. Nine carry the case's own statements and eleven state
+     non-changes. -->
 
 ### The action
 
@@ -2562,35 +2563,202 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The field equation and its solutions
 
-<!-- to write: *The Field Equation of the Traceless-Yukawa Case* and *The Traceless Yukawa: The Mass Matrix, the
-     Factor Three and the Trace That Does Not Enter*, each with its simplified twin. **The equation is the parent's,
-     sourced**, because $g_{4}\neq0$; the new statement is that the fermion mass matrix is $y\Xi_{0}$ and therefore
-     traceless. **The solutions article carries the number**: the eigenvalues, the signed and physical ratios, the
-     independence of $t$ and $y$, the tie's $\kappa=(t-3v)/(t+v)$, and the fork. -->
+<a href="articles_physics_simplified/the-field-equation-of-the-traceless-yukawa-case_simplified.html">The Field Equation of the Traceless-Yukawa Case: The Parent's Connection Equation and a Fermion Mass Matrix That Is Traceless (simplified)</a>
+<!-- **A connector, and its one new statement is the mass matrix.** The connection equation is the parent's and
+     sourced, because $g_{4}\neq0$; the fermion equation is $(iD\!\!\!/\,+y\Xi_{0})\xi=0$, so the mass matrix
+     is $\mathbb M=y\Xi_{0}$, traceless, and the four lines sum to zero mass at every trace. -->
+
+<a href="articles_physics_simplified/the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter_simplified.html">The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter (simplified)</a>
+<!-- **The number.** $\mathbb M=y\Xi_{0}=yvD$ has eigenvalues $-3yv$ and $+yv$ three times: the signed ratio
+     $-3$, the physical ratio $3$, independent of $t$ and $y$. **The competitor**: the tie's
+     $\kappa=(t-3v)/(t+v)$ moves with the trace, and the fork is stated at full strength. -->
 
 ### The quantum apparatus
 
-<!-- to write: the chain, the diagram, the regulator, the one-loop coefficient and the effective theory, each with
-     its simplified twin. **Almost all of them are non-changes**: $b_{0}=34/3$ is the parent's, the ghosts and the
-     BRST system are the parent's, and the one structural difference is that the fermion determinant depends on
-     $\Xi_{0}$ only, so it is independent of the trace. -->
+<a href="articles_physics_simplified/the-promotion-of-the-traceless-yukawa-case_simplified.html">The Promotion of the Traceless-Yukawa Case (simplified)</a>
+<!-- **A connector**: the ghosts, the Fock space and the promotion map are the parent's, and the fermion
+     two-point sector carries one mass insertion instead of two. -->
+
+<a href="articles_physics_simplified/the-chain-of-the-traceless-yukawa-case_simplified.html">The Chain of the Traceless-Yukawa Case (simplified)</a>
+<!-- **A decoupling**: the fermion determinant depends on $\Xi_{0}$ only, so the functional splits into a
+     trace-direction factor free of fermions and a traceless factor that carries them. -->
+
+<a href="articles_physics_simplified/the-diagram-and-the-cross-section-of-the-traceless-yukawa-case_simplified.html">The Diagram and the Cross Section of the Traceless-Yukawa Case (simplified)</a>
+<!-- **The vertex list minus the trace vertex**: the surviving Yukawa vertex carries $\Xi_{0}$, and every
+     diagram with the deleted vertex is identically zero rather than cancelled. -->
+
+<a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-traceless-yukawa-case_simplified.html">The Regulator and the Subtraction of the Traceless-Yukawa Case (simplified)</a>
+<!-- **The parent's subtraction**, with no Yukawa counterterm needed for the trace direction; the one changed
+     entry is the Yukawa block's number count, three to one. -->
+
+<a href="articles_physics_simplified/the-one-loop-coefficient-of-the-traceless-yukawa-case_simplified.html">The One-Loop Coefficient of the Traceless-Yukawa Case (simplified)</a>
+<!-- **$b_{0}=34/3$ is the parent's**, and the Yukawa enters only at two loops, so $y'=0$ moves no one-loop
+     coefficient of the gauge running. -->
+
+<a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-traceless-yukawa-case_simplified.html">What the Coefficient Is for in the Traceless-Yukawa Case (simplified)</a>
+<!-- **A running coefficient is not a mass**: the running of $\alpha_{4}$ is the parent's, and the case's
+     number is the ratio on $D$, which no coefficient carries. -->
+
+<a href="articles_physics_simplified/the-effective-theory-of-the-traceless-yukawa-case_simplified.html">The Effective Theory of the Traceless-Yukawa Case (simplified)</a>
+<!-- **The fermion loop sees $\Xi_{0}$**, so the one-loop potential's trace part is the classical one plus
+     scalar loops only; the fermion term is
+     $-\frac{y^{4}v^{4}}{16\pi^{2}}[81\ln\frac{9y^{2}v^{2}}{\mu^{2}}+3\ln\frac{y^{2}v^{2}}{\mu^{2}}-126]$ on
+     $D$, one heavy and three light in the ratio $27$. -->
+
+<a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-traceless-yukawa-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Traceless-Yukawa Case (simplified)</a>
+<!-- **No representation changed**, so the BRST system, the Ward identities and the anomaly cancellation are
+     the parent's; one Yukawa modulus is the only matter parameter the deletion leaves. -->
 
 ### The applications
 
-<!-- to write: *The Applications of the Traceless-Yukawa Case*, with its simplified twin. **The gauge sector
-     survives in full**, so gauge scattering and running are present; the quartic and the traceless Yukawa give the
-     scalar and fermion processes; the trace-Yukawa process is absent identically. -->
+<a href="articles_physics_simplified/the-applications-of-the-traceless-yukawa-case_simplified.html">The Applications of the Traceless-Yukawa Case: The Gauge and Scalar--Yukawa Processes That Survive (simplified)</a>
+<!-- **The gauge sector survives in full**, so gauge scattering and running are present; the quartic and the
+     traceless Yukawa give the scalar and fermion processes; the trace-Yukawa process is absent identically. -->
+
+<a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-traceless-yukawa-case_simplified.html">The Force on a Trajectory in the Traceless-Yukawa Case (simplified)</a>
+<!-- **Both Wong terms survive**, because the connection sector does; the one difference is the mass matrix the
+     trajectory carries, $y\Xi_{0}$ instead of $y\Xi$, so the trace direction exerts no Yukawa force. -->
 
 ### The fluid's equations and their solutions
 
-<!-- to write: *The Fluid Equations of the Traceless-Yukawa Case*, with its simplified twin. **The parent's fluid is
-     unchanged**, and no fermion-built moment sees the trace direction. -->
+<a href="articles_physics_simplified/the-fluid-equations-of-the-traceless-yukawa-case_simplified.html">The Fluid Equations of the Traceless-Yukawa Case (simplified)</a>
+<!-- **The parent's fluid is unchanged**: the chart contains no Yukawa coefficient, so the four densities and
+     fifteen vorticities stand, and $\bar\xi\xi$ is the only bilinear that ever saw the trace direction. -->
 
 ### The thermodynamic equations and their solutions
 
-<!-- to write: *The Thermodynamics of the Traceless-Yukawa Case: The Parent's Bath and the Traceless Yukawa*, with
-     its simplified twin. **The parent's bath and trace identity are unchanged**; the Yukawa contributes one
-     structure instead of two, and the trace direction carries no fermionic degrees of freedom. -->
+<a href="articles_physics_simplified/the-thermodynamics-of-the-traceless-yukawa-case_simplified.html">The Thermodynamics of the Traceless-Yukawa Case: The Parent's Bath and the Traceless Yukawa (simplified)</a>
+<!-- **The parent's bath and trace identity are unchanged**; the Yukawa contributes one structure instead of
+     two, and the trace direction carries no fermionic degrees of freedom. -->
+
+### The informational sector, the cases and the neighbours
+
+<a href="articles_physics_simplified/the-informational-sector-in-the-traceless-yukawa-case_simplified.html">The Informational Sector in the Traceless-Yukawa Case (simplified)</a>
+<!-- **Fifteen graded directions**: the fermion bilinear couples to $\Xi_{0}$, so the trace direction is
+     outside the fermionic algebra the sector grades, though it keeps its entropy. -->
+
+<a href="articles_physics_simplified/the-particular-cases-and-approximations-of-the-traceless-yukawa-case_simplified.html">The Particular Cases and Approximations of the Traceless-Yukawa Case (simplified)</a>
+<!-- **Three leaves and no fourth**: no Yukawa $9$ rows, traceless $10$, trace $10$; the two Yukawa leaves
+     differ by their spectra and not by their counts, and the tie is a coefficient relation. -->
+
+<a href="articles_physics_simplified/the-neighbouring-objects-of-the-traceless-yukawa-case_simplified.html">The Neighbouring Objects of the Traceless-Yukawa Case (simplified)</a>
+<!-- **Four neighbours and one branch not taken**: the trace leaf, the tie, the bare mass and the
+     below-$\mathrm{VR}$ sector; the branch not taken is $y\bar\xi\Xi\xi$. -->
+
+
+
+## Biquaternion Universe Primordial Model Massless-Traceless
+
+<!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
+     $\Xi=0$ and no gauge direction carries a mass. **The rule is the parent's rule with one constant zeroed**:
+     $\mu_{\Xi}$ owns row $4$ whole, the scalar mass row, so the row list falls from eleven to ten and the
+     spectrum becomes fifteen at $0$ and one at $4\mu_{s}$. **The counts**: $11\to10$ rows, $7\to7$ types,
+     $10=1+2+4+3\to9=1+1+4+3$ phase constants, $4\to4$ blocks, and the model ledger $15=10+5\to14=9+5$ on its
+     own line. **A point and not a limit**: no observable is held fixed, so no correction of order $\mu_{\Xi}$
+     survives and the category owes no error bar. **The central question** is not the spectrum but the
+     selection: with the tree potential flat along the traceless directions, an entire orbit of directions costs
+     the same, and the catalogue's usual answer — read the Hessian and minimise — has nothing to read. **The
+     answer is two-fold**: the orbit is selected by the one-loop potential's competition between the quartic
+     shape $f(\hat U)$ and the coefficient $A(\hat U)$, and the point on the orbit is a rotation, because
+     $V_{\text{eff}}$ is $\mathrm{SU}(4)$-invariant. **What the category must not be confused with.** It is not
+     the degenerate-scalar case $\mu_{s}=0$, which deletes the other row and keeps sixteen at one mass; it is not
+     the massless-scalar case, which deletes both; it is not the no-potential case; and it is not a limit of the
+     parent. Below $M_{\mathrm{VR}}$ stands *Biquaternion Universe Vacuum Restructuring*, where the vacuum is
+     taken and the fifteen's loop-induced masses appear as a spectrum. **The one number.** At the identity
+     background the scalar sector's coefficient is $0.0570\,\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$, three
+     times a doublet's; at the condensate's orbit it is $\operatorname{tr}H^{2}/64\pi^{2}$ and smaller, and the
+     article that states it also states what it is not. **The count is twenty articles**, every one of them the
+     case's own, each with a simplified twin. The parent's articles are cited inside the articles and not in
+     this menu, which lists this category only. -->
+
+### The action
+
+<!-- 3 articles. -->
+
+<a href="articles_physics_simplified/origin-of-the-model-the-massless-traceless-value_simplified.html">Origin of the Model: The Massless-Traceless Value (simplified)</a>
+<!-- the deletion, the four counts, the ledger $15\to14=9+5$, the fifteen zero modes, and the conventions of the
+     category. -->
+
+<a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-massless-traceless-case_simplified.html">The Fields and Admissible Terms of the Massless-Traceless Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display (simplified)</a>
+<!-- the roster unchanged, the ten rows with a gap at four, the $15+1$ split, and the two quartics that survive. -->
+
+<a href="articles_physics_simplified/the-density-and-the-action-of-the-massless-traceless-case_simplified.html">The Density and the Action of the Massless-Traceless Case: The Ten-Row Display at $\mu_{\Xi}=0$ and the Trace Spectator (simplified)</a>
+<!-- the ten-row action, the quartic on the traceless hyperplane, and the trace as a spectator with a mass. -->
+
+### The equation and its solutions
+
+<!-- 2 articles. -->
+
+<a href="articles_physics_simplified/the-field-equation-of-the-massless-traceless-case_simplified.html">The Field Equation of the Massless-Traceless Case: A Massless Traceless Block and a Massive Trace (simplified)</a>
+<!-- the parent's three equations, the fifteen zero modes, and the trace at $4\mu_{s}$. -->
+
+<a href="articles_physics_simplified/the-solutions-of-the-massless-traceless-case_simplified.html">The Solutions of the Massless-Traceless Case: Fifteen Zero Modes, One $4\mu_{s}$ Mode and the Flat Directions (simplified)</a>
+<!-- the tree spectrum, the flat manifolds, and the word Goldstone refused. -->
+
+### The applications
+
+<!-- 2 articles. -->
+
+<a href="articles_physics_simplified/the-applications-of-the-massless-traceless-case_simplified.html">The Applications of the Massless-Traceless Case: The Gauge and Yukawa Processes and a Scalar Sector With No Tree-Level Mass (simplified)</a>
+<!-- the parent's processes, and the scalar mass insertions that move to one loop. -->
+
+<a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-massless-traceless-case_simplified.html">The Force on a Trajectory in the Massless-Traceless Case: The Parent's Wong Terms and a Massless Traceless Block (simplified)</a>
+<!-- both Wong terms survive, and the trace's $4\mu_{s}$ supplies the one gradient. -->
+
+### The quantum apparatus
+
+<!-- 4 articles. -->
+
+<a href="articles_physics_simplified/the-promotion-of-the-massless-traceless-case_simplified.html">The Promotion of the Massless-Traceless Case: Fifteen Massless Scalars and the Fock Space (simplified)</a>
+<!-- the parent's ghosts, the massless fifteen, and the infrared problem the promotion inherits. -->
+
+<a href="articles_physics_simplified/the-chain-of-the-massless-traceless-case_simplified.html">The Chain of the Massless-Traceless Case: A Gaussian With Zero Modes and the Determinant That Needs the Loop (simplified)</a>
+<!-- the zero-mode determinant, its divergence, and the one-loop potential as the first nontrivial term. -->
+
+<a href="articles_physics_simplified/the-diagram-and-the-cross-section-of-the-massless-traceless-case_simplified.html">The Diagram and the Cross Section of the Massless-Traceless Case: Massless Scalar Propagators and the Infrared (simplified)</a>
+<!-- the parent's vertices, massless scalar propagators, and the infrared that the diagram's legs bring. -->
+
+<a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-massless-traceless-case_simplified.html">The Regulator and the Subtraction of the Massless-Traceless Case: The Missing Mass Counterterm and the Infrared Regulator (simplified)</a>
+<!-- the absent $\delta\mu_{\Xi}$ counterterm, the infrared regulator, and the trace's decoupling. -->
+
+### The coefficient and the effective theory
+
+<!-- 4 articles. -->
+
+<a href="articles_physics_simplified/the-one-loop-coefficient-of-the-massless-traceless-case_simplified.html">The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With (simplified)</a>
+<!-- the coefficient as three sectors, its values at $D$ and $E$, and the identity-background ceiling. -->
+
+<a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-massless-traceless-case_simplified.html">What the Coefficient Is For in the Massless-Traceless Case: Dimensional Transmutation and the Only Scale in the Phase (simplified)</a>
+<!-- the transmutation formula, the depth $-\tfrac12A\phi_{*}^{4}$, and the running's other face. -->
+
+<a href="articles_physics_simplified/the-effective-theory-of-the-massless-traceless-case_simplified.html">The Effective Theory of the Massless-Traceless Case: What Chooses the Condensate Direction (simplified)</a>
+<!-- the four determinants, the rule that maximises $A e^{-2(f+B)/A}$, the two orbits, and orbit versus point. -->
+
+<a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-traceless-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Traceless Case: A Classical Trace That Vanishes (simplified)</a>
+<!-- the inherited BRST complex, the inherited anomaly, and the vanishing classical trace. -->
+
+### The fluid, the thermodynamics and the informational shelf
+
+<!-- 3 articles. -->
+
+<a href="articles_physics_simplified/the-fluid-equations-of-the-massless-traceless-case_simplified.html">The Fluid Equations of the Massless-Traceless Case: Four Densities Without a Mass Term (simplified)</a>
+<!-- the chart unchanged, the linear term gone, and the trace's gap. -->
+
+<a href="articles_physics_simplified/the-thermodynamics-of-the-massless-traceless-case_simplified.html">The Thermodynamics of the Massless-Traceless Case: A Radiation-Like Fifteen and a Boltzmann-Suppressed Trace (simplified)</a>
+<!-- the count $60$ and $59$, the two baths, and the loop-generated vacuum energy. -->
+
+<a href="articles_physics_simplified/the-informational-sector-in-the-massless-traceless-case_simplified.html">The Informational Sector in the Massless-Traceless Case: The Same Grading and a Degenerate Ground State (simplified)</a>
+<!-- the grading and the Gelfand space unchanged, and the state's support grown. -->
+
+### The two ledgers
+
+<!-- 2 articles. -->
+
+<a href="articles_physics_simplified/the-particular-cases-and-approximations-of-the-massless-traceless-case_simplified.html">The Particular Cases and Approximations of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule (simplified)</a>
+<!-- the lattice, the incomparability of the two single deletions, and each approximation's own bar. -->
+
+<a href="articles_physics_simplified/the-neighbouring-objects-of-the-massless-traceless-case_simplified.html">The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not (simplified)</a>
+<!-- seven corpus neighbours, three literature neighbours, and the tuned-versus-protected distinction. -->
 
 ## Biquaternion Universe Primordial Model Tree Level
 

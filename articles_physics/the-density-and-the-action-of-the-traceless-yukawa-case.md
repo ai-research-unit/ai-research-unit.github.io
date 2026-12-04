@@ -15,7 +15,7 @@ $$
 
 **The one change inside the expression.** The gauge sector is the parent's, the scalar potential is the parent's, the auxiliary rows are the parent's. The Yukawa block loses its second row, and the surviving row couples the fermion pair to the projector $\Xi_{0}$ and not to the matrix $\Xi$. That is the whole difference, and it is one term.
 
-**Position.** The third article of *Biquaternion Universe Particle Primordial Model Traceless-Yukawa*. It writes the action once and compares it row by row with [the parent's display](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). It does not re-derive the rows; it places them.
+**Position.** The third article of *Biquaternion Universe Particle Primordial Model Traceless-Yukawa*. It writes the action once and compares it row by row with the parent's display. It does not re-derive the rows; it places them.
 
 ## The Action Written Once
 
@@ -133,7 +133,7 @@ In terms of the trace coordinate, the fifteen traceless modes have mass $\mu_{\X
 
 **The quartic part.** The four monomials $\operatorname{tr}\Xi^{4}$, $(\operatorname{tr}\Xi^{2})^{2}$, $(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{4}$ mix the trace and the traceless parts. The case keeps the mixing. It is the reason the trace component is not a closed sector once the quartic is present, and the reason the trace *direction* is the only closed reduction the model has.
 
-**Why the potential matters to this case.** The potential decides where the scalar sits. The case's number is stated on the direction $D$. Whether the minimum lies on that direction is the potential's question, and [the trace-direction article](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html) answers it: the minimum does not lie on the traceless line. The action written here is what that article varies.
+**Why the potential matters to this case.** The potential decides where the scalar sits. The case's number is stated on the direction $D$. Whether the minimum lies on that direction is the potential's question, and the trace-direction article answers it: the minimum does not lie on the traceless line. The action written here is what that article varies.
 
 ## The Fixing, the Ghosts and the Angle
 
@@ -202,8 +202,5 @@ The action of the traceless-Yukawa case is the parent's display with row $11$ de
 
 ## Further Reading
 
-- [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The parent display this action deletes one row from.
 - [The Fields and Admissible Terms of the Traceless-Yukawa Case](the-fields-and-admissible-terms-of-the-traceless-yukawa-case.html). The roster and the ten rows.
-- [The Yukawa Block Above $M_{\mathrm{VR}}$](the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html). The two structures and the three numbers.
-- [The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html). What the potential does with the trace direction.
 - [Biquaternion Universe Particle Primordial Model Traceless-Yukawa](../physics.html). The category.

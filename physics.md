@@ -3144,8 +3144,8 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      \bar\xi\xi$, and coincide only at $\tau=0$ (and in magnitude at $\tau=-3$). They cannot both be right; a
      measurement of $m_{\ell}/m_{q}$ decides, and the corpus's $m_{e}/m_{d}=0.109$ excludes the printed ratio
      of $3$ by a factor $27$. The category states both and patches neither. **The count is twenty
-     sections and thirty-six articles**, twenty of them the case's own — each with a simplified twin — and
-     sixteen cited from the parent and the neighbouring categories. -->
+     sections and twenty articles**, every one of them the case's own — each with a simplified twin. The
+     parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
 
 ### Origin of the Model: The Traceless-Yukawa Value
 
@@ -3159,24 +3159,13 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      matrix operator, with the measurement that decides; and **the conventions of the category**, printed here
      once. -->
 
-<a href="articles_physics/the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html">The Primordial Model at Universe Creation: $\mathrm{SU}(4)$ as a Minimal Biquaternion-Compatible Symmetry</a>
-<!-- the parent's premise, cited and not re-derived: the model is assumed at universe creation; the internal
-     quartet is a four-dimensional complex copy; its full operator algebra is $M_4(\mathbb{C})$; the compact
-     traceless part is $\mathrm{SU}(4)$, dimension fifteen, rank three, one coupling. The article is the rung this
-     category hangs from, and the deletion taken here removes one row of the display the rung states. -->
-
 <a href="articles_physics/origin-of-the-model-the-traceless-yukawa-value.html">Origin of the Model: The Traceless-Yukawa Value</a>
 <!-- the category's first article, and it prints the conventions. The claim: the category is the particular case
      $y'=0$ of the primordial display, a deletion of one row and not a limit and not a truncation. **The four
-     counts**, each with its reason; **the ledger** on its own line; **the number** on the reference direction $D$;
-     **the fork** stated at full strength, including the smaller factor-four difference in row $11$'s
-     normalization; **the algebra that does not move**, since the deletion is in the matter sector; and **the
-     position among the cases**, the traceless case between the trace-Yukawa and the no-Yukawa leaves. -->
-
-<a href="articles_physics/the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$</a>
-<!-- the expression this case reads at $y'=0$: eleven written rows in five blocks, seven interaction types, ten
-     constants, plus the fixing with $\zeta$ and the angle $\theta_{4}$ with no row. Cited once, so that the
-     row-by-row comparison in §*The Density and the Action* has a parent to compare against. -->
+     counts**, each with its reason; **the ledger** on its own line; **the number** on the reference
+     direction $D$; **the fork** stated at full strength, including the smaller factor-four difference in row
+     $11$'s normalization; **the algebra that does not move**, since the deletion is in the matter sector; and
+     **the position among the cases**, the traceless case between the trace-Yukawa and the no-Yukawa leaves. -->
 
 ### Fields, Representations and Admissible Terms
 
@@ -3192,27 +3181,14 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      two singlet contractions to one**: the $\mathbf{15}$ survives with $y$ and the $\mathbf1$ is deleted with
      $y'$. -->
 
-<a href="articles_physics/the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$: Fifteen Connections, Eight Weyl Fields and One Hermitian Scalar</a>
-<!-- the roster as the parent states it: the adjoint's fifteen, the fundamental and its conjugate as eight Weyl
-     fields, the Hermitian matrix in sixteen real components, with the counts of cells, pairs and arrays that the
-     parent's construction articles tabulate. Nothing here changes at $y'=0$, and the article is cited for the
-     content and not for a value. -->
-
-<a href="articles_physics/the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">The Census Above $M_{\mathrm{VR}}$: Nineteen Structures, Eighteen Admissible and Eleven Written</a>
-<!-- the ladder the case inherits unchanged: the four conditions, the eighteen admissible once the total derivative
-     is out, the seventeen in the canonical basis, the eleven written once the six declared zeros are out, and the
-     one structure the fourth condition excludes. **No rung is indexed by a Yukawa coefficient**, which is why this
-     category's roster and admitted list are its parent's and why the deletion is a reading of the last rung rather
-     than a shorter ladder. -->
-
 <a href="articles_physics/the-fields-and-admissible-terms-of-the-traceless-yukawa-case.html">The Fields and Admissible Terms of the Traceless-Yukawa Case: Fifteen Connections, Eight Weyl Fields and One Yukawa Structure</a>
 <!-- a placement and not a census. The roster at the deletion: fifteen connections in the adjoint, eight Weyl
-     fields in $\mathbf4\oplus\bar{\mathbf4}$ with sixteen states, one Hermitian $4\times4$ scalar with sixteen real
-     components. **The ladder that does not move**, $19\to18\to17\to11$, with the reason the deletion is not a rung;
-     **the ten rows with a gap at eleven**, and why the gap is kept; **the two singlets** of
+     fields in $\mathbf4\oplus\bar{\mathbf4}$ with sixteen states, one Hermitian $4\times4$ scalar with sixteen
+     real components. **The ladder that does not move**, $19\to18\to17\to11$, with the reason the deletion is
+     not a rung; **the ten rows with a gap at eleven**, and why the gap is kept; **the two singlets** of
      $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ and the one that survives; **the six declared
-     zeros** with their three warrants, and $\theta_{4}$ as a seventh absence that was never a row; and **what a
-     deletion cannot do**, since one line of the quartet is not a representation and the generation index is
+     zeros** with their three warrants, and $\theta_{4}$ as a seventh absence that was never a row; and **what
+     a deletion cannot do**, since one line of the quartet is not a representation and the generation index is
      inert. The section owns one sentence: no field and no admission changes, and the case is a shorter written
      list and not a shorter census. -->
 
@@ -3229,12 +3205,12 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      counts** $8=1+2+4+1$, four blocks, $9=8+1$ on its own line. -->
 
 <a href="articles_physics/the-density-and-the-action-of-the-traceless-yukawa-case.html">The Density and the Action of the Traceless-Yukawa Case: The Full $\mathrm{SU}(4)$ Display and the Deleted Trace Structure</a>
-<!-- the complete Lagrangian with $y'=0$, written once: the curvature with its commutator, the eight Weyl kinetic
-     terms, the scalar kinetic term, the two quadratics and four quartics, the surviving Yukawa row, the fixing,
-     the ghosts and the angle; then a row-by-row table against the parent, with a gap at row $11$; then the
-     projector and its identity; then the sectors that do not move and why; then the potential's trace mass
-     $\mu_{\Xi}+4\mu_{s}$ and the trace direction's fermion blindness; then the constants and the three counts kept
-     apart; then what the action is not — not force-free, not free, not the trace-Yukawa case, not the tie. -->
+<!-- the complete Lagrangian with $y'=0$, written once: the curvature with its commutator, the eight Weyl
+     kinetic terms, the scalar kinetic term, the two quadratics and four quartics, the surviving Yukawa row, the
+     fixing, the ghosts and the angle; then a row-by-row table against the parent, with a gap at row $11$; then
+     the projector and its identity; then the sectors that do not move and why; then the potential's trace mass
+     $\mu_{\Xi}+4\mu_{s}$ and the trace direction's fermion blindness; then the constants and the three counts
+     kept apart; then what the action is not — not force-free, not free, not the trace-Yukawa case, not the tie. -->
 
 <!-- no second article is planned for this slot. **The row-by-row table and the identity belong to the slot article
      above**; a separate density article would restate the same action to make the same counting point, and the
@@ -3243,132 +3219,347 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The Field Equation
 
-<!-- to write: *The Field Equation of the Traceless-Yukawa Case: The Parent's Connection Equation and a Fermion Mass
-     Matrix That Is Traceless*. **A connector, and its one new statement is the mass matrix.** The connection
-     equation is the parent's, sourced, because $g_{4}\neq0$ and both currents exist; the scalar equation is the
-     parent's matrix wave equation and does not see $y'$; the fermion equation is
-     $(iD\!\!\!/\,+y\Xi_{0})\xi=0$, whose mass matrix vanishes at $\Xi=0$ and equals $yvD$ on the reference
-     direction. **What the article must not do** is re-derive the variation: it states the three equations, the
-     leading term $\mathbb M=y\Xi_{0}$, and the one structural consequence — $\operatorname{tr}\mathbb M=0$, so the
-     four fermion lines sum to zero mass at every trace. -->
+<a href="articles_physics/the-field-equation-of-the-traceless-yukawa-case.html">The Field Equation of the Traceless-Yukawa Case: The Parent's Connection Equation and a Fermion Mass Matrix That Is Traceless</a>
+<!-- **A connector, and its one new statement is the mass matrix.** The connection equation is the parent's,
+     sourced, because $g_{4}\neq0$ and both currents exist; the scalar equation is the parent's matrix wave
+     equation and does not see $y'$; the fermion equation is $(iD\!\!\!/\,+y\Xi_{0})\xi=0$, whose mass matrix
+     vanishes at $\Xi=0$ and equals $yvD$ on the reference direction. **The article does not re-derive the
+     variation**: it states the three equations, the leading term $\mathbb M=y\Xi_{0}$, and the one structural
+     consequence — $\operatorname{tr}\mathbb M=0$, so the four fermion lines sum to zero mass at every trace. -->
 
 ### The Solutions: The Traceless Yukawa and the Number
 
-<!-- to write: *The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter*. **The
-     category's central article, and the one that carries the number.** $\mathbb M=y\Xi_{0}=yvD$; eigenvalues
-     $-3yv$ and $+yv$ three times; the signed ratio $-3$ and the physical-mass ratio $3$; the sign as a chiral
-     phase; the ratio independent of $t$ and of $y$; $\operatorname{tr}\mathbb M=0$. **The tie's contrast**: at
-     $y'=\tfrac14y$ the mass matrix is $y\Xi$, the ratio is $\kappa=(t-3v)/(t+v)$, and the trace does enter; the
-     two coincide at $\tau=0$ and in magnitude at $\tau=-3$. **The fork at full strength**, with the row-$11$
-     normalization difference and the measurement that decides. The parent's dispersions are cited, not
-     re-derived. -->
+<a href="articles_physics/the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter.html">The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter</a>
+<!-- **The category's central article, and the one that carries the number.** $\mathbb M=y\Xi_{0}=yvD$;
+     eigenvalues $-3yv$ and $+yv$ three times; the signed ratio $-3$ and the physical-mass ratio $3$; the sign
+     as a chiral phase; the ratio independent of $t$ and of $y$; $\operatorname{tr}\mathbb M=0$. **The tie's
+     contrast**: at $y'=\tfrac14y$ the mass matrix is $y\Xi$, the ratio is $\kappa=(t-3v)/(t+v)$, and the
+     trace does enter; the two coincide at $\tau=0$ and in magnitude at $\tau=-3$. **The fork at full
+     strength**, with the row-$11$ normalization difference and the measurement that decides. The parent's
+     dispersions are cited, not re-derived. -->
 
 ### The Applications
 
-<!-- to write: *The Applications of the Traceless-Yukawa Case: The Gauge and Scalar--Yukawa Processes That Survive*.
-     **A shelf, and the split is the parent's.** The five connection-carrying types survive, so gauge scattering and
-     the gauge running are present; the quartic gives $\Xi\Xi\to\Xi\Xi$; the surviving Yukawa gives
-     $\xi\xi\to\xi\xi$ and $\Xi\Xi\to\xi\xi$; the process that the deletion removes is the one whose vertex carried
-     the trace contraction, and it is absent identically rather than suppressed. **The article states the
-     classification rule**: a process is absent iff its only Yukawa vertex is the trace one. -->
+<a href="articles_physics/the-applications-of-the-traceless-yukawa-case.html">The Applications of the Traceless-Yukawa Case: The Gauge and Scalar--Yukawa Processes That Survive</a>
+<!-- **A shelf, and the split is the parent's.** The five connection-carrying types survive, so gauge
+     scattering and the gauge running are present; the quartic gives $\Xi\Xi\to\Xi\Xi$; the surviving Yukawa
+     gives $\xi\xi\to\xi\xi$ and $\Xi\Xi\to\xi\xi$; the process that the deletion removes is the one whose
+     vertex carried the trace contraction, and it is absent identically rather than suppressed. **The article
+     states the classification rule**: a process is absent iff its only Yukawa vertex is the trace one. -->
 
 ### The Force on a Trajectory from the Guidance Equation
 
-<!-- to write: *The Force on a Trajectory in the Traceless-Yukawa Case*. **A connector**: the parent's Wong terms
-     are unchanged, because the connection sector is unchanged, and the one difference is the mass matrix the
-     trajectory carries, $y\Xi_{0}$ instead of $y\Xi$. The article states the tracelessness and its consequence for
-     the force: the trace direction exerts no Yukawa force. -->
+<a href="articles_physics/the-force-on-a-trajectory-in-the-traceless-yukawa-case.html">The Force on a Trajectory in the Traceless-Yukawa Case</a>
+<!-- **A connector**: the parent's Wong terms are unchanged, because the connection sector is unchanged, and
+     the one difference is the mass matrix the trajectory carries, $y\Xi_{0}$ instead of $y\Xi$. The article
+     states the tracelessness and its consequence for the force: the trace direction exerts no Yukawa force. -->
 
 ### The Promotion
 
-<!-- to write: *The Promotion of the Traceless-Yukawa Case*. **A connector**: the parent's ghosts, Fock space and
-     promotion map are unchanged; the Yukawa block contributes one structure instead of two, so the fermion
-     two-point sector has one mass insertion rather than two. Nothing in the promotion depends on $y'$. -->
+<a href="articles_physics/the-promotion-of-the-traceless-yukawa-case.html">The Promotion of the Traceless-Yukawa Case</a>
+<!-- **A connector**: the parent's ghosts, Fock space and promotion map are unchanged; the Yukawa block
+     contributes one structure instead of two, so the fermion two-point sector has one mass insertion rather
+     than two. Nothing in the promotion depends on $y'$. -->
 
 ### The Chain
 
-<!-- to write: *The Chain of the Traceless-Yukawa Case*. **A carry, and its statement is a decoupling**: the
-     fermion determinant depends on $\Xi_{0}$ only, so it is independent of $\operatorname{tr}\Xi$. The chain's
-     defining functional therefore splits into a trace-direction factor that is free of fermions and a traceless
-     factor that carries them. The article states the split and does not re-derive the generating functional. -->
+<a href="articles_physics/the-chain-of-the-traceless-yukawa-case.html">The Chain of the Traceless-Yukawa Case</a>
+<!-- **A carry, and its statement is a decoupling**: the fermion determinant depends on $\Xi_{0}$ only, so it
+     is independent of $\operatorname{tr}\Xi$. The chain's defining functional therefore splits into a
+     trace-direction factor that is free of fermions and a traceless factor that carries them. The article
+     states the split and does not re-derive the generating functional. -->
 
 ### The Diagram and the Cross Section
 
-<!-- to write: *The Diagram and the Cross Section of the Traceless-Yukawa Case*. **A connector**: the parent's
-     vertex list minus the trace-Yukawa vertex. The surviving Yukawa vertex is momentum-independent and carries
-     $\Xi_{0}$; the trace-Yukawa vertex is absent, so every diagram with that vertex is identically zero rather than
-     cancelled. The cross sections are the parent's with one vertex removed. -->
+<a href="articles_physics/the-diagram-and-the-cross-section-of-the-traceless-yukawa-case.html">The Diagram and the Cross Section of the Traceless-Yukawa Case</a>
+<!-- **A connector**: the parent's vertex list minus the trace-Yukawa vertex. The surviving Yukawa vertex is
+     momentum-independent and carries $\Xi_{0}$; the trace-Yukawa vertex is absent, so every diagram with that
+     vertex is identically zero rather than cancelled. The cross sections are the parent's with one vertex
+     removed. -->
 
 ### The Regulator and the Subtraction
 
-<!-- to write: *The Regulator and the Subtraction of the Traceless-Yukawa Case*. **A connector with one structural
-     remark**: the trace direction leaves the Yukawa determinant, so no Yukawa counterterm is needed for it; the
-     regulator and the subtraction are the parent's, and the one changed entry is the Yukawa block's number count,
-     three to one. -->
+<a href="articles_physics/the-regulator-and-the-subtraction-of-the-traceless-yukawa-case.html">The Regulator and the Subtraction of the Traceless-Yukawa Case</a>
+<!-- **A connector with one structural remark**: the trace direction leaves the Yukawa determinant, so no
+     Yukawa counterterm is needed for it; the regulator and the subtraction are the parent's, and the one
+     changed entry is the Yukawa block's number count, three to one. -->
 
 ### The One-Loop Coefficient
 
-<!-- to write: *The One-Loop Coefficient of the Traceless-Yukawa Case*. **A carry, and its content is a
-     non-change**: the gauge beta function's one-loop coefficient is the parent's, $b_{0}=34/3$ with
-     $b_{0}=\tfrac{11}{3}C_{A}-\tfrac43T_{R}N_{f}-\tfrac16T_{S}$, $C_{A}=4$, $N_{f}=4$ and
-     $T_{S}(\mathbf{15}\oplus\mathbf1)=4$. **The Yukawa does not enter at one loop**, so $y'=0$ changes no
-     coefficient of the gauge running; the Yukawa enters at two loops, and the article says so. The derivation is
-     printed once, because the $-\tfrac16T_{S}$ term is the one a reader gets wrong. -->
+<a href="articles_physics/the-one-loop-coefficient-of-the-traceless-yukawa-case.html">The One-Loop Coefficient of the Traceless-Yukawa Case</a>
+<!-- **A carry, and its content is a non-change**: the gauge beta function's one-loop coefficient is the
+     parent's, $b_{0}=34/3$ with $b_{0}=\tfrac{11}{3}C_{A}-\tfrac43T_{R}N_{f}-\tfrac16T_{S}$, $C_{A}=4$,
+     $N_{f}=4$ and $T_{S}(\mathbf{15}\oplus\mathbf1)=4$. **The Yukawa does not enter at one loop**, so $y'=0$
+     changes no coefficient of the gauge running; the Yukawa enters at two loops, and the article says so. The
+     derivation is printed once, because the $-\tfrac16T_{S}$ term is the one a reader gets wrong. -->
 
 ### What the Coefficient Is For
 
-<!-- to write: *What the Coefficient Is for in the Traceless-Yukawa Case*. **A connector**: the parent's running of
-     $\alpha_{4}$ is unchanged, and the case's one number is the mass ratio on the reference direction. The article
-     keeps the two apart: a running coefficient is not a mass, and a mass matrix on a field-space direction is not a
-     prediction until the potential places the scalar. -->
+<a href="articles_physics/what-the-coefficient-is-for-in-the-traceless-yukawa-case.html">What the Coefficient Is for in the Traceless-Yukawa Case</a>
+<!-- **A connector**: the parent's running of $\alpha_{4}$ is unchanged, and the case's one number is the mass
+     ratio on the reference direction. The article keeps the two apart: a running coefficient is not a mass, and
+     a mass matrix on a field-space direction is not a prediction until the potential places the scalar. -->
 
 ### The Effective Theory
 
-<!-- to write: *The Effective Theory of the Traceless-Yukawa Case*. **A carry**: the one-loop effective potential
-     of the scalar is the parent's, because the fermion loop couples to $\Xi_{0}$ and therefore contributes nothing
-     to the trace direction. The article states the consequence — the trace potential is the classical one plus
-     scalar loops only — and cites the parent's computation. -->
+<a href="articles_physics/the-effective-theory-of-the-traceless-yukawa-case.html">The Effective Theory of the Traceless-Yukawa Case</a>
+<!-- **A carry**: the one-loop effective potential of the scalar is the parent's, because the fermion loop
+     couples to $\Xi_{0}$ and therefore contributes nothing to the trace direction. The article states the
+     consequence — the trace potential is the classical one plus scalar loops only — and cites the parent's
+     computation. -->
 
 ### The Gauge Promotion, the Anomaly and the Axioms
 
-<!-- to write: *The Gauge Identity, the Anomaly and the Axioms of the Traceless-Yukawa Case*. **A connector**: the
-     parent's $\mathrm{SU}(4)$ BRST system, Ward identities and anomaly cancellation are unchanged, because no
-     representation changed. The one Yukawa modulus is the only parameter the deletion leaves in the matter
-     sector. -->
+<a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-traceless-yukawa-case.html">The Gauge Identity, the Anomaly and the Axioms of the Traceless-Yukawa Case</a>
+<!-- **A connector**: the parent's $\mathrm{SU}(4)$ BRST system, Ward identities and anomaly cancellation are
+     unchanged, because no representation changed. The one Yukawa modulus is the only parameter the deletion
+     leaves in the matter sector. -->
 
 ### From the Element to the Fluid Equations
 
-<!-- to write: *The Fluid Equations of the Traceless-Yukawa Case*. **A connector**: the parent's fluid equations are
-     unchanged, and the trace direction is fermion-blind, so no fluid variable built from the fermion bilinear sees
-     it. The article states which moments the deletion leaves untouched. -->
+<a href="articles_physics/the-fluid-equations-of-the-traceless-yukawa-case.html">The Fluid Equations of the Traceless-Yukawa Case</a>
+<!-- **A connector**: the parent's fluid equations are unchanged, and the trace direction is fermion-blind, so
+     no fluid variable built from the fermion bilinear sees it. The article states which moments the deletion
+     leaves untouched. -->
 
 ### From the Fluid Equations to the Thermodynamic Equations
 
-<!-- to write: *The Thermodynamics of the Traceless-Yukawa Case: The Parent's Bath and the Traceless Yukawa*. **A
-     connector**: the parent's bath, its stress tensor and its trace identity are unchanged; the Yukawa's
-     contribution to the equation of state is that of one structure instead of two, and the trace direction carries
-     no fermionic degrees of freedom. -->
+<a href="articles_physics/the-thermodynamics-of-the-traceless-yukawa-case.html">The Thermodynamics of the Traceless-Yukawa Case: The Parent's Bath and the Traceless Yukawa</a>
+<!-- **A connector**: the parent's bath, its stress tensor and its trace identity are unchanged; the Yukawa's
+     contribution to the equation of state is that of one structure instead of two, and the trace direction
+     carries no fermionic degrees of freedom. -->
 
 ### The Informational Sector: Composition, Entanglement and Entropy
 
-<!-- to write: *The Informational Sector in the Traceless-Yukawa Case*. **A connector**: the parent's grading and
-     entanglement construction are unchanged; the one difference is that the fermion bilinear couples to fifteen
-     scalar directions, so the trace direction is not part of the fermionic algebra the sector grades. -->
+<a href="articles_physics/the-informational-sector-in-the-traceless-yukawa-case.html">The Informational Sector in the Traceless-Yukawa Case</a>
+<!-- **A connector**: the parent's grading and entanglement construction are unchanged; the one difference is
+     that the fermion bilinear couples to fifteen scalar directions, so the trace direction is not part of the
+     fermionic algebra the sector grades. -->
 
 ### The Particular Cases and Approximations
 
-<!-- to write: *The Particular Cases and Approximations of the Traceless-Yukawa Case*. **A carry**: the Yukawa
-     branch has three leaves — no-Yukawa $9$ rows, $6$ types, $7$ constants, $3$ blocks; traceless $10$, $7$, $8$,
-     $4$; trace-Yukawa $10$, $7$, $8$, $4$ — and the tie is not a leaf but a coefficient relation. The composition
-     with the coupling branch gives the corner $g_{4}=0$, $y'=0$: ten rows, two types, seven constants. The
-     approximations are the tie at $\tau=0$ and the force-free corner. -->
+<a href="articles_physics/the-particular-cases-and-approximations-of-the-traceless-yukawa-case.html">The Particular Cases and Approximations of the Traceless-Yukawa Case</a>
+<!-- **A carry**: the Yukawa branch has three leaves — no-Yukawa $9$ rows, $6$ types, $7$ constants, $3$
+     blocks; traceless $10$, $7$, $8$, $4$; trace-Yukawa $10$, $7$, $8$, $4$ — and the tie is not a leaf
+     but a coefficient relation. The composition with the coupling branch gives the corner $g_{4}=0$, $y'=0$:
+     ten rows, two types, seven constants. The approximations are the tie at $\tau=0$ and the force-free corner. -->
 
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
-<!-- to write: *The Neighbouring Objects of the Traceless-Yukawa Case*. **A carry**: the trace-Yukawa case, the
-     tied Yukawa model, the bare fermion mass and the below-$\mathrm{VR}$ Yukawa sector as neighbours; the
-     deformations that would restore the trace contraction; and the branch not taken, the one-matrix model
-     $y\bar\xi\Xi\xi$. None is a row of this display. -->
+<a href="articles_physics/the-neighbouring-objects-of-the-traceless-yukawa-case.html">The Neighbouring Objects of the Traceless-Yukawa Case</a>
+<!-- **A carry**: the trace-Yukawa case, the tied Yukawa model, the bare fermion mass and the
+     below-$\mathrm{VR}$ Yukawa sector as neighbours; the deformations that would restore the trace
+     contraction; and the branch not taken, the one-matrix model $y\bar\xi\Xi\xi$. None is a row of this
+     display. -->
+
+## Biquaternion Universe Primordial Model Massless-Traceless
+
+<!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
+     $\Xi=0$ and no gauge direction carries a mass. **The rule is the parent's rule with one constant zeroed**:
+     $\mu_{\Xi}$ owns row $4$ whole, the scalar mass row, so the row list falls from eleven to ten and the
+     spectrum becomes fifteen at $0$ and one at $4\mu_{s}$. **The counts**: $11\to10$ rows, $7\to7$ types,
+     $10=1+2+4+3\to9=1+1+4+3$ phase constants, $4\to4$ blocks, and the model ledger $15=10+5\to14=9+5$ on its
+     own line. **A point and not a limit**: no observable is held fixed, so no correction of order $\mu_{\Xi}$
+     survives and the category owes no error bar. **The central question** is not the spectrum but the
+     selection: with the tree potential flat along the traceless directions, an entire orbit of directions costs
+     the same, and the catalogue's usual answer — read the Hessian and minimise — has nothing to read. **The
+     answer is two-fold**: the orbit is selected by the one-loop potential's competition between the quartic
+     shape $f(\hat U)$ and the coefficient $A(\hat U)$, and the point on the orbit is a rotation, because
+     $V_{\text{eff}}$ is $\mathrm{SU}(4)$-invariant. **What the category must not be confused with.** It is not
+     the degenerate-scalar case $\mu_{s}=0$, which deletes the other row and keeps sixteen at one mass; it is not
+     the massless-scalar case, which deletes both; it is not the no-potential case; and it is not a limit of the
+     parent. Below $M_{\mathrm{VR}}$ stands *Biquaternion Universe Vacuum Restructuring*, where the vacuum is
+     taken and the fifteen's loop-induced masses appear as a spectrum. **The one number.** At the identity
+     background the scalar sector's coefficient is $0.0570\,\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$, three
+     times a doublet's; at the condensate's orbit it is $\operatorname{tr}H^{2}/64\pi^{2}$ and smaller, and the
+     article that states it also states what it is not. **The count is twenty articles**, every one of them the
+     case's own, each with a simplified twin. The parent's articles are cited inside the articles and not in
+     this menu, which lists this category only. -->
+
+### Origin of the Model: The Massless-Traceless Value
+
+<!-- the category's first article, and it prints the conventions. The category is the particular case
+     $\mu_{\Xi}=0$ of the primordial display, a deletion of one constant and not a limit. **The four counts**,
+     each with its reason; **the ledger** on its own line; **the spectrum** fifteen at $0$ and one at
+     $4\mu_{s}$; and **the central question** stated once, with the two-step answer pointing forward. -->
+
+<a href="articles_physics/origin-of-the-model-the-massless-traceless-value.html">Origin of the Model: The Massless-Traceless Value</a>
+<!-- the deletion, the four counts, the ledger $15\to14=9+5$, the fifteen zero modes, and the conventions of the
+     category. -->
+
+### The Fields and Admissible Terms of the Massless-Traceless Case
+
+<!-- a **carry**: the field list is the parent's to the letter and the ladder is unchanged, so nothing was
+     removed from the *fields*. What was removed is a coupling, and the article says so before it says anything
+     else. -->
+
+<a href="articles_physics/the-fields-and-admissible-terms-of-the-massless-traceless-case.html">The Fields and Admissible Terms of the Massless-Traceless Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display</a>
+<!-- the roster unchanged, the ten rows with a gap at four, the $15+1$ split, and the two quartics that survive. -->
+
+### The Density and the Action of the Massless-Traceless Case
+
+<!-- a **carry**: the action is printed once, at $\mu_{\Xi}=0$, with the row gap visible. The quartic is written
+     as $\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$ on $\operatorname{tr}\hat U^{2}=1$, the trace's
+     $4\mu_{s}$ is kept in its row, and the reason the trace does not join the fifteen is stated. -->
+
+<a href="articles_physics/the-density-and-the-action-of-the-massless-traceless-case.html">The Density and the Action of the Massless-Traceless Case: The Ten-Row Display at $\mu_{\Xi}=0$ and the Trace Spectator</a>
+<!-- the ten-row action, the quartic on the traceless hyperplane, and the trace as a spectator with a mass. -->
+
+### The Field Equation of the Massless-Traceless Case
+
+<!-- a **carry**: the connection's equation is the parent's, the fermion's is the parent's, and the scalar's
+     loses its linear term in fifteen directions while keeping $4\mu_{s}$ in the trace's. **The zero modes** are
+     the equation's content and not a defect: the equation is satisfied at $\Xi=0$ for every traceless
+     direction. -->
+
+<a href="articles_physics/the-field-equation-of-the-massless-traceless-case.html">The Field Equation of the Massless-Traceless Case: A Massless Traceless Block and a Massive Trace</a>
+<!-- the parent's three equations, the fifteen zero modes, and the trace at $4\mu_{s}$. -->
+
+### The Solutions of the Massless-Traceless Case
+
+<!-- a **carry**, and the category's first statement of its own problem: the tree potential has a manifold of
+     minima and a manifold of stationary degenerate directions. **The flat manifolds** sit on the two edges of
+     the bounded cone — the rank-one orbit (dimension seven) on the negative edge, the even split (nine) on the
+     positive one — and their orbits are identified; *Goldstone* is refused, because no symmetry of the phase is
+     broken at $\Xi=0$. -->
+
+<a href="articles_physics/the-solutions-of-the-massless-traceless-case.html">The Solutions of the Massless-Traceless Case: Fifteen Zero Modes, One $4\mu_{s}$ Mode and the Flat Directions</a>
+<!-- the tree spectrum, the flat manifolds, and the word Goldstone refused. -->
+
+### The Applications of the Massless-Traceless Case
+
+<!-- a **connector**: the gauge and Yukawa applications are the parent's, and the scalar's are the ones whose
+     mass insertion is absent, so every scalar production cross section is a loop's. The article lists what
+     survives, what moves and what is lost, and re-derives no parent cross section. -->
+
+<a href="articles_physics/the-applications-of-the-massless-traceless-case.html">The Applications of the Massless-Traceless Case: The Gauge and Yukawa Processes and a Scalar Sector With No Tree-Level Mass</a>
+<!-- the parent's processes, and the scalar mass insertions that move to one loop. -->
+
+### The Force on a Trajectory in the Massless-Traceless Case
+
+<!-- a **connector**: the guidance equation's Wong terms are the parent's and contain no scalar mass. What the
+     case changes is the force's *scale*: the only gradient in the scalar sector is the trace's, so a trajectory
+     in the traceless block moves by the quartic's force alone. -->
+
+<a href="articles_physics/the-force-on-a-trajectory-in-the-massless-traceless-case.html">The Force on a Trajectory in the Massless-Traceless Case: The Parent's Wong Terms and a Massless Traceless Block</a>
+<!-- both Wong terms survive, and the trace's $4\mu_{s}$ supplies the one gradient. -->
+
+### The Promotion of the Massless-Traceless Case
+
+<!-- a **connector**: the Fock space is built from the same oscillators, the fifteen's frequencies vanish, and
+     the vacuum is degenerate in fifteen directions. The infrared problem is the promotion's price and is handed
+     to the regulator's article. -->
+
+<a href="articles_physics/the-promotion-of-the-massless-traceless-case.html">The Promotion of the Massless-Traceless Case: Fifteen Massless Scalars and the Fock Space</a>
+<!-- the parent's ghosts, the massless fifteen, and the infrared problem the promotion inherits. -->
+
+### The Chain of the Massless-Traceless Case
+
+<!-- a **carry**: the links are the parent's and the Gaussian is a Gaussian with zero modes, so its determinant
+     is not defined without a regulator. The article states the divergence and makes the one-loop potential the
+     object that replaces the tree's missing curvature. -->
+
+<a href="articles_physics/the-chain-of-the-massless-traceless-case.html">The Chain of the Massless-Traceless Case: A Gaussian With Zero Modes and the Determinant That Needs the Loop</a>
+<!-- the zero-mode determinant, its divergence, and the one-loop potential as the first nontrivial term. -->
+
+### The Diagram and the Cross Section of the Massless-Traceless Case
+
+<!-- a **connector**: the vertices are the parent's and the scalar's propagators are $1/k^{2}$, so a scalar leg
+     is an infrared line. The cross sections are the parent's with the massless substitution, and the infrared's
+     treatment is the regulator's. -->
+
+<a href="articles_physics/the-diagram-and-the-cross-section-of-the-massless-traceless-case.html">The Diagram and the Cross Section of the Massless-Traceless Case: Massless Scalar Propagators and the Infrared</a>
+<!-- the parent's vertices, massless scalar propagators, and the infrared that the diagram's legs bring. -->
+
+### The Regulator and the Subtraction of the Massless-Traceless Case
+
+<!-- a **carry**: the counterterm list is the parent's minus the mass counterterm, and the missing entry is the
+     case's whole difference. **The infrared regulator** is the one addition; the trace's decoupling at large
+     amplitude is the one subtraction that is exact. -->
+
+<a href="articles_physics/the-regulator-and-the-subtraction-of-the-massless-traceless-case.html">The Regulator and the Subtraction of the Massless-Traceless Case: The Missing Mass Counterterm and the Infrared Regulator</a>
+<!-- the absent $\delta\mu_{\Xi}$ counterterm, the infrared regulator, and the trace's decoupling. -->
+
+### The One-Loop Coefficient of the Massless-Traceless Case
+
+<!-- a **carry**, and the article that keeps three computations apart: $A(\hat U)$ itself, the
+     identity-background number $0.0570\lambda_{1}^{2}$ which is a ceiling, and the spectrum at the minimum
+     which is a second derivative. **The gauge term is direction-dependent** even though the sum of the
+     connection masses is not. -->
+
+<a href="articles_physics/the-one-loop-coefficient-of-the-massless-traceless-case.html">The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With</a>
+<!-- the coefficient as three sectors, its values at $D$ and $E$, and the identity-background ceiling. -->
+
+### What the Coefficient Is For in the Massless-Traceless Case
+
+<!-- a **connector**: the coefficient is the denominator of the exponent that turns a ratio of couplings into a
+     scale. The classical scalar sector is scale invariant, so the loop is the only source of a scale, and the
+     running of $\alpha_{4}$ is the same logarithm read the other way. -->
+
+<a href="articles_physics/what-the-coefficient-is-for-in-the-massless-traceless-case.html">What the Coefficient Is For in the Massless-Traceless Case: Dimensional Transmutation and the Only Scale in the Phase</a>
+<!-- the transmutation formula, the depth $-\tfrac12A\phi_{*}^{4}$, and the running's other face. -->
+
+### The Effective Theory of the Massless-Traceless Case
+
+<!-- a **carry**, and the category's centre: the one-loop potential, the rule, the comparison of the two orbits,
+     and the statement that decides the central question — the orbit is selected, the point on the orbit is a
+     rotation, and at the boundedness boundary not even the orbit is lifted at leading log. -->
+
+<a href="articles_physics/the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case: What Chooses the Condensate Direction</a>
+<!-- the four determinants, the rule that maximises $A e^{-2(f+B)/A}$, the two orbits, and orbit versus point. -->
+
+### The Gauge Identity, the Anomaly and the Axioms of the Massless-Traceless Case
+
+<!-- a **connector** with one sharpening: the gauge identity and the gauge anomaly are the parent's unchanged,
+     because neither refers to a scalar mass; the scale anomaly is cleaner here than anywhere in the corpus,
+     because the classical trace on the traceless hyperplane is identically zero. -->
+
+<a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-traceless-case.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Traceless Case: A Classical Trace That Vanishes</a>
+<!-- the inherited BRST complex, the inherited anomaly, and the vanishing classical trace. -->
+
+### The Fluid Equations of the Massless-Traceless Case
+
+<!-- a **connector**: the chart, the vorticities and the continuity identity are the parent's; the densities'
+     equations lose one term, and its absence makes the fifteen pressure-only with an amplitude-dependent
+     frequency, while the trace keeps its gap $4\mu_{s}$. -->
+
+<a href="articles_physics/the-fluid-equations-of-the-massless-traceless-case.html">The Fluid Equations of the Massless-Traceless Case: Four Densities Without a Mass Term</a>
+<!-- the chart unchanged, the linear term gone, and the trace's gap. -->
+
+### The Thermodynamics of the Massless-Traceless Case
+
+<!-- a **connector**: the species list is unchanged and the roles of massive and massless are exchanged — the
+     fifteen stay in the bath at every temperature, the trace leaves it below its gap, and the two are coupled
+     only through $\lambda_{3}$. -->
+
+<a href="articles_physics/the-thermodynamics-of-the-massless-traceless-case.html">The Thermodynamics of the Massless-Traceless Case: A Radiation-Like Fifteen and a Boltzmann-Suppressed Trace</a>
+<!-- the count $60$ and $59$, the two baths, and the loop-generated vacuum energy. -->
+
+### The Informational Sector in the Massless-Traceless Case
+
+<!-- a **connector**: no generator and no invariant moved, so the three constructions are the parent's; what
+     moved is the value of the densities on low-energy states, because fifteen directions cost nothing. -->
+
+<a href="articles_physics/the-informational-sector-in-the-massless-traceless-case.html">The Informational Sector in the Massless-Traceless Case: The Same Grading and a Degenerate Ground State</a>
+<!-- the grading and the Gelfand space unchanged, and the state's support grown. -->
+
+### The Particular Cases and Approximations of the Massless-Traceless Case
+
+<!-- a **carry**: five scalar leaves, four corners, six approximations and six bars. The rule is the one the
+     category repeats — the deletion is exact, the approximations are the computation's, and the two are never
+     quoted as one number. -->
+
+<a href="articles_physics/the-particular-cases-and-approximations-of-the-massless-traceless-case.html">The Particular Cases and Approximations of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule</a>
+<!-- the lattice, the incomparability of the two single deletions, and each approximation's own bar. -->
+
+### The Neighbouring Objects of the Massless-Traceless Case
+
+<!-- a **carry**: the boundary article. Each neighbour is separated by one row, one scale, one field or one
+     mechanism, and the distinction that organises the list is flat by tuning against flat by symmetry — only
+     the first is lifted by the loop, and the lifting is this category's whole computation. -->
+
+<a href="articles_physics/the-neighbouring-objects-of-the-massless-traceless-case.html">The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not</a>
+<!-- seven corpus neighbours, three literature neighbours, and the tuned-versus-protected distinction. -->
 
 ## Biquaternion Universe Primordial Model Tree Level
 
