@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases and Approximations of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case is a leaf of the scalar branch and it is a value, not a limit: is set, so no number in it carries a error bar. Its corners are the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-and-approximations-of-the-degenerate-scalar-case-the-scalar-branch-the-corners-and-the-point-not-limit-rule-simplified"><strong>The Particular Cases and Approximations of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-particular-cases-and-approximations-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case is a leaf of the scalar branch and it is a <strong>value</strong>, not a limit: $\mu_{s}=0$ is set, so no
+number in it carries a $\mu_{s}$ error bar. Its corners are the massless-scalar, no-self-coupling and
+no-potential leaves, plus the Yukawa, coupling, block and free branches. Its approximations are the parent's,
+each with the parent's bar.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-five-leaves">1. The five leaves</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>leaf</th>
+<th>deletion</th>
+<th>mass block</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>massless-scalar</td>
+<td>$\mu_{\Xi}=\mu_{s}=0$</td>
+<td>sixteen at zero</td>
+</tr>
+<tr>
+<td><strong>degenerate</strong></td>
+<td>$\mu_{s}=0$</td>
+<td>sixteen at $\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>massless-traceless</td>
+<td>$\mu_{\Xi}=0$</td>
+<td>fifteen at zero, one at $4\mu_{s}$</td>
+</tr>
+<tr>
+<td>no-self-coupling</td>
+<td>$\lambda_{1..4}=0$</td>
+<td>Gaussian</td>
+</tr>
+<tr>
+<td>no-potential</td>
+<td>rows $4$–$9$</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p>This is the only leaf where the full quartic space acts on a degenerate spectrum with a nonzero common mass.</p>
+<h3 id="2-the-three-special-corners-of-this-leaf">2. The three special corners of this leaf</h3>
+<ul>
+<li>$\mu_{\Xi}=0$ → the massless-scalar leaf.</li>
+<li>$\lambda_{1}=\cdots=\lambda_{4}=0$ → the no-self-coupling leaf.</li>
+<li>rows $4$–$9$ deleted → the no-potential leaf.</li>
+</ul>
+<p>Each is a deletion, not a tuning.</p>
+<h3 id="3-the-other-corners">3. The other corners</h3>
+<p>$y'=0$ traceless-Yukawa; $y=0$ trace-Yukawa; $g_{4}=0$ force-free (the split loses its gauge piece and becomes
+quartic-only); no-fermion and no-scalar blocks; free branch at $\mu_{\Xi}=\lambda=y=y'=0$ with $g_{4}=0$. Counts
+per corner are read from the case tree's table.</p>
+<h3 id="4-the-approximations-each-with-its-bar">4. The approximations, each with its bar</h3>
+<ul>
+<li>Tree level: two-loop error $\alpha_{4}/\pi$, between $0.43\%$ and $1.85\%$.</li>
+<li>Mean field: one quarter, two invariants, $1/N$ counting unchanged at sixteen components.</li>
+<li>WKB and derivative cut: truncations in another coordinate, leading terms simpler, bars the parent's.</li>
+<li>Large coupling: one-loop statements fail there; tree statements survive.</li>
+</ul>
+<h3 id="5-the-point-not-limit-rule">5. The point-not-limit rule</h3>
+<p>A value is exact: the density has one row fewer and no number carries a $\mu_{s}$ uncertainty. A limit is a
+trajectory with a $\mu_{s}$-bar, an approximate degeneracy and an $\mathrm{O}(16)$ that is a limit of $\mathrm{U}(4)$
+rather than a symmetry of a term.</p>
+<p>What the case does owe: the one-loop truncation and the matching at $M_{\mathrm{VR}}$. The rule is not a claim of
+exactness everywhere — only that the deletion itself is exact.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the case tree's counts at each corner, and further reading.</li>
+</ul>
+<p>Kept: the five leaves; the three special corners of this leaf; the other corners; the approximations, each with its bar; the point-not-limit rule.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

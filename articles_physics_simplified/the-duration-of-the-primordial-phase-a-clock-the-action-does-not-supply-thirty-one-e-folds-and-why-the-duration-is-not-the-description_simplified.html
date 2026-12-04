@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Duration of the Primordial Phase: A Clock the Action Does Not Supply, Thirty-One E-Folds, and Why the Duration Is Not the Description (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The phase lasts and expands e-folds — and neither number is the model&#x27;s, because the phase&#x27;s action carries no temperature and no cosmic time. Both…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description-simplified"><strong>The Duration of the Primordial Phase: A Clock the Action Does Not Supply, Thirty-One E-Folds, and Why the Duration Is Not the Description (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The phase lasts $5.8\times10^{-18}\ \mathrm{s}$ and expands $31.5$ e-folds — and neither number is the model's, because the phase's action carries no temperature and no cosmic time. Both are assembled from three imports: a bath, radiation domination, and the content's state count. The phase is short in seconds and long in everything that governs its own physics.</p>
+<p>$$
+t=\frac{1}{2H}=\frac{2.42}{\sqrt{g_{*}}}\left(\frac{T}{1\ \mathrm{MeV}}\right)^{-2}\mathrm{s},
+\qquad g_{*}=44,
+\qquad t(M_{\mathrm{VR}})=5.8\times10^{-18}\ \mathrm{s},
+\qquad N=\ln\frac{M_{\mathrm{P}}}{M_{\mathrm{VR}}}=31.5
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T$ at the phase's end</td>
+<td>$M_{\mathrm{VR}}=2.5\times10^{2}\ \mathrm{TeV}$</td>
+</tr>
+<tr>
+<td>$T$ at the phase's start</td>
+<td>$M_{\mathrm{P}}=1.22\times10^{16}\ \mathrm{TeV}$</td>
+</tr>
+<tr>
+<td>$g_{*}$</td>
+<td>$44$ — thirty vector states, fourteen fermion states; the sixteen scalars excluded for want of $\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>$t$</td>
+<td>$5.8\times10^{-18}\ \mathrm{s}$</td>
+</tr>
+<tr>
+<td>e-folds</td>
+<td>$31.5$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The single idea: a duration is a property of the clock, not of the phase. The theory supplies $M_{\mathrm{VR}}$, $M_{\mathrm{P}}$ and $g_{*}$; it does not supply a temperature, and the corpus says so — a density is an amplitude, an occupation is a number. So the number is a conditional, true of any phase that is a bath in radiation domination, and not a prediction.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-imports-and-nothing-else">1. Three imports, and nothing else</h3>
+<p><strong>A bath.</strong> The phase must be given a temperature, which the action does not carry. <strong>Radiation domination.</strong> Given a bath, $H=1.66\sqrt{g_{*}}T^{2}/M_{\mathrm{P}}$ and $t=1/(2H)$; the coefficient $\tfrac12$ is the equation of state, and $w=\tfrac13$ itself is a bath's and not a static configuration's. <strong>The state count.</strong> $g_{*}=44$ from the content, with the sixteen scalars left out because their mass $\mu_{\Xi}$ is unvalued.</p>
+<h3 id="2-the-shape-of-the-clock-math22">2. The shape of the clock: $t\propto T^{-2}$</h3>
+<p>Thirty of the thirty-one e-folds cost one per cent of the phase's clock; the final factor of ten in temperature costs the other ninety-nine. A phase that ends quickly is not one that was brief at the beginning.</p>
+<h3 id="3-short-in-seconds-long-in-its-own-units">3. Short in seconds, long in its own units</h3>
+<p>One interaction at $250\ \mathrm{TeV}$ takes $2.6\times10^{-30}\ \mathrm{s}$, so the phase lasts $2.2\times10^{12}$ of them. Thermal equilibration runs at $\Gamma/H=\alpha_{4}^{2}M_{\mathrm{P}}/T=1.6\times10^{11}$, so the phase lasts $8.2\times10^{10}$ equilibration times. By e-folds it exceeds the whole post-nucleosynthesis history, $31.5$ against $22.2$, while taking $7.5\times10^{34}$ times less time than the age of the universe.</p>
+<h3 id="4-what-the-duration-decides">4. What the duration decides</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>process</th>
+<th>rate $\times$ duration</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>thermal equilibration</td>
+<td>$8.2\times10^{10}$</td>
+<td>in equilibrium by eleven orders</td>
+</tr>
+<tr>
+<td>expansion</td>
+<td>$0.5$</td>
+<td>one Hubble time at the end: not instantaneous even cosmologically</td>
+</tr>
+<tr>
+<td>instanton tunnelling</td>
+<td>$5.2\times10^{-65}$</td>
+<td>no tunnelling: the empty corner, confirmed</td>
+</tr>
+<tr>
+<td>decay</td>
+<td>—</td>
+<td>nothing to decay: the content above $M_{\mathrm{VR}}$ is massless</td>
+</tr>
+</tbody>
+</table></div>
+<p>The third row derives what the corpus asserts: there is no cosmological relic of the unbroken phase, because a relic needs a stable massive state or a frozen-out abundance, and the phase has neither.</p>
+<h3 id="5-what-it-does-not-decide">5. What it does not decide</h3>
+<p>Not an inflation: thirty-one e-folds is short of sixty, and a radiation-dominated interval decelerates, so it cannot solve the horizon problem however long it lasts. Not a history for the approximation corners: a limit in a ratio does not care how long it is maintained. Not a proof that the phase existed: the corpus states that the phase may never have been populated, and every number here inherits that condition.</p>
+<h3 id="6-where-the-number-moves-and-what-it-is-not">6. Where the number moves, and what it is not</h3>
+<p>Counting the sixteen scalars as relativistic gives $g_{*}=60$ and a time fourteen per cent shorter; a restructuring at $500\ \mathrm{TeV}$ quarters it; a matter-dominated interval lengthens it by a third. The answer is $5\times10^{-18}\ \mathrm{s}$ at one figure under all of these. It is not a prediction, not a measurement, and not "a fraction of a second" in the ordinary sense: it is the eighteenth decimal place of one, and $31.5$ e-folds is the number that describes the phase.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

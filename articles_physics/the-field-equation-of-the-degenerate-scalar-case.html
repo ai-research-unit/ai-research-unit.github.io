@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation of the Degenerate-Scalar Case: Sixteen Degenerate Modes and a Trace Without a Trace Mass — Biquaternion Universe</title>
+  <meta name="description" content="The question. What do the variations of the ten-row display say, and what changes in them when the trace quadratic is gone?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-of-the-degenerate-scalar-case-sixteen-degenerate-modes-and-a-trace-without-a-trace-mass"><strong>The Field Equation of the Degenerate-Scalar Case: Sixteen Degenerate Modes and a Trace Without a Trace Mass</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-field-equation-of-the-degenerate-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What do the variations of the ten-row display say, and what changes in them when the trace
+quadratic is gone?</p>
+<p><strong>The answer.</strong> Three of the four equations are the parent's, letter for letter: the connection equation, the
+fermion equation and the Gauss law. The scalar equation is the parent's matrix wave equation with $\mu_{s}=0$,
+and the change in it is one number: all sixteen components carry the same mass term $\mu_{\Xi}$, and there is no
+separate trace mass. Linearised at $\Xi=0$ the scalar equation has sixteen degenerate modes at $\mu_{\Xi}$, no
+zero mode and no flat direction.</p>
+<p><strong>Why the count of equations matters.</strong> A deletion of a row could in principle delete an equation, or change the
+number of constraints, or decouple a component. None of those happens, and each has its own reason: the
+connection equation does not read a scalar mass; the Gauss law comes from the gauge sector, which $g_{4}\neq0$
+keeps; and the scalar equation keeps every component because the trace is still a dynamical mode. The article
+states the four equations and then the linearisation, because the linearisation is where the case's physics
+first appears.</p>
+<p><strong>The scope and the position.</strong> Above $M_{\mathrm{VR}}$, at $\Xi=0$. Fourth article of <em>Biquaternion Universe
+Primordial Model Degenerate-Scalar</em>. It cites the parent's variation and the machinery article's derivation, and
+it defers the one-loop splitting of the sixteen to <em>The Effective Theory</em>.</p>
+<h2 id="the-connection-equation">The Connection Equation</h2>
+<p><strong>The equation.</strong> The variation of the gauge block and of the scalar kinetic block with respect to
+$A_{\mu}$ gives the parent's covariant divergence equation,</p>
+<p>$$
+D_{\mu}F^{\mu\nu}=J^{\nu},
+$$</p>
+<p>with $J^{\nu}$ the sum of the fermion current and the scalar current
+$ig_{4}[\Xi,D^{\nu}\Xi]$. Nothing in $J^{\nu}$ reads $\mu_{s}$: the scalar current comes from the kinetic term,
+and the kinetic term is row $3$.</p>
+<p><strong>Why the deletion cannot touch it.</strong> The only way a scalar mass enters a gauge equation is through a vacuum
+expectation value, which would give the connection a mass and change the left-hand side. The phase has no
+expectation value, so the connection is massless and the equation is the parent's. The case is not a de-gauging
+and not a partial one.</p>
+<p><strong>The current is conserved.</strong> $D_{\nu}J^{\nu}=0$ follows from the antisymmetry of $F^{\mu\nu}$, and it is the
+statement that the scalar and fermion currents are separately conserved under the local group. The conservation
+does not depend on the quadratic coefficients.</p>
+<h2 id="the-scalar-equation">The Scalar Equation</h2>
+<p><strong>The equation.</strong> Varying the scalar kinetic block and the potential gives</p>
+<p>$$
+-D_{\mu}D^{\mu}\Xi+\frac{\partial V}{\partial\Xi^{\dagger}}+\bigl(\text{Yukawa bilinear}\bigr)=0,
+$$</p>
+<p>with $\partial V/\partial\Xi^{\dagger}$ the matrix gradient of the potential. Because $V$ now contains only
+$\mu_{\Xi}\operatorname{tr}\Xi^{2}$ and the four quartics, its gradient is</p>
+<p>$$
+\frac{\partial V}{\partial\Xi^{\dagger}}
+=\mu_{\Xi}\Xi+\bigl(\text{the quartic gradient}\bigr),
+$$</p>
+<p>and the quartic gradient is homogeneous of degree three in $\Xi$. The trace quadratic's contribution,
+$2\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$, is absent: that is the whole change.</p>
+<p><strong>What the absent term was.</strong> $2\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$ is the only term in the scalar equation
+that points along the identity. It is what gives the trace direction its own restoring force, and its absence is
+why the sixteen components now have one frequency instead of two. A reader can see the deletion in the equation
+as one term proportional to the unit matrix.</p>
+<p><strong>The Yukawa bilinear.</strong> Both rows are present, so the source term is the parent's,
+$2y\,\xi\xi^{\dagger}$-like in the traceless channel plus $2y'(\bar\xi\xi)$-like in the trace channel. The two
+channels are distinguishable in the source and indistinguishable in the mass. That is the same split symmetry
+the density article states, read in the equation of motion.</p>
+<p><strong>No constraint on the trace.</strong> The trace component of the equation is a genuine equation of motion and not a
+constraint: it is second order in time, it has a kinetic term, and it determines $\operatorname{tr}\Xi$ from the
+sources. A model with $\operatorname{tr}\Xi=0$ imposed would have replaced this equation with a constraint, and
+would have fifteen fields; the case does not.</p>
+<h2 id="the-fermion-equation-and-the-gauss-law">The Fermion Equation and the Gauss Law</h2>
+<p><strong>The fermion equation.</strong> Eight Weyl fields, minimally coupled, with the Yukawa mass matrices proportional to
+$\Xi$:</p>
+<p>$$
+i\gamma^{\mu}D_{\mu}\xi-\bigl(y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0,
+$$</p>
+<p>in the two-component notation the corpus uses, with the second structure acting on the trace channel. Both
+couplings are kept, so the equation is the parent's. At $\Xi=0$ the mass term vanishes and the fields are
+massless.</p>
+<p><strong>The Gauss law.</strong> The $A^{0}$ equation is a constraint, and it is the parent's: fifteen generators, fifteen
+constraints, the same charge densities. The number of constraints is a property of the gauge group and of the
+representation of the matter, and neither moved.</p>
+<p><strong>Why these two equations certify the deletion.</strong> If the case had removed a field or changed a
+representation, one of these two equations would show it: the fermion equation would lose a channel, or the
+Gauss law would lose a constraint. Neither does. The deletion is a term in the scalar potential, and it shows
+up only in the scalar equation.</p>
+<h2 id="the-linearised-equation-at-the-origin">The Linearised Equation at the Origin</h2>
+<p><strong>The fluctuation.</strong> Write $\Xi=0+\delta\Xi$ and keep terms linear in $\delta\Xi$. The quartic gradient is
+order three and drops; the Yukawa bilinear is order two in the fermions and drops at the level of the free
+scalar; the connection is set to zero. The equation is</p>
+<p>$$
+\bigl(-\Box+\mu_{\Xi}\bigr)\delta\Xi=0,
+$$</p>
+<p>component by component, in the signature where the on-shell condition is $k^{2}+\mu_{\Xi}=0$.</p>
+<p><strong>Sixteen degenerate modes.</strong> The operator is $\mu_{\Xi}$ times the identity on the sixteen real components, so
+the spectrum is sixteen modes with one mass. There is no zero mode, because $\mu_{\Xi}&gt;0$; there is no flat
+direction, because the quadratic form is positive definite; and there is no mixing between the trace and the
+traceless part, not because they decouple but because they have the same mass and no quadratic cross term
+exists at all.</p>
+<p><strong>What the degeneracy is not.</strong> It is not a symmetry of the equation: the quartic terms, kept in the full
+equation and dropped in the linearisation, distinguish the trace. It is not the parent's spectrum read at
+$\mu_{s}=0$ with the trace mass dropped by hand; it is the spectrum of the model with the row deleted. And it is
+not a statement about the pole masses at one loop, which split, as <em>The Effective Theory</em> shows.</p>
+<p><strong>What the linearisation does not show.</strong> It does not show whether the degeneracy survives interactions. The
+full equation's quartic terms are $\mathrm{U}(4)$-invariant and not $\mathrm{O}(16)$-invariant, so the
+degeneracy is a property of the free theory at the symmetric point. The one-loop question is whether the
+interaction regenerates a mass difference, and that is a computation, not a reading of the equation.</p>
+<h2 id="the-potential-along-a-ray">The Potential Along a Ray</h2>
+<p><strong>One function of one variable.</strong> Writing $\Xi=\phi\hat U$ with $\operatorname{tr}\hat U^{2}=\tfrac12$, the
+potential along the ray through $\hat U$ is</p>
+<p>$$
+V(\phi\hat U)=\frac{\mu_{\Xi}}{2}\phi^{2}+\phi^{4}\Bigl[\lambda_{1}\operatorname{tr}\hat
+U^{4}+\frac{\lambda_{2}}{4}+\frac{\lambda_{3}}{2}(\operatorname{tr}\hat
+U)^{2}+\lambda_{4}(\operatorname{tr}\hat U)^{4}\Bigr],
+$$</p>
+<p>so every statement about the scalar equation's radial content is a statement about one quartic polynomial per
+direction. For $\hat U$ the normalised identity direction the bracket is
+$(\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4})/16$, which is the trace line's quartic coefficient.</p>
+<p><strong>The static equation along the ray.</strong> $\mathrm dV/\mathrm d\phi=0$ gives</p>
+<p>$$
+\phi\Bigl[\mu_{\Xi}+4f(\hat U)\phi^{2}\Bigr]=0,
+\qquad
+f=\lambda_{1}\operatorname{tr}\hat U^{4}+\frac{\lambda_{2}}{4}+\frac{\lambda_{3}}{2}(\operatorname{tr}\hat
+U)^{2}+\lambda_{4}(\operatorname{tr}\hat U)^{4},
+$$</p>
+<p>So a nonzero static amplitude exists only where $f&lt;0$, and on the boundedness cone $f&gt;0$ for every direction.
+That is the scalar equation's own proof of the uniqueness statement of <em>The Solutions</em>: the second root is
+outside the cone or absent, and the origin is the only static homogeneous solution inside it.</p>
+<p><strong>Why the identity is worth writing.</strong> It turns "the potential has one minimum" into an algebraic statement
+about one bracket, and it shows that the deletion's effect is entirely in the quadratic term: $\mu_{s}$ would
+have added $2\mu_{s}(\operatorname{tr}\hat U)^{2}\phi^{2}$ to the first bracket, changing the mass along the
+ray and not the quartic at all. A reader who wants to see the deletion in one formula has it here.</p>
+<p><strong>The convention-free check.</strong> The two statements — the trace line's quartic coefficient and the identity
+direction's bracket — agree, and they agree because $\operatorname{tr}\hat U^{4}=\tfrac1{16}$,
+$(\operatorname{tr}\hat U)^{2}=2$ and $(\operatorname{tr}\hat U)^{4}=4$ at $\hat U=\mathbb 1/(2\sqrt2)$. The
+arithmetic is a check on the normalisation and not a new result.</p>
+<h2 id="the-equations-four-projections">The Equation's Four Projections</h2>
+<p><strong>The trace projection.</strong> Projecting the scalar equation onto the identity gives the equation for
+$\operatorname{tr}\Xi$, and the quadratic part of that projection is $\mu_{\Xi}\operatorname{tr}\Xi$ — the
+same coefficient as the fifteen's, which is the equation's version of the degeneracy. The quartic part of the
+projection involves $\operatorname{tr}\Xi^{3}$ and the trace-channel quartics, so it is the part that
+distinguishes the direction.</p>
+<p><strong>The traceless projection.</strong> Projecting onto the traceless part gives fifteen equations whose quadratic part
+is $\mu_{\Xi}$ times the traceless field. The two projections have the same quadratic coefficient and
+different quartic ones, which is a compact way of saying that the split is a representation split at tree
+level and a dynamical one at one loop.</p>
+<p><strong>The off-diagonal projection.</strong> Nothing couples the trace to the traceless part at the quadratic level: every
+quartic is at least cubic in the fields, so its second derivative at the origin vanishes in every direction,
+including the mixed ones. So the quadratic form is block-diagonal with equal blocks, and "no mixing" and
+"equal masses" are two statements about the same absence.</p>
+<p><strong>The Yukawa projection.</strong> The fermion bilinear couples to the trace through $y'$ and to the traceless part
+through $y$, and the two couplings are independent. So the scalar equation's source distinguishes what the
+mass term does not, which is why the leaf $y'=0$ and the leaf $y=0$ are different neighbours of the same case.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not derive the equations from the action; the variation is the parent's and is cited. It does not
+solve them in a background, which is the chain's and the effective theory's. It does not include the ghost and
+gauge-fixing sectors in the linearisation, which the parent's Faddeev–Popov article does. It does not state
+the one-loop corrected equations of motion, only the tree ones, and it is explicit that the sixteenfold
+degeneracy is a property of the tree equation.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The connection equation is the parent's: $D_{\mu}F^{\mu\nu}=J^{\nu}$, with no scalar mass in $J^{\nu}$.</li>
+<li>The scalar equation is the parent's with $2\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$ absent.</li>
+<li>The fermion equation keeps both Yukawa structures; the Gauss law keeps fifteen constraints.</li>
+<li>The linearised scalar operator is $-\Box+\mu_{\Xi}$ on all sixteen components.</li>
+<li>The on-shell condition is $k^{2}+\mu_{\Xi}=0$ for every component; no zero mode, no flat direction.</li>
+<li>No constraint on $\operatorname{tr}\Xi$ is imposed anywhere.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's equations are the parent's with one term removed from the scalar equation: the piece proportional to
+the identity, $2\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$. The connection equation, the fermion equation and the
+Gauss law are unchanged, because none of them reads a scalar mass and because the gauge sector is untouched.
+Linearised at $\Xi=0$ the scalar equation is $(-\Box+\mu_{\Xi})\delta\Xi=0$ on sixteen components: sixteen
+degenerate massive modes, no zero mode, no flat direction, no mixing. The equation does not choose a direction,
+and the symmetric point is its solution; the direction and the split are the loop's business, not the
+variation's.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$D_{\mu}$</td>
+<td>the $\mathrm{SU}(4)$ covariant derivative, coupling $g_{4}$</td>
+</tr>
+<tr>
+<td>$J^{\nu}$</td>
+<td>the sum of the fermion and scalar currents</td>
+</tr>
+<tr>
+<td>$\partial V/\partial\Xi^{\dagger}$</td>
+<td>the matrix gradient of the scalar potential</td>
+</tr>
+<tr>
+<td>$\delta\Xi$</td>
+<td>the fluctuation about $\Xi=0$</td>
+</tr>
+<tr>
+<td>$k^{2}+\mu_{\Xi}=0$</td>
+<td>the on-shell condition, sixteen times</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html">The Machinery Under the Primordial Action</a>. Trace, curvature, ghosts and the determinant.</li>
+<li><a href="the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics.html">The Lagrangian and the Scalar Matrix</a>. One field, one commutator, four quartics.</li>
+<li><a href="the-solutions-of-the-degenerate-scalar-case.html">The Solutions of the Degenerate-Scalar Case</a>. The equation solved.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. Where the sixteen split.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

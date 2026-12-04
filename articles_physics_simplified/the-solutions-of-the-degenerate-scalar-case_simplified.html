@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Solutions of the Degenerate-Scalar Case: Sixteen Modes at $\mu_{\Xi}$ and the Deformation Toward $\mathbf{15}\oplus\mathbf{1}$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The tree solutions are the plane waves of sixteen scalar modes at one mass, plus the parent&#x27;s massless connections and Weyl fields. The only…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-solutions-of-the-degenerate-scalar-case-sixteen-modes-at-math0-and-the-deformation-toward-math1-simplified"><strong>The Solutions of the Degenerate-Scalar Case: Sixteen Modes at $\mu_{\Xi}$ and the Deformation Toward $\mathbf{15}\oplus\mathbf{1}$ (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-solutions-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The tree solutions are the plane waves of sixteen scalar modes at one mass $\mu_{\Xi}$, plus the
+parent's massless connections and Weyl fields. The only constant solution is $\Xi=0$, where the Hessian is
+$\mu_{\Xi}$ times the identity: a mass degeneracy, not a valley. The deformation parameter is
+$\mu_{s}/\mu_{\Xi}$, and it moves the trace mass from $\mu_{\Xi}$ to $\mu_{\Xi}+4\mu_{s}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-solution-is-not-a-case">1. A solution is not a case</h3>
+<p>This article solves equations; it does not define a model. The case is the deletion, stated in <em>Origin</em>. No
+sentence here is a limit $\mu_{s}\to0$: the case is the theory at $\mu_{s}=0$, and the parent is the theory at
+$\mu_{s}\neq0$.</p>
+<h3 id="2-the-tree-spectrum">2. The tree spectrum</h3>
+<p>$$
+\text{sixteen scalars}:\ k^{2}+\mu_{\Xi}=0,\qquad
+\text{fifteen connections}:\ k^{2}=0,\qquad
+\text{eight Weyl fields}:\ k^{2}=0.
+$$</p>
+<p>One mass for all sixteen scalar components; no infrared singularity; the usual massive Fock space, one state
+per momentum per component.</p>
+<h3 id="3-the-only-constant-solution">3. The only constant solution</h3>
+<p>With $\mu_{\Xi}&gt;0$ and the quartics positive on the cone, $\partial V/\partial\Xi^{\dagger}=0$ has the single
+solution $\Xi=0$. The Hessian there is</p>
+<p>$$
+M^{2}=\mu_{\Xi}\,\mathbb 1_{16},
+$$</p>
+<p>so the sixteen curvatures are equal. This is a mass degeneracy, not a manifold of minima and not a flat
+direction.</p>
+<h3 id="4-no-goldstones-no-eaten-directions">4. No Goldstones, no eaten directions</h3>
+<p>No vacuum expectation value, so no spontaneous breaking; the global $\mathrm{O}(16)$ is not gauged, and no
+connection acquires a mass. The phase is a massive multiplet over a symmetric vacuum.</p>
+<h3 id="5-the-deformation">5. The deformation</h3>
+<p>At $\mu_{s}\neq0$,</p>
+<p>$$
+m^{2}_{15}=\mu_{\Xi},\qquad m^{2}_{\mathrm{tr}}=\mu_{\Xi}+4\mu_{s},
+\qquad \text{split}=4\mu_{s},
+$$</p>
+<p>with $4=\operatorname{tr}\mathbb 1$. What deforms is the mass split; the representation split
+$\mathbf{15}\oplus\mathbf{1}$ is present at every $\mu_{s}$, including zero. So the case is the point where the
+two splits coincide.</p>
+<h3 id="6-what-the-deformation-is-not">6. What the deformation is not</h3>
+<p>It is not a symmetry breaking: the vacuum is $\Xi=0$ on both sides. It is not a small correction that can be
+neglected at will: the quadratic symmetry changes from $\mathrm{U}(4)$ to $\mathrm{O}(16)$, which is a change
+of kind, not only of size.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>$\mu_{s}=0$</th>
+<th>$\mu_{s}\neq0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen mass</td>
+<td>$\mu_{\Xi}$</td>
+<td>$\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>trace mass</td>
+<td>$\mu_{\Xi}$</td>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+</tr>
+<tr>
+<td>split</td>
+<td>$0$</td>
+<td>$4\mu_{s}$</td>
+</tr>
+<tr>
+<td>quadratic symmetry</td>
+<td>$\mathrm{O}(16)$</td>
+<td>$\mathrm{U}(4)$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the deformation map's three trajectories and the cone's parametrisation, and further reading.</li>
+</ul>
+<p>Kept: a solution is not a case; the tree spectrum; the only constant solution; no Goldstones, no eaten directions; the deformation; what the deformation is not.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

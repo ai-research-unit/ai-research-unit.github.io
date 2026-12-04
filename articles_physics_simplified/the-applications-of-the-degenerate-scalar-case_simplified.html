@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of the Degenerate-Scalar Case: The Parent&#x27;s Gauge and Yukawa Processes and a Scalar Sector With One Mass (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case inherits all of the parent&#x27;s processes and changes one thing: every scalar propagator carries, and there is no separate trace propagator.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-the-degenerate-scalar-case-the-parents-gauge-and-yukawa-processes-and-a-scalar-sector-with-one-mass-simplified"><strong>The Applications of the Degenerate-Scalar Case: The Parent's Gauge and Yukawa Processes and a Scalar Sector With One Mass (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-applications-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case inherits all of the parent's processes and changes one thing: every scalar propagator
+carries $\mu_{\Xi}$, and there is no separate trace propagator. Vertices, couplings, group factors and helicity
+rules are the parent's, because no field and no coupling moved.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-classification-rule">1. The classification rule</h3>
+<ul>
+<li>A process carrying a scalar mass is the parent's with $\mu_{\Xi}$ on every scalar line.</li>
+<li>A process treating the trace as a distinct particle is absent: at $\mu_{s}=0$ the trace is a component, not
+  a particle.</li>
+<li>A process that splits the trace from the fifteen through a loop belongs to <em>The Effective Theory</em>.</li>
+</ul>
+<p>The rule is a replacement of a spectrum, not a substitution in an expression: a parent formula containing the
+ratio $m_{\mathrm{tr}}^{2}/m_{15}^{2}$ has no value at $\mu_{s}=0$, because the two particles are one.</p>
+<h3 id="2-vertices-do-not-move">2. Vertices do not move</h3>
+<p>$AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$, $\Xi\Xi\Xi\Xi$ and $\bar\xi\xi\Xi$ are the parent's seven
+types with the parent's couplings. A deletion of a two-point term cannot create or destroy a three- or
+four-point vertex.</p>
+<h3 id="3-what-simplifies">3. What simplifies</h3>
+<p>Because all sixteen components have the same mass, a diagram with scalars in the channel factorises:</p>
+<p>$$
+\sum_{a=1}^{16}(\text{group factor})_{a}\times\frac{1}{k^{2}+\mu_{\Xi}}
+=(\text{representation trace})\times\frac{1}{k^{2}+\mu_{\Xi}}.
+$$</p>
+<p>This factorisation is exact at tree level and is the case's one computational gain.</p>
+<h3 id="4-what-disappears-and-why-that-is-a-prediction">4. What disappears, and why that is a prediction</h3>
+<p>In the parent, if $\mu_{\Xi}+4\mu_{s}&gt;2\mu_{\Xi}$, the trace can decay into two fifteen-components. In the case
+the condition is $4\mu_{s}&gt;0$, false, and the decay is absent for a structural reason: initial and final states
+are the same species. The absence is not a suppression and not a threshold effect.</p>
+<h3 id="5-both-yukawa-channels">5. Both Yukawa channels</h3>
+<p>$\bar\xi\xi\Xi$ carries the traceless structure with $y$ and the trace structure with $y'$. Both are present,
+with equal kinematics and different couplings; the interference is the parent's and the phase space is the
+case's.</p>
+<h3 id="6-what-the-case-does-not-claim">6. What the case does not claim</h3>
+<p>No new vertex, no new particle, no new coupling. And no claim about the loop: whether the sixteen stay
+degenerate beyond tree level is <em>The Effective Theory</em>'s computation, and its answer is that they do not.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the process-by-process list and the trace-absence argument, and further reading.</li>
+</ul>
+<p>Kept: the classification rule; vertices do not move; what simplifies; what disappears, and why that is a prediction; both Yukawa channels; what the case does not claim.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

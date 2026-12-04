@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation of the Degenerate-Scalar Case: Sixteen Degenerate Modes and a Trace Without a Trace Mass (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Three of the four equations are the parent&#x27;s letter for letter: the connection equation, the fermion equation and the Gauss law. The scalar…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-of-the-degenerate-scalar-case-sixteen-degenerate-modes-and-a-trace-without-a-trace-mass-simplified"><strong>The Field Equation of the Degenerate-Scalar Case: Sixteen Degenerate Modes and a Trace Without a Trace Mass (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-field-equation-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Three of the four equations are the parent's letter for letter: the connection equation, the fermion
+equation and the Gauss law. The scalar equation is the parent's with one term removed, the term proportional to
+the identity, $2\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$. Linearised at the origin it is
+$(-\Box+\mu_{\Xi})\delta\Xi=0$ on sixteen components.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-connection-equation-does-not-move">1. The connection equation does not move</h3>
+<p>$$
+D_{\mu}F^{\mu\nu}=J^{\nu},\qquad J^{\nu}=J^{\nu}_{\text{fermion}}+ig_{4}[\Xi,D^{\nu}\Xi].
+$$</p>
+<p>No scalar mass enters $J^{\nu}$: the current comes from the kinetic row. A mass for the connection would need a
+vacuum expectation value, and the phase has none.</p>
+<h3 id="2-the-scalar-equation-and-the-one-absent-term">2. The scalar equation, and the one absent term</h3>
+<p>$$
+-D_{\mu}D^{\mu}\Xi+\frac{\partial V}{\partial\Xi^{\dagger}}+\bigl(\text{Yukawa bilinear}\bigr)=0,
+\qquad
+\frac{\partial V}{\partial\Xi^{\dagger}}=\mu_{\Xi}\Xi+\bigl(\text{quartic gradient}\bigr).
+$$</p>
+<p>The parent has a further term $2\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$. It is the only term in the equation
+that points along the identity, and its absence is why the sixteen components have one frequency instead of
+two.</p>
+<h3 id="3-the-trace-is-not-constrained">3. The trace is not constrained</h3>
+<p>The trace component of the equation is second order in time, has a kinetic term and determines
+$\operatorname{tr}\Xi$ from the sources. It is an equation of motion, not a constraint. Imposing
+$\operatorname{tr}\Xi=0$ would be a different model with fifteen fields.</p>
+<h3 id="4-the-fermion-equation-and-the-gauss-law">4. The fermion equation and the Gauss law</h3>
+<p>$$
+i\gamma^{\mu}D_{\mu}\xi-\bigl(y\,\Xi_{0}+y'(\operatorname{tr}\Xi)\bigr)\xi=0
+$$</p>
+<p>keeps both Yukawa structures, so the fermion equation is the parent's; at $\Xi=0$ the mass term vanishes. The
+Gauss law keeps fifteen constraints, because the group and the matter representations did not move. These two
+equations certify that no field and no representation was deleted.</p>
+<h3 id="5-sixteen-degenerate-modes">5. Sixteen degenerate modes</h3>
+<p>$$
+\bigl(-\Box+\mu_{\Xi}\bigr)\delta\Xi=0
+\quad\Longrightarrow\quad
+k^{2}+\mu_{\Xi}=0\ \text{for every component}.
+$$</p>
+<p>The operator is $\mu_{\Xi}$ times the identity on the sixteen real components. No zero mode, because
+$\mu_{\Xi}&gt;0$; no flat direction, because the quadratic form is positive definite; no mixing, because there is
+no quadratic cross term at all.</p>
+<h3 id="6-what-the-linearisation-does-not-show">6. What the linearisation does not show</h3>
+<p>The quartic terms are $\mathrm{U}(4)$-invariant and not $\mathrm{O}(16)$-invariant, so the degeneracy is a
+property of the free theory at the symmetric point. Whether the interaction regenerates a mass difference is a
+one-loop computation, not a reading of the equation.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the component-by-component trace equation and the boundary discussion, and further reading.</li>
+</ul>
+<p>Kept: the connection equation does not move; the scalar equation, and the one absent term; the trace is not constrained; the fermion equation and the Gauss law; sixteen degenerate modes; what the linearisation does not show.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

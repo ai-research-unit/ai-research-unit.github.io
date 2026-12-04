@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Degenerate-Scalar Case: The Sixteen-Fold Degenerate Ground State — Biquaternion Universe</title>
+  <meta name="description" content="The question. What does the informational construction look like when the scalar&#x27;s sixteen directions share one mass?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-degenerate-scalar-case-the-sixteen-fold-degenerate-ground-state"><strong>The Informational Sector in the Degenerate-Scalar Case: The Sixteen-Fold Degenerate Ground State</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-informational-sector-in-the-degenerate-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What does the informational construction look like when the scalar's sixteen directions share
+one mass?</p>
+<p><strong>The answer.</strong> The grading is the parent's, and the degeneracy is the case's. The quartet index is the gauge
+index, the two sectors are the Hermitian and anti-Hermitian ones, and the three densities are the parent's. What
+changes is that the mass matrix supplies no preferred basis: all sixteen scalar directions have the same mass,
+so
+the vacuum is a single point with an accidental $\mathrm{O}(16)$ at the quadratic level, and no informational
+decomposition is selected by the spectrum. At one loop the two $\mathrm{U}(4)$ blocks acquire different masses,
+and the split supplies a basis that the tree spectrum did not.</p>
+<p><strong>Why the case is the right place to see this.</strong> In the parent the trace's mass $\mu_{\Xi}+4\mu_{s}$ is
+already a
+preferred direction, so the informational content and the mass content agree and cannot be separated. Here they
+disagree at tree level and agree only after the loop, which is a cleaner statement of what a mass does to a
+decomposition.</p>
+<p><strong>The scope and the position.</strong> Above $M_{\mathrm{VR}}$. Eighteenth article of <em>Biquaternion Universe Primordial
+Model Degenerate-Scalar</em>, and a connector: it cites the parent's informational article and does not restate the
+construction.</p>
+<h2 id="the-grading-unchanged">The Grading, Unchanged</h2>
+<p><strong>The quartet index.</strong> The four-valued index of the fermion quartet is the gauge index, and the case changes no
+gauge index. So the decomposition of the state into quartet components is the parent's, and the identification
+of
+the gauge index with the informational label is untouched.</p>
+<p><strong>The two sectors.</strong> The Hermitian and anti-Hermitian sectors of the algebra are the parent's, and the case's
+deletion is a real coefficient in the scalar potential: it changes no element's Hermiticity, no conjugation and
+no grading.</p>
+<p><strong>The three densities.</strong> The parent's three densities — the scalar's, the fermionic and the connection's — are
+the
+case's, with one difference in the scalar's: its quadratic part has one coefficient instead of two.</p>
+<p><strong>Why nothing here is new.</strong> The informational construction reads the algebra's grading, and the grading is a
+property of the algebra and of the representation. A deletion inside the potential's scalar block cannot reach
+either. So the article's content is not the grading; it is what the grading does with a degenerate spectrum.</p>
+<h2 id="the-sixteen-directions">The Sixteen Directions</h2>
+<p><strong>The one-particle labels.</strong> The scalar's sixteen real components carry two kinds of label: the $\mathrm{U}(4)$
+label, which splits as $\mathbf{15}\oplus\mathbf{1}$, and the mass label, which at tree level is one value for
+all
+sixteen.</p>
+<p><strong>What the mass label does not do.</strong> It does not distinguish the fifteen from the trace. So an informational
+statement that uses the mass as its criterion — "these components are the light ones", "this direction is the
+heavy one" — has nothing to say at tree level, and the sixteen are degenerate for every such criterion.</p>
+<p><strong>What the group label does.</strong> It distinguishes them: $C_{2}(\mathbf{15})=4$ and $C_{2}(\mathbf{1})=0$ are
+different, and the quartics weigh the trace by $\lambda_{3},\lambda_{4}$. So the group supplies a preferred
+decomposition and the mass does not, and the two are independent at tree level.</p>
+<p><strong>Why the independence is worth stating.</strong> A reader who assumes that a mass matrix always supplies a basis will
+read the tree spectrum as if it distinguished the trace. It does not. The trace is a distinguishable subsystem
+by
+its couplings, not by its mass.</p>
+<h2 id="the-degenerate-ground-state">The Degenerate Ground State</h2>
+<p><strong>The vacuum.</strong> The vacuum is the single point $\Xi=0$, and it is unique: $\mu_{\Xi}&gt;0$ and the cone select it.
+The degeneracy is not a degeneracy of vacua; it is a degeneracy of the excitations about the one vacuum.</p>
+<p><strong>The sixteenfold character.</strong> The one-particle spectrum has sixteen states at each momentum with the same
+energy.
+So the free Hamiltonian commutes with the full $\mathrm{O}(16)$ acting on the sixteen, and the ground state's
+excitation manifold is sixteenfold degenerate at each momentum.</p>
+<p><strong>What that does to a state.</strong> A state built by acting with a creation operator in an arbitrary direction of the
+sixteen is as good as one built in any other: the free energy does not distinguish them. The state's
+informational
+content is therefore basis-independent at the free level, and any decomposition into "the fifteen" and "the
+trace"
+is a choice of the observer's, not of the spectrum.</p>
+<p><strong>What it does not do.</strong> It does not make the interactions basis-independent. The quartics, the gauge couplings
+and the Yukawas select the $\mathrm{U}(4)$ decomposition, so a state that is free-degenerate is not
+interaction-degenerate.</p>
+<h2 id="the-one-loop-basis">The One-Loop Basis</h2>
+<p><strong>What the split does.</strong> The one-loop mass matrix is block-diagonal with two values, so it distinguishes the
+fifteen from the trace at the level of the spectrum. A criterion that uses the mass now has an answer: the trace
+is the block with the other value.</p>
+<p><strong>Which value is which.</strong> The scalar's split is
+$8\lambda_{1}+80\lambda_{3}+96\lambda_{4}$ times the common factor, the gauge's is $4g_{4}^{2}$ times the
+parent's coefficient, and the sign of the total decides whether the trace is heavier or lighter than the
+fifteen.
+So the loop does not merely supply a basis; it supplies a basis with a sign.</p>
+<p><strong>How large the basis is.</strong> The split is of order $\mu_{\Xi}\lambda/16\pi^{2}$, so the basis is supplied weakly:
+the sixteen are degenerate to leading order and distinguished at the next. An informational statement that needs
+a sharp decomposition must say at which order it is made.</p>
+<p><strong>The order of the statement.</strong> At tree level: no preferred basis. At one loop: the
+$\mathbf{15}\oplus\mathbf{1}$
+basis, with a split that may vanish on the tuning surface. That pair is the article's content, and the two
+halves
+are not interchangeable.</p>
+<h2 id="entropy-and-entanglement">Entropy and Entanglement</h2>
+<p><strong>The entropy of sixteen equal species.</strong> The entropy is sixteen times one species' at $\mu_{\Xi}$, with no
+distinction among the sixteen. The parent's is fifteen of one and one of another, so its entropy already carries
+the decomposition.</p>
+<p><strong>The entanglement structure.</strong> The parent's entanglement construction is graded by $\mathrm{U}(4)$, and the
+case
+inherits it: the quartet structure of the fermions and the $\mathbf{15}\oplus\mathbf{1}$ of the scalar are the
+parent's. What the case adds is that the scalar's contribution to an entanglement measure has one mass and
+therefore one profile, not two.</p>
+<p><strong>What the degeneracy does to a reduced state.</strong> A reduced state obtained by tracing over some of the sixteen is
+insensitive to which components were traced over, as far as the free energy is concerned. The statement is exact
+at tree level and approximate at one loop, where the split makes the trace's contribution distinguishable.</p>
+<p><strong>What is not claimed.</strong> No new entanglement measure, no new carrier and no informational prediction. The
+article
+states the parent's construction on the case's spectrum.</p>
+<h2 id="the-state-at-leading-order">The State at Leading Order</h2>
+<p><strong>The Gaussian state.</strong> The free vacuum is a Gaussian state with covariance fixed by $(-\Box+\mu_{\Xi})^{-1}$
+on each of the sixteen components. Because the covariance is proportional to the identity on the internal
+space, the state is invariant under the full $\mathrm{O}(16)$: every internal direction is equally entangled
+with every other.</p>
+<p><strong>What invariance does to a reduced state.</strong> For an $\mathrm{O}(16)$-invariant Gaussian state, the entropy of
+a subsystem depends only on the subsystem's dimension. So the entropy of the trace direction equals the
+entropy of any single traceless direction, and the entropy of the fifteen equals the entropy of any
+fifteen-dimensional subspace. The informational content does not know which direction is the trace — which is
+the informational version of the mass degeneracy.</p>
+<p><strong>What the grading supplies.</strong> The $\mathbb Z_{2}$-grading of the parent's informational sector is carried by
+the representation, not by the mass: the fifteen are the traceless block and the one is the trace, and the
+grading is present at $\mu_{s}=0$ because it is a property of the algebra. The degeneracy is a statement about
+the Hamiltonian; the grading is a statement about the state space, and the two are independent.</p>
+<p><strong>Where the state stops being invariant.</strong> At one loop the covariance acquires a term proportional to the
+trace projector, so the state is $\mathrm{U}(4)$-invariant and not $\mathrm{O}(16)$-invariant. The change is
+small — of order the split over the mass — and it is a change of the state and not of the grading.</p>
+<h2 id="the-basis-the-loop-supplies">The Basis the Loop Supplies</h2>
+<p><strong>No preferred basis at tree level.</strong> A basis of internal states is needed to write a density matrix's
+entries, and at tree level no dynamical quantity selects one: the Hamiltonian, the covariance and the
+conserved charges are all invariant under internal orthogonal rotations, so a basis is a bookkeeping choice.</p>
+<p><strong>What the loop does.</strong> The one-loop mass matrix's two eigenvalues select the decomposition into the trace
+direction and its orthogonal complement. That decomposition is a two-dimensional splitting and not a full
+basis — the fifteen still have no preferred basis among themselves at this order — but it is enough to make
+the trace a distinguished label for the first time.</p>
+<p><strong>Why this is the informational reading of the split.</strong> The $\mathbf{15}\oplus\mathbf{1}$ split is a
+representation statement and is present at every $\mu_{s}$; the loop's split is a dynamical statement and is
+present only off the tuning surface. At the case both are present, and the coincidence is the reason the
+category is described as "the point where representation and mass agree".</p>
+<p><strong>The caveat about records.</strong> A record requires a stable basis, and the stability here is at best one-loop and
+partial. The article therefore says "the loop supplies the basis" in the weak sense: it distinguishes the
+trace, not the fifteen.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not compute an entropy. The entropies of Gaussian states are Gaussian integrals, and the article
+states their invariance properties and not their values. It does not discuss the entanglement between field
+modes at different momenta, which is the parent's. It does not treat the measurement problem or any
+interpretation of the density matrix: the informational sector's vocabulary is the corpus's, and the article
+uses it in the corpus's sense. It does not claim that the tree-level basis-independence is observable; it is a
+statement about the absence of a dynamical preference.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The grading, the two sectors and the three densities are the parent's.</li>
+<li>The vacuum is unique and the degeneracy is in the excitations, not in the vacua.</li>
+<li>The mass matrix supplies no preferred basis at tree level; the group does.</li>
+<li>The one-loop split supplies the $\mathbf{15}\oplus\mathbf{1}$ basis, with a sign and a size
+   $\sim\mu_{\Xi}\lambda/16\pi^{2}$.</li>
+<li>The entropy is sixteen times one species'; the parent's is not.</li>
+<li>No new carrier, measure or prediction is introduced.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The informational construction is the parent's: the quartet index is the gauge index, the sectors are Hermitian
+and anti-Hermitian, and the three densities are unchanged. The case's content is the degenerate spectrum. At
+tree
+level the sixteen directions share one mass, so the spectrum supplies no preferred basis and any decomposition
+into fifteen and trace is a choice; the group supplies one anyway, through the Casimirs and the quartics. At one
+loop the split supplies the basis with a sign and a size of order $\mu_{\Xi}\lambda/16\pi^{2}$, so the
+decomposition is exact only at leading order. The entropy is sixteen times one species', and the entanglement
+structure is the parent's applied to a one-mass scalar.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>quartet index</td>
+<td>the gauge index, the parent's identification</td>
+</tr>
+<tr>
+<td>$\mathbf{15}\oplus\mathbf{1}$</td>
+<td>the group's preferred decomposition, not the mass's</td>
+</tr>
+<tr>
+<td>sixteenfold degeneracy</td>
+<td>sixteen one-particle states at each momentum with one energy</td>
+</tr>
+<tr>
+<td>one-loop basis</td>
+<td>the $\mathbf{15}\oplus\mathbf{1}$ split, with sign and size $\mu_{\Xi}\lambda/16\pi^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html">The Informational Sector in the Primordial Model</a>. The grading, the Gelfand route and the three densities.</li>
+<li><a href="the-solutions-of-the-degenerate-scalar-case.html">The Solutions of the Degenerate-Scalar Case</a>. The exact degeneracy this article reads.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. The split that supplies the basis.</li>
+<li><a href="the-thermodynamics-of-the-degenerate-scalar-case.html">The Thermodynamics of the Degenerate-Scalar Case</a>. The same degeneracy as a thermal count.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

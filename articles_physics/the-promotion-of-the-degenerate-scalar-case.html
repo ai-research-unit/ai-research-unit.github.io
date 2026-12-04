@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Degenerate-Scalar Case: Sixteen Massive Scalars and the Fock Space — Biquaternion Universe</title>
+  <meta name="description" content="The question. What does canonical quantisation give when the scalar has sixteen equal masses and the gauge sector is the parent&#x27;s?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-degenerate-scalar-case-sixteen-massive-scalars-and-the-fock-space"><strong>The Promotion of the Degenerate-Scalar Case: Sixteen Massive Scalars and the Fock Space</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-promotion-of-the-degenerate-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What does canonical quantisation give when the scalar has sixteen equal masses and the gauge
+sector is the parent's?</p>
+<p><strong>The answer.</strong> The parent's promotion, with one simplification and one absence. The promotion — bracket to
+commutator, field to operator, gauge-fixed path integral, Fock space — is the parent's in the gauge sector,
+because $g_{4}\neq0$ and no representation moved. The simplification is that the sixteen scalars are one
+species for the purpose of the free Fock space: one state per momentum per component, one mass, one vacuum. The
+absence is the absence of an infrared problem: every scalar is massive, so no zero mode has to be regularised
+and no vacuum has to be chosen.</p>
+<p><strong>Why the promotion is not a formality here.</strong> In the two massless leaves the promotion carries a genuine
+obstruction: a massless scalar has a zero mode, the free Gaussian is not defined without a regulator, and the
+Fock space needs a choice of vacuum that the action does not supply. Here the obstruction is gone, and the
+promotion is a construction rather than a choice. That difference is the reason the case's loop expansion starts
+at a well-defined Gaussian, and it is what makes <em>The Chain</em> and <em>The Effective Theory</em> possible without an
+infrared caveat.</p>
+<p><strong>The scope and the position.</strong> Above $M_{\mathrm{VR}}$. Eighth article of <em>Biquaternion Universe Primordial
+Model Degenerate-Scalar</em>, and a connector: it cites the parent's promotion and the free-field quantisation
+article, and it states what the equal-mass spectrum changes. The physical spectrum, including any one-loop
+splitting, is <em>The Effective Theory</em>'s.</p>
+<h2 id="the-promotion-in-the-gauge-sector">The Promotion in the Gauge Sector</h2>
+<p><strong>The bracket to the commutator.</strong> The Dirac bracket of the connection's canonical variables becomes the
+commutator of the operators, with the ghosts' bracket becoming the anticommutator. The construction is the
+parent's and does not read a scalar mass: it reads the gauge structure, which is untouched.</p>
+<p><strong>The ghosts.</strong> The Faddeev–Popov determinant of the $\mathrm{SU}(4)$ gauge fixing carries fifteen ghosts. The
+number is the number of generators, and the case changes no generator. A reader who expects the ghost count to
+fall with the row count should note that ghosts come from the gauge orbit, not from the potential.</p>
+<p><strong>The measure.</strong> The gauge-fixed measure is the parent's product of the connection, fermion, scalar, ghost and
+auxiliary measures. The scalar measure is the flat measure on sixteen real components, and it is the measure
+the accidental $\mathrm{O}(16)$ respects — which is a fact about the measure and not a symmetry of the
+integrand.</p>
+<p><strong>BRST.</strong> The nilpotent charge, the quartet structure and the physical-state condition are the parent's. The
+case adds no new field and removes none, so the cohomology is the parent's. The accidental $\mathrm{O}(16)$ has
+no BRST partner, because it is not gauged and no ghost is associated with it.</p>
+<h2 id="the-scalars-fock-space">The Scalar's Fock Space</h2>
+<p><strong>One species, sixteen components.</strong> The free Hamiltonian is</p>
+<p>$$
+H_{0}=\int\frac{d^{3}k}{(2\pi)^{3}}\,\omega_{k}\sum_{a=1}^{16}N_{a}(\mathbf k),
+\qquad
+\omega_{k}=\sqrt{\mathbf k^{2}+\mu_{\Xi}},
+$$</p>
+<p>so every component contributes the same energy per quantum. The sixteen components are distinguishable by their
+index and indistinguishable by their mass.</p>
+<p><strong>The states.</strong> One particle state per momentum per component, so sixteen one-particle states at each momentum;
+the multiparticle states are the symmetric Fock space of sixteen real species. No statistics choice is made
+here: the scalar is a boson, and the sixteen are sixteen bosonic species with equal mass.</p>
+<p><strong>The vacuum.</strong> The vacuum is the state annihilated by all sixteen annihilation operators, and it is unique in
+the free theory. There is no choice of vacuum because there is no zero mode: the field has a unique
+configuration of minimum energy, $\Xi=0$, and the Fock vacuum is the perturbation about it.</p>
+<p><strong>The propagator.</strong> One scalar propagator,
+$i/(k^{2}+\mu_{\Xi}+i\epsilon)$, repeated sixteen times. There is no trace propagator distinct from the fifteen,
+and this is the promotion-level statement of the density article's equality.</p>
+<p><strong>What the sixteen do not do.</strong> They do not mix under the free Hamiltonian, and they do not form a single
+irreducible multiplet of the local group: the local group acts as $\mathbf{15}\oplus\mathbf{1}$, and the free
+Hamiltonian is blind to that split. The Fock space therefore has a $\mathrm{U}(4)$ grading that the free
+spectrum does not see, which is the promotion-level statement of the split symmetry.</p>
+<h2 id="the-absence-of-an-infrared-problem">The Absence of an Infrared Problem</h2>
+<p><strong>No zero mode.</strong> A massless scalar's propagator is singular at $k^{2}=0$, and the free Gaussian integral over
+the zero-momentum mode diverges. Here $\mu_{\Xi}&gt;0$, so the propagator has no pole at zero momentum and the
+Gaussian is a convergent product of massive determinants.</p>
+<p><strong>No choice of vacuum.</strong> A massless scalar with a flat direction has a family of vacua and the Fock space must
+choose one. Here the vacuum is $\Xi=0$, selected by $\mu_{\Xi}&gt;0$ and the cone, and the Fock construction is
+unique.</p>
+<p><strong>No infrared regulator in the functional.</strong> The generating functional of <em>The Chain</em> is defined without an
+infrared cutoff, and that is a direct consequence of this article's spectrum. In the massless leaves the same
+functional needs a regulator and an explicit subtraction of the zero mode; the case does not.</p>
+<p><strong>What remains.</strong> Ultraviolet divergences remain, and they are the parent's: the fifteen connection and ghost
+determinants and the scalar determinant. The promotion does not remove them; <em>The Regulator</em> handles them.</p>
+<h2 id="the-sixteen-fold-multiplet-and-the-fock-space">The Sixteen-Fold Multiplet and the Fock Space</h2>
+<p><strong>The one-particle space.</strong> The free theory's one-particle space is $\mathbb C^{16}\otimes L^{2}(\mathbb
+R^{3})$,
+with the mass $\mu_{\Xi}$ on every factor. The free Hamiltonian is $\mu_{\Xi}$ times the identity on the
+internal
+factor plus the kinetic term, so $\mathrm{O}(16)$ commutes with it and the multiplet is exact at the free level.</p>
+<p><strong>The Fock space.</strong> The bosonic Fock space is the symmetric algebra on that one-particle space, and the
+partition function at one momentum is $(1-e^{-\omega/T})^{-16}$: the sixteenfold degeneracy enters as a power
+and
+not as a sum of sixteen distinct exponentials with sixteen energies. That is the promotion's version of the
+degeneracy: one oscillator, sixteen labels.</p>
+<p><strong>What the multiplet structure does to a state.</strong> A state obtained by acting once on the vacuum with a creation
+operator in an arbitrary internal direction is normalised and has the same energy as any other. So the
+one-particle states form a sixteen-dimensional irreducible representation of the free $\mathrm{O}(16)$, and a
+basis is a choice of the observer's until an interaction or a loop supplies one.</p>
+<p><strong>What the multiplet structure does not do.</strong> It does not extend to the interacting theory: the quartics and the
+gauge couplings are $\mathrm{U}(4)$-invariant and not $\mathrm{O}(16)$-invariant, so the interacting vacuum
+preserves $\mathrm{U}(4)$ only. The Fock space's free multiplet is a property of the quadratic part, exactly as
+the density article says.</p>
+<h2 id="no-zero-mode-and-the-would-be-collective-coordinate">No Zero Mode, and the Would-Be Collective Coordinate</h2>
+<p><strong>The free measure.</strong> The Gaussian measure has covariance $(-\Box+\mu_{\Xi})^{-1}\delta_{ab}$ on the sixteen
+components, so the determinant is $[\det(-\Box+\mu_{\Xi})]^{16}$ and its eighth power is the one-loop factor
+$[\det(-\Box+\mu_{\Xi})]^{-8}$ of <em>The Chain</em>. The operator has no zero eigenvalue, so the measure is a genuine
+Gaussian and not a Gaussian times an integral over a modulus.</p>
+<p><strong>What a flat direction would have added.</strong> In the massless leaves the constant mode is not integrable, and the
+promotion has to introduce a collective coordinate for the would-be condensate and integrate over it. Here the
+constant mode is a harmonic oscillator of frequency $\mu_{\Xi}$, so there is no collective coordinate, no
+modulus, no superselection sector and no integration over an amplitude. The sixteen's ground state is unique.</p>
+<p><strong>Why the absence is worth a section.</strong> A reader coming from the massless leaves will look for the collective
+coordinate and will not find it. The correct statement is not that the collective coordinate is "frozen" but
+that it was never there: a Gaussian of positive curvature has a normalisable ground state, and the "amplitude"
+is not a modulus of the theory.</p>
+<p><strong>The one-loop caveat.</strong> The loop gives the trace direction a different curvature, so the would-be collective
+coordinate of the trace is an oscillator with a slightly different frequency. It is still not a modulus, and the
+difference of frequencies is the split of <em>The Effective Theory</em>, not a new degree of freedom.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not construct the interacting Hilbert space, which needs the Haag–Kastler or the Wightman machinery and
+is the parent's. It does not discuss the renormalisation of the composite operators that create the multiplet,
+beyond citing the regulator article. It does not claim that the sixteenfold degeneracy survives the
+interactions — it does not, and the article says where it stops. It does not treat the finite-temperature Fock
+space, which is the thermodynamics article's.</p>
+<h2 id="the-free-hamiltonian-and-the-sixteen-labels">The Free Hamiltonian and the Sixteen Labels</h2>
+<p><strong>The operator.</strong> The free Hamiltonian is</p>
+<p>$$
+H_{0}=\sum_{a=1}^{16}\int\frac{\mathrm d^{3}k}{(2\pi)^{3}}\,\omega_{k}\,
+\Bigl(a^{\dagger}_{a}(k)a_{a}(k)+\frac12\Bigr),
+\qquad
+\omega_{k}=\sqrt{\mathbf k^{2}+\mu_{\Xi}^{2}},
+$$</p>
+<p>with one creation operator per momentum per component. The sixteen sums have the same $\omega_{k}$, so the
+Hamiltonian is $\mathbb 1_{16}$ in the internal space times a single oscillator's Hamiltonian.</p>
+<p><strong>The symmetry of the spectrum.</strong> The one-particle states at fixed momentum form a sixteen-dimensional space on
+which $\mathrm{O}(16)$ acts, and the Hamiltonian commutes with it because it is proportional to the identity
+there. That is the Fock-space version of the tree-level degeneracy, and it is exact for the free theory.</p>
+<p><strong>What the labels are.</strong> The labels are the components of $\Xi$; the trace direction is one of them, and it is
+distinguished by the quartics and not by $H_{0}$. So a Fock-space state can be labelled by "the trace mode" or
+by "a traceless mode", and the free Hamiltonian cannot tell which label is which — the same statement as the
+field equation's, read in the operator language.</p>
+<p><strong>Where the labels acquire meaning.</strong> At one loop the mass matrix's eigenvalues split and $H_{0}$'s successor
+has two frequencies; the labels then matter for the spectrum. The promotion itself does not supply the split,
+and the article says so rather than letting the reader infer it from the notation.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The gauge-sector promotion, the ghosts and the BRST charge are the parent's.</li>
+<li>The free Hamiltonian is $\omega_{k}=\sqrt{\mathbf k^{2}+\mu_{\Xi}}$ on each of sixteen components.</li>
+<li>One propagator, sixteen times; no distinct trace propagator.</li>
+<li>The vacuum is unique and is the perturbation about $\Xi=0$.</li>
+<li>No zero mode, no infrared regulator, no choice of vacuum.</li>
+<li>The local group acts as $\mathbf{15}\oplus\mathbf{1}$ on the sixteen, and the free Hamiltonian does not see
+   the split.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The promotion is the parent's in the gauge sector and simpler in the scalar sector. The bracket-to-commutator
+step, the fifteen ghosts, the BRST charge and the measure are unchanged, because no gauge structure moved. The
+scalar's Fock space is sixteen bosonic species with one mass $\mu_{\Xi}$ and one propagator, and the vacuum is
+unique. The two obstructions that the massless leaves carry — the zero mode and the choice of vacuum — are
+absent, so the free Gaussian exists without an infrared regulator. The local group's
+$\mathbf{15}\oplus\mathbf{1}$
+grading is present in the state labels and invisible to the free spectrum, and the one-loop question is whether
+the interactions restore it as a mass difference.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\omega_{k}$</td>
+<td>$\sqrt{\mathbf k^{2}+\mu_{\Xi}}$, the common dispersion</td>
+</tr>
+<tr>
+<td>$N_{a}(\mathbf k)$</td>
+<td>the occupation number of component $a$</td>
+</tr>
+<tr>
+<td>$\mathbf{15}\oplus\mathbf{1}$</td>
+<td>the local group's action on the sixteen, invisible to $H_{0}$</td>
+</tr>
+<tr>
+<td>Faddeev–Popov determinant</td>
+<td>the determinant of the gauge fixing, fifteen ghosts</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">The Feynman Rules of the Primordial Model</a>. The vertices the promotion produces.</li>
+<li><a href="brst-symmetry-in-biquaternionic-form.html">BRST Symmetry in Biquaternionic Form</a>. The nilpotent charge.</li>
+<li><a href="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">The Promotion of the Free Fields</a>. The parent's four quantisations.</li>
+<li><a href="the-chain-of-the-degenerate-scalar-case.html">The Chain of the Degenerate-Scalar Case</a>. The Gaussian this promotion makes possible.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

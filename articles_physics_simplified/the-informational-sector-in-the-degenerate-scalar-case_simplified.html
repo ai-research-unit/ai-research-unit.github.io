@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Degenerate-Scalar Case: The Sixteen-Fold Degenerate Ground State (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The grading is the parent&#x27;s and the degeneracy is the case&#x27;s. All sixteen scalar directions have one mass, so the spectrum supplies no preferred…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-degenerate-scalar-case-the-sixteen-fold-degenerate-ground-state-simplified"><strong>The Informational Sector in the Degenerate-Scalar Case: The Sixteen-Fold Degenerate Ground State (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-informational-sector-in-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The grading is the parent's and the degeneracy is the case's. All sixteen scalar directions have one
+mass, so the spectrum supplies no preferred basis; the group does, through its Casimirs and quartics; and at one
+loop the split supplies the $\mathbf{15}\oplus\mathbf{1}$ basis with a sign and a size
+$\sim\mu_{\Xi}\lambda/16\pi^{2}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-nothing-in-the-grading-moved">1. Nothing in the grading moved</h3>
+<p>Quartet index = gauge index; the two sectors are Hermitian and anti-Hermitian; the three densities are the
+parent's, with the scalar's quadratic part having one coefficient instead of two. The informational construction
+reads the algebra's grading, and a coefficient in the potential cannot reach it.</p>
+<h3 id="2-sixteen-labels-one-mass-label">2. Sixteen labels, one mass label</h3>
+<p>Two kinds of label: the $\mathrm{U}(4)$ label ($\mathbf{15}\oplus\mathbf{1}$) and the mass label (one value for
+all sixteen). At tree level the mass label distinguishes nothing, so a criterion that uses mass has nothing to
+say; the group label distinguishes them by $C_{2}=4$ against $0$.</p>
+<h3 id="3-the-degeneracy-is-in-the-excitations">3. The degeneracy is in the excitations</h3>
+<p>The vacuum is the single point $\Xi=0$, unique. The sixteenfold character is in the one-particle spectrum at
+each momentum, so the free Hamiltonian commutes with $\mathrm{O}(16)$ on the sixteen.</p>
+<h3 id="4-a-state-has-no-preferred-direction-at-the-free-level">4. A state has no preferred direction — at the free level</h3>
+<p>A state created in any of the sixteen directions has the same free energy. Any split into "fifteen" and "trace"
+is the observer's choice, not the spectrum's.</p>
+<h3 id="5-the-loop-supplies-the-basis">5. The loop supplies the basis</h3>
+<p>Block-diagonal with two values: scalar piece $8\lambda_{1}+80\lambda_{3}+96\lambda_{4}$, gauge piece
+$4g_{4}^{2}$ times the parent's coefficient, sign set by the total. The split is
+$\sim\mu_{\Xi}\lambda/16\pi^{2}$, so the basis is supplied weakly: leading order degenerate, next order
+distinguished.</p>
+<h3 id="6-entropy">6. Entropy</h3>
+<p>Sixteen times one species' at $\mu_{\Xi}$; the parent's is fifteen of one and one of another, so its entropy
+already carries the decomposition. A reduced state is insensitive to which components were traced over, at tree
+level.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the grading's Gelfand route and the three densities' definitions, and further reading.</li>
+</ul>
+<p>Kept: nothing in the grading moved; sixteen labels, one mass label; the degeneracy is in the excitations; a state has no preferred direction — at the free level; the loop supplies the basis; entropy.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain of the Degenerate-Scalar Case: A Gaussian Without Zero Modes and a Determinant That Splits at One Loop (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The chain is the parent&#x27;s with a one-determinant Gaussian. The scalar operator is on sixteen components, so the free Gaussian is the sixteenth…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-of-the-degenerate-scalar-case-a-gaussian-without-zero-modes-and-a-determinant-that-splits-at-one-loop-simplified"><strong>The Chain of the Degenerate-Scalar Case: A Gaussian Without Zero Modes and a Determinant That Splits at One Loop (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chain-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The chain is the parent's with a one-determinant Gaussian. The scalar operator is
+$-\Box+\mu_{\Xi}$ on sixteen components, so the free Gaussian is the sixteenth power of one scalar Gaussian,
+no zero mode exists, and no infrared regulator is needed. The vertices are the parent's seven types.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-generating-functional">1. The generating functional</h3>
+<p>$$
+Z[J,\bar\eta,\eta]=\int\mathcal D A\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal D\Xi\;
+e^{\,iS_{\mu_{s}=0}+i\int(J\Xi+\bar\eta\xi+\bar\xi\eta+A\cdot J_{A})}.
+$$</p>
+<p>Same sources, same measure, same ghost sector. One quadratic operator changed.</p>
+<h3 id="2-the-free-gaussian">2. The free Gaussian</h3>
+<p>$$
+Z_{0,\mathrm{scalar}}
+=\bigl[\det(-\Box+\mu_{\Xi})\bigr]^{-1/2\,\times\,16}
+=\bigl[\det(-\Box+\mu_{\Xi})\bigr]^{-8}.
+$$</p>
+<p>The sixteenth power counts the components; the eighth power is what a real scalar's Gaussian contributes. In
+the parent it is
+$[\det(-\Box+\mu_{\Xi})]^{-15/2}[\det(-\Box+\mu_{\Xi}+4\mu_{s})]^{-1/2}$: two determinants and a mass ratio,
+which the case does not have.</p>
+<h3 id="3-no-zero-mode">3. No zero mode</h3>
+<p>$\mu_{\Xi}&gt;0$, so $-\Box+\mu_{\Xi}$ has no kernel and the determinant needs no zero-mode subtraction. No
+infrared regulator, no zero-mode projection, no choice of vacuum — the three obstructions of the massless
+leaves are absent together.</p>
+<h3 id="4-where-the-factorisation-holds">4. Where the factorisation holds</h3>
+<p>A scalar loop sums over sixteen equal masses, so it factorises:</p>
+<p>$$
+\sum_{a=1}^{16}(\text{group factor})_{a}\times I(\mu_{\Xi})=(\text{trace over the sixteen})\times I(\mu_{\Xi}).
+$$</p>
+<p>It stops holding where a quartic vertex enters, because the quartic's group factor is not a single trace — that
+is where the $\mathbf{15}\oplus\mathbf{1}$ split appears in the functional.</p>
+<h3 id="5-the-one-loop-potential-and-its-second-derivative">5. The one-loop potential, and its second derivative</h3>
+<p>$$
+V_{1}=\frac{1}{64\pi^{2}}\sum_{a}\bigl(M^{2}_{a}\bigr)^{2}
+\Bigl(\ln\frac{M^{2}_{a}}{\mu^{2}}-\frac32\Bigr).
+$$</p>
+<p>At a nonzero background this gives the existing $0.0570\lambda_{1}^{2}$ coefficient. At $\Xi=0$ all eigenvalues
+are $\mu_{\Xi}$, and the case's object is not $V_{1}$ but $\partial^{2}V_{1}$, the mass matrix. The two are
+different computations: one asks whether another vacuum is better, the other asks whether the degeneracy
+survives.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the determinant's factorisation and the background expansion, and further reading.</li>
+</ul>
+<p>Kept: the generating functional; the free Gaussian; no zero mode; where the factorisation holds; the one-loop potential, and its second derivative.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

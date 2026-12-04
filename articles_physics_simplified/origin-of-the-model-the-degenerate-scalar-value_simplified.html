@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origin of the Model: The Degenerate-Scalar Value (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The degenerate-scalar case is the primordial density read at. The coefficient owns row whole — the trace quadratic — so the move deletes one row…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="origin-of-the-model-the-degenerate-scalar-value-simplified"><strong>Origin of the Model: The Degenerate-Scalar Value (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/origin-of-the-model-the-degenerate-scalar-value.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The degenerate-scalar case is the primordial density read at $\mu_{s}=0$. The coefficient owns row $5$
+whole — the trace quadratic — so the move deletes one row and touches no other: eleven rows become ten, the
+seven interaction types stay seven because a mass term is not a vertex type, the ten phase constants become
+nine, and the four blocks stay four. Row $5$ was the only term that weighed the trace differently from the
+fifteen, so all sixteen scalars sit at one mass $\mu_{\Xi}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-deletion-not-a-value-inside-a-row">1. A deletion, not a value inside a row</h3>
+<p>The scalar potential is two quadratics and four quartics:</p>
+<p>$$
+V=\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
++\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
++\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
++\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}.
+$$</p>
+<p>$\mu_{s}$ multiplies row $5$ and nothing else, so $\mu_{s}=0$ removes row $5$. This is not the force-free move:
+$g_{4}$ sits <em>inside</em> rows $1$, $2$ and $3$ and owns no row, so there the value empties interiors and the row
+list stays eleven.</p>
+<h3 id="2-the-four-counts">2. The four counts</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>parent</th>
+<th>at $\mu_{s}=0$</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>written rows</td>
+<td>$11$</td>
+<td>$10$</td>
+<td>row $5$ deleted</td>
+</tr>
+<tr>
+<td>interaction types</td>
+<td>$7$</td>
+<td>$7$</td>
+<td>a mass term is not a vertex type</td>
+</tr>
+<tr>
+<td>phase constants</td>
+<td>$10=1+2+4+3$</td>
+<td>$9=1+1+4+3$</td>
+<td>$\mu_{\Xi}$ stays, $\mu_{s}$ leaves</td>
+</tr>
+<tr>
+<td>constant blocks</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>the scalar-mass block keeps one number</td>
+</tr>
+<tr>
+<td>model ledger</td>
+<td>$15=10+5$</td>
+<td>$14=9+5$</td>
+<td>the five doubling numbers are untouched</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-one-mass-on-sixteen-components">3. One mass on sixteen components</h3>
+<p>$$
+m^{2}=\mu_{\Xi}\ \text{on all sixteen},
+$$</p>
+<p>because the quadratic form is one invariant. In the parent the trace is at $\mu_{\Xi}+4\mu_{s}$ and the fifteen
+at $\mu_{\Xi}$; the difference is $4\mu_{s}$, and the $4$ is $\operatorname{tr}\mathbb 1$. Here the difference
+is zero.</p>
+<h3 id="4-the-trace-term-buys-math33-and-the-purchase-is-not-made">4. The trace term buys $4\mu_{s}$, and the purchase is not made</h3>
+<p>The trace direction is $\Xi=c\mathbb 1$, so $\operatorname{tr}\Xi^{2}=4c^{2}$ and
+$(\operatorname{tr}\Xi)^{2}=16c^{2}$: the ratio is four, and that is the whole of the parent's trace mass. Row
+$5$ is also the entire reason a matrix scalar is needed rather than a doublet — a doublet has one quadratic
+invariant and cannot weigh its components differently. Deleting the row keeps the matrix and removes the second
+weight.</p>
+<h3 id="5-representation-split-not-mass-split">5. Representation split, not mass split</h3>
+<p>$\mathrm{U}(4)$ acts on the sixteen as $\mathbf{15}\oplus\mathbf{1}$ whatever the masses are. At $\mu_{s}=0$
+the representation split is exact and the mass split is absent: the deformation parameter
+$\mu_{s}/\mu_{\Xi}$ is set to zero, and no field redefinition could have removed it otherwise.</p>
+<h3 id="6-the-minimum-and-what-is-absent">6. The minimum, and what is absent</h3>
+<p>With $\mu_{\Xi}&gt;0$ and the quartics positive on the cone $\lambda_{1}+\lambda_{2}\ge0$,
+$\lambda_{1}+4\lambda_{2}\ge0$, the origin is the unique minimum. There is no flat direction, no zero mode, no
+Goldstone and no eaten direction. The accidental $\mathrm{O}(16)$ is exact for the mass matrix at $\Xi=0$ and
+broken at nonzero amplitude by the quartics, which are $\mathrm{U}(4)$ invariants.</p>
+<h3 id="7-what-it-is-not">7. What it is not</h3>
+<ul>
+<li><strong>Not the massless-traceless case.</strong> $\mu_{\Xi}=0$ deletes row $4$: fifteen at zero, one at $4\mu_{s}$.</li>
+<li><strong>Not the massless-scalar case.</strong> Both zero: sixteen massless.</li>
+<li><strong>Not the no-self-coupling case.</strong> That deletes rows $6$–$9$ and keeps both masses.</li>
+<li><strong>Not the no-potential case.</strong> That deletes rows $4$–$9$.</li>
+<li><strong>Not the force-free case.</strong> $g_{4}=0$ deletes no row and empties three interiors.</li>
+<li><strong>Not the constraint $\operatorname{tr}\Xi=0$.</strong> The trace stays a dynamical mode.</li>
+</ul>
+<h3 id="8-the-gauge-sector-is-untouched">8. The gauge sector is untouched</h3>
+<p>$\mathrm{SU}(4)$ stays local, the eighty non-commuting pairs stay, the five connection-carrying types stay, the
+ghosts stay, and the anomaly cancellation is unchanged. The deletion is one row of the scalar potential.</p>
+<h2 id="the-counts-at-a-glance">The Counts at a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>parent</th>
+<th>the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>written rows</td>
+<td>$11$</td>
+<td>$10$</td>
+</tr>
+<tr>
+<td>interaction types</td>
+<td>$7$</td>
+<td>$7$</td>
+</tr>
+<tr>
+<td>phase constants</td>
+<td>$10=1+2+4+3$</td>
+<td>$9=1+1+4+3$</td>
+</tr>
+<tr>
+<td>constant blocks</td>
+<td>$4$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>model ledger</td>
+<td>$15=10+5$</td>
+<td>$14=9+5$</td>
+</tr>
+<tr>
+<td>scalar masses</td>
+<td>$15$ at $\mu_{\Xi}$, $1$ at $\mu_{\Xi}+4\mu_{s}$</td>
+<td>$16$ at $\mu_{\Xi}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the row-by-row table of the eleven entries and the ledger's derivation, and further reading.</li>
+</ul>
+<p>Kept: a deletion, not a value inside a row; the four counts; one mass on sixteen components; the trace term buys $4\mu_{s}$, and the purchase is not made; representation split, not mass split; the minimum, and what is absent; what it is not; the gauge sector is untouched.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

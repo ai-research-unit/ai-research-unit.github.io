@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Solutions of the Degenerate-Scalar Case: Sixteen Modes at $\mu_{\Xi}$ and the Deformation Toward $\mathbf{15}\oplus\mathbf{1}$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. What are the solutions of the case&#x27;s equations, and what does the deformation toward do to them?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-solutions-of-the-degenerate-scalar-case-sixteen-modes-at-math0-and-the-deformation-toward-math1"><strong>The Solutions of the Degenerate-Scalar Case: Sixteen Modes at $\mu_{\Xi}$ and the Deformation Toward $\mathbf{15}\oplus\mathbf{1}$</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-solutions-of-the-degenerate-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What are the solutions of the case's equations, and what does the deformation toward
+$\mathbf{15}\oplus\mathbf{1}$ do to them?</p>
+<p><strong>The answer.</strong> The tree solutions are the free plane waves of sixteen scalar modes at one mass $\mu_{\Xi}$,
+together with the parent's fifteen connection modes and eight Weyl fields. The only constant solution is
+$\Xi=0$, and its sixteen curvatures are equal, so the degeneracy is a mass degeneracy and not a manifold of
+minima. Turning $\mu_{s}$ on splits the sixteen into fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$;
+at $\mu_{s}=0$ the split is absent.</p>
+<p><strong>A solution is not a case.</strong> This article solves equations; it does not define a model. The case was defined
+in <em>Origin</em> by the deletion, and the deletion is why the solutions have the spectrum they have. In particular
+"the theory at $\mu_{s}=0$" is not the theory at $\mu_{s}$ small, and no sentence below is a limit.</p>
+<p><strong>The scope and the position.</strong> Above $M_{\mathrm{VR}}$, on the vacuum $\Xi=0$. Fifth article of <em>Biquaternion
+Universe Primordial Model Degenerate-Scalar</em>. It cites the parent's dispersions and the free-field solution
+article, states the degenerate spectrum, and states the deformation as the case's own content.</p>
+<h2 id="the-tree-solutions">The Tree Solutions</h2>
+<p><strong>The scalar.</strong> Sixteen modes, each with</p>
+<p>$$
+k^{2}+\mu_{\Xi}=0,
+$$</p>
+<p>one polarisation per mode because the field is real, and one mass for all sixteen. The asymptotic states are
+the usual massive scalar states, and the Fock space is the usual one, one state per momentum per component.
+There is no infrared problem: the mass is positive and no propagator is singular at $k^{2}=0$.</p>
+<p><strong>The connection.</strong> Fifteen modes with the parent's dispersion, $k^{2}=0$ in the phase, because no vacuum
+expectation value gives them a mass. The two transverse polarisations per mode are the physical ones, and the
+longitudinal and scalar polarisations are removed by the gauge fixing and the ghosts as in the parent. The
+deletion does not touch this: it removes a scalar mass term, not a gauge mass term.</p>
+<p><strong>The fermions.</strong> Eight Weyl fields with $k^{2}=0$, sixteen states, no mass, because the Yukawa mass matrices
+are proportional to $\Xi$ and $\Xi=0$. The helicity basis is the parent's.</p>
+<p><strong>The finite-amplitude caveat.</strong> Every statement about finite amplitude in this article assumes the
+boundedness conditions $\lambda_{1}+\lambda_{2}\ge0$, $\lambda_{1}+4\lambda_{2}\ge0$ and the trace-channel
+conditions. Without them the quartic falls along a ray and the plane-wave solutions are not the small
+fluctuations of anything bounded.</p>
+<h2 id="the-constant-solutions">The Constant Solutions</h2>
+<p><strong>Only the origin.</strong> A constant solution of the scalar equation with the Yukawa source set to zero satisfies
+$\partial V/\partial\Xi^{\dagger}=0$. With $\mu_{\Xi}&gt;0$ and the quartics positive on the cone, the only such
+point is $\Xi=0$. There is no second minimum and no continuum of them.</p>
+<p><strong>What the spectrum at the origin says.</strong> The Hessian at $\Xi=0$ is $\mu_{\Xi}$ times the identity on sixteen
+components, so the sixteen curvatures are equal. The degeneracy is a mass degeneracy: sixteen directions with
+one curvature, not one direction with sixteen names, and not a flat valley.</p>
+<p><strong>No would-be Goldstones.</strong> No symmetry is broken spontaneously at $\Xi=0$, so there are no Goldstone bosons
+and no eaten directions. The global $\mathrm{O}(16)$ of the quadratic form is not a symmetry of the vacuum in
+the sense of a breaking: it is a symmetry of one term at one point, and it is not gauged, so even a breaking
+would produce no eaten field.</p>
+<p><strong>What the origin is not.</strong> It is not a saddle: the Hessian is positive definite. It is not a degenerate
+minimum: the Hessian is nondegenerate as a matrix. It is not a point on a boundary of the cone. And it is not a
+solution that survives as the vacuum below $M_{\mathrm{VR}}$; the vacuum restructuring is a different
+background, cited and not used.</p>
+<h2 id="the-deformation-toward-math29">The Deformation Toward $\mathbf{15}\oplus\mathbf{1}$</h2>
+<p><strong>The parent's split.</strong> At $\mu_{s}\neq0$ the quadratic form is
+$\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}(\operatorname{tr}\Xi)^{2}$, whose eigenvalues are $\mu_{\Xi}$ on
+the fifteen traceless directions and $\mu_{\Xi}+4\mu_{s}$ on the trace. The four is $\operatorname{tr}\mathbb
+1$:
+$\Xi=c\mathbb 1$ gives $\operatorname{tr}\Xi^{2}=4c^{2}$ and $(\operatorname{tr}\Xi)^{2}=16c^{2}$.</p>
+<p><strong>The parameter.</strong> The split is $4\mu_{s}$, and the dimensionless ratio is $\mu_{s}/\mu_{\Xi}$. That ratio is
+the deformation parameter: it is what distinguishes the parent from the case, it is what no field
+redefinition removes, and it is what <em>What the Coefficient Is For</em> follows under the renormalisation group.</p>
+<p><strong>What deforms and what does not.</strong> The <em>representation</em> split $\mathbf{15}\oplus\mathbf{1}$ is a property of
+$\mathrm{U}(4)$ and does not deform: it is present at every $\mu_{s}$, including zero. The <em>mass</em> split
+deforms, and at $\mu_{s}=0$ it vanishes. So the case is the point where the two splits coincide, and the parent
+is the point where they differ by $4\mu_{s}$.</p>
+<p><strong>Why it is a deformation and not a symmetry breaking.</strong> A deformation moves a coefficient; a breaking moves a
+vacuum. The vacuum is $\Xi=0$ on both sides, and no order parameter distinguishes them. What distinguishes them
+is the curvature of one quadratic form, which is a number.</p>
+<h2 id="the-spectrum-as-a-function-of-the-deformation">The Spectrum as a Function of the Deformation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>$\mu_{s}=0$</th>
+<th>$\mu_{s}\neq0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen mass</td>
+<td>$\mu_{\Xi}$</td>
+<td>$\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>trace mass</td>
+<td>$\mu_{\Xi}$</td>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+</tr>
+<tr>
+<td>split</td>
+<td>$0$</td>
+<td>$4\mu_{s}$</td>
+</tr>
+<tr>
+<td>quadratic symmetry</td>
+<td>$\mathrm{O}(16)$</td>
+<td>$\mathrm{U}(4)$</td>
+</tr>
+<tr>
+<td>vacuum</td>
+<td>$\Xi=0$</td>
+<td>$\Xi=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first row does not move, which is the technical reason the case is a one-parameter deformation of the
+parent in the scalar sector: one mass is fixed and the other is dialled.</p>
+<p><strong>What the table does not say.</strong> It does not say that the parent and the case have the same physics at
+$\mu_{s}=0$ up to a small number. The quadratic symmetry changes from $\mathrm{U}(4)$ to $\mathrm{O}(16)$, and
+that is a change of a different kind from a change of a mass. A reader who reads the table as "the trace mass
+is a small correction" has missed the row that says the symmetry changed.</p>
+<h2 id="what-the-solutions-do-not-decide">What the Solutions Do Not Decide</h2>
+<p><strong>The direction.</strong> No solution selects a direction in the sixteen. The constant solution is the origin, and the
+plane waves are superpositions with arbitrary polarisations. A direction is chosen only if a vacuum
+expectation value appears, and that is a below-$M_{\mathrm{VR}}$ or a loop-level question.</p>
+<p><strong>The scale.</strong> The case has a scale, $\mu_{\Xi}$, and it is a parameter. The solutions do not generate a second
+one, and nothing in them is a dimensional transmutation. The loop may generate a mass difference; it does not
+generate a scale.</p>
+<p><strong>The stability of the degeneracy.</strong> The tree solutions are degenerate. Whether the degeneracy survives the
+loop is not a question about solutions but about the one-loop mass matrix, and it is answered in <em>The Effective
+Theory</em>.</p>
+<h2 id="the-minimum-is-strict-and-why">The Minimum Is Strict, and Why</h2>
+<p><strong>Step one: the quadratic form is positive definite.</strong> With $\mu_{\Xi}&gt;0$ and
+$\operatorname{tr}\Xi^{2}=\tfrac12\sum_{a}x_{a}^{2}&gt;0$ for $\Xi\neq0$, the quadratic part is positive on every
+ray, so $V&gt;0$ in a punctured neighbourhood of the origin.</p>
+<p><strong>Step two: the only critical point nearby.</strong> $\partial_{a}V=2\mu_{\Xi}x_{a}+O(x^{2})$, and the linear part is
+a nondegenerate matrix. By the inverse function theorem the gradient vanishes only at the origin in a
+neighbourhood, so no second stationary point hides near $\Xi=0$ — a statement the Hessian's nondegeneracy
+already implies and which is worth stating because it fails on the massless leaves, where the Hessian vanishes
+and the gradient's first nonzero term is cubic.</p>
+<p><strong>Step three: no escape to infinity.</strong> The quartics are positive on the boundedness cone, so $V\to+\infty$
+along every ray. A function that grows at infinity and has one stationary point has its minimum there, and the
+minimum is global.</p>
+<p><strong>What the three steps do not give.</strong> They do not give the value of the minimum's energy, which is zero, nor
+its curvature, which is $\mu_{\Xi}$, nor any statement about a second minimum beyond the cone's boundary,
+where the quartic can turn negative and the potential is unbounded below. They are a proof of uniqueness
+inside the cone and not a classification of the potential outside it.</p>
+<p><strong>Why the proof is short.</strong> A quartic with a positive quadratic term and a bounded-below quartic is the
+easiest case in the theory of the potential. The case is that easy case. The parent is the same case with one
+more positive eigenvalue, and the massless leaves are the case with the quadratic term deleted, where all
+three steps fail and the corpus's Coleman–Weinberg machinery takes over.</p>
+<h2 id="the-deformations-negative-side">The Deformation's Negative Side</h2>
+<p><strong>Toward negative $\mu_{s}$.</strong> The trace mass is $\mu_{\Xi}+4\mu_{s}$, so decreasing $\mu_{s}$ from zero
+lowers it. At $\mu_{s}=-\mu_{\Xi}/4$ it vanishes: the trace direction becomes massless while the fifteen stay
+at $\mu_{\Xi}$. One sign further, the trace direction is tachyonic at the origin and the symmetric point
+ceases to be a minimum.</p>
+<p><strong>What happens past the line.</strong> The quartic terms decide. If $\lambda_{3},\lambda_{4}$ and the trace-channel
+combination are such that the quartic grows along the trace ray, the potential develops a minimum at nonzero
+$\operatorname{tr}\Xi$ — a trace condensate — and the vacuum is no longer $\Xi=0$. If they do not, the
+potential is unbounded along that ray. Either way the case is the boundary of the region in which the
+symmetric point is the vacuum: the deformation's negative side is not a family of similar models but a
+transition.</p>
+<p><strong>Why this belongs here and not in the neighbouring article.</strong> The neighbouring article states the neighbours
+and the numbers that separate them. This article states what the solutions are, and "the origin stays the
+vacuum for all $\mu_{s}\ge0$" is a statement about solutions. The negative side is the boundary of that
+statement, and it is stated to mark where the statement stops.</p>
+<p><strong>The asymmetry, and its reason.</strong> The positive side of the deformation changes the trace's mass and nothing
+else; the negative side eventually changes the vacuum. The asymmetry is the sign of $\mu_{\Xi}$ in the trace
+eigenvalue, and it is why the case is a natural origin for the deformation rather than the middle of a
+symmetric interval.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not solve the equations of motion at finite amplitude. The tree spectrum and the constant solutions
+are exact; a spacetime-dependent solution is not, and the deformation's effect on one is a perturbation of the
+parent's. It does not treat the broken vacuum below $M_{\mathrm{VR}}$; the vacuum restructuring is a different
+background with a different spectrum, and it is cited and not used. It does not compute the one-loop
+corrections to the spectrum, which are <em>The Effective Theory</em>'s. It does not discuss the stability of the
+solutions under perturbations beyond the Hessian's positivity, which is a tree-level statement.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Sixteen scalar modes with $k^{2}+\mu_{\Xi}=0$; one mass, sixteen times.</li>
+<li>Fifteen connection modes massless; eight Weyl fields massless; the parent's dispersions.</li>
+<li>The only constant solution is $\Xi=0$, and the Hessian there is $\mu_{\Xi}$ times the identity.</li>
+<li>At $\mu_{s}\neq0$ the masses are $\mu_{\Xi}$ (fifteen) and $\mu_{\Xi}+4\mu_{s}$ (one); the split is
+   $4\mu_{s}$.</li>
+<li>The representation split is present at every $\mu_{s}$; the mass split is not.</li>
+<li>No Goldstones, no eaten directions, no flat direction.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The solutions are the free plane waves of sixteen degenerate scalars at $\mu_{\Xi}$, the parent's massless
+connections and the parent's massless Weyl fields. The only constant solution is the origin, where the Hessian
+is $\mu_{\Xi}$ times the identity: a mass degeneracy, not a valley, with no Goldstones and no eaten directions.
+The deformation toward $\mathbf{15}\oplus\mathbf{1}$ is a one-parameter family whose parameter is
+$\mu_{s}/\mu_{\Xi}$: it leaves the fifteen's mass fixed, moves the trace's from $\mu_{\Xi}$ to
+$\mu_{\Xi}+4\mu_{s}$, and vanishes at the case. The representation split never vanishes, which is why the case
+is a point where representation and mass agree rather than a model with a smaller representation.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$k^{2}+\mu_{\Xi}=0$</td>
+<td>the on-shell condition for each of the sixteen</td>
+</tr>
+<tr>
+<td>$\mu_{s}/\mu_{\Xi}$</td>
+<td>the deformation parameter, dimensionless</td>
+</tr>
+<tr>
+<td>$4\mu_{s}$</td>
+<td>the mass split, $\operatorname{tr}\mathbb 1=4$</td>
+</tr>
+<tr>
+<td>$\Xi=0$</td>
+<td>the only constant solution and the vacuum of the phase</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html">The Two Masses Above $M_{\mathrm{VR}}$</a>. Where the two masses come from.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a>. The minimum and the cone.</li>
+<li><a href="the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html">The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components</a>. The loop at a background.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. The loop at the origin.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

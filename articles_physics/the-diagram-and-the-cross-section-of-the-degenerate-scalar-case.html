@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Diagram and the Cross Section of the Degenerate-Scalar Case: Equal Scalar Propagators and the $\mathrm{O}(16)$ Limit — Biquaternion Universe</title>
+  <meta name="description" content="The question. What do the Feynman rules produce when every scalar propagator has the same mass, and what does a cross section look like in the limit?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-diagram-and-the-cross-section-of-the-degenerate-scalar-case-equal-scalar-propagators-and-the-math0-limit"><strong>The Diagram and the Cross Section of the Degenerate-Scalar Case: Equal Scalar Propagators and the $\mathrm{O}(16)$ Limit</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-diagram-and-the-cross-section-of-the-degenerate-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What do the Feynman rules produce when every scalar propagator has the same mass, and what
+does a cross section look like in the $\mathrm{O}(16)$ limit?</p>
+<p><strong>The answer.</strong> The parent's diagrams with one scalar mass. No vertex is added, no vertex is removed, and no
+propagator is massless: the sixteen scalar propagators are equal, there is no distinct trace propagator, and
+the infrared problem that the massless leaves carry is absent. A cross section is the parent's with the
+kinematics of one mass and the group factor of one trace.</p>
+<p><strong>Why "the $\mathrm{O}(16)$ limit" is the right name.</strong> At the level of the diagrams, the equal masses make the
+free theory $\mathrm{O}(16)$-symmetric. The vertices are not, so the limit is a limit of the <em>free</em> theory and
+of the sums that only probe masses. A diagram with one quartic vertex is not $\mathrm{O}(16)$-symmetric, and
+that is the boundary of the name: the article uses it for the propagator-level statement and refuses it for the
+vertex-level one.</p>
+<p><strong>The scope and the position.</strong> Above $M_{\mathrm{VR}}$, tree level unless stated. Tenth article of
+<em>Biquaternion Universe Primordial Model Degenerate-Scalar</em>, and a connector: it cites the parent's rules and
+LSZ article, names the two absences, and hands the loop-level splitting to <em>The Effective Theory</em>.</p>
+<h2 id="the-rules-and-what-they-produce">The Rules and What They Produce</h2>
+<p><strong>The propagators.</strong> Fifteen massless connection propagators, eight massless fermion propagators, sixteen
+scalar propagators with mass $\mu_{\Xi}$, and fifteen ghosts. The scalar's is one function, repeated:
+$i/(k^{2}+\mu_{\Xi}+i\epsilon)$.</p>
+<p><strong>The vertices.</strong> The seven types of the parent, with the parent's couplings: $AAA$, $AAAA$, $\bar\xi A\xi$,
+$A\Xi\Xi$, $AA\Xi\Xi$, $\Xi\Xi\Xi\Xi$ and $\bar\xi\xi\Xi$. A vertex with scalar legs carries the group factor of
+the corresponding matrix structure; nothing about the vertex reads $\mu_{s}$.</p>
+<p><strong>The diagrams that simplify.</strong> Any diagram whose scalar lines are all internal sums over the sixteen with one
+denominator, so the sum reduces to a trace. A four-scalar contact diagram does not simplify, because the quartic
+vertex's group factor depends on which quartic it is.</p>
+<p><strong>The diagrams that vanish.</strong> A diagram with a scalar line carrying zero momentum does not vanish — it is
+regular, because the mass is nonzero. A diagram in which the trace is treated as a distinct exchanged particle
+has no counterpart: there is no such particle, so there is no diagram. The distinction is worth stating because
+the two look alike in a list of channels and are different: one is regular, the other is absent.</p>
+<h2 id="the-two-absences">The Two Absences</h2>
+<p><strong>No massless scalar.</strong> In the massless-scalar and massless-traceless leaves, the scalar propagator is singular
+at $k^{2}=0$ and the infrared behaviour needs a regulator or a resummation. Here every scalar is massive, so the
+soft region is regular and the standard perturbative expansion applies.</p>
+<p><strong>No trace particle.</strong> In the parent the trace is a distinct mass eigenstate, and a diagram may exchange it.
+Here
+it is a component with the same mass, so a diagram that exchanged it is the same diagram with a different index
+sum, not a different diagram. The absence is a relabelling, and the relabelling is exact.</p>
+<p><strong>Why both absences are predictions.</strong> A reader could take them as gaps in the case's coverage. They are not:
+the
+deletion predicts that the soft region is regular and that the trace is not a separate channel. Both statements
+are checkable in the rules, and both are consequences of one deleted coefficient.</p>
+<h2 id="cross-sections">Cross Sections</h2>
+<p><strong>The phase space.</strong> With one scalar mass, the two-body phase space is the standard massive one, and a process
+with $n$ scalars in the final state has the standard $n$-body measure with one mass. There is no threshold at
+zero and no collinear singularity from a massless scalar.</p>
+<p><strong>The amplitude.</strong> The parent's amplitude with the substitution of one mass. In the cases where the parent's
+amplitude is a sum of two terms with $m_{15}$ and $m_{\mathrm{tr}}$, the case's amplitude is the sum of the two
+group factors times one propagator, which is a single term.</p>
+<p><strong>The group factor.</strong> A cross section summed over the sixteen scalar species carries the trace of the identity
+on the sixteen, which is $16$. A cross section distinguishing the fifteen from the trace carries
+$\operatorname{tr}\mathbf{15}=15$ and $\operatorname{tr}\mathbf{1}=1$, and the two are equal per component. This
+is the quantitative content of "the $\mathrm{O}(16)$ limit": the sums that only count components see sixteen
+equal contributions.</p>
+<p><strong>What a cross section cannot show.</strong> It cannot show a trace–fifteen mass difference at tree level, because
+there is none. It cannot show a decay of the trace into two fifteen-components, because the channel is
+kinematically closed at zero splitting. And it cannot show the one-loop splitting, which requires the
+mass-matrix correction and appears in the propagators, not in the tree rules.</p>
+<h2 id="lsz-and-the-matrix-rung">LSZ and the Matrix Rung</h2>
+<p><strong>The amputation.</strong> The LSZ construction removes the external propagators and puts the external states on the
+mass shell. At the matrix rung the case has fifteen constraints from the Gauss law, and the corpus's LSZ article
+shows why amputation and the mass shell do not commute in the presence of those constraints.</p>
+<p><strong>What changes here.</strong> The constraints are the parent's, because the gauge sector is the parent's. The mass
+shell is simpler: one mass for the sixteen, so the on-shell condition is $k^{2}+\mu_{\Xi}=0$ for every external
+scalar, with no second sheet and no second threshold.</p>
+<p><strong>What does not change.</strong> The order of amputation and constraint solving, and the residue factors. A reader who
+wants the matrix-rung construction in full is referred to the parent's article; the case's only difference is
+the single mass shell.</p>
+<h2 id="the-propagators-index-structure">The Propagator's Index Structure</h2>
+<p><strong>One matrix, not two functions.</strong> The sixteen scalar propagators are the entries of a $16\times16$ matrix,
+$D_{ab}(k)=i\delta_{ab}/(k^{2}+\mu_{\Xi}+i\epsilon)$ at tree level. It is proportional to the identity on the
+internal space, which is the sharpest possible statement of the degeneracy: the propagator has one eigenvalue
+with multiplicity sixteen, and a basis of internal states is not needed to write it.</p>
+<p><strong>What the identity buys in a sum.</strong> A closed scalar line joining two vertices with group factors
+$M^{(1)}_{ab}$ and $M^{(2)}_{ba}$ gives $\operatorname{tr}(M^{(1)}M^{(2)})$ times the single propagator, and
+every index sum becomes a trace. The four possible quartic structures give four different traces, so the trace
+rule converts the index algebra into a small table and nothing more.</p>
+<p><strong>Where the identity fails.</strong> At one loop the mass matrix is no longer proportional to the identity: it is
+$\mu_{\Xi}\mathbb 1$ plus a term proportional to the projector onto the trace direction. So the propagator
+becomes $i[P_{15}/(k^{2}+m_{15}^{2})+P_{1}/(k^{2}+m_{1}^{2})]$, two functions and not one, and the trace rule
+splits into a fifteen part and a one part. The tree rule is exact for the tree and for the tree only.</p>
+<p><strong>The self-energy's structure.</strong> The one-loop self-energy inherits the same decomposition, so
+$\Sigma_{ab}=\Sigma_{15}P^{15}_{ab}+\Sigma_{1}P^{1}_{ab}$; the two functions differ by the split and coincide at
+the symmetric point of the tuning surface. That is the diagrammatic statement of <em>The Effective Theory</em>'s mass
+matrix, and it is why the article can speak of "the propagator" in the singular at tree level and must speak of
+two at one loop.</p>
+<h2 id="counting-the-sixteen-in-a-loop">Counting the Sixteen in a Loop</h2>
+<p><strong>The closed loop.</strong> A closed scalar loop with no quartic insertion costs a factor sixteen: sixteen components
+circulate, each contributing the same integral. This is the factor that makes the free determinant a sixteenth
+power and the one-loop vacuum energy sixteen times a single scalar's — the diagrammatic origin of the
+thermodynamic count.</p>
+<p><strong>A loop with one quartic vertex.</strong> The factor is not sixteen. The quartic vertex contracts four of the
+sixteen indices through the tensor $V_{abcd}$, and the trace of that tensor over the circulating index is what
+the loop computes; for $\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$ the trace is proportional to the identity's,
+for $\lambda_{1},\lambda_{3},\lambda_{4}$ it is not. So "sixteen times a single scalar" is a rule about the
+quadratic part and about $\lambda_{2}$'s contribution, and a reader who applies it to a diagram with a
+$\lambda_{1}$ vertex gets the wrong symmetry factor.</p>
+<p><strong>The failure's size.</strong> The correction is not small in the counting: $\lambda_{1}$'s contribution to the loop is
+of the same order as $\lambda_{2}$'s, and the two differ by the index structure and not by a numerical
+coefficient. That is why the effective-theory article computes $V_{abcc}$ explicitly instead of multiplying a
+single-scalar result by sixteen.</p>
+<p><strong>The rule that survives.</strong> For any diagram in which the internal scalar indices are contracted only through
+$\delta_{ab}$ — the propagator, the gauge vertex, the Yukawa vertex — the sixteenfold factor is exact. For a
+diagram with a quartic scalar vertex it is exact only for the $\mathrm{O}(16)$-invariant combination. The
+statement is a statement about which couplings are $\mathrm{O}(16)$-invariant, and the article's "two absences"
+are its two physical consequences.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not evaluate a cross section. The parent's article gives the amplitudes and the phase space, and the
+case's substitution is one mass; a reader who needs a number should take the parent's expression at
+$m_{15}=m_{\mathrm{tr}}=\mu_{\Xi}$. It does not treat the one-loop corrections to the external legs, which
+require the two-function propagator. It does not discuss the real-emission and virtual corrections that make a
+cross section finite, which are the regulator article's. It does not claim that any of the two absences is
+observable; they are structural statements about the rules.</p>
+<h2 id="the-sixteenfold-multiplicity-in-the-plot">The Sixteenfold Multiplicity in the Plot</h2>
+<p><strong>The rate's normalisation.</strong> With sixteen degenerate final states the total rate is sixteen times the
+single-species rate at every point of the plot, so the curve's shape is one species' and its height is sixteen
+times. The multiplicity is a normalisation and not a shape, and a reader who compares the case's curve with the
+parent's should compare shapes and then normalisations.</p>
+<p><strong>The endpoints.</strong> The kinematic endpoints are set by the masses, and with one mass there is one endpoint per
+channel. The parent's curve has an extra endpoint at the trace's mass, and the case's does not; the missing
+endpoint is the plot's version of the missing threshold.</p>
+<p><strong>What a resolution would need.</strong> To see the parent's second endpoint one needs a bin narrower than
+$4\mu_{s}$ in the relevant invariant mass, which for a small deformation is a finer bin than the case's own
+structure requires. So the case's plot is the parent's plot at a resolution at which the second endpoint is
+inside one bin.</p>
+<p><strong>Why the plot is the right place to say it.</strong> A cross-section plot makes the two statements — multiplicity and
+endpoint — visible at once, and the case's plot is the simplest illustration in the corpus of a spectrum that
+differs from another by exactly one mass and nothing else.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Sixteen equal scalar propagators at $\mu_{\Xi}$; no massless scalar; no distinct trace propagator.</li>
+<li>Seven vertex types, unchanged, with the parent's couplings.</li>
+<li>A scalar-channel sum factorises into a representation trace times one integral.</li>
+<li>No soft singularity, because every scalar is massive.</li>
+<li>Cross sections carry $\operatorname{tr}\mathbf{15}=15$ and $\operatorname{tr}\mathbf{1}=1$, equal per
+   component.</li>
+<li>LSZ's constraints are the parent's and the mass shell is single.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's diagrams are the parent's with one scalar mass. The sixteen propagators are equal, so a scalar
+channel sums to a representation trace times one integral, and no diagram treats the trace as a distinct
+particle. Two absences follow: there is no massless scalar, so no soft singularity, and there is no trace
+channel, so the parent's trace-exchange diagrams become index relabellings. Cross sections are the parent's with
+one mass and the traces $15$ and $1$. The name "the $\mathrm{O}(16)$ limit" is exact for the propagators and
+false for a quartic vertex, and the article keeps the two apart.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$i/(k^{2}+\mu_{\Xi}+i\epsilon)$</td>
+<td>the one scalar propagator, sixteen times</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}\mathbf{15}=15$, $\operatorname{tr}\mathbf{1}=1$</td>
+<td>the group traces a cross section carries</td>
+</tr>
+<tr>
+<td>$\mathrm{O}(16)$ limit</td>
+<td>exact at the propagator level, not at a quartic vertex</td>
+</tr>
+<tr>
+<td>matrix rung</td>
+<td>the LSZ setting with the fifteen Gauss constraints</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">The Feynman Rules of the Primordial Model</a>. The seven types in full.</li>
+<li><a href="lsz-at-the-matrix-rung-fifteen-constraints-and-why-amputation-and-the-mass-shell-do-not-commute.html">LSZ at the Matrix Rung</a>. Why amputation and the mass shell do not commute.</li>
+<li><a href="three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html">Three Diagrams of the Primordial Model</a>. Worked examples.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. Where the propagators split.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

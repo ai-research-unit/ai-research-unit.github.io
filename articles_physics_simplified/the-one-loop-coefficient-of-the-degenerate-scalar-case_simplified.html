@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of the Degenerate-Scalar Case: The Parent&#x27;s $b_{0}$ and the Two Mass Anomalous Dimensions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The gauge coefficient is the parent&#x27;s,, because no representation and no multiplicity moved. The four quartic functions are the parent&#x27;s at one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-the-degenerate-scalar-case-the-parents-math0-and-the-two-mass-anomalous-dimensions-simplified"><strong>The One-Loop Coefficient of the Degenerate-Scalar Case: The Parent's $b_{0}$ and the Two Mass Anomalous Dimensions (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-one-loop-coefficient-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The gauge coefficient is the parent's, $b_{0}=34/3$, because no representation and no multiplicity
+moved. The four quartic $\beta$ functions are the parent's at one loop. The case's own content is the mass
+sector: two coefficients that mix, so neither is multiplicatively renormalised and $\mu_{s}=0$ is not a fixed
+line.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-math4-is-inherited">1. $b_{0}$ is inherited</h3>
+<p>$$
+b_{0}=\frac{11}{3}C_{A}-\frac{4}{3}T_{R}N_{f}-\frac16T_{S}
+=\frac{44}{3}-\frac83-\frac23=\frac{34}{3},
+$$</p>
+<p>with $C_{A}=4$, $T_{R}=\tfrac12$, $N_{f}=4$ Dirac, $T_{S}=4$. Every term counts a representation, and the case
+changed none.</p>
+<h3 id="2-the-quartic-math10-functions-are-inherited">2. The quartic $\beta$ functions are inherited</h3>
+<p>Their one-loop divergences come from the quartic vertices, the gauge sector and the Yukawa sector. None moved.
+What is not claimed: that the quartic <em>trajectories</em> are the parent's, since a trajectory depends on the mass
+ratios, and the case's ratio differs.</p>
+<h3 id="3-the-mass-sector-mixes">3. The mass sector mixes</h3>
+<p>$\mu_{\Xi}$ and $\mu_{s}$ are dimension-two coefficients of operators with the same quantum numbers:</p>
+<p>$$
+\mu_{\Xi}\to Z_{\Xi\Xi}\mu_{\Xi}+Z_{\Xi s}\mu_{s},
+\qquad
+\mu_{s}\to Z_{s\Xi}\mu_{\Xi}+Z_{ss}\mu_{s}.
+$$</p>
+<p>So $\mu_{s}=0$ at one scale does not imply $\mu_{s}=0$ at another: the other coefficient feeds it. And
+symmetrically, $\mu_{\Xi}=0$ is not a fixed line when $\mu_{s}\neq0$.</p>
+<h3 id="4-the-mixing-coefficient">4. The mixing coefficient</h3>
+<p>$$
+\beta_{\mu_{s}}=\gamma_{ss}\mu_{s}+\mu_{\Xi}
+\Bigl[c_{\lambda}\bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr)+c_{g}g_{4}^{2}+c_{y}y^{2}+c_{y'}y'^{2}\Bigr].
+$$</p>
+<p>The quartic slice vanishes on one tuning, $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$ — the same surface on
+which the one-loop quartic split vanishes, as it must be, since the counterterm and the split are one
+coefficient up to the factor four.</p>
+<h3 id="5-the-ratio-is-the-right-object">5. The ratio is the right object</h3>
+<p>$$
+\frac{d}{d\ln\mu}\Bigl(\frac{\mu_{s}}{\mu_{\Xi}}\Bigr)
+=\bigl(\gamma_{ss}-\gamma_{\Xi\Xi}\bigr)\frac{\mu_{s}}{\mu_{\Xi}}
++\Bigl[c_{\lambda}\bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr)+c_{g}g_{4}^{2}+c_{y}y^{2}+c_{y'}y'^{2}\Bigr].
+$$</p>
+<p>Inhomogeneous: the ratio has a constant term, so starting at zero it moves away at a rate set by the bracket.</p>
+<h3 id="6-what-the-ratio-is-not">6. What the ratio is not</h3>
+<p>Not a coupling, not a mass. It is a ratio of two potential coefficients, and its logarithm is what a matching at
+$M_{\mathrm{VR}}$ fixes. A running coefficient is not a mass; the mass is the curvature at $\Xi=0$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the arithmetic of $b_{0}$ and the quartic $\beta$-function table, and further reading.</li>
+</ul>
+<p>Kept: $b_{0}$ is inherited; the quartic $\beta$ functions are inherited; the mass sector mixes; the mixing coefficient; the ratio is the right object; what the ratio is not.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

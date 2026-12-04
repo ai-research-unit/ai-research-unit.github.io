@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly and the Axioms of the Degenerate-Scalar Case: An Accidental $\mathrm{O}(16)$ That Is Not Gauged (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The gauge identity, the anomaly and the axioms are the parent&#x27;s. The case&#x27;s new object, the accidental, is a symmetry of one term and of the free…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-the-degenerate-scalar-case-an-accidental-math0-that-is-not-gauged-simplified"><strong>The Gauge Identity, the Anomaly and the Axioms of the Degenerate-Scalar Case: An Accidental $\mathrm{O}(16)$ That Is Not Gauged (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The gauge identity, the anomaly and the axioms are the parent's. The case's new object, the
+accidental $\mathrm{O}(16)$, is a symmetry of one term and of the free scalar measure — not gauged, with no
+current and no anomaly coefficient — and every other coupling breaks it.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gauge-structure-did-not-move">1. The gauge structure did not move</h3>
+<p>Full $\mathrm{SU}(4)$, fifteen generators, eighty nonzero brackets, the adjoint connection,
+$\mathbf4\oplus\bar{\mathbf4}$ fermions, $\mathbf{16}$ real scalar. So the Slavnov–Taylor identities, the BRST
+complex and the fifteen ghosts are the parent's. Ghosts come from the gauge orbit, not from the potential: the
+ghost count does not follow the row count.</p>
+<h3 id="2-the-anomaly">2. The anomaly</h3>
+<p>Same coefficient, same cancellation: no representation moved. The axial rotation's bookkeeping is the parent's.
+The trace anomaly is nonzero, because $\mu_{\Xi}\neq0$ and the theory is not conformal.</p>
+<h3 id="3-there-is-no-math6-anomaly">3. There is no $\mathrm{O}(16)$ anomaly</h3>
+<p>An anomaly is a failure of a <em>gauged</em> current's conservation. The accidental symmetry has no gauge field, no
+current in the BRST complex and no triangle coefficient. "The $\mathrm{O}(16)$ anomaly cancels" is empty: there
+is nothing to cancel.</p>
+<h3 id="4-what-the-accidental-symmetry-is">4. What the accidental symmetry is</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>$\mathrm{O}(16)$-symmetric?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{tr}\Xi^{2}$ at $\Xi=0$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the flat scalar measure</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the free scalar Gaussian</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the four quartics</td>
+<td>no ($\mathrm{U}(4)$ only)</td>
+</tr>
+<tr>
+<td>the gauge couplings</td>
+<td>no ($C_{2}=4$ against $0$)</td>
+</tr>
+<tr>
+<td>the Yukawa couplings</td>
+<td>no ($y$ against $y'$)</td>
+</tr>
+</tbody>
+</table></div>
+<p>So the correct sentence is "the scalar's free measure is $\mathrm{O}(16)$-symmetric", not "the model has an
+$\mathrm{O}(16)$ symmetry".</p>
+<h3 id="5-the-axioms">5. The axioms</h3>
+<p>Locality, covariance, positivity: the parent's. The spectrum condition holds with a gap, because all sixteen
+masses are $\mu_{\Xi}&gt;0$ — the one place the case is better placed than the two massless leaves, whose scalar
+sector has no gap.</p>
+<h3 id="6-the-scale">6. The scale</h3>
+<p>$\mu_{\Xi}$ is a parameter, not a generated scale, not a subtraction point and not a symmetry-breaking scale. It
+is the curvature at the origin and the largest scalar scale in the loop, and its presence is why the trace
+anomaly is nonzero exactly as in the parent.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the Slavnov--Taylor derivation and the anomaly's bookkeeping, and further reading.</li>
+</ul>
+<p>Kept: the gauge structure did not move; the anomaly; there is no $\mathrm{O}(16)$ anomaly; what the accidental symmetry is; the axioms; the scale.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

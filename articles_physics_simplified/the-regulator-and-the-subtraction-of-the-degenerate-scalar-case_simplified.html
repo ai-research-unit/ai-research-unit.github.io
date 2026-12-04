@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of the Degenerate-Scalar Case: The Trace Counterterm That Is Absent by Hand (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The ultraviolet structure is the parent&#x27;s and the infrared structure is absent. The deletion removes exactly one counterterm, the trace mass, by…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-the-degenerate-scalar-case-the-trace-counterterm-that-is-absent-by-hand-simplified"><strong>The Regulator and the Subtraction of the Degenerate-Scalar Case: The Trace Counterterm That Is Absent by Hand (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-regulator-and-the-subtraction-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The ultraviolet structure is the parent's and the infrared structure is absent. The deletion removes
+exactly one counterterm, the trace mass, <strong>by hand and not by symmetry</strong>: no row means no tree counterterm, but
+the quartics, the gauge sector and the Yukawa sector all generate the trace-projector structure at one loop.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-regulator">1. The regulator</h3>
+<p>Dimensional regularisation at $d=4-2\epsilon$, the parent's scheme, with the subtraction scale
+$M_{\mathrm{VR}}$. No infrared regulator: $\mu_{\Xi}&gt;0$ and no propagator is singular at zero momentum.
+$\mu_{\Xi}$ is a parameter, not a subtraction point.</p>
+<h3 id="2-what-the-deletion-removes">2. What the deletion removes</h3>
+<p>One counterterm, $\delta\mu_{s}$. Every other survives: $\delta g_{4}$, $\delta\mu_{\Xi}$, the four
+$\delta\lambda_{i}$, $\delta y$, $\delta y'$, the field strengths and the vacuum energy. The quartic
+$\beta$ functions are unchanged at one loop, because none of their sources moved.</p>
+<h3 id="3-by-hand-versus-by-symmetry">3. By hand versus by symmetry</h3>
+<ul>
+<li><strong>By symmetry</strong>: the divergence is forbidden, the coefficient stays zero at every order.</li>
+<li><strong>By hand</strong>: the coefficient is zero because no row was written, and any diagram producing the structure
+  needs a counterterm.</li>
+</ul>
+<p>The case is the second. $\mathrm{O}(16)$ is not a symmetry of the quartics, the gauge couplings or the Yukawa
+couplings, so it protects nothing.</p>
+<h3 id="4-what-the-loop-puts-back">4. What the loop puts back</h3>
+<p>The one-loop two-point function at $\Xi=0$ has a piece proportional to the trace projector. That piece is a
+mass for the trace direction, and it has three sources:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>source</th>
+<th>coefficient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar tadpole</td>
+<td>$\lambda_{1}+10\lambda_{3}+12\lambda_{4}$</td>
+</tr>
+<tr>
+<td>gauge sector</td>
+<td>$4g_{4}^{2}$ times the parent's constant, $C_{2}(\mathbf{15})=4$ against $C_{2}(\mathbf{1})=0$</td>
+</tr>
+<tr>
+<td>Yukawa sector</td>
+<td>a difference of $y$ and $y'$ structures</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-the-identity-that-ties-the-two-languages">5. The identity that ties the two languages</h3>
+<p>$$
+\delta\mu_{s}^{\mathrm{eff}}=\tfrac14\,\delta M^{2}_{\mathrm{tr}},
+$$</p>
+<p>with the factor four equal to $\operatorname{tr}\mathbb 1$ — the same four as in the tree split. So "does the
+loop regenerate the trace mass" and "does the sixteen split" are one question.</p>
+<h3 id="6-scheme-and-error-bar">6. Scheme and error bar</h3>
+<p>The coefficient of the logarithm is scheme-independent; the finite part is not. The one-loop result is
+trustworthy for $\lambda_{i}\ll1$ with $\mu_{\Xi}$ the largest scalar scale in the loop.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the three sources of the trace counterterm, itemised, and further reading.</li>
+</ul>
+<p>Kept: the regulator; what the deletion removes; by hand versus by symmetry; what the loop puts back; the identity that ties the two languages; scheme and error bar.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Effective Theory of the Degenerate-Scalar Case: The One-Loop Lifting of the Sixteen and the Trace Mass It Generates (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The loop lifts the sixteen. The one-loop mass matrix at is block-diagonal with two values — one on the fifteen and one on the trace — and the trace…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-effective-theory-of-the-degenerate-scalar-case-the-one-loop-lifting-of-the-sixteen-and-the-trace-mass-it-generates-simplified"><strong>The Effective Theory of the Degenerate-Scalar Case: The One-Loop Lifting of the Sixteen and the Trace Mass It Generates (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-effective-theory-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The loop lifts the sixteen. The one-loop mass matrix at $\Xi=0$ is block-diagonal with two values —
+one on the fifteen and one on the trace — and the trace value is reached by a split</p>
+<p>$$
+B_{\lambda}=\frac{\mu_{\Xi}}{4\pi^{2}}\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)
+\bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr),
+$$</p>
+<p>which is the mass split and, divided by $4=\operatorname{tr}\mathbb 1$, a generated trace mass
+$\mu_{s}^{\lambda}$. The gauge sector splits the two blocks too, by $4g_{4}^{2}$ times the parent's coefficient,
+so the accidental $\mathrm{O}(16)$ does not survive untuned.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-is-computed">1. What is computed</h3>
+<p>Not a Coleman–Weinberg potential: there is no flat direction to compare two vacua along. What is computed is the
+second derivative of the one-loop potential at the origin, that is the mass matrix. Its two $\mathrm{U}(4)$
+invariants are the common mass and the split.</p>
+<p>Three computations that look alike:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>computation</th>
+<th>background</th>
+<th>object</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.0570\lambda_{1}^{2}$</td>
+<td>$\Xi=\rho\mathbb 1$</td>
+<td>curvature along the radial direction</td>
+</tr>
+<tr>
+<td>$D$-vacuum, $\mu_{\Xi}=(14\lambda_{1}+24\lambda_{2})v^{2}$</td>
+<td>below $M_{\mathrm{VR}}$</td>
+<td>broken-phase spectrum</td>
+</tr>
+<tr>
+<td>this article</td>
+<td>$\Xi=0$, $\mu_{\Xi}\neq0$</td>
+<td>mass matrix at the symmetric point</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-one-diagram">2. One diagram</h3>
+<p>No cubic vertex and no expectation value, so the only one-loop two-point diagram is the quartic tadpole: one
+vertex, two legs external, two closed.</p>
+<p>$$
+\delta M^{2}_{ab}=\frac{\mu_{\Xi}}{32\pi^{2}}
+\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)V_{abcc}.
+$$</p>
+<p>The coefficient is the derivative of $m^{4}(\ln\frac{m^{2}}{\mu^{2}}-\frac32)/64\pi^{2}$ with respect to $m^{2}$,
+evaluated at $\mu_{\Xi}$.</p>
+<h3 id="3-the-tensor">3. The tensor</h3>
+<p>With $\operatorname{tr}(T_{a}T_{b})=\tfrac12\delta_{ab}$ and $T_{\mathrm{tr}}=\mathbb 1/(2\sqrt2)$,</p>
+<p>$$
+V_{abcc}=\bigl(16\lambda_{1}+36\lambda_{2}+4\lambda_{3}\bigr)\delta_{ab}
++\bigl(8\lambda_{1}+80\lambda_{3}+96\lambda_{4}\bigr)P_{ab}.
+$$</p>
+<p>Verified twice (symbolic Laplacian and finite differences with random couplings), and the same basis reproduces
+the identity-background Hessian, fifteen at $\tfrac32\lambda_{1}+2\lambda_{2}$ and one at
+$\tfrac32\lambda_{1}+6\lambda_{2}$.</p>
+<h3 id="4-which-coupling-sits-where">4. Which coupling sits where</h3>
+<p>$$
+\begin{aligned}
+&amp;\lambda_{2}:\ \text{common shift only, because }(\operatorname{tr}\Xi^{2})^{2}\text{ is the only }
+\mathrm{O}(16)\text{-invariant quartic},\\
+&amp;\lambda_{1}:\ \text{both, through the trace leg of the identity},\\
+&amp;\lambda_{3}:\ \text{both, through its two trace legs},\\
+&amp;\lambda_{4}:\ \text{split only, because it is a function of }\operatorname{tr}\Xi\text{ alone.}
+\end{aligned}
+$$</p>
+<p>A derivation that puts the split in $\lambda_{3},\lambda_{4}$ only has dropped $\lambda_{1}$'s trace leg and
+predicts the wrong tuning.</p>
+<h3 id="5-the-mass-matrix">5. The mass matrix</h3>
+<p>$$
+M^{2}_{1}=\mu_{\Xi}\mathbb 1_{16}
++\frac{\mu_{\Xi}}{32\pi^{2}}\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)
+\Bigl[\bigl(16\lambda_{1}+36\lambda_{2}+4\lambda_{3}\bigr)\mathbb 1_{16}
++\bigl(8\lambda_{1}+80\lambda_{3}+96\lambda_{4}\bigr)P_{\mathrm{tr}}\Bigr]
++M^{2}_{1,\mathrm{gauge}}+M^{2}_{1,\mathrm{Yuk}}.
+$$</p>
+<p>It is <strong>not</strong> the identity plus a multiple of the identity: $\mathrm{O}(16)$ is irreducible but the model's
+symmetry is $\mathrm{U}(4)=\mathbf{15}\oplus\mathbf{1}$, so every invariant correction has two values.</p>
+<h3 id="6-why-the-gauge-sector-decides">6. Why the gauge sector decides</h3>
+<p>$C_{2}(\mathbf{15})=4$ and $C_{2}(\mathbf{1})=0$, so the gauge loop shifts the two blocks by $4g_{4}^{2}$ times
+the parent's coefficient, nonzero whenever $g_{4}\neq0$. The quartic split can be tuned to zero by one condition;
+the gauge split cannot be tuned away without tuning $g_{4}$.</p>
+<h3 id="7-the-condition-and-its-reading">7. The condition, and its reading</h3>
+<p>$$
+\lambda_{1}+10\lambda_{3}+12\lambda_{4}+\bigl(\text{gauge}\bigr)+\bigl(\text{Yukawa}\bigr)=0.
+$$</p>
+<p>At $g_{4}=y=0$ the slice is $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$; at $\lambda_{3}=\lambda_{4}=0$ it is
+$\lambda_{1}=0$; the $\mathrm{O}(16)$ point is inside it. So the case is a point at the matching scale
+$\mu_{s}(M_{\mathrm{VR}})=0$ and not a point at $\mu_{\Xi}$.</p>
+<h3 id="8-validity-and-the-open-check">8. Validity and the open check</h3>
+<p>$\lambda_{i}\ll1$ and $\mu_{\Xi}$ the largest scalar scale. The log's coefficient is scheme-independent, so the
+surface is a statement about the running quartics. Whether the degeneracy survives in the <em>pole</em> masses needs
+the one-loop field-renormalisation matrix, which must be computed and must not be assumed proportional to the
+identity.</p>
+<h2 id="the-counts-at-a-glance">The Counts at a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>common shift</td>
+<td>$16\lambda_{1}+36\lambda_{2}+4\lambda_{3}$</td>
+</tr>
+<tr>
+<td>split</td>
+<td>$8\lambda_{1}+80\lambda_{3}+96\lambda_{4}$</td>
+</tr>
+<tr>
+<td>prefactor</td>
+<td>$\frac{\mu_{\Xi}}{32\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)$</td>
+</tr>
+<tr>
+<td>generated $\mu_{s}$</td>
+<td>split$/4$</td>
+</tr>
+<tr>
+<td>tuning (quartic only)</td>
+<td>$\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the diagram's evaluation, the tensor's two independent computations and the scheme discussion, and further reading.</li>
+</ul>
+<p>Kept: what is computed; one diagram; the tensor; which coupling sits where; the mass matrix; why the gauge sector decides; the condition, and its reading; validity and the open check.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Diagram and the Cross Section of the Degenerate-Scalar Case: Equal Scalar Propagators and the $\mathrm{O}(16)$ Limit (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case&#x27;s diagrams are the parent&#x27;s with one scalar mass. Sixteen equal scalar propagators, no massless scalar, no distinct trace propagator…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-diagram-and-the-cross-section-of-the-degenerate-scalar-case-equal-scalar-propagators-and-the-math0-limit-simplified"><strong>The Diagram and the Cross Section of the Degenerate-Scalar Case: Equal Scalar Propagators and the $\mathrm{O}(16)$ Limit (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-diagram-and-the-cross-section-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case's diagrams are the parent's with one scalar mass. Sixteen equal scalar propagators, no
+massless scalar, no distinct trace propagator, seven vertex types unchanged. Cross sections are the parent's
+with one mass and the group traces $15$ and $1$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-propagators-all-of-them">1. The propagators, all of them</h3>
+<p>Fifteen massless connections, eight massless fermions, fifteen ghosts, and sixteen scalars at
+$i/(k^{2}+\mu_{\Xi}+i\epsilon)$. One scalar function repeated sixteen times.</p>
+<h3 id="2-the-vertices-do-not-read-math4">2. The vertices do not read $\mu_{s}$</h3>
+<p>$AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$, $\Xi\Xi\Xi\Xi$, $\bar\xi\xi\Xi$ — the parent's seven
+types with the parent's couplings. A vertex is a coefficient between fields; the case removed a two-point
+coefficient.</p>
+<h3 id="3-two-absences-both-predictions">3. Two absences, both predictions</h3>
+<ul>
+<li><strong>No massless scalar</strong>, so no soft singularity and no infrared resummation.</li>
+<li><strong>No trace particle</strong>, so a parent diagram that exchanged the trace becomes the same diagram with a
+  different index sum. The absence is an exact relabelling.</li>
+</ul>
+<h3 id="4-where-the-sum-factorises">4. Where the sum factorises</h3>
+<p>A scalar channel sums over sixteen equal masses and reduces to one denominator times a trace over the sixteen.
+A quartic contact diagram does not: its group factor depends on which quartic it is, and that is the boundary of
+the $\mathrm{O}(16)$ name.</p>
+<h3 id="5-cross-sections">5. Cross sections</h3>
+<p>Standard massive phase space with one mass; the amplitude is the parent's with one propagator; the species sum
+carries $\operatorname{tr}\mathbf{15}=15$ and $\operatorname{tr}\mathbf{1}=1$, equal per component. That is the
+quantitative content of "the $\mathrm{O}(16)$ limit".</p>
+<h3 id="6-lsz-at-the-matrix-rung">6. LSZ at the matrix rung</h3>
+<p>Fifteen Gauss constraints, the parent's; one mass shell, $k^{2}+\mu_{\Xi}=0$, sixteen times. The order of
+amputation and constraint solving is the parent's, and the case changes only the number of mass shells.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the diagram-by-diagram list and the LSZ discussion, and further reading.</li>
+</ul>
+<p>Kept: the propagators, all of them; the vertices do not read $\mu_{s}$; two absences, both predictions; where the sum factorises; cross sections; lSZ at the matrix rung.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

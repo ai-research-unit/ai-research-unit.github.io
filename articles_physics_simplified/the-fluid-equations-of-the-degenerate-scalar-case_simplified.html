@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Equations of the Degenerate-Scalar Case: Sixteen Equal Masses and One Equation of State (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The fluid reading is the parent&#x27;s chart with one mass. Density, flow, fifteen vorticities, frame and charges are the parent&#x27;s, because the gauge…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-equations-of-the-degenerate-scalar-case-sixteen-equal-masses-and-one-equation-of-state-simplified"><strong>The Fluid Equations of the Degenerate-Scalar Case: Sixteen Equal Masses and One Equation of State (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fluid-equations-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The fluid reading is the parent's chart with one mass. Density, flow, fifteen vorticities, frame and
+charges are the parent's, because the gauge sector is. Sixteen equal masses give one equation of state, and the
+parent's Boltzmann-suppressed trace component becomes an equal member of the same species.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-chart-does-not-need-a-spectrum">1. The chart does not need a spectrum</h3>
+<p>Polar form: amplitude squared is the density, phase gradient over the mass is the velocity, the curl is the
+vorticity with fifteen components. Only a single mass scale is needed to identify velocity with the phase
+gradient, and the case has one.</p>
+<h3 id="2-one-species-one-equation-of-state">2. One species, one equation of state</h3>
+<p>All sixteen at $\mu_{\Xi}$, so pressure and energy density are the single-scalar functions at $\mu_{\Xi}$, times
+sixteen when a total is wanted.</p>
+<p>The parent instead has fifteen at $\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$: a two-species fluid with mass
+ratio $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$, which is the deformation parameter read in fluid variables.</p>
+<h3 id="3-the-disappearing-suppression">3. The disappearing suppression</h3>
+<p>In the parent a heavier trace contributes with a Boltzmann factor $e^{-4\mu_{s}/T}$ relative to the fifteen. In
+the case the factor is one: the trace is not a suppressed separate contributor, it is part of the same species.</p>
+<h3 id="4-what-the-equality-does-not-do">4. What the equality does not do</h3>
+<p>It does not decouple the trace from the fifteen. The quartics couple them, and the gauge couplings couple both
+to the connection. The equality is a mass equality, not a dynamical decoupling.</p>
+<h3 id="5-the-one-term-removed">5. The one term removed</h3>
+<p>The trace component's continuity equation loses its source proportional to $\mu_{s}$, and gains nothing else.
+The vorticity equations are the parent's: the scalar source is a gradient, and the gradient's quadratic part now
+has one coefficient.</p>
+<h3 id="6-the-acceleration">6. The acceleration</h3>
+<p>Gradient of the potential plus the Lorentz force — the force law of the seventh article in fluid variables, with
+one quadratic coefficient instead of two.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the chart's derivation and the equation of state's expansion, and further reading.</li>
+</ul>
+<p>Kept: the chart does not need a spectrum; one species, one equation of state; the disappearing suppression; what the equality does not do; the one term removed; the acceleration.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

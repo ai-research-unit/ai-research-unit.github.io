@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Density and the Action of the Degenerate-Scalar Case: The Ten-Row Display at $\mu_{s}=0$ and the Accidental $\mathrm{O}(16)$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. What is the gauge-invariant integrand, and what is the functional, when the trace quadratic is deleted?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-density-and-the-action-of-the-degenerate-scalar-case-the-ten-row-display-at-math0-and-the-accidental-math1"><strong>The Density and the Action of the Degenerate-Scalar Case: The Ten-Row Display at $\mu_{s}=0$ and the Accidental $\mathrm{O}(16)$</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-density-and-the-action-of-the-degenerate-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What is the gauge-invariant integrand, and what is the functional, when the trace quadratic is
+deleted?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\mathcal L_{\mu_{s}=0}
+=\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}
++\bigl(y\,\bar\xi\Xi_{0}\xi+y'(\operatorname{tr}\Xi)\bar\xi\xi+\text{h.c.}\bigr)
++\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta_{4}},
+$$</p>
+<p>with rows $1$–$4$ and $6$–$11$ and a gap at row $5$. The gauge block, the fermion block, the scalar kinetic
+term, the fixing, the ghosts and the angle do not move. The scalar potential keeps row $4$ and rows $6$–$9$:</p>
+<p>$$
+V=\mu_{\Xi}\operatorname{tr}\Xi^{2}
++\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
++\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
++\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}.
+$$</p>
+<p>At $\Xi=0$ the quadratic form is $\mathrm{O}(16)$-symmetric; the quartics are $\mathrm{U}(4)$ invariants and
+supply the only non-trivial scalar dynamics.</p>
+<p><strong>The scope and the position.</strong> Above $M_{\mathrm{VR}}$, at $\Xi=0$, with $\mathrm{SU}(4)$ local. Third article
+of <em>Biquaternion Universe Primordial Model Degenerate-Scalar</em>. It writes the density once, states what each
+block contributes, and names the action it is not. It does not re-derive the parent's normalisations; it cites
+them.</p>
+<h2 id="the-density-block-by-block">The Density Block by Block</h2>
+<p><strong>The gauge block, row $1$.</strong> The Yang–Mills term for the fifteen connections, with the coupling $g_{4}$
+carried by the covariant derivative and by the field strength. The block is the parent's, letter for letter. The
+case does not de-gauge: $g_{4}\neq0$, the eighty nonzero brackets stay, and the five connection-carrying vertex
+types stay.</p>
+<p><strong>The fermion block, row $2$.</strong> Eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$, minimally coupled with the
+same $g_{4}$. Sixteen states, no mass term: a mass term for these fields is not invariant under the local group
+without a scalar, and the scalar's expectation value is zero in the phase.</p>
+<p><strong>The scalar kinetic block, row $3$.</strong> $\operatorname{tr}(D_{\mu}\Xi)(D^{\mu}\Xi)$ with
+$D_{\mu}\Xi=\partial_{\mu}\Xi-ig_{4}[A_{\mu},\Xi]$. One commutator, one coupling, sixteen real components. This
+row is where the $A\Xi\Xi$ and $AA\Xi\Xi$ vertices come from, and it is untouched by the deletion.</p>
+<p><strong>The scalar potential, rows $4$, $6$–$9$.</strong> Five terms and five coefficients:
+$\mu_{\Xi}$ and the four quartics. This is the only block the case modifies, and it modifies it by removing the
+sixth term of the parent's six.</p>
+<p><strong>The Yukawa block, rows $10$ and $11$.</strong> Two structures:
+$y\,\bar\xi\Xi_{0}\xi$ uses the traceless part, and $y'(\operatorname{tr}\Xi)\bar\xi\xi$ uses the trace. Both
+are kept. Their coefficients are the parent's three real numbers after the axial rotation, and the case removes
+none of them.</p>
+<p><strong>The fixing, the ghosts and the angle.</strong> $\mathcal L_{\mathrm{gf}}$ fixes the $\mathrm{SU}(4)$ gauge,
+$\mathcal L_{\mathrm{gh}}$ carries the fifteen ghosts, and $\mathcal L_{\theta_{4}}$ is the total derivative
+with coefficient $\theta_{4}$. None of the three reads a scalar mass, so none of the three moves.</p>
+<h2 id="what-the-deletion-changes-in-the-integrand">What the Deletion Changes in the Integrand</h2>
+<p><strong>One monomial.</strong> The integrand loses $\mu_{s}(\operatorname{tr}\Xi)^{2}$ and gains nothing. There is no
+compensating term, no shift of another coefficient, and no field redefinition that would hide the loss. The
+display is shorter by one term.</p>
+<p><strong>The quadratic form becomes one invariant.</strong> On the sixteen real components, $\operatorname{tr}\Xi^{2}$ is
+$\tfrac12\sum\chi_{a}^{2}$, a multiple of the identity. So the quadratic part of the action is
+$\mathrm{O}(16)$-symmetric, and this is not a symmetry of the parent: the parent's $(\operatorname{tr}\Xi)^{2}$
+selects the trace direction and reduces the symmetry of the quadratic form to
+$\mathrm{U}(4)=\mathrm{SU}(4)\times\mathrm{U}(1)$.</p>
+<p><strong>The quartic part does not follow.</strong> The four quartics are $\mathrm{U}(4)$ invariants. None of them is
+$\mathrm{O}(16)$-invariant except $\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$, which is the unique quartic the
+sixteen-component orthogonality admits. So the accidental $\mathrm{O}(16)$ is a property of the two-point
+function at the origin and not of the interaction. This asymmetry — symmetric mass, non-symmetric potential —
+is what the whole category is about, and it is visible in the integrand in one line.</p>
+<p><strong>Nothing else moves.</strong> The derivative terms, the commutator, the Yukawa structures, the gauge fixing, the
+ghost determinant and the angle are the parent's. A reader can check the claim by comparing the two displays
+term by term: there is exactly one difference.</p>
+<h2 id="the-accidental-math52-and-what-it-is-not">The Accidental $\mathrm{O}(16)$ and What It Is Not</h2>
+<p><strong>What it is.</strong> A global symmetry of the quadratic form $\operatorname{tr}\Xi^{2}$ at $\Xi=0$: sixteen
+rotations mixing all real components, under which the mass term is invariant and the quartic is not.</p>
+<p><strong>It is not gauged.</strong> No connection couples to it, no current is conserved by the full action, and there is no
+$\mathrm{O}(16)$ anomaly to cancel. It is a symmetry of one term, exact at one point of field space.</p>
+<p><strong>It is not a symmetry of the measure once the other fields are included.</strong> The Yukawa couplings distinguish
+$\Xi_{0}$ from $\operatorname{tr}\Xi$, so a rotation that moves the trace into the fifteen changes the fermion
+mass matrix and the fermion determinant. The gauge couplings distinguish them too, through
+$C_{2}(\mathbf{15})=4$ against $C_{2}(\mathbf{1})=0$. So the accidental symmetry is a property of the scalar's
+mass term alone, and the rest of the model breaks it.</p>
+<p><strong>It is not a hint of a larger gauge group.</strong> The corpus does not promote it, and the case does not either. A
+sentence that gauged it would add fifteen connections and change the anomaly count, which is a different model
+and not a corner of this one.</p>
+<h2 id="the-action">The Action</h2>
+<p><strong>The functional.</strong> $S_{\mu_{s}=0}=\int d^{4}x\,\mathcal L_{\mu_{s}=0}$ over four-dimensional Minkowski space,
+with the fifteen connections, the eight Weyl fields and the sixteen real scalar components as the independent
+variables, and with the gauge-fixing and ghost terms making the functional well defined on gauge orbits.</p>
+<p><strong>What the functional is not.</strong> It is not the massless-traceless action, which deletes row $4$ and keeps row
+$5$: there the scalar quadratic is $(\operatorname{tr}\Xi)^{2}$, and the fifteen are massless. It is not the
+massless-scalar action, which deletes both rows and has sixteen massless scalars. It is not the no-potential
+action, which deletes rows $4$–$9$ and has no quartic at all. It is not the free action, which empties rows
+$1$–$3$; and it is not the broken-phase action, which is written below $M_{\mathrm{VR}}$ and carries a vacuum
+expectation value.</p>
+<p><strong>What the functional buys.</strong> Two things at once. First, a well-defined perturbative expansion: sixteen equal
+scalar masses, no zero mode, no infrared regulator needed for the scalar sector. Second, a sharp question: the
+quartic sector is $\mathrm{U}(4)$-symmetric and the mass sector is $\mathrm{O}(16)$-symmetric, so which one
+wins at one loop? The answer is the quartic sector, and the computation is <em>The Effective Theory</em>'s.</p>
+<h2 id="the-constants-and-the-blocks">The Constants and the Blocks</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>rows</th>
+<th>coefficients</th>
+<th>count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge</td>
+<td>$1$, $2$, $3$</td>
+<td>$g_{4}$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>scalar mass</td>
+<td>$4$</td>
+<td>$\mu_{\Xi}$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>quartic</td>
+<td>$6$–$9$</td>
+<td>$\lambda_{1},\dots,\lambda_{4}$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>$10$, $11$</td>
+<td>$y$, $y'$ as three real numbers</td>
+<td>$3$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The total is $9=1+1+4+3$. The blocks are four, and the ledger is $14=9+5$, the five being the doubling numbers
+of the fermion pair below $M_{\mathrm{VR}}$. The angle $\theta_{4}$ has no row and is not in the nine; the
+gauge parameter $g_{4}$ is in the nine once and appears in three rows.</p>
+<h2 id="the-quartic-space-counted">The Quartic Space, Counted</h2>
+<p><strong>Four structures, one invariant.</strong> The four quartics $\operatorname{tr}\Xi^{4}$,
+$(\operatorname{tr}\Xi^{2})^{2}$, $(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$ and
+$(\operatorname{tr}\Xi)^{4}$ span a four-dimensional space. Of these, exactly one is invariant under the full
+$\mathrm{O}(16)$ of the sixteen real components: $(\operatorname{tr}\Xi^{2})^{2}$, because
+$\operatorname{tr}\Xi^{2}$ is the invariant quadratic form and its square is the only quartic the orthogonal
+group can build. The other three are $\mathrm{U}(4)$ invariants that use the complex structure, i.e. the
+decomposition into trace and traceless parts.</p>
+<p><strong>Why the count matters.</strong> A model with a doublet would have two quartic structures, not four, and no trace
+channel. The case's four-structure space is the matrix's, and the number of structures is the number of ways
+the trace direction can be distinguished. So the deletion of $\mu_{s}$ removes a mass term and leaves the
+four-structure space intact, which is why the case is still a matrix model and not a doublet in disguise.</p>
+<p><strong>The projectors.</strong> In the sixteen-dimensional space the quartics' second derivatives at a background are
+built from two projectors, $P^{15}$ onto the traceless directions and $P^{1}$ onto the trace. The four
+structures differ by how they weight the two, and the weights are the entries of the table the
+effective-theory article computes.</p>
+<p><strong>What the count forbids.</strong> No choice of $\lambda$'s can make the potential depend on the trace and be
+$\mathrm{O}(16)$-invariant at the same time, except by setting the three trace-sensitive quartics to zero. So
+the accidental symmetry of the mass term is not extendable to the potential, and the count is the reason.</p>
+<h2 id="the-measure-the-kinetic-term-and-the-normalisation">The Measure, the Kinetic Term and the Normalisation</h2>
+<p><strong>The kinetic term.</strong> $\operatorname{tr}(D_{\mu}\Xi)^{2}$ with the canonical normalisation of the sixteen real
+components fixes the field's normalisation once and for all. The four quartics are then physical coefficients,
+and the mass $\mu_{\Xi}$ is a physical curvature; no wavefunction renormalisation is available at tree level
+to rescale them.</p>
+<p><strong>The measure.</strong> The flat measure on sixteen real components respects the $\mathrm{O}(16)$ that the quadratic
+form has, which is why the free determinant is a sixteenth power. The gauge and fermion measures do not
+respect it, which is why the full integrand does not.</p>
+<p><strong>The normalisation's one trap.</strong> Changing the normalisation of the trace generator rescales
+$\operatorname{tr}\Xi$ and hence $\mu_{s}$, $\lambda_{3}$ and $\lambda_{4}$. The case's $\mu_{s}=0$ is
+therefore a statement in a fixed normalisation, and the article fixes it by $\operatorname{tr}\hat
+U^{2}=\tfrac12$ on the normalised directions. A reader comparing numbers across papers should check the
+generator normalisation before comparing $\mu_{s}$'s.</p>
+<p><strong>What the normalisation does not touch.</strong> The trace/untraced ratio, the four counts, the spectrum at the
+origin, and the statement that the split is $4\mu_{s}$ are all normalisation-independent when written in terms
+of physical masses. The normalisation's freedom is a freedom of notation and not of physics.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not derive the density from the parent's; the blocks are cited and the deletion's effect on each is
+stated. It does not compute the action's dimension-six terms, which are the effective theory's and are not in
+the display. It does not discuss the $R$-symmetry or the complex structure beyond the trace/traceless split.
+And it does not present the density as a new result: it is the parent's density with one row deleted, and the
+article's content is which row and what it carried.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The display has ten terms, rows $1$–$4$ and $6$–$11$, with a gap at $5$.</li>
+<li>The scalar potential has five terms and five coefficients; the quartic sector is complete.</li>
+<li>The gauge, fermion, kinetic, Yukawa, fixing, ghost and angle blocks are the parent's.</li>
+<li>At $\Xi=0$ the quadratic form is $\mathrm{O}(16)$-symmetric; only $\lambda_{2}$ among the quartics is.</li>
+<li>The constants are $9=1+1+4+3$; the blocks are four; the ledger is $14=9+5$.</li>
+<li>The action differs from the parent's by exactly one term.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The density at $\mu_{s}=0$ is the parent's ten-row display with a gap at row $5$. The gauge, fermion, kinetic,
+Yukawa, fixing, ghost and angle blocks are untouched; the scalar potential keeps $\mu_{\Xi}$ and the four
+quartics and loses the trace quadratic. The consequence is a split symmetry: the two-point function at the
+origin is $\mathrm{O}(16)$-symmetric, the quartic sector is only $\mathrm{U}(4)$-symmetric, and the accidental
+symmetry is therefore exact where the mass is and broken where the interaction is. The action is not the
+massless-traceless, massless-scalar, no-potential, free or broken-phase action, and it is the cleanest place to
+see what the case adds: one fewer monomial at dimension two and no other difference.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_{1}$, $\mathcal L_{1/2}$, $\mathcal L_{0}$</td>
+<td>the gauge, fermion and scalar blocks, rows $1$–$3$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{\mathrm{gf}}$, $\mathcal L_{\mathrm{gh}}$, $\mathcal L_{\theta_{4}}$</td>
+<td>fixing, ghosts and the angle</td>
+</tr>
+<tr>
+<td>$D_{\mu}\Xi$</td>
+<td>$\partial_{\mu}\Xi-ig_{4}[A_{\mu},\Xi]$</td>
+</tr>
+<tr>
+<td>$\mathrm{O}(16)$</td>
+<td>the accidental symmetry of $\operatorname{tr}\Xi^{2}$ at $\Xi=0$</td>
+</tr>
+<tr>
+<td>$C_{2}(\mathbf{15})=4$, $C_{2}(\mathbf{1})=0$</td>
+<td>the adjoint and singlet Casimirs that break it</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html">The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$</a>. The eleven-row display.</li>
+<li><a href="the-complete-action-of-the-primordial-model-the-integral-of-the-density.html">The Complete Action of the Primordial Model</a>. The functional.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential</a>. The potential and its minimum.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. Which symmetry the loop keeps.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Degenerate-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

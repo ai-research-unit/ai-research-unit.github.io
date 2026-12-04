@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain of the Degenerate-Scalar Case: A Gaussian Without Zero Modes and a Determinant That Splits at One Loop — Biquaternion Universe</title>
+  <meta name="description" content="The question. What are the correlators of the case, collected into functionals, and what does the free Gaussian look like when the sixteen scalar masses…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-of-the-degenerate-scalar-case-a-gaussian-without-zero-modes-and-a-determinant-that-splits-at-one-loop"><strong>The Chain of the Degenerate-Scalar Case: A Gaussian Without Zero Modes and a Determinant That Splits at One Loop</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-chain-of-the-degenerate-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What are the correlators of the case, collected into functionals, and what does the free
+Gaussian look like when the sixteen scalar masses are equal?</p>
+<p><strong>The answer.</strong> The parent's generating functional with the scalar quadratic operator $-\Box+\mu_{\Xi}$ on all
+sixteen components. The free Gaussian is the sixteenth power of one scalar Gaussian, and because there is no
+zero mode the functional is defined without an infrared regulator. The one-loop effective potential is the
+first non-trivial term and is organised by the quartics; it is the object <em>The Effective Theory</em> differentiates
+twice.</p>
+<p><strong>Why the chain is a chain.</strong> A generating functional is built in steps: the free Gaussian, the perturbative
+expansion about it, the connected functional, the effective action. Each step inherits the previous one's
+properties. Here the first step is unusually clean — one determinant, one mass — and the later steps inherit the
+cleanliness until the quartic vertices enter. The article marks exactly where they enter.</p>
+<p><strong>The scope and the position.</strong> Above $M_{\mathrm{VR}}$, with the scalar at $\Xi=0$. Ninth article of
+<em>Biquaternion Universe Primordial Model Degenerate-Scalar</em>. It cites the parent's functionals, states the
+equal-mass determinant, and hands the one-loop potential to <em>The Effective Theory</em>.</p>
+<h2 id="the-generating-functional">The Generating Functional</h2>
+<p><strong>The sources.</strong> One source per field: an adjoint source for the fifteen connections, a pair of Grassmann
+sources for the eight Weyl fields, and a Hermitian source $J$ for the sixteen scalar components. The functional
+is</p>
+<p>$$
+Z[J,\bar\eta,\eta]=\int\mathcal D A\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal D\Xi\;
+e^{\,iS_{\mu_{s}=0}+i\int(J\Xi+\bar\eta\xi+\bar\xi\eta+A\cdot J_{A})},
+$$</p>
+<p>with the gauge fixing and the ghosts included in the measure as in the parent.</p>
+<p><strong>What is the parent's.</strong> The sources, the measure, the ghost sector, the gauge-fixing term and the fermion
+part are the parent's. The case changes one quadratic operator, and the change is a coefficient.</p>
+<p><strong>What is the case's.</strong> The scalar's free operator is $-\Box+\mu_{\Xi}$ on the full sixteen-dimensional space,
+with no second eigenvalue. In the parent the same operator is $-\Box+\mu_{\Xi}$ on the fifteen and
+$-\Box+\mu_{\Xi}+4\mu_{s}$ on the trace, and a functional that wanted to treat them separately needed two
+scalar determinants.</p>
+<h2 id="the-free-gaussian">The Free Gaussian</h2>
+<p><strong>The determinant.</strong> Integrating over the sixteen scalar components at $J=0$, with the connection and fermion
+integrals set aside,</p>
+<p>$$
+Z_{0,\mathrm{scalar}}=\bigl[\det\bigl(-\Box+\mu_{\Xi}\bigr)\bigr]^{-1/2\,\times\,16}
+=\bigl[\det\bigl(-\Box+\mu_{\Xi}\bigr)\bigr]^{-8},
+$$</p>
+<p>the sixteenth power of one scalar Gaussian, or the eighth power of one determinant. The two ways of saying it
+are the same number and name different facts: the sixteenth power counts the components, the eighth power is
+what a real scalar's Gaussian contributes.</p>
+<p><strong>What the equality buys.</strong> In the parent the scalar Gaussian is
+$[\det(-\Box+\mu_{\Xi})]^{-15/2}[\det(-\Box+\mu_{\Xi}+4\mu_{s})]^{-1/2}$, two determinants and a ratio of
+masses. Here there is one determinant, no ratio, and no need to expand in $4\mu_{s}/\mu_{\Xi}$. Every statement
+about the free Gaussian is a statement about one operator.</p>
+<p><strong>No zero mode.</strong> $-\Box+\mu_{\Xi}$ has no kernel on the space of fields that vanish at infinity, because
+$\mu_{\Xi}&gt;0$. So the determinant is defined without a zero-mode subtraction, and the functional needs no
+infrared regulator. This is the chain-level consequence of <em>The Promotion</em>'s spectrum.</p>
+<p><strong>The connection and fermion determinants.</strong> The parent's: fifteen connection modes, fifteen ghosts, eight Weyl
+fields. At $\Xi=0$ the fermions are massless, so their determinant is the massless one, and it contributes no
+scalar mass at this order.</p>
+<h2 id="the-perturbative-expansion">The Perturbative Expansion</h2>
+<p><strong>The vertices.</strong> The seven types of the parent: $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$,
+$\Xi\Xi\Xi\Xi$ and $\bar\xi\xi\Xi$. The case adds none and removes none; the expansion is the parent's with one
+propagator.</p>
+<p><strong>The order counting.</strong> The expansion is in $g_{4}$, $y$, $y'$ and the four quartics. The scalar mass
+$\mu_{\Xi}$ is not a coupling: it sits in the propagator. So a one-loop scalar diagram is order
+$\lambda^{2}\mu_{\Xi}^{4}$-like in the potential's terms and order $\lambda$ in the coupling, which is the
+standard counting.</p>
+<p><strong>Where the equality simplifies the sum.</strong> A diagram with a scalar loop and two external scalars sums over the
+sixteen internal components. Because the mass is the same for all of them, the sum factorises into a
+representation factor times one integral, and the representation factor is a trace over the sixteen. This is
+the same factorisation as <em>The Applications</em>' channel sum, now at the level of the functional.</p>
+<p><strong>Where the equality stops helping.</strong> A diagram with four external scalars and a scalar loop carries the quartic
+vertex, which is not $\mathrm{O}(16)$-invariant. The factorisation of the internal sum still holds, but the
+vertex's group factor is not proportional to a single trace, and that is where the split enters. The
+one-loop potential is therefore not a function of $\operatorname{tr}\Xi^{2}$ alone.</p>
+<h2 id="the-connected-functional-and-the-effective-action">The Connected Functional and the Effective Action</h2>
+<p><strong>The connected functional.</strong> $W=-i\ln Z$ is the parent's construction, and the case's $W$ has the same
+diagrammatic content with the equal-mass propagator. The classical limit is the tree action; the first
+correction is the one-loop determinant.</p>
+<p><strong>The effective action.</strong> $\Gamma$ is the Legendre transform, and its second functional derivative at
+$\Xi=0$ is the inverse propagator including the one-loop correction. The case's central object is that second
+derivative, because the potential has no cubic term and no flat direction: there is no Coleman–Weinberg
+comparison of two vacua to make, only a mass matrix to compute.</p>
+<p><strong>The one-loop potential.</strong> The standard form is</p>
+<p>$$
+V_{1}=\frac{1}{64\pi^{2}}\sum_{a}\bigl(M^{2}_{a}\bigr)^{2}
+\Bigl(\ln\frac{M^{2}_{a}}{\mu^{2}}-\frac32\Bigr),
+$$</p>
+<p>with $M^{2}_{a}$ the sixteen eigenvalues of the scalar Hessian at the background. At a nonzero background this
+is the object the existing one-loop article evaluates, and its coefficient $0.0570\lambda_{1}^{2}$ is a
+$\rho^{4}\ln\rho^{2}$ number at that background. At $\Xi=0$ the eigenvalues are all $\mu_{\Xi}$, and the
+interesting quantity is not $V_{1}$ itself but its second derivative, which is the mass matrix.</p>
+<p><strong>Why the two are different computations.</strong> $V_{1}$ at a background measures the curvature of the potential
+along a direction; $\partial^{2}V_{1}$ at the origin measures the curvature of the mass matrix in field space.
+The first is the Coleman–Weinberg question "is there a better vacuum"; the second is the case's question "does
+the degeneracy survive". The article cites the first and performs the second in <em>The Effective Theory</em>.</p>
+<h2 id="the-fluctuation-operator-at-a-background">The Fluctuation Operator at a Background</h2>
+<p><strong>The operator.</strong> Expanding $V$ about a background $\Xi_{b}$ gives the fluctuation operator
+$M^{2}_{ab}=\partial_{a}\partial_{b}V(\Xi_{b})$, a $16\times16$ symmetric matrix that depends on the
+background and on the four quartics. The one-loop effective potential is the trace of its logarithm,</p>
+<p>$$
+V_{1}=\frac{1}{64\pi^{2}}\sum_{i=1}^{16}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr),
+$$</p>
+<p>with $m_{i}^{2}$ the eigenvalues of $M^{2}$, so everything the chain computes at one loop is a statement about
+that matrix's spectrum.</p>
+<p><strong>At the origin.</strong> $M^{2}=\mu_{\Xi}\mathbb 1$, so the sixteen eigenvalues coincide and the sum is sixteen
+times one term. That is the chain's version of the degeneracy, and it is why the free Gaussian is a sixteenth
+power and the one-loop vacuum energy is sixteen times a single scalar's.</p>
+<p><strong>At the identity background.</strong> For $\Xi_{b}=\rho\,\mathbb 1/2$ the parent's Hessian has fifteen eigenvalues
+$\tfrac32\lambda_{1}\rho^{2}+2\lambda_{2}\rho^{2}$ and one $\tfrac32\lambda_{1}\rho^{2}+6\lambda_{2}\rho^{2}$,
+plus $\mu_{\Xi}$. The two values are the $\mathrm{U}(4)$ blocks, and their difference is the background's
+version of the split: a classical, amplitude-dependent splitting that exists at $\mu_{s}=0$ and is not the
+loop's.</p>
+<p><strong>What the background teaches.</strong> A reader who identifies "the split" with the one-loop split will be surprised
+by the identity background, where the fifteen and the one have different masses before any loop. The two
+splittings have different origins — one is the quartic's index structure at a nonzero background, the other is
+the loop's at the origin — and the effective-theory article's tuning surface is about the second.</p>
+<h2 id="the-determinant-and-where-the-sixteenth-power-stops">The Determinant, and Where the Sixteenth Power Stops</h2>
+<p><strong>The free determinant.</strong> $\det(-\Box+\mu_{\Xi})^{16}$, so the one-loop factor is the eighth power of a single
+determinant. The exponent is the number of components and not a parameter, which is why the free chain's
+result is exact and simple.</p>
+<p><strong>The interacting determinant.</strong> At a background the determinant is $\det(-\Box\mathbb 1+M^{2})$, whose
+logarithm is the sum over the sixteen eigenvalues and not sixteen times one logarithm. The sixteenth power
+survives only where the sixteen eigenvalues coincide, and they coincide only at the origin.</p>
+<p><strong>The consistency check.</strong> At the origin the two expressions must agree, and they do: $M^{2}=\mu_{\Xi}\mathbb
+1$, sixteen equal eigenvalues, sixteen equal logarithms. That the agreement is exact is the statement that the
+deletion's tree-level spectrum is degenerate; that it fails away from the origin is the statement that the
+degeneracy is a point.</p>
+<p><strong>Why this matters for the chain's counting.</strong> The chain's perturbative expansion is organised by the number
+of loops, and at each order the internal index sums are traces over the sixteen. The free propagator makes
+those traces trivial; the background makes them nontrivial; the one-loop coefficient article's $b_{0}$ is the
+case in which they are trivial again, which is why it equals the parent's.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not compute a correlation function beyond the free one. The Gaussian is exact and the interactions are
+organised perturbatively; no loop integral is evaluated here. It does not discuss the renormalisation of the
+composite operators that appear in the expansion, which the regulator article does. It does not treat the
+background-dependent effective action beyond the identity background, which is the effective-theory article's.
+And it does not claim that the chain's structure is special to the case: the chain is the parent's, and the
+case's only change is the value of one eigenvalue.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The generating functional is the parent's with $-\Box+\mu_{\Xi}$ on sixteen components.</li>
+<li>The free scalar Gaussian is $[\det(-\Box+\mu_{\Xi})]^{-8}$, the sixteenth power of one scalar Gaussian.</li>
+<li>No zero mode, so no infrared regulator and no zero-mode subtraction.</li>
+<li>The seven vertex types are the parent's.</li>
+<li>Scalar loops factorise into a representation trace times one integral.</li>
+<li>The one-loop potential is organised by the quartics and is not a function of $\operatorname{tr}\Xi^{2}$
+   alone.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The chain is the parent's with a one-determinant Gaussian. The generating functional carries the same sources
+and the same measure; the scalar operator is $-\Box+\mu_{\Xi}$ on sixteen components, so the free Gaussian is
+the sixteenth power of one scalar Gaussian and no infrared regulator is needed. The vertices are the parent's
+seven types, and a scalar loop factorises into a representation trace times one integral — until a quartic
+vertex enters, at which point the group factor stops being a single trace and the split appears. The one-loop
+potential at a background is cited from the existing article; the case's own object is its second derivative at
+the origin, which is the mass matrix of <em>The Effective Theory</em>.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Z[J,\bar\eta,\eta]$</td>
+<td>the generating functional with sources for all fields</td>
+</tr>
+<tr>
+<td>$\det(-\Box+\mu_{\Xi})^{-8}$</td>
+<td>the free scalar Gaussian, sixteen components</td>
+</tr>
+<tr>
+<td>$W=-i\ln Z$</td>
+<td>the connected functional</td>
+</tr>
+<tr>
+<td>$V_{1}$</td>
+<td>the one-loop potential, $\sum M^{4}(\ln-\tfrac32)/64\pi^{2}$</td>
+</tr>
+<tr>
+<td>$0.0570\lambda_{1}^{2}$</td>
+<td>the identity-background coefficient of the existing article, cited not reused</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html">The Generating Functional of the Primordial Model</a>. Sources for the quartet, the eight and the fifteen.</li>
+<li><a href="the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit.html">The Connected Functional of the Primordial Model</a>. The free Gaussian and the classical limit.</li>
+<li><a href="the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html">The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components</a>. The background computation.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. The second derivative at the origin.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

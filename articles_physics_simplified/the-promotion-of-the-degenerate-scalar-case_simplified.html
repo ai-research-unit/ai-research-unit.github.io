@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Degenerate-Scalar Case: Sixteen Massive Scalars and the Fock Space (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The promotion is the parent&#x27;s in the gauge sector and simpler in the scalar sector. Fifteen ghosts, the BRST charge and the measure are unchanged.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-degenerate-scalar-case-sixteen-massive-scalars-and-the-fock-space-simplified"><strong>The Promotion of the Degenerate-Scalar Case: Sixteen Massive Scalars and the Fock Space (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The promotion is the parent's in the gauge sector and simpler in the scalar sector. Fifteen ghosts,
+the BRST charge and the measure are unchanged. The scalar is sixteen bosonic species with one mass
+$\mu_{\Xi}$, one propagator and a unique vacuum, and there is no infrared problem to regulate.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gauge-sector-is-the-parents">1. The gauge sector is the parent's</h3>
+<p>The bracket becomes the commutator, the ghost bracket the anticommutator, the Faddeev–Popov determinant carries
+fifteen ghosts, and the BRST charge is nilpotent as before. Ghosts come from the gauge orbit, not from the
+potential, so deleting a potential row cannot change their number.</p>
+<h3 id="2-the-free-hamiltonian">2. The free Hamiltonian</h3>
+<p>$$
+H_{0}=\int\frac{d^{3}k}{(2\pi)^{3}}\,\omega_{k}\sum_{a=1}^{16}N_{a}(\mathbf k),
+\qquad
+\omega_{k}=\sqrt{\mathbf k^{2}+\mu_{\Xi}}.
+$$</p>
+<p>Sixteen components, one energy per quantum. The sixteen are distinguishable by index and indistinguishable by
+mass.</p>
+<h3 id="3-one-propagator-sixteen-times">3. One propagator, sixteen times</h3>
+<p>$$
+\frac{i}{k^{2}+\mu_{\Xi}+i\epsilon}
+$$</p>
+<p>repeated sixteen times, with no distinct trace propagator. This is the promotion-level form of the density
+article's equality.</p>
+<h3 id="4-a-unique-vacuum">4. A unique vacuum</h3>
+<p>The vacuum is annihilated by all sixteen annihilation operators and is the perturbation about $\Xi=0$: a single
+point, selected by $\mu_{\Xi}&gt;0$ and the cone. No family of vacua, so no choice of vacuum.</p>
+<h3 id="5-no-infrared-problem">5. No infrared problem</h3>
+<p>No zero mode, so no singular propagator at $k^{2}=0$, no divergent zero-momentum integral, no infrared
+regulator and no explicit zero-mode subtraction. In the massless leaves all four of those are needed; here none
+is.</p>
+<h3 id="6-what-the-fock-space-does-and-does-not-see">6. What the Fock space does and does not see</h3>
+<p>The local group acts as $\mathbf{15}\oplus\mathbf{1}$ on the state labels, and $H_{0}$ is blind to the split: it
+gives every label the same energy. That is the promotion-level statement of the split symmetry, and the
+one-loop question is whether the interactions restore the split as a mass difference.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the Fock-space construction and the ghost-counting detail, and further reading.</li>
+</ul>
+<p>Kept: the gauge sector is the parent's; the free Hamiltonian; one propagator, sixteen times; a unique vacuum; no infrared problem; what the Fock space does and does not see.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

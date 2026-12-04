@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of the Degenerate-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case has the parent&#x27;s fields and the parent&#x27;s admissible terms. Fifteen connections in the adjoint, eight Weyl fields in, one Hermitian scalar…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-the-degenerate-scalar-case-fifteen-connections-eight-weyl-fields-and-a-ten-row-display-simplified"><strong>The Fields and Admissible Terms of the Degenerate-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fields-and-admissible-terms-of-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case has the parent's fields and the parent's admissible terms. Fifteen connections in the
+adjoint, eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$, one Hermitian $4\times4$ scalar in sixteen real
+components. Nineteen structures admitted, eighteen admissible, seventeen canonical, eleven written in the
+parent and ten here. Row $5$ is deleted and nothing else moves.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-roster">1. The roster</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>representation</th>
+<th>real components</th>
+<th>mass above $M_{\mathrm{VR}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connection $A_{\mu}$</td>
+<td>adjoint $\mathbf{15}$</td>
+<td>$15$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>Weyl fields $\xi$, $\bar\xi$</td>
+<td>$\mathbf4\oplus\bar{\mathbf4}$</td>
+<td>$8$ fields, $16$ states</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>scalar $\Xi$</td>
+<td>$\mathbf{16}=\mathbf{15}\oplus\mathbf{1}$</td>
+<td>$16$</td>
+<td>$\mu_{\Xi}$ on all sixteen</td>
+</tr>
+</tbody>
+</table></div>
+<p>The connection is massless because a mass term is destroyed by the gauge transformation. The fermions are
+massless because their mass matrices are proportional to $\Xi$ and $\Xi=0$. The scalar is where the case lives.</p>
+<h3 id="2-two-indices-one-split">2. Two indices, one split</h3>
+<p>$\Xi$ transforms as $\Xi\mapsto U\Xi U^{\dagger}$, so its two indices are a $\mathbf4$ and a
+$\bar{\mathbf4}$, and $\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf{1}$. The singlet is
+$\operatorname{tr}\Xi$; the fifteen are $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$. A doublet has
+one index and no such split — which is why the corpus uses a matrix. The quartet index is the gauge index:
+there is no separate flavour index in the phase.</p>
+<h3 id="3-the-census-four-numbers-with-four-meanings">3. The census, four numbers with four meanings</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>number</th>
+<th>meaning</th>
+<th>at $\mu_{s}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>admitted</td>
+<td>$19$</td>
+<td>what the algebra can write at dimension four</td>
+<td>$19$</td>
+</tr>
+<tr>
+<td>admissible</td>
+<td>$18$</td>
+<td>admitted and locally invariant</td>
+<td>$18$</td>
+</tr>
+<tr>
+<td>canonical</td>
+<td>$17$</td>
+<td>admissible and independent after the trace identities</td>
+<td>$17$</td>
+</tr>
+<tr>
+<td>written</td>
+<td>$11$</td>
+<td>canonical with a nonzero coefficient</td>
+<td>$10$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first three are properties of the algebra and the group. $\mu_{s}$ is a number, so it cannot move them. A
+reader who expected the admissible count to fall has conflated "the term is in the model" with "the term
+exists".</p>
+<h3 id="4-the-ten-rows-and-the-gap">4. The ten rows and the gap</h3>
+<p>Rows $1$–$4$ and $6$–$11$ are kept; row $5$, $\mu_{s}(\operatorname{tr}\Xi)^{2}$, is deleted. The numbering
+keeps the hole, because every count downstream is stated against the parent's numbering. All four quartics and
+both Yukawa rows survive.</p>
+<h3 id="5-the-cone-does-not-move">5. The cone does not move</h3>
+<p>$$
+\lambda_{1}+\lambda_{2}\ge0,\qquad \lambda_{1}+4\lambda_{2}\ge0,
+$$</p>
+<p>plus the trace-channel conditions, are conditions on the quartics. $\mu_{s}$ appears in none of them, so
+$\mu_{s}=0$ is inside the cone and not on its boundary. $\mu_{\Xi}&gt;0$ is a separate condition: it makes the
+origin a minimum, while the cone makes the potential bounded.</p>
+<h3 id="6-what-the-deletion-cannot-do">6. What the deletion cannot do</h3>
+<ul>
+<li>It cannot remove a field: the trace keeps its kinetic term and its $\lambda_{3},\lambda_{4}$ couplings.</li>
+<li>It cannot impose $\operatorname{tr}\Xi=0$: that is a different model with fifteen fields.</li>
+<li>It cannot empty an interior: $\mu_{s}$ owns one row, unlike $g_{4}$, which owns none and sits inside three.</li>
+<li>It cannot change a declared zero: the six coefficients the parent sets to zero were never numbers of the
+  model.</li>
+</ul>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the term census by structure and the gauge-fixing row's bookkeeping, and further reading.</li>
+</ul>
+<p>Kept: the roster; two indices, one split; the census, four numbers with four meanings; the ten rows and the gap; the cone does not move; what the deletion cannot do.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

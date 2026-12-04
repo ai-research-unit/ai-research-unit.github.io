@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is For in the Degenerate-Scalar Case: The Scale $\mu_{\Xi}$ and the Deformation It Measures (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The coefficient&#x27;s use here is metrological. The gauge running is inherited and distinguishes nothing; the case&#x27;s own content is the flow of, whose…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-the-degenerate-scalar-case-the-scale-math0-and-the-deformation-it-measures-simplified"><strong>What the Coefficient Is For in the Degenerate-Scalar Case: The Scale $\mu_{\Xi}$ and the Deformation It Measures (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/what-the-coefficient-is-for-in-the-degenerate-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The coefficient's use here is metrological. The gauge running is inherited and distinguishes nothing;
+the case's own content is the flow of $\mu_{s}/\mu_{\Xi}$, whose inhomogeneous term measures how fast the deleted
+deformation is recreated. There is no dimensional transmutation, because $\mu_{\Xi}$ is a classical scale.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-an-inherited-coefficient-cannot-distinguish">1. An inherited coefficient cannot distinguish</h3>
+<p>The parent's $b_{0}=34/3$ says at what scale perturbation theory stops being useful, and the case inherits it
+exactly. A coefficient identical in two models cannot tell them apart, so the case's interest lies where the
+models differ: the mass sector.</p>
+<h3 id="2-no-transmutation">2. No transmutation</h3>
+<p>A generated scale needs a classically scale-invariant theory with a running coupling. Here the potential is not
+scale invariant — $\mu_{\Xi}$ is in it — and the logarithms are $\ln(\mu_{\Xi}/\mu^{2})$. The loop generates a
+mass difference of order $\mu_{\Xi}\lambda/16\pi^{2}$, not a scale.</p>
+<p>That is the cleanest contrast with the massless leaves: they need the loop for a scale, and this case needs it
+for a splitting.</p>
+<h3 id="3-the-instrument">3. The instrument</h3>
+<p>$$
+\frac{d}{d\ln\mu}\Bigl(\frac{\mu_{s}}{\mu_{\Xi}}\Bigr)
+=\bigl(\gamma_{ss}-\gamma_{\Xi\Xi}\bigr)\frac{\mu_{s}}{\mu_{\Xi}}
++\Bigl[c_{\lambda}\bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr)+c_{g}g_{4}^{2}+c_{y}y^{2}+c_{y'}y'^{2}\Bigr].
+$$</p>
+<p>The bracket is the part that survives at $\mu_{s}=0$: the rate at which the deformation is created. A nonzero
+bracket means a point, not a line.</p>
+<h3 id="4-two-questions-kept-apart">4. Two questions kept apart</h3>
+<p>"Is the split small now?" is a number, fixed by the matching at $M_{\mathrm{VR}}$. "Does it stay small?" is a
+rate, fixed by the bracket. A small split is not a stable one.</p>
+<h3 id="5-reading-units">5. Reading units</h3>
+<p>The instrument is dimensionless and is read at $\mu_{\Xi}$: the logarithms refer to the mass, not to an
+arbitrary scale.</p>
+<h3 id="6-keeping-the-coefficient-and-the-mass-apart">6. Keeping the coefficient and the mass apart</h3>
+<p>$\lambda_{i}(\mu)$ is a function of the scale; $\mu_{\Xi}$ is a curvature at $\Xi=0$. A mass is not a subtraction
+point either: nothing is held fixed at $\mu_{\Xi}$, and the subtraction is at $M_{\mathrm{VR}}$. The one place
+they meet is the mixing, where $\mu_{\Xi}$ appears as the scale of $\mu_{s}$'s running.</p>
+<h3 id="7-what-the-coefficient-cannot-do">7. What the coefficient cannot do</h3>
+<p>It cannot make the case natural (that needs the bracket to vanish), cannot choose a vacuum (the vacuum is
+$\Xi=0$ at every scale in the phase), and cannot explain the value of $\mu_{\Xi}$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the transmutation argument in full and the naturalness refusal, and further reading.</li>
+</ul>
+<p>Kept: an inherited coefficient cannot distinguish; no transmutation; the instrument; two questions kept apart; reading units; keeping the coefficient and the mass apart; what the coefficient cannot do.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
