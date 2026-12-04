@@ -46,6 +46,26 @@ Different regularisations give the same coefficient, because it is topological; 
 
 The corner cannot show that the coefficient is what it is, and it cannot derive anything that requires the triangle's structure rather than its number. The anomaly does not enter the guidance equation: it is not a force term, and its absence from the trajectory is part of its character as a measure statement rather than a local one.
 
+## Two One-Loop Numbers
+
+| number | value | computed by the corner? |
+|---|---|---|
+| $F_2(0)=a_e$ | $\alpha/2\pi=1.1614\times10^{-3}$ | yes, carried |
+| anomaly | $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$ | no, imported |
+| difference | factor $2\pi$ | structure, not coincidence |
+
+### 7. Why the coefficient is exact
+
+The triangle's coefficient is fixed by the fermion's charge and the number of species and receives no correction at any order: it is an integer times $e^{2}/4\pi^{2}$. That rigidity is why the corner can state the number without computing it, and why quoting it is not an approximation.
+
+### 8. What the corner's axioms become
+
+With the anomaly, the axial current's conservation is not an axiom but a theorem with a source term. The corner's axiom list therefore contains a symmetry that fails, and the failure is the price of the deleted branch stated as an axiom rather than as an error.
+
+### 9. The anomaly's consequence for the axioms
+
+The axial current's conservation becomes a theorem with a source term, so the corner's axiom list contains a symmetry that fails. The failure is the price of the deleted branch, and it is the only place in this corner where a price appears as an axiom rather than as a number.
+
 ## What the Article Does Not Claim
 
 - It does not derive the anomaly; the relativistic gauge article does.

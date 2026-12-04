@@ -51,17 +51,11 @@ $$
 and a phase error of order $\varepsilon$. The corner's budget is the phase: $2\pi\varepsilon=3.8\times10^{-11}$ rad
 for the electron at $1$ cm.
 
-### 5. The Fresnel number is the same statement
+The Fresnel number is the same statement in the apparatus:
+$N_F=a^{2}/(\lambda L)=4.2\times10^{7}$ for $a=1$ mm and $L=1$ cm, so the geometric error is
+$1/N_F=2.4\times10^{-8}$. The two parameters agree when the aperture is comparable to the apparatus.
 
-$$
-N_F=\frac{a^{2}}{\lambda L}=4.2\times10^{7}
-\quad(a=1\ \mathrm{mm},\ L=1\ \mathrm{cm}),
-$$
-
-so the geometric error is $1/N_F=2.4\times10^{-8}$. The two parameters agree when the aperture is comparable to the
-apparatus, which is the case the corner has in mind.
-
-### 6. The external numbers
+### 5. The external numbers
 
 | carrier | $\lambda_m$ | $\varepsilon$ at $1$ cm |
 |---|---|---|

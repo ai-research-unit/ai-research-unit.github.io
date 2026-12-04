@@ -47,6 +47,23 @@ the Galilean-invariant $1/c^{2}$ interaction. Its force law is Newton's with the
 
 The double collapse has changed the symmetry group: the system is Galilean at order $1/c^{2}$, not Lorentz. It has removed the radiation field's dynamics (the next article's subject) and left a two-body problem with instantaneous Coulomb and Darwin forces. The corner can be asked for the classical fine structure, for the Darwin interaction's orbits, and for nothing that needs a retarded field.
 
+## The Ledger
+
+| term | order | survives? |
+|---|---|---|
+| Coulomb | $1$ | yes |
+| charge–current $\mathbf j\cdot\mathbf A$ | $1/c$ | yes |
+| transverse current–current | $1/c^{2}$ | no |
+| longitudinal current–current | $1/c^{2}$ | no |
+
+### 6. Two survivors, two orders
+
+The two survivors are not of one order: Coulomb is order $1$ and the current–current term order $1/c^{2}$. "Two of four" counts structures and not powers, and the two casualties are removed by kinematics—the field no longer propagates—rather than by their order.
+
+### 7. The remainder
+
+The omitted terms are $1/c^{4}$, and in a Coulomb bound state they are $(Z\alpha)^{4}m_ec^{2}=2.8\times10^{-9}$. The corner's accuracy is a series' next term and not a coefficient's mistake.
+
 ## What the Article Does Not Claim
 
 - It does not claim the two limits commute; the order is fixed and stated.

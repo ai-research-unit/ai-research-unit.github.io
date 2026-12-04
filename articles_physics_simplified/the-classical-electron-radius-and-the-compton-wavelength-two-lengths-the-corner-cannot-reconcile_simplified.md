@@ -61,6 +61,19 @@ The vacuum polarisation's logarithm is $\ln(1/(m_er))$: it is $\ln(1/\alpha)=4.9
 
 The coincidence does not say the two lengths are one object. It says the theory has one dimensionless number, and every pair of lengths is a power of it — a weaker and more accurate statement.
 
+### 7. Two marks, two failures
+
+$r_e$ marks where the classical self-energy's accounting breaks, $\lambda_{m_e}$ where the classical trajectory's notion of position breaks: the first a failure of renormalisation, the second of kinematics, $\alpha$ apart. And $r_e/(\lambda_{m_e}/2\pi)=1/137.036$ is an identity from the definitions, not a coincidence — the corner can measure the import but cannot compute it.
+
+## The Ladder
+
+| length | value | built from |
+|---|---|---|
+| $r_e$ | $2.818\times10^{-15}$ m | $e$, $m_e$, $c$ |
+| $\lambda_{m_e}/(2\pi)$ | $3.862\times10^{-13}$ m | $h/2\pi$, $m_e$, $c$ |
+| $a_0$ | $5.292\times10^{-11}$ m | both, and $\alpha$ |
+| ratio $r_e/(\lambda_{m_e}/2\pi)$ | $1/137.036$ | identity |
+
 ## What the Article Does Not Claim
 
 - It does not identify $r_e$ with the electron's physical size; that is a model, and the measurement is five hundred times tighter.

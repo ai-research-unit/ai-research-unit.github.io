@@ -157,6 +157,44 @@ electron–electron scattering, where the $s$-wave dominates.
 **The one application the corner cannot have.** Positronium, whose state needs the antiparticle. The article on that
 state carries the boundary.
 
+## The Chain
+
+**The chain's links.** The exact Dirac density; the split into large and small components; the elimination of the
+small component by its own equation of motion; the four coefficients at $\mu=m_e$; the two-component observables. Five
+links, and the third is the only one that truncates.
+
+**Where the truncation enters.** The elimination is an expansion in $p/m_e$, and stopping at order $1/m^{2}$ leaves
+the $1/m^{3}$ terms out. Each link after the third inherits that truncation and no link adds to it, so the chain's
+error is the truncation's error, $(Z\alpha)^{2}$ in the bound state and $(p/m_e)^{2}$ in scattering.
+
+**What the chain produces.** Four numbers, each fixed by a comparison of the exact theory with the truncated one at a
+single scale. The comparison is the matching, and the matching is the only place where the exact theory's loop
+appears: the coefficients are residues of that comparison, not of a separate calculation.
+
+**The chain's closure.** The four coefficients plus the Coulomb potential reproduce every two-component observable to
+the stated order, and nothing else is needed. That closure is the corner's precise claim, and the four numbers are
+its complete parameter set.
+
+## The Regulator and the Subtraction
+
+**The divergences cancel by construction.** The matching compares the full theory's amplitude with the effective
+theory's, and both carry the same ultraviolet divergence from the same short-distance region. The difference is
+finite, so the coefficients are finite, and no counterterm is introduced into the two-component theory at all.
+
+**The finite parts are scheme-dependent.** $c_D$ and $c_S$ receive constants that depend on how the matching
+subtraction is performed, and only their logarithms, $\alpha\ln(m_e/\mu)$, are physical. A change of scheme moves
+the constants and leaves the observables alone, because the observables are the sum of the coefficients and their
+matrix elements.
+
+**$c_F$ is the exception.** The magnetic operator $\bar\psi\sigma_{\mu\nu}\psi F^{\mu\nu}$ has vanishing anomalous
+dimension, because it flips chirality and the massless loop cannot generate it. Its coefficient is therefore
+scale-independent, and $a_e$ is the same number at the electron mass and at any other scale — the one coefficient of
+the four that a comparison of two different experiments can test without a scheme's help.
+
+**The subtraction's residual.** What the subtraction cannot remove is the truncation, and the truncation's residue is
+the $(Z\alpha)^{2}$ term of the next order. The corner's subtraction is therefore exact and its truncation is not,
+which is the reverse of the usual pattern in a renormalisable theory.
+
 ## Checks
 
 1. The coefficients. Four: $c_F$, $c_D$, $c_S$ and the contact.

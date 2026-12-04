@@ -136,6 +136,65 @@ that makes positronium's fine structure a test of the coefficients.
 article's content: the corner's power counting is a counting of the energy's expansion, not of the state's
 properties.
 
+## The Field Equation
+
+**The two-body equation.** The corner's field equation for the pair is the Schrödinger equation with the reduced mass
+$m_e/2$, so every binding is half the hydrogen binding at the same coupling: $\tfrac12\alpha^{2}(m_e/2)c^{2}=6.8$ eV.
+The factor of one half in the mass and the factor of one half in the energy are the same factor of one half, and
+confusing them is the standard error about positronium.
+
+**Why the equation is legitimate here.** The pair is non-relativistic, so the two-body problem is a Coulomb problem
+with the reduced mass, and the corner's solution of that problem is exact at its order. The equation does not know
+that its two constituents are a particle and an antiparticle, and that ignorance is what makes the binding right.
+
+**What the equation misses.** The annihilation channel, the spin-dependent interactions and the relativistic
+corrections are not in it. Each is a correction of relative order $\alpha^{2}$, and each is matched from the
+four-component theory exactly as the four coefficients are.
+
+**The equation's one exactness.** The Coulomb problem's spectrum is exact for the potential $1/r$, so the corner's
+positronium levels are exact solutions of an approximate equation. The approximation is the potential's truncation and
+not the solution's.
+
+## The Regulator and the Subtraction
+
+**What is subtracted.** The annihilation channel's short-distance contribution is subtracted into the contact
+operator, and the subtraction's residue is the coefficient that fixes the hyperfine splitting and the widths. The
+subtraction is the same matching the four-coefficient article performs, applied to a two-body state.
+
+**The delta function's divergence.** The spin–spin contact interaction is a delta function, and its expectation value
+in an $s$-state is finite while its loop corrections are not. The divergence is absorbed at the matching scale, and
+the absorbed piece is the coefficient's scheme dependence.
+
+**The widths' order.** The annihilation widths are of order $\alpha^{5}m_ec^{2}$: two powers for the two-photon
+amplitude, three for the Coulomb wavefunction's value at the origin. The corner produces the wavefunction and not the
+amplitude, so it produces the scaling and not the rate.
+
+**The subtraction's honesty.** Nothing in the corner's positronium problem is divergent once the contact operator's
+coefficient is fixed, and the fixing is the whole of the subtraction. The corner's pair is therefore described by a
+finite theory whose one input is the residue of the channel it deleted.
+
+**The factor of one half, counted.** The Rydberg for a two-body system at coupling $\alpha$ is
+$\tfrac12\alpha^{2}(m_e/2)c^{2}$, and $\alpha^{2}m_ec^{2}/4=6.8$ eV. Hydrogen's $13.6$ eV is twice that, and the
+ratio of two is the reduced mass's ratio to the electron's mass, not a dynamical suppression.
+
+**The correction's order.** The annihilation and relativistic corrections are of relative order $\alpha^{2}$, which
+for positronium is $5.3\times10^{-5}$ of $6.8$ eV, or $3.6\times10^{-4}$ eV. The corner's binding is therefore the
+total to four significant figures, and its error bar is the fine structure's, which is the same $(Z\alpha)^{2}$ the
+corner carries everywhere.
+
+**What the widths are not.** The widths are not corrections to the binding: they are the state's decay rate, of order
+$\alpha^{5}m_ec^{2}$, and they require the two-photon or three-photon amplitude the corner does not have. The corner
+can state the scaling and cannot state the rate, and the two statements are independent.
+
+**The ground state's two lifetimes.** Para-positronium's two-photon lifetime is $1.25\times10^{-10}$ s and
+ortho-positronium's three-photon lifetime is $1.4\times10^{-7}$ s, a ratio of $1120$. The corner produces neither
+number: both are $\alpha^{5}$ and both need the annihilation amplitude, so the lifetimes are the corner's boundary
+written as two times.
+
+**The state's size.** The Bohr radius of positronium is $2a_0=1.058\times10^{-10}$ m, twice hydrogen's, and the
+factor is the reduced mass's reciprocal. The size is the corner's and it is the input to every annihilation rate,
+which is why the corner can state the rates' scaling and not their values.
+
 ## Checks
 
 1. The reduced mass. $m_e/2$.

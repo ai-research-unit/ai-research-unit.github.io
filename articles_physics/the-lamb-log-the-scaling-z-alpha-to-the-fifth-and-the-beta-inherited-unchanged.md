@@ -136,6 +136,66 @@ problem's arithmetic.
 **The one application the corner cannot make.** The resummation of the logarithms, which requires the
 renormalisation-group improvement of the bound-state calculation. The corner computes the first logarithm and stops.
 
+## The Effective Theory
+
+**The two scales and the one ratio.** The loop's momenta run from the atomic scale $\Delta E$ up to the electron mass,
+and the logarithm is the logarithm of that ratio. An effective theory below $m_e$ replaces the interval by a single
+coefficient, and the coefficient's value is the logarithm, so the effective theory's content is the same logarithm
+written as a matching condition.
+
+**The inherited $\beta$.** The coefficient of the logarithm is the beta function's coefficient $b=2/(3\pi)$ for one
+unit-charge species, and the effective theory does not recompute it: it inherits it from the matching at $m_e$. That
+is the article's title's claim, and it is the reason the corner's numbers and the running charge's are the same
+number seen at two scales.
+
+**What the effective theory adds.** It separates the logarithm's two ends: the ultraviolet end is the matching, where
+$\alpha$ is fixed at $m_e$, and the infrared end is the matrix element, where the atomic scale enters through the
+wavefunction. Neither end alone produces the logarithm, and the separation is what makes the scaling $(Z\alpha)^{5}$
+visible.
+
+**What it does not add.** It adds no new coefficient, no new counterterm and no new scale. The logarithm that the
+corner computes and the logarithm the effective theory matches are the same logarithm, and the equality is a check
+rather than a coincidence.
+
+**The theory's boundary.** Below the atomic scale the effective theory is a theory of the Coulomb field and the
+nucleus, with the electron's loops frozen into coefficients. Its accuracy is set by the next omitted scale, which is
+the atomic scale itself, and its expansion parameter is $\alpha$, not $v/c$.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to a sliding regulator.** If the cutoff is allowed to slide, the logarithm becomes a running
+coupling evaluated at the atomic scale, and the answer is the same by the renormalisation group. The deformation is
+the standard derivation and it makes the inherited $\beta$ explicit, which is why the article states the result in
+both languages.
+
+**The deformation to a different bound state.** Replacing hydrogen by a hydrogen-like ion multiplies $\Delta E$ by
+$Z^{2}$ and the logarithm by $\ln(1/(Z\alpha))$, so the scaling becomes $(Z\alpha)^{5}$ with the $Z$'s counted
+separately. The deformation tests the scaling and not the coefficient, and the two tests are independent.
+
+**The branch not taken.** One could sum the leading logarithms to all orders, $\alpha\ln(1/\alpha)$ becoming
+$1/(1-b\alpha\ln)$, and the sum is the running coupling's. The branch is legitimate and it lies outside the
+corner's order-by-order bookkeeping, which is why the article stops at one logarithm and says so.
+
+**The neighbouring corner.** Corner 1 has the same logarithm with the opposite sign of interest: there the logarithm's
+argument is the ratio of the measurement scale to the electron mass, and its growth with energy is the direction the
+first article computes. The two corners share the coefficient $b$ and differ in which end of the logarithm they call
+the measurement.
+
+**The number of powers, counted twice.** $(Z\alpha)^{5}$ counts one power of $\alpha$ for the loop's vertex and four for
+the Coulomb wavefunction's normalisation, $|\psi(0)|^{2}\propto(Z\alpha)^{3}$ and one more for the electric field or
+the energy's scale. The count is a bookkeeping device and it agrees with the direct reading of the diagrams, which is
+the reason the scaling is quoted as a power of $Z\alpha$ and not as a power of $\alpha$ alone.
+
+**The logarithm's argument, stated for hydrogen.** $m_e/\Delta E$ with $\Delta E$ of order the $2S$ binding,
+$13.6$ eV, gives $\ln(0.511\ \mathrm{MeV}/13.6\ \mathrm{eV})=\ln(3.76\times10^{4})=10.5$, and the logarithm of
+$1/\alpha^{2}=9.84$ is the same number written with the binding's $\alpha^{2}$ explicit. The two forms differ by the
+constant the binding's numerical coefficient carries, and the coefficient absorbs the difference.
+
+**The coefficient's size.** $\alpha/\pi$ times $10.5$ is $7.8\times10^{-3}$, and the measured fraction of the natural
+scale is $0.413$; the remainder is the non-logarithmic part of the same diagrams. The comparison is the article's
+check, and it is the reason the logarithm is called large: without it the effect would be $\alpha/\pi$ alone, smaller
+than the measurement's precision by an order of magnitude.
+
 ## Checks
 
 1. The scaling. $(Z\alpha)^{5}m_ec^{2}=2.56$ GHz.

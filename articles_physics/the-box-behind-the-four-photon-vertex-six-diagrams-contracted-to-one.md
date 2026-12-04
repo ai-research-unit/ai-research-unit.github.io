@@ -144,6 +144,61 @@ application is the magnet's.
 light-by-light cross section's shape, and the shape is the six's. The application is the cross section's, and the
 article states it because the six are observable as a sum and not individually.
 
+## Fields, Representations and Admissible Terms
+
+**The six diagrams' external legs.** Four photons, one closed fermion line, and the photon attachments distributed
+over the line in the six distinct ways that leave the line closed. The count is the number of ways to place four
+vertices on a line with the ordering fixed, up to the line's reversal.
+
+**What the six have in common.** Each is a box or a crossed box with four photon legs, and each has the same
+dimension: the coefficient carries $1/m_e^{4}$ and two powers of $e^{2}$. The six differ in the momentum routing and
+in the spinor structure, and they agree in dimension and order.
+
+**Why they contract to one operator.** At momenta small compared with $m_e$ each diagram's amplitude is a polynomial
+in the external momenta, and the polynomial's leading term is the same for all six after the routing is summed. The
+sum's leading term is a single local operator's matrix element, and the operator is the four-photon one.
+
+**What the terms beyond the leading one are.** The polynomial's next terms are dimension-10 operators, and they are
+suppressed by $(p/m_e)^{2}$. The contraction to one is therefore exact at dimension 8 and approximate beyond it, which
+is the same truncation the effective theory states.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to a heavy fermion.** Raising the fermion's mass scales every coefficient by $1/M^{4}$ and leaves
+the six diagrams' structure unchanged. The deformation shows the coefficient's mass dependence is a pure power, which
+is why the operator's dimension is readable from the coefficient's units.
+
+**The deformation to a light fermion.** Lowering the mass below the external momenta breaks the contraction: the
+box's amplitude is no longer polynomial and the operator expansion fails. The deformation's boundary is the
+pair-production threshold, and the effective theory's validity is stated as $p\ll m_e$ for that reason.
+
+**The branch with two fermion species.** Two species give the same six diagrams per species and a coefficient that is
+the sum over species of $Q_f^{4}$. The branch is the one the fourth power in $b$'s analogue records, and it is the
+corner's only dependence on the fermion content at this order.
+
+**The branch not taken.** One could keep the exact box's momentum dependence and not contract it, which gives the
+full light-by-light amplitude at one loop. The branch is the corpus's exact-article content, and the corner's
+contribution is the local limit that the effective theory needs.
+
+**The routing's sum.** The six diagrams differ by where the four photons attach on the fermion line, and the sum over
+routings is the sum over permutations divided by the line's symmetry. The sum is what makes the amplitude symmetric
+in the four photons, as the operator it contracts to requires.
+
+**The spinor trace.** Each diagram's numerator is a trace of four $\gamma$ matrices with the external polarisations,
+and the trace's leading term in the external momenta is the same for all six. The trace is why the contraction works:
+the leading term is a constant in the momenta and therefore a local operator.
+
+**The amplitude's gauge invariance.** The sum over the six satisfies the Ward identity in each photon's momentum, and
+the identity is what forces the amplitude's leading term to be expressible in $F_{\mu\nu}$ alone. Gauge invariance is
+therefore the reason the contracted operator exists at all.
+
+**The six-diagram count, stated as arithmetic.** Four photon attachments on one fermion line with the line closed:
+the attachments' cyclic orderings number $(4-1)!/2=3$, and each ordering has two routings of the fermion momentum,
+giving six. The count is a symmetry factor's, and it is the same count the low-energy corner's box article records.
+
+**The coefficient's two names.** The sum of the six is often written as a single Feynman parameter integral, and
+its low-momentum limit is the local operator. The two names are the same object, and the contraction is the
+statement that the integral's leading term is a polynomial.
 ## Checks
 
 1. The count. $4!/4=6$.

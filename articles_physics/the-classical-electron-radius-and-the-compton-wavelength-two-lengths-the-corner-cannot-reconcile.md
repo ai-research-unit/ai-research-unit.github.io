@@ -37,7 +37,7 @@ ones the corpus writes with their definitions beside them: $r_e$ from the electr
 $\lambda_{m_e}=h/(m_ec)=2.426\times10^{-12}$ m from the phase. The Bohr radius is
 $a_0=h/(2\pi\alpha m_ec)=5.292\times10^{-11}$ m, quoted for the ladder below.
 
-## Neighbouring Objects, Deformations and Branches Not Taken
+## The Three Lengths
 
 Three lengths sit in the corpus's QED articles, and they form one geometric ladder.
 
@@ -73,6 +73,64 @@ r_e=\alpha\,\frac{\lambda_{m_e}}{2\pi},
 $$
 
 Each rung is one factor of $\alpha$ from the next. The corner has the bottom rung and not the two above it.
+
+## The Field Equation
+
+**One equation, two scales.** The corner's field equation is Maxwell's, and its solution for a point charge is the
+Coulomb field. The equation contains no length: $e$ and $m_e$ enter only through the source, and a length appears
+only when the solution is combined with the rest energy.
+
+**How $r_e$ is made.** Setting the electrostatic energy of a spherical shell, $e^{2}/(8\pi r)$ in the corpus's
+normalisation of the shell's own field, equal to $\tfrac12 m_ec^{2}$ gives $r_e=e^{2}/(4\pi m_ec^{2})$. The procedure
+is dimensional bookkeeping with a stated convention for the shell, and the convention is why the coefficient is $1$
+and not $1/2$ or $3/5$.
+
+**How the Compton length is made.** The Dirac equation's plane wave is $e^{-ipx/(h/2\pi)}$, so the phase advances by
+one radian when the position advances by $h/(2\pi p)$. At rest that is $\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m.
+The length is the equation's own, not a bookkeeping construct.
+
+**Why they differ by $\alpha$.** The Dirac equation's length contains $h/2\pi$ and Maxwell's does not, so the ratio of
+the two is the only dimensionless combination available, and it is $e^{2}/(4\pi)$ in units of $h/2\pi$: the fine
+structure constant. The factor is not a coincidence of arithmetic; it is the statement that one length carries the
+quantum and the other carries the coupling.
+
+## The Chain
+
+**Two independent units.** A chain from $e$, $m_e$, $c$ to a length produces exactly one length. The corner therefore
+has one length unit and must import the second, and the import is $\alpha$: a number the corner cannot compute but
+can measure.
+
+**The chain through the cross section.** $r_e$ fixes Thomson's $\sigma_T=8\pi r_e^{2}/3=6.652\times10^{-29}\ \mathrm
+m^{2}$. $\lambda_{m_e}$ fixes the scale at which the photon's wavelength becomes comparable with the electron's
+phase, and therefore where the classical Thomson formula must fail. The two ends of the chain are the corner's two
+lengths, and the middle link is a measurement.
+
+**The chain through the bound state.** The Bohr radius is $a_0=h/(2\pi\alpha m_ec)=5.292\times10^{-11}$ m, and it is
+built from both lengths at once: $a_0=(\lambda_{m_e}/(2\pi))/\alpha$. The chain that produces it therefore needs the
+imported $\alpha$ twice, once as the coupling and once as the ratio of the lengths.
+
+**What the chain cannot close.** No sequence of classical operations produces $\alpha$ from $e$, $m_e$ and $c$,
+because $\alpha$ is dimensionless and those three can make only one dimensionless combination — the one that is
+$\alpha$ itself. The corner's two-length problem is the same fact seen geometrically.
+
+## The Regulator and the Subtraction
+
+**$r_e$ as a cutoff written as a length.** The self-energy of a point charge diverges as $e^{2}/(r c^{2})$ as $r\to0$,
+and the radius at which that divergent energy equals the rest energy is $r_e$. The number is therefore the mark of a
+regulator, not a measurement of a size, and the electron's measured upper bound of $10^{-18}$ m is the statement that
+the regulator's mark is not physical.
+
+**Nothing subtracts it.** A subtraction would need a bare mass and a counterterm, and the corner has a single mass
+parameter with no decomposition. The decomposition exists in the quantised theory, and it is what makes the
+electromagnetic mass problem disappear from the answers while remaining in the intermediate steps.
+
+**What the subtraction leaves at short distance.** In the quantised theory the subtraction leaves a running coupling
+that grows toward short distances, and the growth is what puts a scale where the corner's $r_e$ sits. The corner sees
+the scale and not the growth, which is why it can have $r_e$ as a definition and cannot have it as a prediction.
+
+**The two marks distinguished.** $r_e$ marks where the classical self-energy's accounting breaks; $\lambda_{m_e}$
+marks where the classical trajectory's notion of position breaks. The first is a failure of the corner's
+renormalisation, the second of its kinematics, and they are different failures that happen to sit $\alpha$ apart.
 
 ## The Solutions
 
@@ -130,6 +188,21 @@ content, and its ratio is fixed by $\alpha$ alone.
 the same object; it says that the theory has one dimensionless number and that every pair of lengths is a power of
 it. The corner's missing length and its loop remainder are the same number in the same sense, and the sense is
 weaker than an identity.
+
+**The ratio's exactness.** $r_e/(\lambda_{m_e}/2\pi)=e^{2}/(4\pi\,h c)=1/137.036$ is an identity, not a numerical
+coincidence: it follows from the definitions $r_e=e^{2}/(4\pi m_ec^{2})$ and $\lambda_{m_e}=h/(m_ec)$ with no
+dynamical input.
+
+**What the corner cannot set.** It cannot set the electron's size, the pair threshold, or the scale of the bound
+state without importing $\alpha$. Each of the three is a different face of the same import, and the article's ledger
+is the statement that one import suffices for all three.
+
+**The one import.** The corner's two lengths, its bound-state scale and its pair threshold all follow from $\alpha$;
+the imports are not four but one, and the article's ledger is the bookkeeping that shows it.
+
+**The measured size.** The electron's charge radius is bounded below $10^{-18}$ m, five hundred times smaller than
+$r_e$, so $r_e$ is a coupling's length and not a structure's. The distinction is the difference between a definition
+and a measurement, and the corner has only the definition.
 
 ## Checks
 

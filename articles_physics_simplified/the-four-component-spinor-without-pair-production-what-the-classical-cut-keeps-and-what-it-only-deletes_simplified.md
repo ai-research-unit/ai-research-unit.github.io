@@ -54,6 +54,26 @@ The squared form carries the tree magnetic moment, $g=2$ exactly, and the axial 
 
 A potential step of height $V_{0}>2m_ec^{2}=1.022$ MeV over a Compton wavelength $2.426\times10^{-12}$ m transmits a classical wave into the negative-energy branch. The transmission coefficient is computable without a loop. The *rate* at which a physical pair appears is not, because that is the loop amplitude. At $B_{\mathrm c}=4.4\times10^{9}$ T, or $E_{\mathrm c}=1.3\times10^{18}$ V/m, the deleted channel stops being a correction and the classical solution stops being the leading description; no laboratory field is within twelve orders of that.
 
+### 7. The chain, and the link it lacks
+
+Density, propagator, vertex, amplitude, rate: every link is present at $h/2\pi\to0$ except the rate, because a sum over a pair's final states is a closed fermion line. The corner's chain ends at the amplitude, which is why its cross sections are the tree ones. It reaches them without corner 2's elimination of the small component, so the two corners are siblings, not a chain.
+
+### 8. Where the deletion stops being exact
+
+$B_{\mathrm c}=m_e^{2}c^{2}/(e\,h/2\pi)=4.4\times10^{9}$ T marks where the negative-energy solutions stop being inert. At a Klein step above $2m_ec^{2}$ the transmitted coefficient is below one, and the deficit is the pair-production amplitude the corner has deleted: correct as a solution of the equation, incomplete as physics. Zitterbewegung survives as an oscillation between two solutions and not as a transition between them.
+
+## The Ledger in a Table
+
+| item | the corner's handling |
+|---|---|
+| four components | kept |
+| both energy signs | kept |
+| pair production | deleted |
+| Fock space | smaller, not different |
+| cross sections | tree only |
+| $Z$itterbewegung | kept as an oscillation, not a transition |
+| critical field | $B_{\mathrm c}=4.4\times10^{9}$ T, the deletion's edge |
+
 ## What the Article Does Not Claim
 
 - It does not reduce the spinor to two components; that is corner 2, and it deletes the states rather than the production.

@@ -47,6 +47,28 @@ The mode's action is $E/\nu$, and a classical oscillator can carry any action do
 
 Restoring $h/2\pi$ replaces $kT$ by $h\nu/(e^{h\nu/kT}-1)$, whose small-argument limit is $kT$ and whose large-argument limit is the Wien tail. The corner takes the first limit at every frequency; the tail is what it can never reach. The failure is not of the Maxwell field, which is a good classical field, but of the pair (classical field, classical statistics): either member can be kept, and the corner keeps both.
 
+### 7. No subtraction, only a cutoff
+
+The quantised theory removes the vacuum divergence by normal ordering; the corner cannot, because its divergence is a statement about the theory and not a scheme's residue. Cutting the sum at a lattice spacing gives $u\sim kT/a^{3}$, a thermodynamic quantity that depends on microstructure — the mark of a missing mechanism. Zero-point subtraction would not help either: it removes the $T=0$ divergence and leaves the thermal one, so what is needed is a change in the mode count itself.
+
+### 8. Where the chain breaks
+
+Field element, stress tensor, fluid equations, thermodynamic identities: every link is an exact theorem of the classical field. The chain breaks at the mode sum, which is a statistical assumption laid on the theory, and that is the only place $h$ would have entered. Running the chain backwards, a measured Planck spectrum fixes the mode count and therefore $h$ without reference to the field equations. The one prediction that survives is $p=u/3$, which follows from the stress tensor's trace.
+
+## The Numbers
+
+| quantity | corner's value | note |
+|---|---|---|
+| energy per mode | $kT$ | equipartition |
+| spectral density | $u_\nu\propto\nu^{2}kT$ | Rayleigh–Jeans, unbounded |
+| total energy | $\propto T\nu_{\max}^{3}$ | divergent |
+| equation of state | $p=u/3$ | survives the repair |
+| scaling | $u\propto T^{4}$ | survives at fixed cutoff |
+
+### 9. What the failure locates
+
+The failure's shape is what identifies the missing physics: a power law is what a cutoff produces, and the measured exponential in $h\nu/kT$ is what a quantum produces. The corner's thermodynamics is correct in its ratios and undefined in its scale, so the measured Planck spectrum fixes $h$ through the failure and not through any field equation.
+
 ## What the Article Does Not Claim
 
 - It does not derive the Planck spectrum or Stefan–Boltzmann; those belong to the quantised thermodynamics.

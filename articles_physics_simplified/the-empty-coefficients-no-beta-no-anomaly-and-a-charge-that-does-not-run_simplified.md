@@ -56,6 +56,20 @@ $Z_1=Z_2=Z_3=1$ and $\delta m=0$. The classical Maxwell stress is traceless and 
 
 Restoring $h/2\pi$ fills all four slots at once: $\beta=\frac{2}{3\pi}\sum Q^{2}\alpha^{2}=1.13\times10^{-5}$ at $m_e$, $\gamma_m=3\alpha/2\pi=3.48\times10^{-3}$, the widths, and the anomaly. The emptiness is a property of the coordinate, not of the density. And it is not transferable: corner 2 keeps the loop, so its $\beta$ slot is full and only its anomaly slot is carry-only.
 
+### 7. Where the three zeros come from
+
+All three are loop residues: $\beta$ from the photon self-energy at zero momentum, $\gamma_m$ from the fermion self-energy, a width from the imaginary part at a threshold. One deletion removes all three. What survives is the Ward identity $Z_1=Z_2$, which is why the corner has one charge and not two — while the anomaly's coefficient is carried but not computed, its triangle being closed by the deleted antiparticle.
+
+## The Numbers
+
+| slot | corner's value | quantity |
+|---|---|---|
+| $\beta$ | $0$ | $b=\frac{2}{3\pi}\sum_fQ_f^{2}$ set to zero |
+| $\gamma_m$ | $0$ | the mass does not run |
+| width | $0$ | the electron is stable in QED |
+| $a_e$ | $\alpha/2\pi=1.1614\times10^{-3}$ | carried, not computed |
+| anomaly | $e^{2}/4\pi^{2}$ | carried, not computed |
+
 ## What the Article Does Not Claim
 
 - It does not derive the beta function or the anomaly; those are the regulator and gauge slots' work.

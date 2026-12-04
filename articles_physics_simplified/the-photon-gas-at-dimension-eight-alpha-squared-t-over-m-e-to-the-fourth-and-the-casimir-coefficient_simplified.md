@@ -46,6 +46,24 @@ The operator gives one correction to pressure, entropy and specific heat, all su
 
 The dimension-8 operator's visibility is a statement about the scale ratio, not about the coupling: at $T=m_e$ it is a hundred-thousandth, at room temperature $10^{-34}$, and at a micrometre $10^{-27}$. The corner's smallest operators are its most scale-sensitive.
 
+## The Correction
+
+| item | content |
+|---|---|
+| $c_1$ | $\alpha^{2}/(90m_e^{4})$ |
+| $c_2$ | $7\alpha^{2}/(360m_e^{4})$ |
+| relative size | $\alpha^{2}(T/m_e)^{4}$ |
+| at $T=10^{4}$ K | $8.5\times10^{-24}$ |
+| next order | $(T/m_e)^{6}$ |
+
+### 7. Where the correction lives
+
+It lives in the equation of state: $p=u/3$ survives at leading order and is broken at order $(T/m_e)^{4}$. The bulk thermodynamics is the operator's only laboratory footprint, and at laboratory temperatures that footprint is far below any measurement.
+
+### 8. Why the first correction is so small
+
+There is no purely photonic operator at dimension 6, so the gas's first correction is dimension 8 and is suppressed by four powers of $T/m_e$. The smallness is the dimension-six identity seen from thermodynamics.
+
 ## What the Article Does Not Claim
 
 - It does not compute the thermal average's pure number.

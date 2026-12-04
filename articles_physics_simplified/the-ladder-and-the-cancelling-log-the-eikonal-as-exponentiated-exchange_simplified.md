@@ -47,6 +47,25 @@ Multiple scattering in a foil: the exponentiated phase gives a Gaussian angular 
 
 The ladder is the virtual part. The next article computes the one-loop real-virtual cancellation and shows that what survives it is the double log $\alpha\ln^{2}(E/\Delta E)$; the single log is cancelled at every order. The bookkeeping is therefore threefold: reorganised in the amplitude, cancelled in the rate, resummed in the Sudakov factor.
 
+## The Ladder
+
+| term | value |
+|---|---|
+| $n$-th ladder | $(i\chi)^{n}/n!$ |
+| sum | $\exp(i\chi)$ |
+| virtual log's sign | negative |
+| real log's sign | positive |
+| sum of the two | finite, the remainder |
+| convergence | $Z\alpha\ln\ll1$ |
+
+### 7. Where the cancellation comes from
+
+The real emission's log comes from the emitted photon's phase space and the virtual correction's from a loop's momentum; both are the same soft integral with opposite signs, and a Ward identity makes them cancel at leading logarithm. The remainder is what the double-log article computes.
+
+### 8. Why the exponential rather than a truncation
+
+The ladder's successive exchanges are independent at small wavelength, so their contributions multiply and the sum is an exponential. Truncating it would lose the phase's nonperturbative $\ln$, which is the reason the eikonal is written as an exponential from the start.
+
 ## What the Article Does Not Claim
 
 - It does not claim the log vanishes; it is reorganised.

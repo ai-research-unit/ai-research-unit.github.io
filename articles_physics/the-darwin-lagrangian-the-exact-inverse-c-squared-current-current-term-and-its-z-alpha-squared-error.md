@@ -140,6 +140,64 @@ equation, reproduce the Darwin interaction's quantum transcription with unit coe
 check that the classical coefficient and the quantum coefficient are the same number at this order, and it is the
 only check the term needs.
 
+## The Chain
+
+**The chain's head.** The density's interaction, expanded in $1/c$ with the field eliminated by its own equation.
+The elimination is what turns a field theory into a two-body Lagrangian, and it is exact at the order kept.
+
+**The chain's coefficient.** The $1/c^{2}$ term's weight is fixed by the transverse and longitudinal pieces'
+contributions, one from each, and the sum is $1:1$ rather than $1:2$ or $2:1$. The weight is the chain's one
+nontrivial number and it is exact.
+
+**The chain's output.** The Darwin Lagrangian, whose Euler–Lagrange equations are the two-body equations of motion
+at order $1/c^{2}$. The output is closed: two positions, two velocities, no field.
+
+**The chain's error.** The next term is $1/c^{4}$, and its matrix elements are $(Z\alpha)^{4}m_ec^{2}$. The chain is
+therefore exact at its order and short by the series' next term, which is the article's one error statement.
+
+## The Applications
+
+**The hydrogen fine structure.** The Darwin Lagrangian's $1/c^{2}$ terms give the relativistic kinetic correction, the
+spin–orbit coupling and the contact term, and the three together produce the fine structure's $(Z\alpha)^{4}$
+splitting. The coefficient's exactness is what makes the splitting a test of the expansion rather than of a fit.
+
+**The two-electron atom.** The electron–electron interaction's $1/c^{2}$ terms give the magnetic and retardation
+corrections to helium's levels, and their size is set by the same $1/c^{2}$. The application is the corner's
+many-body face, and it uses the same coefficient.
+
+**The muonic atom.** Replacing the electron by a muon multiplies the $1/c^{2}$ terms by the mass ratio and makes the
+fine structure larger by the same factor. The application tests the coefficient at a different mass without changing
+the Lagrangian.
+
+**The bound-state QED comparison.** The Darwin Lagrangian's spectrum, compared with the exact Dirac Coulomb spectrum
+expanded in $(Z\alpha)^{2}$, agrees term by term at order $(Z\alpha)^{4}$. The comparison is the article's check, and
+it is exact at that order rather than approximate.
+
+**The variational route.** Varying the Lagrangian with respect to the two positions gives the Lorentz force on each
+charge plus the $1/c^{2}$ corrections, and the corrections are the magnetic attraction and the retardation's first
+term. The route is the corner's replacement for the field equations, and it is why the corner can be written as a
+two-body problem at all.
+
+**The Hamiltonian's momentum.** The canonical momentum is $m\mathbf v$ plus a term of order $1/c^{2}$ from the vector
+potential, so the Hamiltonian is not simply the energy in the velocities. The distinction matters for the spectrum,
+where the $1/c^{2}$ kinetic correction is one of the three fine-structure terms.
+
+**The spin's absence, stated precisely.** The Darwin Lagrangian has no spin because the Dirac spinor's spin is a
+quantum label with no classical counterpart in a two-body Lagrangian of positions and velocities. The spin–orbit and
+contact terms enter only when the quantum reduction is made, and the article that prices them is the fine-structure
+one.
+
+**The $1/c^{2}$ term's status.** It is exact at its order and it is not a correction to the Coulomb term: it is the
+magnetic interaction's leading piece, and its coefficient's weight $1:1$ is what makes the two-body Lagrangian's
+predictions testable without a free parameter.
+
+**The force's two halves.** The $1/c^{2}$ term's variation gives a velocity-dependent force whose magnetic half is
+the Lorentz force's $\mathbf v\times\mathbf B$ and whose other half is the retardation's. The two halves are the $1:1$
+weight in the action, and separating them is what the corpus's magnetic-interaction article already does.
+
+**The order's meaning in the spectrum.** A $1/c^{2}$ term in the Lagrangian is a $(v/c)^{2}$ correction to an energy
+of order $m_ec^{2}$, and in a Coulomb bound state $(v/c)^{2}$ is $(Z\alpha)^{2}$. The four fine-structure terms are
+therefore one order in the Lagrangian's parameter and four structures in the spectrum.
 ## Checks
 
 1. The term. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})]$.

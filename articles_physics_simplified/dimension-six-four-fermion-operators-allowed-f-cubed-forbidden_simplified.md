@@ -45,6 +45,27 @@ Allowedness is symmetry's statement; the coefficient is the matching's. The four
 
 The photon gas's correction is $\alpha^{2}(T/m_e)^{4}$; light-by-light's leading term is $(p/m_e)^{4}$; the vacuum's optical activity's leading term is dimension 8. Each is the gap's consequence, and each is a fourth-order statement.
 
+## The List at Dimension Six
+
+| operator | status | coefficient |
+|---|---|---|
+| $(\bar\psi\gamma_\mu\psi)(\bar\psi\gamma^{\mu}\psi)$ | allowed | $e^{2}/m_e^{2}$ |
+| $(\bar\psi\gamma_\mu\gamma_5\psi)^{2}$ | absent (parity) | — |
+| $F^{3}$ | forbidden | $0$ exactly |
+| $F^{2}\bar\psi\psi$ | higher order | — |
+
+### 7. Why $F^{3}$ vanishes
+
+For an antisymmetric $F_{\mu\nu}$ the trace of an odd power vanishes, and the only dimension-6 photonic invariants—$\operatorname{tr}F^{3}$ and $F_{\mu\nu}F^{\nu\rho}\tilde F_{\rho}{}^{\mu}$—both vanish in four dimensions. The absence is algebraic, not a truncation.
+
+### 8. Two kinds of absence
+
+An operator can be missing because its coefficient is zero or because the expansion stopped. $F^{3}$ is the first kind; everything at dimension 8 and above is the second. The article's distinction is the difference between the two verdicts.
+
+### 9. What the allowed pair does
+
+The two vector operators describe contact interactions between light fermions, and their coefficients are the low-energy limits of single-photon exchange. They matter only when $p\sim m_e$, which is why the corner can list them without using them.
+
 ## What the Article Does Not Claim
 
 - It does not compute the four-fermion coefficients.

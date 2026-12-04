@@ -52,6 +52,24 @@ The soft region's lower limit is the resolution $\Delta E$ — a physical regula
 
 The corner's error budget has two expansions in it: the eikonal's $Z\alpha$ and the infrared's $\alpha\ln^{2}$. They are different small parameters, and at high resolution the second can dominate. Beyond one loop the double log must be resummed, and the resummation is the Sudakov form factor: the corner's double log is the first term of its exponent.
 
+## The Double Log
+
+| item | content |
+|---|---|
+| coefficient | $-(\alpha/\pi)\ln(E/E_{\min})\ln(\theta_{\max}/\theta_{\min})$ |
+| mechanism | soft emission factorises |
+| loop needed? | no |
+| all orders | the Sudakov exponential |
+| infrared cutoff | a photon mass or the detector's resolution |
+
+### 7. The physical picture
+
+A charge carries its transverse field as a cloud of virtual photons; scattering shakes photons loose, and the number lost is the double log. The mechanism is classical and the result is the cloud's Poisson fluctuation, which is why the term is robust.
+
+### 8. Exclusive versus inclusive
+
+The exclusive cross section has an infrared divergence; summing over unresolved emissions cancels it, leaving the finite double log. The cancellation is the Bloch–Nordsieck theorem's content, and the corner's contribution is its double-logarithmic part.
+
 ## What the Article Does Not Claim
 
 - It does not resum the double logarithms.

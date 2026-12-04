@@ -149,6 +149,58 @@ loop's contribution to the same smearing.
 **The reading.** Each of the three coefficients is a moment of the position smearing that the deleted branch would
 have supplied. The corner cannot compute the smearing from its own dynamics; it inherits the moments as numbers.
 
+## The Solutions
+
+**What the two-component solutions are.** The positive-energy spinors of the Dirac equation, projected onto their
+large components. Each solution's lower components are not independent: they are fixed by the upper ones through the
+elimination, and that fixing is what makes the theory two-component.
+
+**What happened to the other solutions.** The negative-energy spinors are gone from the Hilbert space, and with them
+the amplitudes that would connect the two sets. The pair's solutions are not approximated; they are removed, and the
+removal is exact in the corner's own terms.
+
+**The solution the contact term modifies.** Two electrons in an $s$-wave meet at zero separation, and the contact
+operator's solution is a short-range potential's: a phase shift proportional to the coefficient times the
+wavefunction's value at the origin squared. The solution exists in the two-component theory and has no
+four-component counterpart at tree level, because its four-component origin is the annihilation channel.
+
+**What a solution cannot show.** No solution of the two-component equation exhibits a positron. The antiparticle is
+present in the coefficients and absent from the spectrum, and the absence is what makes the corner's Fock space
+smaller rather than its Hamiltonian different.
+
+## The Applications
+
+**The moment.** The Penning-trap measurement of $a_e$ is the corner's $c_F$ read as a frequency ratio, and it is the
+most precise test the corner has: the coefficient is $\alpha/2\pi$ and the measurement confirms the one-loop value to
+a few parts in $10^{10}$.
+
+**The contact term.** Electron–electron and electron–positron scattering at low energy are the contact operator's
+observables, and the coefficient is fixed by matching to the four-component amplitude. The two scattering lengths are
+not equal, because the annihilation channel contributes to one and not the other, and the difference is the
+positron's residue.
+
+**The hyperfine splitting.** Positronium's hyperfine splitting receives the annihilation channel's contribution
+through the same contact operator, and the splitting is the one measured quantity where the integrated-out pair
+appears as a number rather than as a correction.
+
+**The boundary of the corner's use.** The corner's applications are all processes with two external fermions and no
+pair in the final state. The list is long and the boundary is sharp, and the sharpness is the coefficient's price.
+
+**The deformation that restores the pair.** Keeping the small component and the negative-energy solutions restores
+full QED, in which the antiparticle is a field and not a coefficient. The deformation's cost is that no
+two-component observable can be computed without a loop being kept open, and the price of the corner is exactly the
+opposite trade: a closed set of four coefficients in exchange for a field.
+
+**The branch taken by corner 5.** There the electron itself is integrated out, so the pair is never the question: the
+heavy scale is $m_e$ and what remains is a theory of photons and light fermions with contact operators. The two
+integrations are different operations with the same name, and confusing them is the commonest error about the
+non-relativistic corner.
+
+**What the coefficient cannot carry.** A coefficient of a local operator carries no spectral information: it cannot
+say at what energy a pair is produced, only that the production has been replaced by a contact interaction at low
+energy. The spectral information is what the deletion removes, and it is not recoverable from the four coefficients
+at any order.
+
 ## Checks
 
 1. The two steps. Algebraic elimination first, deletion of states second.

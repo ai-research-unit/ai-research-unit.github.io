@@ -56,6 +56,22 @@ One formula, two responses. That is the general structure of a classical field t
 
 Plasma: the Debye length sets where neutrality begins, and the electrons per Debye sphere measure the plasma's ideality. Electrolyte: the Debye–Hückel length is the same formula with the ions' masses and charges. Metal: the Thomas–Fermi length sets the surface-charge layer's thickness. Semiconductor: the doping places the gas between the regimes and the length interpolates. The quantity is static: no loop, no radiation, no retardation, and its quantum content is entirely in the equation of state.
 
+## The Length
+
+| regime | $\lambda_D$ | contains $h$? |
+|---|---|---|
+| laboratory plasma | $2.2\times10^{-4}$ m | no |
+| ionosphere | $\sim10^{-2}$ m | no |
+| metal (Thomas–Fermi) | $5\times10^{-11}$ m | yes |
+
+### 7. Where the constant enters
+
+It enters through the compressibility, not through the field equation: the Fermi energy's $h^{2}n^{2/3}/m_e$ replaces $kT$ in the response. The classical length and the quantum one share their structure and differ in one constitutive coefficient.
+
+### 8. The length's limit
+
+As $kT\to0$ the classical $\lambda_D$ diverges, and the divergence is the Boltzmann response's failure. The Thomas–Fermi length is finite at $T=0$, and the contrast is the article's re-entry point read as a limit.
+
 ## What the Article Does Not Claim
 
 - It does not claim the Debye length contains $h$; it claims the degenerate length does.

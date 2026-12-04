@@ -178,6 +178,27 @@ Lagrangians are matched there. The matching is the projection's, and its error i
 different small number from either remainder. The article does not add the three; it lists them, because they
 belong to three different moves.
 
+## The Regulator and the Subtraction
+
+**Nothing to subtract.** The corner's remainder is not a counterterm's residue. A counterterm is what survives a
+divergent integral once the divergence has been absorbed, and at $h/2\pi\to0$ there is no divergent integral to
+absorb: the loop is deleted, and what remains of it is a coefficient multiplying an operator the corner still
+carries. The number $\alpha/\pi$ is therefore imported rather than subtracted, and the import costs no accuracy,
+because the coefficient it imports is exact at one loop.
+
+**The remainder's normalisation.** $g-2=\alpha/\pi=2.32\times10^{-3}$ is the anomalous part of the magnetic moment
+in units of the Bohr magneton, and $a_e=\alpha/2\pi=1.1614\times10^{-3}$ is the same physics written as a fraction
+of $g/2$. The two differ by the factor of two the moment's definition carries, and the article quotes $\alpha/\pi$
+because the running charge is quoted as a ratio of couplings and the ratio carries no such factor. A reader who
+finds $1.1614\times10^{-3}$ quoted as "the remainder" has found $a_e$, and the growth described here is the growth
+of twice that.
+
+**What a subtraction would add.** Approaching the corner from the quantised theory instead of declaring it, the same
+number appears as the finite residue of the vertex's ultraviolet divergence, and the residue is removed into the
+renormalised charge at a scale $\mu$. The classical limit commutes with that removal, because the removal is by a
+constant and the limit is a deletion of the loop that produced it. The corner's remainder is thus the same number
+seen from the other side of an operation it never performs.
+
 ## The Two Ends, in a Table
 
 | scale | $\alpha$ | $\alpha^{-1}$ | $\alpha/\pi$ | what fixes the number |

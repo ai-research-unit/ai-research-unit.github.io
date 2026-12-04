@@ -152,6 +152,43 @@ rate. The application is the polarimetry's, and the drift's measurement is the a
 its size is the anomaly's, $\alpha/\pi$, which is smaller than the corner's remainder $Z\alpha$. The article states
 the comparison because the spin's transport is not the corner's limiting error.
 
+## The Regulator and the Subtraction
+
+**The spin's expansion.** The spin's precession is computed in the same small-wavelength expansion as the orbital
+phase, with the same parameter $\varepsilon$. To leading order the spin's rotation is the field's, and the correction
+is the Thomas precession's, of order $\varepsilon$ relative.
+
+**The anomaly's place.** The magnetic moment's deviation from $g=2$ adds a precession rate proportional to $a_e$, and
+the addition is of order $\alpha$ relative to the leading precession. The corner carries the coefficient and the
+regulator does not touch it.
+
+**Nothing divergent to subtract.** The precession is finite and its only expansion is in $\varepsilon$. The
+subtraction the article has in mind is of the Thomas precession, which is a kinematic term removed by a choice of
+frame rather than a divergence removed by a counterterm.
+
+**The regulator's price.** The finite-$\varepsilon$ correction to the precession is of order $\varepsilon^{2}$ times
+$Z\alpha$, and it is the same price the orbital phase pays. The two ratios' coincidence is therefore a statement at
+leading order, and the corrections differ.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to $g\neq2$.** Setting $g=2+\alpha/\pi$ adds the anomalous precession, and the precession's rate
+becomes $(g/2)\omega_{\mathrm{orbit}}$ with the anomaly's share of order $\alpha$. The deformation is the one the
+measurement of $a_e$ exploits, and it leaves the coincidence at leading order intact because the anomaly is smaller
+than the coincidence's precision.
+
+**The deformation to a massless carrier.** A photon has no rest frame and no spin precession of this kind, so the
+coincidence is a statement about massive carriers only. The deformation to $m\to0$ removes the Thomas term with the
+rest frame, and the precession becomes purely the field's.
+
+**The branch with a strong field.** At fields of order $B_{\mathrm c}$ the precession's rate depends on the field
+nonlinearly and the corner's linear BMT equation fails. The branch is the strong-field one, and it is outside the
+corner by the same criterion that bounds the pair channel.
+
+**The branch not taken.** One could follow the spin's polarization vector exactly in the Dirac equation and read the
+precession from the spinor's phase. The branch gives the same rate at leading order and the Thomas term
+automatically, which is why the corpus's exact-solution articles can bypass the BMT construction.
+
 ## Checks
 
 1. The transport. The BMT equation.

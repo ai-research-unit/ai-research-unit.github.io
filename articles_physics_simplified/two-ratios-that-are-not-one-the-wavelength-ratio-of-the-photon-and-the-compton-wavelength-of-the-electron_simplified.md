@@ -62,6 +62,15 @@ The eikonal's error is a power of $\varepsilon$ with a coefficient that, for the
 
 The density supplies three lengths at different links: the field's wavelength (the eikonal's numerator), the potential's extent (its denominator), and the Compton wavelength (the mass's). The corner shortens the first against the second and holds the third. A reader who takes $\lambda_\gamma/\lambda_{m_e}\to0$ is shortening a different link of the same chain.
 
+## The Two Ratios
+
+| carrier | ratio | value in a $1$ cm field |
+|---|---|---|
+| photon, optical | $\lambda/(2\pi L)$ | $3.8\times10^{-5}$ |
+| electron, $1$ GeV | $\lambda_{m_e}/(2\pi L)\,c/(\gamma v)$ | $5.4\times10^{-17}$ |
+
+The two are never equal for a massive carrier: equality needs $\gamma v=c$, which the mass forbids. The ratio of the two ratios is the carrier's $\gamma$ in units of the mass.
+
 ## What the Article Does Not Claim
 
 - It does not claim the Compton ratio is irrelevant; it is the physics the corner keeps.

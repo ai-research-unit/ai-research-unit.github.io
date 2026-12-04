@@ -142,6 +142,62 @@ at $\varepsilon\ll1$: the two small parameters can trade. For a heavy nucleus at
 and the eikonal fails. The article states the trade because it is the region where the remainder's $Z\alpha$
 coefficient is not small.
 
+## The Diagram and the Cross Section
+
+**The diagram the eikonal exponentiates.** One-photon exchange in the Coulomb field, iterated: the ladder's sum is
+the exponential of the single exchange's phase. The exponentiation is exact for the $1/r$ potential because the
+successive exchanges do not obstruct one another at small wavelength.
+
+**The cross section's shape.** The squared amplitude gives $\mathrm d\sigma/\mathrm d\Omega$ equal to the Rutherford
+formula, with the phase cancelling from the modulus. The cross section is therefore the corner's, and it is exact in
+$Z\alpha$ at fixed $\varepsilon$.
+
+**The interference the phase produces.** In a two-path arrangement the phase difference $2\eta\ln(b_0/b)$ shifts the
+fringes, and the shift is measurable. The phase is therefore not a gauge artefact: it is the observable's argument,
+and the cross section alone would have hidden it.
+
+**What the diagrams cannot show.** No diagram of the corner produces a $\ln^{2}$ or a running coupling, because those
+require a loop's virtuality to run over decades. The corner's diagrams are ladders, and a ladder's sum is an
+exponential rather than a logarithm.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to a screened potential.** Replacing $1/r$ by a Yukawa potential breaks the exact exponentiation,
+because the successive exchanges then depend on the impact parameter's history. The deformation is physical for
+atomic scattering and it is the reason the corner's exactness is a property of the pure Coulomb field.
+
+**The deformation to include spin.** Adding the spin's coupling gives the BMT precession along the ray, which the
+next article prices. The addition is a phase of the same order and a different structure, and it multiplies the
+eikonal by a spin-dependent factor.
+
+**The deformation to include recoil.** Keeping the target's recoil makes the potential momentum-dependent and the
+exponentiation approximate. The deformation's first effect is of order $m_e/M$, which for a proton target is
+$5.4\times10^{-4}$, and it is larger than the corner's $\varepsilon^{2}$ error for atomic beams.
+
+**The branch not taken.** One could solve the Dirac equation exactly in the Coulomb field and read the phase from the
+exact solution. That branch gives the same phase at small wavelength and loses the exponentiated form, which is why
+the corner's derivation is the eikonal rather than the exact solution.
+
+**The phase's size.** With $\eta=Z\alpha/v$ and $b_0$ the eikonal's large-distance cutoff, the phase
+$\chi=2\eta\ln(b_0/b)$ is of order $Z\alpha$ times a logarithm, and the logarithm is large for small impact
+parameters. The phase is therefore not small even when $Z\alpha$ is, which is why it must be exponentiated.
+
+**The exponent's modulus.** $|e^{2i\chi}|=1$ for real $\eta$, so the phase changes no cross section and no
+probability. Its content is the interference it produces between paths, and that content is measurable in a
+two-slit arrangement and in the deflection of a wave packet.
+
+**The exactness's boundary.** The phase is exact in $Z\alpha$ and approximate in $\varepsilon$, and the two
+parameters are independent: a fast electron in a strong field has a large $Z\alpha$ and a small $\varepsilon$, and
+the eikonal's accuracy is then set by the second alone.
+
+**The eikonal's two approximations.** The straight-line trajectory assumes the deflection is small, and the
+stationary phase assumes the wavelength is small. The first fails at large $Z\alpha$ and small impact parameter, the
+second at long wavelength, and the phase's exactness in $Z\alpha$ survives the first failure because the Coulomb
+problem's straight-line approximation is integrable exactly.
+
+**The phase's measurement.** An electron biprism or a charged wire produces exactly this phase difference between
+two paths, and the fringes' displacement is the measured $\eta$. The measurement is the phase's experimental content,
+and it is why the article treats the phase as an observable and not as a calculational artefact.
 ## Checks
 
 1. The phase. $\chi(b)=2\eta\ln(b_0/b)$, $\eta=Z\alpha/v$; $\chi=2Z\alpha\ln(b_0/b)$ at $v\to c$.

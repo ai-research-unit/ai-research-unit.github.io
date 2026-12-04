@@ -53,6 +53,16 @@ The finite-size term is finite, physical and scheme-independent: an input like a
 
 The corner's chain has a slot for a length, and the slot is filled from outside. Replacing the proton by another hadron changes the radius and not the bookkeeping; filling the slot from within would require the proton's constituents, which is QCD and not this density. That is the precise sense in which the radius caps the corner's precision: not by making the corner's own expansion wrong, but by adding an uncertainty the expansion cannot reduce.
 
+## The Numbers
+
+| quantity | value | note |
+|---|---|---|
+| proton radius | $0.84$ fm | input, not output |
+| Bohr radius | $5.292\times10^{-11}$ m | point source |
+| muonic Bohr radius | $2.56\times10^{-13}$ m | $200$ times smaller |
+| corner's truncation | $(Z\alpha)^{2}=5.3\times10^{-5}$ | the ceiling |
+| truncation as an energy | $7.2\times10^{-4}$ eV | $0.17$ GHz |
+
 ## What the Article Does Not Claim
 
 - It does not compute the radius; lattice QCD does.

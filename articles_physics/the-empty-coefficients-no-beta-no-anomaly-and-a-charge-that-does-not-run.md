@@ -161,6 +161,40 @@ sense. The two corners' empty slots are therefore not the same slots, and a read
 table to corner 2 would get the $\beta$ entry wrong. That comparison is the reason the article is in this corner
 and not in the general one.
 
+## The Chain
+
+**Where each slot sits.** The $\beta$ function is the residue of the photon's self-energy at zero momentum; the
+anomalous dimension is the residue of the fermion's self-energy; a width is the imaginary part of a self-energy at a
+physical threshold. All three are properties of a loop, and the corner's single deletion removes all three at once.
+That economy is the reason the article states them together rather than one at a time.
+
+**The chain's shape.** A chain from the density to a running coupling runs density, self-energy, residue,
+renormalisation-group equation, coupling at the next scale. The corner's chain is density, tree amplitude, cross
+section: the second link of the first chain has no counterpart, and the third link is a constant.
+
+**What the deletion leaves standing.** The Ward identity $Z_1=Z_2$ survives at $h/2\pi\to0$ as an identity among
+the tree vertices, and it is why the corner has one charge and not two. The identity is a consequence of gauge
+invariance and not of the loop, so the corner keeps it while losing the anomalous dimensions it would otherwise
+relate.
+
+**The chain's one broken link.** The anomaly's coefficient is carried but not computed, because its triangle is
+closed by the antiparticle. The corner's chain therefore has four links and one of them — the anomaly's — is
+imported whole, which is the subject of the next section and of the anomaly's own article.
+
+**The empty slot as a measurement.** Each of the three zeros is measurable in the quantised theory and each measures
+something different: the running of $\alpha$ measures the photon's self-energy, the mass's anomalous dimension
+measures the fermion's, and a lifetime measures the imaginary part. The corner's three zeros are therefore three
+distinct predictions of nothing, and the corpus's running-of-the-charge article prices the first of them.
+
+**The one nonzero number in the same slot.** $a_e=\alpha/2\pi=1.1614\times10^{-3}$ sits in the vertex slot and is
+not zero, because the anomalous moment is a coefficient the corner carries rather than a divergence it lacks. The
+contrast between an empty slot and a carried number is the whole content of the corner's one-loop ledger.
+
+**Why the corner is not renormalisable in the technical sense.** A theory with no divergences has nothing to absorb,
+so the question of renormalisability does not arise; the corner is finite by deletion, not by subtraction. The
+phrase to avoid is that the corner is "trivially renormalisable": it is simply not a theory with a short-distance
+problem of the kind the word names.
+
 ## Checks
 
 1. The corner's beta. $\beta=0$; no bubble, no coefficient.

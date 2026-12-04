@@ -57,6 +57,20 @@ The eikonal's next order is a power of $\varepsilon$ whose coefficient is $Z\alp
 
 The phase's logarithm diverges as the integration range grows, so the phase is defined up to a constant. The constant cancels in the cross section, which is a modulus squared; the variation with $b$ is finite. In a plasma the infrared cutoff is the Debye length, and the corner's phase is the screened phase's limit. No counterterm is needed: a constant of phase is not physical.
 
+## The Phase
+
+| item | content |
+|---|---|
+| phase | $\chi=2\eta\ln(b_0/b)$ |
+| $\eta$ | $Z\alpha/v$ |
+| phase difference | $e^{2i\chi}=(b_0/b)^{4i\eta}$ |
+| modulus | $1$: no cross section changes |
+| deflection | $2Z\alpha/(mv^{2}b)$ |
+
+### 7. Exact in one parameter, approximate in another
+
+The phase is exact in $Z\alpha$ and approximate in $\varepsilon=\lambda/(2\pi L)$. A fast electron in a strong field has a large $Z\alpha$ and a small $\varepsilon$, and the eikonal's accuracy is then set by the second parameter alone.
+
 ## What the Article Does Not Claim
 
 - It does not claim the eikonal is exact; it is exact in $Z\alpha$ and approximate in $\varepsilon$.

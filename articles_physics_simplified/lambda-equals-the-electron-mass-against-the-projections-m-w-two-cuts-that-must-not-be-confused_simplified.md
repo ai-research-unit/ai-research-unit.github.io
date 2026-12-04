@@ -57,6 +57,18 @@ The corner needs $p\ll m_e\ll M_W$: the first inequality is the corner's validit
 
 A calculation that cuts at $M_W$ instead of $m_e$ produces a photon gas whose correction is of order one instead of of order $10^{-6}$ at room temperature. The symptom is the correction's size, and the size is the diagnosis.
 
+## The Two Cuts
+
+| cut | scale | light spectrum | sets |
+|---|---|---|---|
+| derivative cut | $\Lambda=m_e$ | $e$, $\gamma$ | the expansion's order |
+| projection at $m_e$ | $\mu=m_e$ | $e$, light fermions | this corner's coefficients |
+| projection at $M_W$ | $M_W=80.4$ GeV | quarks, leptons | the weak operators |
+
+### 7. Why the scales cannot be swapped
+
+$M_W/m_e=1.6\times10^{5}$ and $\ln(M_W/m_e)=12.0$, so a coefficient matched at the wrong scale is wrong by the logarithm times the anomalous dimension. The error is not a convention; it is a number.
+
 ## What the Article Does Not Claim
 
 - It does not claim the $W$'s cut is wrong; it is a different cut.

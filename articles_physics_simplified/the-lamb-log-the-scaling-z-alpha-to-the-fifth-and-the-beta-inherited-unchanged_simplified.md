@@ -67,6 +67,10 @@ The leading-logarithm approximation is the first term of a series in $\alpha\ln(
 
 The Dirac equation sums the relativistic structure exactly, so the fine structure has no logarithm: it is a $10$ GHz effect from $(Z\alpha)^{4}$, while the Lamb shift is a $1$ GHz effect from $\alpha(Z\alpha)^{4}\ln(1/\alpha)$. Their ratio is $1/(\alpha\ln(1/\alpha))$, which is the arithmetic of why the Lamb shift was harder to find than the fine structure.
 
+### 7. The power counted
+
+$(Z\alpha)^{5}$ is one power of $\alpha$ for the loop and four for the Coulomb wavefunction's normalisation and the energy's scale. For hydrogen the number is $\alpha^{5}m_ec^{2}$ times a coefficient of order $0.04$ after the logarithm, and the logarithm $\ln(1/\alpha^{2})=9.84$ is what makes the effect measurable at all.
+
 ## What the Article Does Not Claim
 
 - It does not derive the beta function; the running article does.

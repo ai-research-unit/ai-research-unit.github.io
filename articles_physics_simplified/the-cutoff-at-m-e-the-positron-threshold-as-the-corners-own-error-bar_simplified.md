@@ -49,6 +49,23 @@ The matching is one loop, so the coefficients are known to $\alpha/\pi=2.3\times
 
 At $p\sim\Lambda$ the expansion parameter is one, the contact series diverges, and the four-component theory must be used. The corner is an effective theory with a threshold, not a fundamental one, and the boundary is sharp because the cutoff is a threshold: the error is a power of $p/\Lambda$, not a logarithm.
 
+## The Cutoff in Three Units
+
+| reading | value |
+|---|---|
+| energy | $m_ec^{2}=0.511$ MeV |
+| momentum | $m_ec=1.29\times10^{13}\ \mathrm{m^{-1}}$ times $h/2\pi$ |
+| length | $\lambda_{m_e}=2.426\times10^{-12}$ m |
+| error bar | $(p/m_e)^{2}$ uniformly |
+
+### 7. One scale, two corners
+
+Corner 5's derivative cut uses the same $\Lambda=m_e$ and keeps the electron dynamical below it; this corner deletes the antiparticle's branch and keeps the electron non-relativistic. The error bars are equal numerically and different in kind.
+
+### 8. What the drawings show
+
+Every diagram with internal momenta below $m_ec$ survives; every diagram needing a virtual pair above it is replaced by a contact vertex. The cutoff is therefore visible in the diagram set as an absence, and the absence is exact rather than approximate.
+
 ## What the Article Does Not Claim
 
 - It does not confuse this cutoff with corner 5's derivative cut; both sit at $m_e$ and are different cuts.

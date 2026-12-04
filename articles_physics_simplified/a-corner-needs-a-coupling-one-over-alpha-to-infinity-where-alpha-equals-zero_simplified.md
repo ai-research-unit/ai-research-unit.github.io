@@ -1,0 +1,78 @@
+# __A Corner Needs a Coupling: $1/\alpha\to\infty$ Where $\alpha=0$__
+
+----> <a href="../articles_physics/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The strong-coupling corner is reached by making a coupling large; here all five are zero and $1/0$ is not a limit. The corner is absent from the definition rather than empty of content, giving the corpus three verdicts on one corner: void in its first form above $M_{\mathrm{VR}}$, full in the strong sector, undefinable here.
+
+$$
+\boxed{\;\alpha\to\infty\ \Longrightarrow\ \frac1\alpha\to0;\qquad
+\alpha\equiv0\ \Longrightarrow\ \frac10\ \text{is not a limit}.\;}
+$$
+
+## The Load-Bearing Ideas
+
+### 1. Two endpoints, two kinds of object
+
+$\alpha=0$ is a theory — the free one. $\alpha=\infty$ is a corner, where the perturbative series fails. The layer
+sits exactly at the first endpoint and calls it home.
+
+### 2. No path, no limit
+
+Approaching $\alpha=\infty$ needs a path in coupling space, and the path is the renormalisation group. The layer's
+$\beta=0$ exactly, so the coupling does not move: the endpoint is occupied, not approached.
+
+### 3. $1/0$ is undefined
+
+Along $\alpha\to0^{+}$ the expression $1/\alpha\to+\infty$ for every path. At $\alpha\equiv0$ there is no path and no
+value. A formal expression with a zero denominator is not a coordinate.
+
+### 4. The slot's three subjects agree
+
+| subject | at $\alpha=0$ |
+|---|---|
+| the promotion | a gauge field coupling to nothing |
+| the anomaly | no triangle, so coefficient zero by absence |
+| the axioms | $\alpha=0$ is definitional and cannot be made large |
+
+The promotion survives as an invariance without a vertex; the anomaly is zero because the diagram does not exist.
+
+### 5. The three verdicts
+
+| category | $\alpha$ | $1/\alpha$ | verdict |
+|---|---|---|---|
+| primordial phase above $M_{\mathrm{VR}}$ | running | not reached | void |
+| strong sector | $0.1181$ at $M_Z$ | $8.47$ | full |
+| this layer | $0$ | undefined | undefinable |
+
+Three categories, three verdicts on one corner.
+
+### 6. Why it is the fifth corner
+
+The four coordinates $\hbar$, $v/c$, $\varepsilon$, $1/N$ are all ratios the layer can form. $1/\alpha$ is not.
+That is why the layer counts four corners and not five, seen from the coupling side.
+
+## What the Article Does Not Claim
+
+- It does not claim the free theory is at strong coupling; it is at the other endpoint.
+- It does not claim the anomaly vanishes by cancellation; there is no triangle.
+- It does not claim $1/0=\infty$; it is undefined.
+- It does not claim the strong sector's corner is unreachable; there it is a regime.
+
+## Five-Sentence Summary
+
+1. The strong-coupling corner is the endpoint $\alpha=\infty$ of a one-parameter family.
+2. The free layer sits at $\alpha=0$, definitionally, with $\beta=0$ so no path connects the endpoints.
+3. At $\alpha\equiv0$ the expression $1/\alpha$ is undefined, not infinite.
+4. So the corner is absent from the definition rather than empty of content.
+5. The corpus therefore holds three verdicts: void, full, undefinable.
+
+## One-Sentence Version
+
+With every coupling identically zero, $1/\alpha$ has no path and no value, so the strong-coupling corner is not empty in the free layer but absent from its definition.
+
+## What This Simplification Omits
+
+- The conventions preamble, the promotion-anomaly-axioms development, the coupling-space section, the origin section, the full neighbouring-categories discussion, the six checks, the notation table and the further reading.
+
+Kept: the two endpoints; the missing path; the undefined ratio; the three subjects' agreement; the verdicts table; the corner count.

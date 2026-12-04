@@ -61,6 +61,15 @@ There is one heavy scale, so there is one matching at $\mu=m_e$ and no renormali
 
 Each coefficient is a moment of the position smearing that the deleted branch would have supplied: $c_D$'s Darwin contact is the smearing sampling the potential at the origin, $c_S$'s correction is its spin–orbit moment, and $c_F$'s is its magnetic moment. The corner cannot compute the moments from its own dynamics; it inherits them as numbers.
 
+## The Four Coefficients
+
+| coefficient | source | value at one loop |
+|---|---|---|
+| $c_F$ | vertex, antiparticle's branch | $1+\alpha/2\pi$ |
+| $c_D$ | Darwin, pair creation | $1+\mathcal O(\alpha\ln)$ |
+| $c_S$ | spin–orbit, pair creation | $1+\mathcal O(\alpha\ln)$ |
+| contact | annihilation channel | $\sim e^{2}/m_e^{2}$ |
+
 ## What the Article Does Not Claim
 
 - It does not derive Foldy–Wouthuysen; the Pauli article does.

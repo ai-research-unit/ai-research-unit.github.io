@@ -40,11 +40,29 @@ The bubble's coefficient is negative: screening makes the effective charge large
 
 ### 5. The remainder
 
-$990$ against $1057.5$ MHz leaves $67.5$ MHz, $6.4$ per cent of the total: the one-loop non-logarithmic pieces, the two-loop terms, the recoil and the finite proton size. That is what a bookkeeping which keeps two terms is entitled to miss.
+$990$ against $1057.5$ MHz leaves $67.5$ MHz, $6.4$ per cent of the total: the one-loop non-logarithmic pieces, the two-loop terms, the recoil and the finite proton size. That is what a bookkeeping which keeps two terms is entitled to miss. The $1040$ MHz sometimes quoted as the total is a different split of the same diagrams, $1067-27$, with a self-energy value $50$ MHz above the $1017$ used here; the measured $1057.5$ MHz is the same in both splits.
 
 ### 6. Finite after subtraction
 
 The vertex and self-energy divergences are absorbed by $Z_1$, $Z_2$ and $\delta m$, the bubble's by $Z_3$, and the Ward identity makes the combination finite. The infrared divergences cancel against bremsstrahlung for an inclusive energy difference. The scale $\mu$ moves pieces between the two terms without moving the sum — which is why the two pieces can be quoted separately and the total still called physical.
+
+## The Numbers in One Table
+
+| term | value | sign's reason |
+|---|---|---|
+| Uehling bubble | $-27$ MHz | screening weakens binding |
+| vertex and self-energy | $+1017$ MHz | logarithm strengthens |
+| two-term total | $+990$ MHz | the larger term decides |
+| measured | $+1057.5$ MHz | — |
+| remainder | $+67.5$ MHz | higher orders, recoil, size |
+
+### 7. Why the sign is the logarithm's
+
+The bubble's screening lowers the effective charge inside a Compton wavelength and loosens the $s$-state; the vertex's logarithm raises the coupling and tightens it. The logarithm is larger than the constant the bubble carries, so the total is positive and the $2S$ level lies above the $2P_{1/2}$. Neither term alone is the answer, and the sign is not a convention.
+
+### 8. What the two terms do not include
+
+The $67.5$ MHz remainder contains the non-logarithmic parts of the same diagrams, the two-loop terms of order $\alpha^{2}$, the recoil and the proton's finite size. A bookkeeping of two terms is entitled to miss all four, and the article prices them rather than hiding them.
 
 ## What the Article Does Not Claim
 

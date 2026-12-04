@@ -54,6 +54,22 @@ Replace the point by a distribution of radius $R$: the self-force becomes an int
 
 A quantised point charge would have both the runaway and the quantum. The Landau–Lifshitz order reduction is a prescription that selects the physical branch; it does not remove the pathology.
 
+### 7. The chain and its cut
+
+Density, Liénard–Wiechert field, self-force, equation of motion, trajectory: the chain is closed and classical throughout. The point-charge idealisation fails at $\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m, so the chain holds for distances large against that and fields small against $B_{\mathrm c}$ — and inside those bounds $h$ never appears.
+
+### 8. The subtraction is of the mass
+
+The electromagnetic mass diverges as $e^{2}/(rc^{2})$, and the observed mass is bare plus that piece: a classical subtraction, predating the quantum theory, with the same finite residue. The regulator is either an extended charge (with a light-crossing acausality) or order reduction (with a small violation of the exact solutions); neither is a quantum. Both pathologies scale with $\tau_{0}=6.27\times10^{-24}$ s, which $h$ does not enter.
+
+| quantity | value |
+|---|---|
+| $\tau_{0}$ | $6.27\times10^{-24}$ s |
+| light-crossing of $r_e$ | $r_e/c=9.4\times10^{-24}$ s |
+| order of the self-force | $e^{2}$, no $h/2\pi$ |
+| cure | extended charge or order reduction |
+| cure's status | regularisation, not quantisation |
+
 ## What the Article Does Not Claim
 
 - It does not derive the Liénard–Wiechert field; the radiation article does.

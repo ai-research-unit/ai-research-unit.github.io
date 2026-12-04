@@ -9,7 +9,7 @@ $$
 \boxed{\;
 \frac{p}{\Lambda}\to0\ \text{then}\ \frac{h}{2\pi}\to0:\ \ a_e=\frac{\alpha}{2\pi},\ \partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F\tilde F
 \qquad\text{against}\qquad
-\frac{h}{2\pi}\to0\ \text{then}\ \frac{p}{\Lambda}\to0:\ \ a_e=0,\ \ 0
+\frac{h}{2\pi}\to0\ \text{then}\ \frac{p}{\Lambda}\to0:\ \ a_e=0,\ \text{no anomaly}
 \;}
 $$
 
@@ -30,7 +30,7 @@ If the derivative cut is first, the coefficients are matched while the loop is p
 | $a_e$ | $\alpha/2\pi=1.1614\times10^{-3}$ | $0$ |
 | anomaly's coefficient | $e^{2}/4\pi^{2}=\alpha/\pi$ | $0$, or $e^{2}/4\pi^{2}+c_{\mathrm{reg}}$ with a regulated loop |
 | coefficients | matched | nothing to match |
-| symmetry | protected | broken at the cutoff |
+| symmetry | protected | broken at the cutoff, if a loop is regulated first |
 
 The spurious coefficient is not small: it is order one times $\alpha/\pi$, a first-order error and not a correction.
 
@@ -45,6 +45,25 @@ The matching at $\Lambda$ fixes the coefficients by comparing the two theories' 
 ### 6. The diagnosis
 
 A calculation with a spurious $F\tilde F$ term is diagnosed by the coefficient's dependence on the cutoff's details. The symptom is the cutoff dependence, and the diagnosis is the order's test.
+
+## The Order's Consequences
+
+| order | vertex coefficient | anomaly | $c_F$ |
+|---|---|---|---|
+| derivative cut first | $\alpha/2\pi$ | $e^{2}/4\pi^{2}$ | $1+\alpha/2\pi$ |
+| loop cut first | $0$ | $0$ | $1$ |
+
+### 7. Where the numbers live
+
+The anomalous coefficients live in the full amplitude, so they must be read in the matching—before the loop is removed. Once the loop is off, no later step can restore them, and the truncated theory is classical in every coefficient.
+
+### 8. Why this is a claim and not a convention
+
+Two orders give two different coefficient lists, and only one of them reproduces the measured $a_e$ and the measured anomaly. The order is therefore fixed by data, which is what makes the statement a claim about the density rather than a bookkeeping preference.
+
+### 9. The regulator's placement
+
+Inserting a regulator between the cuts restores the anomaly and adds the regulator's own coefficient; the order's protection is a statement about where the regulator sits, not about whether one exists. A Pauli–Villars regulator placed after the derivative cut cannot undo the loop's deletion.
 
 ## What the Article Does Not Claim
 

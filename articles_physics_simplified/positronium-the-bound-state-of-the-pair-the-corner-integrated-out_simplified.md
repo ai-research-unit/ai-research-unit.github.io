@@ -57,6 +57,17 @@ Positronium is where the corner's subtraction ends. It can subtract the antipart
 
 The corner supplies the Coulomb binding against which the relativistic and radiative corrections are measured, and its coefficients $c_F$, $c_D$, $c_S$ supply the fine structure. That is a genuine role — the $6.8$ eV is the leading term of the expansion — and it is the only role. The annihilation rates test the four-component theory, and the corner contributes nothing to them.
 
+## The Numbers
+
+| quantity | value |
+|---|---|
+| reduced mass | $m_e/2$ |
+| binding | $\alpha^{2}m_ec^{2}/4=6.8$ eV |
+| size | $2a_0=1.058\times10^{-10}$ m |
+| correction's order | $(Z\alpha)^{2}=5.3\times10^{-5}$ |
+| para lifetime | $1.25\times10^{-10}$ s (not the corner's) |
+| ortho lifetime | $1.4\times10^{-7}$ s (not the corner's) |
+
 ## What the Article Does Not Claim
 
 - It does not claim the corner computes positronium; it computes its energy's leading terms.

@@ -1,0 +1,183 @@
+# __Four Corners on Four Coordinates: The Only Category Without a Composite__
+
+----> <a href="../articles_physics_simplified/four-corners-on-four-coordinates-the-only-category-without-a-composite_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** Every approximation category in the corpus counts its corners on coordinates and finds one more
+corner than coordinates. The extra one is a composite: two limits that do not commute, taken together. The free layer
+counts four corners on four coordinates. Is that a coincidence of its content, or a consequence of its structure?
+
+**The claim.** SM: seven corners on six coordinates. QED: five on four. QCD: six on five. This layer: four on four.
+The excess is one wherever an acceleration exists. The price of this layer's arithmetic is that it cannot exhibit the
+order-dependence every coordinate-based category uses to justify its extra corner.
+
+**The answer.**
+
+$$
+\boxed{\;7-6=1,\qquad 5-4=1,\qquad 6-5=1,\qquad 4-4=0;\qquad
+\text{the excess is the Thomas composite, and it needs}\ \mathbf a\neq0.\;}
+$$
+
+**The four parts.** (1) The corner set is $\{\hbar,\ v/c,\ \varepsilon,\ 1/N\}$, four coordinates and four
+corners. (2) The terms they delete are, in order, the vacuum energy, $p^{4}/8m^{3}$, the packet's diffraction and
+the quantum potential. (3) The numbers they print are $0$, $v^{2}/4$, $6.1\times10^{-12}$ and $0.333$. (4) What the
+layer refuses is a composite: with no acceleration the two limits of any pair commute, so the pair is an
+intersection.
+
+**Standing.** The four corners are the subjects of the articles in groups one to four; the Thomas composite is
+[the Thomas article](../articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html)'s.
+The other categories' counts are the display's, quoted for comparison. This article is the arithmetic of the set.
+
+## Origin of the Model
+
+The four coordinates are the four ways the layer can be scaled, and each has a corner attached.
+
+**The list.**
+
+| corner | coordinate | deleted or corrected term | number printed |
+|---|---|---|---|
+| classical limit | $\hbar$ | the vacuum energy, a constant | $0$ |
+| non-relativistic | $v/c$ | $p^{4}/8m^{3}$ | $v^{2}/4$ |
+| short wavelength | $\varepsilon$ | the packet's diffraction | $6.1\times10^{-12}$ |
+| mean field | $1/N$ | the quantum potential $\mathcal Q$ | $0.333$ |
+
+**What a coordinate is.** A parameter that can be varied while the content is held fixed: $\hbar$ in the density,
+$v$ in the solution, $\lambda_m/L$ in the apparatus, $N$ in the colour label. Each is a knob the layer does not
+have, which is why each is a corner and not a parameter.
+
+**Why four.** The layering has four independent scales: action, speed, length and multiplicity. The fifth candidate,
+a coupling, is zero and so has no corner of its own — that is [the strong-coupling
+article](../articles_physics/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero.html)'s
+subject.
+
+**The pairing.** Four coordinates give six pairs. A composite corner would be one of the six. The layer has none,
+and the next two sections say why.
+
+## The Informational Sector: Composition, Entanglement and Entropy
+
+The count is an informational statement: each corner's distance is a number, and the numbers do not multiply into a
+fifth.
+
+**The distances.** $\hbar\to0$ gives $0$; $v/c\to0$ gives $v^{2}/4$; $\varepsilon\to0$ gives
+$6.1\times10^{-12}$; $1/N\to0$ gives $0.333$. Four numbers, four corners.
+
+**The composites that would exist.** The Thomas composite is the pair $(v/c,\ \text{acceleration})$. In the display
+the acceleration is supplied by a force, and the pair does not commute. Here the second coordinate is absent, so the
+pair is one corner and not two.
+
+**Why no fifth number.** A composite prints a number of its own — the $\tfrac12$ of Thomas, the $\ln$ of a double
+logarithm. The layer's numbers are the four above, and there is no fifth because no pair of them fails to commute.
+The absence is visible in the budget: four entries, and no product.
+
+**The informational reading.** The layer's corners are independent, so their information is additive: four numbers,
+four statements, no correlation. A category with a composite has a correlated pair, and its information is not the
+sum of its coordinates' contributions. That is the informational form of the excess.
+
+## Neighbouring Objects
+
+The neighbouring objects are the other categories, and the table is the comparison.
+
+**The display.** Seven corners on six coordinates. The six are the display's own coordinates, counted in its
+approximation note; the seventh is the composite of the non-relativistic corner with the acceleration of a charged
+carrier. The composite prints $(Z\alpha)^{2}$, the number [the corner-with-no-number
+article](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html)
+compares with $v^{2}/4$.
+
+**Electrodynamics.** Five on four. The composite is the same Thomas structure, with the acceleration supplied by the
+Coulomb field.
+
+**The strong sector.** Six on five. The composite is the non-relativistic corner with the acceleration of a confined
+carrier, and it prints $v^{2}$ of a bound state.
+
+**The layer.** Four on four. No composite, and the reason is structural: of the fifty-three vertices, every one was
+a candidate for producing an acceleration, and the ray deleted all of them.
+
+**The lesson.** The excess is not a property of the counting; it is a property of the dynamics. A category with a
+force has an acceleration, an acceleration has a frame change, and a frame change has an ordering. A category
+without a force has none of the three.
+
+## The Density and the Action from the Force
+
+The density is where each corner's deleted term lives, and the four terms have four different characters.
+
+**The four deletions.** The action corner's term is the constant $\tfrac12\mathrm{Tr}\ln G^{-1}$; the speed
+corner's is $p^{4}/8m^{3}$; the length corner's is the packet's diffraction, of order $\varepsilon$; the
+multiplicity corner's is the quantum potential $\mathcal Q$. Four terms, four coefficients.
+
+**The coefficients' origin.** The constant comes from the Gaussian integration and carries no parameter.
+The $p^{4}/8m^{3}$ comes from expanding $\sqrt{p^{2}+m^{2}}$ and carries $1/m^{3}$. The diffraction comes from the
+packet's width and carries $\lambda_m/L$. The quantum potential comes from the polar form and carries
+$\hbar^{2}/2m$.
+
+**What each is a function of.** The constant is a function of nothing; $p^{4}$ of the momentum; the diffraction of
+the aperture; $\mathcal Q$ of the density's curvature. Only the last is a function of the field, which is why only
+the last is a term of the density in the strict sense — the other three are corrections to a determinant, a
+dispersion relation and an apparatus.
+
+**The action's role.** The variation of $\int\mathcal L_{\mathrm{free}}$ gives the free equations, and none of the
+four deletions changes that variation. That is why the four corners can be taken without changing the theory.
+
+**What the corner refuses.** A deletion that changes the equation of motion. A force term would; the ray and the
+census removed every force term. The four corners are corners of the description and not of the dynamics, and that
+is the sharpest statement the density can make about them.
+
+## The Particular Cases
+
+The four corners are the cases, and each is a coordinate with a deletion.
+
+**The action.** $\hbar\to0$ deletes a constant. It is the only corner whose deletion does not appear in any
+observable, which is why its number is $0$ and not a small quantity.
+
+**The speed.** $v/c\to0$ deletes the tower's tail. Its number is the coordinate squared over four, with no
+coefficient from the layer.
+
+**The length.** $\varepsilon\to0$ deletes the packet's diffraction. Its number is $6.1\times10^{-12}$ for the
+electron at one centimetre, and it is undefined for the nine massless vectors.
+
+**The multiplicity.** $1/N\to0$ deletes the quantum potential and nothing else. Its number is $0.333$, a ratio of
+integers.
+
+**The absent fifth.** A composite of any two of the four would be a fifth case, and there is none. The article's
+title is the statement of that absence, and its content is the reason: the four coordinates are independent because
+the layer has no force to correlate them.
+
+## Checks
+
+1. The display's excess. $7-6=1$.
+2. Electrodynamics' excess. $5-4=1$.
+3. The strong sector's excess. $6-5=1$.
+4. This layer's excess. $4-4=0$.
+5. The pairs. Four coordinates give $\binom{4}{2}=6$ pairs, and none is a composite.
+6. The numbers. $0$, $v^{2}/4$, $6.1\times10^{-12}$, $0.333$: four entries and no fifth.
+
+## Summary
+
+The free layer counts four corners on four coordinates: action, speed, length and multiplicity. Each has a
+coordinate, a deleted term and a number.
+
+The other categories count one more corner than coordinates, and the excess is the Thomas composite, which needs an
+acceleration. The free layer has no acceleration, so its pairs commute and its composite degenerates to an
+intersection.
+
+That is the price of the arithmetic: the layer cannot exhibit the order-dependence that every coordinate-based
+category uses to justify its extra corner.
+
+## Summary of Notation
+
+| symbol | meaning |
+|---|---|
+| $\hbar$ | the action |
+| $v/c$ | the speed |
+| $\varepsilon$ | $\lambda_m/(2\pi L)$, the length |
+| $1/N$ | the multiplicity's reciprocal |
+| $\mathbf a$ | the acceleration, zero here |
+
+## Further Reading
+
+- [Why There Is No Thomas Half: A Composite Corner Needs an Acceleration](../articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html). The composite's vanishing.
+- [The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves](../articles_physics/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves.html). The action corner.
+- [The Corner With No Theory-Side Number: $v^{2}/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). The speed corner.
+- [Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html). The length corner.
+- [The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$](../articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html). The multiplicity corner.

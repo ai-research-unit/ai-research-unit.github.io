@@ -142,6 +142,57 @@ different system with a different character. The difference is visible in the eq
 elliptic) and in the identity that fails (continuity). That is the article's structural point, and it is the reason
 the double limit is a corner and not an approximation.
 
+## The Regulator and the Subtraction
+
+**Nothing to subtract.** The corner's field equations are finite, and the double limit introduces no divergence. The
+regulator the corner needs is not an ultraviolet one but a kinematic one: the expansion in $v/c$ is the regulator,
+and its order is the accuracy.
+
+**The expansion as a regulator's role.** Keeping terms through $1/c^{2}$ and discarding the rest truncates the
+retardation's series, and the truncation is what makes the equations elliptic. An elliptic equation has no
+characteristic speed and therefore no signal speed, and that is the infinite speed read as a property of the
+truncation.
+
+**What a subtraction would be.** The displacement current's absence can be repaired by adding it back, and the repair
+is not a subtraction but a restoration: it returns the hyperbolic equation and its signal speed $c$. The distinction
+matters because the corner's defect is a missing term and not a divergent coefficient.
+
+**The regulator's price.** A quasi-static problem with a time scale longer than the light-crossing time is described
+accurately, and the error is the ratio of the two time scales. The price is therefore small for circuits and
+unbounded for antennas, and the article's applications are the small-ratio ones.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation that restores Maxwell.** Adding $\epsilon_0\partial_t\mathbf E$ to Ampère's law restores the
+hyperbolic system, and the restoration is a single term in one equation. The deformation is the corpus's Maxwell
+theory, and the corner's absence is the difference between two equations that differ by one derivative.
+
+**The deformation to Galilean invariance.** The corner's equations are Galilean invariant, and Maxwell's are not: the
+restoration of the displacement current breaks the Galilean symmetry and requires the Lorentz group. The corner's
+symmetry and its elliptic character are the same fact, and the article's title names the equation that the fact
+changes.
+
+**The branch with an aether.** One could keep the displacement current and keep a preferred frame, which gives an
+aether theory with a signal speed defined relative to the frame. The branch is historically the first repair and it is
+not the corpus's, which takes the Lorentz-invariant one.
+
+**The branch not taken.** One could impose the continuity equation as an independent constraint and keep Ampère's law
+without the displacement current. The result is a theory of steady currents only, and its constraint is the corner's
+continuity equation stated as an axiom rather than derived as a contradiction.
+
+**The elliptic system's data.** Poisson's equation needs a boundary condition on a closed surface and no initial
+condition on the field, so the field at a time is fixed by the sources at that same time. The absence of an initial
+condition is the infinite speed stated as a boundary-value problem's structure.
+
+**The continuity equation's role.** With the displacement current absent, the divergence of Ampère's law forces
+$\nabla\cdot\mathbf j=0$, so a time-dependent charge density is inconsistent with the field equations. The
+inconsistency is not a small error: it removes the charging of a capacitor from the theory, which the applications
+section states as a circuit failure.
+
+**The quasi-static regime's width.** The corner is accurate for a system whose light-crossing time is short compared
+with its dynamical time, and the ratio is the radiation's small parameter. Circuits at $10^{8}$ Hz have a ratio of
+order $10^{-3}$ at a metre's scale, which is why the corner's circuit laws are accurate and its antenna is absent.
+
 ## Checks
 
 1. The electronstatic equation. $\nabla\!\cdot\!\mathbf E=\rho/\epsilon_0$.

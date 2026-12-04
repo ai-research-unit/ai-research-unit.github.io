@@ -58,6 +58,19 @@ A quasi-static problem with slow time dependence has $\partial_t\rho\neq0$ and n
 
 The corner's field sector is not Maxwell's with a small correction; it is a different system with a different character. The difference is visible in the equation's type and in the identity that fails, and that is why the double limit is a corner and not an approximation.
 
+## What Changes
+
+| equation | corner's form | consequence |
+|---|---|---|
+| Gauss | $\nabla\cdot\mathbf E=\rho/\epsilon_0$ | unchanged |
+| Ampère | $\nabla\times\mathbf B=\mu_0\mathbf j$ | no displacement current |
+| continuity | $\nabla\cdot\mathbf j=0$ | steady currents only |
+| wave equation | Poisson's | no signal speed |
+
+### 7. The infinite speed's structure
+
+An elliptic equation needs a boundary condition and no initial condition, so the field at a time is fixed by the sources at that same time. The absence of an initial condition is the infinite speed stated as a boundary-value problem's structure, not as a large number.
+
 ## What the Article Does Not Claim
 
 - It does not claim the corner is inconsistent; the inconsistency appears only when $\partial_t\rho\neq0$.

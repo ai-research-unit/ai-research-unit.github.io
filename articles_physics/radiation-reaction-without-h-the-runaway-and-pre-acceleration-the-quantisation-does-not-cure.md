@@ -107,6 +107,63 @@ ALD equation, with the runaway, for motions slow compared with $mc^{2}/h$ but fa
 There is no window in which the quantum has removed the third derivative and the classical limit has not restored
 it.
 
+## The Chain
+
+**The chain's links.** Density, Liénard–Wiechert field, self-force, equation of motion, trajectory. Every link is a
+classical object, and the chain is closed: given the charge's past trajectory the field is fixed, and given the field
+the force is fixed.
+
+**The expansion that makes it a chain at all.** The self-force is computed by expanding the retarded field about the
+charge's own position, and the expansion parameter is the ratio of the charge's size to the distance at which the
+field is evaluated. For a point charge the ratio is zero and the expansion is asymptotic, which is why the series
+must be truncated at a fixed order and why the truncation leaves the third derivative.
+
+**Where the chain is cut by the quantum.** The point-charge idealisation fails at the Compton wavelength
+$\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m, where the charge's position is no longer defined to better than its
+own spread. The chain is therefore valid for distances large compared with that length and for fields small compared
+with $B_{\mathrm c}$, and inside those bounds $h$ never appears.
+
+**What the chain produces at its end.** The radiation-reaction force, the radiated power and the trajectory's
+correction. Each is of order $e^{2}$, each is a classical functional of the trajectory, and none is changed by
+quantisation except through the width and the form factor the quantised theory attaches to the charge.
+
+## The Regulator and the Subtraction
+
+**The divergence that is subtracted.** The electromagnetic mass of a point charge diverges as $e^{2}/(r c^{2})$ as
+the radius $r\to0$, and the observed mass is the sum of a bare mass and that divergent piece. The subtraction is
+classical, it predates the quantum theory, and it is the same subtraction the quantised theory performs with a
+different regulator.
+
+**What the subtraction leaves.** A finite, cutoff-independent equation of motion — the Abraham–Lorentz–Dirac
+equation — plus a remainder of order $r$ that vanishes only in the point limit. The subtraction is therefore exact
+in the limit and approximate at every finite radius, which is the opposite of the usual renormalisation pattern.
+
+**The regulator's choice.** An extended charge of radius $r$ regulates the self-force and removes the runaway, at
+the price of a rigid body's own degrees of freedom and of an acausality at the light-crossing time $r/c$. A point
+charge with order reduction regulates the equation instead, at the price of a small violation of the exact
+equation's solutions. Neither regulator is a quantum.
+
+**Why no quantum regulator is needed.** The divergence is in the mass, and the mass is an input in both theories.
+Quantisation changes the spectrum of the field but not the short-distance behaviour of the charge's own field, so the
+subtraction is the same subtraction with the same finite residue, and the runaway survives it.
+
+## The Diagram and the Cross Section
+
+**No diagram, and that is the point.** The radiation reaction is not a cross section and has no diagram: it is the
+back-reaction of the charge's own field, computed without a loop being drawn. The corner's treatment is therefore
+the one place in the corpus where an $\mathcal O(e^{2})$ effect is computed with no fermion line closed and no photon
+propagator cut.
+
+**The cross section it is not.** Single-photon emission by a classical current is the classical limit of
+bremsstrahlung, and the corner computes its spectrum exactly as the Fourier transform of the current. The reaction
+is the same process read as a force on the emitter rather than as a rate of photons, and the two readings agree in
+the classical limit by energy conservation.
+
+**The comparison with the loop.** A one-loop diagram and the self-force are both order $e^{2}$ and both are
+corrections to the charge's motion, and they are different objects: the loop's correction is to the coupling and to
+the moment, the self-force's is to the trajectory. The corner has the second and not the first, and it is the
+sharpest available contrast between a quantisation and a regularisation.
+
 ## Neighbouring Objects, Deformations and Branches Not Taken
 
 The nearest neighbour is the radiation article, which derives the Liénard–Wiechert field and states the radiated
@@ -126,6 +183,23 @@ the pair channel opens; the quantum supplies the value of $R$ and not the mechan
 Regularisation removes the short-distance structure and changes the equation's order. The ALD pathology is a
 short-distance artefact, so it is removed by the second and not by the first. A theory that quantised a point
 charge without regularising it would have both the runaway and the quantum.
+
+**The two pathologies, in one number.** Both the runaway and the pre-acceleration grow with $\tau_{0}$, and
+$\tau_{0}=6.27\times10^{-24}$ s is fixed by $e$, $m_e$ and $c$ alone. A smaller charge or a larger mass shrinks
+both, and no value of $h/2\pi$ touches either; the pathologies are therefore properties of the classical
+electromagnetic mass and not of the classical limit's accuracy.
+
+**What the corner refuses.** It refuses an exact point-charge dynamics: the ALD equation has no well-posed
+initial-value problem, and the corner cannot supply one, because the missing physics sits at a length it has deleted.
+The refusal is the corner's boundary stated as a differential equation.
+
+**The force's scaling with $e$.** The reaction force is $\tau_{0}$ times the derivative of the Lorentz force, so it is
+order $e^{3}$ in the charge's field and order $e^{2}$ once the field's own $e$ is factored into the acceleration.
+That is why it is a classical one-loop analogue: $e^{2}$ with no closed line.
+
+**The corner's exact statement.** Within the corner, the radiated power is the Liénard formula exactly, and the
+reaction is its trajectory-level consequence. The formula is unmodified by the quantisation; what the quantisation
+modifies is the charge's own width and the high-frequency end of the spectrum, both at the Compton scale.
 
 ## Checks
 

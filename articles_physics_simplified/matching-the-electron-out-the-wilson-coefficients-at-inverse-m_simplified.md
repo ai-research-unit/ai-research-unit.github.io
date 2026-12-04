@@ -65,6 +65,10 @@ Each is the coefficients' dimension written as a suppression, and each carries t
 
 The coefficients' $1/m_e^{4}$ and the remainder's $(p/m_e)^{4}$ are the same statement seen from the two sides of the matching: the first is the coefficient's dimension, the second is the truncation's size. The article states the identity because the corner's error bar is the coefficient's dimension.
 
+### 8. What is matched, and where
+
+The full theory's four-point functions at momentum $\Lambda=m_e$ are equated to the effective theory's, operator by operator. The matching is done in the full theory—loop present—and the derivative expansion is applied to the result, which is why the coefficients carry loop numbers.
+
 ## What the Article Does Not Claim
 
 - It does not compute the box; the next article reduces it to one vertex.

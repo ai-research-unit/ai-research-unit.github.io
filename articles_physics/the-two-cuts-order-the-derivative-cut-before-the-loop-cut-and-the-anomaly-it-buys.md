@@ -132,8 +132,9 @@ momenta of order $\Lambda$. The matching's subtraction is the coefficients' defi
 derivative cut by construction.
 
 **The effective theory's anomaly.** The effective theory's anomaly is the matched one, and its coefficient is the
-full theory's. The article's claim is that the order is what makes the two coincide, and the reverse order is what
-makes them differ by the regulator's term.
+full theory's. The article's claim is that the order is what makes the two coincide, the reverse order is what
+leaves the coefficient at zero, and a regulated loop taken before the cut is what makes them differ by the
+regulator's term.
 
 **The check.** The effective theory's anomaly's coefficient equals the full theory's, and the equality is the check
 that the order was right. A non-zero $c_{\mathrm{reg}}$ in the check is the signal of the wrong order.
@@ -161,6 +162,42 @@ diagnosis is the order's test.
 composition's order is the scheme's. The application is the composition, and the article states it because the
 corner's bookkeeping is on-shell.
 
+## The Matching
+
+**What the derivative cut's matching does.** It equates the full theory's amplitude with the truncated one at
+$p\sim\Lambda$, order by order in $p/\Lambda$, and it fixes every coefficient including the anomalous ones. The
+matching is where the loop's numbers are read before the loop is removed.
+
+**The matching's output at order zero.** $a_e=\alpha/2\pi$ and the anomaly $e^{2}/4\pi^{2}$ enter the coefficient
+list, and they enter as exact numbers because the one-loop coefficient is exact. The matching's output is therefore
+finite and complete, and the loop cut that follows has nothing to change.
+
+**The matching in the reverse order.** With the loop cut first, the full theory's amplitude already has the loop
+deleted, so the matching's left side and right side are both classical and the difference is zero. The matching
+returns zero for every anomalous coefficient, and no later step can restore it.
+
+**The matching's scale.** The matching is performed at $\Lambda=m_e$, the scale of the lightest omitted state, and
+the coefficients' logs are logs of the ratio of $\Lambda$ to the matrix element's scale. The scale choice is
+therefore part of the order's statement and not an independent convention.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation that reverses the cuts.** Reversing them gives a classical theory with no anomalous coefficient and
+no anomaly, and the deformation is exact rather than approximate: the reverse order loses both numbers entirely. The
+deformation is the article's contrast case and the reason the order is a claim rather than a convention.
+
+**The deformation that adds a regulator.** Inserting a Pauli–Villars regulator between the cuts restores the anomaly's
+coefficient and adds the regulator's own term, whose coefficient is $c_{\mathrm{reg}}$. The deformation shows that
+the order's protection is a statement about the regulator's placement, and not about the regulator's existence.
+
+**The branch with a chiral fermion.** A single chiral fermion's triangle gives a coefficient that cannot be cancelled
+by any local counterterm, and the branch is the one where the anomaly is a consistency condition rather than a
+number. The branch leaves the abelian group's corner and is cited for the contrast.
+
+**The branch not taken.** One could keep the loop and take the derivative cut to all orders, which gives the full
+theory with its anomalous coefficients and no cut to order. The branch is the parent theory, and the corner's claim is
+that its numbers survive a deletion the parent theory does not perform.
+
 ## Checks
 
 1. The order. Derivative cut, then loop cut; the reverse order gives zero for both $a_e$ and the anomaly.
@@ -181,26 +218,30 @@ corner's bookkeeping is on-shell.
 
 ## Summary
 
-The two cuts do not commute, and the derivative cut must come first. In the right order the coefficients are the
-matched ones and the anomaly is exact; in the reverse order the regulator manufactures a spurious $F\tilde F$ term
-whose coefficient is the regulator's.
+The two cuts do not commute, and the derivative cut must come first. In the right order the coefficients are
+matched while the loop exists, so $a_e=\alpha/2\pi$ and the anomaly $e^{2}/4\pi^{2}$ survive as numbers; in the
+reverse order both are zero, and a regulated loop taken before the cut adds a spurious $F\tilde F$ term whose
+coefficient is the regulator's.
 
-| statement | right order | reverse order |
+| statement | derivative cut first | loop cut first |
 |---|---|---|
-| anomaly's coefficient | $e^{2}/4\pi^{2}$ | $e^{2}/4\pi^{2}+c_{\mathrm{reg}}$ |
+| $a_e$ | $\alpha/2\pi=1.1614\times10^{-3}$ | $0$ |
+| anomaly's coefficient | $e^{2}/4\pi^{2}$ | $0$, or $e^{2}/4\pi^{2}+c_{\mathrm{reg}}$ with a regulated loop |
 | $c_{\mathrm{reg}}$ | $0$ | order one |
-| coefficients | matched | regulator-contaminated |
+| coefficients | matched | nothing to match |
 | symmetry | protected | broken at the cutoff |
 | check | exact equality | cutoff dependence |
 
-The article's point is that the order of the two cuts is the difference between an exact anomaly and a manufactured
-one, and that the difference is a first-order error and not a correction.
+The article's point is that the order of the two cuts decides whether the loop's numbers are bought or lost, and
+that the difference is the whole anomalous moment and not a correction to it.
 
 ## Summary of Notation
 
 | symbol | meaning |
 |---|---|
 | $p/\Lambda$ | the derivative expansion's parameter |
+| $h/2\pi$ | the loop cut's coordinate; $h/2\pi\to0$ deletes the loop |
+| $a_e$ | $\alpha/2\pi$, the coefficient the order buys or loses |
 | $c_{\mathrm{reg}}$ | the regulator's anomalous coefficient |
 | $F\tilde F$ | the pseudoscalar invariant |
 | Adler–Bardeen | the exactness theorem |

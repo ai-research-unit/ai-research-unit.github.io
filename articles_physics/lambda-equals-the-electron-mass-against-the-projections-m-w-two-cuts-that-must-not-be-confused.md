@@ -136,6 +136,66 @@ temperature. The symptom is the correction's size, and the article states it bec
 are satisfied in atomic and optical physics, and neither is satisfied in a collider's hard process. The application
 is the corner's domain, and the article states it as the check the two cuts must pass.
 
+## The Matching
+
+**What is matched.** The full theory's four-point function at a momentum of order $\Lambda=m_e$ is equated to the
+effective theory's four-point function, operator by operator in the derivative expansion. The equality fixes the
+Wilson coefficients, and it is the only place the full theory enters.
+
+**The two scales' roles.** $\Lambda=m_e$ is the matching scale of this note's corner, and it is set by the lightest
+state the effective theory does not contain. $M_W=80.4$ GeV is the matching scale of a different effective theory,
+whose light states are the quarks and leptons and whose heavy states are the weak bosons. The two scales are fixed by
+two different spectra.
+
+**What the confusion produces.** Matching at $M_W$ and calling the result a low-energy theory of the electron leaves
+out the weak bosons' residues at $m_e$, and matching at $m_e$ and calling the result a theory of the weak interaction
+leaves out the $W$'s. Each mismatch is an error of the order of the ratio of the scales, and the ratio is
+$1.6\times10^{5}$.
+
+**The invariance of the answer.** A Wilson coefficient depends on its matching scale, but the physical amplitude does
+not: the coefficient's scale dependence cancels against the matrix element's. The two scales are therefore not
+interchangeable in a coefficient and are interchangeable in an amplitude, which is the precise form of the warning
+the title carries.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to the weak scale.** Raising the cutoff to $M_W$ adds the weak bosons as explicit fields and the
+four-fermion operators of the weak interaction as matched ones. The deformation is a different effective theory with
+a different light spectrum, and it does not reproduce this corner's operators by taking a limit.
+
+**The deformation to a lower cutoff.** Lowering the cutoff below $m_e$ removes the electron as well and leaves a
+theory of photons and nuclei with contact operators. The deformation's coefficients carry the electron's mass rather
+than its charge, and the corner's operators are the ones integrated out.
+
+**The branch with a heavy lepton.** Adding a fourth-generation-like lepton of mass $M\gg m_e$ shifts the matching at
+$m_e$ by its decoupling residue, which is of order $m_e^{2}/M^{2}$. The branch shows that the matching scale is set by
+the lightest omitted state and not by the heaviest retained one.
+
+**The branch not taken.** One could define the corner with no matching at all by declaring the coefficients at the
+outset. The branch is legitimate and it loses the connection between the coefficients and the density, which is why
+the note keeps the matching as the coefficients' origin.
+
+**The scales' ratio.** $M_W/m_e=1.6\times10^{5}$, so a coefficient matched at the wrong scale differs by the
+logarithm of that ratio, $\ln(1.6\times10^{5})=12.0$, times the anomalous dimension. The difference is not small, and
+that is why the confusion is an error and not a convention.
+
+**The projections' content.** A projection onto a scale means integrating out the states above it, so the projection
+at $M_W$ integrates out the weak bosons and the projection at $m_e$ integrates out the electron. The two projections
+have different light spectra and therefore different operator lists, and no coefficient is common to both.
+
+**The corner's placement.** This note's corner is the projection at $m_e$ of the fixed QED density, not the
+projection at $M_W$ of the Standard Model. The placement is what makes the corner's coefficients the four-photon and
+four-fermion ones, and it is the article's whole content.
+
+**The two cuts' operator lists.** The projection at $m_e$ gives the four-photon operators at dimension 8 and the
+four-fermion operators at dimension 6. The projection at $M_W$ gives the four-fermion operators of the weak
+interaction at dimension 6, with coefficients $g^{2}/M_W^{2}$, and no purely photonic operator at that dimension. The
+lists differ in their coefficients' masses and in their fields.
+
+**The term "projection".** A projection in the note's sense is the integration of a heavy field out, and it is a
+different operation from a limit's truncation. The derivative cut truncates an expansion at fixed field content; the
+projection changes the field content. The corner performs both, in that order, and the article's confusion is between
+the two.
 ## Checks
 
 1. The corner's cutoff. $m_e=0.511$ MeV.

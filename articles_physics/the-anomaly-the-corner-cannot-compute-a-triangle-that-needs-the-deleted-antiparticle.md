@@ -163,6 +163,49 @@ a different object, a coefficient of the axial current's divergence.
 coefficient of the current's divergence. The corner has the first and not the second, and the difference is the
 difference between a local term and a measure.
 
+## The Chain
+
+**The chain's head.** The density's axial current, built from the two spinor fields at the same point. Its classical
+divergence is $2im_f\bar\psi\gamma_5\psi$, which vanishes for a massless fermion: the classical current is conserved,
+and that conservation is the theory's stated axial symmetry.
+
+**The chain's broken link.** The one-loop triangle corrects the divergence by a term proportional to
+$F\tilde F$. The triangle's three vertices are joined by a single closed fermion line, and the line is closed by the
+antiparticle's branch, so the link that would produce the term is the branch the corner has deleted.
+
+**The coefficient's rigidity.** The triangle's coefficient is fixed by the fermion's charge and by the number of
+species, and it is not renormalised: the divergence's anomalous term is exact at one loop and receives no corrections
+at any order. The rigidity is why the corner can state the number without computing it, and why the statement is not
+an approximation.
+
+**The chain's endpoint.** The axial Ward identity becomes an equation with a source term, and the source term is the
+number the corner cannot produce. The corner's axiom list therefore contains a symmetry whose current is not
+conserved, and the non-conservation is a theorem rather than a choice.
+
+**The chain's one legitimate shortcut.** The anomaly can be obtained from the index of the Dirac operator in the
+background field, which counts the difference between the numbers of zero modes of the two chiralities. The count is
+a property of the deleted branch's spectrum, so the shortcut changes the method and not the price.
+
+## The Applications
+
+**The axial charge's failure.** A theory with a massless fermion and an axial gauge field would have a current whose
+divergence does not vanish, and the inconsistency is the anomaly's. The abelian case is the simplest statement of the
+failure: no gauge theory can gauge an axial current alone, because the triangle breaks the invariance the gauging
+requires.
+
+**The two-photon coupling of a pseudoscalar.** A neutral pseudoscalar bound state of the density's fields couples to
+two photons with a strength fixed by the anomaly's coefficient, and the coupling is the standard test of the number.
+The hadronic realisation leaves the abelian group's corner and is cited as the place where the coefficient is
+measured.
+
+**The consistency condition.** With several fermion species the anomaly's coefficient is the sum of the species'
+charges, and a theory whose sum vanishes has a conserved axial current. The condition is a constraint on the fermion
+content and not on the coupling, and it is one of the few places where a one-loop number fixes a model's spectrum.
+
+**What the corner's applications exclude.** The corner cannot compute the number, cannot check the consistency
+condition from its own field content, and cannot produce the two-photon coupling without importing the coefficient.
+Its applications are the statements that use the number once it is imported, and the list is short for that reason.
+
 ## Checks
 
 1. The coefficient. $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$.

@@ -55,6 +55,19 @@ The measurements' precisions sit at the orders' sizes: $10^{-3}$ for $a_e$'s own
 
 For a general observable the reduction truncates at $(v/c)^{2}$, so the corner's bar is $(Z\alpha)^{2}$. For the energy, the three orders listed reach $(v/c)^{4}$, and the next term is $(Z\alpha)^{6}=1.5\times10^{-13}$. The article states both numbers and says which is the corner's bar.
 
+## The Three Orders
+
+| order | operator | coefficient | effect |
+|---|---|---|---|
+| $1/m$ | magnetic | $1$ | Zeeman, hyperfine |
+| $1/m^{2}$ | Darwin | $1/8$ | $s$-levels only |
+| $1/m^{2}$ | spin–orbit | $1/8$ | $l\neq0$ levels |
+| $1/m^{3}$ | $p^{4}$ | $-1/8$ | every level |
+
+### 6. One expansion, one parameter
+
+The three orders are one expansion in $p/m$, and their ratios are of order $(Z\alpha)^{2}$ in a Coulomb state. The truncation at $1/m^{3}$ therefore costs $(Z\alpha)^{2}=5.3\times10^{-5}$, which is the same bar the whole non-relativistic corner carries.
+
 ## What the Article Does Not Claim
 
 - It does not derive the three operators; the four-coefficient article tabulates them.

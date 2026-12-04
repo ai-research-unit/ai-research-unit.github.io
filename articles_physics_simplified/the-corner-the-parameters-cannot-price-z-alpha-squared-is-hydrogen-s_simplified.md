@@ -1,0 +1,74 @@
+# __The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density__
+
+----> <a href="../articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+**Claim.** The non-relativistic corner's value in hydrogen is $(Z\alpha)^2=5.3\times10^{-5}$, the most accurately tested expansion parameter in physics. But the value is a fact about a bound state bound by $13.6$ eV inside a carrier of $938$ MeV, a ratio $1.4\times10^{-8}$ that none of the nineteen parameters fixes. The density cannot state hydrogen without importing the proton.
+
+$$
+\boxed{\;
+(Z\alpha)^{2}=5.3\times10^{-5},
+\qquad
+13.6\ \mathrm{eV}=\frac{Z^{2}\alpha^{2}m_ec^{2}}{2},
+\qquad
+\frac{13.6\ \mathrm{eV}}{938\ \mathrm{MeV}}=1.4\times10^{-8}
+\;}
+$$
+
+## The Load-Bearing Ideas
+
+### 1. The velocity is the parameter
+
+A Coulomb bound state has $v=Z\alpha c$, so in hydrogen $v/c=7.3\times10^{-3}$ and $(v/c)^2=5.3\times10^{-5}$. The binding energy is $E=-Z^2\alpha^2m_ec^2/2$, so the corner's small number and the bound state's binding are one number seen twice.
+
+### 2. The corner is tested at its second order
+
+Hydrogen keeps the Coulomb potential, the Schrödinger equation and the spin as a quantum number. It deletes pairs, spin–orbit and Thomas. The deleted fine structure is $4.5\times10^{-5}$ eV on a $13.6$ eV binding, a relative $3\times10^{-6}$, so the comparison tests the corner's second-order remainder.
+
+### 3. The number is about a solution
+
+$(Z\alpha)^2$ is the square of the electron's orbital velocity over $c$, and the orbital velocity is set by the proton's charge. The density supplies the electron, the photon, $e$ and $m_e$; it does not supply a proton field. The number is a property of a solution, not of the rows.
+
+### 4. The two small numbers
+
+The corner's parameter is $(Z\alpha)^2=5.3\times10^{-5}$. The binding over the carrier is $13.6\ \mathrm{eV}/938\ \mathrm{MeV}=1.4\times10^{-8}$. Both are small, and only the first is a coordinate; the second is a ratio of two scales, one of which the density does not own.
+
+### 5. Only some bound states are in the density
+
+| bound state | constituents | in the density? |
+|---|---|---|
+| positronium | $e^+e^-$ | yes |
+| muonium | $\mu^+e^-$ | yes |
+| hydrogen | $p e^-$ | no |
+| deuterium | $d e^-$ | no |
+
+The corner's value is the same in all four, because it depends on the charge and the electron mass. What differs is whether the density can write the state down.
+
+### 6. The proton enters twice, and the second entrance is larger
+
+The Rydberg uses the reduced mass, so the proton shifts the binding by $m_e/(m_e+m_p)=5.4\times10^{-4}$: $7.4\times10^{-3}$ eV. That is ten times the corner's parameter $5.3\times10^{-5}$. The proton's charge radius and magnetic moment are two further imports. The best-tested corner is the one most dependent on what the density does not contain.
+
+## What Is Not Claimed
+
+- It does not claim the non-relativistic corner is wrong in hydrogen; hydrogen is its best case.
+- It does not model the proton or add a proton field to the density.
+- It does not claim the corner's value differs between hydrogen and positronium; the value is the same.
+- It does not give a closed form for a many-electron atom; the hydrogen value is the stated case.
+
+## Five-Sentence Summary
+
+1. The corner's value in hydrogen is $(Z\alpha)^2=5.3\times10^{-5}$.
+2. The binding energy is $13.6$ eV, and the carrier is $938$ MeV.
+3. The ratio $1.4\times10^{-8}$ is not one of the nineteen parameters.
+4. The density can state positronium and muonium but not hydrogen.
+5. The proton enters as charge, mass and moment, and the reduced-mass correction is ten times the corner's parameter.
+
+## One-Sentence Version
+
+The best-tested corner in physics prints $(Z\alpha)^2=5.3\times10^{-5}$ for a bound state the density cannot write, because the object that binds it, the proton, is not one of the nineteen.
+
+## What This Simplification Omits
+
+- The derivation of the Rydberg formula, the fine-structure comparison, the proton radius and magnetic moment, and the further reading.
+
+Kept: the velocity parameter; the second-order test; the solution-not-density point; the two small numbers; the bound-state table; the proton's double entry.

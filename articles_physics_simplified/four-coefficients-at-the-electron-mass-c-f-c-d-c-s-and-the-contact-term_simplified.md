@@ -49,6 +49,23 @@ The truncation at $1/m^{3}$ leaves $(v/c)^{2}\sim(Z\alpha)^{2}=5.3\times10^{-5}$
 
 $c_F$ shifts the Zeeman and hyperfine splittings; $c_D$ shifts the $s$-states only, because $\nabla\!\cdot\!\mathbf E$ is concentrated at the origin for a point Coulomb source; $c_S$ shifts the spin–orbit splitting; the contact shifts $s$-wave scattering lengths. Four coefficients, four distinct patterns, four ways to test the corner — and no way to test one without the others' contributions being known.
 
+### 7. The chain and the scheme
+
+Exact density, split, elimination, four coefficients at $\mu=m_e$, observables: the third link is the only one that truncates, and every later link inherits its $(Z\alpha)^{2}$ error. The matching's divergences cancel between the two theories, so no counterterm enters the two-component theory; $c_D$ and $c_S$ carry scheme-dependent constants while their logarithms are physical, and $c_F$ alone has vanishing anomalous dimension, so $a_e$ is scale-independent.
+
+### 8. The one coefficient that a second experiment can check
+
+$c_F$ has vanishing anomalous dimension because the magnetic operator flips chirality and the massless loop cannot generate it. Its value is therefore the same at every scale, which is why $a_e$ measured in a trap and $a_e$ inferred from a bound state must agree without any scheme's help. The other three coefficients run, and their constants are scheme-dependent.
+
+## The Numbers
+
+| coefficient | tree | one loop | measured as |
+|---|---|---|---|
+| $c_F$ | $1$ | $1+\alpha/2\pi$ | $a_e$ in a trap |
+| $c_D$ | $1$ | $1+\mathcal O(\alpha\ln)$ | Lamb shift, mixed |
+| $c_S$ | $1$ | $1+\mathcal O(\alpha\ln)$ | fine structure, mixed |
+| contact | $0$ | $\sim e^{2}/m_e^{2}$ | $s$-wave scattering |
+
 ## What the Article Does Not Claim
 
 - It does not derive the reduction; *The Lagrangian and the Pauli Equation* does.

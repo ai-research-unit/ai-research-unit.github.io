@@ -137,6 +137,65 @@ larger than $\alpha/\pi$. It is the corner's largest radiative number, and it is
 infrared's, $\alpha\ln^{2}$. The two are different expansions, and the article states the difference because the
 corner's error budget is the sum of the two.
 
+## The Chain
+
+**The chain's head.** The density's coupling of a charged particle to the radiation field, in the soft-photon
+region where the photon's momentum is small compared with the charge's.
+
+**The emission amplitude.** The soft emission amplitude factorises: it is the classical current's Fourier transform
+times a factor $1/(p\cdot k)$, and the factorisation is the chain's central link. No loop is needed for it, and that
+is why the corner can produce the double log without a diagram.
+
+**The phase-space integral.** Squaring the amplitude and integrating over the soft photon's phase space gives a
+logarithm of the ratio of the energy to the infrared cutoff, and the second logarithm comes from the angular
+integration's collinear region. The double log is the product of the two integrations.
+
+**The exponentiation.** The emission of $n$ soft photons factorises into the $n$-th power of the single emission's
+factor, so the sum over $n$ exponentiates. The corner's double log is the first term of that exponential, and the
+exponentiation is what makes the term's coefficient robust.
+
+**The chain's error.** The soft approximation's error is the ratio of the photon's energy to the charge's, and the
+chain is exact in the double-logarithmic approximation. The corner's error is therefore not a truncation in $\alpha$
+but an approximation in the photon's momentum.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to all orders.** Summing the exponential gives the Sudakov factor, and the factor suppresses the
+cross section without a photon by $\exp(-\alpha\ln^{2})$. The deformation is the corner's term exponentiated, and
+it is the form in which the double log is usually quoted.
+
+**The deformation to a hard photon.** Removing the soft approximation makes the emission's factor depend on the
+photon's direction and energy, and the double log becomes a single log plus a finite remainder. The deformation is
+the full bremsstrahlung calculation, which the corpus's cross-section articles hold.
+
+**The branch with an infrared cutoff.** A photon mass or a detector's energy resolution cuts the logarithm at the
+infrared end, and the double log becomes finite with the cutoff's logarithm. The branch is the operational one, and
+it makes the corner's term a measured quantity rather than an idealised one.
+
+**The branch not taken.** One could compute the emission with the full spinor structure and no soft approximation,
+which gives the same double log and additional single logs. The branch is the exact calculation, and the corner's
+contribution is the statement that the double log is the leading term of it and is produced without a loop.
+
+**The double log's coefficient.** The coefficient is $-(\alpha/\pi)\ln(E/E_{\min})\ln(\theta_{\max}/\theta_{\min})$
+for the emission's contribution to the no-emission cross section, and the two logarithms are the energy's and the
+angle's. The product is the double log, and the coefficient's $\alpha/\pi$ is the one-loop factor without a loop
+being drawn.
+
+**The exponentiation's basis.** Soft photons' emissions are independent, so their probabilities multiply and the
+no-emission probability is the exponential of minus the single emission's expectation. The independence is the
+classical current's, and it is exact in the soft limit.
+
+**The corner's claim, stated precisely.** The corner produces the double log at one loop without a closed fermion
+line, because the emission amplitude factorises and the phase space supplies both logarithms. What the corner cannot
+do is produce the finite remainder, which needs the full matrix element.
+
+**The physical picture.** A charged particle's field is carried along with it, and the field's transverse part is a
+cloud of virtual photons. A scattering event shakes the cloud, and the number of photons shaken loose is the double
+log. The picture is classical in its mechanism and the double log is the cloud's Poisson fluctuation.
+
+**Why the sum over photons is needed.** An experiment that does not resolve individual soft photons counts all
+emissions together, and the inclusive sum is what the double log corrects. The exclusive cross section has an
+infrared divergence that the inclusive one cancels, and the cancellation is the Bloch–Nordsieck theorem's content.
 ## Checks
 
 1. The virtual correction. $-\frac{\alpha}{\pi}\ln^{2}(E/\Delta E)$.

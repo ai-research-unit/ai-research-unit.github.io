@@ -55,6 +55,20 @@ On a massive carrier $\lambda=2\pi/(\gamma mv)$, so $\varepsilon=1/(pL)=(\lambda
 
 The spin's transport is a correction to the eikonal's leading phase, and its size is $\alpha/\pi$, smaller than the corner's remainder $Z\alpha=7.3\times10^{-3}$. The spin's transport is not the corner's limiting error, and the article records the comparison.
 
+## The Precession
+
+| quantity | content |
+|---|---|
+| leading rate | the field's, along the orbit |
+| Thomas correction | order $\varepsilon$ relative |
+| anomaly's share | order $\alpha$ relative |
+| coincidence | $\varepsilon=v/c$ at $\gamma=1$ |
+| failure | fields near $B_{\mathrm c}=4.4\times10^{9}$ T |
+
+### 8. What the coincidence means
+
+At $\gamma=1$ the small-wavelength parameter equals $v/c$, so the eikonal's expansion and the velocity's expansion coincide on a slow carrier. The coincidence is an identity of two ratios and not a dynamical statement, and it fails as soon as $\gamma\neq1$.
+
 ## What the Article Does Not Claim
 
 - It does not derive the BMT equation.

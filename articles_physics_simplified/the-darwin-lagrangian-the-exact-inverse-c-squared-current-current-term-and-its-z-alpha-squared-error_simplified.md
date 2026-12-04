@@ -49,6 +49,24 @@ The "Darwin term" of the hydrogen Hamiltonian is $\frac{e}{8m^{2}}\nabla\!\cdot\
 
 The term is finite and classical: no loop, no pole, no matching constant. Its only error is the truncation of the $1/c$ series, and the check that it is right is that the quantum reduction's $1/m^{2}$ terms reproduce it with unit coefficient at this order.
 
+## The Term at a Glance
+
+| item | content |
+|---|---|
+| order | $1/c^{2}$ |
+| pieces | $\mathbf v_1\cdot\mathbf v_2$ and a radial part |
+| weight | $1:1$, transverse and longitudinal |
+| spectrum's error | $(Z\alpha)^{4}m_ec^{2}=2.8\times10^{-9}$ |
+| spin | absent: a classical two-body Lagrangian has none |
+
+### 7. Exact at its order
+
+The coefficient is fixed by the field's elimination and carries no free parameter, so the term is exact at $1/c^{2}$ and its only error is the truncation. That is why the fine structure is a test of the expansion rather than a fit.
+
+### 8. What the Lagrangian is not
+
+It is not a field theory: the field has been eliminated, and the resulting object depends on two positions and two velocities. Anything needing a retarded field—radiation, the self-force—is outside it.
+
 ## What the Article Does Not Claim
 
 - It does not claim the term is the whole interaction; it is the $1/c^{2}$ coefficient.

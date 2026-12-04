@@ -150,6 +150,64 @@ leading term is dimension 8.
 **The list's discipline.** Every operator in the corner's action is either allowed or absent by symmetry, and the
 article states the discipline because the corner's predictions are the list's.
 
+## The Diagram and the Cross Section
+
+**The diagrams that produce the four-fermion operators.** Single-photon exchange in the $t$-channel gives
+$(\bar\psi\gamma_\mu\psi)(\bar\psi\gamma^{\mu}\psi)$ with coefficient $e^{2}/m_e^{2}$ once the propagator is
+contracted at low momentum, and the annihilation channel gives the same structure with the opposite sign.
+
+**The diagrams that cannot produce $F^{3}$.** A purely photonic dimension-6 operator would need three photon legs on a
+closed fermion line with no external fermion, and the line's three vertices give an amplitude that vanishes by charge
+conjugation. The absence is diagrammatic before it is algebraic.
+
+**The cross sections.** The four-fermion operators' cross sections are the low-energy limits of Møller and Bhabha
+scattering, with the $s$- and $t$-channel exchanges contracted to contact interactions. The cross sections are the
+corner's, and their accuracy is $(p/m_e)^{2}$.
+
+**What the cross sections cannot show.** No cross section distinguishes an operator that is absent by symmetry from
+one that is absent by truncation, because both give zero at the order kept. The distinction is a statement about
+which orders would restore the term, and it is the article's subject.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to a magnetic moment.** Giving the exchanged fermion an anomalous moment adds a Pauli-type
+four-fermion operator at the same dimension with coefficient $a_e e^{2}/m_e^{2}$. The deformation is the corner's
+$c_F$ appearing in a contact interaction, and it shifts the cross sections by a fraction $\alpha/2\pi$.
+
+**The deformation to a scalar channel.** A heavy scalar exchanged between the light fermions gives a different
+dimension-6 operator, $(\bar\psi\psi)^{2}$, without the vector structure. The deformation shows that the operator
+list is fixed by the exchanged state's spin, and the corner's list is the photon's.
+
+**The branch with a parity-odd term.** A pseudoscalar exchange would give $(\bar\psi\gamma_5\psi)^{2}$, which is
+allowed by the density's symmetries and is absent from the corner only because no such state exists in it. The branch
+is a different model's, and it is cited to show that the corner's list is a list and not a theorem.
+
+**The branch not taken.** One could write all dimension-6 operators allowed by the symmetries and match each, which
+is the systematic route and gives the same two. The branch is the effective theory's bookkeeping, and the corner's
+contribution is the observation that the photonic member of the list is empty for a reason and the fermionic members
+are not.
+
+**The $F^{3}$ identity, algebraically.** For an antisymmetric $F_{\mu\nu}$, $\operatorname{tr}F^{3}=0$ because the
+trace of an odd power of an antisymmetric matrix vanishes; the only invariants at dimension 6 built from $F$ alone
+would be $\operatorname{tr}F^{3}$ and $F_{\mu\nu}F^{\nu\rho}\tilde F_{\rho}{}^{\mu}$, and both vanish in four
+dimensions. The absence is therefore an identity and not a symmetry's accident.
+
+**The four-fermion operators' symmetry status.** Both are invariant under the density's gauge and Lorentz symmetries
+and both are Hermitian, so both are admissible and both are produced. The contrast with $F^{3}$ is the article's
+subject: one member of the dimension-6 list is empty for an algebraic reason and two are full.
+
+**The truncation's separate verdict.** The corner's derivative expansion truncates at dimension 6, so the operators
+above it are dropped whether or not they exist. The article's distinction is between an operator that is dropped
+because its coefficient is zero and one that is dropped because the expansion stopped.
+
+**The operators' dimensions, checked.** Each fermion field has dimension $3/2$, so $\bar\psi\psi$ has dimension $3$
+and its square has dimension $6$; the coefficient therefore carries $1/m_e^{2}$. The photon field strength has
+dimension $2$, so $F^{3}$ has dimension $6$ and would carry the same $1/m_e^{2}$ — its vanishings is not dimensional
+but algebraic.
+
+**The list's closure.** At dimension 6 the density's symmetries allow the two four-fermion operators and nothing
+photonic. At dimension 5 the Pauli operator is allowed and is the magnetic moment's; at dimension 4 the Maxwell and
+fermion terms are the density's own. The list is short because the symmetries are strong.
 ## Checks
 
 1. The dimensions. $A$: 1; $F$: 2; $\psi$: $\frac32$.

@@ -136,6 +136,27 @@ transmission coefficient is computable without a loop. What the corner cannot co
 physical pair appears, because that rate is the loop amplitude. The distinction is the article's sharpest
 statement: the corner has the kinematics of the Klein step and not the dynamics of pair creation.
 
+## The Chain
+
+**The density.** Maxwell plus Dirac, four components, both signs of the energy, and no other field. Every link the
+corner needs is a link of this density, and none is added.
+
+**The reduction the corner does not perform.** Corner 2 writes the spinor as two components and eliminates the small
+one through the field equation. That elimination is a truncation in $v/c$, and it removes the negative-energy
+solutions as a by-product. The classical corner performs no elimination, which is why the two corners are siblings
+and not a chain: one cannot be reached from the other by taking a limit at fixed field content, because the field
+content itself differs.
+
+**The link that is missing.** A chain from the density to a measured rate runs density, propagator, vertex,
+amplitude, rate. Every link is present at $h/2\pi\to0$ except the last: a rate is a squared amplitude summed over
+final states, and a sum over the states of a pair is a closed fermion line. The corner's chain ends at the amplitude,
+and its cross sections are the tree cross sections for that reason alone.
+
+**What the chain does close.** Thomson scattering, the Coulomb scattering amplitude and the Liénard–Wiechert field
+are each a complete chain from the density through the tree amplitude to an observable. The corner's predictive
+content is exactly the set of such chains, and the set is large: it contains every classical electrodynamic
+measurement, and it is missing only those whose observable is a pair.
+
 ## The Applications
 
 The corner's applications are the ones that do not need the pair channel: the hydrogen fine structure at
@@ -153,6 +174,24 @@ $m_e^{2}/e$, the deleted pair channel ceases to be a correction: the vacuum beco
 solution is no longer the leading description. The corpus's $B_{\mathrm c}=4.4\times10^{9}$ T is the scale, and
 it is the corner's own statement of where its deletion stops being small. No laboratory field is within twelve
 orders of magnitude of it.
+
+**The critical field's meaning.** $B_{\mathrm c}=m_e^{2}c^{2}/(e\,h/2\pi)=4.4\times10^{9}$ T is the field at
+which the cyclotron energy of the lowest Landau level equals the rest energy, and it is the corner's own number: it
+is built from $e$, $m_e$, $c$ and $h/2\pi$, and it marks where the four-component description's negative-energy
+solutions can no longer be treated as inert. Below it the corner's deletion of the pair channel is exact; above it
+the deletion is still exact as a statement about the corner, but the corner is no longer a description of what a
+laboratory field does.
+
+**The Klein step read as a scattering problem.** A potential step of height above $2m_ec^{2}$ transmits a wave in
+the classical solution with a coefficient below one, and the deficit has nowhere to go: in the quantised theory it is
+the pair-production amplitude, and in the corner it is a third channel the solution set does not contain. The
+corner's reflection coefficient is therefore correct as a solution of the equation and incomplete as physics, and
+the difference between the two readings is the deleted link stated as a number.
+
+**Zitterbewegung as a remainder.** The interference of a positive-energy and a negative-energy solution of the same
+momentum oscillates at $2m_ec^{2}/(h/2\pi)$, and the oscillation survives the corner because both solutions do. What
+does not survive is any transition between them, so the corner's Zitterbewegung is a property of the four-component
+description and not of a process: a classical artefact of keeping four components without a pair channel.
 
 ## Neighbouring Objects, Deformations and Branches Not Taken
 

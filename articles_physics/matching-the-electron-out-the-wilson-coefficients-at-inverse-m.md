@@ -154,6 +154,46 @@ the effect's size is $c_2B^{2}$ with $B$ the external field.
 states the suppression as the coefficients' common error. The error bar is the inverse-mass expansion's, and it is
 the corner's.
 
+## The Chain
+
+**The chain's head.** The full density with the electron field present, and the four-point functions of photons and
+of light fermions as the objects to be matched.
+
+**The tree link.** At tree level the photon channel's matching gives no dimension-6 purely photonic operator, and the
+fermion channel's matching gives single-photon exchange, which is the dimension-6 four-fermion operator with
+coefficient $e^{2}/m_e^{2}$.
+
+**The loop link.** At one loop the photon channel gives the box's two dimension-8 four-photon operators with
+coefficients of order $\alpha^{2}/m_e^{4}$, and the fermion channel gives the $\alpha^{2}/m_e^{2}$ correction to the
+four-fermion coefficient.
+
+**The chain's output.** The Wilson coefficients of the effective theory below $m_e$, complete to the order kept and
+organised by dimension. The output is a finite list, and the list's finiteness at each order is the effective
+theory's claim.
+
+**The chain's error.** The truncation at dimension 8 leaves dimension-10 operators of order $(p/m_e)^{2}$ relative.
+The chain's accuracy is therefore the same $(p/m_e)^{2}$ the non-relativistic corner carries, and it is not smaller
+for being stated in the effective-theory language.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to a light fermion below $m_e$.** Keeping a fermion lighter than the electron changes the
+matching's light spectrum and adds operators built from that field. The deformation is the reason the matching is
+stated per channel rather than per operator list.
+
+**The deformation to two heavy species.** Adding a second heavy fermion of mass $M$ gives coefficients with $1/M^{2}$
+pieces and, when both are integrated out, mixed operators. The deformation's first effect is a $\ln(M/m_e)$ in the
+matching, and the logarithm is the sign of two scales rather than one.
+
+**The branch with a magnetic moment.** If the heavy fermion has an anomalous moment, the matching produces the Pauli
+operator at dimension 5 with a coefficient that is not $1/m_e$ but $a_e/m_e$. The branch is the one the
+non-relativistic corner's $c_F$ occupies, and the two articles describe the same operator at different orders in the
+expansion.
+
+**The branch not taken.** One could match at a scale far above $m_e$ and run down with the renormalisation group,
+which gives the same coefficients plus the running's resummation. The branch is the standard one for a theory with
+several widely separated scales, and this corner has one scale and does not need it.
+
 ## Checks
 
 1. The operators. $(F^{2})^{2}$ and $(F\tilde F)^{2}$, dimension 8.

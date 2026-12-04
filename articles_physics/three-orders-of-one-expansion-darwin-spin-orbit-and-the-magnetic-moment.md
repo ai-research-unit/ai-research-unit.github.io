@@ -158,6 +158,50 @@ the loop's atomic effect, and the two are of the same order.
 for the fine structure relative to the binding, and $10^{-6}$ for the Lamb shift relative to the binding. The orders'
 sizes and the measurements' precisions are matched, which is why the corner is testable at all.
 
+## The Chain
+
+**One expansion, three orders.** The three operators are the $1/m$, $1/m^{2}$ and $1/m^{3}$ terms of a single
+expansion of the Dirac Hamiltonian in $p/m$, and the expansion's parameter is the same for all three. Their orders
+differ only because their operator structures differ, not because they come from different physics.
+
+**The chain's link count.** Density, expansion, operator list, matrix element, level shift. The expansion truncates
+and every later link inherits the truncation, so the corner's error is the next omitted order and nothing else.
+
+**Where the loop sits.** The loop sits inside the coefficients and not in the operator list, so the chain's structure
+is the same whether the coefficients are tree or one-loop. That is the economy of the two-component description and
+the reason the article can treat the three orders together.
+
+**The chain's test.** The chain's prediction is a set of level shifts with coefficients $1$, $1/8$ and $-1/8$, and the
+test is that the measured splittings reproduce the ratios. The ratios are the corner's content; the overall scale is
+$(Z\alpha)^{2}$ and is not.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to four components.** Keeping the small component restores the exact Dirac spectrum and with it the
+negative-energy solutions. The deformation changes the spectrum's short-distance end and leaves the three operators
+as the expansion's first terms, which is why the corner's fine structure is a limit of the exact result and not a
+separate model.
+
+**The deformation to a scalar coupling.** Replacing the magnetic term by a scalar potential's gradient removes the
+spin–orbit coupling and the Darwin term together, and the $p^{4}$ term survives. The three operators are therefore
+not independent: two of them are the spin's, one is the kinetic energy's, and a theory that changes the spin's
+coupling changes two of the three.
+
+**The branch not taken.** One could keep the exact Dirac spectrum and expand only the observables. That branch gives
+the same numbers and loses the operator language, and it is the branch the corpus's exact-solution articles take.
+The corner takes the other, and the price is the truncation the article has priced.
+
+**The contrast with the Lamb shift.** The three operators shift levels by amounts fixed by the Coulomb
+wavefunction's expectation values, and the shifts are $(Z\alpha)^{4}m_ec^{2}$ in size. The Lamb shift is
+$(Z\alpha)^{5}m_ec^{2}\ln(1/\alpha)$ and is not among them: it is the loop's, and the article that prices it is the
+neighbour. The three orders and the logarithm are therefore two different bookkeepings, and the corner holds both
+without confusing them.
+
+**The contrast with the hyperfine structure.** The spin–spin interaction's coefficient is a further operator at
+order $1/m^{4}$ in the two-component counting, and it is not one of the three because the proton's spin is an
+external input. The corner's list closes only when the proton is treated as a point source with a fixed moment, and
+the proton-radius article prices the closure's failure.
+
 ## Checks
 
 1. The orders. $1/m$ magnetic, $1/m^{2}$ Darwin and spin–orbit, $1/m^{3}$ relativistic kinetic.

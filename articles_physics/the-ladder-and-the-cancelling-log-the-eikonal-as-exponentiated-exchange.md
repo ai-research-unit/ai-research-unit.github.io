@@ -141,6 +141,62 @@ statement of the real-virtual cancellation and shows that the log which survives
 $\alpha\ln^{2}(E/\Delta E)$: the single log is cancelled at every order, and the squared one is cancelled only by
 the resummation. The article keeps the three apart — reorganised here, cancelled there, resummed elsewhere.
 
+## The One-Loop Coefficient
+
+**The one-loop coefficient of the phase.** Expanding the exponential to second order gives the two-exchange term,
+and its coefficient is fixed by the single exchange's phase: the exponential's series is the ladder's sum, so the
+coefficient is the square of the first term divided by two.
+
+**The log's origin.** The two-exchange term's integral over transverse momenta runs between the small momentum
+transfer set by the screening or the impact parameter and the large one set by the wavelength. The ratio's logarithm
+is the cancelling log, and its coefficient is fixed by the single exchange's $1/q^{2}$.
+
+**The cancellation.** The virtual correction's log and the real emission's log have opposite signs and equal
+coefficients, so their sum is finite and the remainder is the corner's double-log article's subject. The cancellation
+is exact at leading logarithm and it is a consequence of the exponentiation.
+
+**What the coefficient is not.** It is not the beta function's: the log here is a ratio of two momentum transfers in
+a fixed Coulomb field, and the beta function's log is a ratio of two scales of the running coupling. The two share a
+coefficient only when the coupling runs, which the corner's fixed charge does not do.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to the full exponentiation.** Yennie–Frautschi–Suura exponentiate the soft photons' emission to all
+orders, and the exponentiation's exponent is the one-loop coefficient summed geometrically. The deformation is the
+corner's result taken seriously at all orders, and it confirms that the ladder's sum is the exponential rather than a
+truncated series.
+
+**The deformation to a running coupling.** Allowing the charge to run replaces the fixed $\alpha$ inside the logarithm
+by the coupling at the momentum transfer, and the log becomes the running's. The deformation's first effect is
+$(Z\alpha)^{2}\alpha$ in the phase, and it is smaller than the corner's truncation by one power.
+
+**The branch with two large logs.** When both the momentum transfer and the energy are large, two logarithms appear
+and their coefficients are the cusp's. The branch is outside the corner's kinematics, which has one large ratio at a
+time.
+
+**The branch not taken.** One could compute the ladder by solving a differential equation in impact parameter rather
+than by summing diagrams. The branch gives the same exponential and makes the cancellation transparent, and it is the
+form the corpus uses when the phase is needed beyond leading order.
+
+**The ladder's terms.** The $n$-th ladder diagram contributes $(i\chi)^{n}/n!$ after the sum, which is the
+exponential's term. The series' convergence is the phase's smallness in the coupling, and the exponentiation is the
+statement that the ladder's sum is the exponential rather than its truncation.
+
+**The cancellation's locus.** The real emission's log comes from the phase space of an emitted photon, the virtual
+correction's from a loop's momentum, and their coefficients are equal and opposite because both are the same soft
+integral with a sign. The cancellation is a Ward identity's consequence, and it is exact at leading logarithm.
+
+**The log's argument.** The logarithm's argument is the ratio of the large momentum transfer, of order the inverse
+wavelength, to the small one, of order the inverse impact parameter or the screening length. The ratio is large in
+the corner's regime, and its logarithm is the article's cancelling log.
+
+**The two logarithms' signs.** The virtual correction's logarithm is negative for the elastic amplitude, because the
+loop removes probability from the elastic channel; the real emission's is positive in the inclusive sum, because the
+emission adds states. Their sum is the finite remainder, and the remainder is what the double-log article computes.
+
+**The sum's convergence.** The ladder's series converges when $Z\alpha\ln\ll1$, and its logarithm is large only in
+the corner's regime where the impact parameter spans many decades. The convergence and the size of the log are the
+same condition, and the exponentiation is what makes the series summable when it is.
 ## Checks
 
 1. The amplitude. $\mathcal M_{\mathrm{eik}}=e^{i\chi}$.

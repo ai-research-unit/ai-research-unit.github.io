@@ -60,6 +60,20 @@ The classical corner removes the coefficient; the low-energy corner keeps the op
 
 No dimension-eight counterterm exists, so nothing subtracts the coefficient: it is a prediction of the one-loop determinant, scheme-independent at leading order, with the only scale dependence entering through the running of the $\alpha$ inside it. The corner's remainder is therefore not a renormalisation artefact. The boundary is $m_e\to0$, where the coefficient diverges and the tower is no longer suppressed; that is a case boundary, not a corner.
 
+### 7. The chain, and where the deletion sits
+
+Integrating the fermion out gives $\det(i\not D-m_e)$, whose logarithm expands in even powers of $F$ with $n-1$ powers of $1/m_e$; the first term is the $F^{4}$ operator, with weights $1/90$ and $7/360$ from the heat-kernel coefficient $a_2$. The deletion sits at the head of that chain, so every tree observable is untouched: one deletion accounts for the whole remainder, and no second is available. The same deletion removes the Schwinger pair-production exponent, so the weak-field tower and the strong-field absence are one absence.
+
+## The Numbers
+
+| quantity | value |
+|---|---|
+| leading coefficient | $2\alpha^{2}/45m_e^{4}$ |
+| invariants' weights | $1/90$ and $7/360$ |
+| ratio at $1$ T | $2.4\times10^{-25}$ |
+| ratio at $10^{11}$ T | $2.4\times10^{-7}$ |
+| dimension | $8$, coefficient $m^{-4}$ |
+
 ## What the Article Does Not Claim
 
 - It does not derive the coefficient; the effective-theory article does, and this article uses it.

@@ -44,6 +44,28 @@ The local vertex is real. The box's amplitude acquires an imaginary part only wh
 
 The four-photon amplitude is finite by gauge invariance: the divergences cancel among the six, and no counterterm is needed. The coefficient is a finite number, and it is scheme-independent in any gauge-invariant scheme.
 
+## The Six
+
+| item | content |
+|---|---|
+| external legs | four photons, one closed fermion line |
+| count | $(4-1)!/2\times2=6$ |
+| dimension | $8$, coefficient $m^{-4}$ |
+| contracted object | two independent four-photon operators |
+| truncation | $(p/m_e)^{2}$ |
+
+### 8. Why the six contract
+
+At momenta below $m_e$ each amplitude is a polynomial in the external momenta, and the polynomial's leading term is common to all six after routing is summed. A common leading term is a local operator, so the six diagrams' low-energy limit is one operator's matrix element.
+
+### 9. What the contraction is not
+
+It is not the claim that six diagrams equal one diagram; it is the claim that their sum's leading term is local. The terms beyond the leading one are dimension 10 and are dropped with the expansion.
+
+### 10. The invariant amplitudes
+
+The six diagrams' sum is described by two invariant amplitudes, one even and one odd under parity, and the two operators of dimension 8 are their low-momentum limits. The count of six is a count of diagrams, not of structures.
+
 ## What the Article Does Not Claim
 
 - It does not evaluate the box at general momentum.

@@ -145,6 +145,55 @@ limit does. That is the ledger's first entry, and it is the only entry that is a
 $(Z\alpha)^{4}=2.8\times10^{-9}$. The double collapse's accuracy is therefore the fine structure's order, which is
 why the corner is the natural home of the classical fine structure and not of the Lamb shift.
 
+## The Chain
+
+**The chain's head.** The fixed density, with the loop present and the small component present. The double corner
+starts from the density and takes two limits in a fixed order, and the order is the chain's first link.
+
+**The first link.** $h/2\pi\to0$ deletes the loop and leaves the field a classical one, with the four-fermion
+interaction and the vacuum polarisation gone. The Dirac field survives with four components, so the second link has
+something to act on.
+
+**The second link.** $v/c\to0$ eliminates the small component and expands the interaction in $1/c$. The expansion
+keeps the instantaneous Coulomb term and the $1/c^{2}$ current–current term, and it discards the terms that need the
+field's retardation.
+
+**The chain's output.** The Darwin Lagrangian: a function of two positions and two velocities, with the Coulomb and
+magnetic interactions and no field of its own. The chain's output is a Lagrangian, and the ledger is the statement of
+which of the density's four interaction structures survived the two links.
+
+**The chain's error.** The omitted terms are $1/c^{4}$ and $(Z\alpha)^{4}m_ec^{2}=2.8\times10^{-9}$ in the spectrum.
+The chain's error is therefore a series' next term and not a coefficient's mistake, and the whole of the corner's
+accuracy is that one number.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to $1/c^{4}$.** Keeping the next term adds the retardation's first correction and the
+$(v/c)^{4}$ kinetic terms, and it makes the Lagrangian a function of accelerations unless the field is kept. The
+deformation is legitimate and it costs the closed two-body form, which is why the corner stops where it does.
+
+**The deformation that keeps the loop.** Restoring $h/2\pi$ restores the vacuum polarisation and the anomalous
+moment, and the Coulomb potential becomes a running one at short distances. The deformation's first effect is a
+$(Z\alpha)^{2}\alpha$ correction to the levels, smaller than the corner's truncation by one power of $\alpha$.
+
+**The branch with the collapses reversed.** Taking $v/c\to0$ first gives the non-relativistic corner with the loop
+present, and then $h/2\pi\to0$ gives the same Darwin Lagrangian with the loop's coefficients frozen at their
+one-loop values. The two orders agree on the terms and differ on the coefficients, which is the commutativity
+statement the ledger's introduction makes.
+
+**The branch not taken.** One could keep the field's degrees of freedom and expand only the matter, which gives a
+theory of charges and a retarded field rather than a Lagrangian of two positions. The branch is the classical
+electrodynamics the corpus already holds, and the corner takes the other to obtain a closed two-body problem.
+
+**The two survivors' orders.** The Coulomb term is order $1$ in the $1/c$ counting and the current–current term is
+order $1/c^{2}$, so the ledger's two entries are not of the same order. The count "two of four" counts structures,
+not powers, and the two structures differ by two powers of $v/c$.
+
+**The two casualties' orders.** The transverse retardation and the longitudinal current–current pieces are both order
+$1/c^{2}$ in their coefficients and both require the field's propagation, so the velocity collapse removes them by
+kinematics and not by order. That is why the ledger is a statement about which structures survive rather than about
+which powers are large.
+
 ## Checks
 
 1. The two limits. $h/2\pi\to0$ then $v/c\to0$.

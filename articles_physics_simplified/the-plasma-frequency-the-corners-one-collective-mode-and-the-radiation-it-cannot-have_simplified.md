@@ -52,6 +52,25 @@ In the corner the transverse branch is $\omega^{2}=c^{2}k^{2}$ with $c\to\infty$
 
 Below $\omega_p$ a plasma screens and reflects; above it transmits. Metals reflect in the visible and turn transparent in the ultraviolet; the ionosphere reflects radio. All are the corner's mode. What the corner cannot do is make the mode emit: a plasma antenna would need the mode's coupling to the transverse field, which the double limit removed.
 
+## The Mode
+
+| quantity | content |
+|---|---|
+| frequency | $\omega_p=(ne^{2}/\epsilon_0m_e)^{1/2}$ |
+| character | longitudinal, no magnetic field |
+| dispersion | $\omega=\omega_p$ at $k=0$ |
+| metal's value | $1.4\times10^{16}$ rad/s |
+| ionosphere's value | $5.6\times10^{7}$ rad/s |
+| radiation | none: the corner has no transverse branch |
+
+### 7. Why there is one mode
+
+The corner's field equations are elliptic, so the transverse sector has no propagating solution and only the longitudinal displacement oscillates. The count "one" is a count of the corner's field content and not of a plasma's modes in general.
+
+### 8. The mode's energy
+
+The oscillation's energy is kinetic plus electrostatic and it diverges when summed over wavelengths, with the same divergence the photon gas has. The frequency is exact and the zero-point energy is not defined, which is the corner's usual split.
+
 ## What the Article Does Not Claim
 
 - It does not claim the mode is the only possible collective motion of any plasma; it counts one specific list.

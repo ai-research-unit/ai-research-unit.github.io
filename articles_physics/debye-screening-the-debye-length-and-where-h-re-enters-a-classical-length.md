@@ -114,6 +114,18 @@ the article records it as the application where the constant's re-entry is conti
 retardation. Its quantum content is entirely in the equation of state, and that is why the article can state the
 constant's re-entry as a single sentence about the compressibility.
 
+**The plasma's sheath.** A probe in a plasma is surrounded by a sheath of thickness a few $\lambda_D$, and the
+sheath's thickness sets the probe's collected current. The application is the corner's, and its accuracy is the
+linear-response approximation's.
+
+**The colloid's stability.** Charged colloidal particles in an electrolyte repel through a screened Coulomb
+potential whose range is $\lambda_D$, and the range sets whether the suspension flocculates. The application is
+classical throughout and it uses the same length with the ions' charges.
+
+**The semiconductor's depletion layer.** A doped semiconductor's depletion width is a Debye length with the doping
+density in place of $n$, and it sets the junction's capacitance. The application is the corner's most precise use of
+the length, and its error is the linearisation's.
+
 ## Neighbouring Objects, Deformations and Branches Not Taken
 
 The neighbours are the dynamical screening and the kinetic corrections.
@@ -134,6 +146,59 @@ non-relativistic limit.
 would have no equation of state and no $h$. The corner does not have that theory: its screening length is a
 thermodynamic quantity, and the thermodynamics is where the constant lives.
 
+## The Chain
+
+**The chain's head.** The corner's Poisson equation with a classical charge density. No $h/2\pi$ appears in the
+equation, and that absence is the chain's starting point.
+
+**The chain's response.** The electron gas's density responds to the potential through the Boltzmann factor, and the
+linearised response is the compressibility. The Boltzmann factor is classical, so the chain is classical through its
+second link.
+
+**The chain's length.** Poisson's equation with the linear response gives
+$\lambda_D=(\epsilon_0kT/ne^{2})^{1/2}$, a length built from $e$, $n$, $T$ and $\epsilon_0$ with no $h$.
+The chain's output is therefore a classical length.
+
+**The chain's re-entry point.** At degeneracy the Boltzmann response is replaced by the Fermi response, and the Fermi
+energy contains $h$: $E_F\propto h^{2}n^{2/3}/m_e$. The Thomas–Fermi length that results contains $h$, and the
+chain's classical output becomes a quantum one at the degeneracy's boundary.
+
+**The chain's lesson.** A length can be classical in its mechanism and quantum in its regime. The Debye length's
+mechanism is Boltzmann's, and its regime's boundary is Fermi's, and the article's title names the seam between them.
+
+**The length's scale.** For a laboratory plasma at $T=10^{4}$ K and $n=10^{18}\ \mathrm{m^{-3}}$, the Debye length is
+$2.2\times10^{-4}$ m; for the ionosphere it is of order a centimetre; for a metal's degenerate gas the Thomas–Fermi
+length is $5\times10^{-11}$ m. The formula is one, the regimes are three, and the constant's presence is the
+difference between the last and the first two.
+
+**The plasma parameter.** The number of electrons in a Debye sphere, $N_D=n\lambda_D^{3}$, must be large for the
+screening picture to hold, and its inverse is the plasma's coupling. The corner's linearisation is the statement
+$N_D\gg1$, and the condition is the same one that makes the fluid description legitimate.
+
+**The screening's potential.** The screened potential is $\phi=(q/4\pi\epsilon_0r)e^{-r/\lambda_D}$, and its range is
+the length. The exponential is the linearised Boltzmann response's, and its derivation needs the potential's energy
+to be small compared with $kT$, which is the linearisation's other half.
+
+**The length's divergence at $T\to0$.** As $kT\to0$ the classical $\lambda_D$ diverges, and the divergence is the
+signal that the Boltzmann response has failed: the gas has become degenerate and the Fermi response replaces it. The
+quantum length that results is finite at $T=0$, and the contrast is the article's re-entry point read as a limit.
+
+**The response's linearity.** The linearised response is valid when $e\phi\ll kT$, so the screening length is a
+property of the linear regime and not of a strong field. At a strong field the response saturates at the nonlinear
+Debye–Hückel or the fully nonlinear Poisson–Boltzmann solution, and the length becomes an amplitude-dependent
+concept.
+
+**What the length is not.** It is not a screening *time*: the length is static and says nothing about how fast the gas
+rearranges. The dynamical screening's time scale is $1/\omega_p$, which is the plasma article's mode, and the two
+articles are the static and dynamic faces of one response.
+
+**The derivation's two lines.** Gauss's law gives $\nabla^{2}\phi=-\rho/\epsilon_0$, the Boltzmann response gives
+$\rho=-e^{2}n\phi/(kT)$, and the two together give $\nabla^{2}\phi=\phi/\lambda_D^{2}$ with
+$\lambda_D^{2}=\epsilon_0kT/(ne^{2})$. The derivation is two lines and neither uses $h$.
+
+**The re-entry's precise point.** The Fermi energy's $h^{2}$ is the whole quantum content, and it enters through the
+compressibility $\partial n/\partial\mu$ rather than through the field equation. The Debye length is therefore a
+classical length whose quantum replacement shares its structure and differs in one constitutive coefficient.
 ## Checks
 
 1. The Debye length. $\lambda_D=\sqrt{\epsilon_0kT/ne^{2}}$.

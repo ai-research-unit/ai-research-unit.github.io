@@ -65,6 +65,10 @@ Above $M_{\mathrm{VR}}$ the parent's $b$ is negative, so $\alpha$ falls with the
 
 At $M_{\mathrm{VR}}$ the two Lagrangians are matched, so the two remainders meet by construction. The matching's own error is $(E/M_W)^{2}$, a third number, listed and not added.
 
+### 7. No subtraction, and two normalisations
+
+The corner subtracts nothing: the loop is deleted, so the remainder is an imported coefficient and not a counterterm's residue, and importing it costs no accuracy because it is exact at one loop. The two normalisations are $g-2=\alpha/\pi=2.32\times10^{-3}$ and $a_e=\alpha/2\pi=1.1614\times10^{-3}$, differing by the factor of two the moment's definition carries; the growth computed here is the growth of $g-2$.
+
 ## What the Article Does Not Claim
 
 - It does not integrate the beta function; that is the running article's job, and it does not derive the coefficient; that is the regulator slot's.

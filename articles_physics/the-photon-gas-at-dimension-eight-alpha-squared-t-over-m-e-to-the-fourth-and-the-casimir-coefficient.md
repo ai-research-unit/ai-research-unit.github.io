@@ -136,6 +136,73 @@ universe's, and the deviation's smallness is the scale ratio's.
 Lagrangian, and the consistency is the check that the operator's thermodynamics is coherent. The article states it
 because a term added to the pressure alone would violate the identities.
 
+## The Chain
+
+**The chain's head.** The dimension-8 four-photon operators matched at $m_e$, with coefficients
+$c_1=\alpha^{2}/(90m_e^{4})$ and $c_2=7\alpha^{2}/(360m_e^{4})$.
+
+**The thermodynamic link.** The free energy at temperature $T$ is computed from the operator's expectation value in a
+thermal photon gas, and the expectation value is a power of $T$ fixed by the operator's dimension: dimension 8 gives
+$T^{4}$ relative to the Maxwell term's $T^{4}$ times $(T/m_e)^{4}$.
+
+**The coefficient's combination.** Only the combination of $c_1$ and $c_2$ that the thermal average picks contributes,
+and the combination is the one the isotropic average produces. The chain's output is a single number times
+$\alpha^{2}(T/m_e)^{4}$.
+
+**The chain's error.** The next operator is dimension 10 and contributes $(T/m_e)^{6}$ relatively. The chain is
+therefore exact at its order and short by two powers of the ratio, which is the same ratio the effective theory uses
+everywhere.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to a magnetic field.** Replacing the thermal average by a constant magnetic field gives the
+Euler–Heisenberg energy, and the dimension-8 coefficients appear there with the same values. The deformation shows
+that the thermal and magnetic effects are the same operator in two backgrounds.
+
+**The deformation to a fermion gas.** A gas of light fermions has its own dimension-8 operators, and their thermal
+expectation is suppressed by the same $(T/m_e)^{4}$ with a different coefficient. The deformation's coefficient
+involves the fermion's charge to the fourth power, and it is the analogue of the photon gas's.
+
+**The branch with a curved background.** In a curved spacetime the same operators mix with curvature terms, and the
+thermal contribution acquires a curvature correction of the same order. The branch is outside the corner's flat-space
+setting and is cited for completeness.
+
+**The branch not taken.** One could compute the free energy by summing the exact one-loop determinant's modes rather
+than by the operator expansion, which gives the same $(T/m_e)^{4}$ term plus all higher ones. The branch is the
+exact calculation, and the corner's contribution is the first term of its low-temperature expansion.
+
+**The thermal average's smallness.** At $T=10^{4}$ K the ratio $T/m_e$ is $1.7 imes10^{-6}$, so $(T/m_e)^{4}$ is
+$8.5 imes10^{-24}$ and the correction is far below any measurement of a photon gas's thermodynamics. The operator is
+therefore a formal term at laboratory temperatures and a real one only in the early universe.
+
+**The early universe's regime.** At $kT=1$ MeV the ratio is two and the expansion has failed; the operator's regime is
+$kT\ll m_e$, which is the temperature below the pair threshold. The dimension-8 term is the first correction in that
+regime and the expansion's validity ends where the pairs appear.
+
+**The coefficient's two parts.** The $c_1$ and $c_2$ terms contribute to the isotropic average in the combination
+$c_1+c_2/2$ for the trace and $c_1$ alone for the pressure's correction, so the equation of state's correction and the
+energy's differ. The chain therefore produces two numbers from the one operator pair.
+
+**The Casimir coefficient's meaning.** The article's named coefficient is the geometry's, computed from the same
+operator's boundary dependence. Its dependence on $d^{-4}$ is dimensional and its numerical value is not fixed by the
+corner's matching, which is why the article states the scaling and not the number.
+
+**The pressure's correction.** $p=u/3$ survives the operator's inclusion at leading order, and the correction breaks
+the relation at order $(T/m_e)^{4}$. The breaking is the operator's footprint in the equation of state, and it is the
+one place the dimension-8 term is visible thermodynamically.
+
+**The comparison with the Casimir effect's own article.** The corpus's Casimir article computes the boundary
+dependence at zero temperature and the photon gas's article computes the bulk's temperature dependence; the two are
+the same operator in two backgrounds, and the dimension-8 coefficient is common to both.
+
+**The two coefficients' origin.** $c_1=\alpha^{2}/(90m_e^{4})$ multiplies $(F^{2})^{2}$ and
+$c_2=7\alpha^{2}/(360m_e^{4})$ multiplies $(F\tilde F)^{2}$, and the ratio $c_2/c_1=7/4$ is the heat-kernel
+coefficient's. The thermal average uses their sum with the weights the isotropic average supplies, and the weights
+are what turn two coefficients into one number.
+
+**The dimension-6 absence, again.** There is no purely photonic operator at dimension 6, so the photon gas's first
+correction is dimension 8 and its suppression is $(T/m_e)^{4}$ rather than $(T/m_e)^{2}$. The absence is the reason
+the gas's thermodynamic correction is so small, and it is the same identity the dimension-six article states.
 ## Checks
 
 1. The operator. $c_1(F^{2})^{2}$, dimension 8.

@@ -129,6 +129,76 @@ realisation.
 contact terms' series diverges, and the four-component theory must be used. The corner's boundary is therefore not
 a technicality: it is the statement that the corner is an effective theory and not a fundamental one.
 
+## The Diagram and the Cross Section
+
+**Which diagrams survive the cutoff.** Every diagram whose internal momenta stay below $m_ec$ survives: the Coulomb
+ladder, the tree annihilation, the low-momentum parts of the vertex. Every diagram that needs a virtual pair above the
+cutoff is absent, and its absence is replaced by a contact operator whose coefficient is the diagram's residue.
+
+**The counting in the diagrams.** A loop with one virtual fermion line and one photon gives a contribution suppressed
+by $(p/m_e)^{2}$ relative to the tree amplitude, and the suppression is the same for every such loop. The corner's
+diagrammatic content is therefore a tree theory with a finite list of counterterm-like vertices, and the list closes
+at each order in $p/m_e$.
+
+**The cross sections.** The corner's cross sections are the tree ones with the contact operators' corrections, and
+their accuracy is $(p/m_e)^{2}$. Thomson scattering, Møller scattering and the Coulomb amplitude are the three that
+matter, and each is a closed-form expression at the corner's order.
+
+**What the diagrams cannot show.** No diagram of the corner has a positron in an intermediate state, so no diagram
+produces a threshold, a width or a log of the pair's mass. The cutoff is therefore visible in the diagram set as an
+absence, and the absence is exact rather than approximate.
+
+## The Force on a Trajectory from the Guidance Equation
+
+**The force's two parts.** The Coulomb force from the potential and the contact force from the four-fermion operator.
+The second is a delta function in the separation, so it acts only when the trajectories meet, and its strength is the
+matched coefficient.
+
+**The trajectory's short-distance behaviour.** Two electrons approaching each other feel the Coulomb repulsion and,
+at separations below the Compton wavelength, the contact attraction or repulsion of the annihilation channel. The
+corner's trajectory is therefore regular at the origin only if the contact term is kept, which is why the four
+coefficients are not optional.
+
+**Where the guidance equation stops.** At separations of order $h/(2\pi m_ec)$ the two-component description's
+kinematics fails, and the trajectory is no longer defined. The stopping point is the cutoff written as a length, and
+it is the same point at which the contact operator's expansion parameter reaches one.
+
+**What the force cannot be.** It cannot be a force between a particle and an antiparticle, because the antiparticle
+is not in the spectrum. The corner's forces are matter–matter forces with the annihilation channel's residue
+attached, and the attachment is the whole of the antiparticle's presence.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to $\Lambda\to\infty$.** Removing the cutoff restores full QED, in which the contact operators'
+coefficients become functions of the scale and the pair's thresholds appear. The deformation is the parent theory, and
+the corner is its low-energy limit with the limit's error bar attached.
+
+**The deformation to a lower cutoff.** Lowering the cutoff to the atomic scale would integrate out the electron's
+own Coulomb dynamics as well, and the resulting theory would be one of photons and nuclei only. That is a different
+corner, and its coefficients would carry the atomic binding rather than the electron's mass.
+
+**The branch not taken.** One could keep the cutoff but add the pair's states back as explicit fields below it, which
+returns the four-component theory with a modified short-distance behaviour. The branch is legitimate and it is the
+one the parent theory takes; the corner takes the other, and the cutoff is its price.
+
+**The corner's honest boundary.** The corner's error bar is $(p/m_e)^{2}$, its validity is $p\ll m_e$, and its
+content is the four coefficients plus the Coulomb problem. Every statement beyond those three is either the parent
+theory's or another corner's.
+
+**The cutoff's two readings.** Read as an energy, $\Lambda=m_ec^{2}=0.511$ MeV is the pair threshold. Read as a
+momentum, $\Lambda=m_ec$ gives $\Lambda/(h/2\pi)=1.29\times10^{13}\ \mathrm{m^{-1}}$, and as a length, the Compton
+wavelength $2.426\times10^{-12}$ m. The three are one scale and the conversion between them is the corpus's
+convention, not a physical statement.
+
+**The error bar's uniformity.** Every observable carries $(p/\Lambda)^{2}$ with the same $\Lambda$, so the corner's
+predictions are uniformly accurate or uniformly not, and no observable is privileged. That uniformity is the
+signature of a single truncated scale and the reason the corner is a corner and not a model.
+
+**The comparison with corner 5's cut.** Corner 5's derivative cut also has $\Lambda=m_e$ but keeps the electron as a
+dynamical field below it; corner 2's cutoff deletes the antiparticle's branch and keeps the electron non-relativistic.
+The same scale serves two different truncations, and the two error bars are equal numerically while being different in
+kind.
+
 ## Checks
 
 1. The cutoff. $\Lambda=m_ec^{2}=0.511$ MeV.

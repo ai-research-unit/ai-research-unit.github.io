@@ -146,6 +146,64 @@ structure: the Compton amplitude is the tree-level process, and the eikonal's po
 short-wavelength radiation. The corner includes this regime, and its error there is not the Compton ratio but the
 eikonal's own.
 
+## The Regulator and the Subtraction
+
+**The expansion's parameter.** The corner expands in the ratio of the carrier's wavelength to the inhomogeneity's
+length, $\varepsilon=\lambda/(2\pi L)$, and the expansion is the small-wavelength limit's regulator. Its order is the
+accuracy, and its first correction is $\varepsilon^{2}$.
+
+**The two carriers, one parameter.** For the photon the parameter is $\lambda/(2\pi L)$ with
+$\lambda=2\pi/k$; for the electron it is $\lambda_{m_e}/(2\pi L)$ times $c/(\gamma v)$. The two are not equal, and
+their ratio is the carrier's momentum in units of its mass, $(p/mc)^{-1}$ for the photon's case and
+$(\gamma v/c)^{-1}$ for the electron's.
+
+**What a subtraction would be.** There is nothing divergent to subtract: the phase is finite and exact in $Z\alpha$,
+and the only expansion is in $\varepsilon$. The corner's regulator is therefore kinematic, and its residue is the
+first correction the article's title names.
+
+**The regulator's price at finite $\varepsilon$.** A finite-wavelength correction changes the phase by a term of order
+$\varepsilon^{2}Z\alpha$, and the term is what the exact eikonal does not have. The price is small and it is the only
+one, which is why the corner's statement is exact in one parameter and approximate in the other.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to finite wavelength.** Keeping the $\varepsilon^{2}$ terms gives the next correction to the phase
+and to the cross section, and it is the Molière expansion's first term. The deformation is legitimate and it leaves
+the exponentiation intact, so the corner's result is its leading term rather than a different model.
+
+**The deformation to a massless carrier.** A photon has no rest mass, so its Compton wavelength is infinite and its
+ratio to the inhomogeneity is $\lambda/(2\pi L)$ alone. The electron's ratio carries the extra $c/(\gamma v)$ because
+its Compton wavelength is finite, and the coincidence of the two ratios at $\gamma v=c$ is the article's subject.
+
+**The branch with no carrier mass.** Taking $m\to0$ at fixed momentum sends the electron's ratio to zero and makes
+the electron's eikonal coincide with the photon's. The branch is the massless limit and it is not the physical one,
+because the electron's mass is what makes the two ratios different.
+
+**The branch not taken.** One could define the ratio with the wavelength rather than with one radian of it, which
+would multiply every ratio by $2\pi$ and change no physics. The corpus writes one radian explicitly for that reason,
+and the convention is part of every number in the article.
+
+**The ratios' numerical values.** For a photon in a field varying over one centimetre, $\varepsilon=\lambda/(2\pi L)$ is
+$3.8\times10^{-5}$ at optical wavelengths; for a $1$ GeV electron in the same field, $\varepsilon$ is
+$\lambda_{m_e}/(2\pi L)c/(\gamma v)=3.9\times10^{-13}\times1.4\times10^{-4}=5.4\times10^{-17}$. The two are not equal,
+and the ratio is the carrier's $\gamma$ in units of the mass.
+
+**The equality's condition.** The two ratios coincide when $\gamma v=c$, which no massive carrier reaches. The
+coincidence is therefore an identity in the massless limit and an inequality in every physical case, and the
+article's title states the inequality rather than a limit.
+
+**The mass's role.** The electron's ratio carries $1/m$ through its Compton wavelength, so a heavier carrier has a
+shorter ratio at the same momentum. The photon has no mass and therefore no such factor, and the two ratios differ by
+exactly the factor the mass supplies.
+
+**The name of the parameter.** The corpus calls $\varepsilon$ the small-wavelength parameter and writes it as a
+ratio of lengths, never as a reduced wave number. The convention is the one the corpus's units article fixes, and it
+is why every formula here carries a $2\pi$ beside its wavelength.
+
+**The two limits confused.** $\varepsilon\to0$ at fixed carrier is not the same limit as $h/2\pi\to0$: the first
+keeps the quantum and makes the wavelength short, the second removes the quantum. This article's corner is the first,
+and its remainder is $Z\alpha$ while the second corner's remainder is $\alpha/\pi$.
+
 ## Checks
 
 1. The corner's parameter. $\varepsilon=\lambda_\gamma/L$.

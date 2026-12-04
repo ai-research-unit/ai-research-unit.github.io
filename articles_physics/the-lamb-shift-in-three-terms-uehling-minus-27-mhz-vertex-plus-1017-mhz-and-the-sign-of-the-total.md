@@ -147,6 +147,52 @@ logarithmic structure, plus the $67.5$ MHz it can only name.
 It cannot contribute the radius, and the radius's uncertainty is the application's limiting error at the precision
 frontier.
 
+## The Chain
+
+**The chain's head.** The fixed density, with the electron's mass and charge at their measured values. Nothing is
+added: the two terms are both consequences of the one vertex and the one propagator the density contains.
+
+**The first term's chain.** The photon propagator's bubble modifies the potential between the electron and the
+nucleus, and the modified potential is the Uehling potential: a charge distribution of range one Compton wavelength
+superimposed on the point Coulomb field. Its expectation value in the $2S$ state is $-27$ MHz, and the sign is the
+screening's: at distances inside the Compton wavelength the effective charge is larger, so the $s$-state is bound
+less tightly.
+
+**The second term's chain.** The vertex correction changes the electron's coupling to the external field, and the
+self-energy changes its mass and its wavefunction's normalisation. The two combine into a form factor whose value at
+zero momentum is $c_F$ and whose slope at small momentum is the logarithm. Its expectation value in the $2S$ state is
+$+1017$ MHz, and the sign is the logarithm's: the correction increases the binding.
+
+**The chain's sum.** The two terms add to $+990$ MHz, and the sum's sign is the larger term's. The competition is
+between a screening that weakens the binding and a vertex that strengthens it, and the logarithm is what decides,
+which is why the total is positive and why the $2S$ level lies above the $2P_{1/2}$.
+
+**The chain's remainder.** $1057.5-990=67.5$ MHz is the part of the measurement the two links do not produce: the
+non-logarithmic pieces of the same diagrams, the two-loop terms of order $\alpha^{2}$, the recoil, and the proton's
+finite size. The chain is therefore complete at its own order and short by six per cent of the total, which is the
+honest statement of what a two-term bookkeeping delivers.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+**The deformation to the exact Dirac spectrum.** Replacing the two-component description by the exact Dirac Coulomb
+solution restores the degeneracy of $2S_{1/2}$ and $2P_{1/2}$ exactly, so the whole shift is the loop's. The
+deformation is the right one for the bookkeeping and the wrong one for the corner, because the corner's two-component
+theory is what makes the matrix elements computable in closed form.
+
+**The deformation to the two-photon exchange.** Adding the second photon's exchange gives a term of order
+$\alpha^{2}(Z\alpha)^{4}m_ec^{2}$, smaller than the one-loop terms by one power of $\alpha$ but with a logarithm of its
+own. The deformation does not change the sign or the order of magnitude of the total, and it is the first of the
+series the remainder absorbs.
+
+**The branch that removes the ambiguity.** Measuring the $2S$–$2P$ separation in a hydrogen-like ion of high $Z$
+multiplies every term by powers of $Z$ and separates them by their $Z$ scaling: the one-loop terms scale as $Z^{4}$,
+the two-loop as $Z^{4}\alpha$, the finite size as $Z^{4}$ times a nuclear radius. The branch is the standard one and it
+leaves the corner's bookkeeping intact.
+
+**What the branch cannot remove.** The proton's size enters at the same order as the two-loop terms, and no $Z$
+scaling separates them within one element. That degeneracy is the reason the proton-radius article exists and the
+reason the Lamb shift is still a measurement of two things at once.
+
 ## Checks
 
 1. The degeneracy. Dirac's $2S_{1/2}$ and $2P_{1/2}$ are degenerate; the Lamb shift is the breaking.
