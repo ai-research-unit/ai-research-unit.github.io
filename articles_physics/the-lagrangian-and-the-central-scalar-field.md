@@ -218,7 +218,7 @@ The interaction's one structural effect. A quartic raises no constraint, and in 
 ## Further Reading
 
 - [The Central Scalar Field: Classical Dynamics in the Biquaternion Centre](the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.html) — the parent: the Green functions, the static profile, the dynamics.
-- [The Lagrangian and the Klein–Gordon Equation](the-lagrangian-and-the-klein-gordon-equation.html) — the same operator with the element's four components active.
+- [The Lagrangian and the Klein–Gordon Equation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-lagrangian-and-the-klein-gordon-equation.html) — the same operator with the element's four components active.
 - [The Lagrangian and the Interacting Scalar Field](the-lagrangian-and-the-central-scalar-field.html) — the complex scalar with a quartic coupling and a charge.
 - [The Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html) — why the scalar lies outside the state module.
 - [The Biquaternion d'Alembertian and Its Green Functions](the-biquaternion-dalembertian-and-its-greens-functions.html) — the operator's inverses.

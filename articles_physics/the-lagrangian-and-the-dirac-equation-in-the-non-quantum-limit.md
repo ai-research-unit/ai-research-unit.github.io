@@ -175,7 +175,7 @@ The price is exact: with no discarded term there is no accuracy estimate, and wi
 | $\Omega=\mathrm{d}A$ | The closed, degenerate two-form |
 | $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The parameter of the ordering |
 ## Further Reading
-- [The Lagrangian and the Dirac Equation in Polar Variables](the-lagrangian-and-the-dirac-equation-in-polar-variables.html), the parent: the action, the one-form, the mass term's fixed direction and Takabayasi's multipliers.
+- [The Lagrangian and the Dirac Equation in Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-lagrangian-and-the-dirac-equation-in-polar-variables.html), the parent: the action, the one-form, the mass term's fixed direction and Takabayasi's multipliers.
 - [The Dirac Equation in the Non-Quantum Limit](the-dirac-equation-in-the-non-quantum-limit.html), the companion: the four brackets, the algebraic frame and the three transport laws.
 - [Relativistic Mechanics from the Dirac Wave](relativistic-mechanics-from-the-dirac-wave.html), for the velocity's transport and the precession read from the wave.
 - [The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html), the second-order companion, where a term is deleted and the accuracy can be sized.

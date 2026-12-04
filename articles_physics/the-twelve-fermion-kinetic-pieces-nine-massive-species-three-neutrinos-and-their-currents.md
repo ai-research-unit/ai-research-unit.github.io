@@ -21,7 +21,7 @@ $$
 \boxed{\;12=6+3+3,\qquad 12\ \text{kinetic pieces},\quad 9\ \text{mass pieces}\;}
 $$
 
-**The standing.** The free Dirac equation and its bilinears are the corpus's, in [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html). This article writes the twelve pieces in the mass basis, states the one structural difference between the nine and the three, and counts the currents they define.
+**The standing.** The free Dirac equation and its bilinears are the corpus's, in [The Dirac Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html). This article writes the twelve pieces in the mass basis, states the one structural difference between the nine and the three, and counts the currents they define.
 
 **The block.** These twelve rows are $\mathcal L_{1/2}$ in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
 
@@ -119,7 +119,7 @@ The three neutrino kinetic pieces are in the list because a field that is couple
 
 ## Further Reading
 
-- [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html). The free equation, the bilinears and the sign conventions used above.
+- [The Dirac Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html). The free equation, the bilinears and the sign conventions used above.
 - [The Nine Dirac Masses and the Tenth the Minimal Model Omits](the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits.html). Why nine of the twelve have a mass piece.
 - [The Neutral-Current Piece](the-neutral-current-piece-two-coefficient-tables-and-the-two-zeros-that-are-not-the-same.html). Where the twenty-one currents are coupled.
 - [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html). The axial divergence and the conditions on the content.

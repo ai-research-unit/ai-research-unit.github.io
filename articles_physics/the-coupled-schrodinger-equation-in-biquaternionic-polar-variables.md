@@ -268,7 +268,7 @@ the covariant Madelung pair, with the quantum potential $Q=-\frac{h^{2}}{4\pi^{2
 - [The Coupled Dirac Equation in Biquaternionic Polar Variables](the-coupled-dirac-equation-in-the-non-quantum-limit.html), for the case in which the connection reaches all four brackets.
 - [The Complete Polar Decomposition of an N-Regular Biquaternion](../articles_maths/the-complete-polar-decomposition-of-an-n-regular-biquaternion.html), for the word and its bijection.
 - [The N-Regular Sector](../articles_maths/the-n-regular-sector.html) and [N-Regularity and N-Degeneracy in the Biquaternion Algebra](../articles_maths/n-regularity-and-n-degeneracy-in-the-biquaternion-algebra.html), for the domain the chart covers.
-- [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html), for the free-case loop statements that §*Flux and Circulation* couples.
+- [The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html), for the free-case loop statements that §*Flux and Circulation* couples.
 - [The Reverse Madelung Map: Fluid to Nonlinear Wave](the-reverse-madelung-map-fluid-to-nonlinear-wave.html) and [Superfluids and BECs: The Gross–Pitaevskii Equation as the Nonlinear Reverse Map](superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map.html), for the fluid reading of the pair.
 - [Landau Levels in Biquaternionic Form](landau-levels-in-biquaternionic-form.html), for the operator setting with a constant magnetic field.
 - E. Madelung, "Quantentheorie in hydrodynamischer Form," *Zeitschrift für Physik* **40**, 322 (1927), for the pair in its original form.

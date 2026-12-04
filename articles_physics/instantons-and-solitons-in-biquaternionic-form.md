@@ -389,7 +389,7 @@ This article has treated the localised finite-energy solutions of the biquaterni
 - [The Euclidean Topology of the Biquaternion Algebra](../articles_maths/the-euclidean-topology-of-the-biquaternion-algebra.html), [The Biquaternion Group of Invertibles as a Topological Group](../articles_maths/the-biquaternion-group-of-invertibles-as-a-topological-group.html) and [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html) — the contractibility of $\mathbb{B}$, the group of invertibles and the null cone.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html) — the field equation and the Riemann–Silberstein structure of the abelian sector.
 - [The Minimal coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html) — the central $\mathrm{U}(1)$ and the local structure.
-- [The Klein–Gordon Equation in Biquaternionic Form](the-klein-gordon-equation-in-biquaternionic-form.html) — the free scalar field that supplies no potential.
+- [The Klein–Gordon Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-form.html) — the free scalar field that supplies no potential.
 - [Exercise: The Electromagnetic Energy–Momentum Tensor](exercise-the-electromagnetic-energy-momentum-tensor.html) — the rank-two limitation of a single biquaternion.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html) — the sector in which the $\mathrm{SU}(2)$ factor and the Lorentzian star live.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html) — the complementary sector.

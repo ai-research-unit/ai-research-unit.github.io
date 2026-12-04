@@ -1055,8 +1055,8 @@ The history is two relations and one measurement. Compton's shift, $\Delta\lambd
 
 - [Physics Units and Common Elements Conventions](physics-units-and-common-elements-conventions.html), for the five dimensions, the derived units, and the cautions on the wave number and on $\lambda$.
 - [Operator and Calculus Conventions](operator-and-calculus-conventions.html), for the gradient as a pure element and the unit of each derivative.
-- [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html), for the chiral pair in which the mass wave number appears as a coefficient and for the harmonic parameter whose entries are the energy wave number and the mass wave number.
-- [The Klein–Gordon Equation in Biquaternionic Form](the-klein-gordon-equation-in-biquaternionic-form.html), for the operator $\Box_\Phi-4\pi^{2}\nu_m^{2}$ and the non-relativistic limit.
+- [The Dirac Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html), for the chiral pair in which the mass wave number appears as a coefficient and for the harmonic parameter whose entries are the energy wave number and the mass wave number.
+- [The Klein–Gordon Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-form.html), for the operator $\Box_\Phi-4\pi^{2}\nu_m^{2}$ and the non-relativistic limit.
 - [The Biquaternion D'Alembertian and Its Green's Functions](the-biquaternion-dalembertian-and-its-greens-functions.html), for the Yukawa kernel whose range is $1/(2\pi\nu_m)$.
 - [Conformal Invariance and the Massless Limit in Biquaternionic Form](conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html), for the degenerate case $\nu_m\to0$.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for what $h\to0$ does at fixed speed and at fixed wave number, and for why no internal ratio of the three lengths can carry it.

@@ -7,7 +7,7 @@
 
 The limit in one sentence. Take the parent's polar word, count one spatial derivative of the scale as the small parameter, and the parent's boxed pair separates into a mass shell at order zero, a continuity equation that no order touches, and a quantum potential at order two.
 
-The parent prints the pair and the mass shell. [The Klein–Gordon Equation in Biquaternionic Polar Variables](the-klein-gordon-equation-in-biquaternionic-polar-variables.html) writes the central field as $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$, prints boxed the amplitude equation $\left(\partial_{r'_{t}}S\right)^{2}-\lvert\nabla S\rvert^{2}=m^{2}c^{2}-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ and the transport equation, and reads the first as the mass shell shifted by a quantum potential. This article orders the two lines and states what each order is.
+The parent prints the pair and the mass shell. [The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html) writes the central field as $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$, prints boxed the amplitude equation $\left(\partial_{r'_{t}}S\right)^{2}-\lvert\nabla S\rvert^{2}=m^{2}c^{2}-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ and the transport equation, and reads the first as the mass shell shifted by a quantum potential. This article orders the two lines and states what each order is.
 
 What the second order changes against the first-order family, in one paragraph. The Schrödinger article's eikonal is an energy balance: one condition on the three-momentum, produced by a first-order equation in time. Here the eikonal is a normalisation: one condition on the four-momentum, and it says that the flow is a unit timelike vector. The classical object the limit produces is therefore not a particle with a given energy but a congruence of timelike lines, and the difference is the order of the equation and not a choice of analysis.
 
@@ -213,9 +213,9 @@ Order two is the quantum potential, a functional of the density alone and built 
 
 ## Further Reading
 
-- [The Klein–Gordon Equation in Biquaternionic Polar Variables](the-klein-gordon-equation-in-biquaternionic-polar-variables.html), the parent: the word, the boxed pair, the mass shell, the current and the defect.
+- [The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html), the parent: the word, the boxed pair, the mass shell, the current and the defect.
 - [The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html), the same limit taken on the parent's action.
 - [The Schrödinger Equation in the Non-Quantum Limit](the-schrodinger-equation-in-the-non-quantum-limit.html), the first-order companion: an energy balance instead of a normalisation.
 - [The Coupled Klein–Gordon Equation in the Non-Quantum Limit](the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), where the connection enters and the eikonal's gradient returns the Lorentz force.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.
-- [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html), for the node where the action is undefined and the transport equation survives.
+- [The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html), for the node where the action is undefined and the transport equation survives.

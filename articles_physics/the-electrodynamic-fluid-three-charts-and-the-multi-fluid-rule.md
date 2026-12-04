@@ -352,7 +352,7 @@ two-field model.
 - [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html). The derivation this article instantiates.
 - [The Relativistic Quantum Space as a Fluid](the-relativistic-quantum-space-as-a-fluid.html). The general fluid picture.
 - [The Non-Uniqueness of the Spin-Half Fluid](the-non-uniqueness-of-the-spin-half-fluid.html). Why the spin fluid is not unique.
-- [Spin-Half Fluid Equations from the Dirac Polar Action](spin-half-fluid-equations-from-the-dirac-polar-action.html). The fermionic fluid.
+- [Spin-Half Fluid Equations from the Dirac Polar Action](../articles_internal/archives/Relativistic%20Quantum%20Theory/spin-half-fluid-equations-from-the-dirac-polar-action.html). The fermionic fluid.
 - [Charged Schrödinger Fluid Equations](charged-schrodinger-fluid-equations-from-the-polar-action.html). The non-relativistic charged case.
 - [The Current Algebra of Electrodynamics](the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart.html). The algebra the fluid's charges obey.
 - [The Two-Fluid Model](the-two-fluid-model-in-biquaternionic-form.html). The other object with the same name.

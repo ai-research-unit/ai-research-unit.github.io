@@ -256,6 +256,6 @@ What the substitution does not fix is four curvature couplings and one ambiguity
 - [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html) and [The Census in One Display](the-complete-lagrangian-density-of-the-standard-model.html), for the field content and its forty-seven rows.
 - [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html), for the same device applied to a gauge connection rather than to the frame.
 - [Torsion, Contorsion and the Spin Connection in Biquaternionic Form](torsion-contorsion-and-the-spin-connection-in-biquaternionic-form.html), for the connection this article uses and does not derive.
-- [Spin-Half Energy–Momentum Tensor](the-spin-half-energy-momentum-tensor.html), for the Belinfante relation whose factor and sign the Dirac sector article verifies.
+- [Spin-Half Energy–Momentum Tensor](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-energy-momentum-tensor.html), for the Belinfante relation whose factor and sign the Dirac sector article verifies.
 - [The Lagrangian and Linearised Gravity](the-lagrangian-and-linearised-gravity.html) and [The Newtonian Limit: Closing the Chain](the-newtonian-limit-closing-the-chain.html), for the quadratic action and the calibration of $G$.
 - [What the List Omits: Ghosts, the Theta Term, Neutrino Mass and Gravity](what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html), for why gravity is not a Standard Model term at all.

@@ -19,7 +19,7 @@ Two statements, and the second is the band's mark. The Dirac non-quantum limit p
 
 **The scope.** A Dirac field in the non-quantum limit: four components, a density, a velocity and a spin; free and charged; no pair creation; the spin magnitude is a parameter. The band's thermal slot is [the classical spin-half thermodynamics](the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html), and this article supplies the stress and the flow it reads.
 
-**Position.** The band's fluid slot, the non-quantum companion of [the spin-half polar fluid](spin-half-fluid-equations-from-the-dirac-polar-action.html), and the spin member of the three non-quantum fluids.
+**Position.** The band's fluid slot, the non-quantum companion of [the spin-half polar fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/spin-half-fluid-equations-from-the-dirac-polar-action.html), and the spin member of the three non-quantum fluids.
 
 ## The Word and the Three Bilinears
 
@@ -168,7 +168,7 @@ No generic solution is known. The charged flow's trajectories and the spin's pre
 
 **The shear.** The deviatoric stress depends on the momentum's spread and not on the fluid's variables. Whether the classical band admits a closure for it is not known.
 
-**The parent's claim.** [The polar companion](spin-half-fluid-equations-from-the-dirac-polar-action.html) states that the spin-half rung has no independent acceleration law. Whether the order-one Lorentz force is that statement's limit or a separate equation is not settled here.
+**The parent's claim.** [The polar companion](../articles_internal/archives/Relativistic%20Quantum%20Theory/spin-half-fluid-equations-from-the-dirac-polar-action.html) states that the spin-half rung has no independent acceleration law. Whether the order-one Lorentz force is that statement's limit or a separate equation is not settled here.
 
 **Why no coupling closes it.** §*What the Coupling Can Reach, at This Rung* gives the reason the shear and the rotor cannot be reached by any abelian connection: the connection is central and the missing terms are not. The open items are therefore **not waiting on a better calculation**; they are waiting on a non-central coupling, which the abelian construction does not contain.
 
@@ -192,7 +192,7 @@ The pressure is the stress's isotropic part, fixed by one trace identity and not
 
 ## Further Reading
 
-- [Spin-Half Fluid Equations from the Dirac Polar Action](spin-half-fluid-equations-from-the-dirac-polar-action.html). The quantum companion, whose order-one laws these are.
+- [Spin-Half Fluid Equations from the Dirac Polar Action](../articles_internal/archives/Relativistic%20Quantum%20Theory/spin-half-fluid-equations-from-the-dirac-polar-action.html). The quantum companion, whose order-one laws these are.
 - [The Dirac Equation in the Non-Quantum Limit](the-dirac-equation-in-the-non-quantum-limit.html). The three transport laws and the ordering.
 - [The Classical Spinning Particle: The BMT Equation](the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The spin transport.
 - [The Classical Spin-Half Thermodynamics](the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html). The thermal slot that reads this stress.

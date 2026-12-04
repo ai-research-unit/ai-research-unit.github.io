@@ -575,7 +575,7 @@ The biquaternion framework supplies the algebraic home for the effect — the ma
 - [Curved Spacetime and the Biquaternion Framework](curved-spacetime-and-the-biquaternion-framework.html), for the frame-field route to the metric and the obstruction to black-hole exteriors in the local-scale class.
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html) and [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the sectors and their imaginary-time interpretation.
 - [Introduction to the Biquaternion Universe](introduction-to-the-biquaternion-universe.html), for the algebra and the notation.
-- [The Klein–Gordon Equation in Biquaternionic Form](the-klein-gordon-equation-in-biquaternionic-form.html), for the material-sector wave equation whose modes are mixed.
+- [The Klein–Gordon Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-form.html), for the material-sector wave equation whose modes are mixed.
 - [Fock Space and Creation/Annihilation Operators in Biquaternionic Form](fock-space-and-creation-annihilation-operators-in-biquaternionic-form.html), for the single-mode occupation and its parity grading.
 - [The Vacuum State and the Casimir Effect in Biquaternionic Form](the-biquaternion-vacuum-as-a-minimal-idempotent.html), for the framework's treatment of another quantum-vacuum effect and its observational status.
 - [The Lorentz Transformation as a Biquaternionic Rotation](the-lorentz-transformation-as-a-biquaternionic-rotation.html), for the boost structure used at the horizon.

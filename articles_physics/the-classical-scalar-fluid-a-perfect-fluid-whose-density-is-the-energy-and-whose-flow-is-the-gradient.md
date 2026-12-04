@@ -19,7 +19,7 @@ Two statements, and the second is the rung's mark. The real scalar's stress is a
 
 **The scope.** A real central scalar field, one component, a potential $V(\xi)$, no charge, no spin. The band's thermal slot is [the classical scalar thermodynamics](the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html), and this article supplies the stress and the flow it reads.
 
-**Position.** The band's fluid slot, the non-quantum companion of [the Klein–Gordon polar fluid](klein-gordon-fluid-equations-from-the-polar-action.html) and the scalar member of the three non-quantum fluids.
+**Position.** The band's fluid slot, the non-quantum companion of [the Klein–Gordon polar fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/klein-gordon-fluid-equations-from-the-polar-action.html) and the scalar member of the three non-quantum fluids.
 
 ## The Field and Its Stress
 
@@ -121,7 +121,7 @@ The sound speed is not the ratio $p/\epsilon$. For a canonical scalar the adiaba
 
 ## The Non-Quantum Limit
 
-The complex scalar's chart is a different object, and the difference is the phase. [The Klein–Gordon polar fluid](klein-gordon-fluid-equations-from-the-polar-action.html) has a phase, a velocity that is the phase's gradient, a conserved current $\rho_{\mathrm{num}}V$, and no pressure: its quantum term is a stress and not a pressure, and [the spin-zero fluid](the-spin-zero-fluid.html) states that absence as the rung's own result.
+The complex scalar's chart is a different object, and the difference is the phase. [The Klein–Gordon polar fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/klein-gordon-fluid-equations-from-the-polar-action.html) has a phase, a velocity that is the phase's gradient, a conserved current $\rho_{\mathrm{num}}V$, and no pressure: its quantum term is a stress and not a pressure, and [the spin-zero fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid.html) states that absence as the rung's own result.
 
 The real scalar has none of these. Its velocity is the field's gradient, its density is the energy, its current is not conserved, and its pressure is the potential's. **The classical band's scalar is real**, and the two fluids are not the same object; the non-quantum limit removes the quantum potential and does not turn one into the other.
 
@@ -178,6 +178,6 @@ There is no conserved particle number and no phase. The scalar's continuity is t
 ## Further Reading
 
 - [The Central Scalar Field: Classical Dynamics](the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.html). The field and its static solution.
-- [The Klein–Gordon Fluid Equations from the Polar Action](klein-gordon-fluid-equations-from-the-polar-action.html). The complex companion, with a phase and a conserved current.
+- [The Klein–Gordon Fluid Equations from the Polar Action](../articles_internal/archives/Relativistic%20Quantum%20Theory/klein-gordon-fluid-equations-from-the-polar-action.html). The complex companion, with a phase and a conserved current.
 - [The Klein–Gordon Equation in the Non-Quantum Limit](the-klein-gordon-equation-in-the-non-quantum-limit.html). The quantum potential and its order.
 - [The Classical Scalar Thermodynamics](the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html). The thermal slot that reads this stress.

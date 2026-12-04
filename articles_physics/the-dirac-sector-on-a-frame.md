@@ -159,7 +159,7 @@ The sector's gap is the connection. The form of the antisymmetric part is comput
 
 ## Further Reading
 
-- [The Spin-Half Energy-Momentum Tensor](the-spin-half-energy-momentum-tensor.html), for the symmetric and antisymmetric parts, the Belinfante relation as imported, the count sixteen against eight, and the torque's kernel.
+- [The Spin-Half Energy-Momentum Tensor](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-energy-momentum-tensor.html), for the symmetric and antisymmetric parts, the Belinfante relation as imported, the count sixteen against eight, and the torque's kernel.
 - [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html), for the derivation of the spin law and the Frenkel condition as the vanishing of a scalar part.
 - [Torsion, Contorsion and the Spin Connection in Biquaternionic Form](torsion-contorsion-and-the-spin-connection-in-biquaternionic-form.html), for the torsion side of the equation this article's antisymmetric part would source.
 - [Matter Into the Frame: The Variation That Defines the Source](matter-into-the-frame-the-variation-that-defines-the-source.html), for the dictionary, the six directions that carry nothing, and the distinction between a kernel and a value.

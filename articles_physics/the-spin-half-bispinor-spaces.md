@@ -526,7 +526,7 @@ The two ideals are the two spinor chiralities: they are the eigenspaces of $-iR_
 - [The One-Sided Action and the Spin Representation](../articles_maths/the-one-sided-action-and-the-spin-representation.html), for the representation and its tensor square.
 - [Introduction to the Spin-Zero Centre Subspace](the-spin-zero-centre-subspace.html), for the carrier whose action is trivial, whose spectrum degenerates and whose norm separates.
 - [The Spinor Module in Biquaternionic Form and Its Lorentz Action](the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.html), for the module, the double cover and the one-sided action.
-- [The Dirac Equation in Biquaternionic Form](the-dirac-equation-in-biquaternionic-form.html), for the chiral pair in which the mass relates the two components.
+- [The Dirac Equation in Biquaternionic Form](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-form.html), for the chiral pair in which the mass relates the two components.
 - [Chiral Fermions in the Biquaternion Framework](chiral-fermions-in-the-biquaternion-framework.html), for the value decomposition, the mass selection rule and the correction that chirality is not the sector split.
 - [States, Observables and the Born Weight](states-observables-and-the-born-weight.html), for the state slice, the Bloch ball and the Born weight.
 - [Chirality and the Weyl Spinors](chiral-fermions-in-the-biquaternion-framework.html), for the two-component equations of the massless limit.

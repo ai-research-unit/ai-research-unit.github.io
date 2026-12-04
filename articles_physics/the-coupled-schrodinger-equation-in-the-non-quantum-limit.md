@@ -240,4 +240,4 @@ Order two is the free quantum potential, with the free size and the free non-uni
 - [The Lagrangian and the Coupled Schrödinger Equation in the Non-Quantum Limit](the-lagrangian-and-the-coupled-schrodinger-equation-in-the-non-quantum-limit.html), the same limit on the parent's action.
 - [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html), for the word and the free pair.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.
-- [The Nodal Set and Quantized Circulation](the-nodal-set-and-quantized-circulation.html), for the node and the quantisation of the loop integral.
+- [The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html), for the node and the quantisation of the loop integral.

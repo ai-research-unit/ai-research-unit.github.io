@@ -7,7 +7,7 @@
 
 The limit in one sentence. The word has four factors, its derivative has four brackets, and the limit assigns an order to each bracket: the phase's is order zero, the scale's and the frame's are order one, and the terms quadratic in them are order two.
 
-The parent supplies the four brackets. [The Dirac Equation in Biquaternionic Polar Variables](the-dirac-equation-in-biquaternionic-polar-variables.html) proves that for $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ the derivative is $\partial_{\imath}\tilde\Xi=\tilde\Xi\,\mathcal A_{\imath}$ with
+The parent supplies the four brackets. [The Dirac Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-polar-variables.html) proves that for $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ the derivative is $\partial_{\imath}\tilde\Xi=\tilde\Xi\,\mathcal A_{\imath}$ with
 
 $$
 \mathcal A_{\imath}=\tfrac12\partial_{\imath}\ln \varrho^{2}+i\,\partial_{\imath}\theta_{\mathrm{pha}}
@@ -211,7 +211,7 @@ Order two is not a term of this equation at all: it is first order, so the quadr
 
 ## Further Reading
 
-- [The Dirac Equation in Biquaternionic Polar Variables](the-dirac-equation-in-biquaternionic-polar-variables.html), the parent: the word, the four brackets, the current, the spin and the cone.
+- [The Dirac Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-dirac-equation-in-biquaternionic-polar-variables.html), the parent: the word, the four brackets, the current, the spin and the cone.
 - [The Lagrangian and the Dirac Equation in the Non-Quantum Limit](the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit.html), the same limit taken on the parent's action.
 - [Relativistic Mechanics from the Dirac Wave](relativistic-mechanics-from-the-dirac-wave.html), for the velocity's transport, the Lorentz force and the precession.
 - [The Klein–Gordon Equation in the Non-Quantum Limit](the-klein-gordon-equation-in-the-non-quantum-limit.html), the scalar companion, where order zero is a mass shell and nothing else.

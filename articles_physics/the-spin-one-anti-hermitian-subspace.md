@@ -526,7 +526,7 @@ The readings. Spin one is the adjoint representation, so the carrier is the alge
 - [Four-Vectors and the Interval](four-vectors-and-the-interval.html), for the sector as a representation space.
 - [Integer Spin Quantization and the Adjoint Action on the Material Sector](particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order.html), for the weights as polarizations.
 - [The Proca Equation: Massive Spin 1 in Biquaternionic Form](the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html) in *Biquaternion Universe Particle Standard Model Force-Free*, for the free equation that uses the sector, the two namings and the constraint.
-- [The Third Polarization and the Self-Dual Split of the Massive Field Strength](the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html), for the longitudinal state and the split.
+- [The Third Polarization and the Self-Dual Split of the Massive Field Strength](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html), for the longitudinal state and the split.
 - [The Self-Dual and Anti-Self-Dual Split: Spin 1 from the Bivector Plane](the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane.html), for the complex structure the sector acquires after complexification.
 - [The Generalized Bloch Ball for Spin 1](the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework.html), for the state space of a spin-one object.
 - [Maxwell's Equations in the Biquaternionic Formulation](maxwells-equations-in-the-biquaternionic-formulation.html), for the massless case and the two polarizations.

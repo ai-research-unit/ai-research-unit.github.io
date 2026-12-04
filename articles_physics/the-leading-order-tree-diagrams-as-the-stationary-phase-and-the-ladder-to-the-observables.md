@@ -32,7 +32,7 @@ $$
 \frac{\delta S}{\delta\Xi}+J=0 ,
 $$
 
-which is the Euler–Lagrange equation with the source. At $J=0$ the condition is $\delta S=0$, the classical equation of the corpus's [Klein–Gordon derivation](the-lagrangian-and-the-klein-gordon-equation.html).
+which is the Euler–Lagrange equation with the source. At $J=0$ the condition is $\delta S=0$, the classical equation of the corpus's [Klein–Gordon derivation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-lagrangian-and-the-klein-gordon-equation.html).
 
 The next order is the Gaussian about the saddle, and the next is the determinant of its second variation. Writing $\Xi=\Xi_{\mathrm{c}}+\eta$ and expanding,
 
@@ -192,7 +192,7 @@ Rung $3$ is where the ladder stops being algebraic. It assumes asymptotic separa
 
 ## Further Reading
 
-- [The Lagrangian and the Klein–Gordon Equation](the-lagrangian-and-the-klein-gordon-equation.html), the variation that stationary phase returns, worked on the scalar.
+- [The Lagrangian and the Klein–Gordon Equation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-lagrangian-and-the-klein-gordon-equation.html), the variation that stationary phase returns, worked on the scalar.
 - [The Feynman Rules and the Diagram Expansion: Propagators, Vertices, Loops and Symmetry Factors](the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html), the diagrams whose trees this article identifies with the solution, and that the ladder reduces.
 - [The Functional Determinant in Biquaternionic Form](the-functional-determinant-in-biquaternionic-form.html), the one-loop term as a determinant.
 - [The Limits of the Expansion: Gauge Fixing, Asymptotic Series and Strong Coupling](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html), the objects no finite order reaches, and the boundaries that apply to the numbers the ladder produces.

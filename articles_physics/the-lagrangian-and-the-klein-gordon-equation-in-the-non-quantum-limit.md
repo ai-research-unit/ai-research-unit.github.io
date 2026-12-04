@@ -6,7 +6,7 @@
 ## Introduction
 The limit in one sentence. Write the parent's polar action for the central field, delete the scale's kinetic term — one Lorentz scalar — and the two variations of what is left are the mass shell and the transport equation.
 
-The parent prints both halves. [The Lagrangian and the Klein–Gordon Equation in Polar Variables](the-lagrangian-and-the-klein-gordon-equation-in-polar-variables.html) writes the action first for the general element in the parameter basis, with a metric $g_{ab}$ on the parameter space, and then for the central field, where only the scale and the angle are left. The central action has three blocks, and this article deletes one.
+The parent prints both halves. [The Lagrangian and the Klein–Gordon Equation in Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-lagrangian-and-the-klein-gordon-equation-in-polar-variables.html) writes the action first for the general element in the parameter basis, with a metric $g_{ab}$ on the parameter space, and then for the central field, where only the scale and the angle are left. The central action has three blocks, and this article deletes one.
 
 The deletion is a Lorentz scalar, and that is this family's characteristic result. The deleted block is $(\partial_{r'_{t}}\varrho)^{2}-\lvert\vec\nabla_\Phi \varrho\rvert^{2}$, which is $(\partial \varrho)^{2}$ on the material sector and is invariant under every boost of the sector. **The limit therefore commutes with the Lorentz group**, and the truncated action is covariant. In the first-order family the deleted term is $\lvert\vec\nabla_\Phi \varrho\rvert^{2}$ alone, which is frame dependent, so there the limit is defined in a frame; here it is defined on the manifold.
 
@@ -190,10 +190,10 @@ The variational route's gain here is the covariance of the deletion and the visi
 | $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The parameter; one power per derivative of the scale |
 | $g_{ab}$ | The metric on the parameter space of the general element |
 ## Further Reading
-- [The Lagrangian and the Klein–Gordon Equation in Polar Variables](the-lagrangian-and-the-klein-gordon-equation-in-polar-variables.html), the parent: the sigma-model action, its restriction to the central field, and the two currents.
+- [The Lagrangian and the Klein–Gordon Equation in Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-lagrangian-and-the-klein-gordon-equation-in-polar-variables.html), the parent: the sigma-model action, its restriction to the central field, and the two currents.
 - [The Klein–Gordon Equation in the Non-Quantum Limit](the-klein-gordon-equation-in-the-non-quantum-limit.html), the companion: the same limit on the parent's pair, the two parameters, and the two denominators.
 - [The Lagrangian and the Schrödinger Equation in the Non-Quantum Limit](the-lagrangian-and-the-schrodinger-equation-in-the-non-quantum-limit.html), the first-order variational companion, where the deleted term is not a scalar.
-- [The Klein–Gordon Equation in Biquaternionic Polar Variables](the-klein-gordon-equation-in-biquaternionic-polar-variables.html), for the word and the exact pair.
+- [The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html), for the word and the exact pair.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.
 - [The Lagrangian and the Coupled Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), where the connection sits in the same three blocks.
 ## Verification

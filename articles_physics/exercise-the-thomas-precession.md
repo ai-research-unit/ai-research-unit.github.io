@@ -326,4 +326,4 @@ along $\vec a\times\vec v$, and the non-relativistic limit $\vec\omega_T\approx\
 - [Thomas Precession as a Biquaternion Rotor Effect](thomas-precession-as-a-biquaternion-rotor-effect.html), for the same rate obtained from the interval rotor directly rather than from the parents' angle formula.
 - [Exercise: Boosting a Four-Velocity and Rapidity Composition](exercise-boosting-a-four-velocity-and-rapidity-composition.html), for the discrete composition and the recorded direction gap in the parent.
 - [The Spinor Representation of the Lorentz Group in Biquaternionic Form](the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.html), for the one-sided action of the rotors that carries the spin.
-- [Exercise: The Non-Relativistic Limit and the Pauli Equation](exercise-the-non-relativistic-limit-and-the-pauli-equation.html), for the spin–orbit coupling and the Thomas factor of $\tfrac12$.
+- [Exercise: The Non-Relativistic Limit and the Pauli Equation](../articles_internal/archives/Relativistic%20Quantum%20Theory/exercise-the-non-relativistic-limit-and-the-pauli-equation.html), for the spin–orbit coupling and the Thomas factor of $\tfrac12$.

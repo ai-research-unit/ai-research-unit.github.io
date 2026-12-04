@@ -73,7 +73,7 @@ $$
 
 so $w=-1$: a static configuration sitting in its potential has the equation of state of a cosmological constant, while its four potentials sum to twice the potential and the pressure does not appear in the sum. **That is not a curiosity**: it is why a scalar's $w=-1$ is not evidence of a vacuum, and the radiation-like $w=\tfrac13$ appears only when a bath equipartitions the modes.
 
-**A rolling configuration.** $\tfrac12\sum_{k}\dot\Xi_{k}^{2}\gg V$ gives $w\to+1$ with $c_{s}^{2}=\mathrm{d}p/\mathrm{d}\varepsilon=1$ at fixed $V$ — the stiff end of the same interval, and the same stiff limit [the spin-zero fluid](the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html) states one rung down as $w\in[-1,+1]$.
+**A rolling configuration.** $\tfrac12\sum_{k}\dot\Xi_{k}^{2}\gg V$ gives $w\to+1$ with $c_{s}^{2}=\mathrm{d}p/\mathrm{d}\varepsilon=1$ at fixed $V$ — the stiff end of the same interval, and the same stiff limit [the spin-zero fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html) states one rung down as $w\in[-1,+1]$.
 
 **A bath of quanta.** With the occupations supplied from outside, $p=\varepsilon/3$ and $\varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4}$ with $g_{*}=60$ — fifteen vectors at two polarisations, sixteen scalars, eight Weyl fields at the fermionic weight, against $62$ counted components. The difference of four is $32/8$ and is the only place the chart's count and the thermal weight disagree.
 

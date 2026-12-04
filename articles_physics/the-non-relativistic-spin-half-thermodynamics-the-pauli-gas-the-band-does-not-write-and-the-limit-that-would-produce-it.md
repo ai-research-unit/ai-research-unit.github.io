@@ -33,7 +33,7 @@ $$
 
 The density and the spin density are in the band's variables; the flow and the pressure are not. So the closure's determinacy question can be posed and not answered: $(n,\vec s)$ do not fix a state, and the missing variables are exactly the ones that would.
 
-The spin density is the interesting one, because it is the variable [the classical band](the-spin-half-fluid-thermodynamics-a-spin-potential-named-and-an-antisymmetric-stress-that-carries-no-charge.html) names a potential for, defines and does not compute. Here the variable exists and the potential is still uncomputed, which is a sharper statement of the same gap.
+The spin density is the interesting one, because it is the variable [the classical band](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-thermodynamics-a-spin-potential-named-and-an-antisymmetric-stress-that-carries-no-charge.html) names a potential for, defines and does not compute. Here the variable exists and the potential is still uncomputed, which is a sharper statement of the same gap.
 
 ## The Polarisation, and What It Does to the Count
 

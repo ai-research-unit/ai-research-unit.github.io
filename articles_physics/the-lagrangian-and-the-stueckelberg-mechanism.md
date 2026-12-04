@@ -208,7 +208,7 @@ The boundary. The invariant combination and its biquaternionic form are the alge
 ## Further Reading
 
 - [The Stueckelberg Mechanism in Biquaternionic Form](the-stueckelberg-mechanism-in-biquaternionic-form.html) — the parent: the two fixing conditions, the propagator, the degree-of-freedom count.
-- [The Lagrangian and the Proca Equation](the-lagrangian-and-the-proca-equation.html) — the unitary-connection action, and the Lorenz condition as a consequence.
+- [The Lagrangian and the Proca Equation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-lagrangian-and-the-proca-equation.html) — the unitary-connection action, and the Lorenz condition as a consequence.
 - [The Lagrangian and the W and Z Bosons](the-lagrangian-and-the-w-and-z-bosons.html) — the non-abelian case, where the scalar is a Goldstone of a broken symmetry.
 - [The Stueckelberg Mechanism in Biquaternionic Form](the-stueckelberg-mechanism-in-biquaternionic-form.html) — the Proca obstruction in the algebra.
 - [Fixing the Representative in the Electroweak Theory: $R_\xi$ Conditions, Ghosts and the Goldstone Equivalence Theorem](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html) — the $\zeta$-dependent propagator in the non-abelian case.

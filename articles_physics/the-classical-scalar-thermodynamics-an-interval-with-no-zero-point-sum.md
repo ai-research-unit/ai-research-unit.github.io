@@ -86,5 +86,5 @@ That combination — the block's most robust equation of state and its only unco
 ## Further Reading
 
 - [The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html). The limit whose terms this article counts.
-- [The Spin-Zero Fluid's Thermodynamics](the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html). The same interval with $Q_{\mathrm{qnt}}$ present.
+- [The Spin-Zero Fluid's Thermodynamics](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html). The same interval with $Q_{\mathrm{qnt}}$ present.
 - [The Tree-Level Thermodynamics](the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html). The corner that refuses the zero-point sum where it exists.
