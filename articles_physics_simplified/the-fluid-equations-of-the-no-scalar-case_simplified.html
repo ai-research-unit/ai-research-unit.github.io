@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Equations of the No-Scalar Case: Fifteen Vorticities, a Fermion Current and No Condensate (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case&#x27;s fluid is the source-only fluid: fifteen self-transporting vorticities and the fermion current as the only source, with no condensate…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-equations-of-the-no-scalar-case-fifteen-vorticities-a-fermion-current-and-no-condensate-simplified"><strong>The Fluid Equations of the No-Scalar Case: Fifteen Vorticities, a Fermion Current and No Condensate (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fluid-equations-of-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case's fluid is the source-only fluid: fifteen self-transporting vorticities and the fermion
+current as the only source, with no condensate chart and no ordinary conservation anywhere.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-condensate-was">1. What the condensate was</h3>
+<p>The parent's scalar gave a density and a frame — a second fluid whose velocity was the frame. No $\Xi$, so no
+frame derivative, no condensate velocity, no second chart: the sixteen are absent, not frozen.</p>
+<h3 id="2-the-fifteen-vorticities">2. The fifteen vorticities</h3>
+<p>One per generator, self-transporting and nonlinear because $g_{4}\neq0$; the source is the fermion current and
+nothing else.</p>
+<h3 id="3-the-fermion-current">3. The fermion current</h3>
+<p>$j_{a,\imath}=\bar\xi\gamma_{\imath}T_{a}\xi$: the only source, in the adjoint, and not a chart — there is no
+frame to define a charge density in.</p>
+<h3 id="4-the-continuity">4. The continuity</h3>
+<p>$\sum D_{\imath}j_{a,\imath}=0$ and $\sum\varepsilon_{\imath}D_{\imath}E_{a,\imath}=g_{4}j_{a,t}$: covariant
+only. The ordinary divergence fails, and the case has no condensate whose charge could close it.</p>
+<h3 id="5-the-equation-of-state">5. The equation of state</h3>
+<p>Radiation-like at tree level, $p=\epsilon/3$; the trace vanishes at tree level and is the anomaly's, with
+$b_{0}=12$, at one loop.</p>
+<h3 id="6-the-complement">6. The complement</h3>
+<p>The no-force leaf keeps the condensate and loses the coupling; this case keeps the coupling and loses the
+condensate. Opposite ends of the same equation.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the vorticities, the current's properties, the thermodynamics and further reading.</li>
+</ul>
+<p>Kept: the absence of the condensate; the fifteen vorticities; the fermion current; the continuity; the equation
+of state; the complement.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

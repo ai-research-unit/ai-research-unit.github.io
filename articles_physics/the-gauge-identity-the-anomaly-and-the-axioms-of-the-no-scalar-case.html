@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case: A Vector-Like Theory, an Axial Anomaly and a Removable Theta — Biquaternion Universe</title>
+  <meta name="description" content="The question. Which of the model&#x27;s structural identities survive the deletion of the scalar, and which change?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case-a-vector-like-theory-an-axial-anomaly-and-a-removable-theta"><strong>The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case: A Vector-Like Theory, an Axial Anomaly and a Removable Theta</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Which of the model's structural identities survive the deletion of the scalar, and which
+change?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the gauge identity: untouched};\qquad
+\text{the gauge anomaly: cancelled because the fermions are vector-like};\qquad
+\text{the axioms: untouched}.\;}
+$$</p>
+<p>The Ward–Slavnov–Taylor identity holds because the gauge orbit is the parent's; the gauge anomaly cancels
+because each Dirac field is a fundamental plus an antifundamental; and the axioms of biquaternionic analysis are
+statements about the algebra and the derivative, not about the content. The axial anomaly remains and is the
+Goldstones' Wess–Zumino term.</p>
+<p><strong>Why the question is worth a article.</strong> A truncation can break a structure it does not mention. The case deletes
+a field; the deletion could have broken the identity that ties the vertex to the self-energy, or the anomaly
+cancellation that makes the theory consistent, or an axiom that the scalar's single-valuedness was needed for.</p>
+<p><strong>Position.</strong> Fifteenth article of <em>Biquaternion Universe Primordial Model No-Scalar</em>. It checks the identities
+the case inherits and defers the classical identity to <a href="../articles_physics/connection-curvature-and-the-bianchi-identity-in-biquaternionic-form.html">the gauge identity
+article</a>, the
+anomaly's coefficient to the anomaly article and the axioms to the axioms article.</p>
+<h2 id="the-gauge-identity">The Gauge Identity</h2>
+<p><strong>The classical statement.</strong> The curvature's Bianchi identity, $\sum_{\text{cyclic}}D_{\imath}F_{\jmath\kappa}=0$,
+implies the covariant conservation of the current, $\sum_{\imath}D_{\imath}j_{\imath}=0$. The identity is a
+consequence of the algebra and the derivative, and the case's algebra and derivative are the parent's.</p>
+<p><strong>The quantum statement.</strong> The Ward–Slavnov–Taylor identity, which ties the fermion–gauge vertex's divergence to
+the fermion self-energy's. Its content is $Z_{1}=Z_{2}$ in the transverse case, and it is what makes the
+coupling's counterterm a single number.</p>
+<p><strong>Why it survives.</strong> Because it is built from the gauge orbit: the structure constants, the covariant derivative
+and the ghost term. None of them mentions the scalar in the parent, so none of them loses anything in the case.
+The identity that the parent has, the case has.</p>
+<p><strong>What it would take to break it.</strong> A term in the density that couples the gauge field to a non-conserved
+current. The case has none: the fermion current is conserved and there is no scalar current to add.</p>
+<h2 id="the-gauge-anomaly">The Gauge Anomaly</h2>
+<p><strong>The cancellation.</strong> The gauge anomaly's coefficient is the sum over Weyl fields of the symmetrised trace
+$\operatorname{tr}(t_{a}\{t_{b},t_{c}\})$, with a sign for the conjugate. Each Dirac field contributes a
+fundamental and an antifundamental, whose traces are equal and opposite, so each Dirac field cancels itself and
+the total is zero.</p>
+<p><strong>Why the case has it and the parent must check it too.</strong> Both are vector-like in the gauge interaction — the
+fermions are Dirac, not chiral — so both cancel. The case's cancellation is the simpler statement because there
+are four Dirac fields and no Yukawa to complicate the counting: four self-cancelling pairs.</p>
+<p><strong>What the cancellation is not.</strong> It is not the axial anomaly's cancellation. The axial anomaly is nonzero, it is
+the reason the Goldstones have a Wess–Zumino term, and it is the subject of the next section.</p>
+<p><strong>The check.</strong> With eight Weyl fields arranged as four Dirac fields, the gauge anomaly cancels pairwise; a
+chiral arrangement — four left-handed and no right-handed — would not. The case's arrangement is the Dirac one,
+and the cancellation follows.</p>
+<h2 id="the-axial-anomaly">The Axial Anomaly</h2>
+<p><strong>The statement.</strong> The axial current's divergence is proportional to the topological density,
+$\sum_{\imath}\partial_{\imath}j^{5}_{\imath}\propto\sum F\tilde F$, with a coefficient that counts the Weyl
+fields: eight, or four Dirac.</p>
+<p><strong>Why it is not cancelled.</strong> It cannot be: the axial anomaly is a property of the measure and not of a
+cancellation among fields. The case's eight Weyl fields make it nonzero, and its coefficient is the Wess–Zumino
+term's in the chiral theory.</p>
+<p><strong>What it does in the phase.</strong> It makes the theta angle's rotation a symmetry only up to the measure's Jacobian;
+since the fermions are massless, the rotation is free and $\theta_{4}$ is unobservable, exactly as the promotion
+article states.</p>
+<p><strong>What it does below condensation.</strong> It fixes the Wess–Zumino term and the anomalous decays of the Goldstones:
+the case's version of $\pi^{0}\to\gamma\gamma$, with fifteen Goldstones instead of eight.</p>
+<h2 id="the-identity-written">The Identity, Written</h2>
+<p><strong>The Ward identity.</strong> For the fermion–gauge vertex,</p>
+<p>$$
+q_{\imath}\Gamma^{\imath}_{a}(p+q,p)=g_{4}t_{a}\Bigl[S^{-1}(p+q)-S^{-1}(p)\Bigr],
+$$</p>
+<p>with $S$ the massless fermion propagator. The right-hand side is the difference of two inverse propagators,
+and the identity says that the vertex's longitudinal part is fixed by the self-energy and by nothing else.</p>
+<p><strong>What it forces.</strong> $Z_{1}=Z_{2}$: the vertex's renormalisation equals the fermion's. The consequence is that the
+gauge coupling's counterterm is one number and not two, which is what makes <em>one coupling</em> survive
+renormalisation. In a theory with a scalar Yukawa, the same identity holds and the scalar's diagrams must respect
+it; the case has none to respect it with.</p>
+<p><strong>The masslessness's role.</strong> With $m=0$ the identity's right-hand side has no mass term, and the vertex is
+transverse in the sense that $q\cdot\Gamma$ vanishes on the free shell. The case's declared zero is therefore
+load-bearing here too: a mass would add a term proportional to the Yukawa coupling and would put a second number
+in the identity.</p>
+<p><strong>The ghost's part.</strong> The full Slavnov–Taylor system includes the ghost–gluon vertex, whose identity ties the
+ghost's wave-function renormalisation to the gauge one. The case's ghost sector is the parent's, with fifteen
+ghosts; no scalar enters the ghost's identity and none is lost.</p>
+<h2 id="the-anomalys-arithmetic">The Anomaly's Arithmetic</h2>
+<p><strong>The coefficient's counting.</strong> Each Weyl field contributes one unit to the axial anomaly's coefficient, so the
+case's eight contribute eight, and four Dirac fields contribute two units each. The statement is a count of
+Weyl fields and not a computation of a triangle: the triangle's value per Weyl field is the corpus's and is
+cited.</p>
+<p><strong>Why the singlet and the non-singlet differ.</strong> The singlet axial current's divergence is
+$\propto\sum_{f}F\tilde F$ with the sum over Weyl fields; the non-singlet's carries
+$\operatorname{tr}(t_{a}\{t_{b},t_{c}\})$-type coefficients and is anomalous as well, because the $d^{abc}$
+tensor is nonzero for $\mathrm{SU}(4)$. What distinguishes the two is not a trace — every generator is traceless
+— but the tensor that multiplies the triangle.</p>
+<p><strong>The theta shift.</strong> A chiral rotation by $\alpha$ shifts $\theta_{4}$ by $2N_{f}\alpha=8\alpha$ in the case's
+normalisation. Because the fermions are massless, no mass term obstructs the rotation, so $\theta_{4}$ can be
+rotated away: the anomaly is what makes the angle a redundancy rather than a parameter.</p>
+<p><strong>What the arithmetic protects.</strong> Without the anomaly the theta angle would be an arbitrary parameter of the
+case and the vacuum would be a family; with it, the angle is fixed to zero by a rotation and the vacuum is one.
+The count of Weyl fields is therefore the count of the redundancy's size.</p>
+<h2 id="the-axioms-one-by-one">The Axioms, One by One</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>axiom</th>
+<th>what it fixes</th>
+<th>does the deletion touch it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the algebra</td>
+<td>the multiplication of the coordinates</td>
+<td>no: the arena is the algebra</td>
+</tr>
+<tr>
+<td>the derivative $\partial/\partial R_{\imath}$</td>
+<td>the index structure of every row</td>
+<td>no: the derivative is defined on the arena</td>
+</tr>
+<tr>
+<td>single-valuedness</td>
+<td>that a field is a function</td>
+<td>no: automatic for a function</td>
+</tr>
+<tr>
+<td>the unit metric $g=\mathrm{diag}(1,1,1,1)$</td>
+<td>all indices low, no raising</td>
+<td>no: the metric is the arena's</td>
+</tr>
+<tr>
+<td>the trace as the only invariant</td>
+<td>the form of every admissible term</td>
+<td>no: the trace is the algebra's</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The reading.</strong> The second column is a list of arena properties and the third a list of <em>no</em>. The deletion
+removed a field, and a field is not an axiom; the axioms are what the fields are written in.</p>
+<p><strong>The one axiom the case leans on hardest.</strong> The unit metric. With all indices low and no raised index, the
+two-row density's contractions are unambiguous: $\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ is
+a sum of squares and not a trace over a metric. The case's positivity of the gauge action is the unit metric's,
+and the scalar's absence does not change it.</p>
+<p><strong>What the axioms do not supply.</strong> They do not supply the content: which representation the fermions sit in,
+how many there are, and whether a scalar exists are model choices and not axioms. That separation is the
+article's subject in one sentence.</p>
+<h2 id="the-axioms">The Axioms</h2>
+<p><strong>Which axioms.</strong> The corpus's axioms of biquaternionic analysis — the algebra, the derivative $\partial/\partial
+R_{\imath}$, the single-valuedness of the functions, the unit metric $g=\mathrm{diag}(1,1,1,1)$ — and the model's
+axioms built on them.</p>
+<p><strong>Why they survive.</strong> Because they are statements about the arena: the algebra of the coordinates, the definition
+of the derivative, the requirement that a function be single-valued, the metric that contracts indices. The
+scalar is a field in the arena, not a part of it.</p>
+<p><strong>The one that could have mattered.</strong> Single-valuedness. The case's fields are functions on the arena, and a
+function is single-valued by construction; the requirement is therefore satisfied automatically and is idle
+rather than violated. Nothing in the truncation weakens it, and nothing in the case needs a multi-valued field.</p>
+<p><strong>What the axioms do in the case.</strong> They fix the index conventions — all indices low, no raised index, unit
+metric — and they make the algebra's trace the only invariant available. The case uses them exactly as the parent
+does.</p>
+<h2 id="what-the-truncation-does-not-touch">What the Truncation Does Not Touch</h2>
+<p><strong>A list.</strong> The gauge identity; the anomaly cancellation; the axioms; the group; the derivative; the metric; the
+index conventions; the ghost term; the gauge-fixing term.</p>
+<p><strong>Why the list is long.</strong> Because the truncation is a deletion of a block and not a change of the arena. The
+case is the parent with the scalar's row removed, and rows do not carry identities.</p>
+<p><strong>What the list means for the reader.</strong> A reader who knows the parent's identities knows the case's. The case's
+articles do not re-derive them, and this article is where that is said once.</p>
+<h2 id="what-would-break-if-the-content-changed">What Would Break If the Content Changed</h2>
+<p><strong>A chiral arrangement.</strong> Four left-handed Weyl fields and no right-handed would make the gauge anomaly nonzero
+and the theory inconsistent. The case's Dirac arrangement is what saves it.</p>
+<p><strong>A different group.</strong> $\mathrm{SU}(3)$ has $d_{abc}$ nonzero in the same way; the anomaly's structure would
+change in its coefficients but not in its cancellation for a vector-like content.</p>
+<p><strong>A different number of Weyl fields.</strong> The axial anomaly's coefficient would change; the cancellation would not.
+The case's eight is a choice, and the choice is visible in the axial anomaly and not in the gauge one.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not derive the identity, which is <a href="../articles_physics/connection-curvature-and-the-bianchi-identity-in-biquaternionic-form.html">the gauge identity
+article</a>'s. It does
+not compute the anomaly's coefficient, which is the anomaly article's. It does not state the axioms from
+scratch, which is the axioms article's. And it does not discuss the Wess–Zumino term's derivation, which is the
+chiral theory's.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Bianchi identity and covariant current conservation: the parent's, untouched.</li>
+<li>Ward–Slavnov–Taylor; $Z_{1}=Z_{2}$; one number controls the running.</li>
+<li>Gauge anomaly cancels pairwise: four Dirac fields, each fundamental plus antifundamental.</li>
+<li>Axial anomaly nonzero: eight Weyl fields; it fixes the Wess–Zumino term.</li>
+<li>$\theta_{4}$ unobservable because the fermions are massless.</li>
+<li>Axioms: algebra, derivative, single-valuedness, unit metric; all untouched.</li>
+<li>Single-valuedness is idle in the case, not violated.</li>
+<li>What would break: a chiral arrangement, not a smaller content.</li>
+<li>The axial coefficient counts eight Weyl fields; the rotation shifts $\theta_{4}$ by $8\alpha$.</li>
+<li>The non-singlet axial current is anomalous through $d^{abc}$, not through a trace: every generator is
+    traceless.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case inherits the parent's gauge identity unchanged, because the identity is built from the gauge orbit and
+the orbit is the parent's. Its gauge anomaly cancels pairwise, because its fermions are four Dirac fields and each
+is a fundamental plus an antifundamental; its axial anomaly does not cancel and becomes the Goldstones'
+Wess–Zumino term. The axioms of biquaternionic analysis are statements about the arena — the algebra, the
+derivative, single-valuedness, the unit metric — and the deletion of a field does not touch them;
+single-valuedness is automatic for the case's fields and the truncation weakens no requirement. The
+truncation leaves every identity it does not mention intact, and that is the article's point.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\sum D_{\imath}F_{\jmath\kappa}=0$</td>
+<td>the Bianchi identity</td>
+</tr>
+<tr>
+<td>$Z_{1}=Z_{2}$</td>
+<td>the Ward–Slavnov–Taylor content</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}(t_{a}\{t_{b},t_{c}\})$</td>
+<td>the gauge anomaly's coefficient, zero here</td>
+</tr>
+<tr>
+<td>$\sum F\tilde F$</td>
+<td>the axial anomaly's density</td>
+</tr>
+<tr>
+<td>$\partial/\partial R_{\imath}$</td>
+<td>the derivative axiom</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="connection-curvature-and-the-bianchi-identity-in-biquaternionic-form.html">Connection, Curvature and the Bianchi Identity in Biquaternionic Form</a>. The classical identity.</li>
+<li><a href="anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation</a>. The triangle and the angle.</li>
+<li><a href="the-osterwalder-schrader-axioms-in-biquaternionic-form.html">The Osterwalder–Schrader Axioms in Biquaternionic Form</a>. The arena.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$</a>. The potential the case does not have.</li>
+<li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-qcd.html">The Gauge Identity, the Anomaly and the Axioms of QCD</a>. The parent's version.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

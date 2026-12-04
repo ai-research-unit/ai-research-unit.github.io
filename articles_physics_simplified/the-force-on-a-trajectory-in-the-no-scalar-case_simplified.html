@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Force on a Trajectory in the No-Scalar Case: The Two Wong Terms and No Scalar Force (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The force law is two equations: the Lorentz-like term and the charge&#x27;s precession in the adjoint. One coupling, no scalar force, no potential…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-force-on-a-trajectory-in-the-no-scalar-case-the-two-wong-terms-and-no-scalar-force-simplified"><strong>The Force on a Trajectory in the No-Scalar Case: The Two Wong Terms and No Scalar Force (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-force-on-a-trajectory-in-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The force law is two equations: the Lorentz-like term and the charge's precession in the adjoint.
+One coupling, no scalar force, no potential gradient.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-terms">1. The two terms</h3>
+<p>$$
+\frac{\mathrm d p_{\imath}}{\mathrm d s}=g_{4}\sum_{a}Q_{a}F_{a,\imath\jmath}\dot r^{\jmath},
+\qquad
+\frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
+$$</p>
+<p>The first changes the momentum; the second parallel-transports the charge. There is no third term.</p>
+<h3 id="2-why-the-precession-is-not-optional">2. Why the precession is not optional</h3>
+<p>Without it the pair would not be gauge-covariant: the Lorentz term would not transform as a vector. The
+precession is what makes the charge a section of a bundle rather than a list of numbers, and it implies that a
+charge initially in one colour direction populates all fifteen on a generic curve.</p>
+<h3 id="3-what-is-conserved">3. What is conserved</h3>
+<p>$\sum_{a}Q_{a}Q_{a}$ is conserved by the pair. Nothing else: there is no scalar charge and no potential energy
+to trade with.</p>
+<h3 id="4-what-is-absent">4. What is absent</h3>
+<p>The parent's scalar force ($\partial V/\partial\Xi^{\dagger}$) and the scalar's contribution to the precession.
+No mass-dependent term either, because no Higgs mechanism gives the probe a mass. No fifth force: no scalar to
+mediate one.</p>
+<h3 id="5-the-force-law-is-a-conservation-law">5. The force law is a conservation law</h3>
+<p>The trajectory's current $j_{a,\jmath}(r)=\int\mathrm ds\,Q_{a}\dot r_{\jmath}\delta^{4}(r-r(s))$ is covariantly
+conserved, and the Wong equations are the characteristics of that conservation. The force law and the field
+equation are two readings of one identity.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the two terms from the action, the gauge-covariance argument in full, and further reading.</li>
+</ul>
+<p>Kept: the two terms; why the precession is not optional; what is conserved; what is absent; the force law as a conservation law.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

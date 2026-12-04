@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of the No-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Two-Row Display (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case has fifteen connections in the adjoint and eight Weyl fields in — four Dirac, sixteen states — and no scalar. At dimension four the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-the-no-scalar-case-fifteen-connections-eight-weyl-fields-and-a-two-row-display-simplified"><strong>The Fields and Admissible Terms of the No-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Two-Row Display (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fields-and-admissible-terms-of-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case has fifteen connections in the adjoint and eight Weyl fields in
+$\mathbf4\oplus\bar{\mathbf4}$ — four Dirac, sixteen states — and no scalar. At dimension four the content
+admits four structures: the curvature square, the fermion kinetic term, the bare mass and the theta term. The
+mass is declared zero, the theta term is a total derivative, so two rows are written and three interaction
+types survive: $AAA$, $AAAA$ and $\bar\xi A\xi$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-content">1. The content</h3>
+<p>$$
+15\ \text{connections in }\mathbf{15},\qquad
+8\ \text{Weyl fields in }2\times(\mathbf4\oplus\bar{\mathbf4})=4\ \text{Dirac}=16\ \text{states}.
+$$</p>
+<p>No scalar: not frozen, not constrained, not integrated out. Its sixteen real components are absent from the
+field list, the measure and the Fock space.</p>
+<h3 id="2-what-the-representations-allow">2. What the representations allow</h3>
+<p>$\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$ contains a singlet, so a Dirac mass exists and is one
+number on all four lines. $\mathbf4\otimes\mathbf4=\mathbf{10}\oplus\mathbf6$ contains none, so no Majorana
+mass. A gauge mass is forbidden by the Proca obstruction: the gauge shift makes a term linear in $A$ that no
+local counterterm cancels.</p>
+<h3 id="3-the-census">3. The census</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>structure</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>curvature square</td>
+<td>admitted, written</td>
+</tr>
+<tr>
+<td>fermion kinetic term</td>
+<td>admitted, written</td>
+</tr>
+<tr>
+<td>bare mass</td>
+<td>admitted, declared zero</td>
+</tr>
+<tr>
+<td>theta term</td>
+<td>admitted, removed by a total derivative</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three admissible, two written. The four-fermion term and $F^{3}$ are dimension six and out of the display; the
+fixing and the ghost are the promotion's and not the density's.</p>
+<h3 id="4-the-three-interaction-types">4. The three interaction types</h3>
+<p>$AAA$ and $AAAA$ from the curvature, with the eighty nonzero brackets; $\bar\xi A\xi$ from the fermion kinetic
+term, with $-ig_{4}\gamma_{\imath}t_{a}$. No $A\Xi\Xi$, no $AA\Xi\Xi$, no quartic, no Yukawa — because there is
+no $\Xi$ to write them in.</p>
+<h3 id="5-the-symmetry">5. The symmetry</h3>
+<p>The exact flavour symmetry is $\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}\times\mathrm{U}(1)_{V}$: no Yukawa
+breaks it. The singlet axial $\mathrm{U}(1)_{A}$ is anomalous; the non-singlet $\mathrm{SU}(4)_{A}$ is not,
+because $\operatorname{tr}t_{a}=0$. The gauge symmetry is vector-like: cubic index $+1-1=0$, so it is
+anomaly-free.</p>
+<h3 id="6-what-the-symmetry-is-not">6. What the symmetry is not</h3>
+<p>Not gauged, so no flavour bosons. Not the gauge group, although the letters agree: the gauge group acts on the
+quartet index, the flavour group on the four copies. The condensate would break the flavour symmetry; the gauge
+symmetry is never broken in the phase.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The product-rule derivations, the Proca argument in full, the anomaly coefficients, and further reading.</li>
+</ul>
+<p>Kept: the content; what the representations allow; the census; the three interaction types; the symmetry; what the symmetry is not.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the No-Scalar Case: The Gauge–Fermion Fock Space and the Missing Sixteen (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The parent&#x27;s informational construction on a smaller state space: the gauge–fermion Fock space of forty-six modes, the grading unchanged, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-no-scalar-case-the-gaugefermion-fock-space-and-the-missing-sixteen-simplified"><strong>The Informational Sector in the No-Scalar Case: The Gauge–Fermion Fock Space and the Missing Sixteen (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-informational-sector-in-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The parent's informational construction on a smaller state space: the gauge–fermion Fock space of
+forty-six modes, the grading unchanged, and the missing sixteen as the case's signature.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-state-space">1. The state space</h3>
+<p>Thirty gauge modes and sixteen fermion modes: forty-six. No scalar factor — not frozen, absent.</p>
+<h3 id="2-the-grading">2. The grading</h3>
+<p>The quartet index is the gauge index, and the two sectors and three densities are the parent's, because the
+grading is the algebra's and the algebra is whole.</p>
+<h3 id="3-the-missing-sixteen">3. The missing sixteen</h3>
+<p>The parent's sixteen scalar directions are gone from every density. The absence is a missing factor, not a partial
+trace: the two state spaces are different spaces.</p>
+<h3 id="4-the-entropy">4. The entropy</h3>
+<p>The standard gauge–fermion entropy, with no scalar term, no scalar entanglement and no sixteen-fold degeneracy.</p>
+<h3 id="5-the-composition-answer">5. The composition answer</h3>
+<p>The parent's: the fermion's quartet index is the gauge index, so there is no separate colour factor to compose.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the construction, the entropy's computation, the QCD comparison and further reading.</li>
+</ul>
+<p>Kept: the state space; the grading; the missing sixteen; the entropy; the composition answer.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

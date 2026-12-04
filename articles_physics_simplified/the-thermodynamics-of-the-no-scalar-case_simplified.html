@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Thermodynamics of the No-Scalar Case: Forty-Six Degrees of Freedom, a Radiation Equation of State and a Trace That Is Purely Quantum (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case&#x27;s thermodynamics is a gauge–fermion gas: states,, at tree level, and a trace that vanishes at tree level and is the anomaly&#x27;s at one loop…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-thermodynamics-of-the-no-scalar-case-forty-six-degrees-of-freedom-a-radiation-equation-of-state-and-a-trace-that-is-purely-quantum-simplified"><strong>The Thermodynamics of the No-Scalar Case: Forty-Six Degrees of Freedom, a Radiation Equation of State and a Trace That Is Purely Quantum (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-thermodynamics-of-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case's thermodynamics is a gauge–fermion gas: $46$ states, $g_{*}=44$, $p=\epsilon/3$ at tree level,
+and a trace that vanishes at tree level and is the anomaly's at one loop with $b_{0}=12$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-count">1. The count</h3>
+<p>Fifteen gauge bosons, two polarisations each: $30$. Four Dirac fields, four states each: $16$. Total $46$; the
+parent's $60$ differs by the scalar's sixteen.</p>
+<h3 id="2-the-weight">2. The weight</h3>
+<p>$g_{*}=30+\tfrac78\cdot16=44$: the seven-eighths is the Fermi factor, and the scalar's absence removes sixteen
+bosonic states.</p>
+<h3 id="3-the-equation-of-state">3. The equation of state</h3>
+<p>$p=\epsilon/3$, exact at tree level because every field is massless: no mass threshold, since the scalar's masses
+are gone.</p>
+<h3 id="4-the-trace">4. The trace</h3>
+<p>Zero at tree level; at one loop $\frac{b_{0}}{32\pi^{2}}F^{2}$ with $b_{0}=12$. The trace anomaly and the running
+are two readings of one divergence.</p>
+<h3 id="5-the-temperature">5. The temperature</h3>
+<p>A boundary condition, not an output of the action; no phase transition above $M_{\mathrm{VR}}$ because there is no
+order parameter.</p>
+<h3 id="6-not-conformal">6. Not conformal</h3>
+<p>The coupling runs, so the fluid is not a conformal fluid; the trace is the running's shadow.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the closure, the lattice's transition, the fluid's equations and further reading.</li>
+</ul>
+<p>Kept: the count; the weight; the equation of state; the trace; the temperature; the refusal of conformality.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

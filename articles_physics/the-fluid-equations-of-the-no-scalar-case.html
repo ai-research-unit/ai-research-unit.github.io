@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Equations of the No-Scalar Case: Fifteen Vorticities, a Fermion Current and No Condensate — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent&#x27;s action reads as one fluid: fifteen vorticity potentials, a four-component condensate whose frame is the velocity, and one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-equations-of-the-no-scalar-case-fifteen-vorticities-a-fermion-current-and-no-condensate"><strong>The Fluid Equations of the No-Scalar Case: Fifteen Vorticities, a Fermion Current and No Condensate</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-fluid-equations-of-the-no-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent's action reads as one fluid: fifteen vorticity potentials, a four-component
+condensate whose frame is the velocity, and one covariant continuity. What is that fluid when the condensate is
+absent and the fermion current is the only source?</p>
+<p><strong>Two notations, fixed once.</strong> $\vec E_{a}$ is the electric field of the fifteen connections,
+$E_{a,\imath}=F_{a,\imath t}$, and $\partial\!\cdot\!X_{a}\equiv\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}X_{a,\imath}$
+is the weighted divergence of the parent's conventions, with $D_{\imath}$ in place of $\partial_{\imath}$ when it
+carries a $D$. Nothing else is notation the parent does not already fix.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the source-only fluid: fifteen vorticities, a fermion current }j_{a,\imath},\
+\text{and no condensate chart at all.}\;}
+$$</p>
+<p>The case's fluid is the parent's with one object removed and one object promoted: the sixteen-component condensate
+leaves with the scalar rows, and the fermion current becomes the fluid's only source. The vorticities are the
+gauge fields' and they are self-transporting, because $g_{4}\neq0$; what is missing is the second fluid the
+condensate supplied.</p>
+<p><strong>Position.</strong> Sixteenth article of <em>Biquaternion Universe Primordial Model No-Scalar</em>. It states the reduction and
+the source-only continuity and defers the derivation to <a href="../articles_physics/su4-fluid-equations-from-the-primordial-action.html">the $\mathrm{SU}(4)$ fluid
+article</a>.</p>
+<h2 id="what-the-condensate-was">What the Condensate Was</h2>
+<p><strong>The parent's second object.</strong> The scalar's sixteen components gave a four-component condensate — a density and
+a frame — and the frame was the fluid's velocity. The vorticity potentials and the condensate were the parent's
+two objects, coupled through the frame derivative.</p>
+<p><strong>The case's absence.</strong> No $\Xi$, so no frame derivative, no condensate velocity and no second chart. The sixteen
+are absent, not frozen: there is no field whose gradient could be a velocity.</p>
+<p><strong>What survives.</strong> The connection's fifteen vorticities, the fermion current, and the gauge field's own
+self-interaction. The fluid is one-species and the second species is gone.</p>
+<p><strong>Why it is not the no-force case.</strong> The no-force case has the condensate and loses the self-interaction; this
+case has the self-interaction and loses the condensate. The two leaves are complementary in the fluid chart as they
+are in the action.</p>
+<h2 id="the-fifteen-vorticities">The Fifteen Vorticities</h2>
+<p><strong>The definition.</strong> One vorticity potential per generator, fifteen in all, read from the connection as the
+parent's $\mathrm{SU}(4)$ fluid article reads them.</p>
+<p><strong>The transport.</strong> Self-transporting and nonlinear, because $g_{4}\neq0$: the vorticity is advected by its own
+field and stirred by the commutator.</p>
+<p><strong>The source.</strong> The fermion current, and nothing else: no condensate current to add, no frame derivative to
+subtract.</p>
+<p><strong>The count.</strong> Fifteen, not one: the non-abelian vorticity is a fifteen-vector and each component has its own
+equation.</p>
+<h2 id="the-fermion-current">The Fermion Current</h2>
+<p><strong>The object.</strong> $j_{a,\imath}=\bar\xi\gamma_{\imath}T_{a}\xi$, the Noether current of the fermion row, in the
+adjoint because the fermions are in the fundamental and the current carries one generator.</p>
+<p><strong>The role.</strong> It is the fluid's only source: the Gauss law's right-hand side and the vorticity equation's
+forcing.</p>
+<p><strong>What it is not.</strong> It is not a charge density in the fluid's frame: there is no frame, because there is no
+condensate to define one. The current is a source and not a chart.</p>
+<p><strong>The conservation.</strong> Covariantly conserved,
+$\sum_{\imath}D_{\imath}j_{a,\imath}=0$, with the covariant derivative the fluid's own. The ordinary divergence
+does not vanish, and the failure is the connection's.</p>
+<h2 id="the-gauss-law-written-out">The Gauss Law, Written Out</h2>
+<p><strong>The equation.</strong> In the parent's notation the sourced Gauss law is</p>
+<p>$$
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}E_{a,\imath}=g_{4}j_{a,t},
+\qquad a=1,\dots,15,
+$$</p>
+<p>fifteen equations, one per generator, with the covariant divergence carrying the commutator
+$g_{4}\sum_{b,c}f_{abc}A_{b,\imath}E_{c,\imath}$. The right-hand side is the fermion current's timelike
+component; there is no scalar term because there is no scalar charge.</p>
+<p><strong>The constraint's status.</strong> The equation is a constraint and not an evolution equation: it fixes $E$'s
+longitudinal part in terms of the sources at each time. The case's fluid therefore has fifteen constraints and
+forty-five evolution equations — three per generator — and the count is the parent's with the scalar's equations
+removed.</p>
+<p><strong>The compatibility.</strong> Taking the covariant divergence of the Gauss law and using the current's conservation gives
+an identity, not a new equation: the constraint is preserved by the evolution because the current is conserved
+covariantly. The check is the fluid's version of the Ward identity, and it holds for the same reason.</p>
+<p><strong>What the scalar would have added.</strong> A scalar charge density, $\rho_{\Xi}=\bar\Xi\,T_{a}\Xi$-like, on the
+right-hand side, and one more conserved current. The case's Gauss law has one source term where the parent's had
+two, and the second's absence is the deletion read as a constraint.</p>
+<h2 id="the-vorticitys-transport-equation">The Vorticity's Transport Equation</h2>
+<p><strong>The object.</strong> The vorticity is the curl of the connection, $\omega_{a,\imath}=\epsilon_{\imath\jmath k}
+\partial_{\jmath}A_{a,k}$, one three-vector per generator: forty-five components in all, fifteen vorticities.</p>
+<p><strong>The equation's shape.</strong> Taking the curl of the Yang–Mills equation gives</p>
+<p>$$
+D_{t}\omega_{a}=\omega_{a}\!\cdot\!\nabla v_{a}+\text{(commutator)}\;+\;\nabla\times(g_{4}j_{a}),
+$$</p>
+<p>with $v$ the connection's own velocity reading and the commutator the non-abelian stirring. The three terms are
+the parent's three: advection, stretching and the source's curl.</p>
+<p><strong>What is missing.</strong> The baroclinic term. In the parent it came from the condensate's frame, $\nabla\rho\times
+\nabla p$ with $\rho$ the condensate density; the case has no condensate density, so the term is absent. The
+fluid is barotropic by construction and not by assumption.</p>
+<p><strong>Why the stirring does not freeze the vorticity in.</strong> In an ideal barotropic fluid the vorticity is frozen into
+the fluid. Here the commutator term breaks the frozen-in statement: the vorticity is advected by the connection's
+velocity and simultaneously rotated in the adjoint by the connection itself. The case is as far from a
+Helmholtz fluid as the parent is, and for the same reason — the non-abelian term — with the scalar's contribution
+removed.</p>
+<h2 id="why-there-are-no-clebsch-variables">Why There Are No Clebsch Variables</h2>
+<p><strong>The parent's pair.</strong> The Clebsch representation writes a velocity as $\nabla\phi+\alpha\nabla\beta$, and the
+parent's fluid admits it because its vorticity is a curl of a potential and the potential's gradient is the
+frame.</p>
+<p><strong>The case's obstruction.</strong> Two obstructions, either sufficient. First, the vorticity is a fifteen-vector and a
+Clebsch pair is a scalar pair; the non-abelian index has no scalar partner. Second, the frame was the
+condensate's, and the case has no condensate: there is no density whose gradient could supply the $\nabla\beta$.</p>
+<p><strong>The contrast with the no-force case.</strong> There, $g_{4}=0$ and each of the fifteen abelian vorticities is the curl
+of an abelian potential, so fifteen independent Clebsch pairs exist. The two leaves differ by exactly the term
+that makes the non-abelian vorticity non-integrable, and the fluid chart shows it before any amplitude does.</p>
+<p><strong>What the article claims instead.</strong> Not a decomposition but a count: fifteen vorticities, forty-five components,
+three transport equations each, one source, and no scalar chart. The fluid is described by its fields and not by
+potentials.</p>
+<h2 id="the-energy-flux">The Energy Flux</h2>
+<p><strong>The fifteen Poynting vectors.</strong> Each generator has its own, $S_{a,\imath}=\epsilon_{\imath\jmath k}E_{a,\jmath}
+B_{a,k}$, and the total flux is their sum. With no scalar there is no scalar contribution to the stress tensor at
+tree level, so the flux is the gauge and fermion parts and nothing else.</p>
+<p><strong>The fermion's part.</strong> The Dirac stress tensor, $\tfrac{i}{2}\bar\xi\gamma_{(\imath}
+\overleftrightarrow{D}_{\jmath)}\xi$, traceless at tree level because the fermion is massless. Its tracelessness is
+the fluid's tree-level radiation equation of state read locally.</p>
+<p><strong>The conservation.</strong> $\partial_{\imath}T^{\imath\jmath}=0$ holds on shell and is the fluid's energy continuity;
+at one loop the trace is the anomaly's, with $b_{0}=12$, and the conservation survives because the anomaly is a
+total derivative's coefficient and not a source.</p>
+<p><strong>What the flux is not.</strong> It is not a heat flux: there is no temperature gradient in the fluid's equations. The
+temperature of <em>The Thermodynamics</em> is a boundary condition on the state and not a field in the fluid.</p>
+<h2 id="the-continuity">The Continuity</h2>
+<p><strong>The covariant statement.</strong></p>
+<p>$$
+\sum_{\imath}D_{\imath}j_{a,\imath}=0,
+\qquad
+\sum_{\imath}\varepsilon_{\imath}D_{\imath}E_{a,\imath}=g_{4}j_{a,t}.
+$$</p>
+<p>The first is the current's conservation and the second is the sourced Gauss law; the two are one statement about
+the fluid's source, read twice.</p>
+<p><strong>The ordinary statement.</strong> The ordinary divergence does not vanish, because the covariant one carries the
+commutator. The case has no condensate whose charge could close ordinarily, so the failure is total: there is no
+conserved ordinary charge anywhere in the fluid.</p>
+<p><strong>The contrast with the no-force case.</strong> There, $g_{4}=0$ and fifteen ordinary continuities appear. Here the
+coupling is on and no ordinary continuity exists. The two leaves sit at opposite ends of the same equation.</p>
+<p><strong>The weight.</strong> $\varepsilon_{\imath}$ is the parent's, and the weighted divergence is the one the parent's fluid
+uses; no convention moves because a field left.</p>
+<h2 id="the-equation-of-state">The Equation of State</h2>
+<p><strong>What it is.</strong> The relation between the fluid's pressure and its energy density, read from the action's
+translation invariance: at tree level the gauge–fermion fluid is radiation-like, $p=\epsilon/3$.</p>
+<p><strong>Why it is the same as the parent's at tree level.</strong> Because the parent's tree-level equation of state is also
+radiation-like; the scalar's contribution is a separate term and its absence changes the count of degrees of
+freedom, not the relation.</p>
+<p><strong>What it is not.</strong> It is not the case's thermodynamics, which is <em>The Thermodynamics</em>'s; the equation of state is
+the fluid's closure and the thermodynamics is the bath's.</p>
+<p><strong>The trace.</strong> Vanishes at tree level and is the anomaly's at one loop, with the coefficient $b_{0}=12$; the
+fluid's trace is the same object as the coefficient article's.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not derive the vorticity potentials, which is <a href="../articles_physics/su4-fluid-equations-from-the-primordial-action.html">the $\mathrm{SU}(4)$ fluid
+article</a>'s. It does not state the
+thermodynamics, which is <em>The Thermodynamics</em>'s. It does not derive the fermion current's properties, which is
+the parent's. And it does not claim a condensate, because there is none.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Fifteen vorticities, self-transporting, nonlinear: $g_{4}\neq0$.</li>
+<li>One source: the fermion current $j_{a,\imath}$; no condensate current.</li>
+<li>Covariant continuity; no ordinary continuity.</li>
+<li>Sourced Gauss law, $\sum\varepsilon_{\imath}D_{\imath}E_{a,\imath}=g_{4}j_{a,t}$.</li>
+<li>Radiation-like equation of state at tree level; the trace is the anomaly's.</li>
+<li>The no-force leaf is the complementary deletion: it keeps the condensate and loses the coupling.</li>
+<li>Fifteen constraints, forty-five evolution equations; no scalar charge in the Gauss law.</li>
+<li>No baroclinic term, no Clebsch pair, no frozen-in vorticity: the non-abelian term forbids all three.</li>
+<li>Fifteen Poynting vectors; the Dirac stress tensor is traceless at tree level.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's fluid is the parent's with the condensate removed and the fermion current promoted: fifteen
+self-transporting vorticities, one source, one covariant continuity and one sourced Gauss law, and no ordinary
+conservation anywhere. It is the simplest fluid in the primordial tree — one species, one source, one failure —
+and it is the fluid that matches the QCD fluid's structure most closely, with $\mathrm{SU}(4)$ instead of
+$\mathrm{SU}(3)$ and four Dirac fields instead of six flavours. The second chart the parent had is gone, and the
+article's whole content is what a fluid is when only the gauge field and its source remain.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\vec E_{a}$</td>
+<td>the electric field of the fifteen connections</td>
+</tr>
+<tr>
+<td>$\partial\!\cdot\!X_{a}$</td>
+<td>the weighted divergence</td>
+</tr>
+<tr>
+<td>$j_{a,\imath}$</td>
+<td>the fermion current, the fluid's only source</td>
+</tr>
+<tr>
+<td>$\sum D_{\imath}j_{a,\imath}=0$</td>
+<td>the covariant continuity</td>
+</tr>
+<tr>
+<td>$g_{4}j_{a,t}$</td>
+<td>the Gauss law's source</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action: Fifteen Vorticities, a Four-Component Condensate and One Covariant Continuity</a>. The derivation.</li>
+<li><a href="the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html">The Fluid Equations of the Case With No Force: Fifteen Passive Vorticities, One Decoupled Frame and Fifteen Ordinary Continuities</a>. The complementary leaf.</li>
+<li><a href="the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule.html">The QCD Fluid: The Gluon, Quark and Condensate Charts and the Multi-Fluid Rule</a>. The below-$\mathrm{VR}$ analogue.</li>
+<li><a href="five-steps-from-a-lagrangian-to-fluid-equations.html">Five Steps from a Lagrangian to Fluid Equations</a>. The method.</li>
+<li><a href="the-thermodynamics-of-the-no-scalar-case.html">The Thermodynamics of the No-Scalar Case: Forty-Six Degrees of Freedom, a Radiation Equation of State and a Trace That Is Purely Quantum</a>. The closure.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

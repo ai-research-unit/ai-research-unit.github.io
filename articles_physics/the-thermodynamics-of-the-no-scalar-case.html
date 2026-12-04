@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Thermodynamics of the No-Scalar Case: Forty-Six Degrees of Freedom, a Radiation Equation of State and a Trace That Is Purely Quantum — Biquaternion Universe</title>
+  <meta name="description" content="The question. What is the case&#x27;s thermodynamics when the scalar bath is absent?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-thermodynamics-of-the-no-scalar-case-forty-six-degrees-of-freedom-a-radiation-equation-of-state-and-a-trace-that-is-purely-quantum"><strong>The Thermodynamics of the No-Scalar Case: Forty-Six Degrees of Freedom, a Radiation Equation of State and a Trace That Is Purely Quantum</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-thermodynamics-of-the-no-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What is the case's thermodynamics when the scalar bath is absent?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;46=30+16\ \text{states},\qquad g_{*}=30+\tfrac78\cdot16=44,\qquad
+p=\frac{\epsilon}{3},\qquad \text{tr}\,T^{\imath}_{\ \imath}=\frac{b_{0}}{32\pi^{2}}F^{2}\ \text{at one loop}.\;}
+$$</p>
+<p>The case's bath is fifteen gauge bosons and four Dirac fields: thirty gauge polarisations and sixteen fermion
+states, forty-six degrees of freedom and an effective weight of forty-four, because the fermions contribute
+seven-eighths. The equation of state is radiation-like at tree level, and the trace is not zero at one loop: it is
+the anomaly's, with the case's $b_{0}=12$ in front of it.</p>
+<p><strong>Why the case is not a conformal fluid.</strong> Because the coupling runs. A conformal fluid has a vanishing trace at
+every order; the case's vanishes at tree level and is the anomaly's at one loop, which is the running's shadow in
+the trace.</p>
+<p><strong>Position.</strong> Seventeenth article of <em>Biquaternion Universe Primordial Model No-Scalar</em>. It states the count, the
+equation of state and the trace, and defers the closure to <a href="../articles_physics/the-primordial-fluid-thermodynamics-above-m-c-four-label-pressures-one-trace-and-the-temperature-the-action-does-not-supply.html">the primordial
+thermodynamics</a>.</p>
+<h2 id="the-count">The Count</h2>
+<p><strong>The gauge sector.</strong> Fifteen gauge bosons, two polarisations each, thirty states. In the bath they contribute
+$30$ to $g_{*}$ — no seven-eighths, because they are bosons.</p>
+<p><strong>The fermion sector.</strong> Four Dirac fields, four states each, sixteen states. In the bath they contribute
+$\tfrac78\cdot16=14$ to $g_{*}$, the seven-eighths being the Fermi factor.</p>
+<p><strong>The total.</strong> $g_{*}=30+14=44$, against the parent's $60$: the difference is the sixteen the scalar supplied,
+weighted as a boson would be weighted — sixteen states, no seven-eighths, so the parent's count is $30+16+14$.</p>
+<p><strong>What is not counted.</strong> No scalar, no Goldstone above $M_{\mathrm{VR}}$, no ghost in the thermal weight (the
+ghosts cancel the unphysical gauge polarisations and are not degrees of freedom).</p>
+<h2 id="the-free-densities-written">The Free Densities, Written</h2>
+<p><strong>The four functions.</strong> For a gas of massless bosons and fermions at temperature $T$ and zero chemical
+potential,</p>
+<p>$$
+p=\frac{\pi^{2}}{90}g_{*}T^{4},\qquad
+\epsilon=\frac{\pi^{2}}{30}g_{*}T^{4}=3p,\qquad
+s=\frac{2\pi^{2}}{45}g_{*}T^{3},\qquad
+\frac{s}{g_{*}T^{3}}=\frac{2\pi^{2}}{45}\approx0.4386 .
+$$</p>
+<p>The last column is the same for every free gas: the entropy per degree of freedom is a pure number, and the only
+thing the case changes is the $g_{*}$ in front.</p>
+<p><strong>The case's numbers.</strong> With $g_{*}=44$,</p>
+<p>$$
+p\approx4.825\,T^{4},\qquad \epsilon\approx14.48\,T^{4},\qquad s\approx19.30\,T^{3},
+$$</p>
+<p>against the parent's $g_{*}=60$, which gives $6.580$, $19.74$ and $26.32$. The case's bath is $11/15$ of the
+parent's — $44/60=11/15=0.7333$ — and the missing part is the scalar's, exactly.</p>
+<p><strong>The QCD comparison.</strong> $\mathrm{SU}(3)$ with six massless flavours has $g_{*}=16+	frac78\cdot72=79$, so
+$p\approx8.66\,T^{4}$: QCD's bath is larger than the case's, because six flavours of three colours are
+seventy-two fermion states against the case's sixteen. The comparison of the two gases is a comparison of
+contents and nothing else, since both are free at leading order.</p>
+<p><strong>What the numbers are not.</strong> They are not predictions of $T$: each is a function of $T$ with a coefficient the
+content fixes, and $T$ itself is the boundary condition of the next section. A thermodynamic statement here is a
+coefficient, not a temperature.</p>
+<h2 id="the-one-chemical-potential-the-case-admits">The One Chemical Potential the Case Admits</h2>
+<p><strong>The symmetry.</strong> The fermion number $\mathrm{U}(1)_{V}$ is exact: the eight Weyl fields carry $+1$, their
+conjugates $-1$, and no row breaks it, because the would-be mass term is the declared zero and the Yukawa rows are
+absent. The gauge bosons carry none.</p>
+<p><strong>The consequence.</strong> Exactly one chemical potential can be introduced, $\mu_{V}$, and the fermion sector's
+densities become functions of $T$ and $\mu_{V}$; the gauge sector's do not. The grand potential separates,</p>
+<p>$$
+\Omega=\Omega_{\text{gauge}}(T)+\Omega_{\text{fermion}}(T,\mu_{V}),
+$$</p>
+<p>and the case's thermodynamics is therefore a one-parameter family and not a function of $T$ alone.</p>
+<p><strong>Why the count matters.</strong> The parent admits the same $\mathrm{U}(1)_{V}$ and, in addition, the scalar's
+$\mathrm{U}(1)$ rotations that the potential breaks; the broken ones supply no conserved charge and hence no
+chemical potential. The case has one and only one, and the statement is a statement about the content: with no
+scalar there is no second charge to gauge thermally.</p>
+<p><strong>What the article does not do with it.</strong> It does not compute $\Omega_{\text{fermion}}(T,\mu_{V})$ beyond its free
+form, because the interaction's correction is the loop the next section's coefficient governs. The chemical
+potential is named because its absence would be an error and its presence is a count.</p>
+<h2 id="the-equation-of-state">The Equation of State</h2>
+<p><strong>The tree-level statement.</strong> $p=\epsilon/3$: radiation-like, as for any gas of massless fields in four
+dimensions.</p>
+<p><strong>Why it is exact at tree level.</strong> Because every field is massless. There is no mass threshold to break the
+relation, and the scalar's mass terms, which would have broken it in the parent, are absent.</p>
+<p><strong>The interaction's correction.</strong> The coupling corrects the equation of state at order $g_{4}^{2}$ in perturbation
+theory; the correction is a loop effect and not a row, and the article states it as such. Its structure is
+$p=p_{0}\bigl(1-c_{1}g_{4}^{2}+\mathcal O(g_{4}^{4})\bigr)$ with $c_{1}$ a pure number at $N_{c}=4$, negative
+because screening lowers the pressure of an asymptotically free plasma. The article does not compute $c_{1}$; it
+states the shape, the sign and the order, which is what the corpus's register requires of a section that is not
+the coefficient's.</p>
+<p><strong>The regime of validity.</strong> The expansion is in $g_{4}(T)$, and $g_{4}$ grows as $T$ falls: the free-gas numbers
+are the leading term of a series whose terms grow as $T\to M_{\mathrm{VR}}$ from above. The case's thermodynamics
+is therefore a high-temperature statement, and its accuracy is the coupling's smallness and not the article's.</p>
+<p><strong>The absence of a condensate contribution.</strong> Below the condensation scale the condensate would contribute; above
+$M_{\mathrm{VR}}$ it does not exist, and the article's thermodynamics is above the scale throughout.</p>
+<h2 id="where-the-forty-four-comes-from-term-by-term">Where the Forty-Four Comes From, Term by Term</h2>
+<p><strong>The bosons.</strong> Fifteen connections, two transverse polarisations each, thirty. The two longitudinal and
+timelike modes are not states: they are cancelled by the fifteen ghosts, which is why the ghost contributes to the
+gauge fixing and not to $g_{*}$.</p>
+<p><strong>The fermions.</strong> Four Dirac fields, four states each, sixteen, weighted by seven-eighths: $14$.</p>
+<p><strong>The two subtracted.</strong> $46-44=2$, and the two are $	frac18\cdot16$: the difference between counting fermion
+states and weighting them. The forty-six is a count of states and the forty-four is a count of thermal weight,
+and the two numbers answer different questions.</p>
+<p><strong>The parent's bookkeeping.</strong> $60=30+16+14$: the scalar's sixteen enter at weight one, and the case's $44$ is
+the same sum with the middle term deleted. The deletion does not renormalise the other two terms, which is what
+<em>massless</em> means here: nothing mixes, so nothing else moves.</p>
+<p><strong>The grader.</strong> A useful cross-check is that the same three numbers appear in the Fock-space count of <a href="../articles_physics/the-informational-sector-in-the-no-scalar-case.html">the
+informational article</a>: $30+16=46$
+states, and the weight is the same count with the Fermi factor applied to the fermionic part. Two articles, one
+arithmetic.</p>
+<h2 id="the-trace">The Trace</h2>
+<p><strong>The tree-level trace.</strong> Zero: the action is scale invariant at tree level because every field is massless and
+the coupling is dimensionless.</p>
+<p><strong>The one-loop trace.</strong> Nonzero:
+$\text{tr}\,T=\frac{b_{0}}{32\pi^{2}}F_{a,\imath\jmath}F_{a}^{\ \imath\jmath}$ with $b_{0}=12$: the anomaly's
+coefficient, the same number the running uses.</p>
+<p><strong>Why the two are the same number.</strong> Because the trace anomaly and the running are two readings of one
+divergence: the coefficient that multiplies $F^{2}$ in the trace is the coefficient that multiplies $\log$ in the
+coupling's solution.</p>
+<p><strong>What the trace is not.</strong> It is not a scalar mass term: the anomaly's trace is a quantum operator and not a
+breaking of scale invariance by a mass. The case has no mass to break it.</p>
+<h2 id="the-traces-coefficient-as-a-number">The Trace's Coefficient as a Number</h2>
+<p><strong>The value.</strong> $b_{0}/(32\pi^{2})=12/315.83\approx3.80\times10^{-2}$, against the parent's
+$(34/3)/315.83\approx3.59\times10^{-2}$: the case's trace is $18/17\approx1.059$ times the parent's, which is the
+same ratio the coefficient has. The trace anomaly is the coefficient's second appearance and not a second number.</p>
+<p><strong>What the ratio says.</strong> A measurement of the trace anomaly in units of $F^{2}$ measures $b_{0}$ and hence the
+content. The case's excess over the parent is the scalar's $-2/3$ read in the trace: the parent's $34/3$ is
+$12-2/3$, so the case's trace is larger by exactly the amount the scalar would have screened.</p>
+<p><strong>What the trace is not.</strong> It is not a mass term: the anomaly's trace is a quantum operator built from $F^{2}$
+and not a constant. The case has no mass to break scale invariance, and the breaking is entirely the
+regulator's. That is the difference between <em>the trace vanishes</em> and <em>the trace is the anomaly's</em>: the first
+holds at tree level, the second at every loop order, and the case's two statements are consistent because they
+belong to different orders.</p>
+<p><strong>The sign.</strong> The corpus's Euclidean convention puts the anomaly's coefficient with a plus in front of $F^{2}$
+when the action carries $+\tfrac14F^{2}$; the sign is a convention and the magnitude is not. The articles that
+quote the trace quote the magnitude and name the convention.</p>
+<h2 id="the-temperature">The Temperature</h2>
+<p><strong>Where it comes from.</strong> Not from the action: the case's action has no temperature. The temperature is a boundary
+condition, as in the parent, and the thermodynamics is the response to it.</p>
+<p><strong>The absence of a phase transition in the phase.</strong> Above $M_{\mathrm{VR}}$ the gauge symmetry is unbroken and
+there is no order parameter; a thermal transition would require one. The case's phase has a smooth thermodynamics.</p>
+<p><strong>The transition below.</strong> The confined phase's transition is the lattice's, not the case's; the article states the
+phase's thermodynamics and defers the transition.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not derive the closure, which is <a href="../articles_physics/the-primordial-fluid-thermodynamics-above-m-c-four-label-pressures-one-trace-and-the-temperature-the-action-does-not-supply.html">the primordial
+thermodynamics</a>'s.
+It does not compute the lattice's transition, which is the lattice's. It does not state the fluid, which is <em>The
+Fluid Equations</em>'s. And it does not call the case conformal.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$46=15\cdot2+4\cdot4$: thirty gauge polarisations and sixteen fermion states.</li>
+<li>$g_{*}=30+\tfrac78\cdot16=44$; the parent's $60$ differs by the scalar's sixteen.</li>
+<li>$p=\epsilon/3$ at tree level, exact because every field is massless.</li>
+<li>The trace vanishes at tree level and is $\frac{b_{0}}{32\pi^{2}}F^{2}$ at one loop with $b_{0}=12$.</li>
+<li>The temperature is a boundary condition, not an output of the action.</li>
+<li>No phase transition above $M_{\mathrm{VR}}$: no order parameter.</li>
+<li>$p=4.825T^{4}$, $\epsilon=14.48T^{4}$, $s=19.30T^{3}$ at $g_{*}=44$; the case is $11/15$ of the parent's bath.</li>
+<li>One chemical potential, $\mu_{V}$, because $\mathrm{U}(1)_{V}$ is the only exact charge.</li>
+<li>$b_{0}/(32\pi^{2})=3.80\times10^{-2}$; the parent's $3.59\times10^{-2}$; the ratio is $18/17$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's thermodynamics is the thermodynamics of a gauge–fermion gas: forty-six degrees of freedom, an
+effective weight of forty-four, a radiation equation of state at tree level and a trace that vanishes there and is
+the anomaly's at one loop, with the case's own $b_{0}=12$. The scalar bath is absent, so the count is smaller than
+the parent's by exactly the sixteen the scalar supplied, and there is no mass threshold and no condensate
+contribution in the phase. The case is not a conformal fluid, because the coupling runs, and the article's whole
+content is the shortest thermodynamics in the primordial tree and the one the lattice can check at finite
+temperature below $M_{\mathrm{VR}}$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$46$</td>
+<td>the degrees of freedom: $30+16$</td>
+</tr>
+<tr>
+<td>$g_{*}=44$</td>
+<td>the thermal weight: $30+\tfrac78\cdot16$</td>
+</tr>
+<tr>
+<td>$p=\epsilon/3$</td>
+<td>the tree-level equation of state</td>
+</tr>
+<tr>
+<td>$\frac{b_{0}}{32\pi^{2}}F^{2}$</td>
+<td>the one-loop trace</td>
+</tr>
+<tr>
+<td>$b_{0}=12$</td>
+<td>the coefficient the trace carries</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-primordial-fluid-thermodynamics-above-m-c-four-label-pressures-one-trace-and-the-temperature-the-action-does-not-supply.html">The Thermodynamics of the Primordial Fluid Above $M_{\mathrm{VR}}$: Four Label Potentials, One Trace and the Temperature the Action Does Not Supply</a>. The parent's closure.</li>
+<li><a href="the-case-with-no-force-thermodynamics-two-decoupled-baths-and-a-trace-the-coupling-never-entered.html">The Case With No Force Thermodynamics: Two Decoupled Baths and a Trace the Coupling Never Entered</a>. The sibling leaf.</li>
+<li><a href="the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits.html">The Strong Sector's Thermodynamics: The Block Chart, the Trace Anomaly and the Free Energy That Waits</a>. The confined phase.</li>
+<li><a href="the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html">The Trace Anomaly: The Same Coefficient Read as a Quantum Trace</a>. The anomaly's other reading.</li>
+<li><a href="the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not.html">The Direction of the Running: What the Sign of $b_{0}$ Says and What It Does Not</a>. The sign that separates the case from QED.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

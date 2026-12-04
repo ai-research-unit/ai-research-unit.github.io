@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of the No-Scalar Case: $b_{0}=12$, the Scalar&#x27;s Missing $-2/3$, and the Content Meter (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim.. The parent&#x27;s; the difference is the scalar&#x27;s term, removed with the representation. This is the category&#x27;s central article.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-the-no-scalar-case-math0-the-scalars-missing-math1-and-the-content-meter-simplified"><strong>The One-Loop Coefficient of the No-Scalar Case: $b_{0}=12$, the Scalar's Missing $-2/3$, and the Content Meter (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-one-loop-coefficient-of-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $b_{0}=11C_{A}/3-4T_{R}N_{f}/3=44/3-8/3=12$. The parent's $34/3$; the difference $2/3$ is the scalar's
+term, removed with the representation. This is the category's central article.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-arithmetic">1. The arithmetic</h3>
+<p>$$
+b_{0}=\frac{11}{3}\cdot4-\frac{4}{3}\cdot\frac12\cdot4=\frac{44}{3}-\frac{8}{3}=12,
+\qquad 12-\frac{34}{3}=\frac{2}{3}.
+$$</p>
+<p>$C_{A}=4$, $T_{R}=\tfrac12$, $N_{f}=4$. No third term: the scalar's $T_{S}N_{s}$ is absent, not zero.</p>
+<h3 id="2-why-the-number-moves">2. Why the number moves</h3>
+<p>A leaf that deletes a row keeps the representation and keeps $34/3$. A leaf that deletes a field deletes a
+representation and moves the coefficient. The scalar leaves keep $34/3$; the block-branch leaves are $12$, $14$
+and $44/3$.</p>
+<h3 id="3-the-companions">3. The companions</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>content</th>
+<th>$b_{0}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge + fermion + scalar (parent)</td>
+<td>$34/3$</td>
+</tr>
+<tr>
+<td>gauge + scalar (no fermion)</td>
+<td>$14$</td>
+</tr>
+<tr>
+<td>gauge + fermion (this case)</td>
+<td>$12$</td>
+</tr>
+<tr>
+<td>gauge alone (pure Yang–Mills)</td>
+<td>$44/3$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-three-routes">4. Three routes</h3>
+<p>The formula; the parent with the deletion restored ($34/3+2/3$); the three trace-logs. Three routes, one number.</p>
+<h3 id="5-the-units-the-running-uses">5. The units the running uses</h3>
+<p>$b_{0}/2\pi=1.9099$; $8\pi^{2}/b_{0}=6.5797$. Quoted once so that later articles need not repeat the arithmetic.</p>
+<h3 id="6-the-content-meter">6. The content meter</h3>
+<p>$12/(34/3)=18/17\approx1.0588$: about six per cent more antiscreening per e-fold. A ratio of counts — not a
+mass, not a scale, not an error bar.</p>
+<h3 id="7-what-is-not-claimed">7. What is not claimed</h3>
+<p>The one-loop number is exact; the two-loop number is not computed here. $b_{0}=12$ is not the beta function, it
+is its first term.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The loop integrals, the derivation of the running, the two-loop formula, and further reading.</li>
+</ul>
+<p>Kept: the arithmetic; why the number moves; the companions; three routes; the units; the content meter; what is not claimed.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

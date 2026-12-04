@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Effective Theory of the No-Scalar Case: No Scalar, No Potential, and the Chiral Theory Below the Condensation Scale — Biquaternion Universe</title>
+  <meta name="description" content="The question. What is the case&#x27;s effective theory, and what does the absence of a scalar do to it?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-effective-theory-of-the-no-scalar-case-no-scalar-no-potential-and-the-chiral-theory-below-the-condensation-scale"><strong>The Effective Theory of the No-Scalar Case: No Scalar, No Potential, and the Chiral Theory Below the Condensation Scale</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-effective-theory-of-the-no-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What is the case's effective theory, and what does the absence of a scalar do to it?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{no tree-level potential}\;\Rightarrow\;\text{no Coleman--Weinberg potential}\;\Rightarrow\;
+\text{no radiatively generated scale};\quad \text{below condensation: }15\ \text{Goldstones}.\;}
+$$</p>
+<p>The case cannot generate its own hierarchy: with no scalar there is no quartic to run, no potential to compute and
+no scale to transmute into a mass. The scale $\Lambda_{4}$ is imported, not derived. Below condensation the
+effective theory is the chiral one with fifteen Goldstones, and its matching to the ultraviolet is the anomaly's
+statement.</p>
+<p><strong>Why this is the category's second central article.</strong> <em>The One-Loop Coefficient</em> answers what the case's content
+is worth; this article answers what the case cannot do. The two together are the case's honest statement: $12$ is
+exact and calculable, and the scale generation is not there.</p>
+<p><strong>Position.</strong> Fourteenth article of <em>Biquaternion Universe Primordial Model No-Scalar</em>. It states the effective
+theory's structure, defers the parent's potential to <a href="../articles_physics/the-primordial-potential-one-symmetric-minimum-above-m-c.html">the primordial
+potential</a>, the condensation to
+<a href="../articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">the chiral-condensate article</a>
+and the matching to <em>The Gauge Identity, the Anomaly and the Axioms</em>.</p>
+<h2 id="what-an-effective-theory-is-here">What an Effective Theory Is Here</h2>
+<p><strong>The definition.</strong> An effective theory is what the case looks like below a scale where some of its degrees of
+freedom stop being resolvable: below $M_{\mathrm{VR}}$ the vector bosons may condense, and below the condensation
+the useful variables are the Goldstones and not the connections.</p>
+<p><strong>Two regimes.</strong> The perturbative regime, from $M_{\mathrm{VR}}$ down to the condensation scale, where the
+variables are the fifteen connections and the eight Weyl fields; and the chiral regime, below it, where the
+variables are the fifteen Goldstones. The article describes both and computes neither.</p>
+<p><strong>The matching.</strong> The two regimes must agree on the anomalies, on the symmetry-breaking pattern and on the
+low-energy constants' scale dependence. The matching is the effective theory's content and not an optional check.</p>
+<p><strong>What the case's effective theory is not.</strong> It is not the Standard Model's: no Higgs, no Yukawa, no mass
+hierarchy. It is not QCD's: sixteen states, not eight gluons, and fifteen Goldstones, not thirty-five. It is the
+parent's, because the fermion row did not move: the same fifteen-Goldstone theory, cited and not re-derived.</p>
+<h2 id="no-potential-no-colemanweinberg">No Potential, No Coleman–Weinberg</h2>
+<p><strong>The tree-level statement.</strong> With no scalar there is no potential, hence no vacuum expectation value, hence no
+classical scale. The density of <em>The Density and the Action</em> has a gauge kinetic term, a fermion kinetic term and
+nothing with a dimensionful parameter except the gauge coupling's own.</p>
+<p><strong>The one-loop statement.</strong> The Coleman–Weinberg potential is the function of a scalar background that the
+one-loop determinant produces. With no scalar there is no background to vary, so there is no Coleman–Weinberg
+potential: the trace-logs of <em>The Chain</em> are functionals of $A$ and not of a constant, and their constant part is
+the vacuum energy, not a potential.</p>
+<p><strong>The consequence.</strong> No radiative symmetry breaking, no radiatively generated mass, and no dimensional
+transmutation from the scalar sector. The case's only dimensionful parameter is the imported $\Lambda_{4}$.</p>
+<p><strong>Why this is exact.</strong> It is not a limit of the parent's potential as some parameter goes to zero: it is the
+absence of the function. The parent's potential exists for every value of its parameters; the case's does not
+exist at all.</p>
+<h2 id="the-scale-question">The Scale Question</h2>
+<p><strong>What the corpus says.</strong> The scale is imported — density fluctuations at $2.33\times10^{5}$ GeV and $2.5\times10^{5}$
+GeV — and the model's job is to explain the <em>relations</em> among the scales, not to generate them. That reading was
+already the parent's, and the case sharpens it: with no scalar there is nothing even in principle to generate a
+scale in the phase.</p>
+<p><strong>What the case cannot do.</strong> It cannot produce the hierarchy by a Coleman–Weinberg mechanism; cannot produce it by
+a flat direction's lifting, because there is no flat direction; cannot produce it by a condensate's backreaction in
+the phase, because the phase has no condensate.</p>
+<p><strong>What the case can do.</strong> It can produce the hierarchy below $M_{\mathrm{VR}}$, in the chiral regime, where the
+condensate's scale is a dynamical quantity of the strong sector. But that scale is the condensation's and not the
+gauge hierarchy's, and the article does not conflate them.</p>
+<p><strong>The honest statement.</strong> The case is a theory of the phase and not of the hierarchy. Its scale is imported; its
+content is the fifteen and the eight; and its effective theory below condensation is the chiral one. A reader who
+wants a generated hierarchy must look at a case with a scalar, and the corpus says so.</p>
+<h2 id="the-chiral-theory-below-condensation">The Chiral Theory Below Condensation</h2>
+<p><strong>The symmetry.</strong> Four Dirac fields have the chiral symmetry $\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}$,
+broken by the condensate $\langle\bar\xi\xi\rangle$ to the diagonal $\mathrm{SU}(4)_{V}$.</p>
+<p><strong>The Goldstones.</strong> Fifteen: the coset $\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}/\mathrm{SU}(4)_{V}$ has
+dimension $15$. They are the case's pions, and the case's eight Weyl fields supply the four Dirac fields that
+give them their flavour quantum numbers.</p>
+<p><strong>The decay constant.</strong> One constant $f$, the chiral Lagrangian's only dimensionful parameter at leading order.
+It is not predicted by the case: it is a low-energy constant, set by the condensation and measured by the
+lattice or by the matching.</p>
+<p><strong>The Lagrangian.</strong></p>
+<p>$$
+\mathcal L_{\chi}=\frac{f^{2}}{4}\operatorname{tr}\Bigl(\partial_{\imath}U\,\partial_{\imath}U^{\dagger}\Bigr)
++\text{higher orders},\qquad
+U=\exp\Bigl(\frac{2i}{f}\sum_{a=1}^{15}\pi^{a}t_{a}\Bigr),
+$$</p>
+<p>with $t_{a}$ the fifteen generators in the fundamental. The normalization is the standard one and the fifteen is
+the case's number.</p>
+<p><strong>Why fifteen and not thirty-five.</strong> The coset's dimension is $N_{f}^{2}-1$: four Dirac flavours give $15$,
+QCD's six give $35$. The case's number is the flavour count's, and because the fermion row is the parent's the
+chiral theory is the parent's too.</p>
+<h2 id="the-matching-and-what-is-imported">The Matching, and What Is Imported</h2>
+<p><strong>The boundary.</strong> The effective theory is matched to the case at $M_{\mathrm{VR}}$, where the coupling is
+$g_{4}=0.8511$ and the content is the two rows. The matching conditions are: the gauge coupling's value, the
+coefficient $b_{0}=12$ above the boundary, and the absence of any operator that the case's display does not
+contain.</p>
+<p><strong>What the matching fixes.</strong> Nothing below the boundary is fixed by it except the symmetries: the chiral
+Lagrangian's form is dictated by the breaking pattern, and its constants are not. That is the standard situation
+of a strongly coupled matching, and the article states it rather than pretending otherwise.</p>
+<p><strong>What is imported.</strong> One number, $M_{\mathrm{VR}}$, and one function, $f$, which the lattice supplies. The case
+predicts the coefficient and the content and imports the scale; the effective theory predicts the Goldstone
+count and imports $f$.</p>
+<p><strong>What is predicted.</strong> The fifteen. It is the one number the effective theory gives without a lattice input,
+because it is the coset's dimension and the flavour count's. Everything else in the chiral Lagrangian is a
+low-energy constant.</p>
+<p><strong>The two-sided bookkeeping.</strong> Above the boundary the case's own articles apply; below it the chiral theory's. A
+number that crosses the boundary must be matched, and the article lists the two that do: the anomaly's
+coefficient and the symmetry's breaking pattern.</p>
+<h2 id="the-chiral-lagrangians-orders">The Chiral Lagrangian's Orders</h2>
+<p><strong>The leading order.</strong> Two derivatives and the decay constant:</p>
+<p>$$
+\mathcal L^{(2)}=\frac{f^{2}}{4}\operatorname{tr}\bigl(\partial U\partial U^{\dagger}\bigr)
++\frac{f^{2}}{4}\operatorname{tr}\bigl(\chi U^{\dagger}+U\chi^{\dagger}\bigr),
+$$</p>
+<p>with $\chi$ proportional to the fermion mass matrix. In the case $\chi=0$, so the second term is absent and the
+Goldstones are massless.</p>
+<p><strong>The next order.</strong> Ten low-energy constants for $\mathrm{SU}(N)$ at $O(p^{4})$: four derivative structures and
+the mass insertions. The count is the standard one for the chiral Lagrangian, and the case's fifteen Goldstones
+do not change it — the count depends on the pattern of breaking, not on $N_{f}$'s value, in the vector-like case.</p>
+<p><strong>What the orders mean.</strong> Each order is a power of $p^{2}/16\pi^{2}f^{2}$, so the expansion is good below
+$4\pi f$. The case's $f$ is unknown, and the article therefore states the expansion's form and does not evaluate
+its convergence.</p>
+<p><strong>What the orders do not include.</strong> A scalar resonance: the case has no scalar, and the chiral Lagrangian's
+heaviest states are the vector and axial resonances, which the case's gauge fields supply as the $\rho$-like
+bound states. Their inclusion is the resonance chiral theory's and not this article's.</p>
+<h2 id="the-two-regimes-side-by-side">The Two Regimes, Side by Side</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>above $M_{\mathrm{VR}}$</th>
+<th>below, if the condensate forms</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fields</td>
+<td>fifteen connections, eight Weyl</td>
+<td>fifteen Goldstones, $U$</td>
+</tr>
+<tr>
+<td>states</td>
+<td>$46$</td>
+<td>$15$ Goldstones plus the resonances</td>
+</tr>
+<tr>
+<td>coupling</td>
+<td>$g_{4}$, running with $b_{0}=12$</td>
+<td>$f$, a constant</td>
+</tr>
+<tr>
+<td>symmetry</td>
+<td>$\mathrm{SU}(4)$ gauge, $\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}$ global</td>
+<td>$\mathrm{SU}(4)_{V}$</td>
+</tr>
+<tr>
+<td>calculable</td>
+<td>perturbatively</td>
+<td>as a chiral expansion</td>
+</tr>
+<tr>
+<td>article</td>
+<td>the case's own</td>
+<td>this one</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The table's purpose.</strong> It states what changes at the boundary: the fields, the states, the coupling's status
+and the calculational method. What does not change is the symmetry's breaking pattern and the anomaly, and those
+are the matching's content.</p>
+<p><strong>The conditional.</strong> The right column is conditional — <em>if the condensate forms</em> — because whether it forms is
+the lattice's question and not the case's assumption. The case's phase, above $M_{\mathrm{VR}}$, is unbroken and
+the left column is unconditional.</p>
+<h2 id="the-gmor-relation">The GMOR Relation</h2>
+<p><strong>The statement.</strong></p>
+<p>$$
+m_{\pi}^{2}f^{2}=-2\,\bar m\,\langle\bar\xi\xi\rangle,
+$$</p>
+<p>with $\bar m$ the common fermion mass and the condensate's value negative. For the case $\bar m=0$, so
+$m_{\pi}=0$: the Goldstones are exactly massless, and the chiral symmetry is exact in the phase.</p>
+<p><strong>Why the relation matters.</strong> It is the chiral theory's statement that a massless fermion makes a massless
+Goldstone, and it is the case's version of the parent's GMOR with a scalar. The relation's derivation is the
+parent's; the case's substitution is $\bar m=0$.</p>
+<p><strong>What the massless limit does.</strong> It makes the Goldstones stable and the chiral Lagrangian's masses zero; it makes
+the condensate's phase transition the only scale in the chiral regime; and it makes the matching to the ultraviolet
+exact at leading order, because the symmetry is exact.</p>
+<p><strong>The check.</strong> $m_{\pi}=0$ is the statement that the fifteen Goldstones are the case's only light states below
+condensation. A nonzero $m_{\pi}$ would require a fermion mass, which the case does not have.</p>
+<h2 id="the-anomaly-matching">The Anomaly Matching</h2>
+<p><strong>The statement.</strong> The 't Hooft anomaly of the ultraviolet theory — computed from the eight Weyl fields in the
+fundamental — must equal the anomaly of the chiral theory, computed from the fifteen Goldstones' Wess–Zumino
+term. If they did not match, the chiral theory would not be the case's infrared.</p>
+<p><strong>Why it holds.</strong> Because the anomaly is a property of the representation content and not of the scale: the
+fermion's contribution is the same at $M_{\mathrm{VR}}$ and at the condensation, and the Goldstones' Wess–Zumino
+term is fixed by it.</p>
+<p><strong>What the matching fixes.</strong> The Wess–Zumino term's coefficient and the chiral Lagrangian's leading anomalous
+coupling. It does not fix $f$, and it does not fix the condensation scale; those are the low-energy constants the
+matching leaves free.</p>
+<p><strong>Why the article states it.</strong> Because the matching is the bridge between the two regimes and the case's
+effective theory is only as good as the bridge. The anomaly's own article states the identity; this article
+states its use.</p>
+<h2 id="what-the-effective-theory-leaves">What the Effective Theory Leaves</h2>
+<p><strong>The negative result.</strong> The case has no mechanism for the gauge hierarchy: no potential, no Coleman–Weinberg, no
+transmutation. That is the category's central negative result, and it is structural, not a failure of a
+computation.</p>
+<p><strong>The positive results.</strong> The chiral regime exists and is calculable; the fifteen Goldstones are the case's light
+spectrum below condensation; the matching is exact at leading order; and the coefficient $12$ is exact in the
+phase. The case's effective theory is thin at the top and well-defined at the bottom.</p>
+<p><strong>What would fill the gap.</strong> A scalar — which is the parent — or a lattice determination of the condensation scale
+and $f$. The corpus chooses the former for the parent and the latter for the leaves, and the case is a leaf.</p>
+<p><strong>What the gap is not.</strong> It is not an inconsistency: a theory may have an imported scale and a consistent
+effective theory. It is a statement about what the case explains and what it assumes.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not compute the parent's potential, which is <a href="../articles_physics/the-primordial-potential-one-symmetric-minimum-above-m-c.html">the primordial
+potential</a>'s, and it does not
+derive the chiral Lagrangian, which is <a href="../articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">the chiral-condensate
+article</a>'s. It does not compute the anomaly's coefficient,
+which is <em>The Gauge Identity, the Anomaly and the Axioms</em>'s. And it does not determine $f$ or the condensation
+scale, which is the lattice's.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>No tree-level potential; no scalar background; no Coleman–Weinberg potential.</li>
+<li>No radiatively generated scale; $\Lambda_{4}$ is imported.</li>
+<li>$\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}\to\mathrm{SU}(4)_{V}$; $15$ Goldstones; QCD's $35$.</li>
+<li>One decay constant $f$; not predicted.</li>
+<li>GMOR with $\bar m=0$ gives $m_{\pi}=0$: exact chiral symmetry in the phase.</li>
+<li>Anomaly matching: the eight Weyl fields' anomaly equals the fifteen Goldstones' Wess–Zumino term.</li>
+<li>The negative result is structural: no scalar, no hierarchy mechanism.</li>
+<li>What would fill the gap: a scalar, or a lattice determination.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's effective theory has two regimes. Above condensation it is the fifteen connections and the eight Weyl
+fields, with no scalar potential, no Coleman–Weinberg potential and no radiatively generated scale: the hierarchy
+is imported, and the case neither generates it nor pretends to. Below condensation it is the chiral theory of
+$\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}\to\mathrm{SU}(4)_{V}$ with fifteen Goldstones and one decay constant
+$f$, massless because the fermions are massless, and matched to the ultraviolet by the 't Hooft anomaly. The
+category's central negative result is that no mechanism for the gauge hierarchy exists here, and its central
+positive result is that everything below condensation is well defined and calculable.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}$</td>
+<td>the chiral symmetry of four Dirac fields</td>
+</tr>
+<tr>
+<td>$15$</td>
+<td>the Goldstones, $\dim$ of the coset</td>
+</tr>
+<tr>
+<td>$f$</td>
+<td>the decay constant, a low-energy constant</td>
+</tr>
+<tr>
+<td>$U$</td>
+<td>the chiral field, $\exp(2i\pi^{a}t_{a}/f)$</td>
+</tr>
+<tr>
+<td>$m_{\pi}^{2}f^{2}=-2\bar m\langle\bar\xi\xi\rangle$</td>
+<td>the GMOR relation, $m_{\pi}=0$ here</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$</a>. The potential the case does not have.</li>
+<li><a href="the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">The Chiral Condensate and Dynamical Symmetry Breaking in Biquaternionic Form</a>. The parent's condensation.</li>
+<li><a href="goldstones-theorem-in-biquaternionic-form.html">Goldstone's Theorem in Biquaternionic Form</a>. The Goldstones' counting.</li>
+<li><a href="the-effective-theory-of-qcd-chiral-perturbation-theory-the-derivative-cut-and-the-matching-at-the-qcd-scale.html">The Effective Theory of QCD: Chiral Perturbation Theory, the Derivative Cut and the Matching at the QCD Scale</a>. GMOR and the external continuation.</li>
+<li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-qcd.html">The Gauge Identity, the Anomaly and the Axioms of QCD</a>. The matching's source.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

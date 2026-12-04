@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of the No-Scalar Case: Pure Yang–Mills, the Full Model, QCD, Technicolour and the Lattice $\mathrm{SU}(4)$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Eleven neighbours, each one number or one item away: pure Yang–Mills by, the full model by, QCD by three items, technicolour by its purpose, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-the-no-scalar-case-pure-yangmills-the-full-model-qcd-technicolour-and-the-lattice-math0-simplified"><strong>The Neighbouring Objects of the No-Scalar Case: Pure Yang–Mills, the Full Model, QCD, Technicolour and the Lattice $\mathrm{SU}(4)$ (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-neighbouring-objects-of-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Eleven neighbours, each one number or one item away: pure Yang–Mills by $8/3$, the full model by
+$2/3$, QCD by three items, technicolour by its purpose, the lattice by its phase.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-coefficients">1. The two coefficients</h3>
+<p>Pure Yang–Mills: $44/3$ against $12$, separation $8/3$. The full model: $34/3$ against $12$, separation $2/3$.
+The neighbours are the case plus or minus one sector.</p>
+<h3 id="2-qcd">2. QCD</h3>
+<p>$\mathrm{SU}(3)\to\mathrm{SU}(4)$, $N_{f}=6\to4$: $8\to15$ bosons, $40\to46$ states, $7\to12$ for $b_{0}$, $35\to15$
+Goldstones. The substitution rule is one formula at two inputs.</p>
+<h3 id="3-the-near-copies">3. The near-copies</h3>
+<p>Technicolour shares the mechanism and not the purpose. Composite Higgs adds a scale the case lacks. Dark QCD
+shares the content and not the purpose. The lattice shares the content and not the phase. Pati–Salam shares the
+group and not the fermion assignment.</p>
+<h3 id="4-the-identity-of-content">4. The identity of content</h3>
+<p>The external $\mathrm{SU}(4)$ $N_{f}=4$ model is the case written by someone else. The physics is one and the
+purpose is not.</p>
+<h3 id="5-the-refusals">5. The refusals</h3>
+<p>Not a conformal field theory, not QCD, not technicolour, not the Standard Model's strong sector, not a derivation
+of the fermion number, not pure Yang–Mills.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full neighbour-by-neighbour sections, the literature, and further reading.</li>
+</ul>
+<p>Kept: the two coefficients; QCD and the substitution rule; the near-copies; the identity of content; the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of the No-Scalar Case: The Gauge and Fermion Counterterms — Biquaternion Universe</title>
+  <meta name="description" content="The question. How are the case&#x27;s divergences regulated and subtracted, and which counterterms does it need?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-the-no-scalar-case-the-gauge-and-fermion-counterterms"><strong>The Regulator and the Subtraction of the No-Scalar Case: The Gauge and Fermion Counterterms</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-the-no-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> How are the case's divergences regulated and subtracted, and which counterterms does it need?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{dimensional regularisation; counterterms for }Z_{3}\ (A),\ Z_{2}\ (\xi),\ Z_{1}\ (\text{vertex}),
+\ Z_{g}\ (g_{4}),\ Z_{\zeta}\ (\zeta);\ \text{no scalar counterterm of any kind}.\;}
+$$</p>
+<p>Four counterterms and the gauge parameter's. No scalar wave function, no scalar mass, no quartic, no Yukawa. The
+fermion self-energy and the fermion–gauge vertex are the case's new divergences relative to pure Yang–Mills; the
+gauge vacuum polarisation and the ghost self-energy are the parent's.</p>
+<p><strong>What subtraction means here.</strong> A divergence is a statement about a diagram, and a subtraction is a statement
+about which part of the diagram is absorbed into a parameter. The case's parameters are $g_{4}$ and $\zeta$, so
+the case's subtractions are the ones that keep those two finite; everything else is finite because there is no
+other parameter to absorb a divergence.</p>
+<p><strong>Position.</strong> Eleventh article of <em>Biquaternion Universe Primordial Model No-Scalar</em>. It states the regulator and
+the counterterms and defers the residue's identification to <a href="../articles_physics/the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">the beta-function
+article</a>,
+the value to <em>The One-Loop Coefficient</em> and the scheme's field-redefinition reading to the scheme-dependence
+article.</p>
+<h2 id="the-regulator">The Regulator</h2>
+<p><strong>Dimensional regularisation.</strong> The loop integrals are continued to $d=4-2\epsilon$ dimensions, the divergences
+appear as $1/\epsilon$ poles, and the measure's dimension is compensated by the renormalisation scale $\mu$. It
+is the parent's regulator, and it preserves the gauge invariance that a cutoff would break.</p>
+<p><strong>What is regulated.</strong> The fifteen connection loops, the fifteen ghost loops, and the fermion loop. Three
+sectors and no fourth: there is no scalar loop to regulate, and the absence is not a truncation of the regulator
+but of the content.</p>
+<p><strong>What the regulator preserves.</strong> The $\mathrm{SU}(4)$ invariance, the Ward–Slavnov–Taylor identity, and the
+antisymmetry of the curvature. The first two are what make the counterterms' pattern the one below rather than
+an arbitrary list.</p>
+<p><strong>What it does not preserve.</strong> Supersymmetry, which the case does not have, and the dimension-specific identities
+of four dimensions, which are restored by the standard evanescent treatment. The article states the regulator and
+does not re-derive the treatment.</p>
+<h2 id="the-counterterms">The Counterterms</h2>
+<p><strong>The table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>counterterm</th>
+<th>absorbs</th>
+<th>present in the parent?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Z_{3}$ on $\sum F F$</td>
+<td>the gauge vacuum polarisation</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$Z_{2}$ on $\bar\xi\,i\varepsilon\!\cdot\!\gamma\partial\,\xi$</td>
+<td>the fermion self-energy</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$Z_{1}$ on $\bar\xi A\xi$</td>
+<td>the vertex</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$Z_{g}$ on $g_{4}$</td>
+<td>the coupling's divergence</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$Z_{\zeta}$ on $\zeta$</td>
+<td>the gauge-parameter's running</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$Z_{\Xi}$, $Z_{\mu}$, $Z_{\lambda}$, $Z_{y}$</td>
+<td>the scalar's</td>
+<td><strong>no</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The four that matter.</strong> $Z_{3}$, $Z_{2}$, $Z_{1}$ and $Z_{g}$; $Z_{\zeta}$ follows from them and from the
+Ward identity. Each is a single number at one loop, and the four are not independent: the Ward–Slavnov–Taylor
+identity ties $Z_{1}$ to $Z_{2}$, and the coupling's counterterm is the combination
+$Z_{g}=Z_{1}/(Z_{2}Z_{3}^{1/2})$.</p>
+<p><strong>The ones that are absent.</strong> $Z_{\Xi}$ would renormalise the scalar wave function; $Z_{\mu}$ the two masses;
+$Z_{\lambda}$ the four quartics; $Z_{y}$ the two Yukawa couplings. None exists, because none of the parameters
+exists. The absence is exact and not a limit.</p>
+<p><strong>Why the count is smaller than the parent's.</strong> The parent has nine counterterms and the case has five, of which
+one is the gauge parameter's. The four that remain are the ones any gauge theory with fermions has.</p>
+<h2 id="the-new-divergences">The New Divergences</h2>
+<p><strong>The fermion self-energy.</strong> The one-loop diagram with one gauge propagator gives a divergence proportional to
+$C_{F}$, absorbed by $Z_{2}$. In pure Yang–Mills there is no such diagram, so this is the case's first new
+divergence relative to the parent's gauge sector.</p>
+<p><strong>The fermion–gauge vertex.</strong> The triangle with two fermion legs and one gauge leg gives a divergence absorbed by
+$Z_{1}$. With the self-energy it forms the pair that the Ward identity ties.</p>
+<p><strong>The gauge vacuum polarisation and the ghost self-energy.</strong> Both are the parent's, with the parent's
+coefficients; the fermion loop adds its contribution to the vacuum polarisation, and that addition is the
+$-8/3$'s origin.</p>
+<p><strong>The absence of a scalar's divergences.</strong> The parent's $A\Xi\Xi$ and $AA\Xi\Xi$ diagrams, its quartic
+self-energy and its Yukawa triangle have no counterpart. The case's divergence list is the parent's gauge and
+ghost list plus the fermion's, and nothing else.</p>
+<h2 id="the-three-sectors-contributions">The Three Sectors' Contributions</h2>
+<p><strong>The split.</strong> The pole's residue separates into the three regulated sectors:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>diagram</th>
+<th>contribution to $b_{0}$</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge</td>
+<td>the connection's vacuum polarisation</td>
+<td>$\tfrac{10}{3}C_{A}$</td>
+<td>$40/3=13.33$</td>
+</tr>
+<tr>
+<td>ghost</td>
+<td>the ghost's vacuum polarisation</td>
+<td>$\tfrac{1}{3}C_{A}$</td>
+<td>$4/3=1.33$</td>
+</tr>
+<tr>
+<td>fermion</td>
+<td>the fermion loop</td>
+<td>$-\tfrac{4}{3}T_{R}n_{f}$</td>
+<td>$-8/3=-2.67$</td>
+</tr>
+<tr>
+<td>total</td>
+<td></td>
+<td>$\tfrac{11}{3}C_{A}-\tfrac{4}{3}T_{R}n_{f}$</td>
+<td>$12$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gauge and ghost rows are the parent's and their sum is the $11/3\cdot4$; the fermion row is the one the
+case shares with QCD; and the scalar's row — the $-2/3$ that the parent's sixteen real components contribute,
+in both the traceless and the trace directions — is absent.</p>
+<p><strong>Why the split is worth writing.</strong> Because it names what each determinant does: the gauge loop antiscreens with
+$40/3$, the ghost adds $4/3$ because it removes an unphysical mode that would otherwise have screened, and the
+fermion screens with $8/3$. The case's twelve is a sum with three terms where the parent's eleven and a third is
+a sum with four.</p>
+<p><strong>The sign of each.</strong> The gauge's is positive, the ghost's positive, the fermion's negative: antiscreening and
+screening in the ratio $44/3:8/3=11:2$. The ratio is the case's, and it is why the coupling falls.</p>
+<p><strong>What the scalar's row would have been.</strong> $-2/3$, the parent's, and it would have moved the total from $12$ to
+$34/3$. The subtraction's arithmetic is therefore a subtraction of one row and not a change of the other three.</p>
+<h2 id="the-scale-math57-and-what-it-is-not">The Scale $\mu$ and What It Is Not</h2>
+<p><strong>The object.</strong> $\mu$ is the renormalisation scale: the arbitrary dimension that dimensional regularisation
+introduces so that $g_{4}$ can stay dimensionless in $4-2\epsilon$ dimensions. It is not a physical scale, not a
+temperature, and not the boundary condition's $M_{X}$.</p>
+<p><strong>The two scales' relation.</strong> $M_{X}$ is where the imported value of $1/g_{4}^{2}$ is quoted; $\mu$ is where the
+running is evaluated. The line $1/g_{4}^{2}(\mu)$ passes through the imported point by construction, so the
+boundary condition is a point on the line and not a second parameter.</p>
+<p><strong>Why the choice does not matter.</strong> A change $\mu\to\mu'$ shifts $1/g_{4}^{2}$ by $(b_{0}/8\pi^{2})\ln(\mu'/\mu)$
+and leaves every physical quantity unchanged: the change is a reparametrisation of the same line. The article
+states the invariance once and does not repeat it in the coefficient article.</p>
+<p><strong>What $\mu$ is not allowed to be.</strong> It is not a cutoff: dimensional regularisation has none, and the poles are
+not a short-distance scale's bookkeeping. A reader who reads $\mu$ as a physical threshold will find the case's
+spectrum empty of thresholds, which is the masslessness's statement.</p>
+<h2 id="the-checks-the-calculation-must-pass">The Checks the Calculation Must Pass</h2>
+<p><strong>Transversality.</strong> The vacuum polarisation must have the form $(q^{2}g_{\imath\jmath}-q_{\imath}q_{\jmath})
+\Pi(q^{2})$, with no longitudinal term. The check is the Ward identity's at one loop: the gauge and ghost
+diagrams' longitudinal parts cancel, and the fermion loop's is transverse by the current's conservation.</p>
+<p><strong>The ghost's coefficient.</strong> The ghost's $1/3 C_{A}$ must come out of the ghost loop's own trace, and its value
+is the parent's. A wrong sign would make the total $44/3+4/3-8/3$, which is not the case's number; the check is
+therefore a check on the ghost's statistics.</p>
+<p><strong>The fermion's sign.</strong> The fermion loop's $-8/3$ must be negative: screening. The sign follows from the
+fermion's anticommutation, and a scalar loop's would be the other one — the parent's scalar screens too, with a
+smaller coefficient.</p>
+<p><strong>The absence of a quadratic divergence.</strong> The gauge and fermion sectors have none, and the case has no scalar
+mass to absorb one. That is a check on the content and not on the algebra: a quadratic divergence would require a
+dimension-two operator, and the case's admissible list has none.</p>
+<p><strong>The total.</strong> $40/3+4/3-8/3=12$, and the arithmetic must close sector by sector. The closure is the article's
+last check and the coefficient article's first input.</p>
+<h2 id="the-ward-identity">The Ward Identity</h2>
+<p><strong>The statement.</strong> The Ward–Slavnov–Taylor identity relates the vertex's divergence to the self-energy's:
+$Z_{1}=Z_{2}$ in the transverse, massless case, so the coupling's counterterm reduces to
+$Z_{g}=Z_{3}^{-1/2}$ in the appropriate combination. That is why one number, not two, controls the running.</p>
+<p><strong>Why it holds.</strong> Because the current is conserved: the same covariant conservation that <em>The Field Equation</em>
+derived from the Bianchi identity becomes, at the loop level, the identity that ties the vertex to the
+self-energy. The case's current has no scalar piece, so the identity has no scalar term to carry.</p>
+<p><strong>What it would be without it.</strong> Two independent counterterms, and a running that depends on the vertex's
+subtraction separately. The case is spared that by the gauge symmetry, exactly as the parent is.</p>
+<h2 id="what-is-absent">What Is Absent</h2>
+<p><strong>No quadratic divergence.</strong> The scalar's mass counterterm absorbs a quadratic divergence, and its absence means
+the case has no quadratic divergence to absorb. That is the technical content of "no hierarchy problem": there
+is no scalar mass to be sensitive to a heavy scale.</p>
+<p><strong>No vacuum-energy fine-tuning.</strong> The case's vacuum energy is the gauge and fermion zero-point sum, and its
+subtraction is the standard one. There is no scalar potential's constant to tune against.</p>
+<p><strong>No scalar's scheme dependence.</strong> The scalar's mass and quartic run with their own anomalous dimensions; the
+case has none. Its only running parameters are $g_{4}$ and $\zeta$.</p>
+<h2 id="the-subtraction">The Subtraction</h2>
+<p><strong>The scheme.</strong> $\overline{\mathrm{MS}}$, the parent's: the $1/\epsilon$ pole is subtracted along with the
+constant that dimensional regularisation attaches to it. The choice is a convention and drops out of the
+one-loop coefficient, which is scheme-independent.</p>
+<p><strong>What the subtraction produces.</strong> Finite $Z$'s, hence a finite coupling at the scale $\mu$, hence the running of
+<em>What the Coefficient Is For</em>. The residue of the pole is the coefficient $b_{0}$, and the article states the
+subtraction once and does not evaluate the integrals.</p>
+<p><strong>What the subtraction is not.</strong> It is not a physical statement about the theory's short distances: it is a
+choice of how to split a divergent integral into a parameter and a finite part. The case's physics is in the
+residue and not in the scheme.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not evaluate the loop integrals, which is <em>The One-Loop Coefficient</em>'s. It does not derive the Ward
+identity, which is <em>The Gauge Identity, the Anomaly and the Axioms</em>'s. It does not discuss the lattice as an
+alternative regulator, which is <em>The Particular Cases</em>'s. And it does not state the two-loop counterterms, which
+the corpus does not compute.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Dimensional regularisation; three loop sectors: connection, ghost, fermion.</li>
+<li>Five counterterms: $Z_{3}$, $Z_{2}$, $Z_{1}$, $Z_{g}$, $Z_{\zeta}$.</li>
+<li>No $Z_{\Xi}$, $Z_{\mu}$, $Z_{\lambda}$, $Z_{y}$; no scalar counterterm of any kind.</li>
+<li>The fermion self-energy and the fermion–gauge vertex are the new divergences.</li>
+<li>The gauge vacuum polarisation and the ghost self-energy are the parent's.</li>
+<li>$Z_{1}=Z_{2}$ by the Ward identity; $Z_{g}$ is not independent.</li>
+<li>No quadratic divergence, hence no hierarchy problem to state.</li>
+<li>$\overline{\mathrm{MS}}$; the one-loop coefficient is scheme-independent.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case is regulated by dimensional regularisation over three sectors — connection, ghost and fermion — and
+subtracted with five counterterms: the gauge wave function, the fermion wave function, the vertex, the coupling
+and the gauge parameter. The scalar's four counterterms are absent with the scalar, and with them the quadratic
+divergence that would have made a hierarchy problem. The fermion self-energy and the fermion–gauge vertex are the
+case's new divergences relative to pure Yang–Mills; the Ward identity ties them, so one residue — $b_{0}$ —
+controls the running, and the scheme is $\overline{\mathrm{MS}}$ as in the parent.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$d=4-2\epsilon$</td>
+<td>the continued dimension</td>
+</tr>
+<tr>
+<td>$Z_{3},Z_{2},Z_{1}$</td>
+<td>gauge, fermion and vertex renormalisation</td>
+</tr>
+<tr>
+<td>$Z_{g}=Z_{1}/(Z_{2}Z_{3}^{1/2})$</td>
+<td>the coupling's counterterm</td>
+</tr>
+<tr>
+<td>$Z_{\zeta}$</td>
+<td>the gauge parameter's</td>
+</tr>
+<tr>
+<td>$Z_{\Xi},Z_{\mu},Z_{\lambda},Z_{y}$</td>
+<td>the scalar's, absent</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue of a Counterterm: Scheme Dependence and the Running Coupling</a>. What the residue is.</li>
+<li><a href="scheme-dependence-as-a-field-redefinition-which-running-couplings-survive.html">Scheme Dependence as a Field Redefinition: Which Running Couplings Survive a Change of Regulator</a>. Why the one-loop coefficient is scheme-independent.</li>
+<li><a href="the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html">The Machinery Under the Primordial Action: The Trace, the Curvature, the Ghosts and the One-Loop Determinant</a>. The integrals' structure.</li>
+<li><a href="the-regulator-and-the-subtraction-of-qcd-the-lattice-the-slavnov-taylor-identity-and-the-gribov-question.html">The Regulator and the Subtraction of QCD: The Lattice, the Slavnov–Taylor Identity, and the Gribov Question</a>. The same subtraction in QCD.</li>
+<li><a href="the-one-loop-coefficient-of-the-no-scalar-case.html">The One-Loop Coefficient of the No-Scalar Case: $b_{0}=12$, the Scalar's Missing $-2/3$, and the Content Meter</a>. The value the residue takes.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

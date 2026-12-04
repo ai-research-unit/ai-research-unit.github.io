@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case: A Vector-Like Theory, an Axial Anomaly and a Removable Theta (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The gauge identity is untouched; the gauge anomaly cancels because the fermions are vector-like; the axioms are untouched. The axial anomaly…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case-a-vector-like-theory-an-axial-anomaly-and-a-removable-theta-simplified"><strong>The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case: A Vector-Like Theory, an Axial Anomaly and a Removable Theta (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The gauge identity is untouched; the gauge anomaly cancels because the fermions are vector-like; the
+axioms are untouched. The axial anomaly remains and becomes the Goldstones' Wess–Zumino term.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-gauge-identity">1. The gauge identity</h3>
+<p>Classical: the Bianchi identity gives covariant current conservation. Quantum: Ward–Slavnov–Taylor, $Z_{1}=Z_{2}$.
+Both are built from the gauge orbit — structure constants, covariant derivative, ghost term — and none of those
+mentions the scalar in the parent, so none loses anything.</p>
+<h3 id="2-the-gauge-anomaly-cancels">2. The gauge anomaly cancels</h3>
+<p>Each Dirac field is a fundamental plus an antifundamental, whose symmetrised traces are equal and opposite, so
+each Dirac field cancels itself. Four self-cancelling pairs.</p>
+<h3 id="3-the-axial-anomaly-does-not-cancel">3. The axial anomaly does not cancel</h3>
+<p>$$
+\partial_{\imath}j^{5}_{\imath}\propto\sum F\tilde F,
+$$</p>
+<p>with a coefficient that counts eight Weyl fields. It cannot cancel — it is the measure's — and it fixes the
+Wess–Zumino term below condensation. $\theta_{4}$ is unobservable because the fermions are massless.</p>
+<h3 id="4-the-axioms">4. The axioms</h3>
+<p>Algebra, derivative $\partial/\partial R_{\imath}$, single-valuedness, unit metric: statements about the arena,
+not about the content. Single-valuedness is automatic for the case's fields and idle, not violated.</p>
+<h3 id="5-what-would-break">5. What would break</h3>
+<p>A chiral arrangement (four left-handed, no right-handed) would make the gauge anomaly nonzero. The Dirac
+arrangement is what saves the case.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the identity, the anomaly's coefficient, the axioms from scratch, and further reading.</li>
+</ul>
+<p>Kept: the gauge identity; the anomaly cancellation; the axial anomaly; the axioms; what would break.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

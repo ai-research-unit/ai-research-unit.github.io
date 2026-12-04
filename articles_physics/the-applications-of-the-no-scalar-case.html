@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of the No-Scalar Case: The Gauge and Fermion Processes and the Lattice Comparison — Biquaternion Universe</title>
+  <meta name="description" content="The question. What does the case compute, and what does it compare to?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-the-no-scalar-case-the-gauge-and-fermion-processes-and-the-lattice-comparison"><strong>The Applications of the No-Scalar Case: The Gauge and Fermion Processes and the Lattice Comparison</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-applications-of-the-no-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What does the case compute, and what does it compare to?</p>
+<p><strong>The answer.</strong> Three families of perturbative process and one nonperturbative contact:</p>
+<p>$$
+\boxed{\;\text{gauge-boson scattering},\quad
+\text{fermion pair production},\quad
+\text{fermion--gauge scattering};\qquad
+\text{the lattice's }\mathrm{SU}(4)\ N_{f}=4.\;}
+$$</p>
+<p>The first three are the case's own amplitudes: fifteen gauge bosons, four Dirac fields, three vertices, and no
+scalar channel anywhere. The fourth is the case's external comparison: the same content computed in the confined
+phase, and the only source of the case's nonperturbative numbers.</p>
+<p><strong>Why there is no parton model in the hadronic sense.</strong> Because there is no hadron above $M_{\mathrm{VR}}$. The
+case's asymptotic states are fifteen gauge bosons and sixteen fermion states, and its cross sections are
+partonic in the literal sense — computed between the fields of the action — without a bound state to factorise
+from. The parton language belongs to the QCD category below the restructuring.</p>
+<p><strong>Position.</strong> Sixth article of <em>Biquaternion Universe Primordial Model No-Scalar</em>. It states the processes and the
+comparison and defers the amplitudes to <a href="../articles_physics/the-diagram-and-the-cross-section-of-the-no-scalar-case.html">the diagram
+article</a>.</p>
+<h2 id="the-three-families">The Three Families</h2>
+<p><strong>The gauge-boson processes.</strong> $AA\to AA$ at tree level: the $s$-, $t$- and $u$-channel exchanges plus the
+four-point contact, with the colour-ordered amplitudes of a Yang–Mills theory at $N_{c}=4$. There is no scalar
+exchange and no Higgs channel; the amplitude is the pure gauge one.</p>
+<p><strong>The fermion processes.</strong> $\bar\xi\xi\to AA$ and $\bar\xi\xi\to\bar\xi\xi$: the annihilation and the scattering,
+with the $s$-channel gauge boson and the $t$-channel exchange. Four Dirac fields give four flavours, and the
+amplitudes carry the flavour indices without a mixing matrix.</p>
+<p><strong>The mixed processes.</strong> $\xi A\to\xi A$: the Compton-like scattering, with the two diagrams of the fermion–gauge
+vertex. It is the case's simplest process and the one a lattice-to-continuum comparison would use first.</p>
+<p><strong>The diagram count per family.</strong> $AA\to AA$ has four: the $s$-, $t$- and $u$-channel exchanges and the
+four-point contact. $\bar\xi\xi\to AA$ has two, the $t$- and $u$-channel fermion exchanges. $\bar\xi\xi\to\bar\xi\xi$
+has two, the $s$-channel annihilation and the $t$-channel exchange. $\xi A\to\xi A$ has two, the $s$- and
+$u$-channel fermion exchanges. Ten diagrams in all, and the parent's set is larger by the topologies the scalar's five vertex types add.</p>
+<p><strong>What is absent.</strong> Every process with a scalar line: no $\xi\xi\to\Xi$, no $\Xi A\to\Xi A$, no scalar exchange in
+any $t$-channel. The absence is structural and the article states it once rather than in every amplitude.</p>
+<h2 id="the-cross-sections-shape">The Cross Sections' Shape</h2>
+<p><strong>The dimensionless ratios.</strong> With one coupling and one scale, a cross section is $g_{4}^{4}$ times a function of
+the ratio $s/M_{\mathrm{VR}}^{2}$ and the scattering angle. There is no mass ratio to enter, because no field has
+a mass in the phase.</p>
+<p><strong>The count of amplitudes.</strong> Three vertex types and three propagators give a finite set of tree topologies: the
+$s$-, $t$- and $u$-channel exchanges, the four-point contact and the fermion–fermion annihilation. The set is
+smaller than the parent's because the scalar's five vertices are gone.</p>
+<p><strong>The absence of thresholds.</strong> No amplitude has a threshold at a particle mass, because no particle has one. The
+only scale is the running coupling's, and its effect on a tree amplitude is the coupling's value at $\sqrt{s}$.</p>
+<p><strong>The spin sums.</strong> The gauge-boson polarisation sum is the transverse one, fifteen times; the fermion spin sum is
+the standard Dirac one, four times. The two sums are the case's only multiplicity factors.</p>
+<h2 id="the-colour-factors">The Colour Factors</h2>
+<p><strong>The two Casimirs.</strong> With $N_{c}=4$, the adjoint and fundamental Casimirs are</p>
+<p>$$
+C_{A}=N_{c}=4,\qquad C_{F}=\frac{N_{c}^{2}-1}{2N_{c}}=\frac{15}{8}=1.875,
+\qquad \frac{C_{A}}{C_{F}}=\frac{32}{15}\approx2.133,
+$$</p>
+<p>against QCD's $3$, $4/3$ and $9/4=2.25$. The two numbers are the case's whole colour bookkeeping: every
+elastic amplitude's colour factor is a product of them and no other invariant exists.</p>
+<p><strong>The elastic factors.</strong> The $t$-channel colour factor of a $2\to2$ process is the Casimir of the exchanged
+representation, so the four elastic processes separate by the pair of legs:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>process</th>
+<th>diagrams</th>
+<th>colour factor</th>
+<th>with $N_{c}=4$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\xi\xi\to\xi\xi$</td>
+<td>$t$, $u$</td>
+<td>$C_{F}^{2}$</td>
+<td>$225/64\approx3.516$</td>
+</tr>
+<tr>
+<td>$\xi A\to\xi A$</td>
+<td>$s$, $u$</td>
+<td>$C_{F}C_{A}$</td>
+<td>$15/2=7.5$</td>
+</tr>
+<tr>
+<td>$AA\to AA$</td>
+<td>$s$, $t$, $u$, contact</td>
+<td>$C_{A}^{2}$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\to AA$</td>
+<td>$t$, $u$</td>
+<td>$C_{F}$ times the trace</td>
+<td>$15/8$ per vertex</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ratios are the case's and not QCD's: the gluon's enhancement over the quark is $32/15$ here and $9/4$ there,
+so a colour-singlet observable built from the ratio differs by about five per cent — $2.133$ against $2.250$ —
+which is the same order as the coefficient's $18/17$ and is a second content meter, independent of the first.</p>
+<p><strong>The ordered pairs.</strong> The initial state of $AA\to AA$ is a pair of gauge bosons, and there are $15^{2}=225$
+ordered pairs against QCD's $64$. The colour-ordered decomposition writes the amplitude as a sum over the
+non-cyclic orderings of the external legs with partial amplitudes $A(1,\dots,n)$; at four points there are three
+independent orderings and one relation, $A(1,2,3,4)=A(1,4,3,2)$, so the case's four-gluon amplitude is three
+functions of $s$, $t$ and $u$ and not one.</p>
+<p><strong>Why they are the only multiplicities.</strong> The polarisation sum contributes fifteen transverse polarisations, the
+spin sum four Dirac states, and the colour sum the Casimirs. There is no fourth multiplicity, because there is no
+scalar singlet to exchange and no flavour matrix to trace: the flavour indices are contracted by a Kronecker
+delta and not by a mixing matrix.</p>
+<h2 id="the-tree-amplitudes-and-the-checks-they-pass">The Tree Amplitudes and the Checks They Pass</h2>
+<p><strong>The Ward identity.</strong> Replacing an external polarisation by its momentum must give zero. In $AA\to AA$ this
+holds diagram by diagram because the three-gauge vertex satisfies its own Slavnov–Taylor identity. In
+$\bar\xi\xi\to AA$ it holds only after the two diagrams are added and the fermion's equation of motion is used
+— and that use requires $m=0$. The masslessness is not a simplification the article chose; it is the condition
+under which the amplitude is gauge invariant at tree level.</p>
+<p><strong>The gauge-parameter independence.</strong> The summed $|\mathcal M|^{2}$ must be independent of the gauge-fixing
+parameter $\xi$ of <em>The Promotion</em>. At tree level this is a check and not a theorem: the $\xi$-dependent part of
+each propagator must cancel between the diagrams, and in the case it does, because the currents are conserved.</p>
+<p><strong>The crossing symmetry.</strong> The four elastic amplitudes are one function at crossed arguments: $\xi\xi\to\xi\xi$
+continued to $\bar\xi\xi\to\bar\xi\xi$ and to annihilation. The case inherits the crossing from the
+gauge–fermion structure, and the check is that the crossed amplitude has the right sign for the fermion line.</p>
+<p><strong>The optical theorem.</strong> The imaginary part of a one-loop amplitude is the total cross section at tree level. The
+case's first loop is where $b_{0}=12$ enters, so the check ties the coefficient to the amplitudes: a positive
+$b_{0}$ is a positive imaginary part, and the sign is the antiscreening's.</p>
+<h2 id="the-lattice-comparison">The Lattice Comparison</h2>
+<p><strong>The content.</strong> The lattice computes $\mathrm{SU}(4)$ gauge theory with four fundamental Dirac fermions — the
+case's content, discretised.</p>
+<p><strong>The phase.</strong> The lattice computes the confined, chiral-breaking phase: below $M_{\mathrm{VR}}$, where the
+Goldstones exist and the coupling is strong. The case is read above $M_{\mathrm{VR}}$, in the perturbative phase.
+The comparison is between two phases of one Lagrangian.</p>
+<p><strong>What the comparison supplies.</strong> The condensation scale, the Goldstone decay constant, the chiral condensate, and
+the answer to whether the theory sits inside the conformal window. None of these is computable in the case's own
+phase.</p>
+<p><strong>What the comparison does not supply.</strong> A check of the perturbative amplitudes: the lattice's Euclidean
+correlators are not the Minkowski cross sections, and the continuation is the standard one and not the case's.</p>
+<h2 id="which-question-the-lattice-answers">Which Question the Lattice Answers</h2>
+<p><strong>Not the conformal-window question.</strong> The one-loop coefficient vanishes at $N_{f}=11N_{c}/2=22$ Dirac flavours
+for $N_{c}=4$, so four flavours sits a long way inside the asymptotically free regime: $b_{0}=12$ against a
+zero at twenty-two. The case is not near a conformal window by the one-loop criterion, and the question the
+lattice actually answers is narrower and sharper: whether $\mathrm{SU}(4)$ with four fundamental Dirac fermions
+is confining and chirally broken, what its condensate and decay constant are, and where the two-loop edge of the
+window lies. The plan's phrasing — <em>whether the theory sits inside the conformal window</em> — is right for a theory
+near the edge and misleading for this one.</p>
+<p><strong>The three numbers.</strong> The lattice supplies a condensation scale in units of the lattice spacing, the pion decay
+constant $f$ in the same units, and the condensate $\langle\bar\xi\xi\rangle$; the ratios are dimensionless and
+the scale is set by $M_{\mathrm{VR}}$ through the matching of the running coupling. That is the whole
+nonperturbative input, and it is three numbers and not a function.</p>
+<p><strong>The one comparison that is direct.</strong> A lattice computation at finite temperature can be continued to the
+case's phase only above the deconfinement transition; below it the relevant variables are the Goldstones and not
+the connections. The case's thermodynamics is the high-temperature side of one lattice programme, and the
+article states the join rather than the programme.</p>
+<p><strong>What a lattice result would falsify.</strong> A confining $\mathrm{SU}(4)$ with four flavours would confirm the phase
+structure the case assumes below $M_{\mathrm{VR}}$; a conformal infrared behaviour would remove the condensate and
+with it the Goldstone count, the $f$ and the GMOR relation, and leave the case's phase as the only phase. The case
+does not predict which, and the article says so.</p>
+<h2 id="the-four-external-contacts">The Four External Contacts</h2>
+<p><strong>The lattice.</strong> The content and the coefficient compared; the phase not.</p>
+<p><strong>Composite Higgs and partial compositeness.</strong> The content borrowed; a compositeness sector added that the case
+does not contain.</p>
+<p><strong>Stealth dark matter and dark QCD.</strong> The content borrowed for a dark sector; the cosmological role not the case's.</p>
+<p><strong>Four-colour QCD and large $N_{c}$.</strong> The content compared at $N_{c}=4$; the planar approximation used with its
+$1/4$ error.</p>
+<p><strong>What the four have in common.</strong> Each uses the case's gauge theory for a purpose the case does not have. The
+article states the contacts and refuses the purposes, once each.</p>
+<h2 id="what-the-case-cannot-be-asked">What the Case Cannot Be Asked</h2>
+<p><strong>No structure functions.</strong> A structure function is a matrix element of a local operator between hadron states.
+The case has no hadron above $M_{\mathrm{VR}}$, so there is no state to take the matrix element in, and the
+parton distribution has no definition. The partonic cross sections are computable and the distributions are not.</p>
+<p><strong>No jet.</strong> A jet is a cluster of hadrons; without confinement there is no hadronisation and no cluster. The
+case's <em>jets</em> would be partons, and the word would be a loan with nothing behind it.</p>
+<p><strong>No hadron spectrum, no widths, no resonance parameters.</strong> The only masses the case has are the ones the lattice
+supplies below the scale, and they belong to the other phase. Above the scale every state is massless and every
+width is a loop effect of the running coupling.</p>
+<p><strong>No precision electroweak, no flavour physics, no $B$ mesons.</strong> Those are the Standard Model's and the corpus's
+below-$M_{\mathrm{VR}}$ categories'. The case's content has four degenerate Dirac fields with no Yukawa coupling,
+so it has no flavour-changing amplitude and no mixing matrix to measure.</p>
+<p><strong>What it can be asked.</strong> The three families' cross sections as functions of $s/M_{\mathrm{VR}}^{2}$ and the
+angle; the running's slope, $b_{0}=12$; and, through the lattice, the three nonperturbative numbers. That list is
+short and it is exact, which is the case's whole claim.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not compute the amplitudes, which is <a href="../articles_physics/the-diagram-and-the-cross-section-of-the-no-scalar-case.html">the diagram
+article</a>'s. It does not state
+the rules, which is the parent's Feynman-rules article's. It does not review the lattice literature. And it does
+not claim a measurement, because none exists in the case's phase.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Three families: gauge-boson, fermion-pair, fermion–gauge; no scalar process.</li>
+<li>Three vertices and three propagators: the tree topology count is the parent's minus the scalar's.</li>
+<li>One coupling and one scale: a cross section is $g_{4}^{4}f(s/M_{\mathrm{VR}}^{2},\theta)$.</li>
+<li>No threshold at a particle mass, because no field has a mass.</li>
+<li>The lattice supplies the nonperturbative numbers; the case's phase supplies the perturbative ones.</li>
+<li>Four external contacts, four borrowed purposes, none of them the case's.</li>
+<li>Ten tree diagrams; $C_{F}=15/8$, $C_{A}=4$, $C_{A}/C_{F}=32/15$; $15^{2}=225$ ordered gauge pairs.</li>
+<li>The Ward identity holds at tree level only with $m=0$, which is the case's declared zero.</li>
+<li>The conformal window's one-loop edge is $N_{f}=22$; four flavours is not near it, and the lattice's question
+   is the confined phase's existence, not the window.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case computes three families of process — gauge-boson scattering, fermion pair production and fermion–gauge
+scattering — with three vertices, three propagators, one coupling and no scalar channel, and its cross sections are
+partonic without a parton model because there is no hadron above $M_{\mathrm{VR}}$. The lattice's
+$\mathrm{SU}(4)$ $N_{f}=4$ computation is the case's external contact and the source of every nonperturbative
+number, and the four borrowed purposes — composite Higgs, dark QCD, four-colour QCD, large $N_{c}$ — are stated as
+borrowings. The case's applications are its amplitudes and one comparison, and the article keeps them there.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$AA\to AA$</td>
+<td>gauge-boson scattering, the pure gauge amplitude</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\to AA$</td>
+<td>fermion annihilation</td>
+</tr>
+<tr>
+<td>$\xi A\to\xi A$</td>
+<td>fermion–gauge scattering</td>
+</tr>
+<tr>
+<td>$g_{4}^{4}f(s/M_{\mathrm{VR}}^{2},\theta)$</td>
+<td>the cross section's shape</td>
+</tr>
+<tr>
+<td>$\mathrm{SU}(4)$, $N_{f}=4$</td>
+<td>the lattice's content</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-diagram-and-the-cross-section-of-the-no-scalar-case.html">The Diagram and the Cross Section of the No-Scalar Case: Three Vertices, Three Propagators and the Tree Amplitudes</a>. The amplitudes.</li>
+<li><a href="the-applications-of-qcd-the-parton-model-jets-and-hadron-structure.html">The Applications of QCD: The Parton Model, Jets, and Hadron Structure</a>. The below-$\mathrm{VR}$ analogue.</li>
+<li><a href="three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange.html">Three Diagrams of the Primordial Model: The Kaon, the Proton Chain, and a Gluon Exchange</a>. Three worked diagrams.</li>
+<li><a href="the-applications-of-the-case-with-no-force.html">The Applications of the Case With No Force</a>. The sibling leaf's processes.</li>
+<li><a href="no-confinement-above-m-c.html">No Confinement Above $M_{\mathrm{VR}}$</a>. Why there is no hadron.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

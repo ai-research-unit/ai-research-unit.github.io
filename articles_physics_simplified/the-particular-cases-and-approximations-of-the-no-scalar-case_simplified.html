@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases and Approximations of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Lattice (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case&#x27;s own leaves are truncations of its two rows, so each one carries an error bar against the case: pure Yang–Mills costs, the free layer…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-and-approximations-of-the-no-scalar-case-pure-yangmills-the-free-layer-the-chiral-limit-and-the-lattice-simplified"><strong>The Particular Cases and Approximations of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Lattice (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-particular-cases-and-approximations-of-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case's own leaves are truncations of its two rows, so each one carries an error bar against the
+case: pure Yang–Mills costs $8/3$, the free layer costs the whole interaction, and the lattice costs
+$\mathcal{O}(a^{2})$ in the gauge sector.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-point-not-limit-rule">1. The point-not-limit rule</h3>
+<p>The case is a field list, not a point. A leaf deletes or zeroes something the case has, and a truncation is not a
+limit: it has no small parameter and no rate.</p>
+<h3 id="2-pure-yangmills">2. Pure Yang–Mills</h3>
+<p>Delete the fermion row: one row, two types, $b_{0}=44/3$ against $12$. The error is the fermion sector, $8/3$.</p>
+<h3 id="3-the-free-layer">3. The free layer</h3>
+<p>$g_{4}=0$: two rows, no types, fifteen free Maxwell fields and eight free Weyl fields, forty-six states. It is not
+the tree's free massless case, which keeps rows $2$ and $3$ and sixty-two states.</p>
+<h3 id="4-the-two-exact-leaves">4. The two exact leaves</h3>
+<p>The chiral limit (the bare mass is the declared zero) and the theta-zero case (the angle is removed by the
+massless axial rotation) cost nothing, because there is nothing to delete.</p>
+<h3 id="5-the-three-corners">5. The three corners</h3>
+<p>The lattice is the content at finite $a$ with $\mathcal{O}(a^{2})$ gauge artifacts; mean field costs $1/N_{c}=1/4$; the
+strong-coupling corner is defined by the expansion's convergence and has no rate; large $N_{c}$ is an
+approximation with the same $1/4$ and not a limit.</p>
+<h3 id="6-the-ledger">6. The ledger</h3>
+<p>Eight leaves, four columns plus one: the error. Every leaf owes its own error plus the case's scalar error.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivations, the corner details, and further reading.</li>
+</ul>
+<p>Kept: the rule; the two exact leaves; pure Yang–Mills; the free layer; the corners; the ledger.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

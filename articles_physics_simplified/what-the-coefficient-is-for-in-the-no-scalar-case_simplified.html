@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is for in the No-Scalar Case: The Running, the Pole at Twenty-Eight GeV and No Confinement Above $M_{\mathrm{VR}}$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. is the slope: the coupling falls, the Landau pole sits at GeV, and the phase does not confine.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-the-no-scalar-case-the-running-the-pole-at-twenty-eight-gev-and-no-confinement-above-math0-simplified"><strong>What the Coefficient Is for in the No-Scalar Case: The Running, the Pole at Twenty-Eight GeV and No Confinement Above $M_{\mathrm{VR}}$ (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/what-the-coefficient-is-for-in-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $b_{0}=12$ is the slope: the coupling falls, the Landau pole sits at $28.4$ GeV, and the phase does not
+confine.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-running">1. The running</h3>
+<p>$$
+\frac{1}{g_{4}^{2}(\mu)}=\frac{1}{g_{4}^{2}(M_{X})}+\frac{12}{8\pi^{2}}\ln\frac{\mu}{M_{X}},
+\qquad \frac{12}{8\pi^{2}}=0.1520 .
+$$</p>
+<p>From $1.370$ at $M_{X}$ to $1.3807$ at $M_{\mathrm{VR}}$: $g_{4}=0.8511$, $\alpha_{4}=0.0576$, the parent's value
+to four digits because the interval is $7$ per cent of an e-fold.</p>
+<h3 id="2-the-pole">2. The pole</h3>
+<p>$$
+M_{\mathrm{pole}}=M_{X}\exp\Bigl(-6.5797\times1.370\Bigr)\approx28.4\ \mathrm{GeV},
+$$</p>
+<p>$3.9$ decades below $M_{\mathrm{VR}}$; the parent's $16.7$ GeV, $4.2$ decades. The case runs faster, so its pole
+is higher. The pole is where the one-loop approximation crosses zero — not a physical scale.</p>
+<h3 id="3-no-confinement-in-the-phase">3. No confinement in the phase</h3>
+<p>The coupling is perturbative over nine e-folds, so no confinement, no mass gap, no condensate above
+$M_{\mathrm{VR}}$. Confinement is an infrared statement and the category's infrared is below $M_{\mathrm{VR}}$.</p>
+<h3 id="4-why-not-qcd">4. Why not QCD</h3>
+<p>QCD confines at $200$ MeV; the case's strong scale, if any, is at tens of GeV and below the boundary. Different
+phases of different theories.</p>
+<h3 id="5-the-content-meter">5. The content meter</h3>
+<p>$12/(34/3)=18/17\approx1.0588$: the same number read as a ratio of counts. Not a mass, not a scale, not an error
+bar.</p>
+<h3 id="6-what-the-number-does-not-do">6. What the number does not do</h3>
+<p>It predicts no mass, fixes no starting value, selects no vacuum and breaks no symmetry. It is a statement about
+the vacuum polarisation, not about the vacuum.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The running's derivation, the pole's higher-order corrections, the lattice's strong-scale determination, and further reading.</li>
+</ul>
+<p>Kept: the running; the pole; no confinement; why not QCD; the content meter; what the number does not do.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

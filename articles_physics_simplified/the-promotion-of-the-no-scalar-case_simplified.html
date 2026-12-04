@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the No-Scalar Case: Fifteen Vectors, Eight Weyl Fields and the Ghost–Fermion Determinant (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The path integral has free states against the parent&#x27;s, fifteen ghosts, one gauge-fixing term and one matter determinant — the Dirac determinant.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-no-scalar-case-fifteen-vectors-eight-weyl-fields-and-the-ghostfermion-determinant-simplified"><strong>The Promotion of the No-Scalar Case: Fifteen Vectors, Eight Weyl Fields and the Ghost–Fermion Determinant (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-of-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The path integral has $15\times2+8\times2=46$ free states against the parent's $62$, fifteen ghosts,
+one gauge-fixing term and one matter determinant — the Dirac determinant. No scalar measure, no scalar
+determinant, no scalar Fock space.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-fock-space">1. The Fock space</h3>
+<p>$$
+\underbrace{15\times2}_{30\ \text{gauge}}+\underbrace{8\times2}_{16\ \text{fermion}}=46,
+\qquad \text{the parent's }62 .
+$$</p>
+<p>The difference is exactly the scalar's sixteen real components. Ghosts are not states: they are the measure's
+device for cancelling the two unphysical gauge polarisations.</p>
+<h3 id="2-the-gauge-fixing-term">2. The gauge-fixing term</h3>
+<p>$$
+\mathcal L_{\mathrm{gf}}=-\frac{1}{2\zeta}\sum_{a}\Bigl(\sum_{\imath}\partial_{\imath}A_{a,\imath}\Bigr)^{2}.
+$$</p>
+<p>It makes the connection's non-invertible kernel invertible, and it is not part of the density: it exists to make
+the integral, not to describe a force.</p>
+<h3 id="3-the-ghosts">3. The ghosts</h3>
+<p>Fifteen $c_{a}$ and fifteen $\bar c_{a}$, with $\mathcal L_{\mathrm{gh}}=\sum_{a}\bar c_{a}\partial_{\imath}
+D_{\imath}c_{a}$. Unchanged from the parent, because the orbit is the parent's. They cancel the unphysical gauge
+polarisations in every physical quantity.</p>
+<h3 id="4-the-fermion-determinant">4. The fermion determinant</h3>
+<p>$Z_{f}=\det(iD)$: the only matter determinant. It is what <em>The Chain</em> integrates, what the coefficient's fermion
+term is the logarithm of, what the anomaly varies, and what the instanton's zero modes span. A single Dirac
+determinant, with no scalar determinant beside it and no scalar zero-mode problem.</p>
+<h3 id="5-the-measure">5. The measure</h3>
+<p>Integrates over the fifteen connections and the eight Weyl fields, with the orbit divided out by Faddeev–Popov.
+No $\mathrm d\Xi$, no scalar Jacobian. The fermion determinant is a functional of $A$ and changes the weight —
+that is the whole one-loop content.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Faddeev–Popov derivation, the ghost-term algebra, the determinant's sign conventions, and further reading.</li>
+</ul>
+<p>Kept: the Fock space; the gauge-fixing term; the ghosts; the fermion determinant; the measure.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

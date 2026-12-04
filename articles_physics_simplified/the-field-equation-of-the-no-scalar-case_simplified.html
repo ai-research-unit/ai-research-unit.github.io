@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation of the No-Scalar Case: The Yang–Mills Equation With a Fermion Current and the Massless Dirac Equation (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case varies to two equations and an identity: the Yang–Mills equation sourced by the fermion current alone, the massless Dirac equation, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-of-the-no-scalar-case-the-yangmills-equation-with-a-fermion-current-and-the-massless-dirac-equation-simplified"><strong>The Field Equation of the No-Scalar Case: The Yang–Mills Equation With a Fermion Current and the Massless Dirac Equation (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-field-equation-of-the-no-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case varies to two equations and an identity: the Yang–Mills equation sourced by the fermion
+current alone, the massless Dirac equation, and the Bianchi identity. There is no scalar equation, because
+there is no scalar.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-equations">1. The equations</h3>
+<p>$$
+\sum_{\imath}D_{\imath}F_{a,\imath\jmath}=g_{4}\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f},
+\qquad
+-i\varepsilon\!\cdot\!\gamma D\,\xi_{f}=0,
+\qquad
+\sum_{[\imath}D_{\jmath}F_{\kappa\lambda]}=0 .
+$$</p>
+<p>One coupling in both equations: the same $g_{4}$ multiplies the current and sits inside the derivative.</p>
+<h3 id="2-the-current">2. The current</h3>
+<p>$j_{a,\jmath}=\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}$: fifteen components, the fermion's alone. The
+parent's scalar piece is absent, not zero. Its covariant conservation $\sum_{\jmath}D_{\jmath}j_{a,\jmath}=0$ is
+forced by the Bianchi identity and is not a separate assumption.</p>
+<h3 id="3-the-nonlinearity-survives">3. The nonlinearity survives</h3>
+<p>The curvature contains $A^{2}$ and the covariant derivative contains $A$, so the connection equation is cubic in
+$A$. The case is not a free theory, and its solutions include the instanton.</p>
+<h3 id="4-the-fermion-equation">4. The fermion equation</h3>
+<p>Massless, linear in $\xi_{f}$ for a fixed connection, chirality-preserving, and with no Yukawa matrix to mix the
+eight fields. The masslessness is a declared value and not a symmetry.</p>
+<h3 id="5-what-is-absent">5. What is absent</h3>
+<p>The parent's scalar equation, with its Yukawa source $\mathcal Y$ and its potential gradient; the scalar's
+contribution to the current; and any equation for a phase direction. Absent, not zeroed.</p>
+<h3 id="6-the-four-exact-families">6. The four exact families</h3>
+<p>Connections at any amplitude and fermions in a prescribed connection survive; the scalar alone does not; the
+coupled system is never exact. The article names them and does not solve them.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The variation term by term, the conservation argument in full, the algebraic Bianchi identity, and further reading.</li>
+</ul>
+<p>Kept: the equations; the current; the nonlinearity; the fermion equation; what is absent; the four families.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

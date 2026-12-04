@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of the No-Scalar Case: $b_{0}=12$, the Scalar&#x27;s Missing $-2/3$, and the Content Meter — Biquaternion Universe</title>
+  <meta name="description" content="The question. What is the one-loop coefficient of the case&#x27;s gauge coupling, and what does its value say about the case?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-the-no-scalar-case-math0-the-scalars-missing-math1-and-the-content-meter"><strong>The One-Loop Coefficient of the No-Scalar Case: $b_{0}=12$, the Scalar's Missing $-2/3$, and the Content Meter</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-one-loop-coefficient-of-the-no-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> What is the one-loop coefficient of the case's gauge coupling, and what does its value say about
+the case?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;b_{0}=\frac{11}{3}C_{A}-\frac{4}{3}T_{R}N_{f}
+=\frac{44}{3}-\frac{8}{3}=12,
+\qquad
+12-\frac{34}{3}=\frac{2}{3}.\;}
+$$</p>
+<p>The connection's term is $+44/3$, the fermions' $-8/3$, the sum $12$. The parent's is $34/3$, and the difference is
+exactly the scalar's $2/3$: the case's coefficient exceeds the parent's by the term the deleted representation
+would have contributed.</p>
+<p><strong>Why this is the category's central article.</strong> Every case in the tree has one number it exists to isolate. The
+degenerate-scalar case's is the value $4$; the traceless-Yukawa case's is $-3$; the massless-traceless case's is a
+direction rule. This case's is $12$, and it is the only number in the case that changes when the content changes
+and that can be checked against a literature.</p>
+<p><strong>Position.</strong> Twelfth article of <em>Biquaternion Universe Primordial Model No-Scalar</em>, and the category's central
+article. It states the coefficient, its decomposition and its meaning, and defers the integrals to <a href="../articles_physics/the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html">the gluon and
+ghost loops
+article</a> and
+<a href="../articles_physics/the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">the fermion loop
+article</a>, the
+running to <em>What the Coefficient Is For</em> and the two-loop value to the external literature.</p>
+<h2 id="the-formula">The Formula</h2>
+<p><strong>The general form.</strong></p>
+<p>$$
+b_{0}=\frac{11}{3}C_{A}-\frac{4}{3}T_{R}N_{f}-\frac{1}{6}T_{S}N_{s},
+$$</p>
+<p>where $C_{A}$ is the adjoint Casimir, $T_{R}$ the fundamental's index, $N_{f}$ the number of Dirac fermions,
+$T_{S}$ the scalar's index and $N_{s}$ the number of real scalar components. The third term is the parent's
+scalar term; the case deletes it, so the case's formula is the first two terms and nothing else.</p>
+<p><strong>The inputs.</strong> $C_{A}=4$ for the adjoint of $\mathrm{SU}(4)$; $T_{R}=\tfrac12$ for the fundamental; $N_{f}=4$
+because the eight Weyl fields are four Dirac fields. The scalar inputs $T_{S}$ and $N_{s}$ are not zero — they are
+<strong>absent</strong>, because there is no representation for them to describe.</p>
+<p><strong>The shape of the answer.</strong> The gauge term is antiscreening: it makes the coupling fall. The fermion term is
+screening: it makes the coupling rise. The case's coefficient is positive, so the antiscreening wins and the case
+is asymptotically free. That is a statement about the sign and not about the size, and the size is $12$.</p>
+<p><strong>What the formula counts.</strong> Representations and their indices. $C_{A}$ counts the adjoint's self-coupling;
+$T_{R}N_{f}$ counts the matter's screening; the third term would count the scalar's. A case that deletes a
+representation changes the count, and a case that sets a coefficient to zero does not.</p>
+<h2 id="term-by-term">Term by Term</h2>
+<p><strong>The connection's $+44/3$.</strong> $\tfrac{11}{3}\cdot4=\tfrac{44}{3}\approx14.67$. The factor $11/3$ is the gauge
+field's and the ghost's contribution, computed from the transverse projection of the vacuum polarisation; it is
+the parent's term, unchanged, because the gauge sector is the parent's.</p>
+<p><strong>The fermions' $-8/3$.</strong> $\tfrac{4}{3}\cdot\tfrac12\cdot4=\tfrac{8}{3}\approx2.67$. The $4/3$ comes from the
+Dirac trace, the $\tfrac12$ from the fundamental's index, and the four from the number of Dirac fields. The sign
+is negative because a fermion loop screens.</p>
+<p><strong>The scalar's missing $-2/3$.</strong> The parent's third term is the scalar's, computed from the sixteen components in
+$\mathbf{15}\oplus\mathbf1$, and its value is $-\tfrac23$. In the case the term does not exist: the sixteen
+components are gone, and the term goes with them. It is not small, not negligible and not cancelled — it is
+absent.</p>
+<p><strong>The sum.</strong> $\tfrac{44}{3}-\tfrac{8}{3}=\tfrac{36}{3}=12$. The arithmetic is exact and the three numbers are
+exact: no approximation enters the coefficient.</p>
+<p><strong>The parent, for comparison.</strong> $\tfrac{44}{3}-\tfrac{8}{3}-\tfrac{2}{3}=\tfrac{34}{3}\approx11.33$. The parent's
+coefficient is smaller than the case's, because the parent has a screening representation the case does not.</p>
+<h2 id="why-the-number-moves">Why the Number Moves</h2>
+<p><strong>The rule.</strong> A leaf that deletes a <em>row</em> keeps every field and every representation, so $b_{0}$ does not move. A
+leaf that deletes a <em>field</em> deletes a representation, so $b_{0}$ moves. The scalar leaves of the tree set a
+coefficient to zero inside a row; the block-branch leaves delete a whole block.</p>
+<p><strong>The scalar leaves.</strong> The degenerate-scalar, traceless-Yukawa, massless-traceless and force-free cases all keep
+$b_{0}=34/3$. Their deletions are of terms, not of fields: the scalar still exists, still has sixteen components
+and still contributes its $-2/3$ to the vacuum polarisation. A reader who checks one of those cases and finds
+$34/3$ has found the rule confirmed, not violated.</p>
+<p><strong>The block-branch leaves.</strong> This case deletes the scalar block and lands at $12$; the no-fermion case deletes
+the fermion row and lands at $14$; pure Yang–Mills deletes both and lands at $44/3$. The three movements are the
+diagnostic that the block branch is a truncation and not a value.</p>
+<p><strong>What the movement is not.</strong> It is not a measure of the error: $12$ is not "closer to the truth" than $34/3$,
+and the difference $2/3$ is not a distance between theories. The coefficient counts content, and different
+contents have different counts.</p>
+<h2 id="the-derivation-in-three-lines">The Derivation in Three Lines</h2>
+<p><strong>The step.</strong> The one-loop coefficient is the coefficient of the $1/\epsilon$ pole in the vacuum polarisation's
+transverse part, with the sign that the $\overline{\mathrm{MS}}$ subtraction gives. The three lines are the
+gauge loop's, the ghost's and the fermion's.</p>
+<p><strong>The gauge loop.</strong> The connection's loop contributes $\tfrac{10}{3}C_{A}=\tfrac{40}{3}$: the transverse
+projector's trace and the three-gauge vertex's momentum structure combine to that number, and the four-gauge
+vertex's tadpole adds nothing transverse.</p>
+<p><strong>The ghost loop.</strong> $\tfrac{1}{3}C_{A}=\tfrac{4}{3}$, with the ghost's minus sign from its statistics and its
+complex nature. The sum of the two is $\tfrac{11}{3}\cdot4=\tfrac{44}{3}$: the parent's gauge coefficient.</p>
+<p><strong>The fermion loop.</strong> $-\tfrac{4}{3}T_{R}n_{f}=-\tfrac{4}{3}\cdot\tfrac12\cdot4=-\tfrac{8}{3}$: the fundamental's
+index, four Dirac fields, and the minus sign of a fermion loop. The total is $12$.</p>
+<p><strong>What the three lines do not include.</strong> A scalar loop, a Yukawa's contribution and a scalar's quartic's. Each
+would add a term; each is absent by the content and not by a cancellation.</p>
+<h2 id="scheme-independence">Scheme Independence</h2>
+<p><strong>The statement.</strong> $b_{0}$ and $b_{1}$ are the same in every mass-independent scheme: they are the coefficients of
+the first two terms of the beta function's expansion, and a scheme change that preserves the coupling's
+dimensionless nature cannot move them.</p>
+<p><strong>Why it matters here.</strong> Because the case's number is a statement about the content and not about the subtraction.
+A reader who suspects that $12$ is an artefact of $\overline{\mathrm{MS}}$ can check: the same twelve comes out of
+any mass-independent scheme, and the schemes differ only from the third coefficient on.</p>
+<p><strong>What is scheme-dependent.</strong> The coupling's value at a scale, the pole's position, and the two-loop coefficient's
+sub-leading part. The article's $28.4$ GeV is therefore scheme-dependent and its $12$ is not, and the two are
+labelled accordingly.</p>
+<p><strong>Why the distinction is stated.</strong> Because the case quotes both numbers and a reader could take them for the same
+kind of statement. The coefficient is content; the pole is an extrapolation in a scheme.</p>
+<h2 id="what-the-coefficient-is-not">What the Coefficient Is Not</h2>
+<p><strong>Not the beta function.</strong> The beta function is a series whose first term is $-b_{0}g^{3}/16\pi^{2}$; the
+coefficient is that term's number and not the series.</p>
+<p><strong>Not a mass.</strong> The coefficient has no dimension and no scale in it. The scale enters only through the running's
+logarithm and the boundary condition.</p>
+<p><strong>Not a count of states.</strong> Twelve is not forty-six and not sixteen: it is a weighted count of representations,
+with the weights $11/3$, $-4/3$ and $1/3$. A state count and a coefficient count are different sums, and the
+article uses each where it belongs.</p>
+<p><strong>Not the truncation's error.</strong> The error is the scalar sector's contribution, $2/3$, and it is a difference of
+coefficients and not a coefficient. The two numbers are stated separately.</p>
+<h2 id="the-companions">The Companions</h2>
+<p><strong>The four numbers.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>content</th>
+<th>$b_{0}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the full primordial model</td>
+<td>eleven rows: gauge, fermion, scalar, Yukawa</td>
+<td>$34/3\approx11.33$</td>
+</tr>
+<tr>
+<td>the no-fermion case</td>
+<td>gauge and scalar</td>
+<td>$14$</td>
+</tr>
+<tr>
+<td><strong>the no-scalar case</strong></td>
+<td><strong>gauge and fermion</strong></td>
+<td><strong>$12$</strong></td>
+</tr>
+<tr>
+<td>pure Yang–Mills</td>
+<td>gauge alone</td>
+<td>$44/3\approx14.67$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The arithmetic that links them.</strong> $44/3-8/3-2/3=34/3$; $44/3-2/3=14$; $44/3-8/3=12$; $44/3$ alone. Every
+number in the table is the gauge term minus some subset of the other two, and the subsets are the contents.</p>
+<p><strong>The ordering.</strong> $12&lt;34/3&lt;14&lt;44/3$: the case's coefficient is the second smallest, larger than the parent's
+because the scalar screened more than the fermion does per representation. The parent sits below the case
+because its sixteen scalar components screen more than the four Dirac fields.</p>
+<p><strong>The check on the ordering.</strong> Screening lowers $b_{0}$; the parent has both screens and sits lowest; pure
+Yang–Mills has none and sits highest; the two mixed leaves sit between them, with the fermion's screening the
+larger of the two.</p>
+<h2 id="three-routes-to-the-same-number">Three Routes to the Same Number</h2>
+<p><strong>The formula.</strong> The three-term expression with the case's inputs: $44/3-8/3=12$.</p>
+<p><strong>The parent minus the deletion.</strong> $34/3+2/3=12$: the parent's value with the scalar's term restored to the
+positive side, because the case removed a negative term.</p>
+<p><strong>The trace computation.</strong> The three trace-logs of <em>The Chain</em> — the gauge and ghost logs giving $+44/3$, the
+fermion log giving $-8/3$ — summed. This route does not use the formula and produces the same number, which is
+the check that the formula's inputs are the case's inputs.</p>
+<p><strong>Why three routes matter.</strong> A coefficient is a place where an arithmetic error and a physics error look alike.
+Two routes that agree make an arithmetic error unlikely; three that agree, one of which is a computation and not
+a formula, make the content assignment unlikely to be wrong.</p>
+<h2 id="the-two-loop-remark">The Two-Loop Remark</h2>
+<p><strong>What is known.</strong> The two-loop coefficient contains the fermion term and no scalar term. The case's two-loop
+coefficient is therefore the parent's minus the adjoint scalar's two-loop contribution, which this corpus does not
+compute; the standard $\mathrm{SU}(4)$ formula does, and the external literature has it.</p>
+<p><strong>What is claimed.</strong> The one-loop number is exact in the case; the two-loop number is not computed here. The
+article does not pretend that $b_{0}=12$ is the whole beta function, and it does not quote a two-loop value it
+has not derived.</p>
+<p><strong>Why the remark is needed.</strong> Because a reader who sees "the coefficient" may take it for the beta function. It is
+the first term of one, and the case's central article has to say which term it is.</p>
+<h2 id="the-number-in-the-coupling">The Number in the Coupling</h2>
+<p><strong>Two combinations.</strong> $\dfrac{b_{0}}{2\pi}=\dfrac{12}{2\pi}=1.9099$ and
+$\dfrac{8\pi^{2}}{b_{0}}=\dfrac{8\pi^{2}}{12}=6.5797$. The first is the slope of $1/\alpha_{4}$ in
+$\ln\mu$; the second is the exponent's coefficient in the Landau pole's position.</p>
+<p><strong>Why they are quoted here.</strong> Because they are the two numbers every later use of $b_{0}$ multiplies, and quoting
+them once prevents a repeated arithmetic. The running itself is <em>What the Coefficient Is For</em>'s.</p>
+<p><strong>What they are not.</strong> They are not predictions: they are $12$ written in the units the running uses. The
+prediction is the sign and the magnitude of the running, and it is the sign of $b_{0}$.</p>
+<h2 id="the-content-meter">The Content Meter</h2>
+<p><strong>The ratio.</strong> $\dfrac{12}{34/3}=\dfrac{36}{34}=\dfrac{18}{17}\approx1.0588$: the case's antiscreening exceeds the
+parent's by about six per cent per e-fold.</p>
+<p><strong>What the ratio measures.</strong> It measures the content and not the theories: it is the ratio of two counts, and it
+would be the same ratio if the two cases were compared at any scale. It is the case's version of a "content
+meter", the number that says how much of the parent's running the case keeps.</p>
+<p><strong>What it does not measure.</strong> Not a mass, not a scale, not an error bar and not a distance. The case is a
+truncation of the parent, and its error is the whole scalar sector — which is not $2/3$ and not $18/17$. The
+ratio is a property of the content, and the article refuses to read it as anything else.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not evaluate the loop integrals, which is <a href="../articles_physics/the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html">the gluon and ghost loops
+article</a>'s and
+<a href="../articles_physics/the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">the fermion loop
+article</a>'s. It
+does not derive the running or the pole, which is <em>What the Coefficient Is For</em>'s. It does not compute the
+two-loop coefficient. And it does not compare with QCD's coefficient, which is the particular-cases article's and
+the neighbouring-objects article's.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$\tfrac{11}{3}C_{A}=\tfrac{11}{3}\cdot4=\tfrac{44}{3}$.</li>
+<li>$\tfrac{4}{3}T_{R}N_{f}=\tfrac{4}{3}\cdot\tfrac12\cdot4=\tfrac{8}{3}$.</li>
+<li>$\tfrac{44}{3}-\tfrac{8}{3}=12$; the scalar's $-\tfrac23$ is the term the case deletes, not zeroes.</li>
+<li>The parent's $\tfrac{44}{3}-\tfrac{8}{3}-\tfrac23=\tfrac{34}{3}$; $12-\tfrac{34}{3}=\tfrac23$.</li>
+<li>The three block-branch leaves: $12$, $14$, $44/3$; the parent $34/3$.</li>
+<li>The ordering $12&lt;34/3&lt;14&lt;44/3$ matches the screening each content carries.</li>
+<li>Three routes — formula, parent-plus-deletion, trace computation — give the same number.</li>
+<li>$b_{0}/2\pi=1.9099$; $8\pi^{2}/b_{0}=6.5797$.</li>
+<li>$12/(34/3)=18/17\approx1.0588$; a ratio of counts, not a mass.</li>
+<li>The two-loop coefficient is not computed; the one-loop value is exact.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's one-loop coefficient is $b_{0}=12$: the connection's $+44/3$ from $C_{A}=4$, the fermions' $-8/3$ from
+$T_{R}=\tfrac12$ and four Dirac fields, and no third term, because the scalar's representation is absent. The
+parent's $34/3$ and the case's $12$ differ by exactly the scalar's $2/3$, and the difference is the diagnostic
+that the case deletes a field and not a coefficient: the scalar leaves of the tree keep $34/3$, the block-branch
+leaves move it, and the three movements are $12$, $14$ and $44/3$. The ratio $18/17$ is the case's content meter
+— a ratio of counts, not a mass — and the two-loop value is not computed here. The number is the category's
+central object because it is the one place the case's content is written as a single exact integer.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_{0}$</td>
+<td>the one-loop coefficient, $12$ in this case</td>
+</tr>
+<tr>
+<td>$C_{A}=4$</td>
+<td>the adjoint Casimir of $\mathrm{SU}(4)$</td>
+</tr>
+<tr>
+<td>$T_{R}=\tfrac12$</td>
+<td>the fundamental's index</td>
+</tr>
+<tr>
+<td>$N_{f}=4$</td>
+<td>four Dirac fields from eight Weyl fields</td>
+</tr>
+<tr>
+<td>$18/17$</td>
+<td>$12/(34/3)$, the content meter</td>
+</tr>
+<tr>
+<td>$6.5797$</td>
+<td>$8\pi^{2}/12$, the pole exponent's coefficient</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$</a>. The parent's coefficient.</li>
+<li><a href="the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html">The One-Loop Coefficient: One Formula, Four Inputs and the Groups It Serves</a>. The formula and its inputs.</li>
+<li><a href="the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states.html">The Fermion and Scalar Loops: Weyl, Dirac, Majorana and the Count of States</a>. What a loop counts.</li>
+<li><a href="the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">The Fermion Loop: A Dirac Trace, One Parameter Integral and the 4/3</a>. The $-8/3$'s origin.</li>
+<li><a href="the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a.html">The Gluon and Ghost Loops: The Transverse Projection and $5C_A/3$</a>. The $+44/3$'s origin.</li>
+<li><a href="the-coefficient-across-su-n-a-table-at-seven-group-ranks.html">The Coefficient Across $\mathrm{SU}(n)$: A Table at Seven Group Ranks</a>. The same formula at other ranks.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

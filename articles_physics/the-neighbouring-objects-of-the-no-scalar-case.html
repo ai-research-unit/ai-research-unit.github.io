@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of the No-Scalar Case: Pure Yang–Mills, the Full Model, QCD, Technicolour and the Lattice $\mathrm{SU}(4)$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. Which objects does the case sit next to, and what number separates it from each?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-the-no-scalar-case-pure-yangmills-the-full-model-qcd-technicolour-and-the-lattice-math0"><strong>The Neighbouring Objects of the No-Scalar Case: Pure Yang–Mills, the Full Model, QCD, Technicolour and the Lattice $\mathrm{SU}(4)$</strong></h1>
+<p>----&gt; <a
+href="../articles_physics_simplified/the-neighbouring-objects-of-the-no-scalar-case_simplified.html">Simplified
+version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Which objects does the case sit next to, and what number separates it from each?</p>
+<p><strong>The answer.</strong> Eleven neighbours, each with one separating number or one separating item:</p>
+<p>$$
+\boxed{\;\text{pure Yang--Mills }(-8/3),\quad
+\text{the full model }(-2/3),\quad
+\text{QCD }(3\text{ colours}),\quad
+\text{technicolour (the scale)},\quad
+\text{the lattice }\mathrm{SU}(4)\ \text{(the phase)},\dots\;}
+$$</p>
+<p>The list is longer than the other cases' because the case is the model's one familiar gauge theory: the
+literature has written down its neighbours many times, under many names. The article's job is to say, for each,
+the one number that separates it, and to refuse the identifications that the names invite.</p>
+<p><strong>Why the article is mostly refusals.</strong> Because every neighbour is close enough that a careless sentence
+identifies the case with it. The case is not QCD, not technicolour, not the Standard Model's strong sector, not
+pure Yang–Mills, not the no-fermion case, not a conformal field theory and not the lattice; it is the
+$\mathrm{SU}(4)$ $N_{f}=4$ gauge theory of the model's block branch, and each refusal is one sentence.</p>
+<p><strong>Position.</strong> Twentieth article of <em>Biquaternion Universe Primordial Model No-Scalar</em>. It states the neighbours
+and the refusals, and defers the case's own leaves to <em>The Particular Cases and Approximations</em> and the full
+model's numbers to <em>The Primordial Model</em>.</p>
+<h2 id="the-table-of-separations">The Table of Separations</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>neighbour</th>
+<th>shares</th>
+<th>the separating number</th>
+<th>the case's value</th>
+<th>the neighbour's</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pure Yang–Mills</td>
+<td>the group, the connections</td>
+<td>$b_{0}$'s fermion term</td>
+<td>$12$</td>
+<td>$44/3$</td>
+</tr>
+<tr>
+<td>the full primordial model</td>
+<td>the group, the algebra</td>
+<td>the scalar block</td>
+<td>$12$</td>
+<td>$34/3$</td>
+</tr>
+<tr>
+<td>the no-fermion case</td>
+<td>the group, the gauge sector</td>
+<td>the field list</td>
+<td>$2$ rows</td>
+<td>$10$ rows</td>
+</tr>
+<tr>
+<td>QCD</td>
+<td>the vector-like content, the mechanism</td>
+<td>$N_{c}$ and $N_{f}$</td>
+<td>$4$, $4$</td>
+<td>$3$, $6$</td>
+</tr>
+<tr>
+<td>technicolour</td>
+<td>the mechanism</td>
+<td>the scale</td>
+<td>$M_{\mathrm{VR}}$</td>
+<td>$v$</td>
+</tr>
+<tr>
+<td>composite Higgs</td>
+<td>the strong sector's content</td>
+<td>the symmetry-breaking pattern</td>
+<td>$15$ Goldstones</td>
+<td>$4$–$5$</td>
+</tr>
+<tr>
+<td>stealth dark matter</td>
+<td>the content, the name's purpose</td>
+<td>the cosmological role</td>
+<td>none</td>
+<td>a dark sector</td>
+</tr>
+<tr>
+<td>lattice $\mathrm{SU}(4)$</td>
+<td>everything perturbative</td>
+<td>the phase</td>
+<td>above $M_{\mathrm{VR}}$</td>
+<td>the confined one</td>
+</tr>
+<tr>
+<td>chiral effective theory</td>
+<td>the low-energy fields</td>
+<td>the regime</td>
+<td>below $M_{\mathrm{VR}}$</td>
+<td>below the confinement scale</td>
+</tr>
+<tr>
+<td>Pati–Salam $\mathrm{SU}(4)$</td>
+<td>the group's rank</td>
+<td>what the group acts on</td>
+<td>colour</td>
+<td>quarks and leptons</td>
+</tr>
+<tr>
+<td>the external $\mathrm{SU}(4)$ $N_{f}=4$</td>
+<td>the content and the coefficient</td>
+<td>none</td>
+<td>—</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>How to read it.</strong> The third column is the article's unit of comparison: one number, one item or one regime. A
+neighbour whose separation is a number is a perturbative comparison and can be made precise; a neighbour whose
+separation is an item is a content comparison; and a neighbour whose separation is a regime is a comparison of
+phases and is the lattice's.</p>
+<p><strong>The last row's emptiness.</strong> The external model's separating number is <em>none</em>, and that is the article's
+strongest statement: the content, the group, the coupling's coefficient and the perturbative physics are the
+same, and only the purpose differs.</p>
+<h2 id="three-kinds-of-neighbour">Three Kinds of Neighbour</h2>
+<p><strong>The same group.</strong> Pure Yang–Mills, the parent, the no-fermion case and Pati–Salam share the group or its rank.
+The comparisons are algebraic: the coefficient's split, the field list's rows, the group's action. The first three
+are the corpus's own cases and Pati–Salam is the literature's different use of the same group.</p>
+<p><strong>The same mechanism.</strong> QCD, technicolour and the lattice share the mechanism: a non-abelian gauge theory with
+fermions that confines and breaks chiral symmetry below a scale. The comparisons are qualitative in the phase and
+quantitative above it, and the article's refusals are all of the form <em>the scale is not the same</em> or <em>the group is
+not the same</em>.</p>
+<p><strong>The same content.</strong> The external $\mathrm{SU}(4)$ $N_{f}=4$ model and the lattice's simulations share the
+content exactly. The comparison is not a comparison at all: it is an identity, and the article states it once.</p>
+<p><strong>Why the taxonomy is worth having.</strong> Because a reader who meets the case under one of the literature's names will
+ask which kind of neighbour that name is. The answer tells them whether the name is a coincidence of group, of
+mechanism or of content, and only the third is exact.</p>
+<h2 id="the-names-and-what-each-one-names">The Names, and What Each One Names</h2>
+<p><strong>"Four-colour QCD."</strong> Names the mechanism and the group: $\mathrm{SU}(4)$ with fermions. It does not name the
+flavour number, and the literature's simulations use several. The case's $N_{f}=4$ is one of them.</p>
+<p><strong>"Composite Higgs."</strong> Names a use: the strong sector's Goldstones as the Higgs. The case's fifteen Goldstones
+are the content's, and whether any of them plays that role is a model-building question that the case does not
+answer.</p>
+<p><strong>"Stealth dark matter."</strong> Names a cosmological role: a dark sector whose states are hard to see. The case's
+content could be such a sector; the case does not assert that it is.</p>
+<p><strong>"Technicolour."</strong> Names a mechanism for the electroweak scale: a new strong sector at $v$. The case's scale is
+$M_{\mathrm{VR}}$, which is not $v$, and the mechanism is shared while the purpose is not.</p>
+<p><strong>Why the names are listed and refused.</strong> Because each is a true description of one aspect and a false description
+of the whole. The article lists them so that a reader can place the case among them and refuses them so that the
+case is not reduced to any one.</p>
+<h2 id="pure-yangmills">Pure Yang–Mills</h2>
+<p><strong>The separation.</strong> The fermion row: one row against two, $b_{0}=44/3$ against $12$.</p>
+<p><strong>The number.</strong> $8/3$ — the fermion sector's contribution, and the whole of the difference.</p>
+<p><strong>The refusal.</strong> The case is not pure Yang–Mills with fermions added as a perturbation: the fermions are half the
+content, and their screening is a sixth of the coefficient.</p>
+<h2 id="the-full-primordial-model">The Full Primordial Model</h2>
+<p><strong>The separation.</strong> The scalar block: eleven rows against two, ten constants against one, $b_{0}=34/3$ against
+$12$.</p>
+<p><strong>The number.</strong> $2/3$ — the scalar sector's contribution, and the case's distance from its parent.</p>
+<p><strong>The refusal.</strong> The case is not the parent at a special value of a scalar parameter: it deletes nine rows, and
+the deletion is a truncation with the scalar sector as its error bar.</p>
+<h2 id="the-no-fermion-case">The No-Fermion Case</h2>
+<p><strong>The separation.</strong> The fermion row and the two Yukawa rows: $\mathrm{SU}(4)$ Yang–Mills with a scalar in
+$\mathbf{15}\oplus\mathbf{1}$ against $\mathrm{SU}(4)$ Yang–Mills with four Dirac fields.</p>
+<p><strong>The number.</strong> The content: eight rows and seven constants against two rows and one.</p>
+<p><strong>The refusal.</strong> The two are the block branch's complementary leaves; neither is the other with a field
+switched off, because the field lists are disjoint except for the gauge row.</p>
+<h2 id="qcd">QCD</h2>
+<p><strong>The separation.</strong> Three items at once: $\mathrm{SU}(3)$ for $\mathrm{SU}(4)$, six flavours for four Dirac
+fields, and the phase — below $M_{\mathrm{VR}}$, with massive quarks and confinement, against above it, massless
+and perturbative.</p>
+<p><strong>The numbers.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>QCD</th>
+<th>the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge bosons</td>
+<td>$8$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>Dirac fields</td>
+<td>$6$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>free states</td>
+<td>$40$</td>
+<td>$46$</td>
+</tr>
+<tr>
+<td>$C_{A}$, $C_{F}$</td>
+<td>$3$, $4/3$</td>
+<td>$4$, $15/8$</td>
+</tr>
+<tr>
+<td>$b_{0}$</td>
+<td>$7$</td>
+<td>$12$</td>
+</tr>
+<tr>
+<td>Goldstones below condensation</td>
+<td>$35$</td>
+<td>$15$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The substitution rule.</strong> Take a massless QCD formula, replace $\mathrm{SU}(3)$ by $\mathrm{SU}(4)$ and
+$N_{f}=6$ by $4$, keep the structure: the case's formula. QCD's $b_{0}=11-4=7$; the case's
+$44/3-8/3=12$; the formula is one and the inputs differ.</p>
+<p><strong>The refusal.</strong> The case is not QCD with four colours. The architecture is shared and the content is not: fifteen
+gauge bosons are not gluons, four Dirac fields are not six flavours, and the case's phase has no confinement above
+$M_{\mathrm{VR}}$. The comparison is the corpus's cleanest because both sides have no scalar, and it is a
+comparison of architectures and not an identification.</p>
+<h2 id="technicolour">Technicolour</h2>
+<p><strong>The separation.</strong> The gauge group and the scale: $\mathrm{SU}(4)$ with $N_{f}=4$ against whatever group and
+fermion content a technicolour model chooses, and the case's scale $M_{\mathrm{VR}}$ against a technicolour scale.</p>
+<p><strong>The number.</strong> The scale, in decades: the case's phase is read from $M_{\mathrm{VR}}$ upward; the technicolour
+scale is where its condensate forms.</p>
+<p><strong>The refusal.</strong> The case is not a technicolour model. Its mechanism — a fermion condensate breaking a global
+chiral symmetry — is the technicolour mechanism, and the case is the model's instance of it; but the case is not
+proposed to break the electroweak symmetry, and its Goldstones are the model's, not a Higgs sector's.</p>
+<h2 id="composite-higgs-and-partial-compositeness">Composite Higgs and Partial Compositeness</h2>
+<p><strong>The separation.</strong> What is added: a compositeness scale and additional dynamics against the case's two rows.</p>
+<p><strong>The number.</strong> The compositeness scale, which the case does not have.</p>
+<p><strong>The refusal.</strong> The case is the gauge theory such models use, not the models. Reading the case as a composite
+Higgs model adds a sector the case does not contain, and the article says so before the reader supplies it.</p>
+<h2 id="stealth-dark-matter-and-dark-qcd">Stealth Dark Matter and Dark QCD</h2>
+<p><strong>The separation.</strong> The cosmological role: a dark sector against the model's primordial phase.</p>
+<p><strong>The number.</strong> None in the gauge theory: the content is the same, and the separation is what the content is for.</p>
+<p><strong>The refusal.</strong> The case is not a dark-matter model. Its content appears in the dark-sector literature because
+the literature needs a confining gauge theory with a scalar-free content, and the case is one; the case's purpose
+is the model's, and the article does not borrow the dark sector's.</p>
+<h2 id="the-lattice-math75">The Lattice $\mathrm{SU}(4)$</h2>
+<p><strong>The separation.</strong> The phase: the lattice computes the confined, chiral-breaking phase, and the case is read in
+the perturbative phase above $M_{\mathrm{VR}}$.</p>
+<p><strong>The number.</strong> $M_{\mathrm{VR}}$: the boundary between the two phases.</p>
+<p><strong>The refusal.</strong> The case is not the lattice. The lattice is the case's instrument below the restructuring; a
+lattice result is a statement about the content in a phase the case does not occupy, and the article keeps the
+two domains apart.</p>
+<h2 id="the-chiral-effective-theory">The Chiral Effective Theory</h2>
+<p><strong>The separation.</strong> The scale: fifteen Goldstones below the condensation scale against the fifteen gauge bosons
+and four Dirac fields above it.</p>
+<p><strong>The number.</strong> $15$ — the Goldstone count, $N_{f}^{2}-1$ at $N_{f}=4$.</p>
+<p><strong>The refusal.</strong> The case is not its own chiral theory. The effective theory is the case's continuation below the
+condensation scale, and it is external: the corpus states it as the case's low-energy shadow and not as a second
+case.</p>
+<h2 id="patisalam-math81">Pati–Salam $\mathrm{SU}(4)$</h2>
+<p><strong>The separation.</strong> The fermion assignment and the breaking pattern: leptoquark unification against the model's
+primordial content.</p>
+<p><strong>The number.</strong> The group is the same and the content is not: Pati–Salam's $\mathrm{SU}(4)$ carries quarks and
+leptons in one multiplet, and the case's carries four Dirac fundamentals with no lepton assignment.</p>
+<p><strong>The refusal.</strong> The case is not Pati–Salam. The shared group's name is a coincidence of rank, and the two
+theories differ in what the group acts on.</p>
+<h2 id="the-external-math83-math84-model">The External $\mathrm{SU}(4)$ $N_{f}=4$ Model</h2>
+<p><strong>The separation.</strong> The purpose: a comparison model written to study a gauge theory, against the model's leaf.</p>
+<p><strong>The number.</strong> None: the content and $b_{0}=12$ are the same.</p>
+<p><strong>The refusal.</strong> The case is not "the external model"; the external model is the case written by someone else
+with a different purpose. The physics is one, and the article states the identity of content once and does not
+claim the identity of purpose.</p>
+<h2 id="the-refusals-in-one-place">The Refusals in One Place</h2>
+<p><strong>Not a conformal field theory.</strong> The coupling runs, and whether $N_{f}=4$ sits inside the conformal window is the
+lattice's question, not the case's assumption.</p>
+<p><strong>Not QCD.</strong> The group, the flavour number and the phase differ.</p>
+<p><strong>Not technicolour.</strong> The mechanism is shared and the purpose is not.</p>
+<p><strong>Not the Standard Model's strong sector.</strong> The Standard Model's strong sector is $\mathrm{SU}(3)$ with six
+flavours below $M_{\mathrm{VR}}$; the case is $\mathrm{SU}(4)$ with four above it.</p>
+<p><strong>Not a derivation of the fermion number.</strong> Four is the content's, and the article does not derive it.</p>
+<p><strong>Not pure Yang–Mills, not the no-fermion case, not the no-Yukawa case.</strong> Each is a different field list.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not state the case's own leaves, which is <em>The Particular Cases and Approximations</em>'s. It does not derive
+the QCD numbers, which is the QCD category's. It does not review the dark-sector or composite-Higgs literature,
+which the corpus does elsewhere. And it does not claim any of the eleven neighbours as the case's identity.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Pure Yang–Mills: $44/3$ against $12$; the separation is $8/3$.</li>
+<li>The full model: $34/3$ against $12$; the separation is $2/3$.</li>
+<li>QCD: $8$ against $15$ bosons; $40$ against $46$ states; $7$ against $12$ for $b_{0}$.</li>
+<li>The substitution rule: $\mathrm{SU}(3)\to\mathrm{SU}(4)$, $N_{f}=6\to4$, structure kept.</li>
+<li>Technicolour: the mechanism shared, the purpose not.</li>
+<li>The lattice: the content shared, the phase not; $M_{\mathrm{VR}}$ is the boundary.</li>
+<li>Pati–Salam: the group shared, the fermion assignment not.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case has eleven neighbours and one identity. Pure Yang–Mills is $8/3$ away, the full model $2/3$, QCD three
+items away and one architecture shared, technicolour one purpose away, the lattice one phase away, and the rest
+one added sector, one assignment or one name away. The article states each separation with its number and refuses
+each identification with one sentence, because the case's neighbours are close enough that the refusals are the
+content: the case is the model's one familiar gauge theory, and being familiar is not being any of the theories it
+resembles.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$8/3$</td>
+<td>the fermion sector, the separation from pure Yang–Mills</td>
+</tr>
+<tr>
+<td>$2/3$</td>
+<td>the scalar sector, the separation from the full model</td>
+</tr>
+<tr>
+<td>$15$ vs $8$</td>
+<td>the gauge-boson counts, case vs QCD</td>
+</tr>
+<tr>
+<td>$12$ vs $7$</td>
+<td>the coefficients, case vs QCD</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>the boundary between the case's phase and the lattice's</td>
+</tr>
+<tr>
+<td>$N_{f}^{2}-1=15$</td>
+<td>the Goldstone count of the chiral continuation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su-4.html">The Neighbouring Objects of QCD: The Enlarged Carrier, the Octonions, and the Primordial $\mathrm{SU}(4)$</a>. The nearest neighbour's own list.</li>
+<li><a href="the-neighbouring-objects-of-the-case-with-no-force.html">The Neighbouring Objects of the Case With No Force</a>. The sibling leaf's list.</li>
+<li><a href="the-particular-cases-and-approximations-of-the-no-scalar-case.html">The Particular Cases and Approximations of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Lattice</a>. The case's own leaves.</li>
+<li><a href="no-confinement-above-m-c.html">No Confinement Above $M_{\mathrm{VR}}$</a>. The phase statement the refusals rest on.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origin of the Model: The No-Scalar Value (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case is the primordial display with the scalar deleted. Two rows are kept and nine are deleted, so the counts are two rows, three types, one…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="origin-of-the-model-the-no-scalar-value-simplified"><strong>Origin of the Model: The No-Scalar Value (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/origin-of-the-model-the-no-scalar-value.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case is the primordial display with the scalar deleted. Two rows are kept and nine are deleted,
+so the counts are two rows, three types, one phase parameter and one constant block, and the content is fifteen
+connections and eight Weyl fields: four Dirac, sixteen states, forty-six massless states in all. Its central
+number is $b_{0}=12$, the parent's $34/3$ with the scalar's $-2/3$ removed, and its central absence is the
+one-loop potential: no scalar, nothing to lift.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-deletion-not-a-value">1. A deletion, not a value</h3>
+<p>The other leaves set a coefficient to zero inside a row. This one deletes the field the rows are written in:
+rows $3$ to $11$ — the scalar kinetic term, two masses, four quartics, two Yukawa rows — go together, because
+every one of them is a polynomial in $\Xi$ and $\Xi$ is gone.</p>
+<h3 id="2-the-counts">2. The counts</h3>
+<p>$$
+11\to2\ \text{rows},\qquad 7\to3\ \text{types},\qquad 10\to1\ \text{parameter},\qquad 4\to1\ \text{block},
+\qquad 15=10+5\ \to\ 1=1+0 .
+$$</p>
+<p>The five doubling constants leave with the Yukawa block, not with the fermion row: the fermions stay and lose
+the matrix that would have given them mass.</p>
+<h3 id="3-what-survives">3. What survives</h3>
+<p>The full $\mathrm{SU}(4)$: eighty nonzero brackets, $AAA$, $AAAA$, $\bar\xi A\xi$, fifteen ghosts, anomaly
+cancellation. The coupling is nonzero and runs. The colour is unbroken, because no expectation value exists to
+break it.</p>
+<h3 id="4-the-spectrum">4. The spectrum</h3>
+<p>$$
+30\ \text{gauge polarisations}+16\ \text{fermion states}=46\ \text{massless states}.
+$$</p>
+<p>Plus the parent's instanton with sixteen moduli, the theta vacuum, and eight fermionic zero modes, one per Weyl
+field. The angle is removable, because every fermion is massless. There is no scalar condensate; the fermion
+bilinear is the only candidate order parameter and it belongs below $M_{\mathrm{VR}}$.</p>
+<h3 id="5-the-number">5. The number</h3>
+<p>$$
+b_{0}=\frac{44}{3}-\frac{8}{3}=12,\qquad \frac{34}{3}=12-\frac{2}{3},
+$$</p>
+<p>so the case exceeds the parent by exactly the scalar's $2/3$. The sibling leaves are $44/3$ (pure Yang–Mills)
+and $14$ (no fermion). The ratio $12/(34/3)=18/17$ is a ratio of contents and not a mass.</p>
+<h3 id="6-the-one-familiar-content">6. The one familiar content</h3>
+<p>$\mathrm{SU}(4)$ with four Dirac fundamentals is the content of the lattice $\mathrm{SU}(4)$ literature, of
+composite Higgs, of stealth dark matter and of four-colour QCD. The comparison is exact in the content and the
+coefficient and not in the phase: their confined phase is below $M_{\mathrm{VR}}$ and the case's phase does not
+reach it.</p>
+<h3 id="7-exact-and-approximate">7. Exact and approximate</h3>
+<p>Exact as a standalone theory; approximate as a truncation of the parent, owing the whole scalar sector as its
+error bar. The case is not pure Yang–Mills, not QCD, not technicolour, not a conformal theory and not the
+lattice.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions list, the row-by-row deletion, the census arithmetic, the four external contacts one by one, and further reading.</li>
+</ul>
+<p>Kept: a deletion, not a value; the counts; what survives; the spectrum; the number; the one familiar content; exact and approximate.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
