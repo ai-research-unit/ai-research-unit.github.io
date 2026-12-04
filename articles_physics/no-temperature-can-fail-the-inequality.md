@@ -91,6 +91,23 @@ below which one bosonic degree of freedom left the bath. The second deletion rem
 two-regime structure. This is the sharpest available demonstration that the phase has no scale: its thermodynamics has
 no crossover to measure until the loop makes one.
 
+**The standard expressions.** With one bath at $g_{*}=60$, energy density, pressure and entropy density are
+$\rho=\tfrac{\pi^{2}}{30}g_{*}T^{4}$, $p=\rho/3$ and $s=\tfrac{2\pi^{2}}{45}g_{*}T^{3}$ — at every temperature above
+the condensation, not asymptotically.
+
+**What that means for a reader.** A calculation in the phase uses those formulae at whatever temperature the process
+supplies, with no regime question to settle first. The convenience is worth stating: it shows that the corner was
+never needed for the formulae.
+
+| quantity | expression | status here |
+| --- | --- | --- |
+| $\rho$ | $\tfrac{\pi^{2}}{30}g_{*}T^{4}$ | exact at tree level |
+| $p$ | $\rho/3$ | exact, hence $w=\tfrac13$ |
+| $s$ | $\tfrac{2\pi^{2}}{45}g_{*}T^{3}$ | exact at tree level |
+
+**The qualification.** Exact at tree level only: the one-loop potential adds a constant, $\tfrac12A\phi_{*}^{4}$, whose
+ratio to the bath's energy at $T=\phi_{*}$ is the thermodynamics article's estimate $15A/\pi^{2}$.
+
 ## The Scale That Could Fail the Inequality
 
 **The only scale in the case.** $\phi_{*}$, the generated amplitude, $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$. It is
@@ -134,6 +151,20 @@ sibling's corner had a screening length to be about, and this one has none.
 **The sentence a reader should keep.** At every temperature the case's bath is one radiation-like sixteen with
 $g_{*}=60$; the corner that would have told us when that stops being true is comparing a temperature to zero, and the
 scale that would answer the question is $\phi_{*}$, which the corner never mentions.
+
+## The Count Is a Census, Not a Prediction
+
+**What the number is.** $g_{*}=60$ follows from the field content and the two deletions; no coupling's value enters. It
+is the parent's number because no field moved, and it would be unchanged if every quartic were different.
+
+**What that does to its status.** A prediction distinguishes this case from its siblings; a census distinguishes it
+from a different content. The one place the case's parameters enter is $A$ at the condensation, where the count stops.
+
+| quantity | depends on | a prediction? |
+| --- | --- | --- |
+| $g_{*}=60$ | the census of fields | no |
+| $w=\tfrac13$ | the absence of a tree mass | no |
+| the ratio at $T=\phi_{*}$ | $A$, hence the quartics | yes |
 
 ## What This Article Adds
 

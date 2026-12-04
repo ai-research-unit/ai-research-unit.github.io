@@ -18,6 +18,9 @@ A ratio is a comparison, and this corner's comparison has lost both of the thing
 failure from a parameter that becomes small, and it needs saying in the corner's own vocabulary before any table of
 cases can be read.
 
+Three sentences have to be kept apart: the ratio is zero, the ratio is one, and the ratio has no value. Only the third
+is true here, and the distance between them is the whole distance between three leaves of one lattice.
+
 ## The Load-Bearing Ideas
 
 1. **Where the split comes from.** $\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+4t^{2}$, so the trace's

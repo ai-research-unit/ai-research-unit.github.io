@@ -17,6 +17,10 @@ A percentage is a ratio, and this article's title is literal: the denominator â€
 corrects â€” does not exist, so the number is exact while the ratio is undefined. The distinction is not arithmetic. It
 is the difference between a theory that already has a scale and one that has to make one.
 
+The pair of figures tempts a reader to quote "about one per cent" for the phase. The arithmetic forbids it:
+$1.85\%$ and $0.43\%$ are one function at two arguments, so any single number offered as the phase's remainder is the
+value at a scale nobody chose.
+
 ## The Load-Bearing Ideas
 
 1. **The number is the parent's, unchanged.** $b_{0}=34/3$ counts fifteen connections, four Dirac fields and sixteen

@@ -93,6 +93,20 @@ corner's parameter is therefore undefined on fifteen of sixteen directions — o
 | the tree at the symmetric point | sixteen at zero | undefined |
 | the cone's edge, one loop, leading log | one radial lifted, fifteen massless | undefined on the fifteen |
 
+**The expansion's assumption.** $\partial^{2}/m^{2}$ orders gradient energy against potential energy: the background
+varies slowly enough that its derivatives are a small correction to the potential it sits in.
+
+**What happens on the cone.** Along a flat direction the potential does not change, so the gradient energy has no
+potential energy to be small against. The ordering is not violated merely; it is reversed.
+
+| locus | potential along the variation | gradient energy | the ordering |
+| --- | --- | --- | --- |
+| the minimum, transverse | rises | small for slow variation | holds |
+| the cone's edge | constant | not small against zero | fails |
+
+**Why this is just the masslessness.** A direction with a flat potential has vanishing second derivative, which is
+$m=0$; the gradient argument and the Hessian argument are one fact about the cone.
+
 **Why "the flat directions" is the right locus.** The corner is about backgrounds that vary in space. The tree's flat
 directions are exactly the directions in which the vacuum is not separated, so the background can vary along them at
 no energy cost. A slowly varying background along a flat direction is not a small perturbation of a vacuum; it is

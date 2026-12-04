@@ -92,6 +92,19 @@ derivative expansion, because no coefficient has a mass dimension to produce one
 $y'$ remain. The two that leave are the two masses. So the count of constants and the count of relevant parameters
 fall by the same two, which is what makes the two ledgers — rows and constants — one statement.
 
+**The survivors.** After the two masses leave, the constants are $g_{4}$, the four quartics and the three Yukawa
+numbers. Every one is dimensionless, and none can sit in a tree mass: that needs a coefficient of dimension one.
+
+| constant | dimension | in a tree mass? | in the one-loop scale? |
+| --- | --- | --- | --- |
+| $g_{4}$ | $0$ | no | yes, through the connection determinant |
+| $\lambda_{1},\dots,\lambda_{4}$ | $0$ | no | yes, through $f$ and $H$ |
+| the three Yukawa numbers | $0$ | no | yes, through the Yukawa determinant |
+
+**Why the loop is not a contradiction.** The quartics do produce mass, at one loop, through $A$. That is no counting
+exception: the count is about tree masses, and the loop builds a dimension from dimensionless input precisely because
+no dimensionful input is left.
+
 ## The Cut's Second Reading
 
 **The ceiling.** The display is produced by a cut: keep operators with $d_{\mathrm{op}}\le4$. That is the ceiling, and
@@ -150,21 +163,6 @@ that is the set the audit is about.
 **The sentence the corner earns.** "Nine marginal and no relevant" is not a bookkeeping remark about a list. It is the
 statement that the case's classical theory has no dimensionful coupling, said with the cut's own vocabulary, and it is
 why every scale in the case has to be generated.
-
-## What the Eight Numbers Can and Cannot Do
-
-**The survivors.** After the two masses leave, the constants are $g_{4}$, the four quartics and the three Yukawa
-numbers. Every one is dimensionless, and none can sit in a tree mass: that needs a coefficient of dimension one.
-
-| constant | dimension | in a tree mass? | in the one-loop scale? |
-| --- | --- | --- | --- |
-| $g_{4}$ | $0$ | no | yes, through the connection determinant |
-| $\lambda_{1},\dots,\lambda_{4}$ | $0$ | no | yes, through $f$ and $H$ |
-| the three Yukawa numbers | $0$ | no | yes, through the Yukawa determinant |
-
-**Why the loop is not a contradiction.** The quartics do produce mass, at one loop, through $A$. That is no counting
-exception: the count is about tree masses, and the loop builds a dimension from dimensionless input precisely because
-no dimensionful input is left.
 
 ## What This Article Adds
 

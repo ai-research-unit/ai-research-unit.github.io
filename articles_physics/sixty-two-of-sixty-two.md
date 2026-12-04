@@ -111,6 +111,22 @@ there is nothing, and the departure is not small — it is absent.
 because a deletion that removes a mass could plausibly have made the non-relativistic corner *available* — one fewer
 obstacle — and it does the opposite: it removes the subject the corner would have had.
 
+**The frame the corner needs.** A non-relativistic treatment is written in the rest frame of the population it
+describes. That frame exists when some component has a rest frame; for a population of massless components there is
+none, and every inertial frame is equivalent.
+
+**What replaces it.** The bath's frame, defined by the radiation's stress tensor. It is a good frame, and it is not a
+frame in which anything is at rest: the four-velocity it defines is null for each component and timelike only for the
+fluid.
+
+| frame | defined by | exists here? | what $v/c\to0$ means in it |
+| --- | --- | --- | --- |
+| the population's rest frame | a massive component at rest | no | nothing |
+| the bath's frame | the radiation's stress tensor | yes | no component has a $v$ |
+
+**Why choosing a better frame cannot help.** A boost changes $v$ but not the fact that every component moves at $c$ in
+every frame. The corner's limit is frame-independent here only because it is empty in all of them.
+
 ## Why the Count and the Bath Are Different Numbers
 
 **The question a reader will ask.** If every component is massless, why is $g_{*}$ sixty and not sixty-two?

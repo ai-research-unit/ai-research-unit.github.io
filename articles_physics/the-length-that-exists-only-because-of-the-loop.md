@@ -61,6 +61,22 @@ dependence on the short length is dropped, interference is dropped, and the eiko
 one of those steps is a statement about a ratio of the probe's wavelength to the particle's Compton wavelength, so
 every one of them is unavailable when the second length is infinite.
 
+**A checklist.** A corner needs a ratio whose denominator exists, a hierarchy between the two sides, and a first
+omitted term smaller than the term kept. The first two are what the parameter's smallness encodes; the third is what
+makes dropping anything legitimate.
+
+**How the case scores.** At tree level it fails the first: the denominator is $\hbar/2\pi mc$ with $m=0$. At the
+minimum it passes all three, because the mass exists, the wavelength is the process's, and the terms beyond
+$\varepsilon$ are ordered by it.
+
+| condition | at tree level | at the one-loop minimum |
+| --- | --- | --- |
+| a denominator that exists | fails: $m=0$ on all sixteen | passes: $m_{i}\neq0$ |
+| a hierarchy | undefined, so no hierarchy | the process supplies $\lambda$ |
+| a first omitted term that is smaller | no term to compare | the next order in $\varepsilon$ |
+
+**Why the third row matters.** A small ratio is useless if the expansion it orders has no second term to reach.
+
 ## The Numerator at Tree Level
 
 **Sixteen of sixteen.** The tree spectrum is the three rows of the parent with the scalar gap removed: sixteen scalars
@@ -148,24 +164,6 @@ to drop the mass terms in the broken phase has dropped the condensate along with
 **What the corner is in this case, in one sentence.** A ratio of two lengths in which the theory's length is a
 one-loop output, so the corner is available exactly where the loop has already been done and unavailable where the
 loop is what one is trying to do.
-
-## Three Things a Corner Needs
-
-**A checklist.** A corner needs a ratio whose denominator exists, a hierarchy between the two sides, and a first
-omitted term smaller than the term kept. The first two are what the parameter's smallness encodes; the third is what
-makes dropping anything legitimate.
-
-**How the case scores.** At tree level it fails the first: the denominator is $\hbar/2\pi mc$ with $m=0$. At the
-minimum it passes all three, because the mass exists, the wavelength is the process's, and the terms beyond
-$\varepsilon$ are ordered by it.
-
-| condition | at tree level | at the one-loop minimum |
-| --- | --- | --- |
-| a denominator that exists | fails: $m=0$ on all sixteen | passes: $m_{i}\neq0$ |
-| a hierarchy | undefined, so no hierarchy | the process supplies $\lambda$ |
-| a first omitted term that is smaller | no term to compare | the next order in $\varepsilon$ |
-
-**Why the third row matters.** A small ratio is useless if the expansion it orders has no second term to reach.
 
 ## What This Article Adds
 

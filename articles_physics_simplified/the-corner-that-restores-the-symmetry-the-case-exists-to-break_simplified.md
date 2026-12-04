@@ -14,6 +14,11 @@ $$
 \boxed{\;\text{at } h/2\pi\to0 \text{ the dilatation is exact; the case's only source of scale is that symmetry's anomaly, so the corner deletes the premise and not a correction.}\;}
 $$
 
+The corner's exactness follows from a count, not from a limit. With both masses gone every remaining coefficient is a
+pure number, and a pure number cannot break a symmetry that rescales lengths — so the dilatation is not restored by
+taking $h/2\pi$ to zero; it was never broken. Any leaf of the lattice that keeps a mass would lose that property, which
+is why the corner's behaviour is a consequence of the double deletion and not of the limit itself.
+
 ## The Load-Bearing Ideas
 
 1. **The double deletion is what buys the symmetry.** Rows $4$ and $5$ are the only rows of operator dimension two and

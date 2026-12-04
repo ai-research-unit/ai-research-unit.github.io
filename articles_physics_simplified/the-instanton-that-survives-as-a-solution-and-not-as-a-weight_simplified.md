@@ -21,10 +21,15 @@ truncation and not a value, so the scalar sector is the error bar on every compa
 distinction the article draws is between an object's existence and its contribution, and the case's classical limit
 happens to separate the two.
 
+**The same coefficient, twice.** The corner also removes the one-loop steepening of the instanton's size
+distribution, $\mathrm{d}\rho/\rho\,(\rho\Lambda)^{b_{0}}$, and restores the flat measure. So it removes the running
+in two places at once — the sector weight and the size integral — because both are functions of the same $b_{0}$.
+
 ## The Load-Bearing Ideas
 
 1. **The weight is an exponential, not a correction.** The leading contribution of a saddle is $e^{-S/\hbar}$, so
-   the classical limit removes it rather than making it small.
+   the classical limit removes it rather than making it small. A correction multiplies the answer; this replaces it
+   with zero.
 
 2. **$S$ has no $h/2\pi$ in it.** The action is the curvature square's integral with one dimensionless coupling, so
    the limit cannot touch it: $S=8\pi^{2}/g_{4}^{2}$ is classical.
@@ -42,15 +47,18 @@ happens to separate the two.
    not apply and the theta vacuum survives even though the tunnelling between its sectors does not.
 
 7. **Two removals, two kinds.** The pole goes because a one-loop coefficient's logarithm is absent; the weight goes
-   because $1/\hbar$ is the loop count. They are not the same statement.
+   because $1/\hbar$ is the loop count. They are not the same statement, and a case could in principle have one
+   without the other.
 
 ## What Is Not Claimed
 
-- It is not claimed that the instanton disappears. The moduli table, the solution and $S$ are the corpus's.
-- It is not claimed that the corpus already states the weighting's fate. *The Chain* prints
-  $e^{-S+\sum JA}$ with no explicit $1/\hbar$; the exponent's fate is this article's claim.
-- It is not claimed that a numerical weight is known at any scale. The article is about exponents, not numbers.
-- It is not claimed that the theta vacuum's survival is a tunnelling statement. It survives as a formal sum of
-  decoupled sectors, not as a superposition with amplitudes.
-- It is not claimed that the corner keeps the instanton's prefactor. The fluctuation determinant is a one-loop
-  object and goes with the loops.
+- It is not claimed that the instanton disappears, or that the corner keeps its prefactor. The moduli table, the
+  solution and $S$ are the corpus's; the fluctuation determinant is a one-loop object and goes with the loops.
+- It is not claimed that the corpus already states the weighting's fate. *The Chain* prints $e^{-S+\sum JA}$ with no
+  explicit $1/\hbar$; the exponent's fate is this article's claim.
+- It is not claimed that a numerical weight is known at any scale, or that the theta vacuum's survival is a
+  tunnelling statement. The article is about exponents; the vacuum survives as a formal sum of decoupled sectors.
+- It is not claimed that every tunnelling-induced process was there to kill. A $\Delta B$-type process needs a Yukawa
+  row, and rows $10$ and $11$ are deleted, so that absence is the truncation's and not the corner's.
+- It is not claimed that the size modulus becomes physical. A flat measure is what a scale-free classical theory
+  says; a preferred size would need the running the corner removes.

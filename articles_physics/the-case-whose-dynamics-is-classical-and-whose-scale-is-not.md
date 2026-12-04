@@ -60,9 +60,10 @@ generated scalar mass and no flat direction to lift.
 | $M_{\mathrm{pole}}\approx28.4$ GeV | the one-loop crossing of $1/g_{4}^{2}$ | removed |
 | the condensate $\langle\bar\xi\xi\rangle$ | loops below $M_{\mathrm{VR}}$ | removed |
 
-**Why the sort is not a formality.** Nine of the ten rows are the corpus's own articles and the tenth is the
-corner's whole negative content. The case is a classical gauge theory with massless fermions, and its quantum part
-is one coefficient's running.
+**Why the sort is not a formality.** Six of the ten rows are kept, each an object an article of the corpus already
+describes; the four that go are the loop's, and they are the case's whole negative content. **This is the corner
+that is the case's largest, not its emptiest:** the case is a classical gauge theory with massless fermions, and its
+quantum part is one coefficient's running.
 
 ## What the Corner Keeps, Written Down
 
@@ -102,6 +103,29 @@ $\bar\xi A\xi$, and the theta vacuum's sum over sectors. None is a loop object a
 | instanton moduli | $16$ | $4+1+11$ is geometry |
 | fermionic zero modes | $8$ | an index, not a loop count |
 
+## The Four Classical Articles, Equation by Equation
+
+**Why the audit is article-level.** Each of the corpus's solution articles is a classical object, so the corner's
+claim can be checked one article at a time. The table names the equation each article solves and what a loop would
+add to it.
+
+| corpus article | the equation | what a loop would add |
+| --- | --- | --- |
+| *The Solutions* | $D_{\imath}F^{\imath\jmath}=0$ and $\gamma^{\imath}D_{\imath}\xi=0$ | the running of $g_{4}$ inside $D_{\imath}$ |
+| *The Force* | the Wong pair for $p_{\imath}$ and $Q_{a}$ | the charge's renormalisation, a two-loop statement |
+| *The Fluid* | the sourced Gauss law and the vorticity transport | the current's anomalous divergence |
+| *The Diagram* | the three vertex types and their propagators | the loop corrections those vertices carry |
+| *The Chain* | $Z=\int\mathcal{D}A\,\mathcal{D}\xi\,e^{iS}$ | the whole of the $h/2\pi$ expansion |
+
+**What the table establishes.** In every row the equation is the case's and the loop's contribution is a correction
+to a coefficient inside it, never a new term. That is why the corner can leave the equations standing and remove the
+corrections, and why the audit is exact rather than rhetorical: there is no row in which the loop supplies an object
+the corner would have to keep.
+
+**The one exception.** The axial anomaly is not a correction to a coefficient. It is a one-loop exact statement
+about the measure, and the corner removes it too. That removal is the only place in the case where "no loops"
+deletes a physical effect rather than a number, and the next section is about it.
+
 ## The Scale Is the Only Thing That Leaves
 
 **The chain.** $b_{0}=12$ is a one-loop coefficient. With it the coupling runs,
@@ -125,6 +149,35 @@ than approximate: a limit on $h/2\pi$ cannot leave a fraction of a one-loop coef
 **What is not removed with it.** The instanton's action, because $S=8\pi^{2}/g_{4}^{2}$ is a function of the
 coupling and not of the loop count. A reader who confuses "no loops" with "no instanton" has moved the exponent
 into the wrong column; the companion article states the difference between the configuration and its weight.
+
+## What a Quantum User Would Compute Instead
+
+**The list.** Restore $h/2\pi$ and the case has four quantum objects: the running of $g_{4}$; the trace of the
+energy-momentum tensor, $T^{\imath}_{\ \imath}=(b_{0}/32\pi^{2})F^{2}$ at one loop; the axial anomaly, whose
+coefficient counts the eight Weyl fields; and the theta angle's unobservability, which the anomaly makes exact
+because the fermions are massless.
+
+| quantum object | the statement | at $h/2\pi\to0$ |
+| --- | --- | --- |
+| the running | $b_{0}=12$; slope $1.9099$ in $1/\alpha_{4}$ | removed |
+| the trace | $b_{0}F^{2}/32\pi^{2}$, purely quantum | removed, leaving zero |
+| the axial anomaly | one unit per Weyl field, eight in all | removed |
+| $\theta_{4}$'s unobservability | exact at zero fermion mass, by the anomaly | the rotation survives as a classical redundancy |
+
+**Why the last row is different.** "The theta angle can be rotated away" is a statement about a field redefinition,
+and the redefinition exists classically. What the anomaly supplies is the measure's Jacobian, so the corner leaves
+the redundancy standing and removes the reason it was exact. The unobservability then rests on the masslessness of
+the fermions alone, which is a classical fact about the fermion row, and not on a loop effect. That is a finer
+distinction than the other three rows and it belongs to the axial-anomaly article rather than here.
+
+**What is left of the quantum theory.** One number, $g_{4}$'s value at whatever scale is supplied. The corner keeps
+the coupling and drops its dependence on the scale, and "the theory becomes scale-invariant" is the same sentence
+written in the coupling's language rather than in the trace's.
+
+**Why the list is worth printing.** A reader who is told "the corner removes the quantum part" cannot check the
+claim. A reader who is told that the quantum part is exactly four objects, each named with its formula, can: three
+of them are gone and the fourth has changed its ground. The case's quantum content is small enough to enumerate,
+and that is itself a statement about the truncation.
 
 ## The Comparison With the Massless-Scalar Corner
 
@@ -157,18 +210,18 @@ vertices and topology. This one has thirty plane waves with a single dispersion,
 three-vertex rule set, a sixteen-parameter instanton family and a theta vacuum.
 
 **Why the interaction and the topology survive.** $g_{4}$ is dimensionless, so the cubic and quartic structures are
-terms of the classical density; only the running of $g_{4}$ is a loop statement, and the running is not the
-coupling. The instanton's existence is a statement about the classical equation and its moduli count a statement
-about the group: $4$ translations, $1$ dilatation, $11$ orientations.
+classical terms; only the running of $g_{4}$ is a loop statement, and the running is not the coupling. The
+instanton's moduli count group numbers: $4$ translations, $1$ dilatation and $11$ orientations.
 
-**What the corner cannot be asked.** It cannot be asked for the pole, the condensate, a width or a running. Each is
-a loop object and each belongs to an article that owns it; the corner's content is the audit of the two lists.
+**What the corner cannot be asked.** It cannot be asked for the pole, the condensate, a width or a running: each is
+a loop object belonging to an article that owns it, and the corner's content is the audit of the two lists.
 
 ## What This Article Adds
 
 The internal note states the corner's claim in one table row and in §3(a). This article prints the audit in full:
-ten objects sorted by whether a loop produced them, the dimensional argument that shows the scale is the only
-removal, and the comparison with the massless-scalar corner on six quantities at once. It also fixes the guard the
+ten objects sorted by whether a loop produced them, the five corpus articles checked equation by equation, the four
+quantum objects the corner removes, the dimensional argument that shows the scale is the only removal, and the
+comparison with the massless-scalar corner on six quantities at once. It also fixes the guard the
 note asks for: the corner does not trivialise the case, and the case's *Solutions*, *Force*, *Fluid* and *Diagram*
 articles are not residues of a limit but the case's own classical content.
 

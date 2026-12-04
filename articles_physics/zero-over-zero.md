@@ -157,6 +157,10 @@ its error can be quoted.
 **Why that is the article's cost.** The corner is normally cheap: it replaces a two-direction problem by a
 one-direction one for a stated price. Here the price cannot be stated, so the corner cannot simplify — only describe.
 
+**What would restore the licence.** A splitting. Any $\mu_{s}\neq0$ gives the ratio a value and the expansion a price,
+which is why the lattice's other leaves are still corners: the traceless case at $0$, the degenerate-scalar case at
+$1$. This one has no value at which to state the price, and that is the fourth outcome.
+
 ## What This Article Adds
 
 The internal note records the $0/0$ and its physical reason in one paragraph. This article separates the three

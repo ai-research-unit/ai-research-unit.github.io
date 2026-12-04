@@ -14,6 +14,10 @@ $$
 \boxed{\;e^{-8\pi^{2}/g_{4}^{2}}\ \text{is a function of } g_{4} \text{ alone and the double deletion cannot reach it; the case's scale is } e^{-2(f/A+c)} \text{ with every sector inside } A;\ \text{same shape, different argument.}\;}
 $$
 
+The forty-eight orders are the wrong size in a second sense as well: a probability is not a scale. What the case
+needs is an amplitude fixed by a stationary point, and a weight for gauge configurations supplies none, however small
+it is.
+
 ## The Load-Bearing Ideas
 
 1. **The weight has one input.** $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$, of order a hundred at $M_{X}$. No quartic, no

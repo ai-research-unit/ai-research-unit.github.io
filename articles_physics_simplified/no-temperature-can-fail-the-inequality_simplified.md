@@ -18,6 +18,10 @@ What the corner states is true, and it is true of everything in its domain. That
 because a reader who takes "the inequality holds" as a result will carry it into a regime where there was never a
 question to answer.
 
+A reader may ask what the corner would look like with the scalars massive. Then the inequality would select a regime,
+the count would fall below the mass, and the corner would be an ordinary one — the parent's situation, and the reason
+this article's subject is a deletion rather than a temperature.
+
 ## The Load-Bearing Ideas
 
 1. **A limit that holds identically has no content as a limit.** No temperature fails $T\gg\mu_{\Xi}$, so no

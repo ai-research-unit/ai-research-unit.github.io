@@ -147,9 +147,9 @@ difference between them is not a difference in functional form at large $t$; it 
 
 **Where the zero sits, and why the sign of $y'$ matters.** Write the parent's heavy mass as $y[(1+4y'/y)t-3v]$. Its zero
 is at $t_{*}=3v/(1+4y'/y)$, and whether that point lies on the forward half-line is the question whether
-$1+4y'/y>0$. For $y'=0$ it does and the zero sits at $3v$; for a negative $y'$ of magnitude below $y/4$ it still does,
-further out; for $y'<-y/4$ the slope has reversed and the zero has moved to negative $t$, behind the origin, so that on
-the half-line the radius only grows. The corpus does not fix the sign of $y'$, and the article does not need it: what it
+$1+4y'/y>0$. For $y'=0$ it does and the zero sits at $3v$; if the ratio lies in $(0,1)$ the zero is further out; if the
+ratio is negative the slope has reversed and the zero has moved to negative $t$, behind the origin, so that on the
+half-line the radius only grows. The corpus does not fix the sign of $y'$, and the article does not need it: what it
 needs is that the zero is a function of $y'/y$ and that the case has none.
 
 **Why affineness is the right level of description.** A radius that were curved in $t$ would make the corner's accuracy a
@@ -189,7 +189,7 @@ is below it. With the remainder $(E/\mu)^{2}$ that is the inequality $\mu>E/\sqr
 affine in $t$ the inequality can be solved exactly rather than estimated:
 
 $$
-\text{the parent:}\quad \Bigl\lvert\Bigl(1+\frac{4y'}{y}\Bigr)t-3v\Bigr\rvert>\frac{E}{\lvert y+4y'\rvert\sqrt{\varepsilon}},
+\text{the parent:}\quad \lvert t-t_{*}\rvert>\frac{E}{\lvert y+4y'\rvert\sqrt{\varepsilon}},
 \qquad
 \text{the case:}\quad 3\lvert y\rvert v>\frac{E}{\sqrt{\varepsilon}}\ \text{ or not, for every }t .
 $$

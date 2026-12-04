@@ -18,6 +18,9 @@ A corner's availability is usually a statement about a number being small. Here 
 having a gap, and the case's spectrum has one only where the loop has already chosen a vacuum. That is why the corner
 has to be located before it can be used.
 
+Locating the corner also locates its use. Where the parameter exists, a constant-background result describes a
+neighbourhood; where it does not, the same result describes a point of an orbit and nothing around it.
+
 ## The Load-Bearing Ideas
 
 1. **The parameter's parts.** $\partial^{2}$ is the background's second derivative, $m^{2}$ a mass squared of the

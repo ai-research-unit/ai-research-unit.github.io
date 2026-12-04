@@ -146,12 +146,6 @@ that ranks directions, the four reference directions with their exact $\operator
 $h_{15}$ and $h_{1}$ that the coefficient consumes. That is a real inventory, and the article's claim is about what is
 missing from it, not about what is there.
 
-**The one sentence a reader should keep.** The classical limit does not produce a crude version of the amplitude, the
-direction and the spectrum; it produces a theory with a vacuum, a shape and no scale, and therefore nothing for the
-potential to be a potential of.
-
-## The Order of Each Formula
-
 **One loop, leading log, all three.** The three objects are readings of one potential, computed at one loop with the
 logarithm's constant absorbed into $B=Ac$. All three inherit that truncation, and none is more precise than it.
 
@@ -165,6 +159,10 @@ $f=0$: the amplitude returns zero, the direction no minimiser, the masses sixtee
 | $m_{i}^{2}$ | sixteen zeroes | eigenvalues at $\phi_{*}\hat U_{*}$ | not computed |
 
 **The sentence the table earns.** The inventory lists one-loop quantities; its precision is the potential's.
+
+**The one sentence a reader should keep.** The classical limit does not produce a crude version of the amplitude, the
+direction and the spectrum; it produces a theory with a vacuum, a shape and no scale, and therefore nothing for the
+potential to be a potential of.
 
 ## What This Article Adds
 

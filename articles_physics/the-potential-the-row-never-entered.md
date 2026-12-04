@@ -45,6 +45,14 @@ a deletion and not a truncation of the density: every row stays.
 direction stationary. Its ingredients are the effective potential's $t$-dependent terms, so the question "did the
 deletion change the corner?" is the question "does the deleted row appear in any of them?".
 
+**What the limit assumes.** Sending the ratio to zero makes the trace direction heavy only if the denominator it is
+measured against is positive: one component sits at $\mu_{\Xi}+4\mu_{s}$ and fifteen at $\mu_{\Xi}$, so the trace mode is
+the heavy one when $4\mu_{s}>0$. The corpus does not fix the sign of $\mu_{s}$ — the same silence that makes the scalar
+decoupling's two-step order unknown — so the honest statement is conditional: *if* the trace mode is the heavy one, the
+corner applies as stated. Nothing in the rest of the article depends on which sign holds: the tilt and the loop's
+behaviour are properties of the potential and the determinant, and they are computed on the slice either way. What the
+sign decides is whether "the trace direction is frozen" is the right verb.
+
 ## The Tilt Is the Quartic's
 
 **The tilt's row is untouched.** The deletion is row 11, a Yukawa structure. The tilt along the trace direction is made
@@ -122,11 +130,75 @@ The loop's $t$-independence is in fact exact at every order, because the determi
 stronger statement is [Independent at Every Order](independent-at-every-order.html)'s subject. Here the content is
 narrower: a quartic cannot carry a Yukawa coupling, so the tilt cannot hold the deleted row.
 
+## The Counterfactual the Corner Avoids
+
+**The question, put counterfactually.** The corner's answer is exact because its object is built from rows the case
+kept. To see how much that is worth, ask what the same corner would owe if the determinant's argument were the parent's,
+$y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$. Then the four masses would be $m_{H}(t)$ and $m_{L}(t)$ and the fermion term
+would be a function of $t$:
+
+$$
+V_{1}^{\xi,\mathrm{parent}}(t)=-\frac{1}{16\pi^{2}}\Bigl[m_{H}^{4}\Bigl(\ln\frac{m_{H}^{2}}{\mu^{2}}-\frac32\Bigr)
++3m_{L}^{4}\Bigl(\ln\frac{m_{L}^{2}}{\mu^{2}}-\frac32\Bigr)\Bigr].
+$$
+
+**The derivative it would carry.** Because both entries shift by the same slope, $\partial_{t}m_{H}=\partial_{t}m_{L}=y+4y'$,
+the chain rule collapses the sum:
+
+$$
+\partial_{t}V_{1}^{\xi,\mathrm{parent}}=(y+4y')\sum_{i}\frac{\partial V_{1}}{\partial m_{i}}
+=(y+4y')\sum_{i}\frac{m_{i}^{3}}{4\pi^{2}}\Bigl(1-\ln\frac{m_{i}^{2}}{\mu^{2}}\Bigr),
+$$
+
+which does not vanish: it is a sum of four terms of the same order as the loop itself, and its overall factor is the
+deleted structure's own slope. A corner that landed on this object would owe the row the whole derivative, would need
+$y'$ to evaluate it, and would have to say by how much — the situation the case's corner avoids by having no $t$ in the
+argument at all.
+
+**The comparison in three lines.** The parent's corner would report a number computed from a function of $t$ whose slope
+is the deletion's; the case's corner reports a number computed from a function of $v$ alone, plus a tilt from a row the
+case keeps. The first would be an approximation with a term to add; the second is an approximation with no term to add
+and a tilt that would be the same in the parent. That is the counterfactual's use: it shows that the case's auditability
+is not a smaller error bar but the absence of the thing an error bar measures.
+
+## What the Corner Reports
+
+**The order of the derivative.** The tilt is a first derivative in $t$. It says which way the trace direction is pushed
+at the reference point; it does not say where the direction comes to rest, because that needs the whole function $V(t)$,
+and it does not say how stiff the direction is, because that is a second derivative. The corner is used for the first
+and can be audited for the second, and the orders are worth separating because what each can carry differs.
+
+| quantity in $t$ | the tree part | the scalar loop | the fermion loop | holds $y'$? |
+| --- | --- | --- | --- | --- |
+| $\partial_{t}V$ | $-96(\lambda_{1}+\lambda_{5})v^{3}$ on $D$ | $t$-dependent, no Yukawa in the Hessian | $0$ | no, in any entry |
+| $\partial_{t}^{2}V$ | the quartic's second derivative | $t$-dependent, no Yukawa in the Hessian | $0$, as the first | no, in any entry |
+| the minimum's location | the quartics and $\mu_{\Xi}$, no Yukawa | $t$-dependent | none: a constant cannot move a minimum | no at one loop; not reported |
+
+**Why the second row follows the first.** The fermion loop's first derivative vanishes identically, so its second does
+too: a function of $v$ alone has no curvature in $t$ at any order. The scalar loop's curvature is not zero, and it is not
+Yukawa-free by accident: the Hessian at $t\mathbb 1+vD$ has entries built from $\lambda_{1}$, $\lambda_{2}$, $\lambda_{5}$
+and the two mass parameters, and a Hessian of a scalar potential cannot contain a Yukawa coupling. So the statement the
+corner supports is stronger than the boxed one and narrower than "the potential is the parent's": every derivative in
+$t$ up to the second, at one loop, is $y'$-free, and that is why the trace direction's local behaviour — where it is
+pushed and how hard — is the parent's.
+
+**What is not reported.** The minimum. The corner freezes the direction at its own minimum and reports the potential's
+behaviour there, so it is silent about where else the direction could have settled; and the tilt being the quartic's does
+not mean the minimum is the quartic's, because the mass term $\mu_{\Xi}$ and the quartic's higher powers enter the
+stationarity condition and the corner never solves it. The article keeps to the derivatives the corner actually
+produces.
+
 ## Why the Object Can Be Audited Exactly
 
 **The criterion.** An approximation can be audited exactly when its object is fixed by the rows the model kept, so that
 checking the answer needs no knowledge of the rows it does not have. Corner 7 meets the criterion twice: the tilt is a
 quartic's, and the loop's $t$-behaviour is the absence of $t$ from the determinant's argument.
+
+**What it does not exempt.** The corner's answer still runs with the renormalisation scale: the fermion loop's
+logarithms carry $\mu$, and that dependence is the usual one and is not the deletion's. What the corner is free of is
+the *matching* ambiguity a deleted structure would introduce — the freedom to choose what the absent row's contribution
+would have been at the boundary. The two are different: one is the standard scale dependence every loop has, the other
+would be an unknown in the answer, and only the second is absent here.
 
 **What that buys.** Three things a changed object would not give. No matching: the corner does not have to compute what
 the deleted row would have contributed and subtract it, because the row contributes nothing to this object. No tower:
@@ -173,6 +245,15 @@ note's phrase "where the deletion is not a perturbation" is a statement about ob
 The third is the separation of what the corner finds. The potential's answer is exact and $y'$-free; the spectrum's is
 exact and depends on $y'$ through the derivative. Keeping them apart is what lets the corner be audited and the deletion
 be visible at the same time, without either claim borrowing strength from the other.
+
+The fourth is the counterfactual. Writing the parent's fermion term as a function of $t$ and differentiating it shows what
+the corner would have owed: $(y+4y')$ times the sum of the loop's own mass-derivatives, a term of the loop's order and not
+a small correction to it. That is the sharpest form of "not a perturbation" the case's corner admits, because it is the
+size of the term the case does not have, and it is computable without knowing $y'$'s value.
+
+The fifth is the derivative-order table. The corner's tilt is a first derivative; the second is available and is also
+$y'$-free, for the same reason at one further step; the minimum is not available from the corner at all. A reader who
+needs the trace direction's stiffness may quote the corner; a reader who needs its resting place may not.
 
 ## Notation
 

@@ -18,6 +18,9 @@ The count is not a remark about a list. It is the case's classical theory stated
 nine rows, every coefficient a pure number, and therefore no unit of mass anywhere in the action. Everything else in
 the case follows from that sentence, which is why this corner deserves its own article rather than a table row.
 
+The count has a second use. It fixes which constants a reader may vary when testing whether a claim is exact: with
+eight pure numbers, any statement that moves under a change of the unit of mass is a statement this case cannot make.
+
 ## The Load-Bearing Ideas
 
 1. **The coefficient's dimension is the axis.** All eleven rows have $d_{\mathrm{op}}\le4$; what separates

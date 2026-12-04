@@ -14,6 +14,11 @@ $$
 \boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \hat U_{*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.}\;}
 $$
 
+The inventory is short because the potential is short: one function and three readings of it, with no fourth object
+to list. Everything else the case has — the algebra, the vacuum, the flat directions, the exact
+$\operatorname{tr}H^{2}$ at the four reference directions — is a tree-level fact, which is why the article can say
+what the loop must supply without also saying what it must not.
+
 ## The Load-Bearing Ideas
 
 1. **One function, three readings.** $V_{\mathrm{eff}}=\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$ has one stationary

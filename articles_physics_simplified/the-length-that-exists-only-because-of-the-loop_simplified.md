@@ -18,6 +18,10 @@ A ratio of two lengths, in which the theory's length is a one-loop output: that 
 remains available exactly where the loop has been done, and unavailable exactly where the loop is the thing one is
 trying to do.
 
+Half of this article needs no potential at all. A massless mode has no rest frame and no Compton wavelength, and both
+are kinematic facts about the tree: a reader can check them, and the failure of $\varepsilon$, before opening
+$V_{\mathrm{eff}}$.
+
 ## The Load-Bearing Ideas
 
 1. **The parameter is a mass ratio in disguise.** $\varepsilon=\hbar/2\pi mc\lambda$: the probe's length $\lambda$

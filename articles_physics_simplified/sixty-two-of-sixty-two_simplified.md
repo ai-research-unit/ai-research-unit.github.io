@@ -18,6 +18,9 @@ A count is the cheapest kind of evidence, and here it is decisive: no temperatur
 rest frame to a component that has none, and the case has none. What follows is the ledger, then the three refusals
 that inherit it.
 
+The count also fixes what may be imported. A statement about the phase's content is exact and free; a statement about
+its dynamics needs $A$, and $A$ needs couplings the corpus does not carry.
+
 ## The Load-Bearing Ideas
 
 1. **The parent's forty-six.** $15\times2=30$ connection states and $8\times2=16$ Weyl states are massless; the

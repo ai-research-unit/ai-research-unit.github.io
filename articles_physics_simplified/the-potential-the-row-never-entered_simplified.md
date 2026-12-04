@@ -7,6 +7,8 @@
 deletion never entered. The tree tilt is the quartic's, $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}t$ on
 $D$; the one-loop fermion term is built from $y\Xi_{0}$ and contributes a constant, $\partial_{t}V_{1}^{\xi}=0$. Neither
 contains $y'$, so the answer is fixed by the quartic sector and audited exactly: no matching, no tower, no $y'$ budget.
+Had the determinant carried the trace, the corner would have owed a term of the loop's own order and would have needed
+$y'$ to say by how much.
 
 $$
 \boxed{\;\partial_{t}V_{1}^{\xi}=0,\qquad \partial_{t}V_{\mathrm{tree}}(t=0)=4\lambda_{1}\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}\ \text{on }D,\qquad\text{neither term contains }y':\ \text{the corner lands on a potential the deletion never entered.}\;}
@@ -30,6 +32,9 @@ $$
 $$
 
 With the fifth quartic the coefficient is $-96(\lambda_{1}+\lambda_{5})v^{3}$, the trace-direction article's tilt at $\lambda_{5}=0$.
+The tilt is a slope, not a minimum: it says which way the direction is pushed at the reference point, and the corner
+never solves the stationarity condition, so it reports no resting place and no stiffness unless the second derivative is
+computed — and that one is the quartic's too.
 
 ### 3. The fermion loop does not move
 
@@ -55,6 +60,11 @@ the corner owes the movement. Corner 8's object is the pressure, which loses a t
 7's object is the potential's $t$-dependence, and the deletion is not in it: the corner owes nothing, and no term of
 order $y'$ is neglected because there is none in the object.
 
+The counterfactual makes it sharp. With the parent's argument the fermion term would be a function of $t$ whose slope is
+$(y+4y')$ times the sum of the loop's own mass-derivatives — a term of the loop's order, not a small correction to it, and
+one that could not be evaluated without $y'$. The case's corner has nothing to subtract, and that is what "not a
+perturbation" means here.
+
 ### 5. What the corner finds instead
 
 Not in the potential but in the spectrum: the parent's four masses translate together and the case's are pinned. The
@@ -73,3 +83,5 @@ carry a Yukawa coupling.
 - Not that the corner is uninformative about the deletion: it is where the deletion's effect on the potential is exactly
   zero, an identity rather than an estimate.
 - Not a value for $\lambda_{1}$, $\lambda_{5}$ or $\mu_{s}$, and not a re-derivation of the effective potential.
+- Not the location of the minimum, and not a claim that the trace mode is certainly the heavy one: the corner reports
+  derivatives at the reference direction, and its "frozen" reading assumes $4\mu_{s}>0$, a sign the corpus does not fix.

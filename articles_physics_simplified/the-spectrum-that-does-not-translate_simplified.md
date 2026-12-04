@@ -19,7 +19,9 @@ $$
 
 Every entry on the trace line is $m(t)=m(0)+(\partial_{t}m)t$. A difference of two entries is blind to the second part,
 and so is every statement about the shape of the spectrum: a gap, a spacing, a ratio at fixed $t$. The bookkeeping reduces
-to one question — is the slope zero?
+to one question — is the slope zero? A single-point measurement returns exactly two combinations, the spread
+$m_{L}-m_{H}=4yv$ and the mean $\operatorname{tr}\mathbb M/4$; the spread is the same in both models and the mean is
+zero in the case and $(y+4y')t$ in the parent.
 
 ### 2. Two changes, not one
 
@@ -39,14 +41,18 @@ model of the corpus, but it shows which change does what.
 
 Both changes are common — $4y't$ is proportional to $\mathbb 1$, and so is the projector's $-yt$ — so the difference is
 $4yv$ in all three columns at every $t$. The spacing is a property of $\operatorname{tr}D=0$, not of the Yukawa block's
-size.
+size. The middle column is also the reason the rigidity is not the deletion's alone: deleting the row leaves
+$\partial_{t}\mathbb M=y\mathbb 1$, which still displaces, and it is the projector that removes the displacement.
 
 ### 4. The books cannot record it
 
 A printed number is either a difference, which is invariant under a common shift at every $t$, or a symmetric function
 such as $\operatorname{tr}\mathbb M^{4}=84y^{4}v^{4}$ or $\det\mathbb M$, which is not invariant and is saved only because
 it is read at the origin. Neither kind can record a common shift: the first cannot see it, the second is taken where it
-vanishes.
+vanishes. Writing $\mathbb M=y\Xi_{0}+ct\mathbb 1$ with $c=y+4y'$ makes the price explicit:
+$\operatorname{tr}\mathbb M^{2}=12y^{2}v^{2}+4c^{2}t^{2}$ and
+$\operatorname{tr}\mathbb M^{4}=84y^{4}v^{4}-96y^{3}v^{3}ct+72y^{2}v^{2}c^{2}t^{2}+4c^{4}t^{4}$. The linear coefficient's
+$-96$ is the tree tilt's $-96$ only because both are $4\operatorname{tr}D^{3}$; it relates no couplings.
 
 ### 5. The row rescales the trace coordinate
 
@@ -63,7 +69,8 @@ at $\kappa(0)=-3$ at every point of the line. This is not a free input: $u$ is f
 
 $\partial_{t}\mathbb M=(y+4y')\mathbb 1$ in the parent and $0$ in the case: the first term is the deleted row's, the
 second the surviving row's trace piece that the projector removes. The spectrum's trace-dependence is exactly the part of
-the mass matrix the case does not have.
+the mass matrix the case does not have. What is rigid is the mass matrix, not the model: the scalar potential still has a
+slope along the trace, so there is no symmetry here and no Goldstone to look for.
 
 ## What Is Not Claimed
 
