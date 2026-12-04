@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>One Number, Two Objects — Biquaternion Universe</title>
+  <meta name="description" content="The question. The classical corner&#x27;s one printed number is at, falling to at. What is that number for in a category that holds two different kinds of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="one-number-two-objects">One Number, Two Objects</h1>
+<p>----&gt; <a href="../articles_physics_simplified/one-number-two-objects_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The classical corner's one printed number is $\alpha_{4}/\pi=1.85\%$ at $M_{X}$, falling to
+$0.43\%$ at $M_{P}$. What is that number <em>for</em> in a category that holds two different kinds of object at once?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\frac{\alpha_{4}}{\pi}\ \text{is a remainder on the spectrum, whose classical value is }\mu_{\Xi},\ \text{and the entirety of the split, which has no classical value.}\;}
+$$</p>
+<p><strong>The claim.</strong> In the parent and in the other categories the number is a remainder on a classical result. Here
+the case holds both kinds of object simultaneously. The spectrum has a legitimate classical value — sixteen at
+$\mu_{\Xi}$ — so for it $\alpha_{4}/\pi$ is an honest remainder, the size of the first neglected term. The split
+has no classical value whatever: at tree it is zero by construction, and every part of it is a loop part. So for
+the split $\alpha_{4}/\pi$ is not a correction to anything; it is the entire effect. One number, two roles, one
+category, one order, and the roles are opposite.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{s}=0$ and $\mu_{\Xi}&gt;0$. The number is quoted from the phase's
+error-bar article and is not re-evaluated here: $\alpha_{4}=g_{4}^{2}/4\pi=0.0581$ at $M_{X}$, $b_{0}=34/3$. The
+case is a value and not a limit, so no statement carries a $\mu_{s}$ error bar, and the $\alpha_{4}/\pi$ quoted
+below is a remainder in $\alpha_{4}$ and in nothing else.</p>
+<p><strong>Position.</strong> The second of the two articles on the classical corner, on the shelf <em>What the Coefficient Is For</em>,
+in <em>Biquaternion Universe Primordial Model Degenerate-Scalar</em>. Its companion is <em>The Corner That Cannot See What
+Decides Its Question</em>, the other article on this corner, and its number comes from the phase's <em>The One Error Bar
+the Phase Cannot Own</em>.</p>
+<h2 id="the-number-and-where-it-is-quoted">The Number and Where It Is Quoted</h2>
+<p><strong>The value.</strong> The phase quotes $\alpha_{4}/\pi=1.85\%$ at $M_{X}=2.3\times10^{5}$ GeV and $0.43\%$ at the
+Planck mass. Both are $\alpha_{4}(\mu)/\pi$ evaluated at the scale named, with $\alpha_{4}$ run on the one-loop
+line $b_{0}=34/3$ from the anchor at $M_{X}$.</p>
+<p><strong>Why it is a remainder.</strong> A loop expansion truncates at some order, and the first neglected term is one power of
+$\alpha_{4}$ larger than the last kept one. The ratio $\alpha_{4}/\pi$ is that power, printed as a percentage. It
+answers "how large is the next term?", and at $M_{X}$ the answer is under two per cent.</p>
+<p><strong>The provenance, stated plainly.</strong> The number $1.85\%$ appears nowhere in the Degenerate-Scalar corpus. It is
+quoted here from <em>The One Error Bar the Phase Cannot Own</em>, which is where the phase computes it, and this
+article puts it to a use that article does not: separating two objects that share it. A reader who greps this
+category for the number will find only this article's citation of it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>scale</th>
+<th>$1/\alpha_{4}$</th>
+<th>$\alpha_{4}/\pi$</th>
+<th>what the percentage is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_{X}=2.3\times10^{5}$ GeV</td>
+<td>$17.2$</td>
+<td>$1.85\%$</td>
+<td>the remainder at the anchor</td>
+</tr>
+<tr>
+<td>$M_{P}=1.22\times10^{19}$ GeV</td>
+<td>$74.2$</td>
+<td>$0.43\%$</td>
+<td>the same remainder, smaller</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table says.</strong> The number falls with the scale because $\alpha_{4}$ falls. Nothing in this case changes
+that trajectory: the deletion removes a mass coefficient, and a gauge coefficient does not read a mass. So the
+number the case inherits is the phase's number, and the article's content is not the arithmetic but the roles.</p>
+<h2 id="two-objects-in-one-category">Two Objects in One Category</h2>
+<p><strong>The spectrum.</strong> The tree quadratic form is $\mu_{\Xi}\operatorname{tr}\Xi^{2}$, and its curvature at $\Xi=0$ is
+$\mu_{\Xi}$ on all sixteen real components. That is a classical value: it exists at $h/2\pi=0$, it is the answer
+a tree computation gives, and it is the value the one-loop computation corrects. For the spectrum, the loop is a
+correction to something.</p>
+<p><strong>The split.</strong> The split between the fifteen and the trace is $4\mu_{s}$ in the parent and zero here. At tree it
+is zero by the case's definition, and the one-loop split $B_{\lambda}$ is built entirely from the logarithm and
+the quartics. There is no tree value for the loop to correct: the loop is the first term, not the second.</p>
+<p><strong>Why they are different objects and not two limits of one.</strong> A reader might say the split is "the spectrum's
+difference", and so it is, but the difference has no classical value to be a difference <em>of</em>. The spectrum is an
+absolute curvature; the split is a difference of two curvatures. In the parent both exist; here the absolute one
+exists and the difference does not until a loop writes it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>tree value</th>
+<th>one-loop value</th>
+<th>is there a classical value?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the spectrum</td>
+<td>$\mu_{\Xi}$ on sixteen</td>
+<td>$\mu_{\Xi}$ plus a common shift</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the split</td>
+<td>$0$</td>
+<td>$B_{\lambda}+B_{g}+B_{y}$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the ratio $\mu_{s}/\mu_{\Xi}$</td>
+<td>$0$</td>
+<td>of order $10^{-3}$</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The third row.</strong> The ratio is the deformation parameter of the solutions article, and it is zero at tree and
+nonzero at one loop. It is the sharpest statement of the case's shape: an object whose classical value is exactly
+zero and whose one-loop value is a computed small number.</p>
+<h2 id="one-number-in-two-roles">One Number in Two Roles</h2>
+<p><strong>The remainder role.</strong> On the spectrum, $\alpha_{4}/\pi$ says how much the one-loop common shift can move
+$\mu_{\Xi}$, relative to the tree value. It is a remainder in the ordinary sense: the tree answer stands, and the
+loop adds a term smaller by the percentage. A reader who wants the spectrum to two per cent is served by the tree
+computation.</p>
+<p><strong>The entirety role.</strong> On the split, $\alpha_{4}/\pi$ is not a fraction of anything. The split is zero at tree, so
+the loop's contribution is the whole of it. Saying "the split is correct to two per cent" would be meaningless,
+because there is no zeroth-order value for the two per cent to be a fraction of. The number is the effect.</p>
+<p><strong>The same number.</strong> The percentage is the same because it is the same expansion parameter. What changes is what
+the expansion is an expansion <em>of</em>. On one object it is a series around a nonzero value; on the other it is a
+series around zero, and the first term is the answer.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>role</th>
+<th>object</th>
+<th>what the number measures</th>
+<th>what "smaller" would mean</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>remainder</td>
+<td>the spectrum</td>
+<td>the first neglected term against $\mu_{\Xi}$</td>
+<td>a more accurate mass</td>
+</tr>
+<tr>
+<td>entirety</td>
+<td>the split</td>
+<td>the whole of the split</td>
+<td>a smaller split, not a better one</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the second row is not an error bar.</strong> An error bar answers "how uncertain is this number?". The split's
+value is not uncertain at one loop in the same sense: it is a computed coefficient, and $\alpha_{4}/\pi$ measures
+its size, not the confidence in it. The corpus's value-not-limit rule forbids a $\mu_{s}$ error bar here, and
+this row is consistent with it: the number is a size, not an uncertainty.</p>
+<h2 id="why-the-role-changes-and-the-number-does-not">Why the Role Changes and the Number Does Not</h2>
+<p><strong>The deletion does not touch the coupling.</strong> $\mu_{s}$ is a coefficient of $(\operatorname{tr}\Xi)^{2}$. Deleting
+it changes no representation, no multiplicity and no gauge vertex, so $b_{0}=34/3$ is the parent's exactly and
+$\alpha_{4}(\mu)$ runs the parent's line. There is therefore no case-specific evaluation of $\alpha_{4}$ to make,
+and this article makes none.</p>
+<p><strong>The category changes, not the coupling.</strong> What changes is the set of objects the number is applied to. The
+parent applies it to a spectrum that already has a split; the massless cases apply it to objects with no
+classical value at all; this case applies it to one of each. The number is the same instrument reading two
+different dials.</p>
+<p><strong>The check.</strong> If the number had changed, the deletion would have touched the gauge sector. It did not: the ten
+rows keep the same gauge kinetic term, the same fermion content and the same scalar representation. The
+inheritance of $b_{0}$ is the proof that the roles can change while the number stands.</p>
+<h2 id="the-article-the-category-needs">The Article the Category Needs</h2>
+<p><strong>The comparison with the massless-scalar case.</strong> That case has the article <em>One Point Eight Five Per Cent of
+Nothing</em>, and its title is exact: there no object has a classical value, so the percentage is the entirety of
+everything. This case needs a different article, because here half the category has a classical value. The
+spectrum is a real tree object; the split is not.</p>
+<p><strong>Why one article and not two.</strong> The two roles are not two subjects. They are one number seen against two
+objects, and the claim is the contrast. Splitting them would lose the point: a reader would carry "a remainder"
+from one article and "an entirety" from another and never see that they are the same percentage in the same
+category at the same order.</p>
+<p><strong>What the contrast buys.</strong> It tells a reader which sentences are available. "The case is a tree-level model with
+small corrections" is true of the spectrum and false of the split. "The case is a one-loop effect" is true of the
+split and false of the spectrum. The number alone cannot tell the two apart, and that is the article's subject.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records the pair of claims the classical corner carries and assigns this one the number's two
+roles. This article makes the assignment explicit in one table, fixes the provenance of $1.85\%$ outside the
+corpus so that no reader mistakes it for a case computation, and states why the number cannot move: the deletion
+touches a mass coefficient and not a coupling. It also states the limit of the claim: the two roles are a
+statement about what the number measures, not a new evaluation of it.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\alpha_{4}$</td>
+<td>$g_{4}^{2}/4\pi=0.0581$ at $M_{X}$</td>
+</tr>
+<tr>
+<td>$\alpha_{4}/\pi$</td>
+<td>$1.85\%$ at $M_{X}$, $0.43\%$ at $M_{P}$</td>
+</tr>
+<tr>
+<td>$M_{X}$</td>
+<td>$2.3\times10^{5}$ GeV, the anchor</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the surviving scalar mass, the spectrum's classical value</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the deleted trace mass, zero here</td>
+</tr>
+<tr>
+<td>$B_{\lambda}$</td>
+<td>the quartic split, zero at tree</td>
+</tr>
+<tr>
+<td>$b_{0}$</td>
+<td>$34/3$, the inherited gauge coefficient</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-error-bar-the-phase-cannot-own.html">The One Error Bar the Phase Cannot Own</a>. Where $\alpha_{4}/\pi=1.85\%$ is computed, and what it is a remainder on.</li>
+<li><a href="one-point-eight-five-per-cent-of-nothing.html">One Point Eight Five Per Cent of Nothing</a>. The massless-scalar case, where no object has a classical value.</li>
+<li><a href="what-the-coefficient-is-for-in-the-degenerate-scalar-case.html">What the Coefficient Is For in the Degenerate-Scalar Case</a>. The instrument, the deformation and the absence of transmutation.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. The split that has no classical value.</li>
+<li><a href="the-one-loop-coefficient-of-the-degenerate-scalar-case.html">The One-Loop Coefficient of the Degenerate-Scalar Case</a>. Why $b_{0}$ is the parent's number.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

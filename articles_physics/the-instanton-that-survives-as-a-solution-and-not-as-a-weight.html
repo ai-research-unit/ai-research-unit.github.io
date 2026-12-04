@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Instanton That Survives as a Solution and Not as a Weight — Biquaternion Universe</title>
+  <meta name="description" content="The question. The case&#x27;s one non-perturbative object is the instanton. What does the classical limit do to it: does it vanish with the loops, or does it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-instanton-that-survives-as-a-solution-and-not-as-a-weight">The Instanton That Survives as a Solution and Not as a Weight</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-instanton-that-survives-as-a-solution-and-not-as-a-weight_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The case's one non-perturbative object is the $\mathrm{SU}(4)$ instanton. What does the classical
+limit $h/2\pi\to0$ do to it: does it vanish with the loops, or does it survive with the solutions?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the configuration survives, }S=\frac{8\pi^{2}}{g_{4}^{2}}\text{ survives, sixteen moduli survive;}
+\qquad\text{the weight }e^{-S/\hbar}\text{ does not.}\;}
+$$</p>
+<p><strong>The claim.</strong> A saddle point contributes to a path integral with weight $e^{-S/\hbar}$, and the exponent diverges as
+$h/2\pi\to0$. So the instanton <strong>survives as a configuration and vanishes as a contribution</strong>, and the two
+statements are not in tension: they are the two halves of one object's fate. The corner's removal of the instanton's
+physics and its removal of the pole are removals of <em>different kinds</em>. The pole disappears because there are no
+loops; the weight disappears because the loop count is the exponent. A reader who says "the classical corner keeps
+the instanton" is right about the configuration and wrong about the physics.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, on rows $1$ and $2$ only. The case is a truncation and not a value, so no
+comparison with the parent below is exact: the scalar sector is the error bar. No numerical weight is computed here,
+because $g_{4}$ at the pole is not the case's value and the corpus prints no weight for any scale.</p>
+<p><strong>Position.</strong> Second of the classical pair, on the shelf <em>The Solutions</em>, in <em>Biquaternion Universe Primordial Model
+No-Scalar</em>. Its companion among the nine is
+<a href="the-case-whose-dynamics-is-classical-and-whose-scale-is-not.html">The Case Whose Dynamics Is Classical and Whose Scale Is Not</a>,
+which sorts every object the corner keeps and removes; this article takes the one object that falls on both sides.</p>
+<h2 id="the-weight-and-what-it-is-a-function-of">The Weight, and What It Is a Function Of</h2>
+<p><strong>The saddle.</strong> A path integral's saddle-point approximation writes the integral as the exponential of the classical
+action times a determinant factor,</p>
+<p>$$
+Z\;\sim\;\sum_{\varkappa}e^{i\theta_{4}\varkappa}\,e^{-S_{\varkappa}/\hbar}\,
+\bigl(\det M\bigr)^{-1/2},
+$$</p>
+<p>with $S_{\varkappa}$ the action of the charge-$\varkappa$ sector and $M$ the quadratic fluctuation operator about the
+saddle. The prefactor is a loop statement; the exponent is the classical action divided by the loop-counting
+parameter.</p>
+<p><strong>The two factors.</strong> $S$ is a functional of the field and the coupling only, so it has no $h/2\pi$ in it. The
+exponent $S/\hbar$ does, and it is the only place the loop-counting parameter enters the leading weight. That
+asymmetry is the whole article: the corner can touch one factor and not the other.</p>
+<p><strong>The limit.</strong> As $h/2\pi\to0$ at fixed $S&gt;0$, the exponent diverges and the exponential tends to zero faster than any
+power. The Gaussian width about the saddle shrinks, the configuration remains a configuration, and its contribution
+to every sum over sectors tends to zero.</p>
+<p><strong>Why the weight is not a small correction.</strong> A correction is a term that multiplies the leading answer by something
+small but nonzero. Here the leading answer <em>is</em> the exponential, so the limit does not correct it; it removes it. That
+is what makes the corner's treatment of the instanton a deletion of a class of contributions rather than a
+rescaling of one.</p>
+<h2 id="two-removals-of-different-kinds">Two Removals of Different Kinds</h2>
+<p><strong>The pole.</strong> The Landau pole is where $1/g_{4}^{2}(\mu)$, a one-loop expression, crosses zero. At $h/2\pi\to0$ there
+is no one-loop expression to cross, so the pole is absent. It is absent because a coefficient's logarithm is absent.</p>
+<p><strong>The weight.</strong> The weight is absent because the exponent is $1/\hbar$. It is not a coefficient at all: it is the
+bookkeeping of how many loops the saddle's contribution carries, and the limit sends that bookkeeping to infinity.</p>
+<p><strong>The table.</strong> The two removals side by side, with the kind of statement each is.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>what removes it</th>
+<th>kind of statement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_{\mathrm{pole}}\approx28.4$ GeV</td>
+<td>no one-loop running</td>
+<td>a coefficient's logarithm is absent</td>
+</tr>
+<tr>
+<td>the condensate $\langle\bar\xi\xi\rangle$</td>
+<td>no loops below $M_{\mathrm{VR}}$</td>
+<td>a dynamical object requires loops</td>
+</tr>
+<tr>
+<td>the instanton's weight $e^{-S/\hbar}$</td>
+<td>the exponent diverges</td>
+<td>the loop count is the exponent</td>
+</tr>
+<tr>
+<td>the instanton's prefactor</td>
+<td>no fluctuation determinant</td>
+<td>a one-loop object</td>
+</tr>
+<tr>
+<td>the instanton's action $S$</td>
+<td>nothing</td>
+<td>classical, coupling only</td>
+</tr>
+<tr>
+<td>the instanton's moduli</td>
+<td>nothing</td>
+<td>geometry of the group</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the distinction matters.</strong> If both removals were "the same corner switching things off", the article would be
+a list. They are not: one is a statement about which coefficients have loop corrections, the other is a statement
+about how a saddle's contribution scales with the loop-counting parameter. A case could in principle have the first
+without the second, and this one has both.</p>
+<h2 id="what-survives">What Survives</h2>
+<p><strong>The configuration.</strong> A self-dual connection of unit topological charge in $\mathrm{SU}(4)$, written in the 't Hooft
+or BPST form. Its existence is a statement about the classical equation, $F=\tilde F$, and the equation has no
+$h/2\pi$ in it.</p>
+<p><strong>The action.</strong> $S=8\pi^{2}/g_{4}^{2}$. The curvature square's integral, with one dimensionless coupling and nothing
+else. The instanton's action is therefore untouched by the corner, and it is the number the corpus quotes for every
+case.</p>
+<p><strong>The moduli.</strong> $4N_{c}=16$ collective coordinates. Their split is geometric.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>collective coordinate</th>
+<th>number</th>
+<th>where it comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>translations</td>
+<td>$4$</td>
+<td>the arena's dimension</td>
+</tr>
+<tr>
+<td>dilatation</td>
+<td>$1$</td>
+<td>the classical scale invariance of the action</td>
+</tr>
+<tr>
+<td>orientation</td>
+<td>$11$</td>
+<td>the adjoint minus the stabiliser, $15-4$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$16$</td>
+<td>$4N_{c}$ with $N_{c}=4$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The fermionic zero modes.</strong> Eight, one per Weyl field. The index of the Dirac operator in the fundamental of
+$\mathrm{SU}(4)$ at unit charge is $2T(\mathbf4)=1$ per Weyl field, and eight fields give eight. This is a
+representation count and not a dynamical statement: it holds at any coupling, so the corner cannot move it.</p>
+<p><strong>The theta weights.</strong> The vacuum is the sum over sectors with weights $e^{i\theta_{4}\varkappa}$. Each has unit
+modulus, so each is a phase and not a weight: the corner's $e^{-S/\hbar}$ argument does not apply to it. The theta
+vacuum survives as a sum of phases even though every tunnelling amplitude between its sectors has gone.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>depends on $h/2\pi$?</th>
+<th>at $h/2\pi\to0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the configuration</td>
+<td>no</td>
+<td>survives</td>
+</tr>
+<tr>
+<td>$S=8\pi^{2}/g_{4}^{2}$</td>
+<td>no</td>
+<td>survives</td>
+</tr>
+<tr>
+<td>the $16$ moduli</td>
+<td>no</td>
+<td>survive</td>
+</tr>
+<tr>
+<td>the $8$ zero modes</td>
+<td>no</td>
+<td>survive, an index</td>
+</tr>
+<tr>
+<td>the weights $e^{i\theta_{4}\varkappa}$</td>
+<td>no</td>
+<td>survive as phases</td>
+</tr>
+<tr>
+<td>the weight $e^{-S/\hbar}$</td>
+<td>yes, as $1/\hbar$</td>
+<td>vanishes</td>
+</tr>
+<tr>
+<td>the prefactor $\det^{-1/2}M$</td>
+<td>yes, one loop</td>
+<td>vanishes</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-dies">What Dies</h2>
+<p><strong>Every tunnelling amplitude.</strong> An amplitude that connects two topological sectors is a sum of saddle
+contributions, and each is weighted by $e^{-S/\hbar}$. In the limit the sum is zero, so the sectors do not mix and
+the theta vacuum's sum is a formal sum of decoupled sectors rather than a superposition with transition amplitudes.</p>
+<p><strong>The 't Hooft vertex's induced interactions.</strong> The vertex is built from the eight zero modes and carries the
+weight. With the weight gone, the induced multi-fermion interactions are gone as contributions, although the zero
+modes that would build them are still there and still counted.</p>
+<p><strong>The $\Delta B$- and $\Delta L$-type processes.</strong> Any process whose rate is a tunnelling rate between sectors is a
+weight and not a solution, so it dies with the weight. The distinction is exactly the article's: a process is not a
+configuration.</p>
+<p><strong>The non-perturbative part of any observable.</strong> Whatever fraction of a correlator came from a sum over sectors is
+removed, and it is removed entirely rather than suppressed. That is stronger than "the instanton is small"; the
+corner does not make it small, it makes its contribution absent.</p>
+<p><strong>What does not die with them.</strong> The solution, the action, the moduli, the zero modes and the theta phases. The
+corner removes the instanton's <em>role</em> in a path integral and keeps its <em>existence</em> as a classical object, and the two
+lists do not overlap.</p>
+<h2 id="the-guard-it-does-not-disappear">The Guard: It Does Not Disappear</h2>
+<p><strong>What the corpus prints.</strong> <em>The Solutions</em> lists the instanton with sixteen moduli and
+$S=8\pi^{2}/g_{4}^{2}$; <em>The Chain</em> prints the generating functional as
+$e^{-S+\sum JA+\sum(\bar\eta\xi+\bar\xi\eta)}$ with no $h/2\pi$ in the exponent at all. Neither article states what
+the classical limit does to the weighting. <strong>That absence is this article's claim</strong>: the exponent's $1/\hbar$ is
+what the corner acts on, and it is invisible in a generating functional written with $\hbar=1$.</p>
+<p><strong>Why the guard is needed.</strong> A reader who takes "the instanton vanishes" from the weight's fate will conclude that
+the case has no instanton. It has one: the <em>Solutions</em> article's last sections are about it, and the moduli table
+above is the corpus's. The correct sentence is narrower and stranger: the instanton is a solution of the case's
+classical equation and not a weight in the case's quantum sum.</p>
+<p><strong>The number that is not computed.</strong> No numerical weight is given here. $S=8\pi^{2}/g_{4}^{2}$ evaluated at the pole
+would use a coupling the case does not have there, and the corpus prints no instanton weight for any scale. The
+article's content is the $\hbar$-dependence of the two factors, and that is a statement about exponents rather than
+about numbers.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's §3(b) states the split in one paragraph. This article separates the two removals into a table of
+kinds, prints the $\hbar$-dependence of seven quantities at once, and states the guard the note asks for: the chain
+article writes the generating functional without an explicit $1/\hbar$, so the weighting's fate is not printed
+anywhere in the corpus and is this article's own claim. It also keeps the two lists apart, so that the configuration
+and its contribution are never confused.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$h/2\pi$</td>
+<td>the loop-counting parameter; the corner is $h/2\pi\to0$</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>the instanton action, $8\pi^{2}/g_{4}^{2}$</td>
+</tr>
+<tr>
+<td>$\varkappa$</td>
+<td>the topological charge of a sector</td>
+</tr>
+<tr>
+<td>$\theta_{4}$</td>
+<td>the theta angle, removable because the fermions are massless</td>
+</tr>
+<tr>
+<td>$M$</td>
+<td>the quadratic fluctuation operator about the saddle</td>
+</tr>
+<tr>
+<td>$4N_{c}=16$</td>
+<td>the collective coordinates: $4$ translations, $1$ dilatation, $11$ orientations</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-case-whose-dynamics-is-classical-and-whose-scale-is-not.html">The Case Whose Dynamics Is Classical and Whose Scale Is Not</a>. The companion article, which sorts every object the corner keeps and removes.</li>
+<li><a href="the-solutions-of-the-no-scalar-case.html">The Solutions of the No-Scalar Case</a>. The instanton, its sixteen moduli and its eight zero modes.</li>
+<li><a href="the-chain-of-the-no-scalar-case.html">The Chain of the No-Scalar Case</a>. The generating functional the weighting is read from.</li>
+<li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case</a>. The index and the anomaly that count the zero modes.</li>
+<li><a href="what-the-coefficient-is-for-in-the-no-scalar-case.html">What the Coefficient Is for in the No-Scalar Case</a>. The running whose removal takes the pole with it.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model No-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

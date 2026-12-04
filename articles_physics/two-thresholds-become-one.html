@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Thresholds Become One — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent states as exact that decoupling above happens in two steps. The case sets. How many steps remain, and what happens to the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-thresholds-become-one">Two Thresholds Become One</h1>
+<p>----&gt; <a href="../articles_physics_simplified/two-thresholds-become-one_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent states as exact that decoupling above $M_{\mathrm{VR}}$ happens in two steps. The case
+sets $\mu_{\Xi}=0$. How many steps remain, and what happens to the parameter that measured them?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the thresholds are }4\mu_{s}\text{ and }0;\ \text{the second sits at zero energy and never happens};\ \text{the surviving statement is one threshold at }4\mu_{s},\ \text{and }E/\mu_{\Xi}\text{ is undefined.}\;}
+$$</p>
+<p><strong>The claim.</strong> The parent's sentence is exact: "for $\mu_{s}&gt;0$ the trace mode is the heavy one and decoupling
+happens in two steps: below $\mu_{\Xi}+4\mu_{s}$ the trace direction freezes and fifteen scalars remain, below
+$\mu_{\Xi}$ all sixteen go." Set $\mu_{\Xi}=0$ and the two thresholds become $4\mu_{s}$ and $0$. The second is at zero
+energy: there is no energy below it, nothing decouples on crossing it, and "below zero" is not a regime. So the
+two-step sentence becomes false as a statement about this case, and the statement that survives is one threshold at
+$4\mu_{s}$. The parameter $E/\mu_{\Xi}$ is not small at any energy; it is undefined, because its denominator is zero.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$. The article counts thresholds and does not compute the
+matching; the trace's mass is $4\mu_{s}$ and no value or sign for $\mu_{s}$ is invented. The parent's statement is
+quoted, not re-derived.</p>
+<p><strong>Position.</strong> Second of the decoupling articles, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe
+Primordial Model Massless-Traceless</em>. Its companions are <a href="the-corner-the-case-already-is.html">The Corner the Case Already Is</a>,
+which is the trace-mode corner that counts the same two masses as a ratio, and <a href="nine-marginal-and-one-relevant.html">Nine Marginal and One Relevant</a>,
+the other article that counts what the deletion leaves.</p>
+<h2 id="the-parents-sentence">The Parent's Sentence</h2>
+<p><strong>The statement.</strong> Decoupling is a limit in $E/\mu_{\Xi}$ at fixed $\mu_{\Xi}$. The parent's spectrum is fifteen at
+$\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$, so as the energy falls the heavier mode leaves first. With $\mu_{s}&gt;0$
+the trace is heavier, and the two steps are as quoted.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>threshold</th>
+<th>what freezes</th>
+<th>what remains</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>first</td>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+<td>the trace direction</td>
+<td>fifteen scalars</td>
+</tr>
+<tr>
+<td>second</td>
+<td>$\mu_{\Xi}$</td>
+<td>the fifteen</td>
+<td>no scalars</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the parent calls it exact.</strong> The two thresholds are two different mass-squared values, and their ordering is
+determined by the sign of $\mu_{s}$ and by nothing else. The parent has no value for $\mu_{s}$, so it cannot say which
+step comes first; it can and does say that there are two. The exactness is the exactness of a dichotomy, not of a
+number.</p>
+<p><strong>The endpoint.</strong> Below both thresholds the phase has no scalar at all, and the decoupling limit's endpoint is the
+no-scalar case plus the tower that matching generates. That is why the parent calls it a limit and not a second
+theory: same constants, same algebra, a remainder.</p>
+<h2 id="what-math24-does-to-the-two-steps">What $\mu_{\Xi}=0$ Does to the Two Steps</h2>
+<p><strong>The arithmetic.</strong> Substitute $\mu_{\Xi}=0$ in both thresholds. The first becomes $4\mu_{s}$; the second becomes
+$0$. Nothing else in the spectrum moves: the trace's mass-squared was $\mu_{\Xi}+4\mu_{s}$ and is now $4\mu_{s}$, which
+is the case's known value, and the fifteen's mass-squared was $\mu_{\Xi}$ and is now zero.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>first threshold</td>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+<td>$4\mu_{s}$</td>
+</tr>
+<tr>
+<td>what freezes there</td>
+<td>the trace</td>
+<td>the trace</td>
+</tr>
+<tr>
+<td>second threshold</td>
+<td>$\mu_{\Xi}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>what freezes there</td>
+<td>the fifteen</td>
+<td>nothing: they are already massless</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the second step is not a step.</strong> A threshold is an energy at which a mode's contribution turns off as the
+energy falls through it. At zero energy there is no energy below it to fall to, and the fifteen's mass is zero at
+every energy, so their contribution never turns off. The second threshold is the statement "the fifteen are massless",
+which is true at the vacuum and is not a decoupling event.</p>
+<p><strong>The limiting case, stated correctly.</strong> One might try to keep the second step as a limiting statement: "as
+$\mu_{\Xi}\to0$ the second threshold approaches zero". That is true of the parent's formula and useless for the case,
+because the case does not take the limit. It sets the coefficient to zero, and the resulting theory has one massive
+scalar mode, not two with one approaching zero.</p>
+<h2 id="the-surviving-statement">The Surviving Statement</h2>
+<p><strong>One threshold.</strong> Above $4\mu_{s}$ in mass-squared — that is, above the energy $2\sqrt{\mu_{s}}$ — the trace is in
+the spectrum and the scalar sector has sixteen components. Below it the trace freezes and fifteen components remain,
+massless at the vacuum. That is the whole of the decoupling statement the case can make, and it is exact in the same
+sense the parent's was: the threshold is a mass-squared value and the content on each side is fixed.</p>
+<p><strong>What the fifteen do below it.</strong> Nothing. They are massless at $\Xi=0$ and stay in the spectrum at every energy.
+This is the difference the deletion makes to the endpoint: the parent's endpoint has no scalar, the case's endpoint
+has fifteen.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E\gg\mu_{\Xi}+4\mu_{s}$</td>
+<td>sixteen scalars</td>
+<td>sixteen scalars</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}\ll E\ll\mu_{\Xi}+4\mu_{s}$</td>
+<td>fifteen scalars</td>
+<td>not available: the window collapses</td>
+</tr>
+<tr>
+<td>$E\ll\mu_{\Xi}$</td>
+<td>no scalars</td>
+<td>fifteen scalars, massless</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The collapsed window.</strong> The parent's two-step structure creates a window between the thresholds in which exactly
+fifteen scalars are light. In the case the window's lower edge is at zero and the window is the whole of the
+sub-threshold region: fifteen scalars, at every energy below $2\sqrt{\mu_{s}}$, with no second edge.</p>
+<p><strong>The matching that remains.</strong> Integrating out the trace at its one threshold produces a finite contribution to the
+fifteen's mass of order $\lambda_{1}^{2}\mu_{s}^{2}/16\pi^{2}$. That number survives, and it is now the only matching
+statement the scalar sector has. It is computed, finite, and absent from the counterterm structure, exactly as in the
+parent.</p>
+<h2 id="the-parameter-that-is-undefined">The Parameter That Is Undefined</h2>
+<p><strong>The ratio.</strong> Decoupling's small parameter is $E/\mu_{\Xi}$, and the case's $\mu_{\Xi}$ is zero. The ratio is not
+large, not small, and not infinite: it is undefined, because the theory has no $\mu_{\Xi}$ to divide by. A reader who
+writes "$E/\mu_{\Xi}\to\infty$" has reintroduced the deleted coefficient as a regulator and is describing the parent
+in a limit the case does not take.</p>
+<p><strong>What replaces it.</strong> $E/(4\mu_{s})$, or $E/(2\sqrt{\mu_{s}})$ in energy units, is a perfectly good ratio and is the
+one the surviving threshold uses. It is a ratio of an energy to the trace's mass, and it is available at every energy.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>ratio</th>
+<th>available in this case?</th>
+<th>what it measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E/\mu_{\Xi}$</td>
+<td>no: undefined</td>
+<td>the parent's distance to its first threshold</td>
+</tr>
+<tr>
+<td>$E/(4\mu_{s})$</td>
+<td>yes</td>
+<td>the distance to the trace's threshold</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$</td>
+<td>yes, and identically zero</td>
+<td>the trace-mode corner, at its endpoint</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the parent's exactness does not transfer.</strong> The parent's sentence is exact about the parent. Its exactness
+consists in there being two mass-squared values and therefore two possible orderings. In the case one of the two
+values is zero, so there is one value and no ordering question. The sentence is not weakened; its subject has changed
+and its content has shrunk to one threshold.</p>
+<h2 id="what-lives-in-the-window">What Lives in the Window</h2>
+<p><strong>The parent's window.</strong> Between $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$ the effective theory contains the fifteen and
+not the trace. It is a real window only if the two thresholds are separated, and their separation is the $4\mu_{s}$
+that only the trace's mass carries: the window's width is set by the trace, not by the scalar, and the fifteen's mass
+fixes only where the window begins.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>the parent's content</th>
+<th>this case's content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>above $\mu_{\Xi}+4\mu_{s}$</td>
+<td>sixteen scalars</td>
+<td>sixteen scalars</td>
+</tr>
+<tr>
+<td>the window</td>
+<td>fifteen scalars, matching corrections</td>
+<td>not a window: one edge at $4\mu_{s}$</td>
+</tr>
+<tr>
+<td>below $\mu_{\Xi}$</td>
+<td>no scalars</td>
+<td>fifteen scalars, massless</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the window is for.</strong> It is where the parent's effective theory of fifteen scalars is the right description, and
+therefore where the parent's low-energy theorems about the fifteen hold. A reader who wants to test a statement about
+the fifteen in the parent has to be inside the window; outside it, the trace is present or the fifteen are gone.</p>
+<p><strong>What the case does with it.</strong> The case's fifteen-scalar theory holds below $4\mu_{s}$ and at every energy beneath
+it, so the window's content is the case's whole sub-threshold content. That is a promotion: a regime becomes the
+generic low-energy description.</p>
+<p><strong>The matching at the window's lower edge, in the parent.</strong> Leaving the window downward costs the fifteen their
+masses: the matching at $\mu_{\Xi}$ removes them, and the effective theory below has no scalar at all. In the case
+that edge is at zero, so nothing is removed and no matching is owed there.</p>
+<p><strong>Why the window's width matters for the thermodynamics.</strong> The bath's degeneracy counts the trace only while
+$T\gtrsim2\sqrt{\mu_{s}}$. So the parent's $g_{*}=60$ holds above the upper threshold and drops to $59$ below it; the
+window's upper edge is the step in $g_{*}$. In the case the step is the only one, and below it the fifteen remain in
+the bath rather than leaving it.</p>
+<p><strong>The collapsed window's one asymmetry.</strong> The parent's window is bounded on both sides by masses that the corpus does
+not know. The case's is bounded above by $4\mu_{s}$ and below by nothing, so it is the one regime in the category
+whose extent is known up to the single unknown $\mu_{s}$, and unbounded in the direction that matters.</p>
+<h2 id="what-this-changes-for-the-case">What This Changes for the Case</h2>
+<p><strong>The content the case keeps.</strong> A single heavy scalar mode, a single threshold, a single matching correction, and a
+light sector that is exactly massless at the vacuum. That is a simpler decoupling structure than the parent's, and it
+is not a degenerate one: the trace is genuinely heavy and genuinely freezes.</p>
+<p><strong>The content the case loses.</strong> The two-step structure, the window between the thresholds, and the statement that the
+scalar sector disappears at low energy. The case's scalar sector does not disappear; it becomes fifteen massless
+components, which is the statement the thermodynamics article makes about the bath.</p>
+<p><strong>The honest sentence.</strong> "The case decouples in one step, at the trace's mass" — and the second step of the parent's
+sentence is at zero energy, where it states the fifteen's masslessness rather than a decoupling. A corpus that kept
+the two-step sentence would be describing a threshold that no energy can cross.</p>
+<p><strong>What the article does not do.</strong> It does not compute the matching correction's coefficient beyond the order it is
+quoted at, does not give $\mu_{s}$ a value or a sign, and does not claim that the trace's threshold is crossed inside
+the phase. It counts thresholds and identifies the ratio that is undefined.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that the two-step sentence becomes false and that one threshold survives. This article
+states why the second step is not a step — a threshold at zero energy has no region below it — and separates the two
+senses in which a sentence can be exact: about a dichotomy of masses, or about a number. It adds the collapsed
+window, the surviving matching correction, and the explicit statement that $E/\mu_{\Xi}$ is undefined rather than
+infinite.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the deleted scalar mass, set to zero</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the trace mass parameter; the trace's mass-squared is $4\mu_{s}$</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>the energy at which the theory is read</td>
+</tr>
+<tr>
+<td>threshold</td>
+<td>a mass-squared value at which a mode's contribution turns off</td>
+</tr>
+<tr>
+<td>$\lambda_{1}$</td>
+<td>the quartic coupling in the matching correction</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-corner-the-case-already-is.html">The Corner the Case Already Is</a>. The trace-mode ratio at its endpoint.</li>
+<li><a href="nine-marginal-and-one-relevant.html">Nine Marginal and One Relevant</a>. The row count the deletion changes.</li>
+<li><a href="the-solutions-of-the-massless-traceless-case.html">The Solutions of the Massless-Traceless Case</a>. Fifteen at $k^{2}=0$, one at $k^{2}+4\mu_{s}=0$.</li>
+<li><a href="the-thermodynamics-of-the-massless-traceless-case.html">The Thermodynamics of the Massless-Traceless Case</a>. The trace's gap and the fifteen in the bath.</li>
+<li><a href="origin-of-the-model-the-massless-traceless-value.html">Origin of the Model: The Massless-Traceless Value</a>. The finite threshold correction $\lambda_{1}^{2}\mu_{s}^{2}/16\pi^{2}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

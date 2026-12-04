@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner That Restores the Symmetry the Case Exists to Break — Biquaternion Universe</title>
+  <meta name="description" content="The question. The classical limit is the first of the case&#x27;s nine corners. In four categories of the corpus it is where a remainder is printed and a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-that-restores-the-symmetry-the-case-exists-to-break">The Corner That Restores the Symmetry the Case Exists to Break</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-corner-that-restores-the-symmetry-the-case-exists-to-break_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The classical limit $h/2\pi\to0$ is the first of the case's nine corners. In four categories of the
+corpus it is where a remainder is printed and a leading term is assumed. What does it do to a case whose only
+dimensionful parameter is one the loop supplies?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{at } h/2\pi\to0 \text{ the dilatation is exact; the case's only source of scale is that symmetry's anomaly, so the corner deletes the premise and not a correction.}\;}
+$$</p>
+<p><strong>The claim.</strong> With both scalar masses zero, every coefficient that survives in the action is dimensionless:
+$g_{4}$, the four quartic couplings, the two Yukawa numbers. So the classical action is invariant under
+$\Xi(x)\mapsto e^{\omega}\Xi(e^{\omega}x)$, $\xi(x)\mapsto e^{3\omega/2}\xi(e^{\omega}x)$ and
+$A_{\mu}(x)\mapsto e^{\omega}A_{\mu}(e^{\omega}x)$. The case's entire mechanism is the anomaly of that
+transformation, and an anomaly is a loop effect. The corner therefore does not approximate the case's answer; it
+removes the premise on which the answer stands. A remainder on a classical result is a correction. Here there is no
+classical result, because the classical theory is invariant under the very transformation the answer breaks.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$. The deletion is a value and not a limit, a <em>point</em>
+and not a limit, so no statement here carries an error bar in either mass; the point-not-limit rule is the first
+thing the corner has to respect. One loop, leading log, where a loop statement is made at all.</p>
+<p><strong>Position.</strong> First of the classical-corner articles, on the shelf <em>The Effective Theory</em>, in <em>Biquaternion Universe
+Primordial Model Massless-Scalar</em>. Its companion among the ten is
+<a href="nothing-at-tree-level-to-approximate.html">Nothing at Tree Level to Approximate</a>, which is this article's
+consequence read as an inventory of three formulas, and
+<a href="one-point-eight-five-per-cent-of-nothing.html">One Point Eight Five Per Cent of Nothing</a>, which is the same
+statement read on a single number.</p>
+<h2 id="the-limit-and-what-it-restores">The Limit and What It Restores</h2>
+<p><strong>The transformation.</strong> The dilatation is not a symmetry of $\mathrm{SU}(4)$ and no part of the algebra supplies it.
+It is the statement that the action does not care about the unit of length, and it holds exactly when nothing in the
+action carries that unit.</p>
+<p>$$
+\Xi(x)\mapsto e^{\omega}\Xi(e^{\omega}x),\qquad
+\xi(x)\mapsto e^{3\omega/2}\xi(e^{\omega}x),\qquad
+A_{\mu}(x)\mapsto e^{\omega}A_{\mu}(e^{\omega}x).
+$$</p>
+<p><strong>Why the double deletion is what buys it.</strong> Row $4$ is $\mu_{\Xi}^{2}\operatorname{tr}\Xi^{2}$ and row $5$ is
+$\mu_{s}^{2}(\operatorname{tr}\Xi)^{2}$. They are the only rows of operator dimension two, and they are the only two
+rows whose coefficient has non-zero mass dimension. The ledger is $15=10+5\to13=8+5$: two phase parameters go and
+not one doubling number. With them gone the coefficient list is $g_{4}$, $\lambda_{1}$ to $\lambda_{4}$, and the
+three Yukawa numbers — eight, all of them pure.</p>
+<p><strong>What the limit does to the count.</strong> Nothing. A loop is a correction to a coefficient and not a term of the
+display, so $h/2\pi\to0$ leaves nine rows, seven vertex types, eight constants and three blocks exactly where they
+were. The corner is not a truncation of the theory. It is a truncation of the theory's <em>scale dependence</em>, and in
+this case that truncation is total.</p>
+<p><strong>Why exactness is not a small statement.</strong> A limit that sets $h/2\pi$ to zero normally leaves a classical theory
+whose answers the loop then corrects. Here the classical theory answers a different question. It says: the action has
+no preferred amplitude, so there is no such thing as "the" condensate to be corrected, and the symmetry that would
+have to be broken for a scale to appear is intact.</p>
+<h2 id="what-the-corner-deletes-and-why-everything-goes-together">What the Corner Deletes, and Why Everything Goes Together</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>at $h/2\pi\to0$</th>
+<th>the reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the dilatation</td>
+<td>exact</td>
+<td>every surviving coefficient is dimensionless</td>
+</tr>
+<tr>
+<td>the running</td>
+<td>gone</td>
+<td>$b_{0}=34/3$ is a one-loop coefficient</td>
+</tr>
+<tr>
+<td>the anomalous trace</td>
+<td>gone</td>
+<td>it is the beta functions read on a background</td>
+</tr>
+<tr>
+<td>the condensate $\phi_{*}$</td>
+<td>gone</td>
+<td>fixed by $\partial_{\phi}V_{\mathrm{eff}}=0$</td>
+</tr>
+<tr>
+<td>the direction $\hat U_{*}$</td>
+<td>gone</td>
+<td>fixed by minimising $f/A+c-\ln A$</td>
+</tr>
+<tr>
+<td>the sixteen masses</td>
+<td>zero</td>
+<td>curvatures of $V_{\mathrm{eff}}$, not of $V_{0}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The table is one deletion read six ways.</strong> Each entry is a loop object. The classical limit does not make them
+small; it makes them undefined, because there is no classical equation for them to solve. $\phi_{*}$ is not
+"approximately zero" at $h/2\pi\to0$: the equation that determines it does not exist there.</p>
+<p><strong>The mechanism has one moving part.</strong> The case's chain is a classical symmetry, an anomaly that makes the scale
+dependence explicit, and a spontaneous breaking that gives every mass a common origin. The corner removes the first
+link's <em>anomaly</em> and therefore the second and third. What is left is the symmetry, and a symmetry cannot generate a
+scale. That is the whole of the corner's verdict, and it is why the classical limit is the corner that matters most
+in this case and matters least in the parent.</p>
+<p><strong>The comparison worth making.</strong> In the parent the classical limit is a good approximation: the tree already has a
+condensate at $\sqrt{2\mu_{\Xi}}$, a direction and a spectrum, and the loop moves them by a remainder. Here the tree
+has none of the three, and the remainder has nothing to be a remainder of. The corner is the same corner; the theory
+under it is not the same theory.</p>
+<h2 id="what-the-corner-leaves-standing">What the Corner Leaves Standing</h2>
+<p><strong>The guard: the tree theory is not empty.</strong> It is tempting to read "nothing survives" as "there is nothing there".
+That is false, and the case's own inventory is the refutation. The classical theory is a complete, consistent,
+interacting gauge theory. What it lacks is a scale.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>structure</th>
+<th>count</th>
+<th>where it comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge group</td>
+<td>$\mathrm{SU}(4)$</td>
+<td>the algebra, untouched</td>
+</tr>
+<tr>
+<td>non-zero brackets</td>
+<td>eighty</td>
+<td>the algebra, untouched</td>
+</tr>
+<tr>
+<td>rows</td>
+<td>nine</td>
+<td>the two deletions</td>
+</tr>
+<tr>
+<td>vertex types</td>
+<td>seven</td>
+<td>unchanged, because no interaction row moved</td>
+</tr>
+<tr>
+<td>blocks</td>
+<td>three</td>
+<td>the $4\to3$ of the reduction</td>
+</tr>
+<tr>
+<td>doubling numbers</td>
+<td>five</td>
+<td>untouched by a scalar mass</td>
+</tr>
+<tr>
+<td>flat directions through $\Xi=0$</td>
+<td>sixteen</td>
+<td>the quartic is homogeneous of degree four</td>
+</tr>
+<tr>
+<td>coefficients with mass dimension</td>
+<td>none</td>
+<td>the point of the case</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the guard is needed.</strong> A reader who carries "the classical limit destroys the answer" across to "the classical
+theory is trivial" has made the case look like a null theory. It is not: it has a gauge sector, a Yukawa sector, four
+quartic couplings and an eighty-dimensional Lie algebra. Its classical solutions are the plane waves of the sixteen
+components, all at $\omega=\lvert\mathbf k\rvert$. It predicts relations — the tree's $g_{AAAA}=g_{AAA}^{2}$ among
+them — and it predicts no mass.</p>
+<p><strong>The sixteen flat directions are not a valley.</strong> The potential is quartic, so the Hessian at $\Xi=0$ is the zero
+matrix and all sixteen curvatures vanish. Zero curvature at one point is not a family of vacua; it is one vacuum at
+which the potential is flat to second order in every direction. The guard and the spectrum statement are the same
+sentence seen from two sides.</p>
+<p><strong>What the corner therefore is.</strong> It is the corner in which the case's <em>content</em> is exact and its <em>output</em> is absent.
+That combination is unusual enough to be worth the article: most corners approximate an output and leave the content
+alone.</p>
+<h2 id="a-remainder-needs-a-leading-term">A Remainder Needs a Leading Term</h2>
+<p><strong>The shape of a correction.</strong> A correction is a small quantity measured against a large one of the same kind. The
+loop term is small against the tree term because the tree term exists and is order one in the couplings. Remove the
+tree term and the loop term is not small against anything; it is the whole of the effect.</p>
+<p><strong>How the case reads $\alpha_{4}/\pi$.</strong> At $M_{X}$ the number is $1.85\%$ and at $M_{P}$ it is $0.43\%$, quoted
+from the phase's own audit. In four categories that is the distance between a classical answer and a better one. Here
+the classical answer is flat: the tree condensate does not exist, the tree spectrum is degenerate, and the tree
+potential is homogeneous of degree four. The number is unchanged and its role is inverted.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the same number</th>
+<th>compared with</th>
+<th>what a reader should conclude</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a remainder</td>
+<td>a classical term that answers the question</td>
+<td>the loop moves the answer by $1.85\%$</td>
+</tr>
+<tr>
+<td>the whole effect</td>
+<td>no classical term at all</td>
+<td>the mechanism producing the answer is $1.85\%$-sized</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the second row is not rhetoric.</strong> The exponent $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ is built from $A$, and
+$A$ is the same order as the loop term the remainder measures. So the size of the effect and the size of the
+remainder are the same number for a structural reason: both are $A$'s. The article that owns that reading is
+<a href="one-point-eight-five-per-cent-of-nothing.html">One Point Eight Five Per Cent of Nothing</a>; this one only needs the
+fact that the corner has no leading term to correct.</p>
+<p><strong>The reading error, stated once.</strong> "The classical limit of the case is accurate to two per cent" is false, and not
+arithmetically. A two-per-cent-accurate statement of "there is no condensate" is not a statement about the case's
+answer, because the answer is not a perturbation of zero. The correct sentence is that the loop term which produces
+the condensate is two per cent of the couplings' scale.</p>
+<h2 id="a-limit-that-changes-nothing">A Limit That Changes Nothing</h2>
+<p><strong>The trivial case of a limit.</strong> $h/2\pi\to0$ removes loop corrections. In a theory whose answers carry no $h/2\pi$
+already, the limit removes nothing: the map is the identity, and the classical theory <em>is</em> the theory.</p>
+<p><strong>Why that is not a compliment.</strong> A leading term is identified by surviving when the loop is switched off. Here every
+term survives, because there is no loop term to switch off: the tree already holds the whole potential, the whole
+spectrum, the whole algebra. The corner returns the theory unchanged, and then reports that it has no scale.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the limit</th>
+<th>what it removes</th>
+<th>what it returns</th>
+<th>the error bar it owes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>with a classical leading term</td>
+<td>the loop series' tail</td>
+<td>the leading term</td>
+<td>the tail's size</td>
+</tr>
+<tr>
+<td>here</td>
+<td>nothing</td>
+<td>the same theory</td>
+<td>none: nothing was dropped</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The consequence for a reader.</strong> The classical limit of the case is not a coarser version of it; it is the case.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note states the corner's verdict in three numbered claims. This article separates them into the two
+questions they answer — does the formula change, and does the corner still have a subject — and shows that here the
+first answer is yes and the second is no. It fixes the inventory that the guard needs, so that "nothing survives" can
+be checked against nine rows, seven types, eighty brackets and sixteen flat directions rather than asserted, and it
+puts the remainder's two roles in one table so that the identity of the number is visible beside the difference in its
+object.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi$</td>
+<td>the scalar matrix, $\Xi=t\mathbb{1}+\Xi_{0}$, $t=\tfrac14\operatorname{tr}\Xi$</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi},\ \mu_{s}$</td>
+<td>the two scalar masses, both zero here</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>the dilatation parameter, a real number</td>
+</tr>
+<tr>
+<td>$f(\hat U)$</td>
+<td>the quartic evaluated on the direction $\hat U$, $\phi^{2}=\operatorname{tr}\hat U^{2}$</td>
+</tr>
+<tr>
+<td>$A(\hat U)$</td>
+<td>the one-loop coefficient over $64\pi^{2}$</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>the weighted mean of $\ln k_{i}$, $B=Ac$</td>
+</tr>
+<tr>
+<td>$\phi_{*}$</td>
+<td>the generated amplitude, $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$</td>
+</tr>
+<tr>
+<td>$\alpha_{4}$</td>
+<td>$g_{4}^{2}/4\pi=0.0581$ at $M_{X}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="origin-of-the-model-the-massless-scalar-value.html">Origin of the Model: The Massless-Scalar Value</a>. The two deletions, the ledger, the dilatation and the anomaly.</li>
+<li><a href="nothing-at-tree-level-to-approximate.html">Nothing at Tree Level to Approximate</a>. The same verdict as an inventory of three formulas.</li>
+<li><a href="one-point-eight-five-per-cent-of-nothing.html">One Point Eight Five Per Cent of Nothing</a>. The same verdict read on $\alpha_{4}/\pi$.</li>
+<li><a href="the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case</a>. The coefficient, the selection rule and the generated spectrum.</li>
+<li><a href="the-one-error-bar-the-phase-cannot-own.html">The One Error Bar the Phase Cannot Own</a>. Where the $1.85\%$ comes from and whose it is.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

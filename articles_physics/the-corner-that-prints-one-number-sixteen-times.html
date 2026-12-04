@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner That Prints One Number Sixteen Times — Biquaternion Universe</title>
+  <meta name="description" content="The question. The short-wavelength corner is built on the adiabatic ratio — not the sign of spin–velocity locking — with. In the parent the sixteen…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-that-prints-one-number-sixteen-times">The Corner That Prints One Number Sixteen Times</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-corner-that-prints-one-number-sixteen-times_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The short-wavelength corner is built on the adiabatic ratio $\varepsilon=\bar\lambda_{C}/\lambda$ —
+not the sign $\varepsilon=\pm1$ of spin–velocity locking — with $\bar\lambda_{C}=\hbar/2\pi mc$. In the parent the
+sixteen scalars split into two masses, so the corner prints two numbers. What does it print when all sixteen share
+the mass $\mu_{\Xi}$?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\hbar/2\pi\mu_{\Xi}c,\ \text{so }\varepsilon=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
+$$</p>
+<p><strong>The claim.</strong> The deletion does not remove the corner's subject. Every one of the sixteen components keeps a
+mass, a Compton wavelength and a rest frame. What changes is the <em>output</em>: the corner's two-valued function of
+the component becomes a constant. In the parent the sixteen divided into fifteen at $\mu_{\Xi}$ and one at
+$\mu_{\Xi}+4\mu_{s}$, so the corner printed two numbers and its identity held twice. Here it prints one number
+sixteen times. The deletion is visible as a collapse of a dispersion, not as an absence — and that is the only
+way a corner can be affected while keeping its subject.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{s}=0$ and $\mu_{\Xi}&gt;0$. The tree spectrum is sixteen at
+$\mu_{\Xi}$; the case is a value and not a limit, so no number here carries a $\mu_{s}$ error bar. The corner is
+applied at tree; the one-loop split is cited as the small correction it is, not as a second tree value.</p>
+<p><strong>Position.</strong> The short-wavelength article, on the shelf <em>The Solutions</em>, in <em>Biquaternion Universe Primordial
+Model Degenerate-Scalar</em>. Its companion is <em>The Parameter the Answer Splits</em>, the other corner whose parameter is
+a number about a mass in this category, and its parent is the phase's <em>Epsilon Is One Over Gamma Beta</em>.</p>
+<h2 id="the-parameter-and-the-other-math12">The Parameter, and the Other $\varepsilon$</h2>
+<p><strong>The parameter.</strong> The corner keeps one fast phase and one slowly varying amplitude and discards everything off
+the extremal path. Its small parameter is the ratio of the field's own length to the wavelength of the
+amplitude's variation,</p>
+<p>$$
+\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\lambda}.
+$$</p>
+<p>Small $\varepsilon$ means many Compton wavelengths fit inside one wavelength of variation, and that is what makes
+the adiabatic expansion converge.</p>
+<p><strong>The other $\varepsilon$, named so it is not confused.</strong> In this corpus $\varepsilon$ carries a second meaning.
+<em>Spin–Velocity Locking on the Degenerate Sector</em> writes $\varepsilon=\Xi_{t}/(\varrho e^{i\theta_{\mathrm{pha}}})$,
+a scalar part relative to a modulus, and on the words it is a sign $\varepsilon=\pm1$. That object is a sign on a
+biquaternionic word and has nothing to do with an adiabatic ratio. Every $\varepsilon$ in this article is
+$\bar\lambda_{C}/\lambda$. A reader who greps this category for the symbol will find both, and the two must not be
+identified.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>where it lives</th>
+<th>what it is</th>
+<th>range</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varepsilon=\bar\lambda_{C}/\lambda$</td>
+<td>this article, the short-wavelength corner</td>
+<td>an adiabatic length ratio</td>
+<td>small</td>
+</tr>
+<tr>
+<td>$\varepsilon=\Xi_{t}/(\varrho e^{i\theta_{\mathrm{pha}}})$</td>
+<td>spin–velocity locking</td>
+<td>a scalar part relative to a modulus</td>
+<td>$\pm1$ on a word</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the collision matters.</strong> The two symbols share a letter and a category, and nothing else. One is a
+dimensionless ratio built from a mass and a wavelength; the other is a sign that labels a sheet of a word. A
+sentence that substituted one for the other would be dimensionally meaningless, which is the only protection
+the reader has.</p>
+<h2 id="what-the-parent-printed">What the Parent Printed</h2>
+<p><strong>The parent's two masses.</strong> At $\mu_{s}\neq0$ the quadratic form is
+$\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}(\operatorname{tr}\Xi)^{2}$. Its eigenvalues are $\mu_{\Xi}$ on the
+fifteen traceless directions and $\mu_{\Xi}+4\mu_{s}$ on the trace, the four being $\operatorname{tr}\mathbb 1$.</p>
+<p><strong>The parent's two lengths.</strong> A mass gives a Compton wavelength, so the parent's corner has two:</p>
+<p>$$
+\bar\lambda_{C}^{(15)}=\frac{\hbar}{2\pi\mu_{\Xi}c},
+\qquad
+\bar\lambda_{C}^{(1)}=\frac{\hbar}{2\pi(\mu_{\Xi}+4\mu_{s})c}.
+$$</p>
+<p>The fifteen share the first, the trace has the second. The corner's output is therefore a function on the
+sixteen with two values, and the function's two values are the corner's two numbers.</p>
+<p><strong>The parent's two identities.</strong> On each block the identity $\varepsilon=\bar\lambda_{C}/\lambda=mc/p=1/(\gamma\beta)$
+holds, with the block's own $m$. So the corner prints the identity twice, once per mass, and the ratio between
+the two printings is the parent's mass ratio.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>multiplicity</th>
+<th>mass</th>
+<th>Compton wavelength</th>
+<th>the corner's output</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>traceless</td>
+<td>$15$</td>
+<td>$\mu_{\Xi}$</td>
+<td>$\hbar/2\pi\mu_{\Xi}c$</td>
+<td>one number</td>
+</tr>
+<tr>
+<td>trace</td>
+<td>$1$</td>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+<td>$\hbar/2\pi(\mu_{\Xi}+4\mu_{s})c$</td>
+<td>a second number</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the parent's corner was for.</strong> The two numbers are not decoration. Their ratio is
+$(\mu_{\Xi}+4\mu_{s})/\mu_{\Xi}$, which is the deformation parameter read through a length, and the corner is one
+of the places the corpus reads the split without going through the potential.</p>
+<h2 id="one-number-sixteen-times">One Number Sixteen Times</h2>
+<p><strong>The case's mass.</strong> The case's tree quadratic form is $\mu_{\Xi}\operatorname{tr}\Xi^{2}$, a multiple of the
+identity on the sixteen. Every component has $m^{2}=\mu_{\Xi}$, so every component has the same Compton
+wavelength.</p>
+<p><strong>The case's output.</strong> The corner's function on the sixteen is constant:</p>
+<p>$$
+\varepsilon_{a}=\frac{\hbar}{2\pi\mu_{\Xi}c\lambda}\quad\text{for every }a=1,\dots,16.
+$$</p>
+<p>It prints one number sixteen times. The number is not zero and it is not undefined; it is the parent's
+fifteen-block number, now the number for all sixteen.</p>
+<p><strong>The comparison in one table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>distinct masses among the sixteen</td>
+<td>two</td>
+<td>one</td>
+</tr>
+<tr>
+<td>distinct Compton wavelengths</td>
+<td>two</td>
+<td>one</td>
+</tr>
+<tr>
+<td>times the corner prints its number</td>
+<td>twice</td>
+<td>sixteen times</td>
+</tr>
+<tr>
+<td>times the identity $\varepsilon=1/(\gamma\beta)$ holds</td>
+<td>twice</td>
+<td>sixteen times</td>
+</tr>
+<tr>
+<td>what the output is a function of</td>
+<td>the block</td>
+<td>nothing: it is a constant</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why "sixteen times" is the right description and not "once".</strong> The corner is a statement about components. It
+assigns a number to each of the sixteen, and the assignment happens to take the same value sixteen times. A
+reader who says the corner "prints one number" has lost the multiplicity, which is the only thing that changed:
+the parent's function was two-to-one on the blocks and the case's is sixteen-to-one on the components.</p>
+<h2 id="a-collapse-not-an-absence">A Collapse, Not an Absence</h2>
+<p><strong>What did not happen.</strong> No component lost its mass. No Compton wavelength diverged. No rest frame disappeared.
+The corner's subject — a massive scalar with an intrinsic length — is present sixteen times over, and it is
+present in exactly the form the parent gave it.</p>
+<p><strong>What did happen.</strong> A two-valued dispersion collapsed to a constant. The corner's output is a function of the
+component, and the function's image fell from two points to one. That is a change in the <em>structure</em> of the
+output, not in its availability.</p>
+<p><strong>Why the distinction is the article.</strong> The sibling case, the massless-traceless one, has a corner that loses
+its subject: fifteen components have no mass, so the numerator diverges and the corner survives on the trace
+alone. This case is the opposite. Nothing is missing, and the corner is maximally uninformative in a different
+way: it says the same thing sixteen times.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>failure mode</th>
+<th>what it looks like</th>
+<th>which case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parameter is undefined</td>
+<td>$\bar\lambda_{C}$ diverges, no rest frame</td>
+<td>massless-traceless</td>
+</tr>
+<tr>
+<td>the parameter is a constant</td>
+<td>one value, printed sixteen times</td>
+<td>this case</td>
+</tr>
+<tr>
+<td>the parameter takes two values</td>
+<td>two numbers, one per block</td>
+<td>the parent</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The guard.</strong> It would be wrong to say the corner is unaffected. It is affected in the one way a corner can be
+affected without losing its subject: its output collapses. A corner that printed a constant and a corner that
+printed nothing are different, and this article's subject is the first.</p>
+<h2 id="what-the-corner-still-measures">What the Corner Still Measures</h2>
+<p><strong>The identity.</strong> On every component, $\varepsilon=\bar\lambda_{C}/\lambda=mc/p=1/(\gamma\beta)$ holds. The
+identity is not weakened by the degeneracy: it is the same identity, evaluated at the same mass, sixteen times.
+So the corner still ties the adiabatic expansion to a velocity statement, and it still prints another corner's
+number.</p>
+<p><strong>The length.</strong> The Compton wavelength $\hbar/2\pi\mu_{\Xi}c$ is a real length at $M_{\mathrm{VR}}$, and it is
+the unique tree length the scalar sector has here. In the parent the trace had a second, shorter length; the case
+has one length for the whole sector.</p>
+<p><strong>What the corner cannot distinguish.</strong> It cannot tell the fifteen from the trace. Two components in different
+$\mathrm{U}(4)$ representations, one in the $\mathbf{15}$ and one in the $\mathbf{1}$, print the same number. So
+the corner is blind to the representation split, exactly as it is blind to any structure that does not enter the
+mass.</p>
+<p><strong>What that blindness is worth.</strong> It is the corner's honest limitation and also its clean statement: at tree the
+mass does not know about the representation, because the deletion left one quadratic form. The loop knows, and
+the loop's split is what would restore a two-valued output. But the loop's split is of relative order $10^{-3}$,
+so even at one loop the corner's output is very nearly constant.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that the corner's output collapses from a two-valued function to a constant and that
+nothing is absent. This article makes the collapse a counted object — two printings become sixteen — separates
+the two meanings of $\varepsilon$ in this category at first use, and places the case between the parent's
+two-valued output and the massless-traceless case's undefined one. It also states what the corner cannot see: the
+representation split, because the mass does not carry it.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varepsilon$</td>
+<td>$\bar\lambda_{C}/\lambda$, the adiabatic ratio (not the sign of spin–velocity locking)</td>
+</tr>
+<tr>
+<td>$\bar\lambda_{C}$</td>
+<td>$\hbar/2\pi mc$, the reduced Compton wavelength</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>the wavelength of the amplitude's variation</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the surviving scalar mass, sixteen times</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the deleted trace mass, zero here</td>
+</tr>
+<tr>
+<td>$\beta$, $\gamma$</td>
+<td>$v/c$ and $1/\sqrt{1-\beta^{2}}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-solutions-of-the-degenerate-scalar-case.html">The Solutions of the Degenerate-Scalar Case</a>. Sixteen modes at $\mu_{\Xi}$ and the deformation toward $\mathbf{15}\oplus\mathbf{1}$.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. The one-loop split that would restore a second number.</li>
+<li><a href="../articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html">Epsilon Is One Over Gamma Beta</a>. The identity the corner prints, and the corner that owns it.</li>
+<li><a href="spin-velocity-locking-on-the-degenerate-sector.html">Spin–Velocity Locking on the Degenerate Sector</a>. The other $\varepsilon$, the sign on a word.</li>
+<li><a href="the-corner-that-lost-its-length.html">The Corner That Lost Its Length</a>. The massless-traceless case, where the parameter is undefined rather than constant.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner the Case Already Is — Biquaternion Universe</title>
+  <meta name="description" content="The question. The trace-mode corner is a limit in the mass ratio. What is a corner whose parameter is identically zero?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-the-case-already-is">The Corner the Case Already Is</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-corner-the-case-already-is_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The trace-mode corner is a limit in the mass ratio $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$. What is a
+corner whose parameter is identically zero?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s}}\equiv0\ \text{at }\mu_{\Xi}=0:\ \text{the corner's endpoint and the case coincide, so the Born–Oppenheimer split it names is exact rather than approximate.}\;}
+$$</p>
+<p><strong>The claim.</strong> The ratio's two ends are the case, at zero, and the degenerate-scalar case, at one. With
+$\mu_{\Xi}=0$ the corner's parameter is not small: it is zero identically, for every value of $\mu_{s}$ and at every
+scale. So the endpoint of the limit is the case itself, and the corner stops being an approximation. What it names is
+a Born–Oppenheimer split: freeze one direction of the scalar matrix and let the other fifteen fluctuate. Here the
+frozen direction has mass $4\mu_{s}$ and the fifteen have none, so the split is total and the adiabatic expansion
+terminates at its zeroth order. The corner becomes an identity, and the category has no reason ever to cite it.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, at tree level for the split and at one loop for the
+mixing that qualifies it. No value or sign for $\mu_{s}$ is used or invented.</p>
+<p><strong>Position.</strong> The trace-mode article, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe Primordial Model
+Massless-Traceless</em>. Its companion is <a href="two-thresholds-become-one.html">Two Thresholds Become One</a>, which reads the
+same two masses as thresholds rather than as a ratio, and <a href="the-limit-with-no-small-parameter-at-the-vacuum.html">The Limit With No Small Parameter at the Vacuum</a>,
+the other corner whose parameter degenerates at the case.</p>
+<h2 id="the-parameter">The Parameter</h2>
+<p><strong>The ratio.</strong> $\rho=\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$. In the parent it is the phase's only internal mass ratio and
+the only place a hierarchy can be stated above $M_{\mathrm{VR}}$ without a measured value. Its two ends are
+$\rho=0$, where the fifteen are massless and the trace is heavy, and $\rho=1$, where $\mu_{s}=0$ and all sixteen sit
+at one mass.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\rho$</th>
+<th>the masses</th>
+<th>which case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>fifteen at $0$, trace at $4\mu_{s}$</td>
+<td>this case</td>
+</tr>
+<tr>
+<td>between</td>
+<td>fifteen light, trace heavier</td>
+<td>the parent, for $\mu_{s}&gt;0$</td>
+</tr>
+<tr>
+<td>$1$</td>
+<td>sixteen at one mass</td>
+<td>the degenerate-scalar case</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The case is the endpoint.</strong> Setting $\mu_{\Xi}=0$ sends $\rho$ to zero for every $\mu_{s}\neq0$, so the case does
+not approach the endpoint: it is the endpoint. The ratio is not a small parameter to be expanded in, because there is
+no expansion: it is zero, and every power of it beyond the zeroth vanishes identically.</p>
+<p><strong>What "identically" excludes.</strong> A small ratio would license an expansion with a remainder of order $\rho$. A ratio
+that is zero identically licenses the expansion and kills every remainder term. That is a stronger statement than
+"the correction is small", and it is the statement the corner makes here.</p>
+<h2 id="what-the-corner-names">What the Corner Names</h2>
+<p><strong>The Born–Oppenheimer split.</strong> Freeze one direction of the matrix at its minimum, let the other fifteen fluctuate,
+and treat the frozen direction as a background for the light ones. The approximation is adiabatic: the light fields
+adjust to the heavy one faster than the heavy one moves.</p>
+<p><strong>In the parent.</strong> The split is an approximation. The heavy direction is the trace, the light ones are the fifteen,
+and the error is a power of $\rho$: the heavy direction's motion induces transitions among the light states, and the
+ratio of the light mass to the heavy mass controls them.</p>
+<p><strong>In the case.</strong> The heavy direction is still the trace, at $4\mu_{s}$. The light ones are the fifteen, at zero. The
+ratio of the light mass to the heavy mass is zero, so the adiabatic expansion's first correction vanishes and the
+zeroth-order description is exact.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the frozen direction</td>
+<td>the trace</td>
+<td>the trace</td>
+</tr>
+<tr>
+<td>its mass</td>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+<td>$4\mu_{s}$</td>
+</tr>
+<tr>
+<td>the fluctuating directions</td>
+<td>fifteen</td>
+<td>fifteen</td>
+</tr>
+<tr>
+<td>their mass</td>
+<td>$\mu_{\Xi}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the expansion parameter</td>
+<td>$\rho$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>the status of the split</td>
+<td>approximate</td>
+<td>exact</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the two sectors are separate at tree level.</strong> The trace and the fifteen do not mix at tree level because
+$\operatorname{tr}\Xi_{0}=0$: the trace is orthogonal to the traceless part by construction. That orthogonality is
+what makes the frozen direction a direction at all, and it is present in both the parent and the case.</p>
+<h2 id="why-the-split-is-total">Why the Split Is Total</h2>
+<p><strong>The mass ratio is zero, not small.</strong> An adiabatic approximation's error is controlled by the ratio of the slow
+mode's frequency to the fast mode's. Here the slow mode has mass $4\mu_{s}$ and the fast modes have mass zero, so the
+ratio is zero and the first correction is absent. The split is not "good"; it terminates.</p>
+<p><strong>What the fifteen do.</strong> They are massless at $\Xi=0$, so their fluctuations cost no energy at quadratic order. The
+trace's fluctuations cost $4\mu_{s}$ per unit amplitude squared. A background of the trace therefore cannot be
+excited by the fifteen at tree level, and the fifteen cannot be excited by the trace except through the interaction.</p>
+<p><strong>The interaction that survives.</strong> The two sectors couple through $\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi_{0}^{2}$,
+a four-point coupling, and through the loop. So the split is exact as a statement about the quadratic operators and
+not as a statement that the sectors never talk. That distinction is the article's guard: the split's <strong>exactness</strong> is
+the vanishing of the adiabatic correction, not the absence of interactions.</p>
+<p><strong>The one-loop qualification.</strong> The trace, integrated out at its threshold, shifts the fifteen's masses by a finite
+amount of order $\lambda_{1}^{2}\mu_{s}^{2}/16\pi^{2}$. That is a loop effect and it is not zero. So "the fifteen are
+massless" is exact at tree level at $\Xi=0$ and approximate once the trace is integrated out, exactly as the origin
+article states. The split remains exact; the masslessness it uses is the tree statement.</p>
+<h2 id="what-the-trace-does-while-frozen">What the Trace Does While Frozen</h2>
+<p><strong>It is not inert.</strong> A frozen direction still has a value, still has fluctuations that are integrated out, and still
+contributes to the effective potential of the light fields. "Freeze one direction" is shorthand for "integrate it out
+at its own mass", and the case's trace is integrated out at $4\mu_{s}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>what the frozen direction does</th>
+<th>in the parent</th>
+<th>in this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sets a value</td>
+<td>yes, if its potential has a minimum</td>
+<td>yes, if the trace's potential has one</td>
+</tr>
+<tr>
+<td>contributes fluctuations</td>
+<td>yes, at $\mu_{\Xi}+4\mu_{s}$</td>
+<td>yes, at $4\mu_{s}$</td>
+</tr>
+<tr>
+<td>shifts the light masses</td>
+<td>at one loop</td>
+<td>at one loop</td>
+</tr>
+<tr>
+<td>mixes with the light sector at tree level</td>
+<td>no: $\operatorname{tr}\Xi_{0}=0$</td>
+<td>no: $\operatorname{tr}\Xi_{0}=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the split needs, and does not need.</strong> It needs only that the trace's fluctuations are heavier than the
+fifteen's. That is true at every value of the trace and for either sign of $\mu_{s}$, because the fifteen's mass is
+zero and the trace's is not. It does not need a value for the trace's own condensate, which the corpus does not
+supply because it does not fix the sign of $\mu_{s}$.</p>
+<p><strong>Why the sign of $\mu_{s}$ does not matter here.</strong> A negative $\mu_{s}$ would give the trace a potential unbounded
+below at tree level, which is a statement about the trace's own stability and not about the split. The split's
+content is the mass ratio, and the ratio is zero for either sign.</p>
+<p><strong>The loop's transmission.</strong> The trace's fluctuations shift the fifteen's masses by
+$\lambda_{1}^{2}\mu_{s}^{2}/16\pi^{2}$, and that number is the entire communication between the two sectors at one
+loop. It is small, finite and exact, and it is what the split's "exact" does not cover: the split says the adiabatic
+series terminates, not that the sectors are decoupled.</p>
+<p><strong>Why this is the cleanest case of the split in the corpus.</strong> A Born–Oppenheimer split with a gapless fast sector
+normally fails: the light fields have no gap, so the heavy field's slow motion can excite them at arbitrarily low
+energy. Here the light fields are gapless and the heavy field is static in the adiabatic sense, so the failure mode is
+absent by construction. The split is exact for a reason that a gapped fast sector would not provide.</p>
+<h2 id="exact-is-not-trivial">Exact Is Not Trivial</h2>
+<p><strong>The guard.</strong> It would be easy to say the split is trivial because the heavy direction is infinitely heavy. That is
+the wrong word. A trivial split would be a theory with one field: no frozen direction, no light directions, nothing
+to separate. This case has two sectors, an orthogonality that keeps them separate at quadratic order, a four-point
+coupling between them, and a loop that transmits a mass. What is exact is the <strong>adiabatic expansion</strong>, not the
+structure.</p>
+<p><strong>Three statements, three strengths.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>strength</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the trace and the fifteen are orthogonal at tree level</td>
+<td>exact</td>
+<td>$\operatorname{tr}\Xi_{0}=0$</td>
+</tr>
+<tr>
+<td>the fifteen are massless at $\Xi=0$</td>
+<td>exact at tree, approximate after the trace is integrated out</td>
+<td>$\lambda_{1}^{2}\mu_{s}^{2}/16\pi^{2}$</td>
+</tr>
+<tr>
+<td>the Born–Oppenheimer expansion terminates</td>
+<td>exact</td>
+<td>the light-to-heavy mass ratio is zero</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the middle row matters.</strong> The split's exactness rests on the fifteen having no mass at the vacuum. If their
+mass were nonzero, the ratio would be nonzero and the expansion would have a first correction. So the corner's
+exactness is a consequence of the deletion, and it is one of the few places where the deletion makes an approximation
+exact rather than merely removing a term.</p>
+<p><strong>The corner's error, stated.</strong> The corner owes no error in $\rho$, because $\rho=0$. It inherits the loop's error
+through the masslessness it uses, and that error is the trace's threshold correction. So the corner is exact in its
+own parameter and approximate in the fifteen's mass, which is a precise and slightly unusual ledger.</p>
+<h2 id="why-the-category-never-cites-it">Why the Category Never Cites It</h2>
+<p><strong>A corner that is the identity adds nothing.</strong> In the parent the trace-mode corner does work: it states the only
+internal hierarchy, it is the one place a ratio can be named without a measurement, and it organizes the two-step
+decoupling. Here all three jobs are done by other statements, or are vacuous.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the corner's job in the parent</th>
+<th>what happens here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>states the only internal mass ratio</td>
+<td>the ratio is $0$, a number with no parameter in it</td>
+</tr>
+<tr>
+<td>states a hierarchy without a measurement</td>
+<td>the hierarchy is infinite and is not a parameter</td>
+</tr>
+<tr>
+<td>organizes the two-step decoupling</td>
+<td>there is one threshold, and it is the other article's</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What replaces it.</strong> The statement "the trace is heavy and the fifteen are massless" is a spectrum statement, and
+it belongs to the solutions article. The statement "one threshold" belongs to the decoupling article. The statement
+"the fifteen are radiation-like and the trace is Boltzmann-suppressed" belongs to the thermodynamics article. The
+corner's content is distributed among three articles that state it better.</p>
+<p><strong>Why it is still worth an article.</strong> Because a reader who finds the corner in the parent's list will look for it
+here, and the honest answer is that it has become the case. Saying so once, with the reason, is cheaper than leaving
+the reader to conclude that the corner was forgotten.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that the corner's parameter is identically its endpoint and that the split becomes an
+identity. This article states the three strengths separately — orthogonality, tree masslessness, termination of the
+adiabatic expansion — so that "exact" is not confused with "trivial", and it gives the corner's unusual ledger: no
+error in its own parameter, the trace's threshold correction in the mass it uses. It adds the table of the corner's
+three parent jobs and where each goes.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\rho$</td>
+<td>$\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$, the trace-mode ratio</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>the deleted scalar mass; the trace mass parameter</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>the traceless part of the scalar, $\operatorname{tr}\Xi_{0}=0$</td>
+</tr>
+<tr>
+<td>$4\mu_{s}$</td>
+<td>the trace's mass-squared at $\Xi=0$</td>
+</tr>
+<tr>
+<td>$\lambda_{1}$, $\lambda_{3}$</td>
+<td>the quartic couplings of the fifteen and of the mixing</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="two-thresholds-become-one.html">Two Thresholds Become One</a>. The same two masses read as thresholds.</li>
+<li><a href="the-limit-with-no-small-parameter-at-the-vacuum.html">The Limit With No Small Parameter at the Vacuum</a>. The other corner that degenerates at the case.</li>
+<li><a href="the-solutions-of-the-massless-traceless-case.html">The Solutions of the Massless-Traceless Case</a>. The spectrum the split separates.</li>
+<li><a href="the-thermodynamics-of-the-massless-traceless-case.html">The Thermodynamics of the Massless-Traceless Case</a>. The two baths and the mixing coupling.</li>
+<li><a href="origin-of-the-model-the-massless-traceless-value.html">Origin of the Model: The Massless-Traceless Value</a>. The threshold correction that qualifies the fifteen's masslessness.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

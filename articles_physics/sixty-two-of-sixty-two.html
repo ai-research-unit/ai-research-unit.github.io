@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sixty-Two of Sixty-Two — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent counts forty-six of its sixty-two real components massless and refuses on that count. The case deletes both scalar masses. How…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="sixty-two-of-sixty-two">Sixty-Two of Sixty-Two</h1>
+<p>----&gt; <a href="../articles_physics_simplified/sixty-two-of-sixty-two_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent counts forty-six of its sixty-two real components massless and refuses $v/c\to0$ on that
+count. The case deletes both scalar masses. How many components are massless now, and what happens to the refusal?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;62=\underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2}_{\text{Weyl}}+\underbrace{16}_{\text{scalars}}\ \text{ massless of }62;\ \text{no massive component remains.}\;}
+$$</p>
+<p><strong>The claim.</strong> The parent's forty-six is thirty connection states and sixteen Weyl states; the sixteen scalars carry
+$\mu_{\Xi}$ and can be slowed, which is why the parent's refusal needs a consistency condition. At
+$\mu_{\Xi}=\mu_{s}=0$ the sixteen are massless too, so all sixty-two real components are massless and there is no
+massive component at all. The $v/c\to0$ corner on a population therefore loses its last subject along with the
+fifteen — stronger than the massless-traceless case's sixty-one of sixty-two, where the trace at $4\mu_{s}$ survived
+and the refusal still had one component to argue about.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, at $T$ inside the phase. The count is checked against
+the thermodynamics article's species table, which is the authority. The case is a point and not a limit, so the two
+zeroes are values and the count carries no error bar.</p>
+<p><strong>Position.</strong> The counting article, on the shelf <em>Neighbouring Objects</em>, in <em>Biquaternion Universe Primordial Model
+Massless-Scalar</em>. It is the partner of the parent's
+<a href="forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html">Forty-Six of Sixty-Two</a>, of the sibling's
+<a href="sixty-one-of-sixty-two.html">Sixty-One of Sixty-Two</a>, and of
+<a href="the-thermodynamics-of-the-massless-scalar-case.html">The Thermodynamics of the Massless-Scalar Case</a>, whose species
+table it counts.</p>
+<h2 id="the-parents-count">The Parent's Count</h2>
+<p><strong>The ledger.</strong> Thirty connection states, sixteen Weyl states, sixteen scalars. The first two groups are massless for
+two different reasons — gauge invariance and the choice of vanishing Yukawa mass at $\Xi=0$ — and the third is massive
+fifteen times at $\mu_{\Xi}$ and once at $\mu_{\Xi}+4\mu_{s}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>states</th>
+<th>mass</th>
+<th>massless states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$15\times2=30$</td>
+<td>$0$ by gauge invariance</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$8\times2=16$</td>
+<td>$0$ by choice</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>scalars</td>
+<td>$16$</td>
+<td>$\mu_{\Xi}$ fifteen times, $\mu_{\Xi}+4\mu_{s}$ once</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$62$</td>
+<td>—</td>
+<td>$46$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why two per connection and two per Weyl field.</strong> A massless vector in four dimensions has two polarisations, and a
+Weyl field has two helicities. The scalar is counted once per real component, sixteen. The count is the one the
+thermal weight uses, and it is the one the rest of the article runs on.</p>
+<p><strong>What the parent's refusal rests on.</strong> A massless population moves at $c$ at every temperature, with no rest frame and
+no $\sqrt{T/m}$ to expand in. Forty-six of sixty-two cannot be slowed. But sixteen can, so the refusal is not
+unconditional: it needs the statement that the sixteen are kinematically inaccessible, and the parent supplies it as
+$T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_{\Xi}$, an inequality that points the wrong way for slowing.</p>
+<h2 id="the-cases-count">The Case's Count</h2>
+<p><strong>The ledger.</strong> Both masses are gone, so the third row is massless too.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>states</th>
+<th>mass</th>
+<th>massless states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$15\times2=30$</td>
+<td>$0$</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$8\times2=16$</td>
+<td>$0$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>scalars</td>
+<td>$16\times1=16$</td>
+<td>$0$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$62$</td>
+<td>—</td>
+<td>$62$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The arithmetic checked against the species table.</strong> The thermodynamics article lists thirty connection
+polarisations, sixteen scalars and sixteen fermion states, with the scalars at zero mass at tree level. The same table
+gives $g_{*}=30+16+\tfrac78\cdot16=60$. The two numbers, $62$ and $60$, count different things: $62$ is real
+components, and $60$ is the thermal weight, in which each fermion state enters with $\tfrac78$. So $46$ bosonic
+components plus $14$ weighted fermionic ones is $60$, and $46+16=62$ is the component count. Neither number is an
+erratum, and the difference between them is exactly the fermion weight.</p>
+<p><strong>What the count does not depend on.</strong> Any constant's value. It depends on the census — fifteen connections, eight
+Weyl, sixteen scalars — and on the two deletions, and on nothing else. That is why the article can be exact while the
+case's dynamics is not.</p>
+<p><strong>Why sixty-two of sixty-two is not a tautology.</strong> It would be if every component were massless by construction. It is
+not: the sixteen scalars are massless only because two coefficients were set to zero, and in the parent they are not.
+The sentence is a statement about what the deletion did, and its content is the difference from forty-six and from
+sixty-one.</p>
+<h2 id="three-refusals-each-stronger">Three Refusals, Each Stronger</h2>
+<p><strong>The parent's three refusals.</strong> The non-relativistic corner on a population is refused on three grounds: composition
+(most components have no rest frame), temperature (the bath is too hot for the massive ones to be slow), and the
+equation of state (the fluid is radiation-like). The parent's note lists them and the parent's article argues each.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>refusal</th>
+<th>the parent</th>
+<th>massless-traceless</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>composition</td>
+<td>$46/62$ massless</td>
+<td>$61/62$ massless</td>
+<td>$62/62$ massless</td>
+</tr>
+<tr>
+<td>temperature</td>
+<td>$T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_{\Xi}$, a consistency condition</td>
+<td>$T/\mu_{\Xi}$ undefined</td>
+<td>$\mu_{\Xi}/T=0$ at every $T$: nothing to compare</td>
+</tr>
+<tr>
+<td>equation of state</td>
+<td>$w=\tfrac13$, a quarter of the content massive</td>
+<td>$w=\tfrac13$, $\tfrac1{62}$ massive and suppressed</td>
+<td>$w=\tfrac13$ exactly, nothing massive</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Composition has nothing left.</strong> In the parent a quarter of the content had a rest frame; in the sibling one
+component did; here none does. The refusal does not need the temperature argument at all, because there is no
+component for the temperature to make slow.</p>
+<p><strong>Temperature has no mass to compare to.</strong> The parent's condition $T\gtrsim\mu_{\Xi}$ is a comparison; here the
+right-hand side is zero, so the comparison holds at every temperature and constrains nothing. That is the
+high-temperature corner's vacuity, read as a statement about the non-relativistic refusal: the refusal is stronger
+because its second argument is empty as well as its first.</p>
+<p><strong>The equation of state is exactly radiation.</strong> $w=\tfrac13$ at every temperature above the condensation, with no
+Boltzmann-suppressed spectator and no crossover. In the parent the quarter of the content that was massive gave the
+equation of state something to depart from; in the sibling the single trace did, at the $\tfrac1{62}$ level. Here
+there is nothing, and the departure is not small — it is absent.</p>
+<p><strong>The direction of the change.</strong> All three refusals strengthen, and none weakens. That is worth saying explicitly,
+because a deletion that removes a mass could plausibly have made the non-relativistic corner <em>available</em> — one fewer
+obstacle — and it does the opposite: it removes the subject the corner would have had.</p>
+<h2 id="why-the-count-and-the-bath-are-different-numbers">Why the Count and the Bath Are Different Numbers</h2>
+<p><strong>The question a reader will ask.</strong> If every component is massless, why is $g_{*}$ sixty and not sixty-two?</p>
+<p><strong>The answer.</strong> $g_{*}$ weights species by their contribution to the energy density, and a fermion state contributes
+$\tfrac78$ of a boson state's. The component count is unweighted. So $30+16+\tfrac78\cdot16=60$ counts weighted
+degrees of freedom and $30+16+16=62$ counts components. The sixteen fermion states appear as sixteen in one and as
+fourteen in the other.</p>
+<p><strong>Why the discrepancy is a check rather than a problem.</strong> A reader who expects the two numbers to agree has conflated
+two counts; a reader who notices they differ by exactly the fermion weight has checked both tables against each other.
+The article's arithmetic therefore verifies the thermodynamics article's species table rather than merely quoting it.</p>
+<p><strong>What $g_{*}$ would have been if the scalars were massive.</strong> The same $60$ above their mass. A heavy species still
+counts in $g_{*}$ above its mass, so $g_{*}$ does not distinguish the case from its parent; what distinguishes them is
+where the count stops, and here it never stops at tree level. That is the sense in which sixty-two of sixty-two and
+$g_{*}=60$ are consistent and say different things.</p>
+<h2 id="where-the-refusal-comes-back">Where the Refusal Comes Back</h2>
+<p><strong>Below the restructuring scale.</strong> The refusal is a statement about the phase, above $M_{\mathrm{VR}}$, and it is
+silent below it. There the content is different — massive fermions and a condensate — and the non-relativistic limit
+exists for the reasons it exists in the Standard Model. So the case's sixty-two of sixty-two is not a claim that the
+corpus has no non-relativistic limit anywhere; it is a claim about the phase's content, and the phase is where the two
+scalar masses are zero.</p>
+<p><strong>Why the boundary matters for the count.</strong> The count uses the census — fifteen connections, eight Weyl, sixteen
+scalars — which is exact above $M_{\mathrm{VR}}$ and only there. A reader who carries $62$ across the restructuring
+scale has carried a count across a change of content, which is the one move the category forbids.</p>
+<p><strong>What the count would need to fail.</strong> A component with a mass. Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$,
+there is none: not a scalar, not a connection, not a fermion, and not a trace mode left over from the sibling. That is
+why the answer is the whole of the count rather than a fraction of it.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's tenth claim states the count and the strengthening in one row. This article prints both ledgers —
+the parent's and the case's — verifies the $62$ against the thermodynamics species table and explains why the thermal
+weight is $60$ rather than $62$, and gives the three refusals in a row-by-row comparison across the parent, the
+sibling and the case. It also states the point that the deletion could have made the corner available and instead
+removed its subject, which is the article's reason for existing rather than a table in the neighbouring-objects
+article.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_{\Xi},\ \mu_{s}$</td>
+<td>the two scalar masses, both zero here</td>
+</tr>
+<tr>
+<td>$62$</td>
+<td>the real components: $30+16+16$</td>
+</tr>
+<tr>
+<td>$46$</td>
+<td>the parent's massless components: $30+16$</td>
+</tr>
+<tr>
+<td>$g_{*}$</td>
+<td>$30+16+\tfrac78\cdot16=60$, the thermal weight</td>
+</tr>
+<tr>
+<td>$v/c\to0$</td>
+<td>the non-relativistic corner on a population</td>
+</tr>
+<tr>
+<td>$w$</td>
+<td>$p/\rho$, the equation-of-state parameter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html">Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down</a>. The parent's count and its three refusals.</li>
+<li><a href="sixty-one-of-sixty-two.html">Sixty-One of Sixty-Two</a>. The sibling case, where the trace survived at $4\mu_{s}$.</li>
+<li><a href="the-thermodynamics-of-the-massless-scalar-case.html">The Thermodynamics of the Massless-Scalar Case</a>. The species table this article checks.</li>
+<li><a href="no-temperature-can-fail-the-inequality.html">No Temperature Can Fail the Inequality</a>. The temperature refusal's vacuity in full.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

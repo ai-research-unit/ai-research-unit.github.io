@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Case Whose Dynamics Is Classical and Whose Scale Is Not (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The classical limit is where a quantum theory loses its loops. In this case almost nothing that matters is a loop object. The thirty plane waves…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-case-whose-dynamics-is-classical-and-whose-scale-is-not-simplified">The Case Whose Dynamics Is Classical and Whose Scale Is Not (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-case-whose-dynamics-is-classical-and-whose-scale-is-not.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The classical limit $h/2\pi\to0$ is where a quantum theory loses its loops. In this case almost nothing
+that matters is a loop object. The thirty plane waves, the two Wong terms, the source-only fluid and the instanton
+all solve <strong>classical</strong> equations, so they survive untouched. What the limit removes is the one loop effect the
+case has: the running of $g_{4}$, hence $b_{0}=12$, hence the Landau pole at $28.4$ GeV — the case's only
+dimensionful number. It also removes the condensate, which needs loops to form. The corner therefore keeps the
+dynamics and deletes the scale, and it is the <strong>largest</strong> corner in the set, not the emptiest.</p>
+<p>$$
+\boxed{\;\text{at }h/2\pi\to0\text{ the case keeps thirty plane waves, the two Wong terms, the source-only fluid and
+the instanton as a solution; it removes the running, the pole and the condensate.}\;}
+$$</p>
+<p>The case is a truncation and not a value: rows $3$ to $11$ are deleted, so every comparison with the parent owes the
+scalar sector as an error bar. Above $M_{\mathrm{VR}}$, on rows $1$ and $2$ only, the classical corner is not a residue
+but the case's own content.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>A loop is a correction, not a row.</strong> The limit deletes no term of the density; it deletes the loop-produced part
+   of each coefficient. In this case that part is one thing: the running of the single coupling.</p>
+</li>
+<li>
+<p><strong>The dynamics was classical to begin with.</strong> The gauge dispersion is $k^{2}=0$ with two transverse states per
+   generator, the Wong pair is the guidance equation, the fluid equations are conservation laws, and the instanton is
+   a self-dual configuration. None contains $h/2\pi$.</p>
+</li>
+<li>
+<p><strong>The instanton's action survives; its weight does not.</strong> $S=8\pi^{2}/g_{4}^{2}$ is classical and stays. The
+   weight $e^{-S/\hbar}$ does not, and the companion article is about that split.</p>
+</li>
+<li>
+<p><strong>The scale is the only removal.</strong> $b_{0}=12$ is a one-loop coefficient, so with no loops there is no running and
+   no crossing at $28.4$ GeV. Every coefficient that remains is dimensionless.</p>
+</li>
+<li>
+<p><strong>The count is not the test.</strong> The case keeps forty-six states, three vertex types, eighty nonzero brackets,
+   sixteen instanton moduli and eight fermionic zero modes. A scale-free theory is not an empty one.</p>
+</li>
+<li>
+<p><strong>The comparison is with the massless-scalar corner.</strong> There the same limit destroyed the condensate, the
+   direction and the sixteen masses and left flat directions. Here there is no potential, hence no flat direction,
+   and the classical dynamics is whole.</p>
+</li>
+<li>
+<p><strong>The permanence.</strong> The case's masslessness is protected by gauge invariance and chiral symmetry, so the
+   classical corner cannot be undone by a loop the way the massless-scalar tree statement can.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the corner trivialises the case. The <em>Solutions</em>, <em>Force</em>, <em>Fluid</em> and <em>Diagram</em> articles
+  are classical objects, and this article is the one that says so.</li>
+<li>It is not claimed that the instanton disappears. The configuration, the moduli and $S$ all remain.</li>
+<li>It is not claimed that the case has no scale anywhere. The scale is generated by the running; the corner removes
+  the running, not the fact that the low-energy theory has one.</li>
+<li>It is not claimed that the removed scale is a prediction. $28.4$ GeV is a one-loop extrapolation, scheme-dependent
+  in position.</li>
+<li>It is not claimed that the classical limit is an approximation to the case's quantum theory. It is the case with
+  its one loop object absent.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

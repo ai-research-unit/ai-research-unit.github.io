@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Relevant Operator the Ceiling Left Standing (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The low-energy limit keeps the relevant operators. Rows and are the only rows of dimension two. The parent has two relevant parameters; this case…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-relevant-operator-the-ceiling-left-standing-simplified">The Relevant Operator the Ceiling Left Standing (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-relevant-operator-the-ceiling-left-standing.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The low-energy limit $p/\Lambda\to0$ keeps the relevant operators. Rows $4$ and $5$ are the only rows
+of dimension two. The parent has two relevant parameters; this case deletes row $5$ and keeps row $4$. But the
+count of relevant parameters is not the claim: the massless-traceless case deletes the other dimension-two row and
+arrives at the same count, one relevant operator and nine others. What separates them is <em>which</em> operator
+survives. Here it is $\mu_{\Xi}\operatorname{tr}\Xi^{2}$, the $\mathrm{O}(16)$-invariant one; there it was
+$(\operatorname{tr}\Xi)^{2}$, only $\mathrm{U}(4)$. So the accidental symmetry is a property of the cut, not of
+the algebra: the ceiling admits one relevant operator, and here that operator is the symmetric one.</p>
+<p>$$
+\boxed{\;\text{one relevant row survives, and it is }\mu_{\Xi}\operatorname{tr}\Xi^{2},\ \text{the }\mathrm{O}(16)\text{-invariant one: the accidental symmetry is a property of the cut.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>deleted row</th>
+<th>surviving dimension-two row</th>
+<th>symmetry of the survivor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>none</td>
+<td>both</td>
+<td>$\mathrm{U}(4)$</td>
+</tr>
+<tr>
+<td>this case</td>
+<td>$5$</td>
+<td>$\operatorname{tr}\Xi^{2}$</td>
+<td>$\mathrm{O}(16)$</td>
+</tr>
+<tr>
+<td>massless-traceless</td>
+<td>$4$</td>
+<td>$(\operatorname{tr}\Xi)^{2}$</td>
+<td>$\mathrm{U}(4)$</td>
+</tr>
+<tr>
+<td>massless-scalar</td>
+<td>$4$ and $5$</td>
+<td>none</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The cut is not the deletion.</strong> The derivative cut keeps operators of dimension four or less and produces the
+   ten-row display. The deletion sets one coefficient to zero and leaves a gap at row $5$. The two operations
+   meet at dimension two and are not the same operation.</p>
+</li>
+<li>
+<p><strong>Two relevant rows in the parent, one here.</strong> Dimension two is the relevant degree. Rows $4$ and $5$ are the
+   only rows there, and this case deletes one of them.</p>
+</li>
+<li>
+<p><strong>The count is shared.</strong> Deleting either single dimension-two row gives one relevant operator. A count of
+   relevant rows cannot tell the two single-deletion cases apart.</p>
+</li>
+<li>
+<p><strong>The invariance is not shared.</strong> $\mu_{\Xi}\operatorname{tr}\Xi^{2}$ is a multiple of the identity on the
+   sixteen, so it is $\mathrm{O}(16)$-invariant. $(\operatorname{tr}\Xi)^{2}$ depends on one direction and is only
+   $\mathrm{U}(4)$-invariant.</p>
+</li>
+<li>
+<p><strong>The symmetry is a property of the cut.</strong> Had the case deleted row $4$, the surviving relevant operator would
+   have been the non-symmetric one, at the same count. So $\mathrm{O}(16)$ is what the truncation looks like when
+   the symmetric row is the one left standing.</p>
+</li>
+<li>
+<p><strong>The quartics are not symmetric.</strong> They are $\mathrm{U}(4)$ invariants, and they break $\mathrm{O}(16)$ at
+   nonzero amplitude. The relevant operator is symmetric; the marginal ones are not.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the ceiling is lowered. It is above dimension four before and after the deletion; what
+  changes is the set of relevant parameters, not the cut.</li>
+<li>It is not claimed that $\mathrm{O}(16)$ follows from the truncation in any dynamical sense. Nothing makes the
+  sixteen rotate into one another at any scale.</li>
+<li>It is not claimed that the symmetry is protected. The loop breaks it, as the effective-theory article shows.</li>
+<li>It is not claimed that the other rows are irrelevant. The quartics are dimension four, stay in the display, and
+  do the work at one loop.</li>
+<li>It is not claimed that the count of one is itself the result. The count is the corner's first sentence; the
+  invariance of the survivor is its claim.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

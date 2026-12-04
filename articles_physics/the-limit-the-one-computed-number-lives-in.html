@@ -296,6 +296,173 @@ the internal audit says so in the article's own words: the error "is nowhere sta
 <p><strong>What the gap does not license.</strong> It does not license the inference that $0.0570$ is exact in the phase; it licenses
 only the inference that $0.0570$ is exact in the limit. The difference between those two sentences is the article's
 contribution to the corpus's bookkeeping.</p>
+<h2 id="what-else-the-limit-keeps-and-drops">What Else the Limit Keeps and Drops</h2>
+<p>The homogeneous limit is not a single decision. It is a rule applied to every term in the effective action, and the
+rule is: keep what is a function of $\rho$ at zero derivative, drop what multiplies a derivative.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object in $\Gamma[\rho]$</th>
+<th>kept?</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$V_{\mathrm{eff}}(\rho)$</td>
+<td>yes, to all orders</td>
+<td>no derivative</td>
+</tr>
+<tr>
+<td>$Z(\rho)$ as a number</td>
+<td>yes, evaluated at the background</td>
+<td>the kinetic term is restored</td>
+</tr>
+<tr>
+<td>$Z(\rho)$'s field dependence</td>
+<td>no</td>
+<td>it multiplies $(\partial\rho)^{2}$</td>
+</tr>
+<tr>
+<td>$W(\rho)(\partial\rho)^{4}$</td>
+<td>no</td>
+<td>higher derivative, and inside the derivative cut</td>
+</tr>
+<tr>
+<td>the Hessian's eigenvalues at $\rho$</td>
+<td>yes</td>
+<td>they are $\rho$-dependent constants</td>
+</tr>
+<tr>
+<td>the one-loop vacuum energy</td>
+<td>yes</td>
+<td>a constant, and it shifts $\rho$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the second and third rows are doing.</strong> They are the whole limit. A reader who reads "homogeneous" as "no
+kinetic term" has confused this limit with the ultralocal candidate; a reader who reads it as "no field dependence
+anywhere" has confused it with the derivative cut. The limit keeps every constant the background generates and drops
+every coefficient that multiplies a gradient of the background, and those are two different sets.</p>
+<p><strong>Why the Hessian counts as kept.</strong> The Hessian is a function of $\rho$, but it is not a derivative of $\rho$: it is a
+matrix of second derivatives <em>with respect to the fields</em>, evaluated at the point $\rho$. So it is a $\rho$-dependent
+number, exactly like $V_{\mathrm{eff}}$, and no limit on derivatives touches it. The operator/field distinction is the
+one that matters, and it is easy to lose: $\partial^{2}V/\partial\chi^{2}$ has two derivatives in it, and neither is a
+spacetime derivative.</p>
+<h2 id="why-the-identity-background-is-doing-the-work">Why the Identity Background Is Doing the Work</h2>
+<p>The number $0.0570$ is the scalar Hessian's coefficient and nothing else's, and that is a property of one background.</p>
+<p><strong>The mechanism.</strong> The background $\Xi_{0}=(\rho/2)\mathbb{1}$ is proportional to the identity, and the identity
+commutes with every generator of $\mathrm{SU}(4)$. So the vector mass matrix, which is built from the commutators
+$[\Xi_{0},T^{a}]$, vanishes identically, and the gauge determinant is $\rho$-independent. The ghost determinant is
+built from the same commutators and is also $\rho$-independent.</p>
+<p><strong>What a generic background would do.</strong> Take a background in the Cartan direction, $\Xi_{0}\propto\operatorname{diag}(a,b,c,-a-b-c)$.
+Then $[\Xi_{0},T^{a}]\neq0$ for the charged generators, the vector mass matrix has $\rho$-dependent eigenvalues, and the
+gauge determinant contributes a term of the same $\rho^{4}\ln\rho^{2}$ form with a coefficient that depends on the
+direction. The number would no longer be $9\lambda_{1}^{2}/16\pi^{2}$; it would be that plus a gauge part.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>background</th>
+<th>vector mass matrix</th>
+<th>gauge contribution to $\rho^{4}\ln\rho^{2}$</th>
+<th>scalar coefficient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$(\rho/2)\mathbb{1}$</td>
+<td>zero</td>
+<td>none</td>
+<td>$9\lambda_{1}^{2}/16\pi^{2}$</td>
+</tr>
+<tr>
+<td>Cartan, generic</td>
+<td>$\rho$-dependent</td>
+<td>yes</td>
+<td>$9\lambda_{1}^{2}/16\pi^{2}$ plus the gauge part</td>
+</tr>
+<tr>
+<td>traceless, generic</td>
+<td>$\rho$-dependent</td>
+<td>yes</td>
+<td>not $9\lambda_{1}^{2}/16\pi^{2}$: the Hessian splits</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the corpus's background is the one it is.</strong> Because the vacuum is $\Xi=0$ and the symmetric point is the
+identity direction; the article computing the potential computes it where the symmetry is largest. That is a
+legitimate choice and a simplifying one, and the two properties should not be confused: the background is the
+<em>simplest</em>, and it is also the one where the count is cleanest. A reader who takes $0.0570$ as "the coefficient of the
+phase's one-loop potential" has taken a value at one point of the background space for a property of the space.</p>
+<p><strong>The consequence for the limit's error.</strong> Since the limit is exact at the background where it is applied, the error
+it owes is not an error of the background but an error of the <em>gradient</em>. That is the next section, and it is where
+the two approximations separate: the background choice is exact, the derivative truncation is not.</p>
+<h2 id="the-size-of-the-error-the-limit-owes">The Size of the Error the Limit Owes</h2>
+<p>The article's claim is that the error is nowhere stated. It is worth saying what shape the error has, because the
+shape is derivable even though the coefficient is not.</p>
+<p><strong>The ratio that sets it.</strong> A fluctuation of the background with wavenumber $k$ compares the dropped term
+$Z(\rho)(\partial\rho)^{2}\sim Zk^{2}\rho^{2}$ with the kept term $V\sim m^{2}\rho^{2}$. The ratio is $k^{2}/m^{2}$,
+and the limit's error on the potential's coefficient is therefore</p>
+<p>$$
+\left(\frac{k}{m}\right)^{2}=\left(\frac{2\pi\bar\lambda_C}{\lambda}\right)^{2}=(2\pi\varepsilon)^{2},
+$$</p>
+<p>with $\varepsilon=\bar\lambda_C/\lambda$ the adiabatic ratio of the neighbouring article.</p>
+<p><strong>Why the two errors are the same number.</strong> The homogeneous limit's error and the adiabatic corner's error are the same
+ratio, because both ask how fast the background varies compared with the only length the field has. That is not a
+coincidence of notation; it is the same question asked about two different objects, and the corpus's nine limits
+count them separately because they are applied to different quantities.</p>
+<p><strong>What the article can and cannot say about it.</strong> It can say the error is $(2\pi\varepsilon)^{2}$ in shape and that it
+vanishes with the gradient. It cannot say its size, because neither $\lambda$ nor $m$ is fixed: the relevant
+wavelength is set by whatever configuration one applies the potential to, and $m=\mu_\Xi$ has no value. So the error is
+a function of two unknowns, and the honest statement is exactly the one the internal audit makes: nowhere stated.</p>
+<p><strong>Why the shape still matters.</strong> Because it tells a reader where the limit is safe. If the configuration of interest
+has $\lambda\gg\bar\lambda_C$, the error is small and the limit is a good approximation. If it has
+$\lambda\sim\bar\lambda_C$, the error is of order $(2\pi)^{2}$, which is to say the limit has failed. So the limit has
+a domain, and the domain is stated by the shape even though the size is not.</p>
+<h2 id="where-the-number-lands">Where the Number Lands</h2>
+<p>The coefficient $0.0570\lambda_{1}^{2}$ is used in three places in the corpus, and each use inherits the limit's
+status.</p>
+<p><strong>The sign flip.</strong> The force-free case's effective theory has a scalar term $+0.0570\lambda_{1}^{2}\rho^{4}\ln\rho^{2}$
+and a fermion term $-\tfrac14y^{4}\rho^{4}\ln\rho^{2}/16\pi^{2}$, and the two compete. The flip sits at
+$y=2.449\sqrt{\lambda_{1}}$. That number is a ratio of two coefficients, and the ratio is exact inside the limit even
+though neither coefficient's absolute size is observable.</p>
+<p><strong>The mass spectrum.</strong> The Hessian's eigenvalues at the background are the tree-level masses shifted by the one-loop
+logarithms. The limit keeps them, because they are $\rho$-dependent numbers and not derivatives, so the spectrum at a
+constant background is a limit-exact object.</p>
+<p><strong>The vacuum energy.</strong> The one-loop constant term shifts where the potential is minimised. It is kept by the limit for
+the same reason and is the least interesting of the three, because a constant can be absorbed into the cosmological
+term and the phase does not fix that term anyway.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>use of $0.0570$</th>
+<th>what it needs from the limit</th>
+<th>status inside the limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the sign flip at $y=2.449\sqrt{\lambda_{1}}$</td>
+<td>the ratio of the two log coefficients</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>the mass spectrum at a constant background</td>
+<td>the Hessian's eigenvalues</td>
+<td>exact</td>
+</tr>
+<tr>
+<td>the vacuum energy's shift</td>
+<td>the constant term</td>
+<td>exact, and unobservable here</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table means for the corpus's confidence.</strong> Every use is a use of a <em>ratio</em> or of a <em>$\rho$-dependent
+number at a point</em>, and the limit is exact for both. So the corpus's reliance on $0.0570$ is not a reliance on an
+unpriced approximation; it is a reliance on an exact statement inside a limit whose distance from the physical
+configuration is unstated. The distinction is the article's whole point, and it is the distinction between "the number
+is right" and "the number applies".</p>
 <h2 id="what-this-article-adds">What This Article Adds</h2>
 <p>The corpus states the number $0.0570\lambda_1^{2}$ and states, in the internal audit, that the homogeneous limit is
 the one it lives in. No article distinguishes that limit from the derivative cut, and the distinction is exact: the

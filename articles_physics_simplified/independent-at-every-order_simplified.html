@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Independent at Every Order (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 9, the homogeneous limit, is the strongest of the six unchanged corners, not the weakest. Its object is the fermion functional, whose…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="independent-at-every-order-simplified">Independent at Every Order (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/independent-at-every-order.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> Corner 9, the homogeneous limit, is the strongest of the six unchanged corners, not the weakest. Its object is
+the fermion functional, whose argument is built from $\Xi_{0}$ and the gauge field alone, so its derivative in $t$ at fixed
+$\Xi_{0}$ vanishes identically — at every order. The other five are unchanged because the deleted constant is absent at the
+order they print, and raising the order is exactly what can put it there.</p>
+<p>$$
+\boxed{\;\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)=F\bigl[\Xi_{0}\bigr],\qquad \partial_{t}F=0\ \text{at fixed }\Xi_{0}\ \text{at every order},\qquad\text{while the other five are unchanged at the order they print: corner 9 is the strongest of the six, not the weakest.}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-kinds-of-unchanged">1. Two kinds of unchanged</h3>
+<p><em>Unchanged at the order</em>: the object, as computed, contains no occurrence of the deleted constant, and the next order is a
+different object that may contain it. <em>Unchanged identically</em>: the object contains no occurrence of the direction the
+constant multiplies, so no next order could change it — a true sentence about a model rather than about an expression.</p>
+<h3 id="2-the-category-supplies-the-witness">2. The category supplies the witness</h3>
+<p>The gauge coupling's one-loop coefficient is $b_{0}=34/3$ in both models, because every term counts a representation. Its
+next order contains $\operatorname{tr}(Y^{\dagger}Y)$, a Yukawa invariant: the Yukawa enters at two loops, where the case
+has one structure and the parent two. Corner 1's "unchanged" is true at the order it quotes and false one order later —
+not an error in the corner, but what an order-bound verdict is.</p>
+<h3 id="3-the-five-and-where-their-verdicts-stop">3. The five, and where their verdicts stop</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>the object</th>
+<th>read at</th>
+<th>the next order would meet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1, classical</td>
+<td>$\alpha_{4}/\pi$ and $9\lambda_{1}^{2}$</td>
+<td>one loop</td>
+<td>$\operatorname{tr}(Y^{\dagger}Y)$, witnessed</td>
+</tr>
+<tr>
+<td>2, short-wavelength</td>
+<td>the eikonal phase</td>
+<td>tree</td>
+<td>not computed in the corpus</td>
+</tr>
+<tr>
+<td>3, low-energy</td>
+<td>the dimension-four display</td>
+<td>dimension four</td>
+<td>the dimension-six tower</td>
+</tr>
+<tr>
+<td>4, mean-field</td>
+<td>the dropped quantum potential</td>
+<td>no usable order</td>
+<td>nothing: the expansion does not improve</td>
+</tr>
+<tr>
+<td>5, strong-coupling</td>
+<td>the instanton weight</td>
+<td>leading semiclassical</td>
+<td>the fluctuation determinant</td>
+</tr>
+</tbody>
+</table></div>
+<p>The third column is where each verdict stops, not a claim about what the next order holds. For four of the five the
+corpus does not compute it, and the article does not invent one; each verdict is indexed by an order and would have to be
+re-earned at the next.</p>
+<h3 id="4-the-mean-field-corner-is-the-weakest-of-the-five">4. The mean-field corner is the weakest of the five</h3>
+<p>Its parameter is $1/N=25\%$ and its next term $1/N^{2}=6.25\%$, a quarter of the leading one: no higher order makes the
+expansion small. Its "unchanged" cannot be strengthened anywhere, so it is not indexed by an order in the useful sense.</p>
+<h3 id="5-the-sixth-a-function-of-math11-alone">5. The sixth: a function of $\Xi_{0}$ alone</h3>
+<p>$$
+\Gamma_{\mathrm{f}}=-i\hbar\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
+$$</p>
+<p>The scalar enters only through the mass insertion $y\Xi_{0}$ and the commutator $[t_{a},\Xi_{0}]$; the trace direction
+enters neither, because $[t_{a},\mathbb 1]=0$. Every Yukawa vertex at every loop order is $y\Xi_{0}$, so no diagram can
+produce a dependence on a variable no vertex and no propagator carries.</p>
+<h3 id="6-which-derivative-is-held-fixed">6. Which derivative is held fixed</h3>
+<p>Writing the same functional in $(\Xi,t)$ gives it a $t$-dependence, because
+$\operatorname{tr}\Xi_{0}^{4}=\operatorname{tr}\Xi^{4}-4t\operatorname{tr}\Xi^{3}+\dots$; the derivative at fixed $\Xi$ is
+non-zero. The physical one is at fixed $\Xi_{0}$, which is what the fermion couples to: the claim is about it.</p>
+<h3 id="7-the-ordering">7. The ordering</h3>
+<p>Corner 9 is first, for the reason above. The other five are not ordered among themselves by any criterion the corpus
+supplies, and corner 4 is last because it has no order at which to ask — the ordering is not a ranking by accuracy.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>Not "unchanged at leading order". That would make corner 9 the weakest; the invariance is all-orders.</li>
+<li>Not a ranking by accuracy, and not an ordering of the middle five among themselves.</li>
+<li>Not that the other five verdicts are wrong. They are true sentences about expressions, and the expressions change.</li>
+<li>Not a settlement of the fork over which operator the fermion loop uses, and not a computed mass.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

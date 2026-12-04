@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Error Bar Is the Loop&#x27;s, Not the Deletion&#x27;s (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case owes no error bar for setting: the value is exact, it lies on a fixed line of the flow, and no measurement is held fixed. That is what the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-error-bar-is-the-loops-not-the-deletions-simplified">The Error Bar Is the Loop's, Not the Deletion's (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-error-bar-is-the-loops-not-the-deletions.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The case owes no error bar for setting $\mu_{\Xi}=0$: the value is exact, it lies on a fixed line of the
+flow, and no measurement is held fixed. That is what the point-not-limit rule buys, and it buys it for the deletion
+only. The condensate is a one-loop object, so the case's central answer carries the two-loop remainder, "a few per
+cent of the one-loop term". The orbit carries two-loop and derivative terms that are not computed. Three objects,
+three ledgers, and the rule excuses one of them. The remainder is not optional: an object quoted at one loop
+without its two-loop term is quoted at an accuracy it does not have.</p>
+<p>$$
+\boxed{\;\text{the deletion owes none};\qquad \text{the condensate owes the two-loop term, a few per cent of the one-loop term};\qquad \text{the orbit owes two-loop and derivative terms, not computed.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the object</th>
+<th>what is owed</th>
+<th>its status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the deletion $\mu_{\Xi}=0$</td>
+<td>nothing</td>
+<td>exact, a fixed line, no mass counterterm</td>
+</tr>
+<tr>
+<td>the condensate $\phi_{*}$</td>
+<td>the two-loop term</td>
+<td>a few per cent of the one-loop term, declared</td>
+</tr>
+<tr>
+<td>the orbit selection</td>
+<td>two-loop and derivative terms</td>
+<td>not stated, not computed</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What a point-not-limit rule actually licenses.</strong> It licenses one sentence: no small parameter was truncated, so
+no remainder is owed. It does not license the sentence "the case is exact", because the case contains objects that are
+not the coefficient. The rule's scope is the deletion, and the deletion is one of three things the article audits.</p>
+<p><strong>Why the distinction is easy to lose.</strong> Both sentences begin the same way ("the case is a point") and end with a
+reassurance ("so nothing is owed"). The middle term is what differs: the rule's subject is a coefficient, and the
+reassurance's subject is the whole case. A reader who substitutes the second subject for the first has widened a rule
+past its proof.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>A point is not a limit.</strong> A point in a coefficient truncates no series, so it owes no remainder. A limit
+   truncates a ratio and owes the size of the first term it drops. $\mu_{\Xi}=0$ is a point.</p>
+</li>
+<li>
+<p><strong>The rule has two conditions.</strong> The parameter must be a coefficient of the density, not a measured number, and
+   its value must be stable under the renormalisation group. The case meets both.</p>
+</li>
+<li>
+<p><strong>The fixed line.</strong> $d\mu_{\Xi}/d\ln\mu\propto\mu_{\Xi}$, because a mass is the only term of its dimension. Zero
+   at one scale is zero at every scale, as a massless fermion stays massless.</p>
+</li>
+<li>
+<p><strong>No mass counterterm.</strong> There is no invariant of the right dimension to generate one, so the fifteen have no
+   mass anomalous dimension and nothing for a remainder to attach to. The regulator article names this as the
+   missing mass counterterm.</p>
+</li>
+<li>
+<p><strong>The condensate is the loop's.</strong> $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$ has no nonzero solution with $A\to0$.
+   It is not a classical number with a correction; it is the correction.</p>
+</li>
+<li>
+<p><strong>So it inherits the loop's remainder.</strong> A one-loop object's error is the two-loop term. The effective-theory
+   article declares it as a few per cent of the one-loop term at the corpus's values and does not compute it.</p>
+</li>
+<li>
+<p><strong>The two axes are different.</strong> "Untouched by the deletion" and "owed nothing" are not the same predicate. The
+   condensate contains no $\mu_{\Xi}$, so the deletion cannot reach it, and it still owes its remainder to the loop.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the deletion owes an error bar. It does not; the fixed line and the absent counterterm are
+  the proof, and the point-not-limit rule is correctly applied to it.</li>
+<li>It is not claimed that the condensate is approximate in the same sense as a truncated limit. It is a one-loop
+  object with a declared next order, which is a different and weaker statement than exactness.</li>
+<li>It is not claimed that the deletion protects the fifteen at a displaced background. Their masses there are
+  $h_{i}\phi^{2}$, and the masslessness is a property of the symmetric point.</li>
+<li>It is not claimed that a two-loop coefficient has been computed, or that "a few per cent" is a number. It is the
+  corpus's declared fraction of the one-loop term, and the orbit's two-loop and derivative terms are recorded as a
+  debt rather than as a small quantity.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

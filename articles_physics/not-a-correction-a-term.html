@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Not a Correction, a Term: The Trace Direction and the Bath — Biquaternion Universe</title>
+  <meta name="description" content="The question. The case deletes row, the trace-Yukawa structure, and the row&#x27;s only entry into the fermion mass matrix is the common shift. Six of the nine…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="not-a-correction-a-term-the-trace-direction-and-the-bath"><strong>Not a Correction, a Term: The Trace Direction and the Bath</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/not-a-correction-a-term_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The case deletes row $11$, the trace-Yukawa structure $y'(\operatorname{tr}\Xi)\bar\xi\xi$, and the row's
+only entry into the fermion mass matrix is the common shift $4y't\,\mathbb 1$. Six of the nine limits of the category hold
+no Yukawa or hold only the traceless part, so they cannot see the row at any $t$; <a href="the-deleted-row-is-invisible-where-the-numbers-are-taken.html">the companion
+article</a> covers those corners. Three limits step off
+$\operatorname{tr}\Xi=0$. When one of those finds a difference, is it a <em>correction</em> — a small term to be estimated,
+bounded and added — or something else?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{not a correction, a term: the corners that leave the origin find a rigid spectrum, a radius fixed where the parent's drifts, and a pressure missing a whole contribution; nothing in them is smaller than the terms they keep, so no error bar transfers.}\;}
+$$</p>
+<p><strong>Three statements.</strong> Corner $7$ freezes the trace direction and finds a potential containing no $y'$: the one-loop fermion
+term is traceless, $\partial_{t}V_{1}^{\xi}=0$, and the tree tilt is the quartic's. Corner $6$ finds, at $t=0$, the same
+thresholds and the ratio $9$ in the logarithms, but a validity radius uniform in $t$ where the parent's drifts. Corner $8$
+is the centre: the identity keeps its structure while the pressure it relates loses a piece.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$, one loop where a loop is named. $D=\operatorname{diag}(-3,1,1,1)$ is a
+reference direction in field space and not a vacuum expectation value, and no mass is computed in the phase.</p>
+<p><strong>Position.</strong> The applications shelf of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>: what the three corners
+that leave the origin deliver — a rigid spectrum, a missing thermal term, and no transferable error bar.</p>
+<h2 id="the-three-corners-and-what-kind-means">The Three Corners, and What "Kind" Means</h2>
+<p><strong>The criterion.</strong> A difference of <em>size</em> is one the corner's parameter pushes below the terms the corner keeps. A
+difference of <em>kind</em> sits at their order, or independent of the parameter. So the test is one question: does raising the
+order shrink the difference relative to the terms kept, or retain it at their order?</p>
+<p><strong>The six that do not qualify.</strong> Corners $1$ to $5$ compute the classical remainder, the scalars' ratio, the cut, the group
+and the connection: none of those objects holds a Yukawa. Corner $9$ computes the constant background, whose one-loop
+fermion term depends on $\Xi_{0}$ alone. All six are read where the row is invisible.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>parameter</th>
+<th>what it evaluates</th>
+<th>the difference it finds</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$7$</td>
+<td>$\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$</td>
+<td>the trace direction, held fixed</td>
+<td>a spectrum pinned where the parent's translates</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$E/\mu$</td>
+<td>the two thresholds and the logarithms</td>
+<td>a radius of validity uniform in $t$</td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>$\mu_{\Xi}/T$</td>
+<td>the fermionic pressure and the trace identity</td>
+<td>a contribution absent, not small</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="corner-7-rigidity-not-a-correction">Corner 7: Rigidity, Not a Correction</h2>
+<p><strong>What the limit does.</strong> The trace-mode limit $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})\to0$ makes the trace direction heavy and lets
+the fifteen traceless directions fluctuate. It is a statement about the coordinate $t$ and nothing else, so it is where a
+term proportional to $t$ has its best chance of being seen.</p>
+<p><strong>What it finds in the loop.</strong> The one-loop fermion term is built from $y\Xi_{0}$, so it does not depend on $t$:
+$\partial_{t}V_{1}^{\xi}=0$ at every point of field space. The deletion removes a term from a potential that was already
+independent of the coordinate the deletion acts on.</p>
+<p><strong>What it finds at tree level.</strong> On the reference direction the quartic's linear term is</p>
+<p>$$
+4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}t,
+$$</p>
+<p>and with $\lambda_{5}=0$ this is the trace-direction article's $\partial_{t}V|_{t=0}=-96(\lambda_{1}+\lambda_{5})v^{3}$. It
+carries $\lambda_{1}$ and no Yukawa: neither of the corner's two terms contains $y'$, so the corner arrives at a potential
+the deletion never entered.</p>
+<p><strong>What it does change is the spectrum's rigidity.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>parent, on $t\mathbb 1+vD$</th>
+<th>case, on $t\mathbb 1+vD$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the one heavy line</td>
+<td>$y(t-3v)+4y't$</td>
+<td>$y(t-3v)$</td>
+</tr>
+<tr>
+<td>the three light lines</td>
+<td>$y(t+v)+4y't$</td>
+<td>$y(t+v)$</td>
+</tr>
+<tr>
+<td>derivative in $t$</td>
+<td>$4y'\mathbb 1$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>heavy minus light</td>
+<td>$4yv$</td>
+<td>$4yv$</td>
+</tr>
+<tr>
+<td>as $t$ varies</td>
+<td>all four translate together</td>
+<td>all four pinned</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the table is the result.</strong> The ratio at $t=0$ is $-3$ in both models, so every number read at the origin agrees. The
+difference appears when $t$ moves: in the parent the four masses are displaced together by $4y't$, in the case nothing
+moves. The case is <em>rigid along the trace direction</em> where the parent is <em>displaceable</em>, and no printed number of the
+category records a rigidity. Set the corner's parameter to zero and the rigidity is at full strength, so the difference
+passes the criterion.</p>
+<h2 id="corner-6-the-radius-that-drifts">Corner 6: The Radius That Drifts</h2>
+<p><strong>What the limit does.</strong> The decoupling limit $E/\mu\to0$ expands in energy over mass, and its radius of validity is set by
+the masses. In the case those are $3\lvert y\rvert v$ and $\lvert y\rvert v$, the two scales the spectrum produces on $D$.</p>
+<p><strong>Why the parent's radius moves.</strong> In the parent the heavy mass is not $3\lvert y\rvert v$ but $y(t-3v)+4y't$, and the light
+ones are $y(t+v)+4y't$. Both thresholds move with the field, so the region where $E/\mu$ is small drifts along the trace
+direction. In the case the masses are $y\Xi_{0}=yvD$, independent of $t$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>parent</th>
+<th>case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>heavy threshold</td>
+<td>$y(t-3v)+4y't$</td>
+<td>$-3yv$</td>
+</tr>
+<tr>
+<td>light threshold</td>
+<td>$y(t+v)+4y't$</td>
+<td>$+yv$</td>
+</tr>
+<tr>
+<td>ratio inside the logarithms</td>
+<td>moves with $t$; equals $9$ at $t=0$</td>
+<td>$9$ at every $t$</td>
+</tr>
+<tr>
+<td>where $E/\mu$ is small</td>
+<td>a band that drifts in $t$</td>
+<td>uniform in $t$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What changes is the domain.</strong> The thresholds at $t=0$ are the parent's, and the ratio $9$ sits inside the same two
+logarithms, $\ln(9y^{2}v^{2}/\mu^{2})$ and $\ln(y^{2}v^{2}/\mu^{2})$. No coefficient distinguishes the models. But the set
+of field values on which $E/\mu$ is small does differ: the case's is uniform in $t$, the parent's is a band whose edge
+moves with $t$. That is a difference in where the expansion is legitimate, not in any term it produces.</p>
+<h2 id="corner-8-the-identity-survives-the-function-does-not">Corner 8: The Identity Survives, the Function Does Not</h2>
+<p><strong>The two statements.</strong> The thermodynamics article makes two statements one section apart, and both are true. The trace
+identity is "the parent's with one substitution, and the substitution changes no coefficient of the identity's structure".
+And it "does not mean the equation of state is the parent's with a small correction. The trace structure's contribution is
+absent, not small: at $\operatorname{tr}\Xi\neq0$ the parent's fermionic pressure has a term the case does not have at
+all."</p>
+<p><strong>Why both are true at once.</strong> A trace identity is a relation among the energy density $\varepsilon$, the pressure $p$, the
+potential and the masses, of the form</p>
+<p>$$
+T^{\mu}_{\ \ \mu}=4V-\sum_{\phi}\phi\frac{\partial V}{\partial\phi}+\text{mass terms}.
+$$</p>
+<p>Its <em>form</em> holds term by term: whatever the mass matrix, the trace is the potential's departure from scale invariance plus
+the masses' contribution. Replacing the parent's mass matrix by $y\Xi_{0}$ changes no coefficient of that structure, so the
+identity is the same sentence in both models. What is not the same is the <em>function</em> the sentence is about, the fermionic
+pressure entering the mass terms, and that function has lost a piece: the relation cannot notice, and the quantity it
+relates can.</p>
+<p><strong>Seen on the trace direction itself.</strong> On the pure-trace background $\Xi=t\mathbb 1$ the case's fermion term vanishes and
+the identity reduces to the scalar's, $T^{\mu}_{\ \ \mu}=4V-t\,\partial_{t}V$. Run the same reduction on the parent and the
+fermion term does not vanish, because its mass matrix carries $4y't\,\mathbb 1$: the same identity, on the same background,
+has a fermionic entry in one model and not the other.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the object</th>
+<th>survives the deletion?</th>
+<th>what does not survive</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the identity's form</td>
+<td>yes, term by term</td>
+<td>nothing: no coefficient moves</td>
+</tr>
+<tr>
+<td>the relation among $\varepsilon$, $p$, $V$ and the masses</td>
+<td>yes, as a schema</td>
+<td>the fermionic content of the $p$ that enters it</td>
+</tr>
+<tr>
+<td>the fermionic pressure at $\operatorname{tr}\Xi\neq0$</td>
+<td>no</td>
+<td>the trace structure's contribution, whole</td>
+</tr>
+<tr>
+<td>an error bar computed in one model</td>
+<td>no</td>
+<td>its transfer to the other: no parameter puts it below the kept terms</td>
+</tr>
+<tr>
+<td>the agreement at $\operatorname{tr}\Xi=0$</td>
+<td>yes</td>
+<td>it lapses as soon as the trace moves</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The consequence for error bars.</strong> An estimate computed at finite temperature in one model does not bound the other. "The
+correction is of order $\varepsilon$" needs the difference below the terms the expansion keeps; here it tracks the mass
+corrections those terms carry at every order, so it never falls relatively below them. That is the absence of a bar.</p>
+<h2 id="the-two-guards-and-where-the-two-models-coincide">The Two Guards, and Where the Two Models Coincide</h2>
+<p><strong>Guard one: the relativistic limit is shared.</strong> For $T\gg3\lvert y\rvert v$ both models give the same Stefan–Boltzmann
+count for eight states, and the corpus says the mass matrix's trace "corrects at $T^{2}$". The difference is therefore of
+the same order as the bath's own mass corrections, and no numerical coefficient for it is computed here. It is not a
+leading-order effect at $T\to\infty$: the leading term, the count, is shared.</p>
+<p><strong>Guard two: the gap is not the difference.</strong> The corpus notes that the parent's trace term "would add a common mass to all
+four states, shifting the crossover temperature of all four together", and that the case's crossovers are set by
+$\lvert y\rvert v$ and $3\lvert y\rvert v$, so "the bath has two scales, not one, and the gap between them is
+$2\lvert y\rvert v$". A common shift moves both crossovers and leaves the gap unchanged: the deletion moves their
+<em>position</em>, not their separation; the $2\lvert y\rvert v$ statement is the corpus's, quoted, not re-derived.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>condition</th>
+<th>the fermionic pressure</th>
+<th>what the deletion did</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>relativistic</td>
+<td>$T\gg3\lvert y\rvert v$</td>
+<td>eight states' Stefan–Boltzmann value</td>
+<td>nothing at leading order; a difference at $T^{2}$</td>
+</tr>
+<tr>
+<td>split</td>
+<td>$\lvert y\rvert v\ll T\ll3\lvert y\rvert v$</td>
+<td>three light states, one suppressed heavy one</td>
+<td>moved the crossover positions; the gap stays $2\lvert y\rvert v$</td>
+</tr>
+<tr>
+<td>non-relativistic</td>
+<td>$T\ll\lvert y\rvert v$</td>
+<td>four Boltzmann-suppressed states</td>
+<td>kept the exponentials of $t=0$; removed the common displacement</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Where the two models coincide.</strong> At $\operatorname{tr}\Xi=0$ the case's equation of state equals the parent's on the
+traceless surface, which "is the same coincidence the mass ratio records at $\tau=0$, seen at the level of the bath". The
+origin hides the difference in the bath as it hides it in the mass matrix, for the same reason: the deleted term is
+$4y't\,\mathbb 1$. That is why corner $8$ is the one that finds a term missing, not a number moved.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p><strong>A criterion in place of a list.</strong> The three corners are separated from the six by one question: does raising the order
+shrink the difference relative to the terms kept, or retain it at their order? Retained in all three, so each is a term.</p>
+<p><strong>The identity-versus-function distinction.</strong> The corpus's two thermal statements are reconciled: the identity's form is
+term-by-term and survives, while the fermionic pressure it relates loses the trace structure's contribution whole. That
+reconciliation is what licenses the error-bar statement, and nothing weaker does.</p>
+<p><strong>The guards, kept.</strong> The eight-state count, the $T^{2}$ order of the difference, and the $2\lvert y\rvert v$ gap are
+stated as the corpus states them. No coefficient is invented for the difference and no claim is made that the gap changes.</p>
+<p><strong>What it does not add.</strong> It does not settle the open one-loop fork between $\operatorname{tr}(y\Xi_{0})^{4}$ and
+$\operatorname{tr}(y\Xi)^{4}$, and it does not offer $-96y^{4}v^{3}$ from the naive reading as a finding: the coefficient
+$-96$ is the tree tilt's, the coincidence the same factor $4\times(-24)$, exact and misleading. It does not re-derive the
+thermodynamics, the identity or the three regimes; it reads them and asks what the deletion did. And it does not claim the
+six blind corners are insensitive in general: that is the companion article's subject, and it says why.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$y$, $y'$</td>
+<td>the traceless Yukawa coupling, and the deleted trace one</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$, $t$, $\tau$</td>
+<td>the traceless part, $t=\tfrac14\operatorname{tr}\Xi$, and $\tau=t/v$</td>
+</tr>
+<tr>
+<td>$D$</td>
+<td>$\operatorname{diag}(-3,1,1,1)$, a direction in field space, not a vacuum expectation value</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>the two scalar masses, fifteen and one</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-deleted-row-is-invisible-where-the-numbers-are-taken.html">The Deleted Row Is Invisible Where the Numbers Are Taken</a>. The six corners, and the reason each is blind.</li>
+<li><a href="the-thermodynamics-of-the-traceless-yukawa-case.html">The Thermodynamics of the Traceless-Yukawa Case</a>. The identity that keeps its structure, the pressure that loses a term, the three regimes.</li>
+<li><a href="the-effective-theory-of-the-traceless-yukawa-case.html">The Effective Theory of the Traceless-Yukawa Case</a>. $\partial_{t}V_{1}^{\xi}=0$, the $81:3$ split, and the fork left open.</li>
+<li><a href="two-thresholds-in-one-row-the-decoupling-limit-above-m-vr.html">The Two Thresholds in One Row</a>. The decoupling limit's radius, which corner $6$ inherits.</li>
+<li><a href="the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html">The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$</a>. The tilt $-96(\lambda_{1}+\lambda_{5})v^{3}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

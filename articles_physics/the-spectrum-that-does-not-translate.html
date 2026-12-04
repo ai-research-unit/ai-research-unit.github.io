@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spectrum That Does Not Translate — Biquaternion Universe</title>
+  <meta name="description" content="The question. On the case has four Dirac masses and the parent has four, and the category prints number after number built from them: a heavy-to-light…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-spectrum-that-does-not-translate">The Spectrum That Does Not Translate</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-spectrum-that-does-not-translate_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> On $\Xi=t\mathbb 1+vD$ the case has four Dirac masses and the parent has four, and the category prints
+number after number built from them: a heavy-to-light ratio, a splitting, the invariants $\operatorname{tr}\mathbb M^{2}$
+and $\operatorname{tr}\mathbb M^{4}$, a determinant. The two spectra are visibly different expressions. Which of the
+printed numbers can see the difference, and if none can, where is the difference?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;m_{H}-m_{L}=4yv\ \text{in every reading of the Yukawa block},\qquad \partial_{t}\mathbb M=(y+4y')\mathbb 1\ \text{in the parent and }0\ \text{in the case}:\ \text{the deletion does not change the spacing, it removes the spectrum's dependence on the trace.}\;}
+$$</p>
+<p><strong>The claim.</strong> The deletion does not change the spacing of the spectrum. The splitting is $4yv$ in the parent, in the
+action with the row deleted and nothing else done, and in the case, because it is a difference and every change either
+model makes to the masses is a common shift. What the deletion removes is the common part: in the parent all four masses
+translate together as $t$ varies, and in the case they do not move at all. The case's entries are therefore the parent's
+entries at $t=0$, carried unchanged along the whole trace line, and the difference between the models is a derivative with
+respect to $t$ and never a spacing.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$. The value is zero, so a <em>row is deleted</em> — not a value inside a row,
+and not a limit; the trace direction is where that row acted. $D=\operatorname{diag}(-3,1,1,1)$ is a reference direction
+in field space and $v$ the scale of the displacement along it; neither is a vacuum expectation value, and no mass is
+computed in the phase. The spectrum is the tree mass matrix's; the one-loop fork about which operator the fermion loop
+uses is not decided here.</p>
+<p><strong>Position.</strong> The applications shelf of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>: corner 7's rigidity,
+one of the two limits that leave the origin by a shift. One of the six articles this approximation now carries, and the
+companion to <a href="the-radius-that-moves-with-the-trace.html">The Radius That Moves With the Trace</a>, which reads the same
+derivative as the movement of a threshold, and to <a href="the-potential-the-row-never-entered.html">The Potential the Row Never Entered</a>,
+which reads the trace-direction potential the corner lands on.</p>
+<h2 id="two-parts-of-a-mass">Two Parts of a Mass</h2>
+<p><strong>The decomposition.</strong> Every entry of the mass matrix on the trace line splits into a part that depends on $v$ and a part
+that depends on the trace:</p>
+<p>$$
+m(t)=m(0)+\bigl(\partial_{t}m\bigr)\,t .
+$$</p>
+<p>A difference of two entries is therefore independent of the second part, whatever it is, and a statement about the shape
+of the spectrum — a gap, a spacing, a ratio at fixed $t$ — cannot see a common shift. The whole bookkeeping of the
+deletion at the level of the spectrum reduces to one question: is the second part zero?</p>
+<p><strong>The three columns.</strong> The case differs from the parent's Yukawa block in two ways, and it pays to separate them. The
+row is deleted, which removes one structure; and the surviving row is written with the projector, $y\bar\xi\Xi_{0}\xi$,
+which is not the parent's $y\bar\xi\Xi\xi$. The middle column below is the first change alone, and it is not a model of
+the corpus; it is there to show which change does what.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>the parent</th>
+<th>the row deleted alone</th>
+<th>the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the mass matrix</td>
+<td>$y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$</td>
+<td>$y\Xi$</td>
+<td>$y\Xi_{0}$</td>
+</tr>
+<tr>
+<td>the heavy entry</td>
+<td>$y(t-3v)+4y't$</td>
+<td>$y(t-3v)$</td>
+<td>$-3yv$</td>
+</tr>
+<tr>
+<td>the light entry, three times</td>
+<td>$y(t+v)+4y't$</td>
+<td>$y(t+v)$</td>
+<td>$yv$</td>
+</tr>
+<tr>
+<td>the heavy minus the light</td>
+<td>$4yv$</td>
+<td>$4yv$</td>
+<td>$4yv$</td>
+</tr>
+<tr>
+<td>$\partial_{t}\mathbb M$</td>
+<td>$(y+4y')\mathbb 1$</td>
+<td>$y\mathbb 1$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>at $t=0$</td>
+<td>$-3yv$ and $yv$</td>
+<td>$-3yv$ and $yv$</td>
+<td>$-3yv$ and $yv$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the middle column shows.</strong> Deleting the row removes $4y't$ from every entry and leaves $y(t-3v)$ and $y(t+v)$:
+the masses still translate, now at the rate $y$. The projector removes one more piece, the $yt$ that $\Xi$ carries and
+$\Xi_{0}$ does not. Only after both does the entry become $-3yv$, a number with no $t$ in it. So the case's rigidity is
+the deletion's and the projector's together; attributing it to the deletion alone assigns half of it to the wrong act.</p>
+<p><strong>Why the splitting survives both.</strong> A common shift cannot change a difference, and both changes are common: $4y't$ is
+proportional to $\mathbb 1$, and so is the projector's $-yt$. The splitting is therefore $4yv$ in all three columns at
+every $t$; the spacing is a property of $\operatorname{tr}D=0$, not of the Yukawa block's size.</p>
+<h2 id="why-no-printed-number-records-it">Why No Printed Number Records It</h2>
+<p><strong>The books, classified by what they are.</strong> The category's printed numbers that come from the spectrum are of two kinds,
+and the difference matters because only one of them is insensitive at every $t$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>printed number</th>
+<th>what it is</th>
+<th>would a common shift move it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$m_{H}-m_{L}=4yv$</td>
+<td>a difference of two entries</td>
+<td>no: invariant at every $t$</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}\mathbb M^{2}=12y^{2}v^{2}$</td>
+<td>a symmetric function, read at $t=0$</td>
+<td>yes, and it is read at the origin</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}\mathbb M^{4}=84y^{4}v^{4}$</td>
+<td>a symmetric function, read at $t=0$</td>
+<td>yes, and it is read at the origin</td>
+</tr>
+<tr>
+<td>$\det\mathbb M=-3y^{4}v^{4}$</td>
+<td>a product, read at $t=0$</td>
+<td>yes, and it is read at the origin</td>
+</tr>
+<tr>
+<td>$81:3$ and $-126$</td>
+<td>the logarithms' weights, from the eigenvalues at $t=0$</td>
+<td>yes, and they are read at the origin</td>
+</tr>
+<tr>
+<td>the ratio $m_{H}/m_{L}=-3$</td>
+<td>a ratio, read at $t=0$</td>
+<td>not at the origin; it moves with $t$ in the parent</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two kinds of blindness, and the difference.</strong> A difference is blind to a common shift at every field point: it is
+insensitive to the deletion for a structural reason that no choice of field point can spoil. A symmetric function is not
+blind to a shift at all; it is saved only because the category reads it at the origin, where the shift is zero. The
+table's second group is therefore origin-read, not shift-invariant, and a reader who writes "$84y^{4}v^{4}$ is
+$t$-independent" has said something true about the number and false about the reason. It is the value at $t=0$; the
+function it came from moves.</p>
+<p><strong>What the classification settles.</strong> Every printed number is either a difference, which cannot record a common shift, or
+an origin-read value, taken where the shift vanishes. So no printed number can record the difference between the two
+spectra, and it must be looked for where the books do not go: in the derivative with respect to $t$.</p>
+<h2 id="the-invariants-off-the-origin">The Invariants Off the Origin</h2>
+<p><strong>The decomposition that makes the computation one line.</strong> On the line the parent's mass matrix is a scalar multiple of
+the identity plus a traceless piece that does not move:</p>
+<p>$$
+\mathbb M_{\mathrm{parent}}=y\Xi_{0}+(y+4y')\,t\,\mathbb 1,
+\qquad
+\operatorname{tr}\Xi_{0}=0,\quad \operatorname{tr}\Xi_{0}^{3}=-24v^{3},\quad \operatorname{tr}\Xi_{0}^{4}=84v^{4},
+$$</p>
+<p>with the traces read off $D=\operatorname{diag}(-3,1,1,1)$. Every trace of $\mathbb M$ is then a binomial expansion in
+$(y+4y')t$, and every coefficient is a trace of $y\Xi_{0}$.</p>
+<p><strong>The three invariants, exactly.</strong> Term by term,</p>
+<p>$$
+\begin{aligned}
+\operatorname{tr}\mathbb M^{2}&amp;=12y^{2}v^{2}+4(y+4y')^{2}t^{2},\\
+\operatorname{tr}\mathbb M^{4}&amp;=84y^{4}v^{4}-96y^{3}v^{3}(y+4y')\,t+72y^{2}v^{2}(y+4y')^{2}t^{2}+4(y+4y')^{4}t^{4},\\
+\det\mathbb M&amp;=\bigl(-3yv+(y+4y')t\bigr)\bigl(yv+(y+4y')t\bigr)^{3}.
+\end{aligned}
+$$</p>
+<p>The odd terms are not all absent: $\operatorname{tr}\mathbb M^{2}$ loses its linear term because
+$\operatorname{tr}\Xi_{0}=0$, while $\operatorname{tr}\mathbb M^{4}$ keeps one because $\operatorname{tr}\Xi_{0}^{3}=-24v^{3}$
+does not vanish. That asymmetry is the reason the two invariants behave differently under the shift.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>printed number</th>
+<th>the case's value, at every $t$</th>
+<th>the parent's value at $t=0$</th>
+<th>the parent's exact function of $t$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{tr}\mathbb M^{2}$</td>
+<td>$12y^{2}v^{2}$</td>
+<td>$12y^{2}v^{2}$</td>
+<td>$+\,4(y+4y')^{2}t^{2}$</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}\mathbb M^{4}$</td>
+<td>$84y^{4}v^{4}$</td>
+<td>$84y^{4}v^{4}$</td>
+<td>$-96y^{3}v^{3}(y+4y')t+\dots$</td>
+</tr>
+<tr>
+<td>$\det\mathbb M$</td>
+<td>$-3y^{4}v^{4}$</td>
+<td>$-3y^{4}v^{4}$</td>
+<td>$\bigl(-3yv+ct\bigr)\bigl(yv+ct\bigr)^{3}$, $c\equiv y+4y'$</td>
+</tr>
+<tr>
+<td>$81:3$</td>
+<td>$3^{4}$ against $3\cdot1^{4}$</td>
+<td>the same</td>
+<td>the weights of the four eigenvalues, which move</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the corrections are at leading order.</strong> The first thing the shift does to a symmetric function is quadratic in
+$\operatorname{tr}\mathbb M^{2}$ and linear in $\operatorname{tr}\mathbb M^{4}$, and both coefficients are computable
+from $D$ alone: $4$ and $-96y^{3}v^{3}$. So "the invariants are read at the origin" is a statement with a precise price —
+the neglected piece of $\operatorname{tr}\mathbb M^{2}$ is $4(y+4y')^{2}t^{2}$, and it is positive, so the parent's
+invariant grows away from the origin while the case's is flat.</p>
+<p><strong>The $-96$, and why it is not a bridge.</strong> The linear coefficient of $\operatorname{tr}\mathbb M^{4}$ is
+$-96y^{3}v^{3}(y+4y')$, and the trace-direction article's tree tilt is $-96\lambda_{1}v^{3}t$. The factor is the same
+because both are $4$ times $\operatorname{tr}D^{3}=-24$: one from expanding $(y\Xi_{0}+ct\mathbb 1)^{4}$, the other from
+$4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}$. It is exact and it is misleading, and the internal note says so: no relation
+between $\lambda_{1}$ and $y$ is implied, and a reader who reads the coincidence as a bridge between the fermion and
+scalar sectors has read a factor of $-24$ twice.</p>
+<p><strong>What the invariants do not do.</strong> They do not become shift-invariant at any $t$: the shift is not a symmetry of these
+functions, only a translation of the point at which they are sampled. A function of one variable cannot be invariant
+under a translation of that variable unless it is constant, and the parent's are not. That is why the classification has
+two entries and not one, and why the case's invariants are constant for a reason the parent's never are.</p>
+<h2 id="the-rescaled-coordinate">The Rescaled Coordinate</h2>
+<p><strong>The parent's spectrum as a function of a rescaled coordinate.</strong> Write</p>
+<p>$$
+u\equiv\Bigl(1+\frac{4y'}{y}\Bigr)t ,
+$$</p>
+<p>so that the parent's heavy entry is $y(u-3v)$ and its light entry is $y(u+v)$. The parent's spectrum is then the case's
+family of spectra, evaluated at $u$ instead of at $t$: one heavy line and three light ones, the same coefficients, and
+the trace coordinate rescaled by the factor the row supplies. The case is the point $u=0$, held there for every $t$.</p>
+<p><strong>The ratio, exactly.</strong> With $m_{H}=y(u-3v)$ and $m_{L}=y(u+v)$,</p>
+<p>$$
+\frac{m_{H}}{m_{L}}=\frac{u-3v}{u+v}=\kappa\Bigl(\frac{u}{v}\Bigr),
+$$</p>
+<p>where $\kappa$ is the trace-direction article's condensate ratio, $\kappa(\tau)=(\tau-3)/(\tau+1)$. The page's $\kappa$
+and the spectrum's ratio are the same function, and the row's effect is to replace the condensate's $\tau$ by
+$\tau_{u}=(1+4y'/y)\tau$. The case sits at $\tau_{u}=0$, where $\kappa=-3$, at every point of the line. This is not the
+statement that the ratio is a free input: $\tau_{u}$ is fixed by $t$ and by $y'/y$, and the point is that the deformation
+acts on the spectrum as a change of the coordinate the ratio is read at, not as a change of the ratio's functional form.</p>
+<p><strong>What this does not say.</strong> The two ratios are not equal at $t\neq0$: the parent's moves and the case's is $-3$
+everywhere. The difference is a rescaling of the coordinate the ratio is read at and not a reshaping of the spectrum,
+which is the precise content of "the case is rigid where the parent is displaceable".</p>
+<h2 id="what-one-point-fixes">What One Point Fixes</h2>
+<p><strong>The measurement.</strong> A spectrum measured at one field point gives four masses and therefore two distinct numbers: the
+heavy entry once and the light entry three times. Everything a single-point measurement can know is a function of those
+two, and it is worth naming what they are.</p>
+<p><strong>The two combinations.</strong> They are the mean and the spread:</p>
+<p>$$
+\overline{m}\equiv\frac{\operatorname{tr}\mathbb M}{4}=\frac{m_{H}+3m_{L}}{4},
+\qquad
+m_{L}-m_{H}=4yv .
+$$</p>
+<p>The spread is the splitting, and it is $4yv$ in both models. The mean is the mass matrix's own trace coordinate, and
+there the models part: $\operatorname{tr}\mathbb M_{\mathrm{case}}=0$ because $y\Xi_{0}$ is traceless, while
+$\operatorname{tr}\mathbb M_{\mathrm{parent}}=4(y+4y')t=4yt+16y't$ is the sum of the surviving row's trace piece and the
+deleted row's.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>what is measured</th>
+<th>the combination</th>
+<th>the case</th>
+<th>the parent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the spread of the four masses</td>
+<td>$m_{L}-m_{H}$</td>
+<td>$4yv$</td>
+<td>$4yv$</td>
+</tr>
+<tr>
+<td>the mean of the four masses</td>
+<td>$\operatorname{tr}\mathbb M/4$</td>
+<td>$0$</td>
+<td>$(y+4y')t$</td>
+</tr>
+<tr>
+<td>the ratio</td>
+<td>$m_{H}/m_{L}$</td>
+<td>$-3$</td>
+<td>$\kappa\bigl((1+4y'/y)t/v\bigr)$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What one point cannot separate.</strong> Grant the measurement and ask what it fixes about the model. The spread fixes $yv$;
+the mean fixes $(y+4y')t$, which is one combination of $y'$ and $t$ and not two. So a single spectrum cannot tell a model
+with a trace-Yukawa and a displaced field point from one with a different trace-Yukawa at the origin: only the product
+$(y+4y')t$ is measured. Separating them requires a second field point — that is, a derivative — and the derivative is
+exactly what the case's spectrum does not have.</p>
+<p><strong>The orbit picture, and what it is worth.</strong> At fixed $v$ the parent's spectra form a one-parameter family, the orbit of
+the common shift, and a single-point measurement locates a point on that orbit without determining the orbit's parameter
+separately from the coordinate. The case's family is a point: its mean is zero at every $t$, so there is no orbit to be
+on. That is the same statement as the rigidity, read as a statement about what a fit can extract rather than about what
+$t$ does.</p>
+<h2 id="where-the-difference-lives">Where the Difference Lives</h2>
+<p><strong>The derivative.</strong> Differentiate the mass matrix in the trace coordinate at fixed $v$:</p>
+<p>$$
+\partial_{t}\mathbb M_{\mathrm{parent}}=4y'\mathbb 1+y\mathbb 1=(y+4y')\mathbb 1,
+\qquad
+\partial_{t}\mathbb M_{\mathrm{case}}=0 .
+$$</p>
+<p>The first term is the deleted row's; the second is the surviving row's trace piece, which the projector removes. The
+spectrum's dependence on the trace is exactly the part of the mass matrix that the case does not have, and the article's
+whole content is that this is a derivative and not a difference.</p>
+<p><strong>Why the books cannot see it.</strong> A derivative in $t$ is not a function of the spectrum at a point; it is a statement
+about a family. Every printed number of the category is a value at one point, and every difference among values is
+invariant under the shift the derivative generates. To record the difference one would need a printed number that is a
+derivative in $t$ of a fermion quantity, and the category prints none.</p>
+<p><strong>The two guards.</strong> The corner is not destroyed, and the spacing does not move. The first holds at every $t$ in the
+case and at all but one in the parent, where the heavy mass vanishes and there is no state left to integrate out. The
+second holds because a common shift cannot change a difference, and $4y't$ and $-yt$ are both common. Together the two
+guards locate the difference exactly, in $\partial_{t}\mathbb M$, and leave nothing else for it to be.</p>
+<p><strong>The same derivative, stated once.</strong> $\partial_{t}\mathbb M=4y'\mathbb 1$ is also the derivative that moves corner 6's
+radius in the companion article. There it is read as a threshold that drifts; here as a spectrum that translates. One
+object with two consequences: the two articles each state the identity once, and neither derives more from it than it
+says, since a common shift moves positions and never spacings.</p>
+<p><strong>What the rigidity is not.</strong> It is not a symmetry of the model. The trace direction is a direction in field space like
+any other, and the scalar potential distinguishes its points: the quartic's cubic term is
+$4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}t$, non-zero for $\lambda_{1}\neq0$, so the potential
+has a slope along the line and the field knows where on it is. What is insensitive to $t$ is the fermion mass matrix alone. So
+the correct statement is "the spectrum is rigid", not "the case has a shift symmetry": a symmetry would have to act on
+$\Xi$ and leave the whole action fixed, and the action's potential is not fixed. The distinction matters because a reader
+who upgrades the rigidity to a symmetry will predict a Goldstone that the model does not have.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note says the case is rigid along the trace direction where the parent is displaceable, and the companion
+article states the two columns of masses. This article separates the two acts that produce the rigidity — the deletion of
+the row and the projector on the surviving one — and shows that the middle column, the deletion alone, is still
+displaceable. That is the correction a reader needs: the case's rigidity is not the deletion's effect alone, and the
+number $y$ that survives in the deleted-only column is not a small correction to anything.</p>
+<p>The second addition is the classification of the printed numbers. A difference is shift-invariant; a symmetric function
+is only origin-read. The two reasons are different, and the category's bookkeeping conflates them when it writes that the
+invariants do not move because they are read at the origin — true — and leaves the impression that the difference's
+absence from the books is a consequence of where the numbers are read. It is not: no origin-read number and no difference
+could record it, and that is why the spectrum's rigidity is invisible to the books by construction.</p>
+<p>The third is the rescaling. The row acts on the spectrum as $t\mapsto(1+4y'/y)t$, so the parent's ratio is the plane's
+$\kappa$ at a rescaled coordinate and the case's is $\kappa(0)=-3$. The statement is exact, it uses the same $\kappa$ as
+the trace-direction article, and it makes the guard sharp: a rescaling cannot change a difference, and it can and does
+change a ratio.</p>
+<p>The fourth is the invariants. Writing $\mathbb M=y\Xi_{0}+ct\mathbb 1$ with $c=y+4y'$ gives
+$\operatorname{tr}\mathbb M^{2}=12y^{2}v^{2}+4c^{2}t^{2}$ and
+$\operatorname{tr}\mathbb M^{4}=84y^{4}v^{4}-96y^{3}v^{3}ct+72y^{2}v^{2}c^{2}t^{2}+4c^{4}t^{4}$, so the printed
+numbers are the $t=0$ slices of explicit functions, and the price of reading them at the origin is a coefficient, not an
+unknown. The linear coefficient's $-96$ is the tree tilt's $-96$ for the trivial reason that both are $4\operatorname{tr}D^{3}$,
+and the article says so rather than letting the coincidence suggest a relation between $\lambda_{1}$ and $y$.</p>
+<p>The fifth is the tracelessness. The case's mass matrix has zero trace, so its four masses have zero mean and the parent's
+have mean $(y+4y')t$; a single-point spectrum measures the mean and the spread, and the parent's mean is the one
+combination of $y'$ and $t$ that the data fix. That is what makes the rigidity a statement about measurement and not
+only about fields: separating $y'$ from $t$ needs a derivative in the field, and the case's spectrum has none to give.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$y$, $y'$</td>
+<td>the traceless Yukawa coupling, and the deleted trace one</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$, $t$, $\tau$</td>
+<td>the traceless part, $t=\tfrac14\operatorname{tr}\Xi$, and $\tau=t/v$</td>
+</tr>
+<tr>
+<td>$D$</td>
+<td>$\operatorname{diag}(-3,1,1,1)$, a direction in field space, not a vacuum expectation value</td>
+</tr>
+<tr>
+<td>$\mathbb M$</td>
+<td>the fermion mass matrix, $y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$ in the parent and $y\Xi_{0}$ in the case</td>
+</tr>
+<tr>
+<td>$m_{H}$, $m_{L}$</td>
+<td>the heavy entry and the light entry, once and three times</td>
+</tr>
+<tr>
+<td>$u$</td>
+<td>$(1+4y'/y)t$, the rescaled trace coordinate</td>
+</tr>
+<tr>
+<td>$\kappa$</td>
+<td>$\ell/q$ on the condensate's plane, equivalently $(u-3v)/(u+v)$ for the spectrum</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-radius-that-moves-with-the-trace.html">The Radius That Moves With the Trace</a>. The same derivative read as the radius of corner 6.</li>
+<li><a href="the-potential-the-row-never-entered.html">The Potential the Row Never Entered</a>. What corner 7 finds in the potential while it is finding this rigidity.</li>
+<li><a href="the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter.html">The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter</a>. The case's mass matrix and the fork over which operator the loop uses.</li>
+<li><a href="the-deleted-row-is-invisible-where-the-numbers-are-taken.html">The Deleted Row Is Invisible Where the Numbers Are Taken</a>. The same spectrum in two columns, and the printed numbers.</li>
+<li><a href="the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html">The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$</a>. $\kappa$, $\tau$ and the Möbius map this article reuses.</li>
+<li><a href="the-chain-of-the-traceless-yukawa-case.html">The Chain of the Traceless-Yukawa Case</a>. Why the fermion determinant depends on $\Xi_{0}$ and not on the trace.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

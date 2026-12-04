@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Transmutation That Is Not the Instanton — Biquaternion Universe</title>
+  <meta name="description" content="The question. Two exponentials stand in this corpus: the instanton weight at, and the transmuted amplitude. Both are exponentials of a small number&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-transmutation-that-is-not-the-instanton">The Transmutation That Is Not the Instanton</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-transmutation-that-is-not-the-instanton_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Two exponentials stand in this corpus: the instanton weight
+$e^{-8\pi^{2}/g_{4}^{2}}=9.0\times10^{-48}$ at $M_{X}$, and the transmuted amplitude
+$\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$. Both are exponentials of a small number's reciprocal, and both are called
+"the scale". Are they the same mechanism?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;e^{-8\pi^{2}/g_{4}^{2}}\ \text{is a function of } g_{4} \text{ alone and the double deletion cannot reach it; the case's scale is } e^{-2(f/A+c)} \text{ with every sector inside } A;\ \text{same shape, different argument.}\;}
+$$</p>
+<p><strong>The claim.</strong> The instanton weight is built from $g_{4}$ and from nothing else, so the deletion of the two scalar
+masses leaves it exactly where it was. That is the content, because it separates two exponentials that are easy to
+confuse. The case's scale is an exponential of $f/A$, a ratio in which the four quartics sit in the numerator and
+<em>every</em> sector sits in the denominator — the scalar Hessian, the gauge term $3g_{4}^{4}\sum_{a}w_{a}^{2}$, and the
+Yukawa term. The instanton's suppression is the gauge coupling alone. One number therefore survives the case
+untouched, and it is not the case's scale.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$. The instanton figure is the parent's, quoted at
+$M_{X}$ with $\alpha_{4}=0.0581$; the transmutation formula is quoted with $c$ kept. No value of $\lambda_{i}$, $y$,
+$y'$ or the dilaton mass is claimed, and the case is a point and not a limit, so nothing here carries an error bar in
+either scalar mass.</p>
+<p><strong>Position.</strong> The strong-coupling article, on the shelf <em>The One-Loop Coefficient</em>, in <em>Biquaternion Universe
+Primordial Model Massless-Scalar</em>. It is deliberately narrower than
+<a href="what-the-coefficient-is-for-in-the-massless-scalar-case.html">What the Coefficient Is For in the Massless-Scalar Case</a>,
+which establishes that the case's transmutation is a transmutation; this article's subject is the one number the
+deletion cannot reach and the error of borrowing its magnitude.</p>
+<h2 id="the-number-the-deletion-cannot-reach">The Number the Deletion Cannot Reach</h2>
+<p><strong>The weight.</strong> $e^{-8\pi^{2}/g_{4}^{2}}$ is the exponential that suppresses a gauge-field topology change, and at
+$M_{X}$ the corpus prints $9.0\times10^{-48}$. Its argument is $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$, of order a
+hundred at the matching scale, which is where the forty-eight orders live.</p>
+<p><strong>Why the deletion cannot reach it.</strong> The two deleted coefficients are $\mu_{\Xi}^{2}$ and $\mu_{s}^{2}$, the masses of
+$\operatorname{tr}\Xi^{2}$ and $(\operatorname{tr}\Xi)^{2}$. Neither occurs in $g_{4}$, and neither occurs in the
+exponent $8\pi^{2}/g_{4}^{2}$. A number built from one coupling is not touched by a deletion that removes none of that
+coupling's inputs.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>what its exponent is built from</th>
+<th>does the double deletion reach it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the instanton weight</td>
+<td>$g_{4}$ alone</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the transmuted amplitude</td>
+<td>$f/A$, with every sector in $A$</td>
+<td>yes: both the quartics and the trace enter</td>
+</tr>
+<tr>
+<td>the gauge running</td>
+<td>$b_{0}=34/3$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the mean-field remainder</td>
+<td>$N=4$</td>
+<td>no, and it is a warning rather than a number</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The precision the table needs.</strong> Of the nine corners, this one keeps both its printed number and its subject, and it
+is the only one that does. The classical corner also prints a number the deletion cannot reach — $\alpha_{4}/\pi$ —
+but the corner itself is where the case has nothing left to say, so its number survives without its subject. The
+mean-field corner's quarter is not a number in this sense; the parent calls it a warning. The strong-coupling corner
+is untouched for a reason that will matter below: it is the one limit of the nine that does not live in the scalar
+sector.</p>
+<p><strong>What the weight measures.</strong> It is a weight, not a remainder, and it counts something about gauge-field
+configurations rather than something about a potential's stationary point. That is why the deletion does not disturb
+it: nothing in the count is a scalar mass. The distinction is the article's hinge, and it is worth stating before the
+case's own exponent is written down.</p>
+<h2 id="what-the-cases-exponent-is-made-of">What the Case's Exponent Is Made Of</h2>
+<p><strong>The coefficient.</strong> The case's transmutation is driven by $A(\hat U)$, and the version that shows its structure is</p>
+<p>$$
+A(\hat U)=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\hat U)+3g_{4}^{4}\sum_{a}w_{a}^{2}(\hat U)
+-4\sum_{i=1}^{4}\bigl(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U\bigr)^{4}\Bigr).
+$$</p>
+<p><strong>The three sectors, additively.</strong> $\operatorname{tr}H^{2}$ is the scalar Hessian's spectrum in the background;
+$3g_{4}^{4}\sum_{a}w_{a}^{2}$ is the connection determinant with the weights of $\mathrm{ad}(\hat U)$; the last term is
+the Yukawa determinant with the four fermion masses in units of $\phi$. Every sector the case has contributes, and
+they contribute with different signs.</p>
+<p><strong>The ratio.</strong> The amplitude is $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$, so the exponent's argument is $f/A$: the tree
+quartic form over the sum of the three determinants. The quartics sit on top and the whole content sits underneath.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the exponent</th>
+<th>its numerator</th>
+<th>its denominator</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the instanton's $8\pi^{2}/g_{4}^{2}$</td>
+<td>a constant</td>
+<td>$g_{4}^{2}$</td>
+</tr>
+<tr>
+<td>the case's $f/A$</td>
+<td>$f$, the four quartics on the direction</td>
+<td>the scalar Hessian, the gauge weights, the Yukawa masses</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the denominator is the interesting part.</strong> $f/A$ is a coupling over a coupling squared, so it is large exactly
+when the quartics are small; and the denominator is not one coupling squared but a sum over the case's three
+determinants, each of which depends on the direction. That is why the case's exponent carries a <em>direction</em> at all,
+and why the selection rule $f/A+c-\ln A$ has something to minimise. An exponent built from one coupling has no
+direction in it.</p>
+<p><strong>What the $\tfrac{1}{64\pi^{2}}$ does.</strong> It is the loop factor, and it is the same order in both exponentials. The
+difference between them is not the loop counting; it is what is being counted inside.</p>
+<h2 id="same-shape-different-argument">Same Shape, Different Argument</h2>
+<p><strong>The shape.</strong> Both exponentials have the form $e^{-\text{large}}$, with the large number a ratio of couplings, and
+both convert dimensionless input into a dimensionful output only when multiplied by a scale that the formula itself
+supplies. In the instanton's case that scale is $\mu$ and the weight is a probability; in the case's, the scale is
+$\mu$ and the weight is an amplitude.</p>
+<p><strong>The argument, on the instanton's side.</strong> One coupling. No direction. No fermions. No trace. The exponent is a
+number the moment $g_{4}$ is a number, and it is the same number at every point of the scalar field space.</p>
+<p><strong>The argument, on the case's side.</strong> A ratio whose numerator is a quartic form and whose denominator is a sum of
+three background-dependent determinants. It varies with $\hat U$, it vanishes where $f$ vanishes, and it is the
+object the vacuum minimises.</p>
+<p><strong>The test a reader can apply.</strong> Ask what happens to the exponent when the quartics are changed. The instanton's
+answer: nothing, because no quartic occurs in it. The case's answer: the numerator changes linearly and the
+denominator changes through $H$, so the exponent moves. An exponent that does not notice the quartics cannot be the
+case's exponent, and an exponent that notices nothing but $g_{4}$ is the instanton's.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>the instanton's exponent</th>
+<th>the case's exponent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>does it see the quartics?</td>
+<td>no</td>
+<td>yes, in the numerator</td>
+</tr>
+<tr>
+<td>does it see the direction $\hat U$?</td>
+<td>no</td>
+<td>yes, in numerator and denominator</td>
+</tr>
+<tr>
+<td>does it see the fermions?</td>
+<td>no</td>
+<td>yes, through the Yukawa determinant</td>
+</tr>
+<tr>
+<td>is it minimised over anything?</td>
+<td>no</td>
+<td>yes: $f/A+c-\ln A$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-borrowing-the-forty-eight-orders-would-cost">What Borrowing the Forty-Eight Orders Would Cost</h2>
+<p><strong>The temptation.</strong> Both numbers are exponentials, both are tiny, and both are called the origin of a scale.
+Identifying them would give the case's hierarchy a size — forty-eight orders — for free, and would let an article
+quote a number where the case quotes a formula.</p>
+<p><strong>The first cost: the wrong coupling.</strong> The case's exponent is a ratio of the quartics to a sum of three
+determinants. If its size were the instanton's, the generated scale would be attributed to $g_{4}$'s smallness, and
+the quartics — which are the case's only dimensionless couplings in the potential — would have no rôle. The
+transmutation would then be a gauge effect, and the case's central computation, which minimises over the quartics,
+would be describing something else.</p>
+<p><strong>The second cost: no direction.</strong> An exponent built from $g_{4}$ alone is constant on the whole field space, so it
+selects no $\hat U$. The case's vacuum is at the direction that minimises $f/A+c-\ln A$; a borrowed exponent would
+leave the direction unexplained, and the identity, the even split, the one-against-three and the rank-one directions
+would be indistinguishable.</p>
+<p><strong>The third cost: the wrong kind of object.</strong> The instanton's exponential weights a configuration; the case's
+exponential fixes a stationary point of a potential. One is a probability for a topology change, the other is a
+condensate's amplitude. They are computed from different objects, in different variables, and with different
+dimensional bookkeeping.</p>
+<p><strong>What survives of the comparison.</strong> The shape. It is genuinely useful to know that both are exponentials of a ratio
+of couplings, because it tells a reader where to look for the mechanism: in a running coupling whose beta function
+integrates to a logarithm. What does not survive is the magnitude, and the article's guard is that the magnitude is
+what a reader is most likely to carry across.</p>
+<h2 id="what-the-corpus-knows-and-what-it-cannot-quote">What the Corpus Knows, and What It Cannot Quote</h2>
+<p><strong>An asymmetry of inputs.</strong> The instanton's number is quotable because it is a function of the one coupling the corpus
+imports with a value. The case's exponent is not, because $f$ and $A$ are functions of the quartics and the Yukawa
+numbers, and the corpus has no values for those.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>its inputs</th>
+<th>value in the corpus</th>
+<th>quotable as a number?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_{0}$</td>
+<td>the representation census</td>
+<td>$34/3$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\alpha_{4}(M_{X})$</td>
+<td>one imported measurement</td>
+<td>$0.0581$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the instanton weight</td>
+<td>$g_{4}$ alone</td>
+<td>$9.0\times10^{-48}$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$f/A$</td>
+<td>the quartics, the Yukawas, $\hat U$</td>
+<td>a formula</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the asymmetry protects.</strong> The two exponentials cannot be confused while one of them has a number and the other
+has a direction in it. The absence of values is doing argumentative work here, not merely recording a gap.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's fifth claim is a paragraph, and the coefficient article already states that the case's
+transmutation is a transmutation rather than a correction. This article does neither job again. It establishes the
+narrow point that the instanton weight is the one number among the nine that keeps both its value and its corner, and
+it converts "same shape, different argument" into a table of four questions a reader can put to any candidate
+exponent. The forty-eight orders are then shown to cost three specific things — the wrong coupling, no direction, the
+wrong kind of object — rather than being dismissed as a confusion.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{4}$</td>
+<td>the gauge coupling, $0.854$ at $M_{X}$</td>
+</tr>
+<tr>
+<td>$\alpha_{4}$</td>
+<td>$g_{4}^{2}/4\pi=0.0581$ at $M_{X}$</td>
+</tr>
+<tr>
+<td>$A(\hat U)$</td>
+<td>the one-loop coefficient over $64\pi^{2}$</td>
+</tr>
+<tr>
+<td>$f(\hat U)$</td>
+<td>the tree quartic form on the direction, $\phi^{2}=\operatorname{tr}\hat U^{2}$</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>the weighted mean of $\ln k_{i}$, $B=Ac$</td>
+</tr>
+<tr>
+<td>$w_{a}$</td>
+<td>the weights of $\mathrm{ad}(\hat U)$</td>
+</tr>
+<tr>
+<td>$\phi_{*}$</td>
+<td>the generated amplitude, $\mu e^{-\frac14-\frac12(f/A+c)}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="what-the-coefficient-is-for-in-the-massless-scalar-case.html">What the Coefficient Is For in the Massless-Scalar Case</a>. The transmutation in words, and why the case has no input scale.</li>
+<li><a href="the-one-loop-coefficient-of-the-massless-scalar-case.html">The One-Loop Coefficient of the Massless-Scalar Case</a>. The arithmetic of $A$ and the inherited $\tfrac{34}{3}$.</li>
+<li><a href="the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case</a>. The selection rule and the generated spectrum.</li>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling</a>. $b_{0}=34/3$ and the running of $\alpha_{4}$.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Length That Exists Only Because of the Loop — Biquaternion Universe</title>
+  <meta name="description" content="The question. The short-wavelength corner is written with a ratio. The denominator is the process&#x27;s; the numerator is the theory&#x27;s. What happens to a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-length-that-exists-only-because-of-the-loop">The Length That Exists Only Because of the Loop</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-length-that-exists-only-because-of-the-loop_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The short-wavelength corner is written with a ratio $\varepsilon=\bar\lambda_{C}/\lambda$. The
+denominator is the process's; the numerator is the theory's. What happens to a corner whose numerator is zero on every
+component of the theory?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\bar\lambda_{C}=\frac{\hbar}{2\pi mc}\ \text{needs an } m;\ \text{at tree level all sixteen have } m=0,\ \text{so } \varepsilon \text{ has no numerator — and at the minimum the numerator is itself the loop's output.}\;}
+$$</p>
+<p><strong>The claim.</strong> $\varepsilon$ needs a Compton wavelength, and a Compton wavelength needs a mass. At tree level sixteen
+of sixteen components have zero mass, so the numerator does not exist for any of them, and the corner's parameter is
+undefined rather than small. At the one-loop minimum the masses are generated and the numerator exists — but it is
+then a <em>loop</em> quantity, so $\varepsilon$'s numerator is the output of the calculation $\varepsilon$ is supposed to
+organise. And because a massless mode has no rest frame, the identity $\varepsilon=1/(\gamma\beta)$ is likewise
+undefined at tree level on all sixteen.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$. One loop where the minimum is mentioned; leading log.
+The case is a point and not a limit, so the zero masses are values and not limits, and no error bar in $\mu_{\Xi}$ or
+$\mu_{s}$ is owed anywhere in this article.</p>
+<p><strong>Position.</strong> The short-wavelength article, on the shelf <em>The Solutions</em>, in <em>Biquaternion Universe Primordial Model
+Massless-Scalar</em>. Its companion among the ten is
+<a href="the-limit-that-fails-where-the-answer-is-least-determined.html">The Limit That Fails Where the Answer Is Least Determined</a>,
+which is the same failure — a parameter that needs a mass — in the derivative expansion rather than in the wavelength
+ratio.</p>
+<h2 id="what-the-parameter-is-made-of">What the Parameter Is Made Of</h2>
+<p><strong>The ratio.</strong> The corner asks what happens when the wavelength of the probe is long compared with the theory's own
+quantum length. Written as a ratio of two lengths, it is</p>
+<p>$$
+\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\,\lambda}.
+$$</p>
+<p><strong>The three ingredients, and which belongs to whom.</strong> $\lambda$ is the process's, and it always exists. $m$ is the
+theory's, and it is what the corner is really about. $\varepsilon$ is the ratio, and its smallness is a statement
+about a hierarchy between a probe and a particle.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>ingredient</th>
+<th>whose it is</th>
+<th>at tree level here</th>
+<th>at the one-loop minimum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\lambda$</td>
+<td>the process</td>
+<td>present</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$\bar\lambda_{C}=\hbar/2\pi mc$</td>
+<td>the theory</td>
+<td>absent: $m=0$ on all sixteen</td>
+<td>present: $m_{i}$ from $\partial^{2}V_{\mathrm{eff}}$</td>
+</tr>
+<tr>
+<td>$\varepsilon=\bar\lambda_{C}/\lambda$</td>
+<td>the ratio</td>
+<td>undefined</td>
+<td>defined, and a loop object</td>
+</tr>
+<tr>
+<td>$\varepsilon=1/(\gamma\beta)$</td>
+<td>the boost</td>
+<td>undefined: no rest frame</td>
+<td>defined per massive mode</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the table is the article.</strong> Two of the four rows are the same statement read twice: the ratio and the identity
+both presuppose a mass, and the mass is the one thing the case does not have at tree level. A reader who expects the
+corner to become "very small" has the direction of the failure wrong.</p>
+<p><strong>What the corner normally buys.</strong> In a theory with a mass, $\varepsilon\ll1$ licenses an expansion: the amplitude's
+dependence on the short length is dropped, interference is dropped, and the eikonal phase is all that remains. Every
+one of those steps is a statement about a ratio of the probe's wavelength to the particle's Compton wavelength, so
+every one of them is unavailable when the second length is infinite.</p>
+<h2 id="the-numerator-at-tree-level">The Numerator at Tree Level</h2>
+<p><strong>Sixteen of sixteen.</strong> The tree spectrum is the three rows of the parent with the scalar gap removed: sixteen scalars
+at $\omega=\lvert\mathbf k\rvert$, fifteen connections at $\omega=\lvert\mathbf k\rvert$, eight Weyl fields at
+$\omega=\lvert\mathbf k\rvert$. The scalar row is the one that matters, because it is the one the corner's parameter
+was attached to.</p>
+<p><strong>What "no Compton wavelength" means.</strong> Not $\bar\lambda_{C}=\infty$ as a limit, but the absence of the quantity. The
+Compton wavelength is $\hbar/2\pi mc$; with $m=0$ the expression has no value, and the object it names — the length
+at which a particle's phase coherently winds — does not exist. An infinite Compton wavelength would license the
+statement "$\varepsilon$ is very small at every $\lambda$"; the truth is that $\varepsilon$ is not a number at all.</p>
+<p><strong>The contrast with the sibling, in one line.</strong> In the massless-traceless case the trace kept $4\mu_{s}$, so exactly
+one of the sixteen had a Compton wavelength and the corner had one component on which to run. Here the second
+deletion removes that component, so the corner has none.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>scalars with $m\neq0$ at tree level</th>
+<th>the corner's tree-level status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>sixteen, at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$</td>
+<td>available</td>
+</tr>
+<tr>
+<td>massless-traceless, $\mu_{\Xi}=0$</td>
+<td>one, the trace at $4\mu_{s}$</td>
+<td>available on one component</td>
+</tr>
+<tr>
+<td>this case, $\mu_{\Xi}=\mu_{s}=0$</td>
+<td>none</td>
+<td>no numerator on any component</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why this is a statement about the corner and not about the theory.</strong> The theory still has a short-distance
+structure: it has a running, a one-loop logarithm and a subtraction point. What it does not have is a particle whose
+Compton wavelength could be compared with a probe's. The corner's parameter is a <em>mass</em> ratio in disguise, and the
+case has no mass to put in it.</p>
+<h2 id="the-numerator-at-the-minimum">The Numerator at the Minimum</h2>
+<p><strong>The masses come back.</strong> At the one-loop minimum the sixteen masses are the eigenvalues of the Hessian of
+$V_{\mathrm{eff}}$ at $\phi_{*}\hat U_{*}$, and they are proportional to $\phi_{*}$, the generated scale. So
+$\bar\lambda_{C}$ exists for every component, and $\varepsilon$ is a number again: $\hbar/2\pi m_{i}c\lambda$ for the
+mode $i$.</p>
+<p><strong>What that costs.</strong> The numerator is now the output of the very calculation the corner is supposed to organise. The
+short-wavelength expansion is a device for simplifying an amplitude; here the small parameter's defining length is
+produced by computing the potential that generates the mass. So the corner does not simplify the case's calculation —
+it consumes its answer and returns a ratio.</p>
+<p><strong>Why that is not a circularity charge.</strong> It would be circular only if the article claimed the corner <em>derives</em> the
+mass. It does not: the mass comes from the Hessian of $V_{\mathrm{eff}}$, which is a separate computation, and the
+corner uses the result. The point is an ordering one. In a theory with an input mass the corner can be applied before
+the dynamics are solved; here it cannot, because there is no mass until the dynamics are solved.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>a theory with an input mass</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>when does $\varepsilon$ exist?</td>
+<td>before any loop is computed</td>
+<td>only after the one-loop minimum is found</td>
+</tr>
+<tr>
+<td>what fixes the numerator?</td>
+<td>the Lagrangian's mass parameter</td>
+<td>the curvature of $V_{\mathrm{eff}}$ at $\phi_{*}$</td>
+</tr>
+<tr>
+<td>what does the corner simplify?</td>
+<td>the amplitude, at fixed $m$</td>
+<td>the amplitude, at a mass it did not supply</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The ordering statement, once.</strong> A small parameter is a tool for organising a calculation. A parameter whose value is
+another calculation's output can still be used, but it cannot be used first, and it cannot be used to justify
+neglecting the terms that produced it.</p>
+<h2 id="the-identity-and-the-rest-frame">The Identity and the Rest Frame</h2>
+<p><strong>What the identity says.</strong> In the parent the corner's parameter is identified with a boost's inverse Lorentz factor,
+$\varepsilon=1/(\gamma\beta)$, on the scalars. That identification is what lets the short-wavelength corner be read as
+a kinematic corner: long probe wavelength, non-relativistic mode, the same small number on both sides.</p>
+<p><strong>Why a rest frame is needed.</strong> $\gamma$ and $\beta$ are defined relative to a frame in which the mode is at rest. A
+massless mode has no such frame: it moves at $c$ in every inertial frame, so there is no boost that would bring it to
+rest and no $\beta$ to divide by. The right-hand side of the identity is therefore not zero and not infinite; it is
+undefined, for the same reason $\bar\lambda_{C}$ is.</p>
+<p><strong>All sixteen, and not fifteen.</strong> The trace is not an exception. $\mu_{s}$ is deleted with $\mu_{\Xi}$, so the trace
+is massless at the symmetric point like the other fifteen, and the identity fails on the whole sixteen-component
+multiplet. That is the one place where this case's bookkeeping is simpler than the sibling's: there is no entry to set
+aside, so there is no exception to state.</p>
+<p><strong>What the identity would need.</strong> A frame. In the broken phase each massive mode has one, and there the identity
+holds mode by mode. So the identity's failure and the ratio's failure are one failure, seen in a kinematic and in a
+length language.</p>
+<h2 id="the-corner-in-the-broken-phase">The Corner in the Broken Phase</h2>
+<p><strong>The guard, in as many words.</strong> The corner is not destroyed in the broken phase. There it works, with a numerator it
+did not supply: the sixteen masses exist, $\varepsilon$ is a number for each mode, and the expansion it licenses is
+the ordinary one.</p>
+<p><strong>What the corner still cannot do there.</strong> It cannot be used to argue that the mass is negligible relative to the
+probe, because the mass is $\phi_{*}$-sized and $\phi_{*}$ is the case's only scale. A reader who applies the corner
+to drop the mass terms in the broken phase has dropped the condensate along with them.</p>
+<p><strong>What the corner is in this case, in one sentence.</strong> A ratio of two lengths in which the theory's length is a
+one-loop output, so the corner is available exactly where the loop has already been done and unavailable where the
+loop is what one is trying to do.</p>
+<h2 id="three-things-a-corner-needs">Three Things a Corner Needs</h2>
+<p><strong>A checklist.</strong> A corner needs a ratio whose denominator exists, a hierarchy between the two sides, and a first
+omitted term smaller than the term kept. The first two are what the parameter's smallness encodes; the third is what
+makes dropping anything legitimate.</p>
+<p><strong>How the case scores.</strong> At tree level it fails the first: the denominator is $\hbar/2\pi mc$ with $m=0$. At the
+minimum it passes all three, because the mass exists, the wavelength is the process's, and the terms beyond
+$\varepsilon$ are ordered by it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>condition</th>
+<th>at tree level</th>
+<th>at the one-loop minimum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a denominator that exists</td>
+<td>fails: $m=0$ on all sixteen</td>
+<td>passes: $m_{i}\neq0$</td>
+</tr>
+<tr>
+<td>a hierarchy</td>
+<td>undefined, so no hierarchy</td>
+<td>the process supplies $\lambda$</td>
+</tr>
+<tr>
+<td>a first omitted term that is smaller</td>
+<td>no term to compare</td>
+<td>the next order in $\varepsilon$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the third row matters.</strong> A small ratio is useless if the expansion it orders has no second term to reach.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's row is one line: "no numerator at tree level". This article separates the numerator from the
+denominator, shows that the corner's parameter is a mass ratio in disguise, states the ordering consequence — a small
+parameter cannot be used to organise the calculation that produces it — and treats the boost identity separately,
+because its failure has a kinematic reason (no rest frame) that a reader can check without any loop at all. It also
+fixes the comparison with the massless-traceless sibling, where exactly one component kept a Compton wavelength.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varepsilon$</td>
+<td>$\bar\lambda_{C}/\lambda$, the short-wavelength parameter</td>
+</tr>
+<tr>
+<td>$\bar\lambda_{C}$</td>
+<td>$\hbar/2\pi mc$, the reduced Compton wavelength</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>the probe's wavelength, the process's</td>
+</tr>
+<tr>
+<td>$\gamma,\beta$</td>
+<td>the boost data of a mode with a rest frame</td>
+</tr>
+<tr>
+<td>$m_{i}$</td>
+<td>eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}\hat U_{*}$</td>
+</tr>
+<tr>
+<td>$\phi_{*}$</td>
+<td>the generated amplitude, the only scale in the phase</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-solutions-of-the-massless-scalar-case.html">The Solutions of the Massless-Scalar Case</a>. The tree spectrum of sixteen zeroes.</li>
+<li><a href="the-limit-that-fails-where-the-answer-is-least-determined.html">The Limit That Fails Where the Answer Is Least Determined</a>. The same failure in the derivative expansion.</li>
+<li><a href="the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case</a>. Where the masses at the minimum come from.</li>
+<li><a href="nothing-at-tree-level-to-approximate.html">Nothing at Tree Level to Approximate</a>. The spectrum's absence as one of three.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

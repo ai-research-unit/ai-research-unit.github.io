@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sign the Loop Supplies — Biquaternion Universe</title>
+  <meta name="description" content="The question. The decoupling corner is: at energies far below the scalar masses, the scalars leave the effective theory one threshold at a time. In the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-sign-the-loop-supplies">The Sign the Loop Supplies</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-sign-the-loop-supplies_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The decoupling corner is $E/\mu_{\Xi}\to0$: at energies far below the scalar masses, the scalars
+leave the effective theory one threshold at a time. In the parent the two thresholds are $\mu_{\Xi}$ and
+$\mu_{\Xi}+4\mu_{s}$, and which comes first is fixed by the sign of $\mu_{s}$. What does the corner do when
+$\mu_{s}=0$?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{both thresholds merge at }\mu_{\Xi},\ \text{so the parent's two-step order is lost; the loop then regenerates }\mu_{s}^{\lambda}\propto\lambda_{1}+10\lambda_{3}+12\lambda_{4},\ \text{and its sign re-separates them.}\;}
+$$</p>
+<p><strong>The claim.</strong> At $\mu_{s}=0$ both thresholds are $\mu_{\Xi}$: one step, and no order to fix. The corner's
+parameter is defined everywhere and its structure has collapsed. The loop then regenerates
+$\mu_{s}^{\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$,
+which supplies a sign determined by the quartics' combination, and with it re-separates the merged threshold by
+$4\mu_{s}^{\lambda}$. So the question "which of the trace and the fifteen decouples first?", which the parent
+could not answer because nobody measured $\mu_{s}$'s sign, is answered here by the quartics.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{s}=0$ and $\mu_{\Xi}&gt;0$. The case is a value and not a limit, so
+no statement carries a $\mu_{s}$ error bar. The calculation is at one loop, and the sign of the regenerated split
+is a quartic combination the corpus does not evaluate; the article states the dependence and not a value.</p>
+<p><strong>Position.</strong> The decoupling article, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe Primordial Model
+Degenerate-Scalar</em>. Its companion is <em>The Corner That Is Exactly One</em>, the other corner whose parameter stops
+being an ordinary number, and its source is <em>The Effective Theory of the Degenerate-Scalar Case</em>, which computes
+the regenerated trace mass.</p>
+<h2 id="two-steps-and-an-order">Two Steps and an Order</h2>
+<p><strong>The parent's thresholds.</strong> At $\mu_{s}\neq0$ the sixteen sit at two masses: fifteen at $\mu_{\Xi}$ and one at
+$\mu_{\Xi}+4\mu_{s}$. Decoupling as $E$ falls passes two thresholds. Each threshold removes a block from the
+effective theory, and the order in which they are passed is the order of the two masses.</p>
+<p><strong>Why the order matters.</strong> The order is not cosmetic. If the trace is heavier, the fifteen decouple first and the
+trace is the last scalar in the effective theory; if the trace is lighter, the reverse. The intermediate effective
+theory between the two thresholds has a different scalar content in the two cases, and its matching conditions
+differ.</p>
+<p><strong>What fixes the order.</strong> The sign of $\mu_{s}$. A positive $\mu_{s}$ puts the trace above the fifteen; a negative
+one puts it below. The magnitude sets the separation $4|\mu_{s}|$, and the sign sets which threshold is crossed
+first.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>what it depends on</th>
+<th>does the corpus supply it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fifteen's threshold</td>
+<td>$\mu_{\Xi}$</td>
+<td>as a symbol, not a value</td>
+</tr>
+<tr>
+<td>the trace's threshold</td>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+<td>as a symbol, not a value</td>
+</tr>
+<tr>
+<td>the separation of the thresholds</td>
+<td>$4\lvert\mu_{s}\rvert$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the order of the thresholds</td>
+<td>$\operatorname{sign}\mu_{s}$</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The last row.</strong> It is the one the parent's corner cannot write. The corpus never supplies the sign of
+$\mu_{s}$, so the parent can say that there are two steps and cannot say which comes first.</p>
+<h2 id="the-sign-nobody-measured">The Sign Nobody Measured</h2>
+<p><strong>What a sign would need.</strong> A measurement of $\mu_{s}$, or a computation that fixes it, or a symmetry that
+correlates it with something else. The phase has none of the three. $\mu_{s}$ is a coefficient of the potential,
+and its value is a parameter of the model.</p>
+<p><strong>What the corpus does say.</strong> It says the trace term buys the trace a mass $\mu_{\Xi}+4\mu_{s}$ and a split
+$4\mu_{s}$, and that any statement of the form "the trace is heavier" is a statement that $\mu_{s}$ is positive.
+It does not make that statement.</p>
+<p><strong>Why the corner is still well defined.</strong> A corner does not need its parameter's value to exist. The decoupling
+limit is a limit in $E/\mu_{\Xi}$, and its structure — two thresholds, two steps, one order — is a statement
+about the spectrum. The missing sign costs the corner its <em>ordering</em>, not its existence.</p>
+<p><strong>What that means for the parent's article.</strong> The parent's decoupling corner can state that the effective theory
+has one intermediate regime and cannot name which scalar dominates it. That is a real limitation and it is not a
+gap in the limit; it is a gap in the model's parameters.</p>
+<h2 id="one-threshold-no-order">One Threshold, No Order</h2>
+<p><strong>At the value.</strong> With $\mu_{s}=0$ the trace mass $\mu_{\Xi}+4\mu_{s}$ falls to $\mu_{\Xi}$, and the fifteen's mass
+was $\mu_{\Xi}$ already. The two thresholds coincide. One step, sixteen units, at one energy.</p>
+<p><strong>What collapses.</strong> The intermediate regime disappears, because there is no interval between the two thresholds.
+The order to be fixed disappears with it: there is nothing to order. The corner's parameter $E/\mu_{\Xi}$ is still
+defined at every $E$, so the corner is not undefined; it is structural, and its structure has collapsed.</p>
+<p><strong>What is not lost.</strong> The scalars still decouple. Their masses are still $\mu_{\Xi}$, still positive, and still
+the same for all sixteen. So the decoupling itself is intact; what is missing is any statement about which
+sixteenth leaves first, because they leave together.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>level</th>
+<th>thresholds</th>
+<th>intermediate regime</th>
+<th>order to fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent at tree</td>
+<td>$\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$</td>
+<td>yes</td>
+<td>$\operatorname{sign}\mu_{s}$</td>
+</tr>
+<tr>
+<td>this case at tree</td>
+<td>$\mu_{\Xi}$ only</td>
+<td>no</td>
+<td>none</td>
+</tr>
+<tr>
+<td>this case at one loop</td>
+<td>$\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}^{\lambda}$</td>
+<td>yes, narrow</td>
+<td>$\operatorname{sign}(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The third row is the article.</strong> The loop does not leave the corner collapsed. It writes back a trace mass, and
+with it a second threshold and a new order.</p>
+<h2 id="the-loop-writes-a-sign">The Loop Writes a Sign</h2>
+<p><strong>The regenerated coefficient.</strong> The one-loop split's scalar piece is
+$B_{\lambda}=\frac{\mu_{\Xi}}{4\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$,
+and dividing by four gives the trace mass the loop writes,</p>
+<p>$$
+\mu_{s}^{\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}\Bigl(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1\Bigr)
+\bigl(\lambda_{1}+10\lambda_{3}+12\lambda_{4}\bigr).
+$$</p>
+<p><strong>Where the sign comes from.</strong> From the combination $\lambda_{1}+10\lambda_{3}+12\lambda_{4}$, and from the
+logarithm. The logarithm's sign depends on the subtraction point through $\ln(\mu_{\Xi}/\mu^{2})-1$; the quartic
+combination's sign depends on the quartics. Both are numbers the case can in principle have, and neither is
+evaluated in the corpus.</p>
+<p><strong>What the sign does to the spectrum.</strong> A nonzero $\mu_{s}^{\lambda}$ puts the trace at
+$\mu_{\Xi}+4\mu_{s}^{\lambda}$, above or below the fifteen depending on the sign. So the merged threshold is
+re-separated by $4\mu_{s}^{\lambda}$, and the two-step structure returns with an order the loop chooses.</p>
+<p><strong>What the loop does not do.</strong> It does not restore the parent's order. The parent's order was set by the tree
+parameter $\mu_{s}$, which nobody measured. The case's order is set by the quartics, which are different numbers
+and need not have the same sign as the parent's $\mu_{s}$.</p>
+<p><strong>The new question and its answer.</strong> The question "which decouples first?" is now a question about the quartics
+and the subtraction point. It has an answer in principle, and the answer is not the parent's: the parent could
+not answer it at all.</p>
+<h2 id="what-the-dependence-is-and-is-not">What the Dependence Is and Is Not</h2>
+<p><strong>What is stated.</strong> The sign of the regenerated trace mass depends on the sign of
+$\lambda_{1}+10\lambda_{3}+12\lambda_{4}$ and on the sign of $\ln(\mu_{\Xi}/\mu^{2})-1$. That is the article's
+content: a dependence, stated exactly, on quantities the model contains.</p>
+<p><strong>What is not stated.</strong> The value of either sign. The corpus does not evaluate the quartic combination, and it
+does not fix the subtraction point at $\mu_{\Xi}$ in a way that would settle the logarithm. The article does not
+invent either number.</p>
+<p><strong>Why that is enough.</strong> A dependence is a statement about the model even when its inputs are unmeasured. It says
+that the decoupling order in this category is not a free parameter: it is a function of the quartics, and a
+measurement of the quartics would determine it. That is stronger than the parent, whose order is a free sign.</p>
+<p><strong>What a reader should not conclude.</strong> That the case has answered the decoupling question numerically. It has
+answered it structurally. The numerical answer waits on the quartics, and the article says so.</p>
+<p><strong>The comparison with the parent's corner.</strong> The parent's corner is limited by a parameter nobody measured. The
+case's corner is limited by a combination nobody evaluated. The two limitations are of the same kind, and the
+case's is the more informative: it names the combination.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that the decoupling corner's two steps merge at the value and that the loop supplies a
+new sign. This article separates the three levels — parent at tree, case at tree, case at one loop — in one table,
+identifies the sign's source as the quartic combination plus the logarithm, and states the dependence without
+supplying a value. It also keeps the regenerated order apart from the parent's: they are different numbers, and
+the case's order is not the parent's order recovered.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E/\mu_{\Xi}$</td>
+<td>the decoupling parameter</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the surviving scalar mass, the common threshold at tree</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the deleted trace mass, zero here</td>
+</tr>
+<tr>
+<td>$\mu_{s}^{\lambda}$</td>
+<td>the regenerated trace mass, $\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$</td>
+</tr>
+<tr>
+<td>$\lambda_{1}+10\lambda_{3}+12\lambda_{4}$</td>
+<td>the quartic combination whose sign sets the new order</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the subtraction point</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. The split, the generated trace mass and the matching.</li>
+<li><a href="the-solutions-of-the-degenerate-scalar-case.html">The Solutions of the Degenerate-Scalar Case</a>. The tree spectrum and the deformation parameter.</li>
+<li><a href="the-one-loop-coefficient-of-the-degenerate-scalar-case.html">The One-Loop Coefficient of the Degenerate-Scalar Case</a>. The mixing that writes $\mu_{s}$ back.</li>
+<li><a href="the-corner-that-is-exactly-one.html">The Corner That Is Exactly One</a>. The companion corner whose parameter is a mass ratio.</li>
+<li><a href="what-the-coefficient-is-for-in-the-degenerate-scalar-case.html">What the Coefficient Is For in the Degenerate-Scalar Case</a>. The ratio read at $\mu_{\Xi}$ as an instrument.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

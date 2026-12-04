@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Independent at Every Order — Biquaternion Universe</title>
+  <meta name="description" content="The question. Six of the nine limits of the category are unchanged by the deletion, and the way the count is usually reported treats them as six of a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="independent-at-every-order">Independent at Every Order</h1>
+<p>----&gt; <a href="../articles_physics_simplified/independent-at-every-order_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Six of the nine limits of the category are unchanged by the deletion, and the way the count is usually
+reported treats them as six of a kind: the corner is read somewhere the deleted row does not reach, and the row is
+invisible there. But a verdict can be right for a reason that survives raising the order and right for a reason that does
+not. Which of the six is which? And if one of them is unchanged identically while the others are unchanged at the order
+they print, is the difference worth stating?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)=F\bigl[\Xi_{0}\bigr],\qquad \partial_{t}F=0\ \text{at fixed }\Xi_{0}\ \text{at every order},\qquad\text{while the other five are unchanged at the order they print: corner 9 is the strongest of the six, not the weakest.}\;}
+$$</p>
+<p><strong>The claim.</strong> Corner 9, the homogeneous limit, is the strongest of the six unchanged corners, not the weakest. Its
+object is the fermion functional, whose argument is built from $\Xi_{0}$ and from the gauge field and from nothing else,
+so its derivative in the trace coordinate at fixed $\Xi_{0}$ vanishes identically. The vanishing is not a property of a
+truncation: every diagram at every loop order carries $\Xi_{0}$ on its fermion lines, and no order can produce a
+$t$-dependence that the argument does not have. The other five are unchanged because the deleted constant does not occur
+in the object at the order computed, and raising the order is exactly the operation that can put it there. The ordering
+of the six by this criterion is the article's point.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$. The value is zero, so a <em>row is deleted</em> — not a value inside a row,
+and not a limit; the trace direction is where that row acted. $D=\operatorname{diag}(-3,1,1,1)$ is a reference direction
+in field space and not a vacuum expectation value. The statement is about the fermionic part of the effective action and
+about the constant-background limit; it does not compute a mass and does not settle the fork over which operator the
+fermion loop uses.</p>
+<p><strong>Position.</strong> The particular-cases shelf of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>: the ordering of
+the six corners the deletion cannot reach. One of the six articles this approximation now carries, and the companion to
+<a href="the-deleted-row-is-invisible-where-the-numbers-are-taken.html">The Deleted Row Is Invisible Where the Numbers Are Taken</a>,
+which gives the six their common verdict, and to <a href="the-potential-the-row-never-entered.html">The Potential the Row Never Entered</a>,
+which is corner 7's object stated at one loop.</p>
+<h2 id="two-kinds-of-unchanged">Two Kinds of Unchanged</h2>
+<p><strong>The distinction.</strong> Say a corner is <em>unchanged at the order</em> when its object, as the corpus computes it, contains no
+occurrence of the deleted constant; and <em>unchanged identically</em> when the object contains no occurrence of the direction
+the deleted constant multiplies. The first is a statement about a truncated expression, and a truncation is a choice: the
+next order is a different object, and it may contain what the last one did not. The second is a statement about the
+functional, and there is no next order to change it.</p>
+<p><strong>Why the distinction is not pedantry.</strong> The category's own bookkeeping supplies the witness. The gauge coupling's
+one-loop coefficient is $b_{0}=34/3$ in both models, and the reason is that every term of $b_{0}$ counts a
+representation; but the coefficient's <em>next</em> order contains $\operatorname{tr}(Y^{\dagger}Y)$, which is a Yukawa
+invariant, and the corpus says so in as many words: the Yukawa enters at two loops, and there the case has one structure
+where the parent had two. So corner 1's "unchanged" is true at the order it quotes and false one order later. That is
+not an error in the corner; it is what an order-bound verdict is.</p>
+<p><strong>The consequence for the six.</strong> If a verdict of the first kind is reported as though it were of the second, the six look
+interchangeable. They are not: one of them is of the second kind, and the article's job is to show which and to say why
+the difference is a strengthening rather than a technicality.</p>
+<h2 id="the-five-and-the-order-they-are-read-at">The Five, and the Order They Are Read At</h2>
+<p><strong>The objects.</strong> Each of the five computes something whose Yukawa content stops where the corpus's computation stops.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>the object</th>
+<th>the order it is read at</th>
+<th>what raising the order would meet</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1, classical</td>
+<td>the remainder $\alpha_{4}/\pi$ and the scalar's $9\lambda_{1}^{2}$</td>
+<td>one loop</td>
+<td>$\operatorname{tr}(Y^{\dagger}Y)$ at two loops: witnessed by the corpus</td>
+</tr>
+<tr>
+<td>2, short-wavelength</td>
+<td>the eikonal phase and the scalars' length ratio</td>
+<td>the tree eikonal</td>
+<td>not computed in the corpus</td>
+</tr>
+<tr>
+<td>3, low-energy</td>
+<td>the dimension-four display</td>
+<td>dimension four</td>
+<td>the induced tower at dimension six: not computed here</td>
+</tr>
+<tr>
+<td>4, mean-field</td>
+<td>the quantum potential the corner drops</td>
+<td>no order: the expansion does not improve</td>
+<td>nothing, and that is the corner's own warning</td>
+</tr>
+<tr>
+<td>5, strong-coupling</td>
+<td>the instanton weight</td>
+<td>the leading semiclassical term</td>
+<td>the fluctuation determinant: not computed</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table's third column is.</strong> It is where each verdict stops, not a claim about what the next order contains. For
+four of the five the corpus does not compute the next order, and the article does not invent one; what it can say is
+that each verdict is indexed by an order and would have to be re-earned at the next. The first row is the one where the
+corpus has done the work, and it shows the re-earning is not a formality: a quantity that is Yukawa-free at one loop is
+Yukawa-carrying at two.</p>
+<p><strong>The fourth row's special weakness.</strong> The mean-field corner is not even indexed by an order in the useful sense. Its
+parameter is $1/N=25\%$ and its next term $1/N^{2}=6.25\%$, a quarter of the leading one: no higher order makes the
+expansion small, so its "unchanged" cannot be strengthened — it is unchanged at the order it has, and that is the last.</p>
+<h2 id="the-sixth-a-function-of-math16-alone">The Sixth: A Function of $\Xi_{0}$ Alone</h2>
+<p><strong>The functional.</strong> The fermion integral is a determinant, and the determinant's argument is the case's operator:</p>
+<p>$$
+\Gamma_{\mathrm{f}}=-i\hbar\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
+$$</p>
+<p>The only places the scalar enters are the mass insertion $y\Xi_{0}$ and, through the covariant derivative, the
+commutator $[t_{a},\Xi_{0}]$; the trace direction enters neither, because $[t_{a},\mathbb 1]=0$.</p>
+<p><strong>The derivative.</strong> Hold $\Xi_{0}$ and the gauge field fixed and differentiate in $t$. The argument does not move, so</p>
+<p>$$
+\frac{\partial\Gamma_{\mathrm{f}}}{\partial t}\Big|_{\Xi_{0}}=0,
+$$</p>
+<p>for every background, every $y$, and — this is the point — every order. The logarithm is expanded in the usual way, the
+trace over the fermion lines is taken, and each term is a function of the same argument. A diagram cannot produce a
+dependence on a variable that no vertex and no propagator carries.</p>
+<p><strong>Why no order can spoil it.</strong> At one loop the statement is the sum over the four eigenvalues, all functions of $v$ and
+not of $t$. At two loops the diagrams have two Yukawa insertions and one gauge insertion, and every Yukawa insertion is
+$y\Xi_{0}$; the gauge insertion brings $[t_{a},\Xi_{0}]$. Neither brings $t$. The same at every order, for a structural
+reason: the deletion acts on the direction $\mathbb 1$, and the fermion sector depends on the scalar only through the
+orthogonal complement.</p>
+<p><strong>What the corner's object is.</strong> The homogeneous limit keeps the potential to all orders in the field and drops only the
+field-dependence of the kinetic normalisation, so it is the one corner whose object is not truncated in the direction that
+matters: the limit and the derivative in $t$ commute. That is the precise sense in which corner 9's invariance is a
+property of the functional and not of an order.</p>
+<h2 id="which-derivative-is-held-fixed">Which Derivative Is Held Fixed</h2>
+<p><strong>Two derivatives.</strong> Writing the same functional in the variables $(\Xi,t)$ gives it a $t$-dependence, because
+$\operatorname{tr}\Xi_{0}^{4}=\operatorname{tr}\Xi^{4}-4t\operatorname{tr}\Xi^{3}+6t^{2}\operatorname{tr}\Xi^{2}+\dots$
+is how the traceless invariants look once the trace is separated. So the naive derivative $\partial_{t}$ at fixed $\Xi$
+is not zero, and a reader who takes it would conclude that the fermion loop tilts the trace direction.</p>
+<p><strong>Which one is physical.</strong> The derivative at fixed $\Xi_{0}$ is the physical one, because $\Xi_{0}$ is what the fermion
+couples to. The other is a rewriting of the same function in coordinates that mix the two, and its non-zero value is the
+statement that the traceless invariants, expressed in $\Xi$, contain the trace.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>derivative</th>
+<th>what is held fixed</th>
+<th>its value on the fermion functional</th>
+<th>what it means</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\partial_{t}$ at fixed $\Xi_{0}$</td>
+<td>the fermion's own variable</td>
+<td>$0$ at every order</td>
+<td>the trace direction is fermion-blind</td>
+</tr>
+<tr>
+<td>$\partial_{t}$ at fixed $\Xi$</td>
+<td>the matrix</td>
+<td>non-zero</td>
+<td>the cross terms of $\operatorname{tr}\Xi_{0}^{4}$</td>
+</tr>
+<tr>
+<td>$\partial_{t}$ at fixed $v$</td>
+<td>the reference direction</td>
+<td>the tree tilt</td>
+<td>the quartic's, and not the loop's</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why this belongs to the claim.</strong> The all-orders statement is about one of these three derivatives and is false for
+another. "The fermion loop is independent of $t$" without a named derivative is a sentence a reader could refute in one
+line; the precision is what makes the all-orders claim a claim.</p>
+<h2 id="the-ordering-of-the-six">The Ordering of the Six</h2>
+<p><strong>The ranking, and what supports it.</strong> Corner 9 is first, and the reason is the one above: its invariance is a property
+of the functional. The other five are unchanged at the order they print, and no criterion the corpus supplies orders
+them among themselves; the article does not invent one. What it can say is that corner 4 is the weakest of the five,
+because its own expansion does not improve with order, so its verdict is not indexed by an order at all.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>place</th>
+<th>corner</th>
+<th>why it is unchanged</th>
+<th>can a higher order threaten it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>first</td>
+<td>9, homogeneous</td>
+<td>the object is a function of $\Xi_{0}$; the derivative vanishes identically</td>
+<td>no: no order carries $t$</td>
+</tr>
+<tr>
+<td>then</td>
+<td>1, 2, 3, 5</td>
+<td>the deleted constant is absent from the object at the order quoted</td>
+<td>yes, in principle; witnessed for 1</td>
+</tr>
+<tr>
+<td>last</td>
+<td>4, mean-field</td>
+<td>the object is a group count, and the corner's expansion does not improve</td>
+<td>no order exists at which to ask</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the ordering is worth.</strong> It tells a reader which of the six verdicts may be quoted without an order qualifier.
+Five of them may not: they are true sentences about expressions, and the expressions change. One of them may: it is a
+true sentence about the model. That is a difference in kind between the six, and it is the reason the note's flat list of
+six is a list and not an explanation.</p>
+<p><strong>The correction it carries.</strong> The companion article groups corner 9 with the corners read at the origin: it computes the
+constant background, and the number $84y^{4}v^{4}$ is read on the reference direction at $t=0$. The grouping gets the
+verdict right and the reason wrong. The corner needs no particular $t$, because its object has no $t$ in it; a reader who
+carries away "corner 9 is unchanged because the numbers are read at the origin" has carried away a reason that would not
+survive moving the background, and this is the one corner where moving it changes nothing.</p>
+<p><strong>What the ordering is not.</strong> It is not a ranking by accuracy: corner 9 is not a better approximation than corner 1. It
+is insensitive to the deletion for a reason the others do not have, and that is why the list of six has a first entry.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note says corner 9 is "the strongest of the six, not the weakest", and gives the reason in one sentence:
+the fermion term is a function of $\Xi_{0}$ alone, so it is $t$-independent at every order. This article supplies what
+the sentence needs to become an argument: the functional, the derivative it is differentiated by, the reason no diagram
+can spoil the vanishing, and the corners' own witness that an order-bound verdict does not survive its order.</p>
+<p>The second addition is the sharpening of the companion's reason. The companion files corner 9 with the corners read at
+$t=0$: the right verdict and the wrong reason, and the correction matters because this is the one case where the
+background may be moved and the verdict does not move with it. It is the same correction the trace-direction article makes
+about the scalar loop's $0.0570\lambda_{1}^{2}$, immune for the object's sake and not the point's.</p>
+<p>The third is the ordering. It does not order the middle five; it separates the one verdict that is a statement about the
+model from the five that are statements about expressions, and that separation is what a reader needs before quoting
+any of them.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$y$, $y'$</td>
+<td>the traceless Yukawa coupling, and the deleted trace one</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$, $t$</td>
+<td>the traceless part, and $t=\tfrac14\operatorname{tr}\Xi$</td>
+</tr>
+<tr>
+<td>$D$</td>
+<td>$\operatorname{diag}(-3,1,1,1)$, a direction in field space, not a vacuum expectation value</td>
+</tr>
+<tr>
+<td>$\Gamma_{\mathrm{f}}$</td>
+<td>$-i\hbar\operatorname{tr}\ln(iD\!\!\!/\,+y\Xi_{0})$, the fermion part of the effective action</td>
+</tr>
+<tr>
+<td>$b_{0}$</td>
+<td>$34/3$, the gauge coupling's one-loop coefficient, unchanged in the case</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}(Y^{\dagger}Y)$</td>
+<td>the Yukawa invariant that enters the two-loop coefficient</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-deleted-row-is-invisible-where-the-numbers-are-taken.html">The Deleted Row Is Invisible Where the Numbers Are Taken</a>. The six corners and their common verdict, with corner 9 filed among the origin-read.</li>
+<li><a href="the-potential-the-row-never-entered.html">The Potential the Row Never Entered</a>. Corner 7's object at one loop, and the auditability criterion this article's corner meets at every order.</li>
+<li><a href="the-chain-of-the-traceless-yukawa-case.html">The Chain of the Traceless-Yukawa Case</a>. The determinant's argument, the two derivatives in $t$, and the statement that the physical one is at fixed $\Xi_{0}$.</li>
+<li><a href="the-effective-theory-of-the-traceless-yukawa-case.html">The Effective Theory of the Traceless-Yukawa Case</a>. $V_{1}^{\xi}$ as a function of $\Xi_{0}$, and $\partial_{t}V_{1}^{\xi}=0$.</li>
+<li><a href="the-one-loop-coefficient-of-the-traceless-yukawa-case.html">The One-Loop Coefficient of the Traceless-Yukawa Case</a>. $b_{0}=34/3$ and the two-loop Yukawa term that shows an order-bound verdict's limit.</li>
+<li><a href="the-limit-the-one-computed-number-lives-in.html">The Limit the One Computed Number Lives In</a>. The homogeneous corner's own article, and why its object is a constant background.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

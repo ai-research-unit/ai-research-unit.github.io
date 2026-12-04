@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Relevant Operator the Ceiling Left Standing — Biquaternion Universe</title>
+  <meta name="description" content="The question. The low-energy limit keeps the relevant operators and drops the rest. Rows and are the only rows of operator dimension two. The parent has…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-relevant-operator-the-ceiling-left-standing">The Relevant Operator the Ceiling Left Standing</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-relevant-operator-the-ceiling-left-standing_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The low-energy limit $p/\Lambda\to0$ keeps the relevant operators and drops the rest. Rows $4$
+and $5$ are the only rows of operator dimension two. The parent has two relevant parameters; this case deletes row
+$5$ and keeps row $4$. What does the surviving relevant operator decide?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{one relevant row survives, and it is }\mu_{\Xi}\operatorname{tr}\Xi^{2},\ \text{the }\mathrm{O}(16)\text{-invariant one: the accidental symmetry is a property of the cut.}\;}
+$$</p>
+<p><strong>The claim.</strong> The count of relevant parameters is not the claim, because the count cannot tell this case from
+another. The massless-traceless case deletes the <em>other</em> dimension-two row, row $4$, and arrives at the same
+count: one relevant operator and nine others. What separates the two cases is <em>which</em> operator survives. Here it
+is $\mu_{\Xi}\operatorname{tr}\Xi^{2}$, invariant under all sixteen rotations; there it was
+$(\operatorname{tr}\Xi)^{2}$, invariant only under $\mathrm{U}(4)$. So the accidental $\mathrm{O}(16)$ of this
+case is a property of the cut and not of the algebra: the ceiling admits exactly one relevant operator, and in
+this case that operator happens to be the symmetric one.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{s}=0$ and $\mu_{\Xi}&gt;0$. The case is a value and not a limit, so
+no statement carries a $\mu_{s}$ error bar. The ceiling is the derivative cut above dimension four; it is not
+lowered here, and nothing below claims a dynamical origin for the symmetry.</p>
+<p><strong>Position.</strong> The low-energy article, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe Primordial Model
+Degenerate-Scalar</em>. Its companion is <em>The Corner That Prints One Number Sixteen Times</em>, the other corner whose
+claim is about a collapse rather than a loss, and its neighbour is <em>The Effective Theory of the
+Degenerate-Scalar Case</em>, which computes what the relevant operator's coefficient does at one loop.</p>
+<h2 id="the-ceiling-the-rows-and-the-count">The Ceiling, the Rows and the Count</h2>
+<p><strong>What the limit does.</strong> Every written row has dimension four or less. The low-energy corner keeps them and
+discards every operator above dimension four: a Pauli term, a five-dimensional $\bar\xi\xi\operatorname{tr}\Xi^{2}$,
+a four-fermion term, an $F^{3}$. So the corner does not merely truncate the display; it produces it, because the
+absence of those terms is a result of the cut.</p>
+<p><strong>Why the cut is not the deletion.</strong> The cut acts on operator dimension. The deletion acts on a coefficient. The
+ten-row display is what the cut produces from the algebra, and the gap at row $5$ is what the deletion produces
+from the display. The two operations meet at the dimension-two rows, and that meeting is this article's subject.</p>
+<p><strong>The two relevant rows.</strong> Dimension two is the relevant degree in four dimensions. Row $4$,
+$\mu_{\Xi}\operatorname{tr}\Xi^{2}$, and row $5$, $\mu_{s}(\operatorname{tr}\Xi)^{2}$, are the only rows at that
+degree. Every other row is dimension three or four and is not relevant at low energy.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>row</th>
+<th>term</th>
+<th>dimension</th>
+<th>invariance</th>
+<th>in this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$4$</td>
+<td>$\operatorname{tr}\Xi^{2}$</td>
+<td>$2$</td>
+<td>$\mathrm{O}(16)$</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$(\operatorname{tr}\Xi)^{2}$</td>
+<td>$2$</td>
+<td>$\mathrm{U}(4)$</td>
+<td>deleted</td>
+</tr>
+<tr>
+<td>$1$–$3$</td>
+<td>gauge, fermion, scalar kinetic</td>
+<td>$4$</td>
+<td>$\mathrm{SU}(4)$</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>$6$–$9$</td>
+<td>the four quartics</td>
+<td>$4$</td>
+<td>$\mathrm{U}(4)$</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>$10$–$11$</td>
+<td>the two Yukawa rows</td>
+<td>$3$</td>
+<td>$\mathrm{SU}(4)$</td>
+<td>kept</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count.</strong> The parent has two relevant parameters. This case has one. That is the arithmetic the corner
+performs, and it is correct. The rest of the article is about why the arithmetic is not the answer.</p>
+<h2 id="the-count-is-not-the-claim">The Count Is Not the Claim</h2>
+<p><strong>The other single deletion.</strong> The massless-traceless case sets $\mu_{\Xi}=0$ and deletes row $4$. It keeps row
+$5$. So it also has one relevant operator, and its row count, its type count and its constant count are the same
+as this case's, because one single deletion of a dimension-two row is one single deletion.</p>
+<p><strong>Why the counts coincide.</strong> A count of relevant rows knows only how many rows there are at dimension two. It
+does not know their names, their invariance, or which one a coefficient kept. Two cases that each delete one
+dimension-two row therefore agree on the count, and the count cannot separate them.</p>
+<p><strong>What the count does separate.</strong> It separates the parent from both single-deletion cases: two relevant
+operators against one. That is a real statement, and it is the corner's first sentence. It is just not the
+corner's claim, because a statement shared by two cases cannot be the reason to write one of them up.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>deleted row</th>
+<th>surviving dimension-two row</th>
+<th>relevant count</th>
+<th>symmetry of the survivor</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>none</td>
+<td>both</td>
+<td>$2$</td>
+<td>$\mathrm{U}(4)$</td>
+</tr>
+<tr>
+<td>this case</td>
+<td>$5$</td>
+<td>$\operatorname{tr}\Xi^{2}$</td>
+<td>$1$</td>
+<td>$\mathrm{O}(16)$</td>
+</tr>
+<tr>
+<td>massless-traceless</td>
+<td>$4$</td>
+<td>$(\operatorname{tr}\Xi)^{2}$</td>
+<td>$1$</td>
+<td>$\mathrm{U}(4)$</td>
+</tr>
+<tr>
+<td>massless-scalar</td>
+<td>$4$ and $5$</td>
+<td>none</td>
+<td>$0$</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The table's second and third rows.</strong> They are identical in the fourth column and different in the fifth. That
+is the whole article in one line: the count is shared and the symmetry is not.</p>
+<h2 id="which-row-the-ceiling-left-standing">Which Row the Ceiling Left Standing</h2>
+<p><strong>The surviving row.</strong> Row $4$ is $\mu_{\Xi}\operatorname{tr}\Xi^{2}$. On the sixteen real components the form is
+a multiple of the identity, and a multiple of the identity is invariant under every orthogonal rotation of the
+sixteen. So the surviving relevant operator has an $\mathrm{O}(16)$ symmetry, accidental because nothing gauges
+it, and exact for this term because the term is the only one the ceiling kept at its degree.</p>
+<p><strong>The deleted row.</strong> Row $5$ is $\mu_{s}(\operatorname{tr}\Xi)^{2}$. It depends on the trace alone, so it is
+invariant only under the $\mathrm{U}(4)$ that preserves the trace direction, and it singles that direction out
+among the sixteen. Had it survived, the relevant sector would have been $\mathrm{U}(4)$-symmetric and the sixteen
+would not have been on the same footing.</p>
+<p><strong>Why "left standing" is the right phrase.</strong> The ceiling admits one relevant operator per case, not one per
+algebra. The algebra admits both rows. The cut admits both rows too. It is the deletion, applied to the display
+the cut produced, that leaves one of them standing, and the symmetry of the case is the symmetry of whatever is
+left.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>what it is invariant under</th>
+<th>where the invariance comes from</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_{\Xi}\operatorname{tr}\Xi^{2}$</td>
+<td>$\mathrm{O}(16)$</td>
+<td>the form is a multiple of the identity</td>
+</tr>
+<tr>
+<td>$\mu_{s}(\operatorname{tr}\Xi)^{2}$</td>
+<td>$\mathrm{U}(4)$</td>
+<td>the form depends on one direction</td>
+</tr>
+<tr>
+<td>the four quartics</td>
+<td>$\mathrm{U}(4)$, not $\mathrm{O}(16)$</td>
+<td>they are built from traces of powers</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The last row.</strong> The quartics are not $\mathrm{O}(16)$-invariant, and that is why the symmetry is accidental for
+the mass matrix and approximate for the potential. The relevant operator is symmetric; the marginal ones are not.</p>
+<h2 id="property-of-the-cut-not-of-the-algebra">Property of the Cut, Not of the Algebra</h2>
+<p><strong>What the algebra supplies.</strong> The algebra supplies both dimension-two monomials, both quartics' worth of
+structure, and a sixteen-component scalar. Nothing in the algebra prefers one quadratic form to the other. A
+reader who derives $\mathrm{O}(16)$ from the group has derived it from $\mathrm{SU}(4)$, which is not
+$\mathrm{O}(16)$ and does not contain it as a subgroup acting on the sixteen in the way the mass matrix does.</p>
+<p><strong>What the cut supplies.</strong> The cut supplies a set of operators of bounded dimension. At dimension two that set has
+two members. The relevant sector after the deletion has one, and its identity is decided by which member the
+deletion spared.</p>
+<p><strong>The claim, stated as a conditional.</strong> The accidental symmetry of this case is a property of the cut in the
+following precise sense: had the case deleted row $4$ instead of row $5$, the surviving relevant operator would
+have been $(\operatorname{tr}\Xi)^{2}$, only $\mathrm{U}(4)$-invariant, at the same count and the same order. The
+$\mathrm{O}(16)$ is therefore not implied by the truncation; it is what the truncation looks like when the
+symmetric row is the one left.</p>
+<p><strong>What the conditional does not say.</strong> It does not say the symmetry is an accident of the model's construction in
+any derogatory sense. It says the symmetry is a property of one term at one point, which the origin article
+already states. The new content is the location: the term is the relevant one, and the ceiling is what makes it
+the only one.</p>
+<h2 id="what-the-ceiling-does-not-do">What the Ceiling Does Not Do</h2>
+<p><strong>It does not lower itself.</strong> The cut is above dimension four before and after the deletion. The case does not
+move the ceiling, and no operator above dimension four enters the display. The relevant set changes because a
+coefficient changed, not because the cut moved.</p>
+<p><strong>It does not generate the symmetry dynamically.</strong> Nothing in the truncation makes the sixteen rotate into one
+another at any scale. The $\mathrm{O}(16)$ is a statement about a quadratic form, and the loop breaks it, as the
+effective-theory article shows. A reader who expects the truncation to protect the symmetry has conflated "the
+surviving operator is symmetric" with "the theory is symmetric".</p>
+<p><strong>It does not make the other rows irrelevant.</strong> The quartics are dimension four and stay in the display. They are
+what the one-loop computation uses, and they are what breaks the symmetry at nonzero amplitude. The relevant
+sector is the low-energy face of the model, not the whole of it.</p>
+<p><strong>What the corner does say.</strong> It says the case's low-energy limit has one relevant parameter, that the parameter
+is the symmetric one, and that this is why the accidental symmetry is visible at low energy at all. That is a
+statement about which row the ceiling left standing, and it is the corner's whole claim.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records the corner's claim and warns that the count is shared with the massless-traceless case.
+This article turns the warning into the argument: it tabulates the four categories against their surviving
+dimension-two row, states the conditional that makes the symmetry a property of the cut, and separates the cut
+from the deletion so that neither is credited with the other's work. It also states what the corner does not
+claim, because the temptation to read $\mathrm{O}(16)$ as a consequence of the truncation is the corner's
+characteristic error.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$p/\Lambda$</td>
+<td>the low-energy parameter; $\Lambda$ is the completion scale</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the coefficient of $\operatorname{tr}\Xi^{2}$, the surviving relevant parameter</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the coefficient of $(\operatorname{tr}\Xi)^{2}$, deleted here</td>
+</tr>
+<tr>
+<td>$\mathrm{O}(16)$</td>
+<td>the accidental symmetry of $\operatorname{tr}\Xi^{2}$ on the sixteen</td>
+</tr>
+<tr>
+<td>$\mathrm{U}(4)$</td>
+<td>the model's global symmetry, acting as $\mathbf{15}\oplus\mathbf{1}$</td>
+</tr>
+<tr>
+<td>relevant</td>
+<td>dimension two in four dimensions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-fields-and-admissible-terms-of-the-degenerate-scalar-case.html">The Fields and Admissible Terms of the Degenerate-Scalar Case</a>. The ten rows, the gap at five and the row table.</li>
+<li><a href="the-density-and-the-action-of-the-degenerate-scalar-case.html">The Density and the Action of the Degenerate-Scalar Case</a>. The ten-row display and the accidental $\mathrm{O}(16)$.</li>
+<li><a href="the-solutions-of-the-degenerate-scalar-case.html">The Solutions of the Degenerate-Scalar Case</a>. The sixteen at $\mu_{\Xi}$ that the relevant operator weighs.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. What the loop does to the symmetry the relevant operator shows.</li>
+<li><a href="the-neighbouring-objects-of-the-degenerate-scalar-case.html">The Neighbouring Objects of the Degenerate-Scalar Case</a>. The massless-traceless case and its separating numbers.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

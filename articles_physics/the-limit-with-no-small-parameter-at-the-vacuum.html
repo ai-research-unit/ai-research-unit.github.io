@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Limit With No Small Parameter at the Vacuum — Biquaternion Universe</title>
+  <meta name="description" content="The question. The homogeneous corner is the one place in this category where a limit does load-bearing work unnumbered: it is what makes exact. What is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-limit-with-no-small-parameter-at-the-vacuum">The Limit With No Small Parameter at the Vacuum</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-limit-with-no-small-parameter-at-the-vacuum_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The homogeneous corner is the one place in this category where a limit does load-bearing work
+unnumbered: it is what makes $0.0570\lambda_{1}^{2}$ exact. What is its small parameter at $\Xi=0$?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\frac{\partial^{2}}{m^{2}}\ \text{is undefined at }\Xi=0\ \text{(the Hessian's fifteen traceless eigenvalues vanish)}\ \text{and finite at every }\rho\neq0;\ \text{so the corner is inapplicable at the vacuum and applicable wherever the case computes.}\;}
+$$</p>
+<p><strong>The claim.</strong> The corner keeps the potential $V(\rho)$ to all orders and drops only $Z(\rho)$, the field-dependence
+of the kinetic normalisation; its parameter is $\partial^{2}/m^{2}$. At $\Xi=0$ the fifteen traceless directions have
+$m=0$, so the denominator is zero and the parameter is undefined. At every displaced background the fifteen's masses
+are $h_{i}\phi^{2}$, which vanish only at $\phi=0$, so the parameter is finite and the corner applies. The number the
+corner licenses, $0.0570\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$, is a constant-background result: a Hessian at
+constant $\Xi$, with gauge and ghost determinants field-independent because the identity commutes with all fifteen
+generators. So the corner is not a small-correction statement at the vacuum and is a good statement everywhere the
+case computes.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$. The article does not compute $Z(\rho)$, does not give
+$\lambda_{1}$ a value, and does not claim an error for the corner on the coefficient — the parent note says that error
+is nowhere stated.</p>
+<p><strong>Position.</strong> Second article of the effective-theory shelf, in <em>Biquaternion Universe Primordial Model
+Massless-Traceless</em>, beside <a href="the-corner-that-lost-its-length.html">The Corner That Lost Its Length</a>, the other corner
+restored off the symmetric point, and <a href="the-classical-limit-keeps-the-spectrum-and-loses-the-condensate.html">The Classical Limit Keeps the Spectrum and Loses the Condensate</a>,
+which establishes what the vacuum is.</p>
+<h2 id="the-corner">The Corner</h2>
+<p><strong>What it keeps.</strong> $V(\rho)$ to all orders in $\rho$: every power of the amplitude, the whole potential. <strong>What it
+drops.</strong> $Z(\rho)$, the field-dependence of the kinetic normalisation. It is not the low-energy limit, which truncates
+at dimension four; this corner keeps the potential exact and truncates the field-dependence instead.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>kept or dropped</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$V(\rho)$, all powers</td>
+<td>kept</td>
+<td>the corner's point</td>
+</tr>
+<tr>
+<td>$Z(\rho)$, the kinetic field-dependence</td>
+<td>dropped</td>
+<td>its parameter</td>
+</tr>
+<tr>
+<td>the derivative expansion's higher terms</td>
+<td>dropped with $Z$</td>
+<td>same truncation</td>
+</tr>
+<tr>
+<td>the dimension-four truncation</td>
+<td>not applied</td>
+<td>that is the low-energy corner</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The parameter.</strong> $\partial^{2}/m^{2}$ compares a derivative acting on the background with the mass of the field
+fluctuating in it. Small means the background varies slowly compared with the Compton wavelength of the modes, so the
+kinetic normalisation can be treated as constant.</p>
+<p><strong>Why it matters here.</strong> The case's one computed quantum number is a constant-background result, and the corner is
+what makes "constant background" a controlled statement rather than an assumption.</p>
+<h2 id="the-parameter-at-the-vacuum">The Parameter at the Vacuum</h2>
+<p><strong>The Hessian.</strong> At $\Xi=0$ the fifteen traceless directions are flat: their mass-squared eigenvalues are zero, as
+the solutions article's free spectrum says. A Hessian with fifteen zero eigenvalues is not a small mass; it is no mass,
+and the ratio $\partial^{2}/m^{2}$ has a zero denominator in fifteen of sixteen directions.</p>
+<p><strong>The trace is the exception.</strong> The trace has mass-squared $4\mu_{s}$ at $\Xi=0$, so on that one direction the
+parameter is finite. The corner therefore applies to one component at the vacuum, exactly as the short-wavelength
+corner does, and to the fifteen it does not.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>background</th>
+<th>the fifteen's $m^{2}$</th>
+<th>$\partial^{2}/m^{2}$</th>
+<th>the corner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi=0$</td>
+<td>$0$</td>
+<td>undefined</td>
+<td>inapplicable on fifteen directions</td>
+</tr>
+<tr>
+<td>$\rho\neq0$, generic</td>
+<td>$h_{i}\phi^{2}&gt;0$</td>
+<td>finite</td>
+<td>applicable</td>
+</tr>
+<tr>
+<td>at the condensate $\phi_{*}$</td>
+<td>$\sim A\phi_{*}^{2}$</td>
+<td>finite</td>
+<td>applicable</td>
+</tr>
+<tr>
+<td>on the trace at $\Xi=0$</td>
+<td>$4\mu_{s}$</td>
+<td>finite</td>
+<td>applicable on one direction</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the denominator vanishes only at the symmetric point.</strong> The masses are $h_{i}\phi^{2}$, proportional to the
+amplitude squared. They vanish at $\phi=0$ and nowhere else. That is the corpus's sentence — the masslessness is a
+property of the symmetric point — read as a statement about this corner's denominator.</p>
+<p><strong>A temptation to refuse.</strong> One might say the corner is "undefined precisely where the case is defined". It is not.
+The case is defined above $M_{\mathrm{VR}}$ with vacuum $\Xi=0$, but its numbers are computed at $\rho\neq0$: the
+coefficient $0.0570\lambda_{1}^{2}$ is a constant-background result, the condensate is at $\phi_{*}$, and the
+effective theory's comparison is at displaced backgrounds. The correct statement is the one the table makes: the
+corner is inapplicable at the vacuum and applicable everywhere the case computes.</p>
+<h2 id="the-number-it-licenses">The Number It Licenses</h2>
+<p><strong>The coefficient.</strong> $0.0570\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$. It comes from the sixteen scalars' one-loop
+sum at a constant background: with all sixteen masses equal to $\tfrac32\lambda_{1}\phi^{2}$,
+$\sum m^{4}=36\lambda_{1}^{2}\phi^{4}$, and the coefficient is $36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the sixteen masses at the identity background</td>
+<td>$\tfrac32\lambda_{1}\phi^{2}$ each</td>
+</tr>
+<tr>
+<td>$\sum m^{4}$</td>
+<td>$36\lambda_{1}^{2}\phi^{4}$</td>
+</tr>
+<tr>
+<td>the one-loop coefficient</td>
+<td>$36\lambda_{1}^{2}/64\pi^{2}$</td>
+</tr>
+<tr>
+<td>in the corpus's form</td>
+<td>$9\lambda_{1}^{2}/16\pi^{2}=0.0570\lambda_{1}^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why it is a constant-background result.</strong> The computation is a Hessian at constant $\Xi$, and the gauge and ghost
+determinants are field-independent because the identity commutes with all fifteen generators. That commutativity is
+what removes the connection and ghost contributions from the field-dependence, and it is why the number is a pure
+scalar count.</p>
+<p><strong>Why the corner licenses it.</strong> Because the number is exact inside the corner: $Z(\rho)$ is dropped, and the
+potential is kept to all orders, which is exactly the approximation under which a constant-background Hessian is the
+whole story. Outside the corner the number is the leading term of a series in $\partial^{2}/m^{2}$, and the corpus
+does not state the next term.</p>
+<p><strong>What the number is not.</strong> It is not a mass, not a condensate, and not the coefficient $A(\hat U)$ at a general
+direction. It is the identity-background value, and the coefficient article calls it a ceiling for that reason.</p>
+<h2 id="two-functionals-two-truncations">Two Functionals, Two Truncations</h2>
+<p><strong>One functional, three statements.</strong> The exact effective action $\Gamma[\Xi]$ is not known. What the case has is
+three statements about it, and each is a different truncation of the same object.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>what it keeps</th>
+<th>what it drops</th>
+<th>what it licenses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the low-energy corner</td>
+<td>operators up to dimension four</td>
+<td>$E/\Lambda$ and above</td>
+<td>the ten-row ledger</td>
+</tr>
+<tr>
+<td>the homogeneous corner</td>
+<td>$V(\rho)$ to all orders</td>
+<td>$Z(\rho)$ and the derivative terms</td>
+<td>$0.0570\lambda_{1}^{2}$</td>
+</tr>
+<tr>
+<td>the full $\Gamma[\Xi]$</td>
+<td>everything</td>
+<td>nothing</td>
+<td>nothing, because it is not computed</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the two corners are not rivals.</strong> They truncate different arguments. The low-energy corner keeps the operators
+of dimension four and below, with the background dependence those operators carry; the homogeneous corner keeps the
+potential in the background to all orders and truncates the derivative expansion. A functional of
+two arguments can be truncated in either direction without contradiction, and the case needs both truncations because
+its two outputs come from different directions.</p>
+<p><strong>Why the homogeneous corner's truncation is the one the number needs.</strong> The coefficient $0.0570\lambda_{1}^{2}$ is a
+constant-background Hessian. A Hessian is the second variation at a point, so it needs the potential to be known at
+that point and needs no derivative terms at all. The corner drops exactly what the number does not use.</p>
+<p><strong>Why the low-energy corner's truncation is the one the ledger needs.</strong> The ledger counts operators, and counting
+needs the operator expansion, not the potential's shape in the background. The corner keeps exactly what the count
+uses.</p>
+<p><strong>What neither truncation supplies.</strong> An error. The low-energy corner's error is the unpaid $(E/\Lambda)^{2}$; the
+homogeneous corner's error in $Z$ is nowhere stated. Both debts are recorded in the category and neither is paid here.</p>
+<h2 id="where-the-case-computes">Where the Case Computes</h2>
+<p><strong>The rule.</strong> The case computes at displaced backgrounds. The condensate is $\phi_{*}\neq0$; the identity-background
+coefficient is at $\phi\neq0$ with $\hat U=\mathbb 1$; the matching statements are at the trace's threshold. Every one
+of those is a $\rho\neq0$ statement, and at every one of them the fifteen's masses are nonzero.</p>
+<p><strong>So the corner applies where the numbers are.</strong> This is not a coincidence: the corner's premise is that the
+background varies slowly relative to the modes' Compton wavelength, and the modes have a Compton wavelength exactly
+when the background is displaced. The corner and the computation share their domain.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>where the case computes</th>
+<th>$\rho$</th>
+<th>is the corner available?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the identity-background coefficient</td>
+<td>$\neq0$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the condensate $\phi_{*}$</td>
+<td>$\neq0$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the effective potential's comparison</td>
+<td>$\neq0$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the vacuum $\Xi=0$</td>
+<td>$0$</td>
+<td>no, on fifteen directions</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The one place it is not available.</strong> The vacuum. And the case does not compute there: it <em>states</em> the vacuum, and
+its numbers are elsewhere. That is the whole of the harmless inversion.</p>
+<p><strong>Why the inversion is worth stating.</strong> Because a reader who finds "undefined at $\Xi=0$" will ask whether the case's
+computations are at $\Xi=0$, and the answer is no. Stating the answer once prevents the corner from looking like a
+crisis, and the internal note withdraws the formulation "undefined precisely where the case is defined" for exactly
+this reason.</p>
+<h2 id="what-the-corner-still-does">What the Corner Still Does</h2>
+<p><strong>It is the only corner with unnumbered load.</strong> The parent note says the corner's error on the coefficient is nowhere
+stated, and that this is the one place in the category where a corner does load-bearing work unnumbered. That
+description survives the deletion unchanged: the number is still exact inside the corner, and the corner's error on it
+is still unstated.</p>
+<p><strong>It separates two truncations.</strong> The low-energy corner truncates at dimension four and keeps the field-dependence of
+the kinetic term to the extent the truncation allows. This corner keeps the potential to all orders and drops the
+field-dependence. The two are different truncations of the same functional, and the case needs both: the first for the
+operator ledger, the second for the one number.</p>
+<p><strong>It does not move the spectrum.</strong> The corner is about the kinetic normalisation, not about the masses; the fifteen
+are massless at $\Xi=0$ and the trace is at $4\mu_{s}$ with or without the corner.</p>
+<p><strong>What it does not supply.</strong> An error. The corner is applicable where the case computes and its error there is not
+computed. That is a debt the category records and does not pay, and the article's job is to record it in the right
+place.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note states the corner's domain and withdraws the overstatement "undefined precisely where the case is
+defined". This article gives the corrected sentence a proof: a table of backgrounds with the fifteen's masses, the
+trace's exception, and the identity-background count that produces $0.0570\lambda_{1}^{2}$. It adds the reason the
+corner and the computation share a domain — both need a displaced background — and it keeps the corner's unstated
+error in view without pretending to compute it.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\rho$</td>
+<td>the amplitude, the norm of $\Xi$</td>
+</tr>
+<tr>
+<td>$\partial^{2}/m^{2}$</td>
+<td>the corner's small parameter</td>
+</tr>
+<tr>
+<td>$Z(\rho)$</td>
+<td>the field-dependence of the kinetic normalisation</td>
+</tr>
+<tr>
+<td>$h_{i}$</td>
+<td>the fifteen's mass coefficients at $\phi=1$, masses $h_{i}\phi^{2}$</td>
+</tr>
+<tr>
+<td>$0.0570\lambda_{1}^{2}$</td>
+<td>$9\lambda_{1}^{2}/16\pi^{2}$, the identity-background coefficient</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the trace mass parameter; the trace is at $4\mu_{s}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-corner-that-lost-its-length.html">The Corner That Lost Its Length</a>. The other corner restored off the symmetric point.</li>
+<li><a href="the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case</a>. The condensate at which the case computes.</li>
+<li><a href="the-one-loop-coefficient-of-the-massless-traceless-case.html">The One-Loop Coefficient of the Massless-Traceless Case</a>. $0.0570\lambda_{1}^{2}$ as a ceiling, not as $A(\hat U)$.</li>
+<li><a href="the-solutions-of-the-massless-traceless-case.html">The Solutions of the Massless-Traceless Case</a>. The fifteen zero modes whose Hessian this corner divides by.</li>
+<li><a href="origin-of-the-model-the-massless-traceless-value.html">Origin of the Model: The Massless-Traceless Value</a>. The count $\sum m^{4}=36\lambda_{1}^{2}\phi^{4}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

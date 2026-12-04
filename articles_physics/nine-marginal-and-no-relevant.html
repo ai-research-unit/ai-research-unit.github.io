@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nine Marginal and No Relevant — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent&#x27;s display has eleven rows, nine marginal and two relevant. This case deletes two rows. What happens to the count, and is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="nine-marginal-and-no-relevant">Nine Marginal and No Relevant</h1>
+<p>----&gt; <a href="../articles_physics_simplified/nine-marginal-and-no-relevant_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent's display has eleven rows, nine marginal and two relevant. This case deletes two rows.
+What happens to the count, and is the answer a coincidence of which rows were removed or a consequence of the cut that
+produced the display?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\underbrace{11}_{\text{rows}}\to\underbrace{9}_{\text{rows}},\qquad \underbrace{9+2}_{\text{marginal}+\text{relevant}}\to\underbrace{9+0}_{\text{marginal}+\text{relevant}},\qquad \text{and the cut's second reading is the classical dilatation.}\;}
+$$</p>
+<p><strong>The claim.</strong> Rows $4$ and $5$ are the only rows of operator dimension two, and each carries a coefficient of
+dimension two, which is a mass. Delete both — $\mu_{\Xi}$ owns the first, $\mu_{s}$ the second — and the phase's
+"nine marginal and two relevant" becomes nine marginal and <strong>no</strong> relevant, with the row count falling from eleven to
+nine and the constants from ten to eight. The cut that produces the display has a second reading,
+$d_{\mathrm{op}}+d_{\mathrm{coeff}}\le4$ with $d_{\mathrm{coeff}}\ge0$, i.e. <em>no coefficient of negative mass
+dimension</em>. Under that reading the statement "no relevant parameters remain" and the classical dilatation are the
+same statement, because a dimensionless coefficient is what scale invariance means.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$. The article counts coefficients and computes none of
+them; no value of $\lambda_{i}$, $y$ or $y'$ is used or claimed. The case is a point and not a limit, so the two zero
+coefficients are exact and owe no error bar.</p>
+<p><strong>Position.</strong> The low-energy article, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe Primordial Model
+Massless-Scalar</em>. It sits beside the parent's
+<a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The Truncated Action Above $M_{\mathrm{VR}}$</a>,
+whose ledger it counts, and beside
+<a href="nine-marginal-and-one-relevant.html">Nine Marginal and One Relevant</a>, the sibling article that deletes one row. Its
+companion among the ten is
+<a href="the-corner-that-restores-the-symmetry-the-case-exists-to-break.html">The Corner That Restores the Symmetry the Case Exists to Break</a>,
+which states the symmetry this article finds in the cut's second reading.</p>
+<h2 id="the-ledger-row-by-row">The Ledger, Row by Row</h2>
+<p><strong>The phase's eleven.</strong> Every row satisfies $d_{\mathrm{op}}+d_{\mathrm{coeff}}\le4$, and the rows that saturate the
+ceiling do so in two different ways: with a dimensionless coefficient at operator dimension four, or with a
+dimension-two coefficient at operator dimension two.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>rows</th>
+<th>operator</th>
+<th>$d_{\mathrm{op}}$</th>
+<th>$d_{\mathrm{coeff}}$</th>
+<th>total</th>
+<th>kind</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$F_{\imath\jmath}F_{\imath\jmath}$</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>$4$</td>
+<td>marginal</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\bar\xi\gamma_{\imath}D_{\imath}\xi$</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>$4$</td>
+<td>marginal</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$(D_{\imath}\Xi)^{\dagger}(D_{\imath}\Xi)$</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>$4$</td>
+<td>marginal</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$\operatorname{tr}\Xi^{2}$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>relevant</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$(\operatorname{tr}\Xi)^{2}$</td>
+<td>$2$</td>
+<td>$2$</td>
+<td>$4$</td>
+<td>relevant</td>
+</tr>
+<tr>
+<td>$6$–$9$</td>
+<td>the four quartics</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>$4$</td>
+<td>marginal</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$\bar\xi\Xi\xi$</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>$4$</td>
+<td>marginal</td>
+</tr>
+<tr>
+<td>$11$</td>
+<td>$(\operatorname{tr}\Xi)\bar\xi\xi$</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>$4$</td>
+<td>marginal</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The case's nine.</strong> Rows $4$ and $5$ are deleted. The arithmetic is $3+6=9$: three rows before the mass pair and six
+after it, with the gap closed. Nine of the nine have coefficient dimension zero.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows</td>
+<td>$11$</td>
+<td>$9$</td>
+</tr>
+<tr>
+<td>marginal</td>
+<td>$9$</td>
+<td>$9$</td>
+</tr>
+<tr>
+<td>relevant</td>
+<td>$2$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>constants</td>
+<td>$10$</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>blocks</td>
+<td>$4$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>doubling numbers</td>
+<td>$5$</td>
+<td>$5$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why both rows go and not one.</strong> The sibling case sets only $\mu_{\Xi}=0$ and keeps one relevant row, which is why
+its count is nine marginal and one relevant. Here $\mu_{\Xi}$ and $\mu_{s}$ are both zero, so the two relevant rows go
+together and the count of relevant parameters reaches zero. The deletion lattice has one more leaf in this direction
+and it is this one.</p>
+<h2 id="what-a-dimension-two-coefficient-is">What a Dimension-Two Coefficient Is</h2>
+<p><strong>The definition.</strong> A row is marginal when its coefficient has dimension zero: the coefficient is a pure number and
+the row is scale-invariant at tree level. A row is relevant when its coefficient has positive dimension: the
+coefficient carries a mass and the row introduces a scale. In a theory whose only dimensionful parameter is a mass,
+"relevant" and "carries a mass" are the same predicate.</p>
+<p><strong>Why the coefficient's dimension is the right axis.</strong> The operator's dimension alone does not classify the row: all
+eleven have $d_{\mathrm{op}}\le4$ and seven of them have exactly four. What separates $\operatorname{tr}\Xi^{2}$ from
+$\operatorname{tr}\Xi^{4}$ is not the operator's dimension but the coefficient's — a mass against a pure number.
+Counting operator dimensions alone would call row $4$ "irrelevant" in the technical sense and miss that it is one of
+the two sources of a tree mass.</p>
+<p><strong>What the pair of them does.</strong> $\mu_{\Xi}^{2}\operatorname{tr}\Xi^{2}$ gives the fifteen traceless directions a mass
+$\mu_{\Xi}$; $\mu_{s}^{2}(\operatorname{tr}\Xi)^{2}$ gives the trace $\mu_{\Xi}+4\mu_{s}$. Between them they supply
+every tree mass the phase has. Remove both and no coefficient in the display can produce a mass, at any order in the
+derivative expansion, because no coefficient has a mass dimension to produce one with.</p>
+<p><strong>The count of constants, and why it matters.</strong> Ten constants before, eight after: $g_{4}$, four quartics, $y$ and
+$y'$ remain. The two that leave are the two masses. So the count of constants and the count of relevant parameters
+fall by the same two, which is what makes the two ledgers — rows and constants — one statement.</p>
+<h2 id="the-cuts-second-reading">The Cut's Second Reading</h2>
+<p><strong>The ceiling.</strong> The display is produced by a cut: keep operators with $d_{\mathrm{op}}\le4$. That is the ceiling, and
+it is the parent's. It is <em>not</em> touched by the case.</p>
+<p><strong>The second reading.</strong> The same cut written on the coefficient reads $d_{\mathrm{op}}+d_{\mathrm{coeff}}\le4$ with
+$d_{\mathrm{coeff}}\ge0$. The second inequality is the substantive one: it says no coefficient of negative mass
+dimension survives. Equivalently, the theory has no irrelevant couplings above $M_{\mathrm{VR}}$.</p>
+<p><strong>What the case does to each reading.</strong> The first reading is unchanged: the case keeps nine rows and the ceiling is
+where it was. The second reading is where the case's content lives, because the bound $d_{\mathrm{coeff}}\ge0$ becomes
+an equality of the <em>set</em> of surviving coefficients rather than of the ceiling. The set of relevant parameters empties.</p>
+<p><strong>Why the emptying is the interesting part.</strong> A cut that removes a row is a truncation; a cut whose relevant set
+empties is a statement about what kind of theory is left. Before the case, "no coefficient of negative mass dimension"
+and "two coefficients of positive mass dimension" are both true and independent. After the case, the first is still
+true and the second reads zero — so the second inequality is doing all the work that the presence of a mass would have
+undone.</p>
+<h2 id="why-that-is-the-dilatation">Why That Is the Dilatation</h2>
+<p><strong>The one-line identity.</strong> A coefficient of dimension zero is a number; a theory all of whose coefficients are numbers
+has no unit of mass to compare with; a theory with no unit of mass is invariant under rescalings. So
+$d_{\mathrm{coeff}}\ge0$ holding as an equality for every surviving row is exactly the statement that the classical
+action is dilatation-invariant.</p>
+<p><strong>The symmetry, written.</strong> With every coefficient dimensionless the action is invariant under
+$\Xi(x)\mapsto e^{\omega}\Xi(e^{\omega}x)$, $\xi(x)\mapsto e^{3\omega/2}\xi(e^{\omega}x)$ and
+$A_{\mu}(x)\mapsto e^{\omega}A_{\mu}(e^{\omega}x)$. The invariance is not supplied by $\mathrm{SU}(4)$; the algebra
+gives no scale symmetry. It is what the two deletions buy.</p>
+<p><strong>Why the identity is not a coincidence of words.</strong> A marginal row is scale-invariant at tree level, row by row. If
+every row is marginal, the action is scale-invariant, because the action is a sum of rows. So the cut's second reading
+and the dilatation are not two facts that happen to agree; they are the same fact stated in the language of
+dimensions and in the language of transformations.</p>
+<p><strong>What the identity is not.</strong> It is not the full conformal group; no special conformal current is constructed and the
+corpus does not use one. It is the dilatation, and the corpus's single current is the dilatation current.</p>
+<h2 id="exact-rather-than-incidental">Exact Rather Than Incidental</h2>
+<p><strong>What "exact audit" means.</strong> The corner's audit asks two questions: does a deleted constant occur in the corner's
+parameter, and does the corner still have a subject. The count answers the first negatively and the second
+affirmatively, and the two answers are <em>forced</em> — a coefficient of dimension two is a mass, so deleting it must remove
+a relevant parameter, and there is no way to delete both masses and keep one.</p>
+<p><strong>The contrast with the sibling.</strong> The massless-traceless case's count was nine marginal and one relevant, and its
+article had to say which row was deleted and why the other one survived. Here there is no such sentence, because
+there is nothing left to survive; and that is a stronger form of the same claim rather than a different claim.</p>
+<p><strong>The one row of the audit that is not about counting.</strong> The cut's ceiling is not lowered, and an article that
+confused the two would claim the case has a smaller operator set. It does not: the operator set is nine rows, and the
+ninth is not a smaller version of the tenth, it is the tenth's neighbour. What shrinks is the set of <em>parameters</em>, and
+that is the set the audit is about.</p>
+<p><strong>The sentence the corner earns.</strong> "Nine marginal and no relevant" is not a bookkeeping remark about a list. It is the
+statement that the case's classical theory has no dimensionful coupling, said with the cut's own vocabulary, and it is
+why every scale in the case has to be generated.</p>
+<h2 id="what-the-eight-numbers-can-and-cannot-do">What the Eight Numbers Can and Cannot Do</h2>
+<p><strong>The survivors.</strong> After the two masses leave, the constants are $g_{4}$, the four quartics and the three Yukawa
+numbers. Every one is dimensionless, and none can sit in a tree mass: that needs a coefficient of dimension one.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>constant</th>
+<th>dimension</th>
+<th>in a tree mass?</th>
+<th>in the one-loop scale?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{4}$</td>
+<td>$0$</td>
+<td>no</td>
+<td>yes, through the connection determinant</td>
+</tr>
+<tr>
+<td>$\lambda_{1},\dots,\lambda_{4}$</td>
+<td>$0$</td>
+<td>no</td>
+<td>yes, through $f$ and $H$</td>
+</tr>
+<tr>
+<td>the three Yukawa numbers</td>
+<td>$0$</td>
+<td>no</td>
+<td>yes, through the Yukawa determinant</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the loop is not a contradiction.</strong> The quartics do produce mass, at one loop, through $A$. That is no counting
+exception: the count is about tree masses, and the loop builds a dimension from dimensionless input precisely because
+no dimensionful input is left.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's third claim is one sentence in a table. This article prints the full row-by-row ledger with both
+dimensions, shows that the count of constants and the count of relevant parameters fall by the same two, and argues
+the identity between the cut's second reading and the classical dilatation rather than asserting it. It also fixes the
+guard: the ceiling is the parent's and is untouched, so the case's claim is about the emptiness of the relevant set
+and not about a smaller operator basis.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$d_{\mathrm{op}}$</td>
+<td>the operator's mass dimension</td>
+</tr>
+<tr>
+<td>$d_{\mathrm{coeff}}$</td>
+<td>the coefficient's mass dimension</td>
+</tr>
+<tr>
+<td>$\Xi$</td>
+<td>the scalar matrix, $\Xi=t\mathbb{1}+\Xi_{0}$</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi},\ \mu_{s}$</td>
+<td>the two scalar masses, both zero here</td>
+</tr>
+<tr>
+<td>marginal, relevant</td>
+<td>coefficient dimension zero, coefficient dimension positive</td>
+</tr>
+<tr>
+<td>$\omega$</td>
+<td>the dilatation parameter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The Truncated Action Above $M_{\mathrm{VR}}$</a>. The eleven-row ceiling whose ledger this article counts.</li>
+<li><a href="nine-marginal-and-one-relevant.html">Nine Marginal and One Relevant</a>. The sibling case's count, one deletion away.</li>
+<li><a href="the-corner-that-restores-the-symmetry-the-case-exists-to-break.html">The Corner That Restores the Symmetry the Case Exists to Break</a>. The dilatation as an exact classical symmetry.</li>
+<li><a href="origin-of-the-model-the-massless-scalar-value.html">Origin of the Model: The Massless-Scalar Value</a>. The ledger $15=10+5\to13=8+5$ and the two deletions.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

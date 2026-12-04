@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Limit Keeps the Spectrum and Loses the Condensate — Biquaternion Universe</title>
+  <meta name="description" content="The question. Send in the massless-traceless case. The corner removes the running, the one-loop potential and the trace anomaly, and it changes no row of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-limit-keeps-the-spectrum-and-loses-the-condensate">The Classical Limit Keeps the Spectrum and Loses the Condensate</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-classical-limit-keeps-the-spectrum-and-loses-the-condensate_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Send $h/2\pi\to0$ in the massless-traceless case. The corner removes the running, the one-loop
+potential and the trace anomaly, and it changes no row of the density. What is left, and is what is left still this
+category's model?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{at }h/2\pi\to0:\quad \Xi=0,\quad 15\ \text{at }k^{2}=0,\quad 1\ \text{at }k^{2}+4\mu_{s}=0,\quad \text{and no }\phi_{*},\ \text{no orbit},\ \text{no condensate.}\;}
+$$</p>
+<p><strong>The claim.</strong> The classical limit leaves a consistent model — the symmetric vacuum, fifteen massless scalars and one
+at $4\mu_{s}$ — and it is not this category's model. The case's central question is which orbit the vacuum takes, and
+that question presupposes an amplitude $\phi_{*}\neq0$. The amplitude exists only through the one-loop potential:
+$\partial_{\phi}V_{\text{eff}}=0$ gives $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$. At tree level the potential is
+homogeneous in $\phi$, so $\partial_{\phi}V_{\text{tree}}=0$ holds identically on the zero set and the amplitude is
+undetermined. The corner therefore keeps every formula it touches and removes the only object the category is about.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, in the tree approximation to the case's own ten-row
+density. A row is deleted and no limit is taken: $\mu_{\Xi}=0$ is a value, not $\mu_{\Xi}\to0$. The comparison is
+between the tree theory and the one-loop theory of one and the same case.</p>
+<p><strong>Position.</strong> First article of the classical corner in <em>Biquaternion Universe Primordial Model Massless-Traceless</em>,
+on the shelf <em>The Effective Theory</em>. Its companions are <a href="the-error-bar-is-the-loops-not-the-deletions.html">The Error Bar Is the Loop's, Not the Deletion's</a>, which asks what the case owes once the condensate turns out
+to be a loop object, and <a href="a-remainder-becomes-a-cause.html">A Remainder Becomes a Cause</a>, which follows the one
+number this corner prints into its new role.</p>
+<h2 id="what-the-corner-removes">What the Corner Removes</h2>
+<p><strong>The removal is not a deletion.</strong> A loop is a correction to a coefficient and not a term of the density, so
+$h/2\pi\to0$ leaves eleven rows, seven types and ten constants, exactly as the one-loop theory does. The
+massless-traceless case has already spent its one deletion on row $4$; the classical corner spends nothing. That is
+why its ledger is trivial to state and its content is not.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>at one loop</th>
+<th>at $h/2\pi\to0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the running of $g_{4}$ with $b_{0}=34/3$</td>
+<td>present</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>the potential on $\phi^{4}\ln(\phi^{2}/\mu^{2})$</td>
+<td>present</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>the trace anomaly</td>
+<td>present</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>the spectrum at $\Xi=0$</td>
+<td>fifteen at $0$, one at $4\mu_{s}$</td>
+<td>fifteen at $0$, one at $4\mu_{s}$</td>
+</tr>
+<tr>
+<td>the vacuum</td>
+<td>$\phi_{*}$ on a selected orbit</td>
+<td>$\Xi=0$, no condensate</td>
+</tr>
+<tr>
+<td>the eighty nonzero brackets</td>
+<td>present</td>
+<td>present</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two rows sit still and one moves.</strong> The spectrum is untouched because it was already the tree spectrum; the single
+massive mode at $4\mu_{s}$ is a tree mass and owes nothing to the loop. What the corner removes is every object
+whose value is a logarithm: the running, the potential's curvature in $\ln\phi$, and the anomaly. A reader who
+expects the classical corner to simplify the spectrum has misread which quantities are quantum here.</p>
+<p><strong>The parameter is not in the action.</strong> $h/2\pi$ is not a coupling of the density and occurs in no coefficient. That
+is the occurrence test's verdict, and it is why the corner's formulas are untouched: nothing in the action carries
+an $\hbar$, so setting it to zero cannot move a coefficient. The corner acts on the class of diagrams admitted and
+not on the ledger. This is the one corner of the case's nine whose number the deletion cannot reach and whose
+formula the classical limit cannot reach either.</p>
+<h2 id="the-tree-vacuum-and-the-missing-condensate">The Tree Vacuum and the Missing Condensate</h2>
+<p><strong>The guard, first.</strong> The tree theory has a vacuum. The solutions article's box lists it among the solutions:
+fifteen plane waves at $k^{2}=0$, one at $k^{2}+4\mu_{s}=0$, and one classical vacuum $\Xi=0$. Inside the bounded
+cone the only constant solution of the potential is the origin, $V_{0}=\phi^{4}f(\hat U)=0$ if and only if
+$\phi=0$, so the symmetry is unbroken there. What the tree theory lacks is not a vacuum but a <strong>condensate</strong>: a
+nonzero amplitude, a selected direction, and a scale at which the symmetry is realized differently.</p>
+<p><strong>Why the tree cannot choose an amplitude.</strong> Write the tree potential as $V_{\text{tree}}=\phi^{4}f(\hat U)$ with
+$f=\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$ and $\phi$ the amplitude. Along a fixed direction the
+potential is a pure quartic, so</p>
+<p>$$
+\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(\hat U),
+$$</p>
+<p>which vanishes at $\phi=0$ for every direction and vanishes nowhere else inside the cone. The stationarity condition
+therefore holds identically on the whole zero set and carries no information about $\phi$. A potential that is
+homogeneous of degree four in the amplitude cannot fix the amplitude; that is dimensional analysis, not a defect of
+the computation. The tree theory's vacuum is a point because the potential is lowest there, and the point carries
+$\phi=0$, which is the one amplitude at which every scalar mass vanishes.</p>
+<p><strong>Why the tree cannot choose a direction either.</strong> Every direction $\hat U$ costs the same at $\phi=0$, because
+every direction costs zero. The statement is stronger than degeneracy: at the origin the potential has no direction
+dependence at all, so the question "which direction" has no referent. The tree Hessian in the fifteen traceless
+directions is zero, and the zero is what the homogeneous limit will later find undefined.</p>
+<p><strong>The flat manifolds are not the condensate.</strong> On the two edges of the bounded cone the potential acquires a
+manifold of constant zeroes — the orbit of $D$ for $\lambda_{1}&lt;0$, the even-split orbit for $\lambda_{1}&gt;0$ — of
+dimension $7$ and $9$ respectively. These are <strong>tree-level</strong> objects and they are a special-coupling phenomenon:
+they exist because the couplings sit on the boundary of the cone, not because the generic case has a condensate.
+They are the reason the solutions article spends its length on the edges, and they are not a loop effect. A reader
+who calls them loop objects has attributed to the logarithm what belongs to a tuning.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>tree-level object</th>
+<th>exists?</th>
+<th>generic or tuned?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the vacuum $\Xi=0$</td>
+<td>yes</td>
+<td>generic</td>
+</tr>
+<tr>
+<td>fifteen massless directions at $\Xi=0$</td>
+<td>yes</td>
+<td>generic</td>
+</tr>
+<tr>
+<td>one mode at $4\mu_{s}$</td>
+<td>yes</td>
+<td>generic</td>
+</tr>
+<tr>
+<td>a flat manifold on a cone edge</td>
+<td>yes</td>
+<td>tuned, on the boundary</td>
+</tr>
+<tr>
+<td>a condensate $\phi_{*}\neq0$</td>
+<td>no</td>
+<td>requires the loop</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="where-the-amplitude-comes-from">Where the Amplitude Comes From</h2>
+<p><strong>The one-loop potential.</strong> The effective theory's formula is</p>
+<p>$$
+V_{\text{eff}}(\phi\hat U)=\phi^{4}\Bigl[f(\hat U)+A(\hat U)\ln\frac{\phi^{2}}{\mu^{2}}+B(\hat U)\Bigr],
+$$</p>
+<p>with $A$ the sum of the four determinants' coefficients and $B$ its finite partner. The logarithm is what breaks the
+homogeneity: $\phi^{4}\ln\phi^{2}$ is not a pure quartic, and its derivative has a term $\phi^{3}\ln\phi^{2}$ that
+can vanish away from the origin.</p>
+<p><strong>The stationarity condition.</strong> For fixed direction,</p>
+<p>$$
+\ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac{f+B}{A}-\frac12,
+\qquad
+\phi_{*}^{4}=\mu^{4}\exp\!\Bigl(-\frac{2(f+B)}{A}-1\Bigr),
+\qquad
+V_{\text{eff}}\big|_{\phi_{*}}=-\frac{A}{2}\phi_{*}^{4}.
+$$</p>
+<p>The amplitude is an exponential of a ratio of couplings. That is the object the classical limit deletes, and it is
+not a small correction to anything classical: at tree level there is no equation for $\phi$ to correct.</p>
+<p><strong>The selection in two steps.</strong> The orbit is chosen by maximising $A(\hat U)e^{-2(f(\hat U)+B(\hat U))/A(\hat U)}$;
+the point on the orbit is not chosen at all, because $V_{\text{eff}}$ is $\mathrm{SU}(4)$-invariant and every point
+of an orbit is the same physics rotated. Both steps are loop statements. At tree level the first reduces to
+minimising $f$, which at the origin is a comparison of zeros, and the second has no orbit to be a point of.</p>
+<p><strong>The scale comes with the amplitude.</strong> $\phi_{*}$ is the only scale the case generates, and it is exponentially
+below $\mu$. The classical corner retains $\mu$, which is an input, and loses $\phi_{*}$, which is the output. A
+model with an input scale and no condensate is a perfectly good model; it is the parent's structure with the mass
+removed, and the parent's central question removed with it.</p>
+<h2 id="the-inversion">The Inversion</h2>
+<p><strong>Every other category uses this corner as a baseline.</strong> There the classical limit is the cheap first approximation,
+its error is one power of the coupling, and the loop is a correction on top. The parent note puts the number at
+$\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$ and calls it "the phase's only genuine error bar". Read
+in that frame, the classical corner is where a computation starts.</p>
+<p><strong>Here it is where the subject ends.</strong> The classical result contains no condensate, so a $1.85\%$-sized term is not
+a correction to the answer — it is the parent of the answer. In four other categories the same number measures how
+much the classical result is off; here it measures the size of the effect that produces the result. The number does
+not change. Its address does.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reading of $\alpha_{4}/\pi$</th>
+<th>where it holds</th>
+<th>what it measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the remainder on a classical result</td>
+<td>the four categories with a tree condensate</td>
+<td>the distance to the loop</td>
+</tr>
+<tr>
+<td>the magnitude of the effect that produces the result</td>
+<td>this case</td>
+<td>the size of the cause</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-survives-precisely">What Survives, Precisely</h2>
+<p><strong>An inventory, so the claim can be checked.</strong> The classical limit leaves the group $\mathrm{SU}(4)$, the fifteen
+connections, the eight Weyl fields, the sixteen scalars, the ten constants with row $4$ deleted, the eighty nonzero
+brackets, the ratio $g_{AAAA}=g_{AAA}^{2}$ that is this phase's analogue of $g=2$, and the tree spectrum.</p>
+<p><strong>What it does not leave.</strong> The orbit, the direction, the amplitude $\phi_{*}$, the selection rule, the depth
+$-\tfrac12A\phi_{*}^{4}$, the comparison of $A$'s and $f$'s, the vacuum energy (which in this case is entirely the
+loop's and in the parent is the tree's), and the whole effective theory. Every one of those is a function of the
+logarithm.</p>
+<p><strong>The exact statement.</strong> The classical limit of this case is not inconsistent and is not the case. It is the
+symmetric-phase model with one massive spectator, and it is the one theory in the category's neighbourhood with the
+same spectrum and no condensate. The distinction matters because the case's numbers are computed at $\rho\neq0$,
+where the loop has already chosen an amplitude.</p>
+<h2 id="the-corner-read-against-the-other-eight">The Corner Read Against the Other Eight</h2>
+<p><strong>One corner out of nine.</strong> The case has nine corners, and eight of them are ratios of two of the theory's own
+quantities: an energy to a scale, a mass to a temperature, one mass to another. The classical corner's parameter is
+$h/2\pi$ itself, and the corner does not make it small: it sets it to zero and removes a class of diagrams.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>its parameter</th>
+<th>what happens to the parameter here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>classical</td>
+<td>$h/2\pi$</td>
+<td>set to zero: a class of diagrams removed</td>
+</tr>
+<tr>
+<td>short-wavelength</td>
+<td>$\bar\lambda_{C}/\lambda$</td>
+<td>undefined on the fifteen</td>
+</tr>
+<tr>
+<td>low-energy</td>
+<td>$p/\Lambda$</td>
+<td>untouched: the ledger is unchanged</td>
+</tr>
+<tr>
+<td>mean-field</td>
+<td>$1/N$</td>
+<td>untouched: $N=4$</td>
+</tr>
+<tr>
+<td>strong-coupling</td>
+<td>$1/g_{4}$</td>
+<td>untouched: $g_{4}$ is the parent's</td>
+</tr>
+<tr>
+<td>decoupling</td>
+<td>$E/\mu_{\Xi}$</td>
+<td>undefined</td>
+</tr>
+<tr>
+<td>trace-mode</td>
+<td>$\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$</td>
+<td>zero identically</td>
+</tr>
+<tr>
+<td>high-temperature</td>
+<td>$\mu_{\Xi}/T$</td>
+<td>zero at every $T$</td>
+</tr>
+<tr>
+<td>homogeneous</td>
+<td>$\partial^{2}/m^{2}$</td>
+<td>undefined at the vacuum, finite away from it</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why this corner is the one that changes the model.</strong> The others change a description: a truncation, a regime, an
+expansion. This corner changes which objects exist at all, because the condensate is an object of the quantum theory
+and of nothing else. That is why the article's title is about losing something and not about taking a limit.</p>
+<p><strong>The comparison the corpus does not make.</strong> A reader might expect the classical corner to be the gentlest of the
+nine, since it is the one every textbook takes first. In this case it is the most destructive, and the reason is that
+the case's central object is a loop object. The gentlest corners here are the ones whose parameters contain no mass
+and no $h$.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note establishes that the classical corner is the case's most interesting one and that its formulas are
+untouched. This article states the reason in checkable form: the tree potential is homogeneous, its stationarity
+condition is an identity on the zero set, and the amplitude is therefore a one-loop object. It adds the inventory of
+what survives, the guard that the tree theory does have a vacuum, and the separation of the tree flat manifolds from
+the loop condensate. It adds no number, because the corner has none.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi=t\mathbb 1+\Xi_{0}$; $\phi$, $\hat U$</td>
+<td>the scalar; the amplitude and direction, $\Xi=\phi\hat U$</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>the deleted scalar mass, zero here; the trace mass, $4\mu_{s}$ at the trace</td>
+</tr>
+<tr>
+<td>$f(\hat U)$</td>
+<td>$\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$, the quartic shape</td>
+</tr>
+<tr>
+<td>$A$, $B$</td>
+<td>the one-loop coefficient and finite part</td>
+</tr>
+<tr>
+<td>$\phi_{*}$</td>
+<td>the loop-selected amplitude, $\phi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}$</td>
+</tr>
+<tr>
+<td>$\alpha_{4}$, $b_{0}$</td>
+<td>$g_{4}^{2}/4\pi=0.0581$ at $M_{X}$; $34/3$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-error-bar-is-the-loops-not-the-deletions.html">The Error Bar Is the Loop's, Not the Deletion's</a>. What the case owes once the condensate is a loop object.</li>
+<li><a href="a-remainder-becomes-a-cause.html">A Remainder Becomes a Cause</a>. The same $\alpha_{4}/\pi$ in its second role.</li>
+<li><a href="the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case</a>. $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$ and the orbit selected by maximising $Ae^{-2(f+B)/A}$.</li>
+<li><a href="the-solutions-of-the-massless-traceless-case.html">The Solutions of the Massless-Traceless Case</a>. The box: fifteen at $k^{2}=0$, one at $k^{2}+4\mu_{s}=0$, the vacuum $\Xi=0$, and the flat manifolds on the cone's edges.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

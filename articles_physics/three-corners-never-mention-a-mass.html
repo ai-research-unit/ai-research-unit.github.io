@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Corners Never Mention a Mass: Why a Deletion Can Be Audited by Reading — Biquaternion Universe</title>
+  <meta name="description" content="The question. The case is the parent with the scalar mass row deleted,. The phase&#x27;s nine limits each have a parameter, an endpoint and an error, and every…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="three-corners-never-mention-a-mass-why-a-deletion-can-be-audited-by-reading"><strong>Three Corners Never Mention a Mass: Why a Deletion Can Be Audited by Reading</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/three-corners-never-mention-a-mass_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The case is the parent with the scalar mass row deleted, $\mu_{\Xi}=0$. The phase's nine limits each
+have a parameter, an endpoint and an error, and every one of them was written for a spectrum of fifteen masses at
+$\mu_{\Xi}$ and one at $\mu_{\Xi}+4\mu_{s}$. Which of the nine still states what it stated once fifteen of the sixteen
+masses are zero?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{a deleted constant reaches a corner only if it occurs in the corner's parameter or in the object the corner evaluates; corners }3,4,5\text{ hold no mass and are immune by occurrence, corner }1\text{ is the one split verdict, and no corner outside those four escapes the test.}\;}
+$$</p>
+<p><strong>Two statements.</strong> First, the audit is syntactic: a deletion multiplies a coefficient by zero, so substituting zero
+into a printed formula decides a corner, and nothing has to be computed at a value. Second, the immunity of corners
+$3$, $4$ and $5$ is not a fact about this case but about where their numbers come from — a dimension count, the group's
+dimension and a gauge coupling — and a corollary is that corner $1$ demands two readings, of its parameter and of its
+endpoint, which disagree.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, one loop where a loop is named. The case is a point and not a
+limit; it owes no error bar, and no mass is computed in the phase.</p>
+<p><strong>Position.</strong> The particular-cases shelf of <em>Biquaternion Universe Primordial Model Massless-Traceless</em>, and the
+companion to <a href="the-particular-cases-of-the-massless-traceless-case-the-deletion-lattice-and-the-point-not-limit-rule.html">the deletion lattice and the point-not-limit
+rule</a>.
+That article says the case owes no error bar; this one says which of the nine owes a re-derivation.</p>
+<h2 id="the-audit-is-a-substitution">The Audit Is a Substitution</h2>
+<p><strong>What the force-free case had to do.</strong> Setting $g_{4}=0$ left every parameter where it was and changed the <em>value</em> of
+terms inside remainders: the gauge determinant, the running, the strong-coupling weight. A corner there could move
+without its own parameter moving, so whether it moved was a question about an expansion, and the note that audited it
+had to compute the remainder at $g_{4}=0$. Its rule was two-pronged: a corner is reached if its small parameter lives in
+the edited row, <em>or</em> if the case's term sums into the corner's remainder.</p>
+<p><strong>What a deletion has to do instead.</strong> A deleted coefficient enters every formula as a multiplicative factor. Set the
+factor to zero and every term carrying it vanishes identically; every term not carrying it is untouched, term by term,
+at every order and on every background. So the audit reduces to one question about the printed formula, and the answer
+is available before any loop is drawn.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>the force-free case, $g_{4}=0$</th>
+<th>the deletion, $\mu_{\Xi}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>what the coefficient does</td>
+<td>changes a value inside remainders</td>
+<td>multiplies a row's coefficient by zero</td>
+</tr>
+<tr>
+<td>what decides a corner's fate</td>
+<td>computing the remainder at the value</td>
+<td>reading whether the symbol occurs</td>
+</tr>
+<tr>
+<td>what the reader needs</td>
+<td>the expansion, at least to the first surviving order</td>
+<td>the printed formula and nothing else</td>
+</tr>
+<tr>
+<td>how a corner can move unseen</td>
+<td>through a remainder its parameter never mentions</td>
+<td>only through a printed occurrence</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The vocabulary.</strong> Call a corner <strong>silent</strong> if the deleted constant occurs nowhere in the formula that states it.
+Silence is not an approximation and not a claim of insensitivity in general; it is the observation that a zero cannot
+act where the symbol is absent. §2 names the three, §4 shows the one corner silent in its parameter and not its
+endpoint, and §5 states why the test is complete.</p>
+<h2 id="three-corners-that-hold-no-mass">Three Corners That Hold No Mass</h2>
+<p><strong>The three, and what each is made of.</strong> The parameters are $p/\Lambda$, $1/N$ and $1/g_{4}$. None contains a scalar
+mass, and none of the objects they evaluate does either: a list of rows, a group, a connection.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>corner</th>
+<th>parameter</th>
+<th>what it evaluates</th>
+<th>the number it keeps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$3$</td>
+<td>low-energy</td>
+<td>$p/\Lambda\to0$</td>
+<td>the dimension of the rows</td>
+<td>"every row has dimension at most four", ten rows</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>mean-field</td>
+<td>$1/N\to0$</td>
+<td>the group $\mathrm{SU}(4)$</td>
+<td>$1/N=25\%$, a warning and not a bar</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>strong-coupling</td>
+<td>$1/g_{4}\to0$</td>
+<td>the connection</td>
+<td>$e^{-8\pi^{2}/g_{4}^{2}}=9.0\times10^{-48}$ at $M_{X}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why "cannot" and not "does not".</strong> The group does not know a scalar's mass, and neither does a coupling. If the
+deletion were replaced by a different value of $\mu_{s}$ or by a different quartic, these three would be unchanged
+still. That is the structural content of the occurrence rule: the immunity is a property of what the corner is <em>about</em>,
+and this case merely fails to be an exception to it.</p>
+<h2 id="what-each-silent-corner-keeps">What Each Silent Corner Keeps</h2>
+<p><strong>Corner 3, the cut.</strong> The low-energy limit does not simply drop terms; it produces the density's row list. Every one
+of the eleven rows has dimension four or less, and the absence of a Pauli term, a $\bar\xi\xi\operatorname{tr}\Xi^{2}$
+at five, a four-fermion term and an $F^{3}$ at six are all consequences of cutting above dimension four. In the case
+the list has ten rows, because a mass row was deleted. <strong>The statement is unweakened</strong>: no row was ever above the cut,
+so cutting at four removes nothing that is now present and the surviving ten are the parent's ten after the deletion.
+The error is $(E/\Lambda)^{2}$, equal to $3.6\times10^{-28}$ if $\Lambda$ is the Planck mass, and $\Lambda$ is still
+unpaid, because it is not a parameter of the phase.</p>
+<p><strong>Corner 4, the mean field.</strong> $N=4$, so $1/N=25\%$ is not small, and the corner's "error" is not the size of a
+neglected term but the statement that the expansion does not improve with order. That statement is about $N$, and
+$N=4$ is the group's. The deletion removed a scalar mass and left the group alone, so the warning stands at $25\%$ with
+the same reading: it is a warning about the theory's dimension, not a budget for a truncation.</p>
+<p><strong>Corner 5, the strong coupling.</strong> The corner has no first neglected term — the series diverges — so it owes no error
+bar and its content is the instanton weight.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>scale</th>
+<th>$1/g_{4}$</th>
+<th>$e^{-8\pi^{2}/g_{4}^{2}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_{X}$</td>
+<td>$1.17$</td>
+<td>$9.0\times10^{-48}$</td>
+</tr>
+<tr>
+<td>$M_{P}$</td>
+<td>$2.43$</td>
+<td>$7.4\times10^{-203}$</td>
+</tr>
+<tr>
+<td>QCD at $m_{Z}$, for scale</td>
+<td>---</td>
+<td>$7.5\times10^{-24}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The only number of the nine the deletion cannot touch.</strong> Corner 5 is built from $g_{4}$ alone: no row, no mass, no
+scalar count enters the exponent. The deletion changes neither $\alpha_{4}=0.0581$ at $M_{X}$ nor $b_{0}=34/3$, and the
+weight is those two and nothing else. So $9.0\times10^{-48}$ is the same number in the parent and the case, and it is
+the same number because of where it comes from rather than by a coincidence of this deletion. That is why it is worth
+stating as a structural fact: any deletion that leaves $g_{4}$ and the representation content alone leaves the weight
+alone.</p>
+<h2 id="corner-one-silent-in-its-parameter-loud-in-its-endpoint">Corner One: Silent in Its Parameter, Loud in Its Endpoint</h2>
+<p><strong>The parameter.</strong> The classical limit is $h/2\pi\to0$, and $h/2\pi$ contains no mass: it is Planck's constant over a
+circumference, a statement about loops. A reader who checks only the parameter will certify corner $1$ as untouched,
+and the parameter's census is correct.</p>
+<p><strong>The endpoint.</strong> The endpoint is not. At $h/2\pi\to0$ the corner keeps the sixteen tree masses — fifteen at
+$\mu_{\Xi}$ and the trace at $\mu_{\Xi}+4\mu_{s}$ — and that inventory is a function of the deleted constant.
+Substitute: fifteen at $0$ and one at $4\mu_{s}$. The corner's own summary sentence has changed, and it has changed in
+the part no parameter mentions.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>parent</th>
+<th>case</th>
+<th>does the deletion move it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parameter $h/2\pi$</td>
+<td>no mass</td>
+<td>no mass</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the loop bar $\alpha_{4}/\pi$</td>
+<td>$1.85\%$ at $M_{X}$</td>
+<td>$1.85\%$ at $M_{X}$</td>
+<td>no: $b_{0}=34/3$ counts representations</td>
+</tr>
+<tr>
+<td>the scalar coefficient $0.0570\lambda_{1}^{2}$</td>
+<td>$9\lambda_{1}^{2}/16\pi^{2}$</td>
+<td>$9\lambda_{1}^{2}/16\pi^{2}$</td>
+<td>no: the quartic and the scalar count are unchanged</td>
+</tr>
+<tr>
+<td>the inventory of tree masses</td>
+<td>fifteen at $\mu_{\Xi}$, one at $\mu_{\Xi}+4\mu_{s}$</td>
+<td>fifteen at $0$, one at $4\mu_{s}$</td>
+<td><strong>yes</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the bar stands, in one line of arithmetic.</strong> The bar is one power of $\alpha_{4}$, and $\alpha_{4}$'s running is
+fixed by $b_{0}=\tfrac{11}{3}C_{A}-\tfrac43T_{R}N_{f}-\tfrac16T_{S}n_{s}$. That is a count of representations — the
+adjoint, the fermions, the scalars — and a scalar mass is not a representation. So $b_{0}=34/3$ before and after, and
+$\alpha_{4}/\pi=1.85\%$ at $M_{X}$ falling to $0.43\%$ at the Planck mass, in both models.</p>
+<p><strong>Why the scalar coefficient stands, in one line of algebra.</strong> The coefficient is
+$36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$, built from the quartic and the number of scalars, and
+neither changed: the case has sixteen real scalars still, and the same $\lambda_{1}$. What changed is that fifteen of
+them are massless at the symmetric point and the sixteenth is at $4\mu_{s}$.</p>
+<p><strong>The moral, and it is the article's.</strong> A corner can be silent in its parameter and loud in its endpoint. The two
+readings are not the same reading, and a check that stops at the parameter certifies a corner it has not audited.
+Corner $1$ is the case's one split verdict for exactly this reason, and it is why the table above needs a column for the
+object as well as a column for the parameter.</p>
+<h2 id="what-the-rule-is-complete-against">What the Rule Is Complete Against</h2>
+<p><strong>The completeness claim.</strong> No corner outside $\{3,4,5\}$, with the split treatment of $1$, escapes the occurrence
+test. The nine split into the three that hold no mass anywhere and the six that hold one somewhere, and the six are
+reached by the same rule applied to a different syntactic position.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>where $\mu_{\Xi}$ sits</th>
+<th>the rule's verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>not in $h/2\pi$; in the inventory the endpoint keeps</td>
+<td>the bar stands, the inventory moves</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>in $\varepsilon=mc/p$, through the mass</td>
+<td>the comparator is gone for fifteen scalars</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>wholly, in $E/\mu_{\Xi}$</td>
+<td>the parameter is undefined, not small</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>wholly, in $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$</td>
+<td>the parameter is its own endpoint</td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>wholly, in $\mu_{\Xi}/T$</td>
+<td>the condition is vacuous at every $T&gt;0$</td>
+</tr>
+<tr>
+<td>$9$</td>
+<td>in the $m^{2}$ of $\partial^{2}/m^{2}$</td>
+<td>undefined where the case is computed</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why completeness is a theorem and not a survey.</strong> The nine are ratios, each written with a parameter and an object;
+the deletion sets one symbol to zero; a zero acts in a term if and only if the symbol occurs in that term. There is no
+third place for the constant to hide. The survey in the table is therefore not evidence for the rule — it is the rule
+applied nine times, and any of the nine could have been decided before the table was drawn. What the table adds is the
+<em>shape</em> of the six failures, which is the subject of <a href="six-corners-carry-a-mass-and-no-two-die-alike.html">the companion
+article</a>: five mechanisms, not one.</p>
+<p><strong>What the rule cannot do.</strong> It decides <em>whether</em> a corner moves, not how much its moved content is worth. Corner $1$'s
+inventory change is decided by reading and priced by nothing in this article. Deciding whether is one question, deciding
+what the moved statement costs is another, and the second is where the phase's unpaid $\Lambda$ lives.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p><strong>A criterion, and its proof in one paragraph.</strong> A deleted constant reaches a corner only through the corner's parameter
+or the object the corner evaluates, because a deletion is a multiplication by zero and a zero acts only where the symbol
+is. The criterion is complete over the nine, decidable by reading, and carries no error of its own.</p>
+<p><strong>Three immunities with their reasons.</strong> Corner $3$ keeps "every row has dimension at most four" with ten rows instead
+of eleven, corner $4$ keeps $1/N=25\%$ as a warning about $N=4$, and corner $5$ keeps
+$e^{-8\pi^{2}/g_{4}^{2}}=9.0\times10^{-48}$ at $M_{X}$ — the one number of the nine the deletion cannot touch, because
+it is built from $g_{4}$ alone.</p>
+<p><strong>Corner $1$'s split, stated as a rule of reading.</strong> Its parameter holds no mass and its endpoint holds the inventory,
+so the bar $\alpha_{4}/\pi=1.85\%$ and the coefficient $0.0570\lambda_{1}^{2}$ stand while the sixteen masses do not. A
+parameter-only audit would miss it, and that is the article's sharpest sentence.</p>
+<p><strong>What it does not add.</strong> It does not claim corner $3$'s statement is weakened — only its row count, $11\to10$, changes —
+it does not price the moved inventory, and it does not claim the silent three are insensitive to every change of the model.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>the deleted scalar mass, and the trace mass</td>
+</tr>
+<tr>
+<td>the spectrum</td>
+<td>fifteen at $\mu_{\Xi}$, one at $\mu_{\Xi}+4\mu_{s}$; at the case, fifteen at $0$ and one at $4\mu_{s}$</td>
+</tr>
+<tr>
+<td>$\alpha_{4}$, $b_{0}$</td>
+<td>$g_{4}^{2}/4\pi=0.0581$ at $M_{X}$, and $34/3$</td>
+</tr>
+<tr>
+<td>$C_{A}$, $T_{R}$, $T_{S}$, $N_{f}$, $n_{s}$</td>
+<td>the adjoint, fermion and scalar indices and counts in $b_{0}$</td>
+</tr>
+<tr>
+<td>$\Lambda$</td>
+<td>the scale of whatever completes the theory; not a parameter of the phase</td>
+</tr>
+<tr>
+<td>silent</td>
+<td>a corner whose printed formula contains no occurrence of $\mu_{\Xi}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-particular-cases-of-the-massless-traceless-case-the-deletion-lattice-and-the-point-not-limit-rule.html">The Particular Cases of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule</a>. Why the case is a point and owes no error bar.</li>
+<li><a href="six-corners-carry-a-mass-and-no-two-die-alike.html">Six Corners Carry a Mass and No Two of Them Die Alike</a>. The five mechanisms, which are what the six do once the rule has reached them.</li>
+<li><a href="the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case</a>. The coefficient $0.0570\lambda_{1}^{2}$, the orbit's selection and the Hessian the number is read from.</li>
+<li><a href="the-one-loop-coefficient-of-the-massless-traceless-case.html">The One-Loop Coefficient of the Massless-Traceless Case</a>. Why the representation count is $34/3$ and cannot see a scalar mass.</li>
+<li><a href="the-deleted-row-is-invisible-where-the-numbers-are-taken.html">The Deleted Row Is Invisible Where the Numbers Are Taken</a>. The same audit over a different deletion, where the row's only entry is a uniform shift of the four Dirac masses.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Traceless</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

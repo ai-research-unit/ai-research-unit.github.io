@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Screening Length Without the Regime (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The high-temperature corner is a limit in, and its product is a screening length. At the ratio is zero at every, so the condition holds everywhere…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-screening-length-without-the-regime-simplified">The Screening Length Without the Regime (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-screening-length-without-the-regime.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The high-temperature corner is a limit in $\mu_{\Xi}/T$, and its product is a screening length
+$\lambda_{D}\sim1/(g_{4}T)$. At $\mu_{\Xi}=0$ the ratio is zero at every $T&gt;0$, so the condition holds everywhere and
+selects no regime. The length is untouched: it is built from $g_{4}$ and $T$ alone, so it exists at every temperature.
+The corpus's "no Debye length above $M_{\mathrm{VR}}$" is a statement about $g_{4}=0$, not about the phase. The corner
+keeps its screening length and loses its label. Three ingredients — a selector, a mass and a length — and the
+deletion acts on exactly one of them.</p>
+<p>$$
+\boxed{\;\frac{\mu_{\Xi}}{T}=0\ \text{at every }T&gt;0,\ \text{so the corner selects no regime};\ \lambda_{D}\sim\frac{1}{g_{4}T}\ \text{exists at all temperatures, with its label removed.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>ingredient</th>
+<th>depends on $\mu_{\Xi}$?</th>
+<th>what the deletion does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the condition $\mu_{\Xi}/T$</td>
+<td>yes</td>
+<td>makes it zero everywhere</td>
+</tr>
+<tr>
+<td>the Debye mass</td>
+<td>no</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td>the screening length</td>
+<td>no</td>
+<td>nothing</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The Debye mass counts species.</strong> $m_{D}^{2}$ sums over every field with a charge and a thermal abundance, so the
+coefficient is $g_{4}^{2}T^{2}$ times a multiplicity. In the parent that multiplicity moves with the temperature, as
+the scalars leave the bath; here the fifteen never leave, so the coefficient is the parent's high-temperature
+coefficient at every temperature.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contributor</th>
+<th>the parent, above its thresholds</th>
+<th>the parent, below $\mu_{\Xi}$</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>counted</td>
+<td>counted</td>
+<td>counted</td>
+</tr>
+<tr>
+<td>fifteen scalars</td>
+<td>counted</td>
+<td>not counted</td>
+<td>counted at every $T$</td>
+</tr>
+<tr>
+<td>the trace</td>
+<td>counted</td>
+<td>not counted</td>
+<td>above $2\sqrt{\mu_{s}}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The one moving part.</strong> The trace leaves below $2\sqrt{\mu_{s}}$, so the multiplicity drops by one there. That is
+the only step the length has, and it is smaller than the parent's step of fifteen.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The corner's product is a thermal mass.</strong> A Matsubara sum at $T\gg\mu_{\Xi}$ gives the connection a Debye mass
+   $m_{D}^{2}\propto g_{4}^{2}T^{2}$, hence a length $\lambda_{D}\sim1/(g_{4}T)$.</p>
+</li>
+<li>
+<p><strong>The corpus's denial is about $g_{4}=0$.</strong> With no coupling there is no screening; the sentence describes a value
+   of $g_{4}$, not the phase. Here $g_{4}=0.854$ at $M_{X}$, so the length exists.</p>
+</li>
+<li>
+<p><strong>The selector is zero at every temperature.</strong> $\mu_{\Xi}/T=0$ for all $T&gt;0$, not merely small at high $T$, so
+   there is no temperature at which the corner fails and none at which it is especially apt.</p>
+</li>
+<li>
+<p><strong>A corner that holds everywhere is a stronger statement.</strong> It is not an emptiness: the derivation and its product
+   survive, and only the boundary disappears.</p>
+</li>
+<li>
+<p><strong>The length does not contain a scalar mass.</strong> $\lambda_{D}$ depends on $g_{4}$ and $T$; the occurrence test says
+   the deletion cannot touch it, and the table shows the condition is the only ingredient that moves.</p>
+</li>
+<li>
+<p><strong>The endpoint survives.</strong> The three-dimensional reduction is available at every temperature, with the fifteen
+   contributing as massless scalars rather than light massive ones.</p>
+</li>
+<li>
+<p><strong>The corner still inherits the loop's silence.</strong> The interaction measure is a loop quantity, zero at tree level in
+   both the parent and the case; the corner does not supply it.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the corner produces no screening length. It produces one at every temperature, and the
+  deletion is why it can.</li>
+<li>It is not claimed that the phase screens at $g_{4}=0$. The corpus's denial is correct there, and that is a different
+  statement.</li>
+<li>It is not claimed that the Debye mass's coefficient is computed here, or that the phase sits in equilibrium at any
+  particular temperature.</li>
+<li>It is not claimed that the loss of the regime label is a crisis. It is an inversion: a conditional statement became
+  unconditional.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

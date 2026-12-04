@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Thresholds Become One (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The parent states as exact that decoupling happens in two steps, at (the trace freezes) and at (all sixteen go). At those thresholds are and. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-thresholds-become-one-simplified">Two Thresholds Become One (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/two-thresholds-become-one.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The parent states as exact that decoupling happens in two steps, at $\mu_{\Xi}+4\mu_{s}$ (the trace freezes)
+and at $\mu_{\Xi}$ (all sixteen go). At $\mu_{\Xi}=0$ those thresholds are $4\mu_{s}$ and $0$. The second sits at zero
+energy, where there is no region below it, so it is not a decoupling event at all: it only restates that the fifteen
+are massless. What survives is one threshold at $4\mu_{s}$, and the parameter $E/\mu_{\Xi}$ is not small at any energy
+— it is undefined. The parent's exactness is the exactness of a dichotomy: two mass-squared values, two possible
+orderings. With one value zero there is no ordering question, so the sentence's subject has changed.</p>
+<p>$$
+\boxed{\;\text{the thresholds are }4\mu_{s}\text{ and }0;\ \text{the second sits at zero energy and never happens};\ \text{the surviving statement is one threshold at }4\mu_{s},\ \text{and }E/\mu_{\Xi}\text{ is undefined.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>first threshold</td>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+<td>$4\mu_{s}$</td>
+</tr>
+<tr>
+<td>second threshold</td>
+<td>$\mu_{\Xi}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>what freezes at the second</td>
+<td>the fifteen</td>
+<td>nothing: they are already massless</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the window was.</strong> In the parent, between $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$, the effective theory holds
+the fifteen and not the trace. Its width is $4\mu_{s}$, and inside it the parent's statements about the fifteen are
+the right statements.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>above the upper threshold</td>
+<td>sixteen scalars</td>
+<td>sixteen scalars</td>
+</tr>
+<tr>
+<td>the window</td>
+<td>fifteen, with matching corrections</td>
+<td>not a window: one edge at $4\mu_{s}$</td>
+</tr>
+<tr>
+<td>below the lower threshold</td>
+<td>no scalars</td>
+<td>fifteen, massless</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the case does with it.</strong> The window's content becomes the case's whole sub-threshold content, with no lower
+edge and no matching owed there. A bounded regime is promoted to a generic description, and the promotion is what
+makes the surviving threshold at $4\mu_{s}$ the only step in the bath's degeneracy.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>A threshold is an energy a mode falls through.</strong> The parent's two thresholds are two different mass-squared
+   values, and their order depends only on the sign of $\mu_{s}$.</p>
+</li>
+<li>
+<p><strong>Substituting $\mu_{\Xi}=0$ turns them into $4\mu_{s}$ and $0$.</strong> The trace's mass-squared loses its $\mu_{\Xi}$
+   piece; the fifteen's mass-squared is zero.</p>
+</li>
+<li>
+<p><strong>A threshold at zero energy is not a threshold.</strong> There is no energy below zero to fall to, and the fifteen are
+   massless at every energy, so their contribution never turns off.</p>
+</li>
+<li>
+<p><strong>One threshold survives, at $4\mu_{s}$.</strong> Above the energy $2\sqrt{\mu_{s}}$ the scalar sector has sixteen
+   components; below it the trace freezes and fifteen massless components remain.</p>
+</li>
+<li>
+<p><strong>The window collapses.</strong> The parent has a region between its thresholds where exactly fifteen scalars are light.
+   Here that region extends down to zero energy and has one edge: fifteen scalars, at every energy below
+   $2\sqrt{\mu_{s}}$, with no second edge.</p>
+</li>
+<li>
+<p><strong>One matching correction survives.</strong> Integrating out the trace shifts the fifteen's masses by
+   $\lambda_{1}^{2}\mu_{s}^{2}/16\pi^{2}$ — finite, computed, and the only matching statement the scalar sector has.</p>
+</li>
+<li>
+<p><strong>The small parameter is undefined, not infinite.</strong> $E/\mu_{\Xi}$ has a zero denominator. Writing
+   "$E/\mu_{\Xi}\to\infty$" silently reintroduces the deleted coefficient; $E/(4\mu_{s})$ is the ratio that works.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the parent's sentence is wrong. It is exact about the parent, where both thresholds are
+  nonzero masses and the ordering is a real question.</li>
+<li>It is not claimed that the case has no decoupling. It has one step, at the trace's mass, and the trace genuinely
+  freezes.</li>
+<li>It is not claimed that the fifteen disappear at low energy. They are massless at the vacuum and stay in the
+  spectrum at every energy.</li>
+<li>It is not claimed that $\mu_{s}$ has a value or a sign. The article counts thresholds and does not supply either.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

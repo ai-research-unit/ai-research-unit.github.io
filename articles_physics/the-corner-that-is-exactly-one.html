@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner That Is Exactly One — Biquaternion Universe</title>
+  <meta name="description" content="The question. The trace-mode corner is written: the fifteen&#x27;s mass over the trace&#x27;s, sent to zero, which is the regime in which the trace is much heavier…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-that-is-exactly-one">The Corner That Is Exactly One</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-corner-that-is-exactly-one_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The trace-mode corner is written $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})\to0$: the fifteen's mass over
+the trace's, sent to zero, which is the regime in which the trace is much heavier than the fifteen and a
+Born–Oppenheimer separation of the two is available. Where does this case sit on that ray?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s}}=1\ \text{at }\mu_{s}=0,\ \text{the opposite end from the endpoint; at one loop it moves to }1-\frac{4\mu_{s}^{\lambda}}{\mu_{\Xi}}\approx1-2.4\times10^{-3}.}
+$$</p>
+<p><strong>The claim.</strong> At $\mu_{s}=0$ the corner's parameter is exactly one: maximal separation failure, the opposite end
+of the ray the parent's corner approaches. The Born–Oppenheimer split the corner names has nothing to separate,
+because the two blocks have the same mass. The corner is not "approximately valid"; it is as far from valid as a
+ratio of masses can be. Then the loop moves it: with $\mu_{s}^{\lambda}/\mu_{\Xi}\sim6\times10^{-4}$ the ratio
+becomes $1-4\mu_{s}^{\lambda}/\mu_{\Xi}\approx1-2.4\times10^{-3}$. The distance from validity is a computed
+number, and it says the corner will never be approached in this category.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{s}=0$ and $\mu_{\Xi}&gt;0$. The case is a value and not a limit, so
+no statement carries a $\mu_{s}$ error bar. The one-loop value is a leading-logarithm estimate with
+$\lambda_{i}\sim0.1$ assumed for the order of magnitude; the corpus does not fix the quartics numerically.</p>
+<p><strong>Position.</strong> The trace-mode article, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe Primordial Model
+Degenerate-Scalar</em>. Its companion is <em>The Sign the Loop Supplies</em>, the other corner whose parameter stops being
+an ordinary number, and its neighbour is <em>The Solutions of the Degenerate-Scalar Case</em>, whose deformation
+parameter must not be confused with this corner's parameter.</p>
+<h2 id="two-ratios-that-are-not-the-same">Two Ratios That Are Not the Same</h2>
+<p><strong>The deformation parameter.</strong> <em>The Solutions of the Degenerate-Scalar Case</em> defines the deformation parameter as</p>
+<p>$$
+\frac{\mu_{s}}{\mu_{\Xi}},
+$$</p>
+<p>the one number that distinguishes the parent from the case. At $\mu_{s}=0$ it is zero. It measures how far the
+parent's trace mass has been dialled away from the fifteen's, as a fraction of the fifteen's mass.</p>
+<p><strong>The corner's parameter.</strong> This article's parameter is</p>
+<p>$$
+\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s}},
+$$</p>
+<p>the fifteen's mass over the trace's. At $\mu_{s}=0$ it is one. It measures how much lighter the fifteen are than
+the trace, and the corner is its limit to zero.</p>
+<p><strong>Why they are different objects.</strong> The first is the split divided by the fifteen's mass; the second is the
+fifteen's mass divided by the trace's. They are not reciprocals, and their values at $\mu_{s}=0$ are at opposite
+ends: zero and one. A reader who substitutes one for the other inverts the article.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>definition</th>
+<th>at $\mu_{s}=0$</th>
+<th>what it measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>deformation parameter</td>
+<td>$\mu_{s}/\mu_{\Xi}$</td>
+<td>$0$</td>
+<td>the split relative to the fifteen's mass</td>
+</tr>
+<tr>
+<td>trace-mode parameter</td>
+<td>$\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$</td>
+<td>$1$</td>
+<td>the fifteen's mass relative to the trace's</td>
+</tr>
+<tr>
+<td>the corner's endpoint</td>
+<td>$0$</td>
+<td>approached by the parent</td>
+<td>a hierarchy of masses</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The trap, stated plainly.</strong> $\mu_{s}/\mu_{\Xi}=0$ does not mean the corner is approached. It means the two
+masses are equal, which is the corner's <em>opposite</em> endpoint. The corner asks for a hierarchy; the case has none.</p>
+<h2 id="the-corner-and-its-endpoint">The Corner and Its Endpoint</h2>
+<p><strong>What the corner is.</strong> When one block is much heavier than the other, the heavy block can be integrated out at
+fixed light-block configuration: the Born–Oppenheimer approximation. The formal statement is a small ratio of
+masses, and the corner names the ratio $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$.</p>
+<p><strong>What the endpoint means.</strong> The ratio goes to zero when the trace mass goes to infinity at fixed fifteen mass.
+Then the trace is infinitely heavy, the fifteen are infinitely light by comparison, and the separation is exact.
+The parent's corner is an approach to that endpoint.</p>
+<p><strong>Where the parent sits.</strong> The parent's value is $1/(1+4\mu_{s}/\mu_{\Xi})$, which is one when $\mu_{s}=0$ and
+falls as $\mu_{s}$ grows. So the parent's ray starts at one and heads toward zero as the split grows. The corner is
+a statement about the far end of that ray, and the parent can approach it by making $\mu_{s}$ large.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>model</th>
+<th>parameter's value</th>
+<th>distance to the endpoint</th>
+<th>what the corner can do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the endpoint</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>exact separation</td>
+</tr>
+<tr>
+<td>the parent, large $\mu_{s}$</td>
+<td>small</td>
+<td>small</td>
+<td>approximate separation</td>
+</tr>
+<tr>
+<td>the parent, $\mu_{s}=0$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>nothing to separate</td>
+</tr>
+<tr>
+<td>this case</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>nothing to separate</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The last two rows.</strong> They are the same row. The case is the parent at $\mu_{s}=0$, and both sit at the far end
+from the corner.</p>
+<h2 id="exactly-one">Exactly One</h2>
+<p><strong>Why it is exactly one.</strong> At $\mu_{s}=0$ the trace mass is $\mu_{\Xi}+4\cdot0=\mu_{\Xi}$, the same as the
+fifteen's. A ratio of a number to itself is one. There is no approximation and no limit in the statement: the
+case's definition sets the numerator and the denominator equal.</p>
+<p><strong>Why one is maximal failure.</strong> On the branch the corner describes — the trace heavier than the fifteen, so
+$\mu_{s}&gt;0$ — the parameter is a ratio of the lighter mass to the heavier, and its smallest value is zero, at the
+endpoint. At $\mu_{s}=0$ it sits at the top of that branch: the two masses are equal, and no value on the branch
+is farther from the corner.</p>
+<p><strong>What the Born–Oppenheimer split has to separate.</strong> Two blocks with different masses. At $\mu_{s}=0$ the blocks
+have the same mass, so there is no slow block and no fast block: the "heavy" and "light" labels have nothing to
+attach to. The approximation is not inaccurate; it is inapplicable in the strongest sense.</p>
+<p><strong>What the corner still states.</strong> The parameter exists. It is one, and one is a value. So the corner is not
+undefined in the way the massless cases' corners are undefined; it is defined and maximally distant from its own
+endpoint.</p>
+<h2 id="the-loop-moves-it-by-a-part-in-a-thousand">The Loop Moves It by a Part in a Thousand</h2>
+<p><strong>The regenerated split.</strong> The loop writes a trace mass
+$\mu_{s}^{\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$,
+of order $6\times10^{-4}\mu_{\Xi}$ at $\lambda_{i}\sim0.1$ and a logarithm of order one.</p>
+<p><strong>The moved parameter.</strong> Substituting,</p>
+<p>$$
+\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s}^{\lambda}}
+=\frac{1}{1+4\mu_{s}^{\lambda}/\mu_{\Xi}}
+\approx1-\frac{4\mu_{s}^{\lambda}}{\mu_{\Xi}}
+\approx1-2.4\times10^{-3},
+$$</p>
+<p>where the last number uses $4\times6\times10^{-4}$.</p>
+<p><strong>How far it moved.</strong> In the third decimal. The parameter has gone from $1$ toward zero by about a quarter of a
+per cent of the distance it would need to travel to reach the corner.</p>
+<p><strong>What the movement is worth.</strong> It is the first time in this category that the corner's distance from its endpoint
+is a computed number rather than a symbolic statement. The number is small, and its smallness is the point: the
+loop moves the parameter in the direction of the corner and nowhere near it.</p>
+<h2 id="what-the-number-says">What the Number Says</h2>
+<p><strong>The corner is never approached here.</strong> A parameter of $1-2.4\times10^{-3}$ is not a hierarchy. To approach the
+corner the trace would have to be much heavier than the fifteen, and in this category it is heavier by a part in a
+thousand at most. The corner's regime is not reached at any scale in the phase.</p>
+<p><strong>Why the loop cannot rescue it.</strong> The loop's contribution is proportional to the quartics and the logarithm, and
+it is a one-loop effect. Making it large would require the quartics to be large, which breaks the expansion that
+produced it. So the mechanism that moves the parameter is bounded by its own validity, exactly as the
+strong-coupling article's gauge source is.</p>
+<p><strong>What the corner is for, then.</strong> It is a diagnostic, not an approximation. It tells a reader that the
+Born–Oppenheimer separation is unavailable, and it tells them by how much: the distance is $1-2.4\times10^{-3}$
+from the endpoint, and no expansion in that distance exists.</p>
+<p><strong>What a reader should carry away.</strong> Two numbers, kept apart. The deformation parameter $\mu_{s}/\mu_{\Xi}$ is zero
+here, and the trace-mode parameter $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$ is one. The first says the split is absent; the
+second says the corner is maximally distant. They are consistent, and only the second is the corner's parameter.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that the parameter is identically one and that the loop moves it to
+$1-2.4\times10^{-3}$, and it warns that the deformation parameter is a different object. This article makes the
+warning structural: it tabulates the two ratios side by side, states their values at the value, and shows that
+substituting one for the other inverts the conclusion. It also states what the movement means, which the note
+leaves implicit: the distance from validity is computed, and the computation says the corner is never approached.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$</td>
+<td>the trace-mode parameter, the fifteen's mass over the trace's</td>
+</tr>
+<tr>
+<td>$\mu_{s}/\mu_{\Xi}$</td>
+<td>the deformation parameter of <em>The Solutions</em>, distinct from the above</td>
+</tr>
+<tr>
+<td>$\mu_{s}^{\lambda}$</td>
+<td>the regenerated trace mass, of order $6\times10^{-4}\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the surviving scalar mass</td>
+</tr>
+<tr>
+<td>$4\mu_{s}$</td>
+<td>the parent's tree split</td>
+</tr>
+<tr>
+<td>Born–Oppenheimer</td>
+<td>the separation the corner names</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-solutions-of-the-degenerate-scalar-case.html">The Solutions of the Degenerate-Scalar Case</a>. The deformation parameter $\mu_{s}/\mu_{\Xi}$, which is zero here and is not this corner's parameter.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. The split and the regenerated trace mass that moves the ratio.</li>
+<li><a href="the-sign-the-loop-supplies.html">The Sign the Loop Supplies</a>. The companion corner that reads the same loop-written coefficient.</li>
+<li><a href="the-one-loop-coefficient-of-the-degenerate-scalar-case.html">The One-Loop Coefficient of the Degenerate-Scalar Case</a>. The ratio's inhomogeneous flow.</li>
+<li><a href="the-particular-cases-of-the-degenerate-scalar-case-the-scalar-branch-the-corners-and-the-point-not-limit-rule.html">The Particular Cases of the Degenerate-Scalar Case</a>. The corners and the value-not-limit rule.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

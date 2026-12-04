@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner That Is Exactly One (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The trace-mode corner sends to zero: the fifteen&#x27;s mass over the trace&#x27;s, small when the trace is much heavier and a Born–Oppenheimer separation is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-that-is-exactly-one-simplified">The Corner That Is Exactly One (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-corner-that-is-exactly-one.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The trace-mode corner sends $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$ to zero: the fifteen's mass over the
+trace's, small when the trace is much heavier and a Born–Oppenheimer separation is available. At $\mu_{s}=0$ the
+ratio is exactly one — the opposite end from the endpoint, and maximal separation failure. There is nothing to
+separate, because both blocks have the same mass. The corner is not "approximately valid"; it is as far from valid
+as the ratio can be. Then the loop moves it: with $\mu_{s}^{\lambda}/\mu_{\Xi}\sim6\times10^{-4}$ the ratio becomes
+$1-4\mu_{s}^{\lambda}/\mu_{\Xi}\approx1-2.4\times10^{-3}$. The distance from validity is computed, and it says the
+corner is never approached.</p>
+<p>$$
+\boxed{\;\frac{\mu_{\Xi}}{\mu_{\Xi}+4\mu_{s}}=1\ \text{at }\mu_{s}=0,\ \text{the opposite end from the endpoint; at one loop it moves to }1-\frac{4\mu_{s}^{\lambda}}{\mu_{\Xi}}\approx1-2.4\times10^{-3}.}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>definition</th>
+<th>at $\mu_{s}=0$</th>
+<th>what it measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>deformation parameter</td>
+<td>$\mu_{s}/\mu_{\Xi}$</td>
+<td>$0$</td>
+<td>the split relative to the fifteen's mass</td>
+</tr>
+<tr>
+<td>trace-mode parameter</td>
+<td>$\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$</td>
+<td>$1$</td>
+<td>the fifteen's mass relative to the trace's</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>Two ratios, not one.</strong> The deformation parameter of <em>The Solutions</em> is $\mu_{s}/\mu_{\Xi}$ and is zero here.
+   The corner's parameter is $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$ and is one. Substituting one for the other inverts
+   the article.</p>
+</li>
+<li>
+<p><strong>The two values sit at opposite ends.</strong> Zero means the split is absent; one means the two masses are equal.
+   The corner wants a hierarchy, and the case has none.</p>
+</li>
+<li>
+<p><strong>One is exact.</strong> At $\mu_{s}=0$ the denominator is $\mu_{\Xi}+4\cdot0=\mu_{\Xi}$, so the ratio is a number to
+   itself. No approximation is involved.</p>
+</li>
+<li>
+<p><strong>The Born–Oppenheimer split has nothing to separate.</strong> Two blocks with one mass are not a heavy block and a
+   light one. The labels have nothing to attach to.</p>
+</li>
+<li>
+<p><strong>The loop moves it in the third decimal.</strong> The regenerated trace mass is of order $6\times10^{-4}\mu_{\Xi}$, so
+   the ratio becomes $1-2.4\times10^{-3}$: toward the corner, nowhere near it.</p>
+</li>
+<li>
+<p><strong>The distance is now a computed number.</strong> Before this case the corner's distance from its endpoint was a
+   symbolic statement. Here it is $1-2.4\times10^{-3}$, and its smallness is the point.</p>
+</li>
+<li>
+<p><strong>The movement is bounded by its own validity.</strong> The one-loop term is proportional to the quartics, so making
+   it large would break the expansion that produced it. The loop cannot rescue the corner.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the corner is undefined. The parameter exists and equals one; it is defined and
+  maximally distant from its endpoint.</li>
+<li>It is not claimed that $\mu_{s}/\mu_{\Xi}=0$ means the corner is approached. It means the masses are equal,
+  which is the corner's opposite end.</li>
+<li>It is not claimed that the trace is heavier than the fifteen. The sign of $\mu_{s}$ is not supplied, and on the
+  branch the corner describes $\mu_{s}&gt;0$ is assumed only to speak of "lighter" and "heavier".</li>
+<li>It is not claimed that the loop brings the corner within reach. A part in a thousand is not a hierarchy.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner That Cannot See What Decides Its Question — Biquaternion Universe</title>
+  <meta name="description" content="The question. The classical limit is the first of the parent&#x27;s limits. In this case it meets a category whose central question is a one-loop question…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-that-cannot-see-what-decides-its-question">The Corner That Cannot See What Decides Its Question</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-corner-that-cannot-see-what-decides-its-question_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The classical limit $h/2\pi\to0$ is the first of the parent's limits. In this case it meets a
+category whose central question is a one-loop question: does the accidental $\mathrm{O}(16)$ of the surviving
+quadratic form survive the loop? What does the limit leave of that question?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;h/2\pi\to0\ \text{deletes the logarithm and }4g_{4}^{2};\ \text{what remains is the quartic tuning surface, the weaker route.}\;}
+$$</p>
+<p><strong>The claim.</strong> The split between the fifteen and the trace is decided by two terms. One is the logarithm
+$\ln(\mu_{\Xi}/\mu^{2})$ that any loop carries; the other is the gauge coefficient $4g_{4}^{2}$, which exists
+because the $\mathbf{15}$ carries $C_{2}(\mathbf{15})=4$ and the singlet carries $C_{2}(\mathbf{1})=0$. Neither
+exists at tree. So the corner does not merely fail to compute the split: it deletes both things that decide it,
+and what remains is the quartics' tuning surface $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$, which is the weaker
+of the two routes because the gauge piece cannot be tuned away without tuning $g_{4}$. A classical reading
+therefore overestimates how recoverable the accidental symmetry is, by exactly the gauge sector's contribution.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{s}=0$ and $\mu_{\Xi}&gt;0$. The case is a value and not a limit:
+$\mu_{s}=0$ is exact, so nothing here carries a $\mu_{s}$ error bar. The tree spectrum is sixteen at $\mu_{\Xi}$,
+and the one-loop statement is about the mass matrix at $\Xi=0$ and not about pole masses.</p>
+<p><strong>Position.</strong> The first of the two articles on the classical corner, on the shelf <em>The Effective Theory</em>, in
+<em>Biquaternion Universe Primordial Model Degenerate-Scalar</em>. Its companion is <em>One Number, Two Objects</em>, the other
+article on this corner, and the shelf's central article is <em>The Effective Theory of the Degenerate-Scalar Case</em>,
+which computes the split this article asks about.</p>
+<h2 id="what-the-limit-keeps-and-what-it-removes">What the Limit Keeps and What It Removes</h2>
+<p><strong>What it keeps.</strong> The limit removes loops, not rows. The ten-row display survives with its seven vertex types
+and nine constants, and at the endpoint the spectrum is the tree spectrum: sixteen modes at $\mu_{\Xi}$. The
+quartic potential survives intact. So the corner keeps every object a tree computation can name, and it keeps
+the whole of the model's field content.</p>
+<p><strong>What it removes.</strong> It removes the running, the one-loop potential, and with them every term that carries a
+loop factor. In this case that removal has a sharper edge than in the parent, because here the entire answer to
+the category's question is a loop effect. The question is whether the sixteen stay degenerate; at tree they are
+degenerate, and the tree's degeneracy is a property of one quadratic form at one point.</p>
+<p><strong>The shape of the loss.</strong> The parent's classical corner loses a coefficient's running and keeps the spectrum.
+This corner keeps the spectrum too, and loses the mechanism by which the spectrum could stop being a spectrum.
+The two losses look alike and are not: the parent loses a function of the scale, and the case loses the only term
+that could answer its own question.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>at tree</th>
+<th>at one loop</th>
+<th>does the corner see it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sixteen masses</td>
+<td>$\mu_{\Xi}$ each</td>
+<td>split into two blocks</td>
+<td>yes, and they are equal</td>
+</tr>
+<tr>
+<td>the split $B$</td>
+<td>$0$ by construction</td>
+<td>$B_{\lambda}+B_{g}+B_{y}$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the logarithm $\ln(\mu_{\Xi}/\mu^{2})$</td>
+<td>absent</td>
+<td>present in every loop term</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the gauge coefficient $4g_{4}^{2}$</td>
+<td>absent</td>
+<td>present</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the tuning surface</td>
+<td>a condition on the quartics</td>
+<td>the same condition</td>
+<td>yes, and it is all that is left</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the table is the article.</strong> The last two rows are the whole point. The corner sees the tuning surface and
+does not see either of the terms that make the surface insufficient. A reader who reads only the rows the corner
+can see concludes that the symmetry is recoverable by one tuning, because one tuning is the only route visible.</p>
+<h2 id="two-terms-neither-at-tree">Two Terms, Neither at Tree</h2>
+<p><strong>The logarithm.</strong> The one-loop mass matrix at $\Xi=0$ is a quartic tadpole, and its coefficient is
+$\frac{\mu_{\Xi}}{32\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)$. Both the $1/32\pi^{2}$ and the logarithm come
+from the derivative of $m^{4}(\ln\frac{m^{2}}{\mu^{2}}-\frac32)$, so the logarithm is not decoration: it is the
+statement that the correction knows about the subtraction point. At tree there is no subtraction point and no
+logarithm, because there is no loop to subtract.</p>
+<p><strong>The gauge coefficient.</strong> The gauge piece of the split is not proportional to the identity, because
+$\mathrm{O}(16)$ acts irreducibly on the sixteen while $\mathrm{U}(4)$ acts as $\mathbf{15}\oplus\mathbf{1}$.
+Every $\mathrm{U}(4)$-invariant correction is therefore block-diagonal with two values, and the gauge loop's two
+values differ by $4g_{4}^{2}$ times the parent's coefficient. The four is the adjoint Casimir of
+$\mathrm{SU}(4)$; the singlet's Casimir is zero, so the trace block is not shifted at all.</p>
+<p><strong>Why neither is a tree object.</strong> A tree graph has no closed loop, so it has no logarithm and no Casimir-weighted
+gauge contribution. There is no sense in which the corner computes these terms badly; it does not compute them.
+The distinction matters because the corner's verdict on the degeneracy is not an approximation to the case's
+verdict. It is the verdict of a different question, one from which the deciding terms have been removed.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>route to answering the question</th>
+<th>what it needs</th>
+<th>exists at tree?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>quartic tuning</td>
+<td>$\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$</td>
+<td>yes, as a condition on the potential</td>
+</tr>
+<tr>
+<td>gauge tuning</td>
+<td>$g_{4}=0$, or a cancellation at one loop</td>
+<td>no: $g_{4}\neq0$ is the model</td>
+</tr>
+<tr>
+<td>the logarithm</td>
+<td>a subtraction point and a loop</td>
+<td>no</td>
+</tr>
+<tr>
+<td>the exact statement</td>
+<td>the full one-loop mass matrix</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count of routes.</strong> At tree there is one route and it is the quartics. At one loop there are three, and the
+gauge one is the one that cannot be closed by choosing the potential. So the corner's single route is not a
+weaker copy of the loop's three; it is one of the three, and it is the one the model's own couplings do not
+close.</p>
+<h2 id="the-weaker-route">The Weaker Route</h2>
+<p><strong>What the tuning surface is.</strong> The scalar part of the split vanishes when
+$\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$. That is one condition on four quartics, so it is a surface and not
+a point, and the $\mathrm{O}(16)$-invariant point $\lambda_{1}=\lambda_{3}=\lambda_{4}=0$ lies inside it. In the
+quartic-only slice, at $g_{4}=y=y'=0$, the surface is the whole condition.</p>
+<p><strong>Why it is weaker.</strong> A reader can reach the surface by measuring three quartic combinations, and the corpus
+does not evaluate them. A reader cannot reach the gauge piece the same way: it is proportional to $g_{4}^{2}$, and
+setting it to zero means setting $g_{4}$ to zero, which changes the model rather than a parameter of it. So the
+route the corner can see is a route through the quartics, and the route that survives the quartics is a route
+through the gauge sector that the corner cannot see.</p>
+<p><strong>What "weaker" does not mean.</strong> It does not mean the surface is wrong. The surface is the correct condition for
+the scalar piece, and the effective-theory article prints it. What it means is that a corollary drawn from the
+surface alone — "the symmetry is recoverable by one tuning" — is a corollary about a slice and not about the
+model.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>route</th>
+<th>can it be closed without changing the model?</th>
+<th>what closing it costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$</td>
+<td>yes, in principle</td>
+<td>one tuning among the quartics</td>
+</tr>
+<tr>
+<td>gauge piece $=0$</td>
+<td>no</td>
+<td>$g_{4}=0$, which deletes the gauge sector</td>
+</tr>
+<tr>
+<td>Yukawa piece $=0$</td>
+<td>no</td>
+<td>$y$ or $y'$ tuned, which changes the fermion sector</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The asymmetry.</strong> Two of the three routes cost a coupling; one costs a combination of quartics. The corner has
+access only to the one that costs nothing structural, and that is exactly why its answer is too optimistic: it
+sees the cheap route and not the two expensive ones.</p>
+<h2 id="the-overestimate-counted">The Overestimate, Counted</h2>
+<p><strong>The two verdicts.</strong> The corner's verdict is that the sixteen are degenerate and the symmetry holds. The case's
+verdict is that the degeneracy is lifted unless a tuning is imposed, and that the gauge sector lifts it whatever
+the quartics do. The two verdicts differ, and the article's subject is the difference.</p>
+<p><strong>What the difference is made of.</strong> It is made of exactly the gauge sector's contribution to the split, together
+with the logarithm that lets the quartic piece exist at all. The gauge contribution is the part that no choice of
+the quartics removes. So "a classical reading overestimates recoverability" is not a slogan: the overestimate is
+the gauge sector's term, and it is a term the corner has set to zero by construction.</p>
+<p><strong>Why the overestimate is not an error of arithmetic.</strong> The corner's arithmetic is right. Its spectrum, its
+potential, and its tuning surface are all correct at the order it works. The overestimate is a category error: a
+question about a loop is answered by a computation that has no loops in it. The corner cannot see what decides
+its question because the deciding objects are loop objects.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reading</th>
+<th>verdict on $\mathrm{O}(16)$</th>
+<th>what it costs to be wrong</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>classical, $h/2\pi\to0$</td>
+<td>holds, recoverable by one tuning</td>
+<td>the gauge sector's contribution</td>
+</tr>
+<tr>
+<td>quartic slice at one loop</td>
+<td>holds on $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$</td>
+<td>tuning of the quartics</td>
+</tr>
+<tr>
+<td>full one loop</td>
+<td>fails untuned</td>
+<td>nothing: it is the answer</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the article does not do.</strong> It does not compute the gauge coefficient's value beyond the factor
+$4g_{4}^{2}$, and it does not evaluate the quartics. It states which terms the limit removes and that they are
+the terms that decide the answer. That is a statement about the corner, not a new computation of the split.</p>
+<h2 id="what-the-corner-still-says">What the Corner Still Says</h2>
+<p><strong>The spectrum is not in doubt.</strong> The corner's tree spectrum, sixteen at $\mu_{\Xi}$, is the case's tree
+spectrum, and the case never revises it downward. The loop splits the sixteen by a small amount; it does not
+replace them with something else. So the corner is right about the object and wrong about its fate.</p>
+<p><strong>The exactness at tree is already printed.</strong> <em>Origin of the Model: The Degenerate-Scalar Value</em> states that the
+quadratic form is $\mathrm{O}(16)$-symmetric at the origin, that the symmetry is exact for the mass matrix and
+approximate for the potential, and that the degeneracy is "a statement about one point and not a symmetry of the
+model". This article does not restate that. Its subject is the narrower and unprinted one: which two terms the
+limit deletes, and that they are the two that decide the answer.</p>
+<p><strong>Why the corner still earns an article.</strong> A corner can be right about every object it can name and still
+mislead about the question it is asked. This one is. The correction is not a better tree computation; it is the
+observation that the question is not a tree question. That observation is what the article adds, and it is why
+the corner's one article is about a loss of access rather than about a value.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that the classical corner has no independent verdict to add beyond the origin
+article's printed exactness, and that what survives is the pair of claims this article and its companion carry.
+This article carries the first: the split is decided by a logarithm and by $4g_{4}^{2}$, neither exists at tree,
+and the quartic surface the corner can see is the weaker of the routes. It states the overestimate as a counted
+object — the gauge sector's contribution — rather than as a warning, and it keeps the corner's correct spectrum
+apart from its incorrect verdict.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$h/2\pi$</td>
+<td>the loop-counting parameter; the corner sends it to zero</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the surviving scalar mass, row $4$, sixteen times</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the deleted trace mass, row $5$, zero here</td>
+</tr>
+<tr>
+<td>$B_{\lambda}$</td>
+<td>the quartic split, $\frac{\mu_{\Xi}}{4\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$</td>
+</tr>
+<tr>
+<td>$4g_{4}^{2}$</td>
+<td>the gauge piece's coefficient, from $C_{2}(\mathbf{15})=4$ and $C_{2}(\mathbf{1})=0$</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the subtraction point</td>
+</tr>
+<tr>
+<td>$\mathrm{O}(16)$</td>
+<td>the accidental symmetry of the quadratic form, not gauged</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. The mass matrix, the split and the generated trace mass.</li>
+<li><a href="origin-of-the-model-the-degenerate-scalar-value.html">Origin of the Model: The Degenerate-Scalar Value</a>. The deletion, the sixteen at $\mu_{\Xi}$, and the accidental $\mathrm{O}(16)$.</li>
+<li><a href="the-one-loop-coefficient-of-the-degenerate-scalar-case.html">The One-Loop Coefficient of the Degenerate-Scalar Case</a>. The ratio's flow and the tuning that is not a symmetry.</li>
+<li><a href="the-density-and-the-action-of-the-degenerate-scalar-case.html">The Density and the Action of the Degenerate-Scalar Case</a>. The ten-row display the corner keeps.</li>
+<li><a href="the-neighbouring-objects-of-the-degenerate-scalar-case.html">The Neighbouring Objects of the Degenerate-Scalar Case</a>. The cases this one is not, with their separating numbers.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

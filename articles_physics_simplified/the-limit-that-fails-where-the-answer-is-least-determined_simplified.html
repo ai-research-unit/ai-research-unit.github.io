@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Limit That Fails Where the Answer Is Least Determined (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The homogeneous corner expands in and needs a mass. At the one-loop minimum the sixteen masses exist and the ratio does; on the cone&#x27;s edges the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-limit-that-fails-where-the-answer-is-least-determined-simplified">The Limit That Fails Where the Answer Is Least Determined (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-limit-that-fails-where-the-answer-is-least-determined.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The homogeneous corner expands in $\partial^{2}/m^{2}$ and needs a mass. At the one-loop minimum the sixteen
+masses exist and the ratio does; on the cone's edges the tree is degenerate and the loop lifts only the radial
+direction, so fifteen modes stay massless at leading log and the vacuum is the whole orbit at $\phi_{*}$. So the
+parameter works at one point and fails on a family — the reverse of the usual address of a failing small parameter.
+The corner still keeps $V(\rho)$ to all orders, drops only $Z(\rho)$, and licenses the constant-background result
+$0.0570\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$.</p>
+<p>$$
+\boxed{\;\frac{\partial^{2}}{m^{2}}\ \text{exists at the one-loop minimum and nowhere on the flat directions, where fifteen modes stay massless and the vacuum is the whole orbit at } \phi_{*};\ \text{one point, many directions.}\;}
+$$</p>
+<p>A corner's availability is usually a statement about a number being small. Here it is a statement about a spectrum
+having a gap, and the case's spectrum has one only where the loop has already chosen a vacuum. That is why the corner
+has to be located before it can be used.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The parameter's parts.</strong> $\partial^{2}$ is the background's second derivative, $m^{2}$ a mass squared of the
+   spectrum, and the ratio is dimensionless: an expansion in how slowly the background varies.</p>
+</li>
+<li>
+<p><strong>What the corner keeps and drops.</strong> $V(\rho)$ to all orders; $Z(\rho)$, the coefficient of $(\partial\rho)^{2}$,
+   is dropped. The omission needs $m^{2}\neq0$ to be a small correction rather than an undefined statement.</p>
+</li>
+<li>
+<p><strong>At the minimum it works.</strong> The sixteen masses are eigenvalues of $\partial^{2}V_{\mathrm{eff}}$, non-zero because
+   the logarithm adds $2A$ to the diagonal, so the ratio exists — with a mass the corner did not supply.</p>
+</li>
+<li>
+<p><strong>On the edges it does not.</strong> The tree is degenerate on the cone's edge and the loop lifts only the radial
+   direction; fifteen transverse modes stay massless at leading log, so the ratio is undefined on fifteen of sixteen.</p>
+</li>
+<li>
+<p><strong>The inversion.</strong> A small parameter usually fails at a special point — a threshold. Here it works at one point and
+   fails on a family, because the theory's vacuum is an orbit rather than a point.</p>
+</li>
+<li>
+<p><strong>The failure survives the loop.</strong> If all sixteen were lifted, the corner's failure would be the tree's only.
+   Fifteen staying massless at leading log means the family is still a family at the order the corpus computes.</p>
+</li>
+<li>
+<p><strong>The number the corner licenses.</strong> At $\hat U=\tfrac12\mathbb 1$ with $\lambda_{2}=\lambda_{3}=\lambda_{4}=0$ all
+   sixteen tree eigenvalues are $\tfrac32\lambda_{1}$, so $\operatorname{tr}H^{2}=36\lambda_{1}^{2}$ and
+   $A=9\lambda_{1}^{2}/16\pi^{2}=0.0570\lambda_{1}^{2}$ — a constant-background coefficient, exactly what the corner
+   is needed for.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the case is undefined where it is defined. Its numbers are computed at $\rho\neq0$, on the
+  minimum; the flat directions are the tree's degeneracy.</li>
+<li>It is not claimed that the loop breaks the degeneracy completely. It lifts one direction and leaves fifteen
+  massless at leading log.</li>
+<li>It is not claimed that the dilaton mass is known. It is the radial curvature and the corpus does not compute it.</li>
+<li>It is not claimed that $0.0570\lambda_{1}^{2}$ is the case's vacuum coefficient. It is one entry of $A(\hat U)$ at
+  the identity, on a slice, and it produces no $v$.</li>
+<li>It is not claimed that two-loop or derivative terms cannot restore the corner. They might, and the corpus does not
+  compute them.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

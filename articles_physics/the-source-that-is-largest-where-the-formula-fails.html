@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Source That Is Largest Where the Formula Fails — Biquaternion Universe</title>
+  <meta name="description" content="The question. The strong-coupling corner is the phase&#x27;s fifth limit, written as so that it sits beside the others. The split between the fifteen and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-source-that-is-largest-where-the-formula-fails">The Source That Is Largest Where the Formula Fails</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-source-that-is-largest-where-the-formula-fails_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The strong-coupling corner is the phase's fifth limit, written as $1/g_{4}\to0$ so that it sits
+beside the others. The split between the fifteen and the trace has two sources in this case, a gauge one and a
+quartic one. What happens to the split as the coupling grows without bound?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the gauge piece is }4g_{4}^{2}\text{ times the parent's coefficient and dominates as }1/g_{4}\to0,\ \text{but }4g_{4}^{2}\text{ is a one-loop coefficient valid only at }g_{4}^{2}\ll1.}
+$$</p>
+<p><strong>The claim.</strong> The split's gauge contribution is $4g_{4}^{2}$ times the parent's coefficient, so as $1/g_{4}\to0$
+it dominates the bracket against the quartic sum $8(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$. But $4g_{4}^{2}$ is
+a one-loop coefficient, legitimate only at $g_{4}^{2}\ll1$. At $1/g_{4}\to0$ the expansion that produced it has
+failed. So the corner holds two true statements that pull apart: the symmetry's gauge source is largest exactly
+where the computation of it is least trustworthy. Either statement alone misleads, and the article's content is
+that they are one corner.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, one loop, at $\Xi=0$, with $\mu_{s}=0$ and $\mu_{\Xi}&gt;0$. The case is a
+value and not a limit, so no number here carries a $\mu_{s}$ error bar. The corner does not compute a split at
+strong coupling; it locates the point at which the formula that would compute it stops applying.</p>
+<p><strong>Position.</strong> The strong-coupling article, on the shelf <em>The One-Loop Coefficient</em>, in <em>Biquaternion Universe
+Primordial Model Degenerate-Scalar</em>. Its companion is <em>The Sign the Loop Supplies</em>, the other corner that reads a
+loop-written coefficient, and it is separated from <em>The One-Loop Coefficient of the Degenerate-Scalar Case</em> by
+being about the bracket rather than about the flow.</p>
+<h2 id="two-terms-in-one-bracket">Two Terms in One Bracket</h2>
+<p><strong>The bracket.</strong> The total split's bracket at one loop has a quartic part, a gauge part, and a Yukawa part. This
+article is about the first two, because they are the two whose relative size is controlled by a coupling:
+$8(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$ from the quartics, and a gauge term proportional to $4g_{4}^{2}$ times
+the parent's coefficient. The eight is the ratio of the trace-projector coefficient to the bracket, and the four
+multiplying $g_{4}^{2}$ is the adjoint Casimir.</p>
+<p><strong>The gauge term's shape.</strong> It exists because the $\mathbf{15}$ carries $C_{2}(\mathbf{15})=4$ and the singlet
+carries $C_{2}(\mathbf{1})=0$. A gauge loop therefore shifts the fifteen and leaves the trace block alone, and the
+difference is $4g_{4}^{2}$ times the parent's coefficient. It is nonzero whenever $g_{4}\neq0$, which the model
+has.</p>
+<p><strong>The quartic term's shape.</strong> The quartic sum is what the scalar tadpole contributes to the trace projector. It
+vanishes on the surface $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$, which is the one tuning a reader can impose
+without touching a coupling.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>scales as</th>
+<th>at $g_{4}^{2}\ll1$</th>
+<th>at $1/g_{4}\to0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge</td>
+<td>$4g_{4}^{2}\times(\text{parent's coefficient})$</td>
+<td>small</td>
+<td>largest in the bracket</td>
+</tr>
+<tr>
+<td>quartic</td>
+<td>$8(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$</td>
+<td>fixed by the quartics</td>
+<td>negligible against the gauge term</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>$c_{y}y^{2}+c_{y'}y'^{2}$</td>
+<td>fixed by the Yukawas</td>
+<td>unchanged</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table says before any limit.</strong> The two terms scale differently. The gauge one grows with the coupling
+and the quartic one does not. So the bracket's balance is a function of the coupling, and the corner is the
+endpoint where the balance has gone entirely to the gauge side.</p>
+<h2 id="the-size">The Size</h2>
+<p><strong>The corner's first sentence.</strong> As $1/g_{4}\to0$ the gauge contribution dominates the bracket. The quartic sum is
+a fixed number of order the quartics, and $4g_{4}^{2}$ grows without bound, so at strong coupling the quartic
+route to a vanishing split is buried.</p>
+<p><strong>What that means for the tuning surface.</strong> The surface $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$ is the route a
+reader can reach without measuring a coupling. At strong coupling it stops being the relevant route, because even
+on the surface the gauge term remains and is large. So the corner is where the case's only tunable route is
+overwhelmed by the route that cannot be tuned without changing the model.</p>
+<p><strong>Why the size statement is exact as far as it goes.</strong> It is a statement about the ratio of two terms in a formula.
+It does not require evaluating either term; it requires only their scaling in $g_{4}$. That is why the corner can
+make it without a value for the quartics or for the parent's coefficient.</p>
+<p><strong>What the size statement is not.</strong> It is not a statement that the symmetry is badly broken at strong coupling.
+The size of a source is not the size of its effect once the expansion that computes the effect has failed. That
+distinction is the next section and the article's point.</p>
+<h2 id="the-validity">The Validity</h2>
+<p><strong>What kind of coefficient $4g_{4}^{2}$ is.</strong> It is a one-loop coefficient. It was obtained by expanding the
+one-loop determinant in the coupling and keeping the leading term, and that expansion is legitimate when
+$g_{4}^{2}\ll1$. At $g_{4}^{2}$ of order one the neglected terms are as large as the kept one, and at
+$1/g_{4}\to0$ they are larger.</p>
+<p><strong>Why the corner is the worst place for the formula.</strong> The same $g_{4}$ that makes the gauge term dominate makes
+the expansion that produced it fail. The formula's range and the corner's direction are opposite: the formula is
+a weak-coupling formula and the corner is the strong-coupling endpoint.</p>
+<p><strong>What the theory does at strong coupling.</strong> The phase's own description of this corner is that the series
+diverges and the corner's content is the instanton weight $e^{-8\pi^{2}/g_{4}^{2}}$, which vanishes as
+$1/g_{4}\to0$. So the corner has a content, and it is not a term of the loop expansion. The gauge coefficient
+is not part of that content.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>valid when</th>
+<th>at the corner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the one-loop gauge coefficient $4g_{4}^{2}$</td>
+<td>$g_{4}^{2}\ll1$</td>
+<td>outside its range</td>
+</tr>
+<tr>
+<td>the quartic sum</td>
+<td>$\lambda_{i}\ll1$</td>
+<td>unchanged, but subleading</td>
+</tr>
+<tr>
+<td>the instanton weight</td>
+<td>any $g_{4}$, nonperturbatively</td>
+<td>$\to0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The asymmetry in the table's last row.</strong> The nonperturbative weight is defined at every coupling and vanishes
+at the corner. The perturbative coefficient is defined only at weak coupling and grows at the corner. The two
+objects have opposite domains, and the corner is where the first is small and the second is unusable.</p>
+<h2 id="two-true-statements-that-pull-apart">Two True Statements That Pull Apart</h2>
+<p><strong>Statement one.</strong> The gauge piece dominates the bracket as $1/g_{4}\to0$. True, and it is a statement about the
+formula's terms.</p>
+<p><strong>Statement two.</strong> The expansion that produced the gauge piece has failed at $1/g_{4}\to0$. True, and it is a
+statement about the formula's validity.</p>
+<p><strong>Why each alone misleads.</strong> "The gauge piece dominates" invites the conclusion that $\mathrm{O}(16)$ is
+hopelessly broken at strong coupling. "The expansion fails" invites the conclusion that no statement exists at
+strong coupling. The first over-reads a formula outside its range; the second discards the structure the formula
+exposes. The article's content is that they are the same corner, and that neither conclusion follows.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reading</th>
+<th>what it concludes</th>
+<th>why it is wrong</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>only the size</td>
+<td>$\mathrm{O}(16)$ is badly broken</td>
+<td>a failed expansion cannot price the breaking</td>
+</tr>
+<tr>
+<td>only the validity</td>
+<td>nothing can be said</td>
+<td>the structure of the sources is still known</td>
+</tr>
+<tr>
+<td>both together</td>
+<td>the source is largest where its price is unknown</td>
+<td>this is the corner</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What "the same corner" means.</strong> It means the two statements are not in tension about a fact. They are about
+different objects at the same point: one about a term's magnitude, the other about the computation's domain. A
+reader who keeps them apart sees a formula used outside its range; a reader who holds them together sees why the
+corner is worth naming.</p>
+<h2 id="what-the-corner-does-not-compute">What the Corner Does Not Compute</h2>
+<p><strong>It does not compute a split at strong coupling.</strong> No value is given for the gauge contribution beyond the factor
+$4g_{4}^{2}$, and none is given for the split at $1/g_{4}\to0$. The corpus does not evaluate the parent's
+coefficient either.</p>
+<p><strong>It does not claim $\mathrm{O}(16)$ is restored anywhere.</strong> The corner locates the absence of the tunable route,
+which is a statement about a condition and not about a symmetry's fate.</p>
+<p><strong>It does not repeat the one-loop article.</strong> <em>The One-Loop Coefficient of the Degenerate-Scalar Case</em> already
+states that the gauge part is nonzero for $g_{4}\neq0$ and that its vanishing is a tuning rather than a symmetry.
+That sentence is not this article's claim. This article's claim is the clash between the source's size and the
+formula's validity, and nothing else.</p>
+<p><strong>What the corner is for.</strong> It marks the place where the case's answer stops being expressible in the case's own
+instruments. A reader who wants to know what happens at strong coupling is owed a nonperturbative computation,
+and the corner says so without pretending the one-loop formula supplies it.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that the strong-coupling corner's content is the size/validity clash and that "the
+gauge piece resists tuning" is already printed elsewhere. This article keeps that separation: it tabulates the
+three bracket terms against the coupling, states the size statement and the validity statement as separate true
+sentences, and shows that the two readings fail in opposite directions. It also states the corner's limits
+plainly, so that the article is not read as a computation at strong coupling.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1/g_{4}\to0$</td>
+<td>the strong-coupling corner, written as a reciprocal</td>
+</tr>
+<tr>
+<td>$g_{4}$</td>
+<td>the gauge coupling; $g_{4}^{2}=4\pi\alpha_{4}$</td>
+</tr>
+<tr>
+<td>$4g_{4}^{2}$</td>
+<td>the gauge piece's coefficient, from $C_{2}(\mathbf{15})=4$ and $C_{2}(\mathbf{1})=0$</td>
+</tr>
+<tr>
+<td>$\lambda_{1}+10\lambda_{3}+12\lambda_{4}$</td>
+<td>the quartic combination in the split</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the surviving scalar mass</td>
+</tr>
+<tr>
+<td>$e^{-8\pi^{2}/g_{4}^{2}}$</td>
+<td>the instanton weight, the corner's nonperturbative content</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-coefficient-of-the-degenerate-scalar-case.html">The One-Loop Coefficient of the Degenerate-Scalar Case</a>. The ratio's flow, and the gauge part that is nonzero for $g_{4}\neq0$.</li>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. The split, its bracket, and the gauge piece's Casimir origin.</li>
+<li><a href="what-the-coefficient-is-for-in-the-degenerate-scalar-case.html">What the Coefficient Is For in the Degenerate-Scalar Case</a>. What the coefficient measures and what it cannot do.</li>
+<li><a href="the-sign-the-loop-supplies.html">The Sign the Loop Supplies</a>. The companion corner that reads a loop-written coefficient.</li>
+<li><a href="the-particular-cases-of-the-degenerate-scalar-case-the-scalar-branch-the-corners-and-the-point-not-limit-rule.html">The Particular Cases of the Degenerate-Scalar Case</a>. The corners and the value-not-limit rule.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

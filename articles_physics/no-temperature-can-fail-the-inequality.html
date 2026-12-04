@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Temperature Can Fail the Inequality — Biquaternion Universe</title>
+  <meta name="description" content="The question. The high-temperature corner is the statement: hot compared with the scalar mass, so the mass is negligible. The case sets. Which…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="no-temperature-can-fail-the-inequality">No Temperature Can Fail the Inequality</h1>
+<p>----&gt; <a href="../articles_physics_simplified/no-temperature-can-fail-the-inequality_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The high-temperature corner is the statement $T\gg\mu_{\Xi}$: hot compared with the scalar mass, so
+the mass is negligible. The case sets $\mu_{\Xi}=0$. Which temperatures satisfy the corner's condition?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\frac{\mu_{\Xi}}{T}=0\ \text{at every } T&gt;0,\ \text{so the inequality holds everywhere and selects no regime};\ g_{*}=30+16+\tfrac78\cdot16=60,\ w=\tfrac13\ \text{exactly, with no gap.}\;}
+$$</p>
+<p><strong>The claim.</strong> $\mu_{\Xi}/T$ is identically zero, so $T\gg\mu_{\Xi}$ holds at every positive temperature and the corner
+selects nothing. The bath it is supposed to be comparing against is a single radiation-like sixteen: $g_{*}=60$ at
+every temperature above the condensation, $w=\tfrac13$ exactly, no gap, no crossover and no Boltzmann-suppressed
+spectator — unlike the sibling massless-traceless case, which has $60$ above its trace's gap and $59$ below it. And the
+scale that could make the inequality fail is $\phi_{*}$, which is not the corner's parameter: the corner compares a
+temperature to a mass that is zero, and is blind to the only scale the case has.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, a free-gas treatment with the one-loop masses named
+where they matter. The case is a point and not a limit, so the two zeroes are values and no error bar in either mass is
+owed.</p>
+<p><strong>Position.</strong> The high-temperature article, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe Primordial Model
+Massless-Scalar</em>. It is the partner of
+<a href="the-thermodynamics-of-the-massless-scalar-case.html">The Thermodynamics of the Massless-Scalar Case</a>, whose species
+table and count it uses, and of <a href="zero-over-zero.html">Zero Over Zero</a>, the other corner of the set whose parameter has
+no value.</p>
+<h2 id="the-inequality-and-its-two-sides">The Inequality and Its Two Sides</h2>
+<p><strong>What the corner normally does.</strong> $T\gg\mu_{\Xi}$ says the thermal energy is large compared with the mass, so the
+mass can be dropped from the distribution functions and the species counts as radiation. It is a statement that
+selects a regime: at low temperature the same species is Boltzmann-suppressed and the count changes, and the corner is
+the boundary between the two descriptions.</p>
+<p><strong>What it does here.</strong> $\mu_{\Xi}=0$ at every temperature, so the mass-to-temperature ratio is zero at every temperature. The inequality is
+satisfied for $T$ arbitrarily small, for $T$ at the condensation, and for $T$ far above it. It never fails, and
+therefore it never distinguishes anything.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the corner's statement</th>
+<th>its left side</th>
+<th>its right side</th>
+<th>here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T\gg\mu_{\Xi}$</td>
+<td>the bath's temperature</td>
+<td>the fifteen's tree mass</td>
+<td>$0$ at every $T&gt;0$</td>
+</tr>
+<tr>
+<td>the regime it selects</td>
+<td>hot, mass negligible</td>
+<td>—</td>
+<td>all of them, and no boundary</td>
+</tr>
+<tr>
+<td>the regime it excludes</td>
+<td>cold, mass Boltzmann-suppressed</td>
+<td>—</td>
+<td>none: there is no mass to suppress</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why "holds everywhere" is a failure and not a success.</strong> A limit that is satisfied identically has no content as a
+limit. It is a property of the theory — the scalars are massless — restated in the corner's notation. The article's
+title is the precise statement: no temperature can fail the inequality, which means no temperature is selected by it.</p>
+<p><strong>The one thing the inequality still says.</strong> That the tree theory has no mass. That is worth saying once, in the
+corner's language, because it is the same fact as the sixteen zero modes in the spectrum, the same fact as the flat
+potential, and the same fact as the empty relevant set.</p>
+<h2 id="the-bath-and-what-it-does-at-every-temperature">The Bath, and What It Does at Every Temperature</h2>
+<p><strong>The species list.</strong> Thirty connection polarisations, sixteen scalars, sixteen fermion states. The count uses the
+standard weights, with $\tfrac78$ for the fermions.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>species</th>
+<th>states</th>
+<th>statistics</th>
+<th>mass at tree level</th>
+<th>contribution to $g_{*}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen connections</td>
+<td>$30$</td>
+<td>Bose</td>
+<td>$0$</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>sixteen scalars</td>
+<td>$16$</td>
+<td>Bose</td>
+<td>$0$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>eight Weyl fields</td>
+<td>$16$</td>
+<td>Fermi</td>
+<td>$0$</td>
+<td>$\tfrac78\cdot16=14$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$62$</td>
+<td>—</td>
+<td>—</td>
+<td>$60$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The arithmetic, and the erratum.</strong> $30+16+14=60$. A menu comment that quotes $64$ for this category is an erratum;
+the count is $46$ bosonic states and $14$ weighted fermionic ones. The number is the parent's, because no field moved:
+the deletion removes a mass coefficient and not a state.</p>
+<p><strong>Why $w=\tfrac13$ is exact.</strong> There is no mass to expand in and no Bessel function to approximate, so $p=\rho/3$
+holds identically and not asymptotically. The trace of the stress tensor vanishes at tree level — the fluid is
+conformal — and that is the finite-temperature face of the classical dilatation the case's deletions buy.</p>
+<p><strong>No gap, no crossover, no suppressed spectator.</strong> A gapped species leaves the count when $T$ falls below its mass; a
+crossover smears the departure over an e-fold; a Boltzmann-suppressed spectator sits in the bath with a weight
+$e^{-m/T}$. The case has none of the three, because it has no $m$ at tree level. One bath, one count, one equation of
+state, at every temperature above the condensation.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the case</th>
+<th>above its gap</th>
+<th>below its gap</th>
+<th>how many regimes the count distinguishes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>massless-traceless</td>
+<td>$60$</td>
+<td>$59$</td>
+<td>two</td>
+</tr>
+<tr>
+<td>this case</td>
+<td>$60$</td>
+<td>no gap, so no such regime</td>
+<td>one</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the sibling's gap was.</strong> In the massless-traceless case the trace sat at $4\mu_{s}$, so there was a temperature
+below which one bosonic degree of freedom left the bath. The second deletion removes that mass, and with it the
+two-regime structure. This is the sharpest available demonstration that the phase has no scale: its thermodynamics has
+no crossover to measure until the loop makes one.</p>
+<h2 id="the-scale-that-could-fail-the-inequality">The Scale That Could Fail the Inequality</h2>
+<p><strong>The only scale in the case.</strong> $\phi_{*}$, the generated amplitude, $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$. It is
+produced at one loop, it is the size of every mass in the broken phase, and it is the temperature at which the
+radiation-like phase ends.</p>
+<p><strong>Why the corner cannot see it.</strong> The corner's parameter is $\mu_{\Xi}/T$. $\phi_{*}$ occurs nowhere in it — not in the
+numerator, not in the denominator, not in the comparison. So the inequality can be satisfied while the theory is
+already in its broken phase, which is the corner's real failure: not that the inequality is wrong, but that the
+quantity which would make it informative is absent from it.</p>
+<p><strong>What the real condition would be.</strong> $T\gg\phi_{*}$, with $\phi_{*}$ the condensation scale. That condition selects a
+regime, has a boundary at $T\sim\phi_{*}$, and is the one the thermodynamics article's crossover is written against. It
+is not one of the nine corners, because its small parameter is the case's output and not a mass the Lagrangian carries.</p>
+<p><strong>The comparison in one sentence.</strong> The corner compares a temperature to a mass that is zero and is blind to the only
+scale the case has; the informative comparison is to $\phi_{*}$, and $\phi_{*}$ is not a parameter the corner names.</p>
+<p><strong>What the loop does to the inequality.</strong> After condensation the sixteen acquire masses, so $\mu_{\Xi}/T$ would be
+replaced by $m_{i}/T$ — but $m_{i}$ are curvatures at $\phi_{*}$, not the $\mu_{\Xi}$ the corner was written with. The
+inequality's content returns in the broken phase under a different name, which is another way of saying the corner is
+about the symmetric point and about nothing else.</p>
+<h2 id="what-the-vacuity-costs">What the Vacuity Costs</h2>
+<p><strong>What the corner licenses.</strong> Nothing by selection. A corner earns its keep by saying which regime a calculation is
+in; this one says every regime, which is to say none. An amplitude computed at "high temperature" here is computed at
+whatever temperature the process brings, with the free-gas formulae valid throughout.</p>
+<p><strong>What the corpus would need for a different verdict.</strong> A screening length, or a Debye mass, would give the corner
+something quantitative to say about a transition. The thermodynamics article is explicit that such masses "would be
+needed for a quantitative transition", and that is a statement about what is missing from a computation — a different
+statement from this article's, which is about the emptiness of the corner's condition. The two must not be merged: one
+says a number is unavailable, the other says a condition selects nothing.</p>
+<p><strong>What the corner does not fail to be.</strong> It is not wrong, not approximate, and not in conflict with the
+thermodynamics. It is vacuous, in the technical sense that its predicate is true of every element of its domain. The
+parent's note calls the corner "vacuous in a stronger sense than its siblings", and the strength is exactly this: the
+sibling's corner had a screening length to be about, and this one has none.</p>
+<p><strong>The sentence a reader should keep.</strong> At every temperature the case's bath is one radiation-like sixteen with
+$g_{*}=60$; the corner that would have told us when that stops being true is comparing a temperature to zero, and the
+scale that would answer the question is $\phi_{*}$, which the corner never mentions.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's eighth claim is a paragraph. This article sets the inequality's two sides in a table so that "it
+holds at every $T$" can be read as "it selects no regime", states the bath's count with its erratum and its exact
+equation of state, and separates the two-regime sibling from the one-regime case in one line. It also keeps the
+vacuity apart from the absence of a screening length, which is a claim about an uncomputed number rather than about an
+empty condition.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_{\Xi},\ \mu_{s}$</td>
+<td>the two scalar masses, both zero here</td>
+</tr>
+<tr>
+<td>$T$</td>
+<td>the bath's temperature</td>
+</tr>
+<tr>
+<td>$g_{*}$</td>
+<td>$30+16+\tfrac78\cdot16=60$ above the condensation</td>
+</tr>
+<tr>
+<td>$w=p/\rho$</td>
+<td>the equation-of-state parameter, $\tfrac13$ exactly</td>
+</tr>
+<tr>
+<td>$\phi_{*}$</td>
+<td>the generated amplitude, the only scale in the case</td>
+</tr>
+<tr>
+<td>$m_{i}$</td>
+<td>the one-loop masses in the broken phase</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-thermodynamics-of-the-massless-scalar-case.html">The Thermodynamics of the Massless-Scalar Case</a>. The species table, $g_{*}=60$, the erratum and the single bath.</li>
+<li><a href="zero-over-zero.html">Zero Over Zero</a>. The other corner of the set whose parameter has no value.</li>
+<li><a href="the-solutions-of-the-massless-scalar-case.html">The Solutions of the Massless-Scalar Case</a>. The sixteen zero modes the inequality is satisfied by.</li>
+<li><a href="the-applications-of-the-massless-scalar-case.html">The Applications of the Massless-Scalar Case</a>. A scalar sector with no mass anywhere.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

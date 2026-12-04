@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Bound That Becomes Zero (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner five&#x27;s whole content is the instanton weight at, which the parent calls a bound. At it is exactly zero, not small: the corner is empty at…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-bound-that-becomes-zero-simplified">The Bound That Becomes Zero (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-bound-that-becomes-zero.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> Corner five's whole content is the instanton weight $e^{-8\pi^{2}/g_{4}^{2}}=9.0\times10^{-48}$ at
+$M_{X}$, which the parent calls a bound. At $g_{4}=0$ it is exactly zero, not small: the corner is empty at both ends
+of its ratio for opposite reasons, the sectors survive and there is nothing to tunnel between.</p>
+<p>$$
+\boxed{\;e^{-8\pi^{2}/g_{4}^{2}}\Big|_{g_{4}=0}=0:\ \text{a bound of zero, not a small bound, and the corner empty at
+both ends for opposite reasons.}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-corners-variable-is-the-coupling">1. The corner's variable is the coupling</h3>
+<p>The other eight limits take a parameter a process brings: a momentum, a wavelength, a mass ratio. The fifth takes the
+coupling itself and sends its reciprocal to zero, which is why the parent writes $1/g_{4}\to0$. A corner whose
+parameter is a coupling can be <em>set</em>, and that is the difference between the parent and the case.</p>
+<h3 id="2-the-parents-number-was-a-bound-not-a-remainder">2. The parent's number was a bound, not a remainder</h3>
+<p>A remainder says how large the next term is; a bound says how large the whole sector can be. The weight is the
+second: $e^{-2\pi/\alpha_{4}}$ with $2\pi/\alpha_{4}\approx108$ at $M_{X}$, forty-seven orders below unity and
+thirty-nine below the loop's smallest term. A bound is an upper limit, cannot be improved by going to higher order,
+and cannot be quoted with a sign.</p>
+<h3 id="3-at-the-value-the-weight-is-zero">3. At the value the weight is zero</h3>
+<p>$g_{4}=0$ sends the exponent $8\pi^{2}/g_{4}^{2}$ to infinity, and the exponential of a divergent negative exponent is
+zero. The structural reading agrees: the connection has no kinetic term at the value, so a tunnelling configuration is
+not a saddle of anything, and there is no action to exponentiate. Not $10^{-48}$ made smaller: zero.</p>
+<h3 id="4-empty-at-both-ends-for-opposite-reasons">4. Empty at both ends, for opposite reasons</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>the parent's end, $1/g_{4}\to0$</th>
+<th>the case's end, $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the series</td>
+<td>divergent</td>
+<td>absent: no gauge vertex</td>
+</tr>
+<tr>
+<td>the weight</td>
+<td>$1$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>what is missing</td>
+<td>the bound constrains nothing</td>
+<td>the bounded sector does not exist</td>
+</tr>
+</tbody>
+</table></div>
+<p>The parent's end is empty because the series diverges and the bound saturates at one; the case's end is empty because
+there is nothing to bound. Both ends are empty and no instrument at either end says anything about a sector.</p>
+<h3 id="5-a-bound-of-zero-is-the-strongest-kind">5. A bound of zero is the strongest kind</h3>
+<p>A small bound says the sector is at most tiny; zero says it is absent, and the question of how tiny does not arise.
+This is the only place in the corpus where a coupling value deletes a number rather than shrinking it: the screening
+length diverges, the loop remainder loses its series, and the weight alone is annihilated.</p>
+<h3 id="6-the-sectors-survive-the-amplitude-does-not">6. The sectors survive; the amplitude does not</h3>
+<p>$\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$ is the group's, the winding sectors are the configuration space's, and the
+removability of $\theta_{4}$ is a total derivative's and the massless fermions'. None is a statement about $g_{4}$.
+What goes is the weight, which is what makes two sectors comparable: the sectors exist and there is nothing to tunnel
+between.</p>
+<h3 id="7-the-row-the-parents-table-lacks">7. The row the parent's table lacks</h3>
+<p>The parent's endpoint table runs $1/\alpha_{4}=74$, $17$, $1$, $0$, and its last row is vacuity: the bound saturates
+at one and constrains nothing. The case appends the row at $1/\alpha_{4}=\infty$, where the weight is $0$ and the
+sector is deleted. A bound of one bounds nothing; a bound of zero bounds everything. The two ends of the table fail in
+opposite directions, and only one of them is a statement about existence.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>That the corner is uninteresting. It is the only corner of the nine whose content the value annihilates exactly, and
+  the one place where a coupling deletes a number.</li>
+<li>That the instantons are negligible. There are no instantons to be negligible; the sector is gone, not small.</li>
+<li>That the topology is removed. The sectors and the angle's removability survive untouched.</li>
+<li>That the weight was an error bar. It was a bound, and a bound of zero is a statement about existence.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

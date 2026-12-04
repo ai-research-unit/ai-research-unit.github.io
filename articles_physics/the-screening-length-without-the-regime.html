@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Screening Length Without the Regime — Biquaternion Universe</title>
+  <meta name="description" content="The question. The high-temperature corner is a limit in, and it is the phase&#x27;s only source of a screening length. What happens to both the condition and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-screening-length-without-the-regime">The Screening Length Without the Regime</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-screening-length-without-the-regime_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The high-temperature corner is a limit in $\mu_{\Xi}/T$, and it is the phase's only source of a
+screening length. What happens to both the condition and the length when $\mu_{\Xi}=0$?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\frac{\mu_{\Xi}}{T}=0\ \text{at every }T&gt;0,\ \text{so the corner selects no regime};\ \lambda_{D}\sim\frac{1}{g_{4}T}\ \text{exists at all temperatures, with its label removed.}\;}
+$$</p>
+<p><strong>The claim.</strong> In the parent the corner is a Matsubara sum taken at $T\gg\mu_{\Xi}$, and it produces a Debye mass
+$m_{D}^{2}\propto g_{4}^{2}T^{2}$, hence a screening length $\lambda_{D}\sim1/(g_{4}T)$. The corpus also says the
+phase has no Debye length, and that sentence is about $g_{4}=0$, not about the phase: the free connection gas has no
+screening, and at $g_{4}\neq0$ and $T\gg\mu_{\Xi}$ it does. Set $\mu_{\Xi}=0$ and the condition $\mu_{\Xi}/T\to0$
+holds at every positive temperature, because the numerator is zero. So the corner selects nothing: there is no regime
+in which it applies and none in which it fails. The screening length is present at all temperatures, and what is lost
+is the regime label, not the length.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, at $T&gt;0$ and $g_{4}\neq0$. The article does not compute the
+Debye mass's coefficient and does not supply a temperature for the phase; it states where the length exists.</p>
+<p><strong>Position.</strong> The high-temperature article, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe Primordial
+Model Massless-Traceless</em>. Its companion is <a href="two-thresholds-become-one.html">Two Thresholds Become One</a>, the other
+corner that is about a mass in a denominator, and <a href="sixty-one-of-sixty-two.html">Sixty-One of Sixty-Two</a>, which counts
+the population the bath carries.</p>
+<h2 id="the-parents-screening-length">The Parent's Screening Length</h2>
+<p><strong>What the corner does.</strong> A Matsubara sum at $T\gg\mu_{\Xi}$ turns a zero-temperature loop into a thermal mass: the
+connection's longitudinal mode acquires $m_{D}^{2}\propto g_{4}^{2}T^{2}$, and the screened potential falls off over</p>
+<p>$$
+\lambda_{D}\sim\frac{1}{g_{4}T}.
+$$</p>
+<p>That is the only length the phase has besides the Compton wavelength, and it is a property of a state rather than of
+a process.</p>
+<p><strong>Why the corpus also says there is none.</strong> The sentence "no Debye length above $M_{\mathrm{VR}}$" is about the free
+connection gas at $g_{4}=0$: with no coupling there is no screening. It is a statement about a value of $g_{4}$, not
+about the phase, and the parent note says so in as many words.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>condition</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{4}\neq0$</td>
+<td>needed for any screening</td>
+<td>holds: $\alpha_{4}=0.0581$ at $M_{X}$</td>
+</tr>
+<tr>
+<td>$T\gg\mu_{\Xi}$</td>
+<td>a regime, available above $M_{\mathrm{VR}}$ if $\mu_{\Xi}\lesssim M_{\mathrm{VR}}$</td>
+<td>holds at every $T&gt;0$</td>
+</tr>
+<tr>
+<td>the screening length</td>
+<td>$\lambda_{D}\sim1/(g_{4}T)$</td>
+<td>$\lambda_{D}\sim1/(g_{4}T)$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The corner's endpoint.</strong> At high temperature the theory reduces to a three-dimensional effective theory of the
+static modes. That endpoint is the same in the case, because the reduction uses $T$ and $g_{4}$ and not $\mu_{\Xi}$.</p>
+<h2 id="the-condition-at-every-temperature">The Condition at Every Temperature</h2>
+<p><strong>The ratio.</strong> $\mu_{\Xi}/T$ with $\mu_{\Xi}=0$ is zero for every $T&gt;0$. Not approximately, not asymptotically: the
+numerator is zero, so the ratio is zero at $T=M_{\mathrm{VR}}$, at $T=M_{P}$, and at every temperature in between and
+beyond.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>temperature</th>
+<th>$\mu_{\Xi}/T$ in the parent</th>
+<th>in this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T\ll\mu_{\Xi}$</td>
+<td>large</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$T\sim\mu_{\Xi}$</td>
+<td>order one</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$T\gg\mu_{\Xi}$</td>
+<td>small</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>So the corner selects nothing.</strong> A corner is a limit that says "here, and not there". This one says "here" at every
+temperature, which is the same as saying nothing about where. The condition is satisfied so completely that it cannot
+be used to demarcate a regime.</p>
+<p><strong>What that is not.</strong> It is not a failure of the corner. The corner's derivation — the Matsubara sum, the thermal
+mass, the screening length — goes through at every temperature, and the reason it does is the deletion. A corner that
+holds everywhere is a stronger statement than a corner that holds in a regime; it is simply not a statement about a
+regime.</p>
+<h2 id="the-length-exists-everywhere">The Length Exists Everywhere</h2>
+<p><strong>The formula.</strong> $\lambda_{D}\sim1/(g_{4}T)$ contains $g_{4}$ and $T$ and nothing else. No $\mu_{\Xi}$, no $\mu_{s}$,
+no quartic. So the deletion cannot touch it, and neither can any other scalar mass. This is the occurrence test's
+verdict, and it is unusually clean: the length is built from the gauge sector alone.</p>
+<p><strong>The one way it can fail.</strong> $g_{4}=0$. That is the free case, and it is not this case: $\alpha_{4}=0.0581$ at
+$M_{X}$, so $g_{4}=0.854$ there and $0.412$ at $M_{P}$. The coupling runs but never vanishes, and the screening
+length exists at every temperature at which the phase is defined.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>depends on $\mu_{\Xi}$?</th>
+<th>depends on $g_{4}$?</th>
+<th>depends on $T$?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the Debye mass $m_{D}^{2}$</td>
+<td>no</td>
+<td>yes, $\propto g_{4}^{2}$</td>
+<td>yes, $\propto T^{2}$</td>
+</tr>
+<tr>
+<td>the screening length $\lambda_{D}$</td>
+<td>no</td>
+<td>yes, $\propto1/g_{4}$</td>
+<td>yes, $\propto1/T$</td>
+</tr>
+<tr>
+<td>the condition $\mu_{\Xi}/T$</td>
+<td>yes</td>
+<td>no</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The two rows and the third.</strong> The first two rows are the corner's content and are untouched by the deletion. The
+third row is the corner's selector and is annihilated by it. That is the whole structure of the article in one table.</p>
+<h2 id="the-species-the-length-counts">The Species the Length Counts</h2>
+<p><strong>A Debye mass counts species.</strong> $m_{D}^{2}$ is a sum over every field with a charge and a thermal abundance, so the
+coefficient is not $g_{4}^{2}T^{2}$ but $g_{4}^{2}T^{2}$ times a multiplicity. In the parent the multiplicity moves
+with the temperature, because the scalars leave the bath at their thresholds; here it does not move at all.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contributor to $m_{D}^{2}$</th>
+<th>the parent, above $\mu_{\Xi}+4\mu_{s}$</th>
+<th>the parent, below $\mu_{\Xi}$</th>
+<th>this case, all $T$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>counted</td>
+<td>counted</td>
+<td>counted</td>
+</tr>
+<tr>
+<td>fifteen scalars</td>
+<td>counted</td>
+<td>not counted</td>
+<td>counted at every $T$</td>
+</tr>
+<tr>
+<td>the trace</td>
+<td>counted</td>
+<td>not counted</td>
+<td>counted above $2\sqrt{\mu_{s}}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>So the length's coefficient is the parent's high-temperature coefficient, at every temperature.</strong> That is the
+sharpest form of the article's claim. In the parent a reader must ask which species are in the bath before computing
+$\lambda_{D}$; in the case the answer is "all of them above $2\sqrt{\mu_{s}}$, and the fifteen at every temperature",
+which is a single formula rather than a case analysis.</p>
+<p><strong>What that does to the screening.</strong> The length is shortest where the multiplicity is largest, and the multiplicity is
+largest at every temperature here. So the case screens at least as strongly as the parent at the same $T$, and the
+comparison needs no inequality.</p>
+<p><strong>The one moving part.</strong> The trace leaves the bath below $2\sqrt{\mu_{s}}$, so the multiplicity drops by one there.
+That is a small step, from the full count to the full count minus one, and it is the only step the corner has. The
+parent's corresponding step is the fifteen leaving at $\mu_{\Xi}$, which is fifteen of sixteen; the case's is one of
+sixteen, and it comes last rather than first.</p>
+<p><strong>Why this differs from the count of massless components.</strong> $m_{D}$ counts species with a thermal abundance; the
+count of <a href="sixty-one-of-sixty-two.html">Sixty-One of Sixty-Two</a> counts real components with $m=0$. The two agree on the
+connections and the Weyl fields and on the fifteen, and they part company on the trace alone: it is in the Debye mass
+above $2\sqrt{\mu_{s}}$ and absent from the massless count at every temperature. Neither number is wrong; they answer
+two questions.</p>
+<h2 id="what-the-corner-loses-and-keeps">What the Corner Loses and Keeps</h2>
+<p><strong>It loses the label.</strong> "The high-temperature regime" is a phrase with no referent here. Every temperature is high
+relative to zero, so the corner cannot be cited to justify treating the phase as hot; the phase is hot at every
+temperature or the word does no work.</p>
+<p><strong>It keeps the function.</strong> $\lambda_{D}(T)$ is a function of $T$ at every $T$, and it is the same function the parent
+has. A reader who wants the screening length at a temperature gets it, and gets it without checking an inequality.</p>
+<p><strong>It keeps the endpoint.</strong> The three-dimensional reduction is available at every temperature, and its content — the
+static modes, the thermal mass, the screened potential — is the parent's, with the fifteen contributing as massless
+scalars rather than as light massive ones. That difference is a spectrum statement and it belongs to the
+thermodynamics article.</p>
+<p><strong>It inherits the loop's silence.</strong> The corner's most interesting number in the parent — the high-temperature value of
+the trace identity, the interaction measure — is a loop quantity, and at tree level the interaction measure is zero.
+That inheritance is unchanged here: the case's interaction measure is also zero at tree level, and the corner does not
+supply one.</p>
+<h2 id="why-the-loss-is-not-an-emptiness">Why the Loss Is Not an Emptiness</h2>
+<p><strong>The guard.</strong> It would be wrong to conclude that the corner produces no screening length. It produces one, at every
+temperature, and the deletion is the reason it can. The temptation arises because a corner that selects no regime
+looks like a corner with nothing to say; it has something to say, and what it lacks is a boundary.</p>
+<p><strong>What kind of statement it has become.</strong> A statement about the theory rather than about a state: the phase screens at
+every temperature because one of its scalar masses is zero. Compare the parent, where the same sentence is
+conditional: the phase screens at high temperature, if the temperature is above the scalar mass. Remove the mass and
+the condition is discharged once and for all.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>what it selects in the parent</th>
+<th>what it selects here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>decoupling, $E/\mu_{\Xi}$</td>
+<td>an energy range</td>
+<td>nothing: the ratio is undefined</td>
+</tr>
+<tr>
+<td>trace-mode, $\rho$</td>
+<td>a mass ratio</td>
+<td>nothing: the ratio is zero</td>
+</tr>
+<tr>
+<td>high-temperature, $\mu_{\Xi}/T$</td>
+<td>a temperature range</td>
+<td>nothing: the ratio is zero everywhere</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The pattern.</strong> Three corners of the case lose their selecting function and keep, or fail to keep, a content. The
+high-temperature corner is the one that keeps its content cleanly: a length that depends only on $g_{4}$ and $T$, and
+a condition that cannot fail. The decoupling corner keeps a threshold; the trace-mode corner keeps an identity. None
+of them keeps a regime.</p>
+<p><strong>What the article does not do.</strong> It does not compute $m_{D}$'s coefficient, does not evaluate $\lambda_{D}$ at any
+temperature, and does not claim that the phase is in thermal equilibrium at any particular $T$. It states where the
+length exists and what the deletion did to the condition that used to locate it.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that the corner is vacuous at every $T$ and that the Debye length survives. This article
+separates the corner's three ingredients — the selector, the mass, the length — and shows that the deletion acts on
+exactly one of them. It adds the table of the three corners that lose their selecting function, and it keeps the
+corpus's two sentences apart: "no Debye length above $M_{\mathrm{VR}}$" is about $g_{4}=0$, and "the high-temperature
+corner" is about a ratio that is now zero everywhere.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the deleted scalar mass, zero here</td>
+</tr>
+<tr>
+<td>$T$</td>
+<td>the temperature, an input as in the parent</td>
+</tr>
+<tr>
+<td>$g_{4}$, $\alpha_{4}$</td>
+<td>the gauge coupling; $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$</td>
+</tr>
+<tr>
+<td>$m_{D}$</td>
+<td>the Debye mass, $\propto g_{4}T$</td>
+</tr>
+<tr>
+<td>$\lambda_{D}$</td>
+<td>$\sim1/(g_{4}T)$, the screening length</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="two-thresholds-become-one.html">Two Thresholds Become One</a>. The other corner with a mass in its parameter.</li>
+<li><a href="sixty-one-of-sixty-two.html">Sixty-One of Sixty-Two</a>. The population that fills the bath.</li>
+<li><a href="the-thermodynamics-of-the-massless-traceless-case.html">The Thermodynamics of the Massless-Traceless Case</a>. The bath, the trace's gap and the interaction measure.</li>
+<li><a href="the-fluid-equations-of-the-massless-traceless-case.html">The Fluid Equations of the Massless-Traceless Case</a>. The densities the corner's state would carry.</li>
+<li><a href="the-phase-has-a-screening-length-after-all.html">The Phase Has a Screening Length After All</a>. The parent's statement about $g_{4}=0$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

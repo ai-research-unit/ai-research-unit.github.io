@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Radius That Moves With the Trace (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The decoupling corner is the limit, and on the trace direction is the heavy Dirac mass. In the parent that mass is, a function of the trace…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-radius-that-moves-with-the-trace-simplified">The Radius That Moves With the Trace (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-radius-that-moves-with-the-trace.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The decoupling corner is the limit $E/\mu\to0$, and on the trace direction $\mu$ is the heavy Dirac mass. In the
+parent that mass is $y(t-3v)+4y't$, a function of the trace coordinate, so the corner's small parameter is a function of
+the coordinate the case deleted a term from: the corner is reachable off the origin, at a radius that depends on where on
+the trace direction the model sits. In the case the mass is $-3yv$, so the radius is the same number at every point of the
+line. The corner is not destroyed: it exists at every $t$ in the case, and the parent loses it at one point, where its
+heavy mass vanishes. What the deletion removed is the radius's dependence on the trace.</p>
+<p>$$
+\boxed{\;\mu_{\mathrm{parent}}(t)=\bigl\lvert y(t-3v)+4y't\bigr\rvert,\qquad \mu_{\mathrm{case}}=3\lvert y\rvert v,\qquad\text{the corner has a radius at every }t\text{ in the case and at all but one }t\text{ in the parent: what the deletion removed is the radius's dependence on the trace, not the corner.}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-corners-radius-is-the-mass-in-its-denominator">1. A corner's radius is the mass in its denominator</h3>
+<p>$E/\mu\to0$ needs a mass. In the parent phase that mass is the scalar parameter $\mu_{\Xi}$, which is the same at every
+field point and holds no Yukawa. That is the precise sense in which the parent's radius does not move with the trace: the
+deleted row was never inside the object.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>radius</th>
+<th>what sets it</th>
+<th>on $t\mathbb 1+vD$</th>
+<th>moves with $t$?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent phase's</td>
+<td>the scalar parameter $\mu_{\Xi}$</td>
+<td>$\mu_{\Xi}$</td>
+<td>no: no Yukawa in it</td>
+</tr>
+<tr>
+<td>the parent display's</td>
+<td>the heavy Dirac mass</td>
+<td>$y(t-3v)+4y't$</td>
+<td>yes: slope $y+4y'$</td>
+</tr>
+<tr>
+<td>the case's</td>
+<td>the heavy Dirac mass</td>
+<td>$-3yv$</td>
+<td>no: no trace in it</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-the-corner-the-category-applies-uses-the-dirac-masses">2. The corner the category applies uses the Dirac masses</h3>
+<p>On the trace line the mass a process must exceed to resolve a fermion is the heavy Dirac entry, so the denominator is a
+function of the field after all. The parent's is $-3yv+(y+4y')t$; the case's is $-3yv$ at every $t$.</p>
+<h3 id="3-the-origin-is-shared">3. The origin is shared</h3>
+<p>At $t=0$ the parent's heavy entry is $-3yv$, which is the case's entry everywhere. So the case's radius is the parent's
+radius at the origin, extended along the whole line, and the $t$-dependence is carried by the part of the mass matrix the
+case does not have.</p>
+<h3 id="4-the-radius-has-a-zero-in-the-parent">4. The radius has a zero in the parent</h3>
+<p>The parent's heavy mass vanishes at $t_{*}=3yv/(y+4y')=3v/(1+4y'/y)$, and there the corner has no domain: a massless state
+is not integrated out. At $y'=0$ the zero sits at $3v$; the row moves it. In the case there is no zero for $v\neq0$.</p>
+<h3 id="5-two-uniformities-for-opposite-reasons">5. Two uniformities, for opposite reasons</h3>
+<p>The parent phase's radius is constant because its object holds no Yukawa; the case's is constant because its mass matrix
+holds no trace. Uniformity is not one property, and only the second is a consequence of the deletion.</p>
+<h3 id="6-what-the-radius-is-for">6. What the radius is for</h3>
+<p>The corner prints its own accuracy, $\delta/\text{kept}=(E/\mu)^{2}$. At fixed $E$ that is a function of the field point
+in the parent and of the model in the case: the case's accuracy travels along the whole trace line, the parent's only at
+one point.</p>
+<h3 id="7-one-derivative-two-readings">7. One derivative, two readings</h3>
+<p>The deleted row enters as $4y't\,\mathbb 1$, so $\partial_{t}\mathbb M=4y'\mathbb 1$ — the same derivative that makes the
+spectrum rigid in the companion article. Here it moves a threshold; there it moves the spectrum. One object, two
+consequences, stated once in each article.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>Not that the corner is destroyed. It exists at every $t$ in the case; the parent loses it at one point, where its heavy
+  mass vanishes.</li>
+<li>Not that the spacing of the spectrum changes. The splitting is $4yv$ in both, and that is the companion's subject.</li>
+<li>Not a value for $y$, $\lambda_{1}$ or $\mu_{s}$, and not a claim that the two models' radii agree away from $t=0$.</li>
+<li>Not an expansion in $t$: $t$ is a coordinate here, and the corner's parameter is untouched.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

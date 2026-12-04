@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Source That Is Largest Where the Formula Fails (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The split&#x27;s gauge contribution is times the parent&#x27;s coefficient. As the strong-coupling limit is taken, that term dominates the bracket against…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-source-that-is-largest-where-the-formula-fails-simplified">The Source That Is Largest Where the Formula Fails (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-source-that-is-largest-where-the-formula-fails.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The split's gauge contribution is $4g_{4}^{2}$ times the parent's coefficient. As the strong-coupling
+limit $1/g_{4}\to0$ is taken, that term dominates the bracket against the quartic sum
+$8(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$. But $4g_{4}^{2}$ is a one-loop coefficient, legitimate only at
+$g_{4}^{2}\ll1$. At $1/g_{4}\to0$ the expansion that produced it has failed. The corner therefore holds two true
+statements that pull apart: the symmetry's gauge source is largest exactly where the computation of it is least
+trustworthy.</p>
+<p>$$
+\boxed{\;\text{the gauge piece is }4g_{4}^{2}\text{ times the parent's coefficient and dominates as }1/g_{4}\to0,\ \text{but }4g_{4}^{2}\text{ is a one-loop coefficient valid only at }g_{4}^{2}\ll1.}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>scales as</th>
+<th>at $g_{4}^{2}\ll1$</th>
+<th>at $1/g_{4}\to0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge</td>
+<td>$4g_{4}^{2}$</td>
+<td>small</td>
+<td>largest in the bracket</td>
+</tr>
+<tr>
+<td>quartic</td>
+<td>$8(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$</td>
+<td>fixed</td>
+<td>negligible</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>$c_{y}y^{2}+c_{y'}y'^{2}$</td>
+<td>fixed</td>
+<td>unchanged</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>Two sources, two scalings.</strong> The gauge term grows with $g_{4}^{2}$ and the quartic term does not. The
+   bracket's balance is therefore a function of the coupling, and the corner is where it has gone to the gauge
+   side.</p>
+</li>
+<li>
+<p><strong>The corner's size statement.</strong> At $1/g_{4}\to0$ the gauge piece dominates, so the tuning surface
+   $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$ stops being the relevant route to a vanishing split.</p>
+</li>
+<li>
+<p><strong>The corner's validity statement.</strong> The coefficient $4g_{4}^{2}$ was obtained by expanding at weak coupling
+   and keeping the leading term. At strong coupling the neglected terms are larger than the kept one.</p>
+</li>
+<li>
+<p><strong>The two statements are about different objects.</strong> One is about a term's magnitude in a formula; the other is
+   about the formula's domain. They are not in tension about a fact.</p>
+</li>
+<li>
+<p><strong>Each alone misleads.</strong> "The gauge piece dominates" invites "$\mathrm{O}(16)$ is hopelessly broken"; "the
+   expansion fails" invites "no statement exists". Both over-read one half.</p>
+</li>
+<li>
+<p><strong>The corner does not compute a split at strong coupling.</strong> No value is given beyond the factor $4g_{4}^{2}$,
+   and the corpus does not evaluate the parent's coefficient or the quartics.</p>
+</li>
+<li>
+<p><strong>"The gauge part resists tuning" is not this claim.</strong> That sentence is already in <em>The One-Loop Coefficient</em>.
+   This article's subject is only the size/validity clash.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that $\mathrm{O}(16)$ is restored at strong coupling. The corner locates the absence of a
+  tunable route, not a symmetry's fate.</li>
+<li>It is not claimed that the gauge piece's dominance prices the breaking of the symmetry. A failed expansion
+  cannot price anything.</li>
+<li>It is not claimed that no statement can be made at strong coupling. The phase's nonperturbative content is the
+  instanton weight $e^{-8\pi^{2}/g_{4}^{2}}$, which vanishes there.</li>
+<li>It is not claimed that the corner supplies a two-loop coefficient or a split at $1/g_{4}\to0$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

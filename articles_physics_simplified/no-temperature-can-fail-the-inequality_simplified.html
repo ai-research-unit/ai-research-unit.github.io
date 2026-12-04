@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>No Temperature Can Fail the Inequality (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. at every, so holds at every temperature and selects no regime. The bath is a single radiation-like sixteen: everywhere above the condensation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="no-temperature-can-fail-the-inequality-simplified">No Temperature Can Fail the Inequality (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/no-temperature-can-fail-the-inequality.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> $\mu_{\Xi}/T=0$ at every $T&gt;0$, so $T\gg\mu_{\Xi}$ holds at every temperature and selects no regime. The bath
+is a single radiation-like sixteen: $g_{*}=30+16+\tfrac78\cdot16=60$ everywhere above the condensation, $w=\tfrac13$
+exactly, no gap, no crossover, no Boltzmann-suppressed spectator — unlike the massless-traceless sibling, which has
+$60$ above its trace's gap and $59$ below it. And the scale that could make the inequality fail is $\phi_{*}$, which is
+not the corner's parameter: the corner compares a temperature to a mass that is zero and is blind to the only scale the
+case has.</p>
+<p>$$
+\boxed{\;\frac{\mu_{\Xi}}{T}=0\ \text{at every } T&gt;0,\ \text{so the inequality holds everywhere and selects no regime};\ g_{*}=30+16+\tfrac78\cdot16=60,\ w=\tfrac13\ \text{exactly, with no gap.}\;}
+$$</p>
+<p>What the corner states is true, and it is true of everything in its domain. That combination is worth an article,
+because a reader who takes "the inequality holds" as a result will carry it into a regime where there was never a
+question to answer.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>A limit that holds identically has no content as a limit.</strong> No temperature fails $T\gg\mu_{\Xi}$, so no
+   temperature is selected by it. What the corner says is a property of the theory — the scalars are massless — in
+   the corner's notation.</p>
+</li>
+<li>
+<p><strong>The count is the parent's.</strong> $30$ connection states, $16$ scalars, $14$ weighted fermion states, so
+   $g_{*}=30+16+\tfrac78\cdot16=60$. A menu comment quoting $64$ is an erratum.</p>
+</li>
+<li>
+<p><strong>$w=\tfrac13$ is exact.</strong> No mass to expand in and no Bessel function to approximate; the bath's stress is
+   traceless at tree level, which is the finite-temperature face of the classical dilatation.</p>
+</li>
+<li>
+<p><strong>One bath, not two, and no gap.</strong> A gapped species leaves the count below its mass. This case has no mass, so the
+   count is the same at every temperature above the condensation — one regime instead of the sibling's two.</p>
+</li>
+<li>
+<p><strong>The real boundary is at $\phi_{*}$.</strong> The condensation, not $\mu_{\Xi}$, is what ends the radiation-like phase,
+   and $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ is a one-loop output the corner never names.</p>
+</li>
+<li>
+<p><strong>Vacuity is stronger here than in the sibling.</strong> The sibling's corner had a screening length to be about; this one
+   has nothing quantitative to compare a temperature with.</p>
+</li>
+<li>
+<p><strong>Screening is a different claim.</strong> The thermodynamics article says screening masses would be needed for a
+   quantitative transition; that is a statement about an uncomputed number. This article's statement is that the
+   condition has an empty domain, which is a statement about the corner.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the corner is wrong. It is vacuous: its predicate is true of every temperature.</li>
+<li>It is not claimed that the theory has no thermodynamics. It has one bath, $g_{*}=60$, and a definite equation of
+  state.</li>
+<li>It is not claimed that $T\gg\phi_{*}$ is one of the nine corners. Its small parameter is the case's output, not a
+  mass the action carries.</li>
+<li>It is not claimed that there is no screening. The corpus simply does not compute a Debye mass, and this article is
+  not about that absence.</li>
+<li>It is not claimed that the count stays $60$ in the broken phase. There the one-loop masses turn on and the count
+  changes, at the scale the loop made.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

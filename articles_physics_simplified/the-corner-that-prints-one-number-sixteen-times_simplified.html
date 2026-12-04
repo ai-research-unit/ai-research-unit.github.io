@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner That Prints One Number Sixteen Times (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The short-wavelength corner uses with. In the parent the sixteen scalars have two masses, fifteen at and one at, so the corner prints two numbers…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-that-prints-one-number-sixteen-times-simplified">The Corner That Prints One Number Sixteen Times (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-corner-that-prints-one-number-sixteen-times.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The short-wavelength corner uses $\varepsilon=\bar\lambda_{C}/\lambda$ with
+$\bar\lambda_{C}=\hbar/2\pi mc$. In the parent the sixteen scalars have two masses, fifteen at $\mu_{\Xi}$ and one
+at $\mu_{\Xi}+4\mu_{s}$, so the corner prints two numbers and the identity $\varepsilon=1/(\gamma\beta)$ holds
+twice. Here all sixteen have $\mu_{\Xi}$, so it prints one number sixteen times. Nothing is absent: every
+component keeps a mass and a length. The deletion shows as a collapse of a dispersion, not as an absence.</p>
+<p>$$
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\hbar/2\pi\mu_{\Xi}c,\ \text{so }\varepsilon=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>distinct masses among the sixteen</td>
+<td>two</td>
+<td>one</td>
+</tr>
+<tr>
+<td>times the corner prints its number</td>
+<td>twice</td>
+<td>sixteen times</td>
+</tr>
+<tr>
+<td>what the output is a function of</td>
+<td>the block</td>
+<td>nothing: it is a constant</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>Two symbols, one letter.</strong> In this corpus $\varepsilon$ also means the sign $\pm1$ of spin–velocity
+   locking, $\varepsilon=\Xi_{t}/(\varrho e^{i\theta_{\mathrm{pha}}})$. Every $\varepsilon$ here is the adiabatic
+   ratio $\bar\lambda_{C}/\lambda$. The two objects must not be identified.</p>
+</li>
+<li>
+<p><strong>The parent printed two numbers.</strong> Fifteen components at $\mu_{\Xi}$ have one Compton wavelength; the trace
+   at $\mu_{\Xi}+4\mu_{s}$ has another. The corner's output was a two-valued function.</p>
+</li>
+<li>
+<p><strong>The case prints one number sixteen times.</strong> The tree quadratic form is a multiple of the identity, so every
+   component has the same mass and the same length.</p>
+</li>
+<li>
+<p><strong>Sixteen times, not once.</strong> The corner assigns a number to each component. The assignment is what changed:
+   the parent's function was two-to-one on blocks and the case's is sixteen-to-one on components.</p>
+</li>
+<li>
+<p><strong>A collapse, not a loss.</strong> No mass vanished, no length diverged, no rest frame disappeared. The image of the
+   corner's output fell from two points to one.</p>
+</li>
+<li>
+<p><strong>The identity survives.</strong> $\varepsilon=1/(\gamma\beta)$ holds on every component at the common mass, so the
+   corner still ties the adiabatic expansion to a velocity statement. It prints the same velocity ratio sixteen
+   times, not sixteen different ones.</p>
+</li>
+<li>
+<p><strong>The corner cannot see the representation split.</strong> A component of the $\mathbf{15}$ and the singlet of the
+   $\mathbf{1}$ print the same number, because the mass does not carry the representation.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the corner is unaffected. It is affected: its output collapses to a constant.</li>
+<li>It is not claimed that this collapse is a loss. The massless-traceless case loses the parameter; this case keeps
+  it and repeats it.</li>
+<li>It is not claimed that the corner can tell the fifteen from the trace. It cannot; the mass is the same.</li>
+<li>It is not claimed that the one-loop split restores a visible second number. The relative split is of order
+  $10^{-3}$, so the output stays very nearly constant.</li>
+<li>It is not claimed that the other $\varepsilon$ — the sign on a word — is related to this one in any way.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

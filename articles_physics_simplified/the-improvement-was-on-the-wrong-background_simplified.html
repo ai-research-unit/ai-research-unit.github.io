@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Improvement Was on the Wrong Background: A Thirty-Fold Gain That Reverses on the Vacuum (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At the classical corner&#x27;s gauge remainder is deleted, not shrunk; its replacement is times smaller on the identity background and times the gauge…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-improvement-was-on-the-wrong-background-a-thirty-fold-gain-that-reverses-on-the-vacuum-simplified"><strong>The Improvement Was on the Wrong Background: A Thirty-Fold Gain That Reverses on the Vacuum (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-improvement-was-on-the-wrong-background.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> At $g_{4}=0$ the classical corner's gauge remainder is deleted, not shrunk; its replacement is $31$ times
+smaller on the identity background and $3.3$ times the gauge piece on the vacuum, so the improvement reverses on the
+branch the model occupies.</p>
+<p>$$
+\boxed{\;0.0570\lambda_{1}^{2}=5.7\times10^{-4}\ \text{on the identity background, }31\times\text{ below }1.8\times10^{-2};\qquad \mathcal C=0.060\ \text{on the vacuum, }3.3\times\text{ above it.}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-corner-and-what-it-was-made-of">1. The corner, and what it was made of</h3>
+<p>The classical corner is $h/2\pi\to0$ at fixed density: the tree density plus its first quantum correction, with the
+rest neglected. Its error is the first term left out, and a corner is not a case, so the error does not vanish at
+$g_{4}=0$. At $g_{4}\neq0$ that first term has three sectors:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>parent's coefficient</th>
+<th>at $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fifteen connections</td>
+<td>$\alpha_{4}/\pi=1.8\times10^{-2}$ at $M_{X}$</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>the sixteen scalars</td>
+<td>$9\lambda_{1}^{2}/16\pi^{2}$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>the four Dirac fermions</td>
+<td>$-y^{4}/64\pi^{2}$</td>
+<td>present</td>
+</tr>
+</tbody>
+</table></div>
+<p>All three are one-loop coefficients of the same effective action at the same field, which is what makes the
+comparison legitimate: the article compares two loop remainders, not a loop with a truncation.</p>
+<h3 id="2-the-deletion-is-exact-and-it-is-a-values">2. The deletion is exact, and it is a value's</h3>
+<p>At $g_{4}=0$ the connection and ghost determinants are field-independent constants, so no gauge loop is computed and
+no gauge counterterm is generated. The gauge piece is <strong>absent, not small</strong>: a small piece would leave an error bar
+that shrinks with $g_{4}$, a deleted one leaves none on that side at all.</p>
+<p>This is a statement about a value and not about a limit. There is no expansion in $g_{4}$ whose first term the case
+would be, so "the gauge error is gone" is exact rather than the first order of an approach.</p>
+<h3 id="3-what-replaces-it">3. What replaces it</h3>
+<p>$$
+\frac{1}{64\pi^{2}}\Bigl(9\lambda_{1}^{2}-\tfrac14 y^{4}\Bigr)\rho^{4}\ln\frac{\rho^{2}}{\mu^{2}},
+$$</p>
+<p>with the scalar loop positive, the four Dirac fermions negative, and no connection term. It flips sign at
+$y=2.449\sqrt{\lambda_{1}}$, the root of $y^{4}=36\lambda_{1}^{2}$; neither surviving term contains $g_{4}$, so the
+flip's position is the parent's. The equation is even in $\lambda_{1}$, so on the vacuum branch the same root reads
+$y=2.449\sqrt{|\lambda_{1}|}$.</p>
+<p>What the value changes is the competition: the parent's bracket is a three-cornered contest with the gauge term's
+negative pull in it, and the case's is two-cornered.</p>
+<h3 id="4-the-identity-background-thirty-one">4. The identity background: thirty-one</h3>
+<p>On $\tfrac{\rho}{2}\mathbb 1$ at $\lambda_{1}=0.1$, with the two-quartic slice that makes the background stationary,
+the Hessian diagonalises in one line — fifteen traceless modes and one trace, all at $\tfrac32\lambda_{1}\rho^{2}$.
+The eigenvalue count is $36=15\cdot\tfrac94+1\cdot\tfrac94$, so</p>
+<p>$$
+\mathcal C=\frac{36\lambda_{1}^{2}}{64\pi^{2}}=\frac{9\lambda_{1}^{2}}{16\pi^{2}}=0.0570\lambda_{1}^{2}=5.7\times10^{-4},
+$$</p>
+<p>which is $31$ times below $1.8\times10^{-2}$. That is the number the category reports, and it is arithmetically
+right. It is also the <em>smallest</em> number the family offers: at $\lambda_{2}\neq0$ the two blocks separate and the
+coefficient grows.</p>
+<h3 id="5-the-vacuum-the-comparison-reverses">5. The vacuum: the comparison reverses</h3>
+<p>The identity background is not the model's vacuum. The vacuum is $vD$ with $\operatorname{tr}D=0$ and <strong>needs
+$\lambda_{1}&lt;0$</strong>. At $\lambda_{1}=-0.05$, $\lambda_{2}=0.1$, $\mu_{s}=0.5$, $\mu_{\Xi}=1$ the spectrum
+$0^{6}\oplus(0.4)^{8}\oplus(3.4,5.0)$ in units of $v^{2}$ gives $\sum m^{4}/v^{4}=37.8$ and</p>
+<p>$$
+\mathcal C=\tfrac{1}{4\pi^{2}}\bigl[145\lambda_{1}^{2}+168\lambda_{1}\lambda_{2}+144\lambda_{2}^{2}-16\lambda_{1}\mu_{s}/v^{2}+\mu_{s}^{2}/v^{4}\bigr]=0.060.
+$$</p>
+<p>The vacuum's formula carries a $\lambda_{1}\lambda_{2}$ cross term, a pure $\lambda_{2}^{2}$ and two terms in
+$\mu_{s}$; the slice sets all three to zero. They are not the same function evaluated twice — which is the first
+thing a reader should notice before comparing the numbers.</p>
+<h3 id="6-three-ways-to-carry-the-number-wrong">6. Three ways to carry the number wrong</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the move</th>
+<th>what it produces</th>
+<th>why it fails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$5.7\times10^{-4}$ becomes "the case's error"</td>
+<td>a thirty-fold improvement</td>
+<td>the number is the identity slice's</td>
+</tr>
+<tr>
+<td>$0.060$ becomes "the archived note is wrong"</td>
+<td>a refutation</td>
+<td>the note's arithmetic is right; the transfer is not</td>
+</tr>
+<tr>
+<td>the reversal becomes "the case is worse"</td>
+<td>a verdict</td>
+<td>the gauge piece is genuinely gone, and no counterterm could be large</td>
+</tr>
+</tbody>
+</table></div>
+<p>The $3.3$ holds the deleted piece and its replacement in one accounting, so it is the comparison the corner needs.
+The $105$-fold gap to $5.7\times10^{-4}$ is a scale for the branch change, not a ratio of one function at two points:
+the two evaluations sit at different $\lambda_{1}$ because the branch fixes its sign, so they cannot be held at one
+coupling.</p>
+<h3 id="7-the-correction-to-the-archived-note">7. The correction to the archived note</h3>
+<p>The note's §<em>What a Corner Costs</em> gets $5.7\times10^{-4}$ against $0.018$, calls it "a factor of about thirty", and
+concludes the corner changes "in the case's favour". The arithmetic is right, and so is its remark that the
+difference is "part of the case's definition and not an estimate of it". What fails is the transfer: the factor of
+thirty is a fact about $\tfrac{\rho}{2}\mathbb 1$, and the corner's error bar belongs to the background the model
+occupies, where the coefficient is $0.060$.</p>
+<p>The correction is therefore positive rather than destructive: the improvement is a property of the background. What
+the value buys is not a smaller error but a different one, made of the quartic and the Yukawa instead of the coupling.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>That the case is worse than the parent. The gauge piece is genuinely gone, and no gauge counterterm exists that
+  could be large.</li>
+<li>That the archived note's arithmetic is wrong. Its factor of thirty is correct on the slice where it is computed,
+  and so is its observation that the deleted piece is exactly zero.</li>
+<li>That the identity slice is illegitimate. It is what makes the Hessian diagonal and where the fermion threshold is
+  stated; it is a slice, and a slice is not a vacuum.</li>
+<li>That $0.060$ replaces $5.7\times10^{-4}$ everywhere. The two live on different branches, each used for its own
+  purpose, and the article never quotes one where the other belongs.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner That Cannot See What Decides Its Question (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In this case the classical limit is asked a question about a loop: does the accidental survive? The split between the fifteen and the trace is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-that-cannot-see-what-decides-its-question-simplified">The Corner That Cannot See What Decides Its Question (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-corner-that-cannot-see-what-decides-its-question.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> In this case the classical limit $h/2\pi\to0$ is asked a question about a loop: does the accidental
+$\mathrm{O}(16)$ survive? The split between the fifteen and the trace is decided by two terms, a logarithm and
+the gauge coefficient $4g_{4}^{2}$. Neither exists at tree. So the corner deletes both routes to the answer and
+leaves only the quartics' tuning surface, which is the weaker route because the gauge piece cannot be tuned away
+without tuning the gauge coupling. A classical reading overestimates how recoverable the symmetry is by exactly
+the gauge sector's contribution.</p>
+<p>$$
+\boxed{\;h/2\pi\to0\ \text{deletes the logarithm and }4g_{4}^{2};\ \text{what remains is the quartic tuning surface, the weaker route.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>what the corner can see</th>
+<th>what it cannot see</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sixteen masses, equal at $\mu_{\Xi}$</td>
+<td>the logarithm $\ln(\mu_{\Xi}/\mu^{2})$</td>
+</tr>
+<tr>
+<td>the quartic tuning surface</td>
+<td>the gauge coefficient $4g_{4}^{2}$</td>
+</tr>
+<tr>
+<td>the ten rows and their potential</td>
+<td>the split those two terms decide</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The limit removes loops, not rows.</strong> The ten-row display, seven vertex types and nine constants all
+   survive. What goes is the running, the one-loop potential, and every term that carries a loop factor.</p>
+</li>
+<li>
+<p><strong>The spectrum is not in doubt.</strong> At tree the sixteen masses are all $\mu_{\Xi}$, and the case never revises
+   that. The corner is right about the object and wrong about its fate.</p>
+</li>
+<li>
+<p><strong>The split has a logarithm in it.</strong> The coefficient is $\frac{\mu_{\Xi}}{32\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)$,
+   and the logarithm is the statement that a subtraction point exists. There is no subtraction at tree.</p>
+</li>
+<li>
+<p><strong>The gauge piece is Casimir-weighted.</strong> The $\mathbf{15}$ carries $C_{2}(\mathbf{15})=4$ and the singlet
+   carries $C_{2}(\mathbf{1})=0$, so the gauge loop shifts the two blocks by $4g_{4}^{2}$ times the parent's
+   coefficient, and does not shift the trace block at all.</p>
+</li>
+<li>
+<p><strong>One route is cheap, two are expensive.</strong> The quartic surface $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$
+   costs one tuning. Closing the gauge piece costs $g_{4}=0$, which changes the model.</p>
+</li>
+<li>
+<p><strong>The corner sees only the cheap route.</strong> Its verdict, "recoverable by one tuning", is a statement about a
+   slice and not about the model.</p>
+</li>
+<li>
+<p><strong>The overestimate is a counted object.</strong> It is the gauge sector's contribution to the split, plus the
+   logarithm that lets the quartic piece exist. It is not an error of arithmetic.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the tree's $\mathrm{O}(16)$ is or is not exact. <em>Origin of the Model</em> already prints
+  that, together with the nuance that the degeneracy is a statement about one point and not a symmetry of the
+  model. This article is about which terms the limit removes.</li>
+<li>It is not claimed that the quartic surface is wrong. It is the correct condition for the scalar piece; it is
+  simply not the whole condition.</li>
+<li>It is not claimed that the gauge piece resists tuning in general. That sentence belongs to <em>The One-Loop
+  Coefficient</em>; here the subject is the size of the corner's blind spot.</li>
+<li>No value is given for the quartics, for $g_{4}$ beyond $4g_{4}^{2}$, or for the split.</li>
+<li>It is not claimed that the classical corner is empty. It states the tree spectrum correctly and prints the
+  quartic surface correctly; it only cannot answer the question the case asks.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

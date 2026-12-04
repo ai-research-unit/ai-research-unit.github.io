@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Length That Exists Only Because of the Loop (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The short-wavelength corner&#x27;s parameter is with, and the numerator needs a mass. At tree level all sixteen scalars have, so the numerator exists…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-length-that-exists-only-because-of-the-loop-simplified">The Length That Exists Only Because of the Loop (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-length-that-exists-only-because-of-the-loop.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The short-wavelength corner's parameter is $\varepsilon=\bar\lambda_{C}/\lambda$ with
+$\bar\lambda_{C}=\hbar/2\pi mc$, and the numerator needs a mass. At tree level all sixteen scalars have $m=0$, so the
+numerator exists for none of them and $\varepsilon$ is undefined rather than small. At the one-loop minimum the masses
+are generated and $\varepsilon$ exists — but its numerator is then the output of the calculation $\varepsilon$ is
+meant to organise. And since a massless mode has no rest frame, the identity $\varepsilon=1/(\gamma\beta)$ is
+undefined at tree level on all sixteen.</p>
+<p>$$
+\boxed{\;\bar\lambda_{C}=\frac{\hbar}{2\pi mc}\ \text{needs an } m;\ \text{at tree level all sixteen have } m=0,\ \text{so } \varepsilon \text{ has no numerator — and at the minimum the numerator is itself the loop's output.}\;}
+$$</p>
+<p>A ratio of two lengths, in which the theory's length is a one-loop output: that is the whole difficulty. The corner
+remains available exactly where the loop has been done, and unavailable exactly where the loop is the thing one is
+trying to do.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The parameter is a mass ratio in disguise.</strong> $\varepsilon=\hbar/2\pi mc\lambda$: the probe's length $\lambda$
+   always exists, and the theory's length $\bar\lambda_{C}$ is the one the corner is about.</p>
+</li>
+<li>
+<p><strong>"No Compton wavelength" is not "an infinite one".</strong> With $m=0$ the expression has no value. An infinite
+   $\bar\lambda_{C}$ would license "$\varepsilon$ is very small at every $\lambda$"; the truth is that it is not a
+   number.</p>
+</li>
+<li>
+<p><strong>Sixteen of sixteen, with no exception.</strong> Unlike the massless-traceless sibling, where the trace kept $4\mu_{s}$,
+   the second deletion removes the last component that had a Compton wavelength.</p>
+</li>
+<li>
+<p><strong>At the minimum the numerator is a loop output.</strong> The masses are eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at
+   $\phi_{*}\hat U_{*}$, so $\varepsilon$ exists only after the loop has been computed — the corner consumes the
+   answer instead of organising the calculation.</p>
+</li>
+<li>
+<p><strong>The ordering statement.</strong> A small parameter can be used after the dynamics are solved, but it cannot be used to
+   justify neglecting the terms that produced it.</p>
+</li>
+<li>
+<p><strong>The boost identity fails kinematically.</strong> $\gamma$ and $\beta$ need a frame in which the mode is at rest; a
+   massless mode moves at $c$ in every frame, so $1/(\gamma\beta)$ has no referent on any of the sixteen.</p>
+</li>
+<li>
+<p><strong>In the broken phase the corner works.</strong> With masses generated, $\varepsilon$ is a number per mode and the
+   ordinary expansion applies — the numerator is simply one the corner did not supply.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the corner is destroyed in the broken phase. It works there, on a numerator that came from
+  the Hessian of $V_{\mathrm{eff}}$.</li>
+<li>It is not claimed that the theory has no short-distance structure. It has a running, a one-loop logarithm and a
+  subtraction point.</li>
+<li>It is not claimed that $\varepsilon=\infty$ at tree level. The expression is undefined, which is a different
+  statement and a stronger one.</li>
+<li>It is not claimed that applying the corner in the broken phase is wrong. It is only that the mass it neglects is
+  $\phi_{*}$-sized, and $\phi_{*}$ is the case's only scale.</li>
+<li>It is not claimed that the corner is circular. The mass is computed elsewhere; the point is one of ordering, not of
+  derivation.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Count That Answers to One Row — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent&#x27;s Forty-Six of Sixty-Two counts the real components that are massless: forty-six of sixty-two, with the sixteen scalars massive…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-count-that-answers-to-one-row">The Count That Answers to One Row</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-count-that-answers-to-one-row_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent's <em>Forty-Six of Sixty-Two</em> counts the real components that are massless: forty-six of
+sixty-two, with the sixteen scalars massive and therefore the only components a non-relativistic limit could use.
+This case deletes a scalar mass row. Does the count move?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{still }46\text{ of }62:\ \text{the count answers to }\mu_{\Xi}\text{ alone, so deleting row }5\text{ does not move it.}\;}
+$$</p>
+<p><strong>The claim.</strong> The number does not move: still forty-six of sixty-two. Across four categories the count is
+$46+15\cdot[\mu_{\Xi}=0]$ for the fifteen traceless directions, plus one more when the trace's own mass
+$\mu_{\Xi}+4\mu_{s}$ vanishes too. So the parent has $46$, the massless-traceless case (delete row $4$) has $61$,
+the massless-scalar case (delete both rows) has $62$, and this case (delete row $5$) has $46$. The formula makes
+the parent's forty-six of sixty-two a measurement of one coefficient, $\mu_{\Xi}$, and not of the phase's content.
+The two articles that report the count moving are reporting a change in $\mu_{\Xi}$'s value rather than a change in
+the phase.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{s}=0$ and $\mu_{\Xi}&gt;0$. The case is a value and not a limit, so
+no statement carries a $\mu_{s}$ error bar. The count is exact and depends on no constant's value beyond the
+question of whether a mass vanishes.</p>
+<p><strong>Position.</strong> The count article, on the shelf <em>Neighbouring Objects</em>, in <em>Biquaternion Universe Primordial Model
+Degenerate-Scalar</em>. Its companion is <em>The Corner That Is Exactly One</em>, the other article whose claim is a value
+that does not move, and its parent is the phase's <em>Forty-Six of Sixty-Two</em>.</p>
+<h2 id="the-count-and-its-arithmetic">The Count and Its Arithmetic</h2>
+<p><strong>The content.</strong> Fifteen connections at two polarisations each, eight Weyl fields at two helicities each, and
+sixteen real scalars. The total is $62$ real components, and the count of massless ones in the parent is</p>
+<p>$$
+\underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2}_{\text{Weyl}}=30+16=46.
+$$</p>
+<p><strong>Why the scalars are not in the forty-six.</strong> They are massive at $\mu_{\Xi}$ fifteen times and at
+$\mu_{\Xi}+4\mu_{s}$ once. A massive component has a rest frame and can be slowed, so it is exactly the component
+the non-relativistic corner would need. The parent's refusal is that the other forty-six cannot be slowed.</p>
+<p><strong>Why the connections and Weyl fields are in it.</strong> The connections are massless by gauge invariance, and the Weyl
+fields are massless because the Yukawa mass is proportional to $\Xi$ and the vacuum is $\Xi=0$. Both zeros are
+exact above $M_{\mathrm{VR}}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>states</th>
+<th>mass</th>
+<th>massless states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$15\times2=30$</td>
+<td>$0$</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$8\times2=16$</td>
+<td>$0$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>scalars</td>
+<td>$16$</td>
+<td>$\mu_{\Xi}$ fifteen times, $\mu_{\Xi}+4\mu_{s}$ once</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$62$</td>
+<td>—</td>
+<td>$46$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The table's third row.</strong> It is the only row the case can touch, and this case touches it by deleting a mass
+coefficient rather than by removing a species.</p>
+<h2 id="four-categories-one-formula">Four Categories, One Formula</h2>
+<p><strong>The formula.</strong> Let $[\mu_{\Xi}=0]$ be one when the coefficient vanishes and zero otherwise. Then the massless
+count is</p>
+<p>$$
+46+15\cdot[\mu_{\Xi}=0]+\bigl[\mu_{\Xi}=0\ \text{and}\ \mu_{s}=0\bigr],
+$$</p>
+<p>where the first bracket counts the fifteen traceless directions and the second counts the trace. The trace's mass
+is $\mu_{\Xi}+4\mu_{s}$, so it vanishes only when both coefficients do.</p>
+<p><strong>The four evaluations.</strong> The formula reproduces every category of the set with a single deletion pattern. The
+parent has neither coefficient zero, the massless-traceless case has $\mu_{\Xi}=0$ and keeps $\mu_{s}$, the
+massless-scalar case has both zero, and this case has $\mu_{s}=0$ and keeps $\mu_{\Xi}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>deleted row</th>
+<th>$\mu_{\Xi}$</th>
+<th>$\mu_{s}$</th>
+<th>massless count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>none</td>
+<td>nonzero</td>
+<td>nonzero</td>
+<td>$46$</td>
+</tr>
+<tr>
+<td>massless-traceless</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>nonzero</td>
+<td>$46+15=61$</td>
+</tr>
+<tr>
+<td>massless-scalar</td>
+<td>$4$ and $5$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$46+15+1=62$</td>
+</tr>
+<tr>
+<td>this case</td>
+<td>$5$</td>
+<td>nonzero</td>
+<td>$0$</td>
+<td>$46$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table shows.</strong> The count moves when $\mu_{\Xi}$ vanishes and does not move when only $\mu_{s}$ vanishes.
+Row $5$ is invisible to the count, and row $4$ is the row the count answers to. The title's "one row" is row $4$.</p>
+<p><strong>Why fifteen and not sixteen.</strong> The fifteen traceless directions all weigh $\mu_{\Xi}$, so they vanish together.
+The trace weighs $\mu_{\Xi}+4\mu_{s}$, which is a different combination and vanishes on a different condition. That
+is why the formula has two brackets and not one.</p>
+<h2 id="why-deleting-row-5-does-not-move-it">Why Deleting Row 5 Does Not Move It</h2>
+<p><strong>What row $5$ does.</strong> It gives the trace its share of the mass, $4\mu_{s}$, on top of $\mu_{\Xi}$. Deleting it
+moves the trace's mass from $\mu_{\Xi}+4\mu_{s}$ down to $\mu_{\Xi}$.</p>
+<p><strong>Why a mass's size is irrelevant.</strong> The count asks whether a component is massless, not how heavy it is. A trace
+at $\mu_{\Xi}+4\mu_{s}$ and a trace at $\mu_{\Xi}$ are both massive, so both are outside the forty-six. The
+deletion changes a number the count does not read.</p>
+<p><strong>What would move it.</strong> Setting $\mu_{\Xi}$ to zero would make the fifteen massless and move the count to $61$.
+Setting $\mu_{\Xi}$ and $\mu_{s}$ both to zero would make all sixteen massless and move it to $62$. Deleting row
+$5$ alone does neither.</p>
+<p><strong>The structural statement.</strong> The count is a function of which masses vanish, and a mass vanishes when its
+coefficient combination vanishes. Row $5$ enters only the trace's combination; row $4$ enters all sixteen. So the
+count answers to row $4$ and is blind to row $5$.</p>
+<h2 id="what-the-count-measures">What the Count Measures</h2>
+<p><strong>A coefficient, not the content.</strong> The parent's forty-six of sixty-two looks like a statement about the phase's
+content: so many connections, so many Weyl fields, so many scalars. The formula shows it is also a statement about
+one coefficient's value. Change $\mu_{\Xi}$ and the same content gives a different count.</p>
+<p><strong>Why that matters.</strong> A reader who takes the count as a content meter will think the massless-traceless case has
+different content from this one. It does not: the two cases have the same fields, the same representations and the
+same number of rows deleted. They differ in which coefficient vanished, and the count follows the coefficient.</p>
+<p><strong>What the count is good for.</strong> It is exact, checkable and independent of the size of any mass. It is the right
+instrument for the non-relativistic refusal, which needs to know how many components have no rest frame. It is the
+wrong instrument for comparing the phase's content across categories.</p>
+<p><strong>The one-row summary.</strong> The count answers to row $4$. Row $5$ can be deleted, restored, made large or made small,
+and the count does not move.</p>
+<p><strong>The two movements.</strong> <em>Sixty-One of Sixty-Two</em> and <em>Sixty-Two of Sixty-Two</em> report the count rising from the
+parent's forty-six. Both are correct, and both movements come from setting $\mu_{\Xi}$ to zero: one deletes row
+$4$, the other deletes rows $4$ and $5$.</p>
+<p><strong>What the movements are.</strong> They are changes in a coefficient's value, not changes in the phase's content. The
+fields are the same in all four categories; what differs is whether a mass term is present. So the two articles
+are reporting the value of $\mu_{\Xi}$, read through the count.</p>
+<p><strong>Why this is the stronger statement.</strong> An article that reports the count moving says "this case is different".
+An article that reports the formula says <em>how</em> the cases differ: by one coefficient, in one row, with a factor of
+fifteen attached. The formula covers all four categories and predicts the two movements without being told them.</p>
+<p><strong>What the two articles still own.</strong> They own the refusal's consequences in their own categories: the
+non-relativistic corner's status at $61$ and at $62$. This article does not re-derive those; it states the count
+they share.</p>
+<h2 id="what-the-count-does-not-do">What the Count Does Not Do</h2>
+<p><strong>It does not weaken the parent's refusals.</strong> The parent's <em>Forty-Six of Sixty-Two</em> refuses the non-relativistic
+corner on three grounds: the connections cannot be given a mass by gauge invariance, the Weyl fields are massless
+at $\Xi=0$, and the sixteen's mass is bounded above by the scale the temperature is bounded below by. All three are
+untouched here, because the count is untouched. The sixteen are still massive, so they are still the only
+candidates, and the temperature inequality is the parent's.</p>
+<p><strong>It is not a null result.</strong> The number does not move, and the claim is not "nothing happens". The claim is the
+formula: the count is $46$ plus fifteen times an indicator plus the trace's indicator. That formula is a statement
+about all four categories, and it is checkable in each.</p>
+<p><strong>It does not say row $5$ is unphysical.</strong> Row $5$ is a real term of the potential, and its deletion changes the
+spectrum, the split and the thermodynamics. It changes none of those things in the massless count, which reads
+only whether a mass vanishes.</p>
+<p><strong>What the article is for.</strong> It is the category's check that a visible change in the spectrum need not be a change
+in the count. The sixteen masses moved from two values to one, and the count of massless components did not move
+at all. Both statements are true, and the formula is what reconciles them.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that the count is unchanged and that it answers to $\mu_{\Xi}$ alone. This article
+writes the formula with both brackets, evaluates it across the four categories in one table, and states why row
+$5$ is invisible: the count reads whether a mass vanishes, not how large it is. It also states what the two
+count-moving articles are reporting, so that the formula and their movements are seen to be one statement rather
+than three.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$46$</td>
+<td>$15\times2$ connections plus $8\times2$ Weyl states</td>
+</tr>
+<tr>
+<td>$62$</td>
+<td>the total real components</td>
+</tr>
+<tr>
+<td>$[\mu_{\Xi}=0]$</td>
+<td>the indicator of a vanishing coefficient</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the surviving scalar mass, row $4$</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the deleted trace mass, row $5$</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+<td>the trace's mass, which vanishes only when both coefficients do</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html">Forty-Six of Sixty-Two</a>. The parent's count and its three refusals.</li>
+<li><a href="sixty-one-of-sixty-two.html">Sixty-One of Sixty-Two</a>. The massless-traceless case, where the count moves by fifteen.</li>
+<li><a href="sixty-two-of-sixty-two.html">Sixty-Two of Sixty-Two</a>. The massless-scalar case, where all sixteen scalars are massless.</li>
+<li><a href="origin-of-the-model-the-degenerate-scalar-value.html">Origin of the Model: The Degenerate-Scalar Value</a>. The deletion, the counts and the sixteen at $\mu_{\Xi}$.</li>
+<li><a href="the-neighbouring-objects-of-the-degenerate-scalar-case.html">The Neighbouring Objects of the Degenerate-Scalar Case</a>. The neighbours with their separating numbers.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

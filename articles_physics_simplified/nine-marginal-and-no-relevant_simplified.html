@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nine Marginal and No Relevant (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Rows and of the display are the only rows of operator dimension two, and each carries a coefficient of dimension two — a mass. Deleting both takes…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="nine-marginal-and-no-relevant-simplified">Nine Marginal and No Relevant (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/nine-marginal-and-no-relevant.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> Rows $4$ and $5$ of the display are the only rows of operator dimension two, and each carries a
+coefficient of dimension two — a mass. Deleting both takes the parent's "nine marginal and two relevant" to nine
+marginal and <strong>no</strong> relevant: eleven rows to nine, ten constants to eight. The cut's second reading,
+$d_{\mathrm{op}}+d_{\mathrm{coeff}}\le4$ with $d_{\mathrm{coeff}}\ge0$, says that no coefficient has negative mass
+dimension; with every coefficient dimensionless that is exactly the classical dilatation. The ceiling is not lowered.
+What empties is the set of relevant parameters.</p>
+<p>$$
+\boxed{\;\underbrace{11}_{\text{rows}}\to\underbrace{9}_{\text{rows}},\qquad \underbrace{9+2}_{\text{marginal}+\text{relevant}}\to\underbrace{9+0}_{\text{marginal}+\text{relevant}},\qquad \text{and the cut's second reading is the classical dilatation.}\;}
+$$</p>
+<p>The count is not a remark about a list. It is the case's classical theory stated in the vocabulary of dimensions:
+nine rows, every coefficient a pure number, and therefore no unit of mass anywhere in the action. Everything else in
+the case follows from that sentence, which is why this corner deserves its own article rather than a table row.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The coefficient's dimension is the axis.</strong> All eleven rows have $d_{\mathrm{op}}\le4$; what separates
+   $\operatorname{tr}\Xi^{2}$ from $\operatorname{tr}\Xi^{4}$ is a mass coefficient against a pure number.</p>
+</li>
+<li>
+<p><strong>Both mass rows go, and only they.</strong> $\mu_{\Xi}$ owns row $4$ and $\mu_{s}$ owns row $5$, so the two relevant
+   parameters leave together. The sibling case deleted one and kept one; this case has nothing left.</p>
+</li>
+<li>
+<p><strong>The counts fall in step.</strong> Rows $11\to9$, constants $10\to8$, relevant $2\to0$, blocks $4\to3$, and the five
+   doubling numbers untouched. The row ledger and the constant ledger are one statement.</p>
+</li>
+<li>
+<p><strong>The cut has two readings.</strong> $d_{\mathrm{op}}\le4$ is the ceiling and is the parent's; $d_{\mathrm{op}}+d_{\mathrm{coeff}}\le4$
+   with $d_{\mathrm{coeff}}\ge0$ says no coefficient has negative mass dimension. The case leaves the first where it
+   was and empties the second's relevant set.</p>
+</li>
+<li>
+<p><strong>The second reading is the dilatation.</strong> A marginal row is scale-invariant at tree level; if every row is
+   marginal the action is scale-invariant, because the action is a sum of rows. So the two sentences are one fact,
+   stated in two languages, and not two facts that happen to agree.</p>
+</li>
+<li>
+<p><strong>The audit is exact, not incidental.</strong> A dimension-two coefficient <em>is</em> a mass, so deleting it must remove a
+   relevant parameter. There is no way to delete both masses and keep one relevant row.</p>
+</li>
+<li>
+<p><strong>The corner's sentence.</strong> "Nine marginal and no relevant" is the statement that the classical theory has no
+   dimensionful coupling, said in the cut's vocabulary — and it is why every scale in the case must be generated.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the operator set is smaller than the parent's by a meaningful margin. Nine rows, and the cut's
+  ceiling is where it was.</li>
+<li>It is not claimed that the case removes a vertex type. The deletion is in the two-point sector, which is not one of
+  the seven types.</li>
+<li>It is not claimed that the dilatation is the conformal group. No special conformal current is constructed or used.</li>
+<li>It is not claimed that the count is an accident of which row was chosen. Either mass row would give the same
+  arithmetic with the labels exchanged, and both go here.</li>
+<li>It is not claimed that any coupling's value is known. The article counts dimensions and computes no coefficient.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

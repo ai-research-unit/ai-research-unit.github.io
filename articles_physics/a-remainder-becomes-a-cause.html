@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Remainder Becomes a Cause — Biquaternion Universe</title>
+  <meta name="description" content="The question. The number at and at is the corpus&#x27;s most quoted remainder. What does it measure in a case whose classical theory contains no condensate at…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-remainder-becomes-a-cause">A Remainder Becomes a Cause</h1>
+<p>----&gt; <a href="../articles_physics_simplified/a-remainder-becomes-a-cause_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The number $\alpha_{4}/\pi=1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$ is the corpus's most quoted
+remainder. What does it measure in a case whose classical theory contains no condensate at all?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{elsewhere } \frac{\alpha_{4}}{\pi} \text{ is the remainder on a classical result; here it is the magnitude of the effect that produces the result. The number is identical.}\;}
+$$</p>
+<p><strong>The claim.</strong> The number is built from $b_{0}=34/3$ and a representation count,
+$\tfrac{11}{3}C_{A}-\tfrac43T_{R}N_{f}-\tfrac16T_{S}n_{s}$, and it does not change when the case changes. What changes
+is the object it measures. In four categories of the corpus the classical limit holds a condensate, so
+$\alpha_{4}/\pi$ is the size of the first term the loop adds to a classical answer: a remainder. In this case the
+classical limit holds no condensate, so the same number is the size of the loop effect that produces the answer: a
+cause. Reading it as a correction here reverses the relation between the classical theory and the loop.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$. The number is quoted with the parent's inputs and the
+parent's running, and this article changes neither. It does not compute the two-loop remainder and does not claim a
+value for any coupling but $\alpha_{4}$.</p>
+<p><strong>Position.</strong> Third article of the classical corner, on the shelf <em>The One-Loop Coefficient</em>, in <em>Biquaternion
+Universe Primordial Model Massless-Traceless</em>. It is the partner of <a href="the-error-bar-is-the-loops-not-the-deletions.html">The Error Bar Is the Loop's, Not the
+Deletion's</a>, which says <em>whose</em> error bar the number is, and of
+<a href="the-classical-limit-keeps-the-spectrum-and-loses-the-condensate.html">The Classical Limit Keeps the Spectrum and Loses the Condensate</a>,
+which establishes that there is no classical condensate to correct.</p>
+<h2 id="the-number-and-where-it-comes-from">The Number and Where It Comes From</h2>
+<p><strong>The running.</strong> The coupling runs with $b_{0}=34/3$, and the coefficient is the representation count</p>
+<p>$$
+b_{0}=\frac{11}{3}C_{A}-\frac43T_{R}N_{f}-\frac16T_{S}n_{s},
+$$</p>
+<p>evaluated on the case's content: the adjoint connections, four Dirac fields from the eight Weyl, and the scalar
+multiplicity. The sign is positive, so $1/\alpha_{4}$ climbs with the energy and the remainder falls.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>scale</th>
+<th>$1/\alpha_{4}$</th>
+<th>$\alpha_{4}$</th>
+<th>$\alpha_{4}/\pi$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_{X}=2.33\times10^{5}\ \mathrm{GeV}$</td>
+<td>$17.2$</td>
+<td>$0.0581$</td>
+<td>$1.85\%$</td>
+</tr>
+<tr>
+<td>$M_{P}=1.22\times10^{19}\ \mathrm{GeV}$</td>
+<td>$74.2$</td>
+<td>$0.0135$</td>
+<td>$0.43\%$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two per cent and half a per cent.</strong> The two figures are the same quantity evaluated at two ends of one run. They
+are not a range and not an uncertainty; they are the size of the loop term at two energies, and they fall because
+$b_{0}$ is positive. A reader who quotes "between $0.4\%$ and $2\%$" has mistaken a function of the energy for a band.</p>
+<p><strong>Why the number is the same in every category.</strong> $b_{0}$ counts representations, and the case's deletion removes a
+mass row and not a field. Fifteen connections stay, eight Weyl fields stay, sixteen scalars stay. So the coefficient
+of the running is the parent's, and $\alpha_{4}$ at every scale is the parent's. This is the one corner of the case's
+nine whose number the deletion cannot reach, because the number is built from $g_{4}$ alone.</p>
+<h2 id="the-role-it-plays-elsewhere">The Role It Plays Elsewhere</h2>
+<p><strong>The classical answer contains the condensate.</strong> In four categories of the corpus the tree potential has a nonzero
+minimum at generic quartics, so the classical theory already has an amplitude, a direction and a scale. The loop then
+corrects them: it shifts the minimum, changes the depth, and adds a logarithm where the tree had a power. The first
+term of that correction is of order $\alpha_{4}/\pi$, and the number is therefore the distance between the classical
+answer and the better one.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>the classical result</th>
+<th>what $\alpha_{4}/\pi$ measures</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a case with a tree condensate</td>
+<td>amplitude, direction, scale</td>
+<td>the distance to the loop's answer</td>
+</tr>
+<tr>
+<td>the primordial phase</td>
+<td>a tree vacuum with a scale</td>
+<td>the phase's only genuine error bar</td>
+</tr>
+<tr>
+<td>this case, $\mu_{\Xi}=0$</td>
+<td>$\Xi=0$, no amplitude, no direction</td>
+<td>the size of the cause</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The word "remainder" carries the assumption.</strong> A remainder is what is left when the leading term is right. Calling
+$\alpha_{4}/\pi$ a remainder is a claim that the classical calculation is the leading term — true wherever the tree
+potential has a minimum away from the origin, and false here.</p>
+<p><strong>The parent's sentence.</strong> The parent note calls the number "the phase's only genuine error bar". That sentence is
+correct about the phase, and its correctness depends on the phase's classical vacuum having a scale. Remove the
+scale, as this case does, and the sentence's subject disappears while its number remains.</p>
+<h2 id="the-role-it-plays-here">The Role It Plays Here</h2>
+<p><strong>The classical answer is empty.</strong> At $\mu_{\Xi}=0$ the tree potential is $\phi^{4}f(\hat U)$; its only zero inside
+the cone is $\phi=0$; the amplitude is undetermined because $\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(\hat U)$
+vanishes identically on the zero set. There is no classical amplitude for a loop to correct. The one-loop potential
+supplies the amplitude, $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$, and the direction, by maximising
+$Ae^{-2(f+B)/A}$.</p>
+<p><strong>So the same number measures the cause.</strong> The exponent is a ratio of the quartic shape to the one-loop coefficient,
+and $A$ is of order $\alpha_{4}$-sized couplings over $16\pi^{2}$. The loop term is not a small addition to a
+classical condensate; it is the entire mechanism by which a condensate exists. The magnitude of the mechanism is the
+magnitude of the loop term — $1.85\%$ at $M_{X}$ — and that is what the number now measures.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the same number, two roles</th>
+<th>what it is compared with</th>
+<th>what a reader should conclude</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a remainder</td>
+<td>a classical result that already answers the question</td>
+<td>the loop moves the answer by $1.85\%$</td>
+</tr>
+<tr>
+<td>a cause</td>
+<td>a classical result with no answer at all</td>
+<td>the physics that produces the answer is $1.85\%$-sized</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>An analogy that fixes the direction.</strong> A remainder is the interest on a principal; a cause is the principal. In the
+first four categories the loop pays interest on a classical sum. Here there is no sum, and the loop is what the sum
+is made of. The arithmetic is identical because it is the same coefficient; the accounting is not.</p>
+<h2 id="what-does-not-change">What Does Not Change</h2>
+<p><strong>The number.</strong> $b_{0}=34/3$, $1/\alpha_{4}$ from $17.2$ to $74.2$, $1.85\%$ at $M_{X}$ and $0.43\%$ at $M_{P}$. None
+of these moves. The case does not adjust the coupling, does not renormalise the count, and does not quote a different
+scale.</p>
+<p><strong>The formula.</strong> $\alpha_{4}=g_{4}^{2}/4\pi$, with $g_{4}$ matched from below at $M_{X}$ and run upward with the
+positive beta function. The matching hypothesis is the parent's and is not weakened by the deletion.</p>
+<p><strong>The direction of the fall.</strong> Because $b_{0}&gt;0$ the remainder falls as the energy rises, which is the opposite
+direction from a broken phase's classical corner. That fact is structural and survives the change of role.</p>
+<p><strong>What does change.</strong> Only the object. The number is an error on the tree amplitude in one frame and the size of the
+tree amplitude's absence in the other. The guard is worth stating in as many words: <strong>no figure in this article is
+new.</strong> A reader who takes the article as evidence that the case computes a different $\alpha_{4}$ has misread it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>in the four categories</th>
+<th>here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_{0}$</td>
+<td>$34/3$</td>
+<td>$34/3$</td>
+</tr>
+<tr>
+<td>$\alpha_{4}/\pi$ at $M_{X}$</td>
+<td>$1.85\%$</td>
+<td>$1.85\%$</td>
+</tr>
+<tr>
+<td>the object it is an error on</td>
+<td>a tree condensate</td>
+<td>a loop condensate</td>
+</tr>
+<tr>
+<td>the direction of the comparison</td>
+<td>loop against tree</td>
+<td>loop against nothing</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="two-kinds-of-audit">Two Kinds of Audit</h2>
+<p><strong>A remainder is audited with a ratio.</strong> The question is whether the dropped term is smaller than the kept one, and
+the answer is a number the scheme and the scale can move. An audit of this kind asks: how big is the second term
+relative to the first, and does the series look convergent? It can be answered without knowing what the first term
+means.</p>
+<p><strong>A cause is audited against an absence.</strong> The question is whether the mechanism has the right size to produce the
+whole effect, and the answer is a comparison with zero. An audit of this kind asks: is the loop term large enough to
+do the job alone, and does anything else contribute at the same order? It cannot be answered by a convergence ratio,
+because there is no series to converge: the classical term is zero and the loop term is the leading term.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the audit</th>
+<th>what it asks</th>
+<th>what it needs</th>
+<th>what it cannot conclude</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>of a remainder</td>
+<td>is the second term smaller?</td>
+<td>a ratio, a scheme, a scale</td>
+<td>whether the first term is the whole story</td>
+</tr>
+<tr>
+<td>of a cause</td>
+<td>is the mechanism big enough?</td>
+<td>the exponent, the coefficient's size</td>
+<td>whether a second mechanism adds</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the case needs the second audit.</strong> The condensate is $\mu\exp(-(f+B)/(2A)-\tfrac14)$, and the exponent is a
+ratio of a quartic shape to a one-loop coefficient. Nothing in that expression is a small correction to a classical
+value; the exponential <em>is</em> the answer, and its size is set by $A$. So the audit is of the second kind, and its
+verdict is that the mechanism is $1.85\%$-sized at $M_{X}$ and that this is the whole of the effect at one loop.</p>
+<p><strong>Why the second audit is harder to state.</strong> A remainder's audit is quantitative by construction: the ratio is the
+number. A cause's audit has to say what "big enough" means, and the only honest answer is a comparison with the
+other contributions at the same order — here, none, because the classical term is zero and the two-loop term is
+uncomputed. That is why the article prints both roles rather than one audit's verdict: the verdict is a comparison,
+and the comparison's second term is missing by declaration.</p>
+<p><strong>What the two audits share.</strong> One number. That is the whole of the article's difficulty and its whole point: the
+same $1.85\%$ answers "is the correction small?" and "is the mechanism the right size?", and the two answers are not
+the same sentence.</p>
+<h2 id="the-reading-error">The Reading Error</h2>
+<p><strong>The tempting sentence.</strong> "The classical limit of the case is accurate to two per cent." It is wrong, and its
+wrongness is not arithmetic. The classical limit of the case has no condensate; a two-per-cent-accurate statement of
+"no condensate" is not a statement about the case's answer, because the answer is not a small perturbation of zero.</p>
+<p><strong>The correct sentence.</strong> "The loop term that produces the case's condensate is two per cent of the couplings' scale."
+That is what the number says, and it says it without comparing the loop to a classical value that does not exist.</p>
+<p><strong>Why the error is easy.</strong> The corpus quotes the same two figures in the parent, where the sentence is true, and a
+reader who carries the sentence across the deletion carries an assumption with it. The assumption is that the
+classical theory has a scale. In this case the only classical scale is $\mu$, which is an input, and the output
+scale is entirely the loop's.</p>
+<p><strong>What the error costs.</strong> It makes the case look like a small correction to a model that already works, and it hides
+the thing worth noticing: that a two-per-cent effect can be the whole of a mechanism. The case is a demonstration
+that a loop term small in coupling can be large in consequence, and the demonstration is lost if the term is read as
+a remainder.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that $\alpha_{4}/\pi$ changes role in this case and forbids the claim that the number
+changes. This article makes the two roles comparable in one table, states what "remainder" assumes about the
+classical theory, and gives the reading error and its correction. It adds the observation that the corpus's most
+quoted number is a function of the energy and not a band, and it keeps the arithmetic of $b_{0}$ in view so that the
+identity of the two roles can be checked rather than asserted.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\alpha_{4}$</td>
+<td>$g_{4}^{2}/4\pi$, $0.0581$ at $M_{X}$</td>
+</tr>
+<tr>
+<td>$b_{0}$</td>
+<td>the one-loop coefficient, $34/3$</td>
+</tr>
+<tr>
+<td>$C_{A}$, $T_{R}$, $T_{S}$</td>
+<td>the adjoint, fermion and scalar representation data</td>
+</tr>
+<tr>
+<td>$N_{f}$, $n_{s}$</td>
+<td>four Dirac fields; the scalar multiplicity</td>
+</tr>
+<tr>
+<td>$A$, $B$, $f$</td>
+<td>the one-loop coefficient, finite part and quartic shape</td>
+</tr>
+<tr>
+<td>$\phi_{*}$</td>
+<td>$\mu\exp(-(f+B)/(2A)-\tfrac14)$, the loop-selected amplitude</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-classical-limit-keeps-the-spectrum-and-loses-the-condensate.html">The Classical Limit Keeps the Spectrum and Loses the Condensate</a>. The classical theory has a vacuum and no condensate.</li>
+<li><a href="the-error-bar-is-the-loops-not-the-deletions.html">The Error Bar Is the Loop's, Not the Deletion's</a>. Whose error bar this number is.</li>
+<li><a href="the-one-loop-coefficient-of-the-massless-traceless-case.html">The One-Loop Coefficient of the Massless-Traceless Case</a>. $A(\hat U)$ and the three computations it is confused with.</li>
+<li><a href="the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case</a>. The exponent that the number now measures.</li>
+<li><a href="the-one-error-bar-the-phase-cannot-own.html">The One Error Bar the Phase Cannot Own</a>. The parent's reading of the same figure.</li>
+<li><a href="what-the-coefficient-is-for-in-the-massless-traceless-case.html">What the Coefficient Is For in the Massless-Traceless Case</a>. The running and the transmutation.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

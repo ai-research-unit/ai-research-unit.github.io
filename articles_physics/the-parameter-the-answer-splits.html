@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Parameter the Answer Splits — Biquaternion Universe</title>
+  <meta name="description" content="The question. The homogeneous corner is: derivatives small against the mass, so that a mode&#x27;s variation is slow compared with its own Compton scale. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-parameter-the-answer-splits">The Parameter the Answer Splits</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-parameter-the-answer-splits_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The homogeneous corner is $\partial^{2}/m^{2}\to0$: derivatives small against the mass, so that
+a mode's variation is slow compared with its own Compton scale. The parameter needs a mass in its denominator.
+What is that parameter in a case whose masses are degenerate at tree and split at one loop?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\partial^{2}/m^{2}\ \text{is one number at tree and two at one loop, differing by exactly the split the case computes: }B/\mu_{\Xi}\sim10^{-3}.}
+$$</p>
+<p><strong>The claim.</strong> At tree all sixteen components have the mass $\mu_{\Xi}$, so the corner's parameter is one number
+and the corner is healthy. It is the first category of the set in which the parameter is a single number. At one
+loop the masses split: fifteen at one value and one at another, differing by the split the case computes. So
+$\partial^{2}/m^{2}$ is one number at the level where the case knows nothing and two numbers at the level where
+it knows everything, and the two differ by exactly the case's answer. The corner's own parameter is split by the
+object the corner is used to organise.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{s}=0$ and $\mu_{\Xi}&gt;0$. The case is a value and not a limit, so
+no statement carries a $\mu_{s}$ error bar. The one-loop masses are the diagonal entries of the mass matrix at
+$\Xi=0$; the pole-mass question is the effective-theory article's open check and is not settled here.</p>
+<p><strong>Position.</strong> The homogeneous article, on the shelf <em>The Effective Theory</em>, in <em>Biquaternion Universe Primordial
+Model Degenerate-Scalar</em>. Its companion is <em>The Corner That Cannot See What Decides Its Question</em>, the other
+article on this shelf, and its source is <em>The Effective Theory of the Degenerate-Scalar Case</em>, which computes the
+split.</p>
+<h2 id="the-parameter-and-the-mass-it-needs">The Parameter and the Mass It Needs</h2>
+<p><strong>What the parameter is.</strong> The corner expands a mode in derivatives over its mass: $\partial^{2}/m^{2}$ small
+means the mode varies slowly on the scale $1/m$. The expansion is the derivative expansion, and it is what lets a
+local effective action organise a mode's dynamics.</p>
+<p><strong>Why it needs a mass.</strong> Without a mass there is no scale for the derivatives to be small against. A massless mode
+has $\partial^{2}/m^{2}$ undefined, not infinite and not zero: the denominator is absent, so the ratio is not a
+number. That is why the corner is unavailable in the two massless cases of the set.</p>
+<p><strong>Why degenerate masses make it one number.</strong> If all sixteen modes have the same $m$, the parameter has one value
+for the whole scalar sector. A reader quoting "the corner's parameter" quotes a number, and it is the same number
+for fifteen directions and for the trace.</p>
+<p><strong>Why split masses make it two.</strong> If the fifteen and the trace have different masses, the parameter takes one
+value on the fifteen and another on the trace. The corner is then two corners, one per block, and a reader who
+quotes one number must say which block they mean.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>level</th>
+<th>scalar masses at $\Xi=0$</th>
+<th>number of values of $\partial^{2}/m^{2}$</th>
+<th>is the corner healthy?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the massless cases</td>
+<td>$0$</td>
+<td>undefined</td>
+<td>no</td>
+</tr>
+<tr>
+<td>this case at tree</td>
+<td>$\mu_{\Xi}$ sixteen times</td>
+<td>one</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the parent at tree</td>
+<td>$\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$</td>
+<td>two</td>
+<td>yes, two corners</td>
+</tr>
+<tr>
+<td>this case at one loop</td>
+<td>two block values</td>
+<td>two</td>
+<td>yes, two corners</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The table's second row.</strong> It is the case's tree statement and the corner's healthiest moment: one mass, one
+parameter, no ambiguity.</p>
+<h2 id="one-number-at-tree">One Number at Tree</h2>
+<p><strong>The tree mass matrix.</strong> The quadratic form is $\mu_{\Xi}\operatorname{tr}\Xi^{2}$, a multiple of the identity on
+the sixteen. Every component has $m^{2}=\mu_{\Xi}$, so the parameter is</p>
+<p>$$
+\frac{\partial^{2}}{\mu_{\Xi}}
+$$</p>
+<p>with no block index. The corner is healthy because the denominator is nonzero and the same everywhere.</p>
+<p><strong>What "healthy" means here.</strong> It means the expansion exists and its small parameter is a genuine small number,
+not a zero and not a divergence. In the massless-scalar and massless-traceless cases the same corner has no
+denominator for fifteen or sixteen components. Here it has one for all sixteen.</p>
+<p><strong>The first category of the set.</strong> This is the first category in which the parameter is a single number. The
+parent has two, one per block; the massless cases have none for most components. So the corner's health is a
+statement about the case's degeneracy: one mass means one expansion parameter.</p>
+<p><strong>What the tree corner cannot see.</strong> It cannot see the split, because at tree there is none. The corner is healthy
+and uninformative at the same time: it says the expansion exists, and it says the same thing sixteen times.</p>
+<h2 id="two-numbers-at-one-loop">Two Numbers at One Loop</h2>
+<p><strong>The one-loop mass matrix.</strong> The correction is block-diagonal with two values, because $\mathrm{U}(4)$ acts as
+$\mathbf{15}\oplus\mathbf{1}$ and every invariant correction respects that split. The fifteen sit at one value and
+the trace at another, and the difference is the split $B=B_{\lambda}+B_{g}+B_{y}$ the effective-theory article
+computes.</p>
+<p><strong>The two parameters.</strong> The corner now has one parameter on the fifteen and one on the trace:</p>
+<p>$$
+\left(\frac{\partial^{2}}{m^{2}}\right)_{\mathbf{15}}
+=\frac{\partial^{2}}{m_{\mathbf{15}}^{2}},
+\qquad
+\left(\frac{\partial^{2}}{m^{2}}\right)_{\mathbf{1}}
+=\frac{\partial^{2}}{m_{\mathbf{1}}^{2}}.
+$$</p>
+<p><strong>How much they differ.</strong> By the relative split, $B/\mu_{\Xi}$, which is of order $10^{-3}$ at one loop. So the two
+parameters differ in the third decimal, and the corner is still healthy on both blocks.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>multiplicity</th>
+<th>one-loop mass</th>
+<th>the corner's parameter</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen</td>
+<td>$15$</td>
+<td>one block value</td>
+<td>one number</td>
+</tr>
+<tr>
+<td>trace</td>
+<td>$1$</td>
+<td>the other block value</td>
+<td>a second number</td>
+</tr>
+<tr>
+<td>relative difference</td>
+<td>—</td>
+<td>$B/\mu_{\Xi}\sim10^{-3}$</td>
+<td>the case's answer</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The third row.</strong> It is the article's subject. The corner's parameter is split by exactly the quantity the case
+exists to compute, and the split is small.</p>
+<h2 id="which-number-a-reader-means">Which Number a Reader Means</h2>
+<p><strong>The ambiguity.</strong> A sentence like "the homogeneous corner applies at $\partial^{2}/m^{2}\ll1$" is now ambiguous:
+does the reader mean the fifteen's parameter or the trace's? At tree the question does not arise. At one loop it
+does, and the answer changes the numerical bound on $\partial^{2}$ by a part in a thousand.</p>
+<p><strong>Why this is not a breakdown.</strong> A breakdown would be a parameter that is no longer small, or no longer defined.
+Neither happens: both parameters are finite and both are small when the derivatives are small. The corner
+survives; it simply has two versions.</p>
+<p><strong>What a careful sentence looks like.</strong> "The fifteen's parameter is $\partial^{2}/m_{\mathbf{15}}^{2}$ and the
+trace's is $\partial^{2}/m_{\mathbf{1}}^{2}$, and they differ by $B/\mu_{\Xi}$." That sentence is longer than the
+tree one and it is the one the case supports.</p>
+<p><strong>The guard.</strong> It would be wrong to write that the corner breaks down. The relative difference is $10^{-3}$, which
+is small by the corner's own standard. The article's claim is about which of two numbers a reader means, not about
+the validity of the expansion.</p>
+<h2 id="the-corner-split-by-the-object-it-organises">The Corner Split by the Object It Organises</h2>
+<p><strong>The structure.</strong> The homogeneous corner is used to organise the scalar sector's dynamics. The case's answer is a
+split of that sector into two blocks. So the object the corner organises is the object that splits the corner's
+parameter. That is a circle, and it is a benign one: the corner is applied block by block, and each block has its
+own parameter.</p>
+<p><strong>Why it is worth stating.</strong> Most corners' parameters are external to the answer: the strong-coupling parameter is
+a coupling, the low-energy parameter is a cutoff, the short-wavelength parameter is a wavelength. Here the
+parameter is built from the masses, and the masses are what the case computes. So the corner is not merely
+affected by the case's answer; it is indexed by it.</p>
+<p><strong>What follows for the corpus.</strong> A reader comparing this category to the parent should compare two numbers, not
+one. The parent already has two, so the comparison is like for like; the case's tree statement is the degenerate
+limit of that comparison, where the two numbers coincide.</p>
+<p><strong>What does not follow.</strong> Nothing about the size of the split beyond its order. The article does not compute
+$B$, and it does not claim the split's sign. It claims only that the parameter is one number where the case knows
+nothing and two where it knows everything.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records that $\partial^{2}/m^{2}$ is one number at tree and two at loop and that the difference
+is the case's answer. This article turns that into a table indexed by level, states why the corner is healthy at
+tree (a nonzero denominator for all sixteen) and why it is the first category with a single value, and separates
+the two loop-level parameters explicitly. It also states the guard: a relative difference of $10^{-3}$ is a
+statement about quotation, not a failure of the expansion.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\partial^{2}/m^{2}$</td>
+<td>the homogeneous corner's parameter</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the tree mass, sixteen times</td>
+</tr>
+<tr>
+<td>$m_{\mathbf{15}}$, $m_{\mathbf{1}}$</td>
+<td>the one-loop block masses</td>
+</tr>
+<tr>
+<td>$B$</td>
+<td>the one-loop split, $B_{\lambda}+B_{g}+B_{y}$</td>
+</tr>
+<tr>
+<td>$B/\mu_{\Xi}$</td>
+<td>the relative split, of order $10^{-3}$</td>
+</tr>
+<tr>
+<td>$\mathbf{15}\oplus\mathbf{1}$</td>
+<td>the $\mathrm{U}(4)$ block structure</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case</a>. The mass matrix at $\Xi=0$ and the split.</li>
+<li><a href="the-solutions-of-the-degenerate-scalar-case.html">The Solutions of the Degenerate-Scalar Case</a>. The tree spectrum the parameter is built from.</li>
+<li><a href="the-corner-that-cannot-see-what-decides-its-question.html">The Corner That Cannot See What Decides Its Question</a>. The companion article on the other $\mathrm{O}(16)$ corner.</li>
+<li><a href="the-corner-that-prints-one-number-sixteen-times.html">The Corner That Prints One Number Sixteen Times</a>. The corner whose output is a constant rather than a function.</li>
+<li><a href="the-one-loop-coefficient-of-the-degenerate-scalar-case.html">The One-Loop Coefficient of the Degenerate-Scalar Case</a>. The mass sector's mixing and flow.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

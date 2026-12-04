@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sixty-One of Sixty-Two (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The parent counts 46 of 62 real components massless — thirty connection states and sixteen Weyl states — and gives the sixteen scalars a mass so…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="sixty-one-of-sixty-two-simplified">Sixty-One of Sixty-Two (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/sixty-one-of-sixty-two.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The parent counts 46 of 62 real components massless — thirty connection states and sixteen Weyl states — and
+gives the sixteen scalars a mass $\mu_{\Xi}$ so that they can, in principle, be slowed. At $\mu_{\Xi}=0$ the fifteen
+are massless too: $30+16+15=61$, and only the trace at $4\mu_{s}$ is massive. So the parent's three refusals —
+composition, temperature, equation of state — each get stronger rather than weaker, and the one surviving carrier is a
+single Boltzmann-suppressed state that cannot stand in for a population.</p>
+<p>$$
+\boxed{\;61=\underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2}_{\text{Weyl}}+\underbrace{15}_{\text{scalars}}\ \text{ massless of }62,\qquad \text{one massive: the trace at }4\mu_{s}.\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the refusal</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>composition</td>
+<td>$46/62$ massless</td>
+<td>$61/62$ massless</td>
+</tr>
+<tr>
+<td>temperature</td>
+<td>$T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_{\Xi}$, conditional</td>
+<td>$T/\mu_{\Xi}$ undefined</td>
+</tr>
+<tr>
+<td>equation of state</td>
+<td>$w=1/3$, $\tfrac14$ massive</td>
+<td>$w=1/3$, $\tfrac1{62}$ suppressed</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The trace's share.</strong> The thermodynamics article writes the scalar sector as fifteen bosons plus a correction,
+$\rho=\tfrac{\pi^{2}}{2}T^{4}\,[1+\tfrac1{15}\rho_{m}/\rho_{\text{bb}}]$. The trace's share of that sector is one
+part in sixteen while it is relativistic, in the parent and here alike. What differs is the other fifteen: they can be
+slowed in the parent and cannot here, so the one part that could ever be slowed is one part in sixty-two of the
+content.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the trace's share of the scalar sector</td>
+<td>one part in sixteen</td>
+<td>one part in sixteen</td>
+</tr>
+<tr>
+<td>the fifteen can be slowed while in the bath</td>
+<td>yes, below $T\sim\mu_{\Xi}$</td>
+<td>no, at any $T$</td>
+</tr>
+<tr>
+<td>the trace's share of the whole content</td>
+<td>one part in sixty-two</td>
+<td>one part in sixty-two</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the share does not decide.</strong> Whether the trace is in equilibrium, which is a rate question with its own answer.
+A component can be in equilibrium and still hold one part in sixty-two of the energy.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The ledger.</strong> $62=30+16+15+1$: connections at two polarisations, Weyl fields at two helicities, fifteen real
+   scalar components, one trace. The connections are massless by gauge invariance, the Weyl fields by the vanishing
+   Yukawa mass at $\Xi=0$.</p>
+</li>
+<li>
+<p><strong>The deletion moves fifteen states.</strong> $\mu_{\Xi}=0$ sends the fifteen from the massive column to the massless
+   column, so $46\to61$ and the massive remainder is the trace alone.</p>
+</li>
+<li>
+<p><strong>$61\neq g_{*}$.</strong> $g_{*}=30+15+1+\tfrac78\times16=46+14=60$ counts the trace as one bosonic state even when it is
+   suppressed; the massless count omits it. Neither number moves under the deletion.</p>
+</li>
+<li>
+<p><strong>Composition strengthens.</strong> Three quarters of the content massless becomes sixty-one sixty-seconds, and only one
+   of 62 components can be at rest.</p>
+</li>
+<li>
+<p><strong>Temperature strengthens.</strong> The parent's $T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_{\Xi}$ needs $\mu_{\Xi}\neq0$ and a
+   consistency condition. Here $T/\mu_{\Xi}$ is undefined, so the inequality has no subject and the refusal has no
+   condition under which it could fail.</p>
+</li>
+<li>
+<p><strong>The equation of state strengthens.</strong> $w=1/3$ holds with one suppressed massive component instead of a quarter of
+   the content, and $w\to0$ would need a mass no constant in the case can give the fifteen.</p>
+</li>
+<li>
+<p><strong>Nothing can repair it.</strong> The one constant that gave a mass, $\mu_{\Xi}$, is the deleted row; $\mu_{s}$ touches the
+   trace alone. A displaced background gives masses $h_{i}\phi^{2}$, but the vacuum is $\Xi=0$.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the phase has no bath or no thermodynamics. It has both; the refusal is about carriers.</li>
+<li>It is not claimed that the static corner is refused. $v\to0$ on a configuration is available and is a different
+  statement from $v\to0$ on a population.</li>
+<li>It is not claimed that the trace reopens the limit. One Boltzmann-suppressed component of 62 is not a pressureless
+  fluid.</li>
+<li>It is not claimed that a non-relativistic limit exists nowhere in the corpus. It exists below $M_{\mathrm{VR}}$ in
+  the neighbouring category, with massive fermions and a condensate.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

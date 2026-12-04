@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Limit With No Small Parameter at the Vacuum (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The homogeneous corner keeps to all orders and drops only, the field-dependence of the kinetic normalisation; its parameter is. At the fifteen…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-limit-with-no-small-parameter-at-the-vacuum-simplified">The Limit With No Small Parameter at the Vacuum (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-limit-with-no-small-parameter-at-the-vacuum.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The homogeneous corner keeps $V(\rho)$ to all orders and drops only $Z(\rho)$, the field-dependence of the
+kinetic normalisation; its parameter is $\partial^{2}/m^{2}$. At $\Xi=0$ the fifteen traceless directions have $m=0$,
+so the parameter is undefined there. At every displaced background the fifteen's masses are $h_{i}\phi^{2}$ and the
+parameter is finite. So the corner is inapplicable at the vacuum and applicable everywhere the case computes — and
+the number it licenses, $0.0570\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$, is a constant-background result. The
+inversion is harmless: the case states the vacuum and computes at displaced backgrounds, where the corner holds.</p>
+<p>$$
+\boxed{\;\frac{\partial^{2}}{m^{2}}\ \text{is undefined at }\Xi=0\ \text{(the Hessian's fifteen traceless eigenvalues vanish)}\ \text{and finite at every }\rho\neq0;\ \text{so the corner is inapplicable at the vacuum and applicable wherever the case computes.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>background</th>
+<th>the fifteen's $m^{2}$</th>
+<th>the corner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi=0$</td>
+<td>$0$</td>
+<td>inapplicable on fifteen directions</td>
+</tr>
+<tr>
+<td>$\rho\neq0$</td>
+<td>$h_{i}\phi^{2}$</td>
+<td>applicable</td>
+</tr>
+<tr>
+<td>at the condensate</td>
+<td>$\sim A\phi_{*}^{2}$</td>
+<td>applicable</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two corners, two truncations.</strong> The exact $\Gamma[\Xi]$ is not known. The low-energy corner truncates the
+operator expansion and licenses the ten-row ledger; the homogeneous corner keeps $V(\rho)$ and drops $Z(\rho)$ and
+licenses $0.0570\lambda_{1}^{2}$. They truncate different arguments of one functional and are not rivals.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>keeps</th>
+<th>drops</th>
+<th>licenses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the low-energy corner</td>
+<td>operators to dimension four</td>
+<td>$E/\Lambda$ and above</td>
+<td>the ledger</td>
+</tr>
+<tr>
+<td>the homogeneous corner</td>
+<td>$V(\rho)$</td>
+<td>$Z(\rho)$, derivative terms</td>
+<td>$0.0570\lambda_{1}^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the number needs the second truncation.</strong> A Hessian is a second variation at a point, so it needs the
+potential at that point and no derivative terms at all. The corner drops exactly what the number does not use.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>Two truncations, not one.</strong> The low-energy corner truncates at dimension four. This corner keeps the potential
+   to all powers and truncates the kinetic field-dependence instead. They are different truncations of one functional.</p>
+</li>
+<li>
+<p><strong>The parameter compares a derivative with a mass.</strong> $\partial^{2}/m^{2}$ is small when the background varies
+   slowly compared with the fluctuating modes' Compton wavelength.</p>
+</li>
+<li>
+<p><strong>The vacuum has no denominator.</strong> At $\Xi=0$ the fifteen traceless Hessian eigenvalues vanish, so fifteen of
+   sixteen directions have $m^{2}=0$ and the ratio has no value.</p>
+</li>
+<li>
+<p><strong>The trace is the exception.</strong> It has mass-squared $4\mu_{s}$ at the vacuum, so the corner applies to that one
+   direction, as in the short-wavelength corner.</p>
+</li>
+<li>
+<p><strong>The masses vanish only at the symmetric point.</strong> They are $h_{i}\phi^{2}$, proportional to the amplitude
+   squared, so $\phi=0$ is the only zero and every $\rho\neq0$ is safe.</p>
+</li>
+<li>
+<p><strong>The licensed number is exact inside the corner.</strong> $0.0570\lambda_{1}^{2}$ comes from sixteen masses
+   $\tfrac32\lambda_{1}\phi^{2}$ at constant $\Xi$: $\sum m^{4}=36\lambda_{1}^{2}\phi^{4}$.</p>
+</li>
+<li>
+<p><strong>The gauge and ghost determinants are field-independent.</strong> The identity commutes with all fifteen generators,
+   which is why a constant-background Hessian is the whole story and why the count is a pure scalar count.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the parameter is undefined "precisely where the case is defined". The case's numbers are at
+  $\rho\neq0$; only its vacuum is at $\Xi=0$.</li>
+<li>It is not claimed that the case computes at the vacuum. It states the vacuum and computes at the condensate and at
+  the identity background.</li>
+<li>It is not claimed that the corner's error on $0.0570\lambda_{1}^{2}$ is known. The category records that error as
+  unstated and does not compute it.</li>
+<li>It is not claimed that $Z(\rho)$ is zero, only that it is dropped inside the corner and that its next term is not
+  supplied.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

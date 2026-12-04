@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Deleted Row Is Invisible Where the Numbers Are Taken — Biquaternion Universe</title>
+  <meta name="description" content="The question. The case is the parent with one row deleted: removes row, the trace-Yukawa structure. A deleted row can change an answer only if it stands…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-deleted-row-is-invisible-where-the-numbers-are-taken"><strong>The Deleted Row Is Invisible Where the Numbers Are Taken</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-deleted-row-is-invisible-where-the-numbers-are-taken_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The case is the parent with one row deleted: $y'=0$ removes row $11$, the trace-Yukawa structure
+$y'(\operatorname{tr}\Xi)\bar\xi\xi$. A deleted row can change an answer only if it stands inside the thing being computed. So
+which printed number of the category contains row $11$?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\operatorname{tr}\mathbb 1=4,\quad \Xi=t\,\mathbb 1+\Xi_{0},\quad \operatorname{tr}\Xi_{0}=0\ \Longrightarrow\ \operatorname{tr}\Xi=4t,\quad\text{so row }11\text{ adds }y'(\operatorname{tr}\Xi)\,\mathbb 1=4y't\,\mathbb 1:\ \text{a uniform shift of all four Dirac masses, zero at }\operatorname{tr}\Xi=0.\;}
+$$</p>
+<p><strong>Two statements.</strong> First, the row is a multiple of the identity and proportional to $t$, so every fermion number the category
+takes is taken where the row is zero, and the case prints the parent's numbers unchanged. Second, the one printed number whose
+<em>statement</em> differs moves in form and not in value: the threshold's fermion side has two summands in the parent and one in the
+case, and $2.449$ is the same number in both sentences.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$, one loop for every loop that is quoted. $D=\operatorname{diag}(-3,1,1,1)$ is
+a reference direction in field space and not a vacuum expectation value, and no mass is computed in the phase.</p>
+<p><strong>Position.</strong> The particular-cases shelf of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>, and the quantitative
+companion to <a href="the-particular-cases-of-the-traceless-yukawa-case.html">The Particular Cases</a>, which says the case is a leaf and not
+a limit. This one says the leaf's arithmetic is the trunk's.</p>
+<h2 id="the-row-and-the-only-way-it-can-enter">The Row, and the Only Way It Can Enter</h2>
+<p><strong>The algebra is one line.</strong> For the $4\times4$ matrix index $\operatorname{tr}\mathbb 1=4$, and every Hermitian $\Xi$ splits
+as $\Xi=t\mathbb 1+\Xi_{0}$ with $t=\tfrac14\operatorname{tr}\Xi$ and $\operatorname{tr}\Xi_{0}=0$. Hence
+$\operatorname{tr}\Xi=4t$, and row $11$'s coefficient turns the trace into the identity: $y'(\operatorname{tr}\Xi)\mathbb 1=4y't\,\mathbb 1$.</p>
+<p><strong>What kind of object that is.</strong> A multiple of the identity in the fermion mass matrix does three things and no fourth. It
+shifts all four Dirac masses by the same amount. It leaves every mass <em>difference</em> untouched, so it is not a splitting. It is
+diagonal and equal, so it is not a coupling between flavours. And it is proportional to $t$, so it is zero at
+$\operatorname{tr}\Xi=0$ — not small there, zero there.</p>
+<p><strong>The spectrum, written once.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>line</th>
+<th>parent, on $t\mathbb 1+vD$</th>
+<th>case, on $t\mathbb 1+vD$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the one heavy line</td>
+<td>$-3yv+4y't$</td>
+<td>$-3yv$</td>
+</tr>
+<tr>
+<td>the three light lines</td>
+<td>$yv+4y't$</td>
+<td>$yv$</td>
+</tr>
+<tr>
+<td>heavy minus light</td>
+<td>$4yv$</td>
+<td>$4yv$</td>
+</tr>
+<tr>
+<td>the value at $t=0$</td>
+<td>$-3yv$ and $yv$ three times</td>
+<td>$-3yv$ and $yv$ three times</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table says.</strong> The row enters all four entries identically, so the gap between the heavy line and the light three is $4yv$
+in both models, and at $t=0$ the two columns coincide; at $y'=\tfrac14y$ the parent's column is $y\Xi$, the tie. The rule: a
+deletion moves a printed quantity only if it depends on the fermion masses <em>and</em> is evaluated away from $t=0$.</p>
+<h2 id="eight-limits-at-the-origin">Eight Limits at the Origin</h2>
+<p><strong>The nine limits, and where each is evaluated.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>limit</th>
+<th>parameter</th>
+<th>where it is evaluated</th>
+<th>at $y'=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>classical, $h/2\pi\to0$</td>
+<td>$h/2\pi$</td>
+<td>the remainder, $\alpha_{4}/\pi$ and $9\lambda_{1}^{2}$</td>
+<td>unchanged: neither term holds a Yukawa</td>
+</tr>
+<tr>
+<td>2</td>
+<td>short-wavelength, $\varepsilon\to0$</td>
+<td>$\varepsilon$</td>
+<td>the scalars' ratio</td>
+<td>unchanged: no Yukawa in it</td>
+</tr>
+<tr>
+<td>3</td>
+<td>low-energy, $p/\Lambda\to0$</td>
+<td>$p/\Lambda$</td>
+<td>the cut</td>
+<td>unchanged: the cut is the premise, the row is inside the list</td>
+</tr>
+<tr>
+<td>4</td>
+<td>mean-field, $1/N\to0$</td>
+<td>$1/N$</td>
+<td>the group</td>
+<td>unchanged: $N=4$ is the group's</td>
+</tr>
+<tr>
+<td>5</td>
+<td>strong-coupling, $1/g_{4}\to0$</td>
+<td>$1/g_{4}$</td>
+<td>the connection</td>
+<td>unchanged: $g_{4}$ holds no Yukawa</td>
+</tr>
+<tr>
+<td>6</td>
+<td>decoupling, $E/\mu\to0$</td>
+<td>$E/\mu$</td>
+<td>the masses $3yv$ and $yv$, at $t=0$</td>
+<td>unchanged: $4y't=0$ there</td>
+</tr>
+<tr>
+<td>7</td>
+<td>trace-mode, $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})\to0$</td>
+<td>the mass ratio</td>
+<td>the trace coordinate, off the origin</td>
+<td><strong>the only one that moves</strong></td>
+</tr>
+<tr>
+<td>8</td>
+<td>high-temperature, $\mu_{\Xi}/T\to0$</td>
+<td>$\mu_{\Xi}/T$</td>
+<td>the thermal spectrum, at $t=0$</td>
+<td>unchanged: $4y't=0$ there</td>
+</tr>
+<tr>
+<td>9</td>
+<td>homogeneous, $\partial^{2}/m^{2}\to0$</td>
+<td>$\partial^{2}/m^{2}$</td>
+<td>the constant background, whose $84$ is a $t=0$ number</td>
+<td>unchanged: same reason</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Eight and one.</strong> Rows $1$ to $5$ are untouched for the first reason: nothing they compute is a function of a fermion mass,
+so the deletion has no route into them. Rows $6$, $8$ and $9$ are untouched for the second: they compute fermion quantities at
+$\operatorname{tr}\Xi=0$, where $4y't$ vanishes. Row $7$ is the only limit that moves the trace coordinate off that point, and it
+is therefore the only one that can see the row — not because it is more accurate, but because the row is proportional to the
+coordinate the others hold fixed.</p>
+<h2 id="the-books-and-two-reasons-for-a-no">The Books, and Two Reasons for a "No"</h2>
+<p><strong>The counts, which are what a deletion is.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>parent</th>
+<th>case</th>
+<th>what moves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows</td>
+<td>$11$</td>
+<td>$10$</td>
+<td>row $11$, the trace-Yukawa structure, whole</td>
+</tr>
+<tr>
+<td>vertex types</td>
+<td>$7$</td>
+<td>$7$</td>
+<td>nothing: rows $10$ and $11$ share one type</td>
+</tr>
+<tr>
+<td>constants</td>
+<td>$10$</td>
+<td>$8$</td>
+<td>two, of which $y'$ is one</td>
+</tr>
+<tr>
+<td>blocks</td>
+<td>$5$</td>
+<td>$4$</td>
+<td>the Yukawa block loses its second contraction</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The printed numbers, with the reason attached to each row.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>printed number</th>
+<th>source</th>
+<th>depends on the deleted row?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_{0}=34/3$</td>
+<td>$\tfrac{11}{3}C_{A}-\tfrac43T_{R}N_{f}-\tfrac16T_{S}n_{s}$ on representations</td>
+<td>no: a count of representations, no Yukawa anywhere</td>
+</tr>
+<tr>
+<td>$\alpha_{4}/\pi=1.85\%$</td>
+<td>$b_{0}$ and the imported $\alpha_{4}=0.0581$</td>
+<td>no: the same reason, one step downstream</td>
+</tr>
+<tr>
+<td>$0.0570\lambda_{1}^{2}$</td>
+<td>the scalar loop, $36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$, on the identity background</td>
+<td>no: <strong>the scalar loop contains no Yukawa</strong>; this is not a $t=0$ argument</td>
+</tr>
+<tr>
+<td>$84y^{4}v^{4}$</td>
+<td>$\operatorname{tr}(y\Xi_{0})^{4}$ on $D$, taken at $t=0$</td>
+<td>no: $4y't=0$ there</td>
+</tr>
+<tr>
+<td>$81:3$ and $-126$</td>
+<td>$3^{4}$ against $3\cdot1^{4}$, and $84\cdot\tfrac32$</td>
+<td>no: the same $t=0$ reason</td>
+</tr>
+<tr>
+<td>$y&lt;2.449\sqrt{\lambda_{1}}$</td>
+<td>$y^{4}$ against $36\lambda_{1}^{2}$</td>
+<td><strong>yes, and only in its form</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Two justifications, never one.</strong> Five of the six rows are untouched, but for two reasons, and the third column says which. The first
+three never contain a Yukawa: $b_{0}$ counts representations, $\alpha_{4}/\pi$ follows from it, and the scalar loop is the sixteen
+real scalars' Hessian and nothing else. The last three contain a Yukawa and are saved only by the point at which they are read.</p>
+<p><strong>The sharpest case of the difference.</strong> $0.0570\lambda_{1}^{2}$ is quoted on the parent's <em>identity</em> background, where $t\neq0$; if
+its immunity rested on "$t=0$", the row would be false. It rests on the object: the scalar Hessian's trace over $64\pi^{2}$ has no
+fermion in it, so no background and no value of $y'$ can reach it. That is the sentence to carry away.</p>
+<h2 id="the-threshold-whose-form-moves-and-whose-value-does-not">The Threshold Whose Form Moves and Whose Value Does Not</h2>
+<p><strong>The threshold itself.</strong> The scalar sector's coefficient is $9\lambda_{1}^{2}/16\pi^{2}$ and the fermion loop subtracts
+$\tfrac14y^{4}/16\pi^{2}$, so the sign of the total is fixed by</p>
+<p>$$
+y^{4}&lt;36\lambda_{1}^{2}
+\qquad\Longleftrightarrow\qquad
+y&lt;2.449\sqrt{\lambda_{1}},
+\qquad 2.449=\sqrt{6}.
+$$</p>
+<p><strong>What the deletion changes, stated exactly.</strong> Not the value. In the parent the fermion side is a sum over <em>two</em> structures: the
+$\mathbf{15}$'s $y$ and the $\mathbf1$'s $y'$, each with its own invariant. In the case the sum has one term. The printed
+inequality is therefore a condition on a single coupling where the parent's is a condition on a combination, and the boundary
+quoted for the surviving structure is $2.449=\sqrt{6}$ in both, because the deleted structure's contribution vanishes at $y'=0$
+and the number is quoted for the traceless coupling.</p>
+<p><strong>Why that is the only honest way to say it.</strong> The number does not move, and a reader looking for a moved number will find none and
+conclude that the deletion did nothing. What moves is <em>how many things stand against $\lambda_{1}$</em>: two summands become one.
+Claiming a changed coefficient would claim an effect the algebra lacks; saying nothing changed would hide the difference.</p>
+<p><strong>This is not the fork.</strong> The category carries an open one-loop question: whether the fermion term is a function of $y\Xi_{0}$,
+the printed projector applied first, or of $y\Xi$, which is what dropping the projector gives. The two agree at $\tau=0$, where
+$84y^{4}v^{4}$ is read, and differ by a term linear in $t$ away from it. That is a choice about which operator the case computes,
+it is the corpus's to make, and <a href="the-effective-theory-of-the-traceless-yukawa-case.html">the effective-theory article</a> states
+both readings. This article names it once and does not take it: its subject is what the <em>deletion</em> changed, and a limit inherits
+whichever reading the category fixes rather than choosing it. The distinction of form and value above holds inside either
+reading.</p>
+<h2 id="what-the-corner-finds-instead">What the Corner Finds Instead</h2>
+<p><strong>The corner leaves the origin.</strong> The trace-mode limit $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})\to0$ makes the trace direction heavy and
+lets the fifteen traceless directions fluctuate; it is a statement about the trace coordinate and nothing else. It is the one
+limit that can see the row, and what it finds is not the row.</p>
+<p><strong>In the fermion sector it finds tracelessness.</strong> The one-loop fermion term is built from $y\Xi_{0}$ and is therefore
+independent of $t$: $\partial_{t}V_{1}^{\xi}=0$. The deletion changes a potential that was already independent of the coordinate
+the deletion acts on, and this holds at every point of field space, not only in the limit.</p>
+<p><strong>In the tree sector it finds the quartic's tilt.</strong> On $D$ the linear term is
+$4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}t$, and with $\lambda_{5}=0$ that is the trace-direction
+article's $\partial_{t}V|_{t=0}=-96(\lambda_{1}+\lambda_{5})v^{3}$. It contains $\lambda_{1}$ and no Yukawa, so the deletion
+does not touch it.</p>
+<p><strong>So the case is rigid where the parent is displaceable.</strong> In the case $\mathbb M=yvD$ has no $t$ in it, and the ratio is $-3$ at
+every trace. In the parent $\mathbb M=yvD+4y't\,\mathbb 1$, and $(4y't-3yv)/(4y't+yv)$ moves with $t$; at $y'=\tfrac14y$ it is
+the tie's $\kappa=(t-3v)/(t+v)$. The deleted row is exactly the term that makes the ratio move, so the deletion buys rigidity — a
+spectral fact no printed number records, because every fermion number is read at $t=0$, where the two regimes coincide.</p>
+<p><strong>The coincidence, and why it is not a discovery.</strong> Read the fermion loop off $y\Xi$ instead of $y\Xi_{0}$ and the expansion gives
+$\operatorname{tr}(y\Xi)^{4}=y^{4}[84v^{4}-96v^{3}t+\dots]$. The $t$-linear coefficient is $-96$, the tree tilt's, because both are
+the same combinatorial factor $4\times(-24)$ with $\operatorname{tr}D^{3}$ behind it. The coincidence is exact and misleading, and
+this article does not offer $-96y^{4}v^{3}$ as a finding.</p>
+<p><strong>The result in one sentence.</strong> The only limit that can distinguish the case from its parent finds a potential the deletion never
+entered — the loop is traceless and the tilt is the quartic's — so its whole effect on potential and spectrum is the quartet's rigid
+displacement, unprinted.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p><strong>A rule instead of a list.</strong> Whether the deletion affects anything is decided by two questions: does the quantity depend on
+fermion masses, and is it evaluated away from $\operatorname{tr}\Xi=0$? Applied to the nine limits the rule gives eight and
+one; applied to the printed numbers it gives five untouched and one whose statement is shorter.</p>
+<p><strong>A corrected reading of the threshold.</strong> The one printed number touched by the deletion changes in form, not in value. The
+coefficient $2.449=\sqrt{6}$ is shared; the number of summands standing against $\lambda_{1}$ is not. A comparison reporting a
+changed threshold would report an effect the deletion does not have.</p>
+<p><strong>What it does not add.</strong> It does not settle the fork, it does not compute a mass, and it does not claim the untouched five are
+insensitive in general: they are insensitive here, for the reasons the third column gives.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$y$, $y'$</td>
+<td>the traceless Yukawa coupling, and the deleted trace one</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$, $t$, $\tau$</td>
+<td>the traceless part, $t=\tfrac14\operatorname{tr}\Xi$, and $\tau=t/v$</td>
+</tr>
+<tr>
+<td>$D$</td>
+<td>$\operatorname{diag}(-3,1,1,1)$, a direction in field space, not a vacuum expectation value</td>
+</tr>
+<tr>
+<td>$b_{0}$, $\alpha_{4}$</td>
+<td>$34/3$, and $g_{4}^{2}/4\pi$, with $\mathrm{SU}(4)$ and $N=4$</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>the two scalar masses, fifteen and one</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-effective-theory-of-the-traceless-yukawa-case.html">The Effective Theory of the Traceless-Yukawa Case</a>. The $84$, the $81:3$ split, the $-126$, and the fork left open.</li>
+<li><a href="the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html">The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$</a>. The tilt $-96(\lambda_{1}+\lambda_{5})v^{3}$ and the plane $\kappa$, $\tau$.</li>
+<li><a href="the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter.html">The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter</a>. The eigenvalues and $\operatorname{tr}\mathbb M=0$.</li>
+<li><a href="the-one-loop-coefficient-of-the-traceless-yukawa-case.html">The One-Loop Coefficient of the Traceless-Yukawa Case</a>. The $34/3$, the two-loop Yukawa term, and the threshold whose fermion side this article counts.</li>
+<li><a href="the-particular-cases-of-the-traceless-yukawa-case.html">The Particular Cases of the Traceless-Yukawa Case</a>. The branch as a leaf, which this article follows with numbers.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

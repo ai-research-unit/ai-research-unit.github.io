@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sixty-One of Sixty-Two — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent counts 46 of 62 real components massless and refuses on that count. The case deletes one scalar mass. How many components are…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="sixty-one-of-sixty-two">Sixty-One of Sixty-Two</h1>
+<p>----&gt; <a href="../articles_physics_simplified/sixty-one-of-sixty-two_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent counts 46 of 62 real components massless and refuses $v/c\to0$ on that count. The case
+deletes one scalar mass. How many components are massless now, and what happens to the refusal?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;61=\underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2}_{\text{Weyl}}+\underbrace{15}_{\text{scalars}}\ \text{ massless of }62,\qquad \text{one massive: the trace at }4\mu_{s}.\;}
+$$</p>
+<p><strong>The claim.</strong> The parent's 46 is thirty connection states and sixteen Weyl states; the sixteen scalars carry
+$\mu_{\Xi}$ and can be slowed, which is why the parent's refusal needs a consistency condition. At $\mu_{\Xi}=0$ the
+fifteen are massless too, so $30+16+15=61$ of the 62 real components are massless and only the trace at $4\mu_{s}$ is
+massive. The parent's three refusals — composition, temperature, equation of state — do not weaken: each of them gets
+stronger. Composition goes from three quarters to sixty-one sixty-seconds; the temperature inequality loses its
+subject because $T/\mu_{\Xi}$ is undefined; the equation of state has one Boltzmann-suppressed massive component
+instead of a quarter of the content.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, at $T$ inside the phase. The count is checked against the
+thermodynamics article's species table, which is the authority; $g_{*}$ is unchanged at $60$ and the article says why
+the two numbers differ.</p>
+<p><strong>Position.</strong> The counting article, on the shelf <em>Neighbouring Objects</em>, in <em>Biquaternion Universe Primordial Model
+Massless-Traceless</em>. It is the partner of the parent's
+<a href="forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html">Forty-Six of Sixty-Two</a> and of
+<a href="the-thermodynamics-of-the-massless-traceless-case.html">The Thermodynamics of the Massless-Traceless Case</a>, whose
+species table it counts.</p>
+<h2 id="the-parents-count">The Parent's Count</h2>
+<p><strong>The ledger.</strong> Thirty connection states, sixteen Weyl states, sixteen scalars. The first two groups are massless
+for two different reasons — gauge invariance and the choice of vanishing Yukawa mass at $\Xi=0$ — and the third is
+massive fifteen times over and once more at $\mu_{\Xi}+4\mu_{s}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>states</th>
+<th>mass</th>
+<th>massless states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$15\times2=30$</td>
+<td>$0$ by gauge invariance</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$8\times2=16$</td>
+<td>$0$ at $\Xi=0$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>scalars</td>
+<td>$16$</td>
+<td>$\mu_{\Xi}$ fifteen times, $\mu_{\Xi}+4\mu_{s}$ once</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$62$</td>
+<td>—</td>
+<td>$46$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the parent needs a consistency condition.</strong> The sixteen are the one group with a rest frame, so the refusal has
+to explain why they are not slow. The answer is $T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_{\Xi}$, which requires
+$\mu_{\Xi}\lesssim M_{\mathrm{VR}}$. If that failed, the scalars would already be integrated out and the content would
+be five rows; the parent says so and calls the count stronger in that case.</p>
+<p><strong>What is not in the count.</strong> $\mu_{s}$ and the sign of the trace's mass. The parent's refusal holds for either sign,
+because the trace is one state of sixteen and cannot supply a pressureless population on its own.</p>
+<h2 id="the-deleted-mass-leaves-the-numerator">The Deleted Mass Leaves the Numerator</h2>
+<p><strong>The substitution.</strong> $\mu_{\Xi}=0$ moves the fifteen from the massive column to the massless column. Nothing else
+moves: the connections are still massless by gauge invariance, the Weyl fields still by the vanishing Yukawa mass, the
+trace still at $4\mu_{s}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>states</th>
+<th>mass at $\mu_{\Xi}=0$</th>
+<th>massless states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$30$</td>
+<td>$0$</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$16$</td>
+<td>$0$</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>fifteen scalars</td>
+<td>$15$</td>
+<td>$0$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>trace</td>
+<td>$1$</td>
+<td>$4\mu_{s}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$62$</td>
+<td>—</td>
+<td>$61$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The two numbers that differ.</strong> The number of massless components is $61$, and the degeneracy is $g_{*}=60$. The
+difference is not an error: $g_{*}$ counts the trace as one bosonic state even when it is Boltzmann-suppressed, so
+$g_{*}=30+15+1+\tfrac78\times16=46+14=60$, while the massless count omits the trace's one. A reader who expects the two
+numbers to agree has compared a count of massless states with a count of states.</p>
+<p><strong>Why $g_{*}$ does not move.</strong> The species list is the parent's, and the degeneracy formula does not contain a mass.
+What moves is which species are relativistic: in the parent the fifteen drop out below $T\sim\mu_{\Xi}$; here they are
+radiation-like at every temperature, and the trace is the one that is suppressed.</p>
+<h2 id="the-three-refusals-strengthened">The Three Refusals, Strengthened</h2>
+<p><strong>Composition.</strong> The parent's three quarters become sixty-one sixty-seconds. A population's mean speed is set by
+which of its components can be at rest, and only one of 62 can. The arithmetic is the argument, and it has got
+sharper.</p>
+<p><strong>Temperature.</strong> The parent's inequality $T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_{\Xi}$ has a subject only because
+$\mu_{\Xi}\neq0$. Here $T/\mu_{\Xi}$ is undefined, so there is no inequality to point the wrong way: the temperature
+cannot be lowered below a mass that is not there. That is a stronger refusal, because there is no condition under
+which it could fail.</p>
+<p><strong>Equation of state.</strong> The parent's $w=1/3$ holds with a quarter of the content massive. Here $w=1/3$ holds with one
+component massive and Boltzmann-suppressed: the fluid is radiation-dominated by construction, and $w\to0$ would need
+the fifteen to acquire mass, which no constant in the case can give them.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the refusal</th>
+<th>the parent</th>
+<th>this case</th>
+<th>stronger?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>composition</td>
+<td>$46/62$ massless</td>
+<td>$61/62$ massless</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>temperature</td>
+<td>$T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_{\Xi}$, if $\mu_{\Xi}\lesssim M_{\mathrm{VR}}$</td>
+<td>$T/\mu_{\Xi}$ undefined</td>
+<td>yes: no condition</td>
+</tr>
+<tr>
+<td>equation of state</td>
+<td>$w=1/3$, $\tfrac14$ of content massive</td>
+<td>$w=1/3$, $\tfrac1{62}$ massive and suppressed</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why "stronger" is the right word.</strong> A refusal with a condition is one that a value could open. The parent's
+composition refusal is unconditional, and its temperature refusal carries the consistency condition. The case's three
+are unconditional, because the only constants that could give the fifteen a mass are $\mu_{\Xi}$, which is deleted,
+and $\mu_{s}$, which touches the trace alone.</p>
+<h2 id="the-traces-share">The Trace's Share</h2>
+<p><strong>The bookkeeping.</strong> The thermodynamics article writes the scalar sector as fifteen bosons plus a correction,
+$\rho=\tfrac{\pi^{2}}{2}T^{4}\,[1+\tfrac1{15}\rho_{m}/\rho_{\text{bb}}]$, with $\rho_{\text{bb}}$ the
+single-boson density and $\rho_{m}$ the trace's. The trace's share of that sector is one part in sixteen while it is
+relativistic, in the parent and here alike.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>the parent, $T\gg\mu_{\Xi}$</th>
+<th>this case, $T\gg2\sqrt{\mu_{s}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fifteen's density</td>
+<td>$15\rho_{\text{bb}}$, massive but relativistic</td>
+<td>$15\rho_{\text{bb}}$, massless</td>
+</tr>
+<tr>
+<td>the trace's share of the scalar sector</td>
+<td>one part in sixteen</td>
+<td>one part in sixteen</td>
+</tr>
+<tr>
+<td>the fifteen can be slowed while in the bath</td>
+<td>yes, below $T\sim\mu_{\Xi}$</td>
+<td>no, at any $T$</td>
+</tr>
+<tr>
+<td>the trace's share of the whole content</td>
+<td>one part in sixty-two</td>
+<td>one part in sixty-two</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What changes is not the share but the other fifteen.</strong> In the parent the trace held one sixteenth of the scalar
+energy and the other fifteen sixteenths could be slowed at $T\lesssim\mu_{\Xi}$, so a matter-like fluid was
+available. Here the other fifteen sixteenths are radiation at every temperature, so the trace's one sixteenth is all
+that could ever be slowed — and it is one part in sixty-two of the content, not one part in four.</p>
+<p><strong>Why the ratio answers the question before any dynamics.</strong> A fluid's mean speed is set by the energy that is at rest
+in it. One component in sixty-two can be at rest and the fluid still moves at $c$ to within a part in sixty-two. No
+statement about relaxation rates can change that arithmetic.</p>
+<p><strong>What the ratio does not decide.</strong> Whether the trace is in equilibrium. That is a rate question, and the
+thermodynamics article computes the rate: $\Gamma\sim\lambda_{1}^{2}T/16\pi$ above the gap, exponentially suppressed
+below it. A single component can be in equilibrium and still hold one part in sixty-two of the energy; the two
+statements are independent.</p>
+<p><strong>The share at the other end.</strong> At $T\ll2\sqrt{\mu_{s}}$ the trace's density is Boltzmann-suppressed and the
+fifteen's is not, so the fluid is radiation with $w=1/3$ to exponential accuracy. The correction is largest where the
+trace is relativistic and vanishes where it is not, which is the opposite of the parent, where the massive sector's
+share grew as its temperature fell.</p>
+<h2 id="why-the-refusals-cannot-be-repaired">Why the Refusals Cannot Be Repaired</h2>
+<p><strong>The constants, one by one.</strong> The parent's table asks whether any constant could give a mass, and finds one row that
+could: $\mu_{\Xi}$, for the scalars. In the case that row is absent.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>constant</th>
+<th>could it give a mass here?</th>
+<th>why not</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{4}$</td>
+<td>to the connections?</td>
+<td>gauge invariance forbids a mass term</td>
+</tr>
+<tr>
+<td>the three Yukawas</td>
+<td>to the Weyl fields?</td>
+<td>their mass is $y\rho/2$, and $\rho=0$ at the vacuum</td>
+</tr>
+<tr>
+<td>$\lambda_{1..4}$</td>
+<td>to anything?</td>
+<td>quartics shift no mass at tree level</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>to the fifteen?</td>
+<td>deleted: the row is absent</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>to the trace?</td>
+<td>yes, and only there, at $4\mu_{s}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The row that is gone.</strong> The parent's argument needed $\mu_{\Xi}$ twice: to give the scalars a mass and to state the
+inequality. With the row deleted, both uses vanish, and the refusal's two clauses become one: there is nothing to
+slow because sixty-one of sixty-two components have no rest frame.</p>
+<p><strong>What a condensate would do.</strong> At $\rho\neq0$ the fifteen acquire masses $h_{i}\phi^{2}$, and the count changes. But
+that is not a constant's doing and not a temperature's: it is a displaced background, and the phase's vacuum is
+$\Xi=0$. The corpus states this as the shape of the corpus's other cases, not as a repair available here.</p>
+<p><strong>The one carrier.</strong> The trace has a rest frame and could in principle be slow at $T\ll2\sqrt{\mu_{s}}$. One
+component out of 62, with a Boltzmann-suppressed abundance, is not a pressureless population: it cannot carry the
+fluid's energy density, and its mean speed is not the population's mean speed. So the surviving carrier does not
+reopen the limit; it sharpens the statement that the limit needs a population and there is none.</p>
+<h2 id="what-is-not-refused">What Is Not Refused</h2>
+<p><strong>The bath.</strong> The phase has a temperature, an energy density, a number density and an expansion rate, and the
+thermodynamics article computes all four without a value for any constant. The refusal is about carriers, not about
+the bath.</p>
+<p><strong>The static corner.</strong> $v\to0$ on a configuration is available and is another article's subject. The refusal here is
+about a population, and the two must not be conflated.</p>
+<p><strong>The limit elsewhere.</strong> Below $M_{\mathrm{VR}}$ the neighbouring category has massive fermions and a condensate, and
+$v/c\to0$ is a limit of that theory. The refusal is a statement about this phase's content and not about the corpus.</p>
+<p><strong>The fluid description.</strong> A radiation fluid is a perfectly good fluid. Nothing in the article says the phase has no
+hydrodynamics; it says the hydrodynamics is relativistic, with $w=1/3$ and a sound speed of $1/\sqrt3$.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note records the count 61 and the strengthening of the three refusals. This article prints the ledger
+beside the thermodynamics article's species table, explains why $61$ and $g_{*}=60$ differ by the suppressed trace, and
+gives the three refusals in one row-by-row comparison with the parent. It adds the observation that the case's
+refusals are unconditional where the parent's temperature refusal was conditional, and it keeps the one surviving
+carrier in view without letting a single Boltzmann-suppressed component stand in for a population.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$62$</td>
+<td>the real components: $30+16+15+1$</td>
+</tr>
+<tr>
+<td>$46$</td>
+<td>the parent's massless count: $30+16$</td>
+</tr>
+<tr>
+<td>$61$</td>
+<td>the case's massless count: $30+16+15$</td>
+</tr>
+<tr>
+<td>$g_{*}$</td>
+<td>$30+15+1+\tfrac78\times16=60$, the degeneracy</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>the deleted scalar mass; the trace mass parameter</td>
+</tr>
+<tr>
+<td>$w$</td>
+<td>$p/\rho$, the equation-of-state parameter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html">Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down</a>. The parent's count and its three refusals.</li>
+<li><a href="the-thermodynamics-of-the-massless-traceless-case.html">The Thermodynamics of the Massless-Traceless Case</a>. The species table, $g_{*}=60$ and the two baths.</li>
+<li><a href="the-screening-length-without-the-regime.html">The Screening Length Without the Regime</a>. The other corner whose selector vanishes.</li>
+<li><a href="the-solutions-of-the-massless-traceless-case.html">The Solutions of the Massless-Traceless Case</a>. Fifteen at $k^{2}=0$ and one at $k^{2}+4\mu_{s}=0$.</li>
+<li><a href="the-fluid-equations-of-the-massless-traceless-case.html">The Fluid Equations of the Massless-Traceless Case</a>. The relativistic fluid the count implies.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

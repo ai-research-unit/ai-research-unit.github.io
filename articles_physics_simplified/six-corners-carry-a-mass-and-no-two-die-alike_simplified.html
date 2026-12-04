@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Six Corners Carry a Mass and No Two of Them Die Alike (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Six of the nine corners contain a mass and fail in five distinct ways, fixed by the syntactic position of: an inventory that moves while the bar…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="six-corners-carry-a-mass-and-no-two-of-them-die-alike-simplified"><strong>Six Corners Carry a Mass and No Two of Them Die Alike (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/six-corners-carry-a-mass-and-no-two-die-alike.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> Six of the nine corners contain a mass and fail in five distinct ways, fixed by the syntactic position of
+$\mu_{\Xi}$: an inventory that moves while the bar stands (corner $1$); a regime selector that evaporates because its
+comparison mass is gone (corners $2$ and $8$); a count that halves from two thresholds to one (corner $6$); a parameter
+that reaches its own endpoint and turns the corner into an identity (corner $7$); and a parameter undefined at the
+symmetric point and finite off it, so the corner the case's one number rests on has no small parameter where it is
+computed (corner $9$).</p>
+<p>$$
+\boxed{\;\text{six corners contain a mass and fail in five ways, and the way is fixed by the syntactic position in which }\mu_{\Xi}\text{ sits: an inventory that moves under a standing bar; a selector that evaporates; a count that halves; a ratio that reaches its own endpoint; and a parameter undefined where the case is computed.}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-taxonomy">1. The taxonomy</h3>
+<p>A corner has a parameter, an object and an endpoint, and the deletion can enter any of them; the mechanism is read off
+the position.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>mechanism</th>
+<th>corners</th>
+<th>where $\mu_{\Xi}$ sits</th>
+<th>what fails</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>(i) inventory moves, bar stands</td>
+<td>$1$</td>
+<td>in the endpoint's mass list</td>
+<td>the sixteen-mass inventory</td>
+</tr>
+<tr>
+<td>(ii) the selector evaporates</td>
+<td>$2$, $8$</td>
+<td>in the comparison mass</td>
+<td>the regime</td>
+</tr>
+<tr>
+<td>(iii) a count halves</td>
+<td>$6$</td>
+<td>in a difference of thresholds</td>
+<td>one of the two steps</td>
+</tr>
+<tr>
+<td>(iv) the parameter reaches its endpoint</td>
+<td>$7$</td>
+<td>in the parameter itself</td>
+<td>the approximation</td>
+</tr>
+<tr>
+<td>(v) undefined where the model is computed</td>
+<td>$9$</td>
+<td>in the $m^{2}$ the derivative is divided by</td>
+<td>the small parameter</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-corner-1-is-a-row-here-not-the-subject">2. Corner 1 is a row here, not the subject</h3>
+<p>Its parameter $h/2\pi$ holds no mass and its endpoint holds the sixteen masses, so the bar $\alpha_{4}/\pi=1.85\%$ stands while the inventory becomes fifteen at $0$ and one at $4\mu_{s}$. The arithmetic is the companion article's.</p>
+<h3 id="3-the-selector-evaporates-corners-2-and-8">3. The selector evaporates: corners 2 and 8</h3>
+<p>Corner $2$'s parameter is $\varepsilon=\bar\lambda_{C}/\lambda$, grounded on the sixteen scalars' Compton wavelength; at
+$\mu_{\Xi}=0$ fifteen have $m=0$, so $\bar\lambda_{C}=\hbar/2\pi mc$ is infinite. Corner $8$'s parameter is $\mu_{\Xi}/T$,
+zero for every $T&gt;0$, so $T\gg\mu_{\Xi}$ holds at every temperature and the Debye length $\lambda_{D}\sim1/(g_{4}T)$ is
+present at all of them. Both define a regime by a ratio to a mass; with the mass gone they become statements about the model.</p>
+<h3 id="4-a-count-halves-corner-6">4. A count halves: corner 6</h3>
+<p>The parent says decoupling happens "in two steps: below $\mu_{\Xi}+4\mu_{s}$ the trace direction freezes and fifteen
+scalars remain, below $\mu_{\Xi}$ all sixteen go." At $\mu_{\Xi}=0$ the thresholds are $4\mu_{s}$ and $0$: the second step
+is at zero energy and never happens. <strong>"There are two thresholds" becomes false</strong>, and one threshold at $4\mu_{s}$ survives; $E/\mu_{\Xi}$ is undefined, not small.</p>
+<h3 id="5-the-parameter-is-its-own-endpoint-corner-7">5. The parameter is its own endpoint: corner 7</h3>
+<p>$\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})=0$ identically, so the model <strong>is</strong> the corner's endpoint. The Born–Oppenheimer split is
+total — the frozen direction has mass $4\mu_{s}$, the fifteen have none — so the approximation is exact and the corner an
+identity. No article of this category should cite it.</p>
+<h3 id="6-corner-9-undefined-where-the-case-is-defined">6. Corner 9: undefined where the case is defined</h3>
+<p>The parameter is $\partial^{2}/m^{2}$, and the corpus's one computed number, $0.0570\lambda_{1}^{2}$ on
+$\rho^{4}\ln\rho^{2}$, is a constant-background result: a Hessian at constant $\Xi$, with gauge and ghost determinants
+field-independent. Strip the corner and the number has no licence. At $\mu_{\Xi}=0$ the fifteen traceless eigenvalues are
+zero, so the parameter is undefined in fifteen of sixteen directions. Restored off the point: "At a displaced background
+the fifteen's masses are $h_{i}\phi^{2}$, which vanish only at $\phi=0$." So corner $9$ is undefined precisely where the
+case is defined and finite everywhere it is displaced; the number survives because $\rho^{4}\ln\rho^{2}$ is about
+$\phi\neq0$, but not the claim that the corner is an approximation <em>at</em> $\phi=0$.</p>
+<h3 id="7-two-absences-not-one">7. Two absences, not one</h3>
+<p>The case's "a point and not a limit owes no error bar" is about the deletion. It does not say corner $9$ owes none. The
+deletion is exact and owes nothing; the corner has division by zero at the point of use. Conflating them merges an exactness with a failure.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>Not that corner $6$'s surviving threshold is inaccurate: the falsified part is the number of steps, not the value $4\mu_{s}$.</li>
+<li>Not that corner $9$ is unusable: it is a controlled truncation off the origin, and the number is finite there.</li>
+<li>Not that the case is a limit of the parent, and not a value for $\mu_{s}$ or $\lambda_{1}$.</li>
+<li>Not that corner $9$ owes no error bar because the case is a point: those are two different absences.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

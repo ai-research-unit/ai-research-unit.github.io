@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Instanton That Survives as a Solution and Not as a Weight (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A saddle point enters a path integral with weight, and the exponent diverges as. So the instanton survives as a configuration and vanishes as a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-instanton-that-survives-as-a-solution-and-not-as-a-weight-simplified">The Instanton That Survives as a Solution and Not as a Weight (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-instanton-that-survives-as-a-solution-and-not-as-a-weight.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> A saddle point enters a path integral with weight $e^{-S/\hbar}$, and the exponent diverges as
+$h/2\pi\to0$. So the instanton <strong>survives as a configuration and vanishes as a contribution</strong>. The action
+$S=8\pi^{2}/g_{4}^{2}$ is classical and untouched; the sixteen moduli and the eight fermionic zero modes are
+geometric and untouched; the theta weights $e^{i\theta_{4}\varkappa}$ are phases of unit modulus and survive. What
+dies is every tunnelling amplitude, every 't Hooft-induced process and every non-perturbative contribution to any
+observable. The two removals the corner performs are of different kinds: the pole disappears because there are no
+loops, the weight disappears because the loop count <em>is</em> the exponent.</p>
+<p>$$
+\boxed{\;\text{the configuration survives, }S=\frac{8\pi^{2}}{g_{4}^{2}}\text{ survives, sixteen moduli survive;}
+\qquad\text{the weight }e^{-S/\hbar}\text{ does not.}\;}
+$$</p>
+<p>No numerical weight is computed, and none should be: $g_{4}$ at the pole is not the case's value. The case is a
+truncation and not a value, so the scalar sector is the error bar on every comparison with the parent. The
+distinction the article draws is between an object's existence and its contribution, and the case's classical limit
+happens to separate the two.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The weight is an exponential, not a correction.</strong> The leading contribution of a saddle is $e^{-S/\hbar}$, so
+   the classical limit removes it rather than making it small.</p>
+</li>
+<li>
+<p><strong>$S$ has no $h/2\pi$ in it.</strong> The action is the curvature square's integral with one dimensionless coupling, so
+   the limit cannot touch it: $S=8\pi^{2}/g_{4}^{2}$ is classical.</p>
+</li>
+<li>
+<p><strong>The configuration is classical.</strong> Self-duality is an equation with no loop-counting parameter, so the
+   instanton remains a solution of the case's field equation.</p>
+</li>
+<li>
+<p><strong>The moduli are geometry.</strong> $16=4+1+11$ counts translations, the dilatation and the orientation of a fixed
+   embedding; the corner moves none of them.</p>
+</li>
+<li>
+<p><strong>The zero modes are an index.</strong> Eight, one per Weyl field, with $2T(\mathbf4)=1$ in the fundamental. An index is
+   a representation count and holds at any coupling.</p>
+</li>
+<li>
+<p><strong>The theta weights are phases.</strong> $e^{i\theta_{4}\varkappa}$ has unit modulus, so the $e^{-S/\hbar}$ argument does
+   not apply and the theta vacuum survives even though the tunnelling between its sectors does not.</p>
+</li>
+<li>
+<p><strong>Two removals, two kinds.</strong> The pole goes because a one-loop coefficient's logarithm is absent; the weight goes
+   because $1/\hbar$ is the loop count. They are not the same statement.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the instanton disappears. The moduli table, the solution and $S$ are the corpus's.</li>
+<li>It is not claimed that the corpus already states the weighting's fate. <em>The Chain</em> prints
+  $e^{-S+\sum JA}$ with no explicit $1/\hbar$; the exponent's fate is this article's claim.</li>
+<li>It is not claimed that a numerical weight is known at any scale. The article is about exponents, not numbers.</li>
+<li>It is not claimed that the theta vacuum's survival is a tunnelling statement. It survives as a formal sum of
+  decoupled sectors, not as a superposition with amplitudes.</li>
+<li>It is not claimed that the corner keeps the instanton's prefactor. The fluctuation determinant is a one-loop
+  object and goes with the loops.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

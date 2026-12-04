@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Transmutation That Is Not the Instanton (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The instanton weight at is built from alone, so deleting the two scalar masses cannot reach it: of the nine corners it is the only one that keeps…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-transmutation-that-is-not-the-instanton-simplified">The Transmutation That Is Not the Instanton (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-transmutation-that-is-not-the-instanton.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The instanton weight $e^{-8\pi^{2}/g_{4}^{2}}=9.0\times10^{-48}$ at $M_{X}$ is built from $g_{4}$ alone,
+so deleting the two scalar masses cannot reach it: of the nine corners it is the only one that keeps both its printed
+number and its subject. The case's own scale is $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$, whose exponent $f/A$ has the
+quartics in the numerator and every sector in the denominator — scalar Hessian, the gauge term
+$3g_{4}^{4}\sum_{a}w_{a}^{2}$, and the Yukawa term. Same shape, different argument. Borrowing the instanton's
+forty-eight orders would attribute the generated scale to the wrong coupling.</p>
+<p>$$
+\boxed{\;e^{-8\pi^{2}/g_{4}^{2}}\ \text{is a function of } g_{4} \text{ alone and the double deletion cannot reach it; the case's scale is } e^{-2(f/A+c)} \text{ with every sector inside } A;\ \text{same shape, different argument.}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The weight has one input.</strong> $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$, of order a hundred at $M_{X}$. No quartic, no
+   fermion and no trace occurs in it, which is why the deletion of two scalar masses leaves it exactly where it was.</p>
+</li>
+<li>
+<p><strong>It is the only corner with both its number and its subject.</strong> The classical corner prints
+   $\alpha_{4}/\pi$ untouched, but that corner is where the case has nothing left to say. The mean-field quarter is a
+   warning, not a number. This corner is untouched because it is the one limit that does not live in the scalar
+   sector.</p>
+</li>
+<li>
+<p><strong>The case's coefficient has three sectors.</strong> $\operatorname{tr}H^{2}$ from the scalars,
+   $3g_{4}^{4}\sum_{a}w_{a}^{2}$ from the connections, and $-4\sum_{i}(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U)^{4}$
+   from the four Dirac fields — all over $64\pi^{2}$.</p>
+</li>
+<li>
+<p><strong>The ratio puts the quartics on top.</strong> The exponent is $f/A$: a quartic form over a sum of determinants. It is
+   large when the quartics are small, and it varies with the direction because both $f$ and $A$ do.</p>
+</li>
+<li>
+<p><strong>An exponent with one coupling has no direction in it.</strong> That is why the instanton cannot explain the selection
+   rule $f/A+c-\ln A$, and why the identity, the even split, the one-against-three and the rank-one directions would
+   be indistinguishable under a borrowed exponent.</p>
+</li>
+<li>
+<p><strong>A reader's test.</strong> Change the quartics. The instanton's exponent does not move; the case's does, in the numerator
+   linearly and in the denominator through $H$. An exponent that never notices the quartics is not the case's.</p>
+</li>
+<li>
+<p><strong>The shape is shared; the magnitude is not.</strong> Both are exponentials of a ratio of couplings, so both point at a
+   running coupling and a logarithm. Only one of them is a number with a size.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the instanton is irrelevant to the case. It is a weight in the gauge sector, which the case
+  leaves untouched; it is only not the case's scale.</li>
+<li>It is not claimed that the case's exponent is smaller or larger than the instanton's. The case does not compute it,
+  because the size is the couplings' and the corpus supplies none of their values.</li>
+<li>It is not claimed that the transmuted scale is a probability or a topology change. It is a stationary point of a
+  potential, which is a different kind of object.</li>
+<li>It is not claimed that the two exponentials are unrelated. They are the same shape, and the article says so; it
+  denies only the identity of their arguments.</li>
+<li>It is not claimed that borrowing the forty-eight orders is arithmetically wrong. It is wrong about what produces
+  the scale.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

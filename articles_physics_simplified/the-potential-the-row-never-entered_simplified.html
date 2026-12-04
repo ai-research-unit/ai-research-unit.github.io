@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Potential the Row Never Entered (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 7 freezes the trace direction and evaluates the potential along it, and that potential is one the deletion never entered. The tree tilt is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-potential-the-row-never-entered-simplified">The Potential the Row Never Entered (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-potential-the-row-never-entered.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> Corner 7 freezes the trace direction and evaluates the potential along it, and that potential is one the
+deletion never entered. The tree tilt is the quartic's, $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}t$ on
+$D$; the one-loop fermion term is built from $y\Xi_{0}$ and contributes a constant, $\partial_{t}V_{1}^{\xi}=0$. Neither
+contains $y'$, so the answer is fixed by the quartic sector and audited exactly: no matching, no tower, no $y'$ budget.</p>
+<p>$$
+\boxed{\;\partial_{t}V_{1}^{\xi}=0,\qquad \partial_{t}V_{\mathrm{tree}}(t=0)=4\lambda_{1}\operatorname{tr}\Xi_{0}^{3}=-96\lambda_{1}v^{3}\ \text{on }D,\qquad\text{neither term contains }y':\ \text{the corner lands on a potential the deletion never entered.}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-corner-freezes">1. What the corner freezes</h3>
+<p>The parameter is $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$, and at zero the trace direction is the heavy one: one component at
+$\mu_{\Xi}+4\mu_{s}$ against fifteen at $\mu_{\Xi}$. A Born–Oppenheimer split inside one row, not a deletion: every row
+stays. The object is the potential on a fixed-$\Xi_{0}$ slice, as a function of $t$.</p>
+<h3 id="2-the-tree-tilt-is-the-quartics-and-the-quartic-is-untouched">2. The tree tilt is the quartic's, and the quartic is untouched</h3>
+<p>The deletion is a Yukawa row; the tilt is made of the scalar quartics, and the one that supplies it,
+$\operatorname{tr}\Xi^{4}$ with its $\lambda_{1}$, is the same row at the same coefficient in both models:</p>
+<p>$$
+4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}=4\lambda_{1}t\,v^{3}\operatorname{tr}D^{3}=4\lambda_{1}t\,v^{3}(-24)=-96\lambda_{1}v^{3}t .
+$$</p>
+<p>With the fifth quartic the coefficient is $-96(\lambda_{1}+\lambda_{5})v^{3}$, the trace-direction article's tilt at $\lambda_{5}=0$.</p>
+<h3 id="3-the-fermion-loop-does-not-move">3. The fermion loop does not move</h3>
+<p>The case's determinant is $\det(iD\!\!\!/\,+y\Xi_{0})$, whose argument has no $t$: $\Xi_{0}$ is the projector's image
+and the projector removes the direction $t$ points along. So the one-loop fermion term is a function of $v$, not of $t$:
+no tilt, no curvature, no displacement — it shifts the level of the potential and leaves every derivative alone.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term of $V$ on the frozen direction</th>
+<th>built from</th>
+<th>holds a fermion mass?</th>
+<th>could it carry $y'$?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the quartic tilt</td>
+<td>the scalar quartics, kept rows</td>
+<td>no</td>
+<td>no: a quartic holds no Yukawa</td>
+</tr>
+<tr>
+<td>the scalar loop</td>
+<td>the quartics' Hessian</td>
+<td>no</td>
+<td>no: the Hessian holds no Yukawa</td>
+</tr>
+<tr>
+<td>the gauge loop</td>
+<td>$\operatorname{tr}\Xi^{2}$ and $g_{4}$</td>
+<td>no</td>
+<td>no: no fermion in the object</td>
+</tr>
+<tr>
+<td>the fermion loop</td>
+<td>$\det(iD\!\!\!/\,+y\Xi_{0})$</td>
+<td>yes</td>
+<td>no: the argument has no trace</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-why-the-audit-is-exact-and-what-a-changed-object-would-have-cost">4. Why the audit is exact, and what a changed object would have cost</h3>
+<p>An approximation can be audited exactly when its object is fixed by the rows the model kept, so checking it needs no
+knowledge of the rows the model lacks. Corner 7 meets that criterion twice: the tilt is a quartic's, and the loop's
+$t$-behaviour is the absence of $t$ from the determinant.</p>
+<p>The contrast makes the point. Corner 6's object is the mass matrix and the deletion is a term in it: the radius moves and
+the corner owes the movement. Corner 8's object is the pressure, which loses a term: the corner owes an absence. Corner
+7's object is the potential's $t$-dependence, and the deletion is not in it: the corner owes nothing, and no term of
+order $y'$ is neglected because there is none in the object.</p>
+<h3 id="5-what-the-corner-finds-instead">5. What the corner finds instead</h3>
+<p>Not in the potential but in the spectrum: the parent's four masses translate together and the case's are pinned. The
+corner's own object cannot see this, but the corner is where the two are read side by side.</p>
+<h3 id="6-the-guard">6. The guard</h3>
+<p>This is a one-loop statement about the tilt, not a claim that $y'$ appears at higher order in the loop. The loop's
+$t$-independence is exact at every order, which is <a href="../articles_physics/independent-at-every-order.html">Independent at Every
+Order</a>'s subject; here the content is narrower: a quartic cannot
+carry a Yukawa coupling.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>Not that $y'$ appears at higher order in this corner's loop: the loop is $t$-independent at every order.</li>
+<li>Not that the corner is uninformative about the deletion: it is where the deletion's effect on the potential is exactly
+  zero, an identity rather than an estimate.</li>
+<li>Not a value for $\lambda_{1}$, $\lambda_{5}$ or $\mu_{s}$, and not a re-derivation of the effective potential.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

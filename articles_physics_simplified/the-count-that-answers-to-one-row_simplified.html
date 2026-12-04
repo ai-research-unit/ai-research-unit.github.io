@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Count That Answers to One Row (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The parent counts forty-six massless real components of sixty-two: thirty from the connections, sixteen from the Weyl fields. The sixteen scalars…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-count-that-answers-to-one-row-simplified">The Count That Answers to One Row (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-count-that-answers-to-one-row.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The parent counts forty-six massless real components of sixty-two: thirty from the connections, sixteen
+from the Weyl fields. The sixteen scalars are massive and are the only components a non-relativistic limit could
+use. This case deletes a scalar mass row, row $5$, and the count does not move: still forty-six of sixty-two.
+Across four categories the count answers to $\mu_{\Xi}$ alone, so the parent's number measures one coefficient and
+not the phase's content. The two articles that report the count moving are reporting a change in $\mu_{\Xi}$'s
+value, not a change in the phase.</p>
+<p>$$
+\boxed{\;\text{still }46\text{ of }62:\ \text{the count answers to }\mu_{\Xi}\text{ alone, so deleting row }5\text{ does not move it.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>deleted row</th>
+<th>$\mu_{\Xi}$</th>
+<th>$\mu_{s}$</th>
+<th>massless count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>none</td>
+<td>nonzero</td>
+<td>nonzero</td>
+<td>$46$</td>
+</tr>
+<tr>
+<td>massless-traceless</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>nonzero</td>
+<td>$61$</td>
+</tr>
+<tr>
+<td>massless-scalar</td>
+<td>$4$ and $5$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>$62$</td>
+</tr>
+<tr>
+<td>this case</td>
+<td>$5$</td>
+<td>nonzero</td>
+<td>$0$</td>
+<td>$46$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The count is a census of massless states.</strong> $15\times2=30$ connections plus $8\times2=16$ Weyl fields give
+   the parent's forty-six. The sixteen scalars are massive, so they are outside it.</p>
+</li>
+<li>
+<p><strong>Row $5$ changes a mass's size.</strong> It puts the trace at $\mu_{\Xi}+4\mu_{s}$ instead of $\mu_{\Xi}$. Deleting it
+   leaves a massive trace either way.</p>
+</li>
+<li>
+<p><strong>The count asks whether a mass vanishes, not how large it is.</strong> That is why a change in the spectrum can leave
+   the count alone.</p>
+</li>
+<li>
+<p><strong>The formula has two brackets.</strong> $46+15\cdot[\mu_{\Xi}=0]$ for the fifteen traceless directions, plus one more
+   when the trace's mass $\mu_{\Xi}+4\mu_{s}$ vanishes too.</p>
+</li>
+<li>
+<p><strong>The formula covers all four categories.</strong> The parent $46$, the massless-traceless $61$, the massless-scalar
+   $62$, this case $46$. No case is a special case.</p>
+</li>
+<li>
+<p><strong>The count answers to row $4$.</strong> Row $5$ can be deleted, restored or resized without moving it.</p>
+</li>
+<li>
+<p><strong>The formula is the claim, not the null result.</strong> "Nothing moved" is thin; "the count is a function of one
+   coefficient" is a statement about all four categories.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the parent's three refusals weaken. The connections still cannot be given a mass, the Weyl
+  fields are still massless at $\Xi=0$, and the temperature inequality still points the wrong way.</li>
+<li>It is not claimed that row $5$ is unphysical or irrelevant. It changes the spectrum, the split and the
+  thermodynamics; it does not change the count.</li>
+<li>It is not claimed that the two count-moving articles are wrong. They are right, and their movements are changes
+  in $\mu_{\Xi}$'s value.</li>
+<li>It is not claimed that the count is a measure of the phase's content. It is a measure of one coefficient's
+  vanishing, applied to a fixed content.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

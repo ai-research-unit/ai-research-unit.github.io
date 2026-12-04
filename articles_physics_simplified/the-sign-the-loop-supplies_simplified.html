@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Sign the Loop Supplies (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the parent the sixteen scalars sit at fifteen times and at once, so decoupling as happens in two steps. The order of the steps is fixed by the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-sign-the-loop-supplies-simplified">The Sign the Loop Supplies (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-sign-the-loop-supplies.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> In the parent the sixteen scalars sit at $\mu_{\Xi}$ fifteen times and at $\mu_{\Xi}+4\mu_{s}$ once, so
+decoupling as $E/\mu_{\Xi}\to0$ happens in two steps. The order of the steps is fixed by the sign of $\mu_{s}$ — a
+number nobody measured. At $\mu_{s}=0$ both thresholds are $\mu_{\Xi}$: one step, no order to fix. Then the loop
+regenerates
+$\mu_{s}^{\lambda}=\frac{\mu_{\Xi}}{16\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$,
+whose sign is set by the quartics, and re-separates the merged threshold by $4\mu_{s}^{\lambda}$. So the question
+the parent could not answer is answered here by the quartics.</p>
+<p>$$
+\boxed{\;\text{both thresholds merge at }\mu_{\Xi},\ \text{so the parent's two-step order is lost; the loop then regenerates }\mu_{s}^{\lambda}\propto\lambda_{1}+10\lambda_{3}+12\lambda_{4},\ \text{and its sign re-separates them.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>level</th>
+<th>thresholds</th>
+<th>intermediate regime</th>
+<th>order to fix</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent at tree</td>
+<td>$\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$</td>
+<td>yes</td>
+<td>$\operatorname{sign}\mu_{s}$</td>
+</tr>
+<tr>
+<td>this case at tree</td>
+<td>$\mu_{\Xi}$ only</td>
+<td>no</td>
+<td>none</td>
+</tr>
+<tr>
+<td>this case at one loop</td>
+<td>$\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}^{\lambda}$</td>
+<td>yes, narrow</td>
+<td>$\operatorname{sign}(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>Two thresholds mean an order.</strong> If the trace is heavier, the fifteen decouple first and the trace is the last
+   scalar left; if the trace is lighter, the reverse. The intermediate theory differs in the two cases.</p>
+</li>
+<li>
+<p><strong>The parent's order is a free sign.</strong> It is fixed by $\operatorname{sign}\mu_{s}$, and the corpus never
+   supplies a value for $\mu_{s}$. The parent can say there are two steps and cannot say which comes first.</p>
+</li>
+<li>
+<p><strong>At the value the structure collapses.</strong> Both thresholds are $\mu_{\Xi}$, so there is one step and nothing to
+   order. The corner is not undefined; it has lost its structure.</p>
+</li>
+<li>
+<p><strong>The loop writes the trace mass back.</strong> The regenerated coefficient is $\mu_{s}^{\lambda}$, a quarter of the
+   one-loop split. It is of order $6\times10^{-4}\mu_{\Xi}$ at $\lambda_{i}\sim0.1$.</p>
+</li>
+<li>
+<p><strong>The new sign is the quartics'.</strong> The sign of $\mu_{s}^{\lambda}$ is set by
+   $\lambda_{1}+10\lambda_{3}+12\lambda_{4}$ and by the logarithm. So the decoupling order becomes a function of
+   the quartics.</p>
+</li>
+<li>
+<p><strong>The new order is not the parent's.</strong> The parent's order was a tree parameter nobody measured. The case's is a
+   quartic combination, and it need not have the same sign.</p>
+</li>
+<li>
+<p><strong>The dependence is stated, the value is not.</strong> The corpus does not evaluate the quartic combination and does
+   not fix the logarithm's sign. The article says what the sign depends on and invents no number.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the sign's value is known. It is a quartic combination nobody has measured.</li>
+<li>It is not claimed that the case recovers the parent's ordering. The two orders come from different numbers.</li>
+<li>It is not claimed that the loop restores a wide two-step regime. The separation is $4\mu_{s}^{\lambda}$, of
+  order $10^{-3}$ of $\mu_{\Xi}$, so the intermediate regime is narrow.</li>
+<li>It is not claimed that the corner is undefined at the value. The parameter $E/\mu_{\Xi}$ exists everywhere; it
+  is the ordering that is absent.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Limit Keeps the Spectrum and Loses the Condensate (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At the massless-traceless case leaves a consistent model: the vacuum, fifteen massless scalars and one mode at. It is not this category&#x27;s model…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-limit-keeps-the-spectrum-and-loses-the-condensate-simplified">The Classical Limit Keeps the Spectrum and Loses the Condensate (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-classical-limit-keeps-the-spectrum-and-loses-the-condensate.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> At $h/2\pi\to0$ the massless-traceless case leaves a consistent model: the vacuum $\Xi=0$, fifteen
+massless scalars and one mode at $4\mu_{s}$. It is not this category's model, because the case's whole subject is
+which orbit the vacuum takes, and an orbit presupposes a nonzero amplitude $\phi_{*}$. The amplitude exists only
+through the one-loop potential, so the corner keeps every formula it touches and removes everything the case is
+about. The inversion is exact and worth saying plainly: the corner is at once the emptiest of the nine, since it
+adds no number, and the most informative, since its emptiness is the proof that the case is loop-generated.</p>
+<p>$$
+\boxed{\;\text{at }h/2\pi\to0:\quad \Xi=0,\quad 15\ \text{at }k^{2}=0,\quad 1\ \text{at }k^{2}+4\mu_{s}=0,\quad \text{and no }\phi_{*},\ \text{no orbit},\ \text{no condensate.}\;}
+$$</p>
+<p><strong>What the corner is asked to do.</strong> Take every loop in the theory away and ask whether the answer survives. It does,
+as a model: the vacuum, the spectrum, the algebra and the ten constants are all there. It does not survive as the
+case's answer, because the case's answer is an amplitude and a direction, and both are objects of the loop.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>tree</th>
+<th>one loop</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the vacuum</td>
+<td>$\Xi=0$</td>
+<td>$\Xi=0$</td>
+</tr>
+<tr>
+<td>the fifteen</td>
+<td>massless</td>
+<td>massless</td>
+</tr>
+<tr>
+<td>the trace</td>
+<td>$4\mu_{s}$</td>
+<td>$4\mu_{s}$</td>
+</tr>
+<tr>
+<td>the amplitude $\phi_{*}$</td>
+<td>undetermined</td>
+<td>$\mu e^{-(f+B)/(2A)-1/4}$</td>
+</tr>
+<tr>
+<td>the direction $\hat U$</td>
+<td>undetermined</td>
+<td>the maximum of $Ae^{-2(f+B)/A}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the row that matters is the last two.</strong> The first three rows are what the corner keeps, and they are the whole
+of the spectrum. The last two are what it loses, and they are the whole of the case. A reader can check the article's
+title against the table in one glance: the kept column is a spectrum, the lost column is a condensate.</p>
+<p><strong>What a reader should not conclude.</strong> That the tree theory is wrong, or that the case is a small correction to it.
+The tree theory is right about everything it can see and blind to the one thing the case is about, and that blindness
+is a property of the class of diagrams and not a defect of the model.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The corner deletes no row.</strong> A loop corrects a coefficient; it is not a term of the density. So eleven rows,
+   seven types and ten constants survive $h/2\pi\to0$. What disappears is the running with $b_{0}=34/3$, the
+   potential on $\phi^{4}\ln(\phi^{2}/\mu^{2})$, and the trace anomaly.</p>
+</li>
+<li>
+<p><strong>The spectrum was never a loop object.</strong> Fifteen at $k^{2}=0$ and one at $k^{2}+4\mu_{s}=0$ are the tree
+   spectrum, so the corner cannot move them. The massive trace owes nothing to the loop.</p>
+</li>
+<li>
+<p><strong>The tree theory has a vacuum and no condensate.</strong> Inside the bounded cone the only constant solution is
+   $\Xi=0$, and the symmetry is unbroken there. A vacuum is not a condensate: the first is where the potential is
+   lowest, the second is a nonzero amplitude with a selected direction. The corner loses the second and keeps the
+   first, which is why the case survives the limit as a model and not as this model.</p>
+</li>
+<li>
+<p><strong>Homogeneity makes the amplitude undetermined.</strong> With $V_{\text{tree}}=\phi^{4}f(\hat U)$,
+   $\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(\hat U)$ vanishes at $\phi=0$ for every direction and nowhere else.
+   The stationarity condition is an identity on the zero set and says nothing about $\phi$. A potential homogeneous
+   of degree four in the amplitude cannot fix the amplitude; that is dimensional analysis, not a defect.</p>
+</li>
+<li>
+<p><strong>The loop supplies the amplitude.</strong> $\partial_{\phi}V_{\text{eff}}=0$ gives
+   $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$, an exponential of a ratio of couplings. The orbit is then chosen by
+   maximising $Ae^{-2(f+B)/A}$; the point on it is a rotation, not a choice.</p>
+</li>
+<li>
+<p><strong>The flat manifolds on the cone's edges are tree-level.</strong> Dimension $7$ or $9$, they exist because the
+   couplings sit on the boundary. They are a tuned phenomenon, not the loop's doing, and not a condensate: the
+   generic case has $\Xi=0$ and no flat manifold at all.</p>
+</li>
+<li>
+<p><strong>The corner inverts its usual role.</strong> Elsewhere $\alpha_{4}/\pi=1.85\%$ is the remainder on a classical result;
+   here the classical result holds no condensate, so the same number is the magnitude of the cause. The number does
+   not change; only its address does.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the classical limit is inconsistent. It is a fine model with a symmetric vacuum, a massless
+  fifteen and one massive trace; it is simply not the model this category studies.</li>
+<li>It is not claimed that the tree theory has no vacuum. It has $\Xi=0$; what it lacks is a condensate.</li>
+<li>It is not claimed that the flat manifolds on the cone's edges are loop objects. They are tree-level and tuned.</li>
+<li>It is not claimed that the case owes an error bar for its deletion. That is the companion article's subject, and
+  the deletion is exact.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Parameter the Answer Splits (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The homogeneous corner is, and it needs a mass. At tree all sixteen scalars have, so the parameter is one number and the corner is healthy — the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-parameter-the-answer-splits-simplified">The Parameter the Answer Splits (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-parameter-the-answer-splits.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The homogeneous corner is $\partial^{2}/m^{2}\to0$, and it needs a mass. At tree all sixteen scalars
+have $\mu_{\Xi}$, so the parameter is one number and the corner is healthy — the first category of the set in
+which the parameter is a single number. At one loop the masses split: fifteen at one value and the trace at
+another, differing by the split the case computes. So the parameter is one number where the case knows nothing,
+two where it knows everything, and the two differ by exactly the case's answer. The corner's own parameter is
+split by the object the corner organises.</p>
+<p>$$
+\boxed{\;\partial^{2}/m^{2}\ \text{is one number at tree and two at one loop, differing by exactly the split the case computes: }B/\mu_{\Xi}\sim10^{-3}.}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>level</th>
+<th>scalar masses at $\Xi=0$</th>
+<th>number of parameter values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the massless cases</td>
+<td>$0$</td>
+<td>undefined</td>
+</tr>
+<tr>
+<td>this case at tree</td>
+<td>$\mu_{\Xi}$ sixteen times</td>
+<td>one</td>
+</tr>
+<tr>
+<td>the parent at tree</td>
+<td>$\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$</td>
+<td>two</td>
+</tr>
+<tr>
+<td>this case at one loop</td>
+<td>two block values</td>
+<td>two</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The parameter is a derivative over a mass.</strong> $\partial^{2}/m^{2}$ small means a mode varies slowly on its own
+   Compton scale. With no mass there is no denominator and no parameter.</p>
+</li>
+<li>
+<p><strong>One mass means one number.</strong> At tree the quadratic form is a multiple of the identity, so all sixteen
+   components share $\mu_{\Xi}$ and the corner has a single value.</p>
+</li>
+<li>
+<p><strong>That is the corner's healthiest moment.</strong> The denominator is nonzero everywhere and the same everywhere;
+   nothing is undefined and nothing is ambiguous.</p>
+</li>
+<li>
+<p><strong>The loop makes it two.</strong> The correction is block-diagonal, so the fifteen and the trace acquire different
+   masses and the parameter takes one value per block.</p>
+</li>
+<li>
+<p><strong>The two differ by the case's answer.</strong> The relative difference is $B/\mu_{\Xi}$, the split the effective
+   theory computes, of order $10^{-3}$.</p>
+</li>
+<li>
+<p><strong>The ambiguity is about quotation, not validity.</strong> Both parameters are finite and both are small when the
+   derivatives are small. The corner survives; a reader must say which block the number belongs to.</p>
+</li>
+<li>
+<p><strong>The corner is indexed by its own subject.</strong> The parameter is built from the masses, and the masses are what
+   the case splits, so the object the corner organises is the object that splits the parameter.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the corner breaks down. A relative difference of $10^{-3}$ is small by the corner's own
+  standard.</li>
+<li>It is not claimed that the split's value or sign is known. The article states its order and that it is the
+  case's answer.</li>
+<li>It is not claimed that the one-loop block masses are pole masses. The pole-mass question needs the
+  field-renormalisation matrix and is left open.</li>
+<li>It is not claimed that the two parameters are independent of the scale. They are built from running masses; the
+  article compares them at a common level.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

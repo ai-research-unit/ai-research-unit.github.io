@@ -317,6 +317,143 @@ was taken.</p>
 <p><strong>The one thing the corner does lose.</strong> It loses interference: the dropped second derivative is what makes two
 amplitudes add with a phase. That loss is real, it is priced by $\varepsilon^{2}$, and it is the only loss the corner
 owns.</p>
+<h2 id="the-corners-edge-is-the-momentum-math118">The Corner's Edge Is the Momentum $p=mc$</h2>
+<p>The map $\beta\mapsto\varepsilon$ is monotone, so the corner has exactly one edge: the velocity at which
+$\varepsilon=1$.</p>
+<p><strong>Where it falls.</strong> $\varepsilon=1$ means $\gamma\beta=1$, which is
+$\beta/\sqrt{1-\beta^{2}}=1$, which is $\beta^{2}=1-\beta^{2}$, which is $\beta=1/\sqrt{2}=0.7071$. At that velocity
+$\gamma=\sqrt{2}$ and $p=mc$, and since $\lambda$ is the reduced de Broglie length $h/2\pi p$, the edge is exactly the
+statement $\lambda=\bar\lambda_C$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\beta$</th>
+<th>$\gamma\beta$</th>
+<th>$\varepsilon$</th>
+<th>$\varepsilon^{2}$</th>
+<th>which side of the edge</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.5$</td>
+<td>$0.577$</td>
+<td>$1.73$</td>
+<td>$3.0$</td>
+<td>long wavelength: corner fails</td>
+</tr>
+<tr>
+<td>$0.7071$</td>
+<td>$1.000$</td>
+<td>$1.00$</td>
+<td>$1.0$</td>
+<td>the edge itself</td>
+</tr>
+<tr>
+<td>$0.9$</td>
+<td>$2.06$</td>
+<td>$0.484$</td>
+<td>$0.23$</td>
+<td>short wavelength: corner works, at $23\%$</td>
+</tr>
+<tr>
+<td>$0.99$</td>
+<td>$7.02$</td>
+<td>$0.1425$</td>
+<td>$0.020$</td>
+<td>corner good to $2\%$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the edge is a momentum and not a velocity.</strong> The phase has one length, $\bar\lambda_C=h/(2\pi\mu_\Xi c)$, and one
+dynamical scale, the momentum. The condition "the wavelength is short compared with the only length available" is
+$p\gg mc$, and it is a condition on momentum. That it can be rewritten as $\beta&gt;1/\sqrt{2}$ is the article's subject:
+the momentum condition and a velocity condition are the same condition because the mass is the only conversion
+factor.</p>
+<p><strong>What the edge says about the corner's name.</strong> The corner is called <em>short-wavelength</em>, and on the phase's content
+short wavelength means relativistic. So the corner is not a non-relativistic limit in disguise; it is the opposite.
+The velocity corner $\beta\to0$ and the adiabatic corner $\varepsilon\to0$ are the two <em>ends</em> of the interval
+$\beta\in(0,1)$, and a reader who expects the adiabatic corner to be the slow one has the arrow reversed.</p>
+<p><strong>The one place the two are easy to conflate.</strong> Both are called "the classical limit" in different articles, and both
+are limits of the same expansion parameter's reciprocal. On the phase's scalars they are the two ends of one
+coordinate, and the corpus's ninth-limit bookkeeping counts them once for that reason.</p>
+<h2 id="the-corner-is-blind-to-which-scalar">The Corner Is Blind to Which Scalar</h2>
+<p>$\varepsilon$ contains no mass. That is a stronger statement than "the mass cancels", and it has a consequence the
+corpus has not drawn.</p>
+<p><strong>The two eigenvalues, one ratio.</strong> The sixteen scalars sit at $\mu_\Xi$ fifteen times and at $\mu_\Xi+4\mu_s$ once.
+Their Compton wavelengths differ. Their adiabatic ratios do not:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>scalar direction</th>
+<th>multiplicity</th>
+<th>$\bar\lambda_C$</th>
+<th>$\varepsilon$ at $\beta=0.9$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>traceless, $\mu_\Xi$</td>
+<td>$15$</td>
+<td>$h/(2\pi\mu_\Xi c)$</td>
+<td>$0.484$</td>
+</tr>
+<tr>
+<td>trace, $\mu_\Xi+4\mu_s$</td>
+<td>$1$</td>
+<td>$h/(2\pi(\mu_\Xi+4\mu_s)c)$</td>
+<td>$0.484$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What that means for the two-threshold row.</strong> The decoupling limit of that row is run by $E/\mu_\Xi$, which is
+sensitive to which eigenvalue is being crossed. The adiabatic corner is run by $1/(\gamma\beta)$, which is not. So the
+adiabatic corner cannot resolve the two thresholds: it assigns the same small parameter to all sixteen scalars and
+therefore cannot say which of them has been integrated out. That is not a defect of the corner; it is the reason the
+decoupling article needs a different ratio, and the difference between the two ratios is the difference between a
+kinematic coordinate and a mass ratio.</p>
+<p><strong>Why the blindness is exact.</strong> $\varepsilon=mc/p$ cancels the mass against the momentum only if the momentum is the
+same for every species. In a bath at temperature $T$ the typical momentum is the same for all relativistic species,
+and for a species at rest the momentum is zero for all of them. So the cancellation is not an approximation; it holds
+wherever the corner is applied uniformly.</p>
+<p><strong>What would break it.</strong> A species with a different momentum distribution — a non-thermal component, or a species
+coupled to a different bath — would have its own $\varepsilon$. The phase has one bath, and its own thermodynamics
+article says so, so the blindness holds throughout the corner's domain.</p>
+<h2 id="the-first-correction-is-a-total-derivative">The First Correction Is a Total Derivative</h2>
+<p>The corner's error is $\varepsilon^{2}$ and not $\varepsilon$, and the reason is worth stating because the article
+leans on it.</p>
+<p><strong>The transport equation.</strong> Write the scalar's field as $A\,e^{iS/\hbar}$ with $A$ and $\partial S$ slowly varying.
+The leading order gives the eikonal equation $(\partial S)^{2}=m^{2}c^{2}$; the next order gives a transport equation
+for $A$. That equation is a divergence, $\partial\cdot(A^{2}\partial S)=0$, which is conservation of a current and not
+a dynamical equation for the amplitude.</p>
+<p><strong>Why a divergence costs nothing at first order.</strong> A term that is a total derivative can be removed by a redefinition
+of the phase; it shifts $S$ and leaves $|A|^{2}$ unchanged. So the first correction to what an interference
+measurement sees is not $\varepsilon$ but the next term, and the next term is quadratic.</p>
+<p><strong>What that buys the corner.</strong> The corner's error bar is exactly computable once $\beta$ is known. There is no
+coefficient to compute and no scheme to choose: the remainder is $\varepsilon^{2}$, and the table above evaluates it
+at every velocity. That is unique in the corpus — every other remainder is either a symbol, an import or an unpaid
+ignorance.</p>
+<p><strong>What it does not buy.</strong> It does not make $\varepsilon$ a parameter of the theory. A computable remainder on a
+kinematic coordinate is still a computable remainder on a coordinate, and the phase's content is not tested by it.</p>
+<h2 id="a-coordinate-not-a-parameter">A Coordinate, Not a Parameter</h2>
+<p>The corpus's count of limits distinguishes those whose small parameter is a parameter of the theory from those whose
+small parameter is a property of a process. This corner is the second kind, and the distinction is exactly what makes
+it a duplicate.</p>
+<p><strong>The test.</strong> Vary the ten constants and ask whether the small parameter moves. $\varepsilon=1/(\gamma\beta)$ does
+not: it is fixed by the kinematics of whatever process one studies, and it takes every value in $(0,\infty)$ for a
+single choice of the constants. A parameter of the theory would be a number the constants set; this is a number the
+experimenter sets.</p>
+<p><strong>Why that is not a demotion.</strong> A coordinate can be the most useful object in a calculation. The eikonal equation and
+the transport equation are the WKB category's working tools, and the corpus's inelastic and eikonal articles use
+them. What the coordinate cannot do is <em>distinguish</em> the phase from any other theory with a massive scalar, because
+the coordinate is a property of the kinematics and the kinematics are shared.</p>
+<p><strong>The contrast with the ratio article.</strong> There is one limit in the phase's list whose small parameter is a number the
+theory owns, the ratio $\mu_\Xi/(\mu_\Xi+4\mu_s)$. That one moves when the constants move, and it is the only one for
+which "the limit is a statement about the theory" is true. The adiabatic corner is the cleanest example of the other
+kind: a limit whose parameter is exact, computable, and borrowed from the process rather than from the content.</p>
+<p><strong>The summary in one line.</strong> The corner prints another corner's number because the phase supplies one length and one
+mass, and one length and one mass can produce only one ratio between them — so every "short-wavelength" statement
+about the scalars is a statement about velocity, whether or not the article says so.</p>
 <h2 id="what-this-article-adds">What This Article Adds</h2>
 <p>The corpus states that the adiabatic ratio is $1/(\gamma\beta)$ on the scalars, in a parenthesis, and states
 separately that the WKB corner loses its spin to the massless fermions. No article puts the two statements together

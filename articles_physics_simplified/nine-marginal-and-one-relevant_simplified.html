@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nine Marginal and One Relevant (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The phase&#x27;s display has eleven rows, nine marginal and two relevant. Rows 4 and 5 are the only rows of operator dimension two, and each carries a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="nine-marginal-and-one-relevant-simplified">Nine Marginal and One Relevant (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/nine-marginal-and-one-relevant.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The phase's display has eleven rows, nine marginal and two relevant. Rows 4 and 5 are the only rows of
+operator dimension two, and each carries a coefficient of dimension two. Deleting row 4 — the mass term
+$\operatorname{tr}\Xi^{2}$ — turns "nine marginal and two relevant" into nine marginal and one relevant, and turns
+eleven rows into ten. That is not bookkeeping: the cut's second reading, $d_{\mathrm{op}}+d_{\text{coeff}}\le4$ with
+$d_{\text{coeff}}\ge0$ (no coefficient of negative mass dimension), is what makes the count exact rather than
+incidental.</p>
+<p>$$
+\boxed{\;\underbrace{11}_{\text{rows}}\to\underbrace{10}_{\text{rows}},\qquad \underbrace{9+2}_{\text{marginal}+\text{relevant}}\to\underbrace{9+1}_{\text{marginal}+\text{relevant}},\qquad \text{and the cut's second reading is what makes the count exact.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>the phase</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows</td>
+<td>$11$</td>
+<td>$10$</td>
+</tr>
+<tr>
+<td>marginal</td>
+<td>$9$</td>
+<td>$9$</td>
+</tr>
+<tr>
+<td>relevant</td>
+<td>$2$</td>
+<td>$1$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The neighbouring leaf is the check.</strong> The corpus's adjacent case deletes both rows and predicts eight marginal
+and no relevant parameters. Each deletion removes one relevant parameter and no marginal one, because the two deleted
+rows are exactly the two relevant rows.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the leaf</th>
+<th>rows</th>
+<th>marginal</th>
+<th>relevant</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the phase</td>
+<td>$11$</td>
+<td>$9$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>this case</td>
+<td>$10$</td>
+<td>$9$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>the massless-scalar case</td>
+<td>$9$</td>
+<td>$9$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why a second leaf is worth the space.</strong> A count that changes one unit per deletion could be an accident of
+arithmetic. A count that moves $2\to1\to0$ along one axis, holding the other fixed, is a statement about dimensions,
+and the adjacent leaf is what turns the assertion into a check.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>Marginal means a dimensionless coefficient.</strong> A marginal row's coefficient is a pure number, so the row is
+   scale-invariant at tree level. A relevant row's coefficient has positive dimension, so it is a mass.</p>
+</li>
+<li>
+<p><strong>The operator's dimension alone does not classify.</strong> All eleven rows have $d_{\mathrm{op}}\le4$ and six have
+   exactly four. The difference between $\operatorname{tr}\Xi^{2}$ and $\operatorname{tr}\Xi^{4}$ is the coefficient's
+   dimension, two against zero.</p>
+</li>
+<li>
+<p><strong>Two masses, two rows.</strong> $\mu_{\Xi}$ owns $\operatorname{tr}\Xi^{2}$ and $\mu_{s}$ owns $(\operatorname{tr}\Xi)^{2}$,
+   so the number of relevant parameters equals the number of mass rows: two in the phase, one here.</p>
+</li>
+<li>
+<p><strong>The deletion removes one of each.</strong> Row 4 goes, row 5 stays: eleven rows to ten, two relevant to one, ten
+   constants to nine, and nine marginal unchanged because the deleted row was not marginal.</p>
+</li>
+<li>
+<p><strong>The first reading of the cut is wrong.</strong> "No operator above dimension four" read as $d_{\mathrm{op}}\le4$ would
+   exclude the mass terms, whose operator dimension is two. The ceiling is on the row, not the operator.</p>
+</li>
+<li>
+<p><strong>The second reading is the exact one.</strong> $d_{\mathrm{op}}+d_{\text{coeff}}\le4$ with $d_{\text{coeff}}\ge0$ says no
+   coefficient has negative dimension. A negative-dimension coefficient needs a scale, and the phase names none.</p>
+</li>
+<li>
+<p><strong>Under the second reading the count is forced.</strong> Among the written rows only 4 and 5 have $d_{\mathrm{op}}=2$;
+   the rest have $d_{\mathrm{op}}=4$ and hence dimensionless coefficients. So a dimensionful coefficient can sit only
+   on those two, and one deletion removes exactly one relevant parameter.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the low-energy corner is weakened. Its statement, its excluded operators above the ceiling
+  and its unpaid $(E/\Lambda)^{2}$ are all unchanged.</li>
+<li>It is not claimed that the nine marginal rows are scale-invariant after the loop. They are marginal at tree level;
+  the dilatation of the fifteen's sector is anomalous at one loop.</li>
+<li>It is not claimed that $\mu_{s}$ has a value or a sign, or that its row could not have been the one deleted. The
+  other leaf of the lattice deletes it, and the arithmetic is symmetric.</li>
+<li>It is not claimed that the count is a coincidence of which operators were written. It follows from the ceiling's
+  second clause.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

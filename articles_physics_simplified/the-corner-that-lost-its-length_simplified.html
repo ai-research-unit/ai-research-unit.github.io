@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner That Lost Its Length (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The short-wavelength corner is built on with. At fifteen of the sixteen scalars have, so the numerator is undefined for them; the parent&#x27;s m at is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-that-lost-its-length-simplified">The Corner That Lost Its Length (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-corner-that-lost-its-length.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The short-wavelength corner is built on $\varepsilon=\bar\lambda_{C}/\lambda$ with
+$\bar\lambda_{C}=\hbar/2\pi mc$. At $\Xi=0$ fifteen of the sixteen scalars have $m=0$, so the numerator is undefined
+for them; the parent's $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$ is a number only because the parent's scalars carry
+$\mu_{\Xi}$. And because a massless mode has no rest frame, the identity $\varepsilon=1/(\gamma\beta)$ — the corner's
+prize — is undefined on the same fifteen. The corner survives on the trace mode alone, and is restored on all sixteen
+off the vacuum.</p>
+<p>$$
+\boxed{\;\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\lambda}\ \text{and}\ \varepsilon=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the fifteen's mass at $\Xi=0$</td>
+<td>$\mu_{\Xi}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>their Compton wavelength</td>
+<td>$5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$</td>
+<td>undefined</td>
+</tr>
+<tr>
+<td>the corner on the fifteen</td>
+<td>a number</td>
+<td>no numerator</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the corner was for.</strong> It expands an action in $\varepsilon$: the eikonal phase at order $\varepsilon^{-1}$,
+the prefactor at order $\varepsilon^{0}$, the curvature corrections after that. A large $\varepsilon$ means the series
+is useless and one says so. An undefined $\varepsilon$ is worse: there is no series, so neither "inapplicable" nor
+"exactly zeroth order" describes the fifteen.</p>
+<p><strong>What the trace keeps that the fifteen cannot have.</strong> The trace has the whole series, prefactor included, because its
+mass is $4\mu_{s}$ at every background. The fifteen have an exactly quadratic action instead, so their "all orders"
+are one term and they are exact for a different reason than the trace's expansion is approximate.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The parameter is a ratio of lengths.</strong> $\varepsilon=\bar\lambda_{C}/\lambda$ compares the field's own length with
+   the wavelength of its amplitude's variation. The connections and Weyl fields were never given a $\bar\lambda_{C}$;
+   the corner was only ever applied to the scalars.</p>
+</li>
+<li>
+<p><strong>The numerator diverges at $\Xi=0$.</strong> For fifteen scalars $m=0$, so $\hbar/2\pi mc$ has a zero in its
+   denominator. This is not a limit: the coefficient is set to zero, and there is no finite length left behind.</p>
+</li>
+<li>
+<p><strong>The parent's m is the deleted mass.</strong> $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$ is $\hbar/2\pi\mu_{\Xi}c$
+   evaluated where $\mu_{\Xi}\neq0$. Carry that number here and a deleted coefficient travels with it.</p>
+</li>
+<li>
+<p><strong>No rest frame, no velocity reading.</strong> $\gamma=1/\sqrt{1-\beta^{2}}$ needs a frame where the mode is at rest. A
+   massless mode moves at $c$ in every frame, so $\gamma$ is undefined and $\varepsilon=1/(\gamma\beta)$ has no value.</p>
+</li>
+<li>
+<p><strong>Both readings fail together.</strong> The adiabatic reading needs a length; the velocity reading needs a frame. On the
+   fifteen at $\Xi=0$ neither is available, and for the same reason.</p>
+</li>
+<li>
+<p><strong>The trace keeps its length.</strong> One mode at $4\mu_{s}$ has a Compton wavelength $\hbar/4\pi\sqrt{\mu_{s}}c$,
+   independent of $\mu_{\Xi}$, so the corner applies to it exactly as in the parent.</p>
+</li>
+<li>
+<p><strong>Off the vacuum the corner returns.</strong> At $\phi\neq0$ the fifteen's masses are $h_{i}\phi^{2}$, which vanish only
+   at $\phi=0$. At the condensate those masses are loop-generated, of order $A\phi_{*}^{2}$, so the restored length
+   is not the parent's.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the corner is empty. It states a true relation on the trace, and on all sixteen at every
+  displaced background.</li>
+<li>It is not claimed that the fifteen have a length that is merely large. They have none at $\Xi=0$: the coefficient
+  is absent, not small.</li>
+<li>It is not claimed that the connections or Weyl fields lost anything here. They were massless in the parent too, and
+  the corner never applied to them.</li>
+<li>It is not claimed that the restored length at the condensate is the parent's $5.0\times10^{-21}$ m. It is a loop
+  output, of order $A\phi_{*}^{2}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

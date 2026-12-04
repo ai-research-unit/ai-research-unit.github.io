@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner That Was Made of the Coupling: No Debye Length and Fourteen Charges Nothing Carries (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At the high-temperature corner keeps its small parameter and loses its one length: the Debye length diverges rather than shrinking, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-that-was-made-of-the-coupling-no-debye-length-and-fourteen-charges-nothing-carries-simplified"><strong>The Corner That Was Made of the Coupling: No Debye Length and Fourteen Charges Nothing Carries (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-corner-that-was-made-of-the-coupling.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> At $g_{4}=0$ the high-temperature corner keeps its small parameter and loses its one length: the Debye
+length diverges rather than shrinking, and the fourteen independent chemical potentials that appear carry nothing, so
+the fugacity limit they seem to license is empty.</p>
+<p>$$
+\boxed{\;\text{parent}:\ \lambda_{D}\sim\frac{1}{g_{4}T}\ \text{and no potentials};\qquad \text{case}:\ \lambda_{D}\to\infty\ \text{and }14\ \text{independent potentials, none populated.}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-parents-length-is-made-of-the-coupling">1. The parent's length is made of the coupling</h3>
+<p>At $g_{4}\neq0$ and $T\gg\mu_{\Xi}$ the temporal component of the connection gets a thermal mass from its own
+one-loop self-energy,</p>
+<p>$$
+m_{D}^{2}=g_{4}^{2}T^{2}\Bigl(\tfrac13 C_{A}+\tfrac16 N_{f}+\cdots\Bigr),\qquad C_{A}=4,\quad N_{f}=4,
+$$</p>
+<p>with the adjoint term largest and every term positive. The static potential is therefore screened over
+$\lambda_{D}\sim1/(g_{4}T)$ — the only length the phase has besides the scalars' Compton wavelength. The corpus
+prints its size once, for the adjoint term alone at $g_{4}=0.854$ and $T=250\ \mathrm{TeV}$:
+$\lambda_{D}\approx8\times10^{-22}\ \mathrm{m}$.</p>
+<h3 id="2-at-the-value-the-length-diverges">2. At the value the length diverges</h3>
+<p>$m_{D}^{2}$ is proportional to $g_{4}^{2}T^{2}$, so at the value it is zero for the reason a square is zero: the
+temporal mode's self-energy has no vertex to be built from. The length is the inverse of the coupling, so it does not
+shrink — it becomes infinite. This is the point to hold against the reflex that deleting a coupling deletes a
+quantity by making it small.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>the parent, $g_{4}\neq0$</th>
+<th>the case, $g_{4}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Debye mass</td>
+<td>$\propto g_{4}^{2}T^{2}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>screening length</td>
+<td>$1/(g_{4}T)$</td>
+<td>infinite</td>
+</tr>
+<tr>
+<td>gauge algebra</td>
+<td>non-abelian</td>
+<td>abelian</td>
+</tr>
+<tr>
+<td>chemical potentials</td>
+<td>none</td>
+<td>fifteen, fourteen independent</td>
+</tr>
+<tr>
+<td>dimensional endpoint</td>
+<td>a $3$d gauge theory</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p>The corpus says it twice: "the free connection gas has no Debye length, and its finite-temperature behaviour is a
+blackbody's", and "No dispersion depends on $g_{4}$, because no dispersion could: the coupling is gone from the
+equations." Neither is a statement about a small coupling.</p>
+<h3 id="3-the-corner-is-not-empty">3. The corner is not empty</h3>
+<p>At $g_{4}=0$ the algebra is abelian, the fifteen currents close ordinarily, and the state space gains fifteen
+chemical potentials:</p>
+<p>$$
+\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\sum_{k}\mu_{k}\,\mathrm{d}\rho_{k}+\sum_{a=1}^{15}\varkappa_{a}\,\mathrm{d}q_{a}.
+$$</p>
+<p>One is not independent — the condensate's $\mathrm{U}(1)$ direction is the trace flow, its charge a function of
+$\sum_{k}\rho_{k}$ — so the count is fifteen currents and fourteen independent potentials. In the parent the fifteen
+charges are Gauss constraints: a constraint removes states, a potential labels them.</p>
+<h3 id="4-the-fugacity-limit-is-refused-and-more-sharply-than-the-parents">4. The fugacity limit is refused, and more sharply than the parent's</h3>
+<p>A reader will ask whether $z=e^{\mu/T}\to0$, refused in the parent, is now licensed. It is not: "a chemical potential
+whose charge nothing carries is a parameter with no conjugate density, and the honest statement is that the case's
+fifteen $\varkappa_{a}$ are unpopulated."</p>
+<p>The refusal is stronger than the parent's because the obstacle has moved. In the parent there is no charge variable to
+conjugate; in the case there is, and it is zero for every state, so $z\to0$ is satisfied by every state at once. A
+limit needs a family the parameter orders; here the derivative $\partial\varepsilon/\partial q_{a}$ exists, is
+well defined, and is constant.</p>
+<h3 id="5-the-static-sector-is-a-free-fields">5. The static sector is a free field's</h3>
+<p>The Matsubara expansion is unchanged, because it is a property of the measure and not of the vertices. What changes
+is what the static mode does: at $g_{4}\neq0$ the heavy modes generate its screening mass, and at the value they
+generate zero, so the static mode is a free field with a free field's propagator. The reduction still happens; it
+arrives at a free theory.</p>
+<p>The count is thirty: two transverse polarisations per label, fifteen labels, with the longitudinal and timelike modes
+removed by a Gauss law whose right-hand side is zero. Then</p>
+<p>$$
+\varepsilon_{\mathrm{cxn}}=\pi^{2}T^{4},\qquad p=\frac{\varepsilon}{3},\qquad s=\frac{4\pi^{2}}{3}T^{3},
+$$</p>
+<p>because $30\cdot\tfrac{\pi^{2}}{30}=\pi^{2}$ exactly. A different polarisation count would leave a coefficient that
+is not $\pi^{2}$, so the number checks the count.</p>
+<h3 id="6-two-absences-one-cause-and-the-inversion">6. Two absences, one cause — and the inversion</h3>
+<p>The same zero deletes the screening length and the equilibration time. The exchange term is
+$-g_{4}f_{abc}A_{b}X_{c}$, so the relaxation rate is of order $g_{4}^{2}$ and at the value it is zero: the two baths
+keep whatever temperatures their history gave them, and a two-temperature state is generic rather than fine-tuned.
+Its stress is not an equilibrium stress, though its trace still vanishes as the sum of two zeros.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$g_{4}$</th>
+<th>screening length</th>
+<th>independent potentials</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0$</td>
+<td>infinite</td>
+<td>$14$</td>
+</tr>
+<tr>
+<td>any $g_{4}\neq0$</td>
+<td>$1/(g_{4}T)$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>There is no middle row. The parent's corner has a length and no potentials; the case's has potentials and no length;
+no value of $g_{4}$ gives both. The two are exchanged across a point, not traded continuously.</p>
+<h3 id="7-the-endpoint-and-what-still-computes">7. The endpoint, and what still computes</h3>
+<p>At $T\gg\mu_{\Xi}$ the parent reduces to a three-dimensional gauge theory, and the reduction's coupling is built from
+$g_{4}$ and $T$. At the value there is no dimensionally reduced gauge theory to arrive at, because that coupling is
+the one that vanished. What remains is a blackbody with thirty degrees of freedom — the corner's honest output, and a
+thermodynamic statement of the same kind the potentials are.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>That nothing happens at high temperature. Something does: fourteen independent potentials appear, the static sector
+  becomes a free field's, and the connection gas becomes a blackbody.</li>
+<li>That the fugacity limit is licensed. It is available in form and empty in content, and the emptiness is the
+  article's second result.</li>
+<li>That the fourteen potentials are a gain in physics, or that they are populated. They are well defined, conserved,
+  and conjugate to nothing that a state carries.</li>
+<li>That the value deletes the corner. The parameter $\mu_{\Xi}/T$ survives untouched; only the length it was used to
+  reach is gone.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
