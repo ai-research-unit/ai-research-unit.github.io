@@ -178,6 +178,121 @@ the internal audit says so in the article's own words: the error "is nowhere sta
 only the inference that $0.0570$ is exact in the limit. The difference between those two sentences is the article's
 contribution to the corpus's bookkeeping.
 
+## What Else the Limit Keeps and Drops
+
+The homogeneous limit is not a single decision. It is a rule applied to every term in the effective action, and the
+rule is: keep what is a function of $\rho$ at zero derivative, drop what multiplies a derivative.
+
+| object in $\Gamma[\rho]$ | kept? | why |
+|---|---|---|
+| $V_{\mathrm{eff}}(\rho)$ | yes, to all orders | no derivative |
+| $Z(\rho)$ as a number | yes, evaluated at the background | the kinetic term is restored |
+| $Z(\rho)$'s field dependence | no | it multiplies $(\partial\rho)^{2}$ |
+| $W(\rho)(\partial\rho)^{4}$ | no | higher derivative, and inside the derivative cut |
+| the Hessian's eigenvalues at $\rho$ | yes | they are $\rho$-dependent constants |
+| the one-loop vacuum energy | yes | a constant, and it shifts $\rho$ |
+
+**What the second and third rows are doing.** They are the whole limit. A reader who reads "homogeneous" as "no
+kinetic term" has confused this limit with the ultralocal candidate; a reader who reads it as "no field dependence
+anywhere" has confused it with the derivative cut. The limit keeps every constant the background generates and drops
+every coefficient that multiplies a gradient of the background, and those are two different sets.
+
+**Why the Hessian counts as kept.** The Hessian is a function of $\rho$, but it is not a derivative of $\rho$: it is a
+matrix of second derivatives *with respect to the fields*, evaluated at the point $\rho$. So it is a $\rho$-dependent
+number, exactly like $V_{\mathrm{eff}}$, and no limit on derivatives touches it. The operator/field distinction is the
+one that matters, and it is easy to lose: $\partial^{2}V/\partial\chi^{2}$ has two derivatives in it, and neither is a
+spacetime derivative.
+
+## Why the Identity Background Is Doing the Work
+
+The number $0.0570$ is the scalar Hessian's coefficient and nothing else's, and that is a property of one background.
+
+**The mechanism.** The background $\Xi_{0}=(\rho/2)\mathbb{1}$ is proportional to the identity, and the identity
+commutes with every generator of $\mathrm{SU}(4)$. So the vector mass matrix, which is built from the commutators
+$[\Xi_{0},T^{a}]$, vanishes identically, and the gauge determinant is $\rho$-independent. The ghost determinant is
+built from the same commutators and is also $\rho$-independent.
+
+**What a generic background would do.** Take a background in the Cartan direction, $\Xi_{0}\propto\operatorname{diag}(a,b,c,-a-b-c)$.
+Then $[\Xi_{0},T^{a}]\neq0$ for the charged generators, the vector mass matrix has $\rho$-dependent eigenvalues, and the
+gauge determinant contributes a term of the same $\rho^{4}\ln\rho^{2}$ form with a coefficient that depends on the
+direction. The number would no longer be $9\lambda_{1}^{2}/16\pi^{2}$; it would be that plus a gauge part.
+
+| background | vector mass matrix | gauge contribution to $\rho^{4}\ln\rho^{2}$ | scalar coefficient |
+|---|---|---|---|
+| $(\rho/2)\mathbb{1}$ | zero | none | $9\lambda_{1}^{2}/16\pi^{2}$ |
+| Cartan, generic | $\rho$-dependent | yes | $9\lambda_{1}^{2}/16\pi^{2}$ plus the gauge part |
+| traceless, generic | $\rho$-dependent | yes | not $9\lambda_{1}^{2}/16\pi^{2}$: the Hessian splits |
+
+**Why the corpus's background is the one it is.** Because the vacuum is $\Xi=0$ and the symmetric point is the
+identity direction; the article computing the potential computes it where the symmetry is largest. That is a
+legitimate choice and a simplifying one, and the two properties should not be confused: the background is the
+*simplest*, and it is also the one where the count is cleanest. A reader who takes $0.0570$ as "the coefficient of the
+phase's one-loop potential" has taken a value at one point of the background space for a property of the space.
+
+**The consequence for the limit's error.** Since the limit is exact at the background where it is applied, the error
+it owes is not an error of the background but an error of the *gradient*. That is the next section, and it is where
+the two approximations separate: the background choice is exact, the derivative truncation is not.
+
+## The Size of the Error the Limit Owes
+
+The article's claim is that the error is nowhere stated. It is worth saying what shape the error has, because the
+shape is derivable even though the coefficient is not.
+
+**The ratio that sets it.** A fluctuation of the background with wavenumber $k$ compares the dropped term
+$Z(\rho)(\partial\rho)^{2}\sim Zk^{2}\rho^{2}$ with the kept term $V\sim m^{2}\rho^{2}$. The ratio is $k^{2}/m^{2}$,
+and the limit's error on the potential's coefficient is therefore
+
+$$
+\left(\frac{k}{m}\right)^{2}=\left(\frac{2\pi\bar\lambda_C}{\lambda}\right)^{2}=(2\pi\varepsilon)^{2},
+$$
+
+with $\varepsilon=\bar\lambda_C/\lambda$ the adiabatic ratio of the neighbouring article.
+
+**Why the two errors are the same number.** The homogeneous limit's error and the adiabatic corner's error are the same
+ratio, because both ask how fast the background varies compared with the only length the field has. That is not a
+coincidence of notation; it is the same question asked about two different objects, and the corpus's nine limits
+count them separately because they are applied to different quantities.
+
+**What the article can and cannot say about it.** It can say the error is $(2\pi\varepsilon)^{2}$ in shape and that it
+vanishes with the gradient. It cannot say its size, because neither $\lambda$ nor $m$ is fixed: the relevant
+wavelength is set by whatever configuration one applies the potential to, and $m=\mu_\Xi$ has no value. So the error is
+a function of two unknowns, and the honest statement is exactly the one the internal audit makes: nowhere stated.
+
+**Why the shape still matters.** Because it tells a reader where the limit is safe. If the configuration of interest
+has $\lambda\gg\bar\lambda_C$, the error is small and the limit is a good approximation. If it has
+$\lambda\sim\bar\lambda_C$, the error is of order $(2\pi)^{2}$, which is to say the limit has failed. So the limit has
+a domain, and the domain is stated by the shape even though the size is not.
+
+## Where the Number Lands
+
+The coefficient $0.0570\lambda_{1}^{2}$ is used in three places in the corpus, and each use inherits the limit's
+status.
+
+**The sign flip.** The force-free case's effective theory has a scalar term $+0.0570\lambda_{1}^{2}\rho^{4}\ln\rho^{2}$
+and a fermion term $-\tfrac14y^{4}\rho^{4}\ln\rho^{2}/16\pi^{2}$, and the two compete. The flip sits at
+$y=2.449\sqrt{\lambda_{1}}$. That number is a ratio of two coefficients, and the ratio is exact inside the limit even
+though neither coefficient's absolute size is observable.
+
+**The mass spectrum.** The Hessian's eigenvalues at the background are the tree-level masses shifted by the one-loop
+logarithms. The limit keeps them, because they are $\rho$-dependent numbers and not derivatives, so the spectrum at a
+constant background is a limit-exact object.
+
+**The vacuum energy.** The one-loop constant term shifts where the potential is minimised. It is kept by the limit for
+the same reason and is the least interesting of the three, because a constant can be absorbed into the cosmological
+term and the phase does not fix that term anyway.
+
+| use of $0.0570$ | what it needs from the limit | status inside the limit |
+|---|---|---|
+| the sign flip at $y=2.449\sqrt{\lambda_{1}}$ | the ratio of the two log coefficients | exact |
+| the mass spectrum at a constant background | the Hessian's eigenvalues | exact |
+| the vacuum energy's shift | the constant term | exact, and unobservable here |
+
+**What the table means for the corpus's confidence.** Every use is a use of a *ratio* or of a *$\rho$-dependent
+number at a point*, and the limit is exact for both. So the corpus's reliance on $0.0570$ is not a reliance on an
+unpriced approximation; it is a reliance on an exact statement inside a limit whose distance from the physical
+configuration is unstated. The distinction is the article's whole point, and it is the distinction between "the number
+is right" and "the number applies".
+
 ## What This Article Adds
 
 The corpus states the number $0.0570\lambda_1^{2}$ and states, in the internal audit, that the homogeneous limit is

@@ -58,6 +58,27 @@ Eight limits hold the field list. The low-energy limit moves operators, the high
 
 A second origin arrives with a new parameter list. This arrives with the same ten constants and a remainder, because the tower's coefficients are functions of parameters already present. Direction matters too: $\mu_\Xi\to\infty$ leaves the count fixed, while a parameter sent to zero deletes a row.
 
+### 8. The two intermediate theories are different theories
+
+If the trace freezes first, fifteen traceless scalars survive, charged in the adjoint minus trace, and every gauge vertex of the density survives. If the fifteen freeze first, one neutral singlet survives: its covariant derivative is the ordinary one, because the connection is traceless and commutes with the identity, and it has no gauge vertex at all.
+
+| sequence | light scalars | charged? | gauge vertices |
+|---|---|---|---|
+| trace frozen first | $15$, traceless | yes | all of them |
+| fifteen frozen first | $1$, the trace | no | none for the scalar |
+
+### 9. The endpoint is the density plus a tower
+
+Integrating out a scalar at tree level turns each exchange into a local vertex suppressed by $1/m^{2}$, and every induced term is dimension six: $(\bar\xi\xi)^{2}$, $(\bar\xi\xi)\mathrm{Tr}\,\Xi^{2}$, $(\partial\Xi)^{2}\mathrm{Tr}\,\Xi^{2}$, $\mathrm{Tr}\,\Xi^{6}$. The endpoint is therefore not the density with a row deleted but the density with a row deleted and an appendix added — and the appendix is not among the eleven rows.
+
+### 10. The sequence changes the list, not just the numbers
+
+In the traceless sequence the operators carry traceless-matrix insertions; in the singlet sequence the heavy field is matrix-valued and the contractions run through the adjoint. The same operator arrives with a different coefficient, and one sequence's operator couples two sectors where the other's reduces to a renormalisation of a single field's own terms. So the unknown sign of $\mu_s$ leaves a *set* of two endpoints, and the phase's content does not choose between them.
+
+### 11. The remainder is a sum, and even its size depends on the sign
+
+The corrections come one per eigenvalue, so the remainder is a sum of two terms in $(E/\mu_\Xi)^{2}$ and $(E/(\mu_\Xi+4\mu_s))^{2}$. If $\mu_s>0$ the first dominates; if $\mu_s<0$ the second does. Both are symbolic, because neither mass has a value.
+
 ## What Is Not Claimed
 
 - It is not claimed that $\mu_s$ has a value, a sign, or a preferred sign; the order of the thresholds is genuinely unknown.

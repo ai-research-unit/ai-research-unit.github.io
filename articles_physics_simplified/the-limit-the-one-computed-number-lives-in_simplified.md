@@ -59,6 +59,22 @@ Every other corner prints its remainder: $1.85\%$ for the loop, $25\%$ and a war
 
 It does not license "$0.0570$ is exact in the phase"; it licenses only "$0.0570$ is exact in the limit". The difference between those sentences is the article's point. Filling the gap would need the $O(\partial^{2}/m^{2})$ correction at a physically relevant background, which the corpus does not have.
 
+### 8. The rule, applied term by term
+
+Keep what is a function of $\rho$ at zero derivative; drop what multiplies a derivative. So $V_{\mathrm{eff}}$ stays to all orders, $Z(\rho)$ stays as a number and loses its field dependence, $W(\rho)(\partial\rho)^{4}$ goes, and the Hessian's eigenvalues stay — they are $\rho$-dependent numbers, not spacetime derivatives.
+
+### 9. The identity background is what makes the number small
+
+$\Xi_{0}=(\rho/2)\mathbb{1}$ commutes with all fifteen generators, so the vector mass matrix vanishes and the gauge and ghost determinants are $\rho$-independent. At a generic Cartan background the gauge determinant would contribute its own $\rho^{4}\ln\rho^{2}$, and the coefficient would no longer be $9\lambda_{1}^{2}/16\pi^{2}$.
+
+### 10. The error has a shape, if not a size
+
+A fluctuation of wavenumber $k$ compares $Zk^{2}\rho^{2}$ with $m^{2}\rho^{2}$, so the limit's error is $(k/m)^{2}=(2\pi\varepsilon)^{2}$ — the adiabatic ratio squared, times $4\pi^{2}$. The shape gives the domain: safe for $\lambda\gg\bar\lambda_C$, failed at $\lambda\sim\bar\lambda_C$. The size is unstated because neither $\lambda$ nor $\mu_\Xi$ is fixed.
+
+### 11. Where the number is used
+
+The sign flip at $y=2.449\sqrt{\lambda_{1}}$ uses a ratio of log coefficients; the mass spectrum uses the Hessian at a point; the vacuum-energy shift uses the constant term. All three are exact inside the limit. So the corpus's reliance on $0.0570$ is a reliance on an exact statement whose distance from the physical configuration is unstated — not on an unpriced approximation.
+
 ## What Is Not Claimed
 
 - It is not claimed that the limit is wrong or that the coefficient is unreliable; it is claimed that its distance from the physics is unstated.

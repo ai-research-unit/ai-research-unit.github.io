@@ -60,6 +60,34 @@ Precession needs spin, mass and a comoving frame in one field; the phase splits 
 
 It survives a change of calculation, because $\langle\Xi\rangle$ would still be zero if the condensate were computed more carefully. It tells you what to add: a condensate, a massive fermion, a second vacuum, a second coupling, a hard scale. The list of refusals is the content's specification read backwards.
 
+### 8. The other list: nine limits that pass
+
+The audit also counts nine limits that clear the test — loop, strong coupling, mean field, derivative cut, adiabatic, decoupling, trace mode, high temperature, homogeneous — and they print two numbers between them, one of them borrowed. Reading only the thirteen gives a phase that can do nothing; reading only the nine gives one whose limits are free. The union is the truth.
+
+| limit | small parameter | what it prints |
+|---|---|---|
+| loop | $\alpha_4/\pi$ | $1.85\%$ |
+| strong coupling | $1/\alpha_4\to0$ | $9.0\times10^{-48}$ |
+| mean field | $1/N$ | $25\%$ |
+| derivative cut | $(E/\Lambda)^{2}$ | $3.6\times10^{-28}$ |
+| adiabatic | $\varepsilon$ | $\varepsilon^{2}$ |
+| decoupling | $E/\mu_\Xi$ | none |
+| trace mode | $\mu_\Xi/(\mu_\Xi+4\mu_s)$ | none |
+| high temperature | $\mu_\Xi/T$ | none |
+| homogeneous | $\partial^{2}/m^{2}$ | none |
+
+### 9. Three ways to fail, one way to pass
+
+A candidate needs both quantities nonzero, a reference scale to divide by, and a second order to leave out. The three conditions give three ways to be refused and one way to be admitted, which is why thirteen is larger than nine and why the ratio says nothing about the phase's poverty.
+
+### 10. The diagnosis names the repair
+
+A zero in the numerator can be cured only by a condensate, which is a change of content. A missing denominator can be cured by a scale — the high-temperature limit does exactly that with $T$, which is why it passes. A missing remainder cannot be cured at all, because it is a statement about an integer.
+
+### 11. A printed count is checkable arithmetic
+
+Nothing in the tables needs a value, a scheme or a measurement: fifteen generators, eight Weyl components, one vacuum, one simple group. A reader with the action can reproduce each row. The *adequacy* of a count — whether four flavours is too few — is a judgement, and the article says so; the integer is not.
+
 ## What Is Not Claimed
 
 - It is not claimed that the phase is impoverished; a theory with one coupling and one scale has fewer corners by construction, and the article counts the difference.

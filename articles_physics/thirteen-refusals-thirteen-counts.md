@@ -215,6 +215,113 @@ the ledger of that difference, and each line is a count.
 does not claim the phase is impoverished; a theory with one coupling and one scale has fewer corners by construction,
 and the article's point is that the fewer corners are *counted* rather than merely absent.
 
+## The Nine, in One Table
+
+The thirteen are the refusals. The audit's other list is the nine limits that pass, and putting the two side by side
+is what makes the refusal a statement about content rather than a mood.
+
+| limit | small parameter | kind | the number it prints |
+|---|---|---|---|
+| loop | $\alpha_4/\pi$ | remainder | $1.85\%$ at $M_X$ |
+| strong coupling | $1/\alpha_4\to0$ | bound | $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$ |
+| mean field | $1/N$ | warning | $25\%$ |
+| derivative cut | $(E/\Lambda)^{2}$ | unpaid remainder | $3.6\times10^{-28}$ at $\Lambda=M_P$ |
+| adiabatic | $\varepsilon=\bar\lambda_C/\lambda$ | duplicate of $v/c$ | $\varepsilon^{2}$ |
+| decoupling | $E/\mu_\Xi$ | symbol | none: $\mu_\Xi$ unvalued |
+| trace mode | $\mu_\Xi/(\mu_\Xi+4\mu_s)$ | symbol | none: a ratio |
+| high temperature | $\mu_\Xi/T$ | symbol | $m_D^{2}\propto g_4^{2}T^{2}$ |
+| homogeneous | $\partial^{2}/m^{2}$ | symbol | none: unstated |
+
+**What the table says.** Nine limits, two printed numbers, one of them borrowed. The rest are symbols, warnings and
+duplicates — and all nine are *available*, in the sense that a ratio exists, the density is held, and the endpoint is
+a known object. That is what separates them from the thirteen: the thirteen fail one of those three conditions, and
+the failure is a value.
+
+**Why the two lists are worth reading together.** A reader who reads only the thirteen comes away with a phase that
+cannot do anything. A reader who reads only the nine comes away with a phase whose limits are all free of charge. The
+truth is the union: nine moves are available and print almost nothing, thirteen are unavailable and the reason is
+printed. Both facts are about the same content, and neither is a comment on the other.
+
+**The asymmetry that organises both lists.** A limit that passes needs a ratio; a refusal is a ratio that does not
+exist. So every entry in the thirteen can be rewritten as "the expression in the fourth column of the refusal table has
+no small parameter", and every entry in the nine can be rewritten as "it has one". The two tables are the same test
+applied to twenty-two candidates, and the count of passes is nine.
+
+## The Test Every Refusal Fails
+
+A corner, as the corpus defines it, needs three things. Each refusal fails exactly one of them, and naming which one
+turns the list into a diagnosis.
+
+**The three conditions.** First, a ratio: two quantities, one small compared with the other. Second, a nonzero
+denominator: the ratio must be defined. Third, a remainder: something must be left out, so that the approximation has
+a price.
+
+| condition | what it needs | an entry that fails it, and how |
+|---|---|---|
+| both quantities are nonzero | two numbers, neither of them a zero | chiral: $f_\pi=0$; heavy-quark: $m_Q=0$ |
+| a reference scale exists | something to divide by | parton: no hard $Q$; Knudsen: no distribution function |
+| a second order exists | a term above the leading one | critical: $4-d=0$; Thomas–Fermi: $N_f=4$ |
+
+**Why the division is diagnostic and not a partition.** Several entries fail two conditions at once. The de-gauging ray
+loses the scale *and* the fixed product, which is why it is treated with the rays. The electromagnetic projection loses
+the denominator and the numerator together, since there is no second coupling to form a ratio with. The division
+therefore says which condition is the *first* to fail, not which is the only one — and the earlier table, with its
+columns of zeros and formulas, is the authoritative statement.
+
+**What the diagnosis buys.** It tells a reader which repair would work. A missing numerator could be supplied only by a
+condensate, which is a change of content. A missing denominator could be supplied by a scale — which is what the
+high-temperature limit does with $T$, and that is why it passes. A missing remainder cannot be repaired at all inside
+the phase, because it is a statement about an integer.
+
+**The one whose zero lands on the parameter.** The critical limit's row looks like the others and is a point: $4-d$
+vanishes, so the ratio has no direction to run in at all. The article keeps it in the table because it is a candidate
+the phase refuses, and notes that its zero lands on the expansion parameter rather than on one of the terms.
+
+## Why Thirteen and Not Nine
+
+The two numbers are often read as a contradiction — nine limits pass and thirteen candidates fail, so what is the
+phase's budget? — and the resolution is that the lists answer different questions.
+
+**The nine are admissions.** They are candidates that cleared the test, and the audit counts them because a limit that
+passes still owes a bookkeeping entry: which kind of number it prints, and whether that number is a remainder, a
+bound, a warning, a duplicate or a symbol. That is a budget of *instruments*, and it has nine entries.
+
+**The thirteen are rejections.** They are candidates that did not clear the test, and the audit counts them because a
+refusal is a claim about the content: this quantity is zero, this ratio has no denominator, this count is fixed. That
+is a budget of *obstructions*, and it has thirteen entries.
+
+**Why thirteen is larger.** Because refusals are cheaper to generate than admissions. A candidate limit can fail on
+any one of three conditions, so there are three ways to be refused and one way to be admitted. The corpus considered
+twenty-two candidates and admitted nine, and the ratio is a fact about how easy it is to propose a limit, not about
+the phase's poverty.
+
+**The number that would matter.** If the corpus had admitted nine and refused none, a reader would suspect the test
+was too weak. If it had refused twenty-two and admitted none, a reader would suspect the phase was empty. Nine and
+thirteen is the shape of a test that discriminates, and the article's contribution is to say that both lists are
+printed from the same density.
+
+## What a Reader Can Do With a Printed Count
+
+A count is checkable, and that is the difference between a refusal and a taste.
+
+**The check is arithmetic on the density.** The density has eleven rows, and its content is fixed: fifteen generators,
+four Dirac fields in eight Weyl components, one Hermitian scalar in sixteen real components, one vacuum at $\Xi=0$, one
+simple group. Every entry in the refusal table is a statement about those numbers, and a reader with the action can
+reproduce each one without trusting the article.
+
+**Three examples.** "Eight Weyl fields is not a many-fermion limit" is the arithmetic $8=2\times4$ against a gas.
+"One vacuum kills the thin-wall limit" is the arithmetic of a potential with a single minimum. "A simple group kills
+the coupling ratio" is the arithmetic of one factor against two. None of the three needs a value, a measurement or a
+scheme.
+
+**What is not checkable.** The *adequacy* of the counts — whether four flavours is "too few" — is a judgement, and the
+article states it as the corpus states it: as a count of species against the requirement of a statistical treatment.
+The judgement could be contested; the integer could not.
+
+**Why this matters for the corpus's method.** The phase's other claims are mostly structural: an algebra, a list of
+operators, a set of limits. A refusal that can be printed is the same kind of claim, and it belongs in the same
+category as "the density has eleven rows". That is the article's thesis, and the tables are the evidence.
+
 ## What This Article Adds
 
 The internal audit lists thirteen refusals and the corpus states several of them in passing. No article states the

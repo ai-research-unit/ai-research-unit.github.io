@@ -188,6 +188,132 @@ on the unknown sign. The article can say there are two thresholds and cannot say
 of a coefficient; a case would fix a coefficient and delete a row. This is why the move is a corner and not a case,
 and why it owes a remainder rather than nothing.
 
+## The Two Intermediate Theories, Side by Side
+
+The sequence matters because the two intermediate regimes are different theories and not two names for one.
+
+**The traceless regime.** If the trace direction freezes first, the matrix is constrained to be traceless and fifteen
+real scalars still fluctuate. The covariant derivative acts on them through the full $\mathrm{SU}(4)$ connection, so
+they are charged: they transform in the adjoint minus the trace, fifteen-dimensional, and every gauge vertex of the
+density that used the matrix still exists.
+
+**The singlet regime.** If the fifteen freeze first, the matrix is pinned at zero and only the trace mode survives. Its
+covariant derivative is ordinary, because the connection is traceless and commutes with the identity:
+
+$$
+D_{\mu}\left(\frac{\varphi}{2}\mathbb{1}\right)=\frac{\partial_{\mu}\varphi}{2}\mathbb{1},
+$$
+
+so the surviving scalar is gauge-neutral. It keeps a quartic coupling, from $\mathrm{Tr}\,\Xi^{4}$ evaluated at
+$\Xi=(\varphi/2)\mathbb{1}$, which is $\varphi^{4}/4$, and it has no gauge vertex at all.
+
+| intermediate theory | light scalars | symmetry of the constraint | charged under $\mathrm{SU}(4)$? | gauge vertices left |
+|---|---|---|---|---|
+| trace frozen first | $15$, traceless | $\mathrm{SU}(4)$ conjugation | yes, adjoint minus trace | all of them |
+| fifteen frozen first | $1$, the trace | $\mathrm{SU}(4)$ conjugation, matrix at zero | no | none for the scalar |
+
+**What the table says about the corpus's wording.** The row's statement that the phase's effective content "differs
+from the density's" is true in both sequences, and for different reasons: in the first, the density's scalar sector
+survives with a constraint; in the second, the density's scalar sector is replaced by a neutral singlet. Only the
+first is a truncation of the density. The second is a truncation plus a projection onto a direction the density does
+not single out.
+
+**Why the singlet is the stranger case.** A gauge-neutral scalar at $250\ \mathrm{TeV}$ is nearly invisible: it has no
+gauge vertex, so it communicates with the rest of the theory only through the quartic couplings and, at the loop
+level, through the trace of the stress tensor. The corpus's fluid articles treat exactly this object in the
+force-free case, and the reader who wants the singlet's phenomenology should go there. What this article needs from it
+is only the count: one light real scalar, no gauge vertex.
+
+## Where the Tower Comes From
+
+The endpoint of the limit is not the density with rows deleted. It is the density with rows deleted plus everything
+the deletion induces, and the induced terms are local operators of dimension six.
+
+**The matching, at tree level.** Integrate out a scalar of mass $m$ that couples with strength $y$ to a light field.
+The propagator at low momentum is $1/(p^{2}-m^{2})\to-1/m^{2}$ plus corrections in $p^{2}/m^{2}$, so each exchange
+becomes a local four-point (or two-point) vertex suppressed by $1/m^{2}$. That is the whole mechanism, and it needs no
+loop.
+
+| induced operator | how it arises | coefficient scale | dimension |
+|---|---|---|---|
+| $(\bar\xi\xi)^{2}$ | scalar exchange between two fermion bilinears | $y^{2}/m^{2}$ | six |
+| $(\bar\xi\xi)\,\mathrm{Tr}\,\Xi^{2}$ | mixed exchange with one heavy, one light insertion | $y\lambda/m^{2}$ | six |
+| $(\partial\Xi)^{2}\,\mathrm{Tr}\,\Xi^{2}$ | derivative exchange among the light scalars | $\lambda^{2}/m^{2}$ | six |
+| $\mathrm{Tr}\,\Xi^{6}$ | three heavy insertions contracted | $\lambda^{3}/m^{2}$ | six |
+
+**Why every entry is dimension six.** The heavy field is a scalar, so its propagator is $1/m^{2}$ at leading order and
+carries no index; each induced term therefore has the dimension of the operators it multiplies plus two. Since the
+light operators in the phase's density are dimension four, the tower is dimension six throughout. That is a property
+of integrating out a scalar at tree level, and it is the reason the tower is a *tower* and not a scattered list.
+
+**What the tower is not.** It is not the derivative cut's four operators. The derivative cut truncates the density at
+dimension four and prices the omission by $(E/\Lambda)^{2}$; the tower is what the density *generates* when a row is
+removed, and it is computable in principle once $m$ is known — which, for $\mu_\Xi$, it is not. The two are
+different objects with different
+status: one is an ignorance, the other is a calculation one has chosen not to do.
+
+**The consequence for the row's claim.** The claim that this is the only one of the nine whose effective content
+differs from the density's is therefore a statement about the *endpoint*, and the tower is why. A limit that deleted
+a row and generated nothing would leave a smaller density. A limit that deletes a row and generates a tower leaves a
+density plus an appendix, and the appendix is not in the eleven rows.
+
+## Why the Sequence Changes the Operator List
+
+If the sign of $\mu_s$ is unknown, the operator list is unknown in a way that is stronger than an ordering of two
+steps.
+
+**The insertions differ.** In the traceless sequence, the heavy field that is integrated out is the trace mode
+$\varphi$, and it couples to the light fields only through $\mathrm{Tr}\,\Xi^{2}=\varphi^{2}/4+\mathrm{Tr}\,\tilde\Xi^{2}$.
+So the induced operators carry $\mathrm{Tr}\,\tilde\Xi^{2}$ insertions — gauge-invariant, but built from the traceless
+matrix. In the singlet sequence, the heavy fields are the fifteen, and what is integrated out is a matrix-valued field,
+so the induced operators carry $\mathrm{Tr}\,(\cdots\tilde\Xi)$ structures with colour indices contracted in the
+adjoint.
+
+**A concrete difference.** The operator $(\bar\xi\xi)\,\mathrm{Tr}\,\Xi^{2}$ exists in both sequences. Its coefficient
+is $y\lambda/m_{\varphi}^{2}$ in the first and $y\lambda/m_{15}^{2}$ in the second, and the two masses are different
+numbers. So the *same* operator arrives with a different coefficient, and the difference is not a correction: it is
+the whole coefficient, because there is no leading term to correct.
+
+**A difference that is not a coefficient.** In the traceless sequence the induced $(\partial\Xi)^{2}\mathrm{Tr}\,\Xi^{2}$
+carries derivatives of the fifteen light scalars; in the singlet sequence the analogous term is
+$(\partial\varphi)^{2}\varphi^{2}$, which involves a single field and therefore reduces, after the equation of motion, to
+a renormalisation of the singlet's own kinetic and quartic terms. So one sequence's operator couples two different
+sectors and the other's does not. The lists are not the same list with different numbers in it.
+
+**What the article can and cannot say.** It can say that the sequence changes the list, and it can exhibit the
+mechanism. It cannot say which list the phase has, because that requires the sign of $\mu_s$. So the row's endpoint is
+a *set* of two theories, and the article's honest statement is that the phase's own content does not choose between
+them.
+
+## What the Limit Owes
+
+The limit has a remainder like every other, and its peculiarity is that the remainder is a sum.
+
+**Two remainders, not one.** The expansion of the free energy in $E/\mu$ gives a term for each eigenvalue, so the
+remainder is
+
+$$
+\left(\frac{E}{\mu_\Xi}\right)^{2}+c\left(\frac{E}{\mu_\Xi+4\mu_s}\right)^{2},
+$$
+
+with $c$ a coefficient the corpus does not compute. If $\mu_s$ is positive the second term is smaller and the first
+dominates; if $\mu_s$ is negative the second is larger and dominates. So even the *size* of the remainder depends on
+the unknown sign.
+
+**Why it is symbolic.** $\mu_\Xi$ has no value, so neither term can be evaluated. The remainder is a shape:
+$(E/\mu)^{2}$ is the shape of a dimension-six correction, and the article can say no more about its size than the
+particular-cases article can about any other.
+
+**The one thing the remainder does tell us.** It tells us the limit is a *low-energy* limit in the technical sense:
+the corrections are ordered by powers of the ratio, so the endpoint theory is the leading term and the tower is the
+first correction. A limit whose remainder did not organise this way would not be an effective-theory limit at all.
+
+**Why the limit does not commute with the loop.** Integrating out a heavy field and then computing loops is not the
+same as computing loops and then integrating out, beyond leading order in the ratio. The corpus does not compute the
+difference, and this article does not either. What it can say is that the difference is of the same order as the
+tower's coefficients — dimension six — so a reader who wants the endpoint theory's loop corrections must match at the
+threshold and not simply delete the row.
+
 ## What This Article Adds
 
 The corpus states the two eigenvalues in the mass content and states the decoupling limit in the internal audit. No

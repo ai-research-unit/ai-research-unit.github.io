@@ -15,7 +15,7 @@ The action is $S=\int d^{4}x\sqrt{|g|}[(c^{4}/16\pi G)R+\mathcal L_{\mathrm{prim
 
 ### 2. The scalar's trace direction is annihilated by all fifteen
 
-The derivatives are $D_\imath\xi_f=\partial_\imath\xi_f-ig_4\sum_aA_{a,\imath}(t_a\otimes\mathbb 1_2)\xi_f$ for the fermions and $D_\imath\Xi=\partial_\imath\Xi-ig_4\sum_aA_{a,\imath}[t_a,\Xi]$ for the scalar, both carrying the one coupling, and they are not the same operator. Because a commutator annihilates the identity, the trace direction of $\Xi$ is invisible to the gauge sector: one component of the content sees the frame, the potential and one Yukawa, and nothing else. That is the article's second result, and it is why the potential is eleven rows and not one — a Hermitian $4\times4$ carries eleven polynomial invariants at degree four or below where a doublet carries two — and why the two Yukawa rows, traceless and trace contractions with the same external fields, are one vertex shape and two rows, the trace row being the singlet's only non-gravitational coupling.
+The derivatives are $D_\imath\xi_f=\partial_\imath\xi_f-ig_4\sum_aA_{a,\imath}(t_a\otimes\mathbb 1_2)\xi_f$ for the fermions and $D_\imath\Xi=\partial_\imath\Xi-ig_4\sum_aA_{a,\imath}[t_a,\Xi]$ for the scalar, both carrying the one coupling, and they are not the same operator. Because a commutator annihilates the identity, the trace direction of $\Xi$ is invisible to the gauge sector: one component of the content sees the frame, the potential and one Yukawa, and nothing else. That is the article's second result, and it is why the potential is six written rows and not one: a Hermitian $4\times4$ carries eleven polynomial invariants at degree four or below where a doublet carries two, and six of them are written, two quadratics and four quartics — and why the two Yukawa rows, traceless and trace contractions with the same external fields, are one vertex shape and two rows, the trace row being the singlet's only non-gravitational coupling.
 
 ### 3. Three curvature channels, and the conformal point is a point
 
@@ -39,7 +39,7 @@ The flat-frame census counts nineteen candidates at dimension four or below and 
 | classical vacuum energy | $\langle V\rangle<0$ at the Higgs minimum | $0$ exactly |
 | classical vacuum stress | $\eta_{\imath\jmath}V_{\min}\neq0$ | $0$ identically |
 
-The last two rows are one fact stated twice: above $M_{\mathrm{VR}}$ the minimum is at $\Xi=0$ with $V(0)=0$, so the classical vacuum energy is exactly zero and the classical vacuum stress is zero. The assembled source is $15+16+16$ contributions; the classical trace above $M_{\mathrm{VR}}$ is the scalar sector's alone, the fifteen and the sixteen being massless, and the one-loop trace is the same $b_0=26/3$ that makes the force asymptotically free.
+The last two rows are one fact stated twice: above $M_{\mathrm{VR}}$ the minimum is at $\Xi=0$ with $V(0)=0$, so the classical vacuum energy is exactly zero and the classical vacuum stress is zero. The assembled source is $15+8+16$ contributions; the classical trace above $M_{\mathrm{VR}}$ is the scalar sector's alone, the fifteen and the eight being massless, and the one-loop trace is the same $b_0=34/3$ that makes the force asymptotically free.
 
 ## What the Article Does Not Claim
 
@@ -61,4 +61,4 @@ Above the restructuring the Standard Model's substitution meets a matrix-valued 
 
 - The eleven-row potential census; the gauge-fixing and ghost details; the notation table and further reading.
 
-Kept: the claim; the symbol list; the unchanged substitution and the label argument; the sector table in prose; the commutator and the eleven invariants; the three channels, the numerical checks, $0.50$ and $1.98$, the trace formulas, $(1/6,0)$ and the determinant; the odd channel with its shift formula and group argument; the nine additions; the full comparison table; the $b_0=26/3$; every non-claim.
+Kept: the claim; the symbol list; the unchanged substitution and the label argument; the sector table in prose; the commutator and the eleven invariants; the three channels, the numerical checks, $0.50$ and $1.98$, the trace formulas, $(1/6,0)$ and the determinant; the odd channel with its shift formula and group argument; the nine additions; the full comparison table; the $b_0=34/3$; every non-claim.

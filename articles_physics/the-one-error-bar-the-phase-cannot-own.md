@@ -167,6 +167,128 @@ coupling is fixed by QCD; the two together describe a regime and do not predict 
 the phase stops being the phase: the matching scale $M_X$, where a QCD measurement becomes a primordial parameter.
 The error bar is the footprint of that handover.
 
+## The Two Scales That Almost Coincide
+
+The anchor is not far away. $M_X=2.3\times10^{5}\ \mathrm{GeV}$ and $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$
+differ by nine per cent, which is a third of a decade. The phase begins essentially where the matching is performed.
+
+**Why that matters for the import.** A matching that is used far from where it is defined is an extrapolation and
+carries the extrapolation's cost. Here the import is used almost exactly where it was made: the phase's first
+configuration at $M_{\mathrm{VR}}$ is within $3.5\%$ in energy of the scale at which $\alpha_4$ was fixed. The long
+extrapolation in the chain is not on the phase's side; it is on the Standard Model's side, where $\alpha_s$ travels
+three and a half decades from $M_Z$ up to $M_X$.
+
+| scale | $\alpha$ | $1/\alpha$ | decades from $M_Z$ | whose extrapolation |
+|---|---|---|---|---|
+| $M_Z=91.2\ \mathrm{GeV}$ | $0.1179$ | $8.48$ | $0$ | measured here |
+| $M_X=2.3\times10^{5}\ \mathrm{GeV}$ | $0.0581$ | $17.2$ | $3.40$ | QCD's, and the largest step |
+| $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$ | $0.0578$ | $17.3$ | $3.44$ | four per cent past the anchor |
+| $M_P=1.22\times10^{19}\ \mathrm{GeV}$ | $0.0135$ | $74.2$ | $17.1$ | the phase's, and mostly empty |
+
+The second and third rows are almost the same number, and the difference between them is the point: the phase's
+coupling is not a prediction about the phase's own scale. It is a measurement about the Standard Model's, carried a
+handful of per cent into a new regime.
+
+**What the coincidence is and is not.** It is not an accident of the phase's construction; $M_X$ and
+$M_{\mathrm{VR}}$ are two different numbers with two different jobs, and the corpus fixes them independently. It
+does mean that the window in which the phase is a continuation rather than a theory is thin: above
+$M_{\mathrm{VR}}$ the imported number is already $0.0578$ and has begun its own slow descent. Within a decade of the
+restructuring the phase's coupling is its own arithmetic and no longer anyone's measurement.
+
+## What the Uncertainty on the Import Would Be
+
+The article has been careful to say that $1.85\%$ is not the uncertainty on $\alpha_4$. It is worth saying what that
+uncertainty would be, if the corpus computed it, because the comparison is unflattering to the remainder.
+
+**Three sources, none quoted.** The first is the experimental error on $\alpha_s(M_Z)$, of order $0.0009$, which is
+eight tenths of a per cent. The second is the truncation of the QCD running between $M_Z$ and $M_X$: the series is
+asymptotic, its optimal order at the bottom of the range is small, and the corpus does not quote the difference
+between three loops and four. The third is the ambiguity of *where* the matching is performed, since $M_X$ is a
+declared scale and not a measured one.
+
+**The third source, priced.** Move the matching point by a factor of two inside the phase, from
+$M_{\mathrm{VR}}$ to $2M_{\mathrm{VR}}$, and run with the phase's own coefficient. One loop gives
+
+$$
+\alpha_4(2M_{\mathrm{VR}})=\frac{\alpha_4(M_{\mathrm{VR}})}{1+\frac{b_0}{2\pi}\alpha_4\ln 2}
+=\frac{0.0578}{1+1.804\times0.0578\times0.693}=0.0539 ,
+$$
+
+a fall of $6.7\%$. The arithmetic uses only $b_0=34/3$, which is computed from the content, and it is the kind of
+estimate the corpus makes elsewhere.
+
+| source of uncertainty on $\alpha_4$ | size | computed in the corpus? |
+|---|---|---|
+| experimental error on $\alpha_s(M_Z)$ | $\approx0.8\%$ | no |
+| truncation of the QCD running | unquoted | no |
+| factor-two ambiguity in the matching scale | $\approx6.7\%$ | no, computed here |
+| two-loop remainder at fixed $\alpha_4$ | $1.85\%$ | yes |
+
+**What the table says.** The number the phase prints is the smallest of the four. The largest, the matching-scale
+ambiguity, is nearly four times the remainder, and it is a property of the handover rather than of the phase's loop
+expansion. So the $1.85\%$ is not only borrowed; it is the *least* important of the errors attached to the borrowed
+number. A reader who takes it as the accuracy of the primordial coupling is reading the wrong row.
+
+**Why the phase does not quote the others.** Because it cannot: the experimental error is the Standard Model's, the
+running truncation needs a QCD calculation the corpus does not carry, and the matching-scale ambiguity has no
+preferred value of $M_X$ to be measured against. The phase prints the one number it can compute, and the article's
+job is to say that this is what it is doing.
+
+## A Second Number That Is Not Borrowed and Not Paid
+
+The five written corner categories print two numbers in all, and the second is instructive by contrast.
+
+**The unpaid one.** The derivative cut prints $(E/\Lambda)^2=3.6\times10^{-28}$ at $\Lambda=M_P$. The shape is an
+error bar; the content is an IOU. $\Lambda$ is a scale the phase does not name, and the truncated-action article says
+in as many words that its two evaluations are "the two ends of an ignorance and not a range". So the number is a
+*form* with no *source*: nothing measured stands behind it.
+
+**The borrowed one.** $\alpha_4/\pi$ is a form with a source, and the source is outside the theory.
+
+| number | printed by | the coefficient's source | status |
+|---|---|---|---|
+| $\alpha_4/\pi=1.85\%$ | the classical corner | $\alpha_s(M_Z)$, measured | paid, with a foreign cheque |
+| $(E/\Lambda)^2=3.6\times10^{-28}$ | the derivative cut | $\Lambda$, named by nobody | unpaid, no drawer |
+| $1/N=25\%$ | the mean field | $N=4$, a count | printed, and called a warning |
+| $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$ | the large-coupling corner | the same foreign cheque | a bound, not a remainder |
+
+**The four rows are four different kinds of number.** The first has a value and a lender. The second has a value and
+no lender. The third has a value and no remainder, which is why the corpus calls it a warning: $1/4$ is exact as a
+count and meaningless as an error. The fourth has a value and no series, which is why it is a bound. Above
+$M_{\mathrm{VR}}$ these four exhaust the numbers the phase prints, and exactly one of them is an error bar in the
+technical sense.
+
+**What the comparison buys.** It makes the title's claim precise. The phase does not "fail to own its error bar"
+because it is careless; it owns exactly one error bar and that one is denominated in another theory's currency. The
+other three numbers are a bound, a warning and a form. A corpus that printed more numbers would not be more
+predictive; it would be printing more of the same four kinds.
+
+## What Owning the Bar Would Require
+
+The counterfactual is short and it closes the argument.
+
+**A measurement at the phase's own scale.** To own an error bar the phase would need a coefficient whose value is
+measured *in the phase*. Nothing is measured at $250\ \mathrm{TeV}$, and the corpus's own position is that nothing
+can be: the phase is a description of a regime that no experiment reaches.
+
+**The nearest thing the corpus has.** The one-coupling article carries a bound on $M_X$ from $K_L\to\mu e$, the
+corpus's only confrontation with data above the restructuring. It bounds the matching scale; it does not supply
+$\alpha_4$, and it does not turn the borrowed remainder into an owned one. The bound is on a parameter of the
+handover, which is exactly the object this article has been describing.
+
+**A completion's calculation.** A lattice computation of $g_4$ in some ultraviolet completion would give the number
+a source inside the theory. That is not the phase's business: the phase is the effective description above
+$M_{\mathrm{VR}}$, and its coupling is an input to it, not an output of it.
+
+**The structural point.** Above $M_{\mathrm{VR}}$ the corpus's whole content is a fixed algebra and a fixed list of
+operators with free coefficients. A prediction is a number the content forces; there is none, because the
+coefficients are free. The one number that is not free arrived from below. So the phase can own a bound, a warning
+and a form, and cannot own an error bar — not for want of effort but for want of a coefficient the content fixes.
+
+**What would falsify the article's reading.** A corpus entry giving a value to $\mu_\Xi$, $\mu_s$ or any quartic
+computed from the phase's own content would break the quantifier "no parameter has a measured value". No such entry
+exists, and the article's claim is that its absence is structural and not temporary.
+
 ## What This Article Adds
 
 The corpus contains both sentences and no article puts them side by side. This one does, and the resolution is a

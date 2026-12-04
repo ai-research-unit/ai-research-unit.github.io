@@ -56,12 +56,36 @@ $\alpha_4/\pi$ is $1.85\%$ at $M_X$ and $0.43\%$ at $M_P$, because $\alpha_4$ fa
 
 The matching scale $M_X$ is where a QCD measurement becomes a primordial parameter. The error bar is the footprint of that handover, and it vanishes below $M_{\mathrm{VR}}$ with the phase itself, because there the group and the coefficient are the Standard Model's.
 
+### 8. The anchor is a third of a decade away
+
+$M_X=2.3\times10^{5}\ \mathrm{GeV}$ and $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$ differ by nine per cent, and $\alpha_4$ moves from $0.0581$ to $0.0578$ across the gap. So the import is used where it was made, and the long extrapolation is QCD's: three and a half decades from $M_Z$ up to $M_X$.
+
+### 9. The remainder is the smallest of the four errors
+
+| source | size |
+|---|---|
+| experimental error on $\alpha_s(M_Z)$ | $\approx0.8\%$ |
+| truncation of the QCD running | unquoted |
+| factor-two ambiguity in the matching scale | $\approx6.7\%$ |
+| two-loop remainder at fixed $\alpha_4$ | $1.85\%$ |
+
+The matching-scale figure follows from one loop, $b_0=34/3$ and a factor of two: $\alpha_4(2M_{\mathrm{VR}})=0.0539$. So the printed number is not the accuracy of the coupling; it is the least of the errors attached to the imported value.
+
+### 10. Four numbers, four kinds
+
+$\alpha_4/\pi$ is paid with a foreign cheque; $(E/\Lambda)^2$ is an IOU with no drawer; $1/N=25\%$ is a warning, exact as a count and meaningless as an error; $e^{-2\pi/\alpha_4}$ is a bound, a value with no series behind it. Only the first is an error bar in the technical sense, and it is the borrowed one.
+
+### 11. The corpus has one primordial bound and no primordial error bar
+
+The $K_L	o\mu e$ bound on $M_X$ is the corpus's only confrontation with data above the restructuring. It constrains the handover scale, not $lpha_4$, and it does not turn the borrowed remainder into an owned one. Owning an error bar would require a coefficient measured in the phase, and nothing is measured at $250\ \mathrm{TeV}$.
+
 ## What Is Not Claimed
 
 - It is not claimed that the phase predicts $\alpha_4$; the value is imported, and the article's point is that the import is visible in the error bar.
 - It is not claimed that the $1.85\%$ makes the phase testable or falsifiable; an inherited remainder constrains nothing new at the scale where it is used.
 - It is not claimed that the $1.85\%$ is the uncertainty on $\alpha_4$; it is the size of the next loop term, and the uncertainty on the import is a separate, uncomputed number.
 - It is not claimed that the ten constants are meaningless; they are the density's coefficients, and nine of them are free.
+- It is not claimed that a larger printed number would be a better error bar; the phase prints four numbers and only one is a remainder, which is the most it can do.
 
 ## Five-Sentence Summary
 
@@ -77,6 +101,6 @@ The phase's one error bar is a remainder on a coupling whose value was imported 
 
 ## What This Simplification Omits
 
-- The four-step table of the chain, the table of scales and distances from the anchor, and the section on what the phase cannot do with the bar.
+- The four-step table of the chain, the table of scales and distances from the anchor, the uncertainty arithmetic in full, and the section on what owning the bar would require.
 
-Kept: the two contradictory sentences; the three sources of a coefficient; the two senses of "parameter"; the chain with one data point; the remainder-versus-uncertainty distinction; the falling bar; the handover at $M_X$.
+Kept: the two contradictory sentences; the three sources of a coefficient; the two senses of "parameter"; the chain with one data point; the remainder-versus-uncertainty distinction; the falling bar; the handover at $M_X$; the proximity of the anchor; the four kinds of number.

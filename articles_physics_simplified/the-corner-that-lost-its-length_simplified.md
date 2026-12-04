@@ -1,0 +1,66 @@
+# The Corner That Lost Its Length (simplified)
+
+----> <a href="../articles_physics/the-corner-that-lost-its-length.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+**Claim.** The short-wavelength corner is built on $\varepsilon=\bar\lambda_{C}/\lambda$ with
+$\bar\lambda_{C}=\hbar/2\pi mc$. At $\Xi=0$ fifteen of the sixteen scalars have $m=0$, so the numerator is undefined
+for them; the parent's $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$ is a number only because the parent's scalars carry
+$\mu_{\Xi}$. And because a massless mode has no rest frame, the identity $\varepsilon=1/(\gamma\beta)$ — the corner's
+prize — is undefined on the same fifteen. The corner survives on the trace mode alone, and is restored on all sixteen
+off the vacuum.
+
+$$
+\boxed{\;\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\lambda}\ \text{and}\ \varepsilon=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
+$$
+
+| quantity | the parent | this case |
+|---|---|---|
+| the fifteen's mass at $\Xi=0$ | $\mu_{\Xi}$ | $0$ |
+| their Compton wavelength | $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$ | undefined |
+| the corner on the fifteen | a number | no numerator |
+
+**What the corner was for.** It expands an action in $\varepsilon$: the eikonal phase at order $\varepsilon^{-1}$,
+the prefactor at order $\varepsilon^{0}$, the curvature corrections after that. A large $\varepsilon$ means the series
+is useless and one says so. An undefined $\varepsilon$ is worse: there is no series, so neither "inapplicable" nor
+"exactly zeroth order" describes the fifteen.
+
+**What the trace keeps that the fifteen cannot have.** The trace has the whole series, prefactor included, because its
+mass is $4\mu_{s}$ at every background. The fifteen have an exactly quadratic action instead, so their "all orders"
+are one term and they are exact for a different reason than the trace's expansion is approximate.
+
+## The Load-Bearing Ideas
+
+1. **The parameter is a ratio of lengths.** $\varepsilon=\bar\lambda_{C}/\lambda$ compares the field's own length with
+   the wavelength of its amplitude's variation. The connections and Weyl fields were never given a $\bar\lambda_{C}$;
+   the corner was only ever applied to the scalars.
+
+2. **The numerator diverges at $\Xi=0$.** For fifteen scalars $m=0$, so $\hbar/2\pi mc$ has a zero in its
+   denominator. This is not a limit: the coefficient is set to zero, and there is no finite length left behind.
+
+3. **The parent's m is the deleted mass.** $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$ is $\hbar/2\pi\mu_{\Xi}c$
+   evaluated where $\mu_{\Xi}\neq0$. Carry that number here and a deleted coefficient travels with it.
+
+4. **No rest frame, no velocity reading.** $\gamma=1/\sqrt{1-\beta^{2}}$ needs a frame where the mode is at rest. A
+   massless mode moves at $c$ in every frame, so $\gamma$ is undefined and $\varepsilon=1/(\gamma\beta)$ has no value.
+
+5. **Both readings fail together.** The adiabatic reading needs a length; the velocity reading needs a frame. On the
+   fifteen at $\Xi=0$ neither is available, and for the same reason.
+
+6. **The trace keeps its length.** One mode at $4\mu_{s}$ has a Compton wavelength $\hbar/4\pi\sqrt{\mu_{s}}c$,
+   independent of $\mu_{\Xi}$, so the corner applies to it exactly as in the parent.
+
+7. **Off the vacuum the corner returns.** At $\phi\neq0$ the fifteen's masses are $h_{i}\phi^{2}$, which vanish only
+   at $\phi=0$. At the condensate those masses are loop-generated, of order $A\phi_{*}^{2}$, so the restored length
+   is not the parent's.
+
+## What Is Not Claimed
+
+- It is not claimed that the corner is empty. It states a true relation on the trace, and on all sixteen at every
+  displaced background.
+- It is not claimed that the fifteen have a length that is merely large. They have none at $\Xi=0$: the coefficient
+  is absent, not small.
+- It is not claimed that the connections or Weyl fields lost anything here. They were massless in the parent too, and
+  the corner never applied to them.
+- It is not claimed that the restored length at the condensate is the parent's $5.0\times10^{-21}$ m. It is a loop
+  output, of order $A\phi_{*}^{2}$.

@@ -60,6 +60,29 @@ The corner still produces the eikonal equation $(\partial S)^{2}=V'(A)/A$, the t
 
 The BMT equation needs a spin, a mass and a rest frame. Scalars have mass and frame but no spin; Weyl fields have spin but no mass and no frame; connections have helicity but no frame. So no sector carries a precessible spin, and the corner cannot be blamed for dropping one. What it does drop is interference, priced by $\varepsilon^{2}$.
 
+### 8. The edge is a momentum, $p=mc$
+
+$\varepsilon=1$ means $\gamma\beta=1$, hence $\beta=1/\sqrt{2}=0.7071$, hence $p=mc$ and $\lambda=\bar\lambda_C$. So the corner's edge is a momentum threshold, and on this content "short wavelength" means relativistic.
+
+| $\beta$ | $\varepsilon$ | $\varepsilon^{2}$ |
+|---|---|---|
+| $0.5$ | $1.73$ | $3.0$ |
+| $0.7071$ | $1.00$ | $1.0$ |
+| $0.9$ | $0.484$ | $0.23$ |
+| $0.99$ | $0.143$ | $0.020$ |
+
+### 9. The corner cannot tell the sixteen scalars apart
+
+The ratio is $mc/p$, and the mass cancels. So all sixteen scalars carry the same $\varepsilon$ at the same $\beta$, whether they sit at $\mu_\Xi$ or at $\mu_\Xi+4\mu_s$. The decoupling limit needs $E/\mu_\Xi$, which does resolve them; the adiabatic corner cannot, and that is the difference between a kinematic coordinate and a mass ratio.
+
+### 10. The error is $\varepsilon^{2}$ because the first correction is a total derivative
+
+The next order of the expansion gives a transport equation for the amplitude, and that equation is a divergence. A total derivative can be absorbed into the phase, so it leaves $|A|^{2}$ alone: what an interference sees starts at second order. The remainder is therefore exactly $\varepsilon^{2}$ — computable, with no coefficient and no scheme.
+
+### 11. It is a coordinate, not a parameter
+
+Vary the ten constants and $\varepsilon$ does not move; it is set by the kinematics of the process. That is why the corpus counts this corner as a duplicate of the velocity expansion. The one limit whose small parameter the theory owns is $\mu_\Xi/(\mu_\Xi+4\mu_s)$; this one is a property of the measurement, not of the content.
+
 ## What Is Not Claimed
 
 - It is not claimed that the corner is empty; it is redundant in its small parameter and productive in its equations.

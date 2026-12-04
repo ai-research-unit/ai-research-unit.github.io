@@ -178,6 +178,126 @@ measured.
 **What it does not buy.** It does not explain why $\mu_s$ should be large, and it does not predict $r$. The phase has
 a slot for a hierarchy and no mechanism that fills it. The article's claim is about the slot.
 
+## The Ratio as a Ratio of Eigenvalues
+
+The ratio is not an analogy to a spectrum. It is the spectrum's own ratio, written in the two coefficients the density
+happens to use.
+
+**The two eigenvalues.** Write the matrix as $\Xi=\tilde\Xi+(\varphi/2)\mathbb{1}$ with $\tilde\Xi$ traceless. The mass
+term is $\mu_\Xi\operatorname{tr}\Xi^{2}+\mu_s(\operatorname{tr}\Xi)^{2}$, and on the two directions it gives
+
+$$
+m_{15}^{2}=\mu_\Xi,\qquad m_{1}^{2}=\mu_\Xi+4\mu_s ,
+$$
+
+so the ratio is $r=m_{15}^{2}/m_{1}^{2}$ in the squared masses, and $r=\mu_\Xi/(\mu_\Xi+4\mu_s)$ in the coefficients.
+
+| $\mu_s$ | $m_{15}^{2}$ | $m_{1}^{2}$ | $r$ | which limit is available |
+|---|---|---|---|---|
+| $\mu_s\to+\infty$ | $\mu_\Xi$ | $\to\infty$ | $\to0$ | the ratio limit, trace frozen |
+| $\mu_s=0$ | $\mu_\Xi$ | $\mu_\Xi$ | $1$ | none: degenerate |
+| $-\mu_\Xi/4<\mu_s<0$ | $\mu_\Xi$ | $<\mu_\Xi$ | $>1$ | none: the ratio exceeds one |
+| $\mu_s\to-\mu_\Xi/4$ | $\mu_\Xi$ | $\to0$ | $\to\infty$ | the reciprocal limit, traceless frozen |
+
+**What the table shows.** Only one side of $\mu_s=0$ runs the limit the row names. On the other side the ratio exceeds
+one and the natural small parameter is its reciprocal, $1/r$, which sends the *fifteen* to infinite mass and leaves the
+singlet. So the phase has two ratio limits, and they are mirror images: which one is available is the sign of
+$\mu_s$, again.
+
+**Why the squared mass is the right variable.** The propagator is $1/(p^{2}-m^{2})$, so the expansion is in
+$p^{2}/m^{2}$ and the natural small parameter is the ratio of squared masses. Writing $r$ in the coefficients and
+then using it as a mass ratio is legitimate only because both masses are linear in the same two parameters, but the
+reader should keep the two expressions apart: $r=\mu_\Xi/(\mu_\Xi+4\mu_s)$ is a ratio of *coefficients*, and it equals
+$m_{15}^{2}/m_{1}^{2}$ only because the coefficients are the squared masses.
+
+**The stability condition, read as a statement about $r$.** The vacuum $\Xi=0$ is stable exactly when both squared
+masses are positive: $\mu_\Xi>0$ and $\mu_\Xi+4\mu_s>0$. In terms of the ratio that is $r>0$ together with
+$1+4\mu_s/\mu_\Xi>0$, so the allowed band is $r\in(0,1)$ on the positive-$\mu_s$ side and $r\in(1,\infty)$ on the
+negative side, with the degenerate point at $r=1$ on the boundary between them and the endpoint $r\to0$ reached only
+as $\mu_s\to+\infty$.
+
+## What the Freeze Costs: The Back-Reaction
+
+A Born–Oppenheimer split is never free. The heavy coordinate is not frozen; it is *fast*, and its fluctuation corrects
+what the light fields see.
+
+**The size of the correction.** Integrate out $\varphi$ at one loop and the light fields' potential acquires a term
+proportional to $\ln(m_{1}^{2}/\mu^{2})$ multiplied by the heavy mass squared — a constant, since $m_{1}$ does not
+depend on the light fields at this order. The first *field-dependent* correction is suppressed by $1/m_{1}^{2}$, which
+is $r/m_{15}^{2}$: one power of the ratio, not two.
+
+**Why one power and not two.** The frozen coordinate's fluctuation is Gaussian with width $1/m_{1}$, and its coupling
+to the light fields is a cubic vertex of strength $\lambda\varphi\operatorname{tr}\tilde\Xi^{2}$. A single exchange
+therefore costs one propagator, $1/m_{1}^{2}$, and no loop. That is the same tree-level matching that generates the
+tower of the decoupling article, and it is the honest price of the split.
+
+| what the freeze costs | order in $r$ | depends on the light fields? | in the corpus? |
+|---|---|---|---|
+| heavy zero-point energy | $r^{0}$ | no | named as a constant |
+| one-exchange correction to the light potential | $r$ | yes | not computed |
+| two-exchange correction | $r^{2}$ | yes | not computed |
+
+**What the article owes and does not pay.** The corpus states the ratio limit and does not state its remainder. The
+remainder is $\mathcal{O}(r)$, not $\mathcal{O}(r^{2})$, and a reader who assumes the usual "error is the square of the
+small parameter" would be wrong here. The reason is structural: the frozen coordinate couples linearly to the light
+sector, so its first correction is a single exchange and not a double one.
+
+**Why this is still a limit and not a case.** Because $r$ is a ratio and the correction vanishes as $r\to0$ rather
+than being set to zero. A case would put $\mu_s=0$, delete the term, fix the ratio at one, and owe nothing. The limit
+keeps the term and owes $r$.
+
+## Why No Second Ratio Runs a Limit
+
+The phase has four quartic couplings and two masses, so it has many ratios. Only one of them can freeze a direction,
+and it is worth saying why.
+
+**A ratio of couplings makes a term small; it does not make a field heavy.** Send $\lambda_{3}/\lambda_{1}\to0$ and the
+term $\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$ becomes negligible. Nothing is integrated out: all
+sixteen components still fluctuate, and the result is a potential with one fewer term, not a theory with one fewer
+field. So a coupling ratio is a *perturbative* parameter — the loop's $\alpha_4/\pi$ is one — and not a
+*directional* one.
+
+**A ratio of masses to a scale freezes a direction.** Send $E/\mu_\Xi\to0$ and the scalars leave the spectrum; that is
+the decoupling limit. Send $\mu_\Xi/\mu_{1}\to0$ and the trace direction leaves; that is this row. Both are ratios in
+which the numerator is an energy and the denominator a mass, and both change *which fields fluctuate*.
+
+**The dichotomy, in one line.** A small parameter either multiplies a term in the action or divides a mass in a
+propagator. Only the second kind changes the field content, which is why the corpus's list of nine limits contains
+exactly one ratio of two masses and several ratios of the first kind.
+
+**What that says about "the only ratio the phase owns".** It is the only one of the nine whose small parameter is a
+number the content fixes, and it is also the only one whose small parameter is a ratio of two masses. The two
+statements are the same statement seen from two sides: a mass ratio is what a theory owns, and an energy ratio is what
+a process supplies.
+
+## The Order the Two Limits Come In
+
+This row's ratio and the decoupling ratio belong to the same mass content, and they do not commute.
+
+**The two orders.** Send $r\to0$ first: the trace direction freezes, fifteen scalars remain, and the decoupling limit
+in $E/\mu_\Xi$ then has *one* threshold. Send $E/\mu_\Xi\to0$ first: both eigenvalues are crossed, and the trace
+direction's freezing is one of two steps. Same endpoints, different intermediate theories, and the difference is
+exactly whether the first step was a ratio limit or a decoupling.
+
+| order taken | intermediate | endpoint | remainder |
+|---|---|---|---|
+| $r\to0$ then $E\to0$ | $15$ scalars, trace frozen | gauge and fermion rows plus tower | $\mathcal{O}(r)+\mathcal{O}((E/\mu_\Xi)^{2})$ |
+| $E\to0$ then $r\to0$ | nothing: both frozen together | the same endpoint | the same two terms, in the other order |
+
+**Why the commutator matters.** An article that wants the endpoint's *coefficients* must know which order was taken,
+because the tower's coefficients are computed at the first matching and corrected at the second. Since the corpus does
+not compute the tower, the point is structural here: the two limits are two different computations, and the corpus's
+list counts them as two.
+
+**The one thing the order cannot change.** The endpoint is the same theory either way, because both limits end with
+all sixteen scalars at infinite mass. So the ratio limit is *about the path*, and the endpoint is about the
+destination. That is the cleanest statement of what a corner is: a path with a remainder, whose endpoint is a case.
+
+**Why the corpus can list this limit at all.** Because listing it needs only the ratio and the two masses. It does not
+need the value of either, does not need the sign of $\mu_s$ to *name* the limit (though it needs the sign to say which
+mirror image one is in), and does not need the tower. A limit whose statement costs nothing but two symbols is a limit
+the phase can state about itself, and that is the sense in which it is the one ratio the phase owns.
+
 ## What This Article Adds
 
 The corpus lists the trace-mode limit in the internal audit and names it in one line of the parameter discussion. No

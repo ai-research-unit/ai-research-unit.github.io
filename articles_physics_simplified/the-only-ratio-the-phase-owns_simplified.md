@@ -63,6 +63,28 @@ At $\mu_s=0$ the mass term is $\mu_\Xi\operatorname{tr}\Xi^{2}$, invariant under
 
 Above $M_{\mathrm{VR}}$ no parameter has a measured value, so no hierarchy is data. But $r\ll1$ is a statement about the phase's own spectrum: the trace direction is much heavier than the traceless ones. The phase cannot say how much, but the statement has a definite meaning and a definite endpoint theory — the fifteen-component traceless matrix.
 
+### 8. The ratio is a ratio of eigenvalues, and only one side of the degenerate point runs it
+
+$m_{15}^{2}=\mu_\Xi$ and $m_{1}^{2}=\mu_\Xi+4\mu_s$, so $r$ is the squared-mass ratio. On the positive-$\mu_s$ side $r\in(0,1)$ and $r\to0$ freezes the trace; on the negative side $r>1$ and the natural parameter is the reciprocal, which freezes the fifteen. The degenerate point sits at $r=1$ between them.
+
+### 9. The freeze costs one power of the ratio, not two
+
+The frozen coordinate couples linearly to the light fields, so its first correction is a single exchange, suppressed by $1/m_{1}^{2}$. That is $\mathcal{O}(r)$, not $\mathcal{O}(r^{2})$. The heavy zero-point energy is an $\mathcal{O}(r^{0})$ constant with no field dependence.
+
+| what the freeze costs | order in $r$ |
+|---|---|
+| heavy zero-point energy | $r^{0}$ |
+| one-exchange correction | $r$ |
+| two-exchange correction | $r^{2}$ |
+
+### 10. A coupling ratio makes a term small, a mass ratio makes a field heavy
+
+$\lambda_{3}/\lambda_{1}\to0$ deletes a term and leaves all sixteen components fluctuating; $\mu_\Xi/\mu_{1}\to0$ removes a direction. That dichotomy is why the phase's list of nine limits has exactly one mass-over-mass ratio, and why the ratio is the one limit that is a statement about the theory.
+
+### 11. The two limits do not commute
+
+$r\to0$ then $E\to0$ passes through fifteen scalars with the trace frozen; $E\to0$ then $r\to0$ freezes both together. Same endpoint, different intermediate theory, different order of the tower's coefficients. A corner is a path with a remainder; a case is a destination.
+
 ## What Is Not Claimed
 
 - It is not claimed that $\mu_s$ has a value or a sign; the ratio's numerical position is unknown, and the $r>1$ region is a different regime.

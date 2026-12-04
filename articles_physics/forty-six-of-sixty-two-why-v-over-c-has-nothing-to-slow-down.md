@@ -185,6 +185,119 @@ on them, because it is fixed by the count of massless components.
 pressure, the energy density and the duration all agree: the phase's content is relativistic, and $w\to0$ is not
 available for the same reason $v/c\to0$ is not.
 
+## The Bath Is Not Missing
+
+The refusal is sometimes read as "the phase has no bath", and that reading is wrong. The phase has a bath; what it
+lacks is a carrier the bath can slow.
+
+**What the phase has.** A temperature, an energy density, a number density and an expansion rate. The thermodynamics
+article computes all four, and none of them needs a value for any of the ten constants:
+
+| property | the phase's value | depends on a constant's value? |
+|---|---|---|
+| temperature | $T\ge M_{\mathrm{VR}}$ | no |
+| relativistic degrees of freedom | $g_{*}=60$ | no, it is a count |
+| energy density | $\rho=\pi^{2}g_{*}T^{4}/30$ | no |
+| number density | $n\approx7.3\,T^{3}$ | no |
+
+**Why the distinction matters.** If the phase had no bath, the refusal would be about the phase's *thermodynamics* and
+could be repaired by adding one. Since the bath is there and the carriers are not slow, the refusal is about the
+*spectrum* and cannot be repaired without changing the content. The two refusals look the same in one sentence and are
+different theorems.
+
+**What a bath does and does not do.** A bath sets the typical momentum, $p\sim T$, and therefore the typical speed of
+whatever carries it. What it cannot do is give a massless carrier a frame in which to be slow: a massless particle's
+speed is $c$ in every frame, so no temperature can reduce it. The bath is a mechanism for making things fast; the
+refusal is that the phase has nothing the mechanism could make slow.
+
+## What Is Moving, and How Fast
+
+The mean speed is a function of $T/m$ alone, and the phase's content fixes which side of the function it is on.
+
+**The massive case.** For a non-relativistic gas the Maxwell mean speed is
+
+$$
+\frac{\langle v\rangle}{c}=\sqrt{\frac{8T}{\pi mc^{2}}},
+$$
+
+which tends to zero as $T/m\to0$ and reaches one at $T/m\sim1$, where the formula itself has failed.
+
+**The massless case.** For a massless gas the mean speed is $c$ exactly, at every temperature, with no $T/m$ to
+expand in. The formula above is not defined at $m=0$ — it diverges — and that divergence is the mathematical signal
+that the non-relativistic expansion has no domain there. The correct statement is the other one: a massless particle's
+speed is $c$ in every frame, so no choice of $T$ moves it.
+
+| population | $T/m$ | $\langle v\rangle/c$ | can it be slow? |
+|---|---|---|---|
+| massive, deep non-relativistic | $10^{-4}$ | $0.016$ | yes |
+| massive, non-relativistic | $10^{-2}$ | $0.16$ | marginally |
+| massive, relativistic | $1$ | $\approx1$ | no |
+| massless | any | $1$ exactly | never |
+
+**Where the phase sits.** For the sixteen scalars the ratio is $T/\mu_\Xi$, and the phase's domain is
+$T\ge M_{\mathrm{VR}}$ with no upper bound on $\mu_\Xi$. So the scalars may be non-relativistic — if $\mu_\Xi$ is large
+— but only below the restructuring, where the phase does not exist. For the other 46 components the ratio is infinite
+and the table's last row applies at every temperature.
+
+**Why the table is worth having.** It shows that the refusal is not a statement about the speed formula. The formula
+is the same for every population, and the phase's populations sit at the bottom of it because their masses are zero.
+A reader who expects the mean speed to be a small number at a high temperature has the two variables the wrong way
+round: it is $T/m$ that must be small, and for the phase's carriers it is not.
+
+## The Sixteen Are a Carrier the Phase Cannot Use
+
+The refusal has a conditional form, and the conditional is worth stating because it locates the inequality exactly.
+
+**The carrier exists.** The sixteen scalars are massive, have a rest frame, and would be slow at $T\ll\mu_\Xi$. If the
+phase existed at such a temperature, $v/c\to0$ would be available: the scalars would be a pressureless population and
+the limit would be a limit of the phase's own content.
+
+**The temperature does not.** The phase is defined above $M_{\mathrm{VR}}$, and the scalars are light there only if
+$\mu_\Xi\ll M_{\mathrm{VR}}$. So the availability of the limit is the inequality
+
+$$
+T\ll\mu_\Xi\quad\text{and}\quad T\ge M_{\mathrm{VR}}
+\quad\Longrightarrow\quad \mu_\Xi\gg M_{\mathrm{VR}} ,
+$$
+
+which is a condition on a constant the phase does not value, together with a temperature outside the phase's domain.
+
+**Why the refusal is still a theorem.** Because the second conjunct is not negotiable. The phase is the description
+above $M_{\mathrm{VR}}$; below it the group, the content and the coupling are different, and the limit that would be
+available there is a limit of a different theory. So the conditional is closed by the phase's definition rather than by
+the value of $\mu_\Xi$, and a reader who supplies a large $\mu_\Xi$ does not open it.
+
+**What that says about the corpus's phrasing.** "The phase has no non-relativistic population" is shorthand for "the
+phase's domain contains no temperature at which its massive carriers are non-relativistic". The shorthand is correct
+and the long form is the reason: the carriers exist, the temperature does not, and the count of massless components is
+what makes the first clause irrelevant.
+
+## No Constant Can Change the Count
+
+The count $46=30+16$ is fixed by the content and not by any value, and it is worth checking that no constant could
+move it.
+
+| constant | could it give a mass? | why not |
+|---|---|---|
+| $g_4$ | to the connections? | no: gauge invariance forbids a mass term |
+| three Yukawas | to the Weyl fields? | not at $\langle\Xi\rangle=0$: the mass is $y\rho/2$ |
+| $\lambda_{1\ldots4}$ | to anything? | no: quartics do not shift masses at tree level |
+| $\mu_\Xi$ | to the scalars? | yes, and it removes them from the massless count at low $T$ |
+| $\mu_s$ | to the scalars? | yes, through the trace direction |
+
+**The row that matters.** The Yukawa row is the interesting one: a nonzero Yukawa is a mass for the fermions only
+if the condensate is nonzero, and the phase's vacuum is $\Xi=0$. So even with all three Yukawas at their largest
+conceivable values, the eight Weyl fields are massless above $M_{\mathrm{VR}}$. That is a statement about the vacuum
+and not about the couplings, and it is the reason the fermion count is exact.
+
+**The rows that give a mass but not a carrier.** $\mu_\Xi$ and $\mu_s$ do give the scalars a mass, and they are the
+only constants that can. But the scalars' mass is the scale the phase's temperature must exceed for the phase to be the phase, so the
+masses that could make the carriers slow are the masses that define the regime in which they are fast.
+
+**The conclusion.** The count of massless components is $46$ at every temperature in the phase's domain and for every
+choice of the ten constants. Only a change of *content* — a condensate, a Higgs mechanism, a new row — could change
+it, and that is exactly what the article's closing section says.
+
 ## What Would Be Needed
 
 The refusal is a statement about content, so the repair is a statement about content too.

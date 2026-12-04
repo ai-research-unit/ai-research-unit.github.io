@@ -36,7 +36,7 @@ The received letters, recorded once. The literature writes the Higgs doublet Φ 
 
 The frame is $\tilde E_{\Phi,\imath}$, its Gram matrix $g_{\imath\jmath}$, its inverse $G_{\imath\jmath}$, its dual $\tilde F_{\Phi,\imath}=G_{\imath\jmath}\tilde E_{\Phi,\jmath}$, and the volume density $\sqrt{|g|}$. The source is $\Theta_{\imath\jmath}=G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$; the Einstein tensor is $\mathcal G_{\imath\jmath}$; the bare $G$ is Newton's constant.
 
-The content, as the primordial block states it. Fifteen connections $A_{a,\imath}$ with one coupling $g_{4}$; eight Weyl fields $\xi_{f}$, $f=1,\dots,8$, in two copies of $\mathbf 4\oplus\bar{\mathbf4}$; and one Hermitian $4\times4$ scalar $\Xi$ with **sixteen** real components, $\Xi\rightarrow U\Xi U^{\dagger}$ so the fifteen traceless components are the adjoint and the trace is the singlet. $15+1=16$ and the $+1$ is not optional: a generator is traceless because $\mathfrak{su}(4)$ removes the trace, and a field is not a generator.
+The content, as the primordial block states it. Fifteen connections $A_{a,\imath}$ with one coupling $g_{4}$; eight Weyl fields $\xi_{f}$, $f=1,\dots,8$, four in the $\mathbf 4$ and four in the $\bar{\mathbf4}$; and one Hermitian $4\times4$ scalar $\Xi$ with **sixteen** real components, $\Xi\rightarrow U\Xi U^{\dagger}$ so the fifteen traceless components are the adjoint and the trace is the singlet. $15+1=16$ and the $+1$ is not optional: a generator is traceless because $\mathfrak{su}(4)$ removes the trace, and a field is not a generator.
 
 The two derivatives, both carrying the one coupling, and they are not the same operator.
 
@@ -66,11 +66,11 @@ The consequence, as a count. $\Theta$ sums over spin structures and not over par
 
 $$
 \Theta_{\imath\jmath}=\underbrace{\sum_{a=1}^{15}\Theta^{(A)}_{\imath\jmath}}_{\text{fifteen copies}}
-+\underbrace{\sum_{f=1}^{8}\Theta^{(\xi)}_{\imath\jmath}}_{\text{sixteen copies}}
++\underbrace{\sum_{f=1}^{8}\Theta^{(\xi)}_{\imath\jmath}}_{\text{eight copies}}
 +\underbrace{\sum_{i=1}^{16}\Theta^{(\Xi)}_{\imath\jmath}}_{\text{sixteen real}},
 $$
 
-forty-seven contributions, and the number is unrelated to the forty-seven rows of the broken-phase census, which counts invariant terms and not copies of a source. They are different objects that total the same integer, and the coincidence is recorded so that no reader adds them.
+thirty-nine contributions — fifteen from the connections, eight from the Weyl fields, sixteen from the real scalar components — and the number is not the forty-seven of the broken-phase census, which counts invariant terms and not copies of a source. The two are different objects and are not to be added.
 
 What blindness does not mean. It does not mean the three sectors look alike. The scalar's is a matrix-valued source, the fermion's carries the antisymmetric part, and the connection's is the Maxwell expression fifteen times; the blindness is that none of them depends on $a$, $f$ or the internal index, and it is not that they agree.
 
@@ -98,7 +98,7 @@ The fermion row is the only intrinsic one, and it is the only place the standard
 
 **The gravitational term, transcribed.** $S_{\mathrm{grav}}=\frac{c^{4}}{16\pi G}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric. The functional whose frame variation *is* $\mathcal G_{\imath\jmath}$ is absent from the corpus and *The Exact Gravitational Action* states the absence; nothing below depends on it.
 
-The matter term, which is the census's eleven rows with three more, written in one display.
+The matter term, which is the census's eleven rows with the two gauge rows and the topological block, written in one display.
 
 $$
 \mathcal L_{\mathrm{primordial}}=
@@ -114,11 +114,11 @@ $$
 +\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta},
 $$
 
-with $V$ the six-coefficient potential, $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, and the three outside rows the fixing, the fifteen ghosts and the vacuum angle $\theta_{4}$.
+with $V$ the six-coefficient potential, $\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$, the two gauge rows the fixing and the fifteen ghosts, and the topological block $\mathcal L_{\theta}=\mathcal L_{1,\mathrm{top}}$ carrying no row, its coefficient being the vacuum angle $\theta_{4}$.
 
 Three remarks on the display, and each is a place the primordial content and the Standard Model part company.
 
-The potential is eleven rows and not one. A Hermitian $4\times4$ carries eleven polynomial invariants at degree four or below where a doublet carries two, and the six coefficients $\mu_{\Xi}$, $\mu_{s}$, $\lambda_{1}$–$\lambda_{4}$ are the shape of $V$. Gravitationally this matters only through the trace of the source, and the trace of the source is where the potential enters with a factor four.
+The potential is six written rows and not one. A Hermitian $4\times4$ carries eleven polynomial invariants at degree four or below where a doublet carries two; six of them are written, two quadratics and four quartics, and the six coefficients $\mu_{\Xi}$, $\mu_{s}$, $\lambda_{1}$–$\lambda_{4}$ are the shape of $V$. Gravitationally this matters only through the trace of the source, and the trace of the source is where the potential enters with a factor four.
 
 The two Yukawa rows are one vertex shape and two rows. The traceless contraction and the trace contraction have the same external fields. The trace row is the singlet's only non-gravitational coupling, and it is a point-coupling, so it enters $\Theta$ through the measure alone.
 
@@ -154,7 +154,7 @@ This is the sharpest difference from the Standard Model, and it is a difference 
 
 And at the vacuum the difference is total. Above VR the minimum sits at $\Xi=0$ with $V(0)=0$, and every other field vanishes there, so $\Theta_{\imath\jmath}=\eta_{\imath\jmath}\mathcal L=0$ **identically**: the primordial vacuum carries no classical stress at all. Below VR the Higgs minimum has $V_{\min}<0$, so the broken vacuum carries $\Theta_{\imath\jmath}=\eta_{\imath\jmath}V_{\min}$ and a classical source proportional to the depth of the potential. The sharp statement is therefore not anomaly against potential; it is that the broken vacuum has a classical source and the primordial vacuum has none, and above VR the vacuum's source is purely the zero-point sum. The sign flip of $\mu_{\Xi}$ at the restructuring is the event that switches that classical source on, and the cosmological-constant problem changes character there: above VR it is a sum of zero-point energies with no classical term to cancel, below VR it is that sum plus a definite negative one.
 
-One quantum term that does not vanish, and it is not an anomaly in the gauge sense. The gauge anomaly cancels here by counting — the sixteen are vector-like, so $\mathbf 4$ and $\bar{\mathbf4}$ cancel in pairs — while the **trace** anomaly is proportional to the beta function and cancels for no content whatever. Above VR it enters as $\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\supset\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$, with $\beta=-\frac{g_{4}^{3}}{16\pi^{2}}b_{0}$ and $b_{0}=\frac{34}{3}>0$. The same number that makes the primordial force asymptotically free makes it trace-anomalous, which is the general statement that asymptotic freedom and the conformal anomaly are one coefficient seen twice.
+One quantum term that does not vanish, and it is not an anomaly in the gauge sense. The gauge anomaly cancels here by counting — the content is vector-like, so $\mathbf 4$ and $\bar{\mathbf4}$ cancel in pairs — while the **trace** anomaly is proportional to the beta function and cancels for no content whatever. Above VR it enters as $\sum_{\imath}\varepsilon_{\imath}\Theta_{\imath\imath}\supset\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath}F_{\imath,\jmath} F_{\imath,\jmath}$, with $\beta=-\frac{g_{4}^{3}}{16\pi^{2}}b_{0}$ and $b_{0}=\frac{34}{3}>0$. The same number that makes the primordial force asymptotically free makes it trace-anomalous, which is the general statement that asymptotic freedom and the conformal anomaly are one coefficient seen twice.
 
 The singlet's source is the one to watch. Because $[t_{a},\mathbb 1]=0$, $\Theta^{(\Xi)}$ restricted to the trace direction is $\Theta_{\mathrm{s}}$ of the scalar-sector article with no gauge dressing at all:
 
@@ -296,7 +296,7 @@ The last two rows are the ones worth stating twice, and they are one fact. Above
 1. Minimal coupling of the primordial content is the companion article's substitution, unchanged: the frame is blind to the fifteen and to the internal labels, exactly and for the same reason.
 2. The coincidence of the four line labels with the four frame legs manufactures no coupling, because the two index sets carry different transformation laws; the corpus's line-letter rule is what prevents the identification.
 3. The scalar's derivative is a commutator, so the trace direction is annihilated by all fifteen: one component of the content sees the frame, the potential and one Yukawa, and nothing else.
-4. The assembled source is $15+8+16$ contributions; the classical trace above VR is the scalar sector's alone, the fifteen and the sixteen being massless; the one-loop trace is the same $b_{0}=34/3$ that makes the force asymptotically free.
+4. The assembled source is $15+8+16$ contributions; the classical trace above VR is the scalar sector's alone, the fifteen and the eight being massless; the one-loop trace is the same $b_{0}=34/3$ that makes the force asymptotically free.
 5. Each curvature–scalar channel is a total divergence with all ten charges unchanged; verified symbolically in all four components and numerically, where $\int\Delta\Theta_{00}/\int\Theta_{00}<10^{-14}$.
 6. At the conformal point the on-shell trace is the potential's own trace, $\sum_{i}\Xi_{i}\partial_{i}V-4V$ — zero for a homogeneous quartic and $-m^{2}\Xi^{2}$ for a mass. The conformal coupling is the choice at which the trace measures scale-invariance violation and not the field's motion; "the trace vanishes" is the massless special case and holds only at configurations where the fields and the potential both vanish.
 7. The conformal point is the single point $(1/6,0)$ because the map $(\xi_{1},\xi_{2})\mapsto(\xi_{1}+4\xi_{2},\xi_{1})$ is invertible, that is because $\operatorname{tr}\Xi^{2}$ retains a traceless piece. A singlet-only content would give a line of couplings describing one theory. The declared trace-free vacuum is the one on which the condition is silent.
@@ -328,7 +328,7 @@ So the primordial phase's central claim — the group is exact above VR because 
 | $\sigma$, $\operatorname{tr}\Xi=2\sigma$ | the singlet direction |
 | $A_{a,\imath}$, $a=1,\dots,15$ | the fifteen connections, one coupling $g_{4}$ |
 | $t_{a}$ | the generators, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ |
-| $\xi_{f}$, $f=1,\dots,8$ | the eight Weyl fields, two copies of $\mathbf4\oplus\bar{\mathbf4}$ |
+| $\xi_{f}$, $f=1,\dots,8$ | the eight Weyl fields, four in the $\mathbf4$ and four in the $\bar{\mathbf4}$ |
 | $D_{\imath}\Xi$ | $\partial_{\imath}\Xi-ig_{4}\sum_{a}A_{a,\imath}[t_{a},\Xi]$ |
 | $D_{\imath}\xi_{f}$ | $\partial_{\imath}\xi_{f}-ig_{4}\sum_{a}A_{a,\imath}t_{a}\xi_{f}+\vec\Gamma_{\imath}\xi_{f}$ |
 | $\Theta_{\imath\jmath}$ | the source, $G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$ |

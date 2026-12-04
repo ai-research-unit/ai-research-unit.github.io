@@ -26,7 +26,7 @@ One force, one connection, one coupling. The group is $\mathrm{SU}(4)$, and each
 | carrier | representation | field | block |
 |---|---|---|---|
 | vector | adjoint, $\mathbf{15}$ | $A_{a,\imath}$ | $\mathcal L_1$ |
-| spinor | $2\cdot\mathbf4\oplus2\cdot\bar{\mathbf4}$ | eight Weyl fields $\xi_f$ | $\mathcal L_{1/2}$ |
+| spinor | $\mathbf4\oplus\bar{\mathbf4}$ | eight Weyl fields $\xi_f$ | $\mathcal L_{1/2}$ |
 | scalar | $\mathbf{15}\oplus\mathbf1$ | Hermitian $4\times4$ matrix $\Xi$ | $\mathcal L_0$ |
 | interaction | $\bar{\mathbf4}\otimes\mathbf4=\mathbf{15}\oplus\mathbf1$ | the two Yukawa contractions | $\mathcal L_{1/2\otimes0}$ |
 | topological | the dual curvature square | $F\wedge F$ | $\mathcal L_{1,\mathrm{top}}$ |

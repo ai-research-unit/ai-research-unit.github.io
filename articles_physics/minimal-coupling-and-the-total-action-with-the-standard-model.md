@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** The section has computed the source one field at a time: a scalar, a Maxwell field, a Dirac field, in three sectoral articles. The Standard Model is not three fields. It is twelve connections, sixteen Weyl fields and one scalar doublet in the broken phase, with a potential, Yukawa couplings, a gauge-fixing term and ghosts. What happens when all of it is put on a frame at once, what is the Lagrangian that results, and what does the substitution leave undetermined?
+**The question.** The section has computed the source one field at a time: a scalar, a Maxwell field, a Dirac field, in three sectoral articles. The Standard Model is not three fields. It is twelve connections, sixteen Weyl fields and one scalar doublet in the broken phase, with a potential, Yukawa couplings, a gauge-fixing term and ghosts — the general-gauge form of the theory whose five-block density is written in unitary gauge in *The Complete Lagrangian Density of the Standard Model*. What happens when all of it is put on a frame at once, what is the Lagrangian that results, and what does the substitution leave undetermined?
 
 The answer, in one line. Minimal coupling is a substitution and nothing else:
 
@@ -86,7 +86,7 @@ $$
 \underbrace{-\sum_{f}\bar{\tilde\Xi}_{f}\,\gamma_{\imath}D_{\imath}\tilde\Xi_{f}}_{\text{fermion}}
 \underbrace{-\tfrac12\sum G_{\imath\jmath}(D_{\imath}\Xi_{\mathrm{Hig}})^{\dagger}(D_{\jmath}\Xi_{\mathrm{Hig}})-V(\Xi_{\mathrm{Hig}})}_{\text{Higgs}}
 \underbrace{-\left(Y_{fg}\,\bar{\tilde\Xi}_{f}\Xi_{\mathrm{Hig}}\tilde\Xi_{g}+\text{h.c.}\right)}_{\text{Yukawa}}
-+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}
++\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{1,\mathrm{top}}
 $$
 
 with the two derivatives
@@ -97,13 +97,15 @@ D_{\imath}\tilde\Xi=\left(\partial_{\imath}+\vec\Gamma_{\imath}+A_{a,\imath}t_{a
 D_{\imath}\Xi_{\mathrm{Hig}}=\left(\partial_{\imath}+A_{a,\imath}t_{a}\right)\Xi_{\mathrm{Hig}} .
 $$
 
-Four remarks on the displays, and each is a place a reader loses a factor.
+Five remarks on the displays, and each is a place a reader loses a factor.
 
 The two connections are added, and they commute. $\vec\Gamma_{\imath}$ is valued in the six-dimensional Lie subspace of $\mathbb{B}$ and $A_{a,\imath}t_{a}$ in the internal algebra; the two act on different tensor factors, so they commute and the sum is well defined. This is the precise content of the blind-coupling result: not that gravity ignores the internal group, but that the two connections do not interfere.
 
 The scalar carries no spin connection. $\vec\Gamma_{\imath}$ is the curvature of the local Lorentz frame and a scalar is blind to it; writing it into $D_{\imath}\Xi_{\mathrm{Hig}}$ is the standard error, and it is harmless only in a frame whose legs are orthonormal.
 
 The Yukawa term needs no derivative and therefore no entry. It is a pointwise product of three fields, so it enters $\Theta$ only through the measure. That is why the fermion masses, and not only the gauge couplings, are invisible to the internal structure of the coupling: every mass in the theory is either a Yukawa point-coupling or a scalar potential term, and neither sees a derivative.
+
+The topological block is written and does not enter the source. $\mathcal L_{1,\mathrm{top}}=\frac{\theta_{\mathrm{QCD}}g_s^{2}}{32\pi^{2}}\sum_{a}\sum_{\imath,\jmath}G_{a,\imath\jmath}\tilde G_{a,\imath\jmath}$ is the fifth block of the complete density and is a total derivative: it contributes no vertex at any order of the tree expansion and no term to the classical $\Theta$, and $\theta_{\mathrm{QCD}}$ multiplies no row. Its quantum role is [The Theta Parameter and Strong CP](the-theta-parameter-and-strong-cp-in-biquaternionic-form.html).
 
 The measure is one and not many. $\sqrt{|g|}$ multiplies the whole bracket; the fermion's vierbein determinant is not a second factor, because $\det E=\sqrt{|g|}$ for a frame whose Gram matrix is $g$. One measure per action is the framework's bookkeeping, and it is the bookkeeping the standard construction buys with the tetrad postulate. The general statement of the measure — why $\sqrt{|g|}$ is dimensionless, what it does to the dimension of every coefficient, and the boundary it makes compulsory — is [The Action From the Density on a Frame: The Measure, the Boundary and the Dimension](the-action-from-the-density-on-a-frame-the-measure-the-boundary-and-the-dimension.html); this article uses it and does not re-derive it.
 
@@ -225,7 +227,7 @@ Three cutoffs and three answers, none of them acceptable. The dependence on the 
 
 ## Summary
 
-Minimal coupling of the Standard Model to the frame is the flat-space Lagrangian under three substitutions — $\partial_{\imath}\to D_{\imath}$, $\digamma_{\mathrm{met}}\to G_{\imath\jmath}$, $1\to\sqrt{|g|}$ — with the spin connection entering the fermion's derivative and no other sector's. The coupling is blind to the internal group, so one article covers twelve connections and fifteen, sixteen Weyl fields in either phase, and a scalar that is a doublet or a $4\times4$ matrix; the sum is over spin structures, and $\Theta$ is the sum of four expressions.
+Minimal coupling of the Standard Model to the frame is the flat-space Lagrangian under three substitutions — $\partial_{\imath}\to D_{\imath}$, $\digamma_{\mathrm{met}}\to G_{\imath\jmath}$, $1\to\sqrt{|g|}$ — with the spin connection entering the fermion's derivative and no other sector's. The coupling is blind to the internal group, so one article covers twelve connections or fifteen, sixteen Weyl fields or eight, and a scalar that is a doublet or a $4\times4$ matrix; the sum is over spin structures, and $\Theta$ is the sum of four expressions.
 
 The gauge sector is cheaper than expected because a two-form needs no Christoffel symbol, and the fermion sector is the only one that sees the frame intrinsically — which is also the only place the standard construction needs a vierbein, an object this framework supplies for free.
 
@@ -253,7 +255,7 @@ What the substitution does not fix is four curvature couplings and one ambiguity
 - [Conservation as a Consequence](conservation-as-a-consequence.html), for why the assembled source needs no conservation postulate.
 - [Power Counting on a Frame](power-counting-on-a-frame.html), for the thirteen-entry menu, the four curvature couplings, and the suppression argument.
 - [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html), for the absent first term and the Gibbons–Hawking–York boundary term.
-- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html) and [The Census in One Display](the-complete-lagrangian-density-of-the-standard-model.html), for the field content and its forty-seven rows.
+- [The Content Above $M_{\mathrm{VR}}$](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html) and [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html), for the field content and the five-block display; the forty-seven rows are [The Census Rule](the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field.html)'s.
 - [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html), for the same device applied to a gauge connection rather than to the frame.
 - [Torsion, Contorsion and the Spin Connection in Biquaternionic Form](torsion-contorsion-and-the-spin-connection-in-biquaternionic-form.html), for the connection this article uses and does not derive.
 - [Spin-Half Energy–Momentum Tensor](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-energy-momentum-tensor.html), for the Belinfante relation whose factor and sign the Dirac sector article verifies.

@@ -57,6 +57,29 @@ As $1/\alpha_4\to0$ the series loses its radius, its optimal order and its first
 
 Quoting $\pm9.0\times10^{-48}$ treats an upper limit as a symmetric uncertainty. Quoting the weight as the next term after one loop puts a sector thirty-nine orders below the loop's own floor. Quoting the remainder as a bound on all orders asks a divergent series to bound its own sum.
 
+### 8. Thirty-nine orders is a difference of logarithms
+
+The weight is the floor with the exponent multiplied by $\pi$: $e^{-2\pi/\alpha_4}=(e^{-1/\alpha_4})^{\pi}$. At $M_X$ the floor is about $2\times10^{-8}$ (decades $-7.7$) and the weight is $9.0\times10^{-48}$ (decades $-47.0$), so the gap is $39.3$. From the remainder $\alpha_4/\pi$ the gap would be forty-five orders, which is true and less useful: the remainder is not the smallest thing the loop can say.
+
+### 9. The weight is a function of the scale, not a constant
+
+| scale | $1/\alpha_4$ | weight |
+|---|---|---|
+| $M_{\mathrm{VR}}$ | $17.3$ | $6\times10^{-48}$ |
+| $M_X$ | $17.2$ | $9.0\times10^{-48}$ |
+| $10^{10}\ \mathrm{GeV}$ | $36.4$ | $\approx10^{-99}$ |
+| $M_P$ | $74.2$ | $8\times10^{-203}$ |
+
+A hundred and fifty-five orders across a window in which the coupling moves by a factor of four. "The phase's instantons are negligible" is scale-free only because the weight is negligible everywhere in the window.
+
+### 10. The two instruments cannot see each other
+
+Expanded in powers of $\alpha_4$, $e^{-2\pi/\alpha_4}$ has every coefficient zero, so no loop calculation at any order can produce it; and the weight knows nothing of $b_0$ or of the two-loop remainder. They cannot be added: a reader who writes "$\alpha_4/\pi$ plus $e^{-2\pi/\alpha_4}$" has added a remainder to a bound.
+
+### 11. The phase sits at the far end of both instruments
+
+$1/\alpha_4$ runs from $17.2$ to $74.2$, so the remainder is $1.85\%$ or smaller and the weight is $10^{-47}$ or smaller everywhere the phase exists. That is why a corpus article can compute a tree-level primordial quantity and quote no correction: both corrections are known to be small, one as a remainder and one as a bound. The corner's edge, where neither works, is $1/\alpha_4\sim1$ — a coupling of order one, which the phase never reaches.
+
 ## What Is Not Claimed
 
 - It is not claimed that the weight is the only nonperturbative effect; it is an upper bound on one sector, not a computation of it.

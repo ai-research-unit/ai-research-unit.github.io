@@ -2414,6 +2414,43 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
 
+
+#### The classical limit: h/2π→0
+
+<a href="articles_physics_simplified/the-one-error-bar-the-phase-cannot-own_simplified.html">The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To (simplified)</a>
+
+#### The strong-coupling limit: 1/α₄→0
+
+<a href="articles_physics_simplified/a-bound-is-not-an-error-bar-the-weight-above-strong-coupling_simplified.html">A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$ (simplified)</a>
+
+#### The short-wavelength limit: ε→0
+
+<a href="articles_physics_simplified/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number_simplified.html">$\varepsilon$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number (simplified)</a>
+
+#### The decoupling limit: E/μΞ→0
+
+<a href="articles_physics_simplified/two-thresholds-in-one-row-the-decoupling-limit-above-m-vr_simplified.html">Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$ (simplified)</a>
+
+#### The trace-mode limit: μΞ/(μΞ+4μ_s)→0
+
+<a href="articles_physics_simplified/the-only-ratio-the-phase-owns_simplified.html">The Only Ratio the Phase Owns (simplified)</a>
+
+#### The high-temperature limit: μΞ/T→0
+
+<a href="articles_physics_simplified/the-phase-has-a-screening-length-after-all_simplified.html">The Phase Has a Screening Length After All (simplified)</a>
+
+#### The homogeneous limit: ∂²/m²→0
+
+<a href="articles_physics_simplified/the-limit-the-one-computed-number-lives-in_simplified.html">The Limit the One Computed Number Lives In (simplified)</a>
+
+#### The nine, refused and unnamed
+
+<a href="articles_physics_simplified/forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down_simplified.html">Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down (simplified)</a>
+
+<a href="articles_physics_simplified/thirteen-refusals-thirteen-counts_simplified.html">Thirteen Refusals, Thirteen Counts (simplified)</a>
+
+<a href="articles_physics_simplified/the-static-corner-used-and-never-named_simplified.html">The Static Corner, Used and Never Named (simplified)</a>
+
 ## Biquaternion Universe Primordial Model Force-Free
 
 <!-- **Above VR only**, like the parent category it serves: every article here is a value taken inside the primordial
@@ -2967,6 +3004,19 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
 
+#### The classical limit: h/2π→0
+
+<a href="articles_physics_simplified/the-improvement-was-on-the-wrong-background_simplified.html">The Improvement Was on the Wrong Background: A Thirty-Fold Gain That Reverses on the Vacuum (simplified)</a>
+<!-- **The gauge remainder is absent rather than small**, and what replaces it is smaller by thirty-one on the
+     identity background and larger by 3.3 on the vacuum where the model sits: the improvement is a property
+     of a background the model does not have. -->
+
+#### The high-temperature limit: muXi/T goes to 0
+
+<a href="articles_physics_simplified/the-corner-that-was-made-of-the-coupling_simplified.html">The Corner That Was Made of the Coupling: No Debye Length and Fourteen Charges Nothing Carries (simplified)</a>
+<!-- **Its one length was 1/(g4 T)**, it diverges at g4 = 0, and the fourteen chemical potentials that appear
+     carry nothing; the strong-coupling corner is empty at both values for opposite reasons. -->
+
 ## Biquaternion Universe Primordial Model Traceless-Yukawa
 
 <!-- **Above VR only**, like the parent category it serves: every article here is a reading of the primordial action
@@ -3165,6 +3215,21 @@ display with no remainder and no error bar. -->
 
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
+
+#### The limits that cannot see the deleted row: the case prints its parent's numbers
+
+<a href="articles_physics_simplified/the-deleted-row-is-invisible-where-the-numbers-are-taken_simplified.html">The Deleted Row Is Invisible Where the Numbers Are Taken (simplified)</a>
+<!-- **Row 11 enters the mass matrix only as 4 y-prime t times the identity**, so it vanishes where the numbers
+     are taken; six of the nine limits hold no Yukawa or hold only Xi_0 and cannot see it at any value of the
+     trace coordinate, and the case prints its parent's b0, alpha4/pi, 0.0570 lambda1^2 and 84 y^4 v^4. -->
+
+#### The limits that leave the origin: where the deletion is a term, not a correction
+
+<a href="articles_physics_simplified/not-a-correction-a-term_simplified.html">Not a Correction, a Term: The Trace Direction and the Bath (simplified)</a>
+<!-- **The three limits that leave tr Xi = 0 find a difference of kind**: the trace-mode limit arrives at a
+     potential the deletion never entered and finds the spectrum rigid where the parent's translates; the
+     high-temperature limit loses the trace structure's pressure term whole, absent and not small, so the
+     identity keeps its structure while the function it governs loses a piece and no error bar transfers. -->
 
 ## Biquaternion Universe Primordial Model Massless-Traceless
 
@@ -3376,9 +3441,70 @@ display with no remainder and no error bar. -->
 <!-- the lattice, the incomparability of the two single deletions, and each approximation's own bar. -->
 
 ### Approximations
-
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
+<!-- the ten articles of the massless-traceless case's nine limits. The case is muXi = 0: the scalar mass row is
+     deleted and the spectrum becomes fifteen at 0 and one at 4 mus. The count is taken per approximation and not
+     to a target: three claims live in the classical corner, none in the mean-field corner, one in each of the
+     others, plus the phase's 46-of-62 count becoming 61 of 62. The audit and the per-corner count are in
+     articles_internal/approximations-of-the-primordial-massless-traceless-case.md. -->
+
+#### The classical limit: h/2π→0
+
+<a href="articles_physics_simplified/the-classical-limit-keeps-the-spectrum-and-loses-the-condensate.html">The Classical Limit Keeps the Spectrum and Loses the Condensate (simplified)</a>
+<!-- **At tree level the vacuum is Xi = 0** with no condensate, so the classical corner removes the category's whole
+subject while leaving its formulas untouched. -->
+
+#### The classical limit: what the case owes
+
+<a href="articles_physics_simplified/the-error-bar-is-the-loops-not-the-deletions.html">The Error Bar Is the Loop's, Not the Deletion's (simplified)</a>
+<!-- **The deletion owes no error bar; the condensate owes one**, because the loop creates it and the two-loop
+remainder is a few per cent. -->
+
+#### The classical limit: h/2π→0
+
+<a href="articles_physics_simplified/a-remainder-becomes-a-cause.html">A Remainder Becomes a Cause: α₄/π at h/2π→0 (simplified)</a>
+<!-- **alpha4/pi = 1.85% stops being a correction** and becomes the size of the effect that produces the answer. -->
+
+#### The short-wavelength limit: ε→0
+
+<a href="articles_physics_simplified/the-corner-that-lost-its-length.html">The Corner That Lost Its Length (simplified)</a>
+<!-- **Fifteen of sixteen scalars have no Compton wavelength** at Xi = 0, and no rest frame either, so the corner that
+printed another corner's number prints nothing for them. -->
+
+#### The low-energy limit: p/Λ→0
+
+<a href="articles_physics_simplified/nine-marginal-and-one-relevant.html">Nine Marginal and One Relevant (simplified)</a>
+<!-- **The phase's two relevant parameters become one**: rows 4 and 5 are the only rows of operator dimension two. -->
+
+#### The decoupling limit: E/μ_Ξ→0
+
+<a href="articles_physics_simplified/two-thresholds-become-one.html">Two Thresholds Become One (simplified)</a>
+<!-- **A two-step decoupling becomes one step**: the second threshold is at zero energy and never happens. -->
+
+#### The trace-mode limit: μ_Ξ/(μ_Ξ+4μ_s)→0
+
+<a href="articles_physics_simplified/the-corner-the-case-already-is.html">The Corner the Case Already Is (simplified)</a>
+<!-- **The parameter is identically its own endpoint**, so the approximation becomes an identity and the case simply
+is the corner. -->
+
+#### The high-temperature limit: μ_Ξ/T→0
+
+<a href="articles_physics_simplified/the-screening-length-without-the-regime.html">The Screening Length Without the Regime (simplified)</a>
+<!-- **The condition holds at every temperature**, so the corner selects no regime, though its screening length is
+present at all of them. -->
+
+#### The homogeneous limit: ∂²/m²→0
+
+<a href="articles_physics_simplified/the-limit-with-no-small-parameter-at-the-vacuum.html">The Limit With No Small Parameter at the Vacuum (simplified)</a>
+<!-- **The parameter is undefined at Xi = 0 and finite everywhere else**, so the corner licensing 0.0570 lambda1^2
+works wherever the case computes and nowhere at its vacuum. -->
+
+#### The count the phase supplies
+
+<a href="articles_physics_simplified/sixty-one-of-sixty-two.html">Sixty-One of Sixty-Two (simplified)</a>
+<!-- **Sixty-one of sixty-two components are massless**, up from the phase's forty-six, so v over c has nothing left
+to slow down. -->
 
 ## Biquaternion Universe Primordial Model Massless-Scalar
 
@@ -3394,7 +3520,8 @@ display with no remainder and no error bar. -->
      one-loop potential must generate $v$, choose $\hat U$ and produce the masses, with $D$, the even split, the
      identity and the mixed directions as candidates. **The one number** is not a mass: the identity-background
      coefficient is $0.0570\,\lambda_{1}^{2}$ and the case's own computation is the all-massless one, which is
-     section 14's. **The count is twenty articles**, every one the case's own, each with a simplified twin. The
+     section 14's. **The count is twenty articles in the main sequence and eleven for the limits**, every one the case's own; the
+     twenty carry a simplified twin today and the ten are the plan of the approximations block below. The
      parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
 
 ### Origin of the Model
@@ -3480,7 +3607,7 @@ display with no remainder and no error bar. -->
 ### From the Fluid Equations to the Thermodynamic Equations
 
 <a href="articles_physics_simplified/the-thermodynamics-of-the-massless-scalar-case_simplified.html">The Thermodynamics of the Massless-Scalar Case: A Radiation-Like Sixteen and No Trace Bath (simplified)</a>
-<!-- the count $64$, the radiation-like sixteen, and the condensate's crossing. -->
+<!-- the count $60$, the radiation-like sixteen, and the condensate's crossing. -->
 
 ### The Informational Sector: Composition, Entanglement and Entropy
 
@@ -3502,8 +3629,70 @@ display with no remainder and no error bar. -->
 
 ### Approximations
 
-<!-- archived: the approximation articles of this section are moved to
-     articles_internal/archives/Approximations/ and stand outside the menu. -->
+<!-- **The nine articles of the nine limits, and none of them written yet.** The case is $\mu_{\Xi}=\mu_{s}=0$:
+     both scalar rows are deleted, every coefficient is dimensionless, and the dilatation is exact classically and
+     anomalous at one loop. The count is taken per approximation and not to a target, so it is uneven: three claims
+     live in the classical corner, none in the mean-field corner, none in the decoupling corner because the
+     applications article already prints its verdict, one in each of the remaining five, and one in the phase's
+     count of massless components, which the deletion takes from forty-six to sixty-two. **The slugs below are
+     fixed and no article exists yet**: this block lists the plan, as the parent's approximation block does. The
+     audit, the per-corner count, the three corners whose parameter stops being a number and the two that are
+     untouched are in articles_internal/approximations-of-the-primordial-massless-scalar-case.md. -->
+
+#### The classical limit: h/2π→0
+
+<a href="articles_physics_simplified/the-corner-that-restores-the-symmetry-the-case-exists-to-break.html">The Corner That Restores the Symmetry the Case Exists to Break (simplified)</a>
+<!-- the dilatation is exact at $h/2\pi\to0$, and the case's only scale is that symmetry's anomaly: the limit deletes the mechanism, not its output. -->
+
+<a href="articles_physics_simplified/nothing-at-tree-level-to-approximate.html">Nothing at Tree Level to Approximate (simplified)</a>
+<!-- the condensate, the direction and the sixteen masses are all one-loop objects; the tree leaves sixteen flat directions and no scale. -->
+
+<a href="articles_physics_simplified/one-point-eight-five-per-cent-of-nothing.html">One Point Eight Five Per Cent of Nothing: $\alpha_{4}/\pi$ at $h/2\pi\to0$ (simplified)</a>
+<!-- $\alpha_{4}/\pi$ is a remainder only where a classical term exists, and here the tree condensate is flat and the spectrum degenerate. -->
+
+
+#### The short-wavelength limit: ε→0
+
+<a href="articles_physics_simplified/the-length-that-exists-only-because-of-the-loop.html">The Length That Exists Only Because of the Loop (simplified)</a>
+<!-- sixteen of sixteen have no Compton wavelength at tree level, and at the minimum the numerator is generated by the loop. -->
+
+
+#### The low-energy limit: p/Λ→0
+
+<a href="articles_physics_simplified/nine-marginal-and-no-relevant.html">Nine Marginal and No Relevant (simplified)</a>
+<!-- both dimension-two rows are deleted, so the cut's second reading and the classical dilatation become one statement. -->
+
+
+#### The strong-coupling limit: 1/α₄→0
+
+<a href="articles_physics_simplified/the-transmutation-that-is-not-the-instanton.html">The Transmutation That Is Not the Instanton (simplified)</a>
+<!-- the instanton weight is untouched because it is a function of $g_{4}$ alone; the case's scale is $e^{-2(f/A+c)}$, same shape and different argument. -->
+
+
+
+
+#### The trace-mode limit: μΞ/(μΞ+4μs)→0
+
+<a href="articles_physics_simplified/zero-over-zero.html">Zero Over Zero (simplified)</a>
+<!-- the ratio is indeterminate, not small: the sixteen are exactly degenerate and the Born-Oppenheimer split has no separation. -->
+
+
+#### The high-temperature limit: μΞ/T→0
+
+<a href="articles_physics_simplified/no-temperature-can-fail-the-inequality.html">No Temperature Can Fail the Inequality (simplified)</a>
+<!-- the bath is one radiation-like sixteen at $g_{*}=60$ with no gap, and the only scale that could fail the inequality is the one the corner never names. -->
+
+
+#### The homogeneous limit: ∂²/m²→0
+
+<a href="articles_physics_simplified/the-limit-that-fails-where-the-answer-is-least-determined.html">The Limit That Fails Where the Answer Is Least Determined (simplified)</a>
+<!-- $\partial^{2}/m^{2}$ exists at the minimum and is undefined on the flat directions, where fifteen modes stay massless. -->
+
+
+#### The nine, refused and unnamed
+
+<a href="articles_physics_simplified/sixty-two-of-sixty-two.html">Sixty-Two of Sixty-Two (simplified)</a>
+<!-- the phase's forty-six of sixty-two becomes sixty-two of sixty-two, and the non-relativistic corner loses its last subject. -->
 
 ## Biquaternion Universe Primordial Model Degenerate-Scalar
 
@@ -3524,7 +3713,8 @@ display with no remainder and no error bar. -->
      with a logarithm. **What it is not**: not the massless-traceless case ($\mu_{\Xi}=0$), not the
      massless-scalar case (both zero), not the no-self-coupling or no-potential leaf, not the
      traceless-Yukawa, trace-Yukawa or force-free case, not the broken vacuum, and not the constraint
-     $\operatorname{tr}\Xi=0$. **The count is twenty articles**, each with a simplified twin, and the case is a
+     $\operatorname{tr}\Xi=0$. **The count is twenty articles in the main sequence and nine for the limits**, the twenty with a
+     simplified twin today and the nine planned by the approximations block below, and the case is a
      **value and not a limit**: $\mu_{s}=0$ is exact, so no number in the category carries a $\mu_{s}$ error bar. The
      parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
 
@@ -3633,8 +3823,66 @@ display with no remainder and no error bar. -->
 
 ### Approximations
 
-<!-- archived: the approximation articles of this section are moved to
-     articles_internal/archives/Approximations/ and stand outside the menu. -->
+<!-- **The nine articles of the nine limits, and none of them written yet.** The case is $\mu_{s}=0$ with
+     $\mu_{\Xi}\neq0$: row $5$ is deleted, row $4$ kept, the tree is sixteen at $\mu_{\Xi}$ and accidentally
+     $\mathrm{O}(16)$. The count is taken per approximation and not to a target: two claims in the classical
+     corner, none in the mean-field corner (nothing is touched), none in the high-temperature corner because
+     *The Thermodynamics of the Degenerate-Scalar Case* already prints its verdict — a single step, $60\to44$, no
+     shoulder — one in each of the remaining six, and one for the count of massless components, which does not move.
+     **The slugs below are fixed and no article exists yet.** The audit, the two corners with nothing to say, the
+     corner that is exactly one and the corner whose parameter the answer splits are in
+     articles_internal/approximations-of-the-primordial-degenerate-scalar-case.md. -->
+
+#### The classical limit: h/2π→0
+
+<a href="articles_physics_simplified/the-corner-that-cannot-see-what-decides-its-question.html">The Corner That Cannot See What Decides Its Question (simplified)</a>
+<!-- the split is decided by a logarithm and by $4g_{4}^{2}$, and neither exists at tree, so the corner deletes both routes to the answer and leaves the weaker tuning. -->
+
+<a href="articles_physics_simplified/one-number-two-objects.html">One Number, Two Objects (simplified)</a>
+<!-- $\alpha_{4}/\pi$ is a genuine remainder on the spectrum, whose classical value is $\mu_{\Xi}$, and the entirety of the split, which has none. -->
+
+
+
+#### The short-wavelength limit: ε→0
+
+<a href="articles_physics_simplified/the-corner-that-prints-one-number-sixteen-times.html">The Corner That Prints One Number Sixteen Times (simplified)</a>
+<!-- the sixteen share one mass, so $\varepsilon$'s two-valued output collapses to a constant with nothing absent: the deletion shows as a degeneracy, not an absence. -->
+
+
+#### The low-energy limit: p/Λ→0
+
+<a href="articles_physics_simplified/the-relevant-operator-the-ceiling-left-standing.html">The Relevant Operator the Ceiling Left Standing (simplified)</a>
+<!-- the surviving dimension-two row is the $\mathrm{O}(16)$-invariant one, so the accidental symmetry is a property of the cut and not of the algebra. -->
+
+
+#### The strong-coupling limit: 1/α₄→0
+
+<a href="articles_physics_simplified/the-source-that-is-largest-where-the-formula-fails.html">The Source That Is Largest Where the Formula Fails (simplified)</a>
+<!-- the gauge contribution is $\propto g_{4}^{2}$, so the corner's size and its validity pull apart: the source is largest exactly where the expansion that computes it has failed. -->
+
+
+#### The decoupling limit: E/μΞ→0
+
+<a href="articles_physics_simplified/the-sign-the-loop-supplies.html">The Sign the Loop Supplies (simplified)</a>
+<!-- the two thresholds merge and the parent's two-step order, fixed by $\operatorname{sign}\mu_{s}$, is lost; the regenerated $\mu_{s}^{\lambda}$ supplies a new sign from the quartics. -->
+
+
+#### The trace-mode limit: μΞ/(μΞ+4μs)→0
+
+<a href="articles_physics_simplified/the-corner-that-is-exactly-one.html">The Corner That Is Exactly One (simplified)</a>
+<!-- the ratio is $1$ at the value, the opposite end from its endpoint, and the loop moves it to $1-2.4\times10^{-3}$: the distance from validity is computed, and the corner is never approached. -->
+
+
+#### The homogeneous limit: ∂²/m²→0
+
+<a href="articles_physics_simplified/the-parameter-the-answer-splits.html">The Parameter the Answer Splits (simplified)</a>
+<!-- $\partial^{2}/m^{2}$ is one number at tree and two at loop, differing by exactly the split, so the corner's own parameter is split by the object the corner organises. -->
+
+
+#### The nine, refused and unnamed
+
+<a href="articles_physics_simplified/the-count-that-answers-to-one-row.html">The Count That Answers to One Row (simplified)</a>
+<!-- the massless count is $46+15\cdot[\mu_{\Xi}=0]$ across four categories, so the parent's forty-six of sixty-two measures one coefficient and not the phase's content. -->
 
 ## Biquaternion Universe Primordial Model No-Scalar
 
@@ -3658,7 +3906,8 @@ display with no remainder and no error bar. -->
      potential: there is no scalar, so there is nothing to lift and no scale to generate. **What it is not**:
      not pure Yang--Mills, not QCD, not the no-fermion, no-Yukawa, no-potential, force-free, massless-scalar or
      free case, not technicolour, not a conformal field theory and not the lattice. **The count is twenty
-     articles**, each with a simplified twin, and the case is a **truncation and not a value**: it deletes a
+     articles in the main sequence and nine for the limits**, the twenty with a simplified twin today
+     and the nine planned by the approximations block below, and the case is a **truncation and not a value**: it deletes a
      block of nine rows, so every comparison with the parent owes the scalar sector as its error bar. -->
 
 ### Origin of the Model
@@ -3766,8 +4015,68 @@ display with no remainder and no error bar. -->
 
 ### Approximations
 
-<!-- archived: the approximation articles of this section are moved to
-     articles_internal/archives/Approximations/ and stand outside the menu. -->
+<!-- **The nine articles of the nine limits, and none of them written yet.** The case deletes rows $3$ to $11$: there
+     is no scalar, so no potential, no Coleman--Weinberg function and no scalar transmutation, and the only scale is
+     the gauge one from $b_{0}=12$. The count is taken per approximation and not to a target, and it is uneven in the
+     opposite direction from the massless-scalar block: the **classical** corner is the case's largest, because the
+     plane waves, the Wong force, the fluids and the instanton are all classical, while the high-temperature corner
+     gets nothing because *The Thermodynamics of the No-Scalar Case* already prints its verdict — $g_{*}=44$,
+     $p=\epsilon/3$, a smooth phase, and the homogeneous corner gets nothing because the ceiling admits no
+     higher-derivative terms at all. **The slugs below are fixed and no article exists yet.** The audit, the three
+     refusals that leave only the coupling's expansion, the two thresholds the decoupling corner cannot name and the
+     operandless ratio are in articles_internal/approximations-of-the-primordial-no-scalar-case.md. -->
+
+#### The classical limit: h/2π→0
+
+<a href="articles_physics_simplified/the-case-whose-dynamics-is-classical-and-whose-scale-is-not.html">The Case Whose Dynamics Is Classical and Whose Scale Is Not (simplified)</a>
+<!-- the plane waves, the Wong force, the fluids and the instanton all solve classical equations, so the corner keeps the dynamics and removes only the running, the pole and the condensate. -->
+
+<a href="articles_physics_simplified/the-instanton-that-survives-as-a-solution-and-not-as-a-weight.html">The Instanton That Survives as a Solution and Not as a Weight (simplified)</a>
+<!-- a saddle's weight is $e^{-S/\hbar}$, so the corner keeps the configuration and deletes every contribution to it; the two removals are of different kinds. -->
+
+
+#### The short-wavelength limit: ε→0
+
+<a href="articles_physics_simplified/the-denominator-is-imported.html">The Denominator Is Imported (simplified)</a>
+<!-- the forty-six states have no Compton wavelength and the case has no scale of its own, so both halves of $\varepsilon$ are external. -->
+
+
+#### The low-energy limit: p/Λ→0
+
+<a href="articles_physics_simplified/the-ceiling-that-coincides-with-the-lagrangian.html">The Ceiling That Coincides With the Lagrangian (simplified)</a>
+<!-- two marginal and zero relevant operators: the truncation has nothing above row $2$, and scale invariance at tree is the operator list itself. -->
+
+
+#### The mean-field limit: 1/N→0
+
+<a href="articles_physics_simplified/the-three-expansions-the-case-does-not-have.html">The Three Expansions the Case Does Not Have (simplified)</a>
+<!-- the corpus denies the derivative, large-$N$ and mass expansions and leaves only $g_{4}$'s, which fails in the infrared; the external $1/4$ is the price of importing one. -->
+
+
+#### The strong-coupling limit: 1/α₄→0
+
+<a href="articles_physics_simplified/the-scale-generated-outside-the-case.html">The Scale Generated Outside the Case (simplified)</a>
+<!-- the only dimensionful quantity the theory generates appears across 3.9 decades, at a coupling the case never reaches while it is still the case. -->
+
+
+#### The decoupling limit: E/μΞ→0
+
+<a href="articles_physics_simplified/the-case-that-decouples-and-cannot-name-it.html">The Case That Decouples and Cannot Name It (simplified)</a>
+<!-- $E/\mu_{\Xi}$ is undefined and the subject is abundant: two real thresholds, at $M_{\mathrm{VR}}$ and at condensation, and neither is a scalar mass. -->
+
+
+#### The trace-mode limit: μΞ/(μΞ+4μs)→0
+
+<a href="articles_physics_simplified/the-ratio-with-no-operands.html">The Ratio With No Operands (simplified)</a>
+<!-- the ratio is not $0/0$ but operandless: the trace component and $\mu_{s}$ left with the block, so the corner separates a truncated theory from a degenerate one. -->
+
+
+
+
+#### The nine, refused and unnamed
+
+<a href="articles_physics_simplified/the-count-that-the-loop-cannot-change.html">The Count That the Loop Cannot Change (simplified)</a>
+<!-- forty-six of sixty-two becomes forty-six of forty-six, and unlike the massless-scalar case the masslessness is protected by gauge invariance and chiral symmetry. -->
 
 ## Biquaternion Universe Primordial Model Tree Level
 

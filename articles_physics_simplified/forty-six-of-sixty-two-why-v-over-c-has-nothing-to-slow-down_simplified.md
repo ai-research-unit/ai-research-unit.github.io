@@ -61,6 +61,29 @@ $w\to0$ needs $m\gg T$, and the phase's $w$ reaches $1/3$. The relativistic weig
 
 A carrier with a rest frame needs either a massive fermion (Yukawa condensate) or a massive vector (Higgs mechanism), and either changes the content below $M_{\mathrm{VR}}$ and adds a constant. The limit cannot be bought inside the phase's content; it can only be bought by changing it.
 
+### 8. The bath is not missing
+
+The phase has a temperature, $g_{*}=60$, $\rho=\pi^{2}g_{*}T^{4}/30$ and $n\approx7.3\,T^{3}$, and none of it needs a constant's value. So the refusal is about the spectrum and not about the thermodynamics: a bath can make carriers fast, and it cannot make a massless one slow.
+
+### 9. The mean speed is a function of $T/m$
+
+For a non-relativistic gas $\langle v\rangle/c=\sqrt{8T/\pi mc^{2}}$: $0.016$ at $T/m=10^{-4}$, $0.16$ at $10^{-2}$, and the formula fails at $T/m\sim1$. A massless population has $\langle v\rangle=c$ at every $T$, with no ratio to expand in. The phase's carriers sit at the bottom of the function because their masses are zero.
+
+| population | $T/m$ | $\langle v\rangle/c$ |
+|---|---|---|
+| massive | $10^{-4}$ | $0.016$ |
+| massive | $10^{-2}$ | $0.16$ |
+| relativistic | $1$ | $\approx1$ |
+| massless | any | $1$ |
+
+### 10. The refusal is an inequality, not an absence
+
+The sixteen scalars are the carrier the limit needs: massive, with a rest frame, slow at $T\ll\mu_\Xi$. What is missing is a temperature in the phase's domain, because $T\ll\mu_\Xi$ together with $T\ge M_{\mathrm{VR}}$ requires $\mu_\Xi\gg M_{\mathrm{VR}}$, and the phase's definition, not the value of $\mu_\Xi$, closes the conditional.
+
+### 11. No constant can move the count
+
+$g_4$ cannot mass the connections (gauge invariance); the three Yukawas cannot mass the Weyl fields at $\langle\Xi\rangle=0$, since the mass is $y\rho/2$; the quartics do not shift masses at tree level. $\mu_\Xi$ and $\mu_s$ do mass the scalars, and that is precisely the mass the temperature must exceed for the phase to exist. So $46$ is exact for every choice of the ten constants.
+
 ## What Is Not Claimed
 
 - It is not claimed that the phase has no temperature or no thermodynamics; it has both, and $g_{*}=60$.

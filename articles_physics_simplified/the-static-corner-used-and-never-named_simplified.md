@@ -58,6 +58,26 @@ A massive fermion. A Yukawa condensate below $M_{\mathrm{VR}}$ would give a rest
 
 Every named corner owes a remainder: $1.85\%$, $25\%$, an unpaid $(E/\Lambda)^{2}$, an unstated error, a tower. The static corner owes nothing, because it is exact. In a balance sheet, an entry with no debt is invisible. That is the structural reason it was never named, and the article's repair is one sentence rather than one article: the refusals of $v/c\to0$ should say "for a population".
 
+### 8. What the static limit removes, term by term
+
+$\partial_{0}\to0$ drops $F_{0i}^{2}$ and $(\partial_{0}\Xi)^{2}$, keeps $F_{ij}^{2}$, $(\partial_{i}\Xi)^{2}$ and $V(\Xi)$, and keeps only the spatial part of the Dirac operator. A first-order time derivative is what propagates a fermion, so a constraint is left, not a solution: the limit that would give the Weyl fields a rest frame deletes the term that would have been solved.
+
+### 9. The identity is a sum over eigenvalues
+
+$\rho-3p=2\sum_i m_i^{2}\Xi_i^{2}$ counts masses with a rest frame: $2\mu_\Xi\sum_a\tilde\Xi_a^{2}$ from the fifteen, $2(\mu_\Xi+4\mu_s)\varphi^{2}/4$ from the one, and exactly nothing from the connections and Weyl fields, because $m^{2}\Xi^{2}=0$ however large the amplitude. It is the tree-level statement, not the full anomaly, and it inherits the mean-field remainder.
+
+### 10. Why it belongs to Mean Field and not to Tree Level
+
+The five categories hold five articles each, and the static limit is a boundary condition inside Mean Field, whose trace identity is its product. It inherits that corner's $1/N$ warning, which is what makes it a part of another corner rather than a sixth. Categories do not name their own hypotheses, and that is the bookkeeping reason the corner was never named.
+
+### 11. A corner needs an observable, not a formula
+
+The formula exists and is used. What is missing is something only the static corner can supply: the equation of state needs $\Xi\neq0$ (the vacuum is zero), the Hessian is already spent, and Thomas precession needs spin with a rest frame. So the corner is available, exact, and has nothing to measure — the same masslessness that refuses $v/c\to0$.
+
+### 12. The static corner composes with the homogeneous limit
+
+Remove time first, then space: the two moves commute in their result and not in their words. The static corner keeps the gradient and drops the electric and kinetic energies; the homogeneous limit then drops the gradient as well. Applied in that order they reproduce the constant-background Hessian, which is why the static corner's spectrum and the one-loop number are the same object seen twice.
+
 ## What Is Not Claimed
 
 - It is not claimed that the static corner is useful; it is exact, and its only product is an equation of state already in the corpus.

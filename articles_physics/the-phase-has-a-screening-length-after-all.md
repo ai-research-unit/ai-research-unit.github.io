@@ -186,6 +186,133 @@ content drops out for a reason other than the choice of zero mass.
 fourth dimension is still there; it is short. The reduced theory is the correct description of distances long
 compared with $1/T$, and that is the regime the Debye length lives in.
 
+## What Screening Does to the Potential
+
+A Debye length is a statement about a potential, and the statement is short.
+
+**The screened Coulomb potential.** For two static charges in the adjoint, the one-loop static propagator sums into
+
+$$
+V(r)\;\propto\;-\frac{\alpha_4 C_A}{r}\,e^{-m_D r},
+$$
+
+so the potential is Coulomb at short distances and cut off exponentially beyond $\lambda_D$. The crossover is at
+$m_D r\sim1$, and the whole content of the screening length is that crossover.
+
+**Why the exponential and not a power.** The Debye mass is a mass term for the temporal component, and a mass term in
+a propagator produces a Yukawa tail. A power-law correction — the kind a vacuum-polarisation calculation gives — would
+come from a different diagram, and it is not what finite temperature adds. So the thermal correction is qualitative:
+it changes the shape of the potential beyond a length, not its coefficient at short distances.
+
+| distance | which term dominates | the potential looks like |
+|---|---|---|
+| $r\ll\lambda_D$ | the Coulomb $1/r$ | unscreened, coupling $\alpha_4$ |
+| $r\sim\lambda_D$ | both | the turnover |
+| $r\gg\lambda_D$ | the exponential | effectively zero |
+
+**What the potential is a potential *of*.** It is the potential between two static adjoint sources, which are
+external probes and not phase fields. The phase has no dynamical adjoint source that is heavy and static, since the
+scalars are the only massive fields and their mass is the scale being screened. So the potential is a statement about
+what a probe would feel, not a statement about the phase's own dynamics. That distinction is the same one the static
+corner article draws about configurations and observables, and it is worth keeping in view: a screening length is an
+observable's length.
+
+**Why the sign is the ordinary one.** Electric screening reduces a repulsive interaction, so the potential is
+suppressed at long range. There is no antiscreening in the static electric sector; the antiscreening that makes the
+phase asymptotically free is a statement about the running of the coupling at short distances and not about the sign
+of the static potential at long ones. Two different signs, two different calculations, and a reader who conflates
+them will expect the potential to grow where it in fact dies.
+
+## The Debye Sphere and Whether Screening Is Classical
+
+A screening length is only a classical concept if there are many carriers inside it. The count is a pure number, and
+the phase's is comfortable.
+
+**The number in a Debye sphere.** With $n$ the number density of carriers and $\lambda_D$ the screening length,
+
+$$
+N_D=\frac{4\pi}{3}n\lambda_D^{3}\;\propto\;\frac{1}{g_4^{3}},
+$$
+
+because $n\propto T^{3}$ and $\lambda_D\propto1/(g_4T)$. The $T$ cancels, so $N_D$ is a pure number fixed by the
+coupling and the content, and it does not run with temperature.
+
+**The phase's number.** Take $n=\zeta(3)g_{*}T^{3}/\pi^{2}$ with $g_{*}=60$, and $\lambda_D=1/(g_4T\sqrt{C_A/3})$ from
+the adjoint term alone. At $g_4=0.854$ the arithmetic gives $N_D$ of order thirty. The estimate is rough — it uses the
+adjoint term for the whole Debye mass and the free-gas density for the whole content — but the conclusion is not
+marginal: thirty carriers in a Debye sphere is a weakly coupled plasma, and the mean-field treatment of screening is
+justified.
+
+| quantity | scaling | value at $M_{\mathrm{VR}}$ |
+|---|---|---|
+| carrier density $n$ | $T^{3}$ | $\approx7.3\,T^{3}$ |
+| screening length $\lambda_D$ | $1/(g_4T)$ | $\approx1.0/T$ |
+| number in a Debye sphere $N_D$ | $1/g_4^{3}$ | of order $30$ |
+
+**What would spoil it.** A coupling near one would make $N_D$ of order one, and the "screening length" would be the
+distance to the nearest carrier — a mean free path in disguise, not a collective length. So the weak coupling is not a
+convenience here; it is what makes the Debye length a property of the medium rather than of the discreteness of its
+carriers. The phase's $g_4=0.854$ is not small in the comfortable sense, and that is why the estimate matters: the
+number is thirty and not three thousand, and it would take a coupling three times larger to bring it to order one.
+
+**Why the number is worth printing even though it is an estimate.** Because the alternative — quoting a screening
+length without saying whether the concept applies — is the mistake the corpus avoids everywhere else. A length with a
+validity condition attached is a length; a length without one is a formula.
+
+## Why the Electric Mass and Not a Magnetic One
+
+The corpus says the phase has electric screening and no magnetic screening. The two are not symmetric, and the
+asymmetry is parametric.
+
+**The electric mass is perturbative.** The temporal component $A_0$ gets a mass at one loop from the static
+polarisation, and the result is proportional to $g_4^{2}T^{2}$ with a coefficient that is a sum over the content. It
+is computable in perturbation theory, and it is what the previous sections have been quoting.
+
+**The magnetic mass is not.** A static magnetic mass would need a mass term for the spatial components, and gauge
+invariance forbids one at any finite order: the spatial connection's mass is protected by the same symmetry that
+protects the photon's. A magnetic mass can appear only nonperturbatively, of order $g_4^{2}T$ with an $\mathcal{O}(1)$
+coefficient that no perturbative calculation supplies.
+
+| sector | mass | parametric size | length | computed perturbatively? |
+|---|---|---|---|---|
+| electric, $A_0$ | $m_D$ | $g_4T$ | $1/(g_4T)$ | yes |
+| magnetic, $A_{i}$ | $m_M$ | $g_4^{2}T$ | $1/(g_4^{2}T)$ | no, nonperturbative |
+
+**What the ratio of lengths is.** $\lambda_M/\lambda_D\sim1/g_4$, which at $g_4=0.854$ is $1.17$. So the parametric
+separation between the two screening lengths is small at the phase's coupling, and that is worth saying plainly: a
+reader who expects the magnetic length to be much longer than the electric one is using a weak-coupling intuition the
+phase does not satisfy. The scaling is right and the number is not large.
+
+**Why that matters for the endpoint.** The three-dimensional theory of the next section has a mass gap in its electric
+sector and none perturbatively in its magnetic sector, and that is precisely the theory whose infrared behaviour is
+the subject of the standard magnetic-mass literature. The phase's contribution is to say that the theory exists and
+what its content is; it does not compute the magnetic mass, and the article says so rather than quoting a number from
+another theory's lattice.
+
+## What the Article Does Not Compute
+
+Three gaps, named so that a reader does not take the estimates for results.
+
+**The coefficient of $m_D^{2}$.** The scaling is $g_4^{2}T^{2}$ and the coefficient is a sum over the content with
+group-theory weights. The corpus does not carry the sum, and the number $8\times10^{-22}\ \mathrm{m}$ is the adjoint
+term alone. A full coefficient would move it by a factor of order one, not by an order of magnitude.
+
+**The free-energy versus internal-energy distinction.** In a gauge theory the mass that screens the *free energy* of a
+static source is not identical to the one that screens the *internal energy*, because the two differ by an entropy
+term. The distinction is a known subtlety of finite-temperature gauge theory, and the corpus does not address it. The
+article's claim is that a screening length of the stated parametric form exists; which thermodynamic potential it
+screens is left open, and a reader who needs the distinction should not read it into this article.
+
+**The validity of the one-loop treatment near $T\sim\mu_\Xi$.** The limit is $T\gg\mu_\Xi$, and the phase exists at
+$T\ge M_{\mathrm{VR}}$ with $\mu_\Xi$ unbounded above. So there is a regime in which the temperature is above the
+restructuring and below the scalar mass, and there the scalars are not carriers and the count of screening species
+drops from 62 to 46. The article's statements are for $T\gg\mu_\Xi$; the intermediate regime is a separate count, and
+the corpus's 46-of-62 article is where that count is done.
+
+**What is not a gap.** The existence of the length is not in doubt, and neither is its parametric form. Those are
+statements about the content and the temperature, and they need no coefficient. The three gaps above are all about
+*numbers*, and the corpus's discipline is to separate the statements that need no numbers from the ones that do.
+
 ## What This Article Adds
 
 The corpus asserts that the phase has no screening length and never qualifies the assertion. This article qualifies
