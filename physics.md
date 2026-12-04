@@ -2224,6 +2224,27 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html">The Machinery Under the Primordial Action: The Trace, the Curvature, the Ghosts and the One-Loop Determinant</a>
 <!-- the four steps the block uses and derives instead of citing: the cyclic trace on $\mathbb{C}^4$ with its two printed norms, $2$ on the fourteen and $12$ on the corner, the normalisation $\operatorname{tr}(t_at_b)=\tfrac12\delta_{ab}$ that the rotation of the two spatial diagonals is needed for, and the $\tfrac14$ that follows, beside the finding that the algebra's own $2\operatorname{Sc}$ is the trace on $\mathbb{C}^2$ and has no $\mathbb{C}^4$ argument — a matter of dimension, not of symmetry; the curvature's covariance, $[D_\imath,D_\jmath]=-ig_4\mathbb{F}_{\imath\jmath}$ from the product rule and the Bianchi identity from Jacobi, with the note that those identities are not transcribed and the topological integrality is; the Faddeev–Popov insert, the one $\zeta$ of a simple factor, the fifteen adjoint ghosts and the count $78$ that they and the fifteen Gauss laws produce together; and the one-loop master formula, where the representative and ghost determinants drop out because the identity commutes with every generator, while the fermion determinant does not, because the Yukawa gives the sixteen masses $y_i\rho/2$ and contributes $-\frac{1}{64\pi^2}(y_1^4+y_2^4)\rho^4\ln\rho^2$, so that the scalar-only coefficient $\frac{9\lambda_1^2}{16\pi^2}$ is a ceiling and the sign holds only under $y^4<18\lambda_1^2$; with the numerical checks, $[D,D]$ and Bianchi to $10^{-14}$ on a bandlimited grid. -->
 
+<a href="articles_physics/the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html">The Truncated Field Equations Above $M_{\mathrm{VR}}$: Two Second-Order Systems, One First-Order Pair and the Ghost the Tower Would Add</a>
+<!-- **what order the ceiling's equations are, and why the order is the content.** Two second-order systems and one
+     first-order pair: the connections at order two with two data per component, the scalar at order two, the fermions
+     at order one; **the tower would raise the connections to three** through $\operatorname{tr}F^{3}/\Lambda^{2}$ **and
+     the scalar to four** through $\Xi D^{4}\Xi/\Lambda^{2}$, and a fourth-order equation carries four data, one of them
+     of negative energy. **That is Ostrogradsky's theorem and the article's thesis**: the cut is a stability condition
+     and not only a bookkeeping rule. **The count is redone from the constraint side** — $4\times15\to2\times15=30$,
+     plus $16$ and $16$, $62$ — so that the truncated theory's content matches the band's. -->
+
+<a href="articles_physics/the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html">The Tree-Level Field Equations Above $M_{\mathrm{VR}}$: One Sourced Yang–Mills System, One Matrix Wave Equation and Four Families That Are Exact</a>
+<!-- **the variation made once, and the test of whether the corner is a rewriting or a real system.** Three variations,
+     three equations and one coupling: **the connection's** is sourced and nonlinear, with fifteen Gauss laws and $15$
+     first-class constraints reducing $2\times15=30$ polarisations; **the scalar's** is the covariant matrix wave equation
+     $D^{2}\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}$, exact on the trace direction, where the identity commutes with every
+     connection and $\Lambda_{4}=\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}$; **the fermion's** is sixteen
+     first-order systems with $\mathbb M(\Xi)=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$, which vanishes at the vacuum and
+     leaves the phase's fermions massless while the Yukawas are not zero. **The four families** and which are exact:
+     connections at any amplitude, the scalar alone, the fermions in a prescribed $\Xi$, and the coupled system never.
+     **What changes against the force-free case is one word in one column**, the source, and the two tables are printed
+     side by side so the difference can be read down one side of the page. -->
+
 ### The Solutions
 
 <!-- the equations above solved. A solution is the equation on a stated background, not a case: a case is
@@ -2233,8 +2254,8 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The Applications
 
-<!-- what the solutions are for. To write: none yet; the model's applications are the corner categories'
-     own, and bound states and external-field solutions belong to the categories with a broken vacuum. -->
+<!-- what the solutions are for. To write: none yet; the model's applications are the limits' own,
+     and bound states and external-field solutions belong to the cases with a broken vacuum. -->
 
 ### The Force on a Trajectory from the Guidance Equation
 
@@ -2318,6 +2339,16 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      *The Chiral Theory and the Lagrangian*; the theorem sits here because what it governs is the
      breaking. -->
 
+<a href="articles_physics/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift.html">The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift</a>
+<!-- the apparatus the corner adds: one semiclassical propagator with its Van Vleck determinant and one eikonal phase shift, and no new vertex, ghost or gauge parameter. **Above $M_{\mathrm{VR}}$ the potential is the scalar's own six-term potential**, so the phase shift is nonzero and vanishes where the amplitude does; below $M_{\mathrm{VR}}$ it would be the condensate's. The exact island is the Cartan's commuting wave. -->
+
+<a href="articles_physics/the-quantum-apparatus-of-the-mean-field-one-saddle-one-fluctuation-operator-and-the-propagator-at-shifted-masses.html">The Quantum Apparatus of the Mean Field: One Saddle, One Fluctuation Operator and the Propagator at Shifted Masses</a>
+<!-- one saddle and one fluctuation operator, both written in the gap equation; **the apparatus is the tree propagator with the two scalar masses shifted** by $\delta m^{2}_{\mathbf{15}}$ and $\delta m^{2}_{\mathbf{1}}$, and no new vertex or diagram. The saddle is the origin at every order in $1/N$, and the $15+1$ pattern survives the correction because $\mathrm{U}(4)$ does. -->
+
+<a href="articles_physics/the-quantum-apparatus-of-the-large-coupling-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four.html">The Quantum Apparatus of the Large-Coupling Corner: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four</a>
+<!-- none, and the reasons are a measure and a missing vertex: **a gas of instantons needs $\int d\rho/\rho^{5}$ with the running at $1/\rho$**, which the loop cut refuses, and there is no sixteen-leg vertex at dimension four. The weight, the sixteen moduli and the angle that rotates away are not Feynman rules. -->
+
+
 ### The Regulator and the Subtraction
 
 <!-- **The regulator is the generic one and the model's counterterm is the effective action's.**
@@ -2376,6 +2407,17 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-su4-instanton-a-matrix-transcription-outside-the-algebra.html">The $\mathrm{SU}(4)$ Instanton: A Matrix Transcription Outside the Algebra</a>
 <!-- the BPST solution carried from $\mathrm{SU}(2)$ to the fifteen by a matrix transcription, and the two things the corpus cannot supply for it: the non-abelian topological density $\mathrm{Tr}(F\wedge F)$ needs a second algebra slot that the rank-two biquaternion norm does not have, and the norm of the biquaternion representative is not locally invariant under $F_{\imath\jmath}\mapsto\tilde UF_{\imath\jmath}\tilde U^{-1}$, a failure already checked numerically in *Instantons and Solitons*; the moduli of the one-instanton family and which of them survive the enlargement of the group; the $\theta_4$ that weights the winding sectors, with its normalisation, its $2\pi$ period and the finding that it is redundant above $M_{\mathrm{VR}}$ because the sixteen are massless, so the phase has no $\theta_4$ dependence to suppress; the limits, no algebra invariant, no soliton, and the honest sentence that this is transcription and not derivation. -->
 
+<a href="articles_physics/the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html">The Self-Dual Field Equations Above $M_{\mathrm{VR}}$: The BPST Transcription and the Sixteen Collective Coordinates</a>
+<!-- **the equation whose solutions saturate the bound, transcribed and then bounded.** $F=\pm\tilde F$ implies the
+     second-order equation by the Bianchi identity; **the BPST configuration sits in an $\mathrm{SU}(2)$ subgroup** and
+     reaches the fifteen through it, with $S_{E}=8\pi^{2}/g_{4}^{2}$ and sixteen zero modes — and no vertex with sixteen
+     legs at dimension four, so the configuration is not reachable perturbatively. **The negative thesis is the boundary
+     of the transcription**: the biquaternion norm has rank two, so there is no algebra-invariant cubic form and no
+     winding number inside the algebra, and the topological charge needs the fundamental trace of $\mathrm{SU}(4)$.
+     **So the sector is imported and the article says exactly which step is imported** — and the moduli are not a
+     condensate, since a sum over sectors is not a background. -->
+
+
 ### From the Element to the Fluid Equations
 
 <!-- **The section reads the equation as a fluid.** One article: the $\mathrm{SU}(4)$ fluid
@@ -2384,6 +2426,51 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <a href="articles_physics/su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action: Fifteen Vorticities, a Four-Component Condensate and One Covariant Continuity</a>
 <!-- the primordial action read as a fluid, the block's missing hydrodynamics: the four densities are the scalar matrix's eigenvalues and the velocity is its frame's covariant logarithmic derivative $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$, so the kinetic term decouples into the four densities' gradients plus the frame's rotation weighted by $(\rho_{k}-\rho_{l})^{2}$ — the connection reaching the frame and never the densities, and the $\mathrm{U}(1)$ direction invisible to a Hermitian condensate; the vorticity is the fifteen connections' curvature, a fundamental field with its own equation rather than the derived object it was at all eight matter rungs; continuity and Helmholtz covariant with the ordinary versions failing by one and the same term, the connection contracted with the field it transports, and no combination of the fifteen ordinarily conserved because a closed combination would be a central element of a simple algebra; the Gauss law as the constraint in place of an incompressibility, since the fifteen have no mass term; the six heavy vectors as the six frame directions the vacuum's eigenvalue splitting singles out, with mass $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$, the Higgs mechanism read as the frame's inertia against a density difference; $\theta_{4}$ as the flow's helicity, a total derivative absent from the equations -->
+
+<a href="articles_physics/the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html">The Tree-Level Fluid Above $M_{\mathrm{VR}}$: Vorticity Without Velocity, Two Pressures and the Exchange That Stays</a>
+<!-- **the polar chart at the vacuum, and the degeneracy that is physical.** The frame degenerates at $\Xi=0$, so the
+     velocity is a gauge artefact and the twelve frame directions carry no physics while the curvature stays the only
+     fluid object with content. **The exchange term $-g_{4}f_{abc}A_{b}X_{c}$ survives at full strength**, so the
+     vorticity transports itself, continuity fails ordinarily, and no combination of the fifteen currents closes,
+     since a closed combination would be a central element of a simple algebra. **The stratification mass**
+     $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ vanishes at the vacuum because the weight does, not because the coupling does, so
+     the six heavy vectors are light above $M_{\mathrm{VR}}$ for a reason about the state. **The Hessian at the origin is
+     two blocks** — three traceless directions in the chart at $\mu_{\Xi}$, the trace at $\mu_{\Xi}+4\mu_{s}$, and the
+     frame's twelve joining the traceless value — so four pressures are two, and the quartics enter no pressure there.
+     **And the four loop corrections are invisible to the chart**: the running, the anomaly, the one-loop potential and
+     the zero-point sum each shift a term the chart already has. -->
+
+<a href="articles_physics/the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html">The Adiabatic Fluid Above $M_{\mathrm{VR}}$: Potential Flow, One Vorticity and the Sound Speed of the Quartic</a>
+<!-- **the fluid in the corner's variables, and the trade it makes.** The velocity becomes a gradient, $\vec v=\partial S/m$,
+     so the phase's flow is irrotational with $\oint_{\mathcal C}\vec v\!\cdot\!d\vec l=2\pi n/m$; **the material
+     derivative exists and differentiates along the phase's velocity, not the frame's** — the trap the article springs,
+     since the parent's velocity is internal and has no worldline while the corner's is a scalar's gradient. **The sound
+     speed of the quartic** is $c_{s}^{2}=V''(A)=(\mu_{\Xi}+4\mu_{s})+6\Lambda_{4}A^{2}$, the one place the potential's
+     four couplings enter a speed, and the chart's $\tfrac12$ is kept apart from the eigenvalue chart's halving rather
+     than silently chosen. **What does not move**: the fifteen connections keep their vorticity, their transport and the
+     exchange term, so the corner makes the condensate irrotational and leaves the vorticity dynamical. -->
+
+<a href="articles_physics/the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html">The Truncated Fluid Above $M_{\mathrm{VR}}$: The Second-Order Flow and the Korteweg Stress the Tower Would Add</a>
+<!-- **the truncation read in flow variables, where it becomes a statement about the gradient expansion.** The truncated
+     fluid is second order in the strict sense — two derivatives and no stress built from gradients of the density — and
+     **the first excluded operator supplies exactly such a stress**, the Korteweg term
+     $\sigma_{\imath\jmath}=(\kappa/\Lambda^{2})(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\partial^{2}\rho)$.
+     **Why the two expansions coincide here** is the chart's exactness: $\Xi\mapsto(\rho_{k},U_{\mathrm{frm}})$ is an
+     algebraic reparametrisation, so one gradient of a field is one gradient of a fluid variable, which is why a
+     derivative cut can be read as a statement about a fluid at all. **The attribution is stated honestly**: the
+     Korteweg stress is the tower's two-gradient scalar and not any of the corner's four printed operators, none of
+     which carries a density gradient. -->
+
+<a href="articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity and a Trace That Stays Zero</a>
+<!-- **what a fluid can be made of the sector, and the answer is one variable.** Self-duality makes $B=E$ in the
+     self-dual frame, so the vorticity equals its dual and the configuration is maximally helical; the Chern–Simons
+     integral takes values in $8\pi^{2}\mathbb{Z}$, so **the helicity is quantised and a variable with integer values
+     supports a counting law and no flow**. **The absences follow**: no velocity because $\Xi=0$ leaves no frame, no
+     density because there is no condensate, no stratification because all labels are equal, no pressure because
+     $p=\partial V/\partial\rho_{k}$ needs a label. **The trace stays zero** because a self-dual field's stress vanishes
+     identically, a statement about the solution and not about the ensemble; **and the gas is dilute**, with parameter
+     $(2\pi/\alpha_{4})^{8}e^{-2\pi/\alpha_{4}}$ equal to $1.7\times10^{-31}$ at $M_X$. -->
+
 
 ### From the Fluid Equations to the Thermodynamic Equations
 
@@ -2417,6 +2504,88 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      $\alpha_{4}^{2}M_{\mathrm{P}}/T=1.6\times10^{11}$, the instanton weight at $5.2\times10^{-65}$, and no decay
      because nothing above $M_{\mathrm{VR}}$ is massive. What it does not do: inflation, a history for the corners,
      or evidence that the phase existed. -->
+
+<a href="articles_physics/the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html">The Tree-Level Thermodynamics Above $M_{\mathrm{VR}}$: A Gas That Is Exact and Four Corrections That Are Not Rows</a>
+<!-- the rung's closure applied at this corner, and the answer is that at the corner's order the state is a free gas.
+     **Tree level means the spectrum's gas and no interaction correction to it**, so the free energy is a sum over the
+     sixty-two real components and the three tests pass for a reason that carries no dynamics: **determinacy** holds
+     because the occupation is the equilibrium one, **consistency** because Euler's and Gibbs–Duhem's relations are
+     algebraic identities of a sum, and **integrability** because the free energy is a sum of one term per component. **The equation of state is therefore
+     $p=\varepsilon/3$ exactly**, with $g_{*}=60$ thermally weighted against $62$ counted, and the corner adds one
+     parameter — a temperature — and fixes none of the fourteen. **The instance is written once and belongs to two
+     corners**, here and at mean field, and it is [the gas of quanta](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html);
+     a second article repeating it with a different heading would be the same number twice. **What the corner cannot
+     supply is the interaction correction that would make a test bite**: with no vertex in the thermal sum there is no
+     correction to compute, and a section that produced one would be computing a loop. -->
+
+<a href="articles_physics/the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy.html">The Adiabatic Thermodynamics Above $M_{\mathrm{VR}}$: A Phase That Supplies the Chemical Potential and a Transport That Is Not Entropy</a>
+<!-- the section exists first to keep two words apart and then to state the one place they meet. **"Adiabatic" in this
+     category is slow variation of the phase, not the thermodynamic adiabatic**, and the corpus says so in the corner's
+     own scope line; a thermal section must therefore not read the phase's slowness as entropy conservation. **The two
+     coincide in exactly one regime and the regime is named**: an expansion slow against the relaxation rate, which is a
+     small Knudsen number, and above $M_{\mathrm{VR}}$ that regime exists because $w=\tfrac13$ makes the bulk viscosity
+     vanish and leaves only the shear scale. **What the corner does contribute is the closure's last free parameter**,
+     since the chemical potential is the phase's frequency, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_\mu$,
+     and the eikonal corner is exactly where that frequency is on shell and therefore computable — [the potential's
+     article](articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html)
+     writes the phase that supplies it. **What it cannot do is close the equation of state from the same equation**: the
+     transport equation is the entropy current's conservation and not the entropy's functional form, so the corner
+     supplies one of the closure's two halves. **The test that fails is determinacy**, at the same order the master
+     section says the quantum part of the pressure fails it: a phase is one frequency and a thermal state needs a
+     distribution. -->
+
+<a href="articles_physics/the-truncated-thermodynamics-above-m-c-an-equation-of-state-that-stops-and-a-surface-tension-the-ledger-declares-and-does-not-compute.html">The Truncated Thermodynamics Above $M_{\mathrm{VR}}$: An Equation of State That Stops and a Surface Tension the Ledger Declares and Does Not Compute</a>
+<!-- the corner and the closure are the same expansion, and that is the section's one statement. **A thermodynamic equation
+     of state written as a gradient series is a derivative expansion over a mean free path**; the cut is a derivative
+     expansion over $\Lambda$; and in this chart the two coincide, because $\Xi\mapsto(\rho_{k},U_{\mathrm{frm}})$ is an
+     algebraic reparametrisation and one gradient of a field is one gradient of a fluid variable. **So the cut bounds the
+     equation of state's series and nothing else does**, and the bulk equation of state is finite here for a reason a
+     continuum fluid's is not: it is a polynomial that stops. **The Korteweg stress's contribution to the pressure is a
+     divergence and not a bulk term**, so it changes the pressure at a wall and leaves the homogeneous equation of state
+     alone — which is why [the fluid article](articles_physics/the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html)
+     can state the flow without stating a capillary coefficient. **Integrability is the test the cut passes best and a
+     fitted equation of state passes worst**, since a truncated polynomial in the fields is one potential's calculus by
+     construction. **What the section cannot supply is the surface tension's value**: $\kappa$ is a coefficient the ledger
+     declares and does not compute, and a number there would be a new input rather than a solution. -->
+
+<a href="articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html">The Mean-Field Fluid Above $M_{\mathrm{VR}}$: A Gas of Quanta, Two Invariants and the Trace Only the Scalars Fill</a>
+<!-- **the fluid the corner supports, and it is a gas.** The trace identity $\varepsilon-3p=4V-\sum\dot\Xi^{2}$ is
+     exact for the scalar sector and zero for the fifteen massless connections and the eight Weyl fields, so **the
+     trace is a scalar sector's thermometer**: zero at the vacuum, zero for a bath of quanta, non-zero for a coherent
+     mode. **The equation of state is $p=\varepsilon/3$ with $g_{*}=30+16+\tfrac78\cdot16=60$**, and the $62$ against the
+     $60$ is the difference between counting components and weighting them thermally. **The state space is the
+     two-invariant plane, a surface and not a curve**, and what collapses it to a curve is the distribution and not the
+     theory. **And the length** $\ell=1/\sqrt{\mu_{\Xi}}\approx5.0\times10^{-21}\ \mathrm{m}$ is where uniformity fails —
+     an illustration of a formula, since the corpus has no value for $\mu_{\Xi}$. -->
+
+<a href="articles_physics/the-mean-field-thermodynamics-above-m-c-two-densities-one-surface-and-a-determinacy-that-fails-at-one-quarter.html">The Mean-Field Thermodynamics Above $M_{\mathrm{VR}}$: Two Densities, One Surface and a Determinacy That Fails at One Quarter</a>
+<!-- the corner whose object is already a thermodynamic potential, and the section's content is what the two invariants
+     are as densities. **$u$ and $w$ are two volume densities**, so the closure carries two conjugate potentials and a
+     bulk equation of state that is a surface rather than a curve until a distribution collapses it; **[the free
+     energy](articles_physics/the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) is
+     the potential whose stationarity is the state and whose value is $\Omega=-pV$**, which is the master section's
+     requirement satisfied rather than assumed. **The three tests at this corner**: consistency holds to the order kept
+     because $V/N$ is one function of two variables, so Euler, Gibbs–Duhem and Maxwell are its calculus; integrability
+     holds by construction for the same reason; **determinacy fails at $1/N=25\%$ and fails in a stated way**, which is
+     the corpus's rule that a large-$N$ corner names which terms lead and never bounds a number. **The instance is
+     written** — [the gas of quanta](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html),
+     with $g_{*}=60$, $w=\tfrac13$ and the trace that only the scalars fill — and the section links it instead of
+     repeating it. -->
+
+<a href="articles_physics/the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative.html">The Large-Coupling Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative</a>
+<!-- the sector writes an energy and no pressure, and the section exists to say why that is not the vacuum-energy answer.
+     **Each unit's stress vanishes identically**, because a self-dual field's energy–momentum tensor is zero pointwise
+     and not only in the trace, so at leading order in diluteness the gas has $\varepsilon\neq0$ and $p=0$ — **a dust of
+     units, $w=0$, and not the $w=-1$ a $\theta$-vacuum reading would give**; the difference between the two is the
+     section's whole content and a reader who assumes the second will get the sign of the pressure wrong. **The pressure
+     would have to come from the moduli measure's dependence on the box**, which is the apparatus this category refuses,
+     so the corner states the leading order and stops. **No $\theta$-dependent equation of state exists either**, since
+     the angle rotates away twice — by the census as a total derivative and by a chiral rotation of massless fermions.
+     **And there is no bath to thermalise against**: the density is $1.7\times10^{-31}$ at $M_X$, and the phase above
+     $M_{\mathrm{VR}}$ supplies no reservoir whose temperature the gas could take. The zero trace is
+     [the fluid article's](articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html),
+     and this section is the thermodynamic reading of the same sentence. -->
+
 
 ### The Informational Sector: Composition, Entanglement and Entropy
 
@@ -2461,9 +2630,10 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### The Particular Cases
 
-<!-- **The section is the ledger of what a case deletes.** Six articles: the overview, the tree level, WKB and eikonal, the derivative cut, the mean field and the large-coupling corner.
-     The detailed cases are the separate categories below; this section states the rule and the
-     counts, not the case's own work. -->
+<!-- **The section is the ledger of what a case deletes.** One article: the overview. The five
+     limits the phase has and a case does not -- the classical, short-wavelength, low-energy,
+     mean-field and strong-coupling limits -- stand in *Approximations* below; this section states
+     the rule and the counts, not the limit's own work. -->
 
 <a href="articles_physics/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">The Particular Cases Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a>
 <!-- the category's account of what a case is, and the placement argument every case in the category below rests on.
@@ -2484,32 +2654,104 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 ### Approximations
 
-<!-- archived: the approximation articles of this section are moved to
-     articles_internal/archives/Approximations/ and stand outside the menu. -->
-<!-- the ten articles of the primordial phase's nine limits. Five of the nine already own a
-     category (Tree Level, WKB and Eikonal, Derivative Cut, Mean Field, Large-Coupling Corner) with
-     five articles each, so only one statement is added for them: the error bar on the borrowed
-     coupling. The remainder-versus-bound pair belongs to the strong-coupling corner and sits under
-     its own heading, not under the classical one. The four limits the phase has and no category
-     lists (decoupling, trace-mode, high-temperature, homogeneous) get one each; four go to the
-     refusals and the near-misses. Corner 3's unpaid Lambda is not listed here: it is stated by the
-     Derivative Cut category's own article on the tower's missing inverse Lambda.
-     The audit of the nine, the budget of one error bar, one bound, one warning, one duplicate,
-     one unpaid remainder and four symbols, the six titles withdrawn and why, and the correction of
-     a claim that was wrong are in articles_internal/approximations-of-the-primordial-phase.md.
-     The slugs below are fixed; no article is written yet. -->
+<!-- the primordial phase's nine limits, each with its statement and its companions. The five
+     former top-level corners -- Tree Level, WKB and Eikonal, Derivative Cut, Mean Field and the
+     Large-Coupling Corner -- are limits of the phase and not collections of their own, so their
+     statement articles stand here and their worked instances stand under the parent block of the
+     same name: the solutions, the field equation, the diagram, the instanton, the fluid and the
+     thermodynamics. The audit is in articles_internal/migration-primordial-approximations.md. -->
 
 #### The classical limit: h/2π→0
 
 <a href="articles_physics/the-one-error-bar-the-phase-cannot-own.html">The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To</a>
 
+<a href="articles_physics/the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html">The Tree-Level Action Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, the Sixteen Tree Masses and the Ratio a Loop Would Spoil</a>
+<!-- **the corner at its own order, and it deletes nothing from the display.** Eleven rows, seven types and fifteen
+     constants before and after, because a loop is not a row; **the article's subject is the silence the census already
+     kept**, and the four corrections it names are the ones that are not rows. **The quadratic part**, with
+     $\Xi=\Xi_{0}+\xi\mathbb 1/\sqrt8$, gives sixteen masses from two numbers — fifteen at $\mu_{\Xi}$ and the trace at
+     $\mu_{\Xi}+4\mu_{s}$ — the $15+1$ split being $\mathrm{U}(4)$'s and not a coincidence. **The vertex ratio**: the
+     quartic is the commutator's square, so $g_{AAAA}=g_{AAA}^{2}$ at tree level and a loop spoils it through the one
+     running coupling, which is this phase's analogue of $g=2$. **The parameter count** $15=1+2+4+8$, with one matched
+     number ($\alpha_{4}(M_X)=0.058$) and fourteen free, eight after the Yukawa tie. **And five refusals**, each a value
+     the action does not carry: no running, no anomaly, no width, no matching beyond the coupling, no vacuum energy and
+     no non-relativistic companion, since $46$ of $62$ degrees of freedom are massless. -->
+
+#### The short-wavelength limit: ε→0
+
+<a href="articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html">$\varepsilon$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number</a>
+
+<a href="articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html">The Adiabatic Action Above $M_{\mathrm{VR}}$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase</a>
+<!-- **the substitution and the two orders it produces.** One fast phase and one slow amplitude turn the scalar equation
+     into $(\partial S)^{2}=V'(A)/A$ and $\partial\!\cdot\!(A^{2}\partial S)=0$: **the eikonal equation**, whose right
+     side is an effective mass and where the potential therefore enters the phase, and **the transport**, which is
+     current conservation written in the corner's variables. **What the corner is**: a counting of gradient orders and
+     not a momentum limit, so its error is the amplitude's second derivative against the phase's squared. **The gauge
+     sector is exact and empty at once** — exact for a wave along one generator, because $[t_{a},t_{a}]=0$, and empty
+     because a commuting wave has no self-interaction. **And the refusals are stated in place**: no spin product
+     (massless), no connection potential without a background that breaks $\mathrm{SU}(4)$ (the scalar's own potential is
+     present), no terminating WKB series (quartic). -->
+
+<a href="articles_physics/the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html">The Adiabatic Field Equations Above $M_{\mathrm{VR}}$: Hamilton–Jacobi, the Transport Equation and the Commuting Wave That Is Exact</a>
+<!-- **the corner's equations derived rather than substituted.** The scalar's splits into Hamilton–Jacobi and transport
+     with $h$ restored, so $\chi=-(2\pi/h\,v)\int V\,dz$ is a phase shift and the corner's error is the
+     amplitude's $\partial^{2}$ against $(\partial S)^{2}$. **The fermion's** leading order is the massless on-shell
+     condition and its transport is a Wilson line, so the helicity does not precess — **for two reasons, not one**:
+     masslessness removes the rest frame the BMT equation needs, and the cut removes the Pauli operator
+     $\sigma_{\imath\jmath}F_{\imath\jmath}$ that would rotate the spin, so a spin that does not precess is the
+     truncation's statement as much as the corner's. **The connection's** is exact for a wave along a commuting generator
+     and leading order otherwise, so the corner's exact sector is the Cartan's, of dimension three. **And the caustic**
+     is where the two equations fail together, because the phase's error and the transport's are the same order there. -->
+
+#### The low-energy limit: p/Λ→0
+
+<a href="articles_physics/the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The Truncated Action Above $M_{\mathrm{VR}}$: Eleven Rows as a Ceiling, Four Operators Above It and Three Kinds of Absence</a>
+<!-- **the ceiling written as a ledger, and the three absences separated.** $11=19-1-1-6$ is the census's ladder and
+     not a new count: nineteen candidates, one removed as a total derivative ($\theta_{4}$), one by canonical
+     normalisation, six by coefficient declaration. **The article's claim is that three statements of absence look alike
+     and are not**: an operator can be above the cut, forbidden by the group, or declined by the ledger, and the vector
+     mass is the example — operator dimension two, admitted by the count and refused by gauge invariance, a symmetry's
+     absence sitting inside the cut's ceiling and invisible to it. **The four above the ceiling** are named with their
+     dimensions; **the error is $(E/\Lambda)^{2}$ and $\Lambda$ is not a parameter of the phase**, so the two evaluations
+     are quoted and the second excludes itself. -->
+
+<a href="articles_physics/the-quantum-apparatus-of-the-truncated-theory-the-bands-vertices-and-the-towers-missing-inverse-lambda.html">The Quantum Apparatus of the Truncated Theory: The Band's Vertices and the Tower's Missing $1/\Lambda$</a>
+<!-- the cut removes no vertex at dimension four, so the apparatus is the band's unchanged; **the operators above the ceiling would be vertices with a $1/\Lambda$ each**, and the tower's rules are not the truncated theory's. The one number the section cannot carry is $(E/\Lambda)^{2}$, because $\Lambda$ is not a parameter of the phase. -->
+
+#### The mean-field limit: 1/N→0
+
+<a href="articles_physics/the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html">The Mean-Field Action Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants and the Effective Potential at Large $N$</a>
+<!-- **what the corner evaluates, and where the simplification actually is.** On the two invariants,
+     $V/N=\mu_{\Xi}u+\mu_{s}w+(\lambda_{1}+\lambda_{2})u^{2}+\lambda_{3}uw+\lambda_{4}w^{2}$: **the four quartics
+     collapse to three combinations, $\lambda_{1}$ and $\lambda_{2}$ become indistinguishable, and sixteen components
+     become two variables.** **The thesis is a negative one** — the mean-field action is the tree action plus one
+     trace-log, and the trace-log is not where the simplification is; the simplification is multi-trace factorisation
+     at leading order. **The 't Hooft rescaling is stated** rather than assumed, since without it $V/N$ is not $O(1)$ in
+     the invariants; **the mean field is the zero matrix** because $V$ is even, and the neglected correction is
+     $1/N=25\%$. -->
+
+<a href="articles_physics/the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html">The Mean-Field Gap Equation Above $M_{\mathrm{VR}}$: A Trivial Saddle by Symmetry and Two Self-Energies at Order $1/N$</a>
+<!-- **the saddle, and why its triviality is a symmetry's rather than the approximation's.** $\operatorname{tr}\Xi^{3}$ is
+     dimensionally admissible and declined, so $V(-\Xi)=V(\Xi)$ and $\bar\Xi=0$ is stationary at every order in $1/N$;
+     **a gap equation trivial by symmetry cannot be made non-trivial by a correction**, which is the sharpest difference
+     between this category and a condensate's. **The fluctuations are the content**: the operator about the symmetric
+     saddle is $\mathrm{U}(4)$-invariant, so its self-energy takes two values, one on the traceless block and one on the
+     trace, and the $15+1$ pattern survives the correction. **The fermions at order $1/N$** are massless still, because
+     the mass matrix is linear in the mean field and the mean field is zero. -->
 
 #### The strong-coupling limit: 1/α₄→0
 
 <a href="articles_physics/a-bound-is-not-an-error-bar-the-weight-above-strong-coupling.html">A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$</a>
-#### The short-wavelength limit: ε→0
 
-<a href="articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html">$\varepsilon$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number</a>
+<a href="articles_physics/the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html">The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away</a>
+<!-- **the Euclidean sector, its weight and its moduli.** $S_{E}\ge(2\pi/\alpha_{4})|n|$ with equality on (anti-)self-dual
+     fields; **the weight** $e^{-2\pi/\alpha_{4}}$ is $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_{P}$,
+     and the prefactor $(2\pi/\alpha_{4})^{8}$ is $1.9\times10^{16}$ and $2.2\times10^{21}$, so the contribution is
+     $1.7\times10^{-31}$ and $8.3\times10^{-182}$ — **the corner's quoted range is the exponential's, and the article
+     says so**. **Sixteen moduli** split $4+1+11$, the eleven orientations being $4N-8=8$ embeddings plus the
+     instanton's own three rotations, which is the count a reader who stops at the coset gets wrong. **$\theta_{4}$
+     rotates away twice**: the census removes it as a total derivative, and a chiral rotation of the sixteen massless
+     Weyl fields removes it again. -->
 
 #### The decoupling limit: E/μΞ→0
 
@@ -4277,457 +4519,6 @@ display with no remainder and no error bar. -->
 
 <a href="articles_physics/the-count-that-the-loop-cannot-change.html">The Count That the Loop Cannot Change</a>
 <!-- forty-six of sixty-two becomes forty-six of forty-six, and unlike the massless-scalar case the masslessness is protected by gauge invariance and chiral symmetry. -->
-
-## Biquaternion Universe Primordial Model Tree Level
-
-<!-- **Above VR only, and the corner of the loop coordinate.** *The Particular Cases* and *Approximations* states what the
-     corner deletes; **this category works it out as a functional, as a system of equations and as a fluid**, and the
-     three articles below are that work. **The expansion parameter is $\alpha_{4}/\pi$** — $1.85\%$ at $M_X$ and
-     $0.53\%$ at $M_{P}$ — and it falls as the energy rises because the phase is asymptotically free, which is the one
-     place the above-$M_{\mathrm{VR}}$ reading inverts the below-$M_{\mathrm{VR}}$ one. **Nothing in the display moves**:
-     eleven rows, seven types and ten constants are the same before and after, because a loop is not a row. **What
-     the corner removes is four corrections that are not rows** — the running with $b_{0}=\tfrac{34}{3}$, the one-loop
-     potential, the trace anomaly and the zero-point sum — and each is named with the article that carries it. **The
-     apparatus and the applications are empty and each says why**: an apparatus is what a loop needs and this is the
-     loop cut, so the rules are the parent category's unchanged, and an application needs a width, a running or a bound state,
-     none of which the corner has. **The category holds three articles, and the parent category's overview article stands one
-     category up**, under *The Particular Cases* and *Approximations*. -->
-
-### The action
-
-<!-- the expression at its own order, and the two exact statements a template is worth: the spectrum and the vertex
-     ratio. **Nothing is deleted**, so the section's subject is what the corner refuses rather than what it removes. -->
-
-<a href="articles_physics/the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html">The Tree-Level Action Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, the Sixteen Tree Masses and the Ratio a Loop Would Spoil</a>
-<!-- **the corner at its own order, and it deletes nothing from the display.** Eleven rows, seven types and fifteen
-     constants before and after, because a loop is not a row; **the article's subject is the silence the census already
-     kept**, and the four corrections it names are the ones that are not rows. **The quadratic part**, with
-     $\Xi=\Xi_{0}+\xi\mathbb 1/\sqrt8$, gives sixteen masses from two numbers — fifteen at $\mu_{\Xi}$ and the trace at
-     $\mu_{\Xi}+4\mu_{s}$ — the $15+1$ split being $\mathrm{U}(4)$'s and not a coincidence. **The vertex ratio**: the
-     quartic is the commutator's square, so $g_{AAAA}=g_{AAA}^{2}$ at tree level and a loop spoils it through the one
-     running coupling, which is this phase's analogue of $g=2$. **The parameter count** $15=1+2+4+8$, with one matched
-     number ($\alpha_{4}(M_X)=0.058$) and fourteen free, eight after the Yukawa tie. **And five refusals**, each a value
-     the action does not carry: no running, no anomaly, no width, no matching beyond the coupling, no vacuum energy and
-     no non-relativistic companion, since $46$ of $62$ degrees of freedom are massless. -->
-
-### The field equation and its solutions
-
-<!-- the variation made once with the coupling restored, and the test of whether the corner is a rewriting or a real
-     system. Three equations, one coupling, and one word that separates this table from the force-free one: the source. -->
-
-<a href="articles_physics/the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact.html">The Tree-Level Field Equations Above $M_{\mathrm{VR}}$: One Sourced Yang–Mills System, One Matrix Wave Equation and Four Families That Are Exact</a>
-<!-- **the variation made once, and the test of whether the corner is a rewriting or a real system.** Three variations,
-     three equations and one coupling: **the connection's** is sourced and nonlinear, with fifteen Gauss laws and $15$
-     first-class constraints reducing $2\times15=30$ polarisations; **the scalar's** is the covariant matrix wave equation
-     $D^{2}\Xi+\tfrac12\nabla_{\Xi}V=\mathcal{Y}$, exact on the trace direction, where the identity commutes with every
-     connection and $\Lambda_{4}=\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}$; **the fermion's** is sixteen
-     first-order systems with $\mathbb M(\Xi)=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1$, which vanishes at the vacuum and
-     leaves the phase's fermions massless while the Yukawas are not zero. **The four families** and which are exact:
-     connections at any amplitude, the scalar alone, the fermions in a prescribed $\Xi$, and the coupled system never.
-     **What changes against the force-free case is one word in one column**, the source, and the two tables are printed
-     side by side so the difference can be read down one side of the page. -->
-
-### The quantum apparatus
-
-<a href="articles_physics/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html">The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$: Seven Vertices, Sixteen Scalar Propagators and No Loop to Use Them In</a>
-<!-- the corner at loop order zero, and the apparatus it does not have: seven vertex types, the sixteen-component scalar and the fifteen connections, and one gauge parameter are the band's unchanged, because the tree corner is the loop cut and an apparatus is what a loop needs. **The article records that no vertex moves** and that the only number the corner supplies is the error bar $\alpha_4/\pi$, which multiplies a loop and is not a Feynman rule. -->
-
-### The applications
-
-<!-- to write: none, and the two reasons are one. **An application needs a width, a running or a bound state**, and the
-     tree action has none of the three: the eight Weyl fields are massless, the coupling is a number, and the cubic
-     $\operatorname{tr}\Xi^{3}$ is set to zero by declaration, so no channel opens. **What the corner offers instead is
-     an error bar**, $\alpha_{4}/\pi$, which is a statement about the approximation and not about the world, and it is
-     stated in [the action article](articles_physics/the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html).
-     A section here would be a second statement of the same number. -->
-
-### The fluid's equations and their solutions
-
-<!-- the chart at the vacuum, where the corner is a rewriting and the reading costs nothing: the exchange at full
-     strength, the stratification mass zero for a reason about the state, and four pressures that are two. -->
-
-<a href="articles_physics/the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html">The Tree-Level Fluid Above $M_{\mathrm{VR}}$: Vorticity Without Velocity, Two Pressures and the Exchange That Stays</a>
-<!-- **the polar chart at the vacuum, and the degeneracy that is physical.** The frame degenerates at $\Xi=0$, so the
-     velocity is a gauge artefact and the twelve frame directions carry no physics while the curvature stays the only
-     fluid object with content. **The exchange term $-g_{4}f_{abc}A_{b}X_{c}$ survives at full strength**, so the
-     vorticity transports itself, continuity fails ordinarily, and no combination of the fifteen currents closes,
-     since a closed combination would be a central element of a simple algebra. **The stratification mass**
-     $g_{4}^{2}(\rho_{k}-\rho_{l})^{2}$ vanishes at the vacuum because the weight does, not because the coupling does, so
-     the six heavy vectors are light above $M_{\mathrm{VR}}$ for a reason about the state. **The Hessian at the origin is
-     two blocks** — three traceless directions in the chart at $\mu_{\Xi}$, the trace at $\mu_{\Xi}+4\mu_{s}$, and the
-     frame's twelve joining the traceless value — so four pressures are two, and the quartics enter no pressure there.
-     **And the four loop corrections are invisible to the chart**: the running, the anomaly, the one-loop potential and
-     the zero-point sum each shift a term the chart already has. -->
-
-### The Thermodynamic equations and their solutions
-
-<a href="articles_physics/the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html">The Tree-Level Thermodynamics Above $M_{\mathrm{VR}}$: A Gas That Is Exact and Four Corrections That Are Not Rows</a>
-<!-- the rung's closure applied at this corner, and the answer is that at the corner's order the state is a free gas.
-     **Tree level means the spectrum's gas and no interaction correction to it**, so the free energy is a sum over the
-     sixty-two real components and the three tests pass for a reason that carries no dynamics: **determinacy** holds
-     because the occupation is the equilibrium one, **consistency** because Euler's and Gibbs–Duhem's relations are
-     algebraic identities of a sum, and **integrability** because the free energy is a sum of one term per component. **The equation of state is therefore
-     $p=\varepsilon/3$ exactly**, with $g_{*}=60$ thermally weighted against $62$ counted, and the corner adds one
-     parameter — a temperature — and fixes none of the fourteen. **The instance is written once and belongs to two
-     corners**, here and at mean field, and it is [the gas of quanta](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html);
-     a second article repeating it with a different heading would be the same number twice. **What the corner cannot
-     supply is the interaction correction that would make a test bite**: with no vertex in the thermal sum there is no
-     correction to compute, and a section that produced one would be computing a loop. -->
-
-## Biquaternion Universe Primordial Model WKB and Eikonal
-
-<!-- **Above VR only, and the corner of the adiabatic ratio.** One fast phase and one slow amplitude; **the expansion
-     parameter is the amplitude's second derivative against the phase's squared**, and above $M_{\mathrm{VR}}$ that ratio
-     is the velocity coordinate inverted — for a massive scalar whose only scale is its Compton wavelength
-     $\varepsilon=1/(\gamma\beta)$, so this corner and the scalar non-relativistic band count one number twice. **Two of
-     the corner's three products transfer** — the phase and the amplitude transport — and **the third has no carrier**:
-     the eight Weyl fields are massless, so the spin is the helicity and there is no rest frame for the BMT equation.
-     **The eikonal's potential is the scalar's own six-term potential**, so the phase shift is available wherever the
-     amplitude is; the connection's phase shift would need a background that breaks $\mathrm{SU}(4)$ — the
-     restructuring's work, one category down — while a uniform identity background commutes with all fifteen. **The exact
-     island is the Cartan's commuting wave in the connection sector**, while the primordial quartic does not terminate
-     the scalar's WKB series. **The apparatus adds one semiclassical propagator and one eikonal phase shift, while the
-     applications remain empty**: a phase is an external leg and not a new vertex, and the phase shift is not a diagram. -->
-
-### The action
-
-<!-- the substitution and the two orders it produces, written as one boxed pair: the eikonal equation and the transport,
-     with $h$ restored so that the phase shift is the one the corner quotes. -->
-
-<a href="articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html">The Adiabatic Action Above $M_{\mathrm{VR}}$: The Eikonal Functional, the Amplitude Transport and the Potential That Enters the Phase</a>
-<!-- **the substitution and the two orders it produces.** One fast phase and one slow amplitude turn the scalar equation
-     into $(\partial S)^{2}=V'(A)/A$ and $\partial\!\cdot\!(A^{2}\partial S)=0$: **the eikonal equation**, whose right
-     side is an effective mass and where the potential therefore enters the phase, and **the transport**, which is
-     current conservation written in the corner's variables. **What the corner is**: a counting of gradient orders and
-     not a momentum limit, so its error is the amplitude's second derivative against the phase's squared. **The gauge
-     sector is exact and empty at once** — exact for a wave along one generator, because $[t_{a},t_{a}]=0$, and empty
-     because a commuting wave has no self-interaction. **And the refusals are stated in place**: no spin product
-     (massless), no connection potential without a background that breaks $\mathrm{SU}(4)$ (the scalar's own potential is
-     present), no terminating WKB series (quartic). -->
-
-### The field equation and its solutions
-
-<!-- the two equations derived from the field equations rather than substituted into them, with the fermion's reason for
-     not precessing split into two, and the exact island identified as the Cartan's. -->
-
-<a href="articles_physics/the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html">The Adiabatic Field Equations Above $M_{\mathrm{VR}}$: Hamilton–Jacobi, the Transport Equation and the Commuting Wave That Is Exact</a>
-<!-- **the corner's equations derived rather than substituted.** The scalar's splits into Hamilton–Jacobi and transport
-     with $h$ restored, so $\chi=-(2\pi/h\,v)\int V\,dz$ is a phase shift and the corner's error is the
-     amplitude's $\partial^{2}$ against $(\partial S)^{2}$. **The fermion's** leading order is the massless on-shell
-     condition and its transport is a Wilson line, so the helicity does not precess — **for two reasons, not one**:
-     masslessness removes the rest frame the BMT equation needs, and the cut removes the Pauli operator
-     $\sigma_{\imath\jmath}F_{\imath\jmath}$ that would rotate the spin, so a spin that does not precess is the
-     truncation's statement as much as the corner's. **The connection's** is exact for a wave along a commuting generator
-     and leading order otherwise, so the corner's exact sector is the Cartan's, of dimension three. **And the caustic**
-     is where the two equations fail together, because the phase's error and the transport's are the same order there. -->
-
-### The quantum apparatus
-
-<a href="articles_physics/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift.html">The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift</a>
-<!-- the apparatus the corner adds: one semiclassical propagator with its Van Vleck determinant and one eikonal phase shift, and no new vertex, ghost or gauge parameter. **Above $M_{\mathrm{VR}}$ the potential is the scalar's own six-term potential**, so the phase shift is nonzero and vanishes where the amplitude does; below $M_{\mathrm{VR}}$ it would be the condensate's. The exact island is the Cartan's commuting wave. -->
-
-### The applications
-
-<!-- to write: none, and the absence is a statement about the phase. **The eikonal's application is a phase shift through a
-     potential**, and above $M_{\mathrm{VR}}$ the only potential is the scalar's, which vanishes at the vacuum and is
-     $\mathrm{SU}(4)$-invariant when it does not: a uniform $\Xi\propto\mathbb 1$ commutes with all fifteen, so it exerts
-     no force on a connection. **A massless probe is not deflected by an identity background**, and a deflection needs a
-     background that breaks the group, which is the restructuring's and below $M_{\mathrm{VR}}$. -->
-
-### The fluid's equations and their solutions
-
-<!-- the fluid in the corner's variables and the trade it makes, with the quartic's sound speed and the vorticity left
-     dynamical because the corner only ever made the condensate's flow irrotational. -->
-
-<a href="articles_physics/the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html">The Adiabatic Fluid Above $M_{\mathrm{VR}}$: Potential Flow, One Vorticity and the Sound Speed of the Quartic</a>
-<!-- **the fluid in the corner's variables, and the trade it makes.** The velocity becomes a gradient, $\vec v=\partial S/m$,
-     so the phase's flow is irrotational with $\oint_{\mathcal C}\vec v\!\cdot\!d\vec l=2\pi n/m$; **the material
-     derivative exists and differentiates along the phase's velocity, not the frame's** — the trap the article springs,
-     since the parent's velocity is internal and has no worldline while the corner's is a scalar's gradient. **The sound
-     speed of the quartic** is $c_{s}^{2}=V''(A)=(\mu_{\Xi}+4\mu_{s})+6\Lambda_{4}A^{2}$, the one place the potential's
-     four couplings enter a speed, and the chart's $\tfrac12$ is kept apart from the eigenvalue chart's halving rather
-     than silently chosen. **What does not move**: the fifteen connections keep their vorticity, their transport and the
-     exchange term, so the corner makes the condensate irrotational and leaves the vorticity dynamical. -->
-
-### The Thermodynamic equations and their solutions
-
-<a href="articles_physics/the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy.html">The Adiabatic Thermodynamics Above $M_{\mathrm{VR}}$: A Phase That Supplies the Chemical Potential and a Transport That Is Not Entropy</a>
-<!-- the section exists first to keep two words apart and then to state the one place they meet. **"Adiabatic" in this
-     category is slow variation of the phase, not the thermodynamic adiabatic**, and the corpus says so in the corner's
-     own scope line; a thermal section must therefore not read the phase's slowness as entropy conservation. **The two
-     coincide in exactly one regime and the regime is named**: an expansion slow against the relaxation rate, which is a
-     small Knudsen number, and above $M_{\mathrm{VR}}$ that regime exists because $w=\tfrac13$ makes the bulk viscosity
-     vanish and leaves only the shear scale. **What the corner does contribute is the closure's last free parameter**,
-     since the chemical potential is the phase's frequency, $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_\mu$,
-     and the eikonal corner is exactly where that frequency is on shell and therefore computable — [the potential's
-     article](articles_physics/the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html)
-     writes the phase that supplies it. **What it cannot do is close the equation of state from the same equation**: the
-     transport equation is the entropy current's conservation and not the entropy's functional form, so the corner
-     supplies one of the closure's two halves. **The test that fails is determinacy**, at the same order the master
-     section says the quantum part of the pressure fails it: a phase is one frequency and a thermal state needs a
-     distribution. -->
-
-## Biquaternion Universe Primordial Model Derivative Cut
-
-<!-- **Above VR only, and the corner that is the band's premise rather than a corner beside the others.** Every one of the
-     eleven rows is dimension four or below, so the number eleven is this cut's result, and so are the seven types —
-     **and the absence of the Pauli term and of the four-fermion term is the cut's statement and not a symmetry's**,
-     which is the difference a reader is most likely to mis-state. **The ceiling is one inequality**,
-     $d_{\mathrm{op}}+d_{\text{coeff}}\le4$, and the ledger is $11=19-1-1-6$; **three kinds of absence look alike and
-     are not** — above the cut, forbidden by the group, declined by the ledger — and the vector mass is the example that
-     passes the dimension count and fails gauge invariance. **The error bar has no value**: the neglected term is
-     $(E/\Lambda)^{2}$ and $\Lambda$ is not a parameter of the phase, so the corner asserts $\Lambda>M_X$ and nothing
-     more, and the two evaluations that exist, $3.6\times10^{-28}$ at $M_{P}$ and $1$ at $M_X$, are quoted with the
-     second excluded. **The apparatus and the applications are empty for one reason each**: the cut removes no vertex at
-     dimension four, so the rules are the band's, and a truncation's only application is an error bar that cannot be
-     evaluated. -->
-
-### The action
-
-<!-- the ceiling written as a ledger: the dimension of each row, the four operators above it, and the three absences
-     separated one from another. -->
-
-<a href="articles_physics/the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The Truncated Action Above $M_{\mathrm{VR}}$: Eleven Rows as a Ceiling, Four Operators Above It and Three Kinds of Absence</a>
-<!-- **the ceiling written as a ledger, and the three absences separated.** $11=19-1-1-6$ is the census's ladder and
-     not a new count: nineteen candidates, one removed as a total derivative ($\theta_{4}$), one by canonical
-     normalisation, six by coefficient declaration. **The article's claim is that three statements of absence look alike
-     and are not**: an operator can be above the cut, forbidden by the group, or declined by the ledger, and the vector
-     mass is the example — operator dimension two, admitted by the count and refused by gauge invariance, a symmetry's
-     absence sitting inside the cut's ceiling and invisible to it. **The four above the ceiling** are named with their
-     dimensions; **the error is $(E/\Lambda)^{2}$ and $\Lambda$ is not a parameter of the phase**, so the two evaluations
-     are quoted and the second excludes itself. -->
-
-### The field equation and its solutions
-
-<!-- what order the ceiling's equations are, and why the order is the content: two second-order systems, one first-order
-     pair, and the tower's upgrade to three and four derivatives as Ostrogradsky's line. -->
-
-<a href="articles_physics/the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html">The Truncated Field Equations Above $M_{\mathrm{VR}}$: Two Second-Order Systems, One First-Order Pair and the Ghost the Tower Would Add</a>
-<!-- **what order the ceiling's equations are, and why the order is the content.** Two second-order systems and one
-     first-order pair: the connections at order two with two data per component, the scalar at order two, the fermions
-     at order one; **the tower would raise the connections to three** through $\operatorname{tr}F^{3}/\Lambda^{2}$ **and
-     the scalar to four** through $\Xi D^{4}\Xi/\Lambda^{2}$, and a fourth-order equation carries four data, one of them
-     of negative energy. **That is Ostrogradsky's theorem and the article's thesis**: the cut is a stability condition
-     and not only a bookkeeping rule. **The count is redone from the constraint side** — $4\times15\to2\times15=30$,
-     plus $16$ and $16$, $62$ — so that the truncated theory's content matches the band's. -->
-
-### The quantum apparatus
-
-<a href="articles_physics/the-quantum-apparatus-of-the-truncated-theory-the-bands-vertices-and-the-towers-missing-inverse-lambda.html">The Quantum Apparatus of the Truncated Theory: The Band's Vertices and the Tower's Missing $1/\Lambda$</a>
-<!-- the cut removes no vertex at dimension four, so the apparatus is the band's unchanged; **the operators above the ceiling would be vertices with a $1/\Lambda$ each**, and the tower's rules are not the truncated theory's. The one number the section cannot carry is $(E/\Lambda)^{2}$, because $\Lambda$ is not a parameter of the phase. -->
-
-### The applications
-
-<!-- to write: none, and the reason is the cut's nature. **A truncation's only application is an error bar**, and above
-     $M_{\mathrm{VR}}$ the bar cannot be evaluated: $\Lambda$ is not named by the phase, so the corner can assert
-     $\Lambda>M_X$ and nothing more. **The two evaluations that exist** are [the band's](articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html),
-     and repeating them here would make a second statement of the same number. -->
-
-### The fluid's equations and their solutions
-
-<!-- the truncation read in flow variables, where it becomes a statement about the gradient expansion and where the first
-     excluded operator supplies a Korteweg stress the corner's own four do not carry. -->
-
-<a href="articles_physics/the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html">The Truncated Fluid Above $M_{\mathrm{VR}}$: The Second-Order Flow and the Korteweg Stress the Tower Would Add</a>
-<!-- **the truncation read in flow variables, where it becomes a statement about the gradient expansion.** The truncated
-     fluid is second order in the strict sense — two derivatives and no stress built from gradients of the density — and
-     **the first excluded operator supplies exactly such a stress**, the Korteweg term
-     $\sigma_{\imath\jmath}=(\kappa/\Lambda^{2})(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\partial^{2}\rho)$.
-     **Why the two expansions coincide here** is the chart's exactness: $\Xi\mapsto(\rho_{k},U_{\mathrm{frm}})$ is an
-     algebraic reparametrisation, so one gradient of a field is one gradient of a fluid variable, which is why a
-     derivative cut can be read as a statement about a fluid at all. **The attribution is stated honestly**: the
-     Korteweg stress is the tower's two-gradient scalar and not any of the corner's four printed operators, none of
-     which carries a density gradient. -->
-
-### The Thermodynamic equations and their solutions
-
-<a href="articles_physics/the-truncated-thermodynamics-above-m-c-an-equation-of-state-that-stops-and-a-surface-tension-the-ledger-declares-and-does-not-compute.html">The Truncated Thermodynamics Above $M_{\mathrm{VR}}$: An Equation of State That Stops and a Surface Tension the Ledger Declares and Does Not Compute</a>
-<!-- the corner and the closure are the same expansion, and that is the section's one statement. **A thermodynamic equation
-     of state written as a gradient series is a derivative expansion over a mean free path**; the cut is a derivative
-     expansion over $\Lambda$; and in this chart the two coincide, because $\Xi\mapsto(\rho_{k},U_{\mathrm{frm}})$ is an
-     algebraic reparametrisation and one gradient of a field is one gradient of a fluid variable. **So the cut bounds the
-     equation of state's series and nothing else does**, and the bulk equation of state is finite here for a reason a
-     continuum fluid's is not: it is a polynomial that stops. **The Korteweg stress's contribution to the pressure is a
-     divergence and not a bulk term**, so it changes the pressure at a wall and leaves the homogeneous equation of state
-     alone — which is why [the fluid article](articles_physics/the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html)
-     can state the flow without stating a capillary coefficient. **Integrability is the test the cut passes best and a
-     fitted equation of state passes worst**, since a truncated polynomial in the fields is one potential's calculus by
-     construction. **What the section cannot supply is the surface tension's value**: $\kappa$ is a coefficient the ledger
-     declares and does not compute, and a number there would be a new input rather than a solution. -->
-
-## Biquaternion Universe Primordial Model Mean Field
-
-<!-- **Above VR only, and the corner of the large-$N$ coordinate.** $N=4$ because the group is $\mathrm{SU}(4)$, so the
-     expansion parameter is $1/N=25\%$ — worse than colour's $33\%$ — and the lattice's rule is quoted unchanged: a $1/N$
-     corner warns about which terms are leading and never bounds a number. **The identification $N=4$ is the corner's one
-     modelling choice and is named as one.** **The mean field is the zero matrix**, because $V$ is even and
-     $\mu_{\Xi}>0$, so the corner describes a gas of quanta and not a condensate; **the free energy is a function of two
-     invariants**, $u=\operatorname{tr}\bar\Xi^{2}/N$ and $w=(\operatorname{tr}\bar\Xi)^{2}/N^{2}$, so a thermodynamic
-     calculation is two-dimensional and a third invariant is an $O(1/N)$ object; **and only the scalar sector fills the
-     trace**, since no connection and no Weyl field has a mass term. **The apparatus and the applications are empty and
-     each says why**: the corner's apparatus is one saddle and one fluctuation operator, both written in the gap
-     equation, and every application of a mean field is an application of a condensate that does not exist here. -->
-
-### The action
-
-<!-- the effective potential on the two-invariant plane, with the 't Hooft rescaling stated and the four quartics
-     collapsed to three combinations. -->
-
-<a href="articles_physics/the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html">The Mean-Field Action Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants and the Effective Potential at Large $N$</a>
-<!-- **what the corner evaluates, and where the simplification actually is.** On the two invariants,
-     $V/N=\mu_{\Xi}u+\mu_{s}w+(\lambda_{1}+\lambda_{2})u^{2}+\lambda_{3}uw+\lambda_{4}w^{2}$: **the four quartics
-     collapse to three combinations, $\lambda_{1}$ and $\lambda_{2}$ become indistinguishable, and sixteen components
-     become two variables.** **The thesis is a negative one** — the mean-field action is the tree action plus one
-     trace-log, and the trace-log is not where the simplification is; the simplification is multi-trace factorisation
-     at leading order. **The 't Hooft rescaling is stated** rather than assumed, since without it $V/N$ is not $O(1)$ in
-     the invariants; **the mean field is the zero matrix** because $V$ is even, and the neglected correction is
-     $1/N=25\%$. -->
-
-### The field equation and its solutions
-
-<!-- the saddle, why its triviality is a symmetry's rather than the approximation's, and the fluctuation operator whose
-     two self-energies are the $15+1$ pattern surviving the correction. -->
-
-<a href="articles_physics/the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html">The Mean-Field Gap Equation Above $M_{\mathrm{VR}}$: A Trivial Saddle by Symmetry and Two Self-Energies at Order $1/N$</a>
-<!-- **the saddle, and why its triviality is a symmetry's rather than the approximation's.** $\operatorname{tr}\Xi^{3}$ is
-     dimensionally admissible and declined, so $V(-\Xi)=V(\Xi)$ and $\bar\Xi=0$ is stationary at every order in $1/N$;
-     **a gap equation trivial by symmetry cannot be made non-trivial by a correction**, which is the sharpest difference
-     between this category and a condensate's. **The fluctuations are the content**: the operator about the symmetric
-     saddle is $\mathrm{U}(4)$-invariant, so its self-energy takes two values, one on the traceless block and one on the
-     trace, and the $15+1$ pattern survives the correction. **The fermions at order $1/N$** are massless still, because
-     the mass matrix is linear in the mean field and the mean field is zero. -->
-
-### The quantum apparatus
-
-<a href="articles_physics/the-quantum-apparatus-of-the-mean-field-one-saddle-one-fluctuation-operator-and-the-propagator-at-shifted-masses.html">The Quantum Apparatus of the Mean Field: One Saddle, One Fluctuation Operator and the Propagator at Shifted Masses</a>
-<!-- one saddle and one fluctuation operator, both written in the gap equation; **the apparatus is the tree propagator with the two scalar masses shifted** by $\delta m^{2}_{\mathbf{15}}$ and $\delta m^{2}_{\mathbf{1}}$, and no new vertex or diagram. The saddle is the origin at every order in $1/N$, and the $15+1$ pattern survives the correction because $\mathrm{U}(4)$ does. -->
-
-### The applications
-
-<!-- to write: none, and the reason is the corner's missing order parameter. **Every application of a mean field is an
-     application of a condensate** — a gap, a Goldstone mode, a vortex, a directional sound speed — and here the mean
-     field is the zero matrix, so there is no condensate to apply. **What survives is thermodynamics**, and it is
-     [the fluid article's](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html):
-     a gas of quanta with $g_{*}=60$ and $w=\tfrac13$, and a trace that only the scalars fill. -->
-
-### The fluid's equations and their solutions
-
-<!-- the gas of quanta, the two-invariant state space, the trace identity and the scale at which the uniform description
-     stops being right. -->
-
-<a href="articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html">The Mean-Field Fluid Above $M_{\mathrm{VR}}$: A Gas of Quanta, Two Invariants and the Trace Only the Scalars Fill</a>
-<!-- **the fluid the corner supports, and it is a gas.** The trace identity $\varepsilon-3p=4V-\sum\dot\Xi^{2}$ is
-     exact for the scalar sector and zero for the fifteen massless connections and the eight Weyl fields, so **the
-     trace is a scalar sector's thermometer**: zero at the vacuum, zero for a bath of quanta, non-zero for a coherent
-     mode. **The equation of state is $p=\varepsilon/3$ with $g_{*}=30+16+\tfrac78\cdot16=60$**, and the $62$ against the
-     $60$ is the difference between counting components and weighting them thermally. **The state space is the
-     two-invariant plane, a surface and not a curve**, and what collapses it to a curve is the distribution and not the
-     theory. **And the length** $\ell=1/\sqrt{\mu_{\Xi}}\approx5.0\times10^{-21}\ \mathrm{m}$ is where uniformity fails —
-     an illustration of a formula, since the corpus has no value for $\mu_{\Xi}$. -->
-
-### The Thermodynamic equations and their solutions
-
-<a href="articles_physics/the-mean-field-thermodynamics-above-m-c-two-densities-one-surface-and-a-determinacy-that-fails-at-one-quarter.html">The Mean-Field Thermodynamics Above $M_{\mathrm{VR}}$: Two Densities, One Surface and a Determinacy That Fails at One Quarter</a>
-<!-- the corner whose object is already a thermodynamic potential, and the section's content is what the two invariants
-     are as densities. **$u$ and $w$ are two volume densities**, so the closure carries two conjugate potentials and a
-     bulk equation of state that is a surface rather than a curve until a distribution collapses it; **[the free
-     energy](articles_physics/the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) is
-     the potential whose stationarity is the state and whose value is $\Omega=-pV$**, which is the master section's
-     requirement satisfied rather than assumed. **The three tests at this corner**: consistency holds to the order kept
-     because $V/N$ is one function of two variables, so Euler, Gibbs–Duhem and Maxwell are its calculus; integrability
-     holds by construction for the same reason; **determinacy fails at $1/N=25\%$ and fails in a stated way**, which is
-     the corpus's rule that a large-$N$ corner names which terms lead and never bounds a number. **The instance is
-     written** — [the gas of quanta](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html),
-     with $g_{*}=60$, $w=\tfrac13$ and the trace that only the scalars fill — and the section links it instead of
-     repeating it. -->
-
-## Biquaternion Universe Primordial Model Large-Coupling Corner
-
-<!-- **Above VR only, and the corner of the non-perturbative coordinate — empty, and honest about it.** Three ingredients a
-     non-perturbative corner needs and none of them present: a coupling that grows ($\alpha_{4}$ falls,
-     $b_{0}=\tfrac{34}{3}>0$), a condensate, and a confining group. **The winding sectors exist**,
-     $\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$, and the tunnelling between them does not: $e^{-2\pi/\alpha_{4}}$ is
-     $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_{P}$, and the prefactor $(2\pi/\alpha_{4})^{8}$ lifts
-     those to $1.7\times10^{-31}$ and $1.6\times10^{-181}$. **The angle is removable twice**, by the census as a total
-     derivative and by a chiral rotation of massless fermions, so the phase has no $CP$ violation at all rather than a
-     suppressed one. **The three articles are the weight, the equation that saturates it and the fluid that can be made
-     of it** — a quantised helicity and nothing else. **The apparatus and the applications are empty and each says
-     why**: an apparatus needs the running at $1/\rho$ and a vertex with sixteen legs, neither of which exists at
-     dimension four, and an application would be a confinement, a condensate, an $\eta'$ or a soliton, none of which the
-     corner supplies. -->
-
-### The action
-
-<!-- the Euclidean action, its bound, the weight with its prefactor, the sixteen moduli and the angle that rotates away. -->
-
-<a href="articles_physics/the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html">The Large-Coupling Action Above $M_{\mathrm{VR}}$: The Euclidean Weight, Sixteen Moduli and an Angle That Rotates Away</a>
-<!-- **the Euclidean sector, its weight and its moduli.** $S_{E}\ge(2\pi/\alpha_{4})|n|$ with equality on (anti-)self-dual
-     fields; **the weight** $e^{-2\pi/\alpha_{4}}$ is $9.0\times10^{-48}$ at $M_X$ and $7.4\times10^{-203}$ at $M_{P}$,
-     and the prefactor $(2\pi/\alpha_{4})^{8}$ is $1.9\times10^{16}$ and $4.4\times10^{20}$, so the contribution is
-     $1.7\times10^{-31}$ and $1.8\times10^{-145}$ — **the corner's quoted range is the exponential's, and the article
-     says so**. **Sixteen moduli** split $4+1+11$, the eleven orientations being $4N-8=8$ embeddings plus the
-     instanton's own three rotations, which is the count a reader who stops at the coset gets wrong. **$\theta_{4}$
-     rotates away twice**: the census removes it as a total derivative, and a chiral rotation of the sixteen massless
-     Weyl fields removes it again. -->
-
-### The field equation and its solutions
-
-<!-- the first-order equation whose solutions saturate the bound, the BPST transcription, and the boundary where the
-     transcription stops being a derivation. -->
-
-<a href="articles_physics/the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html">The Self-Dual Field Equations Above $M_{\mathrm{VR}}$: The BPST Transcription and the Sixteen Collective Coordinates</a>
-<!-- **the equation whose solutions saturate the bound, transcribed and then bounded.** $F=\pm\tilde F$ implies the
-     second-order equation by the Bianchi identity; **the BPST configuration sits in an $\mathrm{SU}(2)$ subgroup** and
-     reaches the fifteen through it, with $S_{E}=8\pi^{2}/g_{4}^{2}$ and sixteen zero modes — and no vertex with sixteen
-     legs at dimension four, so the configuration is not reachable perturbatively. **The negative thesis is the boundary
-     of the transcription**: the biquaternion norm has rank two, so there is no algebra-invariant cubic form and no
-     winding number inside the algebra, and the topological charge needs the fundamental trace of $\mathrm{SU}(4)$.
-     **So the sector is imported and the article says exactly which step is imported** — and the moduli are not a
-     condensate, since a sum over sectors is not a background. -->
-
-### The quantum apparatus
-
-<a href="articles_physics/the-quantum-apparatus-of-the-large-coupling-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four.html">The Quantum Apparatus of the Large-Coupling Corner: A Gas With No Running and No Sixteen-Leg Vertex at Dimension Four</a>
-<!-- none, and the reasons are a measure and a missing vertex: **a gas of instantons needs $\int d\rho/\rho^{5}$ with the running at $1/\rho$**, which the loop cut refuses, and there is no sixteen-leg vertex at dimension four. The weight, the sixteen moduli and the angle that rotates away are not Feynman rules. -->
-
-### The applications
-
-<!-- to write: none, and the absence is the sector's own refusal. **An application would be a confinement, a chiral
-     condensate, an $\eta'$ mass or a soliton**, and the corner supplies none: the coupling falls, the vacuum is
-     $\Xi=0$, and the algebra cannot write the winding number without the fundamental trace. **What the sector contributes
-     is a weight and a helicity**, both computed and neither an observable above $M_{\mathrm{VR}}$, because there is
-     nothing to scatter. -->
-
-### The fluid's equations and their solutions
-
-<!-- the one variable the sector offers, quantised, and the four absences that follow from it; the trace that stays zero,
-     and the gas whose energy the corpus does not compute. -->
-
-<a href="articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity and a Trace That Stays Zero</a>
-<!-- **what a fluid can be made of the sector, and the answer is one variable.** Self-duality makes $B=E$ in the
-     self-dual frame, so the vorticity equals its dual and the configuration is maximally helical; the Chern–Simons
-     integral takes values in $8\pi^{2}\mathbb{Z}$, so **the helicity is quantised and a variable with integer values
-     supports a counting law and no flow**. **The absences follow**: no velocity because $\Xi=0$ leaves no frame, no
-     density because there is no condensate, no stratification because all labels are equal, no pressure because
-     $p=\partial V/\partial\rho_{k}$ needs a label. **The trace stays zero** because a self-dual field's stress vanishes
-     identically, a statement about the solution and not about the ensemble; **and the gas is dilute**, with parameter
-     $(2\pi/\alpha_{4})^{8}e^{-2\pi/\alpha_{4}}$ equal to $1.7\times10^{-31}$ at $M_X$. -->
-
-### The Thermodynamic equations and their solutions
-
-<a href="articles_physics/the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative.html">The Large-Coupling Thermodynamics Above $M_{\mathrm{VR}}$: A Dust of Units, and Why the Pressure Is Zero and Not Negative</a>
-<!-- the sector writes an energy and no pressure, and the section exists to say why that is not the vacuum-energy answer.
-     **Each unit's stress vanishes identically**, because a self-dual field's energy–momentum tensor is zero pointwise
-     and not only in the trace, so at leading order in diluteness the gas has $\varepsilon\neq0$ and $p=0$ — **a dust of
-     units, $w=0$, and not the $w=-1$ a $\theta$-vacuum reading would give**; the difference between the two is the
-     section's whole content and a reader who assumes the second will get the sign of the pressure wrong. **The pressure
-     would have to come from the moduli measure's dependence on the box**, which is the apparatus this category refuses,
-     so the corner states the leading order and stops. **No $\theta$-dependent equation of state exists either**, since
-     the angle rotates away twice — by the census as a total derivative and by a chiral rotation of massless fermions.
-     **And there is no bath to thermalise against**: the density is $1.7\times10^{-31}$ at $M_X$, and the phase above
-     $M_{\mathrm{VR}}$ supplies no reservoir whose temperature the gas could take. The zero trace is
-     [the fluid article's](articles_physics/the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html),
-     and this section is the thermodynamic reading of the same sentence. -->
 
 ## Biquaternion Universe Standard Model
 

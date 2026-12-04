@@ -21,7 +21,7 @@ Three statements of three different kinds. The **identity** is exact and holds f
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, $62$ degrees of freedom. **The mean field's error is $1/N=25\%$** and it is the corner's; no loop integral is evaluated here beyond the count, because the zero-point sum is open.
 
-**Position.** Third article of this category: [the action](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) writes the functional, [the gap equation](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html) solves it, and this one reads the thermodynamics.
+**Position.** Third article of this series: [the action](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) writes the functional, [the gap equation](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html) solves it, and this one reads the thermodynamics.
 
 The received letters, recorded once. The literature writes the sixteen scalar components φ; this article writes the components $\Xi_i$ of the condensate $\Xi$.
 

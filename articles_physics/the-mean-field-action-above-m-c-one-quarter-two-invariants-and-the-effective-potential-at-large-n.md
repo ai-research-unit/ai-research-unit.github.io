@@ -19,7 +19,7 @@ Three things happen to the potential at large $N$, and each is a statement about
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars. $N=4$ is the number of colours and it is fixed; large $N$ is a device for organising the trace algebra, and its corrections are evaluated at $N=4$ and not extrapolated.
 
-**Position.** First article of this category: this one writes the action at large $N$, [the gap equation](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html) solves it, and [the fluid](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html) reads the result thermodynamically.
+**Position.** First article of this series: this one writes the action at large $N$, [the gap equation](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html) solves it, and [the fluid](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html) reads the result thermodynamically.
 
 ## The Action the Corner Evaluates
 

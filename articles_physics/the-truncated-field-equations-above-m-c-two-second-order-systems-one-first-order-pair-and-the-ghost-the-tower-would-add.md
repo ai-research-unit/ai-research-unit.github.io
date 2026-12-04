@@ -19,7 +19,7 @@ Two second-order systems and one first-order pair, and the count of initial data
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, eight Weyl fields, sixteen real scalars. **The equations are the tree-level ones**; the truncation's error, $(E/\Lambda)$, is [the truncated action](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html)'s and is not re-derived.
 
-**Position.** Second article of this category: [the action](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html) grades the rows, this one asks what order they propagate at, and [the fluid](the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html) asks the same question in flow variables.
+**Position.** Second article of this series: [the action](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html) grades the rows, this one asks what order they propagate at, and [the fluid](the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html) asks the same question in flow variables.
 
 ## Two Second-Order Systems and One First-Order Pair
 

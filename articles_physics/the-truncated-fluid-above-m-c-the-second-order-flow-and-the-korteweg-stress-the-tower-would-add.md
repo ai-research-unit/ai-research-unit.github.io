@@ -21,7 +21,7 @@ Why that is unusual and worth a sentence. In an ordinary fluid the gradient expa
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, fifteen massless connections. The truncation's error is $(E/\Lambda)$ at dimension five and $(E/\Lambda)^{2}$ at dimension six; both are [the truncated action](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html)'s and neither is re-derived.
 
-**Position.** Third article of this category: [the action](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html) grades the rows, [the equations](the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html) count the orders, and this one reads both in flow variables.
+**Position.** Third article of this series: [the action](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html) grades the rows, [the equations](the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html) count the orders, and this one reads both in flow variables.
 
 ## The Truncated Fluid, Written Out
 

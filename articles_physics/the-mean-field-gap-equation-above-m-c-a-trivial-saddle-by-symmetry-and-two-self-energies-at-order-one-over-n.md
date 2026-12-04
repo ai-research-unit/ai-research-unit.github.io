@@ -19,7 +19,7 @@ The fluctuations are the article's content. At the symmetric saddle the fluctuat
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, sixteen real scalars, eight massless Weyl fields. **$N=4$** and $1/N=25\%$. The trace-log's zero-point part is not computed anywhere in the corpus, and this article is careful to separate what it establishes structurally from what would need that sum.
 
-**Position.** Second article of this category: [the action](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) writes the functional, this one solves the saddle and reads the fluctuations, and [the fluid](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html) reads the thermodynamics.
+**Position.** Second article of this series: [the action](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html) writes the functional, this one solves the saddle and reads the fluctuations, and [the fluid](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html) reads the thermodynamics.
 
 ## The Gap Equation, and Why It Is Trivial at Every Order
 

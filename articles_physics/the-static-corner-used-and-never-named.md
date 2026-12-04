@@ -273,28 +273,28 @@ spectrum is the one object the static corner computes.
 
 ## Where the Corner Belongs
 
-The corpus files its corners under five categories, and a corner that is used but unnamed still has a home.
+The corpus files its approximations under the phase's nine limits, and a corner that is used but unnamed still has a home.
 
-**The five categories.** Tree Level, WKB and Eikonal, Derivative Cut, Mean Field, and the Large-Coupling Corner, with
-five articles each in the corpus's count. The static limit is not a sixth: it is a boundary condition on the Mean
-Field category's central identity, and its content is already spent there.
+**The five named limits.** The classical, short-wavelength, low-energy, mean-field and strong-coupling limits, with
+five articles each in the corpus's count. The static limit is not a sixth: it is a boundary condition on the
+mean-field limit's central identity, and its content is already spent there.
 
-**Why it is Mean Field and not Tree Level.** A tree-level statement would be about the potential alone. The identity is
-about $\rho$ and $p$, which are thermodynamic quantities, and thermodynamics at leading order in $1/N$ is what the
-Mean Field category computes. So the static corner inherits the mean-field corner's remainder, and inheriting a
-remainder is what makes a corner a *part* of another corner rather than a new one.
+**Why it is the mean-field limit and not the classical one.** A tree-level statement would be about the potential
+alone. The identity is about $\rho$ and $p$, which are thermodynamic quantities, and thermodynamics at leading order
+in $1/N$ is what the mean-field limit computes. So the static corner inherits the mean-field corner's remainder, and
+inheriting a remainder is what makes a corner a *part* of another corner rather than a new one.
 
-| category | what its five articles compute | does the static corner live here? |
+| limit | what its five articles compute | does the static corner live here? |
 |---|---|---|
-| Tree Level | the potential, the spectrum, the couplings | no: no thermodynamics |
-| WKB and Eikonal | the adiabatic ratio, the eikonal phase | no: needs a trajectory |
-| Derivative Cut | the dimension-four truncation | no: no derivatives involved |
-| Mean Field | the trace identity, the $1/N$ expansion | yes: the identity is its product |
-| Large-Coupling Corner | the instanton weight | no: no weight involved |
+| classical | the potential, the spectrum, the couplings | no: no thermodynamics |
+| short-wavelength | the adiabatic ratio, the eikonal phase | no: needs a trajectory |
+| low-energy | the dimension-four truncation | no: no derivatives involved |
+| mean-field | the trace identity, the $1/N$ expansion | yes: the identity is its product |
+| strong-coupling | the instanton weight | no: no weight involved |
 
-**What the placement explains.** It explains why the corner was never named: a category does not name its boundary
-conditions. The Mean Field category states the identity and uses it; the statement "the background is static" is a
-hypothesis of the derivation, not a result of it, and hypotheses inside a category are not counted as corners. That is
+**What the placement explains.** It explains why the corner was never named: a limit does not name its boundary
+conditions. The mean-field limit states the identity and uses it; the statement "the background is static" is a
+hypothesis of the derivation, not a result of it, and hypotheses inside a limit are not counted as corners. That is
 a rule of the corpus's bookkeeping, and it is a defensible one — otherwise every assumption would be a corner.
 
 **What the placement costs.** It costs the corpus one entry in a list where an entry would be informative, because the

@@ -21,7 +21,7 @@ What the gas's stress is, stated before it is derived. A self-dual configuration
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, sixteen massless Weyl fields. **Euclidean signature for the sector**, and no statement is made about a Minkowski static configuration, because a self-dual one does not exist there.
 
-**Position.** Third article of this category: [the action](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) writes the sector, [the equations](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) solve it, and this one asks what a fluid can be made of it.
+**Position.** Third article of this series: [the action](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) writes the sector, [the equations](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) solve it, and this one asks what a fluid can be made of it.
 
 The received letters, recorded once. The literature writes the scalar sector's φ; this article writes $\Xi$.
 

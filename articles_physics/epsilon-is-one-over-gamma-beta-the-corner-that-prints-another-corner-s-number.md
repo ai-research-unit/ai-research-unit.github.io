@@ -28,7 +28,7 @@ The corpus writes the same identity in either order; this article takes the de B
 because that is the definition $\varepsilon=\lambda/L$ with $L$ the variation scale, and because the limit
 $\varepsilon\to0$ is then the short-wavelength one.
 
-**What this article is not.** It is not the WKB category's account of the eikonal functional; that is the adiabatic
+**What this article is not.** It is not the short-wavelength limit's account of the eikonal functional; that is the adiabatic
 action article's, and its two equations are cited and not re-derived. It is not a claim that the corner is empty: a
 corner can be redundant in its parameter and still do work in its products. It is not a statement about the
 connections, for which $\varepsilon$ is not defined at all.
@@ -151,7 +151,7 @@ which is the velocity expansion's remainder in another variable.
 
 **What it does not cost.** The corner still has products the velocity expansion does not have: the eikonal equation
 $(\partial S)^{2}=V'(A)/A$, the transport equation $\partial\cdot(A^{2}\partial S)=0$, and the phase
-$\chi=-2\pi/h\,v\int V\,dz$. Those are the WKB category's content, and they are not a restatement of $\beta$. The
+$\chi=-2\pi/h\,v\int V\,dz$. Those are the short-wavelength limit's content, and they are not a restatement of $\beta$. The
 corner is redundant in its *parameter* and productive in its *output*, and the two statements are compatible.
 
 **Why the phase has no second adiabatic ratio.** A second ratio would need a second scale. The phase has one mass
@@ -284,7 +284,7 @@ single choice of the constants. A parameter of the theory would be a number the 
 experimenter sets.
 
 **Why that is not a demotion.** A coordinate can be the most useful object in a calculation. The eikonal equation and
-the transport equation are the WKB category's working tools, and the corpus's inelastic and eikonal articles use
+the transport equation are the short-wavelength limit's working tools, and the corpus's inelastic and eikonal articles use
 them. What the coordinate cannot do is *distinguish* the phase from any other theory with a massive scalar, because
 the coordinate is a property of the kinematics and the kinematics are shared.
 

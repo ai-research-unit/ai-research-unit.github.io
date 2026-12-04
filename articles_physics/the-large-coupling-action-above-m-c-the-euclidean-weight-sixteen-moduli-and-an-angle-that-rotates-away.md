@@ -19,7 +19,7 @@ Three statements, and the third is the corner's subject. The **weight** is fixed
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, eight massless Weyl fields. **Nothing below $M_{\mathrm{VR}}$ is used**, and the corner's own refusal — that no condensate supplies the mass insertions a vertex would need — is stated where it belongs, in the field-equations article.
 
-**Position.** First article of this category: this one writes the Euclidean action and its topological sector, [the self-dual equations](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) solve the sector, and [the gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) asks what it does to a fluid.
+**Position.** First article of this series: this one writes the Euclidean action and its topological sector, [the self-dual equations](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) solve the sector, and [the gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) asks what it does to a fluid.
 
 ## The Euclidean Action and the Topological Term
 

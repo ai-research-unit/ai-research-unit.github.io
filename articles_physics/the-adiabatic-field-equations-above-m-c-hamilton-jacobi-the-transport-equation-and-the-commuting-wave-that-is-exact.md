@@ -20,7 +20,7 @@ The article's thesis is the last column: the corner is exact where the field is 
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen massless connections, sixteen massless Weyl fields, sixteen real scalars. In the units of $\frac{h}{2\pi}$ that [the action article](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html) fixes, $\partial_{\imath}S$ is the momentum and no power of the constant appears in any display.
 
-**Position.** Second article of this category: [the action](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html) writes the functional, this one varies it and reads the corner, and [the fluid](the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html) reads the corner as a flow.
+**Position.** Second article of this series: [the action](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html) writes the functional, this one varies it and reads the corner, and [the fluid](the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html) reads the corner as a flow.
 
 ## The Scalar: One Matrix Equation Into Two Real Ones
 

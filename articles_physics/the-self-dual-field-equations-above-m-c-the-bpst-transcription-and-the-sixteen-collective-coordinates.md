@@ -19,7 +19,7 @@ The article's thesis, and it is a negative one with a sharp boundary. The transc
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, fifteen connections, eight massless Weyl fields. **Euclidean signature throughout**, since the configuration is not static; nothing below $M_{\mathrm{VR}}$ appears.
 
-**Position.** Second article of this category: [the action](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) writes the Euclidean sector, this one solves it, and [the gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) asks what it does to a fluid.
+**Position.** Second article of this series: [the action](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) writes the Euclidean sector, this one solves it, and [the gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) asks what it does to a fluid.
 
 ## Self-Duality, and Why It Is Not the Equation of Motion
 

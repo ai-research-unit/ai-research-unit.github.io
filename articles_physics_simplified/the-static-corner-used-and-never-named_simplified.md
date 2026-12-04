@@ -68,7 +68,7 @@ $\rho-3p=2\sum_i m_i^{2}\Xi_i^{2}$ counts masses with a rest frame: $2\mu_\Xi\su
 
 ### 10. Why it belongs to Mean Field and not to Tree Level
 
-The five categories hold five articles each, and the static limit is a boundary condition inside Mean Field, whose trace identity is its product. It inherits that corner's $1/N$ warning, which is what makes it a part of another corner rather than a sixth. Categories do not name their own hypotheses, and that is the bookkeeping reason the corner was never named.
+The five named limits hold five articles each, and the static limit is a boundary condition inside the mean-field limit, whose trace identity is its product. It inherits that corner's $1/N$ warning, which is what makes it a part of another corner rather than a sixth. Limits do not name their own hypotheses, and that is the bookkeeping reason the corner was never named.
 
 ### 11. A corner needs an observable, not a formula
 
