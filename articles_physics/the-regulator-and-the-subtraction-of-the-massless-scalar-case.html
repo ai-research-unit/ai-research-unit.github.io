@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of the Massless-Scalar Case: No Mass Counterterm and the Infrared Regulator — Biquaternion Universe</title>
+  <meta name="description" content="The question. A divergence has to be subtracted and a zero mode has to be regulated. Which divergences does the case have, which counterterms does it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-the-massless-scalar-case-no-mass-counterterm-and-the-infrared-regulator"><strong>The Regulator and the Subtraction of the Massless-Scalar Case: No Mass Counterterm and the Infrared Regulator</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-the-massless-scalar-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> A divergence has to be subtracted and a zero mode has to be regulated. Which divergences does
+the case have, which counterterms does it need, and what plays the role of the mass that keeps the sums finite?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{dimensional regularisation; no mass counterterm at all — }(\beta_{m}\propto m)\text{ and }m=0
+\text{ is a fixed point; the sixteen zero modes are cut off by one common }\epsilon\text{ inside the sum.}\;}
+$$</p>
+<p><strong>The three statements.</strong> The ultraviolet is the parent's: dimensional regularisation, the fifteen connection
+and ghost determinants, the scalar determinant, and the quartic counterterms. The mass counterterm is <em>absent</em>,
+not small: the mass beta functions are proportional to the masses, so at $\mu_{\Xi}=\mu_{s}=0$ the origin is a
+fixed point of the mass running, and no counterterm can be proportional to a mass that is zero. The infrared is
+the case's own problem, and its regulator is a common additive shift applied to the whole supertrace and never
+to a single eigenvalue.</p>
+<p><strong>Why the second point is the sharp one.</strong> In a theory with a mass, a quadratic divergence is subtracted by a
+mass counterterm, and that counterterm is what makes the renormalised mass a free parameter. Here there is no
+mass to renormalise, so there is no counterterm to absorb the quadratic divergence, and the quadratic divergence
+must be <em>absent</em> rather than subtracted. It is absent: the one-loop potential's quadratic divergence is
+proportional to $\sum_{i}n_{i}m_{i}^{2}=\operatorname{STr}M^{2}$, and that supertrace vanishes in a
+gauge-invariant regulator. The check is printed below.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, one loop, in minimal subtraction.</p>
+<p><strong>Position.</strong> The regulator article of <em>Biquaternion Universe Primordial Model Massless-Scalar</em>. It fixes what is
+regulated, what is dropped, and why; it does not compute the potential, which the effective-theory article does.</p>
+<h2 id="the-ultraviolet">The Ultraviolet</h2>
+<p><strong>The scheme.</strong> Dimensional regularisation in $d=4-2\varepsilon$, with the quartics, $g_{4}$ and the Yukawa
+couplings dimensionless in four dimensions and the couplings' dimensions restored by $\mu^{\varepsilon}$. The
+measure of every loop is $\mu^{2\varepsilon}\int d^{d}k/(2\pi)^{d}$.</p>
+<p><strong>What is regulated.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>determinant</th>
+<th>fields</th>
+<th>dropped</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\det(-D^{2}+H)^{-1/2}$</td>
+<td>$16$ real scalars</td>
+<td>nothing</td>
+<td>the case's own sector</td>
+</tr>
+<tr>
+<td>$\det(\Delta_{1})^{-1/2}\det(\Delta_{\mathrm{gh}})$</td>
+<td>$15$ connections, ghosts</td>
+<td>nothing</td>
+<td>$g_{4}\neq0$, the parent's</td>
+</tr>
+<tr>
+<td>$\det(iD\!\!\!/+M)^{+1}$</td>
+<td>$8$ Weyl fields</td>
+<td>nothing</td>
+<td>both Yukawa rows present</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nothing is dropped, and that is the case's statement: with $g_{4}\neq0$ and both Yukawa rows kept, all four
+determinants are present. The one thing the case drops is a <em>term</em>, not a field: the two scalar masses, and with
+them every diagram that needed a scalar mass insertion.</p>
+<p><strong>The quadratic divergence.</strong> For a constant background the one-loop potential's divergent part is</p>
+<p>$$
+V_{1}^{\mathrm{div}}=-\frac{\Gamma(1-d/2)}{(4\pi)^{d/2}}\operatorname{STr}M^{2}
+=-\frac{1}{32\pi^{2}\varepsilon}\operatorname{STr}M^{2}+\text{finite},
+$$</p>
+<p>with
+$\operatorname{STr}M^{2}=\sum_{i}n_{i}m_{i}^{2}=\operatorname{tr}H+3g_{4}^{2}\sum_{a}w_{a}-4\operatorname{tr}M_{F}^{2}$. In a gauge-invariant scheme this supertrace vanishes at a constant background —
+the scalar trace against the gauge and fermion traces — so <strong>no mass counterterm is generated</strong>. In the case
+there is nothing for one to renormalise in any event: $\mu_{\Xi}=\mu_{s}=0$ is exact, and the mass beta functions
+$\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$, $\beta_{\mu_{s}}\propto\mu_{s}$ vanish at the origin.</p>
+<p><strong>The quartic counterterms.</strong> They are the parent's, $\delta\lambda_{1},\dots,\delta\lambda_{4}$, and the case
+does not change them: the quartic rows are the same monomials with the same contractions, so their
+renormalisation is the parent's. What changes is that the quartic counterterms are the <em>only</em> counterterms the
+scalar sector has.</p>
+<p><strong>The vacuum energy.</strong> The case's own: with $\operatorname{STr}M^{4}$ nonzero and direction-dependent, there is a
+field-independent constant that must be subtracted, and its value is a scheme choice. The article states that
+the subtraction is by minimal subtraction of the pole and that the finite constant is not fixed by the case.</p>
+<h2 id="why-zero-stays-zero">Why Zero Stays Zero</h2>
+<p><strong>The general argument.</strong> The mass beta functions in dimensional regularisation are proportional to the masses
+themselves — $\beta_{m^{2}}=\gamma_{m}m^{2}$ — because a massless theory has no scale to convert into a mass.
+Hence $m^{2}=0$ is a fixed point of the renormalisation-group flow, not a tuned value, and it stays zero at every
+scale as long as no background is turned on.</p>
+<p><strong>The case's version.</strong> Here "the masses" are $\mu_{\Xi}$ and $\mu_{s}$, and both are zero by the case's
+definition. The statement is therefore exact rather than approximate: the symmetric phase is a fixed point of the
+mass running, and the sixteen stay massless in the symmetric phase at every scale.</p>
+<p><strong>What the loop does not do at $\Xi=0$.</strong> It does not generate a mass. A mass term at the symmetric point
+would be $\mu^{2}\operatorname{tr}\Xi^{2}$ with a dimension-two coefficient, and the loop has no dimensionful
+quantity to build one from except the subtraction scale: the one-loop potential is
+$\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$, homogeneous of degree four up to the logarithm, with no $\phi^{2}$ term.
+A $\mu^{2}\phi^{2}$ term is what minimal subtraction removes, and it is not a mass of the theory. The absence is
+therefore structural, not a cancellation.</p>
+<p><strong>What the loop does away from $\Xi=0$.</strong> Once a background is present, the effective potential has curvature, and
+that curvature is a mass. It is a mass of the <em>fluctuations about the background</em>, not a counterterm, and it is
+$\phi$-dependent: $m_{i}^{2}=\phi^{2}h_{i}$. The distinction — a mass generated by the vacuum's position versus a
+mass inserted in the action — is the whole content of the phrase "the condensate is the sole origin of the
+scale".</p>
+<h2 id="the-infrared">The Infrared</h2>
+<p><strong>The problem.</strong> Sixteen massless scalars make every loop with a scalar leg divergent at $k\to0$. The free
+propagator is $1/k^{2}$, the integrals are $\int d^{4}k/k^{2}$-like, and there is no mass to cut them off. This is
+not the usual infrared problem of a theory with massless particles: there the external momenta provide the
+cutoff, and here the external momenta are zero when the potential is evaluated at constant background.</p>
+<p><strong>Why it is not fatal.</strong> Because the potential is evaluated at a <em>constant</em> background, and a constant background
+is exactly a mass: at $\Xi=\phi\hat U$ the fluctuations have $m_{i}^{2}=\phi^{2}h_{i}$, so as long as $\phi\neq0$
+and $h_{i}\neq0$ the propagators are massive and the integrals converge. The infrared problem exists only at
+$\phi=0$, i.e. exactly where the potential is being used to decide whether $\phi$ should be zero. The resolution
+is that the one-loop potential is computed at $\phi\neq0$ and continued to $\phi\to0$, where it is finite because
+the $\phi^{4}\ln\phi^{2}$ vanishes faster than it diverges.</p>
+<p><strong>The regulator, specified.</strong> Write the one-loop sum as</p>
+<p>$$
+\mathcal V_{1}(\epsilon)=\frac{1}{64\pi^{2}}\sum_{i}n_{i}\bigl(m_{i}^{2}+\epsilon\bigr)^{2}
+\Bigl(\ln\frac{m_{i}^{2}+\epsilon}{\mu^{2}}-c_{i}\Bigr),
+$$</p>
+<p>with the sum over the sixteen scalars ($n=+1$, $c=\tfrac32$), the connections in three polarisations ($n=+3$,
+$c=\tfrac56$) and the four Dirac eigenvalues ($n=-4$, $c=\tfrac32$), and with $\epsilon&gt;0$ a common additive
+shift.</p>
+<p><strong>Why the shift is a regulator of the sum and not of the terms.</strong> It is applied <em>inside</em> the total, to every
+term with the same $\epsilon$ and the same $n_{i}$, never to a single eigenvalue. Then
+$\partial\mathcal V_{1}/\partial\epsilon$ is a total derivative in $i$, the $\epsilon\to0$ limit of the sum
+exists, and its $\epsilon^{0}$ part is unambiguous. Applied to one eigenvalue it would give a
+$\epsilon^{2}\ln\epsilon$ that depends on which eigenvalue was chosen — a spurious, direction-dependent
+divergence.</p>
+<p><strong>Why the shift preserves gauge invariance.</strong> Because it is applied to the whole gauge-invariant supertrace
+$\operatorname{STr}$, with the Goldstone, ghost and longitudinal pieces entering through the same $\epsilon$. The
+gauge-fixing parameter $\zeta$ is kept in the sum until the $\zeta$-dependent pieces cancel among the three
+contributions, and the cancellation is exhibited rather than asserted: the $\zeta$ dependence of the connection
+determinant is exactly cancelled by that of the ghost and longitudinal determinants, term by term in the
+$\epsilon$-regulated sum, because the combination is the $\zeta$-independent physical spectrum. Where the sum
+runs over modes of different $n_{i}$, the shift is a common additive constant on $m^{2}$: it changes no mass
+difference and no physical threshold.</p>
+<p><strong>The order of limits.</strong> The infrared regulator $\epsilon$ is removed <em>after</em> the potential has been evaluated at
+$\phi\neq0$ and <em>before</em> the $\phi\to0$ limit is taken. Reversing the two gives the divergent $\phi=0$ value,
+which is the wrong object. The article states the order, and every display in the category respects it.</p>
+<h2 id="the-divergences-enumerated">The Divergences, Enumerated</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>divergence</th>
+<th>coefficient</th>
+<th>counterterm</th>
+<th>present in the case?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>vacuum energy</td>
+<td>$\operatorname{STr}M^{4}$</td>
+<td>constant</td>
+<td>yes, subtracted</td>
+</tr>
+<tr>
+<td>mass</td>
+<td>$\operatorname{STr}M^{2}$</td>
+<td>$\delta\mu_{\Xi}$, $\delta\mu_{s}$</td>
+<td><strong>no</strong>: the supertrace vanishes and the masses are zero</td>
+</tr>
+<tr>
+<td>quartic</td>
+<td>$\operatorname{STr}M^{0}$-weighted, the four quartics</td>
+<td>$\delta\lambda_{1},\dots,\delta\lambda_{4}$</td>
+<td>yes, the parent's</td>
+</tr>
+<tr>
+<td>wave function</td>
+<td>$\operatorname{STr}$ of the derivative terms</td>
+<td>$\delta Z_{\Xi}$</td>
+<td>the parent's</td>
+</tr>
+<tr>
+<td>gauge</td>
+<td>the parent's, $b_{0}=34/3$</td>
+<td>the parent's</td>
+<td>yes, unchanged</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The empty row is the article's point.</strong> The mass row is empty, and it is empty for two independent reasons: the
+supertrace vanishes at a constant background, so nothing generates a scalar mass, and the masses are zero, so
+nothing could renormalise one. A reader looking for a $\delta\mu$ in this category will not find one, and should
+not conclude that the article forgot it.</p>
+<h2 id="what-the-regulator-does-not-do">What the Regulator Does Not Do</h2>
+<p>It does not add a counterterm the parent does not have. It does not regulate the infrared with a mass: the
+$\epsilon$ of the sum is not a physical mass and does not appear in any final spectrum. It does not fix the finite
+vacuum energy, which is a scheme choice. It does not choose the subtraction scale: $M_{\mathrm{VR}}$ is inherited
+from the parent as the boundary of the phase, and the generated $v$ is the case's <em>output</em>, not a subtraction
+point.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Four determinants are regulated and none is dropped.</li>
+<li>$\operatorname{STr}M^{2}=0$ at a constant background in a gauge-invariant scheme, so no mass counterterm is
+   generated.</li>
+<li>$\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$ and $\beta_{\mu_{s}}\propto\mu_{s}$, so $\mu_{\Xi}=\mu_{s}=0$ is a fixed
+   point.</li>
+<li>The infrared shift is applied inside the sum with one $\epsilon$ and the same $n_{i}$ for every term.</li>
+<li>The $\zeta$ dependence cancels among the connection, ghost and longitudinal pieces in the regulated sum.</li>
+<li>The $\epsilon\to0$ limit is taken at $\phi\neq0$ and before $\phi\to0$.</li>
+<li>The quartic counterterms are the parent's four, and there are no others in the scalar sector.</li>
+<li>The subtraction scale is $M_{\mathrm{VR}}$; $v$ is not a subtraction point.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The ultraviolet is the parent's: dimensional regularisation, four determinants, the quartic counterterms and
+   the parent's gauge coefficient.</li>
+<li>There is no mass counterterm at all — the supertrace $\operatorname{STr}M^{2}$ vanishes and
+   $\beta_{m}\propto m$ makes the origin a fixed point of the mass running.</li>
+<li>The infrared problem is the sixteen zero modes, regulated by one common additive shift $\epsilon$ applied
+   inside the supertrace and never to a single eigenvalue.</li>
+<li>The shift preserves gauge invariance and the $\zeta$ dependence cancels among the connection, ghost and
+   longitudinal pieces.</li>
+<li>The generated $v$ is the case's output, not a subtraction point; the subtraction scale is
+   $M_{\mathrm{VR}}$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Dimensional regularisation with four determinants, no mass counterterm because there is no mass to renormalise,
+and one common infrared shift inside the supertrace: that is the whole regulator.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varepsilon$</td>
+<td>the dimensional-regularisation parameter, $d=4-2\varepsilon$</td>
+</tr>
+<tr>
+<td>$\epsilon$</td>
+<td>the infrared shift, a common additive constant on $m^{2}$</td>
+</tr>
+<tr>
+<td>$\operatorname{STr}$</td>
+<td>the supertrace, $\sum_{i}(-1)^{2s_{i}}n_{i}(\cdot)$ over all modes</td>
+</tr>
+<tr>
+<td>$\zeta$</td>
+<td>the gauge-fixing parameter, kept until the cancellation is exhibited</td>
+</tr>
+<tr>
+<td>$c_{i}$</td>
+<td>$\tfrac32$ for scalars and fermions, $\tfrac56$ for connections</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-chain-of-the-massless-scalar-case.html">The Chain of the Massless-Scalar Case</a>. The divergences this article regulates.</li>
+<li><a href="the-one-loop-coefficient-of-the-massless-scalar-case.html">The One-Loop Coefficient of the Massless-Scalar Case</a>. What survives the subtraction.</li>
+<li><a href="the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html">The Regulator and the Subtraction: What a Divergence Is and What Removing It Costs</a>. The parent's scheme.</li>
+<li><a href="the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">The Effective Action of the Primordial Model</a>. The 1PI construction.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Thermodynamics of the Massless-Scalar Case: A Radiation-Like Sixteen and No Trace Bath — Biquaternion Universe</title>
+  <meta name="description" content="The question. The fluid article ends with a pressure and no temperature. The thermodynamics article supplies the bath: what are the species, what is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-thermodynamics-of-the-massless-scalar-case-a-radiation-like-sixteen-and-no-trace-bath"><strong>The Thermodynamics of the Massless-Scalar Case: A Radiation-Like Sixteen and No Trace Bath</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-thermodynamics-of-the-massless-scalar-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The fluid article ends with a pressure and no temperature. The thermodynamics article supplies the
+bath: what are the species, what is the count, and what happens to the equation of state when the only bath at tree
+level is sixteen massless scalars?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{one bath at tree level, }g_{*}=30+16+\tfrac78\cdot16=60,\ w=\tfrac13\text{ exactly};\ \text{no gap, no crossover, no Boltzmann-suppressed spectator};\ \text{the one-loop masses are what break the radiation behaviour, and they do it at the scale the loop made.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, the species list is the parent's — thirty connection polarisations, sixteen
+scalars, sixteen fermion states — and the count is $60$ at every temperature above the condensation, against the
+sibling's $60$ above its trace's gap and $59$ below it. The number is the parent's because no field moved:
+$30+16+14=60$. Second, with no mass anywhere at tree level the equation of state is exactly radiation,
+$p=\rho/3$, with no crossover and no suppressed species — the case has a <em>single</em> bath, not two. Third, the
+one-loop masses $h_{i}\phi_{*}^{2}$ and the condensate are what turn the radiation-like phase into a massive one,
+and the transition happens at the generated scale $\phi_{*}$, not at a temperature the action supplies.</p>
+<p><strong>What is sharper here than in the sibling case.</strong> The sibling's thermodynamics was a one-parameter family in
+$m/T$ with $m=2\sqrt{\mu_{s}}$: a definite crossover, at a temperature the action supplied, with a width of one
+e-fold. Here there is no such temperature at tree level: the EOS is $\tfrac13$ exactly, at every $T$ above the
+scale the loop generates, and the crossover is the condensation itself. So the case's thermodynamics is the
+<em>sharpest</em> demonstration that the phase has no scale — it has no crossover to measure until the loop makes one.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, a free-gas treatment with the one-loop masses
+inserted where they matter. The closure and the label potentials are cited from the parent's thermodynamics; no
+temperature is claimed that the action does not supply.</p>
+<p><strong>Position.</strong> The thermodynamics article of <em>Biquaternion Universe Primordial Model Massless-Scalar</em>. It states
+the count, the single bath, the exact radiation EOS, the vacuum energy and the condensation crossover; it hands the
+condensate's numbers to the effective-theory article.</p>
+<h2 id="the-species-list-and-the-count">The Species List and the Count</h2>
+<p><strong>The list.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>species</th>
+<th>states</th>
+<th>statistics</th>
+<th>mass at tree level</th>
+<th>mass at the minimum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen connections</td>
+<td>$30$</td>
+<td>Bose</td>
+<td>$0$</td>
+<td>$0$ at the identity, $g_{4}v$ otherwise</td>
+</tr>
+<tr>
+<td>sixteen scalars</td>
+<td>$16$</td>
+<td>Bose</td>
+<td>$0$</td>
+<td>$\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$</td>
+</tr>
+<tr>
+<td>eight Weyl fields</td>
+<td>$16$</td>
+<td>Fermi</td>
+<td>$0$</td>
+<td>$\phi_{*}(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U_{*})$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count.</strong> With the standard weights,</p>
+<p>$$
+g_{*}=30+16+\tfrac78\times16=30+16+14=60,
+$$</p>
+<p>at every temperature above the condensation. The number is the parent's: no field moved, so no count moved. A menu
+comment that quotes $64$ for this category is an erratum; the arithmetic is $46$ bosonic and $14$ weighted
+fermionic, i.e. $60$.</p>
+<p><strong>Why the count does not distinguish the case from its parent.</strong> $30+16+14$ would be the same if the scalars were
+massive; a heavy species still counts in $g_{*}$ above its mass. What distinguishes the cases is <em>where the count
+stops</em>, and here it never stops at tree level: there is no mass below which a species leaves the bath.</p>
+<p><strong>The comparison with the sibling's count.</strong> The sibling had $30+15+1+14=60$ above the trace's gap and $59$ below
+it, with the trace being one bosonic degree of freedom. This case has $60$ everywhere, and the sixteen are the
+reason: the sibling's fifteen-plus-one has become sixteen, and the one is no longer gapped.</p>
+<h2 id="one-bath-not-two">One Bath, Not Two</h2>
+<p><strong>The tree-level statement.</strong> At $\mu_{\Xi}=\mu_{s}=0$ every scalar has $\omega=\lvert\mathbf k\rvert$, so the
+thermal weight is $e^{-\beta\lvert\mathbf k\rvert}$ for all sixteen. There is no species whose weight differs from
+another's, so there is nothing to equilibrate against anything: the phase is a single bath, and the two-bath
+structure of the sibling — fifteen against the massive trace — is absent.</p>
+<p><strong>What replaces the coupling between baths.</strong> In the sibling the two baths interacted through $\lambda_{3}$ and
+equilibrated slowly, with a rate suppressed by $\lambda_{3}^{2}$ and by a Boltzmann factor. Here there is no such
+suppression, because there is no mass: the sixteen scatter off each other at a rate $\propto\lambda^{2}T$, which is
+the standard radiation-bath rate. So the case's bath equilibrates as fast as a gauge theory's, and the
+one-temperature description is exact in the free-gas limit and corrected only by the couplings.</p>
+<p><strong>Below the condensation.</strong> Once the one-loop potential selects $\phi_{*}\hat U_{*}$, the sixteen acquire masses and
+the single bath becomes a massive bath with sixteen thresholds. That is the <em>other</em> thermodynamic phase, and it is
+reached by condensation rather than by cooling through a pre-existing gap. The article states both phases and the
+event between them.</p>
+<p><strong>The one structural subtlety.</strong> The condensate's formation is not a phase transition in the thermodynamic sense
+unless the potential's curvature at $\phi=0$ is negative; at tree level it is zero, and at one loop it is positive
+(the symmetric point is a local maximum of $V_{\mathrm{eff}}$ when $A&gt;0$). So the transition is a <em>spinodal</em>
+crossing of a radiatively generated barrier-less potential: the order parameter moves continuously, and there is no
+latent heat at leading order. A reader looking for a first-order transition with a critical temperature will not
+find one here, and the article says why.</p>
+<h2 id="the-equation-of-state">The Equation of State</h2>
+<p><strong>The sixteen.</strong> $p=\rho/3$ exactly, with</p>
+<p>$$
+\rho_{16}=\frac{\pi^{2}}{30}\cdot16\,T^{4},\qquad
+p_{16}=\frac{\rho_{16}}{3},\qquad
+s_{16}=\frac{2\pi^{2}}{45}\cdot16\,T^{3},
+$$</p>
+<p>the blackbody formulae with multiplicity sixteen. Trace-free, because a massless scalar's stress is traceless — the
+thermodynamic face of the identity article's vanishing classical trace.</p>
+<p><strong>The whole bath.</strong> Adding the connections and the fermions,</p>
+<p>$$
+\rho=\frac{\pi^{2}}{30}\,g_{*}\,T^{4},\qquad
+p=\frac{\rho}{3},\qquad
+w=\frac13,
+$$</p>
+<p>with $g_{*}=60$. The equation of state is <em>exactly</em> radiation, not asymptotically: there is no mass to expand in and
+no Bessel function to approximate.</p>
+<p><strong>The vacuum energy.</strong> The thermodynamic zero of energy is the one the effective potential supplies:
+$V_{\mathrm{eff}}(\phi_{*})=-\tfrac12A\phi_{*}^{4}$. So the bath sits on a vacuum energy that is negative and
+loop-generated. A thermodynamic treatment that set the vacuum energy to zero by hand would discard the case's own
+scale; the parent's vacuum energy is the tree's, and the case has no tree value.</p>
+<p><strong>What the EOS does not do.</strong> It does not choose the condensate's amplitude. The pressure's dependence on $\phi$ is
+a dependence on a background the thermodynamic state does not fix; the amplitude is the effective potential's, as
+everywhere else in the category.</p>
+<p><strong>The trace identity, thermodynamically.</strong> At tree level $\rho-3p=0$ for the whole bath: the fluid is conformal and
+its stress is traceless, which is the finite-temperature form of $T^{\mu}_{\ \mu}=0$. At one loop
+$\rho-3p\neq0$, by an amount proportional to the beta functions; that is the anomaly's thermodynamic face, and it is
+the same number as the potential's scale dependence.</p>
+<h2 id="the-condensation-crossover">The Condensation Crossover</h2>
+<p><strong>The two phases, written.</strong></p>
+<p>$$
+\text{above: } g_{*}=60,\ w=\tfrac13;\qquad
+\text{below: } g_{*}(T)=\sum_{\text{light}}g_{i}\,f\!\left(\frac{m_{i}}{T}\right),\ w\to0,
+$$</p>
+<p>with $f$ the standard freeze-out function, $f\to1$ for $T\gg m$ and $f\simeq(m/T)^{2}e^{-m/T}$ for $T\ll m$. So the
+case's thermodynamics is a one-parameter family after all — but the parameter is not a mass the action supplies,
+it is $\phi_{*}/T$, and $\phi_{*}$ is the loop's output.</p>
+<p><strong>The crossover's width.</strong> With sixteen masses $m_{i}=\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$ spread over the Hessian's
+spectrum, the crossover is a <em>staircase</em>: sixteen thresholds, spread over the range of $\sqrt{h_{i}}$, each with the
+width of one e-fold. That is the case's own signature, and it is sharper than the sibling's single step: the
+sibling had one threshold and called it a step; the case has sixteen and calls it a staircase whose treads are the
+Hessian's eigenvalues.</p>
+<p><strong>The energy budget.</strong> The condensate's formation releases $|V_{\mathrm{eff}}(\phi_{*})|=\tfrac12A\phi_{*}^{4}$ per
+unit volume, which is of order the bath's energy density at $T\sim\phi_{*}$:</p>
+<p>$$
+\frac{\tfrac12A\phi_{*}^{4}}{\tfrac{\pi^{2}}{30}\cdot60\,\phi_{*}^{4}}=\frac{15A}{\pi^{2}}\approx0.15
+$$</p>
+<p>for $A=0.1$. So the transition is not a small perturbation of the bath: it changes the bath's energy by a fraction
+of order the coupling, which is the statement that the scale and the bath are the same order at the crossover.</p>
+<p><strong>What a reader should not conclude.</strong> That there is a critical temperature to be computed from the action: there is
+none, because the action has no scale. The crossover happens when $T\sim\phi_{*}$, and $\phi_{*}$ is the
+transmutation's output. A thermodynamic treatment that treats $T_{c}$ as an input has imported the scale the case
+exists to generate.</p>
+<p><strong>The number the article will not quote.</strong> $T_{c}$ in GeV. It is $\phi_{*}$, and $\phi_{*}$ is the couplings'.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not re-derive the closure or the label potentials. It does not compute the free energy's higher-order
+corrections, the Debye masses or the daisy resummation, which would be needed for a quantitative transition
+analysis. It does not quote a critical temperature as a number. It does not treat the broken phase's
+gauge-boson bath, which belongs below $M_{\mathrm{VR}}$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$g_{*}=30+16+\tfrac78\cdot16=60$, the same at every temperature above the condensation; a menu comment's $64$ is
+   an erratum.</li>
+<li>All sixteen scalars have $\omega=\lvert\mathbf k\rvert$: a single bath, no inter-bath equilibration.</li>
+<li>$p=\rho/3$ exactly, and $\rho-3p=0$ at tree level — the finite-temperature form of the vanishing trace.</li>
+<li>The vacuum energy is $-\tfrac12A\phi_{*}^{4}$, negative and loop-generated.</li>
+<li>At the minimum there are sixteen thresholds $m_{i}=\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$: a staircase, not a step.</li>
+<li>The condensation changes the bath's energy by a fraction $\approx15A/\pi^{2}$.</li>
+<li>There is no $T_{c}$ from the action; the crossover is at $T\sim\phi_{*}$.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The species list is the parent's and the count is $60$, unchanged from the sibling's high-temperature value,
+   because no field moved.</li>
+<li>With no mass anywhere at tree level the phase is a single bath with $w=\tfrac13$ exactly and $\rho-3p=0$.</li>
+<li>The sibling's Boltzmann-suppressed trace is gone: the sixteen are degenerate and there is nothing to equilibrate
+   against anything.</li>
+<li>The one-loop masses make sixteen thresholds, so the condensation is a staircase at $T\sim\phi_{*}$ rather than a
+   step at a mass the action supplies.</li>
+<li>The vacuum energy is negative and loop-generated, and the article refuses to quote a $T_{c}$ the action does not
+   contain.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One bath of sixty degrees of freedom, exactly radiation-like, with no gap and no crossover until the loop's own
+scale arrives and turns it into a sixteen-tread staircase.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{*}$</td>
+<td>the effective relativistic count, $60$</td>
+</tr>
+<tr>
+<td>$f(x)$</td>
+<td>the single-species freeze-out function</td>
+</tr>
+<tr>
+<td>$\phi_{*}$</td>
+<td>the condensation scale, $v$</td>
+</tr>
+<tr>
+<td>$h_{i}^{\mathrm{eff}}$</td>
+<td>the Hessian eigenvalues at the minimum</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-primordial-fluid-thermodynamics-above-m-c-four-label-pressures-one-trace-and-the-temperature-the-action-does-not-supply.html">The Thermodynamics of the Primordial Fluid Above $M_{\mathrm{VR}}$: Four Label Potentials, One Trace and the Temperature the Action Does Not Supply</a>. The closure.</li>
+<li><a href="the-fluid-equations-of-the-massless-scalar-case.html">The Fluid Equations of the Massless-Scalar Case</a>. The pressure before the bath.</li>
+<li><a href="the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case</a>. $\phi_{*}$ and the masses.</li>
+<li><a href="the-one-loop-coefficient-of-the-massless-scalar-case.html">The One-Loop Coefficient of the Massless-Scalar Case</a>. $A$ and the betas.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

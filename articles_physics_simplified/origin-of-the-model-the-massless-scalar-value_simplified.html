@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origin of the Model: The Massless-Scalar Value (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The massless-scalar case is the primordial density read at. Each coefficient owns its row whole — row and row — so the move deletes two rows and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="origin-of-the-model-the-massless-scalar-value-simplified"><strong>Origin of the Model: The Massless-Scalar Value (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/origin-of-the-model-the-massless-scalar-value.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The massless-scalar case is the primordial density read at $\mu_{\Xi}=\mu_{s}=0$. Each coefficient
+owns its row whole — row $4$ and row $5$ — so the move deletes two rows and touches no other: eleven rows become
+nine, the seven interaction types stay seven because mass terms are not vertex types, the ten phase parameters
+become eight, and the four blocks become three. Every remaining coefficient is dimensionless, so the classical
+action is dilatation-invariant, all sixteen scalars are massless at tree level, and the one-loop potential is the
+only object that can generate a scale.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-deletions-not-a-value">1. Two deletions, not a value</h3>
+<p>The scalar potential is two quadratics and four quartics:</p>
+<p>$$
+V=\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
++\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
++\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
++\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}.
+$$</p>
+<p>$\mu_{\Xi}$ multiplies row $4$ and $\mu_{s}$ row $5$, and neither multiplies anything else, so setting both to
+zero removes exactly those rows. This is not the force-free move: $g_{4}$ sits <em>inside</em> rows $1$, $2$ and $3$
+and owns no row, so there the value empties interiors and the row list stays eleven. Here the coefficients are
+ordinary row coefficients. The deletions are exact, not limits, because above $M_{\mathrm{VR}}$ no observable is
+held fixed while a coefficient moves.</p>
+<h3 id="2-the-four-counts-and-the-ledger">2. The four counts, and the ledger</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>parent</th>
+<th>at $\mu_{\Xi}=\mu_{s}=0$</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>written rows</td>
+<td>$11$</td>
+<td>$9$</td>
+<td>rows $4$, $5$ deleted</td>
+</tr>
+<tr>
+<td>interaction types</td>
+<td>$7$</td>
+<td>$7$</td>
+<td>a mass term is not a vertex type</td>
+</tr>
+<tr>
+<td>phase parameters</td>
+<td>$10=1+2+4+3$</td>
+<td>$8=1+4+3$</td>
+<td>the two masses leave</td>
+</tr>
+<tr>
+<td>constant blocks</td>
+<td>$4$</td>
+<td>$3$</td>
+<td>the scalar-mass block empties</td>
+</tr>
+<tr>
+<td>model ledger</td>
+<td>$15=10+5$</td>
+<td>$13=8+5$</td>
+<td>the five doubling numbers are untouched</td>
+</tr>
+</tbody>
+</table></div>
+<p>The parameter line and the block line are two counts and not one: the parameters fall by two, the groups by
+one. The types stay because the seven types are three- and four-point, and rows $4$–$5$ are two-point.</p>
+<h3 id="3-every-coefficient-left-is-dimensionless">3. Every coefficient left is dimensionless</h3>
+<p>$g_{4}$, $\lambda_{1},\dots,\lambda_{4}$ and the three Yukawa numbers $\lvert y\rvert$, $\lvert y'\rvert$,
+$\arg(y'/y)$ carry no mass dimension. Hence the classical action is invariant under
+$\Xi\mapsto e^{\omega}\Xi$, $\xi\mapsto e^{3\omega/2}\xi$, $A_{\mu}\mapsto e^{\omega}A_{\mu}$,
+$x\mapsto e^{-\omega}x$. This dilatation is accidental: $\mathrm{SU}(4)$ does not supply it, two coefficient
+deletions buy it. The corpus's sentence is exact — the symmetry's breaking is then the whole of the mass story.</p>
+<h3 id="4-sixteen-at-zero-and-no-massive-trace">4. Sixteen at zero, and no massive trace</h3>
+<p>At $\Xi=0$ the Hessian is zero on all sixteen directions,</p>
+<p>$$
+m^{2}=0\quad\text{on the fifteen traceless directions and on the trace},
+$$</p>
+<p>because every surviving term is at least cubic about the origin. There is no $4\mu_{s}$ trace spectator: that
+mode belongs to the massless-traceless case and is here at zero with the rest. The zeros are zero curvature at a
+point, not Goldstones — a Goldstone needs a nonzero vacuum to break something, and $\Xi=0$ is not one.</p>
+<h3 id="5-the-tree-potential-chooses-no-scale-and-generically-no-direction">5. The tree potential chooses no scale and, generically, no direction</h3>
+<p>On $\Xi=\phi\hat U$ the potential is $\phi^{4}f(\hat U)$ with</p>
+<p>$$
+f(\hat U)=\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}
++\lambda_{3}\bigl(\operatorname{tr}\hat U\bigr)^{2}+\lambda_{4}\bigl(\operatorname{tr}\hat U\bigr)^{4},
+$$</p>
+<p>homogeneous of degree four. In the interior of the boundedness cone $f&gt;0$ on the sphere and the only stationary
+point is $\phi=0$; on the boundary $f$ has zeros and a whole ray is stationary. Either way no scale is chosen,
+and the direction is chosen only when $f$ is degenerate.</p>
+<h2 id="the-central-question-in-one-paragraph">The Central Question, in One Paragraph</h2>
+<p>With no quadratic term to set a scale and no tree curvature to choose a direction, what generates $v$, what
+chooses $\hat U$, and what produces the masses? The one-loop effective potential must do all three:</p>
+<p>$$
+V_{\mathrm{eff}}(\phi\hat U)=\phi^{4}\Bigl[f(\hat U)+A(\hat U)\Bigl(\ln\frac{\phi^{2}}{\mu^{2}}+c(\hat U)\Bigr)\Bigr],
+$$</p>
+<p>with $A$ from the scalar Hessian, the massive connections and the fermion determinant. The logarithm is the
+trace anomaly's footprint; it fixes $\phi=v$ by dimensional transmutation, and the $\hat U$-dependence of $f$ and
+$A$ decides which direction wins among $D$, the even split, the identity and the mixed directions. The identity
+is stationary iff $\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}=0$. The value of $A$, the winner and
+the dilaton mass are the effective-theory article's and are not claimed here.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The refusals table, the checks list, the notation table and further reading; the argument that a traceless
+  constraint is a different model; and the discussion of the sign question, which does not arise when both
+  coefficients vanish.</li>
+</ul>
+<p>Kept: both displays of the potential; the two-deletion statement with its contrast to the force-free move; all
+five counts; the dimensionless-coefficient list and the dilatation; the sixteen-zero spectrum with the Goldstone
+refusal; $f(\hat U)$ and the two cases of its positivity; the central question with the one-loop formula, the
+identity condition, and the four candidate directions.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Equations of the Massless-Scalar Case: Sixteen Massless Directions and the Dilaton (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The chart and the fifteen vorticities are inherited whole; all sixteen densities lose their linear term; the radial Euler equation becomes purely…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-equations-of-the-massless-scalar-case-sixteen-massless-directions-and-the-dilaton-simplified"><strong>The Fluid Equations of the Massless-Scalar Case: Sixteen Massless Directions and the Dilaton (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fluid-equations-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The chart and the fifteen vorticities are inherited whole; all sixteen densities lose their linear term;
+the radial Euler equation becomes purely quartic, so the fluid has no stiffness of its own and cannot choose its
+density. The dilaton is the radial coordinate, and its frequency exists only because the loop made one.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-chart-untouched">1. The chart, untouched</h3>
+<p>$$
+\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger},\qquad P=\operatorname{diag}(\rho_{1},\dots,\rho_{4}),
+\qquad U_{\mathrm{frm}}\in\mathrm{SU}(4)/\mathrm{U}(1)^{3},
+$$</p>
+<p>twelve frame parameters, four densities, fifteen vorticities
+$\Omega_{\imath,kl}=[U^{\dagger}D_{\imath}\Xi U]_{kl}/(\rho_{l}-\rho_{k})$. No coefficient appears in any of them,
+so the deletions touch none. Continuity stays an identity because the chart quotients the phases.</p>
+<h3 id="2-every-density-loses-its-linear-term">2. Every density loses its linear term</h3>
+<p>$$
+\omega^{2}=12f(\hat U)\,\phi_{0}^{2}\quad\text{instead of}\quad \mu_{\Xi}+\lambda\rho^{2}.
+$$</p>
+<p>Sixteen flat directions, not fifteen plus a gapped trace: the trace combination has no $4\mu_{s}$ either, because
+$\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$ is cubic. The trace direction is distinguished by
+its coupling, never by its mass. A trajectory released at rest reaches $\phi=0$ in a finite time proportional to
+$1/(\sqrt{f}\phi_{0})$ — the Euler-elastica time, not a decaying exponential.</p>
+<h3 id="3-why-the-condensate-is-not-the-fluids">3. Why the condensate is not the fluid's</h3>
+<p>A fluid that supports itself against collapse has a stiffness, hence a scale. Here $p\propto\rho^{4}$ and vanishes
+with the density, so the fluid cannot choose its density: the amplitude is the loop's. At large amplitude the
+parent's fluid and this one converge, because the mass term is negligible against the quartic.</p>
+<h3 id="4-the-radial-equation">4. The radial equation</h3>
+<p>$$
+\ddot\phi-\phi\operatorname{tr}\dot{\hat U}^{2}+4f(\hat U)\phi^{3}=0 .
+$$</p>
+<p>The middle term is the centrifugal one; the force is cubic with no linear piece, so with the shape at rest the
+equation is $\ddot\phi=-4f\phi^{3}$. The charges
+$\dot\rho_{a}=0$ are untouched, because $\mathrm{SU}(4)$ invariance of the potential is untouched. So the case has
+the parent's conserved charges and a different radial dynamics.</p>
+<h3 id="5-the-one-loop-insertion">5. The one-loop insertion</h3>
+<p>$$
+V_{1}=\phi^{4}\bigl[A\ln(\phi^{2}/\mu^{2})+B\bigr],
+$$</p>
+<p>so the radial force gains $4A\phi^{3}(\ln+1/2)$ — a cubic modification plus a logarithm, not a mass term. About the
+minimum: one dilaton frequency $\sqrt{8A}\,\phi_{*}$ and fifteen shape frequencies $\sqrt{2h_{i}}\,\phi_{*}$. The
+fluid does not acquire a mass parameter; it acquires a preferred amplitude and a curvature about it.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the discussion of the bounded cone's edges, the EOS numbers, and further
+  reading.</li>
+</ul>
+<p>Kept: the inherited chart and vorticities; the sixteen lost linear terms with the frequency formula and the
+elastica time; the stiffness argument; the radial equation with the centrifugal term and the untouched charges; the
+one-loop insertion and the minimum's frequencies.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

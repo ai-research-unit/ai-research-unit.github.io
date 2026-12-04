@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is For in the Massless-Scalar Case: Dimensional Transmutation Without an Input Scale — Biquaternion Universe</title>
+  <meta name="description" content="The question. A coefficient is a number in a computation. What does the case&#x27;s coefficient buy?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-the-massless-scalar-case-dimensional-transmutation-without-an-input-scale"><strong>What the Coefficient Is For in the Massless-Scalar Case: Dimensional Transmutation Without an Input Scale</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/what-the-coefficient-is-for-in-the-massless-scalar-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> A coefficient is a number in a computation. What does the case's coefficient <em>buy</em>?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{two runnings, one scale: }b_{0}=\tfrac{34}{3}\text{ runs }\alpha_{4}\text{ and changes nothing else; the quartics run }A\text{, and }A\text{ converts dimensionless couplings into }\phi_{*};\ \text{there is no input scale to convert.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, the gauge coefficient does what it does in the parent: it makes $\alpha_{4}$ fall,
+it gives nine e-folds of perturbative coupling, and it supplies no mass. Second, the quartic coefficients do what
+no gauge coefficient can: their one-loop sum $A$ appears in the denominator of an exponent, and the exponent turns
+four dimensionless quartics into a dimensionful amplitude. Third, because the case deleted both mass parameters,
+that exponent is the <em>only</em> route from the action to a mass — there is no input scale for the running to be
+measured against, so the transmuted scale is not a ratio but the scale itself.</p>
+<p><strong>What is sharper here than in the sibling case.</strong> The massless-traceless case still had $\mu_{s}$, one dimensionful
+parameter in a spectator. Its transmutation was therefore "the condensate's scale relative to a scale the action
+already had". Here there is nothing: the parent's dimensionful inventory is $\mu_{\Xi}$, $\mu_{s}$ and the
+renormalisation scale $\mu$, and the case sets the first two to zero. The generated $v$ is the only scale in the
+phase, and $\mu$ is a regulator's bookkeeping, not a physical input.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, one loop, leading log. The exponent is quoted
+with $c$ kept; the size is not quoted, because it is the couplings' and the couplings are the parent's.</p>
+<p><strong>Position.</strong> The transmutation article of <em>Biquaternion Universe Primordial Model Massless-Scalar</em>. A connector
+between the coefficient article and the effective-theory article: it says what the arithmetic of the coefficient
+is <em>for</em>, without repeating either computation.</p>
+<h2 id="why-a-scale-must-be-generated">Why a Scale Must Be Generated</h2>
+<p><strong>The classical statement.</strong> The potential is homogeneous of degree four,
+$V_{0}(\kappa\Xi)=\kappa^{4}V_{0}(\Xi)$, and the kinetic term is homogeneous of degree two in the derivative and
+the field together. So the classical action has no dimensionful coupling at all, and a classical solution comes in
+a one-parameter family with a free amplitude: $\phi\hat U$ is a solution for every $\phi$ whenever $\hat U$ is a
+stationary direction.</p>
+<p><strong>The inventory of dimensionful objects.</strong> There are exactly three candidates in the parent: $\mu_{\Xi}$, $\mu_{s}$
+and the renormalisation scale $\mu$. The first two are set to zero by the case's definition; the third is not a
+physical parameter but the point at which the subtracted couplings are quoted. So the case's classical theory has
+<em>no</em> dimensionful parameter at all, and the question "what is the amplitude" has no classical answer even in
+principle.</p>
+<p><strong>The consequence for every derived quantity.</strong> A mass, a condensate, a decay rate with dimensions, a temperature —
+each requires a scale. In the parent the scale could be smuggled in through $\mu_{\Xi}$ or $\mu_{s}$; here it
+cannot, so any dimensionful output is a statement about the loop. That is what makes the case the sharpest
+statement of the mechanism in the corpus, and it is why the effective-theory article, not this one, carries the
+category's central result.</p>
+<p><strong>The one thing the classical theory does have.</strong> A direction, or rather a set of them: the stationary points of
+$f(\hat U)$ on the bounded cone. So the classical theory can answer "which shape" and cannot answer "how big". The
+loop answers both, and the two answers come from the same coefficient.</p>
+<h2 id="dimensional-transmutation">Dimensional Transmutation</h2>
+<p><strong>The mechanism, once.</strong> A dimensionless coupling that runs generates a scale by integrating its beta function:</p>
+<p>$$
+\Lambda=\mu\exp\Bigl(-\int^{g}\frac{dg'}{\beta(g')}\Bigr).
+$$</p>
+<p>The identity behind it is that the running coupling depends on $\mu$ only through $\Lambda/\mu$, so a change of
+$\mu$ can be absorbed into a change of $\Lambda$. Nothing in the argument refers to a mass; the scale appears
+because the theory's only dimensionful bookkeeping object, $\mu$, cannot drop out of a running coupling.</p>
+<p><strong>The case's version.</strong> With the one-loop potential $V_{\mathrm{eff}}=\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$, the
+stationary point is</p>
+<p>$$
+\ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f}{A}-c,
+\qquad
+\phi_{*}^{4}=\mu^{4}\exp\Bigl(-1-2\Bigl(\frac{f}{A}+c\Bigr)\Bigr),
+\qquad
+V_{\mathrm{eff}}(\phi_{*})=-\frac{A}{2}\phi_{*}^{4},
+$$</p>
+<p>with $B=Ac$. The coefficient $A$ plays the rôle $b_{0}$ plays in QCD: it is the denominator of the exponent, and
+it is itself a sum of couplings over $64\pi^{2}$.</p>
+<p><strong>The check.</strong> $\partial_{\phi}V_{\mathrm{eff}}=\phi^{3}[4(f+A\ln)+2A]=0$ gives the displayed logarithm, and the
+second derivative at the point is $8A\phi_{*}^{2}&gt;0$ for $A&gt;0$. So the stationary point is a minimum, its depth is
+$-\tfrac12A\phi_{*}^{4}&lt;0$, and the vacuum has been lowered below the symmetric point by a loop effect — the case's
+version of "the loop generated the vacuum", not "the loop corrected it".</p>
+<p><strong>The exponent's two parts.</strong> $f/A$ is a ratio of a quartic to a coupling-squared, of order $1/\lambda$; $c$ is a
+weighted mean of $\ln k_{i}$, of order the logarithm of a coupling. So the exponent is dominated by $f/A$ and
+carries a logarithmic correction from $c$ — which is why dropping $c$ is a stated approximation and not a
+simplification. The article never writes $e^{-f/A}$ without saying that it has dropped $c$.</p>
+<p><strong>Why the exponent is a fourth power.</strong> $\phi_{*}^{4}$, not $\phi_{*}$, because the potential is quartic: the
+one-loop logarithm's coefficient carries dimensions of $\phi^{4}$, and the stationary condition is homogeneous of
+degree four. A reader who quotes $\phi_{*}\propto\mu e^{-f/(4A)}$ has taken a fourth root of the displayed formula
+and must remember the $-1$ and the $-2c$ in the exponent.</p>
+<h2 id="the-running-face">The Running Face</h2>
+<p><strong>The gauge running.</strong> With $b_{0}=\tfrac{34}{3}$ and $\alpha_{4}(M_{\mathrm{VR}})=0.058$,</p>
+<p>$$
+\frac{1}{\alpha_{4}(\mu)}=\frac{1}{0.058}+\frac{34/3}{2\pi}\ln\frac{\mu}{M_{\mathrm{VR}}},
+$$</p>
+<p>which gives $\alpha_{4}=0.0135$ at $M_{P}$ and nine e-folds of perturbative coupling between $M_{\mathrm{VR}}$ and
+the Planck scale. The number is the parent's and the case changes nothing in it: no representation moved, so the
+coefficient did not.</p>
+<p><strong>The quartic running.</strong> The four $\beta_{\lambda_{i}}$ are the parent's, and their one-loop form is a sum of
+squares of quartics and Yukawas minus the gauge contribution. Their sum at a direction is what $A(\hat U)$
+measures, so the running of the quartics and the coefficient of the potential are the same object read at fixed
+$\phi$ and at fixed $\mu$.</p>
+<p><strong>The two faces of one logarithm.</strong> $\ln(\phi^{2}/\mu^{2})$ is read two ways: at fixed $\phi$ as $\mu$ varies, it
+is the running that makes the coupling a function of scale; at fixed $\mu$ as $\phi$ varies, it is the potential
+that makes the amplitude a function of coupling. The case's central sentence is that these are one logarithm, and
+therefore that the running and the vacuum are one computation.</p>
+<p><strong>What the running does not do.</strong> It does not choose the direction: $b_{0}$ is a number and the direction is
+$\hat U$'s. It does not fix the amplitude either, in the sense of giving a number: it gives the amplitude as an
+exponential of the couplings, and the couplings are inputs. The case predicts a <em>relation</em>, not a value.</p>
+<h2 id="the-size-of-the-effect">The Size of the Effect</h2>
+<p><strong>The exponent's order of magnitude.</strong> With $A$ of order $10^{-2}$ and $f$ of order $10^{-1}$ to $1$, $f/A$ is of
+order $10$ to $10^{2}$, so $\phi_{*}/\mu$ is between $e^{-3}$ and $e^{-25}$. The hierarchy is large for small
+quartics and modest for larger ones, and the case quotes no number because the number is the couplings'.</p>
+<p><strong>The comparison with QCD.</strong> QCD's $\Lambda=\mu\exp(-8\pi^{2}/b_{0}g^{2})$ is an exponential in $1/\alpha$; this
+case's is an exponential in $f/A$, a ratio of two order-one couplings times $64\pi^{2}$. The mechanisms are the
+same — a running dimensionless coupling traded for a scale — and the exponents are of different kinds: one is
+driven by a gauge coupling's smallness, the other by a quartic's ratio to its own square.</p>
+<p><strong>The comparison with the Standard Model.</strong> The Standard Model's electroweak scale is an input: the Higgs mass
+parameter is put in and the vacuum expectation value follows. Here nothing is put in, so the comparison is not
+"the same number, differently derived" but "a number where the Standard Model has a parameter". A reader looking
+for a prediction of $v$ in GeV will not find one, and should not: the case predicts the <em>form</em> of $v$ in terms of
+the quartics.</p>
+<p><strong>What a reader should not conclude.</strong> That the hierarchy is natural, or that it is a solution of the hierarchy
+problem. It is a consequence of scale invariance plus the loop, and its size is an input. The neighbouring-objects
+article refuses that name explicitly, and this article does not use it.</p>
+<h2 id="dimensional-transmutation-step-by-step">Dimensional Transmutation, Step by Step</h2>
+<p><strong>Step one: the classical flatness.</strong> $V_{0}$ is homogeneous of degree four, so $\phi=0$ is stationary for every
+$\hat U$ and every amplitude is degenerate. There is no classical scale.</p>
+<p><strong>Step two: the loop's logarithm.</strong> The one-loop potential adds $\phi^{4}A\ln(\phi^{2}/\mu^{2})$, which breaks the
+degeneracy in $\phi$: the logarithm is not homogeneous, because $\mu$ is in it.</p>
+<p><strong>Step three: the stationary point.</strong> $\partial_{\phi}V_{\mathrm{eff}}=0$ gives
+$\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$. The amplitude is now fixed <em>relative to $\mu$</em>, i.e. the classical
+degeneracy is broken by the regulator's scale.</p>
+<p><strong>Step four: the trade.</strong> The dependence on $\mu$ is unphysical, so it must cancel against the $\mu$ dependence of
+the couplings. That cancellation is the renormalisation-group invariance of $\phi_{*}$, and it is what makes
+$\phi_{*}$ a physical scale rather than a bookkeeping artefact.</p>
+<p><strong>Step five: the direction.</strong> At fixed $\phi_{*}$ the depth is $-\tfrac{A}{2}\phi_{*}^{4}$, so the direction is
+chosen by maximising $A\phi_{*}^{4}$, i.e. by the rule of the effective-theory article. The scale and the shape are
+chosen by the same coefficient at the same order, which is why the case cannot separate them.</p>
+<p><strong>Step six: the spectrum.</strong> Every mass is a curvature of $V_{\mathrm{eff}}$ at $\phi_{*}\hat U_{*}$: gauge
+$g_{4}\phi_{*}$, fermion $\phi_{*}(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U_{*})$, scalar
+$\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$. So every mass in the phase is a multiple of the one transmuted scale, and
+the ratios are the coefficients'.</p>
+<p><strong>The summary of the six steps.</strong> No input scale; a logarithm; a stationary point; a trade of $\mu$ for the
+couplings; a direction rule; and a spectrum proportional to the result. The case's whole mass story is these six
+steps, and the only step that is a computation rather than a statement is the third, which is why the
+effective-theory article is the category's centre.</p>
+<h2 id="the-two-things-the-coefficient-is-not">The Two Things the Coefficient Is Not</h2>
+<p><strong>It is not a mass.</strong> $A$ has dimensions of a coupling squared; a mass is $\sqrt{h}\phi_{*}$. The distinction
+matters because $A$ appears in the exponent that produces the mass, and a reader who treats $A$ as a mass term
+will mis-scale every formula by $16\pi^{2}$.</p>
+<p><strong>It is not a prediction.</strong> $A$ is a function of the couplings and of the direction; a prediction would be a number.
+The case predicts the <em>structure</em> — that the scale is exponential in $f/A$, that the direction minimises
+$f/A+c-\ln A$, that every mass is a curvature times that scale — and leaves the numbers to the parent's couplings.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not compute $A$, $c$, or the direction; those are the coefficient and effective-theory articles'. It does
+not perform the two-loop resummation of the exponent. It does not quote a value of $v$ and does not claim to solve
+the hierarchy problem. It does not use the broken-phase $v^{2}=\mu_{\Xi}/(14\lambda_{1}+24\lambda_{2})$, which needs
+a $\mu_{\Xi}$ this case does not have.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Three dimensionful candidates in the parent — $\mu_{\Xi}$, $\mu_{s}$, $\mu$ — and the case sets the first two to
+   zero.</li>
+<li>$V_{0}$ is homogeneous of degree four; $\phi\hat U$ is a solution for every $\phi$ when $\hat U$ is stationary.</li>
+<li>$\partial_{\phi}V_{\mathrm{eff}}=0$ gives $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$, and the second derivative
+   is $8A\phi_{*}^{2}&gt;0$ for $A&gt;0$.</li>
+<li>$\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$; a reader who quotes $e^{-f/(4A)}$ has dropped the $-1$ and the $-2c$.</li>
+<li>$b_{0}=\tfrac{34}{3}$ is the parent's and the quartic betas are the parent's.</li>
+<li>Every mass in the phase is a curvature of $V_{\mathrm{eff}}$ times $\phi_{*}$.</li>
+<li>$A$ is not a mass and not a prediction.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The case has no dimensionful parameter: $\mu_{\Xi}=\mu_{s}=0$ and $\mu$ is a regulator's bookkeeping, so every
+   scale must come from the loop.</li>
+<li>The quartic coefficient $A$ is the denominator of the transmutation exponent,
+   $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$, and $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$.</li>
+<li>The stationary point is a minimum with depth $-\tfrac12A\phi_{*}^{4}$ when $A&gt;0$, so the loop generated the
+   vacuum rather than corrected it.</li>
+<li>The gauge running $b_{0}=\tfrac{34}{3}$ is the parent's and buys nine e-folds; the quartic running buys the
+   scale, and the two runnings are one logarithm read two ways.</li>
+<li>$A$ is not a mass and not a prediction: the case predicts the form of $v$ in terms of the quartics, and every
+   mass is a curvature of $V_{\mathrm{eff}}$ times that $v$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>With no input scale at all, the quartic coefficient is the denominator of the exponent that makes one, and every
+mass in the phase is a curvature of the one-loop potential times the scale so made.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$A(\hat U)$</td>
+<td>the one-loop coefficient, $(\operatorname{tr}H^{2}+3g_{4}^{4}\sum w^{2}-4\sum m_{F}^{4})/64\pi^{2}$</td>
+</tr>
+<tr>
+<td>$c(\hat U)$</td>
+<td>$B/A$, the weighted mean of $\ln k_{i}$</td>
+</tr>
+<tr>
+<td>$\phi_{*}$</td>
+<td>the generated amplitude, $v$</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the renormalisation scale, not a physical input</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-coefficient-of-the-massless-scalar-case.html">The One-Loop Coefficient of the Massless-Scalar Case</a>. The arithmetic of $A$ and the inherited $\tfrac{34}{3}$.</li>
+<li><a href="the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case</a>. The direction rule and the spectrum.</li>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling: $b_{0}=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_{4}$ Falling to $0.0135$</a>. The gauge running.</li>
+<li><a href="no-confinement-above-m-c.html">No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling</a>. What the running buys.</li>
+<li><a href="the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form.html">The Effective Potential and the Coleman–Weinberg Mechanism in Biquaternionic Form</a>. The mechanism in the corpus's language.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origin of the Model: The Massless-Scalar Value — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent&#x27;s scalar potential carries two quadratic coefficients, on the fifteen traceless directions and on the trace. What is the model…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="origin-of-the-model-the-massless-scalar-value"><strong>Origin of the Model: The Massless-Scalar Value</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/origin-of-the-model-the-massless-scalar-value_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent's scalar potential carries two quadratic coefficients, $\mu_{\Xi}$ on the fifteen
+traceless directions and $\mu_{s}$ on the trace. What is the model that remains when both are set to zero and
+every interaction is left intact?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the same eleven rows with rows }4\text{ and }5\text{ deleted: }9\text{ rows},\ 7\text{ types},\ 8\text{ constants},\ 3\text{ blocks},\ \text{and sixteen scalars at zero mass.}\;}
+$$</p>
+<p><strong>The name, once.</strong> The shelf is called <em>Massless-Scalar</em>; the prose calls the same object <em>the massless-scalar
+case</em>. There is one object and two spellings — a capitalised name for the menu and a lower-case description for
+a sentence — and no third thing behind them.</p>
+<p><strong>Two statements, and the article keeps them apart.</strong> The first is a count. Each quadratic coefficient owns
+its row whole: $\mu_{\Xi}$ multiplies row $4$ and $\mu_{s}$ multiplies row $5$, so setting both to zero deletes
+exactly those two rows and touches no other, in the same way that $y'=0$ deletes row $11$ in the Yukawa branch.
+The second is a consequence that goes beyond a count. Rows $4$ and $5$ are the only terms in the display that
+carry a dimensionful parameter, so with both gone every coefficient that remains is dimensionless: the gauge
+coupling, the four quartics and the three Yukawa numbers. The classical action acquires a symmetry the group
+does not supply — the dilatation — and the tree potential becomes homogeneous of degree four in the field. What
+follows is that the classical potential cannot choose a scale, and the one-loop potential is the only object in
+the category that can.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$ only: the group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, and no gauge
+direction carries a mass. The directions $D$ and $E$ used below are reference directions in the scalar's field
+space, not vacuum expectation values.</p>
+<p><strong>Position.</strong> The first article of <em>Biquaternion Universe Primordial Model Massless-Scalar</em>. It cites the
+parent's display and adds one thing: the reading of that display at $\mu_{\Xi}=\mu_{s}=0$, with the counts that
+follow, the symmetry the deletions buy, and the question the other nineteen articles answer.</p>
+<h2 id="the-display-and-the-two-rows-that-carry-the-masses">The Display and the Two Rows That Carry the Masses</h2>
+<p>The density above $M_{\mathrm{VR}}$ has eleven written rows in five blocks, plus a gauge-fixing row and its
+ghost pair outside the eleven. The scalar potential is rows $4$–$9$: two quadratics and four quartics,</p>
+<p>$$
+V=\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
++\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
++\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
++\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4},
+$$</p>
+<p>with $\Xi$ the Hermitian $4\times4$ matrix, sixteen real components, and no condition on it. The blocks sit
+where the rows are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>rows</th>
+<th>constants</th>
+<th>at $\mu_{\Xi}=\mu_{s}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge kinetic</td>
+<td>$1$</td>
+<td>$g_{4}$</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>fermion kinetic</td>
+<td>$2$</td>
+<td>$g_{4}$</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>scalar kinetic</td>
+<td>$3$</td>
+<td>$g_{4}$</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>scalar potential</td>
+<td>$4$–$9$</td>
+<td>$\mu_{\Xi}$, $\mu_{s}$, $\lambda_{1},\dots,\lambda_{4}$</td>
+<td>rows $4$, $5$ deleted</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>$10$, $11$</td>
+<td>$y$, $y'$</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>topological</td>
+<td>no row</td>
+<td>$\theta_{4}$</td>
+<td>unchanged</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why these rows and not pieces of them.</strong> $\mu_{\Xi}$ is the coefficient of one monomial and of no other row;
+$\mu_{s}$ likewise. The coupling $g_{4}$ is the exception among the parent's constants: it sits inside rows
+$1$, $2$ and $3$ and is no row's coefficient, which is why the force-free case empties interiors and leaves the
+row list at eleven. The two quadratic coefficients are the ordinary kind: one row, one coefficient. Setting
+them to zero does not empty an interior. It removes the rows.</p>
+<p><strong>Why the rows matter more than their size.</strong> Every term that survives is a quartic or a kinetic term, and in
+four dimensions those are scale invariant. A quadratic carries mass dimension two, and it is the only kind of
+term that does not: along $\Xi=\chi_{a}t_{a}$ with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ the
+traceless quadratic is a mass for all fifteen at one number, and the trace quadratic is a mass for the sixteenth.
+Deleting both is therefore not a small perturbation of the parent's scalar sector. It removes every scale the
+scalar sector had.</p>
+<p><strong>The sign question does not arise.</strong> Whether $\mu_{\Xi}$ and $\mu_{s}$ are positive or negative decides whether
+$\Xi=0$ is a minimum of the parent's potential — the broken vacuum needs one sign and the symmetric phase the
+other. With both coefficients zero there is no sign to choose: the question is answered by the vanishing, not
+postponed by it.</p>
+<h2 id="two-deletions-not-a-value">Two Deletions, Not a Value</h2>
+<p><strong>The move is exact.</strong> A truncation deletes rows and owes an error bar, because it discards terms that the full
+theory would have supplied. This deletion discards nothing that the case claims: the case <em>is</em> the model
+without the two quadratics. The remainder is zero, and the case owes no error bar.</p>
+<p><strong>The objection, and the answer.</strong> A reader may object that setting a coefficient to zero is a limit, and that a
+limit keeps a leading term. The answer is that above $M_{\mathrm{VR}}$ no observable is held fixed while the
+coefficients move: the scalar masses are the coefficients themselves, not functions of them, so there is no
+quantity with a finite limit to expand about. The result of taking the limit and the result of imposing the
+vanishing are the same model, and the article takes the model.</p>
+<p><strong>Not a constraint.</strong> The case does not impose $\operatorname{tr}\Xi=0$ and does not restrict the trace
+direction. Both the fifteen traceless directions and the trace remain in the field, both are dynamical, and both
+are massless at tree level. A traceless constraint would be a different model, and the article that separates
+the two is the neighbouring-objects article.</p>
+<h2 id="the-four-counts">The Four Counts</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>parent</th>
+<th>at $\mu_{\Xi}=\mu_{s}=0$</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>written rows</td>
+<td>$11$</td>
+<td>$9$</td>
+<td>rows $4$ and $5$ deleted</td>
+</tr>
+<tr>
+<td>interaction types</td>
+<td>$7$</td>
+<td>$7$</td>
+<td>a mass term is not a vertex type</td>
+</tr>
+<tr>
+<td>phase parameters</td>
+<td>$10=1+2+4+3$</td>
+<td>$8=1+4+3$</td>
+<td>both masses leave, nothing else does</td>
+</tr>
+<tr>
+<td>constant blocks</td>
+<td>$4$</td>
+<td>$3$</td>
+<td>the scalar-mass block empties</td>
+</tr>
+<tr>
+<td>model ledger</td>
+<td>$15=10+5$</td>
+<td>$13=8+5$</td>
+<td>the five doubling numbers are untouched</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The types stay.</strong> The seven types are the three- and four-point vertices: $AAA$, $AAAA$, $\bar\xi A\xi$,
+$A\Xi\Xi$, $AA\Xi\Xi$, and the two Yukawa structures. Rows $4$ and $5$ are two-point terms, so removing them
+removes no vertex type. A count that expected the types to fall would have counted a propagator as a vertex.</p>
+<p><strong>The parameters and the blocks are two counts.</strong> $10=1+2+4+3$ is the parameter decomposition: one gauge, two
+scalar masses, four quartics, three Yukawa numbers. $4$ is the number of groups those parameters sit in. The
+case prints both and never lets one stand for the other: the parameter count falls by two and the block count by
+one, and neither sentence implies the other.</p>
+<p><strong>The ledger is a separate line.</strong> The fifteen is ten phase parameters plus five that the doubling below
+$M_{\mathrm{VR}}$ writes. The five belong to the fermion pair, not to the scalar potential, so deleting two
+scalar masses removes two phase numbers and no doubling number: $15-2=13=8+5$. This is the one place where the
+case's count differs from its sibling's: $\mu_{\Xi}=0$ alone leaves $14=9+5$, and the second deletion takes one
+more.</p>
+<p><strong>The three Yukawa numbers.</strong> They are $\lvert y\rvert$, $\lvert y'\rvert$ and $\arg(y'/y)$ — the two complex
+rows carry four real numbers, one axial rotation removes one, and the physical count is three. None of them is a
+mass, so none is touched. A reader who counts "two Yukawa rows, two numbers" has counted rows and not
+parameters, which is the mistake the block column exists to prevent.</p>
+<h2 id="the-algebra-is-untouched">The Algebra Is Untouched</h2>
+<p>The full $\mathrm{SU}(4)$ survives; the case does not set $g_{4}=0$. The eighty nonzero brackets, the $AAA$ and
+$AAAA$ structures, the $\bar\xi A\xi$ vertex, the $A\Xi\Xi$ and $AA\Xi\Xi$ structures, the fifteen ghosts and
+the gauge-anomaly cancellation are the parent's, character for character. The case is not a de-gauging and not
+a free layer: every interaction the parent writes is still written, and the deletions touch two propagators.</p>
+<p>What the algebra does <em>not</em> supply is the dilatation. $\mathrm{SU}(4)$ has no scale symmetry; the invariance of
+the quartic action under $\Xi\mapsto e^{\omega}\Xi$, $\xi\mapsto e^{3\omega/2}\xi$,
+$A_{\mu}\mapsto e^{\omega}A_{\mu}$, $x\mapsto e^{-\omega}x$ is a property of the coefficient choice and not of the group. It is
+an accidental symmetry of the truncation, and the corpus's word for it is exact: two coefficient deletions buy a
+symmetry the group does not supply.</p>
+<h2 id="the-spectrum-sixteen-at-zero">The Spectrum: Sixteen at Zero</h2>
+<p>At $\Xi=0$ the scalar Hessian is zero on all sixteen directions, because every term left in $V$ is at least
+cubic in the field about that point. The tree spectrum is therefore</p>
+<p>$$
+m^{2}=0\quad\text{on the fifteen traceless directions and on the trace},
+$$</p>
+<p>sixteen massless scalars, with the fifteen connections and the eight Weyl fields the parent's. There is no
+massive trace: the mode that the massless-traceless case leaves at $4\mu_{s}$ is here at zero with the rest.</p>
+<p><strong>Flat directions, not Goldstones.</strong> The sixteen zeros are zero curvature at one point, not a valley of vacua
+and not a set of would-be Goldstones. A Goldstone is a flat direction of a potential that has been minimised at
+a nonzero field, and its count is the dimension of a broken coset. Here the potential has no nonzero minimum to
+break anything: the zeros are the statement that the quartic vanishes faster than quadratic at the origin. The
+word is refused for the reason the corpus refuses it everywhere — a symmetry broken at $\Xi=0$ would have to be
+broken by the vacuum, and $\Xi=0$ is not a vacuum that breaks $\mathrm{SU}(4)$.</p>
+<p><strong>The origin is the classical minimum.</strong> For quartics in the interior of the boundedness cone the form
+$f(\hat U)=\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}+\lambda_{3}(\operatorname{tr}\hat U)^{2}+\lambda_{4}(\operatorname{tr}\hat U)^{4}$
+is strictly positive on the unit sphere, so $V=\phi^{4}f(\hat U)$
+has its only stationary point at $\phi=0$. On the boundary of the cone $f$ has zeros, and a whole ray
+$\phi\hat U$ is stationary — a degenerate classical family and not a chosen direction. Which of the two
+situations the couplings sit in is the shape question of the action article; either way the scale is not chosen.</p>
+<h2 id="the-symmetry-the-deletions-buy">The Symmetry the Deletions Buy</h2>
+<p><strong>The dilatation.</strong> With every coefficient dimensionless the classical action is invariant under</p>
+<p>$$
+\Xi(x)\mapsto e^{\omega}\Xi(e^{\omega}x),\qquad
+\xi(x)\mapsto e^{3\omega/2}\xi(e^{\omega}x),\qquad
+A_{\mu}(x)\mapsto e^{\omega}A_{\mu}(e^{\omega}x),
+$$</p>
+<p>and the associated current is the improved stress tensor's first moment. The invariance is exact at the
+classical level and it is not a symmetry of the group.</p>
+<p><strong>The anomaly.</strong> At one loop the dilatation is anomalous: the trace of the stress tensor is proportional to the
+beta functions, and the coefficient of $\phi^{4}\ln(\phi^{2}/\mu^{2})$ in the effective potential is the same
+number read on a background. This is the mechanism the category exists to use. The anomaly does not break the
+symmetry of the classical action; it makes the quantum theory's scale dependence explicit, and that explicit
+dependence is what allows a scale to be generated from dimensionless input.</p>
+<p><strong>The breaking.</strong> If the one-loop potential has a minimum at $\phi=v\neq0$, the condensate breaks the
+dilatation spontaneously and every mass in the phase is proportional to $v$. The statement has three parts and
+the article keeps them in order: a classical symmetry, an anomaly that makes it explicit, and a spontaneous
+breaking that gives the masses a common origin. The third is conditional on the first two and on the existence
+of the minimum; it is not assumed.</p>
+<p><strong>What the symmetry is not.</strong> It is not the full conformal group. The corpus's conformal-field-theory-by-title
+is a different object, and the case does not claim it: no special conformal current is constructed, no
+state-operator map is used, and the improvement of the stress tensor is the ordinary one for a scalar in four
+dimensions. The single current the category uses is the dilatation current.</p>
+<h2 id="the-central-question">The Central Question</h2>
+<p>The tree potential on the full sixteen is the four quartics. For generic couplings in the interior of the cone
+it has no nonzero minimum and chooses no direction: the only stationary point is $\Xi=0$, and at that point no
+direction is distinguished. The category's central question follows:</p>
+<blockquote>
+<p>With no quadratic term to set a scale and no tree-level curvature to choose a direction, what generates $v$,
+what chooses the direction $\hat U$ of the condensate, and what produces the masses?</p>
+</blockquote>
+<p>The answer the other nineteen articles develop has one object at its centre: the one-loop effective potential
+on the full sixteen. At a background $\Xi=\phi\hat U$ it has the leading form</p>
+<p>$$
+V_{\mathrm{eff}}(\phi\hat U)=\phi^{4}\Bigl[f(\hat U)+A(\hat U)\Bigl(\ln\frac{\phi^{2}}{\mu^{2}}+c(\hat U)\Bigr)\Bigr],
+$$</p>
+<p>with $f$ the quartic shape and $A$ the coefficient assembled from the scalar Hessian, the massive connections
+and the fermion determinant. The logarithm is the anomaly's footprint, and it is what makes a nonzero $\phi$
+possible: the competition between $f$ and $A\ln\phi^{2}$ fixes $\phi=v$ by dimensional transmutation, and the
+$\hat U$-dependence of $f$ and $A$ decides which direction wins. The candidates are $D$, the even split, the
+identity and the mixed trace–traceless directions, and the identity is stationary only when
+$\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}=0$.</p>
+<p><strong>What the article does not claim.</strong> It does not compute $A$, does not choose the winner and does not assert a
+dilaton mass. Those are the effective-theory article's, and the plan's own estimate of the dilaton mass is not a
+result. What this article fixes is the question, and the reason it is the only question the category has.</p>
+<h2 id="what-the-category-is-not">What the Category Is Not</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>neighbour</th>
+<th>its coefficients</th>
+<th>why it is not this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>massless-traceless</td>
+<td>$\mu_{\Xi}=0$, $\mu_{s}\neq0$</td>
+<td>keeps a massive trace spectator at $4\mu_{s}$</td>
+</tr>
+<tr>
+<td>degenerate-scalar</td>
+<td>$\mu_{\Xi}\neq0$, $\mu_{s}=0$</td>
+<td>sixteen at one mass $\mu_{\Xi}$, and a broken phase to match</td>
+</tr>
+<tr>
+<td>no-potential</td>
+<td>rows $4$–$9$ gone</td>
+<td>deletes the quartics as well, so nothing stabilises the sixteen</td>
+</tr>
+<tr>
+<td>no-self-coupling</td>
+<td>$\lambda_{1}=\dots=\lambda_{4}=0$</td>
+<td>keeps the masses and removes the interaction</td>
+</tr>
+<tr>
+<td>traceless-Yukawa</td>
+<td>$y'=0$</td>
+<td>a Yukawa deletion, not a scalar-mass one</td>
+</tr>
+<tr>
+<td>force-free</td>
+<td>$g_{4}=0$</td>
+<td>empties the gauge interiors and keeps both masses</td>
+</tr>
+<tr>
+<td>the broken vacuum</td>
+<td>$\mu_{\Xi}&lt;0$</td>
+<td>takes the vacuum and computes below $M_{\mathrm{VR}}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table is a shape, not a proof; the neighbouring-objects article gives each line its article and its
+one-sentence distinction.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$\mu_{\Xi}$ and $\mu_{s}$ each multiply one row and no other, so the two deletions remove exactly rows $4$ and
+   $5$, leaving a gap at $4$–$5$ and nine written rows.</li>
+<li>The interaction types stay at $7$: two-point terms are not vertex types.</li>
+<li>The phase parameters are $10=1+2+4+3\to8=1+4+3$; the two deleted numbers are the two masses.</li>
+<li>The blocks go $4\to3$; the ledger is $13=8+5$, with the five doubling numbers untouched.</li>
+<li>The tree Hessian is zero on all sixteen directions at $\Xi=0$; there is no massive trace.</li>
+<li>On $\Xi=\phi\hat U$ the tree potential is $\phi^{4}f(\hat U)$, homogeneous of degree four, with no
+   dimensionful parameter anywhere.</li>
+<li>Every remaining coefficient is dimensionless: $g_{4}$, $\lambda_{1},\dots,\lambda_{4}$, and the three Yukawa
+   numbers $\lvert y\rvert$, $\lvert y'\rvert$, $\arg(y'/y)$.</li>
+<li>The algebra, the ghosts, the anomaly and $\theta_{4}$ are unchanged; no representation and no multiplicity
+   moved.</li>
+<li>The identity direction is stationary iff $\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}=0$; the
+   condition is the four-quartic generalisation of the two-quartic one and is stated, not assumed.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The massless-scalar case is the primordial display read at $\mu_{\Xi}=\mu_{s}=0$: two owned coefficients
+   deleted, and every interaction kept.</li>
+<li>Nine rows remain, seven types, eight phase parameters and three blocks, with a ledger of $13=8+5$.</li>
+<li>All sixteen scalars are massless at tree level, and the sixteen zeros are zero curvature at one point, not
+   Goldstones and not a valley.</li>
+<li>Every surviving coefficient is dimensionless, so the classical action is dilatation-invariant — a symmetry
+   the deletions buy and the group does not supply.</li>
+<li>At one loop the dilatation is anomalous, and that anomaly is the only object in the category that can
+   generate a scale, choose a direction and produce the masses.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Two coefficient deletions leave a scale-invariant classical theory whose sixteen scalars are massless, so the
+one-loop potential must do everything: generate $v$ by dimensional transmutation, choose $\hat U$, and give
+every mass its common origin.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>the vacuum-restructuring scale; everything here is above it</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>the traceless and trace quadratic coefficients; the case sets both to zero</td>
+</tr>
+<tr>
+<td>$\lambda_{1},\dots,\lambda_{4}$</td>
+<td>the four quartic coefficients, rows $6$–$9$</td>
+</tr>
+<tr>
+<td>$y$, $y'$</td>
+<td>the two complex Yukawa rows; three physical numbers</td>
+</tr>
+<tr>
+<td>$\Xi$</td>
+<td>the Hermitian $4\times4$ scalar, sixteen real components</td>
+</tr>
+<tr>
+<td>$D$, $E$</td>
+<td>$\operatorname{diag}(-3,1,1,1)/\sqrt{12}$ and $\operatorname{diag}(1,1,-1,-1)/2$, both with $\operatorname{tr}\hat U^{2}=1$</td>
+</tr>
+<tr>
+<td>$\hat U$</td>
+<td>a direction on the unit sphere of the scalar space, $\operatorname{tr}\hat U^{2}=1$</td>
+</tr>
+<tr>
+<td>$f(\hat U)$</td>
+<td>$\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}+\lambda_{3}(\operatorname{tr}\hat U)^{2}+\lambda_{4}(\operatorname{tr}\hat U)^{4}$</td>
+</tr>
+<tr>
+<td>$A(\hat U)$</td>
+<td>the one-loop coefficient of $\phi^{4}\ln(\phi^{2}/\mu^{2})$</td>
+</tr>
+<tr>
+<td>$\phi$</td>
+<td>the radial coordinate, $\Xi=\phi\hat U$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-this-article-does-not-do">What This Article Does Not Do</h2>
+<p>It does not derive the counts; the fields article does that row by row. It does not write the action; the
+density article does. It does not compute the tree spectrum beyond the origin; the solutions article does. It
+does not compute $A$, choose the direction or estimate a dilaton mass; the effective-theory article does, and
+the plan's estimate is not quoted as a result. It does not take the vacuum and does not compute below
+$M_{\mathrm{VR}}$.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-fields-and-admissible-terms-of-the-massless-scalar-case.html">The Fields and Admissible Terms of the Massless-Scalar Case</a>. The roster, the census and the nine rows.</li>
+<li><a href="the-density-and-the-action-of-the-massless-scalar-case.html">The Density and the Action of the Massless-Scalar Case</a>. The action written once, and the four reference values of the quartic.</li>
+<li>The Solutions of the Massless-Scalar Case — the tree spectrum and the flat directions, to follow.</li>
+<li>The Effective Theory of the Massless-Scalar Case — the one-loop potential, the direction and the sole scale, to follow.</li>
+<li><em>Reducing the Complete Primordial Density to Its Cases</em> (internal note). Where this leaf sits in the case tree.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

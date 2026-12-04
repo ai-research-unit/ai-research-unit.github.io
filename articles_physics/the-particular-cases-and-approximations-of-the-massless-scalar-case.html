@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases and Approximations of the Massless-Scalar Case: The Scalar Branch, the Corners and the Scale-Invariant Points — Biquaternion Universe</title>
+  <meta name="description" content="The question. The case is one vertex of a lattice of deletions and one point among several scale-invariant points. Where is it, what are its neighbours…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-and-approximations-of-the-massless-scalar-case-the-scalar-branch-the-corners-and-the-scale-invariant-points"><strong>The Particular Cases and Approximations of the Massless-Scalar Case: The Scalar Branch, the Corners and the Scale-Invariant Points</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-particular-cases-and-approximations-of-the-massless-scalar-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The case is one vertex of a lattice of deletions and one point among several scale-invariant points.
+Where is it, what are its neighbours one axis away, which approximations apply to it, and which of them are the
+deletion's and which the computation's?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the meet of the two single deletions: nine rows, seven types, eight constants, three blocks, ledger }13=8+5,\text{ sixteen at zero};\ \text{a point, not a limit};\ \text{and one of exactly three scale-invariant points of the tree.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, the case is the meet of the two single deletions: remove row $4$ and row $5$ and the
+parent becomes this case, with every count reduced by exactly the two rows' worth. Second, the case is a <em>point</em> and
+not a limit — $\mu_{\Xi}=\mu_{s}=0$ is a value, so no statement about it carries an error bar in $\mu_{\Xi}$ or
+$\mu_{s}$, and the approximations it does carry are the computation's. Third, of the corpus's cases, exactly three
+have a scale-invariant tree: this one (interacting), the no-potential case (Gaussian scalar) and the free massless
+case (free). The article places the case among them and hands the case tree to the reduction article.</p>
+<p><strong>What is sharper here than in the sibling case.</strong> The sibling sat at one deletion and had one scale left; its
+lattice position was one axis from the parent and one from this case. This case is the lattice's meet: every path from
+the parent that removes both mass parameters ends here, and every scalar-branch leaf is one more deletion away. So
+its "particular cases" reading is the whole scalar branch in one table, which the sibling could not provide.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$. The counts are the corpus's; the per-corner ledgers
+are quoted from the reduction article and not re-derived.</p>
+<p><strong>Position.</strong> The particular-cases article of <em>Biquaternion Universe Primordial Model Massless-Scalar</em>. A carry: it
+places the case in the lattice, states the corner compositions, the three scale-invariant points and the
+approximations with their bars.</p>
+<h2 id="the-deletion-lattice">The Deletion Lattice</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>rows</th>
+<th>types</th>
+<th>constants</th>
+<th>blocks</th>
+<th>ledger</th>
+<th>its scalar spectrum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>$11$</td>
+<td>$7$</td>
+<td>$10$</td>
+<td>$4$</td>
+<td>$15=10+5$</td>
+<td>$15$ at $\mu_{\Xi}$, $1$ at $\mu_{\Xi}+4\mu_{s}$</td>
+</tr>
+<tr>
+<td>degenerate-scalar</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$9$</td>
+<td>$4$</td>
+<td>$14=9+5$</td>
+<td>$16$ at $\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>massless-traceless</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$9$</td>
+<td>$4$</td>
+<td>$14=9+5$</td>
+<td>$15$ at $0$, $1$ at $4\mu_{s}$</td>
+</tr>
+<tr>
+<td><strong>massless-scalar</strong></td>
+<td>$9$</td>
+<td>$7$</td>
+<td>$8$</td>
+<td>$3$</td>
+<td>$13=8+5$</td>
+<td>$16$ at $0$</td>
+</tr>
+<tr>
+<td>no-potential</td>
+<td>$5$</td>
+<td>---</td>
+<td>---</td>
+<td>$3$</td>
+<td>---</td>
+<td>$16$ at $0$, no quartic</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The meet.</strong> Removing rows $4$ and $5$ from the parent gives nine rows, eight constants, three blocks and sixteen
+massless scalars. The order of the two deletions does not matter, and no other case has the same position: the
+lattice's meet is unique, which is why this case can serve as the reference for every other scalar-branch leaf.</p>
+<p><strong>The two single deletions are incomparable.</strong> The degenerate case removes row $5$; the massless-traceless case
+removes row $4$. Neither is a limit of the other: sixteen at one mass and fifteen at zero plus one at $4\mu_{s}$ are
+different spectra of the same sixteen components. The case is <em>below</em> both in the deletion order and is not between
+them.</p>
+<p><strong>What the lattice says that a table cannot.</strong> Every entry is a different <em>model</em>, not a point on a trajectory. The
+lattice has a partial order — deletion — and no metric: there is no "distance" between the parent and the case, and
+"the case is close to the parent" has no meaning in it.</p>
+<h2 id="the-point-not-limit-rule">The Point-Not-Limit Rule</h2>
+<p><strong>The rule.</strong> A coefficient that owns a row defines a point; a coefficient that sits inside rows defines a family.
+$\mu_{\Xi}$ owns row $4$ and $\mu_{s}$ owns row $5$, so setting both to zero is a point — and the case owes no error
+bar.</p>
+<p><strong>Why the rule is not pedantry.</strong> If the case were the limit $\mu_{\Xi},\mu_{s}\to0$, every statement would carry a
+correction of order the masses and the sixteen's masses would be "small" rather than zero. They are zero: the terms
+are absent, and a computation that keeps $m^{2}\ln m^{2}$ has kept a term the case does not have. The two readings
+agree numerically and differ in what they claim, and the case claims the exact one.</p>
+<p><strong>Where a limit does appear.</strong> The <em>physical</em> statement "both masses are negligible compared with the quartic's
+scale" is a regime, not the case, and it carries an error bar of order $m^{2}/(\lambda\phi^{2})$. A reader who wants
+the regime should say so; the category is the point.</p>
+<p><strong>The one place the distinction bites hardest.</strong> The effective potential. In the limit reading the sixteen's masses
+would be the masses and $A$ would contain them; in the point reading they are zero and $A$ is the quartic-squared
+expression of the coefficient article. The two $A$'s differ by terms the limit would keep, and the case's whole
+transmutation exponent is the point reading's.</p>
+<h2 id="the-corners">The Corners</h2>
+<p><strong>With $g_{4}=0$.</strong> The force-free branch's corner: rows $1$, $2$ and $3$ empty, six rows, three types, seven
+constants, and $A$ loses its gauge term. The scalar sector is unchanged — sixteen at zero. A composition of two deletions, not a
+category.</p>
+<p><strong>With $y'=0$.</strong> The traceless-Yukawa corner: row $11$ deleted, eight rows, one Yukawa structure, and the fermion
+masses are $\phi y\hat u_{i}$ with no trace term. Also a composition.</p>
+<p><strong>With $y=0$.</strong> The trace-Yukawa corner: row $10$ deleted, the fermions couple only through
+$(y'-\tfrac14 y)\operatorname{tr}\hat U$, i.e. $\hat U$'s trace alone. The direction rule becomes blind to
+$\hat u_{i}$ except through $\operatorname{tr}\hat U$, which flattens the comparison across unitary orbits.</p>
+<p><strong>With $y=y'=0$.</strong> No Yukawa at all: the fermions decouple, the determinant is $\det(iD\!\!\!/)$, and $A$ loses the
+fermion term. The case's direction rule becomes purely scalar-plus-gauge.</p>
+<p><strong>With $\theta_{4}=0$.</strong> No change to any count: the angle has no row and the potential does not see it.</p>
+<p><strong>With the block branch.</strong> No-fermion and no-scalar blocks: the first sets $y=y'=0$ and deletes rows $10$–$11$; the
+second has no scalar and so no case at all, which is why the block branch's scalar end is not a neighbour.</p>
+<p><strong>With $\lambda_{1}=\dots=\lambda_{4}=0$.</strong> The no-self-coupling leaf: the scalar is Gaussian, the potential is the
+two mass terms alone, and the case is not this case — the masses are back. The case's opposite corner: it has the
+quartics and no masses, the leaf has the masses and no quartics.</p>
+<h2 id="the-scale-invariant-points">The Scale-Invariant Points</h2>
+<p><strong>The list, and why it is short.</strong> A tree potential is scale invariant when every monomial in it has degree four and
+no mass term appears. Of the corpus's cases:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>what is scale-invariant about it</th>
+<th>interacting?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>massless-scalar</strong> (this)</td>
+<td>every monomial degree four, no mass</td>
+<td>yes, the quartics</td>
+</tr>
+<tr>
+<td>no-potential</td>
+<td>no monomial at all, masses zero</td>
+<td>no, Gaussian scalar</td>
+</tr>
+<tr>
+<td>free massless</td>
+<td>no potential, no gauge, no Yukawa</td>
+<td>no, free</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The three are not the same statement.</strong> The no-potential case is scale invariant because it is empty: its scalar
+is Gaussian and its "interaction" is absent. The free massless case is scale invariant because everything is absent.
+This case is scale invariant because its interaction is homogeneous of degree four — the only one of the three whose
+invariance is a property of an <em>interaction</em>. That is why the case, and not the other two, carries the category's
+transmutation: a Gaussian or free theory has no logarithm to generate a scale with.</p>
+<p><strong>What a fourth point would be.</strong> A case with a $\lambda_{5}$-like term of degree four and no mass would also be
+scale invariant; the five-quartic model has one, and if its vacuum stays traceless it is a fourth scale-invariant
+point. The article notes the possibility and does not claim it: the corpus's five-quartic case has a mass, and the
+scale-invariant five-quartic point is a model the corpus does not name.</p>
+<p><strong>The one non-point.</strong> The broken vacuum is not a scale-invariant point: it is a solution of the same equations at a
+different scale, and moving to it changes the spectrum without changing a coefficient. So the lattice has
+coefficient-vertices and one phase-vertex, and the case's relation to the broken phase is the relation of a formula
+to a solution.</p>
+<h2 id="the-approximations-each-with-its-bar">The Approximations, Each With Its Bar</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>approximation</th>
+<th>statement</th>
+<th>its error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one loop</td>
+<td>$V_{\mathrm{eff}}=V_{0}+V_{1}$</td>
+<td>$O(\lambda^{2}/16\pi^{2})$ relative, a few per cent at $\alpha_{4}=0.058$</td>
+</tr>
+<tr>
+<td>leading log</td>
+<td>keep $A\ln(\phi^{2}/\mu^{2})$, treat $B$ as constant</td>
+<td>$O(1/\ln)$ when the logarithm is large</td>
+</tr>
+<tr>
+<td>small quartics</td>
+<td>$f/A$ as the expansion parameter of the rule</td>
+<td>$O(f/A)$</td>
+</tr>
+<tr>
+<td>large amplitude</td>
+<td>$\phi^{2}\gg\mu^{2}$</td>
+<td>the logarithm's constant is $O(1/\ln)$</td>
+</tr>
+<tr>
+<td>near-boundary</td>
+<td>$\lambda_{2}\to\tfrac{7}{12}\lvert\lambda_{1}\rvert$, $\lambda_{1}&lt;0$</td>
+<td>the flat manifold is exact at the boundary, its lifting one-loop</td>
+</tr>
+<tr>
+<td>mean field</td>
+<td>$\langle\Xi^{2}\rangle\to\langle\Xi\rangle^{2}$</td>
+<td>$O(1/N)$ with $N=16$</td>
+</tr>
+<tr>
+<td>WKB/eikonal</td>
+<td>adiabatic in $\phi$</td>
+<td>$O(\partial^{2}\phi/\phi^{3})$</td>
+</tr>
+<tr>
+<td>derivative cut</td>
+<td>drop $\partial^{2}\Xi$ against $V$</td>
+<td>$O(\partial^{2}/V'')$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The rule for reading the table.</strong> None of these bars is the deletion's. The deletion is exact; the approximations
+are the computation's, and the article that uses one states its bar where it is used. The case's own articles quote
+the one-loop and leading-log bars and no others.</p>
+<p><strong>The one bar that is not small.</strong> If the quartics are of order one, the one-loop expansion's parameter is
+$1/16\pi^{2}$ times an order-one number, and the leading-log treatment is a truncation rather than an approximation.
+The case's numbers are only as good as the quartics are small, and the corpus's declared values are small.</p>
+<p><strong>The approximation the case forbids.</strong> A large-mass expansion, in any form. The parent's and the sibling's
+textbooks expand in $m^{2}/T^{2}$ or $m^{2}/s$; here $m=0$ at tree level, so there is nothing to expand in and no
+bar to quote. A reader who imports such an expansion has imported a mass the case does not have.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not re-derive the case tree or the per-corner ledgers. It does not compute the per-corner $A$ or the
+per-corner direction rule. It does not claim the five-quartic scale-invariant point as a case. It does not attach an
+error bar to the deletion: the deletion has none.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Nine rows, seven types, eight constants, three blocks, ledger $13=8+5$: the meet of the two single deletions.</li>
+<li>The meet is unique and order-independent.</li>
+<li>The two single deletions are incomparable, and both are above the case in the deletion order.</li>
+<li>$\mu_{\Xi}$ owns row $4$, $\mu_{s}$ owns row $5$: the case is a point, not a limit.</li>
+<li>Six corner compositions, each with its row and constant count.</li>
+<li>Three scale-invariant points of the tree, and only this one's invariance is a property of an interaction.</li>
+<li>No large-mass expansion applies at any order.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The case is the unique meet of the two single deletions: nine rows, eight constants, three blocks, sixteen
+   massless scalars.</li>
+<li>It is a point and not a limit, so it owes no error bar in $\mu_{\Xi}$ or $\mu_{s}$; the bars it carries are the
+   computation's.</li>
+<li>Six corner compositions — force-free, two Yukawa corners, no-Yukawa, no-angle, no-self-coupling — each reduce a
+   count by the rows it deletes.</li>
+<li>Exactly three of the corpus's cases have a scale-invariant tree, and this is the only one whose invariance is a
+   property of an interaction.</li>
+<li>No large-mass expansion applies, because there is no mass to expand in.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The lattice's meet, a point rather than a limit, one of three scale-invariant points and the only interacting one,
+with six corner compositions and no large-mass expansion anywhere.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows, types, constants, blocks</td>
+<td>the ledger's counts</td>
+</tr>
+<tr>
+<td>$13=8+5$</td>
+<td>eight constants and five vertices at nine rows</td>
+</tr>
+<tr>
+<td>$f/A$</td>
+<td>the transmutation exponent's leading ratio</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">Particular Cases and Approximations Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a>. The rule.</li>
+<li><a href="tree-of-cases-from-primordial-model.html">Reducing the Complete Primordial Density to Its Cases</a>. The case tree.</li>
+<li><a href="tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html">Tree Level Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, and the Error $\alpha_{4}/\pi$ Between $0.43\%$ and $1.85\%$</a>. The tree's bar.</li>
+<li><a href="mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html">Mean Field Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants, and the Trace That Only the Scalar Sector Fills</a>. The mean-field bar.</li>
+<li><a href="wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">WKB and Eikonal Above $M_{\mathrm{VR}}$: The Adiabatic Corner of the Sixteen Scalars, and the Helicity That Does Not Precess</a>. The adiabatic bar.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

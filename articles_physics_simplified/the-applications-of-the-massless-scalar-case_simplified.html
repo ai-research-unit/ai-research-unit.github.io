@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of the Massless-Scalar Case: The Parent&#x27;s Processes and a Scalar Sector With No Mass Anywhere (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. No process is added and none is removed: the vertex list is the parent&#x27;s seven types. What changes is the propagator — all sixteen scalars are — so…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-the-massless-scalar-case-the-parents-processes-and-a-scalar-sector-with-no-mass-anywhere-simplified"><strong>The Applications of the Massless-Scalar Case: The Parent's Processes and a Scalar Sector With No Mass Anywhere (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-applications-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> No process is added and none is removed: the vertex list is the parent's seven types. What changes is
+the propagator — all sixteen scalars are $i/k^{2}$ — so every scalar amplitude is infrared-singular, and every
+mass that could open a threshold is a one-loop curvature.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-list-does-not-move">1. The list does not move</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>type</th>
+<th>rows</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$AAA$, $AAAA$</td>
+<td>$1$</td>
+<td>present, unchanged</td>
+</tr>
+<tr>
+<td>$\bar\xi A\xi$</td>
+<td>$2$</td>
+<td>present, unchanged</td>
+</tr>
+<tr>
+<td>$A\Xi\Xi$, $AA\Xi\Xi$</td>
+<td>$3$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$\Xi\Xi\Xi\Xi$</td>
+<td>$6$–$9$</td>
+<td>present, four quartics</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\Xi$</td>
+<td>$10$, $11$</td>
+<td>present, both Yukawa rows</td>
+</tr>
+</tbody>
+</table></div>
+<p>Rows $4$ and $5$ supply the scalar <em>two-point</em> vertex, which is not one of the seven types. So the deletion
+removes no entry from the table; it removes the scalar mass shell.</p>
+<h3 id="2-three-grades-of-absent-one-of-them-empty">2. Three grades of "absent", one of them empty</h3>
+<ul>
+<li><strong>Absent identically:</strong> no vertex in $\mathcal L$. Applies to every tree-level mass insertion.</li>
+<li><strong>Suppressed:</strong> a vertex with a small coefficient. <strong>Never applies here</strong>: $m=0$ is the absence of an operator,
+  not a small number.</li>
+<li><strong>Kinematically closed:</strong> a threshold above the energy. Applies at tree level to every two-body scalar channel,
+  and empties at one loop when the masses $h_{i}\phi_{*}^{2}$ appear.</li>
+</ul>
+<h3 id="3-what-changes-in-the-amplitudes">3. What changes in the amplitudes</h3>
+<p>Gauge: nothing. Fermion: nothing at the vertex; the scalar it scatters off is scale-free. Scalar: soft and
+collinear divergences at every scalar leg, and no massive sector to cancel them against, because there is only
+one sector. Yukawa: both rows, as singular in loops as the quartic. The new feature is kinematic: all sixteen
+scalars are on shell at $k^{2}=0$, so the sixteen thresholds coincide exactly — a single degenerate infrared
+problem, not a hierarchy.</p>
+<h3 id="4-the-trace-is-not-removed">4. The trace is not removed</h3>
+<p>The sibling case had a massive trace and had to keep it apart. Here a reader trained on the sibling will look for
+that massive trace, not find it, and conclude the trace was deleted. It was not: it is one of the sixteen,
+massless at $\Xi=0$, present in every scalar amplitude, mixed with the rest through $\lambda_{3}$ and $\lambda_{4}$,
+and it is the entry that decides whether the identity is stationary.</p>
+<h3 id="5-the-identity-minimums-consequence-for-channel-counting">5. The identity minimum's consequence for channel counting</h3>
+<p>If the vacuum sits at $\hat U=\tfrac12\mathbb 1$ the gauge group is unbroken and the connections stay massless, so
+the channels that need a gauge threshold stay closed even in the broken phase; only scalar–scalar channels open.</p>
+<h3 id="6-the-return-channel">6. The return channel</h3>
+<p>Every deleted process returns at one loop with two quartic vertices and one internal scalar: $\mu_{\Xi}$ replaced
+by $h_{i}\phi^{2}$. It is not a small correction to a zero — it is the whole answer, of the same size as the
+logarithm that generates $v$. What it does not restore is a fixed pole: the loop mass is a curvature at the
+minimum, not a resonance of fixed width.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the discussion of the sibling's two-sector warning in full, and further
+  reading.</li>
+</ul>
+<p>Kept: the seven types with the two-point deletion outside them; the three grades with the empty middle row; what
+changes in each of the four amplitude classes and the coincident thresholds; the trace-not-removed warning; the
+identity's channel counting; and the return channel's size and its limits.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

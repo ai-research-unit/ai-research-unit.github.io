@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain of the Massless-Scalar Case: A Gaussian With Sixteen Zero Modes and the Determinant That Needs the Loop (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The chain&#x27;s objects are the parent&#x27;s; the scalar Gaussian is not. With both quadratics deleted the Hessian vanishes at on all sixteen components…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-of-the-massless-scalar-case-a-gaussian-with-sixteen-zero-modes-and-the-determinant-that-needs-the-loop-simplified"><strong>The Chain of the Massless-Scalar Case: A Gaussian With Sixteen Zero Modes and the Determinant That Needs the Loop (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chain-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The chain's objects are the parent's; the scalar Gaussian is not. With both quadratics deleted the
+Hessian vanishes at $\Xi=0$ on all sixteen components, so the free scalar is sixteen massless copies of one
+field, every constant shift is a zero mode, and the free determinant diverges. With no mass anywhere the loop
+expansion is organised by the quartics, and the one-loop potential is the first and only nontrivial term.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-functional">1. The functional</h3>
+<p>$$
+Z[J]=\int\mathcal D\Xi\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
+\exp\Bigl(\frac{i}{\hbar}\bigl(S+\text{sources}\bigr)\Bigr),\qquad W=-i\hbar\ln Z,\qquad \Gamma=W-\int J\Phi .
+$$</p>
+<p>The measures, the sources, the ghost insertion and the fermion determinant
+$\det(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1)$ are the parent's. Only the two quadratic terms are
+missing from $S$.</p>
+<h3 id="2-the-scalar-gaussian">2. The scalar Gaussian</h3>
+<p>$V$ is homogeneous of degree four, so $\partial^{2}V$ is homogeneous of degree two and vanishes at the origin:</p>
+<p>$$
+H(0)=0,\qquad S^{(2)}_{\text{free}}=\int\eta\,(-D^{2})\,\eta .
+$$</p>
+<p>The free scalar is sixteen copies of one massless field. No direction has a gap — the sibling case had one, and
+that single mass was enough to give its determinant a scale.</p>
+<h3 id="3-the-zero-modes-and-the-flat-volume">3. The zero modes and the flat volume</h3>
+<p>A constant $\eta$ has $D^{2}\eta=0$, so every constant shift of the sixteen components is a zero mode; the
+determinant vanishes and $Z_{\text{free}}$ is undefined without a finite volume and an infrared regulator. In a
+finite volume</p>
+<p>$$
+Z_{\text{free}}=\prod_{k}\bigl(k^{2}\bigr)^{-8},
+$$</p>
+<p>and the $k=0$ factor is the divergence. The constant-mode integral is a non-compact flat direction, so the
+free theory has no normalisable ground state in infinite volume; the quartic rescues the interacting one.</p>
+<h3 id="4-the-loop-counting-reorganised">4. The loop counting, reorganised</h3>
+<p>The loop expansion is an expansion in $\hbar\lambda_{i}$, $\hbar g_{4}^{2}$ and $\hbar y^{2}$, with logarithms
+$\ln(k^{2}/\mu^{2})$; there is no mass to organise it by. So the one-loop coefficient is a sum of <em>squares</em> of
+couplings — $\operatorname{tr}H^{2}$, $g_{4}^{4}\sum w^{2}$, $y^{4}$ — and never a sum of masses. The term that
+is not a square is $B$, which carries the $\ln k_{i}$ and hence the direction dependence.</p>
+<h3 id="5-what-the-chain-hands-on">5. What the chain hands on</h3>
+<p>The tree $\Gamma$ is $S$; the one-loop $\Gamma$ is $\tfrac12\operatorname{STr}\ln$ of the quadratic operator; the
+two-loop term is the first with a vertex. The chain's verdict is that the one-loop term is the whole quantum
+content of the case, and it hands the computation to the regulator article and then to the effective-theory
+article.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the discussion of the ordinary mass-counting and of the three functionals
+  in the expansion, and further reading.</li>
+</ul>
+<p>Kept: the functional with the parent's parts named; $H(0)=0$ with sixteen massless copies; the zero modes, the
+product form and the flat volume; the reorganisation by quartics with the squares-of-couplings statement; and
+the hand-off to the regulator and the effective theory.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

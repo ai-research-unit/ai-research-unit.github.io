@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Diagram and the Cross Section of the Massless-Scalar Case: Sixteen Massless Propagators and a Sixteen-Channel Infrared (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One scalar propagator, sixteen-fold degenerate; the parent&#x27;s seven vertex types with no scalar two-point vertex; soft and collinear poles on every…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-diagram-and-the-cross-section-of-the-massless-scalar-case-sixteen-massless-propagators-and-a-sixteen-channel-infrared-simplified"><strong>The Diagram and the Cross Section of the Massless-Scalar Case: Sixteen Massless Propagators and a Sixteen-Channel Infrared (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-diagram-and-the-cross-section-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> One scalar propagator $i\delta_{ab}/k^{2}$, sixteen-fold degenerate; the parent's seven vertex types with
+no scalar two-point vertex; soft and collinear poles on every scalar leg with nothing to cancel them; and a
+$2\to2$ cross section whose one-loop logarithm is the transmutation exponent.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-propagators">1. The propagators</h3>
+<p>$$
+\bigl\langle s_{a}(k)s_{b}(-k)\bigr\rangle=\frac{i\delta^{ab}}{k^{2}+i\epsilon},\qquad a,b=1,\dots,16 .
+$$</p>
+<p>One pole at $k^{2}=0$, sixteen-fold degenerate. No scalar threshold at a nonzero invariant mass. The tree mixed
+propagator vanishes because the free Lagrangian has no mass matrix — there is no block structure to keep apart.
+The propagator carries no width, no mass and no subtraction point, so every tree amplitude is homogeneous in the
+momenta.</p>
+<h3 id="2-the-vertices">2. The vertices</h3>
+<p>The parent's seven types. The one that closes the self-energy and gives the contact term is $\Xi\Xi\Xi\Xi$ from rows
+$6$–$9$; $A\Xi\Xi$ and $AA\Xi\Xi$ from row $3$ give the gauge contribution; $\bar\xi\xi\Xi$ from rows $10$ and $11$
+carries both $y$ and $y'$ unprojected. What is missing is the scalar <em>two-point</em> vertex: every diagram needing a
+mass insertion has no representative.</p>
+<h3 id="3-the-infrared">3. The infrared</h3>
+<p>Soft poles from $1/k^{2}$ at $k\to0$ with a vertex that does not vanish there; collinear poles from parallel
+massless emission; residues equal to the parent's splitting functions because the vertices are. <strong>Nothing cancels
+them</strong>: in the parent the massive trace's propagator cut off the collinear region, here there is no massive line, so
+the divergences add with multiplicity sixteen. Only infrared-safe observables have a finite expansion.</p>
+<h3 id="4-the-self-energy">4. The self-energy</h3>
+<p>$$
+\Pi_{ab}(0)=\delta_{ab}\Bigl(\frac{c_{2}}{16\pi^{2}}\Lambda^{2}+c_{0}\ln\frac{\Lambda}{\mu}+\text{finite}\Bigr).
+$$</p>
+<p>$c_{2}\propto\operatorname{STr}M^{2}=0$ in a gauge-invariant scheme, so the quadratic divergence is <em>absent</em>, not
+subtracted — there is no mass counterterm and none is needed. What survives is $c_{0}$, the quartics' running. No
+mass is generated at $\Xi=0$; the mass is the curvature at the minimum of $V_{\mathrm{eff}}$.</p>
+<h3 id="5-the-math22-amplitude">5. The $2\to2$ amplitude</h3>
+<p>At the symmetric point only the contact term from the four quartics:</p>
+<p>$$
+\mathcal M_{0}=\mathcal M_{\lambda_{1}}+\mathcal M_{\lambda_{2}}+\mathcal M_{\lambda_{3}}+\mathcal M_{\lambda_{4}},
+$$</p>
+<p>momentum-independent, with the four index structures of $\operatorname{tr}\Xi^{4}$,
+$(\operatorname{tr}\Xi^{2})^{2}$, $(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$ and
+$(\operatorname{tr}\Xi)^{4}$. A displaced background adds exchanges with propagators $1/(k^{2}-h_{j}\phi^{2})$.
+A reader who keeps only $\lambda_{1},\lambda_{2}$ has computed the fifteen-component amplitude.</p>
+<h3 id="6-the-cross-section-and-its-logarithm">6. The cross section and its logarithm</h3>
+<p>Tree: $\hat\sigma\propto\lvert\mathcal M_{0}\rvert^{2}/s$, a pure number over $s$. One loop:
+$\lvert\mathcal M_{0}\rvert^{2}(\alpha_{i}/4\pi)(c\ln(s/\mu^{2})+d)$, resummed by running the quartics to
+$\sqrt{s}$. At $\sqrt{s}\sim\phi_{*}$ the logarithm is $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$ — <strong>the cross
+section's logarithm and the condensate's scale are the same number.</strong> What it cannot be: a partonic cross section
+with an isolated massless scalar in the final state, or a resonance scan.</p>
+<h3 id="7-the-identity-minimums-exception">7. The identity minimum's exception</h3>
+<p>At $\hat U=\tfrac12\mathbb 1$ the connections stay massless, so a soft gauge boson's divergence is cut by no gauge
+mass; only the scalars' masses cut theirs. The broken phase's infrared structure depends on which direction wins.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the full index-structure discussion, the colour and flavour sums, and
+  further reading.</li>
+</ul>
+<p>Kept: the one degenerate propagator with its three consequences; the vertex list and the missing two-point vertex;
+the sixteen-fold infrared with no cancellation and the safety criterion; the self-energy with the absent quadratic
+divergence; the contact amplitude and the trace structures; the cross section's logarithm as the transmutation
+exponent; and the identity's surviving gauge infrared.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

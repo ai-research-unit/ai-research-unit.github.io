@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Solutions of the Massless-Scalar Case: Sixteen Zero Modes and the Flat Directions (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The tree spectrum is sixteen massless scalars with, beside fifteen massless connections and eight massless Weyl fields. The classical vacuum is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-solutions-of-the-massless-scalar-case-sixteen-zero-modes-and-the-flat-directions-simplified"><strong>The Solutions of the Massless-Scalar Case: Sixteen Zero Modes and the Flat Directions (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-solutions-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The tree spectrum is sixteen massless scalars with $\omega=\lvert\mathbf k\rvert$, beside fifteen
+massless connections and eight massless Weyl fields. The classical vacuum is the point $\Xi=0$ with a zero
+Hessian — degenerate curvature at one point, not a manifold of vacua. The sixteen are flat directions of a
+symmetric phase, not Goldstones, and nothing is eaten.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-spectrum">1. The spectrum</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>species</th>
+<th>count</th>
+<th>dispersion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar</td>
+<td>$16$</td>
+<td>$\omega=\lvert\mathbf k\rvert$</td>
+</tr>
+<tr>
+<td>connection</td>
+<td>$15$</td>
+<td>$\omega=\lvert\mathbf k\rvert$</td>
+</tr>
+<tr>
+<td>Weyl field</td>
+<td>$8$</td>
+<td>$\omega=\lvert\mathbf k\rvert$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every entry is massless. The one-line contrast with the sibling: its last scalar entry reads
+$\omega=\sqrt{\mathbf k^{2}+4\mu_{s}}$; this one reads $\omega=\lvert\mathbf k\rvert$. The category has no scale
+in its spectrum at all.</p>
+<h3 id="2-the-vacuum-is-a-point">2. The vacuum is a point</h3>
+<p>Inside the cone $f&gt;0$ on the sphere, so $V=\phi^{4}f(\hat U)$ vanishes only at $\phi=0$. The Hessian there is the
+zero matrix: sixteen zero eigenvalues. That is degenerate curvature at one point, not a family of minima — the
+potential grows quartically along each of the sixteen. The distinction is load-bearing: because the sixteen are
+not a manifold of minima, their masslessness is not symmetry-protected and the loop may gap them.</p>
+<h3 id="3-no-goldstones-nothing-eaten">3. No Goldstones, nothing eaten</h3>
+<p>$\Xi=0$ is invariant under all of $\mathrm{SU}(4)$, so the broken coset is empty and its dimension is zero. The
+sixteen are not counted by $\dim(G/H)$; they are the sixteen components of a field whose potential happens to
+have zero curvature there. No connection gets a mass, so no scalar is eaten and the massless bosonic count is
+$16+2\times15=46$. The corpus refuses the word "Goldstone" for exactly this reason.</p>
+<h3 id="4-directions-at-fixed-amplitude">4. Directions at fixed amplitude</h3>
+<p>On $\operatorname{tr}\Xi^{2}=\phi^{2}$ the stationary directions satisfy a cubic matrix relation and have at
+most three distinct eigenvalues:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>direction</th>
+<th>pattern</th>
+<th>$\operatorname{tr}\hat U$</th>
+<th>$f$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$D$</td>
+<td>$(-3,1,1,1)/\sqrt{12}$</td>
+<td>$0$</td>
+<td>$7\lambda_{1}/12+\lambda_{2}$</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>$(1,1,-1,-1)/2$</td>
+<td>$0$</td>
+<td>$\lambda_{1}/4+\lambda_{2}$</td>
+</tr>
+<tr>
+<td>$I$</td>
+<td>$\tfrac12\mathbb 1$</td>
+<td>$2$</td>
+<td>$\lambda_{1}/4+\lambda_{2}+4\lambda_{3}+16\lambda_{4}$</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>$\operatorname{diag}(1,0,0,0)$</td>
+<td>$1$</td>
+<td>$\lambda_{1}+\lambda_{2}+\lambda_{3}+\lambda_{4}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>At $\lambda_{3}=\lambda_{4}=0$, $f(I)=f(E)$: the identity is separated from the even split only by the loop.
+Rotating a candidate along its orbit is free at any amplitude, so the rule decides shape only.</p>
+<h3 id="5-the-edges-of-the-cone">5. The edges of the cone</h3>
+<p>If $f$ vanishes at some $\hat U_{0}$, the minimum set becomes the orbit $\{c\,U\hat U_{0}U^{\dagger}\}$ and the
+would-be Goldstones become real: dimension $6$ at $D$, $8$ at $E$, $0$ at the identity. That is flat by
+<em>tuning</em> the quartics to the cone's edge, not flat by symmetry, and it is the only way this case produces
+Goldstones. The generic vacuum is the point.</p>
+<h3 id="6-the-zero-mode-problem">6. The zero-mode problem</h3>
+<p>Sixteen modes, no gap, no scale: every scalar propagator is $1/k^{2}$ and every loop integral with a scalar leg
+is infrared sensitive. The resolution is not a mass inserted by hand but the observation that the one-loop
+potential is not expanded about $\Xi=0$ when there is a condensate: the background $\phi$ supplies the scale
+the logarithms need and gives the modes mass $\sqrt{c_{i}}\,\phi$. That computation is the effective-theory
+article's; this article states the problem.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the orbit-dimension derivation, and further reading.</li>
+</ul>
+<p>Kept: the spectrum table and the sibling contrast; the point vacuum and the warning that zero curvature is not a
+valley; the empty coset and the $46$ count; the four reference directions with the identity/even-split
+degeneracy; the tuned edge vacuum with its orbit dimensions; and the zero-mode problem with its resolution.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

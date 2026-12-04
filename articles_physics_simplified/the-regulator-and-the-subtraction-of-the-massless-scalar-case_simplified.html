@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of the Massless-Scalar Case: No Mass Counterterm and the Infrared Regulator (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The ultraviolet is the parent&#x27;s: dimensional regularisation, four determinants, the quartic counterterms. The mass counterterm is absent rather…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-the-massless-scalar-case-no-mass-counterterm-and-the-infrared-regulator-simplified"><strong>The Regulator and the Subtraction of the Massless-Scalar Case: No Mass Counterterm and the Infrared Regulator (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-regulator-and-the-subtraction-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The ultraviolet is the parent's: dimensional regularisation, four determinants, the quartic
+counterterms. The mass counterterm is <em>absent</em> rather than small, because $\operatorname{STr}M^{2}=0$ at a
+constant background and because the mass beta functions are proportional to the masses. The sixteen zero modes
+are regulated by one common additive shift applied inside the supertrace.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-is-regulated">1. What is regulated</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>determinant</th>
+<th>fields</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\det(-D^{2}+H)^{-1/2}$</td>
+<td>$16$ scalars</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>$\det(\Delta_{1})^{-1/2}\det(\Delta_{\mathrm{gh}})$</td>
+<td>$15$ connections + ghosts</td>
+<td>kept</td>
+</tr>
+<tr>
+<td>$\det(iD\!\!\!/+M)^{+1}$</td>
+<td>$8$ Weyl fields</td>
+<td>kept</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nothing is dropped: $g_{4}\neq0$ and both Yukawa rows are present. What the case deletes is a <em>term</em> — the two
+scalar masses — and with them every diagram needing a scalar mass insertion.</p>
+<h3 id="2-the-quadratic-divergence-vanishes">2. The quadratic divergence vanishes</h3>
+<p>$$
+V_{1}^{\mathrm{div}}=-\frac{1}{32\pi^{2}\varepsilon}\operatorname{STr}M^{2}+\text{finite},
+\qquad
+\operatorname{STr}M^{2}=\operatorname{tr}H+3g_{4}^{2}\sum_{a}w_{a}-4\operatorname{tr}M_{F}^{2}=0 .
+$$</p>
+<p>The scalar trace cancels against the gauge and fermion traces in a gauge-invariant scheme, so no mass
+counterterm is generated — and there is none to generate, since $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$ and
+$\beta_{\mu_{s}}\propto\mu_{s}$ vanish at the origin.</p>
+<h3 id="3-the-counterterm-table-with-one-empty-row">3. The counterterm table, with one empty row</h3>
+<p>Vacuum energy (subtracted), mass (<strong>empty</strong>), quartic (the parent's four), wave function (the parent's), gauge
+(the parent's $b_{0}=34/3$). The empty row is the article's point: two independent reasons, the vanishing
+supertrace and the zero masses.</p>
+<h3 id="4-the-infrared-regulator">4. The infrared regulator</h3>
+<p>$$
+\mathcal V_{1}(\epsilon)=\frac{1}{64\pi^{2}}\sum_{i}n_{i}\bigl(m_{i}^{2}+\epsilon\bigr)^{2}
+\Bigl(\ln\frac{m_{i}^{2}+\epsilon}{\mu^{2}}-c_{i}\Bigr),
+$$</p>
+<p>with one $\epsilon$ and the same $n_{i}$ for every term. Applied inside the total,
+$\partial\mathcal V_{1}/\partial\epsilon$ is a total derivative in $i$, the limit exists, and it is unambiguous; applied to one
+eigenvalue it would give a spurious $\epsilon^{2}\ln\epsilon$ that depends on the choice. The shift preserves
+gauge invariance because it acts on the whole $\operatorname{STr}$, and the $\zeta$ dependence cancels among
+connection, ghost and longitudinal pieces.</p>
+<h3 id="5-the-order-of-limits-and-what-protects-zero">5. The order of limits, and what protects zero</h3>
+<p>The $\epsilon\to0$ limit is taken at $\phi\neq0$, then $\phi\to0$: at a constant background the fluctuations have
+$m_{i}^{2}=\phi^{2}h_{i}$, so the propagators are massive and the integrals converge. At $\Xi=0$ the loop still
+cannot generate a mass: the potential is $\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$, homogeneous of degree four up to
+the log, with no $\phi^{2}$ term; the $\mu^{2}\phi^{2}$ piece is what minimal subtraction removes, and it is not a
+mass of the theory.</p>
+<h3 id="6-what-the-regulator-does-not-do">6. What the regulator does not do</h3>
+<p>It does not add a counterterm the parent lacks, does not use a mass as infrared regulator, does not fix the
+finite vacuum energy, and does not choose the subtraction scale: that is $M_{\mathrm{VR}}$, while the generated
+$v$ is the case's output.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the paragraph on the quartic counterterms' provenance and the vacuum
+  energy's scheme dependence, and further reading.</li>
+</ul>
+<p>Kept: the four determinants; the vanishing supertrace and the empty mass row; the counterterm table; the
+regulated sum with the reason for the total-derivative shift and the $\zeta$ cancellation; the order of limits;
+the structural protection of zero; and both "does not" statements.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

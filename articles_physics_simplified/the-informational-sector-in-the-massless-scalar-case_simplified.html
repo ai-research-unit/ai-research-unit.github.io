@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Massless-Scalar Case: The Same Grading and a Fully Degenerate Ground State (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The grading, the Gelfand route and the three densities are inherited unchanged; the ground state is the whole manifold; so the informational vacuum…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-massless-scalar-case-the-same-grading-and-a-fully-degenerate-ground-state-simplified"><strong>The Informational Sector in the Massless-Scalar Case: The Same Grading and a Fully Degenerate Ground State (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-informational-sector-in-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The grading, the Gelfand route and the three densities are inherited unchanged; the ground state is the
+whole manifold $\mathbb R_{+}\times S^{15}$; so the informational vacuum is a manifold, the state is uniform under the
+full $\mathrm{SU}(4)$, and "which vacuum" is information the classical theory cannot supply.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-nothing-in-the-construction-sees-a-mass">1. Nothing in the construction sees a mass</h3>
+<p>The grading is defined on the algebra and the case removes no generator. The four Gelfand invariants
+($\operatorname{tr}\Xi$, $\operatorname{tr}\Xi^{2}$, $\operatorname{tr}\Xi^{3}$, $\operatorname{tr}\Xi^{4}$) are the
+case's too, since a coefficient is not an invariant. The temptation to read "massless" as "absent" is exactly what
+the grading exposes. One caution: the grading's two classes are a split in the <em>algebra</em>, not in energy — at tree
+level all sixteen are degenerate.</p>
+<h3 id="2-the-support-is-the-whole-manifold">2. The support is the whole manifold</h3>
+<p>$$
+\text{flat measure on }\mathbb R^{16}=\phi^{15}d\phi\,d\Omega_{15},
+$$</p>
+<p>divergent at large $\phi$ and cut off by the quartic's cone; peaked at the loop's minimum. So the Gelfand measure has
+support on every amplitude, not one, and its normalisation requires the one-loop scale — the informational form of
+"the free Fock space is not the physical one".</p>
+<h3 id="3-three-densities-one-change">3. Three densities, one change</h3>
+<p>Composition is the parent's; entanglement saturates at <em>zero</em> energy cost, because all sixteen directions are
+degenerate and the maximally mixed reduced state costs nothing (in the parent and the sibling, a gapped direction
+resisted); entropy's leading coefficient is unchanged, because degeneracy changes which configurations are cheap,
+not how many states exist.</p>
+<h3 id="4-the-states-invariance">4. The state's invariance</h3>
+<p>At tree level the state is invariant under the full $\mathrm{SU}(4)$ on $S^{15}$ — stronger than the sibling, where
+the background preserved only a subgroup. So "no preferred basis" is exact here, not approximate.</p>
+<h3 id="5-the-entropy-of-the-choice-and-its-collapse">5. The entropy of the choice, and its collapse</h3>
+<p>The entropy of "which vacuum" is the logarithm of the manifold's volume: infinite in the continuum, cut off by the
+one-loop scale. When the potential selects $\phi_{*}\hat U_{*}$ the support collapses to the fluctuations' width,
+the mixing costs the masses, and the entropy of the choice goes to zero up to fluctuations. Condensation is exactly
+the event that converts information the theory could not supply into information it has supplied.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the $g_{*}(T)$ formula, the "three constructions agree" section, and further
+  reading.</li>
+</ul>
+<p>Kept: the inherited grading and invariants with the algebra-versus-energy caution; the measure and its two cutoffs;
+the three densities with the zero-cost saturation; the full-$\mathrm{SU}(4)$ invariance; and the entropy of the
+choice with its collapse at the minimum.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of the Massless-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Nine-Row Display — Biquaternion Universe</title>
+  <meta name="description" content="The question. Two rows are deleted, not one. Does the second deletion change the field content, the census of what the group admits, or the organisation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-the-massless-scalar-case-fifteen-connections-eight-weyl-fields-and-a-nine-row-display"><strong>The Fields and Admissible Terms of the Massless-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Nine-Row Display</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fields-and-admissible-terms-of-the-massless-scalar-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Two rows are deleted, not one. Does the second deletion change the field content, the census
+of what the group admits, or the organisation of the sixteen scalar components?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{no field and no admission moves: nineteen candidates, seventeen canonical, nine written, with gaps at rows }4\text{ and }5.\;}
+$$</p>
+<p><strong>The three statements.</strong> The roster is the parent's, because a row is a term and not a field. The census is the
+parent's, because it counts what $\mathrm{SU}(4)$ can write and the group is untouched. What moves is the
+written list and the reading of the scalar's split: with both quadratics gone the
+$\mathbf{15}\oplus\mathbf1$ decomposition stops being a bookkeeping device and becomes the statement that both
+blocks are massless, and the trace is <em>not</em> deleted with its coefficient.</p>
+<p><strong>The one thing the second deletion does change.</strong> In the massless-traceless case the trace was the massive
+spectator, so the sixteen split read fifteen dynamical directions and one heavy one. Here both coefficients
+vanish and the trace is as dynamical as the fifteen: it is a field with a kinetic term, a quartic self-coupling
+$\lambda_{4}s^{4}$, and a mixing with the traceless block through $\lambda_{3}$. The case therefore has sixteen
+dynamical scalars and no spectator, which is the sharpest structural difference from its sibling.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$ only. The six leptoquarks, the nine massless connections and the
+broken-phase fermion masses belong to the restructuring below.</p>
+<p><strong>Position.</strong> The placement article of <em>Biquaternion Universe Primordial Model Massless-Scalar</em>. It fixes the
+roster, the census and the written list; it does not re-derive the census, which is the parent's, and it does
+not re-derive the deletions, which is <em>Origin</em>'s.</p>
+<h2 id="the-roster">The Roster</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>count</th>
+<th>representation</th>
+<th>components</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connection</td>
+<td>$15$</td>
+<td>adjoint $\mathbf{15}$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>Weyl field</td>
+<td>$8$</td>
+<td>$\mathbf4\oplus\bar{\mathbf4}$</td>
+<td>$16$ states</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$1$</td>
+<td>Hermitian $4\times4$</td>
+<td>$16$ real</td>
+</tr>
+</tbody>
+</table></div>
+<p>Nothing in the table depends on a coefficient, and in particular nothing depends on either quadratic. The
+connection count is the dimension of the algebra. The eight Weyl fields are one quartet and its conjugate, fixed
+by the anomaly and by the one-generation content. The scalar is one Hermitian matrix, and its sixteen is $4^{2}$
+and not $15+1$: the trace component is a field with its own kinetic term until an equation of motion says
+otherwise.</p>
+<p><strong>The scalar's two indices.</strong> The first is the gauge index of the quartet, the second its conjugate's. $\Xi$ is
+a matrix because $\bar\xi\xi$ is one, and $\operatorname{tr}\Xi$ is a singlet because it contracts the two.
+Sixteen components, one singlet, fifteen in the adjoint. The split is a fact about the representation, not a
+condition on the field.</p>
+<p><strong>No constraint is imposed.</strong> The case does not restrict $\Xi$ to be traceless and does not fix
+$\operatorname{tr}\Xi$. A constraint would remove the trace direction from the field; the case removes its mass
+and keeps the direction. The distinction matters because the constrained model has fifteen components and this
+one has sixteen, and only the second can generate a scale along the trace.</p>
+<h2 id="the-census-does-not-move">The Census Does Not Move</h2>
+<p>The parent's census is a ladder of four conditions on the structures the group admits:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>rung</th>
+<th>count</th>
+<th>the condition that produces it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>candidates</td>
+<td>$19$</td>
+<td>every invariant of dimension four or below, one kinetic term per field</td>
+</tr>
+<tr>
+<td>admissible</td>
+<td>$18$</td>
+<td>the total derivative removed</td>
+</tr>
+<tr>
+<td>canonical basis</td>
+<td>$17$</td>
+<td>the second scalar kinetic term removed by a field rescaling</td>
+</tr>
+<tr>
+<td>written</td>
+<td>$11$</td>
+<td>coefficients declared zero, hermitian conjugates counted once</td>
+</tr>
+</tbody>
+</table></div>
+<p>At $\mu_{\Xi}=\mu_{s}=0$ the last rung is nine. The first three are the same numbers, because none of them
+mentions a coefficient: a candidate is a monomial the group can write, and a vanishing coefficient does not stop
+the group from writing the monomial. The case declares two of the nineteen to be absent from its expression; it
+does not remove them from the list of things the group admits.</p>
+<p><strong>Why this matters.</strong> A sentence that says the case "has fewer terms available" is wrong: it has fewer terms
+written and the same terms available. The census is a property of $\mathrm{SU}(4)$ and the roster; the display
+is a property of the case. Conflating them would turn a coefficient choice into a statement about the algebra.</p>
+<p><strong>The count of constants.</strong> The parent's ten is one gauge coupling, two scalar masses, four quartics and three
+Yukawa numbers. The case's eight is the same list with the two masses removed: $8=1+4+3$. The count of
+<em>structures</em> stays nineteen, and the count of <em>rows</em> falls eleven to nine. Three counts, three numbers, and no
+one of them stands for another.</p>
+<h2 id="the-nine-rows-with-gaps-at-four-and-five">The Nine Rows With Gaps at Four and Five</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>row</th>
+<th>term</th>
+<th>coefficient</th>
+<th>at $\mu_{\Xi}=\mu_{s}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$-\tfrac14 F_{\mu\nu}F^{\mu\nu}$</td>
+<td>$g_{4}$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\bar\xi\,iD\!\!\!/\,\xi$</td>
+<td>$g_{4}$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$\operatorname{tr}(D_{\mu}\Xi)^{2}$</td>
+<td>$g_{4}$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$-\mu_{\Xi}\operatorname{tr}\Xi^{2}$</td>
+<td>$\mu_{\Xi}$</td>
+<td><strong>deleted</strong></td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$-\mu_{s}(\operatorname{tr}\Xi)^{2}$</td>
+<td>$\mu_{s}$</td>
+<td><strong>deleted</strong></td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$-\lambda_{1}\operatorname{tr}\Xi^{4}$</td>
+<td>$\lambda_{1}$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>$-\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}$</td>
+<td>$\lambda_{2}$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$8$</td>
+<td>$-\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$</td>
+<td>$\lambda_{3}$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$9$</td>
+<td>$-\lambda_{4}(\operatorname{tr}\Xi)^{4}$</td>
+<td>$\lambda_{4}$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$y\,\bar\xi\Xi_{0}\xi$</td>
+<td>$y$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$11$</td>
+<td>$y'(\operatorname{tr}\Xi)\bar\xi\xi$</td>
+<td>$y'$</td>
+<td>present</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gaps are kept rather than closed. Renumbering would make the case's row $6$ a different object from the
+parent's row $6$, and every cross-reference in the corpus — the two quadratics, the four quartics, the two
+Yukawa rows, the eleven-row census — would silently shift meaning. A gap at $4$–$5$ is a statement that the rows
+were there and are not.</p>
+<p><strong>Two monomials, not one.</strong> $\operatorname{tr}\Xi^{2}$ counts the sixteen components with equal weight;
+$(\operatorname{tr}\Xi)^{2}$ counts only the sum of the four diagonal entries. Deleting both is what makes the
+case scale free: each was the coefficient of a dimension-two term, and no other row carries one.</p>
+<p><strong>What each gap costs.</strong> Row $4$'s deletion makes the fifteen traceless directions massless. Row $5$'s deletion
+makes the trace massless. Neither deletion touches a vertex: the quartic rows still couple the same fields with
+the same contractions, and the Yukawa rows still couple the scalar to the fermion pair.</p>
+<h2 id="the-split-with-both-blocks-massless">The Split, With Both Blocks Massless</h2>
+<p><strong>The decomposition.</strong> Write</p>
+<p>$$
+\Xi=\chi_{a}t_{a}+\frac{s}{4}\mathbb 1,\qquad a=1,\dots,15,\qquad
+\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab},\qquad \operatorname{tr}\Xi=s,
+$$</p>
+<p>so that $\operatorname{tr}\Xi^{2}=\tfrac12\chi_{a}\chi_{a}+\tfrac14 s^{2}$ and the two parts are orthogonal
+under the trace form. In these variables the potential is</p>
+<p>$$
+V=\lambda_{1}\operatorname{tr}\Xi_{0}^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi_{0}^{2}\bigr)^{2}
++\lambda_{3}s^{2}\operatorname{tr}\Xi_{0}^{2}+\lambda_{4}s^{4},\qquad
+\Xi_{0}=\Xi-\tfrac{s}{4}\mathbb 1 .
+$$</p>
+<p>There is no $\tfrac12\mu_{\Xi}\chi^{2}$ and no $\mu_{s}s^{2}$: the two mass terms are exactly the two deleted
+rows, and their absence is what the display above shows.</p>
+<p><strong>Both blocks massless.</strong> At $\Xi=0$ every term in $V$ is quartic or higher, so the Hessian vanishes on the
+fifteen and on the trace alike. The two blocks do not mix at the origin, and they do mix away from it through
+$\lambda_{3}$: the term $s^{2}\operatorname{tr}\Xi_{0}^{2}$ is a quartic coupling between the trace and the
+traceless block, and it is the reason the sixteen cannot be treated as fifteen plus an inert singlet. The trace
+is a dynamical direction with its own quartic, its own kinetic term and a coupling to the fifteen.</p>
+<p><strong>Why the split still matters.</strong> It organises the little group at each reference direction and it is the
+decomposition in which the Hessian is block diagonal at $D$ and at the identity. The split is a coordinate
+choice, not a mass statement; the case's mass statement is that both blocks have zero curvature at the origin.</p>
+<h2 id="the-admissible-quartics-and-the-boundedness-conditions">The Admissible Quartics and the Boundedness Conditions</h2>
+<p>The four quartics are the parent's, and their admissibility is the parent's argument: each is a gauge singlet
+built from traces, each is real for Hermitian $\Xi$, and no field redefinition removes one. The case keeps all
+four.</p>
+<p><strong>Four necessary conditions, and a warning.</strong> On the reference directions the quartic must be non-negative for
+the potential to be bounded below. At the rank-one direction $\hat U=\operatorname{diag}(1,0,0,0)$ and at the
+identity the conditions read</p>
+<p>$$
+\lambda_{1}+\lambda_{2}+\lambda_{3}+\lambda_{4}\ge0,
+\qquad
+\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}\ge0,
+$$</p>
+<p>and on the two-quartic slice they reduce to the familiar $\lambda_{1}+\lambda_{2}\ge0$ and
+$\lambda_{1}+4\lambda_{2}\ge0$. <strong>These four are necessary and are not the cone.</strong> A ray condition tests one
+direction at a time, and a quartic form on a sixteen-dimensional cone can be positive on every reference ray and
+still unbounded below on a mixed direction. The sufficient condition needs a copositivity-type analysis of the
+quartic form, which the action article carries; no article in the category may present the four inequalities as
+if they were the cone.</p>
+<p><strong>Masslessness is not a loss of boundedness.</strong> The quartic still grows as $\phi^{4}$ away from the origin, so
+the sixteen are stabilised at large field even though none of them has a mass at zero field. The two statements
+are about different regimes and the article keeps them apart.</p>
+<h2 id="the-boundary-six-declared-zeros-and-one-angle">The Boundary: Six Declared Zeros and One Angle</h2>
+<p>The parent declares six structures zero, and the case inherits the declarations unchanged, because none of them
+mentions a quadratic coefficient:</p>
+<ul>
+<li>the bare fermion mass $\bar\xi\xi$, excluded because the phase builds no mass from a coupling;</li>
+<li>the two cubics $\operatorname{tr}\Xi^{3}$ and $\operatorname{tr}\Xi^{3}\operatorname{tr}\Xi$, allowed by the
+  group and unnecessary;</li>
+<li>the remaining contractions the census lists and the coefficients set to zero, each with its warrant.</li>
+</ul>
+<p><strong>$\theta_{4}$ is not one of the six.</strong> It multiplies a total derivative, so the fourth census condition removed
+it before the row count began, and it survives as an angle with no row. A total derivative does not notice a
+mass coefficient, so the angle is untouched by either deletion.</p>
+<p><strong>The fifth quartic is not revived.</strong> The parent's census admits a fifth quartic contraction and the parent
+declares it zero; the case has no reason to change that declaration. Deleting a mass cannot make an interaction
+admissible that was not admissible before, and it cannot make a declared zero into a written row.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The roster is unchanged: fifteen connections, eight Weyl fields, one Hermitian scalar.</li>
+<li>The census is unchanged at its first three rungs: $19$, $18$, $17$; the written rung falls $11\to9$.</li>
+<li>The constants fall $10\to8=1+4+3$; the structures stay $19$.</li>
+<li>The nine written rows carry gaps at $4$ and $5$, and no row is renumbered.</li>
+<li>The potential in the $\chi,s$ variables has no quadratic term in either block.</li>
+<li>Both blocks are massless at $\Xi=0$, and the trace is a dynamical field, not a spectator.</li>
+<li>The four ray inequalities are stated as necessary checks, not as the boundedness cone.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Two row deletions change neither the roster nor the census: fifteen connections, eight Weyl fields, one
+   Hermitian scalar, nineteen structures admitted and seventeen canonical.</li>
+<li>The written list falls to nine rows with gaps at four and five, and the constant count to $8=1+4+3$.</li>
+<li>The split $\Xi=\chi_{a}t_{a}+\tfrac{s}{4}\mathbb 1$ shows the potential with no quadratic term in either
+   block.</li>
+<li>Both the fifteen and the trace are massless at the origin, and the trace is dynamical rather than a
+   spectator, coupled to the fifteen through $\lambda_{3}$.</li>
+<li>The four ray inequalities are necessary checks on the boundedness cone and are not the cone itself.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Nothing about the fields or the admissible structures moves when both quadratics are deleted — only the written
+list, which falls to nine rows, and the reading of the sixteen, which becomes sixteen dynamical massless
+directions with a genuine trace.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$s$</td>
+<td>$\operatorname{tr}\Xi$, the trace component</td>
+</tr>
+<tr>
+<td>$\chi_{a}$</td>
+<td>the fifteen traceless coefficients, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>$\Xi-\tfrac{s}{4}\mathbb 1$, the traceless part</td>
+</tr>
+<tr>
+<td>$f(\hat U)$</td>
+<td>the quartic shape on the unit sphere</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-this-article-does-not-do">What This Article Does Not Do</h2>
+<p>It does not re-derive the census, which is the parent's. It does not write the action or the boundedness
+analysis, which the density article does. It does not compute the spectrum, which the solutions article does. It
+does not separate the case from its neighbours, which the neighbouring-objects article does.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-density-and-the-action-of-the-massless-scalar-case.html">The Density and the Action of the Massless-Scalar Case</a>. The nine rows written once, and the four reference values.</li>
+<li><a href="the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html">The Content Above $M_{\mathrm{VR}}$</a>. The parent's roster.</li>
+<li><a href="the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html">The Census Above $M_{\mathrm{VR}}$</a>. The four rungs.</li>
+<li><a href="five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits.html">Five Quartics and Three Cubics Above $M_{\mathrm{VR}}$</a>. What the matrix admits and a doublet does not.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

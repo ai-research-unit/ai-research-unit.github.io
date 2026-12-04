@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases and Approximations of the Massless-Scalar Case: The Scalar Branch, the Corners and the Scale-Invariant Points (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case is the unique meet of the two single deletions — nine rows, eight constants, three blocks, sixteen at zero — a point and not a limit, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-and-approximations-of-the-massless-scalar-case-the-scalar-branch-the-corners-and-the-scale-invariant-points-simplified"><strong>The Particular Cases and Approximations of the Massless-Scalar Case: The Scalar Branch, the Corners and the Scale-Invariant Points (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-particular-cases-and-approximations-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case is the unique meet of the two single deletions — nine rows, eight constants, three blocks,
+sixteen at zero — a point and not a limit, and the only one of the tree's three scale-invariant points whose
+invariance is a property of an interaction.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-lattice">1. The lattice</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>rows</th>
+<th>types</th>
+<th>constants</th>
+<th>blocks</th>
+<th>ledger</th>
+<th>spectrum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>parent</td>
+<td>$11$</td>
+<td>$7$</td>
+<td>$10$</td>
+<td>$4$</td>
+<td>$15=10+5$</td>
+<td>$15$ at $\mu_{\Xi}$, $1$ at $\mu_{\Xi}+4\mu_{s}$</td>
+</tr>
+<tr>
+<td>degenerate-scalar</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$9$</td>
+<td>$4$</td>
+<td>$14=9+5$</td>
+<td>$16$ at $\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>massless-traceless</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$9$</td>
+<td>$4$</td>
+<td>$14=9+5$</td>
+<td>$15$ at $0$, $1$ at $4\mu_{s}$</td>
+</tr>
+<tr>
+<td><strong>massless-scalar</strong></td>
+<td>$9$</td>
+<td>$7$</td>
+<td>$8$</td>
+<td>$3$</td>
+<td>$13=8+5$</td>
+<td>$16$ at $0$</td>
+</tr>
+<tr>
+<td>no-potential</td>
+<td>$5$</td>
+<td>---</td>
+<td>---</td>
+<td>$3$</td>
+<td>---</td>
+<td>$16$ at $0$, no quartic</td>
+</tr>
+</tbody>
+</table></div>
+<p>The meet is unique and order-independent; the two single deletions are incomparable, and both sit above this case.
+Every entry is a <em>model</em>, and the lattice has a partial order, not a metric.</p>
+<h3 id="2-point-not-limit">2. Point, not limit</h3>
+<p>$\mu_{\Xi}$ owns row $4$, $\mu_{s}$ owns row $5$. So the deletions are values, not limits: no error bar in either
+mass. The physical regime "both masses negligible compared with $\lambda\phi^{2}$" is a different statement with its
+own bar. The distinction bites in $A$: in the limit reading $A$ would contain the masses; in the point reading it is
+the quartic-squared expression, and that is the transmutation exponent's.</p>
+<h3 id="3-the-corners">3. The corners</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>what is deleted</th>
+<th>effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>force-free</td>
+<td>$g_{4}=0$</td>
+<td>six rows, four types, six constants; $A$ loses its gauge term</td>
+</tr>
+<tr>
+<td>traceless-Yukawa</td>
+<td>$y'=0$</td>
+<td>eight rows; masses $\phi y\hat u_{i}$ only</td>
+</tr>
+<tr>
+<td>trace-Yukawa</td>
+<td>$y=0$</td>
+<td>eight rows; masses through $\operatorname{tr}\hat U$ only</td>
+</tr>
+<tr>
+<td>no-Yukawa</td>
+<td>$y=y'=0$</td>
+<td>fermions decouple; $A$ loses its fermion term</td>
+</tr>
+<tr>
+<td>no-angle</td>
+<td>$\theta_{4}=0$</td>
+<td>no count changes</td>
+</tr>
+<tr>
+<td>no-self-coupling</td>
+<td>$\lambda_{i}=0$</td>
+<td>masses back, scalar Gaussian: the case's opposite corner</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each is a composition of deletions, not a category.</p>
+<h3 id="4-three-scale-invariant-points">4. Three scale-invariant points</h3>
+<p>This one (interacting), the no-potential case (Gaussian scalar), the free massless case (free). Only this one's
+invariance is a property of an interaction, and only an interaction has a logarithm to generate a scale with — which
+is why the category's transmutation lives here. A five-quartic traceless point would be a fourth, and the article
+does not claim it.</p>
+<h3 id="5-the-approximations">5. The approximations</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>approximation</th>
+<th>bar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one loop</td>
+<td>$O(\lambda^{2}/16\pi^{2})$ relative</td>
+</tr>
+<tr>
+<td>leading log</td>
+<td>$O(1/\ln)$</td>
+</tr>
+<tr>
+<td>small quartics</td>
+<td>$O(f/A)$</td>
+</tr>
+<tr>
+<td>mean field</td>
+<td>$O(1/16)$</td>
+</tr>
+<tr>
+<td>WKB/eikonal</td>
+<td>$O(\partial^{2}\phi/\phi^{3})$</td>
+</tr>
+</tbody>
+</table></div>
+<p>None of these is the deletion's; the deletion is exact. And the one the case <strong>forbids</strong> is any large-mass expansion:
+there is no mass to expand in.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the per-corner ledgers' derivations, the fourth-point discussion, and further
+  reading.</li>
+</ul>
+<p>Kept: the lattice table with the meet's uniqueness; the point-not-limit rule and where it bites; the six corners;
+the three scale-invariant points with the interacting one singled out; the bars table and the forbidden expansion.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

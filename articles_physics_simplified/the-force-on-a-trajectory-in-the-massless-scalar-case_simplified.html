@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Force on a Trajectory in the Massless-Scalar Case: Both Wong Terms and a Scale-Free Scalar Force (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Both Wong terms survive — they contain no scalar coefficient — and the scalar force is the quartic gradient alone: cubic, scale-free, and on all…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-force-on-a-trajectory-in-the-massless-scalar-case-both-wong-terms-and-a-scale-free-scalar-force-simplified"><strong>The Force on a Trajectory in the Massless-Scalar Case: Both Wong Terms and a Scale-Free Scalar Force (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-force-on-a-trajectory-in-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Both Wong terms survive — they contain no scalar coefficient — and the scalar force is the quartic
+gradient alone: cubic, scale-free, and on all sixteen directions. At $\Xi=0$ it vanishes identically; along a flat
+ray it vanishes; a massless trajectory therefore carries no scalar force at tree level, and the loop supplies the
+mass and the restoring curvature together.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-system">1. The system</h3>
+<p>$$
+\frac{dx^{\mu}}{d\tau}=u^{\mu},\qquad
+m\frac{du^{\mu}}{d\tau}=g_{4}Q_{a}F^{\mu\nu}_{a}u_{\nu}-\partial^{\mu}V,\qquad
+\frac{dQ}{d\tau}=-ig_{4}\bigl[A_{\mu}u^{\mu},Q\bigr].
+$$</p>
+<p>The precession and the Lorentz force are built from $g_{4}$, $A_{\mu}$, $F_{\mu\nu}$, $Q$ and nothing else, so the
+two deletions do not reach them. $Q_{a}Q_{a}$ is conserved because the precession is a unitary rotation of $Q$ —
+the check that the case has not silently broken the colour Casimir.</p>
+<h3 id="2-the-trajectorys-mass">2. The trajectory's mass</h3>
+<p>$$
+m_{i}=\phi\bigl(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U\bigr).
+$$</p>
+<p>At $\Xi=0$ every $m_{i}=0$: the worldline is massless and its acceleration is purely gauge. The trajectory's mass is
+the <em>fermion's</em>, from the Yukawa rows; the deleted $\mu_{\Xi}$, $\mu_{s}$ were the <em>scalar's</em>. So a trajectory is
+massive only when the condensate is displaced — the force-level form of "the condensate is the sole origin of the
+scale".</p>
+<h3 id="3-the-scalar-force">3. The scalar force</h3>
+<p>$$
+-\frac{\partial V}{\partial\Xi}=-4\lambda_{1}\Xi^{3}-4\lambda_{2}\operatorname{tr}(\Xi^{2})\Xi
+-2\lambda_{3}(\operatorname{tr}\Xi)\operatorname{tr}\Xi^{2}\,\mathbb 1
+-2\lambda_{3}(\operatorname{tr}\Xi)^{2}\Xi
+-4\lambda_{4}(\operatorname{tr}\Xi)^{3}\,\mathbb 1 .
+$$</p>
+<p>Homogeneous of degree three. No linear term, no constant, no scale. Three consequences: it vanishes identically at
+$\Xi=0$; it vanishes along a flat ray, so the classical dynamics picks neither amplitude nor direction; and it has
+no length in it, the only length being $\phi_{*}$. The trace's force is cubic like the rest — not the sibling's
+linear $-\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$.</p>
+<h3 id="4-the-consistency-condition">4. The consistency condition</h3>
+<p>A massless worldline's total force must be orthogonal to its tangent $u$. The gauge force is, identically. The
+scalar force is orthogonal to $u$ only where $\partial V$ is, and at tree level a massless trajectory can only sit
+where $\partial V=0$. So the tree-level consistency holds, but only because the trajectory is stuck in the flat
+manifold: <strong>the scalar cannot accelerate a massless trajectory here, not because the coupling vanishes but because
+the force vanishes exactly where the mass does.</strong></p>
+<h3 id="5-how-the-loop-resolves-it">5. How the loop resolves it</h3>
+<p>$V_{\mathrm{eff}}$ is not flat. At $\phi_{*}\hat U_{*}$ the trajectory has $m_{i}\neq0$ and the scalar force is
+zero with nonzero curvature. The mass that makes the force consistent and the curvature that makes it restoring
+arrive in the same term — the loop.</p>
+<h3 id="6-three-regimes">6. Three regimes</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>$m$</th>
+<th>scalar force</th>
+<th>what moves the trajectory</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi=0$</td>
+<td>$0$</td>
+<td>$0$</td>
+<td>gauge force only, and only if $F\neq0$</td>
+</tr>
+<tr>
+<td>displaced, tree</td>
+<td>$\phi$-dependent</td>
+<td>cubic, tangent to the flat manifold</td>
+<td>gauge force; no scalar acceleration along the flat direction</td>
+</tr>
+<tr>
+<td>one-loop minimum</td>
+<td>nonzero</td>
+<td>zero at the minimum, restoring about it</td>
+<td>gauge force and curvature</td>
+</tr>
+</tbody>
+</table></div>
+<p>In the parent a displaced trajectory oscillated about the origin with frequency $\sqrt{2\mu_{\Xi}}$; here it
+coasts.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the paragraph on the four-potential's equation, the leading-order rescaling
+  argument and the one-loop gradient's explicit form, and further reading.</li>
+</ul>
+<p>Kept: the Wong system with both terms' provenance and the Casimir check; the trajectory mass and the two-mass
+distinction; the cubic gradient with its three consequences; the consistency condition and the loop's resolution;
+the three regimes.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Equations of the Massless-Scalar Case: Sixteen Massless Directions and the Dilaton — Biquaternion Universe</title>
+  <meta name="description" content="The question. Read the field as a fluid — a polar chart of densities, a frame, vorticities, a continuity identity. What is the fluid when all sixteen…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-equations-of-the-massless-scalar-case-sixteen-massless-directions-and-the-dilaton"><strong>The Fluid Equations of the Massless-Scalar Case: Sixteen Massless Directions and the Dilaton</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fluid-equations-of-the-massless-scalar-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Read the field as a fluid — a polar chart of densities, a frame, vorticities, a continuity
+identity. What is the fluid when all sixteen directions are flat and there is no mass parameter to set a scale of
+stiffness?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{fifteen vorticities and the chart are untouched};\ \text{all sixteen densities lose their linear term};\ \text{the radial Euler equation is purely quartic, so the fluid has no stiffness of its own and cannot choose its density.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, the chart $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ and the fifteen
+vorticities contain no coefficient at all, so the case inherits them whole — including the continuity identity,
+which is an identity because the chart quotients the phases. Second, where the sibling had one gapped density (the
+trace) and three flat ones per direction, here all sixteen are flat: every density's restoring force is a cubic
+polynomial and the small-amplitude frequency vanishes with the amplitude. Third, the radial Euler equation loses
+its only linear term and becomes quartic, so the fluid's pressure is $\propto\rho^{4}$ at tree level, vanishes with
+the density, and supplies no scale at which the fluid is stiff — the chart's way of saying the amplitude is the
+loop's.</p>
+<p><strong>What is sharper here than in the sibling case.</strong> The sibling's fluid had a massive spectator: one density
+oscillated at $2\sqrt{\mu_{s}}$ and could be integrated out, leaving a fifteen-component fluid with a source. Here
+there is no spectator, so the fluid is sixteen-dimensional and degenerate, and the one-loop potential is the only
+thing that can give it a stiffness. The EOS's change from quartic to massive is the condensate's formation, and the
+fluid article is where that is visible as an equation rather than as a spectrum.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, classical fluid plus the one-loop mass insertion
+stated as a modification. The polar chart is cited, not re-derived.</p>
+<p><strong>Position.</strong> The fluid article of <em>Biquaternion Universe Primordial Model Massless-Scalar</em>. It states the chart,
+the lost linear terms, the densities, the dilaton and the one-loop insertion; it does not re-derive the chart and
+does not compute the EOS's numbers, which are the thermodynamics article's.</p>
+<h2 id="the-chart">The Chart</h2>
+<p>$$
+\Xi=U_{\mathrm{frm}}\,P\,U_{\mathrm{frm}}^{\dagger},
+\qquad
+P=\operatorname{diag}(\rho_{1},\dots,\rho_{4}),
+\qquad
+U_{\mathrm{frm}}\in\mathrm{SU}(4)/\mathrm{U}(1)^{3},
+$$</p>
+<p>with twelve frame parameters and four densities. The chart is the polar decomposition of a Hermitian matrix and is
+independent of every coefficient; the case inherits it whole.</p>
+<p><strong>The four densities.</strong> Their gradient equations come from the diagonal part of the matrix equation. In the parent
+each carries $\mu_{\Xi}$ through $-\mu_{\Xi}\Xi$; here that term is absent:</p>
+<p>$$
+\partial_{\imath}\partial^{\imath}\rho_{k}+\frac{\partial V}{\partial\rho_{k}}=0,
+\qquad
+\frac{\partial V}{\partial\rho_{k}}\Big|_{\mu_{\Xi}=0}=\text{a quartic polynomial in the }\rho\text{'s}.
+$$</p>
+<p><strong>The fifteen vorticities.</strong></p>
+<p>$$
+\Omega_{\imath,kl}=\frac{\bigl[U_{\mathrm{frm}}^{\dagger}D_{\imath}\Xi\,U_{\mathrm{frm}}\bigr]_{kl}}{\rho_{l}-\rho_{k}},
+\qquad k\neq l,
+$$</p>
+<p>a decomposition of the covariant derivative containing no coefficient. Fifteen of them, as in the parent, and the
+case's deletions do not touch a single one.</p>
+<p><strong>Continuity.</strong> It remains an identity and not an equation, because the chart quotients the four phases. The case
+inherits the identity and the reason for it.</p>
+<p><strong>The one structural difference.</strong> The chart's degeneracy structure is the parent's, but the <em>labels</em> are not: the
+four densities are on an equal footing at tree level here, because the potential is symmetric under the full
+$\mathrm{SU}(4)$ and there is no mass term to distinguish the trace combination. A reader of the parent's chart who
+looks for the privileged diagonal direction will not find it; it appears at one loop, when the Hessian at
+$\phi_{*}\hat U_{*}$ distinguishes directions.</p>
+<h2 id="what-loses-its-linear-term-all-sixteen-times">What Loses Its Linear Term, All Sixteen Times</h2>
+<p><strong>The densities' restoring force.</strong> In the parent $-\mu_{\Xi}\rho_{k}$ gives each density a linear restoring force
+about the origin and hence $\omega^{2}\sim\mu_{\Xi}$ at small amplitude. At $\mu_{\Xi}=0$ the force is a cubic
+polynomial and the frequency is amplitude-dependent:</p>
+<p>$$
+\omega^{2}\sim\lambda\,\rho^{2}\quad\text{instead of}\quad \mu_{\Xi}+\lambda\rho^{2}.
+$$</p>
+<p><strong>The count of flat densities.</strong> All four per direction, and there are four directions in the diagonal chart, so
+sixteen — but the counting is better done in the canonical basis: the sixteen real components, each with a
+potential whose expansion about zero begins at cubic order. So the fluid's small oscillations about the symmetric
+point are quartic in all sixteen directions, and the linear-response regime of the parent does not exist here.</p>
+<p><strong>Why the trace is not a spectator.</strong> In the sibling one combination of the densities — the trace — kept $4\mu_{s}$
+and oscillated at $2\sqrt{\mu_{s}}$ at zero amplitude. Here the trace combination has no such term either: the
+potential $\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$ is cubic in the fields, so it contributes
+a cubic force and not a linear one. The trace direction is distinguished by its <em>coupling</em> and not by its mass,
+which is the fluid statement of the identity article's "the classical trace vanishes everywhere".</p>
+<p><strong>Why this matters for a condensate.</strong> A fluid whose pressure supports it against collapse is a fluid with a
+stiffness, i.e. with a scale. Here the sixteen's pressure is $p\propto\rho^{4}$, vanishes with the density, and
+supplies no scale at which the fluid is stiff. So the fluid cannot choose its own density, which is the chart's
+way of saying the amplitude is the loop's.</p>
+<h2 id="the-charts-two-limits">The Chart's Two Limits</h2>
+<p><strong>Small amplitude.</strong> Quartic in all sixteen directions. Any perturbative treatment of the fluid must expand in
+$\rho$, not about a mass, and the expansion's parameter is $\lambda\rho^{2}/\mu^{2}$ rather than $\mu_{\Xi}/\mu^{2}$.</p>
+<p><strong>Large amplitude.</strong> The quartics dominate and the case's fluid and the parent's converge: at $\rho\gg\mu_{\Xi}$ the
+mass term is negligible against the quartic. So the case's fluid differs from the parent's in the infrared of the
+field amplitude and not in the ultraviolet.</p>
+<p><strong>On an edge of the bounded cone.</strong> The flat manifold there — the rank-one orbit on the negative edge, the
+even-split orbit on the positive one — is a set of stationary configurations: every point has zero gradient, so the
+fluid can sit anywhere on it at tree level. The vorticities along the orbit are nonzero only if the frame is
+<em>chosen</em> to vary; a uniform configuration has all fifteen zero and is stationary. That is the fluid picture of the
+flat direction, and here it is not one edge but the whole cone's interior as well, because every amplitude is
+stationary.</p>
+<p><strong>The limit that is not a limit.</strong> $\mu_{\Xi}\to0$ is not how the case is reached: the case has no term, and the
+fluid's equations are not the parent's with a small parameter. The two agree numerically at large amplitude and
+differ in what they claim, exactly as the particular-cases article's point-not-limit rule says.</p>
+<h2 id="the-densities-in-the-polar-chart">The Densities in the Polar Chart</h2>
+<p><strong>The chart.</strong> Writing $\Xi=\phi\hat U$ with $\operatorname{tr}\hat U^{2}=1$, the four densities of the fluid
+description are the amplitude $\phi$, the energy density, the momentum density along the orbit, and the adjoint
+charge $\rho_{a}$ of the $\mathrm{SU}(4)$ current:</p>
+<p>$$
+\varepsilon=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}+V(\phi\hat U),
+\qquad
+p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}-V,
+$$</p>
+<p>$$
+\rho_{a}=\phi^{2}\operatorname{tr}\bigl(\hat U[t_{a},\dot{\hat U}]\bigr).
+$$</p>
+<p>The amplitude and the direction carry separate kinetic energies, and the charge is the direction's angular
+momentum. The four equations are the conservation of $\varepsilon$, of the momentum, of $\rho_{a}$, and the Euler
+equation for $\phi$.</p>
+<p><strong>What is removed.</strong> The Euler equation for $\phi$ contains $\partial V/\partial\phi$, which in the parent has the
+linear term $2\mu_{\Xi}\phi$. Its absence is the article's boxed claim: the radial equation loses its linear term
+and becomes purely quartic, so $\phi=0$ is a solution for every direction and every amplitude of the other fields.</p>
+<p><strong>The radial equation, written.</strong> With $V=\phi^{4}f(\hat U)$ at tree level and the kinetic term
+$\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}$,</p>
+<p>$$
+\ddot\phi-\phi\operatorname{tr}\dot{\hat U}^{2}+4f(\hat U)\phi^{3}=0
+$$</p>
+<p>on a homogeneous background, and the last term is the whole force: cubic in $\phi$, with no linear piece. The middle
+term is the centrifugal one — the shape's rotation pulls the amplitude outward — and it is why a spinning
+configuration's amplitude does not sit where a static one's does. With the shape at rest the equation is
+$\ddot\phi=-4f\phi^{3}$, whose solutions are not harmonic.</p>
+<p><strong>The charge's equation is untouched.</strong> $\dot\rho_{a}=0$ follows from the $\mathrm{SU}(4)$ invariance of the
+potential, and no coefficient in it carries a mass. So the case's fluid has the same conserved charges as the
+parent's and a different radial dynamics — the reason the result can be stated as one sentence about one term.</p>
+<p><strong>The dilaton.</strong> The radial coordinate $\phi$ is the dilaton of the identity article, and its equation is the one
+just written. At one loop the term $4f\phi^{3}$ becomes $4\phi^{3}(f+A\ln(\phi^{2}/\mu^{2})+A/2)$, whose zero is
+the minimum and whose slope there is the dilaton's mass squared. So the fluid's radial equation and the
+transmutation article's stationary point are the same equation.</p>
+<h2 id="the-frequency-at-small-amplitude">The Frequency at Small Amplitude</h2>
+<p><strong>The oscillator's frequency.</strong> Linearising the radial equation about a small amplitude $\phi_{0}$ in a fixed
+direction, the restoring term is $12f\phi_{0}^{2}$, so</p>
+<p>$$
+\omega^{2}=12f(\hat U)\,\phi_{0}^{2},
+$$</p>
+<p>which vanishes with the amplitude: there is no frequency at zero amplitude, and the "oscillation" about $\Xi=0$ is
+not an oscillation at all but a coast. That is the fluid's version of "the Hessian vanishes on the sixteen".</p>
+<p><strong>The approach to $\Xi=0$.</strong> A trajectory released at rest at $\phi_{0}$ reaches $\phi=0$ in a finite time
+$\propto1/\sqrt{f}\phi_{0}$, because the force is cubic and the equation is $\ddot\phi\propto-\phi^{3}$ — the
+Euler-elastica time, not a sine. A reader expecting exponential approach has used the parent's linear term.</p>
+<p><strong>The one-loop frequency.</strong> At the minimum the curvature is $8A\phi_{*}^{2}$ in the radial direction and
+$2h_{i}\phi_{*}^{2}$ in the shape directions, so the fluid has one dilaton frequency $\sqrt{8A}\,\phi_{*}$ and
+fifteen shape frequencies $\sqrt{2h_{i}}\,\phi_{*}$. The ratios are the coefficients', and the common factor is the
+transmuted scale.</p>
+<h2 id="the-one-loop-insertion">The One-Loop Insertion</h2>
+<p><strong>What it adds.</strong> The effective potential's quadratic term in the fluctuation is an effective mass
+$m_{i}^{2}=h_{i}^{\mathrm{eff}}\phi^{2}$, so the fluid's pressure acquires a term that is not quartic:</p>
+<p>$$
+p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}-V_{0}-V_{1},
+\qquad
+V_{1}=\phi^{4}\bigl[A\ln(\phi^{2}/\mu^{2})+B\bigr],
+$$</p>
+<p>and the radial equation gains the logarithm's derivative, $4A\phi^{3}(\ln+1/2)$. That is a <em>cubic</em> modification, not
+a linear one: the one-loop potential is still homogeneous of degree four up to the logarithm, so the fluid remains
+stiffness-free except through the logarithm's scale.</p>
+<p><strong>Why this is the right way to say it.</strong> The fluid does not acquire a mass term from the loop; it acquires a
+preferred amplitude and, about that amplitude, a curvature. The distinction is the same as in the identity
+article: the loop breaks the dilatation, it does not add a mass parameter to the action. A fluid article that
+inserted "$+\mu^{2}\phi^{2}$" would have written the parent's term, which is the one thing the case does not have.</p>
+<p><strong>What the insertion does to the EOS.</strong> At tree level $p=\rho/3$ only in the radiation sense of a homogeneous
+oscillating scalar; for a condensate at rest $p=-V$ and $w=-1$. The one-loop potential's negative value at the
+minimum makes the condensate's $w$ slightly above $-1$, by an amount $O(A)$. The thermodynamics article carries the
+numbers; here the point is that the fluid's EOS is a function of the amplitude and the amplitude is the loop's.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not re-derive the polar chart or the vorticity decomposition. It does not solve the radial equation, which
+is not integrable in closed form for a general direction; it states the small- and large-amplitude limits. It does
+not compute the EOS's numbers or the entropy, which are the thermodynamics article's. It does not treat
+inhomogeneous configurations, where the gradient terms make the fluid's vorticity dynamics nontrivial.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The chart and the fifteen vorticities contain no coefficient; continuity is an identity.</li>
+<li>At $\mu_{\Xi}=0$ every density's force is a cubic polynomial and $\omega^{2}=12f\phi_{0}^{2}$ vanishes with the
+   amplitude.</li>
+<li>The trace combination has no $4\mu_{s}$ either; the trace direction is distinguished by its coupling, not its
+   mass.</li>
+<li>The radial equation's force term is $4f\phi^{3}$, cubic, with no linear piece.</li>
+<li>$\dot\rho_{a}=0$ is untouched by the deletions.</li>
+<li>The one-loop insertion is a cubic modification plus the logarithm, not a mass term.</li>
+<li>At the minimum: one dilaton frequency $\sqrt{8A}\,\phi_{*}$ and fifteen $\sqrt{2h_{i}}\,\phi_{*}$.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The polar chart, the fifteen vorticities and the continuity identity are inherited whole, because they contain
+   no coefficient.</li>
+<li>All sixteen densities lose their linear term, so the small-amplitude frequency is $\omega^{2}=12f\phi_{0}^{2}$ and
+   vanishes with the amplitude.</li>
+<li>The radial Euler equation becomes purely quartic, so the fluid's pressure vanishes with the density and supplies
+   no stiffness: it cannot choose its own density.</li>
+<li>The conserved adjoint charges are untouched; the dilaton is the radial coordinate and its equation is the
+   transmutation article's stationary condition.</li>
+<li>The one-loop potential inserts a cubic modification and a logarithm, not a mass term, and at the minimum the
+   fluid has one dilaton and fifteen shape frequencies, all proportional to $\phi_{*}$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Sixteen flat densities, fifteen inherited vorticities, a purely quartic radial equation and a dilaton whose
+frequency exists only because the loop made one.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\rho_{k}$</td>
+<td>the four diagonal densities</td>
+</tr>
+<tr>
+<td>$\Omega_{\imath,kl}$</td>
+<td>the fifteen vorticities</td>
+</tr>
+<tr>
+<td>$\phi$, $\hat U$</td>
+<td>the dilaton and the shape</td>
+</tr>
+<tr>
+<td>$f(\hat U)$</td>
+<td>the tree potential's shape function, $V_{0}=\phi^{4}f$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="su4-fluid-equations-from-the-primordial-action.html">The $\mathrm{SU}(4)$ Fluid Equations from the Primordial Action: Fifteen Vorticities, a Four-Component Condensate and One Covariant Continuity</a>. The chart.</li>
+<li><a href="the-thermodynamics-of-the-massless-scalar-case.html">The Thermodynamics of the Massless-Scalar Case</a>. The EOS and the count.</li>
+<li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case</a>. The dilaton.</li>
+<li><a href="the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case</a>. The amplitude and the spectrum.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

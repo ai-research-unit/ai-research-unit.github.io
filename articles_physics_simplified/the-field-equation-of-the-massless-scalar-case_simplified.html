@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation of the Massless-Scalar Case: Sixteen Zero Modes and a Quartic Only (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. With both quadratics deleted the scalar equation has no linear term at all, so it linearises at to a free massless equation on all sixteen…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-of-the-massless-scalar-case-sixteen-zero-modes-and-a-quartic-only-simplified"><strong>The Field Equation of the Massless-Scalar Case: Sixteen Zero Modes and a Quartic Only (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-field-equation-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> With both quadratics deleted the scalar equation has no linear term at all, so it linearises at
+$\Xi=0$ to a free massless equation on all sixteen components — no $15+1$ split, no gap — and, because the
+potential is homogeneous, it has no constant solution with $\phi\neq0$ inside the boundedness cone. The
+connection and fermion equations are the parent's.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-scalar-equation-and-what-is-missing">1. The scalar equation, and what is missing</h3>
+<p>$$
+D^{2}\Xi+2\lambda_{1}\Xi^{3}+2\lambda_{2}\operatorname{tr}(\Xi^{2})\Xi
++\lambda_{3}\bigl[\operatorname{tr}\Xi\,\operatorname{tr}(\Xi^{2})\mathbb 1+(\operatorname{tr}\Xi)^{2}\Xi\bigr]
++2\lambda_{4}(\operatorname{tr}\Xi)^{3}\mathbb 1=0 .
+$$</p>
+<p>The parent's two linear terms $+\mu_{\Xi}\Xi$ and $+\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$ are gone. Every
+non-derivative term is cubic: $\Xi^{3}$, $\operatorname{tr}(\Xi^{2})\Xi$,
+$\operatorname{tr}\Xi\operatorname{tr}(\Xi^{2})\mathbb 1$, $(\operatorname{tr}\Xi)^{2}\Xi$,
+$(\operatorname{tr}\Xi)^{3}\mathbb 1$.</p>
+<h3 id="2-at-the-symmetric-point">2. At the symmetric point</h3>
+<p>All cubic terms vanish at first order, so</p>
+<p>$$
+D^{2}\delta\Xi=0\quad\text{on all sixteen components},
+$$</p>
+<p>one equation rather than two, with no trace mass and no trace–traceless mixing. In the sibling case the
+surviving $\mu_{s}$ left the trace at $4\mu_{s}$; here nothing does.</p>
+<h3 id="3-the-other-two-equations-do-not-move">3. The other two equations do not move</h3>
+<p>The connection equation $D_{\mu}F^{\mu\nu}=g_{4}J^{\nu}$ is the parent's character for character, the scalar
+current vanishes at $\Xi=0$ and no Proca mass appears. The fermion equation is the parent's and its mass matrix
+$\mathbb M=yvD+4y't\,\mathbb 1$ vanishes at $\Xi=0$ because both structures are proportional to the scalar.</p>
+<h3 id="4-component-by-component">4. Component by component</h3>
+<p>Contracting with $t_{a}$ (and using $\operatorname{tr}t_{a}=0$) gives</p>
+<p>$$
+\partial^{2}\chi_{a}+4\lambda_{1}\operatorname{tr}\bigl(\Xi^{3}t_{a}\bigr)
++\Bigl(4\lambda_{2}\operatorname{tr}\Xi^{2}+2\lambda_{3}(\operatorname{tr}\Xi)^{2}\Bigr)\operatorname{tr}\bigl(\Xi t_{a}\bigr)=0,
+$$</p>
+<p>homogeneous; the trace projection gives</p>
+<p>$$
+\partial^{2}s+2\lambda_{1}\operatorname{tr}\Xi^{3}
++\bigl(2\lambda_{2}+4\lambda_{3}\bigr)s\operatorname{tr}\Xi^{2}
++\bigl(\lambda_{3}+8\lambda_{4}\bigr)s^{3}=0,
+$$</p>
+<p>whose only inhomogeneous term is the source $2\lambda_{1}\operatorname{tr}\Xi^{3}$. The trace is driven by a
+non-zero traceless background and is not restored by any mass.</p>
+<h3 id="5-the-constant-configuration-problem">5. The constant-configuration problem</h3>
+<p>Homogeneity gives $\Xi\cdot\partial V/\partial\Xi=4V$, so a constant solution with $\partial V/\partial\Xi=0$ has
+$V=0$, which inside the cone happens only at $\Xi=0$. The tree therefore has no condensate. At fixed amplitude
+the stationarity condition is a single cubic matrix relation,</p>
+<p>$$
+4\lambda_{1}\Xi^{3}+\bigl(4\lambda_{2}\operatorname{tr}\Xi^{2}+2\lambda_{3}(\operatorname{tr}\Xi)^{2}-\nu\bigr)\Xi
++\bigl(2\lambda_{3}\operatorname{tr}\Xi\,\operatorname{tr}\Xi^{2}+4\lambda_{4}(\operatorname{tr}\Xi)^{3}\bigr)\mathbb 1=0,
+$$</p>
+<p>so every eigenvalue obeys the same cubic and each stationary direction has at most three distinct eigenvalues.</p>
+<h3 id="6-the-dilatation-as-a-family-of-solutions">6. The dilatation as a family of solutions</h3>
+<p>If $\Xi(x)$ solves the equation so does $e^{\omega}\Xi(e^{\omega}x)$, term by term. The solution set is
+therefore a one-parameter family with no preferred amplitude: no classical solution carries a scale, so the
+condensate's scale must come from the loop.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The fluctuation operator and its symbol table, the checks list, the notation table, the chart remark on the
+  canonical normalisation of $s$, and further reading.</li>
+</ul>
+<p>Kept: the equation with its two missing terms and the cubicity of everything that remains; the linearisation;
+the two unchanged equations; both component projections with the cubic source; the homogeneity argument and the
+cubic matrix relation; and the dilatation as a family of solutions.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

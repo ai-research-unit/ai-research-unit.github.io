@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Density and the Action of the Massless-Scalar Case: The Nine-Row Display at $\mu_{\Xi}=\mu_{s}=0$ (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The action is the parent&#x27;s nine-row display with the two quadratic terms removed; the potential is the four quartics alone, homogeneous of degree…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-density-and-the-action-of-the-massless-scalar-case-the-nine-row-display-at-math0-simplified"><strong>The Density and the Action of the Massless-Scalar Case: The Nine-Row Display at $\mu_{\Xi}=\mu_{s}=0$ (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-density-and-the-action-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The action is the parent's nine-row display with the two quadratic terms removed; the potential is
+the four quartics alone, homogeneous of degree four; and because every surviving coefficient is dimensionless
+the classical action is invariant under dilatations. The quartic stabilises the sixteen and chooses neither a
+scale nor, generically, a direction.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-expression-and-the-one-line-that-differs">1. The expression, and the one line that differs</h3>
+<p>$$
+\begin{aligned}
+\mathcal L={}&amp;-\tfrac14\operatorname{tr}F_{\mu\nu}F^{\mu\nu}
++\bar\xi\,iD\!\!\!/\,\xi+\operatorname{tr}\bigl(D_{\mu}\Xi\bigr)^{2}\\
+&amp;-\lambda_{1}\operatorname{tr}\Xi^{4}-\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
+-\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
+-\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}
++y\,\bar\xi\Xi_{0}\xi+y'(\operatorname{tr}\Xi)\bar\xi\xi+\text{h.c.}+\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta_{4}}.
+\end{aligned}
+$$</p>
+<p>The parent's scalar block begins with $-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}(\operatorname{tr}\Xi)^{2}$;
+this one begins with the first quartic. Every other character, sign and normalisation is the parent's.</p>
+<h3 id="2-the-potential-and-the-four-reference-values">2. The potential and the four reference values</h3>
+<p>$$
+V_{0}=\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
++\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
++\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}
+=\phi^{4}f(\hat U).
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>direction</th>
+<th>$\operatorname{tr}\hat U$</th>
+<th>$\operatorname{tr}\hat U^{4}$</th>
+<th>$f$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$D=\operatorname{diag}(-3,1,1,1)/\sqrt{12}$</td>
+<td>$0$</td>
+<td>$7/12$</td>
+<td>$7\lambda_{1}/12+\lambda_{2}$</td>
+</tr>
+<tr>
+<td>$E=\operatorname{diag}(1,1,-1,-1)/2$</td>
+<td>$0$</td>
+<td>$1/4$</td>
+<td>$\lambda_{1}/4+\lambda_{2}$</td>
+</tr>
+<tr>
+<td>$I=\tfrac12\mathbb 1$</td>
+<td>$2$</td>
+<td>$1/4$</td>
+<td>$\lambda_{1}/4+\lambda_{2}+4\lambda_{3}+16\lambda_{4}$</td>
+</tr>
+<tr>
+<td>$P=\operatorname{diag}(1,0,0,0)$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$\lambda_{1}+\lambda_{2}+\lambda_{3}+\lambda_{4}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The differences are the direction rule's raw material: $f_{D}-f_{E}=\lambda_{1}/3$, $f_{I}-f_{E}=4\lambda_{3}+16\lambda_{4}$,
+$f_{P}-f_{E}=3\lambda_{1}/4+\lambda_{3}+\lambda_{4}$. Along $\Xi=\tfrac12\rho\mathbb 1$,
+$V_{0}=\tfrac14\rho^{4}(\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4})$, so the identity ray is
+stationary iff $\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}=0$; otherwise only $\rho=0$ is stationary.</p>
+<h3 id="3-three-blocks-eight-constants-nine-rows">3. Three blocks, eight constants, nine rows</h3>
+<p>Gauge, fermion and scalar kinetic rows carry $g_{4}$; the four quartics carry $\lambda_{1},\dots,\lambda_{4}$;
+the two Yukawa rows carry $y,y'$; $\zeta$ sits in the gauge-fixing row and $\theta_{4}$ has no row. Hence
+$8=1+4+3$ constants in three blocks over nine rows, and the ledger $13=8+5$.</p>
+<h3 id="4-the-dilatation-term-by-term">4. The dilatation, term by term</h3>
+<p>With $[x]=-1$, $[A]=1$, $[\xi]=3/2$, $[\Xi]=1$ and every coefficient of dimension zero, the action is invariant
+under</p>
+<p>$$
+x\mapsto e^{-\omega}x,\qquad \Xi\mapsto e^{\omega}\Xi,\qquad \xi\mapsto e^{3\omega/2}\xi,\qquad A_{\mu}\mapsto e^{\omega}A_{\mu}.
+$$</p>
+<p>Every term has dimension four, so the measure and the derivatives cancel. The current is
+$J^{D}_{\mu}=x^{\nu}\Theta_{\mu\nu}$ up to improvement, classically conserved. The symmetry is accidental:
+$\mathrm{SU}(4)$ contains no scale generator, and a nonzero $\mu_{\Xi}$ or $\mu_{s}$ would break it explicitly.</p>
+<h3 id="5-what-the-quartic-does">5. What the quartic does</h3>
+<p>Inside the boundedness cone the quartic grows as $\phi^{4}$ in every direction, so the potential is bounded
+below and masslessness at the origin is not flatness at infinity. It does not choose a scale: a homogeneous
+quartic's stationary points are the origin or, on the cone's boundary, whole rays. And it does not choose a
+direction unless $f$ is degenerate on the sphere. The ray inequalities
+$\lambda_{1}+\lambda_{2}+\lambda_{3}+\lambda_{4}\ge0$ and $\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}\ge0$
+are necessary checks at the reference directions, not the cone; the sufficient condition is a copositivity
+property the article states as an open analysis rather than a result.</p>
+<h3 id="6-the-invariance-is-classical">6. The invariance is classical</h3>
+<p>The dilatation says the classical theory has no scale, which is exactly what makes the quantum scale a generated
+quantity. It does not say the quantum theory is scale invariant; the anomaly is the gauge-identity article's and
+the generated scale is the effective-theory article's.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the paragraph on signs, and further reading; the explicit expression for
+  the improved current.</li>
+</ul>
+<p>Kept: the full density with the one-line difference; the potential; the four reference values with their three
+differences; the identity condition; the block ledger; the dimension table in words and the invariance
+statement; the current; the accidental character; and both "does not" statements about scale and direction.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

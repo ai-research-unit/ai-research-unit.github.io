@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case: The Scale Anomaly and the Dilaton — Biquaternion Universe</title>
+  <meta name="description" content="The question. Every promotion owes two statements about its symmetries: which identity the measure must satisfy, and which anomaly it has. The parent…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case-the-scale-anomaly-and-the-dilaton"><strong>The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case: The Scale Anomaly and the Dilaton</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Every promotion owes two statements about its symmetries: which identity the measure must satisfy,
+and which anomaly it has. The parent answers with the BRST complex and a cancelled gauge anomaly plus a scale
+anomaly with a classical piece. What are the answers when both scalar masses are gone?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the gauge identity and the gauge anomaly are the parent's, character for character};\ \text{the classical trace vanishes identically on all sixteen directions};\ \text{so the scale anomaly is the whole trace, and the dilaton is the mode it acts on.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, the BRST complex, the fifteen ghosts, the Slavnov–Taylor identities and the
+cancellation of the gauge anomaly are unchanged, because no field, no generator and no representation moved: a
+mass coefficient is not a gauge charge. Second, the classical stress tensor's trace is $4V-\sum\varphi\partial V/\partial\varphi$,
+and for a homogeneous quartic potential that is zero <em>identically</em> — not only on a hyperplane, as in the sibling,
+but on every one of the sixteen directions. Third, the one-loop trace is therefore the whole trace: the anomaly has
+nothing to correct, and the mode it acts on is the radial one, the dilaton.</p>
+<p><strong>What is sharper here than in the sibling case.</strong> The massless-traceless case had a classical trace $2\mu_{s}s^{2}$
+off its hyperplane, so its "classical invariance" was a statement about a surface and its anomaly a statement about
+a correction. Here the classical trace is zero everywhere, so the invariance is exact in the full sixteen-dimensional
+space and the anomaly is the entire content of the trace. That is the strictest form of "the scale is anomalous"
+the corpus can state.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, tree level for the identities and one loop for the
+anomaly. The BRST procedure is cited, not re-derived; the gauge-anomaly coefficient is the parent's and is not
+recomputed.</p>
+<p><strong>Position.</strong> The symmetry article of <em>Biquaternion Universe Primordial Model Massless-Scalar</em>. It states the
+inherited identities, the exact classical trace, the anomalous one-loop trace and the axioms; it hands the
+computation of the anomaly's coefficient to the coefficient article.</p>
+<h2 id="the-gauge-identity">The Gauge Identity</h2>
+<p><strong>The complex.</strong> The gauge fixing $-\tfrac{1}{2\zeta}\operatorname{tr}(\partial A)^{2}$, the ghost pair with its
+kinetic term and its $Ac\bar c$ vertex, and the BRST transformations</p>
+<p>$$
+sA_{\mu}=D_{\mu}c,
+\qquad
+sc=\tfrac{i}{2}g_{4}\{c,c\},
+\qquad
+s\bar c=\frac{1}{\zeta}\partial^{\mu}A_{\mu},
+\qquad
+s\Xi=i[c,\Xi]
+$$</p>
+<p>are the parent's. None of the four refers to $\mu_{\Xi}$ or to $\mu_{s}$: the transformations are statements about
+the gauge orbit and the adjoint action, and a mass coefficient is neither.</p>
+<p><strong>The nilpotency.</strong> $s^{2}=0$ follows from the Jacobi identity of $\mathfrak{su}(4)$ and from the gauge algebra; the
+case changes no structure constant. The physical subspace is the cohomology at ghost number zero, and it is the
+parent's.</p>
+<p><strong>The identities.</strong> The Slavnov–Taylor identities and the Ward identities of the longitudinal part of the connection
+follow from the complex and from the invariance of the measure. The consequence the case needs is the one the
+parent uses: the longitudinal part of the connection's self-energy is transverse-consistent, so the
+three-polarisation count in the one-loop coefficient is legitimate. That count is what the coefficient article
+uses, and it is unchanged.</p>
+<p><strong>Why the case cannot break them.</strong> A Ward identity is a statement about a symmetry of the action. The deletion
+removes $\mathrm{SU}(4)$-invariant monomials — $\mu_{\Xi}\operatorname{tr}\Xi^{2}$ and
+$\mu_{s}(\operatorname{tr}\Xi)^{2}$ are both invariant — so the symmetry is intact and so are its identities. A case
+that broke the gauge symmetry, fixed a background or truncated non-invariantly would have to re-derive them; this
+one does not.</p>
+<p><strong>The measure.</strong> $\mathcal D\Xi\,\mathcal DA\,\mathcal D\bar\xi\,\mathcal D\xi$ with the gauge-fixing and ghost
+determinants is the parent's measure; the scalar's Gaussian measure is $e^{-(\partial\Xi)^{2}}$, with no mass term
+to include. So the only change in the measure is the absence of two Gaussian factors' mass parameters, which is a
+change of propagator and not of the integration domain.</p>
+<h2 id="the-gauge-anomaly">The Gauge Anomaly</h2>
+<p><strong>The statement.</strong> The triangle anomaly cancels because the fermion content is one quartet and its conjugate:</p>
+<p>$$
+\sum_{\text{Weyl}}A(R)=\operatorname{tr}\bigl(T^{a}\{T^{b},T^{c}\}\bigr)\Big|_{\mathbf4}
+-\operatorname{tr}\bigl(T^{a}\{T^{b},T^{c}\}\bigr)\Big|_{\bar{\mathbf4}}=0 .
+$$</p>
+<p>This is the parent's cancellation inherited character for character: the fermion content did not move, and a scalar
+mass coefficient cannot enter a triangle of fermions.</p>
+<p><strong>What carries over with it.</strong> The angle $\theta_{4}$ is physical in the parent's sense, its coefficient is quantised
+by the parent's argument, and the $\theta$ term's non-renormalisation is the parent's. None of these statements
+sees a scalar mass.</p>
+<p><strong>The mixed and gravitational anomalies.</strong> The mixed gauge–gravitational anomaly and the $\mathrm{SU}(4)^{3}$
+anomaly are the parent's; a scalar contributes to neither, and the case adds no fermion. A reader checking the
+case's consistency should verify exactly the negative statement: no anomaly coefficient moved, because no field
+was removed or added.</p>
+<p><strong>What would have changed it.</strong> A change in the fermion content, a chiral rotation with nonzero anomaly
+coefficient, or a case that deleted a fermion. The five-quartic model's $\lambda_{5}$, which is the term that
+decides whether the vacuum stays traceless, is not such a change: it is a scalar coupling and enters no triangle.</p>
+<h2 id="the-scale-anomaly">The Scale Anomaly</h2>
+<p><strong>The classical trace, computed once.</strong> For a four-dimensional theory with a potential, on a constant background,</p>
+<p>$$
+T^{\mu}_{\ \mu}=4V-\sum_{i}\varphi_{i}\frac{\partial V}{\partial\varphi_{i}}.
+$$</p>
+<p>For a potential homogeneous of degree four in the fields, Euler's theorem gives
+$\sum_{i}\varphi_{i}\partial V/\partial\varphi_{i}=4V$ term by term, so the trace vanishes. The case's potential is
+$\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}+\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}+\lambda_{4}(\operatorname{tr}\Xi)^{4}$,
+every
+monomial of degree four, so</p>
+<p>$$
+T^{\mu}_{\ \mu}\Big|_{\text{classical}}=0
+\quad\text{for every }\Xi,
+$$</p>
+<p>including $\Xi=0$, including every direction, including the trace direction.</p>
+<p><strong>The comparison with the sibling, in one line.</strong> The sibling's trace was $2\mu_{s}s^{2}$ off its hyperplane and
+zero on it; the parent's was $2\mu_{\Xi}\operatorname{tr}\Xi_{0}^{2}+2\mu_{s}s^{2}$ everywhere. The case's is zero
+everywhere. So the case's classical theory is scale invariant in the <em>strict</em> sense, and the invariance is not a
+property of a surface.</p>
+<p><strong>What this buys.</strong> The three statements that follow are exact, not approximate:</p>
+<ul>
+<li><strong>No classical dilatation current's divergence.</strong> The current $j^{\mu}_{D}=T^{\mu\nu}x_{\nu}$ is conserved
+  classically, and its charge generates dilatations on the classical solution space.</li>
+<li><strong>The amplitude is a modulus.</strong> A classical solution's amplitude can be changed by a dilatation without changing
+  the energy, which is the field-theoretic form of the flat direction.</li>
+<li><strong>The direction is not a dilatation.</strong> $\hat U$ is not scaled by a dilatation, so the classical symmetry acts on
+  $\phi$ and not on the shape. The shape's degeneracy is a separate, non-symmetry accident — the tuning the
+  neighbouring-objects article insists on.</li>
+</ul>
+<p><strong>The anomaly.</strong> At one loop the trace is nonzero:</p>
+<p>$$
+T^{\mu}_{\ \mu}=\frac{\beta(g_{4})}{2g_{4}}\operatorname{tr}F_{\mu\nu}F^{\mu\nu}
++\sum_{i=1}^{4}\beta_{\lambda_{i}}\,\mathcal O_{\lambda_{i}}
++\gamma_{\Xi}\,\operatorname{tr}\bigl(\Xi D^{2}\Xi\bigr)+\dots
+$$</p>
+<p>with the beta functions of the coupling and of the four quartics and the scalar's anomalous dimension. Every term
+on the right is a loop effect; every term is what generates the scale. $\beta_{g}\neq0$ gives the running,
+$\beta_{\lambda}\neq0$ gives the quartic's drift, $\gamma_{\Xi}\neq0$ gives the wave function's.</p>
+<p><strong>Why the case's version is the sharpest.</strong> The integrated anomaly relates the trace to the beta functions, and the
+same beta functions appear in the running of $\alpha_{4}$ and in the coefficient $A$. Since the classical trace
+vanishes identically, the anomaly is the whole trace — there is no classical piece for it to correct, and a
+computation that found a nonzero classical trace would have found a dimensionful parameter, of which the case has
+none.</p>
+<p><strong>The check.</strong> The one-loop trace's coefficient must reproduce $\partial V_{\mathrm{eff}}/\partial\ln\mu$ at fixed
+fields: differentiating $V_{\mathrm{eff}}=\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$ with respect to $\ln\mu$ gives
+$-2A\phi^{4}$, and the anomaly's scalar term is $-2A\phi^{4}$ at the direction where $A$ is evaluated. So the
+anomaly and the potential's scale dependence are one number, which is the article's consistency requirement.</p>
+<h2 id="the-dilaton">The Dilaton</h2>
+<p><strong>The identification.</strong> The radial mode $\phi$ is the dilaton: it is the field the classical dilatation scales, its
+potential is flat at tree level, and its mass is a loop effect. In the chart $\Xi=\phi\hat U$ it is the coordinate
+along $\mathbb R_{+}$, and the fifteen $\hat U$ coordinates are the shape.</p>
+<p><strong>What the anomaly does to it.</strong> The anomaly gives the dilaton a potential, hence a mass of order
+$\sqrt{A}\,\phi_{*}$, and a coupling to $F\tilde F$-like operators through the beta functions. The article states
+the scaling and does not compute the coefficient: the mass is a curvature of the one-loop potential, and the
+curvature is the effective-theory article's.</p>
+<p><strong>What the dilaton is not.</strong> It is not a Goldstone boson of a spontaneously broken exact symmetry: the symmetry is
+anomalous, so the dilaton is a pseudo-Goldstone with a potential the anomaly supplies. It is not the Standard
+Model's dilaton, which is a hypothetical extra scalar; it is the phase's own radial mode, present because the phase
+has a sixteen-component scalar and no mass term. And it is not massless: the anomaly is precisely what makes it
+massive, and a massless dilaton would require the anomaly to vanish, which it does not.</p>
+<p><strong>The counting.</strong> One dilaton (the amplitude), fifteen shape modes, thirty connection polarisations, sixteen
+fermion states. The dilaton is one of the sixteen, not a seventeenth field; that is the promotion article's
+statement in the symmetry language.</p>
+<h2 id="the-axioms">The Axioms</h2>
+<p>The framework's axioms are unchanged and the case touches none of them:</p>
+<ul>
+<li><strong>The $i$ of the commutator.</strong> The canonical commutation relation's $i$ is an axiom, not a derived object. The
+  case's promotion uses it as the parent does.</li>
+<li><strong>The trace form.</strong> $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ normalises every trace, including the
+  $\operatorname{tr}\mathbb 1=4$ that makes the trace direction's quartic the largest.</li>
+<li><strong>The dimension.</strong> Four, with one time. The scale invariance is a four-dimensional statement.</li>
+<li><strong>One coupling, one angle, no classical scale.</strong> The parent's fourth item was a scale ($\mu_{s}$ or
+  $\mu_{\Xi}$). The case has none: it has $g_{4}$, $\theta_{4}$, and a scale it generates. So the axioms supply
+  three objects and the dynamics supplies the fourth, which is the cleanest statement of what the case is.</li>
+</ul>
+<p><strong>The axiom the case stresses.</strong> Scale invariance is <em>not</em> an axiom of the framework; it is a property of one
+potential. The case's articles therefore never say "the framework is conformal": they say this potential is
+homogeneous and the loop breaks the homogeneity. That distinction is the one the axioms section exists to keep.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not re-derive BRST, the Slavnov–Taylor identities or the ghost measure. It does not recompute the gauge
+anomaly coefficient and does not claim a new one. It does not compute the dilaton's mass or its couplings. It does
+not claim the full conformal group: the case has dilatations classically, and special conformal transformations
+only if the improvement term is right, which the article does not establish. It does not use the broken phase's
+identities, which belong below $M_{\mathrm{VR}}$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The four BRST transformations contain neither $\mu_{\Xi}$ nor $\mu_{s}$; nilpotency is the parent's.</li>
+<li>The fifteen ghosts and the gauge-anomaly cancellation are the parent's, because no field moved.</li>
+<li>$4V-\sum\varphi\partial V/\partial\varphi=0$ identically for a quartic potential: the classical trace vanishes on
+   all sixteen directions.</li>
+<li>The sibling's classical trace was $2\mu_{s}s^{2}$ off its hyperplane; the case's is zero everywhere.</li>
+<li>The one-loop trace is the whole trace, and its scalar term $-2A\phi^{4}$ equals
+   $\partial V_{\mathrm{eff}}/\partial\ln\mu$.</li>
+<li>The dilaton is the radial mode of the sixteen, not an extra field, and it is massive because the anomaly is
+   nonzero.</li>
+<li>The axioms supply one coupling, one angle and no scale; the scale is dynamical.</li>
+<li>Scale invariance is a property of the potential, not an axiom of the framework.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The BRST complex, the fifteen ghosts, the Slavnov–Taylor identities and the gauge-anomaly cancellation are the
+   parent's, because a mass coefficient is not a gauge charge.</li>
+<li>The classical trace $4V-\sum\varphi\partial V/\partial\varphi$ vanishes identically for a homogeneous quartic, so
+   the case's classical scale invariance holds on all sixteen directions.</li>
+<li>The sibling's invariance was a surface statement and the parent's trace had mass terms; the case's is exact
+   everywhere, which makes the one-loop trace the whole trace.</li>
+<li>The anomaly is the sum of the gauge, quartic and wave-function beta functions, and its scalar term equals the
+   potential's scale dependence.</li>
+<li>The dilaton is the radial mode, massive because the anomaly is nonzero, and the axioms supply one coupling, one
+   angle and no scale.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Inherited gauge identities, an identically vanishing classical trace, an anomaly that is the whole trace, and a
+dilaton whose mass is the anomaly's.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T^{\mu}_{\ \mu}$</td>
+<td>the stress tensor's trace</td>
+</tr>
+<tr>
+<td>$\beta_{g}$, $\beta_{\lambda_{i}}$, $\gamma_{\Xi}$</td>
+<td>the beta functions and the scalar's anomalous dimension</td>
+</tr>
+<tr>
+<td>$\phi$, $\hat U$</td>
+<td>the dilaton and the fifteen shape coordinates</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="brst-symmetry-in-biquaternionic-form.html">BRST Symmetry in Biquaternionic Form</a>. The complex, inherited.</li>
+<li><a href="anomalies-and-anomaly-cancellation.html">Anomalies and Anomaly Cancellation: Four Conditions Become None</a>. The gauge anomaly.</li>
+<li><a href="the-conformal-anomaly-in-biquaternionic-form.html">The Conformal Anomaly in Biquaternionic Form</a>. The trace anomaly.</li>
+<li><a href="conformal-invariance-and-the-massless-limit-in-biquaternionic-form.html">Conformal Invariance and the Massless Limit in Biquaternionic Form</a>. The classical symmetry.</li>
+<li><a href="the-su4-instanton-a-matrix-transcription-outside-the-algebra.html">The $\mathrm{SU}(4)$ Instanton: A Matrix Transcription Outside the Algebra</a>. $\theta_{4}$ and its quantisation.</li>
+<li><a href="the-one-loop-coefficient-of-the-massless-scalar-case.html">The One-Loop Coefficient of the Massless-Scalar Case</a>. The beta functions' sum.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

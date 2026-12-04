@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation of the Massless-Scalar Case: Sixteen Zero Modes and a Quartic Only — Biquaternion Universe</title>
+  <meta name="description" content="The question. Two terms are gone from the action. What do their absences do to the three field equations, and what are the linearised equations at the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-of-the-massless-scalar-case-sixteen-zero-modes-and-a-quartic-only"><strong>The Field Equation of the Massless-Scalar Case: Sixteen Zero Modes and a Quartic Only</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-field-equation-of-the-massless-scalar-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Two terms are gone from the action. What do their absences do to the three field equations,
+and what are the linearised equations at the symmetric point?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;D^{2}\Xi+2\lambda_{1}\Xi^{3}+2\lambda_{2}\operatorname{tr}(\Xi^{2})\Xi
++\lambda_{3}\bigl[\operatorname{tr}\Xi\,\operatorname{tr}(\Xi^{2})\mathbb 1+(\operatorname{tr}\Xi)^{2}\Xi\bigr]
++2\lambda_{4}(\operatorname{tr}\Xi)^{3}\mathbb 1=0,
+\qquad
+D^{2}\delta\Xi=0\text{ on all sixteen}.\;}
+$$</p>
+<p><strong>The three statements.</strong> The connection equation is the parent's, sourced, because $g_{4}\neq0$ and both
+currents exist. The scalar equation is the parent's with both quadratic terms gone, so no term in it is linear
+in $\Xi$ alone and the linearisation at $\Xi=0$ is a free massless matrix wave equation on all sixteen
+components — one block, not two. The fermion equation is the parent's, and its mass matrix vanishes at
+$\Xi=0$ because both structures are proportional to the scalar.</p>
+<p><strong>The one structural difference from the sibling case.</strong> In the massless-traceless case the surviving quadratic
+left a mass term in the trace direction, and the linearised equation split: fifteen massless, one at
+$4\mu_{s}$. Here both quadratics are gone, the linearised equation does not split, and all sixteen components
+obey the same free equation. There is no direction in which the equation has a gap.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$. The equations are stated, not re-derived: the
+variation is the parent's and the only change is two terms.</p>
+<p><strong>Position.</strong> The equation article of <em>Biquaternion Universe Primordial Model Massless-Scalar</em>. It states the
+three equations, the linearisation at the symmetric point and the constant-configuration problem; it does not
+re-derive the variation and it does not solve the equations, which is <em>The Solutions</em>'.</p>
+<h2 id="the-scalar-equation">The Scalar Equation</h2>
+<p>Varying the action with respect to the Hermitian field gives</p>
+<p>$$
+D^{2}\Xi+2\lambda_{1}\Xi^{3}+2\lambda_{2}\operatorname{tr}\bigl(\Xi^{2}\bigr)\Xi
++\lambda_{3}\Bigl[\bigl(\operatorname{tr}\Xi\bigr)\operatorname{tr}\bigl(\Xi^{2}\bigr)\mathbb 1+\bigl(\operatorname{tr}\Xi\bigr)^{2}\Xi\Bigr]
++2\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{3}\mathbb 1=0 .
+$$</p>
+<p>This is the parent's equation with the two terms $+\mu_{\Xi}\Xi$ and $+\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$
+struck out. Nothing else changed: the quartic terms carry the coefficients the density gave them, the
+covariant d'Alembertian is the parent's, and the overall normalisation is the one that makes the quartic
+coefficients match the potential.</p>
+<p><strong>What the deletions did.</strong> The parent's equation has exactly two terms that are linear in the field when the
+background is zero. Both are gone. What remains is a sum of a second-derivative term and terms of odd degree
+three or higher in the field. A reader can verify the degrees term by term: $\Xi^{3}$ is cubic,
+$\operatorname{tr}(\Xi^{2})\Xi$ is cubic, $\operatorname{tr}\Xi\,\operatorname{tr}(\Xi^{2})\mathbb 1$ is cubic,
+$(\operatorname{tr}\Xi)^{2}\Xi$ is cubic, $(\operatorname{tr}\Xi)^{3}\mathbb 1$ is cubic. <strong>Every non-derivative
+term is cubic.</strong></p>
+<p><strong>No mass anywhere, and no mixing at linear order.</strong> A mass term in a matrix equation is a term linear in
+$\Xi$ with a coefficient that does not vanish at $\Xi=0$; there is none. A mixing term at linear order is a
+term that couples the trace to the traceless part in the linearised equation; the only such term in the parent
+was $\mu_{s}(\operatorname{tr}\delta\Xi)\mathbb 1$, and it is gone. The linearised equation is therefore
+diagonal on the whole sixteen, not block diagonal on $15+1$.</p>
+<h2 id="at-the-symmetric-point">At the Symmetric Point</h2>
+<p>Set $\Xi=0$ and keep the first order in $\delta\Xi$. Every non-derivative term is cubic, so all of them vanish
+at first order, and</p>
+<p>$$
+D^{2}\delta\Xi=0\qquad\text{on all sixteen components}.
+$$</p>
+<p>This is one equation and not two, and that is the case's signature. Project on any basis and it reads
+$\Box\,\delta\Xi_{ij}=0$ for each of the sixteen real components: sixteen free massless scalars, with no gap
+and no split.</p>
+<p><strong>What the equation does not do.</strong> It does not select a direction: $\delta\Xi$ may point anywhere in the
+sixteen-dimensional space and the equation is satisfied. It does not select an amplitude: any constant
+$\Xi=\Xi_{*}$ with $\Xi_{*}$ small enough is a solution of the full equation only if the cubic terms vanish,
+and at $\Xi_{*}=0$ they do; but there is no other constant solution, as the section on constant configurations
+shows. And it does not produce a scale: the equation is homogeneous of degree one in $\Xi$ at linear order and
+of mixed odd degree beyond, with no dimensionful coefficient.</p>
+<h2 id="the-connection-equation">The Connection Equation</h2>
+<p>$$
+D_{\mu}F^{\mu\nu}=g_{4}J^{\nu},
+\qquad
+J^{\nu}=J^{\nu}_{\text{fermion}}+J^{\nu}_{\text{scalar}},
+$$</p>
+<p>with the fermion current $\bar\xi\gamma^{\nu}t_{a}\xi$ and the scalar current $i[\Xi,D^{\nu}\Xi]$ in the
+adjoint. This is the parent's equation character for character, and neither deleted coefficient appears in it.</p>
+<ul>
+<li><strong>The scalar current vanishes at $\Xi=0$.</strong> A zero background sources nothing, so $(A,\Xi)=(0,0)$ is a
+  solution.</li>
+<li><strong>No mass term appears.</strong> A connection mass needs a background with $\operatorname{tr}\Xi^{2}\neq0$ and a
+  non-zero commutator; above $M_{\mathrm{VR}}$ the background is zero, and the equation is
+  $D_{\mu}F^{\mu\nu}=g_{4}J^{\nu}$, not a Proca equation.</li>
+<li><strong>The fifteen constraints are the parent's.</strong> The Gauss law comes from the temporal component of this
+  equation, and it is untouched because $g_{4}$ and the currents are untouched.</li>
+</ul>
+<p>The classical gauge dynamics — the eighty brackets, the five connection-carrying vertex types, the asymptotic
+freedom — is therefore inherited without modification. The case is not a de-gauging.</p>
+<h2 id="the-fermion-equation">The Fermion Equation</h2>
+<p>$$
+\bigl(iD\!\!\!/+y\,\Xi_{0}+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1\bigr)\xi=0 .
+$$</p>
+<p><strong>At $\Xi=0$ the mass matrix vanishes.</strong> Both structures are proportional to the scalar, so at the symmetric
+point the eight Weyl fields are massless and the equation is the massless Dirac equation. Neither deletion
+touches a fermion row: $\mu_{\Xi}$ and $\mu_{s}$ are scalar coefficients and appear in no fermion term.</p>
+<p><strong>At a background the mass matrix is the parent's.</strong> For $\Xi=t\mathbb 1+vD$ it is
+$\mathbb M=yvD+4y't\,\mathbb 1$ with eigenvalues $-3yv+4y't$ and $+yv+4y't$, and the pairing above
+$M_{\mathrm{VR}}$ is exact. The case does not change it.</p>
+<p><strong>Why the fermion equation is here.</strong> Because the category's central computation integrates the fermion
+determinant, and the determinant is the square of this operator's. The equation is stated once so that the
+chain article can use it without restating it.</p>
+<h2 id="component-by-component">Component by Component</h2>
+<p><strong>The fifteen.</strong> Contract the matrix equation with $t_{a}$ and use $\operatorname{tr}t_{a}=0$. The three terms
+that carry an explicit $\mathbb 1$ die, and what remains is</p>
+<p>$$
+\partial^{2}\chi_{a}+4\lambda_{1}\operatorname{tr}\bigl(\Xi^{3}t_{a}\bigr)
++\Bigl(4\lambda_{2}\operatorname{tr}\bigl(\Xi^{2}\bigr)+2\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\Bigr)\operatorname{tr}\bigl(\Xi t_{a}\bigr)=0 ,
+$$</p>
+<p>the factor four coming from $\operatorname{tr}(\Xi t_{a})=\tfrac12\chi_{a}$. Every non-derivative term is
+cubic in the fields, so $\Xi=0$ makes them vanish identically: the fifteen zero modes, written as an equation.</p>
+<p><strong>The trace.</strong> Multiply the matrix equation by $\mathbb 1$ and take the trace (an overall factor four does not
+matter):</p>
+<p>$$
+\partial^{2}s+2\lambda_{1}\operatorname{tr}\Xi^{3}
++\bigl(2\lambda_{2}+4\lambda_{3}\bigr)s\operatorname{tr}\Xi^{2}
++\bigl(\lambda_{3}+8\lambda_{4}\bigr)s^{3}=0,\qquad s=\operatorname{tr}\Xi .
+$$</p>
+<p><strong>The one place the equation is not homogeneous — and even there it is cubic.</strong> The term
+$2\lambda_{1}\operatorname{tr}\Xi^{3}$ is a source that a non-zero traceless background drives: it survives
+when $s=0$ and $\Xi_{0}\neq0$. In the massless-traceless case the same source sat beside a linear mass term
+$4\mu_{s}s$; here it sits alone, so the trace is driven by the fifteen and not restored by a mass. That is the
+statement "the trace is a dynamical direction coupled to the fifteen through $\lambda_{3}$", read as an
+equation.</p>
+<p><strong>The check on the chart.</strong> The canonical normalisation of the trace direction is $s/2$ and not $s$, because
+$\operatorname{tr}\mathbb 1=4$ makes $\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+s^{2}/4$. In this
+case no number depends on that normalisation, because there is no mass to normalise; the remark is kept so that
+a reader who compares with an article that quotes a trace mass knows which chart it was quoted in.</p>
+<h2 id="the-fluctuation-operator-and-its-symbol">The Fluctuation Operator and Its Symbol</h2>
+<p><strong>Linearisation at a background.</strong> Write $\Xi=\bar\Xi+\delta\Xi$ and keep the terms linear in $\delta\Xi$. The
+result is a wave operator with a mass matrix,</p>
+<p>$$
+\Bigl[-\partial^{2}+H(\bar\Xi)\Bigr]\delta\Xi=0,\qquad
+H(\bar\Xi)=\frac{\delta^{2}V}{\delta\Xi\,\delta\Xi}\Big|_{\bar\Xi},
+$$</p>
+<p>and its symbol at a plane wave $\delta\Xi=\varepsilon e^{ikx}$ is $k^{2}\mathbb 1+H$, with dispersions
+$\omega^{2}=\mathbf k^{2}+h_{i}$.</p>
+<p><strong>Three backgrounds, three symbols.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>background</th>
+<th>$H$'s spectrum</th>
+<th>dispersion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\bar\Xi=0$</td>
+<td>sixteen at $0$</td>
+<td>$\omega=\lvert\mathbf k\rvert$, sixteen times</td>
+</tr>
+<tr>
+<td>$\bar\Xi=\phi\hat U$ inside the cone</td>
+<td>sixteen values, four blocks at the reference directions</td>
+<td>gapped where $h_{i}&gt;0$, gapless where $h_{i}=0$</td>
+</tr>
+<tr>
+<td>$\bar\Xi$ on the cone's edge</td>
+<td>zero on a subspace</td>
+<td>gapless on that subspace</td>
+</tr>
+</tbody>
+</table></div>
+<p>The middle row is the one that matters for the loop: the eigenvalues of $H(\hat U)$ are what the coefficient
+article squares, and the operator is diagonalisable in the trace basis at the reference directions.</p>
+<p><strong>Why the symbol is enough.</strong> The one-loop effective action is $\tfrac12\operatorname{tr}\ln(-\partial^{2}+H)$,
+a function of the symbol's eigenvalues. So every statement about the loop is a statement about
+$\operatorname{tr}H^{2}$, $\operatorname{tr}H^{3}$ and the fermion and gauge determinants, and none needs the
+eigenvectors.</p>
+<h2 id="the-equation-at-a-constant-configuration">The Equation at a Constant Configuration</h2>
+<p><strong>Homogeneity kills the interior.</strong> The potential is a homogeneous quartic, so
+$\Xi\cdot\partial V/\partial\Xi=4V$ identically. A constant solution with $\partial V/\partial\Xi=0$ therefore
+has $V=0$, and in the interior of the boundedness cone $V$ vanishes only at $\Xi=0$. Hence <strong>the only constant
+solution in the interior is $\Xi=0$</strong> — not "none found", none — and the tree has no condensate. The argument
+is one line and it does not depend on which quartics are present.</p>
+<p><strong>The constrained problem.</strong> What survives is the question of which <em>directions</em> are stationary at fixed
+amplitude. On $\operatorname{tr}\Xi^{2}=\phi^{2}$ the condition is $\partial V/\partial\Xi=\nu\Xi$, i.e.</p>
+<p>$$
+4\lambda_{1}\Xi^{3}+\Bigl(4\lambda_{2}\operatorname{tr}\Xi^{2}+2\lambda_{3}(\operatorname{tr}\Xi)^{2}-\nu\Bigr)\Xi
++\Bigl(2\lambda_{3}\operatorname{tr}\Xi\,\operatorname{tr}\Xi^{2}+4\lambda_{4}(\operatorname{tr}\Xi)^{3}\Bigr)\mathbb 1=0 .
+$$</p>
+<p>This is one polynomial relation in the matrix, of degree three, with two scalar coefficients. In an eigenbasis
+every eigenvalue $x_{i}$ satisfies the <em>same</em> cubic $4\lambda_{1}x^{3}+\alpha x+\beta=0$, so <strong>every stationary
+direction has at most three distinct eigenvalues</strong>, and the reference directions are the natural members of
+that family: $D$ and $E$ with two values, the identity and the rank-one direction with one. The statement is an
+algebraic consequence of the equation and not a numerical finding; a reader can check it by multiplying the
+display by an eigenvector.</p>
+<p><strong>The amplitude, at fixed direction.</strong> Along a ray the potential is $\phi^{4}f(\hat U)$, stationary at $\phi=0$
+or where $f$ vanishes. Combining the two statements: the equation's constant solutions are $\Xi=0$ inside the
+cone and the flat manifolds $\{c\,U\hat U_{0}U^{\dagger}\}$ on its edges.</p>
+<p><strong>The orbit is flat at every configuration.</strong> Because $V(U\Xi U^{\dagger})=V(\Xi)$, the potential is constant
+along $\Xi(\epsilon)=e^{\epsilon t}\Xi e^{-\epsilon t}$ for any generator $t$. Its first and second derivatives
+along the orbit tangent $[t,\Xi]$ therefore vanish identically, at every $\Xi$. The consequence is used in the
+solutions article: the directions along the gauge orbit never cost anything, so the sixteen are not
+sixteen independent curvatures but the curvature of a shape plus the zero cost of rotating it.</p>
+<h2 id="the-dilatation-as-a-family-of-solutions">The Dilatation, as a Family of Solutions</h2>
+<p>The equation is invariant under the classical dilatation: if $\Xi(x)$ is a solution then so is
+$e^{\omega}\Xi(e^{\omega}x)$, for every real $\omega$. The invariance is visible term by term — the
+d'Alembertian scales as $e^{3\omega}$ and every cubic term as $e^{3\omega}$ — and it has a consequence that
+belongs to this article rather than to the symmetry section: <strong>the solution set is a one-parameter family with
+no preferred amplitude</strong>. A solution does not come with a scale attached, because rescaling it gives another
+solution. Only a term with a dimensionful coefficient could pick one out, and there is none. The condensate's
+scale, when the loop supplies it, is therefore not a property of any classical solution: it is a property of
+the chosen one.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Every non-derivative term of the scalar equation is cubic: $\Xi^{3}$, $\operatorname{tr}(\Xi^{2})\Xi$,
+   $\operatorname{tr}\Xi\operatorname{tr}(\Xi^{2})\mathbb 1$, $(\operatorname{tr}\Xi)^{2}\Xi$,
+   $(\operatorname{tr}\Xi)^{3}\mathbb 1$.</li>
+<li>The linearised equation at $\Xi=0$ is $D^{2}\delta\Xi=0$ on all sixteen, with no split and no gap.</li>
+<li>The connection equation is the parent's, and the scalar current vanishes at $\Xi=0$.</li>
+<li>The fermion mass matrix vanishes at $\Xi=0$ and equals $yvD+4y't\,\mathbb 1$ at $t\mathbb 1+vD$.</li>
+<li>The fifteen-component equation is homogeneous; the trace equation's only inhomogeneous term is the cubic
+   source $2\lambda_{1}\operatorname{tr}\Xi^{3}$.</li>
+<li>Homogeneity gives $\Xi\cdot\partial V/\partial\Xi=4V$, so no constant solution with $\phi\neq0$ exists inside
+   the cone.</li>
+<li>The constrained stationarity condition is a cubic matrix equation, so every stationary direction has at most
+   three distinct eigenvalues.</li>
+<li>The equation is dilatation covariant, so solutions come in one-parameter families and no classical solution
+   carries a scale.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The scalar equation is the parent's with $+\mu_{\Xi}\Xi$ and $+\mu_{s}(\operatorname{tr}\Xi)\mathbb 1$
+   removed, so every non-derivative term is cubic.</li>
+<li>At $\Xi=0$ it linearises to $D^{2}\delta\Xi=0$ on all sixteen components, giving sixteen zero modes with no
+   gap and no $15+1$ split.</li>
+<li>The connection and fermion equations are the parent's, and the fermion mass matrix vanishes at the symmetric
+   point.</li>
+<li>Homogeneity of the quartic forbids any constant solution with $\phi\neq0$ inside the cone, so the tree has no
+   condensate, and the constrained stationarity condition is a cubic matrix equation admitting at most three
+   distinct eigenvalues per direction.</li>
+<li>The equation is dilatation covariant, so its solutions form a one-parameter family and the amplitude must
+   come from the loop.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Two deleted quadratics leave a scalar equation whose every non-derivative term is cubic, so it linearises to a
+free massless equation on all sixteen components, has no constant solution inside the cone, and admits no
+preferred scale.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$D_{\mu}$</td>
+<td>the gauge-covariant derivative on the adjoint, $[\cdot]$ for $\Xi$</td>
+</tr>
+<tr>
+<td>$D^{2}$</td>
+<td>$D_{\mu}D^{\mu}$</td>
+</tr>
+<tr>
+<td>$H(\bar\Xi)$</td>
+<td>the Hessian of $V$ at the background, the fluctuation mass matrix</td>
+</tr>
+<tr>
+<td>$\chi_{a}$</td>
+<td>the fifteen traceless coefficients, $\operatorname{tr}\Xi^{2}=\tfrac12\chi^{2}+\tfrac14 s^{2}$</td>
+</tr>
+<tr>
+<td>$s$</td>
+<td>$\operatorname{tr}\Xi$</td>
+</tr>
+<tr>
+<td>$J^{\nu}$</td>
+<td>the total current, fermion plus scalar</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="what-this-article-does-not-do">What This Article Does Not Do</h2>
+<p>It does not re-derive the variation, which is the scalar-matrix article's. It does not solve the equations or
+give the spectrum, which the solutions article does. It does not compute the fluctuation determinants, which
+the chain and coefficient articles do. It does not assert a dilaton mass.</p>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-solutions-of-the-massless-scalar-case.html">The Solutions of the Massless-Scalar Case</a>. The spectrum, the flat directions and the zero-mode problem.</li>
+<li><a href="the-density-and-the-action-of-the-massless-scalar-case.html">The Density and the Action of the Massless-Scalar Case</a>. The action this equation varies.</li>
+<li><a href="the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics.html">The Lagrangian and the Scalar Matrix: One Field, One Commutator, Four Quartics</a>. The variation and the parent's equation.</li>
+<li><a href="the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html">The Machinery Under the Primordial Action</a>. The trace, the curvature and the one-loop determinant.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

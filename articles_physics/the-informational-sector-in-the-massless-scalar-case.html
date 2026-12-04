@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Massless-Scalar Case: The Same Grading and a Fully Degenerate Ground State — Biquaternion Universe</title>
+  <meta name="description" content="The question. The informational sector assigns a state to the algebra of observables, a grading to the generators and three densities to the state. What…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-massless-scalar-case-the-same-grading-and-a-fully-degenerate-ground-state"><strong>The Informational Sector in the Massless-Scalar Case: The Same Grading and a Fully Degenerate Ground State</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-informational-sector-in-the-massless-scalar-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The informational sector assigns a state to the algebra of observables, a grading to the
+generators and three densities to the state. What is the sector when the ground state is not one point but a
+sixteen-dimensional manifold of directions times an arbitrary amplitude?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the grading, the Gelfand route and the three densities are the parent's};\ \text{the ground state is }\mathcal M=\mathbb R_{+}\times S^{15};\ \text{so the informational vacuum is not a state but a uniform measure on }S^{15},\text{ and "which vacuum" is information the classical theory cannot supply.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, nothing in the grading or in the Gelfand construction refers to a mass, so the case
+inherits them generator by generator; the temptation to read "massless" as "fewer generators" is exactly the mistake
+the grading exposes. Second, the ground state is fully degenerate: the tree potential vanishes on all of
+$\mathbb R_{+}\times S^{15}$, so the informational state's support is the whole manifold, and the state is invariant
+under the full $\mathrm{SU}(4)$ action on $S^{15}$ — stronger than the sibling, whose background singled out a
+direction. Third, the choice of vacuum is information the classical theory cannot supply: the entropy of the choice
+is the logarithm of the manifold's volume, divergent and cut off by the one-loop scale.</p>
+<p><strong>What is sharper here than in the sibling case.</strong> The sibling had a degenerate fifteen and one gapped trace, so its
+"manifold of vacua" was fifteen-dimensional and its informational state had a distinguished trace coordinate. Here
+the manifold is sixteen-dimensional and the state is uniform on all of it; the trace coordinate is no more
+distinguished than any other, which makes "no preferred basis" exact rather than approximate.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=\mu_{s}=0$, tree level for the degeneracy and one loop for the
+selection. The construction is cited, not restated; the article adds no carrier.</p>
+<p><strong>Position.</strong> The informational article of <em>Biquaternion Universe Primordial Model Massless-Scalar</em>. It states the
+inherited grading and densities, the manifold of vacua, the state's support and the change at the minimum; it does
+not restate the Gelfand construction or compute an entropy's coefficient.</p>
+<h2 id="the-grading">The Grading</h2>
+<p><strong>What it is.</strong> A decomposition of the fifteen generators into the two classes the sector uses, with the real form
+fixing the physical combinations. It is defined on the algebra, and it is the parent's.</p>
+<p><strong>Why the deletion cannot move it.</strong> The case deletes a coefficient multiplying an invariant. It removes no
+generator: the fifteen appear in the curvature, in the covariant derivatives and in the gauge vertices, all of which
+survive. So the graded algebra is the parent's, generator by generator.</p>
+<p><strong>What would have moved it.</strong> A case with a smaller group, or one in which a generator appeared only in a deleted
+row. No row of the display has that property: rows $4$ and $5$ are mass terms, and a mass term carries no generator
+of its own.</p>
+<p><strong>The one place the grading meets the degeneracy.</strong> The grading's two classes are the Hermitian and anti-Hermitian
+parts, and the sixteen components split accordingly into the diagonal (four) and off-diagonal (twelve) parts. At
+tree level all sixteen are degenerate, so the grading's split is <em>not</em> a split in energy: it is a split in the
+algebra, and the degeneracy is a statement about the Hamiltonian. A reader who infers "the two classes have
+different masses" from the grading has conflated the two; the case's masses are equal at tree level and differ at
+one loop by the Hessian's eigenvalues, which are not the grading's.</p>
+<h2 id="the-gelfand-route">The Gelfand Route</h2>
+<p><strong>What it is.</strong> The commutative subalgebra generated by the scalar's invariants is turned into functions on its
+spectrum, and the state is read as a measure there.</p>
+<p><strong>What the spectrum is.</strong> The four invariants $\operatorname{tr}\Xi$, $\operatorname{tr}\Xi^{2}$,
+$\operatorname{tr}\Xi^{3}$, $\operatorname{tr}\Xi^{4}$ — unchanged, because the case deletes a coefficient and not an
+invariant. So the Gelfand space and the support of the measure are the parent's.</p>
+<p><strong>Where the amplitude sits.</strong> $\operatorname{tr}\Xi^{2}=\phi^{2}$ is one of the four coordinates, and the case's
+degeneracy is the statement that the measure has support on every value of it, not just one. In the parent the
+measure was concentrated at the vacuum's amplitude; here it is spread along the radial coordinate up to the quartic's
+cutoff, which is the Gelfand-space picture of the flat direction.</p>
+<p><strong>The state's normalisability.</strong> The flat measure on $\mathbb R^{16}$ in polar coordinates is
+$\phi^{15}d\phi\,d\Omega_{15}$, and it diverges at large $\phi$. So the state on the Gelfand space is not
+normalisable without a cutoff, and the cutoff is the one-loop potential's: the quartic's boundedness cone gives the
+divergence a scale, and the one-loop minimum gives the measure its peak. That is the informational version of the
+promotion article's "the free Fock space is not the physical one".</p>
+<h2 id="the-three-densities">The Three Densities</h2>
+<p><strong>Composition.</strong> Built from the state and the grading, neither of which moved. The composition density is the
+parent's.</p>
+<p><strong>Entanglement.</strong> The construction partitions the algebra into two sets and traces out one. The partition is the
+grading's, so the entanglement density's <em>definition</em> is the parent's. What changes is its value on a low-energy
+state: all sixteen directions are degenerate, so the reduced state on the adjoint can be maximally mixed at zero
+energy cost, and the entanglement entropy saturates its maximal value on that block without any excitation. In the
+parent the same state costs energy per excited direction, so the maximally mixed state is not the low-energy one;
+in the sibling one direction, the trace, was gapped and resisted the mixing. Here nothing resists.</p>
+<p><strong>Entropy.</strong> The count of states is the parent's — sixteen scalar components, thirty connection polarisations,
+sixteen fermion states — so the entropy's leading area coefficient is unchanged. Degeneracy does not change a count;
+it changes which configurations are cheap.</p>
+<p><strong>The one sentence that separates the three cases.</strong> In the parent the informational vacuum is the unique
+lowest-energy state; in the sibling it is a fifteen-dimensional manifold with a gapped trace; here it is the whole
+sixteen-dimensional $\mathcal M$, and the informational sector must say that the "vacuum" is a manifold of
+maximal dimension. That is the informational face of the flat direction, and it is the same manifold the effective
+potential lifts.</p>
+<p><strong>Why this is not a contradiction.</strong> A degenerate ground state has <em>more</em> possible states at the same energy, so the
+informational content of "which vacuum" is nonzero — the case's central question, in the informational language.
+The entropy of that choice is the logarithm of the number of degenerate vacua; for a continuous manifold it is an
+infinite constant that the effective potential's scale cuts off. So the informational sector and the effective
+theory state the same thing: the choice of vacuum is information the classical theory cannot supply.</p>
+<p><strong>No new carrier.</strong> The case adds no field, so no channel is added and no capacity's leading term moves. A reader who
+expects a massless sector to add information has confused "more states at low energy" with "more states".</p>
+<h2 id="the-state-and-its-support">The State and Its Support</h2>
+<p><strong>The state.</strong> The constructions assign a state to the algebra of observables of the phase. The algebra does not
+move — same fields, same grading, same three constructions — so the state's <em>form</em> does not move either. What moves
+is its <strong>support</strong>.</p>
+<p><strong>The sixteen's support.</strong> With sixteen degenerate modes at $\omega=\lvert\mathbf k\rvert$, the thermal weight
+$e^{-\beta\omega}$ is the same for all sixteen, so the state is uniform on the sixteen-dimensional space: no
+direction is favoured, and moving the configuration along any orbit costs no energy and changes no weight. In the
+language of the three constructions that is the statement that the state is invariant under the full $\mathrm{SU}(4)$
+action — not merely under the subgroup that preserves a background, as in the parent, and not merely on the fifteen
+with the trace treated separately, as in the sibling.</p>
+<p><strong>The support's two regimes.</strong> At tree level the support is $\mathcal M$ times the Fock vacuum of the fluctuations.
+Once the one-loop potential selects $\phi_{*}\hat U_{*}$, the support collapses to a neighbourhood of that point
+whose width is the fluctuation's, and the state becomes the ordinary vacuum of a massive theory. So the support's
+change <em>is</em> the condensation, stated informationally.</p>
+<p><strong>The support's size, in one formula.</strong> With $g_{*}=60$ at every temperature above the condensation and $g_{*}(T)$
+the staircase below it,</p>
+<p>$$
+\rho(T)=\frac{\pi^{2}}{30}g_{*}(T)T^{4},\qquad
+g_{*}(T)=60-\sum_{i}\bigl(1-f(m_{i}/T)\bigr),
+$$</p>
+<p>the informational content of the phase is entirely in $g_{*}(T)$'s falls: sixteen of them, one per Hessian
+eigenvalue. A theory with no gap has no falls, and its informational content is the manifold of vacua rather than a
+temperature dependence.</p>
+<h2 id="the-three-constructions-at-math26">The Three Constructions at $\mu_{\Xi}=\mu_{s}=0$</h2>
+<p><strong>The grading.</strong> The $\mathbb{Z}_{2}$ grading separates the two blocks by their role. The deletion does not change
+it, because a mass term carries no generator; the sixteen components' assignment to the blocks is the parent's.</p>
+<p><strong>The Gelfand route.</strong> The spectrum is the parent's four invariants; the measure's support is larger, and its
+normalisation requires the quartic's cutoff. The route itself is unchanged.</p>
+<p><strong>The three densities.</strong> Composition is the parent's; entanglement saturates at zero cost on the degenerate block;
+entropy's leading coefficient is unchanged. The three constructions, read together, say: <em>the same algebra, the same
+grading, a larger support, and a degenerate lowest-energy set</em>.</p>
+<p><strong>The check that the three agree.</strong> Each construction must give the same answer to "what is the vacuum". The
+grading says the vacuum is not selected by the algebra; the Gelfand route says the measure's support is the whole
+manifold; the densities say the entropy of the choice is the manifold's logarithm. Three statements, one manifold —
+which is why the article can claim the informational sector and the effective theory are the same statement in two
+languages.</p>
+<p><strong>What the minimum does to all three.</strong> At $\phi_{*}\hat U_{*}$ the grading still does not select a direction — the
+algebra is the same — but the <em>state</em> does: the support collapses, the entanglement's maximal mixing costs the
+masses, and the entropy of the choice becomes zero up to the fluctuations. So the condensation is the event that
+turns "information the theory cannot supply" into "information the theory has supplied", and the amount supplied is
+the logarithm of the volume that the potential's scale cut off.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not restate the Gelfand construction or the three densities' definitions. It does not compute an entropy
+coefficient, a capacity or an entanglement measure numerically. It does not claim that the degenerate phase has a
+preferred basis: the whole point is that it does not. It does not treat the broken phase's informational sector,
+which belongs below $M_{\mathrm{VR}}$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The grading is defined on the algebra and the deletion removes no generator.</li>
+<li>The four Gelfand invariants are the parent's; only the measure's support moves.</li>
+<li>The flat measure is $\phi^{15}d\phi\,d\Omega_{15}$ and diverges at large $\phi$; the quartic and the loop cut it.</li>
+<li>All sixteen directions are degenerate, so the entanglement entropy can saturate at zero energy cost.</li>
+<li>The entropy's leading coefficient is unchanged, because no field moved.</li>
+<li>The tree-level vacuum is $\mathbb R_{+}\times S^{15}$; the one-loop vacuum is a point.</li>
+<li>The state is invariant under the full $\mathrm{SU}(4)$ at tree level, stronger than the sibling's background-preserving invariance.</li>
+</ol>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The grading, the Gelfand route and the three densities are the parent's, because a mass coefficient carries no
+   generator and no invariant.</li>
+<li>The tree-level ground state is the whole manifold $\mathbb R_{+}\times S^{15}$, so the informational vacuum is a
+   manifold of maximal dimension rather than a point.</li>
+<li>The state is uniform under the full $\mathrm{SU}(4)$ at tree level, so "no preferred basis" is exact rather than
+   approximate.</li>
+<li>The entropy of "which vacuum" is the logarithm of the manifold's volume, divergent and cut off by the one-loop
+   scale; that is the informational form of the transmutation.</li>
+<li>The condensation collapses the support to a neighbourhood of $\phi_{*}\hat U_{*}$, turning information the theory
+   could not supply into information it has supplied.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The same algebra and the same three constructions, applied to a tree-level vacuum that is the whole sixteen-dimensional
+manifold, so that the choice of vacuum — not any excitation — is the phase's information.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal M$</td>
+<td>the moduli space $\mathbb R_{+}\times S^{15}$</td>
+</tr>
+<tr>
+<td>$\phi^{15}d\phi\,d\Omega_{15}$</td>
+<td>the flat measure in polar coordinates</td>
+</tr>
+<tr>
+<td>$f(x)$</td>
+<td>the single-species freeze-out function</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html">The Informational Sector in the Primordial Model: The Grading, the Gelfand Route, and the Three Densities</a>. The construction.</li>
+<li><a href="the-promotion-of-the-massless-scalar-case.html">The Promotion of the Massless-Scalar Case</a>. The manifold and the measure.</li>
+<li><a href="the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case</a>. The selection.</li>
+<li><a href="the-thermodynamics-of-the-massless-scalar-case.html">The Thermodynamics of the Massless-Scalar Case</a>. $g_{*}(T)$'s falls.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

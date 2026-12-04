@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is For in the Massless-Scalar Case: Dimensional Transmutation Without an Input Scale (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case has no dimensionful parameter at all, so every scale must come from the loop. The quartic coefficient is the denominator of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-the-massless-scalar-case-dimensional-transmutation-without-an-input-scale-simplified"><strong>What the Coefficient Is For in the Massless-Scalar Case: Dimensional Transmutation Without an Input Scale (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/what-the-coefficient-is-for-in-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case has no dimensionful parameter at all, so every scale must come from the loop. The quartic
+coefficient $A$ is the denominator of the transmutation exponent, and every mass in the phase is a curvature of
+the one-loop potential times the scale it produces.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-nothing-to-convert">1. Nothing to convert</h3>
+<p>The parent's dimensionful inventory is $\mu_{\Xi}$, $\mu_{s}$ and the renormalisation scale $\mu$. The case sets the
+first two to zero, and $\mu$ is bookkeeping. So $V_{0}$ is homogeneous of degree four, $\phi\hat U$ is a solution
+for every amplitude, and no classical computation can produce a mass.</p>
+<h3 id="2-the-exponent">2. The exponent</h3>
+<p>$$
+\ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f}{A}-c,
+\qquad
+\phi_{*}^{4}=\mu^{4}\exp\Bigl(-1-2\Bigl(\frac{f}{A}+c\Bigr)\Bigr),
+\qquad
+V_{\mathrm{eff}}(\phi_{*})=-\frac{A}{2}\phi_{*}^{4}.
+$$</p>
+<p>$\partial_{\phi}V_{\mathrm{eff}}=\phi^{3}[4(f+A\ln)+2A]$, and the second derivative at the point is
+$8A\phi_{*}^{2}&gt;0$ for $A&gt;0$: a minimum, with a depth that is negative. The loop generated the vacuum; it did not
+correct one.</p>
+<p>$A$ is a ratio-of-couplings' denominator, so the exponent is of order $1/\lambda$; $c$ is a weighted mean of
+$\ln k_{i}$ and is a logarithmic correction. The exponent is $f/A$, not $f/(4A)$, and the $-1$ and the $-2c$ are
+part of it.</p>
+<h3 id="3-two-runnings-one-logarithm">3. Two runnings, one logarithm</h3>
+<p>$b_{0}=\tfrac{34}{3}$ runs $\alpha_{4}$ and gives nine e-folds; it supplies no mass. The quartic betas run $A$, and
+$A$ supplies the scale. Both are $\ln(\phi^{2}/\mu^{2})$ read two ways — at fixed $\phi$ as $\mu$ varies (running),
+at fixed $\mu$ as $\phi$ varies (the potential). So the running and the vacuum are one computation.</p>
+<h3 id="4-the-six-steps">4. The six steps</h3>
+<p>Flatness → the loop's logarithm → the stationary point at $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$ → the trade of
+$\mu$ for the couplings (renormalisation-group invariance of $\phi_{*}$) → the direction rule (maximise
+$A\phi_{*}^{4}$, i.e. minimise $f/A+c-\ln A$) → the spectrum, every mass a curvature times $\phi_{*}$:
+$g_{4}\phi_{*}$, $\phi_{*}(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U_{*})$,
+$\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$.</p>
+<h3 id="5-what-it-is-not">5. What it is not</h3>
+<p>$A$ is not a mass (it has dimensions of a coupling squared), and it is not a prediction (it is a function of
+couplings and direction). The case predicts the form of $v$, not a number of GeV, and it does not solve the
+hierarchy problem.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the QCD and Standard Model comparisons, the "why a fourth power" remark,
+  and further reading.</li>
+</ul>
+<p>Kept: the dimensionful inventory; the exponent with its check, sign and minimum; the two-runnings-one-logarithm
+statement; the six steps; and the two negative identifications.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

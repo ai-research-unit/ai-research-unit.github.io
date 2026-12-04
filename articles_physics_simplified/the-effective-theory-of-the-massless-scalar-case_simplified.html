@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Effective Theory of the Massless-Scalar Case: The One-Loop Potential, the Direction and the Condensate&#x27;s Sole Scale (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The tree has no scale and, for generic quartics, no direction. The one-loop potential supplies both: sits exponentially below, and the direction…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-effective-theory-of-the-massless-scalar-case-the-one-loop-potential-the-direction-and-the-condensates-sole-scale-simplified"><strong>The Effective Theory of the Massless-Scalar Case: The One-Loop Potential, the Direction and the Condensate's Sole Scale (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-effective-theory-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The tree has no scale and, for generic quartics, no direction. The one-loop potential supplies both:
+$\phi_{*}$ sits exponentially below $\mu$, and the direction minimises $f/A+c-\ln A$. The case's novelty is that
+the identity $\hat U=\tfrac12\mathbb 1$ can generate a scale <strong>without</strong> breaking the gauge group.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-four-determinants">1. Four determinants</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>field</th>
+<th>$n_{i}$</th>
+<th>$c_{i}$</th>
+<th>contribution to $64\pi^{2}A$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$16$ scalars</td>
+<td>$+1$</td>
+<td>$\tfrac32$</td>
+<td>$+\operatorname{tr}H^{2}$</td>
+</tr>
+<tr>
+<td>$15$ connections + ghosts</td>
+<td>$+3$</td>
+<td>$\tfrac56$</td>
+<td>$+3g_{4}^{4}\sum_{a}w_{a}^{2}$</td>
+</tr>
+<tr>
+<td>$8$ Weyl fields</td>
+<td>$-4$</td>
+<td>$\tfrac32$</td>
+<td>$-4\sum_{i}(\text{mass}_{i}/\phi)^{4}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The trace is one of the sixteen: no spectator to set aside. The fermion term carries both $y$ and $y'$, because
+the trace is present — $\mathbb M=y\Xi+(y'-\tfrac14y)(\operatorname{tr}\Xi)\mathbb 1$.</p>
+<h3 id="2-the-potential-and-the-rule">2. The potential and the rule</h3>
+<p>$$
+V_{\mathrm{eff}}=\phi^{4}\Bigl[f+A\ln\frac{\phi^{2}}{\mu^{2}}+B\Bigr],\qquad B=Ac,
+$$</p>
+<p>$$
+\ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f}{A}-c,\qquad
+V_{\mathrm{eff}}(\phi_{*})=-\frac{A}{2}\phi_{*}^{4}=-\frac{A\mu^{4}}{2}e^{-1-2(f/A+c)}.
+$$</p>
+<p>The direction minimises $\frac{f}{A}+c-\ln A$: a ratio of couplings against a logarithm of one. The tree wins
+unless $f$ is accidentally small; the loop's preference for large $A$ is the logarithmic correction.</p>
+<h3 id="3-the-scalar-coefficient-at-the-four-directions">3. The scalar coefficient at the four directions</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>direction</th>
+<th>$\operatorname{tr}H^{2}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$D$</td>
+<td>$\tfrac43(23\lambda_1^2+69\lambda_1\lambda_2+9\lambda_1\lambda_3+72\lambda_2^2+12\lambda_2\lambda_3+12\lambda_3^2)$</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>$4(5\lambda_1^2+19\lambda_1\lambda_2+3\lambda_1\lambda_3+24\lambda_2^2+4\lambda_2\lambda_3+4\lambda_3^2)$</td>
+</tr>
+<tr>
+<td>$I$</td>
+<td>$15h_{15}^2+h_{1}^2$, $h_{15}=\tfrac32\lambda_1+2\lambda_2+4\lambda_3$, $h_{1}=\tfrac32(\lambda_1+4\lambda_2+16\lambda_3+64\lambda_4)$</td>
+</tr>
+<tr>
+<td>$P$</td>
+<td>$12(5\lambda_1^2+10\lambda_1\lambda_2+8\lambda_1\lambda_3+6\lambda_1\lambda_4+\dots)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>At $\lambda_2=\lambda_3=\lambda_4=0$, all sixteen at $\tfrac32\lambda_1$ gives $\operatorname{tr}H^2=36\lambda_1^2$
+and $A=0.0570\lambda_1^2$. Gauge pieces: $\tfrac{32}{3}g_4^4$ at $D$, $24g_4^4$ at $E$, $18g_4^4$ at $P$, <strong>zero</strong>
+at $I$. Fermion pieces: $-\tfrac73y^4$, $-y^4$, $-256y'^4$ respectively. And
+$c(I)=\ln(\tfrac32\lambda_1)-\tfrac32$ on the $\lambda_2=0$ slice, so $c$ is not a constant.</p>
+<h3 id="4-the-comparisons">4. The comparisons</h3>
+<p>$$
+f(D)-f(E)=\frac{\lambda_1}{3},\qquad f(I)-f(E)=4\lambda_3+16\lambda_4,\qquad f(P)-f(E)=\frac34\lambda_1+\lambda_3+\lambda_4,
+$$</p>
+<p>$$
+64\pi^{2}[A(D)-A(E)]=\frac{32}{3}\lambda_1^2+16\lambda_1\lambda_2+8g_4^4-\frac43y^4,
+$$</p>
+<p>$$
+64\pi^{2}[A(I)-A(E)]=16\lambda_1^2-24g_4^4-256y'^4\quad(\lambda_2=\lambda_3=\lambda_4=0).
+$$</p>
+<p>The $\tfrac{32}{3}$ exceeds the traceless model's $\tfrac{14}{3}$ by exactly $6$, the sixteenth mode's
+contribution. At $\lambda_3=\lambda_4=0$ the tree cannot tell $I$ from $E$, so the loop decides — and it
+penalises $I$ by $24g_4^4+256y'^4$. The identity can therefore win only when the tree strongly prefers it
+($4\lambda_3+16\lambda_4$ negative and large): a candidate, not a conclusion.</p>
+<h3 id="5-the-identity-a-scale-without-a-breaking">5. The identity: a scale without a breaking</h3>
+<p>At $\hat U=\tfrac12\mathbb 1$ the residual group is all of $\mathrm{SU}(4)$ and $w_{a}=0$ for every generator, so
+no connection acquires a mass: $v\neq0$ with the gauge group intact. The bosons are massless because
+$\mathrm{ad}(\hat U)=0$, not because $g_4=0$ — the coupling and the eighty brackets are untouched. That is the
+sharpest signature the case has, and the opposite of the broken-phase rule "$v$ implies $g_4v$".</p>
+<h3 id="6-what-is-chosen">6. What is chosen</h3>
+<p>The <em>orbit</em> (equivalently the stabiliser type) is chosen; the <em>point</em> on it is a gauge rotation; the <em>radial</em>
+scale is chosen by the same competition. On the cone's edge the tree is degenerate and the loop lifts only the
+radial direction, leaving the whole orbit at $\phi_{*}$.</p>
+<h3 id="7-the-generated-spectrum">7. The generated spectrum</h3>
+<p>Gauge: $g_4v$ outside the stabiliser, zero at the identity. Fermions:
+$\phi_{*}(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U_{*})$, i.e. $2y'v$ for all four at the identity and
+$-3/+3$ at $D$, with no fixed ratio off the traceless directions. Scalars: the Hessian of $V_{\mathrm{eff}}$, not
+of $V_{0}$. Dilaton: <strong>not computed here</strong> — it needs the $\partial_{\hat U}A$ and $\partial_{\hat U}c$ terms that
+leading-log bookkeeping drops, so quoting it from the anomaly coefficient would be quoting another model.</p>
+<h3 id="8-what-this-article-does-not-compute">8. What this article does not compute</h3>
+<p>Three things are called "the coefficient" and none is interchangeable with another: (i) the identity-background
+$0.0570\lambda_1^2$, which is one entry of $A(\hat U)$, not $A$, and produces no $v$; (ii) the broken-phase
+$D$-vacuum computation, which needs $\mu_{\Xi}\neq0$, $\lambda_5=-\lambda_1$ and $\mu_s\neq0$, all absent here;
+(iii) this article's all-massless sixteen-direction potential with a generated $v$. Mixing them gives a
+consistent-looking but wrong spectrum.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the derivation of the rule, the orbit/cone discussion in full, the
+  validity conditions with the explicit spread criterion, and further reading.</li>
+</ul>
+<p>Kept: the four determinants; $V_{\mathrm{eff}}$ and both minimisation formulas; the four $\operatorname{tr}H^2$
+polynomials; the gauge and fermion pieces with the identity's zero; $c(I)$; the three comparison formulas with the
+$+6$ remark; the identity-without-breaking statement and its price; what is chosen and what is not; the generated
+spectrum with the dilaton's absence; and the three-computations guardrail.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

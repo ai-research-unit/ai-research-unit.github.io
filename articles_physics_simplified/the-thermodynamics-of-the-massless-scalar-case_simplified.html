@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Thermodynamics of the Massless-Scalar Case: A Radiation-Like Sixteen and No Trace Bath (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. One bath,, exactly, with no gap and no crossover. The one-loop masses make sixteen thresholds, so the condensation is a staircase at — and is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-thermodynamics-of-the-massless-scalar-case-a-radiation-like-sixteen-and-no-trace-bath-simplified"><strong>The Thermodynamics of the Massless-Scalar Case: A Radiation-Like Sixteen and No Trace Bath (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-thermodynamics-of-the-massless-scalar-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> One bath, $g_{*}=60$, $w=\tfrac13$ exactly, with no gap and no crossover. The one-loop masses make
+sixteen thresholds, so the condensation is a staircase at $T\sim\phi_{*}$ — and $\phi_{*}$ is the loop's output, not
+an input.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-count">1. The count</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>species</th>
+<th>states</th>
+<th>mass at tree level</th>
+<th>mass at the minimum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$30$</td>
+<td>$0$</td>
+<td>$0$ at the identity, $g_{4}v$ otherwise</td>
+</tr>
+<tr>
+<td>scalars</td>
+<td>$16$</td>
+<td>$0$</td>
+<td>$\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$16$</td>
+<td>$0$</td>
+<td>$\phi_{*}(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U_{*})$</td>
+</tr>
+</tbody>
+</table></div>
+<p>$$
+g_{*}=30+16+\tfrac78\cdot16=60 .
+$$</p>
+<p>The menu's $64$ is an erratum. The count equals the sibling's high-temperature value, because no field moved; what
+differs is that here it never drops, since nothing has a mass to drop below.</p>
+<h3 id="2-one-bath">2. One bath</h3>
+<p>Every scalar has $\omega=\lvert\mathbf k\rvert$, so every weight is $e^{-\beta\lvert\mathbf k\rvert}$: nothing to
+equilibrate against anything, and the sibling's slow $\lambda_{3}^{2}$-suppressed exchange is absent. The bath
+equilibrates at the radiation rate $\propto\lambda^{2}T$.</p>
+<h3 id="3-exact-radiation">3. Exact radiation</h3>
+<p>$$
+\rho=\frac{\pi^{2}}{30}\,g_{*}T^{4},\qquad p=\frac{\rho}{3},\qquad \rho-3p=0 .
+$$</p>
+<p>Not asymptotically: exactly. That is the finite-temperature form of the vanishing classical trace. The vacuum
+energy is $-\tfrac12A\phi_{*}^{4}$: negative and loop-generated, so setting it to zero by hand would discard the
+case's scale.</p>
+<h3 id="4-the-staircase">4. The staircase</h3>
+<p>Below condensation the masses $m_{i}=\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$ give sixteen thresholds spread over the
+Hessian's spectrum:</p>
+<p>$$
+g_{*}(T)=\sum_{\text{light}}g_{i}\,f\!\left(\frac{m_{i}}{T}\right),\qquad w\to0 ,
+$$</p>
+<p>with $f\to1$ above a threshold and $f\simeq(m/T)^{2}e^{-m/T}$ below. The transition is barrier-less (the symmetric
+point is a local maximum at one loop), so the order parameter moves continuously: no latent heat at leading order.
+The released energy is $\tfrac12A\phi_{*}^{4}$, a fraction $\approx15A/\pi^{2}$ of the bath's energy at
+$T\sim\phi_{*}$ — not a small perturbation.</p>
+<h3 id="5-no-math29-from-the-action">5. No $T_{c}$ from the action</h3>
+<p>The crossover is at $T\sim\phi_{*}$ and $\phi_{*}$ is the transmutation's output. A treatment that takes $T_{c}$ as
+an input has imported the scale the case exists to generate.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The checks list, the notation table, the spinodal and latent-heat discussion beyond the one line, the Debye and
+  daisy corrections, and further reading.</li>
+</ul>
+<p>Kept: the count with the erratum; the single bath; the exact radiation EOS and the vacuum energy; the sixteen-tread
+staircase with its released fraction; and the refusal of an input $T_{c}$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
