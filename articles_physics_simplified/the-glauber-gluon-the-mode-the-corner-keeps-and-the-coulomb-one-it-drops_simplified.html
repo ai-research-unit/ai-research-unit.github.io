@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Glauber Gluon: The Mode the Corner Keeps and the Coulomb One It Drops — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In corner 4 the exchanged gluon&#x27;s mode is classified by its scaling with. The Glauber mode has and virtuality; the Coulomb mode has all components…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops"><strong>The Glauber Gluon: The Mode the Corner Keeps and the Coulomb One It Drops</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In corner 4 the exchanged gluon's mode is classified by its scaling with $\lambda$. The Glauber mode has $(k^+,k^-,k_\perp)\sim(\lambda^2,\lambda^2,\lambda)$ and virtuality $\lambda^4$; the Coulomb mode has all components of order $\lambda$ and virtuality $\lambda^2$. The ratio is $\lambda^2=0.01$ at $\lambda=0.1$: the corner keeps the long-range Glauber gluon and drops the short-range Coulomb one at leading power.</p>
+<p>$$
+\boxed{\;\text{Glauber: }k^2\sim\lambda^4;\qquad \text{Coulomb: }k^2\sim\lambda^2;\qquad
+\frac{k^2_{\text{G}}}{k^2_{\text{C}}}=\lambda^2=0.01\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>4, the short-wavelength limit</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$\varepsilon=\lambda/(2\pi L)\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the propagator's virtuality in the corner's kinematics</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$\lambda^4$ against $\lambda^2$; ratio $0.01$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>the Coulomb mode at leading power, the Glauber's corrections, the on-shell reading</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-glauber-scaling">1. The Glauber scaling</h3>
+<p>$k^+=k^-\sim\lambda^2$ and $k_\perp\sim\lambda$, so $k^2=2k^+k^- - k_\perp^2\sim\lambda^4$: much closer to on-shell than the transverse momentum suggests.</p>
+<h3 id="2-why-it-is-long-range">2. Why it is long-range</h3>
+<p>The propagation length is $1/k^-=1/\lambda^2=100$ transverse sizes at $\lambda=0.1$, so one exchange spans the whole target and the exchanges add coherently.</p>
+<h3 id="3-coherence-builds-the-line">3. Coherence builds the line</h3>
+<p>The coherent sum of exchanges at different points is the path-ordered exponential: the Wilson line of the previous article.</p>
+<h3 id="4-why-coulomb-is-dropped">4. Why Coulomb is dropped</h3>
+<p>All components of order $\lambda$ give virtuality $\lambda^2$ and range $1/\lambda=10$: short against the target, and suppressed by $\lambda^2$ at leading power.</p>
+<h3 id="5-the-division-of-labour">5. The division of labour</h3>
+<p>Glauber for the target, Coulomb for the projectile's evolution. The split is the corner's central technical device.</p>
+<h3 id="6-the-gauges-role">6. The gauge's role</h3>
+<p>In light-cone gauge the Glauber propagator is purely transverse and the Coulomb's is not; gauge moves terms between modes without changing the sum.</p>
+<h3 id="7-what-is-not-computed">7. What is not computed</h3>
+<p>The exchanges' strength is a target matrix element taken as input. The mode analysis is kinematics; the dynamics is in the input.</p>
+<h3 id="8-what-the-corner-refuses">8. What the corner refuses</h3>
+<p>One mode for the whole process, the Glauber's corrections at leading power, and the Glauber as a radiated particle: it is exchanged.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The exchanged gluon's mode is classified by its scaling with $\lambda$.</li>
+<li>The Glauber mode has virtuality $\lambda^4$ and range $1/\lambda^2$; the Coulomb mode $\lambda^2$ and $1/\lambda$.</li>
+<li>The ratio of virtualities is $\lambda^2=0.01$.</li>
+<li>The long-range Glauber exchanges build the Wilson line; the short-range Coulomb ones are dropped.</li>
+<li>The corner refuses the Coulomb mode at leading power and the Glauber as a physical emission.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The corner keeps the Glauber gluon, whose virtuality is $\lambda^4$ and whose range spans the target, and drops the Coulomb one, whose virtuality is $\lambda^2$ and whose contribution is suppressed by $\lambda^2$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The field-equation discussion, the gauge analysis, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: both scalings; the long-range coherence; the division of labour; the gauge's role; what is input; and the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

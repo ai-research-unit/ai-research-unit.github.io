@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Plasma Frequency: The Corner&#x27;s One Collective Mode and the Radiation It Cannot Have — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Solutions slot of the composite corner, and its question is what collective motion the corner&#x27;s fluid supports. The double…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have"><strong>The Plasma Frequency: The Corner's One Collective Mode and the Radiation It Cannot Have</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Solutions</em> slot of the composite corner, and its question is what collective motion
+the corner's fluid supports. The double limit's field sector is elliptic, and an elliptic field has no waves. The
+article asks whether anything oscillates, at what frequency, and why the oscillation cannot radiate.</p>
+<p><strong>The claim.</strong> The corner has one collective mode, the plasma oscillation at
+$\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$, and it is longitudinal and non-radiating. The transverse light modes have
+decoupled in the double limit, so the mode exists but cannot emit: the corner has an oscillator and no antenna.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\omega_p=\sqrt{\frac{ne^{2}}{\epsilon_0m_e}}=1.4\times10^{16}\ \mathrm{rad/s}
+\quad(n=6\times10^{28}\ \mathrm{m^{-3}}),
+\qquad
+\omega^{2}=\omega_p^{2}\ \text{at}\ k\to0,
+\qquad
+\nabla\times\mathbf E=0
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the plasma's kinetic theory, which needs the distribution function; it is not
+the ion-acoustic branch, which needs the ion dynamics; and it is not a claim that the corner's plasma radiates. It
+is the corner's one mode, its frequency and its silence, with the conditions on the word "one" stated.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e$, the number density $n$. For $n=6\times10^{28}$ m$^{-3}$ — a metal's
+conduction density — the frequency is $1.4\times10^{16}$ rad/s and the quantum $\frac{h}{2\pi}\omega_p$ is $9.1$ eV.
+The corresponding free-space wavelength is $2\pi c/\omega_p=1.35\times10^{-7}$ m.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The plasma oscillation is the displacement of the electron fluid against the ion background, and its frequency comes
+from the electrostatic restoring force.</p>
+<p><strong>The mechanism.</strong> Displace the electron gas by $\delta x$; a surface charge appears, the electric field inside is
+$E=ne\delta x/\epsilon_0$, and the electron feels the force $-eE$. Newton's law gives
+$m_e\delta\ddot x=-ne^{2}\delta x/\epsilon_0$, and the frequency is the plasma frequency. The ion background is
+fixed at the corner's order, because the ions' mass is larger by the mass ratio and their motion is slower by the
+square root of it.</p>
+<p><strong>The mode's character.</strong> The oscillation is longitudinal: the displacement is along the wavevector, the electric
+field is along it, and $\nabla\times\mathbf E=0$. That is exactly what the corner's elliptic field equation allows:
+a longitudinal field with a time-dependent charge density and no magnetic field.</p>
+<p><strong>The dispersion.</strong> Keeping the electron pressure gives the Bohm–Gross branch,
+$\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$, with $v_F$ the Fermi velocity. At $k\to0$ the frequency is $\omega_p$
+and the mode is gapped: the oscillation has a finite frequency at infinite wavelength, which is the signature of a
+collective mode rather than a sound wave.</p>
+<p><strong>The count.</strong> The "one" counts the electron fluid's mode at the corner's order with the pressure kept to leading
+term. The ion-acoustic branch needs the ions' dynamics; the Bernstein waves need a magnetic field and a kinetic
+description; the two-stream instability needs two fluids. None of them is the corner's one mode, and the article
+states the qualification because "one" is a count of a specific list.</p>
+<p><strong>The mode's energy.</strong> The oscillation's energy is the sum of the kinetic and the electrostatic energies, and it is
+conserved in the linear approximation. The mode is not damped by radiation, because the corner has no radiation
+field to damp it into. Landau damping, which is the kinetic mechanism, is outside the corner's fluid description.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p>The mode is a solution of the corner's field equation coupled to the electron fluid, and its silence is a property
+of that equation.</p>
+<p><strong>The linearised system.</strong> The continuity equation, the momentum equation and the electrostatic equation:</p>
+<p>$$
+\partial_t\delta n+n\nabla\!\cdot\!\delta\mathbf v=0,
+\qquad
+m_e\partial_t\delta\mathbf v=-e\nabla\delta\phi,
+\qquad
+\nabla^{2}\delta\phi=-\frac{e\,\delta n}{\epsilon_0}.
+$$</p>
+<p>The system is closed and gives the plasma frequency. Its three equations are the corner's: the continuity equation
+with the accumulation term kept, the Newton's law with the electrostatic force, and the Poisson equation.</p>
+<p><strong>The silence.</strong> A time-dependent longitudinal electric field with no magnetic field is not a solution of Maxwell's
+equations: Maxwell requires $\nabla\times\mathbf B=\mu_0\mathbf j+\mu_0\epsilon_0\partial_t\mathbf E$, and the
+oscillating current supplies exactly the right curl. The corner's equations have no $\mathbf B$ in them, so the mode
+is self-consistent but not electromagnetic. In the full theory the same mode exists and is still longitudinal and
+non-radiating: the plasma oscillation is not a light wave in either theory. The difference is that the full theory
+can in principle radiate through the mode's coupling to the transverse fields at finite $k$, and the corner cannot.</p>
+<p><strong>The decoupled transverse sector.</strong> The transverse modes in the corner have $\omega^{2}=c^{2}k^{2}$ with
+$c\to\infty$, so they are at infinite frequency and decouple from everything. The corner's field sector therefore
+has one finite-frequency collective mode and no propagating transverse mode. That is the sharpest statement of the
+corner's field spectrum.</p>
+<p><strong>The mode's coupling to light.</strong> At finite $k$ the full theory's plasma mode mixes with the transverse photon and
+gives the plasmon-polariton. The corner has no transverse photon to mix with, so its mode stays at $\omega_p$ and
+its dispersion is the pressure's alone.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The plasma frequency is applied as a cutoff and as a mirror.</p>
+<p><strong>The transparency cutoff.</strong> A plasma reflects radiation below $\omega_p$ and transmits above it, because below the
+plasma frequency the electrons can follow the field and screen it. The corner's mode is the $k\to0$ limit of that
+response, and the cutoff is one of the corner's few directly measured numbers.</p>
+<p><strong>The metal's reflectivity.</strong> A metal's conduction density gives $\omega_p$ in the ultraviolet, which is why metals
+are reflective in the visible and transparent in the ultraviolet. The corner's formula reproduces the order.</p>
+<p><strong>The ionosphere.</strong> The ionosphere's free-electron density gives a plasma frequency in the radio band, and the
+reflection of radio waves below it is the corner's mode seen from outside. The application is the corner's, because
+the ionosphere's electrons are non-relativistic and the fields are quasi-static at the wave's frequency.</p>
+<p><strong>The plasma mirror.</strong> A dense plasma created by a laser reflects the laser below its $\omega_p$, and the mirror is
+the corner's mode with a time-dependent density. The application is at the corner's order and its error is the
+pressure's dispersion.</p>
+<p><strong>The mode the corner cannot use.</strong> A plasma laser or a plasma antenna would need the mode to radiate, and it does
+not. The corner can make the mode and cannot make it emit; the emission belongs to the full theory's coupling of the
+mode to the transverse field.</p>
+<h2 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h2>
+<p>The neighbours are the other collective modes and the other descriptions of the same physics.</p>
+<p><strong>The ion-acoustic mode.</strong> Adding the ion dynamics gives a second branch at $\omega=k c_s$ with $c_s$ the ion sound
+speed. The branch is not the corner's one mode, and its addition is a deformation of the corner's fluid and not of
+its field sector.</p>
+<p><strong>The kinetic description.</strong> Replacing the fluid by a distribution function adds Landau damping and the kinetic
+modes. The deformation is the fluid's closure, and it leaves the field sector unchanged.</p>
+<p><strong>The magnetic branch.</strong> Adding a background magnetic field gives the cyclotron and Bernstein branches. The corner's
+field sector has no magnetic field of its own, so the branch needs an external one, and the deformation is the
+background.</p>
+<p><strong>The branch not taken.</strong> A theory in which the plasma oscillation radiates would need the transverse field at
+finite $k$ and the mode's mixing with it. The corner does not have it, and the article records the absence as the
+corner's most consequential silence: the one collective mode is the one thing that oscillates and the one thing that
+cannot shine.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The frequency. $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$.</li>
+<li>The value. $1.4\times10^{16}$ rad/s at $n=6\times10^{28}$ m$^{-3}$.</li>
+<li>The energy. $\frac{h}{2\pi}\omega_p=9.1$ eV.</li>
+<li>The wavelength. $2\pi c/\omega_p=1.35\times10^{-7}$ m.</li>
+<li>The mode's character. Longitudinal; $\nabla\times\mathbf E=0$.</li>
+<li>The dispersion. $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$.</li>
+<li>The gap. $\omega\to\omega_p$ as $k\to0$.</li>
+<li>The restoring force. $m_e\delta\ddot x=-ne^{2}\delta x/\epsilon_0$.</li>
+<li>The ion's role. Fixed at the corner's order.</li>
+<li>The transverse sector. $\omega^{2}=c^{2}k^{2}$ with $c\to\infty$, decoupled.</li>
+<li>The silence. No $\mathbf B$ in the corner's equations; the mode is not a light wave.</li>
+<li>The full theory's comparison. The same mode, still longitudinal, still non-radiating.</li>
+<li>The cutoff. Reflection below $\omega_p$, transmission above.</li>
+<li>The metal. $\omega_p$ in the ultraviolet.</li>
+<li>The count. One mode, with the pressure and the ion dynamics stated as the conditions.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The corner's one collective mode is the plasma oscillation at $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$, longitudinal
+and gapped, with the pressure's dispersion as its only $k$-dependence. The transverse modes have decoupled, so the
+mode cannot radiate: the corner has an oscillator and no antenna.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\omega_p$</td>
+<td>$1.4\times10^{16}$ rad/s at $n=6\times10^{28}$ m$^{-3}$</td>
+</tr>
+<tr>
+<td>mode</td>
+<td>longitudinal, gapped</td>
+</tr>
+<tr>
+<td>dispersion</td>
+<td>$\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$</td>
+</tr>
+<tr>
+<td>transverse sector</td>
+<td>decoupled at $c\to\infty$</td>
+</tr>
+<tr>
+<td>radiation</td>
+<td>none</td>
+</tr>
+<tr>
+<td>cutoff</td>
+<td>reflection below $\omega_p$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The article's structural point is the pairing: the corner's field sector has exactly one finite-frequency mode and
+exactly zero radiation channels, and the two facts are the same fact seen from two sides.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\omega_p$</td>
+<td>the plasma frequency</td>
+</tr>
+<tr>
+<td>$n$</td>
+<td>the electron number density</td>
+</tr>
+<tr>
+<td>$v_F$</td>
+<td>the Fermi velocity</td>
+</tr>
+<tr>
+<td>$\delta n,\delta\mathbf v$</td>
+<td>the fluid's linear perturbations</td>
+</tr>
+<tr>
+<td>$\omega^{2}=c^{2}k^{2}$</td>
+<td>the transverse branch, decoupled</td>
+</tr>
+<tr>
+<td>$c_s$</td>
+<td>the ion sound speed</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes.html">Ampère Without Maxwell's Addition</a>. The elliptic field sector the mode lives in.</li>
+<li><a href="the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient.html">The Classical Scalar Fluid</a>. The fluid description the mode borrows.</li>
+<li><a href="the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html">The Classical Fluid Thermodynamics</a>. The closure the mode's dispersion uses.</li>
+<li><a href="debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length.html">Debye Screening</a>. The corner's other collective length.</li>
+<li><a href="the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error.html">The Darwin Lagrangian</a>. The interaction between the fluid's elements.</li>
+<li><a href="radiation-from-accelerated-charges-in-biquaternionic-form.html">Radiation from Accelerated Charges</a>. The channel the corner lacks.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

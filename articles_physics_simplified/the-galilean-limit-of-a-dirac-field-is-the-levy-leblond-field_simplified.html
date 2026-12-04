@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field — Biquaternion Universe</title>
+  <meta name="description" content="Claim. of the free Dirac equation gives a four-component equation first order in space and time. The two-component Schrödinger equation needs the small…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field"><strong>The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $v/c\to0$ of the free Dirac equation gives a four-component equation first order in space and time. The two-component Schrödinger equation needs the small component eliminated first. So the non-relativistic limit of a spin-$\tfrac12$ carrier is not Schrödinger's equation, and the difference is a factor of two in the component count.</p>
+<p>$$
+\boxed{\;\text{Dirac}:4\ \xrightarrow{\ v/c\to0\ }\
+\text{Lévy–Leblond}:4\ \xrightarrow{\ \text{eliminate}\ \chi\ }\
+\text{Schrödinger}:2.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-limit-is-not-singular-so-the-count-stays">1. The limit is not singular, so the count stays</h3>
+<p>Four components go in and four come out. One of them stops being dynamical and becomes algebraic:</p>
+<p>$$
+\chi=\frac{\boldsymbol\sigma\cdot\mathbf p}{2m}\varphi,
+\qquad
+i\hbar\frac{\partial\varphi}{\partial t}=-\frac{\hbar^{2}}{2m}\nabla^{2}\varphi .
+$$</p>
+<p>The pair $(\varphi,\chi)$ solves a first-order four-component system. The two-component equation is the result of a further step, not of the limit.</p>
+<h3 id="2-why-the-smallest-galilean-equation-is-four-dimensional">2. Why the smallest Galilean equation is four-dimensional</h3>
+<p>The Galilean spin-$\tfrac12$ representation is two-dimensional, but the Galilean Clifford algebra needs four matrices to close. The smallest first-order equation is therefore four-component. That is a statement about the algebra, not about the physics, and it is why the Lévy–Leblond field exists.</p>
+<h3 id="3-the-dispersion-is-exactly-non-relativistic">3. The dispersion is exactly non-relativistic</h3>
+<p>$$
+E-mc^{2}=\frac{p^{2}}{2m},
+$$</p>
+<p>with no $p^{4}$ correction. The corrections belong to the unreduced four-component theory, which is why Foldy–Wouthuysen's tower and the Lévy–Leblond equation are statements about different objects.</p>
+<h3 id="4-the-rest-energy-phase">4. The rest-energy phase</h3>
+<p>The factor $e^{-imc^{2}t/\hbar}$ oscillates at $m_ec^{2}/\hbar=7.76\times10^{20}$ s$^{-1}$ for the electron. It is removed, not set to zero: in an interference between two mass eigenstates it would be observable.</p>
+<h3 id="5-the-antiparticle-is-what-is-lost">5. The antiparticle is what is lost</h3>
+<p>In the Dirac theory the negative branch is the antiparticle. In the Galilean limit it decouples: the eliminated components are constraints, not antiparticles. That is why the corner cannot describe pair production, and why <a href="../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html">the empty diagram</a> has nothing to annihilate.</p>
+<h3 id="6-the-counting-for-the-layer">6. The counting for the layer</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>components per field</th>
+<th>twelve fields</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dirac</td>
+<td>$4$</td>
+<td>$48$</td>
+</tr>
+<tr>
+<td>Lévy–Leblond</td>
+<td>$4$</td>
+<td>$48$</td>
+</tr>
+<tr>
+<td>Schrödinger</td>
+<td>$2$</td>
+<td>$24$</td>
+</tr>
+</tbody>
+</table></div>
+<p>A reader who says "twelve Schrödinger fields" has halved the layer's content. The corner's object is the four-component one.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the small component is unphysical; it is algebraic, not absent.</li>
+<li>It does not claim the limit is singular; it is regular and the count is preserved.</li>
+<li>It does not claim the Lévy–Leblond equation has antiparticles; it has constraints.</li>
+<li>It does not derive the Galilean Clifford algebra; it states its dimension.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The free Dirac equation has four components and is first order in space and time.</li>
+<li>Its $v/c\to0$ limit is the four-component Lévy–Leblond equation, with the small component algebraic.</li>
+<li>Eliminating that component gives the two-component Schrödinger equation.</li>
+<li>The factor between the two is exactly two, in components and in fields.</li>
+<li>The corner's content is the component count, and the antiparticle is what the elimination loses.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Galilean limit of a Dirac field is a four-component first-order Lévy–Leblond field, and Schrödinger's two components are one algebraic elimination further away.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the representation theory, the canonical-structure discussion, the Galilean-covariance application, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the non-singular limit; the algebraic constraint; the Galilean algebra's dimension; the exact dispersion; the rest-energy phase; the antiparticle loss; the counting table.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

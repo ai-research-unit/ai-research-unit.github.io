@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 2, coordinate. The corner&#x27;s field content is a two-component coloured spinor, and this article lists what may be built from it at the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier"><strong>Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 2, coordinate $v/c\to0$. The corner's field content is a two-component coloured spinor, and
+this article lists what may be built from it at the first non-trivial order and what each term costs.</p>
+<p><strong>The term it deletes.</strong> The lower components of the Dirac spinor and, with them, every operator that needs an
+antiquark field separately. What survives is a non-relativistic density in the upper components, and its admissible
+terms are the ones this article tabulates.</p>
+<p><strong>The number it prints.</strong> Four coefficients and one Casimir. At order $1/m^2$ there are four operators – the magnetic
+moment $c_F$, the Darwin $c_D$, and two four-fermion annihilation coefficients $f_1$ and $f_2$ – and all four carry the
+same colour factor $C_F=\tfrac43$ at leading order. Each coefficient is $1$ plus a correction of order $\alpha_s/\pi$.</p>
+<p><strong>What it refuses.</strong> It refuses a fifth coefficient at this order, because the algebra has no other invariant. It
+refuses to predict the four from one: one Casimir fixes their colour dependence and says nothing about their sizes. And
+it refuses to extend the table to order $1/m^3$ without admitting $d^{abc}$, which is where the colour content stops
+being a single Casimir.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\mathcal L_{\mathrm{NR}}=\psi^\dagger\Big(iD_0+\frac{\vec D^{\,2}}{2m}\Big)\psi
++\frac{c_F}{2m}\psi^\dagger\,\vec\sigma\cdot g_s\vec B\,\psi
++\frac{c_D}{8m^2}\psi^\dagger\,g_s\vec\nabla\cdot\vec E\,\psi
++\frac{f_1}{m^2}\,(\psi^\dagger\psi)^2+\frac{f_2}{m^2}\,(\psi^\dagger\vec\sigma\psi)^2\;}
+$$</p>
+<p><strong>Standing.</strong> $\psi$ is the two-component coloured spinor; $\vec B$ and $\vec E$ are the chromomagnetic and
+chromoelectric fields, $B^\imath=\tfrac12\epsilon^{\imath jk}G^{jk}$; every colour index is imported. The four
+coefficients are $c_F$, $c_D$, $f_1$, $f_2$; at tree level $c_F=c_D=1$ and the $f$'s are zero.</p>
+<h2 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h2>
+<p><strong>The field.</strong> One two-component spinor in the triplet: two spin states times three colours, six components, against
+the Dirac field's four. The reduction from four to two is the corner's content: the antiparticle's field is not an
+independent degree of freedom, so no operator may contain it.</p>
+<p><strong>The admissible bilinears.</strong> Gauge invariance requires the bilinears to be colour singlets, and Lorentz invariance in
+the non-relativistic limit requires them to be built from $\psi^\dagger$, $\psi$ and the fields with the correct
+rotation properties. The list at dimension six (order $1/m^2$ relative to the kinetic term) is short and closed: two
+bilinears with a field strength and two with four spinors.</p>
+<p><strong>Why the octet bilinear is absent.</strong> A colour-octet bilinear $\psi^\dagger T^a\psi$ is not gauge invariant, and the
+corner has no operator that carries it. So the effective theory's fields are colour singlets, and the coloured
+carrier's colour appears only through the Casimir in the coefficients and through the potential that the matching
+supplies.</p>
+<p><strong>The counting, and its reason.</strong> Four operators because the rotation group's representations at this order give
+four invariant contractions: $\vec\sigma\cdot\vec B$, $\vec\nabla\cdot\vec E$, $(\psi^\dagger\psi)^2$ and
+$(\psi^\dagger\vec\sigma\psi)^2$. There is no fifth, and the absence is a statement about the rotation group and the
+gauge group together.</p>
+<p><strong>One Casimir, four coefficients.</strong> Each of the four carries $C_F$ from its colour contraction, so the colour
+dependence is one number. The four coefficients' sizes are separate: $c_F$ and $c_D$ are $1$ plus a loop correction
+proportional to $\alpha_s/\pi$, and $f_1$, $f_2$ start at order $\alpha_s^2$ because they need two gluon exchanges.</p>
+<p><strong>What the table is for.</strong> It is the list of what a corner-2 calculation may keep. A calculation that keeps the
+Coulomb potential and the four operators has the leading and next-to-leading orders; a calculation that keeps only the
+potential has the leading order and a known error of order $v^2$.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p><strong>The matching.</strong> The four coefficients are fixed by matching the effective theory to the density at a scale of order
+$m$. The matching is a loop calculation, and its result is $c_F=1+\tfrac{\alpha_s}{\pi}\times(\text{number})$: the loop
+weight appears in the coefficients, which is the corner-1 price paid inside a corner-2 calculation.</p>
+<p><strong>Why four and not one.</strong> A single coefficient would mean the four operators are one operator in disguise, and they
+are not: the magnetic moment couples to spin, the Darwin term to the charge density at the origin, and the
+four-fermion terms to annihilation. Each measures a different thing, so each needs its own number.</p>
+<p><strong>The truncation's error.</strong> Dropping the $1/m^3$ terms costs $v^3$, and the first of them carries $d^{abc}$, so the
+truncation's error is also the point at which the colour content changes character. The table is closed at $1/m^2$ and
+open above it.</p>
+<p><strong>What the effective theory refuses.</strong> It refuses to be a theory of a coloured asymptotic state, because colour
+singlets only are in the table. The coloured carrier is confined by dynamics outside the corner, and the table's
+singlet-only content is the corner's way of respecting that.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The table's entries.</strong> $c_F$, the magnetic moment; $c_D$, the Darwin term; $f_1$ and $f_2$, the two four-fermion
+annihilation coefficients. At leading order all four are $1$, and their colour dependence is the same $C_F=\tfrac43$.
+The one-loop corrections differ: $c_F=1+C_F\alpha_s/\pi$, $c_D=1+C_F\alpha_s/\pi$ with a different finite part, and the
+$f$'s carry $C_A$ pieces as well because the annihilation is not a single-gluon exchange.</p>
+<p><strong>The size of the corrections.</strong> With $C_F\alpha_s/\pi=0.050$ at $2$ GeV, the one-loop correction to a coefficient is
+five per cent, and the spread between the four is a few per cent on top of that. So the table is four numbers of order
+one, each known to five per cent, and no one of them can be predicted from another.</p>
+<p><strong>What the solutions establish.</strong> Four coefficients, one Casimir, five per cent corrections, and no reduction of the
+four to one. The corner's table is a measurement programme and not a prediction, which is why the article's number is
+a count.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p><strong>The matching condition.</strong> Each coefficient is fixed by matching a full-theory amplitude onto the effective one at the
+scale $\mu=m$, and the matching is a subtraction: the effective theory's own loops are removed from the full result. The
+subtraction's finite part is scheme-dependent, so each coefficient is scheme-dependent, and the table is quoted in
+$\overline{\mathrm{MS}}$ with $\mu=m$.</p>
+<p><strong>Why four and not five.</strong> The algebra at order $1/m^2$ admits exactly four independent invariants for a coloured
+carrier, so a fifth coefficient would be a linear combination of the four. A fit with five free parameters is
+degenerate, and the degeneracy is the algebra's, not the data's.</p>
+<p><strong>What the subtraction refuses.</strong> A regulator-free table and a scheme-free prediction. Each entry is a number in a
+scheme at a scale, and the corpus prints it that way; the alternative, a scheme-independent statement, is available
+only for the combination that the observables use.</p>
+<h2 id="the-one-loop-coefficient">The One-Loop Coefficient</h2>
+<p><strong>The four corrections.</strong> $c_F$ and $c_D$ are corrected by $C_F\alpha_s/\pi=0.050$ at $2$ GeV; $f_1$ and $f_2$ carry
+$C_A\alpha_s/\pi=0.113$ as well, because their diagrams include a gluon exchanged between the annihilating pair. So the
+table's corrections are not one number but a pattern: two at five per cent and two at eleven.</p>
+<p><strong>Why the pattern is the content.</strong> The pattern is the colour structure: $C_F$ for the operators that act on a single
+line, $C_A$ for the ones that act on the pair. A reader who quotes "the one-loop correction to the four-fermion
+coefficients" as one number has erased the distinction the table exists to record.</p>
+<p><strong>What the coefficient buys.</strong> A five per cent correction to two entries and an eleven per cent correction to two
+others, with the difference fixed by the algebra. The article's claim is that the table's four numbers are four
+measurements with two error sizes, and the loop is what separates them.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The spin-independent case.</strong> Setting the spin couplings to zero leaves the Darwin term and the kinetic term; the case
+isolates the charge-density contact interaction.</p>
+<p><strong>The annihilation-free case.</strong> Setting $f_1=f_2=0$ leaves the two single-fermion operators; the case is the one in
+which the table reduces to the magnetic and Darwin corrections.</p>
+<p><strong>The pure-gauge case.</strong> No spinor, no table. The case is the boundary at which the corner's field content vanishes.</p>
+<p><strong>The QED case.</strong> The same table without colour: three operators, no annihilation at leading order (the abelian
+four-fermion terms need a box), and $\alpha$ in place of $C_F\alpha_s$. The counting difference is the colour.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The field's components.</strong> Two spin states times three colours is six, against the Dirac field's four; the corner
+   keeps the six and deletes the other two.</li>
+<li><strong>The operator count.</strong> Four at order $1/m^2$: $c_F$, $c_D$, $f_1$, $f_2$.</li>
+<li><strong>The Casimir's value.</strong> $C_F=\tfrac43$, so each operator's colour weight is $\tfrac43$ at leading order.</li>
+<li><strong>The coefficients' leading values.</strong> $c_F=c_D=1$ at tree level; the loop correction is of order
+   $\alpha_s/\pi=3.75\times10^{-2}$, a four per cent effect.</li>
+<li><strong>The annihilation's order.</strong> $f_1$ and $f_2$ start at $\alpha_s^2=0.0714$ at $2$ GeV, so they are a seven per cent
+   effect there.</li>
+<li><strong>The truncation's cost.</strong> Dropping $1/m^3$ costs $v^3$: $0.125$ in charm and $0.032$ in bottom.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The corner's field is a two-component coloured spinor, and its admissible terms at order $1/m^2$ are four: the magnetic
+moment, the Darwin term and two annihilation operators. All four carry one Casimir, $C_F=\tfrac43$, and each
+coefficient is $1$ plus a loop correction of order $\alpha_s/\pi$.</p>
+<p>The table is closed at this order and open above it, where $d^{abc}$ enters and the colour content stops being one
+number. That closure is what makes a corner-2 calculation definable: four coefficients, one Casimir, and a truncation
+error of order $v^3$.</p>
+<p>The corner refuses a fifth operator, refuses to predict the four from one, and refuses the coloured asymptotic state.
+The first two are algebra, the third is confinement arriving as a boundary condition on the table.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\psi$</td>
+<td>the two-component coloured spinor</td>
+</tr>
+<tr>
+<td>$c_F$</td>
+<td>the magnetic moment coefficient, $1$ at tree level</td>
+</tr>
+<tr>
+<td>$c_D$</td>
+<td>the Darwin coefficient, $1$ at tree level</td>
+</tr>
+<tr>
+<td>$f_1$, $f_2$</td>
+<td>the annihilation coefficients, $\mathcal O(\alpha_s^2)$</td>
+</tr>
+<tr>
+<td>$C_F$</td>
+<td>$\tfrac43$</td>
+</tr>
+<tr>
+<td>$\vec B$, $\vec E$</td>
+<td>the chromomagnetic and chromoelectric fields</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html">Colour–Coulomb</a>. The potential the table's operators correct.</li>
+<li><a href="../articles_physics/the-fields-and-admissible-terms-of-qcd-the-octet-the-triplet-and-the-dimension-four-list.html">The Fields and Admissible Terms of QCD</a>. The relativistic list this one descends from.</li>
+<li><a href="../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails.html">The Hyperfine Splitting as a Corner-Only Number</a>. $c_F$'s first measured consequence.</li>
+<li><a href="../articles_physics/the-effective-theory-of-qcd-chiral-perturbation-theory-the-derivative-cut-and-the-matching-at-the-qcd-scale.html">The Effective Theory of QCD</a>. Matching, done at a different cut.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 2's field slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

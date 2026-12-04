@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Positronium: The Bound State of the Pair the Corner Integrated Out — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Positronium&#x27;s binding is eV and the corner reproduces it from the reduced-mass Coulomb problem; but the state&#x27;s charge conjugation, annihilation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="positronium-the-bound-state-of-the-pair-the-corner-integrated-out"><strong>Positronium: The Bound State of the Pair the Corner Integrated Out</strong></h1>
+<p>----&gt; <a href="../articles_physics/positronium-the-bound-state-of-the-pair-the-corner-integrated-out.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Positronium's binding is $6.8$ eV and the corner reproduces it from the reduced-mass Coulomb problem; but the state's charge conjugation, annihilation width and hyperfine annihilation part are outside the corner, with error $\mathcal O(1)$ rather than $(Z\alpha)^{2}$. The corner is right about the energy and wrong about the state.</p>
+<p>$$
+\boxed{\;
+E_{\mathrm{bind}}=\frac{1}{2}\cdot\frac{\alpha^{2}m_ec^{2}}{2}=6.8\ \mathrm{eV}
+\quad(m_{\mathrm{red}}=m_e/2),
+\qquad
+\Gamma_{\mathrm{ann}},\ C\ \text{are}\ \mathcal O(1)\ \text{outside}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-why-the-energy-comes-out-right">1. Why the energy comes out right</h3>
+<p>The non-relativistic two-body Coulomb problem knows the two masses only through the reduced mass. For two particles of mass $m_e$ that is $m_e/2$, and the ground-state binding is half of hydrogen's:</p>
+<p>$$
+E_{\mathrm{bind}}=\frac{(m_e/2)\alpha^{2}c^{2}}{2}=\frac{13.6\ \mathrm{eV}}{2}=6.8\ \mathrm{eV},
+\qquad
+2a_0=1.058\times10^{-10}\ \mathrm{m}.
+$$</p>
+<p>The Schrödinger equation does not know that the two particles are a particle and an antiparticle. That is the whole of the corner's success and the whole of its limitation.</p>
+<h3 id="2-what-the-schrodinger-equation-cannot-know">2. What the Schrödinger equation cannot know</h3>
+<p>It cannot know the state's charge conjugation $C$, its annihilation channel, or the annihilation part of its hyperfine structure. Those are properties of the pair as a pair, and they need the antiparticle as a degree of freedom. Para-positronium decays into two photons and ortho into three, and the rates are matrix elements between the bound state and photon final states: the corner has neither the initial antiparticle nor the amplitude.</p>
+<h3 id="3-the-error-is-not-a-power-of-math8">3. The error is not a power of $\alpha$</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>property</th>
+<th>corner</th>
+<th>error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>binding</td>
+<td>$6.8$ eV</td>
+<td>$(Z\alpha)^{2}$</td>
+</tr>
+<tr>
+<td>fine structure</td>
+<td>$c_F,c_D,c_S$</td>
+<td>$(Z\alpha)^{2}$</td>
+</tr>
+<tr>
+<td>charge conjugation</td>
+<td>absent</td>
+<td>$\mathcal O(1)$</td>
+</tr>
+<tr>
+<td>annihilation widths</td>
+<td>absent</td>
+<td>$\mathcal O(1)$</td>
+</tr>
+<tr>
+<td>hyperfine, magnetic part</td>
+<td>present</td>
+<td>$(Z\alpha)^{2}$</td>
+</tr>
+<tr>
+<td>hyperfine, annihilation part</td>
+<td>absent</td>
+<td>$\mathcal O(1)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The $(Z\alpha)^{2}=5.3\times10^{-5}$ corrections to the energy are the corner's own order and are computable. The widths and $C$ are not corrections at all: their error is the whole object.</p>
+<h3 id="4-two-chains-one-shared-link">4. Two chains, one shared link</h3>
+<p>The energy's chain — density, Pauli field, Coulomb problem, matched coefficients — is the corner's. The state's chain — density, quantised field, Fock space, pair, bound state — has the Fock-space link the corner lacks. The chains touch at the energy and nowhere else, and the touch is a coincidence of the reduced mass, not a derivation.</p>
+<h3 id="5-the-boundary-stated-once">5. The boundary, stated once</h3>
+<p>Positronium is where the corner's subtraction ends. It can subtract the antiparticle from the energy's leading term and not from the state's existence. That is the cleanest example in the category of the difference between a limit of a number and a limit of a Hilbert space: the same coordinate, $v/c\to0$, that turns the Dirac field into a Pauli field leaves the energy's leading term intact and removes the state's identity entirely.</p>
+<h3 id="6-the-corners-real-role">6. The corner's real role</h3>
+<p>The corner supplies the Coulomb binding against which the relativistic and radiative corrections are measured, and its coefficients $c_F$, $c_D$, $c_S$ supply the fine structure. That is a genuine role — the $6.8$ eV is the leading term of the expansion — and it is the only role. The annihilation rates test the four-component theory, and the corner contributes nothing to them.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the corner computes positronium; it computes its energy's leading terms.</li>
+<li>It does not claim the widths are a small correction; they are the whole object.</li>
+<li>It does not claim the reduced-mass agreement is a derivation.</li>
+<li>It does not put $C$ into the corner's Hilbert space.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Positronium's binding is $6.8$ eV, half of hydrogen's, because the reduced mass is $m_e/2$.</li>
+<li>The corner reproduces that number and the fine structure from the matched coefficients.</li>
+<li>It cannot reproduce the charge conjugation, the annihilation widths, or the annihilation part of the hyperfine structure.</li>
+<li>There the error is $\mathcal O(1)$, not a power of $\alpha$, because the object is the state and not the energy.</li>
+<li>Positronium is the cleanest example of the difference between a limit of a number and a limit of a Hilbert space.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Positronium is the bound state of the pair the corner deleted: the corner gets its $6.8$ eV binding from the reduced mass and loses its charge conjugation, its widths and its annihilation hyperfine structure entirely, with error $\mathcal O(1)$ rather than $(Z\alpha)^{2}$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the solutions' detail, the two chains' full accounting, the applications, the diagram inventory, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the reduced-mass binding and the Bohr radius; what the Schrödinger equation cannot know; the error table; the two chains and the single shared link; the limit-of-a-number versus limit-of-a-Hilbert-space statement; the corner's real role.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

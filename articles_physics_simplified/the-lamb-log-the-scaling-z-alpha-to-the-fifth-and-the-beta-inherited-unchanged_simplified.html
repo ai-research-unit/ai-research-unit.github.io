@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lamb Log: $\alpha\log(m/\Delta E)$, the Scaling $(Z\alpha)^5$ and the Beta Inherited Unchanged — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Lamb shift scales as with a coefficient containing; the reduction moves the logarithm&#x27;s argument from to and leaves the running charge&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lamb-log-math0-the-scaling-math1-and-the-beta-inherited-unchanged"><strong>The Lamb Log: $\alpha\log(m/\Delta E)$, the Scaling $(Z\alpha)^5$ and the Beta Inherited Unchanged</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Lamb shift scales as $(Z\alpha)^{5}m_ec^{2}$ with a coefficient containing $\ln(1/\alpha^{2})=9.84$; the reduction moves the logarithm's argument from $m_e/\mu$ to $m_e/\Delta E$ and leaves the running charge's coefficient $b=\frac{2}{3\pi}\sum_fQ_f^{2}$ unchanged.</p>
+<p>$$
+\boxed{\;
+\Delta E_{\mathrm{Lamb}}=C\,(Z\alpha)^{5}m_ec^{2}\ln\frac{1}{\alpha^{2}},
+\qquad
+\ln\frac{1}{\alpha^{2}}=9.84,
+\qquad
+C\simeq0.042,
+\qquad
+\frac{\mathrm d\alpha}{\mathrm d\ln\mu}=b\,\alpha^{2}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-scales-in-one-diagram">1. Two scales in one diagram</h3>
+<p>The vertex loop runs from the atomic scale to the electron mass: above the electron mass the electron is not non-relativistic, and below the atomic scale the external momentum is no longer small compared with the loop momentum. The momentum integral therefore produces the logarithm of the ratio, and the ratio is $m_e/(\alpha^{2}m_e)=1/\alpha^{2}$.</p>
+<p>$$
+\ln\frac{1}{\alpha^{2}}=\ln(137.036^{2})=9.84,
+\qquad
+(Z\alpha)^{2}m_ec^{2}=27.2\ \mathrm{eV}\ \text{is the atomic scale}.
+$$</p>
+<p>This is the largest logarithm in atomic physics, and it is why a one-loop effect becomes a gigahertz effect.</p>
+<h3 id="2-the-scaling">2. The scaling</h3>
+<p>$(Z\alpha)^{5}=$ one power of $\alpha$ (the loop) times $(Z\alpha)^{4}$ (the relativistic structure, the wavefunction at the origin squared). So the Lamb shift is two orders in $\alpha$ below the fine structure, and one order times the logarithm below it. The scale is $(Z\alpha)^{5}m_ec^{2}=2.56$ GHz.</p>
+<p><strong>The two bookkeepings.</strong> For hydrogen $Z=1$ and $(Z\alpha)^{5}=\alpha^{5}$; the same shift is often written $\alpha(Z\alpha)^{4}m_ec^{2}$, which coincides at $Z=1$. For general $Z$ the two differ by one power: $Z^{5}$ against $Z^{4}$. The article uses $(Z\alpha)^{5}$ and states the coincidence.</p>
+<h3 id="3-the-coefficient">3. The coefficient</h3>
+<p>The one-loop calculation gives a rational number times $1/\pi$ in front of the logarithm. The article quotes the combination the measurement fixes:</p>
+<p>$$
+C=\frac{1057.5\ \mathrm{MHz}}{2.56\ \mathrm{GHz}\times9.84}=\frac{0.413}{9.84}=0.042,
+$$</p>
+<p>and does not decompose it into rational part and $1/\pi$, because that decomposition is scheme-dependent at the level of the finite pieces while the product is not. Without the logarithm the coefficient would have to be $0.413$, ten times any rational number times $1/\pi$ the calculation produces: the logarithm is load-bearing, not decorative.</p>
+<h3 id="4-the-inherited-beta">4. The inherited beta</h3>
+<p>$$
+\beta(\alpha)=b\alpha^{2},
+\qquad
+b=\frac{2}{3\pi}\sum_fQ_f^{2},
+\qquad
+b\alpha^{2}\Big|_{m_e}=1.13\times10^{-5}.
+$$</p>
+<p>The vertex's ultraviolet logarithm $\frac{\alpha}{\pi}\ln(m_e/\mu)$ has its coefficient tied by the Ward identity to the wavefunction renormalisation, whose scale dependence is the same $b$. The reduction moves the argument — $\ln(m_e/\mu)\to\ln(m_e/\Delta E)$ — and not the slope, the sign or the species count. The corner has evaluated the same running between two different scales.</p>
+<h3 id="5-the-series-parameter">5. The series' parameter</h3>
+<p>The leading-logarithm approximation is the first term of a series in $\alpha\ln(1/\alpha)=0.036$. That is not negligible: the next-to-leading logarithm is the origin of the $17$ MHz remainder of the three-term bookkeeping. The article states the series and does not resum it; the resummation is the renormalisation-group improvement of the bound-state calculation, which the corner does not make.</p>
+<h3 id="6-why-the-fine-structure-is-not-a-logarithm">6. Why the fine structure is not a logarithm</h3>
+<p>The Dirac equation sums the relativistic structure exactly, so the fine structure has no logarithm: it is a $10$ GHz effect from $(Z\alpha)^{4}$, while the Lamb shift is a $1$ GHz effect from $\alpha(Z\alpha)^{4}\ln(1/\alpha)$. Their ratio is $1/(\alpha\ln(1/\alpha))$, which is the arithmetic of why the Lamb shift was harder to find than the fine structure.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not derive the beta function; the running article does.</li>
+<li>It does not resum the logarithms.</li>
+<li>It does not decompose $C$ into its rational and $1/\pi$ parts.</li>
+<li>It does not claim $(Z\alpha)^{5}$ and $\alpha(Z\alpha)^{4}$ are the same at $Z\neq1$.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Lamb shift's logarithm is the ratio of the electron mass to the atomic scale, $\ln(1/\alpha^{2})=9.84$.</li>
+<li>Its scale is $(Z\alpha)^{5}m_ec^{2}=2.56$ GHz and its coefficient $C=0.041$.</li>
+<li>The running charge's coefficient $b=2/(3\pi)\sum Q^{2}$ is inherited unchanged: only the log's argument moves.</li>
+<li>The series parameter $\alpha\ln(1/\alpha)=0.036$ is what makes the next-to-leading logarithm the $17$ MHz remainder.</li>
+<li>The fine structure has no logarithm because the Dirac equation sums the relativistic structure exactly.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Lamb shift is $\alpha(Z\alpha)^{4}m_ec^{2}$ times a logarithm of $1/\alpha^{2}$ whose slope is the inherited beta coefficient $b=2/(3\pi)\sum Q^{2}$, evaluated between the electron mass and the atomic scale.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the three-term bookkeeping it refers back to, the chain's four links, the applications (measurability, fine structure, proton radius), the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two scales and the logarithm; the scaling and the hydrogen coincidence; the coefficient and its arithmetic; the inherited beta; the series parameter and the remainder; the fine structure's contrast.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

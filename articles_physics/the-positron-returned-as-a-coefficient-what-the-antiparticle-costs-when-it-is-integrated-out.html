@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Positron Returned as a Coefficient: What the Antiparticle Costs When It Is Integrated Out — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Density and the Action from the Force slot of the non-relativistic corner, and its question is what the corner pays for its…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out"><strong>The Positron Returned as a Coefficient: What the Antiparticle Costs When It Is Integrated Out</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Density and the Action from the Force</em> slot of the non-relativistic corner, and its
+question is what the corner pays for its two-component field. The antiparticle is gone from the spectrum; the
+article asks whether it is gone from the theory, and the answer is that it is gone from the spectrum and retained
+in the loop, where it appears as a number in a coefficient.</p>
+<p><strong>The claim.</strong> The pair is deleted and its trace survives in $c_F$'s $\alpha/2\pi$ and in the contact term. The
+corner buys a two-component field at the price of a coefficient that only a loop could have produced — a commerce
+corner 3 cannot make, because corner 3 has no loop to pay with.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+c_F-1=\frac{\alpha}{2\pi}\ \text{is the positron's trace},
+\qquad
+\mathcal L_{\mathrm{contact}}=\frac{c_{4}}{m^{2}}(\psi^{\dagger}\psi)^{2},
+\qquad
+c_{4}=\mathcal O(\alpha),
+\qquad
+\text{the pair is absent from the spectrum and present in the coefficients}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the derivation of the Foldy–Wouthuysen transformation, which is the Pauli
+article's; it is not the list of the four coefficients, which is the previous article's; and it is not the cutoff
+article's matching calculation, though it uses the same step. It is the account of the commerce: what is deleted,
+what is retained, and where the retained part is booked.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e=0.511$ MeV, and the expansion parameter is $v/c\sim Z\alpha$. The
+two-component field is the large component of the Dirac spinor; the small component is eliminated algebraically. The
+one-loop matching is at $\mu=m_e$, and the contact coefficient $c_{4}$ is the coefficient of the four-fermion
+operator in units of $1/m^{2}$.</p>
+<h2 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h2>
+<p>The reduction happens in two steps, and only the second is a deletion.</p>
+<p><strong>The first step is algebra.</strong> Write the Dirac spinor as $(\phi,\chi)$ with $\phi$ the large and $\chi$ the small
+component. The Dirac equation's lower row expresses $\chi$ in terms of $\phi$ and its derivatives:
+$\chi=\frac{\boldsymbol\sigma\cdot\mathbf D}{2m}\phi+\cdots$. Substituting into the upper row gives an equation for
+$\phi$ alone, exact to the order kept. At tree level this is a rearrangement, not an integration-out: no state has
+been removed, and the coefficients that emerge are $c_F=c_D=c_S=1$.</p>
+<p><strong>The second step is a deletion.</strong> The two-component theory's Hilbert space has no negative-energy states. The
+states are not merely unexcited; they are absent from the asymptotic space, so no process can create a pair. That is
+the deletion, and it is a deletion of <em>states</em>, not of the field's algebra.</p>
+<p><strong>The two steps are often conflated.</strong> A reader who treats the Foldy–Wouthuysen reduction as the whole story will
+expect the coefficients to be exactly one, and will be surprised by the $\alpha/2\pi$. The $\alpha/2\pi$ comes from
+the loop, and the loop's fermion line is not the two-component field's: it is the four-component field's, closed
+through the branch that the second step removed. The usual loop weight $\alpha/\pi=2.32\times10^{-3}$ is twice this
+number, because it counts $g-2=2(c_F-1)$; the coefficient's own shift is $a_e$.</p>
+<p><strong>Why the branch cannot be removed from the loop as well.</strong> If it were, the coefficients would be those of a
+two-component theory with a cutoff and no antiparticle, and the finite pieces would be wrong by the amount the
+negative-energy branch contributes. The matching at $m_e$ is precisely the statement that the branch is retained
+virtually and removed asymptotically. That is the content of "returned as a coefficient".</p>
+<h2 id="the-chain">The Chain</h2>
+<p>The chain is one step long, and the step is the matching.</p>
+<p><strong>Above the cut.</strong> The four-component theory has the electron and the positron as asymptotic states, and its
+one-loop diagrams include the bubble, the triangle and the self-energy. The fermion line in each is closed through
+both branches.</p>
+<p><strong>At the cut.</strong> The two-component theory is defined with a cutoff at $m_e$ and with coefficients to be fixed. The
+matching requires that the two theories give the same $S$-matrix for external electron momenta below $m_e$ and
+photon momenta below $m_e$.</p>
+<p><strong>Below the cut.</strong> The two-component theory computes with its coefficients; the positron appears nowhere except in
+their values.</p>
+<p><strong>What the chain does not do.</strong> It does not run: there is one heavy scale, so there is one matching and no
+renormalisation-group evolution between thresholds. That is why the corner's coefficients are exact at their order
+and why the chain's length is the article's simplest fact.</p>
+<p><strong>The chain's one-loop content.</strong> The matching at one loop fixes $c_F-1$, the logarithms of $c_D-1$ and $c_S-1$,
+and the contact coefficient. Each is a finite residue of a diagram whose internal line is the branch the corner
+deleted. The residue is what "the positron returned as a coefficient" means in practice.</p>
+<h2 id="the-one-loop-coefficient">The One-Loop Coefficient</h2>
+<p>The coefficient that carries the trace most transparently is $c_F$'s.</p>
+<p><strong>The diagram.</strong> The one-loop vertex correction has a photon exchanged between the two fermion legs, and the loop
+momentum runs through a fermion propagator. In the four-component theory that propagator carries both signs of the
+energy; the negative-energy part is the positron's contribution. The anomalous moment is the sum of the two parts,
+and it is finite after the charge's renormalisation.</p>
+<p><strong>The two-component reading.</strong> In the two-component theory the same diagram does not exist, because the two-component
+field has no negative-energy branch to run in the loop. The coefficient is therefore an input, fixed by the matching.
+The number is the same; the diagram is not.</p>
+<p><strong>The size.</strong> $c_F-1=a_e=\alpha/2\pi=1.1614\times10^{-3}$, and $g-2=2(c_F-1)=\alpha/\pi$. The number is small, and its
+smallness is the smallness of the branch's virtual contribution: the positron's trace is a loop effect, suppressed
+by $\alpha$, and it is the largest of the corner's retained corrections.</p>
+<p><strong>The contact term.</strong> The four-fermion coefficient is the other residue. Its tree value is zero, its one-loop value is
+$\mathcal O(\alpha/m^{2})$, and its diagram is the box with two fermion and two photon legs, shrunk to a point at
+low momentum. The box's internal line is again the branch the corner deleted. The contact term is therefore the
+second place the positron is booked.</p>
+<p><strong>What the two coefficients share.</strong> Both are finite, both are scheme-dependent only through their constants, and
+both are the residue of a diagram whose internal line does not exist in the reduced theory. They are the corner's
+two receipts for the deletion.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The two-component theory's own loops diverge, and the divergences are absorbed at the matching.</p>
+<p><strong>The divergences.</strong> The contact operator's loop corrections contain $1/\varepsilon$ poles. They are not
+renormalised by a new counterterm of the two-component theory; they are cancelled by the matching constants, which
+are chosen so that the two theories agree at the cut.</p>
+<p><strong>No new counterterm.</strong> The corner's counterterm list is the matching's, and the matching is at one scale. That is
+the difference between this corner and the relativistic one: the relativistic theory needs $Z_1$, $Z_2$, $Z_3$ and
+$\delta m$; the non-relativistic corner needs the four coefficients, and their divergences are the matching's
+finite parts.</p>
+<p><strong>The scheme.</strong> A change of matching scheme moves the finite constants of $c_D$ and $c_S$ and leaves $c_F$'s
+coefficient and the logarithms. The article quotes the logarithms and does not quote the constants, because the
+constants are not physical.</p>
+<p><strong>The check.</strong> The matching must reproduce the four-component theory's $S$-matrix at the cut. That requirement fixes
+the coefficients uniquely at each order, which is why the corner's table is a table and not a fit.</p>
+<h2 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h2>
+<p>The trajectory is the Pauli equation's, and the coefficients enter the force.</p>
+<p><strong>The Lorentz force.</strong> The kinetic term gives the Lorentz force with the charge $e$; the magnetic coefficient
+$c_F$ gives the spin's coupling to $\mathbf B$, which is a torque and not a force on the centre of mass.</p>
+<p><strong>The Darwin force.</strong> $c_D$'s term is a contact interaction at the origin and contributes to the $s$-state energy
+rather than to a classical force. It is the remnant of the positron's virtual pair in the charge distribution: the
+electron's position is smeared over the Compton length, and the smearing samples the potential at the origin.</p>
+<p><strong>The spin–orbit force.</strong> $c_S$'s term is the spin–orbit coupling, and its coefficient's deviation from one is the
+loop's contribution to the same smearing.</p>
+<p><strong>The reading.</strong> Each of the three coefficients is a moment of the position smearing that the deleted branch would
+have supplied. The corner cannot compute the smearing from its own dynamics; it inherits the moments as numbers.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The two steps. Algebraic elimination first, deletion of states second.</li>
+<li>The tree coefficients. $c_F=c_D=c_S=1$; no loop.</li>
+<li>The one-loop magnetic. $c_F-1=a_e=\alpha/2\pi$; $g-2=2(c_F-1)=\alpha/\pi$.</li>
+<li>The measured anomaly. $a_e=\alpha/2\pi$.</li>
+<li>The loop's line. Closed through both energy signs in the four-component theory.</li>
+<li>The reduced theory. No negative-energy branch in the loop; the coefficient is matched.</li>
+<li>The contact. Tree value zero, one-loop $\mathcal O(\alpha/m^{2})$.</li>
+<li>The box. Two fermion and two photon legs, shrunk to a point.</li>
+<li>The chain's length. One matching at $m_e$, no running.</li>
+<li>The divergences. $1/\varepsilon$ poles cancelled by the matching constants.</li>
+<li>The counterterms. No new ones beyond the matching.</li>
+<li>The scheme. Constants scheme-dependent; logs and $c_F$'s coefficient physical.</li>
+<li>The smearing. The three coefficients are moments of the position smearing.</li>
+<li>The commerce. Corner 3 has no loop and therefore cannot make the price.</li>
+<li>The corner-3 comparison. Its coefficients are exactly one; its loop slots are empty.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The positron is deleted from the spectrum and retained in the loop. Its trace is booked in two places: the magnetic
+coefficient's $\alpha/2\pi$ and the contact term's $\mathcal O(\alpha/m^{2})$. The corner buys a two-component field
+at the price of coefficients that only a loop could produce, and it pays the price in a single matching at $m_e$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>four-component theory</th>
+<th>two-component corner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the pair in the spectrum</td>
+<td>present</td>
+<td>deleted</td>
+</tr>
+<tr>
+<td>the pair in the loop</td>
+<td>present</td>
+<td>retained, as a coefficient</td>
+</tr>
+<tr>
+<td>$c_F-1$</td>
+<td>computed from the vertex</td>
+<td>matched, $\alpha/2\pi$</td>
+</tr>
+<tr>
+<td>contact</td>
+<td>box with two photons</td>
+<td>matched, $\mathcal O(\alpha/m^{2})$</td>
+</tr>
+<tr>
+<td>divergences</td>
+<td>$Z_1,Z_2,Z_3,\delta m$</td>
+<td>the matching's constants</td>
+</tr>
+</tbody>
+</table></div>
+<p>Corner 3 makes the same reduction without the loop, so its coefficients are exactly one and its loop slots
+are empty. That is why the commerce is this corner's alone: the price is a loop, and corner 3 has none.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\phi,\chi$</td>
+<td>the large and small components of the Dirac spinor</td>
+</tr>
+<tr>
+<td>$c_F,c_D,c_S$</td>
+<td>the three $1/m$ coefficients</td>
+</tr>
+<tr>
+<td>$c_{4}$</td>
+<td>the contact coefficient in units of $1/m^{2}$</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the matching scale, $m_e$</td>
+</tr>
+<tr>
+<td>$\alpha/2\pi$</td>
+<td>the positron's retained trace in $c_F$</td>
+</tr>
+<tr>
+<td>$\mathcal O(\alpha/m^{2})$</td>
+<td>the contact's size</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term.html">Four Coefficients at the Electron Mass</a>. The table this article prices.</li>
+<li><a href="the-lagrangian-and-the-pauli-equation.html">The Lagrangian and the Pauli Equation</a>. The algebraic first step.</li>
+<li><a href="matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html">Matching the Electron Out</a>. The matching in its general form.</li>
+<li><a href="the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">The Cutoff at $m_e$</a>. Where the contact's divergence goes.</li>
+<li><a href="the-ledger-of-two-collapses-which-two-of-the-four-terms-survive.html">The Ledger of Two Collapses</a>. The corner that makes the reduction without a loop.</li>
+<li><a href="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient</a>. The vertex whose trace is $c_F-1$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

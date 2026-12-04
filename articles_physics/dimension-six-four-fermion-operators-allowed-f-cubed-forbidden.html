@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dimension Six: Four-Fermion Operators Allowed, $F^3$ Forbidden — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Fields, Representations and Admissible Terms slot of the low-energy corner, and its question is the operator list at dimension…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dimension-six-four-fermion-operators-allowed-math0-forbidden"><strong>Dimension Six: Four-Fermion Operators Allowed, $F^3$ Forbidden</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/dimension-six-four-fermion-operators-allowed-f-cubed-forbidden_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Fields, Representations and Admissible Terms</em> slot of the low-energy corner, and its
+question is the operator list at dimension 6. The corner's expansion runs through dimensions 4, 6, 8; at dimension 6
+some terms exist and some do not. The article asks which, and why the purely photonic cubic term is absent.</p>
+<p><strong>The claim.</strong> At dimension 6 the four-fermion operators $(\bar\psi\psi)^{2}$ and
+$(\bar\psi\gamma_\mu\psi)(\bar\psi\gamma^\mu\psi)$ are allowed: they are gauge invariant, Lorentz invariant and
+built from the density's own fields. The purely photonic $F^{3}=F_{\mu\nu}F^{\nu\rho}F_{\rho}{}^{\mu}$ is forbidden
+identically: the trace of an antisymmetric matrix's odd power vanishes, and the wedge of three 2-forms is a 6-form,
+zero in four dimensions. The distinction the title draws is that the corner's truncation also drops operators that
+<em>exist</em> — the four-fermion pair, which the density could carry and the corner's field content does not need — and a
+truncation is not a symmetry's verdict.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+F^{3}=F_{\mu\nu}F^{\nu\rho}F_{\rho}{}^{\mu}=0\ \ \text{identically in }d=4,
+\qquad
+\bigl(\bar\psi\psi\bigr)^{2}\ \text{and}\ \bigl(\bar\psi\gamma_\mu\psi\bigr)^{2}\ \text{allowed}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the four-fermion coefficients' calculation, which belongs to the weak cut;
+it is not the dimension-8 list, which the matching's article carries; and it is not a claim that the four-fermion
+operators are large. It is the list's logic at dimension 6.</p>
+<p><strong>Standing.</strong> The fields are the photon's $A_\mu$ and the electron's $\psi$; the field strength is
+$F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$, antisymmetric by construction; the dimension is counted in
+mass units with $d=4$. The charges are $e$ and $Q_f$.</p>
+<h2 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h2>
+<p>The list is built from the fields' dimensions, their Lorentz representations and the symmetries.</p>
+<p><strong>The counting.</strong> $A_\mu$ has dimension 1, $F_{\mu\nu}$ dimension 2, $\psi$ dimension $\frac32$, and a
+four-fermion operator has dimension 6. A purely photonic operator at dimension 6 must be built from three field
+strengths, and the only Lorentz scalars are $F^{3}$, $F^{2}\tilde F$ and their parity partners.</p>
+<p><strong>The odd-power identity.</strong> $F_{\mu\nu}$ is an antisymmetric $4\times4$ matrix. Its eigenvalues come in pairs
+$\pm\lambda$, so the trace of any odd power is zero: $\operatorname{tr}F^{3}=0$. The identity is algebraic and holds
+for every field configuration, not only for solutions.</p>
+<p><strong>The wedge argument.</strong> The same statement in form language: $F=\frac12F_{\mu\nu}\mathrm dx^\mu\wedge\mathrm dx^\nu$
+is a 2-form, and $F\wedge F\wedge F$ is a 6-form. In four dimensions there is no 6-form, so the wedge vanishes. The
+two arguments are the same identity in two languages, and the article states both because the algebraic one is the
+one the operator list uses.</p>
+<p><strong>The total derivatives.</strong> $F^{2}\tilde F$ is a total derivative at dimension 4, and $F^{2}\tilde F$ at dimension 6
+would be a total derivative too if it existed. The list's dimension-6 photonic content is therefore empty: no local
+operator, and no total derivative that could contribute.</p>
+<p><strong>The four-fermion operators.</strong> $(\bar\psi\psi)^{2}$ and $(\bar\psi\gamma_\mu\psi)^{2}$ are gauge invariant with
+the charges summing to zero, Lorentz invariant, and dimension 6. They are allowed, and their coefficients are
+generated by whatever short-distance dynamics the cut removes.</p>
+<p><strong>The symmetry's role.</strong> The four-fermion operators' coefficients are not fixed by the corner: they are matched. The
+photonic cubic's coefficient is not matched because the operator does not exist. The article states the asymmetry
+because it is the list's point: allowedness is a symmetry statement, and the coefficient is a matching statement.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The list's emptiness at dimension 6 has a regulator consequence.</p>
+<p><strong>No counterterm at dimension 6.</strong> Because no purely photonic dimension-6 operator exists, no counterterm of that
+form is needed, and the four-photon amplitude's finiteness is not an accident: there is nothing to subtract.</p>
+<p><strong>The four-fermion subtraction.</strong> The four-fermion operators' divergences are subtracted at their own matching
+scale, which is the $W$'s cut for the weak ones and the electron's for the QED ones. The corner's list includes them
+only if the corner keeps the fermions, and the corner's photonic sector does not.</p>
+<p><strong>The regulator's symmetry.</strong> A regulator that preserves the gauge symmetry preserves the emptiness: it cannot
+generate an $F^{3}$ counterterm because the operator vanishes. The article states it because the emptiness is
+regulator-independent.</p>
+<p><strong>The check.</strong> The four-photon amplitude's divergence structure has no dimension-6 term, and the check is the
+absence of a logarithmic divergence with the $F^{3}$ tensor structure. The absence is the identity's consequence.</p>
+<h2 id="the-chain">The Chain</h2>
+<p>The chain from the density to the list has two links, and the second is the identity.</p>
+<p><strong>The density's fields.</strong> The photon's $A_\mu$ and the electron's $\psi$, with the gauge invariance that fixes the
+allowed combinations. The link is the field content, and it is the list's input.</p>
+<p><strong>The dimension counting and the identity.</strong> Each operator's dimension is the fields' sum, and each candidate is
+tested by the symmetries and by the algebraic identities. The link is the list, and the identity removes the
+photonic cubic.</p>
+<p><strong>The consequence.</strong> The first surviving photonic operator is dimension 8, and the corner's remainder is fourth
+order. The link is the error bar, and it is the list's output.</p>
+<p><strong>The chain's lesson.</strong> The operator list is the corner's most consequential object: the gaps in it set the error
+bars, and the gaps are symmetry's and algebra's. The article states the chain because the corner's accuracy is the
+list's.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p>The dimension-6 list is the effective theory's second rung, and its emptiness is the corner's structural fact.</p>
+<p><strong>The list at each dimension.</strong> Dimension 4: $F^{2}$ and $\bar\psi(i\not D-m)\psi$. Dimension 5: none (a fermion
+bilinear needs a pair). Dimension 6: the four-fermion operators, and the photonic $F^{3}$ which vanishes. Dimension
+7: none for the photonic sector. Dimension 8: the four-photon operators. The list has gaps, and the gaps are
+symmetry's.</p>
+<p><strong>The gaps' meaning.</strong> A gap at dimension 6 means the leading photonic correction is dimension 8, so the corner's
+remainder is $(p/m_e)^{4}$ and not $(p/m_e)^{2}$. The article states the consequence because it is the corner's
+error bar's origin: the absence of $F^{3}$ is why the remainder is fourth order.</p>
+<p><strong>The four-fermion presence.</strong> The four-fermion operators' presence at dimension 6 means that a theory with
+fermions has a dimension-6 sector, and its coefficients are the weak interactions' at $1/M_W^{2}$ or the box's at
+$\alpha^{2}/m_e^{2}$. The corner's photonic sector does not, and the article keeps the two sectors apart.</p>
+<p><strong>Allowed but truncated.</strong> Allowing an operator and keeping it are different acts. The four-fermion pair is allowed
+and is dropped from the corner's action, because the corner keeps the electron and its operators are written in the
+photon field alone: a four-fermion term needs two electron lines that the corner's density already carries
+explicitly, and adding it at dimension 6 would double-count the box. The truncation is therefore by field content,
+not by dimension, and it leaves no gap in the photonic remainder. The four-fermion pair returns at the $M_W$ cut,
+where the fermion line it needs is the one that has been integrated out.</p>
+<p><strong>The check.</strong> The dimension-6 photonic list is empty, and the emptiness is the check that the corner's remainder
+starts at fourth order. A non-zero photonic dimension-6 coefficient would signal a symmetry violation in the
+operator construction.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The list is applied where the operator's existence decides an error bar.</p>
+<p><strong>The photon gas's order.</strong> The correction is at dimension 8 because dimension 6 is empty, and the photon gas's
+correction is therefore $\alpha^{2}(T/m_e)^{4}$ and not $\alpha(T/m_e)^{2}$. The application is the gap's, and it is
+the thermodynamics' order.</p>
+<p><strong>The four-fermion contact.</strong> The weak contact terms are the dimension-6 operators' application, and their
+coefficients are the Fermi constant's. The application is the $W$'s cut's, and the corner's photonic sector does not
+share it.</p>
+<p><strong>The light-by-light's leading term.</strong> The leading term is dimension 8 for the same reason, and the cross section's
+energy dependence is $(p/m_e)^{4}$. The application is the gap's second consequence.</p>
+<p><strong>The vacuum's optical activity.</strong> The parity-odd dimension-4 term is a total derivative and does not rotate the
+polarisation; the dimension-6 parity-odd term is absent. The application is the absence's, and the birefringence's
+leading term is dimension 8.</p>
+<p><strong>The list's discipline.</strong> Every operator in the corner's action is either allowed or absent by symmetry, and the
+article states the discipline because the corner's predictions are the list's.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The dimensions. $A$: 1; $F$: 2; $\psi$: $\frac32$.</li>
+<li>The four-fermion dimension. 6.</li>
+<li>The photonic cubic. $F^{3}$, dimension 6.</li>
+<li>The odd-power identity. $\operatorname{tr}F^{3}=0$.</li>
+<li>The wedge. $F\wedge F\wedge F$ is a 6-form, zero in $d=4$.</li>
+<li>The total derivative. $F^{2}\tilde F$ at dimension 4.</li>
+<li>The dimension-6 photonic list. Empty.</li>
+<li>The four-fermion list. $(\bar\psi\psi)^{2}$, $(\bar\psi\gamma_\mu\psi)^{2}$.</li>
+<li>The coefficients' origin. Matching, not symmetry.</li>
+<li>The remainder's order. Fourth, because dimension 6 is empty.</li>
+<li>The photon gas. $\alpha^{2}(T/m_e)^{4}$.</li>
+<li>The light-by-light. $(p/m_e)^{4}$.</li>
+<li>The weak contact. $1/M_W^{2}$.</li>
+<li>The counterterm. None at dimension 6 photonic.</li>
+<li>The check. No logarithmic divergence with the $F^{3}$ structure.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>At dimension 6 the four-fermion operators are allowed and the purely photonic $F^{3}$ is forbidden identically: the
+trace of an antisymmetric matrix's odd power vanishes. The gap at dimension 6 is why the corner's leading photonic
+correction is at dimension 8 and the remainder is $(p/m_e)^{4}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>dimension</th>
+<th>photonic</th>
+<th>four-fermion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>$F^{2}$</td>
+<td>$\bar\psi(i\not D-m)\psi$</td>
+</tr>
+<tr>
+<td>6</td>
+<td>none ($F^{3}=0$)</td>
+<td>$(\bar\psi\psi)^{2}$, $(\bar\psi\gamma_\mu\psi)^{2}$</td>
+</tr>
+<tr>
+<td>8</td>
+<td>$(F^{2})^{2}$, $(F\tilde F)^{2}$</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>The article's point is that allowedness is symmetry's and the coefficient is matching's, and that the photonic gap
+at dimension 6 sets the corner's fourth-order remainder.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$F^{3}$</td>
+<td>$F_{\mu\nu}F^{\nu\rho}F_{\rho}{}^{\mu}$, identically zero</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}F^{3}$</td>
+<td>the odd power's trace</td>
+</tr>
+<tr>
+<td>$(\bar\psi\psi)^{2}$</td>
+<td>the scalar four-fermion operator</td>
+</tr>
+<tr>
+<td>$(\bar\psi\gamma_\mu\psi)^{2}$</td>
+<td>the vector four-fermion operator</td>
+</tr>
+<tr>
+<td>$(p/m_e)^{4}$</td>
+<td>the corner's remainder</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one.html">The Box Behind the Four-Photon Vertex</a>. Where the dimension-8 operators come from.</li>
+<li><a href="matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html">Matching the Electron Out</a>. The coefficients' matching.</li>
+<li><a href="lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused.html">$\Lambda=m_e$ Against the Projection's $M_W$</a>. The four-fermion operators' cut.</li>
+<li><a href="the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html">The Photon Gas at Dimension Eight</a>. The gap's thermodynamic consequence.</li>
+<li><a href="the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes.html">The Deleted $F^4$ Tower</a>. The tower's first surviving rung.</li>
+<li><a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html">The Effective Theory</a>. The list's construction.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

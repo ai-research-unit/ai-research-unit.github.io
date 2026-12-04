@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Glauber Gluon: The Mode the Corner Keeps and the Coulomb One It Drops — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 4, coordinate. The solutions in this corner are classified by how the exchanged gluon&#x27;s momentum scales with the small parameter, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops"><strong>The Glauber Gluon: The Mode the Corner Keeps and the Coulomb One It Drops</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 4, coordinate $\varepsilon=\lambda/(2\pi L)\to0$. The solutions in this corner are classified by
+how the exchanged gluon's momentum scales with the small parameter, and this article separates the two modes that matter.</p>
+<p><strong>The term it exploits.</strong> The propagator's denominator in the corner's kinematics. A gluon whose minus component
+scales as $\lambda^2$ has a virtuality of order $\lambda^4$ and propagates a long way in $x^+$; a gluon whose components
+all scale as $\lambda$ has virtuality $\lambda^2$ and is local.</p>
+<p><strong>The number it prints.</strong> The two virtualities' ratio is $\lambda^2$, which at $\lambda=0.1$ is $0.01$: the Glauber
+mode is two powers of the small parameter closer to on-shell than the Coulomb mode.</p>
+<p><strong>What it refuses.</strong> It refuses the Coulomb mode inside the target at leading power: its contribution is suppressed by
+$\lambda^2$. It refuses the Glauber mode beyond leading power, where its own corrections appear. And it refuses the
+Glauber gluon as an on-shell particle: it is off-shell by $\lambda^4$, which is small and not zero.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{Glauber: }(k^+,k^-,k_\perp)\sim(\lambda^2,\lambda^2,\lambda),\quad k^2\sim\lambda^4;
+\qquad \text{Coulomb: }(\lambda,\lambda,\lambda),\quad k^2\sim\lambda^2;\qquad
+\frac{k^2_{\text{G}}}{k^2_{\text{C}}}=\lambda^2=0.01\;}
+$$</p>
+<p><strong>Standing.</strong> $\lambda$ is the small transverse scale of the corner; the momentum components are ordered as
+$(+, -, \perp)$; $\lambda=0.1$ gives the quoted ratio. Colour indices are imported.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The mode's scaling.</strong> A gluon exchanged between two fast partons carries a small plus component, a small minus
+component of the same order, and a transverse component of order $\lambda$. The virtuality is
+$k^2=2k^+k^- - k_\perp^2\sim\lambda^4$, so the gluon is much closer to on-shell than its transverse momentum suggests.</p>
+<p><strong>Why that makes it long-range.</strong> The propagation length in $x^+$ is $1/k^-$, which is large: the gluon lives across the
+whole target. So one exchange is not local, and the exchanges at different points add coherently. That coherence is what
+produces the Wilson line.</p>
+<p><strong>Why the Coulomb mode is dropped.</strong> A mode with all components of order $\lambda$ has virtuality $\lambda^2$ and range
+$1/\lambda$, which is short against the target. Its contribution to the leading-power cross section is suppressed by
+$\lambda^2$, so the corner keeps it only where the leading power is not enough.</p>
+<p><strong>The two modes' roles.</strong> The Glauber mode builds the eikonal's phase; the Coulomb mode builds the parton's own
+evolution. The corner's solutions use the first for the target and the second for the projectile, and the split is the
+corner's central technical device.</p>
+<p><strong>What the solutions refuse.</strong> They refuse a single mode for the whole process, refuse the Glauber's corrections at
+leading power, and refuse the identification of the Glauber gluon with a physical emission: it is exchanged, not
+radiated.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p><strong>The equation in the corner's kinematics.</strong> The gluon's equation, written in light-cone components, separates: the
+transverse part gives the Coulomb mode, and the small-minus part gives the Glauber. The separation is the corner's
+version of the mode decomposition.</p>
+<p><strong>The gauge's role.</strong> In light-cone gauge the Glauber mode's propagator is purely transverse and the Coulomb mode's is
+not; the choice of gauge moves the terms between modes without changing the sum. The article's numbers are
+gauge-invariant because they are about the sum.</p>
+<p><strong>What the equation does not give.</strong> It does not give the target's structure: the Glauber exchanges' strength is a
+matrix element of the target, and the corner takes it as an input. So the mode analysis is kinematics and the dynamics
+is in the input.</p>
+<h2 id="the-chain">The Chain</h2>
+<p><strong>The sequence of scalings.</strong> The corner assigns each momentum component a power of $\lambda$: a collinear gluon has
+$(\lambda^2,1,\lambda)$, a soft one $(\lambda,\lambda,\lambda)$, and a Glauber one $(\lambda^2,\lambda^2,\lambda)$. The
+Glauber mode is the only one whose minus component is as small as its plus, and that is what makes its virtuality
+$\lambda^4$ — two powers below the collinear mode's $\lambda^2$.</p>
+<p><strong>What the chain buys.</strong> The ordering tells the reader which modes to keep at which order: the Glauber mode is needed
+for the eikonal phase, the collinear mode for the jet's evolution, and the soft mode for the jet's boundary. Dropping the
+Glauber mode drops the phase; dropping the soft mode drops a logarithms' worth of accuracy; dropping the collinear mode
+drops the jet.</p>
+<p><strong>What the chain refuses.</strong> A single mode for the whole problem. The corner's power counting is what makes the
+factorisation a statement about scales and not an assumption, and the ratio $0.01$ is the measure of how much the
+Glauber mode is below the Coulomb one.</p>
+<h2 id="the-applications">The Applications</h2>
+<p><strong>Transverse momentum broadening.</strong> A fast particle crossing a medium picks up transverse momentum from Glauber
+exchange, and the broadening grows linearly with the path length: $\langle k_\perp^2\rangle=\hat qL$, with $\hat q$ the
+transport coefficient. The Glauber mode is the mode that does it, and its $\lambda^4$ virtuality is why the broadening
+is a leading effect and not a correction.</p>
+<p><strong>The number the applications print.</strong> With $\hat q$ of order $1\ \mathrm{GeV}^2$/fm and $L=5$ fm the broadening is
+$5\ \mathrm{GeV}^2$, so the transverse momentum is $2.2$ GeV — comparable to the jet's own. That is why the medium's
+effect on a jet is not a small perturbation: the mode the corner keeps dominates the observable.</p>
+<p><strong>What the applications refuse.</strong> A perturbative medium. The broadening is linear in $L$ and its coefficient is not
+computable in this corner, because the same Glauber exchanges that give the leading effect also give the
+non-perturbative scattering the medium's description needs.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p><strong>The subtraction that isolates the mode.</strong> The corner's factorisation writes the amplitude as a product of a collinear
+piece, a soft piece and a Glauber piece, and the subtraction removes the overlaps: a gluon that is both collinear and
+Glauber is counted once, and the counting is what the subtraction enforces. At $\lambda=0.1$ the overlaps are of order
+$\lambda^2=0.01$, so the double counting would be a one per cent error if it were left in.</p>
+<p><strong>What the regulator must preserve.</strong> The Glauber mode's virtuality is $\lambda^4$ and the collinear mode's is
+$\lambda^2$, so a regulator that scales all momenta alike destroys the hierarchy. Dimensional regularisation preserves
+it because it scales each component independently; a hard cutoff does not, and the corpus's rule is that the mode
+expansion is quoted only in regulators that respect the scaling.</p>
+<p><strong>What the subtraction refuses.</strong> A mode-by-mode answer without a subtraction. The modes overlap, the overlap is a
+per-cent effect, and the corner prints the subtraction as the price of the factorisation rather than as an optional
+refinement.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The vacuum case.</strong> No target, no Glauber exchanges: the corner's cross section reduces to the projectile's own
+evolution. The case isolates the Coulomb mode.</p>
+<p><strong>The thick-target case.</strong> Many Glauber exchanges: the phase accumulates and the eikonal exponentiates for a singlet.</p>
+<p><strong>The large-$\lambda$ case.</strong> $\lambda$ of order one: the two modes' virtualities coincide and the separation has no
+content. The case is the corner's failure at the large-angle end.</p>
+<p><strong>The abelian case.</strong> The Glauber mode exists and the Coulomb mode is the same; the difference is only in the colour
+matrices the exchanges carry.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The Glauber virtuality.</strong> $2\lambda^2\lambda^2-\lambda^2$ at leading order is $\lambda^4$: four powers of the small
+   parameter.</li>
+<li><strong>The Coulomb virtuality.</strong> $2\lambda\cdot\lambda-\lambda^2=\lambda^2$: two powers.</li>
+<li><strong>The ratio.</strong> $\lambda^4/\lambda^2=\lambda^2=0.01$ at $\lambda=0.1$.</li>
+<li><strong>The range.</strong> $1/k^-=1/\lambda^2=100$ in units of the transverse scale at $\lambda=0.1$: a hundred times the target's
+   transverse size.</li>
+<li><strong>The Coulomb range.</strong> $1/\lambda=10$: ten times, and short against the target.</li>
+<li><strong>The colours.</strong> Eight generators, imported.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The corner's solutions separate into two modes. The Glauber gluon has $(k^+,k^-,k_\perp)\sim(\lambda^2,\lambda^2,\lambda)$
+and virtuality $\lambda^4$; the Coulomb mode has all components of order $\lambda$ and virtuality $\lambda^2$. The ratio
+is $\lambda^2=0.01$.</p>
+<p>The Glauber mode is long-range and builds the eikonal; the Coulomb mode is short-range and is dropped at leading power.
+The corner's technique is to use one for the target and the other for the projectile.</p>
+<p>The corner refuses the Coulomb mode at leading power, the Glauber's corrections, and the Glauber as a physical
+emission. The mode is exchanged, and its off-shellness is small but not zero.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\lambda$</td>
+<td>the small transverse scale</td>
+</tr>
+<tr>
+<td>$k^\pm$</td>
+<td>light-cone momentum components</td>
+</tr>
+<tr>
+<td>$k^2$</td>
+<td>the virtuality</td>
+</tr>
+<tr>
+<td>Glauber</td>
+<td>the $(\lambda^2,\lambda^2,\lambda)$ mode</td>
+</tr>
+<tr>
+<td>Coulomb</td>
+<td>the $(\lambda,\lambda,\lambda)$ mode</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html">The Wilson Line as the Eikonal</a>. What the Glauber mode builds.</li>
+<li><a href="../articles_physics/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not.html">Colour Transparency</a>. What many Glauber exchanges do.</li>
+<li><a href="../articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html">Two Ratios and Neither Is $Z\alpha$</a>. The corner's small parameter.</li>
+<li><a href="../articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html">Jets: The QCD Cross Section and the Infrared Structure</a>. The modes' roles in the cross section.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 4's solutions slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

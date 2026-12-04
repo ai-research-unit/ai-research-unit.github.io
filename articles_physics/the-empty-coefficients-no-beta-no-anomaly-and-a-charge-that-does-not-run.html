@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Empty Coefficients: No Beta, No Anomaly and a Charge That Does Not Run — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the One-Loop Coefficient slot of the classical corner, and its question is what stands in the places where the quantum theory puts…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run"><strong>The Empty Coefficients: No Beta, No Anomaly and a Charge That Does Not Run</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>One-Loop Coefficient</em> slot of the classical corner, and its question is what stands
+in the places where the quantum theory puts its most characteristic numbers. The one-loop coefficient of the
+relativistic theory has four slots — the beta function, the anomalous dimension, the anomaly and the widths — and
+the corner fills all four with zero. The article asks what kind of zero each one is, because they are not all the
+same zero.</p>
+<p><strong>The claim.</strong> Three slots hold zero at $h/2\pi\to0$ — the $\beta$ function, the anomalous dimension and every
+decay width — and the anomaly's slot holds a coefficient the corner can neither compute nor move, so it is empty in
+a different sense. The charge is the Lagrangian's $e$ at every scale, which is why the corner needs no
+renormalisation group, no subtraction and no scale.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\beta(\alpha)\Big|_{h\to0}=0,
+\qquad
+\gamma_m\Big|_{h\to0}=0,
+\qquad
+\Gamma\Big|_{h\to0}=0,
+\qquad
+e(\mu)=e\ \text{for every }\mu
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the beta function's derivation, which belongs to the regulator slot and to
+the running article; it is not the anomaly's calculation, which belongs to corner 2's gauge slot; and it is not a
+statement that these numbers are zero in the theory. It is the ledger of what the corner's emptiness is, slot by
+slot.</p>
+<p><strong>Standing.</strong> The density is the fixed Maxwell–Dirac one with one charge $e$. The corner sends $h/2\pi\to0$ at
+fixed $e$ and fixed masses. The full theory's values, quoted for contrast, are
+$\beta(\alpha)=\frac{2}{3\pi}\alpha^{2}=1.13\times10^{-5}$ at the electron mass, $\gamma_m=3\alpha/2\pi=3.48\times10^{-3}$
+and the axial anomaly's coefficient, which is exact and is not a power series in $\alpha$.</p>
+<h2 id="the-one-loop-coefficient">The One-Loop Coefficient</h2>
+<p>The one-loop coefficient is a function of the loop measure, and the loop measure is a function of $h/2\pi$. Every
+slot is proportional to at least one power of it.</p>
+<p><strong>The beta function.</strong> $\beta(\alpha)=\frac{2}{3\pi}\sum_fQ_f^{2}\alpha^{2}$ comes from the fermion bubble on the
+photon line. The bubble is a closed fermion loop; with no loop there is no bubble, and the coefficient is zero. The
+vanishing is a power of $h/2\pi$, not a cancellation: the loop expansion is an expansion in $h/2\pi$, and the
+corner keeps the zeroth term.</p>
+<p><strong>The anomalous dimension.</strong> $\gamma_m=3\alpha/2\pi$ comes from the fermion self-energy, another closed loop. It
+too vanishes, and with it the scale dependence of the mass. The corner's masses are the Lagrangian's masses at
+every scale, which is the statement that the mass term does not renormalise.</p>
+<p><strong>The widths.</strong> A decay width is a squared matrix element integrated over final-state phase space, and in this
+category every such matrix element is a loop or a tree amplitude into a pair. The corner has the tree amplitude
+into a photon and a fermion, but not the loop amplitude into two photons or into a pair; the widths that need the
+loop are zero, and the widths that need a pair final state have no final state to reach. Both vanish for the same
+reason: the final state is a set of quanta, and the corner has no quanta.</p>
+<p><strong>The one slot that is not a power series.</strong> The anomaly's coefficient is not $\alpha$ times a logarithm; it is an
+integer times $e^{2}/4\pi^{2}$, fixed by the triangle's topology and not by the loop's size. It does not vanish as
+a power of $h/2\pi$ in the same way, because it is not the zeroth-order term of a series that the corner is
+keeping: it is a coefficient that exists only when the triangle exists. The corner's slot is therefore empty
+because the object is absent, not because the object's series starts at a higher order. The distinction is the
+article's main structural point.</p>
+<h2 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h2>
+<p>The anomaly is the place where the corner's emptiness is most informative, because the anomaly is the one
+one-loop number that is exact.</p>
+<p><strong>What the anomaly is.</strong> The axial current $j^{\mu}_{5}=\bar\psi\gamma^{\mu}\gamma_5\psi$ is conserved at the
+classical level when $m_f=0$, and its divergence is $2im_f\bar\psi\gamma_5\psi$. The triangle diagram adds a term
+proportional to $F\tilde F$ whose coefficient is fixed by the fermion's charge and multiplicity and by nothing
+else:</p>
+<p>$$
+\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
++2im_f\bar\psi\gamma_5\psi .
+$$</p>
+<p>The coefficient $e^{2}/4\pi^{2}$ is not a correction to a tree term; it is the whole of the anomaly, and it is
+exact at one loop.</p>
+<p><strong>Why the corner cannot have it.</strong> The triangle's fermion line is closed. Closing it requires the negative-energy
+branch, because the two axial vertices and the vector vertex can be joined only through a fermion propagator that
+carries both signs of the energy. The classical corner has the branch as a solution but not as a loop, so the
+triangle is absent. The corner can <em>carry</em> the coefficient as a boundary condition — it can be told the number and
+use it — and it can derive none of it. That is the precise sense in which the slot is empty rather than zero.</p>
+<p><strong>The axioms.</strong> The anomaly is also the one place where the corner's field content fails an axiom of the
+quantised theory: the gauge current's conservation is spoiled by the triangle unless the charges satisfy a
+cancellation. In this category the cancellation is automatic for the vector current — the anomaly is in the axial
+current — but the vector current's conservation is what the Ward identity protects, and the Ward identity is a
+statement about the loop. The corner keeps the classical Ward identity, which is the current's conservation as an
+identity of the equations of motion, and it has no triangle to threaten it.</p>
+<h2 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h2>
+<p>The emptiness is visible in the diagram inventory. The corner's diagrams are trees: the two propagators, the
+vertex, and the four-point contact of the scalar if the scalar is kept. The one-loop diagrams — bubble, triangle,
+self-energy, box — are absent, and with them the entire content of the one-loop coefficient.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>diagram</th>
+<th>loops</th>
+<th>corner</th>
+<th>what it would give</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>bubble on the photon line</td>
+<td>one</td>
+<td>absent</td>
+<td>$\beta$, the running, the Uehling potential</td>
+</tr>
+<tr>
+<td>triangle at the vertex</td>
+<td>one</td>
+<td>absent</td>
+<td>the anomaly, $F_2(0)$</td>
+</tr>
+<tr>
+<td>fermion self-energy</td>
+<td>one</td>
+<td>absent</td>
+<td>$\gamma_m$</td>
+</tr>
+<tr>
+<td>the box</td>
+<td>one</td>
+<td>absent</td>
+<td>the light-by-light amplitude</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the corner's cross sections are.</strong> They are the tree cross sections: Thomson, Compton at tree level,
+Bhabha and Møller at tree level, and pair annihilation at tree level. Each is a function of $\alpha$ and the
+masses and has no logarithm of a scale. That is the operational content of "the charge does not run": a tree cross
+section computed at one scale equals the same cross section computed at another, because the coupling in it is the
+same number.</p>
+<p><strong>The one comparison that shows the emptiness.</strong> The measured running moves $\alpha^{-1}$ from $137.036$ to
+$127.95$ between the electron mass and the $Z$. The corner predicts the same number at both ends. The discrepancy
+is $9.09$ in $\alpha^{-1}$, and it is the corner's largest single error — not a small correction but a
+seven-per-cent effect. The emptiness of the $\beta$ slot is therefore the corner's most visible failure, and it is
+visible only because the measurement is precise.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>A theory with no loop needs no regulator and no subtraction, and the corner's renormalisation group is the empty
+set.</p>
+<p><strong>No counterterm.</strong> The density's parameters are $e$ and $m_f$. The corner's predictions use them directly, with
+no $Z_1$, $Z_2$, $Z_3$ or $\delta m$. The Ward identity $Z_1=Z_2$ is still true, trivially, because both are one.
+The regulator slot's content is the statement that the divergences appear at one loop and are absorbed by three
+constants; at the corner the divergences do not appear and the constants are not needed.</p>
+<p><strong>No scale.</strong> A classical theory with one dimensionless coupling and massive fermions has no anomalous scale
+dependence: the only scale is the mass, and the mass is a parameter. That is why the corner's charge cannot run
+even in principle. The running is not a small effect that happens to be zero; it is an effect that requires a
+scale to run with, and the corner's scale is the mass, which is fixed.</p>
+<p><strong>The trace of the stress tensor.</strong> The classical Maxwell stress tensor is traceless, and the Dirac stress tensor's
+trace is $m\bar\psi\psi$. The trace anomaly — the $F^{2}$ term in $\langle T^{\mu}_{\ \mu}\rangle$ — is loop-induced
+and absent. The corner's conformal symmetry in the massless limit is exact, and its breaking is the mass term and
+nothing else. That is the fourth empty slot, and the article records it beside the other three.</p>
+<h2 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h2>
+<p>The neighbours are the running article, which fills the $\beta$ slot, and corner 2's anomaly article, which
+carries the triangle's coefficient without deriving it. The branch not taken is to keep the loop and send only the
+running to zero: that is not a corner but a fine-tuning of the theory's content, and it would require the
+coefficients of the bubble to vanish species by species.</p>
+<p><strong>The deformation that fills the slot.</strong> Restoring $h/2\pi$ restores every entry in the table at once. The
+$\beta$ slot fills with $\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$, the anomalous dimension with $3\alpha/2\pi$, the
+widths with the loop amplitudes, and the anomaly with $e^{2}/4\pi^{2}$. The restoration is one move, and it is the
+promotion's. The corner's emptiness is therefore not a property of the density but of the coordinate.</p>
+<p><strong>The deformation that empties it differently.</strong> Corner 2 keeps the loop and deletes the antiparticle states. Its
+$\beta$ slot is full — the running is inherited unchanged — while its anomaly slot is empty in the carry-only
+sense. The two corners' empty slots are therefore not the same slots, and a reader who transferred corner 1's
+table to corner 2 would get the $\beta$ entry wrong. That comparison is the reason the article is in this corner
+and not in the general one.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The corner's beta. $\beta=0$; no bubble, no coefficient.</li>
+<li>The full theory's beta at $m_e$. $\frac{2}{3\pi}\alpha^{2}=1.13\times10^{-5}$.</li>
+<li>The corner's anomalous dimension. $\gamma_m=0$; the mass does not run.</li>
+<li>The full theory's $\gamma_m$. $3\alpha/2\pi=3.48\times10^{-3}$.</li>
+<li>The corner's widths. Zero; no quanta in the final state.</li>
+<li>The anomaly's coefficient. $e^{2}/4\pi^{2}$, exact, not a power series in $\alpha$.</li>
+<li>The triangle's fermion line. Closed through both energy signs; absent at the corner.</li>
+<li>The diagram inventory. Two propagators and one vertex, no loop.</li>
+<li>The tree cross sections. Thomson, Compton, Bhabha, Møller, annihilation at tree level.</li>
+<li>The corner's charge. $e(\mu)=e$ at every $\mu$.</li>
+<li>The measured running. $137.036\to127.95$, a shift of $9.09$ in $\alpha^{-1}$.</li>
+<li>The corner's discrepancy. The full $9.09$, seven per cent in $\alpha$.</li>
+<li>The counterterms. $Z_1=Z_2=Z_3=1$, $\delta m=0$.</li>
+<li>The trace. Classical Maxwell stress traceless; the trace anomaly is loop-induced and absent.</li>
+<li>The restoration. One move, $h/2\pi\neq0$, fills all four slots.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The corner's one-loop coefficient is empty in four places, and the emptiness has two kinds. The $\beta$ function,
+the anomalous dimension and the widths vanish as powers of $h/2\pi$, because they are loop objects. The anomaly's
+slot is empty because the triangle is absent, not because the coefficient is small: the coefficient is exact and
+the corner can carry it but not compute it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>slot</th>
+<th>full theory</th>
+<th>corner</th>
+<th>kind of zero</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\beta$</td>
+<td>$\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$</td>
+<td>$0$</td>
+<td>a power of $h/2\pi$</td>
+</tr>
+<tr>
+<td>$\gamma_m$</td>
+<td>$3\alpha/2\pi$</td>
+<td>$0$</td>
+<td>a power of $h/2\pi$</td>
+</tr>
+<tr>
+<td>widths</td>
+<td>loop amplitudes</td>
+<td>$0$</td>
+<td>no quanta in the final state</td>
+</tr>
+<tr>
+<td>anomaly</td>
+<td>$e^{2}/4\pi^{2}$, exact</td>
+<td>absent</td>
+<td>the triangle does not exist</td>
+</tr>
+</tbody>
+</table></div>
+<p>The operational consequence is that $e$ is the Lagrangian's $e$ at every scale, the corner needs no
+renormalisation group, and its largest visible error is the whole measured running of the charge.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\beta(\alpha)$</td>
+<td>the beta function, zero at the corner</td>
+</tr>
+<tr>
+<td>$\gamma_m$</td>
+<td>the mass's anomalous dimension, zero at the corner</td>
+</tr>
+<tr>
+<td>$\Gamma$</td>
+<td>a decay width, zero at the corner</td>
+</tr>
+<tr>
+<td>$j^{\mu}_{5}$</td>
+<td>the axial current</td>
+</tr>
+<tr>
+<td>$F_{\mu\nu}\tilde F_{\mu\nu}$</td>
+<td>the pseudoscalar invariant</td>
+</tr>
+<tr>
+<td>$Z_1,Z_2,Z_3$</td>
+<td>vertex, fermion and photon renormalisations, all one</td>
+</tr>
+<tr>
+<td>$\delta m$</td>
+<td>the mass counterterm, zero</td>
+</tr>
+<tr>
+<td>$\langle T^{\mu}_{\ \mu}\rangle$</td>
+<td>the stress tensor's trace</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html">The Running of the Charge</a>. The slot this article leaves empty.</li>
+<li><a href="the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html">The Regulator and the Subtraction</a>. The counterterms the corner does not need.</li>
+<li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics.html">The Gauge Identity, the Anomaly and the Axioms of Electrodynamics</a>. The triangle in full.</li>
+<li><a href="the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html">The Anomaly the Corner Cannot Compute</a>. The same slot in the corner where the loop survives.</li>
+<li><a href="the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html">The Tree Amplitudes of QED</a>. The cross sections that remain.</li>
+<li><a href="the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html">The Direction the Remainder Grows</a>. The sign of the coefficient that is zero here.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

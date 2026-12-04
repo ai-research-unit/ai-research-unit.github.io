@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Positronium: The Bound State of the Pair the Corner Integrated Out — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Solutions slot of the non-relativistic corner, and its question is what the corner does with a bound state whose two…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="positronium-the-bound-state-of-the-pair-the-corner-integrated-out"><strong>Positronium: The Bound State of the Pair the Corner Integrated Out</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/positronium-the-bound-state-of-the-pair-the-corner-integrated-out_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Solutions</em> slot of the non-relativistic corner, and its question is what the corner
+does with a bound state whose two constituents are the particle and the antiparticle it deleted. Positronium is
+that state, and the corner's relation to it is the sharpest test of where the corner's subtraction ends.</p>
+<p><strong>The claim.</strong> Positronium's binding is $6.8$ eV, and the corner reproduces that number from the two-body Coulomb
+problem with the reduced mass $m_e/2$. But the state's identity — its charge conjugation, its annihilation width,
+its hyperfine structure's annihilation part — is outside the corner, and there the corner's error is $\mathcal O(1)$
+rather than $(Z\alpha)^{2}$. The corner is right about the energy and wrong about the state.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+E_{\mathrm{bind}}=\frac{1}{2}\cdot\frac{\alpha^{2}m_ec^{2}}{2}=6.8\ \mathrm{eV}
+\quad\text{(reduced mass }m_e/2\text{)},
+\qquad
+\Gamma_{\mathrm{ann}}\ \text{and}\ C\ \text{are}\ \mathcal O(1)\ \text{outside}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the positronium spectrum's calculation, which is a four-component
+bound-state problem; it is not the annihilation amplitude's, which is the tree Bhabha amplitude's crossed channel;
+and it is not a claim that the corner's energy is wrong. It is the statement of what the corner gets, what it does
+not, and why the two are different in kind.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e=0.511$ MeV, and the reduced mass of the pair is $m_e/2$, so the
+binding is half the hydrogen binding: $6.8$ eV. The Bohr radius of the pair is $2a_0=1.058\times10^{-10}$ m with
+$a_0=5.292\times10^{-11}$ m. The expansion parameter of the state is $\alpha=7.3\times10^{-3}$, whose square is
+$(Z\alpha)^{2}=5.3\times10^{-5}$ at $Z=1$.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The positronium solutions are the solutions of a two-body problem, and the corner's relation to them is a
+coincidence of the Coulomb problem's mathematics.</p>
+<p><strong>Why the energy comes out right.</strong> The non-relativistic two-body problem with a Coulomb interaction depends on the
+two masses only through the reduced mass. For two particles of mass $m_e$ the reduced mass is $m_e/2$, and the
+binding of the ground state is</p>
+<p>$$
+E_{\mathrm{bind}}=\frac{(m_e/2)\alpha^{2}c^{2}}{2}=\frac{1}{2}\cdot13.6\ \mathrm{eV}=6.8\ \mathrm{eV}.
+$$</p>
+<p>The corner's Schrödinger equation does not know that the two particles are a particle and an antiparticle; it knows
+only their masses and charges. That is why the number comes out right, and it is the whole of what the corner gets.</p>
+<p><strong>What the corner does not know.</strong> The Schrödinger equation also does not know the state's charge conjugation, its
+annihilation channel, or the spin-dependent structure that comes from the annihilation. Those are properties of the
+pair as a pair, and they require the antiparticle as a degree of freedom.</p>
+<p><strong>The widths.</strong> Para-positronium annihilates into two photons and ortho-positronium into three, and the rates are
+matrix elements between the bound state and the photon final states. The corner has no antiparticle in the initial
+state and no amplitude for the process, so it has no width. The error is not a power of $\alpha$: it is the whole
+width.</p>
+<p><strong>The charge conjugation.</strong> The two spin states have opposite $C$, and $C$ is a symmetry that exchanges the two
+constituents. The corner's field has one constituent, so $C$ is not an operator of the corner's Hilbert space. The
+error on the state's $C$ is again not a power of $\alpha$.</p>
+<p><strong>The hyperfine structure.</strong> The spin–spin interaction has two parts: the magnetic dipole–dipole part, which the
+corner has through $c_F$, and the annihilation part, which it does not. The measured hyperfine splitting is the sum,
+and the corner's prediction is the first part only.</p>
+<p><strong>The relativistic corrections.</strong> The $(Z\alpha)^{2}$ corrections to the energy — the fine structure of positronium —
+are computable in the corner's power counting, with $Z=1$, and they are of relative size $5.3\times10^{-5}$. They are
+not the issue. The issue is that the corner's power counting applies to the energy and not to the state.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>Positronium is applied as a test of QED in a system with no nucleus, and the corner's part in the test is limited
+to the energy.</p>
+<p><strong>The spectrum.</strong> The gross and fine structure of positronium are the corner's, with the reduced mass and $Z=1$;
+the hyperfine's annihilation part is not.</p>
+<p><strong>The annihilation.</strong> The two-photon and three-photon rates are the four-component theory's, and they test the
+vertex and the propagator at the bound-state kinematics. The corner contributes nothing to them.</p>
+<p><strong>The decays as a search for new physics.</strong> The annihilation rates are sensitive to the electron's couplings, and
+the corner's silence about them is the reason the tests are stated in the four-component theory.</p>
+<p><strong>The corner's role in the comparison.</strong> The corner supplies the Coulomb binding against which the relativistic and
+radiative corrections are measured. That is a real role — the $6.8$ eV is the leading term of the expansion — and
+it is the only role.</p>
+<p><strong>The boundary statement.</strong> Positronium is where the corner's subtraction ends: it can subtract the antiparticle
+from the energy's leading term and not from the state's existence. The article records the boundary because it is
+the cleanest example of the difference between a limit of a number and a limit of a Hilbert space.</p>
+<h2 id="the-chain">The Chain</h2>
+<p>The chain from the density to the positronium number is two chains, and the corner has only the first.</p>
+<p><strong>The energy's chain.</strong> The fixed density gives the Dirac field; the non-relativistic reduction gives the Pauli
+field with the four coefficients; the two-body Coulomb problem with the reduced mass gives the binding; the matched
+coefficients give the fine structure. The chain is the corner's, and it ends at the energy.</p>
+<p><strong>The state's chain.</strong> The fixed density gives the quantised Dirac field; the field's Fock space gives the
+particle–antiparticle pair; the pair's bound state is positronium; the state's $C$ and its annihilation amplitudes
+are matrix elements in the Fock space. The chain is the four-component theory's, and its second link — the Fock
+space — is the one the corner does not have.</p>
+<p><strong>Where the chains touch.</strong> They touch at the energy: the state's energy is the Coulomb binding plus the
+corrections, and the corner's chain computes the binding and the corrections. They do not touch at the widths: a
+width is a matrix element, and the matrix element's chain has the Fock space link that the corner's chain lacks.</p>
+<p><strong>Why the touch is not a reconciliation.</strong> The corner's chain gives a number that the state's chain also gives, and
+the agreement of the two numbers at leading order is the reduced-mass coincidence. The agreement is not a
+derivation, and the article does not present it as one: the corner's chain derives the number from a two-body
+Schrödinger equation whose second particle it does not have.</p>
+<h2 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h2>
+<p>The diagrams that make the state are the ones the corner cannot draw.</p>
+<p><strong>The annihilation diagrams.</strong> The two-photon decay is the $t$-channel electron exchange with the two photons in the
+final state, and the three-photon decay is the same with one more photon. Both have the antiparticle in the initial
+state, and the corner's field has none.</p>
+<p><strong>The binding diagram.</strong> The Coulomb exchange is the only diagram the corner needs for the leading binding, and it
+is the same diagram as hydrogen's with the reduced mass replaced. The corner's success is the success of this one
+diagram.</p>
+<p><strong>The matching diagram.</strong> The relativistic corrections are matched from the four-component theory at $m_e$, and the
+corner's coefficients $c_F$, $c_D$, $c_S$ enter. That part of the calculation is the corner's, and it is the part
+that makes positronium's fine structure a test of the coefficients.</p>
+<p><strong>The asymmetry.</strong> The corner has the binding and the fine structure and not the annihilation. The asymmetry is the
+article's content: the corner's power counting is a counting of the energy's expansion, not of the state's
+properties.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The reduced mass. $m_e/2$.</li>
+<li>The binding. $\frac{1}{2}\cdot13.6\ \mathrm{eV}=6.8\ \mathrm{eV}$.</li>
+<li>The Bohr radius. $2a_0=1.058\times10^{-10}$ m.</li>
+<li>The expansion parameter. $\alpha=7.3\times10^{-3}$; $\alpha^{2}=5.3\times10^{-5}$.</li>
+<li>The energy's corrections. $(Z\alpha)^{2}$ relative, the corner's own order.</li>
+<li>The width. Outside; the error is the whole width, not a power of $\alpha$.</li>
+<li>The charge conjugation. Not an operator of the corner's Hilbert space.</li>
+<li>The hyperfine. Magnetic part in the corner; annihilation part outside.</li>
+<li>The binding diagram. Coulomb exchange with the reduced mass.</li>
+<li>The annihilation diagrams. $t$-channel exchange with two or three photons; no antiparticle in the corner.</li>
+<li>The matching. $c_F,c_D,c_S$ at $m_e$ supply the fine structure.</li>
+<li>The corner's success. The leading energy and the fine structure.</li>
+<li>The corner's failure. The state's existence, $C$ and the widths.</li>
+<li>The boundary. A limit of a number against a limit of a Hilbert space.</li>
+<li>The comparison's use. The Coulomb binding as the baseline for the radiative corrections.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Positronium is the bound state of the pair the corner deleted. The corner reproduces its binding, $6.8$ eV, from
+the reduced-mass Coulomb problem, and its $(Z\alpha)^{2}$ fine structure from the matched coefficients. It cannot
+reproduce the state's $C$, its widths, or the annihilation part of its hyperfine structure, and there its error is
+$\mathcal O(1)$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>property</th>
+<th>corner</th>
+<th>error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>binding</td>
+<td>$6.8$ eV</td>
+<td>$(Z\alpha)^{2}$</td>
+</tr>
+<tr>
+<td>fine structure</td>
+<td>$c_F,c_D,c_S$</td>
+<td>$(Z\alpha)^{2}$</td>
+</tr>
+<tr>
+<td>charge conjugation</td>
+<td>absent</td>
+<td>$\mathcal O(1)$</td>
+</tr>
+<tr>
+<td>annihilation widths</td>
+<td>absent</td>
+<td>$\mathcal O(1)$</td>
+</tr>
+<tr>
+<td>hyperfine, magnetic part</td>
+<td>present</td>
+<td>$(Z\alpha)^{2}$</td>
+</tr>
+<tr>
+<td>hyperfine, annihilation part</td>
+<td>absent</td>
+<td>$\mathcal O(1)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table is the article: the corner's power counting governs the energy and not the state, and positronium is
+where the difference is visible.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E_{\mathrm{bind}}$</td>
+<td>the positronium binding, $6.8$ eV</td>
+</tr>
+<tr>
+<td>$m_e/2$</td>
+<td>the reduced mass of the pair</td>
+</tr>
+<tr>
+<td>$2a_0$</td>
+<td>the pair's Bohr radius, $1.058\times10^{-10}$ m</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>charge conjugation</td>
+</tr>
+<tr>
+<td>$\Gamma_{\mathrm{ann}}$</td>
+<td>the annihilation width</td>
+</tr>
+<tr>
+<td>$\alpha^{2}$</td>
+<td>$5.3\times10^{-5}$, the state's expansion parameter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case.html">The Hydrogen Atom in Biquaternionic Form</a>. The two-body problem with the reduced mass.</li>
+<li><a href="the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html">The Tree Amplitudes of QED</a>. The crossed channel that annihilates.</li>
+<li><a href="the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html">The Positron Returned as a Coefficient</a>. Where the pair goes when it is deleted.</li>
+<li><a href="the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps.html">The Proton Radius</a>. The other bound-state input the corner lacks.</li>
+<li><a href="the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html">The Lamb Shift in Three Terms</a>. The same one-loop bookkeeping in a state the corner has.</li>
+<li><a href="the-promotion-of-the-coupled-maxwell-dirac-system-one-substitution-two-statistics-and-the-fock-space.html">The Promotion of the Coupled Maxwell–Dirac System</a>. The Hilbert space that contains the pair.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

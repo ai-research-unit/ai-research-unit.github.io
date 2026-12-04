@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why the Top Quark Has No Velocity Limit: A Lifetime Against a Binding Energy — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 2, coordinate, expands a stationary state&#x27;s energy, so it needs a state to exist. For the top the would-be Coulomb binding is GeV against a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy"><strong>Why the Top Quark Has No Velocity Limit: A Lifetime Against a Binding Energy</strong></h1>
+<p>----&gt; <a href="../articles_physics/why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 2, coordinate $v/c\to0$, expands a stationary state's energy, so it needs a state to exist. For the top the would-be Coulomb binding is $1.27$ GeV against a measured width of $1.4$ GeV: the levels overlap and the pair decays before completing one orbit. The failure is not the velocity, which is the smallest in the series ($v^2=0.030$), but the lifetime.</p>
+<p>$$
+\boxed{\;E_{\text{bind}}=\tfrac14m_t(C_F\alpha_s)^2=\tfrac14\times172.7\times0.1716^2=1.27\ \mathrm{GeV}
+\quad\text{against}\quad\Gamma_t=1.4\ \mathrm{GeV},\qquad
+\frac{E_{\text{bind}}}{\Gamma_t}=0.91\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>2, the non-relativistic limit</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$v/c\to0$</td>
+</tr>
+<tr>
+<td>term required</td>
+<td>the Coulomb potential at the top's mass</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$1.27$ GeV of binding against $1.4$ GeV of width</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>toponium, "heavy" as sufficient, the expansion past the width</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-why-the-corner-needs-a-lifetime">1. Why the corner needs a lifetime</h3>
+<p>A $v/c$ expansion is an expansion of a stationary state's energy. If the state decays before the first term is defined, there is no spectrum to expand.</p>
+<h3 id="2-the-two-energies">2. The two energies</h3>
+<p>The binding sets the level spacing, $\tfrac14m(C_F\alpha_s)^2$; the width sets the broadening, $\Gamma$. The corner needs the first to exceed the second.</p>
+<h3 id="3-the-tops-numbers">3. The top's numbers</h3>
+<p>$\alpha_s(m_t)=0.129$, $C_F\alpha_s=0.172$, $E_{\text{bind}}=1.27$ GeV, $\Gamma_t=1.4$ GeV. The two are equal to within ten per cent: the top sits exactly at the boundary.</p>
+<h3 id="4-the-orbit-count">4. The orbit count</h3>
+<p>Orbit time $1/E_{\text{bind}}=0.78\ \mathrm{GeV}^{-1}=0.15$ fm/$c$; lifetime $1/\Gamma_t=0.71\ \mathrm{GeV}^{-1}=0.14$ fm/$c$. The ratio is $1.10$: less than one orbit, and a bound state needs many.</p>
+<h3 id="5-what-heaviness-buys-and-does-not">5. What heaviness buys and does not</h3>
+<p>Heaviness makes $\alpha_s(m_t)$ small and $v^2=0.030$ small, which the corner wants. It also makes the weak width large, $\Gamma\propto m^3$, which the corner cannot survive. The second effect overtakes the first at the top.</p>
+<h3 id="6-the-would-be-spectrum">6. The would-be spectrum</h3>
+<p>Levels at $-1.27/n^2$ GeV with first spacing $0.95$ GeV, smaller than the width: the levels would overlap even for a stable top.</p>
+<h3 id="7-the-radius">7. The radius</h3>
+<p>$a=2/(m_tC_F\alpha_s)=0.0676\ \mathrm{GeV}^{-1}=0.0133$ fm, the smallest radius in the quarkonium series: the top is the most non-relativistic quark and the least bound.</p>
+<h3 id="8-the-contrast">8. The contrast</h3>
+<p>Charmonium: binding $\sim0.5$ GeV against a width $\sim10^{-4}$ GeV, a ratio of $5\times10^{3}$. The corner is safe there and fails here.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Corner 2 needs a stationary state, and the top's lifetime is shorter than one orbit.</li>
+<li>The would-be binding is $1.27$ GeV and the width is $1.4$ GeV, a ratio of $0.91$.</li>
+<li>The levels would overlap even if the top were stable, because the spacing is $0.95$ GeV.</li>
+<li>The failure is the lifetime and not the velocity, which is the smallest in the series.</li>
+<li>The corner refuses toponium, refuses heaviness as a licence, and refuses to extend the expansion past the width.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The top has no velocity limit because its would-be Coulomb binding, $1.27$ GeV, is smaller than its width, $1.4$ GeV, so no state survives long enough for the non-relativistic expansion to describe.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The neighbouring-objects discussion, the would-be spectrum, the crossing-point estimate, the three particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the lifetime requirement; the two energies; the top's numbers; the orbit count; the mass-scaling conflict; the radius; and the contrast with charmonium.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

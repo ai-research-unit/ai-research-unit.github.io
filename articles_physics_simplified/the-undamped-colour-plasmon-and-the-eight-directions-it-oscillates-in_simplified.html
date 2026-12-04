@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Undamped Colour Plasmon and the Eight Directions It Oscillates In — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 3&#x27;s fluid has one collective mode. The quadratic part of around a medium gives the colour plasmon, and MeV at MeV,. It is undamped at…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in"><strong>The Undamped Colour Plasmon and the Eight Directions It Oscillates In</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 3's fluid has one collective mode. The quadratic part of $-\tfrac14G^2$ around a medium gives the colour plasmon, $\omega_p^2=\tfrac13g_s^2T^2(1+N_f/6)=0.035\ \mathrm{GeV}^2$ and $\omega_p=187$ MeV at $T=200$ MeV, $g_s=1.5$. It is undamped at leading order, because the uniform mode has no resonant particles, and it oscillates in eight directions, one per generator.</p>
+<p>$$
+\boxed{\;\omega_p^2=\tfrac13g_s^2T^2\left(1+\tfrac{N_f}{6}\right)=0.3333\times2.25\times0.04\times1.1667
+=0.0350\ \mathrm{GeV}^2,\qquad \omega_p=187\ \mathrm{MeV}\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>3, the composite</td>
+</tr>
+<tr>
+<td>coordinates</td>
+<td>$h/2\pi\to0$, then $v/c\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the quadratic part of $-\tfrac14G^2$ around a background charge density</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$\omega_p=187$ MeV, eight directions, zero damping</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>damping at leading order, the abelian identification, use at large $g_s$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-mediums-mass">1. The medium's mass</h3>
+<p>A polarized medium gives a gauge field a mass at zero momentum, $\omega_p$. For the colour field the construction is applied to eight components.</p>
+<h3 id="2-the-eight-directions">2. The eight directions</h3>
+<p>The mass term is diagonal in the adjoint, so the eight directions are independent at the quadratic level. Non-commutativity appears at cubic order, where the amplitude precesses.</p>
+<h3 id="3-why-it-is-undamped">3. Why it is undamped</h3>
+<p>Landau damping needs particles at the wave's phase velocity. At $k=0$ the phase velocity is infinite and nothing matches, so the damping vanishes.</p>
+<h3 id="4-the-numbers">4. The numbers</h3>
+<p>$0.3333\times2.25\times0.04\times1.1667=0.0350\ \mathrm{GeV}^2$, $\omega_p=187$ MeV. Period $2\pi/\omega_p=33.6\ \mathrm{GeV}^{-1}=6.6$ fm/$c$: one oscillation per $6.6$ fm against spacings of order $1$ fm.</p>
+<h3 id="5-the-temperature-dependence">5. The temperature dependence</h3>
+<p>$\omega_p\propto g_sT$: at $T=2$ GeV with $g_s=0.9$, $\omega_p^2=0.3333\times0.81\times4\times1.1667=1.26\ \mathrm{GeV}^2$ and $\omega_p=1.12$ GeV.</p>
+<h3 id="6-the-fluids-back-reaction">6. The fluid's back-reaction</h3>
+<p>The field pushes the medium and the flow feeds back; the correction is of order $g_s^2$ and belongs to the corner's first order, not its leading number.</p>
+<h3 id="7-eight-phases-none-observable">7. Eight phases, none observable</h3>
+<p>Each phase is a gauge-dependent label. Only gauge-invariant combinations of the amplitude are physical, which is why the mode's colour direction is not an observable.</p>
+<h3 id="8-where-the-formula-outlives-its-derivation">8. Where the formula outlives its derivation</h3>
+<p>At $g_s=3$, $\omega_p\approx0.37$ GeV and $g_s^2/(4\pi)=0.72$: the formula returns a number and the expansion behind it has failed.</p>
+<h3 id="9-two-branches-not-one-mass">9. Two branches, not one mass</h3>
+<p>The transverse branch has $\omega^2=k^2+\omega_p^2/2$ and the longitudinal one $\omega^2=\omega_p^2/3+k^2$, so at $k=0$
+the two frequencies are $0.132$ GeV and $0.108$ GeV, a ratio $\sqrt{3/2}=1.22$. A calculation that quotes "the" plasma
+frequency has chosen a branch without saying which.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The medium gives the colour field a mass, and its frequency is $\omega_p=187$ MeV at $T=200$ MeV.</li>
+<li>The mode is undamped at leading order because no particle matches an infinite phase velocity.</li>
+<li>It oscillates in eight directions, independent at quadratic order and precessing at cubic order.</li>
+<li>Its frequency grows with temperature even as the coupling falls.</li>
+<li>The corner refuses the damping, the abelian identification, and the mode's use where $g_s$ is large.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Corner 3's fluid has one collective mode, the undamped colour plasmon with $\omega_p=187$ MeV at $T=200$ MeV, oscillating in eight directions that are independent only at quadratic order.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The fluid derivation, the hydrodynamic back-reaction's details, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the medium's mass; the eight directions; the absence of damping; the numbers; the temperature dependence; and the boundaries of validity.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

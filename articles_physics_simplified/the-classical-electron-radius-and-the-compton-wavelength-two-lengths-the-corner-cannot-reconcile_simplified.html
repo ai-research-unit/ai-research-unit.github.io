@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The corner builds exactly one length, m, and cannot build the Compton length because it needs. One radian of it is m, and the ratio of the two is —…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile"><strong>The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The corner builds exactly one length, $r_e=e^{2}/(4\pi m_ec^{2})=2.818\times10^{-15}$ m, and cannot build the Compton length because it needs $h/2\pi$. One radian of it is $3.862\times10^{-13}$ m, and the ratio of the two is $\alpha$ — the same small number as the loop's remainder, up to its $\pi$.</p>
+<p>$$
+\boxed{\;
+r_e=\frac{e^{2}}{4\pi m_ec^{2}}=2.818\times10^{-15}\ \mathrm m,
+\qquad
+\frac{\lambda_{m_e}}{2\pi}=\frac{h}{2\pi m_ec}=3.862\times10^{-13}\ \mathrm m,
+\qquad
+\frac{r_e}{\lambda_{m_e}/(2\pi)}=\alpha
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-length-built-from-three-constants">1. One length, built from three constants</h3>
+<p>Setting the electrostatic self-energy equal to the rest energy gives</p>
+<p>$$
+\frac{e^{2}}{4\pi r_e}=m_ec^{2}
+\quad\Longrightarrow\quad
+r_e=\frac{e^{2}}{4\pi m_ec^{2}}=2.818\times10^{-15}\ \mathrm m .
+$$</p>
+<p>No $h/2\pi$ appears: the corner has $e$, $m_e$ and $c$, and $r_e$ is what they make. It is the scale at which the classical self-energy becomes comparable with the rest energy, not a measured radius: experiment puts the electron's size below $10^{-18}$ m, five hundred times smaller.</p>
+<h3 id="2-the-length-it-cannot-build">2. The length it cannot build</h3>
+<p>$\lambda_{m_e}=h/(m_ec)=2.426\times10^{-12}$ m contains $h/2\pi$ explicitly, and one radian of it is $3.862\times10^{-13}$ m. Sending $h/2\pi\to0$ sends it to zero, so the corner has no Compton scale at all. It has the spinor's algebra and not the spinor's length.</p>
+<h3 id="3-the-ladder">3. The ladder</h3>
+<p>$$
+r_e=\alpha\,\frac{\lambda_{m_e}}{2\pi},
+\qquad
+\frac{\lambda_{m_e}}{2\pi}=\alpha\,a_0,
+\qquad
+\frac{a_0}{r_e}=\frac{1}{\alpha^{2}}=1.877\times10^{4},
+$$</p>
+<p>with $a_0=h/(2\pi\alpha m_ec)=5.292\times10^{-11}$ m. Each rung is one factor of $\alpha$ from the next, and the corner owns the bottom rung only.</p>
+<h3 id="4-why-it-cannot-reconcile-them">4. Why it cannot reconcile them</h3>
+<p>A reconciliation would derive $\lambda_{m_e}$ from $r_e$. It cannot: one needs $h$ and the other does not. The corner can write the ratio and compute it — $2.818\times10^{-15}/3.862\times10^{-13}=7.297\times10^{-3}=\alpha$ — but the ratio is an input, not a consequence.</p>
+<h3 id="5-the-ratio-and-the-remainder-are-the-same-number">5. The ratio and the remainder are the same number</h3>
+<p>The vacuum polarisation's logarithm is $\ln(1/(m_er))$: it is $\ln(1/\alpha)=4.92$ at $r=r_e$ and zero at $r=\lambda_{m_e}/(2\pi)$. The two lengths are the two ends of one logarithm, and the ratio is its argument at the lower end. So the ladder's $\alpha$ and the loop's remainder $\alpha/\pi=2.32\times10^{-3}$ are one number seen twice, the $\pi$ being the loop's normalisation.</p>
+<h3 id="6-what-the-ladder-does-in-the-corpus">6. What the ladder does in the corpus</h3>
+<ul>
+<li>Thomson: $\sigma_T=8\pi r_e^{2}/3=6.652\times10^{-29}\ \mathrm{m^{2}}$, a power of $r_e$; at $500$ nm the ratio $r_e/\lambda=5.6\times10^{-6}$.</li>
+<li>The bound state: binding $\frac12\alpha^{2}m_ec^{2}=13.6$ eV and radius $a_0=\lambda_{m_e}/(2\pi\alpha)$; the corner can write the energy and not the size.</li>
+<li>The loop: the ramp of the polarisation's logarithm between the two ends.</li>
+</ul>
+<p>The coincidence does not say the two lengths are one object. It says the theory has one dimensionless number, and every pair of lengths is a power of it — a weaker and more accurate statement.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not identify $r_e$ with the electron's physical size; that is a model, and the measurement is five hundred times tighter.</li>
+<li>It does not derive the Bohr radius or the binding; those belong to the bound-state article.</li>
+<li>It does not claim $\alpha$ is explained by the ladder: the ladder is a picture of $\alpha$, not an origin for it.</li>
+<li>It does not treat $\alpha\to0$ or $m_e\to0$ as corners; both are cases.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corner builds $r_e=2.818\times10^{-15}$ m from $e$, $m_e$ and $c$ and nothing else.</li>
+<li>It cannot build $\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m, which needs $h/2\pi$ and vanishes in the limit.</li>
+<li>The ratio is $\alpha$, and the ladder continues to the Bohr radius with the same factor per rung.</li>
+<li>The ratio cannot be derived in the corner, only written down.</li>
+<li>The same $\alpha$ is the loop's remainder up to its $\pi$, so the missing length and the missing loop are one number.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The classical corner has one length in $r_e=2.818\times10^{-15}$ m, lacks the Compton length because it lacks $h/2\pi$, and the ratio between them is $\alpha$ — the same number that measures the corner's loop remainder.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the discussion of the two lengths as scales of two kinds of solution, the three applications' detail, the neighbouring models, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the construction of $r_e$; the Compton length and its vanishing; the three-rung ladder with $1/\alpha^{2}$; the non-derivability of the ratio; the logarithm joining the two ends; the $\alpha$ versus $\alpha/\pi$ reading; the disclaimer about the electron's size.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

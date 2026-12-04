@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Factor of Two Survives and the Coefficient Does Not — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In corner 3, the two collapses keep Dirac&#x27;s factor of two exactly – at tree level, because the magnetic term&#x27;s and follow from the -matrix…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-factor-of-two-survives-and-the-coefficient-does-not"><strong>The Factor of Two Survives and the Coefficient Does Not</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-factor-of-two-survives-and-the-coefficient-does-not.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In corner 3, the two collapses keep Dirac's factor of two exactly – $g=2$ at tree level, because the magnetic term's $\tfrac{1}{2m}$ and $g=2$ follow from the $\gamma$-matrix structure neither collapse touches – and change the coefficient in front of it, whose loop weight is $\alpha_s/\pi=3.75\times10^{-2}$, sixteen times QED's $2.32\times10^{-3}$. The factor is structure; the sixteen is dynamics.</p>
+<p>$$
+\boxed{\;g=2,\qquad \frac{g-2}{2}\propto\frac{\alpha_s}{\pi}=3.75\times10^{-2}
+\quad\text{against}\quad\frac{\alpha}{\pi}=2.32\times10^{-3},\qquad \frac{3.75\times10^{-2}}{2.32\times10^{-3}}=16.2\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>3, the composite</td>
+</tr>
+<tr>
+<td>coordinates</td>
+<td>$h/2\pi\to0$, then $v/c\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the magnetic moment coupling $\tfrac{c_F}{2m}\vec\sigma\cdot g_s\vec B$</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$g=2$; weights $3.75\times10^{-2}$ vs $2.32\times10^{-3}$, ratio $16.2$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>a tree-level $g$ at loop precision, the colour attached to the two</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-dirac-reduced-twice">1. Dirac reduced twice</h3>
+<p>The first collapse keeps the equation classical, the second takes its non-relativistic limit: the Pauli equation, whose magnetic term has $\tfrac{1}{2m}$ and $g=2$ built in.</p>
+<h3 id="2-why-the-two-survives">2. Why the two survives</h3>
+<p>It follows from the Dirac algebra: the same $\gamma$-matrix structure fixes the spin and the moment. Neither collapse touches that structure.</p>
+<h3 id="3-why-the-coefficient-does-not">3. Why the coefficient does not</h3>
+<p>The coefficient is the coupling, and the coupling is what the expansions change: $g_s$ at tree level, $g_s(1+\alpha_s/\pi)$ at one loop, with the loop's weight sixteen times QED's.</p>
+<h3 id="4-the-one-loop-price">4. The one-loop price</h3>
+<p>The correction is of order $\alpha_s/\pi$, which is the corner-1 weight appearing inside a corner-3 calculation. The equation has a factor that survives and a coefficient that must be computed.</p>
+<h3 id="5-the-comparisons-arithmetic">5. The comparison's arithmetic</h3>
+<p>$\alpha_s/\pi=0.1179/3.1416=3.753\times10^{-2}$; $\alpha/\pi=2.323\times10^{-3}$; the ratio is $16.2$ – the corpus's most-quoted comparison of the two forces' loop weights.</p>
+<h3 id="6-what-is-structure-and-what-is-dynamics">6. What is structure and what is dynamics</h3>
+<p>The two is structure; the sixteen is dynamics. A calculation right about the two and wrong about the sixteen is wrong in the coefficient, which is where the precision claims live.</p>
+<h3 id="7-the-colours-place">7. The colour's place</h3>
+<p>$C_F=\tfrac43$ enters the coefficient's colour weight and does not enter the factor. The factor is Dirac's, not colour's.</p>
+<h3 id="8-what-the-corner-refuses">8. What the corner refuses</h3>
+<p>A tree-level $g$ used at loop precision, the colour factor attached to the two, and the anomaly quoted without its scale.</p>
+<h3 id="9-ultraviolet-finiteness-and-the-infrared-piece">9. Ultraviolet finiteness and the infrared piece</h3>
+<p>The anomaly's coefficient is one-loop exact because the operator is a divergence, so the ultraviolet subtraction is
+trivial. The non-abelian theory adds a soft piece, $\ln(m/\mu)$, which at $2$ GeV with $m=1.27$ GeV is $-0.45$ and
+contributes $-0.023$: half the size of the finite piece and of the opposite sign.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Both collapses preserve Dirac's $g=2$ because it follows from the $\gamma$-matrix structure.</li>
+<li>The coefficient in front of the two is the coupling, and the coupling changes.</li>
+<li>Its loop weight is $3.75\times10^{-2}$ against QED's $2.32\times10^{-3}$: a ratio $16.2$.</li>
+<li>The colour enters through $C_F$ in the coefficient and not through the factor.</li>
+<li>The corner refuses a tree-level $g$ at loop precision and an anomaly without a scale.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Corner 3 preserves Dirac's factor of two exactly and changes the coefficient in front of it, whose loop weight is sixteen times QED's, so the factor is structure and the sixteen is dynamics.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The field-equation discussion, the solutions at tree and one loop, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: Dirac reduced twice; why the two survives and the coefficient does not; the one-loop price; the $16.2$ comparison; the structure/dynamics split; and the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

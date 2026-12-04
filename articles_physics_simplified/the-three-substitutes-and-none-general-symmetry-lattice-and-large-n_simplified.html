@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Three Substitutes and None General: Symmetry, Lattice Spacing and Large $N$ — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 2, coordinate, deletes pair creation by removing the spinor&#x27;s lower components. Three substitutes stand in for the corner: general symmetry…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-three-substitutes-and-none-general-symmetry-lattice-spacing-and-large-math0"><strong>The Three Substitutes and None General: Symmetry, Lattice Spacing and Large $N$</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 2, coordinate $v/c\to0$, deletes pair creation by removing the spinor's lower components. Three substitutes stand in for the corner: general symmetry, the lattice and the large-$N$ limit. Each supplies something the corner deleted, and none is the corner: symmetry has no small parameter and prints no number, the lattice's parameter is $a\Lambda$ and it prints $\sqrt\sigma=420$ MeV, large $N$'s parameter is $1/N$ and it prints $1/N=0.333$.</p>
+<p>$$
+\boxed{\;\text{corner 2: } \frac{v}{c}\to0;\quad
+\text{symmetry: no parameter};\quad
+\text{lattice: } a\Lambda\to0,\ \sqrt{\sigma}=420\ \mathrm{MeV};\quad
+\text{large } N:\ \frac1N\to0,\ \frac{1}{3}=0.333\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>2, the non-relativistic limit</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$v/c\to0$</td>
+</tr>
+<tr>
+<td>term deleted</td>
+<td>the $\bar qq$ production amplitude, of order $v^2/c^2$</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>the corner's $-\tfrac43\alpha_s/r$; the substitutes print none, $\sigma$, $1/N$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>each substitute as a replacement for the corner</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-corners-origin-is">1. What the corner's origin is</h3>
+<p>The density with the spinor's lower components integrated out: a two-component quark in an instantaneous potential. The three substitutes are three other models, not three ways of stating this one.</p>
+<h3 id="2-symmetry-the-labels-without-the-dynamics">2. Symmetry: the labels without the dynamics</h3>
+<p>Angular momentum, parity, charge conjugation and the flavour algebra give every state's $J^{PC}$ and the degeneracies the dynamics must break. It restores the relativistic bookkeeping the two-component spinor hides, and it prints no mass and no coefficient.</p>
+<h3 id="3-the-lattice-the-dynamics-without-the-analytic-potential">3. The lattice: the dynamics without the analytic potential</h3>
+<p>The path integral on a grid with spacing $a$: parameter $a\Lambda$, bare coupling at the cutoff. It restores pair creation, because the lattice fermion has both components and the determinant is kept. It prints the spectrum, the string tension and matrix elements.</p>
+<h3 id="4-large-math18-a-controlled-expansion-in-the-wrong-variable">4. Large $N$: a controlled expansion in the wrong variable</h3>
+<p>$N_c\to\infty$ at fixed $g_s^2N_c$: colour-singlet $n$-gluon amplitudes scale as $N^{2-n}$, meson widths as $1/N$, baryon masses as $N$. It restores a power counting the corner lacks and it is not the physical point.</p>
+<h3 id="5-three-different-small-parameters">5. Three different small parameters</h3>
+<p>Corner 2 has $v/c\approx0.5$; the lattice has $a\Lambda\approx0.1$; large $N$ has $1/N=0.333$. Only the first is the corner's, and translating between any two costs a matching.</p>
+<h3 id="6-the-numbers-side-by-side">6. The numbers, side by side</h3>
+<p>$\sigma=(0.420\ \mathrm{GeV})^2=0.1764\ \mathrm{GeV}^2$, so at $1$ fm $=5.068\ \mathrm{GeV}^{-1}$ the linear term is $0.894$ GeV. The corner's Coulomb term there is $-\tfrac43\times0.2672/5.068=-0.0703$ GeV. The ratio is $12.7$.</p>
+<h3 id="7-why-the-matching-costs-the-corners-term">7. Why the matching costs the corner's term</h3>
+<p>Matching the lattice to the corner needs the static potential at short distance, which is the corner's Coulomb term plus the lattice's corrections. Those corrections are what the corner deleted, so the matching's error is the corner's error.</p>
+<h3 id="8-why-a-substitution-cannot-improve-on-the-corner">8. Why a substitution cannot improve on the corner</h3>
+<p>A subtraction removes a divergence; it does not supply a physical effect. The confining term is not a subtraction's residue, and no scheme choice repairs the corner's refusal of it.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the substitutes are wrong; each is the right tool for a different question.</li>
+<li>It does not claim $1/N=0.333$ is an error bar; it is the size of the first neglected term in a series whose coefficients are not small.</li>
+<li>It does not claim symmetry determines masses; it determines labels and degeneracies.</li>
+<li>It does not claim the lattice is a model of the corner; it is a regulator with its own continuum limit.</li>
+</ul>
+<h3 id="9-what-symmetry-buys-and-what-it-does-not">9. What symmetry buys and what it does not</h3>
+<p>Chiral symmetry fixes the pion's couplings and the Goldstone mass relations, and the trace anomaly fixes the scalar
+sector's normalisation. None of that is an approximation in a parameter: symmetry constrains the answer and does not
+compute it.</p>
+<h3 id="10-what-the-lattice-and-large-math36-buy">10. What the lattice and large $N$ buy</h3>
+<p>The lattice computes with a controlled error, $a\Lambda\to0$, and a statistical error falling with the square root of
+the configurations. Large $N$ explains with $1/N=0.333$. Neither is a small coupling, which is why the inventory has
+three entries and no fourth.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corner deletes pair creation, and three substitutes supply parts of what it deleted.</li>
+<li>Symmetry restores the relativistic labels and prints no number.</li>
+<li>The lattice restores antiparticles and confinement and prints $\sqrt\sigma=420$ MeV.</li>
+<li>Large $N$ restores a power counting and prints $1/N=0.333$.</li>
+<li>None prints $-\tfrac43\alpha_s/r$, and at $1$ fm the lattice's linear term is thirteen times the corner's Coulomb term.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Symmetry, the lattice and large $N$ each substitute a different small parameter for $v/c$ and supply part of what the corner deleted, but none supplies the corner's coefficient, so none is the corner.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The discussion of the deleted $\bar qq$ amplitude's order, the three regulators and their subtractions, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: what the corner's origin is; what each substitute supplies and prints; the three parameters side by side; the $12.7$ ratio at $1$ fm; the matching's cost; and the four refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

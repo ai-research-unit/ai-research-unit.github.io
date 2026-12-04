@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The First Neglected Term Is a Constant: What a Free Theory&#x27;s Loop Expansion Leaves — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A free theory&#x27;s loop expansion has two terms and stops. The second is the Gaussian determinant, whose logarithm is the vacuum energy density — a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-first-neglected-term-is-a-constant-what-a-free-theorys-loop-expansion-leaves"><strong>The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A free theory's loop expansion has two terms and stops. The second is the Gaussian determinant, whose logarithm is the vacuum energy density — a constant. The third would need a vertex and is exactly zero. The corner's remainder shifts no row, no mass and no propagator, and is visible only as a difference between two boundary conditions.</p>
+<p>$$
+\boxed{\;\Gamma[\phi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\phi_{\mathrm{cl}}]+\hbar\,(\text{constant})+0\cdot\hbar^{2}+\cdots\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-expansion-terminates-it-does-not-diverge">1. The expansion terminates, it does not diverge</h3>
+<p>Around the saddle the generating functional is the classical exponential times the Gaussian determinant times a bracket. In an interacting theory that bracket is a sum of one-vertex diagrams, then two-vertex diagrams. Here every vertex is zero, so every bracket is the empty sum:</p>
+<p>$$
+Z[J]=e^{\frac{i}{\hbar}S[\phi_{\mathrm{cl}}]}\;\det(K)^{-1/2}\left(1+0+0+\cdots\right).
+$$</p>
+<p>The series is not asymptotic. It ends, for want of objects to add.</p>
+<h3 id="2-the-second-term-is-a-number-not-a-function">2. The second term is a number, not a function</h3>
+<p>The determinant's logarithm is</p>
+<p>$$
+\frac{\hbar}{2}\mathrm{Tr}\ln K=-\int\mathrm d^{4}x\;\mathcal E_{0},
+$$</p>
+<p>the zero-point energy density times the volume. In the display the one-loop term is a function of the field, because the loop's mass depends on the field. Here the masses are constants, so the trace is field independent and the term is a constant.</p>
+<h3 id="3-a-constant-cannot-correct-anything">3. A constant cannot correct anything</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>how a loop would change it</th>
+<th>here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a mass</td>
+<td>$\delta m^{2}\propto g^{2}\Lambda^{2}$</td>
+<td>$0$, since $g=0$</td>
+</tr>
+<tr>
+<td>a propagator</td>
+<td>$Z\neq1$</td>
+<td>$Z=1$</td>
+</tr>
+<tr>
+<td>a row</td>
+<td>a counterterm on the row</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every Euler–Lagrange equation is blind to a constant, because a derivative of a constant is zero. So the corner prints $0$ and the zero is exact.</p>
+<h3 id="4-the-only-place-the-constant-is-visible">4. The only place the constant is visible</h3>
+<p>Between two plates the zero-point sum depends on the separation, and the difference is finite:</p>
+<p>$$
+\frac{E}{A}=-\frac{\pi^{2}\hbar c}{720L^{3}},\qquad
+P=\frac{\pi^{2}\hbar c}{240L^{4}}=1.3\times10^{-3}\ \mathrm{Pa}\ \text{at}\ L=1\ \mu\mathrm{m}.
+$$</p>
+<p>That pressure is a difference of two constants, which is the only way a constant becomes a measurement.</p>
+<h3 id="5-the-chain-has-one-link-fewer">5. The chain has one link fewer</h3>
+<p>Density, operator, determinant, vacuum energy. In electrodynamics the chain continues through polarisation, running and a measured coupling, and each further link costs a vertex. Here the vertex count is $53-53=0$, so the chain ends at the determinant — not truncated at one loop, but with one loop and no more.</p>
+<h3 id="6-the-corner-refuses-a-truncation-error">6. The corner refuses a truncation error</h3>
+<p>There is no order at which anything is left out. That is why this is the weakest corner in the layer and also the cleanest: it changes no formula, it prints one number, and the number is a zero.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the vacuum energy is zero; it claims its absolute value is unobservable and its differences are not.</li>
+<li>It does not claim the determinant is a term of the density; it is the integral of the fluctuations of the terms that are there.</li>
+<li>It does not claim the ray produces the truncation; the census does that, a separate deletion.</li>
+<li>It does not derive the Casimir pressure; the Regulator article does.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The loop expansion of a free theory has two terms: the classical action and the Gaussian determinant.</li>
+<li>The determinant's logarithm is the vacuum energy density, a constant.</li>
+<li>The next term needs a vertex, and the layer has none, so it is identically zero.</li>
+<li>The constant shifts no row, no mass and no propagator, so every quantity built from the rows is exact.</li>
+<li>Its only observable shadow is a difference between boundary conditions — the Casimir pressure, $1.3\times10^{-3}$ Pa at one micrometre.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The first term beyond a free theory's classical action is the Gaussian determinant, which is a constant, and the first term beyond that is zero, because a constant shifts nothing and a vertex does not exist.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the derivation of the saddle expansion, the effective-action section, the comparison with Coleman–Weinberg, the six arithmetic checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the terminating series; the determinant as a constant; the table of what it cannot shift; the Casimir difference and its pressure; the chain with one link fewer; the refusal of a truncation error.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

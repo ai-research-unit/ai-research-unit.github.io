@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Radiation Reaction Without $h$: The Runaway and Pre-Acceleration the Quantisation Does Not Cure — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Force on a Trajectory from the Guidance Equation slot of the classical corner, and its question is whether the quantum removes…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="radiation-reaction-without-math0-the-runaway-and-pre-acceleration-the-quantisation-does-not-cure"><strong>Radiation Reaction Without $h$: The Runaway and Pre-Acceleration the Quantisation Does Not Cure</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/radiation-reaction-without-h-the-runaway-and-pre-acceleration-the-quantisation-does-not-cure_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Force on a Trajectory from the Guidance Equation</em> slot of the classical corner, and
+its question is whether the quantum removes the disease of the classical radiating charge. The Abraham–Lorentz–Dirac
+equation has runaway solutions and accelerates before the force is applied, and the reflex is to say that the
+quantum must cure it. The article tests that reflex against the corner's own coordinate.</p>
+<p><strong>The claim.</strong> The radiation-reaction term is of order $e^{2}$ and carries no $h/2\pi$. It survives the corner,
+because it is present at $h/2\pi=0$; it survives the return of $h/2\pi$, because the classical limit of the quantum
+theory reproduces it. The cure is the extended charge — a cutoff at the charge's own size — and not the quantum.
+That is the sharpest statement the corpus can make about the difference between quantisation and regularisation.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+m a_{\mu}=F_{\mu}^{\ \mathrm{ext}}+\frac{e^{2}}{6\pi}\Bigl(\ddot a_{\mu}
++\frac{a^{2}}{c^{2}}a_{\mu}\Bigr),
+\qquad
+\tau_{0}\equiv\frac{e^{2}}{6\pi mc^{3}}=6.27\times10^{-24}\ \mathrm s,
+\qquad
+a(t)\propto e^{t/\tau_{0}}\ \text{for }F=0
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not a derivation of the Liénard–Wiechert field, which the radiation article
+carries; it is not the classical self-energy, which is the mass renormalisation's; and it is not a claim that the
+quantum theory has runaway solutions. It is the attribution of the pathology to a coordinate, and the identification
+of the move that removes it.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e$, and the speed $c$. The radiation-reaction time is
+$\tau_{0}=e^{2}/(6\pi mc^{3})=2r_e/(3c)=6.27\times10^{-24}$ s with $r_e=2.818\times10^{-15}$ m. The ALD equation is
+written in the Landau–Lifshitz form unless the third derivative is being discussed explicitly. The frequency
+$1/\tau_{0}=1.6\times10^{23}\ \mathrm{s^{-1}}$ corresponds to $h/(2\pi\tau_{0})=105$ MeV.</p>
+<h2 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h2>
+<p>The force on a trajectory is the Lorentz force plus the self-force, and the self-force is computed from the
+charge's own retarded field.</p>
+<p><strong>The self-force's expansion.</strong> The retarded Liénard–Wiechert field of a point charge is singular on the charge's
+world line. Expanding it about the world line in the charge's radius gives a $1/r^{2}$ piece that renormalises the
+mass, a $1/r$ piece that vanishes by symmetry, and a finite piece proportional to the third derivative of the
+position. The third-derivative term is the radiation reaction, and its coefficient is $e^{2}/6\pi$ in units with
+$c=1$.</p>
+<p><strong>Where $h$ would enter.</strong> Nowhere. The expansion uses the classical field, the classical trajectory and the
+classical charge; $h/2\pi$ does not appear at any step. The radiation-reaction force is therefore present at
+$h/2\pi=0$, and the corner inherits it whole. This is the first half of the claim: the corner does not delete it,
+because it is not a loop.</p>
+<p><strong>Why the third derivative is the problem.</strong> A second-order equation needs two initial data, position and
+velocity. The ALD equation is third order, so it needs three, and the third is an acceleration that the physics
+does not supply. The extra solution is the runaway, and its existence is a property of the order of the equation
+and not of the size of $e^{2}$.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The ALD equation's homogeneous solutions are the diagnostic.</p>
+<p><strong>The runaway.</strong> With $F=0$ the equation is $\dot a=a/\tau_{0}$, whose solution is $a(t)=a(0)e^{t/\tau_{0}}$. The
+acceleration grows exponentially with the time constant $\tau_{0}=6.27\times10^{-24}$ s, so a charge with any
+initial acceleration radiates without bound. The solution is unphysical and it is not removable by a choice of
+initial data that the theory licenses: the physical solution is a set of measure zero in the space of solutions.</p>
+<p><strong>Pre-acceleration.</strong> A force switched on at $t=0$ produces, in the physical solution, an acceleration before
+$t=0$ over a time of order $\tau_{0}$. The effect is acausal, and its duration is the same $\tau_{0}$.</p>
+<p><strong>The size of the acausality.</strong> $\tau_{0}=6.27\times10^{-24}$ s corresponds to a length $c\tau_{0}=1.88\times10^{-15}$ m,
+which is two thirds of the classical electron radius. The pre-acceleration therefore extends over a distance
+smaller than any structure the classical theory resolves, and that is the clue to the cure.</p>
+<p><strong>The order-reduced solution.</strong> The Landau–Lifshitz form substitutes the zeroth-order equation into the
+third-derivative term and keeps the first correction, giving a second-order equation with no runaway and with
+pre-acceleration only at the order of the neglected terms. The reduction is a prescription, not a derivation, and
+it is the standard way to use the ALD equation without its pathological solutions. It does not remove the
+pathology; it selects the physical branch.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The three applications are the ones where the radiation reaction is measurable, and each shows the same
+attribution.</p>
+<p><strong>The synchrotron.</strong> The radiation-reaction force's leading effect is the radiation damping of the orbit, and for
+an electron in a magnetic field the damping time is long compared with $\tau_{0}$ by the ratio of the energy to
+$mc^{2}$. The classical calculation is accurate and the quantum correction is a fractional change of order
+$\alpha/\pi$ times the recoil parameter, which is the corner's remainder in a different guise.</p>
+<p><strong>The beam.</strong> In a linear accelerator the radiation reaction is the beamstrahlung, and its classical description is
+the ALD force. The quantum correction is the discrete photon emission, and it is a correction of order
+$h\nu/E$ and not a cure of the runaway.</p>
+<p><strong>The radiating charge in a strong field.</strong> At fields approaching $B_{\mathrm c}=4.4\times10^{9}$ T the classical
+radiation reaction is comparable with the Lorentz force, and the classical description fails because the radiation
+is hard enough to produce pairs, not because the runaway appears. The failure is again a short-distance failure,
+and it is the same short distance.</p>
+<p><strong>What the quantum does.</strong> It gives the electron a width and a form factor at the Compton wavelength, and it makes
+the trajectory an approximate object rather than an observable. It does not change the coefficient of the third
+derivative, which is fixed by gauge invariance and the charge. The classical limit of the quantum theory is the
+ALD equation, with the runaway, for motions slow compared with $mc^{2}/h$ but fast compared with $\tau_{0}^{-1}$.
+There is no window in which the quantum has removed the third derivative and the classical limit has not restored
+it.</p>
+<h2 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h2>
+<p>The nearest neighbour is the radiation article, which derives the Liénard–Wiechert field and states the radiated
+power. The second is the classical self-energy, which supplies the mass renormalisation that sits beside the
+third-derivative term. The branch not taken is to treat the ALD equation as fundamental: it is an effective
+equation, valid at distances large compared with the charge's size, and its runaway modes live at distances where
+it is not valid.</p>
+<p><strong>The deformation that cures it.</strong> Replace the point charge by a charge distribution of radius $R$. The self-force
+becomes an integral over the retarded field of the distribution, the third derivative is replaced by a term with a
+form factor $F(\omega R)$ that falls off above $\omega\sim1/R$, and the runaway modes are removed because the
+equation is no longer a polynomial of degree three in the frequency. The cure is a regularisation, and its parameter
+is $R$, not $h$. In the quantum theory the same form factor appears at $R\sim\lambda_{m_e}/(2\pi)$, which is where
+the pair channel opens; the quantum supplies the value of $R$ and not the mechanism.</p>
+<p><strong>The distinction, stated once.</strong> Quantisation discretises the action and changes the algebra of observables.
+Regularisation removes the short-distance structure and changes the equation's order. The ALD pathology is a
+short-distance artefact, so it is removed by the second and not by the first. A theory that quantised a point
+charge without regularising it would have both the runaway and the quantum.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The radiation-reaction time. $\tau_{0}=e^{2}/(6\pi mc^{3})=6.27\times10^{-24}$ s.</li>
+<li>The length. $c\tau_{0}=1.88\times10^{-15}$ m, two thirds of $r_e=2.818\times10^{-15}$ m.</li>
+<li>The runaway. $a\propto e^{t/\tau_{0}}$ for $F=0$.</li>
+<li>The pre-acceleration. Of order $\tau_{0}$ before a switched-on force.</li>
+<li>The order. Third; three initial data; one unphysical branch.</li>
+<li>The coefficient. $e^{2}/6\pi$, of order $e^{2}$ and independent of $h/2\pi$.</li>
+<li>The corner. The term is present at $h/2\pi=0$.</li>
+<li>The return of $h$. The classical limit reproduces the same third-derivative coefficient.</li>
+<li>The frequency. $1/\tau_{0}=1.6\times10^{23}\ \mathrm{s^{-1}}$.</li>
+<li>The energy. $h/(2\pi\tau_{0})=105$ MeV, above the pair threshold $1.022$ MeV.</li>
+<li>The Landau–Lifshitz form. Second order, no runaway, a prescription and not a derivation.</li>
+<li>The extended charge. A form factor $F(\omega R)$ falling above $1/R$ removes the runaway modes.</li>
+<li>The quantum's $R$. $\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m, where the pair channel opens.</li>
+<li>The distinction. Quantisation discretises; regularisation changes the order; the pathology is short-distance.</li>
+<li>The strong-field failure. At $B_{\mathrm c}=4.4\times10^{9}$ T the failure is pair production, not the runaway.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The radiation-reaction term is of order $e^{2}$, carries no $h/2\pi$, and is a short-distance artefact of the point
+charge. It survives the corner because it is classical, and it survives the return of the quantum because the
+classical limit restores it. Its runaway and its pre-acceleration are properties of a third-order equation with a
+coefficient fixed by the charge, and the move that removes them is the extended charge, whose radius is the
+regularisation parameter.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\tau_{0}$</td>
+<td>$6.27\times10^{-24}$ s</td>
+</tr>
+<tr>
+<td>$c\tau_{0}$</td>
+<td>$1.88\times10^{-15}$ m</td>
+</tr>
+<tr>
+<td>runaway</td>
+<td>$e^{t/\tau_{0}}$</td>
+</tr>
+<tr>
+<td>order</td>
+<td>third</td>
+</tr>
+<tr>
+<td>cure</td>
+<td>extended charge, radius $R$</td>
+</tr>
+<tr>
+<td>quantum's $R$</td>
+<td>$\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m</td>
+</tr>
+</tbody>
+</table></div>
+<p>The corner's statement is therefore negative and sharp: quantisation is not regularisation, and a pathology that
+lives below the theory's resolution is not cured by discretising the action.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$a_{\mu}$</td>
+<td>the four-acceleration</td>
+</tr>
+<tr>
+<td>$\tau_{0}$</td>
+<td>$e^{2}/(6\pi mc^{3})$, the radiation-reaction time</td>
+</tr>
+<tr>
+<td>$r_e$</td>
+<td>$2.818\times10^{-15}$ m, the classical electron radius</td>
+</tr>
+<tr>
+<td>$F(\omega R)$</td>
+<td>the form factor of an extended charge</td>
+</tr>
+<tr>
+<td>$R$</td>
+<td>the charge's radius, the regularisation parameter</td>
+</tr>
+<tr>
+<td>$B_{\mathrm c}$</td>
+<td>$4.4\times10^{9}$ T</td>
+</tr>
+<tr>
+<td>$h/(2\pi\tau_{0})$</td>
+<td>$105$ MeV, the runaway's energy scale</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="radiation-from-accelerated-charges-in-biquaternionic-form.html">Radiation from Accelerated Charges</a>. The Liénard–Wiechert field and the radiated power.</li>
+<li><a href="the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html">The Classical Electron Radius and the Compton Wavelength</a>. The two lengths that bound the runaway.</li>
+<li><a href="the-complex-displaced-singularity-and-the-circle-electron.html">The Complex Displaced Singularity and the Circle Electron</a>. An extended object that removes the point.</li>
+<li><a href="the-promotion-of-the-coupled-maxwell-dirac-system-one-substitution-two-statistics-and-the-fock-space.html">The Promotion of the Coupled Maxwell–Dirac System</a>. What quantisation actually changes.</li>
+<li><a href="the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html">The Classical Spinning Particle</a>. The other classical force law with a short-distance disease.</li>
+<li><a href="the-density-and-the-action-of-electrodynamics.html">The Density and the Action of Electrodynamics</a>. The density whose self-interaction supplies the coefficient.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Wilson Line as the Eikonal: A Phase That Is an Element of $\mathrm{SU}(3)$ — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 4&#x27;s chain from density to cross section runs through a Wilson line: the sum of the parton&#x27;s scatterings along a light-like path is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-math0"><strong>The Wilson Line as the Eikonal: A Phase That Is an Element of $\mathrm{SU}(3)$</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 4's chain from density to cross section runs through a Wilson line: the sum of the parton's scatterings along a light-like path is a path-ordered exponential, an element of $\mathrm{SU}(3)$, not a phase. The single-scattering term is of order $\alpha_s=0.2672$ and the two-scattering commutator term of order $\alpha_s^2=0.0714$, a quarter of it, so the non-abelian content enters at second order.</p>
+<p>$$
+\boxed{\;U(x_\perp)=\mathcal P\exp\!\left(ig_s\int dx^+A^-(x^+,x_\perp)\right)\in\mathrm{SU}(3),
+\qquad \mathrm{tr}\,U=\sum_{i=1}^{3}e^{i\varphi_i},\qquad \lvert\mathrm{tr}\,U\rvert\le3\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>4, the short-wavelength limit</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$\varepsilon=\lambda/(2\pi L)\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the bilinear's coupling summed along the light-like path</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$\alpha_s=0.2672$, $\alpha_s^2=0.0714$, trace bound $3$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>the phase as a number, one-scattering truncation, gauge invariance without a path</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-frozen-transverse-position">1. The frozen transverse position</h3>
+<p>In the corner the parton's transverse position does not change over the target's length, so the coupling is evaluated on a straight light-like line.</p>
+<h3 id="2-path-ordering">2. Path ordering</h3>
+<p>The fields at different $x^+$ do not commute, so the sum is path ordered. That ordering is the whole difference from QED's phase.</p>
+<h3 id="3-where-the-non-abelian-content-enters">3. Where the non-abelian content enters</h3>
+<p>One scattering gives $1+ig_s\int A^-$; two give a product whose antisymmetric part is the commutator. So the $f^{abc}$ term is second order.</p>
+<h3 id="4-the-sizes">4. The sizes</h3>
+<p>$\alpha_s=0.2672$ and $\alpha_s^2=0.0714$: the second term is a quarter of the first, not negligible at these couplings.</p>
+<h3 id="5-the-chains-end">5. The chain's end</h3>
+<p>The cross section is a trace of $N_c\times N_c$ matrices, bounded by $N_c=3$, built from three phases. Its colour dependence is a distribution, not a number.</p>
+<h3 id="6-what-the-eikonal-gave-up">6. What the eikonal gave up</h3>
+<p>Only the transverse motion during the passage, which is legitimate for small deflection. The colour matrix is kept exactly.</p>
+<h3 id="7-the-thick-and-thin-ends">7. The thick and thin ends</h3>
+<p>Thin target: modulus near $3$, Born term. Thick target: phases spread, modulus falls. The matrix character shows at the thick end.</p>
+<h3 id="8-what-the-corner-refuses">8. What the corner refuses</h3>
+<p>The phase as a number, the one-scattering truncation, and the line's gauge invariance on its own: it is covariant along a path, and the path is the eikonal's content.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corner's chain runs from the density to the cross section through a Wilson line.</li>
+<li>The line is a path-ordered exponential, an element of $\mathrm{SU}(3)$ with three eigenvalues.</li>
+<li>The first term is $\alpha_s=0.2672$; the commutator's term is $\alpha_s^2=0.0714$.</li>
+<li>The cross section is a trace of matrices, bounded by $N_c=3$.</li>
+<li>The corner refuses the number-phase, the one-scattering truncation, and the pathless line.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The eikonal's phase is a Wilson line, an element of $\mathrm{SU}(3)$ rather than a number, so the corner's cross section is a trace of matrices whose second-order commutator is a quarter of the first term.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The chain's detailed links, the three solutions, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the frozen transverse position; path ordering; where the $f^{abc}$ term enters; the sizes; the trace's structure; and the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

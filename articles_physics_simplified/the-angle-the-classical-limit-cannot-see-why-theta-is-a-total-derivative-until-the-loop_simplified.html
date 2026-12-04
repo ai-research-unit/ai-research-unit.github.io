@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Angle the Classical Limit Cannot See: Why $\theta$ Is a Total Derivative Until the Loop — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 1, coordinate, keeps the coefficient of the fourth piece and deletes everything it multiplies, because is a total derivative whose integral…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-angle-the-classical-limit-cannot-see-why-math0-is-a-total-derivative-until-the-loop"><strong>The Angle the Classical Limit Cannot See: Why $\theta$ Is a Total Derivative Until the Loop</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 1, coordinate $h/2\pi\to0$, keeps the coefficient $\theta g_s^2/32\pi^2$ of the fourth piece and deletes everything it multiplies, because $G\tilde G=\partial_\mu K^\mu$ is a total derivative whose integral is an integer. The number the corner prints is exactly zero: no classical observable depends on the angle. The first nonzero effect is a phase $e^{i\theta\nu}$ on a winding sector, and the sector's weight is $e^{-2\pi/\alpha_s}=7\times10^{-24}$.</p>
+<p>$$
+\boxed{\;G^a_{\mu\nu}\tilde G^a_{\mu\nu}=\partial_\mu K^\mu,
+\qquad \int\mathrm d^4x\,G\tilde G=\frac{32\pi^2}{g_s^2}\nu,
+\qquad S_\theta=\theta\nu,
+\qquad \left.\frac{\delta S}{\delta A}\right|_{\theta}=0\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>1, the classical limit</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$h/2\pi\to0$</td>
+</tr>
+<tr>
+<td>term deleted</td>
+<td>everything the coefficient $\theta g_s^2/32\pi^2$ multiplies</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$0$ exactly; then $e^{-2\pi/\alpha_s}=7\times10^{-24}$ beyond the corner</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>calling $\theta$ zero, strong CP as classical, the angle as a coordinate</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-normalisation-is-the-content">1. The normalisation is the content</h3>
+<p>With $\tilde G=\tfrac12\epsilon G$ and $\int G\tilde G=32\pi^2\nu/g_s^2$, the coefficient times the integral is $\theta\nu$ with $\nu$ an integer. The $32\pi^2$ is chosen so that the action's contribution is the angle times a counting number.</p>
+<h3 id="2-a-total-derivative-is-not-zero">2. A total derivative is not zero</h3>
+<p>$\int\partial_\mu K^\mu=0$ holds for fields vanishing at the boundary. It fails for a pure gauge at infinity with nonzero winding, because $K$ is not gauge invariant and its boundary integral counts $\nu$. So the term is a total derivative and its integral is an integer: zero on the trivial bundle, $32\pi^2\nu/g_s^2$ on the nontrivial one.</p>
+<h3 id="3-the-variation-vanishes-so-the-equation-does-not-see-the-angle">3. The variation vanishes, so the equation does not see the angle</h3>
+<p>Varying the theta term gives a total derivative of a functional of the field, and the variation is zero for variations vanishing at the boundary. Hence $\theta$ is absent from the field equation, and no classical solution or classical observable depends on it. That is a two-line argument and it is the article.</p>
+<h3 id="4-the-coefficient-is-kept">4. The coefficient is kept</h3>
+<p>The corner deletes loops, not parameters. $\theta$ is one of the eight, and deleting it would be the $\theta=0$ case. The case assigns a value and is exact to $10^{-10}$; the corner keeps the angle and has nothing to attach it to.</p>
+<h3 id="5-the-first-nonzero-effect">5. The first nonzero effect</h3>
+<p>The sectors are labelled by $\nu$. The ${\nu=1}$ sector is the instanton, with action $8\pi^2/g_s^2=2\pi/\alpha_s=53.3$ at $\alpha_s=0.1179$, so its weight is $e^{-53.3}=7.4\times10^{-24}$. The theta term multiplies that weight by $e^{i\theta}$, so the first $\theta$-dependent term is of order $7\times10^{-24}\theta$.</p>
+<h3 id="6-why-that-is-a-loop-effect">6. Why that is a loop effect</h3>
+<p>A classical limit keeps one configuration, and one configuration carries one $\nu$ and contributes $\theta\nu$. Observing $\theta$ needs the interference between sectors, which is a sum, and the sum is the path integral. The angle is invisible at the corner because the corner has no sum.</p>
+<h3 id="7-where-the-angle-lives">7. Where the angle lives</h3>
+<p>In the measure's decomposition into sectors, not in the integrand's local form. That is why $\theta$ belongs to the promotion. An axial rotation shifts $\theta$ and multiplies the fermion measure by the anomaly's Jacobian, so the invariant is $\bar\theta=\theta+\arg\det M$, and the bound $|\bar\theta|&lt;10^{-10}$ constrains that combination. The corner has $\theta$ and not $\bar\theta$, because the anomaly is a loop object.</p>
+<h3 id="8-why-the-bound-is-invisible-here">8. Why the bound is invisible here</h3>
+<p>The observable is the neutron's electric dipole moment: a CP-odd matrix element induced at one loop and beyond. The corner has neither the matrix element nor the loop, so it can neither produce the bound nor see it.</p>
+<h3 id="9-the-anomalys-number">9. The anomaly's number</h3>
+<p>The axial current's divergence carries $N_fg_s^2/(16\pi^2)G\tilde G$, one-loop exact, so at $N_f=3$ its coefficient is
+$3\alpha_s/(4\pi)=2.82\times10^{-2}$: three quarters of the loop weight $3.75\times10^{-2}$. The anomaly is the one place
+where the loop the corner deletes is what makes the parameter visible.</p>
+<h3 id="10-the-angle-does-not-run">10. The angle does not run</h3>
+<p>The topological term's coefficient has zero anomalous dimension, so $\theta$ is the same at every scale while $g_s$ runs
+from $1.22$ to $1.83$. One parameter is a constant of the flow and the other is the flow's coordinate, and that is the
+sharpest difference between the density's first two parameters.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the theta term is absent or removable; it is present, with its coefficient, and its integral is an integer.</li>
+<li>It does not claim $\theta$ has no physical effects; it has one, and the effect is $7\times10^{-24}\theta$.</li>
+<li>It does not claim the $\theta=0$ case is the corner; the case sets a parameter, the corner sets an order.</li>
+<li>It does not claim the massless-quark escape is available here; six masses are nonzero, so $\theta$ is physical.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corner keeps $\theta g_s^2/32\pi^2$ and deletes what it multiplies, which is a total derivative with an integer integral.</li>
+<li>Its variation vanishes, so the field equation and every classical observable are independent of $\theta$.</li>
+<li>The corner therefore prints exactly zero for the angle's content.</li>
+<li>The first nonzero effect is a phase on the $\nu=1$ sector, weighted by $e^{-2\pi/\alpha_s}=7\times10^{-24}$.</li>
+<li>The bound $|\theta|&lt;10^{-10}$ constrains $\bar\theta$, an invariant the corner cannot even write, because the anomaly is a loop.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>At the classical limit the theta term is a total derivative with no effect on any observable, so the corner prints zero for the angle and cannot reach the $7\times10^{-24}$ phase that is its first quantum consequence.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The dilute-gas discussion, the detailed axial-rotation and measure argument, the $\theta=0$, massless-quark and $\theta=\pi$ cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the normalisation; the total-derivative argument; the vanishing variation; the instanton weight; the sector sum as the origin of the angle's visibility; the $\bar\theta$ invariant; and the four refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

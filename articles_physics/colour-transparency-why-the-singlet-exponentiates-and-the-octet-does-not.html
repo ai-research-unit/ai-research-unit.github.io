@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colour Transparency: Why the Singlet Exponentiates and the Octet Does Not — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 4, coordinate. The cross section&#x27;s colour structure is the corner&#x27;s last link, and this article explains why one colour channel&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not"><strong>Colour Transparency: Why the Singlet Exponentiates and the Octet Does Not</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 4, coordinate $\varepsilon=\lambda/(2\pi L)\to0$. The cross section's colour structure is the
+corner's last link, and this article explains why one colour channel's amplitude exponentiates and the other's does
+not.</p>
+<p><strong>The term it exploits.</strong> The product of Wilson lines in the amplitude's colour sum. For a singlet the product's trace
+factorizes into a product of phases; for an octet the generators sit between the lines and the product does not
+factorize.</p>
+<p><strong>The number it prints.</strong> $C_F=\tfrac43$ against $C_A=3$: the exponent's ratio is $C_A/C_F=\tfrac94=2.25$. At a length
+where the singlet's exponent is one, the singlet survives with probability $e^{-1}=0.368$ and the octet with
+$e^{-2.25}=0.105$.</p>
+<p><strong>What it refuses.</strong> It refuses colour transparency for the octet: exponentiation is a singlet property, because only
+the singlet's colour sum factorizes. It refuses the equality of the two channels' cross sections. And it refuses to call
+the octet's larger cross section absorption: the difference is colour and not the medium's opacity.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\sigma_{\text{singlet}}\propto C_F\,\sigma_0L,\qquad \sigma_{\text{octet}}\propto C_A\,\sigma_0L,\qquad
+\frac{C_A}{C_F}=\frac{3}{4/3}=2.25;\qquad S_{\text{s}}=\mathrm{e}^{-1}=0.368,\quad S_{\text{o}}=\mathrm{e}^{-2.25}=0.105\;}
+$$</p>
+<p><strong>Standing.</strong> $C_F=\tfrac43$, $C_A=3$ imported; $\sigma_0L$ is the single-scattering opacity, set to one in the
+numerical example. The exponent's colour factor is the article's subject; its normalization is not.</p>
+<h2 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h2>
+<p><strong>The amplitude's colour sum.</strong> A $q\bar q$ dipole's amplitude is a trace of two Wilson lines with the dipole's colour
+projector inserted. For the singlet projector the trace factorizes; for the octet projector it does not.</p>
+<p><strong>Why the singlet exponentiates.</strong> The singlet projector is $\delta_{ij}\delta_{kl}/N_c$, and the trace
+$\mathrm{tr}(U_1U_2^\dagger)$ is a product of two phases per colour. Its modulus squared is a product of factors that
+each come from one scattering centre, so the sum over centres exponentiates: the medium multiplies the amplitude by a
+phase per centre, and many centres give an exponential.</p>
+<p><strong>Why the octet does not.</strong> The octet projector carries $T^a$'s, and $T^aU_1T^a$ does not factorize into a product of
+scalar phases. The colour matrices at different centres do not commute, so the product is a matrix and its modulus
+squared is not an exponential of a scalar.</p>
+<p><strong>What the cross section's shape is.</strong> The singlet's survival probability is $e^{-\sigma_0LC_F}$: exponential in the
+length, with the colour factor in the exponent. The octet's is not of this form at any order beyond the first; its
+leading behaviour is a matrix element that decays faster.</p>
+<p><strong>Why "transparency" is the right word.</strong> For a short dipole the singlet's exponent is small and the pair passes
+through the medium with little attenuation: the medium is transparent to a colour singlet. The octet is not, and the
+difference is the colour factor.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The singlet's numbers.</strong> $C_F=\tfrac43$; at $\sigma_0L=0.75$ the exponent is one and the survival is $0.368$.</p>
+<p><strong>The octet's numbers.</strong> $C_A=3$; at the same opacity the exponent is $3\times0.75=2.25$ and the survival is $0.105$.
+The ratio of survivals is $0.105/0.368=0.286$, which is $e^{-1.25}$.</p>
+<p><strong>The ratio's origin.</strong> $C_A/C_F=\tfrac94$: the adjoint's charge is larger than the fundamental's, and the exponent is
+proportional to the charge. So the octet's exponent is $2.25$ times the singlet's, and its survival is exponentially
+smaller.</p>
+<p><strong>What the solutions establish.</strong> One exponent, one non-exponent, and a ratio of $2.25$ that is the algebra's. The
+corner's cross section depends on the colour channel in a way that no scalar opacity can mimic.</p>
+<p><strong>The two exponentials.</strong> With the opacity $\sigma_0L$ set to one, the singlet's survival is $e^{-1}=0.368$ and the
+octet's is $e^{-2.25}=0.105$. The ratio is $2.75$, which is $e^{1.25}$: the octet is absorbed $2.75$ times more
+strongly at the same opacity, and the factor is the colour ratio $C_A/C_F=2.25$ in the exponent.</p>
+<p><strong>What the exponent's colour factor means.</strong> The singlet's exponent carries $C_F$ because the pair's total colour charge
+in the singlet channel is zero and the exchanged gluon sees only the individual charges; the octet's carries $C_A$
+because the pair's charge is not zero and the exchange sees the adjoint. So the singlet is not transparent because it is
+small; it is transparent because its colour sum vanishes.</p>
+<p><strong>What the solutions establish.</strong> Two survival probabilities and their ratio, with the ratio fixed by the algebra. The
+article's content is that the exponent's coefficient is a Casimir and not a fit, and the numbers $0.368$ and $0.105$ are
+what the Casimirs give at unit opacity.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p><strong>The dipole picture.</strong> At small $x$ the scattering is described by a colour dipole crossing the target, and the
+dipole's cross section depends on its size: a small dipole has a small cross section because its colour charge is
+screened by its own separation. That is the effective theory's version of colour transparency, and it is where the
+singlet's exponent gets its $C_F$.</p>
+<p><strong>What the picture buys.</strong> It turns the exponent into a function of the dipole's size, $r$, with $\sigma\propto r^2$ at
+small $r$ and $\sigma\to$ constant at large $r$. So the transparency is a statement about $r\to0$, and the corner's
+fixed-opacity calculation is the $r$-independent approximation of it.</p>
+<p><strong>What the effective theory refuses.</strong> A size-independent exponent. The exponent depends on the dipole's size through
+the cross section, so a calculation that quotes one opacity has chosen a size; the article's $e^{-1}$ is that choice
+made explicit.</p>
+<h2 id="the-applications">The Applications</h2>
+<p><strong>The measurement.</strong> Colour transparency is measured by comparing the absorption of a small singlet pair with that of a
+large one: the small pair's cross section falls with its size, and the fall is the $r^2$ of the dipole picture. At
+$r=0.1$ fm against $r=1$ fm the ratio is $10^{-2}$ in the cross section and $10^{-1}$ in the exponent.</p>
+<p><strong>What the application establishes.</strong> An absorption that depends on the pair's colour representation and on its size,
+with the representation fixed by the Casimirs and the size by the wavefunction. The corner supplies the first and
+borrows the second, which is the division the article records.</p>
+<p><strong>What the applications refuse.</strong> A representation-independent absorption. The singlet and the octet differ by
+$C_A/C_F=2.25$ in the exponent and by $2.75$ in the survival probability, and no size choice removes the difference: it
+is the algebra's.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The singlet case.</strong> Exponentiation, transparency at short length, and the $C_F$ exponent. The case is the corpus's
+"colour transparency" proper.</p>
+<p><strong>The octet case.</strong> No exponentiation, faster decay, and the $C_A$ weight. The case is the one in which the eikonal's
+matrix character is the whole answer.</p>
+<p><strong>The large-$N_c$ case.</strong> $C_F\to N_c/2$ and $C_A\to N_c$, so the ratio tends to $2$: the two channels' exponents
+approach each other as $N_c$ grows. The case shows that the $2.25$ is a finite-$N_c$ number.</p>
+<p><strong>The abelian case.</strong> One channel, one exponent, and no octet: the case is the singlet's limit with $C_F\to1$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The Casimirs.</strong> $C_F=\tfrac43$ and $C_A=3$.</li>
+<li><strong>The ratio.</strong> $3/(4/3)=\tfrac94=2.25$.</li>
+<li><strong>The singlet's survival.</strong> $e^{-1}=0.368$ at $\sigma_0L=0.75$.</li>
+<li><strong>The octet's survival.</strong> $e^{-2.25}=0.105$ at the same opacity.</li>
+<li><strong>The ratio of survivals.</strong> $0.105/0.368=0.286=e^{-1.25}$.</li>
+<li><strong>The large-$N_c$ limit.</strong> $C_A/C_F=(N_c)/(N_c/2)\to2$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The singlet channel's amplitude factorizes and its cross section exponentiates with $C_F=\tfrac43$ in the exponent; the
+octet's does not, because the generators sit between the Wilson lines and do not commute. So colour transparency is a
+singlet property.</p>
+<p>The exponent's ratio is $C_A/C_F=2.25$, and at an opacity where the singlet survives with $0.368$ the octet survives
+with $0.105$. The difference is colour and not the medium's opacity.</p>
+<p>The corner refuses octet transparency, refuses the equality of the channels, and refuses to call the octet's larger
+cross section absorption. The exponent is the algebra's, and the algebra is not a scalar.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$C_F$</td>
+<td>$\tfrac43$</td>
+</tr>
+<tr>
+<td>$C_A$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$\sigma_0L$</td>
+<td>the single-scattering opacity</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>the survival probability</td>
+</tr>
+<tr>
+<td>$U_1$, $U_2$</td>
+<td>the two Wilson lines of the dipole</td>
+</tr>
+<tr>
+<td>$N_c$</td>
+<td>$3$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html">The Wilson Line as the Eikonal</a>. The object whose trace this is.</li>
+<li><a href="../articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html">The Glauber Gluon</a>. The exchanges that build the lines.</li>
+<li><a href="../articles_physics/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds.html">The Octet Is Repulsive</a>. The octet's other appearance.</li>
+<li><a href="../articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html">Jets: The QCD Cross Section and the Infrared Structure</a>. The cross section's structure.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 4's cross-section slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

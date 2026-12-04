@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Debye length contains no; but the same screening formula written through the compressibility becomes the Thomas–Fermi length when the gas is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="debye-screening-math0-and-where-math1-re-enters-a-classical-length"><strong>Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length</strong></h1>
+<p>----&gt; <a href="../articles_physics/debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Debye length $\sqrt{\epsilon_0kT/ne^{2}}$ contains no $h/2\pi$; but the same screening formula written through the compressibility becomes the Thomas–Fermi length when the gas is degenerate, and that length contains $h$ explicitly. The constant re-enters through the density of states, and the crossover is at $kT\sim E_F$.</p>
+<p>$$
+\boxed{\;
+\lambda_D=\sqrt{\frac{\epsilon_0kT}{ne^{2}}}=6.9\times10^{-7}\ \mathrm{m}
+\quad(n=10^{20}\ \mathrm{m^{-3}},T=10^{4}\ \mathrm{K}),
+\qquad
+\lambda_{TF}=\sqrt{\frac{\epsilon_0E_F}{ne^{2}}}=1.0\times10^{-10}\ \mathrm{m}
+\quad(n=10^{28}\ \mathrm{m^{-3}})
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-screened-potential">1. The screened potential</h3>
+<p>A test charge in the gas is screened: $\phi=\frac{q}{4\pi\epsilon_0r}e^{-r/\lambda_D}$. Poisson's equation with the linearised Boltzmann response, $\delta n=n\,e\phi/kT$, gives the length. The derivation uses the classical distribution — the Boltzmann factor is the $h/2\pi\to0$ limit of the Fermi distribution — and that is where the classicality enters.</p>
+<h3 id="2-what-the-length-measures">2. What the length measures</h3>
+<p>$\lambda_D$ is the distance over which the gas can rearrange its charge. It grows with $T$, because a hotter gas has more thermal energy to spend on rearrangement, and shrinks with $n$ and $e$, because a denser or more strongly charged gas screens more effectively.</p>
+<h3 id="3-the-degenerate-limit">3. The degenerate limit</h3>
+<p>Below $kT\sim E_F$ the response becomes $\delta n=\frac32n\,\delta\mu/E_F$, and the length becomes
+$\lambda_{TF}=\sqrt{\epsilon_0E_F/ne^{2}}$. The two are one formula with the thermal energy replaced by the Fermi energy.</p>
+<h3 id="4-where-math17-enters">4. Where $h$ enters</h3>
+<p>$$
+E_F=\frac{h^{2}}{2m_e}\Bigl(\frac{3n}{8\pi}\Bigr)^{2/3}=1.8\ \mathrm{eV},
+\qquad
+\lambda_{TF}\propto\frac{h\,n^{-1/6}}{\sqrt{m_ee^{2}/\epsilon_0}}.
+$$</p>
+<p>The field equation has no $h$; the constitutive relation does. The constant enters through the density of states, and the screening length is the clearest example of a classical length carrying a quantum constant.</p>
+<h3 id="5-the-unified-form">5. The unified form</h3>
+<p>$$
+k_s^{2}=\frac{e^{2}}{\epsilon_0}\frac{\partial n}{\partial\mu},
+\qquad
+\frac{\partial n}{\partial\mu}=\frac{n}{kT}\ \text{classical},
+\qquad
+\frac{\partial n}{\partial\mu}=\frac32\frac{n}{E_F}\ \text{degenerate}.
+$$</p>
+<p>One formula, two responses. That is the general structure of a classical field theory with a quantum equation of state.</p>
+<h3 id="6-the-applications-and-the-boundary">6. The applications and the boundary</h3>
+<p>Plasma: the Debye length sets where neutrality begins, and the electrons per Debye sphere measure the plasma's ideality. Electrolyte: the Debye–Hückel length is the same formula with the ions' masses and charges. Metal: the Thomas–Fermi length sets the surface-charge layer's thickness. Semiconductor: the doping places the gas between the regimes and the length interpolates. The quantity is static: no loop, no radiation, no retardation, and its quantum content is entirely in the equation of state.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the Debye length contains $h$; it claims the degenerate length does.</li>
+<li>It does not include dynamical screening or Friedel oscillations.</li>
+<li>It does not treat strong test charges; the linear response is assumed.</li>
+<li>It does not claim the two lengths are different formulas.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Debye length $\sqrt{\epsilon_0kT/ne^{2}}$ is classical and contains no $h/2\pi$.</li>
+<li>It comes from Poisson's equation with the Boltzmann response, and its value is $6.9\times10^{-7}$ m for a laboratory plasma.</li>
+<li>In the degenerate regime the response becomes $\frac32n/E_F$ and the length becomes the Thomas–Fermi length, $1.0\times10^{-10}$ m for a metal.</li>
+<li>The Fermi energy contains $h$, so the degenerate length does too: $\lambda_{TF}\propto h\,n^{-1/6}/\sqrt{m}$.</li>
+<li>Both lengths are $k_s^{-2}=\frac{e^{2}}{\epsilon_0}\partial n/\partial\mu$: one formula, with $h$ in the response.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Debye length is classical and constant-free, but its degenerate successor, the Thomas–Fermi length, contains $h$ through the density of states, so the constant re-enters a classical length at the crossover $kT\sim E_F$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the solution's derivation detail, the self-consistency condition, the applications' detail, the neighbouring objects, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the screened potential and the Boltzmann response; the length's meaning; the degenerate limit; the explicit $h$; the unified compressibility formula; the applications and the static boundary.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ampère Without Maxwell&#x27;s Addition: Infinite Signal Speed and the Equation It Changes — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The double limit leaves electrostatics and magnetostatics with no displacement current: infinite signal speed, no waves, and an Ampère law whose…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes"><strong>Ampère Without Maxwell's Addition: Infinite Signal Speed and the Equation It Changes</strong></h1>
+<p>----&gt; <a href="../articles_physics/ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The double limit leaves electrostatics and magnetostatics with no displacement current: infinite signal speed, no waves, and an Ampère law whose divergence forces $\nabla\!\cdot\!\mathbf j=0$. The equation it changes is the continuity equation, and Maxwell's addition is exactly the repair.</p>
+<p>$$
+\boxed{\;
+\nabla\!\cdot\!\mathbf E=\frac{\rho}{\epsilon_0},
+\qquad
+\nabla\times\mathbf B=\mu_0\mathbf j,
+\qquad
+\nabla\!\cdot\!\mathbf B=0,
+\qquad
+\nabla\times\mathbf E=0,
+\qquad
+\nabla\!\cdot\!\mathbf j=0\ \text{required}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-only-one-of-the-two-collapses-touches-the-field">1. Only one of the two collapses touches the field</h3>
+<p>$h/2\pi\to0$ changes the matter's currents and not the field's equations: the photon is classical at every $h/2\pi$. The $v/c\to0$ collapse does everything. The magnetic field is order $v/c$ relative to the electric one and its time derivative order $(v/c)^{2}$, so Faraday's law becomes $\nabla\times\mathbf E=0$ and Ampère's law loses its displacement current, which is of the same order.</p>
+<h3 id="2-the-equation-that-changes">2. The equation that changes</h3>
+<p>$$
+\nabla\!\cdot\!(\nabla\times\mathbf B)=0=\mu_0\nabla\!\cdot\!\mathbf j
+\quad\Longrightarrow\quad
+\partial_t\rho+\nabla\!\cdot\!\mathbf j=0\ \text{only if}\ \partial_t\rho=0.
+$$</p>
+<p>The corner's Ampère law does not approximate Maxwell's; it <em>asserts</em> that the current is divergenceless. The continuity equation is the equation it changes, and the displacement current is the term that restores it, since $\nabla\!\cdot\!\epsilon_0\partial_t\mathbf E=\partial_t\rho$.</p>
+<h3 id="3-infinite-signal-speed-no-waves">3. Infinite signal speed, no waves</h3>
+<p>The equations are elliptic: $\nabla^{2}\phi=-\rho/\epsilon_0$ has no $\partial_t^{2}$ term and no propagating solutions. The Coulomb and Biot–Savart fields respond instantaneously, and the Liénard–Wiechert retardation, the $t-r/c$ argument, becomes $t$. The limit $c\to\infty$ is singular: hyperbolic becomes elliptic.</p>
+<h3 id="4-where-it-is-exact-and-where-it-fails">4. Where it is exact, and where it fails</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>corner</th>
+<th>validity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>DC circuit</td>
+<td>Kirchhoff's node law</td>
+<td>error $\sim(v/c)^{2}\sim10^{-23}$ for a drift velocity of $10^{-3}$ m/s</td>
+</tr>
+<tr>
+<td>magnetostatics</td>
+<td>Biot–Savart</td>
+<td>same</td>
+</tr>
+<tr>
+<td>charging capacitor</td>
+<td>$\nabla\!\cdot\!\mathbf j\neq0$</td>
+<td>no solution; the displaced term is the repair</td>
+</tr>
+<tr>
+<td>antenna</td>
+<td>no radiation</td>
+<td>the $1/c^{3}$ field is omitted</td>
+</tr>
+</tbody>
+</table></div>
+<p>The capacitor is the cleanest counterexample, and it is a counterexample to the field equation, not to the circuit approximation.</p>
+<h3 id="5-two-different-errors">5. Two different errors</h3>
+<p>A quasi-static problem with slow time dependence has $\partial_t\rho\neq0$ and needs the displacement current even though the field it produces is numerically tiny. The corner's failure there is not the smallness of the term's field but the inconsistency of the equation that sources it. The article separates the two errors because they are different: one is a truncation, the other is a contradiction.</p>
+<h3 id="6-the-structural-point">6. The structural point</h3>
+<p>The corner's field sector is not Maxwell's with a small correction; it is a different system with a different character. The difference is visible in the equation's type and in the identity that fails, and that is why the double limit is a corner and not an approximation.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the corner is inconsistent; the inconsistency appears only when $\partial_t\rho\neq0$.</li>
+<li>It does not claim the field sector is affected by $h/2\pi\to0$.</li>
+<li>It does not derive Maxwell's equations.</li>
+<li>It does not claim the displacement current is numerically large; it claims it is structurally necessary.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The double limit leaves electrostatics and magnetostatics, with the displacement current dropped because it is order $(v/c)^{2}$.</li>
+<li>The equations are elliptic: infinite signal speed, no waves, instantaneous Coulomb and Biot–Savart fields.</li>
+<li>Taking the divergence of Ampère's law forces $\nabla\!\cdot\!\mathbf j=0$, so the continuity equation fails whenever charge accumulates.</li>
+<li>Maxwell's displacement current is exactly the term that restores continuity.</li>
+<li>The corner is the DC circuit theory, exact to $(v/c)^{2}\sim10^{-23}$, and its cleanest failure is the charging capacitor.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Dropping the displacement current leaves an elliptic field theory with infinite signal speed whose Ampère law forces a divergenceless current — changing the continuity equation — and Maxwell's addition is the term that puts charge conservation back.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the order counting's detail, the solutions' derivations, the circuit and magnet applications, the chain's three links, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the one-collapse observation; the continuity identity; the elliptic character and the absent waves; the validity table; the two-different-errors distinction; the structural point.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

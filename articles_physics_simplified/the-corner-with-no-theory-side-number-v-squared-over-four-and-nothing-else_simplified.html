@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The first term the non-relativistic corner deletes is, and its relative size is. The coefficient is fixed by the layer; the variable is not in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-with-no-theory-side-number-math0-and-nothing-else"><strong>The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The first term the non-relativistic corner deletes is $p^{4}/8m^{3}$, and its relative size is $p^{2}/4m^{2}=v^{2}/4$. The coefficient is fixed by the layer; the variable is not in the layer. QED printed $(Z\alpha)^{2}$ because a Coulomb problem supplied $Z$, but here there is no potential and the theory supplies only $c$, which is in the arena and none of the ten parameters. So the corner prints a formula and no value: the first budget in the corpus empty for want of a quantity rather than a symbol.</p>
+<p>$$
+\boxed{\;\frac{p^{4}/8m^{3}}{p^{2}/2m}=\frac{p^{2}}{4m^{2}}=\frac{v^{2}}{4};\qquad
+\frac{v^{2}}{4}=9.8\times10^{-7}\ \text{for the electron at}\ 1\ \mathrm{eV}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-ratio-and-what-it-needs">1. The ratio, and what it needs</h3>
+<p>$$
+\frac{p^{4}/8m^{3}}{p^{2}/2m}=\frac{p^{2}}{4m^{2}}=\frac{v^{2}}{4}\quad(v\ll c).
+$$</p>
+<p>The coefficient $\tfrac14$ is the layer's. The momentum $p$ is a property of a solution, not of a density, so the density cannot evaluate the ratio. That is the emptiness in one line.</p>
+<h3 id="2-qeds-contrast">2. QED's contrast</h3>
+<p>In hydrogen the Coulomb problem fixes $p=Z\alpha m_ec$, so</p>
+<p>$$
+\frac{p^{2}}{4m^{2}}=\frac{(Z\alpha)^{2}}{4}=1.33\times10^{-5},
+$$</p>
+<p>of the same order as the fine structure's $(Z\alpha)^{2}=5.3\times10^{-5}$. The number exists because the potential supplied $Z$ and $\alpha$.</p>
+<h3 id="3-the-free-layer-has-no-potential">3. The free layer has no potential</h3>
+<p>There is no force, so no binding energy sets $v$. The only candidates are boundary conditions — a beam energy, a box, a thermal bath — and each is a property of the apparatus. At fixed kinetic energy $v/c=\sqrt{2T/mc^{2}}$: the mass is the one theory-side input, and it enters through the carrier, not through the corner.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier at $1$ eV</th>
+<th>$mc^{2}$</th>
+<th>$v/c$</th>
+<th>$v^{2}/4$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>electron</td>
+<td>$0.511$ MeV</td>
+<td>$1.98\times10^{-3}$</td>
+<td>$9.8\times10^{-7}$</td>
+</tr>
+<tr>
+<td>top</td>
+<td>$173$ GeV</td>
+<td>$3.40\times10^{-6}$</td>
+<td>$2.9\times10^{-12}$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-four-kinds-of-budget">4. Four kinds of budget</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>bar</th>
+<th>carries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>strong coupling</td>
+<td>$\alpha_s/\pi=3.75\times10^{-2}$</td>
+<td>a coupling</td>
+</tr>
+<tr>
+<td>electrodynamics</td>
+<td>$\alpha/\pi=2.3\times10^{-3}$</td>
+<td>a coupling</td>
+</tr>
+<tr>
+<td>fine structure</td>
+<td>$(Z\alpha)^{2}=5.3\times10^{-5}$</td>
+<td>a charge</td>
+</tr>
+<tr>
+<td>this corner</td>
+<td>$v^{2}/4$</td>
+<td>nothing</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first three are prices. The fourth is a formula without a price, and that is the article's signature.</p>
+<h3 id="5-why-it-is-a-corner-and-not-an-effective-theory-cut">5. Why it is a corner and not an effective-theory cut</h3>
+<p>An effective theory expands in $p/\Lambda$ with $\Lambda$ supplied by the theory. Here the denominator would be $mc$, so the ratio is $v/c$ — the coordinate itself. There is no second scale, which is why the limit is a corner of the coordinate and not a priced truncation.</p>
+<h3 id="6-the-refusal">6. The refusal</h3>
+<p>The corner refuses an error bar independent of the process. Every other corner in the corpus supplies one; this one supplies the shape of an error bar and leaves its size to the experiment.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the correction is zero; it claims its value is set by the process.</li>
+<li>It does not claim the coefficient is free; it is $-\tfrac18$, fixed by the square root.</li>
+<li>It does not claim $c$ is a parameter; it is in the arena.</li>
+<li>It does not claim the corner is worthless; it is the first whose budget is a formula.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The first deleted term of the non-relativistic tower is $p^{4}/8m^{3}$, of relative size $p^{2}/4m^{2}=v^{2}/4$.</li>
+<li>The coefficient is the layer's; the momentum is not.</li>
+<li>QED could print $(Z\alpha)^{2}$ because a Coulomb problem fixed the momentum.</li>
+<li>The free layer has no potential, so the process sets $v$ and the corner prints no value.</li>
+<li>It is the first budget in the corpus empty for want of a quantity rather than a symbol.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The non-relativistic corner's error is $v^{2}/4$, a formula whose coefficient the layer owns and whose variable only the process supplies, so the corner prints no number at all.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the density-level derivation, the solution-level discussion, the thermal and atomic applications, the effective-theory section, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the ratio and its dependence; the QED contrast; the table of carriers; the table of budgets; the corner-versus-cut distinction; the refusal.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Planar Limit Does Not Do: Confinement at $N=3$ — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 5, coordinate, and its boundary. The planar limit is often described as a theory of confined mesons, and this article says what it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-planar-limit-does-not-do-confinement-at-math0"><strong>What the Planar Limit Does Not Do: Confinement at $N=3$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/what-the-planar-limit-does-not-do-confinement-at-n-equals-three_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 5, coordinate $1/N\to0$, and its boundary. The planar limit is often described as a theory of
+confined mesons, and this article says what it actually produces: free, stable mesons.</p>
+<p><strong>The term it exploits.</strong> The meson's width, which at $N=\infty$ is $1/N\to0$. The width's vanishing is the corner's
+sharpest consequence, and it is the opposite of what a confining theory's spectrum looks like.</p>
+<p><strong>The number it prints.</strong> The $\rho$'s width is $149$ MeV at $N=3$ and zero at $N=\infty$; the ratio is $149/0=$\infty.
+The string tension's square root is $\sqrt\sigma=420$ MeV, and it is $N^0$: the planar expansion gives it no mechanism.</p>
+<p><strong>What it refuses.</strong> It refuses the planar limit as a theory of confinement. It refuses a string tension computed from
+the genus expansion. And it refuses the reading of stable mesons as a success: stability at $N=\infty$ is the absence
+of interactions, not the presence of confinement.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\Gamma_\rho=149\ \mathrm{MeV}\ \text{at }N=3,\qquad \Gamma_\rho=\frac{\Gamma_0}{N}\to0\ \text{at }N\to\infty;
+\qquad \sqrt\sigma=420\ \mathrm{MeV},\quad \sigma\propto N^0\;}
+$$</p>
+<p><strong>Standing.</strong> $\Gamma_\rho=149$ MeV; $\sqrt\sigma=420$ MeV; $N_c=3$ imported. The string tension's $N^0$ scaling is
+the corner's statement, not a computation of $\sigma$ within it.</p>
+<h2 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h2>
+<p><strong>What the planar limit is.</strong> A theory of infinitely many mesons with planar interactions, each of which is
+$1/N$-suppressed. At leading order the mesons are free: no splitting, no decays, no scattering.</p>
+<p><strong>What confinement is.</strong> A theory in which coloured objects do not appear in the spectrum and the potential between
+static sources grows linearly. Its signature is a rich interacting spectrum and a string tension.</p>
+<p><strong>Why the two are not the same.</strong> The planar limit's mesons are free because their interactions are $1/N$-suppressed;
+confinement's mesons interact strongly. Free is the corner's caricature of confined, and the caricature is exact in a
+limit that is not the physical one.</p>
+<p><strong>The string tension's status.</strong> $\sigma$ is $N^0$ and its value is an input from the lattice or from experiment. The
+genus expansion does not produce it: it organises diagrams given that confinement has happened, and it has nothing to
+say about whether it does.</p>
+<p><strong>What the corner therefore proposes.</strong> A bookkeeping in which the spectrum's $N$ scalings are exact and the dynamics
+is dropped. It is a useful bookkeeping and a poor theory of the vacuum.</p>
+<p><strong>The branch not taken.</strong> A planar limit at fixed $g_s$ instead of fixed $g_s^2N$: then the coupling vanishes with $N$
+and the theory is free for a different reason. The corpus's corner keeps $g_s^2N$ fixed, and that choice is what makes
+the mesons interacting at subleading order and free at leading.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The width's numbers.</strong> $\Gamma_\rho=149$ MeV at $N=3$; $\Gamma_\rho\propto1/N$ gives $49.7$ MeV at $N=9$ and $0$ at
+$N=\infty$.</p>
+<p><strong>The string tension's number.</strong> $\sqrt\sigma=420$ MeV, so $\sigma=0.176\ \mathrm{GeV}^2$: the linear potential's slope,
+an $N^0$ quantity.</p>
+<p><strong>The comparison's numbers.</strong> A free meson theory has no width and no string; a confining theory has both. The corner has
+neither at leading order and both as inputs.</p>
+<p><strong>What the solutions establish.</strong> The limit's spectrum is free and its confinement is assumed. The article's
+contribution is to say so with numbers: $149$ MeV of width that the limit sends to zero, and $420$ MeV of string tension
+that the limit does not produce.</p>
+<p><strong>The width that vanishes.</strong> $\Gamma_\rho=149$ MeV at $N=3$, and $\Gamma_\rho=\Gamma_0/N$ at large $N$, so the width
+goes to zero as the colour group grows. The ratio $\Gamma_\rho/M_\rho=149/776=0.192$ is the $N=3$ value, and the planar
+limit sends it to zero: the $\rho$ becomes stable, which is the planar theory's most conspicuous unphysical feature.</p>
+<p><strong>The tension that does not vanish.</strong> $\sqrt\sigma=420$ MeV and $\sigma\propto N^0$: the string tension is of order one
+in $N$, so confinement survives the planar limit. That is the sense in which the planar limit does not do confinement:
+it keeps the linear potential and loses the decays, so it is a confining theory with a stable spectrum and no hadronic
+width.</p>
+<p><strong>What the solutions establish.</strong> A width of $149$ MeV that scales away, a tension of $420$ MeV that does not, and a
+ratio $0.192$ that measures how far $N=3$ is from the limit. The planar limit is a good limit of the spectrum and a bad
+limit of the widths, and the two numbers separate the cases.</p>
+<h2 id="the-applications">The Applications</h2>
+<p><strong>Which quantities survive.</strong> Meson masses, the string tension and the topological susceptibility survive at leading
+order; widths, coupling constants and the $\rho$–$\pi\pi$ amplitude do not. So the planar limit is a tool for the
+spectrum, and the corpus uses it there and not for the widths.</p>
+<p><strong>What the applications do with the split.</strong> A lattice calculation's mass ratios can be compared with planar
+predictions, and its width ratios cannot: the first are $N^0$ and the second are $1/N$. The article's number is that
+split, and it is what makes the planar limit usable at $N=3$ for some quantities and useless for others.</p>
+<p><strong>What the applications refuse.</strong> A planar prediction for a width. The width is $1/N$ and the limit sends it to zero,
+so a planar calculation of a width is a calculation of zero. The corpus prints $\Gamma_\rho=149$ MeV as the $N=3$ value
+and refuses to derive it from the planar limit.</p>
+<h2 id="the-chain">The Chain</h2>
+<p><strong>The chain that survives the limit.</strong> $\sqrt\sigma=420$ MeV is of order $N^0$, so the linear potential survives
+$N\to\infty$ with its coefficient unchanged. The chain from the string tension to the spectrum, $\sigma\to$ Regge
+trajectories $\to$ meson masses, is therefore a chain the planar limit preserves, and the meson spectrum's planarity is
+what the corpus uses.</p>
+<p><strong>The chain that does not.</strong> $\Gamma_\rho=149$ MeV is of order $1/N$, so the width chain, $\Gamma\to$ the $\rho$–$\pi\pi$
+coupling $\to$ the decay amplitude, is a chain the limit destroys. At $N=3$ the width is $149$ MeV and at $N=\infty$ it is
+zero, and the ratio $0.192$ is how much of the physical width the limit keeps.</p>
+<p><strong>What the chain establishes.</strong> Two chains with two scalings, one preserved and one destroyed. The article's claim is that
+the planar limit is a good limit of the confining spectrum and a bad limit of its decays, and the two numbers $420$ and
+$149$ are the quantitative form of the split.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The $N=3$ case.</strong> Widths of order $100$ MeV, a string tension of order $0.18\ \mathrm{GeV}^2$: the physical case,
+outside the limit's leading order.</p>
+<p><strong>The large-$N$ case.</strong> Widths vanish, mesons are stable, and the spectrum is a set of free particles.</p>
+<p><strong>The quenched case.</strong> Gluons only, no mesons: the case where the limit's free spectrum is empty.</p>
+<p><strong>The deconfined case.</strong> At high temperature the string tension vanishes and the planar limit's free mesons become the
+medium's quasiparticles: the case where the limit and the physics coincide.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The width's scaling.</strong> $149/3=49.7$ MeV at $N=9$.</li>
+<li><strong>The limit's width.</strong> $149/N\to0$ as $N\to\infty$.</li>
+<li><strong>The string tension.</strong> $\sqrt\sigma=420$ MeV, so $\sigma=0.176\ \mathrm{GeV}^2$.</li>
+<li><strong>The string's length scale.</strong> $1/\sqrt\sigma=0.47$ fm.</li>
+<li><strong>The comparison.</strong> $\Gamma_\rho/M_\rho=149/776=0.19$ at $N=3$ and $0$ at $N=\infty$.</li>
+<li><strong>The inverse colour number.</strong> $1/N=0.333$: the width's suppression at the physical point.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The planar limit produces free, stable mesons: the $\rho$'s width of $149$ MeV is $1/N$-suppressed and vanishes at
+$N=\infty$. Confinement produces strongly interacting mesons and a linear potential with
+$\sqrt\sigma=420$ MeV, an $N^0$ quantity the genus expansion does not compute.</p>
+<p>So the limit organises diagrams given confinement and says nothing about whether confinement happens. Its free mesons
+are a caricature of a confined spectrum, exact in a limit that is not the physical one.</p>
+<p>The corner refuses the planar limit as a theory of confinement, refuses a string tension from the genus expansion, and
+refuses stability read as success. Free is not confined, and the article's numbers are the difference.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Gamma_\rho$</td>
+<td>$149$ MeV at $N=3$</td>
+</tr>
+<tr>
+<td>$\sigma$</td>
+<td>the string tension, $0.176\ \mathrm{GeV}^2$</td>
+</tr>
+<tr>
+<td>$\sqrt\sigma$</td>
+<td>$420$ MeV</td>
+</tr>
+<tr>
+<td>$N$</td>
+<td>the number of colours</td>
+</tr>
+<tr>
+<td>$M_\rho$</td>
+<td>$776$ MeV</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html">'t Hooft's Planar Limit</a>. The counting this boundary belongs to.</li>
+<li><a href="../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html">The OZI Rule</a>. The limit's selection rule.</li>
+<li><a href="../articles_physics/the-baryon-as-n-quarks-why-only-one-mass-grows.html">The Baryon as $N$ Quarks</a>. The other sector's scaling.</li>
+<li><a href="../articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html">Confinement and the Loss of Partonic Information</a>. What the limit assumes.</li>
+<li><a href="../articles_internal/archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.md">The Large-Coupling Corner</a>. The other corner that confronts confinement.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 5's neighbouring-objects slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

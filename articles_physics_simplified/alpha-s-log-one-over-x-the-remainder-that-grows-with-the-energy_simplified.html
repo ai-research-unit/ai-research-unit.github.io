@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$\alpha_s\ln(1/x)$: The Remainder That Grows With the Energy — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 4, coordinate, produces a logarithm that multiplies the one-loop coefficient: the expansion is in, not in. At the product is, greater than…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math0-the-remainder-that-grows-with-the-energy"><strong>$\alpha_s\ln(1/x)$: The Remainder That Grows With the Energy</strong></h1>
+<p>----&gt; <a href="../articles_physics/alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 4, coordinate $\varepsilon=\lambda/(2\pi L)\to0$, produces a logarithm $\ln(1/x)$ that multiplies the one-loop coefficient: the expansion is in $\alpha_s\ln(1/x)$, not in $\alpha_s$. At $x=10^{-4}$ the product is $1.09$, greater than one, so the remainder outgrows the leading term; the crossing is at $x=2.1\times10^{-4}$, and the leading-log resummation gives a growth of about $200$.</p>
+<p>$$
+\boxed{\;\alpha_s\ln\frac1x=0.1179\times9.21=1.09\ \text{at }x=10^{-4};\qquad
+\alpha_s\ln\frac1x=1\ \text{at }x=2.1\times10^{-4}\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>4, the short-wavelength limit</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$\varepsilon=\lambda/(2\pi L)\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the one-loop kernel's weight times $\ln(1/x)$</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$1.09$ at $x=10^{-4}$; crossing $x=2.1\times10^{-4}$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>fixed order at small $x$, a small coupling that is not small</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-coefficients-logarithm">1. The coefficient's logarithm</h3>
+<p>The one-loop weight multiplies $\alpha_s$ and $\ln(1/x)$. The correction's size is the product, not the coupling.</p>
+<h3 id="2-why-the-logarithm-appears">2. Why the logarithm appears</h3>
+<p>Soft and collinear emission both grow logarithmically with $1/x$; the coefficient counts the growth per logarithm.</p>
+<h3 id="3-the-remainder-grows">3. The remainder grows</h3>
+<p>The $n$-th term carries $(\alpha_s\ln(1/x))^n/n!$. When the product exceeds one, terms grow before they shrink and the remainder is larger than the leading term.</p>
+<h3 id="4-the-terms-at-math21">4. The terms at $x=10^{-4}$</h3>
+<p>$1.09$, then $0.59$, then $0.21$: they fall slowly, and the first is bigger than one.</p>
+<h3 id="5-the-crossing">5. The crossing</h3>
+<p>$1/0.1179=8.48$, so $x=e^{-8.48}=2.08\times10^{-4}$. Below it, fixed order is not an expansion.</p>
+<h3 id="6-the-resummation">6. The resummation</h3>
+<p>$\exp(2\sqrt{(4\alpha_sN_c/\pi)\ln(1/x)})$: with $\alpha_s\approx0.2$ at the small-$x$ scale, $4N_c\alpha_s/\pi=0.764$, times $9.21$ is $7.04$, the square root is $2.65$, twice it is $5.31$, $e^{5.31}=202$.</p>
+<h3 id="7-what-the-growth-is-not">7. What the growth is not</h3>
+<p>It is the growth of the cross section's logarithm, not of a particle number, and it is not a prediction at $x\to0$ where its own coupling is large.</p>
+<h3 id="8-what-the-corner-refuses">8. What the corner refuses</h3>
+<p>Fixed order below the crossing, the reading of $\alpha_s$ as small when the product is not, and the resummation's continuation past its validity.</p>
+<h3 id="9-where-the-expansion-stops">9. Where the expansion stops</h3>
+<p>The ladder's $n$-th rung carries $(\alpha_s\ln(1/x))^n/n!$, so at $x=10^{-4}$ the terms are $1$, $1.09$ and $0.59$: the
+series stops improving at the second term. The boundary is $\alpha_s\ln(1/x)=1$, which is the energy at which the corner
+stops being a corner and becomes a resummation.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>In corner 4 the expansion parameter is $\alpha_s\ln(1/x)$, not $\alpha_s$.</li>
+<li>At $x=10^{-4}$ the product is $1.09$: the remainder exceeds the leading term.</li>
+<li>The crossing is at $x=2.1\times10^{-4}$, below which fixed order fails.</li>
+<li>The leading-log resummation grows by about $200$ over four decades.</li>
+<li>The corner refuses fixed order, the small-coupling reading, and the resummation's overextension.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The short-wavelength corner's one-loop coefficient multiplies $\ln(1/x)$ into a product that passes one at $x=2.1\times10^{-4}$, so the remainder grows with the energy and only a resummation survives.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The one-loop coefficient's derivation, the particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the product as the expansion parameter; the growth's origin; the terms' sizes; the crossing; the resummation's size; and the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

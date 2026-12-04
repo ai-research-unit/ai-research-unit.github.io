@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The OZI Rule: A Theorem at $N=\infty$ and a Rule at $N=3$ — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The OZI rule is a theorem at: the disconnected colour flow dominates and the connected one carries. At the theorem&#x27;s number is while observed…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ozi-rule-a-theorem-at-math0-and-a-rule-at-math1"><strong>The OZI Rule: A Theorem at $N=\infty$ and a Rule at $N=3$</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The OZI rule is a theorem at $N=\infty$: the disconnected colour flow dominates and the connected one carries $1/N$. At $N=3$ the theorem's number is $0.333$ while observed violations are $10^{-2}$ to $10^{-1}$: the rule works better than its derivation, because other suppressions operate. So it is a selection rule and not a theorem at the physical point.</p>
+<p>$$
+\boxed{\;\text{violation}\sim\frac{1}{N}=0.333;\qquad \text{observed}=\mathcal O(10^{-2})-\mathcal O(10^{-1});
+\qquad \frac{0.333}{10^{-1}}=3.33,\quad\frac{0.333}{10^{-2}}=33\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>5, the planar corner</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$1/N\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the colour flow's chain count</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$0.333$ against $10^{-2}$ to $10^{-1}$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>the rule as a theorem at $N=3$, the smallness derived from $1/N$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-chain-of-indices">1. The chain of indices</h3>
+<p>A meson's colour flow is a closed chain. A disconnected quark line's diagram has two chains, a connected one has one: the difference is $1/N$.</p>
+<h3 id="2-what-the-limit-proves">2. What the limit proves</h3>
+<p>At $N=\infty$ the violating weight vanishes relative to the allowed one. The proof is colour counting and is exact in the limit.</p>
+<h3 id="3-what-the-limit-does-not-prove">3. What the limit does not prove</h3>
+<p>That the violation is small at $N=3$. It is $1/N$-suppressed, and $1/N=0.333$.</p>
+<h3 id="4-why-the-data-are-smaller">4. Why the data are smaller</h3>
+<p>Quark masses, phase space and the joining's dynamics add suppressions. The $1/N$ estimate is an upper bound in practice.</p>
+<h3 id="5-the-numbers">5. The numbers</h3>
+<p>$0.333$ from counting; $10^{-1}$ to $10^{-2}$ observed; the gap is a factor $3$ to $33$.</p>
+<h3 id="6-the-heavy-quark-case">6. The heavy-quark case</h3>
+<p>The joining needs a heavy pair's annihilation, adding $1/m_Q^2$: at $m_Q=1.5$ GeV, an extra order of magnitude, giving $0.037$ – closer to the data.</p>
+<h3 id="7-why-the-rule-still-works">7. Why the rule still works</h3>
+<p>It is a selection rule: a process that must join chains is suppressed, and the suppression's order is known even when its coefficient is not.</p>
+<h3 id="8-what-the-corner-refuses">8. What the corner refuses</h3>
+<p>The theorem's status at $N=3$, the derivation of the data's smallness from $1/N$ alone, and the converse inference from a small violation.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>At $N=\infty$ the OZI rule is a theorem about colour chains.</li>
+<li>At $N=3$ its counting weight is $0.333$.</li>
+<li>Observed violations are $10^{-2}$ to $10^{-1}$: smaller by three to thirty times.</li>
+<li>Other suppressions fill the gap, so the counting is an upper bound.</li>
+<li>The corner refuses the theorem's status at $N=3$ and the derivation of the data from $1/N$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The OZI rule is a theorem at $N=\infty$ carrying $1/N=0.333$ at $N=3$, while the data violate it at $10^{-2}$ to $10^{-1}$, so it is a selection rule whose empirical strength exceeds its colour counting.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The chain's derivation, the solutions' detail, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the chain count; what the limit proves and does not; the numbers and the gap; the extra suppressions; and the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

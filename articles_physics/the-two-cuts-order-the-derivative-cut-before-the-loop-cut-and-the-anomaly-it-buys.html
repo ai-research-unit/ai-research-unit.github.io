@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two Cuts&#x27; Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Regulator and the Subtraction slot of the low-energy corner, and its question is the order of the two operations. The corner…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-cuts-order-math0-before-math1-and-the-anomaly-it-buys"><strong>The Two Cuts' Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Regulator and the Subtraction</em> slot of the low-energy corner, and its question is the
+order of the two operations. The corner takes $p/\Lambda\to0$ and then does its loops; the two operations do not
+commute. The article asks which order is correct, and what the wrong order buys.</p>
+<p><strong>The claim.</strong> The derivative cut must be taken before the loop cut. Taken in that order the tower's coefficients
+are the matched ones — the Pauli coefficient $a_e=\alpha/2\pi=1.1614\times10^{-3}$ and the anomaly's
+$e^{2}/4\pi^{2}$ — and $h/2\pi\to0$ afterwards deletes the loop's dynamics but not the numbers, which survive as
+matched coefficients. Taken in the reverse order the loop is gone before it is ever cut, the anomaly is zero, and
+there is nothing to return to; the difference between the two answers is the whole anomalous moment.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\frac{p}{\Lambda}\to0\ \text{then}\ \frac{h}{2\pi}\to0:\ \ \
+a_e=\frac{\alpha}{2\pi}=1.1614\times10^{-3},
+\quad
+\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F\tilde F
+\qquad\text{the matched numbers},
+\;}
+$$
+$$
+\boxed{\;
+\frac{h}{2\pi}\to0\ \text{then}\ \frac{p}{\Lambda}\to0:\ \ \
+a_e=0,
+\quad
+\partial_\mu j^{\mu}_{5}=0
+\qquad\text{the classical answer, with nothing to return to},
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the anomaly's derivation, which the relativistic article carries; it is not
+the matching's calculation, which is the next article's; and it is not a claim that the anomaly is an artefact. It is
+the order of the two cuts, and the anomaly that the order buys or manufactures.</p>
+<p><strong>Standing.</strong> The cutoff is $\Lambda=m_e$, the derivative expansion's parameter is $p/m_e$, and the anomaly's
+coefficient is $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$ in the normalisation of the corner-2 article, where
+$F\tilde F=\tfrac14\varepsilon_{\mu\nu\rho\sigma}F^{\mu\nu}F^{\rho\sigma}$. The regulator's coefficient
+$c_{\mathrm{reg}}$ is zero for a symmetry-preserving regulator and non-zero for a hard cutoff.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The two cuts are the derivative expansion and the deletion of the loop, and their order is a choice with
+consequences.</p>
+<p><strong>The derivative cut.</strong> Replacing the full theory by its local operators at order $(p/\Lambda)^{n}$ is a truncation
+of the momentum dependence. The truncation preserves every symmetry that the full theory has, because each operator
+is built from the full theory's fields and symmetries.</p>
+<p><strong>The loop cut.</strong> The loop cut is $h/2\pi\to0$: the closed fermion line is removed, and with it the triangle that
+supplies both $a_e$ and the anomaly's coefficient. The cut is exact — it removes a whole class of diagrams and not
+a correction — which is why the ordered pair $(\frac{p}{\Lambda}\to0,\ \frac{h}{2\pi}\to0)$ and its reverse give
+two different theories and not two truncations of one. Where the loop is computed before the cut, rather than
+merely deleted, its regulator enters: a regulator that preserves the symmetry gives the same anomaly as the full
+theory, and a regulator that breaks it gives an extra term, because the would-be anomalous Ward identity is
+violated by the regulator itself.</p>
+<p><strong>The two answers.</strong> Taking the derivative cut first, the Pauli term and the $F\tilde F$ term are already in the
+operator list when the loop is deleted; their coefficients were matched while the antiparticle still existed at
+$\Lambda=m_e$, so $h/2\pi\to0$ leaves $a_e=\alpha/2\pi$ and $e^{2}/4\pi^{2}$ behind as numbers. Taking the loop cut
+first, the coefficient of $F\tilde F$ is zero in the classical theory, $a_e$ is zero, and the derivative cut that
+follows has nothing to match them against: the numbers cannot be recovered, because the classical theory has no
+process that fixes them. The difference between the two answers is $\alpha/\pi=2.32\times10^{-3}$ for the moment
+and $e^{2}/4\pi^{2}$ for the anomaly — the whole content of the loop, bought by the order.</p>
+<p><strong>Why the order matters.</strong> If the derivative cut is taken first, the coefficients are matched while the loop is
+still present — the matching compares the full theory at $\Lambda$ with the truncated one — and the loop cut then
+removes the loop from a theory that already carries the numbers. If the loop cut is taken first, the coefficients
+are matched against a theory that has no loop, so the matching returns zero for every coefficient the loop had
+produced. Where a regulated loop is computed before the cut, the regulator's symmetry breaking is the full
+theory's, and the derivative cut cannot afterwards remove the spurious term, because the term is a local operator
+of the same dimension as the ones the list carries.</p>
+<p><strong>The anomaly's status.</strong> The anomaly is exact and regulator-independent when the regulator preserves the symmetry.
+The article's claim is therefore not that the order changes the anomaly's true value in a consistent scheme; it is
+that the wrong order either deletes the number (no loop, no coefficient to match) or manufactures an extra term the
+right order never produces (a symmetry-breaking regulator acting before the cut).</p>
+<p><strong>The bought term's size.</strong> Where a loop is computed with a hard cutoff before the derivative cut, the spurious
+term's coefficient $c_{\mathrm{reg}}$ is of order one times $e^{2}/4\pi^{2}$: it is not small, and it is not the
+theory's. That artefact is a second and separate consequence of the wrong order; the first is the loss of the
+numbers above. The article states the size because the term is a
+first-order error and not a correction.</p>
+<p><strong>The subtraction's place.</strong> The matching at $\Lambda$ removes the regulator's term if it is done after the
+derivative cut, because the matching fixes the coefficients by comparing the two theories' $S$-matrices, and the
+regulator's term is not in either. The article states the place because the matching is the order's enforcement.</p>
+<h2 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h2>
+<p>The anomaly is the corner's one exact number, and the order decides whether it is bought or lost.</p>
+<p><strong>The exact anomaly.</strong> The vector current's Ward identity and the axial current's anomaly are the full theory's. The
+anomaly's coefficient is $e^{2}/4\pi^{2}$, and the coefficient is exact by Adler–Bardeen.</p>
+<p><strong>The regulator's anomaly.</strong> A hard cutoff breaks the gauge invariance at the cutoff scale, and the breaking
+produces a term proportional to $F\tilde F$ whose coefficient depends on the cutoff's details. The term is the
+regulator's, and it cancels against the regulator's other artefacts only if the regulator is used consistently.</p>
+<p><strong>The order's enforcement.</strong> Taking the derivative cut first means the regulator never acts on the full theory's
+high-momentum modes; it acts on the truncated theory's, and the truncation's symmetries are the full theory's. The
+anomaly is then the matched one, and no regulator term appears.</p>
+<p><strong>The axiom the order protects.</strong> The axiom is the gauge current's conservation, and the order protects it by
+keeping the regulator away from the modes where it would break it. The article states the protection because it is
+the order's purpose.</p>
+<p><strong>The corner's bookkeeping.</strong> The corner's coefficients are the matched ones, and the anomaly is carried as the
+exact number of the corner-2 article. The order's statement is the reason the carrying is legitimate.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p>The effective theory's construction is the derivative cut, and the loops are its corrections.</p>
+<p><strong>The construction's order.</strong> The operator list is built first, at each order in $p/\Lambda$; the coefficients are
+matched second; the loops of the listed operators are computed third. The order is the standard one, and the article
+states it because the reverse order is a common error.</p>
+<p><strong>The loops' role.</strong> The loops of the effective theory are the corrections to the matched coefficients, and they are
+computed with the effective theory's regulator. The regulator's symmetry is the effective theory's, and the
+effective theory's symmetry is the full theory's, so no spurious anomaly appears.</p>
+<p><strong>The matching's position.</strong> The matching is between the full theory's $S$-matrix and the effective theory's, at
+momenta of order $\Lambda$. The matching's subtraction is the coefficients' definition, and it is done after the
+derivative cut by construction.</p>
+<p><strong>The effective theory's anomaly.</strong> The effective theory's anomaly is the matched one, and its coefficient is the
+full theory's. The article's claim is that the order is what makes the two coincide, and the reverse order is what
+makes them differ by the regulator's term.</p>
+<p><strong>The check.</strong> The effective theory's anomaly's coefficient equals the full theory's, and the equality is the check
+that the order was right. A non-zero $c_{\mathrm{reg}}$ in the check is the signal of the wrong order.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The order is applied in every effective-theory calculation.</p>
+<p><strong>The Euler–Heisenberg coefficients.</strong> The four-photon coefficients are matched after the derivative cut, and their
+loops are the effective theory's. The application is the corner's, and the anomaly does not appear in it.</p>
+<p><strong>The axial anomaly's low-energy realisation.</strong> The anomaly's coefficient in the low-energy theory is the matched
+one, and the order is what makes the realisation exact. The application is the anomaly's, and it is the corner-2
+statement in the low-energy language.</p>
+<p><strong>The regulator's choice.</strong> Dimensional regularisation preserves the gauge symmetry and gives $c_{\mathrm{reg}}=0$;
+a hard cutoff gives $c_{\mathrm{reg}}\neq0$ unless the cutoff is gauged. The application is the regulator's, and the
+order makes the choice safe.</p>
+<p><strong>The error's diagnosis.</strong> A calculation with a spurious $F\tilde F$ term is diagnosed by its coefficient's
+dependence on the cutoff's details. The application is the diagnosis, and the article states it because the
+diagnosis is the order's test.</p>
+<p><strong>The two cuts' composition.</strong> On-shell schemes compose the two cuts differently from off-shell ones, and the
+composition's order is the scheme's. The application is the composition, and the article states it because the
+corner's bookkeeping is on-shell.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The order. Derivative cut, then loop cut; the reverse order gives zero for both $a_e$ and the anomaly.</li>
+<li>The anomaly's coefficient. $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$.</li>
+<li>The exactness. Adler–Bardeen.</li>
+<li>The regulator's coefficient. $c_{\mathrm{reg}}=0$ for a symmetry-preserving regulator.</li>
+<li>The reverse order's term. $c_{\mathrm{reg}}\sim1\times e^{2}/4\pi^{2}$.</li>
+<li>The derivative expansion's parameter. $p/m_e$.</li>
+<li>The truncation's symmetry. The full theory's.</li>
+<li>The matching's position. After the derivative cut.</li>
+<li>The effective theory's anomaly. The matched one.</li>
+<li>The check. Equality of the coefficients.</li>
+<li>The wrong order's symptom. A cutoff-dependent $F\tilde F$ coefficient.</li>
+<li>The dimensional regularisation. $c_{\mathrm{reg}}=0$.</li>
+<li>The hard cutoff. $c_{\mathrm{reg}}\neq0$ unless gauged.</li>
+<li>The corner's bookkeeping. The exact anomaly carried.</li>
+<li>The order's purpose. Protecting the gauge axiom.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The two cuts do not commute, and the derivative cut must come first. In the right order the coefficients are the
+matched ones and the anomaly is exact; in the reverse order the regulator manufactures a spurious $F\tilde F$ term
+whose coefficient is the regulator's.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>right order</th>
+<th>reverse order</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>anomaly's coefficient</td>
+<td>$e^{2}/4\pi^{2}$</td>
+<td>$e^{2}/4\pi^{2}+c_{\mathrm{reg}}$</td>
+</tr>
+<tr>
+<td>$c_{\mathrm{reg}}$</td>
+<td>$0$</td>
+<td>order one</td>
+</tr>
+<tr>
+<td>coefficients</td>
+<td>matched</td>
+<td>regulator-contaminated</td>
+</tr>
+<tr>
+<td>symmetry</td>
+<td>protected</td>
+<td>broken at the cutoff</td>
+</tr>
+<tr>
+<td>check</td>
+<td>exact equality</td>
+<td>cutoff dependence</td>
+</tr>
+</tbody>
+</table></div>
+<p>The article's point is that the order of the two cuts is the difference between an exact anomaly and a manufactured
+one, and that the difference is a first-order error and not a correction.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$p/\Lambda$</td>
+<td>the derivative expansion's parameter</td>
+</tr>
+<tr>
+<td>$c_{\mathrm{reg}}$</td>
+<td>the regulator's anomalous coefficient</td>
+</tr>
+<tr>
+<td>$F\tilde F$</td>
+<td>the pseudoscalar invariant</td>
+</tr>
+<tr>
+<td>Adler–Bardeen</td>
+<td>the exactness theorem</td>
+</tr>
+<tr>
+<td>dimension</td>
+<td>the regularisation's, $d=4-\varepsilon$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html">The Anomaly the Corner Cannot Compute</a>. The exact number this article protects.</li>
+<li><a href="matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html">Matching the Electron Out</a>. The matching the order requires.</li>
+<li><a href="lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused.html">$\Lambda=m_e$ Against the Projection's $M_W$</a>. The other cut's identity.</li>
+<li><a href="the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">The Cutoff at $m_e$</a>. The matching's scale.</li>
+<li><a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html">The Effective Theory</a>. The derivative cut's construction.</li>
+<li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics.html">The Gauge Identity, the Anomaly and the Axioms</a>. The anomaly in the relativistic theory.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

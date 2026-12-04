@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Positron Returned as a Coefficient: What the Antiparticle Costs When It Is Integrated Out — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The pair is deleted from the spectrum and retained in the loop, where it appears as &#x27;s and the contact term&#x27;s. The corner buys a two-component…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out"><strong>The Positron Returned as a Coefficient: What the Antiparticle Costs When It Is Integrated Out</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The pair is deleted from the spectrum and retained in the loop, where it appears as $c_F$'s $\alpha/2\pi$ and the contact term's $\mathcal O(\alpha/m^{2})$. The corner buys a two-component field at the price of a coefficient only a loop could produce — a commerce corner 3 cannot make, having no loop.</p>
+<p>$$
+\boxed{\;
+c_F-1=\frac{\alpha}{2\pi}\ \text{is the positron's trace},
+\qquad
+\mathcal L_{\mathrm{contact}}=\frac{c_{4}}{m^{2}}(\psi^{\dagger}\psi)^{2},
+\qquad
+c_{4}=\mathcal O(\alpha)
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-steps-and-only-one-is-a-deletion">1. Two steps, and only one is a deletion</h3>
+<p>Write the Dirac spinor as $(\phi,\chi)$. The lower row of the Dirac equation gives $\chi=\frac{\boldsymbol\sigma\cdot\mathbf D}{2m}\phi+\cdots$, and substituting into the upper row gives an equation for $\phi$ alone: an exact algebraic rearrangement, at tree level, with $c_F=c_D=c_S=1$. That is the first step and it removes no state.</p>
+<p>The second step removes states: the two-component theory's Hilbert space has no negative-energy branch, so no pair can be created. That is the deletion, and it is a deletion of states, not of the field's algebra.</p>
+<h3 id="2-the-math8-comes-from-the-loop-not-the-algebra">2. The $\alpha/2\pi$ comes from the loop, not the algebra</h3>
+<p>The vertex correction's fermion propagator carries both signs of the energy; the negative-energy part is the positron's virtual contribution. In the two-component theory that diagram does not exist, so the coefficient is an input fixed by matching. The number is the same; the diagram is not.</p>
+<h3 id="3-the-branch-is-removed-asymptotically-retained-virtually">3. The branch is removed asymptotically, retained virtually</h3>
+<p>If the branch were removed from the loop as well, the finite pieces would be wrong by its contribution. The matching at $m_e$ is exactly the statement: the branch is retained virtually and absent from the asymptotic space. That is the precise content of "returned as a coefficient".</p>
+<p>$$
+c_F-1=\frac{\alpha}{2\pi},
+\qquad
+a_e=\frac{\alpha}{2\pi},
+\qquad
+c_F-1=a_e=F_2(0),
+$$</p>
+<p>the factor two being the normalisation of $\boldsymbol\sigma$ against $\mathbf S=\boldsymbol\sigma/2$.</p>
+<h3 id="4-two-receipts">4. Two receipts</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>four-component theory</th>
+<th>two-component corner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>pair in the spectrum</td>
+<td>present</td>
+<td>deleted</td>
+</tr>
+<tr>
+<td>pair in the loop</td>
+<td>present</td>
+<td>retained, as a coefficient</td>
+</tr>
+<tr>
+<td>$c_F-1$</td>
+<td>vertex correction</td>
+<td>matched, $\alpha/2\pi$</td>
+</tr>
+<tr>
+<td>contact</td>
+<td>box with two photons</td>
+<td>matched, $\mathcal O(\alpha/m^{2})$</td>
+</tr>
+<tr>
+<td>divergences</td>
+<td>$Z_1,Z_2,Z_3,\delta m$</td>
+<td>the matching's constants</td>
+</tr>
+</tbody>
+</table></div>
+<p>The contact is the box with two fermion and two photon legs shrunk to a point; its internal line is again the deleted branch. Both coefficients are finite, scheme-dependent only through their constants, and both are the residue of a diagram that does not exist below the cut.</p>
+<h3 id="5-one-matching-no-running">5. One matching, no running</h3>
+<p>There is one heavy scale, so there is one matching at $\mu=m_e$ and no renormalisation-group evolution between thresholds. The contact operator's own $1/\varepsilon$ poles are cancelled by the matching constants, so the corner adds no counterterm beyond the matching. A change of scheme moves the finite constants of $c_D$ and $c_S$ and leaves $c_F$'s coefficient and the logarithms physical.</p>
+<h3 id="6-the-smearing-reading">6. The smearing reading</h3>
+<p>Each coefficient is a moment of the position smearing that the deleted branch would have supplied: $c_D$'s Darwin contact is the smearing sampling the potential at the origin, $c_S$'s correction is its spin–orbit moment, and $c_F$'s is its magnetic moment. The corner cannot compute the moments from its own dynamics; it inherits them as numbers.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not derive Foldy–Wouthuysen; the Pauli article does.</li>
+<li>It does not claim the positron is integrated out of the loop; it is integrated out of the spectrum only.</li>
+<li>It does not compute the contact coefficient; it states its order and its origin.</li>
+<li>It does not give a counterterm list beyond the matching's constants.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The reduction has two steps: an algebraic elimination that removes no state, and a deletion of the negative-energy states.</li>
+<li>The one-loop coefficients are matched, not computed, because their diagrams' internal lines are the deleted branch.</li>
+<li>$c_F-1=a_e=\alpha/2\pi$, with $g-2$ the usual $\alpha/\pi$ weight, and the contact is $\mathcal O(\alpha/m^{2})$: the two receipts.</li>
+<li>The branch is retained virtually and removed asymptotically, which is exactly what the matching encodes.</li>
+<li>Corner 3 makes the same reduction without a loop, so its coefficients are exactly one and its loop slots are empty.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The positron leaves the spectrum and returns as $c_F$'s $\alpha/2\pi$ and the contact term, which is the price of a two-component field and the one commerce corner 3 cannot make.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the chain's four stages in full, the regulator's scheme discussion, the guidance-equation reading, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two-step structure and its conflation; the vertices' loop line; the retain-virtually argument; the two receipts and their table; the single matching and the counterterm statement; the smearing reading.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Gauge Promotion, the Anomaly and the Axioms slot of the non-relativistic corner, and its question is what the corner does with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle"><strong>The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Gauge Promotion, the Anomaly and the Axioms</em> slot of the non-relativistic corner, and
+its question is what the corner does with the one one-loop number that is exact. The anomaly's coefficient is not an
+expansion in $\alpha$; it is a fixed integer times $e^{2}/4\pi^{2}$. The article asks whether the corner can derive
+it, and what it costs when it cannot.</p>
+<p><strong>The claim.</strong> The anomaly is an exact one-loop coefficient that the corner can carry but cannot compute. The
+triangle's fermion line is closed through both energy signs, and the corner's field has one sign. The price is
+therefore not numerical — the number is exact and can be imported with no loss of accuracy — but structural: the
+corner cannot show where the number comes from, and any quantity that requires the triangle's derivation is outside
+it.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}
++2im_f\bar\psi\gamma_5\psi,
+\qquad
+\frac{e^{2}}{4\pi^{2}}=\frac{\alpha}{\pi}=2.32\times10^{-3},
+\qquad
+\text{carried, not computed}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the anomaly's derivation, which belongs to the relativistic gauge article;
+it is not the anomalous moment's calculation, which is the one-loop coefficient's; and it is not a claim that the
+corner gets the anomaly's <em>number</em> wrong. It is the statement of what the corner can and cannot do with the number,
+and why the answer is a structural one.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e=0.511$ MeV, and the axial current is
+$j^{\mu}_{5}=\bar\psi\gamma^{\mu}\gamma_5\psi$. The anomaly's coefficient is $e^{2}/4\pi^{2}=\alpha/\pi$, and the
+anomalous moment is $a_e=F_2(0)=\alpha/2\pi=1.1614\times10^{-3}$. The triangle's three vertices are one axial and two
+vector, or two axial and one vector; both forms carry the same closed fermion line. The normalisation is stated
+once: the coefficient $e^{2}/4\pi^{2}$ is the one belonging to the invariant
+$F\tilde F=\tfrac14\varepsilon_{\mu\nu\rho\sigma}F^{\mu\nu}F^{\rho\sigma}$. With the text-book
+$\tfrac12$ normalisation of $\tilde F_{\mu\nu}=\tfrac12\varepsilon_{\mu\nu\rho\sigma}F^{\rho\sigma}$ the
+same single-fermion triangle reads $\frac{e^{2}}{8\pi^{2}}F\tilde F=\frac{\alpha}{2\pi}F\tilde F$. The
+factor is the dual's, not the loop's, and it is the only factor that separates the two writings.</p>
+<h2 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h2>
+<p>The anomaly is where the corner's field content touches the axioms of the quantised theory, and the touch is
+informative.</p>
+<p><strong>What the corner has.</strong> The classical axial current's divergence is $2im_f\bar\psi\gamma_5\psi$, and it is an
+identity of the equations of motion. The corner keeps it, because it is a classical identity. The corner's axial
+current is conserved in the massless limit, and that conservation is what the classical symmetry says.</p>
+<p><strong>What the triangle does to it.</strong> The one-loop triangle adds a term proportional to $F\tilde F$ whose coefficient is
+fixed by the fermion's charge and multiplicity and by nothing else. The term does not vanish in the massless limit,
+so the classical conservation is broken by the quantum theory — and broken by an amount that is not a correction to
+a classical term but the whole of a new term.</p>
+<p><strong>Why the coefficient is exact.</strong> The triangle's coefficient is an integer times $e^{2}/4\pi^{2}$, and it is not
+renormalised: the Adler–Bardeen theorem says that the one-loop coefficient is the exact coefficient. The exactness
+is what makes the corner's inability to compute it cost nothing numerically: the corner can take the number from
+the theory above the cut and be right to all orders.</p>
+<p><strong>The axiom the triangle tests.</strong> The gauge current's conservation is protected by the Ward identity, which is the
+statement that the divergence of the vector current vanishes. The axial current is not protected in the same way,
+and the triangle is the obstruction. A theory whose charges failed to cancel the triangle's gauge part would be
+inconsistent; in this category the vector current's Ward identity is safe and the axial anomaly is physical.</p>
+<p><strong>What the corner's axiom list contains.</strong> The classical Ward identity, which is the vector current's conservation
+as an equation of motion; the classical axial identity, which is the mass term's; and nothing about the triangle.
+The corner's axioms are therefore complete for the classical theory and silent about the anomaly, which is the
+precise sense in which the anomaly is outside the corner.</p>
+<h2 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h2>
+<p>The triangle is the diagram, and the corner's operator list has no room for it.</p>
+<p><strong>The triangle's line.</strong> The three vertices are joined by a single fermion loop. Each propagator carries both signs
+of the energy; the loop integral's nonzero value comes from the region where the loop momentum is of order the
+fermion mass, and in that region both branches contribute. The corner's two-component field has one branch, so the
+loop cannot be formed.</p>
+<p><strong>The power counting.</strong> The corner's operators are local and ordered in $1/m$. The anomaly is not a term of that
+expansion: it is the divergence of a current, and its coefficient is fixed by the topology of the triangle rather
+than by a power of momentum. A local operator with the quantum numbers of $F\tilde F$ would have a coefficient that
+the corner could fit, but the anomaly's coefficient is not free: it is the triangle's, and the corner has no
+triangle.</p>
+<p><strong>The chiral route.</strong> There is a second derivation that does not use an explicit triangle: the fermion measure's
+Jacobian in a chiral rotation is the Wess–Zumino term, and its coefficient is the anomaly's. That derivation is
+available to a theory with a chiral fermion and no explicit loop, but it requires the fermion measure and the
+topology of the gauge field, which are not structures of the corner's Hilbert space either. The corner therefore
+cannot use the second route any more than the first.</p>
+<p><strong>What the corner can do.</strong> It can write the anomaly's coefficient into its action as a boundary condition, and it
+can use it. Every prediction that depends on the coefficient alone — a decay rate fixed by the anomaly, a
+topological susceptibility, the $\pi^{0}\to\gamma\gamma$ amplitude — is then available with the coefficient as an
+input. What is not available is the statement that the coefficient is what it is.</p>
+<p><strong>The number's coincidence.</strong> The coefficient $e^{2}/4\pi^{2}$ equals $\alpha/\pi=2.32\times10^{-3}$, which is
+numerically the corner's own remainder. The coincidence is not accidental: both are one-loop effects with one power
+of the charge squared and a $4\pi$ from the loop's measure. The corner's remainder and its uncomputable coefficient
+are the same number, and the article records the coincidence because it is the shortest statement of the corner's
+situation.</p>
+<h2 id="the-one-loop-coefficient">The One-Loop Coefficient</h2>
+<p>The anomalous moment is the corner's other one-loop number, and the contrast between the two is the article's
+sharpest.</p>
+<p><strong>The moment's coefficient.</strong> $F_2(0)=\alpha/2\pi=1.1614\times10^{-3}$ is computed in the four-component theory by
+the vertex diagram, and it is the coefficient's shift: $c_F-1=F_2(0)$, with $g-2=2F_2(0)=\alpha/\pi$ for the $g=2$
+tree coupling. The corner carries it as a matched coefficient, and the matching is at one scale.</p>
+<p><strong>The anomaly's coefficient.</strong> $e^{2}/4\pi^{2}=\alpha/\pi$ is not a coefficient of any local operator of the
+corner's list. It is the divergence of a current, and its value is fixed by the triangle. The corner carries it as
+an input, but the carrying is not a matching: there is no operator in the corner's list whose coefficient it is.</p>
+<p><strong>The contrast.</strong> Both numbers are one-loop and of order $\alpha$. One is a coefficient the corner can match and
+test; the other is a coefficient the corner can only import. The difference is not the size but the object: a local
+operator's coefficient is a parameter of the corner's action, while a current divergence's coefficient is a
+statement about the measure.</p>
+<p><strong>What the contrast buys.</strong> It gives the corner's boundary a precise statement: the corner is complete for local
+operators and silent about anomalies. That is a stronger and more useful statement than "the corner cannot do
+loops", because it says exactly which loop effects survive the reduction as numbers and which do not.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The anomaly's exactness makes its regularisation a special case.</p>
+<p><strong>The subtraction.</strong> The triangle's divergence is absorbed by the axial current's renormalisation, and the
+coefficient's finite part is fixed by the requirement that the vector Ward identity hold. The Adler–Bardeen theorem
+states that the coefficient is not renormalised beyond one loop, so the subtraction is a one-time operation.</p>
+<p><strong>The scheme independence.</strong> Different regularisations of the triangle — Pauli–Villars, dimensional, lattice — give
+the same coefficient, because the coefficient is topological. That scheme independence is what makes the corner's
+import legitimate: there is no scheme in which the number is different.</p>
+<p><strong>The corner's own divergences.</strong> The corner's loops, where it has any, are cut at $m_e$ and matched; the anomaly
+is not among them. The corner therefore has no anomaly divergence to subtract, and its counterterm list does not
+contain the operator that would be needed.</p>
+<p><strong>The check.</strong> The anomaly's coefficient's numerical value, $\alpha/\pi=2.32\times10^{-3}$, is the same in every
+regularisation and at every scale; the corner's remainder is the same number. The agreement is the check, and it is
+a check that the two numbers are one.</p>
+<h2 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h2>
+<p>The anomaly does not enter the guidance equation, and that absence is part of its character.</p>
+<p><strong>No force from the anomaly.</strong> The anomaly is a statement about the divergence of a current in a background field; it
+is not a term in the particle's equation of motion. The corner's trajectory is the Pauli equation's with the matched
+coefficients, and the anomaly is not one of them.</p>
+<p><strong>The spin's anomalous moment.</strong> The spin's coupling to the field is $c_F$, and $c_F-1=a_e=\alpha/2\pi$: the
+$g-2=\alpha/\pi$ of the tree-level $g=2$ coupling is twice that. This is the moment's coefficient, and the anomaly is
+a different object, a coefficient of the axial current's divergence.</p>
+<p><strong>The distinction in one line.</strong> The moment is a coefficient of the trajectory's equation; the anomaly is a
+coefficient of the current's divergence. The corner has the first and not the second, and the difference is the
+difference between a local term and a measure.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The coefficient. $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$.</li>
+<li>The axial divergence. $2im_f\bar\psi\gamma_5\psi$ at the classical level.</li>
+<li>The anomaly's term. $\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}$.</li>
+<li>The exactness. Adler–Bardeen: the one-loop coefficient is exact.</li>
+<li>The triangle's line. Closed through both energy signs.</li>
+<li>The corner's field. One branch; no closed line.</li>
+<li>The power counting. The anomaly is not a term of the $1/m$ expansion.</li>
+<li>The local operator. No corner operator has the anomaly's coefficient.</li>
+<li>The chiral route. The measure's Jacobian, also outside the corner's Hilbert space.</li>
+<li>The moment. $a_e=\alpha/2\pi=1.1614\times10^{-3}$.</li>
+<li>The two numbers. Both of order $\alpha$; one local, one a divergence.</li>
+<li>The scheme independence. Every regularisation gives $e^{2}/4\pi^{2}$.</li>
+<li>The corner's counterterms. No operator for the anomaly.</li>
+<li>The guidance equation. The anomaly does not enter it.</li>
+<li>The coincidence. The anomaly's coefficient equals the corner's remainder $\alpha/\pi$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The anomaly is the one one-loop number that is exact, and the corner can carry it but not compute it. The triangle's
+line is closed through the deleted branch, and the corner's field has one branch; the coefficient is not a term of
+the $1/m$ expansion. The inability costs nothing numerically and everything structurally.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>relativistic theory</th>
+<th>non-relativistic corner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the coefficient</td>
+<td>$e^{2}/4\pi^{2}$, exact</td>
+<td>imported</td>
+</tr>
+<tr>
+<td>the triangle</td>
+<td>closed fermion line</td>
+<td>absent</td>
+</tr>
+<tr>
+<td>the operator</td>
+<td>the current's divergence</td>
+<td>not in the list</td>
+</tr>
+<tr>
+<td>the moment</td>
+<td>$a_e=\alpha/2\pi$</td>
+<td>matched</td>
+</tr>
+<tr>
+<td>the number</td>
+<td>$\alpha/\pi$</td>
+<td>$\alpha/\pi$, the same</td>
+</tr>
+</tbody>
+</table></div>
+<p>The corner's boundary is therefore precise: complete for local operators, silent about anomalies. That is the
+statement the article contributes to the ledger.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$j^{\mu}_{5}$</td>
+<td>the axial current</td>
+</tr>
+<tr>
+<td>$F_{\mu\nu}\tilde F_{\mu\nu}$</td>
+<td>the pseudoscalar invariant</td>
+</tr>
+<tr>
+<td>$e^{2}/4\pi^{2}$</td>
+<td>the anomaly's coefficient, $\alpha/\pi$</td>
+</tr>
+<tr>
+<td>$F_2(0)$</td>
+<td>the anomalous moment, $\alpha/2\pi$</td>
+</tr>
+<tr>
+<td>$c_F-1$</td>
+<td>$F_2(0)$; twice it is $g-2$</td>
+</tr>
+<tr>
+<td>Adler–Bardeen</td>
+<td>the theorem that the coefficient is exact</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics.html">The Gauge Identity, the Anomaly and the Axioms of Electrodynamics</a>. The anomaly in full.</li>
+<li><a href="the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run.html">The Empty Coefficients</a>. The anomaly's slot in the corner without a loop.</li>
+<li><a href="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient</a>. The moment's coefficient beside it.</li>
+<li><a href="the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html">The Positron Returned as a Coefficient</a>. The general commerce of which this is the exception.</li>
+<li><a href="the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">The Cutoff at $m_e$</a>. What the matching can and cannot import.</li>
+<li><a href="the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html">The Direction the Remainder Grows</a>. The same $\alpha/\pi$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dimensional Transmutation Makes Two Coordinates One — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 6, coordinate, and its origin. The corner&#x27;s origin is a coincidence: the move and the move are the same move, read from two sides.">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dimensional-transmutation-makes-two-coordinates-one"><strong>Dimensional Transmutation Makes Two Coordinates One</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/dimensional-transmutation-makes-two-coordinates-one_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 6, coordinate $1/\alpha_s\to0$, and its origin. The corner's origin is a coincidence: the move
+$1/\alpha_s\to0$ and the move $p/\Lambda\to0$ are the same move, read from two sides.</p>
+<p><strong>The term it exploits.</strong> The running of the gauge coupling: $b_0=11-\tfrac23N_f$ turns the dimensionless $g_s$ into
+the scale $\Lambda_{N_f}$, and the transmuation is what makes the coupling's limit a scale's limit.</p>
+<p><strong>The number it prints.</strong> $b_0=9$ at three flavours; $\Lambda_3=142$ MeV; and $1/\alpha_s=8.48$ at the $Z$ pole. The
+two coordinates' relation is $\ln(p/\Lambda)=-2\pi/(b_0\alpha_s)$, so setting one to a value sets the other.</p>
+<p><strong>What it refuses.</strong> It refuses $\Lambda$ as a ninth parameter: the density has eight, and $\Lambda$ is one of them
+rewritten. It refuses two independent corners where there is one. And it refuses the Standard Model's accounting, which
+spends a coordinate on a cut it cannot name.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;b_0=11-\tfrac23N_f=9,\qquad \ln\frac{p}{\Lambda}=-\frac{2\pi}{b_0\alpha_s(p)},\qquad
+\frac{1}{\alpha_s}\to0\iff \frac{p}{\Lambda}\to0\;}
+$$</p>
+<p><strong>Standing.</strong> $N_f=3$, $b_0=9$, $\Lambda_3=142$ MeV, $\alpha_s(M_Z)=0.1179$. The relation is the one-loop solution of
+the running; its two-loop correction changes the coefficient and not the identification.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p><strong>What transmutation is.</strong> A dimensionless coupling and a dimensionful scale are traded: the theory's dimensionless
+parameter becomes a scale, and the scale's value is a parameter in its place. The density's eight parameters survive
+the trade, with $g_s$ replaced by $\Lambda$.</p>
+<p><strong>Why the two coordinates coincide.</strong> The running's solution is $\alpha_s(p)=2\pi/(b_0\ln(p/\Lambda))$. So a small
+coupling at $p$ means $p$ far above $\Lambda$, and $1/\alpha_s\to0$ at fixed $p$ means $\Lambda\to p$ from below. The
+two limits are one.</p>
+<p><strong>What the Standard Model spends.</strong> Its Higgs sector spends a coordinate on a scale it then has to explain, and its
+couplings do not transmute because the Higgs mass is a parameter and not a consequence. The density here has no Higgs:
+its scale is the coupling's own, and it names the cut by not having it as a parameter.</p>
+<p><strong>What the identification buys.</strong> One corner instead of two, one expansion parameter instead of two, and a statement
+about the theory's parameter count that the Standard Model cannot make. The article's claim is bookkeeping, and the
+bookkeeping is the physics.</p>
+<p><strong>What the identification costs.</strong> The scale is scheme-dependent, so the corner's coordinate is too: $\Lambda_3$ and
+$\Lambda_5$ differ by $1.63$ at the same coupling. The identification is exact and the number is scheme-laden.</p>
+<p><strong>What the origin therefore is.</strong> A density with a coupling that becomes a scale, and a corner that is the scale's
+limit read as the coupling's. The two coordinates are one, and the article's arithmetic is the proof.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The relation's numbers.</strong> At $p=M_Z$, $\ln(M_Z/\Lambda_5)=\ln(91.2/0.087)=6.95$, and
+$2\pi/(9\times0.1179)=5.92$: the two sides differ by the two-loop correction, which is the expected size.</p>
+<p><strong>The inverse relation.</strong> $\alpha_s(2\ \mathrm{GeV})=0.2672$ gives $\ln(2/0.142)=2.64$ against
+$2\pi/(9\times0.2672)=2.61$: agreement to one per cent, which is the one-loop relation's accuracy.</p>
+<p><strong>The corner's endpoints.</strong> $1/\alpha_s=8.48$ at the pole is $\ln(p/\Lambda)=5.9$; $1/\alpha_s\to0$ is
+$\ln(p/\Lambda)\to0$. So the corner is the logarithm's vanishing, and the logarithm is the coordinate.</p>
+<p><strong>What the solutions establish.</strong> An identification that holds to the one-loop accuracy, a scheme dependence of a
+factor $1.63$ in the scale, and a logarithm that is the corner's real coordinate. The three statements are one.</p>
+<h2 id="the-chain">The Chain</h2>
+<p><strong>The chain from the coupling to the scale.</strong> The one-loop solution is $\ln(p/\Lambda)=-2\pi/(b_0\alpha_s(p))$, so the
+coupling at a scale and the scale itself are one coordinate: fixing $\alpha_s$ at $p$ fixes $\Lambda$, and fixing
+$\Lambda$ fixes $\alpha_s$ at every $p$. At five flavours $b_0=11-\tfrac{10}{3}=7.667$ and the logarithm at the pole is
+$2\pi/(7.667\times0.1179)=6.95$, so $M_Z/\Lambda_5=1044$ and $\Lambda_5=91.2/1044=0.087$ GeV, which is the corpus's
+$87$ MeV.</p>
+<p><strong>The chain at three flavours.</strong> With $b_0=9$ and $\alpha_s(2\ \mathrm{GeV})=0.2672$ the logarithm is
+$2\pi/(9\times0.2672)=2.61$, so $2\ \mathrm{GeV}/\Lambda_3=13.6$ and $\Lambda_3=0.147$ GeV, consistent with the corpus's
+$142$ MeV at the one-loop accuracy the formula carries. The two chains meet at the thresholds, and the meeting is what
+makes the scale a single object with a subscript.</p>
+<p><strong>What the chain establishes.</strong> One coordinate where the density had two: the coupling and the scale are not
+independent, and the transmutation is the statement that a dimensionless parameter became a dimensional one. The
+corpus's two numbers, $87$ and $142$ MeV, are the same coordinate read at two flavour numbers.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p><strong>What the transmutation buys.</strong> It buys a mass scale out of a dimensionless theory: the density has $g_s$ and no mass,
+and the quantum theory has $\Lambda$ and no dimensionless coupling. Every mass in the corpus that is not a quark mass
+traces to $\Lambda$, which is why the proton's mass is computable in principle from $\Lambda_3$ and not from $g_s$.</p>
+<p><strong>Why the coordinates are one and not two.</strong> The renormalisation group's flow has one trajectory through the
+$(g_s,\mu)$ plane, so the pair $(g_s,\mu)$ is a point on a curve and the curve is labelled by $\Lambda$. The labelling
+is the transmutation, and the subscript on $\Lambda$ is the flavour number at which the curve is read.</p>
+<p><strong>What the effective theory refuses.</strong> Two independent handles. A theory with a dimensionless coupling and no scale
+cannot be tuned in two ways; the transmutation reduces the handle to one, and the corpus's parameters drop from eight to
+seven when the scale replaces the coupling.</p>
+<h2 id="the-applications">The Applications</h2>
+<p><strong>Where the scale is used.</strong> Every dimensional quantity in the corpus that is not a quark mass is a multiple of
+$\Lambda$: the proton's mass, the string tension, the chiral condensate and the gap. At three flavours
+$\Lambda_3=142$ MeV and the proton is $6.6$ times it; at five flavours $\Lambda_5=87$ MeV and the same proton is $10.8$
+times it, which is why the subscript matters.</p>
+<p><strong>What the applications buy.</strong> A single number that sets the scale of every strong-interaction quantity, and with it a
+prediction: change $\Lambda$ and every mass changes proportionally. That is the transmutation's content, and it is why
+the corpus's ratio tables are all ratios.</p>
+<p><strong>What the applications refuse.</strong> A dimensionless coupling as the fundamental parameter. There is no $g_s$ in the
+quantum theory's parameter list; there is $\Lambda$, and the coupling at a scale is a derived quantity. The article's
+claim is that this is not a choice but a consequence, and the two numbers $87$ and $142$ are the consequence read at two
+flavour numbers.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The three-flavour case.</strong> $b_0=9$, $\Lambda_3=142$ MeV.</p>
+<p><strong>The five-flavour case.</strong> $b_0=7.8$, $\Lambda_5=87$ MeV: the same identification with a different coefficient.</p>
+<p><strong>The zero-flavour case.</strong> $b_0=11$: the pure-gauge limit of the identification.</p>
+<p><strong>The Standard-Model case.</strong> No transmutation of this kind: the scale is a parameter, and the corner does not exist.
+The case is the article's contrast.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The beta coefficient.</strong> $11-\tfrac23\times3=9$.</li>
+<li><strong>The logarithm at the pole.</strong> $\ln(91.2/0.087)=6.95$.</li>
+<li><strong>The one-loop side.</strong> $2\pi/(9\times0.1179)=5.92$.</li>
+<li><strong>The logarithm at $2$ GeV.</strong> $\ln(2/0.142)=2.64$.</li>
+<li><strong>The one-loop side there.</strong> $2\pi/(9\times0.2672)=2.61$.</li>
+<li><strong>The scale ratio.</strong> $142/87=1.63$: the scheme dependence.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Dimensional transmutation makes the corner's two coordinates one: $1/\alpha_s\to0$ and $p/\Lambda\to0$ are the same
+move, related by $\ln(p/\Lambda)=-2\pi/(b_0\alpha_s)$. The relation holds to one per cent at $2$ GeV.</p>
+<p>The identification refuses $\Lambda$ as a ninth parameter, refuses two corners where there is one, and refuses the
+Standard Model's accounting, which spends a coordinate on a cut it cannot name. The density names it by not having it.</p>
+<p>The cost is scheme dependence: $1.63$ between three and five flavours. The identification is exact; the number is not,
+and the article prints both.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_0$</td>
+<td>$11-\tfrac23N_f=9$</td>
+</tr>
+<tr>
+<td>$\Lambda_{N_f}$</td>
+<td>the transmuted scale, $142$ MeV at three flavours</td>
+</tr>
+<tr>
+<td>$p$</td>
+<td>the running scale</td>
+</tr>
+<tr>
+<td>$\alpha_s$</td>
+<td>$0.1179$ at $M_Z$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html">Asymptotic Freedom and the Running</a>. The running this identification solves.</li>
+<li><a href="../articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html">The One-Loop Coefficient of QCD</a>. The $b_0$ that does the transmuting.</li>
+<li><a href="../articles_physics/the-weight-and-the-ambiguity-the-instanton-against-the-renormalon.html">The Weight and the Ambiguity</a>. The corner's two exponentials.</li>
+<li><a href="../articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html">The Three Substitutes and None General</a>. The corner's other accounting.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 6's origin slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

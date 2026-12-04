@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Photon Gas at Dimension Eight: $\alpha^2(T/m_e)^4$ and the Casimir Coefficient — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The dimension-8 four-photon operator corrects the Stefan–Boltzmann energy density by relative and the Casimir pressure by relative. At the first…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-photon-gas-at-dimension-eight-math0-and-the-casimir-coefficient"><strong>The Photon Gas at Dimension Eight: $\alpha^2(T/m_e)^4$ and the Casimir Coefficient</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The dimension-8 four-photon operator corrects the Stefan–Boltzmann energy density by $\alpha^{2}(T/m_e)^{4}$ relative and the Casimir pressure by $\alpha^{2}/(m_ed)^{4}$ relative. At $T=m_e$ the first is $5.3\times10^{-5}$; at $T=300$ K it is $3.5\times10^{-34}$; at $d=1\ \mu$m the second is $1.8\times10^{-27}$. The same operator, two consequences, and neither visible at laboratory scales.</p>
+<p>$$
+\boxed{\;
+\frac{\delta\rho}{\rho_{\mathrm{SB}}}\sim-\alpha^{2}\Bigl(\frac{T}{m_e}\Bigr)^{4},
+\qquad
+\frac{\delta P_{\mathrm C}}{P_{\mathrm C}}\sim-\alpha^{2}\frac{1}{(m_ed)^{4}},
+\qquad
+\alpha^{2}=5.3\times10^{-5}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-scaling-is-the-dimensions">1. The scaling is the dimension's</h3>
+<p>$c_1(F^{2})^{2}$ is four field strengths, so $(F^{2})^{2}\sim T^{8}$ and the correction is
+$c_1T^{8}=\rho_{\mathrm{SB}}\times\alpha^{2}(T/m_e)^{4}$. No loop is needed for the scaling: the operator's dimension fixes it, and the coupling supplies $\alpha^{2}$.</p>
+<h3 id="2-the-numbers">2. The numbers</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>ratio</th>
+<th>correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gas, $T=m_e$</td>
+<td>$1$</td>
+<td>$5.3\times10^{-5}$</td>
+</tr>
+<tr>
+<td>gas, $T=300$ K</td>
+<td>$5.06\times10^{-8}$</td>
+<td>$3.5\times10^{-34}$</td>
+</tr>
+<tr>
+<td>Casimir, $d=1\ \mu$m</td>
+<td>$m_ed=4.1\times10^{5}$</td>
+<td>$1.8\times10^{-27}$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="3-the-same-operators-boundary">3. The same operator's boundary</h3>
+<p>The Casimir pressure is $\pi^{2}/(240d^{4})$, and the operator adds $\alpha^{2}/(m_e^{4}d^{8})=\alpha^{2}P_{\mathrm C}/(m_ed)^{4}$. "The Casimir coefficient" is the pure number multiplying that ratio, a property of the plate geometry and the operator's tensor structure; the article states that it exists and that its size is the correction's, and does not compute it.</p>
+<h3 id="4-the-regime">4. The regime</h3>
+<p>The expansion needs $T\ll m_e$: above the electron's mass the pairs are in the gas and the effective theory is the full theory again. At $T=m_e$ the expansion's parameter is one and only the first term is meaningful.</p>
+<h3 id="5-the-thermodynamics">5. The thermodynamics</h3>
+<p>The operator gives one correction to pressure, entropy and specific heat, all suppressed by $\alpha^{2}(T/m_e)^{4}$, because they all come from one Lagrangian. The equation of state's $p/\rho$ deviates from $1/3$ by the same amount, and the deviation is thermodynamically consistent only because the term is in the Lagrangian and not added to the pressure alone.</p>
+<h3 id="6-the-lesson">6. The lesson</h3>
+<p>The dimension-8 operator's visibility is a statement about the scale ratio, not about the coupling: at $T=m_e$ it is a hundred-thousandth, at room temperature $10^{-34}$, and at a micrometre $10^{-27}$. The corner's smallest operators are its most scale-sensitive.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not compute the thermal average's pure number.</li>
+<li>It does not compute the Casimir coefficient.</li>
+<li>It does not claim either correction is measurable.</li>
+<li>It does not extend the expansion to $T\gtrsim m_e$.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The dimension-8 four-photon operator corrects the photon gas by $\alpha^{2}(T/m_e)^{4}$ and the Casimir pressure by $\alpha^{2}/(m_ed)^{4}$.</li>
+<li>The scaling follows from the operator's dimension; the coupling supplies $\alpha^{2}$.</li>
+<li>At $T=m_e$ the gas correction is $5.3\times10^{-5}$; at $300$ K it is $3.5\times10^{-34}$.</li>
+<li>At a micrometre the Casimir correction is $1.8\times10^{-27}$.</li>
+<li>The same operator explains both, and both are invisible at laboratory scales.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One dimension-8 operator gives the photon gas $\alpha^{2}(T/m_e)^{4}$ and the Casimir pressure $\alpha^{2}/(m_ed)^{4}$, both fourth order in a scale ratio and both negligible except where that ratio is one.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the effective theory's discussion, the thermodynamics section, the regulator section, the five applications, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the scaling's origin; the numbers' table; the Casimir coefficient's status; the regime; the thermodynamics' unity; the scale-sensitivity lesson.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

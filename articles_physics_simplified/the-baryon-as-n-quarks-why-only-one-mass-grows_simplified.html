@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Baryon as $N$ Quarks: Why Only One Mass Grows — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In corner 5 the baryon is the epsilon tensor saturated by quarks, so its constituent count grows with and its mass does too: GeV per quark at. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-baryon-as-math0-quarks-why-only-one-mass-grows"><strong>The Baryon as $N$ Quarks: Why Only One Mass Grows</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-baryon-as-n-quarks-why-only-one-mass-grows.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In corner 5 the baryon is the epsilon tensor $\epsilon^{i_1\cdots i_N}$ saturated by $N$ quarks, so its constituent count grows with $N$ and its mass does too: $0.313$ GeV per quark at $N=3$. The meson's count does not grow, so its mass does not: $0.776$ GeV at any $N$. The baryon's radius grows as $N^{1/3}$, keeping the density constant.</p>
+<p>$$
+\boxed{\;M_{\text{baryon}}\propto N,\qquad M_{\text{meson}}\propto N^0;\qquad
+\frac{M_B}{N}=0.313\ \mathrm{GeV};\qquad R_B\propto N^{1/3}\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>5, the planar corner</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$1/N\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the epsilon tensor saturated by $N$ quark fields</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$0.313$ GeV per quark; $N^1$, $N^0$, $N^{1/3}$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>a growing meson mass, a growing density, the baryon as a heavy meson</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-representation">1. The representation</h3>
+<p>A colour singlet from $N$ fundamentals needs the epsilon tensor with $N$ indices. The baryon has $N$ constituents and no fewer: the constraint is the representation's.</p>
+<h3 id="2-why-the-mass-grows">2. Why the mass grows</h3>
+<p>Each constituent contributes of order the QCD scale and binding does not cancel the growth, so the mass is extensive in $N$.</p>
+<h3 id="3-why-the-mesons-does-not">3. Why the meson's does not</h3>
+<p>Two constituents at any $N$: the mass is $N$-independent. The difference between sectors is the constituent count.</p>
+<h3 id="4-the-radius">4. The radius</h3>
+<p>Balance of kinetic and confining energy gives a volume proportional to $N$, so $R\propto N^{1/3}$ and the density is constant.</p>
+<h3 id="5-the-numbers">5. The numbers</h3>
+<p>$0.94/3=0.313$ GeV per quark; five colours give $1.57$ GeV; the $\rho$ stays at $0.776$ GeV; the radius is $0.84$ fm at $N=3$.</p>
+<h3 id="6-the-three-scalings">6. The three scalings</h3>
+<p>$N^1$ for the baryon's mass, $N^0$ for the meson's, $N^{1/3}$ for the radius. They are the sector's signature.</p>
+<h3 id="7-what-the-fields-admit">7. What the fields admit</h3>
+<p>Operators with $N$ quark fields and saturated epsilon indices. Fewer fields is a meson's operator, and the two operator lists do not mix at leading order.</p>
+<h3 id="8-what-the-corner-refuses">8. What the corner refuses</h3>
+<p>A growing meson mass, a growing baryon density, and the identification of the baryon with a heavy meson.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The baryon is the epsilon tensor saturated by $N$ quarks.</li>
+<li>Its mass therefore grows as $N$, at $0.313$ GeV per quark at $N=3$.</li>
+<li>The meson's mass does not grow: $0.776$ GeV at any $N$.</li>
+<li>The radius grows as $N^{1/3}$, so the density is constant.</li>
+<li>The corner refuses a growing meson mass, a growing density, and the heavy-meson reading.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Only the baryon's mass grows with $N$, because only the baryon's constituent count grows – the epsilon tensor has $N$ indices – while its radius grows as $N^{1/3}$ to keep the density constant.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The representation-theoretic discussion, the solutions' detail, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the representation's constraint; the growth of one mass and not the other; the radius and density; the three scalings; and the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

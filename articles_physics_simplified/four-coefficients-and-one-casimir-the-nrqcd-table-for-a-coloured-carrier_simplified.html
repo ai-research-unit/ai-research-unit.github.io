@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 2, coordinate, replaces the Dirac field with a two-component coloured spinor and deletes every operator that needs a separate antiquark…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier"><strong>Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier</strong></h1>
+<p>----&gt; <a href="../articles_physics/four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 2, coordinate $v/c\to0$, replaces the Dirac field with a two-component coloured spinor and deletes every operator that needs a separate antiquark field. What remains at order $1/m^2$ is four operators – magnetic moment $c_F$, Darwin $c_D$, and two annihilation coefficients $f_1,f_2$ – all carrying one Casimir $C_F=\tfrac43$, each coefficient being $1$ plus a correction of order $\alpha_s/\pi$. The table is closed here and open above, where $d^{abc}$ enters.</p>
+<p>$$
+\boxed{\;\mathcal L_{\mathrm{NR}}=\psi^\dagger\Big(iD_0+\frac{\vec D^{\,2}}{2m}\Big)\psi
++\frac{c_F}{2m}\psi^\dagger\vec\sigma\cdot g_s\vec B\,\psi
++\frac{c_D}{8m^2}\psi^\dagger g_s\vec\nabla\cdot\vec E\,\psi
++\frac{f_1}{m^2}(\psi^\dagger\psi)^2+\frac{f_2}{m^2}(\psi^\dagger\vec\sigma\psi)^2\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>2, the non-relativistic limit</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$v/c\to0$</td>
+</tr>
+<tr>
+<td>term deleted</td>
+<td>the lower spinor components and every antiquark operator</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>four coefficients, one Casimir $C_F=\tfrac43$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>a fifth operator, four numbers from one, a coloured asymptotic state</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-field">1. The field</h3>
+<p>Two spin states times three colours: six components against the Dirac field's four. The reduction is the corner's content, so no operator may contain an independent antiparticle field.</p>
+<h3 id="2-the-admissible-bilinears">2. The admissible bilinears</h3>
+<p>Colour singlets built from $\psi^\dagger$, $\psi$ and the field strengths with the right rotation properties. The list at dimension six is short and closed.</p>
+<h3 id="3-why-the-octet-bilinear-is-absent">3. Why the octet bilinear is absent</h3>
+<p>$\psi^\dagger T^a\psi$ is not gauge invariant, so the table has singlet bilinears only. The carrier's colour appears through the Casimir in the coefficients and through the matching's potential.</p>
+<h3 id="4-the-countings-reason">4. The counting's reason</h3>
+<p>Four invariant contractions: $\vec\sigma\cdot\vec B$, $\vec\nabla\cdot\vec E$, $(\psi^\dagger\psi)^2$, $(\psi^\dagger\vec\sigma\psi)^2$. There is no fifth, and the absence is a joint statement about the rotation and gauge groups.</p>
+<h3 id="5-one-casimir-four-coefficients">5. One Casimir, four coefficients</h3>
+<p>Each operator carries $C_F=\tfrac43$; their sizes are separate. $c_F=c_D=1$ at tree level with a loop correction of order $\alpha_s/\pi=3.75\times10^{-2}$; $f_1,f_2$ start at $\alpha_s^2=7.1\times10^{-2}$.</p>
+<h3 id="6-the-matching">6. The matching</h3>
+<p>The coefficients are fixed by matching to the density at a scale of order $m$, and the matching is a loop calculation. That is how the corner-1 price is paid inside a corner-2 calculation.</p>
+<h3 id="7-why-four-and-not-one">7. Why four and not one</h3>
+<p>Each measures something different: spin, the charge density at the origin, and two annihilation channels. One number cannot supply four measurements.</p>
+<h3 id="8-the-truncations-cost-and-its-character">8. The truncation's cost and its character</h3>
+<p>Dropping $1/m^3$ costs $v^3$: $0.125$ in charm, $0.032$ in bottom. And the first $1/m^3$ term carries $d^{abc}$, so the truncation's error is also where the colour content stops being one Casimir.</p>
+<h3 id="9-the-corrections-are-two-sizes-not-one">9. The corrections are two sizes, not one</h3>
+<p>$c_F$ and $c_D$ are corrected by $C_F\alpha_s/\pi=0.050$; $f_1$ and $f_2$ also carry $C_A\alpha_s/\pi=0.113$, because a
+gluon is exchanged between the annihilating pair. The table's four entries therefore come with two error sizes, and the
+difference is the colour structure.</p>
+<h3 id="10-the-matching-is-a-subtraction">10. The matching is a subtraction</h3>
+<p>Each coefficient is fixed by matching a full amplitude onto the effective one at $\mu=m$, and the effective theory's own
+loops are subtracted. The finite part is scheme-dependent, so each entry is a number in $\overline{\mathrm{MS}}$ at
+$\mu=m$ and not a scheme-free constant.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corner's field is a two-component coloured spinor, so the table contains no antiquark operator.</li>
+<li>At order $1/m^2$ there are four operators and no fifth.</li>
+<li>All four carry $C_F=\tfrac43$ at leading order, and their sizes are separate inputs.</li>
+<li>$c_F$ and $c_D$ are $1$ plus a loop weight; $f_1$ and $f_2$ start at $\alpha_s^2$.</li>
+<li>The truncation costs $v^3$ and admits $d^{abc}$, which ends the one-Casimir era.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The non-relativistic table for a coloured carrier has four $1/m^2$ operators sharing one Casimir $C_F=\tfrac43$, with separate coefficients, and it is closed at that order and open above it.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full operator construction, the matching's details, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the field; the admissible terms; the absent octet bilinear; the four-operator count and its reason; the one-Casimir structure; the matching; and the truncation's cost.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

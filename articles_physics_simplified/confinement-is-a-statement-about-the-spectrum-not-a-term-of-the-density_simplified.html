@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Confinement Is a Statement About the Spectrum, Not a Term of the Density — Biquaternion Universe</title>
+  <meta name="description" content="Claim. No term can be added to the density that would confine. Every admissible term is a gauge-invariant local singlet, and a linear potential is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="confinement-is-a-statement-about-the-spectrum-not-a-term-of-the-density"><strong>Confinement Is a Statement About the Spectrum, Not a Term of the Density</strong></h1>
+<p>----&gt; <a href="../articles_physics/confinement-is-a-statement-about-the-spectrum-not-a-term-of-the-density.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> No term can be added to the density that would confine. Every admissible term is a gauge-invariant local singlet, and a linear potential is a long-distance property of the solution set; a local term that produced it would ruin the short-distance physics the eight-parameter density already fits. So confinement's content is which states exist and how their energies grow: $\sqrt\sigma=420$ MeV and $0.94$ GeV, both inputs.</p>
+<p>$$
+\boxed{\;\text{no gauge-invariant }\Delta\mathcal L\ \text{confines};\qquad
+\sqrt\sigma=420\ \mathrm{MeV},\quad M_{\text{lightest}}=0.94\ \mathrm{GeV}\ (\text{inputs})\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>6, the strong-coupling corner, at its axioms</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$1/\alpha_s\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the gauge invariance of $-\tfrac14G^2$ and $D_\mu$</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>none for a term; $420$ MeV and $0.94$ GeV as inputs</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>a confining term, a linear potential in $\mathcal L$, derivation from the expansion</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-terms-may-be">1. What the terms may be</h3>
+<p>Gauge singlets built from $G_{\mu\nu}$, $q$, $\bar q$, $D_\mu$. A confining term would need to know the separation of two static sources, and no local singlet does.</p>
+<h3 id="2-why-a-local-term-cannot-encode-it">2. Why a local term cannot encode it</h3>
+<p>A linear potential is a long-distance property; a term that produced it locally would also change the short-distance physics, which is measured and matches.</p>
+<h3 id="3-where-confinement-lives">3. Where confinement lives</h3>
+<p>In the solution set: which states appear and what their energies are. That is a property of the solutions, not of the integrand.</p>
+<h3 id="4-the-axioms-contribution">4. The axioms' contribution</h3>
+<p>The promotion makes gauge invariance exact, so the constraint on terms is exact: no singlet does the job, and a non-singlet is forbidden.</p>
+<h3 id="5-the-numbers">5. The numbers</h3>
+<p>$\sqrt\sigma=420$ MeV, $\sigma=0.176\ \mathrm{GeV}^2$; $M_{\text{lightest}}=0.94$ GeV; their ratio $940/420=2.24$.</p>
+<h3 id="6-the-corners-contrast">6. The corner's contrast</h3>
+<p>$1/\alpha_s=8.48$ is a coordinate, not a spectrum's number. The corner has no spectral output of its own.</p>
+<h3 id="7-the-deconfined-test-case">7. The deconfined test case</h3>
+<p>The spectrum loses its gap and the density does not change: the sharpest evidence that confinement is not a term.</p>
+<h3 id="8-what-the-corner-refuses">8. What the corner refuses</h3>
+<p>A confining term, a linear potential in $\mathcal L$, and confinement derived from the corner's expansion.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>No gauge-invariant local term can confine.</li>
+<li>A linear potential is a long-distance property of the solution set.</li>
+<li>Confinement's numbers are $\sqrt\sigma=420$ MeV and $0.94$ GeV, both inputs.</li>
+<li>The deconfined phase changes the spectrum and not the density.</li>
+<li>The corner refuses the term, the potential and the derivation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Confinement cannot be a term of the density – gauge invariance forbids a local singlet that knows about separation – so it is a statement about the spectrum, whose numbers $420$ MeV and $0.94$ GeV are inputs.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The axiom discussion in full, the solutions' detail, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the constraint on terms; why locality excludes confinement; where the statement lives; the numbers; and the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

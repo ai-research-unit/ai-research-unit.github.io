@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Rayleigh–Jeans Failure: Equipartition, Unbounded Modes and the Photon Gas the Corner Cannot Have — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Equipartition gives every Maxwell mode, the mode density is unbounded, and the energy density is infinite at every positive temperature. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-rayleighjeans-failure-equipartition-unbounded-modes-and-the-photon-gas-the-corner-cannot-have"><strong>The Rayleigh–Jeans Failure: Equipartition, Unbounded Modes and the Photon Gas the Corner Cannot Have</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-rayleigh-jeans-failure-equipartition-unbounded-modes-and-the-photon-gas-the-corner-cannot-have.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Equipartition gives every Maxwell mode $kT$, the mode density $8\pi\nu^{2}/c^{3}$ is unbounded, and the energy density is infinite at every positive temperature. The corner's radiation thermodynamics fails by a mechanism, not by a correction, and the mechanism locates $h$ in the count of accessible states of a mode.</p>
+<p>$$
+\boxed{\;
+u(\nu)\,\mathrm d\nu=\frac{8\pi\nu^{2}}{c^{3}}\,kT\,\mathrm d\nu,
+\qquad
+u=\int_{0}^{\infty}\frac{8\pi\nu^{2}kT}{c^{3}}\,\mathrm d\nu=\infty
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-both-factors-are-theorems-of-the-corner">1. Both factors are theorems of the corner</h3>
+<p>The mode density $8\pi\nu^{2}/c^{3}$ is a theorem of the Maxwell equation — two polarisations per wave vector, a sphere in wave-number space. Equipartition is a theorem of classical statistical mechanics: a harmonic oscillator at temperature $T$ has mean energy $kT$, independent of frequency. The corner has no third ingredient to alter either, so the product is its own answer and not an approximation a better calculation would improve.</p>
+<h3 id="2-the-divergence-is-cubic">2. The divergence is cubic</h3>
+<p>$\int_{0}^{\infty}\nu^{2}\,\mathrm d\nu$ diverges as $\nu^{3}$, the worst ultraviolet divergence a local field theory can produce in a thermodynamic quantity. The energy density, heat capacity and pressure are infinite and the free energy is minus infinity. The failure is not soft and not logarithmic.</p>
+<h3 id="3-a-cutoff-for-scale">3. A cutoff, for scale</h3>
+<p>Cutting at $\nu_{\max}=c/a$ with $a=10^{-10}$ m gives $\nu_{\max}=3\times10^{18}$ Hz and</p>
+<p>$$
+u=\frac{8\pi kT}{3c^{3}}\nu_{\max}^{3}
+=\frac{25.13\times4.14\times10^{-21}\times2.7\times10^{55}}{3\times2.694\times10^{25}}
+=3.5\times10^{10}\ \mathrm{J\,m^{-3}}
+$$</p>
+<p>at $300$ K. The measured $aT^{4}=7.57\times10^{-16}\times8.1\times10^{9}=6.1\times10^{-6}\ \mathrm{J\,m^{-3}}$ is smaller by $5.7\times10^{15}$. The cutoff dependence — the answer moves with its cube — is the proof that the classical theory has no prediction here.</p>
+<h3 id="4-what-survives">4. What survives</h3>
+<p>$p=u/3$ survives, because it is a statement about the stress tensor and is independent of the occupation. The corner therefore has a radiation fluid with the right equation of state and an infinite normalisation: right stress, wrong energy. No peak, no displacement law, no Stefan–Boltzmann coefficient.</p>
+<h3 id="5-where-math17-sits">5. Where $h$ sits</h3>
+<p>The mode's action is $E/\nu$, and a classical oscillator can carry any action down to zero. The quantised mode's action is an integer multiple of $h$, so its states are spaced by $h\nu$ and a mode with $h\nu\gg kT$ has no accessible excited state. The density of modes is untouched; what changes is the count of <em>accessible</em> states per mode. The number of accessible modes is of order $(kT/h)^{3}$ per unit volume, with the crossover at $\nu=kT/h=6.25\times10^{12}$ Hz at $300$ K. That is the precise sense of the corpus's phrasing: $h$ sits in the mode count, not in the dynamics.</p>
+<h3 id="6-the-deformation">6. The deformation</h3>
+<p>Restoring $h/2\pi$ replaces $kT$ by $h\nu/(e^{h\nu/kT}-1)$, whose small-argument limit is $kT$ and whose large-argument limit is the Wien tail. The corner takes the first limit at every frequency; the tail is what it can never reach. The failure is not of the Maxwell field, which is a good classical field, but of the pair (classical field, classical statistics): either member can be kept, and the corner keeps both.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not derive the Planck spectrum or Stefan–Boltzmann; those belong to the quantised thermodynamics.</li>
+<li>It does not claim the classical field is wrong: its mode density and its $p=u/3$ are correct.</li>
+<li>It does not claim the lattice-cutoff number is a prediction; the cutoff dependence shows it is not.</li>
+<li>It does not add a small correction to the Rayleigh–Jeans law; the law is infinite.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Every Maxwell mode gets $kT$ by equipartition, and the mode density grows as $\nu^{2}$.</li>
+<li>The product integrates to infinity at every positive temperature, cubically.</li>
+<li>A lattice cutoff gives $3.5\times10^{10}\ \mathrm{J\,m^{-3}}$ at $300$ K against a measured $6.1\times10^{-6}$, and the cutoff dependence shows the answer is an artefact.</li>
+<li>The equation of state $p=u/3$ survives because it does not depend on the occupation; the normalisation does not.</li>
+<li>$h$ sits in the accessible-state count of a mode, whose crossover frequency is $kT/h$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The classical corner's photon gas has the right equation of state and an infinite energy density, because a classical mode can be excited by an arbitrarily small action and there are infinitely many of them.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the fluid limit's stress tensor, the informational-sector reading of the mode's action, the Casimir-difference neighbour, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two theorems and their product; the cubic divergence; the two numbers at $300$ K and their ratio; the surviving equation of state; the accessible-state reading of $h$ and the crossover frequency; the deformation to the Planck occupation.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

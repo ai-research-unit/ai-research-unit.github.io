@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Deleted $F^4$ Tower: Euler–Heisenberg as the Only Piece the Classical Limit Removes — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Density and the Action from the Force slot of the classical corner, and its question is which term of the density the corner…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-deleted-math0-tower-eulerheisenberg-as-the-only-piece-the-classical-limit-removes"><strong>The Deleted $F^4$ Tower: Euler–Heisenberg as the Only Piece the Classical Limit Removes</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Density and the Action from the Force</em> slot of the classical corner, and its question
+is which term of the density the corner actually deletes. The corner deletes no term of the fixed density — every
+term survives — but the effective density built from it acquires a tower of loop-induced operators, and the tower
+is what $h/2\pi\to0$ removes. The article names the tower's leading rung, computes its size against the Maxwell
+term, and shows that it is the corner's only deletion.</p>
+<p><strong>The claim.</strong> The sole deletion of $h/2\pi\to0$ is the loop-induced $F^{4}$ tower, whose leading term is the
+Euler–Heisenberg Lagrangian with coefficient $2\alpha^{2}/45m_e^{4}$. The tower is loop-suppressed, of order
+$\alpha^{2}$ relative to the Maxwell term times the field ratio, and at one tesla the leading rung is smaller than
+the Maxwell term by more than twenty orders of magnitude, so the corner is exact for every field a laboratory has
+made.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{EH}}=\frac{2\alpha^{2}}{45m_e^{4}}
+\Bigl[\bigl(E^{2}-B^{2}\bigr)^{2}+7\bigl(\mathbf E\cdot\mathbf B\bigr)^{2}\Bigr],
+\qquad
+\frac{\mathcal L_{\mathrm{EH}}}{\tfrac12(E^{2}-B^{2})}
+=\frac{4\alpha^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2}
+=2.4\times10^{-25}\ \text{at }1\ \mathrm T
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the derivation of the Euler–Heisenberg coefficient, which the effective
+theory article carries; it is not the birefringence or the light-by-light cross section, which are that article's
+applications; and it is not corner 5's derivative cut, which deletes the <em>same operator</em> for a different reason.
+It is the accounting of what the loop coordinate deletes, and of nothing else.</p>
+<p><strong>Standing.</strong> The field strength is $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$, the invariants are
+$S=-\tfrac14F_{\mu\nu}F_{\mu\nu}=\tfrac12(E^{2}-B^{2})$ and $P=-\tfrac14F_{\mu\nu}\tilde F_{\mu\nu}=\mathbf E\cdot\mathbf B$,
+and the critical field is $B_{\mathrm c}=m_e^{2}/e=4.4\times10^{9}$ T with $E_{\mathrm c}=cB_{\mathrm c}$.
+The coefficient is quoted for one charged species of unit charge; $n_f$ species multiply it by $n_fQ_f^{2}$.</p>
+<h2 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h2>
+<p>The fixed density is Maxwell plus Dirac, and it is renormalisable and dimension four. An operator of dimension
+eight cannot appear in it, and none does. The $F^{4}$ term appears only when the fermion is integrated out of the
+path integral, and its coefficient is then fixed by the one-loop fermion determinant.</p>
+<p><strong>The one-loop origin.</strong> The fermion determinant in a background field,
+$\ln\det(i\gamma_\mu D_\mu-m)$, expands in powers of the field strength. The second variation gives the
+polarisation, a dimension-four term that is absorbed by $Z_3$; the fourth variation gives a dimension-eight term
+that is not absorbed by any counterterm of the density, because there is no dimension-eight counterterm to absorb
+it. The finite remainder is the Euler–Heisenberg Lagrangian.</p>
+<p><strong>The coefficient.</strong> For a constant field and one unit-charge species,</p>
+<p>$$
+\mathcal L_{\mathrm{EH}}
+=\frac{2\alpha^{2}}{45m_e^{4}}\Bigl[\bigl(E^{2}-B^{2}\bigr)^{2}
++7\bigl(\mathbf E\cdot\mathbf B\bigr)^{2}\Bigr]
+=\frac{8\alpha^{2}}{45m_e^{4}}S^{2}+\frac{14\alpha^{2}}{45m_e^{4}}P^{2},
+$$</p>
+<p>so the two invariants enter with coefficients in the ratio $4:7$. The $7$ is the one-loop trace's: it counts the
+spin states that couple to $P$ differently from those that couple to $S$. The whole structure is local, because
+the electron is heavy compared with the field's variation.</p>
+<p><strong>Why it is the only piece.</strong> Every other operator generated by the determinant and not absorbed by a
+dimension-four counterterm carries at least four field strengths or two derivatives more than the Maxwell term,
+and every one of them carries a factor $\alpha$ per loop. Sending $h/2\pi\to0$ sends every such factor to zero,
+so the corner deletes the tower as a whole. There is no other loop-induced structure in the density, because the
+density has no other interaction.</p>
+<h2 id="the-size-at-a-laboratory-field">The Size at a Laboratory Field</h2>
+<p>The ratio of the leading rung to the Maxwell term is a pure number once the field is quoted against the critical
+field. For a pure magnetic field, $S=B^{2}/2$ and</p>
+<p>$$
+\frac{\mathcal L_{\mathrm{EH}}}{S}
+=\frac{8\alpha^{2}}{45m_e^{4}}\cdot\frac{B^{2}}{2}
+=\frac{4\alpha^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2}.
+$$</p>
+<p><strong>The arithmetic at one tesla.</strong> $B/B_{\mathrm c}=1/4.4\times10^{9}=2.27\times10^{-10}$, so
+$(B/B_{\mathrm c})^{2}=5.16\times10^{-20}$ and the ratio is</p>
+<p>$$
+\frac{4\times5.3\times10^{-5}}{45}\times5.16\times10^{-20}
+=4.7\times10^{-6}\times5.16\times10^{-20}
+=2.4\times10^{-25}.
+$$</p>
+<p>The corner's deletion at one tesla is therefore one part in $4\times10^{24}$ of the term it corrects. The
+strongest laboratory field, some $10^{2}$ T, improves the ratio by $10^{4}$ and leaves it at $2.4\times10^{-21}$.
+The magnetar field, $10^{11}$ T, is the first astrophysical field within a factor $10^{3}$ of $B_{\mathrm c}$, and
+there the ratio is $2.4\times10^{-7}$.</p>
+<p><strong>The fourth-power reading.</strong> The plan for this corner quotes the deleted piece as $\alpha^{2}(F/F_{\mathrm
+c})^{4}$. Read as the ratio of a dimension-twelve operator to the Maxwell term, that is the next rung of the
+same tower: with $B/B_{\mathrm c}=2.27\times10^{-10}$ the fourth power is $2.66\times10^{-39}$ and the ratio is
+$\alpha^{2}(B/B_{\mathrm c})^{4}=1.4\times10^{-43}$ . Both readings agree on the statement that matters — the
+deleted piece is unobservably small at laboratory fields — and they differ by eighteen orders, which is the
+distance between two rungs of a tower whose expansion parameter is $5\times10^{-20}$ . The rounded $10^{-48}$
+that the plan carries is not reproduced by either reading with the corpus's own $B_{\mathrm c}$ ; the computed
+pair is $2.4\times10^{-25}$ and $1.4\times10^{-43}$ , and the article quotes the computed pair.</p>
+<p><strong>What the number buys.</strong> The corner's Maxwell equation is exact to twenty-four digits at one tesla. That is a
+stronger statement than "the corrections are small": it says the classical corner has no observable content beyond
+Maxwell in any laboratory, so every measurement that tests the corner is a test of the free Maxwell theory plus
+the tree current, and the loop's absence is invisible.</p>
+<h2 id="the-tower-and-its-two-small-parameters">The Tower and Its Two Small Parameters</h2>
+<p>The same operator is deleted by two different corners for two different reasons, and separating them is the
+article's structural point.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>coordinate</th>
+<th>what suppresses $F^{4}$</th>
+<th>the ratio at $B\sim m_e^{2}/e$</th>
+<th>the ratio at $B\sim1$ T</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1, classical</td>
+<td>$h/2\pi\to0$</td>
+<td>$\alpha^{2}$</td>
+<td>$10^{-5}$</td>
+<td>$2.4\times10^{-25}$</td>
+</tr>
+<tr>
+<td>5, low energy</td>
+<td>$p/\Lambda\to0$</td>
+<td>$(p/m_e)^{4}$</td>
+<td>$1$ at $p\sim m_e$</td>
+<td>$5\times10^{-20}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The classical corner removes the operator by removing its coefficient; the low-energy corner keeps the operator
+and truncates the tower at dimension four, so the operator is absent from the truncated list but present in the
+matching at the cut. At a laboratory field and an atomic momentum the first suppression is $10^{-5}$ and the second
+is $(p/m_e)^{4}\sim(Z\alpha)^{4}=2.8\times10^{-9}$; the second is larger, so the low-energy corner's deletion of
+$F^{4}$ bites first. The two corners therefore do not delete the same piece to the same accuracy, and an article
+that quoted "the $F^{4}$ term is negligible" without saying which small parameter it meant would be quoting the
+smaller of two different numbers.</p>
+<p><strong>The tower's shape.</strong> The rungs are $F^{4}$ at dimension eight with coefficient $\alpha^{2}/m^{4}$, $F^{6}$ at
+dimension twelve with $\alpha^{3}/m^{8}$, and so on, with derivatives interspersed. Each rung carries one more
+power of $\alpha$ and two more powers of $1/m$ than the one below, so the tower is an expansion in
+$\alpha B^{2}/m^{4}$, whose smallness at laboratory fields is the smallness of $(B/B_{\mathrm c})^{2}$ times
+$\alpha$.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The dimension-eight term is finite. The fermion determinant's fourth variation has no divergence in four
+dimensions, because the only available counterterm would be dimension eight and the density does not have one.
+The tower is therefore the rare object in this category whose coefficient is not subtracted against anything: it
+is a prediction of the one-loop determinant with no scheme dependence at leading order.</p>
+<p><strong>The one scheme dependence.</strong> The coefficient depends on the renormalised charge, and the charge is defined at
+some scale. At the electron mass the coefficient is the quoted $2\alpha^{2}/45m_e^{4}$; at another scale the
+$\alpha$ in it runs, and the difference is the two-loop piece. The leading coefficient is therefore
+scheme-independent in the same sense as the one-loop beta function: the $\alpha$ that enters is the charge at the
+matching scale, and the scale dependence is one order higher.</p>
+<p><strong>What the corner does with the finiteness.</strong> It deletes a finite, unsubtracted, unambiguous term. That is the
+cleanest possible deletion: no counterterm, no scheme, no regulator. The corner's remainder is not a subtraction
+artefact, and the article's confidence in the $2.4\times10^{-25}$ is the confidence in a one-loop integral, not in
+a renormalisation prescription.</p>
+<h2 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h2>
+<p>The nearest neighbour is the effective theory article, which derives the coefficient and applies it to
+birefringence and light-by-light. The second neighbour is corner 5, whose derivative cut deletes the same operator
+for the other reason. The branch not taken is to keep the $F^{4}$ term and send only the higher rungs to zero:
+that is a partial limit, not a corner, and it would require a second expansion parameter to say where the tower is
+cut.</p>
+<p><strong>The deformation.</strong> If the fermion mass is taken to zero, the coefficient diverges and the tower is not
+suppressed; the massless case has no Euler–Heisenberg term in this form, and the operator's coefficient is
+replaced by a logarithm of the field over the renormalisation scale. That deformation is a case, not a corner, and
+the article records it as the boundary of the formula.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The coefficient. $2\alpha^{2}/45m_e^{4}$, for one unit-charge species.</li>
+<li>The invariants. $S=\tfrac12(E^{2}-B^{2})$, $P=\mathbf E\cdot\mathbf B$; the coefficients are in the ratio $4:7$.</li>
+<li>The critical field. $B_{\mathrm c}=m_e^{2}/e=4.4\times10^{9}$ T.</li>
+<li>The field ratio at one tesla. $B/B_{\mathrm c}=2.27\times10^{-10}$.</li>
+<li>The squared ratio. $(B/B_{\mathrm c})^{2}=5.16\times10^{-20}$.</li>
+<li>The EH-over-Maxwell ratio at one tesla. $2.4\times10^{-25}$.</li>
+<li>The fourth-power reading. $\alpha^{2}(B/B_{\mathrm c})^{4}=1.4\times10^{-43}$.</li>
+<li>The plan's rounded figure. $10^{-48}$ is not reproduced by either reading; the computed pair is quoted.</li>
+<li>The magnetar field. At $10^{11}$ T the ratio is $2.4\times10^{-7}$.</li>
+<li>The laboratory ceiling. At $10^{2}$ T the ratio is $2.4\times10^{-21}$.</li>
+<li>The dimension. $F^{4}$ is dimension eight; its coefficient has dimension $m^{-4}$.</li>
+<li>The finiteness. No dimension-eight counterterm exists in the density, so the coefficient is unsubtracted.</li>
+<li>The tower's rungs. $F^{4}$ with $\alpha^{2}$, $F^{6}$ with $\alpha^{3}$, each with two more powers of $1/m$.</li>
+<li>The two small parameters. $\alpha^{2}=5.3\times10^{-5}$ against $(p/m_e)^{4}\le(Z\alpha)^{4}=2.8\times10^{-9}$.</li>
+<li>The massless boundary. $m_e\to0$ diverges the coefficient; the formula is a case boundary, not a corner.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The classical corner deletes one tower, and the tower's leading rung is the Euler–Heisenberg $F^{4}$ term. Its
+coefficient is $2\alpha^{2}/45m_e^{4}$, its ratio to the Maxwell term is $\frac{4\alpha^{2}}{45}(B/B_{\mathrm c})^{2}$,
+and at one tesla that ratio is $2.4\times10^{-25}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathcal L_{\mathrm{EH}}$</td>
+<td>$\frac{2\alpha^{2}}{45m_e^{4}}[(E^{2}-B^{2})^{2}+7(\mathbf E\cdot\mathbf B)^{2}]$</td>
+</tr>
+<tr>
+<td>$B_{\mathrm c}$</td>
+<td>$4.4\times10^{9}$ T</td>
+</tr>
+<tr>
+<td>ratio at $1$ T</td>
+<td>$2.4\times10^{-25}$</td>
+</tr>
+<tr>
+<td>ratio at $10^{11}$ T</td>
+<td>$2.4\times10^{-7}$</td>
+</tr>
+<tr>
+<td>finite?</td>
+<td>yes, no dimension-eight counterterm</td>
+</tr>
+<tr>
+<td>deleted by corner 5 too?</td>
+<td>yes, but by $(p/m_e)^{4}$ instead of $\alpha^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The deletion is clean — finite, scheme-independent at leading order, and loop-suppressed — and its size is the
+statement that the classical corner is Maxwell plus the tree current for every field a laboratory can make.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$F_{\mu\nu}$</td>
+<td>the field strength</td>
+</tr>
+<tr>
+<td>$S,P$</td>
+<td>$-\tfrac14F^{2}$ and $-\tfrac14F\tilde F$</td>
+</tr>
+<tr>
+<td>$\mathcal L_{\mathrm{EH}}$</td>
+<td>the one-loop $F^{4}$ Lagrangian</td>
+</tr>
+<tr>
+<td>$B_{\mathrm c}$</td>
+<td>$m_e^{2}/e=4.4\times10^{9}$ T</td>
+</tr>
+<tr>
+<td>$E_{\mathrm c}$</td>
+<td>$cB_{\mathrm c}=1.3\times10^{18}$ V/m</td>
+</tr>
+<tr>
+<td>$m_e$</td>
+<td>$0.511$ MeV, the fermion in the determinant</td>
+</tr>
+<tr>
+<td>$\alpha$</td>
+<td>$e^{2}/(4\pi)$</td>
+</tr>
+<tr>
+<td>$n_f$</td>
+<td>the number of species, each with $Q_f^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html">The Electrodynamic Effective Theory</a>. The derivation and the applications.</li>
+<li><a href="the-density-and-the-action-of-electrodynamics.html">The Density and the Action of Electrodynamics</a>. The dimension-four density whose loop this tower is.</li>
+<li><a href="the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html">The Fermion Loop</a>. The trace that produces the coefficients.</li>
+<li><a href="the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html">The Regulator and the Subtraction</a>. Why no dimension-eight counterterm is needed.</li>
+<li><a href="matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html">Matching the Electron Out</a>. The same coefficient from the matching side.</li>
+<li><a href="the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html">The Two Cuts' Order</a>. What happens when the two small parameters are ordered the other way.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

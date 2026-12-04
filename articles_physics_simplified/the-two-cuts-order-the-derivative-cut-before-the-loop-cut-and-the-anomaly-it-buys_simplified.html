@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Two Cuts&#x27; Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The derivative cut must come before the loop cut. In that order the coefficients are matched while the loop still exists — the Pauli coefficient…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-two-cuts-order-math0-before-math1-and-the-anomaly-it-buys"><strong>The Two Cuts' Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The derivative cut must come before the loop cut. In that order the coefficients are matched while the loop still exists — the Pauli coefficient $a_e=\alpha/2\pi=1.1614\times10^{-3}$ and the anomaly's $e^{2}/4\pi^{2}=\alpha/\pi$ — and the loop cut then deletes the loop without deleting the numbers. In the reverse order the anomaly and $a_e$ are zero, with nothing to return to; and where a regulator acts before the cut, it buys a spurious $F\tilde F$ term of order one times $\alpha/\pi$.</p>
+<p>$$
+\boxed{\;
+\frac{p}{\Lambda}\to0\ \text{then}\ \frac{h}{2\pi}\to0:\ \ a_e=\frac{\alpha}{2\pi},\ \partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F\tilde F
+\qquad\text{against}\qquad
+\frac{h}{2\pi}\to0\ \text{then}\ \frac{p}{\Lambda}\to0:\ \ a_e=0,\ \ 0
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-cuts">1. The two cuts</h3>
+<p>The derivative cut truncates the momentum dependence at $p/\Lambda$ and preserves every symmetry, because each operator is built from the full theory's fields. The loop cut is $h/2\pi\to0$: it deletes the closed fermion line, and with it the triangle that supplies $a_e$ and the anomaly. It is an exact deletion, not a truncation — which is why the two orders give two different theories.</p>
+<h3 id="2-why-the-order-matters">2. Why the order matters</h3>
+<p>If the derivative cut is first, the coefficients are matched while the loop is present, so $a_e=\alpha/2\pi$ and the anomaly are numbers carried by the local operators; the loop cut then removes the loop and leaves the numbers. If the loop cut is first, the matching has no loop to compare against and returns zero for both, and no later step recovers them, because the classical theory has no process that fixes them. The difference is the whole anomalous moment, $\alpha/\pi=2.32\times10^{-3}$.</p>
+<h3 id="3-what-the-order-buys">3. What the order buys</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>right order</th>
+<th>reverse order</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$a_e$</td>
+<td>$\alpha/2\pi=1.1614\times10^{-3}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>anomaly's coefficient</td>
+<td>$e^{2}/4\pi^{2}=\alpha/\pi$</td>
+<td>$0$, or $e^{2}/4\pi^{2}+c_{\mathrm{reg}}$ with a regulated loop</td>
+</tr>
+<tr>
+<td>coefficients</td>
+<td>matched</td>
+<td>nothing to match</td>
+</tr>
+<tr>
+<td>symmetry</td>
+<td>protected</td>
+<td>broken at the cutoff</td>
+</tr>
+</tbody>
+</table></div>
+<p>The spurious coefficient is not small: it is order one times $\alpha/\pi$, a first-order error and not a correction.</p>
+<h3 id="4-the-regulators">4. The regulators</h3>
+<p>Where a loop is computed before the cut, the regulator matters: dimensional regularisation preserves the gauge symmetry, so $c_{\mathrm{reg}}=0$, while a hard cutoff gives $c_{\mathrm{reg}}\neq0$ unless the cutoff is gauged. With the derivative cut first the regulator never acts on the modes where it would break the symmetry, and the choice is safe.</p>
+<h3 id="5-the-matchings-place">5. The matching's place</h3>
+<p>The matching at $\Lambda$ fixes the coefficients by comparing the two theories' $S$-matrices, and the regulator's term is in neither. Doing the matching after the derivative cut is the order's enforcement, and the check is the equality of the effective theory's anomaly to the full theory's.</p>
+<h3 id="6-the-diagnosis">6. The diagnosis</h3>
+<p>A calculation with a spurious $F\tilde F$ term is diagnosed by the coefficient's dependence on the cutoff's details. The symptom is the cutoff dependence, and the diagnosis is the order's test.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the anomaly's true value depends on the order.</li>
+<li>It does not claim the hard cutoff is unusable; it is unusable without gauging.</li>
+<li>It does not derive the anomaly.</li>
+<li>It does not claim the matching is optional.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The derivative cut $p/\Lambda\to0$ and the loop cut $h/2\pi\to0$ do not commute, and the derivative cut must come first.</li>
+<li>In that order the coefficients are matched while the loop exists, so $a_e=\alpha/2\pi$ and the anomaly $e^{2}/4\pi^{2}$ survive as numbers.</li>
+<li>In the reverse order both are zero, and nothing later recovers them.</li>
+<li>A regulated loop taken before the cut can also buy a spurious $F\tilde F$ term of order one times $\alpha/\pi$.</li>
+<li>The check is that the effective theory's coefficients equal the full theory's.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Taking the derivative cut before the loop cut matches $a_e=\alpha/2\pi$ and the anomaly while the loop exists, so both survive the deletion of the loop, while the reverse order returns zero and, with a symmetry-breaking regulator, adds a spurious $F\tilde F$ term of order one times $\alpha/\pi$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the regulator discussion's detail, the effective theory's construction, the applications, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two cuts; why the order matters; the two-order comparison; the regulators' behaviour; the matching's enforcement; the diagnosis.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

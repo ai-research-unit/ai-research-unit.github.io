@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Direction the Remainder Grows: $\alpha/\pi$ at the Electron Mass and at $M_Z$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Origin of the Model slot of the classical corner of Biquaternion Universe Quantum Electrodynamics, and its question is not how…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-direction-the-remainder-grows-math0-at-the-electron-mass-and-at-math1"><strong>The Direction the Remainder Grows: $\alpha/\pi$ at the Electron Mass and at $M_Z$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Origin of the Model</em> slot of the classical corner of <em>Biquaternion Universe
+Quantum Electrodynamics</em>, and its question is not how large the corner's remainder is but which way it moves when
+the scale moves. The corner sends $h/2\pi\to0$ at a fixed scale, so the remainder it leaves is the ratio of a loop
+correction to the tree term it corrects. That ratio is a function of the scale, and the sign of its derivative is a
+property of the $\beta$ function. The article fixes the ratio at the two ends of the corpus's scale range and reads
+the direction off the sign of $b$.</p>
+<p><strong>The claim.</strong> The remainder of $h/2\pi\to0$ is $\alpha/\pi=2.32\times10^{-3}$ at the electron mass and
+$2.49\times10^{-3}$ at $M_Z$, so it grows by seven per cent across five decades of scale, and it grows because
+$b=\tfrac{2}{3\pi}\sum_fQ_f^2$ is positive. The primordial phase's corner runs the other way, with a remainder that
+shrinks toward the ultraviolet, so "the classical limit" names an approximation that improves upward on one side of
+$M_{\mathrm{VR}}$ and degrades upward on the other.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\left.\frac{\alpha}{\pi}\right|_{m_e}=2.32\times10^{-3},
+\qquad
+\left.\frac{\alpha}{\pi}\right|_{M_Z}=2.49\times10^{-3},
+\qquad
+\frac{\mathrm d}{\mathrm d\ln\mu}\frac{\alpha}{\pi}
+=\frac{2}{3\pi^{2}}\sum_fQ_f^{2}\,\alpha^{2}&gt;0
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the running of the charge, which is the integrated form of the same
+coefficient and belongs to the one-loop slot; it is not the beta function's derivation, which is the regulator
+slot's; and it is not the primordial phase's corner, which is a different Lagrangian and a different sign of $b$.
+It is the one statement that fixes the <em>direction</em> of the remainder, so that a later article quoting
+$2.32\times10^{-3}$ knows whether that number is an upper or a lower bound on the corner's error at another scale.</p>
+<p><strong>Standing.</strong> The charge is $e$ with $e^{2}/(4\pi)=\alpha=1/137.036$, the group is one abelian factor, and the
+charged content is the fermion list with charges $Q_f$. The scale $\mu$ is the momentum scale of the observable,
+not a cutoff: the corner has no cutoff, because it has no loop to cut off. The two reference scales are
+$m_e=0.511$ MeV and $M_Z=91.19$ GeV, and the five decades between them are $\ln(M_Z/m_e)=11.97$.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p>The corner is reached by sending $h/2\pi\to0$ inside the fixed density</p>
+<p>$$
+\mathcal L_{\mathrm{em}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}
++\sum_f\bar\psi_f\bigl(i\gamma_\mu D_\mu-m_f\bigr)\psi_f,
+\qquad D_\mu=\partial_\mu+ieA_\mu Q_f ,
+$$</p>
+<p>with the optional charged scalar line dropped or kept as the case requires. Nothing in the density carries a factor
+of $h/2\pi$ explicitly; the constant enters through the loop measure and through the commutation of the fields.
+Sending it to zero therefore does not delete a term of the density. It deletes the <em>correction</em> to each term, and
+the correction is what the remainder measures.</p>
+<p>That is the first thing the corner's arithmetic has to say. A limit that deletes a term leaves a remainder of the
+size of the deleted term; a limit that deletes a correction leaves a remainder of the size of the correction
+<em>relative to what it corrects</em>. Here the corrected object is the tree coefficient, which is one, and the
+correction is a loop coefficient, which is $\alpha/\pi$ times a logarithm or a constant. So the remainder is a pure
+number, and its scale dependence is the scale dependence of $\alpha$.</p>
+<p><strong>Why the remainder is a ratio and not an absolute size.</strong> An absolute size would need a unit, and the corner has
+none to offer: the density's coefficients are $1$, $m_f$ and $e$, and the loop correction to a dimensionless
+coefficient is dimensionless. The ratio is therefore the only sensible reading, and the corpus fixes it as
+$\alpha/\pi$ rather than as $\alpha$, because the one-loop constants the corner deletes come with a $\pi$ in the
+denominator. The convention is stated once here and used throughout the corner.</p>
+<h2 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h2>
+<p>The remainder is not an abstract number. It is the size of the two loop-induced structures the corner removes, and
+both are computed from this density.</p>
+<p><strong>The magnetic moment.</strong> The vertex correction gives the anomalous moment $a_e=F_2(0)=\alpha/2\pi$, and the
+correction to the magnetic <em>term</em> is twice that: the tree coupling $(e/2m)\boldsymbol\sigma\cdot\mathbf B$ is the
+$g=2$ one, so the loop shifts the term's coefficient by $g-2=2F_2(0)=\alpha/\pi=2.32\times10^{-3}$. The factor of
+two is not a second loop; it is the difference between a correction to a coefficient and a quantity defined as
+half of one. The remainder is quoted as $\alpha/\pi$ because a remainder is a correction to a coefficient.</p>
+<p><strong>The vacuum polarisation.</strong> The photon self-energy contributes
+$\Pi(k^{2})=\frac{\alpha}{3\pi}\bigl(\ln(k^{2}/m^{2})-\frac53\bigr)$ at large $k^{2}$. Its coefficient is
+$\alpha/3\pi$, a third of the magnetic coefficient, and its logarithm is the piece that runs. The corner deletes
+both structures at once, because both need the loop.</p>
+<p><strong>The one structure the corner keeps.</strong> The tree-level current–current interaction, the Coulomb potential and the
+tree amplitudes are all present at $h/2\pi=0$; they are the density's own content and the corner's exact part. The
+remainder is the price of the two structures above and of nothing else.</p>
+<h2 id="the-one-loop-coefficient">The One-Loop Coefficient</h2>
+<p>The coefficient that fixes the direction is the beta function's,</p>
+<p>$$
+\beta(\alpha)=\frac{2}{3\pi}\sum_fQ_f^{2}\,\alpha^{2},
+\qquad
+b\equiv\frac{2}{3\pi}\sum_fQ_f^{2},
+$$</p>
+<p>and it is positive for every admissible content, because every fermion loop screens. The derivative of the
+remainder follows from it:</p>
+<p>$$
+\frac{\mathrm d}{\mathrm d\ln\mu}\left(\frac{\alpha}{\pi}\right)
+=\frac{1}{\pi}\beta(\alpha)
+=\frac{2}{3\pi^{2}}\sum_fQ_f^{2}\,\alpha^{2}
+=\frac{\alpha}{\pi}\,b\,\alpha .
+$$</p>
+<p>The last form is the one to read. The logarithmic derivative of the remainder is $b\alpha$, which is the same small
+number as the remainder itself, up to the factor $\pi$. The remainder therefore changes slowly, by a fraction of
+itself per e-fold of scale, and the fractional change over the five decades to $M_Z$ is
+$b\alpha\ln(M_Z/m_e)$.</p>
+<p><strong>The arithmetic.</strong> With one unit-charge species active, $b=2/(3\pi)=0.2122$. The shift in $1/\alpha$ over the five
+decades is $b\ln(M_Z/m_e)=0.2122\times11.97=2.54$, which is the electron-only part of the measured
+$137.036-127.95=9.09$; the remaining $6.55$ is the muon, the tau and the hadrons. The ratio of the remainders is
+the ratio of the couplings,</p>
+<p>$$
+\frac{\alpha(M_Z)}{\alpha(m_e)}=\frac{137.036}{127.95}=1.0710,
+\qquad
+2.32\times10^{-3}\times1.0710=2.49\times10^{-3},
+$$</p>
+<p>which closes on the quoted pair.</p>
+<p><strong>Why the logarithm and not the constant.</strong> The finite constants of the one-loop coefficient — the $\frac53$ of
+the polarisation, the $\frac12$ of the magnetic moment's two-loop companion — do not move with the scale. The
+direction is carried by the logarithm alone, and the logarithm's coefficient is $b$. A corner that quoted only the
+constant would have a remainder with no direction at all.</p>
+<h2 id="the-direction">The Direction</h2>
+<p>The direction is the sign of $b$, and the sign has a physical reading that the corner can state without a
+calculation: every matter loop screens. A virtual pair is polarised by the field so as to reduce it at long
+distance, so the charge seen at short distance is larger than the charge seen at long distance. A larger charge
+means a larger loop correction, so the remainder grows as the scale grows. Nothing in the abelian sector
+antiscreens, because antiscreening needs a loop that carries the charge it corrects, and the photon carries none;
+the structure constant of the group is zero, so the three-gauge vertex that would supply the opposite sign does not
+exist.</p>
+<p><strong>The size of the growth.</strong> Seven per cent across five decades is small, and that smallness is itself the corner's
+statement. A reader who wants the remainder at an intermediate scale may interpolate linearly in $\ln\mu$; the
+error of the interpolation is the two-loop term, which is smaller by another factor $\alpha/\pi$. Over the range
+from $m_e$ to $M_Z$ the linear interpolation is accurate to the per-mille of the remainder, which is to say far
+inside the remainder itself.</p>
+<p><strong>What the direction does not say.</strong> It does not say that the corner is a good approximation at $M_Z$; it says
+that the corner is <em>worse</em> at $M_Z$ than at $m_e$ by seven per cent of a number that is already
+$2.3\times10^{-3}$. The corner's absolute error at the $Z$ is $2.5\times10^{-3}$ of the tree term, and that is
+still four hundred times smaller than one per cent. The direction matters for the bookkeeping, not for the
+validity.</p>
+<h2 id="the-primordial-contrast">The Primordial Contrast</h2>
+<p>The companion note's corner moves the same coordinate in the opposite direction, and the reason is the sign of
+$b$. Above $M_{\mathrm{VR}}$ the parent's coefficient is negative — the content is such that the loop antiscreens —
+so $\alpha$ falls with the scale and the ratio of a loop correction to its tree term falls with it. The remainder
+shrinks toward the ultraviolet and grows toward the infrared. The classical limit is therefore an approximation
+that <em>improves</em> as the energy rises on that side of the boundary, which is the opposite of what it does here.</p>
+<p><strong>The consequence for the phrase.</strong> "The classical limit" is not one approximation with one error bar. It is two,
+and the two differ in the sign of the derivative of their remainders. An article that quoted
+$2.32\times10^{-3}$ as "the" remainder of the classical limit would be quoting the value at one particular scale on
+one particular side of $M_{\mathrm{VR}}$. The corpus's own statement is the pair, and the pair is what makes the
+direction visible.</p>
+<p><strong>What is not claimed.</strong> The parent's coefficient is not computed here; it belongs to the primordial note, and this
+article uses only its sign. The sign is the input, and the input is stated as an input. The two corners agree on
+the coordinate $h/2\pi$ and disagree on the sign of the remainder's derivative, and that disagreement is the
+content of the comparison.</p>
+<p><strong>The scale where the two meet.</strong> At $M_{\mathrm{VR}}$ the two remainders are equal by construction, since the two
+Lagrangians are matched there. The matching is the projection's, and its error is $(E/M_W)^{2}$, which is a
+different small number from either remainder. The article does not add the three; it lists them, because they
+belong to three different moves.</p>
+<h2 id="the-two-ends-in-a-table">The Two Ends, in a Table</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>scale</th>
+<th>$\alpha$</th>
+<th>$\alpha^{-1}$</th>
+<th>$\alpha/\pi$</th>
+<th>what fixes the number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$m_e=0.511$ MeV</td>
+<td>$1/137.036$</td>
+<td>$137.036$</td>
+<td>$2.32\times10^{-3}$</td>
+<td>the atomic measurement</td>
+</tr>
+<tr>
+<td>$M_Z=91.19$ GeV</td>
+<td>$1/127.95$</td>
+<td>$127.95$</td>
+<td>$2.49\times10^{-3}$</td>
+<td>the electroweak fit</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two rows are the same formula at two scales. The first is the corner's remainder where the corpus's bound-state
+numbers live; the second is where the category's parent was matched. Between them the remainder grows by a factor
+$1.071$, and the factor is the ratio of the couplings and nothing else.</p>
+<p><strong>The five decades.</strong> $\ln(91.19\,\mathrm{GeV}/0.511\,\mathrm{MeV})=11.97$, which is $5.20$ decades. The
+remainder's fractional growth per decade is
+$b\alpha\ln10=0.2122\times7.297\times10^{-3}\times2.303=3.57\times10^{-3}$, so over $5.20$ decades it is $1.85$ per
+cent per active species — the seven per cent of the two-row table is the same number with the muon and the tau
+added, and the hadronic piece is the input that fills the rest.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The remainder at the electron mass. $\alpha/\pi=7.297\times10^{-3}/3.1416=2.32\times10^{-3}$.</li>
+<li>The remainder at the $Z$. $\alpha(M_Z)/\pi=7.815\times10^{-3}/3.1416=2.49\times10^{-3}$.</li>
+<li>The ratio. $2.49/2.32=1.071$, equal to $137.036/127.95$ to three digits.</li>
+<li>The scale range. $\ln(91.19\,\mathrm{GeV}/0.511\,\mathrm{MeV})=11.97$, that is $5.20$ decades.</li>
+<li>The slope. $b=2/(3\pi)=0.2122$ for one unit-charge species.</li>
+<li>The derivative. $\mathrm d(\alpha/\pi)/\mathrm d\ln\mu=(2/3\pi^{2})\sum Q^{2}\alpha^{2}&gt;0$.</li>
+<li>The logarithmic derivative. $b\alpha=0.2122\times7.297\times10^{-3}=1.55\times10^{-3}$.</li>
+<li>The shift. $b\ln(M_Z/m_e)=0.2122\times11.97=2.54$ in $\alpha^{-1}$, the electron-only piece of $9.09$.</li>
+<li>The measured shift. $137.036-127.95=9.09$; the leptonic logarithms give $4.84$ and the hadrons $4.25$.</li>
+<li>The anomaly. $a_e=\alpha/2\pi=1.1614\times10^{-3}$; the remainder's numerator is twice this in the article's
+normalisation.</li>
+<li>The polarisation coefficient. $\alpha/3\pi=7.74\times10^{-4}$, a third of the magnetic coefficient.</li>
+<li>The sign. $\beta&gt;0$ because every matter loop screens; no abelian loop antiscreens.</li>
+<li>The direction. The remainder grows with the scale, by $7.1$ per cent over the five decades.</li>
+<li>The primordial comparison. Same coordinate, opposite sign of $\mathrm d(\alpha/\pi)/\mathrm d\ln\mu$, because
+$b&lt;0$ there.</li>
+<li>The matching error. $(E/M_W)^{2}$ is a third small number, distinct from both remainders and not added to
+them.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The corner's remainder is the loop correction over the tree term, and its direction is the sign of $b$. With
+$b=\frac{2}{3\pi}\sum Q^{2}&gt;0$ the remainder grows with the scale, from $2.32\times10^{-3}$ at the electron mass to
+$2.49\times10^{-3}$ at the $Z$, a growth of seven per cent across five decades. The primordial phase's corner has
+the opposite sign and the opposite direction.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>remainder at $m_e$</td>
+<td>$\alpha/\pi=2.32\times10^{-3}$</td>
+</tr>
+<tr>
+<td>remainder at $M_Z$</td>
+<td>$\alpha(M_Z)/\pi=2.49\times10^{-3}$</td>
+</tr>
+<tr>
+<td>growth over $\Delta\ln\mu=11.97$</td>
+<td>$7.1\%$</td>
+</tr>
+<tr>
+<td>cause</td>
+<td>$b=\frac{2}{3\pi}\sum Q^{2}&gt;0$</td>
+</tr>
+<tr>
+<td>primordial direction</td>
+<td>decreasing toward the ultraviolet</td>
+</tr>
+</tbody>
+</table></div>
+<p>The number is small, and its smallness is what makes the corner exact for the laboratory; its derivative is
+positive, and the positivity is what makes "the classical limit" a scale-dependent phrase rather than a fixed
+error bar.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\alpha$</td>
+<td>$e^{2}/(4\pi)=1/137.036$ at zero momentum</td>
+</tr>
+<tr>
+<td>$\alpha/\pi$</td>
+<td>the corner's remainder, a loop over a tree coefficient</td>
+</tr>
+<tr>
+<td>$b$</td>
+<td>$\frac{2}{3\pi}\sum_fQ_f^{2}$, the beta function's coefficient</td>
+</tr>
+<tr>
+<td>$Q_f$</td>
+<td>the charge of species $f$ in units of $e$</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the momentum scale of the observable</td>
+</tr>
+<tr>
+<td>$m_e$</td>
+<td>$0.511$ MeV, the lower end of the range</td>
+</tr>
+<tr>
+<td>$M_Z$</td>
+<td>$91.19$ GeV, the upper end of the range</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>the boundary between the two phases</td>
+</tr>
+<tr>
+<td>$F_2(0)$</td>
+<td>the vertex form factor at zero momentum, $\alpha/2\pi$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-density-and-the-action-of-electrodynamics.html">The Density and the Action of Electrodynamics</a>. The fixed density the corner acts on.</li>
+<li><a href="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient</a>. Where $\alpha/\pi$ and $\alpha/3\pi$ come from.</li>
+<li><a href="the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html">The Running of the Charge</a>. The integrated coefficient whose sign fixes the direction.</li>
+<li><a href="the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling.html">The Beta Function as the Residue of a Counterterm</a>. Why the slope is scheme-independent at one loop.</li>
+<li><a href="the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection</a>. The other axis, and why it is not a corner.</li>
+<li><a href="the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run.html">The Empty Coefficients</a>. The corner in which the slope above is set to zero.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

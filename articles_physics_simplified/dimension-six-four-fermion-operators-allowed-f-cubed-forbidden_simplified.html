@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dimension Six: Four-Fermion Operators Allowed, $F^3$ Forbidden — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At dimension 6 the four-fermion operators and are allowed — gauge and Lorentz invariant, built from the density&#x27;s fields. The purely photonic is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="dimension-six-four-fermion-operators-allowed-math0-forbidden"><strong>Dimension Six: Four-Fermion Operators Allowed, $F^3$ Forbidden</strong></h1>
+<p>----&gt; <a href="../articles_physics/dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> At dimension 6 the four-fermion operators $(\bar\psi\psi)^{2}$ and $(\bar\psi\gamma_\mu\psi)^{2}$ are allowed — gauge and Lorentz invariant, built from the density's fields. The purely photonic $F^{3}=F_{\mu\nu}F^{\nu\rho}F_{\rho}{}^{\mu}$ is forbidden identically: the trace of an antisymmetric matrix's odd power vanishes, and $F\wedge F\wedge F$ is a 6-form, zero in four dimensions.</p>
+<p>$$
+\boxed{\;
+F^{3}=\operatorname{tr}F^{3}=0\ \text{identically in }d=4,
+\qquad
+\bigl(\bar\psi\psi\bigr)^{2},\ \bigl(\bar\psi\gamma_\mu\psi\bigr)^{2}\ \text{allowed}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-counting">1. The counting</h3>
+<p>$A_\mu$ has dimension 1, $F_{\mu\nu}$ dimension 2, $\psi$ dimension $\frac32$. A four-fermion operator has dimension 6. A purely photonic dimension-6 operator needs three field strengths, and the only candidates are $F^{3}$ and $F^{2}\tilde F$.</p>
+<h3 id="2-two-arguments-for-the-identity">2. Two arguments for the identity</h3>
+<p><strong>The algebraic one.</strong> $F_{\mu\nu}$ is an antisymmetric $4\times4$ matrix. Its eigenvalues come in pairs $\pm\lambda$, so the trace of any odd power vanishes: $\operatorname{tr}F^{3}=0$, for every field configuration.</p>
+<p><strong>The form one.</strong> $F=\frac12F_{\mu\nu}\mathrm dx^\mu\wedge\mathrm dx^\nu$ is a 2-form; $F\wedge F\wedge F$ is a 6-form, and four dimensions have no 6-form. The same identity in two languages; the list uses the algebraic one.</p>
+<h3 id="3-the-list-at-each-dimension">3. The list at each dimension</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>dimension</th>
+<th>photonic</th>
+<th>four-fermion</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4</td>
+<td>$F^{2}$</td>
+<td>$\bar\psi(i\not D-m)\psi$</td>
+</tr>
+<tr>
+<td>6</td>
+<td>none ($F^{3}=0$)</td>
+<td>$(\bar\psi\psi)^{2}$, $(\bar\psi\gamma_\mu\psi)^{2}$</td>
+</tr>
+<tr>
+<td>8</td>
+<td>$(F^{2})^{2}$, $(F\tilde F)^{2}$</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-the-gap-sets-the-error-bar">4. The gap sets the error bar</h3>
+<p>Because the photonic dimension-6 list is empty, the first surviving photonic correction is dimension 8 and the corner's remainder is $(p/m_e)^{4}$, not $(p/m_e)^{2}$. The gap in the list is the corner's accuracy.</p>
+<h3 id="5-allowedness-versus-coefficient">5. Allowedness versus coefficient</h3>
+<p>Allowedness is symmetry's statement; the coefficient is the matching's. The four-fermion operators are allowed and their coefficients are fixed elsewhere ($1/M_W^{2}$ for the weak ones, $\alpha^{2}/m_e^{2}$ for the box's). The photonic cubic has no coefficient because it has no operator.</p>
+<h3 id="6-consequences">6. Consequences</h3>
+<p>The photon gas's correction is $\alpha^{2}(T/m_e)^{4}$; light-by-light's leading term is $(p/m_e)^{4}$; the vacuum's optical activity's leading term is dimension 8. Each is the gap's consequence, and each is a fourth-order statement.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not compute the four-fermion coefficients.</li>
+<li>It does not claim the four-fermion operators are large.</li>
+<li>It does not claim the identity holds only on shell; it holds for every configuration.</li>
+<li>It does not list dimension 10 and beyond.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>At dimension 6 the four-fermion operators are allowed and the photonic cubic is identically zero.</li>
+<li>The zero follows because $F$ is antisymmetric and its odd power's trace vanishes.</li>
+<li>The photonic dimension-6 list is therefore empty, and the first correction is at dimension 8.</li>
+<li>The gap is why the corner's remainder is $(p/m_e)^{4}$ and not $(p/m_e)^{2}$.</li>
+<li>Allowedness is symmetry's, the coefficient is matching's, and the gap is the error bar.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The photonic cubic vanishes identically and the four-fermion operators survive at dimension 6, so the photonic list has a gap that fixes the corner's remainder at fourth order.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the chain's links, the regulator discussion, the five applications, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the counting; both arguments for the identity; the list table; the gap-to-error-bar link; allowedness versus coefficient; the consequences' order.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Cutoff at $m_e$: The Positron Threshold as the Corner&#x27;s Own Error Bar — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The cutoff is MeV, the positron threshold, and the corner&#x27;s error bar is the expansion parameter at that cutoff,. The contact divergences are…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-cutoff-at-math0-the-positron-threshold-as-the-corners-own-error-bar"><strong>The Cutoff at $m_e$: The Positron Threshold as the Corner's Own Error Bar</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The cutoff is $\Lambda=m_ec^{2}=0.511$ MeV, the positron threshold, and the corner's error bar is the expansion parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact divergences are absorbed by one matching at $\Lambda$; the cutoff and the error bar are the same number.</p>
+<p>$$
+\boxed{\;
+\Lambda=m_ec^{2}=0.511\ \mathrm{MeV},
+\qquad
+\frac{1}{\Lambda}=\frac{\lambda_{m_e}}{2\pi}=3.862\times10^{-13}\ \mathrm{m},
+\qquad
+\frac{p}{\Lambda}\Big|_{\mathrm{atomic}}=Z\alpha=7.3\times10^{-3}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-cutoff-cuts">1. What the cutoff cuts</h3>
+<p>Above $\Lambda$ a photon can make a pair, and the two-component field has no pair to make. The cutoff therefore cuts exactly the modes the corner deleted, at the energy at which they would appear: $2\Lambda=1.022$ MeV is the pair threshold. The length $1/\Lambda$ is one radian of the Compton wavelength, $3.862\times10^{-13}$ m.</p>
+<h3 id="2-a-threshold-not-a-scheme">2. A threshold, not a scheme</h3>
+<p>In the relativistic theory the regulator's scale is arbitrary and physical quantities do not depend on it. Here the cutoff is fixed by the mass: one heavy scale, one matching, no running. The corner's cutoff is a physical threshold, and that is why the corner has no anomalous dimension and no renormalisation group.</p>
+<h3 id="3-the-subtraction-is-one-matching">3. The subtraction is one matching</h3>
+<p>The matching at $\Lambda$ fixes the four coefficients, and each coefficient's divergence is absorbed by the matching constant. The contact operators' $1/\varepsilon$ poles cancel against the matching, so the corner's counterterm list is the matching's and is finite. The cancellation says that the contact's divergence is the same divergence as the matching's — the standard effective-theory statement, in its simplest example.</p>
+<h3 id="4-the-cutoff-is-the-error-bar">4. The cutoff is the error bar</h3>
+<p>$$
+p=Z\alpha m_ec=3.7\ \mathrm{keV},
+\qquad
+\frac{p}{\Lambda}=Z\alpha=7.3\times10^{-3},
+\qquad
+\Bigl(\frac{p}{\Lambda}\Bigr)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}.
+$$</p>
+<p>The truncation at order $(p/\Lambda)^{2}$ leaves that relative error, uniformly across observables, because the error is the expansion's and not any single coefficient's. The corner's regulator is its coordinate, and its error is the distance from the cutoff measured in the same units.</p>
+<h3 id="5-the-loop-against-the-truncation">5. The loop against the truncation</h3>
+<p>The matching is one loop, so the coefficients are known to $\alpha/\pi=2.3\times10^{-3}$; the truncation is $(p/\Lambda)^{2}=5.3\times10^{-5}$. The loop is the larger of the two, so it must be kept and the two-loop matching may be dropped. A comparison of the two small numbers is the whole of the accuracy bookkeeping.</p>
+<h3 id="6-the-boundary">6. The boundary</h3>
+<p>At $p\sim\Lambda$ the expansion parameter is one, the contact series diverges, and the four-component theory must be used. The corner is an effective theory with a threshold, not a fundamental one, and the boundary is sharp because the cutoff is a threshold: the error is a power of $p/\Lambda$, not a logarithm.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not confuse this cutoff with corner 5's derivative cut; both sit at $m_e$ and are different cuts.</li>
+<li>It does not claim the corner runs; it has no sliding scale.</li>
+<li>It does not claim the corner computes above $\Lambda$.</li>
+<li>It does not claim the two-loop matching is always negligible: only at the atomic scale.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The cutoff is the positron threshold, $\Lambda=0.511$ MeV, and $1/\Lambda=3.862\times10^{-13}$ m.</li>
+<li>Above it the deleted pair channel opens, so it cuts exactly what the corner removed.</li>
+<li>One matching at $\Lambda$ absorbs the contact divergences and fixes the four coefficients.</li>
+<li>The error bar is $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$, the same at every link.</li>
+<li>The corner is an effective theory with a sharp threshold, and the cutoff and the error are one number.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The corner's cutoff is the positron threshold $\Lambda=m_ec^{2}$, its subtraction is a single matching there, and its error bar is the expansion parameter at that cutoff, $(Z\alpha)^{2}=5.3\times10^{-5}$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the contact-divergence calculation's detail, the chain's three regions, the three applications, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: what the cutoff cuts; threshold versus scheme; the single matching and the counterterm statement; the arithmetic of $p/\Lambda$ and the uniform error; the loop-versus-truncation comparison; the boundary at $p\sim\Lambda$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

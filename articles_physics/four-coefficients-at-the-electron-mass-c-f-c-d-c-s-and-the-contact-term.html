@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Four Coefficients at the Electron Mass: $c_F$, $c_D$, $c_S$ and the Contact Term — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Fields, Representations and Admissible Terms slot of the non-relativistic corner, and its question is what the corner&#x27;s field…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="four-coefficients-at-the-electron-mass-math0-math1-math2-and-the-contact-term"><strong>Four Coefficients at the Electron Mass: $c_F$, $c_D$, $c_S$ and the Contact Term</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Fields, Representations and Admissible Terms</em> slot of the non-relativistic corner, and
+its question is what the corner's field content is after the antiparticle has been removed. The answer is not a field
+at all: it is a two-component field plus four numbers. The article lists the four numbers, states their tree and
+one-loop values, and shows that the corner's entire content is the table.</p>
+<p><strong>The claim.</strong> At order $1/m$ the two-component theory has four coefficients — $c_F$ for the magnetic term, $c_D$ for
+the Darwin term, $c_S$ for the spin–orbit term and the contact term for the four-fermion operator — with
+$c_F=1+\alpha/2\pi$ at one loop and the remainder of the expansion at $(Z\alpha)^{2}=5.3\times10^{-5}$. The corner's
+content <em>is</em> these four numbers, and $c_F$ is the only one of them that is itself an observable.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{NR}}=\psi^{\dagger}\Bigl[iD_0+\frac{\mathbf D^{2}}{2m}
++c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
++c_D\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E
++c_S\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)\Bigr]\psi
++\mathcal L_{\mathrm{contact}},
+\quad c_F=1+\frac{\alpha}{2\pi},\quad g-2=2(c_F-1)=\frac{\alpha}{\pi}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the derivation of the reduction, which is <em>The Lagrangian and the Pauli
+Equation</em>; it is not the calculation of $c_D$'s atomic effect, which is the Lamb-shift article's; and it is not the
+matching at the electron mass, which is the cutoff article's. It is the table itself, with the values the corner's
+remainder is measured against.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e=0.511$ MeV, and the spin matrix $\boldsymbol\sigma$ is written without
+its factor of one half. With that convention the tree magnetic term $(e/2m)\boldsymbol\sigma\cdot\mathbf B$ is the
+$g=2$ coupling, so $c_F$ is $g/2$ and $c_F-1$ is the anomaly itself: $c_F-1=a_e=\alpha/2\pi=1.1614\times10^{-3}$,
+while $g-2=\alpha/\pi=2.32\times10^{-3}$ is twice that. A shorthand writes the one-loop coefficient as
+$c_F=1+\alpha/\pi$; that is $g$'s own expansion written into $c_F$'s slot, and the two differ by exactly the factor
+of two in $g=2c_F$. With $c_F$ multiplying $(e/2m)\boldsymbol\sigma\cdot\mathbf B$ once, the value is
+$1+\alpha/2\pi$ and the moment is $g=2+\alpha/\pi$. The expansion parameter is $v/c\sim Z\alpha$, so the
+truncation error is $(Z\alpha)^{2}=5.3\times10^{-5}$.</p>
+<h2 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h2>
+<p>The field is a two-component Pauli spinor $\psi$, the large component of the Dirac field after the Foldy–Wouthuysen
+transformation. The gauge field is the same $A_\mu$; the covariant derivative is $D_\mu=\partial_\mu+ieA_\mu Q$; the
+electric and magnetic fields are the same $F_{\mu\nu}$.</p>
+<p><strong>The admissible terms.</strong> At order $1/m$ the list is the kinetic term, the magnetic term and the two $1/m^{2}$ terms,
+plus the four-fermion contacts. Each is the non-relativistic reduction of a structure the Dirac density already has,
+and each coefficient is fixed by that reduction at tree level:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>coefficient</th>
+<th>operator</th>
+<th>tree value</th>
+<th>one-loop value</th>
+<th>what measures it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$c_F$</td>
+<td>$\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B$</td>
+<td>$1$</td>
+<td>$1+\alpha/2\pi$</td>
+<td>$a_e$</td>
+</tr>
+<tr>
+<td>$c_D$</td>
+<td>$\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E$</td>
+<td>$1$</td>
+<td>$1+\mathcal O(\alpha\ln(m_e/\mu))$</td>
+<td>the Lamb shift</td>
+</tr>
+<tr>
+<td>$c_S$</td>
+<td>$\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)$</td>
+<td>$1$</td>
+<td>$1+\mathcal O(\alpha\ln(m_e/\mu))$</td>
+<td>the fine structure</td>
+</tr>
+<tr>
+<td>contact</td>
+<td>$\frac{1}{m^{2}}(\psi^{\dagger}\psi)^{2}$ and the spin partners</td>
+<td>$0$ at dimension four</td>
+<td>$\mathcal O(\alpha/m^{2})$</td>
+<td>scattering</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why four and not fewer.</strong> The kinetic term is fixed by the Schrödinger action; the three $c$'s are independent
+because they multiply three independent operators, and no symmetry of the non-relativistic theory relates them. The
+contact term is a fourth independent structure, and it is the only one whose tree value is zero.</p>
+<p><strong>Why the contact is not a $c$.</strong> The three $c$'s multiply terms that exist at tree level in the Dirac reduction;
+the contact term does not. It is generated by the exchange of the short-distance components, and its coefficient is
+fixed entirely by matching. That is why it carries no tree value and why its size is $\alpha/m^{2}$ and not one.</p>
+<h2 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h2>
+<p>The action is the integral of the Lagrangian above, and its four coefficients are the corner's parameters. The
+question is what fixes them.</p>
+<p><strong>Tree level.</strong> The Foldy–Wouthuysen reduction of the Dirac action gives $c_F=c_D=c_S=1$ exactly. That is the
+statement that the Dirac density has one magnetic moment, $g=2$, one Darwin term and one spin–orbit term, and that
+the reduction reproduces them with unit coefficients. The contact term is absent at tree level because the Dirac
+density has no four-fermion operator.</p>
+<p><strong>One loop.</strong> Matching the two-component theory to the four-component theory at the scale $m_e$ gives the
+corrections. The magnetic coefficient is the measured one, $c_F=1+\alpha/2\pi$; the
+Darwin and spin–orbit coefficients carry logarithms of $m_e/\mu$ and finite constants that depend on the matching
+scheme. The logarithms are scheme-independent; the constants are not.</p>
+<p><strong>Which number is a measurement.</strong> $c_F$'s one-loop term is $a_e$'s, and $a_e$ is measured to a few parts in
+$10^{10}$. The other two coefficients' one-loop constants are not separately measured: what is measured is the combination that
+enters the hydrogen spectrum, and the combination is not a single coefficient. That asymmetry is the reason the
+table is worth printing: it separates a coefficient that is an observable from two that are bookkeeping.</p>
+<p><strong>The remainder.</strong> The truncation at order $1/m^{3}$ leaves an error of order $(v/c)^{2}$ relative to the leading
+binding, which at the atomic scale is $(Z\alpha)^{2}=5.3\times10^{-5}$. The error is uniform in the coefficients: all
+four are known to that relative accuracy at the atomic scale, and none is known better.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p>Varying the two-component field gives the Pauli equation with the four coefficients,</p>
+<p>$$
+i\partial_0\psi=\Bigl[-\frac{\mathbf D^{2}}{2m}
+-c_F\frac{e}{2m}\boldsymbol\sigma\cdot\mathbf B
+-c_D\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E
+-c_S\frac{e}{8m^{2}}\boldsymbol\sigma\cdot(\mathbf D\times\mathbf E-\mathbf E\times\mathbf D)\Bigr]\psi
++\text{contact},
+$$</p>
+<p>and the equation is the corner's field equation. Its solutions are the Pauli spinors of the bound states and the
+scattering states, and its coefficients are the table's.</p>
+<p><strong>What the equation does with each coefficient.</strong> $c_F$ shifts the Zeeman splitting; $c_D$ shifts the $s$-states
+only, because $\nabla\!\cdot\!\mathbf E$ is concentrated at the origin for a point Coulomb source; $c_S$ shifts the
+spin–orbit splitting; the contact term shifts the $s$-wave scattering lengths. Four coefficients, four distinct
+observable patterns, and that is why the corner can be tested four ways.</p>
+<p><strong>What the equation cannot do.</strong> It cannot produce a pair, it cannot produce a width, and it cannot produce a
+logarithm of an atomic scale from its own dynamics. The logarithms in $c_D$ and $c_S$ are matched from above, not
+computed below. That is the price of the two-component field, and the next article prices it.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The solutions are the Pauli spinors, and each coefficient's value is read from a different solution.</p>
+<p><strong>The bound states.</strong> The hydrogen spectrum at order $(Z\alpha)^{2}$ is the corner's, and the fine structure at order
+$(Z\alpha)^{4}$ uses $c_D$ and $c_S$ and the $p^{4}$ term that the kinetic expansion supplies. The magnetic
+coefficient $c_F$ does not enter the gross or fine structure of hydrogen; it enters the Zeeman and hyperfine
+structure, where the external field or the proton's moment couples to the electron's spin.</p>
+<p><strong>The scattering states.</strong> The contact term enters the $s$-wave scattering of two electrons, and its coefficient is
+the one that the matching fixes. At low momentum the contact dominates the $s$-wave, and its size $\alpha/m^{2}$ is
+what makes the scattering length what it is.</p>
+<p><strong>The one solution that fixes $c_F$.</strong> A single electron in a Penning trap, in a magnetic field and with its
+cyclotron and spin frequencies measured, gives $a_e$ directly. The measurement is the cleanest in the category,
+because it isolates one coefficient: no other term of the table contributes at the same order to the spin
+frequency.</p>
+<p><strong>Why the other three cannot be isolated as cleanly.</strong> The Lamb shift mixes $c_D$ with the loop's own atomic effect;
+the fine structure mixes $c_S$ with $p^{4}$; the contact mixes with the wavefunction at the origin. Each is a
+combination, and the article says so rather than pretending that a single measurement fixes a single coefficient.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The four coefficients are applied in four places, and each application uses one of them.</p>
+<p><strong>The anomalous moment.</strong> $c_F-1=a_e=\alpha/2\pi=1.1614\times10^{-3}$, and $g-2=2(c_F-1)=\alpha/\pi$. Both
+normalisations are printed because the literature uses both; the observable is $a_e$, and it is the category's most
+precise test.</p>
+<p><strong>The Lamb shift.</strong> $c_D$'s deviation from one contributes to the $s$-state shift, and the sign of the deviation is
+the sign that makes the Uehling term negative. The article on the three terms carries the arithmetic.</p>
+<p><strong>The fine structure.</strong> $c_S$'s deviation from one is a small part of the fine structure, and it is not separately
+extracted: the measured splitting fixes the sum of the three $(Z\alpha)^{4}$ contributions.</p>
+<p><strong>The scattering length.</strong> The contact term's coefficient is fixed by matching and tested by low-energy
+electron–electron scattering, where the $s$-wave dominates.</p>
+<p><strong>The one application the corner cannot have.</strong> Positronium, whose state needs the antiparticle. The article on that
+state carries the boundary.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The coefficients. Four: $c_F$, $c_D$, $c_S$ and the contact.</li>
+<li>The tree values. $c_F=c_D=c_S=1$; the contact is zero at tree level.</li>
+<li>The one-loop magnetic. $c_F=1+\alpha/2\pi=1.0011614$.</li>
+<li>The measured anomaly. $a_e=c_F-1=\alpha/2\pi=1.1614\times10^{-3}$, and $g-2=\alpha/\pi=2.32\times10^{-3}$.</li>
+<li>The Darwin logarithm. $c_D-1$ is $\mathcal O(\alpha\ln(m_e/\mu))$; the constant is scheme-dependent.</li>
+<li>The spin–orbit logarithm. $c_S-1$ contains the same logarithm with a different constant.</li>
+<li>The contact's size. $\mathcal O(\alpha/m^{2})$, fixed by matching, no tree value.</li>
+<li>The remainder. $(Z\alpha)^{2}=5.3\times10^{-5}$, uniform across the table.</li>
+<li>The operators. Three at order $1/m$ and two, each with a coefficient, at order $1/m^{2}$.</li>
+<li>The independence. No non-relativistic symmetry relates the three $c$'s.</li>
+<li>The measurement that isolates one coefficient. $a_e$ from a single electron in a Penning trap.</li>
+<li>The measurement that mixes three. The hydrogen fine structure mixes $c_S$, $c_D$ and $p^{4}$.</li>
+<li>The magnetic term's absence from hydrogen's gross structure. $c_F$ enters the Zeeman and hyperfine terms.</li>
+<li>The scheme dependence. The logs are scheme-independent; the constants are not.</li>
+<li>The corner's content. The table is the corner: four numbers and one remainder.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The non-relativistic corner's field content is a two-component spinor and four numbers. Three multiply operators the
+Dirac reduction supplies at tree level with unit coefficient; the fourth is generated by matching and has no tree
+value. The one-loop values are the corner's content, and only the magnetic one is a measured quantity.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>coefficient</th>
+<th>one-loop value</th>
+<th>isolated by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$c_F$</td>
+<td>$1+\alpha/2\pi$</td>
+<td>$a_e$</td>
+</tr>
+<tr>
+<td>$c_D$</td>
+<td>$1+\mathcal O(\alpha\ln(m_e/\mu))$</td>
+<td>the Lamb shift, mixed</td>
+</tr>
+<tr>
+<td>$c_S$</td>
+<td>$1+\mathcal O(\alpha\ln(m_e/\mu))$</td>
+<td>the fine structure, mixed</td>
+</tr>
+<tr>
+<td>contact</td>
+<td>$\mathcal O(\alpha/m^{2})$</td>
+<td>low-energy scattering</td>
+</tr>
+</tbody>
+</table></div>
+<p>The remainder is $(Z\alpha)^{2}=5.3\times10^{-5}$, and it is the same for all four: the coefficients are not
+independently improvable within the corner, because the corner's error is the expansion's and not any single
+coefficient's.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\psi$</td>
+<td>the two-component Pauli spinor</td>
+</tr>
+<tr>
+<td>$c_F$</td>
+<td>the magnetic coefficient, $1+\alpha/2\pi$</td>
+</tr>
+<tr>
+<td>$c_D$</td>
+<td>the Darwin coefficient</td>
+</tr>
+<tr>
+<td>$c_S$</td>
+<td>the spin–orbit coefficient</td>
+</tr>
+<tr>
+<td>$\boldsymbol\sigma$</td>
+<td>the Pauli matrices, twice the spin</td>
+</tr>
+<tr>
+<td>$\mathbf D$</td>
+<td>$\nabla-ie\mathbf A Q$</td>
+</tr>
+<tr>
+<td>contact</td>
+<td>the four-fermion operator matched at $m_e$</td>
+</tr>
+<tr>
+<td>$(Z\alpha)^{2}$</td>
+<td>$5.3\times10^{-5}$, the truncation error</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-lagrangian-and-the-pauli-equation.html">The Lagrangian and the Pauli Equation</a>. The reduction that produces the tree coefficients.</li>
+<li><a href="the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html">The Positron Returned as a Coefficient</a>. Why the one-loop values exist at all.</li>
+<li><a href="three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment.html">Three Orders of One Expansion</a>. The same table read as a series.</li>
+<li><a href="the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html">The Lamb Shift in Three Terms</a>. $c_D$ at work.</li>
+<li><a href="the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">The Cutoff at $m_e$</a>. Where the contact term's divergence goes.</li>
+<li><a href="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient</a>. The loop the coefficients are matched to.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

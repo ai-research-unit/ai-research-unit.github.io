@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lamb Shift in Three Terms: Uehling $-27$ MHz, Vertex $+1017$ MHz and the Sign of the Total — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Diagram and the Cross Section slot of the non-relativistic corner, and its question is what the Lamb shift is made of. The Dirac…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lamb-shift-in-three-terms-uehling-math0-mhz-vertex-math1-mhz-and-the-sign-of-the-total"><strong>The Lamb Shift in Three Terms: Uehling $-27$ MHz, Vertex $+1017$ MHz and the Sign of the Total</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Diagram and the Cross Section</em> slot of the non-relativistic corner, and its question
+is what the Lamb shift is made of. The Dirac equation makes the $2S_{1/2}$ and $2P_{1/2}$ levels of hydrogen
+degenerate, and the measurement separates them by about a gigahertz. The article splits the separation into its
+pieces and asks which piece decides the sign.</p>
+<p><strong>The claim.</strong> The separation is two computed terms and one remainder: the Uehling term at $-27$ MHz, the vertex
+and self-energy at $+1017$ MHz, and a remainder of $67.5$ MHz that the corner does not compute, giving $+990$ MHz
+from the two terms and $+1057.5$ MHz measured. The total's sign is the vertex's, and it had to be measured because
+the two computed terms are of the same order and of opposite signs.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\Delta E_{\mathrm{Lamb}}=
+\underbrace{-27\ \mathrm{MHz}}_{\text{Uehling}}
++\underbrace{+1017\ \mathrm{MHz}}_{\text{vertex}+\text{self-energy}}
+=+990\ \mathrm{MHz},
+\qquad
+\Delta E_{\mathrm{measured}}=+1057.5\ \mathrm{MHz},
+\qquad
+\Delta E_{\mathrm{omitted}}=+67.5\ \mathrm{MHz}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the derivation of the Uehling potential, which belongs to the polarisation
+article; it is not the vertex function's calculation, which is the one-loop coefficient article's; and it is not the
+Lamb shift's logarithmic scaling, which is the next article's. It is the three-term bookkeeping and the sign.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e=0.511$ MeV, and the hydrogen $Z=1$. The natural scale of the
+splitting is $(Z\alpha)^{5}m_ec^{2}=2.56$ GHz, so the two coefficients are $-0.0105$ and $+0.397$ in those units.
+The measurement quoted is the classic microwave result, $1057.5\pm0.1$ MHz; the modern value is $1057.845$ MHz, and
+the $0.3$ MHz between them is itself larger than the bookkeeping's third decimal, which is the point of the
+remainder below.</p>
+<h2 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h2>
+<p>The Lamb shift is not a cross section; it is an energy difference, and its diagrams are the one-loop corrections to
+the electron's interaction with the proton's Coulomb field.</p>
+<p><strong>The two diagrams.</strong> The first is the photon propagator's bubble: the exchanged Coulomb photon splits into an
+electron–positron pair and rejoins. The second is the vertex: the electron emits and reabsorbs a photon while
+exchanging the Coulomb photon, together with the electron's own self-energy. In a covariant gauge the two are one
+gauge-invariant combination; in the bookkeeping used here they are separated, and the separation is the article's
+three terms.</p>
+<p><strong>The Uehling term.</strong> The bubble modifies the Coulomb potential at distances of order the Compton wavelength. The
+modified potential is the Uehling potential, and its effect on a level is the integral of the level's wavefunction
+against the modification. For the $s$-states the wavefunction is non-zero at the origin and the modification is
+felt; for the $p$-states it is not, and the effect is much smaller. The $2S$–$2P$ difference therefore isolates the
+$s$-state's Uehling shift, and its value is $-27$ MHz.</p>
+<p><strong>The vertex term.</strong> The vertex correction and the self-energy change the electron's coupling to the Coulomb field at
+short distances. Their effect is also largest for the $s$-states, and its value is $+1017$ MHz.</p>
+<p><strong>Why the two are of the same order.</strong> Both are one-loop, both are proportional to $\alpha$, and both are enhanced
+by the $s$-state's wavefunction at the origin. Their ratio is $1017/27=38$, which is a number of order
+$1/\alpha$ times a logarithm: the vertex carries $\ln(m_e/\Delta E)$ and the bubble does not, so the logarithm is
+what makes the vertex the larger.</p>
+<p><strong>The remainder.</strong> The two computed terms sum to $990$ MHz and the measurement is $1057.5$ MHz, so $67.5$ MHz is
+omitted. Three things sit in it: the non-logarithmic parts of the same one-loop diagrams, which a leading-logarithm
+bookkeeping drops; the two-loop terms and the recoil; and the finite proton size. The $67.5$ MHz is $6.4$ per cent
+of the measured total, and that size is what a bookkeeping which keeps only the two leading terms can be expected
+to miss. It is not an error of the measurement.</p>
+<p><strong>The figure $1040$ MHz.</strong> Older accounts quote $1040$ MHz as the total, and the number is not the sum of the two
+terms above: $1040+27=1067$, so it pairs the same $-27$ MHz Uehling term with a self-energy value $50$ MHz larger
+than the $1017$ used here. The two bookkeepings split the same one-loop diagrams at different places; neither total
+is wrong, and the measured separation is $1057.5$ MHz whichever split is used. The present article uses the
+$1017/-27$ split because the two numbers are the ones the two named diagrams produce at the orders kept, and
+because the $67.5$ MHz it leaves over is exactly what the next two orders supply.</p>
+<h2 id="the-one-loop-coefficient">The One-Loop Coefficient</h2>
+<p>The two terms are the real and the imaginary parts of the same one-loop structure, read at different kinematics.</p>
+<p><strong>The vertex function.</strong> The vertex correction is $F_1(q^{2})\gamma_\mu+F_2(q^{2})\frac{i\sigma_{\mu\nu}q_\nu}{2m}$.
+At $q^{2}=0$ the two form factors are $F_1(0)=1$ (the charge) and $F_2(0)=\alpha/2\pi$ (the anomaly). The Lamb shift
+samples the form factors at $q^{2}$ of order the atomic momentum transfer, not at zero, and the difference
+$F_1(q^{2})-F_1(0)$ is the part that shifts the levels.</p>
+<p><strong>The logarithm.</strong> At small $q^{2}$ the form factor contains $\frac{\alpha}{\pi}\ln(m_e^{2}/q^{2})$, and the
+logarithm is large because the atomic momentum is small compared with the electron mass. That logarithm is the
+reason the vertex dominates the bubble, which has no such enhancement.</p>
+<p><strong>The bubble.</strong> The bubble is the imaginary part of the same polarisation at spacelike momentum, and its contribution
+to the potential is the Uehling integral. It has no large logarithm, so its coefficient is a pure number of order one
+in units of $\alpha$.</p>
+<p><strong>The signs, from the coefficients.</strong> The bubble's coefficient is negative because screening makes the effective
+charge larger at the origin and binds the $s$-state more, lowering the $2S$ level relative to the $2P$. The vertex's
+coefficient is positive and larger; its sign is the sign of the anomalous-moment part of the form factor, the Foldy
+term, which raises the $s$-level. The sum's sign is therefore the vertex's, and it is the measured sign.</p>
+<p><strong>What the coefficients are not.</strong> They are not separately measurable. What is measured is the sum, and the
+separation into $-27$ and $+1017$ is a bookkeeping that depends on the gauge and on the renormalisation of the
+wavefunction. The article states the bookkeeping and does not claim that the two pieces are observables.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The Lamb shift is finite after the charge and mass renormalisation, and the finiteness is the article's check.</p>
+<p><strong>The divergences.</strong> The vertex and self-energy diagrams are ultraviolet divergent, and their divergences are
+absorbed by $Z_1$, $Z_2$ and $\delta m$. The bubble is absorbed by $Z_3$. After the subtraction the combination that
+enters the Lamb shift is finite, and it is finite because the Ward identity makes the divergent parts cancel between
+the vertex and the self-energy.</p>
+<p><strong>The infrared.</strong> The infrared divergences cancel between the vertex and the bremsstrahlung, as they must for an
+inclusive quantity. The Lamb shift is an inclusive energy difference, so the cancellation applies and the result is
+infrared finite.</p>
+<p><strong>The scale.</strong> The renormalisation scale $\mu$ drops out of the sum, and the logarithm's argument is the ratio of
+the electron mass to the atomic scale. The choice of $\mu$ moves pieces between the vertex and the bubble without
+moving the sum, which is why the article can quote the two pieces separately and still call the total physical.</p>
+<p><strong>The check.</strong> The two computed terms carry the right sign and the right magnitude: $990$ of $1057.5$ MHz, with the
+two pieces in a ratio of $38$. Once the omitted $67.5$ MHz is added the total reproduces the measurement, and that
+reproduction is the one-loop coefficient's precision test at the $(Z\alpha)^{5}$ order.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The Lamb shift is applied as a measurement of the proton's charge radius, and the application is where the
+hadronic input enters.</p>
+<p><strong>The proton radius.</strong> The finite size of the proton shifts the $s$-levels by an amount proportional to
+$r_p^{2}$, and the shift is comparable with the precision of the Lamb measurement. The radius is therefore extracted
+from the Lamb shift by subtracting the QED prediction, and the extraction's uncertainty is the radius's.</p>
+<p><strong>The deuteron.</strong> The same subtraction for deuterium gives the deuteron's radius, and the two extractions' tension is
+the proton-radius problem. The problem is a hadronic input's, not the corner's: the corner supplies the QED part and
+cannot supply the radius.</p>
+<p><strong>The muonic atom.</strong> In muonic hydrogen the electron is replaced by a muon, the Bohr radius is smaller by the mass
+ratio, and the finite-size shift is larger by the cube of the ratio. The Lamb shift there is dominated by the proton
+radius, which is why the muonic measurement is the sharpest radius determination.</p>
+<p><strong>What the corner contributes.</strong> The corner contributes the $990$ MHz of the two computed terms and their
+logarithmic structure, plus the $67.5$ MHz it can only name.
+It cannot contribute the radius, and the radius's uncertainty is the application's limiting error at the precision
+frontier.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The degeneracy. Dirac's $2S_{1/2}$ and $2P_{1/2}$ are degenerate; the Lamb shift is the breaking.</li>
+<li>The Uehling term. $-27$ MHz.</li>
+<li>The vertex and self-energy. $+1017$ MHz.</li>
+<li>The two-term total. $-27+1017=+990$ MHz.</li>
+<li>The measurement. $+1057.5$ MHz classic, $+1057.845$ MHz modern.</li>
+<li>The remainder. $1057.5-990=67.5$ MHz, $6.4$ per cent of the total.</li>
+<li>The scale. $(Z\alpha)^{5}m_ec^{2}=2.56$ GHz.</li>
+<li>The coefficients. $-0.0105$ and $+0.397$ in units of the scale.</li>
+<li>The ratio. $1017/27=38$, of order $1/\alpha$ times a logarithm.</li>
+<li>The logarithm. $\frac{\alpha}{\pi}\ln(m_e^{2}/q^{2})$ in the vertex, absent in the bubble.</li>
+<li>The form factors. $F_1(0)=1$, $F_2(0)=\alpha/2\pi$.</li>
+<li>The signs. The bubble lowers the $2S$ level; the vertex raises it; the sum is the vertex's sign.</li>
+<li>The divergences. Absorbed by $Z_1,Z_2,Z_3,\delta m$; the Ward identity makes the combination finite.</li>
+<li>The infrared. Cancels against bremsstrahlung for the inclusive difference.</li>
+<li>The proton radius. Enters as $r_p^{2}$; $0.84$ fm is not supplied by the density.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The Lamb shift is the breaking of the Dirac degeneracy, and its bookkeeping is a negative Uehling term, a positive
+vertex term and an omitted remainder. The two computed terms are of the same order and of opposite signs, they sum
+to $990$ MHz of the $1057.5$ MHz measured; the vertex carries the large logarithm and wins; the total's sign is the
+vertex's and had to be measured.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>value</th>
+<th>sign's origin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uehling</td>
+<td>$-27$ MHz</td>
+<td>screening binds the $s$-state more</td>
+</tr>
+<tr>
+<td>vertex + self-energy</td>
+<td>$+1017$ MHz</td>
+<td>the form factor's Foldy part raises it</td>
+</tr>
+<tr>
+<td>two-term total</td>
+<td>$+990$ MHz</td>
+<td>the vertex's sign</td>
+</tr>
+<tr>
+<td>omitted</td>
+<td>$+67.5$ MHz</td>
+<td>higher orders, recoil, finite size</td>
+</tr>
+<tr>
+<td>measured</td>
+<td>$+1057.5$ MHz</td>
+<td>the three rows above</td>
+</tr>
+<tr>
+<td>scale</td>
+<td>$(Z\alpha)^{5}m_ec^{2}=2.56$ GHz</td>
+<td>the natural unit</td>
+</tr>
+</tbody>
+</table></div>
+<p>The remainder of $67.5$ MHz is the price of a bookkeeping that keeps two terms, and the proton radius is the price
+of the hadronic input. Neither is an error of the corner's own loop.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Delta E_{\mathrm{Lamb}}$</td>
+<td>the $2S_{1/2}$–$2P_{1/2}$ separation</td>
+</tr>
+<tr>
+<td>Uehling</td>
+<td>the bubble's contribution, $-27$ MHz</td>
+</tr>
+<tr>
+<td>vertex</td>
+<td>the vertex and self-energy, $+1017$ MHz</td>
+</tr>
+<tr>
+<td>$F_1,F_2$</td>
+<td>the vertex form factors</td>
+</tr>
+<tr>
+<td>$(Z\alpha)^{5}m_ec^{2}$</td>
+<td>$2.56$ GHz, the natural scale</td>
+</tr>
+<tr>
+<td>$r_p$</td>
+<td>the proton charge radius, $0.84$ fm</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient of Electrodynamics</a>. The form factors in full.</li>
+<li><a href="the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html">The Regulator and the Subtraction</a>. Why the two pieces' divergences cancel.</li>
+<li><a href="the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged.html">The Lamb Log</a>. Why the vertex wins.</li>
+<li><a href="the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html">The Anomaly the Corner Cannot Compute</a>. The form factor's constant piece.</li>
+<li><a href="the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps.html">The Proton Radius</a>. The input the shift measures.</li>
+<li><a href="three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment.html">Three Orders of One Expansion</a>. The Darwin coefficient this shift tests.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

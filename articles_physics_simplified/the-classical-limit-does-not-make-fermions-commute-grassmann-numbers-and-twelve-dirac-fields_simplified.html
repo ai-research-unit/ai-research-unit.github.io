@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The commutator and the anticommutator both vanish as, but the classical limit of a Dirac field is a Grassmann-valued field, not a commuting one.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields"><strong>The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The commutator and the anticommutator both vanish as $h/2\pi\to0$, but the classical limit of a Dirac field is a Grassmann-valued field, not a commuting one. The vanishing removes the c-number $\hbar$ from $\{\psi,\psi^{\dagger}\}$, not the sign in $\psi\eta=-\eta\psi$. Spin–statistics survives the corner intact, and it is the one structural difference between the thirteen bosonic carriers and the twelve fermionic ones that the corner does not erase.</p>
+<p>$$
+\boxed{\;\lim_{h\to0}\{\psi_a,\psi_b^{\dagger}\}=0,
+\qquad
+\psi_a\psi_b=-\psi_b\psi_a\ \text{at every}\ h,
+\qquad
+13\neq12.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-different-zeros">1. Two different zeros</h3>
+<p>The equal-time algebra is</p>
+<p>$$
+\{\psi_a(\mathbf x),\psi_b^{\dagger}(\mathbf y)\}=\hbar\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y),
+\qquad
+\{\psi_a,\psi_b\}=0 .
+$$</p>
+<p>The first right-hand side carries $\hbar$ and goes to zero. The second is already zero and carries nothing. A vanishing commutator says two objects can be measured together; a vanishing anticommutator says two objects are odd. The corner makes the first true and leaves the second untouched.</p>
+<h3 id="2-the-grading-has-no-math7-in-it">2. The grading has no $\hbar$ in it</h3>
+<p>A Grassmann number obeys $\theta^{2}=0$ and $\theta\eta=-\eta\theta$. Neither relation contains $\hbar$, so neither can be reached by a limit in $\hbar$. The corner can move every continuous parameter — mass, normalisation, wave function — and cannot move a $\mathbb Z_2$.</p>
+<h3 id="3-the-density-is-even-so-it-is-safe">3. The density is even, so it is safe</h3>
+<p>The fermion row is a bilinear, $\bar\psi_f(i\gamma_\mu\partial_\mu-m_f)\psi_f$, and a bilinear in odd objects is even. The density commutes with itself, the action is a number, and every observable is a bilinear. That is why a classical fermion can have an energy density and a fluid description even though the field that generates them is odd.</p>
+<h3 id="4-the-count">4. The count</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>group</th>
+<th>carriers</th>
+<th>count</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>massless vectors</td>
+<td>photon, eight gluons</td>
+<td>$9$</td>
+</tr>
+<tr>
+<td>massive vectors</td>
+<td>$W^{+}$, $W^{-}$, $Z$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$h$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>Dirac fields</td>
+<td>six quarks, six leptons</td>
+<td>$12$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Thirteen even and twelve odd, twenty-five in all. The short-wavelength corner's domain is the sixteen massive or fermionic ones.</p>
+<h3 id="5-exclusion-survives-the-collapse">5. Exclusion survives the collapse</h3>
+<p>For a fermionic mode $N=a^{\dagger}a$ has eigenvalues $0$ and $1$, because $a^{\dagger2}=0$. The commutator $[N,a]=-\hbar a$ vanishes, so $N$ becomes a c-number; the spectrum does not change, because it came from the nilpotency. The corner collapses the superposition and keeps the exclusion.</p>
+<h3 id="6-the-classical-solution">6. The classical solution</h3>
+<p>A free Dirac solution is a plane-wave expansion whose amplitudes $b$ and $d^{\dagger}$ are Grassmann numbers; the spinors $u$ and $v$ are ordinary complex vectors. The oddness sits in the amplitudes, not in the spinors, and every bilinear built from them is ordinary.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the classical fermion is unobservable; its bilinears are ordinary functions.</li>
+<li>It does not claim the corner is trivial; it claims the corner is blind to one specific structure.</li>
+<li>It does not derive the spin–statistics theorem; it shows the theorem is not a statement about $\hbar$.</li>
+<li>It does not put colour into the algebra; colour is a multiplicity here.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Both the commutator and the anticommutator vanish in the classical limit.</li>
+<li>What vanishes is the c-number $\hbar$ on the right of the anticommutator, not the anticommutation relation.</li>
+<li>The classical Dirac field is therefore Grassmann-valued, with forty-eight odd components.</li>
+<li>The thirteen bosonic carriers become thirteen commuting fields; the asymmetry survives.</li>
+<li>Spin–statistics is a statement about a grading, and a grading is not a number that can be sent to zero.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The classical limit of twelve Dirac fields is twelve Grassmann-valued fields, because the limit removes the $\hbar$ in the anticommutator and cannot remove the minus sign in the exchange.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the representation theory, the promotion's full algebra, the Berezin-integral section, the comparison with the display, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two zeros; the grading argument; the evenness of the density; the count table; the exclusion spectrum; the shape of a classical solution.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

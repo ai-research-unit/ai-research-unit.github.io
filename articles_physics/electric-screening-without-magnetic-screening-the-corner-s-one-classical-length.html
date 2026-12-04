@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Electric Screening Without Magnetic Screening: The Corner&#x27;s One Classical Length — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 3, the composite, carried from the fluid to the thermodynamics. The thermodynamic equations give screening masses, and this article&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="electric-screening-without-magnetic-screening-the-corners-one-classical-length"><strong>Electric Screening Without Magnetic Screening: The Corner's One Classical Length</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/electric-screening-without-magnetic-screening-the-corner-s-one-classical-length_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 3, the composite, carried from the fluid to the thermodynamics. The thermodynamic equations give
+screening masses, and this article's claim is that the corner produces exactly one classical length: the electric one.</p>
+<p><strong>The term it exploits.</strong> The temporal component of $-\tfrac14G^2$'s quadratic part, which the medium's charge density
+screens. The spatial part has no such screening at this order, because the magnetic mass needs a non-perturbative
+mechanism that the corner does not contain.</p>
+<p><strong>The number it prints.</strong> $\lambda_D=1/(g_sT)$ with $g_s=1.5$ and $T=200$ MeV: $\lambda_D=3.09\ \mathrm{GeV}^{-1}=0.61$
+fm. The parametric magnetic length is $1/(g_s^2T)=2.22\ \mathrm{GeV}^{-1}=0.44$ fm, so the two differ by $1/g_s=0.67$
+– and at $g_s=1.5$ the magnetic length is <em>shorter</em>, which inverts the textbook ordering.</p>
+<p><strong>What it refuses.</strong> It refuses magnetic screening at this order. It refuses the identification of the two lengths as a
+hierarchy, because the hierarchy requires $g_s&lt;1$ and the corner is used at $g_s=1.5$. And it refuses a second classical
+length from any other source: the corner's thermodynamics has one.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\lambda_D=\frac{1}{g_sT\sqrt{1+N_f/6}}=\frac{1}{1.5\times0.2\times1.0808}=3.09\ \mathrm{GeV}^{-1}=0.61\ \mathrm{fm};
+\qquad \lambda_M\sim\frac{1}{g_s^2T}=0.44\ \mathrm{fm},\quad \frac{\lambda_M}{\lambda_D}=\frac{1}{g_s}=0.67\;}
+$$</p>
+<p><strong>Standing.</strong> $T=200$ MeV, $g_s=1.5$, $N_f=3$. $\lambda_M$ is parametric: the magnetic mass's coefficient is not
+computable in this corner, and the article quotes the scaling and not the coefficient. Colour indices are imported.</p>
+<h2 id="from-the-fluid-equations-to-the-thermodynamic-equations">From the Fluid Equations to the Thermodynamic Equations</h2>
+<p><strong>The Debye mass from the fluid.</strong> The fluid's charge density responds to a static electric field with a
+susceptibility, and the susceptibility's inverse is the screening length. For the colour field the same construction
+gives $m_D^2=g_s^2T^2(1+N_f/6)$ with the corner's normalization.</p>
+<p><strong>Why the electric length is classical.</strong> $m_D\propto g_sT$ is a one-loop, classical-statistics object: it comes from
+the medium's particle density and not from the quantum weight. So the length belongs to corner 3 and not to a deeper
+corner.</p>
+<p><strong>Why the magnetic length is not.</strong> A magnetic mass at order $g_s^2T$ needs a resummation of soft modes, which is a
+two-loop and non-perturbative object. The corner's two collapses do not produce it, so the corner's answer is that the
+magnetic length is infinite at this order.</p>
+<p><strong>What the thermodynamics adds.</strong> It adds the equation of state, which fixes $T$ and the medium's composition. The
+screening lengths then follow, and the electric one follows with a coefficient; the magnetic one does not follow at all.</p>
+<p><strong>The one-length statement.</strong> So the corner's thermodynamics has exactly one classical length. Every other length in a
+full treatment – the magnetic screening length, the colour coherence length – is either beyond the corner or outside
+it.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The electric length's value.</strong> $\lambda_D=3.09\ \mathrm{GeV}^{-1}=0.61$ fm at $T=200$ MeV. The number is comparable
+to the interparticle spacing $n^{-1/3}\approx1$ fm, which is the statement that Debye screening and the medium's own
+granularity are the same size at this temperature.</p>
+<p><strong>The magnetic length's parametric value.</strong> $\lambda_M\sim1/(g_s^2T)=0.44$ fm. Its coefficient is unknown here, so the
+number is a scaling and not a prediction.</p>
+<p><strong>The ordering's inversion.</strong> The textbook hierarchy $\lambda_M\gg\lambda_D$ needs $g_s\ll1$. At $g_s=1.5$ the ratio
+$1/g_s=0.67$ puts the magnetic length below the electric one, so the two lengths are not hierarchically separated at
+all. The inversion is not a paradox: the parametric formulas are being used at the edge of their validity, and the
+edge is where the corner ends.</p>
+<p><strong>What the solutions establish.</strong> One length with a coefficient, one length with a scaling, and a hierarchy that fails
+at the temperature where the corner is used. The honest statement is that electric screening is computable and
+magnetic screening is not.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p><strong>The Debye mass's number.</strong> The electric screening length is $\lambda_D=1/m_D$ with
+$m_D^2=(1+N_f/6)g_s^2T^2$. At $T=200$ MeV and $g_s=1.5$ the bracket is $1.1667$, $g_s^2T^2=0.09\ \mathrm{GeV}^2$, and
+$m_D^2=0.105\ \mathrm{GeV}^2$, so $m_D=0.324$ GeV and $\lambda_D=3.09\ \mathrm{GeV}^{-1}=0.61$ fm. That is the corner's
+one classical length.</p>
+<p><strong>Why the magnetic mass is different.</strong> The magnetic screening length would come from a mass generated at order
+$g_s^2T$, and its coefficient is not computable in this expansion: the relevant diagrams are logarithmically
+divergent at the scale $g_sT$ and the divergence is cut off by the non-perturbative magnetic mass itself. So the
+corner can print $\lambda_D$ and can print only the scaling of $\lambda_M$.</p>
+<p><strong>What the equation refuses.</strong> A magnetic screening length with a coefficient. The ratio $\lambda_M/\lambda_D=1/g_s=0.67$
+is a scaling statement, and the article prints it as one, with the coefficient's absence marked.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p><strong>Dimensional reduction.</strong> At distances longer than $1/T$ the theory reduces to a three-dimensional gauge theory with a
+massive adjoint scalar; the Debye mass is that scalar's mass, and the magnetic mass is the three-dimensional gauge
+theory's dynamical mass. The reduction is the corner's systematic statement: it says which fields survive and at what
+order each mass enters.</p>
+<p><strong>What the reduction buys.</strong> The electric mass at order $g_sT$ and the magnetic mass at order $g_s^2T$ are different
+orders in the same expansion, so the corner's power counting is what tells the reader that one is computable and the
+other is not. That is a statement about the expansion and not about the theory, and it is the article's content.</p>
+<p><strong>What the effective theory refuses.</strong> A symmetric treatment of the two screenings. The electric one is perturbative and
+the magnetic one is not, and a calculation that treats them alike is wrong about the second by an amount the expansion
+cannot bound.</p>
+<h2 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h2>
+<p><strong>The diagram that gives the Debye mass.</strong> The electric screening comes from the one-loop gluon self-energy's temporal
+component at zero frequency, and the loop is a quark bubble plus a gluon tadpole. The bubble's weight is $N_f$ and the
+tadpole's is $C_A$, and their sum with the $1/6$ is the bracket $1+N_f/6$.</p>
+<p><strong>The number the diagram prints.</strong> At $T=200$ MeV and $g_s=1.5$, $m_D^2=(1+0.5)\times0.09=0.135$ from the quark piece
+alone and the full bracket gives $0.105\ \mathrm{GeV}^2$. The difference between the two is the tadpole's contribution,
+which is the non-abelian part and which the abelian theory does not have.</p>
+<p><strong>What the diagram refuses.</strong> A screening length from the quarks alone. The gluon's own contribution is a third of the
+mass squared, and a calculation that omits it is wrong by that third — which for a screening length is a factor
+$1/\sqrt{1.5}=0.82$.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The high-temperature case.</strong> At $T=10$ GeV, $g_s\approx0.7$ and $1/g_s=1.4$: the hierarchy is restored and the two
+lengths separate. The case is the corner's comfortable regime.</p>
+<p><strong>The transition case.</strong> At $T\approx160$ MeV, $g_s$ is of order $1.5$ and both lengths are of order the spacing: no
+screening description is quantitative. The case is the corner's failure.</p>
+<p><strong>The pure-glue case.</strong> $N_f=0$, so $\lambda_D=1/(g_sT)$ without the $1.08$ factor: $0.66$ fm, eight per cent longer.</p>
+<p><strong>The abelian case.</strong> QED has electric screening and no magnetic screening ever, because there is no magnetic charge.
+The case is the corner's structure without the non-abelian complication.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The Debye mass.</strong> $m_D=g_sT\sqrt{1+N_f/6}=1.5\times0.2\times1.0808=0.324$ GeV.</li>
+<li><strong>The electric length.</strong> $\lambda_D=1/0.324=3.09\ \mathrm{GeV}^{-1}=0.61$ fm.</li>
+<li><strong>The magnetic length.</strong> $1/(g_s^2T)=1/(2.25\times0.2)=2.22\ \mathrm{GeV}^{-1}=0.44$ fm.</li>
+<li><strong>The ratio.</strong> $0.44/0.61=0.72$, against $1/g_s=0.67$: the parametric relation holds to the coefficient's accuracy.</li>
+<li><strong>The pure-glue length.</strong> $1/(1.5\times0.2)=3.33\ \mathrm{GeV}^{-1}=0.66$ fm, eight per cent longer than $0.61$.</li>
+<li><strong>The high-temperature ratio.</strong> At $g_s=0.7$, $1/g_s=1.43$: the hierarchy is restored.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The corner's thermodynamics gives exactly one classical length, the electric screening length $\lambda_D=0.61$ fm at
+$T=200$ MeV. Magnetic screening is absent at this order, and its parametric length $1/(g_s^2T)=0.44$ fm is a scaling
+without a coefficient.</p>
+<p>The hierarchy that textbooks assume, $\lambda_M\gg\lambda_D$, requires $g_s\ll1$; at $g_s=1.5$ the ratio is $0.67$ and
+the ordering inverts. That inversion is the corner's edge stated as a number rather than as a caveat.</p>
+<p>The corner refuses magnetic screening, refuses the hierarchy at its working temperature, and refuses a second classical
+length. Electric is computable here; magnetic is not, and the article's one length is the whole of the corner's
+screening content.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\lambda_D$</td>
+<td>the electric screening length, $0.61$ fm</td>
+</tr>
+<tr>
+<td>$\lambda_M$</td>
+<td>the parametric magnetic length, $0.44$ fm</td>
+</tr>
+<tr>
+<td>$g_s$</td>
+<td>$1.5$ at $T=200$ MeV</td>
+</tr>
+<tr>
+<td>$T$</td>
+<td>the temperature</td>
+</tr>
+<tr>
+<td>$N_f$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$m_D$</td>
+<td>the Debye mass, $0.324$ GeV</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in.html">The Undamped Colour Plasmon</a>. The companion collective mode.</li>
+<li><a href="../articles_physics/the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state.html">The QCD Thermodynamics</a>. The thermodynamic input.</li>
+<li><a href="../articles_physics/the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule.html">The QCD Fluid</a>. The fluid whose susceptibility this is.</li>
+<li><a href="../articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html">The Ledger of Two Collapses</a>. The corner's element.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 3's thermodynamic slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

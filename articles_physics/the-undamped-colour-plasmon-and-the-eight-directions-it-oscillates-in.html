@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Undamped Colour Plasmon and the Eight Directions It Oscillates In — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 3, the composite, carried to the fluid: first the loop weight is dropped, then the velocity. What remains is a classical colour field…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in"><strong>The Undamped Colour Plasmon and the Eight Directions It Oscillates In</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 3, the composite, carried to the fluid: first the loop weight is dropped, then the velocity.
+What remains is a classical colour field with a medium, and the medium's collective mode is this article's subject.</p>
+<p><strong>The term it exploits.</strong> The quadratic part of $-\tfrac14G^2$ around a background charge density, which is the mass
+term a plasma gives a gauge field. Its coefficient is the plasma frequency, and the coefficient's colour structure is
+the adjoint's.</p>
+<p><strong>The number it prints.</strong> $\omega_p^2=\tfrac13g_s^2T^2(1+N_f/6)$: at $g_s=1.5$ and $T=200$ MeV,
+$\omega_p^2=0.035\ \mathrm{GeV}^2$ and $\omega_p=187$ MeV. The mode is undamped at this order, and it oscillates in eight
+directions, one per generator.</p>
+<p><strong>What it refuses.</strong> It refuses damping at leading order: there is no Landau damping of the uniform colour oscillation
+in the collisionless limit. It refuses the abelian identification: the eight directions do not commute, so the
+oscillation's phase is a group element and not a number. And it refuses the mode's use where $g_s$ is large enough that
+the expansion that produced it has failed.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\omega_p^2=\tfrac13g_s^2T^2\left(1+\tfrac{N_f}{6}\right)
+=0.3333\times2.25\times0.04\times1.1667\ \mathrm{GeV}^2=0.0350\ \mathrm{GeV}^2,\qquad \omega_p=187\ \mathrm{MeV}\;}
+$$</p>
+<p><strong>Standing.</strong> $T=200$ MeV, $g_s=1.5$, $N_f=3$; the eight directions are $N_c^2-1=8$ with $N_c=3$ imported. The
+oscillation's amplitude is a vector in the adjoint.</p>
+<h2 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h2>
+<p><strong>The element.</strong> Corner 3's element is a classical colour field and a classical current. The fluid equations come from
+averaging the element over a medium, and the averaging keeps the field's quadratic structure while replacing the
+current by its mean.</p>
+<p><strong>The mass the medium gives.</strong> A medium of charged particles screens and polarizes, and the polarization's effect on a
+gauge field at zero momentum is a mass $\omega_p$. For the colour field the mass is the same construction applied to
+eight components.</p>
+<p><strong>The colour structure.</strong> The mass term is $\tfrac12\omega_p^2A^a_\mu A^{a\mu}$, and it is diagonal in the adjoint:
+the eight directions are independent at the quadratic level. The non-commutativity appears only at cubic order, where
+the oscillation's amplitude couples to itself.</p>
+<p><strong>Why the mode is undamped.</strong> Landau damping needs particles whose velocity matches the wave's phase velocity. For the
+uniform mode, $k=0$, the phase velocity is infinite and no particle matches it, so the damping vanishes. The result is
+that the colour plasmon, unlike a sound mode, has no collisionless damping at leading order.</p>
+<p><strong>What the fluid equations add.</strong> They add the hydrodynamic back-reaction: the field pushes the medium and the medium's
+flow feeds back. At leading order the back-reaction shifts $\omega_p$ by a term of order $g_s^2$, which is the corner's
+first correction and not part of its leading number.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The uniform mode.</strong> $A^a_\mu(t)=A^a_\mu(0)\cos(\omega_pt+\varphi^a)$, with eight independent phases. The phases are
+independent at this order and the amplitude's direction is fixed; at cubic order the direction precesses, which is the
+colour charge's precession appearing in the field.</p>
+<p><strong>The numbers.</strong> $\omega_p=187$ MeV, so the period is $2\pi/\omega_p=33.6\ \mathrm{GeV}^{-1}=6.6$ fm/$c$: one
+oscillation per $6.6$ fm, against interparticle spacings of order $1$ fm.</p>
+<p><strong>The temperature dependence.</strong> $\omega_p\propto g_sT$, so the mode's frequency grows with the temperature even as the
+coupling falls. At $T=2$ GeV with $g_s=0.9$, $\omega_p=\sqrt{0.3333\times0.81\times4\times1.1667}=1.12$ GeV: six times
+the $200$ MeV value.</p>
+<p><strong>What the solutions refuse.</strong> They refuse a damped mode at this order, refuse eight independent <em>observable</em> phases
+(each phase is a gauge-dependent label), and refuse a mode whose frequency is a physical mass: $\omega_p$ is a medium
+property and not a particle's mass.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p><strong>The dispersion the corner solves.</strong> A gluon propagating in a thermal bath obeys a dispersion relation with two
+branches: a transverse one with $\omega^2=k^2+\omega_p^2/2$ and a longitudinal one with $\omega^2=\omega_p^2/3+k^2$ at
+small $k$. The longitudinal branch is the undamped one at $k=0$: its frequency is $\omega_p/\sqrt3$, and it does not
+decay because the process that would decay it is kinematically forbidden at that momentum.</p>
+<p><strong>The number the branch prints.</strong> With $\omega_p^2=0.0350\ \mathrm{GeV}^2$ the longitudinal frequency is
+$\sqrt{0.0350/3}=\sqrt{0.01167}=0.108$ GeV, and the transverse one at $k=0$ is $\sqrt{0.0175}=0.132$ GeV. The two
+differ by a factor $\sqrt{3/2}=1.22$, which is the factor the Debye mass and the plasmon mass carry in any
+hard-thermal-loop calculation.</p>
+<p><strong>What the equation refuses.</strong> One plasmon mass. The bath has two, they differ by $1.22$, and a calculation that
+quotes "the" plasma frequency has chosen one branch without saying which.</p>
+<h2 id="the-applications">The Applications</h2>
+<p><strong>Eight directions, one frequency.</strong> The oscillation's amplitude is a vector in the adjoint, so the plasmon has eight
+polarisation states with the same frequency and different colour directions. At $T=200$ MeV and $\omega_p=187$ MeV the
+ratio $\omega_p/T=0.94$ is of order one, which is why the plasmon is a leading feature of the plasma and not a
+correction to a gas of free gluons.</p>
+<p><strong>What the applications do with it.</strong> The plasmon's frequency sets the screening of a moving colour charge, the energy
+loss of a jet and the rate of soft gluon emission. Each of those uses $\omega_p$ as an input and each inherits the
+branch ambiguity: the factor $1.22$ propagates into every one of them.</p>
+<p><strong>What the applications refuse.</strong> A perturbative plasmon. The frequency is of order the temperature, so the expansion
+parameter is $g_s=1.5$ and not $g_s^2$: the plasmon is a leading-order object in a coupling that is not small, and the
+corner's calculation of it is a calculation of the leading term of a series that does not converge.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p><strong>The hard-thermal-loop theory.</strong> At distances longer than $1/T$ the plasma is described by an effective theory in which
+the gluon's self-energy is the hard-thermal-loop one, and the propagator's poles are the two branches. The effective
+theory is the corner's systematic statement: it says which modes are dynamical at long wavelength and what their
+dispersion relations are.</p>
+<p><strong>What the effective theory buys.</strong> A derivation of the two branches and of the factor $\sqrt{3/2}$ between them,
+rather than an assertion of them. The factor is the ratio of the longitudinal and transverse self-energies at $k=0$, and
+it is a number the effective theory computes in one line.</p>
+<p><strong>What the effective theory refuses.</strong> A controlled expansion. The hard-thermal-loop self-energy is of order $g_s^2T^2$
+while the tree term is $k^2$, so the expansion parameter at $k\sim g_sT$ is $g_s^2T^2/(g_s^2T^2)=1$: the leading term
+is the whole answer, and the corrections are not small.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The abelian case.</strong> One direction, one phase, one frequency $\omega_p=eT/3$: the same construction with a single
+generator. The case is the limit in which "the eight directions" collapses to one.</p>
+<p><strong>The pure-glue case.</strong> $N_f=0$, so $\omega_p^2=\tfrac13g_s^2T^2$: a third smaller at the same coupling, because the
+quark loops are absent.</p>
+<p><strong>The zero-temperature case.</strong> $\omega_p\to0$ with $T$: the mode disappears and the corner has no collective
+excitation. The case is the boundary at which the fluid description has nothing to describe.</p>
+<p><strong>The strong-coupling case.</strong> At $g_s=3$, $\omega_p\approx0.37$ GeV at $T=200$ MeV and the expansion parameter
+$g_s^2/(4\pi)=0.72$ is not small; the mode's derivation has failed even though its formula still returns a number.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The frequency's square.</strong> $\tfrac13\times2.25\times0.04\times1.1667=0.0350\ \mathrm{GeV}^2$.</li>
+<li><strong>The frequency.</strong> $\sqrt{0.0350}=0.187$ GeV $=187$ MeV.</li>
+<li><strong>The period.</strong> $2\pi/0.187=33.6\ \mathrm{GeV}^{-1}=6.6$ fm/$c$, or about one oscillation per $6.6$ fm.</li>
+<li><strong>The eight directions.</strong> $N_c^2-1=9-1=8$.</li>
+<li><strong>The pure-glue value.</strong> $0.0350/1.1667=0.0300\ \mathrm{GeV}^2$, so $\omega_p=173$ MeV: a factor $1.08$ below the
+   three-flavour value.</li>
+<li><strong>The damping.</strong> Zero at $k=0$ in the collisionless limit, because no particle has infinite phase velocity.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Corner 3's fluid has one collective mode, the colour plasmon, with $\omega_p^2=\tfrac13g_s^2T^2(1+N_f/6)$. At
+$T=200$ MeV and $g_s=1.5$ it is $187$ MeV, and it is undamped at leading order because the uniform mode has no
+resonant particles.</p>
+<p>The mode oscillates in eight directions, one per generator, and the directions are independent only at the quadratic
+level: at cubic order the amplitude precesses, which is Wong's equation returning in the field.</p>
+<p>The corner refuses the damping, refuses the abelian identification of the eight phases, and refuses the mode where
+$g_s^2/(4\pi)$ is not small. The formula survives there; the derivation does not.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\omega_p$</td>
+<td>the plasma frequency, $187$ MeV</td>
+</tr>
+<tr>
+<td>$g_s$</td>
+<td>$1.5$ at $T=200$ MeV</td>
+</tr>
+<tr>
+<td>$T$</td>
+<td>the temperature, $200$ MeV</td>
+</tr>
+<tr>
+<td>$N_f$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$A^a_\mu$</td>
+<td>the colour field, eight components</td>
+</tr>
+<tr>
+<td>$k$</td>
+<td>the mode's momentum, zero here</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/electric-screening-without-magnetic-screening-the-corner-s-one-classical-length.html">Electric Screening Without Magnetic Screening</a>. The companion length.</li>
+<li><a href="../articles_physics/the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule.html">The QCD Fluid</a>. The fluid equations this mode solves.</li>
+<li><a href="../articles_physics/the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state.html">The QCD Thermodynamics</a>. The thermodynamic input.</li>
+<li><a href="../articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html">The Ledger of Two Collapses</a>. The corner's element.</li>
+<li><a href="../articles_physics/wong-s-equation-as-the-thomas-half-s-non-abelian-twin.html">Wong's Equation as the Thomas Half's Non-Abelian Twin</a>. The cubic-order precession.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 3's fluid slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

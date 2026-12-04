@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons — Biquaternion Universe</title>
+  <meta name="description" content="Claim. needs a theory-side length, and the nine massless vectors have none. The corner exists on sixteen of the twenty-five carriers — the three massive…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons"><strong>Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons</strong></h1>
+<p>----&gt; <a href="../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $\varepsilon=\lambda_m/(2\pi L)$ needs a theory-side length, and the nine massless vectors have none. The corner exists on sixteen of the twenty-five carriers — the three massive vectors, the twelve fermions and the scalar — so its domain is a proper subset of the roster. No other corner in the corpus has a restricted domain of this kind: the others take trivial values outside, this one does not exist.</p>
+<p>$$
+\boxed{\;\varepsilon=\frac{\hbar}{2\pi m c L};
+\qquad 3+12+1=16\ \text{of}\ 25;\qquad
+\text{undefined on the nine massless vectors}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-ratio-needs-two-lengths">1. A ratio needs two lengths</h3>
+<p>$$
+\phi=A(x)\,e^{iS(x)/\varepsilon},
+\qquad
+\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{\hbar}{2\pi mcL}.
+$$</p>
+<p>The envelope varies on the apparatus's scale $L$, the phase on the carrier's Compton scale $\lambda_m$. The theory must supply one of the two, and it supplies $\lambda_m$ through the mass.</p>
+<h3 id="2-massless-means-no-coordinate-not-a-large-one">2. Massless means no coordinate, not a large one</h3>
+<p>For a massless carrier $\lambda_m=\infty$ and $\varepsilon=\infty$ at every finite $L$. Its actual wavelength is set by the apparatus, $\lambda\sim2L$, so</p>
+<p>$$
+\varepsilon_\gamma\sim\frac{2L}{2\pi L}=\frac1\pi\approx0.32.
+$$</p>
+<p>The coordinate is pinned at order one, and no process makes it small without changing the apparatus.</p>
+<h3 id="3-the-domain-table">3. The domain table</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>group</th>
+<th>carriers</th>
+<th>$\lambda_m$</th>
+<th>$\varepsilon$ at $1$ cm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>photon, gluons</td>
+<td>$9$</td>
+<td>$\infty$</td>
+<td>undefined</td>
+</tr>
+<tr>
+<td>$W^{\pm}$, $Z$</td>
+<td>$3$</td>
+<td>$2.5\times10^{-18}$ m</td>
+<td>$3.9\times10^{-17}$</td>
+</tr>
+<tr>
+<td>fermions</td>
+<td>$12$</td>
+<td>$1.1\times10^{-18}$–$3.9\times10^{-13}$ m</td>
+<td>$1.8\times10^{-17}$–$6.1\times10^{-12}$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$1$</td>
+<td>$1.6\times10^{-18}$ m</td>
+<td>$2.5\times10^{-17}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sixteen of twenty-five. The last column spans five orders of magnitude, and the first row has no entry.</p>
+<h3 id="4-a-restricted-domain-not-a-trivial-value">4. A restricted domain, not a trivial value</h3>
+<p>The non-relativistic corner is defined for every carrier: a massless one has $v/c=1$, a trivial value but a value. The mean-field coordinate $1/N$ is defined for every carrier, with $N=1$ for the leptons. Only the short-wavelength coordinate needs a mass to exist at all. That is the difference between a domain restriction and a trivial endpoint.</p>
+<h3 id="5-the-physics-of-the-difference">5. The physics of the difference</h3>
+<p>A massive packet has a minimum spread, the Compton wavelength, and diffracts by $\lambda_m/L$. A photon packet has no minimum spread: it can be localised as sharply as the apparatus allows, and its diffraction is of order one in the same ratio. The theory-side floor is what makes the corner a small parameter.</p>
+<h3 id="6-the-discipline-for-the-corpus">6. The discipline for the corpus</h3>
+<p>The eikonal approximation for photons works, but its expansion parameter is the apparatus's $\lambda/L$, not a theory's. That is the geometric-optics limit of a boundary-value problem, not this corner. Booking it as this corner would be the mistake the restricted domain exists to prevent.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the photon has no short-wavelength behaviour; it claims the behaviour is not this corner.</li>
+<li>It does not claim masslessness is approximate; the nine have no mass row.</li>
+<li>It does not claim the polarisation count causes the restriction; the mass does.</li>
+<li>It does not claim the sixteen are otherwise alike; their $\varepsilon$ spans five orders.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The short-wavelength coordinate is the carrier's Compton wavelength over the apparatus's length.</li>
+<li>The nine massless vectors have no Compton wavelength, so the coordinate does not exist for them.</li>
+<li>The corner's domain is therefore sixteen of twenty-five carriers.</li>
+<li>It is the only corner whose domain is a proper subset for a reason of definition.</li>
+<li>Photon geometric optics is a different corner with an apparatus-side parameter.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The short-wavelength corner needs a carrier wavelength, so it exists on the sixteen massive or fermionic carriers and cannot be stated at all for the nine massless vectors.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the eikonal derivation, the solutions' discussion of packet spreading, the comparisons with the other corners, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the definition; the massless saturation; the domain table; the domain-versus-trivial-value distinction; the packet argument; the discipline for the corpus.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

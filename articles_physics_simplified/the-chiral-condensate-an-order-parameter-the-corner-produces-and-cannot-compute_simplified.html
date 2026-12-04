@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chiral Condensate: An Order Parameter the Corner Produces and Cannot Compute — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 6&#x27;s structured vacuum makes the bilinear&#x27;s expectation value non-zero, so the corner produces the chiral condensate as an order parameter.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chiral-condensate-an-order-parameter-the-corner-produces-and-cannot-compute"><strong>The Chiral Condensate: An Order Parameter the Corner Produces and Cannot Compute</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chiral-condensate-an-order-parameter-the-corner-produces-and-cannot-compute.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 6's structured vacuum makes the bilinear's expectation value non-zero, so the corner produces the chiral condensate as an order parameter. It cannot compute its value: $\langle\bar qq\rangle^{1/3}\approx250$ MeV is an input, and it is not a function of $\Lambda_3=142$ MeV alone – the ratio is $1.76$, the cubes' ratio $5.46$.</p>
+<p>$$
+\boxed{\;\langle\bar qq\rangle^{1/3}\approx250\ \mathrm{MeV}\ (\text{input});\qquad
+\Lambda_3=142\ \mathrm{MeV};\qquad \frac{250}{142}=1.76\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>6, the strong-coupling corner, effective theory</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$1/\alpha_s\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the bilinear $\bar qq$ in the vacuum</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$250$ MeV as an input; ratio $1.76$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>a computed value, the identification with $\Lambda$, matching as derivation</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-corner-produces">1. What the corner produces</h3>
+<p>A structured ground state, hence a non-zero $\langle\bar qq\rangle$: the order parameter of the chiral breaking exists.</p>
+<h3 id="2-why-it-cannot-compute-it">2. Why it cannot compute it</h3>
+<p>The value is a matrix element of a non-perturbative ground state. The expansion organises diagrams given the state and cannot produce it.</p>
+<h3 id="3-what-the-matching-supplies">3. What the matching supplies</h3>
+<p>The chiral effective theory below $\Lambda$ needs the condensate as an input; matching fixes it from the pion's decay constant and mass. That is a boundary condition.</p>
+<h3 id="4-the-shortfall-is-the-spectrums">4. The shortfall is the spectrum's</h3>
+<p>Whoever could compute the condensate could compute the hadron masses. The corner computes neither, for one reason.</p>
+<h3 id="5-the-numbers">5. The numbers</h3>
+<p>$(0.25)^3=1.56\times10^{-2}\ \mathrm{GeV}^3$; $(0.142)^3=2.86\times10^{-3}\ \mathrm{GeV}^3$; ratio $5.46$; linear ratio $1.76$.</p>
+<h3 id="6-the-two-inputs">6. The two inputs</h3>
+<p>$f_\pi=92$ MeV and the condensate are what the chiral theory takes from QCD; the corner supplies the theory's boundary and not its values.</p>
+<h3 id="7-the-deconfined-test">7. The deconfined test</h3>
+<p>The condensate vanishes at the transition while $\Lambda$ does not change: the order parameter is dynamical and not a scale.</p>
+<h3 id="8-what-the-corner-refuses">8. What the corner refuses</h3>
+<p>A computed condensate, $\langle\bar qq\rangle=\Lambda^3$, and the matching read as derivation.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corner's vacuum breaks chiral symmetry, so the condensate exists.</li>
+<li>Its value, $250$ MeV, is an input the corner cannot compute.</li>
+<li>It is not $\Lambda_3=142$ MeV: the ratio is $1.76$ and the cubes' ratio $5.46$.</li>
+<li>The matching at $\Lambda$ supplies the value as a boundary condition.</li>
+<li>The corner refuses a computed value, the $\Lambda$ identification, and matching-as-derivation.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The corner produces the chiral condensate as an order parameter and cannot compute it: $250$ MeV is an input, not $142$ MeV's function, and the factor $1.76$ between them marks the matching boundary.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The effective-theory discussion in full, the solutions' detail, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: what the corner produces and withholds; why the shortfall is the spectrum's; the numbers; the matching boundary; and the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

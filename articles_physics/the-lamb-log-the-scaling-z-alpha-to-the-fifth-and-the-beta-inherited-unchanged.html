@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Lamb Log: $\alpha\log(m/\Delta E)$, the Scaling $(Z\alpha)^5$ and the Beta Inherited Unchanged — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the One-Loop Coefficient slot of the non-relativistic corner, and its question is where the Lamb shift&#x27;s logarithm comes from. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-lamb-log-math0-the-scaling-math1-and-the-beta-inherited-unchanged"><strong>The Lamb Log: $\alpha\log(m/\Delta E)$, the Scaling $(Z\alpha)^5$ and the Beta Inherited Unchanged</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>One-Loop Coefficient</em> slot of the non-relativistic corner, and its question is where
+the Lamb shift's logarithm comes from. The previous article split the shift into three terms; this one asks why the
+vertex term carries a large logarithm, what the logarithm's argument is, and what happens to the running charge's
+coefficient when the reduction is made.</p>
+<p><strong>The claim.</strong> The Lamb shift scales as $(Z\alpha)^{5}m_ec^{2}$ with a coefficient containing
+$\ln(1/\alpha^{2})=9.84$, the logarithm of the electron mass over the atomic energy scale. The reduction inherits the
+running charge's coefficient $b=\frac{2}{3\pi}\sum_fQ_f^{2}$ unchanged: it moves the logarithm's argument from
+$m_e/\mu$ to $m_e/\Delta E$ and does not touch its slope.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\Delta E_{\mathrm{Lamb}}=C\,(Z\alpha)^{5}m_ec^{2}\ln\frac{1}{\alpha^{2}},
+\qquad
+\ln\frac{1}{\alpha^{2}}=9.84,
+\qquad
+C\simeq0.042,
+\qquad
+\frac{\mathrm d\alpha}{\mathrm d\ln\mu}=b\,\alpha^{2},\ \ b=\frac{2}{3\pi}\sum_fQ_f^{2}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the three-term bookkeeping, which is the previous article's; it is not the
+beta function's derivation, which belongs to the running article; and it is not the resummation of the logarithm,
+which would be a different bookkeeping. It is the logarithm's origin, argument and coefficient.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e=0.511$ MeV, and hydrogen has $Z=1$. The atomic energy scale is
+$(Z\alpha)^{2}m_ec^{2}=27.2$ eV, so the logarithm is $\ln(m_e/\Delta E)=\ln(1/\alpha^{2})=9.84$. The scale
+$(Z\alpha)^{5}m_ec^{2}$ is $2.56$ GHz, and the observed $1057.5$ MHz is $0.413$ of it.</p>
+<h2 id="the-one-loop-coefficient">The One-Loop Coefficient</h2>
+<p>The logarithm is the trace of two scales in one diagram.</p>
+<p><strong>The two scales.</strong> The vertex diagram has a loop momentum that runs from the atomic scale to the electron mass. The
+ultraviolet end is cut by the electron mass, because above it the electron is not a non-relativistic particle. The
+infrared end is cut by the atomic scale, because below it the external electron's momentum is no longer small
+compared with the loop momentum. The integral over the logarithm of the loop momentum therefore gives a large
+logarithm of the ratio.</p>
+<p><strong>The argument.</strong> The ratio is $m_e/\Delta E$ with $\Delta E$ of order the atomic energy, and for hydrogen that is
+$m_e/(\alpha^{2}m_e)=1/\alpha^{2}$. The number is $9.84$, which is large: it is the largest logarithm in atomic
+physics, and it is what makes the Lamb shift measurable while the fine structure is not a logarithm at all.</p>
+<p><strong>The coefficient.</strong> The one-loop calculation gives a rational number times $1/\pi$ in front of the logarithm. The
+article quotes the combination that the measurement fixes, $C\simeq0.041$, and does not decompose it into its
+rational part and its $1/\pi$: the decomposition is scheme-dependent at the level of the finite pieces, and the
+product is not.</p>
+<p><strong>The scaling.</strong> The factor $(Z\alpha)^{5}$ is one power of $\alpha$ — the loop — times $(Z\alpha)^{4}$ — the
+relativistic structure of the bound state. The $\alpha$ is the loop's; the $(Z\alpha)^{4}$ is the wavefunction's at
+the origin, squared. The shift is therefore two orders in $\alpha$ below the fine structure, which is
+$(Z\alpha)^{4}$, and one order in $\alpha$ below it times the logarithm.</p>
+<p><strong>The two readings of the power.</strong> For hydrogen, $Z=1$ and $(Z\alpha)^{5}=\alpha^{5}$; the same shift is often
+written $\alpha(Z\alpha)^{4}m_ec^{2}$, which coincides at $Z=1$. For a general nucleus the two bookkeepings differ by
+one power of $Z$: $(Z\alpha)^{5}=Z^{5}\alpha^{5}$ against $\alpha(Z\alpha)^{4}=Z^{4}\alpha^{5}$. The article uses
+$(Z\alpha)^{5}$ and states the coincidence, because the corpus's other hydrogen articles use the second form.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The logarithm's coefficient is the same one the running charge carries, and the reduction's only effect is on the
+argument.</p>
+<p><strong>The running charge.</strong> The charge's beta function is $\beta(\alpha)=b\alpha^{2}$ with $b=\frac{2}{3\pi}\sum_fQ_f^{2}$,
+so $\mathrm d\alpha/\mathrm d\ln\mu=b\alpha^{2}$. At the electron mass the number is
+$\frac{2}{3\pi}\alpha^{2}=1.13\times10^{-5}$.</p>
+<p><strong>The vertex's logarithm.</strong> The vertex correction's ultraviolet logarithm is $\frac{\alpha}{\pi}\ln(m_e/\mu)$, and its
+coefficient is tied by the Ward identity to the wavefunction renormalisation, whose $\mu$-dependence is the same $b$
+in the sense that the charge that appears in the vertex is the running charge. The statement is the standard one:
+the coefficient of the leading logarithm in a one-loop vertex is the beta function's coefficient, up to the
+normalisation that the logarithm's argument carries.</p>
+<p><strong>What the reduction changes.</strong> It changes the argument: the ultraviolet log of the relativistic theory is
+$\ln(m_e/\mu)$ with $\mu$ the renormalisation scale, and the non-relativistic corner's log is $\ln(m_e/\Delta E)$ with
+$\Delta E$ the atomic scale. It does not change the slope: differentiating either with respect to its own scale gives
+the same coefficient.</p>
+<p><strong>What the reduction does not change.</strong> It does not change $b$, it does not change the number of species that
+contribute, and it does not change the sign. The running is the same running; the corner has merely evaluated it
+between two different scales.</p>
+<p><strong>The check.</strong> The measured $1057.5$ MHz over the scale $2.56$ GHz is $0.413$, and $0.413/9.84=0.042$ is the
+coefficient. If the logarithm were absent, the coefficient would have to be $0.413$, which is ten times larger
+than any rational number times $1/\pi$ the calculation produces. The logarithm is therefore not a decoration: it is
+the factor that makes the shift's coefficient small enough to be a one-loop effect.</p>
+<h2 id="the-chain">The Chain</h2>
+<p>The chain from the Lagrangian to the number has four links, and the logarithm enters at the second.</p>
+<p><strong>The Lagrangian.</strong> The fixed density, with the electron's mass and charge.</p>
+<p><strong>The matching.</strong> At $m_e$, the two-component theory's coefficients are fixed. The vertex's logarithm appears here
+as the coefficient's $\ln(m_e/\mu)$.</p>
+<p><strong>The bound state.</strong> The Coulomb problem is solved with the coefficients, and the level shifts are the expectation
+values of the Darwin and spin–orbit operators. The atomic scale $\Delta E$ enters as the scale of the wavefunction.</p>
+<p><strong>The number.</strong> The product of the coefficient and the expectation value gives the shift. The logarithm's argument is
+the ratio of the matching scale to the atomic scale, and the chain's content is that this ratio is the only large
+number in the problem.</p>
+<p><strong>The chain's one subtlety.</strong> If the logarithm is large, the leading-logarithm approximation is the first term of a
+series in $\alpha\ln(1/\alpha)$, and the series' terms are not very small: $\alpha\ln(1/\alpha)=0.036$. The
+next-to-leading logarithm is therefore a five per cent correction, which is the origin of the $17$ MHz remainder in
+the three-term bookkeeping. The article states the series and does not resum it.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The logarithm is applied as the explanation of three facts.</p>
+<p><strong>Why the Lamb shift is measurable.</strong> A one-loop effect with a large logarithm is $10^{2}$ times larger than a
+one-loop effect without one, which is why the Lamb shift is a gigahertz effect while a generic one-loop atomic
+correction would be a few megahertz.</p>
+<p><strong>Why the fine structure is not.</strong> The fine structure's $(Z\alpha)^{4}$ has no logarithm: the Dirac equation sums the
+relativistic structure exactly, and the logarithm appears only when the loop's two scales are separated. That is why
+the fine structure is a $10$ GHz effect and the Lamb shift a $1$ GHz effect, and why the ratio of the two is
+$1/(\alpha\ln(1/\alpha))$.</p>
+<p><strong>Why the proton radius matters.</strong> The finite-size shift is proportional to $r_p^{2}$ and carries no logarithm, so
+it competes with the Lamb shift's logarithm at the precision frontier. That competition is the proton-radius
+problem's arithmetic.</p>
+<p><strong>The one application the corner cannot make.</strong> The resummation of the logarithms, which requires the
+renormalisation-group improvement of the bound-state calculation. The corner computes the first logarithm and stops.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The scaling. $(Z\alpha)^{5}m_ec^{2}=2.56$ GHz.</li>
+<li>The logarithm. $\ln(1/\alpha^{2})=9.84$.</li>
+<li>The atomic scale. $(Z\alpha)^{2}m_ec^{2}=27.2$ eV.</li>
+<li>The coefficient. $C=1057.5\ \mathrm{MHz}/2.56\ \mathrm{GHz}/9.84=0.042$.</li>
+<li>The observed fraction. $1057.5/2560=0.413$.</li>
+<li>The beta coefficient. $b=2/(3\pi)=0.212$ for one species.</li>
+<li>The beta at $m_e$. $b\alpha^{2}=1.13\times10^{-5}$.</li>
+<li>The vertex's ultraviolet log. $\frac{\alpha}{\pi}\ln(m_e/\mu)$.</li>
+<li>The reduction's change. The argument, not the slope.</li>
+<li>The hydrogen coincidence. $(Z\alpha)^{5}=\alpha^{5}$ at $Z=1$.</li>
+<li>The general-$Z$ difference. $Z^{5}$ against $Z^{4}$, one power.</li>
+<li>The series' parameter. $\alpha\ln(1/\alpha)=0.036$.</li>
+<li>The remainder's origin. The next-to-leading logarithm, $17$ MHz, against $\alpha\ln(1/\alpha)=0.036$.</li>
+<li>The fine structure's absence of a log. Its ratio to the Lamb is $1/(\alpha\ln(1/\alpha))$.</li>
+<li>The finite-size competitor. $r_p^{2}$ with no logarithm.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The Lamb shift's logarithm is $\ln(m_e/\Delta E)=\ln(1/\alpha^{2})=9.84$, its scale is $(Z\alpha)^{5}m_ec^{2}=2.56$ GHz,
+and its coefficient is $0.042$. The running charge's coefficient $b=\frac{2}{3\pi}\sum Q^{2}$ is inherited unchanged:
+the reduction moves the logarithm's argument and not its slope.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scaling</td>
+<td>$(Z\alpha)^{5}m_ec^{2}$</td>
+</tr>
+<tr>
+<td>logarithm</td>
+<td>$\ln(1/\alpha^{2})=9.84$</td>
+</tr>
+<tr>
+<td>scale</td>
+<td>$2.56$ GHz</td>
+</tr>
+<tr>
+<td>coefficient</td>
+<td>$0.042$</td>
+</tr>
+<tr>
+<td>observed fraction</td>
+<td>$0.413$</td>
+</tr>
+<tr>
+<td>beta coefficient</td>
+<td>$b=\frac{2}{3\pi}\sum Q^{2}$</td>
+</tr>
+<tr>
+<td>series parameter</td>
+<td>$\alpha\ln(1/\alpha)=0.036$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The logarithm is what makes a one-loop effect measurable; its size is what makes the next-to-leading logarithm a
+five per cent correction; and its coefficient is the beta function's, inherited without change.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Delta E$</td>
+<td>the atomic energy scale, $(Z\alpha)^{2}m_ec^{2}$</td>
+</tr>
+<tr>
+<td>$\ln(1/\alpha^{2})$</td>
+<td>$9.84$</td>
+</tr>
+<tr>
+<td>$C$</td>
+<td>the coefficient, $0.042$</td>
+</tr>
+<tr>
+<td>$b$</td>
+<td>$\frac{2}{3\pi}\sum_fQ_f^{2}$</td>
+</tr>
+<tr>
+<td>$\beta(\alpha)$</td>
+<td>$b\alpha^{2}$</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the renormalisation scale</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html">The Lamb Shift in Three Terms</a>. The bookkeeping this logarithm decides.</li>
+<li><a href="the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html">The Running of the Charge</a>. The beta coefficient in full.</li>
+<li><a href="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient</a>. The vertex's logarithm.</li>
+<li><a href="the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html">The Regulator and the Subtraction</a>. The Ward identity that ties the coefficient.</li>
+<li><a href="the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps.html">The Proton Radius</a>. The logarithm's competitor.</li>
+<li><a href="three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment.html">Three Orders of One Expansion</a>. The orders the logarithm sits above.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

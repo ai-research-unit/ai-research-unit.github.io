@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ledger of Two Collapses in a Non-Abelian Theory: Terms That Survive and Charges That Precess — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 3, the composite: first, then. It is the only corner that takes two coordinates, and this article keeps its ledger: which terms of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess"><strong>The Ledger of Two Collapses in a Non-Abelian Theory: Terms That Survive and Charges That Precess</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 3, the composite: first $h/2\pi\to0$, then $v/c\to0$. It is the only corner that takes two
+coordinates, and this article keeps its ledger: which terms of the density survive the two collapses, and what happens
+to the colour charge while they happen.</p>
+<p><strong>The terms it deletes.</strong> The first collapse deletes the loop weight, so the $\theta$ term's contribution and every
+$\alpha_s/\pi$ correction go; the second deletes the lower spinor components and the magnetic interaction's
+relativistic structure. What survives is $-\tfrac14G^2$ as a static field, the bilinear as a two-component kinetic
+term, and the mass as a constant.</p>
+<p><strong>The number it prints.</strong> Four terms in, two survive non-trivially: the curvature square becomes $-\tfrac43\alpha_s/r$
+and the bilinear becomes the kinetic term plus the magnetic moment. The colour charge is not a number but a vector, and
+it precesses with $\omega=g_sB$; the colour-singlet charge does not precess at all.</p>
+<p><strong>What it refuses.</strong> It refuses the commutation of the two collapses: $h$ then $v$ and $v$ then $h$ differ at order
+$\alpha_s v^2$, and the difference is the running coupling inside the potential. It refuses the $\theta$ term's
+survival, and it refuses a "classical non-relativistic" theory in which the colour charge is a fixed label.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\mathcal L\;\xrightarrow[h\to0]{}\;\mathcal L_{\text{cl}}\;\xrightarrow[v/c\to0]{}\;
+\psi^\dagger\Big(iD_0+\tfrac{\vec D^{\,2}}{2m}\Big)\psi-\tfrac14G^2+\frac{c_F}{2m}\psi^\dagger\vec\sigma\cdot g_s\vec B\psi;
+\qquad \frac{dQ^a}{d\tau}=-g_sf^{abc}u^\mu A^b_\mu Q^c\;}
+$$</p>
+<p><strong>Standing.</strong> $C_F=\tfrac43$; $\alpha_s(2\ \mathrm{GeV})=0.2672$; the two-collapse result is the corner's density, and
+the precession equation is the colour charge's. Colour indices are imported.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p><strong>The first collapse's ledger.</strong> Sending $h/2\pi\to0$ removes the loop weight. The $\theta$ term is a total derivative
+at this order, so its contribution vanishes; the $G^2$ term becomes a classical field strength's square; the bilinear
+becomes a classical Dirac current; the mass term a constant. Two terms change character and two become bookkeeping.</p>
+<p><strong>The second collapse's ledger.</strong> Sending $v/c\to0$ then removes the lower components. The bilinear becomes a
+two-component kinetic term plus the magnetic moment coupling; the $G^2$ term, already static, becomes the Coulomb
+potential's source; the mass term stays constant; the $\theta$ term is already gone.</p>
+<p><strong>What survives, term by term.</strong> The curvature square survives as the potential; the bilinear survives as kinetic plus
+magnetic; the mass survives as a constant; the $\theta$ term does not survive. So the corner's density has three
+pieces and one deletion, and the deletion is the only one that the first collapse made.</p>
+<p><strong>Why the order matters.</strong> Collapsing $h$ first gives a potential with a fixed coupling; collapsing $v$ first gives
+NRQCD, whose potential has a running coupling and a tower of $1/m^2$ operators. The two differ at order
+$\alpha_s v^2=0.2672\times0.25=0.067$: seven per cent, which is small but not zero. So the two collapses do not
+commute, and corner 3 is the ordered pair and not the intersection.</p>
+<p><strong>The non-abelian addition.</strong> Neither collapse touches the colour algebra, so the corner keeps $\mathfrak{su}(3)$
+intact and the colour charge remains an eight-component object. A theory with two collapses and no colour would have a
+charge that is a number; this one has a charge that is a vector, and the vector moves.</p>
+<h2 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h2>
+<p><strong>The colour charge's equation.</strong> The charge obeys $dQ^a/d\tau=-g_sf^{abc}u^\mu A^b_\mu Q^c$, the Wong equation's
+second half. It is a precession: the charge's magnitude $\sum_aQ^aQ^a$ is conserved, and its direction rotates with
+angular velocity $g_sA$.</p>
+<p><strong>The singlet's exception.</strong> A colour-singlet charge has $Q^a=0$ for every $a$, so it does not precess. Every
+observable state's charge is a singlet, so the precession is invisible in the spectrum and visible only in the
+intermediate states.</p>
+<p><strong>Why this is not a detail.</strong> The precession is what makes the non-abelian theory's force different from eight copies
+of electromagnetism: the charge's direction changes along the trajectory, so the force at one time is not the force at
+the next. The corner's trajectory is therefore a trajectory in colour space as well as in spacetime.</p>
+<p><strong>The precession's size.</strong> $\omega=g_sB$: at $g_s=1.5$ and a field of $0.5$ GeV$^2$ (a modest hadronic scale) the
+frequency is $0.75$ GeV, comparable to the binding. So the precession is not a slow rotation superimposed on the
+motion; it is of the same order as the motion.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The static solution.</strong> The field equation with a static source gives the Coulomb potential, and the ledger's
+curvature square is what supplies it. The corner's solution is $-C_F\alpha_s/r$ with $C_F=\tfrac43$.</p>
+<p><strong>The trajectory's solution.</strong> The Wong equations with a Coulomb field give a precessing charge on a Kepler orbit. The
+orbit's shape is Kepler's; the charge's orientation is not constant. The two motions have different periods in general,
+so the trajectory is not periodic in colour space.</p>
+<p><strong>The ledger's arithmetic.</strong> Four terms, one deleted, one constant, two dynamical. Of the two dynamical, one is the
+potential's source and one is the kinetic term. So the corner's model is a two-term model, and the article's claim is
+that this count is the corner's definition.</p>
+<p><strong>What the solutions refuse to be.</strong> They refuse to be a one-collapse model: a $v/c\to0$ alone leaves a running
+coupling, and an $h\to0$ alone leaves relativity. The two-collapse model is the one that has neither, and that is its
+content.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p><strong>What the two collapses leave.</strong> The equation the ledger produces is a Schrödinger equation with a colour-Coulomb
+potential, a $c_F$ spin term and a precession equation for the colour charge. The potential's coefficient is
+$-C_F\alpha_s/r$, the spin term's is $c_F/(2m)$, and the precession's is $g_sf^{abc}u^\mu A^b_\mu$. None of the three
+is a loop correction: all three are tree, and all three survive both limits.</p>
+<p><strong>What the equation cannot say.</strong> It cannot say what happens at large $r$, because the potential it keeps is the
+short-distance one; it cannot say what the colour charge does when the field is strong, because the precession is
+linear in $A$; and it cannot say what the spin does beyond the leading $1/m$ term. Those three silences are the ledger's
+debits, and they are the reason the corner is a corner.</p>
+<p><strong>What the equation refuses.</strong> A spin-independent dynamics. The $c_F$ term is $1/m$-suppressed and survives, so the
+collapsed theory has spin physics at leading relativistic order. An abelian collapse would leave the same term with
+$c_F=1$ and no colour; here $c_F$ itself is corrected by $\alpha_s/\pi$, which is the next corner's business.</p>
+<h2 id="the-chain">The Chain</h2>
+<p><strong>Two collapses, and the order matters.</strong> The chain is $\mathcal L\to\mathcal L_{\text{cl}}\to\mathcal L_{\text{NR}}$,
+and the two steps do not commute: collapsing the velocity first keeps a theory whose coupling still runs, and
+collapsing the loop first keeps a classical theory whose velocities are still relativistic. The difference is the
+cross term $\alpha_s v^2$, which at $\alpha_s=0.2672$ and $v^2=0.25$ is $0.067$ — six per cent, and not negligible.</p>
+<p><strong>What each step costs.</strong> The first step deletes the loop corrections to the coefficients, which at two loops is
+$1.41\times10^{-3}$; the second deletes the $1/m^2$ tower beyond its first rung, which is $v^2=0.25$ of the leading
+term. So the second step is the expensive one in charm, by a factor $177$, and the first step is the expensive one in
+bottom, where $v^2=0.1$ and the tower is cheaper.</p>
+<p><strong>What the chain establishes.</strong> An order of limits that matters, a cross term of six per cent, and a cost that moves
+from one step to the other as the quark gets heavier. The ledger's arithmetic is the reason the corpus treats the
+composite corner as a corner in its own right and not as two corners applied in sequence.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The abelian case.</strong> In QED the charge does not precess, the two collapses commute at this order, and the ledger has
+three terms. The non-abelian case differs in the precession and in the non-commutation.</p>
+<p><strong>The pure-gauge case.</strong> No bilinear, no mass: the ledger keeps one term and the potential has no source. The case is
+the corner's skeleton.</p>
+<p><strong>The heavy-quark case.</strong> $v^2$ small, so the second collapse is clean and the first's residual ($\alpha_s$) is the
+larger error. The case inverts the two errors' sizes.</p>
+<p><strong>The light-quark case.</strong> Neither collapse is clean and the ledger's two dynamical terms are the same size. The case is
+the corner's failure at the light end.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The two collapses' non-commutation.</strong> $\alpha_sv^2=0.2672\times0.25=0.0668$, so the order matters at seven per
+   cent.</li>
+<li><strong>The charge's conservation.</strong> $\sum_aQ^aQ^a$ is conserved by the precession equation, since $f^{abc}$ is
+   antisymmetric.</li>
+<li><strong>The precession's frequency.</strong> $\omega=g_sB=1.5\times0.5=0.75$ GeV at the quoted values.</li>
+<li><strong>The ledger's count.</strong> Four terms: one deleted, one constant, two dynamical.</li>
+<li><strong>The singlet's charge.</strong> $Q^a=0$ for all $a$, so the precession is zero and the singlet's motion is Kepler's
+   exactly at this order.</li>
+<li><strong>The potential's coefficient.</strong> $C_F\alpha_s=\tfrac43\times0.2672=0.3563$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Corner 3 takes two coordinates, and its ledger has four entries: the curvature square survives as the potential, the
+bilinear as kinetic plus magnetic, the mass as a constant, and the $\theta$ term is deleted by the first collapse.</p>
+<p>The two collapses do not commute: the difference is $\alpha_sv^2=0.067$, the running coupling inside the potential.
+And the non-abelian charge is a vector that precesses with $\omega=g_sB$, which is why the corner's trajectory is a
+trajectory in colour space.</p>
+<p>The corner refuses the commutation, refuses the $\theta$ term's survival, and refuses a theory in which the colour
+charge is a fixed label. The last refusal is the whole non-abelian content of the corner.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$h/2\pi$</td>
+<td>the first coordinate</td>
+</tr>
+<tr>
+<td>$v/c$</td>
+<td>the second coordinate</td>
+</tr>
+<tr>
+<td>$\theta$</td>
+<td>the vacuum angle, deleted by the first collapse</td>
+</tr>
+<tr>
+<td>$Q^a$</td>
+<td>the colour charge vector, eight components</td>
+</tr>
+<tr>
+<td>$g_s$</td>
+<td>the coupling, $1.5$ at hadronic scales</td>
+</tr>
+<tr>
+<td>$C_F$</td>
+<td>$\tfrac43$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/wong-s-equation-as-the-thomas-half-s-non-abelian-twin.html">Wong's Equation as the Thomas Half's Non-Abelian Twin</a>. The precession equation's other half.</li>
+<li><a href="../articles_physics/static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first.html">Static Chromo–Coulomb</a>. The solution the ledger's first term produces.</li>
+<li><a href="../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html">Colour–Coulomb</a>. The one-collapse version.</li>
+<li><a href="../articles_physics/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop.html">The Angle the Classical Limit Cannot See</a>. The $\theta$ term and the first collapse.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 3's origin slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

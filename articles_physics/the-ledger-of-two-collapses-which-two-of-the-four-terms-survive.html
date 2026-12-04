@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ledger of Two Collapses: Which Two of the Four Terms Survive — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Density and the Action from the Force slot of the composite corner, and its question is what is left of the interaction when the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ledger-of-two-collapses-which-two-of-the-four-terms-survive"><strong>The Ledger of Two Collapses: Which Two of the Four Terms Survive</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Density and the Action from the Force</em> slot of the composite corner, and its question
+is what is left of the interaction when the two limits are taken in order. Corner 3 is not a new coordinate: it is
+the composition $h/2\pi\to0$ followed by $v/c\to0$. The article keeps the ledger of what the first collapse leaves,
+what the second removes, and what remains when both have been paid.</p>
+<p><strong>The claim.</strong> The double limit keeps two of the four interaction terms: the instantaneous Coulomb term and the
+$1/c^{2}$ current–current term. The charge–current term is odd in $v/c$ and vanishes; the longitudinal current–current
+term is absorbed into the Coulomb term's $O(v^{2})$ correction. The two losses are of different kinds and at
+different orders: the loop cut deletes the magnetic field's own dynamics exactly — with no loop there is no
+correction to the $\frac12|\nabla\times\mathbf A|^{2}$ coefficient and none to the $\frac12(\nabla A_0)^{2}$ one, and the
+deletion is exact — while the velocity cut deletes the transverse current–current term only to leading order, at
+$O(v^{2})$, and its deletion is the one that carries the $(Z\alpha)^{2}$ price. The remainder is therefore one exact
+number, the spin label $\frac12$, and one series, $(Z\alpha)^{4}=2.8\times10^{-9}$. No other corner can draw the
+distinction, because elsewhere a deletion is either exact or approximate and never both.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{D}}=\sum_a\frac12m_av_a^{2}
++\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})}{r},
+\qquad
+\text{two terms survive, two do not}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the Darwin Lagrangian's derivation, which is the next article's; it is not
+the non-relativistic corner's reduction, which removes the antiparticle in one step; and it is not a new corner of
+the density. It is the composition of two corners already taken, and the ledger of the double deletion.</p>
+<p><strong>Standing.</strong> The charge is $e$, the masses $m_a$, and the two limits are $h/2\pi\to0$ and $v/c\to0$. The
+$(Z\alpha)^{4}$ remainder is $2.8\times10^{-9}$ of $m_ec^{2}$, and the spin label is exactly $\frac12$. The
+interaction is expanded to order $1/c^{2}$; the terms beyond it are the next order's.</p>
+<h2 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h2>
+<p>The two collapses are operations on different objects, and the order matters.</p>
+<p><strong>The first collapse.</strong> $h/2\pi\to0$ removes the loop. The field becomes a classical Dirac field, the pair channel
+closes, and the coefficients of the effective action lose their $\alpha$ series. The first collapse changes the
+<em>content</em>: what diagrams exist.</p>
+<p><strong>The second collapse.</strong> $v/c\to0$ removes the small component. The Dirac field becomes a two-component Pauli field,
+the antiparticle leaves the spectrum if it had not already, and the interaction's expansion begins. The second
+collapse changes the <em>representation</em>: which components exist.</p>
+<p><strong>Why the order is fixed.</strong> The two collapses do not commute in their bookkeeping. If $v/c\to0$ is taken first, the
+theory is still quantum and the reduction's coefficients carry the loop's $\alpha/\pi$; if $h/2\pi\to0$ is taken
+first, the coefficients are exactly one and the reduction is the classical Darwin one. The corpus takes the
+classical limit first, and the ledger is written for that order. The composition's remainder is therefore the
+classical one, $(Z\alpha)^{4}$, and not the quantum one, which would carry $\alpha/\pi$.</p>
+<p><strong>What the order buys.</strong> A ledger with no loop in it. Every entry is a classical term of the interaction's $1/c$
+expansion, and the entries can be counted exactly. That is the point of the composite corner: it is the one place
+where the interaction's expansion is the whole story.</p>
+<h2 id="the-ledger">The Ledger</h2>
+<p>The interaction is expanded in $1/c$, and at order $1/c^{2}$ there are four structures. The ledger's four entries are
+these, and only two survive.</p>
+<p><strong>The Coulomb term.</strong> The instantaneous scalar interaction,
+$-\frac{e^{2}}{4\pi r}$, is the $1/c^{0}$ term. It survives: the second collapse keeps it, and it is the largest
+term of the interaction.</p>
+<p><strong>The charge–current term.</strong> The term $\mathbf j\cdot\mathbf A$ with the vector potential of a moving charge is odd in
+$v/c$: it changes sign when the current is reversed. For a static pair it vanishes, and the second collapse removes
+it. Its absence is the statement that a static charge does not couple to the other's vector potential at this order.</p>
+<p><strong>The transverse current–current term.</strong> The magnetic interaction between two current elements is even in $v/c$ and
+of order $1/c^{2}$. It survives: it is the term that the Darwin Lagrangian carries, and it is the one that the next
+article computes exactly at its order.</p>
+<p><strong>The longitudinal current–current term.</strong> The piece of the current–current interaction along the separation
+combines with the $O(v^{2})$ correction to the Coulomb term. It does not disappear; it merges. The merged object is
+the Darwin interaction,
+$\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})]$,
+and it is the second survivor.</p>
+<p><strong>The ledger in one table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>order</th>
+<th>under $v/c\to0$</th>
+<th>fate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coulomb</td>
+<td>$1/c^{0}$</td>
+<td>kept</td>
+<td>survives</td>
+</tr>
+<tr>
+<td>charge–current</td>
+<td>$1/c^{1}$</td>
+<td>odd in $v/c$</td>
+<td>vanishes</td>
+</tr>
+<tr>
+<td>transverse current–current</td>
+<td>$1/c^{2}$</td>
+<td>even</td>
+<td>survives</td>
+</tr>
+<tr>
+<td>longitudinal current–current</td>
+<td>$1/c^{2}$</td>
+<td>even</td>
+<td>merges with Coulomb's $O(v^{2})$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why "two of four" is the right count.</strong> Two structures survive as independent terms — the Coulomb and the Darwin
+combination — one vanishes, and one is absorbed into a survivor. The count of independent survivors is two, and the
+count of deleted structures is one with one merger. The article states both counts because the ledger is a
+bookkeeping and the bookkeeping must be exact.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p>The double limit's field equations are the Coulomb and Ampère system, and the next article prices the missing
+displacement current.</p>
+<p><strong>The matter's equation.</strong> The charges obey Newton's law with the Coulomb and Darwin forces:</p>
+<p>$$
+m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\hat{\mathbf r}_{ab}}{r_{ab}^{2}}
++\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\hat{\mathbf r})\hat{\mathbf r}}{r_{ab}}\Bigr]+\cdots .
+$$</p>
+<p><strong>The field's equation.</strong> The scalar potential is the instantaneous Coulomb potential, and the vector potential is
+the instantaneous Ampère potential of the currents. There is no displacement current, and the next article shows
+what that costs.</p>
+<p><strong>The equation's symmetry.</strong> The system is Galilean, not Lorentz, invariant: the Darwin Lagrangian is the
+Galilean-invariant $1/c^{2}$ approximation of the relativistic interaction, and its invariance group is the Galilean
+group with $c$ as a parameter. The second collapse has changed the symmetry group, and the change is exact at the
+order kept.</p>
+<p><strong>The remainder.</strong> The terms beyond $1/c^{2}$ are of order $1/c^{4}$, and their size in the bound state is
+$(Z\alpha)^{4}=2.8\times10^{-9}$ relative to $m_ec^{2}$. That is the ledger's second entry: the expansion's next
+order, which the double collapse omits.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The solutions are the two-body orbits with the Darwin interaction, and they are the classical limit of the
+hydrogen-like bound states.</p>
+<p><strong>The two-body problem.</strong> The Darwin Lagrangian is a function of the two positions and velocities, and its
+Hamiltonian gives the orbits. The $1/c^{2}$ terms produce the fine structure of the classical orbits: the
+relativistic correction to the kinetic energy and the magnetic interaction between the currents.</p>
+<p><strong>The bound state.</strong> For two charges of opposite sign the Darwin interaction is attractive in the Coulomb part and
+repulsive in the magnetic part, and the net $1/c^{2}$ correction is the classical fine structure. The
+spin-independent part of the quantum fine structure is this correction; the spin-dependent part is not in the
+Lagrangian, because the spin is put in by hand.</p>
+<p><strong>The exact number.</strong> The spin label $\frac12$ is exact at every stage: the two-component field is a spin-$\frac12$
+field, the representation is unchanged by either collapse, and the label is not renormalised by anything the double
+limit does. That is the ledger's first entry, and it is the only entry that is an exact number rather than a series.</p>
+<p><strong>The series' entry.</strong> The energy's error is $(Z\alpha)^{4}m_ec^{2}=1.45\times10^{-3}$ eV, and the relative error is
+$(Z\alpha)^{4}=2.8\times10^{-9}$. The double collapse's accuracy is therefore the fine structure's order, which is
+why the corner is the natural home of the classical fine structure and not of the Lamb shift.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The two limits. $h/2\pi\to0$ then $v/c\to0$.</li>
+<li>The order's effect. Classical coefficients first, then the reduction; the remainder is classical.</li>
+<li>The Coulomb term. $-\frac{e^{2}}{4\pi r}$, $1/c^{0}$, survives.</li>
+<li>The charge–current term. Odd in $v/c$, vanishes for a static pair.</li>
+<li>The transverse current–current term. Even, $1/c^{2}$, survives.</li>
+<li>The longitudinal current–current term. Merges with the Coulomb $O(v^{2})$ correction.</li>
+<li>The Darwin interaction. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})]$.</li>
+<li>The independent survivors. Two.</li>
+<li>The deleted structures. One vanished, one merged.</li>
+<li>The remainder. $(Z\alpha)^{4}=2.8\times10^{-9}$.</li>
+<li>The remainder in energy. $(Z\alpha)^{4}m_ec^{2}=1.45\times10^{-3}$ eV.</li>
+<li>The exact number. The spin label $\frac12$, unchanged by either limit.</li>
+<li>The symmetry. Galilean at order $1/c^{2}$.</li>
+<li>The next order. $1/c^{4}$, omitted.</li>
+<li>The corner's use. The classical fine structure, not the Lamb shift.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The composite corner takes two collapses in a fixed order and keeps two of the interaction's four structures. The
+Coulomb term survives, the charge–current term vanishes, the transverse current–current term survives, and the
+longitudinal one merges with the Coulomb correction. The remainder is the exact spin label $\frac12$ and the series
+$(Z\alpha)^{4}=2.8\times10^{-9}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>ledger entry</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>survivors</td>
+<td>Coulomb, Darwin combination</td>
+</tr>
+<tr>
+<td>vanished</td>
+<td>charge–current</td>
+</tr>
+<tr>
+<td>merged</td>
+<td>longitudinal current–current</td>
+</tr>
+<tr>
+<td>exact remainder</td>
+<td>spin $\frac12$</td>
+</tr>
+<tr>
+<td>series remainder</td>
+<td>$(Z\alpha)^{4}=2.8\times10^{-9}$</td>
+</tr>
+<tr>
+<td>symmetry</td>
+<td>Galilean</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ledger's use is to fix what the corner can be asked: the classical fine structure of a two-body system, with the
+spin as an exact label and the next relativistic order as its error.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$h/2\pi\to0$</td>
+<td>the first collapse</td>
+</tr>
+<tr>
+<td>$v/c\to0$</td>
+<td>the second collapse</td>
+</tr>
+<tr>
+<td>$\mathbf r_{ab}$</td>
+<td>the separation of charges $a$ and $b$</td>
+</tr>
+<tr>
+<td>$\hat{\mathbf r}$</td>
+<td>the unit separation</td>
+</tr>
+<tr>
+<td>Darwin interaction</td>
+<td>the $1/c^{2}$ survivor</td>
+</tr>
+<tr>
+<td>$(Z\alpha)^{4}$</td>
+<td>$2.8\times10^{-9}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error.html">The Darwin Lagrangian</a>. The survivor computed exactly at its order.</li>
+<li><a href="ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes.html">Ampère Without Maxwell's Addition</a>. The field equation the double limit leaves.</li>
+<li><a href="the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have.html">The Plasma Frequency</a>. The corner's collective mode.</li>
+<li><a href="debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length.html">Debye Screening</a>. The corner's other length.</li>
+<li><a href="the-lagrangian-and-the-pauli-equation.html">The Lagrangian and the Pauli Equation</a>. The reduction taken without the classical limit first.</li>
+<li><a href="the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html">The Direction the Remainder Grows</a>. What the other ordering's loop would add.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Photon Gas at Dimension Eight: $\alpha^2(T/m_e)^4$ and the Casimir Coefficient — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Applications slot of the low-energy corner, and its question is what the dimension-8 operator does to a photon gas. The operator…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-photon-gas-at-dimension-eight-math0-and-the-casimir-coefficient"><strong>The Photon Gas at Dimension Eight: $\alpha^2(T/m_e)^4$ and the Casimir Coefficient</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Applications</em> slot of the low-energy corner, and its question is what the dimension-8
+operator does to a photon gas. The operator is the electron's loop's remnant, and a photon gas at temperature $T$
+samples it at momenta of order $T$. The article asks for the correction's scaling, its size, and its boundary
+counterpart in the Casimir effect.</p>
+<p><strong>The claim.</strong> The dimension-8 four-photon operator corrects the Stefan–Boltzmann energy density by
+$\alpha^{2}(T/m_e)^{4}$ relative, and the same operator corrects the Casimir pressure by
+$\alpha^{2}/(m_e d)^{4}$ relative. At $T=m_e$ the first is of order $10^{-4}$; at $T=300$ K it is
+$3.5\times10^{-34}$; at a micrometre separation the second is $1.8\times10^{-27}$.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\frac{\delta\rho}{\rho_{\mathrm{SB}}}\sim-\alpha^{2}\Bigl(\frac{T}{m_e}\Bigr)^{4},
+\qquad
+\frac{\delta P_{\mathrm C}}{P_{\mathrm C}}\sim-\alpha^{2}\frac{1}{(m_ed)^{4}},
+\qquad
+\alpha^{2}=5.3\times10^{-5}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the Euler–Heisenberg Lagrangian's derivation, which the effective-theory
+article carries; it is not the Casimir force's calculation, which the free-regulator article carries; and it is not a
+claim that either correction is measurable. It is the two consequences of one operator, with their sizes stated
+honestly.</p>
+<p><strong>Standing.</strong> The temperature is $T$, the plate separation $d$, the coefficient
+$c_1=\alpha^{2}/(90m_e^{4})=2\alpha^{2}/(180m_e^{4})$, and $\alpha^{2}=5.325\times10^{-5}$. The Stefan–Boltzmann
+density is $\pi^{2}T^{4}/15$ and the Casimir pressure $\pi^{2}/(240d^{4})$; both are quoted in units with
+$h/2\pi=c=k_B=1$.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p>The operator is the effective theory's dimension-8 term, and the gas samples it thermally.</p>
+<p><strong>The operator.</strong> $\mathcal L_{\mathrm{eff}}\supset c_1(F^{2})^{2}$ with $c_1=\alpha^{2}/(90m_e^{4})$. The operator is
+four field strengths, so it contributes at fourth order in the fields and at order $\alpha^{2}$ in the coupling.</p>
+<p><strong>The thermal sampling.</strong> A photon gas at temperature $T$ has field strengths of order $T^{2}$, so
+$(F^{2})^{2}\sim T^{8}$ and the operator's contribution to the energy density is
+$c_1T^{8}\sim\alpha^{2}T^{8}/m_e^{4}=\rho_{\mathrm{SB}}\times\alpha^{2}(T/m_e)^{4}$. The scaling is fixed by the
+operator's dimension and needs no loop.</p>
+<p><strong>The sign.</strong> The coefficient $c_1$ is positive, and the operator's contribution to the pressure is negative in the
+Euler–Heisenberg convention: the vacuum's polarisation screens the field. The article states the sign because it is
+the operator's, and the magnitude is the scaling's.</p>
+<p><strong>The coefficient's status.</strong> The pure number multiplying $\alpha^{2}(T/m_e)^{4}$ requires the thermal average of
+$(F^{2})^{2}$ over the photon gas, a free-field computation. The article quotes the scaling and states that the
+number is of order one; it does not derive the number, because the article's claim is the scaling and the size, and
+the number is a separate calculation.</p>
+<p><strong>The regime.</strong> The expansion requires $T\ll m_e$: above the electron's mass the electron pairs are in the gas and
+the effective theory has been replaced by the full theory. At $T=m_e$ the expansion's parameter is one, and the
+correction is of order $\alpha^{2}$, the series' first term only.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The operator is applied in the photon gas's thermodynamics and in the Casimir effect's boundary.</p>
+<p><strong>The Stefan–Boltzmann correction.</strong> At $T=m_e=5.9\times10^{9}$ K the relative correction is
+$\alpha^{2}=5.3\times10^{-5}$: a five parts in a hundred thousand correction to the blackbody law at the electron's
+threshold. The application is the early universe's, and the correction is the electron's loop's.</p>
+<p><strong>The cold gas's correction.</strong> At $T=300$ K the ratio is $T/m_e=5.06\times10^{-8}$, its fourth power
+$6.6\times10^{-30}$, and the correction $3.5\times10^{-34}$. The application is the laboratory's, and the
+correction is far below any measurement.</p>
+<p><strong>The Casimir pressure's correction.</strong> The same operator with the plates' field strengths gives a relative
+correction $\alpha^{2}/(m_ed)^{4}$. At $d=1\ \mu$m the ratio $m_ed=4.1\times10^{5}$, its fourth power
+$2.9\times10^{22}$, and the correction $1.8\times10^{-27}$. The application is the Casimir experiment's, and the
+correction is unobservable.</p>
+<p><strong>The Casimir coefficient.</strong> The pure number multiplying $\alpha^{2}/(m_ed)^{4}$ is the Casimir coefficient the
+title names, and it is a property of the plate geometry and the operator's tensor structure. The article states
+that the coefficient exists and that its size is the correction's, and does not compute it. The same operator
+corrects the free energy and the pressure with one coefficient, because the free energy is a function of $d$ alone:
+the pressure is minus the derivative of $F/A$ with respect to $d$, so a $d^{-3}$ coefficient $\pi^{2}/720$ becomes
+the $d^{-4}$ coefficient $\pi^{2}/240$, the exponent $3$ being the only factor that moves, and the relative
+correction $\alpha^{2}/(m_ed)^{4}$ is untouched. At $T\to0$ the free energy is the only thermodynamic quantity left, and the
+corner's whole thermodynamic content is that one number.</p>
+<p><strong>The two consequences' comparison.</strong> The photon gas's correction is a bulk effect at $T$; the Casimir's is a
+boundary effect at $d$. Both are the same operator's, and both are fourth-order in the scale ratio. The comparison
+is the article's, and its lesson is that the dimension-8 operator is invisible at laboratory scales and visible only
+where the scale ratio is of order one.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The gas's thermodynamics is finite, and the operator's contribution is its only correction.</p>
+<p><strong>The free gas's finite part.</strong> The Stefan–Boltzmann density is the free field's, and the dimension-8 operator's
+contribution is a finite correction: no counterterm is needed, because the operator's coefficient is the matched
+one.</p>
+<p><strong>The Casimir's subtraction.</strong> The Casimir pressure is a difference of vacuum energies, and the difference is
+finite. The dimension-8 operator's contribution is the difference's correction, and it is finite for the same
+reason.</p>
+<p><strong>The regulator's role.</strong> The gas's high-frequency modes are cut by the temperature, and the plate's by the
+separation; neither needs a new regulator. The article states it because the corner's two applications are
+regulation-free.</p>
+<p><strong>The check.</strong> The correction's scaling follows from the operator's dimension alone, and the check is the power of
+$T$ and of $d$. A different power would signal a different operator, and the powers are the article's test.</p>
+<h2 id="from-the-fluid-equations-to-the-thermodynamic-equations">From the Fluid Equations to the Thermodynamic Equations</h2>
+<p>The gas's thermodynamics is the fluid's, and the operator's correction is a term in the equation of state.</p>
+<p><strong>The fluid's equation of state.</strong> The photon gas's pressure and density are related by $p=\rho/3$, and the
+dimension-8 operator breaks the relation at fourth order: $p=\rho/3+c_1T^{8}/m_e^{4}$ with the coefficient's sign
+from the Euler–Heisenberg convention.</p>
+<p><strong>The entropy's correction.</strong> The entropy density is the temperature derivative of the pressure, so the operator's
+correction is $s=s_{\mathrm{SB}}+4c_1T^{7}/m_e^{4}$, and the correction's relative size is again
+$\alpha^{2}(T/m_e)^{4}$.</p>
+<p><strong>The specific heat's correction.</strong> The specific heat's correction is the entropy's temperature derivative, and it
+carries the same suppression. The three thermodynamic functions' corrections are the same operator's, and the
+article states the unity because it is the operator's dimension.</p>
+<p><strong>The equation of state's parameter.</strong> The ratio $p/\rho$ deviates from $1/3$ by $\alpha^{2}(T/m_e)^{4}$, and the
+deviation is the parameter a cosmological photon gas's perturbation theory uses. The application is the early
+universe's, and the deviation's smallness is the scale ratio's.</p>
+<p><strong>The thermodynamic consistency.</strong> The corrections satisfy the thermodynamic identities because they come from one
+Lagrangian, and the consistency is the check that the operator's thermodynamics is coherent. The article states it
+because a term added to the pressure alone would violate the identities.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The operator. $c_1(F^{2})^{2}$, dimension 8.</li>
+<li>The coefficient. $c_1=\alpha^{2}/(90m_e^{4})$.</li>
+<li>The gas's scaling. $\alpha^{2}(T/m_e)^{4}$.</li>
+<li>The Stefan–Boltzmann density. $\pi^{2}T^{4}/15$.</li>
+<li>The correction at $T=m_e$. $\alpha^{2}=5.3\times10^{-5}$.</li>
+<li>The correction at $300$ K. $3.5\times10^{-34}$.</li>
+<li>The Casimir's scaling. $\alpha^{2}/(m_ed)^{4}$.</li>
+<li>The Casimir pressure. $\pi^{2}/(240d^{4})$.</li>
+<li>The correction at $1\ \mu$m. $1.8\times10^{-27}$.</li>
+<li>The regime. $T\ll m_e$.</li>
+<li>The sign. Negative, screening.</li>
+<li>The subtraction. None needed.</li>
+<li>The coefficient's status. Of order one; not derived here.</li>
+<li>The power check. Fourth order in both ratios.</li>
+<li>The lesson. Invisible at laboratory scales.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The dimension-8 four-photon operator corrects the photon gas by $\alpha^{2}(T/m_e)^{4}$ and the Casimir pressure by
+$\alpha^{2}/(m_ed)^{4}$. Both are the same operator's, both are fourth order in a scale ratio, and both are
+negligible at laboratory scales and of order $\alpha^{2}$ only where the ratio is one.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>expression</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gas, $T=m_e$</td>
+<td>$\alpha^{2}$</td>
+<td>$5.3\times10^{-5}$</td>
+</tr>
+<tr>
+<td>gas, $T=300$ K</td>
+<td>$\alpha^{2}(T/m_e)^{4}$</td>
+<td>$3.5\times10^{-34}$</td>
+</tr>
+<tr>
+<td>Casimir, $d=1\ \mu$m</td>
+<td>$\alpha^{2}/(m_ed)^{4}$</td>
+<td>$1.8\times10^{-27}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The article's point is that the same dimension-8 operator has two consequences with the same scaling, and that its
+visibility is a statement about the scale ratio and not about the coupling.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$T$</td>
+<td>the gas's temperature</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>the plates' separation</td>
+</tr>
+<tr>
+<td>$m_ed$</td>
+<td>the Casimir ratio</td>
+</tr>
+<tr>
+<td>$\rho_{\mathrm{SB}}$</td>
+<td>$\pi^{2}T^{4}/15$</td>
+</tr>
+<tr>
+<td>$P_{\mathrm C}$</td>
+<td>$\pi^{2}/(240d^{4})$</td>
+</tr>
+<tr>
+<td>$c_1$</td>
+<td>$\alpha^{2}/(90m_e^{4})$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html">Matching the Electron Out</a>. The operator's coefficient.</li>
+<li><a href="the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one.html">The Box Behind the Four-Photon Vertex</a>. The operator's origin.</li>
+<li><a href="dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html">Dimension-Six Four-Fermion Operators</a>. Why the correction is at dimension 8.</li>
+<li><a href="the-free-regulator-the-vacuum-energy-and-the-casimir-difference.html">The Free Regulator, the Vacuum Energy and the Casimir Difference</a>. The Casimir subtraction.</li>
+<li><a href="the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes.html">The Deleted $F^4$ Tower</a>. The tower in the classical limit.</li>
+<li><a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html">The Effective Theory</a>. The background's polarisation.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

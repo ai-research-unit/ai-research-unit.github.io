@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>&#x27;t Hooft&#x27;s Planar Limit: The Two Small Parameters at $N=3$ — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 5 takes at fixed. At the two parameters are and: both of order one, so the planar limit is an exact bookkeeping and not an approximation. It…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="t-hoofts-planar-limit-the-two-small-parameters-at-math0"><strong>'t Hooft's Planar Limit: The Two Small Parameters at $N=3$</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 5 takes $1/N\to0$ at fixed $g_s^2N$. At $N=3$ the two parameters are $1/N=0.333$ and $g_s^2N=4\pi\alpha_sN=4.44$: both of order one, so the planar limit is an exact bookkeeping and not an approximation. It fixes $N$ scalings – meson mass $N^0$, width $N^{-1}$, baryon mass $N^1$ – and delivers no small expansion parameter.</p>
+<p>$$
+\boxed{\;\text{planar weight: }N^{2-2h}(g_s^2N)^{V};\qquad \frac{1}{N}=0.333,\qquad g_s^2N=4.44\ \text{at }N=3\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>5, the planar corner</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$1/N\to0$ at fixed $g_s^2N$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the colour sum's power of $N$ against the coupling's $g_s$</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$1/N=0.333$, $g_s^2N=4.44$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>the limit as an approximation, separate tuning, planar results as predictions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-two-parameters">1. The two parameters</h3>
+<p>The colour sum gives a power of $N$, the coupling a power of $g_s$; the surviving combination is $g_s^2N$ and the remainder is $1/N$.</p>
+<h3 id="2-the-genus-ordering">2. The genus ordering</h3>
+<p>At fixed $g_s^2N$ and $N\to\infty$, planar graphs dominate and each handle costs $1/N^2$. The ordering is exact in the limit.</p>
+<h3 id="3-what-the-limit-keeps">3. What the limit keeps</h3>
+<p>Meson masses $N^0$ and widths $N^{-1}$; baryon masses $N^1$. The two sectors' scalings differ, and that difference is the limit's main structure.</p>
+<h3 id="4-what-it-drops">4. What it drops</h3>
+<p>Non-planar diagrams ($1/N^2$ each), quark loops ($1/N$), non-planar colour flows. These drops are the definition, not an approximation.</p>
+<h3 id="5-the-numbers-at-math29">5. The numbers at $N=3$</h3>
+<p>$1/N=0.333$; $g_s^2=4\pi\times0.1179=1.4815$, so $g_s^2N=4.444$. Neither is small.</p>
+<h3 id="6-the-genus-series-terms">6. The genus series' terms</h3>
+<p>Order one, then $0.111$, then $0.012$: a geometric-looking fall whose coefficients nevertheless grow factorially in a full treatment.</p>
+<h3 id="7-the-baryons-per-quark-mass">7. The baryon's per-quark mass</h3>
+<p>$0.94/3=0.313$ GeV; five colours would give $1.57$ GeV. Only the baryon's mass grows with $N$; the meson's does not.</p>
+<h3 id="8-what-the-corner-refuses">8. What the corner refuses</h3>
+<p>The limit as an approximation, the separate tuning of the two parameters, and a leading planar number read as a prediction.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The planar limit's parameters are $1/N$ and $g_s^2N$.</li>
+<li>At $N=3$ they are $0.333$ and $4.44$: neither is small.</li>
+<li>The limit fixes the $N$ scalings: meson $N^0$, width $N^{-1}$, baryon $N^1$.</li>
+<li>Its first correction is a third and its coupling combination exceeds one.</li>
+<li>The corner refuses the limit as an approximation and planar numbers as predictions.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>At $N=3$ the planar limit's two parameters, $1/N=0.333$ and $g_s^2N=4.44$, are both of order one, so 't Hooft's limit is an exact bookkeeping of colour factors and not an expansion with a small parameter.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The origin-of-the-model discussion, the solutions' detail, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two parameters and their values; the genus ordering; the $N$ scalings; what the limit drops; and the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

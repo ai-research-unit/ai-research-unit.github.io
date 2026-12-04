@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Solutions slot of the composite corner, and its question is what length the corner&#x27;s screening produces. The Debye length is a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="debye-screening-math0-and-where-math1-re-enters-a-classical-length"><strong>Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Solutions</em> slot of the composite corner, and its question is what length the corner's
+screening produces. The Debye length is a classical length: $\lambda_D=\sqrt{\epsilon_0kT/ne^{2}}$ contains no
+$h/2\pi$. The article asks where the constant re-enters, and the answer is the degeneracy.</p>
+<p><strong>The claim.</strong> The Debye length is classical and contains no $h/2\pi$, but the same screening formula, written
+through the compressibility, becomes the Thomas–Fermi length when the gas is degenerate, and the Thomas–Fermi
+length contains $h$ explicitly: $\lambda_{TF}\propto h\,n^{-1/6}/\sqrt{m}$. The constant re-enters through the
+density of states, and the crossover is at $kT\sim E_F$.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\lambda_D=\sqrt{\frac{\epsilon_0kT}{ne^{2}}}=6.9\times10^{-7}\ \mathrm{m}
+\quad(n=10^{20}\ \mathrm{m^{-3}},\ T=10^{4}\ \mathrm{K}),
+\qquad
+\lambda_{TF}=\sqrt{\frac{\epsilon_0E_F}{ne^{2}}}=1.0\times10^{-10}\ \mathrm{m}
+\quad(n=10^{28}\ \mathrm{m^{-3}})
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the kinetic theory of screening, which needs the dielectric function; it is
+not the plasma-frequency article, which is the corner's dynamical mode; and it is not a claim that the corner's
+Debye length is wrong. It is the corner's length, its classicality, and the place where the constant comes back.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e$, the density $n$, the temperature $T$. The Debye length's value is
+for a laboratory plasma; the Thomas–Fermi length's is for a metal's conduction density with
+$E_F=(h^{2}/2m_e)(3n/8\pi)^{2/3}=1.8$ eV. The screening length is the inverse of the screening wavenumber,
+$k_s^{2}=\lambda_s^{-2}$.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The screened potential is the corner's solution, and its length comes from the charge's response.</p>
+<p><strong>The mechanism.</strong> Place a test charge in the electron gas. The gas redistributes: electrons are attracted, the
+potential is screened, and the screened potential is
+$\phi=\frac{q}{4\pi\epsilon_0 r}e^{-r/\lambda_D}$. The length $\lambda_D$ is where the exponential has fallen by
+$1/e$.</p>
+<p><strong>The derivation.</strong> Poisson's equation with the linearised Boltzmann response,
+$\delta n=n(e\phi/kT)$, gives
+$\nabla^{2}\phi-\lambda_D^{-2}\phi=-q\delta^{3}(\mathbf r)/\epsilon_0$, and the solution is the screened Coulomb
+potential. The derivation uses the classical distribution, and that is where the classicality enters: the
+Boltzmann factor is the $h/2\pi\to0$ limit of the Fermi distribution.</p>
+<p><strong>The length's content.</strong> $\lambda_D$ is the distance over which the gas can rearrange its charge. It grows with the
+temperature, because a hotter gas has more thermal energy to spend on rearrangement, and shrinks with the density
+and the charge, because a denser or more strongly charged gas screens more effectively.</p>
+<p><strong>The degeneracy.</strong> When $kT$ falls below the Fermi energy the Boltzmann response is replaced by the degenerate
+response, $\delta n=\frac32n\,\delta\mu/E_F$, and the screening length becomes
+$\lambda_{TF}=\sqrt{\epsilon_0E_F/ne^{2}}$. The two lengths are the same formula with the thermal energy replaced by
+the Fermi energy.</p>
+<p><strong>Where $h$ enters.</strong> The Fermi energy contains $h$: $E_F\propto h^{2}n^{2/3}/m_e$. The Thomas–Fermi length is
+therefore $\lambda_{TF}\propto h\,n^{-1/6}/\sqrt{m_ee^{2}/\epsilon_0}$, and the constant is explicit. The Debye
+length's classicality is the classicality of the Boltzmann factor, not of the screening formula.</p>
+<p><strong>The unified form.</strong> Both lengths are the inverse square root of the charge's response:
+$k_s^{2}=\frac{e^{2}}{\epsilon_0}\frac{\partial n}{\partial\mu}$, with $\partial n/\partial\mu=n/kT$ classical and
+$\frac32n/E_F$ degenerate. The formula is the corner's, and the constant enters through $\partial n/\partial\mu$.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p>The screening is a solution of the corner's field equation with a constitutive response, and the response is where
+the two regimes differ.</p>
+<p><strong>The corner's equation.</strong> $\nabla^{2}\phi=-\rho/\epsilon_0$ with $\rho=-e\,\delta n$ and $\delta n$ the gas's
+response. The equation is the elliptic one of the previous articles, and the screening is its Green function's
+long-distance behaviour.</p>
+<p><strong>The linear response.</strong> The response's coefficient is the compressibility, and the compressibility is a
+thermodynamic quantity. The corner's thermodynamics supplies it: the ideal gas's $n/kT$ in the classical regime, the
+degenerate gas's $\frac32n/E_F$ in the quantum regime. The field equation is the same; the constitutive relation
+changes.</p>
+<p><strong>The screening's self-consistency.</strong> The linearised response is valid when $e\phi\ll kT$ or $E_F$, and the
+screening length is then independent of the test charge. For a strong test charge the response is nonlinear and the
+screening length becomes charge-dependent; the corner's linear theory is the weak-field limit, and the article
+states the condition.</p>
+<p><strong>The constant's reappearance.</strong> The field equation has no $h$; the constitutive relation does. That is the general
+structure of a classical field theory with a quantum equation of state, and the Debye–Thomas–Fermi pair is its
+simplest example: the same Green function, two responses, one of which contains the constant.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The screening length is applied wherever a charge sits in a gas.</p>
+<p><strong>The plasma.</strong> The Debye length sets the scale below which the plasma is not neutral and above which it is. The
+plasma parameter, the number of electrons in a Debye sphere, measures the plasma's ideality, and the corner's
+screening is its basis.</p>
+<p><strong>The electrolyte.</strong> The same length with the ions' charges and the solvent's permittivity is the Debye–Hückel
+length, and the activity coefficients' logarithm is the corner's screened potential evaluated at contact. The
+application is the corner's with a different mass and charge.</p>
+<p><strong>The metal.</strong> The Thomas–Fermi length is the screening length of a metal's conduction electrons, and it sets the
+thickness of the surface charge layer. The length contains $h$, and the metal's screening is the corner's
+constitutive relation with the degenerate response.</p>
+<p><strong>The semiconductor.</strong> The doping density and the temperature place the gas between the two regimes, and the
+screening length interpolates. The interpolation is the corner's formula with the full $\partial n/\partial\mu$, and
+the article records it as the application where the constant's re-entry is continuously visible.</p>
+<p><strong>The corner's boundary.</strong> The screening length is a static, classical quantity: no loop, no radiation, no
+retardation. Its quantum content is entirely in the equation of state, and that is why the article can state the
+constant's re-entry as a single sentence about the compressibility.</p>
+<h2 id="neighbouring-objects-deformations-and-branches-not-taken">Neighbouring Objects, Deformations and Branches Not Taken</h2>
+<p>The neighbours are the dynamical screening and the kinetic corrections.</p>
+<p><strong>The dynamical screening.</strong> At finite frequency the response is the dielectric function, and the screening length
+becomes frequency-dependent. The deformation is the time dependence, and the corner's static length is its
+zero-frequency limit.</p>
+<p><strong>The kinetic correction.</strong> The Lindhard function replaces the compressibility by the full response, and the
+screening length acquires oscillations (the Friedel oscillations) at the Fermi surface. The deformation is the
+kinetic description, and it leaves the corner's formula as the long-wavelength limit.</p>
+<p><strong>The relativistic correction.</strong> For a relativistic gas the response changes and the screening length acquires
+$kT/m_ec^{2}$ corrections. The deformation is the second collapse's undoings, and the corner's length is the
+non-relativistic limit.</p>
+<p><strong>The branch not taken.</strong> A theory in which the screening length is a pure number times a length in the density
+would have no equation of state and no $h$. The corner does not have that theory: its screening length is a
+thermodynamic quantity, and the thermodynamics is where the constant lives.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The Debye length. $\lambda_D=\sqrt{\epsilon_0kT/ne^{2}}$.</li>
+<li>The value. $6.9\times10^{-7}$ m at $n=10^{20}$ m$^{-3}$, $T=10^{4}$ K.</li>
+<li>The screened potential. $\frac{q}{4\pi\epsilon_0r}e^{-r/\lambda_D}$.</li>
+<li>The response. $\delta n=n\,e\phi/kT$, the Boltzmann limit.</li>
+<li>The Thomas–Fermi length. $\sqrt{\epsilon_0E_F/ne^{2}}=1.0\times10^{-10}$ m at $n=10^{28}$ m$^{-3}$.</li>
+<li>The Fermi energy. $E_F=(h^{2}/2m_e)(3n/8\pi)^{2/3}=1.8$ eV.</li>
+<li>The degenerate response. $\delta n=\frac32n\,\delta\mu/E_F$.</li>
+<li>The unified form. $k_s^{2}=\frac{e^{2}}{\epsilon_0}\partial n/\partial\mu$.</li>
+<li>The $h$'s entry. Through $E_F\propto h^{2}n^{2/3}/m_e$.</li>
+<li>The scaling. $\lambda_{TF}\propto h\,n^{-1/6}/\sqrt{m_ee^{2}/\epsilon_0}$.</li>
+<li>The crossover. $kT\sim E_F$.</li>
+<li>The linearity condition. $e\phi\ll kT$ or $E_F$.</li>
+<li>The plasma parameter. The electrons per Debye sphere.</li>
+<li>The electrolyte. The Debye–Hückel length, the same formula.</li>
+<li>The corner's status. Static, classical, with the constant in the equation of state.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The Debye length is the corner's classical screening length, $\sqrt{\epsilon_0kT/ne^{2}}$, and it contains no
+$h/2\pi$. The same formula written through the compressibility gives the Thomas–Fermi length when the gas is
+degenerate, and that length contains $h$ through the Fermi energy. The constant re-enters through the density of
+states, and the crossover is at $kT\sim E_F$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>classical</th>
+<th>degenerate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>response</td>
+<td>$n/kT$</td>
+<td>$\frac32n/E_F$</td>
+</tr>
+<tr>
+<td>length</td>
+<td>$\lambda_D$</td>
+<td>$\lambda_{TF}$</td>
+</tr>
+<tr>
+<td>value</td>
+<td>$6.9\times10^{-7}$ m</td>
+<td>$1.0\times10^{-10}$ m</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>absent</td>
+<td>explicit</td>
+</tr>
+<tr>
+<td>regime</td>
+<td>$kT\gg E_F$</td>
+<td>$kT\ll E_F$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The article's point is that a classical length can hide a quantum constant in its equation of state, and the
+corner's screening is the cleanest place to see it.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\lambda_D$</td>
+<td>the Debye length</td>
+</tr>
+<tr>
+<td>$\lambda_{TF}$</td>
+<td>the Thomas–Fermi length</td>
+</tr>
+<tr>
+<td>$E_F$</td>
+<td>the Fermi energy</td>
+</tr>
+<tr>
+<td>$\partial n/\partial\mu$</td>
+<td>the compressibility</td>
+</tr>
+<tr>
+<td>$k_s$</td>
+<td>the screening wavenumber, $\lambda_s^{-1}$</td>
+</tr>
+<tr>
+<td>$k_B$</td>
+<td>Boltzmann's constant, written $k$ in the text</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have.html">The Plasma Frequency</a>. The corner's dynamical mode.</li>
+<li><a href="ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes.html">Ampère Without Maxwell's Addition</a>. The elliptic equation the screening solves.</li>
+<li><a href="the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient.html">The Classical Scalar Fluid</a>. The fluid whose compressibility supplies the response.</li>
+<li><a href="the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert.html">The Classical Fluid Thermodynamics</a>. The equation of state the length uses.</li>
+<li><a href="four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term.html">Four Coefficients at the Electron Mass</a>. The quantum coefficients the degenerate response mirrors.</li>
+<li><a href="the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html">The Direction the Remainder Grows</a>. The other place a classical bookkeeping meets a quantum constant.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

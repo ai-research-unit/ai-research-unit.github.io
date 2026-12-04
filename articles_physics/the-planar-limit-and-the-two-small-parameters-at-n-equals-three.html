@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>&#x27;t Hooft&#x27;s Planar Limit: The Two Small Parameters at $N=3$ — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 5, the planar corner, coordinate with imported. &#x27;t Hooft&#x27;s limit takes the number of colours to infinity while holding fixed, and this…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="t-hoofts-planar-limit-the-two-small-parameters-at-math0"><strong>'t Hooft's Planar Limit: The Two Small Parameters at $N=3$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-planar-limit-and-the-two-small-parameters-at-n-equals-three_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 5, the planar corner, coordinate $1/N\to0$ with $N_c=3$ imported. 't Hooft's limit takes the
+number of colours to infinity while holding $g_s^2N$ fixed, and this article counts what that leaves at $N=3$.</p>
+<p><strong>The term it exploits.</strong> The colour factor of a Feynman diagram, which for a planar graph is $N^{2-2h}$ times
+$(g_s^2N)^{V}$. The genus expansion's parameter is $1/N$ and the coupling's combination is $g_s^2N$.</p>
+<p><strong>The number it prints.</strong> $1/N=0.333$ and $g_s^2N=4\pi\alpha_sN=4\times3.1416\times0.1179\times3=4.44$. Both are of
+order one: at $N=3$ the planar limit has no small parameter at all, and the expansion is a bookkeeping.</p>
+<p><strong>What it refuses.</strong> It refuses to call the planar limit an approximation at $N=3$. It refuses to treat $1/N$ and
+$g_s^2N$ as separately tunable, because the physical point fixes both. And it refuses the reading of a leading planar
+result as a prediction: a result that is leading in $1/N$ with $g_s^2N=4.44$ is leading in a series that does not
+converge.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{planar weight: }N^{2-2h}\left(g_s^2N\right)^{V};\qquad
+\frac{1}{N}=\frac13=0.333,\qquad g_s^2N=4\pi\alpha_sN=4.44\ \text{at }N=3\;}
+$$</p>
+<p><strong>Standing.</strong> $N_c=3$ imported; $\alpha_s=0.1179$ at the $Z$ pole; $g_s^2=4\pi\alpha_s=1.481$; $h$ the genus and $V$
+the number of vertices.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p><strong>The two parameters.</strong> A colour-singlet diagram's weight has two factors: the colour sum gives a power of $N$, and
+the coupling gives a power of $g_s$. The combination that survives at large $N$ is $g_s^2N$, and the remainder is
+$1/N$.</p>
+<p><strong>'t Hooft's observation.</strong> Holding $g_s^2N$ fixed and sending $N\to\infty$ orders diagrams by genus: planar graphs
+dominate, non-planar ones are suppressed by $1/N^2$ each. The ordering is exact in the limit and is the limit's whole
+content.</p>
+<p><strong>What the limit keeps.</strong> Mesons: a $q\bar q$ pair with planar gluon exchanges, whose widths scale as $1/N$ and whose
+masses are $N$-independent. Baryons: $N$ quarks, whose masses scale as $N$. The two sectors have different $N$
+scalings, and that difference is the limit's main structural statement.</p>
+<p><strong>What the limit drops.</strong> Non-planar diagrams, at order $1/N^2$ each; quark loops, at order $1/N$; and any process
+whose colour flow is not planar. The drops are the limit's definition and not its approximation.</p>
+<p><strong>The two parameters at $N=3$.</strong> $1/N=0.333$ and $g_s^2N=4.44$. Neither is small. So the limit's ordering survives as an
+ordering and not as a convergence: the first correction is a third of the leading term, and the coupling's combination
+is larger than one.</p>
+<p><strong>What the model's origin therefore is.</strong> A bookkeeping of colour factors, exact in its own limit, with a parameter
+$1/N=0.333$ at the physical point that is a count and not an error bar. That is the corpus's standing refusal and this
+article's inheritance.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The meson's numbers.</strong> Mass $N^0$: the $\rho$ at $0.776$ GeV does not move as $N$ grows. Width $N^{-1}$: at $N=3$ the
+$1/N$ suppression is $0.333$, so a width computed at leading order has a thirty-three per cent correction.</p>
+<p><strong>The baryon's numbers.</strong> Mass $N^1$: $0.94$ GeV at $N=3$ means $0.313$ GeV per quark, and the same number at $N=5$
+would give $1.57$ GeV for a five-quark baryon.</p>
+<p><strong>The genus expansion's terms.</strong> Planar: order one. Non-planar: order $1/N^2=0.111$. Two non-planar: $0.012$. So the
+series' terms fall as $0.111^k$, which is a geometric series with ratio $0.111$: convergent-looking, and yet the
+coefficients grow factorially in a full treatment.</p>
+<p><strong>What the solutions establish.</strong> An ordering with a definite first correction, and a coupling combination that is not
+small. The two facts together are the reason the corpus calls the planar limit a bookkeeping.</p>
+<h2 id="the-chain">The Chain</h2>
+<p><strong>The double expansion.</strong> The planar weight is $N^{2-2h}(g_s^2N)^V$: the first factor counts the genus and the second
+the vertices, so the limit $N\to\infty$ at fixed $g_s^2N$ is a limit in which only planar graphs survive and every
+vertex costs the same. At $N=3$ the genus factor is $N^2=9$ for the sphere and $N^0=1$ for the torus, so the first
+non-planar correction is a factor $9$ down — not a small number, and the article's point.</p>
+<p><strong>The second parameter's size.</strong> $g_s^2N=4\pi\alpha_sN=4.44$ at the $Z$ pole, which is larger than one. So the planar
+expansion is an expansion in a parameter that is not small at the only $N$ the world provides: the limit is a
+mathematical device and not a numerical approximation, and the article's second number is the size of the device's
+failure.</p>
+<p><strong>What the chain establishes.</strong> A limit with two parameters, one of which is $0.333$ and the other $4.44$. The first is
+a counting and the second is a coupling, and only the first gets smaller as $N$ grows: the planar limit's value is that
+it organises the counting, and its cost is that the coupling does not cooperate.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p><strong>What the planar theory is.</strong> At $N\to\infty$ the theory's mesons are free, stable and non-interacting, and the
+correlators are sums of single-meson poles. That is a genuine effective theory: it has a spectrum, a power counting and
+a limit, and its predictions are exact in the limit and approximate at $N=3$.</p>
+<p><strong>The $1/N$ counting against the coupling.</strong> The two small parameters are not on the same footing: $1/N$ counts graphs
+and $\alpha_s$ counts loops, so a graph can be planar and have many loops. That is why the planar limit does not make
+the theory classical, and why the corner is a corner of the colour group and not of $h/2\pi$.</p>
+<p><strong>What the effective theory refuses.</strong> A numerically accurate $N=3$ theory. The expansion's first correction is a third
+and the coupling is $4.44$, so the planar result is a leading term in a series whose next term is not small. The article
+prints both numbers so that the refusal is quantitative.</p>
+<h2 id="the-applications">The Applications</h2>
+<p><strong>Where the limit is used.</strong> The planar limit organises the meson spectrum, the OZI rule and the baryon's mass scaling.
+In each case the limit gives the leading $N$ dependence and the correction is $1/N$; at $N=3$ the correction is a third,
+which is the same size as the next term in $\alpha_s$.</p>
+<p><strong>What the applications buy.</strong> A bookkeeping that separates the colour counting from the loop counting, so that a
+calculation can be planar and still have many loops. That separation is the limit's value, and it is why the corpus uses
+the limit for the spectrum and not for the widths.</p>
+<p><strong>What the applications refuse.</strong> A quantitative $N=3$ prediction from the limit alone. The limit's first correction is
+$0.333$ and the coupling is $4.44$, so the leading term is not accurate; the applications use the limit to organise and
+the lattice to compute.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The $N=3$ case.</strong> $1/N=0.333$, $g_s^2N=4.44$. The physical point, with no small parameter.</p>
+<p><strong>The $N\to\infty$ case.</strong> $1/N\to0$ at fixed $g_s^2N$: the limit proper, in which planar graphs are exact.</p>
+<p><strong>The QED-like case.</strong> $N=1$: the colour sum is trivial and the genus expansion has one term. The case shows that the
+planar structure is a property of $N\ge2$.</p>
+<p><strong>The quenched case.</strong> Quark loops dropped: the leading term of the $1/N$ expansion, since each loop costs $1/N$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The inverse colour number.</strong> $1/3=0.3333$.</li>
+<li><strong>The coupling's combination.</strong> $g_s^2=4\pi\times0.1179=1.4815$; times $3$ is $4.444$.</li>
+<li><strong>The non-planar suppression.</strong> $1/N^2=0.1111$.</li>
+<li><strong>The meson's width correction.</strong> $1/N=0.333$: a third of the leading term.</li>
+<li><strong>The baryon's per-quark mass.</strong> $0.94/3=0.313$ GeV.</li>
+<li><strong>The five-colour extrapolation.</strong> $5\times0.313=1.57$ GeV.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>'t Hooft's planar limit has two parameters, $1/N$ and $g_s^2N$, and at $N=3$ they are $0.333$ and $4.44$: both of order
+one.</p>
+<p>The limit orders diagrams by genus exactly, and it fixes the $N$ scalings of mesons and baryons: masses $N^0$ and
+$N^1$, widths $N^{-1}$. What it does not do is converge at $N=3$, where its first correction is a third and its
+coupling combination exceeds one.</p>
+<p>The corner refuses the limit as an approximation, refuses separate tuning, and refuses a leading planar result read as
+a prediction. The bookkeeping is exact; the convergence is not, and the difference is $0.333$ against $4.44$.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>the number of colours, $3$</td>
+</tr>
+<tr>
+<td>$g_s^2N$</td>
+<td>the planar coupling combination, $4.44$</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>the genus</td>
+</tr>
+<tr>
+<td>$V$</td>
+<td>the number of vertices</td>
+</tr>
+<tr>
+<td>$\alpha_s$</td>
+<td>$0.1179$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html">The OZI Rule</a>. The limit's most famous consequence.</li>
+<li><a href="../articles_physics/the-baryon-as-n-quarks-why-only-one-mass-grows.html">The Baryon as $N$ Quarks</a>. The $N^1$ sector.</li>
+<li><a href="../articles_physics/what-the-planar-limit-does-not-do-confinement-at-n-equals-three.html">What the Planar Limit Does Not Do</a>. The limit's boundary.</li>
+<li><a href="../articles_internal/archives/Approximations/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.md">Mean Field: The Large $N$ Corner</a>. The same corner in another category.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 5's origin slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Direction the Remainder Grows: $\alpha/\pi$ at the Electron Mass and at $M_Z$ — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The remainder of is evaluated at the scale of the observable, so it grows with the scale because: at the electron mass and at. The primordial…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-direction-the-remainder-grows-math0-at-the-electron-mass-and-at-math1"><strong>The Direction the Remainder Grows: $\alpha/\pi$ at the Electron Mass and at $M_Z$</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The remainder of $h/2\pi\to0$ is $\alpha/\pi$ evaluated at the scale of the observable, so it grows with the scale because $\beta&gt;0$: $2.32\times10^{-3}$ at the electron mass and $2.49\times10^{-3}$ at $M_Z$. The primordial phase's corner runs the other way.</p>
+<p>$$
+\boxed{\;
+\left.\frac{\alpha}{\pi}\right|_{m_e}=2.32\times10^{-3},
+\qquad
+\left.\frac{\alpha}{\pi}\right|_{M_Z}=2.49\times10^{-3},
+\qquad
+\frac{\mathrm d}{\mathrm d\ln\mu}\frac{\alpha}{\pi}=\frac{2}{3\pi^{2}}\sum_fQ_f^{2}\alpha^{2}&gt;0
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-corner-deletes-a-correction-not-a-term">1. The corner deletes a correction, not a term</h3>
+<p>The density is fixed, $-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_f\bar\psi_f(i\gamma_\mu D_\mu-m_f)\psi_f$, and no term in it carries $h/2\pi$ explicitly. Sending $h/2\pi\to0$ therefore deletes the <em>loop correction</em> to each coefficient, not the coefficient. The remainder is the correction over the tree term, which is one, so it is a pure number: $\alpha/\pi$ times a logarithm or a constant. There is no absolute size to quote, because the density offers no unit for one.</p>
+<h3 id="2-where-the-ratio-comes-from">2. Where the ratio comes from</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>structure</th>
+<th>coefficient</th>
+<th>corner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the magnetic moment</td>
+<td>$F_2(0)=\alpha/2\pi$, quoted as $\alpha/\pi$ against the tree term</td>
+<td>deleted</td>
+</tr>
+<tr>
+<td>the vacuum polarisation</td>
+<td>$\alpha/3\pi$ times $(\ln(k^{2}/m^{2})-\tfrac53)$</td>
+<td>deleted</td>
+</tr>
+<tr>
+<td>the tree current–current term</td>
+<td>$1$</td>
+<td>kept exactly</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two loop structures are the whole remainder. The tree amplitudes, the Coulomb potential and the current–current interaction survive $h/2\pi=0$ untouched, which is why the corner has an exact part and a priced part.</p>
+<h3 id="3-the-direction-is-the-sign-of-math19">3. The direction is the sign of $b$</h3>
+<p>$$
+\beta(\alpha)=\frac{2}{3\pi}\sum_fQ_f^{2}\alpha^{2},
+\qquad
+\frac{\mathrm d}{\mathrm d\ln\mu}\left(\frac{\alpha}{\pi}\right)=\frac{\alpha}{\pi}\,b\,\alpha,
+\qquad
+b=\frac{2}{3\pi}\sum_fQ_f^{2}.
+$$</p>
+<p>Every matter loop screens, so $b&gt;0$ and the remainder grows with the scale. Antiscreening would need a loop carrying the charge it corrects; the photon carries none and the abelian structure constant is zero, so no such loop exists. The logarithmic derivative is $b\alpha=1.55\times10^{-3}$ for one unit-charge species, so the remainder changes by a fraction of itself per e-fold.</p>
+<h3 id="4-the-arithmetic-of-the-growth">4. The arithmetic of the growth</h3>
+<p>$\ln(M_Z/m_e)=\ln(91.19\,\mathrm{GeV}/0.511\,\mathrm{MeV})=11.97$, five decades. With one species active the inverse charge shifts by $b\ln(M_Z/m_e)=2.54$, the electron-only piece of the measured $9.09$; the rest is the muon, the tau and the hadrons. The ratio of the remainders is the ratio of the couplings,</p>
+<p>$$
+\frac{\alpha(M_Z)}{\alpha(m_e)}=\frac{137.036}{127.95}=1.0710,
+\qquad
+2.32\times10^{-3}\times1.0710=2.49\times10^{-3}.
+$$</p>
+<p>Seven per cent across five decades. Small — but the sign is the statement, not the size.</p>
+<h3 id="5-what-the-direction-does-not-say">5. What the direction does not say</h3>
+<p>It does not say the corner fails at $M_Z$. It says the corner's error there is $2.5\times10^{-3}$ of the tree term instead of $2.3\times10^{-3}$: larger, still four hundred times below one per cent. The direction matters for bookkeeping; the validity is untouched.</p>
+<h3 id="6-the-primordial-contrast">6. The primordial contrast</h3>
+<p>Above $M_{\mathrm{VR}}$ the parent's $b$ is negative, so $\alpha$ falls with the scale and so does the loop-to-tree ratio. The remainder shrinks toward the ultraviolet there and grows here. "The classical limit" therefore names two approximations with opposite error directions, and a single quoted number belongs to one side of the boundary.</p>
+<p>At $M_{\mathrm{VR}}$ the two Lagrangians are matched, so the two remainders meet by construction. The matching's own error is $(E/M_W)^{2}$, a third number, listed and not added.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not integrate the beta function; that is the running article's job, and it does not derive the coefficient; that is the regulator slot's.</li>
+<li>It does not compute the primordial phase's coefficient, only its sign, which is the input of the comparison.</li>
+<li>It does not claim $2.32\times10^{-3}$ is a universal remainder: it is the value at the electron mass.</li>
+<li>It does not add the corner's remainder to the projection's $(E/M_W)^{2}$; the two belong to different moves.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corner deletes loop corrections rather than terms, so its remainder is a ratio, $\alpha/\pi$.</li>
+<li>The ratio is $2.32\times10^{-3}$ at $m_e$ and $2.49\times10^{-3}$ at $M_Z$.</li>
+<li>It grows because $b=\frac{2}{3\pi}\sum Q^{2}$ is positive: every matter loop screens.</li>
+<li>The growth is seven per cent over $5.20$ decades, and the ratio of the two values is the ratio of the couplings.</li>
+<li>The primordial phase's coefficient has the opposite sign, so the same coordinate has the opposite direction above $M_{\mathrm{VR}}$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The classical corner's error is $\alpha/\pi$, and it grows with the scale at the rate $b\alpha$ because the abelian beta function is positive, so the same limit is a better approximation at low energy here and at high energy above $M_{\mathrm{VR}}$.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the derivation of the derivative of the remainder, the two-row scale table's discussion of the hadronic piece, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the distinction between deleting a term and deleting a correction; the two loop structures and the tree part that survives; $\beta$ and the sign of $b$; the $5.20$-decade arithmetic and the $1.071$ ratio; the primordial contrast and the separate matching error.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

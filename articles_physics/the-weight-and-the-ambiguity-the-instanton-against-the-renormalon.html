@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Weight and the Ambiguity: The Instanton Against the Renormalon — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 6, coordinate, and its solutions. The corner&#x27;s two non-perturbative numbers are an object&#x27;s weight and a series&#x27; ambiguity, and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-weight-and-the-ambiguity-the-instanton-against-the-renormalon"><strong>The Weight and the Ambiguity: The Instanton Against the Renormalon</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-weight-and-the-ambiguity-the-instanton-against-the-renormalon_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 6, coordinate $1/\alpha_s\to0$, and its solutions. The corner's two non-perturbative numbers are
+an object's weight and a series' ambiguity, and the article's claim is that they are not the same exponential.</p>
+<p><strong>The term it exploits.</strong> Two terms, one each: the topological term's action $8\pi^2/g_s^2=2\pi/\alpha_s$, which gives
+$e^{-2\pi/\alpha_s}$, and the perturbative series' factorial growth, whose Borel ambiguity is $e^{-1/\alpha_s}$.</p>
+<p><strong>The number it prints.</strong> $e^{-2\pi/\alpha_s}=7\times10^{-24}$ and $e^{-1/\alpha_s}=2\times10^{-4}$, a ratio
+$2.9\times10^{19}$: nineteen orders between the two.</p>
+<p><strong>What it refuses.</strong> It refuses to conflate the two exponentials: one is a saddle point's action, the other a
+truncation's error. It refuses a single non-perturbative scale. And it refuses the smaller number as the corner's
+characteristic one: the characteristic number is the larger, because it is the one that limits precision.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;e^{-2\pi/\alpha_s}=7\times10^{-24},\qquad e^{-1/\alpha_s}=2\times10^{-4},\qquad
+\frac{e^{-1/\alpha_s}}{e^{-2\pi/\alpha_s}}=e^{(2\pi-1)/\alpha_s}=e^{44.8}=2.9\times10^{19}\;}
+$$</p>
+<p><strong>Standing.</strong> $\alpha_s(M_Z)=0.1179$, so $1/\alpha_s=8.48$ and $2\pi/\alpha_s=53.3$. The instanton's action is
+$8\pi^2/g_s^2$, which equals $2\pi/\alpha_s$ because $\alpha_s=g_s^2/(4\pi)$.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The instanton's weight.</strong> A configuration with action $S=8\pi^2/g_s^2$ contributes $e^{-S}$ to the path integral. At
+the $Z$ pole that is $e^{-53.3}=7.1\times10^{-24}$: a saddle point's weight, and its smallness is why instantons are a
+small correction at weak coupling.</p>
+<p><strong>The renormalon's ambiguity.</strong> The series' coefficients grow as $n!b_0^n$; its Borel transform has a pole at
+$t=1/b_0$, and the pole makes the sum ambiguous by $e^{-1/(b_0\alpha_s)}$. At the $Z$ pole that is $e^{-0.94}=0.39$ for
+the residue's scale, and $e^{-1/\alpha_s}=2\times10^{-4}$ for the parametric form.</p>
+<p><strong>Why the exponents differ by $2\pi$.</strong> $\alpha_s=g_s^2/(4\pi)$ turns the action's $8\pi^2/g_s^2$ into $2\pi/\alpha_s$.
+The $2\pi$ is a property of the instanton's action and the $1$ a property of the factorial growth; neither can be
+moved to the other.</p>
+<p><strong>What the ratio says.</strong> $(2\pi-1)/\alpha_s=44.8$, so the ambiguity is $e^{44.8}=2.9\times10^{19}$ times the weight. At
+the $Z$ pole the instanton is twenty orders of magnitude rarer than the truncation's error.</p>
+<p><strong>Which one is the corner's characteristic number.</strong> The larger: an expansion's precision is set by its ambiguity, and
+an effective theory that quotes $7\times10^{-24}$ as its error has quoted the smaller of two.</p>
+<p><strong>What the solutions refuse.</strong> They refuse a single exponential, a single scale, and a single error budget. The two
+mechanisms are a saddle and a truncation, and their numbers differ by nineteen orders.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p><strong>What the effective theory inherits.</strong> A density with a topological term and a perturbative series. Each brings one
+exponential, and the effective theory must carry both and count them separately.</p>
+<p><strong>What happens at strong coupling.</strong> The two approaches each other: $e^{-1/\alpha_s}$ is of order one at
+$\alpha_s\sim1$, $e^{-2\pi/\alpha_s}$ only at $\alpha_s\sim2\pi$. So the corner's two numbers become comparable only
+where the coupling is large, which is the corner itself.</p>
+<p><strong>What the effective theory must not do.</strong> It must not use the smaller exponential as its expansion parameter: the
+series' terms stop improving at $e^{-1/\alpha_s}=2\times10^{-4}$, not at $7\times10^{-24}$.</p>
+<p><strong>What the effective theory is for.</strong> To carry the two numbers, the two mechanisms and the two scales, and to refuse
+the sentence "the non-perturbative correction is of order $10^{-24}$", which is the conflation the article forbids.</p>
+<h2 id="what-the-coefficient-is-for">What the Coefficient Is For</h2>
+<p><strong>The two exponentials.</strong> $e^{-2\pi/\alpha_s}=e^{-53.3}=7\times10^{-24}$ is the instanton's weight, and
+$e^{-1/\alpha_s}=e^{-8.48}=2\times10^{-4}$ is the renormalon's. They differ by $e^{44.8}=2.9\times10^{19}$, which is the
+article's number: nineteen orders between two effects that both go as an exponential of the inverse coupling.</p>
+<p><strong>Why the powers differ.</strong> The instanton's exponent is its action, $8\pi^2/g_s^2=2\pi/\alpha_s$, and the action carries
+$2\pi$. The renormalon's exponent is the position of the singularity in Borel space, which is $1/\alpha_s$ without the
+$2\pi$. So the difference is the $2\pi$ of the action against the $1$ of the Borel plane, and the exponential's argument
+is what the two mechanisms disagree about.</p>
+<p><strong>What the solutions establish.</strong> Two weights, one ratio, and a factor of $2\pi$ in an exponent producing nineteen
+orders. The article's content is that the two are different objects: one is a sector's weight and the other is a
+series' ambiguity, and the corpus's table exists so that neither is mistaken for the other.</p>
+<h2 id="the-one-loop-coefficient">The One-Loop Coefficient</h2>
+<p><strong>The ambiguity's size.</strong> The renormalon's $e^{-1/\alpha_s}$ is the smallest term of the factorial series, at order
+$n_*\approx8.5$ and of size $2\times10^{-4}$. So the ambiguity is not an error bar on a computation; it is the size of
+the computation's best possible truncation, and it is nineteen orders larger than the instanton's contribution.</p>
+<p><strong>What the coefficient does.</strong> The one-loop coefficient $b_0$ sets both exponents: the instanton's through the action,
+the renormalon's through the running that produces the factorial growth. So the two numbers are not independent, and the
+article's ratio is a function of $b_0$ and of the $2\pi$ alone.</p>
+<p><strong>What the coefficient buys.</strong> A single parameter that fixes two exponentials and a ratio between them, and a check on
+the corpus's arithmetic: the ratio $2.9\times10^{19}$ is $e^{(2\pi-1)/\alpha_s}$ with the corpus's $\alpha_s$, and a
+different $\alpha_s$ would move it by orders.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p><strong>The Borel plane's singularity.</strong> The factorial growth of the series is a pole in the Borel transform at $t=1/b_0$, and
+the pole's distance from the origin is what sets $e^{-1/\alpha_s}$. The subtraction of the pole's residue is ambiguous,
+and the ambiguity's size is exactly the minimal term $2\times10^{-4}$.</p>
+<p><strong>Why the ambiguity is not an error.</strong> An error bar falls with more data; the ambiguity does not, because it is a
+property of the series and not of the measurement. Adding a term to the series moves the truncation's error around the
+ambiguity's floor, and the floor is $e^{-1/\alpha_s}$.</p>
+<p><strong>What the subtraction refuses.</strong> A determination of the series' sum to better than $2\times10^{-4}$. The number is the
+floor, and the corpus prints it as a floor rather than as an uncertainty — which is why the instanton's
+$7\times10^{-24}$ and the renormalon's $2\times10^{-4}$ are kept in separate columns.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The instanton case.</strong> $7\times10^{-24}$: the weight, and the smaller exponential at accessible couplings.</p>
+<p><strong>The renormalon case.</strong> $2\times10^{-4}$: the ambiguity, and the larger one.</p>
+<p><strong>The $2$ GeV case.</strong> $e^{-3.74}=2.4\times10^{-2}$ and $e^{-23.5}=6.1\times10^{-11}$: the ratio is $3.9\times10^{8}$.</p>
+<p><strong>The $\alpha_s=1$ case.</strong> $e^{-1}=0.368$ and $e^{-6.28}=1.9\times10^{-3}$: the ratio is $197$, and the two mechanisms
+are meeting.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The exponents.</strong> $1/0.1179=8.48$; $2\pi\times8.48=53.3$.</li>
+<li><strong>The weight.</strong> $e^{-53.3}=7.1\times10^{-24}$.</li>
+<li><strong>The ambiguity's parametric size.</strong> $e^{-8.48}=2.08\times10^{-4}$.</li>
+<li><strong>The ratio.</strong> $e^{53.3-8.48}=e^{44.8}=2.9\times10^{19}$.</li>
+<li><strong>At $2$ GeV.</strong> $e^{-3.74}=0.0237$; $e^{-23.5}=6.1\times10^{-11}$; ratio $3.9\times10^{8}$.</li>
+<li><strong>At $\alpha_s=1$.</strong> $e^{-1}=0.368$; $e^{-6.283}=1.87\times10^{-3}$; ratio $197$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The corner has two exponentials: the instanton's weight $7\times10^{-24}$ and the truncation's ambiguity
+$2\times10^{-4}$. Their ratio at the $Z$ pole is $2.9\times10^{19}$, and it falls as the coupling grows: $10^{8}$ at
+$2$ GeV and $10^{2}$ at $\alpha_s=1$.</p>
+<p>The $2\pi$ belongs to the action and the $1$ to the factorial growth. The corner's characteristic number is the larger,
+because the ambiguity sets the precision.</p>
+<p>The corner refuses the conflation, the single scale, and the reading of $7\times10^{-24}$ as the theory's error. The
+weight is a saddle's, the ambiguity a truncation's, and nineteen orders separate them.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$e^{-2\pi/\alpha_s}$</td>
+<td>the instanton's weight, $7\times10^{-24}$</td>
+</tr>
+<tr>
+<td>$e^{-1/\alpha_s}$</td>
+<td>the ambiguity's size, $2\times10^{-4}$</td>
+</tr>
+<tr>
+<td>$b_0$</td>
+<td>$9$ at three flavours</td>
+</tr>
+<tr>
+<td>$S$</td>
+<td>the instanton's action, $2\pi/\alpha_s$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html">Asymptotic But Not Convergent</a>. The series whose ambiguity this is.</li>
+<li><a href="../articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html">The Three Substitutes and None General</a>. The corner's other non-perturbative numbers.</li>
+<li><a href="../articles_physics/instantons-and-solitons-in-biquaternionic-form.html">Instantons and Solitons</a>. The objects whose weight is the first exponential.</li>
+<li><a href="../articles_physics/dimensional-transmutation-makes-two-coordinates-one.html">Dimensional Transmutation Makes Two Coordinates One</a>. The corner's scale.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 6's solutions slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

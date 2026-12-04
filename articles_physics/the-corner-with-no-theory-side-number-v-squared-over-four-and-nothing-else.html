@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else — Biquaternion Universe</title>
+  <meta name="description" content="The question. Every corner in the corpus prints a number, and the number is the size of what the corner throws away. The non-relativistic corner throws…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-with-no-theory-side-number-math0-and-nothing-else"><strong>The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Every corner in the corpus prints a number, and the number is the size of what the corner throws
+away. The non-relativistic corner throws away the tower above $p^{2}/2m$. What is the size of the first term it
+throws away, and where does that size come from?</p>
+<p><strong>The claim.</strong> The relative size of the first deleted term is $p^{2}/4m^{2}$, which is $v^{2}/4$: a formula in the
+coordinate with no coefficient from the layer. QED's version printed $(Z\alpha)^{2}$ because a Coulomb problem
+supplied $Z$. Here the theory supplies only $c$, which sits in the arena and in none of the ten parameters. So the
+corner cannot print a value. It is the first corner in the corpus whose budget is empty for want of a quantity rather
+than for want of a symbol.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\frac{p^{4}/8m^{3}}{p^{2}/2m}=\frac{p^{2}}{4m^{2}}=\frac{v^{2}}{4}\ \text{with no coefficient from the layer};\qquad
+\text{at}\ 1\ \mathrm{eV},\ \frac{v^{2}}{4}=9.8\times10^{-7}\ \text{for the electron}.\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is $v/c\to0$; the coordinate is the carrier's speed, and the speed is set by the
+process. (2) The term it deletes is the first correction of the tower, $p^{4}/8m^{3}$, relative to the kinetic term
+$p^{2}/2m$. (3) The number it prints is $v^{2}/4$ and nothing else: a formula with no value, because $v$ is not a
+parameter. (4) What it refuses is an error bar independent of the process — the thing every other corner in the
+corpus supplies.</p>
+<p><strong>Standing.</strong> The expansion is the one of <a href="../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html">the Foldy–Wouthuysen
+article</a>;
+the carriers are the twelve Dirac fields with the nine charged masses; $c=2.998\times10^{8}$ m/s is in the arena.
+The QED comparison uses $p=Z\alpha m_ec$ for the hydrogen ground state, with $Z=1$ and $\alpha=7.297\times10^{-3}$.</p>
+<h2 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h2>
+<p>The coefficient of the first deleted term is fixed by the density, and the dimensionless ratio is not.</p>
+<p><strong>Where the term is.</strong> The Dirac row's non-relativistic expansion is the tower</p>
+<p>$$
+E=m+\frac{p^{2}}{2m}-\frac{p^{4}}{8m^{3}}+\frac{p^{6}}{16m^{5}}-\cdots,
+$$</p>
+<p>and the first deleted term is the third. Its coefficient $-\tfrac18$ is fixed by the row's normalisation: it is the
+second term of $\sqrt{1+p^{2}/m^{2}}$, and no parameter can change it.</p>
+<p><strong>What the coefficient is not.</strong> It is not a coupling, not a mass, and not one of the ten. It is a pure number of the
+expansion, and pure numbers do not carry a scale. To turn the term into a comparison one divides by the term that is
+kept:</p>
+<p>$$
+\frac{p^{4}/8m^{3}}{p^{2}/2m}=\frac{p^{2}}{4m^{2}} .
+$$</p>
+<p><strong>What the ratio needs.</strong> It needs $p$. The density has no $p$: a density is a function of fields, and the momentum
+is a property of a solution. So the ratio is a formula in the solution's coordinate, and the density cannot evaluate
+it. That is the precise sense in which the budget is empty: the layer owns the coefficient and not the variable.</p>
+<p><strong>The velocity form.</strong> With $p=mv/\sqrt{1-v^{2}/c^{2}}$,</p>
+<p>$$
+\frac{p^{2}}{4m^{2}}=\frac{v^{2}}{4c^{2}}\cdot\frac{1}{1-v^{2}/c^{2}}\approx\frac{v^{2}}{4},
+$$</p>
+<p>so the ratio is the coordinate squared over four, up to the relativistic correction that the corner is itself
+neglecting. The formula $v^{2}/4$ is exact at leading order and is the whole of what the corner prints.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The solutions supply the missing $p$, and the comparison with QED shows why their supply is not a theory-side number.</p>
+<p><strong>The free solution.</strong> A plane wave has $p$ arbitrary. The corner is available for every $p\ll mc$, and the ratio
+$v^{2}/4$ varies continuously from $0$ to $\tfrac14$ as $p$ goes from $0$ to $mc$. The layer has no preferred $p$ and
+therefore no preferred value of its own expansion parameter.</p>
+<p><strong>QED's supply.</strong> In hydrogen the Coulomb problem fixes $p\sim Z\alpha m_ec$ for the ground state. Substituting,</p>
+<p>$$
+\frac{p^{2}}{4m^{2}}=\frac{(Z\alpha)^{2}}{4}=1.33\times10^{-5}\quad(Z=1),
+$$</p>
+<p>which is the $(Z\alpha)^{2}=5.3\times10^{-5}$ scale of the fine structure, up to the coefficient $\tfrac14$. The
+number exists because the potential supplied $Z$ and $\alpha$; the theory did not.</p>
+<p><strong>The free layer's supply.</strong> There is no potential. The only candidate for a fixed momentum is a boundary condition
+— a box, a beam energy, a thermal bath — and each is a property of the apparatus. So the corner's value is a
+property of the process, which is <a href="../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html">the nine-masses
+article</a>'s subject.</p>
+<p><strong>What the solutions do supply.</strong> The mass. At a fixed kinetic energy $T$, $v/c=\sqrt{2T/mc^{2}}$, so the mass
+sets the scale of the coordinate at fixed $T$. That is the one theory-side input the corner has, and it enters
+through the carrier rather than through the corner.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The applications are the places where the formula is evaluated, and each evaluation borrows its number from outside.</p>
+<p><strong>The electron at one electronvolt.</strong> $T=1$ eV, $mc^{2}=0.511$ MeV, so $v/c=1.98\times10^{-3}$ and
+$v^{2}/4=9.8\times10^{-7}$. The number is small and it is not the layer's.</p>
+<p><strong>The top at one electronvolt.</strong> $mc^{2}=173$ GeV, so $v/c=3.40\times10^{-6}$ and $v^{2}/4=2.9\times10^{-12}$.
+The same formula, a different process, a different number.</p>
+<p><strong>The atomic case.</strong> A hydrogen electron has $v/c=\alpha=7.3\times10^{-3}$ and $v^{2}/4=1.3\times10^{-5}$. The
+coincidence with $(Z\alpha)^{2}/4$ is the statement that the atom's momentum is the charge's, not the layer's.</p>
+<p><strong>The thermal case.</strong> At temperature $T$, a non-relativistic carrier has $v/c\sim\sqrt{3k_BT/mc^{2}}$. At room
+temperature and for the electron this is $1.3\times10^{-5}$, and the correction is $4\times10^{-11}$. The bath sets
+the number.</p>
+<p><strong>The comparison of budgets.</strong> The corpus's other corners print $\alpha_s/\pi=3.75\times10^{-2}$,
+$\alpha/\pi=2.3\times10^{-3}$, $(Z\alpha)^{2}=5.3\times10^{-5}$ and $Z\alpha=7.3\times10^{-3}$. Each carries a
+coupling or a charge. This one carries neither, and that is its signature.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p>The effective-theory language makes the emptiness precise: a truncation needs a scale to truncate against, and this
+corner has the coordinate but not the scale.</p>
+<p><strong>The standard form.</strong> An effective theory expands in $p/\Lambda$, where $\Lambda$ is a scale of the underlying
+theory. The expansion parameter is a ratio of a process momentum to a theory scale, and the theory supplies the
+denominator.</p>
+<p><strong>This corner's form.</strong> The denominator would have to be $mc$, and the ratio $p/(mc)$ is $v/c$: the coordinate
+itself. So the expansion parameter is the coordinate, and there is no second scale to compare it with. That is why
+the corner is a corner — a limit of the coordinate — rather than an effective-theory truncation with a priced error.</p>
+<p><strong>What the effective theory still says.</strong> It says the tower is the complete series, that its coefficients are fixed,
+and that the truncation at $p^{2}/2m$ is the leading term. It does not say how large the next term is in any given
+process; that is a property of the process's momentum.</p>
+<p><strong>The consequence for the plan.</strong> This is the first corner in the corpus whose budget is empty for want of a
+quantity. The others are empty for want of a symbol — a coupling that is zero, a scale that is absent — and a symbol
+can be discussed. A quantity that is simply not in the theory cannot be discussed at all, which is why the article
+ends with a formula and not with a number.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The ratio. $(p^{4}/8m^{3})/(p^{2}/2m)=p^{2}/4m^{2}$, and $p=mv$ at leading order gives $v^{2}/4$.</li>
+<li>The electron at $1$ eV. $v/c=\sqrt{2(1)/(0.511\times10^{6})}=1.98\times10^{-3}$, so $v^{2}/4=9.8\times10^{-7}$.</li>
+<li>The top at $1$ eV. $v/c=\sqrt{2/(1.73\times10^{11})}=3.40\times10^{-6}$, so $v^{2}/4=2.9\times10^{-12}$.</li>
+<li>QED's value. $p=Z\alpha m$ gives $p^{2}/4m^{2}=(Z\alpha)^{2}/4=1.33\times10^{-5}$, of the order of the fine
+   structure's $5.3\times10^{-5}$.</li>
+<li>The parameters. The ten are nine masses and $m_h$; $c$ is not among them, and $v$ is not a parameter at all.</li>
+<li>The budget comparison. $\alpha_s/\pi=3.75\times10^{-2}$ and $\alpha/\pi=2.3\times10^{-3}$ both carry a coupling;
+   $v^{2}/4$ carries none, and its value is $0$ to $\tfrac14$ depending on the process.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The first term the non-relativistic corner deletes is $p^{4}/8m^{3}$, and its size relative to the kinetic term is
+$p^{2}/4m^{2}=v^{2}/4$. The coefficient is the layer's; the variable is not.</p>
+<p>QED could print $(Z\alpha)^{2}$ because a Coulomb problem fixed the momentum. The free layer has no potential, so its
+momentum is whatever the process supplies, and the corner's value varies from zero to a quarter with the process.</p>
+<p>This is the first corner in the corpus whose budget is empty for want of a quantity rather than a symbol. It prints
+a formula, and the formula is the whole of what it can print.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$p$</td>
+<td>the carrier's momentum, a property of the solution</td>
+</tr>
+<tr>
+<td>$m$</td>
+<td>the carrier mass, one of the nine</td>
+</tr>
+<tr>
+<td>$v$</td>
+<td>the carrier speed</td>
+</tr>
+<tr>
+<td>$c$</td>
+<td>$2.998\times10^{8}$ m/s, in the arena</td>
+</tr>
+<tr>
+<td>$Z$</td>
+<td>the nuclear charge, absent here</td>
+</tr>
+<tr>
+<td>$\alpha$</td>
+<td>$7.297\times10^{-3}$, zero in the layer</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html">Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not</a>. Where the tower comes from.</li>
+<li><a href="../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html">The Nine Masses and the One Ratio: Which Carrier Obeys the Corner</a>. Where the process sets the value.</li>
+<li><a href="../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html">The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field</a>. The corner stated as an equation rather than a series.</li>
+<li><a href="../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html">The Free Effective Theory: The Leading Term and the Interaction-Sized Error</a>. The truncation this corner prices.</li>
+<li><a href="../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html">Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder</a>. The comparison bar, which carries a coupling.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

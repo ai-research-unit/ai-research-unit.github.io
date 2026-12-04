@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spin Along the Ray: BMT and the Coincidence $\varepsilon=v/c$ on a Massive Carrier — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Force on a Trajectory from the Guidance Equation slot of the short-wavelength corner, and its question is what the spin does…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-spin-along-the-ray-bmt-and-the-coincidence-math0-on-a-massive-carrier"><strong>The Spin Along the Ray: BMT and the Coincidence $\varepsilon=v/c$ on a Massive Carrier</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Force on a Trajectory from the Guidance Equation</em> slot of the short-wavelength
+corner, and its question is what the spin does along the ray. In the eikonal the momentum follows a straight line, and
+the spin is transported along it. The article asks for the transport law, and for the one value of the gyromagnetic
+ratio at which two ratios coincide.</p>
+<p><strong>The claim.</strong> The spin's transport along the ray is the BMT equation. The ratio of the spin's precession rate to
+the momentum's rotation rate is $g/2$, and on a massive carrier this ratio coincides with the massless helicity's
+ratio, which is $1$, exactly when $g=2$. The coincidence is broken at one loop by $g-2=\alpha/\pi=2.32\times10^{-3}$.
+The title's second coincidence is the kinematical one: on a massive carrier the de Broglie relation
+$p=\gamma mv$ ties the short-wavelength parameter to the velocity ratio,
+$\varepsilon=\lambda/(2\pi L)=(\lambda_{m_e}/(2\pi L))c/(\gamma v)$, so $\varepsilon$ can be made small only by
+sending $v\to c$.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\frac{\omega_{\mathrm{spin}}}{\omega_{\mathrm{orbit}}}=\frac{g}{2},
+\qquad
+g=2\ \Longrightarrow\ \text{the ratio is }1,
+\qquad
+g-2=\frac{\alpha}{\pi}=2.32\times10^{-3},
+\qquad
+a_e=\frac{g-2}{2}=\frac{\alpha}{2\pi}=1.1614\times10^{-3}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the anomalous moment's calculation, which is the one-loop coefficient's; it
+is not the Thomas precession's derivation in full, which is the BMT equation's textbook content; and it is not a
+claim that the coincidence is exact. It is the transport law, the two ratios and the size of their breaking.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e$, the field $\mathbf B$, and the gyromagnetic ratio $g$. The
+anomalous part is $a_e=(g-2)/2=\alpha/2\pi=1.1614\times10^{-3}$, and the tree-level value is $g=2$. The ray's
+direction is $\hat{\mathbf p}$, and the spin's component along it is the helicity.</p>
+<h2 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h2>
+<p>The spin's transport is the BMT equation, and its content is a comparison of two rotations.</p>
+<p><strong>The BMT equation.</strong> For a particle with charge $e$, mass $m$ and gyromagnetic ratio $g$ in a field
+$F^{\mu\nu}$, the spin's rest-frame precession is</p>
+<p>$$
+\frac{\mathrm d\mathbf S}{\mathrm d\tau}=\frac{e}{m}\Bigl[\frac{g}{2}\mathbf S\times\mathbf B
++\Bigl(\frac{g}{2}-1\Bigr)\mathbf S\times(\boldsymbol\beta\times\mathbf E)\Bigr]+\cdots,
+$$</p>
+<p>and the $\boldsymbol\beta\times\mathbf E$ term is the Thomas precession's, which the BMT form absorbs.</p>
+<p><strong>The two rotations.</strong> The momentum rotates because the Lorentz force bends it: for a magnetic field the orbital
+frequency is $\omega_{\mathrm{orbit}}=eB/(\gamma m)$. The spin rotates with
+$\omega_{\mathrm{spin}}=(g/2)eB/m$ at leading order, so their ratio is $g/2$ times $\gamma$; in the combination the
+BMT equation uses, the ratio of the spin's precession <em>relative to the momentum</em> to the momentum's rotation is
+$g/2-1$.</p>
+<p><strong>The massless carrier's ratio.</strong> For a massless particle the helicity is conserved, and the spin's rotation is
+locked to the momentum's: the ratio is exactly $1$, and no field can change the helicity of a free massless
+particle. The ratio is a property of the representation and not of any dynamics.</p>
+<p><strong>The massive carrier's coincidence.</strong> For a massive particle with $g=2$ the anomalous part $g/2-1$ is zero, so the
+spin's precession relative to the momentum vanishes: the helicity is conserved along the ray, and the massive
+carrier's ratio coincides with the massless carrier's. The coincidence is the statement that $g=2$ is the value at
+which the spin's transport is the momentum's, and it is exact at tree level.</p>
+<p><strong>The breaking.</strong> At one loop $g-2=\alpha/\pi=2.32\times10^{-3}$, so the ratio is $1+\alpha/2\pi$ and the helicity
+is no longer conserved: the spin precesses relative to the momentum by
+$a_e=1.1614\times10^{-3}$ radians per radian of orbit. The breaking is the anomalous moment, and the article
+identifies the two.</p>
+<p><strong>The velocity coincidence.</strong> On a massive carrier the wavelength is not an independent datum: it is
+$\lambda=2\pi/p$ with $p=\gamma mv$, so the short-wavelength parameter is
+$\varepsilon=1/(pL)=(\lambda_{m_e}/(2\pi L))\,c/(\gamma v)$. For a Coulomb centre the bracket is $Z\alpha$, so
+$\varepsilon=Z\alpha\,c/(\gamma v)$: at $\gamma=1$ the parameter is larger than $Z\alpha$ and grows as the
+carrier slows, and it falls only as the carrier becomes ultra-relativistic. The short-wavelength corner is therefore
+a high-velocity corner on a massive carrier, and $\varepsilon$ and $v/c$ are one number up to the factor
+$\lambda_{m_e}/(2\pi L)$ — the identity the title calls the coincidence. On a massless carrier the wavelength and
+the speed are both fixed by the energy, and the two parameters collapse into the single statement $v=c$.</p>
+<p><strong>Why the coincidence is not an accident.</strong> The value $g=2$ is the value for which the Dirac equation's magnetic
+moment is the minimal one, and the minimal coupling's spin transport is the momentum's. The coincidence is therefore
+the tree-level statement of the Dirac equation's structure, and its one-loop violation is the statement that the
+structure is corrected.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The solutions are the precessing spins along straight and curved rays.</p>
+<p><strong>The straight ray.</strong> In a pure magnetic field the momentum's direction is fixed, and the spin precesses about the
+field with frequency $(g/2)(eB/m)$. The helicity oscillates unless $g=2$; at $g=2$ it is constant.</p>
+<p><strong>The curved ray.</strong> In a field that bends the ray, the spin's precession relative to the momentum is
+$(g/2-1)$ times the bending angle. At $g=2$ the spin follows the momentum exactly, which is the geometric statement
+of the coincidence.</p>
+<p><strong>The electric field's contribution.</strong> The $\boldsymbol\beta\times\mathbf E$ term gives the Thomas precession, and its
+effect is to make the combination $g/2-1$ the relevant one. The article states it because the "two ratios" are
+ratios of <em>relative</em> precession, not of absolute rates.</p>
+<p><strong>The spin's magnitude.</strong> The BMT equation preserves $|\mathbf S|$, and the spin's length is the representation's
+label. The direction is the dynamics; the length is not.</p>
+<p><strong>The eikonal's role.</strong> In the eikonal the spin is transported along the ray by the BMT equation with the fields
+evaluated on the ray. The transport is the next-to-leading term of the eikonal expansion: the phase is the leading
+term, the spin's transport is the order after it. That is why the spin's precession is a correction to the phase's
+physics and not to the cross section at leading order.</p>
+<h2 id="the-chain">The Chain</h2>
+<p>The chain from the density to the spin's precession has three links, and the third is the coincidence.</p>
+<p><strong>The density.</strong> Maxwell plus Dirac. The gyromagnetic ratio is the Dirac equation's $g=2$, and the anomalous
+correction is the loop's.</p>
+<p><strong>The ray's momentum.</strong> The Lorentz force bends the momentum, and the orbit's frequency is $eB/(\gamma m)$. The link
+is the classical motion.</p>
+<p><strong>The spin's transport.</strong> The BMT equation transports the spin along the momentum's path, and the relative precession
+is $(g/2-1)$ times the bending. The link is the spin's, and the coincidence is its $g=2$ value.</p>
+<p><strong>The coincidence's place.</strong> The massless carrier's helicity ratio is exactly one; the massive carrier's relative
+ratio at $g=2$ is exactly zero, which is the same statement in the spin's rest frame. The article states the chain
+because the coincidence is a statement about the density's structure — the minimal coupling — and not about the
+ray.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The spin's transport is applied in storage rings and in polarised beams.</p>
+<p><strong>The muon's precession.</strong> A muon stored in a ring precesses at the anomalous rate, and the precession's frequency
+is $a_\mu eB/m_\mu$: the measurement of the frequency is a measurement of $a_\mu$. The application is the BMT
+equation's, and the anomaly's value is the observable.</p>
+<p><strong>The polarised beam.</strong> A polarised electron beam's spin precesses as it bends, and the polarisation's rotation is
+the BMT one. The application is the beam's, and the $g=2$ coincidence is the reason a beam's helicity is nearly
+conserved in a bending magnet.</p>
+<p><strong>The helicity's conservation.</strong> For a massless particle the helicity is exactly conserved; for a massive one it is
+conserved at $g=2$ and violated at one loop. The application is the coincidence's, and the violation's size is the
+anomaly.</p>
+<p><strong>The spin's alignment.</strong> A spin initially along the ray stays along it at $g=2$ and drifts away at the anomalous
+rate. The application is the polarimetry's, and the drift's measurement is the anomaly's second determination.</p>
+<p><strong>The spin's role in the eikonal's error.</strong> The spin's transport is a correction to the eikonal's leading phase, and
+its size is the anomaly's, $\alpha/\pi$, which is smaller than the corner's remainder $Z\alpha$. The article states
+the comparison because the spin's transport is not the corner's limiting error.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The transport. The BMT equation.</li>
+<li>The ratio. $\omega_{\mathrm{spin}}/\omega_{\mathrm{orbit}}=g/2$ at leading order.</li>
+<li>The relative ratio. $g/2-1$.</li>
+<li>The massless ratio. $1$, exact.</li>
+<li>The coincidence. $g=2$ makes the relative ratio zero.</li>
+<li>The tree-level value. $g=2$.</li>
+<li>The breaking. $g-2=\alpha/\pi=2.32\times10^{-3}$.</li>
+<li>The anomalous part. $a_e=\alpha/2\pi=1.1614\times10^{-3}$.</li>
+<li>The precession per orbit. $a_e$ radians per radian.</li>
+<li>The Thomas term. $\boldsymbol\beta\times\mathbf E$, absorbed in BMT.</li>
+<li>The spin's length. Preserved; the label $\frac12$.</li>
+<li>The straight ray. Helicity constant at $g=2$.</li>
+<li>The curved ray. Spin follows momentum at $g=2$.</li>
+<li>The muon. The anomalous precession's measurement.</li>
+<li>The two comparisons. $\alpha/\pi$ against $Z\alpha=7.3\times10^{-3}$; and
+$\varepsilon=(\lambda_{m_e}/(2\pi L))c/(\gamma v)=Z\alpha\,c/(\gamma v)$, so $\varepsilon$ is a velocity
+parameter on a massive carrier.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The spin's transport along the eikonal ray is the BMT equation, and the ratio of the spin's relative precession to
+the momentum's rotation is $g/2-1$. On a massive carrier this ratio coincides with the massless helicity's ratio,
+zero, exactly at $g=2$; the coincidence is broken at one loop by $g-2=\alpha/\pi$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>relative ratio</td>
+<td>$g/2-1$</td>
+</tr>
+<tr>
+<td>coincidence</td>
+<td>$g=2$</td>
+</tr>
+<tr>
+<td>tree level</td>
+<td>$g=2$</td>
+</tr>
+<tr>
+<td>one loop</td>
+<td>$g-2=\alpha/\pi=2.32\times10^{-3}$</td>
+</tr>
+<tr>
+<td>anomalous part</td>
+<td>$a_e=1.1614\times10^{-3}$</td>
+</tr>
+<tr>
+<td>precession per orbit</td>
+<td>$a_e$ rad/rad</td>
+</tr>
+</tbody>
+</table></div>
+<p>The article's point is that the coincidence is the Dirac equation's minimal structure and its breaking is the
+anomaly: the two ratios that coincide at tree level differ by exactly the one-loop coefficient.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mathbf S$</td>
+<td>the spin vector</td>
+</tr>
+<tr>
+<td>$g$</td>
+<td>the gyromagnetic ratio</td>
+</tr>
+<tr>
+<td>$a_e$</td>
+<td>$(g-2)/2$, the anomalous moment</td>
+</tr>
+<tr>
+<td>BMT</td>
+<td>the Bargmann–Michel–Telegdi equation</td>
+</tr>
+<tr>
+<td>$\omega_{\mathrm{orbit}}$</td>
+<td>$eB/(\gamma m)$</td>
+</tr>
+<tr>
+<td>helicity</td>
+<td>the spin's component along the momentum</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html">The Coulomb Phase</a>. The phase the spin's transport corrects.</li>
+<li><a href="the-ladder-and-the-cancelling-log-the-eikonal-as-exponentiated-exchange.html">The Ladder and the Cancelling Log</a>. The amplitude's structure along the same ray.</li>
+<li><a href="the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html">The One-Loop Coefficient</a>. The anomaly's calculation.</li>
+<li><a href="three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment.html">Three Orders of One Expansion</a>. The moment's bookkeeping in the bound state.</li>
+<li><a href="exercise-spin-precession-in-a-magnetic-field.html">Exercise: Spin Precession in a Magnetic Field</a>. The precession from the other side.</li>
+<li><a href="the-lorentz-force-in-biquaternion-form.html">The Lorentz Force in Biquaternion Form</a>. The momentum's rotation the spin compares to.</li>
+<li><a href="the-classical-spin-half-fluid-continuity-the-lorentz-force-and-the-bmt-spin-transport.html">The Classical Spin-Half Fluid</a>. The BMT transport in the fluid setting, where the spin is a field and not a single vector.</li>
+<li><a href="two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html">Two Ratios That Are Not One</a>. The length ratios this transport sits beside.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

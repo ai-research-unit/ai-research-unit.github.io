@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The eikonal phase is, a number, because there is no connection to order along the path. The corner&#x27;s object is one-dimensional where the strong…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix"><strong>The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The eikonal phase is $e^{ip\cdot x}$, a number, because there is no connection to order along the path. The corner's object is one-dimensional where the strong sector's is $\mathrm{SU}(3)$-valued, and the only structure the phase carries is the constant polarisation it transports.</p>
+<p>$$
+\boxed{\;W_{\mathrm{free}}=e^{ip\cdot x}\in\mathrm{U}(1)
+\qquad\text{against}\qquad
+W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_\mu\mathrm dx^{\mu}\right)\in\mathrm{SU}(3).\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-phase-is-the-poles-residue">1. The phase is the pole's residue</h3>
+<p>$$
+G(x-y)=\int\frac{\mathrm d^{4}p}{(2\pi)^{4}}\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon}.
+$$</p>
+<p>At short wavelength the integral is dominated by the pole, and the stationary-phase line is straight because the free
+action $p\cdot(x-y)$ is linear. The result is a phase and a direction.</p>
+<h3 id="2-path-ordering-needs-non-commuting-factors">2. Path ordering needs non-commuting factors</h3>
+<p>A Wilson line is ordered because the gluon field at different points does not commute with itself. With one factor,
+or with no field at all, the product is ordered vacuously. Here $A_\mu=0$ and $g_s=0$, so the line is $1$.</p>
+<h3 id="3-the-dimension-count-is-the-content">3. The dimension count is the content</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>group</th>
+<th>entries</th>
+<th>here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>eikonal phase</td>
+<td>$\mathrm{U}(1)$</td>
+<td>$1$</td>
+<td>$e^{ip\cdot x}$</td>
+</tr>
+<tr>
+<td>Wilson line</td>
+<td>$\mathrm{SU}(3)$</td>
+<td>$9$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>Aharonov–Bohm</td>
+<td>$\mathrm{U}(1)$</td>
+<td>$1$</td>
+<td>no potential</td>
+</tr>
+<tr>
+<td>Berry phase</td>
+<td>$\mathrm{U}(1)$</td>
+<td>$1$</td>
+<td>no loop</td>
+</tr>
+</tbody>
+</table></div>
+<p>The surplus in the second row — eight generators, nine entries — is the interaction the ray deleted.</p>
+<h3 id="4-the-accumulated-phase-is-the-corners-number">4. The accumulated phase is the corner's number</h3>
+<p>$$
+\Phi=\frac{p\cdot L}{\hbar}=\frac{2\pi L}{\lambda}=\frac1\varepsilon
+=1.6\times10^{11}\ \text{rad}
+$$</p>
+<p>for the electron at $1$ cm. It is large, and it is what the eikonal expansion is in.</p>
+<h3 id="5-three-phases-and-why-two-are-absent">5. Three phases and why two are absent</h3>
+<p>The Aharonov–Bohm phase needs a flat but non-zero potential; the layer has no potential at all. The Berry phase needs
+a parameter loop; the layer has no varying parameter. The eikonal phase is dynamical, and it is the only one present.</p>
+<h3 id="6-what-the-phase-carries">6. What the phase carries</h3>
+<p>A direction, a magnitude and a polarisation. The polarisation is the little-group label and it does not rotate,
+because there is no connection. That is the whole object: a line, a phase, and a constant vector.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the Wilson line is trivial in QCD; it is trivial here because the field is absent.</li>
+<li>It does not claim the eikonal approximation is bad here; it is exact for a plane wave.</li>
+<li>It does not conflate the free phase with a flat connection; there is no connection.</li>
+<li>It does not claim the phase is unobservable; two paths interfere and the phase is the argument.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The free propagator's short-wavelength limit is a phase along a straight line.</li>
+<li>The phase is a $\mathrm{U}(1)$ number because there is no connection to order along the path.</li>
+<li>The strong sector's Wilson line is an $\mathrm{SU}(3)$ matrix because the gluons do not commute.</li>
+<li>The dimension count — one entry against nine — is the interaction the ray deleted.</li>
+<li>The accumulated phase is $1.6\times10^{11}$ rad for the electron at one centimetre.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The free eikonal phase is a single $\mathrm{U}(1)$ number along a straight line rather than an $\mathrm{SU}(3)$ path-ordered matrix, and the missing matrix is exactly the interaction.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the three-link chain, the stationary-phase derivation, the neighbouring-phases section, the effective-theory section, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the pole-dominated propagator; the vacuous ordering; the dimension table; the accumulated phase; the three absent phases; what the phase carries.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

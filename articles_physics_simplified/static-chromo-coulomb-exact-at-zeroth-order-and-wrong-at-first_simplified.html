@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Static Chromo–Coulomb: Exact at Zeroth Order and Wrong at First — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 3&#x27;s static solution is exact at zeroth order in: the dropped term and the loops are both of order relative. At first order it acquires a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="static-chromocoulomb-exact-at-zeroth-order-and-wrong-at-first"><strong>Static Chromo–Coulomb: Exact at Zeroth Order and Wrong at First</strong></h1>
+<p>----&gt; <a href="../articles_physics/static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 3's static solution is exact at zeroth order in $\alpha_s$: the dropped $f^{abc}$ term and the loops are both of order $\alpha_s$ relative. At first order it acquires a logarithm with coefficient $\tfrac{31}{9}C_A-\tfrac{10}{9}N_f=7$ at three flavours, fifteen per cent per logarithm. And the first $\alpha_s$ correction, $0.27$, is the same size as the first $v^2$ correction, $0.25$, so the corner cannot order its two expansions.</p>
+<p>$$
+\boxed{\;V(r)=-\frac{C_F\alpha_s}{r}\left[1+\frac{\alpha_s}{4\pi}\left(\tfrac{31}{9}C_A-\tfrac{10}{9}N_f\right)\ln\frac{1}{r^2\mu^2}\right],
+\qquad \tfrac{31}{9}\cdot3-\tfrac{10}{9}\cdot3=7\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>3, the composite</td>
+</tr>
+<tr>
+<td>coordinates</td>
+<td>$h/2\pi\to0$, then $v/c\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the static field equation with $f^{abc}$ dropped</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>coefficient $7$; $0.149$ per logarithm; errors $0.27$ vs $0.25$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>"the solution" as a name, an ordering of the expansions</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-exact-at-zeroth-order">1. Exact at zeroth order</h3>
+<p>At order $\alpha_s^0$ the Coulomb shape is the exact solution: $f^{abc}$ contributes nothing because the field is already of order $g_s$, and loops nothing because they are of relative order $\alpha_s$.</p>
+<h3 id="2-wrong-at-first">2. Wrong at first</h3>
+<p>At order $\alpha_s$ the shape changes twice: the running turns $1/r$ into $1/r$ with a logarithm, and the $f^{abc}$ term contributes at the same order. One correction, two causes.</p>
+<h3 id="3-the-coefficient">3. The coefficient</h3>
+<p>$\tfrac{31}{9}C_A-\tfrac{10}{9}N_f=10.33-3.33=7$ at three flavours: quark loops screen and reduce it.</p>
+<h3 id="4-the-size-per-logarithm">4. The size per logarithm</h3>
+<p>$7\alpha_s/(4\pi)=0.1488$: fifteen per cent. Across a decade of radius the logarithm changes by $4.6$, so the correction changes by $68$ per cent.</p>
+<h3 id="5-the-two-errors-are-equal">5. The two errors are equal</h3>
+<p>$\alpha_s=0.2672$ against $v^2=0.25$, a ratio $1.07$. Neither expansion can be trusted alone, and no ordering exists.</p>
+<h3 id="6-what-that-implies-for-the-solution">6. What that implies for the "solution"</h3>
+<p>The Coulomb form is a boundary object: valid where both $\alpha_s\ln(1/(r\mu))$ and $v^2$ are small, which at the Bohr radius they are not.</p>
+<h3 id="7-the-flavour-dependence">7. The flavour dependence</h3>
+<p>$N_f=0$ gives $10.33$; $N_f=6$ gives $3.67$; at $N_f=16$ it vanishes, which is the sign flip of $b_0$ arriving in the potential.</p>
+<h3 id="8-what-the-corner-refuses">8. What the corner refuses</h3>
+<p>A pure $1/r$ at first order, an ordering of the two expansions, and a fixed-coupling first order. The running is first order.</p>
+<h3 id="9-the-zero-at-math40">9. The zero at $r=1/\mu$</h3>
+<p>The logarithm vanishes at $r=1/\mu$ and changes sign across it, so the first-order potential is larger than the Coulomb
+one at long distance and smaller at short. That is the running in a potential, and it is why the $1/r$ is called exact
+at zeroth order: the shape is right and the normalisation is not.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The static solution is exact at zeroth order in $\alpha_s$ and wrong at first.</li>
+<li>Its first correction is a logarithm with coefficient $7$ at three flavours, fifteen per cent per log.</li>
+<li>The first $v^2$ correction is $0.25$ and the first $\alpha_s$ correction is $0.27$: equal.</li>
+<li>So the corner's solution has no ordering, and it is a boundary object rather than a result.</li>
+<li>The corner refuses the name "solution", an ordering, and a fixed-coupling first order.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The static chromo–Coulomb solution is exact at zeroth order and wrong at first, where the first correction is a logarithm with coefficient $7$ and is the same size as the tower's first correction, so no ordering of the corner's two expansions exists.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The field-equation discussion, the regime analysis, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the zeroth-order exactness; the two causes of the first correction; the coefficient and its size; the equality of the two errors; the flavour dependence; and the refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

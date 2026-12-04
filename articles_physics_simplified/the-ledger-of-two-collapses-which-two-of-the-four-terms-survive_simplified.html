@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ledger of Two Collapses: Which Two of the Four Terms Survive — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The double limit then keeps two of the interaction&#x27;s four structures — the Coulomb term and the current–current combination — loses the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ledger-of-two-collapses-which-two-of-the-four-terms-survive"><strong>The Ledger of Two Collapses: Which Two of the Four Terms Survive</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The double limit $h/2\pi\to0$ then $v/c\to0$ keeps two of the interaction's four structures — the Coulomb term and the $1/c^{2}$ current–current combination — loses the charge–current term and merges the longitudinal current–current into the Coulomb correction. The remainder is the exact spin label $\frac12$ and $(Z\alpha)^{4}=2.8\times10^{-9}$.</p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{D}}=\sum_a\frac12m_av_a^{2}
++\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})}{r}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-collapses-in-a-fixed-order">1. Two collapses, in a fixed order</h3>
+<p>$h/2\pi\to0$ changes the content: the loop goes, the pair channel closes, coefficients lose their $\alpha$ series. $v/c\to0$ changes the representation: the small component goes, the field becomes two-component. The two do not commute in their bookkeeping. Taken in the corpus's order — classical first — the coefficients are exactly one, so the ledger is purely classical and its remainder is $(Z\alpha)^{4}$ rather than an $\alpha/\pi$ series.</p>
+<h3 id="2-the-four-structures">2. The four structures</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>order</th>
+<th>under $v/c\to0$</th>
+<th>fate</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coulomb</td>
+<td>$1/c^{0}$</td>
+<td>kept</td>
+<td>survives</td>
+</tr>
+<tr>
+<td>charge–current</td>
+<td>$1/c^{1}$</td>
+<td>odd in $v/c$</td>
+<td>vanishes</td>
+</tr>
+<tr>
+<td>transverse current–current</td>
+<td>$1/c^{2}$</td>
+<td>even</td>
+<td>survives</td>
+</tr>
+<tr>
+<td>longitudinal current–current</td>
+<td>$1/c^{2}$</td>
+<td>even</td>
+<td>merges with the Coulomb $O(v^{2})$ correction</td>
+</tr>
+</tbody>
+</table></div>
+<p>The charge–current term is odd because reversing the current reverses its sign; a static pair has none. The longitudinal piece does not vanish — it combines with the Coulomb term's $O(v^{2})$ correction to make the Darwin interaction. So two structures survive as independent terms, one vanishes, one merges.</p>
+<h3 id="3-the-survivor">3. The survivor</h3>
+<p>$$
+\mathcal L_{\mathrm{D}}=\sum_a\frac12m_av_a^{2}
++\frac{e^{2}}{8\pi r}\Bigl[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})\Bigr],
+$$</p>
+<p>the Galilean-invariant $1/c^{2}$ interaction. Its force law is Newton's with the Coulomb force plus the Darwin force, and its solutions are the classical orbits whose $1/c^{2}$ corrections are the spin-independent fine structure.</p>
+<h3 id="4-the-two-remainders">4. The two remainders</h3>
+<ul>
+<li><strong>The exact one.</strong> The spin label $\frac12$. The two-component field is a spin-$\frac12$ field, the representation is unchanged by either collapse, and nothing in the double limit renormalises the label. It is the ledger's only exact entry.</li>
+<li><strong>The series one.</strong> $(Z\alpha)^{4}=2.8\times10^{-9}$ relative to $m_ec^{2}$, i.e. $1.45\times10^{-3}$ eV: the next relativistic order, which the $1/c^{2}$ truncation omits. The corner is the natural home of the classical fine structure and not of the Lamb shift.</li>
+</ul>
+<h3 id="5-what-the-corner-can-be-asked">5. What the corner can be asked</h3>
+<p>The double collapse has changed the symmetry group: the system is Galilean at order $1/c^{2}$, not Lorentz. It has removed the radiation field's dynamics (the next article's subject) and left a two-body problem with instantaneous Coulomb and Darwin forces. The corner can be asked for the classical fine structure, for the Darwin interaction's orbits, and for nothing that needs a retarded field.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the two limits commute; the order is fixed and stated.</li>
+<li>It does not derive the Darwin Lagrangian; the next article does.</li>
+<li>It does not claim the spin-dependent fine structure is present; the spin is a label, not a dynamical spinor here.</li>
+<li>It does not claim the corner has radiation.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The composite corner is $h/2\pi\to0$ followed by $v/c\to0$, and the order fixes the remainder as classical.</li>
+<li>Of the four interaction structures at order $1/c^{2}$, the Coulomb and the current–current combination survive.</li>
+<li>The charge–current term is odd and vanishes; the longitudinal current–current merges into the Coulomb correction.</li>
+<li>The remainder is the exact spin label $\frac12$ and the series $(Z\alpha)^{4}=2.8\times10^{-9}$.</li>
+<li>The corner can be asked for the classical fine structure and not for anything that needs a retarded field.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The two collapses keep the Coulomb and Darwin interaction terms, delete the charge–current term, merge the longitudinal current–current term, and leave an exact spin label $\frac12$ with a $(Z\alpha)^{4}$ error.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the field equation's display, the solutions' detail, the ledger's full bookkeeping prose, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two collapses and their order; the four-structure table; the Darwin survivor; the two remainders; the corner's scope.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

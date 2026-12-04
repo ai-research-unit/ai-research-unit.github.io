@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Box Behind the Four-Photon Vertex: Six Diagrams Contracted to One — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Diagram and the Cross Section slot of the low-energy corner, and its question is what the dimension-8 four-photon vertex is made…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one"><strong>The Box Behind the Four-Photon Vertex: Six Diagrams Contracted to One</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Diagram and the Cross Section</em> slot of the low-energy corner, and its question is
+what the dimension-8 four-photon vertex is made of. The vertex is local, and the full theory's amplitude is a loop
+of four photons on a fermion line. The article asks how many diagrams the loop has, and how they become one vertex.</p>
+<p><strong>The claim.</strong> The four-photon amplitude at one loop is six box diagrams, the six orderings of the four photons
+around the fermion loop modulo cyclic rotations. At momenta small compared with $m_e$ each propagator contracts to
+$1/m_e$, the six sums to the two dimension-8 invariants, and the six diagrams become the one local vertex with the
+matched coefficients.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+N_{\mathrm{box}}=\frac{4!}{4}=6,
+\qquad
+\mathcal M_{4\gamma}\xrightarrow[p\ll m_e]{}\mathcal M_{\mathrm{local}}
+=\frac{\alpha^{2}}{90m_e^{4}}(F^{2})^{2}+\frac{7\alpha^{2}}{360m_e^{4}}(F\tilde F)^{2}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the box's full kinematic evaluation, which is the light-by-light article's;
+it is not the matching's statement, which the previous article carries; and it is not a claim that the six diagrams
+are separately gauge invariant. It is the count, the contraction and the vertex.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e=0.511$ MeV, and the loop is the fermion box. The six diagrams are the
+cyclic orderings; the reversal is the charge conjugate and is not counted. The coefficients are the matching's,
+$\alpha^{2}/(90m_e^{4})$ and $7\alpha^{2}/(360m_e^{4})$.</p>
+<h2 id="the-diagram-and-the-cross-section">The Diagram and the Cross Section</h2>
+<p>The six diagrams are the orderings, and their sum is the amplitude.</p>
+<p><strong>The count.</strong> Four photons attach to the loop in $4!=24$ ordered ways. A cyclic rotation of the four attachments
+gives the same diagram, and there are four rotations, so the distinct diagrams are $24/4=6$. The reversal of the
+loop's orientation is the charge conjugate diagram and gives the same amplitude, so it is not counted separately.</p>
+<p><strong>The propagators.</strong> Each of the four segments of the loop carries a fermion propagator $1/(\not p+m_e)$, and at low
+external momentum each is $1/m_e$ up to the external momenta's insertions. The loop's measure and the four vertices
+give $\alpha^{2}/m_e^{4}$ times the spinor structure, and the spinor structure is the four-photon invariant.</p>
+<p><strong>The contraction.</strong> The six diagrams' sum, expanded in $p/m_e$, has a leading term with no derivatives: the
+dimension-8 four-photon vertex. The expansion's next term has two derivatives and is the dimension-10 correction,
+which the corner omits.</p>
+<p><strong>The gauge invariance.</strong> Each diagram is not separately gauge invariant; the sum is, by the Ward identity applied
+to the four external photons. The vertex's gauge invariance is therefore a property of the sum, and the article
+states it because it is the reason the six must be contracted together and not one at a time.</p>
+<p><strong>The two invariants.</strong> The sum decomposes into $(F^{2})^{2}$ and $(F\tilde F)^{2}$, and the two coefficients are
+the parity-even and parity-odd parts of the six diagrams' sum. The decomposition is the matching's output, and the
+previous article quotes it.</p>
+<p><strong>The six's redundancy.</strong> The six diagrams are not six independent amplitudes: the Ward identity relates them, and
+the two invariants are the two independent structures. The article states the redundancy because "six diagrams to
+one vertex" is a counting statement and not a claim of six independent vertices.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p>The vertex is the effective theory's operator, and the box is its derivation.</p>
+<p><strong>The operator's dimension.</strong> The four-photon vertex has dimension 8, and its coefficient has dimension $-4$. The
+box's loop gives $\alpha^{2}$, and the four propagators give $1/m_e^{4}$: the two powers match, and the matching is
+the statement that they are the same number.</p>
+<p><strong>The vertex's locality.</strong> The box is non-local at momenta of order $m_e$, and the effective vertex is local. The
+contraction is the statement that at $p\ll m_e$ the non-locality is a series in $p/m_e$, and the leading term is
+local. The article states the locality because it is the effective theory's premise.</p>
+<p><strong>The absent imaginary part.</strong> A local operator with real coefficients has no imaginary part. The box's amplitude is
+real below the pair threshold and acquires an imaginary part only when the loop's fermion pair can go on shell,
+$\sqrt{s}\ge2m_e$, which for two photons of energy $\omega$ at angle $\theta$ means
+$2\omega^{2}(1-\cos\theta)\ge(2m_e)^{2}$. Below that energy the contact term reproduces the box, imaginary part
+included because both are zero; above it the box has an absorptive part the contact term cannot carry, and the
+effective description stops. The threshold is $\omega=m_e$, which is why the corner's cutoff is the positron
+threshold and not a scale of its own choosing.</p>
+<p><strong>The vertex's use.</strong> The local vertex gives the low-energy light-by-light amplitude, the photon gas's correction and
+the Casimir correction. Each use is the vertex's, and each carries the $(p/m_e)^{4}$ error of the contraction's
+truncation.</p>
+<p><strong>The six's role in the error.</strong> The contraction's error is the next term of the six diagrams' expansion, and it is
+$(p/m_e)^{2}$ relative to the leading term — i.e. $(p/m_e)^{4}$ relative to the Maxwell term. The six's expansion is
+therefore the corner's error's origin, and the article states it.</p>
+<p><strong>The check.</strong> The six diagrams' sum at low momentum equals the two-invariant vertex with the matched coefficients,
+and the equality is the check that the count and the contraction are right.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The box is finite, and its subtraction is the matching's alone.</p>
+<p><strong>The finiteness.</strong> The four-photon amplitude is finite by gauge invariance: the divergences cancel among the six
+diagrams and the Ward identity. No counterterm is needed, and the vertex's coefficient is a finite number.</p>
+<p><strong>The regulator.</strong> The loop is regulated by any gauge-invariant scheme, and the result is scheme-independent. The
+article states the independence because the six diagrams' sum is the physical amplitude.</p>
+<p><strong>The subtraction.</strong> The matching at $m_e$ is the only subtraction, and it fixes the coefficients. The box's
+ultraviolet region is not subtracted; it is matched.</p>
+<p><strong>The check.</strong> The effective theory's light-by-light amplitude at low momentum equals the box's, and the equality's
+accuracy is the contraction's truncation.</p>
+<h2 id="the-chain">The Chain</h2>
+<p>The chain from the density to the six diagrams has three links, and the third is the contraction.</p>
+<p><strong>The density.</strong> Maxwell plus Dirac. The loop is the Dirac field's, and the four vertices are the minimal coupling's.</p>
+<p><strong>The amplitude.</strong> The six cyclic orderings, each a product of four fermion propagators and four vertex factors. The
+link is the box's, and it is exact in $\alpha$.</p>
+<p><strong>The contraction.</strong> At $p\ll m_e$ each propagator is $1/m_e$, and the six become the two invariants with the
+matched coefficients. The link is the effective vertex, and its error is the expansion's next term.</p>
+<p><strong>The chain's lesson.</strong> The loop's exact amplitude and the effective vertex are the same object at two scales, and
+the matching is the link between them. The article states the chain because the six diagrams are the amplitude's,
+and the vertex is the matching's.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The box and its vertex are applied in the low-energy photon physics.</p>
+<p><strong>The light-by-light scattering.</strong> The box is the amplitude, and the vertex is its low-momentum limit. The
+application is the scattering's, and the measurement at low momentum tests the six diagrams' sum.</p>
+<p><strong>The photon gas.</strong> The vertex's $(F^{2})^{2}$ coefficient gives the Stefan–Boltzmann correction, and the
+application is the thermodynamics'.</p>
+<p><strong>The Casimir effect.</strong> The vertex gives the Casimir pressure's correction, and the application is the boundary
+condition's.</p>
+<p><strong>The birefringence.</strong> The vertex's $(F\tilde F)^{2}$ coefficient gives the vacuum's birefringence, and the
+application is the magnet's.</p>
+<p><strong>The six's experimental signature.</strong> The six diagrams' interference with the tree-level amplitude is the
+light-by-light cross section's shape, and the shape is the six's. The application is the cross section's, and the
+article states it because the six are observable as a sum and not individually.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The count. $4!/4=6$.</li>
+<li>The reversal. The charge conjugate, not counted.</li>
+<li>The propagators. $1/m_e$ each at low momentum.</li>
+<li>The dimension. 8; coefficient dimension $-4$.</li>
+<li>The loop. One, $\alpha^{2}$.</li>
+<li>The invariants. $(F^{2})^{2}$, $(F\tilde F)^{2}$.</li>
+<li>The coefficients. $\alpha^{2}/(90m_e^{4})$, $7\alpha^{2}/(360m_e^{4})$.</li>
+<li>The gauge invariance. Of the sum, by the Ward identity.</li>
+<li>The contraction. The leading term of the $p/m_e$ expansion.</li>
+<li>The next term. Dimension 10, omitted.</li>
+<li>The error. $(p/m_e)^{2}$ relative to the vertex; $(p/m_e)^{4}$ to Maxwell.</li>
+<li>The finiteness. No counterterm.</li>
+<li>The scheme. Independent.</li>
+<li>The locality. The vertex is local; the box is not.</li>
+<li>The observable. The six as a sum; real below $\sqrt{s}=2m_e$, where the contact term reproduces it, and
+absorptive above, where it does not.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The four-photon amplitude is six box diagrams, the cyclic orderings of four photons on a fermion loop. At low
+momentum the six contract to the two dimension-8 invariants with the matched coefficients, and the contraction's
+truncation is the corner's $(p/m_e)^{4}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>diagrams</td>
+<td>$6=4!/4$</td>
+</tr>
+<tr>
+<td>propagators</td>
+<td>$1/m_e$ each</td>
+</tr>
+<tr>
+<td>vertex's dimension</td>
+<td>8</td>
+</tr>
+<tr>
+<td>loop order</td>
+<td>one</td>
+</tr>
+<tr>
+<td>invariants</td>
+<td>$(F^{2})^{2}$, $(F\tilde F)^{2}$</td>
+</tr>
+<tr>
+<td>error</td>
+<td>$(p/m_e)^{4}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The article's point is that the effective vertex is the six diagrams' low-momentum sum, and that the six are one
+amplitude because the Ward identity relates them.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N_{\mathrm{box}}$</td>
+<td>the number of box diagrams, $6$</td>
+</tr>
+<tr>
+<td>$\mathcal M_{4\gamma}$</td>
+<td>the four-photon amplitude</td>
+</tr>
+<tr>
+<td>$\mathcal M_{\mathrm{local}}$</td>
+<td>its low-momentum vertex</td>
+</tr>
+<tr>
+<td>$c_1,c_2$</td>
+<td>the two coefficients</td>
+</tr>
+<tr>
+<td>$F\tilde F$</td>
+<td>the pseudoscalar invariant</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html">Matching the Electron Out</a>. The coefficients the six produce.</li>
+<li><a href="dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html">Dimension-Six Four-Fermion Operators</a>. Why the vertex starts at dimension 8.</li>
+<li><a href="the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes.html">The Deleted $F^4$ Tower</a>. The box's low-momentum piece.</li>
+<li><a href="the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html">The Photon Gas at Dimension Eight</a>. The vertex's thermodynamics.</li>
+<li><a href="the-free-regulator-the-vacuum-energy-and-the-casimir-difference.html">The Free Regulator, the Vacuum Energy and the Casimir Difference</a>. The vertex's boundary effect.</li>
+<li><a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html">The Effective Theory</a>. The construction in general.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

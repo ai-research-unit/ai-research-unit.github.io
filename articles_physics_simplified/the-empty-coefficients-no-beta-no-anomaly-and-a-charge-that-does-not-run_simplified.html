@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Empty Coefficients: No Beta, No Anomaly and a Charge That Does Not Run — Biquaternion Universe</title>
+  <meta name="description" content="Claim. At the one-loop coefficient&#x27;s slots hold zero — the beta function, the anomalous dimension and every width — and the anomaly&#x27;s slot is empty in a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run"><strong>The Empty Coefficients: No Beta, No Anomaly and a Charge That Does Not Run</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> At $h/2\pi\to0$ the one-loop coefficient's slots hold zero — the beta function, the anomalous dimension and every width — and the anomaly's slot is empty in a different sense: the coefficient is exact, the corner can carry it and cannot compute it. The charge is the Lagrangian's $e$ at every scale, so the corner needs no renormalisation group.</p>
+<p>$$
+\boxed{\;
+\beta(\alpha)\Big|_{h\to0}=0,
+\qquad
+\gamma_m\Big|_{h\to0}=0,
+\qquad
+\Gamma\Big|_{h\to0}=0,
+\qquad
+e(\mu)=e\ \text{for every }\mu
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-zeros-and-one-absence">1. Three zeros and one absence</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>slot</th>
+<th>full theory</th>
+<th>corner</th>
+<th>kind of zero</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\beta$</td>
+<td>$\frac{2}{3\pi}\sum Q^{2}\alpha^{2}$</td>
+<td>$0$</td>
+<td>a power of $h/2\pi$</td>
+</tr>
+<tr>
+<td>$\gamma_m$</td>
+<td>$3\alpha/2\pi$</td>
+<td>$0$</td>
+<td>a power of $h/2\pi$</td>
+</tr>
+<tr>
+<td>widths</td>
+<td>loop amplitudes</td>
+<td>$0$</td>
+<td>no quanta in the final state</td>
+</tr>
+<tr>
+<td>anomaly</td>
+<td>$e^{2}/4\pi^{2}$, exact</td>
+<td>absent</td>
+<td>the triangle does not exist</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first two vanish because they are loops: the loop expansion is an expansion in $h/2\pi$ and the corner keeps the zeroth term. The widths vanish because every one of them ends in a set of quanta the corner does not have. The fourth is not a zero of the same kind.</p>
+<h3 id="2-the-anomaly-is-not-a-small-number">2. The anomaly is not a small number</h3>
+<p>The axial divergence is</p>
+<p>$$
+\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}+2im_f\bar\psi\gamma_5\psi ,
+$$</p>
+<p>and the coefficient $e^{2}/4\pi^{2}$ is the whole of the anomaly, fixed by the triangle's topology, exact at one loop. It is not the first term of a series the corner is truncating: it exists only when the triangle exists. The triangle's fermion line is closed through both energy signs, so the corner has the branch as a solution and not as a loop. It can be told the number and use it; it can derive none of it.</p>
+<h3 id="3-the-operational-content">3. The operational content</h3>
+<p>The corner's diagrams are trees: two propagators, one vertex, and the scalar's contact if the scalar is kept. Bubble, triangle, self-energy and box are absent. Its cross sections — Thomson, tree Compton, tree Bhabha and Møller, tree annihilation — carry no logarithm of a scale, and a tree cross section at one scale equals the same cross section at another because the coupling in it is the same number. That is what "the charge does not run" means operationally.</p>
+<h3 id="4-the-mismatch-with-the-measurement">4. The mismatch with the measurement</h3>
+<p>The measured $\alpha^{-1}$ moves from $137.036$ to $127.95$ between $m_e$ and $M_Z$, a shift of $9.09$. The corner predicts the same value at both ends. The discrepancy is seven per cent in $\alpha$: the corner's largest single error, and one that is visible only because the measurement is precise.</p>
+<h3 id="5-no-regulator-no-counterterm-no-scale">5. No regulator, no counterterm, no scale</h3>
+<p>$Z_1=Z_2=Z_3=1$ and $\delta m=0$. The classical Maxwell stress is traceless and the Dirac trace is $m\bar\psi\psi$, so the trace anomaly is loop-induced and absent: the corner's conformal symmetry in the massless limit is exact. A classical theory with one dimensionless coupling and fixed masses has no scale to run with, so the charge cannot run even in principle; the absence is structural, not a fine-tuning.</p>
+<h3 id="6-the-restoration-is-one-move">6. The restoration is one move</h3>
+<p>Restoring $h/2\pi$ fills all four slots at once: $\beta=\frac{2}{3\pi}\sum Q^{2}\alpha^{2}=1.13\times10^{-5}$ at $m_e$, $\gamma_m=3\alpha/2\pi=3.48\times10^{-3}$, the widths, and the anomaly. The emptiness is a property of the coordinate, not of the density. And it is not transferable: corner 2 keeps the loop, so its $\beta$ slot is full and only its anomaly slot is carry-only.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not derive the beta function or the anomaly; those are the regulator and gauge slots' work.</li>
+<li>It does not claim the anomaly is zero in the theory: it is exact and nonzero.</li>
+<li>It does not claim the corner's cross sections are exact: they are the tree cross sections of the same density.</li>
+<li>It does not transfer its table to corner 2, where the loop survives and the beta slot is full.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The beta function, the anomalous dimension and the widths are zero at the corner because they are loop or quanta objects.</li>
+<li>The anomaly's slot is empty because the triangle is absent, although its coefficient $e^{2}/4\pi^{2}$ is exact.</li>
+<li>The corner's diagrams are trees, and its cross sections carry no scale logarithm.</li>
+<li>$e$ is the Lagrangian's $e$ at every scale, and no counterterm, regulator or scale is needed.</li>
+<li>The price is that the whole measured running, $9.09$ in $\alpha^{-1}$, is the corner's largest visible error.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The classical corner empties the one-loop coefficient in three places and the anomaly's in a fourth, leaving a charge that is the same number at every scale and a theory with no renormalisation group.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the anomaly's axiom discussion, the diagram-inventory prose, the stress-tensor trace's detail, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the four-slot table and the two kinds of zero; the axial divergence and the triangle's closed line; the tree-diagram inventory and the scale-free cross sections; the $9.09$ mismatch; the absence of counterterms and of a scale; the one-move restoration and the contrast with corner 2.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The free reduction keeps the mass, the kinetic term and the two corrections and. The Darwin, spin–orbit and magnetic-moment terms all carry or and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="foldywouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not"><strong>Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not</strong></h1>
+<p>----&gt; <a href="../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The free reduction keeps the mass, the kinetic term and the two corrections $p^{4}/8m^{3}$ and $p^{6}/16m^{5}$. The Darwin, spin–orbit and magnetic-moment terms all carry $\mathbf E$ or $\mathbf B$ and vanish identically. The corner keeps the kinetic tower and loses every term through which the reduction would touch the spin.</p>
+<p>$$
+\boxed{\;H_{\mathrm{FW}}=\beta\sqrt{m^{2}+p^{2}}
+=\beta\left(m+\frac{p^{2}}{2m}-\frac{p^{4}}{8m^{3}}+\frac{p^{6}}{16m^{5}}-\cdots\right),
+\qquad
+\text{no spin term at any order}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-free-transformation-is-closed-form">1. The free transformation is closed form</h3>
+<p>$$
+H=\boldsymbol\alpha\cdot\mathbf p+\beta m,
+\qquad
+U=\frac{E+m+\beta\boldsymbol\alpha\cdot\mathbf p}{\sqrt{2E(E+m)}},
+\qquad
+UHU^{\dagger}=\beta E .
+$$</p>
+<p>The transformed Hamiltonian is proportional to the identity in spin space. That single fact decides the article: every spin-dependent term of the general reduction must have come from the field.</p>
+<h3 id="2-the-four-survivors">2. The four survivors</h3>
+<p>$$
+H_{\mathrm{FW}}=\beta m\left(1+\frac{p^{2}}{2m^{2}}-\frac{p^{4}}{8m^{4}}
++\frac{p^{6}}{16m^{6}}-\cdots\right).
+$$</p>
+<p>Mass, kinetic term, $p^{4}/8m^{3}$, $p^{6}/16m^{5}$. The coefficients are fixed by the square root and are not among the ten parameters.</p>
+<h3 id="3-the-three-casualties">3. The three casualties</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>coefficient</th>
+<th>why it vanishes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Darwin</td>
+<td>$(e/8m^{2})\nabla\cdot\mathbf E$</td>
+<td>no field, and $e=0$</td>
+</tr>
+<tr>
+<td>spin–orbit</td>
+<td>$(e/4m^{2})\boldsymbol\sigma\cdot(\mathbf E\times\mathbf p)$</td>
+<td>the cross product needs $\mathbf E$</td>
+</tr>
+<tr>
+<td>magnetic</td>
+<td>$-(e/2m)\boldsymbol\sigma\cdot\mathbf B$</td>
+<td>no $\mathbf B$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each is a product of a spin operator, a field strength and a power of $1/m$. The layer has the spin and the mass and not the field strength.</p>
+<h3 id="4-the-spectrum-is-exactly-degenerate">4. The spectrum is exactly degenerate</h3>
+<p>The eigenvalues are $\pm E$, each doubly degenerate, at every order. The degeneracy is the spin, and it is exact because the Hamiltonian contains no operator that would split it. In a field the spin–orbit and magnetic terms lift it; here nothing does.</p>
+<h3 id="5-the-order-of-two-operations">5. The order of two operations</h3>
+<p>The corner $v/c\to0$ and the ray $e\to0$ do not commute in an interacting theory: the coupled reduction produces the three terms and then $e\to0$ removes them, while the free reduction never produces them. Both routes end at zero here, but the agreement is a coincidence of the endpoint, not a theorem. It is the coincidence that lets the free layer state the corner cleanly.</p>
+<h3 id="6-sizes">6. Sizes</h3>
+<p>At $1$ eV the electron has $v/c=1.98\times10^{-3}$, so the first correction is $v^{2}/4=9.8\times10^{-7}$ and the second is $v^{4}/8=1.9\times10^{-12}$. The tower converges fast, and every term of it is spin-blind.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the tower is truncated; the square root is exact and the title counts the terms the plan uses.</li>
+<li>It does not claim the three terms are small; they are zero.</li>
+<li>It does not claim the two limits commute in general; they do not, and that is why the free case is a coincidence.</li>
+<li>It does not derive the Pauli equation; that needs a field.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The free Foldy–Wouthuysen rotation gives $\beta\sqrt{m^{2}+p^{2}}$, proportional to the identity in spin space.</li>
+<li>Its expansion keeps the mass, the kinetic term and the two corrections $p^{4}/8m^{3}$ and $p^{6}/16m^{5}$.</li>
+<li>The Darwin, spin–orbit and magnetic terms each carry a field strength and vanish identically.</li>
+<li>The spectrum is therefore exactly two-fold degenerate at every order, with spin as a spectator.</li>
+<li>The corner is a reduction of the energy and not of the spin.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Without a field the Foldy–Wouthuysen reduction keeps four spin-blind terms and loses three field terms, so the non-relativistic corner reduces the energy exactly and leaves the spin as a degeneracy.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the closed-form derivation, the density-level argument about the ray, the carrier comparison, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the closed-form rotation; the four survivors; the three casualties and why; the exact degeneracy; the non-commutation warning; the sizes.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

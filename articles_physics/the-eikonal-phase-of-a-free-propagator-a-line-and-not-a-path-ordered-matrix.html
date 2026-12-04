@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix — Biquaternion Universe</title>
+  <meta name="description" content="The question. The eikonal approximation replaces a propagator by a phase along a straight path. In a non-Abelian theory the phase is a path-ordered…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix"><strong>The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The eikonal approximation replaces a propagator by a phase along a straight path. In a
+non-Abelian theory the phase is a path-ordered matrix, and the ordering is the whole content of the approximation.
+What is the object in a free theory, where there is no connection to order?</p>
+<p><strong>The claim.</strong> The eikonal phase is $e^{ip\cdot x}$, a number, because there is no connection to order along the
+path. The corner's object is one-dimensional where the strong sector's is $\mathrm{SU}(3)$-valued, and the only
+structure the phase carries is the constant polarisation it transports.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;W_{\mathrm{free}}(x)=e^{ip\cdot x}\in\mathrm{U}(1)
+\qquad\text{against}\qquad
+W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_\mu\mathrm dx^{\mu}\right)\in\mathrm{SU}(3).\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is $\varepsilon\to0$; the coordinate is the wavelength over the apparatus's
+length. (2) The term it exploits is the phase of the propagator, $e^{-ip\cdot(x-y)}$; the term it deletes is the
+path-ordered exponential's non-Abelian part. (3) The number it prints is the accumulated phase
+$2\pi L/\lambda=1/\varepsilon=1.6\times10^{11}$ rad for the electron at $1$ cm, and the matrix is the identity.
+(4) What it refuses is a colour rotation along the path: there is no path-ordered structure to compute.</p>
+<p><strong>Standing.</strong> The propagator is the free one of <a href="../articles_physics/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html">the Chain
+article</a>; the
+strong sector's Wilson line is stated in <a href="../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html">the Wilson-line
+article</a>. This
+article is the comparison, and its content is a dimension count.</p>
+<h2 id="the-chain">The Chain</h2>
+<p>The eikonal phase is the leading term of the propagator at short wavelength, and the chain to it has three links.</p>
+<p><strong>The propagator.</strong> The free propagator in position space is</p>
+<p>$$
+G(x-y)=\int\frac{\mathrm d^{4}p}{(2\pi)^{4}}\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon}.
+$$</p>
+<p>Its phase is $e^{-ip\cdot(x-y)}$, and its modulus is fixed by the pole. There is no matrix structure: the propagator
+is a scalar times the identity in colour and spin.</p>
+<p><strong>The eikonal limit.</strong> At short wavelength the integral is dominated by the pole, and the stationary-phase
+approximation gives a phase along the straight line from $y$ to $x$. The line is the ray of <a href="../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">the ray-limit
+article</a>,
+and the phase is its action.</p>
+<p><strong>The third link.</strong> In an interacting theory the third link is the resummation of soft exchanges along the line, and
+each exchange multiplies a generator of the gauge group. The product is path-ordered because the generators do not
+commute. Here there are no exchanges, so the product has one factor and the ordering is vacuous.</p>
+<p><strong>What the chain produces.</strong> A phase, a direction and a polarisation. The phase is $p\cdot x$; the direction is the
+ray; the polarisation is the little-group label, constant along the ray. No colour index appears anywhere.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The solutions of the free equation make the phase explicit, and the explicit form is a number.</p>
+<p><strong>The plane wave.</strong> A solution is $u_{p,s}e^{-ip\cdot x}$. The phase is the exponent; the spinor $u_{p,s}$ is the
+polarisation. The phase is a $\mathrm{U}(1)$ element, and the spinor is a vector in a finite-dimensional
+representation of the Lorentz group. Neither carries a colour matrix.</p>
+<p><strong>The accumulated phase.</strong> Over a path of length $L$ in the direction of $p$,</p>
+<p>$$
+\Phi=\frac{p\cdot L}{\hbar}=\frac{2\pi L}{\lambda},
+$$</p>
+<p>which is $1/\varepsilon$ by the definition of the corner. For the electron at $1$ cm it is $1.6\times10^{11}$ rad.
+The number is large, and it is the number the eikonal approximation is an expansion in.</p>
+<p><strong>The modulus.</strong> The phase has modulus one. A Wilson line also has modulus one in the matrix sense
+($W^{\dagger}W=1$), but its entries are complex numbers that rotate under the gauge group. The free phase's single
+entry is a complex number of modulus one that rotates under nothing.</p>
+<p><strong>The stationary-phase line.</strong> The path that dominates the propagator is the straight line, because the free action
+$p\cdot(x-y)$ is linear. In a background the dominant path is curved and the phase is the integral along it; here
+the integral is a product.</p>
+<h2 id="neighbouring-objects">Neighbouring Objects</h2>
+<p>The eikonal phase sits next to three other phases, and the comparison fixes its identity.</p>
+<p><strong>The Wilson line.</strong> In QCD</p>
+<p>$$
+W=\mathcal P\exp\left(ig_s\int A_\mu\mathrm dx^{\mu}\right)
+$$</p>
+<p>is an $\mathrm{SU}(3)$ matrix. Its trace gives a colour-singlet amplitude; its path ordering is the statement that
+the gluon field at different points does not commute with itself. Here $A_\mu=0$ and $g_s=0$, so $W=1$: the identity
+matrix, and the identity is the only matrix the layer can produce.</p>
+<p><strong>The Aharonov–Bohm phase.</strong> A $\mathrm{U}(1)$ line can be non-trivial even with $F=0$, if the potential is pure
+gauge. Here the potential is zero, not pure gauge, so the line is trivial. The distinction matters: the free layer has
+no gauge field at all, not a flat one.</p>
+<p><strong>The Berry phase.</strong> A geometric phase from a parameter loop. The layer has no parameters that vary along a path,
+so there is no loop and no phase. The eikonal phase is dynamical, not geometric.</p>
+<p><strong>The table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>group</th>
+<th>dimension</th>
+<th>ordered</th>
+<th>here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>eikonal phase</td>
+<td>$\mathrm{U}(1)$</td>
+<td>$1$</td>
+<td>no</td>
+<td>$e^{ip\cdot x}$</td>
+</tr>
+<tr>
+<td>Wilson line</td>
+<td>$\mathrm{SU}(3)$</td>
+<td>$3$</td>
+<td>yes</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>Aharonov–Bohm</td>
+<td>$\mathrm{U}(1)$</td>
+<td>$1$</td>
+<td>no</td>
+<td>no potential</td>
+</tr>
+<tr>
+<td>Berry phase</td>
+<td>$\mathrm{U}(1)$</td>
+<td>$1$</td>
+<td>no</td>
+<td>no loop</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first row is the layer's; the second is the strong sector's; the last two are absent for different reasons.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p>The eikonal is an effective description of the propagator at short wavelength, and its expansion parameter is the
+corner's.</p>
+<p><strong>The expansion.</strong> The eikonal approximation expands the propagator in $\lambda/L=\varepsilon$. The leading term is
+the phase; the first correction is the diffraction of <a href="../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">the ray-limit
+article</a>.
+In a free theory the leading term is exact for a plane wave, so the expansion has one term on that class.</p>
+<p><strong>The non-Abelian version.</strong> In QCD the expansion is in $\alpha_s\ln(1/x)$ as well as in $\varepsilon$, and the
+double logarithm is the famous remainder. Here $\alpha_s=0$, so the logarithm's coefficient is zero and the remainder
+is the diffraction alone. The two remainders are different objects, and the article's dimension count is what
+separates them.</p>
+<p><strong>The observable.</strong> The eikonal phase is observable as an interference phase between two paths. The phase difference
+$p\cdot\Delta x/\hbar$ is the fringe position's argument; the colour matrix would be observable as a rotation of the
+colour state, and there is none.</p>
+<p><strong>The bookkeeping.</strong> One phase, one direction, one polarisation, one number. The layer's eikonal has four objects and
+the strong sector's has four plus a matrix. That surplus is the interaction, and its absence is the article.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The free phase. $W=e^{ip\cdot x}$, a $\mathrm{U}(1)$ element of modulus one.</li>
+<li>The accumulated phase. $\Phi=2\pi L/\lambda_e=2\pi\times10^{-2}/3.862\times10^{-13}=1.6\times10^{11}$ rad.</li>
+<li>The Wilson line. With $A_\mu=0$ and $g_s=0$, $\mathcal P\exp(0)=1$, the identity of $\mathrm{SU}(3)$.</li>
+<li>The dimensions. $\mathrm{U}(1)$ has one entry; $\mathrm{SU}(3)$ has nine entries and eight generators.</li>
+<li>The path ordering. A product of one factor is ordered; the ordering is vacuous.</li>
+<li>The polarisation. Two transverse states for the photon, three for a massive vector, and no colour index for
+   either.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The eikonal phase of a free propagator is a number, $e^{ip\cdot x}$, because there is no connection to order along
+the path. The strong sector's phase is an $\mathrm{SU}(3)$ matrix because the gluon field does not commute with
+itself.</p>
+<p>The corner's object is therefore one-dimensional, and the only structure it carries is the constant polarisation it
+transports. The accumulated phase is $1/\varepsilon$, which is $1.6\times10^{11}$ rad for the electron at one
+centimetre.</p>
+<p>That is the article's content: a line and not a path-ordered matrix, and the difference is exactly the interaction
+the ray deleted.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$W$</td>
+<td>the eikonal phase or Wilson line</td>
+</tr>
+<tr>
+<td>$\mathcal P$</td>
+<td>path ordering</td>
+</tr>
+<tr>
+<td>$A_\mu$</td>
+<td>the gauge potential, zero here</td>
+</tr>
+<tr>
+<td>$g_s$</td>
+<td>the strong coupling, zero here</td>
+</tr>
+<tr>
+<td>$\Phi$</td>
+<td>the accumulated phase $p\cdot L/\hbar$</td>
+</tr>
+<tr>
+<td>$\varepsilon$</td>
+<td>the short-wavelength coordinate</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html">The Wilson Line as the Eikonal: A Phase That Is an Element of $\mathrm{SU}(3)$</a>. The object this one is compared with.</li>
+<li><a href="../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet</a>. The line the phase runs along.</li>
+<li><a href="../articles_physics/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html">The Chain of the Free Layer: The Gaussian Functional and the Four Propagators</a>. The propagator whose phase this is.</li>
+<li><a href="../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html">Interference Without a Force: What the Corner Deletes and What Survives It</a>. Where the phase is measured.</li>
+<li><a href="../articles_physics/the-free-gauge-structure-invariance-without-a-vertex.html">The Free Gauge Structure: Invariance Without a Vertex</a>. Why the connection is absent.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

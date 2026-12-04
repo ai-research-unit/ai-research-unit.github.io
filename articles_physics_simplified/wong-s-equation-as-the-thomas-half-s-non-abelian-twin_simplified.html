@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wong&#x27;s Equation as the Thomas Half&#x27;s Non-Abelian Twin — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Corner 3, after and, describes a trajectory by a colour Lorentz force plus a charge precession. The spin&#x27;s precession in the same limit carries a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wongs-equation-as-the-thomas-halfs-non-abelian-twin"><strong>Wong's Equation as the Thomas Half's Non-Abelian Twin</strong></h1>
+<p>----&gt; <a href="../articles_physics/wong-s-equation-as-the-thomas-half-s-non-abelian-twin.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Corner 3, after $h/2\pi\to0$ and $v/c\to0$, describes a trajectory by a colour Lorentz force plus a charge precession. The spin's precession in the same limit carries a Thomas half, $\tfrac12$, from the accelerating frame; the colour's carries none, because a colour charge defines no rest frame. The twin is structural: same shape, different coefficient, and the $\tfrac12$ and the $C_A/C_F$ ratio cannot be swapped.</p>
+<p>$$
+\boxed{\;\frac{dp^\mu}{d\tau}=g_sT^aF^{a\mu\nu}u_\nu,\qquad \frac{dQ^a}{d\tau}=-g_sf^{abc}u^\mu A^b_\mu Q^c;
+\qquad \omega_{\text{colour}}=g_sB,\quad \omega_{\text{spin}}\sim\frac{g_sB}{2m}\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>3, the composite</td>
+</tr>
+<tr>
+<td>coordinates</td>
+<td>$h/2\pi\to0$, then $v/c\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>the colour Lorentz force and the charge precession</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>Thomas $\tfrac12$ against colour $1$; $C_A/C_F=\tfrac94$</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>transferring the half to colour, identifying the frequencies, a smooth abelian limit</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-halves-of-wongs-equation">1. Two halves of Wong's equation</h3>
+<p>Momentum moves the particle and the charge rotates; neither is optional, because a moving charge whose direction did not follow the field would violate the field's equation.</p>
+<h3 id="2-why-the-charge-must-precess">2. Why the charge must precess</h3>
+<p>$\sum_aQ^aQ^a$ is conserved since $f^{abc}$ is antisymmetric, and the direction follows the field. The coupling is to a changing direction in colour space.</p>
+<h3 id="3-where-the-thomas-half-comes-from">3. Where the Thomas half comes from</h3>
+<p>The spinning particle's rest frame accelerates, and the frame's rotation subtracts half the naive spin–orbit precession. It is kinematic and universal.</p>
+<h3 id="4-why-colour-has-none">4. Why colour has none</h3>
+<p>A colour charge does not define a rest frame; its rotation is a gauge transformation, not a Lorentz transformation of a frame. So there is nothing to subtract.</p>
+<h3 id="5-the-attribution">5. The attribution</h3>
+<p>$\tfrac12$ belongs to the spin; $C_A/C_F$ belongs to the colour. Moving either to the other errs by a factor of order two.</p>
+<h3 id="6-the-frequencies">6. The frequencies</h3>
+<p>At $g_s=1.5$, $B=0.5\ \mathrm{GeV}^2$: $\omega_{\text{colour}}=0.75$ GeV, $\omega_{\text{spin}}=0.25$ GeV at $m=1.5$ GeV. The ratio is $2m$: mass slows the spin and not the colour.</p>
+<h3 id="7-the-abelian-limit-is-not-smooth">7. The abelian limit is not smooth</h3>
+<p>At $f^{abc}=0$ the colour precession vanishes while the Thomas half survives. The twin exists only non-abelianly.</p>
+<h3 id="8-the-adjoints-scaling">8. The adjoint's scaling</h3>
+<p>A gluon's charge precesses with adjoint generators, scaling the frequency by $C_A/C_F=\tfrac94$.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the two precessions are the same phenomenon; they act on different spaces.</li>
+<li>It does not claim the Thomas half is a colour effect; it is kinematic and belongs to spin.</li>
+<li>It does not claim the abelian limit is continuous; the colour equation becomes empty.</li>
+<li>It does not claim the colour frequency slows with mass; it has no mass in its denominator.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Wong's equation is a force plus a precession, and the precession is the non-abelian twin of the spin's.</li>
+<li>The spin carries a Thomas half from its accelerating frame; the colour carries none.</li>
+<li>The $\tfrac12$ and the $C_A/C_F$ ratio are separately booked and cannot be exchanged.</li>
+<li>At hadronic values the colour precession is $0.75$ GeV against the spin's $0.25$ GeV.</li>
+<li>The corner refuses the transfer of the half, the identification of frequencies, and a smooth abelian limit.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Wong's charge precession is the Thomas half's non-abelian twin: the same precession structure without the kinematic $\tfrac12$ and without the $1/m$, with the $C_A/C_F$ ratio as its own coefficient.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The guidance-equation discussion, the solutions in three field configurations, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two halves; why the charge precesses; the Thomas half's origin and the colour's lack of it; the attribution; the frequencies; the abelian and adjoint cases.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Spin That Does Not Precess: BMT With No Field — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Bargmann–Michel–Telegdi equation is when the field strength vanishes. The spin is one constant vector along a straight world line, helicity is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-spin-that-does-not-precess-bmt-with-no-field"><strong>The Spin That Does Not Precess: BMT With No Field</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-spin-that-does-not-precess-bmt-with-no-field.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Bargmann–Michel–Telegdi equation is $dS/d\tau=0$ when the field strength vanishes. The spin is one constant vector along a straight world line, helicity is conserved exactly, and the precession the slot is named for has nothing to act on. The corner prints zero — not a small frequency, a zero one.</p>
+<p>$$
+\boxed{\;\frac{\mathrm dS^{\mu}}{\mathrm d\tau}
+=\frac{e}{m}\left[\frac g2 F^{\mu\nu}S_\nu+\left(\frac g2-1\right)u^{\mu}
+\left(S^{\nu\lambda}F_{\nu\lambda}\right)\right]=0
+\quad\text{when}\ F=0.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-trajectory-is-straight">1. The trajectory is straight</h3>
+<p>$$
+\frac{\mathrm dp^{\mu}}{\mathrm d\tau}=eF^{\mu\nu}u_\nu=0
+\quad\Longrightarrow\quad
+x^{\mu}(\tau)=x^{\mu}_{0}+u^{\mu}\tau .
+$$</p>
+<p>With no force the momentum and the velocity are constant, and the world line is a straight line in an inertial frame.</p>
+<h3 id="2-both-bmt-structures-carry-the-field">2. Both BMT structures carry the field</h3>
+<p>One structure multiplies $F^{\mu\nu}S_\nu$, the other multiplies $u^{\mu}S^{\nu\lambda}F_{\nu\lambda}$. At $F=0$ both are zero, so the equation is homogeneous and its solution is a constant vector. The value of $g$ is irrelevant: a coupling times zero is zero for every $g$.</p>
+<h3 id="3-the-constraint-and-the-helicity-survive">3. The constraint and the helicity survive</h3>
+<p>$$
+S\cdot u=0\ \text{at every}\ \tau,
+\qquad
+h=\frac{\mathbf S\cdot\mathbf p}{|\mathbf p|},
+\qquad
+\frac{\mathrm dh}{\mathrm d\tau}=0 .
+$$</p>
+<p>Both the spin and the momentum are constant, so helicity is conserved exactly, without a massless limit.</p>
+<h3 id="4-the-numbers-the-corner-deletes">4. The numbers the corner deletes</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>effect</th>
+<th>formula</th>
+<th>at a field</th>
+<th>here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>precession</td>
+<td>$\omega=(g/2)(eB/m)$</td>
+<td>$1.76\times10^{11}$ rad/s at $1$ T</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>muon anomaly</td>
+<td>$\omega_a=a(eB/m)$</td>
+<td>$3.0\times10^{8}$ rad/s at $1.45$ T</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>Thomas</td>
+<td>$\omega_T=av/(2c^{2})$</td>
+<td>nonzero when accelerated</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>spin–orbit splitting</td>
+<td>BMT with the nuclear field</td>
+<td>nonzero</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every entry is a whole effect, not a correction. The corner removes the field and therefore removes the measurement.</p>
+<h3 id="5-where-the-equation-comes-from">5. Where the equation comes from</h3>
+<p>The BMT equation is the semiclassical limit of the Dirac equation: the spin's evolution is the commutator of the spin with the interaction Hamiltonian. The interaction Hamiltonian is the vertex $e\bar\psi\gamma_\mu\psi A_\mu$, and the ray deleted it. With the vertex gone the spin commutes with the free Hamiltonian, and a conserved operator's expectation value is constant.</p>
+<h3 id="6-what-this-costs-the-slot">6. What this costs the slot</h3>
+<p>The slot is named for a force on a trajectory and for the spin's response. The layer has the trajectory and not the force, so the response is the identity. That is a positive statement: the spin is a label carried along a line, not a gyroscope carried around a bend.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim spin is unobservable; it is a label and a degeneracy.</li>
+<li>It does not claim $g=2$ is untested; it claims the test needs a field.</li>
+<li>It does not claim the BMT equation is wrong here; it is exact and empty.</li>
+<li>It does not treat Thomas precession as a separate effect; it is the $g/2-1$ structure and vanishes with the acceleration.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>With no field the Lorentz force vanishes and the trajectory is a straight line.</li>
+<li>Both structures of the BMT equation are proportional to the field strength, so the spin is constant.</li>
+<li>The spin–velocity constraint and the helicity are conserved exactly.</li>
+<li>The precession, anomaly and Thomas frequencies are zero, not small.</li>
+<li>The slot's force is absent, so the spin's response is the identity.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>With no field the BMT equation is $dS/d\tau=0$, so the spin is a constant vector along a straight line and every precession the slot is named for is exactly zero.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the guidance-equation section, the plane-wave solutions, the derivation of the BMT equation from the Dirac equation, the applications, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the straight trajectory; the two structures; the constraint and helicity; the table of deleted numbers; the origin of the equation; what the absence costs the slot.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

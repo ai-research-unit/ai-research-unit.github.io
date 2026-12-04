@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The anomaly is an exact one-loop coefficient that the corner can carry but cannot compute: the triangle&#x27;s fermion line is closed through both…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle"><strong>The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The anomaly is an exact one-loop coefficient that the corner can carry but cannot compute: the triangle's fermion line is closed through both energy signs and the corner's field has one. The price is structural, not numerical — the number is exact and importable, but the corner cannot show where it comes from.</p>
+<p>$$
+\boxed{\;
+\partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F_{\mu\nu}\tilde F_{\mu\nu}+2im_f\bar\psi\gamma_5\psi,
+\qquad
+\frac{e^{2}}{4\pi^{2}}=\frac{\alpha}{\pi}=2.32\times10^{-3},
+\qquad
+\text{carried, not computed}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-number-is-exact">1. The number is exact</h3>
+<p>The triangle's coefficient is an integer times $e^{2}/4\pi^{2}$, fixed by the fermion's charge and multiplicity and by nothing else. The Adler–Bardeen theorem says the one-loop coefficient is the exact coefficient, so importing it loses no accuracy at any order. Numerically $e^{2}/4\pi^{2}=\alpha/\pi=2.32\times10^{-3}$: the coefficient the corner cannot compute is the corner's own remainder.</p>
+<h3 id="2-why-the-corner-cannot-form-the-triangle">2. Why the corner cannot form the triangle</h3>
+<p>The three vertices are joined by a single fermion loop whose propagators carry both signs of the energy. The nonzero value comes from loop momenta of order the fermion mass, where both branches contribute, and the two-component field has one branch. The loop cannot be formed.</p>
+<h3 id="3-why-no-local-operator-can-stand-in">3. Why no local operator can stand in</h3>
+<p>The corner's operators are local and ordered in $1/m$; the anomaly is the divergence of a current, and its coefficient is fixed by the triangle's topology rather than by any power of momentum. A local $F\tilde F$ term would have a free coefficient the corner could fit; the anomaly's coefficient is not free. The chiral route — the fermion measure's Jacobian, the Wess–Zumino term — needs the measure and the field's topology, which are equally outside the corner's Hilbert space.</p>
+<h3 id="4-the-contrast-with-the-moment">4. The contrast with the moment</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+<th>kind</th>
+<th>corner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>anomalous moment $F_2(0)$</td>
+<td>$\alpha/2\pi=1.1614\times10^{-3}$</td>
+<td>local coefficient</td>
+<td>matched</td>
+</tr>
+<tr>
+<td>anomaly</td>
+<td>$e^{2}/4\pi^{2}=\alpha/\pi$</td>
+<td>current divergence</td>
+<td>imported</td>
+</tr>
+</tbody>
+</table></div>
+<p>Both are one-loop and of order $\alpha$; one is a coefficient of the corner's action, the other a statement about the measure. The difference is the object, not the size. The corner's boundary is therefore precise: complete for local operators, silent about anomalies.</p>
+<h3 id="5-the-exactness-makes-the-import-legitimate">5. The exactness makes the import legitimate</h3>
+<p>Different regularisations give the same coefficient, because it is topological; there is no scheme in which the number differs. That is why the import is legitimate, and why the corner can use the anomaly in every place where the coefficient alone is needed — a decay rate, a topological susceptibility — with no loss.</p>
+<h3 id="6-what-is-lost">6. What is lost</h3>
+<p>The corner cannot show that the coefficient is what it is, and it cannot derive anything that requires the triangle's structure rather than its number. The anomaly does not enter the guidance equation: it is not a force term, and its absence from the trajectory is part of its character as a measure statement rather than a local one.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not derive the anomaly; the relativistic gauge article does.</li>
+<li>It does not claim the corner gets the number wrong: it can import it exactly.</li>
+<li>It does not claim the corner has no anomalies at all; it claims its operator list has no room for this one.</li>
+<li>It does not place the anomaly in the guidance equation.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The anomaly's coefficient $e^{2}/4\pi^{2}=\alpha/\pi$ is exact, by Adler–Bardeen.</li>
+<li>The corner cannot compute it, because the triangle needs the closed line through the deleted branch.</li>
+<li>It is not a local operator of the $1/m$ expansion, so no coefficient of the corner's list can be it.</li>
+<li>The corner can import the number with no loss and use it wherever the coefficient alone is needed.</li>
+<li>The price is structural: the corner is complete for local operators and silent about anomalies.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The anomaly is exact, so the corner's inability to compute it costs no accuracy but costs the derivation: the triangle's line is closed through the antiparticle the corner deleted, and the number can be carried but not explained.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the axiom discussion, the chiral-route detail, the regulator and subtraction section, the guidance-equation section, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the exactness and the number; the closed-line obstruction; the no-local-operator argument; the moment-versus-anomaly table; the legitimacy of the import; the structural boundary statement.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

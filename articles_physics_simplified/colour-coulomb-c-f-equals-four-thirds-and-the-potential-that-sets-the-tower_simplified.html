@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colour–Coulomb: $C_F=\tfrac43$ and the Potential That Sets the Tower — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Coulomb potential is not a term of the density: it is the static limit of the quark bilinear&#x27;s coupling plus the curvature square. Its colour…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="colourcoulomb-math0-and-the-potential-that-sets-the-tower"><strong>Colour–Coulomb: $C_F=\tfrac43$ and the Potential That Sets the Tower</strong></h1>
+<p>----&gt; <a href="../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Coulomb potential is not a term of the density: it is the static limit of the quark bilinear's coupling plus the curvature square. Its colour content is one Casimir, $C_F=\tfrac43$, giving $-\tfrac43\alpha_s/r$ in the singlet and $+\tfrac16\alpha_s/r$ in the octet. Its job is to set the scale of a tower of four $1/m^2$ operators, each a quarter of it in charm and a tenth in bottom.</p>
+<p>$$
+\boxed{\;V(r)=-\frac{C_F\alpha_s}{r},\qquad C_F=\tfrac43,\qquad C_F\alpha_s=0.356\ \text{at }2\ \mathrm{GeV};\qquad
+\text{tower: }4\ \text{operators at }\mathcal O(1/m^2),\ \text{size }v^2\;}
+$$</p>
+<h2 id="the-corner-in-brief">The Corner in Brief</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>answer</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>corner</td>
+<td>2, the non-relativistic limit</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>$v/c\to0$</td>
+</tr>
+<tr>
+<td>term exploited</td>
+<td>$g_s\bar q\gamma^0T^aqA^a_0$ plus $G^2$, in the static limit</td>
+</tr>
+<tr>
+<td>number printed</td>
+<td>$C_F=\tfrac43$, $C_F\alpha_s=0.356$, four tower operators</td>
+</tr>
+<tr>
+<td>refused</td>
+<td>a fitted $C_F$, an exact Coulomb term, a fundamental potential</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-three-steps-from-density-to-potential">1. Three steps from density to potential</h3>
+<p>The bilinear gives $g_s\bar q\gamma^\mu T^aqA^a_\mu$; $A_0$ solves its equation with the charge density as source; the field's energy is the potential. Each step is a truncation and each is stated.</p>
+<h3 id="2-the-colour-factor">2. The colour factor</h3>
+<p>$\sum_aT^a_{ij}T^a_{kl}$ with the singlet projector gives $T^aT^a=C_F\mathbf 1$, $C_F=\tfrac43$. So the coefficient of $-1/r$ is $\tfrac43\alpha_s$ and no other colour factor enters at this order.</p>
+<h3 id="3-why-it-cannot-be-fitted">3. Why it cannot be fitted</h3>
+<p>$C_F$ is fixed by the representation, and the representation is imported. Fitting $C_F$ is fitting the colour group, which the corpus's framing forbids.</p>
+<h3 id="4-the-potential-is-effective-not-fundamental">4. The potential is effective, not fundamental</h3>
+<p>The density has $G^2$ and the bilinear; the potential is what they become when the gluon is integrated out statically. So it has a regime: small $v$, small $\alpha_s$.</p>
+<h3 id="5-the-linearisations-error">5. The linearisation's error</h3>
+<p>The static Gauss law drops the $f^{abc}$ term, which is $\mathcal O(\alpha_s)$ relative to the kept one: at $\alpha_s=0.2672$ that is $27$ per cent. The Coulomb shape is exact at order $\alpha_s^0$ and wrong at order $\alpha_s$.</p>
+<h3 id="6-the-tower">6. The tower</h3>
+<p>At $1/m^2$: magnetic moment $c_F$, Darwin $c_D$, and two four-fermion annihilation operators $f_1,f_2$. Four coefficients, one Casimir, each $1$ plus a loop correction.</p>
+<h3 id="7-the-towers-size">7. The tower's size</h3>
+<p>Each operator's matrix element is smaller than the Coulomb term by $v^2$: a quarter in charm, a tenth in bottom. Keeping Coulomb and dropping the tower is good to $25$ and $10$ per cent.</p>
+<h3 id="8-what-the-truncation-refuses">8. What the truncation refuses</h3>
+<p>It refuses $1/m^3$ without new operators, because at that order $d^{abc}$ enters and the colour content is no longer one Casimir.</p>
+<h3 id="9-the-spacing-the-coulomb-term-predicts">9. The spacing the Coulomb term predicts</h3>
+<p>A Coulombic spectrum has $E_n=-C_F^2\alpha_s^2m/(2n^2)$, so the $1S$ binding is $0.127\times0.635=0.081$ GeV. The observed
+charmonium spacing is $0.589$ GeV, seven times larger, and the factor is the confinement the potential does not have.</p>
+<h3 id="10-where-the-potential-comes-from">10. Where the potential comes from</h3>
+<p>It is the static limit of one-gluon exchange between two colour charges, and its coefficient is the Casimir of the pair's
+channel: $C_F=\tfrac43$ in the singlet and $\tfrac12C_A-C_F=\tfrac16$ in the octet, with the sign the next article reads.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the potential is a fundamental object; it is an effective term.</li>
+<li>It does not claim $C_F$ can be adjusted; the algebra fixes it.</li>
+<li>It does not claim the Coulomb term is enough for charm; the tower is a quarter of it.</li>
+<li>It does not claim the tower is predictable from one number; four coefficients need four inputs.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Coulomb potential is the static limit of two density terms, and its coefficient is one Casimir, $C_F=\tfrac43$.</li>
+<li>The same equation gives $+\tfrac16\alpha_s/r$ in the octet, because the projector's sign flips.</li>
+<li>Its role is to set the scale for a tower of four $1/m^2$ operators.</li>
+<li>The tower is a quarter of the Coulomb term in charm and a tenth in bottom.</li>
+<li>The corner refuses a fitted Casimir, an exact Coulomb term, and a fundamental potential.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The colour–Coulomb potential with $C_F=\tfrac43$ is the static limit of the density's quark bilinear and curvature square, and its job is to set the scale for a tower of four $1/m^2$ operators that is a quarter of it in charm.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The detailed three-step derivation, the field-equation discussion, the four particular cases, the six-item checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the derivation's outline; the colour factor and its unfittability; the potential's effective status; the linearisation's error; the tower's four members and size; and the truncation's refusal.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

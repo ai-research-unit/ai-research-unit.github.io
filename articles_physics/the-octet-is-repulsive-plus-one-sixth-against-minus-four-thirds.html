@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Octet Is Repulsive: $+\tfrac16$ Against $-\tfrac43$ — Biquaternion Universe</title>
+  <meta name="description" content="The corner. Corner 2, coordinate. The corner&#x27;s field equation, taken in the static limit, has two colour channels, and this article reads the second one.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-octet-is-repulsive-math0-against-math1"><strong>The Octet Is Repulsive: $+\tfrac16$ Against $-\tfrac43$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The corner.</strong> Corner 2, coordinate $v/c\to0$. The corner's field equation, taken in the static limit, has two colour
+channels, and this article reads the second one. The first is attractive and is the Coulomb potential; the second is
+repulsive, and the article's claim is that the repulsion is a theorem of the algebra and not a dynamical accident.</p>
+<p><strong>The term it exploits.</strong> The same gluon exchange, with the octet projector in place of the singlet one. The
+coefficient changes from $-C_F=-\tfrac43$ to $+\tfrac16$, and the change is entirely in the projector.</p>
+<p><strong>The number it prints.</strong> $-\tfrac43\alpha_s/r$ against $+\tfrac16\alpha_s/r$: at $\alpha_s=0.2672$ that is $-0.356/r$
+against $+0.0445/r$, a ratio of $8$ in magnitude, and the two channels are separated by $\tfrac32\alpha_s=0.401$.</p>
+<p><strong>What it refuses.</strong> It refuses an octet bound state, and with it any coloured asymptotic state from this corner. It
+refuses the reading of the repulsion as a small correction to the attraction: the two are different channels and not two
+orders of one. And it refuses to extend the identity $\tfrac12C_A-C_F=\tfrac16$ beyond the two-gluon-exchange order,
+where the algebra's higher invariants enter.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;V_{\text{singlet}}=-\frac{C_F\alpha_s}{r}=-\frac{4\alpha_s}{3r},\qquad
+V_{\text{octet}}=+\frac{\alpha_s}{6r}=\left(\tfrac12C_A-C_F\right)\frac{\alpha_s}{r};\qquad
+\tfrac12C_A-C_F=\tfrac32-\tfrac43=\tfrac16\;}
+$$</p>
+<p><strong>Standing.</strong> $C_F=\tfrac43$, $C_A=3$, both imported; the identity holds for the exchange between a colour triplet and
+an antitriplet, and for no other pair. The two channels' coefficients sum to $\tfrac32\alpha_s$, which is $\tfrac12C_A \alpha_s$.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p><strong>The static equation, once more.</strong> $\partial_\imath G^{a\imath0}=g_s\rho^a$ with $\rho^a$ the colour charge density of
+the pair. Its solution is the Coulomb field, and the energy of the field is the potential of the channel the pair is in.</p>
+<p><strong>The projector's arithmetic.</strong> A $q\bar q$ pair's colour state is a sum over the singlet and octet projectors, and the
+energy in each channel is the field energy with that projector. The singlet projector gives $-C_F$; the octet gives
+$\tfrac12C_A-C_F$. So the sign is fixed by the projector's eigenvalues and not by the dynamics.</p>
+<p><strong>Why the octet's coefficient is positive.</strong> $\tfrac12C_A=\tfrac32$ exceeds $C_F=\tfrac43$, so the difference is
+positive. The inequality is the statement that the adjoint's Casimir's half is larger than the triplet's, which is true
+for $\mathfrak{su}(N)$ with $N\ge2$, and the positivity of the octet potential follows from it.</p>
+<p><strong>What the equation says about binding.</strong> A repulsive $1/r$ potential has no bound states. So the corner's field equation
+predicts that a pair in the octet never binds, and since colour confinement is not part of this corner, the octet's
+asymptotic state is simply absent from the corner's spectrum.</p>
+<p><strong>What the equation does not say.</strong> It does not say the octet is unphysical. It says the octet does not bind at this
+order, which is a statement about the corner and not about the theory.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p><strong>The two potentials, numerically.</strong> At $\alpha_s=0.2672$: $-0.3563/r$ for the singlet and $+0.04454/r$ for the octet,
+with $r$ in $\mathrm{GeV}^{-1}$. At $r=1\ \mathrm{GeV}^{-1}$ the singlet is $-0.356$ GeV and the octet $+0.0445$ GeV.</p>
+<p><strong>The ratio of magnitudes.</strong> $\tfrac43/\tfrac16=8$. The attraction is eight times the repulsion in magnitude, so a
+naive reading would call the octet's repulsion a small effect; the article's point is that the two are different
+channels, so the ratio compares two unrelated objects.</p>
+<p><strong>The channel gap.</strong> $V_{\text{octet}}-V_{\text{singlet}}=\tfrac32\alpha_s/r=0.401/r$: the mass gap between a singlet
+and an octet configuration of the same size, at this order.</p>
+<p><strong>The absence of octet levels.</strong> A repulsive potential's spectrum is continuous and starts at zero, so the corner's
+octet sector has no discrete levels. Every discrete level the corner predicts is a singlet, and the corner's whole
+spectroscopy is singlet spectroscopy.</p>
+<p><strong>What the solutions establish.</strong> The two channels are the two eigenvalues of one operator, and the eigenvalues' signs
+differ. The corner's spectroscopy is therefore singlet-only by algebra, before any dynamical argument about confinement.</p>
+<p><strong>The two channels' coefficients.</strong> The one-gluon exchange between a colour-singlet pair carries $-C_F=-4/3$, and
+between a pair in the octet it carries $\tfrac12C_A-C_F=\tfrac16$, with the opposite sign. At
+$\alpha_s=0.2672$ the two are $-0.356/r$ and $+0.0445/r$: attraction by $0.356$ and repulsion by $0.0445$, a ratio of
+$8$ in magnitude and a separation of $\tfrac32\alpha_s=0.401$.</p>
+<p><strong>The eigenvalues and the crossing.</strong> In the singlet–octet basis the potential is a two-by-two matrix whose diagonal
+entries are the two coefficients and whose off-diagonal entry mixes them. Diagonalising it gives two eigenvalues, and
+the mixing is what makes the octet's repulsion a statement about the singlet's admixture: a state prepared in the octet
+is not an eigenstate, and the repulsion is the energy of the admixture that is.</p>
+<p><strong>What the solutions establish.</strong> An attractive singlet, a repulsive octet, and a mixing that forbids treating either as
+a fixed channel. The algebra's identity $\tfrac12C_A-C_F=\tfrac16$ is the whole of the sign, and the article's content
+is that the sign is a group-theory fact and not a dynamical one.</p>
+<h2 id="the-applications">The Applications</h2>
+<p><strong>Why no coloured asymptotic state.</strong> A repulsive channel has no bound state, and a repulsive long-range channel has no
+asymptotic state either: the octet's $+1/6$ is what makes a coloured pair's energy rise, and the rise is the
+perturbative shadow of confinement. The corner can therefore say why the octet does not bind, and it cannot say why the
+singlet's attraction turns into a linear potential.</p>
+<p><strong>The lattice check.</strong> The static potential between two colour sources has been computed in both channels, and the
+octet's is repulsive at short distance with the coefficient $\tfrac16$ and rises at long distance. The corner's number
+is the short-distance part, and the long-distance part is the input the corner does not produce.</p>
+<p><strong>What the applications refuse.</strong> An octet bound state, any coloured asymptotic state from this corner, and the reading
+of the repulsion as a small correction to the attraction. The two are different channels, the algebra separates them by
+$\tfrac32\alpha_s$, and no order of perturbation theory turns one into the other.</p>
+<h2 id="the-chain">The Chain</h2>
+<p><strong>The chain from the algebra to the potential.</strong> $\tfrac12C_A-C_F=\tfrac32-\tfrac43=\tfrac16$ gives the octet's
+coefficient $+\tfrac16\alpha_s$, which at $\alpha_s=0.2672$ is $+0.0445$. The singlet's $-C_F\alpha_s$ is $-0.356$. The
+two differ by $\tfrac32\alpha_s=0.401$, which is the chain's last number.</p>
+<p><strong>The chain's interpretation.</strong> The factor $\tfrac32$ is $\tfrac12C_A$: half the adjoint Casimir, which is what the
+exchange between two colour charges in the octet carries. So the chain runs from the group's Casimirs to the potential's
+two coefficients with no dynamical input, and that is why the article calls the sign a group-theory fact.</p>
+<p><strong>What the chain establishes.</strong> An attraction, a repulsion and a separation, all three from the algebra. The corner's
+content is that the octet's repulsion is not a small correction to the singlet's attraction but a different coefficient
+of the same $1/r$.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p><strong>The singlet case.</strong> The Coulomb ladder, the tower and the hyperfine splitting all live here. The corpus's corner-2
+articles are all singlet articles for this reason.</p>
+<p><strong>The octet case.</strong> No levels. The case is the corner's statement that colour is not broken by the potential.</p>
+<p><strong>The pure-gauge case.</strong> The two channels are still defined by the projectors, but there is no pair to put in them. The
+case shows that the identity is about the algebra and not about the quarks.</p>
+<p><strong>The $N_c=2$ case.</strong> $C_F=\tfrac34$ and $C_A=2$, so the octet coefficient is $1-\tfrac34=\tfrac14$: positive again.
+The positivity survives at every $N_c$, and the coefficient's value is what changes.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li><strong>The singlet coefficient.</strong> $-C_F\alpha_s=-\tfrac43\times0.2672=-0.3563$.</li>
+<li><strong>The octet coefficient.</strong> $(\tfrac32-\tfrac43)\alpha_s=\tfrac16\times0.2672=0.04453$.</li>
+<li><strong>The ratio.</strong> $0.3563/0.04453=8.00$, which is $\tfrac43/\tfrac16=8$.</li>
+<li><strong>The channel gap.</strong> $\tfrac32\times0.2672=0.4008$, the octet-minus-singlet coefficient at $1\ \mathrm{GeV}^{-1}$.</li>
+<li><strong>The $N_c=2$ value.</strong> $1-\tfrac34=\tfrac14$, so the octet coefficient is $\tfrac14\alpha_s$: positive, as at
+   $N_c=3$.</li>
+<li><strong>The Casimir identity.</strong> $\tfrac12C_A-C_F=\tfrac32-\tfrac43=\tfrac16$, and $\tfrac16+\tfrac43=\tfrac32$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The static field equation has two colour channels, and their coefficients are $-C_F=-\tfrac43$ and
+$\tfrac12C_A-C_F=+\tfrac16$. The octet is repulsive because $\tfrac12C_A$ exceeds $C_F$, an inequality of the algebra
+that holds at every $N_c$.</p>
+<p>The consequence is that the corner's spectroscopy is singlet-only: a repulsive $1/r$ potential has no levels, so every
+discrete state the corner predicts is colourless. The channel gap is $\tfrac32\alpha_s$, and the magnitudes stand in
+the ratio $8$.</p>
+<p>The corner refuses an octet bound state, refuses to read the repulsion as a correction to the attraction, and refuses
+to extend the identity past the order at which it was derived. The refusal of the coloured state is the corner's
+version of confinement, arriving as an algebraic statement.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>Symbol</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$C_F$</td>
+<td>$\tfrac43$, the triplet Casimir</td>
+</tr>
+<tr>
+<td>$C_A$</td>
+<td>$3$, the adjoint Casimir</td>
+</tr>
+<tr>
+<td>$V_{\text{singlet}}$</td>
+<td>$-C_F\alpha_s/r$</td>
+</tr>
+<tr>
+<td>$V_{\text{octet}}$</td>
+<td>$(\tfrac12C_A-C_F)\alpha_s/r$</td>
+</tr>
+<tr>
+<td>$\alpha_s$</td>
+<td>$0.2672$ at $2$ GeV</td>
+</tr>
+<tr>
+<td>$r$</td>
+<td>the separation, in $\mathrm{GeV}^{-1}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html">Colour–Coulomb</a>. The singlet channel derived.</li>
+<li><a href="../articles_physics/the-field-equation-of-qcd-the-yang-mills-equation-with-a-colour-current.html">The Field Equation of QCD</a>. The equation solved statically.</li>
+<li><a href="../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails.html">The Hyperfine Splitting as a Corner-Only Number</a>. The singlet spectroscopy.</li>
+<li><a href="../articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html">Confinement and the Loss of Partonic Information</a>. What the corner's singlet-only spectrum is a shadow of.</li>
+<li><a href="../articles_internal/approximation-Quantum-Chromodynamics.md">The Approximations of Quantum Chromodynamics</a>. The plan, and corner 2's field-equation slot.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

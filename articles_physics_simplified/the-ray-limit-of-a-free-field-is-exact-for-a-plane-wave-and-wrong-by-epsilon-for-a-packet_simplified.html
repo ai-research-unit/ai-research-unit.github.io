@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet — Biquaternion Universe</title>
+  <meta name="description" content="Claim. With zero curvature the transport equation is trivial and the polarisation is constant along a straight ray, so a plane wave is reproduced exactly…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-math0-for-a-packet"><strong>The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> With zero curvature the transport equation is trivial and the polarisation is constant along a straight ray, so a plane wave is reproduced exactly at every order. The entire remainder is the diffraction of a packet, of order $\varepsilon$. At $L=1$ cm the electron gives $\varepsilon=3.86\times10^{-13}/(2\pi\times10^{-2})=6.1\times10^{-12}$, and that single number is the whole budget.</p>
+<p>$$
+\boxed{\;\text{plane wave}:\ \text{remainder}=0;\qquad
+\text{packet}:\ \text{remainder}=\mathcal O(\varepsilon)=6.1\times10^{-12}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-equations-from-one-substitution">1. Two equations from one substitution</h3>
+<p>$$
+\phi=A(x)e^{iS(x)/\varepsilon},
+\qquad
+k_\mu=\partial_\mu S,
+$$</p>
+<p>give the dispersion $k^{2}-m^{2}=0$ at order $\varepsilon^{-2}$ and the transport equation
+$k\cdot\partial A+\tfrac12(\partial\cdot k)A=0$ at order $\varepsilon^{-1}$. The corner is the statement that the
+first equation is the whole story.</p>
+<h3 id="2-in-a-free-theory-the-transport-is-trivial">2. In a free theory the transport is trivial</h3>
+<p>The dispersion has no $x$-dependence, so $k_\mu$ is constant along the ray, $\partial\cdot k=0$, and</p>
+<p>$$
+k\cdot\partial A=0 .
+$$</p>
+<p>The envelope is constant along the ray and the polarisation does not rotate. That is why the corner needs no
+connection here: there is nothing to parallel-transport against.</p>
+<h3 id="3-a-plane-wave-is-exact-not-approximate">3. A plane wave is exact, not approximate</h3>
+<p>For constant $A$ and $S=k\cdot x$ the ansatz is the exact solution. The remainder is zero at every order, because
+there is no dropped term to estimate. The corner is an identity on this class of solutions.</p>
+<h3 id="4-a-packet-is-where-the-error-lives">4. A packet is where the error lives</h3>
+<p>For a packet of width $w$ the dropped $\nabla^{2}A$ gives an amplitude error of order</p>
+<p>$$
+\frac{1}{k^{2}w^{2}}=\left(\frac{\lambda}{2\pi w}\right)^{2}=(2\pi\varepsilon)^{2},
+$$</p>
+<p>and a phase error of order $\varepsilon$. The corner's budget is the phase: $2\pi\varepsilon=3.8\times10^{-11}$ rad
+for the electron at $1$ cm.</p>
+<h3 id="5-the-fresnel-number-is-the-same-statement">5. The Fresnel number is the same statement</h3>
+<p>$$
+N_F=\frac{a^{2}}{\lambda L}=4.2\times10^{7}
+\quad(a=1\ \mathrm{mm},\ L=1\ \mathrm{cm}),
+$$</p>
+<p>so the geometric error is $1/N_F=2.4\times10^{-8}$. The two parameters agree when the aperture is comparable to the
+apparatus, which is the case the corner has in mind.</p>
+<h3 id="6-the-external-numbers">6. The external numbers</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>$\lambda_m$</th>
+<th>$\varepsilon$ at $1$ cm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>electron</td>
+<td>$3.86\times10^{-13}$ m</td>
+<td>$6.1\times10^{-12}$</td>
+</tr>
+<tr>
+<td>proton</td>
+<td>$2.10\times10^{-16}$ m</td>
+<td>$3.3\times10^{-15}$</td>
+</tr>
+<tr>
+<td>top</td>
+<td>$1.14\times10^{-18}$ m</td>
+<td>$1.8\times10^{-17}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The corner is better for heavier carriers, for the same reason the non-relativistic corner is: the mass is the
+theory-side scale.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the corner is uniformly good; it is exact on plane waves and approximate on packets.</li>
+<li>It does not claim the packet error is a defect of the layer; it is a property of the object.</li>
+<li>It does not claim $\varepsilon$ and $1/N_F$ are the same parameter; they agree when $a\sim L$.</li>
+<li>It does not claim the polarisation rotates; with no connection it cannot.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The eikonal substitution gives a dispersion and a transport equation.</li>
+<li>In a free theory the transport equation says the envelope is constant along a straight ray.</li>
+<li>A plane wave is therefore reproduced exactly, with no remainder at any order.</li>
+<li>A packet diffracts, and the diffraction is of order $\varepsilon$.</li>
+<li>For the electron at one centimetre that number is $6.1\times10^{-12}$, and it is the corner's whole budget.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The ray limit is exact for a plane wave because a free transport equation is trivial, and wrong by $\varepsilon=6.1\times10^{-12}$ for a packet, because a packet is the only object with an envelope to diffract.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the bicharacteristic derivation, the curved-background comparison, the applications to beams and interference, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two eikonal equations; the trivial transport; the exact plane wave; the packet's $(2\pi\varepsilon)^{2}$ and $\varepsilon$ errors; the Fresnel number; the table of carriers.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

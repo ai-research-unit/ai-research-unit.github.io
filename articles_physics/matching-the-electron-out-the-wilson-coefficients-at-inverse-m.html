@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matching the Electron Out: The Wilson Coefficients at $1/m$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Effective Theory slot of the low-energy corner, and its question is what the electron&#x27;s removal leaves behind. Integrate the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="matching-the-electron-out-the-wilson-coefficients-at-math0"><strong>Matching the Electron Out: The Wilson Coefficients at $1/m$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/matching-the-electron-out-the-wilson-coefficients-at-inverse-m_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Effective Theory</em> slot of the low-energy corner, and its question is what the
+electron's removal leaves behind. Integrate the electron out at $p\sim m_e$, and the photon's action acquires local
+operators whose coefficients are powers of $1/m_e$. The article asks which operators, which coefficients, and how
+the matching fixes them.</p>
+<p><strong>The claim.</strong> The electron's cut produces the four-photon operators at dimension 8 with coefficients at
+$1/m_e^{4}$: $c_1=\alpha^{2}/(90m_e^{4})$ for $(F^{2})^{2}$ and $c_2=7\alpha^{2}/(360m_e^{4})$ for
+$(F\tilde F)^{2}$. The matching at $m_e$ fixes them at one loop, and the inverse-mass expansion's next order is the
+corner's $(p/m_e)^{4}$ remainder.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\mathcal L_{\mathrm{eff}}=-\frac14F_{\mu\nu}F_{\mu\nu}
++c_1(F_{\mu\nu}F_{\mu\nu})^{2}+c_2(F_{\mu\nu}\tilde F_{\mu\nu})^{2}+\cdots,
+\qquad
+c_1=\frac{\alpha^{2}}{90m_e^{4}},
+\qquad
+c_2=\frac{7\alpha^{2}}{360m_e^{4}}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the box diagram's computation, which the next article reduces to one vertex;
+it is not the Euler–Heisenberg Lagrangian's history; and it is not a claim that the coefficients are free. It is the
+matching's result, its numbers and its order.</p>
+<p><strong>Standing.</strong> The charge is $e$, the mass $m_e=0.511$ MeV, and the coefficients are quoted in MeV$^{-4}$ with
+$m_e^{4}=0.0682$ MeV$^{4}$ and $\alpha^{2}=5.325\times10^{-5}$. The next-order remainder is $(p/m_e)^{4}$.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p>The effective theory below $m_e$ is the photon's, and its operators are the four-photon ones.</p>
+<p><strong>The operator list.</strong> At dimension 4 the Maxwell term; at dimension 6 there is no gauge-invariant purely photonic
+operator (the next article shows why); at dimension 8 the two independent parity-even and parity-odd four-photon
+operators $(F^{2})^{2}$ and $(F\tilde F)^{2}$, plus the parity-odd $F^{2}F\tilde F$ which is a total derivative in
+four dimensions. The list is finite at each dimension, and the corner keeps the dimension-8 pair.</p>
+<p><strong>The coefficients' dimension.</strong> A dimension-8 operator's coefficient has dimension $-4$, so it is a power of
+$1/m_e$. The power is fixed by the electron's loop: the box diagram is one loop and gives $\alpha^{2}$, and the
+mass enters as $1/m_e^{4}$.</p>
+<p><strong>The two invariants.</strong> $(F^{2})^{2}$ is parity-even and CP-even; $(F\tilde F)^{2}$ is parity-even and CP-even but
+odd under $F\to\tilde F$. Their coefficients are independent, and the matching fixes both: $c_1$ from the
+parity-even part of the box, $c_2$ from the parity-odd part.</p>
+<p><strong>The absence of a dimension-6 term.</strong> A dimension-6 purely photonic operator would be $F^{3}$ or $F^{2}\tilde F$,
+and both vanish identically in four dimensions. The article states the absence because it is the next article's
+subject and the reason the leading correction is at dimension 8.</p>
+<p><strong>The corner's use.</strong> The effective theory's predictions are the Maxwell term's plus the dimension-8 corrections'
+$(p/m_e)^{4}$. The corrections are the corner's signal, and their coefficients are the matching's output.</p>
+<h2 id="the-matching">The Matching</h2>
+<p>The matching compares the two theories' $S$-matrices at $p\sim m_e$ and fixes the coefficients.</p>
+<p><strong>The matching condition.</strong> The full theory's four-photon amplitude at low momentum equals the effective theory's,
+which is $c_1$ times the $(F^{2})^{2}$ vertex plus $c_2$ times the $(F\tilde F)^{2}$ vertex. The equality at
+$p\ll m_e$ fixes the two coefficients.</p>
+<p><strong>The one-loop input.</strong> The full theory's amplitude is the box diagram at one loop, and its low-momentum expansion's
+leading term is the $(F^{2})^{2}$ structure. The coefficient's value is the box's low-energy limit, and it is
+$\alpha^{2}/90m_e^{4}$ for the parity-even part and $7\alpha^{2}/360m_e^{4}$ for the parity-odd part.</p>
+<p><strong>The two bases.</strong> The same pair has two standard writings, and the corpus's Euler–Heisenberg shelf uses the
+second. With $F^{2}\equiv F_{\mu\nu}F_{\mu\nu}=2(\mathbf B^{2}-\mathbf E^{2})$ and
+$F\tilde F=-4\,\mathbf E\cdot\mathbf B$,</p>
+<p>$$
+\mathcal L_{\mathrm{eff}}=\frac{2\alpha^{2}}{45m_e^{4}}\Bigl[(\mathbf E^{2}-\mathbf B^{2})^{2}
++7(\mathbf E\cdot\mathbf B)^{2}\Bigr]
+=\frac{\alpha^{2}}{90m_e^{4}}(F^{2})^{2}+\frac{7\alpha^{2}}{360m_e^{4}}(F\tilde F)^{2}.
+$$</p>
+<p>The bracket's two terms are the two invariants, and one substitution carries the first writing into the second: the
+parity-even term's coefficient changes by the factor $4$ in $F^{2}=2(\mathbf B^{2}-\mathbf E^{2})$ squared, and the
+parity-odd term's by the factor $16$ in $F\tilde F=-4\mathbf E\cdot\mathbf B$, so that
+$2/45\to1/90$ and $14/45\to7/360$. The $7$ is the same $7$ in both writings; only the normalisation of the
+invariants moves.</p>
+<p><strong>The numbers.</strong></p>
+<p>$$
+c_1=\frac{5.325\times10^{-5}}{90\times0.0682\ \mathrm{MeV^{4}}}=8.7\times10^{-6}\ \mathrm{MeV^{-4}},
+\qquad
+c_2=\frac{7\times5.325\times10^{-5}}{360\times0.0682\ \mathrm{MeV^{4}}}=1.5\times10^{-5}\ \mathrm{MeV^{-4}}.
+$$</p>
+<p><strong>The matching's order.</strong> The coefficients are known to $\alpha^{2}$, because the box is one loop. The next order
+would be two loops, $\alpha^{3}$, and it is smaller than the corner's $(p/m_e)^{4}$ remainder at optical momenta.</p>
+<p><strong>The matching's uniqueness.</strong> The coefficients are fixed by the on-shell amplitude and are scheme-independent at
+this order, because the operators are the only ones with the right quantum numbers at dimension 8. The article
+states the uniqueness because it is the matching's justification.</p>
+<p><strong>The two sets.</strong> The matching produces two coefficient sets and not one, and they come from two different
+topologies of the same four-point function. The photon channel — two photons in, two photons out, the electron line
+running round the loop — is the box, and it feeds the four-photon pair at dimension 8 with the $1/m_e^{4}$ above.
+The fermion channel — two electron lines in, two electron lines out — is single-photon exchange at tree level,
+giving the four-fermion pair at dimension 6 with a coefficient $e^{2}/m_e^{2}$ at leading order and a loop
+correction of order $\alpha^{2}/m_e^{2}$; that pair is the contact term the two-component theory carries as one of
+its four coefficients. The two sets are independent: they have different external legs, they sit at different
+dimensions, and no single diagram feeds both. The article separates them because a calculation that reports one set
+and calls it the matching has reported half the output.</p>
+<p><strong>The inverse-mass expansion.</strong> The coefficients series is $1/m_e^{4}$ times a power series in $p^{2}/m_e^{2}$, and
+the truncation at the leading term is the corner's $(p/m_e)^{4}$. The article states the expansion because the
+coefficients' dimension and the remainder are the same statement.</p>
+<h2 id="the-regulator-and-the-subtraction">The Regulator and the Subtraction</h2>
+<p>The matching's subtraction is at $m_e$, and the regulator's role is limited.</p>
+<p><strong>The subtraction point.</strong> The matching is done at $p\sim m_e$, and the coefficients are the subtracted ones. Below
+the matching, the coefficients do not run at leading order, because the electron is the lightest charged particle.</p>
+<p><strong>The regulator.</strong> The box's ultraviolet divergence is absent: the four-photon amplitude is finite by gauge
+invariance and the Ward identity. The matching needs no counterterm, and the coefficients are finite numbers.</p>
+<p><strong>The scheme independence.</strong> The coefficients' values are the same in every scheme that preserves the gauge
+symmetry, because the amplitude is finite and the operators are unique. The article states the independence because
+it is the matching's check.</p>
+<p><strong>The check.</strong> The effective theory's prediction for the light-by-light cross section at low momentum agrees with the
+full theory's, and the agreement is the check that the matching is right. The agreement's accuracy is the
+$(p/m_e)^{4}$ remainder.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The coefficients are applied in the photon gas, in the Casimir effect and in light-by-light scattering.</p>
+<p><strong>The photon gas.</strong> The $(F^{2})^{2}$ coefficient gives the Stefan–Boltzmann law's correction
+$\alpha^{2}(T/m_e)^{4}$, which is the dimension-8 article's subject.</p>
+<p><strong>The Casimir effect.</strong> The same coefficient gives the Casimir pressure's correction at order
+$\alpha^{2}/(m_e^{4}d^{8})$, and the correction's smallness is the coefficient's dimension.</p>
+<p><strong>The light-by-light scattering.</strong> The low-energy cross section is the coefficients' prediction, and its measurement
+at low momentum is a measurement of the matching.</p>
+<p><strong>The birefringence.</strong> The $(F\tilde F)^{2}$ coefficient gives the vacuum's birefringence in a magnetic field, and
+the effect's size is $c_2B^{2}$ with $B$ the external field.</p>
+<p><strong>The coefficient's dimension as an error bar.</strong> Every prediction is suppressed by $(p/m_e)^{4}$, and the article
+states the suppression as the coefficients' common error. The error bar is the inverse-mass expansion's, and it is
+the corner's.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The operators. $(F^{2})^{2}$ and $(F\tilde F)^{2}$, dimension 8.</li>
+<li>The coefficients in the $F$ basis. $c_1=\alpha^{2}/(90m_e^{4})$, $c_2=7\alpha^{2}/(360m_e^{4})$.</li>
+<li>The same pair in the $(\mathbf E,\mathbf B)$ basis. $2\alpha^{2}/45m_e^{4}$ times
+$[(\mathbf E^{2}-\mathbf B^{2})^{2}+7(\mathbf E\cdot\mathbf B)^{2}]$.</li>
+<li>The values. $8.7\times10^{-6}$ and $1.5\times10^{-5}$ MeV$^{-4}$.</li>
+<li>The dimension. $-4$, i.e. $1/m_e^{4}$.</li>
+<li>The loop order. One, giving $\alpha^{2}$.</li>
+<li>The absence. No dimension-6 purely photonic operator.</li>
+<li>The matching's point. $p\sim m_e$; the amplitude is the box's low-momentum limit.</li>
+<li>The two sets. The four-photon pair at dimension 8, from the photon channel; the four-fermion pair at
+dimension 6 with $e^{2}/m_e^{2}$, from the fermion channel; the photonic operators are the only ones at
+dimension 8.</li>
+<li>The finiteness. No counterterm; the amplitude is finite.</li>
+<li>The running. None at leading order.</li>
+<li>The remainder. $(p/m_e)^{4}$.</li>
+<li>The photon gas. $\alpha^{2}(T/m_e)^{4}$; the Casimir, $\alpha^{2}/(m_e^{4}d^{8})$.</li>
+<li>The birefringence. $c_2B^{2}$.</li>
+<li>The conversion. $2/45\times\tfrac14=1/90$ and $14/45\times\tfrac1{16}=7/360$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Integrating the electron out at $m_e$ produces the two four-photon operators at dimension 8, with coefficients
+$\alpha^{2}/(90m_e^{4})$ and $7\alpha^{2}/(360m_e^{4})$. The matching at $m_e$ fixes them at one loop, and the
+inverse-mass expansion's truncation is the corner's $(p/m_e)^{4}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$c_1$</td>
+<td>$8.7\times10^{-6}$ MeV$^{-4}$</td>
+</tr>
+<tr>
+<td>$c_2$</td>
+<td>$1.5\times10^{-5}$ MeV$^{-4}$</td>
+</tr>
+<tr>
+<td>dimension</td>
+<td>8</td>
+</tr>
+<tr>
+<td>loop order</td>
+<td>one, $\alpha^{2}$</td>
+</tr>
+<tr>
+<td>matching point</td>
+<td>$m_e$</td>
+</tr>
+<tr>
+<td>remainder</td>
+<td>$(p/m_e)^{4}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The article's point is that the coefficients are not free: the electron's loop fixes them, and their dimension fixes
+the corner's error.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$c_1$</td>
+<td>the $(F^{2})^{2}$ coefficient</td>
+</tr>
+<tr>
+<td>$c_2$</td>
+<td>the $(F\tilde F)^{2}$ coefficient</td>
+</tr>
+<tr>
+<td>$F\tilde F$</td>
+<td>the pseudoscalar invariant</td>
+</tr>
+<tr>
+<td>$m_e^{4}$</td>
+<td>$0.0682$ MeV$^{4}$</td>
+</tr>
+<tr>
+<td>$(p/m_e)^{4}$</td>
+<td>the corner's remainder</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one.html">The Box Behind the Four-Photon Vertex</a>. The amplitude the matching uses.</li>
+<li><a href="dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html">Dimension-Six Four-Fermion Operators</a>. Why there is no dimension-6 photonic term.</li>
+<li><a href="the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html">The Photon Gas at Dimension Eight</a>. The coefficients' thermodynamics.</li>
+<li><a href="the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html">The Effective Theory</a>. The construction in general.</li>
+<li><a href="the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html">The Two Cuts' Order</a>. The order the matching requires.</li>
+<li><a href="the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes.html">The Deleted $F^4$ Tower</a>. The coefficients' origin in the deletion.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

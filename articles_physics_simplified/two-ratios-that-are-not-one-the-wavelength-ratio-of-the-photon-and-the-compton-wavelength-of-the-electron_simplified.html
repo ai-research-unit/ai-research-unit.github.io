@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=Z\alpha$ for the Electron — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The short-wavelength corner&#x27;s parameter is, the photon&#x27;s wavelength over the potential&#x27;s scale, and it vanishes. The electron&#x27;s ratio over the same…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-ratios-that-are-not-one-math0-for-the-photon-and-math1-for-the-electron"><strong>Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=Z\alpha$ for the Electron</strong></h1>
+<p>----&gt; <a href="../articles_physics/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The short-wavelength corner's parameter is $\varepsilon=\lambda_\gamma/L$, the photon's wavelength over the potential's scale, and it vanishes. The electron's ratio over the same scale is $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$, which does not vanish and is the coefficient of the eikonal's remainder; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_ec^{2}$ is a third ratio, which is the photon's softness.</p>
+<p>$$
+\boxed{\;
+\varepsilon=\frac{\lambda_\gamma}{L}\to0,
+\qquad
+\frac{\lambda_{m_e}}{2\pi L}=Z\alpha=7.3\times10^{-3},
+\qquad
+\frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_ec^{2}}\ \text{finite}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-eikonals-ratio">1. The eikonal's ratio</h3>
+<p>The eikonal replaces the wave by a ray when the potential varies slowly over a wavelength: $\lambda_\gamma\ll L$. The parameter is that ratio and the expansion is in its powers. Its smallness is a statement about the potential's smoothness at the photon's wavelength, not about the photon's energy in absolute terms.</p>
+<h3 id="2-the-electrons-ratio">2. The electron's ratio</h3>
+<p>$$
+\frac{\lambda_{m_e}}{2\pi L}=\frac{\lambda_{m_e}Z}{2\pi a_0}=Z\alpha=7.3\times10^{-3},
+\qquad
+\frac{\lambda_{m_e}}{2\pi a_0}=\frac{3.862\times10^{-13}}{5.292\times10^{-11}}=7.297\times10^{-3},
+$$</p>
+<p>The identity is $\alpha=\lambda_{m_e}/(2\pi a_0)$ read backwards: it is exact because the Bohr radius is defined by $\alpha$, and for charge $Z$ the scale $a_0/Z$ turns it into $Z\alpha$. This ratio does not vanish in the corner, and it is the coefficient of the eikonal's error, not its parameter.</p>
+<h3 id="3-the-compton-ratio">3. The Compton ratio</h3>
+<p>$$
+\frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_ec^{2}},
+\qquad
+\lambda_{m_e}=2.426\times10^{-12}\ \mathrm{m}.
+$$</p>
+<p>A $1$ keV photon has $\lambda_\gamma=1.24\times10^{-9}$ m and ratio $2\times10^{-3}$; a $1$ MeV photon has $1.24\times10^{-12}$ m and ratio $2$; a $1$ GeV photon has ratio $2\times10^{3}$.</p>
+<h3 id="4-why-they-are-not-one">4. Why they are not one</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>target</th>
+<th>eikonal needs</th>
+<th>$E_\gamma$</th>
+<th>Compton ratio</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>atom, $a_0=5.3\times10^{-11}$ m</td>
+<td>$\lambda_\gamma\ll a_0$</td>
+<td>$\gtrsim$ keV</td>
+<td>$2\times10^{-3}$</td>
+</tr>
+<tr>
+<td>nucleus, $L\sim5\times10^{-15}$ m</td>
+<td>$\lambda_\gamma\ll L$</td>
+<td>$\gg250$ MeV</td>
+<td>$\gtrsim500$</td>
+</tr>
+</tbody>
+</table></div>
+<p>For a nuclear target the eikonal is reached only at energies where the Compton ratio is in the hundreds; the two ratios vanish in different limits, and the corner is the first.</p>
+<h3 id="5-what-the-corner-keeps">5. What the corner keeps</h3>
+<p>The electron's Compton wavelength is fixed: the corner takes $\lambda_\gamma/L\to0$ with $\lambda_{m_e}$ held. The fixed Compton wavelength is what makes the spin's dynamics and pair production possible. A corner that also sent $\lambda_{m_e}\to0$ would be the massless electron's corner, and it is not this one.</p>
+<h3 id="6-where-the-remainder-sits">6. Where the remainder sits</h3>
+<p>The eikonal's error is a power of $\varepsilon$ with a coefficient that, for the Coulomb potential, is $Z\alpha=7.3\times10^{-3}$ — the electron's ratio of the same name. The Compton ratio does not enter the remainder: it enters the physics the corner keeps. Confusing the three turns a short-wavelength limit into a soft-photon or non-relativistic one and misplaces the remainder.</p>
+<h3 id="7-the-three-lengths">7. The three lengths</h3>
+<p>The density supplies three lengths at different links: the field's wavelength (the eikonal's numerator), the potential's extent (its denominator), and the Compton wavelength (the mass's). The corner shortens the first against the second and holds the third. A reader who takes $\lambda_\gamma/\lambda_{m_e}\to0$ is shortening a different link of the same chain.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the Compton ratio is irrelevant; it is the physics the corner keeps.</li>
+<li>It does not claim the eikonal is valid at all energies for a nucleus; it is not.</li>
+<li>It does not identify the soft-photon limit with this corner.</li>
+<li>It does not send $\lambda_{m_e}$ to zero.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corner's parameter is $\varepsilon=\lambda_\gamma/L$, the photon's wavelength over the potential's extent.</li>
+<li>The electron's ratio $\lambda_{m_e}/(2\pi L)=Z\alpha$ is a different number, fixed at $7.3\times10^{-3}$, and the photon's ratio $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_ec^{2}$ is small only for soft photons.</li>
+<li>For an atom the eikonal starts at keV; for a nucleus it needs hundreds of MeV, where the Compton ratio is in the hundreds.</li>
+<li>The corner holds the Compton wavelength fixed, and that fixed length is what makes the spin's dynamics non-trivial.</li>
+<li>The eikonal's remainder is a power of $\varepsilon$ with a $Z\alpha$ coefficient; the Compton ratio belongs to the physics kept.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The short-wavelength corner sends the photon's wavelength over the potential's scale to zero while holding the electron's Compton wavelength fixed, so the eikonal's parameter and the Compton ratio are two different numbers that vanish in two different limits.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the WKB chain's four links, the field-equation discussion, the applications, the hard- and soft-photon limits, the fifteen-item checks list, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the three ratios' definitions and values; the two-target table; the fixed Compton wavelength; the remainder's placement; the three-lengths statement.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
