@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Every Resonance Is Infinitely Narrow: The Width the Corner Deletes — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Neighbouring Objects, Deformations and Branches Not Taken sub-slot of the classical limit, corner 1. A resonance is a state with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="every-resonance-is-infinitely-narrow-the-width-the-corner-deletes"><strong>Every Resonance Is Infinitely Narrow: The Width the Corner Deletes</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/every-resonance-is-infinitely-narrow-the-width-the-corner-deletes_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Neighbouring Objects, Deformations and Branches Not Taken</em> sub-slot of the classical
+limit, corner 1. A resonance is a state with a complex pole, and its width is the imaginary part. Which deletion in
+the corpus produces a stable carrier and a delta-function resonance, and is that deletion the loop corner?</p>
+<p><strong>The claim.</strong> The deletion that produces infinite narrowness is not the loop corner but the de-gauged free layer,
+where the vertex count goes from fifty-three to zero. With no vertex there is no decay: every carrier is stable and
+every spectral function is a delta function. The physical widths, $2.7\times10^{-2}$ for the $Z$,
+$2.6\times10^{-2}$ for the $W$, $8.2\times10^{-3}$ for the top and $3.2\times10^{-5}$ for the Higgs, are what the
+vertices restore. The narrow-width approximation is exact at the free layer and accurate at the physical point, but
+it is not exact at the loop corner, because tree-level decays survive the loop limit.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\frac{\Gamma_Z}{M_Z}=2.7\times10^{-2},
+\qquad
+\frac{\Gamma_W}{M_W}=2.6\times10^{-2},
+\qquad
+\frac{\Gamma_t}{m_t}=8.2\times10^{-3},
+\qquad
+\frac{\Gamma_h}{m_h}=3.2\times10^{-5}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the claim that the loop corner deletes decays; that claim is false, and the
+article corrects it. It is not a computation of any width, and it does not treat the width as a parameter. It is not
+an article about the de-gauging ray as a corner, because de-gauging is not a corner: it moves the parameter count and
+belongs to the other axis.</p>
+<p><strong>Standing.</strong> The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters, fifty-three
+vertices. The free layer is $\mathcal L_{\mathrm{free}}$, twenty-nine rows, no vertex, ten parameters. The widths are
+the measured ones, and the masses are the measured ones. Nothing in the nineteen parameters is a width, and no row
+of the forty-nine carries one.</p>
+<h2 id="which-deletion-produces-a-delta-function">Which Deletion Produces a Delta Function</h2>
+<p>A width needs an imaginary part in the propagator, and an imaginary part needs an on-shell intermediate state.</p>
+<p><strong>The spectral function.</strong> For a carrier of mass $M$ the propagator is
+$\Delta(s)=1/(s-M^{2}+\Pi(s))$. A stable carrier has $\mathrm{Im}\,\Pi=0$ below its first threshold, so the
+spectral density is $\delta(s-M^{2})$: one sharp line. An unstable carrier has
+$\Pi(M^{2})=M^{2}-iM\Gamma$, and the line becomes a Breit–Wigner of width $\Gamma$.</p>
+<p><strong>What supplies the imaginary part.</strong> A vertex. The imaginary part of a self-energy is the phase space integral of
+the decay amplitude, and the amplitude is a vertex times the fields it joins. Delete every vertex and the phase space
+integral is zero, so the width is zero.</p>
+<p><strong>Therefore the free layer.</strong> The de-gauging ray sets the couplings to zero while holding the masses fixed. A vertex
+is a coupling times a structure, so at the endpoint every vertex is exactly zero, not small. That is the layer in
+which every resonance is infinitely narrow, and it is a neighbouring object reached by a ray on the other axis, not a
+corner of the six coordinates.</p>
+<p><strong>Why the loop corner is different.</strong> The loop corner sends $h/2\pi\to0$ at fixed couplings. Tree-level decay
+amplitudes are built from couplings and are untouched by that limit. The $Z$ decays to fermion pairs at tree level,
+the top decays to a $W$ and a bottom at tree level, and the Higgs decays to a fermion pair at tree level. Those
+widths survive the loop corner exactly. What the corner deletes is the loop correction to them, not the widths
+themselves.</p>
+<p><strong>The correction stated plainly.</strong> The row's phrase "with no loop there is no decay" is too strong. The correct
+statement is: with no vertex there is no decay, and the loop corner keeps the vertices. The widths are a property of
+the content at tree level, and the loop shifts them by a correction of order $\alpha_s/\pi$ or $\alpha/\pi$.</p>
+<h2 id="the-four-widths">The Four Widths</h2>
+<p>The measured ratios span three orders, and none of them is a parameter.</p>
+<p><strong>The numbers.</strong> The table collects the four widths the corpus quotes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>mass</th>
+<th>width</th>
+<th>ratio</th>
+<th>what sets it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$Z$</td>
+<td>$91.19$ GeV</td>
+<td>$2.495$ GeV</td>
+<td>$2.7\times10^{-2}$</td>
+<td>electroweak coupling and colour count</td>
+</tr>
+<tr>
+<td>$W$</td>
+<td>$80.38$ GeV</td>
+<td>$2.085$ GeV</td>
+<td>$2.6\times10^{-2}$</td>
+<td>electroweak coupling and flavour count</td>
+</tr>
+<tr>
+<td>top</td>
+<td>$172.7$ GeV</td>
+<td>$1.42$ GeV</td>
+<td>$8.2\times10^{-3}$</td>
+<td>$y_t$ and $V_{tb}$</td>
+</tr>
+<tr>
+<td>Higgs</td>
+<td>$125.25$ GeV</td>
+<td>$4.07$ MeV</td>
+<td>$3.2\times10^{-5}$</td>
+<td>$y_f$ and the loop-induced $gg$, $\gamma\gamma$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What each ratio is made of.</strong> The $Z$ width is a sum over fermion pairs weighted by the vector and axial couplings;
+the $W$ width is a sum over lepton and quark doublets weighted by the mixing matrix; the top width is a two-body
+tree decay; the Higgs width is dominated by $b\bar b$ and is so small because $y_b$ is small. Every one is a
+function of the nineteen parameters and of the content, and none is an independent input.</p>
+<p><strong>The ratios are small for different reasons.</strong> The gauge bosons' ratios are small because the electroweak coupling
+is small. The top's ratio is small because three-body phase space suppresses it. The Higgs's ratio is small because
+the Yukawa coupling is small. A single explanation does not cover the four, which is why the corpus refuses to make
+$\Gamma/M$ one coordinate.</p>
+<p><strong>The first two are the same order.</strong> $2.7\times10^{-2}$ and $2.6\times10^{-2}$ differ by $4\%$, and the difference
+is a colour-count and mixing-angle effect. That near-equality is a fact about the content, not a coincidence of
+definitions.</p>
+<h2 id="what-the-free-layer-looks-like">What the Free Layer Looks Like</h2>
+<p>At the free endpoint the propagators are the inverses of the quadratic operators, and every spectral line is sharp.</p>
+<p><strong>The propagators.</strong> The four free propagators are the scalar, the Dirac, the massless vector and the Proca. Each has
+a pole at its mass and no cut below it. The Proca propagator,
+$-i(g_{\mu\nu}-k_\mu k_\nu/M^{2})/(k^{2}-M^{2})$, has a single pole at $k^{2}=M^{2}$ and no imaginary part.</p>
+<p><strong>The absence of a cut.</strong> A cut requires a multiparticle intermediate state, and a multiparticle state requires a
+vertex. The free layer's Hilbert space is one particle per species, so the spectral density of each species is a
+delta function and the S-matrix is the identity up to phases.</p>
+<p><strong>The narrow-width approximation at the endpoint.</strong> The approximation replaces a Breit–Wigner by a delta function
+when $\Gamma/M\to0$. At the free endpoint the replacement is not an approximation: the width is zero and the
+spectral density is a delta function exactly. That is the precise sense in which the narrow-width approximation is
+exact at a corner, and the corner is the free one.</p>
+<p><strong>Why the free layer is not a corner.</strong> It is reached by sending the couplings to zero along a ray that holds the
+masses fixed. That moves the parameter count from nineteen to ten and the row count from forty-nine to twenty-nine,
+so it is a specialisation, not a limit at fixed content. The corpus keeps the two axes separate, and this article
+keeps them separate too.</p>
+<h2 id="why-the-ratio-is-not-a-coordinate">Why the Ratio Is Not a Coordinate</h2>
+<p>The width is a dial reading, and a dial reading cannot be turned.</p>
+<p><strong>The test.</strong> A coordinate is a ratio of a process quantity to a theory quantity, and its theory-side quantity must
+not be one of the nineteen. For $\Gamma/M$ the numerator is computed from the parameters and the denominator is one
+of them. Sending the ratio to zero would send the width to zero, which is a statement about the spectrum and not a
+move on the density.</p>
+<p><strong>Four values, zero knobs.</strong> The four ratios span $2.7\times10^{-2}$ to $3.2\times10^{-5}$, a factor of $800$. If the
+ratio were a coordinate, the span would be a budget; because it is a reading, the span is a fact about four
+different carriers. The distinction is the one
+<a href="../articles_physics/the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter.html">the strong-running article</a>
+draws between a coefficient and a meter reading.</p>
+<p><strong>What a width can do.</strong> It can justify the narrow-width approximation for a particular process. It can be compared
+with a measurement. It cannot be used to order a series in the density, because there is no series in $\Gamma/M$.</p>
+<p><strong>The nearest miss.</strong> A reader might think the width is a corner because it is small and because it makes an
+approximation exact. Both are true, and both are properties of a solution. The corner test asks for a knob, and the
+width supplies a reading; that is enough to refuse it.</p>
+<h2 id="the-refusal">The Refusal</h2>
+<p>The corner refuses three things, and the third is the correction this article makes.</p>
+<p><strong>It refuses a width parameter.</strong> No row and no parameter carries a width. The width is a function of the
+parameters, computed at a definite order.</p>
+<p><strong>It refuses an exact narrow-width approximation at the loop corner.</strong> The approximation is exact at the free
+layer, where the width vanishes, and it is accurate at the physical point because the ratios are small. It is not
+exact at $h/2\pi=0$ with couplings fixed, because the tree widths survive that limit.</p>
+<p><strong>It refuses the stronger row claim.</strong> The row says no loop means no decay. The truth is no vertex means no decay.
+The free layer deletes the vertices and the loop corner does not, so the two deletions are different and the article
+names the difference rather than borrowing the free layer's exactness for the loop corner.</p>
+<p><strong>What remains true.</strong> The corner's remainder for an unstable state is a correction to a width, and the correction is
+priced by the same coupling that prices every other loop. The widths themselves are the content's tree-level
+answers, and they are the reason the narrow-width approximation is useful in practice.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus quotes the four ratios in the note on hierarchies and uses the narrow-width approximation in the
+cross-section articles, and it states the free layer's vertex count in the de-gauging article. What is not already
+there is the separation: the delta function belongs to the free layer, the widths belong to the interacting tree, and
+the loop corner sits between them and deletes neither. The one thing this article adds is that three-way
+distinction, with the correction to the stronger claim stated explicitly.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Gamma$</td>
+<td>the total width of a resonance</td>
+</tr>
+<tr>
+<td>$M$</td>
+<td>the resonance's mass</td>
+</tr>
+<tr>
+<td>$\Pi(s)$</td>
+<td>the self-energy as a function of the invariant mass squared</td>
+</tr>
+<tr>
+<td>$\mathcal L_{\mathrm{free}}$</td>
+<td>the de-gauged layer, twenty-nine rows and no vertex</td>
+</tr>
+<tr>
+<td>$\Gamma/M$</td>
+<td>the narrow-width ratio, a reading and not a knob</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging: Nineteen Parameters to Ten and the Free Layer as a Particular Case</a>. The layer where the width vanishes.</li>
+<li><a href="../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html">The Complete Lagrangian Density of the Standard Model</a>. The fifty-three vertices the free layer deletes.</li>
+<li><a href="../articles_physics/the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter.html">The Coefficient at Work: The Strong Running, the Landau Pole and the Content Meter</a>. The difference between a coefficient and a reading.</li>
+<li><a href="../articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html">Why There Is No Thomas Half: A Composite Corner Needs an Acceleration</a>. Another corner whose availability is decided by the state and not by the density.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

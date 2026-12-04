@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interference Without a Force: What the Corner Deletes and What Survives It — Biquaternion Universe</title>
+  <meta name="description" content="The question. Two paths through the layer, two straight lines, and a detector behind them. Interference is the most familiar thing a free field does, and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="interference-without-a-force-what-the-corner-deletes-and-what-survives-it"><strong>Interference Without a Force: What the Corner Deletes and What Survives It</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/interference-without-a-force-what-the-corner-deletes-and-what-survives-it_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Two paths through the layer, two straight lines, and a detector behind them. Interference is the
+most familiar thing a free field does, and the short-wavelength corner is supposed to replace the field by rays.
+Which term of the interference pattern does the corner delete, which does it keep, and where does the corner's error
+sit relative to the fringes?</p>
+<p><strong>The claim.</strong> The two paths are two straight lines, and the term between them is the cross term
+$2|A_1||A_2|\cos\Delta\varphi$. The corner keeps the transport of each intensity and the geometric phase difference,
+and its remainder is of the same order as the fringe spacing. So the corner is exact exactly when the fringes are
+unresolved: the edge of the corner is in the detector, not in the density.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{spacing}=\frac{\lambda L}{d}=\frac{4\pi^{2}\varepsilon L^{2}}{d};
+\qquad
+\text{corner's remainder}\sim\varepsilon\ \text{in apparatus units};\qquad
+\text{same order}.\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is $\varepsilon\to0$; the coordinate is the carrier's length over the
+apparatus's. (2) The term it deletes is the cross term of the two-path intensity, in the region where the two tubes
+would have to diffract into each other. (3) The number it prints is the spacing: $2.43\times10^{-11}$ m for the
+electron at $L=1$ cm and $d=1$ mm, which is $4\pi^{2}\varepsilon L/d$ in apparatus units. (4) What it refuses is a
+fringe measurement without a detector resolution: the corner's error and the fringe spacing are the same size.</p>
+<p><strong>Standing.</strong> The carrier is the electron, with reduced wavelength $\lambda_m=\hbar/(m_ec)=3.862\times10^{-13}$ m
+and wavelength $\lambda=2\pi\lambda_m=2.427\times10^{-12}$ m. The apparatus has length $L=1$ cm and slit separation
+$d$. The corner's coordinate is $\varepsilon=\lambda_m/(2\pi L)=6.1\times10^{-12}$.</p>
+<h2 id="neighbouring-objects">Neighbouring Objects</h2>
+<p>The interference pattern is the neighbouring object, and its three terms have three different fates.</p>
+<p><strong>The intensity.</strong> Behind two slits the field is $\phi=\phi_1+\phi_2$, and the intensity is</p>
+<p>$$
+|\phi|^{2}=|A_1|^{2}+|A_2|^{2}+2|A_1||A_2|\cos\Delta\varphi .
+$$</p>
+<p>The first two terms are the intensities of the individual paths; the third is the interference term.</p>
+<p><strong>What the corner keeps.</strong> The first two terms. Each path is a ray, its amplitude is transported along a tube, and
+the tube's intensity is conserved. The geometric phase difference $\Delta\varphi$ is also kept: it is
+$p\cdot(x_1-x_2)/\hbar$, a number the corner computes exactly.</p>
+<p><strong>What the corner deletes.</strong> The third term, in the region where it would be generated by diffraction. In the strict
+ray limit the two tubes do not overlap, so there is no region where both amplitudes are non-zero and the cross term
+is zero. In a real packet the tubes do overlap, over a width of order the diffraction width, and there the cross term
+is of the same order as the intensities. The corner's error is the width of that region.</p>
+<p><strong>The fringe.</strong> Where the tubes overlap the phase difference varies with position, and the intensity oscillates with
+spacing</p>
+<p>$$
+\Delta x=\frac{\lambda L}{d}=\frac{4\pi^{2}\varepsilon L^{2}}{d}.
+$$</p>
+<p>The factor $4\pi^{2}$ comes from the convention that defines $\varepsilon$ against the reduced wavelength; the
+scaling is what matters, and it is $\varepsilon$ times the apparatus.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The solutions give the two amplitudes and the phase, and the phase is where the corner is exact.</p>
+<p><strong>The two amplitudes.</strong> Each slit produces a spherical wave; at the screen the amplitudes are $A_1$ and $A_2$, of
+comparable magnitude in the central region. The corner replaces each by a ray amplitude, constant along the ray,
+which is exact for a plane wave and approximate for a packet by <a href="../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">the ray-limit
+article</a>.</p>
+<p><strong>The phase difference.</strong> With path lengths $s_1$ and $s_2$,</p>
+<p>$$
+\Delta\varphi=\frac{p(s_1-s_2)}{\hbar}\approx\frac{p\,d\,x}{\hbar L},
+$$</p>
+<p>where $x$ is the position on the screen. The corner computes this exactly: the phase is the eikonal phase of <a href="../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html">the
+eikonal article</a>.</p>
+<p><strong>The oscillation.</strong> The intensity oscillates as $\cos(2\pi x/\Delta x)$ with the spacing above. The spacing is
+inversely proportional to $d$, so a wider separation gives finer fringes — the standard trade of every interference
+experiment.</p>
+<p><strong>The visibility.</strong> The fringe visibility is $2|A_1||A_2|/(|A_1|^{2}+|A_2|^{2})$, which is one for equal
+amplitudes. The corner does not change the visibility; it changes whether the fringes exist at all in the ray limit,
+because in that limit the tubes do not overlap.</p>
+<h2 id="the-chain">The Chain</h2>
+<p>The chain from the density to the pattern is the chain from the wave equation to the intensity, and the
+short-wavelength corner truncates it at the ray.</p>
+<p><strong>The continuity equation.</strong> The free density's $U(1)$ symmetry gives</p>
+<p>$$
+\partial_\mu j_\mu=0,\qquad j_\mu=i(\phi^{*}\partial_\mu\phi-\phi\partial_\mu\phi^{*}),
+$$</p>
+<p>and the intensity transport is this conservation law along the ray. The corner keeps it exactly: the ray tube's
+flux is constant.</p>
+<p><strong>The transport equation.</strong> The envelope's transport equation $k\cdot\partial A=0$ is the continuity equation in
+the eikonal form. It says the amplitude is constant along the ray, which is the statement that the tube's intensity
+is conserved.</p>
+<p><strong>Where the chain breaks.</strong> At the overlap of two tubes. The continuity equation is linear and holds for the sum, but
+the ray approximation is applied to each term separately, and the sum's cross term is the part the separate
+approximations cannot see. That is the precise location of the corner's error.</p>
+<p><strong>The repair.</strong> Include the diffraction term: the first correction to the envelope, of order $\varepsilon$. The
+repair restores the cross term over a region of width $\varepsilon L$, which is the fringe's own scale.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The applications are the experiments, and each one's feasibility is a statement about the detector.</p>
+<p><strong>The electron biprism.</strong> An electron biprism at $1$ cm with a $1$ mm separation gives fringes of
+$2.43\times10^{-11}$ m. A detector with nanometre resolution resolves them, so the corner's error — of the same order
+— is visible in the same measurement. The experiment is a measurement of the corner's edge, whether or not it says
+so.</p>
+<p><strong>The optical case.</strong> For light the corner is undefined, as <a href="../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html">the nine-carriers
+article</a>
+says, so the fringes are not this corner's business. The scaling formula still holds, with $\lambda$ the
+apparatus's.</p>
+<p><strong>The massive-carrier case.</strong> For the top the fringes are $1.1\times10^{-18}$ m at the same geometry, far below any
+detector. The corner is excellent and the fringes are unobservable: the two statements are the same statement.</p>
+<p><strong>The edge.</strong> The corner is exact exactly when the fringes are unresolved, and the fringes are resolved exactly when
+the corner's error is visible. There is no regime in which one is available and the other is not, and that is the
+article's application to the plan: this corner's edge is in the detector.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The wavelength. $\lambda=2\pi\lambda_m=2\pi\times3.862\times10^{-13}=2.427\times10^{-12}$ m.</li>
+<li>The spacing. $\lambda L/d=2.427\times10^{-12}\times10^{-2}/10^{-3}=2.43\times10^{-11}$ m.</li>
+<li>The same number in apparatus units.
+   $\Delta x/L=2.43\times10^{-9}$, and $4\pi^{2}\varepsilon(L/d)=39.5\times6.14\times10^{-12}\times10$.</li>
+<li>The canonical case. With $d=L$ the spacing is $4\pi^{2}\varepsilon L=2.4\times10^{-12}$ m.</li>
+<li>The cross term. $2|A_1||A_2|\cos\Delta\varphi$ with $\Delta\varphi=p\,d\,x/(\hbar L)$; the corner keeps the
+   phase and deletes the term's support.</li>
+<li>The top. $\lambda_t=2\pi\times1.14\times10^{-18}=7.2\times10^{-18}$ m and the spacing is $7.2\times10^{-17}$ m
+   at the same geometry.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Two paths in the layer are two straight lines. The corner keeps each path's intensity transport and the geometric
+phase difference, and its error is confined to the region where the two tubes would have to diffract into each
+other.</p>
+<p>That region is the same size as the fringe spacing: both are $\varepsilon$ times the apparatus length. So the corner
+is exact exactly when the fringes are unresolved, and the fringes are resolved exactly when the corner's error is
+visible.</p>
+<p>The edge of this corner is therefore in the detector and not in the density. That is a different kind of edge from
+the other corners in the plan, and it is the reason this article belongs to the neighbouring-objects slot.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varepsilon$</td>
+<td>$\lambda_m/(2\pi L)$, the corner's coordinate</td>
+</tr>
+<tr>
+<td>$\lambda_m$</td>
+<td>$\hbar/(m_ec)$, the reduced wavelength</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>$2\pi\lambda_m$, the wavelength</td>
+</tr>
+<tr>
+<td>$L,d$</td>
+<td>the apparatus's length and the slit separation</td>
+</tr>
+<tr>
+<td>$\Delta x$</td>
+<td>the fringe spacing</td>
+</tr>
+<tr>
+<td>$\Delta\varphi$</td>
+<td>the phase difference</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet</a>. The remainder whose size this article compares with the fringe spacing.</li>
+<li><a href="../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html">The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix</a>. The phase difference the corner keeps.</li>
+<li><a href="../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html">Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons</a>. Why the optical case is outside.</li>
+<li><a href="../articles_physics/wave-particle-duality-and-the-count-of-degrees-of-freedom.html">Wave–Particle Duality and the Count of Degrees of Freedom</a>. The two-path content before the corner.</li>
+<li><a href="../articles_physics/the-free-particle-and-wave-packets-in-biquaternionic-form.html">The Free Particle and Wave Packets in Biquaternionic Form</a>. The packet whose overlap the corner deletes.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

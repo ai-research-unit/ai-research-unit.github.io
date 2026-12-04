@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Corner Needs a Coupling: $1/\alpha\to\infty$ Where $\alpha=0$ — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The strong-coupling corner is reached by making a coupling large; here all five are zero and is not a limit. The corner is absent from the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-corner-needs-a-coupling-math0-where-math1"><strong>A Corner Needs a Coupling: $1/\alpha\to\infty$ Where $\alpha=0$</strong></h1>
+<p>----&gt; <a href="../articles_physics/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The strong-coupling corner is reached by making a coupling large; here all five are zero and $1/0$ is not a limit. The corner is absent from the definition rather than empty of content, giving the corpus three verdicts on one corner: void in its first form above $M_{\mathrm{VR}}$, full in the strong sector, undefinable here.</p>
+<p>$$
+\boxed{\;\alpha\to\infty\ \Longrightarrow\ \frac1\alpha\to0;\qquad
+\alpha\equiv0\ \Longrightarrow\ \frac10\ \text{is not a limit}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-endpoints-two-kinds-of-object">1. Two endpoints, two kinds of object</h3>
+<p>$\alpha=0$ is a theory — the free one. $\alpha=\infty$ is a corner, where the perturbative series fails. The layer
+sits exactly at the first endpoint and calls it home.</p>
+<h3 id="2-no-path-no-limit">2. No path, no limit</h3>
+<p>Approaching $\alpha=\infty$ needs a path in coupling space, and the path is the renormalisation group. The layer's
+$\beta=0$ exactly, so the coupling does not move: the endpoint is occupied, not approached.</p>
+<h3 id="3-math9-is-undefined">3. $1/0$ is undefined</h3>
+<p>Along $\alpha\to0^{+}$ the expression $1/\alpha\to+\infty$ for every path. At $\alpha\equiv0$ there is no path and no
+value. A formal expression with a zero denominator is not a coordinate.</p>
+<h3 id="4-the-slots-three-subjects-agree">4. The slot's three subjects agree</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>subject</th>
+<th>at $\alpha=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the promotion</td>
+<td>a gauge field coupling to nothing</td>
+</tr>
+<tr>
+<td>the anomaly</td>
+<td>no triangle, so coefficient zero by absence</td>
+</tr>
+<tr>
+<td>the axioms</td>
+<td>$\alpha=0$ is definitional and cannot be made large</td>
+</tr>
+</tbody>
+</table></div>
+<p>The promotion survives as an invariance without a vertex; the anomaly is zero because the diagram does not exist.</p>
+<h3 id="5-the-three-verdicts">5. The three verdicts</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>$\alpha$</th>
+<th>$1/\alpha$</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>primordial phase above $M_{\mathrm{VR}}$</td>
+<td>running</td>
+<td>not reached</td>
+<td>void</td>
+</tr>
+<tr>
+<td>strong sector</td>
+<td>$0.1181$ at $M_Z$</td>
+<td>$8.47$</td>
+<td>full</td>
+</tr>
+<tr>
+<td>this layer</td>
+<td>$0$</td>
+<td>undefined</td>
+<td>undefinable</td>
+</tr>
+</tbody>
+</table></div>
+<p>Three categories, three verdicts on one corner.</p>
+<h3 id="6-why-it-is-the-fifth-corner">6. Why it is the fifth corner</h3>
+<p>The four coordinates $\hbar$, $v/c$, $\varepsilon$, $1/N$ are all ratios the layer can form. $1/\alpha$ is not.
+That is why the layer counts four corners and not five, seen from the coupling side.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the free theory is at strong coupling; it is at the other endpoint.</li>
+<li>It does not claim the anomaly vanishes by cancellation; there is no triangle.</li>
+<li>It does not claim $1/0=\infty$; it is undefined.</li>
+<li>It does not claim the strong sector's corner is unreachable; there it is a regime.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The strong-coupling corner is the endpoint $\alpha=\infty$ of a one-parameter family.</li>
+<li>The free layer sits at $\alpha=0$, definitionally, with $\beta=0$ so no path connects the endpoints.</li>
+<li>At $\alpha\equiv0$ the expression $1/\alpha$ is undefined, not infinite.</li>
+<li>So the corner is absent from the definition rather than empty of content.</li>
+<li>The corpus therefore holds three verdicts: void, full, undefinable.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>With every coupling identically zero, $1/\alpha$ has no path and no value, so the strong-coupling corner is not empty in the free layer but absent from its definition.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the promotion-anomaly-axioms development, the coupling-space section, the origin section, the full neighbouring-categories discussion, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two endpoints; the missing path; the undefined ratio; the three subjects' agreement; the verdicts table; the corner count.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

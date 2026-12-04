@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Decoupling Without a Distance: The Corner That Became the Premise — Biquaternion Universe</title>
+  <meta name="description" content="Claim. has no content in a layer with neither running nor a tower. appears in no row and no parameter, exactly as in the display — but here the statement…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="decoupling-without-a-distance-the-corner-that-became-the-premise"><strong>Decoupling Without a Distance: The Corner That Became the Premise</strong></h1>
+<p>----&gt; <a href="../articles_physics/decoupling-without-a-distance-the-corner-that-became-the-premise.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $p/\Lambda\to0$ has no content in a layer with neither running nor a tower. $\Lambda$ appears in no row and no parameter, exactly as in the display — but here the statement is not a limit taken with a cut assumed, it is the definition of the object. The display's only valueless corner is this category's origin.</p>
+<p>$$
+\boxed{\;\Lambda\ \text{in}\ 0\ \text{of}\ 29\ \text{rows and}\ 0\ \text{of}\ 10\ \text{parameters};
+\qquad \text{the corner is the definition}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-an-effective-theory-needs">1. What an effective theory needs</h3>
+<p>A sequence of theories at different scales, a heavy state to integrate out, a matching coefficient, and a running.
+The layer has none: the $W$, the $Z$ and the top are rows, not integrated-out states; $\beta=0$ exactly; there is no
+tower.</p>
+<h3 id="2-the-ratio-does-not-exist">2. The ratio does not exist</h3>
+<p>$p$ is a solution's momentum; $\Lambda$ is a symbol with no row and no parameter. The ratio $p/\Lambda$ is therefore
+not a number the layer can form, and the corner's coordinate is not an element of the theory.</p>
+<h3 id="3-what-remains-is-the-decision">3. What remains is the decision</h3>
+<p>The layer is defined as the display's part with $d\le4$ and the couplings zero. The census is one of the layer's
+axioms, so the corner is taken once, at the definition, and not as a limit. The corner has become the premise.</p>
+<h3 id="4-the-displays-decoupling-number">4. The display's decoupling number</h3>
+<p>$$
+\left(\frac{E}{m_t}\right)^{2}=\left(\frac{1}{173000}\right)^{2}=3.3\times10^{-11}
+\quad(E=1\ \mathrm{GeV}).
+$$</p>
+<p>It is a number because both $E$ and $m_t$ are in the display. In the layer the top is not integrated out, so there is
+nothing to decouple from.</p>
+<h3 id="5-the-two-silences">5. The two silences</h3>
+<p>In the display $\Lambda$ is a parameter of the underlying theory and not of the effective one. In the layer
+$\Lambda$ is in no row either, and there is no underlying theory. The two silences are the same silence, and only
+one of them is a limit.</p>
+<h3 id="6-the-structural-statement">6. The structural statement</h3>
+<p>The layer has four coordinates — $\hbar$, $v/c$, $\varepsilon$, $1/N$ — and one premise. The premise is the corner
+the other categories take as a limit, and a premise prints no number.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the layer is an effective theory; it claims the corner became the definition.</li>
+<li>It does not claim $\Lambda$ is measured; it is in nothing.</li>
+<li>It does not claim decoupling is wrong; it has nothing to apply to.</li>
+<li>It does not claim the layer is incomplete; it is exact by definition.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The effective-theory corner is a limit of $p/\Lambda$ with a cut assumed.</li>
+<li>The free layer has no running, no tower and no heavy state, so the ratio does not exist.</li>
+<li>What remains is the decision to keep $d\le4$, which is one of the layer's axioms.</li>
+<li>The corner is therefore taken at the definition, not as a limit.</li>
+<li>So the display's only valueless corner is this category's origin.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>With no running and no tower, $p/\Lambda$ is not a number the layer can form, so the effective-theory corner survives only as the definition that produced the layer.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the standard effective-theory structure, the axioms section, the origin section, the neighbouring-corners comparison, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the requirements; the missing ratio; the decision; the decoupling number; the two silences; the premise statement.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the layer colour is a multiplicity of three on each quark field and multiplies no vertex. is content; is a case of the content. That is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything"><strong>The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> In the layer colour is a multiplicity of three on each quark field and multiplies no vertex. $N_c=3$ is content; $N_c\to\infty$ is a case of the content. That is the sharpest form of the refusal: with no vertex, nothing depends on $N$ except the degeneracy of print.</p>
+<p>$$
+\boxed{\;\mathcal O_{\mathrm{singlet}}=N_c\,\mathcal O_1\ \text{at every}\ N_c;
+\qquad N_c\to\infty\ \text{changes the multiplier and no physics}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-multiplier-is-the-whole-math4-dependence">1. The multiplier is the whole $N$-dependence</h3>
+<p>$$
+\mathcal O_{\mathrm{singlet}}=N_c\mathcal O_1=3\mathcal O_1,
+\qquad
+S_{\mathrm{colour}}=\ln N_c .
+$$</p>
+<p>Every extensive quantity is proportional to $N_c$; every intensive one is $N_c$-independent. The only non-proportional
+dependence is the entropy's logarithm.</p>
+<h3 id="2-a-limit-needs-a-coupling-to-scale">2. A limit needs a coupling to scale</h3>
+<p>In the strong sector $N_c\to\infty$ requires $g^{2}N_c$ fixed, so the coupling shrinks and the planar series
+organises. Here the coupling is zero and stays zero. The sequence $N_c=1,2,3,\dots$ has no parameter to vary except
+the print count.</p>
+<h3 id="3-the-cases">3. The cases</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$N_c$</th>
+<th>copies per quark</th>
+<th>$1/N_c$</th>
+<th>$S_{\mathrm{colour}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$1$</td>
+<td>$1$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$2$</td>
+<td>$0.5$</td>
+<td>$0.693$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$3$</td>
+<td>$0.333$</td>
+<td>$1.099$</td>
+</tr>
+<tr>
+<td>$\infty$</td>
+<td>$\infty$</td>
+<td>$0$</td>
+<td>$\infty$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every row is the same theory with a different print run.</p>
+<h3 id="4-the-roster-count">4. The roster count</h3>
+<p>Six quark fields, three colours each, eighteen one-colour fields. The eighteen are independent copies with the same
+mass and the same Dirac row, and they do not interact.</p>
+<h3 id="5-the-fluid-statement">5. The fluid statement</h3>
+<p>The singlet fluid is $N_c$ copies of the one-colour fluid: its density, pressure and every thermodynamic potential
+are multiplied by three. The moments still close at the second by the Gaussian identity, with no $1/N$ correction to
+the closure.</p>
+<h3 id="6-the-refusal-in-one-line">6. The refusal in one line</h3>
+<p>A limit needs a continuously varying quantity and theories that differ in more than a label. The free layer has a
+label. The "many-colour limit" is a printing press.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim colour is unphysical; it is a multiplicity and a degeneracy.</li>
+<li>It does not claim the strong sector's limit is a case; there it is a limit with a scaled coupling.</li>
+<li>It does not claim the entropy is a correction; it is the count.</li>
+<li>It does not claim $N_c$ can be varied in the layer; only the family of cases can be written.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Colour multiplies each quark field by three and multiplies no vertex.</li>
+<li>Every singlet correlator is three times the one-colour correlator, exactly.</li>
+<li>The only other $N$-dependence is the entropy, $\ln N_c$.</li>
+<li>A limit would need a coupling to scale, and the coupling is zero.</li>
+<li>So $N_c\to\infty$ is a case of the content, not a limit of a theory.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>With colour a multiplicity of three and no vertex to carry it, the many-colour limit is a family of cases differing only in their print count, not a limit of anything.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the particular cases in full, the informational development, the origin section, the fluid derivation, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the multiplier; the limit's requirement; the case table; the roster count; the fluid statement; the refusal.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

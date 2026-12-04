@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why There Is No Thomas Half: A Composite Corner Needs an Acceleration — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The of the composite corner is the non-commutativity of a boost with an acceleration. With no force there is no acceleration, the two limits…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration"><strong>Why There Is No Thomas Half: A Composite Corner Needs an Acceleration</strong></h1>
+<p>----&gt; <a href="../articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The $\tfrac12$ of the composite corner is the non-commutativity of a boost with an acceleration. With no force there is no acceleration, the two limits commute exactly, and the composite is the intersection of two corners rather than a third object.</p>
+<p>$$
+\boxed{\;[K_i,K_j]=-i\epsilon_{ijk}J_k\ \Longrightarrow\ \Omega_{\mathrm{Thomas}}
+=\frac{1}{2c^{2}}\mathbf a\times\mathbf v=0\ \text{when}\ \mathbf a=0.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-boosts-close-onto-a-rotation">1. Two boosts close onto a rotation</h3>
+<p>$$
+[K_i,K_j]=-i\epsilon_{ijk}J_k .
+$$</p>
+<p>The Baker–Campbell–Hausdorff second-order term is a rotation, and its coefficient is $\tfrac12$ — the number the
+composite corner prints. Thomas precession is that rotation's rate,
+$\Omega=\tfrac12\mathbf a\times\mathbf v/c^{2}$.</p>
+<h3 id="2-no-acceleration-no-rotation">2. No acceleration, no rotation</h3>
+<p>The free trajectory has $\mathrm dp/\mathrm d\tau=eF^{\mu\nu}u_\nu=0$, so $\mathbf a=0$ and the cross product
+vanishes. The two boosts the carrier would undergo are collinear and commute exactly.</p>
+<h3 id="3-the-small-rapidity-formula">3. The small-rapidity formula</h3>
+<p>$$
+\Omega\approx\tfrac12\theta_1\theta_2\sin\phi,
+$$</p>
+<p>zero when either rapidity is zero. A straight trajectory samples one frame at every instant, so one of the two
+rapidities is always zero.</p>
+<h3 id="4-the-limits-commute">4. The limits commute</h3>
+<p>The composite corner exists because $v/c\to0$ and the second limit do not commute. Here the second limit acts on a
+trajectory that never changes frame, so it commutes exactly. The composite degenerates to an intersection.</p>
+<h3 id="5-the-count">5. The count</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>corners</th>
+<th>coordinates</th>
+<th>excess</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard Model</td>
+<td>$7$</td>
+<td>$6$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>electrodynamics</td>
+<td>$5$</td>
+<td>$4$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>strong sector</td>
+<td>$6$</td>
+<td>$5$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>this layer</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Every coordinate-based category has one more corner than coordinates, and the extra one is the Thomas-type
+composite. This layer has none, because it has nothing to accelerate.</p>
+<h3 id="6-the-structural-reason">6. The structural reason</h3>
+<p>The density has no row that couples a carrier to a background, so the equation of motion is the free one and the
+acceleration is zero by the equation, not by a cancellation. Of the fifty-three vertices the ray deleted, every one
+was a candidate for producing an acceleration.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim Thomas precession is wrong; it claims it needs an acceleration.</li>
+<li>It does not claim the composite is small here; it claims it is degenerate.</li>
+<li>It does not claim the layer has fewer corners by accident; the deficit is arithmetic.</li>
+<li>It does not claim the $\tfrac12$ is absent from the algebra; it is present and multiplies zero.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Thomas precession is the rotation that a sequence of non-collinear boosts composes to.</li>
+<li>Its rate is $\tfrac12\mathbf a\times\mathbf v/c^{2}$, so it needs an acceleration.</li>
+<li>The free trajectory has no acceleration, so the rotation is zero.</li>
+<li>The two limits of any composite therefore commute, and the composite is an intersection.</li>
+<li>The layer counts four corners on four coordinates, with no excess.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>With no force there is no acceleration, the Thomas rotation $\tfrac12\mathbf a\times\mathbf v/c^{2}$ vanishes, the two limits of any composite commute, and the layer has four corners on four coordinates with no composite.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the guidance-equation development, the closed-form Wigner angle, the density-level argument, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the commutator; the vanishing rate; the small-rapidity formula; the commuting limits; the count table; the structural reason.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wick&#x27;s Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram — Biquaternion Universe</title>
+  <meta name="description" content="The question. In a gauge theory the colour-singlet four-point function factorises only at leading order in, and the factorisation is the first sign of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wicks-theorem-is-the-master-field-factorisation-at-large-math0-without-a-diagram"><strong>Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> In a gauge theory the colour-singlet four-point function factorises only at leading order in
+$1/N$, and the factorisation is the first sign of the master field. The free layer has no diagrams at all. Is the
+factorisation still there, is it exact, and what plays the role of the master field?</p>
+<p><strong>The claim.</strong> For a Gaussian measure the colour-singlet four-point function factorises at <strong>finite</strong> $N_c$, not
+merely at leading order: factorisation is Wick's theorem applied to $N_c$ independent copies, not a resummation of
+planar diagrams. The $1/N$ series of a singlet correlator terminates at its first term and $F=N_cF_1$ exactly. What
+QCD reaches only asymptotically is an identity here.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\langle\phi_1\phi_2\phi_3\phi_4\rangle
+=\langle\phi_1\phi_2\rangle\langle\phi_3\phi_4\rangle
++\langle\phi_1\phi_3\rangle\langle\phi_2\phi_4\rangle
++\langle\phi_1\phi_4\rangle\langle\phi_2\phi_3\rangle
+\quad\text{exactly, at every}\ N_c.\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is $1/N\to0$; the coordinate is the inverse colour number. (2) The term it
+exploits is the Gaussian two-point function, which is the whole content of the measure; the term it deletes is every
+connected four-point piece, which is zero for a Gaussian. (3) The number it prints is $3$: three pairings, and no
+more. (4) What it refuses is a $1/N$ series: there is nothing between the first term and the answer.</p>
+<p><strong>Standing.</strong> The measure is the free one, Gaussian with covariance $G(x-y)$; the colour index runs over
+$N_c=3$; the operators are colour singlets. The free energy's one-colour value is $F_1$; the total is $N_cF_1$. The
+comparison is the strong sector's $1/N^{2}=0.111$ correction to a planar correlator.</p>
+<h2 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h2>
+<p>The "element" is the two-point function and the "fluid" is the factorised correlator; the step between them is a
+theorem, not a resummation.</p>
+<p><strong>The measure.</strong> The free layer's generating functional is Gaussian,</p>
+<p>$$
+Z[J]=\exp\left(\tfrac12 J\,G\,J\right),
+$$</p>
+<p>and every correlator is a derivative of $Z$. For a Gaussian, all connected correlators above the second vanish
+identically. That is the whole of Wick's theorem.</p>
+<p><strong>The four-point function.</strong> Differentiating four times gives the three pairings. Each pairing is a product of two
+propagators, and the colour indices contract inside each factor. No colour trace connects the two factors, because a
+Gaussian measure has no quartic term to connect them.</p>
+<p><strong>The singlet.</strong> For a colour-singlet operator $\mathcal O=\bar q\Gamma q$ the correlator is a sum of products of
+colour-traced propagators, and each trace is one factor. The $1/N$ counting would come from diagrams with a colour
+loop joining the factors; such a diagram needs a vertex, and there is none.</p>
+<p><strong>The fluid limit.</strong> The moments of the distribution are the pairings, so the fluid's correlation functions are the
+products. The collisionless Boltzmann hierarchy closes at the second moment for exactly this reason: a Gaussian's
+higher cumulants are zero.</p>
+<h2 id="the-informational-sector-composition-entanglement-and-entropy">The Informational Sector: Composition, Entanglement and Entropy</h2>
+<p>Factorisation has an informational reading, and the reading is where the free layer's identity is sharpest.</p>
+<p><strong>The colour entropy.</strong> A colour-singlet state restricted to colour is maximally mixed over $N_c$ values, so its
+entropy is</p>
+<p>$$
+S_{\mathrm{colour}}=\ln N_c=\ln3=1.0986 .
+$$</p>
+<p>The number is exact at finite $N_c$ and grows with $N_c$; it is a content count, not a $1/N$ correction.</p>
+<p><strong>Why factorisation and entropy agree.</strong> A product state has additive entropies, and the pairings are products. The
+singlet's colour entropy is additive across the two factors for the same reason the correlator factorises: the
+measure has no coupling between them.</p>
+<p><strong>What the strong sector adds.</strong> A non-planar diagram would correlate the factors, and its weight is
+$1/N^{2}=0.111$. The informational correction is therefore $0.111$ times an $O(1)$ coefficient. Here the coefficient
+is zero and the correction is absent, not small.</p>
+<p><strong>The edge.</strong> The informational article
+(<a href="../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html">the-informational-sector-composition-entanglement-and-entropy</a>)
+counts the content; this one says why the count is exact. The two together are the mean-field corner's whole
+informational content.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p>The field equation is the inverse of the two-point function, and the inverse is where the factorisation is visible.</p>
+<p><strong>With a source.</strong> Varying the action with a source gives</p>
+<p>$$
+G^{-1}\phi=J,\qquad \phi=G\,J ,
+$$</p>
+<p>so the field is a linear functional of the source and the measure is Gaussian by construction. The two-point
+function is $G$ itself, and every higher correlator is a product of $G$'s.</p>
+<p><strong>The colour structure.</strong> $G$ is proportional to $\delta_{ij}$ in colour, so its inverse is block-diagonal with three
+identical blocks. A singlet source couples to the trace, and the trace of a block-diagonal inverse is the sum of the
+blocks' inverses: the singlet's two-point function is three times the one-colour one.</p>
+<p><strong>The mode structure.</strong> In momentum space the inverse is $p^{2}-m^{2}$ for the scalar and $\gamma_\mu p_\mu-m$ for
+each Dirac row. The inverse is diagonal in mode number, so factorisation is the statement that distinct modes do not
+mix. The operator that would mix them is a vertex.</p>
+<p><strong>What the corner refuses.</strong> A non-linear term would make $G^{-1}$ depend on $\phi$, and the inverse would no longer
+be block-diagonal. Factorisation would then hold only at leading order in $1/N$ — the strong sector's situation. The
+free layer's field equation is linear, and linearity is the whole difference.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p>The particular cases are the values of $N_c$, and each one tests the identity.</p>
+<p><strong>$N_c=1$.</strong> A single colour: the singlet is the field itself, factorisation is Wick's theorem with one copy, and
+$F=F_1$ trivially.</p>
+<p><strong>$N_c=3$.</strong> Three copies: factorisation still exact, $F=3F_1$, colour entropy $\ln3=1.0986$. The number $0.333$
+appears as $1/N_c$ and not as a correction's size.</p>
+<p><strong>$N_c\to\infty$.</strong> The identity is $N_c$-independent, so the limit changes nothing except the entropy, which grows
+as $\ln N_c$. This is the sharpest contrast with the strong sector, where the limit is what makes the leading term
+leading.</p>
+<p><strong>The comparison with the master field.</strong> In QCD the master field is the $N\to\infty$ saddle of the colour-singlet
+theory, and it is a single configuration that reproduces all singlet correlators. Here the master field is the
+Gaussian's mean and covariance — one configuration, exactly, at every $N$. The phrase "master field" is usually
+reserved for the limit; in this layer the object is available at finite $N$, which is the article's point.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p>The corner's origin is the quadratic density, and the quadraticity is what makes the identity available.</p>
+<p><strong>The quadratic form.</strong> The free density is quadratic in every field, so the measure is Gaussian and its logarithm is
+a quadratic form. The two-point function is the inverse of that form, and everything else is determined by it.</p>
+<p><strong>Why there is no connected four-point piece.</strong> A connected four-point function is the fourth cumulant, and a
+Gaussian's cumulants above the second vanish. The vanishing is not an approximation of large $N$; it is the
+definition of the measure.</p>
+<p><strong>What the corner adds.</strong> Nothing to the identity. The corner's role is to supply the <em>name</em>: the factorisation is
+called "large-$N$ factorisation" in the strong sector, and the free layer shows that the name is about the measure
+and not about the limit.</p>
+<p><strong>The consequence for the plan.</strong> This is the article where the corner's coordinate does the least work: the
+identity holds at every $N$, and the corner only labels it. That is a different relation between corner and result
+from every other article in the series, and it is the reason this one belongs to the "from the element to the fluid
+equations" slot.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The pairings. Four points have three pairings, and Wick's theorem gives exactly three terms.</li>
+<li>The connected part. The fourth cumulant of a Gaussian is zero, so the connected four-point function vanishes
+   identically.</li>
+<li>The free energy. $F=N_cF_1$ with $F_1=\tfrac12\mathrm{Tr}\ln G^{-1}$; at $N_c=3$, $F=3F_1$.</li>
+<li>The strong sector's correction. A non-planar diagram weighs $1/N^{2}=0.111$ relative to the planar one; here the
+   coefficient is $0$.</li>
+<li>The colour entropy. $\ln3=1.0986$, exact at $N_c=3$ and growing as $\ln N_c$.</li>
+<li>The limit. $N_c\to\infty$ changes only the entropy; the correlator identity is $N_c$-independent.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>For a Gaussian measure the colour-singlet four-point function factorises exactly, at every $N_c$. The factorisation
+is Wick's theorem applied to independent copies, not a resummation of planar diagrams.</p>
+<p>The $1/N$ series of a singlet correlator therefore terminates at its first term, and the free energy is $N_c$ times
+its one-colour value. The colour entropy is $\ln N_c$, exact.</p>
+<p>What the strong sector reaches only asymptotically, this layer has as an identity. That is the mean-field corner's
+content: the master field is not a limit, it is the measure.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N_c$</td>
+<td>the number of colours, $3$</td>
+</tr>
+<tr>
+<td>$G$</td>
+<td>the Gaussian covariance, the two-point function</td>
+</tr>
+<tr>
+<td>$F,F_1$</td>
+<td>the free energy and its one-colour value</td>
+</tr>
+<tr>
+<td>$S_{\mathrm{colour}}$</td>
+<td>$\ln N_c$, the colour entropy</td>
+</tr>
+<tr>
+<td>$\mathcal O$</td>
+<td>a colour-singlet operator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html">The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$</a>. The constraint this article's identity makes unnecessary.</li>
+<li><a href="../articles_physics/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams.html">What the Counting Counts: When There Is Nothing to Count</a>. The variable in the informational slot.</li>
+<li><a href="../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html">The Informational Sector: Composition, Entanglement and Entropy</a>. The content count that factorisation makes additive.</li>
+<li><a href="../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html">The Free Effective Theory: The Leading Term and the Interaction-Sized Error</a>. The other place where a series terminates.</li>
+<li><a href="../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html">The Planar Limit and the Two Small Parameters at $N=3$</a>. The expansion this identity replaces.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

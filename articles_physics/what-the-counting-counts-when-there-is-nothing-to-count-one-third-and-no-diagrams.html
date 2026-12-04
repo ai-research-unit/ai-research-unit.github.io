@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Counting Counts When There Is Nothing to Count: One Third and No Diagrams — Biquaternion Universe</title>
+  <meta name="description" content="The question. The informational slot asks what a corner&#x27;s coordinate measures. For the mean-field corner the coordinate is, and in the strong sector it…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams"><strong>What the Counting Counts When There Is Nothing to Count: One Third and No Diagrams</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The informational slot asks what a corner's coordinate measures. For the mean-field corner the
+coordinate is $1/N=0.333$, and in the strong sector it measures the size of the first non-planar correction. In the
+free layer there is no non-planar diagram. What does the number measure then?</p>
+<p><strong>The claim.</strong> $1/N=0.333$ at $N=3$, and no diagram is non-planar because there are no diagrams. The corner's
+distance is a number about content and not about a truncation, so it fails the requirement that a corner's
+discarded piece be a term or a correction — and it fails for the opposite reason from the strong sector's, where the
+series is deleted rather than never having existed.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\frac1N=\frac13=0.333\ \text{(content)};\qquad
+\frac{1}{N^{2}}=0.111\ \text{(QCD's first correction, absent here)};\qquad
+\text{the corner's deletion is}\ \mathcal Q,\ \text{not a}\ 1/N\ \text{term}.\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is $1/N\to0$; the coordinate is the inverse colour number. (2) The term it
+deletes is the quantum potential $\mathcal Q=(\hbar^{2}/2m)\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ — and $\mathcal Q$
+carries no $N$. (3) The number it prints is $0.333$, which is a ratio of integers. (4) What it refuses is a
+truncation: the discarded piece is not a term of a series in the corner's own coordinate.</p>
+<p><strong>Standing.</strong> Colour is a multiplicity of three on each quark field; six quark fields give eighteen colour copies;
+the carrier roster is twenty-five. The colour entropy is $\ln3=1.0986$. The strong sector's first non-planar
+correction is $1/N^{2}=0.111$.</p>
+<h2 id="the-informational-sector-composition-entanglement-and-entropy">The Informational Sector: Composition, Entanglement and Entropy</h2>
+<p>The informational reading of the corner is a reading of a number, and the number has no series behind it.</p>
+<p><strong>The count.</strong> $1/N=0.333$ is the reciprocal of the number of colours. It is a ratio of two integers, $1$ and $3$,
+and it is exact.</p>
+<p><strong>The entropy.</strong> The colour part of a singlet state's entropy is $\ln N_c=\ln3=1.0986$ nats. It is exact too, and
+it is additive across factors because the measure factorises (<a href="../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html">the Wick
+article</a>).</p>
+<p><strong>The composition.</strong> Six quark fields, each in three colours, give eighteen one-colour copies. The counting of
+content is multiplication: $6\times3=18$. No vertex multiplies a further factor, because there is no vertex.</p>
+<p><strong>What the corner's coordinate measures.</strong> Nothing that the corner deletes. The deletion is $\mathcal Q$, and
+$\mathcal Q$ is proportional to $\hbar^{2}$ and to $1/m$ and to nothing colour-related. So the coordinate and the
+deleted term are indexed by different quantities: the corner is labelled $1/N$ and its only deletion is labelled
+$\hbar^{2}$.</p>
+<p><strong>The sharp formulation.</strong> A corner is a limit of a coordinate plus a deletion organised by that coordinate. Here
+both halves are present and they do not fit: the coordinate is content, and the deletion is the quantum potential.
+That mismatch is the article's subject, and it is why the informational slot is the right home for it.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p>The particular values of $N$ show the counting at work, and each one is a content statement.</p>
+<p><strong>$N=3$.</strong> $1/N=0.333$, entropy $1.0986$, eighteen colour copies. The numbers are exact and none of them is a
+correction.</p>
+<p><strong>$N=1$.</strong> $1/N=1$: the coordinate is at its maximum. A single-colour theory has no colour entropy, $\ln1=0$, and
+the "mean-field corner" is not approached at all. The leptons are the layer's demonstration that $N$ is content.</p>
+<p><strong>$N\to\infty$.</strong> $1/N\to0$ and the entropy grows as $\ln N$. The limit changes the entropy without bound and
+changes no correlator. That is the opposite of the strong sector, where the limit is what makes the leading term
+leading.</p>
+<p><strong>The comparison with the display.</strong> In the display $N_c=3$ is content as well, but the display has vertices, so
+$1/N$ is also a truncation parameter. The free layer keeps the content and loses the truncation, and the article's
+verdict is that the corner's <em>distance</em> survives while its <em>meaning</em> does not.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p>The coordinate's origin is the colour multiplicity, and the multiplicity's origin is the roster.</p>
+<p><strong>The multiplicity.</strong> Each quark field carries a colour index, and the index runs over three values. The index
+multiplies the number of copies and no vertex, because the vertex is what the ray deleted.</p>
+<p><strong>The counting of the roster.</strong> Twenty-five carriers; six of them are quark fields; eighteen colour copies. The
+other nineteen carriers have no colour index, so their $1/N$ is $1$ trivially. The table:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>group</th>
+<th>carriers</th>
+<th>colour copies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>quarks</td>
+<td>$6$</td>
+<td>$18$</td>
+</tr>
+<tr>
+<td>leptons</td>
+<td>$6$</td>
+<td>$6$</td>
+</tr>
+<tr>
+<td>vectors</td>
+<td>$12$</td>
+<td>$12$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$25$</td>
+<td>$37$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The total is $37$ and not $25$: colour multiplies the print.</p>
+<p><strong>What the origin is not.</strong> It is not a gauge group acting. The index is a label on the field, and no row of the
+density contains a structure constant. That is why the corner's coordinate is content: there is no group to make it
+a coupling.</p>
+<h2 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h2>
+<p>The fluid equations count degrees of freedom, and the counting is where the corner's content reading pays off.</p>
+<p><strong>The element.</strong> A quark field's two-point function is a $3\times3$ matrix in colour, proportional to the identity.
+Its trace is $3G$, and the trace is what a singlet operator sees.</p>
+<p><strong>The fluid.</strong> The colour-singlet fluid's density is the trace of the colour-density matrix, so the factor $3$ enters
+every singlet observable as a multiplier. The singlet fluid is three copies of the one-colour fluid, superimposed.</p>
+<p><strong>The hierarchy.</strong> The moments close at the second because the measure is Gaussian, and each moment carries the
+factor $3$ from the trace. The closure is <a href="../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html">the Wick
+article</a>'s
+identity, read as a fluid statement.</p>
+<p><strong>What the corner contributes.</strong> The name and the number. The fluid equations are the same at every $N$; only the
+multiplier changes. That is the content reading of the corner, and it is the article's answer to the slot's
+question: the counting counts copies.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p>The field equation of the layer is one equation written three times, and the writing is the counting.</p>
+<p><strong>The equation.</strong> For each colour $i=1,2,3$ the Dirac row reads $(i\gamma_\mu\partial_\mu-m_f)\psi_{f,i}=0$, with
+the same mass and the same row. The equation has an index and no colour matrix: the three copies do not mix.</p>
+<p><strong>The solution space.</strong> A solution is a triple $(\psi_1,\psi_2,\psi_3)$. The singlet bilinear is
+$\bar\psi_i\Gamma\psi_i$ summed over $i$, so a singlet observable is a sum of three one-colour observables. The
+solution space's dimension is three times the one-colour dimension, and the observable's value is three times the
+one-colour value.</p>
+<p><strong>The modes.</strong> Each copy has the same mode expansion and the same equations for the coefficients. The singlet's
+number operator is the sum of the three copies' number operators, and its spectrum is one copy's spectrum with each
+level's degeneracy multiplied by three.</p>
+<p><strong>What the corner refuses.</strong> A solution that mixes colours. Such a solution would need an equation with a colour
+matrix in it, and a colour matrix in the equation comes from a vertex in the density. There is none, so the
+equation's colour structure is the identity's.</p>
+<p><strong>The number.</strong> Three copies, one equation, no mixing: the content reading of the corner in its most literal form.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The coordinate. $1/3=0.333$.</li>
+<li>The strong sector's correction. $1/N^{2}=1/9=0.111$, absent here.</li>
+<li>The entropy. $\ln3=1.0986$ nats.</li>
+<li>The colour copies. $6$ quark fields $\times3=18$; the roster's total is $6+6+12+1+18=37$ print lines.</li>
+<li>The deleted term. $\mathcal Q=(\hbar^{2}/2m)\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ has coefficient $\hbar^{2}/2m$ and
+   no factor of $N$.</li>
+<li>The mismatch. The coordinate is $1/N$ and the deletion is $\hbar^{2}$: different quantities, so the corner's
+   distance does not measure its deletion.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The mean-field coordinate is $1/N=0.333$, a ratio of integers and a fact about content. The corner's only deletion
+is the quantum potential, which carries $\hbar^{2}$ and no colour factor.</p>
+<p>The coordinate and the deletion are therefore indexed by different quantities. The corner survives as a name and a
+number, and its distance no longer measures what it deletes.</p>
+<p>That is the failure the informational slot records: a corner whose discarded piece is neither a term nor a
+correction <em>in its own coordinate</em> — for the opposite reason from the strong sector's, where the series exists and
+is deleted rather than never having existed.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>the number of colours, $3$</td>
+</tr>
+<tr>
+<td>$1/N$</td>
+<td>the corner's coordinate, $0.333$</td>
+</tr>
+<tr>
+<td>$\mathcal Q$</td>
+<td>the quantum potential, the corner's only deletion</td>
+</tr>
+<tr>
+<td>$S_{\mathrm{colour}}$</td>
+<td>$\ln N$ nats</td>
+</tr>
+<tr>
+<td>$37$</td>
+<td>the number of colour-resolved carrier lines</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html">Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram</a>. The identity behind the additive entropy.</li>
+<li><a href="../articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html">The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$</a>. The vacuous constraint.</li>
+<li><a href="../articles_physics/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything.html">The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything</a>. The same number read as content.</li>
+<li><a href="../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html">The Informational Sector: Composition, Entanglement and Entropy</a>. The general counting.</li>
+<li><a href="../articles_physics/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut.html">The Informational Sector in the Force-Free Layer: One Carrier, No Charge and the Cut</a>. The layer's informational content.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

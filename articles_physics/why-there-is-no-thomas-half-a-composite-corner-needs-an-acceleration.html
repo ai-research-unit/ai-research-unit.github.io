@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Why There Is No Thomas Half: A Composite Corner Needs an Acceleration — Biquaternion Universe</title>
+  <meta name="description" content="The question. The non-relativistic corner is usually taken together with another corner — a slow boost and a small rotation, a slow boost and a weak field…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration"><strong>Why There Is No Thomas Half: A Composite Corner Needs an Acceleration</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The non-relativistic corner is usually taken together with another corner — a slow boost and a
+small rotation, a slow boost and a weak field — and the composite prints a $\tfrac12$ that neither corner alone
+contains. The $\tfrac12$ is Thomas precession. Does the free layer have it?</p>
+<p><strong>The claim.</strong> The $\tfrac12$ of the composite corner is the non-commutativity of a boost with an acceleration. With
+no force there is no acceleration, the two limits commute exactly, and the composite is the intersection of two
+corners rather than a third object.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;[K_i,K_j]=-i\epsilon_{ijk}J_k\ \Longrightarrow\ \Omega_{\mathrm{Thomas}}
+=\frac{1}{2c^{2}}\mathbf a\times\mathbf v;\qquad
+\mathbf a=0\ \Longrightarrow\ \Omega_{\mathrm{Thomas}}=0.\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is $v/c\to0$; the coordinate is the carrier's speed, and the composite would need
+a second coordinate to interleave with it. (2) The term it exploits is the boost generator's commutator; the term it
+deletes is the Thomas term $\tfrac12\mathbf a\times\mathbf v/c^{2}$ of the spin's transport. (3) The number it
+prints is $0$: the Thomas coefficient $\tfrac12$ multiplies an acceleration that is zero. (4) What it refuses is a
+composite corner: with no acceleration there is no ordering to fix, and the two limits commute.</p>
+<p><strong>Standing.</strong> The trajectory is the force-free one of <a href="../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html">the guidance
+article</a>; the spin's
+transport is <a href="../articles_physics/the-spin-that-does-not-precess-bmt-with-no-field.html">the BMT article</a>'s
+equation; the composite corners of the display are counted at the end. The boost generators are $K_i$, the rotation
+generators $J_k$.</p>
+<h2 id="the-force-on-a-trajectory-from-the-guidance-equation">The Force on a Trajectory from the Guidance Equation</h2>
+<p>The trajectory is where the acceleration would live, and the guidance equation gives none.</p>
+<p><strong>The equation.</strong> The Lorentz force is $\mathrm dp^{\mu}/\mathrm d\tau=eF^{\mu\nu}u_\nu$. With $F=0$ the right-hand
+side is zero, so $p^{\mu}$ is constant and the four-acceleration $a^{\mu}=\mathrm du^{\mu}/\mathrm d\tau$ vanishes
+identically.</p>
+<p><strong>What a non-zero acceleration does.</strong> A carrier with $a\neq0$ is, at each instant, in a different inertial frame.
+The frames are related by boosts, and the boosts do not commute: the composition of two non-collinear boosts is a
+boost plus a rotation (the Wigner rotation). The Thomas precession is that rotation's rate.</p>
+<p><strong>The commutator.</strong> The Lorentz algebra has</p>
+<p>$$
+[K_i,K_j]=-i\epsilon_{ijk}J_k ,
+$$</p>
+<p>so two boosts close onto a rotation. The Baker–Campbell–Hausdorff expansion's second-order term is the rotation, and
+its coefficient is $\tfrac12$ — the number the composite corner prints.</p>
+<p><strong>The rate.</strong> For a trajectory with acceleration $\mathbf a$ and velocity $\mathbf v$ the rotation's angular velocity
+is</p>
+<p>$$
+\boldsymbol\Omega_{\mathrm{Thomas}}=\frac{1}{2c^{2}}\,\mathbf a\times\mathbf v ,
+$$</p>
+<p>and the factor $\tfrac12$ is the BCH coefficient. It is a purely kinematic effect: no field appears in the formula
+beyond the one that produces $\mathbf a$.</p>
+<p><strong>The free case.</strong> With $\mathbf a=0$ the cross product is zero and the rotation is zero. The two boosts along a
+straight line are collinear and commute exactly; the Wigner rotation angle between them is zero.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The solutions show the commutator vanishing in the only way it can: by having nothing to commute.</p>
+<p><strong>Collinear boosts.</strong> Two boosts along the same direction compose by adding rapidities,</p>
+<p>$$
+\tanh(\theta_1+\theta_2)=\frac{\tanh\theta_1+\tanh\theta_2}{1+\tanh\theta_1\tanh\theta_2},
+$$</p>
+<p>and the composition is symmetric in the two. The order does not matter, and there is no rotation.</p>
+<p><strong>Non-collinear boosts.</strong> Two boosts of rapidities $\theta_1,\theta_2$ at an angle $\phi$ compose to a boost plus a
+rotation of angle $\Omega$ with</p>
+<p>$$
+\cos\Omega=1-\frac{\sin^{2}\phi\,\sinh^{2}\theta_1\sinh^{2}\theta_2}
+{(1+\cosh\theta_1\cosh\theta_2)^{2}} .
+$$</p>
+<p>For small rapidities $\Omega\approx\tfrac12\theta_1\theta_2\sin\phi$. The formula is the composite corner's $\tfrac12$
+in closed form.</p>
+<p><strong>The free trajectory.</strong> Its rapidity is constant, so one of $\theta_1,\theta_2$ is zero at every step and $\Omega$
+is zero. The trajectory samples one frame, not a sequence of frames.</p>
+<p><strong>The order of limits.</strong> The composite corner is the statement that $v/c\to0$ and the second limit do not commute.
+Here the second limit — whatever it is — acts on a trajectory with no acceleration, so it commutes with the first
+exactly. The composite degenerates to the intersection.</p>
+<h2 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h2>
+<p>The density is where the acceleration's absence is decided, and it is decided by the absence of a force term.</p>
+<p><strong>The rows.</strong> The free density has no row that couples a carrier to a background: no $e\bar\psi\gamma_\mu\psi A_\mu$,
+no Yukawa, no quartic. The Euler–Lagrange equation for a carrier is therefore the free equation, and its solution is
+a straight line.</p>
+<p><strong>The acceleration.</strong> A straight line has $\mathbf a=0$ in every inertial frame. The Thomas term needs $\mathbf a$,
+so it is zero by the equation of motion and not by a cancellation.</p>
+<p><strong>The spin's equation.</strong> The BMT equation's $g/2-1$ structure multiplies the acceleration through the term
+$u^{\mu}S^{\nu\lambda}F_{\nu\lambda}$, and both factors vanish. The Thomas structure is the one that survives when
+the magnetic term is subtracted, and here there is nothing to subtract from.</p>
+<p><strong>What the density would need.</strong> A force term — any term that makes the trajectory curve. The ray deleted all
+fifty-three vertices, and every one of them was a candidate. That is why the absence is structural and not
+numerical: there is no term left that could produce the acceleration.</p>
+<h2 id="neighbouring-objects">Neighbouring Objects</h2>
+<p>The neighbouring objects are the composite corners of the other categories, and the count is the article's
+arithmetic.</p>
+<p><strong>The display.</strong> The Standard Model counts seven corners on six coordinates; the excess of one is a composite.
+Electrodynamics counts five on four; the excess is one. The strong sector counts six on five; the excess is one.
+Every coordinate-based category has one more corner than coordinates, and the extra one is the Thomas-type
+composite.</p>
+<p><strong>This layer.</strong> Four corners on four coordinates. The excess is zero. The price of the arithmetic is that the layer
+cannot exhibit the order-dependence every coordinate-based category uses to justify its extra corner.</p>
+<p><strong>The reason.</strong> The order-dependence needs two limits that do not commute, and non-commuting limits need a
+trajectory that changes frame. A straight trajectory does not. So the composite is not "small" here; it is
+degenerate, and a degenerate composite is an intersection.</p>
+<p><strong>The bookkeeping.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>corners</th>
+<th>coordinates</th>
+<th>excess</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard Model</td>
+<td>$7$</td>
+<td>$6$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>electrodynamics</td>
+<td>$5$</td>
+<td>$4$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>strong sector</td>
+<td>$6$</td>
+<td>$5$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>this layer</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row is the article's result, and it is a counting result rather than an approximation.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The commutator. $[K_i,K_j]=-i\epsilon_{ijk}J_k$, so two non-collinear boosts close onto a rotation.</li>
+<li>The Thomas rate. $\Omega=\tfrac12\mathbf a\times\mathbf v/c^{2}=0$ when $\mathbf a=0$.</li>
+<li>The small-rapidity rotation. $\Omega\approx\tfrac12\theta_1\theta_2\sin\phi$, zero when either rapidity is zero.</li>
+<li>The collinear case. Two boosts along one direction commute exactly; the composition is symmetric.</li>
+<li>The counts. $7-6=1$, $5-4=1$, $6-5=1$, $4-4=0$.</li>
+<li>The coefficient. The $\tfrac12$ is the BCH second-order coefficient, and $\tfrac12\times0=0$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Thomas precession is the Wigner rotation of a sequence of non-collinear boosts, and its rate is
+$\tfrac12\mathbf a\times\mathbf v/c^{2}$. It needs an acceleration.</p>
+<p>The free trajectory has no acceleration, so the two limits of any composite commute exactly, and the composite
+degenerates to an intersection. The layer therefore counts four corners on four coordinates, with no excess.</p>
+<p>That is why the article's title says there is no Thomas half: not because the half is small, but because the
+acceleration it multiplies is absent.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$K_i$</td>
+<td>the boost generators</td>
+</tr>
+<tr>
+<td>$J_k$</td>
+<td>the rotation generators</td>
+</tr>
+<tr>
+<td>$\mathbf a$</td>
+<td>the acceleration, zero here</td>
+</tr>
+<tr>
+<td>$\mathbf v$</td>
+<td>the velocity</td>
+</tr>
+<tr>
+<td>$\Omega$</td>
+<td>the Wigner or Thomas rotation angle</td>
+</tr>
+<tr>
+<td>$\theta$</td>
+<td>rapidity</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/thomas-precession-as-a-biquaternion-rotor-effect.html">Thomas Precession as a Biquaternion Rotor Effect</a>. The same rotation in the biquaternion language.</li>
+<li><a href="../articles_physics/the-spin-that-does-not-precess-bmt-with-no-field.html">The Spin That Does Not Precess: BMT With No Field</a>. The transport equation whose Thomas structure vanishes.</li>
+<li><a href="../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html">The Force-Free Trajectory: The Guidance Equation With No Connection</a>. The straight line.</li>
+<li><a href="../articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html">Four Corners on Four Coordinates: The Only Category Without a Composite</a>. The count this article explains.</li>
+<li><a href="../articles_physics/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html">The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation in Biquaternionic Form</a>. The equation with the $\tfrac12$ in it.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

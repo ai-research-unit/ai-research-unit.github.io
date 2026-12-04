@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. The mean-field corner is taken at fixed: the coupling shrinks as the number of colours grows, so the product stays finite and planarity…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-constraint-that-cannot-be-imposed-math0-fixed-at-math1"><strong>The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The mean-field corner is taken at fixed $g^{2}N$: the coupling shrinks as the number of colours
+grows, so the product stays finite and planarity survives. In the free layer the coupling is zero. What happens to a
+constraint when the quantity it holds fixed is zero for every value of the variable it is supposed to control?</p>
+<p><strong>The claim.</strong> With every coupling zero the product $g^{2}N$ is zero for every $N$, so the constraint cannot be
+imposed and the limit degenerates into a limit of the content. The corner keeps its variable $1/N=0.333$ and loses
+the mechanism that once made it small.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;g^{2}N=\lambda\ \text{fixed};\qquad g=0\ \Longrightarrow\ \lambda=0\ \text{for every}\ N;
+\qquad \text{the constraint is vacuous}.\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is $1/N\to0$; the coordinate is the inverse colour number, and in the strong
+sector it is tied to the coupling by the planarity constraint. (2) The term it deletes is the quantum potential,
+$\tfrac{\hbar^{2}}{2m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ in the polar form of the free density, which vanishes
+in the mean field; the weight it would need in order to delete anything else, $g^{2}N$, is zero. (3) The number it
+prints is $0.333$ for $1/N$ at $N=3$, and $0$ for the coupling; the product is $0$. (4) What it refuses is a
+topological expansion: with no vertex there is nothing to draw at any order.</p>
+<p><strong>Standing.</strong> The layer's colour is a multiplicity of three on each quark field and multiplies no vertex. The strong
+sector's constraint is stated in <a href="../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html">the planar-limit
+article</a> and its counting in <a href="../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html">the
+$\alpha_s/\pi$ article</a>;
+this article is the free layer's version, and it is a statement about a degenerate constraint.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p>The mean-field corner is not a limit of a theory; it is a limit of a theory's <em>diagrammatic expansion</em>, and the
+expansion has to exist first.</p>
+<p><strong>The double-line notation.</strong> In a gauge theory with $N$ colours, a gluon line carries a pair of colour indices
+$(i,\bar j)$, and a diagram becomes a ribbon graph. The ribbon graph can be drawn on a surface of genus $h$; the
+weight of the diagram is</p>
+<p>$$
+N^{2-2h}\,(g^{2}N)^{V},
+$$</p>
+<p>where $V$ is the number of vertices, and the sum over diagrams organises into a topological expansion in $1/N$.</p>
+<p><strong>The constraint.</strong> Holding $g^{2}N=\lambda$ fixed while $N\to\infty$ keeps the vertex weight finite and suppresses
+every non-planar diagram by $N^{-2h}$. Planarity is therefore not an assumption; it is the leading term of a
+controlled expansion. That is the whole content of 't Hooft's observation.</p>
+<p><strong>The free layer.</strong> Set $g=0$. The product $g^{2}N$ is zero for every $N$, so there is no $\lambda$ to hold fixed,
+and the weight $N^{2-2h}\lambda^{V}$ is zero for every diagram with $V\ge1$. The only surviving diagram is the one
+with no vertex, which is the Gaussian determinant. The topological expansion has one term, and the constraint that
+was supposed to organise it has nothing to organise.</p>
+<p><strong>The degeneration.</strong> The limit $N\to\infty$ at $\lambda=0$ is the same theory for every $N$: a multiplicity that
+multiplies nothing. The limit is therefore a limit of the content — three colours to many — and not a limit of a
+coupling. That is the article's title in one sentence.</p>
+<p><strong>The one term it does delete.</strong> A corner with nothing to delete would not be a corner. The free density's polar form
+carries one term that the mean field removes,</p>
+<p>$$
+\mathcal Q=\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+$$</p>
+<p>the quantum potential. It vanishes when the field is classical in the large-$N$ sense, because the $N$ copies
+average and the fluctuation's Laplacian is suppressed. So the corner's deletion is real: it is $\mathcal Q$, and it
+is the only term the corner can be said to delete. Everything else the strong sector's corner deletes — the
+non-planar diagrams, the $1/N^{2}$ weights, the topological series — was never there.</p>
+<h2 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h2>
+<p>The fluid equations are where the $1/N$ expansion is usually read off, and here the reading is immediate.</p>
+<p><strong>The usual reading.</strong> In the strong sector the colour-singlet four-point function has a $1/N$ series, and each term
+is a class of diagrams. The leading term is planar; the next is non-planar; the series' convergence is asymptotic.</p>
+<p><strong>The free reading.</strong> The four-point function is a product of two two-point functions by Wick's theorem, and the
+product is exact at finite $N$. There is no series: the coefficient of $1/N^{2}$ is zero because there is no
+diagram at that order, and the coefficient of $1/N^{0}$ is the whole answer.</p>
+<p><strong>The fluid limit.</strong> The free layer's fluid equations are the moments of the collisionless Boltzmann equation; there
+is no collision term, because a collision is a vertex. The $1/N$ expansion of a fluid with no collisions is the
+expansion of a product, and a product has no expansion.</p>
+<p><strong>What the two readings share.</strong> The <em>variable</em>: $1/N$. The free layer computes it, $0.333$, and the strong sector
+computes it, $0.333$. The <em>mechanism</em> is what differs: the strong sector's is a constraint on a coupling, and the
+free layer's is a statement about content.</p>
+<h2 id="the-informational-sector-composition-entanglement-and-entropy">The Informational Sector: Composition, Entanglement and Entropy</h2>
+<p>The informational sector counts, and the count is where the degeneration is visible as a number.</p>
+<p><strong>The count.</strong> At $N=3$ the variable is $1/N=0.333$. The strong sector reads this as the size of the first
+non-planar correction; the free layer reads it as the number of colours' reciprocal, a fact about content.</p>
+<p><strong>What the count is not.</strong> It is not a truncation parameter, because there is no series to truncate. It is not an
+error bar, because there is no diagrammatic error. The number is a ratio of two integers, and it would be the same
+if the theory had no expansion at all — which it does.</p>
+<p><strong>The comparison the article wants.</strong> The strong sector's $0.333$ is the distance to the planar limit. The free
+layer's $0.333$ is the distance to nothing. The same numeral, two different objects: one is a correction's size, the
+other is a content's reciprocal. <a href="../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html">The informational-sector
+article</a>
+makes the second statement; this one makes the contrast.</p>
+<p><strong>The edge.</strong> A corner's discarded piece must be a term or a correction. Here the discarded piece is neither: it is
+a mechanism, and the mechanism is absent from the theory rather than small in it. That failure marks the corner's
+edge, and the plan's verdict on it is the fourth article's subject.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p>The particular cases are the values of $N$, and the layer has three of them.</p>
+<p><strong>The quarks.</strong> $N_c=3$, so $1/N=0.333$. The number is exact and has no error.</p>
+<p><strong>The leptons.</strong> $N=1$, so $1/N=1$: the mean-field variable is at its maximum, and the "corner" is not even
+approached. The leptons are the layer's demonstration that $1/N$ is content and not a coupling, because a coupling
+could be turned up.</p>
+<p><strong>The formal limit.</strong> $N\to\infty$ at fixed content is not a theory; it is a statement about a symbol. The article
+uses the phrase "mean-field corner" with that caveat: the layer has the coordinate and not the corner.</p>
+<p><strong>The comparison with the display.</strong> In the display $N_c=3$ is also content, but the display has vertices, so the
+planar limit is a limit of its expansion. The free layer has the same $N_c$ and no expansion, and the difference is
+the whole of the article.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p>The polar form of the field equation is where the quantum potential appears, and it is also where the mean field's
+meaning is clearest.</p>
+<p><strong>The polar substitution.</strong> Write $\psi=\sqrt{\rho}\,e^{iS/\hbar}$. The free equation becomes two real ones: the
+continuity equation and the Hamilton–Jacobi equation</p>
+<p>$$
+\partial_tS+\frac{(\nabla S)^{2}}{2m}+V+\mathcal Q=0 .
+$$</p>
+<p><strong>The mean field.</strong> $\mathcal Q$ is the only term carrying $\hbar^{2}$, and it vanishes when $\rho$ is smooth on the
+scale $\hbar/p$. The large-$N$ reading is the same statement: many copies average, and the average's Laplacian is
+suppressed by $1/N$.</p>
+<p><strong>What the equation becomes.</strong> Without $\mathcal Q$ the equation is the classical Hamilton–Jacobi equation and the
+fluid is the classical one. The corner's deletion is visible as the disappearance of one term from one equation, and
+the rest of the equation is untouched.</p>
+<p><strong>What the corner refuses.</strong> A back-reaction of the quantum potential on the mean field. $\mathcal Q$ is a
+correction to the potential, not a source: it does not appear in the continuity equation, so it cannot change the
+flow's divergence. The refusal is structural.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The product. $g^{2}N=0\times3=0$; the constraint $\lambda=\text{const}$ is satisfied by every $N$ at $\lambda=0$.</li>
+<li>The variable. $1/N=1/3=0.333$.</li>
+<li>The strong sector's suppression. A non-planar diagram is suppressed by $1/N^{2}=0.111$ relative to the planar
+   one.</li>
+<li>The free layer's suppression. The same ratio is $0$, because the diagram does not exist.</li>
+<li>The vertex weight. $N^{2-2h}(g^{2}N)^{V}$ with $g=0$ and $V\ge1$ is zero for every $h$ and every $N$.</li>
+<li>The content. Three colours per quark field; $12$ quark fields $\times3=36$ copies, and no vertex multiplies them.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The mean-field corner is a constraint on a coupling: $g^{2}N$ fixed while $N$ grows. In the free layer the coupling
+is zero, so the product is zero for every $N$ and the constraint imposes nothing.</p>
+<p>What remains is the variable, $1/N=0.333$, which is a statement about content and not about a truncation. The corner
+keeps the number and loses the mechanism.</p>
+<p>That is the degeneration the article records: a limit of the content where the display has a limit of the expansion.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>the number of colours, $3$</td>
+</tr>
+<tr>
+<td>$g$</td>
+<td>the gauge coupling, zero here</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>$g^{2}N$, the 't Hooft coupling</td>
+</tr>
+<tr>
+<td>$h$</td>
+<td>the genus of the ribbon graph</td>
+</tr>
+<tr>
+<td>$V$</td>
+<td>the number of vertices</td>
+</tr>
+<tr>
+<td>$1/N$</td>
+<td>the corner's coordinate, $0.333$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html">The Planar Limit and the Two Small Parameters at $N=3$</a>. The constraint in its own setting.</li>
+<li><a href="../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html">Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram</a>. What survives of the expansion.</li>
+<li><a href="../articles_physics/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams.html">What the Counting Counts: When There Is Nothing to Count</a>. The variable without the mechanism.</li>
+<li><a href="../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html">The Informational Sector: Composition, Entanglement and Entropy</a>. The content count.</li>
+<li><a href="../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html">Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder</a>. The expansion the free layer lacks.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

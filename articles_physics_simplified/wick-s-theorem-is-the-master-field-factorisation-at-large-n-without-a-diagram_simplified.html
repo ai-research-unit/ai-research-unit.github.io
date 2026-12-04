@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wick&#x27;s Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram — Biquaternion Universe</title>
+  <meta name="description" content="Claim. For a Gaussian measure the colour-singlet four-point function factorises at finite, not merely at leading order: factorisation is Wick&#x27;s theorem…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="wicks-theorem-is-the-master-field-factorisation-at-large-math0-without-a-diagram"><strong>Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram</strong></h1>
+<p>----&gt; <a href="../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> For a Gaussian measure the colour-singlet four-point function factorises at <strong>finite</strong> $N_c$, not merely at leading order: factorisation is Wick's theorem applied to $N_c$ independent copies, not a resummation of planar diagrams. The $1/N$ series terminates at its first term and $F=N_cF_1$ exactly.</p>
+<p>$$
+\boxed{\;\langle\phi_1\phi_2\phi_3\phi_4\rangle
+=\langle\phi_1\phi_2\rangle\langle\phi_3\phi_4\rangle
++\langle\phi_1\phi_3\rangle\langle\phi_2\phi_4\rangle
++\langle\phi_1\phi_4\rangle\langle\phi_2\phi_3\rangle
+\quad\text{exactly}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-measure-is-the-theorem">1. The measure is the theorem</h3>
+<p>$$
+Z[J]=\exp\left(\tfrac12 J\,G\,J\right),
+$$</p>
+<p>so every correlator is a derivative of a Gaussian. All connected correlators above the second vanish identically: the fourth cumulant is zero. That is Wick's theorem, and it is a property of the measure, not of a limit.</p>
+<h3 id="2-three-pairings-no-correction">2. Three pairings, no correction</h3>
+<p>Four points have three pairings, so the four-point function has three terms and no more. The $1/N$ series' second term would need a colour loop joining the factors, and a colour loop needs a vertex. There is none.</p>
+<h3 id="3-the-free-energy-is-exact">3. The free energy is exact</h3>
+<p>$$
+F=N_cF_1,\qquad F_1=\tfrac12\mathrm{Tr}\ln G^{-1}.
+$$</p>
+<p>At $N_c=3$ the total is three times the one-colour value, exactly. QCD's corresponding statement holds only as $N\to\infty$.</p>
+<h3 id="4-the-informational-reading">4. The informational reading</h3>
+<p>A colour singlet restricted to colour is maximally mixed, so</p>
+<p>$$
+S_{\mathrm{colour}}=\ln N_c=\ln3=1.0986 .
+$$</p>
+<p>The entropy is additive across the factors for the same reason the correlator factorises: nothing couples them. A non-planar diagram would add a correlation of weight $1/N^{2}=0.111$; here the coefficient is zero.</p>
+<h3 id="5-the-master-field-is-the-measure">5. The master field is the measure</h3>
+<p>In QCD the master field is the $N\to\infty$ saddle: one configuration reproducing all singlet correlators. Here the master field is the Gaussian's mean and covariance — one configuration, exactly, at every $N$. The object usually reserved for the limit is available at finite $N$.</p>
+<h3 id="6-the-corners-smallest-role">6. The corner's smallest role</h3>
+<p>The identity holds at every $N_c$. The corner supplies the <em>name</em> — "large-$N$ factorisation" — and not the result. That is a different relation between corner and result from every other article in the series, and it is why this one is the element-to-fluid article.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim QCD's factorisation is exact; there it is asymptotic.</li>
+<li>It does not claim the master field is trivial in QCD; it is trivial here because the measure is Gaussian.</li>
+<li>It does not claim $1/N$ is meaningless; it is the entropy's parameter, $\ln N_c$.</li>
+<li>It does not claim the identity needs the corner; the corner only names it.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>A Gaussian measure has no connected correlators above the second, which is Wick's theorem.</li>
+<li>So the colour-singlet four-point function factorises into three pairings at finite $N_c$.</li>
+<li>The $1/N$ series therefore terminates at its first term, and $F=N_cF_1$ exactly.</li>
+<li>The colour entropy is $\ln N_c$, additive for the same reason.</li>
+<li>What QCD reaches only asymptotically, the free layer has as an identity.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Because the free measure is Gaussian, colour-singlet correlators factorise exactly at finite $N_c$ by Wick's theorem, so the large-$N$ factorisation QCD approaches asymptotically is here an identity with a terminating series.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the generating-functional derivation, the fluid-hierarchy reading, the particular cases at $N=1$ and $N\to\infty$, the origin section, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the Gaussian measure; the three pairings; the exact free energy; the colour entropy; the master field's identity; the corner's minimal role.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

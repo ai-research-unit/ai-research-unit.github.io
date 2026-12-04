@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Decoupling Without a Distance: The Corner That Became the Premise — Biquaternion Universe</title>
+  <meta name="description" content="The question. The effective-theory corner is: the process&#x27;s momentum against the scale of the physics that was integrated out. In the display the corner…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="decoupling-without-a-distance-the-corner-that-became-the-premise"><strong>Decoupling Without a Distance: The Corner That Became the Premise</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/decoupling-without-a-distance-the-corner-that-became-the-premise_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The effective-theory corner is $p/\Lambda\to0$: the process's momentum against the scale of the
+physics that was integrated out. In the display the corner is taken with a cut assumed, and the cut's error is
+$(p/\Lambda)^{2}$. In the free layer there is neither running nor a tower. What is left of the corner?</p>
+<p><strong>The claim.</strong> $p/\Lambda\to0$ has no content in a layer with neither running nor a tower. $\Lambda$ appears in no
+row and no parameter, exactly as in the display — but here the statement is not a limit taken with a cut assumed, it
+is the definition of the object. The display's only valueless corner is this category's origin.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\Lambda\ \text{in}\ 0\ \text{of}\ 29\ \text{rows and}\ 0\ \text{of}\ 10\ \text{parameters};
+\qquad \text{the corner is the layer's definition, not a limit}.\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is $p/\Lambda\to0$; the coordinate is a ratio of a momentum to a scale. (2) The
+term it deletes is every operator above dimension four, and the term it would price is the $(p/\Lambda)^{2}$
+correction to a matching coefficient. (3) The number it prints is none: there is no $p$ in the density and no
+$\Lambda$ in the parameters, so no ratio exists. (4) What it refuses is a decoupling theorem: there is no heavy state
+to integrate out and no distance in scale to decouple across.</p>
+<p><strong>Standing.</strong> The density's rows are the twenty-nine of <a href="../articles_physics/the-density-and-the-action-of-the-free-layer.html">the density
+article</a>; the parameters are the ten of <a href="../articles_physics/the-fields-and-admissible-terms-of-the-free-layer.html">the
+fields article</a>. The effective-theory
+cut is <a href="../articles_physics/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census.html">the previous article</a>'s
+subject; this one is about the coordinate that the cut implements.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p>The corner is a limit of a ratio, and a ratio needs two scales. The layer has one, and it is not $\Lambda$.</p>
+<p><strong>The standard structure.</strong> An effective theory is obtained by integrating out states heavier than $\Lambda$; the
+result is a local Lagrangian whose operators carry coefficients $c_i/\Lambda^{d_i-4}$, and whose predictions for
+momenta $p\ll\Lambda$ have relative error $(p/\Lambda)^{2}$. The corner is the limit in which the error vanishes.</p>
+<p><strong>What the layer has.</strong> No state heavier than a cut, because the cut is not taken: the $W$, the $Z$ and the top are
+rows, not integrated-out states. No running, because the beta function is zero exactly (<a href="../articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html">the zero
+coefficient</a>). No tower,
+because there is no tower of higher-dimension operators with measured coefficients.</p>
+<p><strong>What remains of the ratio.</strong> $p$ is the solution's momentum; $\Lambda$ is a symbol with no row and no parameter.
+The ratio is therefore not a number the layer can form. The corner is empty of content in the precise sense that its
+coordinate is not an element of the theory.</p>
+<p><strong>Why the corner is still there.</strong> Because the <em>decision</em> that produced the layer is the decision to keep
+$d\le4$. That decision is the corner, taken once and for all at the layer's definition. The corner has become the
+premise.</p>
+<h2 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h2>
+<p>The corner's status is axiomatic, and the axioms are where the status is visible.</p>
+<p><strong>The axiom.</strong> The layer is defined as the part of the display with dimension four or less, with the couplings set
+to zero. Both halves are axioms: the census and the ray. Neither is derived from a dynamics, because there is no
+dynamics to derive them from.</p>
+<p><strong>The consequence for decoupling.</strong> A decoupling theorem is a statement about a <em>sequence</em> of theories at different
+scales. The layer is one theory, defined at one scale, with no sequence. The theorem has nothing to apply to.</p>
+<p><strong>The consequence for the anomaly.</strong> The anomaly is a one-loop effect, and the layer has no loop. Its absence is
+<a href="../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html">the empty diagram</a>'s
+subject, and the decoupling corner's emptiness is the same kind of emptiness at the level of the definition rather
+than the diagram.</p>
+<p><strong>The bookkeeping.</strong> The axioms of the layer are: the roster, the ray, the census and the ten parameters. The
+decoupling corner is the third axiom's name. That is what "the corner became the premise" means.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p>The layer's origin is the cut, and the cut's origin is the display's scale separation.</p>
+<p><strong>The display's separation.</strong> In the display the electroweak scale and the Planck scale are separated by seventeen
+orders of magnitude, and that separation is what makes an effective theory useful. The separation is a fact about
+the display's content.</p>
+<p><strong>The layer's inheritance.</strong> The layer inherits the <em>decision</em> to keep only the renormalizable part, and it does not
+inherit the separation, because it has no Planck-scale states to separate from. So the corner's content is inherited
+and its coordinate is not.</p>
+<p><strong>Why that is not a defect.</strong> A layer defined by a cut does not need to take the cut as a limit. The definition is
+exact, and the absence of a limit is the price of the exactness. That is the article's reading of the slot: the
+corner is the origin, and the origin is not a limit.</p>
+<p><strong>The comparison with the display.</strong> The display's effective theory has one corner with no value: $p/\Lambda\to0$,
+whose $\Lambda$ is a parameter of the underlying theory and not of the effective one. The layer's $\Lambda$ is in no
+row either, and there is no underlying theory. The two silences are the same silence, and only one of them is a
+limit.</p>
+<h2 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h2>
+<p>The action is where the absence of a scale is visible, because the action is a sum of rows and no row contains
+$\Lambda$.</p>
+<p><strong>The rows' coefficients.</strong> Twelve Dirac rows with masses $m_f$, four curvature rows with coefficient one, two Proca
+rows with $M_W^{2}$ and $M_Z^{2}$, one scalar row with $m_h^{2}$. Every coefficient is either a mass or a number.</p>
+<p><strong>No new-physics scale.</strong> A cut would introduce $\Lambda$ as the coefficient of a higher-dimension row. There is no
+such row, so $\Lambda$ is nowhere in the action. The absence is not an approximation: the action has twenty-nine
+rows, and the thirtieth would be the one carrying $\Lambda$.</p>
+<p><strong>What the action's scales are.</strong> The action's only scales are the ten masses, and they are the content's scales and
+not a cut's. The heaviest is the top's $172.8$ GeV; the lightest non-zero is the electron's $0.511$ MeV. The ratio
+is $3.4\times10^{5}$, and it is a fact about the roster.</p>
+<p><strong>The variation.</strong> $\delta S/\delta\phi=0$ gives equations with masses in them and no $\Lambda$. A solution's
+momentum $p$ is arbitrary, and the ratio $p/\Lambda$ cannot be formed because the denominator is not in the theory.</p>
+<p><strong>What the action refuses.</strong> A matching. A matching compares one action's coefficients at one scale with another
+theory's at another; the layer has one action and one scale, and the comparison has no second term.</p>
+<h2 id="neighbouring-objects">Neighbouring Objects</h2>
+<p>The neighbouring objects are the other corners' coordinates, and each is a quantity the layer has.</p>
+<p><strong>The four coordinates.</strong> $\hbar$, $v/c$, $\varepsilon$ and $1/N$ are all formed from the layer's content: the
+action, the mass and the speed, the mass and the length, the colour number. Each is a ratio the layer can write.</p>
+<p><strong>The fifth.</strong> $p/\Lambda$ is not. That is the article's structural statement: the layer has four coordinates and
+one premise, and the premise is the corner that other categories take as a limit.</p>
+<p><strong>The decoupling number.</strong> In the display the top's decoupling correction at $1$ GeV is
+$(E/m_t)^{2}=(1/172800)^{2}=3.3\times10^{-11}$. It is a number because both $E$ and $m_t$ are in the display. Here $m_t$ is a
+row and $E$ is a solution's momentum, but there is no heavier scale to decouple from — the top is not integrated out,
+it is present.</p>
+<p><strong>The lesson.</strong> A corner that becomes a premise stops printing numbers. The layer's four corners print $0$,
+$v^{2}/4$, $6.1\times10^{-12}$ and $0.333$; the premise prints nothing, and it prints nothing because it is not a
+limit.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The rows. $\Lambda$ appears in $0$ of the $29$ rows.</li>
+<li>The parameters. $\Lambda$ appears in $0$ of the $10$ parameters.</li>
+<li>The display's decoupling correction. $(E/m_t)^{2}=(1/173000)^{2}=3.3\times10^{-11}$ at $1$ GeV.</li>
+<li>The heavy states. None in the layer: the $W$, the $Z$ and the top are rows, not integrated-out states.</li>
+<li>The running. $\beta=0$ exactly, so there is no logarithmic distance in scale.</li>
+<li>The premise. The census $d\le4$ is one of the layer's axioms, so the corner is taken once, at the definition.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The effective-theory corner is a limit of $p/\Lambda$. In the free layer $\Lambda$ is in no row and no parameter, and
+there is no tower to integrate out, so the ratio does not exist.</p>
+<p>What remains is the decision that produced the layer: keep $d\le4$. That decision is the corner, taken at the
+definition rather than as a limit. The corner has become the premise.</p>
+<p>The display's only valueless corner is therefore this category's origin, and the silence of the two is the same
+silence read in two directions.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Lambda$</td>
+<td>the effective-theory scale, in no row</td>
+</tr>
+<tr>
+<td>$p$</td>
+<td>a solution's momentum</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>an operator's mass dimension</td>
+</tr>
+<tr>
+<td>$\beta$</td>
+<td>the beta function, zero exactly</td>
+</tr>
+<tr>
+<td>$29$, $10$</td>
+<td>the row and parameter counts</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census.html">The Cut the Couplings Were Doing: Why Dimension Six Survives the Ray and Not the Census</a>. The cut this corner implements.</li>
+<li><a href="../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html">The Free Effective Theory: The Leading Term and the Interaction-Sized Error</a>. The truncation without a scale.</li>
+<li><a href="../articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html">The Zero Coefficient: Why the Free Layer Has No Beta Function</a>. The running that would give the corner a distance.</li>
+<li><a href="../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html">The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section</a>. The loop that would make an anomaly.</li>
+<li><a href="../articles_physics/origin-of-the-model-the-de-gauging.html">Origin of the Model: The De-Gauging</a>. The ray that is the other axiom.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

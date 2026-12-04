@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Cut the Couplings Were Doing: Why Dimension Six Survives the Ray and Not the Census — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The ray zeroes,, and the quartic — but an operator such as with coefficient carries none of them and survives the ray. What removes it is the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census"><strong>The Cut the Couplings Were Doing: Why Dimension Six Survives the Ray and Not the Census</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The ray zeroes $g$, $g_{\mathrm Y}$, $y_f$ and the quartic — but an operator such as $(H^{\dagger}H)^{3}$ with coefficient $1/\Lambda^{2}$ carries none of them and survives the ray. What removes it is the census $d\le4$ alone. The layer's truncation is load-bearing in a way the display's is not, and the two deletions must not be conflated.</p>
+<p>$$
+\boxed{\;\text{couplings}=0\ \not\Longrightarrow\ (H^{\dagger}H)^{3}/\Lambda^{2}=0;
+\qquad \text{only}\ [\mathcal O]\le4\ \text{removes it}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-cuts-two-kinds-of-statement">1. Two cuts, two kinds of statement</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>cut</th>
+<th>acts on</th>
+<th>selects by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the ray</td>
+<td>coefficients</td>
+<td>whether a coupling multiplies the term</td>
+</tr>
+<tr>
+<td>the census</td>
+<td>dimensions</td>
+<td>whether $[\mathcal O]\le4$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The ray says $g=0$; the census says $d\le4$. They usually pick the same set, and that is the conflation.</p>
+<h3 id="2-the-operator-the-ray-cannot-touch">2. The operator the ray cannot touch</h3>
+<p>The operator $(H^{\dagger}H)^{3}$ — in this layer $h^{6}$ — has dimension six and no coupling in its coefficient
+except $1/\Lambda^{2}$. Setting the couplings to zero leaves it untouched. Only the census removes it.</p>
+<h3 id="3-the-row-count-is-the-proof">3. The row count is the proof</h3>
+<p>$$
+\text{after the ray alone}: 30\ \text{rows};\qquad
+\text{after the census}: 29\ \text{rows}.
+$$</p>
+<p>The thirty row is the one the couplings were not doing, and it is the article.</p>
+<h3 id="4-why-the-display-hides-it">4. Why the display hides it</h3>
+<p>In the display the operator's coefficient is $1/\Lambda^{2}$, so the term is numerically small for the same reason a
+loop is: both are suppressed. The practitioner can say "we keep the renormalizable operators" and mean both cuts at
+once. In the layer there is no numerical smallness to invoke: the term is either a row or not.</p>
+<h3 id="5-the-census-is-not-forced-by-renormalizability">5. The census is not forced by renormalizability</h3>
+<p>A theory with no vertex and no loop needs no counterterms, so its rows could have any dimension. The census is
+forced by the <em>decision</em> that the layer is the renormalizable part of the display. That decision is what makes the
+census load-bearing.</p>
+<h3 id="6-the-warning">6. The warning</h3>
+<p>"The couplings were doing the cutting" is true of most rows and false of this one. An article that conflates the
+cuts mis-books the thirtieth row.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the ray is unnecessary; it removes everything that carries a coupling.</li>
+<li>It does not claim the census is wrong; it is what makes the row list.</li>
+<li>It does not claim the two cuts are independent in the display's practice; they are conflated there for good reason.</li>
+<li>It does not claim $\Lambda$ is in the layer; it is in no row and no parameter.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The free layer is obtained by a ray that zeroes couplings and a census that keeps $d\le4$.</li>
+<li>A dimension-six operator with no coupling survives the ray and is removed only by the census.</li>
+<li>The row count shows it: thirty after the ray, twenty-nine after the census.</li>
+<li>The display hides the difference because its higher-dimension terms are also numerically small.</li>
+<li>So the layer's truncation is load-bearing, and the two deletions must not be conflated.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Dimension six survives the ray and dies only at the census, so the free layer's row count is thirty before the dimension cut and twenty-nine after it, and the one-row difference is what the couplings were not doing.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the origin section, the representation discussion, the applications, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the two cuts; the untouched operator; the row count; the display's concealment; the census's status; the warning.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

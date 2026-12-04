@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything — Biquaternion Universe</title>
+  <meta name="description" content="The question. In the strong sector is a limit: a sequence of theories with a coupling scaled to keep the product finite, and a topological expansion that…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything"><strong>The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> In the strong sector $N_c\to\infty$ is a limit: a sequence of theories with a coupling scaled to
+keep the product finite, and a topological expansion that converges order by order. In the free layer colour is a
+multiplicity of three. What is the "many-colour limit" of a multiplicity?</p>
+<p><strong>The claim.</strong> In the layer colour is a multiplicity of three on each quark field and multiplies no vertex.
+$N_c=3$ is content; $N_c\to\infty$ is a case of the content. That is the sharpest form of the refusal: with no
+vertex, nothing depends on $N$ except the degeneracy of print.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\mathcal O_{\mathrm{singlet}}=N_c\,\mathcal O_{1}\ \text{at every}\ N_c;
+\qquad N_c\to\infty\ \text{changes the multiplier and no physics}.\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is $1/N\to0$; the coordinate is the inverse of a multiplicity. (2) The term it
+deletes is nothing new: with no vertex, the only $N$-dependent quantity is the trace's factor, and the quantum
+potential's deletion is $N$-independent. (3) The number it prints is $3$ — copies per quark field, and $1/3$ for
+the coordinate. (4) What it refuses is a limit: a sequence that changes a multiplier is a family of cases, not a
+limit of a theory.</p>
+<p><strong>Standing.</strong> Six quark fields, each in three colours, eighteen colour copies; twenty-five carriers in all. The
+singlet-to-one-colour ratio is $N_c$ for every correlator; the entropy is $\ln N_c$. The strong sector's limit is
+stated for comparison only.</p>
+<h2 id="the-particular-cases">The Particular Cases</h2>
+<p>The cases of $N_c$ are the whole of the "limit", and each one is a case of the content.</p>
+<p><strong>$N_c=1$.</strong> One colour, one copy. The singlet is the field; the ratio is one; the entropy is zero. This is the
+lepton case and it is a case of the same content.</p>
+<p><strong>$N_c=2$.</strong> Two copies, ratio two, entropy $\ln2=0.693$. No theory in the layer has this value; the case exists
+because the multiplier is a free integer.</p>
+<p><strong>$N_c=3$.</strong> The layer's value: three copies, ratio three, entropy $1.0986$, coordinate $0.333$.</p>
+<p><strong>$N_c\to\infty$.</strong> The ratio diverges, the entropy diverges logarithmically, and the per-copy physics is unchanged.
+There is no sequence of theories, only a sequence of integers.</p>
+<p><strong>The sharpness.</strong> In the strong sector $N_c\to\infty$ requires the coupling to shrink, and that is what makes the
+limit a limit. Here nothing shrinks: the coupling is already zero and stays zero. The sequence $N_c=1,2,3,\dots$
+therefore has no parameter to vary except the print count.</p>
+<h2 id="the-informational-sector-composition-entanglement-and-entropy">The Informational Sector: Composition, Entanglement and Entropy</h2>
+<p>The only $N$-dependence in the layer is the entropy, and the entropy is a count.</p>
+<p><strong>The entropy.</strong> A colour-singlet state restricted to colour is maximally mixed:
+$S_{\mathrm{colour}}=\ln N_c$. It is the logarithm of the multiplicity, which is the definition of the multiplicity's
+informational weight.</p>
+<p><strong>The per-copy entropy.</strong> $S/N_c=\ln N_c/N_c$ is maximal at $N_c=e$ and decreases thereafter. The layer's value,
+$N_c=3$, is on the decreasing side, so adding colours adds total entropy and subtracts per-copy entropy.</p>
+<p><strong>Why this is the only $N$-dependence.</strong> Every singlet correlator is $N_c$ times the one-colour correlator, so every
+intensive quantity is $N_c$-independent and every extensive one is proportional to $N_c$. The entropy is the
+extensive quantity that is not merely proportional: it is $N_c$ times $\ln N_c$, which is why it is the one place
+where the multiplicity's logarithm shows.</p>
+<p><strong>The comparison.</strong> The strong sector's $1/N$ expansion has an infinite number of $N$-dependent coefficients. Here
+there is one function of $N$, and it is $\ln N$. That is the quantitative form of "nothing depends on $N$ except the
+degeneracy of print".</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p>The origin of the multiplicity is the roster, and the roster's origin is the representation content.</p>
+<p><strong>The index.</strong> A quark field carries a colour index in the fundamental of $\mathrm{SU}(3)$. In the free layer the
+index is a label: no row of the density contains a structure constant, so the group never acts. The label's only
+effect is to multiply the field by three.</p>
+<p><strong>The counting.</strong> Six quark fields, three colours each, eighteen one-colour fields. The eighteen are independent
+copies with the same mass and the same Dirac row. The copies do not interact.</p>
+<p><strong>What "many colour" would mean.</strong> It would mean replacing three by $N$: $N$ copies of each quark field, with the
+same mass and the same row. The resulting theory is the same theory with a bigger print run. A limit of such a
+family is a limit of a printing press.</p>
+<p><strong>The print run.</strong> A book's content does not change when the press prints more copies, and the copies are not a
+series of books. The layer's colour is a print run of three: the same equation, the same solution, three times. The
+image is exact rather than rhetorical, because the only quantity that changes with $N_c$ is the count.</p>
+<p><strong>The refusal.</strong> The article's title says "not a limit of anything" for this reason: a limit needs a quantity that
+varies continuously and a sequence of theories that differ in more than a label. The free layer has neither, and the
+corner's only content is the label's reciprocal.</p>
+<h2 id="from-the-element-to-the-fluid-equations">From the Element to the Fluid Equations</h2>
+<p>The fluid equations make the multiplicity's role explicit: they are $N_c$ copies of one fluid, superimposed.</p>
+<p><strong>The element.</strong> The quark two-point function is $G\,\delta_{ij}$, so the colour-singlet density is
+$\mathrm{tr}\,G=3G$.</p>
+<p><strong>The fluid.</strong> The singlet fluid's number density is three times the one-colour density, and its pressure is three
+times the one-colour pressure. Every thermodynamic potential is multiplied by three.</p>
+<p><strong>The hierarchy.</strong> The moments close at the second by the Gaussian identity, and each moment carries the factor
+three. There is no $1/N$ correction to the closure, because the closure is an identity.</p>
+<p><strong>The consequence.</strong> The fluid equations of the layer are independent of $N_c$ up to the multiplier. That is the
+fluid-level statement of the article's claim, and it is why the corner is a case and not a limit.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p>The field equation makes the printing explicit: it is the same equation, written with an index the physics never
+uses.</p>
+<p><strong>The index.</strong> $(i\gamma_\mu\partial_\mu-m_f)\psi_{f,i}=0$ for $i=1,2,3$. The index labels the solution and is not
+a variable of the equation: no term couples two values of $i$.</p>
+<p><strong>The component count.</strong> Six quark fields, four spinor components each, three colours each: $6\times4\times3=72$
+component fields. The leptons give $6\times4=24$. The ratio is exactly three, and it is the corner's entire content.</p>
+<p><strong>The modes.</strong> Each copy's coefficients obey the same algebraic equation, so the singlet's spectrum is the
+one-colour spectrum with every level's degeneracy multiplied by three. A degeneracy is a print count.</p>
+<p><strong>What the corner refuses.</strong> A solution that is not three copies of a one-colour solution. Such a solution would need
+the equation to mix colours, and mixing needs a vertex. The refusal is the group's refusal, stated at the level of
+solutions.</p>
+<p><strong>The consequence.</strong> "Many colour" would be the same equation with $N$ indices. A family of equations that differ
+only in the number of indices has no limit in the sense of a sequence of theories; it has a limit in the sense of a
+sequence of integers.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The solution set is where the printing is most visible, and it is the last place the corner could hide.</p>
+<p><strong>The set.</strong> A quark field's solution is a triple of one-colour solutions, and the singlet's solution is the sum of
+the three with the same coefficients. The coefficients are arbitrary, and no equation restricts them by colour.</p>
+<p><strong>The degeneracy.</strong> Every one-colour state appears three times in the singlet's spectrum. A degeneracy of three is
+the spectrum's print count, and it is the only place in the solution set where $N_c$ appears.</p>
+<p><strong>What would break it.</strong> A colour-dependent mass or a colour-mixing term. Neither exists, because both would need a
+row of the density that the ray removed. The degeneracy is therefore exact and not approximate.</p>
+<p><strong>The limit's meaning in the solution set.</strong> $N_c\to\infty$ gives an infinite degeneracy and no new state. A
+spectrum with an infinite print run is still one spectrum, which is the solution-set form of "a case and not a
+limit".</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The copies. $6$ quark fields $\times3=18$.</li>
+<li>The singlet ratio. $\mathcal O_{\mathrm{singlet}}=N_c\mathcal O_1=3\mathcal O_1$.</li>
+<li>The coordinate. $1/N_c=0.333$.</li>
+<li>The entropy. $\ln3=1.0986$ nats.</li>
+<li>The per-copy entropy. $\ln3/3=0.366$ nats per colour.</li>
+<li>The limit's content. As $N_c\to\infty$, $\mathcal O_{\mathrm{singlet}}/\mathcal O_1\to\infty$ and every
+   intensive ratio is constant; no coefficient of a $1/N$ series exists to converge.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>In the free layer colour is a multiplicity of three on each quark field and multiplies no vertex. $N_c=3$ is
+content, and $N_c\to\infty$ is a case of the content.</p>
+<p>The only $N$-dependence is the multiplier and its logarithm: every singlet correlator is $N_c$ times the one-colour
+correlator, and the entropy is $\ln N_c$. Nothing else moves.</p>
+<p>That is the sharpest form of the mean-field refusal: a limit needs a coupling to scale and a series to organise, and
+the free layer has neither. It has a printing press.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N_c$</td>
+<td>the colour multiplicity, $3$</td>
+</tr>
+<tr>
+<td>$\mathcal O_1$</td>
+<td>a one-colour correlator</td>
+</tr>
+<tr>
+<td>$\mathcal O_{\mathrm{singlet}}$</td>
+<td>its colour-singlet image, $N_c\mathcal O_1$</td>
+</tr>
+<tr>
+<td>$S_{\mathrm{colour}}$</td>
+<td>$\ln N_c$ nats</td>
+</tr>
+<tr>
+<td>$18$</td>
+<td>the number of colour-resolved quark fields</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams.html">What the Counting Counts: When There Is Nothing to Count</a>. The coordinate's informational reading.</li>
+<li><a href="../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html">Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram</a>. The identity that makes the multiplier exact.</li>
+<li><a href="../articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html">The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$</a>. Why there is no constraint to impose.</li>
+<li><a href="../articles_physics/the-fields-and-admissible-terms-of-the-free-layer.html">The Fields and Admissible Terms of the Free Layer</a>. The roster the multiplicity multiplies.</li>
+<li><a href="../articles_physics/the-free-fluids-three-charts-and-no-source.html">The Free Fluids: Three Charts and No Source</a>. The fluid the copies superpose.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Cut the Couplings Were Doing: Why Dimension Six Survives the Ray and Not the Census — Biquaternion Universe</title>
+  <meta name="description" content="The question. The free layer is obtained from the display by two operations: the ray, which zeroes every coupling, and the census, which keeps only…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census"><strong>The Cut the Couplings Were Doing: Why Dimension Six Survives the Ray and Not the Census</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The free layer is obtained from the display by two operations: the ray, which zeroes every
+coupling, and the census, which keeps only operators of dimension four or less. The two are usually conflated,
+because in the display the operators the census removes are also the ones the couplings suppress. Does the
+conflation survive when the couplings are exactly zero?</p>
+<p><strong>The claim.</strong> The ray zeroes $g$, $g_{\mathrm Y}$, $y_f$ and the scalar self-coupling — but an operator such as
+$(H^{\dagger}H)^{3}/\Lambda^{2}$ carries none of them and survives the ray. What removes it is the census $d\le4$
+alone. The layer's truncation is load-bearing in a way the display's is not, and the two deletions must not be
+conflated.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;g=g_{\mathrm Y}=y_f=\lambda_{\mathrm{quartic}}=0\ \not\Longrightarrow\ (H^{\dagger}H)^{3}/\Lambda^{2}=0;
+\qquad \text{only}\ [\mathcal O]\le4\ \text{removes it}.\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is the effective-theory cut; the coordinate is $p/\Lambda$, and the cut is
+implemented by the census. (2) The term it deletes is a dimension-six operator that carries no coupling: the
+operator $(H^{\dagger}H)^{3}$ in the display and $h^{6}$ in this layer's scalar content, each with coefficient
+$1/\Lambda^{2}$. (3) The number it prints is a row count: the ray alone leaves thirty rows, the census leaves
+twenty-nine. (4) What it refuses is the identification of "small because suppressed by a coupling" with "absent
+because of dimension".</p>
+<p><strong>Standing.</strong> The density has twenty-nine rows, and every row has dimension four or less. The display's dimension-six
+operators are written with $1/\Lambda^{2}$; in this layer the scalar is the real field $h$, so the analogous
+operator is $h^{6}/\Lambda^{2}$. Neither carries a coupling. The census is $d\le4$.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p>The effective theory's two cuts are different operations, and the article's content is their separation.</p>
+<p><strong>The ray.</strong> The de-gauging sets $g=0$ for $\mathrm{SU}(3)$, $g=0$ and $g_{\mathrm Y}=0$ for the electroweak
+group, $y_f=0$ for the Yukawa couplings and the scalar self-coupling to zero. Every operator whose coefficient is
+one of these
+vanishes identically. That is a statement about coefficients.</p>
+<p><strong>The census.</strong> Independently, the density keeps only operators with mass dimension at most four. That is a
+statement about dimensions. It does not look at coefficients.</p>
+<p><strong>Why they look alike.</strong> In the display the two cuts select almost the same set: a dimension-six operator's
+coefficient is $1/\Lambda^{2}$, and the operator is "small" for the same reason a loop correction is small. So the
+practitioner can say "we keep the renormalizable operators" and mean both cuts at once.</p>
+<p><strong>Where they part.</strong> An operator that is dimension six and carries no coupling. It survives the ray — its
+coefficient is $1/\Lambda^{2}$, which is not one of the couplings the ray zeroes — and it is removed only by the
+census. The layer has exactly this situation, and so does the display; the difference is that in the display the
+operator is also numerically small, while in the layer there is no numerical smallness to invoke.</p>
+<p><strong>The lesson.</strong> The layer's truncation is load-bearing: without the census, the density would have thirty rows and
+the thirtieth would be a dimension-six term with a coefficient the ray does not touch. The display's truncation is
+not load-bearing in the same way, because the coupling suppression does most of the work.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p>The ray's origin is the de-gauging, and the census's origin is the requirement that the layer be a renormalizable
+quadratic theory.</p>
+<p><strong>The de-gauging.</strong> The display's gauge structure is removed by setting the couplings to zero. The operation is
+<a href="../articles_physics/origin-of-the-model-the-de-gauging.html">the de-gauging article</a>'s subject, and its result is
+a density with no vertex.</p>
+<p><strong>The census.</strong> A theory with no vertex and no loop needs no counterterms, so its rows can be any dimension. The
+census is therefore not forced by renormalizability; it is forced by the <em>decision</em> that the layer is the
+renormalizable part of the display. That decision is what makes the census load-bearing.</p>
+<p><strong>The two operations' independence.</strong> The ray acts on coefficients; the census acts on dimensions. They commute as
+operations — one can apply them in either order — but they do not select the same set. The difference is exactly
+the coupling-free higher-dimension operators.</p>
+<p><strong>The bookkeeping.</strong> Twenty-nine rows after both. Thirty after the ray alone. The one-row difference is the
+article.</p>
+<h2 id="fields-representations-and-admissible-terms">Fields, Representations and Admissible Terms</h2>
+<p>The admissible terms are the census's output, and the census's output is the row list.</p>
+<p><strong>The rows and their dimensions.</strong> The curvature squares $G^{2}$, $F^{2}$, $W^{2}$, $Z^{2}$ have dimension four;
+the Proca masses $M_W^{2}W^{2}$, $M_Z^{2}Z^{2}$ have dimension two; the twelve Dirac rows have dimension four; the
+scalar's kinetic term has dimension four and its mass term dimension two. Every row is $d\le4$.</p>
+<p><strong>What the census excludes.</strong> The operator $h^{6}$ has dimension six, and so does $(\bar\psi\psi)^{2}$; their
+terms with $1/\Lambda^{2}$ are the ones the census removes. None of them is in the twenty-nine.</p>
+<p><strong>Why the couplings are irrelevant to the exclusion.</strong> The census is a dimension test. It would exclude
+$h^{6}/\Lambda^{2}$ even if its coefficient were one, and it would exclude it if the coefficient were zero. The
+coefficient never enters.</p>
+<p><strong>The representation content.</strong> The scalar is a real singlet, so $h^{6}$ is the only gauge-invariant dimension-six
+scalar operator at this order; the display's $(H^{\dagger}H)^{3}$ is the same object before the doublet is reduced.
+The counting is the same and the notation differs.</p>
+<h2 id="the-field-equation">The Field Equation</h2>
+<p>The field equation is where the census's load-bearing role becomes a statement about linearity.</p>
+<p><strong>The equations.</strong> Varying the twenty-nine rows gives $(i\gamma_\mu\partial_\mu-m_f)\psi_f=0$ for the twelve Dirac
+rows, $\partial_\mu G^{a}_{\mu\nu}=0$ and its Abelian counterparts for the four curvature rows, the Proca equations
+$(\Box+M^{2})W=0$, and $(\Box+m_h^{2})h=0$ for the scalar. Every equation is linear.</p>
+<p><strong>What a dimension-six row would do.</strong> The row $-\tfrac12h^{6}/\Lambda^{2}$ would vary to</p>
+<p>$$
+(\Box+m_h^{2})h=-\frac{3h^{5}}{\Lambda^{2}},
+$$</p>
+<p>a non-linear equation whose right-hand side is a five-point vertex. One row would turn the layer into an
+interacting theory with a loop.</p>
+<p><strong>Why the census is the only thing standing in the way.</strong> The ray does not remove that row: its coefficient is
+$1/\Lambda^{2}$, not one of the couplings. The census removes it because the operator has dimension six. The
+linearity of the field equation is therefore a consequence of the census and of nothing else.</p>
+<p><strong>The count.</strong> Twenty-nine rows, all linear; thirty rows, one non-linear. The difference between the two field
+equations is one term, and the term is not small in the layer — it is absent.</p>
+<p><strong>What the corner refuses.</strong> An interacting scalar. The display's scalar has a quartic and, in its effective
+version, a sextic; the layer's has neither, and the sextic's absence is the census's work rather than the ray's.</p>
+<h2 id="the-applications">The Applications</h2>
+<p>The applications are the places where the distinction changes a statement, and they are all bookkeeping statements.</p>
+<p><strong>The row count.</strong> Twenty-nine with the census, thirty without. A reader who attributes the twenty-nine to the ray
+alone will be off by one, and the missing row is the one that carries no coupling.</p>
+<p><strong>The error estimate.</strong> The truncated term's coefficient is $1/\Lambda^{2}$, and the truncation's error is
+$(p/\Lambda)^{2}$ times an $O(1)$ coefficient — the same shape as <a href="../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html">the free effective
+theory</a>'s
+error, with $\Lambda$ absent from the layer. That absence is <a href="../articles_physics/decoupling-without-a-distance-the-corner-that-became-the-premise.html">the decoupling
+article</a>'s subject.</p>
+<p><strong>The operator's fate in the display.</strong> In the display $(H^{\dagger}H)^{3}/\Lambda^{2}$ is kept in the effective
+Lagrangian and its coefficient is measured; in the layer it is not a row, and the statement "it is absent" is
+exact rather than approximate. The two statements are different in kind, and the difference is the census's
+load-bearing role.</p>
+<p><strong>The warning for the corpus.</strong> The phrase "the couplings were doing the cutting" is true of most rows and false of
+this one. An article that conflates the two cuts will mis-book the thirtieth row, and the error is small only
+because the row is small in the display.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The operator's dimension. $[h]=1$, so $[h^{6}]=6&gt;4$; the term $h^{6}/\Lambda^{2}$ has dimension four because the
+   coefficient supplies $-2$, which is why the census must count the operator and not the term.</li>
+<li>The ray's effect. Every coefficient the ray zeroes multiplies an operator with at least one field-strength or
+   fermion bilinear; $h^{6}$ has neither, so it survives.</li>
+<li>The row count. The census leaves $29$ rows; the ray alone leaves $30$.</li>
+<li>The maximum row dimension. Four: the curvature squares, the Dirac rows and the scalar kinetic term.</li>
+<li>The excluded set. At least $h^{6}/\Lambda^{2}$ and the four-fermion operators; none of them is in the
+   twenty-nine.</li>
+<li>The error's shape. $(p/\Lambda)^{2}$ with $\Lambda$ in no row and no parameter.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The free layer is obtained by a ray and a census. The ray zeroes the couplings; the census keeps dimension four or
+less. The two usually agree, and the agreement hides the fact that they are different operations.</p>
+<p>A dimension-six operator with no coupling survives the ray and is removed only by the census. The layer has one such
+operator at the scalar's disposal, and the row count shows it: thirty after the ray, twenty-nine after the census.</p>
+<p>That is why the layer's truncation is load-bearing in a way the display's is not, and why the two deletions must not
+be conflated.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g,g_{\mathrm Y},y_f$</td>
+<td>the couplings the ray zeroes</td>
+</tr>
+<tr>
+<td>$\Lambda$</td>
+<td>the effective-theory scale, in no row</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>the mass dimension of an operator</td>
+</tr>
+<tr>
+<td>$29$</td>
+<td>the row count after the census</td>
+</tr>
+<tr>
+<td>$30$</td>
+<td>the row count after the ray alone</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html">The Free Effective Theory: The Leading Term and the Interaction-Sized Error</a>. The truncation whose error this article prices.</li>
+<li><a href="../articles_physics/decoupling-without-a-distance-the-corner-that-became-the-premise.html">Decoupling Without a Distance: The Corner That Became the Premise</a>. The companion article on $p/\Lambda$.</li>
+<li><a href="../articles_physics/the-density-and-the-action-of-the-free-layer.html">The Density and the Action of the Free Layer</a>. The twenty-nine rows.</li>
+<li><a href="../articles_physics/origin-of-the-model-the-de-gauging.html">Origin of the Model: The De-Gauging</a>. Where the ray comes from.</li>
+<li><a href="../articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html">The Zero Coefficient: Why the Free Layer Has No Beta Function</a>. The other consequence of the ray.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

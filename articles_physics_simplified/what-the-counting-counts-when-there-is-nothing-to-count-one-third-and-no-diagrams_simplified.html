@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Counting Counts When There Is Nothing to Count: One Third and No Diagrams — Biquaternion Universe</title>
+  <meta name="description" content="Claim. at, and no diagram is non-planar because there are no diagrams. The corner&#x27;s distance is a number about content and not about a truncation. It…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams"><strong>What the Counting Counts When There Is Nothing to Count: One Third and No Diagrams</strong></h1>
+<p>----&gt; <a href="../articles_physics/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $1/N=0.333$ at $N=3$, and no diagram is non-planar because there are no diagrams. The corner's distance is a number about content and not about a truncation. It fails the requirement that a corner's discarded piece be a term or a correction in its own coordinate — for the opposite reason from the strong sector's, where the series is deleted rather than never having existed.</p>
+<p>$$
+\boxed{\;\frac1N=0.333\ \text{(content)};\qquad
+\frac{1}{N^{2}}=0.111\ \text{(absent)};\qquad
+\text{the deletion is}\ \mathcal Q,\ \text{not a}\ 1/N\ \text{term}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-number-is-a-ratio-of-integers">1. The number is a ratio of integers</h3>
+<p>$1/N=1/3=0.333$, exact. It is not an error bar and not a truncation parameter, because there is no series behind it.</p>
+<h3 id="2-the-entropy-is-exact-too">2. The entropy is exact too</h3>
+<p>$$
+S_{\mathrm{colour}}=\ln N=\ln3=1.0986\ \text{nats}.
+$$</p>
+<p>The entropy is additive across factors because the Gaussian measure factorises. A non-planar diagram would add a correlation of weight $1/N^{2}=0.111$; here the coefficient is zero.</p>
+<h3 id="3-the-mismatch">3. The mismatch</h3>
+<p>The corner's coordinate is $1/N$. Its only deletion is the quantum potential</p>
+<p>$$
+\mathcal Q=\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+$$</p>
+<p>which carries $\hbar^{2}$ and no colour factor. The distance and the deletion are indexed by different quantities.</p>
+<h3 id="4-what-the-counting-counts">4. What the counting counts</h3>
+<p>Colour multiplies the print:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>group</th>
+<th>carriers</th>
+<th>colour copies</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>quarks</td>
+<td>$6$</td>
+<td>$18$</td>
+</tr>
+<tr>
+<td>leptons</td>
+<td>$6$</td>
+<td>$6$</td>
+</tr>
+<tr>
+<td>vectors</td>
+<td>$12$</td>
+<td>$12$</td>
+</tr>
+<tr>
+<td>scalar</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$25$</td>
+<td>$37$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Twenty-five carriers, thirty-seven colour-resolved lines. The excess twelve is content, and no vertex multiplies it further.</p>
+<h3 id="5-three-values-of-math19">5. Three values of $N$</h3>
+<p>At $N=3$, $1/N=0.333$ and $\ln3=1.0986$. At $N=1$, $1/N=1$ and $\ln1=0$: the leptons show that $N$ is content. As $N\to\infty$ only the entropy changes; no correlator does.</p>
+<h3 id="6-the-verdict">6. The verdict</h3>
+<p>A corner is a coordinate plus a deletion organised by it. Here both are present and they do not fit: the coordinate is content, the deletion is the quantum potential. The corner survives as a name and a number, and its distance no longer measures what it deletes.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim $1/N$ is undefined; it is a ratio of integers.</li>
+<li>It does not claim nothing is deleted; $\mathcal Q$ is.</li>
+<li>It does not claim the strong sector's series is absent; there it exists and is truncated.</li>
+<li>It does not claim the counting is wrong; it claims it counts copies.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The mean-field coordinate is $1/N=0.333$, a ratio of integers.</li>
+<li>No diagram is non-planar because there are no diagrams, so the number is not a truncation parameter.</li>
+<li>The colour entropy is $\ln3=1.0986$ nats, exact and additive.</li>
+<li>The corner's only deletion is the quantum potential, which carries $\hbar^{2}$ and no colour factor.</li>
+<li>So the corner's distance does not measure its deletion: the numbering survives and the meaning does not.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The mean-field corner's coordinate is $1/3$, a fact about content, while its only deletion is the quantum potential, a fact about $\hbar^{2}$, so the number that names the corner no longer measures what the corner removes.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the informational-sector development, the particular cases, the origin section, the fluid reading, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the integer ratio; the exact entropy; the mismatch of coordinate and deletion; the copy table; three values of $N$; the verdict.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

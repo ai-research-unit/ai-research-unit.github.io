@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Four Corners on Four Coordinates: The Only Category Without a Composite — Biquaternion Universe</title>
+  <meta name="description" content="Claim. SM: seven corners on six coordinates. QED: five on four. QCD: six on five. This layer: four on four. The excess is one wherever an acceleration…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="four-corners-on-four-coordinates-the-only-category-without-a-composite"><strong>Four Corners on Four Coordinates: The Only Category Without a Composite</strong></h1>
+<p>----&gt; <a href="../articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> SM: seven corners on six coordinates. QED: five on four. QCD: six on five. This layer: four on four. The excess is one wherever an acceleration exists. The price of this layer's arithmetic is that it cannot exhibit the order-dependence every coordinate-based category uses to justify its extra corner.</p>
+<p>$$
+\boxed{\;7-6=1,\qquad 5-4=1,\qquad 6-5=1,\qquad 4-4=0.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-coordinates-and-their-deletions">1. The four coordinates and their deletions</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>coordinate</th>
+<th>deleted term</th>
+<th>number</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>classical</td>
+<td>$\hbar$</td>
+<td>vacuum energy (a constant)</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>non-relativistic</td>
+<td>$v/c$</td>
+<td>$p^{4}/8m^{3}$</td>
+<td>$v^{2}/4$</td>
+</tr>
+<tr>
+<td>short wavelength</td>
+<td>$\varepsilon$</td>
+<td>packet diffraction</td>
+<td>$6.1\times10^{-12}$</td>
+</tr>
+<tr>
+<td>mean field</td>
+<td>$1/N$</td>
+<td>quantum potential</td>
+<td>$0.333$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Four coordinates, four corners, four numbers.</p>
+<h3 id="2-why-there-is-no-fifth">2. Why there is no fifth</h3>
+<p>A fifth corner would be a composite: two limits that do not commute. The only mechanism in the corpus that produces
+one is the Thomas rotation, and it needs an acceleration. The free layer has no force, so $\mathbf a=0$ and every
+pair of limits commutes.</p>
+<h3 id="3-the-pairs">3. The pairs</h3>
+<p>Four coordinates give $\binom{4}{2}=6$ pairs, and none is a composite. In the display the pair
+$(v/c,\ \text{acceleration})$ is one, and it prints the $(Z\alpha)^{2}$ of the non-relativistic corner of a bound
+state.</p>
+<h3 id="4-the-comparison">4. The comparison</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>corners</th>
+<th>coordinates</th>
+<th>excess</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Standard Model</td>
+<td>$7$</td>
+<td>$6$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>electrodynamics</td>
+<td>$5$</td>
+<td>$4$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>strong sector</td>
+<td>$6$</td>
+<td>$5$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>this layer</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The excess is a property of the dynamics, not of the counting. A force makes an acceleration, an acceleration makes
+a frame change, and a frame change makes an ordering.</p>
+<h3 id="5-the-informational-reading">5. The informational reading</h3>
+<p>The corners are independent, so their information is additive: four numbers, four statements, no correlation. A
+category with a composite has a correlated pair and prints a fifth number; this one has no fifth because no pair
+fails to commute.</p>
+<h3 id="6-the-price">6. The price</h3>
+<p>The layer cannot exhibit order-dependence. Its cards are four independent limits, and it has no card to show what
+the display shows with the Thomas half.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the layer is simpler in content; it is simpler in corner structure.</li>
+<li>It does not claim the display's count is wrong; it is right for a theory with forces.</li>
+<li>It does not claim the four coordinates are exhaustive of the layer; they are exhaustive of its corners.</li>
+<li>It does not claim the absence is an accident; it follows from the ray.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The free layer has four corners on four coordinates: action, speed, length and multiplicity.</li>
+<li>Each has a deleted term and a number, and the numbers do not multiply into a fifth.</li>
+<li>The other categories have one more corner than coordinates, and the excess is the Thomas composite.</li>
+<li>The composite needs an acceleration, and the free layer has none.</li>
+<li>So the layer is the only category without a composite, and that is the price of its arithmetic.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Four coordinates, four corners, no composite: the free layer cannot exhibit the Thomas ordering because it has no force to accelerate anything, and that is why its corner count is square.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the origin section's discussion of scales, the informational development, the neighbouring-categories comparison in full, the particular cases, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the four coordinates table; the missing fifth; the pairs; the comparison table; the informational reading; the price.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

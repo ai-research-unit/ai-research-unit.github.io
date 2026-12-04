@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$ — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Planarity is defined at fixed. With every coupling zero the product is zero for every, so the constraint cannot be imposed and the limit…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-constraint-that-cannot-be-imposed-math0-fixed-at-math1"><strong>The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Planarity is defined at fixed $g^{2}N$. With every coupling zero the product is zero for every $N$, so the constraint cannot be imposed and the limit degenerates into a limit of the content. The corner keeps its variable $1/N=0.333$ and loses the mechanism that once made it small; the only term it still deletes is the quantum potential.</p>
+<p>$$
+\boxed{\;g^{2}N=\lambda\ \text{fixed};\qquad g=0\ \Longrightarrow\ \lambda=0\ \text{for every}\ N;\qquad
+\text{the constraint is vacuous}.\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-constraint-does-in-the-strong-sector">1. What the constraint does in the strong sector</h3>
+<p>A ribbon diagram of genus $h$ and $V$ vertices weighs</p>
+<p>$$
+N^{2-2h}(g^{2}N)^{V}.
+$$</p>
+<p>Holding $\lambda=g^{2}N$ fixed while $N\to\infty$ keeps the vertex weight finite and suppresses every non-planar diagram by $N^{-2h}$. Planarity is then the leading term of a controlled expansion, not an assumption.</p>
+<h3 id="2-what-happens-at-math12">2. What happens at $g=0$</h3>
+<p>The product is zero for every $N$. There is no $\lambda$ to hold, and every diagram with $V\ge1$ weighs zero for every $h$ and every $N$. The topological expansion has exactly one term — the Gaussian determinant — and the constraint organises nothing.</p>
+<h3 id="3-the-degeneration">3. The degeneration</h3>
+<p>$$
+N\to\infty\ \text{at}\ \lambda=0
+$$</p>
+<p>is the same theory for every $N$: a multiplicity that multiplies nothing. The limit is a limit of the content, not of a coupling. That is the title in one sentence.</p>
+<h3 id="4-the-one-term-still-deleted">4. The one term still deleted</h3>
+<p>$$
+\mathcal Q=\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+$$</p>
+<p>the quantum potential. It vanishes when the field is mean-field classical, because the $N$ copies average. It is the only term the corner deletes. The non-planar weights and the topological series were never there to delete.</p>
+<h3 id="5-the-numbers">5. The numbers</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>strong sector</th>
+<th>here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1/N$ at $N=3$</td>
+<td>$0.333$</td>
+<td>$0.333$</td>
+</tr>
+<tr>
+<td>$g^{2}N$</td>
+<td>$\lambda\neq0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>non-planar weight</td>
+<td>$1/N^{2}=0.111$</td>
+<td>$0$ (no diagram)</td>
+</tr>
+<tr>
+<td>deleted term</td>
+<td>planar-order remainder</td>
+<td>$\mathcal Q$ only</td>
+</tr>
+</tbody>
+</table></div>
+<p>The same numeral $0.333$ in both columns, and only one of them is a correction's size.</p>
+<h3 id="6-the-content-reading">6. The content reading</h3>
+<p>Three colours per quark field, $12$ quark fields, $36$ copies, and no vertex multiplies them. $N_c=3$ is content; $N_c\to\infty$ is a case of the content. With no vertex, nothing depends on $N$ except the degeneracy of print.</p>
+<h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
+<ul>
+<li>It does not claim the planar limit is wrong; it claims it cannot be stated without a coupling.</li>
+<li>It does not claim the corner deletes nothing; it deletes $\mathcal Q$.</li>
+<li>It does not claim $1/N$ is meaningless; it is a number about content.</li>
+<li>It does not claim $N_c\to\infty$ is a theory here; it is a statement about a symbol.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The mean-field corner holds $g^{2}N$ fixed while $N$ grows, and that is what makes planarity a controlled expansion.</li>
+<li>With $g=0$ the product is zero for every $N$, so the constraint is vacuous and the expansion has one term.</li>
+<li>What remains is the variable $1/N=0.333$, a fact about content.</li>
+<li>The only term the corner still deletes is the quantum potential.</li>
+<li>So the corner degenerates into a limit of the content: three colours to many.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>At $g=0$ the planarity constraint $g^{2}N=\lambda$ is satisfied by every $N$ at $\lambda=0$, so the mean-field corner degenerates into a limit of the content, keeping $1/N=0.333$ and deleting only the quantum potential.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions preamble, the double-line construction, the fluid-equation section, the informational-sector section, the particular cases, the six checks, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the ribbon weight; the vacuous constraint; the degeneration; the quantum potential; the numbers table; the content reading.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

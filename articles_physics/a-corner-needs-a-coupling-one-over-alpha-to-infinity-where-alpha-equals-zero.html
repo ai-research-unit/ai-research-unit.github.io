@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Corner Needs a Coupling: $1/\alpha\to\infty$ Where $\alpha=0$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. The strong-coupling corner is reached by making a coupling large: as. In the free layer every coupling is zero. Is a limit, and what kind of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-corner-needs-a-coupling-math0-where-math1"><strong>A Corner Needs a Coupling: $1/\alpha\to\infty$ Where $\alpha=0$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The strong-coupling corner is reached by making a coupling large: $1/\alpha\to\infty$ as
+$\alpha\to\infty$. In the free layer every coupling is zero. Is $1/0$ a limit, and what kind of corner does a
+vanishing coupling define?</p>
+<p><strong>The claim.</strong> The strong-coupling corner is reached by making a coupling large; here all five are zero, and $1/0$
+is not a limit. The corner is absent from the definition rather than empty of content, which gives the corpus three
+verdicts on one corner: void in its first form above $M_{\mathrm{VR}}$, full in the strong sector, and undefinable
+here.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\alpha\to\infty\ \Longrightarrow\ \frac1\alpha\to0\ \text{(the corner)};
+\qquad \alpha\equiv0\ \Longrightarrow\ \frac10\ \text{is not a limit}.\;}
+$$</p>
+<p><strong>The four parts.</strong> (1) The corner is $1/\alpha\to\infty$; the coordinate is the inverse coupling. (2) The term it
+would delete is the perturbative series in $\alpha$, order by order; here the series has one term, the free one, and
+there is no $\alpha$ to order it by. (3) The number it prints is none: $1/0$ is undefined, not infinite. (4) What it
+refuses is a strong-coupling regime: a regime needs a coupling that can be made large, and the layer's is identically
+zero.</p>
+<p><strong>Standing.</strong> The five couplings are the strong coupling, the weak isospin coupling, the hypercharge coupling, the
+Yukawa couplings and the quartic. All five are zero. The comparison values are
+$\alpha=1/137.036=7.297\times10^{-3}$ and $\alpha_s(M_Z)=0.1181$, so $1/\alpha_s=8.47$. The anomaly is the triangle
+diagram, and the layer has no triangle.</p>
+<h2 id="the-gauge-promotion-the-anomaly-and-the-axioms">The Gauge Promotion, the Anomaly and the Axioms</h2>
+<p>The slot's three subjects meet at the coupling, and each of them says the same thing about zero.</p>
+<p><strong>The promotion.</strong> Promoting a global symmetry to a gauge symmetry means coupling the current to a gauge field with
+strength $g$. With $g=0$ the promotion produces a field that couples to nothing: a gauge structure without a vertex.
+That is <a href="../articles_physics/the-free-gauge-structure-invariance-without-a-vertex.html">the free gauge
+structure</a>'s subject, and its point is
+that the invariance survives the ray while the coupling does not.</p>
+<p><strong>The anomaly.</strong> The anomaly is the triangle diagram's failure to conserve a current. The triangle has three
+vertices; the layer has none. So the anomaly coefficient is zero, and it is zero for the trivial reason that the
+diagram does not exist. A reader may say the anomaly "cancels"; the sharper statement is that there is no triangle to
+cancel.</p>
+<p><strong>The axioms.</strong> The layer's axioms include $\alpha=0$ for all five couplings. An axiom cannot be made large. The
+strong-coupling corner is therefore not a limit the layer can take; it is a value the layer's definition excludes.</p>
+<p><strong>The corner's status.</strong> A corner is a limit of a coordinate inside the theory. Here the coordinate $1/\alpha$
+exists only as a formal expression at $\alpha=0$, and a formal expression with a zero denominator is not a
+coordinate. That is the article's first sentence in technical form.</p>
+<h2 id="the-effective-theory">The Effective Theory</h2>
+<p>The effective-theory language makes the difference between "large" and "undefined" precise, because it treats the
+coupling as a coordinate in a space.</p>
+<p><strong>The coupling space.</strong> A theory with a coupling $\alpha$ has a one-dimensional family of theories parametrised by
+it. The strong-coupling corner is the endpoint $\alpha=\infty$ of that family, and the free theory is the endpoint
+$\alpha=0$.</p>
+<p><strong>The endpoints.</strong> $\alpha=0$ is a perfectly good theory: it is the free one. $\alpha=\infty$ is a corner: the
+perturbative expansion fails there. The two endpoints are different kinds of object, and the layer sits exactly at
+the first.</p>
+<p><strong>The path.</strong> To approach $\alpha=\infty$ one needs a path in the coupling space, and the path is supplied by the
+renormalisation group. The layer's beta function is zero, so there is no path: the coupling does not move. The
+endpoint is not approached, it is occupied.</p>
+<p><strong>The consequence.</strong> The layer's position at $\alpha=0$ is not a limit point of the flow; it is a fixed point with
+no flow. The strong-coupling corner is therefore not "far away" in the layer; it is not on the same line.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p>The layer's origin is the ray, and the ray's output is the zero coupling.</p>
+<p><strong>The ray.</strong> The de-gauging sets the five couplings to zero. That is a definitional act: the layer is the display
+with the couplings removed.</p>
+<p><strong>The origin's arithmetic.</strong> Fifty-three vertices become zero; the running becomes zero; the anomaly becomes zero.
+Each of those is a consequence of $\alpha=0$ and not an independent fact.</p>
+<p><strong>The corner's absence.</strong> Because $\alpha=0$ is definitional, the strong-coupling corner is absent from the
+definition rather than empty of content. The distinction matters: an empty corner would have a coordinate and no
+term; an absent one has no coordinate at all.</p>
+<p><strong>The comparison with the other corners.</strong> The four corners of the previous article each have a coordinate the layer
+can form. This fifth candidate has only a formal expression. That is why the layer counts four corners and not five,
+and it is the same count as <a href="../articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html">the four-coordinates
+article</a> from the
+other side.</p>
+<h2 id="neighbouring-objects">Neighbouring Objects</h2>
+<p>The neighbouring object is the same corner in the other categories, and the corpus's three verdicts are the article's
+table.</p>
+<p><strong>The primordial phase.</strong> In its first form, above $M_{\mathrm{VR}}$, the corner is void: the coupling's running
+makes the strong regime unreachable, and the corner is not part of the phase's description.</p>
+<p><strong>The strong sector.</strong> The corner is full: $\alpha_s$ grows in the infrared, and the strong-coupling regime is where
+confinement lives. The corner is a real regime with real content.</p>
+<p><strong>This layer.</strong> The corner is undefinable: $\alpha\equiv0$, and $1/0$ is not a limit.</p>
+<p><strong>The table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>$\alpha$</th>
+<th>$1/\alpha$</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>primordial phase, above $M_{\mathrm{VR}}$</td>
+<td>running</td>
+<td>not reached</td>
+<td>void</td>
+</tr>
+<tr>
+<td>strong sector</td>
+<td>$0.1181$ at $M_Z$, growing</td>
+<td>$8.47$ and falling</td>
+<td>full</td>
+</tr>
+<tr>
+<td>this layer</td>
+<td>$0$</td>
+<td>undefined</td>
+<td>undefinable</td>
+</tr>
+</tbody>
+</table></div>
+<p>The three verdicts are the corpus's only three-valued statement about one corner, and the article records it as
+such.</p>
+<h2 id="the-solutions">The Solutions</h2>
+<p>The solutions are where the coupling's absence is most visible, because a strong-coupling regime is a statement
+about which solutions exist.</p>
+<p><strong>The solution set.</strong> The twenty-five carriers' free equations have the usual mode expansions: plane waves for the
+vectors and the scalar, spinors for the fermions. The coefficients are arbitrary complex numbers, and no $\alpha$
+appears in their equations.</p>
+<p><strong>Perturbation theory's premise.</strong> In the display a solution is written as a series in $\alpha$ around the free one,
+and the strong-coupling corner is where the series fails. Here the series has one term, and it is the free solution.</p>
+<p><strong>The would-be regime.</strong> A strong-coupling regime would be a set of solutions not obtainable by perturbing the free
+ones — confinement's bound states, for example. The layer's solution set is exactly the free one, so there is no
+regime to reach.</p>
+<p><strong>The number.</strong> Zero: the count of solutions that are not free solutions. It is the same zero as the vertex count and
+the diagram count, and it is why the corner is undefinable rather than merely distant.</p>
+<p><strong>What the corner refuses.</strong> A non-perturbative solution. The refusal is not a statement about difficulty; it is a
+statement about the definition of the solution set. The layer's solutions are the free ones because its equations
+are the free ones.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The electromagnetic value. $1/\alpha=137.036$, so $\alpha=7.297\times10^{-3}$.</li>
+<li>The strong value. $\alpha_s(M_Z)=0.1181$, so $1/\alpha_s=8.47$.</li>
+<li>The five couplings. All zero; the ray's output.</li>
+<li>The limit. $\alpha\to0^{+}$ gives $1/\alpha\to+\infty$ along every path, but $\alpha\equiv0$ has no path.</li>
+<li>The anomaly. The triangle has three vertices; the layer has $0$ of $53$, so the coefficient is zero by absence.</li>
+<li>The verdicts. Three categories, three verdicts: void, full, undefinable.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The strong-coupling corner is the endpoint $\alpha=\infty$ of a one-parameter family of theories. The free layer
+sits at the other endpoint, $\alpha=0$, and it sits there definitionally.</p>
+<p>At $\alpha\equiv0$ the expression $1/\alpha$ is undefined, not infinite, so the corner is absent from the definition
+rather than empty of content. A corner needs a coupling that can be varied.</p>
+<p>The corpus therefore has three verdicts on one corner: void in the primordial phase's first form, full in the strong
+sector, undefinable here.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\alpha$</td>
+<td>a coupling; zero for all five here</td>
+</tr>
+<tr>
+<td>$1/\alpha$</td>
+<td>the corner's coordinate</td>
+</tr>
+<tr>
+<td>$\alpha_s$</td>
+<td>the strong coupling, $0.1181$ at $M_Z$</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>the scale above which the primordial phase's first form is stated</td>
+</tr>
+<tr>
+<td>$53$</td>
+<td>the display's vertex count, zero here</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-free-gauge-structure-invariance-without-a-vertex.html">The Free Gauge Structure: Invariance Without a Vertex</a>. The promotion at zero coupling.</li>
+<li><a href="../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html">The Empty Diagram: The Free S-Matrix and Why There Is No Cross Section</a>. The triangle that would make the anomaly.</li>
+<li><a href="../articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html">Four Corners on Four Coordinates: The Only Category Without a Composite</a>. The count this article explains from the coupling side.</li>
+<li><a href="../articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html">The Zero Coefficient: Why the Free Layer Has No Beta Function</a>. The absent path in coupling space.</li>
+<li><a href="../articles_physics/decoupling-without-a-distance-the-corner-that-became-the-premise.html">Decoupling Without a Distance: The Corner That Became the Premise</a>. The other corner that is a definition.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
