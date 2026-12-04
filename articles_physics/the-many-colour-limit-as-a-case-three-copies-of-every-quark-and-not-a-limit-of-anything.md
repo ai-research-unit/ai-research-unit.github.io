@@ -150,11 +150,11 @@ limit".
 ## Checks
 
 1. The copies. $6$ quark fields $\times3=18$.
-2. The singlet ratio. $\mathcal O_{\mathrm{singlet}}=N_c\mathcal O_1=3\mathcal O_1$.
+2. The singlet ratio. $\langle\mathcal O\rangle_{\mathrm{singlet}}=N_c\langle\mathcal O\rangle_1=3\langle\mathcal O\rangle_1$.
 3. The coordinate. $1/N_c=0.333$.
 4. The entropy. $\ln3=1.0986$ nats.
 5. The per-copy entropy. $\ln3/3=0.366$ nats per colour.
-6. The limit's content. As $N_c\to\infty$, $\mathcal O_{\mathrm{singlet}}/\mathcal O_1\to\infty$ and every
+6. The limit's content. The ratio of the two expectations is $N_c$, so it diverges as $N_c\to\infty$, while every
    intensive ratio is constant; no coefficient of a $1/N$ series exists to converge.
 
 ## Summary

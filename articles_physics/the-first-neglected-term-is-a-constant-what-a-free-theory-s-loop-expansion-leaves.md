@@ -183,8 +183,9 @@ the exact sense in which the corner is invisible in the layer and visible in the
 4. The wave function. $Z=1+0$, so $\gamma=\tfrac12\mu\,\mathrm d\ln Z/\mathrm d\mu=0$.
 5. The Casimir pressure. $P=\pi^{2}\hbar c/(240L^{4})$; at $L=10^{-6}$ m,
    $P=\pi^{2}(3.16\times10^{-26})/(240\times10^{-24})=1.3\times10^{-3}$ Pa.
-6. The energy density. $|E|/A=\pi^{2}\hbar c/(720L^{3})=4.3\times10^{-4}$ J m$^{-3}$ at the same $L$, and the
-   product $P\cdot L=3|E|/A$ holds as it must for a Casimir energy.
+6. The energy per area. $|E|/A=\pi^{2}\hbar c/(720L^{3})=3.12\times10^{-25}/(7.2\times10^{-16})=4.3\times10^{-10}$
+   J m$^{-2}$ at the same $L$, and the product $P\cdot L=1.3\times10^{-9}$ J m$^{-2}$ equals $3|E|/A$, as it must
+   for a Casimir energy.
 
 ## Summary
 

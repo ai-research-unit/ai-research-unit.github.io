@@ -30,7 +30,7 @@ The entropy is additive across factors because the Gaussian measure factorises. 
 The corner's coordinate is $1/N$. Its only deletion is the quantum potential
 
 $$
-\mathcal Q=\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+\mathcal Q=-\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 which carries $\hbar^{2}$ and no colour factor. The distance and the deletion are indexed by different quantities.

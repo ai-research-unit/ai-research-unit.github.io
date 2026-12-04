@@ -1,0 +1,189 @@
+# __The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift__
+
+----> <a href="../articles_physics_simplified/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** This is the *The Regulator and the Subtraction* sub-slot of the non-relativistic limit, corner 3.
+Two corners print two small numbers: the loop corner prints $\alpha/\pi=2.32\times10^{-3}$ and the velocity corner
+prints $(Z\alpha)^{2}=5.3\times10^{-5}$. A calculation that carries both relics carries their product. Does the
+corpus ever quote that product, and what is it the size of?
+
+**The claim.** The composite's own remainder is the product of the two coordinates' first corrections,
+$2.32\times10^{-3}\times5.3\times10^{-5}=1.2\times10^{-7}$ relative, which in hydrogen is
+$1.7\times10^{-6}$ eV against the Lamb shift's $4.4\times10^{-6}$ eV. The two corrections cannot be quoted separately
+without their product, and the composite's error bar is a measured quantity.
+
+**The answer.**
+
+$$
+\boxed{\;
+\frac{\alpha}{\pi}\,(Z\alpha)^{2}=1.2\times10^{-7},
+\qquad
+13.6\ \mathrm{eV}\times1.2\times10^{-7}=1.7\times10^{-6}\ \mathrm{eV},
+\qquad
+E_{\mathrm{Lamb}}=4.4\times10^{-6}\ \mathrm{eV}
+\;}
+$$
+
+**What this article is not.** It is not a derivation of the Lamb shift; the corpus derives it in three terms
+elsewhere. It is not a claim that the product is a new Feynman diagram. It is not an article about the regulator
+proper, which is coordinate 1's subject; it is about the mixed term the composite produces and the corpus does not
+quote.
+
+**Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
+used are $\alpha=0.007297$ and $m_e=0.511$ MeV. The values assumed are the Rydberg $13.6$ eV and the Lamb shift
+$1057$ MHz, which is $4.4\times10^{-6}$ eV.
+
+## Two Remainders and Their Product
+
+Each corner has a first neglected term, and the composite has the product of the two.
+
+**The loop's first correction.** The loop corner expands in $\alpha/\pi$, and its first term is $2.3228\times10^{-3}$.
+For the electron anomalous moment the first term is $\alpha/2\pi$; for a vertex correction it is $\alpha/\pi$ with a
+different coefficient. The order of magnitude is the loop weight.
+
+**The velocity's first correction.** The non-relativistic corner expands in $(Z\alpha)^{2}$, and in hydrogen that is
+$5.325\times10^{-5}$. The first neglected term is the fine structure, a relative $3\times10^{-6}$ per unit of the
+coefficient.
+
+**The product.** A calculation that keeps one loop and one relativistic correction keeps both first terms, and their
+product is a second-order mixed term: $2.3228\times10^{-3}\times5.325\times10^{-5}=1.237\times10^{-7}$. That is the
+number.
+
+**Why it is easy to forget.** Each correction is quoted with its own small parameter. A paper that says "we include
+the one-loop correction and the relativistic correction" has, by that sentence, included the product. A paper that
+quotes the two remainders separately has not.
+
+**The order in $\alpha$.** The product is order $\alpha^{3}$ relative to the Born term, since $\alpha/\pi$ is one
+power and $(Z\alpha)^{2}$ is two. It sits beside the two-loop term, which is order $\alpha^{2}$, and below it. The
+mixed term is the third-order correction, and it is the one the composite owns.
+
+## What the Product Is the Size Of
+
+The product is not an abstraction. In hydrogen it is a specific energy, and that energy is the Lamb shift's scale.
+
+**The conversion.** Multiply the relative product by the binding energy:
+$13.6\ \mathrm{eV}\times1.237\times10^{-7}=1.68\times10^{-6}$ eV. In frequency, $1$ eV is $2.418\times10^{14}$ Hz, so
+this is $4.07\times10^{8}$ Hz, or $407$ MHz.
+
+**The Lamb shift.** The measured $2S_{1/2}$–$2P_{1/2}$ splitting is $1057$ MHz, or $4.37\times10^{-6}$ eV. The product
+is $39\%$ of it.
+
+**The comparison.** The leading Lamb terms in the corpus are the Uehling term at $-27$ MHz and the vertex term at
+$+1017$ MHz. The mixed product is $407$ MHz, between them in size and not equal to either. It is the term that the
+two leading terms' own corrections generate, and it is of the same order as the smaller of them.
+
+**What that means.** A calculation that includes the Uehling and vertex terms at leading order but drops the mixed
+term is dropping a $400$ MHz piece of a $1057$ MHz quantity. That is a $40\%$ error on the Lamb shift, which is why
+the corpus's three-term decomposition cannot be read as a leading-order truncation.
+
+**The table.** The decomposition is worth setting out.
+
+| term | order | size in hydrogen |
+|---|---|---|
+| Uehling | $\alpha(Z\alpha)^{2}$ | $-27$ MHz |
+| vertex | $\alpha(Z\alpha)^{2}$ | $+1017$ MHz |
+| mixed product | $(\alpha/\pi)(Z\alpha)^{2}$ | about $407$ MHz |
+| measured total | — | $1057$ MHz |
+
+## Why the Two Corrections Cannot Be Separated
+
+The product is not a third correction added to two. It is what the two corrections do when they act together, and the
+separation is a choice of bookkeeping.
+
+**The expansion.** Write the answer as a double series in $\alpha/\pi$ and $(Z\alpha)^{2}$:
+
+$$
+E=E_{0}\left[1+c_{10}\frac{\alpha}{\pi}+c_{01}(Z\alpha)^{2}
++c_{11}\frac{\alpha}{\pi}(Z\alpha)^{2}+\cdots\right].
+$$
+
+The $c_{11}$ term is the product. It is generated by diagrams that have both a loop and a relativistic vertex, and it
+is not optional once both corrections are kept.
+
+**The scheme dependence.** Which part of $c_{11}$ is called "loop" and which "relativistic" depends on the
+subtraction. The corpus's regulator article makes this point for the loop corner alone; the composite makes it for
+the pair. The sum is scheme-independent; the split is not.
+
+**Why the corpus quotes them separately anyway.** Because each corner is a separate article with a separate small
+parameter, and each article's error bar is its own. The composite article is the one that must add the product, and
+this is that article.
+
+**The measured error bar.** The Lamb shift is measured to about $10^{-5}$ relative, which is $10^{-2}$ MHz. The
+product's size, $407$ MHz, is known far better than that from the two parameters. The composite's error bar is
+therefore dominated by the measurement, not by the truncation: the mixed term is computable and the experiment is the
+limit.
+
+## The Subtraction
+
+The mixed term is a subtraction in the same sense as the loop's, and it is worth naming what is subtracted.
+
+**The divergent part.** The loop's ultraviolet divergence is removed by the mass and charge counterterms. The mixed
+term inherits that subtraction: its coefficient is finite only after the same counterterms are applied. There is no
+new divergence and no new counterterm.
+
+**The finite part.** What remains is the $c_{11}$ coefficient, which is a number times $\alpha/\pi\,(Z\alpha)^{2}$.
+The corpus's three-term Lamb decomposition is the finite part at leading order in each corner, and the mixed term is
+the next coefficient in the same expansion.
+
+**Why "nobody adds it".** Because the two corners are usually quoted in different articles with different error
+bars, and the product is nobody's first correction. It is the correction that appears when the two articles are read
+together, and reading them together is this article's job.
+
+## The Same Product in the Strong Sector
+
+The multiplication is not special to hydrogen. It is what any composite of two corners does, and in the strong
+sector the product is not small.
+
+**The analogue.** For a heavy quarkonium state the two corners are the loop weight $\alpha_s/\pi$ and the velocity
+weight $v^{2}/c^{2}$. For charmonium, $v^{2}/c^{2}\approx0.2$ and $\alpha_s/\pi\approx0.035$, so the product is
+$7\times10^{-3}$: thirteen orders larger than the hydrogen product.
+
+**Why the product is large there.** The velocity corner in charmonium is not a small parameter; $v/c\approx0.45$. The
+composite's mixed term is then comparable to the leading corrections, and the double expansion is badly ordered.
+
+**The lesson.** The product $\alpha/\pi\,(Z\alpha)^{2}=1.2\times10^{-7}$ is small because hydrogen is doubly
+non-relativistic and weakly coupled. The same bookkeeping in a strongly coupled bound state gives a large mixed term,
+which is why the corpus does not use the composite corner for quarkonium.
+
+## The Refusal
+
+The composite refuses three simplifications.
+
+**It refuses to quote the two remainders without the product.** A calculation that carries both corners and reports
+only $\alpha/\pi$ and $(Z\alpha)^{2}$ has understated its own accuracy by a factor of about $20$ in the mixed term.
+
+**It refuses to assign the product to one corner.** The product is not a loop correction to the velocity expansion or
+a velocity correction to the loop. It is the mixed term, and its split is scheme-dependent.
+
+**It refuses to treat the Lamb shift as a leading-order quantity.** The measured $1057$ MHz is a sum of terms of
+comparable size, and the mixed product is $39\%$ of it. The three-term decomposition is a decomposition, not a
+truncation.
+
+**What remains.** The product is $1.2\times10^{-7}$ relative, $1.7\times10^{-6}$ eV in hydrogen, and the Lamb shift
+is $4.4\times10^{-6}$ eV. Those three numbers are the article.
+
+## What This Article Adds
+
+The corpus quotes $\alpha/\pi$ in the loop articles and $(Z\alpha)^{2}$ in the non-relativistic articles, and it
+decomposes the Lamb shift into Uehling and vertex terms. What is not already there is the statement that the two
+first corrections multiply, that the product is $1.2\times10^{-7}$ relative and $1.7\times10^{-6}$ eV in hydrogen, and
+that this is $39\%$ of the Lamb shift. The one thing this article adds is that multiplication and its number.
+
+## Notation
+
+| symbol | meaning |
+|---|---|
+| $\alpha/\pi$ | the loop's first correction, $2.32\times10^{-3}$ |
+| $(Z\alpha)^{2}$ | the velocity's first correction, $5.3\times10^{-5}$ |
+| $c_{11}$ | the mixed coefficient in the double expansion |
+| $1057$ MHz | the measured Lamb shift, $4.4\times10^{-6}$ eV |
+
+## Further Reading
+
+- [The Lamb Shift in Three Terms: Uehling $-27$ MHz, Vertex $+1017$ MHz and the Sign of the Total](../articles_physics/the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html). The decomposition this article multiplies.
+- [Two Couplings, One Corner: $\alpha_s/\pi$ Sets Every Mixed Budget](../articles_physics/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget.html). The same product in a different sector.
+- [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha/2\pi$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The loop weight the product uses.
+- [$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem](../articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html). The coordinate whose square enters the product.

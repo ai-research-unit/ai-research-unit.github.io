@@ -22,7 +22,7 @@ $$
 
 **The four parts.** (1) The corner is $1/N\to0$; the coordinate is the inverse colour number, and in the strong
 sector it is tied to the coupling by the planarity constraint. (2) The term it deletes is the quantum potential,
-$\tfrac{\hbar^{2}}{2m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ in the polar form of the free density, which vanishes
+$-\tfrac{\hbar^{2}}{2m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ in the polar form of the free density, which vanishes
 in the mean field; the weight it would need in order to delete anything else, $g^{2}N$, is zero. (3) The number it
 prints is $0.333$ for $1/N$ at $N=3$, and $0$ for the coupling; the product is $0$. (4) What it refuses is a
 topological expansion: with no vertex there is nothing to draw at any order.
@@ -43,10 +43,12 @@ $(i,\bar j)$, and a diagram becomes a ribbon graph. The ribbon graph can be draw
 weight of the diagram is
 
 $$
-N^{2-2h}\,(g^{2}N)^{V},
+N^{2-2h}\,\lambda^{V},\qquad \lambda=g^{2}N,
 $$
 
-where $V$ is the number of vertices, and the sum over diagrams organises into a topological expansion in $1/N$.
+where $V$ is the number of vertices and $h$ the genus of the surface the ribbon graph is drawn on. The vertex power
+is schematic — what matters is that every vertex carries at least one factor of $\lambda$ — while the genus enters
+exactly, as the factor $N^{-2h}$. The sum over diagrams organises into a topological expansion in $1/N$.
 
 **The constraint.** Holding $g^{2}N=\lambda$ fixed while $N\to\infty$ keeps the vertex weight finite and suppresses
 every non-planar diagram by $N^{-2h}$. Planarity is therefore not an assumption; it is the leading term of a
@@ -65,11 +67,13 @@ coupling. That is the article's title in one sentence.
 carries one term that the mean field removes,
 
 $$
-\mathcal Q=\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+\mathcal Q=-\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
-the quantum potential. It vanishes when the field is classical in the large-$N$ sense, because the $N$ copies
-average and the fluctuation's Laplacian is suppressed. So the corner's deletion is real: it is $\mathcal Q$, and it
+the quantum potential of the scalar $h$. Its sign is the one the guidance equation carries in [the
+trajectory article](../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html). It
+measures the curvature of the amplitude, and the amplitude's fluctuation about the mean field is $O(N^{-1/2})$, so
+$\mathcal Q$ is suppressed by the same counting and vanishes in the mean-field limit. So the corner's deletion is real: it is $\mathcal Q$, and it
 is the only term the corner can be said to delete. Everything else the strong sector's corner deletes — the
 non-planar diagrams, the $1/N^{2}$ weights, the topological series — was never there.
 
@@ -119,7 +123,7 @@ The particular cases are the values of $N$, and the layer has three of them.
 
 **The quarks.** $N_c=3$, so $1/N=0.333$. The number is exact and has no error.
 
-**The leptons.** $N=1$, so $1/N=1$: the mean-field variable is at its maximum, and the "corner" is not even
+**The leptons.** A colourless carrier has one colour copy, so $N=1$ and $1/N=1$: the mean-field variable is at its maximum, and the "corner" is not even
 approached. The leptons are the layer's demonstration that $1/N$ is content and not a coupling, because a coupling
 could be turned up.
 
@@ -143,8 +147,8 @@ $$
 $$
 
 **The mean field.** $\mathcal Q$ is the only term carrying $\hbar^{2}$, and it vanishes when $\rho$ is smooth on the
-scale $\hbar/p$. The large-$N$ reading is the same statement: many copies average, and the average's Laplacian is
-suppressed by $1/N$.
+scale $\hbar/p$. The large-$N$ reading is the same statement: the collective field's fluctuation about its mean is
+$O(N^{-1/2})$, $\mathcal Q$ is built from that fluctuation's derivatives, and the term disappears in the limit.
 
 **What the equation becomes.** Without $\mathcal Q$ the equation is the classical Hamilton–Jacobi equation and the
 fluid is the classical one. The corner's deletion is visible as the disappearance of one term from one equation, and
@@ -161,8 +165,8 @@ flow's divergence. The refusal is structural.
 3. The strong sector's suppression. A non-planar diagram is suppressed by $1/N^{2}=0.111$ relative to the planar
    one.
 4. The free layer's suppression. The same ratio is $0$, because the diagram does not exist.
-5. The vertex weight. $N^{2-2h}(g^{2}N)^{V}$ with $g=0$ and $V\ge1$ is zero for every $h$ and every $N$.
-6. The content. Three colours per quark field; $12$ quark fields $\times3=36$ copies, and no vertex multiplies them.
+5. The vertex weight. $N^{2-2h}\lambda^{V}$ with $g=0$, so $\lambda=0$, is zero for every $h$, every $N$ and every $V\ge1$.
+6. The content. Three colours per quark field; six quark fields $\times3=18$ one-colour copies, and no vertex multiplies them.
 
 ## Summary
 

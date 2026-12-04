@@ -101,7 +101,7 @@ converging at the rate $t$ predicts.
 **Why the overshoot has a sign.** The one-loop term is positive and the two-loop term is negative, so one loop is
 too large. The alternation is not universal, but for this observable the first two coefficients have opposite signs,
 and the magnitude of the second is $0.657$ times the first in units of $t$. That ratio is what makes the one-loop
-term $99.85\%$ rather than $99.99\%$ of the answer.
+term $100.15\%$ of the measurement, with the measurement $99.85\%$ of the term, rather than $99.99\%$.
 
 **The remainder's remainder.** After four loops the truncation is below $10^{-13}$, which is smaller than the
 measurement's uncertainty. The series has therefore been computed past the experimental precision, and the

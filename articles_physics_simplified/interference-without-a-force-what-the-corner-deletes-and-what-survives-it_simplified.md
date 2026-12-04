@@ -3,11 +3,11 @@
 ----> <a href="../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Two paths in the layer are two straight lines, and the term between them is the cross term $2|A_1||A_2|\cos\Delta\varphi$. The corner keeps each intensity transport and the geometric phase difference, and its remainder is the same order as the fringe spacing. So the corner is exact exactly when the fringes are unresolved: the edge is in the detector, not in the density.
+**Claim.** Two paths in the layer are two straight lines, and the term between them is the cross term $2|A_1||A_2|\cos\Delta\varphi$. The corner keeps each intensity transport and the geometric phase difference, and deletes the cross term: in the strict ray limit the tubes are disjoint and the cross term is exactly zero. The fringes exist only where the diffraction spreads overlap, so the corner is exact precisely where the fringes are absent — a condition on the apparatus, not on the density.
 
 $$
-\boxed{\;\Delta x=\frac{\lambda L}{d}=\frac{4\pi^{2}\varepsilon L^{2}}{d};
-\qquad \text{remainder}\sim\varepsilon\ \text{in apparatus units}.\;}
+\boxed{\;\Delta x=\frac{\lambda L}{d};\qquad
+\text{corner exact}\iff d\gg w+\frac{\lambda L}{w}.\;}
 $$
 
 ## The Load-Bearing Ideas
@@ -27,13 +27,13 @@ would have to diffract into each other.
 $$
 \Delta x=\frac{\lambda L}{d},
 \qquad
-\lambda=2\pi\lambda_m,
-\qquad
-\Delta x=\frac{4\pi^{2}\varepsilon L^{2}}{d}.
+\lambda=2\pi\lambda_m\ \text{(Compton)}\quad\text{or}\quad \lambda_{\mathrm{dB}}=2\pi\lambda_m\frac{c}{v}\ \text{(matter wave)}.
 $$
 
-At $L=1$ cm, $d=1$ mm the electron gives $2.43\times10^{-11}$ m. The factor $4\pi^{2}$ is the convention's; the
-scaling — $\varepsilon$ times the apparatus — is the physics.
+At $L=1$ cm and $d=1$ mm the electron gives $2.43\times10^{-11}$ m with its Compton wavelength and
+$1.2\times10^{-8}$ m with its $1$ eV de Broglie wavelength. The corner's own parameter $\varepsilon$ enters through
+the Compton length and must be multiplied by $c/v$ to give the pattern's wavelength: $\varepsilon$ alone does not
+print the spacing, and that is why the corner's edge is a statement about the apparatus.
 
 ### 3. The transport survives
 
@@ -43,8 +43,10 @@ approximates each path separately.
 
 ### 4. The error sits where the tubes overlap
 
-The tubes overlap over the diffraction width, of order $\varepsilon L$, and that is exactly the width over which the
-fringes are defined. So the error and the fringes have the same support.
+Each tube spreads by diffraction to a width $\lambda L/w$ at the screen, with $w$ the slit width; the tubes overlap
+where that spread reaches the separation $d$. The fringes live in exactly that region, so the corner's error is not a
+small displacement of a fringe but the fringes' existence. The corner is exact when $d\gg w+\lambda L/w$, which is
+a statement about the slits and the distance.
 
 ### 5. The numbers
 
@@ -54,33 +56,35 @@ fringes are defined. So the error and the fringes have the same support.
 | top | $7.2\times10^{-18}$ m | $7.2\times10^{-17}$ m |
 | photon | apparatus's | apparatus's (not this corner) |
 
-For the electron the spacing is resolvable by a nanometre detector, so the corner's error is visible in the same
-measurement. For the top it is not, and the corner is excellent — the same statement.
+For the electron the spacing is tens of picometres with the Compton wavelength and ten nanometres with the de
+Broglie one; for the top it is smaller by the mass ratio. The corner is excellent for both when the beams are
+geometrically separated, and that is the condition the apparatus must meet.
 
 ### 6. The edge
 
-There is no regime in which the fringes are resolved and the corner's error is invisible, because both are the same
-order. That is why the edge of this corner is a property of the detector, and why it belongs to the
-neighbouring-objects slot rather than to the density.
+The fringes and the error have the same support: both live in the region where the diffraction spreads of the two
+tubes meet. The corner is exact where they do not meet, and there the fringes are absent. The condition is
+$d\gg w+\lambda L/w$, a relation among the slit width, the separation and the distance — which is why the edge of
+this corner is a property of the apparatus and not of the density.
 
 ## What the Article Does Not Claim
 
 - It does not claim interference is deleted; the geometric phase is kept and the fringes are predicted.
 - It does not claim the cross term is zero everywhere; it is zero where the tubes do not overlap.
 - It does not claim the optical case is this corner; the photon has no coordinate.
-- It does not hide the $4\pi^{2}$; it flags it as the definition's convention.
+- It does not claim $\varepsilon$ alone prints the spacing; the pattern's wavelength is the de Broglie one.
 
 ## Five-Sentence Summary
 
 1. Two paths give two intensities and a cross term.
 2. The corner keeps the intensities and the geometric phase, and deletes the cross term's support.
-3. The fringe spacing is $\varepsilon$ times the apparatus, the same order as the corner's remainder.
-4. So the corner is exact exactly when the fringes are unresolved.
-5. The edge of the corner is therefore in the detector.
+3. The fringes and the corner's error occupy the same overlap region.
+4. So the corner is exact exactly where the tubes are disjoint and the fringes absent.
+5. The edge of the corner is therefore in the apparatus.
 
 ## One-Sentence Version
 
-The free corner keeps the intensity transport and the geometric phase of two paths and loses the cross term over the same region where the fringes live, so its error is only as invisible as the detector is coarse.
+The free corner keeps the intensity transport and the geometric phase of two paths and loses the cross term over the same region where the fringes live, so it is exact only where the apparatus separates the beams enough that no fringe exists.
 
 ## What This Simplification Omits
 

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** The non-relativistic corner's value in hydrogen is $(Z\alpha)^2=5.3\times10^{-5}$, the most accurately tested expansion parameter in physics. But the value is a fact about a bound state bound by $13.6$ eV inside a carrier of $938$ MeV, a ratio $1.4\times10^{-8}$ that none of the nineteen parameters fixes. The density cannot state hydrogen without importing the proton.
+**Claim.** The non-relativistic corner's value in hydrogen is $(Z\alpha)^2=5.3\times10^{-5}$, the most accurately tested expansion parameter in physics. But the value is a fact about a bound state bound by $13.6$ eV inside a carrier of $938$ MeV, a ratio $1.4\times10^{-8}$ whose numerator the parameters fix and whose denominator, the $938$ MeV, none of them fixes. The density cannot state hydrogen without importing the proton.
 
 $$
 \boxed{\;
@@ -48,12 +48,16 @@ The corner's value is the same in all four, because it depends on the charge and
 
 The Rydberg uses the reduced mass, so the proton shifts the binding by $m_e/(m_e+m_p)=5.4\times10^{-4}$: $7.4\times10^{-3}$ eV. That is ten times the corner's parameter $5.3\times10^{-5}$. The proton's charge radius and magnetic moment are two further imports. The best-tested corner is the one most dependent on what the density does not contain.
 
+### 7. The corner still applies
+
+The refusal is not a failure of the limit. The corner is exact about a Coulomb solution once the proton is supplied as a point charge, a mass and a moment. What it cannot do is supply those three itself. The application is therefore conditional: exact given the import, silent about where the import comes from.
+
 ## What Is Not Claimed
 
 - It does not claim the non-relativistic corner is wrong in hydrogen; hydrogen is its best case.
 - It does not model the proton or add a proton field to the density.
 - It does not claim the corner's value differs between hydrogen and positronium; the value is the same.
-- It does not give a closed form for a many-electron atom; the hydrogen value is the stated case.
+- It does not give a closed form for a many-electron atom, and it does not claim the proton is elementary: the proton is a bound state of QCD, imported as such.
 
 ## Five-Sentence Summary
 
@@ -69,6 +73,8 @@ The best-tested corner in physics prints $(Z\alpha)^2=5.3\times10^{-5}$ for a bo
 
 ## What This Simplification Omits
 
-- The derivation of the Rydberg formula, the fine-structure comparison, the proton radius and magnetic moment, and the further reading.
+- The derivation of the Rydberg formula and of the fine-structure comparison.
+- The numerical values of the proton radius and magnetic moment.
+- The reduced-mass derivation and the further reading.
 
 Kept: the velocity parameter; the second-order test; the solution-not-density point; the two small numbers; the bound-state table; the proton's double entry.

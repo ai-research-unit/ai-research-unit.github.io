@@ -142,7 +142,7 @@ mass to exist.
 
 1. The electron. $\lambda_e=3.862\times10^{-13}$ m gives
    $\varepsilon=6.1\times10^{-12}$ at $L=1$ cm.
-2. The $W$. $\lambda_W=1.973\times10^{-13}/80.377=2.45\times10^{-18}$ m, so
+2. The $W$. $\lambda_W=1.973\times10^{-13}/8.038\times10^{4}=2.45\times10^{-18}$ m (MeV·m over MeV), so
    $\varepsilon=3.9\times10^{-17}$ at $1$ cm.
 3. The top. $\lambda_t=1.973\times10^{-13}/172760=1.14\times10^{-18}$ m, so $\varepsilon=1.8\times10^{-17}$.
 4. The scalar. $\lambda_h=1.973\times10^{-13}/125250=1.58\times10^{-18}$ m, so $\varepsilon=2.5\times10^{-17}$.

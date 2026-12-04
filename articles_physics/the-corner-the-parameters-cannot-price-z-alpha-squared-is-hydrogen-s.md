@@ -11,8 +11,9 @@ physics. But hydrogen is a bound state of an electron and a proton, and the prot
 fields of the display. What is the corner's value a fact about, and can the density state it without leaving itself?
 
 **The claim.** The corner's value is a fact about a bound state bound by $13.6$ eV inside a carrier of $938$ MeV, a
-ratio $1.4\times10^{-8}$ that none of the nineteen parameters fixes. The best-tested corner in physics is the one this
-density cannot state without leaving itself, and the missing object is the proton.
+ratio $1.4\times10^{-8}$ whose numerator the parameters fix and whose denominator, the $938$ MeV, none of them fixes.
+The best-tested corner in physics is the one this density cannot state without leaving itself, and the missing object
+is the proton.
 
 **The answer.**
 
@@ -80,8 +81,7 @@ $1.4\times10^{-8}$ of the carrier's rest energy. That ratio is the small number 
 treatment of the *nucleus* excellent, and it is not one of the nineteen. It is a ratio of two scales, one of which the
 density does not own.
 
-**The two small numbers.** $(Z\alpha)^{2}=5.3\times10^{-5}$ is the electron's velocity squared; $13.6\ \mathrm{eV}/938\
-\mathrm{MeV}=1.4\times10^{-8}$ is the binding over the proton mass. The first is the corner's parameter; the second is
+**The two small numbers.** $(Z\alpha)^{2}=5.3\times10^{-5}$ is the electron's velocity squared, and $13.6\ \mathrm{eV}$ over $938\ \mathrm{MeV}$ is $1.4\times10^{-8}$, the binding over the proton mass. The first is the corner's parameter; the second is
 the ratio that makes the proton slow. Both are small, and only the first is a coordinate.
 
 ## What the Density Can and Cannot State

@@ -31,7 +31,7 @@ axioms, so the corner is taken once, at the definition, and not as a limit. The 
 ### 4. The display's decoupling number
 
 $$
-\left(\frac{E}{m_t}\right)^{2}=\left(\frac{1}{173000}\right)^{2}=3.3\times10^{-11}
+\left(\frac{E}{m_t}\right)^{2}=\left(\frac{1}{172.8}\right)^{2}=3.3\times10^{-5}
 \quad(E=1\ \mathrm{GeV}).
 $$
 

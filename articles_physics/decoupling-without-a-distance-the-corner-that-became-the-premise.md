@@ -125,8 +125,8 @@ action, the mass and the speed, the mass and the length, the colour number. Each
 **The fifth.** $p/\Lambda$ is not. That is the article's structural statement: the layer has four coordinates and
 one premise, and the premise is the corner that other categories take as a limit.
 
-**The decoupling number.** In the display the top's decoupling correction at $1$ GeV is
-$(E/m_t)^{2}=(1/172800)^{2}=3.3\times10^{-11}$. It is a number because both $E$ and $m_t$ are in the display. Here $m_t$ is a
+**The decoupling number.** In the display the top's decoupling correction at $E=1$ GeV is
+$(E/m_t)^{2}=(1/172.8)^{2}=3.3\times10^{-5}$. It is a number because both $E$ and $m_t$ are in the display. Here $m_t$ is a
 row and $E$ is a solution's momentum, but there is no heavier scale to decouple from — the top is not integrated out,
 it is present.
 
@@ -138,7 +138,8 @@ limit.
 
 1. The rows. $\Lambda$ appears in $0$ of the $29$ rows.
 2. The parameters. $\Lambda$ appears in $0$ of the $10$ parameters.
-3. The display's decoupling correction. $(E/m_t)^{2}=(1/173000)^{2}=3.3\times10^{-11}$ at $1$ GeV.
+3. The display's decoupling correction. $E/m_t=1/172.8=5.79\times10^{-3}$, so $(E/m_t)^{2}=3.3\times10^{-5}$ at
+   $E=1$ GeV.
 4. The heavy states. None in the layer: the $W$, the $Z$ and the top are rows, not integrated-out states.
 5. The running. $\beta=0$ exactly, so there is no logarithmic distance in scale.
 6. The premise. The census $d\le4$ is one of the layer's axioms, so the corner is taken once, at the definition.

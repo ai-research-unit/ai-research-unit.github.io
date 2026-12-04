@@ -150,8 +150,8 @@ cleanly: there is nothing else to set it.
 3. The top. $\sqrt{2(1)/(172.8\times10^{9})}=3.40\times10^{-6}$.
 4. The ratio. $1.98\times10^{-3}/3.40\times10^{-6}=582$, and $582^{2}=3.39\times10^{5}\approx m_t/m_e$.
 5. The neutrino. $m=0$ gives $v/c=1$ for every $T$; the corner is unavailable, not merely inaccurate.
-6. The fixed-momentum case. $v/c=p/(mc)$ gives $1.96\times10^{-6}$ for the electron and $5.8\times10^{-9}$ for the
-   top, a ratio $3.38\times10^{5}$.
+6. The fixed-momentum case. $v/c=pc/(mc^{2})$ at $pc=1$ eV gives $1.96\times10^{-6}$ for the electron and
+   $5.8\times10^{-12}$ for the top, a ratio $3.38\times10^{5}$ — the mass ratio, as it must be.
 
 ## Summary
 

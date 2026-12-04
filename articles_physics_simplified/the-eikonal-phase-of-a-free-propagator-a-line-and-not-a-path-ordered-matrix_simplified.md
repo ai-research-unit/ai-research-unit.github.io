@@ -41,11 +41,12 @@ The surplus in the second row — eight generators, nine entries — is the inte
 ### 4. The accumulated phase is the corner's number
 
 $$
-\Phi=\frac{p\cdot L}{\hbar}=\frac{2\pi L}{\lambda}=\frac1\varepsilon
+\Phi=\frac{2\pi L}{\lambda_m}=\frac1\varepsilon
 =1.6\times10^{11}\ \text{rad}
 $$
 
-for the electron at $1$ cm. It is large, and it is what the eikonal expansion is in.
+for the electron at $1$ cm: the number of reduced carrier wavelengths in the apparatus, equal to $pL/\hbar$ when
+$p=mc$. It is large, and it is what the eikonal expansion is in.
 
 ### 5. Three phases and why two are absent
 
@@ -70,7 +71,8 @@ because there is no connection. That is the whole object: a line, a phase, and a
 2. The phase is a $\mathrm{U}(1)$ number because there is no connection to order along the path.
 3. The strong sector's Wilson line is an $\mathrm{SU}(3)$ matrix because the gluons do not commute.
 4. The dimension count — one entry against nine — is the interaction the ray deleted.
-5. The accumulated phase is $1.6\times10^{11}$ rad for the electron at one centimetre.
+5. The accumulated phase is $2\pi L/\lambda_m=1.6\times10^{11}$ rad for the electron at one centimetre, the
+   reciprocal of $\varepsilon$.
 
 ## One-Sentence Version
 

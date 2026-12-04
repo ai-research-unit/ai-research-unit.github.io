@@ -79,16 +79,20 @@ $$
 
 and the composition is symmetric in the two. The order does not matter, and there is no rotation.
 
-**Non-collinear boosts.** Two boosts of rapidities $\theta_1,\theta_2$ at an angle $\phi$ compose to a boost plus a
-rotation of angle $\Omega$ with
+**Non-collinear boosts.** Two boosts of rapidities $\theta_1,\theta_2$ whose directions meet at an angle $\phi$
+compose to a boost plus a rotation about the axis $\hat n_1\times\hat n_2$: the axis is perpendicular to both boost
+directions, so the rotation is a rotation of the spatial frame and not a further boost. The angle is zero if and only
+if $\phi=0$ or $\theta_1=0$ or $\theta_2=0$; a collinear pair and a single boost are the two ways to have no
+rotation.
+
+For small rapidities the angle has the closed form
 
 $$
-\cos\Omega=1-\frac{\sin^{2}\phi\,\sinh^{2}\theta_1\sinh^{2}\theta_2}
-{(1+\cosh\theta_1\cosh\theta_2)^{2}} .
+\Omega\approx\tfrac12\,\theta_1\theta_2\sin\phi ,
 $$
 
-For small rapidities $\Omega\approx\tfrac12\theta_1\theta_2\sin\phi$. The formula is the composite corner's $\tfrac12$
-in closed form.
+which is the composite corner's $\tfrac12$ at leading order in the rapidities. The general angle has no polynomial
+form, and the article needs only the two statements above: the axis, and the coefficient.
 
 **The free trajectory.** Its rapidity is constant, so one of $\theta_1,\theta_2$ is zero at every step and $\Omega$
 is zero. The trajectory samples one frame, not a sequence of frames.

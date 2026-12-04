@@ -5,9 +5,9 @@
 
 ## Introduction
 
-**The question.** The strong-coupling corner is reached by making a coupling large: $1/\alpha\to\infty$ as
-$\alpha\to\infty$. In the free layer every coupling is zero. Is $1/0$ a limit, and what kind of corner does a
-vanishing coupling define?
+**The question.** The strong-coupling corner is reached by making a coupling large: $\alpha\to\infty$, which is
+$1/\alpha\to0$ from the positive side. In the free layer every coupling is zero. Is $1/0$ a limit, and what kind of
+corner does a vanishing coupling define?
 
 **The claim.** The strong-coupling corner is reached by making a coupling large; here all five are zero, and $1/0$
 is not a limit. The corner is absent from the definition rather than empty of content, which gives the corpus three
@@ -21,11 +21,17 @@ $$
 \qquad \alpha\equiv0\ \Longrightarrow\ \frac10\ \text{is not a limit}.\;}
 $$
 
-**The four parts.** (1) The corner is $1/\alpha\to\infty$; the coordinate is the inverse coupling. (2) The term it
-would delete is the perturbative series in $\alpha$, order by order; here the series has one term, the free one, and
-there is no $\alpha$ to order it by. (3) The number it prints is none: $1/0$ is undefined, not infinite. (4) What it
+**The four parts.** (1) The corner is $\alpha\to\infty$, equivalently $1/\alpha\to0$; the coordinate is the
+inverse coupling. (2) The term it would delete is the perturbative series in $\alpha$, order by order; here the
+series has one term, the free one, and there is no $\alpha$ to order it by. (3) The number it prints is none: $1/0$ is undefined, not infinite. (4) What it
 refuses is a strong-coupling regime: a regime needs a coupling that can be made large, and the layer's is identically
 zero.
+
+**Why the title says $1/\alpha\to\infty$.** The corner requires $\alpha\to\infty$. The layer sits at $\alpha=0$,
+and there the inverse diverges in the opposite direction: $1/\alpha\to+\infty$ as $\alpha\to0^{+}$. So the title
+names the failure rather than the corner. What the corner needs is an inverse that *vanishes*; what the layer has is
+an inverse that *blows up*. The two ends of the coupling line are not symmetric, because one is a theory and the
+other is a limit, and $1/0$ is at neither.
 
 **Standing.** The five couplings are the strong coupling, the weak isospin coupling, the hypercharge coupling, the
 Yukawa couplings and the quartic. All five are zero. The comparison values are
@@ -146,7 +152,8 @@ are the free ones.
 1. The electromagnetic value. $1/\alpha=137.036$, so $\alpha=7.297\times10^{-3}$.
 2. The strong value. $\alpha_s(M_Z)=0.1181$, so $1/\alpha_s=8.47$.
 3. The five couplings. All zero; the ray's output.
-4. The limit. $\alpha\to0^{+}$ gives $1/\alpha\to+\infty$ along every path, but $\alpha\equiv0$ has no path.
+4. The limit. $\alpha\to0^{+}$ gives $1/\alpha\to+\infty$ along every path, but $\alpha\equiv0$ has no path; the
+   corner's own expression $1/\alpha\to0$ is at the far end, $\alpha\to\infty$.
 5. The anomaly. The triangle has three vertices; the layer has $0$ of $53$, so the coefficient is zero by absence.
 6. The verdicts. Three categories, three verdicts: void, full, undefinable.
 

@@ -159,8 +159,8 @@ a defect; it is the reason the plan counts four coordinates and not five.
 
 ## Checks
 
-1. The row count. $4$ curvature rows $+12$ fermion kinetic rows $+4$ scalar-and-Proca rows $+9$ mass rows $=29$;
-   no row carries $\hbar$.
+1. The row count. $4$ curvature rows $+12$ fermion kinetic rows $+9$ fermion mass rows $+2$ Proca masses $+1$
+   scalar kinetic $+1$ scalar mass $=29$; no row carries $\hbar$.
 2. The conversion. $\hbar c=(1.054572\times10^{-34})(2.997924\times10^{8})=3.1615\times10^{-26}$ J m
    $=197.327$ MeV fm.
 3. The electron length. $\hbar c/(m_ec^{2})=3.862\times10^{-13}$ m, from

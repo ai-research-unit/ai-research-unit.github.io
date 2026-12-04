@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The ray zeroes $g$, $g_{\mathrm Y}$, $y_f$ and the quartic — but an operator such as $(H^{\dagger}H)^{3}$ with coefficient $1/\Lambda^{2}$ carries none of them and survives the ray. What removes it is the census $d\le4$ alone. The layer's truncation is load-bearing in a way the display's is not, and the two deletions must not be conflated.
+**Claim.** The ray zeroes $g_s$, $g$, $g_{\mathrm Y}$, $y_f$ and the quartic coupling $\varpi$ — but an operator such as $(H^{\dagger}H)^{3}$ with coefficient $1/\Lambda^{2}$ carries none of them and survives the ray. What removes it is the census $d\le4$ alone. The layer's truncation is load-bearing in a way the display's is not, and the two deletions must not be conflated.
 
 $$
 \boxed{\;\text{couplings}=0\ \not\Longrightarrow\ (H^{\dagger}H)^{3}/\Lambda^{2}=0;
@@ -29,11 +29,12 @@ except $1/\Lambda^{2}$. Setting the couplings to zero leaves it untouched. Only 
 ### 3. The row count is the proof
 
 $$
-\text{after the ray alone}: 30\ \text{rows};\qquad
+\text{after the ray alone}: \text{unbounded};\qquad
 \text{after the census}: 29\ \text{rows}.
 $$
 
-The thirty row is the one the couplings were not doing, and it is the article.
+The ray truncates nothing in dimension: with it alone, $h^{6}/\Lambda^{2}$ and the four-fermion operators stay, and
+there is no largest row. The twenty-nine is the census's, and that is the article.
 
 ### 4. Why the display hides it
 
@@ -63,13 +64,13 @@ cuts mis-books the thirtieth row.
 
 1. The free layer is obtained by a ray that zeroes couplings and a census that keeps $d\le4$.
 2. A dimension-six operator with no coupling survives the ray and is removed only by the census.
-3. The row count shows it: thirty after the ray, twenty-nine after the census.
+3. The row count shows it: unbounded after the ray, twenty-nine after the census.
 4. The display hides the difference because its higher-dimension terms are also numerically small.
 5. So the layer's truncation is load-bearing, and the two deletions must not be conflated.
 
 ## One-Sentence Version
 
-Dimension six survives the ray and dies only at the census, so the free layer's row count is thirty before the dimension cut and twenty-nine after it, and the one-row difference is what the couplings were not doing.
+Dimension six survives the ray and dies only at the census, so the free layer's row count is unbounded before the dimension cut and twenty-nine after it, and the cutting is what the couplings were not doing.
 
 ## What This Simplification Omits
 

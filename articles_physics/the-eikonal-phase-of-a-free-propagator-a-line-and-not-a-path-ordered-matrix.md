@@ -69,11 +69,12 @@ representation of the Lorentz group. Neither carries a colour matrix.
 **The accumulated phase.** Over a path of length $L$ in the direction of $p$,
 
 $$
-\Phi=\frac{p\cdot L}{\hbar}=\frac{2\pi L}{\lambda},
+\Phi=\frac{2\pi L}{\lambda_m}=\frac{1}{\varepsilon},
 $$
 
-which is $1/\varepsilon$ by the definition of the corner. For the electron at $1$ cm it is $1.6\times10^{11}$ rad.
-The number is large, and it is the number the eikonal approximation is an expansion in.
+the number of reduced carrier wavelengths in the apparatus. It equals $p\cdot L/\hbar$ when $p=mc$, which is the
+case in which the carrier's wavelength is its own Compton length. For the electron at $1$ cm it is
+$1.6\times10^{11}$ rad. The number is large, and it is the number the eikonal approximation is an expansion in.
 
 **The modulus.** The phase has modulus one. A Wilson line also has modulus one in the matrix sense
 ($W^{\dagger}W=1$), but its entries are complex numbers that rotate under the gauge group. The free phase's single
@@ -140,7 +141,8 @@ the strong sector's has four plus a matrix. That surplus is the interaction, and
 ## Checks
 
 1. The free phase. $W=e^{ip\cdot x}$, a $\mathrm{U}(1)$ element of modulus one.
-2. The accumulated phase. $\Phi=2\pi L/\lambda_e=2\pi\times10^{-2}/3.862\times10^{-13}=1.6\times10^{11}$ rad.
+2. The accumulated phase. $\Phi=2\pi L/\lambda_m=2\pi\times10^{-2}/3.862\times10^{-13}=1.6\times10^{11}$ rad,
+   which is $1/\varepsilon$.
 3. The Wilson line. With $A_\mu=0$ and $g_s=0$, $\mathcal P\exp(0)=1$, the identity of $\mathrm{SU}(3)$.
 4. The dimensions. $\mathrm{U}(1)$ has one entry; $\mathrm{SU}(3)$ has nine entries and eight generators.
 5. The path ordering. A product of one factor is ordered; the ordering is vacuous.
@@ -168,7 +170,7 @@ the ray deleted.
 | $\mathcal P$ | path ordering |
 | $A_\mu$ | the gauge potential, zero here |
 | $g_s$ | the strong coupling, zero here |
-| $\Phi$ | the accumulated phase $p\cdot L/\hbar$ |
+| $\Phi$ | the accumulated phase $2\pi L/\lambda_m=1/\varepsilon$ |
 | $\varepsilon$ | the short-wavelength coordinate |
 
 ## Further Reading

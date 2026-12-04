@@ -55,7 +55,7 @@ The same numeral $0.333$ in both columns, and only one of them is a correction's
 
 ### 6. The content reading
 
-Three colours per quark field, $12$ quark fields, $36$ copies, and no vertex multiplies them. $N_c=3$ is content; $N_c\to\infty$ is a case of the content. With no vertex, nothing depends on $N$ except the degeneracy of print.
+Three colours per quark field, six quark fields, $18$ one-colour copies, and no vertex multiplies them. $N_c=3$ is content; $N_c\to\infty$ is a case of the content. With no vertex, nothing depends on $N$ except the degeneracy of print.
 
 ## What the Article Does Not Claim
 

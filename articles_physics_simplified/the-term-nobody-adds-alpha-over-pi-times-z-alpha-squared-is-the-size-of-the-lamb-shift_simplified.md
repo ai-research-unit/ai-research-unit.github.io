@@ -1,0 +1,80 @@
+# __The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift__
+
+----> <a href="../articles_physics/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+**Claim.** The composite's own remainder is the product of the two corners' first corrections: $\alpha/\pi$ times $(Z\alpha)^2$, or $1.2\times10^{-7}$ relative. In hydrogen that is $1.7\times10^{-6}$ eV, which is $39\%$ of the $4.4\times10^{-6}$ eV Lamb shift. The two corrections cannot be quoted separately without their product.
+
+$$
+\boxed{\;
+\frac{\alpha}{\pi}\,(Z\alpha)^{2}=1.2\times10^{-7},
+\qquad
+13.6\ \mathrm{eV}\times1.2\times10^{-7}=1.7\times10^{-6}\ \mathrm{eV},
+\qquad
+E_{\mathrm{Lamb}}=4.4\times10^{-6}\ \mathrm{eV}
+\;}
+$$
+
+## The Load-Bearing Ideas
+
+### 1. Two first corrections multiply
+
+The loop corner's first correction is $\alpha/\pi=2.32\times10^{-3}$, and the velocity corner's is $(Z\alpha)^2=5.3\times10^{-5}$. A calculation that keeps one loop and one relativistic correction keeps both, and their product is $1.24\times10^{-7}$.
+
+### 2. The product is a third-order term
+
+It is order $\alpha^3$ relative to the Born term: one power from $\alpha/\pi$ and two from $(Z\alpha)^2$. It sits below the two-loop term, which is order $\alpha^2$, and it is the term the composite owns.
+
+### 3. In hydrogen it is an energy
+
+Multiply by the binding: $13.6\ \mathrm{eV}\times1.24\times10^{-7}=1.7\times10^{-6}$ eV, or $407$ MHz. The measured Lamb shift is $1057$ MHz, or $4.4\times10^{-6}$ eV, so the product is $39\%$ of it.
+
+### 4. The decomposition in three terms
+
+| term | size in hydrogen |
+|---|---|
+| Uehling | $-27$ MHz |
+| vertex | $+1017$ MHz |
+| mixed product | about $407$ MHz |
+| measured total | $1057$ MHz |
+
+Dropping the mixed term from the leading Uehling plus vertex calculation would be a $40\%$ error on the total.
+
+### 5. Why nobody adds it
+
+The two corners are quoted in different articles with different error bars, and the product is nobody's first correction. It appears only when the two articles are read together. The split of the product between "loop" and "relativistic" is scheme-dependent; the sum is not.
+
+### 6. The error bar is measured
+
+The Lamb shift is measured to about $10^{-5}$ relative, which is $10^{-2}$ MHz. The mixed term is computable from the two parameters far better than that. The composite's error bar is therefore dominated by the measurement, not by the truncation.
+
+### 7. The same product elsewhere
+
+For charmonium the two weights are $\alpha_s/\pi\approx0.035$ and $v^2/c^2\approx0.2$, so the product is $7\times10^{-3}$: thirteen orders larger. The hydrogen product is small because hydrogen is doubly non-relativistic and weakly coupled.
+
+## What Is Not Claimed
+
+- It does not derive the Lamb shift; it multiplies the corpus's two first corrections.
+- It does not claim the product is a new diagram; it is the mixed term of the double expansion.
+- It does not assign the product to one corner; its split is scheme-dependent.
+- It does not treat the three-term Lamb decomposition as a leading-order truncation; the mixed term is $39\%$ of the total.
+
+## Five-Sentence Summary
+
+1. The loop corner's first correction is $\alpha/\pi=2.32\times10^{-3}$.
+2. The velocity corner's first correction is $(Z\alpha)^2=5.3\times10^{-5}$.
+3. Their product is $1.2\times10^{-7}$ relative, or $1.7\times10^{-6}$ eV in hydrogen.
+4. That is $39\%$ of the $1057$ MHz Lamb shift.
+5. The product is nobody's first correction, and the composite must add it.
+
+## One-Sentence Version
+
+The two corners' first corrections multiply to $1.2\times10^{-7}$, which in hydrogen is $1.7\times10^{-6}$ eV, and that is the size of the Lamb shift's mixed term.
+
+## What This Simplification Omits
+
+- The double expansion, the counterterm discussion, the scheme dependence, the charmonium comparison, and the further reading.
+
+Kept: the multiplication; the order counting; the energy conversion; the three-term table; the reason nobody adds it; the measured error bar; the strong-sector contrast.
+- The derivation of the Uehling potential and the renormalisation of the vertex correction.
+- The numerical conversion between eV, hertz and megahertz.

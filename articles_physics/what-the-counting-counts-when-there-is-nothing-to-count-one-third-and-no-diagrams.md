@@ -23,7 +23,7 @@ $$
 $$
 
 **The four parts.** (1) The corner is $1/N\to0$; the coordinate is the inverse colour number. (2) The term it
-deletes is the quantum potential $\mathcal Q=(\hbar^{2}/2m)\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ — and $\mathcal Q$
+deletes is the quantum potential $\mathcal Q=-(\hbar^{2}/2m)\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ — and $\mathcal Q$
 carries no $N$. (3) The number it prints is $0.333$, which is a ratio of integers. (4) What it refuses is a
 truncation: the discarded piece is not a term of a series in the corner's own coordinate.
 
@@ -143,7 +143,7 @@ equation's colour structure is the identity's.
 2. The strong sector's correction. $1/N^{2}=1/9=0.111$, absent here.
 3. The entropy. $\ln3=1.0986$ nats.
 4. The colour copies. $6$ quark fields $\times3=18$; the roster's total is $6+6+12+1+18=37$ print lines.
-5. The deleted term. $\mathcal Q=(\hbar^{2}/2m)\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ has coefficient $\hbar^{2}/2m$ and
+5. The deleted term. $\mathcal Q=-(\hbar^{2}/2m)\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ has coefficient $\hbar^{2}/2m$ and
    no factor of $N$.
 6. The mismatch. The coordinate is $1/N$ and the deletion is $\hbar^{2}$: different quantities, so the corner's
    distance does not measure its deletion.

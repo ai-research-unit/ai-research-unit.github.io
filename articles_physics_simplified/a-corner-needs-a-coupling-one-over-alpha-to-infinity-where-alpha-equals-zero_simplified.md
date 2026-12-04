@@ -14,8 +14,9 @@ $$
 
 ### 1. Two endpoints, two kinds of object
 
-$\alpha=0$ is a theory — the free one. $\alpha=\infty$ is a corner, where the perturbative series fails. The layer
-sits exactly at the first endpoint and calls it home.
+$\alpha=0$ is a theory — the free one. $\alpha=\infty$ is the corner, and its coordinate is read as
+$1/\alpha\to0$. The layer sits exactly at the first endpoint and calls it home; at $\alpha=0$ the inverse is
+$1/\alpha\to\infty$, so even the direction of the divergence is wrong.
 
 ### 2. No path, no limit
 
@@ -24,7 +25,8 @@ $\beta=0$ exactly, so the coupling does not move: the endpoint is occupied, not 
 
 ### 3. $1/0$ is undefined
 
-Along $\alpha\to0^{+}$ the expression $1/\alpha\to+\infty$ for every path. At $\alpha\equiv0$ there is no path and no
+The corner needs $1/\alpha\to0$, which is $\alpha\to\infty$. Along $\alpha\to0^{+}$ the expression goes the other
+way, $1/\alpha\to+\infty$. At $\alpha\equiv0$ there is no path and no
 value. A formal expression with a zero denominator is not a coordinate.
 
 ### 4. The slot's three subjects agree

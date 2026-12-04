@@ -2486,6 +2486,49 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
+<!-- the ten articles of the primordial phase's nine limits. Five of the nine already own a
+     category (Tree Level, WKB and Eikonal, Derivative Cut, Mean Field, Large-Coupling Corner) with
+     five articles each, so only the two statements that need the borrowed coupling are added for
+     them; the four limits the phase has and no category lists (decoupling, trace-mode,
+     high-temperature, homogeneous) get one each; four go to the refusals and the near-misses.
+     The audit of the nine, the budget of one error bar, one bound, one warning, one duplicate,
+     one unpaid remainder and four symbols, the six titles withdrawn and why, and the correction of
+     a claim that was wrong are in articles_internal/approximations-of-the-primordial-phase.md.
+     The slugs below are fixed; no article is written yet. -->
+
+#### The classical limit: h/2π→0
+
+<a href="articles_physics/the-one-error-bar-the-phase-cannot-own.html">The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To</a>
+
+<a href="articles_physics/a-bound-is-not-an-error-bar-the-weight-above-strong-coupling.html">A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$</a>
+
+#### The short-wavelength limit: ε→0
+
+<a href="articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html">$\varepsilon$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number</a>
+
+#### The decoupling limit: E/μΞ→0
+
+<a href="articles_physics/two-thresholds-in-one-row-the-decoupling-limit-above-m-vr.html">Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$</a>
+
+#### The trace-mode limit: μΞ/(μΞ+4μs)→0
+
+<a href="articles_physics/the-only-ratio-the-phase-owns.html">The Only Ratio the Phase Owns</a>
+
+#### The high-temperature limit: μΞ/T→0
+
+<a href="articles_physics/the-phase-has-a-screening-length-after-all.html">The Phase Has a Screening Length After All</a>
+
+#### The homogeneous limit: ∂²/m²→0
+
+<a href="articles_physics/the-limit-the-one-computed-number-lives-in.html">The Limit the One Computed Number Lives In</a>
+
+#### The nine, refused and unnamed
+
+<a href="articles_physics/forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html">Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down</a>
+
+<a href="articles_physics/thirteen-refusals-thirteen-counts.html">Thirteen Refusals, Thirteen Counts</a>
+
+<a href="articles_physics/the-static-corner-used-and-never-named.html">The Static Corner, Used and Never Named</a>
 
 ## Biquaternion Universe Primordial Model Force-Free
 

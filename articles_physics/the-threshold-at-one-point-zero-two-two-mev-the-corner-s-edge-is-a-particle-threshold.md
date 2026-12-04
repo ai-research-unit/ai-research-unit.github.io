@@ -1,0 +1,181 @@
+# __The Threshold at 1.022 MeV: The Corner's Edge Is a Particle Threshold__
+
+----> <a href="../articles_physics_simplified/the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** This is the *The Applications* sub-slot of the non-relativistic limit, corner 2. Every corner has
+a lower edge, the endpoint it approaches, and most have no upper edge inside their own domain. Does the
+non-relativistic corner have one, and what happens at it?
+
+**The claim.** The corner deletes pairs, so it has an upper edge as well as a small parameter. Above
+$2m_ec^{2}=1.022$ MeV the deleted antiparticle returns, and the expansion is not inaccurate but inapplicable. It is
+the one corner in the corpus whose ceiling is a particle threshold rather than a matching scale.
+
+**The answer.**
+
+$$
+\boxed{\;
+2m_ec^{2}=1.022\ \mathrm{MeV},
+\qquad
+(Z\alpha)^{2}=5.3\times10^{-5}\ \text{below},
+\qquad
+\text{no expansion above}
+\;}
+$$
+
+**What this article is not.** It is not the article that prices $m_e$ as the corner's cutoff and its error bar; that
+is [the cutoff article](../articles_physics/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html),
+and it asks a different question. It is not a claim that the theory stops at $1.022$ MeV in every sense: the
+relativistic theory continues, and only the two-component description stops. It is not a matching-scale argument,
+because no matching scale is involved.
+
+**Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
+used are $m_e=0.511$ MeV and $\alpha=0.007297$. The threshold is twice the electron mass; the atomic momentum is
+$p\sim Z\alpha m_ec=3.7$ keV, so the corner's parameter is $p^{2}/m_e^{2}c^{2}=5.3\times10^{-5}$.
+
+## The Corner and Its Edge
+
+A limit in a ratio has an endpoint, and the endpoint is where the ratio is zero. The corner also has a domain, and
+the domain ends where the deleted object appears.
+
+**The deleted object.** The corner keeps the two large components of the Dirac spinor and integrates out the two
+small ones. The small components are the antiparticle. Below threshold they are virtual and can be expanded in
+$p/m_ec$; above threshold they are real and cannot.
+
+**The ratio.** The expansion parameter is $p/(m_ec)$, and in hydrogen it is $Z\alpha=7.3\times10^{-3}$. The parameter
+is small because the electron is heavy on the scale of the binding, not because the momentum is small in absolute
+terms.
+
+**The edge.** A photon of energy $\omega$ can create an electron–positron pair when $\omega\ge2m_ec^{2}=1.022$ MeV.
+Below that energy the pair is virtual and the two-component field is a good description; above it the pair is real
+and the description has no place to put it.
+
+**The mismatch of scales.** The corner is used at $3.7$ keV and fails at $1.022$ MeV, a factor $2.8\times10^{2}$ in
+momentum. That is a wide window, and it is why the corner is useful: the atomic scale and the pair scale are
+separated by more than two orders.
+
+## Inapplicable, Not Inaccurate
+
+There are two ways for an expansion to fail, and the corner fails in the second way.
+
+**Inaccurate.** An asymptotic series at large coupling is inaccurate: the first term is right to a few per cent, the
+second term is comparable, and adding orders eventually makes things worse. The series still has a value, and the
+value is approximately the answer.
+
+**Inapplicable.** A description that lacks a state is inapplicable: no order in the expansion restores the state,
+because the state is not in the Hilbert space. Above $1.022$ MeV the two-component field has no positron, and no
+coefficient in front of the field can manufacture one.
+
+**The test.** Add one more order to the non-relativistic expansion at $\omega=2$ MeV. The expansion parameter is
+$p/(m_ec)$ with $p$ the photon momentum over $c$, which is $2$ MeV$/c$ over $0.511$ MeV$/c$, or $3.9$. The series is
+not merely inaccurate; it is being evaluated where its expansion parameter exceeds one.
+
+**The table.** The three regimes are qualitatively different.
+
+| regime | energy | $p/(m_ec)$ | what the corner does |
+|---|---|---|---|
+| atomic | $13.6$ eV | $7.3\times10^{-3}$ | excellent: the parameter is $Z\alpha$ |
+| hard but below threshold | $0.1$ MeV | $0.2$ | poor: the expansion is slow |
+| above threshold | $1.022$ MeV and up | $2$ and up | inapplicable: the pair is real |
+
+The middle row is the one readers forget. The corner can be inaccurate long before it is inapplicable, and the two
+failures need different responses.
+
+**Which failure the corpus usually discusses.** The error bar is the inaccurate kind: a first neglected term of
+order $\alpha/\pi$ or $(Z\alpha)^{2}$. The threshold is the other kind, and it is the reason the non-relativistic
+corner has a ceiling that no other corner in the six has.
+
+## The Pair Is Virtual Below the Threshold
+
+Deleting a state is not the same as deleting its effects, and below threshold the pair leaves a calculable trace.
+
+**The Uehling term.** A virtual electron–positron pair screens the Coulomb potential at short distances. The
+resulting shift in hydrogen is the Uehling contribution to the Lamb shift, about $-27$ MHz of the $1057$ MHz total.
+The pair is not a state in the two-component theory; it is a correction to the potential.
+
+**Why the corner can keep it.** The corner expands in $p/(m_ec)$, and a virtual pair costs a factor of $\alpha/\pi$
+with no threshold suppression. The pair is integrated out, and integrating out leaves a local operator: the Uehling
+potential is one. So the corner deletes the pair as an asymptotic state and keeps it as a coefficient.
+
+**Where the two statements meet.** At $1.022$ MeV the coefficient's expansion breaks down, because the pair stops
+being virtual. Below it, the coefficient is the whole story, and the pair's effects are a power series in
+$\alpha/\pi$ and $p^{2}/(m_ec)^{2}$. The threshold is the radius of convergence of that series in energy.
+
+**The lesson.** A corner can delete a state and still describe its virtual effects. What it cannot do is describe the
+state's production. That is why the same $m_e$ appears as an error bar in the Lamb shift and as a ceiling in
+pair production, and why the two roles must not be conflated.
+
+## The Other Corners' Ceilings
+
+Every corner ends somewhere. The question is what kind of object ends it.
+
+**The table.** The comparison is the article's main structural claim.
+
+| corner | lower edge | upper ceiling | kind of ceiling |
+|---|---|---|---|
+| loop | $h/2\pi\to0$ | Landau pole at $\Lambda_{\mathrm{QCD}}$ | a coupling's breakdown |
+| non-relativistic | $v/c\to0$ | $2m_ec^{2}=1.022$ MeV | a particle threshold |
+| decoupling | $p/\Lambda\to0$ | $\Lambda$, unnamed | a matching scale |
+| mean-field | $1/N\to0$ | $N=3$ | a count |
+| short-wavelength | $\varepsilon\to0$ | the apparatus's resolution | an experimental limit |
+| strong-coupling | $1/\alpha_s\to0$ | none: the corner is the regime | a series deleted |
+
+**What the second row says.** The non-relativistic corner is the only one whose ceiling is a particle threshold. The
+loop corner's ceiling is where the coupling stops being small; the decoupling corner's ceiling is the scale it
+deletes; the mean-field corner's ceiling is the value $N$ happens to have; the short-wavelength corner's ceiling is
+the bench.
+
+**Why the threshold is different.** A matching scale is a scale at which a description is replaced by another
+description of the same states. A particle threshold is an energy at which a state the description deleted becomes
+real. The first is a change of bookkeeping; the second is a change of Hilbert space.
+
+**The one comparison that comes close.** The loop corner's Landau pole is also a place where the description fails
+rather than degrades. But the pole is a property of the coupling's running, and the coupling is a parameter of the
+density; the threshold is a property of the spectrum, and the spectrum is what the corner deleted.
+
+## The Refusal
+
+The corner refuses to extend past its edge, and the refusal is not a matter of adding orders.
+
+**It refuses a resummation.** A resummation can improve an asymptotic series. It cannot restore a state that was
+integrated out. The positron is not a large correction to the electron; it is a different particle.
+
+**It refuses a matching at the threshold.** One could match the two-component theory onto a theory with pairs at
+$1.022$ MeV, and that is exactly what the relativistic theory already is. The matching does not extend the corner; it
+replaces it.
+
+**It refuses a universal ceiling.** The $1.022$ MeV number is the electron's threshold. A muon's non-relativistic
+corner has a ceiling at $2m_\mu c^{2}=211$ MeV, and a tau's at $3.55$ GeV. The ceiling is a property of the carrier,
+not of the coordinate.
+
+**What remains.** Below the threshold the corner is the best-tested approximation in physics, and its error bar is
+$(Z\alpha)^{2}=5.3\times10^{-5}$. Above it the corner is not a worse approximation; it is the wrong description. The
+article's one sentence is that distinction.
+
+## What This Article Adds
+
+The cutoff article prices $m_e$ as the corner's error bar, and the threshold-scales article lists the scales at which
+the description changes. What is not already there is the comparison of ceilings across the six corners: the
+non-relativistic corner is the only one whose ceiling is a particle threshold, and the reason is that it is the only
+corner that deletes a state rather than a term, a scale or a coupling.
+
+The table of ceilings is the new object, and the Uehling paragraph is why the same scale can be both a ceiling and a
+correction.
+
+## Notation
+
+| symbol | meaning |
+|---|---|
+| $m_e$ | the electron mass, $0.511$ MeV |
+| $2m_ec^{2}$ | the pair threshold, $1.022$ MeV |
+| $p/(m_ec)$ | the corner's expansion parameter |
+| $\Lambda_{\mathrm{QCD}}$ | the strong scale, where the loop corner's coupling breaks down |
+
+## Further Reading
+
+- [The Cutoff at $m_e$: The Positron Threshold as the Corner's Own Error Bar](../articles_physics/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html). The same scale read as an error bar.
+- [The Threshold Scales](../articles_physics/the-threshold-scales.html). The scales at which descriptions change.
+- [The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle](../articles_physics/the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html). The other consequence of deleting the pair.
+- [Positronium: The Bound State of the Pair, the Corner Integrated Out](../articles_physics/positronium-the-bound-state-of-the-pair-the-corner-integrated-out.html). What the deleted state does when it is put back.

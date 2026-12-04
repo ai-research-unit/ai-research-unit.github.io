@@ -11,7 +11,8 @@ that the quantum theory keeps in one symbol: a Green's function and a transition
 
 **The claim.** The mode amplitudes become $c$-numbers, the number operator's commutator vanishes, and with it the
 antisymmetric part of the two-point function — the part that carries the transition amplitude. What survives is the
-symmetric part, which is the Green's function of the classical equation. That is why the propagator can be read on
+symmetric part, whose source-response piece is the Green's function of the classical equation. That is why the
+propagator can be read on
 both sides of the corner and the cross section cannot.
 
 **The answer.**

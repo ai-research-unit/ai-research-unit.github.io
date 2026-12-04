@@ -1,0 +1,182 @@
+# __Fermi's Constant: The Dimension-Six Coefficient That Became a Parameter__
+
+----> <a href="../articles_physics_simplified/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** This is the *The Particular Cases* sub-slot of the chain. $G_F$ is the oldest measured constant of
+the weak interactions. Is it a parameter of the display, or a coefficient of the tower?
+
+**The claim.** $G_F=1.166\times10^{-5}$ GeV$^{-2}$ is a dimension-six coefficient, and $G_F=1/(\sqrt2\,v^{2})$ makes
+it a function of $v$ rather than an independent number. The tower's leading entry became, by the matching, the most
+accurately measured parameter of the weak sector — the cut's first casualty is a parameter of the display.
+
+**The answer.**
+
+$$
+\boxed{\;
+G_F=1.166\times10^{-5}\ \mathrm{GeV}^{-2}=\frac{1}{\sqrt2\,v^{2}},
+\qquad
+v=246.22\ \mathrm{GeV}
+\;}
+$$
+
+**What this article is not.** It is not a history of the Fermi theory; the corpus's dimension-six article gives the
+operator. It is not a claim that $G_F$ is unknown; it is the best-measured weak parameter. It is not a claim that
+$G_F$ is absent from the corpus; it is present as a function of $v$, not as an input.
+
+**Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
+used are $v=246.22$ GeV and $g=0.65$. The value assumed is $G_F=1.1663787\times10^{-5}$ GeV$^{-2}$, measured to
+about $0.5$ parts per million.
+
+## The Number
+
+$G_F$ is measured better than almost any other weak quantity, and the measurement is a lifetime.
+
+**The value.** $G_F=1.1663787(6)\times10^{-5}$ GeV$^{-2}$. The uncertainty is $5\times10^{-7}$ relative, or half a
+part per million.
+
+**The measurement.** The muon lifetime gives $G_F$ through
+$\Gamma_\mu=G_F^{2}m_\mu^{5}/(192\pi^{3})$, corrected for the electron mass and the radiative corrections. The
+lifetime is measured to a few parts per million, and the extraction is limited by the theoretical corrections.
+
+**The units.** GeV$^{-2}$ is the dimension-six unit: a four-fermion operator of dimension six has a coefficient of
+dimension $-2$, and $G_F$ is that coefficient.
+
+**Why the precision matters.** The article's claim is that the most precise weak measurement is a measurement of a
+coefficient the cut removes. The precision is what makes the claim sharp.
+
+## The Coefficient
+
+In the tower, $G_F$ is the coefficient of a four-fermion operator.
+
+**The operator.** $(\bar e_L\gamma^\mu\nu_L)(\bar u_L\gamma_\mu d_L)$ and its relatives are dimension-six
+four-fermion operators. Their coefficients have dimension $-2$.
+
+**The coefficient.** The matching gives $c_6/\Lambda^{2}=G_F/\sqrt2$. The coefficient is not a new parameter; it is
+the low-energy residue of the $W$ exchange.
+
+**The scaling.** The coefficient is of order $1/m_W^{2}$, which is why $G_F$ is small: $1/(80.4\ \mathrm{GeV})^{2}$
+is about $1.5\times10^{-4}$ GeV$^{-2}$, and the coupling factors bring it to $1.2\times10^{-5}$.
+
+**What the cut does.** The cut removes the dimension-six operator and with it $G_F$. In the truncated display there is
+no four-fermion interaction and no $G_F$.
+
+## The Matching
+
+The matching turns the coefficient into a function of the display's parameters.
+
+**The $W$ exchange.** At low momentum the amplitude is $g^{2}/(8m_W^{2})$ times the current-current structure. The
+matching identifies this with $G_F/\sqrt2$.
+
+**The relation.** $G_F/\sqrt2=g^{2}/(8m_W^{2})$. With $g=0.65$ and $m_W=80.4$ GeV, the right-hand side is
+$8.2\times10^{-6}$ GeV$^{-2}$, and $G_F/\sqrt2$ is $8.24\times10^{-6}$ GeV$^{-2}$.
+
+**The vacuum expectation value.** Using $m_W=gv/2$, the relation becomes $G_F=1/(\sqrt2\,v^{2})$. With
+$v=246.22$ GeV, $1/(\sqrt2\,v^{2})=1.166\times10^{-5}$ GeV$^{-2}$.
+
+**The reading.** $G_F$ is a function of $v$. It is not an independent number; it is the display's $v$ in different
+units.
+
+**The extraction.** The extraction is worth doing once, because it shows why the coefficient is measured so well.
+
+**The lifetime.** The muon's lifetime is $2.197\times10^{-6}$ s, so its width is $2.996\times10^{-19}$ GeV, which is
+$\hbar/\tau$.
+
+**The formula.** $\Gamma_\mu=G_F^{2}m_\mu^{5}/(192\pi^{3})$, with $m_\mu=0.10566$ GeV and $192\pi^{3}=5954$.
+
+**The inversion.** $G_F^{2}=\Gamma_\mu\,192\pi^{3}/m_\mu^{5}=1.355\times10^{-10}$ GeV$^{-4}$, so
+$G_F=1.164\times10^{-5}$ GeV$^{-2}$, within the corrections of the measured value.
+
+**Why a lifetime.** A lifetime is a slow, macroscopic measurement of a microscopic rate. The rate depends on the
+fifth power of the muon mass, which is known to a part per million, and on $G_F$ squared.
+
+**The limiting factor.** The theoretical corrections — the electron mass, the radiative corrections, and the
+two-loop pieces — limit the extraction, not the lifetime measurement.
+
+**The debt.** The truncated display has no weak interaction at all, and the debt is worth stating.
+
+**Without the tower.** The dimension-four density has the $W$ and $Z$ couplings, so it has the weak interactions of
+the vector bosons. It has no four-fermion interaction, because that operator is dimension six.
+
+**At low energy.** Below the $W$ mass the four-fermion interaction is the whole of the weak interaction between
+fermions. A display truncated at dimension four can describe the $W$ but not the muon's decay.
+
+**The debt.** The debt is $G_F$, and it is paid by matching. The truncated display is completed at low energy by the
+tower's first row, whose coefficient is $1/(\sqrt2\,v^{2})$.
+
+**The irony.** The cut removes the operator, and the display cannot describe muon decay without it. The removal is
+exact in form and, at low energy, incomplete in content.
+
+## The Most Accurate Parameter
+
+$G_F$ is the weak sector's best-measured number, and the table shows the comparison.
+
+| quantity | relative precision | status |
+|---|---|---|
+| $G_F$ | $5\times10^{-7}$ | measured, a dimension-six coefficient |
+| $m_Z$ | $2\times10^{-5}$ | measured, a display parameter |
+| $m_W$ | $2\times10^{-4}$ | measured, a display parameter |
+| $\sin^{2}\theta_W$ | $2\times10^{-4}$ | measured, a derived parameter |
+| $\alpha_s(m_Z)$ | $3\times10^{-3}$ | measured, a display parameter |
+
+**The reading.** $G_F$ is more precise than the parameters it is a function of. That is possible because a lifetime
+is easier to measure than a mass, and because the theoretical relation is clean.
+
+**The paradox.** The cut's casualty is measured better than the display's inputs. The tower's first removal is the
+corpus's sharpest number.
+
+## The Cut's First Casualty
+
+The article's title is a statement about what the cut removes, and it should be stated precisely.
+
+**What is removed.** The dimension-six four-fermion operator is removed, and with it $G_F$ as an independent
+parameter. The truncated display has no four-fermion interaction.
+
+**What is not removed.** $v$ is a parameter of the display, and $G_F=1/(\sqrt2\,v^{2})$ survives as a function. The
+number survives; its independence does not.
+
+**Why "first casualty".** The tower's leading entry at dimension six is the four-fermion operator, and its
+coefficient is the first thing the cut deletes. That is the sense of "first".
+
+**The lesson.** A quantity can be the best-measured number in its sector and still be a function of other numbers.
+The cut's casualty is a parameter, not a measurement.
+
+## The Refusal
+
+The corner refuses three readings.
+
+**It refuses "$G_F$ is a parameter of the display".** It is a dimension-six coefficient. The display's parameter is
+$v$.
+
+**It refuses "$G_F$ is independent of the nineteen".** It is $1/(\sqrt2\,v^{2})$, and $v$ is one of the nineteen.
+
+**It refuses "$G_F$ is absent from the corpus".** It is present as a function, and its measurement is the corpus's
+most precise weak number.
+
+**What remains.** A dimension-six coefficient, a function of $v$, measured to half a part per million, removed by
+the cut as an independent quantity. That is the article's content.
+
+## What This Article Adds
+
+The corpus states the four-fermion operator in the dimension-six article and the matching in the chain article. What
+is not already there is the identification of $G_F$ as the cut's first casualty: a dimension-six coefficient that is
+the best-measured weak parameter and a function of $v$ rather than an input. The one thing this article adds is that
+identification and its precision table.
+
+## Notation
+
+| symbol | meaning |
+|---|---|
+| $G_F$ | the Fermi constant, $1.166\times10^{-5}$ GeV$^{-2}$ |
+| $v$ | the vacuum expectation value, $246.22$ GeV |
+| $g$ | the weak coupling, $0.65$ |
+| $m_W$ | the $W$ mass, $80.4$ GeV |
+
+## Further Reading
+
+- [Matching Is One Computation Read Twice: Why the Tower Adds No Parameter](../articles_physics/matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter.html). The matching that makes $G_F$ a function.
+- [Dimension-Six Four-Fermion Operators: Allowed, $F^{3}$ Forbidden](../articles_physics/dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html). The operators $G_F$ belongs to.
+- [Electroweak Symmetry Breaking: The Doublet, the Potential and the Vector Boson Masses](../articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). Where $v$ enters the display.
+- [Fifty-Nine and One: What the Cut Removes and What It Cannot Bound](../articles_physics/fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound.html). The cut that removes $G_F$ as an input.

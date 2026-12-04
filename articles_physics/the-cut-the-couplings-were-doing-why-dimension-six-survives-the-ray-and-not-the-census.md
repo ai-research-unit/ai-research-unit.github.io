@@ -10,24 +10,24 @@ coupling, and the census, which keeps only operators of dimension four or less. 
 because in the display the operators the census removes are also the ones the couplings suppress. Does the
 conflation survive when the couplings are exactly zero?
 
-**The claim.** The ray zeroes $g$, $g_{\mathrm Y}$, $y_f$ and the scalar self-coupling — but an operator such as
-$(H^{\dagger}H)^{3}/\Lambda^{2}$ carries none of them and survives the ray. What removes it is the census $d\le4$
+**The claim.** The ray zeroes $g_s$, $g$, $g_{\mathrm Y}$, $y_f$ and the quartic coupling $\varpi$ — but an
+operator such as $(H^{\dagger}H)^{3}/\Lambda^{2}$ carries none of them and survives the ray. What removes it is the census $d\le4$
 alone. The layer's truncation is load-bearing in a way the display's is not, and the two deletions must not be
 conflated.
 
 **The answer.**
 
 $$
-\boxed{\;g=g_{\mathrm Y}=y_f=\lambda_{\mathrm{quartic}}=0\ \not\Longrightarrow\ (H^{\dagger}H)^{3}/\Lambda^{2}=0;
+\boxed{\;g_s=g=g_{\mathrm Y}=y_f=\varpi=0\ \not\Longrightarrow\ (H^{\dagger}H)^{3}/\Lambda^{2}=0;
 \qquad \text{only}\ [\mathcal O]\le4\ \text{removes it}.\;}
 $$
 
 **The four parts.** (1) The corner is the effective-theory cut; the coordinate is $p/\Lambda$, and the cut is
 implemented by the census. (2) The term it deletes is a dimension-six operator that carries no coupling: the
 operator $(H^{\dagger}H)^{3}$ in the display and $h^{6}$ in this layer's scalar content, each with coefficient
-$1/\Lambda^{2}$. (3) The number it prints is a row count: the ray alone leaves thirty rows, the census leaves
-twenty-nine. (4) What it refuses is the identification of "small because suppressed by a coupling" with "absent
-because of dimension".
+$1/\Lambda^{2}$. (3) The number it prints is a row count: the ray alone truncates nothing in dimension, and the
+census fixes the count at twenty-nine. (4) What it refuses is the identification of "small because suppressed by a
+coupling" with "absent because of dimension".
 
 **Standing.** The density has twenty-nine rows, and every row has dimension four or less. The display's dimension-six
 operators are written with $1/\Lambda^{2}$; in this layer the scalar is the real field $h$, so the analogous
@@ -37,10 +37,9 @@ operator is $h^{6}/\Lambda^{2}$. Neither carries a coupling. The census is $d\le
 
 The effective theory's two cuts are different operations, and the article's content is their separation.
 
-**The ray.** The de-gauging sets $g=0$ for $\mathrm{SU}(3)$, $g=0$ and $g_{\mathrm Y}=0$ for the electroweak
-group, $y_f=0$ for the Yukawa couplings and the scalar self-coupling to zero. Every operator whose coefficient is
-one of these
-vanishes identically. That is a statement about coefficients.
+**The ray.** The de-gauging sends $g_s,g,g_{\mathrm Y},y_f,\varpi\to0$ — the strong coupling, the weak isospin
+coupling, the hypercharge coupling, the Yukawa couplings and the quartic self-coupling $\varpi$. Every operator whose
+coefficient is one of these vanishes identically. That is a statement about coefficients.
 
 **The census.** Independently, the density keeps only operators with mass dimension at most four. That is a
 statement about dimensions. It does not look at coefficients.
@@ -54,9 +53,10 @@ coefficient is $1/\Lambda^{2}$, which is not one of the couplings the ray zeroes
 census. The layer has exactly this situation, and so does the display; the difference is that in the display the
 operator is also numerically small, while in the layer there is no numerical smallness to invoke.
 
-**The lesson.** The layer's truncation is load-bearing: without the census, the density would have thirty rows and
-the thirtieth would be a dimension-six term with a coefficient the ray does not touch. The display's truncation is
-not load-bearing in the same way, because the coupling suppression does most of the work.
+**The lesson.** The layer's truncation is load-bearing: without the census the density would not be finite at all.
+Every dimension-six operator built from the layer's own fields would be admissible — $h^{6}/\Lambda^{2}$, the
+four-fermion terms — and the field equation would carry a non-linear term. The display's truncation is not
+load-bearing in the same way, because the coupling suppression does most of the work.
 
 ## Origin of the Model
 
@@ -118,8 +118,9 @@ interacting theory with a loop.
 $1/\Lambda^{2}$, not one of the couplings. The census removes it because the operator has dimension six. The
 linearity of the field equation is therefore a consequence of the census and of nothing else.
 
-**The count.** Twenty-nine rows, all linear; thirty rows, one non-linear. The difference between the two field
-equations is one term, and the term is not small in the layer — it is absent.
+**The count.** Twenty-nine rows, all linear. Without the census the density has no largest dimension, the sextic is
+the first omission and the four-fermion operators the next, and the field equation acquires a non-linear term. The
+term is not small in the layer — it is absent.
 
 **What the corner refuses.** An interacting scalar. The display's scalar has a quartic and, in its effective
 version, a sextic; the layer's has neither, and the sextic's absence is the census's work rather than the ray's.
@@ -128,8 +129,9 @@ version, a sextic; the layer's has neither, and the sextic's absence is the cens
 
 The applications are the places where the distinction changes a statement, and they are all bookkeeping statements.
 
-**The row count.** Twenty-nine with the census, thirty without. A reader who attributes the twenty-nine to the ray
-alone will be off by one, and the missing row is the one that carries no coupling.
+**The row count.** Twenty-nine with the census, and no finite number without it. A reader who attributes the
+twenty-nine to the ray alone will think the density was always finite, when in fact the ray truncates nothing in
+dimension: the row that carries no coupling is removed by the census and by nothing else.
 
 **The error estimate.** The truncated term's coefficient is $1/\Lambda^{2}$, and the truncation's error is
 $(p/\Lambda)^{2}$ times an $O(1)$ coefficient — the same shape as [the free effective
@@ -152,7 +154,8 @@ because the row is small in the display.
    coefficient supplies $-2$, which is why the census must count the operator and not the term.
 2. The ray's effect. Every coefficient the ray zeroes multiplies an operator with at least one field-strength or
    fermion bilinear; $h^{6}$ has neither, so it survives.
-3. The row count. The census leaves $29$ rows; the ray alone leaves $30$.
+3. The row count. The census leaves $29$ rows; the ray alone leaves an unbounded tower, of which
+   $h^{6}/\Lambda^{2}$ is the first term.
 4. The maximum row dimension. Four: the curvature squares, the Dirac rows and the scalar kinetic term.
 5. The excluded set. At least $h^{6}/\Lambda^{2}$ and the four-fermion operators; none of them is in the
    twenty-nine.
@@ -163,8 +166,9 @@ because the row is small in the display.
 The free layer is obtained by a ray and a census. The ray zeroes the couplings; the census keeps dimension four or
 less. The two usually agree, and the agreement hides the fact that they are different operations.
 
-A dimension-six operator with no coupling survives the ray and is removed only by the census. The layer has one such
-operator at the scalar's disposal, and the row count shows it: thirty after the ray, twenty-nine after the census.
+A dimension-six operator with no coupling survives the ray and is removed only by the census. The layer has such an
+operator among its own fields' bilinears, $h^{6}/\Lambda^{2}$, and the four-fermion terms beside it; none of them is in
+the twenty-nine. The ray leaves all of them, and the census is what removes them.
 
 That is why the layer's truncation is load-bearing in a way the display's is not, and why the two deletions must not
 be conflated.
