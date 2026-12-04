@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fourier Transform and the Proca Equation in Biquaternionic Form (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A Fourier transform turns the Proca operator into a constant matrix whose determinant is exactly: the cubic factor is the three polarisations, the…">
+  <link rel="stylesheet" href="../../../assets/css/base.css">
+  <link rel="stylesheet" href="../../../assets/css/layout.css">
+  <link rel="stylesheet" href="../../../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../../../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../../../index.html">Index</a></li>
+      <li><a href="../../../maths.html">Maths</a></li>
+      <li><a href="../../../physics.html">Physics</a></li>
+      <li><a href="../../../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../../../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../../../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fourier-transform-and-the-proca-equation-in-biquaternionic-form-simplified"><strong>The Fourier Transform and the Proca Equation in Biquaternionic Form (simplified)</strong></h1>
+<p>----&gt; <a href="the-fourier-transform-and-the-proca-equation-in-biquaternionic-form.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A Fourier transform turns the Proca operator into a constant matrix $\sigma_{\imath\jmath}=(k^2-4\pi^2\nu_m^2)\delta_{\imath\jmath}-2\pi\nu_\imath 2\pi\nu_\jmath$ whose determinant is exactly $-4\pi^2\nu_m^2(k^2-4\pi^2\nu_m^2)^3$: the cubic factor is the three polarisations, the linear factor is the longitudinal direction, the rank is four off the mass shell and one on it, and at $\nu_m=0$ the determinant vanishes everywhere, so the symbol becomes invertible nowhere at once.</p>
+<p><strong>Symbols:</strong> $\tilde\Upsilon_\Phi=2\pi i\nu_t^{\prime}e_t+2\pi\vec\nu_\Phi$ the wave-number element with $2\pi\nu_t^{\prime}=\omega/c$; $k^2=4\pi^2\nu_t^{\prime2}-4\pi^2\nu_\Phi^2$; $\nu_m=mc/h$; $m^2:=k^2-4\pi^2\nu_m^2$ the repeated eigenvalue; $\sigma$ the Proca symbol; $[kA]:=2\pi\nu_t^{\prime}a_t^{\prime}-2\pi\vec\nu_\Phi\cdot\vec a$ the Lorenz form of the amplitude $(a_t^{\prime},\vec a)$; $\nu_\imath$ the four-wave-number; $\ker\sigma$ the kernel.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-symbol-is-a-central-scalar-minus-a-rank-one-piece">1. The symbol is a central scalar minus a rank-one piece</h3>
+<p>The Proca operator is $\tilde\nabla_\Phi\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\cdot)-4\pi^2\nu_m^2$, and the composition of gradient with conjugate gives $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}\mapsto-\langle\tilde\Upsilon_\Phi\rangle_{\natural}=k^2$, while the scalar projection gives $-2\pi i\tilde\Upsilon_\Phi[kA]$. So the symbol is $k^2-4\pi^2\nu_m^2$ less that rank-one piece — the first piece central, the second not.</p>
+<p>In components, with $2\pi\nu_\imath=(2\pi\nu_t^{\prime},-\kappa_x,-\kappa_y,-\kappa_z)$ and $2\pi\nu_\jmath=(2\pi\nu_t^{\prime},\kappa_x,\kappa_y,\kappa_z)$, $(\sigma A)_\imath=(k^2-4\pi^2\nu_m^2)A_\imath-2\pi\nu_\imath[kA]$, so the equation of motion on a mode is $\sigma A=0$. The first term is the Klein–Gordon symbol acting on each component; the second is the rank-one piece the Lorenz form subtracts, and the article is the study of the competition between them. The matrix is real and symmetric in the material metric, so its eigenvectors are orthogonal and its eigenvalues real.</p>
+<h3 id="2-the-determinant-and-its-two-multiplicities">2. The determinant and its two multiplicities</h3>
+<p>$$
+\det\sigma=-4\pi^2\nu_m^2\bigl(k^2-4\pi^2\nu_m^2\bigr)^3,\qquad\text{eigenvalues }\{m^2,m^2,m^2,-\nu_m^2\}.
+$$</p>
+<p>The check is direct evaluation against the closed form, with $2\pi\vec\nu_\Phi=(0.3,0.2,0.1)$ and $2\pi\nu_m=0.7$ throughout, so $4\pi^2\nu_m^2=0.49$ and $4\pi^2\nu_\Phi^2=0.14$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$2\pi\nu_t^{\prime}$</th>
+<th>$k^2-\nu_m^2$</th>
+<th>eigenvalues</th>
+<th>$\det\sigma$</th>
+<th>$-\nu_m^2(k^2-\nu_m^2)^3$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$0.5$</td>
+<td>$-0.38$</td>
+<td>$\{-0.49,-0.38,-0.38,-0.38\}$</td>
+<td>$+2.68872800\times10^{-2}$</td>
+<td>$+2.68872800\times10^{-2}$</td>
+</tr>
+<tr>
+<td>$\sqrt{0.63}$</td>
+<td>$0$</td>
+<td>$\{-0.49,0,0,0\}$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>$1.6$</td>
+<td>$+1.93$</td>
+<td>$\{-0.49,1.93,1.93,1.93\}$</td>
+<td>$-3.52263793$</td>
+<td>$-3.52263793$</td>
+</tr>
+</tbody>
+</table></div>
+<p>A matrix with eigenvalues $\{m^2,m^2,m^2,-\nu_m^2\}$ says exactly the counting: three directions scale with the Klein–Gordon symbol and one does not. The vanishing of the determinant is one condition and it is the mass shell: $\det\sigma=0$ requires $k^2=4\pi^2\nu_m^2$, since the linear factor is a constant and never vanishes for a massive field. The multiplicities survive at $\nu_m=0$ only as a degenerate limit: the linear factor then vanishes identically, the determinant is zero for every $k$, and the three-plus-one structure collapses.</p>
+<h3 id="3-rank-four-off-the-shell-one-on-it">3. Rank four off the shell, one on it</h3>
+<p>Off the shell the symbol is invertible and the kernel is empty: at $2\pi\nu_t^{\prime}=1$ with the same wave vector and mass the singular values are $\{0.948946,\,0.37,\,0.37,\,0.191054\}$, so the rank is four and $\dim\ker\sigma=0$.</p>
+<p>On the shell the rank is one: at $2\pi\nu_t^{\prime}=\sqrt{0.63}$ the singular values are $\{0.77,0,0,0\}$, so the rank is one and the kernel is three-dimensional; the one surviving direction is the wave number itself, and the three annihilated directions span the Lorenz plane. In symbols, $\sigma\nu_\imath=-\nu_m^2\nu_\imath$ and $\sigma A=0\iff[kA]=0$ and $k^2=\nu_m^2$, the first checked to $1.1\times10^{-16}$ on the shell, the second being the eigenvalue statement read as a kernel.</p>
+<p>Off the shell nothing propagates, and that is the same statement as the dispersion relation: $\sigma A=0$ has only the trivial solution away from $k^2=4\pi^2\nu_m^2$.</p>
+<h3 id="4-the-kernel-is-the-lorenz-plane">4. The kernel is the Lorenz plane</h3>
+<p>At $2\pi\nu_t^{\prime}=\sqrt{0.63}$ the three null vectors of the symbol give $[kA]=+3.08\times10^{-17}$, $-1.72\times10^{-17}$ and $+2.88\times10^{-17}$, each of unit length and each annihilated to $9\times10^{-17}$. So the kernel is the Lorenz plane — the same plane the parent identifies by fixing $A_t=i(c/\omega)2\pi\vec\nu_\Phi\cdot\vec a$; the two derivations are independent and coincide: one is a divergence, the other a kernel.</p>
+<p>The fourth direction is not annihilated, and its eigenvalue is the mass: the wave number is an eigenvector with eigenvalue $-\nu_m^2$, verified to $1.1\times10^{-16}$. The polarisation count is read off the kernel and not off the rank: three annihilated directions and one amplified, the amplified one being the direction whose removal would leave two.</p>
+<h3 id="5-two-ranks-in-the-corpus-and-the-count-as-kernel-minus-orbit">5. Two ranks in the corpus, and the count as kernel minus orbit</h3>
+<p>The corpus counts degrees of freedom twice, and the two computations must be distinguished once and then never confused: this article's map is the four-by-four Proca symbol, rank four off the shell and one on it; the sibling's map is left multiplication by $2\pi i\tilde\Upsilon_\Phi$ on the vector part, $3\to4$, rank three off the cone and two on it. The first counts how many amplitudes the equation leaves free; the second how many field strengths the gradient can produce; both report three propagating directions for the massive field, from different numbers.</p>
+<p>The massless column is where they separate visibly: for $\nu_m=0$ the symbol has rank three off the cone and one on it, and the count follows from one formula applied four times — the count is the kernel's dimension minus the orbit's dimension inside it: Proca on the shell $3-0=3$, Maxwell on the cone $3-1=2$. The two fields have the same rank on their respective surfaces and the same kernel dimension, and they differ in whether the wave number belongs to the kernel — the whole difference between the theories, and the mass's entry into the count.</p>
+<h3 id="6-the-massless-limit-is-a-failure-of-invertibility-and-the-symbol-is-even">6. The massless limit is a failure of invertibility, and the symbol is even</h3>
+<p>At $\nu_m=0$ the determinant vanishes identically, so the symbol is invertible nowhere in the limit; the approach is smooth in the numbers and singular in the structure. With $2\pi\nu_t^{\prime}=1.5$ fixed and no entry near its own shell, $|\det\sigma|$ falls from $2.083$ at $\nu_m=0.7$ through $0.7418$ at $0.3$, $9.261\times10^{-2}$ at $0.1$, $8.444\times10^{-3}$ at $0.03$ to $2.947\times10^{-15}$ at $0$, while $s_{\min}/s_{\max}$ falls from $2.002\times10^{-1}$ through $3.403\times10^{-2}$, $3.704\times10^{-3}$, $3.325\times10^{-4}$ to $1.089\times10^{-16}$ and the rank stays four until it drops to three — a fall of twelve orders of magnitude in the determinant and fifteen in the ratio.</p>
+<p>So the limit is not a limit of symbols: every $\nu_m&gt;0$ gives an invertible symbol off the shell and a propagator with one pole on it, while at $\nu_m=0$ there is no invertible point and the propagator is not defined as an inverse. The parent's discontinuous count and the Stueckelberg device are the position-space faces of this one fact.</p>
+<p>The symbol is even, exactly: $\sigma(-\tilde\Upsilon_\Phi)=\sigma(\tilde\Upsilon_\Phi)$ to machine precision, $0.00\times10^0$ in the largest entry difference, because both terms are quadratic. The parity is a slot and not a coincidence: the gradient's symbol is first order and the Proca operator second, so its symbol is quadratic in a first-order symbol. Two consequences: the frequency roots come in the pair $\pm\sqrt{\vec\nu_\Phi^2+\nu_m^2}$, so inverting $\sigma=0$ for $\omega$ is two-valued and the particle–antiparticle pairing is structural; and the parity says nothing about the amplitude's sign, which is the polar chart's branch — the two are independent.</p>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Proca symbol is a central scalar $k^2-4\pi^2\nu_m^2$ minus a rank-one piece built from the Lorenz form, and its determinant is $-4\pi^2\nu_m^2(k^2-4\pi^2\nu_m^2)^3$ with eigenvalues $\{m^2,m^2,m^2,-\nu_m^2\}$.</li>
+<li>That eigenvalue list is the counting: three directions scale with the Klein–Gordon symbol and one, the wave number, is scaled by $-\nu_m^2$.</li>
+<li>Off the shell the rank is four with empty kernel; on the shell the rank is one and the three-dimensional kernel is exactly the Lorenz plane.</li>
+<li>The count is the kernel's dimension minus the orbit's dimension, giving $3-0=3$ for Proca and $3-1=2$ for Maxwell, the two theories differing in whether the wave number belongs to the kernel.</li>
+<li>At $\nu_m=0$ the determinant vanishes for every $k$, so the symbol is invertible nowhere, while the symbol's evenness in the wave number stands exact and gives the two frequency roots.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The Proca symbol has eigenvalues $\{m^2,m^2,m^2,-\nu_m^2\}$, so its determinant's cubic and linear factors are the three polarisations and the longitudinal direction, its rank falls from four to one on the mass shell where the kernel becomes the Lorenz plane, and the massless limit destroys invertibility at every wave number at once.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The conventions section, the discussion of the field strength's massless symbol, the presentation of the two corpus ranks in full, the open questions, the summary, the notation table and the further reading.</li>
+</ul>
+<p>Kept: the claim; the symbol list; the operator and its two symbol pieces; the component matrix with its reality and symmetry; the determinant with its eigenvalue list; the three-row verification table with the fixed wave vector and mass; the multiplicity reading; the on-shell condition; the degenerate zero-mass limit of the multiplicities; the singular values off and on the shell with the ranks and kernel dimensions; the eigenvalue relation $\sigma\nu_\imath=-\nu_m^2\nu_\imath$ with its $1.1\times10^{-16}$ check; the kernel's three $[kA]$ residuals and the $9\times10^{-17}$ annihilation; the polarisation count from the kernel; the two-ranks distinction; the kernel-minus-orbit formula with $3-0=3$ and $3-1=2$; the full massless-limit sequence with both columns; and the exact evenness with its two consequences.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
