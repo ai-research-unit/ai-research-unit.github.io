@@ -1,0 +1,193 @@
+# __$\Lambda=m_e$ Against the Projection's $M_W$: Two Cuts That Must Not Be Confused__
+
+----> <a href="../articles_physics_simplified/lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** This is the *Regulator and the Subtraction* slot of the low-energy corner, and its question is
+which scale the cut is at. The corner is $p/\Lambda\to0$ with $\Lambda=m_e$ named. The biquaternion algebra projects
+its carriers onto masses, and one of those projections is $M_W=80.4$ GeV. The article asks why the corner's cut is
+the electron's and not the $W$'s, and what happens when the two are confused.
+
+**The claim.** The corner's cutoff is $\Lambda=m_e=0.511$ MeV, and the $W$'s projection, $M_W=80.4$ GeV, is a
+different cut at a different scale: the electron's cut produces the $1/m_e^{4}$ four-photon coefficients, the $W$'s
+cut produces the $1/M_W^{2}$ four-fermion operators, and the two are separated by six orders in mass. Confusing them
+misplaces every coefficient by $(M_W/m_e)^{4}=6.1\times10^{20}$.
+
+**The answer.**
+
+$$
+\boxed{\;
+\Lambda=m_e=0.511\ \mathrm{MeV},
+\qquad
+M_W=80.4\ \mathrm{GeV},
+\qquad
+\frac{m_e}{M_W}=6.4\times10^{-6},
+\qquad
+\Bigl(\frac{M_W}{m_e}\Bigr)^{4}=6.1\times10^{20}
+\;}
+$$
+
+**What this article is not.** It is not the electroweak theory's, which the $W$'s projection belongs to; it is not
+the electron's matching, which the next article performs; and it is not a claim that the $W$'s cut is wrong. It is
+the statement of which cut this corner is, and of the arithmetic of the confusion.
+
+**Standing.** The charge is $e$, the mass $m_e=0.511$ MeV, and the $W$'s mass $M_W=80.4$ GeV. The corner's remainder
+is $(p/m_e)^{4}$, and the $W$'s cut's operators are suppressed by $1/M_W^{2}$. The ratio of the two cuts'
+coefficients is $(M_W/m_e)^{4}$ for a dimension-8 operator against a dimension-8 operator, and
+$(M_W/m_e)^{2}$ for dimension-6 against dimension-6.
+
+## The Regulator and the Subtraction
+
+The two cuts are two different subtractions, and their scales are the projections' masses.
+
+**The electron's cut.** Integrating out the electron at $p\sim m_e$ leaves the photon's effective action with the
+four-photon operators and their coefficients at $1/m_e^{4}$. The cut's subtraction is the matching at $m_e$, and the
+coefficients are the Euler–Heisenberg ones.
+
+**The $W$'s cut.** Integrating out the $W$ at $p\sim M_W$ leaves the four-fermion operators at $1/M_W^{2}$, the
+weak interactions' contact terms. The cut's subtraction is the matching at $M_W$, and the coefficients are the
+Fermi constant's.
+
+**Why they are different cuts.** The electron is light and the $W$ is heavy; the electron's cut is at the scale where
+the pair channel opens, the $W$'s at the scale where the weak boson's propagation becomes local. The operators they
+produce have different dimensions and different symmetries: the electron's are four-photon and parity-even, the
+$W$'s are four-fermion and parity-violating.
+
+**The projections.** In the algebra the carriers are projected onto their mass sectors, and each sector's mass is a
+projection's eigenvalue. The electron's projection is $m_e$, the $W$'s is $M_W$, and the corner's cut is the
+electron's. The article states it because the algebra's projections can be read as a menu of scales, and the menu is
+not the corner.
+
+**The arithmetic of the confusion.** Replacing $m_e$ by $M_W$ in the four-photon coefficient changes it by
+$(M_W/m_e)^{4}=6.1\times10^{20}$. A coefficient of order $10^{-6}$ becomes of order $10^{14}$, and the effective
+theory's predictions are destroyed. The article records the number because it is the measure of the error.
+
+**The order's separation.** The two cuts are separated by the ratio $m_e/M_W=6.4\times10^{-6}$, and the corner
+requires the hierarchy: $p\ll m_e\ll M_W$. The first inequality is the corner's, the second is the Standard Model's.
+The article states both because the corner's validity depends on the first and its consistency on the second.
+
+## The Effective Theory
+
+The corner's effective theory is the one below $m_e$, and the $W$'s operators are above it.
+
+**The operator list.** Below $m_e$ the list contains the photon's Maxwell term, the four-photon operators at
+dimension 8, and the electron's bilinears if the electron is kept. The four-fermion operators at $1/M_W^{2}$ are
+above the cut and do not appear: their effects are absorbed into the matching at $M_W$ and then run down, and below
+$m_e$ their coefficients are the weak interactions' small corrections.
+
+**The power counting.** A dimension-8 operator's contribution at momentum $p$ is $(p/m_e)^{4}$ relative to the
+Maxwell term. A dimension-6 four-fermion operator's, if it were present, would be $(p/M_W)^{2}$ relative. The two
+countings are different, and the corner's is the first.
+
+**The matching's position.** The electron's cut is the last matching before the corner's domain. Below it there is
+no running of the four-photon coefficients at leading order, because the electron is the lightest charged particle
+and the coefficients' scale dependence is the electron loop's.
+
+**The $W$'s role.** The $W$'s cut is the first matching above the corner's domain. Its operators are the weak
+contact terms, and their coefficients are the Fermi constant's. The corner does not need them, because the corner's
+processes are electromagnetic.
+
+**The two cuts' hierarchy.** The chain of effective theories runs from the $W$'s cut through the electron's to the
+corner's domain. Each cut is a matching, and each matching's scale is the projection's mass. The corner is the last
+link, and its cutoff is the last mass.
+
+## The Chain
+
+The chain from the density to the corner has two matchings, and each is a cut.
+
+**The density at the highest scale.** Maxwell plus Dirac plus the weak sector's bosons. The $W$'s projection is the
+mass that sets the first matching.
+
+**The first matching.** At $M_W$ the $W$ is integrated out, and the four-fermion operators appear with coefficients
+$1/M_W^{2}$. The matching's error is $(p/M_W)^{2}$, and for every momentum below $M_W$ it is small.
+
+**The second matching.** At $m_e$ the electron is integrated out, and the four-photon operators appear with
+coefficients $1/m_e^{4}$. The matching's error is $(p/m_e)^{4}$, and for optical momenta it is $(10^{-5})^{4}$.
+
+**The corner.** Below $m_e$ the theory is the photon's effective action plus the electron's bilinears, and the two
+matchings' coefficients are its parameters. The chain's length is two links, and the corner is the last link's
+domain.
+
+**The chain's lesson.** Each cut is a mass, and the masses are the projections'. The corner's cut is the lightest
+charged one, and the $W$'s is the first above it. The article states the chain because the two cuts' identities are
+the chain's links.
+
+## The Applications
+
+The two cuts are applied in the places where the scales matter.
+
+**The Euler–Heisenberg coefficients.** The four-photon coefficients are at $1/m_e^{4}$, and their values are the
+electron's loop's. The application is the corner's, and the $W$'s cut's coefficients are not in it.
+
+**The weak corrections.** The $W$'s contact terms shift the electron's magnetic moment and the photon's self-energy
+at the level of $m_e^{2}/M_W^{2}=4\times10^{-11}$. The application is the $W$'s cut's, and it is a correction to the
+corner's coefficients and not a replacement of them.
+
+**The precision frontier.** At the precision where $m_e^{2}/M_W^{2}$ matters, both cuts are needed. The application
+is the two-cut composition, and the corner's bookkeeping must keep the scales separate.
+
+**The wrong cut's symptom.** A calculation that uses $M_W$ where $m_e$ belongs produces coefficients that are too
+large by $(M_W/m_e)^{4}$ and a photon gas whose correction is of order one instead of of order $10^{-6}$ at room
+temperature. The symptom is the correction's size, and the article states it because the symptom is the diagnosis.
+
+**The hierarchy's check.** The corner's validity requires $p\ll m_e$ and the consistency requires $m_e\ll M_W$. Both
+are satisfied in atomic and optical physics, and neither is satisfied in a collider's hard process. The application
+is the corner's domain, and the article states it as the check the two cuts must pass.
+
+## Checks
+
+1. The corner's cutoff. $m_e=0.511$ MeV.
+2. The $W$'s projection. $M_W=80.4$ GeV.
+3. The ratio. $m_e/M_W=6.4\times10^{-6}$.
+4. The fourth power. $(M_W/m_e)^{4}=6.1\times10^{20}$.
+5. The electron's operators. Four-photon, $1/m_e^{4}$.
+6. The $W$'s operators. Four-fermion, $1/M_W^{2}$.
+7. The electron's symmetries. Parity-even.
+8. The $W$'s symmetries. Parity-violating.
+9. The corner's remainder. $(p/m_e)^{4}$.
+10. The $W$'s suppression. $(p/M_W)^{2}$.
+11. The hierarchy. $p\ll m_e\ll M_W$.
+12. The weak correction's size. $m_e^{2}/M_W^{2}=4\times10^{-11}$.
+13. The wrong cut's error. $(M_W/m_e)^{4}$ in the four-photon coefficient.
+14. The matchings. One at $M_W$, one at $m_e$.
+15. The corner's position. The last link, with the last mass.
+
+## Summary
+
+The low-energy corner's cutoff is $m_e$, and the $W$'s projection is a different cut at a different scale. The
+electron's cut produces the four-photon coefficients at $1/m_e^{4}$; the $W$'s cut produces the four-fermion
+operators at $1/M_W^{2}$. The two are separated by six orders in mass, and confusing them misplaces the coefficients
+by $(M_W/m_e)^{4}$.
+
+| quantity | electron's cut | $W$'s cut |
+|---|---|---|
+| scale | $0.511$ MeV | $80.4$ GeV |
+| operators | four-photon, dim 8 | four-fermion, dim 6 |
+| suppression | $(p/m_e)^{4}$ | $(p/M_W)^{2}$ |
+| symmetry | parity-even | parity-violating |
+| corner | this one | not this one |
+
+The article's point is that the algebra's menu of projection masses is not the corner's cutoff: the corner's is the
+lightest charged mass, and the $W$'s is a matching above it.
+
+## Summary of Notation
+
+| symbol | meaning |
+|---|---|
+| $\Lambda$ | the corner's cutoff, $m_e$ |
+| $M_W$ | the $W$'s mass, $80.4$ GeV |
+| $m_e/M_W$ | $6.4\times10^{-6}$ |
+| $(p/m_e)^{4}$ | the corner's remainder |
+| $(p/M_W)^{2}$ | the weak operators' suppression |
+| projection | the algebra's mass sector |
+
+## Further Reading
+
+- [Matching the Electron Out](matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html). The cut's coefficients.
+- [The Two Cuts' Order](the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html). The other ordering question.
+- [The Effective Theory](the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html). The electron's cut in general.
+- [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html). The thresholds between the cuts.
+- [The Photon Gas at Dimension Eight](the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html). The coefficient the electron's cut produces.
+- [The Cutoff at $m_e$](the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html). The other corner with the same cutoff.

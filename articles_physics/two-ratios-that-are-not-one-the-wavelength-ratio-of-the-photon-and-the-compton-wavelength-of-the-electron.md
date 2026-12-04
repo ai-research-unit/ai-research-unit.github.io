@@ -1,0 +1,202 @@
+# __Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=Z\alpha$ for the Electron__
+
+----> <a href="../articles_physics_simplified/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** This is the *Solutions* slot of the short-wavelength corner, and its question is what the small
+parameter is. The corner is $\varepsilon\to0$, and $\varepsilon$ is a ratio of lengths. The article asks which ratio,
+and separates it from the ratio of the photon's wavelength to the electron's Compton wavelength, which is a
+different number and does not vanish in the corner.
+
+**The claim.** The corner's parameter is the photon's wavelength over the scale on which the potential varies,
+$\varepsilon=\lambda_\gamma/L$, and it vanishes. The electron's own ratio over the same scale is
+$\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$, which does not vanish and is the eikonal's remainder rather
+than its parameter; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_ec^{2})$ is a third ratio, which vanishes only
+if the photon is soft. Confusing the three turns a short-wavelength limit into a soft-photon limit or into a
+non-relativistic one, and misplaces the corner's remainder.
+
+**The answer.**
+
+$$
+\boxed{\;
+\varepsilon=\frac{\lambda_\gamma}{L}\to0,
+\qquad
+\frac{\lambda_{m_e}}{2\pi L}=Z\alpha=7.3\times10^{-3},
+\qquad
+\frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_ec^{2}}\to0\ \text{only if}\ E_\gamma\ll m_ec^{2}
+\;}
+$$
+
+**What this article is not.** It is not the eikonal's derivation, which is the Coulomb-phase article's; it is not
+the Compton scattering's, which is the tree-amplitude article's; and it is not a claim that the Compton wavelength
+is irrelevant. It is the statement of which ratio the corner takes to zero, and of the second ratio it leaves
+alone.
+
+**Standing.** The Compton wavelength is $\lambda_{m_e}=2.426\times10^{-12}$ m, and one radian of it is
+$3.862\times10^{-13}$ m. The photon's wavelength is $\lambda_\gamma=hc/E_\gamma$. A $1$ keV photon has
+$\lambda_\gamma=1.24\times10^{-9}$ m and a $1$ MeV photon has $1.24\times10^{-12}$ m. The potential's scale is $L$:
+an atomic radius, $5.3\times10^{-11}$ m, or a nuclear radius, of order $5\times10^{-15}$ m.
+
+## The Solutions
+
+The two ratios are different functions of the energy, and the corner takes one of them to zero.
+
+**The eikonal's ratio.** The eikonal approximation replaces the wave by a ray when the potential varies slowly over
+a wavelength: $\lambda_\gamma\ll L$. The parameter is the ratio, and the expansion is in its powers. The corner's
+$\varepsilon\to0$ is this ratio, and its smallness is a statement about the potential's smoothness at the photon's
+wavelength, not about the photon's energy in absolute terms.
+
+**The electron's ratio.** The electron supplies one length, $\lambda_{m_e}$, and its ratio to the same $L$ is the
+second ratio of the title. For the Coulomb potential of a nucleus of charge $Z$ the relevant scale is the Bohr
+radius, $L=a_0/Z$, and the ratio is exact:
+$\lambda_{m_e}/(2\pi L)=\lambda_{m_e}Z/(2\pi a_0)=\lambda_{m_e}/(2\pi a_0)\times Z=Z\alpha=7.3\times10^{-3}$
+at $Z=1$, with $\lambda_{m_e}/(2\pi a_0)=3.862\times10^{-13}/5.292\times10^{-11}=7.297\times10^{-3}$. The
+identity is $\alpha=\lambda_{m_e}/(2\pi a_0)$ read backwards, and it is exact because the Bohr radius is defined
+by $\alpha$. This ratio does not vanish in the corner: it is the coefficient of the eikonal's remainder, and it is
+what makes the Coulomb eikonal an expansion in $Z\alpha$.
+
+**The Compton ratio.** $\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_ec^{2})$ is the photon's energy in electron masses.
+For a $1$ keV photon it is $2\times10^{-3}$; for a $1$ MeV photon it is $2$; for a $1$ GeV photon it is $2\times10^{3}$.
+It grows with the energy and is not small at the energies where the eikonal is best.
+
+**Why they are not one.** For a nuclear target the eikonal needs
+$\lambda_\gamma\ll5\times10^{-15}$ m, which is $E_\gamma\gg250$ MeV; at that energy the Compton ratio is $500$, not
+zero. For an atomic target the eikonal needs only $\lambda_\gamma\ll a_0$, which a $1$ keV photon satisfies, while
+its Compton ratio is $2\times10^{-3}$, small for a different reason. The two ratios vanish in different limits, and
+the corner is the first.
+
+**What the corner keeps.** The electron is a Dirac particle with a Compton wavelength; the corner does not take
+$\lambda_{m_e}\to0$. It takes $\lambda_\gamma/L\to0$ with $\lambda_{m_e}$ fixed, and the fixed Compton wavelength is
+what makes the spin's dynamics and the pair production possible at all. A corner that also sent
+$\lambda_{m_e}\to0$ would be a different corner — the massless electron's — and it is not this one.
+
+**The remainder's place.** The eikonal's error is a power of $\varepsilon$, and for the Coulomb potential the
+coefficient carries $Z\alpha=7.3\times10^{-3}$. The Compton ratio does not enter the remainder; it enters the
+physics the corner keeps. The article states the separation because it is the corner's most common
+misidentification.
+
+## The Chain
+
+The chain from the density to the eikonal has four links, and the two ratios enter at different links.
+
+**The density.** Maxwell plus Dirac. The mass is the Compton scale's origin, and the field is the wavelength's.
+
+**The wave equation.** The Dirac equation in a background field, with the mass term and the gradient term. The
+eikonal is the WKB solution of this equation, and the WKB parameter is the gradient's scale over the momentum,
+$\lambda_\gamma/L$.
+
+**The scale separation.** The potential's scale $L$ is the third length. The eikonal needs $\lambda_\gamma\ll L$ and
+makes no statement about $\lambda_{m_e}$ against $L$; the ratio $\lambda_{m_e}/L$ is the binding parameter's and
+not the eikonal's.
+
+**The cross section.** The eikonal amplitude's square gives the cross section, and the cross section's error is the
+expansion's: a power of $\varepsilon$ with a $Z\alpha$ coefficient for the Coulomb potential.
+
+**The chain's lesson.** The corner's parameter is the ratio of two lengths that the density supplies at different
+links — the field's wavelength and the potential's extent — and the Compton wavelength is the third length, which
+the corner keeps fixed. The article states the chain because a reader who takes
+$\lambda_\gamma/\lambda_{m_e}\to0$ is shortening a different link.
+
+## The Field Equation
+
+The eikonal is a solution of the Dirac equation in a background field, and the two ratios enter at different places.
+
+**The Dirac equation's scales.** The equation has the photon's wavelength through the field's variation, the
+Compton wavelength through the mass term, and the potential's scale through the field's extent. The eikonal keeps
+the first small and the second fixed.
+
+**The WKB limit.** Writing $\psi=e^{iS}\chi$ and expanding in $h/2\pi$ gives the eikonal's phase and the spin's
+transport equation. The expansion's parameter is the gradient of the phase over the mass, which is
+$\lambda_\gamma/L$: the phase varies on the potential's scale and the amplitude on the same scale, while the
+Compton wavelength is the scale of the spinor's internal structure.
+
+**The mass term's role.** The mass term is what makes the spinor's internal structure non-trivial: without it the
+helicity is conserved and the spin transport is trivial. The corner keeps the mass and therefore keeps the BMT
+precession, which is the second ratio's physics.
+
+**The two limits' order.** Taking $\lambda_{m_e}\to0$ before $\lambda_\gamma/L\to0$ gives the massless eikonal, in
+which the helicity is exact and the spin's precession is locked to the ray. The corner takes the other order, and
+the difference is the spin's independent motion. The article states the order because the corner's title is
+"short wavelength" and not "high energy".
+
+## The Applications
+
+The two ratios are applied in the places where the eikonal is used.
+
+**The electron microscope's limit.** The resolution is set by $\lambda_\gamma$, and the eikonal's validity by
+$\lambda_\gamma/L$. The two are different statements: improving the resolution improves both, but the Compton ratio
+grows and the spin's dynamics becomes relativistic.
+
+**The channeling.** A fast particle in a crystal sees the atomic planes as a continuous potential when
+$\lambda_\gamma\ll$ the interatomic spacing, which is the eikonal's condition. The Compton ratio at channeling
+energies is large, and the spin's precession is the BMT one.
+
+**The nuclear target.** The eikonal's condition for a nucleus needs hundreds of MeV, where the Compton ratio is in
+the hundreds: the photon resolves the electron's structure and not only the potential's. The application is where
+the two ratios' separation is largest.
+
+**The soft-photon limit.** A soft photon has $\lambda_\gamma\gg\lambda_{m_e}$, i.e. the Compton ratio small, and it
+is the limit in which the photon does not resolve the electron. That is a different corner — the low-energy one —
+and the article names it to keep the two apart.
+
+**The hard-photon limit.** A hard photon has $\lambda_\gamma\ll\lambda_{m_e}$, and it resolves the electron's
+structure: the Compton amplitude is the tree-level process, and the eikonal's potential is a background of
+short-wavelength radiation. The corner includes this regime, and its error there is not the Compton ratio but the
+eikonal's own.
+
+## Checks
+
+1. The corner's parameter. $\varepsilon=\lambda_\gamma/L$.
+2. The Compton wavelength. $\lambda_{m_e}=2.426\times10^{-12}$ m.
+3. The two non-eikonal ratios. $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$ and
+$\lambda_\gamma/\lambda_{m_e}=E_\gamma/(m_ec^{2})$.
+4. A $1$ keV photon. $\lambda_\gamma=1.24\times10^{-9}$ m; ratio $2\times10^{-3}$.
+5. A $1$ MeV photon. $\lambda_\gamma=1.24\times10^{-12}$ m; ratio $2$.
+6. A $1$ GeV photon. Ratio $2\times10^{3}$.
+7. The atomic scale. $a_0=5.3\times10^{-11}$ m.
+8. The nuclear scale. Of order $5\times10^{-15}$ m.
+9. The nuclear eikonal threshold. $E_\gamma\gg250$ MeV.
+10. The eikonal condition. $\lambda_\gamma\ll L$, not $\lambda_\gamma\ll\lambda_{m_e}$.
+11. The mass's status. Fixed; not sent to zero.
+12. The spin's status. Non-trivial precisely because the mass is fixed.
+13. The remainder. Power of $\varepsilon$ with a $Z\alpha=7.3\times10^{-3}$ coefficient.
+14. The massless corner. A different corner, not this one.
+15. The soft corner. The low-energy corner, not this one.
+
+## Summary
+
+The short-wavelength corner's parameter is the photon's wavelength over the potential's scale, and it vanishes. Two
+other ratios over the same scale do not vanish and are not the parameter: the electron's,
+$\lambda_{m_e}/(2\pi L)=Z\alpha$, which is the remainder's coefficient, and the photon-to-Compton ratio,
+$E_\gamma/(m_ec^{2})$, which is the softness of the photon and grows in the corner.
+
+| ratio | definition | in the corner |
+|---|---|---|
+| eikonal | $\lambda_\gamma/L$ | $\to0$ |
+| the electron's | $\lambda_{m_e}/(2\pi L)=Z\alpha$ | $7.3\times10^{-3}$, the remainder's coefficient |
+| Compton | $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_ec^{2}$ | finite, often large |
+
+The article's point is that a short-wavelength limit is a statement about the potential's smoothness, and that the
+electron's Compton wavelength is part of the physics the corner keeps.
+
+## Summary of Notation
+
+| symbol | meaning |
+|---|---|
+| $\varepsilon$ | $\lambda_\gamma/L$, the eikonal parameter |
+| $\lambda_\gamma$ | the photon's wavelength, $hc/E_\gamma$ |
+| $\lambda_{m_e}$ | the Compton wavelength, $2.426\times10^{-12}$ m |
+| $L$ | the potential's scale, $a_0/Z$ for a Coulomb centre |
+| $\lambda_{m_e}/(2\pi L)$ | the electron's ratio, $Z\alpha$ for the Coulomb case |
+| $a_0$ | the Bohr radius, $5.3\times10^{-11}$ m |
+
+## Further Reading
+
+- [The Coulomb Phase](the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html). The eikonal the parameter controls.
+- [The Spin Along the Ray](the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier.html). The second ratio's physics.
+- [The Leading-Order Tree Diagrams as the Stationary Phase](the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables.html). The wave-to-ray limit in the corpus's own terms.
+- [The Tree Amplitudes of QED](the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html). The Compton ratio's kinematics.
+- [The Classical Electron Radius and the Compton Wavelength](the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html). The electron's lengths.
+- [The Direction the Remainder Grows](the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html). The other corner's small parameter.

@@ -1,0 +1,87 @@
+# __The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile__
+
+----> <a href="../articles_physics/the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The corner builds exactly one length, $r_e=e^{2}/(4\pi m_ec^{2})=2.818\times10^{-15}$ m, and cannot build the Compton length because it needs $h/2\pi$. One radian of it is $3.862\times10^{-13}$ m, and the ratio of the two is $\alpha$ — the same small number as the loop's remainder, up to its $\pi$.
+
+$$
+\boxed{\;
+r_e=\frac{e^{2}}{4\pi m_ec^{2}}=2.818\times10^{-15}\ \mathrm m,
+\qquad
+\frac{\lambda_{m_e}}{2\pi}=\frac{h}{2\pi m_ec}=3.862\times10^{-13}\ \mathrm m,
+\qquad
+\frac{r_e}{\lambda_{m_e}/(2\pi)}=\alpha
+\;}
+$$
+
+## The Load-Bearing Ideas
+
+### 1. One length, built from three constants
+
+Setting the electrostatic self-energy equal to the rest energy gives
+
+$$
+\frac{e^{2}}{4\pi r_e}=m_ec^{2}
+\quad\Longrightarrow\quad
+r_e=\frac{e^{2}}{4\pi m_ec^{2}}=2.818\times10^{-15}\ \mathrm m .
+$$
+
+No $h/2\pi$ appears: the corner has $e$, $m_e$ and $c$, and $r_e$ is what they make. It is the scale at which the classical self-energy becomes comparable with the rest energy, not a measured radius: experiment puts the electron's size below $10^{-18}$ m, five hundred times smaller.
+
+### 2. The length it cannot build
+
+$\lambda_{m_e}=h/(m_ec)=2.426\times10^{-12}$ m contains $h/2\pi$ explicitly, and one radian of it is $3.862\times10^{-13}$ m. Sending $h/2\pi\to0$ sends it to zero, so the corner has no Compton scale at all. It has the spinor's algebra and not the spinor's length.
+
+### 3. The ladder
+
+$$
+r_e=\alpha\,\frac{\lambda_{m_e}}{2\pi},
+\qquad
+\frac{\lambda_{m_e}}{2\pi}=\alpha\,a_0,
+\qquad
+\frac{a_0}{r_e}=\frac{1}{\alpha^{2}}=1.877\times10^{4},
+$$
+
+with $a_0=h/(2\pi\alpha m_ec)=5.292\times10^{-11}$ m. Each rung is one factor of $\alpha$ from the next, and the corner owns the bottom rung only.
+
+### 4. Why it cannot reconcile them
+
+A reconciliation would derive $\lambda_{m_e}$ from $r_e$. It cannot: one needs $h$ and the other does not. The corner can write the ratio and compute it — $2.818\times10^{-15}/3.862\times10^{-13}=7.297\times10^{-3}=\alpha$ — but the ratio is an input, not a consequence.
+
+### 5. The ratio and the remainder are the same number
+
+The vacuum polarisation's logarithm is $\ln(1/(m_er))$: it is $\ln(1/\alpha)=4.92$ at $r=r_e$ and zero at $r=\lambda_{m_e}/(2\pi)$. The two lengths are the two ends of one logarithm, and the ratio is its argument at the lower end. So the ladder's $\alpha$ and the loop's remainder $\alpha/\pi=2.32\times10^{-3}$ are one number seen twice, the $\pi$ being the loop's normalisation.
+
+### 6. What the ladder does in the corpus
+
+- Thomson: $\sigma_T=8\pi r_e^{2}/3=6.652\times10^{-29}\ \mathrm{m^{2}}$, a power of $r_e$; at $500$ nm the ratio $r_e/\lambda=5.6\times10^{-6}$.
+- The bound state: binding $\frac12\alpha^{2}m_ec^{2}=13.6$ eV and radius $a_0=\lambda_{m_e}/(2\pi\alpha)$; the corner can write the energy and not the size.
+- The loop: the ramp of the polarisation's logarithm between the two ends.
+
+The coincidence does not say the two lengths are one object. It says the theory has one dimensionless number, and every pair of lengths is a power of it — a weaker and more accurate statement.
+
+## What the Article Does Not Claim
+
+- It does not identify $r_e$ with the electron's physical size; that is a model, and the measurement is five hundred times tighter.
+- It does not derive the Bohr radius or the binding; those belong to the bound-state article.
+- It does not claim $\alpha$ is explained by the ladder: the ladder is a picture of $\alpha$, not an origin for it.
+- It does not treat $\alpha\to0$ or $m_e\to0$ as corners; both are cases.
+
+## Five-Sentence Summary
+
+1. The corner builds $r_e=2.818\times10^{-15}$ m from $e$, $m_e$ and $c$ and nothing else.
+2. It cannot build $\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m, which needs $h/2\pi$ and vanishes in the limit.
+3. The ratio is $\alpha$, and the ladder continues to the Bohr radius with the same factor per rung.
+4. The ratio cannot be derived in the corner, only written down.
+5. The same $\alpha$ is the loop's remainder up to its $\pi$, so the missing length and the missing loop are one number.
+
+## One-Sentence Version
+
+The classical corner has one length in $r_e=2.818\times10^{-15}$ m, lacks the Compton length because it lacks $h/2\pi$, and the ratio between them is $\alpha$ — the same number that measures the corner's loop remainder.
+
+## What This Simplification Omits
+
+- The conventions preamble, the discussion of the two lengths as scales of two kinds of solution, the three applications' detail, the neighbouring models, the fifteen-item checks list, the notation table and the further reading.
+
+Kept: the construction of $r_e$; the Compton length and its vanishing; the three-rung ladder with $1/\alpha^{2}$; the non-derivability of the ratio; the logarithm joining the two ends; the $\alpha$ versus $\alpha/\pi$ reading; the disclaimer about the electron's size.

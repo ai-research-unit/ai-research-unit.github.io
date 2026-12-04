@@ -1,0 +1,72 @@
+# __The Photon Gas at Dimension Eight: $\alpha^2(T/m_e)^4$ and the Casimir Coefficient__
+
+----> <a href="../articles_physics/the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** The dimension-8 four-photon operator corrects the Stefan–Boltzmann energy density by $\alpha^{2}(T/m_e)^{4}$ relative and the Casimir pressure by $\alpha^{2}/(m_ed)^{4}$ relative. At $T=m_e$ the first is $5.3\times10^{-5}$; at $T=300$ K it is $3.5\times10^{-34}$; at $d=1\ \mu$m the second is $1.8\times10^{-27}$. The same operator, two consequences, and neither visible at laboratory scales.
+
+$$
+\boxed{\;
+\frac{\delta\rho}{\rho_{\mathrm{SB}}}\sim-\alpha^{2}\Bigl(\frac{T}{m_e}\Bigr)^{4},
+\qquad
+\frac{\delta P_{\mathrm C}}{P_{\mathrm C}}\sim-\alpha^{2}\frac{1}{(m_ed)^{4}},
+\qquad
+\alpha^{2}=5.3\times10^{-5}
+\;}
+$$
+
+## The Load-Bearing Ideas
+
+### 1. The scaling is the dimension's
+
+$c_1(F^{2})^{2}$ is four field strengths, so $(F^{2})^{2}\sim T^{8}$ and the correction is
+$c_1T^{8}=\rho_{\mathrm{SB}}\times\alpha^{2}(T/m_e)^{4}$. No loop is needed for the scaling: the operator's dimension fixes it, and the coupling supplies $\alpha^{2}$.
+
+### 2. The numbers
+
+| case | ratio | correction |
+|---|---|---|
+| gas, $T=m_e$ | $1$ | $5.3\times10^{-5}$ |
+| gas, $T=300$ K | $5.06\times10^{-8}$ | $3.5\times10^{-34}$ |
+| Casimir, $d=1\ \mu$m | $m_ed=4.1\times10^{5}$ | $1.8\times10^{-27}$ |
+
+### 3. The same operator's boundary
+
+The Casimir pressure is $\pi^{2}/(240d^{4})$, and the operator adds $\alpha^{2}/(m_e^{4}d^{8})=\alpha^{2}P_{\mathrm C}/(m_ed)^{4}$. "The Casimir coefficient" is the pure number multiplying that ratio, a property of the plate geometry and the operator's tensor structure; the article states that it exists and that its size is the correction's, and does not compute it.
+
+### 4. The regime
+
+The expansion needs $T\ll m_e$: above the electron's mass the pairs are in the gas and the effective theory is the full theory again. At $T=m_e$ the expansion's parameter is one and only the first term is meaningful.
+
+### 5. The thermodynamics
+
+The operator gives one correction to pressure, entropy and specific heat, all suppressed by $\alpha^{2}(T/m_e)^{4}$, because they all come from one Lagrangian. The equation of state's $p/\rho$ deviates from $1/3$ by the same amount, and the deviation is thermodynamically consistent only because the term is in the Lagrangian and not added to the pressure alone.
+
+### 6. The lesson
+
+The dimension-8 operator's visibility is a statement about the scale ratio, not about the coupling: at $T=m_e$ it is a hundred-thousandth, at room temperature $10^{-34}$, and at a micrometre $10^{-27}$. The corner's smallest operators are its most scale-sensitive.
+
+## What the Article Does Not Claim
+
+- It does not compute the thermal average's pure number.
+- It does not compute the Casimir coefficient.
+- It does not claim either correction is measurable.
+- It does not extend the expansion to $T\gtrsim m_e$.
+
+## Five-Sentence Summary
+
+1. The dimension-8 four-photon operator corrects the photon gas by $\alpha^{2}(T/m_e)^{4}$ and the Casimir pressure by $\alpha^{2}/(m_ed)^{4}$.
+2. The scaling follows from the operator's dimension; the coupling supplies $\alpha^{2}$.
+3. At $T=m_e$ the gas correction is $5.3\times10^{-5}$; at $300$ K it is $3.5\times10^{-34}$.
+4. At a micrometre the Casimir correction is $1.8\times10^{-27}$.
+5. The same operator explains both, and both are invisible at laboratory scales.
+
+## One-Sentence Version
+
+One dimension-8 operator gives the photon gas $\alpha^{2}(T/m_e)^{4}$ and the Casimir pressure $\alpha^{2}/(m_ed)^{4}$, both fourth order in a scale ratio and both negligible except where that ratio is one.
+
+## What This Simplification Omits
+
+- The conventions preamble, the effective theory's discussion, the thermodynamics section, the regulator section, the five applications, the fifteen-item checks list, the notation table and the further reading.
+
+Kept: the scaling's origin; the numbers' table; the Casimir coefficient's status; the regime; the thermodynamics' unity; the scale-sensitivity lesson.

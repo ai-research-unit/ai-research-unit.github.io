@@ -1,0 +1,84 @@
+# __The Nine Masses and the One Ratio: Which Carrier Obeys the Corner__
+
+----> <a href="../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** At fixed kinetic energy $v/c\propto1/\sqrt m$: $1$ eV gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$. The corner's availability is a property of the process, not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$.
+
+$$
+\boxed{\;\frac{v}{c}=\sqrt{\frac{2T}{mc^{2}}},
+\qquad
+\frac{(v/c)_e}{(v/c)_t}=\sqrt{\frac{m_t}{m_e}}=582\ \text{at}\ T=1\ \mathrm{eV}.\;}
+$$
+
+## The Load-Bearing Ideas
+
+### 1. The scaling law
+
+$$
+\frac{v}{c}=\sqrt{\frac{2T}{mc^{2}}}\quad(T\ll mc^{2}),
+$$
+
+so the speed falls as the inverse square root of the mass. The layer supplies $m$; the process supplies $T$.
+
+### 2. The table at $1$ eV
+
+| carrier | $mc^{2}$ | $v/c$ |
+|---|---|---|
+| $e$ | $0.511$ MeV | $1.98\times10^{-3}$ |
+| $u$ | $2.16$ MeV | $9.62\times10^{-4}$ |
+| $\mu$ | $105.7$ MeV | $1.38\times10^{-4}$ |
+| $c$ | $1.27$ GeV | $3.97\times10^{-5}$ |
+| $\tau$ | $1.777$ GeV | $3.35\times10^{-5}$ |
+| $b$ | $4.18$ GeV | $2.19\times10^{-5}$ |
+| $t$ | $172.8$ GeV | $3.40\times10^{-6}$ |
+
+The spread is five orders of magnitude, and every entry is a property of the pair (process, carrier).
+
+### 3. The ratio
+
+$$
+\frac{1.98\times10^{-3}}{3.40\times10^{-6}}=582
+=\sqrt{\frac{172.8\ \mathrm{GeV}}{0.511\ \mathrm{MeV}}},
+\qquad
+582^{2}=3.38\times10^{5}.
+$$
+
+It is the square root of a mass ratio, computed from two of the ten parameters with no knob.
+
+### 4. A different process gives a different power
+
+At fixed momentum, $v/c=p/(mc)$, so the ratio becomes $m_t/m_e=3.38\times10^{5}$ instead of $582$. The qualitative statement survives — light carriers are more relativistic — and the number does not. That is the point: the corner's value is the process's.
+
+### 5. The neutrino is outside
+
+A massless carrier has $v/c=1$ at every energy: there is no frame in which it is slow. The three neutrinos are the only carriers for which the coordinate never leaves its endpoint, and they are why the count of masses is nine and not twelve. The same statement for the nine massless vectors is why the short-wavelength corner's domain is sixteen.
+
+### 6. The scalar is outside too
+
+The scalar's mass would give $v/c=4.0\times10^{-6}$ at $1$ eV, but its non-relativistic limit is one component and has no spin to reduce. The corner's content for it is the kinetic tower alone, so it is not one of the nine.
+
+## What the Article Does Not Claim
+
+- It does not claim a carrier-independent expansion parameter exists; there is none.
+- It does not claim the nine are the only carriers; they are the only ones with a mass and a spin.
+- It does not claim the ratio is a prediction; it is a ratio of two parameters.
+- It does not set $v$ by a binding energy; there is no binding in the layer.
+
+## Five-Sentence Summary
+
+1. At fixed kinetic energy the corner's coordinate scales as $m^{-1/2}$.
+2. One electronvolt gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top.
+3. Their ratio is $582$, the square root of the mass ratio $3.38\times10^{5}$.
+4. At fixed momentum the power changes to one and the ratio changes with it.
+5. So the availability of the corner belongs to the process, and the free layer is the only place that can be said without a binding energy.
+
+## One-Sentence Version
+
+At fixed kinetic energy the non-relativistic coordinate falls as $m^{-1/2}$, so one electronvolt separates the electron and the top by a factor $582$, and the corner's availability is a property of the process rather than of the carrier.
+
+## What This Simplification Omits
+
+- The conventions preamble, the fixed-momentum and fixed-temperature sections, the massless and heavy particular cases, the comparison with the display's binding energy, the six checks, the notation table and the further reading.
+
+Kept: the scaling law; the table; the ratio and its square; the change of power; the neutrino exclusion; the scalar exclusion.

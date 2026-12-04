@@ -1,0 +1,185 @@
+# __The Nine Masses and the One Ratio: Which Carrier Obeys the Corner__
+
+----> <a href="../articles_physics_simplified/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** The non-relativistic corner's coordinate is $v/c$, and $v$ is not a parameter. Which of the
+layer's carriers can obey the corner, and does the answer belong to the carrier or to the process that puts it in
+motion?
+
+**The claim.** At a fixed kinetic energy, $v/c\propto1/\sqrt m$: $1$ eV gives $2.0\times10^{-3}$ for the electron and
+$3.4\times10^{-6}$ for the top, a factor $582$. The corner's availability is a property of the process and not of
+the carrier, and the free layer is the only place this can be said without a binding energy setting $v$.
+
+**The answer.**
+
+$$
+\boxed{\;\frac{v}{c}=\sqrt{\frac{2T}{mc^{2}}}\ \text{at fixed}\ T
+\quad\Longrightarrow\quad
+\frac{(v/c)_e}{(v/c)_t}=\sqrt{\frac{m_t}{m_e}}=582
+\quad\text{at}\ T=1\ \mathrm{eV}.\;}
+$$
+
+**The four parts.** (1) The corner is $v/c\to0$; the coordinate is the carrier's speed, and the speed is set by the
+process. (2) The term it deletes is the tower above $p^{2}/2m$, whose first member is $p^{4}/8m^{3}$. (3) The number
+it prints is the pair $2.0\times10^{-3}$ and $3.4\times10^{-6}$ and their ratio $582$. (4) What it refuses is a
+carrier-independent expansion parameter: the same carrier obeys the corner in one process and not in another.
+
+**Standing.** The nine charged-fermion masses are the parameters; the three neutrinos are massless. The kinetic
+energy is $T=1$ eV unless stated. The ratio $582$ is $\sqrt{m_t/m_e}$ with $m_t=172.76$ GeV and $m_e=0.511$ MeV,
+and its square is $3.38\times10^{5}$.
+
+## The Applications
+
+The applications are the table, and the table is the article.
+
+**At fixed kinetic energy.** For $T\ll mc^{2}$,
+
+$$
+\frac{v}{c}=\sqrt{\frac{2T}{mc^{2}}},
+$$
+
+so the speed falls as the inverse square root of the mass. At $T=1$ eV:
+
+| carrier | $mc^{2}$ | $v/c$ | $v^{2}/4$ |
+|---|---|---|---|
+| $u$ | $2.16$ MeV | $9.62\times10^{-4}$ | $2.3\times10^{-7}$ |
+| $d$ | $4.67$ MeV | $6.54\times10^{-4}$ | $1.1\times10^{-7}$ |
+| $s$ | $93.4$ MeV | $1.46\times10^{-4}$ | $5.3\times10^{-9}$ |
+| $c$ | $1.27$ GeV | $3.97\times10^{-5}$ | $3.9\times10^{-10}$ |
+| $b$ | $4.18$ GeV | $2.19\times10^{-5}$ | $1.2\times10^{-10}$ |
+| $e$ | $0.511$ MeV | $1.98\times10^{-3}$ | $9.8\times10^{-7}$ |
+| $\mu$ | $105.7$ MeV | $1.38\times10^{-4}$ | $4.7\times10^{-9}$ |
+| $\tau$ | $1.777$ GeV | $3.35\times10^{-5}$ | $2.8\times10^{-10}$ |
+| $t$ | $172.8$ GeV | $3.40\times10^{-6}$ | $2.9\times10^{-12}$ |
+
+The spread is five orders of magnitude in $v/c$ and eleven in $v^{2}/4$, from the lightest to the heaviest.
+
+**The ratio.** The largest and smallest entries differ by
+
+$$
+\frac{1.98\times10^{-3}}{3.40\times10^{-6}}=582=\sqrt{\frac{172.8\ \mathrm{GeV}}{0.511\ \mathrm{MeV}}}.
+$$
+
+The ratio is a square root of a mass ratio, and the mass ratio is $3.38\times10^{5}$ — one of the few numbers the
+layer computes from two of its ten parameters without a knob.
+
+**The neutrino.** A massless carrier has $v/c=1$ at every energy. The corner is not merely inaccurate for it; it is
+unavailable, because there is no frame in which a massless carrier is slow. The three neutrinos are the layer's only
+carriers for which the coordinate never leaves its endpoint.
+
+**The photon and the gluons.** The same statement for the nine massless vectors, and it is the reason the
+short-wavelength corner's domain is sixteen and not twenty-five. That restriction is [the nine-carriers
+article](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html)'s
+subject.
+
+## The Solutions
+
+The solutions show that the scaling law is a property of which quantity is held fixed, and the choice is the
+process's.
+
+**At fixed energy.** The formula above. The speed falls with mass, and the corner is easier for the heavy carriers.
+
+**At fixed momentum.** For $p\ll mc$,
+
+$$
+\frac{v}{c}=\frac{p}{mc},
+$$
+
+so the speed falls with the first power of the mass, and the electron-to-top ratio becomes $m_t/m_e=3.38\times10^{5}$
+instead of $582$. The same pair of carriers, a different process, a different ratio.
+
+**At fixed temperature.** A thermal carrier has $v/c\sim\sqrt{3k_BT/(mc^{2})}$, the same square-root law as fixed
+energy with $T$ replaced by $\tfrac32k_BT$. The bath is the process.
+
+**Why the choice matters.** The corner's coordinate is the solution's, and a solution is specified by the process:
+an energy, a momentum, a temperature, a boundary condition. The layer supplies the mass; the process supplies the
+rest. That is why the article says the availability is a property of the process, and why it computes a ratio of
+speeds rather than a value of one.
+
+**The crossing.** At fixed momentum the light carrier is faster; at fixed energy it is also faster. The two laws
+differ in the power and not in the direction, which is why the qualitative statement "light carriers are more
+relativistic" survives every choice, and the quantitative ratio does not.
+
+## Fields, Representations and Admissible Terms
+
+The masses are the parameters, and the parameters are what the corner uses.
+
+**The nine.** The charged-fermion masses: $m_u,m_d,m_s,m_c,m_b,m_t$ and $m_e,m_\mu,m_\tau$. They are nine of the
+ten parameters; the tenth is $m_h$, which belongs to the scalar and does not obey this corner at all, because the
+scalar's non-relativistic limit is one component and has no spin to reduce.
+
+**The three massless neutrinos.** They are not parameters in the minimal content: there is no right-handed neutrino,
+so the mass term cannot be written, and the corner's coordinate is stuck at one. The count of masses is nine and not
+twelve for this reason, and the corner's domain is nine carriers and not twelve.
+
+**The colour multiplicity.** A quark field has three colours, and the multiplicity triples the number of copies and
+not the mass. The corner is obeyed by each copy with the same $v/c$, so colour multiplies the count of carriers and
+not the ratio.
+
+**The scalar.** The Higgs field's mass $m_h=125.25$ GeV would give $v/c=4.0\times10^{-6}$ at $1$ eV, but the
+scalar's non-relativistic limit has no spin structure, so the corner's content for it is the kinetic tower alone.
+The article lists it for completeness and not as one of the nine.
+
+## The Particular Cases
+
+The corner's particular cases are the limits of its coordinate, and they are where the carrier dependence becomes
+visible.
+
+**The massless case.** $m\to0$ at fixed $T$ sends $v/c\to1$. The corner's domain loses the carrier. The three
+neutrinos and the nine massless vectors are the cases.
+
+**The heavy case.** $m\to\infty$ at fixed $T$ sends $v/c\to0$. The corner becomes exact, and its first correction
+$v^{2}/4$ becomes negligible. The top at $1$ eV is the layer's best non-relativistic carrier, and it is also the one
+whose lifetime is shortest — a fact the free layer cannot see, because there is no decay.
+
+**The fixed-momentum case.** The power changes from $1/2$ to $1$, and the ratio changes from $582$ to
+$3.38\times10^{5}$. The case is a different process, not a different carrier.
+
+**The comparison with the display.** In the display the same nine masses exist, but a binding energy usually fixes
+$v$: the hydrogen electron's speed is $\alpha c$, not $\sqrt{2T/m}$. The free layer has no binding, so the process is
+the only thing that can set $v$. That is the sense in which the free layer is the only place this can be said
+cleanly: there is nothing else to set it.
+
+## Checks
+
+1. The formula. $v/c=\sqrt{2T/(mc^{2})}$ at fixed $T$, so $v/c\propto m^{-1/2}$.
+2. The electron. $\sqrt{2(1)/(0.511\times10^{6})}=1.98\times10^{-3}$.
+3. The top. $\sqrt{2(1)/(172.8\times10^{9})}=3.40\times10^{-6}$.
+4. The ratio. $1.98\times10^{-3}/3.40\times10^{-6}=582$, and $582^{2}=3.39\times10^{5}\approx m_t/m_e$.
+5. The neutrino. $m=0$ gives $v/c=1$ for every $T$; the corner is unavailable, not merely inaccurate.
+6. The fixed-momentum case. $v/c=p/(mc)$ gives $1.96\times10^{-6}$ for the electron and $5.8\times10^{-9}$ for the
+   top, a ratio $3.38\times10^{5}$.
+
+## Summary
+
+At a fixed kinetic energy the corner's coordinate scales as $m^{-1/2}$. One electronvolt gives $2.0\times10^{-3}$ for
+the electron and $3.4\times10^{-6}$ for the top, and the ratio is $582$, the square root of the mass ratio.
+
+The scaling law depends on what the process holds fixed, and the layer supplies only the mass. So the corner's
+availability belongs to the process and not to the carrier, and the free layer is the only place the statement can be
+made without a binding energy setting the speed.
+
+The three neutrinos are the exception that proves the rule: massless, they sit at $v/c=1$ and never obey the corner
+at all.
+
+## Summary of Notation
+
+| symbol | meaning |
+|---|---|
+| $T$ | the kinetic energy held fixed |
+| $v/c$ | the corner's coordinate |
+| $m_f$ | one of the nine charged-fermion masses |
+| $582$ | $\sqrt{m_t/m_e}$, the electron-to-top ratio at $1$ eV |
+| $3.38\times10^{5}$ | $m_t/m_e$, the same ratio at fixed momentum |
+| $m_h$ | the scalar mass, outside the nine |
+
+## Further Reading
+
+- [The Corner With No Theory-Side Number: $v^{2}/4$ and Nothing Else](../articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html). The correction these speeds multiply.
+- [The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field](../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html). What the corner produces.
+- [Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html). The tower the coordinate multiplies.
+- [The Fields and Admissible Terms of the Free Layer](../articles_physics/the-fields-and-admissible-terms-of-the-free-layer.html). The ten parameters, counted.
+- [Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons](../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html). The other domain restriction.

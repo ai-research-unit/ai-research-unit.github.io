@@ -1,0 +1,194 @@
+# __The Proton Radius: A Length the Corner Cannot Supply and the Precision It Caps__
+
+----> <a href="../articles_physics_simplified/the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** This is the *Chain* slot of the non-relativistic corner, and its question is what the corner does
+with a length that is not in its Lagrangian. The proton's charge radius, $0.84$ fm, enters the hydrogen levels
+through the finite size of the source, and the corner can locate the term but cannot compute its coefficient. The
+article asks where the term sits, how large it is, and which error bar it sets.
+
+**The claim.** The proton radius is not a parameter of the fixed density: it is a hadronic length, fixed by the strong
+interaction, and the corner can only book it. Its contribution to the $1S$ level is $1.1$ MHz and to the $2S$ level,
+which is the one the $2S$–$2P$ Lamb splitting samples, $0.14$ MHz for $r_p=0.84$ fm; a $1$ per cent radius uncertainty
+is $2.8$ kHz on the splitting; and in the $2S$–$2P$ difference the corner's own $(Z\alpha)^{2}$ bar cancels, so the
+radius becomes the limiting input at the precision frontier.
+
+**The answer.**
+
+$$
+\boxed{\;
+\Delta E_{\mathrm{fs}}(1S)=\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}
+=1.1\ \mathrm{MHz},
+\qquad
+\Delta E_{\mathrm{fs}}(2S)=\frac{1}{12}(Z\alpha)^{4}m_ec^{2}\Bigl(\frac{r_p}{\lambda_{m_e}/(2\pi)}\Bigr)^{2}
+=0.14\ \mathrm{MHz},
+\qquad
+\delta r_p/r_p=1\%\Rightarrow\delta\Delta E_{\mathrm{fs}}(2S)=2.8\ \mathrm{kHz}
+\;}
+$$
+
+**What this article is not.** It is not the proton's structure calculation, which is lattice QCD's; it is not the
+Lamb shift's three terms, which are the loop's; and it is not a claim that the corner fails at the radius. It is the
+statement of what the radius costs the corner's precision, and why the cost is not the corner's usual error bar.
+
+**Standing.** The charge is $e$, the mass $m_e=0.511$ MeV, and the radius is $r_p=0.84$ fm. The relevant comparison
+length is one radian of the Compton wavelength, $\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m, so the ratio is
+$r_p/(\lambda_{m_e}/(2\pi))=2.18\times10^{-3}$ and its square is $4.73\times10^{-6}$. The fine-structure scale is
+$(Z\alpha)^{4}m_ec^{2}=1.45\times10^{-3}$ eV, and the Lamb splitting is $1057.5$ MHz. The coefficient's $1/n^{3}$
+scaling is the density at the origin, $|\psi_{nS}(0)|^{2}=(Z\alpha m_e)^{3}/(\pi n^{3})$: the $2S$ level sees one
+eighth of the $1S$ shift.
+
+## The Chain
+
+The radius enters at the first link of the chain, and it enters as an input rather than as a parameter.
+
+**The density's parameters.** The Lagrangian's parameters are $e$, $m_e$ and the fields. The proton's radius is not
+among them: the proton is not a field of the density, and if it is modelled as a Dirac field with a form factor, the
+form factor is an external input whose shape is not fixed by the density.
+
+**The source's structure.** The Coulomb potential of an extended charge is the point potential convolved with the
+charge distribution. At distances large compared with $r_p$ the difference is a series in $(r_p/r)^{2}$, and the
+leading term is a delta-function correction at the origin proportional to $r_p^{2}$:
+
+$$
+V(\mathbf r)=-\frac{e^{2}}{4\pi r}-\frac{e^{2}r_p^{2}}{6}\delta^{3}(\mathbf r)+\cdots .
+$$
+
+**The level shift.** The delta function's expectation value is the square of the wavefunction at the origin, which is
+non-zero only for $s$-states. For the $1S$ level the shift is $1.1$ MHz, for the $2S$ level it is $1.1/8=0.14$ MHz,
+and for the $2P$ level it is negligible because the $p$-wavefunction vanishes at the origin. The $2S$–$2P$ difference
+therefore takes the $2S$ shift whole, $0.14$ MHz, and not the $1S$ value: the "$1$ MHz" often quoted for a finite-size
+term is the $1S$ number, and the splitting sees an eighth of it.
+
+**The scaling.** The wavefunction at the origin scales as $(Z\alpha m_e)^{3/2}$, so the shift scales as
+$Z^{4}\alpha^{4}m_e^{3}r_p^{2}$, which is $(Z\alpha)^{4}m_ec^{2}(r_p/\lambda_{m_e}/(2\pi))^{2}$ up to the numerical
+factor. The radius enters squared, which is why a $1$ per cent radius uncertainty is a $2$ per cent shift
+uncertainty.
+
+## The Applications
+
+The radius is applied as the thing the Lamb shift measures, and the application is the article's point.
+
+**The extraction.** The Lamb shift is measured; the QED prediction is computed from the corner's bookkeeping plus the
+higher orders; the difference is attributed to the finite size, and the radius is extracted. The extraction's
+uncertainty is the measurement's plus the theory's plus the radius's own, and at the current precision the three are
+comparable.
+
+**The two methods.** The electronic hydrogen Lamb shift and the muonic hydrogen Lamb shift give radii that have
+disagreed at the several-sigma level; the muonic determination is the sharper because the finite-size term scales as
+the cube of the bound-state mass, so it dominates the muonic shift and is a small part of the electronic one. The
+article does not adjudicate the disagreement; it records that both determinations are extractions of the same
+hadronic input through the same corner's bookkeeping.
+
+**The corner's part.** The corner supplies the $(Z\alpha)^{4}$ binding, the $(Z\alpha)^{5}\ln$ Lamb structure and the
+Darwin coefficient. It does not supply the radius, and the radius's uncertainty is not reduced by improving the
+corner's order.
+
+**The precision ceiling.** The corner's systematic bar on a level energy is $(Z\alpha)^{2}=5.3\times10^{-5}$ relative
+to the binding, which is $7.2\times10^{-4}$ eV $=1.7\times10^{8}$ MHz. That number is five orders larger than the Lamb
+shift itself, and it is useless as an error bar here because the $(Z\alpha)^{2}$ and $(Z\alpha)^{4}$ terms cancel
+between the $2S$ and $2P$ levels: the Dirac equation makes them degenerate exactly. The surviving terms are the loop's
+$(Z\alpha)^{5}\ln$ and the finite-size $r_p^{2}$, and the radius's $2.8$ kHz sits at that level. That is the precise
+sense in which the $(Z\alpha)^{2}$ bar is not the limiting error.
+
+## The Regulator and the Subtraction
+
+The radius is not a divergence and not a counterterm, and the difference matters.
+
+**No subtraction.** The finite-size term is finite and physical. It is not absorbed by any counterterm of the
+density, and it is not scheme-dependent. It is an input, like a mass, and it is fitted rather than computed.
+
+**The form factor's moments.** If the proton is modelled by a form factor $F(q^{2})$, the radius is the first moment,
+$r_p^{2}=-6\,\mathrm dF/\mathrm dq^{2}$ at $q^{2}=0$, and the higher moments enter at higher powers of $r_p$. The
+corner keeps the first moment and truncates the series, and the truncation's error is of order $(r_p/a_0)^{2}$ times
+the first term, which is smaller than the measurement's precision.
+
+**The comparison with the corner's own divergences.** The corner's ultraviolet divergences are cut at $m_e$ and
+matched; the radius is an infrared input and is not cut. The two are different ends of the same chain, and the
+article states the difference because a reader might expect the radius to be subtracted like a divergence.
+
+**The check.** The $2S$ shift's magnitude, $0.14$ MHz for $r_p=0.84$ fm, is $0.013$ per cent of the $1057.5$ MHz Lamb
+splitting, and its $1$ per cent uncertainty is $2.8$ kHz, of the order of the Lamb measurement's precision at the
+frontier. The $1S$ shift, $1.1$ MHz with $22$ kHz per per cent, is eight times larger and is the number the $1S$–$2S$
+transition measures. The numbers are consistent with the radius being the limiting input at the frontier and not
+before.
+
+## Neighbouring Objects, Deformations and Branches Not Taken
+
+The neighbours are the Lamb shift's loop terms, which the radius competes with, and the positronium binding, which
+has no such input because both constituents are pointlike at the corner's accuracy.
+
+**The branch not taken.** One could treat the proton as pointlike and absorb the discrepancy into the QED prediction.
+That move fails: the discrepancy is $0.14$ MHz, far above the QED calculation's uncertainty, and it
+scales with $Z$ and with the bound-state mass in the way the finite-size term does. The radius is therefore an
+input and not an error.
+
+**The deformation.** Replacing the proton by a different hadron changes the radius and not the corner's bookkeeping.
+That is the article's structural statement: the corner's chain has a slot for a length, and the slot is filled from
+outside.
+
+**The deformation that would remove the input.** A theory in which the proton's size is computed from its
+constituents would fill the slot from within, but that theory is QCD, not this density, and the article records it
+as the neighbouring object and not as a corner.
+
+## Checks
+
+1. The radius. $r_p=0.84$ fm.
+2. The comparison length. $\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m.
+3. The ratio. $r_p/(\lambda_{m_e}/(2\pi))=2.18\times10^{-3}$.
+4. The squared ratio. $4.73\times10^{-6}$.
+5. The finite-size shift. $\frac{2}{3}(Z\alpha)^{4}m_ec^{2}\times4.73\times10^{-6}=1.1$ MHz for $1S$; one eighth of that, $0.14$ MHz, for $2S$.
+6. The fraction of the Lamb splitting. $0.14/1057.5=0.013$ per cent.
+7. The radius's $1$ per cent. $2.8$ kHz on the $2S$–$2P$ difference, $22$ kHz on $1S$.
+8. The potential's correction. $-\frac{e^{2}r_p^{2}}{6}\delta^{3}(\mathbf r)$.
+9. The $s$-state selectivity. $\psi(0)\neq0$; the $p$-states see nothing at leading order.
+10. The scaling. $Z^{4}\alpha^{4}m_e^{3}r_p^{2}$, i.e. $(r_p m_ec/h)^{2}$ times the fine-structure scale.
+11. The corner's bar. $(Z\alpha)^{2}=5.3\times10^{-5}$ of the binding, i.e. $1.7\times10^{8}$ MHz.
+12. The cancellation. Dirac degeneracy removes the $(Z\alpha)^{2}$ and $(Z\alpha)^{4}$ terms from the difference.
+13. The surviving terms. $(Z\alpha)^{5}\ln$ and $r_p^{2}$, at the same level.
+14. The moment. $r_p^{2}=-6\,\mathrm dF/\mathrm dq^{2}$ at $q^{2}=0$.
+15. The input's status. Not in the density, not a counterterm, not scheme-dependent.
+
+## Summary
+
+The proton radius is a length the corner cannot supply. It enters the $s$-levels through a delta-function
+correction proportional to $r_p^{2}$, contributes $0.14$ MHz to the $2S$ level that the Lamb splitting samples and
+$1.1$ MHz to $1S$, and its $1$ per cent uncertainty is $2.8$ kHz on the splitting. The corner's own
+$(Z\alpha)^{2}$ bar cancels in the $2S$–$2P$ difference, so the radius becomes the limiting input at the precision
+frontier.
+
+| quantity | value |
+|---|---|
+| $r_p$ | $0.84$ fm |
+| $r_p/(\lambda_{m_e}/(2\pi))$ | $2.18\times10^{-3}$ |
+| finite-size shift, $1S$ | $1.1$ MHz |
+| finite-size shift, $2S$ | $0.14$ MHz |
+| $1$ per cent of the $2S$ value | $2.8$ kHz |
+| fraction of the Lamb splitting | $0.013$ per cent |
+| corner's $(Z\alpha)^{2}$ bar | $1.7\times10^{8}$ MHz, cancelled |
+
+The article's structural statement is that the corner's chain has a slot for a length and the slot is filled from
+outside; its quantitative statement is that the slot's uncertainty is the limiting one at the frontier.
+
+## Summary of Notation
+
+| symbol | meaning |
+|---|---|
+| $r_p$ | the proton charge radius, $0.84$ fm |
+| $F(q^{2})$ | the proton's form factor |
+| $\Delta E_{\mathrm{fs}}(nS)$ | the finite-size shift, one $n^{-3}$ of the $1S$ value |
+| $\lambda_{m_e}/(2\pi)$ | $3.862\times10^{-13}$ m |
+| $\delta^{3}(\mathbf r)$ | the delta function at the origin |
+| $(Z\alpha)^{4}m_ec^{2}$ | $1.45\times10^{-3}$ eV, the fine-structure scale |
+
+## Further Reading
+
+- [The Lamb Shift in Three Terms](the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html). The loop terms the radius competes with.
+- [The Lamb Log](the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged.html). The structure that survives the degeneracy's cancellation.
+- [The Classical Electron Radius and the Compton Wavelength](the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html). The corner's own lengths, beside the hadronic one.
+- [Positronium](positronium-the-bound-state-of-the-pair-the-corner-integrated-out.html). The bound state with no hadronic input.
+- [The Hydrogen Atom in Biquaternionic Form](the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case.html). The wavefunction at the origin that the shift samples.
+- [The Cutoff at $m_e$](the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html). The other end of the chain's inputs.

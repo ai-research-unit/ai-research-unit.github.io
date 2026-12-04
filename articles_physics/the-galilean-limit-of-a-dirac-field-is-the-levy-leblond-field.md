@@ -1,0 +1,187 @@
+# __The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field__
+
+----> <a href="../articles_physics_simplified/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** The non-relativistic limit of the Dirac equation is usually said to be the Schrödinger equation.
+The saying is wrong in a way that matters: $v/c\to0$ of the free Dirac equation gives a **four-component** equation
+first order in space and in time, and the two-component Schrödinger equation needs the small component eliminated
+first. What is the object the corner actually produces?
+
+**The claim.** The Galilean limit of a free Dirac field is the Lévy-Leblond field: four components, first order in
+space and time, with the small component fixed algebraically rather than dynamically. The corner's own content is
+that the non-relativistic limit of a spin-$\tfrac12$ carrier is not the Schrödinger equation, and the difference is a
+factor of two in the component count.
+
+**The answer.**
+
+$$
+\boxed{\;\text{Dirac}:4\ \text{components}\ \xrightarrow{\ v/c\to0\ }\
+\text{Lévy–Leblond}:4\ \text{components}\ \xrightarrow{\ \text{eliminate}\ \chi\ }\
+\text{Schrödinger}:2\ \text{components}.\;}
+$$
+
+**The four parts.** (1) The corner is $v/c\to0$; the coordinate is the carrier's speed. (2) The term it exploits is
+the small component of the Dirac spinor, which stops being dynamical and becomes the algebraic image of the large
+one; the term it deletes is the antiparticle's kinetic structure above the rest energy. (3) The number it prints is a
+counting: four components in, four out, two after the elimination, so the factor is $2$. (4) What it refuses is the
+identification of the corner with the Schrödinger equation.
+
+**Standing.** The carrier is one of the twelve Dirac fields, mass $m_f$. The Dirac spinor has four complex
+components; the Schrödinger field has two; the Lévy–Leblond field has four and a first-order equation. The rest
+energy $m_fc^{2}$ is removed by a phase redefinition, and the phase's frequency is $m_fc^{2}/\hbar$.
+
+## Fields, Representations and Admissible Terms
+
+The representations decide the component count, and the corner does not change the count.
+
+**The Dirac representation.** Four complex components, transforming in the $(1/2,0)\oplus(0,1/2)$ representation of
+the Lorentz group. The mass couples the two Weyl halves; without it the representation splits. The equation is first
+order in space and time, and that is what makes the limit subtle: there is no second-order equation to reduce.
+
+**The Galilean representation.** The Galilean group's spin-$\tfrac12$ representation is two-dimensional, and the
+natural first-order equation built on it is not two-dimensional: the Galilean Clifford algebra needs four matrices to
+close, so the smallest first-order equation is four-component. That is the Lévy–Leblond field, and its existence is a
+statement about the algebra, not about the physics.
+
+**Why the count does not drop.** A limit of an equation cannot change the dimension of the space the equation acts
+on unless the limit is singular. Here it is not: the four components survive, one of them becomes algebraic, and the
+equation stays first order. The reduction to two components is a further step — the elimination of the algebraic
+component — and the step is not part of $v/c\to0$.
+
+**The factor of two.** The eliminated pair is the small component. In the Dirac theory it is the antiparticle's
+large component; in the Galilean theory it is an auxiliary field with no dynamics. Either way it is two components,
+and the factor between the corner's output and Schrödinger's input is exactly two.
+
+## The Solutions
+
+The solutions show the algebra at work, and the dispersion is the cleanest place to see it.
+
+**The plane waves.** Write the Dirac spinor as $\psi=e^{-imc^{2}t/\hbar}(\varphi,\chi)$ and insert it into the free
+equation. The time derivative of $\chi$ is of order $v^{2}/c^{2}$ relative to the mass term, so at leading order
+
+$$
+\chi=\frac{\boldsymbol\sigma\cdot\mathbf p}{2m}\varphi ,
+$$
+
+an algebraic relation. Substituting back gives the Schrödinger equation for $\varphi$,
+
+$$
+i\hbar\frac{\partial\varphi}{\partial t}=-\frac{\hbar^{2}}{2m}\nabla^{2}\varphi ,
+$$
+
+and the constraint for $\chi$. The two together are four components and a first-order system.
+
+**The dispersion.** The Lévy–Leblond equation's positive-energy branch has
+
+$$
+E-mc^{2}=\frac{p^{2}}{2m}
+$$
+
+exactly, with no $p^{4}$ correction: the corrections live in the eliminated component and in the terms the limit
+dropped. So the corner's dispersion is the non-relativistic one, and the tower of [the Foldy–Wouthuysen
+article](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html)
+belongs to the *unreduced* four-component theory, not to the reduced one.
+
+**The rest-energy phase.** The factor $e^{-imc^{2}t/\hbar}$ oscillates at $m_ec^{2}/\hbar=7.76\times10^{20}$ s$^{-1}$
+for the electron. It is unobservable in a single field and becomes observable in an interference between two mass
+eigenstates — which is why the phase is removed and not set to zero.
+
+**The negative-energy branch.** In the Dirac theory the negative branch is the antiparticle. In the Galilean limit it
+decouples: the Lévy–Leblond equation has no antiparticle, and the eliminated components are not antiparticles but
+constraints. That is the sharpest difference between the corner and the full theory, and it is why the corner cannot
+describe pair production.
+
+## The Density and the Action from the Force
+
+The Lévy–Leblond equation has a Lagrangian, and the Lagrangian's structure is where the constraint lives.
+
+**The first-order structure.** A first-order equation has a first-order Lagrangian. After the constraint is used to
+eliminate $\chi$, the large component's Lagrangian is the Schrödinger one,
+
+$$
+\mathcal L_{\mathrm{Sch}}=\varphi^{\dagger}\left(i\hbar\partial_t+\frac{\hbar^{2}}{2m}\nabla^{2}\right)\varphi ,
+$$
+
+and the four-component Lévy–Leblond Lagrangian is its lift, with the constrained component entering without a time
+derivative. The canonical momenta are not all independent: the conjugate to the constrained component vanishes,
+which is the Lagrangian's statement that the component is not dynamical.
+
+**What the layer's density becomes.** The Dirac row $\bar\psi(i\gamma_\mu\partial_\mu-m)\psi$, with the rest-energy
+phase removed and the $1/c$ terms kept to leading order, becomes the Lévy–Leblond Lagrangian. The mass appears as the
+coefficient of the constraint, not as a term of the dispersion; the dispersion is $p^{2}/2m$ and the mass is what
+multiplies it.
+
+**What is deleted.** The terms of order $v^{2}/c^{2}$ in the Lagrangian: the relativistic corrections, the
+antiparticle's kinetic structure, and every term that would need a field. The deletion is not a truncation with a
+priced error, because the limit is exact at leading order in $v/c$; it is the definition of the corner's object.
+
+**The comparison with Klein–Gordon.** The scalar's non-relativistic limit is one component, because the
+Klein–Gordon equation is second order and its limit is the Schrödinger equation directly. The spin-$\tfrac12$
+carrier's limit is four components, because its equation is first order. The difference is the spin, and the corner
+shows it as a component count rather than as a spin term.
+
+## The Applications
+
+The Lévy–Leblond field is used wherever a Galilean-covariant spin-$\tfrac12$ equation is needed, and the applications
+are the places where the four components matter.
+
+**Galilean covariance.** The Lévy–Leblond equation is covariant under Galilean boosts, with the field transforming
+in a projective representation. The Schrödinger equation alone is not: its covariance needs a phase, and the phase is
+the trace of the same algebra. The four-component form makes the covariance manifest.
+
+**The spin.** The Pauli matrices sit in the constraint, and the spin is a two-valued label of the large component.
+The corner keeps the spin and loses the magnetic moment, because the moment needs a field.
+
+**The many-carrier count.** Twelve Dirac fields become twelve Lévy–Leblond fields, so the component count is
+$12\times4=48$ before the elimination and $12\times2=24$ after. A reader who says "twelve Schrödinger fields" has
+halved the content.
+
+**The non-relativistic limit of the free layer.** The layer's non-relativistic corner is stated on the Lévy–Leblond
+fields, not on Schrödinger fields. That is the article's application to the plan: the corner's object is the
+four-component one, and every statement about the corner's spin content has to be made there.
+
+## Checks
+
+1. The component count. Dirac $4$, Lévy–Leblond $4$, Schrödinger $2$; the factor between the last two is $2$.
+2. The small component. $\chi/\varphi\sim v/(2c)=9.9\times10^{-4}$ for the electron at $1$ eV.
+3. The many-carrier count. $12\times4=48$ and $12\times2=24$.
+4. The dispersion. $E-mc^{2}=p^{2}/2m$ exactly in the Lévy–Leblond equation; the $p^{4}$ term belongs to the
+   unreduced theory.
+5. The rest-energy phase. $m_ec^{2}/\hbar=7.76\times10^{20}$ s$^{-1}$, removed by the phase redefinition.
+6. The scalar comparison. Klein–Gordon reduces to one component, Dirac to four; the difference is the first-order
+   structure that the spin forces.
+
+## Summary
+
+The Galilean limit of a free Dirac field is a four-component first-order equation, the Lévy–Leblond equation. The
+small component becomes algebraic, the large component obeys Schrödinger's equation, and the pair structure is lost.
+
+The corner's content is therefore a component count: four in, four out, two after the elimination. The
+non-relativistic limit of a spin-$\tfrac12$ carrier is not the Schrödinger equation, and the difference is a factor
+of two.
+
+That is the sharpest statement of the corner's object: it is a limit of an equation, and an equation's component
+count is part of its identity.
+
+## Summary of Notation
+
+| symbol | meaning |
+|---|---|
+| $\psi$ | the four-component Dirac or Lévy–Leblond field |
+| $\varphi,\chi$ | the large and small two-component parts |
+| $\boldsymbol\sigma$ | the Pauli matrices |
+| $m$ | the carrier mass |
+| $E$ | the energy with the rest energy removed |
+| $\mathcal L_{\mathrm{Sch}}$ | the reduced Schrödinger Lagrangian |
+| $\mathcal L_{\mathrm{LL}}$ | its four-component Lévy–Leblond lift |
+
+## Further Reading
+
+- [The Dirac Equation in the Non-Quantum Limit](../articles_physics/the-dirac-equation-in-the-non-quantum-limit.html). The same equation before the corner.
+- [The Lagrangian and the Dirac Equation in the Non-Quantum Limit](../articles_physics/the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit.html). The density's fermion row in the same limit.
+- [Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html). The unreduced tower.
+- [The Klein–Gordon Equation in the Non-Quantum Limit](../articles_physics/the-klein-gordon-equation-in-the-non-quantum-limit.html). The scalar's one-component contrast.
+- [The Nine Masses and the One Ratio: Which Carrier Obeys the Corner](../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html). Which of the twelve obey.

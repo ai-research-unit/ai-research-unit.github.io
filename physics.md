@@ -5188,6 +5188,61 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
 
+<!-- the thirty-five articles of the Standard Model's seven corners: six coordinates, seven corners because $h\to0$ before $v\to0$ is a
+     corner of its own, and five articles each. The audit, the twelve refusals, the budget and the
+     mapping of the seven onto the archived corner articles are in
+     articles_internal/approximations-of-the-standard-model.md. The slugs below are fixed; no article
+     is written yet. -->
+
+#### The classical limit: $h/2\pi\to0$
+<a href="articles_physics/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget.html">Two Couplings, One Corner: $\alpha_s/\pi=3.75\times10^{-2}$ Sets Every Mixed Budget</a>
+<a href="articles_physics/no-row-is-deleted-the-loop-corner-is-the-only-one-the-forty-nine-cannot-show.html">No Row Is Deleted: The Loop Corner Is the Only One the Forty-Nine Cannot Show</a>
+<a href="articles_physics/the-anomaly-has-no-row-a-loop-obstruction-the-census-cannot-see.html">The Anomaly Has No Row: A Loop Obstruction the Census Cannot See</a>
+<a href="articles_physics/one-subtraction-for-two-sectors-why-a-mixed-diagram-carries-one-divergence.html">One Subtraction for Two Sectors: Why a Mixed Diagram Carries One Divergence</a>
+<a href="articles_physics/ten-to-the-one-hundred-and-twenty-the-corner-s-remainder-and-gravity.html">Ten to the One Hundred and Twenty: The Corner's Remainder and Gravity</a>
+
+#### The non-relativistic limit: $v/c\to0$
+<a href="articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-needs-a-proton-the-density-does-not-have.html">The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Needs a Proton the Density Does Not Have</a>
+<a href="articles_physics/hydrogen-is-not-one-of-the-solutions-the-corner-s-test-case-lies-outside-the-census.html">Hydrogen Is Not One of the Solutions: The Corner's Test Case Lies Outside the Census</a>
+<a href="articles_physics/twelve-fermions-nine-of-them-charged-the-corner-has-no-content-for-a-massless-carrier.html">Twelve Fermions, Nine of Them Charged: The Corner Has No Content for a Massless Carrier</a>
+<a href="articles_physics/the-threshold-at-1-022-mev-where-the-deleted-antiparticle-comes-back.html">The Threshold at 1.022 MeV: Where the Deleted Antiparticle Comes Back</a>
+<a href="articles_physics/family-number-survives-the-corner-why-three-generations-are-invisible-to-v-c.html">Family Number Survives the Corner: Why Three Generations Are Invisible to $v/c$</a>
+
+#### The composite: $h/2\pi\to0$ then $v/c\to0$
+<a href="articles_physics/seven-from-six-the-one-non-commutation-that-survives-every-order.html">Seven From Six: The One Non-Commutation That Survives Every Order</a>
+<a href="articles_physics/which-order-the-corpus-must-declare-one-half-or-one-and-the-sentence-that-fixes-it.html">Which Order the Corpus Must Declare: $\tfrac12$ or $1$, and the Sentence That Fixes It</a>
+<a href="articles_physics/nine-of-the-twelve-have-a-thomas-half-the-spin-the-massless-carrier-cannot-feel.html">Nine of the Twelve Have a Thomas Half: The Spin the Massless Carrier Cannot Feel</a>
+<a href="articles_physics/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift.html">The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift</a>
+<a href="articles_physics/why-the-order-is-a-physical-statement-commuting-limits-give-an-intersection-and-this-one-does-not.html">Why the Order Is a Physical Statement: Commuting Limits Give an Intersection and This One Does Not</a>
+
+#### The short-wavelength limit: $\varepsilon\to0$
+<a href="articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html">$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem</a>
+<a href="articles_physics/the-eikonal-of-four-carriers-one-phase-and-three-transport-rules.html">The Eikonal of Four Carriers: One Phase and Three Transport Rules</a>
+<a href="articles_physics/what-a-diagram-cannot-say-here-the-interference-term-the-corner-deletes.html">What a Diagram Cannot Say Here: The Interference Term the Corner Deletes</a>
+<a href="articles_physics/the-fringe-spacing-is-a-measurement-of-epsilon-lambda-l-over-d-in-the-apparatus.html">The Fringe Spacing Is a Measurement of $\varepsilon$: $\lambda L/d$ in the Apparatus</a>
+<a href="articles_physics/bohr-sommerfeld-survives-twice-the-two-actions-that-are-quadratic.html">Bohr–Sommerfeld Survives Twice: The Two Actions That Are Quadratic</a>
+
+#### The decoupling limit: $p/\Lambda\to0$
+<a href="articles_physics/the-corner-that-writes-the-display-d-le-four-is-not-a-move-on-the-theory-it-is-the-theory.html">The Corner That Writes the Display: $d\le4$ Is Not a Move on the Theory, It Is the Theory</a>
+<a href="articles_physics/fifty-nine-and-one-the-operators-the-cut-removes-and-the-one-it-cannot-bound.html">Fifty-Nine and One: The Operators the Cut Removes and the One It Cannot Bound</a>
+<a href="articles_physics/nineteen-parameters-at-every-order-why-the-tower-moves-no-count.html">Nineteen Parameters at Every Order: Why the Tower Moves No Count</a>
+<a href="articles_physics/lambda-is-not-a-cutoff-a-matching-scale-and-a-regulator-are-two-different-symbols.html">$\Lambda$ Is Not a Cutoff: A Matching Scale and a Regulator Are Two Different Symbols</a>
+<a href="articles_physics/fermi-s-constant-the-one-dimension-six-coefficient-that-became-a-parameter.html">Fermi's Constant: The One Dimension-Six Coefficient That Became a Parameter</a>
+
+#### The mean-field limit: $1/N\to0$
+<a href="articles_physics/the-dial-that-does-not-turn-n-equals-three-is-content-and-one-over-n-is-a-warning.html">The Dial That Does Not Turn: $N=3$ Is Content and $1/N=0.333$ Is a Warning</a>
+<a href="articles_physics/entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses.html">Entanglement at $1/N\to0$: What the Fluid Keeps and the Field Loses</a>
+<a href="articles_physics/the-fluid-carries-no-colour-why-the-large-n-limit-forgets-the-index.html">The Fluid Carries No Colour: Why the Large-$N$ Limit Forgets the Index</a>
+<a href="articles_physics/three-is-not-an-approximation-the-only-count-no-experiment-can-move.html">Three Is Not an Approximation: The Only Count No Experiment Can Move</a>
+<a href="articles_physics/the-quarter-above-why-n-equals-four-is-no-better-than-n-equals-three.html">The Quarter Above: Why $N=4$ Is No Better Than $N=3$</a>
+
+#### The strong-coupling limit: $1/\alpha_s\to0$
+<a href="articles_physics/the-corner-where-the-expansion-is-the-deleted-term.html">The Corner Where the Expansion Is the Deleted Term</a>
+<a href="articles_physics/nine-then-seven-the-flavour-thresholds-inside-one-corner.html">Nine, Then Seven: The Flavour Thresholds Inside One Corner</a>
+<a href="articles_physics/one-hundred-and-forty-two-mev-the-only-number-the-standard-model-computes-from-itself.html">One Hundred and Forty-Two MeV: The Only Number the Standard Model Computes From Itself</a>
+<a href="articles_physics/the-proton-is-ninety-nine-percent-corner-the-mass-the-parameters-do-not-supply.html">The Proton Is Ninety-Nine Percent Corner: The Mass the Parameters Do Not Supply</a>
+<a href="articles_physics/theta-less-than-ten-to-the-minus-ten-the-one-parameter-the-theory-cannot-set.html">$\theta<10^{-10}$: The One Parameter the Theory Cannot Set</a>
+
 ## Biquaternion Universe Standard Model Force-Free
 
 <!-- the free layer of the series: the Standard Model's dimension-four display with every vertex deleted. The move
@@ -5561,6 +5616,88 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
 
+<!-- the four corners of the free layer and the three corners the de-gauging removed, in twenty-two
+     articles: four coordinates ($h/2\pi$, $v/c$, $\varepsilon$, $1/N$) and four corners, because the composite
+     needs an acceleration and the layer has none; the audit of the Standard Model's seven corners and twelve
+     refusals, the five of the display's nine cases that dissolve here, and the subtraction of the shelf are in
+     articles_internal/approximation-Standard-Model-Force-Free.md. The slugs below are fixed; no article is written
+     yet. -->
+
+#### The classical limit: $h/2\pi\to0$
+
+<a href="articles_physics/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves.html">The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves</a>
+<!-- origin of the model: with no vertex there is no diagram to draw, so the only $h/2\pi$-dependent piece of the layer is the Gaussian determinant, which is the vacuum energy: it shifts no row, no mass and no propagator, so every quantity built from the rows is exact at order zero and the corner's remainder is a constant, observable only as a difference between two boundary conditions and not as a truncation error. -->
+
+<a href="articles_physics/the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory.html">The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory</a>
+<!-- the density and the action from the force: no kept row carries $h/2\pi$ and no vertex multiplies it, so the constant survives only inside the combinations $\hbar c$ and $\hbar/m_f$: nothing in the layer measures $\hbar$ alone, the ten masses and $c$ absorb it, and the corner is therefore invisible in every formula of the density — it is a change of what the formulas describe, not of what they say. -->
+
+<a href="articles_physics/the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields.html">The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields</a>
+<!-- fields, representations and admissible terms: the anticommutator vanishes with the commutator, so the classical limit of the twelve Dirac fields is twelve Grassmann-valued fields and not twelve commuting ones: the spin-statistics distinction survives $h/2\pi\to0$ intact, and the corner therefore does not erase the one structural difference between the twelve bosonic and the twelve fermionic carrier fields. -->
+
+<a href="articles_physics/the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition.html">The Collapse of the Fock Space: One History in Place of a Superposition</a>
+<!-- the promotion: the mode amplitudes become $c$-numbers and the number operator's commutator goes to zero: the antisymmetric part of the two-point function, which is the transition amplitude, vanishes with it, and what survives is the symmetric part, a Green's function of the classical equation — which is why the free propagator can be read on both sides of the corner and the cross section cannot. -->
+
+#### The non-relativistic corner: $v/c\to0$
+
+<a href="articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html">Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not</a>
+<!-- the solutions: the free reduction keeps the mass, the kinetic term and the two relativistic corrections $p^4/8m^3$ and $p^6/16m^5$, while the Darwin term, the spin–orbit term and the magnetic-moment term all carry $\mathbf E$ or $\mathbf B$ and vanish identically: the corner keeps the kinetic tower and loses every term through which the reduction would touch the spin. -->
+
+<a href="articles_physics/the-spin-that-does-not-precess-bmt-with-no-field.html">The Spin That Does Not Precess: BMT With No Field</a>
+<!-- the force on a trajectory from the guidance equation: the BMT equation reduces to $dS/d\tau=0$ when the field strength vanishes, so the corner's spin content is one constant vector along the trajectory: helicity is conserved exactly and the precession that the guidance equation's slot is named for has nothing to act on. -->
+
+<a href="articles_physics/the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else.html">The Corner With No Theory-Side Number: $v^2/4$ and Nothing Else</a>
+<!-- the density and the action from the force: the relative size of the first deleted term is $p^2/4m^2\approx v^2/4$, a formula in the coordinate with no coefficient from the layer: QED's version printed $(Z\alpha)^2$ because a Coulomb problem supplied $Z$, and here the theory supplies only $c$, which sits in the arena and in none of the ten parameters — so the corner cannot print a value: it is the first corner in the corpus whose budget is empty for want of a quantity rather than for want of a symbol. -->
+
+<a href="articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html">The Galilean Limit of a Dirac Field Is the Lévy-Leblond Field</a>
+<!-- fields, representations and admissible terms: $v/c\to0$ of the free Dirac equation gives a four-component equation first order in space and time, and the two-component Schrödinger equation requires the further elimination of the small component: the corner's own content is that the non-relativistic limit of a spin-$\tfrac12$ carrier is not the Schrödinger equation, and the difference is a factor of two in the component count. -->
+
+<a href="articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html">The Nine Masses and the One Ratio: Which Carrier Obeys the Corner</a>
+<!-- the applications: at a fixed kinetic energy $v/c\propto 1/\sqrt m$, so $1$ eV gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$: the corner's availability is a property of the process and not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$. -->
+
+#### The short-wavelength corner: $\varepsilon\to0$
+
+<a href="articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html">Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons</a>
+<!-- origin of the model: $\varepsilon=\lambda_m/(2\pi L)$ needs a theory-side length, and the nine massless vectors have none: the corner exists on sixteen of the twenty-five carrier fields, the three massive vectors, the twelve fermions and the scalar, so its domain is a subset of the roster — a restriction no other corner of the corpus carries. -->
+
+<a href="articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet</a>
+<!-- the solutions: with zero curvature the transport equation is trivial, the polarisation is constant along a straight ray, and the corner's entire remainder is the diffraction of a packet, of order $\varepsilon$: at $L=1$ cm the electron gives $\varepsilon=3.86\times10^{-13}/(2\pi\times10^{-2})=6.1\times10^{-12}$, and that single number is the whole budget of the corner. -->
+
+<a href="articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html">The Eikonal Phase of a Free Propagator: A Line and Not a Path-Ordered Matrix</a>
+<!-- the chain: the eikonal phase is $e^{ip\cdot x}$, a number, because there is no connection to order along the path: the corner's object is one-dimensional where the strong sector's is $\mathrm{SU}(3)$-valued, and the only structure the phase keeps is the constant polarisation it transports. -->
+
+<a href="articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html">Interference Without a Force: What the Corner Deletes and What Survives It</a>
+<!-- neighbouring objects: two paths in the layer are two straight lines and the corner deletes the term between them; what survives is the intensity transport, and the fringe spacing $\lambda L/d$ is $\varepsilon$ measured in the apparatus, so the corner is exact precisely when the fringes are unresolved — which locates its edge in the detector and not in the density. -->
+
+#### The mean-field corner: $1/N\to0$
+
+<a href="articles_physics/the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero.html">The Constraint That Cannot Be Imposed: $g^2N$ Fixed at $g=0$</a>
+<!-- origin of the model: the planar limit is defined at fixed $g^2N$; with every coupling zero the product is zero for every $N$, so the constraint that defines the corner cannot be imposed and the limit degenerates into a limit of the content: the corner keeps its variable $1/N=0.333$ and loses the mechanism that made the variable small. -->
+
+<a href="articles_physics/wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram.html">Wick's Theorem Is the Master Field: Factorisation at Large $N$ Without a Diagram</a>
+<!-- from the element to the fluid equations: for a Gaussian measure the colour-singlet four-point function factorises at finite $N_c$ and not merely at leading order, because factorisation is Wick's theorem applied to $N_c$ independent copies and not a resummation of planar diagrams: the $1/N$ series of a singlet correlator terminates at its first term, and the free energy is exactly $N_c$ times its one-colour value, so what QCD achieves only asymptotically is an identity here. -->
+
+<a href="articles_physics/what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams.html">What the Counting Counts When There Is Nothing to Count: One Third and No Diagrams</a>
+<!-- the informational sector: $1/N=0.333$ at $N=3$ and no diagram is non-planar, because there are no diagrams: the corner's distance is a number about content and not about a truncation, so it fails the requirement that a corner's discarded piece be a term or a correction — for the opposite reason from the strong sector's, where the series is deleted rather than never having existed. -->
+
+<a href="articles_physics/the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything.html">The Many-Colour Limit as a Case: Three Copies of Every Quark and Not a Limit of Anything</a>
+<!-- the particular cases: in the layer colour is a multiplicity of three on each quark field and multiplies no vertex, so $N_c=3$ is content and $N_c\to\infty$ is a case of the content: it is the sharpest form of the refusal, because with no vertex nothing depends on $N$ except the degeneracy of print. -->
+
+#### The corners the move removed: the composite, the cut and the strong coupling
+
+<a href="articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html">Why There Is No Thomas Half: A Composite Corner Needs an Acceleration</a>
+<!-- the force on a trajectory from the guidance equation: the $\tfrac12$ of the composite corner is the non-commutativity of a boost with an acceleration; with no force there is no acceleration, the two limits commute exactly, and the composite is the intersection of two corners rather than a third — it is the only category that counts corners on coordinates and comes out with no composite, because it has nothing to accelerate. -->
+
+<a href="articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html">Four Corners on Four Coordinates: The Only Category Without a Composite</a>
+<!-- origin of the model: the Standard Model counts seven corners on six coordinates, electrodynamics five on four and the strong sector six on five, while this layer counts four on four: the excess is one wherever an acceleration exists, and the price of this layer's arithmetic is that it cannot exhibit the order-dependence every coordinate-based category uses to justify its extra corner. -->
+
+<a href="articles_physics/the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census.html">The Cut the Couplings Were Doing: Why Dimension Six Survives the Ray and Not the Census</a>
+<!-- the effective theory: the ray zeroes $g$, $g_{\mathrm Y}$, $y_f$ and $\varpi$, but an operator such as $(H^\dagger H)^3/\Lambda^2$ carries none of them and survives the ray: what removes it is the census $d\le4$ alone, so the layer's truncation is load-bearing in a way the display's is not, and the two deletions must not be conflated. -->
+
+<a href="articles_physics/decoupling-without-a-distance-the-corner-that-became-the-premise.html">Decoupling Without a Distance: The Corner That Became the Premise</a>
+<!-- the effective theory: $p/\Lambda\to0$ has no content in a layer with neither running nor a tower: $\Lambda$ appears in none of the twenty-nine rows and none of the ten parameters, exactly as in the display, but here the statement is not a limit taken and a cut assumed — it is the definition of the object, which is why the Standard Model's only valueless corner is this category's origin. -->
+
+<a href="articles_physics/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero.html">A Corner Needs a Coupling: $1/\alpha\to\infty$ Where $\alpha=0$</a>
+<!-- the gauge promotion, the anomaly and the axioms: the strong-coupling corner is reached by making a coupling large; here all five couplings are zero, and $1/0$ is not a limit: the corner is absent from the definition rather than empty of content, which gives the corpus three verdicts on one corner — void in its first form above $M_{\mathrm{VR}}$, full in the strong sector, and undefinable here. -->
 ## Biquaternion Universe Quantum Chromodynamics
 
 <!-- the strong sector written as a model of its own: one simple non-abelian group, the octet and the triplet
@@ -5834,6 +5971,127 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
 
+<!-- the six corners of this Lagrangian and their thirty-four articles: five coordinates ($h/2\pi$, $v/c$,
+     $\varepsilon$, $1/N$, and $p/\Lambda\equiv1/\alpha_s$), six corners because $h\to0$ before $v\to0$ is a corner
+     of its own, and one coordinate fewer than the Standard Model because $\Lambda$ is computed here rather than
+     assumed. The audit of the Standard Model's seven corners and twelve refusals, the mapping of the nine cases onto
+     the six corners, the subtraction of the shelf and the reason for each remainder are in
+     articles_internal/approximation-Quantum-Chromodynamics.md. The slugs below are fixed; no article is written
+     yet. -->
+
+#### The classical limit: $h/2\pi\to0$
+
+<a href="articles_physics/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus.html">The Sixteenfold Weight: $\alpha_s/\pi=3.75\times10^{-2}$ and the Worst Classical Limit in the Corpus</a>
+<!-- origin of the model: the loop weight is $0.1179/\pi=3.75\times10^{-2}$ against QED's $2.32\times10^{-3}$, a factor $16.2$, and every mixed QCD–QED budget is therefore set by the strong sector: no amount of electromagnetic work recovers what the loop cut already spent. -->
+
+<a href="articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html">Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder</a>
+<!-- origin of the model: a factorially divergent series is expected to stop improving at an order of about $1/\alpha_s\approx8.5$, where the terms are of order $e^{-1/\alpha_s}\approx2\times10^{-4}$: this is the one classical limit in the corpus whose first neglected term is not an upper bound on the error. -->
+
+<a href="articles_physics/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order.html">The Classical Limit That Is Not Free: Gluon Self-Coupling at Tree Order</a>
+<!-- the density and the action from the force: the tree density carries the three- and four-gluon vertices inside $G^2$, so $h/2\pi\to0$ leaves an interacting theory: QED's classical limit is Maxwell and this one is Yang–Mills, and the difference is a term the loop did not make. -->
+
+<a href="articles_physics/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop.html">The Angle the Classical Limit Cannot See: Why $\theta$ Is a Total Derivative Until the Loop</a>
+<!-- the density and the action from the force: the corner keeps the coefficient $\theta g_s^2/32\pi^2$ and deletes everything it multiplies, because $G\tilde G$ contributes only through the integer winding and the winding is not a classical field configuration of the truncated density. -->
+
+<a href="articles_physics/the-dimension-six-operator-count-tr-f-cubed-and-its-siblings.html">The Dimension-Six Operator Count: $\operatorname{tr}F^3$ and Its Siblings</a>
+<!-- fields, representations and admissible terms: at dimension six the colour structure admits more invariants than the abelian one, and the count of them is the price of the corner: the loop-induced tower QED deletes as a single $F^4$ splits here into sectors the classical density already half-occupies. -->
+
+<a href="articles_physics/the-quark-loop-is-the-whole-difference-what-quenching-removes-from-the-coefficient.html">The Quark Loop Is the Whole Difference: What Quenching Removes From the Coefficient</a>
+<!-- the particular cases: quenching sets the fermion determinant to one, which at one loop deletes exactly $-\tfrac23N_f$ of $b_0=11-\tfrac23N_f$: the corner's error and the case's error are one number, $2$ of $11$ at three flavours and $4$ of $11$ at six, and the case is the corner read at one loop with a row removed. -->
+
+#### The non-relativistic corner: $v/c\to0$
+
+<a href="articles_physics/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s.html">The Corner Whose Expansion Parameter Is Another Corner's: $v$ Against $\alpha_s$</a>
+<!-- origin of the model: for a Coulombic bound state $v\sim\alpha_s(m_Qv)$, so on the only content where the velocity corner is available its two coordinates are one: QED's $(Z\alpha)^2$ and $\alpha/\pi$ are independent because $Z$ is a knob, and QCD's are not because the knob is the coupling itself. -->
+
+<a href="articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html">Colour–Coulomb: $C_F=\tfrac43$ and the Potential That Sets the Tower</a>
+<!-- the density and the action from the force: every coefficient of the non-relativistic tower is the abelian one multiplied by $C_F=\tfrac43$, so the corner's whole content is one number: the strong charge of a triplet is four thirds of a unit colour charge, not one. -->
+
+<a href="articles_physics/four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier.html">Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier</a>
+<!-- fields, representations and admissible terms: the four matched coefficients keep their QED values and acquire colour factors, so the corner buys its precision at the price of a Casimir per coefficient rather than a charge per coefficient. -->
+
+<a href="articles_physics/why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy.html">Why the Top Quark Has No Velocity Limit: A Lifetime Against a Binding Energy</a>
+<!-- neighbouring objects, deformations and branches not taken: $\Gamma_t=1.4$ GeV against a level spacing of order $\Lambda$, so the top decays before it can be bound and the coordinate has no content to act on: the corner is available on two of the six flavours and refused on the third heavy one. -->
+
+<a href="articles_physics/the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails.html">The Hyperfine Splitting as a Corner-Only Number: $113$ MeV and the Scaling That Fails</a>
+<!-- the applications: $M(J/\psi)-M(\eta_c)=113$ MeV against $M(\Upsilon)-M(\eta_b)\approx60$ MeV, a ratio of $1.9$ where a $1/m^2$ law predicts $(m_b/m_c)^2=10.8$: the corner supplies the operator and cannot supply the wavefunction at the origin, which is the sharpest statement of where it stops. -->
+
+<a href="articles_physics/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds.html">The Octet Is Repulsive: $+\tfrac16$ Against $-\tfrac43$</a>
+<!-- the field equation: the same corner that binds the singlet at $-\tfrac43\alpha_s/r$ repels the octet at $+\tfrac16\alpha_s/r$, and no abelian theory can produce a sign flip from the same exchange because a $\mathrm{U}(1)$ charge has no second channel. -->
+
+#### The composite corner: $h/2\pi\to0$ then $v/c\to0$
+
+<a href="articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html">The Ledger of Two Collapses in a Non-Abelian Theory: Terms That Survive and Charges That Precess</a>
+<!-- origin of the model: the two collapses remove the magnetic half and then its dynamics, and what is left is not QED's Coulomb plus a static current but a theory whose colour vector turns while it moves: the survivor of the double cut is a precessing charge, which the abelian composite cannot have. -->
+
+<a href="articles_physics/wong-s-equation-as-the-thomas-half-s-non-abelian-twin.html">Wong's Equation as the Thomas Half's Non-Abelian Twin</a>
+<!-- the force on a trajectory from the guidance equation: the composite corner's whole content is the order: $h/2\pi\to0$ first keeps the classical colour precession that $v/c\to0$ first destroys, exactly as it keeps the Thomas half in QED, and the precession is measurable whereas $e$ is not a vector. -->
+
+<a href="articles_physics/static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first.html">Static Chromo–Coulomb: Exact at Zeroth Order and Wrong at First</a>
+<!-- the solutions: dropping $\partial\mathbf E/\partial t$ makes the static potential exact rather than approximate, so the corner's error is not in the $1/r$ but in the $v^2$ correction it cannot represent: the first thing it gets wrong is the magnetic exchange, at order $v^2$ and never at order zero. -->
+
+<a href="articles_physics/the-factor-of-two-survives-and-the-coefficient-does-not.html">The Factor of Two Survives and the Coefficient Does Not</a>
+<!-- the field equation: the Thomas half is kinematical and comes through the double cut unchanged, while everything multiplying it acquires a colour factor: the corner separates what is a property of boosts from what is a property of the group, and that separation is the article. -->
+
+<a href="articles_physics/the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in.html">The Undamped Colour Plasmon and the Eight Directions It Oscillates In</a>
+<!-- from the element to the fluid equations: the corner's one collective mode is degenerate across the eight adjoint directions at the abelian frequency with $e\to g_s$, and it cannot decay because the corner deleted the transverse modes it would decay into: the plasmon is a signature of the double cut, not of a plasma. -->
+
+<a href="articles_physics/electric-screening-without-magnetic-screening-the-corner-s-one-classical-length.html">Electric Screening Without Magnetic Screening: The Corner's One Classical Length</a>
+<!-- from the fluid equations to the thermodynamic equations: $\lambda_D$ is built from $kT$, $n$ and $g_s$ and is fully classical, while the magnetic screening length is not classical at all: it is generated at one loop and vanishes at the corner, so the corner has one screening length where QED's plasma is usually credited with two. -->
+
+#### The short-wavelength corner: $\varepsilon\to0$
+
+<a href="articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html">Two Ratios and Neither Is $Z\alpha$: The Photon and the Parton in One Corner</a>
+<!-- origin of the model: there is no $Z$ in this density, so the corner's value cannot be $Z\alpha$: the photon's ratio is $\lambda/L$ and the parton's is $\lambda_m/(2\pi L)$, and the parton's is set by $\alpha_s$ and a logarithm rather than by a nuclear charge — the one place where QED's sharpest number has no analogue. -->
+
+<a href="articles_physics/alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy.html">$\alpha_s\ln(1/x)$: The Remainder That Grows With the Energy</a>
+<!-- the one-loop coefficient: the corner's neglected term grows as the phase space does, so raising the energy improves the ratio and worsens the remainder: this is the only corner in the corpus whose error grows while its coordinate shrinks, and it defines where the corner stops. -->
+
+<a href="articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html">The Wilson Line as the Eikonal: A Phase That Is an Element of $\mathrm{SU}(3)$</a>
+<!-- the chain: the eikonal phase is path-ordered rather than a number, so two trajectories do not commute and the exponentiation is a matrix statement: the corner carries a non-abelian object that no QED eikonal can hold. -->
+
+<a href="articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html">The Glauber Gluon: The Mode the Corner Keeps and the Coulomb One It Drops</a>
+<!-- the solutions: the corner keeps the transverse-momentum exchange and drops the longitudinal one, which in a non-abelian theory splits the exchanged gluon into two modes with different scaling: the mode classification is the corner's content and it does not exist for a photon. -->
+
+<a href="articles_physics/colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not.html">Colour Transparency: Why the Singlet Exponentiates and the Octet Does Not</a>
+<!-- the diagram and the cross section: the exponentiation survives only in the colour-singlet channel, so the corner's own resummation carries a selection rule: the same eikonal that sums for a colour-neutral pair fails for a coloured one, a refusal no abelian theory can state. -->
+
+#### The planar corner: $1/N\to0$
+
+<a href="articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html">'t Hooft's Planar Limit: The Two Small Parameters at $N=3$</a>
+<!-- origin of the model: $1/N=0.333$ against $\alpha_s/\pi=3.75\times10^{-2}$: the planar correction is $8.9$ times the loop correction, so at $N=3$ the two expansions are not comparable in size and a planar resummation that keeps one loop is not an improvement over one that keeps none. -->
+
+<a href="articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html">The OZI Rule: A Theorem at $N=\infty$ and a Rule at $N=3$</a>
+<!-- the chain: the corner turns a selection rule into a theorem and then hands it back as an approximation: disconnected diagrams are suppressed by $1/N$, which is exact at infinity, violated at three, and the size of the violation is the corner's distance. -->
+
+<a href="articles_physics/the-baryon-as-n-quarks-why-only-one-mass-grows.html">The Baryon as $N$ Quarks: Why Only One Mass Grows</a>
+<!-- the fields, representations and admissible terms: at fixed $g_s^2N$ the meson's mass is $\mathcal O(N^0)$ and the baryon's is $\mathcal O(N)$, so the corner predicts that one sector's spectrum is stable and the other's runs away — a statement about which states survive the limit, not about a term deleted. -->
+
+<a href="articles_physics/the-eta-prime-and-the-anomaly-s-one-over-n-the-ninth-goldstone-that-is-heavy.html">The $\eta'$ and the Anomaly's $1/N$: The Ninth Goldstone That Is Heavy</a>
+<!-- the gauge promotion, the anomaly and the axioms: the would-be ninth Goldstone is heavy by exactly the amount the anomaly's $1/N$ suppression allows, so the corner predicts the order of a mass that no symmetry fixes: the only corner in the corpus that assigns a number by counting rather than by expanding. -->
+
+<a href="articles_physics/what-the-planar-limit-does-not-do-confinement-at-n-equals-three.html">What the Planar Limit Does Not Do: Confinement at $N=3$</a>
+<!-- neighbouring objects, deformations and branches not taken: the planar limit reorganises the series and confines nothing: it makes the meson narrow and the baryon heavy and leaves the string unexplained, which is why the corpus keeps the lattice beside it and why the corner's failure is a statement about what a counting can and cannot buy. -->
+
+#### The strong-coupling corner: $1/\alpha_s\to0$
+
+<a href="articles_physics/dimensional-transmutation-makes-two-coordinates-one.html">Dimensional Transmutation Makes Two Coordinates One</a>
+<!-- origin of the model: $\Lambda$ is computed from $\alpha_s$ by $b_0=11-\tfrac23N_f$, so $p/\Lambda\to0$ and $1/\alpha_s\to0$ are the same move read from two sides: the Standard Model spends a coordinate on a cut it cannot name and this density names it by not having it as a parameter. -->
+
+<a href="articles_physics/the-weight-and-the-ambiguity-the-instanton-against-the-renormalon.html">The Weight and the Ambiguity: The Instanton Against the Renormalon</a>
+<!-- the solutions: $e^{-2\pi/\alpha_s}=7\times10^{-24}$ and $e^{-1/\alpha_s}=2\times10^{-4}$ differ by $2.9\times10^{19}$: the series' own smallest term and the instanton weight are two different exponentials, and conflating them misplaces the corner's characteristic number by nineteen orders. -->
+
+<a href="articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html">The Three Substitutes and None General: Symmetry, Lattice Spacing and Large $N$</a>
+<!-- the regulator and the subtraction: with no expansion the corpus has three substitutes and each is licensed only by an assumption the density does not contain: a symmetry with a breaking pattern, a lattice with a spacing and a continuum limit nobody proves, and a rank sent to infinity. -->
+
+<a href="articles_physics/confinement-is-a-statement-about-the-spectrum-not-a-term-of-the-density.html">Confinement Is a Statement About the Spectrum, Not a Term of the Density</a>
+<!-- the gauge promotion, the anomaly and the axioms: no term can be added to the density that would confine, because a confining term would have to break the gauge invariance that makes the density, so the corner's content is a property of the solution set and not of the Lagrangian. -->
+
+<a href="articles_physics/the-chiral-condensate-an-order-parameter-the-corner-produces-and-cannot-compute.html">The Chiral Condensate: An Order Parameter the Corner Produces and Cannot Compute</a>
+<!-- the effective theory: the corner produces a condensate and cannot compute its value, and the shortfall is the same shortfall as the hadron spectrum's: the matching at $\Lambda$ supplies what the expansion cannot, which fixes the boundary between this corner and the chiral effective theory. -->
+
+<a href="articles_physics/why-the-angle-is-a-parameter-and-not-a-corner.html">Why the Angle Is a Parameter and Not a Corner</a>
+<!-- the density and the action from the force: $\theta$ is bounded below $10^{-10}$ by the neutron's electric dipole moment and is still not a coordinate: an angle with a bound is a value, and its smallness is a fact about the vacuum rather than a knob a process turns. -->
 ## Biquaternion Universe Quantum Electrodynamics
 
 <!-- the electromagnetic sector written as a model of its own: one abelian group, one massless vector, the
@@ -6150,6 +6408,119 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
+
+<!-- the five corners of this Lagrangian and their thirty-two articles: four coordinates ($h/2\pi$, $v/c$,
+     $\varepsilon$, $p/\Lambda$), five corners because $h\to0$ before $v\to0$ is a corner of its own, and
+     thirty-two articles because the corpus already holds the general articles the first draft repeated. The
+     plan, the shelf it subtracts and the reason for each remainder are in
+     articles_internal/approximation-Quantum-Electrodynamics.md. The slugs below are fixed; no article is written
+     yet. -->
+
+#### The classical limit: $h/2\pi\to0$
+
+<a href="articles_physics/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html">The Direction the Remainder Grows: $\alpha/\pi$ at the Electron Mass and at $M_Z$</a>
+<!-- origin of the model: $2.32\times10^{-3}\to2.49\times10^{-3}$ across five decades of scale, growing because $b>0$; the primordial corner's remainder shrinks toward the UV and this one's grows, so “the classical limit” means opposite things on the two sides of $M_{\mathrm{VR}}$. -->
+
+<a href="articles_physics/the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes.html">The Four-Component Spinor Without Pair Production: What $h/2\pi\to0$ Keeps and What It Only Deletes</a>
+<!-- fields, representations and admissible terms: the negative-energy solutions are kept and their production is deleted, which is the difference from corner 2, where the states themselves go; the corner is not the Dirac theory with the loop off, it is the Dirac theory with no pair channel. -->
+
+<a href="articles_physics/the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes.html">The Deleted $F^4$ Tower: Euler–Heisenberg as the Only Piece the Classical Limit Removes</a>
+<!-- the density and the action from the force: the corner's sole deletion is loop-induced, of size $\alpha^2(F/F_{\mathrm c})^4$; at one tesla the deleted piece is $10^{-48}$ of the Maxwell term, so the corner is exact for every field a laboratory has made. -->
+
+<a href="articles_physics/the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run.html">The Empty Coefficients: No Beta, No Anomaly and a Charge That Does Not Run</a>
+<!-- the one-loop coefficient: three slots hold zero, and their emptiness is the corner's fingerprint: the $\beta$ slot, the anomaly's, the width's; $e$ is the Lagrangian's $e$ at every scale, which is why the corner needs no renormalisation group. -->
+
+<a href="articles_physics/the-rayleigh-jeans-failure-equipartition-unbounded-modes-and-the-photon-gas-the-corner-cannot-have.html">The Rayleigh–Jeans Failure: Equipartition, Unbounded Modes and the Photon Gas the Corner Cannot Have</a>
+<!-- from the fluid equations to the thermodynamic equations: $u=8\pi\nu^2kT/c^3$ integrated over all $\nu$ diverges; the corner's thermodynamics fails by a mechanism and not by a correction, and the mechanism locates $h$ in the mode count rather than in the dynamics. -->
+
+<a href="articles_physics/radiation-reaction-without-h-the-runaway-and-pre-acceleration-the-quantisation-does-not-cure.html">Radiation Reaction Without $h$: The Runaway and Pre-Acceleration the Quantisation Does Not Cure</a>
+<!-- the force on a trajectory from the guidance equation: the ALD pathology is $\mathcal O(e^2)$ and survives $h\to0$ *and* survives the return of $h$; the cure is the extended charge, not the quantum, which is the sharpest statement the corpus can make about the difference between quantisation and regularisation. -->
+
+<a href="articles_physics/the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html">The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile</a>
+<!-- neighbouring objects, deformations and branches not taken: $r_e=2.818\times10^{-15}$ m is the corner's only length and $\lambda_{m_e}/(2\pi)=3.86\times10^{-13}$ m the one it cannot build; their ratio is $\alpha$, so the corner's missing length and its remainder are the same number. -->
+
+#### The non-relativistic corner: $v/c\to0$
+
+<a href="articles_physics/four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term.html">Four Coefficients at the Electron Mass: $c_F$, $c_D$, $c_S$ and the Contact Term</a>
+<!-- fields, representations and admissible terms: the table with its values, $c_F=1+\alpha/\pi$, and the remainder $(Z\alpha)^2$; the corner's content *is* these four numbers, and no other corner has a coefficient that is a measured quantity. -->
+
+<a href="articles_physics/the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html">The Positron Returned as a Coefficient: What the Antiparticle Costs When It Is Integrated Out</a>
+<!-- the density and the action from the force: the pair is deleted and its trace survives in $c_F$'s $\alpha/\pi$ and in the contact term; the corner buys a two-component field at the price of a coefficient only a loop could have produced – the commerce corner 3 cannot make. -->
+
+<a href="articles_physics/three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment.html">Three Orders of One Expansion: Darwin, Spin–Orbit and the Magnetic Moment</a>
+<!-- the density and the action from the force: $\mathbf p^4/8m^3$, $\nabla\!\cdot\!\mathbf E$ and $\boldsymbol\sigma\!\cdot\!\mathbf B$ are one series in three orders, each tested by a different measurement – fine structure, the Lamb shift and $a_e$; the article separates what one experiment can and cannot fix. -->
+
+<a href="articles_physics/the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html">The Lamb Shift in Three Terms: Uehling $-27$ MHz, Vertex $+1017$ MHz and the Sign of the Total</a>
+<!-- the applications: the total is $+1040$ MHz and its sign is the vertex's; the vacuum polarisation screens and the vertex anti-screens at the same order, which is the one place in QED where the sign of a correction had to be measured rather than guessed. -->
+
+<a href="articles_physics/the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged.html">The Lamb Log: $\alpha\log(m/\Delta E)$, the Scaling $(Z\alpha)^5$ and the Beta Inherited Unchanged</a>
+<!-- the one-loop coefficient: the corner's one-loop number runs with $b=\frac{2}{3\pi}\sum Q^2$, the coefficient the relativistic theory has; the reduction changes the log's argument and not the log's slope. -->
+
+<a href="articles_physics/the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html">The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle</a>
+<!-- the gauge promotion, the anomaly and the axioms: the corner can carry the anomaly coefficient and cannot produce it; the triangle's fermion line is closed by the antiparticle the corner integrated out, so the corner *matches* $a_e$'s $\alpha/2\pi$ from below and derives none of it. -->
+
+<a href="articles_physics/positronium-the-bound-state-of-the-pair-the-corner-integrated-out.html">Positronium: The Bound State of the Pair the Corner Integrated Out</a>
+<!-- neighbouring objects, deformations and branches not taken: $6.8$ eV of binding between a particle and the antiparticle the corner deleted; the corner's error on such a state is not $(Z\alpha)^2$ but of order one, the sharpest statement of the corner's boundary. -->
+
+<a href="articles_physics/the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps.html">The Proton Radius: A Length the Corner Cannot Supply and the Precision It Caps</a>
+<!-- neighbouring objects, deformations and branches not taken: $0.84$ fm enters every bound-state number and is not in this Lagrangian; the article books the corner's stated precision to a hadronic input and shows where the $(Z\alpha)^2$ bar is not the limiting error. -->
+
+<a href="articles_physics/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">The Cutoff at $m_e$: The Positron Threshold as the Corner's Own Error Bar</a>
+<!-- the effective theory: the expansion's cutoff is the mass it integrated out, so the corner's error is its own coordinate and no new scale enters; the contact divergences are absorbed by the matching at $m_e$ and add no counterterm. -->
+
+#### The composite corner: $h/2\pi\to0$ then $v/c\to0$
+
+<a href="articles_physics/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive.html">The Ledger of Two Collapses: Which Two of the Four Terms Survive</a>
+<!-- origin of the model: $\tfrac12(\nabla A_0)^2+\tfrac12(\nabla\times\mathbf A)^2$ loses its magnetic half to the velocity cut and its magnetic *dynamics* to the loop cut; the two losses are at different orders and the ledger says which is which – a distinction no other corner can draw, because elsewhere a deletion is either exact or approximate and never both. -->
+
+<a href="articles_physics/the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error.html">The Darwin Lagrangian: The Exact $c^{-2}$ Current–Current Term and Its $(Z\alpha)^2$ Error</a>
+<!-- the density and the action from the force: the $c^{-2}$ interaction is exact at its order and *is* the classical face of the Darwin term in corner 2's tower; the two corners reach the same operator by two routes, and this is where the corpus can show it. -->
+
+<a href="articles_physics/ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes.html">Ampère Without Maxwell's Addition: Infinite Signal Speed and the Equation It Changes</a>
+<!-- the field equation: the corner keeps $\nabla\times\mathbf B=\mu_0\mathbf j$ and drops $\partial\mathbf E/\partial t$; the consequence is that the corner's electrodynamics has no light and no retardation, so its field is a force law and not a field – the one place in the corpus where a deletion removes a *degree of freedom* rather than a term. -->
+
+<a href="articles_physics/the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have.html">The Plasma Frequency: The Corner's One Collective Mode and the Radiation It Cannot Have</a>
+<!-- from the element to the fluid equations: $\omega_p=\sqrt{ne^2/\epsilon_0m}$ is the corner's only oscillation and it cannot decay, because the corner deleted the mode it would decay into; the undamped plasmon is a signature of the corner and not of a plasma. -->
+
+<a href="articles_physics/debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length.html">Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length</a>
+<!-- from the fluid equations to the thermodynamic equations: $\lambda_D=\sqrt{\epsilon_0kT/ne^2}$ is built from $k$ and $e$ and not from $h$, so the corner's one thermodynamic length is fully classical; the article shows where $h$ returns – the degeneracy pressure at high density – and why the corner's thermodynamics stops at the ideal gas. -->
+
+#### The short-wavelength corner: $\varepsilon\to0$
+
+<a href="articles_physics/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html">Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=Z\alpha$ for the Electron</a>
+<!-- origin of the model: the corner's coordinate is $\varepsilon$, but the photon's is $\lambda/L$ and the electron's is $\lambda_m/(2\pi L)$; in hydrogen the second is $7.3\times10^{-3}$ and the first is not, and no other category can state the difference because no other has a massive carrier and a massless one in the same density. -->
+
+<a href="articles_physics/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html">The Coulomb Phase Exact in $Z\alpha$: The Eikonal That Reproduces Rutherford</a>
+<!-- the solutions: $\chi=-2\eta\ln b$ with $\eta=Z\alpha/v$ gives the exact Coulomb cross section at every $Z\alpha$, so the corner's expansion in $\varepsilon$ is exact in the coupling; that accident belongs to $1/r$ alone, and the article says what fails when the potential is not Coulombic. -->
+
+<a href="articles_physics/the-ladder-and-the-cancelling-log-the-eikonal-as-exponentiated-exchange.html">The Ladder and the Cancelling Log: The Eikonal as Exponentiated Exchange</a>
+<!-- the chain: the eikonal is the sum of ladder exchanges in the impact-parameter representation, and its infrared log cancels between the real and the virtual contributions; the corner carries its own exponentiation, which no finite-order diagram article can show. -->
+
+<a href="articles_physics/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier.html">The Spin Along the Ray: BMT and the Coincidence $\varepsilon=v/c$ on a Massive Carrier</a>
+<!-- the force on a trajectory from the guidance equation: on a massive carrier the short-wavelength ratio and the velocity ratio are the same number, which is why the primordial note's spin refusal becomes usable here; the coincidence is the bridge between the two notes and exists in no other corner. -->
+
+<a href="articles_physics/bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces.html">Bloch–Nordsieck at One Loop: The Double Log the Corner Produces</a>
+<!-- the one-loop coefficient: the soft double log $-\frac{\alpha}{\pi}\ln^2$ falls out of the eikonal at one loop without a diagram being drawn, which is the corner's own route to a loop coefficient and the reason its exponentiation is not an assumption. -->
+
+#### The low-energy corner: $p/\Lambda\to0$
+
+<a href="articles_physics/lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused.html">$\Lambda=m_e$ Against the Projection's $M_W$: Two Cuts That Must Not Be Confused</a>
+<!-- origin of the model: the category has two cuts and only one is a corner; the projection's decoupling at $M_W$ is how the density was reached, the electron's threshold is where its tower is truncated, and conflating them books the same number twice – the error this article exists to prevent. -->
+
+<a href="articles_physics/the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html">The Two Cuts' Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys</a>
+<!-- the promotion: cutting the tower first gives $a_e=\alpha/2\pi$; sending $h\to0$ first gives zero and no anomaly to return to; the difference between the two answers is the whole anomalous moment. -->
+
+<a href="articles_physics/matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html">Matching the Electron Out: The Wilson Coefficients at $1/m$</a>
+<!-- the chain: the matching produces two coefficient sets, $2\alpha^2/45m_e^4$ and the four-fermion one, and the article states which diagrams feed which; the corner's chain is one step long, which is why its coefficient is exact. -->
+
+<a href="articles_physics/the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one.html">The Box Behind the Four-Photon Vertex: Six Diagrams Contracted to One</a>
+<!-- the diagram and the cross section: the dimension-eight vertex *is* the one-loop box with the electron line shrunk to a point; the article shows the contraction and why the contact term has no imaginary part below the pair threshold. -->
+
+<a href="articles_physics/dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html">Dimension Six: Four-Fermion Operators Allowed, $F^3$ Forbidden</a>
+<!-- the effective theory: the abelian selection rule admits $(\bar\psi\psi)^2/m^2$ and forbids $\operatorname{tr}F^3$; the corner's truncation deletes operators that *exist*, which is a different statement from a symmetry forbidding them, and the article keeps the two apart. -->
+
+<a href="articles_physics/the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html">The Photon Gas at Dimension Eight: $\alpha^2(T/m_e)^4$ and the Casimir Coefficient</a>
+<!-- from the fluid equations to the thermodynamic equations: Stefan--Boltzmann acquires a relative correction of order $\alpha^2(T/m_e)^4$, and the Casimir free energy is the same coefficient at $T\to0$; the corner's thermodynamics is the free photon gas plus one number, and that number is the corner's. -->
 
 ## Biquaternion Universe Non Relativistic Approximation of Quantum Theory
 

@@ -1,0 +1,98 @@
+# __The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet__
+
+----> <a href="../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** With zero curvature the transport equation is trivial and the polarisation is constant along a straight ray, so a plane wave is reproduced exactly at every order. The entire remainder is the diffraction of a packet, of order $\varepsilon$. At $L=1$ cm the electron gives $\varepsilon=3.86\times10^{-13}/(2\pi\times10^{-2})=6.1\times10^{-12}$, and that single number is the whole budget.
+
+$$
+\boxed{\;\text{plane wave}:\ \text{remainder}=0;\qquad
+\text{packet}:\ \text{remainder}=\mathcal O(\varepsilon)=6.1\times10^{-12}.\;}
+$$
+
+## The Load-Bearing Ideas
+
+### 1. Two equations from one substitution
+
+$$
+\phi=A(x)e^{iS(x)/\varepsilon},
+\qquad
+k_\mu=\partial_\mu S,
+$$
+
+give the dispersion $k^{2}-m^{2}=0$ at order $\varepsilon^{-2}$ and the transport equation
+$k\cdot\partial A+\tfrac12(\partial\cdot k)A=0$ at order $\varepsilon^{-1}$. The corner is the statement that the
+first equation is the whole story.
+
+### 2. In a free theory the transport is trivial
+
+The dispersion has no $x$-dependence, so $k_\mu$ is constant along the ray, $\partial\cdot k=0$, and
+
+$$
+k\cdot\partial A=0 .
+$$
+
+The envelope is constant along the ray and the polarisation does not rotate. That is why the corner needs no
+connection here: there is nothing to parallel-transport against.
+
+### 3. A plane wave is exact, not approximate
+
+For constant $A$ and $S=k\cdot x$ the ansatz is the exact solution. The remainder is zero at every order, because
+there is no dropped term to estimate. The corner is an identity on this class of solutions.
+
+### 4. A packet is where the error lives
+
+For a packet of width $w$ the dropped $\nabla^{2}A$ gives an amplitude error of order
+
+$$
+\frac{1}{k^{2}w^{2}}=\left(\frac{\lambda}{2\pi w}\right)^{2}=(2\pi\varepsilon)^{2},
+$$
+
+and a phase error of order $\varepsilon$. The corner's budget is the phase: $2\pi\varepsilon=3.8\times10^{-11}$ rad
+for the electron at $1$ cm.
+
+### 5. The Fresnel number is the same statement
+
+$$
+N_F=\frac{a^{2}}{\lambda L}=4.2\times10^{7}
+\quad(a=1\ \mathrm{mm},\ L=1\ \mathrm{cm}),
+$$
+
+so the geometric error is $1/N_F=2.4\times10^{-8}$. The two parameters agree when the aperture is comparable to the
+apparatus, which is the case the corner has in mind.
+
+### 6. The external numbers
+
+| carrier | $\lambda_m$ | $\varepsilon$ at $1$ cm |
+|---|---|---|
+| electron | $3.86\times10^{-13}$ m | $6.1\times10^{-12}$ |
+| proton | $2.10\times10^{-16}$ m | $3.3\times10^{-15}$ |
+| top | $1.14\times10^{-18}$ m | $1.8\times10^{-17}$ |
+
+The corner is better for heavier carriers, for the same reason the non-relativistic corner is: the mass is the
+theory-side scale.
+
+## What the Article Does Not Claim
+
+- It does not claim the corner is uniformly good; it is exact on plane waves and approximate on packets.
+- It does not claim the packet error is a defect of the layer; it is a property of the object.
+- It does not claim $\varepsilon$ and $1/N_F$ are the same parameter; they agree when $a\sim L$.
+- It does not claim the polarisation rotates; with no connection it cannot.
+
+## Five-Sentence Summary
+
+1. The eikonal substitution gives a dispersion and a transport equation.
+2. In a free theory the transport equation says the envelope is constant along a straight ray.
+3. A plane wave is therefore reproduced exactly, with no remainder at any order.
+4. A packet diffracts, and the diffraction is of order $\varepsilon$.
+5. For the electron at one centimetre that number is $6.1\times10^{-12}$, and it is the corner's whole budget.
+
+## One-Sentence Version
+
+The ray limit is exact for a plane wave because a free transport equation is trivial, and wrong by $\varepsilon=6.1\times10^{-12}$ for a packet, because a packet is the only object with an envelope to diffract.
+
+## What This Simplification Omits
+
+- The conventions preamble, the bicharacteristic derivation, the curved-background comparison, the applications to beams and interference, the six checks, the notation table and the further reading.
+
+Kept: the two eikonal equations; the trivial transport; the exact plane wave; the packet's $(2\pi\varepsilon)^{2}$ and $\varepsilon$ errors; the Fresnel number; the table of carriers.

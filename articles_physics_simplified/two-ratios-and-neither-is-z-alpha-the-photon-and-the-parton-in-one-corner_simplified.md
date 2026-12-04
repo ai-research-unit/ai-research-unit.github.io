@@ -1,0 +1,65 @@
+# __Two Ratios and Neither Is $Z\alpha$: The Photon and the Parton in One Corner__
+
+----> <a href="../articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** Corner 4, coordinate $\varepsilon=\lambda/(2\pi L)\to0$, has two ratios: the coupling weight $\alpha_s/\pi=3.75\times10^{-2}$ and the resolution $\varepsilon=0.628/(2\pi\times5.07)=0.0197$ for a $10$ GeV probe on a $1$ fm target. Neither is $Z\alpha$: the density has no electromagnetic coupling, so the photon is the probe and never a parton.
+
+$$
+\boxed{\;\frac{\alpha_s}{\pi}=3.75\times10^{-2},\qquad
+\varepsilon=\frac{\lambda}{2\pi L}=\frac{0.628}{2\pi\times5.07}=0.0197\;}
+$$
+
+## The Corner in Brief
+
+| item | answer |
+|---|---|
+| corner | 4, the short-wavelength limit |
+| coordinate | $\varepsilon=\lambda/(2\pi L)\to0$ |
+| term exploited | the bilinear's probe coupling, replaced by an eikonal phase |
+| number printed | $3.75\times10^{-2}$ and $0.0197$, crossing at $Q=16.5$ GeV |
+| refused | $Z\alpha$, the photon as a parton, conflating the ratios |
+
+## The Load-Bearing Ideas
+
+### 1. The model's shape
+The density with the probe as an external current; the short-wavelength limit replaces the interaction by an eikonal phase. Same eight parameters, one new external scale $Q$.
+
+### 2. The first ratio
+$\alpha_s/\pi$ is the loop weight, a property of the density and not of the probe.
+
+### 3. The second ratio
+$\varepsilon=\lambda/(2\pi L)$ is the resolution, a property of probe and target. It is what makes the corner a corner.
+
+### 4. Why neither is $Z\alpha$
+$Z\alpha$ is a charge number times the electromagnetic coupling; the density has neither. The photon is the probe, appearing in initial and final states and never inside the density.
+
+### 5. The numbers
+$0.1179/3.1416=3.753\times10^{-2}$; $\lambda=2\pi/10=0.628\ \mathrm{GeV}^{-1}$; $L=5.068\ \mathrm{GeV}^{-1}$; $\varepsilon=0.628/(31.86)=0.0197$.
+
+### 6. The hierarchy and the crossing
+$\varepsilon$ is half the coupling weight at $Q=10$ GeV. They are equal at $QL=83.7$, i.e. $Q=16.5$ GeV for $L=1$ fm.
+
+### 7. Which expansion is slower
+Below $16.5$ GeV the resolution converges faster; above it the coupling weight is the bottleneck. The corner's expansion parameter changes identity with the energy.
+
+### 8. What the corner refuses
+$Z\alpha$, the photon as a constituent, and the conflation of a coupling weight with a resolution.
+
+## Five-Sentence Summary
+
+1. Corner 4 has two ratios: the coupling weight and the resolution.
+2. At $10$ GeV on a $1$ fm target they are $3.75\times10^{-2}$ and $0.0197$.
+3. Neither contains $Z$, because the density has no electromagnetic coupling.
+4. They cross at $Q=16.5$ GeV, and the bottleneck's identity changes there.
+5. The corner refuses $Z\alpha$, the photon as a parton, and the conflation.
+
+## One-Sentence Version
+
+The short-wavelength corner's two ratios are the coupling weight $3.75\times10^{-2}$ and the resolution $0.0197$, and neither is $Z\alpha$ because the density has no electromagnetic coupling at all.
+
+## What This Simplification Omits
+
+- The origin-of-the-model discussion, the four particular cases, the six-item checks, the notation table and the further reading.
+
+Kept: the model's shape; both ratios and their sizes; why neither is $Z\alpha$; the crossing energy; and the refusals.

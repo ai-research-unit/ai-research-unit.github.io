@@ -1,0 +1,194 @@
+# __The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields__
+
+----> <a href="../articles_physics_simplified/the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields_simplified.html">Simplified version of this article</a>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+## Introduction
+
+**The question.** The classical limit sends every commutator to zero. It sends every anticommutator to zero as
+well. If both algebras become commutative at $h/2\pi\to0$, what is left of the difference between the layer's
+thirteen bosonic carriers and its twelve fermionic ones? The naive answer is: nothing. The correct answer is:
+everything that is discrete.
+
+**The claim.** The anticommutator and the commutator both vanish, but the classical limit of a Dirac field is a
+**Grassmann-valued** field, not a commuting one. The vanishing of $\{\psi,\psi^{\dagger}\}=\hbar\delta$ removes the
+c-number, not the grading. Spin–statistics survives the corner intact, and it is the one structural difference
+between the thirteen bosonic and the twelve fermionic carriers that the corner does not erase.
+
+**The answer.**
+
+$$
+\boxed{\;\lim_{h\to0}\{\psi_a(x),\psi_b^{\dagger}(y)\}=0,
+\qquad
+\psi_a\psi_b=-\psi_b\psi_a\ \text{at every}\ h,
+\qquad
+13\ \text{bosonic}\neq12\ \text{fermionic}.\;}
+$$
+
+**The four parts.** (1) The corner is $h/2\pi\to0$; the coordinate is the one the commutator carries. (2) The term it
+would have to touch is the fermion row $\bar\psi_f(i\gamma_\mu\partial_\mu-m_f)\psi_f$; it touches the row's
+normalisation and not its algebra, because the row is even in $\psi$. (3) The number it prints is none: the
+vanishing anticommutator is a zero, and a zero is not a difference between two algebras. (4) What it refuses is a
+commuting classical Dirac field — the one thing a reader expects the corner to produce.
+
+**Standing.** Twelve Dirac fields: the six quarks and the six leptons, colour being a multiplicity of three on each
+quark field and not a symmetry that acts. Thirteen bosonic carriers: one photon, eight gluons, $W^{+}$, $W^{-}$, $Z$
+and the scalar $h$. Twenty-five carriers in all, and the count is the one the short-wavelength corner restricts to
+sixteen.
+
+## Fields, Representations and Admissible Terms
+
+The carrier list is where the asymmetry is visible, and it is visible as a count before it is visible as an algebra.
+
+**The thirteen.** The bosonic carriers are the nine massless vectors (the photon and the eight gluons), the three
+massive vectors ($W^{+}$, $W^{-}$, $Z$) and the one real scalar. Their fields commute at equal time in the quantum
+theory and commute exactly in the classical limit. The limit is a commuting number field, and nothing about the
+transition surprises.
+
+**The twelve.** The fermionic carriers are the twelve Dirac fields. Each has four components, so the carrier content
+is forty-eight component fields, each of which is odd. The density's fermion row is a bilinear,
+
+$$
+\bar\psi_f(i\gamma_\mu\partial_\mu-m_f)\psi_f ,
+$$
+
+and a bilinear in odd objects is even. That is why the density itself is a commuting object and why the action is a
+number: the oddness is confined inside the bilinears.
+
+**The representation.** The Dirac representation is four-dimensional and reducible into two Weyl representations; the
+mass couples them. The representation fixes the component count and the Lorentz transformation, and it fixes nothing
+about statistics. Statistics is a separate input, and it is the input the corner cannot remove.
+
+**What the corner can and cannot reach.** It can reach every continuous parameter: the mass, the normalisation, the
+wave-function renormalisation. It cannot reach a $\mathbb Z_2$ grading, because a grading is not a number that can be
+sent to zero. That is the whole argument in one sentence, and the rest of the article is its unfolding.
+
+## The Promotion
+
+The promotion is where the algebra is written down, and the writing shows exactly which part carries $\hbar$.
+
+**The equal-time algebra.** For a Dirac field the canonical anticommutator is
+
+$$
+\{\psi_a(\mathbf x),\psi_b^{\dagger}(\mathbf y)\}=\hbar\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y),
+\qquad
+\{\psi_a,\psi_b\}=0 .
+$$
+
+The right-hand side of the first line carries $\hbar$; the right-hand side of the second is zero and carries nothing.
+The corner sends the first to zero and leaves the second where it is. So the limit is an algebra with all
+anticommutators zero except the one that was already zero — which is not the bosonic algebra, it is the Grassmann
+algebra.
+
+**Why the two zeros are different.** A commutator that vanishes says the two objects can be measured together; an
+anticommutator that vanishes says the two objects are odd and their product is odd. The first is a statement about
+$\hbar$; the second is a statement about the grading. Sending $\hbar$ to zero makes the first statement true and
+leaves the second untouched.
+
+**The number operator.** For a fermionic mode $N=a^{\dagger}a$ has eigenvalues $0$ and $1$, because
+$a^{\dagger2}=0$. The commutator $[N,a]=-\hbar a$ vanishes with $\hbar$, so $N$ becomes a c-number; but the
+spectrum $\{0,1\}$ is unchanged, because it came from the nilpotency and not from the commutator. The corner
+collapses the superposition and keeps the exclusion.
+
+**The Berezin integral.** The classical limit of the fermionic path integral is an integral over Grassmann variables,
+with the Berezin rule $\int\mathrm d\theta\,\theta=1$ and $\int\mathrm d\theta\,1=0$. Neither rule contains $\hbar$.
+The measure is not a limit of the quantum measure; it is the same object at every $\hbar$, which is the path-integral
+statement of the same fact.
+
+## Origin of the Model
+
+The de-gauging move kept the carriers and deleted the vertices, and it kept the statistics because statistics is not
+a vertex.
+
+**What the move deleted.** Five couplings to zero, fifty-three vertices to zero. A vertex such as
+$\bar\psi\gamma_\mu\psi A_\mu$ is odd-odd-even, hence even, and its deletion changes no grading. The move had no
+mechanism for changing statistics and did not change it.
+
+**Why the count is thirteen and twelve.** The bosonic count is forced by the gauge content and the scalar: nine
+massless vectors because the photon and the gluons are massless in the layer, three massive because the $W$ and $Z$
+are Proca fields, one scalar because the doublet's radial mode is the only scalar left after the Goldstones are
+eaten. The fermionic count is forced by the flavour content: six quarks and six leptons. Neither count is a choice of
+the corner, and the corner changes neither.
+
+**The one asymmetry that survives.** Every other asymmetry between the two groups is a coupling effect and dies with
+the ray: the fermions carry colour and the bosons do not, but colour multiplies no vertex here; the fermions carry
+flavour and the vectors do not, but flavour is a mass label. What survives is that one group is odd and the other
+even, and that is not an asymmetry of couplings at all.
+
+**The comparison with the display.** In the display the same asymmetry exists and is stated by the spin–statistics
+theorem. The corner does not test the theorem; it tests whether the theorem is a statement about $\hbar$. It is not.
+A theorem about the sign of an exchange is a statement about the permutation group, and the permutation group does
+not know $\hbar$.
+
+## The Solutions
+
+The classical solutions are Grassmann-valued plane waves, and the article has to say what that means because the
+phrase is usually left unanalysed.
+
+**The expansion.** A solution of the free Dirac equation is
+
+$$
+\psi_f(x)=\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{\sqrt{2E_p}}
+\sum_{s}\left(b_{p,s}u_{p,s}e^{-ip\cdot x}+d^{\dagger}_{p,s}v_{p,s}e^{ip\cdot x}\right),
+$$
+
+with $b$ and $d^{\dagger}$ Grassmann amplitudes in the classical limit. The spinors $u$ and $v$ are ordinary complex
+vectors; the oddness sits in the amplitudes, not in the spinors.
+
+**What is a Grassmann number.** An object $\theta$ with $\theta^{2}=0$ and $\theta\eta=-\eta\theta$. It has no
+numerical value; it is a bookkeeping device for a sign. The classical fermion field is a function whose values are
+such objects, and the reason is that the field's product must remember the order of the factors.
+
+**The bilinears are ordinary.** Every observable is a bilinear, and a bilinear in Grassmann numbers is an ordinary
+commuting number. So the classical fermion's energy density, current and stress are ordinary functions; only the
+field that generates them is odd. That is why a classical fermion can have a fluid description at all — and why
+[the free fluids](../articles_physics/the-free-fluids-three-charts-and-no-source.html) can be written for it.
+
+**What the corner prints.** No number. The corner's output is an algebra, not a value: the anticommutator's
+c-number part is zero, the field's square is zero, and the exchange sign is minus one. None of those is a
+measurement, and none of them is small.
+
+## Checks
+
+1. The bosonic count. $1$ photon $+8$ gluons $+2$ charged vectors $+1$ neutral vector $+1$ scalar $=13$.
+2. The fermionic count. $6$ quarks $+6$ leptons $=12$; the component count is $12\times4=48$.
+3. The total. $13+12=25$ carriers; the short-wavelength corner's domain is $16$, the sixteen massive or fermionic
+   ones.
+4. The anticommutator. $\{\psi_a,\psi_b^{\dagger}\}=\hbar\delta_{ab}\delta^{3}(0)\to0$, while
+   $\psi_a\psi_b=-\psi_b\psi_a$ at every $\hbar$.
+5. The nilpotency. $\psi_a^{2}=0$ for each of the four components, so the mode's occupation is $0$ or $1$ and
+   $N^{2}=N$.
+6. The evenness of the density. $\bar\psi\psi$ has two odd factors, so it commutes with every other bilinear; the
+   action is a number.
+
+## Summary
+
+The classical limit sends both the commutator and the anticommutator to zero, and it does not make fermions commute.
+A Dirac field's values are Grassmann numbers, whose defining relation has no $\hbar$ in it; what carries $\hbar$ is
+the c-number on the right of the anticommutator, and that is what vanishes.
+
+The result is that spin–statistics survives the corner intact. The thirteen bosonic carriers become thirteen
+commuting fields; the twelve fermionic carriers become twelve Grassmann-valued fields with forty-eight odd
+components. The corner removes every continuous difference between them and keeps the one discrete difference.
+
+That is the sharpest statement of what a classical limit can and cannot do: it can take a limit of a number, and it
+cannot take a limit of a grading.
+
+## Summary of Notation
+
+| symbol | meaning |
+|---|---|
+| $\psi_f$ | one of the twelve Dirac fields |
+| $b_{p,s},d^{\dagger}_{p,s}$ | the Grassmann mode amplitudes |
+| $\{\cdot,\cdot\}$ | the anticommutator |
+| $\delta_{ab}$ | the component delta |
+| $\hbar$ | the quantum of action, the corner's coordinate |
+| $\mathbb Z_2$ | the grading that the corner cannot remove |
+
+## Further Reading
+
+- [The Fields and Admissible Terms of the Free Layer](../articles_physics/the-fields-and-admissible-terms-of-the-free-layer.html). The thirteen and the twelve, counted.
+- [The Promotion of the Free Fields: Four Canonical Quantisations and Two Statistics](../articles_physics/the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html). Where the algebra is written.
+- [The Free Fields' Second Quantisation: The Field Operator and the Fock Space](../articles_physics/the-free-fields-second-quantisation-the-field-operator-and-the-fock-space.html). The Fock space the corner collapses.
+- [The Collapse of the Fock Space: One History in Place of a Superposition](../articles_physics/the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition.html). The companion article, on the bosonic side.
+- [The Free Components: Maxwell, Proca, Dirac and Klein–Gordon](../articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html). The four leaves the carriers fall into.
