@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases of the Case With No Force: The Coupling Branch and Its Four Leaves — Biquaternion Universe</title>
+  <meta name="description" content="The question. Where does the case with no force sit in the case tree&#x27;s coupling branch, which leaves are one deletion away from it, and what distinguishes…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves"><strong>The Particular Cases of the Case With No Force: The Coupling Branch and Its Four Leaves</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Where does the case with no force sit in the case tree's coupling branch, which leaves are one
+deletion away from it, and what distinguishes this leaf from the leaves it neighbours?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{a case with no remainder, at the head of the coupling branch, that empties three interiors and keeps every row.}\;}
+$$</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $g_{4}=0$. This article states only the case's own leaves and its place in
+the branch; the approximation corners of the phase above $M_{\mathrm{VR}}$ are the parent's, and this category reads
+them elsewhere.</p>
+<p><strong>Position.</strong> The particular-cases shelf of <em>Biquaternion Universe Primordial Model Force-Free</em>, after the
+informational shelf and before the neighbouring shelf.</p>
+<h2 id="what-a-case-is">What a Case Is</h2>
+<p><strong>A case</strong> is a value fixed exactly, with no remainder. This category is the case $g_{4}=0$: the coefficient is zero,
+not small, and the difference between the case and its parent is a difference of value and not of accuracy.</p>
+<p><strong>Why the distinction is load-bearing.</strong> A reader who calls the force-free case "the small-coupling limit" has made
+the case into an approximation, and then every statement of the category acquires an error bar it does not have and
+loses the exactness it does. The case is at $g_{4}=0$; there is no limit taken.</p>
+<h2 id="the-coupling-branch-and-the-categorys-place">The Coupling Branch and the Category's Place</h2>
+<p>The case tree's coupling branch, read at once.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>leaf</th>
+<th>rows</th>
+<th>types</th>
+<th>constants</th>
+<th>what it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>the force-free case</strong></td>
+<td>$11$</td>
+<td>$2$</td>
+<td>$9$</td>
+<td>empties three interiors, keeps every row</td>
+</tr>
+<tr>
+<td>the global matter case</td>
+<td>$10$</td>
+<td>$2$</td>
+<td>$9$</td>
+<td>deletes the connection row</td>
+</tr>
+<tr>
+<td>the scalar-matrix model</td>
+<td>$7$</td>
+<td>$1$</td>
+<td>$6$</td>
+<td>deletes the connections and the fermions</td>
+</tr>
+<tr>
+<td>the three free prototypes</td>
+<td>$1$–$2$</td>
+<td>$0$</td>
+<td>$0$–$1$</td>
+<td>deletes every interaction</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why this category comes first.</strong> It is the only leaf that reaches $g_{4}=0$ without deleting a row. Every other leaf on the branch is reached by deleting something as well as by setting the coupling, so the branch's structure is: one leaf that empties, three that delete. The force-free case is the branch's minimal move and therefore its head.</p>
+<p><strong>What the comparison with the free prototypes says.</strong> The free leaves keep one or two rows and no types — they have no interaction at all. The force-free case keeps eleven rows and two types, and two of the interactions survive: the quartic and the Yukawa. The distance between the case and the free branch is the distance between <em>force-free</em> and <em>free</em>, and it is measured in rows and interactions.</p>
+<p><strong>The reader's check.</strong> A reader who wants to know whether a statement belongs to this category or to a neighbour can ask which rows it uses. If it uses rows $10$ and $11$, it is this case's and not the free branch's; if it uses the connection's row as a dynamical object, it is not this case's at all.</p>
+<h2 id="what-the-case-owes-nothing">What the Case Owes: Nothing</h2>
+<p>A value leaves no remainder. There is no expansion parameter in $g_{4}$ because $g_{4}$ is not a small number, it is
+zero, and the case's statements about the connection sector are exact statements about the row list and the vertex
+list.</p>
+<p>What the case does inherit is the display's dimension-four truncation, which every case of this parent inherits; that
+is a property of the parent and not a debt of the deletion.</p>
+<h2 id="what-the-shelf-refuses">What the Shelf Refuses</h2>
+<p><strong>Not "the small-coupling limit".</strong> No limit is taken. A limit would produce a series in $g_{4}$ whose first term is
+the case; the case is the value.</p>
+<p><strong>Not "an approximation of the parent".</strong> The parent and the case are two values of one display, and the case is exact
+at its value.</p>
+<p><strong>Not "a deletion of the connection row".</strong> The row stays and its interior empties: eleven rows before and after,
+seven vertex types before, two after. A leaf that deletes the row is the global matter case, and it is a different
+leaf of the same branch.</p>
+<h2 id="the-four-leaves-one-by-one">The Four Leaves, One by One</h2>
+<p>The branch has four entries and each is one operation away from the case; the operation is what distinguishes them.</p>
+<p><strong>The force-free case, eleven rows.</strong> The case itself: the connection row stays and its interior empties, so the fifteen connections are present, massless and sourceless. The quartic and the Yukawa remain, which is why the leaf is <em>force-free</em> and not <em>free</em>.</p>
+<p><strong>The global matter case, ten rows.</strong> The connection row is deleted and the global $\mathrm{SU}(4)$ survives, so what remains is a scalar–fermion theory with a global symmetry and no gauge field at all. Its types and constants are the case's — two and nine — because the rows it keeps are the case's rows. It differs from the case in what it <em>contains</em> and not in what it computes: the same vertices, with nothing for the connection to couple to because the connection is gone.</p>
+<p><strong>The scalar-matrix model, seven rows.</strong> The fermion rows go as well, so the leaf is the quartic alone with six constants. The Yukawa's absence is what makes it one type: the scalar's self-coupling is the only interaction left.</p>
+<p><strong>The free prototypes, one or two rows.</strong> Every interaction row is deleted, so there are no types and at most one constant, a mass. These are the leaves the neighbouring shelf refuses as names: Maxwell, Proca, Dirac and Klein–Gordon.</p>
+<p><strong>What the four have in common.</strong> All four are reached from the parent by setting $g_{4}=0$ and then, except in the case's own leaf, deleting rows. So the branch is one value followed by three deletions, and the case's leaf is the only point at which the value stands alone.</p>
+<p><strong>Why the order matters.</strong> A reader who meets the tree will see four leaves and may assume they are four theories of equal standing. They are not: three are the case plus a deletion, so their physics is the case's minus something. The case is the branch's <em>head</em> and the others are its simplifications, which is why the category is built at the head.</p>
+<h2 id="the-two-orthogonal-simplifications">The Two Orthogonal Simplifications</h2>
+<p>The branch's three non-trivial leaves are the three off-diagonal corners of a $2\times2$ table, and the table is exact.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>fermion rows kept</th>
+<th>fermion rows deleted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{4}\ne0$</td>
+<td>the parent</td>
+<td>the pair-free (no-Yukawa) case</td>
+</tr>
+<tr>
+<td>$g_{4}=0$</td>
+<td><strong>this case</strong>, eleven rows</td>
+<td>the scalar-matrix model, seven rows</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the table is exact.</strong> The two axes are independent: setting the coupling to zero touches no row, and deleting the fermion rows touches no coupling. So the four corners are four distinct leaves, and the case is the corner that takes one simplification and not the other.</p>
+<p><strong>The diagonal is not a comparison.</strong> A reader may be tempted to compare the case with the pair-free case, since they sit on a diagonal. The comparison is real and it is the one the neighbouring shelf makes: the case has the Yukawa and no force, the pair-free case has the force and no Yukawa, and neither is a limit of the other. They are orthogonal simplifications of one parent.</p>
+<p><strong>The both-corner is the scalar-matrix model</strong>, and that is worth one sentence: deleting the fermions <em>and</em> the force leaves the quartic alone, which is the simplest interacting theory the display contains. So the table's four corners are the parent, the two one-step simplifications and the two-step one.</p>
+<p><strong>What the table says about the category's identity.</strong> The case is not "the simplest case". The scalar-matrix model is simpler by every count. The case is the <em>minimal</em> case — the one that simplifies the force and nothing else — and minimality, not simplicity, is what the architecture asks of a case at the head of a branch.</p>
+<h2 id="a-corner-is-not-a-case">A Corner Is Not a Case</h2>
+<p>Four kinds of statement live on this shelf and the differences are worth a table.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>kind</th>
+<th>what is fixed</th>
+<th>is there a remainder?</th>
+<th>this category's example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a case</td>
+<td>a value, exactly</td>
+<td>no</td>
+<td>$g_{4}=0$</td>
+</tr>
+<tr>
+<td>a corner</td>
+<td>a regime, with an error bar</td>
+<td>yes, the truncation's</td>
+<td>the large-coupling corner</td>
+</tr>
+<tr>
+<td>a truncation</td>
+<td>rows or operators, deleted</td>
+<td>yes, the deleted content</td>
+<td>the pair-free case, the scalar-matrix model</td>
+</tr>
+<tr>
+<td>a limit</td>
+<td>a sequence, with a limit point</td>
+<td>yes, the approach</td>
+<td>the small-coupling limit, not taken</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the four are confused.</strong> Because all four produce a simpler-looking theory, and the simplification looks the same from outside. From inside they differ in what is owed: a case owes nothing, a corner owes its truncation, a truncation owes the deleted content, and a limit owes the approach.</p>
+<p><strong>The one this category must not be read as.</strong> A limit. "The case is the parent at $g_{4}\to0$" is true of the <em>values</em> and false of the <em>statement</em>: at $g_{4}=0$ there is no expansion in $g_{4}$, so there is no series whose first term the case is. The case is the value, and the value is exact.</p>
+<p><strong>The one it partly is.</strong> A deletion, on the branch and not in the case: the leaves beside this one delete rows, and the case itself deletes none. That is why the branch's accounting has anything to say at all: the case is exact in the gauge sector, and every deletion beside it belongs to a leaf and not to the case.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The case is a value, not a regime; no limit is taken and no series in $g_{4}$ appears.</li>
+<li>The force-free leaf is the only one on the branch that reaches $g_{4}=0$ without deleting a row.</li>
+<li>The global matter case deletes the connection row; the scalar-matrix model deletes connections and fermions.</li>
+<li>The free prototypes keep one or two rows and no types.</li>
+<li>The case keeps eleven rows, two types, nine constants, and the quartic and the Yukawa.</li>
+<li>Each of the three non-trivial leaves is one deletion away from the case, and the two simplifications are
+   independent axes.</li>
+<li>The case is the minimal case and not the simplest one; the scalar-matrix model is simpler.</li>
+<li>A case owes nothing; a leaf that deletes rows owes the deleted content.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case sits first on the coupling branch because it is the only leaf that reaches $g_{4}=0$ without deleting a row:
+eleven rows, two types, nine constants, with the quartic and the Yukawa kept and every connection vertex gone. Its
+three neighbours are one deletion away each — the global matter case deletes the connection row, the scalar-matrix
+model deletes the fermions as well, and the free prototypes delete every interaction. The two axes, the coupling and
+the fermion rows, are independent, so the branch is a $2\times2$ table and the case is its minimal corner: it
+simplifies the force and nothing else.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the coupling branch</td>
+<td>the leaves reached by $g_{4}=0$</td>
+</tr>
+<tr>
+<td>the four leaves</td>
+<td>this case, the global matter case, the scalar-matrix model, the free prototypes</td>
+</tr>
+<tr>
+<td>$11\to11$ rows, $7\to2$ types, $10\to9$ constants</td>
+<td>the case's counts against the parent</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">The Particular Cases Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a>. The parent's account of what a case is.</li>
+<li><a href="the-neighbouring-objects-of-the-case-with-no-force.html">The Neighbouring Objects of the Case With No Force</a>. The leaves this one is compared with.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Force-Free</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
