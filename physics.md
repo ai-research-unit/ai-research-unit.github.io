@@ -494,7 +494,7 @@
      solutions* in *Biquaternion Universe Non Relativistic Non Quantum Approximation*, and this category does not
      repeat them. -->
 
-### Origin of the Model: The Common Architecture
+### Origin of the Model
 
 <!-- **The section states what the category is before it states what an integrand may be.** One article, and it is the map:
      the category is a single architecture with eleven stages, from a carrier and an invariant density through the Lagrangian,
@@ -1750,6 +1750,27 @@
 
 <a href="articles_physics/the-informational-sector-composition-entanglement-and-entropy.html">The Informational Sector: Composition, Entanglement and Entropy</a>
 
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- the shelf for what the model inherits, deforms or declines: objects stated here but not owned by the
+     chain, deformations of the density, and the branches the model does not take. None is a row of the
+     display. -->
+
+#### Neighbouring Objects
+
+<!-- to write: the representation theory of the carrier, the alternative forms of the equation, and the
+     objects the chain cites and does not derive. -->
+
+#### Deformations, Speculative Sectors and External Programmes
+
+<!-- to write: deformations of the density and programmes with postulates of their own; each is marked
+     external and none is a case of the display. -->
+
+#### Branches Not Taken
+
+<!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
+     the model declines; each is stated with the row or the limit that removes it. -->
+
 ### The Particular Cases and Approximations
 
 <!-- the machinery every case in the corpus uses, at no group and with no model's numbers. A regime is a corner of this
@@ -1799,27 +1820,6 @@ pairs that do not commute, so that a corner is a path and the path is part of th
 one, its error bar exceeds its correction, or it reverses the sign of the effect. Each has a ledger signature and a
 repair, and the fifth column is where a reader sees all four. -->
 
-### Neighbouring Objects, Deformations and Branches Not Taken
-
-<!-- the shelf for what the model inherits, deforms or declines: objects stated here but not owned by the
-     chain, deformations of the density, and the branches the model does not take. None is a row of the
-     display. -->
-
-#### Neighbouring Objects
-
-<!-- to write: the representation theory of the carrier, the alternative forms of the equation, and the
-     objects the chain cites and does not derive. -->
-
-#### Deformations, Speculative Sectors and External Programmes
-
-<!-- to write: deformations of the density and programmes with postulates of their own; each is marked
-     external and none is a case of the display. -->
-
-#### Branches Not Taken
-
-<!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
-     the model declines; each is stated with the row or the limit that removes it. -->
-
 ## Biquaternion Universe Primordial Model
 
 <!-- **Above VR only.** Every entry is a statement at $E>M_{\mathrm{VR}}$: the group is
@@ -1839,7 +1839,7 @@ repair, and the fifth column is where a reader sees all four. -->
      category, 28 from the old PMEFT category, 10 from the old relativistic quantum category, the
      origin article, and the one on the phase's clock. -->
 
-### Origin of the Model: SU(4) at Universe Creation
+### Origin of the Model
 
 <!-- **The section states the premise and selects the group before any integrand is written.**
      One article: the model is assumed at universe creation; the internal quartet is a
@@ -2410,21 +2410,6 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      **What the band cannot supply is the temperature itself**: $\rho_{k}$ is an amplitude and not an occupation, so the
      thermal parameter enters from outside the action. -->
 
-### The Clock: How Long the Phase Lasts
-
-<!-- **The section is the one place the phase is treated as a history rather than as an expression.** One article:
-     the duration above $M_{\mathrm{VR}}$, and the fact that the theory has no clock to give it. **The corpus's own
-     position is the section's premise**: a density is an amplitude and an occupation is a number, so the temperature
-     enters from outside the action, and the algebra carries no energy, no length and no time direction. **The
-     duration is therefore constructed from three imports** — a bath, radiation domination, and the content's state
-     count — and it is a conditional rather than a prediction. **The numbers**: $g_{*}=44$ from thirty vector and
-     fourteen fermion states, $t=5.8\times10^{-18}\ \mathrm{s}$ at $M_{\mathrm{VR}}$, $31.5$ e-folds from
-     $M_{\mathrm{P}}$, $2.2\times10^{12}$ interaction times and $8.2\times10^{10}$ equilibration times. **What it
-     decides**: thermal equilibrium by eleven orders, no instanton tunnelling ($5.2\times10^{-65}$), and therefore
-     the corpus's own statement that there is no cosmological relic of the unbroken phase, now derived and not
-     assumed. **What it does not decide**: not an inflation (thirty-one e-folds against sixty, and decelerating), not
-     a history for any approximation corner, and not proof that the phase was populated. -->
-
 <a href="articles_physics/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description.html">The Duration of the Primordial Phase: A Clock the Action Does Not Supply, Thirty-One E-Folds, and Why the Duration Is Not the Description</a>
 <!-- the phase as a history, and the honest count of what that costs: the action supplies no temperature and no cosmic
      time, so the duration is assembled from a bath, radiation domination and $g_{*}=44$. The arithmetic,
@@ -2457,6 +2442,27 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      three species are three sectors. -->
 
 <a href="articles_physics/the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities.html">The Informational Sector in the Primordial Model: The Grading, the Gelfand Route, and the Three Densities</a>
+
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- the shelf for what the model inherits, deforms or declines: objects stated here but not owned by the
+     chain, deformations of the density, and the branches the model does not take. None is a row of the
+     display. -->
+
+#### Neighbouring Objects
+
+<!-- to write: the representation theory of the carrier, the alternative forms of the equation, and the
+     objects the chain cites and does not derive. -->
+
+#### Deformations, Speculative Sectors and External Programmes
+
+<!-- to write: deformations of the density and programmes with postulates of their own; each is marked
+     external and none is a case of the display. -->
+
+#### Branches Not Taken
+
+<!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
+     the model declines; each is stated with the row or the limit that removes it. -->
 
 ### The Particular Cases and Approximations
 
@@ -2553,27 +2559,6 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      **And the inversion worth the article**: below VR this is the uncontrolled corner, above VR it is the best
      bounded one, because a corner that is empty is easier to be honest about than a corner that is large. -->
 
-### Neighbouring Objects, Deformations and Branches Not Taken
-
-<!-- the shelf for what the model inherits, deforms or declines: objects stated here but not owned by the
-     chain, deformations of the density, and the branches the model does not take. None is a row of the
-     display. -->
-
-#### Neighbouring Objects
-
-<!-- to write: the representation theory of the carrier, the alternative forms of the equation, and the
-     objects the chain cites and does not derive. -->
-
-#### Deformations, Speculative Sectors and External Programmes
-
-<!-- to write: deformations of the density and programmes with postulates of their own; each is marked
-     external and none is a case of the display. -->
-
-#### Branches Not Taken
-
-<!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
-     the model declines; each is stated with the row or the limit that removes it. -->
-
 ## Biquaternion Universe Primordial Model Force-Free
 
 <!-- **Above VR only**, like the parent category it serves: every article here is a value taken inside the primordial
@@ -2601,7 +2586,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      and the scalar matrix keeps its quartic and its Yukawa, so the physics that remains is scalar–Yukawa physics
      and every statement of absence in this category is a statement about the connection. -->
 
-### Origin of the Model: The Force-Free Value
+### Origin of the Model
 
 <!-- **The section states the move before it states the integrand, because the move is the category's whole
      justification.** One article: the parent is the eleven-row display above $M_{\mathrm{VR}}$; the case is the
@@ -3089,6 +3074,31 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      no inter-sector reduced state exists here for a structural reason and not because the case deleted
      something. -->
 
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- **The section is the external shelf: objects stated here but not owned, deformations of the density, and the
+     branches the case declines.** Four neighbours. **The massive vector**, forbidden at every $g_{4}$: the mass
+     term is a global $\mathrm{SU}(4)$ singlet and not a local-gauge singlet, so the branch that would give the
+     fifteen a mass is not a deformation of this case but a different ledger. **The pair-free truncation**, which
+     deletes rows and therefore is not this case's move. **The topological mass**: the abelian Chern–Simons term
+     exists at $g_{4}=0$ as a total derivative, and it is the fifteen linkings the fluid article counts, not a mass.
+     **The Standard Model free layer**, below $M_{\mathrm{VR}}$: de-gauged, with Proca masses and the four free
+     equations, the same word one phase down and a different object. **None of the four is a case of this display**,
+     which is why they sit in this shelf and not in the twenty sections. -->
+
+<a href="articles_physics/origin-of-the-model-the-de-gauging.html">The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types</a>
+<!-- the below-VR neighbour, cited for the contrast and not as a parent: the ray on which the five couplings vanish
+     while the masses stay, the counts $49\to29$ rows and $19\to10$ parameters, the four free leaves Maxwell, Proca,
+     Dirac and Klein–Gordon, and the radius the de-gauging deletes. **The comparison is the shelf's substance**: the
+     Standard Model's free layer needs a ray and keeps its masses; this case needs a point and has no mass to keep,
+     because above VR no mass is built from a coupling. -->
+
+<a href="articles_physics/the-neighbouring-objects-of-the-case-with-no-force.html">The Neighbouring Objects of the Case With No Force: The Massive Vector, the Pair-Free Truncation and the Topological Mass</a>
+<!-- **Three refusals and one contrast.** Each refusal with the row or the limit that removes it: the mass
+     term by the local-gauge invariance and the census; the pair-free truncation by the row count; the
+     topological mass by being a total derivative; and the contrast with the Standard Model free layer, stated
+     as one paragraph and one table. -->
+
 ### The Particular Cases and Approximations
 
 <!-- **The section is the ledger of what a case deletes and what an approximation truncates, and the case sits inside
@@ -3120,31 +3130,6 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      large-coupling corner empty twice over; and the one error bar the case owes, which is none, since a value
      leaves no remainder. -->
 
-### Neighbouring Objects, Deformations and Branches Not Taken
-
-<!-- **The section is the external shelf: objects stated here but not owned, deformations of the density, and the
-     branches the case declines.** Four neighbours. **The massive vector**, forbidden at every $g_{4}$: the mass
-     term is a global $\mathrm{SU}(4)$ singlet and not a local-gauge singlet, so the branch that would give the
-     fifteen a mass is not a deformation of this case but a different ledger. **The pair-free truncation**, which
-     deletes rows and therefore is not this case's move. **The topological mass**: the abelian Chern–Simons term
-     exists at $g_{4}=0$ as a total derivative, and it is the fifteen linkings the fluid article counts, not a mass.
-     **The Standard Model free layer**, below $M_{\mathrm{VR}}$: de-gauged, with Proca masses and the four free
-     equations, the same word one phase down and a different object. **None of the four is a case of this display**,
-     which is why they sit in this shelf and not in the twenty sections. -->
-
-<a href="articles_physics/origin-of-the-model-the-de-gauging.html">The De-Gauging of the Standard Model Display: The Ray, the Counts, and the Four Free Types</a>
-<!-- the below-VR neighbour, cited for the contrast and not as a parent: the ray on which the five couplings vanish
-     while the masses stay, the counts $49\to29$ rows and $19\to10$ parameters, the four free leaves Maxwell, Proca,
-     Dirac and Klein–Gordon, and the radius the de-gauging deletes. **The comparison is the shelf's substance**: the
-     Standard Model's free layer needs a ray and keeps its masses; this case needs a point and has no mass to keep,
-     because above VR no mass is built from a coupling. -->
-
-<a href="articles_physics/the-neighbouring-objects-of-the-case-with-no-force.html">The Neighbouring Objects of the Case With No Force: The Massive Vector, the Pair-Free Truncation and the Topological Mass</a>
-<!-- **Three refusals and one contrast.** Each refusal with the row or the limit that removes it: the mass
-     term by the local-gauge invariance and the census; the pair-free truncation by the row count; the
-     topological mass by being a total derivative; and the contrast with the Standard Model free layer, stated
-     as one paragraph and one table. -->
-
 ## Biquaternion Universe Primordial Model Traceless-Yukawa
 
 <!-- **Above VR only**, like the parent category it serves: every article here is a reading of the primordial action
@@ -3175,7 +3160,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      sections and twenty articles**, every one of them the case's own — each with a simplified twin. The
      parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
 
-### Origin of the Model: The Traceless-Yukawa Value
+### Origin of the Model
 
 <!-- **The section states the deletion before it states the integrand, because the deletion is the category's whole
      justification.** One article: the parent is the eleven-row display above $M_{\mathrm{VR}}$; the case is
@@ -3220,7 +3205,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      inert. The section owns one sentence: no field and no admission changes, and the case is a shorter written
      list and not a shorter census. -->
 
-### The Density and the Action from the Traceless Yukawa
+### The Density and the Action from the Force
 
 <!-- **The section turns the ten rows into one object, and the object is the parent's with one term missing.** One
      article: the gauge sector keeps its commutator and both covariant derivatives because $g_{4}\neq0$; the scalar
@@ -3255,7 +3240,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      variation**: it states the three equations, the leading term $\mathbb M=y\Xi_{0}$, and the one structural
      consequence — $\operatorname{tr}\mathbb M=0$, so the four fermion lines sum to zero mass at every trace. -->
 
-### The Solutions: The Traceless Yukawa and the Number
+### The Solutions
 
 <a href="articles_physics/the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter.html">The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter</a>
 <!-- **The category's central article, and the one that carries the number.** $\mathbb M=y\Xi_{0}=yvD$;
@@ -3364,14 +3349,6 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      that the fermion bilinear couples to fifteen scalar directions, so the trace direction is not part of the
      fermionic algebra the sector grades. -->
 
-### The Particular Cases and Approximations
-
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-traceless-yukawa-case.html">The Particular Cases and Approximations of the Traceless-Yukawa Case</a>
-<!-- **A carry**: the Yukawa branch has three leaves — no-Yukawa $9$ rows, $6$ types, $7$ constants, $3$
-     blocks; traceless $10$, $7$, $8$, $4$; trace-Yukawa $10$, $7$, $8$, $4$ — and the tie is not a leaf
-     but a coefficient relation. The composition with the coupling branch gives the corner $g_{4}=0$, $y'=0$:
-     ten rows, two types, seven constants. The approximations are the tie at $\tau=0$ and the force-free corner. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <a href="articles_physics/the-neighbouring-objects-of-the-traceless-yukawa-case.html">The Neighbouring Objects of the Traceless-Yukawa Case</a>
@@ -3379,6 +3356,14 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      below-$\mathrm{VR}$ Yukawa sector as neighbours; the deformations that would restore the trace
      contraction; and the branch not taken, the one-matrix model $y\bar\xi\Xi\xi$. None is a row of this
      display. -->
+
+### The Particular Cases and Approximations
+
+<a href="articles_physics/the-particular-cases-and-approximations-of-the-traceless-yukawa-case.html">The Particular Cases and Approximations of the Traceless-Yukawa Case</a>
+<!-- **A carry**: the Yukawa branch has three leaves — no-Yukawa $9$ rows, $6$ types, $7$ constants, $3$
+     blocks; traceless $10$, $7$, $8$, $4$; trace-Yukawa $10$, $7$, $8$, $4$ — and the tie is not a leaf
+     but a coefficient relation. The composition with the coupling branch gives the corner $g_{4}=0$, $y'=0$:
+     ten rows, two types, seven constants. The approximations are the tie at $\tau=0$ and the force-free corner. -->
 
 ## Biquaternion Universe Primordial Model Massless-Traceless
 
@@ -3404,7 +3389,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      case's own, each with a simplified twin. The parent's articles are cited inside the articles and not in
      this menu, which lists this category only. -->
 
-### Origin of the Model: The Massless-Traceless Value
+### Origin of the Model
 
 <!-- the category's first article, and it prints the conventions. The category is the particular case
      $\mu_{\Xi}=0$ of the primordial display, a deletion of one constant and not a limit. **The four counts**,
@@ -3415,7 +3400,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <!-- the deletion, the four counts, the ledger $15\to14=9+5$, the fifteen zero modes, and the conventions of the
      category. -->
 
-### The Fields and Admissible Terms of the Massless-Traceless Case
+### Fields, Representations and Admissible Terms
 
 <!-- a **carry**: the field list is the parent's to the letter and the ladder is unchanged, so nothing was
      removed from the *fields*. What was removed is a coupling, and the article says so before it says anything
@@ -3424,7 +3409,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-fields-and-admissible-terms-of-the-massless-traceless-case.html">The Fields and Admissible Terms of the Massless-Traceless Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display</a>
 <!-- the roster unchanged, the ten rows with a gap at four, the $15+1$ split, and the two quartics that survive. -->
 
-### The Density and the Action of the Massless-Traceless Case
+### The Density and the Action from the Force
 
 <!-- a **carry**: the action is printed once, at $\mu_{\Xi}=0$, with the row gap visible. The quartic is written
      as $\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$ on $\operatorname{tr}\hat U^{2}=1$, the trace's
@@ -3433,7 +3418,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-density-and-the-action-of-the-massless-traceless-case.html">The Density and the Action of the Massless-Traceless Case: The Ten-Row Display at $\mu_{\Xi}=0$ and the Trace Spectator</a>
 <!-- the ten-row action, the quartic on the traceless hyperplane, and the trace as a spectator with a mass. -->
 
-### The Field Equation of the Massless-Traceless Case
+### The Field Equation
 
 <!-- a **carry**: the connection's equation is the parent's, the fermion's is the parent's, and the scalar's
      loses its linear term in fifteen directions while keeping $4\mu_{s}$ in the trace's. **The zero modes** are
@@ -3443,7 +3428,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-field-equation-of-the-massless-traceless-case.html">The Field Equation of the Massless-Traceless Case: A Massless Traceless Block and a Massive Trace</a>
 <!-- the parent's three equations, the fifteen zero modes, and the trace at $4\mu_{s}$. -->
 
-### The Solutions of the Massless-Traceless Case
+### The Solutions
 
 <!-- a **carry**, and the category's first statement of its own problem: the tree potential has a manifold of
      minima and a manifold of stationary degenerate directions. **The flat manifolds** sit on the two edges of
@@ -3454,7 +3439,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-solutions-of-the-massless-traceless-case.html">The Solutions of the Massless-Traceless Case: Fifteen Zero Modes, One $4\mu_{s}$ Mode and the Flat Directions</a>
 <!-- the tree spectrum, the flat manifolds, and the word Goldstone refused. -->
 
-### The Applications of the Massless-Traceless Case
+### The Applications
 
 <!-- a **connector**: the gauge and Yukawa applications are the parent's, and the scalar's are the ones whose
      mass insertion is absent, so every scalar production cross section is a loop's. The article lists what
@@ -3463,7 +3448,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-applications-of-the-massless-traceless-case.html">The Applications of the Massless-Traceless Case: The Gauge and Yukawa Processes and a Scalar Sector With No Tree-Level Mass</a>
 <!-- the parent's processes, and the scalar mass insertions that move to one loop. -->
 
-### The Force on a Trajectory in the Massless-Traceless Case
+### The Force on a Trajectory from the Guidance Equation
 
 <!-- a **connector**: the guidance equation's Wong terms are the parent's and contain no scalar mass. What the
      case changes is the force's *scale*: the only gradient in the scalar sector is the trace's, so a trajectory
@@ -3472,7 +3457,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-force-on-a-trajectory-in-the-massless-traceless-case.html">The Force on a Trajectory in the Massless-Traceless Case: The Parent's Wong Terms and a Massless Traceless Block</a>
 <!-- both Wong terms survive, and the trace's $4\mu_{s}$ supplies the one gradient. -->
 
-### The Promotion of the Massless-Traceless Case
+### The Promotion
 
 <!-- a **connector**: the Fock space is built from the same oscillators, the fifteen's frequencies vanish, and
      the vacuum is degenerate in fifteen directions. The infrared problem is the promotion's price and is handed
@@ -3481,7 +3466,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-promotion-of-the-massless-traceless-case.html">The Promotion of the Massless-Traceless Case: Fifteen Massless Scalars and the Fock Space</a>
 <!-- the parent's ghosts, the massless fifteen, and the infrared problem the promotion inherits. -->
 
-### The Chain of the Massless-Traceless Case
+### The Chain
 
 <!-- a **carry**: the links are the parent's and the Gaussian is a Gaussian with zero modes, so its determinant
      is not defined without a regulator. The article states the divergence and makes the one-loop potential the
@@ -3490,7 +3475,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-chain-of-the-massless-traceless-case.html">The Chain of the Massless-Traceless Case: A Gaussian With Zero Modes and the Determinant That Needs the Loop</a>
 <!-- the zero-mode determinant, its divergence, and the one-loop potential as the first nontrivial term. -->
 
-### The Diagram and the Cross Section of the Massless-Traceless Case
+### The Diagram and the Cross Section
 
 <!-- a **connector**: the vertices are the parent's and the scalar's propagators are $1/k^{2}$, so a scalar leg
      is an infrared line. The cross sections are the parent's with the massless substitution, and the infrared's
@@ -3499,7 +3484,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-diagram-and-the-cross-section-of-the-massless-traceless-case.html">The Diagram and the Cross Section of the Massless-Traceless Case: Massless Scalar Propagators and the Infrared</a>
 <!-- the parent's vertices, massless scalar propagators, and the infrared that the diagram's legs bring. -->
 
-### The Regulator and the Subtraction of the Massless-Traceless Case
+### The Regulator and the Subtraction
 
 <!-- a **carry**: the counterterm list is the parent's minus the mass counterterm, and the missing entry is the
      case's whole difference. **The infrared regulator** is the one addition; the trace's decoupling at large
@@ -3508,7 +3493,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-regulator-and-the-subtraction-of-the-massless-traceless-case.html">The Regulator and the Subtraction of the Massless-Traceless Case: The Missing Mass Counterterm and the Infrared Regulator</a>
 <!-- the absent $\delta\mu_{\Xi}$ counterterm, the infrared regulator, and the trace's decoupling. -->
 
-### The One-Loop Coefficient of the Massless-Traceless Case
+### The One-Loop Coefficient
 
 <!-- a **carry**, and the article that keeps three computations apart: $A(\hat U)$ itself, the
      identity-background number $0.0570\lambda_{1}^{2}$ which is a ceiling, and the spectrum at the minimum
@@ -3518,7 +3503,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-one-loop-coefficient-of-the-massless-traceless-case.html">The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With</a>
 <!-- the coefficient as three sectors, its values at $D$ and $E$, and the identity-background ceiling. -->
 
-### What the Coefficient Is For in the Massless-Traceless Case
+### What the Coefficient Is For
 
 <!-- a **connector**: the coefficient is the denominator of the exponent that turns a ratio of couplings into a
      scale. The classical scalar sector is scale invariant, so the loop is the only source of a scale, and the
@@ -3527,7 +3512,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/what-the-coefficient-is-for-in-the-massless-traceless-case.html">What the Coefficient Is For in the Massless-Traceless Case: Dimensional Transmutation and the Only Scale in the Phase</a>
 <!-- the transmutation formula, the depth $-\tfrac12A\phi_{*}^{4}$, and the running's other face. -->
 
-### The Effective Theory of the Massless-Traceless Case
+### The Effective Theory
 
 <!-- a **carry**, and the category's centre: the one-loop potential, the rule, the comparison of the two orbits,
      and the statement that decides the central question — the orbit is selected, the point on the orbit is a
@@ -3536,7 +3521,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case: What Chooses the Condensate Direction</a>
 <!-- the four determinants, the rule that maximises $A e^{-2(f+B)/A}$, the two orbits, and orbit versus point. -->
 
-### The Gauge Identity, the Anomaly and the Axioms of the Massless-Traceless Case
+### The Gauge Identity, the Anomaly and the Axioms
 
 <!-- a **connector** with one sharpening: the gauge identity and the gauge anomaly are the parent's unchanged,
      because neither refers to a scalar mass; the scale anomaly is cleaner here than anywhere in the corpus,
@@ -3545,7 +3530,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-traceless-case.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Traceless Case: A Classical Trace That Vanishes</a>
 <!-- the inherited BRST complex, the inherited anomaly, and the vanishing classical trace. -->
 
-### The Fluid Equations of the Massless-Traceless Case
+### From the Element to the Fluid Equations
 
 <!-- a **connector**: the chart, the vorticities and the continuity identity are the parent's; the densities'
      equations lose one term, and its absence makes the fifteen pressure-only with an amplitude-dependent
@@ -3554,7 +3539,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-fluid-equations-of-the-massless-traceless-case.html">The Fluid Equations of the Massless-Traceless Case: Four Densities Without a Mass Term</a>
 <!-- the chart unchanged, the linear term gone, and the trace's gap. -->
 
-### The Thermodynamics of the Massless-Traceless Case
+### From the Fluid Equations to the Thermodynamic Equations
 
 <!-- a **connector**: the species list is unchanged and the roles of massive and massless are exchanged — the
      fifteen stay in the bath at every temperature, the trace leaves it below its gap, and the two are coupled
@@ -3563,7 +3548,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-thermodynamics-of-the-massless-traceless-case.html">The Thermodynamics of the Massless-Traceless Case: A Radiation-Like Fifteen and a Boltzmann-Suppressed Trace</a>
 <!-- the count $60$ and $59$, the two baths, and the loop-generated vacuum energy. -->
 
-### The Informational Sector in the Massless-Traceless Case
+### The Informational Sector: Composition, Entanglement and Entropy
 
 <!-- a **connector**: no generator and no invariant moved, so the three constructions are the parent's; what
      moved is the value of the densities on low-energy states, because fifteen directions cost nothing. -->
@@ -3571,16 +3556,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-informational-sector-in-the-massless-traceless-case.html">The Informational Sector in the Massless-Traceless Case: The Same Grading and a Degenerate Ground State</a>
 <!-- the grading and the Gelfand space unchanged, and the state's support grown. -->
 
-### The Particular Cases and Approximations of the Massless-Traceless Case
-
-<!-- a **carry**: five scalar leaves, four corners, six approximations and six bars. The rule is the one the
-     category repeats — the deletion is exact, the approximations are the computation's, and the two are never
-     quoted as one number. -->
-
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-massless-traceless-case.html">The Particular Cases and Approximations of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule</a>
-<!-- the lattice, the incomparability of the two single deletions, and each approximation's own bar. -->
-
-### The Neighbouring Objects of the Massless-Traceless Case
+### Neighbouring Objects, Deformations and Branches Not Taken
 
 <!-- a **carry**: the boundary article. Each neighbour is separated by one row, one scale, one field or one
      mechanism, and the distinction that organises the list is flat by tuning against flat by symmetry — only
@@ -3588,6 +3564,15 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <a href="articles_physics/the-neighbouring-objects-of-the-massless-traceless-case.html">The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not</a>
 <!-- seven corpus neighbours, three literature neighbours, and the tuned-versus-protected distinction. -->
+
+### The Particular Cases and Approximations
+
+<!-- a **carry**: five scalar leaves, four corners, six approximations and six bars. The rule is the one the
+     category repeats — the deletion is exact, the approximations are the computation's, and the two are never
+     quoted as one number. -->
+
+<a href="articles_physics/the-particular-cases-and-approximations-of-the-massless-traceless-case.html">The Particular Cases and Approximations of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule</a>
+<!-- the lattice, the incomparability of the two single deletions, and each approximation's own bar. -->
 
 ## Biquaternion Universe Primordial Model Massless-Scalar
 
@@ -3606,105 +3591,105 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      section 14's. **The count is twenty articles**, every one the case's own, each with a simplified twin. The
      parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
 
-### Origin of the Model: The Massless-Scalar Value
+### Origin of the Model
 
 <a href="articles_physics/origin-of-the-model-the-massless-scalar-value.html">Origin of the Model: The Massless-Scalar Value</a>
 <!-- the two deletions, the four counts, the ledger $15\to13=8+5$, the sixteen zero modes, the dilatation, and the conventions of the category. -->
 
-### The Fields and Admissible Terms of the Massless-Scalar Case
+### Fields, Representations and Admissible Terms
 
-<a href="articles_physics/the-fields-and-admissible-terms-of-the-massless-scalar-case.html">The Fields and Admissible Terms of the Massless-Scalar Case</a>
+<a href="articles_physics/the-fields-and-admissible-terms-of-the-massless-scalar-case.html">The Fields and Admissible Terms of the Massless-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Nine-Row Display</a>
 <!-- the roster and the census unchanged, the nine rows with gaps at four and five, and both blocks massless. -->
 
-### The Density and the Action of the Massless-Scalar Case
+### The Density and the Action from the Force
 
-<a href="articles_physics/the-density-and-the-action-of-the-massless-scalar-case.html">The Density and the Action of the Massless-Scalar Case</a>
+<a href="articles_physics/the-density-and-the-action-of-the-massless-scalar-case.html">The Density and the Action of the Massless-Scalar Case: The Nine-Row Display at $\mu_{\Xi}=\mu_{s}=0$</a>
 <!-- the nine-row action, the quartic on the full sixteen, the four reference values and the dilatation. -->
 
-### The Field Equation of the Massless-Scalar Case
+### The Field Equation
 
-<a href="articles_physics/the-field-equation-of-the-massless-scalar-case.html">The Field Equation of the Massless-Scalar Case</a>
+<a href="articles_physics/the-field-equation-of-the-massless-scalar-case.html">The Field Equation of the Massless-Scalar Case: Sixteen Zero Modes and a Quartic Only</a>
 <!-- the parent's three equations, the sixteen zero modes, and no mass term. -->
 
-### The Solutions of the Massless-Scalar Case
+### The Solutions
 
-<a href="articles_physics/the-solutions-of-the-massless-scalar-case.html">The Solutions of the Massless-Scalar Case</a>
+<a href="articles_physics/the-solutions-of-the-massless-scalar-case.html">The Solutions of the Massless-Scalar Case: Sixteen Zero Modes and the Flat Directions</a>
 <!-- the tree spectrum, the flat directions, and the word Goldstone refused. -->
 
-### The Applications of the Massless-Scalar Case
+### The Applications
 
-<a href="articles_physics/the-applications-of-the-massless-scalar-case.html">The Applications of the Massless-Scalar Case</a>
+<a href="articles_physics/the-applications-of-the-massless-scalar-case.html">The Applications of the Massless-Scalar Case: The Parent's Processes and a Scalar Sector With No Mass Anywhere</a>
 <!-- the parent's processes, and the scalar mass insertions that move to one loop. -->
 
-### The Force on a Trajectory in the Massless-Scalar Case
+### The Force on a Trajectory from the Guidance Equation
 
-<a href="articles_physics/the-force-on-a-trajectory-in-the-massless-scalar-case.html">The Force on a Trajectory in the Massless-Scalar Case</a>
+<a href="articles_physics/the-force-on-a-trajectory-in-the-massless-scalar-case.html">The Force on a Trajectory in the Massless-Scalar Case: Both Wong Terms and a Scale-Free Scalar Force</a>
 <!-- both Wong terms survive, and the quartic's force acts on all sixteen directions. -->
 
-### The Promotion of the Massless-Scalar Case
+### The Promotion
 
-<a href="articles_physics/the-promotion-of-the-massless-scalar-case.html">The Promotion of the Massless-Scalar Case</a>
+<a href="articles_physics/the-promotion-of-the-massless-scalar-case.html">The Promotion of the Massless-Scalar Case: Sixteen Massless Scalars, Sixteen Zero Modes and the Fock Space That Is Not Yet Physical</a>
 <!-- the parent's ghosts, the massless sixteen, and the infrared problem the promotion inherits. -->
 
-### The Chain of the Massless-Scalar Case
+### The Chain
 
-<a href="articles_physics/the-chain-of-the-massless-scalar-case.html">The Chain of the Massless-Scalar Case</a>
+<a href="articles_physics/the-chain-of-the-massless-scalar-case.html">The Chain of the Massless-Scalar Case: A Gaussian With Sixteen Zero Modes and the Determinant That Needs the Loop</a>
 <!-- the zero-mode determinant, its divergence, and the one-loop potential as the first nontrivial term. -->
 
-### The Diagram and the Cross Section of the Massless-Scalar Case
+### The Diagram and the Cross Section
 
-<a href="articles_physics/the-diagram-and-the-cross-section-of-the-massless-scalar-case.html">The Diagram and the Cross Section of the Massless-Scalar Case</a>
+<a href="articles_physics/the-diagram-and-the-cross-section-of-the-massless-scalar-case.html">The Diagram and the Cross Section of the Massless-Scalar Case: Sixteen Massless Propagators and a Sixteen-Channel Infrared</a>
 <!-- the parent's vertices, massless scalar propagators, and the sixteen-channel infrared. -->
 
-### The Regulator and the Subtraction of the Massless-Scalar Case
+### The Regulator and the Subtraction
 
-<a href="articles_physics/the-regulator-and-the-subtraction-of-the-massless-scalar-case.html">The Regulator and the Subtraction of the Massless-Scalar Case</a>
+<a href="articles_physics/the-regulator-and-the-subtraction-of-the-massless-scalar-case.html">The Regulator and the Subtraction of the Massless-Scalar Case: No Mass Counterterm and the Infrared Regulator</a>
 <!-- the absent mass counterterm, the infrared regulator, and the quartic counterterms. -->
 
-### The One-Loop Coefficient of the Massless-Scalar Case
+### The One-Loop Coefficient
 
-<a href="articles_physics/the-one-loop-coefficient-of-the-massless-scalar-case.html">The One-Loop Coefficient of the Massless-Scalar Case</a>
+<a href="articles_physics/the-one-loop-coefficient-of-the-massless-scalar-case.html">The One-Loop Coefficient of the Massless-Scalar Case: The Gauge Coefficient Inherited and the Sixteen-Component Coefficient</a>
 <!-- $b_{0}=34/3$, the quartic running, the sixteen-component coefficient, and no mass at the origin. -->
 
-### What the Coefficient Is For in the Massless-Scalar Case
+### What the Coefficient Is For
 
-<a href="articles_physics/what-the-coefficient-is-for-in-the-massless-scalar-case.html">What the Coefficient Is For in the Massless-Scalar Case</a>
+<a href="articles_physics/what-the-coefficient-is-for-in-the-massless-scalar-case.html">What the Coefficient Is For in the Massless-Scalar Case: Dimensional Transmutation Without an Input Scale</a>
 <!-- the transmutation formula, the generated scale, and why the coefficient is not a mass. -->
 
-### The Effective Theory of the Massless-Scalar Case
+### The Effective Theory
 
-<a href="articles_physics/the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case</a>
+<a href="articles_physics/the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case: The One-Loop Potential, the Direction and the Condensate's Sole Scale</a>
 <!-- the one-loop potential on the full sixteen, the selection rule, the candidate directions, the spectrum and the dilaton. -->
 
-### The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case
+### The Gauge Identity, the Anomaly and the Axioms
 
-<a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case</a>
+<a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case: The Scale Anomaly and the Dilaton</a>
 <!-- the inherited BRST complex and anomaly, and the scale anomaly that generates the mass scale. -->
 
-### The Fluid Equations of the Massless-Scalar Case
+### From the Element to the Fluid Equations
 
-<a href="articles_physics/the-fluid-equations-of-the-massless-scalar-case.html">The Fluid Equations of the Massless-Scalar Case</a>
+<a href="articles_physics/the-fluid-equations-of-the-massless-scalar-case.html">The Fluid Equations of the Massless-Scalar Case: Sixteen Massless Directions and the Dilaton</a>
 <!-- the chart unchanged, the massless sixteen, and the dilaton. -->
 
-### The Thermodynamics of the Massless-Scalar Case
+### From the Fluid Equations to the Thermodynamic Equations
 
-<a href="articles_physics/the-thermodynamics-of-the-massless-scalar-case.html">The Thermodynamics of the Massless-Scalar Case</a>
+<a href="articles_physics/the-thermodynamics-of-the-massless-scalar-case.html">The Thermodynamics of the Massless-Scalar Case: A Radiation-Like Sixteen and No Trace Bath</a>
 <!-- the count $64$, the radiation-like sixteen, and the condensate's crossing. -->
 
-### The Informational Sector in the Massless-Scalar Case
+### The Informational Sector: Composition, Entanglement and Entropy
 
-<a href="articles_physics/the-informational-sector-in-the-massless-scalar-case.html">The Informational Sector in the Massless-Scalar Case</a>
+<a href="articles_physics/the-informational-sector-in-the-massless-scalar-case.html">The Informational Sector in the Massless-Scalar Case: The Same Grading and a Fully Degenerate Ground State</a>
 <!-- the grading unchanged, and a fully degenerate ground state. -->
 
-### The Particular Cases and Approximations of the Massless-Scalar Case
+### Neighbouring Objects, Deformations and Branches Not Taken
 
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-massless-scalar-case.html">The Particular Cases and Approximations of the Massless-Scalar Case</a>
-<!-- the five scalar leaves, the corner compositions, and each approximation's own bar. -->
-
-### The Neighbouring Objects of the Massless-Scalar Case
-
-<a href="articles_physics/the-neighbouring-objects-of-the-massless-scalar-case.html">The Neighbouring Objects of the Massless-Scalar Case</a>
+<a href="articles_physics/the-neighbouring-objects-of-the-massless-scalar-case.html">The Neighbouring Objects of the Massless-Scalar Case: The Massless-Traceless Leaf, the No-Potential Leaf and the Broken Vacuum</a>
 <!-- the eleven neighbours, and the tuned-versus-protected distinction. -->
+
+### The Particular Cases and Approximations
+
+<a href="articles_physics/the-particular-cases-and-approximations-of-the-massless-scalar-case.html">The Particular Cases and Approximations of the Massless-Scalar Case: The Scalar Branch, the Corners and the Scale-Invariant Points</a>
+<!-- the five scalar leaves, the corner compositions, and each approximation's own bar. -->
 
 ## Biquaternion Universe Primordial Model Degenerate-Scalar
 
@@ -3729,105 +3714,105 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      **value and not a limit**: $\mu_{s}=0$ is exact, so no number in the category carries a $\mu_{s}$ error bar. The
      parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
 
-### Origin of the Model: The Degenerate-Scalar Value
+### Origin of the Model
 
 <a href="articles_physics/origin-of-the-model-the-degenerate-scalar-value.html">Origin of the Model: The Degenerate-Scalar Value</a>
 <!-- the one deletion, the four counts, the sixteen at $\mu_{\Xi}$, the accidental $\mathrm{O}(16)$, the value-not-limit rule and the conventions of the category. -->
 
-### The Fields and Admissible Terms of the Degenerate-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display
+### Fields, Representations and Admissible Terms
 
 <a href="articles_physics/the-fields-and-admissible-terms-of-the-degenerate-scalar-case.html">The Fields and Admissible Terms of the Degenerate-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display</a>
 <!-- the roster and the census unchanged, the ten rows with a gap at five, the scalar block $1+4$, and the term inventory of the case. -->
 
-### The Density and the Action of the Degenerate-Scalar Case: The Ten-Row Display at $\mu_{s}=0$ and the Accidental $\mathrm{O}(16)$
+### The Density and the Action from the Force
 
 <a href="articles_physics/the-density-and-the-action-of-the-degenerate-scalar-case.html">The Density and the Action of the Degenerate-Scalar Case: The Ten-Row Display at $\mu_{s}=0$ and the Accidental $\mathrm{O}(16)$</a>
 <!-- the ten-row action, $\operatorname{tr}\Xi^{2}$ and the sixteen rotations, the two invariants, and the absence of a $(\operatorname{tr}\Xi)^{2}$ term. -->
 
-### The Field Equation of the Degenerate-Scalar Case: Sixteen Degenerate Modes and a Trace Without a Trace Mass
+### The Field Equation
 
 <a href="articles_physics/the-field-equation-of-the-degenerate-scalar-case.html">The Field Equation of the Degenerate-Scalar Case: Sixteen Degenerate Modes and a Trace Without a Trace Mass</a>
 <!-- the parent's three equations, the scalar's one quadratic coefficient, and the trace's equation without a trace mass. -->
 
-### The Solutions of the Degenerate-Scalar Case: Sixteen Modes at $\mu_{\Xi}$ and the Deformation Toward $\mathbf{15}\oplus\mathbf{1}$
+### The Solutions
 
 <a href="articles_physics/the-solutions-of-the-degenerate-scalar-case.html">The Solutions of the Degenerate-Scalar Case: Sixteen Modes at $\mu_{\Xi}$ and the Deformation Toward $\mathbf{15}\oplus\mathbf{1}$</a>
 <!-- the tree spectrum, the single sphere, the deformation parameter $\mu_{s}/\mu_{\Xi}$, the cone and the tuning that reaches the massless-scalar leaf. -->
 
-### The Applications of the Degenerate-Scalar Case: The Parent's Gauge and Yukawa Processes and a Scalar Sector With One Mass
+### The Applications
 
 <a href="articles_physics/the-applications-of-the-degenerate-scalar-case.html">The Applications of the Degenerate-Scalar Case: The Parent's Gauge and Yukawa Processes and a Scalar Sector With One Mass</a>
 <!-- the seven vertex types unchanged, one mass on every scalar line, and the trace-as-distinct-particle processes absent by structure. -->
 
-### The Force on a Trajectory in the Degenerate-Scalar Case: The Parent's Wong Terms and Sixteen Equal Masses
+### The Force on a Trajectory from the Guidance Equation
 
 <a href="articles_physics/the-force-on-a-trajectory-in-the-degenerate-scalar-case.html">The Force on a Trajectory in the Degenerate-Scalar Case: The Parent's Wong Terms and Sixteen Equal Masses</a>
 <!-- the differentiated guidance equation, the two Wong terms surviving, and one quadratic coefficient on sixteen components. -->
 
-### The Promotion of the Degenerate-Scalar Case: Sixteen Massive Scalars and the Fock Space
+### The Promotion
 
 <a href="articles_physics/the-promotion-of-the-degenerate-scalar-case.html">The Promotion of the Degenerate-Scalar Case: Sixteen Massive Scalars and the Fock Space</a>
 <!-- the parent's ghosts and BRST, sixteen species at one mass, one propagator and a unique vacuum, and no infrared problem. -->
 
-### The Chain of the Degenerate-Scalar Case: A Gaussian Without Zero Modes and a Determinant That Splits at One Loop
+### The Chain
 
 <a href="articles_physics/the-chain-of-the-degenerate-scalar-case.html">The Chain of the Degenerate-Scalar Case: A Gaussian Without Zero Modes and a Determinant That Splits at One Loop</a>
 <!-- the generating functional, the sixteenth power of one scalar Gaussian, the factorisation of scalar loops, and the one-loop potential at a background. -->
 
-### The Diagram and the Cross Section of the Degenerate-Scalar Case: Equal Scalar Propagators and the $\mathrm{O}(16)$ Limit
+### The Diagram and the Cross Section
 
 <a href="articles_physics/the-diagram-and-the-cross-section-of-the-degenerate-scalar-case.html">The Diagram and the Cross Section of the Degenerate-Scalar Case: Equal Scalar Propagators and the $\mathrm{O}(16)$ Limit</a>
 <!-- the parent's rules with one mass, no massless scalar and no trace particle, the species traces $15$ and $1$, and LSZ at the matrix rung. -->
 
-### The Regulator and the Subtraction of the Degenerate-Scalar Case: The Trace Counterterm That Is Absent by Hand
+### The Regulator and the Subtraction
 
 <a href="articles_physics/the-regulator-and-the-subtraction-of-the-degenerate-scalar-case.html">The Regulator and the Subtraction of the Degenerate-Scalar Case: The Trace Counterterm That Is Absent by Hand</a>
 <!-- dimensional regularisation at $M_{\mathrm{VR}}$, no infrared regulator, $\delta\mu_{s}$ absent by hand and not by symmetry, and the three sources that write it back. -->
 
-### The One-Loop Coefficient of the Degenerate-Scalar Case: The Parent's $b_{0}$ and the Two Mass Anomalous Dimensions
+### The One-Loop Coefficient
 
 <a href="articles_physics/the-one-loop-coefficient-of-the-degenerate-scalar-case.html">The One-Loop Coefficient of the Degenerate-Scalar Case: The Parent's $b_{0}$ and the Two Mass Anomalous Dimensions</a>
 <!-- $b_{0}=34/3$ with its arithmetic, the inherited quartic $\beta$ functions, the mixing of the two mass coefficients and the inhomogeneous flow of $\mu_{s}/\mu_{\Xi}$. -->
 
-### What the Coefficient Is For in the Degenerate-Scalar Case: The Scale $\mu_{\Xi}$ and the Deformation It Measures
+### What the Coefficient Is For
 
 <a href="articles_physics/what-the-coefficient-is-for-in-the-degenerate-scalar-case.html">What the Coefficient Is For in the Degenerate-Scalar Case: The Scale $\mu_{\Xi}$ and the Deformation It Measures</a>
 <!-- the inherited gauge coefficient distinguishes nothing, no dimensional transmutation, and the ratio read at $\mu_{\Xi}$ as an instrument. -->
 
-### The Effective Theory of the Degenerate-Scalar Case: The One-Loop Lifting of the Sixteen and the Trace Mass It Generates
+### The Effective Theory
 
 <a href="articles_physics/the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case: The One-Loop Lifting of the Sixteen and the Trace Mass It Generates</a>
 <!-- the quartic tadpole, $V_{abcc}=(16\lambda_{1}+36\lambda_{2}+4\lambda_{3})\delta_{ab}+(8\lambda_{1}+80\lambda_{3}+96\lambda_{4})P_{ab}$, the split, the generated trace mass, the gauge piece and the tuning surface. -->
 
-### The Gauge Identity, the Anomaly and the Axioms of the Degenerate-Scalar Case: An Accidental $\mathrm{O}(16)$ That Is Not Gauged
+### The Gauge Identity, the Anomaly and the Axioms
 
 <a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-degenerate-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the Degenerate-Scalar Case: An Accidental $\mathrm{O}(16)$ That Is Not Gauged</a>
 <!-- the parent's Slavnov--Taylor identities and anomaly, the accidental symmetry of one term and of the measure, and the axioms with a mass gap. -->
 
-### The Fluid Equations of the Degenerate-Scalar Case: Sixteen Equal Masses and One Equation of State
+### From the Element to the Fluid Equations
 
 <a href="articles_physics/the-fluid-equations-of-the-degenerate-scalar-case.html">The Fluid Equations of the Degenerate-Scalar Case: Sixteen Equal Masses and One Equation of State</a>
 <!-- the parent's chart, one species and one equation of state, and the Boltzmann-suppressed trace that becomes an equal member. -->
 
-### The Thermodynamics of the Degenerate-Scalar Case: A Single Scalar Mass and No Trace Bath
+### From the Fluid Equations to the Thermodynamic Equations
 
 <a href="articles_physics/the-thermodynamics-of-the-degenerate-scalar-case.html">The Thermodynamics of the Degenerate-Scalar Case: A Single Scalar Mass and No Trace Bath</a>
 <!-- $g_{*}=60$ inherited, a single step at $\mu_{\Xi}$ instead of the parent's shoulder, and no phase transition claimed. -->
 
-### The Informational Sector in the Degenerate-Scalar Case: The Sixteen-Fold Degenerate Ground State
+### The Informational Sector: Composition, Entanglement and Entropy
 
 <a href="articles_physics/the-informational-sector-in-the-degenerate-scalar-case.html">The Informational Sector in the Degenerate-Scalar Case: The Sixteen-Fold Degenerate Ground State</a>
 <!-- the grading unchanged, no preferred basis from the mass spectrum, and the $\mathbf{15}\oplus\mathbf{1}$ basis supplied by the loop. -->
 
-### The Particular Cases and Approximations of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule
-
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-degenerate-scalar-case.html">The Particular Cases and Approximations of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule</a>
-<!-- the five leaves, the corners, the parent's approximations with their bars, and the value-not-limit rule. -->
-
-### The Neighbouring Objects of the Degenerate-Scalar Case: The Full Model, the Two Massless Leaves and the Deformation
+### Neighbouring Objects, Deformations and Branches Not Taken
 
 <a href="articles_physics/the-neighbouring-objects-of-the-degenerate-scalar-case.html">The Neighbouring Objects of the Degenerate-Scalar Case: The Full Model, the Two Massless Leaves and the Deformation</a>
 <!-- the neighbours with their separating numbers, the refusals, the deformation parameter and the open pole-mass question. -->
+
+### The Particular Cases and Approximations
+
+<a href="articles_physics/the-particular-cases-and-approximations-of-the-degenerate-scalar-case.html">The Particular Cases and Approximations of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule</a>
+<!-- the five leaves, the corners, the parent's approximations with their bars, and the value-not-limit rule. -->
 
 ## Biquaternion Universe Primordial Model No-Scalar
 
@@ -3854,105 +3839,105 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      articles**, each with a simplified twin, and the case is a **truncation and not a value**: it deletes a
      block of nine rows, so every comparison with the parent owes the scalar sector as its error bar. -->
 
-### Origin of the Model: The No-Scalar Value
+### Origin of the Model
 
 <a href="articles_physics/origin-of-the-model-the-no-scalar-value.html">Origin of the Model: The No-Scalar Value</a>
 <!-- The deletion stated as nine rows and not as a value, the four counts, the ledger $1=1+0$, the algebra left whole, the forty-six states, $b_{0}=12$ and the difference from the parent, and the refusal of every below-$\mathrm{VR}$ name. -->
 
-### The Fields and Admissible Terms of the No-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Two-Row Display
+### Fields, Representations and Admissible Terms
 
 <a href="articles_physics/the-fields-and-admissible-terms-of-the-no-scalar-case.html">The Fields and Admissible Terms of the No-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Two-Row Display</a>
 <!-- The content and its representations, the scalar-free census (four candidates, three admissible, two written), the three types, and the bare mass admitted, canonical and declared zero. -->
 
-### The Density and the Action of the No-Scalar Case: The Two-Row Display, One Coupling and No Scalar
+### The Density and the Action from the Force
 
 <a href="articles_physics/the-density-and-the-action-of-the-no-scalar-case.html">The Density and the Action of the No-Scalar Case: The Two-Row Display, One Coupling and No Scalar</a>
 <!-- The two-row density, the single coupling $g_{4}$, the theta term admitted and removed by the total-derivative condition, and the gauge-fixing and ghost terms left to the promotion. -->
 
-### The Field Equation of the No-Scalar Case: The Yang–Mills Equation With a Fermion Current and the Massless Dirac Equation
+### The Field Equation
 
 <a href="articles_physics/the-field-equation-of-the-no-scalar-case.html">The Field Equation of the No-Scalar Case: The Yang–Mills Equation With a Fermion Current and the Massless Dirac Equation</a>
 <!-- The sourced Yang--Mills equation, the massless Dirac equation, the current and the Bianchi identity, with the scalar's equation absent because the field is. -->
 
-### The Solutions of the No-Scalar Case: Fifteen Plane Waves, Eight Weyl Fields and the Instanton
+### The Solutions
 
 <a href="articles_physics/the-solutions-of-the-no-scalar-case.html">The Solutions of the No-Scalar Case: Fifteen Plane Waves, Eight Weyl Fields and the Instanton</a>
 <!-- The tree spectrum of forty-six states, the parent's $\mathrm{SU}(4)$ instanton with sixteen moduli, the theta vacuum made removable by masslessness, and the fermion condensate refused above $M_{\mathrm{VR}}$. -->
 
-### The Applications of the No-Scalar Case: The Gauge and Fermion Processes and the Lattice Comparison
+### The Applications
 
 <a href="articles_physics/the-applications-of-the-no-scalar-case.html">The Applications of the No-Scalar Case: The Gauge and Fermion Processes and the Lattice Comparison</a>
 <!-- The gauge and fermion processes of the case, and the four external contacts stated as comparisons of content with the phase difference named once. -->
 
-### The Force on a Trajectory in the No-Scalar Case: The Two Wong Terms and No Scalar Force
+### The Force on a Trajectory from the Guidance Equation
 
 <a href="articles_physics/the-force-on-a-trajectory-in-the-no-scalar-case.html">The Force on a Trajectory in the No-Scalar Case: The Two Wong Terms and No Scalar Force</a>
 <!-- The two Wong terms that survive, the scalar force absent by structure, and the guidance equation with no scalar line to enter. -->
 
-### The Promotion of the No-Scalar Case: Fifteen Vectors, Eight Weyl Fields and the Ghost–Fermion Determinant
+### The Promotion
 
 <a href="articles_physics/the-promotion-of-the-no-scalar-case.html">The Promotion of the No-Scalar Case: Fifteen Vectors, Eight Weyl Fields and the Ghost–Fermion Determinant</a>
 <!-- The Faddeev--Popov procedure on the gauge sector, the ghost and fermion determinants, and the scalar determinant absent rather than trivial. -->
 
-### The Chain of the No-Scalar Case: The Generating Functional, the Fermion Determinant and the Cross Section
+### The Chain
 
 <a href="articles_physics/the-chain-of-the-no-scalar-case.html">The Chain of the No-Scalar Case: The Generating Functional, the Fermion Determinant and the Cross Section</a>
 <!-- The generating functional with sources for the fifteen and the eight, the single Dirac determinant, and the chain that stops at the cross section. -->
 
-### The Diagram and the Cross Section of the No-Scalar Case: Three Vertices, Three Propagators and the Tree Amplitudes
+### The Diagram and the Cross Section
 
 <a href="articles_physics/the-diagram-and-the-cross-section-of-the-no-scalar-case.html">The Diagram and the Cross Section of the No-Scalar Case: Three Vertices, Three Propagators and the Tree Amplitudes</a>
 <!-- $AAA$, $AAAA$ and $\bar\xi A\xi$ with their three propagators, the tree amplitudes, and the smaller rule set that is the case's calculational advantage. -->
 
-### The Regulator and the Subtraction of the No-Scalar Case: The Gauge and Fermion Counterterms
+### The Regulator and the Subtraction
 
 <a href="articles_physics/the-regulator-and-the-subtraction-of-the-no-scalar-case.html">The Regulator and the Subtraction of the No-Scalar Case: The Gauge and Fermion Counterterms</a>
 <!-- The gauge and fermion counterterms, the scalar counterterms absent with their rows, and the subtraction scheme stated once. -->
 
-### The One-Loop Coefficient of the No-Scalar Case: $b_0=12$, the Scalar's Missing $-2/3$, and the Content Meter
+### The One-Loop Coefficient
 
-<a href="articles_physics/the-one-loop-coefficient-of-the-no-scalar-case.html">The One-Loop Coefficient of the No-Scalar Case: $b_0=12$, the Scalar's Missing $-2/3$, and the Content Meter</a>
+<a href="articles_physics/the-one-loop-coefficient-of-the-no-scalar-case.html">The One-Loop Coefficient of the No-Scalar Case: $b_{0}=12$, the Scalar's Missing $-2/3$, and the Content Meter</a>
 <!-- **The central article.** The decomposition $44/3-8/3=12$, the parent's $34/3$, the missing scalar term, the ratio $18/17$, the two-loop remark, and the meter that reads content and not mass. -->
 
-### What the Coefficient Is for in the No-Scalar Case: The Running, the Pole at Twenty-Eight GeV and No Confinement Above $M_{\mathrm{VR}}$
+### What the Coefficient Is For
 
 <a href="articles_physics/what-the-coefficient-is-for-in-the-no-scalar-case.html">What the Coefficient Is for in the No-Scalar Case: The Running, the Pole at Twenty-Eight GeV and No Confinement Above $M_{\mathrm{VR}}$</a>
 <!-- The running of the one coupling, the pole at $28.4$ GeV some $3.9$ decades below $M_{\mathrm{VR}}$, and the refusal of confinement above the phase boundary. -->
 
-### The Effective Theory of the No-Scalar Case: No Scalar, No Potential, and the Chiral Theory Below the Condensation Scale
+### The Effective Theory
 
 <a href="articles_physics/the-effective-theory-of-the-no-scalar-case.html">The Effective Theory of the No-Scalar Case: No Scalar, No Potential, and the Chiral Theory Below the Condensation Scale</a>
 <!-- **The second central article.** The negative result — no effective potential, no dimensional transmutation of a scalar mass — and the chiral theory below the condensation scale as the case's external continuation. -->
 
-### The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case: A Vector-Like Theory, an Axial Anomaly and a Removable Theta
+### The Gauge Identity, the Anomaly and the Axioms
 
 <a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case: A Vector-Like Theory, an Axial Anomaly and a Removable Theta</a>
 <!-- The Slavnov--Taylor identities, the vector-like cancellation, the axial anomaly, the removable theta, the scale anomaly and the axioms with no scalar mass gap. -->
 
-### The Fluid Equations of the No-Scalar Case: Fifteen Vorticities, a Fermion Current and No Condensate
+### From the Element to the Fluid Equations
 
 <a href="articles_physics/the-fluid-equations-of-the-no-scalar-case.html">The Fluid Equations of the No-Scalar Case: Fifteen Vorticities, a Fermion Current and No Condensate</a>
 <!-- The reduction of the parent's fluid to fifteen vorticities and a fermion current, the scalar bath absent, and the source-only equation of state that follows. -->
 
-### The Thermodynamics of the No-Scalar Case: Forty-Six Degrees of Freedom, a Radiation Equation of State and a Trace That Is Purely Quantum
+### From the Fluid Equations to the Thermodynamic Equations
 
 <a href="articles_physics/the-thermodynamics-of-the-no-scalar-case.html">The Thermodynamics of the No-Scalar Case: Forty-Six Degrees of Freedom, a Radiation Equation of State and a Trace That Is Purely Quantum</a>
 <!-- $g_{*}=44$ at the thermal weight, the radiation equation of state, and the trace that is the anomaly's and nothing else because no scalar mass breaks scale invariance at tree level. -->
 
-### The Informational Sector in the No-Scalar Case: The Gauge–Fermion Fock Space and the Missing Sixteen
+### The Informational Sector: Composition, Entanglement and Entropy
 
 <a href="articles_physics/the-informational-sector-in-the-no-scalar-case.html">The Informational Sector in the No-Scalar Case: The Gauge–Fermion Fock Space and the Missing Sixteen</a>
 <!-- The gauge--fermion Fock space, the grading unchanged, and the sixteen states the parent's scalar sector supplied now absent from every density. -->
 
-### The Particular Cases and Approximations of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Lattice
-
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-no-scalar-case.html">The Particular Cases and Approximations of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Lattice</a>
-<!-- The case's own leaves (pure Yang--Mills at $N_{f}=0$, the chiral limit at $m=0$, the free layer at $g_{4}=0$) and the truncation's error bar stated against the parent. -->
-
-### The Neighbouring Objects of the No-Scalar Case: Pure Yang–Mills, the Full Model, QCD, Technicolour and the Lattice $\mathrm{SU}(4)$
+### Neighbouring Objects, Deformations and Branches Not Taken
 
 <a href="articles_physics/the-neighbouring-objects-of-the-no-scalar-case.html">The Neighbouring Objects of the No-Scalar Case: Pure Yang–Mills, the Full Model, QCD, Technicolour and the Lattice $\mathrm{SU}(4)$</a>
 <!-- The neighbours with their separating numbers, the four external contacts, and the refusals stated as one line each. -->
+
+### The Particular Cases and Approximations
+
+<a href="articles_physics/the-particular-cases-and-approximations-of-the-no-scalar-case.html">The Particular Cases and Approximations of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Lattice</a>
+<!-- The case's own leaves (pure Yang--Mills at $N_{f}=0$, the chiral limit at $m=0$, the free layer at $g_{4}=0$) and the truncation's error bar stated against the parent. -->
 
 ## Biquaternion Universe Primordial Model Tree Level
 
@@ -4417,7 +4402,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      Generic architecture puts them. **No article is rewritten by the move**: each entry keeps its
      address and its comment. -->
 
-### Origin of the Model: The Vacuum Restructuring
+### Origin of the Model
 
 <!-- **VR is an energy, and the switch happens at it.** $M_{\mathrm{VR}}$ is that energy: above it the
      gauge group is $\mathrm{SU}(4)$ with fifteen massless directions, below it the group is
@@ -5141,6 +5126,27 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      borrow the primordial instance. To write: the article answering it if the answer is a factor; otherwise
      the sentence stating that generation number is not an informational index. -->
 
+### Neighbouring Objects, Deformations and Branches Not Taken
+
+<!-- the shelf for what the model inherits, deforms or declines: objects stated here but not owned by the
+     chain, deformations of the density, and the branches the model does not take. None is a row of the
+     display. -->
+
+#### Neighbouring Objects
+
+<!-- to write: the representation theory of the carrier, the alternative forms of the equation, and the
+     objects the chain cites and does not derive. -->
+
+#### Deformations, Speculative Sectors and External Programmes
+
+<!-- to write: deformations of the density and programmes with postulates of their own; each is marked
+     external and none is a case of the display. -->
+
+#### Branches Not Taken
+
+<!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
+     the model declines; each is stated with the row or the limit that removes it. -->
+
 ### The Particular Cases and Approximations
 
 #### The Standard Model Lattice
@@ -5252,27 +5258,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-lagrangian-and-the-higgs-field.html">The Lagrangian and the Higgs Field</a>
 <!-- the scalar block of the electroweak action with the connection removed; the potential as a function of one variable and the circle of minima; the four real components split into one curved and three flat directions with the $O(4)\to O(3)$ count of $4-1=3$; the variation $\Box\omicron_{\mathrm{hgs}}=\mu^{2}\omicron_{\mathrm{hgs}}-2\varpi_{\mathrm{cpl}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})\omicron_{\mathrm{hgs}}$, its radial reading and its unitary reading $\Box h+m_h^{2}h+3\lambda vh^{2}+\lambda h^{3}=0$; the mass as the curvature $m_h^{2}=2\lambda v^{2}$ with $g_{hhh}=6\lambda v=3m_h^{2}/v$, $g_{hhhh}=6\lambda=3m_h^{2}/v^{2}$ and the fixed ratio $1/v$, one number measured three times; the hypercharge current vanishing on the radial direction so that the eaten Goldstones carry it and the $Z$ inherits it; the vacuum energy $-m_h^{2}v^{2}/8$ as a number the potential produces and nothing removes; what the family adds, $\lambda$ alone, and what it does not reach, the loop-corrected potential, the running, the two bounds and the value of $m_h$ itself. -->
-### Neighbouring Objects, Deformations and Branches Not Taken
-
-<!-- the shelf for what the model inherits, deforms or declines: objects stated here but not owned by the
-     chain, deformations of the density, and the branches the model does not take. None is a row of the
-     display. -->
-
-#### Neighbouring Objects
-
-<!-- to write: the representation theory of the carrier, the alternative forms of the equation, and the
-     objects the chain cites and does not derive. -->
-
-#### Deformations, Speculative Sectors and External Programmes
-
-<!-- to write: deformations of the density and programmes with postulates of their own; each is marked
-     external and none is a case of the display. -->
-
-#### Branches Not Taken
-
-<!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
-     the model declines; each is stated with the row or the limit that removes it. -->
-
 ## Biquaternion Universe Standard Model Force-Free
 
 <!-- the free layer of the series: the Standard Model's dimension-four display with every vertex deleted. The move
@@ -5284,7 +5269,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      own. The carrier detail is not duplicated here: the three carriers are the Generic Model's objects, and the
      four free types that *Fields* names are the display's four leaves, not a second roster. -->
 
-### Origin of the Model: The De-Gauging
+### Origin of the Model
 
 <!-- **The slot states the move before it states the layer, because the move is the category's whole
      justification.** De-gauging is a specialisation of the parameter space taken along the ray on which the
@@ -5563,19 +5548,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut.html">The Informational Sector in the Force-Free Layer: One Carrier, No Charge, and the Cut</a>
 
-### The Particular Cases and Approximations
-
-<!-- **The slot is the case tree's floor.** The four leaves — Maxwell, Proca, Dirac and Klein–Gordon — are
-     stated one by one, each with its density, its equation, its propagator and its ledger, and the check is
-     that the leaves' rows and parameters are the free ledger restricted to the leaf. **The claim** is that
-     the free layer's particular cases are its leaves and not further limits: the massless, non-relativistic
-     and static limits delete a term and are tabled where the equation they modify is stated, and the layer's
-     particular solutions belong to the categories below it, where the same equations carry a source. The slot
-     therefore closes the sixteen and adds no row to the four. -->
-
-<a href="articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html">The Free Components: Maxwell, Proca, Dirac and Klein–Gordon</a>
-<!-- the four leaves of the free layer: Maxwell (massless vector, one row, no parameter), Proca (massive vector, two rows, one parameter), Dirac (fermion, two rows, one parameter) and Klein–Gordon (scalar, two rows, one parameter); each leaf's density, equation, propagator and ledger; the case tree display → free layer → leaf; and the check that the four leaves' rows and parameters are the free ledger restricted to the leaf. **And Parra's four readings are one orbit of $D=\Gamma_{1,3}/\Gamma^0_{1,3}$, the Klein four of the conjugations, and two of the three maps between them are anti-linear — so a component list must mix them.** -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <!-- **The shelf holds the statements the layer inherits and does not own.** Four are the free kinematics the
@@ -5641,6 +5613,19 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- to write: the interacting branches the free layer declines; the layer's own branch is the de-gauged
      one. -->
 
+### The Particular Cases and Approximations
+
+<!-- **The slot is the case tree's floor.** The four leaves — Maxwell, Proca, Dirac and Klein–Gordon — are
+     stated one by one, each with its density, its equation, its propagator and its ledger, and the check is
+     that the leaves' rows and parameters are the free ledger restricted to the leaf. **The claim** is that
+     the free layer's particular cases are its leaves and not further limits: the massless, non-relativistic
+     and static limits delete a term and are tabled where the equation they modify is stated, and the layer's
+     particular solutions belong to the categories below it, where the same equations carry a source. The slot
+     therefore closes the sixteen and adds no row to the four. -->
+
+<a href="articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html">The Free Components: Maxwell, Proca, Dirac and Klein–Gordon</a>
+<!-- the four leaves of the free layer: Maxwell (massless vector, one row, no parameter), Proca (massive vector, two rows, one parameter), Dirac (fermion, two rows, one parameter) and Klein–Gordon (scalar, two rows, one parameter); each leaf's density, equation, propagator and ledger; the case tree display → free layer → leaf; and the check that the four leaves' rows and parameters are the free ledger restricted to the leaf. **And Parra's four readings are one orbit of $D=\Gamma_{1,3}/\Gamma^0_{1,3}$, the Klein four of the conjugations, and two of the three maps between them are anti-linear — so a component list must mix them.** -->
+
 ## Biquaternion Universe Quantum Chromodynamics
 
 <!-- the strong sector written as a model of its own: one simple non-abelian group, the octet and the triplet
@@ -5655,7 +5640,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      named at the head of each section; the eleven of the creation note are the category's own, and the
      articles they synthesise stand in *Biquaternion Universe Standard Model* and its rungs. -->
 
-### Origin of the Model: The Strong Projection
+### Origin of the Model
 
 <!-- the parent is the dimension-four display; the chain is the projection onto the unbroken SU(3) factor, the
      decoupling of the W, the Z, the Higgs and the leptons at the order of the display, and the transcription
@@ -5876,18 +5861,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-informational-sector-in-qcd-confinement-the-loss-of-partonic-information-and-the-singlet-algebra.html">The Informational Sector in QCD: Confinement, the Loss of Partonic Information, and the Singlet Algebra</a>
 <!-- the instance that asks whether a bipartition exists at all, and answers no; the observable algebra as the singlet subalgebra, neither a tensor factor nor a superselection sector; the exact contributions, the bond dimension of one qubit per bond and the singlet projection; the loss of partonic information as the informational name for confinement; and the three absences, the entropy, the area law s coefficient and the dynamics. -->
-### The Particular Cases and Approximations
-
-<!-- the deletions and truncations with the ledger and the error bar: pure Yang-Mills without quarks, quenched
-     QCD, the chiral limit, the heavy-quark limit, the large-N limit, the lattice, the strong-coupling corner,
-     the theta-zero case, the massless-quark theory, the free quark-gluon gas and the de-gauging to the free
-     layer; each is a named selection of subcomponents, a field list and a parameter set, exactly as the case
-     ledger defines a case, and the case tree's QCD branch is the ledger.
-     -->
-
-<a href="articles_physics/the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-heavy-quarks-and-large-n-c.html">The Particular Cases of QCD: Pure Yang–Mills, the Chiral Limit, Heavy Quarks, and Large N_c</a>
-<!-- ten cases with the ledger s fifth column: pure Yang–Mills, the quenched approximation, the chiral limit, the heavy-quark limit, large N_c, the lattice, the strong-coupling corner, the flavour count that removes asymptotic freedom, the angle set to zero, and the de-gauging that removes the subject. -->
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 <!-- the external block, where the objects change the category's premise rather than extending it. The enlarged
@@ -5919,6 +5892,18 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- to write: the strong-CP programmes the category declines - the anthropic and landscape readings - and the
      non-perturbative routes it does not transcribe, each stated with the row or the assumption that removes it. -->
 
+### The Particular Cases and Approximations
+
+<!-- the deletions and truncations with the ledger and the error bar: pure Yang-Mills without quarks, quenched
+     QCD, the chiral limit, the heavy-quark limit, the large-N limit, the lattice, the strong-coupling corner,
+     the theta-zero case, the massless-quark theory, the free quark-gluon gas and the de-gauging to the free
+     layer; each is a named selection of subcomponents, a field list and a parameter set, exactly as the case
+     ledger defines a case, and the case tree's QCD branch is the ledger.
+     -->
+
+<a href="articles_physics/the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-heavy-quarks-and-large-n-c.html">The Particular Cases of QCD: Pure Yang–Mills, the Chiral Limit, Heavy Quarks, and Large N_c</a>
+<!-- ten cases with the ledger s fifth column: pure Yang–Mills, the quenched approximation, the chiral limit, the heavy-quark limit, large N_c, the lattice, the strong-coupling corner, the flavour count that removes asymptotic freedom, the angle set to zero, and the de-gauging that removes the subject. -->
+
 ## Biquaternion Universe Quantum Electrodynamics
 
 <!-- the electromagnetic sector written as a model of its own: one abelian group, one massless vector, the
@@ -5929,7 +5914,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      informational sector, and 19-20 are the case lattice and the neighbouring shelf. The free layer is the same density with the vertex
      deleted; this category is the free layer with the vertex restored, and e is the one number between them. -->
 
-### Origin of the Model: The Electromagnetic Projection
+### Origin of the Model
 
 <!-- the parent is the dimension-four display; the chain is remove the tower, project nineteen to ten,
      decouple the multiplicity, transcribe into the algebra; twenty rows survive and twenty-nine are
@@ -6180,27 +6165,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence.html">The Informational Sector in Electrodynamics: The Relativistic Qubit, the Non-Copy Reduction, and Frame Dependence</a>
 
-### The Particular Cases and Approximations
-
-<!-- the self-dual potential, the null field and the shear-free congruence, the boost as a rotation and a
-     dilation, the shock waves, the radiation from accelerated charges, the retarded potentials and the
-     circle electron; the approximation lattice is the general ledger and the cases are its electromagnetic
-     corner. -->
-
-<a href="articles_physics/the-complex-potential-of-a-self-dual-maxwell-field.html">The Complex Potential of a Self-Dual Maxwell Field</a>
-
-<a href="articles_physics/null-electromagnetic-fields-and-the-shear-free-congruence.html">Null Electromagnetic Fields and the Shear-Free Congruence</a>
-
-<a href="articles_physics/the-boost-of-an-electromagnetic-plane-wave-as-a-rotation-and-a-dilation.html">The Boost of an Electromagnetic Plane Wave as a Rotation and a Dilation</a>
-
-<a href="articles_physics/shock-electromagnetic-waves.html">Shock Electromagnetic Waves</a>
-
-<a href="articles_physics/radiation-from-accelerated-charges-in-biquaternionic-form.html">Radiation from Accelerated Charges in Biquaternionic Form</a>
-
-<a href="articles_physics/exercise-the-retarded-potentials-and-the-greens-function.html">Exercise: The Retarded Potentials and the Green's Function</a>
-
-<a href="articles_physics/the-complex-displaced-singularity-and-the-circle-electron.html">The Complex-Displaced Singularity and the Circle Electron</a>
-
 ### Neighbouring Objects, Deformations and Branches Not Taken
 
 #### Neighbouring Objects
@@ -6230,6 +6194,27 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <!-- to write: the Proca massive vector, the pair-free truncation, the topological mass and the other
      branches the model declines; each is stated with the row or the limit that removes it. -->
+
+### The Particular Cases and Approximations
+
+<!-- the self-dual potential, the null field and the shear-free congruence, the boost as a rotation and a
+     dilation, the shock waves, the radiation from accelerated charges, the retarded potentials and the
+     circle electron; the approximation lattice is the general ledger and the cases are its electromagnetic
+     corner. -->
+
+<a href="articles_physics/the-complex-potential-of-a-self-dual-maxwell-field.html">The Complex Potential of a Self-Dual Maxwell Field</a>
+
+<a href="articles_physics/null-electromagnetic-fields-and-the-shear-free-congruence.html">Null Electromagnetic Fields and the Shear-Free Congruence</a>
+
+<a href="articles_physics/the-boost-of-an-electromagnetic-plane-wave-as-a-rotation-and-a-dilation.html">The Boost of an Electromagnetic Plane Wave as a Rotation and a Dilation</a>
+
+<a href="articles_physics/shock-electromagnetic-waves.html">Shock Electromagnetic Waves</a>
+
+<a href="articles_physics/radiation-from-accelerated-charges-in-biquaternionic-form.html">Radiation from Accelerated Charges in Biquaternionic Form</a>
+
+<a href="articles_physics/exercise-the-retarded-potentials-and-the-greens-function.html">Exercise: The Retarded Potentials and the Green's Function</a>
+
+<a href="articles_physics/the-complex-displaced-singularity-and-the-circle-electron.html">The Complex-Displaced Singularity and the Circle Electron</a>
 
 ## Biquaternion Universe Non Relativistic Approximation of Quantum Theory
 

@@ -1609,21 +1609,6 @@
 <a href="articles_physics_simplified/the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation_simplified.html">The Thermodynamics of a Quantum Fluid: Status of the Derivation (simplified)</a>
 <!-- the ledger; framework content against the four transcription articles — the moving-frame partition function, the curved-spacetime KMS, the Tolman temperature and the causal dissipative fluid — which carry their source's argument and not this section's; the two modular-Hamiltonian articles, now one geometric and one gravitational, still unmerged; the questions the section leaves open, and why it stops where it does. -->
 
-### The Clock: How Long the Phase Lasts
-
-<!-- the phase as a history rather than an expression, and the honest count of what that costs: no temperature and no
-     cosmic time in the action, so the duration is assembled from a bath, radiation domination and $g_{*}=44$. The
-     numbers $5.8\times10^{-18}\ \mathrm{s}$ at $M_{\mathrm{VR}}$ and $31.5$ e-folds; the shape $t\propto T^{-2}$
-     and the last decade costing ninety-nine per cent of the clock; the two clocks that matter more than seconds,
-     $2.2\times10^{12}$ interaction times and $8.2\times10^{10}$ equilibration times; what a duration decides, an
-     equilibrium by eleven orders and no tunnelling at $5.2\times10^{-65}$; and what it does not, an inflation, a
-     history for the corners, or evidence that the phase existed. -->
-
-<a href="articles_physics_simplified/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description_simplified.html">The Duration of the Primordial Phase: A Clock the Action Does Not Supply, Thirty-One E-Folds, and Why the Duration Is Not the Description (simplified)</a>
-<!-- no clock in the action, three imports that supply one, $g_{*}=44$, $5.8\times10^{-18}\ \mathrm{s}$ and
-     $31.5$ e-folds; short in seconds, long in interaction and equilibration times; the two verdicts and the three
-     things the number is not. -->
-
 ### The Informational Sector: Composition, Entanglement and Entropy
 
 <!-- **Stated once here**; the other four categories give their instance. The count $3\to15$ with nine
@@ -2254,6 +2239,11 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      and the gas is exact, at the vacuum, as in [the mean-field fluid](articles_physics/the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html).
      **What the band cannot supply is the temperature itself**: $\rho_{k}$ is an amplitude and not an occupation, so the
      thermal parameter enters from outside the action. -->
+
+<a href="articles_physics_simplified/the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description_simplified.html">The Duration of the Primordial Phase: A Clock the Action Does Not Supply, Thirty-One E-Folds, and Why the Duration Is Not the Description (simplified)</a>
+<!-- no clock in the action, three imports that supply one, $g_{*}=44$, $5.8\times10^{-18}\ \mathrm{s}$ and
+     $31.5$ e-folds; short in seconds, long in interaction and equilibration times; the two verdicts and the three
+     things the number is not. -->
 
 ### The Informational Sector: Composition, Entanglement and Entropy
 
