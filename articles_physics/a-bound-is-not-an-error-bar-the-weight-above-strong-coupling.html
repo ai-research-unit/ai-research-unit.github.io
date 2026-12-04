@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. The phase has one coupling and reads it twice. Once it is a loop expansion, and the reading is a remainder,. Once it is an instanton sum…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="a-bound-is-not-an-error-bar-the-weight-at-math0"><strong>A Bound Is Not an Error Bar: The Weight at $1/\alpha_4\to0$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/a-bound-is-not-an-error-bar-the-weight-above-strong-coupling_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The phase has one coupling and reads it twice. Once it is a loop expansion, and the reading is a
+remainder, $\alpha_4/\pi=1.85\%$. Once it is an instanton sum, and the reading is a weight,
+$e^{-2\pi/\alpha_4}=9.0\times10^{-48}$. The two numbers come from the same $\alpha_4$, one page apart. Are they two
+estimates of the same thing, and if not, what does each one estimate?</p>
+<p><strong>The claim.</strong> They answer different questions and are not interchangeable. A remainder answers <em>how large is the
+next term</em> of a series that has been truncated; it is an error bar, and it exists only while the series is being
+improved. A bound answers <em>how large can this whole sector be</em>; it is an upper limit, it exists even where no series
+does, and it is not symmetric. The phase's loop gives the first at order $1/\alpha_4=17$, where the smallest term is
+about $2\times10^{-8}$. The phase's instanton sum gives the second, thirty-nine orders below that smallest term. At
+the corner's endpoint $1/\alpha_4\to0$ the series is gone and the bound, now trivial, is all that is left.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\underbrace{\frac{\alpha_4}{\pi}=1.85\%}_{n_*\approx1/\alpha_4=17,\ \ |t_{n_*}|\approx2\times10^{-8}}
+\qquad\text{against}\qquad
+\underbrace{e^{-2\pi/\alpha_4}=9.0\times10^{-48}}_{39\ \text{orders below }|t_{n_*}|}\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the QCD article's account of why perturbation theory is asymptotic. That
+argument — factorial growth of diagrams, $b_0$ setting the growth rate, optimal truncation at $1/\alpha$ — is assumed
+here and not repeated. It is not a computation of the instanton determinant, and it does not claim the weight is the
+only nonperturbative effect. It is the phase's arithmetic at its own coupling, and a separation of two instruments
+that the corpus holds on one number.</p>
+<p><strong>Standing.</strong> Eleven rows, seven vertex types, ten constants. The only constant with a value is $\alpha_4$, and its
+value is the imported one: $0.0581$ at $M_X$, $0.0135$ at $M_P$, so $1/\alpha_4$ runs from $17.2$ to $74.2$.
+Everything numeric below is a function of that single import. $b_0=34/3$ is computed from the content; the weight's
+exponent is $2\pi/\alpha_4=8\pi^2/g_4^2$, which is the same imported number in another dress. The phase's other nine
+constants have no values, and no statement in this article uses one.</p>
+<h2 id="one-coupling-two-readings">One Coupling, Two Readings</h2>
+<p>The two readings are both functions of $\alpha_4$ and both are exponentials or powers of it, which is why they are
+easy to confuse. They are not the same function and they are not read at the same order.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reading</th>
+<th>the object</th>
+<th>the formula</th>
+<th>what it measures</th>
+<th>at $M_X$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>loop</td>
+<td>the first omitted term</td>
+<td>$\alpha_4/\pi$</td>
+<td>distance from the truncation to the next term</td>
+<td>$1.85\%$</td>
+</tr>
+<tr>
+<td>series minimum</td>
+<td>the best the loop can do</td>
+<td>$e^{-1/\alpha_4}$</td>
+<td>the size of the smallest term</td>
+<td>$2\times10^{-8}$</td>
+</tr>
+<tr>
+<td>instanton</td>
+<td>the whole tunnelling sector</td>
+<td>$e^{-2\pi/\alpha_4}$</td>
+<td>an upper limit on nonperturbative effects</td>
+<td>$9.0\times10^{-48}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The second row is not a third instrument: it is the first instrument's floor. The remainder $\alpha_4/\pi$ is the
+size of the next term <em>at the order one is working</em>; $e^{-1/\alpha_4}$ is the size of the term at the order where the
+series stops improving. Both belong to the loop. The third row is a different kind of statement entirely.</p>
+<p><strong>Why the middle row matters.</strong> A remainder quoted without its floor invites the reader to improve the calculation
+indefinitely. The phase's floor is at order $17$, and it is low: adding a eighteenth-order term makes the answer
+worse, because the terms grow after the minimum. That is a statement about the phase's own coupling, and its small
+size is the reason the loop is trustworthy here.</p>
+<h2 id="the-remainder-and-where-it-stops-improving">The Remainder and Where It Stops Improving</h2>
+<p>The phase's series stops improving at an order set by $1/\alpha_4$. For the phase that order is about $17$; for QCD
+at the $Z$ pole it is about $8.5$. The difference is not a difference of mechanism. It is the difference between
+$\alpha_4=0.0581$ and $\alpha_s=0.1179$, and it buys the phase a factor of two in the optimal order and about four
+orders of magnitude in the smallest term.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>theory</th>
+<th>coupling at the reference scale</th>
+<th>$1/\alpha$</th>
+<th>optimal order $n_*$</th>
+<th>smallest term $e^{-1/\alpha}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the phase at $M_X$</td>
+<td>$\alpha_4=0.0581$</td>
+<td>$17.2$</td>
+<td>$17$</td>
+<td>$2\times10^{-8}$</td>
+</tr>
+<tr>
+<td>the phase at $M_P$</td>
+<td>$\alpha_4=0.0135$</td>
+<td>$74.2$</td>
+<td>$74$</td>
+<td>$\approx10^{-32}$</td>
+</tr>
+<tr>
+<td>QCD at $m_Z$</td>
+<td>$\alpha_s=0.1179$</td>
+<td>$8.5$</td>
+<td>$8.5$</td>
+<td>$2.1\times10^{-4}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Read down the last column and the phase's advantage is visible: at the matching scale its best possible accuracy is
+four orders better than QCD's at the $Z$ pole, and at the Planck scale it is twenty-eight orders better. This is
+asymptotic freedom doing for the <em>accuracy</em> of the expansion what it already did for the <em>size of the coupling</em>.</p>
+<p><strong>The remainder is a statement about a truncation, not about the theory.</strong> It says: if you stop at order $n$, the
+error is the size of term $n+1$. It presumes an $n$ at which stopping is sensible. Above the optimal order no such
+$n$ exists; below it the remainder is the ordinary first-omitted-term estimate. The phase lives comfortably below its
+optimal order at every scale in the window, which is why the loop's $1.85\%$ is a fair error bar on any
+one-loop primordial quantity.</p>
+<p><strong>What the remainder cannot do.</strong> It cannot bound the sum of all orders, because the sum does not converge. It
+cannot be improved past order $17$, because past that the terms grow. And it cannot say anything about the
+nonperturbative sector, which is not a term of the same series at all.</p>
+<h2 id="the-weight-and-what-it-bounds">The Weight and What It Bounds</h2>
+<p>The instanton weight is the exponential that multiplies every tunnelling configuration. It is not a term of the
+perturbative series; it is the size of a sector the series never reaches.</p>
+<p>$$
+e^{-8\pi^{2}/g_4^{2}}=e^{-2\pi/\alpha_4}.
+$$</p>
+<p>The exponent is $2\pi/\alpha_4$, which is $\pi$ times the exponent of the loop's floor: the weight is the square of
+the floor's exponential, up to the factor $\pi$ in the exponent. That is the arithmetic behind "thirty-nine orders":
+at $M_X$ the floor is $e^{-17.2}=2\times10^{-8}$ and the weight is $e^{-108}=9\times10^{-48}$, and the ratio of logs
+is $\pi$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>where</th>
+<th>$\alpha_4$</th>
+<th>$2\pi/\alpha_4$</th>
+<th>weight</th>
+<th>orders below unity</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the phase at $M_X$</td>
+<td>$0.0581$</td>
+<td>$108$</td>
+<td>$9.0\times10^{-48}$</td>
+<td>$47$</td>
+</tr>
+<tr>
+<td>the phase at $M_P$</td>
+<td>$0.0135$</td>
+<td>$465$</td>
+<td>$7.4\times10^{-203}$</td>
+<td>$202$</td>
+</tr>
+<tr>
+<td>QCD at $m_Z$</td>
+<td>$0.1179$</td>
+<td>$53$</td>
+<td>$7.5\times10^{-24}$</td>
+<td>$23$</td>
+</tr>
+<tr>
+<td>the corner's endpoint, $\alpha_4\to\infty$</td>
+<td>$\infty$</td>
+<td>$0$</td>
+<td>$1$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The phase's weight at $M_X$ is twenty-four orders below QCD's at the $Z$ pole; at the Planck scale it is a hundred
+and seventy-nine orders below it. The tunnelling sector of the phase is not merely small. At the energies where the
+phase is used it is beyond any conceivable suppression.</p>
+<p><strong>What the weight bounds.</strong> The winding sectors exist: $\pi_3(\mathrm{SU}(4))=\mathbb{Z}$, so there are configurations
+in every integer sector. What does not exist is a <em>gas</em> of them, because $\theta_4$ is removable twice and multiplies
+a total derivative, so there is no angle to weight the sectors against one another. A single tunnelling event is
+suppressed by the weight; a superposition of sectors is not available. The weight is therefore an upper bound on the
+nonperturbative contribution, not a computed contribution: it says the sector cannot be larger than
+$9.0\times10^{-48}$ times whatever multiplies it, and it does not say what multiplies it.</p>
+<p><strong>Why that is the right kind of statement.</strong> Where a series is truncated, one owes a remainder and can compute it.
+Where a sector is not a term of the series, one owes a bound and can compute that instead. The phase's instanton
+sector is of the second kind at every scale in the window, which is why the corpus calls the corner's content a
+weight.</p>
+<h2 id="the-two-questions">The Two Questions</h2>
+<p>The distinction is easiest to hold as two questions, each with its own answer and its own domain.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>question</th>
+<th>instrument</th>
+<th>exists at $1/\alpha_4\to0$?</th>
+<th>symmetric?</th>
+<th>direction as $\alpha_4$ grows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>how large is the next term?</td>
+<td>remainder $\alpha_4/\pi$</td>
+<td>no: there is no next term to speak of</td>
+<td>yes, an error bar</td>
+<td>grows</td>
+</tr>
+<tr>
+<td>how large can this whole sector be?</td>
+<td>weight $e^{-2\pi/\alpha_4}$</td>
+<td>yes, and it rises to $1$</td>
+<td>no, an upper limit</td>
+<td>grows, to $1$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The third column is the article's title. As $1/\alpha_4\to0$ — the strong-coupling endpoint — the perturbative series
+has no radius of convergence, no optimal order and no first neglected term, so a remainder is not merely large, it is
+undefined. The weight is still defined at every coupling, including the endpoint, where it equals one: the sector can
+be as large as the whole. That is a vacuous bound, but it is a bound, and vacuity is a different failure from
+nonexistence.</p>
+<p><strong>The endpoint is honest and empty.</strong> At strong coupling the phase has no calculation and one true sentence: the
+nonperturbative sector is bounded by one. The corpus's phrase for this corner, <em>the strongest and the emptiest</em>, is
+exactly right, and the two adjectives are the same fact seen from the two instruments.</p>
+<p><strong>The misreadings, named.</strong> Three are common and each is a category error:</p>
+<ul>
+<li>quoting $\pm9.0\times10^{-48}$ as an error bar, which treats an upper limit as a symmetric uncertainty;</li>
+<li>quoting the weight as "the next term after one loop", which places a nonperturbative sector thirty-nine orders
+  below where the loop's own floor sits;</li>
+<li>quoting the remainder as a bound on all orders, which asks a truncated series to bound a sum it does not converge
+  to.</li>
+</ul>
+<p>None of the three is an arithmetic mistake. Each is a mistake about which question is being answered.</p>
+<h2 id="which-instrument-the-phase-can-use-where">Which Instrument the Phase Can Use Where</h2>
+<p><strong>In the window, the loop is the useful one.</strong> From $M_X$ to $M_P$ the coupling is weak, the optimal order is
+between $17$ and $74$, and the remainder ranges from $1.85\%$ down to $0.43\%$. Every tree-level statement of the
+phase is priced by it, and it is the only printed error bar the phase owns.</p>
+<p><strong>In the window, the bound is the reassuring one.</strong> The weight falls from $10^{-47}$ to $10^{-202}$, so the
+nonperturbative sector that the phase cannot compute is provably negligible at every scale where the phase is used.
+That is a stronger statement than the loop can make, and it is available for exactly the reason the loop is not: the
+weight does not need a series to exist.</p>
+<p><strong>At the endpoint, only the bound survives.</strong> Send $1/\alpha_4\to0$ and the remainder disappears with the series,
+while the weight rises to one. The corner's content is then the trivial bound, and the honest summary of the
+strong-coupling regime is that nothing can be computed and nothing can be excluded.</p>
+<p><strong>Neither instrument travels.</strong> The remainder does not bound the instanton sector, and the weight does not price the
+loop. They are two functions of one imported number, and the phase's discipline is to keep the number, the
+truncation and the sector in three separate columns.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus states the weight and states the remainder, in different corners and under different names. This article
+puts them on one page, does the phase's arithmetic at the phase's own coupling — $1/\alpha_4=17$ against QCD's
+$8.5$, floor $2\times10^{-8}$, weight $9.0\times10^{-48}$, thirty-nine orders apart — and states the distinction that
+the corpus relies on but does not spell out: a remainder answers how large the next term is, a bound answers how
+large the whole sector can be, and at $1/\alpha_4\to0$ only the second exists, because the first has nothing left to
+truncate.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\alpha_4$</td>
+<td>$g_4^2/4\pi$, the primordial coupling, imported at $M_X$</td>
+</tr>
+<tr>
+<td>$1/\alpha_4$</td>
+<td>the loop's expansion parameter and the corner's coordinate</td>
+</tr>
+<tr>
+<td>$n_*$</td>
+<td>the optimal truncation order, $\approx1/\alpha_4$</td>
+</tr>
+<tr>
+<td>$e^{-1/\alpha_4}$</td>
+<td>the smallest term of the loop series</td>
+</tr>
+<tr>
+<td>$e^{-2\pi/\alpha_4}$</td>
+<td>the instanton weight, $e^{-8\pi^2/g_4^2}$</td>
+</tr>
+<tr>
+<td>remainder</td>
+<td>the first omitted term of a truncated series</td>
+</tr>
+<tr>
+<td>bound</td>
+<td>an upper limit on a sector that is not a term of the series</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling: $b_0=34/3$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$</a>. The import, the running, and the $1.85\%$ this article reads as a remainder.</li>
+<li><a href="asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html">Asymptotic But Not Convergent: Why $\alpha_s/\pi$ Is a Weight and Not a Remainder</a>. QCD's version of the series: the factorial growth, the optimal order, and why the smallest term is the best accuracy available.</li>
+<li><a href="the-one-error-bar-the-phase-cannot-own.html">The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To</a>. Why the phase can print a remainder at all, and whose measurement it rests on.</li>
+<li><a href="the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity, and a Trace That Stays Zero</a>. Why the weight does not become a gas.</li>
+<li><a href="the-theta-parameter-and-strong-cp-in-biquaternionic-form.html">The Theta Parameter and Strong CP in Biquaternionic Form</a>. The removability of $\theta_4$, which is what denies the sectors a degeneracy.</li>
+<li><a href="the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds.html">The Particular Cases in the Primordial Phase, and What the Standard Model Adds</a>. The corner taxonomy in which the fifth limit is counted.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

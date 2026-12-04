@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thirteen Refusals, Thirteen Counts — Biquaternion Universe</title>
+  <meta name="description" content="The question. The phase refuses thirteen corners that the Standard Model&#x27;s category has. A list of thirteen absences would be a list of tastes: the model…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="thirteen-refusals-thirteen-counts"><strong>Thirteen Refusals, Thirteen Counts</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/thirteen-refusals-thirteen-counts_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The phase refuses thirteen corners that the Standard Model's category has. A list of thirteen
+absences would be a list of tastes: the model does not have a chiral limit, does not have a heavy-quark limit, does
+not have a thin-wall limit. Why not? The honest answer is not "because the author did not include it". It is a count,
+and the count is the article.</p>
+<p><strong>The claim.</strong> Every candidate the phase refuses dies on a printed count and not on a preference. $\langle\Xi\rangle=0$
+kills the chiral limit because the pion decay constant is zero; no massive fermion kills the heavy-quark and Thomas
+corners because the ratio that defines them diverges; one vacuum kills the thin-wall limit because there is no wall;
+a simple group kills the coupling ratio and the electromagnetic projection because there is no second coupling. A
+refusal that can be printed is a theorem about the content, and the model for it is the corpus's own Knudsen refusal:
+"the gradient expansion is nowhere above $M_{\mathrm{VR}}$".</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{thirteen refusals}=\text{thirteen counts}:\quad
+\langle\Xi\rangle=0,\quad m_f=0,\quad \#\text{vacua}=1,\quad \#\theta=0,\quad
+\#\text{hard scales}=0,\quad N_f=4,\quad 4-d=0,\quad\dots\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not a list of what the phase lacks; it is a list of what each lack makes
+impossible, with the quantity that is zero or fixed named in each case. It is not a claim that the refusals are
+permanent: each would be lifted by adding a field or a scale, and the article says which. It is not the
+$v/c\to0$ article, although that refusal is one of the thirteen and is counted here in one line.</p>
+<p><strong>Standing.</strong> Eleven rows, seven vertex types, ten constants. Every count in the article is a count of fields,
+representations, vacua or scales, and none of them depends on a constant's value. The corpus's statistics — 67
+articles in the parent category and five corner categories of five each — are the reason the refusals matter: a corner
+category that already owns five articles does not need a sixth, and a corner that owns none needs the count that
+explains why.</p>
+<h2 id="the-model-for-a-refusal">The Model for a Refusal</h2>
+<p>The corpus's own refusal is the one to imitate.</p>
+<p><strong>The Knudsen refusal.</strong> A Knudsen corner would expand a fluid in the mean free path over a macroscopic length. The
+corpus does not say the corner is absent; it says the fluid's gradient expansion is nowhere above $M_{\mathrm{VR}}$,
+because the fluid's variables are the fields themselves and there is no distribution function to expand. The count is
+the number of distribution functions: zero. The refusal is a statement about what the theory contains, and it is
+printed.</p>
+<p><strong>The four parts of a printed refusal.</strong> Each of the thirteen has the same shape.</p>
+<ul>
+<li>name the quantity that is zero or fixed;</li>
+<li>name the ratio the refused corner would need;</li>
+<li>show that the ratio is undefined or divergent at that value;</li>
+<li>name what would fill the slot.</li>
+</ul>
+<p>A refusal missing any of the four is a taste. A refusal with all four is a theorem about the content.</p>
+<p><strong>Why "no massive fermion" is the wrong way to say it.</strong> "The phase has no heavy-quark limit because it has no heavy
+quark" is true and uninformative. "The heavy-quark limit needs $\Lambda_{\mathrm{QCD}}/m_Q$, and $m_Q=0$ for all eight
+Weyl fields, so the ratio diverges" is the same fact with the count exposed. The article's discipline is to write the
+second sentence every time.</p>
+<h2 id="the-zeros">The Zeros</h2>
+<p>Ten of the thirteen print a zero. Each is a different zero, and the differences are the content.</p>
+<p><strong>The chiral limit.</strong> It needs $m_\pi/4\pi f_\pi$. The phase has $\langle\Xi\rangle=0$: the symmetric point is the only
+stationary point, so there is no condensate, no Goldstone bosons and no $f_\pi$. The ratio has a zero in the
+denominator. The count is the number of Goldstone bosons, and it is zero.</p>
+<p><strong>The heavy-quark limit.</strong> It needs $\Lambda_{\mathrm{QCD}}/m_Q$. All eight Weyl fields are massless, so $m_Q=0$ for
+every quark flavour the phase has. The ratio diverges. The count is the number of massive fermions, and it is zero.</p>
+<p><strong>The thin-wall limit.</strong> It needs a wall width over a bubble radius. The phase has one vacuum, $\Xi=0$, and no other
+stationary point, so there is no bubble wall to have a width. The count is the number of vacua, and it is one.</p>
+<p><strong>The instanton gas.</strong> It needs the weight $e^{-2\pi/\alpha_4}$ <em>and</em> a degeneracy between sectors. The weight exists —
+$9.0\times10^{-48}$ at $M_X$ — but $\theta_4$ is removable twice and multiplies a total derivative, so there is no
+angle to weight the sectors against one another. The count is the number of $\theta$ parameters, and it is zero. The
+weight without the degeneracy is a single tunnelling event, not a gas.</p>
+<p><strong>The parton limit.</strong> It needs $m^{2}/Q^{2}$ with $Q$ a hard scale. The phase has no hard scale: the cut-off
+$\Lambda$ is not a parameter of the density, and the only scales are $\mu_\Xi$ and $M_{\mathrm{VR}}$. The count is the
+number of hard scales, and it is zero — the same zero that leaves the low-energy limit's $(E/\Lambda)^{2}$ unpaid.</p>
+<p><strong>The Knudsen limit.</strong> It needs a mean free path. The count is the number of distribution functions, and it is zero.</p>
+<p><strong>The electromagnetic projection.</strong> It needs $\alpha_1/\alpha_2$, two couplings to take a ratio of. $\mathrm{SU}(4)$ is
+simple and $\mathfrak{su}(4)$ has no proper ideal, so the phase has one coupling and no second. The count is the
+number of proper ideals, and it is zero. The corpus's projection article reaches the photon by a different route
+below $M_{\mathrm{VR}}$; above it there is no ratio to project.</p>
+<p><strong>The de-gauging ray.</strong> It needs $g_4\to0$ at fixed $g_4v$, with $v$ a scale to hold. The phase has no such scale, so
+the ray has no length and degenerates to its endpoint. The count is the number of scales that could be held, and it is
+zero.</p>
+<p><strong>Classical relativity.</strong> It is not a separate corner at all: the corpus uses that name for the $h/2\pi\to0$ corner,
+which is the first of the nine. The count that keeps it from being a second corner is the number of metrics in the
+phase, and it is zero — the phase is written on flat space, and the metric arrives with the gravitational extension,
+not with the density.</p>
+<p><strong>The critical limit.</strong> It needs $4-d$. The dimension is four, so $4-d=0$ and the expansion parameter vanishes. The
+count is the dimension deficit, and it is zero. This one is not a failure, and the next section says why.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>refused</th>
+<th>the quantity that is zero</th>
+<th>the ratio that cannot exist</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>chiral</td>
+<td>$f_\pi=0$, from $\langle\Xi\rangle=0$</td>
+<td>$m_\pi/4\pi f_\pi$</td>
+</tr>
+<tr>
+<td>2</td>
+<td>heavy-quark</td>
+<td>$m_Q=0$, all eight Weyl</td>
+<td>$\Lambda_{\mathrm{QCD}}/m_Q$</td>
+</tr>
+<tr>
+<td>3</td>
+<td>thin-wall</td>
+<td>one vacuum</td>
+<td>wall width over radius</td>
+</tr>
+<tr>
+<td>4</td>
+<td>instanton gas</td>
+<td>$\#\theta=0$</td>
+<td>weight times a degeneracy</td>
+</tr>
+<tr>
+<td>5</td>
+<td>parton</td>
+<td>no hard scale $Q$</td>
+<td>$m^{2}/Q^{2}$</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Knudsen</td>
+<td>no distribution function</td>
+<td>mean free path over $L$</td>
+</tr>
+<tr>
+<td>7</td>
+<td>electromagnetic projection</td>
+<td>no proper ideal</td>
+<td>$\alpha_1/\alpha_2$</td>
+</tr>
+<tr>
+<td>8</td>
+<td>de-gauging ray</td>
+<td>no scale to hold</td>
+<td>$g_4v$ at $g_4\to0$</td>
+</tr>
+<tr>
+<td>9</td>
+<td>classical relativity</td>
+<td>no metric</td>
+<td>a metric's $h\to0$</td>
+</tr>
+<tr>
+<td>10</td>
+<td>critical</td>
+<td>$4-d=0$</td>
+<td>$4-d$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table is not.</strong> It is not a table of absences, because the third column is a value and the fourth is a
+formula. Each row says: this number is what it is, therefore this expression has no small parameter. That is a
+statement about the content, and it would be true of any theory with the same content.</p>
+<h2 id="the-fixed-integers">The Fixed Integers</h2>
+<p>Three of the thirteen print a fixed integer rather than a zero, and the fixings are different in kind.</p>
+<p><strong>The Thomas–Fermi limit.</strong> It needs a many-fermion system: a degenerate gas with a Fermi surface and $N_f$ large
+enough for a statistical treatment. The phase has four Dirac fields, $N_f=4$, which is a count of flavours and not a
+population. The count is the number of fermion species, and it is four. "Eight Weyl fields is not a many-fermion
+limit" is the corpus's sentence, and the integer is why.</p>
+<p><strong>The large-$N_f$ limit.</strong> It needs $1/N_f$ as an expansion parameter, with $N_f$ free to grow. In the phase $N_f=4$
+is fixed by the algebra: four Dirac fields, eight Weyl, no family index. The count is the same integer, and the
+refusal is different. Thomas–Fermi fails because four is too few to be a gas; large $N_f$ fails because four is not a
+variable. One zero would not distinguish them; the distinction is what the integer is used for.</p>
+<p><strong>The non-relativistic population.</strong> It needs $v/c$ small, which needs $\sqrt{T/m}$ small, which needs $m\gg T$ for a
+populated species. Forty-six of 62 components are massless at every temperature, and the sixteen massive ones sit at
+$T\gtrsim\mu_\Xi$. The count is $46=30+16$, and the ratio has no small parameter. This is the one refusal that is
+counted twice — once as a composition, once as an inequality — and both counts are printed.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>refused</th>
+<th>the integer</th>
+<th>why it refuses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>11</td>
+<td>Thomas–Fermi</td>
+<td>$N_f=4$</td>
+<td>four species is not a many-fermion gas</td>
+</tr>
+<tr>
+<td>12</td>
+<td>large $N_f$</td>
+<td>$N_f=4$</td>
+<td>four is fixed, not a variable</td>
+</tr>
+<tr>
+<td>13</td>
+<td>non-relativistic population</td>
+<td>$46$ of $62$ massless</td>
+<td>no carrier with a rest frame</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the same integer can refuse twice.</strong> A count is a fact, and a fact can block two different moves. $N_f=4$
+blocks a statistical limit because four is small and blocks an expansion because four is fixed. The refusals are
+distinct because the <em>use</em> of the integer is distinct, and the article keeps them distinct for that reason.</p>
+<h2 id="two-whose-ratio-has-nowhere-to-go">Two Whose Ratio Has Nowhere to Go</h2>
+<p>Two of the thirteen print a zero that closes the ratio rather than opening it, and the distinction matters for what
+the refusal says.</p>
+<p><strong>The critical limit.</strong> Its parameter is $4-d$, and the dimension is four. So the parameter is zero, not small. A
+limit needs a ratio with a direction; here the ratio has no direction, because the first order of the expansion is
+the zeroth order. The count is the dimension deficit, and it is zero. What remains is a point, not a limit — and which
+case that point is, the corpus already says in its case tree, and this article cites rather than restates.</p>
+<p><strong>The de-gauging ray.</strong> Its parameter is $g_4$, sent to zero at fixed $g_4v$. With $v$ having no scale, the fixed
+product is not defined, so the ray has no length and no direction. The count is the number of scales that could be
+held, and it is zero. Again the ratio has nowhere to go. The identification of the leftover point with the force-free
+case is, again, the case tree's statement and not this article's.</p>
+<p><strong>What a closed ratio says about a corner.</strong> A corner is a <em>direction</em> with a remainder. When the small parameter is
+structurally zero, the direction collapses and the remainder is exactly nothing, because there is no next order to
+neglect. That is not a proof of anything about the theory; it is the observation that the proposed move had no room
+to be approximate. The two rows are in the table because they are candidates the phase refuses, and they are refused
+by a zero like every other row — but the zero lands on the ratio itself and not on one of its terms.</p>
+<p><strong>Why the article stops there.</strong> The corpus has already drawn the case comparison, with a full article on the case
+tree and the Standard Model's contribution. Repeating it here would be a second statement of a claim the corpus
+holds, and the article's business is the count. One sentence per row is enough: the parameter is zero, therefore the
+ratio is a point, therefore there is no limit.</p>
+<h2 id="the-thomas-precession-which-is-not-on-the-list">The Thomas Precession, Which Is Not on the List</h2>
+<p>The row's claim names the Thomas corner alongside the heavy-quark corner. The audit's thirteen contain Thomas–Fermi,
+which is a different object, and the distinction is worth one paragraph because the two share a name and not a count.</p>
+<p><strong>Thomas precession.</strong> It is the relativistic precession of a spin in a curved trajectory, and it needs a spin, a
+mass and a comoving frame. The phase has none of the three in one field: the scalars have mass and frame and no spin,
+the Weyl fields have spin and no mass or frame. The count is the number of fields with spin, mass and frame, and it is
+zero. This is the same zero as the heavy-quark count — $m_f=0$ — used for a different ratio.</p>
+<p><strong>Thomas–Fermi.</strong> It is the screening length of a degenerate fermion gas, and it needs many fermions. The count is
+$N_f=4$, and it is a fixed integer.</p>
+<p>So the "Thomas corner" in the claim is refused by the massless-fermion zero, and the "Thomas–Fermi corner" in the
+audit is refused by the fixed integer. Both are counts, and they are not the same count. The article lists both, and
+keeps them apart.</p>
+<p><strong>What the precession refusal adds.</strong> It is the sharpest of the thirteen because it is the only one where the missing
+object is not a field but a <em>frame</em>. A massive scalar has a frame and no spin; a massless fermion has spin and no
+frame. The phase's content splits the two requirements across two sectors and satisfies neither, and the split is
+what makes the BMT equation undefined rather than merely uncomputed.</p>
+<h2 id="what-a-printed-refusal-buys">What a Printed Refusal Buys</h2>
+<p><strong>It survives a change of calculation.</strong> A taste can be argued away by a better computation; a count cannot. If
+someone computed the phase's chiral condensate more carefully, $\langle\Xi\rangle$ would still be zero, and the chiral
+limit would still have a zero in its denominator.</p>
+<p><strong>It tells you what to add.</strong> Every refusal names the field or scale that would lift it: a condensate for the chiral
+limit, a massive fermion for the heavy-quark and precession corners, a second vacuum for the thin-wall limit, a second
+coupling for the projection, a hard scale for the parton limit. The list of what to add is the content's specification
+read backwards.</p>
+<p><strong>It is what the corpus means by a taxonomy.</strong> The Standard Model's category has seven limits; the phase has five
+written corners and nine limits; the difference is not a difference of skill but of content. The thirteen refusals are
+the ledger of that difference, and each line is a count.</p>
+<p><strong>What the article does not do.</strong> It does not rank the refusals, price them, or suggest which is most important. It
+does not claim the phase is impoverished; a theory with one coupling and one scale has fewer corners by construction,
+and the article's point is that the fewer corners are <em>counted</em> rather than merely absent.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal audit lists thirteen refusals and the corpus states several of them in passing. No article states the
+rule that makes the list a theorem: each refusal is a count, and the count is printed. This one states the rule,
+applies it to all thirteen, separates the zeros from the fixed integers, notes the two whose zero closes the ratio
+itself, and distinguishes the Thomas precession from the Thomas–Fermi corner that shares its name. A refusal that
+can be printed is a statement about what the phase contains, and that is a stronger claim than any list of what it
+lacks.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\langle\Xi\rangle$</td>
+<td>the scalar's vacuum expectation value; zero above $M_{\mathrm{VR}}$</td>
+</tr>
+<tr>
+<td>$f_\pi$</td>
+<td>the pion decay constant; zero without a condensate</td>
+</tr>
+<tr>
+<td>$N_f$</td>
+<td>the number of Dirac fermions; four, fixed by the algebra</td>
+</tr>
+<tr>
+<td>$\theta_4$</td>
+<td>the phase's angle; removable, so no instanton gas</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>the spacetime dimension; four</td>
+</tr>
+<tr>
+<td>$46$, $62$</td>
+<td>the massless and total real components</td>
+</tr>
+<tr>
+<td>Thomas–Fermi</td>
+<td>the screening length of a degenerate fermion gas</td>
+</tr>
+<tr>
+<td>Thomas precession</td>
+<td>the spin precession of a particle on a curved trajectory</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds.html">The Particular Cases in the Primordial Phase, and What the Standard Model Adds</a>. The case-and-approximation taxonomy the refusals sit in.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$</a>. Why $\langle\Xi\rangle=0$ and why there is one vacuum.</li>
+<li><a href="the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon</a>. The projection from below, and why there is no ratio above.</li>
+<li><a href="the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">The De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case</a>. The ray that degenerates to a case.</li>
+<li><a href="the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html">The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity, and a Trace That Stays Zero</a>. The weight without the degeneracy.</li>
+<li><a href="forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html">Forty-Six of Sixty-Two: Why $v/c\to0$ Has Nothing to Slow Down</a>. The thirteenth refusal, counted twice.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

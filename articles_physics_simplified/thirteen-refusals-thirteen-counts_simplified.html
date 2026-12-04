@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Thirteen Refusals, Thirteen Counts — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Every candidate the phase refuses dies on a printed count and not on a taste. makes zero and kills the chiral limit; no massive fermion makes the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="thirteen-refusals-thirteen-counts"><strong>Thirteen Refusals, Thirteen Counts</strong></h1>
+<p>----&gt; <a href="../articles_physics/thirteen-refusals-thirteen-counts.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Every candidate the phase refuses dies on a printed count and not on a taste. $\langle\Xi\rangle=0$ makes $f_\pi$ zero and kills the chiral limit; no massive fermion makes the heavy-quark ratio diverge; one vacuum leaves no wall; a simple group leaves no coupling ratio; one dimension leaves no critical exponent. A refusal that can be printed is a theorem about the content, and the corpus's own model is the Knudsen refusal: the gradient expansion is nowhere above $M_{\mathrm{VR}}$, because there is no distribution function.</p>
+<p>$$
+\boxed{\;\text{thirteen refusals}=\text{thirteen counts}:\quad
+\langle\Xi\rangle=0,\quad m_f=0,\quad \#\text{vacua}=1,\quad \#\theta=0,\quad
+\#\text{hard scales}=0,\quad N_f=4,\quad 4-d=0,\quad\dots\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-four-parts-make-a-refusal-a-theorem">1. Four parts make a refusal a theorem</h3>
+<p>Name the quantity that is zero or fixed; name the ratio the corner needs; show the ratio is undefined or divergent there; name what would fill the slot. A refusal missing any part is a taste.</p>
+<h3 id="2-the-zeros">2. The zeros</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>refused</th>
+<th>the zero</th>
+<th>the ratio that cannot exist</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>chiral</td>
+<td>$f_\pi=0$ from $\langle\Xi\rangle=0$</td>
+<td>$m_\pi/4\pi f_\pi$</td>
+</tr>
+<tr>
+<td>heavy-quark</td>
+<td>$m_Q=0$</td>
+<td>$\Lambda_{\mathrm{QCD}}/m_Q$</td>
+</tr>
+<tr>
+<td>thin-wall</td>
+<td>one vacuum</td>
+<td>wall width over radius</td>
+</tr>
+<tr>
+<td>instanton gas</td>
+<td>$\#\theta=0$</td>
+<td>weight times a degeneracy</td>
+</tr>
+<tr>
+<td>parton</td>
+<td>no hard scale</td>
+<td>$m^{2}/Q^{2}$</td>
+</tr>
+<tr>
+<td>Knudsen</td>
+<td>no distribution function</td>
+<td>mean free path over $L$</td>
+</tr>
+<tr>
+<td>electromagnetic projection</td>
+<td>no proper ideal</td>
+<td>$\alpha_1/\alpha_2$</td>
+</tr>
+<tr>
+<td>de-gauging ray</td>
+<td>no scale to hold</td>
+<td>$g_4v$ at $g_4\to0$</td>
+</tr>
+<tr>
+<td>classical relativity</td>
+<td>no metric</td>
+<td>a metric's $h\to0$</td>
+</tr>
+<tr>
+<td>critical</td>
+<td>$4-d=0$</td>
+<td>$4-d$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Each row names a value and a formula, not an absence.</p>
+<h3 id="3-the-fixed-integers">3. The fixed integers</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>refused</th>
+<th>the integer</th>
+<th>why it refuses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thomas–Fermi</td>
+<td>$N_f=4$</td>
+<td>four species is not a many-fermion gas</td>
+</tr>
+<tr>
+<td>large $N_f$</td>
+<td>$N_f=4$</td>
+<td>four is fixed, not a variable</td>
+</tr>
+<tr>
+<td>non-relativistic population</td>
+<td>$46$ of $62$ massless</td>
+<td>no carrier with a rest frame</td>
+</tr>
+</tbody>
+</table></div>
+<p>The same integer refuses twice, for two different uses: too few for a gas, too fixed for an expansion.</p>
+<h3 id="4-the-instanton-gas-is-the-clearest-zero">4. The instanton gas is the clearest zero</h3>
+<p>The weight exists, $9.0\times10^{-48}$ at $M_X$; the degeneracy does not, because $\theta_4$ is removable twice and multiplies a total derivative. The count is the number of angle parameters, and it is zero. A weight without an angle is one tunnelling event, not a gas.</p>
+<h3 id="5-two-whose-ratio-has-nowhere-to-go">5. Two whose ratio has nowhere to go</h3>
+<p>The critical limit has parameter $4-d=0$, so the ratio has no direction: the first order of the expansion is the zeroth. The de-gauging ray has no scale to hold, so the fixed product is undefined. In both, the small parameter is structurally zero and there is no next order to neglect. Which case each point is, the corpus's case tree already says, and this article cites it rather than restating it.</p>
+<h3 id="6-thomas-precession-and-thomasfermi-are-different-counts">6. Thomas precession and Thomas–Fermi are different counts</h3>
+<p>Precession needs spin, mass and a comoving frame in one field; the phase splits them across sectors and has none in one. Its count is the zero of $m_f$. Thomas–Fermi needs many fermions; its count is $N_f=4$. Same name, different count.</p>
+<h3 id="7-what-a-printed-refusal-buys">7. What a printed refusal buys</h3>
+<p>It survives a change of calculation, because $\langle\Xi\rangle$ would still be zero if the condensate were computed more carefully. It tells you what to add: a condensate, a massive fermion, a second vacuum, a second coupling, a hard scale. The list of refusals is the content's specification read backwards.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the phase is impoverished; a theory with one coupling and one scale has fewer corners by construction, and the article counts the difference.</li>
+<li>It is not claimed that the refusals are permanent; each would be lifted by adding a field or a scale, and the article says which.</li>
+<li>It is not claimed that the thirteen are ranked or priced; the article's claim is that each is a count and not a preference.</li>
+<li>It is not claimed that Thomas precession and Thomas–Fermi are the same corner; they share a name and not a count.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Thirteen corners the Standard Model has are refused above $M_{\mathrm{VR}}$, and each refusal is a printed count.</li>
+<li>Ten of them print a zero: $f_\pi$, the quark mass, the number of vacua, the angle, the hard scale, the distribution function.</li>
+<li>Three print a fixed integer: $N_f=4$ twice, and the $46$-of-$62$ massless count.</li>
+<li>Two of the thirteen have a zero that closes the ratio itself: the critical limit and the de-gauging ray, where there is no direction to expand in.</li>
+<li>A refusal that can be printed is a theorem about the content, and the corpus's Knudsen refusal is the model.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Each corner the phase refuses is blocked by a number that can be printed — a zero or a fixed integer — so the list of refusals is a theorem about the content rather than a list of tastes.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The paragraph on each zero, the distinction between the two uses of $N_f=4$, the discussion of the two closed ratios, and the notation table.</li>
+</ul>
+<p>Kept: the four-part rule; the zeros table; the fixed-integer table; the instanton zero; the two cases; the Thomas distinction; what a printed refusal buys.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

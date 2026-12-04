@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Static Corner, Used and Never Named — Biquaternion Universe</title>
+  <meta name="description" content="Claim. on a configuration is exact above, because the phase&#x27;s backgrounds are static, and it is already inside the mean-field trace identity. No article…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-static-corner-used-and-never-named"><strong>The Static Corner, Used and Never Named</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-static-corner-used-and-never-named.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $v\to0$ on a configuration is exact above $M_{\mathrm{VR}}$, because the phase's backgrounds are static, and it is already inside the mean-field trace identity $\rho-3p=2\sum_i m_i^{2}\Xi_i^{2}$. No article counts it as a corner, and the reason is not a missing formula: a static configuration has an isotropic stress, so it has no shear, no transport coefficient and no response function, and Thomas precession — the obvious probe — needs a spin the phase's massless fermions do not have. The corner is exact, owes nothing, and a ledger of debts does not list an entry with no debt.</p>
+<p>$$
+\boxed{\;\rho-3p=2\sum_i m_i^{2}\Xi_i^{2},
+\qquad
+v\to0\ \text{on a configuration is exact above }M_{\mathrm{VR}}\ \text{and appears in no ledger}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-readings-of-math4-and-only-one-is-refused">1. Two readings of $v$, and only one is refused</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>reading</th>
+<th>what is at rest</th>
+<th>available?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a configuration</td>
+<td>the background</td>
+<td>yes, exactly</td>
+</tr>
+<tr>
+<td>a population</td>
+<td>the quanta</td>
+<td>no: 46 of 62 massless</td>
+</tr>
+</tbody>
+</table></div>
+<p>A static field can be built out of relativistic quanta, so the two readings do not conflict. The corpus's "the phase has no $v\to0$" is shorthand for the second and lets the first go unnamed.</p>
+<h3 id="2-the-identity-is-the-corners-product">2. The identity is the corner's product</h3>
+<p>$$
+\rho-3p=2\sum_i m_i^{2}\Xi_i^{2}.
+$$</p>
+<p>At $\Xi=0$ the right side is zero, so $\rho=3p$: the radiation equation of state, which is the same massless count that refuses the population limit. At $\Xi\neq0$ the departure from radiation is the mass term. A static limit removes the kinetic terms and leaves the potential, and the identity is that statement written thermodynamically.</p>
+<h3 id="3-an-equation-of-state-is-an-observable-a-configuration-is-not">3. An equation of state is an observable; a configuration is not</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>observable</th>
+<th>what it needs</th>
+<th>the corner has it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$p(\rho)$</td>
+<td>a homogeneous background</td>
+<td>yes, and it is the identity</td>
+</tr>
+<tr>
+<td>shear stress</td>
+<td>anisotropy</td>
+<td>no: isotropy forbids it</td>
+</tr>
+<tr>
+<td>shear viscosity</td>
+<td>a gradient</td>
+<td>no: no gradient</td>
+</tr>
+<tr>
+<td>conductivity</td>
+<td>a current</td>
+<td>no: no current</td>
+</tr>
+<tr>
+<td>precession</td>
+<td>spin and a frame</td>
+<td>no: massless fermions</td>
+</tr>
+</tbody>
+</table></div>
+<p>One number and no structure. That is what makes the corner unobservable rather than merely unappreciated.</p>
+<h3 id="4-what-would-make-it-a-corner">4. What would make it a corner</h3>
+<p>A wall, a boundary, a gradient, an impurity or a lattice would give the configuration a length or a direction. The phase has none: one vacuum, no boundary, a constant background, no source. The corner has nothing to be static about.</p>
+<h3 id="5-thomas-precession-needs-spin-mass-and-frame-in-one-field">5. Thomas precession needs spin, mass and frame in one field</h3>
+<p>Scalars have mass and frame, no spin. Weyl fields have spin, no mass and no frame. Connections have helicity, no frame. So the BMT equation has no carrier. The count is the number of fields with all three, and it is zero — the same $m_f=0$ that refuses the heavy-quark corner.</p>
+<h3 id="6-what-would-fill-it">6. What would fill it</h3>
+<p>A massive fermion. A Yukawa condensate below $M_{\mathrm{VR}}$ would give a rest frame and a precession rate, and the static corner would become observable. One field, two corners.</p>
+<h3 id="7-the-ledger-lists-debts">7. The ledger lists debts</h3>
+<p>Every named corner owes a remainder: $1.85\%$, $25\%$, an unpaid $(E/\Lambda)^{2}$, an unstated error, a tower. The static corner owes nothing, because it is exact. In a balance sheet, an entry with no debt is invisible. That is the structural reason it was never named, and the article's repair is one sentence rather than one article: the refusals of $v/c\to0$ should say "for a population".</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the static corner is useful; it is exact, and its only product is an equation of state already in the corpus.</li>
+<li>It is not claimed that the population limit is available; the 46 massless states still refuse it, and that article stands.</li>
+<li>It is not claimed that the corner is a limit in the technical sense; nothing goes anywhere, and $v=0$ is a property of the background.</li>
+<li>It is not claimed that the ledger is wrong to omit it; a ledger of debts is not an inventory, and the omission costs nothing in its own terms.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>$v\to0$ on a configuration is exact above $M_{\mathrm{VR}}$, because the backgrounds are static.</li>
+<li>The mean-field trace identity $\rho-3p=2\sum_i m_i^{2}\Xi_i^{2}$ already contains it: at $\Xi=0$ it gives $\rho=3p$.</li>
+<li>The corner has no article because it has no observable: isotropy forbids shear, no gradient means no transport, and precession needs a spin.</li>
+<li>Thomas precession is refused by the same $m_f=0$ that refuses the heavy-quark corner, so the static corner's probe is the same missing field.</li>
+<li>It was never named because it owes nothing, and a ledger of debts does not list an entry with no debt.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The static corner is exact, already contains the trace identity, and was never named because it owes nothing and produces no observable beyond the equation of state.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the identity's two limits, the table of candidate structures, the discussion of the Hessian as the corner's real product, and the notation table.</li>
+</ul>
+<p>Kept: the two readings of $v$; the identity as the corner's product; the observable census; what would make it a corner; the spin zero; the ledger argument.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

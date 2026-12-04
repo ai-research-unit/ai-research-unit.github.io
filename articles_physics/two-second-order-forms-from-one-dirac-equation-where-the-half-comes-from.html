@@ -120,6 +120,12 @@ the commutator, and the commutator is the field strength. There is no other sour
 <p><strong>The half.</strong> The $\tfrac12$ in front of $\sigma^{\mu\nu}F_{\mu\nu}$ is not put in by hand. It comes from the
 antisymmetrisation of $\gamma^\mu\gamma^\nu$, which is the only Lorentz-invariant way to pair the indices. The
 coefficient of the spin coupling is therefore fixed once the Dirac equation is fixed.</p>
+<p><strong>Why the square is not the same equation twice.</strong> The product
+$(i\not D+m)(i\not D-m)$ vanishes if either factor does, and the two factors are the particle and antiparticle
+branches. In a free theory the two branches have the same dispersion relation, $p^{2}=m^{2}$, and the square is
+degenerate. The field strength lifts the degeneracy: the commutator term adds $+e\sigma^{\mu\nu}F_{\mu\nu}/2$ to one
+branch and the same term with the opposite sign to the other, because the charge enters the covariant derivative with
+opposite sign. The two forms in the next section are that statement written in two-component language.</p>
 <h2 id="the-two-forms">The Two Forms</h2>
 <p>The double cut is the projection onto two-component spinors, and it can be done in two orders. The two orders give
 two second-order equations.</p>
@@ -155,6 +161,19 @@ evidence that it is not a convention.</p>
 <p><strong>Where the anomaly fits.</strong> The measured $g$ is $2.0023$, not $2$. The spin–orbit coefficient is $(g-1)/2$, which is
 $\tfrac12+0.00116$. The half is the $g=2$ part; the anomaly is the loop correction to it. The two are separate
 numbers, and the half is the larger.</p>
+<p><strong>The explicit coefficient.</strong> Writing the spin–orbit term as
+$-(e/2m^{2})(1/r)(dV/dr)\mathbf S\cdot\mathbf L$, and using $g=2$ so that $\mathbf S=\boldsymbol\sigma/2$, the
+coefficient of $\mathbf S\cdot\mathbf L$ is</p>
+<p>$$
+\frac{1}{2m^{2}}\frac{1}{r}\frac{dV}{dr}\times\frac{g-1}{2}\Big|_{g=2}=\frac{1}{4m^{2}}\frac{1}{r}\frac{dV}{dr}.
+$$</p>
+<p>The $\tfrac12$ is visible twice: once as the $\tfrac12$ in $(g-1)/2$ and once as the $\tfrac12$ in $\mathbf S$ for a
+spin-one-half carrier. A reader who counts only one of them gets a coefficient twice too large. That double counting
+is the commonest error with this term, and it is why the article prints the coefficient in one place and refers to
+it.</p>
+<p><strong>The magnitude in hydrogen.</strong> With $V=-Z\alpha/r$ the coefficient gives a $2P$ splitting of
+$\alpha^{4}m_ec^{2}/32$, which is $4.5\times10^{-5}$ eV, or $10.9$ GHz. That is the number the next section compares
+with the measurement, and it is the corner's remainder for a spin-one-half carrier in a Coulomb field.</p>
 <h2 id="the-measurement">The Measurement</h2>
 <p>The half is measurable because the spin–orbit term splits levels.</p>
 <p><strong>The hydrogen splitting.</strong> The $2P_{3/2}$–$2P_{1/2}$ splitting is $10.9$ GHz, or $4.5\times10^{-5}$ eV. The
@@ -193,6 +212,11 @@ factor of two.</p>
 <p><strong>Why the difference is not a convention.</strong> A convention changes a sign or a normalisation and leaves observables
 alone. The half changes the predicted splitting by a factor of two, and the splitting is measured. A convention
 cannot do that.</p>
+<p><strong>Why the antiparticle form is not $m\to-m$.</strong> Changing the sign of the mass in the particle equation changes the
+dispersion relation, so it does not give the antiparticle. The correct statement is that the two forms differ by the
+sign of the charge and the sign of the spin term together, which is charge conjugation. A positron in the same
+external potential therefore has a spin–orbit term of the same magnitude and the appropriate sign, and positronium's
+fine structure matches hydrogen's. The symmetry is a symmetry of the pair of forms, not of either form alone.</p>
 <h2 id="the-non-commutation">The Non-Commutation</h2>
 <p>The half is a consequence of non-commutation, and the non-commutation is worth stating as the article's mechanism.</p>
 <p><strong>The commutator.</strong> $[D_\mu,D_\nu]=-ieF_{\mu\nu}$ is nonzero whenever the field is nonzero. The spin term exists
@@ -205,6 +229,12 @@ commute with the spin term, and that non-commutation is the half. If the cuts co
 identical and the half would be absent.</p>
 <p><strong>What the density supplies.</strong> The density supplies $F_{\mu\nu}$ and the Dirac structure. It does not supply the
 half as a parameter; the half is computed from them. The measurement confirms the computation.</p>
+<p><strong>What a deviation from the half would look like.</strong> Three numbers are worth comparing. With the coefficient
+at $\tfrac12$ the $2P$ splitting is $10.9$ GHz, which is the measured value. With the coefficient at $1$ —
+spin precession without the Thomas half, $g-1=1$ — it is $21.8$ GHz, exactly twice, and the measurement
+excludes it at once. With the coefficient at $(g-2)/2=1.16\times10^{-3}$ it would be $25$ MHz, a factor
+$4.3\times10^{2}$ too small. The measurement also resolves the anomaly's own contribution,
+$10.9\ \mathrm{GHz}\times1.16\times10^{-3}=12.6$ MHz, so the same line fixes the half and measures $\alpha$.</p>
 <h2 id="the-refusal">The Refusal</h2>
 <p>The corner refuses three readings of the half.</p>
 <p><strong>It refuses "the half is a convention".</strong> The half changes an observable by a factor of two, and the observable is

@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Only Ratio the Phase Owns — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Eight of the nine limits are run by a quantity a process supplies. The ninth,, is run by the phase&#x27;s own two masses. It is the only internal mass…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-only-ratio-the-phase-owns"><strong>The Only Ratio the Phase Owns</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-only-ratio-the-phase-owns.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Eight of the nine limits are run by a quantity a process supplies. The ninth, $\mu_\Xi/(\mu_\Xi+4\mu_s)\to0$, is run by the phase's own two masses. It is the only internal mass ratio the density has, and it freezes the trace direction of the matrix while letting fifteen components fluctuate: a Born–Oppenheimer split inside a single row, not a deletion of the row. Its other end, at ratio one, is $\mu_s=0$, where all sixteen scalars are degenerate and the quadratic sector has an accidental $\mathrm{O}(16)$.</p>
+<p>$$
+\boxed{\;r\equiv\frac{\mu_\Xi}{\mu_\Xi+4\mu_s}\to0:\ \text{one direction frozen, fifteen fluctuating},
+\qquad
+r=1\iff\mu_s=0\iff\text{sixteen degenerate}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-only-small-parameter-the-theory-supplies">1. The only small parameter the theory supplies</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>limit</th>
+<th>small parameter</th>
+<th>from a process?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>classical</td>
+<td>$h/2\pi$</td>
+<td>the constant, not the value</td>
+</tr>
+<tr>
+<td>short-wavelength</td>
+<td>$\varepsilon$</td>
+<td>no, a velocity</td>
+</tr>
+<tr>
+<td>low-energy</td>
+<td>$p/\Lambda$</td>
+<td>yes, a momentum</td>
+</tr>
+<tr>
+<td>mean-field</td>
+<td>$1/N$</td>
+<td>no, the group, and $N=4$</td>
+</tr>
+<tr>
+<td>strong-coupling</td>
+<td>$1/g_4$</td>
+<td>the slot, not the value</td>
+</tr>
+<tr>
+<td>decoupling</td>
+<td>$E/\mu_\Xi$</td>
+<td>yes, an energy</td>
+</tr>
+<tr>
+<td>trace-mode</td>
+<td>$\mu_\Xi/(\mu_\Xi+4\mu_s)$</td>
+<td><strong>no: two masses</strong></td>
+</tr>
+<tr>
+<td>high-temperature</td>
+<td>$\mu_\Xi/T$</td>
+<td>yes, a temperature</td>
+</tr>
+<tr>
+<td>homogeneous</td>
+<td>$\partial^{2}/m^{2}$</td>
+<td>yes, a variation</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only the seventh row has no process quantity in it. A limit in a process quantity says <em>this probe is at low energy</em>; a limit in a parameter ratio says <em>this theory has two scales far apart</em>.</p>
+<h3 id="2-one-ratio-and-no-second">2. One ratio, and no second</h3>
+<p>A parameter ratio needs two comparable parameters. The phase has one coupling, two masses, four quartics. The masses compare with each other; the coupling compares with nothing; the quartics are dimensionless. So there is exactly one such ratio.</p>
+<h3 id="3-the-two-ends">3. The two ends</h3>
+<p>$$
+r=\frac{\mu_\Xi}{\mu_\Xi+4\mu_s}.
+$$</p>
+<p>For $\mu_s&gt;0$, $0&lt;r&lt;1$; at $\mu_s=0$, $r=1$; for $-\mu_\Xi/4&lt;\mu_s&lt;0$, $r&gt;1$. The corner is $r\to0$, i.e. $\mu_s\to+\infty$ at fixed $\mu_\Xi$. The $r&gt;1$ region is not part of it, and the symmetric minimum requires $\mu_\Xi+4\mu_s&gt;0$.</p>
+<h3 id="4-freezing-one-direction">4. Freezing one direction</h3>
+<p>As $r\to0$ the trace direction becomes infinitely heavy and sits at $\varphi=0$, so the matrix is constrained to be traceless and fifteen components remain. The quartics survive: $\lambda_3$ and $\lambda_4$ carry a factor $\operatorname{tr}\Xi$ and vanish at $\varphi=0$, while $\lambda_1$ and $\lambda_2$ become invariants of $\Xi_{0}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>before</th>
+<th>after $r\to0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fluctuating components</td>
+<td>$16$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>frozen components</td>
+<td>$0$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>quadratic term</td>
+<td>two eigenvalues</td>
+<td>$\mu_\Xi\operatorname{tr}\Xi_{0}^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-a-split-inside-a-row-not-a-deletion">5. A split inside a row, not a deletion</h3>
+<p>The mass row keeps both coefficients. The limit makes one direction heavy; it does not remove the row. Row count, constant count and vertex-type count are unchanged. A case would set $\mu_s=0$ and delete the term; the limit sends the ratio and keeps the term, which is why it owes a remainder and the case owes none.</p>
+<h3 id="6-the-other-end-is-a-symmetry">6. The other end is a symmetry</h3>
+<p>At $\mu_s=0$ the mass term is $\mu_\Xi\operatorname{tr}\Xi^{2}$, invariant under $\Xi\to O\Xi O^{T}$ for $O\in\mathrm{O}(16)$. The quartics $\lambda_1$ and $\lambda_2$ preserve it; $\lambda_3$ and $\lambda_4$ single out the trace and break it. So the degeneracy gives an accidental $\mathrm{O}(16)$ of the quadratic sector, and whether the full potential has it depends on two unvalued couplings. The symmetry is not a property of the content; it is a property of one value of one parameter.</p>
+<h3 id="7-a-hierarchy-can-be-stated-not-measured">7. A hierarchy can be stated, not measured</h3>
+<p>Above $M_{\mathrm{VR}}$ no parameter has a measured value, so no hierarchy is data. But $r\ll1$ is a statement about the phase's own spectrum: the trace direction is much heavier than the traceless ones. The phase cannot say how much, but the statement has a definite meaning and a definite endpoint theory — the fifteen-component traceless matrix.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that $\mu_s$ has a value or a sign; the ratio's numerical position is unknown, and the $r&gt;1$ region is a different regime.</li>
+<li>It is not claimed that the accidental $\mathrm{O}(16)$ is a symmetry of the phase; it is a symmetry of the quadratic sector at one value of one parameter, and the quartics may break it.</li>
+<li>It is not claimed that the freeze changes the content; the row, the constants and the vertex types are the same before and after.</li>
+<li>It is not claimed that the phase predicts a hierarchy; it has a slot for one and no mechanism that fills it.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The trace-mode limit's small parameter is $\mu_\Xi/(\mu_\Xi+4\mu_s)$, made only of the phase's two masses.</li>
+<li>That makes it the one limit of the nine not run by a quantity a process supplies.</li>
+<li>As the ratio goes to zero, the trace direction freezes and fifteen components fluctuate, inside a single row.</li>
+<li>At ratio one the two masses coincide, and the quadratic sector acquires an accidental $\mathrm{O}(16)$.</li>
+<li>The ratio is the only place above $M_{\mathrm{VR}}$ where a hierarchy can be stated rather than measured.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The phase's only internal ratio of two masses runs a limit whose small parameter the theory supplies rather than a process, freezing one scalar direction and degenerating into an accidental $\mathrm{O}(16)$ at the other end.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Born–Oppenheimer discussion in full, the table of the quartic sector after the freeze, the argument about what the hierarchy statement does and does not buy, and the notation table.</li>
+</ul>
+<p>Kept: the nine-limit comparison; the uniqueness argument; the two ends; the freeze; the split-versus-deletion point; the accidental symmetry; the stated-not-measured hierarchy.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

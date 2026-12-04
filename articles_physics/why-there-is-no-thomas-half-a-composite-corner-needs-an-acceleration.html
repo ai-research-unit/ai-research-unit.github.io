@@ -206,6 +206,32 @@ degenerate, and a degenerate composite is an intersection.</p>
 </tbody>
 </table></div>
 <p>The last row is the article's result, and it is a counting result rather than an approximation.</p>
+<h2 id="origin-of-the-model">Origin of the Model</h2>
+<p>The composite corner's origin is the Baker–Campbell–Hausdorff series, and the series' first commutator is the number
+the corner is named for.</p>
+<p><strong>The BCH series.</strong> Two exponentials compose by</p>
+<p>$$
+e^{A}e^{B}=\exp\!\left(A+B+\tfrac12[A,B]+\tfrac1{12}[A,[A,B]]-\tfrac1{12}[B,[A,B]]+\cdots\right),
+$$</p>
+<p>and the corner's $\tfrac12$ is the coefficient of the first commutator. Everything the composite corner says is a
+statement about that commutator: it is nonzero, it is of the same order as the terms it corrects, and it is what makes
+the two limits not commute.</p>
+<p><strong>Which commutator.</strong> The two exponentials that fail to commute are a boost $K$ and a boost along a direction the
+velocity has turned into. The turn is supplied by an acceleration, so the second generator is
+$\dot K\propto a$. The commutator is then $[K,\dot K]$, and it is a rotation about $\hat{\mathbf v}\times\mathbf a$.
+With no force there is no acceleration, $\dot K=0$, the commutator vanishes, and the BCH series is $A+B$ exactly.</p>
+<p><strong>The size.</strong> For two small boosts of rapidities $\theta_1,\theta_2$ at angle $\phi$ the rotation angle is
+$\Omega\approx\tfrac12\theta_1\theta_2\sin\phi$. At $\theta_1=\theta_2=0.1$ and $\phi=\pi/2$ this is
+$\Omega=5.0\times10^{-3}$ rad $=0.29°$. The layer's value is zero, and the gap is the whole content of the missing
+half.</p>
+<p><strong>Why the count of corners is what it is.</strong> Each coordinate of the display's six supplies one corner, and the
+seventh is the composite of two of them — the one that exists only because the two limits do not commute. The layer's
+four coordinates supply four corners and no composite, because the quantity that would make two of them fail to
+commute, an acceleration, is absent from every trajectory. The arithmetic of the corner count is therefore the
+arithmetic of the commutators, and the layer's commutator is zero.</p>
+<p><strong>What the origin refuses.</strong> A corner that is composite in name only. A composite corner must be built from two
+limits that fail to commute; if they commute, the composite is one of the two and the count does not increase. The
+layer's count is four on four for that reason and not for a reason of taste.</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The commutator. $[K_i,K_j]=-i\epsilon_{ijk}J_k$, so two non-collinear boosts close onto a rotation.</li>
@@ -255,6 +281,18 @@ acceleration it multiplies is absent.</p>
 <td>$\theta$</td>
 <td>rapidity</td>
 </tr>
+<tr>
+<td>$K$</td>
+<td>the boost generator</td>
+</tr>
+<tr>
+<td>$\dot K$</td>
+<td>its rate of change, proportional to the acceleration</td>
+</tr>
+<tr>
+<td>$[K,\dot K]$</td>
+<td>the commutator that is the rotation</td>
+</tr>
 </tbody>
 </table></div>
 <h2 id="further-reading">Further Reading</h2>
@@ -264,6 +302,7 @@ acceleration it multiplies is absent.</p>
 <li><a href="../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html">The Force-Free Trajectory: The Guidance Equation With No Connection</a>. The straight line.</li>
 <li><a href="../articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html">Four Corners on Four Coordinates: The Only Category Without a Composite</a>. The count this article explains.</li>
 <li><a href="../articles_physics/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html">The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation in Biquaternionic Form</a>. The equation with the $\tfrac12$ in it.</li>
+<li><a href="../articles_physics/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html">The Wigner Rotation and the Information Content of a Boost</a>. The same commutator without the acceleration.</li>
 </ul>
       </div>
     </main>

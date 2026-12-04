@@ -80,7 +80,7 @@ $1/N$, and the factorisation is the first sign of the master field. The free lay
 factorisation still there, is it exact, and what plays the role of the master field?</p>
 <p><strong>The claim.</strong> For a Gaussian measure the colour-singlet four-point function factorises at <strong>finite</strong> $N_c$, not
 merely at leading order: factorisation is Wick's theorem applied to $N_c$ independent copies, not a resummation of
-planar diagrams. The $1/N$ series of a singlet correlator terminates at its first term and $F=N_cF_1$ exactly. What
+planar diagrams. The $1/N$ series of a singlet correlator terminates at its second term and $F=N_cF_1$ exactly. What
 QCD reaches only asymptotically is an identity here.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
@@ -177,6 +177,38 @@ and not about the limit.</p>
 identity holds at every $N$, and the corner only labels it. That is a different relation between corner and result
 from every other article in the series, and it is the reason this one belongs to the "from the element to the fluid
 equations" slot.</p>
+<h2 id="the-chain">The Chain</h2>
+<p>The chain from the element to the fluid is one computation, and the computation shows exactly how far the identity
+reaches. It is further than a slogan and shorter than a theorem.</p>
+<p><strong>The single-trace operator.</strong> Take one quark flavour and the colour-singlet bilinear
+$\mathcal O(x)=\sum_{i}\bar q_i(x)q_i(x)$, with the Gaussian two-point function
+$\langle\bar q_i(x)q_j(y)\rangle=\delta_{ij}G(x-y)$. Wick's theorem gives two pairings:</p>
+<p>$$
+\langle\mathcal O(x)\mathcal O(y)\rangle
+=N_c^{2}\,G^{2}\ \mp\ N_c\,G^{2},
+$$</p>
+<p>the first from the colour indices contracting within each bilinear (the disconnected piece) and the second from the
+indices contracting across (the exchange). The relative size of the second is $1/N_c=0.333$ at $N_c=3$.</p>
+<p><strong>What the two terms mean.</strong> The first is the product of the two one-point functions, $N_c^{2}G^{2}$; the second is
+connected. So the connected four-point function is $O(N_c)$ and the ratio of connected to disconnected is
+$1/N_c$ — not zero. Factorisation is therefore <em>asymptotic</em> in the free theory as well, with a first correction whose
+coefficient is exactly known.</p>
+<p><strong>And that is the point.</strong> In QCD the same ratio is $1/N_c$ at leading order, with a further series of planar
+corrections and then a non-planar tail. Here the series has exactly two terms:</p>
+<p>$$
+\langle\mathcal O\mathcal O\rangle
+=N_c^{2}G^{2}\left(1\mp\frac{1}{N_c}\right),
+$$</p>
+<p>and nothing beyond the bracket. The $1/N$ series terminates at its second term because a Gaussian has no vertices to
+build a third. What QCD reaches only asymptotically, the layer reaches in closed form: the coefficient of every
+power that exists is known, and the powers that do not exist are absent rather than small.</p>
+<p><strong>The free energy.</strong> The vacuum free energy of $N_c$ copies is $\log\det(G^{-1}\otimes\mathbf 1_{N_c})=N_c\log\det G^{-1}$,
+so $F=N_cF_1$ exactly, with no correction at all. The difference between the two statements is worth keeping straight:
+the free energy is <em>linear</em> in $N_c$ with no remainder, while a four-point function carries the one correction above.
+Extensivity is exact; factorisation is asymptotic with a known coefficient.</p>
+<p><strong>What the chain refuses.</strong> A non-planar term. A handle on a ribbon graph costs $1/N_c^{2}=0.111$, and there is no
+ribbon graph, so the coefficient is zero rather than small. That is the one place the layer is <em>simpler</em> than the
+strong sector rather than merely degenerate.</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The pairings. Four points have three pairings, and Wick's theorem gives exactly three terms.</li>
@@ -192,7 +224,7 @@ equations" slot.</p>
 <h2 id="summary">Summary</h2>
 <p>For a Gaussian measure the colour-singlet four-point function factorises exactly, at every $N_c$. The factorisation
 is Wick's theorem applied to independent copies, not a resummation of planar diagrams.</p>
-<p>The $1/N$ series of a singlet correlator therefore terminates at its first term, and the free energy is $N_c$ times
+<p>The $1/N$ series of a singlet correlator therefore terminates at its second term, and the free energy is $N_c$ times
 its one-colour value. The colour entropy is $\ln N_c$, exact.</p>
 <p>What the strong sector reaches only asymptotically, this layer has as an identity. That is the mean-field corner's
 content: the master field is not a limit, it is the measure.</p>
@@ -234,6 +266,7 @@ content: the master field is not a limit, it is the measure.</p>
 <li><a href="../articles_physics/the-informational-sector-composition-entanglement-and-entropy.html">The Informational Sector: Composition, Entanglement and Entropy</a>. The content count that factorisation makes additive.</li>
 <li><a href="../articles_physics/the-free-effective-theory-the-leading-term-and-the-interaction-sized-error.html">The Free Effective Theory: The Leading Term and the Interaction-Sized Error</a>. The other place where a series terminates.</li>
 <li><a href="../articles_physics/the-planar-limit-and-the-two-small-parameters-at-n-equals-three.html">The Planar Limit and the Two Small Parameters at $N=3$</a>. The expansion this identity replaces.</li>
+<li><a href="../articles_physics/the-chain-of-qcd-the-generating-functional-the-colour-trace-and-the-cross-section.html">The Chain of QCD: The Generating Functional, the Colour Trace and the Cross Section</a>. Where the planar series is infinite.</li>
 </ul>
       </div>
     </main>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$ — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The sixteen scalars sit at two eigenvalues, fifteen times and once, so the limit decouples in two steps. Which step comes first is the sign of, a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-thresholds-in-one-row-the-decoupling-limit-above-math0"><strong>Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$</strong></h1>
+<p>----&gt; <a href="../articles_physics/two-thresholds-in-one-row-the-decoupling-limit-above-m-vr.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The sixteen scalars sit at two eigenvalues, $\mu_\Xi$ fifteen times and $\mu_\Xi+4\mu_s$ once, so the limit $E/\mu_\Xi\to0$ decouples in two steps. Which step comes first is the sign of $\mu_s$, a number the phase does not have, so the order is unknown while the two thresholds are exact. The endpoint is the no-scalar case plus the dimension-six tower the matching induces: two rows, three vertex types and one constant at leading order. It is the only one of the nine limits whose effective content differs from the density's.</p>
+<p>$$
+\boxed{\;\mathrm{Spec}\,M^{2}_{\Xi}\big|_{\Xi=0}
+=\underbrace{\{\mu_\Xi,\dots,\mu_\Xi\}}_{15}\ \cup\ \{\mu_\Xi+4\mu_s\},
+\qquad
+\frac{E}{\mu_\Xi}\to0\ \text{in two steps, in the order }\operatorname{sign}(\mu_s)\text{ fixes}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-row-two-invariants-two-eigenvalues">1. One row, two invariants, two eigenvalues</h3>
+<p>$$
+V_{2}=\mu_\Xi\operatorname{tr}\Xi^{2}+\mu_s\bigl(\operatorname{tr}\Xi\bigr)^{2}
+=\mu_\Xi\operatorname{tr}\Xi_{0}^{2}+\bigl(\mu_\Xi+4\mu_s\bigr)\varphi^{2},
+$$</p>
+<p>with $\Xi=\Xi_{0}+(\varphi/2)\mathbb{1}$ and $\operatorname{tr}\Xi_{0}=0$. The traceless block is fifteen components at $\mu_\Xi$; the trace direction is one component at $\mu_\Xi+4\mu_s$. The $4$ is the trace of the identity in four dimensions.</p>
+<h3 id="2-the-count-closes">2. The count closes</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>direction</th>
+<th>components</th>
+<th>eigenvalue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>traceless</td>
+<td>$15$</td>
+<td>$\mu_\Xi$</td>
+</tr>
+<tr>
+<td>trace</td>
+<td>$1$</td>
+<td>$\mu_\Xi+4\mu_s$</td>
+</tr>
+</tbody>
+</table></div>
+<p>Fifteen and one is sixteen, and there is no other quadratic invariant, so the sector is degenerate only if $\mu_s=0$.</p>
+<h3 id="3-the-sign-of-math17-orders-the-crossings">3. The sign of $\mu_s$ orders the crossings</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>$\mu_s$</th>
+<th>trace against the rest</th>
+<th>first frozen</th>
+<th>second frozen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$&gt;0$</td>
+<td>heavier</td>
+<td>trace at $\mu_\Xi+4\mu_s$</td>
+<td>fifteen at $\mu_\Xi$</td>
+</tr>
+<tr>
+<td>$=0$</td>
+<td>degenerate</td>
+<td>all sixteen</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$&lt;0$</td>
+<td>lighter</td>
+<td>fifteen at $\mu_\Xi$</td>
+<td>trace at $\mu_\Xi+4\mu_s$</td>
+</tr>
+</tbody>
+</table></div>
+<p>All three leave $\Xi=0$ a minimum provided $\mu_\Xi&gt;0$ and $\mu_\Xi+4\mu_s&gt;0$, which is the corpus's own stability condition.</p>
+<h3 id="4-the-intermediate-theory-depends-on-the-unknown">4. The intermediate theory depends on the unknown</h3>
+<p>If the trace freezes first, an intermediate regime has a traceless matrix and fifteen scalars. If the fifteen freeze first, the intermediate regime is one trace mode. Different content, different symmetry, different dimension-six operators. The unknown sign is not cosmetic.</p>
+<h3 id="5-the-endpoint-is-a-case-plus-a-tower">5. The endpoint is a case plus a tower</h3>
+<p>Remove the scalars and the density leaves two rows, three vertex types and one constant at leading order. Integrating them out also induces four-fermion operators $\bar\xi\xi\bar\xi\xi$ and mixed operators at dimension six, with coefficients built from $\mu_\Xi$, $\mu_s$ and the Yukawa numbers. The tower is the remainder; it adds no parameter.</p>
+<h3 id="6-the-only-one-of-the-nine-whose-content-moves">6. The only one of the nine whose content moves</h3>
+<p>Eight limits hold the field list. The low-energy limit moves operators, the high-temperature limit removes the vacuum, and only decoupling removes fields at fixed temperature and vacuum. That is not a defect: it is what a decoupling limit is for.</p>
+<h3 id="7-why-it-is-a-limit-and-not-a-second-theory">7. Why it is a limit and not a second theory</h3>
+<p>A second origin arrives with a new parameter list. This arrives with the same ten constants and a remainder, because the tower's coefficients are functions of parameters already present. Direction matters too: $\mu_\Xi\to\infty$ leaves the count fixed, while a parameter sent to zero deletes a row.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that $\mu_s$ has a value, a sign, or a preferred sign; the order of the thresholds is genuinely unknown.</li>
+<li>It is not claimed that the tower is computed; it is named, located at dimension six, and suppressed by $1/\mu_\Xi^{2}$.</li>
+<li>It is not claimed that the endpoint is the empty theory; the connection and fermion rows stand, and the tower sits behind them.</li>
+<li>It is not claimed that the limit prints a number; its error is $(E/\mu_\Xi)^{2}$, symbolic.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The scalar mass row produces two eigenvalues, $\mu_\Xi$ fifteen times and $\mu_\Xi+4\mu_s$ once.</li>
+<li>A single decoupling limit therefore has two thresholds, and the order is the sign of $\mu_s$.</li>
+<li>The phase has no value for $\mu_s$, so the two thresholds are exact and their sequence is not.</li>
+<li>The endpoint is the no-scalar case plus the dimension-six tower that matching induces.</li>
+<li>It is the only one of the nine limits whose effective field content differs from the density's, which is exactly what a decoupling limit is for.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One scalar mass row gives two eigenvalues, so decoupling happens in two steps whose order nobody knows, and the endpoint is the no-scalar case plus a tower rather than a second theory.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the decomposition, the table of the nine limits, the three answers to the HQET objection, and the section on what the limit cannot say.</li>
+</ul>
+<p>Kept: the two eigenvalues and their $4\mu_s$ shift; the sign table; the intermediate-theory dependence; the endpoint as case plus tower; the unique-content claim; the limit-versus-origin distinction.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

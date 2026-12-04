@@ -107,6 +107,12 @@ the exact non-relativistic spectrum. The condition reproduces the Balmer formula
 also exact. The half-integer offset is the same $\tfrac12$ as in the hydrogen case.</p>
 <p><strong>What that means.</strong> In two problems the corner's rule is the exact spectrum. The article asks why those two, and the
 answer is a property of the expansion, not of the rule.</p>
+<p><strong>Why a closed orbit is needed at all.</strong> The condition integrates the momentum over a period, so it presupposes a
+period. In a central potential the bound orbits are closed only for $V\propto1/r$ and $V\propto r^{2}$: that is
+Bertrand's theorem, and it is the same pair that appears in the table below. The coincidence is worth naming. The two
+potentials whose WKB expansion terminates are the two whose classical orbits close, and both facts trace to the same
+property, that the momentum is the square root of a quadratic in the right variable. One statement is about the phase
+integral and the other about the orbit; the algebra behind them is one.</p>
 <h2 id="the-expansion-stops">The Expansion Stops</h2>
 <p>The WKB expansion is a series in $\hbar$, and for two potentials the series terminates at its first term.</p>
 <p><strong>The expansion.</strong> Write the wavefunction as $\exp(iS/\hbar)$ and expand $S=S_0+\hbar S_1+\hbar^{2}S_2+\cdots$. The
@@ -120,6 +126,12 @@ centrifugal term shifted, $S_0'$ is again the square root of a quadratic in $1/r
 is a power of the Schwarzian. The expansion does not merely converge fast; it stops.</p>
 <p><strong>The third potential.</strong> For $V\propto r^{4}$ the Schwarzian is nonzero, the series continues, and the condition is
 asymptotic. The corner is then approximately right, not exact.</p>
+<p><strong>What terminates means.</strong> It does not mean that the series converges quickly. It means that every correction
+after the leading term is identically zero, because each is a power of the Schwarzian and the Schwarzian vanishes. For
+the oscillator and the Coulomb problem the exact wavefunctions are known, and their logarithms have exactly the form
+the eikonal ansatz assumes. For the quartic potential the first correction is nonzero and of relative size $1/n$ at
+level $n$, so the condition is right to a per cent at $n=100$ and wrong at $n=1$. The difference between the two
+columns is not a rate of convergence; it is zero versus nonzero.</p>
 <h2 id="the-table">The Table</h2>
 <p>The comparison is short and decisive.</p>
 <div class="table-scroll"><table>
@@ -165,6 +177,12 @@ Bohr–Sommerfeld quantum.</p>
 asymptotic expansion. It is approximately right and exactly wrong at the turning points.</p>
 <p><strong>What the table says.</strong> Exactness is not a property of the rule; it is a property of the potential's Schwarzian
 and its turning-point count.</p>
+<p><strong>The claim needs a qualifier.</strong> "Two and only two" is true among power-law potentials. It is false as a statement
+about all potentials, because the Morse potential and the Pöschl–Teller potential are also WKB-exact: their momenta
+are square roots of quadratics in a suitably transformed variable, so their Schwarzians vanish for the same reason.
+The honest form of the title is therefore "the two actions whose expansion terminates among the potentials a density
+generates", and the corpus's power-law potentials are the ones that matter here. A reader who quotes "two" without
+the qualifier has quoted a theorem about a family as if it were a theorem about all potentials.</p>
 <h2 id="what-survives">What Survives</h2>
 <p>Two potentials survive, and the article's title is the count.</p>
 <p><strong>The oscillator.</strong> Exact for every level, with the half-integer offset. The offset is the same $\tfrac12$ that
@@ -176,6 +194,12 @@ point gives no condition at all. The two survivors are the two actions whose exp
 points.</p>
 <p><strong>Why the corpus cares.</strong> The exactness of the corner in these two cases is the reason the old quantum theory worked
 where it did. It is also the reason the corner cannot be trusted elsewhere without an error estimate.</p>
+<p><strong>What a wrong Maslov index would cost.</strong> For the oscillator the condition with $\gamma=\tfrac12$ gives
+$E_0=\tfrac12\hbar\omega$; with $\gamma=0$ it gives $E_0=0$, and the zero-point energy disappears from the
+spectrum entirely. For hydrogen the same error shifts the whole ladder, because $\gamma$ enters the index
+and not the series: the levels move by a fixed fraction of the binding rather than by a term that shrinks.
+The offset is therefore not a convention of the condition but the difference between the measured spectrum
+and a spectrum that does not exist.</p>
 <h2 id="the-langer-correction">The Langer Correction</h2>
 <p>The Coulomb case is exact only after a substitution, and the substitution is part of the corner's content.</p>
 <p><strong>The radial equation.</strong> Writing the wavefunction as $u(r)/r$ turns the three-dimensional problem into a
@@ -198,6 +222,11 @@ derivatives, not from a turning point.</p>
 ratio of a commutator to an orbital term. The corpus should not identify them.</p>
 <p><strong>Why the number recurs.</strong> Half-integers appear wherever a square root is taken across a turning point or a sign is
 flipped across a commutator. The recurrence is a fact about the algebra, not about a single corner.</p>
+<p><strong>The two halves are not one fact.</strong> The Maslov $\tfrac12$ and the Thomas $\tfrac12$ are numerically equal and
+conceptually unrelated. The first counts the phase lost at a smooth turning point, a quarter cycle each for two
+turning points. The second is the ratio of the commutator of covariant derivatives to the orbital term in the Dirac
+square. Both arise from a square root and both land on $\tfrac12$, and neither constrains the other. The corpus should
+say so, because a reader who sees the same number twice will assume a relation.</p>
 <h2 id="the-refusal">The Refusal</h2>
 <p>The corner refuses three generalisations.</p>
 <p><strong>It refuses "the condition is exact for solvable potentials".</strong> The harmonic oscillator and the Coulomb problem are
@@ -209,6 +238,11 @@ computable property of the potential.</p>
 one turning point there is no offset, and for four turning points the rule changes.</p>
 <p><strong>What remains.</strong> The condition is exact for $r^{2}$ and $-1/r$, and the boundary of its exactness is the vanishing
 of the Schwarzian. That boundary can be drawn, and the article has drawn it.</p>
+<p><strong>One condition, three names.</strong> The Bohr–Sommerfeld condition is the leading WKB quantization, is the quantisation
+of the adiabatic invariant $\oint p\,dq$, and is the old quantum theory's rule. Three names for one statement, and the
+article's exactness claim applies to all three equally: wherever the expansion terminates, the adiabatic invariant is
+exactly quantised, and wherever it does not, all three are asymptotic together. The corpus should use the names
+interchangeably only after saying which potential it is talking about.</p>
 <h2 id="what-this-article-adds">What This Article Adds</h2>
 <p>The corpus uses the Bohr–Sommerfeld condition in the semiclassical article and quotes the hydrogen spectrum in the
 hydrogen article. What is not already there is the reason the condition is exact in exactly two cases: the expansion

@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Limit the One Computed Number Lives In — Biquaternion Universe</title>
+  <meta name="description" content="The question. The phase has one computed quantum number: the coefficient on in the one-loop potential. Every other number in the phase is either imported…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-limit-the-one-computed-number-lives-in"><strong>The Limit the One Computed Number Lives In</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-limit-the-one-computed-number-lives-in_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The phase has one computed quantum number: the coefficient $0.0570\,\lambda_1^{2}$ on
+$\rho^{4}\ln\rho^{2}$ in the one-loop potential. Every other number in the phase is either imported, counted, or
+symbolic. A number used that heavily ought to come with a statement of the approximation it was computed in. Which
+limit is that, and what is its error?</p>
+<p><strong>The claim.</strong> The number lives in the homogeneous limit, $\partial^{2}/m^{2}\to0$. That limit keeps $V(\rho)$ to all
+orders in $\rho$ and drops only $Z(\rho)$, the field-dependence of the kinetic normalisation. It is <em>not</em> the
+derivative cut: the cut truncates at dimension four and therefore keeps $Z(\rho)$, which is a dimension-four object,
+while the homogeneous limit drops $Z(\rho)$'s field dependence and keeps every power of $\rho$ in the potential.
+Inside the homogeneous limit the coefficient is exact, because a constant background is exactly the assumption under
+which the Hessian was computed. The limit's error on that coefficient is nowhere stated in the corpus.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;V_{\mathrm{eff}}(\rho)=V(\rho)+0.0570\,\lambda_1^{2}\,\rho^{4}\ln\frac{\rho^{2}}{\mu^{2}}
++O\!\left(\frac{\partial^{2}}{m^{2}}\right),
+\qquad
+\text{keep }V(\rho)\text{ to all orders},\ \text{drop }Z(\rho)\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the one-loop calculation; the Hessian, its diagonalisation and the coefficient
+$0.0570$ are the one-loop potential article's, and they are cited and not re-derived. It is not the derivative cut's
+article, although the two limits are compared. It is not a claim that the limit's error is small; it is a claim that
+the error is unstated, and that the difference matters.</p>
+<p><strong>Standing.</strong> Eleven rows, seven vertex types, ten constants. The coefficient is built from $\lambda_1$, one of the
+four quartics, and $\lambda_1$ has no value; the number $0.0570$ is the coefficient of the logarithm and is
+scheme-independent. The background is the identity direction $\Xi_{0}=(\rho/2)\mathbb{1}$, the phase's most symmetric
+point. $\mu_\Xi$ and $\mu_s$ do not enter the coefficient; they enter the mass at which the logarithm is evaluated,
+and the scheme removes the constant and the $-\tfrac32$.</p>
+<h2 id="two-truncations-that-look-alike">Two Truncations That Look Alike</h2>
+<p>The derivative cut and the homogeneous limit both drop terms with derivatives, and it is easy to use one's name for
+the other's work. They truncate different axes.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th></th>
+<th>derivative cut</th>
+<th>homogeneous limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>small parameter</td>
+<td>$p/\Lambda$</td>
+<td>$\partial^{2}/m^{2}$</td>
+</tr>
+<tr>
+<td>coordinate</td>
+<td>mass dimension</td>
+<td>derivative order per field</td>
+</tr>
+<tr>
+<td>what it keeps</td>
+<td>every operator of dimension $\le4$</td>
+<td>$V(\rho)$ to all orders in $\rho$</td>
+</tr>
+<tr>
+<td>what it drops</td>
+<td>every operator of dimension $&gt;4$</td>
+<td>$Z(\rho)$'s field dependence, and higher derivatives</td>
+</tr>
+<tr>
+<td>does it keep $Z(\rho)$?</td>
+<td>yes: it is dimension four</td>
+<td>no: it multiplies $(\partial\rho)^{2}$</td>
+</tr>
+<tr>
+<td>endpoint</td>
+<td>a truncated density</td>
+<td>a constant background</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table's middle rows are the article. $Z(\rho)$ is a dimensionless function of the field multiplying the
+dimension-four operator $(\partial\rho)^{2}$. The derivative cut counts dimension, so it keeps $Z(\rho)$ in full. The
+homogeneous limit counts derivatives per field, so it drops $Z(\rho)$'s field dependence and keeps only its value at
+the background. One limit's kept term is the other's dropped term, and neither is a correction to the other.</p>
+<p><strong>Why the confusion is natural.</strong> Both are called "the derivative expansion" in some of the literature, and both are
+used to reduce an effective action to a potential. The difference is what one wants the potential <em>for</em>: the cut wants
+the density's operator list at low energy, and the homogeneous limit wants the potential's coefficient at a constant
+background. The first is a statement about the theory's content; the second is a statement about a configuration.</p>
+<p><strong>What the derivative cut does with the potential.</strong> It keeps the quartic terms, because they are dimension four, and
+it drops the dimension-six terms. It does not drop the $\rho$-dependence of the quartics; that would be a different
+move. So the cut leaves $V(\rho)$ exact <em>at dimension four</em> and truncates above, while the homogeneous limit leaves
+$V(\rho)$ exact <em>at all dimensions</em> and truncates in derivatives. The two are orthogonal.</p>
+<h2 id="what-math34-is">What $Z(\rho)$ Is</h2>
+<p>The one-loop effective action, before any limit, has the shape</p>
+<p>$$
+\Gamma[\rho]=\int d^{4}x\left[-V_{\mathrm{eff}}(\rho)+\tfrac12 Z(\rho)\,(\partial\rho)^{2}
++W(\rho)\,(\partial\rho)^{4}+\cdots\right],
+$$</p>
+<p>with $Z$ dimensionless and field-dependent. The first term is the potential, the second is the kinetic normalisation,
+and the dots are higher-derivative operators.</p>
+<p><strong>What $Z(\rho)$ does.</strong> It makes the kinetic term non-canonical: the speed of a small fluctuation around the
+background depends on where the background sits. A canonically normalised field would have $Z=1$; here $Z=1+c\ln(\rho/\mu)+\cdots$
+at one loop, and the logarithm is the same one that appears in the potential.</p>
+<p><strong>Why the homogeneous limit drops it and not the potential.</strong> At a strictly constant background every derivative
+vanishes, so every term with a derivative vanishes, and the potential is all that is left. But the limit is used to
+<em>read</em> the potential's coefficient, not to define a theory with no derivatives: the kinetic term is restored at the
+next order, with $Z$ evaluated at the background. So the honest statement is that the limit keeps $V(\rho)$ exactly
+and replaces $Z(\rho)$ by a number. The replacement is the truncation, and its error is $O(\partial^{2}/m^{2})$.</p>
+<p><strong>The contrast with the ultralocal candidate.</strong> The internal audit lists a separate candidate, $(\partial\Xi)^{2}/V\to0$,
+which would drop the kinetic term altogether and keep the potential's algebra. That is not this limit. The
+homogeneous limit keeps the kinetic term; it drops the field-dependence of its normalisation. A reader who conflates
+the two will think the phase's dynamics has been thrown away, and it has not: the dynamics is restored at the next
+order in $\partial^{2}/m^{2}$.</p>
+<h2 id="where-math46-comes-from">Where $0.0570$ Comes From</h2>
+<p>The number is a coefficient of a logarithm, and its computation is a Hessian at a constant background.</p>
+<p><strong>The reduction.</strong> At constant $\Xi_{0}=(\rho/2)\mathbb{1}$ the functional determinant becomes a finite-dimensional
+determinant of the Hessian $M^{2}_{ij}=\partial^{2}V/\partial\chi_{i}\partial\chi_{j}$, and the coefficient of
+$\rho^{4}\ln\rho^{2}$ is the trace of the logarithm's $\rho$-dependence.</p>
+<p><strong>Why the gauge and ghost determinants are field-independent.</strong> The background is proportional to the identity, and
+the identity commutes with all fifteen generators. So the vector mass matrix at this background is proportional to the
+identity in the adjoint, with no $\rho$-dependence, and the ghost determinant likewise. Neither contributes to the
+logarithm's coefficient. This is the one place the identity background does real work: at any other background the
+gauge sector would contribute, and the coefficient would be different.</p>
+<p><strong>Why the scalar determinant is field-dependent.</strong> The sixteen scalar modes have a Hessian whose eigenvalues depend
+on $\rho$, because the quartic terms are evaluated at the background. Diagonalising the Hessian gives the coefficient</p>
+<p>$$
+V_{1}\supset\frac{9}{16\pi^{2}}\,\lambda_{1}^{2}\,\rho^{4}\ln\frac{\rho^{2}}{\mu^{2}}
+=0.0570\,\lambda_{1}^{2}\,\rho^{4}\ln\frac{\rho^{2}}{\mu^{2}},
+\qquad \frac{9}{16\pi^{2}}=0.0570 .
+$$</p>
+<p><strong>The comparison with the doublet.</strong> A single complex doublet at the same coupling gives $\frac{3\lambda^{2}}{16\pi^{2}}$,
+so the matrix's coefficient is three times the doublet's. The factor of three is a count of the matrix's structure,
+not a fit, and it is the number the corpus quotes as the phase's one computed quantum number.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contribution at $\Xi_{0}=(\rho/2)\mathbb{1}$</th>
+<th>depends on $\rho$?</th>
+<th>contributes to $\rho^{4}\ln\rho^{2}$?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>sixteen scalar modes</td>
+<td>yes</td>
+<td>yes: $9\lambda_1^{2}/16\pi^{2}$</td>
+</tr>
+<tr>
+<td>fifteen connections</td>
+<td>no: identity commutes with all generators</td>
+<td>no</td>
+</tr>
+<tr>
+<td>ghosts</td>
+<td>no, for the same reason</td>
+<td>no</td>
+</tr>
+<tr>
+<td>eight Weyl fields</td>
+<td>yes, through the Yukawa</td>
+<td>separate coefficient, not this one</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last row is the article's boundary: the fermion determinant does depend on $\rho$, through the mass $y\rho/2$,
+and its contribution is computed in the machinery article. The number $0.0570\lambda_1^{2}$ is the scalar Hessian's,
+and it is quoted as such.</p>
+<h2 id="why-the-limit-makes-the-number-exact">Why the Limit Makes the Number Exact</h2>
+<p>There are two different questions one can ask about an approximation: is the computed number exact <em>inside</em> the
+limit, and how far is the limit from the case one cares about? The corpus answers the first and not the second.</p>
+<p><strong>Exact inside.</strong> The coefficient is computed at a constant background, with the gauge and ghost determinants
+field-independent. Inside the homogeneous limit those are not approximations; they are the definition of the limit. So
+the coefficient $0.0570\lambda_1^{2}$ is exact in the limit, in the same sense that the free-particle spectrum is
+exact in the free theory: no term of the same order has been dropped.</p>
+<p><strong>Not exact outside.</strong> Away from a constant background, $Z(\rho)$ contributes at the same order in the derivative
+expansion, and higher-derivative operators contribute beyond it. The coefficient of $\rho^{4}\ln\rho^{2}$ in the full
+effective action is not $0.0570\lambda_1^{2}$; it is that number plus corrections the limit does not compute. The
+corrections are $O(\partial^{2}/m^{2})$ and their size is not stated.</p>
+<p><strong>Why the second question is the important one.</strong> A number that is exact inside a limit is only as good as the
+limit's distance from the physics. The corpus uses $0.0570\lambda_1^{2}$ as <em>the</em> computed quantum number of the
+phase, which is a statement about the physics, not only about the limit. So the unstated error is load-bearing, and
+this is the one place in the phase where a corner does work it does not price.</p>
+<h2 id="the-number-with-no-error-bar">The Number With No Error Bar</h2>
+<p>The phase's other corners are explicit about their remainders. The loop prints $1.85\%$; the mean field prints $25\%$
+and calls it a warning; the cut prints $(E/\Lambda)^2$ and calls it unpaid; the decoupling limit prints a symbol. The
+homogeneous limit prints nothing.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>the number it uses</th>
+<th>the remainder it states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>classical</td>
+<td>$\alpha_4/\pi$</td>
+<td>$1.85\%$</td>
+</tr>
+<tr>
+<td>mean-field</td>
+<td>$1/N$</td>
+<td>$25\%$, a warning</td>
+</tr>
+<tr>
+<td>low-energy</td>
+<td>$(E/\Lambda)^{2}$</td>
+<td>$3.6\times10^{-28}$ at $\Lambda=M_P$, unpaid</td>
+</tr>
+<tr>
+<td>strong-coupling</td>
+<td>$e^{-2\pi/\alpha_4}$</td>
+<td>none: a bound</td>
+</tr>
+<tr>
+<td>homogeneous</td>
+<td>$0.0570\lambda_1^{2}$</td>
+<td><strong>not stated</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>This is the article's sharpest sentence. The phase's single computed quantum number is the one number whose
+approximation is not priced. The omission is not a contradiction of any corpus claim; it is a gap, and it is the
+reason the article exists.</p>
+<p><strong>What would fill it.</strong> A computation of the $O(\partial^{2}/m^{2})$ correction to the coefficient at a physically
+relevant background — a gradient, a wall, or a fluctuation — would price the limit. The corpus does not have one, and
+the internal audit says so in the article's own words: the error "is nowhere stated".</p>
+<p><strong>What the gap does not license.</strong> It does not license the inference that $0.0570$ is exact in the phase; it licenses
+only the inference that $0.0570$ is exact in the limit. The difference between those two sentences is the article's
+contribution to the corpus's bookkeeping.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus states the number $0.0570\lambda_1^{2}$ and states, in the internal audit, that the homogeneous limit is
+the one it lives in. No article distinguishes that limit from the derivative cut, and the distinction is exact: the
+cut keeps $Z(\rho)$ because it is dimension four, and the homogeneous limit drops it because it carries derivatives.
+With the distinction in place the number's status becomes clear — exact inside a declared limit, unstated outside it,
+and the only computed number in the phase whose approximation is not priced.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\rho$</td>
+<td>the magnitude of the identity background, $\Xi_{0}=(\rho/2)\mathbb{1}$</td>
+</tr>
+<tr>
+<td>$V(\rho)$</td>
+<td>the tree potential along the identity direction</td>
+</tr>
+<tr>
+<td>$Z(\rho)$</td>
+<td>the field-dependent kinetic normalisation of $(\partial\rho)^{2}$</td>
+</tr>
+<tr>
+<td>$M^{2}_{ij}$</td>
+<td>the Hessian of the potential at the background</td>
+</tr>
+<tr>
+<td>$\lambda_1$</td>
+<td>the quartic coupling on $\operatorname{tr}\Xi^{4}$</td>
+</tr>
+<tr>
+<td>$\partial^{2}/m^{2}$</td>
+<td>the homogeneous limit's small parameter</td>
+</tr>
+<tr>
+<td>$p/\Lambda$</td>
+<td>the derivative cut's small parameter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html">The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components: $0.0570\lambda_1^{2}$</a>. The Hessian, its diagonalisation, and the comparison with the doublet.</li>
+<li><a href="the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html">The Effective Action of the Primordial Model: 1PI, the One-Loop Potential and the Derivative Expansion</a>. The derivative expansion whose $Z(\rho)$ this article drops.</li>
+<li><a href="the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html">The Truncated Action Above $M_{\mathrm{VR}}$: Eleven Rows as a Ceiling, Four Operators Above It, and Three Kinds of Absence</a>. The dimension-four cut this article distinguishes the homogeneous limit from.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$</a>. The tree potential kept to all orders.</li>
+<li><a href="the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop.html">The Machinery Under the Primordial Action: Trace, Curvature, Ghosts and One Loop</a>. The gauge and ghost determinants, and the fermion contribution this coefficient excludes.</li>
+<li><a href="the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html">The Mean-Field Action Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants and the Effective Potential at Large $N$</a>. The other limit that keeps a potential and drops a correction, with its error printed.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

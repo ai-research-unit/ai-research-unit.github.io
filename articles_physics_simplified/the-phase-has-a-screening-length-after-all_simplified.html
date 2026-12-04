@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Phase Has a Screening Length After All — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The corpus&#x27;s &quot;no Debye length above &quot; is a statement about, where a free field cannot polarise anything. At the phase&#x27;s actual coupling and, the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-phase-has-a-screening-length-after-all"><strong>The Phase Has a Screening Length After All</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-phase-has-a-screening-length-after-all.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The corpus's "no Debye length above $M_{\mathrm{VR}}$" is a statement about $g_4=0$, where a free field cannot polarise anything. At the phase's actual coupling and $T\gg\mu_\Xi$, the static temporal component of the connection acquires a Debye mass $m_D^{2}\propto g_4^{2}T^{2}$, and with it a length $\lambda_D\sim1/(g_4T)$: the only length the phase has besides the Compton wavelength. The endpoint is a three-dimensional effective theory with the fermions integrated out.</p>
+<p>$$
+\boxed{\;m_D^{2}=\Bigl(\tfrac13 C_A+\cdots\Bigr)g_4^{2}T^{2},\quad C_A=4,
+\qquad
+\lambda_D=\frac{1}{\sqrt{\tfrac13 C_A+\cdots}\,g_4T}\sim\frac{1}{g_4T},\qquad
+\lambda_D\approx8\times10^{-22}\ \mathrm{m}\ \text{at }T=M_{\mathrm{VR}}\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-corpus-sentence-is-about-the-force-free-case">1. The corpus sentence is about the force-free case</h3>
+<p>At $g_4=0$ the fifteen connections are free, a free field does not polarise, and there is no induced charge and no screening. That is true and it is a statement about a case, not about the phase. The phase's coupling is $0.854$ at $M_X$.</p>
+<h3 id="2-screening-is-the-thermal-mass-of-the-static-mode">2. Screening is the thermal mass of the static mode</h3>
+<p>At temperature $T$ the Euclidean time is compact, and the connection's temporal component has Matsubara modes. The static one screens; the nonzero ones are heavy and generate its mass. The one-loop result is</p>
+<p>$$
+m_D^{2}=g_4^{2}T^{2}\Bigl(\tfrac13 C_A+\tfrac16 N_f+\cdots\Bigr),
+$$</p>
+<p>with $C_A=4$ and $N_f=4$. Every contribution is positive, so the potential is screened rather than antiscreened.</p>
+<h3 id="3-the-length-is-built-from-the-coupling-and-the-temperature">3. The length is built from the coupling and the temperature</h3>
+<p>$$
+\lambda_D=\frac{1}{m_D}=\frac{1}{\sqrt{\tfrac13C_A+\cdots}\,g_4T}.
+$$</p>
+<p>At $T=250\ \mathrm{TeV}$ and $g_4=0.854$, the adjoint term alone gives $8\times10^{-22}\ \mathrm{m}$. No mass enters, which is why the length exists even when every mass is negligible.</p>
+<h3 id="4-everything-screens-at-the-corner">4. Everything screens at the corner</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>states</th>
+<th>mass at $T\gg\mu_\Xi$</th>
+<th>screens?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$30$</td>
+<td>$0$</td>
+<td>yes, largest term</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$16$</td>
+<td>$0$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>scalars</td>
+<td>$16$</td>
+<td>$\approx0$</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>Forty-six of 62 components are massless, and the sixteen massive ones are negligible at the corner. The whole content screens.</p>
+<h3 id="5-one-count-two-consequences">5. One count, two consequences</h3>
+<p>The same $46$-of-$62$ count that refuses $v/c\to0$ — a massless population moves at $c$ — is the reason the phase screens well: the massless carriers are hard to slow and easy to polarise. One count, two consequences.</p>
+<h3 id="6-two-lengths-that-move-oppositely">6. Two lengths that move oppositely</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>length</th>
+<th>formula</th>
+<th>as $T$ rises</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Compton</td>
+<td>$h/2\pi\mu_\Xi c$</td>
+<td>fixed</td>
+</tr>
+<tr>
+<td>Debye</td>
+<td>$\sim1/(g_4T)$</td>
+<td>falls as $1/T$</td>
+</tr>
+</tbody>
+</table></div>
+<p>They cross at $T\sim\mu_\Xi$, which is exactly the corner's consistency condition $T\gg\mu_\Xi$. The phase has one intrinsic length and one thermal length, and no third.</p>
+<h3 id="7-the-endpoint-is-three-dimensional">7. The endpoint is three-dimensional</h3>
+<p>The nonzero Matsubara modes are heavy and integrate out. What remains is a three-dimensional theory: spatial connections with $g_3^{2}=g_4^{2}T$, $A_0$ as an adjoint scalar with mass $m_D$, the scalar with $\lambda_3=\lambda T$, and no fermions, because a fermion has no zero Matsubara mode.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the full one-loop coefficient is computed here; the adjoint term is evaluated and the matter terms are named as additions.</li>
+<li>It is not claimed that the phase screens magnetically; only the electric sector screens, which is why $A_0$ carries the mass.</li>
+<li>It is not claimed that the phase becomes three-dimensional dynamically; the fourth dimension is short, not absent.</li>
+<li>It is not claimed that $\mu_\Xi$ has a value; the limit uses only $T\gg\mu_\Xi$, so the article needs none.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corpus's "no Debye length" is true only at $g_4=0$, where nothing can polarise.</li>
+<li>At $g_4\neq0$ and $T\gg\mu_\Xi$ the static temporal mode gets a mass $m_D^{2}\propto g_4^{2}T^{2}$.</li>
+<li>The Debye length $\lambda_D\sim1/(g_4T)$ is about $8\times10^{-22}\ \mathrm{m}$ at $T=M_{\mathrm{VR}}$.</li>
+<li>It is the only length besides the Compton wavelength, and the two cross at $T\sim\mu_\Xi$.</li>
+<li>The corner's endpoint is a three-dimensional theory, bosonic and with rescaled couplings.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Screening is a response to a coupling, so the phase screens once $g_4$ is nonzero, with a Debye length of order $1/(g_4T)$ that is the only length it has besides the Compton wavelength.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The full Matsubara derivation, the scheme-dependence discussion, the three-dimensional dictionary table, and the section on what the corpus's sentence was really about.</li>
+</ul>
+<p>Kept: the force-free scope of the corpus sentence; the thermal mass; the $8\times10^{-22}\ \mathrm{m}$ estimate; the screening census; the one-count-two-consequences point; the two lengths and their crossing; the three-dimensional endpoint.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

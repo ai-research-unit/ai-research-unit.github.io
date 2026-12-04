@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$\varepsilon$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner&#x27;s Number — Biquaternion Universe</title>
+  <meta name="description" content="Claim. On the sixteen scalars the adiabatic ratio is a ratio of two lengths: the mode&#x27;s de Broglie length over the Compton wavelength. That ratio is, so…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math0-is-math1-the-corner-that-prints-another-corners-number"><strong>$\varepsilon$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number</strong></h1>
+<p>----&gt; <a href="../articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> On the sixteen scalars the adiabatic ratio is a ratio of two lengths: the mode's de Broglie length over the Compton wavelength. That ratio is $mc/p=1/(\gamma\beta)$, so the short-wavelength corner and the velocity ratio are one coordinate, not two. The corner keeps the eikonal phase and the amplitude transport, but its small parameter is borrowed. The spin it is said to lose was never there: the eight Weyl fields have helicity, no mass and no rest frame, so the BMT equation has no carrier.</p>
+<p>$$
+\boxed{\;\varepsilon=\frac{\lambda}{\bar\lambda_C}=\frac{\lambda\,|\partial^{2}S|}{|\partial S|^{2}}
+=\frac{mc}{p}=\frac{1}{\gamma\beta}\quad\text{on the sixteen scalars},\qquad
+\bar\lambda_C=5.0\times10^{-21}\ \mathrm{m}\ \text{at }M_{\mathrm{VR}}\;}
+$$</p>
+<h2 id="two-corners-one-interval">Two Corners, One Interval</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>coordinate</th>
+<th>good when</th>
+<th>which end of $\beta$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>short-wavelength</td>
+<td>$\varepsilon=1/(\gamma\beta)$</td>
+<td>$\varepsilon\to0$</td>
+<td>$\beta\to1$</td>
+</tr>
+<tr>
+<td>non-relativistic</td>
+<td>$v/c=\beta$</td>
+<td>$\beta\to0$</td>
+<td>$\beta\to0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The map $\beta\mapsto1/(\gamma\beta)$ is monotone on $(0,1)$, so it reparametrises the interval rather than adding a second one. The two corners are good at opposite ends of the same coordinate.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-only-one-field-has-a-ruler">1. Only one field has a ruler</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>mass</th>
+<th>intrinsic length</th>
+<th>$\varepsilon$ defined?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$0$</td>
+<td>none</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$0$</td>
+<td>none</td>
+<td>no</td>
+</tr>
+<tr>
+<td>scalars</td>
+<td>$\mu_\Xi$</td>
+<td>$\bar\lambda_C=h/2\pi mc$</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p>A corner needs a length to measure with, and only the massive scalar supplies one.</p>
+<h3 id="2-the-identity-is-three-substitutions">2. The identity is three substitutions</h3>
+<p>$$
+\varepsilon=\frac{\lambda}{L},\qquad \lambda=\frac{h/2\pi}{p},\qquad L=\bar\lambda_C=\frac{h/2\pi}{mc},
+$$</p>
+<p>so $\varepsilon=\lambda/\bar\lambda_C=mc/p$. The mass cancels: the ratio depends on $\beta$ and on nothing else.</p>
+<h3 id="3-math21-is-math22-exactly">3. $mc/p$ is $1/(\gamma\beta)$, exactly</h3>
+<p>The momentum is $p=\gamma mc\beta$, so $p/(mc)=\gamma\beta$ and $mc/p=1/(\gamma\beta)$. No approximation is involved and the identity holds at every speed.</p>
+<h3 id="4-the-limit-runs-backwards">4. The limit runs backwards</h3>
+<p>$\varepsilon\to0$ is $p\to\infty$, so it is $\beta\to1$: the short-wavelength corner is the ultra-relativistic end. The velocity corner $v/c\to0$ is $\beta\to0$, the opposite end of the same coordinate. The two corners are good at opposite speeds.</p>
+<h3 id="5-the-values-depend-on-one-column">5. The values depend on one column</h3>
+<p>At $\beta=0.01$, $1/(\gamma\beta)=99.995$; at $0.9$ it is $0.484$; at $0.99$ it is $0.14$; at $0.99999$ it is $4.5\times10^{-3}$. The corner's error is $\varepsilon^{2}$, the amplitude's second derivative, so it is $2\%$ at $\beta=0.99$ and $2\times10^{-5}$ at $\beta=0.99999$.</p>
+<h3 id="6-redundant-in-the-parameter-productive-in-the-output">6. Redundant in the parameter, productive in the output</h3>
+<p>The corner still produces the eikonal equation $(\partial S)^{2}=V'(A)/A$, the transport equation $\partial\cdot(A^{2}\partial S)=0$, and the phase $\chi=-2\pi/h\,v\int V\,dz$. Those are not a restatement of $\beta$. The parameter is borrowed; the products are not.</p>
+<h3 id="7-the-spin-was-absent-before-the-limit">7. The spin was absent before the limit</h3>
+<p>The BMT equation needs a spin, a mass and a rest frame. Scalars have mass and frame but no spin; Weyl fields have spin but no mass and no frame; connections have helicity but no frame. So no sector carries a precessible spin, and the corner cannot be blamed for dropping one. What it does drop is interference, priced by $\varepsilon^{2}$.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the corner is empty; it is redundant in its small parameter and productive in its equations.</li>
+<li>It is not claimed that $\varepsilon$ is defined for the connections or the Weyl fields; it is one number for the scalars and no number for the rest.</li>
+<li>It is not claimed that the velocity expansion and the WKB expansion are the same <em>calculation</em>; they share a coordinate, not an output.</li>
+<li>It is not claimed that the spin loss is a cost of taking $\varepsilon\to0$; the carrier was missing at every $\varepsilon$.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The adiabatic ratio is the mode's de Broglie length over the Compton wavelength, and on the sixteen scalars that is $mc/p$.</li>
+<li>Since $p=\gamma mc\beta$, the ratio is $1/(\gamma\beta)$, the reciprocal of the velocity coordinate.</li>
+<li>So the short-wavelength corner and the velocity ratio are one coordinate, and the corner's "new" small parameter is a duplicate.</li>
+<li>The corner still does work: it produces the eikonal and transport equations, which no velocity expansion contains.</li>
+<li>The spin it is said to lose was never available, because massless Weyl fields have helicity and no rest frame.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>On the only field with a length, the adiabatic ratio is mass over momentum, which is the reciprocal of the velocity ratio, so the short-wavelength corner renames another corner's number while keeping its own equations.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The definition of the variation scale $L$, the two-convention discussion, the table of sectors and BMT carriers, and the argument that a second adiabatic ratio would need a second scale.</li>
+</ul>
+<p>Kept: the three-substitution identity; the mass cancellation; the backwards limit; the $\varepsilon$ table; the redundant-parameter/productive-output split; the prior absence of spin.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

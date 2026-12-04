@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$ — Biquaternion Universe</title>
+  <meta name="description" content="The question. The decoupling limit is at fixed. In a theory with one scalar mass it would be the textbook statement that the scalar is heavy and drops…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-thresholds-in-one-row-the-decoupling-limit-above-math0"><strong>Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/two-thresholds-in-one-row-the-decoupling-limit-above-m-vr_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The decoupling limit is $E/\mu_\Xi\to0$ at fixed $\mu_\Xi$. In a theory with one scalar mass it would
+be the textbook statement that the scalar is heavy and drops out, leaving the gauge and fermion sectors. The phase
+does not have one scalar mass. It has two, produced by one row of the density. What does decoupling do when the
+sector it removes is not degenerate?</p>
+<p><strong>The claim.</strong> The sixteen scalars sit at two eigenvalues: $\mu_\Xi$ fifteen times and $\mu_\Xi+4\mu_s$ once. So the
+limit decouples in two steps, not one. Which step comes first is decided by the sign of $\mu_s$, and $\mu_s$ has no
+value in the corpus, so the <em>order</em> is unknown while the existence of two thresholds is exact. The endpoint is not the
+empty theory: it is the no-scalar case of this density plus the tower that matching induces behind it, and that is why
+the decoupling limit is the only one of the nine whose effective field content differs from the density's.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\mathrm{Spec}\,M^{2}_{\Xi}\big|_{\Xi=0}
+=\underbrace{\{\mu_\Xi,\dots,\mu_\Xi\}}_{15}\ \cup\ \{\mu_\Xi+4\mu_s\},
+\qquad
+\frac{E}{\mu_\Xi}\to0\ \text{in two steps, in the order }\operatorname{sign}(\mu_s)\text{ fixes}\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not a computation of the matching coefficients; the tower is named and not
+evaluated. It is not a claim that $\mu_s$ has a value, or a sign, or a preferred one. It is not the high-temperature
+limit, which also removes the scalars but does so with a bath rather than with an energy, and it is not the trace-mode
+limit, which keeps the scalars and freezes one direction inside them.</p>
+<p><strong>Standing.</strong> Eleven rows, seven vertex types, ten constants. The two scalar masses $\mu_\Xi$ and $\mu_s$ are among the
+ten and neither has a value; the four quartics are among the ten and none has a value either. The limit $E/\mu_\Xi\to0$
+uses only $\mu_\Xi$, which is a parameter of the density, and it is admitted because the direction is $\mu_\Xi\to\infty$
+at fixed content — a parameter sent to infinity, which leaves the row count fixed, rather than a parameter sent to
+zero, which deletes a row. The quartics are held. Nothing below prints a number; the article's content is a structure.</p>
+<h2 id="one-row-two-eigenvalues">One Row, Two Eigenvalues</h2>
+<p>The scalar potential's quadratic part is one row of the density and two invariants.</p>
+<p>$$
+V_{2}=\mu_\Xi\operatorname{tr}\Xi^{2}+\mu_s\bigl(\operatorname{tr}\Xi\bigr)^{2}.
+$$</p>
+<p>The two invariants are not independent on a Hermitian matrix, because the trace and the traceless part are orthogonal
+under the trace inner product. Write</p>
+<p>$$
+\Xi=\Xi_{0}+\frac{\varphi}{2}\mathbb{1},
+\qquad
+\operatorname{tr}\Xi_{0}=0,
+\qquad
+\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+\varphi^{2},
+\qquad
+\bigl(\operatorname{tr}\Xi\bigr)^{2}=4\varphi^{2}.
+$$</p>
+<p>Substituting gives the potential as a sum of two independent quadratics.</p>
+<p>$$
+V_{2}=\mu_\Xi\operatorname{tr}\Xi_{0}^{2}+\bigl(\mu_\Xi+4\mu_s\bigr)\varphi^{2}.
+$$</p>
+<p>That is the whole content of the title. The traceless block is fifteen real components at one mass; the trace
+direction is one real component at another; and the shift is exactly $4\mu_s$, because the trace of the identity in
+four dimensions is four and the square of the trace is sixteen, four of which are the identity's own norm.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>direction</th>
+<th>real components</th>
+<th>coefficient in $V_{2}$</th>
+<th>eigenvalue</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>traceless, $\Xi_{0}$</td>
+<td>$15$</td>
+<td>$\mu_\Xi$</td>
+<td>$\mu_\Xi$</td>
+</tr>
+<tr>
+<td>trace, $\varphi$</td>
+<td>$1$</td>
+<td>$\mu_\Xi+4\mu_s$</td>
+<td>$\mu_\Xi+4\mu_s$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$16$</td>
+<td>—</td>
+<td>two values</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count closes.</strong> Fifteen and one is sixteen, and the potential has no other quadratic invariant. So the
+sixteen scalars cannot be degenerate unless $\mu_s=0$, and $\mu_s=0$ is itself the trace-mode limit's endpoint, which
+is a different article's subject.</p>
+<p><strong>Why the two eigenvalues are one row.</strong> The density has one mass row for the traceless direction and one for the
+trace; they are written as two coefficients $\mu_\Xi$ and $\mu_s$ on two invariants, and they are physically one
+sector. The pair is the phase's only internal mass ratio, and the next article is about it. Here the pair is used the
+other way round: as the reason a single limit has two thresholds.</p>
+<h2 id="which-step-comes-first">Which Step Comes First</h2>
+<p>A threshold is crossed when the energy falls below an eigenvalue. Two eigenvalues mean two crossings, and the order is
+the order of the eigenvalues, which is the sign of $\mu_s$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sign of $\mu_s$</th>
+<th>trace eigenvalue against $\mu_\Xi$</th>
+<th>first frozen as $E$ falls</th>
+<th>second frozen</th>
+<th>vacuum $\Xi=0$ stable?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_s&gt;0$</td>
+<td>$\mu_\Xi+4\mu_s&gt;\mu_\Xi$</td>
+<td>trace direction at $\mu_\Xi+4\mu_s$</td>
+<td>fifteen traceless at $\mu_\Xi$</td>
+<td>yes, if $\mu_\Xi&gt;0$</td>
+</tr>
+<tr>
+<td>$\mu_s=0$</td>
+<td>degenerate</td>
+<td>all sixteen together</td>
+<td>nothing left</td>
+<td>yes, if $\mu_\Xi&gt;0$</td>
+</tr>
+<tr>
+<td>$\mu_s&lt;0$</td>
+<td>$\mu_\Xi+4\mu_s&lt;\mu_\Xi$</td>
+<td>fifteen traceless at $\mu_\Xi$</td>
+<td>trace direction at $\mu_\Xi+4\mu_s$</td>
+<td>yes, if $\mu_\Xi+4\mu_s&gt;0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The last column is the condition the corpus's symmetric minimum already requires. The potential at $\Xi=0$ is a
+minimum only if both eigenvalues are positive, so $\mu_\Xi&gt;0$ and $\mu_\Xi+4\mu_s&gt;0$. That is a constraint on the sign
+of $\mu_s$ but not a value: $\mu_s$ may be positive, zero, or negative down to $-\mu_\Xi/4$, and all three cases leave
+$\Xi=0$ the vacuum. The corpus states the vacuum and does not state which case it is in.</p>
+<p><strong>What is exact and what is not.</strong> The existence of two thresholds is exact: it follows from the decomposition and
+from $\mu_s\neq0$. The order is not exact, because the sign of $\mu_s$ is not known. This is the peculiar status of a
+limit whose <em>structure</em> is a theorem and whose <em>sequence</em> is a symbol.</p>
+<p><strong>Why the order matters physically.</strong> If the trace direction freezes first, there is an intermediate regime in which
+the matrix is constrained to be traceless and fifteen scalars still fluctuate. If the traceless directions freeze
+first, the intermediate regime is one scalar — the trace mode — with the matrix otherwise pinned at zero. The two
+intermediate theories have different field content, different symmetry, and different dimension-six operators. So the
+unknown sign is not a cosmetic gap: it changes what the effective theory is between the thresholds.</p>
+<h2 id="the-endpoint-is-a-case-plus-a-tower">The Endpoint Is a Case Plus a Tower</h2>
+<p>The endpoint of $E/\mu_\Xi\to0$ is often described as "the scalars are gone". That is the beginning of the description
+and not the end of it.</p>
+<p><strong>The case.</strong> Removing the scalars from the eleven-row density leaves the connection and fermion rows standing: at
+leading order two rows, three vertex types and one constant. The three types are the gauge cubic, the gauge quartic
+and the gauge-fermion vertex; the one constant is $g_4$. That is the no-scalar case, and it is a case of <em>this</em>
+density, not a second theory.</p>
+<p><strong>The tower.</strong> Integrating out a heavy field does not simply delete it. It leaves behind local operators built from
+the light fields, suppressed by powers of the heavy mass. Here the heavy fields are the scalars, so the induced
+operators are four-fermion operators $\bar\xi\xi\bar\xi\xi$ and mixed operators built from fermion bilinears, all at
+dimension six, with coefficients fixed by the matching. The tower is the <em>remainder</em> the corner owes, and it is a
+tower rather than a number because the effective theory's operator list is longer than the density's row list.</p>
+<p><strong>Why this is still a limit and not a second origin.</strong> A second origin would arrive with a new parameter list. This
+arrives with the same ten constants and a remainder: the four-fermion coefficients are functions of $\mu_\Xi$, $\mu_s$
+and the Yukawa numbers, not new parameters. The corpus's matching article makes the general point — a matching is one
+computation read twice — and the decoupling limit is that statement with the heavy scale sent to infinity.</p>
+<p><strong>What the tower costs.</strong> Every operator in it is suppressed by $1/\mu_\Xi^{2}$ at dimension six and by higher powers
+above. At energies well below $\mu_\Xi$ the tower is negligible; at energies comparable to $\mu_\Xi$ it is not, and
+that is the boundary of the limit. The suppression is the limit's error, and it is symbolic because $\mu_\Xi$ has no
+value.</p>
+<h2 id="the-one-of-nine-whose-content-moves">The One of Nine Whose Content Moves</h2>
+<p>The nine limits split by one question: is the field list held? Eight answer yes. This one answers no.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>limit</th>
+<th>small parameter</th>
+<th>field list held?</th>
+<th>what moves</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>classical</td>
+<td>$h/2\pi\to0$</td>
+<td>yes</td>
+<td>the loops, not the fields</td>
+</tr>
+<tr>
+<td>short-wavelength</td>
+<td>$\varepsilon\to0$</td>
+<td>yes</td>
+<td>the amplitude's second derivative</td>
+</tr>
+<tr>
+<td>low-energy</td>
+<td>$p/\Lambda\to0$</td>
+<td>operators, not fields</td>
+<td>the operator list</td>
+</tr>
+<tr>
+<td>mean-field</td>
+<td>$1/N\to0$</td>
+<td>yes</td>
+<td>the quantum potential</td>
+</tr>
+<tr>
+<td>strong-coupling</td>
+<td>$1/g_4\to0$</td>
+<td>yes</td>
+<td>the expansion</td>
+</tr>
+<tr>
+<td>decoupling</td>
+<td>$E/\mu_\Xi\to0$</td>
+<td><strong>no: the scalars leave</strong></td>
+<td>the effective content</td>
+</tr>
+<tr>
+<td>trace-mode</td>
+<td>$\mu_\Xi/(\mu_\Xi+4\mu_s)\to0$</td>
+<td>yes</td>
+<td>one direction's fluctuations</td>
+</tr>
+<tr>
+<td>high-temperature</td>
+<td>$\mu_\Xi/T\to0$</td>
+<td>effectively no, by a bath</td>
+<td>the vacuum</td>
+</tr>
+<tr>
+<td>homogeneous</td>
+<td>$\partial^{2}/m^{2}\to0$</td>
+<td>yes</td>
+<td>$Z(\rho)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The low-energy limit moves operators and keeps fields; the high-temperature limit removes the vacuum by a thermal
+average; the decoupling limit removes fields by an energy. Only the third is a change of <em>effective content</em> at fixed
+temperature and fixed vacuum.</p>
+<p><strong>The objection, and three answers.</strong> The objection is that a ratio whose theory-side quantity is a parameter, and
+whose endpoint is reached by matching, is exactly what the corpus refuses elsewhere. It refuses HQET above
+$M_{\mathrm{VR}}$ because there is no massive fermion, and it refuses a de-gauging ray because there is no scale to
+hold. The answers:</p>
+<ul>
+<li><em>Direction.</em> $E/\mu_\Xi\to0$ sends $\mu_\Xi\to\infty$. A parameter sent to infinity leaves the count fixed; a
+  parameter sent to zero deletes a row. The mass is present and large, and the ten constants are the same ten.</li>
+<li><em>A different count.</em> The HQET refusal is a statement that there is no massive fermion to integrate out. Here there
+  are sixteen massive scalars, and the count that refused HQET does not apply.</li>
+<li><em>The endpoint is a case.</em> The scalar rows are deleted from the same eleven, the constants that remain are the same
+  constants, and the induced tower is the remainder a corner owes. A matching that produced a different parameter list
+  would be a second origin; this produces a case plus a tower.</li>
+</ul>
+<p><strong>What remains true and is not hidden.</strong> The decoupling limit would fail a test written "the field list is held".
+That is the wrong test for a corner — the low-energy limit changes the operator list and the thermal limit changes
+the vacuum — and the admission test is written to say which part of the content is held. Here the answer is: the
+algebra, the constants and the vacuum are held; the effective content is derived.</p>
+<h2 id="what-the-limit-cannot-say">What the Limit Cannot Say</h2>
+<p><strong>It cannot order the thresholds.</strong> The sign of $\mu_s$ is not in the corpus, so neither is the sequence. A reader who
+wants to know whether the trace direction or the fifteen freezes first must supply a measurement the phase does not
+have.</p>
+<p><strong>It cannot print a number.</strong> The error is $(E/\mu_\Xi)^{2}$, symbolic. The tower's coefficients are functions of
+parameters with no values. The only number in the article is the count sixteen, and the count is exact.</p>
+<p><strong>It cannot decide the intermediate theory.</strong> The content between the thresholds depends on the order, so it depends
+on the unknown sign. The article can say there are two thresholds and cannot say what sits between them.</p>
+<p><strong>It cannot be reached by any value of a constant.</strong> Sending $\mu_\Xi$ to infinity is a limit on a ratio, not a value
+of a coefficient; a case would fix a coefficient and delete a row. This is why the move is a corner and not a case,
+and why it owes a remainder rather than nothing.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus states the two eigenvalues in the mass content and states the decoupling limit in the internal audit. No
+article joins them. This one does, and the join is the whole claim: one row of the density produces two thresholds,
+the order of the crossings is the sign of a mass the phase does not value, the intermediate theory differs depending
+on that sign, and the endpoint is the no-scalar case plus a dimension-six tower. It is the only one of the nine
+limits whose effective content is not the density's, and that is not a defect of the limit. It is what a decoupling
+limit is for.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_\Xi$</td>
+<td>the common scalar mass, on the fifteen traceless directions</td>
+</tr>
+<tr>
+<td>$\mu_s$</td>
+<td>the trace-direction mass shift, entering as $\mu_\Xi+4\mu_s$; no value in the corpus</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>the traceless part of the Hermitian scalar</td>
+</tr>
+<tr>
+<td>$\varphi$</td>
+<td>the trace direction, $\operatorname{tr}\Xi=2\varphi$</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>the energy of the process being decoupled</td>
+</tr>
+<tr>
+<td>tower</td>
+<td>the dimension-six operators induced by integrating out the scalars</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html">The Mass Content Above $M_{\mathrm{VR}}$: Fifteen Zeros by Theorem, Two by Choice, and Two Masses by Parameter</a>. The two eigenvalues and the reason neither has a value.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$</a>. Why $\Xi=0$ is the vacuum, and the positivity the two-step story requires.</li>
+<li><a href="the-only-ratio-the-phase-owns.html">The Only Ratio the Phase Owns</a>. The companion article on $\mu_\Xi/(\mu_\Xi+4\mu_s)$.</li>
+<li><a href="matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter.html">Matching Is One Computation Read Twice: Why the Tower Adds No Parameter</a>. The general statement the induced tower is an instance of.</li>
+<li><a href="the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html">The Mean-Field Action Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants and the Effective Potential at Large $N$</a>. The same two invariants, read at large $N$ instead of at low energy.</li>
+<li><a href="the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds.html">The Particular Cases in the Primordial Phase, and What the Standard Model Adds</a>. The case-versus-approximation distinction the endpoint relies on.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

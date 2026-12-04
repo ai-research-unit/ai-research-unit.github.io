@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Only Ratio the Phase Owns — Biquaternion Universe</title>
+  <meta name="description" content="The question. Eight of the phase&#x27;s nine limits are run by a quantity the process brings: an energy, a temperature, a momentum, a variation, a truncation…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-only-ratio-the-phase-owns"><strong>The Only Ratio the Phase Owns</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-only-ratio-the-phase-owns_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Eight of the phase's nine limits are run by a quantity the <em>process</em> brings: an energy, a
+temperature, a momentum, a variation, a truncation order. The ninth is different, and the difference is easy to miss
+because it is written in the same notation. The trace-mode limit is $\mu_\Xi/(\mu_\Xi+4\mu_s)\to0$, and its small
+parameter is made of the theory's own masses. What kind of limit is a limit in a parameter, and what does it do that
+the other eight cannot?</p>
+<p><strong>The claim.</strong> $\mu_\Xi/(\mu_\Xi+4\mu_s)\to0$ is the one limit of the nine whose small parameter is a parameter of
+the theory rather than a property of a process. It is a ratio of the two scalar masses — the phase's only internal
+mass ratio — and it freezes one direction of the matrix while letting fifteen fluctuate. It is a Born–Oppenheimer
+split inside a single row of the density, not a deletion of the row. Its other end, at ratio one, is $\mu_s=0$, where
+the sixteen scalars become degenerate and an accidental $\mathrm{O}(16)$ appears in the quadratic sector.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;r\equiv\frac{\mu_\Xi}{\mu_\Xi+4\mu_s}\to0:\ \text{one direction frozen, fifteen fluctuating},
+\qquad
+r=1\iff\mu_s=0\iff\text{sixteen degenerate}\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not the decoupling article, although both use the same two eigenvalues;
+decoupling is run by $E/\mu_\Xi$ and removes the scalars, while this is run by the mass ratio and keeps them. It is not
+a claim that the ratio has a value; neither mass does. It is not a computation of the effective potential after the
+freeze; that is the potential's article and this one's job is the limit's structure.</p>
+<p><strong>Standing.</strong> Eleven rows, seven vertex types, ten constants. The ratio is built from two of the ten: $\mu_\Xi$ and
+$\mu_s$. Both are parameters and neither has a measured value, so the ratio is a <em>parameter</em> in the predictive sense
+only if its value were known, which it is not; what it is, and what the article claims, is a parameter of the theory
+rather than of the process. The four quartics are held and none has a value. The count of sixteen scalar components
+is exact and is the only integer the article uses.</p>
+<h2 id="the-one-small-parameter-the-theory-supplies">The One Small Parameter the Theory Supplies</h2>
+<p>The nine limits are usually tabulated by their endpoints. Tabulated by <em>whose quantity is sent</em>, they split cleanly.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>limit</th>
+<th>small parameter</th>
+<th>whose quantity</th>
+<th>the phase owns it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>classical</td>
+<td>$h/2\pi\to0$</td>
+<td>a solution's loops</td>
+<td>the constant, not the value</td>
+</tr>
+<tr>
+<td>short-wavelength</td>
+<td>$\varepsilon\to0$</td>
+<td>a solution's variation</td>
+<td>no: it is a velocity</td>
+</tr>
+<tr>
+<td>low-energy</td>
+<td>$p/\Lambda\to0$</td>
+<td>a process's momentum</td>
+<td>no: $\Lambda$ is unnamed</td>
+</tr>
+<tr>
+<td>mean-field</td>
+<td>$1/N\to0$</td>
+<td>the group's $N=4$</td>
+<td>yes, and it is not small</td>
+</tr>
+<tr>
+<td>strong-coupling</td>
+<td>$1/g_4\to0$</td>
+<td>the coupling</td>
+<td>the slot, not the value</td>
+</tr>
+<tr>
+<td>decoupling</td>
+<td>$E/\mu_\Xi\to0$</td>
+<td>a process's energy</td>
+<td>the mass, not the energy</td>
+</tr>
+<tr>
+<td>trace-mode</td>
+<td>$\mu_\Xi/(\mu_\Xi+4\mu_s)\to0$</td>
+<td><strong>the two masses alone</strong></td>
+<td>yes, as a parameter</td>
+</tr>
+<tr>
+<td>high-temperature</td>
+<td>$\mu_\Xi/T\to0$</td>
+<td>a process's temperature</td>
+<td>the mass, not the temperature</td>
+</tr>
+<tr>
+<td>homogeneous</td>
+<td>$\partial^{2}/m^{2}\to0$</td>
+<td>a configuration's variation</td>
+<td>no: it is a derivative</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only the seventh row has nothing from a process in it. Every other ratio has at least one quantity that a solution, a
+probe or a bath supplies. The trace-mode ratio has two masses and no third thing, which is why it is the phase's own.</p>
+<p><strong>The distinction in one sentence.</strong> A limit in a process quantity says <em>this experiment is at low energy</em>; a limit in
+a parameter ratio says <em>this theory has two scales and they are far apart</em>. The first is a statement about a probe,
+the second about the density.</p>
+<p><strong>Why no other ratio of this kind exists.</strong> A parameter ratio needs two parameters that can be compared. The phase
+has one coupling, two masses and four quartics: the masses can be compared with each other, the coupling cannot be
+compared with anything, and the quartics are dimensionless and enter only at higher order. So there is exactly one
+such ratio, and it is this one.</p>
+<h2 id="the-ratio-and-what-it-measures">The Ratio and What It Measures</h2>
+<p>Define the ratio and read its ends.</p>
+<p>$$
+r=\frac{\mu_\Xi}{\mu_\Xi+4\mu_s}.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>$r$</th>
+<th>trace eigenvalue</th>
+<th>what the matrix does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\mu_s&gt;0$</td>
+<td>$0&lt;r&lt;1$</td>
+<td>$\mu_\Xi+4\mu_s&gt;\mu_\Xi$</td>
+<td>trace direction heavy; fifteen light</td>
+</tr>
+<tr>
+<td>$\mu_s=0$</td>
+<td>$r=1$</td>
+<td>equal to $\mu_\Xi$</td>
+<td>all sixteen degenerate</td>
+</tr>
+<tr>
+<td>$-\mu_\Xi/4&lt;\mu_s&lt;0$</td>
+<td>$r&gt;1$</td>
+<td>lighter than $\mu_\Xi$</td>
+<td>trace direction light; fifteen heavy</td>
+</tr>
+<tr>
+<td>$\mu_s\le-\mu_\Xi/4$</td>
+<td>undefined or negative</td>
+<td>not positive</td>
+<td>$\Xi=0$ not a minimum</td>
+</tr>
+</tbody>
+</table></div>
+<p>The corner is the $r\to0$ end, which is $\mu_s\to+\infty$ at fixed $\mu_\Xi$, or $\mu_\Xi\to0$ at fixed positive
+$\mu_s$. The other end, $r\to1$, is $\mu_s\to0$ and is <em>not</em> a corner: it is the degenerate-scalar case, a case and
+not a limit. The region $r&gt;1$ is not part of the corner at all, because the corpus's symmetric minimum requires
+$\mu_\Xi+4\mu_s&gt;0$, and a ratio above one describes a hierarchy that runs the other way. The article's claim is about
+the interval $(0,1)$, and it says so.</p>
+<p><strong>What $r\to0$ means.</strong> The trace direction becomes infinitely heavy relative to the fifteen traceless directions. An
+infinitely heavy direction does not fluctuate: it sits at the minimum of its own potential, which at $\Xi=0$ is
+$\varphi=0$. So the matrix is constrained to be traceless, and fifteen real components remain.</p>
+<p><strong>What $r=1$ means.</strong> The shift $4\mu_s$ vanishes, the two eigenvalues coincide, and all sixteen components have the
+same mass. Nothing is frozen and nothing is heavy.</p>
+<h2 id="freezing-one-direction">Freezing One Direction</h2>
+<p>The limit is a Born–Oppenheimer split, and the analogy is exact enough to be worth stating.</p>
+<p><strong>The split.</strong> In the Born–Oppenheimer approximation a molecule's heavy nuclei are fixed while the light electrons
+adjust. Here the heavy coordinate is $\varphi=\tfrac12\operatorname{tr}\Xi$ and the light coordinates are the fifteen
+traceless components. As $r\to0$ the heavy coordinate's mass goes to infinity, so its kinetic and fluctuation terms
+are suppressed by $1/(\mu_\Xi+4\mu_s)$, and it is pinned at its minimum while the fifteen adjust to the pinned value.</p>
+<p><strong>What the light fields see.</strong> The potential's quartic terms, evaluated at $\varphi=0$, become a potential on the
+traceless matrix alone. The quartics do not delete: $\operatorname{tr}\Xi^{4}$ at $\varphi=0$ is
+$\operatorname{tr}\Xi_{0}^{4}$, and the trace-dependent quartics $\lambda_3$ and $\lambda_4$ vanish at $\varphi=0$
+because they carry a factor of $\operatorname{tr}\Xi$. So the effective potential is the traceless part of the same
+potential, not a new one.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>before the freeze</th>
+<th>after $r\to0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fluctuating components</td>
+<td>$16$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>frozen components</td>
+<td>$0$</td>
+<td>$1$ (the trace)</td>
+</tr>
+<tr>
+<td>quadratic term</td>
+<td>$\mu_\Xi\operatorname{tr}\Xi_{0}^{2}+(\mu_\Xi+4\mu_s)\varphi^{2}$</td>
+<td>$\mu_\Xi\operatorname{tr}\Xi_{0}^{2}$</td>
+</tr>
+<tr>
+<td>quartic terms</td>
+<td>four invariants</td>
+<td>$\lambda_1\operatorname{tr}\Xi_{0}^{4}+\lambda_2(\operatorname{tr}\Xi_{0}^{2})^{2}$</td>
+</tr>
+<tr>
+<td>symmetry</td>
+<td>$\mathrm{SU}(4)$ acting by conjugation</td>
+<td>$\mathrm{SU}(4)$ acting on the traceless part</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why this is a split inside a row and not a deletion.</strong> The mass row of the density is one row with two coefficients
+on two invariants. The limit does not delete the row: it makes one of its two directions heavy. The row count is
+eleven before and after, the constant count is ten before and after, and the vertex types are seven before and
+after. What changes is which components fluctuate, and that is a statement about the <em>spectrum</em>, not about the
+content.</p>
+<p><strong>The comparison that fixes the point.</strong> A case would set $\mu_s$ to zero and delete the $\mu_s$ term; the row's
+coefficient would be fixed and the term would go. The limit sends the <em>ratio</em> to zero, which requires $\mu_s\to\infty$
+and keeps the term. That is why the limit owes a remainder and the case owes none.</p>
+<h2 id="the-other-end-is-a-symmetry">The Other End Is a Symmetry</h2>
+<p>At $r=1$ the two eigenvalues coincide and something appears that the phase does not have at generic $r$: a larger
+symmetry.</p>
+<p><strong>The quadratic sector.</strong> At $\mu_s=0$ the mass term is $\mu_\Xi\operatorname{tr}\Xi^{2}$, which is invariant under
+$\Xi\to O\Xi O^{T}$ for $O\in\mathrm{O}(16)$ acting on the sixteen real components. The full symmetry of the mass term
+is therefore $\mathrm{O}(16)$, not the $\mathrm{SU}(4)$ that acts by conjugation. The $\mathrm{SU}(4)$ is a subgroup,
+and at $\mu_s=0$ the mass term does not see the difference.</p>
+<p><strong>The quartics decide whether it survives.</strong> $\lambda_1\operatorname{tr}\Xi^{4}$ and
+$\lambda_2(\operatorname{tr}\Xi^{2})^{2}$ are $\mathrm{O}(16)$-invariant as well, because they are built from traces of
+powers of $\Xi$ with no preferred direction. The other two,
+$\lambda_3(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$ and $\lambda_4(\operatorname{tr}\Xi)^{4}$, single out
+the trace and break $\mathrm{O}(16)$ unless $\lambda_3=\lambda_4=0$. So what appears at $r=1$ is an accidental
+$\mathrm{O}(16)$ of the <em>quadratic</em> sector, and whether the whole potential has it depends on two couplings the corpus
+does not value.</p>
+<p><strong>Why the symmetry is called accidental.</strong> Nothing in the phase's construction asks for $\mathrm{O}(16)$. The group is
+$\mathrm{SU}(4)$, the scalar is in $\mathbf{15}\oplus\mathbf{1}$, and the $\mathrm{O}(16)$ is a property of the
+degenerate point only. It is accidental in the technical sense: it is not a symmetry of the content, it is a symmetry
+of one value of one parameter. A reader who took it for a symmetry of the phase would be reading a limit's endpoint as
+the theory.</p>
+<p><strong>What the endpoint says about the corner.</strong> A corner whose other end is a symmetry enhancement is a corner worth
+naming, because the symmetry is a diagnostic: the ratio measures how far the phase is from the degenerate point. At
+$r=1$ the fifteen and the one are indistinguishable; at $r=0$ they are infinitely distinguishable. The ratio is the
+coordinate that interpolates between them.</p>
+<h2 id="why-a-hierarchy-can-be-stated-here">Why a Hierarchy Can Be Stated Here</h2>
+<p>The corpus is emphatic that above $M_{\mathrm{VR}}$ no parameter has a measured value, so no hierarchy can be
+<em>measured</em>. That is true and it is not the same as saying no hierarchy can be <em>stated</em>.</p>
+<p><strong>The statement.</strong> The ratio $r$ is a parameter of the density. Saying $r\ll1$ is a statement about the phase's own
+spectrum, not about a measurement: it says the trace direction is much heavier than the traceless ones. The phase
+cannot say <em>how much</em> heavier, because it has no values, but it can say that the hierarchy is a one-parameter
+statement with a definite meaning.</p>
+<p><strong>The contrast with the Standard Model.</strong> Below $M_{\mathrm{VR}}$ a hierarchy statement such as $m_e/m_t\ll1$ is a
+statement about two measured numbers. Above $M_{\mathrm{VR}}$ the ratio is one parameter and the statement is about
+the shape of the potential. The two are different kinds of claim: one is data, the other is a parameter's allowed
+range.</p>
+<p><strong>The one thing the statement buys.</strong> It gives the phase a place where a hierarchy could be <em>derived</em> rather than
+assumed, if a completion supplied $\mu_s$. A value of $\mu_s$ much larger than $\mu_\Xi$ would put the phase at the
+small-$r$ end, and the effective theory there is the fifteen-component traceless matrix. That is the phase's only
+candidate for a natural hierarchy, and it is a candidate because the ratio is a parameter, not because anything is
+measured.</p>
+<p><strong>What it does not buy.</strong> It does not explain why $\mu_s$ should be large, and it does not predict $r$. The phase has
+a slot for a hierarchy and no mechanism that fills it. The article's claim is about the slot.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus lists the trace-mode limit in the internal audit and names it in one line of the parameter discussion. No
+article states what makes it different from the other eight: its small parameter is a parameter of the theory. This
+one does, and it draws the consequences — the freeze of one direction inside a single row, the Born–Oppenheimer
+reading, the degenerate endpoint with its accidental $\mathrm{O}(16)$, and the sense in which a hierarchy can be
+stated above $M_{\mathrm{VR}}$ without being measured. It is the phase's only internal ratio, and the only corner
+whose coordinate the density supplies.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$r$</td>
+<td>$\mu_\Xi/(\mu_\Xi+4\mu_s)$, the phase's only internal mass ratio</td>
+</tr>
+<tr>
+<td>$\mu_\Xi$</td>
+<td>the common scalar mass, on the fifteen traceless directions</td>
+</tr>
+<tr>
+<td>$\mu_s$</td>
+<td>the trace-direction mass shift; no value and no sign in the corpus</td>
+</tr>
+<tr>
+<td>$\varphi$</td>
+<td>the trace direction, $\operatorname{tr}\Xi=2\varphi$</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>the traceless part of the Hermitian scalar</td>
+</tr>
+<tr>
+<td>$\mathrm{O}(16)$</td>
+<td>the accidental symmetry of the quadratic sector at $\mu_s=0$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="two-thresholds-in-one-row-the-decoupling-limit-above-m-vr.html">Two Thresholds in One Row: The Decoupling Limit Above $M_{\mathrm{VR}}$</a>. The same two eigenvalues read by an energy instead of by their ratio.</li>
+<li><a href="the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html">The Mass Content Above $M_{\mathrm{VR}}$: Fifteen Zeros by Theorem, Two by Choice, and Two Masses by Parameter</a>. The two masses the ratio is made of.</li>
+<li><a href="the-primordial-potential-one-symmetric-minimum-above-m-c.html">The Primordial Potential: One Symmetric Minimum Above $M_{\mathrm{VR}}$</a>. The potential whose quartic sector decides whether the $\mathrm{O}(16)$ survives.</li>
+<li><a href="the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html">The Mean-Field Action Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants and the Effective Potential at Large $N$</a>. The four quartics and the two invariants, before any freeze.</li>
+<li><a href="the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row.html">The Coefficients Above $M_{\mathrm{VR}}$: Fifteen Constants, One Gauge Parameter and One Angle Without a Row</a>. The ledger in which the two masses are two of the ten.</li>
+<li><a href="the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds.html">The Particular Cases in the Primordial Phase, and What the Standard Model Adds</a>. Why the degenerate endpoint is a case and not a corner.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Two corpus sentences appear to contradict each other: no approximation above can quote an error because no parameter has a measured value, and yet…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-error-bar-the-phase-cannot-own-math0-and-the-number-it-was-matched-to"><strong>The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-one-error-bar-the-phase-cannot-own.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Two corpus sentences appear to contradict each other: no approximation above $M_{\mathrm{VR}}$ can quote an error because no parameter has a measured value, and yet $\alpha_4/\pi=1.85\%$ is quoted. Both are true. The first sentence quantifies over the ten constants of the density, which have no values; $\alpha_4$ is an eleventh number whose value is fixed from below by matching to the measured $\alpha_s(M_Z)$. The phase's only error bar is borrowed, and it exists exactly where the phase stops being the phase.</p>
+<p>$$
+\boxed{\;\alpha_4(M_X)\equiv\alpha_s(M_X)\ \text{(matched)},\qquad
+\frac{\alpha_4}{\pi}=1.85\%\ \text{at }M_X,\quad 0.43\%\ \text{at }M_P,\qquad
+\alpha_s(M_Z)=0.1179\;}
+$$</p>
+<h2 id="the-two-sentences-side-by-side">The Two Sentences, Side by Side</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>the sentence</th>
+<th>what it quantifies over</th>
+<th>verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"no approximation above $M_{\mathrm{VR}}$ can quote an error"</td>
+<td>the ten constants of the density</td>
+<td>correct: none has a value</td>
+</tr>
+<tr>
+<td>"$\alpha_4/\pi=1.85\%$"</td>
+<td>one number matched from below</td>
+<td>correct: the value is imported</td>
+</tr>
+</tbody>
+</table></div>
+<p>The contradiction is only apparent, and the two verdicts hold because they are about different lists.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-an-error-bar-needs-a-number-and-a-number-needs-a-source">1. An error bar needs a number, and a number needs a source</h3>
+<p>A remainder is the size of the first omitted term. Its size is a number only if the coefficient in front of it is a number. The ten constants have no values, so their corners print symbols: $(\mu_s/M)^2$ has the shape of an error and no magnitude.</p>
+<h3 id="2-three-sources-of-a-coefficient-one-of-them-available-here">2. Three sources of a coefficient, one of them available here</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>source</th>
+<th>example</th>
+<th>prints a number?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>measured in this theory</td>
+<td>$\alpha_s(M_Z)$</td>
+<td>no, above $M_{\mathrm{VR}}$ nothing is measured</td>
+</tr>
+<tr>
+<td>matched to another theory's measurement</td>
+<td>$\alpha_4(M_X)=\alpha_s(M_X)$</td>
+<td>yes, by hypothesis</td>
+</tr>
+<tr>
+<td>free, no value anywhere</td>
+<td>$\mu_\Xi$, $\mu_s$, $\lambda_1$</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>The middle row is the only one the phase has, and it is a boundary condition taken from outside.</p>
+<h3 id="3-two-senses-of-parameter">3. Two senses of "parameter"</h3>
+<p>$g_4$ is a parameter <em>of the density</em>: the action multiplies it, and the count of ten includes it. It is not a parameter <em>in the predictive sense</em>: the content does not fix its value, and the corpus fixes it from below. The first sentence of the contradiction is about the second sense; the quoted number is of the first kind.</p>
+<h3 id="4-the-chain-has-one-data-point-and-one-hypothesis">4. The chain has one data point and one hypothesis</h3>
+<p>$\alpha_s(M_Z)$ is measured; it is run to $M_X$; $g_4^2=4\pi\alpha_s(M_X)$ identifies the two couplings; the phase's coupling is then run upward with $b_0=34/3$. The only measurement is at $91\ \mathrm{GeV}$. Nothing has ever been measured at $M_X$.</p>
+<h3 id="5-the-quoted-math22-is-a-truncation-remainder-not-the-imports-uncertainty">5. The quoted $1.85\%$ is a truncation remainder, not the import's uncertainty</h3>
+<p>The extrapolation error and the experimental error on $\alpha_s(M_Z)$ are real and unstated. The $1.85\%$ is $\alpha_4/\pi$, the size of the two-loop term. Reading it as "the phase is known to two per cent" confuses a remainder with a measurement error, and the confusion runs in the optimistic direction.</p>
+<h3 id="6-the-bar-falls-as-the-anchor-recedes">6. The bar falls as the anchor recedes</h3>
+<p>$\alpha_4/\pi$ is $1.85\%$ at $M_X$ and $0.43\%$ at $M_P$, because $\alpha_4$ falls. At $M_X$ the bar sits on its own justification; at $M_P$ the bar is four times smaller and the anchor is fourteen decades away. The bar is smallest where the number it descends from is least nearby.</p>
+<h3 id="7-the-handover-point-has-a-name">7. The handover point has a name</h3>
+<p>The matching scale $M_X$ is where a QCD measurement becomes a primordial parameter. The error bar is the footprint of that handover, and it vanishes below $M_{\mathrm{VR}}$ with the phase itself, because there the group and the coefficient are the Standard Model's.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the phase predicts $\alpha_4$; the value is imported, and the article's point is that the import is visible in the error bar.</li>
+<li>It is not claimed that the $1.85\%$ makes the phase testable or falsifiable; an inherited remainder constrains nothing new at the scale where it is used.</li>
+<li>It is not claimed that the $1.85\%$ is the uncertainty on $\alpha_4$; it is the size of the next loop term, and the uncertainty on the import is a separate, uncomputed number.</li>
+<li>It is not claimed that the ten constants are meaningless; they are the density's coefficients, and nine of them are free.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The particular-cases article says no corner above $M_{\mathrm{VR}}$ can print an error bar, because no constant has a value.</li>
+<li>The coupling article prints $\alpha_4/\pi=1.85\%$, and both statements are correct.</li>
+<li>The ten constants have no values, but $\alpha_4$'s value arrives from below, by matching to the measured $\alpha_s(M_Z)$.</li>
+<li>So the phase's only error bar is borrowed from QCD, and it is a truncation remainder and not a measurement error.</li>
+<li>It exists exactly on the interval where the phase is a continuation of measured physics, and vanishes with the phase below $M_{\mathrm{VR}}$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The phase's one error bar is a remainder on a coupling whose value was imported by matching, which is why it can be printed even though no parameter of the density has a measured value.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The four-step table of the chain, the table of scales and distances from the anchor, and the section on what the phase cannot do with the bar.</li>
+</ul>
+<p>Kept: the two contradictory sentences; the three sources of a coefficient; the two senses of "parameter"; the chain with one data point; the remainder-versus-uncertainty distinction; the falling bar; the handover at $M_X$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
