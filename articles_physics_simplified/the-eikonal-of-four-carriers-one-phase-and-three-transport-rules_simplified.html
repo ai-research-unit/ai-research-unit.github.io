@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Eikonal of Four Carriers: One Phase and Three Transport Rules — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The eikonal phase is one function for all four carriers, obeying the same Hamilton–Jacobi equation. The transport is not one: a massless vector…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-eikonal-of-four-carriers-one-phase-and-three-transport-rules"><strong>The Eikonal of Four Carriers: One Phase and Three Transport Rules</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-eikonal-of-four-carriers-one-phase-and-three-transport-rules.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The eikonal phase is one function for all four carriers, obeying the same Hamilton–Jacobi equation. The transport is not one: a massless vector keeps two polarisations, a massive one keeps three and loses the longitudinal component at order $\varepsilon$, a Dirac field transports a spin density and a scalar only a current. The corner's exactness belongs to the scalar alone.</p>
+<p>$$
+\boxed{\;
+\text{scalar}:1,
+\qquad
+\text{Dirac}:2,
+\qquad
+\text{massless vector}:2,
+\qquad
+\text{massive vector}:3
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-ansatz-for-four-carriers">1. One ansatz for four carriers</h3>
+<p>Write each field as $a(x)e^{iS(x)/\hbar}$, with a slowly varying amplitude and a rapidly varying phase. The phase gradient is the momentum, $\partial_\mu S=p_\mu$, and the leading-order equation is the same for all four carriers.</p>
+<h3 id="2-the-phase-equation-is-universal">2. The phase equation is universal</h3>
+<p>To leading order in $\hbar$ every carrier gives $g^{\mu\nu}\partial_\mu S\partial_\nu S=m^2c^2$, with $m=0$ for the photon and gluon. The mass and the spin enter only at the next order, so the phase does not know which carrier it belongs to.</p>
+<h3 id="3-three-transports">3. Three transports</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>on-shell components</th>
+<th>transported quantity</th>
+<th>closes?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar</td>
+<td>$1$</td>
+<td>current $a^2\partial S$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Dirac</td>
+<td>$2$</td>
+<td>spin density</td>
+<td>no</td>
+</tr>
+<tr>
+<td>massless vector</td>
+<td>$2$</td>
+<td>transverse polarisation</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>massive vector</td>
+<td>$3$</td>
+<td>three polarisations</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>The transport is the next order in the expansion, and it depends on the carrier's spin structure.</p>
+<h3 id="4-the-vector-loses-the-longitudinal-mode">4. The vector loses the longitudinal mode</h3>
+<p>A massive vector has three polarisations and a massless one has two. The longitudinal polarisation vector is $\epsilon_L^\mu\sim k^\mu/m$, and its emission amplitude is suppressed by $m/E$, which is $\varepsilon$. At leading eikonal order the massive vector transports like a massless one.</p>
+<h3 id="5-the-dirac-field-transports-spin">5. The Dirac field transports spin</h3>
+<p>The spinor's amplitude is a spinor, and the transport propagates the spin density along the ray. The leading term is classical spin precession; the field gradient couples to the spin through the same commutator that gives the spin–orbit half, and the leading eikonal drops it.</p>
+<h3 id="6-the-scalar-closes">6. The scalar closes</h3>
+<p>The scalar's amplitude is one complex number, and its transport is one real equation for the modulus: $\partial_\mu(a^2\partial^\mu S)=0$. There is no leftover component, so the equation closes on the ansatz and the eikonal is exact at leading order in $\hbar$.</p>
+<h3 id="7-the-refusal">7. The refusal</h3>
+<p>The corner refuses a universal transport and a universal polarisation count. The phase is one function; the transport is four. Using the scalar's transport for a vector or a spinor is wrong at order $\varepsilon$, and the counts $1,2,2,3$ are the carriers' own.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not derive the eikonal approximation; it compares the four carriers' transports.</li>
+<li>It does not claim the four transports are unrelated; they share the same phase.</li>
+<li>It does not claim the scalar is the only carrier with an eikonal; it is the only one whose transport closes.</li>
+<li>It does not claim exactness for the full quantum theory; exactness is at leading order in $\hbar$.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The eikonal phase obeys one Hamilton–Jacobi equation for all four carriers.</li>
+<li>The transport equation depends on the carrier's spin and polarisation.</li>
+<li>The scalar's transport is one conservation law and closes.</li>
+<li>The Dirac and vector transports are matrix equations, truncated at leading order in $\varepsilon$.</li>
+<li>The massive vector's third polarisation survives only at order $\varepsilon$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The eikonal gives one phase and four transports, and its exactness belongs to the scalar because only the scalar's transport closes on a single amplitude.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The eikonal derivation, the spin-transport matrix, the Goldstone equivalence, and the further reading.</li>
+</ul>
+<p>Kept: the ansatz; the universal phase equation; the transport table; the longitudinal suppression; the spin transport; the scalar closure; the two refusals.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

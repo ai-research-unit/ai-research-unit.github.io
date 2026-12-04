@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fringe Spacing Is $\varepsilon$ Read on a Bench: $\lambda L/d$ and the Corner&#x27;s Edge — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the The Applications sub-slot of the short-wavelength limit, corner 4. The corner&#x27;s parameter is, a theory wavelength over an…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fringe-spacing-is-math0-read-on-a-bench-math1-and-the-corners-edge"><strong>The Fringe Spacing Is $\varepsilon$ Read on a Bench: $\lambda L/d$ and the Corner's Edge</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>The Applications</em> sub-slot of the short-wavelength limit, corner 4. The corner's
+parameter is $\varepsilon=\lambda_\Phi/(2\pi L)$, a theory wavelength over an apparatus length. Young's fringe
+spacing is $\lambda L/d$, an apparatus ratio. Are they the same number read twice?</p>
+<p><strong>The claim.</strong> $\varepsilon=\lambda_\Phi/(2\pi L)$ is the theory's wavelength over the apparatus's length and Young's
+fringe spacing $\lambda L/d$ is the same ratio read in the detector. The corner is exact exactly when the fringes are
+unresolved, so its error is measurable directly and its edge is in the apparatus rather than in the density.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\varepsilon=\frac{\lambda_\Phi}{2\pi L}=8\times10^{-8},
+\qquad
+\Delta y=\frac{\lambda L}{d}=0.5\ \mathrm{mm},
+\qquad
+\Delta y=\frac{2\pi L^{2}}{d}\,\varepsilon
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not a derivation of the double-slit pattern, which the corpus gives in the
+double-slit article. It is not a claim that the fringe spacing <em>is</em> $\varepsilon$; it is $\varepsilon$ times a
+geometric factor. It is not a claim that the corner's edge is fundamental; the edge is the detector's resolution.</p>
+<p><strong>Standing.</strong> The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
+used are the photon wavelength $\lambda=500$ nm and the apparatus values $L=1$ m, $d=1$ mm. The values assumed are
+a detector resolution of about $10$ $\mu$m and an eikonal parameter $\varepsilon=8\times10^{-8}$.</p>
+<h2 id="the-corner-on-a-bench">The Corner on a Bench</h2>
+<p>The short-wavelength corner is the statement that the phase varies slowly over the apparatus. On a bench that
+statement becomes a number.</p>
+<p><strong>The parameter.</strong> Write the field as $a e^{iS/\hbar}$ and let $\lambda_\Phi=2\pi\hbar/|\nabla S|$ be the local
+wavelength of the phase. The corner's parameter is $\varepsilon=\lambda_\Phi/(2\pi L)$, where $L$ is the length over
+which the apparatus changes the phase.</p>
+<p><strong>The number.</strong> For green light at $500$ nm and a one-metre apparatus, the parameter is $5\times10^{-7}$ divided by
+$2\pi$, which is $8\times10^{-8}$. The corner is excellent: the phase changes by that fraction of a cycle over the
+apparatus.</p>
+<p><strong>What the corner asserts.</strong> It asserts that the amplitude is slowly varying and the phase is rapidly varying, so the
+transport can be solved at leading order. The assertion is about the ratio, not about the absolute wavelength.</p>
+<p><strong>Why a bench makes it measurable.</strong> The ratio is dimensionless, and a detector measures a length. The bridge between
+them is the fringe spacing, which is the ratio multiplied by a geometric length.</p>
+<h2 id="the-fringe-spacing">The Fringe Spacing</h2>
+<p>Young's two slits convert the phase ratio into a length on the screen.</p>
+<p><strong>The geometry.</strong> Slits separated by $d$, screen at distance $L$. The path difference to a point at height $y$ is
+$d\,y/L$, and the phase difference is $2\pi d\,y/(\lambda L)$.</p>
+<p><strong>The spacing.</strong> Adjacent maxima are separated by</p>
+<p>$$
+\Delta y=\frac{\lambda L}{d}.
+$$</p>
+<p>For $\lambda=500$ nm, $L=1$ m and $d=1$ mm, $\Delta y=5\times10^{-4}$ m, or $0.5$ mm.</p>
+<p><strong>The angle.</strong> The angular spacing is $\theta=\lambda/d=5\times10^{-4}$ rad. The eikonal (ray) limit is
+$\theta\to0$, which is $\lambda/d\to0$: the fringes become infinitely fine.</p>
+<p><strong>The same ratio.</strong> Substitute $\lambda=2\pi L\varepsilon$:</p>
+<p>$$
+\Delta y=\frac{2\pi L^{2}}{d}\,\varepsilon.
+$$</p>
+<p>The fringe spacing is $\varepsilon$ times a purely geometric factor $2\pi L^{2}/d$. That is the sense in which the
+spacing is the corner's parameter read on a bench.</p>
+<h2 id="the-corner-is-exact-when-the-fringes-are-unresolved">The Corner Is Exact When the Fringes Are Unresolved</h2>
+<p>The eikonal is the ray-optics limit, and ray optics is exact when there are no fringes to resolve.</p>
+<p><strong>The limit.</strong> As $\varepsilon\to0$ the fringe spacing $\Delta y\to0$. A detector with finite resolution sees a
+uniform intensity, not a pattern. The ray description, which has no fringes, is then exact.</p>
+<p><strong>The converse.</strong> As $\varepsilon$ grows, the fringes widen, the detector resolves them, and the ray description
+fails. The failure is not a small correction to a ray; it is the appearance of a pattern the ray cannot produce.</p>
+<p><strong>The measured error.</strong> The corner's error is the fringe spacing itself. A calculation that uses the eikonal where
+the fringes are resolved is wrong by an amount visible on the screen, and the amount is $\Delta y$.</p>
+<p><strong>Why that is unusual.</strong> Most corners' errors are inferred from a comparison of theory and data. This corner's error
+is a length printed by the apparatus, and the experimenter can read it without a theoretical input.</p>
+<p><strong>The table.</strong> The three regimes, with numbers.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>$\varepsilon$</th>
+<th>$\Delta y$ at $L=1$ m, $d=1$ mm</th>
+<th>what is seen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ray exact</td>
+<td>$8\times10^{-11}$</td>
+<td>$0.5$ $\mu$m</td>
+<td>unresolved, ray exact</td>
+</tr>
+<tr>
+<td>marginal</td>
+<td>$1.6\times10^{-9}$</td>
+<td>$10$ $\mu$m</td>
+<td>at the resolution limit</td>
+</tr>
+<tr>
+<td>wave optics</td>
+<td>$8\times10^{-8}$</td>
+<td>$0.5$ mm</td>
+<td>resolved, ray fails</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table's point is that $\varepsilon$ alone does not decide: the geometric factor $L^{2}/d$ does. A small
+$\varepsilon$ with a large apparatus can still resolve fringes.</p>
+<h2 id="what-a-measurement-would-look-like">What a Measurement Would Look Like</h2>
+<p>The relation is operational: counting fringes measures the corner's parameter.</p>
+<p><strong>The count.</strong> Across a detector of width $W$ the number of fringes is $N=W/\Delta y=Wd/(2\pi L^{2}\varepsilon)$.
+For $W=1$ cm, $d=1$ mm, $L=1$ m and $\varepsilon=8\times10^{-8}$, the count is $N=20$.</p>
+<p><strong>The inversion.</strong> Measuring $N$ gives $\varepsilon=Wd/(2\pi L^{2}N)$. The corner's parameter is read off a fringe
+count, with no theoretical input beyond the geometry.</p>
+<p><strong>The error.</strong> The uncertainty in $N$ is one fringe at best, so the relative uncertainty in $\varepsilon$ is $1/N$.
+Twenty fringes give five per cent, and a thousand fringes give a tenth of a per cent. The measurement's precision is
+the fringe count.</p>
+<p><strong>Why that is the corner's error bar.</strong> The eikonal's error is the fringe spacing, and the fringe spacing is what the
+count measures. The correction to the ray description and the correction to the measured $\varepsilon$ are the same
+number, which is why this corner's error is directly measurable.</p>
+<h2 id="the-edge-is-in-the-apparatus">The Edge Is in the Apparatus</h2>
+<p>The corner's ceiling is not a scale of the density. It is the detector's resolution.</p>
+<p><strong>The resolution criterion.</strong> The corner is exact when $\Delta y&lt;\delta y$, the detector's resolution. With
+$\Delta y=2\pi L^{2}\varepsilon/d$, the criterion is</p>
+<p>$$
+\varepsilon&lt;\frac{d\,\delta y}{2\pi L^{2}}.
+$$</p>
+<p>The right-hand side contains only apparatus numbers.</p>
+<p><strong>The numbers.</strong> For $d=1$ mm, $\delta y=10$ $\mu$m and $L=1$ m, the bound is
+$\varepsilon&lt;1.6\times10^{-9}$. The bench's $\varepsilon=8\times10^{-8}$ is above it, which is why the fringes are
+seen.</p>
+<p><strong>The edge moves with the bench.</strong> Lengthen the apparatus, shrink the slits, or improve the detector, and the bound
+moves. No parameter of the density moves. That is what it means for the edge to be in the apparatus.</p>
+<p><strong>The contrast with other corners.</strong> The non-relativistic corner's edge is a particle threshold; the decoupling
+corner's edge is a matching scale; this corner's edge is a resolution. The three are different kinds of object, and
+only this one is under the experimenter's control.</p>
+<h2 id="the-refusal">The Refusal</h2>
+<p>The corner refuses three identifications.</p>
+<p><strong>It refuses "the fringe spacing is the eikonal parameter".</strong> It is the parameter times $2\pi L^{2}/d$. The geometric
+factor is not one, and it can be large.</p>
+<p><strong>It refuses "the corner's edge is fundamental".</strong> The edge is the detector's resolution. A better detector moves it.</p>
+<p><strong>It refuses "small $\varepsilon$ means no fringes".</strong> Small $\varepsilon$ means fine fringes, which a coarse detector
+cannot resolve. The fringes are always there; the question is whether the apparatus sees them.</p>
+<p><strong>What remains.</strong> The corner's parameter is $8\times10^{-8}$, the fringe spacing is $0.5$ mm, and the relation between
+them is a geometric factor. The corner's error is measurable, and its edge is on the bench.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus states the eikonal parameter in the short-wavelength articles and derives the double-slit pattern in the
+double-slit article. What is not already there is the identity $\Delta y=(2\pi L^{2}/d)\varepsilon$, the statement
+that the corner is exact exactly when the fringes are unresolved, and the resolution criterion that makes the corner's
+edge an apparatus number. The one thing this article adds is that identity and that criterion.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varepsilon$</td>
+<td>the eikonal parameter, $\lambda_\Phi/(2\pi L)$</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>the photon wavelength</td>
+</tr>
+<tr>
+<td>$L$</td>
+<td>the slit-to-screen distance</td>
+</tr>
+<tr>
+<td>$d$</td>
+<td>the slit separation</td>
+</tr>
+<tr>
+<td>$\Delta y$</td>
+<td>the fringe spacing, $\lambda L/d$</td>
+</tr>
+<tr>
+<td>$\delta y$</td>
+<td>the detector resolution</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-double-slit-experiment-in-biquaternionic-form.html">The Double-Slit Experiment in Biquaternionic Form</a>. The pattern this article prices.</li>
+<li><a href="../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html">Interference Without a Force: What the Corner Deletes and What Survives It</a>. The corner's deletion in an interference setting.</li>
+<li><a href="../articles_physics/the-eikonal-of-four-carriers-one-phase-and-three-transport-rules.html">The Eikonal of Four Carriers: One Phase and Three Transport Rules</a>. The phase the spacing reads.</li>
+<li><a href="../articles_physics/the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift.html">The Adiabatic Quantum Apparatus Above $M_{\mathrm{VR}}$: The Semiclassical Propagator and the Eikonal Phase Shift</a>. The apparatus side of the same corner.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

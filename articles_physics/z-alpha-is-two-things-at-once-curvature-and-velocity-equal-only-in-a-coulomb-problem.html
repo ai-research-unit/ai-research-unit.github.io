@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the Origin of the Model sub-slot of the non-relativistic limit, corner 4. The short-wavelength corner prints and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math0-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem"><strong>$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>Origin of the Model</em> sub-slot of the non-relativistic limit, corner 4. The
+short-wavelength corner prints $Z\alpha=7.3\times10^{-3}$ and the non-relativistic corner prints its square. One
+symbol, two corners. Is the symbol the same coordinate in both, and if so why?</p>
+<p><strong>The claim.</strong> The two coincide only because a Coulomb problem makes the action's curvature and the carrier's velocity
+equal. In any other potential one symbol is read as two coordinates, and the coincidence that lets one number serve
+both is a property of the potential and not of the density.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\varepsilon=\frac{|\nabla S|}{m_ec}=Z\alpha\ \text{at}\ r=\frac{a_0}{Z},
+\qquad
+(Z\alpha)^{2}=5.3\times10^{-5}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not a claim that $Z\alpha$ is ambiguous; the coupling is unambiguous. It is not a
+claim that the short-wavelength corner and the velocity corner are one corner; they are two, and the article's point
+is that the Coulomb problem hides the difference. It is not a derivation of the WKB approximation.</p>
+<p><strong>Standing.</strong> The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
+used are $\alpha=0.007297$, $m_e=0.511$ MeV and $Z=1$. The values assumed are the Bohr radius
+$a_0=5.29\times10^{-11}$ m and the ground-state velocity ratio $Z\alpha=7.3\times10^{-3}$.</p>
+<h2 id="two-readers-of-one-symbol">Two Readers of One Symbol</h2>
+<p>The symbol $Z\alpha$ appears in two expansions, and each expansion has its own definition of the small parameter.</p>
+<p><strong>The coupling reading.</strong> $Z\alpha$ is the strength of the Coulomb vertex. It appears in the fine-structure constant,
+in the loop weight $\alpha/\pi$, and in the Lamb shift. In this reading it is a number fixed by the density and the
+nucleus.</p>
+<p><strong>The velocity reading.</strong> $Z\alpha$ is $v/c$ for the ground-state Coulomb orbit. It appears in the non-relativistic
+expansion, in the fine structure, and in the spin–orbit half. In this reading it is a property of the solution.</p>
+<p><strong>The short-wavelength reading.</strong> The short-wavelength corner expands in $\varepsilon=|\nabla S|/(m_ec)$, the
+action's gradient over the carrier's momentum scale. In a Coulomb problem that ratio is $v/c$ at the orbit, and at
+the Bohr radius it is $Z\alpha$.</p>
+<p><strong>The question restated.</strong> Why should the coupling and the velocity be the same number? They are different objects:
+one is a vertex strength, the other is a kinematic ratio. The Coulomb problem makes them equal, and the equality is
+what this article explains.</p>
+<h2 id="the-curvature-reading">The Curvature Reading</h2>
+<p>The action's gradient is the momentum, and the momentum over $m_ec$ is the short-wavelength corner's parameter.</p>
+<p><strong>The action.</strong> For a stationary state $S=-Et+W(\mathbf x)$, and $\nabla W=\mathbf p$. The short-wavelength expansion
+is an expansion in the rate at which $\nabla W$ changes, measured in units of $m_ec$.</p>
+<p><strong>The parameter.</strong> Define $\varepsilon(\mathbf x)=|\nabla W(\mathbf x)|/(m_ec)=p(\mathbf x)/(m_ec)$. It is local: it
+varies from point to point, and the corner is available where it is small.</p>
+<p><strong>In hydrogen.</strong> The momentum at radius $r$ is $p(r)=\sqrt{2m_e(E-V(r))}$, and for the Coulomb potential the virial
+theorem gives $p^{2}=m_e Z\alpha\hbar c/r$. So</p>
+<p>$$
+\varepsilon(r)=\sqrt{\frac{Z\alpha\,\hbar}{m_ec\,r}}=\sqrt{\frac{Z\alpha\,\lambda_C}{r}},
+$$</p>
+<p>with $\lambda_C=\hbar/(m_ec)$ the reduced Compton wavelength.</p>
+<p><strong>At the Bohr radius.</strong> With $a_0=\lambda_C/(Z\alpha)$, the parameter at $r=a_0/Z$ is $\varepsilon=Z\alpha$. That is
+the ground-state value, and it is the number the corpus quotes.</p>
+<h2 id="the-velocity-reading">The Velocity Reading</h2>
+<p>The velocity's ratio to $c$ is the same expression, and the equality is the virial theorem.</p>
+<p><strong>The velocity.</strong> For a circular orbit, $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$, so $v/c=Z\alpha\,(\lambda_C/r)$. At the
+Bohr radius this is $Z\alpha$.</p>
+<p><strong>The equality.</strong> The two readings are equal because $\nabla W=\mathbf p=m_e\mathbf v$ for a non-relativistic
+carrier. The action's gradient <em>is</em> the velocity, up to the mass. In a non-relativistic theory there is no other
+relation to find.</p>
+<p><strong>What the Coulomb potential adds.</strong> It fixes the radius at which the equality is evaluated. The virial theorem ties
+$p$ to $r$, and the Bohr radius ties $r$ to $Z\alpha$. The two ties together give $\varepsilon=Z\alpha$ at
+$r=a_0/Z$.</p>
+<p><strong>Why that is a coincidence of the potential.</strong> In another potential the virial relation is different, and the radius
+at which $\varepsilon$ equals the coupling is not fixed by the coupling. The equality becomes an accident of the
+orbit rather than a property of the problem.</p>
+<h2 id="where-they-part">Where They Part</h2>
+<p>The symbol splits as soon as the problem is not the Coulomb ground state.</p>
+<p><strong>Excited states.</strong> For level $n$ the radius is $n^{2}a_0/Z$, so $\varepsilon=Z\alpha/n$ and the non-relativistic
+parameter is $(Z\alpha/n)^{2}$. The coupling is still $Z\alpha$. The symbol has already split inside hydrogen.</p>
+<p><strong>The harmonic oscillator.</strong> For $V=\tfrac12m\omega^{2}r^{2}$ the coupling is not $Z\alpha$ at all, and the velocity
+at the classical turning point is $\sqrt{2E/m}$, which depends on the quantum number. There is no single symbol.</p>
+<p><strong>A constant field.</strong> For $V=-e\mathcal E x$ the momentum grows without bound, and $\varepsilon$ is not small
+anywhere except near the turning point. The corner is local and the coupling is global.</p>
+<p><strong>The table.</strong> The comparison is the article's core.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>problem</th>
+<th>coupling</th>
+<th>$\varepsilon$ at the orbit</th>
+<th>equal?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coulomb, $n=1$</td>
+<td>$Z\alpha$</td>
+<td>$Z\alpha$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Coulomb, $n=2$</td>
+<td>$Z\alpha$</td>
+<td>$Z\alpha/2$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>harmonic oscillator</td>
+<td>not $Z\alpha$</td>
+<td>$\sqrt{2E/(m_ec^{2})}$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>constant field</td>
+<td>$e\mathcal E$</td>
+<td>grows with $x$</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only the first row has the coincidence, and the corpus quotes the first row's number.</p>
+<h2 id="the-running-splits-even-the-coulomb-case">The Running Splits Even the Coulomb Case</h2>
+<p>The coincidence holds at the atomic scale. It does not survive a change of scale, and the reason is that the coupling
+runs while the velocity does not.</p>
+<p><strong>The running coupling.</strong> $\alpha(q^{2})$ grows with $q^{2}$. At $q\to0$ it is $0.007297$, or $1/137.036$. At the
+$Z$ pole it is $0.007816$, or $1/127.95$, a $7\%$ increase. The velocity ratio $v/c$ of a given orbit does not run.</p>
+<p><strong>The two readings at one scale.</strong> In hydrogen both readings use $\alpha(0)$, because the relevant scale is the
+atomic momentum. The coincidence is therefore a low-energy statement: it holds where the running has not moved.</p>
+<p><strong>The two readings at two scales.</strong> A process that tests the vertex at $q\sim m_Z$ uses $\alpha(m_Z^{2})$, while a
+process that tests the orbit uses $\alpha(0)$. The two numbers differ by $7\%$, and the symbol $Z\alpha$ no longer
+denotes one quantity.</p>
+<p><strong>Why the corpus can still use one symbol.</strong> Because the corpus's Coulomb problems are atomic. The running is a loop
+effect, and the loop corner is a separate coordinate. In the composite corner the coupling is evaluated at the
+atomic scale, and the velocity is evaluated at the orbit; both are $\alpha(0)$.</p>
+<p><strong>The lesson.</strong> The equality of coupling and velocity is a statement about a low-energy Coulomb solution. It is not a
+statement about the symbol, and it is not a statement about the density.</p>
+<h2 id="the-refusal">The Refusal</h2>
+<p>The corner refuses three generalisations of the symbol.</p>
+<p><strong>It refuses "$Z\alpha$ is always $v/c$".</strong> It is $v/c$ at the Coulomb ground-state radius and nowhere else. For
+$n=2$ the velocity is half the coupling.</p>
+<p><strong>It refuses "the short-wavelength corner is the velocity corner".</strong> They coincide in Coulomb because the action's
+gradient is the momentum and the potential fixes the radius. In another potential they are different functions of
+position.</p>
+<p><strong>It refuses a universal reading of one symbol.</strong> The symbol's meaning is fixed by the problem: coupling in the
+vertex, velocity in the orbit, curvature in the eikonal. The corpus quotes one number because the Coulomb problem
+makes the three equal at one radius.</p>
+<p><strong>What remains.</strong> In hydrogen the ground state has $\varepsilon=Z\alpha=7.3\times10^{-3}$ and the non-relativistic
+parameter is $5.3\times10^{-5}$. The two are related because the potential is Coulomb, and the relation is a fact
+about the potential.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus uses $Z\alpha$ in the short-wavelength articles and $(Z\alpha)^{2}$ in the non-relativistic ones, and the
+Coulomb-phase article shows the eikonal reproducing Rutherford scattering. What is not already there is the statement
+that the two readings coincide at $r=a_0/Z$ because the action's gradient is the momentum and the virial theorem fixes
+the radius, and that the coincidence fails for $n=2$ and for every non-Coulomb potential. The one thing this article
+adds is that split, table and all.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$S$</td>
+<td>the action, $W$ its spatial part</td>
+</tr>
+<tr>
+<td>$\varepsilon$</td>
+<td>the short-wavelength parameter, $\lvert\nabla W\rvert/(m_ec)$</td>
+</tr>
+<tr>
+<td>$\lambda_C$</td>
+<td>the reduced Compton wavelength, $\hbar/(m_ec)$</td>
+</tr>
+<tr>
+<td>$a_0$</td>
+<td>the Bohr radius, $\lambda_C/(Z\alpha)$</td>
+</tr>
+<tr>
+<td>$Z\alpha$</td>
+<td>the coupling, and the ground-state velocity ratio</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html">The Coulomb Phase, Exact in $Z\alpha$: The Eikonal That Reproduces Rutherford</a>. The eikonal corner in the Coulomb problem.</li>
+<li><a href="../articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s.html">The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density</a>. The value the velocity reading produces.</li>
+<li><a href="../articles_physics/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift.html">The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift</a>. The product of the two readings.</li>
+<li><a href="../articles_physics/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html">Two Ratios That Are Not One: The Wavelength Ratio of the Photon and the Compton Wavelength of the Electron</a>. The other place two ratios are confused.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

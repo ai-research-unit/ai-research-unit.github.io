@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Carries No Colour: Why the Large-$N$ Limit Forgets the Index — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The limit is taken at fixed on singlet observables, so the colour index is summed before the corner is reached and never appears in its result. The…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-carries-no-colour-why-the-large-math0-limit-forgets-the-index"><strong>The Fluid Carries No Colour: Why the Large-$N$ Limit Forgets the Index</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fluid-carries-no-colour-why-the-large-n-limit-forgets-the-index.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The limit is taken at fixed $g_s^{2}N$ on singlet observables, so the colour index is summed before the corner is reached and never appears in its result. The fluid has one density and one velocity and no colour, which is why the corner cannot be asked a question whose answer depends on the index.</p>
+<p>$$
+\boxed{\;
+\lambda=g_s^{2}N\ \text{fixed},\quad N\to\infty;
+\qquad
+\text{fluid}:\ n,\ \mathbf u\ \text{only, no colour index}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-order-of-operations">1. The order of operations</h3>
+<p>Take a colour-singlet observable, sum over the colour indices, then take $N\to\infty$ at fixed $\lambda=g_s^{2}N$. The sum removes the index, and the limit acts on a colourless number.</p>
+<h3 id="2-only-singlets-have-a-limit">2. Only singlets have a limit</h3>
+<p>A non-singlet correlator either vanishes or grows with $N$, so its limit is not a number. The corner is defined on the singlet sector, and the octet potential is outside it.</p>
+<h3 id="3-the-trace-makes-the-index-a-number">3. The trace makes the index a number</h3>
+<p>A closed quark line contributes $N$ after the trace, and the $N$ combines with $g_s^{2}$ to give $\lambda$. The index has become a power of $N$ that the normalisation absorbs.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>topology</th>
+<th>colour factor</th>
+<th>in the limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>planar, no quark loop</td>
+<td>$N^{2}$</td>
+<td>leading</td>
+</tr>
+<tr>
+<td>planar, one quark loop</td>
+<td>$N$</td>
+<td>leading at fixed $\lambda$</td>
+</tr>
+<tr>
+<td>non-planar</td>
+<td>$N^{0}$</td>
+<td>suppressed</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-the-fluids-variables-are-singlets">4. The fluid's variables are singlets</h3>
+<p>$n$, $\mathbf u$ and $\varepsilon$ are all colour singlets. The colour-charge density $n^{a}$ is adjoint, and the fluid does not have it.</p>
+<h3 id="5-the-questions-the-corner-cannot-answer">5. The questions the corner cannot answer</h3>
+<p>The colour distribution inside a hadron, the octet potential, colour conductivity and the colour bookkeeping of string breaking all require the index. The fluid is silent on all four.</p>
+<h3 id="6-the-index-returns-at-math19">6. The index returns at $1/N$</h3>
+<p>At finite $N$ the summed observables have $1/N$ corrections, and those corrections carry the index structure the leading term removed. The ratio $C_F/C_A=4/9$ appears there, not in the leading term.</p>
+<h3 id="7-colourlessness-is-a-leading-order-statement">7. Colourlessness is a leading-order statement</h3>
+<p>The fluid is the leading term in $1/N$ on singlets. The corner forgets the index because the index is $1/N$-suppressed in every singlet observable, not because colour is unreal.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not derive the large-$N$ limit; it states the order of operations.</li>
+<li>It does not claim colour is unphysical; it claims the fluid's variables do not carry it.</li>
+<li>It does not claim the fluid is a full description; the index returns in the corrections.</li>
+<li>It does not claim the octet potential is zero; it claims the corner cannot state it.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The limit is taken on singlets at fixed $\lambda=g_s^{2}N$.</li>
+<li>The colour sum happens before the limit, so the index never enters the result.</li>
+<li>The fluid's five variables are all singlets.</li>
+<li>Colour-dependent questions have no answer in the fluid.</li>
+<li>The index reappears in the $1/N$ corrections, not in the leading term.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The fluid carries no colour because the colour index is summed before the large-$N$ limit is taken, so the limit acts on a colourless number.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The double-line notation, the planar counting proof, the $SU(4)$ comparison, and the further reading.</li>
+</ul>
+<p>Kept: the order of operations; the singlet restriction; the trace; the singlet variables; the forbidden questions; the $1/N$ return; the leading-order reading.
+- The proof that non-planar diagrams are $1/N^{2}$ suppressed.
+- The relation between $\lambda$ and the string tension.
+- The $1/N$ expansion of the meson decay constant.
+- The lattice evidence for the large-$N$ counting.
+- The difference between the $SU(N)$ and $U(N)$ limits.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

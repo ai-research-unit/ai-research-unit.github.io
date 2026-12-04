@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fifty-Nine and One: What the Cut Removes and What It Cannot Bound — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Dimension five holds one operator and dimension six holds fifty-nine. The tower has no last row, and the cut removes all sixty while bounding none…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound"><strong>Fifty-Nine and One: What the Cut Removes and What It Cannot Bound</strong></h1>
+<p>----&gt; <a href="../articles_physics/fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> Dimension five holds one operator and dimension six holds fifty-nine. The tower has no last row, and the cut removes all sixty while bounding none: $\Lambda$ is named in no row and no parameter, so the truncation is exact in form and empty in content. That is what an effective theory at leading order is, and why this corner is the display's premise rather than a move on it.</p>
+<p>$$
+\boxed{\;
+\dim 4:\ 49,
+\qquad
+\dim 5:\ 1,
+\qquad
+\dim 6:\ 59,
+\qquad
+\Lambda\ \text{named in none of them}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-tower-has-no-last-row">1. The tower has no last row</h3>
+<p>Dimension four is the density, with forty-nine rows. Dimension five is one operator. Dimension six is fifty-nine. Dimension seven and above exist and are not counted. The list stops where the counting stops, not where the tower stops.</p>
+<h3 id="2-the-one-is-the-neutrino-mass">2. The one is the neutrino mass</h3>
+<p>The dimension-five operator is $(L^{\dagger}\tilde H)(\tilde H^{\dagger}L)/\Lambda$, the Weinberg operator. It gives $m_\nu\sim v^{2}/\Lambda$, and for $m_\nu\sim0.05$ eV the scale is about $10^{15}$ GeV.</p>
+<h3 id="3-the-fifty-nine-are-the-dimension-six-basis">3. The fifty-nine are the dimension-six basis</h3>
+<p>In the standard basis, without flavour, there are fifty-nine independent operators: four-fermion, dipole and Higgs-modifying. With three generations the count grows to hundreds because of flavour indices.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>dimension</th>
+<th>operators</th>
+<th>suppression</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$4$</td>
+<td>$49$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$1$</td>
+<td>$1/\Lambda$</td>
+</tr>
+<tr>
+<td>$6$</td>
+<td>$59$</td>
+<td>$1/\Lambda^{2}$</td>
+</tr>
+<tr>
+<td>$7$</td>
+<td>not counted</td>
+<td>$1/\Lambda^{3}$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="4-the-cut-removes-all-sixty">4. The cut removes all sixty</h3>
+<p>Setting the sixty coefficients to zero removes every effect above dimension four. The truncated Lagrangian is local, Hermitian and power-counting renormalisable. It is a perfectly defined theory.</p>
+<h3 id="5-the-cut-bounds-none-of-them">5. The cut bounds none of them</h3>
+<p>The truncation error is of order $(E/\Lambda)^{2}$, and $\Lambda$ appears in no row and no parameter. The error is unknown, and the cut cannot bound it. A bound requires a measurement of a coefficient, and the cut makes no measurement.</p>
+<h3 id="6-exact-in-form-empty-in-content">6. Exact in form, empty in content</h3>
+<p>The truncation is exact in form: every calculation is well defined. It is empty in content: it says nothing about the operators it removed, only that their coefficients are zero. That is what an effective theory at leading order is.</p>
+<h3 id="7-a-premise-not-a-move">7. A premise, not a move</h3>
+<p>A move happens inside the display and has an error bar. The cut defines the display and has no error bar. That is why this corner is the premise of the forty-nine rows rather than another approximation made on them.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not classify the fifty-nine operators; it uses the count.</li>
+<li>It does not claim the cut is wrong; it claims the cut cannot bound its own error.</li>
+<li>It does not claim fifty-nine is the whole tower; dimension seven and above exist.</li>
+<li>It does not claim $\Lambda$ is unknown to physics; it claims $\Lambda$ is named by no row of the display.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The tower has one operator at dimension five and fifty-nine at dimension six.</li>
+<li>The cut sets all sixty coefficients to zero.</li>
+<li>$\Lambda$ is named in no row and no parameter, so the truncation error is unbounded.</li>
+<li>The truncation is exact in form and empty in content.</li>
+<li>That is what an effective theory at leading order is, and why the cut is the display's premise.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The cut removes one and fifty-nine operators and bounds none, because $\Lambda$ is named in no row, so the truncation is exact in form and empty in content.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The operator classification, the flavour counting, the proton-decay bounds, and the further reading.</li>
+</ul>
+<p>Kept: the tower; the one; the fifty-nine; the removal; the unbounded error; the form-content distinction; the premise.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

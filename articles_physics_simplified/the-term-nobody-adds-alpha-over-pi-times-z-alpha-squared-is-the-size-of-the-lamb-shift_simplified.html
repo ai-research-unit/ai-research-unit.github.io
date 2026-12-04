@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The composite&#x27;s own remainder is the product of the two corners&#x27; first corrections: times, or relative. In hydrogen that is eV, which is of the eV…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-term-nobody-adds-math0-is-the-size-of-the-lamb-shift"><strong>The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The composite's own remainder is the product of the two corners' first corrections: $\alpha/\pi$ times $(Z\alpha)^2$, or $1.2\times10^{-7}$ relative. In hydrogen that is $1.7\times10^{-6}$ eV, which is $39\%$ of the $4.4\times10^{-6}$ eV Lamb shift. The two corrections cannot be quoted separately without their product.</p>
+<p>$$
+\boxed{\;
+\frac{\alpha}{\pi}\,(Z\alpha)^{2}=1.2\times10^{-7},
+\qquad
+13.6\ \mathrm{eV}\times1.2\times10^{-7}=1.7\times10^{-6}\ \mathrm{eV},
+\qquad
+E_{\mathrm{Lamb}}=4.4\times10^{-6}\ \mathrm{eV}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-two-first-corrections-multiply">1. Two first corrections multiply</h3>
+<p>The loop corner's first correction is $\alpha/\pi=2.32\times10^{-3}$, and the velocity corner's is $(Z\alpha)^2=5.3\times10^{-5}$. A calculation that keeps one loop and one relativistic correction keeps both, and their product is $1.24\times10^{-7}$.</p>
+<h3 id="2-the-product-is-a-third-order-term">2. The product is a third-order term</h3>
+<p>It is order $\alpha^3$ relative to the Born term: one power from $\alpha/\pi$ and two from $(Z\alpha)^2$. It sits below the two-loop term, which is order $\alpha^2$, and it is the term the composite owns.</p>
+<h3 id="3-in-hydrogen-it-is-an-energy">3. In hydrogen it is an energy</h3>
+<p>Multiply by the binding: $13.6\ \mathrm{eV}\times1.24\times10^{-7}=1.7\times10^{-6}$ eV, or $407$ MHz. The measured Lamb shift is $1057$ MHz, or $4.4\times10^{-6}$ eV, so the product is $39\%$ of it.</p>
+<h3 id="4-the-decomposition-in-three-terms">4. The decomposition in three terms</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>size in hydrogen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Uehling</td>
+<td>$-27$ MHz</td>
+</tr>
+<tr>
+<td>vertex</td>
+<td>$+1017$ MHz</td>
+</tr>
+<tr>
+<td>mixed product</td>
+<td>about $407$ MHz</td>
+</tr>
+<tr>
+<td>measured total</td>
+<td>$1057$ MHz</td>
+</tr>
+</tbody>
+</table></div>
+<p>Dropping the mixed term from the leading Uehling plus vertex calculation would be a $40\%$ error on the total.</p>
+<h3 id="5-why-nobody-adds-it">5. Why nobody adds it</h3>
+<p>The two corners are quoted in different articles with different error bars, and the product is nobody's first correction. It appears only when the two articles are read together. The split of the product between "loop" and "relativistic" is scheme-dependent; the sum is not.</p>
+<h3 id="6-the-error-bar-is-measured">6. The error bar is measured</h3>
+<p>The Lamb shift is measured to about $10^{-5}$ relative, which is $10^{-2}$ MHz. The mixed term is computable from the two parameters far better than that. The composite's error bar is therefore dominated by the measurement, not by the truncation.</p>
+<h3 id="7-the-same-product-elsewhere">7. The same product elsewhere</h3>
+<p>For charmonium the two weights are $\alpha_s/\pi\approx0.035$ and $v^2/c^2\approx0.2$, so the product is $7\times10^{-3}$: thirteen orders larger. The hydrogen product is small because hydrogen is doubly non-relativistic and weakly coupled.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not derive the Lamb shift; it multiplies the corpus's two first corrections.</li>
+<li>It does not claim the product is a new diagram; it is the mixed term of the double expansion.</li>
+<li>It does not assign the product to one corner; its split is scheme-dependent.</li>
+<li>It does not treat the three-term Lamb decomposition as a leading-order truncation; the mixed term is $39\%$ of the total.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The loop corner's first correction is $\alpha/\pi=2.32\times10^{-3}$.</li>
+<li>The velocity corner's first correction is $(Z\alpha)^2=5.3\times10^{-5}$.</li>
+<li>Their product is $1.2\times10^{-7}$ relative, or $1.7\times10^{-6}$ eV in hydrogen.</li>
+<li>That is $39\%$ of the $1057$ MHz Lamb shift.</li>
+<li>The product is nobody's first correction, and the composite must add it.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The two corners' first corrections multiply to $1.2\times10^{-7}$, which in hydrogen is $1.7\times10^{-6}$ eV, and that is the size of the Lamb shift's mixed term.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The double expansion, the counterterm discussion, the scheme dependence, the charmonium comparison, and the further reading.</li>
+</ul>
+<p>Kept: the multiplication; the order counting; the energy conversion; the three-term table; the reason nobody adds it; the measured error bar; the strong-sector contrast.
+- The derivation of the Uehling potential and the renormalisation of the vertex correction.
+- The numerical conversion between eV, hertz and megahertz.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

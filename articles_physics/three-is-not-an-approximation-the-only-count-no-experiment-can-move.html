@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Is Not an Approximation: The Only Count No Experiment Can Move — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the The Applications sub-slot of the large- limit. The corpus&#x27;s expansion parameters are small numbers fixed by measurement or by…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="three-is-not-an-approximation-the-only-count-no-experiment-can-move"><strong>Three Is Not an Approximation: The Only Count No Experiment Can Move</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/three-is-not-an-approximation-the-only-count-no-experiment-can-move_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>The Applications</em> sub-slot of the large-$N$ limit. The corpus's expansion parameters
+are small numbers fixed by measurement or by matching. The large-$N$ parameter is $1/N=0.333$. What kind of number
+is it?</p>
+<p><strong>The claim.</strong> Changing $N_c$ changes the group and therefore the theory, not a parameter of it. The corner is a
+case of the content in disguise, and $1/N=0.333$ is the corpus's only expansion parameter fixed by definition — a
+coordinate no measurement can turn and no matching can renormalise, which is what makes its $33\%$ a warning and not
+an error bar.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+N_c=3,
+\qquad
+\frac1{N_c}=0.333,
+\qquad
+\text{no measurement moves it continuously}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not a claim that $N_c$ is unmeasured; the hadron-to-muon ratio measures it. It is
+not a claim that the large-$N$ limit is useless; it is a claim about what its $33\%$ means. It is not a claim that
+the other corners' parameters are unmeasured; they are.</p>
+<p><strong>Standing.</strong> The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
+used are $N_c=3$ and $\alpha_s(m_Z)=0.1179$. The values assumed are $1/N_c=0.333$, $\alpha/\pi=2.32\times10^{-3}$,
+$(Z\alpha)^{2}=5.3\times10^{-5}$ and $\Lambda_3/v=5.8\times10^{-4}$.</p>
+<h2 id="the-count-is-not-a-parameter">The Count Is Not a Parameter</h2>
+<p>$N_c$ is the dimension of the colour group, and a group's dimension is not a dial.</p>
+<p><strong>The definition.</strong> The strong interaction is an $SU(N_c)$ gauge theory with $N_c=3$. The number of gluons is
+$N_c^{2}-1=8$, and the number of colours is $3$.</p>
+<p><strong>Why it is not a parameter.</strong> A parameter is a number the theory leaves free and a measurement fixes. $N_c$ is part
+of the theory's definition: changing it changes the gauge group, the field content and the Lagrangian.</p>
+<p><strong>The comparison.</strong> $\alpha_s$ is a parameter: the same group with a different coupling. $N_c$ is not: a different
+group with a different content.</p>
+<p><strong>The consequence.</strong> There is no continuous path from $SU(2)$ to $SU(3)$. The two are different theories, and no
+small change of a number connects them.</p>
+<h2 id="changing-the-count-changes-the-theory">Changing the Count Changes the Theory</h2>
+<p>The table makes the difference explicit.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>group</th>
+<th>colours</th>
+<th>gluons</th>
+<th>content changed?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$SU(2)$</td>
+<td>$2$</td>
+<td>$3$</td>
+<td>yes, three vectors</td>
+</tr>
+<tr>
+<td>$SU(3)$</td>
+<td>$3$</td>
+<td>$8$</td>
+<td>yes, eight vectors</td>
+</tr>
+<tr>
+<td>$SU(4)$</td>
+<td>$4$</td>
+<td>$15$</td>
+<td>yes, fifteen vectors</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The vectors.</strong> Each $SU(N)$ has $N^{2}-1$ gauge bosons. Changing $N$ changes the number of vector fields in the
+density, and therefore changes the row count.</p>
+<p><strong>The fermions.</strong> The quarks are in the fundamental representation, whose dimension is $N$. Changing $N$ changes the
+number of quark fields per flavour.</p>
+<p><strong>The reading.</strong> A change of $N_c$ is a change of the content, not a change of a coupling. The corner that takes
+$N\to\infty$ is therefore a case of the content in disguise.</p>
+<h2 id="a-case-in-disguise">A Case in Disguise</h2>
+<p>The corpus distinguishes a corner from a case by what happens to the row count. The large-$N$ limit is the awkward
+case.</p>
+<p><strong>A corner.</strong> Adds terms with determined coefficients, keeps the row count, keeps the parameter count.</p>
+<p><strong>A case.</strong> Deletes a row, moves the count, changes the theory.</p>
+<p><strong>The large-$N$ limit.</strong> It takes $N\to\infty$, which is not a value of any parameter of the density. The limit's
+starting point, $N=3$, is a fact about the group. So the limit is a deformation of the content, not of a coupling.</p>
+<p><strong>Why it is still called a corner.</strong> Because at fixed $\lambda$ the leading term is a well-defined theory with the
+same five fluid variables. The limit is a corner of the <em>description</em> and a case of the <em>content</em>, and the article's
+title is the tension between the two.</p>
+<h2 id="thirty-three-per-cent">Thirty-Three Per Cent</h2>
+<p>The parameter's size is the article's warning, and the comparison with the other corners is the argument.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>parameter</th>
+<th>value</th>
+<th>measurement can move it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>loop</td>
+<td>$\alpha/\pi$</td>
+<td>$2.3\times10^{-3}$</td>
+<td>yes, $\alpha$ is measured</td>
+</tr>
+<tr>
+<td>non-relativistic</td>
+<td>$(Z\alpha)^{2}$</td>
+<td>$5.3\times10^{-5}$</td>
+<td>yes, $\alpha$ is measured</td>
+</tr>
+<tr>
+<td>short-wavelength</td>
+<td>$\Lambda_3/v$</td>
+<td>$5.8\times10^{-4}$</td>
+<td>yes, $\Lambda_3$ is matched</td>
+</tr>
+<tr>
+<td>large-$N$</td>
+<td>$1/N_c$</td>
+<td>$0.333$</td>
+<td>no, it is fixed by the group</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The reading.</strong> The large-$N$ parameter is two to three orders of magnitude larger than the others. A $33\%$
+expansion parameter is not a small parameter by the corpus's standards.</p>
+<p><strong>Why the expansion still works.</strong> Because the coefficients of the $1/N$ series are not all of order one; the
+planar truncation is often accurate to $10$–$20\%$ at $N=3$. The parameter is large and the coefficients are small.</p>
+<p><strong>The honest statement.</strong> $1/N=0.333$ is a warning that the expansion may converge slowly, not an error bar that
+predicts the size of the next term.</p>
+<h2 id="no-measurement-can-turn-it">No Measurement Can Turn It</h2>
+<p>The parameter is fixed by definition, and the sense in which it is measured is different from the others.</p>
+<p><strong>What a measurement can do.</strong> The ratio of the hadronic to the muonic cross section in electron–positron
+annihilation is $N_c\sum Q_f^{2}$ at leading order, and its value confirms $N_c=3$ and excludes $2$ and $4$. The
+$\pi^{0}\to\gamma\gamma$ rate does the same.</p>
+<p><strong>What a measurement cannot do.</strong> It cannot move $N_c$ continuously. There is no $N_c=3.02$. The measurement
+confirms an integer; it does not fix a real number.</p>
+<p><strong>What a matching cannot do.</strong> A matching computes coefficients in a fixed group. It cannot renormalise $N_c$, because
+$N_c$ is not a coupling.</p>
+<p><strong>The consequence.</strong> The $1/N$ expansion's parameter is the only one in the corpus that no measurement can tune. That
+is what makes its $33\%$ a statement about the expansion and not about the data.</p>
+<p><strong>The sequence.</strong> $N_c$ is an integer, so the limit $1/N\to0$ is a sequence and not a continuous deformation.</p>
+<p><strong>The sequence.</strong> $1/2=0.5$, $1/3=0.333$, $1/4=0.25$, and $1/N\to0$. There is no value between $1/3$ and $1/4$ that any
+theory with an integer $N$ can take.</p>
+<p><strong>The reading.</strong> The corpus's $33\%$ sits between $25\%$ and $50\%$. In the sequence's own terms, $N=3$ is the
+second step, not a point close to the limit.</p>
+<p><strong>The contrast.</strong> The loop parameter $\alpha/\pi$ can be made smaller by a measurement refining $\alpha$; the
+large-$N$ parameter cannot be made smaller at all. The sequence is fixed.</p>
+<p><strong>Why the expansion is still used.</strong> Because the sequence's first step is a theory with a rich structure — planar
+QCD — and because the coefficients are small. The integer's cost is a slowly converging sequence, not a useless
+one.</p>
+<p><strong>Where it bites.</strong> The parameter's size shows up in the places where the planar approximation fails, and one failure is famous.</p>
+<p><strong>The $\eta'$ mass.</strong> In the planar limit the $\eta'$ should be a ninth pseudoscalar Goldstone boson with a mass of
+order $1/N$. It is heavy — $958$ MeV — because the axial anomaly is not suppressed by $1/N$ in the way the planar
+counting assumes.</p>
+<p><strong>The reading.</strong> The $\eta'$ is the corpus's clearest case where the $33\%$ is not a small correction but a
+qualitative failure. The anomaly's contribution is leading, not subleading.</p>
+<p><strong>The other side.</strong> For the vector mesons and the meson decay constants the planar truncation is accurate to
+$10$–$20\%$. The $33\%$ parameter does not predict the error uniformly, which is why it is a warning.</p>
+<p><strong>The lesson.</strong> A large expansion parameter with small coefficients can work for a while and fail suddenly. The
+$\eta'$ is where it fails, and the failure is not visible from the parameter's size alone.</p>
+<h2 id="the-refusal">The Refusal</h2>
+<p>The corner refuses three readings.</p>
+<p><strong>It refuses "$N_c$ is a parameter".</strong> It is the group's dimension. A parameter is a coupling or a mass; $N_c$ is
+neither.</p>
+<p><strong>It refuses "$1/N$ is small".</strong> It is $0.333$. The expansion works because the coefficients are small, not because
+the parameter is.</p>
+<p><strong>It refuses "the measurement of $N_c$ fixes a real number".</strong> The measurement confirms an integer. The expansion
+parameter is fixed by definition, and the data can only agree or disagree.</p>
+<p><strong>What remains.</strong> $N_c=3$, $1/N_c=0.333$, and an expansion whose smallness is not in its parameter. That is the
+article's content.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus uses $1/N$ throughout the fluid articles and counts $N_c=3$ in the content article. What is not already
+there is the statement that $N_c$ is a count fixed by the group, that changing it changes the theory rather than a
+parameter, and that its $33\%$ is therefore a warning rather than an error bar. The one thing this article adds is
+that characterisation and the comparison table with the corpus's other expansion parameters.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N_c$</td>
+<td>the number of colours, $3$</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>$g_s^{2}N_c$, held fixed in the limit</td>
+</tr>
+<tr>
+<td>$R$</td>
+<td>the hadron-to-muon ratio, $N_c\sum Q_f^{2}$ at leading order</td>
+</tr>
+<tr>
+<td>$\Lambda_3$</td>
+<td>the short-wavelength matching scale, $142$ MeV</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/the-fluid-carries-no-colour-why-the-large-n-limit-forgets-the-index.html">The Fluid Carries No Colour: Why the Large-$N$ Limit Forgets the Index</a>. The index the limit sums away.</li>
+<li><a href="../articles_physics/su4-fluid-equations-from-the-primordial-action.html">$SU(4)$ Fluid Equations From the Primordial Action</a>. What a different $N$ does to the content.</li>
+<li><a href="../articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html">The Standard Model Content: Quantum Numbers and the Nineteen Parameters</a>. Where $N_c=3$ is fixed.</li>
+<li><a href="../articles_physics/the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge.html">The Fringe Spacing Is $\varepsilon$ Read on a Bench: $\lambda L/d$ and the Corner's Edge</a>. Another corner whose parameter is fixed by the apparatus.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

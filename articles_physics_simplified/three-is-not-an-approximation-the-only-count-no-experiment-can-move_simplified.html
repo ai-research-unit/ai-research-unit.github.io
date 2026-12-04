@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Three Is Not an Approximation: The Only Count No Experiment Can Move — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Changing changes the group and therefore the theory, not a parameter of it. The corner is a case of the content in disguise, and is the corpus&#x27;s…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="three-is-not-an-approximation-the-only-count-no-experiment-can-move"><strong>Three Is Not an Approximation: The Only Count No Experiment Can Move</strong></h1>
+<p>----&gt; <a href="../articles_physics/three-is-not-an-approximation-the-only-count-no-experiment-can-move.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> Changing $N_c$ changes the group and therefore the theory, not a parameter of it. The corner is a case of the content in disguise, and $1/N=0.333$ is the corpus's only expansion parameter fixed by definition: a coordinate no measurement can turn and no matching can renormalise, which is what makes its $33\%$ a warning and not an error bar.</p>
+<p>$$
+\boxed{\;
+N_c=3,
+\qquad
+\frac1{N_c}=0.333,
+\qquad
+\text{no measurement moves it continuously}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-count-is-the-group">1. The count is the group</h3>
+<p>The strong interaction is an $SU(3)$ gauge theory. The number of gluons is $N_c^{2}-1=8$, and $N_c$ is the group's dimension. It is part of the theory's definition, not a dial.</p>
+<h3 id="2-changing-it-changes-the-theory">2. Changing it changes the theory</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>group</th>
+<th>colours</th>
+<th>gluons</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$SU(2)$</td>
+<td>$2$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$SU(3)$</td>
+<td>$3$</td>
+<td>$8$</td>
+</tr>
+<tr>
+<td>$SU(4)$</td>
+<td>$4$</td>
+<td>$15$</td>
+</tr>
+</tbody>
+</table></div>
+<p>A different $N$ means different vectors, different quark fields and a different row count. It is a different theory, not the same theory with another coupling.</p>
+<h3 id="3-a-case-in-disguise">3. A case in disguise</h3>
+<p>A corner adds determined terms and keeps the count; a case deletes a row and moves the count. $N\to\infty$ is not a value of any parameter of the density, so the large-$N$ limit is a corner of the description and a case of the content.</p>
+<h3 id="4-thirty-three-per-cent">4. Thirty-three per cent</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>corner</th>
+<th>parameter</th>
+<th>value</th>
+<th>movable?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>loop</td>
+<td>$\alpha/\pi$</td>
+<td>$2.3\times10^{-3}$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>non-relativistic</td>
+<td>$(Z\alpha)^{2}$</td>
+<td>$5.3\times10^{-5}$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>short-wavelength</td>
+<td>$\Lambda_3/v$</td>
+<td>$5.8\times10^{-4}$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>large-$N$</td>
+<td>$1/N_c$</td>
+<td>$0.333$</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>The large-$N$ parameter is two to three orders of magnitude larger than the others. It is not a small parameter by the corpus's standards.</p>
+<h3 id="5-the-integer-makes-it-a-sequence">5. The integer makes it a sequence</h3>
+<p>$1/2=0.5$, $1/3=0.333$, $1/4=0.25$, then zero. There is no value between $1/3$ and $1/4$ that an integer $N$ can take, so the limit is a sequence, not a continuous deformation.</p>
+<h3 id="6-measurement-confirms-it-does-not-tune">6. Measurement confirms, it does not tune</h3>
+<p>The hadron-to-muon ratio is $N_c\sum Q_f^{2}$ at leading order, and it confirms $N_c=3$ and excludes $2$ and $4$. But it cannot move $N_c$ continuously: there is no $N_c=3.02$.</p>
+<h3 id="7-where-the-math41-bites">7. Where the $33\%$ bites</h3>
+<p>The $\eta'$ should be a ninth Goldstone boson with a mass of order $1/N$, and it is $958$ MeV, because the axial anomaly is not suppressed as the planar counting assumes. The parameter does not predict the error uniformly, which is why it is a warning.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not claim $N_c$ is unmeasured; the hadron-to-muon ratio confirms it.</li>
+<li>It does not claim the large-$N$ limit is useless; the planar truncation is often good to $10$–$20\%$.</li>
+<li>It does not claim the other corners' parameters are unmeasured; they are measured or matched.</li>
+<li>It does not claim $1/N$ is small; it claims the coefficients are.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>$N_c=3$ is the dimension of the colour group, not a parameter.</li>
+<li>Changing it changes the field content and the theory.</li>
+<li>The large-$N$ limit is therefore a case of the content in disguise.</li>
+<li>$1/N_c=0.333$ is the corpus's only expansion parameter fixed by definition.</li>
+<li>Its $33\%$ is a warning, and the $\eta'$ mass is where the warning is realised.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Three is not an approximation but the group's dimension, so $1/N=0.333$ is a fixed coordinate rather than an error bar, and the $\eta'$ shows where that coordinate's largeness bites.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The planar counting proof, the anomaly calculation, the lattice evidence, and the further reading.</li>
+</ul>
+<p>Kept: the group; the content change; the case-in-disguise reading; the comparison table; the integer sequence; the measurement's role; the $\eta'$ failure.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Entanglement at $1/N\to0$: What the Fluid Keeps and the Field Loses — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The corner replaces a field by five variables per point and deletes the quantum potential with it, so every correlation that is not a function of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="entanglement-at-math0-what-the-fluid-keeps-and-the-field-loses"><strong>Entanglement at $1/N\to0$: What the Fluid Keeps and the Field Loses</strong></h1>
+<p>----&gt; <a href="../articles_physics/entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The corner replaces a field by five variables per point and deletes the quantum potential with it, so every correlation that is not a function of the density goes. What survives is a classical flow whose entropy is the Boltzmann functional of those five variables. The corner is a statement about how much of the state a description retains; it retains none of the non-local part.</p>
+<p>$$
+\boxed{\;
+5\ \text{variables per point}:\ n,\ \mathbf u,\ \varepsilon;
+\qquad
+S=-k_B\int n\ln n
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-five-variables-replace-a-field">1. Five variables replace a field</h3>
+<p>The fluid keeps the number density $n$, the three-velocity $\mathbf u$ and the energy density $\varepsilon$: five functions of space and time. The field had infinitely many degrees of freedom.</p>
+<h3 id="2-the-projection-is-the-polar-decomposition">2. The projection is the polar decomposition</h3>
+<p>Writing the field as $\sqrt n\,e^{i\theta/\hbar}$ keeps the modulus and the phase gradient. The phase itself, beyond its gradient, is dropped, and with it everything the phase carried.</p>
+<h3 id="3-the-quantum-potential-is-what-is-deleted">3. The quantum potential is what is deleted</h3>
+<p>The Madelung form contains $-\hbar^{2}\nabla^{2}\sqrt n/(2m\sqrt n)$, the term that depends on the curvature of the amplitude. Dropping it gives the classical Euler equations, and the dropped term is the entire non-local part of the dynamics.</p>
+<h3 id="4-the-deleted-term-is-not-small-in-atoms">4. The deleted term is not small in atoms</h3>
+<p>For a one-dimensional Gaussian of width $\sigma$, the quantum potential at the centre is $\hbar^{2}/(2m\sigma^{2})$. For an electron confined to $1$ Å that is $3.8$ eV, the size of an atomic binding energy.</p>
+<h3 id="5-what-correlations-survive">5. What correlations survive</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>description</th>
+<th>variables</th>
+<th>entropy</th>
+<th>non-local correlations</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>field</td>
+<td>infinitely many</td>
+<td>von Neumann</td>
+<td>retained</td>
+</tr>
+<tr>
+<td>fluid</td>
+<td>$5$ per point</td>
+<td>Boltzmann</td>
+<td>deleted</td>
+</tr>
+</tbody>
+</table></div>
+<p>Density and velocity correlations survive; the phase's two-point function, the entanglement between regions and the quantum discord do not.</p>
+<h3 id="6-the-entropy-is-the-boltzmann-functional">6. The entropy is the Boltzmann functional</h3>
+<p>$S=-k_B\int n\ln n$ counts the one-particle distribution's configurations. It scales with the volume, while the field's entanglement entropy scales with the area, which is the sharpest sign that the two count different things.</p>
+<h3 id="7-the-corner-is-about-the-description">7. The corner is about the description</h3>
+<p>The deleted correlations are not zero; they are unstatable in the five-variable language. The corner is a statement about what a description retains, not about what nature contains.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not claim the field's entanglement is unreal; it claims the fluid cannot state it.</li>
+<li>It does not derive the fluid equations; it prices what they keep.</li>
+<li>It does not claim the Boltzmann entropy equals the von Neumann entropy; the volume and area laws differ.</li>
+<li>It does not claim the quantum potential is always small; in atoms it is the binding.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The fluid keeps five variables per point and drops the rest of the field.</li>
+<li>The dropped part is the quantum potential, which carries the non-local correlations.</li>
+<li>The surviving entropy is the Boltzmann functional of the five variables.</li>
+<li>That functional counts the one-particle distribution, not the entanglement.</li>
+<li>The corner therefore retains none of the non-local part of the state.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The fluid keeps five variables per point and the Boltzmann entropy of their distribution, and it deletes the quantum potential and with it every non-local correlation the field carried.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The polar-action derivation, the H-theorem, the area-law comparison, and the further reading.</li>
+</ul>
+<p>Kept: the five variables; the projection; the quantum potential; its size; the surviving correlations; the entropy; the description-not-nature reading.
+- The derivation of the Madelung quantum potential.
+- The proof of the H-theorem for the Boltzmann functional.
+- The area-law derivation for a free field.
+- The definition of quantum discord.
+- The relation between the fluid velocity and the phase gradient.
+- The large-$N$ counting at fixed $g^{2}N$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

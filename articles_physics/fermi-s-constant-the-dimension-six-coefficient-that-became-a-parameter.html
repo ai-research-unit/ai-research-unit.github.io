@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fermi&#x27;s Constant: The Dimension-Six Coefficient That Became a Parameter — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the The Particular Cases sub-slot of the chain. is the oldest measured constant of the weak interactions. Is it a parameter of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="fermis-constant-the-dimension-six-coefficient-that-became-a-parameter"><strong>Fermi's Constant: The Dimension-Six Coefficient That Became a Parameter</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>The Particular Cases</em> sub-slot of the chain. $G_F$ is the oldest measured constant of
+the weak interactions. Is it a parameter of the display, or a coefficient of the tower?</p>
+<p><strong>The claim.</strong> $G_F=1.166\times10^{-5}$ GeV$^{-2}$ is a dimension-six coefficient, and $G_F=1/(\sqrt2\,v^{2})$ makes
+it a function of $v$ rather than an independent number. The tower's leading entry became, by the matching, the most
+accurately measured parameter of the weak sector — the cut's first casualty is a parameter of the display.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+G_F=1.166\times10^{-5}\ \mathrm{GeV}^{-2}=\frac{1}{\sqrt2\,v^{2}},
+\qquad
+v=246.22\ \mathrm{GeV}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not a history of the Fermi theory; the corpus's dimension-six article gives the
+operator. It is not a claim that $G_F$ is unknown; it is the best-measured weak parameter. It is not a claim that
+$G_F$ is absent from the corpus; it is present as a function of $v$, not as an input.</p>
+<p><strong>Standing.</strong> The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
+used are $v=246.22$ GeV and $g=0.65$. The value assumed is $G_F=1.1663787\times10^{-5}$ GeV$^{-2}$, measured to
+about $0.5$ parts per million.</p>
+<h2 id="the-number">The Number</h2>
+<p>$G_F$ is measured better than almost any other weak quantity, and the measurement is a lifetime.</p>
+<p><strong>The value.</strong> $G_F=1.1663787(6)\times10^{-5}$ GeV$^{-2}$. The uncertainty is $5\times10^{-7}$ relative, or half a
+part per million.</p>
+<p><strong>The measurement.</strong> The muon lifetime gives $G_F$ through
+$\Gamma_\mu=G_F^{2}m_\mu^{5}/(192\pi^{3})$, corrected for the electron mass and the radiative corrections. The
+lifetime is measured to a few parts per million, and the extraction is limited by the theoretical corrections.</p>
+<p><strong>The units.</strong> GeV$^{-2}$ is the dimension-six unit: a four-fermion operator of dimension six has a coefficient of
+dimension $-2$, and $G_F$ is that coefficient.</p>
+<p><strong>Why the precision matters.</strong> The article's claim is that the most precise weak measurement is a measurement of a
+coefficient the cut removes. The precision is what makes the claim sharp.</p>
+<h2 id="the-coefficient">The Coefficient</h2>
+<p>In the tower, $G_F$ is the coefficient of a four-fermion operator.</p>
+<p><strong>The operator.</strong> $(\bar e_L\gamma^\mu\nu_L)(\bar u_L\gamma_\mu d_L)$ and its relatives are dimension-six
+four-fermion operators. Their coefficients have dimension $-2$.</p>
+<p><strong>The coefficient.</strong> The matching gives $c_6/\Lambda^{2}=G_F/\sqrt2$. The coefficient is not a new parameter; it is
+the low-energy residue of the $W$ exchange.</p>
+<p><strong>The scaling.</strong> The coefficient is of order $1/m_W^{2}$, which is why $G_F$ is small: $1/(80.4\ \mathrm{GeV})^{2}$
+is about $1.5\times10^{-4}$ GeV$^{-2}$, and the coupling factors bring it to $1.2\times10^{-5}$.</p>
+<p><strong>What the cut does.</strong> The cut removes the dimension-six operator and with it $G_F$. In the truncated display there is
+no four-fermion interaction and no $G_F$.</p>
+<h2 id="the-matching">The Matching</h2>
+<p>The matching turns the coefficient into a function of the display's parameters.</p>
+<p><strong>The $W$ exchange.</strong> At low momentum the amplitude is $g^{2}/(8m_W^{2})$ times the current-current structure. The
+matching identifies this with $G_F/\sqrt2$.</p>
+<p><strong>The relation.</strong> $G_F/\sqrt2=g^{2}/(8m_W^{2})$. With $g=0.65$ and $m_W=80.4$ GeV, the right-hand side is
+$8.2\times10^{-6}$ GeV$^{-2}$, and $G_F/\sqrt2$ is $8.24\times10^{-6}$ GeV$^{-2}$.</p>
+<p><strong>The vacuum expectation value.</strong> Using $m_W=gv/2$, the relation becomes $G_F=1/(\sqrt2\,v^{2})$. With
+$v=246.22$ GeV, $1/(\sqrt2\,v^{2})=1.166\times10^{-5}$ GeV$^{-2}$.</p>
+<p><strong>The reading.</strong> $G_F$ is a function of $v$. It is not an independent number; it is the display's $v$ in different
+units.</p>
+<p><strong>The extraction.</strong> The extraction is worth doing once, because it shows why the coefficient is measured so well.</p>
+<p><strong>The lifetime.</strong> The muon's lifetime is $2.197\times10^{-6}$ s, so its width is $2.996\times10^{-19}$ GeV, which is
+$\hbar/\tau$.</p>
+<p><strong>The formula.</strong> $\Gamma_\mu=G_F^{2}m_\mu^{5}/(192\pi^{3})$, with $m_\mu=0.10566$ GeV and $192\pi^{3}=5954$.</p>
+<p><strong>The inversion.</strong> $G_F^{2}=\Gamma_\mu\,192\pi^{3}/m_\mu^{5}=1.355\times10^{-10}$ GeV$^{-4}$, so
+$G_F=1.164\times10^{-5}$ GeV$^{-2}$, within the corrections of the measured value.</p>
+<p><strong>Why a lifetime.</strong> A lifetime is a slow, macroscopic measurement of a microscopic rate. The rate depends on the
+fifth power of the muon mass, which is known to a part per million, and on $G_F$ squared.</p>
+<p><strong>The limiting factor.</strong> The theoretical corrections — the electron mass, the radiative corrections, and the
+two-loop pieces — limit the extraction, not the lifetime measurement.</p>
+<p><strong>The debt.</strong> The truncated display has no weak interaction at all, and the debt is worth stating.</p>
+<p><strong>Without the tower.</strong> The dimension-four density has the $W$ and $Z$ couplings, so it has the weak interactions of
+the vector bosons. It has no four-fermion interaction, because that operator is dimension six.</p>
+<p><strong>At low energy.</strong> Below the $W$ mass the four-fermion interaction is the whole of the weak interaction between
+fermions. A display truncated at dimension four can describe the $W$ but not the muon's decay.</p>
+<p><strong>The debt.</strong> The debt is $G_F$, and it is paid by matching. The truncated display is completed at low energy by the
+tower's first row, whose coefficient is $1/(\sqrt2\,v^{2})$.</p>
+<p><strong>The irony.</strong> The cut removes the operator, and the display cannot describe muon decay without it. The removal is
+exact in form and, at low energy, incomplete in content.</p>
+<h2 id="the-most-accurate-parameter">The Most Accurate Parameter</h2>
+<p>$G_F$ is the weak sector's best-measured number, and the table shows the comparison.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>relative precision</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G_F$</td>
+<td>$5\times10^{-7}$</td>
+<td>measured, a dimension-six coefficient</td>
+</tr>
+<tr>
+<td>$m_Z$</td>
+<td>$2\times10^{-5}$</td>
+<td>measured, a display parameter</td>
+</tr>
+<tr>
+<td>$m_W$</td>
+<td>$2\times10^{-4}$</td>
+<td>measured, a display parameter</td>
+</tr>
+<tr>
+<td>$\sin^{2}\theta_W$</td>
+<td>$2\times10^{-4}$</td>
+<td>measured, a derived parameter</td>
+</tr>
+<tr>
+<td>$\alpha_s(m_Z)$</td>
+<td>$3\times10^{-3}$</td>
+<td>measured, a display parameter</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The reading.</strong> $G_F$ is more precise than the parameters it is a function of. That is possible because a lifetime
+is easier to measure than a mass, and because the theoretical relation is clean.</p>
+<p><strong>The paradox.</strong> The cut's casualty is measured better than the display's inputs. The tower's first removal is the
+corpus's sharpest number.</p>
+<h2 id="the-cuts-first-casualty">The Cut's First Casualty</h2>
+<p>The article's title is a statement about what the cut removes, and it should be stated precisely.</p>
+<p><strong>What is removed.</strong> The dimension-six four-fermion operator is removed, and with it $G_F$ as an independent
+parameter. The truncated display has no four-fermion interaction.</p>
+<p><strong>What is not removed.</strong> $v$ is a parameter of the display, and $G_F=1/(\sqrt2\,v^{2})$ survives as a function. The
+number survives; its independence does not.</p>
+<p><strong>Why "first casualty".</strong> The tower's leading entry at dimension six is the four-fermion operator, and its
+coefficient is the first thing the cut deletes. That is the sense of "first".</p>
+<p><strong>The lesson.</strong> A quantity can be the best-measured number in its sector and still be a function of other numbers.
+The cut's casualty is a parameter, not a measurement.</p>
+<h2 id="the-refusal">The Refusal</h2>
+<p>The corner refuses three readings.</p>
+<p><strong>It refuses "$G_F$ is a parameter of the display".</strong> It is a dimension-six coefficient. The display's parameter is
+$v$.</p>
+<p><strong>It refuses "$G_F$ is independent of the nineteen".</strong> It is $1/(\sqrt2\,v^{2})$, and $v$ is one of the nineteen.</p>
+<p><strong>It refuses "$G_F$ is absent from the corpus".</strong> It is present as a function, and its measurement is the corpus's
+most precise weak number.</p>
+<p><strong>What remains.</strong> A dimension-six coefficient, a function of $v$, measured to half a part per million, removed by
+the cut as an independent quantity. That is the article's content.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus states the four-fermion operator in the dimension-six article and the matching in the chain article. What
+is not already there is the identification of $G_F$ as the cut's first casualty: a dimension-six coefficient that is
+the best-measured weak parameter and a function of $v$ rather than an input. The one thing this article adds is that
+identification and its precision table.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$G_F$</td>
+<td>the Fermi constant, $1.166\times10^{-5}$ GeV$^{-2}$</td>
+</tr>
+<tr>
+<td>$v$</td>
+<td>the vacuum expectation value, $246.22$ GeV</td>
+</tr>
+<tr>
+<td>$g$</td>
+<td>the weak coupling, $0.65$</td>
+</tr>
+<tr>
+<td>$m_W$</td>
+<td>the $W$ mass, $80.4$ GeV</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter.html">Matching Is One Computation Read Twice: Why the Tower Adds No Parameter</a>. The matching that makes $G_F$ a function.</li>
+<li><a href="../articles_physics/dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html">Dimension-Six Four-Fermion Operators: Allowed, $F^{3}$ Forbidden</a>. The operators $G_F$ belongs to.</li>
+<li><a href="../articles_physics/electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html">Electroweak Symmetry Breaking: The Doublet, the Potential and the Vector Boson Masses</a>. Where $v$ enters the display.</li>
+<li><a href="../articles_physics/fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound.html">Fifty-Nine and One: What the Cut Removes and What It Cannot Bound</a>. The cut that removes $G_F$ as an input.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

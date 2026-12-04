@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen&#x27;s, and Hydrogen Is Not in the Density — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The non-relativistic corner&#x27;s value in hydrogen is, the most accurately tested expansion parameter in physics. But the value is a fact about a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-corner-the-parameters-cannot-price-math0-is-hydrogens-and-hydrogen-is-not-in-the-density"><strong>The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The non-relativistic corner's value in hydrogen is $(Z\alpha)^2=5.3\times10^{-5}$, the most accurately tested expansion parameter in physics. But the value is a fact about a bound state bound by $13.6$ eV inside a carrier of $938$ MeV, a ratio $1.4\times10^{-8}$ whose numerator the parameters fix and whose denominator, the $938$ MeV, none of them fixes. The density cannot state hydrogen without importing the proton.</p>
+<p>$$
+\boxed{\;
+(Z\alpha)^{2}=5.3\times10^{-5},
+\qquad
+13.6\ \mathrm{eV}=\frac{Z^{2}\alpha^{2}m_ec^{2}}{2},
+\qquad
+\frac{13.6\ \mathrm{eV}}{938\ \mathrm{MeV}}=1.4\times10^{-8}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-velocity-is-the-parameter">1. The velocity is the parameter</h3>
+<p>A Coulomb bound state has $v=Z\alpha c$, so in hydrogen $v/c=7.3\times10^{-3}$ and $(v/c)^2=5.3\times10^{-5}$. The binding energy is $E=-Z^2\alpha^2m_ec^2/2$, so the corner's small number and the bound state's binding are one number seen twice.</p>
+<h3 id="2-the-corner-is-tested-at-its-second-order">2. The corner is tested at its second order</h3>
+<p>Hydrogen keeps the Coulomb potential, the Schrödinger equation and the spin as a quantum number. It deletes pairs, spin–orbit and Thomas. The deleted fine structure is $4.5\times10^{-5}$ eV on a $13.6$ eV binding, a relative $3\times10^{-6}$, so the comparison tests the corner's second-order remainder.</p>
+<h3 id="3-the-number-is-about-a-solution">3. The number is about a solution</h3>
+<p>$(Z\alpha)^2$ is the square of the electron's orbital velocity over $c$, and the orbital velocity is set by the proton's charge. The density supplies the electron, the photon, $e$ and $m_e$; it does not supply a proton field. The number is a property of a solution, not of the rows.</p>
+<h3 id="4-the-two-small-numbers">4. The two small numbers</h3>
+<p>The corner's parameter is $(Z\alpha)^2=5.3\times10^{-5}$. The binding over the carrier is $13.6\ \mathrm{eV}/938\ \mathrm{MeV}=1.4\times10^{-8}$. Both are small, and only the first is a coordinate; the second is a ratio of two scales, one of which the density does not own.</p>
+<h3 id="5-only-some-bound-states-are-in-the-density">5. Only some bound states are in the density</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>bound state</th>
+<th>constituents</th>
+<th>in the density?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>positronium</td>
+<td>$e^+e^-$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>muonium</td>
+<td>$\mu^+e^-$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>hydrogen</td>
+<td>$p e^-$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>deuterium</td>
+<td>$d e^-$</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>The corner's value is the same in all four, because it depends on the charge and the electron mass. What differs is whether the density can write the state down.</p>
+<h3 id="6-the-proton-enters-twice-and-the-second-entrance-is-larger">6. The proton enters twice, and the second entrance is larger</h3>
+<p>The Rydberg uses the reduced mass, so the proton shifts the binding by $m_e/(m_e+m_p)=5.4\times10^{-4}$: $7.4\times10^{-3}$ eV. That is ten times the corner's parameter $5.3\times10^{-5}$. The proton's charge radius and magnetic moment are two further imports. The best-tested corner is the one most dependent on what the density does not contain.</p>
+<h3 id="7-the-corner-still-applies">7. The corner still applies</h3>
+<p>The refusal is not a failure of the limit. The corner is exact about a Coulomb solution once the proton is supplied as a point charge, a mass and a moment. What it cannot do is supply those three itself. The application is therefore conditional: exact given the import, silent about where the import comes from.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not claim the non-relativistic corner is wrong in hydrogen; hydrogen is its best case.</li>
+<li>It does not model the proton or add a proton field to the density.</li>
+<li>It does not claim the corner's value differs between hydrogen and positronium; the value is the same.</li>
+<li>It does not give a closed form for a many-electron atom, and it does not claim the proton is elementary: the proton is a bound state of QCD, imported as such.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The corner's value in hydrogen is $(Z\alpha)^2=5.3\times10^{-5}$.</li>
+<li>The binding energy is $13.6$ eV, and the carrier is $938$ MeV.</li>
+<li>The ratio $1.4\times10^{-8}$ is not one of the nineteen parameters.</li>
+<li>The density can state positronium and muonium but not hydrogen.</li>
+<li>The proton enters as charge, mass and moment, and the reduced-mass correction is ten times the corner's parameter.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The best-tested corner in physics prints $(Z\alpha)^2=5.3\times10^{-5}$ for a bound state the density cannot write, because the object that binds it, the proton, is not one of the nineteen.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The derivation of the Rydberg formula and of the fine-structure comparison.</li>
+<li>The numerical values of the proton radius and magnetic moment.</li>
+<li>The reduced-mass derivation and the further reading.</li>
+</ul>
+<p>Kept: the velocity parameter; the second-order test; the solution-not-density point; the two small numbers; the bound-state table; the proton's double entry.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

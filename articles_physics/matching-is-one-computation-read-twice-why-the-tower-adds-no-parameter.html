@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Matching Is One Computation Read Twice: Why the Tower Adds No Parameter — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the The Chain sub-slot of the cut. The tower adds one operator at dimension five and fifty-nine at dimension six. Does it add…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter"><strong>Matching Is One Computation Read Twice: Why the Tower Adds No Parameter</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>The Chain</em> sub-slot of the cut. The tower adds one operator at dimension five and
+fifty-nine at dimension six. Does it add parameters with them?</p>
+<p><strong>The claim.</strong> Each coefficient of the tower is a function of the nineteen evaluated at the matching scale, so the
+count is nineteen at dimension four and nineteen at every order above it. That is the difference between a corner
+and a case in one line: a case deletes a row and moves the count, while a corner adds terms whose coefficients are
+already determined.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\#\{\text{parameters}\}=19\ \text{at dim }4,\ \text{at dim }6,\ \text{at every order};
+\qquad
+c_i=c_i(p_1,\dots,p_{19};\Lambda)
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not a matching computation; the corpus performs those in the integrating-out
+articles. It is not a claim that the coefficients are easy to compute; they are hard and determined. It is not a
+claim that $\Lambda$ is a parameter of the display; it is the cut's scale, not a nineteenth-plus-one.</p>
+<p><strong>Standing.</strong> The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The tower's
+counts are one at dimension five and fifty-nine at dimension six. The matching scale is $\Lambda$; the coefficients
+are functions of the nineteen and of $\Lambda$.</p>
+<h2 id="two-computations-or-one">Two Computations or One</h2>
+<p>Matching looks like two computations: one in the full theory, one in the effective theory. It is one.</p>
+<p><strong>The full theory.</strong> Compute an amplitude — a Green's function, a cross section, a decay rate — in the theory above
+the threshold, to some order in the couplings and in $E/\Lambda$.</p>
+<p><strong>The effective theory.</strong> Compute the same amplitude in the theory below the threshold, as a sum over local
+operators with coefficients.</p>
+<p><strong>The matching.</strong> Choose the coefficients so the two amplitudes agree at the threshold, order by order in
+$E/\Lambda$. The coefficients are the difference between the two computations.</p>
+<p><strong>Why it is one computation.</strong> The two amplitudes are the same physical object evaluated in two descriptions. The
+matching is the statement that they agree; it is not a second physical input.</p>
+<h2 id="the-coefficients-are-functions">The Coefficients Are Functions</h2>
+<p>The tower's coefficients are not free numbers. Each is a function of the nineteen.</p>
+<p><strong>The form.</strong> $c_i=c_i(p_1,\dots,p_{19};\Lambda)$. The parameters are the nineteen of the density; the scale is the
+matching scale; the function is fixed by the matching.</p>
+<p><strong>The dimension-five example.</strong> The Weinberg coefficient is $c_5\sim y_\nu^{2}/\Lambda$ in a seesaw, or
+$1/\Lambda$ with the coupling absorbed. In either form it is built from the density's couplings and the scale.</p>
+<p><strong>The dimension-six example.</strong> The four-fermion coefficient that produces the Fermi constant is
+$c_6\sim g^{2}/m_W^{2}$. It is a function of $g$ and $m_W$, both of which are among the nineteen.</p>
+<p><strong>The general statement.</strong> Every coefficient of the tower is a function of the nineteen and of $\Lambda$. None is an
+independent input.</p>
+<h2 id="the-count-at-every-order">The Count at Every Order</h2>
+<p>The parameter count is the article's one-line result.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>order</th>
+<th>operators</th>
+<th>parameters</th>
+<th>independent inputs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dimension $4$</td>
+<td>$49$</td>
+<td>$19$</td>
+<td>$19$</td>
+</tr>
+<tr>
+<td>dimension $5$</td>
+<td>$1$</td>
+<td>$19$</td>
+<td>$19$</td>
+</tr>
+<tr>
+<td>dimension $6$</td>
+<td>$59$</td>
+<td>$19$</td>
+<td>$19$</td>
+</tr>
+<tr>
+<td>dimension $8$</td>
+<td>more</td>
+<td>$19$</td>
+<td>$19$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The reading.</strong> The middle column is the number of parameters of the density. The right column is the number of
+independent inputs. They are the same at every order, because the coefficients are functions.</p>
+<p><strong>The caveat.</strong> The count assumes the matching is exact and no new symmetry appears. If the matching introduces a
+new coupling — a threshold correction with a new interaction — the count would move. In the corpus's matching the
+count does not move.</p>
+<p><strong>What does move.</strong> $\Lambda$ is a new symbol, but it is not a parameter of the display. It sets the size of the
+coefficients, and it is the cut's own scale.</p>
+<h2 id="what-the-matching-computes-one-example">What the Matching Computes: One Example</h2>
+<p>The W-exchange is the corpus's clearest matching, and it shows the coefficients falling out of one expansion.</p>
+<p><strong>The full amplitude.</strong> At low momentum the $W$ propagator is $1/(q^{2}-m_W^{2})$, and the exchange amplitude is
+$g^{2}/(q^{2}-m_W^{2})$.</p>
+<p><strong>The expansion.</strong> For $q^{2}\ll m_W^{2}$,</p>
+<p>$$
+\frac{g^{2}}{q^{2}-m_W^{2}}=-\frac{g^{2}}{m_W^{2}}-\frac{g^{2}q^{2}}{m_W^{4}}-\cdots
+$$</p>
+<p><strong>The first term.</strong> The constant term is the dimension-six Fermi coefficient, $G_F/\sqrt2=g^{2}/(8m_W^{2})$. With
+$g=0.65$ and $m_W=80.4$ GeV, it gives $G_F=1.166\times10^{-5}$ GeV$^{-2}$.</p>
+<p><strong>The second term.</strong> The $q^{2}/m_W^{4}$ term is a dimension-eight coefficient. It is not an independent number; it
+is the same $g$ and $m_W$ in the next term of the same expansion.</p>
+<p><strong>The lesson.</strong> One computation — the expansion of one propagator — produces every coefficient of the tower. That is
+what "read twice" means: the full amplitude and the tower are the same function written two ways.</p>
+<p><strong>In practice.</strong> The statement that the fifty-nine coefficients are determined is a statement about the theory, not about present
+knowledge, and the difference should be stated.</p>
+<p><strong>What is determined.</strong> Each coefficient is a function of the nineteen and of $\Lambda$. In principle, measuring the
+nineteen fixes all fifty-nine.</p>
+<p><strong>What is measured.</strong> In practice only a handful of dimension-six coefficients are measured: the four-fermion
+coefficients of the weak interactions, some dipole moments, and the parameters of the Higgs couplings. The rest are
+determined and untested.</p>
+<p><strong>Why the difference matters.</strong> A determined coefficient can still be unknown in practice. The article's claim is
+about the counting, not about the measurements.</p>
+<p><strong>The flavour complication.</strong> With three generations the fifty-nine become hundreds, and most are functions of the
+same nineteen plus the mixing parameters. The counting statement survives; the bookkeeping grows.</p>
+<p><strong>The honest summary.</strong> Nineteen inputs at every order, fifty-nine functions at dimension six, a handful measured. The
+count is exact; the knowledge is partial.</p>
+<h2 id="corner-versus-case">Corner Versus Case</h2>
+<p>The distinction is one line, and the article should state it as plainly as the corpus does.</p>
+<p><strong>A case.</strong> Set a parameter to a special value — a Yukawa to zero, a mass to infinity. A row is deleted, the count
+moves from nineteen to eighteen, and the theory is a different theory. That is a case.</p>
+<p><strong>A corner.</strong> Take a limit in a parameter or a scale — $m\to0$, $E/\Lambda\to0$. No row is deleted, the count stays
+at nineteen, and the added terms have determined coefficients. That is a corner.</p>
+<p><strong>The tower's status.</strong> The tower is a corner: adding dimension-six operators adds terms, not parameters. The
+display's nineteen are the inputs at every order.</p>
+<p><strong>Why the distinction matters.</strong> A case changes the theory's content; a corner changes the theory's description. The
+tower is a change of description, and the count says so.</p>
+<h2 id="the-refusal">The Refusal</h2>
+<p>The corner refuses three identifications.</p>
+<p><strong>It refuses "each operator is a parameter".</strong> An operator with a determined coefficient is not a parameter. The
+fifty-nine are functions, not inputs.</p>
+<p><strong>It refuses "the tower adds nineteen-plus-one".</strong> $\Lambda$ is the cut's scale, not a twentieth parameter. It sets
+the coefficients' size and is not fitted.</p>
+<p><strong>It refuses "matching is a second theory".</strong> Matching is one computation read in two descriptions. The two
+amplitudes are the same object.</p>
+<p><strong>What remains.</strong> Nineteen parameters at dimension four and nineteen at every order, with coefficients that are
+functions of the nineteen and of $\Lambda$. That is the tower's accounting.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus performs matchings in the integrating-out articles and counts the nineteen in the content article. What
+is not already there is the one-line statement that the count is nineteen at every order because each coefficient is
+a function of the nineteen, and the resulting distinction between a corner, which adds determined terms, and a case,
+which deletes a row and moves the count. The one thing this article adds is that accounting and that distinction.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$c_i$</td>
+<td>the coefficient of the $i$-th tower operator</td>
+</tr>
+<tr>
+<td>$p_1,\dots,p_{19}$</td>
+<td>the density's parameters</td>
+</tr>
+<tr>
+<td>$\Lambda$</td>
+<td>the matching scale</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>the external energy</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound.html">Fifty-Nine and One: What the Cut Removes and What It Cannot Bound</a>. The operators whose coefficients this article counts.</li>
+<li><a href="../articles_physics/integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html">Integrating Out, Matching, and the Dictionary From One Member of the Family to Another</a>. The matching computation itself.</li>
+<li><a href="../articles_physics/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter.html">Fermi's Constant: The Dimension-Six Coefficient That Became a Parameter</a>. The one coefficient that looks like a parameter.</li>
+<li><a href="../articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html">The Standard Model Content: Quantum Numbers and the Nineteen Parameters</a>. The nineteen the coefficients are functions of.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

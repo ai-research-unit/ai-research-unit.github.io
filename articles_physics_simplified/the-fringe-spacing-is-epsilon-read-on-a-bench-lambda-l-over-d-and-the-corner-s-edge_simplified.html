@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fringe Spacing Is $\varepsilon$ Read on a Bench: $\lambda L/d$ and the Corner&#x27;s Edge — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The eikonal parameter is, a theory wavelength over an apparatus length. Young&#x27;s fringe spacing is, which equals: the same ratio read in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fringe-spacing-is-math0-read-on-a-bench-math1-and-the-corners-edge"><strong>The Fringe Spacing Is $\varepsilon$ Read on a Bench: $\lambda L/d$ and the Corner's Edge</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The eikonal parameter is $\varepsilon=\lambda_\Phi/(2\pi L)$, a theory wavelength over an apparatus length. Young's fringe spacing is $\Delta y=\lambda L/d$, which equals $(2\pi L^{2}/d)\varepsilon$: the same ratio read in the detector. The corner is exact exactly when the fringes are unresolved, so its error is measurable and its edge is in the apparatus.</p>
+<p>$$
+\boxed{\;
+\varepsilon=\frac{\lambda_\Phi}{2\pi L}=8\times10^{-8},
+\qquad
+\Delta y=\frac{\lambda L}{d}=0.5\ \mathrm{mm},
+\qquad
+\Delta y=\frac{2\pi L^{2}}{d}\,\varepsilon
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-parameter-on-a-bench">1. The parameter on a bench</h3>
+<p>For green light at $500$ nm and a one-metre apparatus, $\varepsilon=5\times10^{-7}/(2\pi)=8\times10^{-8}$. The phase changes by $8\times10^{-8}$ of a cycle over the apparatus, and the corner is excellent.</p>
+<h3 id="2-the-fringe-spacing">2. The fringe spacing</h3>
+<p>Slits separated by $d$ at distance $L$ give $\Delta y=\lambda L/d$. For $\lambda=500$ nm, $L=1$ m and $d=1$ mm, the spacing is $0.5$ mm, and the angular spacing is $\lambda/d=5\times10^{-4}$ rad.</p>
+<h3 id="3-the-same-ratio">3. The same ratio</h3>
+<p>Substituting $\lambda=2\pi L\varepsilon$ gives $\Delta y=(2\pi L^{2}/d)\varepsilon$. The spacing is the corner's parameter times a purely geometric factor, which is what "read on a bench" means.</p>
+<h3 id="4-exact-when-the-fringes-are-unresolved">4. Exact when the fringes are unresolved</h3>
+<p>The eikonal is ray optics, and ray optics is exact when the fringes are too fine for the detector. As $\varepsilon\to0$, $\Delta y\to0$ and the detector sees uniform intensity. The corner's error is the fringe spacing itself.</p>
+<h3 id="5-the-edge-is-a-resolution">5. The edge is a resolution</h3>
+<p>The criterion is $\Delta y&lt;\delta y$, so $\varepsilon&lt;d\,\delta y/(2\pi L^{2})$. For $d=1$ mm, $\delta y=10$ $\mu$m and $L=1$ m, the bound is $1.6\times10^{-9}$. The bench's $8\times10^{-8}$ is above it, so the fringes are seen.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>$\varepsilon$</th>
+<th>$\Delta y$ at $L=1$ m, $d=1$ mm</th>
+<th>what is seen</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ray exact</td>
+<td>$8\times10^{-11}$</td>
+<td>$0.5$ $\mu$m</td>
+<td>unresolved</td>
+</tr>
+<tr>
+<td>marginal</td>
+<td>$1.6\times10^{-9}$</td>
+<td>$10$ $\mu$m</td>
+<td>at the limit</td>
+</tr>
+<tr>
+<td>wave optics</td>
+<td>$8\times10^{-8}$</td>
+<td>$0.5$ mm</td>
+<td>resolved</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="6-a-fringe-count-measures-the-corner">6. A fringe count measures the corner</h3>
+<p>Across a detector of width $W$ the count is $N=Wd/(2\pi L^{2}\varepsilon)$. Twenty fringes give $\varepsilon$ to five per cent; a thousand give a tenth of a per cent. The measurement's precision is the fringe count.</p>
+<h3 id="7-the-refusal">7. The refusal</h3>
+<p>The corner refuses "the spacing is the parameter" (it is the parameter times $2\pi L^{2}/d$), refuses "the edge is fundamental" (a better detector moves it), and refuses "small $\varepsilon$ means no fringes" (it means fine fringes).</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not derive the double-slit pattern; it prices the eikonal parameter on a bench.</li>
+<li>It does not claim the fringe spacing equals $\varepsilon$; it is $\varepsilon$ times a geometric factor.</li>
+<li>It does not claim the edge is fundamental; the edge is the detector's resolution.</li>
+<li>It does not claim small $\varepsilon$ removes the fringes; it makes them unresolvable.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The eikonal parameter is $\varepsilon=\lambda_\Phi/(2\pi L)=8\times10^{-8}$ for a metre-long bench.</li>
+<li>Young's spacing is $\Delta y=\lambda L/d=0.5$ mm.</li>
+<li>The two are related by $\Delta y=(2\pi L^{2}/d)\varepsilon$.</li>
+<li>The corner is exact when the spacing is below the detector's resolution.</li>
+<li>The fringe count measures both the spacing and the corner's error.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The fringe spacing is the eikonal parameter times a geometric factor, so the corner's error is a length on the screen and its edge is the detector's resolution.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The diffraction integral, the contrast calculation, the Fresnel-zone discussion, and the further reading.</li>
+</ul>
+<p>Kept: the parameter; the spacing; the identity; the unresolved-fringe criterion; the resolution table; the fringe count; the three refusals.
+- The Fresnel diffraction integral and its stationary-phase evaluation.
+- The visibility of the fringes as a function of slit width.
+- The effect of a finite detector width on the measured count.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

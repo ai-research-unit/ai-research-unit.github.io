@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The short-wavelength corner prints and the non-relativistic corner prints its square. The two coincide only because a Coulomb problem makes the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="math0-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem"><strong>$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem</strong></h1>
+<p>----&gt; <a href="../articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The short-wavelength corner prints $Z\alpha=7.3\times10^{-3}$ and the non-relativistic corner prints its square. The two coincide only because a Coulomb problem makes the action's curvature and the carrier's velocity equal at the ground-state radius. In any other potential one symbol is read as two coordinates.</p>
+<p>$$
+\boxed{\;
+\varepsilon=\frac{|\nabla S|}{m_ec}=Z\alpha\ \text{at}\ r=\frac{a_0}{Z},
+\qquad
+(Z\alpha)^{2}=5.3\times10^{-5}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-one-symbol-three-readings">1. One symbol, three readings</h3>
+<p>$Z\alpha$ is the Coulomb vertex strength, it is $v/c$ for the ground-state orbit, and it is the short-wavelength parameter $|\nabla S|/(m_ec)$ at that orbit. The first is a coupling, the second a kinematic ratio, the third a gradient.</p>
+<h3 id="2-the-actions-gradient-is-the-momentum">2. The action's gradient is the momentum</h3>
+<p>For a stationary state $S=-Et+W(\mathbf x)$ and $\nabla W=\mathbf p$. The short-wavelength parameter is $\varepsilon(r)=p(r)/(m_ec)$. In Coulomb, the virial theorem gives $p^{2}=m_eZ\alpha\hbar c/r$, so $\varepsilon=\sqrt{Z\alpha\lambda_C/r}$.</p>
+<h3 id="3-the-coulomb-potential-fixes-the-radius">3. The Coulomb potential fixes the radius</h3>
+<p>With $a_0=\lambda_C/(Z\alpha)$, the radius $r=a_0/Z$ gives $\varepsilon=Z\alpha$. The same radius gives $v/c=Z\alpha$ from $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$. The equality is the virial theorem plus the definition of $a_0$.</p>
+<h3 id="4-the-coincidence-is-only-at-the-ground-state">4. The coincidence is only at the ground state</h3>
+<p>For level $n$ the radius is $n^{2}a_0/Z$, so $\varepsilon=Z\alpha/n$ while the coupling stays $Z\alpha$. The symbol has already split inside hydrogen. The corpus quotes the ground-state number.</p>
+<h3 id="5-where-the-symbol-fails">5. Where the symbol fails</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>problem</th>
+<th>coupling</th>
+<th>$\varepsilon$ at the orbit</th>
+<th>equal?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coulomb, $n=1$</td>
+<td>$Z\alpha$</td>
+<td>$Z\alpha$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Coulomb, $n=2$</td>
+<td>$Z\alpha$</td>
+<td>$Z\alpha/2$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>harmonic oscillator</td>
+<td>not $Z\alpha$</td>
+<td>$\sqrt{2E/(m_ec^{2})}$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>constant field</td>
+<td>$e\mathcal E$</td>
+<td>grows with $x$</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>Only the first row has the coincidence.</p>
+<h3 id="6-running-splits-even-coulomb">6. Running splits even Coulomb</h3>
+<p>$\alpha(q^{2})$ grows with scale: $0.007297$ at $q\to0$ and $0.007816$ at the $Z$ pole. The velocity ratio does not run. The equality of coupling and velocity is therefore a low-energy statement; at two scales the symbol denotes two numbers.</p>
+<h3 id="7-the-refusal">7. The refusal</h3>
+<p>The corner refuses "$Z\alpha$ is always $v/c$", refuses "the short-wavelength corner is the velocity corner", and refuses a universal reading of one symbol. The symbol's meaning is fixed by the problem, and the corpus's one number is a ground-state Coulomb fact.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not claim $Z\alpha$ is ambiguous as a coupling; the coupling is well defined.</li>
+<li>It does not claim the two corners are one corner; they coincide only in the Coulomb ground state.</li>
+<li>It does not claim the coincidence survives at high $n$ or in other potentials; the table shows it does not.</li>
+<li>It does not claim the running is a failure of the density; it is a loop effect in a separate coordinate.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>$Z\alpha$ is a coupling, a velocity ratio and an eikonal parameter at once.</li>
+<li>The action's gradient is the momentum, so the eikonal parameter is $p/(m_ec)$.</li>
+<li>In Coulomb the virial theorem fixes $p$ at radius $r$, and $a_0$ fixes the radius at which the ratio is $Z\alpha$.</li>
+<li>The equality fails for $n=2$, for the harmonic oscillator and for a constant field.</li>
+<li>The running coupling splits the two readings even in Coulomb once two scales are compared.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>$Z\alpha$ serves as coupling and velocity only in the Coulomb ground state, where the action's gradient and the orbital velocity are the same number, and the coincidence is a property of the potential.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The WKB derivation, the eikonal expansion, the running-coupling details, and the further reading.</li>
+</ul>
+<p>Kept: the three readings; the gradient-momentum identity; the radius argument; the $n$-dependence; the failure table; the running split; the refusal.
+- The derivation of the Bohr radius from the uncertainty principle.
+- The derivation of the Coulomb virial theorem.
+- The two-loop running of the coupling.
+- The distinction between the on-shell and the MS-bar coupling.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

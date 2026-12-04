@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Thomas precession is a rotation of the comoving frame, so the composite corner needs a rest frame and an acceleration. It is defined for the nine…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame"><strong>Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame</strong></h1>
+<p>----&gt; <a href="../articles_physics/nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> Thomas precession is a rotation of the comoving frame, so the composite corner needs a rest frame and an acceleration. It is defined for the nine charged fermions and undefined for the three neutrinos. The corner's domain is fixed by the only mass the minimal content does not supply, and this is the one place where a composite limit has no value for a carrier the density contains.</p>
+<p>$$
+\boxed{\;
+9\ \text{charged fermions}:\ \text{half defined},
+\qquad
+3\ \text{neutrinos}:\ \text{undefined},
+\qquad
+m_\nu=0\ \text{in the minimal content}
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-half-needs-a-frame">1. The half needs a frame</h3>
+<p>Thomas precession is the rotation of the comoving frame of an accelerating particle. The spin–orbit half is the difference between the naive coupling and that rotation. Without a frame there is no rotation and no half.</p>
+<h3 id="2-the-half-needs-a-charge">2. The half needs a charge</h3>
+<p>A neutral particle does not accelerate in an electric field, and the corpus's composite corner is the Coulomb spin–orbit term. So the corner needs both a nonzero mass and a nonzero charge. Its domain is the intersection of the two.</p>
+<h3 id="3-nine-have-both">3. Nine have both</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>charge</th>
+<th>mass in the minimal content</th>
+<th>half</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>six quarks</td>
+<td>nonzero</td>
+<td>nonzero</td>
+<td>defined</td>
+</tr>
+<tr>
+<td>three charged leptons</td>
+<td>$-1$</td>
+<td>nonzero</td>
+<td>defined</td>
+</tr>
+<tr>
+<td>three neutrinos</td>
+<td>$0$</td>
+<td>zero</td>
+<td>undefined</td>
+</tr>
+</tbody>
+</table></div>
+<p>The six quarks and three charged leptons share the property that makes the corner work, and the half is the same $\tfrac12$ for all nine.</p>
+<h3 id="4-three-have-neither">4. Three have neither</h3>
+<p>The minimal content has no right-handed neutrino, so the neutrino has no Yukawa coupling and no mass. A massless particle has no rest frame; a neutral one has no Coulomb acceleration. The corner is undefined for it.</p>
+<h3 id="5-undefined-is-not-zero">5. Undefined is not zero</h3>
+<p>Zero is a value the corner can print; undefined is the absence of a value. A massless carrier's spin–orbit term is not small, it is not a term in the expansion at all. Confusing the two is the error the article prevents.</p>
+<h3 id="6-the-mass-the-content-does-not-supply">6. The mass the content does not supply</h3>
+<p>Neutrino mass is a dimension-five operator, matched rather than input. Once it is matched, every neutrino has a rest frame and the corner's domain grows from nine to twelve. It is the only corner whose availability changes when the tower is extended.</p>
+<h3 id="7-defined-is-not-useful">7. Defined is not useful</h3>
+<p>With the dimension-five row the neutrino's half is defined, but its spin–orbit coupling is suppressed by the tiny mass and the zero charge. The corner is defined and unobservable for the neutrino; the domain and the usefulness are different statements.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not claim neutrinos are massless in nature; they have a small mass from a dimension-five operator.</li>
+<li>It does not claim the corner is zero for neutrinos; it is undefined.</li>
+<li>It does not claim all twelve species have the same corner domain; nine do and three do not.</li>
+<li>It does not claim neutrino mass is one of the nineteen parameters; it is a matched coefficient.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Thomas half needs a comoving frame and a Coulomb acceleration.</li>
+<li>The nine charged fermions have both.</li>
+<li>The three neutrinos have neither in the minimal content, so the corner is undefined for them.</li>
+<li>The missing ingredient is the neutrino mass, which only the dimension-five operator supplies.</li>
+<li>When that operator is matched the domain grows to twelve, though the half remains unobservable.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Nine carriers have a Thomas half and three do not, because the half needs a rest frame and a charge, and the three neutrinos have neither until the dimension-five operator gives them a mass.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Thomas-precession derivation, the oscillation data, the seesaw comparison, and the further reading.</li>
+</ul>
+<p>Kept: the two requirements; the nine; the three; the undefined-versus-zero distinction; the dimension-five origin; the defined-versus-useful distinction.
+- The explicit form of the Thomas rotation matrix.
+- The derivation of the spin–orbit potential in a central field.
+- The seesaw mechanism as an alternative source of neutrino mass.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bohr–Sommerfeld Survives Twice: The Two Actions Whose Expansion Terminates — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The corner&#x27;s quantisation condition is exact for the Coulomb problem and the harmonic oscillator and for nothing else, because those are the two…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="bohrsommerfeld-survives-twice-the-two-actions-whose-expansion-terminates"><strong>Bohr–Sommerfeld Survives Twice: The Two Actions Whose Expansion Terminates</strong></h1>
+<p>----&gt; <a href="../articles_physics/bohr-sommerfeld-survives-twice-the-two-actions-whose-expansion-terminates.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The corner's quantisation condition is exact for the Coulomb problem and the harmonic oscillator and for nothing else, because those are the two actions whose expansion stops. It is not approximately right in general and exactly right in two cases; it is exact wherever the neglected term is absent, so the boundary of its exactness is a statement about the potential.</p>
+<p>$$
+\boxed{\;
+\oint p\,dq=2\pi\hbar\left(n+\tfrac12\right),
+\qquad
+\text{exact for }V\propto r^{2}\ \text{and}\ V\propto-\frac1r
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-condition">1. The condition</h3>
+<p>For a bound orbit with two smooth turning points, $\oint p\,dq=2\pi\hbar(n+\tfrac12)$. It reproduces the oscillator spectrum $\hbar\omega(n+\tfrac12)$ and the hydrogen spectrum $-13.6/n^{2}$ eV exactly.</p>
+<h3 id="2-the-expansion-is-a-series-in-math4">2. The expansion is a series in $\hbar$</h3>
+<p>Writing the wavefunction as $\exp(iS/\hbar)$ and expanding $S=S_0+\hbar S_1+\cdots$, the leading term gives the condition and the next terms are corrections. The first correction is proportional to the Schwarzian derivative $\{S_0,q\}$.</p>
+<h3 id="3-two-potentials-have-a-vanishing-schwarzian">3. Two potentials have a vanishing Schwarzian</h3>
+<p>For the oscillator, $S_0'$ is the square root of a quadratic. For Coulomb, after the Langer replacement $l(l+1)\to(l+\tfrac12)^{2}$, $S_0'$ is the square root of a quadratic in $1/r$. In both cases the Schwarzian vanishes and every higher correction vanishes with it.</p>
+<h3 id="4-the-expansion-stops-it-does-not-merely-converge">4. The expansion stops, it does not merely converge</h3>
+<p>When the Schwarzian is zero, all higher terms are powers of zero. The series terminates at the leading term, which is why the condition is exact and not approximate in these two cases.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>potential</th>
+<th>Schwarzian</th>
+<th>condition exact?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>oscillator</td>
+<td>$0$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>Coulomb (Langer)</td>
+<td>$0$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>constant field</td>
+<td>$0$, one turning point</td>
+<td>no, needs Airy</td>
+</tr>
+<tr>
+<td>quartic</td>
+<td>nonzero</td>
+<td>no, asymptotic</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-exactness-needs-the-langer-correction">5. Exactness needs the Langer correction</h3>
+<p>The Coulomb case is exact only for the modified condition, with $l(l+1)$ replaced by $(l+\tfrac12)^{2}$. Without the replacement the centrifugal barrier defeats the WKB phase at the origin and the condition fails for $l=0$.</p>
+<h3 id="6-the-boundary-is-drawable">6. The boundary is drawable</h3>
+<p>The exactness class is the set of potentials whose action has a vanishing Schwarzian with two turning points. The quartic fails the first test; the constant field fails the second. The boundary is a property of the potential, not of the rule.</p>
+<h3 id="7-the-maslov-half-is-not-the-thomas-half">7. The Maslov half is not the Thomas half</h3>
+<p>The $\tfrac12$ in the condition is the Maslov offset at two turning points; the $\tfrac12$ in the Thomas half is a ratio of a commutator to an orbital term. The number recurs and the facts do not.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not claim the condition is exact for every solvable potential; the Morse potential is a counterexample.</li>
+<li>It does not claim the condition is always asymptotic; it is exact where the expansion stops.</li>
+<li>It does not claim the half-integer offset is universal; it depends on the turning-point count.</li>
+<li>It does not claim the Maslov half and the Thomas half are the same fact.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>The Bohr–Sommerfeld condition is $\oint p\,dq=2\pi\hbar(n+\tfrac12)$.</li>
+<li>It is exact for the oscillator and the Coulomb problem.</li>
+<li>The reason is that the WKB expansion terminates for both, since the action's Schwarzian vanishes.</li>
+<li>A quartic potential has a nonzero Schwarzian and only an asymptotic condition.</li>
+<li>The Coulomb case needs the Langer replacement to be exact.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The condition survives twice because the expansion stops twice, and it stops exactly where the action's Schwarzian vanishes.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The WKB derivation, the Langer proof, the Maslov-index theory, and the further reading.</li>
+</ul>
+<p>Kept: the condition; the series; the Schwarzian; the table; the Langer correction; the boundary; the Maslov-half distinction.
+- The derivation of the Langer replacement from the origin behaviour.
+- The proof that the Schwarzian vanishes for the Coulomb action.
+- The Maslov index for four turning points.
+- The WKB treatment of the Morse potential.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

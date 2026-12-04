@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Carries No Colour: Why the Large-$N$ Limit Forgets the Index — Biquaternion Universe</title>
+  <meta name="description" content="The question. This is the From the Element to the Fluid Equations sub-slot of the large- limit. The fluid has one density and one velocity. Where did the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-carries-no-colour-why-the-large-math0-limit-forgets-the-index"><strong>The Fluid Carries No Colour: Why the Large-$N$ Limit Forgets the Index</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fluid-carries-no-colour-why-the-large-n-limit-forgets-the-index_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> This is the <em>From the Element to the Fluid Equations</em> sub-slot of the large-$N$ limit. The fluid
+has one density and one velocity. Where did the colour index go?</p>
+<p><strong>The claim.</strong> The limit is taken at fixed $g_s^{2}N$ on singlet observables, so the colour index is summed before
+the corner is reached and never appears in its result. The fluid has one density and one velocity and no colour,
+which is why the corner cannot be asked a question whose answer depends on the index.</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;
+\lambda=g_s^{2}N\ \text{fixed},\quad N\to\infty;
+\qquad
+\text{fluid}:\ n,\ \mathbf u\ \text{only, no colour index}
+\;}
+$$</p>
+<p><strong>What this article is not.</strong> It is not a derivation of the large-$N$ limit; the corpus gives the counting in the
+$SU(4)$ article. It is not a claim that colour is unphysical; it is a claim that the corner's variables do not
+carry it. It is not a claim that the fluid is wrong at $N=3$; it is a claim about what the limit keeps.</p>
+<p><strong>Standing.</strong> The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
+used are $N=3$, $g_s$ and $\lambda=g_s^{2}N$. The values assumed are $1/N=0.333$ and the colour factors
+$C_F=4/3$, $C_A=3$.</p>
+<h2 id="the-order-of-operations">The Order of Operations</h2>
+<p>The limit has an order, and the order is the whole article.</p>
+<p><strong>The observable.</strong> Take a colour-singlet observable: a meson mass, a decay rate, a total cross section. It is a
+colour-neutral number.</p>
+<p><strong>The sum.</strong> Sum over the colour indices inside the observable. For a singlet the sum is a trace, and the trace is a
+number independent of the index.</p>
+<p><strong>The limit.</strong> Take $N\to\infty$ at fixed $\lambda=g_s^{2}N$. The summed observable has a finite limit, and the
+limit is a function of $\lambda$ and the other parameters.</p>
+<p><strong>Why the order matters.</strong> If the limit were taken before the sum, the index would still be there and the result
+would depend on it. The sum removes the index, and the limit then acts on a colourless number.</p>
+<h2 id="singlet-observables">Singlet Observables</h2>
+<p>The corner is defined on singlets, and the restriction is not a technicality.</p>
+<p><strong>What a singlet is.</strong> An operator invariant under the colour group. The meson interpolating operator
+$\bar q\gamma^{5}q$ summed over colour is a singlet; a single quark's colour charge is not.</p>
+<p><strong>Why only singlets.</strong> A non-singlet correlator at large $N$ either vanishes or grows with $N$, so its limit is not
+a number. The corner has nothing to say about it.</p>
+<p><strong>The example.</strong> The colour-octet potential between a quark and an antiquark is not a singlet observable. Its
+large-$N$ limit is not the fluid's potential; the fluid describes the singlet sector.</p>
+<p><strong>The consequence.</strong> The corner's domain is the singlet sector, and the colour index is summed on the way in. That
+is why it never appears on the way out.</p>
+<h2 id="the-fluids-variables">The Fluid's Variables</h2>
+<p>The fluid has five variables per point, and none of them carries colour.</p>
+<p><strong>The density.</strong> $n$ is a number density, summed over colour. It counts particles, not colours.</p>
+<p><strong>The velocity.</strong> $\mathbf u$ is a flow velocity, a colour singlet by construction.</p>
+<p><strong>The energy density.</strong> $\varepsilon$ is a singlet. Every thermodynamic variable is a singlet, because
+thermodynamics is defined on colour-averaged states.</p>
+<p><strong>The comparison.</strong> The colour-charge density $n^{a}$ would be a non-singlet variable, and the fluid does not have
+it. The fluid's $n$ is the trace part; the adjoint part is not in the description.</p>
+<p><strong>The table.</strong> What the fluid keeps and what it sums.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>colour structure</th>
+<th>in the fluid?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>number density $n$</td>
+<td>singlet</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>velocity $\mathbf u$</td>
+<td>singlet</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>energy density $\varepsilon$</td>
+<td>singlet</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>colour charge $n^{a}$</td>
+<td>adjoint</td>
+<td>no</td>
+</tr>
+<tr>
+<td>octet potential</td>
+<td>adjoint</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The algebra of the sum.</strong> The order of operations is a statement about traces, and the traces are worth writing once.</p>
+<p><strong>The singlet projector.</strong> A colour-singlet pair is projected by $\delta_{i}^{\ j}\delta_{k}^{\ l}/N$. The $1/N$ is
+what makes the projection normalised, and it is the first place the index disappears.</p>
+<p><strong>The quark loop.</strong> A closed quark line contributes $N$ after the trace. The $N$ combines with $g_s^{2}$ to give
+$\lambda=g_s^{2}N$, which is the coupling the limit holds fixed.</p>
+<p><strong>The gluon line.</strong> In the double-line notation a gluon is a pair of colour lines, and a planar diagram's colour
+factor is $N^{2}$. A non-planar diagram's factor is $N^{0}$.</p>
+<p><strong>The table.</strong> The counting of diagram topologies.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>topology</th>
+<th>colour factor</th>
+<th>in the limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>planar, no quark loop</td>
+<td>$N^{2}$</td>
+<td>leading</td>
+</tr>
+<tr>
+<td>planar, one quark loop</td>
+<td>$N$</td>
+<td>leading at fixed $\lambda$</td>
+</tr>
+<tr>
+<td>non-planar</td>
+<td>$N^{0}$</td>
+<td>suppressed by $1/N^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The reading.</strong> The leading colour factor is a power of $N$ multiplying a function of $\lambda$. The index has
+become a power of $N$, which the normalisation absorbs.</p>
+<p><strong>The consequence for the fluid.</strong> The fluid's variables are the leading colour factor's coefficients, and the
+coefficients are colourless. The algebra has turned the index into a number.</p>
+<h2 id="questions-the-corner-cannot-answer">Questions the Corner Cannot Answer</h2>
+<p>The corner's silence on the index is a real limitation, and the article should name it.</p>
+<p><strong>The colour distribution.</strong> A question about how colour charge is distributed inside a hadron has no answer in the
+fluid. The fluid has summed the index.</p>
+<p><strong>The octet potential.</strong> The potential between a colour-octet pair is not a singlet observable. The fluid's potential
+is the singlet one.</p>
+<p><strong>Colour conductivity.</strong> A transport coefficient for colour charge requires the adjoint density, which the fluid
+lacks.</p>
+<p><strong>String breaking.</strong> The breaking of the flux tube is a singlet phenomenon, but its description involves the colour
+structure of the created pair. The fluid can describe the endpoints, not the colour bookkeeping.</p>
+<p><strong>The honest statement.</strong> The corner answers singlet questions and is silent on the rest. That is not a defect of
+the calculation; it is the definition of the limit.</p>
+<h2 id="what-the-summing-costs">What the Summing Costs</h2>
+<p>The index is not lost for free. It reappears at the next order.</p>
+<p><strong>The $1/N$ corrections.</strong> At finite $N$ the summed observables have corrections in $1/N$. Those corrections carry
+the index structure that the leading term summed away.</p>
+<p><strong>The example.</strong> The ratio of colour factors $C_F/C_A=4/9$ appears in the $1/N$ corrections, not in the leading
+term.</p>
+<p><strong>The reading.</strong> The leading term is colourless; the corrections are where colour lives. The corner's exactness is
+the exactness of the leading term, not of the theory.</p>
+<p><strong>The table's moral.</strong> The fluid is a leading-order description, and the colour index is a subleading effect. The
+corner forgets the index because the index is $1/N$-suppressed in every singlet observable.</p>
+<h2 id="the-refusal">The Refusal</h2>
+<p>The corner refuses three questions.</p>
+<p><strong>It refuses "what is the colour charge density".</strong> The fluid has no such variable, because the limit summed it.</p>
+<p><strong>It refuses "what is the octet potential".</strong> The octet is not a singlet, and the limit is defined on singlets.</p>
+<p><strong>It refuses "the fluid is a full description".</strong> It is the leading term in $1/N$ on singlets. The index returns in
+the corrections.</p>
+<p><strong>What remains.</strong> One density, one velocity, one energy density, and a colour index that was summed before the limit
+was taken. That is the fluid's content.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The corpus derives the fluid equations in the polar-action articles and counts the colours in the $SU(4)$ article.
+What is not already there is the statement that the index is summed before the limit, so the fluid's variables carry
+no colour, and that the corner is therefore silent on colour-dependent questions. The one thing this article adds is
+that order-of-operations statement and the list of questions it forbids.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$N$</td>
+<td>the number of colours</td>
+</tr>
+<tr>
+<td>$g_s$</td>
+<td>the strong coupling</td>
+</tr>
+<tr>
+<td>$\lambda$</td>
+<td>$g_s^{2}N$, held fixed</td>
+</tr>
+<tr>
+<td>$C_F$, $C_A$</td>
+<td>the fundamental and adjoint Casimirs, $4/3$ and $3$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="../articles_physics/su4-fluid-equations-from-the-primordial-action.html">$SU(4)$ Fluid Equations From the Primordial Action</a>. The counting at the group level.</li>
+<li><a href="../articles_physics/five-steps-from-a-lagrangian-to-fluid-equations.html">Five Steps From a Lagrangian to Fluid Equations</a>. The projection that produces the five variables.</li>
+<li><a href="../articles_physics/the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient.html">The Classical Scalar Fluid: A Perfect Fluid Whose Density Is the Energy and Whose Flow Is the Gradient</a>. The colourless fluid in its simplest form.</li>
+<li><a href="../articles_physics/three-is-not-an-approximation-the-only-count-no-experiment-can-move.html">Three Is Not an Approximation: The Only Count No Experiment Can Move</a>. What $N=3$ means for the limit.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

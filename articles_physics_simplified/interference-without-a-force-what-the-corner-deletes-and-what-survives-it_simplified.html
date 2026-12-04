@@ -74,10 +74,10 @@
 <p>----&gt; <a href="../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html">Full version of this article</a></p>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-<p><strong>Claim.</strong> Two paths in the layer are two straight lines, and the term between them is the cross term $2|A_1||A_2|\cos\Delta\varphi$. The corner keeps each intensity transport and the geometric phase difference, and its remainder is the same order as the fringe spacing. So the corner is exact exactly when the fringes are unresolved: the edge is in the detector, not in the density.</p>
+<p><strong>Claim.</strong> Two paths in the layer are two straight lines, and the term between them is the cross term $2|A_1||A_2|\cos\Delta\varphi$. The corner keeps each intensity transport and the geometric phase difference, and deletes the cross term: in the strict ray limit the tubes are disjoint and the cross term is exactly zero. The fringes exist only where the diffraction spreads overlap, so the corner is exact precisely where the fringes are absent — a condition on the apparatus, not on the density.</p>
 <p>$$
-\boxed{\;\Delta x=\frac{\lambda L}{d}=\frac{4\pi^{2}\varepsilon L^{2}}{d};
-\qquad \text{remainder}\sim\varepsilon\ \text{in apparatus units}.\;}
+\boxed{\;\Delta x=\frac{\lambda L}{d};\qquad
+\text{corner exact}\iff d\gg w+\frac{\lambda L}{w}.\;}
 $$</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-three-terms-three-fates">1. Three terms, three fates</h3>
@@ -91,19 +91,21 @@ would have to diffract into each other.</p>
 <p>$$
 \Delta x=\frac{\lambda L}{d},
 \qquad
-\lambda=2\pi\lambda_m,
-\qquad
-\Delta x=\frac{4\pi^{2}\varepsilon L^{2}}{d}.
+\lambda=2\pi\lambda_m\ \text{(Compton)}\quad\text{or}\quad \lambda_{\mathrm{dB}}=2\pi\lambda_m\frac{c}{v}\ \text{(matter wave)}.
 $$</p>
-<p>At $L=1$ cm, $d=1$ mm the electron gives $2.43\times10^{-11}$ m. The factor $4\pi^{2}$ is the convention's; the
-scaling — $\varepsilon$ times the apparatus — is the physics.</p>
+<p>At $L=1$ cm and $d=1$ mm the electron gives $2.43\times10^{-11}$ m with its Compton wavelength and
+$1.2\times10^{-8}$ m with its $1$ eV de Broglie wavelength. The corner's own parameter $\varepsilon$ enters through
+the Compton length and must be multiplied by $c/v$ to give the pattern's wavelength: $\varepsilon$ alone does not
+print the spacing, and that is why the corner's edge is a statement about the apparatus.</p>
 <h3 id="3-the-transport-survives">3. The transport survives</h3>
 <p>The continuity equation $\partial_\mu j_\mu=0$ becomes $k\cdot\partial A=0$ in the eikonal form, which says the ray
 tube's flux is constant. The corner keeps this exactly. What it cannot see is the sum's cross term, because it
 approximates each path separately.</p>
 <h3 id="4-the-error-sits-where-the-tubes-overlap">4. The error sits where the tubes overlap</h3>
-<p>The tubes overlap over the diffraction width, of order $\varepsilon L$, and that is exactly the width over which the
-fringes are defined. So the error and the fringes have the same support.</p>
+<p>Each tube spreads by diffraction to a width $\lambda L/w$ at the screen, with $w$ the slit width; the tubes overlap
+where that spread reaches the separation $d$. The fringes live in exactly that region, so the corner's error is not a
+small displacement of a fringe but the fringes' existence. The corner is exact when $d\gg w+\lambda L/w$, which is
+a statement about the slits and the distance.</p>
 <h3 id="5-the-numbers">5. The numbers</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -131,29 +133,31 @@ fringes are defined. So the error and the fringes have the same support.</p>
 </tr>
 </tbody>
 </table></div>
-<p>For the electron the spacing is resolvable by a nanometre detector, so the corner's error is visible in the same
-measurement. For the top it is not, and the corner is excellent — the same statement.</p>
+<p>For the electron the spacing is tens of picometres with the Compton wavelength and ten nanometres with the de
+Broglie one; for the top it is smaller by the mass ratio. The corner is excellent for both when the beams are
+geometrically separated, and that is the condition the apparatus must meet.</p>
 <h3 id="6-the-edge">6. The edge</h3>
-<p>There is no regime in which the fringes are resolved and the corner's error is invisible, because both are the same
-order. That is why the edge of this corner is a property of the detector, and why it belongs to the
-neighbouring-objects slot rather than to the density.</p>
+<p>The fringes and the error have the same support: both live in the region where the diffraction spreads of the two
+tubes meet. The corner is exact where they do not meet, and there the fringes are absent. The condition is
+$d\gg w+\lambda L/w$, a relation among the slit width, the separation and the distance — which is why the edge of
+this corner is a property of the apparatus and not of the density.</p>
 <h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
 <ul>
 <li>It does not claim interference is deleted; the geometric phase is kept and the fringes are predicted.</li>
 <li>It does not claim the cross term is zero everywhere; it is zero where the tubes do not overlap.</li>
 <li>It does not claim the optical case is this corner; the photon has no coordinate.</li>
-<li>It does not hide the $4\pi^{2}$; it flags it as the definition's convention.</li>
+<li>It does not claim $\varepsilon$ alone prints the spacing; the pattern's wavelength is the de Broglie one.</li>
 </ul>
 <h2 id="five-sentence-summary">Five-Sentence Summary</h2>
 <ol>
 <li>Two paths give two intensities and a cross term.</li>
 <li>The corner keeps the intensities and the geometric phase, and deletes the cross term's support.</li>
-<li>The fringe spacing is $\varepsilon$ times the apparatus, the same order as the corner's remainder.</li>
-<li>So the corner is exact exactly when the fringes are unresolved.</li>
-<li>The edge of the corner is therefore in the detector.</li>
+<li>The fringes and the corner's error occupy the same overlap region.</li>
+<li>So the corner is exact exactly where the tubes are disjoint and the fringes absent.</li>
+<li>The edge of the corner is therefore in the apparatus.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
-<p>The free corner keeps the intensity transport and the geometric phase of two paths and loses the cross term over the same region where the fringes live, so its error is only as invisible as the detector is coarse.</p>
+<p>The free corner keeps the intensity transport and the geometric phase of two paths and loses the cross term over the same region where the fringes live, so it is exact only where the apparatus separates the beams enough that no fringe exists.</p>
 <h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
 <ul>
 <li>The conventions preamble, the two-path solutions, the continuity-equation chain, the applications to biprisms, the six checks, the notation table and the further reading.</li>

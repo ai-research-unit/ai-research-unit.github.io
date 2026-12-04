@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Two Second-Order Forms From One Dirac Equation: Where the Half Comes From — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Squaring the Dirac operator gives a second-order equation with a spin term whose coefficient is one half. The two orders of the double cut give two…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from"><strong>Two Second-Order Forms From One Dirac Equation: Where the Half Comes From</strong></h1>
+<p>----&gt; <a href="../articles_physics/two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> Squaring the Dirac operator gives a second-order equation with a spin term whose coefficient is one half. The two orders of the double cut give two such equations for the two-component spinor, and they differ by the commutator of two covariant derivatives. The half is the ratio of that commutator to the classical orbital term, so it is fixed by the density and measured at $4.5\times10^{-5}$ eV.</p>
+<p>$$
+\boxed{\;
+[D_\mu,D_\nu]=-ieF_{\mu\nu},
+\qquad
+\left(i\not D\right)^{2}=D^{2}+\frac{e}{2}\sigma^{\mu\nu}F_{\mu\nu},
+\qquad
+\frac{g-1}{2}=\frac12
+\;}
+$$</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-square-produces-the-spin-term">1. The square produces the spin term</h3>
+<p>Applying $(i\not D+m)$ to the Dirac equation gives $(\not D^{2}+m^{2})\psi=0$. The identity $\not D^{2}=D^{2}+\tfrac{e}{2}\sigma^{\mu\nu}F_{\mu\nu}$ puts the spin coupling in with coefficient $\tfrac12$ relative to the orbital coupling.</p>
+<h3 id="2-the-commutator-is-the-field-strength">2. The commutator is the field strength</h3>
+<p>The identity follows from $[D_\mu,D_\nu]=-ieF_{\mu\nu}$: the covariant derivatives do not commute, and the commutator is the field strength. The spin term exists because the derivatives do not commute; in a pure gauge it vanishes.</p>
+<h3 id="3-two-orders-two-forms">3. Two orders, two forms</h3>
+<p>The projectors $P_\pm=\tfrac12(1\pm\gamma^{0})$ cut the spinor into large and small components. Eliminating one first gives the Pauli equation for the particle; eliminating the other first gives the antiparticle equation. The two forms have opposite signs on the spin term. They are one equation in two projections.</p>
+<h3 id="4-three-readings-of-the-half">4. Three readings of the half</h3>
+<p>The half is $(g-1)/2$ with $g=2$; it is the ratio of the antisymmetrised $\gamma$-product to the symmetric one; and it is the difference between the naive spin–orbit term and the Thomas precession. Three languages, one number.</p>
+<h3 id="5-the-half-is-measurable">5. The half is measurable</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>coefficient</th>
+<th>value</th>
+<th>predicted $2P$ splitting</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>naive orbital</td>
+<td>$1$</td>
+<td>about $21.8$ GHz</td>
+</tr>
+<tr>
+<td>Dirac with Thomas</td>
+<td>$\tfrac12$</td>
+<td>$10.9$ GHz</td>
+</tr>
+<tr>
+<td>measured</td>
+<td>—</td>
+<td>$10.9$ GHz</td>
+</tr>
+</tbody>
+</table></div>
+<p>The measured $10.9$ GHz splitting, or $4.5\times10^{-5}$ eV, excludes the naive coefficient by a factor of two.</p>
+<h3 id="6-the-anomaly-is-a-different-number">6. The anomaly is a different number</h3>
+<p>The measured $g$ is $2.0023$, so the spin–orbit coefficient is $\tfrac12+0.00116$. The half is the $g=2$ part and the anomaly is the loop correction. Confusing the two is the common error, and the article separates them.</p>
+<h3 id="7-it-is-not-a-convention">7. It is not a convention</h3>
+<p>A convention changes a sign or a normalisation and leaves observables alone. The half changes a predicted splitting by a factor of two, and the splitting is measured. The half is overdetermined by three derivations, which is why it is a fact.</p>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It does not derive the full hydrogen fine structure; it isolates the spin–orbit half.</li>
+<li>It does not claim the half is the quantum anomaly; the anomaly is $g-2$.</li>
+<li>It does not claim the two forms are two particles; they are two projections of one equation.</li>
+<li>It does not claim the naive coefficient is a legitimate alternative; it is excluded by the measurement.</li>
+</ul>
+<h2 id="five-sentence-summary">Five-Sentence Summary</h2>
+<ol>
+<li>Squaring the Dirac operator gives $\not D^{2}=D^{2}+\tfrac{e}{2}\sigma^{\mu\nu}F_{\mu\nu}$.</li>
+<li>The spin term comes from the non-commutation of covariant derivatives.</li>
+<li>The two orders of the double cut give the particle and antiparticle forms with opposite spin signs.</li>
+<li>The half is $(g-1)/2$ at $g=2$, and it is fixed by the density.</li>
+<li>The measured $10.9$ GHz splitting excludes the naive coefficient by a factor of two.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The half in the spin–orbit coupling is the ratio of the covariant commutator to the orbital term, fixed by the Dirac algebra and measured at $4.5\times10^{-5}$ eV.</p>
+<h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
+<ul>
+<li>The Pauli reduction in detail, the antiparticle equation, the three derivations of the half, and the further reading.</li>
+</ul>
+<p>Kept: the squared identity; the commutator; the two projections; the three readings; the measurement table; the anomaly distinction; the non-convention argument.
+- The explicit spin–orbit potential for a general central field.
+- The derivation of the Thomas precession rate.
+- The experimental extraction of the $10.9$ GHz splitting.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
