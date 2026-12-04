@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Scale Generated Outside the Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. The strong-coupling corner is. In this case the coupling&#x27;s running and its Landau pole are already printed in What the Coefficient Is for.…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-scale-generated-outside-the-case">The Scale Generated Outside the Case</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-scale-generated-outside-the-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The strong-coupling corner is $1/g_{4}\to0$. In this case the coupling's running and its Landau
+pole are already printed in <em>What the Coefficient Is for</em>. What can an article on this corner add that the running's
+article does not already say?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the only dimensionful quantity the theory generates is generated at a coupling the theory never
+attains while it is still the theory.}\;}
+$$</p>
+<p><strong>The claim.</strong> The corner adds a statement about <strong>where the case stops being the case</strong>. The arithmetic is
+$M_{\mathrm{VR}}/M_{\mathrm{pole}}\approx8.8\times10^{3}$, which is $3.9$ decades of one-loop validity. Across those
+decades the coupling grows but stays small enough for the one-loop solution to be the description; below the pole
+the one-loop expression has nothing left to say, and the confined, chirally broken phase in which the corner's
+physics lives lies outside the category. <strong>The corner is therefore the case's boundary condition, not its limit.</strong></p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}=2.5\times10^{5}$ GeV, on rows $1$ and $2$ only. The case is a truncation and
+not a value, so every comparison with the parent owes the scalar sector as its error bar. No value of $g_{4}$ at the
+pole is computed or claimed here.</p>
+<p><strong>Position.</strong> The strong-coupling article, on the shelf <em>What the Coefficient Is For</em>, in <em>Biquaternion Universe
+Primordial Model No-Scalar</em>. Its companion among the nine is
+<a href="the-three-expansions-the-case-does-not-have.html">The Three Expansions the Case Does Not Have</a>, which shows that
+the coupling's expansion is the case's only one and therefore that this corner's coupling is the only route the
+case has to a strong regime at all.</p>
+<h2 id="what-is-already-printed-and-what-is-not">What Is Already Printed, and What Is Not</h2>
+<p><strong>The division of labour.</strong> Three statements belong to the coefficient article: the running with $b_{0}=12$, the
+pole at $28.4$ GeV, and the refusal of confinement above $M_{\mathrm{VR}}$. One belongs to the effective theory: the
+scale $\Lambda_{4}$ is imported. None of them is the composition this article states.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>where it is printed</th>
+<th>what it leaves open</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_{0}=12$ and the running</td>
+<td><em>What the Coefficient Is for</em></td>
+<td>what the window between the scales is worth</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{pole}}\approx28.4$ GeV</td>
+<td><em>What the Coefficient Is for</em></td>
+<td>whether the crossing is inside the case</td>
+</tr>
+<tr>
+<td>no confinement above $M_{\mathrm{VR}}$</td>
+<td><em>What the Coefficient Is for</em></td>
+<td>what lies below the boundary</td>
+</tr>
+<tr>
+<td>$\Lambda_{4}$ is imported</td>
+<td><em>The Effective Theory</em></td>
+<td>which scale the case does generate</td>
+</tr>
+<tr>
+<td>the composition</td>
+<td>this article</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the composition is not a citation.</strong> The two printed statements are about a coefficient and about an
+imported scale. Their composition is a statement about the <em>extent</em> of the case: the generated scale is reached only
+on the way out. That is a different kind of claim from either input, and it is the reason the corner is an article
+and not a cross-reference.</p>
+<h2 id="the-arithmetic-of-the-window">The Arithmetic of the Window</h2>
+<p><strong>The two numbers.</strong> $M_{\mathrm{VR}}=2.5\times10^{5}$ GeV is the top of the phase; $M_{\mathrm{pole}}\approx28.4$
+GeV is where the one-loop $1/g_{4}^{2}$ crosses zero. Their ratio is
+$2.5\times10^{5}/28.4\approx8.8\times10^{3}$, and $\log_{10}(8.8\times10^{3})\approx3.9$.</p>
+<p><strong>The table.</strong> What the window contains and what it does not.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>interval</th>
+<th>what describes it</th>
+<th>whose statement</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>at $M_{\mathrm{VR}}$</td>
+<td>$g_{4}=0.8511$, the phase's boundary</td>
+<td>the coefficient article</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}$ down to a few e-folds below</td>
+<td>the one-loop running, $b_{0}=12$</td>
+<td>the coefficient article</td>
+</tr>
+<tr>
+<td>down to $M_{\mathrm{pole}}$</td>
+<td>the one-loop line approaching zero</td>
+<td>the coefficient article</td>
+</tr>
+<tr>
+<td>at and below $M_{\mathrm{pole}}$</td>
+<td>the one-loop expression has nothing to say</td>
+<td>this article</td>
+</tr>
+<tr>
+<td>the confined, chirally broken phase</td>
+<td>the lattice's, not the category's</td>
+<td>the applications article</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the arithmetic establishes.</strong> The phase is $3.9$ decades wide in the one-loop description, and the
+description is valid across all of it. The pole is not a point the case reaches from inside; it is the endpoint of
+the extrapolation, and the case's own phase ends above it.</p>
+<p><strong>Why the exponent, not the ratio, is the coefficient's.</strong> $b_{0}=12$ fixes the slope. The pole's position is
+exponential in the slope and in the boundary value of $1/g_{4}^{2}$, which is why a five per cent change in the
+coefficient moves the pole by a factor far larger than five per cent. The coefficient is the invariant statement;
+the pole is the arithmetic consequence.</p>
+<h2 id="the-line-with-its-numbers">The Line, With Its Numbers</h2>
+<p><strong>The boundary value.</strong> The corpus imports $1/g_{4}^{2}(M_{X})=1.370$ at $M_{X}=2.33\times10^{5}$ GeV. Integrating
+down to $M_{\mathrm{VR}}=2.5\times10^{5}$ GeV is an interval of $\ln(2.5/2.33)=0.0704$, and with the slope
+$b_{0}/8\pi^{2}=0.1520$ the change is $0.0107$. So $1/g_{4}^{2}(M_{\mathrm{VR}})=1.3807$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>value</th>
+<th>what it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1/g_{4}^{2}(M_{X})$</td>
+<td>$1.370$</td>
+<td>the imported boundary value</td>
+</tr>
+<tr>
+<td>$M_{X}$</td>
+<td>$2.33\times10^{5}$ GeV</td>
+<td>the scale the boundary value is quoted at</td>
+</tr>
+<tr>
+<td>$1/g_{4}^{2}(M_{\mathrm{VR}})$</td>
+<td>$1.3807$</td>
+<td>after $0.0704$ e-folds of running</td>
+</tr>
+<tr>
+<td>$g_{4}(M_{\mathrm{VR}})$</td>
+<td>$0.8511$</td>
+<td>the coupling at the top of the phase</td>
+</tr>
+<tr>
+<td>$\alpha_{4}(M_{\mathrm{VR}})$</td>
+<td>$0.0576$</td>
+<td>$g_{4}^{2}/4\pi$</td>
+</tr>
+<tr>
+<td>$1/\alpha_{4}(M_{\mathrm{VR}})$</td>
+<td>$17.36$</td>
+<td>the same number inverted</td>
+</tr>
+<tr>
+<td>$b_{0}/2\pi$</td>
+<td>$1.9099$</td>
+<td>the slope in $1/\alpha_{4}$</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{pole}}$</td>
+<td>$28.4$ GeV</td>
+<td>the one-loop crossing of $1/g_{4}^{2}$</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}/M_{\mathrm{pole}}$</td>
+<td>$8.8\times10^{3}$</td>
+<td>the window in ratio form</td>
+</tr>
+<tr>
+<td>the decades</td>
+<td>$3.9$</td>
+<td>the window in $\log_{10}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the numbers say about sensitivity.</strong> An e-fold down the line moves $1/\alpha_{4}$ from $17.36$ to $15.45$, so
+$\alpha_{4}$ goes from $0.0576$ to $0.0647$: about twelve per cent per e-fold. The coupling is therefore a
+slowly varying function across the window, and the pole is far away in the sense that many e-folds separate it from
+the boundary. That is why the one-loop description covers the whole phase and still terminates: the growth is slow
+until it is not.</p>
+<p><strong>Why the table is printed.</strong> Because the article's claim is about a domain, and a domain stated as "3.9 decades" is
+checkable only against the line it is measured on. The table is the line.</p>
+<p><strong>What the table does not contain.</strong> A value of $g_{4}$ at the pole. The pole is where $1/g_{4}^{2}$ vanishes, so
+$g_{4}$ there is not small and the one-loop expression that produced the crossing is not a description of it. No
+number is quoted, and none should be.</p>
+<h2 id="why-the-corner-is-a-boundary-condition">Why the Corner Is a Boundary Condition</h2>
+<p><strong>The limit versus the boundary.</strong> A limit sends a parameter somewhere and asks what the theory becomes. A boundary
+condition says where the theory stops. The corner $1/g_{4}\to0$ is a genuine strong-coupling limit, but in this case
+the endpoint of that limit is not a weakly coupled description of the same content: it is the confined phase, which
+the category does not describe.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>a limit</th>
+<th>this corner</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>what varies</td>
+<td>$1/g_{4}$</td>
+<td>nothing inside the phase</td>
+</tr>
+<tr>
+<td>the endpoint</td>
+<td>strong coupling</td>
+<td>beyond $M_{\mathrm{pole}}$</td>
+</tr>
+<tr>
+<td>is the endpoint a case of this density</td>
+<td>would be</td>
+<td>no, the phase is the lattice's</td>
+</tr>
+<tr>
+<td>the corner's role</td>
+<td>an approximation</td>
+<td>a boundary condition</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why it cannot be reached.</strong> The phase is the window where the coupling is small. The corner is the point where it
+is not. To reach the corner the theory has to leave the regime in which its own expansion applies, and that is what
+"below the pole the one-loop expression has nothing to say" means in arithmetic.</p>
+<p><strong>What the corpus does with the confined phase.</strong> It refuses to describe it: confinement is a statement about the
+infrared, and the case's infrared is below $M_{\mathrm{VR}}$ and not described by the category. The applications
+article compares the content with the lattice's phase and states that the comparison is between two phases of one
+Lagrangian, not between the case and its own limit.</p>
+<h2 id="the-only-dimensionful-quantity">The Only Dimensionful Quantity</h2>
+<p><strong>Where a scale can come from.</strong> With no scalar there is no potential, no Coleman–Weinberg function and no scalar
+transmutation. The only route left is the gauge running: a dimensionless coupling traded for a scale through
+$b_{0}$, which is dimensional transmutation of the ordinary kind.</p>
+<p><strong>The table.</strong> Every dimensionful quantity, with its origin.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>origin</th>
+<th>at what coupling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Lambda_{4}$</td>
+<td>imported; the corpus does not derive it</td>
+<td>no coupling</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>imported; the top of the phase</td>
+<td>$g_{4}=0.8511$</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{pole}}$</td>
+<td>generated by the one-loop running</td>
+<td>where $1/g_{4}^{2}=0$</td>
+</tr>
+<tr>
+<td>the condensate scale</td>
+<td>below $M_{\mathrm{VR}}$, the chiral theory's</td>
+<td>strong coupling, not the case's</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table says.</strong> The case generates exactly one dimensionful quantity, and it generates it at the coupling
+where its own description ends. $\Lambda_{4}$ and $M_{\mathrm{VR}}$ are imported; the condensate scale belongs to the
+other phase. <strong>So the theory's only generated scale is a number the theory reaches on its way out.</strong></p>
+<p><strong>Why "outside" is the right word.</strong> Not because the number is unphysical: the pole is where an expression crosses
+zero. Because the number's meaning is the endpoint of the case's validity, and a scale that measures the edge of a
+description is generated by the exit rather than by the content.</p>
+<h2 id="the-parents-window-for-contrast">The Parent's Window, for Contrast</h2>
+<p><strong>The parent's numbers.</strong> The parent's coefficient is $b_{0}=34/3$, its pole sits at $16.7$ GeV, and the window is
+$4.2$ decades. The case's is $12$, $28.4$ GeV and $3.9$ decades. The direction of the difference is the scalar's:
+removing it removes its screening, so the coefficient rises and the coupling grows faster.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_{0}$</td>
+<td>$34/3$</td>
+<td>$12$</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{pole}}$</td>
+<td>$16.7$ GeV</td>
+<td>$28.4$ GeV</td>
+</tr>
+<tr>
+<td>the decades below $M_{\mathrm{VR}}$</td>
+<td>$4.2$</td>
+<td>$3.9$</td>
+</tr>
+<tr>
+<td>the confined phase's scale</td>
+<td>the lattice's</td>
+<td>the lattice's</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the comparison is worth.</strong> It is a check on the arithmetic and not on the physics: both poles are one-loop
+extrapolations, both positions are scheme-dependent, and only the coefficients are scheme-independent. A reader who
+compares $16.7$ with $28.4$ as if the two were measurements has compared two extrapolations.</p>
+<p><strong>Why the two windows differ.</strong> Two inputs differ: the coefficient, $12$ against $34/3$, and the boundary value from
+which each line starts. A larger coefficient steepens the line; a different starting point moves the crossing. The
+case's pole comes out higher in GeV and its window narrower in decades, and the article does not decompose the
+difference into the two inputs, because both the coefficient and the boundary value are the coefficient article's and
+both positions are extrapolations rather than predictions.</p>
+<p><strong>What the parent had that the case does not.</strong> A second route to a scale: the scalar's, through the
+Coleman–Weinberg function. That route is what the block deletion removes, and it is why the case's only generated
+scale is the gauge one. The comparison therefore marks the deletion's cost in the place where it is largest — the
+generation of scales — and not only in the state count.</p>
+<h2 id="the-two-guards">The Two Guards</h2>
+<p><strong>The pole is not a prediction.</strong> $M_{\mathrm{pole}}\approx28.4$ GeV is a one-loop extrapolation. Its position is
+scheme-dependent; only $b_{0}=12$ is scheme-independent. An article that presented the number as a prediction would
+be quoting the arithmetic as a measurement, and the corpus explicitly refuses that reading.</p>
+<p><strong>There is no confinement inside the phase.</strong> The phase above $M_{\mathrm{VR}}$ is perturbative, and the corpus says
+it does not confine. The confinement statement belongs to the phase below, which the category does not describe.
+A reader who takes this corner as the case's confinement scale has moved a lattice question into a perturbative
+article.</p>
+<p><strong>What the guards protect.</strong> They protect the article's single claim: the generated scale sits at the case's
+boundary. If the pole were a prediction, the claim would be about a number's value; if confinement were inside the
+phase, the claim would be about a phase the case owns. With both guards in place, the claim is exactly about where
+the case stops.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's §6 says the composition is the article. This article prints the division of labour between the
+printed statements and the composition, the window's arithmetic in a table, the one-loop line with its boundary value
+and its per-e-fold sensitivity, the parent's window beside the case's, and the limit-versus-boundary contrast that
+makes "outside" precise. It also carries both guards: no prediction of $28.4$ GeV, and no confinement inside
+the phase.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{4}$</td>
+<td>the case's one constant; the corner is $1/g_{4}\to0$</td>
+</tr>
+<tr>
+<td>$b_{0}$</td>
+<td>$12$, the one-loop coefficient; positive</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>$2.5\times10^{5}$ GeV, the top of the phase</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{pole}}$</td>
+<td>$\approx28.4$ GeV, the one-loop crossing of $1/g_{4}^{2}$</td>
+</tr>
+<tr>
+<td>$\Lambda_{4}$</td>
+<td>the imported scale; not generated by the case</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-three-expansions-the-case-does-not-have.html">The Three Expansions the Case Does Not Have</a>. The companion article, on the coupling's expansion and where it stops.</li>
+<li><a href="what-the-coefficient-is-for-in-the-no-scalar-case.html">What the Coefficient Is for in the No-Scalar Case</a>. The running, the pole and the refusal of confinement above $M_{\mathrm{VR}}$.</li>
+<li><a href="the-one-loop-coefficient-of-the-no-scalar-case.html">The One-Loop Coefficient of the No-Scalar Case</a>. $b_{0}=12$ and the scalar's missing $-2/3$.</li>
+<li><a href="the-effective-theory-of-the-no-scalar-case.html">The Effective Theory of the No-Scalar Case</a>. The imported scale and the absent Coleman–Weinberg function.</li>
+<li><a href="the-applications-of-the-no-scalar-case.html">The Applications of the No-Scalar Case</a>. The lattice comparison and the phase difference.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model No-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

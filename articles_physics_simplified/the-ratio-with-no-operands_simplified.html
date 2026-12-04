@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ratio With No Operands (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. In the massless-scalar case the trace-mode ratio was: the sixteen components existed, were exactly degenerate, and the Born–Oppenheimer split had…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ratio-with-no-operands-simplified">The Ratio With No Operands (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-ratio-with-no-operands.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> In the massless-scalar case the trace-mode ratio $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$ was $0/0$: the sixteen
+components existed, were exactly degenerate, and the Born–Oppenheimer split had no separation to work with. <strong>Here
+nothing exists to be degenerate.</strong> The trace component is not in the field list, the eleven rows that carried it are
+deleted, and $\mu_{s}$ with them. The ratio is not indeterminate; it has <strong>no operands</strong>. The corner therefore
+separates a truncated theory from a degenerate one — a distinction the sibling articles cannot make, because in both
+of them the objects are present.</p>
+<p>$$
+\boxed{\;\text{not }0/0\text{ but operandless: the trace component and }\mu_{s}\text{ left with the deleted block.}\;}
+$$</p>
+<p>The case is a truncation and not a value, so the scalar sector is the error bar on every comparison with the parent.
+Nothing here is a limit of the parent's ratio; the ratio's two operands are simply not in this theory.</p>
+<p><strong>The split the ratio was built for.</strong> The parent writes $t=\tfrac14\operatorname{tr}\Xi$ along the identity and
+$\Xi_{0}$ in the fifteen traceless directions, and with $\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+4t^{2}$
+the masses come out as $m^{2}_{15}=\mu_{\Xi}$ and $m^{2}_{\mathrm{trace}}=\mu_{\Xi}+4\mu_{s}$. The four in the
+denominator is that factor four. Here $\Xi$, $t$, $\Xi_{0}$ and both masses are absent, so the split is not unmade by
+equality; it has nothing to split.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The field is gone, not light.</strong> No $\Xi$ means no trace direction and no traceless directions; the field list
+   has fifteen connections and eight Weyl fields, and nothing else.</p>
+</li>
+<li>
+<p><strong>The rows are gone with it.</strong> Rows $4$ and $5$ carried $\mu_{\Xi}$ and $\mu_{s}$; the block deletion removed them
+   together with the kinetic term and the quartics that would bound the potential.</p>
+</li>
+<li>
+<p><strong>No operands means no indeterminacy.</strong> $0/0$ presupposes two objects that exist and are equal. Nothing here
+   presupposes anything, so the ratio is not a limit with an unknown value but a symbol without a referent.</p>
+</li>
+<li>
+<p><strong>It is a fifth kind of endpoint.</strong> Beside zero, infinity, one and indeterminate, this case adds <em>operandless</em> —
+   the only one of the five that is a statement about a list rather than about numbers.</p>
+</li>
+<li>
+<p><strong>Truncated is not degenerate.</strong> A degenerate theory gives equal masses to objects it has; a truncated theory has
+   no objects of that kind. The first is a spectrum's statement, the second a field list's.</p>
+</li>
+<li>
+<p><strong>An imported number cannot repair it.</strong> A length can be imported, as the short-wavelength corner does; a number
+   cannot put a direction back into a field list.</p>
+</li>
+<li>
+<p><strong>The sibling sentences do not transfer.</strong> The massless-scalar article's "zero over zero" is about present and
+   equal objects, and reading it here would turn a deletion into a degeneracy.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the ratio is $0/0$. That is the sibling's statement, and it requires sixteen components this
+  case does not have; the sibling sentences do not transfer.</li>
+<li>It is not claimed that the case has a trace-mode approximation, or that the split's factor four survives. A corner
+  with no operands cannot order anything, and the four is a property of $\operatorname{tr}\Xi^{2}$.</li>
+<li>It is not claimed that a loop could supply the trace direction. The one-loop potential needs a scalar background,
+  and there is none.</li>
+<li>It is not claimed that the other four endpoint kinds are useless here. They describe ratios of masses; this case
+  has no masses, so they have nothing to describe.</li>
+<li>It is not claimed that the eleven deleted rows are nine independent choices, or that the article's brevity is a
+  defect. The rows are one object's terms, and the claim is one distinction.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

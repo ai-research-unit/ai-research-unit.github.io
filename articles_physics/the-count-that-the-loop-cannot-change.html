@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Count That the Loop Cannot Change — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent&#x27;s count is &quot;forty-six of sixty-two&quot;: thirty gauge states and sixteen fermion states massless, sixteen scalars massive and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-count-that-the-loop-cannot-change">The Count That the Loop Cannot Change</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-count-that-the-loop-cannot-change_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent's count is "forty-six of sixty-two": thirty gauge states and sixteen fermion states
+massless, sixteen scalars massive and slowable. What does that count become in a case with no scalar, and does the
+number or its meaning change?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;46\text{ of }62\;\longrightarrow\;46\text{ of }46,\qquad\text{and the loop cannot change it.}\;}
+$$</p>
+<p><strong>The claim.</strong> The number of massless states does not move: it is forty-six before and after. What changes is the
+<strong>fraction</strong>, which becomes total, and the <strong>kind of statement</strong>, which becomes permanent. Across four categories
+the count is $46+15\cdot[\mu_{\Xi}=0]$: the parent $46$, the massless-traceless case $61$, the massless-scalar case
+$62$, and this case $46$. <strong>And this is the only case in the set where the masslessness is permanent.</strong> The
+massless-scalar case's sixty-two of sixty-two is a tree statement that the one-loop potential undoes; here the gauge
+bosons stay massless by gauge invariance and the fermions by the chiral symmetry the leaf article calls exact. <strong>So
+the parent's forty-six of sixty-two measures a coefficient and not the phase's content, and this case is where that
+becomes visible.</strong></p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, on rows $1$ and $2$ only. The case is a truncation and not a value: it
+deletes rows $3$ to $11$, so every comparison with the parent owes the scalar sector as its error bar. The count is
+a count of states and computes no mass.</p>
+<p><strong>Position.</strong> The count's article, on the shelf <em>Neighbouring Objects</em>, in <em>Biquaternion Universe Primordial Model
+No-Scalar</em>. Its companion among the nine is <a href="the-denominator-is-imported.html">The Denominator Is Imported</a>, which
+takes the masslessness this article counts and asks what a short-wavelength comparison could be built from.</p>
+<h2 id="the-parents-count-and-what-it-measured">The Parent's Count, and What It Measured</h2>
+<p><strong>The sectors.</strong> Fifteen connections at two polarisations, thirty states, massless by gauge invariance. Eight Weyl
+fields at two states each, sixteen, massless by the declared zero. Sixteen scalars, fifteen at $\mu_{\Xi}$ and one at
+$\mu_{\Xi}+4\mu_{s}$.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>parent states</th>
+<th>mass in the parent</th>
+<th>massless states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$30$</td>
+<td>$0$ by gauge invariance</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$16$</td>
+<td>$0$ by the declared zero</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>scalars</td>
+<td>$16$</td>
+<td>$\mu_{\Xi}$ fifteen times, $\mu_{\Xi}+4\mu_{s}$ once</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$62$</td>
+<td>—</td>
+<td>$46$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the fraction measures.</strong> The sixteen heavy components are heavy only relative to the energy: at energies
+above $\mu_{\Xi}$ they are relativistic too. So "forty-six of sixty-two" is a statement about the ratio of a
+coefficient to the energy, and a coefficient is a number the case does not fix. <strong>The count is contingent on
+$\mu_{\Xi}$'s value, and that is what makes it a measure of a coefficient rather than of the phase's content.</strong></p>
+<p><strong>What the count is used for.</strong> The corpus uses it to explain why the non-relativistic corner has almost nothing to
+slow: forty-six of the sixty-two states have no rest frame. That use is exact and does not depend on the fraction's
+denominator; it depends only on the forty-six.</p>
+<h2 id="forty-six-of-forty-six">Forty-Six of Forty-Six</h2>
+<p><strong>The deletion.</strong> The sixteen scalar components leave with rows $3$ to $11$. Nothing appears in their place, because
+no equation in the case has a scalar's degrees of freedom to solve for.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>this case's states</th>
+<th>mass</th>
+<th>massless states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$30$</td>
+<td>$0$ by gauge invariance</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>Weyl fields</td>
+<td>$16$</td>
+<td>$0$ by the chiral limit</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>scalars</td>
+<td>$0$</td>
+<td>the field is deleted</td>
+<td>not applicable</td>
+</tr>
+<tr>
+<td>total</td>
+<td>$46$</td>
+<td>—</td>
+<td>$46$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the numerator is unchanged.</strong> Thirty and sixteen are the same thirty and sixteen: the gauge row and the
+fermion row did not move, so their state counts did not move. The deletion is entirely on the scalar side.</p>
+<p><strong>Why the denominator moved all the way.</strong> The parent's sixty-two is thirty plus sixteen plus sixteen. The case's
+denominator is thirty plus sixteen, because the third term is gone. The fraction goes from $46/62\approx0.742$ to
+$1$, and the change is not a small correction: it is the removal of the only heavy sector the phase had.</p>
+<p><strong>What "of forty-six" adds.</strong> A fraction of one is arithmetically redundant and physically not: it says that every
+state the case has is massless, so there is no scale at which the description changes from relativistic to
+non-relativistic. The denominator is the field list, and the field list has no heavy entry.</p>
+<h2 id="four-categories-one-formula">Four Categories, One Formula</h2>
+<p><strong>The formula.</strong> $46+15\cdot[\mu_{\Xi}=0]$, with the indicator read as <em>the fifteen traceless scalar components are
+present and massless</em>. It is $1$ in the two massless cases and $0$ in the parent and here — for different reasons in
+the last two.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>$\mu_{\Xi}$</th>
+<th>fifteen components</th>
+<th>massless states</th>
+<th>of how many</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>nonzero</td>
+<td>present, massive</td>
+<td>$46$</td>
+<td>$62$</td>
+</tr>
+<tr>
+<td>massless-traceless</td>
+<td>$0$</td>
+<td>present, massless</td>
+<td>$61$</td>
+<td>$62$</td>
+</tr>
+<tr>
+<td>massless-scalar</td>
+<td>$0$</td>
+<td>present, massless</td>
+<td>$62$</td>
+<td>$62$</td>
+</tr>
+<tr>
+<td>no-scalar</td>
+<td>deleted</td>
+<td>absent</td>
+<td>$46$</td>
+<td>$46$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the parent's term is zero.</strong> $\mu_{\Xi}\neq0$, so the fifteen are heavy and contribute no massless states. The
+indicator is zero for the ordinary reason: the components exist and their mass does not vanish.</p>
+<p><strong>Why this case's term is zero.</strong> The fifteen do not exist. The indicator is zero because there is nothing for it to
+count, and that is a different zero: one is a mass that is not zero, the other is a component that is not there.</p>
+<p><strong>The two massless cases.</strong> With $\mu_{\Xi}=0$ the fifteen traceless components become massless and the count rises to
+$61$; with $\mu_{s}=0$ as well the trace component joins them and the count is $62$. The formula reads the two
+deletions in one line, and the fourth row is the case where the components themselves are deleted.</p>
+<h2 id="the-same-forty-six-read-four-ways">The Same Forty-Six, Read Four Ways</h2>
+<p><strong>One number, several instruments.</strong> The count is not only a spectrum's. The same forty-six appears as a thermal
+weight, as a Fock-space dimension's input, and as a ratio in the promotion article, and each reading uses a different
+part of it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>instrument</th>
+<th>the reading</th>
+<th>what it uses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the spectrum</td>
+<td>$46=30+16$ states</td>
+<td>the field list</td>
+</tr>
+<tr>
+<td>the thermal weight</td>
+<td>$g_{*}=30+\tfrac78\cdot16=44$</td>
+<td>the same states, weighted by statistics</td>
+</tr>
+<tr>
+<td>the fermionic Fock space</td>
+<td>$2^{16}=65536$</td>
+<td>the sixteen fermionic modes alone</td>
+</tr>
+<tr>
+<td>the promotion's ratio</td>
+<td>forty-six of sixty-two</td>
+<td>the phase's content against the parent's</td>
+</tr>
+<tr>
+<td>this article</td>
+<td>forty-six of forty-six</td>
+<td>the fraction, which becomes total</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the thermal weight is smaller than the count.</strong> $44$ against $46$ is not an error. A fermion contributes
+seven eighths of a boson's weight to $g_{*}$, so the sixteen fermion states contribute $14$ and the thirty gauge
+states contribute $30$. The two numbers differ by the statistics and agree on the content.</p>
+<p><strong>Why the Fock space is not the count.</strong> $2^{16}$ counts the fermionic modes' occupation patterns, not the states'
+number. It is the same number in the parent and in the case, because the fermion row did not move, and it is the one
+place where the deletion visibly changes nothing at all.</p>
+<p><strong>What the table is for.</strong> It shows that "forty-six" is not an isolated arithmetic remark: it is the same content
+read by four instruments, and the fourth reading — the fraction — is the only one that changed. A reader who wants to
+check the article's claim can check it against any of the other three.</p>
+<h2 id="why-this-masslessness-is-permanent">Why This Masslessness Is Permanent</h2>
+<p><strong>The gauge sector.</strong> A gauge mass is forbidden by the Proca obstruction: a mass term for the connection breaks the
+local symmetry by hand, and no local counterterm cancels it. So the thirty states are massless at every order, and
+the mass operator is not in the theory to be renormalised.</p>
+<p><strong>The fermion sector.</strong> The chiral symmetry is exact because there is no Yukawa row and the bare mass is a declared
+zero. The corpus's leaf article calls the chiral limit exact, and an exact symmetry protects the zero.</p>
+<p><strong>The contrast.</strong> The massless-scalar case's sixty-two of sixty-two is a tree statement. Its potential exists, the
+one-loop Coleman–Weinberg function lifts the flat directions, and the spectrum at the minimum is not the tree
+spectrum. Here there is no potential, hence no function, hence nothing to lift: <strong>the case's masslessness cannot be
+undone because the mechanism that would undo it is absent.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>protection</th>
+<th>what it protects</th>
+<th>is it a value or a symmetry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the Proca obstruction</td>
+<td>the thirty gauge states</td>
+<td>a symmetry</td>
+</tr>
+<tr>
+<td>the chiral limit</td>
+<td>the sixteen fermion states</td>
+<td>a symmetry, exact here</td>
+</tr>
+<tr>
+<td>the deleted potential</td>
+<td>every state's masslessness</td>
+<td>an absence</td>
+</tr>
+<tr>
+<td>the declared zero</td>
+<td>the fermion mass</td>
+<td>a value, but protected here by the chiral symmetry</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why permanence is the new claim.</strong> A count can move when a coefficient moves. This case's count cannot move at
+any order, because no coefficient in it has a mass dimension to move. That is a stronger statement than "the number
+happens to be forty-six".</p>
+<h2 id="where-the-fraction-cannot-move">Where the Fraction Cannot Move</h2>
+<p><strong>The argument in one line.</strong> A fraction moves when its denominator or numerator moves; both are fixed by symmetries
+in this case, so the fraction is exact at every order.</p>
+<p><strong>What would have to happen for it to move.</strong> One of the forty-six would have to acquire a mass. A gauge state's mass
+would need a Proca term, which the local symmetry forbids. A fermion's mass would need a scalar bilinear, which needs
+a Yukawa row, and the rows are deleted. A scalar state cannot acquire one because there is no scalar state.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>state</th>
+<th>a mass would need</th>
+<th>present in the case?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a gauge boson</td>
+<td>a Proca mass term or a condensate that breaks the symmetry</td>
+<td>no: the phase is unbroken</td>
+</tr>
+<tr>
+<td>a fermion</td>
+<td>a Yukawa row and a background</td>
+<td>no: rows $10$ and $11$ are deleted</td>
+</tr>
+<tr>
+<td>a scalar</td>
+<td>the scalar itself</td>
+<td>no: the field is not in the list</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the loop is not an escape.</strong> A loop can generate a mass only by lifting a direction that exists. The
+Coleman–Weinberg mechanism needs a scalar background to compute a function of; with no scalar there is no argument,
+hence no function. So the loop has nothing to act on, and the masslessness is not protected by a cancellation but by
+an absence.</p>
+<p><strong>What the permanence does not mean.</strong> It does not mean the theory has no scale. The running's pole is a scale and
+the imported $\Lambda_{4}$ is a scale; what is permanent is the spectrum's masslessness, not the absence of every
+scale in the description.</p>
+<p><strong>Why this is a different kind of claim from the parent's.</strong> The parent's forty-six of sixty-two measures a
+coefficient: it says sixteen components are heavy because a mass parameter is nonzero. This case's forty-six of
+forty-six measures a field list: it says nothing is heavy because nothing of the heavy kind exists. The first
+statement would change if the coefficient did; the second would change only if the list did.</p>
+<h2 id="what-the-count-does-not-do">What the Count Does Not Do</h2>
+<p><strong>It does not weaken the parent's refusals.</strong> The non-relativistic corner's three refusals in the parent rest on the
+forty-six carriers having no rest frame. That number is untouched: the case has the same forty-six, so the refusals
+are exactly as strong as they were, and the article claims no more.</p>
+<p><strong>It does not add a state.</strong> The case has fewer states than the parent, not more. The fraction rises because the
+denominator falls, and a reader who reads "total" as an increase has inverted the arithmetic.</p>
+<p><strong>It does not present the arithmetic as new.</strong> <em>The Promotion</em> already says "forty-six in all against the parent's
+sixty-two". The new content is the fraction, the permanence of the masslessness and the four-category formula; the
+count itself is the corpus's.</p>
+<p><strong>What it does establish.</strong> The parent's forty-six of sixty-two is a statement about a coefficient's value. This
+case removes the coefficient and leaves forty-six of forty-six, and the loop cannot put the sixteen back. That is
+what makes the count an article about content rather than about bookkeeping.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's §9 states the count in one row. This article prints the parent's sector table, the case's, and
+the four-category formula with the indicator's two different zeros separated. It reads the same forty-six through four instruments — spectrum, thermal
+weight, Fock space and ratio — and fixes the fraction by the protection argument, then cites <em>The Promotion</em>'s
+"forty-six in all against the parent's sixty-two" and states what is new: the fraction, the permanence and the
+formula. It also states the bound: the parent's refusals of the non-relativistic corner are untouched.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$46$</td>
+<td>thirty gauge plus sixteen fermion states, massless</td>
+</tr>
+<tr>
+<td>$62$</td>
+<td>the parent's total: the forty-six plus sixteen scalars</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the traceless scalar mass; nonzero in the parent, deleted here</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the trace scalar mass; deleted here</td>
+</tr>
+<tr>
+<td>$[\mu_{\Xi}=0]$</td>
+<td>the indicator: the fifteen components are present and massless</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-denominator-is-imported.html">The Denominator Is Imported</a>. The companion article, on the numerator this count supplies.</li>
+<li><a href="the-promotion-of-the-no-scalar-case.html">The Promotion of the No-Scalar Case</a>. "Forty-six in all against the parent's sixty-two".</li>
+<li><a href="the-informational-sector-in-the-no-scalar-case.html">The Informational Sector in the No-Scalar Case</a>. The same count read as a Fock space and the missing sixteen.</li>
+<li><a href="the-thermodynamics-of-the-no-scalar-case.html">The Thermodynamics of the No-Scalar Case</a>. $g_{*}=44$ and the same forty-six in a thermal weight.</li>
+<li><a href="forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html">Forty-Six of Sixty-Two: Why v over c Has Nothing to Slow Down</a>. The parent's count and the corner it refuses.</li>
+<li><a href="sixty-one-of-sixty-two.html">Sixty-One of Sixty-Two</a>. The massless-traceless case's row of the formula.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model No-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

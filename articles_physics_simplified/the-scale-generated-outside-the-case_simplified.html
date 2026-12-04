@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Scale Generated Outside the Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The running, and the Landau pole at GeV are printed in What the Coefficient Is for, so this corner cannot be about them. What it adds is where the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-scale-generated-outside-the-case-simplified">The Scale Generated Outside the Case (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-scale-generated-outside-the-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The running, $b_{0}=12$ and the Landau pole at $28.4$ GeV are printed in <em>What the Coefficient Is for</em>,
+so this corner cannot be about them. What it adds is <strong>where the case stops being the case</strong>. The arithmetic is
+$M_{\mathrm{VR}}/M_{\mathrm{pole}}\approx8.8\times10^{3}$, which is $3.9$ decades of one-loop validity; below the
+pole the one-loop expression has nothing to say, and the confined, chirally broken phase lies outside the category.
+The case generates exactly one dimensionful quantity, and it generates it at a coupling it never attains while it is
+still the theory. <strong>The corner is the case's boundary condition, not its limit.</strong></p>
+<p>$$
+\boxed{\;\text{the only dimensionful quantity the theory generates is generated at a coupling the theory never
+attains while it is still the theory.}\;}
+$$</p>
+<p>The case is a truncation and not a value, so the scalar sector is the error bar on every comparison with the parent.
+The article's claim is about the extent of the description, not about the value of any number inside it.</p>
+<p><strong>The line, in numbers.</strong> The imported boundary value is $1/g_{4}^{2}(M_{X})=1.370$ at $M_{X}=2.33\times10^{5}$ GeV;
+$0.0704$ e-folds of running take it to $1.3807$ at $M_{\mathrm{VR}}$, where $g_{4}=0.8511$ and $\alpha_{4}=0.0576$.
+The slope is $b_{0}/2\pi=1.9099$ in $1/\alpha_{4}$, and an e-fold moves $\alpha_{4}$ by about twelve per cent. The
+pole is where that line crosses zero, and no value of $g_{4}$ there is quoted.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The inputs are printed elsewhere.</strong> $b_{0}=12$, the running and the pole are the coefficient article's; the
+   import of $\Lambda_{4}$ is the effective theory's. Only their composition is new.</p>
+</li>
+<li>
+<p><strong>The window is $3.9$ decades.</strong> $2.5\times10^{5}/28.4\approx8.8\times10^{3}$, and the one-loop line describes
+   the whole interval — slowly, at about twelve per cent in $\alpha_{4}$ per e-fold.</p>
+</li>
+<li>
+<p><strong>The pole is the end of the description, not a point inside it.</strong> At and below $M_{\mathrm{pole}}$ the one-loop
+   expression has nothing left to say, so the case's phase ends above it.</p>
+</li>
+<li>
+<p><strong>A limit asks what the theory becomes; a boundary condition says where it stops.</strong> The endpoint of
+   $1/g_{4}\to0$ is the confined phase, which the category does not describe.</p>
+</li>
+<li>
+<p><strong>One generated scale.</strong> With no scalar there is no scalar transmutation, so the gauge running is the only route,
+   and the scale it generates measures the exit. The parent had a second route and the deletion removed it.</p>
+</li>
+<li>
+<p><strong>$\Lambda_{4}$ and $M_{\mathrm{VR}}$ are imported.</strong> The condensate scale belongs to the other phase. The table
+   of origins has one row the case generates.</p>
+</li>
+<li>
+<p><strong>"Outside" is precise.</strong> The number's meaning is the edge of the case's validity, so it is generated by the exit
+   rather than by the content.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that $28.4$ GeV is a prediction, or that a value of $g_{4}$ at the pole can be quoted. It is a
+  one-loop extrapolation, scheme-dependent in position and scheme-independent only in $b_{0}=12$.</li>
+<li>It is not claimed that the case confines inside its phase, or that a confinement scale inside it is known. The
+  corpus says the opposite, and no such number is printed.</li>
+<li>It is not claimed that the pole is unphysical, or that the window's width is exact. The pole is where an expression
+  crosses zero, and the width is the one-loop line's.</li>
+<li>It is not claimed that the generated scale is the case's only number. It is the only one the case <em>generates</em>; the
+  others are imported or belong to the phase below.</li>
+<li>It is not claimed that the parent's pole at $16.7$ GeV and $4.2$ decades are more trustworthy. They are the same
+  kind of extrapolation, and only the coefficients $34/3$ and $12$ are scheme-independent.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

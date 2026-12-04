@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Denominator Is Imported (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The short-wavelength corner is the ratio, and in this case both halves of it are external. There is no numerator: all forty-six states are exactly…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-denominator-is-imported-simplified">The Denominator Is Imported (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-denominator-is-imported.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The short-wavelength corner is the ratio $\varepsilon=\bar\lambda_{C}/\lambda$, and in this case both
+halves of it are external. There is <strong>no numerator</strong>: all forty-six states are exactly massless, the thirty
+connections by gauge invariance and the sixteen fermion states by the chiral limit. There is <strong>no denominator
+either</strong>: the case has no scale of its own, so the length $\lambda$ would be compared to is the imported $\Lambda_{4}$
+or $M_{\mathrm{VR}}$. The parameter therefore has no case content in either half. That is sharper than saying there
+is no Compton wavelength, which is true of forty-six of forty-six and is the weaker half of the statement.</p>
+<p>$$
+\boxed{\;\text{no numerator: all }46\text{ states are exactly massless};\qquad
+\text{no denominator either: the length is the imported }\Lambda_{4}\text{ or }M_{\mathrm{VR}}.\;}
+$$</p>
+<p>Here $\varepsilon$ is the adiabatic ratio $\bar\lambda_{C}/\lambda$ and <strong>not</strong> the sign pattern
+$\varepsilon_{\imath}$ in the fermion weight $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}$. The case
+is a truncation and not a value, so the scalar sector is the error bar on every comparison with the parent.</p>
+<p><strong>The corner, followed into the case.</strong> The parent writes a field as an amplitude times a fast phase and gets two
+equations. The first is the eikonal equation $(\partial S)^{2}=V'(a)/a$; the second is the transport equation for
+the amplitude squared. With no potential the first collapses to $(\partial S)^{2}=0$, the exact lightlike
+dispersion every state already has; the second survives as the current's conservation. So one equation is
+exact-by-degeneration and the other is an exact law rewritten, and neither orders anything.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>Two halves, two failures.</strong> The numerator fails because a mass is zero; the denominator fails because a scale was
+   never written. They are independent absences and the corner has both.</p>
+</li>
+<li>
+<p><strong>The numerator is a count.</strong> Forty-six of forty-six: the fifteen connections are massless as a theorem, the
+   eight Weyl fields as a structural choice, and no scalar exists to be massive.</p>
+</li>
+<li>
+<p><strong>The denominator is a structural absence.</strong> Every row has dimension four and the one constant is dimensionless,
+   so the density contains no length at all. $\Lambda_{4}$ and $M_{\mathrm{VR}}$ are imported and $M_{\mathrm{pole}}$
+   lies outside the phase.</p>
+</li>
+<li>
+<p><strong>The import is the sharper claim.</strong> "No Compton wavelength" leaves open what the comparison length would be.
+   Both halves being external closes that opening, and no statement about the case follows from the corner's
+   smallness.</p>
+</li>
+<li>
+<p><strong>The parameter is still definable.</strong> Supply an external length and the ratio of the state's wavelength to it is
+   well defined. The corner is not destroyed; it is borrowed, twice.</p>
+</li>
+<li>
+<p><strong>Nothing is ordered.</strong> There is no slowly varying background to expand about: the vacuum is $A=0$, $\xi=0$, and
+   the plane waves are exact. So the corner can be stated and cannot do work.</p>
+</li>
+<li>
+<p><strong>The notation is fixed at first use.</strong> The corpus's other $\varepsilon$ is the fermion weight's sign pattern;
+   confusing the two would turn a statement about lengths into a statement about signs.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the corner is destroyed, or that the case has no lengths anywhere. Once an external scale is
+  supplied, $\varepsilon$ is well defined; the lengths the case has are the imported ones, and the pole lies below
+  the phase.</li>
+<li>It is not claimed that the numerator's absence is a dynamics statement. It is a statement about gauge invariance,
+  the absence of a Yukawa row and the field list.</li>
+<li>It is not claimed that any value of $\varepsilon$ is known, or that the derivative count is unavailable. The count
+  is writable; it simply has no varying amplitude to suppress.</li>
+<li>It is not claimed that the massless-scalar article's "sixteen of sixteen" is wrong. It is the weaker half of this
+  statement, and it leaves the denominator in place.</li>
+<li>It is not claimed that the eikonal equation survives as an approximation. It survives as the exact dispersion, which
+  is a different thing and is why the corner orders nothing.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

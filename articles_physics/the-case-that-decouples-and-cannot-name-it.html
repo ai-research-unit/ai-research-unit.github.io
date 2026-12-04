@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Case That Decouples and Cannot Name It — Biquaternion Universe</title>
+  <meta name="description" content="The question. The decoupling corner is: as the energy falls below a heavy mass, the heavy sector drops out and a lower-energy description takes over. In a…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-case-that-decouples-and-cannot-name-it">The Case That Decouples and Cannot Name It</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-case-that-decouples-and-cannot-name-it_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The decoupling corner is $E/\mu_{\Xi}\to0$: as the energy falls below a heavy mass, the heavy
+sector drops out and a lower-energy description takes over. In a case with no scalar, what is the heavy mass, and
+does the case decouple at all?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;E/\mu_{\Xi}\text{ is undefined at every energy};\qquad
+\text{two real thresholds exist, and neither is a scalar mass.}\;}
+$$</p>
+<p><strong>The claim.</strong> The corner's <em>parameter</em> is undefined because $\mu_{\Xi}$ is deleted with rows $4$ and $5$, so the
+ratio has no denominator at any energy. But the corner's <em>subject</em> — a heavy sector that drops out as the energy
+falls — is present and abundant: the case has a real threshold at $M_{\mathrm{VR}}$, the edge of the phase, and a
+real one at condensation, where the chiral theory takes over and fifteen Goldstones appear. <strong>So the corner names a
+mass ratio in a case where the masses are not merely zero but absent, and the two real ratios it could name are not
+scalar masses.</strong> That inversion is the article.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, on rows $1$ and $2$ only. The case is a truncation and not a value: it
+deletes rows $3$ to $11$, so every comparison with the parent owes the scalar sector as its error bar.</p>
+<p><strong>The bound, stated before anything else.</strong> <em>The Effective Theory</em>'s §"The Two Regimes, Side by Side" already prints
+both thresholds in a table — fields, states, coupling, symmetry, calculability, article — and that table is not
+restated here and is not this article's content. What this article adds is narrower: the decoupling corner's
+parameter $E/\mu_{\Xi}$ is <strong>undefined</strong> here, whereas that table describes the two regimes and never mentions the
+corner at all. If the article cannot stand on that addition, it should say only that and stop.</p>
+<p><strong>Position.</strong> The decoupling article, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe Primordial Model
+No-Scalar</em>. Its companion among the nine is <a href="the-ratio-with-no-operands.html">The Ratio With No Operands</a>: the note
+groups the decoupling and trace-mode corners as two whose operand is missing, and the other one is missing both
+operands rather than one.</p>
+<h2 id="the-parameter-that-does-not-exist">The Parameter That Does Not Exist</h2>
+<p><strong>The definition.</strong> $E/\mu_{\Xi}$ compares an energy with a heavy scalar mass. The corner is the limit in which the
+energy is small compared with that mass, so that the scalar's contributions are suppressed by powers of the ratio.</p>
+<p><strong>What the case supplies.</strong> Nothing on the denominator's side. $\mu_{\Xi}$ is a parameter of rows $4$ and $5$, and
+both rows are inside the deleted block. The scalar field itself is absent from the field list, so there is no
+sixteen-component object whose mass could be the heavy scale.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol in the ratio</th>
+<th>status in the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E$</td>
+<td>defined; the energy of whatever process is being asked about</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>deleted with rows $4$ and $5$; not a parameter</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}+4\mu_{s}$</td>
+<td>deleted; $\mu_{s}$ is not a parameter either</td>
+</tr>
+<tr>
+<td>$E/\mu_{\Xi}$</td>
+<td>undefined at every $E$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why "at every energy" is the right quantifier.</strong> The ratio is undefined not because the energies are wrong or
+because the limit is taken badly, but because one of its operands is not in the theory. No choice of $E$ repairs
+that, so the corner cannot be stated even as a formal limit.</p>
+<p><strong>What the case's own energies are.</strong> The two scales the case can name — $M_{\mathrm{VR}}$ and the imported
+$\Lambda_{4}$ — are not scalar masses. A ratio formed from either of them is a different ratio, and the article's
+next section is about what those ratios are.</p>
+<h2 id="the-subject-that-is-abundant">The Subject That Is Abundant</h2>
+<p><strong>Decoupling is a change of variables.</strong> Below a threshold, the fields that are no longer resolvable are replaced by
+the variables that remain. The case does that twice, and both changes are in the corpus.</p>
+<p><strong>The first threshold.</strong> At $M_{\mathrm{VR}}$ the description changes from the case's own — fifteen connections and
+eight Weyl fields — to whatever describes the phase below. The effective-theory article calls the two regimes the
+perturbative and the chiral, and the boundary between them is a real threshold at the top of the phase.</p>
+<p><strong>The second threshold.</strong> At condensation the chiral theory takes over: the condensate breaks
+$\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}$ to the diagonal, and fifteen Goldstones appear as the low-energy
+variables. That is a threshold in the strict sense: a set of degrees of freedom is replaced by another set.</p>
+<p><strong>What this article does not do with them.</strong> It does not tabulate their fields, states, couplings, symmetries or
+calculability. That table exists, it is the effective-theory article's, and it is cited rather than reprinted. This
+article's use of the two thresholds is one sentence long: <strong>they are real, and neither one is named by
+$E/\mu_{\Xi}$.</strong></p>
+<h2 id="what-decoupling-would-need">What Decoupling Would Need</h2>
+<p><strong>Three requirements.</strong> A decoupling statement needs a gap, a set of heavy objects that the gap separates from the
+light ones, and a suppression law — powers of energy over the gap. The corner's parameter $E/\mu_{\Xi}$ is the third
+requirement's variable, with the gap supplied by a scalar mass.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>requirement</th>
+<th>what it is</th>
+<th>in the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a gap</td>
+<td>a scale above which new objects resolve</td>
+<td>present: $M_{\mathrm{VR}}$, and the condensation scale</td>
+</tr>
+<tr>
+<td>heavy objects</td>
+<td>what sits above the gap</td>
+<td>the connections above the phase; the condensing fermions below it</td>
+</tr>
+<tr>
+<td>a suppression law</td>
+<td>powers of $E/M$</td>
+<td>present once a gap is named</td>
+</tr>
+<tr>
+<td>a mass parameter</td>
+<td>the gap written as a coefficient</td>
+<td>absent: no $\mu_{\Xi}$ and no $\mu_{s}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table separates.</strong> The case has the phenomenon and lacks the parameter. That is the inverse of the
+massless-scalar situation, where the parameter existed and its value was zero: there the ratio was $E/0$ and the
+corner was a limit to a degenerate point, here there is no symbol at all.</p>
+<p><strong>Why a gap is not a mass parameter.</strong> $M_{\mathrm{VR}}$ is the top of the phase and the condensation scale is
+dynamical; neither is a coefficient in the density. A mass parameter is a number written in a row; a gap is a fact
+about the spectrum. The corner's symbol is the first kind of object and the case's thresholds are the second, which
+is exactly why the parameter is undefined while the subject is not.</p>
+<p><strong>What the corpus's own sentence says.</strong> The effective-theory article states that below $M_{\mathrm{VR}}$ the vector
+bosons may condense and that below condensation the useful variables are the Goldstones. That is a decoupling
+sentence written about the case and not about a limit, and it never mentions $E/\mu_{\Xi}$.</p>
+<h2 id="why-neither-ratio-is-the-corners">Why Neither Ratio Is the Corner's</h2>
+<p><strong>The objects at the first threshold.</strong> The heavy objects are the connections, and the light description is the
+chiral one. The ratio that describes the crossing is an energy over the phase boundary's scale, not an energy over a
+scalar mass.</p>
+<p><strong>The objects at the second threshold.</strong> The heavy objects are the fermions that condense, and the light objects are
+the Goldstones. The ratio is an energy over a condensation scale, which the effective-theory article says is a
+dynamical quantity of the strong sector and not a parameter of the case.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>threshold</th>
+<th>heavy object</th>
+<th>light object</th>
+<th>named by $E/\mu_{\Xi}$?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>the fifteen connections</td>
+<td>the chiral variables</td>
+<td>no; no scalar mass is involved</td>
+</tr>
+<tr>
+<td>condensation</td>
+<td>the condensing fermions</td>
+<td>fifteen Goldstones</td>
+<td>no; the scale is dynamical</td>
+</tr>
+<tr>
+<td>a scalar mass</td>
+<td>would be sixteen scalars</td>
+<td>—</td>
+<td>the field does not exist</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table establishes.</strong> The case has ratios that decouple, and every one of them is a ratio of scales that
+belong to the gauge or fermion sector. The corner's symbol names a scalar mass, and there is no scalar mass in any
+of them.</p>
+<p><strong>Why the corner cannot be renamed.</strong> One could invent a symbol for $E/M_{\mathrm{VR}}$ and call it "the decoupling
+parameter". That would be a different corner: the decoupling corner's content is that a <em>mass</em> is integrated out, and
+$M_{\mathrm{VR}}$ is the edge of a phase rather than a mass in the density. Renaming would hide the inversion
+instead of stating it.</p>
+<h2 id="the-matching-at-each-threshold">The Matching at Each Threshold</h2>
+<p><strong>What has to be matched.</strong> A threshold is not only a place where variables change; it is a place where two
+descriptions must agree. The effective-theory article names the three things that must: the anomalies, the
+symmetry-breaking pattern, and the scale dependence of the low-energy constants.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>quantity</th>
+<th>above $M_{\mathrm{VR}}$</th>
+<th>below condensation</th>
+<th>matched?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the gauge coupling</td>
+<td>$g_{4}=0.8511$ at the boundary</td>
+<td>absent, replaced by $f$</td>
+<td>at the boundary</td>
+</tr>
+<tr>
+<td>the axial anomaly's coefficient</td>
+<td>eight, one per Weyl field</td>
+<td>eight, through the Wess–Zumino term</td>
+<td>yes, exactly</td>
+</tr>
+<tr>
+<td>the breaking pattern</td>
+<td>$\mathrm{SU}(4)_{L}\times\mathrm{SU}(4)_{R}$ global</td>
+<td>to $\mathrm{SU}(4)_{V}$</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the Goldstone count</td>
+<td>not yet variables</td>
+<td>fifteen, the coset's dimension</td>
+<td>predicted, not matched</td>
+</tr>
+<tr>
+<td>the low-energy constants</td>
+<td>—</td>
+<td>ten at $O(p^{4})$</td>
+<td>imported</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the anomaly's row is exact.</strong> The axial anomaly counts the same eight Weyl fields on both sides, because the
+fermion row did not move. An anomaly matching is therefore not an approximation in this case; it is an identity
+between two counts of the same content, and it is the one matching condition the corpus can state without a lattice
+input.</p>
+<p><strong>Why the low-energy constants are imported.</strong> The chiral Lagrangian's constants at $O(p^{4})$ are ten for
+$\mathrm{SU}(N)$, and none of them is fixed by the case's density. The case predicts the coset's dimension and the
+anomaly and imports $f$ and the constants, which is the standard division in a strongly coupled matching.</p>
+<p><strong>What the matching adds to the corner's article.</strong> It shows that the case's decouplings are not merely structural
+— a change of variables with nothing to say — but constrained: two of the five rows above are exact identities, and
+the corner cannot name either of them.</p>
+<p><strong>The bound this respects.</strong> None of this is a restatement of the two-regime table. That table lists fields,
+states, coupling's status, symmetry and calculability; the table here lists what crosses the boundary and whether
+it is matched or imported. The corner's contribution is the second table's last column, which is the part the
+two-regime table does not have.</p>
+<h2 id="the-inversion-stated">The Inversion, Stated</h2>
+<p><strong>The two halves.</strong> The parameter is undefined and the subject is abundant. A reader who stops at the first half
+concludes that the case does not decouple; a reader who stops at the second concludes that it decouples in the usual
+way. Both conclusions are wrong, and the article exists to hold the two halves together.</p>
+<p><strong>Why the inversion is not a paradox.</strong> A corner's parameter and a corner's subject are different things. The
+parameter is a symbol in a limit; the subject is the physical situation the limit is about. The case deletes the
+symbol and keeps the situation, and no consistency condition requires the two to vanish together.</p>
+<p><strong>What the inversion says about the truncation.</strong> The scalar masses were the parent's only heavy masses in the
+phase. Deleting them removes every ratio of the form energy over scalar mass, but it does not remove the phase
+structure that makes thresholds possible. That is why this corner is a sharper statement about the truncation than
+"the parameter is undefined" alone.</p>
+<p><strong>What the corpus's own table would miss.</strong> The two-regimes table describes what changes at the boundary. It does
+not say that the decoupling corner's parameter is undefined on both sides of it. That is the gap this article fills,
+and it is the reason the article is not a restatement.</p>
+<h2 id="the-bound-on-this-article">The Bound on This Article</h2>
+<p><strong>What it adds.</strong> One claim: $E/\mu_{\Xi}$ is undefined at every energy, while the case decouples twice, and neither
+threshold is a scalar mass. The first half is a statement about the deleted block; the second is a statement about
+the phase structure the effective-theory article already describes.</p>
+<p><strong>What it does not add.</strong> It does not re-derive the chiral Lagrangian, does not compute the condensation scale,
+does not state the Goldstone count as new, and does not reprint the two-regimes table. The effective-theory article
+owns all of that, and a reader who wants it should read that article.</p>
+<p><strong>Why the bound is stated in the introduction.</strong> Because the temptation is to pad: the two thresholds are rich, and
+an article about them would be long and would add nothing. The note's instruction is explicit — if the corner's
+reading cannot stand on its own, write the short article that says exactly this and no more. This is that article.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's §7 states the inversion in one paragraph and warns that <em>The Effective Theory</em> already prints
+both thresholds. This article honours the warning: it prints the symbol table for the undefined ratio, states what decoupling
+requires, separates the parameter from the subject, lists what must be matched at each of the two thresholds, and
+states the bound explicitly in the introduction. Its content is the corner's
+reading — the undefined parameter against the abundant subject — and not the two regimes.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$E$</td>
+<td>the energy of the process being asked about</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the traceless scalar mass; deleted with row $4$</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the trace scalar mass; deleted with row $5$</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>$2.5\times10^{5}$ GeV, the top of the phase</td>
+</tr>
+<tr>
+<td>$f$</td>
+<td>the chiral decay constant, a low-energy constant and not a case parameter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-ratio-with-no-operands.html">The Ratio With No Operands</a>. The companion article, the other corner whose operand is missing.</li>
+<li><a href="the-effective-theory-of-the-no-scalar-case.html">The Effective Theory of the No-Scalar Case</a>. The two regimes and the fifteen Goldstones, whose table this article cites and does not reprint.</li>
+<li><a href="the-solutions-of-the-no-scalar-case.html">The Solutions of the No-Scalar Case</a>. The phase's variables and the absent condensate above $M_{\mathrm{VR}}$.</li>
+<li><a href="the-particular-cases-of-the-no-scalar-case-pure-yang-mills-the-free-layer-the-chiral-limit-and-the-theta-zero-case.html">The Particular Cases of the No-Scalar Case</a>. The chiral limit as a leaf of the case.</li>
+<li><a href="origin-of-the-model-the-no-scalar-value.html">Origin of the Model: The No-Scalar Value</a>. The deletion of both scalar masses and the error-bar table.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model No-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

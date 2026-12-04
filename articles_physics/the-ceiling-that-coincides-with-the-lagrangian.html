@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ceiling That Coincides with the Lagrangian — Biquaternion Universe</title>
+  <meta name="description" content="The question. The low-energy corner is usually described as a ceiling: keep operators up to some dimension and let the rest be integrated out. What is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ceiling-that-coincides-with-the-lagrangian">The Ceiling That Coincides with the Lagrangian</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-ceiling-that-coincides-with-the-lagrangian_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The low-energy corner $p/\Lambda\to0$ is usually described as a ceiling: keep operators up to some
+dimension and let the rest be integrated out. What is above the ceiling in a case whose whole display is two rows?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{two marginal operators and zero relevant ones, so the ceiling and the Lagrangian are the same list;}
+\qquad\text{only the regulator breaks the scale invariance.}\;}
+$$</p>
+<p><strong>The claim.</strong> Rows $1$ and $2$ are both of operator dimension four, so the case has two marginal operators and no
+relevant ones. The parent's ceiling had nine marginal and two relevant; the block deletion removes both relevant
+rows along with everything else. The cut's second reading — no coefficient of negative mass dimension — is then
+satisfied <em>maximally</em>: no written operator sits above row $2$, and the one structure the census admits there is a
+declared zero. <strong>The ceiling and the Lagrangian are the same list</strong>, and scale invariance at tree level is not a
+property the operator list happens to have: it is the list.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, on rows $1$ and $2$ only. The case is a truncation and not a value: it
+deletes rows $3$ to $11$, so a comparison with the parent owes the scalar sector as its error bar. Nothing here is
+a statement about operators the parent's ceiling excludes at dimension five or six; those exclusions are the
+parent's and are inherited unchanged.</p>
+<p><strong>Position.</strong> The low-energy article, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe Primordial Model
+No-Scalar</em>. Its companion among the nine is <a href="the-denominator-is-imported.html">The Denominator Is Imported</a>: the
+note groups these two as the corners that lose their own reference, and this one loses it in the operator list
+rather than in a ratio of lengths.</p>
+<h2 id="two-rows-both-marginal">Two Rows, Both Marginal</h2>
+<p><strong>The display.</strong> Row $1$ is the curvature square, $-\tfrac14\sum F_{a,\imath\jmath}F_{a,\imath\jmath}$; row $2$ is
+the fermion kinetic term, $\sum_{f}\bar\xi_{f}(-i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath})\xi_{f}$.
+Neither has a coefficient with a mass dimension, and neither has an operator dimension other than four.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>row</th>
+<th>operator</th>
+<th>$d_{\mathrm{op}}$</th>
+<th>$d_{\mathrm{coeff}}$</th>
+<th>kind</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$F_{a,\imath\jmath}F_{a,\imath\jmath}$</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>marginal</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\bar\xi_{f}\gamma_{\imath}D_{\imath}\xi_{f}$</td>
+<td>$4$</td>
+<td>$0$</td>
+<td>marginal</td>
+</tr>
+<tr>
+<td>—</td>
+<td>nothing written above row $2$</td>
+<td>—</td>
+<td>—</td>
+<td>no row exists</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the two rows generate.</strong> Squaring the curvature gives the kinetic term, the $AAA$ structure and the $AAAA$
+structure; expanding the covariant derivative gives the fermion kinetic term and $\bar\xi A\xi$. Three vertex types,
+all of them inside the two rows, and no contact term from the fermion row because it is linear in the connection.</p>
+<p><strong>Why both are marginal.</strong> A row is marginal when its coefficient is a pure number. $g_{4}$ is dimensionless
+because the connection is a vector potential and the fermion a spinor of dimension three halves; the product that
+forms each row is dimension four. There is no second possibility in the display, because there is no second
+coefficient.</p>
+<h2 id="the-parents-ceiling-and-what-the-deletion-removed">The Parent's Ceiling, and What the Deletion Removed</h2>
+<p><strong>The parent's count.</strong> Nine marginal rows and two relevant ones. The two relevant rows are the scalar masses,
+$\mu_{\Xi}^{2}\operatorname{tr}\Xi^{2}$ and $\mu_{s}^{2}(\operatorname{tr}\Xi)^{2}$, each of operator dimension two
+with a coefficient of dimension two. Everything else sits at dimension four with a pure number.</p>
+<p><strong>The deletion.</strong> Rows $3$ to $11$ leave together: the scalar kinetic term, the two masses, the four quartics and the
+two Yukawa rows. The relevant pair is inside that block, so the deletion removes it not by choosing to but as part
+of one object's removal.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows</td>
+<td>$11$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>marginal</td>
+<td>$9$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>relevant</td>
+<td>$2$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>constants</td>
+<td>$10$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>vertex types</td>
+<td>$7$</td>
+<td>$3$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table is not.</strong> It is not a comparison of ceilings. Both displays satisfy $d_{\mathrm{op}}\le4$; the
+ceiling is the parent's and is untouched. What differs is how much of the ceiling is occupied, and in this case
+almost none of it is: two written rows at the top, nothing below, and above them one structure the census admits
+and the case declares zero.</p>
+<p><strong>The one admitted structure above row $2$.</strong> A Dirac mass, $\sum_{f}\bar\xi_{f}\xi_{f}$, is allowed by
+$\mathbf4\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$: one number, the same on all four lines. It is of
+operator dimension three with a coefficient of dimension one, so it would be a relevant parameter if it were
+nonzero. The case admits it, calls it canonical and declares it zero. <strong>A declared zero is a value and not a
+deletion</strong>, so the written display stays at two rows, and the only relevant parameter the case could have had is
+fixed at zero rather than absent by truncation.</p>
+<p><strong>Why the relevant rows could not have been kept alone.</strong> A relevant row needs its block. The mass rows are the
+scalar's, and a mass term without the scalar's kinetic term is not a theory of the scalar but a mass insertion in a
+theory that has no scalar. The deletion is one block, so the relevant pair cannot survive it, and that is why this
+case's count of relevant parameters is zero rather than one.</p>
+<h2 id="the-cuts-second-reading-satisfied-maximally">The Cut's Second Reading, Satisfied Maximally</h2>
+<p><strong>The two readings.</strong> The ceiling can be written on the operator, $d_{\mathrm{op}}\le4$, or on the pair,
+$d_{\mathrm{op}}+d_{\mathrm{coeff}}\le4$ with $d_{\mathrm{coeff}}\ge0$. The second inequality says that no
+coefficient has negative mass dimension; equivalently, that the theory has no irrelevant couplings.</p>
+<p><strong>What the case does to each.</strong> The first reading is unchanged: two rows, all at dimension four. The second reading
+is satisfied by an empty set: every surviving coefficient has dimension zero, and there is no row for which the
+inequality could fail.</p>
+<p><strong>What "maximal" means.</strong> In the massless-scalar case the second reading was satisfied with nine rows present and
+the relevant set empty. Here there is not even a dimension-two row to be empty of a coefficient: the display stops
+at row $2$, and the one admitted structure above it carries a coefficient declared zero.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>where an operator could sit</th>
+<th>parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dimension two</td>
+<td>two mass rows</td>
+<td>none</td>
+</tr>
+<tr>
+<td>dimension three</td>
+<td>none</td>
+<td>one admitted structure, declared zero</td>
+</tr>
+<tr>
+<td>dimension four</td>
+<td>nine rows</td>
+<td>two rows</td>
+</tr>
+<tr>
+<td>dimension five and above</td>
+<td>excluded by the ceiling</td>
+<td>excluded by the ceiling</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What is not happening.</strong> The cut is not lowered, and nothing is truncated at low energy. A reader who takes the
+coincidence as "the case has a lower cutoff" has it backwards: the cutoff is the parent's and the case's display is
+short because the scalar is absent, not because the ceiling moved down.</p>
+<h2 id="scale-invariance-is-the-list">Scale Invariance Is the List</h2>
+<p><strong>The row-by-row statement.</strong> A marginal row is scale-invariant at tree level: its coefficient is a number, and a
+number does not change when the coordinates are rescaled. If every row of a display is marginal, the action is
+scale-invariant, because the action is a sum of rows.</p>
+<p><strong>The conclusion.</strong> The case's classical action is invariant under $r\to\lambda r$ with the fields rescaled, and
+this is not an accident of which rows were kept. It is the same fact as "$d_{\mathrm{coeff}}=0$ for every row",
+stated in the language of transformations. There is no other row that could have broken it.</p>
+<p><strong>What breaks it.</strong> Only the regulator. The renormalisation scale is the regulator's, and the trace of the
+energy-momentum tensor is the anomaly's. The thermodynamics article says it in one sentence: the trace is purely
+quantum, because no scalar mass breaks scale invariance at tree level.</p>
+<p><strong>Why that is a stronger statement than the massless-scalar one.</strong> There, the trace's tree part vanished because a
+mass was set to zero; here there is no tree part because there is no dimensionful coefficient. "Purely quantum" is
+not a limit of a classical term; it is the absence of one.</p>
+<h2 id="the-trace-which-is-where-the-breaking-lives">The Trace, Which Is Where the Breaking Lives</h2>
+<p><strong>The dilatation current.</strong> For a display whose rows are all marginal, Noether's construction gives a conserved
+dilatation current, $J^{\imath}=r_{\jmath}T^{\imath\jmath}$, whose conservation is the tracelessness of the
+energy-momentum tensor. That is a classical statement and it holds on shell for the two rows.</p>
+<p><strong>The one-loop trace.</strong> The regulator breaks the invariance, and the anomaly writes the breaking as</p>
+<p>$$
+T^{\imath}_{\ \imath}=\frac{b_{0}}{32\pi^{2}}F_{a,\imath\jmath}F_{a,\imath\jmath},
+$$</p>
+<p>with $b_{0}=12$ in this case. There is no other term: no scalar mass term contributes, because there is no scalar,
+and no fermion mass term contributes, because the bare mass is declared zero.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>contribution to the trace</th>
+<th>the parent</th>
+<th>this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a scalar mass times $\Xi^{2}$</td>
+<td>present</td>
+<td>no field, no term</td>
+</tr>
+<tr>
+<td>a fermion mass times $\bar\xi\xi$</td>
+<td>present in principle; declared zero</td>
+<td>declared zero</td>
+</tr>
+<tr>
+<td>the gauge anomaly $b_{0}F^{2}/32\pi^{2}$</td>
+<td>present</td>
+<td>present, with $b_{0}=12$</td>
+</tr>
+<tr>
+<td>the tree-level part</td>
+<td>not zero in a general background</td>
+<td>zero identically</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the table is short.</strong> Because the trace is a sum over the display's dimensionful coefficients, and the case has
+one coefficient and it is dimensionless. The anomaly is not a coefficient's term but the regulator's, which is why it
+survives while everything else in the column is empty.</p>
+<p><strong>What the trace is not.</strong> It is not a measure of the case's scale. Its integral over a configuration is the
+anomaly's, and the anomaly's coefficient is $b_{0}$, which is a number. The scale itself is generated by the running
+of $g_{4}$ and is the subject of the strong-coupling corner, not of this one.</p>
+<p><strong>The reading the ceiling permits.</strong> A ceiling made of marginal rows can be scale-invariant at tree level and
+anomalous at one loop, and that is exactly what this case is. The coincidence of the ceiling with the Lagrangian is
+what makes the statement clean: there is one place for a breaking to enter, the regulator, and no second place for a
+coefficient to enter.</p>
+<h2 id="what-the-ceiling-admits-and-the-case-does-not-write">What the Ceiling Admits and the Case Does Not Write</h2>
+<p><strong>Above the display.</strong> The ceiling is $d_{\mathrm{op}}\le4$, so it excludes every operator of dimension five and
+above. The case writes none of them, and the exclusion is the parent's: the truncation adds nothing to the ceiling
+and takes nothing from it. So the set of excluded operators is exactly the parent's, and it is not this case's
+business.</p>
+<p><strong>Below the display.</strong> The ceiling admits operators of dimension two and three, and the case writes none of them
+either — the two mass rows are deleted, and the Dirac mass is a declared zero. A ceiling that admits a height and a
+display that stops below it is the situation; the gap is not an approximation and not a truncation at low energy, it
+is the field list's.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>band</th>
+<th>admitted by the ceiling</th>
+<th>written in the parent</th>
+<th>written here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>dimension two</td>
+<td>yes</td>
+<td>two mass rows</td>
+<td>none</td>
+</tr>
+<tr>
+<td>dimension three</td>
+<td>yes</td>
+<td>none</td>
+<td>one structure, declared zero</td>
+</tr>
+<tr>
+<td>dimension four</td>
+<td>yes</td>
+<td>nine rows</td>
+<td>two rows</td>
+</tr>
+<tr>
+<td>dimension five and above</td>
+<td>no</td>
+<td>none</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the four-operator census is the right unit.</strong> A display is a list of field monomials, and the census that
+builds it counts the structures the fields can form. With no scalar the census has two entries of dimension four and
+one of dimension three, and the case writes two and declares the third zero. That is the whole content of the
+operator list, and it is why "the ceiling coincides with the Lagrangian" is a statement about a list of three
+candidates rather than about a large space.</p>
+<p><strong>What would fill the gap.</strong> A coefficient with a mass dimension, which means a row with $d_{\mathrm{op}}&lt;4$. The
+only candidate is the Dirac mass, and its coefficient is declared zero. So the gap can be filled only by writing a
+number the case has decided not to write, and a display with that number in it is a different theory: the one in
+which the bare mass is a parameter rather than a declared zero, which is not this case.</p>
+<p><strong>The guard.</strong> This is not the massless-traceless article's question, "which relevant operator survives". There, one
+relevant row survived a single-row deletion and the article could ask what it did. Here none survives, because the
+block that carried both relevant rows is gone, so the question has no subject and the article's claim is the
+opposite one: not that a survivor was found, but that the set is empty and its emptiness is the field list's.</p>
+<h2 id="what-a-low-energy-user-has">What a Low-Energy User Has</h2>
+<p><strong>Nothing to integrate out.</strong> The low-energy corner's work is to remove heavy fields and their operators. The case
+has no heavy field in the phase: every state is massless, and the only scale is imported or generated below the
+phase. So the corner's usual labour is not performed at all.</p>
+<p><strong>No matching.</strong> A matching condition compares coefficients at two scales. With one dimensionless coupling and no
+relevant parameter, there is nothing to match but the coupling's value, which is the running's business and not the
+corner's.</p>
+<p><strong>No error bar from the corner.</strong> The low-energy error is a power of $p/\Lambda$, and $\Lambda$ is not a parameter of
+the case. The corner therefore supplies no number here, exactly as the short-wavelength corner supplies none: both
+are statements about the shape of the display.</p>
+<p><strong>What remains.</strong> The two rows, the three vertex types and the one constant. A low-energy user of the case is
+using the whole case, because the ceiling has nothing above it to leave out.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's §4 states the count in one sentence. This article prints the row-by-row dimension ledger, places
+it against the parent's eleven, carries the count into the trace where the only breaking can live, sorts the
+ceiling's bands by what is admitted against what is written, and separates the two readings of the cut so that
+"satisfied maximally" is a statement with a table behind it. It also fixes the guard: the cut is not lowered and nothing is truncated at low
+energy — what empties is the set of relevant parameters, and here it empties completely.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$d_{\mathrm{op}}$</td>
+<td>the operator's mass dimension</td>
+</tr>
+<tr>
+<td>$d_{\mathrm{coeff}}$</td>
+<td>the coefficient's mass dimension</td>
+</tr>
+<tr>
+<td>marginal, relevant</td>
+<td>coefficient dimension zero, coefficient dimension positive</td>
+</tr>
+<tr>
+<td>$F_{a,\imath\jmath}$</td>
+<td>the curvature of the fifteen connections</td>
+</tr>
+<tr>
+<td>$\xi_{f}$</td>
+<td>the eight Weyl fields, four Dirac</td>
+</tr>
+<tr>
+<td>$g_{4}$</td>
+<td>the case's one constant, dimensionless</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-denominator-is-imported.html">The Denominator Is Imported</a>. The companion article, the other corner that loses its own reference.</li>
+<li><a href="the-density-and-the-action-of-the-no-scalar-case.html">The Density and the Action of the No-Scalar Case</a>. The two rows and their dimensional assignments.</li>
+<li><a href="the-fields-and-admissible-terms-of-the-no-scalar-case.html">The Fields and Admissible Terms of the No-Scalar Case</a>. The census of four candidates, the bare mass declared zero, and the three types.</li>
+<li><a href="the-thermodynamics-of-the-no-scalar-case.html">The Thermodynamics of the No-Scalar Case</a>. The trace that is purely quantum.</li>
+<li><a href="origin-of-the-model-the-no-scalar-value.html">Origin of the Model: The No-Scalar Value</a>. The constants' count, $10\to1$.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model No-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

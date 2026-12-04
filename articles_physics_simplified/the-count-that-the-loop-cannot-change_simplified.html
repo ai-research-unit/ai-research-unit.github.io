@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Count That the Loop Cannot Change (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The parent&#x27;s &quot;Forty-Six of Sixty-Two&quot; counts 46 massless states — 30 gauge and 16 fermion — with the sixteen scalars massive and therefore…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-count-that-the-loop-cannot-change-simplified">The Count That the Loop Cannot Change (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-count-that-the-loop-cannot-change.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The parent's "Forty-Six of Sixty-Two" counts 46 massless states — 30 gauge and 16 fermion — with the
+sixteen scalars massive and therefore slowable. Here the number does not move: <strong>46 of 62 becomes 46 of 46</strong>, and the
+fraction becomes total. Across four categories the count is $46+15\cdot[\mu_{\Xi}=0]$: parent 46, massless-traceless
+61, massless-scalar 62, this case 46. <strong>And this is the only case in the set where the masslessness is permanent.</strong>
+The massless-scalar case's 62 of 62 is a tree statement that the one-loop potential undoes; here the gauge bosons stay
+massless by gauge invariance and the fermions by the chiral symmetry the leaf article calls exact. So the parent's
+forty-six of sixty-two measures a coefficient and not the phase's content, and this case is where that becomes
+visible.</p>
+<p>$$
+\boxed{\;46\text{ of }62\;\longrightarrow\;46\text{ of }46:\qquad
+\text{the fraction becomes total, and no loop can undo it.}\;}
+$$</p>
+<p>The arithmetic is <em>The Promotion</em>'s — "forty-six in all against the parent's sixty-two" — and is cited, not
+presented as new. What is new is the fraction, the permanence and the four-category formula. The case is a
+truncation and not a value, so the scalar sector is the error bar on every comparison with the parent.</p>
+<p><strong>One number, four instruments.</strong> The same forty-six is $g_{*}=30+\tfrac78\cdot16=44$ in the thermal weight, the
+input to $2^{16}=65536$ for the fermionic Fock space, the numerator of the promotion's ratio, and here the whole of
+its own fraction. Only the last reading changed.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The numerator is untouched.</strong> Thirty plus sixteen is the same thirty plus sixteen: the gauge and fermion rows
+   did not move, so no count on their side moved.</p>
+</li>
+<li>
+<p><strong>The denominator fell to the numerator.</strong> Sixty-two was thirty plus sixteen plus sixteen; the third term is
+   gone, so the fraction is one. The count did not rise; the denominator fell.</p>
+</li>
+<li>
+<p><strong>The formula is one line.</strong> $46+15\cdot[\mu_{\Xi}=0]$ reads all four categories, and its zero has two different
+   meanings: a mass that is not zero in the parent, a component that is absent here.</p>
+</li>
+<li>
+<p><strong>The thermal weight differs by statistics.</strong> $44$ against $46$ is the fermions' seven eighths, not a discrepancy;
+   the two agree on the content and differ on the weight.</p>
+</li>
+<li>
+<p><strong>Gauge masslessness is a theorem.</strong> A Proca term breaks the local symmetry by hand and no counterterm cancels it,
+   so the thirty states are massless at every order.</p>
+</li>
+<li>
+<p><strong>Fermion masslessness is exact.</strong> The chiral symmetry is exact because there is no Yukawa row and the bare mass is
+   a declared zero, and an exact symmetry protects the zero.</p>
+</li>
+<li>
+<p><strong>Permanence is the new claim.</strong> The massless-scalar case's 62 of 62 is lifted by a one-loop potential; here there
+   is no potential, hence no function, hence nothing to lift.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the arithmetic is new. <em>The Promotion</em> prints "forty-six in all against the parent's
+  sixty-two"; the fraction, the permanence and the four-category formula are the additions.</li>
+<li>It is not claimed that the parent's refusals of the non-relativistic corner weaken, or that the case has more states
+  than the parent. Its forty-six carriers are this case's forty-six, and the fraction rises because the denominator
+  falls.</li>
+<li>It is not claimed that the case has no scales. The pole and the imported $\Lambda_{4}$ are scales; the claim is
+  about the spectrum's masslessness.</li>
+<li>It is not claimed that a loop could be prevented by a cancellation, or that the Fock space changed. There is no
+  cancellation to perform, and $2^{16}$ is the same in the parent and the case.</li>
+<li>It is not claimed that the four categories are four theories of one kind. The last is the only one where the
+  masslessness is protected rather than arranged.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Three Expansions the Case Does Not Have — Biquaternion Universe</title>
+  <meta name="description" content="The question. The mean-field corner is the limit: expand in the number of colours and keep the planar terms. Does the case have such an expansion, and if…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-three-expansions-the-case-does-not-have">The Three Expansions the Case Does Not Have</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-three-expansions-the-case-does-not-have_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The mean-field corner is the limit $1/N\to0$: expand in the number of colours and keep the planar
+terms. Does the case have such an expansion, and if it does not, what does it have instead?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{one expansion, in }g_{4};\qquad\text{it fails at the order where the running's logarithm competes
+with the tree, which is where the case's physics lives.}\;}
+$$</p>
+<p><strong>The claim.</strong> <em>The Density and the Action</em> names three expansion parameters and denies all three: there is no
+derivative expansion because no higher-derivative terms are admitted, no large-$N$ expansion because the group is
+fixed at four, and no mass expansion because there is no mass. What survives is the expansion in $g_{4}$, and the
+same article says where it stops: at the order where the running's logarithm competes with the tree, because $g_{4}$
+grows toward the infrared. <strong>So the case has exactly one expansion, it is the coupling's, and it fails precisely in
+the regime where the case's own physics lives.</strong></p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, on rows $1$ and $2$ only. The group is $\mathrm{SU}(4)$ and $N_{c}=4$ is
+the group's number and not a dial. The case is a truncation and not a value: rows $3$ to $11$ are deleted, so every
+comparison with the parent owes the scalar sector as its error bar. No new coefficient is computed here.</p>
+<p><strong>Position.</strong> The mean-field article, on the shelf <em>The Effective Theory</em>, in <em>Biquaternion Universe Primordial
+Model No-Scalar</em>. Its companion among the nine is
+<a href="the-scale-generated-outside-the-case.html">The Scale Generated Outside the Case</a>, which follows the same coupling
+into the infrared where this article's one expansion stops.</p>
+<h2 id="three-parameters-three-denials">Three Parameters, Three Denials</h2>
+<p><strong>The corpus's sentence.</strong> The density article's paragraph on expansions reads, in full: <em>"It is the only expansion
+the case has. There is no derivative expansion (no higher-derivative terms are admitted), no large-$N$ expansion (the
+group is fixed at four), and no mass expansion (there is no mass)."</em> The three denials are the case's own statement
+about its computability.</p>
+<p><strong>The table.</strong> Each expansion, its would-be parameter, and why the case cannot have it.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>expansion</th>
+<th>parameter</th>
+<th>why denied</th>
+<th>what would have to exist</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>derivative</td>
+<td>$\partial^{2}/\Lambda^{2}$</td>
+<td>no higher-derivative terms are admitted</td>
+<td>a row above dimension four</td>
+</tr>
+<tr>
+<td>large-$N$</td>
+<td>$1/N_{c}$</td>
+<td>the group is fixed at four</td>
+<td>a varying number of colours</td>
+</tr>
+<tr>
+<td>mass</td>
+<td>$m^{2}/E^{2}$</td>
+<td>there is no mass</td>
+<td>a mass parameter</td>
+</tr>
+<tr>
+<td>coupling</td>
+<td>$g_{4}^{2}/4\pi$</td>
+<td>not denied</td>
+<td>nothing; it exists</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the table is exhaustive.</strong> The corpus names these three and no others. A reader can check the list against the
+display: the case's only dimensionless number is $g_{4}$, so any expansion parameter that is not built from it has
+to come from a row the case does not have or a scale the case does not own. The three denials are not a sample; they
+are the whole set of alternatives.</p>
+<h2 id="why-each-denial-is-structural">Why Each Denial Is Structural</h2>
+<p><strong>No derivative expansion.</strong> An expansion in $\partial^{2}$ orders gradients against a scale. The ceiling admits no
+higher-derivative terms, so there is nothing in the density for the gradients to order: the two rows are already the
+most local objects the case has. This is also why the homogeneous corner $\partial^{2}/m^{2}\to0$ earns no separate
+article: the operator list forbids the terms a gradient expansion would retain, so the corner is satisfied by the
+truncation and not by a limit.</p>
+<p><strong>No large-$N$.</strong> $N_{c}=4$ is the rank of the gauge group, fixed by the algebra and by the case's content. There is
+no parameter to send anywhere: $1/N_{c}=1/4$ is a number, not a dial. The planar approximation is therefore
+something the external literature applies <em>to</em> this content; it is not a property the case possesses.</p>
+<p><strong>No mass expansion.</strong> A mass expansion orders $m^{2}/E^{2}$. The case has no mass: rows $4$ and $5$ are deleted,
+the fermions are massless by the declared zero, and the connections are massless by gauge invariance. There is no
+$m$ to put in the numerator.</p>
+<p><strong>What the three have in common.</strong> Each denial is a statement about the display, not about a computation that was
+skipped. The case does not fail to have these expansions because they are hard; it fails because the objects they
+would expand in are not in the theory.</p>
+<h2 id="the-one-expansion-and-where-it-stops">The One Expansion, and Where It Stops</h2>
+<p><strong>Its three orders.</strong> Expanding both rows in powers of the connection gives a free part, quadratic in the fields; a
+cubic part, one power of $A$ in the fermion row plus the $AAA$ structure in the gauge row; and a quartic part, the
+$AAAA$ structure alone. The fermion row is linear in the connection and contributes no contact term.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>order</th>
+<th>terms</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>free</td>
+<td>the gauge and fermion kinetic terms</td>
+<td>exactly solvable</td>
+</tr>
+<tr>
+<td>cubic</td>
+<td>$AAA$ and $\bar\xi A\xi$</td>
+<td>the perturbative series' first interaction</td>
+</tr>
+<tr>
+<td>quartic</td>
+<td>$AAAA$</td>
+<td>the second interaction, no fermion contact term</td>
+</tr>
+<tr>
+<td>all orders</td>
+<td>the sum of the three types</td>
+<td>asymptotic, not convergent</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why it is the only one.</strong> The series is in $g_{4}$, and $g_{4}$ is the case's only constant. Every coefficient the
+case computes is a coefficient of this series; there is no second dimensionless number and no second scale to order
+against.</p>
+<p><strong>Why the three orders are the whole rule set.</strong> The two rows generate exactly the three vertex types, and the rule
+set of <em>The Diagram and the Cross Section</em> is those three with their three propagators. An expansion beyond them
+would need a vertex the rows do not produce, and there is none.</p>
+<p><strong>The stopping condition.</strong> The density article says the series stops where the running's logarithm competes with the
+tree: the one-loop term is $g_{4}^{4}\ln$, and the series is asymptotic in the infrared because $g_{4}$ grows. The
+coefficient article supplies the number: $b_{0}=12$, positive, so $g_{4}$ increases as the scale falls.</p>
+<p><strong>The table.</strong> The one expansion's behaviour across the phase.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>regime</th>
+<th>$g_{4}$</th>
+<th>the series in $g_{4}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>at $M_{\mathrm{VR}}$</td>
+<td>$0.8511$</td>
+<td>perturbative</td>
+</tr>
+<tr>
+<td>a few e-folds below</td>
+<td>larger</td>
+<td>still usable</td>
+</tr>
+<tr>
+<td>toward the pole</td>
+<td>grows without bound</td>
+<td>logarithm competes with tree</td>
+</tr>
+<tr>
+<td>below the pole</td>
+<td>the one-loop expression has nothing to say</td>
+<td>no expansion at all</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why this is the article's content.</strong> The point is not that the case has a weak-coupling expansion; every
+asymptotically free theory does. The point is that the case has <em>nothing else</em>, so the strong regime — where
+confinement, condensation and the chiral breaking live — is one the case's only expansion cannot describe. The
+corpus puts that regime below $M_{\mathrm{VR}}$, outside the category, and this is the same boundary.</p>
+<p><strong>What that leaves.</strong> The case is calculable where it is weakly coupled and not calculable where it is strongly
+coupled, and it has no second parameter with which to reorganise the strong regime. That is a statement about the
+case's structure, and it is the opposite of "the planar approximation is available in the strong regime".</p>
+<h2 id="what-an-expansion-needs-stated-generally">What an Expansion Needs, Stated Generally</h2>
+<p><strong>Four requirements.</strong> An expansion is a small parameter, a class of objects it orders, a domain where the ordering
+holds, and a failure mode. Naming the four shows why three of the case's four candidates fail at the first
+requirement and the fourth fails at the third.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>candidate</th>
+<th>the small parameter</th>
+<th>what it would order</th>
+<th>the case's status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the derivative expansion</td>
+<td>$\partial^{2}/\Lambda^{2}$</td>
+<td>gradients of the fields</td>
+<td>no higher-derivative term is admitted</td>
+</tr>
+<tr>
+<td>the large-$N$ expansion</td>
+<td>$1/N_{c}$</td>
+<td>planar against non-planar diagrams</td>
+<td>$N_{c}=4$ is the group's</td>
+</tr>
+<tr>
+<td>the mass expansion</td>
+<td>$m^{2}/E^{2}$</td>
+<td>heavy against light states</td>
+<td>there is no mass</td>
+</tr>
+<tr>
+<td>the coupling expansion</td>
+<td>$g_{4}^{2}/4\pi$</td>
+<td>loops against the tree</td>
+<td>present, and fails in the infrared</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the first three have in common.</strong> Each would need an object the case does not contain: a higher-derivative
+term, a variable rank, or a mass. Their absence is not a smallness that happens to be extreme; it is an absence of
+the quantity whose smallness would be the parameter.</p>
+<p><strong>What the fourth has.</strong> It has its parameter, $g_{4}$, and its objects, the loops, and its domain, the window above
+the pole. It also has a failure mode, and the failure mode is inside the case's own physics, which is why the
+article's second half is about where the series stops rather than about what it computes.</p>
+<p><strong>Why the table is not a bookkeeping exercise.</strong> A reader who is told "the case has one expansion" can check the
+claim only by knowing what the other three would have needed. The table supplies that, and it makes the refusal
+checkable in the same way the object list makes the classical corner checkable.</p>
+<h2 id="the-chiral-expansion-which-is-not-the-cases">The Chiral Expansion, Which Is Not the Case's</h2>
+<p><strong>The fourth candidate's neighbour.</strong> Below condensation the degrees of freedom change: the fifteen Goldstones
+appear, the decay constant $f$ is the only dimensionful parameter at leading order, and the expansion in the
+Goldstone momentum against the scale $f$ sets orders the chiral Lagrangian's terms. That is a genuine expansion
+with a genuine small parameter.</p>
+<p><strong>Why it is not counted here.</strong> Because it is not the case's. The case is the phase above $M_{\mathrm{VR}}$, on rows
+$1$ and $2$; the chiral theory is what the phase becomes below condensation, and the effective-theory article states
+it as a conditional. Counting it as the case's expansion would be the same error as counting the planar
+approximation as the case's method: a description of a neighbouring regime read as a tool of this one.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>expansion</th>
+<th>the regime</th>
+<th>whose</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>in $g_{4}$</td>
+<td>above $M_{\mathrm{VR}}$, weak coupling</td>
+<td>the case's</td>
+</tr>
+<tr>
+<td>in the Goldstone momentum</td>
+<td>below condensation, fifteen Goldstones</td>
+<td>the phase's below</td>
+</tr>
+<tr>
+<td>in $1/N_{c}$</td>
+<td>anywhere the external literature applies it</td>
+<td>nobody's here</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table protects.</strong> It keeps "the case has exactly one expansion" from being refuted by the observation
+that the chiral theory has one. The chiral expansion is real; it simply belongs to the regime the case's own
+articles do not describe, and the density article's sentence is about the phase above the boundary.</p>
+<p><strong>The consequence for the strong-coupling problem.</strong> The regime where $g_{4}$'s expansion fails is the regime where
+the chiral expansion would take over, and the handover is a matching at condensation, not a resummation. So the
+case's strong-coupling problem is answered by changing the variables, which the effective-theory article does and
+this one only records.</p>
+<h2 id="the-quarter-is-the-price-of-an-import">The Quarter Is the Price of an Import</h2>
+<p><strong>The corpus's sentence.</strong> The applications article's paragraph on external contacts says that the content is
+compared at $N_{c}=4$ and that "the planar approximation used with its $1/4$ error". Read alone, that looks like a
+statement about the case's toolkit.</p>
+<p><strong>The reading against the density article.</strong> It is not. The density article denies the large-$N$ expansion outright,
+so the planar approximation is not the case's. What the applications sentence records is the price an external user
+pays for importing an expansion the case does not have: the error is $1/N_{c}$, and at $N_{c}=4$ that is $25$ per
+cent.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>item</th>
+<th>whose is it</th>
+<th>what it costs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the expansion in $g_{4}$</td>
+<td>the case's</td>
+<td>fails in the infrared</td>
+</tr>
+<tr>
+<td>the planar expansion</td>
+<td>the external literature's</td>
+<td>a $1/4$ error at $N_{c}=4$</td>
+</tr>
+<tr>
+<td>$N_{c}=4$</td>
+<td>the group's, not a parameter</td>
+<td>cannot be tuned</td>
+</tr>
+<tr>
+<td>the $1/4$</td>
+<td>the import's arithmetic</td>
+<td>not the case's error bar</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the two sentences are consistent.</strong> A case can lack an expansion and still be the object an external
+approximation is applied to. The applications article states the application; the density article states the
+absence. A reader who takes the $1/4$ as the case's error bar has confused a borrowed method with a property of the
+model, and the confusion inflates the case's claimed accuracy by a factor the case never earned.</p>
+<h2 id="an-exhaustive-refusal-is-a-positive-statement">An Exhaustive Refusal Is a Positive Statement</h2>
+<p><strong>Why this corner earns an article.</strong> An article that says only "this corner is refused" would be a footnote. This
+one says something stronger: the corpus names three expansion parameters, denies all three, and leaves exactly one
+that diverges. <strong>The refusal is exhaustive, and therefore the surviving expansion's failure domain is the case's
+whole strong-coupling problem.</strong></p>
+<p><strong>What the corner is not.</strong> It is not load-bearing. $N_{c}=4$ is not a parameter, the planar approximation is not
+the case's, and the strong regime is not organised by $1/N_{c}$ in this corpus. The corner's content is the
+exhaustiveness, and the earlier reading that made it the case's one usable strong-coupling expansion is the
+opposite of what the density article says.</p>
+<p><strong>What it shares with the homogeneous corner.</strong> Corner $9$ is settled by the same sentence: "no higher-derivative
+terms are admitted" denies the derivative expansion and the gradient limit at once. So this article carries two
+corners' refusals, and it carries them because they are one refusal written twice.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's §5 states the refusal and the inverted claim in two paragraphs. This article prints the three
+denials as a table with the object each would need, states what an expansion requires so that the refusal is
+checkable, prints the surviving expansion's four regimes, separates the chiral expansion of the phase below from the
+case's own, and separates the external $1/4$ from the case's error bar. It also records the guard the note calls the hardest in the set:
+the corner is refused, and the article's content is the exhaustiveness of the refusal plus the single expansion's
+failure domain.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{4}$</td>
+<td>the case's one constant; the only expansion parameter</td>
+</tr>
+<tr>
+<td>$N_{c}$</td>
+<td>$4$, the rank of $\mathrm{SU}(4)$; not a parameter</td>
+</tr>
+<tr>
+<td>$b_{0}$</td>
+<td>$12$, the one-loop coefficient; positive, so $g_{4}$ grows in the infrared</td>
+</tr>
+<tr>
+<td>$\partial^{2}$</td>
+<td>the gradient operator a derivative expansion would order</td>
+</tr>
+<tr>
+<td>$M_{\mathrm{pole}}$</td>
+<td>$\approx28.4$ GeV, where $1/g_{4}^{2}$ crosses zero</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-scale-generated-outside-the-case.html">The Scale Generated Outside the Case</a>. The companion article, where the coupling's expansion stops.</li>
+<li><a href="the-density-and-the-action-of-the-no-scalar-case.html">The Density and the Action of the No-Scalar Case</a>. The sentence that names the three denials and the one expansion.</li>
+<li><a href="the-applications-of-the-no-scalar-case.html">The Applications of the No-Scalar Case</a>. The Casimirs at $N_{c}=4$ and the external contacts, including the planar $1/4$.</li>
+<li><a href="the-diagram-and-the-cross-section-of-the-no-scalar-case.html">The Diagram and the Cross Section of the No-Scalar Case</a>. The three vertex types the one expansion is built from.</li>
+<li><a href="what-the-coefficient-is-for-in-the-no-scalar-case.html">What the Coefficient Is for in the No-Scalar Case</a>. The running that makes the logarithm compete with the tree.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model No-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

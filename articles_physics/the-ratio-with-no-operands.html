@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Ratio With No Operands — Biquaternion Universe</title>
+  <meta name="description" content="The question. The trace-mode corner is the limit: it freezes the trace direction of the scalar matrix and lets the other fifteen fluctuate. In the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-ratio-with-no-operands">The Ratio With No Operands</h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-ratio-with-no-operands_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The trace-mode corner is the limit $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})\to0$: it freezes the trace
+direction of the scalar matrix and lets the other fifteen fluctuate. In the massless-scalar case the same ratio was
+$0/0$. What is it in a case where the scalar matrix is not in the field list?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{not }0/0:\ \text{the trace component and }\mu_{s}\text{ left with the block; the ratio has no operands.}\;}
+$$</p>
+<p><strong>The claim.</strong> In the massless-scalar case the sixteen components existed, they were exactly degenerate, and the
+Born–Oppenheimer split named by the corner had no separation to work with: the ratio was indeterminate. <strong>Here
+nothing exists to be degenerate.</strong> The trace component is not in the field list, the eleven rows that carried it are
+deleted, and $\mu_{s}$ with them. The ratio is not indeterminate; it has no operands. <strong>The corner therefore
+separates a truncated theory from a degenerate one</strong>, which is a distinction the sibling articles cannot make.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, on rows $1$ and $2$ only. The case is a truncation and not a value: rows $3$
+to $11$ are deleted, so every comparison with the parent owes the scalar sector as its error bar.</p>
+<p><strong>Position.</strong> The trace-mode article, on the shelf <em>The Applications</em>, in <em>Biquaternion Universe Primordial Model
+No-Scalar</em>. Its companion among the nine is
+<a href="the-case-that-decouples-and-cannot-name-it.html">The Case That Decouples and Cannot Name It</a>: the note groups these
+two as corners whose operand is missing, and this one is the sharper, because it is missing both.</p>
+<h2 id="what-the-ratio-needs">What the Ratio Needs</h2>
+<p><strong>The split.</strong> A sixteen-component real matrix splits as $\Xi=t\mathbb{1}+\Xi_{0}$, a trace part and fifteen
+traceless directions. With a mass $\mu_{\Xi}$ on the traceless block and $\mu_{\Xi}+4\mu_{s}$ on the trace, the
+ratio $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$ compares the two masses.</p>
+<p><strong>The corner.</strong> Sending the ratio to zero sends the traceless mass to zero against the trace mass, or the trace mass
+to infinity: one direction freezes and fifteen fluctuate. It is a Born–Oppenheimer split inside a single row, and
+the parent's note calls it the phase's only internal mass ratio.</p>
+<p><strong>The operands.</strong> The ratio needs three things: a trace direction to single out, a traceless block to compare it
+with, and two masses to form the quotient. In the parent all three exist; here none does, and the table below reads
+the same deletion three times.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>what the ratio needs</th>
+<th>in the parent</th>
+<th>in this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>a sixteen-component matrix</td>
+<td>$\Xi$, present</td>
+<td>not in the field list</td>
+</tr>
+<tr>
+<td>a trace direction</td>
+<td>$\mathbb{1}$ component</td>
+<td>does not exist</td>
+</tr>
+<tr>
+<td>a traceless block</td>
+<td>fifteen directions</td>
+<td>does not exist</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>row $4$'s coefficient</td>
+<td>deleted</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>row $5$'s coefficient</td>
+<td>deleted</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table shows.</strong> Every entry the ratio needs is absent, and the absences are not independent: they are one
+block's deletion read down a column.</p>
+<h2 id="the-massless-scalar-case-was-math19">The Massless-Scalar Case Was $0/0$</h2>
+<p><strong>What that case had.</strong> Sixteen components, all present, all exactly degenerate at $\mu_{\Xi}=0$ with $\mu_{s}=0$.
+The ratio's numerator and denominator both vanished, and the split the corner names had no separation to work with.</p>
+<p><strong>Why it was indeterminate.</strong> A quotient of two vanishing quantities can approach different values along different
+paths, and the corner's content in that case was exactly that the path was not fixed by the theory. The objects
+existed and were equal; the ratio could not distinguish them because there was nothing to distinguish.</p>
+<p><strong>What this article is not.</strong> It is not that statement again. $0/0$ is a statement about objects that are present
+and equal. The next section's statement is that the objects are gone. A reader who reads the two as the same has
+lost the distinction between a degenerate theory and a truncated one, which is the only thing this corner has to
+offer.</p>
+<h2 id="here-nothing-exists-to-be-degenerate">Here Nothing Exists to Be Degenerate</h2>
+<p><strong>The trace component.</strong> It is the identity direction of the scalar matrix, and the scalar matrix is not a field of
+the case. There is no sixteen-component object to split, so there is no direction to freeze and no block to leave
+fluctuating.</p>
+<p><strong>The masses.</strong> $\mu_{\Xi}$ and $\mu_{s}$ are the coefficients of rows $4$ and $5$. Both rows are inside the deleted
+block, and the origin article's error-bar table records the constants' count as $10\to1$: the case has $g_{4}$ and
+nothing else.</p>
+<p><strong>The eleven rows.</strong> The trace component was carried by the scalar's kinetic term, its two masses, the four quartics
+and the two Yukawa rows. With all eleven deleted, there is no row in which a trace direction could appear.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>deleted object</th>
+<th>row or count</th>
+<th>what it carried</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi$</td>
+<td>rows $3$ to $11$</td>
+<td>the sixteen components</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>row $4$</td>
+<td>the traceless mass</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>row $5$</td>
+<td>the trace mass</td>
+</tr>
+<tr>
+<td>the trace direction</td>
+<td>the $\mathbb{1}$ component</td>
+<td>the ratio's numerator and denominator</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The conclusion.</strong> The ratio is undefined because its operands do not exist, and the field that would have supplied
+them is not a field of the case. That is a different failure from indeterminacy, and the difference is the article.</p>
+<h2 id="the-split-the-ratio-was-built-for">The Split the Ratio Was Built For</h2>
+<p><strong>The parent's objects.</strong> The scalar is a sixteen-component matrix, and the parent splits it into a trace and a
+traceless part: $t=\tfrac14\operatorname{tr}\Xi$ along the identity and $\Xi_{0}$ in the fifteen traceless
+directions. The split is forced by the masses, because the two mass rows give different coefficients to the two
+parts.</p>
+<p><strong>The masses the split produces.</strong> With $\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+4t^{2}$, the two
+quadratic rows give</p>
+<p>$$
+m^{2}_{15}=\mu_{\Xi},\qquad m^{2}_{\mathrm{trace}}=\mu_{\Xi}+4\mu_{s},
+$$</p>
+<p>and the four in the denominator of the corner's ratio is that factor four carried into the mass.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>parent object</th>
+<th>what it is</th>
+<th>status in this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi$</td>
+<td>the sixteen-component scalar matrix</td>
+<td>not a field</td>
+</tr>
+<tr>
+<td>$t=\tfrac14\operatorname{tr}\Xi$</td>
+<td>the heavy trace direction</td>
+<td>no object to be heavy</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>the fifteen traceless directions</td>
+<td>no object to be light</td>
+</tr>
+<tr>
+<td>$m^{2}_{15}=\mu_{\Xi}$</td>
+<td>the traceless mass</td>
+<td>deleted with row $4$</td>
+</tr>
+<tr>
+<td>$m^{2}_{\mathrm{trace}}=\mu_{\Xi}+4\mu_{s}$</td>
+<td>the trace mass</td>
+<td>deleted with rows $4$ and $5$</td>
+</tr>
+<tr>
+<td>the ratio</td>
+<td>the trace's mass over the sum</td>
+<td>no numerator, no denominator</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the split is not merely unmade.</strong> A split can be unmade in two ways: by setting its two sides equal, or by
+removing the object that was split. The massless-scalar case does the first — the sixteen are equal because both
+masses vanish — and this case does the second. The table's third column is the second kind everywhere, and that is
+why no row of it can be given a value.</p>
+<p><strong>What the split would need to be restated.</strong> A reader who wanted the trace-mode corner in this case would have to
+supply a sixteen-component field, two mass rows and a quartic sector to keep the potential bounded. That is the
+parent's display, not a corner of this one: the corner presupposes the objects and the case has none of them.</p>
+<h2 id="truncated-versus-degenerate">Truncated Versus Degenerate</h2>
+<p><strong>The two theories.</strong> A degenerate theory has objects and gives them equal masses; a truncated theory has no objects
+of that kind. The first is a statement about a spectrum; the second is a statement about a field list.</p>
+<p><strong>Why the sibling articles cannot make the distinction.</strong> The massless-scalar article's subject is a degeneracy: it
+can say the sixteen are equal because they are there. The massless-traceless article's subject is a single surviving
+massive direction. Neither can say "the objects are absent", because in both the objects are present. This case can,
+and that is the corner's contribution to the set.</p>
+<p><strong>What the distinction buys.</strong> It tells a reader which kind of zero a case has. A zero ratio can mean "the theory
+cannot decide" or "the theory has nothing to decide about", and the two have different consequences: the first is a
+statement about a limit's path dependence, the second about a deletion's completeness.</p>
+<p><strong>What the corner does not buy.</strong> It does not give the case a trace-mode approximation. A corner whose operands are
+absent cannot order anything, so the trace-mode corner joins the short-wavelength corner in the class of corners
+that are statable only after an external supply. The difference is that this one cannot be supplied: a length can be
+imported, and an imported number cannot put a direction back into a field list. That asymmetry is the last thing the
+corner says about the case.</p>
+<h2 id="a-fifth-kind-of-endpoint">A Fifth Kind of Endpoint</h2>
+<p><strong>The parent's three.</strong> The parent's classification of mass-ratio endpoints has three kinds: the ratio tends to zero
+(the heavy direction drops out), to infinity (the light ones do), or to one (the two are comparable and the split is
+useless). Each is a statement about a ratio that exists.</p>
+<p><strong>The fourth kind.</strong> The massless-scalar case adds a fourth: $0/0$, indeterminate, the sixteen exactly degenerate.
+It is still a statement about objects that exist — they exist and are equal — and its content is that the limit has
+no value.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>kind</th>
+<th>the ratio</th>
+<th>what exists</th>
+<th>the corner's verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>zero</td>
+<td>$0$</td>
+<td>two masses, one much smaller</td>
+<td>the heavy direction drops out</td>
+</tr>
+<tr>
+<td>infinity</td>
+<td>$\infty$</td>
+<td>two masses, one much larger</td>
+<td>the light ones drop out</td>
+</tr>
+<tr>
+<td>one</td>
+<td>$1$</td>
+<td>two comparable masses</td>
+<td>the split is useless</td>
+</tr>
+<tr>
+<td>indeterminate</td>
+<td>$0/0$</td>
+<td>two equal masses, both zero</td>
+<td>no value, and a loop may supply one</td>
+</tr>
+<tr>
+<td>operandless</td>
+<td>no ratio</td>
+<td>neither mass, and no field</td>
+<td>nothing to decide</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the fifth row adds.</strong> The first four are statements about numbers; the fifth is a statement about a list. A
+ratio cannot be indeterminate unless its operands exist, so the fifth kind is not a limiting case of the fourth — it
+is outside the classification entirely, and that is why it is worth a row.</p>
+<p><strong>Why the fifth kind is the case's alone.</strong> Every other case in the set keeps the scalar and therefore keeps both
+masses as parameters, even when their values are zero. This case deletes the field with the rows, so it is the only
+one whose trace-mode corner has no operands, and the fifth row cannot be written in any sibling article.</p>
+<p><strong>What the classification is for.</strong> It tells a reader what a corner's smallness is smallness <em>of</em>. In four of the
+five rows the answer is a mass or a difference of masses; in the fifth there is no such object, and the corner's
+parameter is a symbol without a referent. That is the sharpest form of the truncation-not-value rule, stated in the
+one place where the rule has no numbers to act on.</p>
+<h2 id="what-the-article-does-not-borrow">What the Article Does Not Borrow</h2>
+<p><strong>The content is one distinction.</strong> The ratio has no operands, and that is not the same as $0/0$. Everything else in
+the article is the table of what is missing, the split the ratio was built for, and the place the case occupies in
+the classification of endpoints.</p>
+<p><strong>What is added and what is not.</strong> The added material is the parent's own apparatus — the trace split, the factor of
+four, the masses the split produces — read against the case's field list, plus the classification of the five kinds
+of endpoint. None of it is another article's evidence: no threshold, no Goldstone, no chiral Lagrangian and no
+thermodynamics is discussed here, because each belongs to an article that owns it.</p>
+<p><strong>Why the article stays short.</strong> Because its claim is a distinction, and a distinction is not extended by
+illustration. The tables can be checked line by line; a page of prose about what the case might have done with a
+trace direction would be speculation about a field that is not in the list.</p>
+<p><strong>What the corner contributes to the set.</strong> One sentence: a truncated theory has no degenerate directions because it
+has no directions. The classification's fifth row is that sentence in table form, and it cannot be written in any of
+the other cases.</p>
+<h2 id="what-this-article-adds">What This Article Adds</h2>
+<p>The internal note's §7 states the distinction in one paragraph and forbids importing the sibling's $0/0$ sentence.
+This article prints the two operand tables, reconstructs the trace split the ratio was built for and reads it against
+the case's field list, places the case as a fifth kind of endpoint beside the parent's three and the sibling's
+indeterminate fourth, and states the truncated-versus-degenerate contrast explicitly.</p>
+<h2 id="notation">Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi$</td>
+<td>the sixteen-component scalar matrix; not a field of this case</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$</td>
+<td>the traceless scalar mass; deleted</td>
+</tr>
+<tr>
+<td>$\mu_{s}$</td>
+<td>the trace scalar mass; deleted</td>
+</tr>
+<tr>
+<td>$\mathbb{1}$</td>
+<td>the identity direction the trace component would occupy</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$</td>
+<td>the trace-mode ratio; operandless here</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-case-that-decouples-and-cannot-name-it.html">The Case That Decouples and Cannot Name It</a>. The companion article, the other corner whose operand is missing.</li>
+<li><a href="origin-of-the-model-the-no-scalar-value.html">Origin of the Model: The No-Scalar Value</a>. The eleven-row deletion and the constants' count $10\to1$.</li>
+<li><a href="the-fields-and-admissible-terms-of-the-no-scalar-case.html">The Fields and Admissible Terms of the No-Scalar Case</a>. The field list that contains no scalar.</li>
+<li><a href="the-particular-cases-of-the-no-scalar-case-pure-yang-mills-the-free-layer-the-chiral-limit-and-the-theta-zero-case.html">The Particular Cases of the No-Scalar Case</a>. The leaves of the case, none of which restores a trace direction.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model No-Scalar</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

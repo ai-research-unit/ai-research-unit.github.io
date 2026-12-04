@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Case That Decouples and Cannot Name It (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The decoupling corner&#x27;s parameter is undefined at every energy, because is deleted with rows and. But the case does decouple, twice and genuinely…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-case-that-decouples-and-cannot-name-it-simplified">The Case That Decouples and Cannot Name It (simplified)</h1>
+<p>----&gt; <a href="../articles_physics/the-case-that-decouples-and-cannot-name-it.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is a simplified version. -->
+
+<p><strong>Claim.</strong> The decoupling corner's parameter $E/\mu_{\Xi}$ is <strong>undefined at every energy</strong>, because $\mu_{\Xi}$ is
+deleted with rows $4$ and $5$. But the case <strong>does decouple</strong>, twice and genuinely: there is a real threshold at
+$M_{\mathrm{VR}}$, the edge of the phase, and a real one at condensation, where the chiral theory takes over and
+fifteen Goldstones appear. So the corner's <em>parameter</em> is undefined and the corner's <em>subject</em> is abundant. The
+corner names a mass ratio in a case where the masses are not merely zero but absent, and the two real ratios it could
+name are not scalar masses. That inversion is the article.</p>
+<p>$$
+\boxed{\;E/\mu_{\Xi}\text{ is undefined at every energy};\qquad
+\text{two real thresholds exist, and neither is a scalar mass.}\;}
+$$</p>
+<p><strong>Bound, stated first.</strong> <em>The Effective Theory</em>'s §"The Two Regimes, Side by Side" already prints both thresholds in
+a table of fields, states, coupling, symmetry and calculability. That table is cited and not restated. This article
+adds only the corner's reading: the parameter is undefined, and the corpus's table never mentions the corner at all.</p>
+<p><strong>What the matching adds.</strong> A threshold is also a place where two descriptions must agree. The anomaly's coefficient
+is eight on both sides — one per Weyl field, unchanged because the fermion row did not move — and the breaking
+pattern is the same; the decay constant $f$ and the ten $O(p^{4})$ constants are imported. That division is the
+corner's, and it is not in the two-regime table.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<ol>
+<li>
+<p><strong>The denominator is deleted.</strong> $\mu_{\Xi}$ belongs to row $4$ and $\mu_{s}$ to row $5$; both rows are in the
+   deleted block, so the ratio has no operand at any energy.</p>
+</li>
+<li>
+<p><strong>No choice of $E$ repairs it.</strong> The failure is in the theory's parameter list, not in the limit's arithmetic, so
+   the corner cannot be stated even as a formal limit.</p>
+</li>
+<li>
+<p><strong>The case decouples anyway.</strong> At $M_{\mathrm{VR}}$ the description changes to the phase below; at condensation
+   the chiral theory takes over with fifteen Goldstones. A gap is a fact about the spectrum, and a mass parameter is
+   a number written in a row; the case has the first and not the second.</p>
+</li>
+<li>
+<p><strong>Neither threshold is a scalar mass.</strong> The heavy objects are connections at the first and condensing fermions at
+   the second; the corresponding ratios are not $E/\mu_{\Xi}$.</p>
+</li>
+<li>
+<p><strong>Renaming would hide the point.</strong> Calling $E/M_{\mathrm{VR}}$ "the decoupling parameter" would replace a mass
+   with a phase boundary and lose the inversion the article states.</p>
+</li>
+<li>
+<p><strong>The parameter and the subject are different things.</strong> A symbol in a limit can vanish while the physical
+   situation it describes remains, and here exactly that happens.</p>
+</li>
+<li>
+<p><strong>The bound is part of the claim.</strong> The article adds the corner's reading and nothing else; the two regimes are
+   the effective-theory article's, and the matching's two exact rows are the anomaly and the breaking pattern.</p>
+</li>
+</ol>
+<h2 id="what-is-not-claimed">What Is Not Claimed</h2>
+<ul>
+<li>It is not claimed that the case fails to decouple. It decouples twice; it simply cannot name either threshold with
+  the corner's symbol, and no choice of $E$ repairs that.</li>
+<li>It is not claimed that the two-regimes table is wrong or incomplete, or that the Goldstone count is new here. The
+  table is cited, and fifteen is the coset's dimension.</li>
+<li>It is not claimed that $M_{\mathrm{VR}}$ is a scalar mass, or that the condensation scale is known. The first is the
+  edge of the phase and the second is a dynamical quantity the lattice supplies.</li>
+<li>It is not claimed that the matching fixes the low-energy constants. The case predicts the coset's dimension and the
+  anomaly and imports $f$ and the ten constants.</li>
+<li>It is not claimed that a threshold is only a change of variables. Two of the five quantities that cross it are
+  matched exactly, and neither is named by $E/\mu_{\Xi}$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
