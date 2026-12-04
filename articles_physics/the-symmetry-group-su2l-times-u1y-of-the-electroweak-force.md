@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The electroweak-force section of *Biquaternion Universe Particle Standard Model* is the rung below the strong one: the sector built from the group that survives the restructuring. The question this article answers is: **which group does the category carry?**
+The electroweak-force section of *Biquaternion Universe Standard Model* is the rung below the strong one: the sector built from the group that survives the restructuring. The question this article answers is: **which group does the category carry?**
 
 $$
 \boxed{\ \mathrm{Sym}=\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y,\qquad \dim=3+1=4,\qquad \operatorname{rank}=1+1=2\ }

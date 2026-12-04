@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, along a flow of the internal frame. The parent's derivation is [the force-law article](the-primordial-force-law-and-the-two-wong-terms.html)'s; this article substitutes into its result and reads the consequence, and it does not re-derive the Wong structure.
 
-**Position.** The trajectory shelf of *Biquaternion Universe Particle Primordial Model Force-Free*, and the shortest page in the category. It exists because the architecture has a force section and because the honest fill of that section is one substitution and its consequences, not a derivation.
+**Position.** The trajectory shelf of *Biquaternion Universe Primordial Model Force-Free*, and the shortest page in the category. It exists because the architecture has a force section and because the honest fill of that section is one substitution and its consequences, not a derivation.
 
 ## The Two Terms and Their Factors
 
@@ -188,4 +188,4 @@ Both of the parent's Wong terms carry the connection, so at $g_{4}=0$ both vanis
 - [The Primordial Force Law](the-primordial-force-law-and-the-two-wong-terms.html). The derivation this article substitutes into.
 - [The Fluid Equations of the Case With No Force](the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html). The frame's decoupling and the centrifugal drive.
 - [The Gauge Identity, the Anomaly and the Axioms of the Case With No Force](the-gauge-identity-the-anomaly-and-the-axioms-of-the-case-with-no-force.html). What the fifteen identities constrain.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

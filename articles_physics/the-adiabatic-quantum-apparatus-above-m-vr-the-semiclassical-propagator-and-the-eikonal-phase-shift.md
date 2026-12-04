@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, with the scalar's eikonal $(\partial S)^{2}=V'(A)/A$ and the transport $\partial\!\cdot\!(A^{2}\partial S)=0$, and with the fermion and connection sectors read at the same order. The corner is a counting of gradient orders, not a momentum limit, so its error is the amplitude's second derivative against the phase's squared.
 
-**Position.** The apparatus article of *Biquaternion Universe Particle Primordial Model WKB and Eikonal*. The action and the field equations are the two companion articles'; this one isolates what the corner adds to the rules and what it cannot add.
+**Position.** The apparatus article of *Biquaternion Universe Primordial Model WKB and Eikonal*. The action and the field equations are the two companion articles'; this one isolates what the corner adds to the rules and what it cannot add.
 
 ## The Rules Are the Tree Rules With One Leg Substituted
 
@@ -118,4 +118,4 @@ The adiabatic corner adds two objects to the apparatus: the semiclassical propag
 - [The Adiabatic Action Above $M_{\mathrm{VR}}$](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html). The eikonal and the transport.
 - [The Adiabatic Field Equations Above $M_{\mathrm{VR}}$](the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html). The equations and the exact island.
 - [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The rules the corner leaves unchanged.
-- [Biquaternion Universe Particle Primordial Model WKB and Eikonal](../physics.html). The category.
+- [Biquaternion Universe Primordial Model WKB and Eikonal](../physics.html). The category.

@@ -23,7 +23,7 @@ because nothing is charged under them.
 conservation structure of the free connection gas. The promotion, solutions and thermodynamics articles supply the
 pieces; this article reads them against the corner.
 
-**Position.** The approximations shelf of *Biquaternion Universe Particle Primordial Model Force-Free*, in the slot
+**Position.** The approximations shelf of *Biquaternion Universe Primordial Model Force-Free*, in the slot
 the planning note assigns to the Applications. It exists because the high-temperature corner keeps its small
 parameter and loses the object the parameter was for: $\mu_{\Xi}/T\to0$ is untouched, and the screening length it was
 used to reach is gone.
@@ -289,4 +289,4 @@ That is the general statement, and the Debye length is its cleanest instance.
 - [The Thermodynamics of the Case With No Force](the-case-with-no-force-thermodynamics-two-decoupled-baths-and-a-trace-the-coupling-never-entered.html). The fifteen currents, the fourteen independent potentials, and why none is populated.
 - [The Fluid Equations of the Case With No Force](the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html). The fifteen continuities that make the potentials well defined.
 - [The Phase Has a Screening Length After All](the-phase-has-a-screening-length-after-all.html). The parent's Debye mass, and the scope of the sentence the case inherits.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

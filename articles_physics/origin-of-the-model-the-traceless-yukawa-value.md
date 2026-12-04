@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$ only: the group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, and no gauge direction carries a mass. The direction $D$ used below is a reference direction in the scalar's field space. It is not a vacuum expectation value, and no mass is computed in the phase.
 
-**Position.** The first article of *Biquaternion Universe Particle Primordial Model Traceless-Yukawa*. It cites the parent's premise and the parent's expression, and it adds one thing: the reading of that expression at $y'=0$, with the counts that follow and the one number that follows them.
+**Position.** The first article of *Biquaternion Universe Primordial Model Traceless-Yukawa*. It cites the parent's premise and the parent's expression, and it adds one thing: the reading of that expression at $y'=0$, with the counts that follow and the one number that follows them.
 
 ## The Display and the Row That Carries $y'$
 
@@ -205,4 +205,4 @@ The traceless-Yukawa case is the primordial display read at $y'=0$. The coeffici
 
 - [The Fields and Admissible Terms of the Traceless-Yukawa Case](the-fields-and-admissible-terms-of-the-traceless-yukawa-case.html). The roster and the ten rows.
 - [The Density and the Action of the Traceless-Yukawa Case](the-density-and-the-action-of-the-traceless-yukawa-case.html). The action written once.
-- [Biquaternion Universe Particle Primordial Model Traceless-Yukawa](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Traceless-Yukawa](../physics.html). The category.

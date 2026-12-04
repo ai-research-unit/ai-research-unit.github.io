@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$. The parent's reading of the coefficient is [the no-confinement article](no-confinement-above-m-c.html)'s, and this article inverts it rather than repeating it.
 
-**Position.** A short shelf immediately after the coefficient stage of *Biquaternion Universe Particle Primordial Model Force-Free*. It exists because a coefficient is not a number to display but a number to use, and the case's use is a refusal with a positive remainder.
+**Position.** A short shelf immediately after the coefficient stage of *Biquaternion Universe Primordial Model Force-Free*. It exists because a coefficient is not a number to display but a number to use, and the case's use is a refusal with a positive remainder.
 
 ## The Parent's Nine E-Folds
 
@@ -128,4 +128,4 @@ The coefficient has nothing to run, and its use is three absences and one positi
 - [No Confinement Above $M_{\mathrm{VR}}$](no-confinement-above-m-c.html). The parent's reading, which this article inverts.
 - [The One-Loop Coefficient of the Case With No Force](the-one-loop-coefficient-of-the-case-with-no-force.html). The zero itself.
 - [The Primordial Coupling](the-primordial-coupling.html). The nine e-folds and the three numbers.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

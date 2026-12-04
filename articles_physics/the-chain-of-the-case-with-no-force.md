@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, with sources for the quartet, the eight and the fifteen. The parent's construction is [the generating-functional article](the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html)'s; this article performs the three Gaussian integrals and states what survives.
 
-**Position.** The chain stage of *Biquaternion Universe Particle Primordial Model Force-Free*, after the promotion. It produces the object the regulator and the effective theory regulate and Legendre-transform.
+**Position.** The chain stage of *Biquaternion Universe Primordial Model Force-Free*, after the promotion. It produces the object the regulator and the effective theory regulate and Legendre-transform.
 
 ## The Block-Diagonal Kernel
 
@@ -180,4 +180,4 @@ The chain of the case is three Gaussians and one determinant. The connections an
 - [The Generating Functional of the Primordial Model](the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen.html). The construction this article reduces.
 - [The Promotion of the Case With No Force](the-promotion-of-the-case-with-no-force.html). The measures and determinants used here.
 - [The Effective Theory of the Case With No Force](the-effective-theory-of-the-case-with-no-force.html). What is done with the determinant.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

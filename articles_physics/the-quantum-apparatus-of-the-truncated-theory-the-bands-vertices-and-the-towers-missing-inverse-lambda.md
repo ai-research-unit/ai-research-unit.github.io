@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at dimension four, with the eleven rows, seven vertex types and fifteen constants unchanged. **The ceiling is one inequality**, $d_{\mathrm{op}}+d_{\text{coeff}}\le4$, and the ledger is $11=19-1-1-6$.
 
-**Position.** The apparatus article of *Biquaternion Universe Particle Primordial Model Derivative Cut*. The ceiling and the three absences are [the action article's](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html); this article says why the apparatus section is not a second ledger.
+**Position.** The apparatus article of *Biquaternion Universe Primordial Model Derivative Cut*. The ceiling and the three absences are [the action article's](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html); this article says why the apparatus section is not a second ledger.
 
 ## The Cut Removes No Dimension-Four Vertex
 
@@ -70,4 +70,4 @@ The truncated theory's apparatus is the band's apparatus. The cut removes no ver
 - [The Truncated Action Above $M_{\mathrm{VR}}$](the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence.html). The ceiling and the three absences.
 - [The Truncated Field Equations Above $M_{\mathrm{VR}}$](the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add.html). The order of the equations and the Ostrogradsky ghost.
 - [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The rules the cut leaves unchanged.
-- [Biquaternion Universe Particle Primordial Model Derivative Cut](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Derivative Cut](../physics.html). The category.

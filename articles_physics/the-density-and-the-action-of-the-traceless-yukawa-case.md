@@ -15,7 +15,7 @@ $$
 
 **The one change inside the expression.** The gauge sector is the parent's, the scalar potential is the parent's, the auxiliary rows are the parent's. The Yukawa block loses its second row, and the surviving row couples the fermion pair to the projector $\Xi_{0}$ and not to the matrix $\Xi$. That is the whole difference, and it is one term.
 
-**Position.** The third article of *Biquaternion Universe Particle Primordial Model Traceless-Yukawa*. It writes the action once and compares it row by row with the parent's display. It does not re-derive the rows; it places them.
+**Position.** The third article of *Biquaternion Universe Primordial Model Traceless-Yukawa*. It writes the action once and compares it row by row with the parent's display. It does not re-derive the rows; it places them.
 
 ## The Action Written Once
 
@@ -203,4 +203,4 @@ The action of the traceless-Yukawa case is the parent's display with row $11$ de
 ## Further Reading
 
 - [The Fields and Admissible Terms of the Traceless-Yukawa Case](the-fields-and-admissible-terms-of-the-traceless-yukawa-case.html). The roster and the ten rows.
-- [Biquaternion Universe Particle Primordial Model Traceless-Yukawa](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Traceless-Yukawa](../physics.html). The category.

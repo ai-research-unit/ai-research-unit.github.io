@@ -24,7 +24,7 @@ nothing, and a limit taken in a constant is a restatement rather than a limit.
 free connection gas. The value is a value: not a limit along a trajectory, not a deletion of a row, and no measurement
 is held fixed, because above $M_{\mathrm{VR}}$ no mass is built from a coupling.
 
-**Position.** The approximations shelf of *Biquaternion Universe Particle Primordial Model Force-Free*, in the
+**Position.** The approximations shelf of *Biquaternion Universe Primordial Model Force-Free*, in the
 Applications slot. Its companion among the five is [The Corner That Was Made of the
 Coupling](the-corner-that-was-made-of-the-coupling.html): that article takes the length the value deletes, this one
 takes the variables the value adds, and together they are the corner.
@@ -294,4 +294,4 @@ that loses nothing. That is what "fourteen variables and no physics" means in on
 - [The Fluid Equations of the Case With No Force: Fifteen Passive Vorticities, One Decoupled Frame, and Fifteen Ordinary Continuities](the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html). The continuities that make the potentials well defined.
 - [The Chemical Potential Is the Phase's Frequency](the-chemical-potential-is-the-phases-frequency.html). The fugacity as a holonomy, and why a potential needs a density.
 - [The Particular Cases of the Case With No Force: The Coupling Branch and Its Four Leaves](the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves.html). Why $g_{4}=0$ is a value and not a limit.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

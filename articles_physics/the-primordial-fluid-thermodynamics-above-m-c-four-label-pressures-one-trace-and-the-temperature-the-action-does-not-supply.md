@@ -21,7 +21,7 @@ The received letters, recorded once. The literature writes the four mode amplitu
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, four label densities, fifteen massless connections, eight massless Weyl fields, sixty-two real components. No coupling is set to zero and no limit is taken, which is why this rung is the block's own.
 
-**Position.** The band's thermal instance, following its fluid slot. The rung and its three tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* under *Biquaternion Universe Particle Generic Model*, and are used here rather than restated.
+**Position.** The band's thermal instance, following its fluid slot. The rung and its three tests are stated once, in *From the Fluid Equations to the Thermodynamic Equations* under *Biquaternion Universe Generic Model*, and are used here rather than restated.
 
 ## The Closure, Written Once
 

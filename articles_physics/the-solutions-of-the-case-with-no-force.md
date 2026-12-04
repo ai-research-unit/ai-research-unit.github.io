@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$. The equations themselves are [the field-equation article](the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html)'s, and this article does not re-derive them: it places each solution under the carrier that owns it, states the counting that the placement makes visible, and adds the one reading the equations do not state — that the case's solution space has a single background and no nonlinear structure beyond one homogeneous direction.
 
-**Position.** The solutions slot of *Biquaternion Universe Particle Primordial Model Force-Free*. It is a shelf and not a stage: a solution is not a case, and a case is not a solution. The case is the value $g_{4}=0$ and stands in the origin article; the solutions here are what that value's equations do on a stated background.
+**Position.** The solutions slot of *Biquaternion Universe Primordial Model Force-Free*. It is a shelf and not a stage: a solution is not a case, and a case is not a solution. The case is the value $g_{4}=0$ and stands in the origin article; the solutions here are what that value's equations do on a stated background.
 
 ## One Background
 
@@ -154,4 +154,4 @@ The case's solutions are three dispersions and one exact nonlinear reduction. Th
 - [The Field Equations of the Case With No Force](the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html). The derivations this article places.
 - [The Particular Case With No Force](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html). The action, the two-point structures and the no-Proca argument.
 - [The Two Masses Above $M_{\mathrm{VR}}$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). The $15+1$ split and the factor four.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

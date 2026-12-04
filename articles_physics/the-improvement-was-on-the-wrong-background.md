@@ -24,7 +24,7 @@ third times the gauge piece on the vacuum, so the corner's error grows on the br
 $h/2\pi\to0$ with the density held. The two backgrounds are the identity slice $\tfrac{\rho}{2}\mathbb 1$ and the
 vacuum $vD$, and they are not interchangeable.
 
-**Position.** The approximations shelf of *Biquaternion Universe Particle Primordial Model Force-Free*, in the
+**Position.** The approximations shelf of *Biquaternion Universe Primordial Model Force-Free*, in the
 Effective Theory slot. It exists because that slot's two numbers — $0.0570\lambda_{1}^{2}$ and the vacuum's
 $\mathcal C$ — were printed there side by side, and no article there asked what the pair does to the corner's error
 bar.
@@ -314,4 +314,4 @@ where the deletion was. The article's numbers are this instance of that shape.
 - [The Regulator and the Subtraction of the Case With No Force](the-regulator-and-the-subtraction-of-the-case-with-no-force.html). The boxed absence of the gauge divergence and the empty gauge counterterm.
 - [The One-Loop Coefficient of the Case With No Force](the-one-loop-coefficient-of-the-case-with-no-force.html). The coefficient that multiplies zero, and the running that survives.
 - [The Particular Cases of the Case With No Force: The Coupling Branch and Its Four Leaves](the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves.html). Why the value is a case and not a limit.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

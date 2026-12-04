@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_4=0$, with fifteen abelian connections, eight Weyl fields, the Hermitian scalar matrix $\Xi$ and the fixing and ghosts that the census keeps outside the eleven rows. **Nothing below $M_{\mathrm{VR}}$ is used**, and the names Maxwell, Dirac and Proca are refused for the same reason they are refused in the field-equation article: the particles those names denote do not exist above the restructuring.
 
-**Position.** The apparatus article of *Biquaternion Universe Particle Primordial Model Force-Free*. The general rules are [the band's](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html); this article records only what the substitution changes.
+**Position.** The apparatus article of *Biquaternion Universe Primordial Model Force-Free*. The general rules are [the band's](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html); this article records only what the substitution changes.
 
 ## The Vertex List After the Substitution
 
@@ -131,4 +131,4 @@ The force-free case has an apparatus, and it is small. Two vertex types survive 
 - [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The general rules this article specialises.
 - [The Particular Case With No Force](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html). The action and the vertex census.
 - [The Field Equations of the Case With No Force](the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html). The equations the propagators invert.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

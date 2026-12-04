@@ -321,7 +321,7 @@ What survives is a rotating-frame quantity: the vector constructed from the coni
 
 3. **The relation to the general-relativistic precession.** The flat-spacetime precession computed here is one sixth of the general-relativistic one, and the two are not separately observable in the Solar System. Whether the framework's biquaternionic structure, which is flat by construction, can accommodate the curvature contribution, or must remain a special-relativistic reformulation, is the central open question of the framework's gravitational sector.
 
-4. **The quantum deformation.** The relativistic hydrogen spectrum is obtained by quantizing the same classical orbit, and the exactness of the precessing conic is why the relativistic Kepler problem is solvable. The relation of the frequency $\omega$ to the Sommerfeld fine structure, and its place in the biquaternion spectral theory, is a question for the quantum sections of *Biquaternion Universe Particle Primordial Model*.
+4. **The quantum deformation.** The relativistic hydrogen spectrum is obtained by quantizing the same classical orbit, and the exactness of the precessing conic is why the relativistic Kepler problem is solvable. The relation of the frequency $\omega$ to the Sommerfeld fine structure, and its place in the biquaternion spectral theory, is a question for the quantum sections of *Biquaternion Universe Primordial Model*.
 
 5. **Radiation and the self-force.** A particle on the precessing conic radiates if it is charged, and the radiation reaction changes the orbit. The framework treats the field as prescribed here; the back-reaction belongs to the field-theoretic articles of the framework.
 

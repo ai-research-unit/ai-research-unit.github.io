@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, with one object below the restructuring cited for contrast. Nothing here is a case of this display, which is exactly why it sits on this shelf and not in the twenty sections.
 
-**Position.** The final shelf of *Biquaternion Universe Particle Primordial Model Force-Free*. It closes the category by saying what is near it and outside it, so that a reader does not mistake a neighbour for a member.
+**Position.** The final shelf of *Biquaternion Universe Primordial Model Force-Free*. It closes the category by saying what is near it and outside it, so that a reader does not mistake a neighbour for a member.
 
 ## The Massive Vector
 
@@ -192,4 +192,4 @@ Three refusals and one contrast close the category. The massive vector is refuse
 - [The De-Gauging of the Standard Model Display](origin-of-the-model-the-de-gauging.html). The below-VR contrast.
 - [The Fluid Equations of the Case With No Force](the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html). The fifteen linking numbers.
 - [The Particular Cases of the Case With No Force](the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves.html). The branch these refusals sit beside.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

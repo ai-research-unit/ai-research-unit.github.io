@@ -9,7 +9,7 @@
 
 ### 1. Status, and what the numbers mean
 
-The category this article audits is dissolved (status, 2026-11-27): seventeen of its articles are now a section of *Biquaternion Universe Particle Generic Model*, five that define thermality open that section, four are in *Horizons and Their Thermodynamics*, and one is with the state space. The audit keeps the former category's numbering, which counts twenty-two rows because it was written before the last five articles were added — the counts are the record's, not the section's, and no argument here depends on either the dissolution or the five. The section's own count is twenty, and the difference is not a discrepancy to be repaired but a date.
+The category this article audits is dissolved (status, 2026-11-27): seventeen of its articles are now a section of *Biquaternion Universe Generic Model*, five that define thermality open that section, four are in *Horizons and Their Thermodynamics*, and one is with the state space. The audit keeps the former category's numbering, which counts twenty-two rows because it was written before the last five articles were added — the counts are the record's, not the section's, and no argument here depends on either the dissolution or the five. The section's own count is twenty, and the difference is not a discrepancy to be repaired but a date.
 
 $$
 \text{category}=\underbrace{\text{framework content}}_{17\ \text{articles}}\ \cup\ \underbrace{\text{transcription}}_{6,\ 13,\ 14,\ 21},

@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, at tree level for the process list. The vertices, the propagators and the trees are [the apparatus article](the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity.html)'s; this article owns the classification and the inventory, and it quotes rather than derives.
 
-**Position.** The applications shelf of *Biquaternion Universe Particle Primordial Model Force-Free*. It is the section where the category's one claim pays: *force-free* is a statement about the connection sector, and a page that reported "no applications" would contradict the apparatus article of the same category.
+**Position.** The applications shelf of *Biquaternion Universe Primordial Model Force-Free*. It is the section where the category's one claim pays: *force-free* is a statement about the connection sector, and a page that reported "no applications" would contradict the apparatus article of the same category.
 
 ## The Classification Rule
 
@@ -131,4 +131,4 @@ The case's applications are one rule and one list. A process vanishes identicall
 
 - [The Feynman Rules at $g_{4}=0$](the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity.html). The vertices, propagators and trees this article quotes.
 - [The Field Equations of the Case With No Force](the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems.html). The propagators the trees are built on.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

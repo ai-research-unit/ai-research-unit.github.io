@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, in the Faddeev–Popov gauge with the parameter $\zeta$. The measure's construction is [the Yang–Mills path integral article](the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form.html)'s; this article states the case's instance and the one place where the instance differs from the parent.
 
-**Position.** The promotion stage of *Biquaternion Universe Particle Primordial Model Force-Free*, between the trajectory shelf and the chain. It is a stage: it produces the objects the chain's functional is built from.
+**Position.** The promotion stage of *Biquaternion Universe Primordial Model Force-Free*, between the trajectory shelf and the chain. It is a stage: it produces the objects the chain's functional is built from.
 
 ## Canonical Quantisation, Carrier by Carrier
 
@@ -168,4 +168,4 @@ The promotion of the case is four free canonical structures, a Faddeev–Popov m
 - [The Yang–Mills Path Integral and the Faddeev–Popov Procedure](the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form.html). The measure this article instantiates.
 - [The Feynman Rules at $g_{4}=0$](the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity.html). The propagators and vertices the promotion produces.
 - [The Chain of the Case With No Force](the-chain-of-the-case-with-no-force.html). The functional built from these objects.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

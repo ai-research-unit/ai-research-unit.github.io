@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, one loop, in the parent's scheme. The parent's computation is [the primordial-coupling article](the-primordial-coupling.html)'s and is not repeated; this article states what its result is multiplied by and separates the running that survives from the running that does not.
 
-**Position.** The coefficient stage of *Biquaternion Universe Particle Primordial Model Force-Free*, after the regulator. It exists because the architecture has a coefficient section, and its honest fill is a zero and a reclassification.
+**Position.** The coefficient stage of *Biquaternion Universe Primordial Model Force-Free*, after the regulator. It exists because the architecture has a coefficient section, and its honest fill is a zero and a reclassification.
 
 ## The Parent's Number, Faithfully
 
@@ -170,4 +170,4 @@ The case's one-loop coefficient is $34/3$ and multiplies a cube of zero. The coe
 - [The Primordial Coupling](the-primordial-coupling.html). The coefficient and the running this article reclassifies.
 - [The One-Loop Effective Potential of the Scalar Matrix](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html). The surviving coefficients.
 - [What the Coefficient Is for in the Case With No Force](what-the-coefficient-is-for-in-the-case-with-no-force.html). What the zero is used for.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

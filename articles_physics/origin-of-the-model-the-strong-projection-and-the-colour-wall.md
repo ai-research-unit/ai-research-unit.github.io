@@ -9,7 +9,7 @@
 non-abelian group, the octet and the triplet the algebra does not contain, six flavours, and one angle. It is the
 dimension-four display after three moves — the projection onto the unbroken $\mathrm{SU}(3)$ factor, the decoupling of
 the electroweak carriers and the leptons, and the transcription into $\mathbb{B}$ — and it is a particular case of
-*Biquaternion Universe Particle Standard Model* in exactly the sense in which the electromagnetic category is one.
+*Biquaternion Universe Standard Model* in exactly the sense in which the electromagnetic category is one.
 
 **The answer.**
 

@@ -27,7 +27,7 @@ to the scalar sector alone.
 held. The value is a value: not a limit taken along a trajectory, not a deletion of a row, and no measurement is held
 fixed, because above $M_{\mathrm{VR}}$ no mass is built from a coupling and there is no $gv$ to keep.
 
-**Position.** The approximations shelf of *Biquaternion Universe Particle Primordial Model Force-Free*, in the
+**Position.** The approximations shelf of *Biquaternion Universe Primordial Model Force-Free*, in the
 Effective Theory slot. Its companion among the five is [The Improvement Was on the Wrong
 Background](the-improvement-was-on-the-wrong-background.html), which prices the replacement on two backgrounds and
 finds the gain reverses. That article answers *how big* the replacement is; this one answers *why it is not a
@@ -325,4 +325,4 @@ order, the running equation's solution through zero is unique, and the parent's 
 - [The Regulator and the Subtraction of the Case With No Force](the-regulator-and-the-subtraction-of-the-case-with-no-force.html). The boxed absence: field-independent determinants and an empty gauge counterterm.
 - [The One-Loop Coefficient of the Case With No Force](the-one-loop-coefficient-of-the-case-with-no-force.html). The running that survives, and the coefficient that multiplies zero.
 - [The Particular Cases of the Case With No Force: The Coupling Branch and Its Four Leaves](the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves.html). Why $g_{4}=0$ is a value and not a limit.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

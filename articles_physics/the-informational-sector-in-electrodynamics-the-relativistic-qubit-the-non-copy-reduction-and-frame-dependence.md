@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**What this article is.** This category's instance of *The Informational Sector*. The construction is stated once, in *Biquaternion Universe Particle Generic Model*, §*The Informational Sector*: the tensor product, the partial trace, the three obstructions, the count from three parameters to fifteen. None of it is repeated. What this category adds is the only instance in the series whose two sides are **different carriers**, and everything below follows from that.
+**What this article is.** This category's instance of *The Informational Sector*. The construction is stated once, in *Biquaternion Universe Generic Model*, §*The Informational Sector*: the tensor product, the partial trace, the three obstructions, the count from three parameters to fifteen. None of it is repeated. What this category adds is the only instance in the series whose two sides are **different carriers**, and everything below follows from that.
 
 **The three claims.**
 

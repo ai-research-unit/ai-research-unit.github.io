@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**What this article is.** This category's instance of *The Informational Sector*. The construction — the tensor product, the partial trace, the three obstructions, the entropy chain — is stated once, in *Biquaternion Universe Particle Generic Model*, §*The Informational Sector*, and is not restated here. What this category adds is the one place in the series where the split between material and informational is **not a choice of factorisation**, and the consequence is that reduction here is not a partial trace at all.
+**What this article is.** This category's instance of *The Informational Sector*. The construction — the tensor product, the partial trace, the three obstructions, the entropy chain — is stated once, in *Biquaternion Universe Generic Model*, §*The Informational Sector*, and is not restated here. What this category adds is the one place in the series where the split between material and informational is **not a choice of factorisation**, and the consequence is that reduction here is not a partial trace at all.
 
 **The two claims.**
 

@@ -28,7 +28,7 @@ sectors and the removability of $\theta_{4}$ — so the sectors exist and there 
 approached: the case is a value and not a limit, it deletes no row, and no measurement is held fixed, because above
 $M_{\mathrm{VR}}$ no mass is built from a coupling and there is no $gv$ to keep.
 
-**Position.** The approximations shelf of *Biquaternion Universe Particle Primordial Model Force-Free*. Corner five
+**Position.** The approximations shelf of *Biquaternion Universe Primordial Model Force-Free*. Corner five
 has no slot of its own here, which is why it had no article; its companion among the five is [The Gauge Loop Is
 Absent, Not Small](the-gauge-loop-is-absent-not-small.html), which takes the parent's first instrument on the
 coupling, the loop remainder, and finds it undefined. This one takes the second, the bound, and finds it zero.
@@ -286,4 +286,4 @@ at one end, deletion at the other.
 - [The Dilute Instanton Gas Above $M_{\mathrm{VR}}$: No Condensate, a Quantised Helicity, and a Trace That Stays Zero](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html). Why the weight never became a gas.
 - [The Theta Parameter and Strong CP in Biquaternionic Form](the-theta-parameter-and-strong-cp-in-biquaternionic-form.html). The removability of $\theta_{4}$, which the value leaves untouched.
 - [The Corner That Was Made of the Coupling: No Debye Length and Fourteen Charges Nothing Carries](the-corner-that-was-made-of-the-coupling.html). The other corner built from the coupling, and the length that diverges where this weight vanishes.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

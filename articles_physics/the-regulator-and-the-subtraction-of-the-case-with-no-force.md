@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, in the parent's regulator and scheme. The parent's subtraction is [the effective-action article](the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html)'s; this article says which of its inputs a zero coupling removes and states the two that survive.
 
-**Position.** The regulator stage of *Biquaternion Universe Particle Primordial Model Force-Free*, between the chain and the coefficient. It is a stage because it fixes what the next two articles are allowed to compute.
+**Position.** The regulator stage of *Biquaternion Universe Primordial Model Force-Free*, between the chain and the coefficient. It is a stage because it fixes what the next two articles are allowed to compute.
 
 ## The Absence: No Gauge Divergence
 
@@ -149,4 +149,4 @@ The case has one absence and two objects. The absence: no gauge divergence, beca
 - [The Effective Action of the Primordial Model](the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html). The subtraction this article specialises.
 - [The Chain of the Case With No Force](the-chain-of-the-case-with-no-force.html). Where the two objects come from.
 - [The One-Loop Coefficient of the Case With No Force](the-one-loop-coefficient-of-the-case-with-no-force.html). What $b_{0}$ is multiplied by.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

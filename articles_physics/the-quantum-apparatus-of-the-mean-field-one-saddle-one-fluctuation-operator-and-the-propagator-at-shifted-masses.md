@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at large $N$, with the scalar sector filling the trace and no connection or Weyl field carrying a mass term. **The expansion parameter is $1/N=25\%$**, and the corner warns about which terms are leading; it does not bound a number.
 
-**Position.** The apparatus article of *Biquaternion Universe Particle Primordial Model Mean Field*. The saddle and the operator are [the gap equation's](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html); this article records the propagator substitution that the section would otherwise leave implicit.
+**Position.** The apparatus article of *Biquaternion Universe Primordial Model Mean Field*. The saddle and the operator are [the gap equation's](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html); this article records the propagator substitution that the section would otherwise leave implicit.
 
 ## The Saddle
 
@@ -97,4 +97,4 @@ The mean-field apparatus is one saddle, one fluctuation operator and a propagato
 - [The Mean-Field Gap Equation Above $M_{\mathrm{VR}}$](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html). The saddle and the operator.
 - [The Mean-Field Action Above $M_{\mathrm{VR}}$](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html). The two-invariant potential.
 - [The Feynman Rules of the Primordial Model](the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html). The tree rules the substitution starts from.
-- [Biquaternion Universe Particle Primordial Model Mean Field](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Mean Field](../physics.html). The category.

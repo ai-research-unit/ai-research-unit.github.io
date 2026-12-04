@@ -74,7 +74,7 @@ What a case may not do is stated once and applies throughout. A case cannot crea
 
 ## The One Case That Empties the Force
 
-$g_{4}=0$ is the case with no force, and it is worked in full one category below, under *Biquaternion Universe Particle Primordial Model Force-Free*, in [the article on it](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html). Three of its results belong here, because they are what the placement of $g_{4}$ buys.
+$g_{4}=0$ is the case with no force, and it is worked in full one category below, under *Biquaternion Universe Primordial Model Force-Free*, in [the article on it](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html). Three of its results belong here, because they are what the placement of $g_{4}$ buys.
 
 First, the row list cannot shrink. $g_{4}$ multiplies pieces inside three rows, so its value empties those pieces and leaves the rows. **Eleven rows before, eleven after**, and no rearrangement of the display changes that.
 

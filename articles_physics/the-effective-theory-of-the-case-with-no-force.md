@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, 1PI, in the derivative expansion. The parent's construction is [the scalar-matrix potential article](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html)'s; this article states the case's instance and the one deletion.
 
-**Position.** The effective-theory stage of *Biquaternion Universe Particle Primordial Model Force-Free*, after the coefficient. It closes the quantum half of the category, and the two articles that follow it are the identity shelf and the fluid.
+**Position.** The effective-theory stage of *Biquaternion Universe Primordial Model Force-Free*, after the coefficient. It closes the quantum half of the category, and the two articles that follow it are the identity shelf and the fluid.
 
 ## The 1PI Set and Its Normalisation
 
@@ -173,4 +173,4 @@ The effective theory of the case is the classical scalar action plus a two-term 
 - [The One-Loop Effective Potential of the Scalar Matrix](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html). The potential this article places.
 - [The Effective Action of the Primordial Model](the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion.html). The 1PI set and the derivative expansion.
 - [The Chain of the Case With No Force](the-chain-of-the-case-with-no-force.html). The determinant that becomes the fermion term.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

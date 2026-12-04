@@ -125,4 +125,4 @@ The electroweak apparatus is five propagator types, four ghost pairs and one par
 - [Fixing the Representative in the Electroweak Theory](fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem.html). The derivation of the fixing, the ghosts and the propagators.
 - [Electroweak Symmetry Breaking](electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses.html). The masses and the $12=12$ count.
 - [The Yang--Mills Path Integral and the Faddeev--Popov Procedure](the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form.html). The general ghost construction.
-- [Biquaternion Universe Particle Standard Model](../physics.html). The category.
+- [Biquaternion Universe Standard Model](../physics.html). The category.

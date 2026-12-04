@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$. The article states the content and the admissible list in one place so that no later article of the category has to reopen either, and it defers every derivation to the parent's content and census articles.
 
-**Position.** The second section of *Biquaternion Universe Particle Primordial Model Force-Free*. It is a placement: the collection below is [the parent's content article](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html)'s roster and [the census article](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html)'s ladder, read at a value that does not reach either.
+**Position.** The second section of *Biquaternion Universe Primordial Model Force-Free*. It is a placement: the collection below is [the parent's content article](the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar.html)'s roster and [the census article](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html)'s ladder, read at a value that does not reach either.
 
 ## The Roster
 
@@ -177,4 +177,4 @@ The force-free case has the parent's content: fifteen connections, eight Weyl fi
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The ladder and the six warrants.
 - [The Boundary of the List Above $M_{\mathrm{VR}}$](the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four.html). The bare mass, the cubics and the angle.
 - [The Two Masses Above $M_{\mathrm{VR}}$](the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). The $15+1$ split and the two mass parameters.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

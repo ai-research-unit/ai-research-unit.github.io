@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$ only: the group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, and no gauge direction carries a mass. Nothing below the restructuring is used, and the names Maxwell, Proca, Dirac and Klein–Gordon are refused for the reason given in §*What the Category Is Not*.
 
-**Position.** The first article of *Biquaternion Universe Particle Primordial Model Force-Free*. It cites the parent's premise ([The Primordial Model at Universe Creation](the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html)) and the parent's expression ([The Complete Lagrangian Density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html)), and it adds one thing: the reading of that expression at one value, with the counts that follow and the argument that they are counts of a value rather than of a limit.
+**Position.** The first article of *Biquaternion Universe Primordial Model Force-Free*. It cites the parent's premise ([The Primordial Model at Universe Creation](the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry.html)) and the parent's expression ([The Complete Lagrangian Density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html)), and it adds one thing: the reading of that expression at one value, with the counts that follow and the argument that they are counts of a value rather than of a limit.
 
 ## The Display and the One Constant It Fixes
 
@@ -167,4 +167,4 @@ The force-free case is the primordial display read at $g_{4}=0$. The coupling is
 - [The Complete Lagrangian Density of the Primordial Model Above $M_{\mathrm{VR}}$](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The expression this article reads at a value.
 - [The Particular Case With No Force](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html). The action written out, and the no-Proca argument in full.
 - [The Census Above $M_{\mathrm{VR}}$](the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written.html). The ladder the eleven rows come from.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

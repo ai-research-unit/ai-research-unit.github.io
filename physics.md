@@ -2549,9 +2549,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      taken and masses appear; nothing here takes a vacuum, so nothing here has a mass built from a coupling, and
      Maxwell, Proca, Dirac and Klein–Gordon denote objects that do not exist above VR. The row-deleting **free
      branch** of the case tree is a different category's work: this case keeps eleven rows, keeps the quartic and
-     the Yukawa, and is force-free without being interaction-free. **The count is twenty sections and thirty-six
-     articles**, twenty of them the case's own — the five it opened with and the fifteen slot articles of the plan,
-     each with a simplified twin — and sixteen cited from the parent and the neighbouring categories. The sections
+     the Yukawa, and is force-free without being interaction-free. **The count is twenty sections and forty articles**, nineteen of them the case's own — each with a simplified twin — sixteen cited from the parent and the neighbouring categories, and five for the limits, each with a twin too. The sections
      are the generic architecture's, from *Origin* to *Neighbouring Objects*, and every section names its articles at
      its head.
      Sections 1–4 are the classical half, 5 and 6
@@ -3099,25 +3097,38 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
-<!-- the two articles of the force-free case's nine limits. The case is g4=0, a value and not a limit, and
+<!-- the five articles of the force-free case's nine limits. The case is g4=0, a value and not a limit, and
      six of the nine corners pass through it untouched because their small parameters live in rows the value
-     never visits. Two move. The classical corner: the gauge remainder is absent rather than small, and what
-     replaces it is smaller by thirty-one on the identity background and larger by 3.3 on the vacuum, where the
-     model actually sits — so the improvement the archived note reports is a property of a background the model
-     does not have. The high-temperature corner: its one length was 1/(g4 T), it diverges at the value, and the
-     fourteen chemical potentials that appear carry nothing. The ninth, the strong-coupling corner, is empty at
-     both values for opposite reasons. The audit, the rule that decides which corner a value can reach, and the
-     fugacity limit checked and refused are in
+     never visits. Three move. The classical corner: the gauge remainder is absent rather than small — a
+     determinant that does not depend on the field has no remainder to be a fraction of — and what replaces it is
+     smaller by thirty-one on the identity background and larger by 3.3 on the vacuum, where the model actually
+     sits, so the improvement the archived note reports is a property of a background the model does not have. The
+     high-temperature corner: its one length was 1/(g4 T), it diverges at the value, and the fifteen currents the
+     value adds carry fourteen chemical potentials that no state populates. The strong-coupling corner is empty at
+     both ends of its ratio for opposite reasons, and its weight is zero rather than small. The audit, the rule
+     that decides which corner a value can reach, and the fugacity limit checked and refused are in
      articles_internal/approximations-of-the-primordial-force-free-case.md. -->
 
 #### The classical limit: h/2π→0
 
 <a href="articles_physics/the-improvement-was-on-the-wrong-background.html">The Improvement Was on the Wrong Background: A Thirty-Fold Gain That Reverses on the Vacuum</a>
 
+<a href="articles_physics/the-gauge-loop-is-absent-not-small.html">The Gauge Loop Is Absent, Not Small</a>
+<!-- at $g_{4}=0$ the gauge determinant is field-independent, so $\alpha_{4}/\pi$ is undefined as a remainder rather than small, and the surviving coefficient $0.0570\lambda_{1}^{2}$ is the scalar's alone. -->
+
+
 #### The high-temperature limit: muXi/T goes to 0
 
 <a href="articles_physics/the-corner-that-was-made-of-the-coupling.html">The Corner That Was Made of the Coupling: No Debye Length and Fourteen Charges Nothing Carries</a>
 
+<a href="articles_physics/the-fugacity-that-varies-nothing.html">The Fugacity That Varies Nothing</a>
+<!-- the value adds fifteen currents and fourteen independent chemical potentials, and no state carries a charge: $z\to0$ is available in form and empty in content. -->
+
+
+#### The strong-coupling limit: 1/α₄→0
+
+<a href="articles_physics/the-bound-that-becomes-zero.html">The Bound That Becomes Zero</a>
+<!-- $e^{-8\pi^{2}/g_{4}^{2}}=0$ at the value: a bound of zero, not a small bound, and the corner empty at both ends of its ratio for opposite reasons. -->
 
 ## Biquaternion Universe Primordial Model Traceless-Yukawa
 
@@ -3145,8 +3156,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      differ by a quarter of the trace, $y\bar\xi\Xi_{0}\xi=y\bar\xi\Xi\xi-\tfrac{y}{4}(\operatorname{tr}\Xi)
      \bar\xi\xi$, and coincide only at $\tau=0$ (and in magnitude at $\tau=-3$). They cannot both be right; a
      measurement of $m_{\ell}/m_{q}$ decides, and the corpus's $m_{e}/m_{d}=0.109$ excludes the printed ratio
-     of $3$ by a factor $27$. The category states both and patches neither. **The count is twenty
-     sections and twenty articles**, every one of them the case's own — each with a simplified twin. The
+     of $3$ by a factor $27$. The category states both and patches neither. **The count is twenty sections and twenty-six articles**, every one of them the case's own — twenty in the main sequence and six for the limits, each with a simplified twin. The
      parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
 
 ### Origin of the Model
@@ -3361,22 +3371,49 @@ display with no remainder and no error bar. -->
 
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
-<!-- the two articles of the traceless-Yukawa case's nine limits. The case deletes a row (y-prime = 0), not a
+<!-- the six articles of the traceless-Yukawa case's nine limits. The case deletes a row (y-prime = 0), not a
      value inside one: ten rows, seven types, eight constants, four blocks. The deleted row enters the fermion
      mass matrix only as 4 y-prime t times the identity, so it vanishes at tr Xi = 0 and the case prints its
      parent's numbers unchanged. The audit splits the nine by mechanism: six limits hold no Yukawa or hold only
-     Xi_0 and cannot see the row at any value of the trace coordinate; two move by the common shift; and the
-     high-temperature limit moves by an absence, the pressure losing the trace structure's contribution whole.
-     Both notes, the books, and the refusals are in
+     Xi_0 and cannot see the row at any value of the trace coordinate, and one of those six is the strongest
+     corner of the set rather than the weakest; two move by the common shift, and corner 6 followed through it
+     turns the expansion radius from a function of the trace coordinate into a fixed number. The high-temperature
+     limit moves by an absence, the pressure losing the trace structure's contribution whole. The notes, the
+     books, and the refusals are in
      articles_internal/approximations-of-the-primordial-traceless-yukawa-case.md. -->
 
 #### The limits that cannot see the deleted row: the case prints its parent's numbers
 
 <a href="articles_physics/the-deleted-row-is-invisible-where-the-numbers-are-taken.html">The Deleted Row Is Invisible Where the Numbers Are Taken</a>
 
+
 #### The limits that leave the origin: where the deletion is a term, not a correction
 
 <a href="articles_physics/not-a-correction-a-term.html">Not a Correction, a Term: The Trace Direction and the Bath</a>
+
+
+#### Corner 6: the radius that moves with the trace
+
+<a href="articles_physics/the-radius-that-moves-with-the-trace.html">The Radius That Moves With the Trace</a>
+<!-- corner 6's heavy mass is $-3yv$ in the case against $y(t-3v)+4y't$ in the parent, so the expansion radius stops moving with the trace coordinate and the corner is reachable only off the origin. -->
+
+
+#### Corner 7: the potential the row never entered
+
+<a href="articles_physics/the-potential-the-row-never-entered.html">The Potential the Row Never Entered</a>
+<!-- corner 7 freezes the trace direction and finds a potential built from a kept quartic and from $y\Xi_{0}$; neither term contains $y'$, so the deletion cannot enter the corner's answer. -->
+
+
+#### Corner 7: the spectrum that does not translate
+
+<a href="articles_physics/the-spectrum-that-does-not-translate.html">The Spectrum That Does Not Translate</a>
+<!-- the splitting $4yv$ is unchanged because every change the deletion makes is a common shift; what it removes is the common part, so the four masses stop translating together as $t$ varies. -->
+
+
+#### The six corners the deletion cannot reach
+
+<a href="articles_physics/independent-at-every-order.html">Independent at Every Order</a>
+<!-- corner 9 is the strongest of the six unchanged corners: the fermion functional depends on $\Xi_{0}$ and the gauge field only, so its derivative in the trace coordinate vanishes at every loop order and not by truncation. -->
 
 ## Biquaternion Universe Primordial Model Massless-Traceless
 
@@ -3398,8 +3435,7 @@ display with no remainder and no error bar. -->
      taken and the fifteen's loop-induced masses appear as a spectrum. **The one number.** At the identity
      background the scalar sector's coefficient is $0.0570\,\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$, three
      times a doublet's; at the condensate's orbit it is $\operatorname{tr}H^{2}/64\pi^{2}$ and smaller, and the
-     article that states it also states what it is not. **The count is twenty articles**, every one of them the
-     case's own, each with a simplified twin. The parent's articles are cited inside the articles and not in
+     article that states it also states what it is not. **The count is thirty-two articles**, every one of them the case's own — twenty in the main sequence and twelve for the limits, each with a simplified twin. The parent's articles are cited inside the articles and not in
      this menu, which lists this category only. -->
 
 ### Origin of the Model
@@ -3590,7 +3626,7 @@ display with no remainder and no error bar. -->
 ### Approximations
 <!-- archived: the approximation articles of this section are moved to
      articles_internal/archives/Approximations/ and stand outside the menu. -->
-<!-- the ten articles of the massless-traceless case's nine limits. The case is muXi = 0: the scalar mass row is
+<!-- the twelve articles of the massless-traceless case's nine limits. The case is muXi = 0: the scalar mass row is
      deleted and the spectrum becomes fifteen at 0 and one at 4 mus. The count is taken per approximation and not
      to a target: three claims live in the classical corner, none in the mean-field corner, one in each of the
      others, plus the phase's 46-of-62 count becoming 61 of 62. The audit and the per-corner count are in
@@ -3610,7 +3646,7 @@ subject while leaving its formulas untouched. -->
 is a one-loop object and carries the two-loop remainder, a few per cent. The point-not-limit rule excuses the
 deletion and says nothing about the condensate. -->
 
-#### The classical limit: h/2π→0
+#### The classical limit: the remainder becomes the effect
 
 <a href="articles_physics/a-remainder-becomes-a-cause.html">A Remainder Becomes a Cause: α₄/π at h/2π→0</a>
 <!-- **In four categories alpha4/pi = 1.85% is the remainder on a classical result.** Here the classical result holds
@@ -3664,6 +3700,17 @@ the case computes. -->
 <!-- **The phase's count is forty-six of sixty-two massless.** At muXi = 0 only the trace at 4 mus is massive, so
 sixty-one of sixty-two are massless and the non-relativistic corner loses its last subject along with the fifteen. -->
 
+#### The six that carry a mass
+
+<a href="articles_physics/six-corners-carry-a-mass-and-no-two-die-alike.html">Six Corners Carry a Mass and No Two of Them Die Alike</a>
+<!-- six corners contain a mass and fail in five ways, and the way is fixed by the syntactic position in which $\mu_{\Xi}$ sits: an endpoint, a comparison, a difference, a parameter, and the mass it is divided by. -->
+
+
+#### The three that never mention a mass
+
+<a href="articles_physics/three-corners-never-mention-a-mass.html">Three Corners Never Mention a Mass</a>
+<!-- a deleted constant reaches a corner only if it occurs in the corner's parameter or in the object the corner evaluates: corners 3, 4 and 5 hold no mass and are immune by occurrence, and corner 1 is the one split. -->
+
 ## Biquaternion Universe Primordial Model Massless-Scalar
 
 <!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
@@ -3678,8 +3725,7 @@ sixty-one of sixty-two are massless and the non-relativistic corner loses its la
      one-loop potential must generate $v$, choose $\hat U$ and produce the masses, with $D$, the even split, the
      identity and the mixed directions as candidates. **The one number** is not a mass: the identity-background
      coefficient is $0.0570\,\lambda_{1}^{2}$ and the case's own computation is the all-massless one, which is
-     section 14's. **The count is twenty articles in the main sequence and eleven for the limits**, every one the case's own; the
-     twenty carry a simplified twin today and the ten are the plan of the approximations block below. The
+     section 14's. **The count is twenty articles in the main sequence and ten for the limits**, every one the case's own; all thirty carry a simplified twin. The
      parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
 
 ### Origin of the Model
@@ -3787,14 +3833,13 @@ display with no remainder and no error bar. -->
 
 ### Approximations
 
-<!-- **The nine articles of the nine limits, and none of them written yet.** The case is $\mu_{\Xi}=\mu_{s}=0$:
+<!-- **The nine articles of the nine limits.** The case is $\mu_{\Xi}=\mu_{s}=0$:
      both scalar rows are deleted, every coefficient is dimensionless, and the dilatation is exact classically and
      anomalous at one loop. The count is taken per approximation and not to a target, so it is uneven: three claims
      live in the classical corner, none in the mean-field corner, none in the decoupling corner because the
      applications article already prints its verdict, one in each of the remaining five, and one in the phase's
-     count of massless components, which the deletion takes from forty-six to sixty-two. **The slugs below are
-     fixed and no article exists yet**: this block lists the plan, as the parent's approximation block does. The
-     audit, the per-corner count, the three corners whose parameter stops being a number and the two that are
+     count of massless components, which the deletion takes from forty-six to sixty-two. **The slugs below are fixed.**
+     The audit, the per-corner count, the three corners whose parameter stops being a number and the two that are
      untouched are in articles_internal/approximations-of-the-primordial-massless-scalar-case.md. -->
 
 #### The classical limit: h/2π→0
@@ -3871,8 +3916,7 @@ display with no remainder and no error bar. -->
      with a logarithm. **What it is not**: not the massless-traceless case ($\mu_{\Xi}=0$), not the
      massless-scalar case (both zero), not the no-self-coupling or no-potential leaf, not the
      traceless-Yukawa, trace-Yukawa or force-free case, not the broken vacuum, and not the constraint
-     $\operatorname{tr}\Xi=0$. **The count is twenty articles in the main sequence and nine for the limits**, the twenty with a
-     simplified twin today and the nine planned by the approximations block below, and the case is a
+     $\operatorname{tr}\Xi=0$. **The count is twenty articles in the main sequence and nine for the limits**, every one the case's own and every one with a simplified twin, and the case is a
      **value and not a limit**: $\mu_{s}=0$ is exact, so no number in the category carries a $\mu_{s}$ error bar. The
      parent's articles are cited inside the articles and not in this menu, which lists this category only. -->
 
@@ -3981,13 +4025,13 @@ display with no remainder and no error bar. -->
 
 ### Approximations
 
-<!-- **The nine articles of the nine limits, and none of them written yet.** The case is $\mu_{s}=0$ with
+<!-- **The nine articles of the nine limits.** The case is $\mu_{s}=0$ with
      $\mu_{\Xi}\neq0$: row $5$ is deleted, row $4$ kept, the tree is sixteen at $\mu_{\Xi}$ and accidentally
      $\mathrm{O}(16)$. The count is taken per approximation and not to a target: two claims in the classical
      corner, none in the mean-field corner (nothing is touched), none in the high-temperature corner because
      *The Thermodynamics of the Degenerate-Scalar Case* already prints its verdict — a single step, $60\to44$, no
      shoulder — one in each of the remaining six, and one for the count of massless components, which does not move.
-     **The slugs below are fixed and no article exists yet.** The audit, the two corners with nothing to say, the
+     **The slugs below are fixed.** The audit, the two corners with nothing to say, the
      corner that is exactly one and the corner whose parameter the answer splits are in
      articles_internal/approximations-of-the-primordial-degenerate-scalar-case.md. -->
 
@@ -4063,9 +4107,7 @@ display with no remainder and no error bar. -->
      chiral-breaking phase lies below $M_{\mathrm{VR}}$. **The central absence** is the one-loop effective
      potential: there is no scalar, so there is nothing to lift and no scale to generate. **What it is not**:
      not pure Yang--Mills, not QCD, not the no-fermion, no-Yukawa, no-potential, force-free, massless-scalar or
-     free case, not technicolour, not a conformal field theory and not the lattice. **The count is twenty
-     articles in the main sequence and nine for the limits**, the twenty with a simplified twin today
-     and the nine planned by the approximations block below, and the case is a **truncation and not a value**: it deletes a
+     free case, not technicolour, not a conformal field theory and not the lattice. **The count is twenty articles in the main sequence and nine for the limits**, every one the case's own and every one with a simplified twin, and the case is a **truncation and not a value**: it deletes a
      block of nine rows, so every comparison with the parent owes the scalar sector as its error bar. -->
 
 ### Origin of the Model
@@ -4173,14 +4215,14 @@ display with no remainder and no error bar. -->
 
 ### Approximations
 
-<!-- **The nine articles of the nine limits, and none of them written yet.** The case deletes rows $3$ to $11$: there
+<!-- **The nine articles of the nine limits.** The case deletes rows $3$ to $11$: there
      is no scalar, so no potential, no Coleman--Weinberg function and no scalar transmutation, and the only scale is
      the gauge one from $b_{0}=12$. The count is taken per approximation and not to a target, and it is uneven in the
      opposite direction from the massless-scalar block: the **classical** corner is the case's largest, because the
      plane waves, the Wong force, the fluids and the instanton are all classical, while the high-temperature corner
      gets nothing because *The Thermodynamics of the No-Scalar Case* already prints its verdict — $g_{*}=44$,
-     $p=\epsilon/3$, a smooth phase, and the homogeneous corner gets nothing because the ceiling admits no
-     higher-derivative terms at all. **The slugs below are fixed and no article exists yet.** The audit, the three
+     $p=\epsilon/3$ and a smooth phase. The homogeneous corner gets nothing because the ceiling admits no
+     higher-derivative terms at all. **The slugs below are fixed.** The audit, the three
      refusals that leave only the coupling's expansion, the two thresholds the decoupling corner cannot name and the
      operandless ratio are in articles_internal/approximations-of-the-primordial-no-scalar-case.md. -->
 

@@ -17,7 +17,7 @@ $$
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, in the Faddeev–Popov gauge. The BRST construction is [the BRST article](brst-symmetry-in-biquaternionic-form.html)'s and the anomaly count is [the anomaly article](anomalies-and-anomaly-cancellation.html)'s; this article states the case's instance of both and reads the axiom list at the value.
 
-**Position.** The identity shelf of *Biquaternion Universe Particle Primordial Model Force-Free*. It is a shelf and not a stage: nothing is computed here that the promotion and the chain have not already supplied, and the section's work is to state what the symmetries *say* when the force is gone.
+**Position.** The identity shelf of *Biquaternion Universe Primordial Model Force-Free*. It is a shelf and not a stage: nothing is computed here that the promotion and the chain have not already supplied, and the section's work is to state what the symmetries *say* when the force is gone.
 
 ## The Fifteen Identities
 
@@ -199,4 +199,4 @@ The fate of the parent's symmetry apparatus at the value is exact and small. The
 - [BRST Symmetry in Biquaternionic Form](brst-symmetry-in-biquaternionic-form.html). The construction this article specialises.
 - [Anomalies and Anomaly Cancellation](anomalies-and-anomaly-cancellation.html). The parent's four conditions, vacuous here.
 - [The Feynman Rules at $g_{4}=0$](the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity.html). The apparatus these identities sit on.
-- [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.
+- [Biquaternion Universe Primordial Model Force-Free](../physics.html). The category.

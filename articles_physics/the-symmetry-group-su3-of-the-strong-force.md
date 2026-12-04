@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The strong-force section of *Biquaternion Universe Particle Standard Model* is the rung below the primordial one: the strong sector as the residual of the group above $M_{\mathrm{VR}}$, and the sector where the algebra meets its wall. The question this article answers is: **which group does the category carry?**
+The strong-force section of *Biquaternion Universe Standard Model* is the rung below the primordial one: the strong sector as the residual of the group above $M_{\mathrm{VR}}$, and the sector where the algebra meets its wall. The question this article answers is: **which group does the category carry?**
 
 $$
 \boxed{\ \mathrm{Sym}=\mathrm{SU}(3),\qquad \dim\mathfrak{su}(3)=8,\qquad \operatorname{rank}=2\ }
