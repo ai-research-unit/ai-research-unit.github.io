@@ -17,7 +17,7 @@ $$
 
 **The scope.** Non-relativistic, non-quantum, spin-zero origin: the classical free particle, the harmonic oscillator, the central-force problem and the classical Coulomb problem. The carrier is a worldline, not a field.
 
-**Position.** The apparatus article of the spin-zero block of *Biquaternion Universe Non Relativistic Non Quantum Approximation*. The content and the applications are the companion articles'; this one states why the apparatus slot is an action and a flow rather than a propagator.
+**Position.** The apparatus article of the spin-zero block of *the Standard Model's composite corner*. The content and the applications are the companion articles'; this one states why the apparatus slot is an action and a flow rather than a propagator.
 
 The received letters, recorded once. The literature writes the classical flow Φ with a t subscript; this article writes $\digamma_{\mathrm{evl},t}$.
 
@@ -111,4 +111,4 @@ Classical mechanics has an action, a Hamilton--Jacobi equation and a flow, and n
 - [The Non-Quantum Limit of the Action Principle and the Lagrangian](the-non-quantum-limit-of-the-action-principle-and-the-lagrangian.html). The action and the Hamilton--Jacobi equation.
 - [The Classical Free Particle and Inertial Frames](the-classical-free-particle-and-inertial-frames-in-biquaternionic-form.html). The free flow.
 - [The Classical Harmonic Oscillator and the Two-Sector Structure](the-classical-harmonic-oscillator-and-the-two-sector-structure-in-biquaternionic-form.html). The oscillator flow.
-- [Biquaternion Universe Non Relativistic Non Quantum Approximation](../physics.html). The category.
+- [Standard Model: the approximations](../physics.html). The composite corner, where this article stands in the ladder.

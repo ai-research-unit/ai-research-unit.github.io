@@ -331,7 +331,7 @@ The article adds a compact statement, one derivation of the two currents, and a 
 
 - [The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html), for the equation, its two writings, the carrier and the centrality of $i$.
 - [The Schrödinger Equation in Biquaternionic Polar Variables](the-schrodinger-equation-in-biquaternionic-polar-variables.html), for the word of the field, the two norms and Madelung's pair.
-- [The Lagrangian and the Schrödinger Equation in Polar Variables](the-lagrangian-and-the-schrodinger-equation-in-polar-variables.html), the companion, where the parameters of the word are the variables.
+- [The Lagrangian and the Schrödinger Equation in Polar Variables](../articles_internal/archives/Standard Model Approximations/the-lagrangian-and-the-schrodinger-equation-in-polar-variables.html), the companion, where the parameters of the word are the variables.
 - [Stress–Energy, Conservation Laws and the Field Action in Biquaternionic Form](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), for the stress tensor named in the fourth section.
 - [Noether's Theorem in Biquaternionic Form](noethers-theorem-in-biquaternionic-form.html), for the general statement of the construction used twice here.
 - [The Non-Quantum Limit of the Action Principle and the Lagrangian](the-non-quantum-limit-of-the-action-principle-and-the-lagrangian.html), for the action and the Legendre transform in the non-quantum setting.

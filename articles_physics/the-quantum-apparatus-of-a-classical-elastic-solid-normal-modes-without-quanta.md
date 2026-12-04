@@ -17,7 +17,7 @@ $$
 
 **The scope.** Non-relativistic, non-quantum, spin-one origin: the elastic displacement field in a classical solid, with the two Lamé parameters and the local rotation free. **The gradient decomposes as $3\otimes3=1\oplus3\oplus5$**, and the energy is half the bulk modulus times the squared dilatation plus the shear modulus times the squared shear.
 
-**Position.** The apparatus article of the vector block of *Biquaternion Universe Non Relativistic Non Quantum Approximation*. The content and the fluid are the two companion articles'; this one states why the apparatus slot has normal modes and no quanta.
+**Position.** The apparatus article of the vector block of *the Standard Model's composite corner*. The content and the fluid are the two companion articles'; this one states why the apparatus slot has normal modes and no quanta.
 
 ## The Normal-Mode Expansion
 
@@ -93,4 +93,4 @@ The classical elastic solid has normal modes and no quantum apparatus. The elast
 
 - [The Elastic Displacement Field in a Classical Solid](the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds.html). The content and the two speeds.
 - [The Galilean Vector Fluid](the-galilean-vector-fluid-the-displacement-rate-as-a-velocity-the-strain-as-a-stress-and-the-two-speeds.html). The fluid limit.
-- [Biquaternion Universe Non Relativistic Non Quantum Approximation](../physics.html). The category.
+- [Standard Model: the approximations](../physics.html). The composite corner, where this article stands in the ladder.

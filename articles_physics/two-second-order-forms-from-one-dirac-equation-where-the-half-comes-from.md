@@ -232,6 +232,6 @@ thing this article adds is that ratio and that exclusion.
 ## Further Reading
 
 - [The Covariant Derivative and Connection in Biquaternionic Form](../articles_physics/the-covariant-derivative-and-connection-in-biquaternionic-form.html). The commutator of two covariant derivatives, in its original setting.
-- [Thomas Precession as a Biquaternion Rotor Effect](../articles_physics/thomas-precession-as-a-biquaternion-rotor-effect.html). The comoving-frame reading of the half.
+- [Thomas Precession as a Biquaternion Rotor Effect](../articles_internal/archives/Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html). The comoving-frame reading of the half.
 - [Nine Carriers Have a Thomas Half and Three Do Not: The Corner That Needs a Rest Frame](../articles_physics/nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame.html). The domain of the half.
 - [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha/2\pi$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The anomaly that sits beside the half.

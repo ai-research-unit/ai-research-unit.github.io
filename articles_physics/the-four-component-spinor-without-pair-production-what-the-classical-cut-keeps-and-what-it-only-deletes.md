@@ -257,7 +257,7 @@ and a $C$-symmetric one, and the promotion is what resolves the split.
 ## Further Reading
 
 - [The Dirac Equation in the Non-Quantum Limit](the-dirac-equation-in-the-non-quantum-limit.html). The equation with $h$ removed from the gradient.
-- [The Coupled Dirac Equation in the Non-Quantum Limit](the-coupled-dirac-equation-in-the-non-quantum-limit.html). The same with the field's back-reaction.
+- [The Coupled Dirac Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-coupled-dirac-equation-in-the-non-quantum-limit.html). The same with the field's back-reaction.
 - [The Dirac Pair and the Mass Term](the-dirac-pair-and-the-mass-term.html). The two branches and what couples them.
 - [The Fields and Admissible Terms of Electrodynamics](the-fields-and-admissible-terms-of-electrodynamics.html). The census this slot's field belongs to.
 - [The Lagrangian and the Pauli Equation](the-lagrangian-and-the-pauli-equation.html). The reduction that deletes the small component, which is corner 2's move.

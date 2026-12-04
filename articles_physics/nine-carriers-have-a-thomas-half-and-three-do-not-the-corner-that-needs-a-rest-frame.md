@@ -219,7 +219,7 @@ one thing this article adds is that domain map and its dimension-five origin.
 
 ## Further Reading
 
-- [Thomas Precession as a Biquaternion Rotor Effect](../articles_physics/thomas-precession-as-a-biquaternion-rotor-effect.html). The derivation of the half.
+- [Thomas Precession as a Biquaternion Rotor Effect](../articles_internal/archives/Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html). The derivation of the half.
 - [Why There Is No Thomas Half: A Composite Corner Needs an Acceleration](../articles_physics/why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration.html). The other end of the domain argument.
 - [The Twelve Fermion Kinetic Pieces: Nine Massive Species, Three Neutrinos and Their Currents](../articles_physics/the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents.html). The count this article maps.
 - [What the List Omits: Ghosts, the Theta Term, Neutrino Mass and Gravity](../articles_physics/what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity.html). The dimension-five origin of the missing mass.

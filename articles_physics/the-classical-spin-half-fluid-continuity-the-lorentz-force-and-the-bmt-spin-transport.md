@@ -17,7 +17,7 @@ Two statements, and the second is the band's mark. The Dirac non-quantum limit p
 
 **The article's thesis.** The classical spin-half fluid is the Takabayasi fluid **with the order-two terms dropped**. The density, the current and the spin are exact in the parent and the limit does not touch them; the limit's order-one laws are the fluid's; the order-two quantum potential and the spin-dependent term are what the non-quantum band removes.
 
-**The scope.** A Dirac field in the non-quantum limit: four components, a density, a velocity and a spin; free and charged; no pair creation; the spin magnitude is a parameter. The band's thermal slot is [the classical spin-half thermodynamics](the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html), and this article supplies the stress and the flow it reads.
+**The scope.** A Dirac field in the non-quantum limit: four components, a density, a velocity and a spin; free and charged; no pair creation; the spin magnitude is a parameter. The band's thermal slot is [the classical spin-half thermodynamics](../articles_internal/archives/Standard Model Approximations/the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html), and this article supplies the stress and the flow it reads.
 
 **Position.** The band's fluid slot, the non-quantum companion of [the spin-half polar fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/spin-half-fluid-equations-from-the-dirac-polar-action.html), and the spin member of the three non-quantum fluids.
 
@@ -136,7 +136,7 @@ $$
 
 so the isotropic part is fixed once the energy density is known, and the relation is a trace identity and not a barotropic law. The deviatoric part is not fixed: the shear is a function of the momentum's spread and not of the fluid's variables, and that is the band's honest boundary.
 
-The thermal article's reading is the same stress's. [The classical spin-half thermodynamics](the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html) says the band owns the magnetic moment and not its statistics; the stress is the fluid's, and the occupation is the thermal article's, and neither is a function of the other.
+The thermal article's reading is the same stress's. [The classical spin-half thermodynamics](../articles_internal/archives/Standard Model Approximations/the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html) says the band owns the magnetic moment and not its statistics; the stress is the fluid's, and the occupation is the thermal article's, and neither is a function of the other.
 
 The fluid is not barotropic. The pressure depends on $\Omega=\rho_{\mathrm{num}}\cos\theta_{\mathrm{pha}}$ and therefore on the phase and not on the density alone, and the baroclinic torque does not vanish in general. That is the sharp difference from the spin-one rung, where the mass term is the only non-derivative and the equation of state is barotropic.
 
@@ -194,5 +194,5 @@ The pressure is the stress's isotropic part, fixed by one trace identity and not
 
 - [Spin-Half Fluid Equations from the Dirac Polar Action](../articles_internal/archives/Relativistic%20Quantum%20Theory/spin-half-fluid-equations-from-the-dirac-polar-action.html). The quantum companion, whose order-one laws these are.
 - [The Dirac Equation in the Non-Quantum Limit](the-dirac-equation-in-the-non-quantum-limit.html). The three transport laws and the ordering.
-- [The Classical Spinning Particle: The BMT Equation](the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The spin transport.
-- [The Classical Spin-Half Thermodynamics](the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html). The thermal slot that reads this stress.
+- [The Classical Spinning Particle: The BMT Equation](../articles_internal/archives/Standard Model Approximations/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The spin transport.
+- [The Classical Spin-Half Thermodynamics](../articles_internal/archives/Standard Model Approximations/the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html). The thermal slot that reads this stress.

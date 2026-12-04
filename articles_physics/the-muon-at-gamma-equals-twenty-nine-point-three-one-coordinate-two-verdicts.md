@@ -234,5 +234,5 @@ without its process is undefined. The one thing this article adds is that table 
 
 - [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha/2\pi$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The loop corner the ring tests.
 - [Two Couplings, One Corner: $\alpha_s/\pi$ Sets Every Mixed Budget](../articles_physics/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget.html). The other corner the muon's processes use.
-- [Thomas Precession as a Biquaternion Rotor Effect](../articles_physics/thomas-precession-as-a-biquaternion-rotor-effect.html). What the comoving frame does when the velocity is not small.
+- [Thomas Precession as a Biquaternion Rotor Effect](../articles_internal/archives/Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html). What the comoving frame does when the velocity is not small.
 - [The Standard Model: Content, Quantum Numbers and the Nineteen Parameters](../articles_physics/the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). Where $m_\mu$ is one of the nineteen.

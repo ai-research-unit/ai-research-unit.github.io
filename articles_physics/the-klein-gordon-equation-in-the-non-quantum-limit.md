@@ -214,8 +214,8 @@ Order two is the quantum potential, a functional of the density alone and built 
 ## Further Reading
 
 - [The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html), the parent: the word, the boxed pair, the mass shell, the current and the defect.
-- [The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html), the same limit taken on the parent's action.
+- [The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html), the same limit taken on the parent's action.
 - [The Schrödinger Equation in the Non-Quantum Limit](the-schrodinger-equation-in-the-non-quantum-limit.html), the first-order companion: an energy balance instead of a normalisation.
-- [The Coupled Klein–Gordon Equation in the Non-Quantum Limit](the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), where the connection enters and the eikonal's gradient returns the Lorentz force.
+- [The Coupled Klein–Gordon Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-coupled-klein-gordon-equation-in-the-non-quantum-limit.html), where the connection enters and the eikonal's gradient returns the Lorentz force.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.
 - [The Nodal Set and Quantized Circulation](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-nodal-set-and-quantized-circulation.html), for the node where the action is undefined and the transport equation survives.

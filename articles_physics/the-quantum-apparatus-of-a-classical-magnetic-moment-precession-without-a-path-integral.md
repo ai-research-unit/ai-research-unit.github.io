@@ -17,7 +17,7 @@ $$
 
 **The scope.** Non-relativistic, non-quantum, spin one half: a classical magnetic moment in a prescribed magnetic field, with Larmor precession, the Einstein--de Haas and Barnett effects, and the classical origin of $g=2$. The moment is a vector, and the spin is its orientation.
 
-**Position.** The apparatus article of the intrinsic-magnetism block of *Biquaternion Universe Non Relativistic Non Quantum Approximation*. The content and the fluid are the two companion articles'; this one states why the apparatus slot is a rotor and not a path integral.
+**Position.** The apparatus article of the intrinsic-magnetism block of *the Standard Model's composite corner*. The content and the fluid are the two companion articles'; this one states why the apparatus slot is a rotor and not a path integral.
 
 ## The Larmor Equation and Its Rotor
 
@@ -105,4 +105,4 @@ The classical magnetic moment has a rotor and no path integral. The Larmor equat
 - [Larmor Precession and the Classical Magnetic Moment](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html). The equation and the rotor.
 - [The Einstein--de Haas and Barnett Effects](the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.html). The reciprocity.
 - [The Classical Origin of $g=2$](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html). The double-cover factor.
-- [Biquaternion Universe Non Relativistic Non Quantum Approximation](../physics.html). The category.
+- [Standard Model: the approximations](../physics.html). The composite corner, where this article stands in the ladder.

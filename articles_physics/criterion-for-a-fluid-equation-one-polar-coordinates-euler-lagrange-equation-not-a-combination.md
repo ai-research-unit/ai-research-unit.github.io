@@ -180,7 +180,7 @@ The razor is the covariant derivative. A local parameter does not pass through $
 
 ## The Criterion at the Classical Layer
 
-The criterion did not begin at a quantum rung, and it is worth reading where its clauses have ordinary names. The classical equations are the base — *The fluid's equations and their solutions* in *Biquaternion Universe Non Relativistic Non Quantum Approximation* — and every clause of the four-item form is a statement about them, with a classical violation that has been known for two centuries.
+The criterion did not begin at a quantum rung, and it is worth reading where its clauses have ordinary names. The classical equations are the base — *The fluid's equations and their solutions* in *the Standard Model's composite corner* — and every clause of the four-item form is a statement about them, with a classical violation that has been known for two centuries.
 
 | clause | at the classical layer | the classical failure |
 | --- | --- | --- |

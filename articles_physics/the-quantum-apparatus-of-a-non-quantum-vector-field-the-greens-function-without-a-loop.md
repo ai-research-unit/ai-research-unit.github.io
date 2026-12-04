@@ -17,7 +17,7 @@ $$
 
 **The scope.** Relativistic, non-quantum, spin one: the Proca equation in the non-quantum limit, with the real field's word carrying a scale and a boost and **no phase**. **The limit is patchwise**, near the extrema of the scale, and it reads as a constraint on the frame rather than as a mass shell on a momentum.
 
-**Position.** The apparatus article of the spin-one block of *Biquaternion Universe Relativistic Non Quantum Approximation*. The action and the equation are the two companion articles'; this one states what the apparatus slot can and cannot contain.
+**Position.** The apparatus article of the spin-one block of *the Standard Model's classical limit*. The action and the equation are the two companion articles'; this one states what the apparatus slot can and cannot contain.
 
 ## The Classical Green's Function
 
@@ -112,7 +112,7 @@ The non-quantum vector field has a Green's function and no apparatus in the quan
 
 ## Further Reading
 
-- [The Proca Equation in the Non-Quantum Limit](the-proca-equation-in-the-non-quantum-limit.html). The equation and the obstruction.
+- [The Proca Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-proca-equation-in-the-non-quantum-limit.html). The equation and the obstruction.
 - [The Lagrangian and the Proca Equation in the Non-Quantum Limit](the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html). The action and the constraint.
 - [The Classical Spin-One Fluid](the-classical-spin-one-fluid-the-proca-current-the-stiff-equation-of-state-and-the-constraint.html). The fluid chart.
-- [Biquaternion Universe Relativistic Non Quantum Approximation](../physics.html). The category.
+- [Standard Model: the approximations](../physics.html). The classical limit, where this article stands in the ladder.

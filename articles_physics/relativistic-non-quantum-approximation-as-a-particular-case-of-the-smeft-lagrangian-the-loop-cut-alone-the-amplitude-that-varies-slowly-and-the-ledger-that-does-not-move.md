@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** This category is Case $2$ of the section *The Particular Cases and Approximations*: the loop coordinate is cut and the velocity coordinate is kept. The complete Lagrangian becomes its own tree value — every one of the forty-nine rows survives, with every coefficient at its tree value, and what is struck is the sum of loop corrections that no row of the display contains. The result is relativistic classical field theory: Maxwell and Yang–Mills, Proca, the Dirac equation read as a classical spinning particle, a Klein–Gordon equation, and the classical mechanics that follows from each.
+**The claim.** This band is the Standard Model's classical limit, the corner that cuts the loop coordinate and keeps the velocity coordinate. It was a category of the menu of its own until the migration, and "category" below names the band, which is now the ladder under that corner. The complete Lagrangian becomes its own tree value — every one of the forty-nine rows survives, with every coefficient at its tree value, and what is struck is the sum of loop corrections that no row of the display contains. The result is relativistic classical field theory: Maxwell and Yang–Mills, Proca, the Dirac equation read as a classical spinning particle, a Klein–Gordon equation, and the classical mechanics that follows from each.
 
 **The answer.**
 
@@ -28,12 +28,12 @@ The reconciliation in one sentence. The cut is made on the **amplitude's gradien
 
 ## The Corner and the Category
 
-The four categories that share the pair of coordinates are the four quadrants of one plane, and this one is the quadrant with the loop cut.
+The four corners that share the pair of coordinates are the four quadrants of one plane, and this one is the quadrant with the loop cut.
 
 | | $h$ kept | $h\to0$ |
 |---|---|---|
 | $v/c$ kept | *Relativistic Quantum Theory*, Case $1$ | this category, Case $2$ |
-| $v/c\to0$ | *Non Relativistic Approximation of Quantum Theory*, Case $4$ | *Non Relativistic Non Quantum Approximation*, Case $3$ |
+| $v/c\to0$ | *the non-relativistic limit*, Case $4$ | *the composite corner*, Case $3$ |
 
 The two checks that fix the row and the column.
 
@@ -250,4 +250,4 @@ Of the constants, $c$ is derived from the multiplicativity of the norm, $m$ is a
 - [The Light Cone as the Biquaternion Zero-Divisor Cone](the-light-cone-as-the-biquaternion-zero-divisor-cone.html). Why $c$ is derived and not assumed.
 - [The Null Four-Momentum](the-null-four-momentum.html). The cone marks masslessness; the mass term is added.
 - [Relativistic Mechanics from the Dirac Wave](relativistic-mechanics-from-the-dirac-wave.html). The relativistic side of the expansion carried out in full.
-- [The Classical Spinning Particle](the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The BMT equation, and the Case-$5$ neighbouring object inside this category.
+- [The Classical Spinning Particle](../articles_internal/archives/Standard Model Approximations/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The BMT equation, and the Case-$5$ neighbouring object inside this category.

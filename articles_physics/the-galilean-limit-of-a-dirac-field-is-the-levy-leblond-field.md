@@ -223,4 +223,4 @@ count is part of its identity.
 - [Foldy–Wouthuysen Without a Field: The Four Terms That Survive and the Three That Do Not](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html). The unreduced tower.
 - [The Klein–Gordon Equation in the Non-Quantum Limit](../articles_physics/the-klein-gordon-equation-in-the-non-quantum-limit.html). The scalar's one-component contrast.
 - [The Nine Masses and the One Ratio: Which Carrier Obeys the Corner](../articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html). Which of the twelve obey.
-- [The Lagrangian and the Schrödinger Equation in the Non-Quantum Limit](../articles_physics/the-lagrangian-and-the-schrodinger-equation-in-the-non-quantum-limit.html). The two-component equation the elimination produces.
+- [The Lagrangian and the Schrödinger Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-lagrangian-and-the-schrodinger-equation-in-the-non-quantum-limit.html). The two-component equation the elimination produces.

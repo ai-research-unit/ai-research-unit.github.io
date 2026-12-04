@@ -17,7 +17,7 @@ $$
 
 **The scope.** Relativistic, non-quantum, spin zero: the Klein--Gordon equation in the non-quantum limit, with the scale left in the action as an auxiliary field and the phase as the only dynamical variable. **The count is the dust count**, and the sign of the energy is the pair's, with the two sheets opposite.
 
-**Position.** The apparatus article of the spin-zero block of *Biquaternion Universe Relativistic Non Quantum Approximation*. The action and the equation are the two companion articles'; this one states what the apparatus slot can contain.
+**Position.** The apparatus article of the spin-zero block of *the Standard Model's classical limit*. The action and the equation are the two companion articles'; this one states what the apparatus slot can contain.
 
 The received letters, recorded once. The literature writes the classical scalar φ; this article writes $\xi$.
 
@@ -97,6 +97,6 @@ The non-quantum scalar has a classical Green's function and a constrained eikona
 ## Further Reading
 
 - [The Klein--Gordon Equation in the Non-Quantum Limit](the-klein-gordon-equation-in-the-non-quantum-limit.html). The equation and the constrained theory.
-- [The Lagrangian and the Klein--Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html). The action and the constraint.
-- [The Central Scalar Field](the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.html). The classical field with a source.
-- [Biquaternion Universe Relativistic Non Quantum Approximation](../physics.html). The category.
+- [The Lagrangian and the Klein--Gordon Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html). The action and the constraint.
+- [The Central Scalar Field](../articles_internal/archives/Standard Model Approximations/the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.html). The classical field with a source.
+- [Standard Model: the approximations](../physics.html). The classical limit, where this article stands in the ladder.

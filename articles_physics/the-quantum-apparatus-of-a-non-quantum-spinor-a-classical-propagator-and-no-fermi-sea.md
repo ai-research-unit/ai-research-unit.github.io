@@ -17,7 +17,7 @@ $$
 
 **The scope.** Relativistic, non-quantum, spin one half: the Dirac equation in the non-quantum limit, where the action is a one-form plus a potential and the limit is a substitution of the symbol for the operator rather than a truncation. The mass term fixes a transverse direction, and the polarisation is a requirement rather than an assumption.
 
-**Position.** The apparatus article of the spin-half block of *Biquaternion Universe Relativistic Non Quantum Approximation*. The equation and the action are the two companion articles'; this one isolates the apparatus question.
+**Position.** The apparatus article of the spin-half block of *the Standard Model's classical limit*. The equation and the action are the two companion articles'; this one isolates the apparatus question.
 
 The received letters, recorded once. The literature writes the classical spinor ψ; this article writes $\tilde\Xi_{\mathrm{sp}}$.
 
@@ -100,5 +100,5 @@ The non-quantum spinor has a classical Green's function and no quantum apparatus
 
 - [The Dirac Equation in the Non-Quantum Limit](the-dirac-equation-in-the-non-quantum-limit.html). The equation and the constraint count.
 - [The Lagrangian and the Dirac Equation in the Non-Quantum Limit](the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit.html). The action and the polarisation.
-- [Thomas Precession as a Biquaternion Rotor Effect](thomas-precession-as-a-biquaternion-rotor-effect.html). The classical spin dynamics.
-- [Biquaternion Universe Relativistic Non Quantum Approximation](../physics.html). The category.
+- [Thomas Precession as a Biquaternion Rotor Effect](../articles_internal/archives/Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html). The classical spin dynamics.
+- [Standard Model: the approximations](../physics.html). The classical limit, where this article stands in the ladder.

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The equation-first route** makes three claims from the couple equation: the vorticity becomes the magnetic field, the acceleration law gains the Lorentz force, and the momentum splits into a canonical and a kinetic half. [The Lagrangian and the Coupled Schrödinger Equation in Polar Variables](the-lagrangian-and-the-coupled-schrodinger-equation-in-polar-variables.html) writes the same action in the same word and reports that the connection enters the potential and nothing else.
+**The equation-first route** makes three claims from the couple equation: the vorticity becomes the magnetic field, the acceleration law gains the Lorentz force, and the momentum splits into a canonical and a kinetic half. [The Lagrangian and the Coupled Schrödinger Equation in Polar Variables](../articles_internal/archives/Standard Model Approximations/the-lagrangian-and-the-coupled-schrodinger-equation-in-polar-variables.html) writes the same action in the same word and reports that the connection enters the potential and nothing else.
 
 This article varies that action and reads the fluid equations off the variations. The result is narrow and exact: the connection reaches the phase bracket and no other, so continuity survives with the mechanical momentum in place of the canonical one, and the quantum potential does not move. The vorticity identity follows from the chart, not from the equation, because the velocity is a shifted gradient and the curl of a gradient is a curvature.
 

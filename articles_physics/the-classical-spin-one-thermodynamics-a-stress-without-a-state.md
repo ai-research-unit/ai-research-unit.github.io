@@ -81,4 +81,4 @@ Its one structural addition is the constraint, which is where the third polarisa
 
 - [The Lagrangian and the Proca Equation in the Non-Quantum Limit](the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit.html). The constraint analysis this article reads.
 - [The Free Spin-One Thermodynamics](../articles_internal/archives/Charged-Proca/the-free-spin-one-thermodynamics-occupations-from-the-mode-expansion-and-the-third-polarisation-the-density-is.html). The quantised band whose limit this is.
-- [The Classical Spin-Half Thermodynamics](the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html). The neighbouring rung, with the same absence.
+- [The Classical Spin-Half Thermodynamics](../articles_internal/archives/Standard Model Approximations/the-classical-spin-half-thermodynamics-the-magnetic-moment-and-the-thermal-circle-that-is-not-this-bands.html). The neighbouring rung, with the same absence.

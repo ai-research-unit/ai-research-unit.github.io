@@ -177,6 +177,6 @@ The third polarisation is a constraint and the non-quantum limit is patchwise. T
 ## Further Reading
 
 - [Spin-One Fluid Equations from the Proca Polar Action](../articles_internal/archives/Relativistic%20Quantum%20Theory/spin-one-fluid-equations-from-the-proca-polar-action.html). The quantum companion, whose equations these are.
-- [The Proca Equation in the Non-Quantum Limit](the-proca-equation-in-the-non-quantum-limit.html). The patchwise limit and the constraint.
+- [The Proca Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-proca-equation-in-the-non-quantum-limit.html). The patchwise limit and the constraint.
 - [The Classical Spin-One Thermodynamics](the-classical-spin-one-thermodynamics-a-stress-without-a-state.html). The thermal slot that uses this stress.
 - [The Spin-One Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-one-fluid.html). The equation route to the same equations.

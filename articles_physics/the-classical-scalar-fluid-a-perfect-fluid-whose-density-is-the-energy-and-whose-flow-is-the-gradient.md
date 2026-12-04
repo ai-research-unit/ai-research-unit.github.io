@@ -177,7 +177,7 @@ There is no conserved particle number and no phase. The scalar's continuity is t
 
 ## Further Reading
 
-- [The Central Scalar Field: Classical Dynamics](the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.html). The field and its static solution.
+- [The Central Scalar Field: Classical Dynamics](../articles_internal/archives/Standard Model Approximations/the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.html). The field and its static solution.
 - [The Klein–Gordon Fluid Equations from the Polar Action](../articles_internal/archives/Relativistic%20Quantum%20Theory/klein-gordon-fluid-equations-from-the-polar-action.html). The complex companion, with a phase and a conserved current.
 - [The Klein–Gordon Equation in the Non-Quantum Limit](the-klein-gordon-equation-in-the-non-quantum-limit.html). The quantum potential and its order.
 - [The Classical Scalar Thermodynamics](the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum.html). The thermal slot that reads this stress.

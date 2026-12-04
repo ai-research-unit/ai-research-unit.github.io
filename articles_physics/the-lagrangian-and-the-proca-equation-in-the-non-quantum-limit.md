@@ -193,10 +193,10 @@ The comparison with the other families is the ledger: the Klein–Gordon and Dir
 | $\nu_m=\frac{mc}{h}$ | The mass wave number |
 | $\omega$ | The real plane wave's frequency, $\omega^{2}-\lvert2\pi\vec\nu_{\Phi}\rvert^{2}=4\pi^{2}\nu_m^{2}$ |
 ## Further Reading
-- [The Proca Equation in the Non-Quantum Limit](the-proca-equation-in-the-non-quantum-limit.html), the companion: the two brackets, the two boxed equations and the absent parameter.
+- [The Proca Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-proca-equation-in-the-non-quantum-limit.html), the companion: the two brackets, the two boxed equations and the absent parameter.
 - [The Lagrangian and the Proca Equation in Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-lagrangian-and-the-proca-equation-in-polar-variables.html), the parent: the action and its two variations.
 - [The Proca Equation: Massive Spin 1 in Biquaternionic Form](the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon.html), the element parent.
-- [The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit](the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html), the scalar companion, where the deleted term is one order higher and the truncation is controlled.
+- [The Lagrangian and the Klein–Gordon Equation in the Non-Quantum Limit](../articles_internal/archives/Standard Model Approximations/the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit.html), the scalar companion, where the deleted term is one order higher and the truncation is controlled.
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html), for the parameter and the difference between the limit and the approximation.
 ## Verification
 The derivative counts were checked from the display. The amplitude's kinetic term carries two derivatives on $\varrho$; the mass term carries none; the frame's terms carry two on the connection. The counts are an inspection and they are exact.

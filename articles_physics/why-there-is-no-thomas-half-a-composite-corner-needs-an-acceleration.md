@@ -219,9 +219,9 @@ acceleration it multiplies is absent.
 
 ## Further Reading
 
-- [Thomas Precession as a Biquaternion Rotor Effect](../articles_physics/thomas-precession-as-a-biquaternion-rotor-effect.html). The same rotation in the biquaternion language.
+- [Thomas Precession as a Biquaternion Rotor Effect](../articles_internal/archives/Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.html). The same rotation in the biquaternion language.
 - [The Spin That Does Not Precess: BMT With No Field](../articles_physics/the-spin-that-does-not-precess-bmt-with-no-field.html). The transport equation whose Thomas structure vanishes.
 - [The Force-Free Trajectory: The Guidance Equation With No Connection](../articles_physics/the-force-free-trajectory-the-guidance-equation-with-no-connection.html). The straight line.
 - [Four Corners on Four Coordinates: The Only Category Without a Composite](../articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html). The count this article explains.
-- [The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation in Biquaternionic Form](../articles_physics/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The equation with the $\tfrac12$ in it.
+- [The Classical Spinning Particle: The Bargmann–Michel–Telegdi Equation in Biquaternionic Form](../articles_internal/archives/Standard Model Approximations/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.html). The equation with the $\tfrac12$ in it.
 - [The Wigner Rotation and the Information Content of a Boost](../articles_physics/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.html). The same commutator without the acceleration.

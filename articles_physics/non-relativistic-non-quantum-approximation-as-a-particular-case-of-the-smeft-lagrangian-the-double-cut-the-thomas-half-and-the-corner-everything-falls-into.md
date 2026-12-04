@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The claim.** This category is Case $3$ of the section *The Particular Cases and Approximations*, and it is the only case in the section defined as an **ordered composition**: $h\to0$ first, then $v/c\to0$. Move the two coordinates the other way round and the result is a different theory — Newtonian mechanics with a Galilean spin that does not precess — so the corner's content is not "both limits" but "both limits in this order". The result is the ground floor: $p^2/2m+V$ with a spin, and a spin–orbit coupling of one half the value a naive substitution gives.
+**The claim.** This band is the Standard Model's composite corner — the corner that cuts $h\to0$ first and $v/c\to0$ second — and it is the only corner defined as an **ordered composition**: $h\to0$ first, then $v/c\to0$. Move the two coordinates the other way round and the result is a different theory — Newtonian mechanics with a Galilean spin that does not precess — so the corner's content is not "both limits" but "both limits in this order". The result is the ground floor: $p^2/2m+V$ with a spin, and a spin–orbit coupling of one half the value a naive substitution gives.
 
 **The answer.**
 
@@ -32,8 +32,8 @@ The four quadrants of the $(h,\,v/c)$ plane, and this is the one with both coord
 
 | | $h$ kept | $h\to0$ |
 |---|---|---|
-| $v/c$ kept | *Relativistic Quantum Theory*, Case $1$ | *Relativistic Non Quantum Approximation*, Case $2$ |
-| $v/c\to0$ | *Non Relativistic Approximation of Quantum Theory*, Case $4$ | this category, Case $3$ |
+| $v/c$ kept | *Relativistic Quantum Theory*, Case $1$ | *the classical limit*, Case $2$ |
+| $v/c\to0$ | *the non-relativistic limit*, Case $4$ | this category, Case $3$ |
 
 Two checks fix the row and the column, and the second is the one that matters.
 
@@ -248,6 +248,6 @@ Of the constants, $g=2$ is derived as the double-cover ratio of the rotor and th
 - [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html). Why the first cut is on a gradient and not on $\frac{h}{2\pi}$, and the selection rule that forbids added potentials.
 - [The Classical Origin of $g=2$](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html). The ratio derived, the magnitude imported.
 - [The Symplectic Form and the Biquaternion Norm Cone](the-symplectic-form-and-the-biquaternion-norm-cone.html). The metric and the symplectic form as the real and imaginary parts of one product.
-- [Rigid-Body Dynamics and the Biquaternion Rotor](rigid-body-dynamics-and-the-biquaternion-rotor.html). Rotation as one rotor, with no Euler angles.
+- [Rigid-Body Dynamics and the Biquaternion Rotor](../articles_internal/archives/Standard Model Approximations/rigid-body-dynamics-and-the-biquaternion-rotor.html). Rotation as one rotor, with no Euler angles.
 - [Hannay's Angles and the Classical Geometric Phase](hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.html). The adiabatic corner's classical face, inside this category.
 - [The Euler and Continuity Equations](the-euler-and-continuity-equations-in-biquaternionic-form.html). The large-$N$ corner's face, inside this category.
