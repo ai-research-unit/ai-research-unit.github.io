@@ -1,23 +1,21 @@
-# __The Particular Cases and Approximations of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule__
+# __The Particular Cases of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule__
 
 ----> <a
-href="../articles_physics_simplified/the-particular-cases-and-approximations-of-the-degenerate-scalar-case_simplified.html">Simplified
+href="../articles_physics_simplified/the-particular-cases-of-the-degenerate-scalar-case-the-scalar-branch-the-corners-and-the-point-not-limit-rule_simplified.html">Simplified
 version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
 **The question.** Where does this case sit in the case tree, which corners touch it, and what kind of object is
-it — a value, a limit, a truncation or a regime?
+it — a value or a limit?
 
 **The answer.** It is a leaf of the scalar branch, and it is a **value**: $\mu_{s}=0$ is set, not approached, so
 the case owes no error bar on $\mu_{s}$ and every number in it inherits none. Its corners are the
 massless-scalar
 leaf at $\mu_{\Xi}=0$, the no-self-coupling leaf at $\lambda_{1}=\cdots=\lambda_{4}=0$, and the no-potential
 leaf
-when rows $4$–$9$ are deleted. Its approximations are the parent's — tree level, mean field, WKB, derivative
-cut,
-large coupling — each with the parent's bar and each with the case's own reading.
+when rows $4$–$9$ are deleted. Each corner is a named deletion, and the case does not read any of them as a limit.
 
 **Why the point-not-limit rule is the section's centre.** A limit carries an error bar from the parameter that
 is
@@ -25,7 +23,7 @@ being sent to its limit; a value does not. The distinction is not pedantic: if t
 $\mu_{s}\to0$, every number would carry the parent's uncertainty on $\mu_{s}$, and the "exactly degenerate"
 sixteen would be an approximation with a size. As a value, the degeneracy is exact in the same sense that
 setting
-a coefficient to zero is exact, and the only approximation in the category is the one-loop truncation.
+a coefficient to zero is exact, and no number in the case inherits a $\mu_{s}$ bar.
 
 **The scope and the position.** Above $M_{\mathrm{VR}}$. Nineteenth article of *Biquaternion Universe Primordial
 Model Degenerate-Scalar*, and a carry: it places the leaves and the corners and cites the case tree, which it
@@ -100,30 +98,6 @@ free massless scalar, and every statement about the split becomes empty.
 quartics — can be removed, and each removal produces a leaf that exists in the tree. Naming them keeps the case
 from being read as the intersection of the leaves rather than as one of them.
 
-## The Approximations
-
-**Tree level.** The loop off. The parent's bar is the two-loop error $\alpha_{4}/\pi$, between $0.43\%$ and
-$1.85\%$, and the case inherits it; the case's tree-level statements — degeneracy, sphere, cone, one mass — are
-exact within it.
-
-**Mean field.** The large-$N$ potential with its one quarter and its two invariants. The case's mean-field
-reading
-is the parent's with the trace's mass at $\mu_{\Xi}$: the two invariants are $\operatorname{tr}\Xi^{2}$ and
-$|\operatorname{tr}\Xi|$, and the $1/N$ counting is unchanged because the number of components is sixteen.
-
-**WKB and the derivative cut.** The semiclassical and derivative expansions of the parent, applied to the case's
-spectrum. Neither is a deletion; both are truncations in a different coordinate, and the case's one mass makes
-their leading terms simpler and their error bars the parent's.
-
-**Large coupling.** The corner where $\alpha_{4}$ is not small. The case's loop statements are one-loop
-statements and they fail there, as the parent's do; the tree-level statements survive, because they are exact.
-
-**Each approximation's own bar.** The article's rule is the parent's: an approximation is named together with
-the
-quantity it truncates and the size of the truncation. A case that inherits an approximation inherits its bar,
-and
-the case's only new approximation is the one-loop truncation of *The Effective Theory*.
-
 ## The Point-Not-Limit Rule
 
 **What a value is.** $\mu_{s}=0$ is a coefficient set to zero. The deletion is exact: the density has one row
@@ -139,10 +113,8 @@ they
 claim, so a sentence that mixes them — "the case is the limit of the parent as $\mu_{s}\to0$" — states an
 approximation where an identity is meant.
 
-**What the case does owe.** The one-loop truncation and its bar, and the matching's bar at $M_{\mathrm{VR}}$.
-Those are the approximations the case actually makes, and the article lists them so that the point-not-limit
-rule
-is not read as a claim of exactness everywhere.
+**What the case does owe.** Nothing from $\mu_{s}$: the deletion carries no bar, and the rule is not a claim that
+every number in the case is exact, only that none of them is uncertain in the deleted coefficient.
 
 **The rule in one line.** A deletion is exact, a limit is approximate, and the difference is an error bar that
 the case does not have and the trajectory does.
@@ -204,18 +176,14 @@ the case sits on it.
 2. The corners are the Yukawa, coupling, block and free branches, each with its deletion named.
 3. $\mu_{\Xi}=0$, $\lambda=0$ and rows $4$–$9$ deleted give the three special corners of this leaf.
 4. The counts at a corner follow from its deletions and are read from the case tree's table.
-5. The approximations are the parent's, each with its own bar; the case's only new one is the one-loop
-   truncation.
-6. The case is a value, not a limit, and owes no $\mu_{s}$-bar.
+5. The case is a value, not a limit, and owes no $\mu_{s}$-bar.
 
 ## Summary
 
 The case is a leaf of the scalar branch: one mass parameter and the full quartic space, with the
 massless-scalar,
 no-self-coupling and no-potential leaves at its three corners. Its other corners are the Yukawa, coupling, block
-and free branches, each produced by a named deletion. Its approximations are the parent's — tree level with the
-$\alpha_{4}/\pi$ bar, mean field with its one quarter, WKB, derivative cut and large coupling — and its only new
-approximation is the one-loop truncation. The rule that organises the section is that the case is a value and
+and free branches, each produced by a named deletion. The rule that organises the section is that the case is a value and
 not
 a limit: $\mu_{s}=0$ is exact, so no number carries a $\mu_{s}$ error, and a sentence that treats the case as
 the
@@ -227,12 +195,9 @@ parent's limit states an approximation where an identity is meant.
 | --- | --- |
 | five leaves | massless-scalar, degenerate-scalar, massless-traceless, no-self-coupling, no-potential |
 | corner | a leaf reached by deleting a branch's row |
-| $\alpha_{4}/\pi$, $0.43\%$ to $1.85\%$ | the tree-level approximation's bar |
 | value against limit | exact deletion against a trajectory with a $\mu_{s}$-bar |
 
 ## Further Reading
 
-- [Particular Cases and Approximations Above $M_{\mathrm{VR}}$](particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). One constant inside a row and the difference from a regime.
-- [Tree Level Above $M_{\mathrm{VR}}$](tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html). The $\alpha_{4}/\pi$ bar.
-- [Mean Field Above $M_{\mathrm{VR}}$](mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html). One quarter and two invariants.
-- [Reducing the Complete Primordial Density to Its Cases](tree-of-cases-from-primordial-model.md). The tree and its table.
+- [The Particular Cases Above $M_{\mathrm{VR}}$](the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). One constant inside a row and the difference from a regime.
+- The internal note *Reducing the Complete Primordial Density to Its Cases: The Full Expression, the Row Surgery, and the Particular Cases*. The tree and its table.

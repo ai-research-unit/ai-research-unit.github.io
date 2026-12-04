@@ -1,31 +1,30 @@
-# __The Particular Cases and Approximations of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule__
+# __The Particular Cases of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule__
 
-----> <a href="../articles_physics_simplified/the-particular-cases-and-approximations-of-the-massless-traceless-case_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-particular-cases-of-the-massless-traceless-case-the-deletion-lattice-and-the-point-not-limit-rule_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The question.** The case is one point in a lattice of deletions and one set of approximations. Which are the
-points, which are the limits, and which of the two is the case itself?
+**The question.** The case is one point in a lattice of deletions. Which are the points, which are the limits, and
+which of the two is the case itself?
 
 **The answer.**
 
 $$
-\boxed{\;\mu_{\Xi}=0\ \text{is a point of the deletion lattice and not a limit of the parent, and every approximation the case uses carries an error bar that the deletion does not.}\;}
+\boxed{\;\mu_{\Xi}=0\ \text{is a point of the deletion lattice and not a limit of the parent, and the case owes no error bar at all.}\;}
 $$
 
 **The three statements.** First, the case sits in a lattice of five scalar leaves whose members are related by
 whole-row deletions, and the lattice is not a line: the two single deletions are incomparable, and the double
 deletion is their meet. Second, the case is a *point*: no observable is held fixed while $\mu_{\Xi}$ moves, so
 the case owes no error bar and the parent's $\mu_{\Xi}$-dependent statements do not survive as corrections.
-Third, the approximations the case does use — one loop, leading log, small quartics, near-boundary — each carry
-their own error bar, and the article states them in one place so they are not confused with the deletion's
-exactness.
+Third, the case's neighbours are reachable one deletion at a time, so the lattice is an order and not a metric: a
+sentence that calls one case "close to" another has no meaning in it.
 
-**The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, and the corners and limits named below.
+**The scope.** Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, and the corners named below.
 
 **Position.** The comparison article of *Biquaternion Universe Primordial Model Massless-Traceless*. It places
-the case among its siblings and its approximations; it does not re-derive any of them.
+the case among its siblings and composes its corners; it does not re-derive any of them.
 
 ## The Deletion Lattice
 
@@ -89,25 +88,6 @@ $A$ loses the fermion term. The case's direction rule becomes purely scalar-plus
 **With $\lambda_{3}=\lambda_{4}=0$.** The trace decouples exactly, not only at tree level: the two sectors become
 independent, and the case becomes a massless fifteen plus a free massive scalar.
 
-## The Approximations, Each With Its Bar
-
-| approximation | statement | its error |
-| --- | --- | --- |
-| one loop | $V_{\text{eff}}=V_{0}+V_{1}$ | $O(\lambda^{2}/16\pi^{2})$ relative, a few per cent at $\alpha_{4}=0.058$ |
-| leading log | keep $A\ln(\phi^{2}/\mu^{2})$, treat $B$ as a constant | $O(1/\ln)$ when the logarithm is large; the case states the logarithm's size |
-| small quartics | $f/A$ as the expansion parameter of the rule | $O(f/A)$ in the direction comparison |
-| near-boundary | $\lambda_{2}\to\tfrac{7}{12}\lvert\lambda_{1}\rvert$ with $\lambda_{1}<0$ | the flat manifold is exact at the boundary and its lifting is one-loop |
-| large amplitude | $\phi^{2}\gg\mu_{s}$ | the trace's contribution is $O(\mu_{s}^{2}/\phi^{4})$ |
-| the trace integrated out | $s=O(\lambda_{3}\phi^{2}/\mu_{s})$ | $O(\lambda_{3}^{2}\phi^{4}/\mu_{s}^{2})$ at dimension six |
-
-**The rule for reading the table.** None of these bars is the deletion's. The deletion is exact; the
-approximations are the computation's, and the article that uses one of them states its bar where it is used.
-
-**The one bar that is not small.** If the quartics are of order one, the one-loop expansion's parameter is
-$1/16\pi^{2}$ times an order-one number, and the leading-log treatment is a truncation rather than an
-approximation. The case's numbers are only as good as the quartics are small, and the corpus's declared values
-are small.
-
 ## The Lattice in a Table
 
 **The deletion lattice.** The corpus's cases are the vertices of a hypercube whose axes are the coefficients set
@@ -136,32 +116,6 @@ coefficient-vertices and one phase-vertex, and the case's relation to the broken
 formula to a solution. That is why the case's articles can say "below $M_{\mathrm{VR}}$ this belongs to the
 restructuring" and mean it structurally.
 
-## Each Approximation's Bar, Quantified
-
-**The four approximations and their sizes.** The case's results all carry one of four error bars, and the
-article's job is to attach the right one.
-
-| approximation | small parameter | its size at the corpus's values |
-| --- | --- | --- |
-| one loop | $\lambda_{i}/16\pi^{2}$ | $10^{-2}$ for $\lambda\sim1$, $10^{-4}$ for $\lambda\sim0.1$ |
-| leading log | $1/\lvert\ln(\phi_{*}/\mu)\rvert$ | $1/(2/\lambda)$ — large only when $\lambda$ is small |
-| large $\mu_{s}$ | $\lambda\phi^{2}/\mu_{s}$ | $10^{-2}$ if $\mu_{s}\sim100\phi^{2}$ |
-| direction independence of $B$ | $\Delta B/\Delta A$ | $\sim1$ — this one is *not* small |
-
-**Why the fourth is different.** The first three are controlled by a coupling or a ratio and shrink when the
-corpus's parameters are chosen sensibly. The fourth is a ratio of two numbers of the same order — the finite part
-and the coefficient — and it does not shrink. So a computation that keeps $A$ and drops $B$ is not making a
-controlled approximation; it is making an uncontrolled one whose error is of order unity in the exponent. The
-honest statement is the one the effective-theory article makes: the direction rule needs $B$, and $B$ is
-scheme-dependent, so the direction's selection has a scheme-dependent piece at the order where $A$ and $B$
-compete.
-
-**The bars' bookkeeping.** Each article in the category declares which of the four it uses. The origin and the
-fields articles use none — they are exact statements about the Lagrangian. The solutions article uses the tree
-approximation and declares it. The coefficient article is one-loop exact and leading-log approximate. The
-effective-theory article uses all four and is the only one that has to. That distribution is the category's
-answer to "how accurate is this", and it is more informative than a single number would be.
-
 ## What the Article Does Not Do
 
 It does not re-derive the sibling cases' counts, which their own articles fix. It does not compute the
@@ -175,16 +129,15 @@ parent and the case is computing a family the corpus does not name.
 3. $\mu_{\Xi}$ owns row $4$, so the case is a point and owes no error bar.
 4. The limit reading would keep terms of order $\mu_{\Xi}$; the case does not.
 5. The four corners compose deletions and change the counts as the lattice says.
-6. Each approximation has its own bar, stated in the table.
+6. The lattice is an order generated by single deletions, and each corner is a composition of them.
 7. The lattice is a partial order without a metric.
 
 ## Summary
 
 The case is a point of a partial order, not a limit of its parent: the coefficient owns a row, the row is
-deleted, and no correction of order $\mu_{\Xi}$ survives. Around it sit four sibling leaves, four corners that
-compose further deletions, and a set of approximations each with its own error bar. The article's rule is the one
-the category repeats: the deletion is exact and the approximations are the computation's, and the two are never
-quoted as one number.
+deleted, and no correction of order $\mu_{\Xi}$ survives. Around it sit four sibling leaves and four corners that
+compose further deletions. The article's rule is the one the category repeats: the deletion is exact, it owes no
+error bar, and the counts move by exactly the rows the deleted coefficient owned.
 
 ## Summary of Notation
 
@@ -196,6 +149,5 @@ quoted as one number.
 
 ## Further Reading
 
-- [The Particular Cases and Approximations Above $M_{\mathrm{VR}}$](particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). The parent's version of the rule.
-- [The Particular Cases and Approximations of the Case With No Force](the-particular-cases-and-approximations-of-the-case-with-no-force.html). The sibling lattice.
+- [The Particular Cases Above $M_{\mathrm{VR}}$](the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). The parent's version of the rule.
 - [Origin of the Model: The Massless-Traceless Value](origin-of-the-model-the-massless-traceless-value.html). The five leaves' physics.

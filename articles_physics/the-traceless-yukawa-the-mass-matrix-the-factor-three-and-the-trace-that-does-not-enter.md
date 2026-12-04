@@ -241,5 +241,5 @@ The case's mass matrix is the traceless part of the scalar times $y$. On the ref
 ## Further Reading
 
 - [The Field Equation of the Traceless-Yukawa Case](the-field-equation-of-the-traceless-yukawa-case.html). Where the mass matrix comes from.
-- [The Particular Cases and Approximations of the Traceless-Yukawa Case](the-particular-cases-and-approximations-of-the-traceless-yukawa-case.html). The tie and the corners, placed.
+- [The Particular Cases of the Traceless-Yukawa Case](the-particular-cases-of-the-traceless-yukawa-case.html). The tie and the corners, placed.
 - [Biquaternion Universe Primordial Model Traceless-Yukawa](../physics.html). The category.

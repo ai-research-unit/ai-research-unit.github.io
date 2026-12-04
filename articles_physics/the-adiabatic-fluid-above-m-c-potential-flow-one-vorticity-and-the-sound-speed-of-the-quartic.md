@@ -111,7 +111,7 @@ p_{k}=\frac{\partial V}{\partial\rho_{k}},
 c_{s}^{2}\Big|_{\text{label }k}=\tfrac12\frac{\partial^{2}V}{\partial\rho_{k}^{2}},
 $$
 
-so in the eigenvalue chart the sound speed is half the Hessian's eigenvalue — the $\tfrac12$ is the label equation's — and the corner's contribution is that it is evaluated at an amplitude and not at the vacuum. In the canonically normalised amplitude the two coincide and $c_{s}^{2}=V''$, which is how [the corner](wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html) prints it. On the trace direction, in the canonically normalised trace amplitude,
+so in the eigenvalue chart the sound speed is half the Hessian's eigenvalue — the $\tfrac12$ is the label equation's — and the corner's contribution is that it is evaluated at an amplitude and not at the vacuum. In the canonically normalised amplitude the two coincide and $c_{s}^{2}=V''$, which is how [the corner](../articles_internal/archives/Approximations/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html) prints it. On the trace direction, in the canonically normalised trace amplitude,
 
 $$
 V(c)=\tfrac12\bigl(\mu_{\Xi}+4\mu_{s}\bigr)c^{2}+\tfrac12\Lambda_{4}c^{4},
@@ -191,5 +191,5 @@ The quartic's sound speed is $\mu_{\Xi}+4\mu_{s}+6\Lambda_{4}c^{2}$ on the trace
 - [The Adiabatic Action Above $M_{\mathrm{VR}}$](the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase.html). The eikonal functional this flow is the gradient of.
 - [The Adiabatic Field Equations Above $M_{\mathrm{VR}}$](the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html). The equations whose real part is this Hamilton–Jacobi equation.
 - [The Tree-Level Fluid Above $M_{\mathrm{VR}}$](the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays.html). The same Hessian at zero amplitude.
-- [WKB and Eikonal Above $M_{\mathrm{VR}}$](wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html). The corner's own statement.
+- [WKB and Eikonal Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html). The corner's own statement.
 - [Five Steps from a Lagrangian to Fluid Equations](five-steps-from-a-lagrangian-to-fluid-equations.html). The test a fluid equation has to pass.

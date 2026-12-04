@@ -279,5 +279,5 @@ resembles.
 
 - [The Neighbouring Objects of QCD: The Enlarged Carrier, the Octonions, and the Primordial $\mathrm{SU}(4)$](the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su-4.html). The nearest neighbour's own list.
 - [The Neighbouring Objects of the Case With No Force](the-neighbouring-objects-of-the-case-with-no-force.html). The sibling leaf's list.
-- [The Particular Cases and Approximations of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Lattice](the-particular-cases-and-approximations-of-the-no-scalar-case.html). The case's own leaves.
+- [The Particular Cases of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Theta-Zero Case](the-particular-cases-of-the-no-scalar-case-pure-yang-mills-the-free-layer-the-chiral-limit-and-the-theta-zero-case.html). The case's own leaves.
 - [No Confinement Above $M_{\mathrm{VR}}$](no-confinement-above-m-c.html). The phase statement the refusals rest on.

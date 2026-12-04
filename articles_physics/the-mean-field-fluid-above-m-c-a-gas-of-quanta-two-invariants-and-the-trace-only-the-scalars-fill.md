@@ -91,7 +91,7 @@ $$
 
 So the fluid's state space is two-dimensional at leading order in $1/N$, and the equation of state is a function on that plane — **a surface, not a curve.**
 
-What collapses it to a curve is the distribution and not the theory. A thermal bath picks a point; a coherent mode picks a trajectory; **the phase itself picks nothing**, which is [the corner article](mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html)'s refusal stated in the fluid's variables.
+What collapses it to a curve is the distribution and not the theory. A thermal bath picks a point; a coherent mode picks a trajectory; **the phase itself picks nothing**, which is [the corner article](../articles_internal/archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html)'s refusal stated in the fluid's variables.
 
 The third invariant is absent at leading order and present at the next, and the reason is the factorisation: $\operatorname{tr}\Xi^{4}$ becomes $u^{2}$ at $O(1/N^{0})$ and its deviation is the $1/N$ correction, which is a third independent combination. So the plane is a leading-order statement and the full state space is larger, and a reader who takes the two-invariant plane as exact has taken the corner for the theory.
 
@@ -103,7 +103,7 @@ $$
 \ell=\frac{1}{\sqrt{\mu_{\Xi}}}\approx5.0\times10^{-21}\ \mathrm{m},
 $$
 
-the scalar's Compton wavelength at $M_{\mathrm{VR}}$, as [the corner](mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html) states it. Below that scale the mean field's uniformity fails and the gradient expansion is what carries the physics; above it a gas description with uniform $V(u,w)$ is the right one.
+the scalar's Compton wavelength at $M_{\mathrm{VR}}$, as [the corner](../articles_internal/archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html) states it. Below that scale the mean field's uniformity fails and the gradient expansion is what carries the physics; above it a gas description with uniform $V(u,w)$ is the right one.
 
 The statement is the corner's and it is worth one sentence of caution. The number is the corner's, read at $M_{\mathrm{VR}}$ and not a value of $\mu_{\Xi}$; the corpus has no value for $\mu_{\Xi}$ anywhere, and [the mass content](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html) says so. So $\ell$ is an illustration of a formula and not a prediction.
 
@@ -143,6 +143,6 @@ The state space is the two-invariant plane at leading order in $1/N$, and the eq
 
 - [The Mean-Field Action Above $M_{\mathrm{VR}}$](the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n.html). The effective potential whose derivatives these pressures are.
 - [The Mean-Field Gap Equation Above $M_{\mathrm{VR}}$](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html). Why the saddle is trivial and the phase is a gas.
-- [Mean Field Above $M_{\mathrm{VR}}$](mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html). The corner, with the identity and the refusals.
+- [Mean Field Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html). The corner, with the identity and the refusals.
 - [The $\mathrm{SU}(4)$ Fluid Equations](su4-fluid-equations-from-the-primordial-action.html). The label chart and the four pressures of the broken phase.
 - [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). The trace's classical zero and its quantum source.

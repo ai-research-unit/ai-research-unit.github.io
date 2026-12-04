@@ -276,7 +276,7 @@ and the article says so with the neighbour that would have made each name plausi
 
 ## Further Reading
 
-- [Reducing the Complete Primordial Density to Its Cases](tree-of-cases-from-primordial-model.md). The tree this article reads.
+- The internal note *Reducing the Complete Primordial Density to Its Cases: The Full Expression, the Row Surgery, and the Particular Cases*. The tree this article reads.
 - [The Broken Vacuum](the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html). The matrix direction $iD$ and the negative minimum.
 - [The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html). $\kappa$ and the factor three.
 - [Five Quartics and Three Cubics Above $M_{\mathrm{VR}}$](five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits.html). What a matrix admits and a doublet does not.

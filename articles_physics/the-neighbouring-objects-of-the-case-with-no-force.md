@@ -191,5 +191,5 @@ Three refusals and one contrast close the category. The massive vector is refuse
 
 - [The De-Gauging of the Standard Model Display](origin-of-the-model-the-de-gauging.html). The below-VR contrast.
 - [The Fluid Equations of the Case With No Force](the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities.html). The fifteen linking numbers.
-- [Particular Cases and Approximations of the Case With No Force](the-particular-cases-and-approximations-of-the-case-with-no-force.html). The branch these refusals sit beside.
+- [The Particular Cases of the Case With No Force](the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves.html). The branch these refusals sit beside.
 - [Biquaternion Universe Particle Primordial Model Force-Free](../physics.html). The category.

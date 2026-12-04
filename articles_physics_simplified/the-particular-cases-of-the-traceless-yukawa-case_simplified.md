@@ -1,6 +1,6 @@
-# __The Particular Cases and Approximations of the Traceless-Yukawa Case (simplified)__
+# __The Particular Cases of the Traceless-Yukawa Case (simplified)__
 
-----> <a href="../articles_physics/the-particular-cases-and-approximations-of-the-traceless-yukawa-case.html">Full version of this article</a>
+----> <a href="../articles_physics/the-particular-cases-of-the-traceless-yukawa-case.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The Yukawa branch has three leaves — no Yukawa $(9,6,7,3)$, traceless $(10,7,8,4)$, trace $(10,7,8,4)$ — and the tie is a coefficient relation, not a leaf. The printed traceless row is not the $y'\to0$ limit of the parent's block but its traceless projection, and the two agree only where $\operatorname{tr}\Xi=0$.
@@ -38,17 +38,6 @@ $g_{4}=0$, $y'=0$: ten rows, two types, seven constants.
 - Ten rows: the gauge rows stay as free kinetic terms.
 - Two types: the quartic and the surviving Yukawa.
 - Seven constants: the gauge parameter $\zeta$ is no longer a parameter of an interacting gauge sector.
-
-### 5. The approximations
-
-| approximation | what it keeps |
-|---|---|
-| tie at $\tau=0$ | $\Xi_{0}=\Xi$, so the case and the matrix operator agree |
-| force-free corner | the quartic and one Yukawa, no connections |
-| tree level | the ten rows and their coefficients |
-| derivative cut | dimension four, the case inside it |
-| mean field | the trace condition's four-mass sum rule |
-| WKB, eikonal | the adiabatic response of fermions to $y\Xi_{0}$ |
 
 ## At a Glance
 

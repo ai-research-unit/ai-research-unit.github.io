@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The mean-field corner](mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html) states that its free energy is a function of two invariants and that the mean field is zero. Which action does that corner evaluate, what does "large $N$" do to the potential, and what is the size of the correction it neglects?
+**The question.** [The mean-field corner](../articles_internal/archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html) states that its free energy is a function of two invariants and that the mean field is zero. Which action does that corner evaluate, what does "large $N$" do to the potential, and what is the size of the correction it neglects?
 
 **The answer.**
 
@@ -91,7 +91,7 @@ The comparison the corpus makes is with $N=3$, where the corresponding numbers a
 
 What the quarter is not. It is not an error bar on a prediction — **nothing here is compared with data** — and it is not a coupling: it is the dimension of the colour trace's inverse. A reader who reads $25\%$ as an uncertainty has read it as the wrong kind of number; it is the size of the term the corner drops.
 
-**The honest sentence.** The mean-field corner is good to about a quarter, and the quarter is a property of the gauge group's rank and not of the regime. That is unusually clean for a corner, and it is why [the corner article](mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html) leads with the number.
+**The honest sentence.** The mean-field corner is good to about a quarter, and the quarter is a property of the gauge group's rank and not of the regime. That is unusually clean for a corner, and it is why [the corner article](../articles_internal/archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html) leads with the number.
 
 ## The Mean Field Is Zero, and That Is the Action's Statement
 
@@ -143,7 +143,7 @@ The neglected correction is $1/N=25\%$, and it measures the truncation's size an
 
 ## Further Reading
 
-- [Mean Field Above $M_{\mathrm{VR}}$](mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html). The corner and its refusals.
+- [Mean Field Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html). The corner and its refusals.
 - [The Mean-Field Gap Equation Above $M_{\mathrm{VR}}$](the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n.html). The saddle solved and the fluctuations.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The finite-$N$ invariants the corner merges.
 - [The One-Loop Effective Potential](the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html). The trace-log's content, computed.

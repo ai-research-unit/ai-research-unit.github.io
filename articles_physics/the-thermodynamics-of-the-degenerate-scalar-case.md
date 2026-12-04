@@ -220,6 +220,5 @@ the deletion is the missing shoulder of one unit at the higher temperature.
 
 ## Further Reading
 
-- [The Thermodynamics of the Primordial Model](the-thermodynamics-of-the-primordial-model-and-the-boltzmann-suppression-that-does-not-occur.html). The parent's content and the suppression that does not occur.
 - [The Fluid Equations of the Degenerate-Scalar Case](the-fluid-equations-of-the-degenerate-scalar-case.html). The same content as a fluid.
 - [The Solutions of the Degenerate-Scalar Case](the-solutions-of-the-degenerate-scalar-case.html). The one mass this bath counts.

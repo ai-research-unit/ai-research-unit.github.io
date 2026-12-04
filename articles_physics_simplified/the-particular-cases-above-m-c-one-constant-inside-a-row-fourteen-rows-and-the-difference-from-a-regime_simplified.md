@@ -1,6 +1,6 @@
-# __Particular Cases and Approximations Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime (simplified)__
+# __The Particular Cases Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime (simplified)__
 
-----> <a href="../articles_physics/particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">Full version of this article</a>
+----> <a href="../articles_physics/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Of the ten constants exactly one — $g_4$ — multiplies a piece inside rows $1$, $2$ and $3$ rather than being the coefficient of a row, the other fourteen are the coefficients of eight rows, and that single fact decides which particular cases exist, which shorten the expression, and why the force-free case is the only one that leaves the eleven rows standing.
@@ -30,9 +30,9 @@ The first three rows are ordinary cases, each shortening the display by deleting
 
 First, the row list cannot shrink: $g_4$ multiplies pieces inside three rows, so its value empties those pieces and leaves the rows — eleven before, eleven after, and no rearrangement of the display changes that. Second, the simplification is a factorisation: the case separates into four blocks — the fifteen abelian connections, the eight Weyl fields, the scalar potential, the Yukawa coupling — and only the Yukawa block carries two different fields, so all fourteen remaining constants sit in two blocks instead of four, the gauge and fermion blocks holding no parameter at all. Third, the algebra changes and the content does not: the structure constants leave the curvature, the local symmetry becomes fifteen commuting phase rotations, and global $\mathrm{SU}(4)$ survives and keeps the quartet index contracting in rows $2$, $3$, $10$ and $11$. The count for reference: seven interaction types become two, ten constants become fourteen, four constant blocks become three, and the eleven rows are untouched.
 
-### 5. The four absences are approximations, not cases
+### 5. The four absences are not cases
 
-No electroweak sector: the phase has one simple group and no second factor, so there is no $W$, no $Z$ and no photon in it, and acquiring one means acquiring a second factor — a change of group and not a value. No strong sector: one simple group admits no separate eight-dimensional factor, $\mathfrak{su}(4)$ having no $\mathfrak{su}(3)$ ideal, so no eight of the fifteen is a sector of its own, and reaching $\mathrm{SU}(3)$ means taking a vacuum, which belongs to the restructuring. No flavour mixing beyond one matrix: the eight Yukawa numbers are two matrices on the copy index and the corpus writes the tie $y'=\tfrac14y$, and a second independent matrix is a change of ledger, since the census admits one bilinear per structure type. No scale: $\mu_{\Xi}$ is a coefficient and not a vacuum expectation, and $M_{\mathrm{VR}}$ enters the expression nowhere, so acquiring a scale means acquiring a condensate. Each of the four is an approximation in the only sense that matters here — none can be reached by a value, which is why they are listed as absences rather than filed as cases.
+No electroweak sector: the phase has one simple group and no second factor, so there is no $W$, no $Z$ and no photon in it, and acquiring one means acquiring a second factor — a change of group and not a value. No strong sector: one simple group admits no separate eight-dimensional factor, $\mathfrak{su}(4)$ having no $\mathfrak{su}(3)$ ideal, so no eight of the fifteen is a sector of its own, and reaching $\mathrm{SU}(3)$ means taking a vacuum, which belongs to the restructuring. No flavour mixing beyond one matrix: the eight Yukawa numbers are two matrices on the copy index and the corpus writes the tie $y'=\tfrac14y$, and a second independent matrix is a change of ledger, since the census admits one bilinear per structure type. No scale: $\mu_{\Xi}$ is a coefficient and not a vacuum expectation, and $M_{\mathrm{VR}}$ enters the expression nowhere, so acquiring a scale means acquiring a condensate. None of the four can be reached by a value, which is why they are listed as absences rather than filed as cases.
 
 ### 6. The ledger of cases: which values are worth taking
 
@@ -44,7 +44,7 @@ $g_4=0$ is exact, does not shorten the display, changes the algebra, and is writ
 2. $g_4$ is the one constant of fifteen that sits inside rows rather than owning one, entering as the factor of the interaction pieces in rows $1$, $2$ and $3$.
 3. Zeroing an owned coefficient deletes its rows, while zeroing $g_4$ deletes none and empties three interiors, killing five of the seven interaction types.
 4. In the force-free case the row list stays at eleven, the case factorises into four blocks with the fourteen remaining constants in two, and the local symmetry becomes fifteen commuting phase rotations with global $\mathrm{SU}(4)$ surviving.
-5. The absent electroweak sector, strong sector, second Yukawa matrix and scale are approximations rather than cases because no value reaches them, and $\zeta$ and $\theta_4$ are values worth taking in no article at all.
+5. The absent electroweak sector, strong sector, second Yukawa matrix and scale are not cases because no value reaches them, and $\zeta$ and $\theta_4$ are values worth taking in no article at all.
 
 ## One-Sentence Version
 

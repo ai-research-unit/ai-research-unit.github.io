@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The classical corner above $M_{\mathrm{VR}}$](tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html) states that the corner deletes no row and carries the error $\alpha_4/\pi$. Which action does that corner compute with, term by term, what does this action fix exactly, and what does it leave free?
+**The question.** [The classical corner above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html) states that the corner deletes no row and carries the error $\alpha_4/\pi$. Which action does that corner compute with, term by term, what does this action fix exactly, and what does it leave free?
 
 **The answer.**
 
@@ -17,7 +17,7 @@ Three kinds of statement, and the article separates them. The **spectrum** is fi
 
 **The scope.** Above $M_{\mathrm{VR}}$ only. The group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, the content is fifteen connections, eight Weyl fields and one Hermitian $4\times4$ scalar, and the coefficients are the fifteen of [the complete Lagrangian density](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). **No condensate appears anywhere below**, and no mass is read off an expectation value.
 
-What this article is not. It is not [the corner article](tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html) again. That article says what the cut costs; this one writes the object the cut acts on and reads its content out: the rows at their tree values, the quadratic form and its sixteen eigenvalues, and the one relation between two vertices that the tree theory fixes and a loop moves.
+What this article is not. It is not [the corner article](../articles_internal/archives/Approximations/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html) again. That article says what the cut costs; this one writes the object the cut acts on and reads its content out: the rows at their tree values, the quadratic form and its sixteen eigenvalues, and the one relation between two vertices that the tree theory fixes and a loop moves.
 
 The received letters, recorded once. The literature writes the canonical scalar φ; this article writes $\xi$.
 
@@ -36,7 +36,7 @@ The received letters, recorded once. The literature writes the canonical scalar 
 | $10$ | $y_{\alpha\beta}\bar\xi_{\alpha}\Xi_{0}\xi_{\beta}+\text{h.c.}$ | $\xi,\Xi$ | $4$ | $\bar\xi\xi\Xi$, traceless |
 | $11$ | $y'_{\alpha\beta}(\operatorname{tr}\Xi)\bar\xi_{\alpha}\xi_{\beta}+\text{h.c.}$ | $\xi,\Xi$ | $4$ | $\bar\xi\xi\Xi$, trace |
 
-Rows $4$ and $5$ are the only ones whose operator is below four, and the row is still dimension four because the coefficient carries the deficit. That is a fact about the potential and not about the cut: a mass term sits at the ceiling rather than under it, which is the point [the derivative cut](the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html) makes about ceilings.
+Rows $4$ and $5$ are the only ones whose operator is below four, and the row is still dimension four because the coefficient carries the deficit. That is a fact about the potential and not about the cut: a mass term sits at the ceiling rather than under it, which is the point [the derivative cut](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html) makes about ceilings.
 
 One row per kinetic structure and one row per invariant, and no row is a loop. A loop is a correction to a coefficient and to a Green's function; it is not a monomial the census admitted. So the tree action and the action are the same list of monomials, and a reader who expects the tree action to be shorter has expected a truncation where there is an evaluation.
 
@@ -171,9 +171,9 @@ It fixes two statements exactly. The quadratic form gives sixteen masses from tw
 
 ## Further Reading
 
-- [Tree Level Above $M_{\mathrm{VR}}$](tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html). The corner this action is read in, and its error bar.
+- [Tree Level Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html). The corner this action is read in, and its error bar.
 - [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html). The eleven rows as written.
 - [The Mass Content Above $M_{\mathrm{VR}}$](the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html). Why one sector cannot be massive, one is not, and one is.
 - [The Primordial Potential](the-primordial-potential-one-symmetric-minimum-above-m-c.html). The quadratic form's two blocks and the branch structure.
 - [The Primordial Coupling](the-primordial-coupling.html). $b_{0}=\tfrac{34}{3}$ and the running the corner deletes.
-- [Classical Relativity: The Corner with No Quanta](classical-relativity-the-corner-with-no-quanta.html). The same move below $M_{\mathrm{VR}}$.
+- [Classical Relativity: The Corner with No Quanta](../articles_internal/archives/Approximations/classical-relativity-the-corner-with-no-quanta.html). The same move below $M_{\mathrm{VR}}$.

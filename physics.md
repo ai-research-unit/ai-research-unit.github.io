@@ -756,7 +756,7 @@
 ### The Solutions
 
 <!-- the equation above solved. A solution is the equation on a stated background, not a case: a case is
-     a deletion of rows and stands in *The Particular Cases and Approximations*; a solution is what the
+     a deletion of rows and stands in *The Particular Cases* and *Approximations*; a solution is what the
      equation gives once the background is fixed. To write: the free solutions of the three carriers, the
      exact backgrounds, the step and barrier problems, the bound states and the external-field solutions.
      A carrier band states its own solutions where the carrier is fixed. -->
@@ -1771,7 +1771,7 @@
 <!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
      the model declines; each is stated with the row or the limit that removes it. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
 <!-- the machinery every case in the corpus uses, at no group and with no model's numbers. A regime is a corner of this
      machinery, not a second kind of statement: **a case deletes and is exact, an approximation truncates and owes an
@@ -1781,7 +1781,7 @@
      comes first** because a deletion carries no error, and it ends with the corners that follow from the algebra and not
      from the numbers — force-free, massless, single-group — which every model has before it has been given a
      single parameter. **The approximation half follows**, and its subject is the ratio: six coordinates, a path through
-     them, and a fifth column. **The worked instances are the sections below**, *The Particular Cases and Approximations*
+     them, and a fifth column. **The worked instances are the sections below**, *The Particular Cases* and *Approximations*
      of the primordial model and of the Standard Model, which apply this machinery with their own numbers and do not
      restate it. **And why the centre is called the classical sector rather than *a* classical sector: five independent structures — the commutant, the fixed set of the inner automorphisms, the common kernel of the derivations, factorisation of the plain form, and the scalar matrices — all select the one line, and the central-idempotent count $c^2=c$ leaves only $0$ and $\mathrm I$, so there is no central projection and no intrinsic superselection** -->
 
@@ -1810,15 +1810,10 @@ closure adds no row anywhere and supplies one function, and that is the only col
 the gauge excluded, and the closure's input, derived or supplied — and four checks. An approximation's ledger is this
 ledger plus a fifth column, the error. -->
 
-<a href="articles_physics/the-coordinates-of-an-approximation-ratios-not-parameters.html">The Coordinates of an Approximation: Ratios, Not Parameters</a>
-<!-- the approximation half's subject is the ratio: a parameter is set and a ratio is sent, and only the second owes an
-error bar. Six coordinates, independent, with the couplings split and the multiplicity carrying its gradient; and two
-pairs that do not commute, so that a corner is a path and the path is part of the result. -->
+### Approximations
 
-<a href="articles_physics/when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed.html">When a Limit Is Not a Corner: One-Sided, Void, Swallowed and Reversed</a>
-<!-- the four ways a limit fails to be a corner: it exists on one side only, it does not exist or its ratio is of order
-one, its error bar exceeds its correction, or it reverses the sign of the effect. Each has a ledger signature and a
-repair, and the fifth column is where a reader sees all four. -->
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
 
 ## Biquaternion Universe Primordial Model
 
@@ -1833,7 +1828,7 @@ repair, and the fifth column is where a reader sees all four. -->
      sections 2 and 3 and the chain of sections 7, 8 and 12, not a second category. The content
      and density sections are grouped by carrier: Spin 1, Spin 1/2 and Spin 0. **The section
      order is the generic architecture's**, from *Origin of the Model* to
-     *The Particular Cases and Approximations*; the worked action, field equation, force, apparatus,
+     *The Particular Cases* and *Approximations*; the worked action, field equation, force, apparatus,
      applications, fluid and thermodynamics are in this category, and the separate particular-case
      categories hold the approximations. **The count is 64 articles**: 24 from the old content
      category, 28 from the old PMEFT category, 10 from the old relativistic quantum category, the
@@ -2232,7 +2227,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 ### The Solutions
 
 <!-- the equations above solved. A solution is the equation on a stated background, not a case: a case is
-     a deletion of rows and stands in *The Particular Cases and Approximations*. To write: the exact
+     a deletion of rows and stands in *The Particular Cases* and *Approximations*. To write: the exact
      solutions of the primordial system — the vacuum, constant configurations, plane waves and the
      homogeneous roll — and the soliton the algebra cannot write. -->
 
@@ -2464,13 +2459,13 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
      the model declines; each is stated with the row or the limit that removes it. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
 <!-- **The section is the ledger of what a case deletes.** Six articles: the overview, the tree level, WKB and eikonal, the derivative cut, the mean field and the large-coupling corner.
      The detailed cases are the separate categories below; this section states the rule and the
      counts, not the case's own work. -->
 
-<a href="articles_physics/particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">Particular Cases and Approximations Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a>
+<a href="articles_physics/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">The Particular Cases Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a>
 <!-- the category's account of what a case is, and the placement argument every case in the category below rests on.
      **The distinction first**: a case fixes a value and is exact, an approximation names a regime and has a
      remainder, and the testable difference is what is missing and why — nothing in a case that a constant did not
@@ -2487,77 +2482,10 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      any constant reaches a $W$, an octet, a second Yukawa matrix or a scale. And **the ledger of cases**, six
      rows, two of them marked not worth taking because $\zeta$ is a gauge choice and $\theta_{4}$ an exact form. -->
 
-<a href="articles_physics/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html">Tree Level Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, and the Error $\alpha_4/\pi$ Between $0.43\%$ and $1.85\%$</a>
-<!-- **the classical corner above VR, and it deletes nothing.** A loop is not a row, so the loop cut is the identity on the
-     display: eleven rows, seven types and ten constants before and after, and the article's subject is the
-     silent choice the census already made. **What the corner deletes is the correction that is not a row**, and
-     the three are named — the running with $b_0=\tfrac{34}{3}$, the one-loop potential with coefficient
-     $(9\lambda_{1}^{2}-\tfrac12y^{4})/(16\pi^{2})$, and the trace anomaly — with their articles. **What it
-     keeps**: the sixteen tree masses, fifteen at $\mu_{\Xi}$ and the trace at $\mu_{\Xi}+4\mu_{s}$; the ratio
-     $g_{AAAA}=g_{AAA}^{2}$, which is this phase's analogue of $g=2$; and all seven types. **The error bar**:
-     $\alpha_4/\pi=1.85\%$ at $M_X$ and $0.53\%$ at $M_{P}$, and the corner improves with energy because the
-     coupling falls — the opposite direction from the broken phase's classical corner, which is the one place the
-     above-VR reading inverts the below-VR one. **What it cannot do**: no running, no anomaly, no width, no
-     matching, no vacuum energy, and no non-relativistic companion, since $46$ of $62$ degrees of freedom are
-     massless and the Thomas term has no carrier. -->
+### Approximations
 
-<a href="articles_physics/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">WKB and Eikonal Above $M_{\mathrm{VR}}$: The Adiabatic Corner of the Sixteen Scalars, and the Helicity That Does Not Precess</a>
-<!-- **the adiabatic corner above VR, with two of its three products and one of those not new.** The phase and the transport
-     survive for the sixteen scalars, because the corner needs only a slowly varying action; **the spin does not
-     survive at all**, because all eight Weyl fields are massless, so the spin is the helicity, helicity is
-     conserved by the vector-like coupling, and the BMT equation has no rest frame to be written in. **The eikonal
-     survives as a formula and has no potential to apply to**: $\chi=-\frac{2\pi}{h v}\int V\,dz$ is defined, and the
-     only background that gives a connection a potential is one that breaks $\mathrm{SU}(4)$ — the restructuring's
-     work — while the identity direction commutes with all fifteen, so a uniform identity background exerts no
-     force. **The exact island shrinks to the free theory**, since the primordial potential is quartic and the WKB
-     series does not terminate for a quartic; the one exact case is the quadratic truncation at the origin, where
-     the corner is unnecessary. **And the error bar is the velocity coordinate inverted**: for a massive scalar whose
-     only scale is its Compton wavelength, $\varepsilon=\lambda/(\frac{h}{2\pi mc})=1/(\gamma\beta)$, so the adiabatic
-     corner and the scalar non-relativistic corner count one number twice. The adiabatic corner is therefore not a
-     new corner for the massive sector, and its genuinely new half is empty. -->
-
-<a href="articles_physics/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html">The Derivative Cut Above $M_{\mathrm{VR}}$: Eleven Rows as the Dimension-Four Truncation, and a Scale the Phase Does Not Name</a>
-<!-- **the derivative cut above VR, and here it is the category's premise rather than a corner beside the others.** Every one of
-     the eleven rows is dimension four or below, so the number eleven is a result of this cut, and so are the seven
-     types and the absence of the Pauli term and the four-fermion term — **their absence is a statement about the cut
-     and not about a symmetry**, which is the point the article makes twice. **The table gives the dimension of each
-     row**, with rows $4$ and $5$ the only ones below four, so that the cut is a ceiling and not a floor. **The
-     tower** is four named operators — the Pauli term and $\bar\xi\xi\operatorname{tr}\Xi^{2}$ at five, the
-     four-fermion and $F^{3}$ terms at six. **And the error bar has no value**: the neglected term is $(E/\Lambda)^{2}$,
-     $\Lambda$ is not a parameter of the phase, and *no scale* is one of the four absences, so the corner can say
-     $\Lambda>M_X$ and nothing more. **The broken phase's version has a floor, $\Lambda>M_W$, because the $W$ is in
-     the content**; above VR the content is complete by construction and nothing bounds the tower from below. Two
-     evaluations are printed: $3.6\times10^{-28}$ at $\Lambda=M_{P}$, and $1$ at $\Lambda=M_X$, which excludes the
-     second. -->
-
-<a href="articles_physics/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html">Mean Field Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants, and the Trace That Only the Scalar Sector Fills</a>
-<!-- **the large-$N$ corner above VR, with a worse expansion parameter and no order parameter.** $N=4$ because the
-     group is $\mathrm{SU}(4)$, so $1/N=25\%$ against colour's $33\%$, and the article quotes the lattice's rule
-     unchanged: a $1/N$ corner warns about which terms are leading and never bounds a number, and above VR the warning
-     is louder. **The identification $N=4$ is named as the corner's one modelling choice**, not as a result. **The mean
-     field is the zero matrix**, because $\mu_{\Xi}>0$ makes $\Xi=0$ the only homogeneous stationary point, so the
-     corner describes a gas of quanta and not a condensate, and the direction $D$ does not appear in the free energy.
-     **The trace is derived rather than asserted**: from $\Theta_{00}=\tfrac12\sum_{i}\dot\Xi_{i}^{2}+V$ and
-     $\Theta_{\imath\imath}=\tfrac12\sum_{i}\dot\Xi_{i}^{2}-V$, $\rho-3p=4V-\sum_{i}\dot\Xi_{i}^{2}$ — so
-     $2\sum m_{i}^{2}\Xi_{i}^{2}$ for a static quadratic configuration, zero for a bath of massless quanta, and
-     neither for a single coherent mode, which is the correction a reader of the broken-phase fluid articles needs.
-     **Only the scalar sector fills the trace**, since no connection and no Weyl field has a mass term. **Two invariants
-     and sixteen components**, so a thermodynamic calculation is two-dimensional; the gradient scale is the Compton
-     wavelength $5.0\times10^{-21}\ \mathrm{m}$. **What it refuses**: an equation of state beyond that identity, a
-     condensate, a vortex and a directional sound speed, all of which need a nonzero order parameter. -->
-
-<a href="articles_physics/the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html">The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$</a>
-<!-- **the non-perturbative corner above VR, and it is empty.** Three ingredients a non-perturbative corner needs and none of them
-     present: a coupling that grows — $\alpha_4$ falls, $b_0=\tfrac{34}{3}>0$ — a condensate, and a confining group.
-     **The weights**: $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$ at $M_X$ and $4.2\times10^{-166}$ at $M_{P}$, against
-     QCD's $7.5\times10^{-24}$ at $m_Z$, so the winding sectors exist, $\pi_3(\mathrm{SU}(4))=\mathbb Z$, and the
-     tunnelling between them does not. **The angle is removable twice over**: the census removes $\theta_4$ because it
-     is a total derivative, and the phase removes it again because every fermion is massless, so a chiral rotation
-     shifts it and changes no correlation function — **the phase has no $CP$ violation at all rather than a suppressed
-     one**, and the strong $CP$ problem is created by the restructuring and not inherited from above. **Four refusals**:
-     confinement, a chiral condensate, the $\eta'$ through Witten–Veneziano, and the soliton the algebra cannot write.
-     **And the inversion worth the article**: below VR this is the uncontrolled corner, above VR it is the best
-     bounded one, because a corner that is empty is easier to be honest about than a corner that is large. -->
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
 
 ## Biquaternion Universe Primordial Model Force-Free
 
@@ -3099,36 +3027,30 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      topological mass by being a total derivative; and the contrast with the Standard Model free layer, stated
      as one paragraph and one table. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
-<!-- **The section is the ledger of what a case deletes and what an approximation truncates, and the case sits inside
-     both tables.** *What a case is*: a value fixed exactly, with no remainder — this category is the case
-     $g_{4}=0$, and its remainder is zero rather than small. *What an approximation is*: a regime with an error bar,
-     and the approximation corners above $M_{\mathrm{VR}}$ are the parent's — tree level, WKB and eikonal, the
-     derivative cut, the mean field and the large-coupling corner — read here at $g_{4}=0$. **Three of the five
-     read trivially**: the derivative cut is unchanged (it is the category's premise, not a corner); the tree-level
-     corner still deletes no row, and its error is now the quartic and Yukawa correction alone; the large-coupling
-     corner is empty, as it is in the parent, and at $g_{4}=0$ it is empty twice over, the coupling being its
-     variable. **The other leaves of the coupling branch** — the global matter case, the scalar-matrix model and
-     the three free prototypes — are the case tree's, and the section states where this category sits among them:
-     first, because it fixes the coupling before any other constant. -->
+<!-- **The shelf is cases only.** A case is a value fixed exactly, with no remainder — this category is the case
+     $g_{4}=0$ — and an approximation is a regime with an error bar; the approximation corners of the phase above
+     $M_{\mathrm{VR}}$ are the parent's and stand outside this shelf. **Two slots**: the first cites the parent's
+     ledger of what zeroing a coefficient deletes, which is the account this category's case is read from; the second
+     gives the case its own pages, the coupling branch and its four leaves. -->
 
-<a href="articles_physics/particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">Particular Cases and Approximations Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a>
+<a href="articles_physics/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">The Particular Cases Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime</a>
 <!-- the parent's account of what a case is: the difference between a value and a regime, the table of what zeroing
      each coefficient deletes, and the summary of the one case that empties the force without deleting a row. **This
      category is that case, given its own pages**, and the slot cites the account rather than re-deriving the rule. -->
 
-<a href="articles_physics/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html">The Derivative Cut Above $M_{\mathrm{VR}}$: Eleven Rows as the Dimension-Four Truncation, and a Scale the Phase Does Not Name</a>
-<!-- the cut as the category's premise rather than a corner: every one of the eleven rows is dimension four or below,
-     so the number eleven is the cut's result, and the absence of the Pauli term and the four-fermion term is a
-     statement about the cut and not about a symmetry. **The case inherits the cut unchanged**, since setting a
-     coupling to zero moves no dimension. -->
+<a href="articles_physics/the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves.html">The Particular Cases of the Case With No Force: The Coupling Branch and Its Four Leaves</a>
+<!-- the case's own leaf ledger. **The branch is four leaves and the case is its head**: force-free at eleven rows,
+     two types and nine constants; the global matter case at ten rows; the scalar-matrix model at seven; the free
+     prototypes at one or two with no types. **The row stays and its interior empties**, so the case deletes nothing
+     and the three neighbours each delete a row. **The two axes** — the coupling and the fermion rows — are
+     independent, which makes the branch a $2\times2$ table and the case its minimal corner, not its simplest one. -->
 
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-case-with-no-force.html">The Particular Cases and Approximations of the Case With No Force: The Tree, the Cut, the Mean Field and the Empty Corner</a>
-<!-- **The ledger read at the value.** The case tree's coupling branch and this category's place at its head;
-     the five approximation corners with what each deletes at $g_{4}=0$; the derivative cut unchanged; the
-     large-coupling corner empty twice over; and the one error bar the case owes, which is none, since a value
-     leaves no remainder. -->
+### Approximations
+
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
 
 ## Biquaternion Universe Primordial Model Traceless-Yukawa
 
@@ -3357,13 +3279,21 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      contraction; and the branch not taken, the one-matrix model $y\bar\xi\Xi\xi$. None is a row of this
      display. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-traceless-yukawa-case.html">The Particular Cases and Approximations of the Traceless-Yukawa Case</a>
+<!-- the exact half: a coefficient set to its value takes the row it owns with it, and what remains is a smaller
+display with no remainder and no error bar. -->
+
+<a href="articles_physics/the-particular-cases-of-the-traceless-yukawa-case.html">The Particular Cases of the Traceless-Yukawa Case</a>
 <!-- **A carry**: the Yukawa branch has three leaves — no-Yukawa $9$ rows, $6$ types, $7$ constants, $3$
      blocks; traceless $10$, $7$, $8$, $4$; trace-Yukawa $10$, $7$, $8$, $4$ — and the tie is not a leaf
      but a coefficient relation. The composition with the coupling branch gives the corner $g_{4}=0$, $y'=0$:
      ten rows, two types, seven constants. The approximations are the tie at $\tau=0$ and the force-free corner. -->
+
+### Approximations
+
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
 
 ## Biquaternion Universe Primordial Model Massless-Traceless
 
@@ -3565,14 +3495,19 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-neighbouring-objects-of-the-massless-traceless-case.html">The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not</a>
 <!-- seven corpus neighbours, three literature neighbours, and the tuned-versus-protected distinction. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
 <!-- a **carry**: five scalar leaves, four corners, six approximations and six bars. The rule is the one the
      category repeats — the deletion is exact, the approximations are the computation's, and the two are never
      quoted as one number. -->
 
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-massless-traceless-case.html">The Particular Cases and Approximations of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule</a>
+<a href="articles_physics/the-particular-cases-of-the-massless-traceless-case-the-deletion-lattice-and-the-point-not-limit-rule.html">The Particular Cases of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule</a>
 <!-- the lattice, the incomparability of the two single deletions, and each approximation's own bar. -->
+
+### Approximations
+
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
 
 ## Biquaternion Universe Primordial Model Massless-Scalar
 
@@ -3686,10 +3621,18 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-neighbouring-objects-of-the-massless-scalar-case.html">The Neighbouring Objects of the Massless-Scalar Case: The Massless-Traceless Leaf, the No-Potential Leaf and the Broken Vacuum</a>
 <!-- the eleven neighbours, and the tuned-versus-protected distinction. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-massless-scalar-case.html">The Particular Cases and Approximations of the Massless-Scalar Case: The Scalar Branch, the Corners and the Scale-Invariant Points</a>
+<!-- the exact half: a coefficient set to its value takes the row it owns with it, and what remains is a smaller
+display with no remainder and no error bar. -->
+
+<a href="articles_physics/the-particular-cases-of-the-massless-scalar-case-the-scalar-branch-the-corners-and-the-scale-invariant-points.html">The Particular Cases of the Massless-Scalar Case: The Scalar Branch, the Corners and the Scale-Invariant Points</a>
 <!-- the five scalar leaves, the corner compositions, and each approximation's own bar. -->
+
+### Approximations
+
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
 
 ## Biquaternion Universe Primordial Model Degenerate-Scalar
 
@@ -3809,10 +3752,18 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-neighbouring-objects-of-the-degenerate-scalar-case.html">The Neighbouring Objects of the Degenerate-Scalar Case: The Full Model, the Two Massless Leaves and the Deformation</a>
 <!-- the neighbours with their separating numbers, the refusals, the deformation parameter and the open pole-mass question. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-degenerate-scalar-case.html">The Particular Cases and Approximations of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule</a>
+<!-- the exact half: a coefficient set to its value takes the row it owns with it, and what remains is a smaller
+display with no remainder and no error bar. -->
+
+<a href="articles_physics/the-particular-cases-of-the-degenerate-scalar-case-the-scalar-branch-the-corners-and-the-point-not-limit-rule.html">The Particular Cases of the Degenerate-Scalar Case: The Scalar Branch, the Corners and the Point-Not-Limit Rule</a>
 <!-- the five leaves, the corners, the parent's approximations with their bars, and the value-not-limit rule. -->
+
+### Approximations
+
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
 
 ## Biquaternion Universe Primordial Model No-Scalar
 
@@ -3934,14 +3885,22 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics/the-neighbouring-objects-of-the-no-scalar-case.html">The Neighbouring Objects of the No-Scalar Case: Pure Yang–Mills, the Full Model, QCD, Technicolour and the Lattice $\mathrm{SU}(4)$</a>
 <!-- The neighbours with their separating numbers, the four external contacts, and the refusals stated as one line each. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
-<a href="articles_physics/the-particular-cases-and-approximations-of-the-no-scalar-case.html">The Particular Cases and Approximations of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Lattice</a>
+<!-- the exact half: a coefficient set to its value takes the row it owns with it, and what remains is a smaller
+display with no remainder and no error bar. -->
+
+<a href="articles_physics/the-particular-cases-of-the-no-scalar-case-pure-yang-mills-the-free-layer-the-chiral-limit-and-the-theta-zero-case.html">The Particular Cases of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Theta-Zero Case</a>
 <!-- The case's own leaves (pure Yang--Mills at $N_{f}=0$, the chiral limit at $m=0$, the free layer at $g_{4}=0$) and the truncation's error bar stated against the parent. -->
+
+### Approximations
+
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
 
 ## Biquaternion Universe Primordial Model Tree Level
 
-<!-- **Above VR only, and the corner of the loop coordinate.** *The Particular Cases and Approximations* states what the
+<!-- **Above VR only, and the corner of the loop coordinate.** *The Particular Cases* and *Approximations* states what the
      corner deletes; **this category works it out as a functional, as a system of equations and as a fluid**, and the
      three articles below are that work. **The expansion parameter is $\alpha_{4}/\pi$** — $1.85\%$ at $M_X$ and
      $0.53\%$ at $M_{P}$ — and it falls as the energy rises because the phase is asymptotically free, which is the one
@@ -3952,7 +3911,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      apparatus and the applications are empty and each says why**: an apparatus is what a loop needs and this is the
      loop cut, so the rules are the parent category's unchanged, and an application needs a width, a running or a bound state,
      none of which the corner has. **The category holds three articles, and the parent category's overview article stands one
-     category up**, under *The Particular Cases and Approximations*. -->
+     category up**, under *The Particular Cases* and *Approximations*. -->
 
 ### The action
 
@@ -4181,7 +4140,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <!-- to write: none, and the reason is the cut's nature. **A truncation's only application is an error bar**, and above
      $M_{\mathrm{VR}}$ the bar cannot be evaluated: $\Lambda$ is not named by the phase, so the corner can assert
-     $\Lambda>M_X$ and nothing more. **The two evaluations that exist** are [the band's](articles_physics/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html),
+     $\Lambda>M_X$ and nothing more. **The two evaluations that exist** are [the band's](articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html),
      and repeating them here would make a second statement of the same number. -->
 
 ### The fluid's equations and their solutions
@@ -4512,7 +4471,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      -->
 
 <!-- the strong sector's worked articles, distributed to the Generic rungs below: the QCD
-     Lagrangian and the four spin-zero Lagrangians in *The Particular Cases and Approximations*,
+     Lagrangian and the four spin-zero Lagrangians in *The Particular Cases* and *Approximations*,
      the regulator and the applications in *The Diagram and the Cross Section*, the fluid
      and the thermodynamics in their own sections. The parent section says what the sector is;
      the worked articles stand where the Generic architecture puts them. Nothing is rewritten:
@@ -4583,7 +4542,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 
 <!-- the electroweak sector's worked articles, distributed to the Generic rungs below: the
      four vector Lagrangians, the Higgs block, the action group and the field equations in
-     *The Particular Cases and Approximations*; the regulator and the applications in *The Diagram
+     *The Particular Cases* and *Approximations*; the regulator and the applications in *The Diagram
      and the Cross Section*; the fluid and the thermodynamics in their own sections. The parent
      section says what the sector is; the worked articles stand where the Generic architecture
      puts them. Nothing is rewritten: each entry keeps its address and its comment. -->
@@ -4832,11 +4791,11 @@ each writing shows and hides; the invariant content; what is not a rewriting; an
      below are their instances — the sigma model, the Skyrme soliton, the axion, the $W$, $Z$ and $W_R$,
      the Stueckelberg field, the Majorana equation, the Higgs mechanism and electroweak symmetry breaking.
      A solution is the equation on a stated background, not a case: a case is a deletion of rows and
-     stands in *The Particular Cases and Approximations*. -->
+     stands in *The Particular Cases* and *Approximations*. -->
 
 #### The Strong Force: The Solutions
 
-<!-- three, all at spin zero and each the solution of one Lagrangian in *The Particular Cases and Approximations* below: the sigma model's flat-connection
+<!-- three, all at spin zero and each the solution of one Lagrangian in *The Particular Cases* and *Approximations* below: the sigma model's flat-connection
      equations and their conserved currents, the Skyrme soliton with Derrick's theorem and its winding
      number, and the axion's periodic potential with Peccei–Quinn. **The spin-one equation is stated in the section-level article above**; the three articles here are the spin-zero solutions, and the Yang–Mills solutions are the apparatus that follows. -->
 
@@ -5147,15 +5106,13 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- to write: the massive vector, the pair-free truncation, the topological mass and the other branches
      the model declines; each is stated with the row or the limit that removes it. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
-#### The Standard Model Lattice
+<!-- the exact half: two specialisations that move the parameter count and delete no row, then the two
+actions the Standard Model Lagrangian is read at, strong and electroweak. A coupling set or a charge
+projected leaves a smaller exact display, and neither move owes an error bar. -->
 
-<!-- **the machinery is stated once above**, in *The Particular Cases and Approximations* of *Biquaternion Universe
-     Particle Generic Model*: the two alphabets, the six audit steps and the four-column ledger. This section applies it with
-     the phase's own numbers and does not restate it. -->
-
-<a href="articles_physics/particular-cases-and-approximations-in-the-primordial-phase-and-what-the-standard-model-adds.html">Particular Cases and Approximations in the Primordial Phase, and What the Standard Model Adds</a>
+<a href="articles_physics/the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds.html">The Particular Cases in the Primordial Phase, and What the Standard Model Adds</a>
 <!-- **the section's opening, because the corners that follow assume their moves are available and they are not all
      available above $M_{\mathrm{VR}}$.** The comparison is drawn as a difference of parameter kinds and not of depth:
      the primordial phase has one simple group, one coupling, no condensate, massless connections by theorem and
@@ -5175,44 +5132,11 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      strong $CP$ problem is created by the restructuring rather than inherited. **And the two sections are named for what
      they are**: one a descent that removes pieces of content, the other a set of subtractions from a fixed display. -->
 
-<a href="articles_physics/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">The Approximation Lattice: Six Coordinates, Eight Corners, and Why the Limits Do Not Commute</a>
-<!-- the complete Lagrangian as the origin of a six-dimensional lattice — loop order, $v/c$, $p/\Lambda$, coupling, $1/N$ with the gradient, and the adiabatic ratio — with the values of each; why six and not one; and the two pairs of limits that do not commute, the Thomas precession as the commutator of the loop cut with the velocity cut and the anomalous moment as the commutator of the derivative cut with the loop cut. -->
-
 <a href="articles_physics/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html">De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case</a>
 <!-- the axis the six coordinates do not cover: an expansion keeps the parameter count and a specialisation changes it, so de-gauging is not a corner of the lattice but the arrow from the general display to *Biquaternion Universe Standard Model Force-Free*; the general case's name, that the display is $\mathcal L^{(4)}$, the leading term of the SMEFT Lagrangian, so the free layer is a particular case of SMEFT at that order and not of its tower; the naive limit and why it fails, since at fixed $v$ it sends $M_W$, $m_f$ and $m_h$ to zero and yields a massless theory and not the free Proca layer; the ray that holds the masses, $g,g_{\mathrm Y},y_f,\varpi_{\mathrm{cpl}}\to0$ with $v\to\infty$ at fixed $gv$, $y_fv$, $\sqrt{\varpi_{\mathrm{cpl}}}\,v$, and why the order of $g$ and $v$ is the whole result; the row-by-row run giving $29$ survivors against $20$ casualties with each coefficient's rate, $\mathcal{O}(1/v)$ for $hVV$, $h^3$ and $h\bar ff$, $\mathcal{O}(1/v^2)$ for $hhVV$ and $h^4$, $\mathcal{O}(g)$ for the five gauge–fermion rows; the free Lagrangian the surviving rows assemble, $\mathcal L_{\mathrm{free}}=-\tfrac14\sum F^2+\tfrac12(\partial h)^2-\tfrac12m_h^2h^2+\bar{\tilde\Xi}_f(i\slashed\partial-m_f)\tilde\Xi_f+\tfrac12M_W^2W^2+\tfrac12M_Z^2Z^2$, and the four free equations it varies to, split nine massless generators against three Proca; the four-link chain $\mathcal L_{\mathrm{SMEFT}}\to\mathcal L^{(4)}\to\mathcal L_{\mathrm{free}}\supsetneq\mathcal L_{\text{Force-Free}}$ with each arrow labelled remove, change, preserve, and the field-content truncation that closes the last gap; the four counts that move together, $49\to29$ rows, $53\to0$ vertices with only two-point structure left, $20\to10$ blocks as $29-11-8$, and $19\to10$ parameters; the four of the eight lines that survive and their identification with the four free Lagrangian types, curvatures to electromagnetism, rows $5$ and $6$ to Klein–Gordon on a real scalar, rows $48$ and $49$ to Proca, the surviving part of line five to Dirac, which answers why the category has four and not five, with the scalar line an inclusion rather than an identity; the corpus's own trichotomy $10+1+8$ and the nine that go, with $\theta_W$ surviving as the determined ratio $M_W/M_Z$, the four mixing parameters removed by rephasing, and $\theta_{\mathrm{QCD}}$ multiplying nothing; the twelve mass numbers from ten parameters, the two vector masses standing as independent Proca masses instead of as images of $g$ and $v$; the composition with each corner, cases $1$ to $7$ giving free particulars at Case 2 as the canonical one, $3$ and $4$ as the layer's non-relativistic faces, $6$ well defined and empty because $G_F\propto g^2/M_W^2$, $7$ the one that keeps $p=\varepsilon/3$, and case $8$ excluded because it has no expansion to compose with; and the failures with the radius, no binding since $13.6$ eV is $\alpha^2m_e$, no width, no running, no anomaly, no condensate since $v\to\infty$, $\mathrm{SU}(1)$ at zero generators, and no error bar because the quantity that would set one is the one set to zero. -->
 
 <a href="articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html">The Electromagnetic Projection: Nineteen Parameters to Ten, and Why No Coupling Limit Reaches the Photon</a>
 <!-- the second specialisation, and the one the ray cannot make: the charge is bounded by the couplings it is made of, $e=g g_{\mathrm Y}/\sqrt{g^2+g_{\mathrm Y}^2}\le\min(g,g_{\mathrm Y})$, so de-gauging forces $e\to0$ and its Maxwell field is free in the exact sense that nothing is charged, which is what separates *Biquaternion Universe Quantum Electrodynamics* from the free layer; the converse, that holding $e\ne0$ holds at least part of the gauge structure and so no coupling limit removes the other carriers; the move, a projection of the group onto its unbroken abelian factor, $Q=T_3+Y$, plus a decoupling of $W$, $Z$ and $h$ with error $(E/M)^2$, of which only the projection changes the count; the photon's masslessness as the absence of a row rather than an imposed condition, since rows $48$ and $49$ are both heavy; the rows that survive, twenty as $1+9+1+9$ — row $2$ the curvature, rows $13$–$21$ nine charged kinetic terms, row $26$ the single abelian vertex, rows $30$–$38$ nine masses — against twenty-nine casualties tabulated with what each discard buys, and the $20$/$29$ exchange with the free layer's counts flagged as arithmetic and not a duality; Maxwell's linearity derived from the absence of structure constants, with the six gauge self-interaction structures exactly what the projection removes, so superposition is exact and light-by-light is dimension eight; the count $19\to10$ as nine masses and $e$, with the same cardinality as the free layer and disjoint content; three fates of $\theta_W$, free in the display, determined by $M_W/M_Z$ in the free layer, absent here because no $Z$ survives, and the opposite promotion of $e$ from derived to primitive; the composition with each corner, Cases $2$–$5$ and $7$ as the classical, static, eikonal and fluid faces, Case $6$ not optional because the decoupling is its own mechanism so the sector is effective twice over at $p/\Lambda$ and $E/M_W$, and Case $8$ the reason the category has a section on media; and the failures, no $hAA$ row because a massless photon has no mass term for $(v+h)^2$ to multiply, no weak current or parity violation, no charge quantisation, no monopole since $\mathrm{d}F=0$ is exact, no running at tree level, and no dimension-four self-interaction because $F^3$ vanishes and $F^4$ is dimension eight, which is where the category's nonlinear and non-commutative articles fall outside the display. -->
-
-<a href="articles_physics/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">The Discipline of a Limit: Truncation, Error Bar, Arrow and Check</a>
-<!-- the four requirements a corner must satisfy — the truncation with the size of the first neglected term, the explicit derivation from the eight-line Lagrangian, an independently known result reproduced, and the effect the corner provably cannot produce — with the error budget that adds independent coordinates in quadrature, the three techniques for drawing an arrow, and a failure ledger covering all seven corners. -->
-
-<a href="articles_physics/relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html">Relativistic Quantum Theory: Nineteen Parameters to Four, and the Fields That Do Not Survive</a>
-<!-- the third kind of move, neither an expansion nor a specialisation but a restriction, the field list cut while every surviving parameter keeps its value, and the section's only move that is not a limit, since the species are discrete and no coupling interpolates between twelve fermions and one; Case $1$ reconciled, because Case $1$ is a statement about the two expansions and not about the content; the row ledger against the census, five rows kept with their constants (the photon kinetic, the scalar kinetic, one fermion kinetic, the QED vertex, one fermion mass), three borrowed with freed constants (the scalar mass, whose display constant is an image of $\lambda v^2$, and the two Proca rows, which are images of the vacuum and not invariant operators at all), and forty-one absent with the reason for each, $5+3+41=49$, so that the natural guess of twenty rows is wrong by fifteen; the parameter ledger, $19\to2+2=4$, and the warning that only two of the four were among the nineteen, $e$ promoted from derived to primitive and $m_e$ kept, against $m_h$ and the vector mass which were never display parameters; $\theta_W$ losing not its carrier but its meaning, one neutral connection leaving no angle to define; and $h$ and $c$ as units and not parameters, since a parameter is a number a row is multiplied by and neither multiplies a row; the error bar, the measurement's and not a ratio's, with the scope that no precision recovers and the rule that an error bar says how far a number may be wrong while a scope says which numbers exist; the four requirements of the discipline translated for a case with no truncation, each numerical statement replaced by a list, and the category's checks being the other corners computed inside it as neighbouring objects; the chain of four arrows and why its order is forced, the derivative cut first because the tower is blind to the couplings, the projection second because $e\le\min(g,g_{\mathrm Y})$ blocks every coupling limit, and the two restrictions last and commuting so that the category is a product of its reductions; and what it reproduces at Cases $2$, $3$, $4$, $5$ and $7$ against what it refuses at $6$ and $8$. and the grading of a particle's *properties* rather than the display's rows — derived, represented, outside — which sorts along one line, **forms derived and values represented** because an algebraic identity contains no numbers, with $g=2$ demoted to a fourth grade, derived only conditionally on minimal coupling, and with the discriminator between two spin-$\tfrac12$ fields absent structurally rather than by omission  **And the three blocks are not equidistant from the display: spin-$\tfrac12$ is a projection, spin 1 and spin 0 are the free layer plus a charge, so only the fermion mass is a display parameter; and the one row absent from all three, the missing $h\bar ff$, is what defines the category because it removes the mechanism by which the display ever generated a mass** -->
-
-<a href="articles_physics/classical-relativity-the-corner-with-no-quanta.html">Classical Relativity: The Corner with No Quanta</a>
-<!-- case 2: the loop cut alone; Yang–Mills and Proca for the gauge fields, a nonlinear Klein–Gordon equation for the real scalar, the Dirac equation read as a classical spinning particle with $g=2$ exactly; Lorentz invariance, spin, antiparticles and tree-level widths all kept; the error $\alpha/\pi$ against $\alpha_s/\pi$, and the two numbers differ by a factor of twenty. -->
-
-<a href="articles_physics/classical-non-relativistic-planck-first-then-velocity.html">Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$</a>
-<!-- case 3: Newton with a spin and the Thomas factor of one half, which exists only in this order; the two readings of one expansion, as a classical spinning particle and as the Pauli equation; the Bohr spectrum and the $j$-dependent fine structure reproduced; the Lamb shift absent at every order, which is why the fine structure is called partial; the budget where the omitted loop is a hundred times larger than the term kept beyond leading order. -->
-
-<a href="articles_physics/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html">Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive</a>
-<!-- case 4: NRQED, with three routes to the same operator list and coefficients fixed by matching; the Lamb shift, the hyperfine splitting and the anomalous moment to twelve digits; pairs, positronium and the running above $2m_e$ absent; the proton radius as an input, and the exponential $e^{-2mr}$ that explains why this is the most accurate corner in physics while its expansion parameter is $Z\alpha$. -->
-
-<a href="articles_physics/wkb-and-eikonal-the-adiabatic-corner.html">WKB and Eikonal: The Adiabatic Corner and the Spin That Precesses</a>
-<!-- case 5: the loop cut with the adiabatic ratio, giving one phase carried along one trajectory, the amplitude transported by the current, and the spin precessed by BMT; Bohr–Sommerfeld in its two exact cases and the Born amplitude recovered from the eikonal phase; tunnelling beyond all orders; the error as the curvature of the action, of order $Z\alpha$ in hydrogen. -->
-
-<a href="articles_physics/local-and-low-energy-the-derivative-cut.html">Local and Low Energy: The Derivative Cut and the Fermi Theory</a>
-<!-- case 6, and the corner this whole category is written in: $p/\Lambda\to0$ produces the eight lines, so the census condition $d\le4$ is a truncation and the category is an effective field theory at its leading order; the Fermi constant from the $W$ propagator at low momentum; the tower of dimension five and six and why its size justifies the cut; no $W$ resonance, no resummed logarithm, no loop-induced vertex, and no parameter value. -->
-
-<a href="articles_physics/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html">Mean Field: The Large-$N$ Corner and the Fluid That Comes Out</a>
-<!-- case 7: $1/N$ with the gradient, giving five fluid variables per point in place of a field's infinity; continuity exact, Euler once the quantum potential is dropped, and the spin transported by BMT; quantised circulation $h/m$ surviving as a topological statement; interference, the discrete spectrum, tunnelling and fluctuations all absent, and $1/N=1/3$ a warning rather than an error bar. -->
-
-<a href="articles_physics/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html">The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses</a>
-<!-- case 8, reached by not taking a limit at all: the instanton weight $e^{-2\pi/\alpha_s}$, the $\theta$ angle that stops being a total derivative, confinement, and the chiral condensate; error bars only by symmetry, by a lattice spacing or by large $N$, and none in general; dimensional transmutation as a scale that is not a nineteenth parameter; and the appeal to the $\eta'$ mass and the hadronic vacuum polarisation. -->
-
-<a href="articles_physics/the-eight-corners-in-one-table.html">The Eight Corners in One Table</a>
-<!-- the section on one page: eight rows of coordinates, theory, check, error and failure; three structural lessons, that the lattice is not a line, that the errors are of four different kinds, and that the corners are used together; the hydrogen spectrum assembled from four corners and limited by the proton radius; the muon anomalous moment assembled from four corners and limited by the one corner with no error bar. -->
 
 #### The Strong Force: The Action
 
@@ -5258,6 +5182,12 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-lagrangian-and-the-higgs-field.html">The Lagrangian and the Higgs Field</a>
 <!-- the scalar block of the electroweak action with the connection removed; the potential as a function of one variable and the circle of minima; the four real components split into one curved and three flat directions with the $O(4)\to O(3)$ count of $4-1=3$; the variation $\Box\omicron_{\mathrm{hgs}}=\mu^{2}\omicron_{\mathrm{hgs}}-2\varpi_{\mathrm{cpl}}(\omicron_{\mathrm{hgs}}^{\dagger}\omicron_{\mathrm{hgs}})\omicron_{\mathrm{hgs}}$, its radial reading and its unitary reading $\Box h+m_h^{2}h+3\lambda vh^{2}+\lambda h^{3}=0$; the mass as the curvature $m_h^{2}=2\lambda v^{2}$ with $g_{hhh}=6\lambda v=3m_h^{2}/v$, $g_{hhhh}=6\lambda=3m_h^{2}/v^{2}$ and the fixed ratio $1/v$, one number measured three times; the hypercharge current vanishing on the radial direction so that the eaten Goldstones carry it and the $Z$ inherits it; the vacuum energy $-m_h^{2}v^{2}/8$ as a number the potential produces and nothing removes; what the family adds, $\lambda$ alone, and what it does not reach, the loop-corrected potential, the running, the two bounds and the value of $m_h$ itself. -->
+
+### Approximations
+
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
+
 ## Biquaternion Universe Standard Model Force-Free
 
 <!-- the free layer of the series: the Standard Model's dimension-four display with every vertex deleted. The move
@@ -5613,7 +5543,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- to write: the interacting branches the free layer declines; the layer's own branch is the de-gauged
      one. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
 <!-- **The slot is the case tree's floor.** The four leaves — Maxwell, Proca, Dirac and Klein–Gordon — are
      stated one by one, each with its density, its equation, its propagator and its ledger, and the check is
@@ -5625,6 +5555,11 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 
 <a href="articles_physics/the-free-components-maxwell-proca-dirac-and-klein-gordon.html">The Free Components: Maxwell, Proca, Dirac and Klein–Gordon</a>
 <!-- the four leaves of the free layer: Maxwell (massless vector, one row, no parameter), Proca (massive vector, two rows, one parameter), Dirac (fermion, two rows, one parameter) and Klein–Gordon (scalar, two rows, one parameter); each leaf's density, equation, propagator and ledger; the case tree display → free layer → leaf; and the check that the four leaves' rows and parameters are the free ledger restricted to the leaf. **And Parra's four readings are one orbit of $D=\Gamma_{1,3}/\Gamma^0_{1,3}$, the Klein four of the conjugations, and two of the three maps between them are anti-linear — so a component list must mix them.** -->
+
+### Approximations
+
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
 
 ## Biquaternion Universe Quantum Chromodynamics
 
@@ -5662,7 +5597,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      the gauge-fixing and ghost terms belong to the promotion and not to this list.
      -->
 
-
 <a href="articles_physics/the-fields-and-admissible-terms-of-qcd-the-octet-the-triplet-and-the-dimension-four-list.html">The Fields and Admissible Terms of QCD: The Octet, the Triplet, and the Dimension-Four List</a>
 <!-- the parent content and what the projection deletes; the three carriers and the four absences; the dimension-four list in a table of four rows; the gluon mass forbidden by gauge invariance, the self-couplings inside the curvature, the theta term a total derivative with one coefficient; eight numbers and the imported N_c. -->
 ### The Density and the Action from the Force
@@ -5674,7 +5608,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      of the connection alone is not invertible, the representative condition lifts the flat orbit, and the
      ghost determinant that restores the invariance is a path-integral object, so it belongs to the promotion.
      -->
-
 
 <a href="articles_physics/the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term.html">The Density and the Action of QCD: The Gauge-Invariant Terms and the Theta Term</a>
 <!-- the connection, the curvature with its structure-constant product, the sign rule and the Bianchi identity; the four pieces expanded into free parts and vertices; the theta normalisation with the 32 pi squared integer; what is not in the density and why the boundary sits at the fixing and the ghost; the eight parameters, the scale excluded, and the three readings of one coefficient. -->
@@ -5732,7 +5665,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      Fock space it builds.
      -->
 
-
 <a href="articles_physics/the-promotion-of-the-gluon-quark-system-mode-expansions-the-gauge-fixed-action-and-the-ghost.html">The Promotion of the Gluon-Quark System: Mode Expansions, the Gauge-Fixed Action, and the Ghost</a>
 <!-- the bracket and the substitution; the canonical road with two transverse gluon polarisations and the quark anticommutator; the functional road with the Faddeev-Popov insertion, the determinant and the ghost; the gauge-fixed action with zeta; BRST and the quartet; the Gribov ambiguity and why perturbation theory never reaches the horizon. -->
 ### The Chain
@@ -5753,7 +5685,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      Compton-like process; the infrared divergences and the jets are the second half, since a hard process is
      never observed in isolation and a cross section is defined only for an infrared-safe observable.
      -->
-
 
 <a href="articles_physics/the-qcd-feynman-rules-four-vertices-three-propagators-and-the-tree-amplitudes.html">The QCD Feynman Rules: Four Vertices, Three Propagators, and the Tree Amplitudes</a>
 <!-- the convention that fixes every sign; the three propagators and the four vertices with their group and Lorentz factors; why the three-gluon rule has no explicit i and the four-gluon rule has one; the three colour factors and the ratio two; the four tree processes and their crossings; the soft and collinear divergences, the infrared-safe observable and the jet. -->
@@ -5779,7 +5710,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      mass anomalous dimension and the trace anomaly as the same coefficient read elsewhere.
      -->
 
-
 <a href="articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html">The One-Loop Coefficient of QCD: The Gluon Self-Energy, the Ghost, and the Sign of the Beta Coefficient</a>
 <!-- the three diagrams and the arithmetic eleven minus two thirds per flavour; the table of b zero against the flavour count, with the sign flip at seventeen; the transverse projection and the Slavnov-Taylor identity that makes the result gauge-independent; the running, the numbers at the measured scales, dimensional transmutation; and the three readings of one coefficient. -->
 ### What the Coefficient Is For
@@ -5802,7 +5732,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      named as extensions no article of the eleven covers.
      -->
 
-
 <a href="articles_physics/the-effective-theory-of-qcd-chiral-perturbation-theory-the-derivative-cut-and-the-matching-at-the-qcd-scale.html">The Effective Theory of QCD: Chiral Perturbation Theory, the Derivative Cut, and the Matching at the QCD Scale</a>
 <!-- the derivative cut as a cut on correlations and not on the density; chiral perturbation theory with f pi at ninety-two MeV and the Gell-Mann-Oakes-Renner relation; the sigma model, the Skyrme soliton and the axion as the other three effective theories; the matching, which fixes coefficients and does not derive the condensate; and the heavy-quark and operator-product expansions named and not developed. -->
 ### The Gauge Promotion, the Anomaly and the Axioms
@@ -5813,7 +5742,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      angle is the coefficient of a total derivative, so an axial rotation shifts it and strong CP is a
      statement about the measure and not about the equations.
      -->
-
 
 <a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-qcd.html">The Gauge Identity, the Anomaly, and the Axioms of QCD</a>
 <!-- the Slavnov-Taylor identities from BRST and what they protect; the physical state as a cohomology class; the axial anomaly with the singlet coefficient, the eta-prime mass and the absence of a ninth Goldstone boson; why the vector current is safe and the axial one is not; the theta angle, the barred combination and the bound of ten to the minus ten; and the axioms with the two places the construction stops. -->
@@ -5826,7 +5754,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      fluid reading, one chart per carrier and no occupation numbers.
      -->
 
-
 <a href="articles_physics/the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule.html">The QCD Fluid: The Gluon, Quark and Condensate Charts, and the Multi-Fluid Rule</a>
 <!-- the construction in one paragraph; the gluon chart with three currents, a compressibility from the trace anomaly and the Proca limit; the colour charge precessing in the adjoint; the quark chart with a frame the colour connection does not torque; the condensate chart with three densities, eight vorticities and six constraints; and the rule that the three are coupled and not superposed. -->
 ### From the Fluid Equations to the Thermodynamic Equations
@@ -5838,7 +5765,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      sector's thermodynamics article names the gap: the block chart supplies the density and the flow and not
      the pressure.
      -->
-
 
 <a href="articles_physics/the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state.html">The QCD Thermodynamics: The Quark-Gluon Plasma, the Confinement Transition, and the Equation of State</a>
 <!-- the two closures, classical and quantised; the plasma and its degrees of freedom; the interaction corrections and why the numbers are the lattice s; the transition at about a hundred and fifty-six MeV with the centre symmetry exact only in the pure-gauge theory; the chiral and deconfinement crossovers coinciding; the trace anomaly as the informative quantity; and the pressure as the named gap. -->
@@ -5857,7 +5783,6 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
      electrodynamic instance: there the two sides are different carriers, here the second side does not exist
      in the asymptotic algebra.
      -->
-
 
 <a href="articles_physics/the-informational-sector-in-qcd-confinement-the-loss-of-partonic-information-and-the-singlet-algebra.html">The Informational Sector in QCD: Confinement, the Loss of Partonic Information, and the Singlet Algebra</a>
 <!-- the instance that asks whether a bipartition exists at all, and answers no; the observable algebra as the singlet subalgebra, neither a tensor factor nor a superselection sector; the exact contributions, the bond dimension of one qubit per bond and the singlet projection; the loss of partonic information as the informational name for confinement; and the three absences, the entropy, the area law s coefficient and the dynamics. -->
@@ -5892,17 +5817,22 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- to write: the strong-CP programmes the category declines - the anthropic and landscape readings - and the
      non-perturbative routes it does not transcribe, each stated with the row or the assumption that removes it. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
-<!-- the deletions and truncations with the ledger and the error bar: pure Yang-Mills without quarks, quenched
-     QCD, the chiral limit, the heavy-quark limit, the large-N limit, the lattice, the strong-coupling corner,
-     the theta-zero case, the massless-quark theory, the free quark-gluon gas and the de-gauging to the free
-     layer; each is a named selection of subcomponents, a field list and a parameter set, exactly as the case
-     ledger defines a case, and the case tree's QCD branch is the ledger.
-     -->
+<!-- the deletions with the ledger and the error bar: nine cases - pure Yang-Mills without quarks, quenched QCD, the
+     chiral limit, the heavy-quark limit, the lattice at finite spacing, the strong-coupling corner, massless QCD at
+     $N_f\ge17$ where the coefficient changes sign, the theta-zero case and the de-gauging to the free layer; each is
+     a named selection of subcomponents, a field list and a parameter set, exactly as the case ledger defines a case,
+     and the case tree's QCD branch is the ledger. The large-$N$ limit is a limit of the coefficient and not a case,
+     and the free quark-gluon gas is the de-gauged leaf's content. -->
 
-<a href="articles_physics/the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-heavy-quarks-and-large-n-c.html">The Particular Cases of QCD: Pure Yang–Mills, the Chiral Limit, Heavy Quarks, and Large N_c</a>
-<!-- ten cases with the ledger s fifth column: pure Yang–Mills, the quenched approximation, the chiral limit, the heavy-quark limit, large N_c, the lattice, the strong-coupling corner, the flavour count that removes asymptotic freedom, the angle set to zero, and the de-gauging that removes the subject. -->
+<a href="articles_physics/the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-and-heavy-quarks.html">The Particular Cases of QCD: Pure Yang–Mills, the Chiral Limit and Heavy Quarks</a>
+<!-- nine cases with the ledger's fifth column: pure Yang–Mills, the quenched approximation, the chiral limit, the heavy-quark limit, the lattice, the strong-coupling corner, the flavour count that removes asymptotic freedom, the angle set to zero, and the de-gauging that removes the subject. **The large-$N_c$ expansion is not one of them**: it keeps every diagram and sends the rank of the group to infinity, so it is an approximation and stands in *Approximations*. -->
+
+### Approximations
+
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
 
 ## Biquaternion Universe Quantum Electrodynamics
 
@@ -6195,7 +6125,7 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <!-- to write: the Proca massive vector, the pair-free truncation, the topological mass and the other
      branches the model declines; each is stated with the row or the limit that removes it. -->
 
-### The Particular Cases and Approximations
+### The Particular Cases
 
 <!-- the self-dual potential, the null field and the shear-free congruence, the boost as a rotation and a
      dilation, the shock waves, the radiation from accelerated charges, the retarded potentials and the
@@ -6215,6 +6145,179 @@ angle, the Majorana mass, and gravity. Absent as pieces, and in one case present
 <a href="articles_physics/exercise-the-retarded-potentials-and-the-greens-function.html">Exercise: The Retarded Potentials and the Green's Function</a>
 
 <a href="articles_physics/the-complex-displaced-singularity-and-the-circle-electron.html">The Complex-Displaced Singularity and the Circle Electron</a>
+
+### Approximations
+
+<!-- archived: the approximation articles of this section are moved to
+     articles_internal/archives/Approximations/ and stand outside the menu. -->
+
+## Biquaternion Universe Relativistic Quantum Theory
+
+<!-- the band between the force categories and the non-relativistic one: the free carriers quantised in the
+     algebra, one carrier at a time. Three carriers — the scalar, the spinor and the massive vector — each
+     carried through the stages the corpus uses elsewhere (the action, the field equation and its solutions, the
+     quantum apparatus, the fluid, the thermodynamics), with the two chapters that belong to the band as a whole.
+     The interacting theory is not here: it is the force categories', and the corners of this band — the
+     non-quantum limit, the non-relativistic one, and the truncations between them — are the neighbouring
+     categories' subject. -->
+
+### Generalities
+
+<!-- three articles that belong to the band rather than to one carrier: the scalar field's place outside the
+     state module, because the centre has no axis for a transformation to act on; the antilinear structure
+     that a mass term needs, and the two kinds of mass it admits; and Kramers' degeneracy, the antiunitary
+     symmetry read on the odd-electron count. -->
+
+<a href="articles_physics/spin-zero-and-the-centre-why-the-scalar-field-lies-outside-the-state-module.html">Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module</a>
+<a href="articles_physics/antilinear-structure-and-the-two-kinds-of-mass-in-biquaternionic-form.html">Antilinear Structure and the Two Kinds of Mass in Biquaternionic Form</a>
+<a href="articles_physics/kramers-degeneracy-and-antiunitary-symmetry-in-biquaternionic-form.html">Kramers Degeneracy and Antiunitary Symmetry in Biquaternionic Form</a>
+
+### Spin 0: the Klein–Gordon carrier
+
+<!-- the scalar carrier: the equation and its conjugate pair, the first-order root that only exists together with
+     its conjugate, the polar chart with its continuity and Hamilton–Jacobi pair, the transform and the
+     functional integral, the fluid with its nodal set and quantised circulation, and the thermodynamics whose
+     pressure is not a function of the density. -->
+
+#### The action
+
+<!-- the Lagrangian whose extremum is the equation, in element form, in the polar word and in momentum space. -->
+
+<a href="articles_physics/the-lagrangian-and-the-klein-gordon-equation.html">The Lagrangian and the Klein–Gordon Equation</a>
+<a href="articles_physics/the-lagrangian-and-the-klein-gordon-equation-in-polar-variables.html">The Lagrangian and the Klein–Gordon Equation in Polar Variables</a>
+<a href="articles_physics/the-lagrangian-and-the-klein-gordon-equation-in-momentum-space.html">The Lagrangian and the Klein–Gordon Equation in Momentum Space</a>
+
+#### The field equation and its solutions
+
+<!-- the equation in the algebra, in the polar chart, on the degenerate set, and the solutions and exercises written out. -->
+
+<a href="articles_physics/the-klein-gordon-equation-in-biquaternionic-form.html">The Klein–Gordon Equation in Biquaternionic Form</a>
+<a href="articles_physics/the-klein-gordon-equation-in-biquaternionic-polar-variables.html">The Klein–Gordon Equation in Biquaternionic Polar Variables</a>
+<a href="articles_physics/the-first-order-root-of-the-biquaternion-klein-gordon-operator.html">The First-Order Root of the Biquaternion Klein–Gordon Operator</a>
+<a href="articles_physics/klein-gordon-from-the-dirac-square-in-biquaternionic-form.html">Klein–Gordon from the Dirac Square in Biquaternionic Form</a>
+
+#### The quantum apparatus
+
+<!-- the transform that makes the mixed operator pure, and the functional integral whose two-point function is the propagator. -->
+
+<a href="articles_physics/the-fourier-transform-and-the-klein-gordon-equation-in-biquaternionic-form.html">The Fourier Transform and the Klein–Gordon Equation in Biquaternionic Form</a>
+<a href="articles_physics/the-fourier-transform-and-the-klein-gordon-equation-in-biquaternionic-polar-variables.html">The Fourier Transform and the Klein–Gordon Equation in Biquaternionic Polar Variables</a>
+<a href="articles_physics/the-path-integral-and-the-klein-gordon-equation-in-biquaternionic-form.html">The Path Integral and the Klein–Gordon Equation in Biquaternionic Form</a>
+<a href="articles_physics/the-path-integral-and-the-klein-gordon-equation-in-biquaternionic-polar-variables.html">The Path Integral and the Klein–Gordon Equation in Biquaternionic Polar Variables</a>
+
+#### The fluid's equations and their solutions
+
+<!-- the field read as a density and a frame, the flow its action produces, and the constraint the quantum stress adds. -->
+
+<a href="articles_physics/the-spin-zero-fluid.html">The Spin-Zero Fluid</a>
+<a href="articles_physics/the-lagrangian-and-the-spin-zero-fluid.html">The Lagrangian and the Spin-Zero Fluid</a>
+<a href="articles_physics/klein-gordon-fluid-equations-from-the-polar-action.html">Klein–Gordon Fluid Equations from the Polar Action: Continuity, Mass Shell and the Frame's Transport</a>
+<a href="articles_physics/the-nodal-set-and-quantized-circulation.html">The Nodal Set and Quantized Circulation</a>
+
+#### The Thermodynamic equations and their solutions
+
+<!-- the closure the fluid admits, and the one potential it needs that the corpus does not otherwise have. -->
+
+<a href="articles_physics/the-spin-zero-fluid-thermodynamics-a-pressure-that-is-not-a-function-of-the-density-and-the-quantum-stress.html">The Spin-Zero Fluid's Thermodynamics: A Pressure That Is Not a Function of the Density and the Trace One Field Fills</a>
+
+### Spin 1/2: the Dirac carrier
+
+<!-- the chiral pair with a central mass: the action in element form, in the four-factor word and in momentum
+     space; the equation, its solutions, its degenerate values and its two worked exercises; the transform and
+     the path integral with their algebra-valued spin factor; the fluid as a density, a frame and a spin
+     direction, with the Takabayasi correspondence and the split stress; and the thermodynamics that names the
+     spin potential. -->
+
+#### The action
+
+<!-- the Lagrangian whose extremum is the equation, in element form, in the polar word and in momentum space. -->
+
+<a href="articles_physics/the-lagrangian-and-the-dirac-equation.html">The Lagrangian and the Dirac Equation</a>
+<a href="articles_physics/the-lagrangian-and-the-dirac-equation-in-polar-variables.html">The Lagrangian and the Dirac Equation in Polar Variables</a>
+<a href="articles_physics/the-lagrangian-and-the-dirac-equation-in-momentum-space.html">The Lagrangian and the Dirac Equation in Momentum Space</a>
+
+#### The field equation and its solutions
+
+<!-- the equation in the algebra, in the polar chart, on the degenerate set, and the solutions and exercises written out. -->
+
+<a href="articles_physics/the-dirac-equation-in-biquaternionic-form.html">The Dirac Equation in Biquaternionic Form</a>
+<a href="articles_physics/the-dirac-equation-in-biquaternionic-form-solutions-and-the-non-relativistic-limit.html">The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit</a>
+<a href="articles_physics/the-dirac-equation-in-biquaternionic-polar-variables.html">The Dirac Equation in Biquaternionic Polar Variables</a>
+<a href="articles_physics/explicit-solutions-of-the-biquaternionic-dirac-equation.html">Explicit Solutions of the Biquaternionic Dirac Equation</a>
+<a href="articles_physics/degenerate-solutions-of-the-biquaternionic-dirac-equation.html">Degenerate Solutions of the Biquaternionic Dirac Equation</a>
+<a href="articles_physics/exercise-plane-wave-solutions-of-the-biquaternion-dirac-equation.html">Exercise: Plane-Wave Solutions of the Biquaternion Dirac Equation</a>
+<a href="articles_physics/exercise-the-non-relativistic-limit-and-the-pauli-equation.html">Exercise: The Non-Relativistic Limit and the Pauli Equation</a>
+
+#### The quantum apparatus
+
+<!-- the transform that makes the mixed operator pure, and the functional integral whose two-point function is the propagator. -->
+
+<a href="articles_physics/the-fourier-transform-and-the-dirac-equation-in-biquaternionic-form.html">The Fourier Transform and the Dirac Equation in Biquaternionic Form</a>
+<a href="articles_physics/the-fourier-transform-and-the-dirac-equation-in-biquaternionic-polar-variables.html">The Fourier Transform and the Dirac Equation in Biquaternionic Polar Variables</a>
+<a href="articles_physics/the-path-integral-and-the-dirac-equation-in-biquaternionic-form.html">The Path Integral and the Dirac Equation in Biquaternionic Form</a>
+<a href="articles_physics/the-path-integral-and-the-dirac-equation-in-biquaternionic-polar-variables.html">The Path Integral and the Dirac Equation in Biquaternionic Polar Variables</a>
+
+#### The fluid's equations and their solutions
+
+<!-- the field read as a density and a frame, the flow its action produces, and the constraint the quantum stress adds. -->
+
+<a href="articles_physics/the-spin-half-fluid-of-the-biquaternion-dirac-field.html">The Spin-Half Fluid of the Biquaternion Dirac Field</a>
+<a href="articles_physics/the-lagrangian-and-the-spin-half-fluid.html">The Lagrangian and the Spin-Half Fluid</a>
+<a href="articles_physics/spin-half-fluid-equations-from-the-dirac-polar-action.html">Spin-Half Fluid Equations from the Dirac Polar Action: Vorticity as the Curl of the Frame's Gradient</a>
+<a href="articles_physics/the-spin-half-fluid-and-the-takabayasi-correspondence.html">The Spin-Half Fluid and the Takabayasi Correspondence</a>
+<a href="articles_physics/the-spin-half-energy-momentum-tensor.html">The Spin-Half Energy-Momentum Tensor</a>
+
+#### The Thermodynamic equations and their solutions
+
+<!-- the closure the fluid admits, and the one potential it needs that the corpus does not otherwise have. -->
+
+<a href="articles_physics/the-spin-half-fluid-thermodynamics-a-spin-potential-named-and-an-antisymmetric-stress-that-carries-no-charge.html">The Spin-Half Fluid's Thermodynamics: A Spin Potential Named and an Antisymmetric Stress That Carries No Charge</a>
+
+### Spin 1: the Proca carrier
+
+<!-- the massive vector: the action in element form, in the two-factor word and in momentum space; the equation in
+     polar variables, with the third polarisation and the self-dual split that carries integer spin; the
+     transform and the Gaussian functional integral, whose mass term removes the massless obstruction; the
+     stiff fluid read off the mass; and the thermodynamics stiffness forces. -->
+
+#### The action
+
+<!-- the Lagrangian whose extremum is the equation, in element form, in the polar word and in momentum space. -->
+
+<a href="articles_physics/the-lagrangian-and-the-proca-equation.html">The Lagrangian and the Proca Equation</a>
+<a href="articles_physics/the-lagrangian-and-the-proca-equation-in-polar-variables.html">The Lagrangian and the Proca Equation in Polar Variables</a>
+<a href="articles_physics/the-lagrangian-and-the-proca-equation-in-momentum-space.html">The Lagrangian and the Proca Equation in Momentum Space</a>
+
+#### The field equation and its solutions
+
+<!-- the equation in the algebra, in the polar chart, on the degenerate set, and the solutions and exercises written out. -->
+
+<a href="articles_physics/the-proca-equation-in-biquaternionic-polar-variables.html">The Proca Equation in Biquaternionic Polar Variables</a>
+<a href="articles_physics/degenerate-solutions-of-the-biquaternionic-proca-equation.html">Degenerate Solutions of the Biquaternionic Proca Equation</a>
+<a href="articles_physics/the-third-polarization-and-the-self-dual-split-of-the-massive-field-strength.html">The Third Polarization and the Self-Dual Split of the Massive Field Strength</a>
+
+#### The quantum apparatus
+
+<!-- the transform that makes the mixed operator pure, and the functional integral whose two-point function is the propagator. -->
+
+<a href="articles_physics/the-fourier-transform-and-the-proca-equation-in-biquaternionic-form.html">The Fourier Transform and the Proca Equation in Biquaternionic Form</a>
+<a href="articles_physics/the-fourier-transform-and-the-proca-equation-in-biquaternionic-polar-variables.html">The Fourier Transform and the Proca Equation in Biquaternionic Polar Variables</a>
+<a href="articles_physics/the-path-integral-and-the-proca-equation-in-biquaternionic-form.html">The Path Integral and the Proca Equation in Biquaternionic Form</a>
+<a href="articles_physics/the-path-integral-and-the-proca-equation-in-biquaternionic-polar-variables.html">The Path Integral and the Proca Equation in Biquaternionic Polar Variables</a>
+
+#### The fluid's equations and their solutions
+
+<!-- the field read as a density and a frame, the flow its action produces, and the constraint the quantum stress adds. -->
+
+<a href="articles_physics/the-spin-one-fluid.html">The Spin-One Fluid</a>
+<a href="articles_physics/the-lagrangian-and-the-spin-one-fluid.html">The Lagrangian and the Spin-One Fluid</a>
+<a href="articles_physics/spin-one-fluid-equations-from-the-proca-polar-action.html">Spin-One Fluid Equations from the Proca Polar Action: A Divergence, a Projection and a Stiff Equation of State</a>
+
+#### The Thermodynamic equations and their solutions
+
+<!-- the closure the fluid admits, and the one potential it needs that the corpus does not otherwise have. -->
+
+<a href="articles_physics/the-spin-one-fluid-thermodynamics-stiffness-as-a-closed-form-and-the-one-parameter-a-thermal-state-carries.html">The Spin-One Fluid's Thermodynamics: Stiffness as a Closed Form and the One Parameter a Thermal State Carries</a>
 
 ## Biquaternion Universe Non Relativistic Approximation of Quantum Theory
 

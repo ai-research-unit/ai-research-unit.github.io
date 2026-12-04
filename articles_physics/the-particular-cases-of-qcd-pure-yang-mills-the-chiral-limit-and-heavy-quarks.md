@@ -1,21 +1,21 @@
-# __The Particular Cases of QCD: Pure Yang–Mills, the Chiral Limit, Heavy Quarks, and Large $N_c$__
+# __The Particular Cases of QCD: Pure Yang–Mills, the Chiral Limit and Heavy Quarks__
 
-----> <a href="../articles_physics_simplified/the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-heavy-quarks-and-large-n-c_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-and-heavy-quarks_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped of its load-bearing ideas. -->
 
 ## Introduction
 
-**The claim.** Ten cases of this category, each obtained by the case ledger's rule — a named selection of
+**The claim.** Nine cases of this category, each obtained by the case ledger's rule — a named selection of
 subcomponents, a field list, and a parameter set — with a stated error. The section exists because the architecture
-requires a case lattice in every category, and because four of these ten are how the theory is actually calculated.
+requires a case lattice in every category, and because four of these nine are how the theory is actually calculated.
 
 **The rule, restated in one line.** A case deletes rows or sends a parameter to a limit; it does not add a mechanism,
 and its ledger has a fifth column the exact category does not: the error.
 
-**The one-line statement.** Four limits that make the theory computable, a fifth that organises it, one that
-changes its sign, one that is the world, two regularisations, and one that removes the gauge field altogether.
+**The one-line statement.** Four limits that make the theory computable, two regularisations, one that changes its
+sign, one that is the world, and one that removes the gauge field altogether.
 
-## The Five Calculating Limits
+## The Four Calculating Limits
 
 **Pure Yang–Mills.** $N_f=0$: the quarks and their masses are deleted. $b_0=11$, the fastest antiscreening; the
 $\mathbb Z_3$ centre symmetry is exact and the transition is first order; the theory is confining and the string does
@@ -32,10 +32,6 @@ quark masses, which is a few per cent for the up and down quarks and not small f
 **The heavy-quark limit.** $m_Q\to\infty$: the quark becomes a static colour source and the expansion is in $1/m_Q$.
 The quark's spin decouples at leading order, which is why heavy-quark symmetry exists. Error: $1/m_Q$, so a few per cent
 for the bottom and not small for the charm.
-
-**Large $N_c$.** $N_c\to\infty$ at fixed $g_s^2N_c$: the gauge group's size is sent to infinity. Planar diagrams
-dominate, the $1/N_c$ expansion orders them, meson widths go as $1/N_c$, and the OZI rule becomes exact. Error: $1/N_c$,
-which at $N_c=3$ is a third — a useful organising principle and not a quantitative expansion.
 
 ## The Two Regularisations as Cases
 
@@ -73,7 +69,6 @@ colour. It is the limit that shows what the gauge structure was doing, and it is
 | Quenched | quark loops | same |
 | Chiral limit | mass term | linear in $m_f$ |
 | Heavy quark | $1/m_Q$ terms | $1/m_Q$ |
-| Large $N_c$ | $1/N_c$ terms | $1/N_c$, a third at $N_c=3$ |
 | Lattice | continuum limit | $\mathcal O(a)$, $\mathcal O(a^2)$ |
 | Strong coupling | the physical $g_s$ | qualitative |
 | $N_f\ge17$ | asymptotic freedom | the theory is different in kind |
@@ -87,7 +82,7 @@ comparing the first.
 ## The Case Ledger's Rule, Written
 
 **The rule.** A case of a category is obtained by one of three operations on the density's rows: delete a row (send a
-field's coefficient to zero), send a parameter to a limit (a mass, a coupling, the number of colours), or restrict the
+field's coefficient to zero), send a parameter to a limit (a mass or a coupling), or restrict the
 group (replace $\mathrm{SU}(N_c)$ by a subgroup or a cover). The operation's name is recorded, and the case's density
 is the result.
 
@@ -126,9 +121,6 @@ condensate is the only scale. The observable: the chiral logs of the pion's mass
 **The heavy-quark limit.** $m_Q\to\infty$: the quark becomes a static source. The density is HQET's, with the $1/m_Q$
 expansion. The observable: the Isgur–Wise function's normalisation.
 
-**Large $N_c$.** $N_c\to\infty$ at fixed $g_s^2N_c$: the group's size is sent to infinity. Planar diagrams dominate, the
-$\eta'$ becomes massless at leading order, and the mesons become stable. The observable: the $1/N_c$ scaling of the widths.
-
 **The massless-quark, many-flavour case.** $N_f\ge17$: the coefficient changes sign and the theory is not asymptotically
 free. The case is a boundary marker and not a physical theory.
 
@@ -137,32 +129,6 @@ rather than as an assumption.
 
 **The de-gauged case.** $g_s\to0$: the coupling deleted, the gluon decoupled. The result is free quarks, and it is the
 comparison point for the strong interaction's content.
-
-## Large $N_c$, Worked
-
-**The counting.** A diagram with $V_3$ three-point vertices, $V_4$ four-point vertices, $E$ propagators and $L$ loops
-contributes $N_c^{V_3+2V_4-E}\times(\text{colour factor})$, and the planar diagrams are the ones whose colour factor is
-$N_c^{\,\text{maximal}}$. The statement is 't Hooft's, and the limit is the category's organising principle.
-
-**The meson sector.** Mesons are $q\bar q$ states whose interactions are of order $1/\sqrt{N_c}$ and whose widths are of
-order $1/N_c$. The statement explains why the mesons are narrow and why the quark model works at $N_c=3$ as well as it
-does.
-
-**The $\eta'$.** Its mass is of order $1/N_c$ in the limit, which is the Witten–Veneziano relation's content. The
-relation's derivation is the anomaly's $1/N_c$ suppression, and the large-$N_c$ case makes it exact.
-
-**The baryons.** Their masses are of order $N_c$ and their sizes are of order $N_c^{1/3}$, so they are heavy and large
-in the limit. The statement is the Skyrme model's starting point and the article records it as a case's consequence.
-
-**The gluon sector.** The glueballs' widths are of order $1/N_c$ and their masses are of order $N_c^0$. The spectrum is
-stable in the limit and the lattice's quenched computations are compared to the limit's predictions.
-
-**What the limit does not do.** It does not make the theory solvable. The planar diagrams still resum an infinite
-series, and the limit's value is the counting, not a closed form.
-
-**Why the limit is a case and not an approximation.** Because it changes the group and not the truncation: every diagram
-is kept and the group's size is sent to infinity. The distinction is the ledger's rule applied to a parameter, and the
-article's table records it as a parameter limit.
 
 ## The Heavy-Quark and Chiral Limits, Compared
 
@@ -219,9 +185,6 @@ column against the parent's list, and no entry has a term the parent lacks.
 **The coefficient check.** Pure Yang–Mills: $b_0=11$. Quenched: the same $11$ with dynamical quarks absent. Unquenched:
 $11-\tfrac23N_f$. The three values are the article's consistency check.
 
-**The $\eta'$ check.** In the large-$N_c$ limit the $\eta'$'s mass is of order $1/N_c$; at $N_c=3$ it is $958\
-\mathrm{MeV}$. The check is the Witten–Veneziano relation's scaling.
-
 **The heavy-light check.** HQET$\times$χPT's combined expansion reproduces the $B\to D$ form factors' shape, and the
 coefficient's measured value agrees with the lattice's. The check is the combined expansion's first term.
 
@@ -239,7 +202,6 @@ model or the effective theory, and the ledger's fifth column names it. The check
 | Symbol | Meaning |
 |---|---|
 | $N_f$ | flavour number |
-| $N_c$ | colour number |
 | $m_Q$ | heavy quark mass |
 | $m_\pi$ | pion mass |
 | $f_\pi$ | decay constant |
@@ -250,15 +212,12 @@ model or the effective theory, and the ledger's fifth column names it. The check
 
 ## Summary
 
-Ten cases: four limits that make the theory calculable (pure Yang–Mills, quenched, chiral, heavy quark), one that
-organises it (large $N_c$), two regularisations, one that marks the boundary of validity ($N_f\ge17$), one that is the
-world to ten digits ($\theta=0$), and one that removes the subject (de-gauging). Each has a stated error, and the error
-is the entry that makes a case a case.
+Nine cases: four limits that make the theory calculable (pure Yang–Mills, quenched, chiral, heavy quark), two
+regularisations, one that marks the boundary of validity ($N_f\ge17$), one that is the world to ten digits
+($\theta=0$), and one that removes the subject (de-gauging). Each has a stated error, and the error is the entry that
+makes a case a case.
 
 ## Further Reading
 
-- [The Approximation Lattice: Six Coordinates, Eight Corners, and Why the Limits Do Not Commute](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) — the general case machinery this section instantiates.
-- [The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html) — the strong-coupling expansion and its limits.
-- [The Eight Corners in One Table](the-eight-corners-in-one-table.html) — the ledger printed as one grid.
 - [The De-Gauging: Nineteen Parameters to Ten, and the Free Layer as a Particular Case](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html) — the projection onto the trivial subgroup.
 - [The One-Loop Coefficient of QCD](the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html) — where the flavour dependence the first rows turn on is computed.

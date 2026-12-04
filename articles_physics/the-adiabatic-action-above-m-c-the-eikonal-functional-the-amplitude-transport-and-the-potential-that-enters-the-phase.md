@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The question.** [The adiabatic corner](wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html) states its three products and its three refusals. Which action is being approximated, and what does the approximation produce as a functional?
+**The question.** [The adiabatic corner](../articles_internal/archives/Approximations/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html) states its three products and its three refusals. Which action is being approximated, and what does the approximation produce as a functional?
 
 The answer, in one box.
 
@@ -35,7 +35,7 @@ $$
 
 with $A$ varying on a scale long compared with $1/|\partial S|$, in the units of $\frac{h}{2\pi}$ that make $S$ the phase and $\partial_{\imath}S$ the momentum. The corpus's corner writes the same object with $h$ — its ansatz is $|\mathbf p|^{-1/2}\exp(\frac{2\pi i}{h}\int\mathbf p\cdot d\mathbf x)$ — and the two are one convention, the phase being $2\pi S/h$: the displays below fold the constant into the units and carry no explicit factor, and the corner's phase shift carries $h$ because it is a number to be computed. The substitution is made inside the action and the orders of the gradient are collected; the two orders that survive are the two equations of the box, and the next order is the corner's error.
 
-The substitution is made one mode at a time, and that is a fact about this phase rather than about the method. $\Xi$ is Hermitian and its frame is quotiented by the four diagonal phases, so the matrix has no phase coordinate; what the corner approximates is each of the sixteen real modes separately, which is [the corner](wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html)'s phrase *one scalar mode at a time*. The complex form is then a bookkeeping device for a real mode's two quadratures, the real solution being the real part, and the fast average over the phase is what makes the two orders of the box separate. A reader who reads the substitution as a decomposition of $\Xi$ has read it as a chart, and this is not a chart.
+The substitution is made one mode at a time, and that is a fact about this phase rather than about the method. $\Xi$ is Hermitian and its frame is quotiented by the four diagonal phases, so the matrix has no phase coordinate; what the corner approximates is each of the sixteen real modes separately, which is [the corner](../articles_internal/archives/Approximations/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html)'s phrase *one scalar mode at a time*. The complex form is then a bookkeeping device for a real mode's two quadratures, the real solution being the real part, and the fast average over the phase is what makes the two orders of the box separate. A reader who reads the substitution as a decomposition of $\Xi$ has read it as a chart, and this is not a chart.
 
 The received letter, recorded once. The literature writes this mode φ; this article writes $\Xi_{\mathrm{mdl}}$, the complex bookkeeping form of one real mode.
 
@@ -185,7 +185,7 @@ What the corner cannot supply are the caustic, the interference, and the amplitu
 
 ## Further Reading
 
-- [WKB and Eikonal Above $M_{\mathrm{VR}}$](wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html). The corner's three products and three refusals.
+- [WKB and Eikonal Above $M_{\mathrm{VR}}$](../articles_internal/archives/Approximations/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html). The corner's three products and three refusals.
 - [The Adiabatic Field Equations Above $M_{\mathrm{VR}}$](the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact.html). The same content derived from the equations of motion.
 - [The Adiabatic Fluid Above $M_{\mathrm{VR}}$](the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic.html). The corner read as a flow.
 - [The Tree-Level Action Above $M_{\mathrm{VR}}$](the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses.html). The potential's coefficients that enter $m^{2}_{\mathrm{eff}}$.

@@ -11,7 +11,7 @@ $$
 
 The approximation is in the truncation, never in the matching.
 
-What the article does not establish: no numerical result of the running — the failure of the minimal content is stated here and computed in [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html), which owns every number.
+What the article does not establish: no numerical result of the running — the failure of the minimal content is stated here and computed in [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model_simplified.html), which owns every number.
 
 ## The Load-Bearing Ideas
 

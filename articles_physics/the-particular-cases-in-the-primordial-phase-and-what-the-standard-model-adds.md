@@ -1,11 +1,11 @@
-# __Particular Cases and Approximations in the Primordial Phase, and What the Standard Model Adds__
+# __The Particular Cases in the Primordial Phase, and What the Standard Model Adds__
 
-----> <a href="../articles_physics_simplified/particular-cases-and-approximations-in-the-primordial-phase-and-what-the-standard-model-adds_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The question.** The articles of this section take the Standard Model's corners one at a time: the classical corner, the two non-relativistic ones, the adiabatic corner, the derivative cut, the large-$N$ corner and the non-perturbative corner, together with the two specialisations that lower the parameter count. [The primordial phase has a section of its own](particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html), and it is shorter and quieter. A reader who has read both will ask why, and whether the primordial phase is therefore the poorer object.
+**The question.** The articles of this section take the Standard Model's corners one at a time: the classical corner, the two non-relativistic ones, the adiabatic corner, the derivative cut, the large-$N$ corner and the non-perturbative corner, together with the two specialisations that lower the parameter count. [The primordial phase has a section of its own](the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html), and it is shorter and quieter. A reader who has read both will ask why, and whether the primordial phase is therefore the poorer object.
 
 **The answer.** It is not poorer. The two lists differ in kind because their parameters differ in kind. The Standard Model's parameters are mostly masses and mixing angles, and a mass can be moved while the content is held fixed — which produces a different theory and leaves a small ratio to estimate. **The primordial phase's parameters are couplings**, and a coupling moved to zero deletes the row it owns: what remains is an exact smaller display and not an approximation of the larger one. So the Standard Model has corners of both kinds, approximations and cases, while the primordial phase has mostly cases — and its one genuine approximation, the loop expansion, expands in a constant that is not one of its parameters at all.
 
@@ -39,7 +39,7 @@ Chiral fermions with a mass. A mass term breaks the chiral rotation that would o
 
 **A measured hierarchy.** Masses and mixing angles with values are what an expansion expands in: a ratio of a mass to an energy, an angle small enough to truncate, a mixing matrix near the identity. Without values there are no small parameters, and without small parameters there is no error bar — which is the whole difference between the two lists.
 
-A named tower scale, forced by the content. Because the $W$ is in the content, a tower below it would have been seen, so [the derivative cut](local-and-low-energy-the-derivative-cut.html) has a floor. A floor is what lets the corner state its own range.
+A named tower scale, forced by the content. Because the $W$ is in the content, a tower below it would have been seen, so [the derivative cut](../articles_internal/archives/Approximations/local-and-low-energy-the-derivative-cut.html) has a floor. A floor is what lets the corner state its own range.
 
 **Thresholds.** Several masses at different energies mean several regimes, matching between them, and running across the gaps. A phase with one scale and no thresholds has none of that structure to approximate.
 
@@ -123,9 +123,7 @@ The article's one warning is the scope. A corner carried across $M_{\mathrm{VR}}
 
 ## Further Reading
 
-- [Particular Cases and Approximations Above $M_{\mathrm{VR}}$](particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). The phase's own account of case against approximation.
-- [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). The coordinates the corners move along, and why they do not commute.
-- [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The four requirements a corner has to meet, which the phase's cases meet trivially.
+- [The Particular Cases Above $M_{\mathrm{VR}}$](the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html). The phase's own account of case against approximation.
 - [The De-Gauging](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html) and [the electromagnetic projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). The two specialisations that need a condensate and a product group.
 - [The Particular Case With No Force](the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation.html). The phase's one case that changes the algebra.
 - [The Standard Model Content, Quantum Numbers and the Nineteen Parameters](the-standard-model-content-quantum-numbers-and-the-nineteen-parameters.html). The list whose character the argument above depends on.

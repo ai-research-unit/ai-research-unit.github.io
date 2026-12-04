@@ -1,6 +1,6 @@
-# __Particular Cases and Approximations Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime__
+# __The Particular Cases Above $M_{\mathrm{VR}}$: One Constant Inside a Row, Fourteen Rows, and the Difference From a Regime__
 
-----> <a href="../articles_physics_simplified/particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
@@ -84,9 +84,9 @@ Third, the algebra changes and the content does not. The structure constants lea
 
 **The count, for reference.** Seven interaction types become two, ten constants become fourteen, four constant blocks become three, and the eleven rows are untouched.
 
-## The Four Absences, Which Are Approximations
+## The Four Absences: What No Value Reaches
 
-The other half of this section's name, and the half that is not a case.
+The other list, and the reason it is not a list of cases.
 
 **No electroweak sector.** The phase has one simple group and no second factor, so there is no $W$, no $Z$ and no photon in it. Acquiring one means acquiring a second factor — that is a change of group and not a value.
 
@@ -96,7 +96,7 @@ No flavour mixing beyond one matrix. The eight Yukawa numbers are two matrices o
 
 **No scale.** $\mu_{\Xi}$ is a coefficient and not a vacuum expectation, and **$M_{\mathrm{VR}}$ enters the expression nowhere.** Acquiring a scale means acquiring a condensate, which is a vacuum and belongs to VR.
 
-Each of the four is an approximation in the only sense that matters here: none of them can be reached by a value. A reader who asks which constant to fix in order to obtain a $W$ has asked for something the expression does not contain at any point of its parameter space. That is the test that separates the two halves of this section, and it is why the four absences are listed as absences rather than filed as cases.
+None of the four can be reached by a value, and that is the test that keeps them off the case list. A reader who asks which constant to fix in order to obtain a $W$ has asked for something the expression does not contain at any point of its parameter space. That is the test that separates a case from an absence, and it is why the four are listed as absences rather than filed as cases.
 
 ## The Ledger of Cases
 
@@ -122,13 +122,13 @@ The middle three are open and each is a short article, and none of them is a for
 3. $\mu_{\Xi}$, $\mu_{s}$ own rows $4$, $5$; $\lambda_{1}$–$\lambda_{4}$ own rows $6$–$9$; $y$, $y'$ own rows $10$, $11$.
 4. Zeroing an owned coefficient deletes its rows; zeroing $g_{4}$ deletes none.
 5. $7=5+2$: the five types fed by the covariant derivative die at $g_{4}=0$, the two unfed types survive.
-6. The four absences are unreachable by any value, which is the case-approximation test applied to each.
+6. The four absences are unreachable by any value, which is the test that keeps them off the case list.
 
 ## Summary
 
 One constant of fifteen sits inside a row and fourteen own rows. That placement decides everything in this section: $\mu_{\Xi}$, $\mu_{s}$, the four quartics and the eight Yukawa numbers delete their own rows when set to zero, and $g_{4}$ empties three rows' interiors and deletes nothing.
 
-A particular case is a value and an approximation is a regime, and the test is the truncation error: a case has none and an approximation has one. The four absences of the phase — no electroweak sector, no strong sector, no flavour mixing beyond one matrix, no scale — are approximations in this sense, because no value of any constant reaches them.
+A particular case is a value, exact by construction: it deletes only the rows its constant owns and leaves no remainder. The four absences of the phase — no electroweak sector, no strong sector, no flavour mixing beyond one matrix, no scale — are not cases, because no value of any constant reaches them.
 
 The no-force case is the anomaly in the ledger: the only case that keeps all eleven rows, the only one that changes the local algebra, and the only one whose simplification is a factorisation rather than a deletion. **It is worked one category below**, and this article supplies the placement argument the case rests on.
 

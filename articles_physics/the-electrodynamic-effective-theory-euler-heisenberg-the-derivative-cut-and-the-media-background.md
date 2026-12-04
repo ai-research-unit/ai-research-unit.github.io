@@ -52,8 +52,8 @@ first corrections rather than the leading terms.
 
 **The tower.** Above the cut the tower is the fermion's excitations; below it the tower is the local operators
 $F^{4}/m^{4}$, $F^{2}G^{2}/m^{4}$, and so on. The first two are dimension eight, and they are the leading terms
-because $F^{2}$ alone is the Maxwell term the category already has. [The Derivative Cut](the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html)
-states the general rule; [Local and Low Energy](local-and-low-energy-the-derivative-cut.html) states the effective
+because $F^{2}$ alone is the Maxwell term the category already has. [The Derivative Cut](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html)
+states the general rule; [Local and Low Energy](../articles_internal/archives/Approximations/local-and-low-energy-the-derivative-cut.html) states the effective
 theory's logic.
 
 | operator | dimension | coefficient | suppression |
@@ -271,8 +271,8 @@ and the ratio $4:7$ is the part of the answer that the trace computes.
 
 ## Further Reading
 
-- [The Derivative Cut](the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html). The general cut.
-- [Local and Low Energy](local-and-low-energy-the-derivative-cut.html). The effective theory's logic.
+- [The Derivative Cut](../articles_internal/archives/Approximations/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html). The general cut.
+- [Local and Low Energy](../articles_internal/archives/Approximations/local-and-low-energy-the-derivative-cut.html). The effective theory's logic.
 - [Integrating Out, Matching, and the Dictionary](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html). The matching procedure.
 - [The Background-Field Method](the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action.html). The gauge-invariant effective action.
 - [The Scalar Loop and Its Seagull](the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four.html). The scalar's quarter.

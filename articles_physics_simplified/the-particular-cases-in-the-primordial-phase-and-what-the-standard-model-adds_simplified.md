@@ -1,6 +1,6 @@
-# __Particular Cases and Approximations in the Primordial Phase, and What the Standard Model Adds (simplified)__
+# __The Particular Cases in the Primordial Phase, and What the Standard Model Adds (simplified)__
 
-----> <a href="../articles_physics/particular-cases-and-approximations-in-the-primordial-phase-and-what-the-standard-model-adds.html">Full version of this article</a>
+----> <a href="../articles_physics/the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The primordial phase is not poorer than the Standard Model: the two lists differ in kind because their parameters differ in kind — the Standard Model's parameters are mostly masses and mixing angles, and a mass can be moved while the content is held fixed, which produces a different theory and leaves a small ratio to estimate, while the primordial phase's parameters are couplings, and a coupling moved to zero deletes the row it owns, so what remains is an exactly smaller display with no remainder and no error bar.

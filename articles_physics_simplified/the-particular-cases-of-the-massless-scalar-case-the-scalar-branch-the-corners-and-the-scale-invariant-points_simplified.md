@@ -1,6 +1,6 @@
-# __The Particular Cases and Approximations of the Massless-Scalar Case: The Scalar Branch, the Corners and the Scale-Invariant Points (simplified)__
+# __The Particular Cases of the Massless-Scalar Case: The Scalar Branch, the Corners and the Scale-Invariant Points (simplified)__
 
-----> <a href="../articles_physics/the-particular-cases-and-approximations-of-the-massless-scalar-case.html">Full version of this article</a>
+----> <a href="../articles_physics/the-particular-cases-of-the-massless-scalar-case-the-scalar-branch-the-corners-and-the-scale-invariant-points.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The case is the unique meet of the two single deletions — nine rows, eight constants, three blocks,
@@ -49,23 +49,10 @@ invariance is a property of an interaction, and only an interaction has a logari
 is why the category's transmutation lives here. A five-quartic traceless point would be a fourth, and the article
 does not claim it.
 
-### 5. The approximations
-
-| approximation | bar |
-|---|---|
-| one loop | $O(\lambda^{2}/16\pi^{2})$ relative |
-| leading log | $O(1/\ln)$ |
-| small quartics | $O(f/A)$ |
-| mean field | $O(1/16)$ |
-| WKB/eikonal | $O(\partial^{2}\phi/\phi^{3})$ |
-
-None of these is the deletion's; the deletion is exact. And the one the case **forbids** is any large-mass expansion:
-there is no mass to expand in.
-
 ## What This Simplification Omits
 
 - The checks list, the notation table, the per-corner ledgers' derivations, the fourth-point discussion, and further
   reading.
 
 Kept: the lattice table with the meet's uniqueness; the point-not-limit rule and where it bites; the six corners;
-the three scale-invariant points with the interacting one singled out; the bars table and the forbidden expansion.
+the three scale-invariant points with the interacting one singled out.

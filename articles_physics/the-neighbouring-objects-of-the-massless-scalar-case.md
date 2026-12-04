@@ -209,8 +209,8 @@ refused names, and one open question the deletions cannot answer.
 
 ## Further Reading
 
-- [Reducing the Complete Primordial Density to Its Cases](tree-of-cases-from-primordial-model.html). The case tree.
-- [The Particular Cases and Approximations of the Massless-Scalar Case](the-particular-cases-and-approximations-of-the-massless-scalar-case.html). The lattice.
+- The internal note *Reducing the Complete Primordial Density to Its Cases: The Full Expression, the Row Surgery, and the Particular Cases*. The case tree.
+- [The Particular Cases of the Massless-Scalar Case](the-particular-cases-of-the-massless-scalar-case-the-scalar-branch-the-corners-and-the-scale-invariant-points.html). The lattice.
 - [The Broken Vacuum: The Matrix Direction $iD$, the Negative Minimum and the Classical Source](the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source.html). The phase below.
 - [The Trace Direction of the Condensate Above $M_{\mathrm{VR}}$: $\kappa$, and Why the Factor Three Is Not Exact](the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact.html). The direction.
 - [Five Quartics and Three Cubics Above $M_{\mathrm{VR}}$: What a $4\times4$ Matrix Admits and a Doublet Does Not](five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits.html). The $\lambda_{5}$ term.

@@ -77,5 +77,5 @@ Specialisation fixes a group or a constant, restriction cuts a field list, unifi
 - [The Case as a Named Deletion](the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit.html), the audit these three moves are recorded under.
 - [De-Gauging: Nineteen Parameters to Ten](the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html), `[U]` performed on a product group with the rows left standing.
 - [The Electromagnetic Projection](the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html), why a specialisation cannot be reached by a coupling limit.
-- [Relativistic Quantum Theory: Nineteen Parameters to Four](relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html), `[R]` with the surviving values held fixed.
+- [Relativistic Quantum Theory: Nineteen Parameters to Four](../articles_internal/archives/Approximations/relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html), `[R]` with the surviving values held fixed.
 - [Gauge, Frame and Total Derivative](gauge-frame-and-total-derivative-the-moves-that-change-no-theory.html), the moves that change no theory at all.

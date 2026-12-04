@@ -40,7 +40,7 @@ Two densities and two conjugate potentials. $\partial(V/N)/\partial u$ and $\par
 
 A surface is not a defect; it is the leading-order statement.
 
-At $O(1/N^{0})$ the free energy depends on $u$ and $w$ only, so the equation of state is a function on a plane: for each point, a pressure and two potentials. A thermal bath picks a point; a coherent mode picks a trajectory; the theory picks neither. That is [the corner article](mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html)'s refusal in thermodynamic variables.
+At $O(1/N^{0})$ the free energy depends on $u$ and $w$ only, so the equation of state is a function on a plane: for each point, a pressure and two potentials. A thermal bath picks a point; a coherent mode picks a trajectory; the theory picks neither. That is [the corner article](../articles_internal/archives/Approximations/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html)'s refusal in thermodynamic variables.
 
 The third invariant is present at the next order. $\operatorname{tr}\Xi^{4}$ factorises to $u^{2}$ at leading order, and its deviation is a third independent combination at $O(1/N)$ — so the surface is a leading-order surface and the exact state space is larger.
 

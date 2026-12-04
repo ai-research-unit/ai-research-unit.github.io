@@ -16,7 +16,7 @@ $$
 
 The single idea: a bound and a value are different kinds of statement, and a bound says "not lighter than" while a value needs an equation. The corpus has four candidate equations, and only one is a genuine prediction of the content — the unification condition $g_4=g_L=g_R$ at $M_{\mathrm{VR}}$ — and that equation is also the one the minimal content fails, which is why the scale stays a parameter.
 
-What the article does not establish: no numerical value for $M_{\mathrm{VR}}$; the number attached to the bound, its inputs and its spread belong to [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html), and the process itself to [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html).
+What the article does not establish: no numerical value for $M_{\mathrm{VR}}$; the number attached to the bound, its inputs and its spread belong to [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model_simplified.html), and the process itself to [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound_simplified.html).
 
 ## The Load-Bearing Ideas
 
