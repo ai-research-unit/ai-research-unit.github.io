@@ -2976,6 +2976,110 @@ and the tower above dimension four, whose operators carry coefficients of dimens
 <a href="articles_physics_simplified/the-neighbouring-objects-of-the-degenerate-scalar-case_simplified.html">The Neighbouring Objects of the Degenerate-Scalar Case: The Full Model, the Two Massless Leaves and the Deformation (simplified)</a>
 <!-- the neighbours with their separating numbers, the refusals and the open pole-mass question. -->
 
+## Biquaternion Universe Primordial Model No-Scalar
+
+<!-- **Above VR only**, like the parent category it serves: the group is $\mathrm{SU}(4)$, the vacuum is
+     $\Xi=0$ and every field is massless. **The case keeps two rows and deletes nine**: the scalar's kinetic
+     term, its two masses, its four quartics and its two Yukawa rows all leave together, so the display falls to
+     two rows, the types to three, the constants to one and the blocks to one. **Its content** is fifteen
+     connections and eight Weyl fields, four Dirac, sixteen states, vector-like and anomaly-free. **The number**
+     is $b_{0}=12$ against the parent's $34/3$, the difference being the scalar's missing $2/3$; the ratio
+     $18/17$ is a content meter and not a mass. **The central absence** is the one-loop potential: no scalar,
+     nothing to lift, no generated scale. **It is the case with the external literature** — lattice
+     $\mathrm{SU}(4)$ with four fundamental fermions, composite Higgs, stealth dark matter, four-colour QCD —
+     and the comparison is exact in the content and the coefficient and not in the phase, because the known
+     confined phase lies below $M_{\mathrm{VR}}$. **The case is a truncation and not a value**, so every
+     comparison with the parent owes the scalar sector as its error bar. **Twenty articles**, each with a
+     simplified twin. -->
+
+### The action
+
+<!-- 3 articles. -->
+
+<a href="articles_physics_simplified/origin-of-the-model-the-no-scalar-value_simplified.html">Origin of the Model: The No-Scalar Value (simplified)</a>
+<!-- The nine-row deletion, the four counts, the forty-six states and $b_{0}=12$. -->
+
+<a href="articles_physics_simplified/the-fields-and-admissible-terms-of-the-no-scalar-case_simplified.html">The Fields and Admissible Terms of the No-Scalar Case: Fifteen Connections, Eight Weyl Fields and a Two-Row Display (simplified)</a>
+<!-- Fifteen connections, eight Weyl fields, the scalar-free census and the declared-zero bare mass. -->
+
+<a href="articles_physics_simplified/the-density-and-the-action-of-the-no-scalar-case_simplified.html">The Density and the Action of the No-Scalar Case: The Two-Row Display, One Coupling and No Scalar (simplified)</a>
+<!-- Two rows, one coupling, the theta term removed by a total derivative. -->
+
+### The equation and its solutions
+
+<!-- 2 articles. -->
+
+<a href="articles_physics_simplified/the-field-equation-of-the-no-scalar-case_simplified.html">The Field Equation of the No-Scalar Case: The Yang–Mills Equation With a Fermion Current and the Massless Dirac Equation (simplified)</a>
+<!-- The sourced Yang--Mills equation, the massless Dirac equation and no scalar equation. -->
+
+<a href="articles_physics_simplified/the-solutions-of-the-no-scalar-case_simplified.html">The Solutions of the No-Scalar Case: Fifteen Plane Waves, Eight Weyl Fields and the Instanton (simplified)</a>
+<!-- Fifteen plane waves, eight Weyl fields, the parent's instanton and the removable theta. -->
+
+### The applications
+
+<!-- 2 articles. -->
+
+<a href="articles_physics_simplified/the-applications-of-the-no-scalar-case_simplified.html">The Applications of the No-Scalar Case: The Gauge and Fermion Processes and the Lattice Comparison (simplified)</a>
+<!-- The gauge and fermion processes and the four external comparisons. -->
+
+<a href="articles_physics_simplified/the-force-on-a-trajectory-in-the-no-scalar-case_simplified.html">The Force on a Trajectory in the No-Scalar Case: The Two Wong Terms and No Scalar Force (simplified)</a>
+<!-- The two Wong terms and no scalar force. -->
+
+### The quantum apparatus
+
+<!-- 4 articles. -->
+
+<a href="articles_physics_simplified/the-promotion-of-the-no-scalar-case_simplified.html">The Promotion of the No-Scalar Case: Fifteen Vectors, Eight Weyl Fields and the Ghost–Fermion Determinant (simplified)</a>
+<!-- Fifteen vectors, eight Weyl fields, the ghost and fermion determinants and no scalar determinant. -->
+
+<a href="articles_physics_simplified/the-chain-of-the-no-scalar-case_simplified.html">The Chain of the No-Scalar Case: The Generating Functional, the Fermion Determinant and the Cross Section (simplified)</a>
+<!-- The generating functional and the single Dirac determinant. -->
+
+<a href="articles_physics_simplified/the-diagram-and-the-cross-section-of-the-no-scalar-case_simplified.html">The Diagram and the Cross Section of the No-Scalar Case: Three Vertices, Three Propagators and the Tree Amplitudes (simplified)</a>
+<!-- Three vertices, three propagators and the tree amplitudes. -->
+
+<a href="articles_physics_simplified/the-regulator-and-the-subtraction-of-the-no-scalar-case_simplified.html">The Regulator and the Subtraction of the No-Scalar Case: The Gauge and Fermion Counterterms (simplified)</a>
+<!-- The gauge and fermion counterterms and no scalar counterterm. -->
+
+### The coefficient and the effective theory
+
+<!-- 4 articles. -->
+
+<a href="articles_physics_simplified/the-one-loop-coefficient-of-the-no-scalar-case_simplified.html">The One-Loop Coefficient of the No-Scalar Case: $b_0=12$, the Scalar's Missing $-2/3$, and the Content Meter (simplified)</a>
+<!-- $b_{0}=12=44/3-8/3$, the missing scalar term and the content meter. -->
+
+<a href="articles_physics_simplified/what-the-coefficient-is-for-in-the-no-scalar-case_simplified.html">What the Coefficient Is for in the No-Scalar Case: The Running, the Pole at Twenty-Eight GeV and No Confinement Above $M_{\mathrm{VR}}$ (simplified)</a>
+<!-- The running, the pole at $28.4$ GeV and no confinement above $M_{\mathrm{VR}}$. -->
+
+<a href="articles_physics_simplified/the-effective-theory-of-the-no-scalar-case_simplified.html">The Effective Theory of the No-Scalar Case: No Scalar, No Potential, and the Chiral Theory Below the Condensation Scale (simplified)</a>
+<!-- No scalar, no potential, and the chiral theory below the condensation scale. -->
+
+<a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case: A Vector-Like Theory, an Axial Anomaly and a Removable Theta (simplified)</a>
+<!-- A vector-like theory, an axial anomaly and a removable theta. -->
+
+### The fluid, the thermodynamics and the informational shelf
+
+<!-- 3 articles. -->
+
+<a href="articles_physics_simplified/the-fluid-equations-of-the-no-scalar-case_simplified.html">The Fluid Equations of the No-Scalar Case: Fifteen Vorticities, a Fermion Current and No Condensate (simplified)</a>
+<!-- Fifteen vorticities, a fermion current and no condensate. -->
+
+<a href="articles_physics_simplified/the-thermodynamics-of-the-no-scalar-case_simplified.html">The Thermodynamics of the No-Scalar Case: Forty-Six Degrees of Freedom, a Radiation Equation of State and a Trace That Is Purely Quantum (simplified)</a>
+<!-- $g_{*}=44$, a radiation equation of state and a purely quantum trace. -->
+
+<a href="articles_physics_simplified/the-informational-sector-in-the-no-scalar-case_simplified.html">The Informational Sector in the No-Scalar Case: The Gauge–Fermion Fock Space and the Missing Sixteen (simplified)</a>
+<!-- The gauge--fermion Fock space and the missing sixteen. -->
+
+### The two ledgers
+
+<!-- 2 articles. -->
+
+<a href="articles_physics_simplified/the-particular-cases-and-approximations-of-the-no-scalar-case_simplified.html">The Particular Cases and Approximations of the No-Scalar Case: Pure Yang–Mills, the Free Layer, the Chiral Limit and the Lattice (simplified)</a>
+<!-- Pure Yang--Mills, the free layer, the chiral limit and the lattice. -->
+
+<a href="articles_physics_simplified/the-neighbouring-objects-of-the-no-scalar-case_simplified.html">The Neighbouring Objects of the No-Scalar Case: Pure Yang–Mills, the Full Model, QCD, Technicolour and the Lattice $\mathrm{SU}(4)$ (simplified)</a>
+<!-- The neighbours, the four external contacts and the refusals. -->
+
 ## Biquaternion Universe Primordial Model Tree Level
 
 <!-- **Above VR only, and the corner of the loop coordinate.** *The Particular Cases and Approximations* states what the
