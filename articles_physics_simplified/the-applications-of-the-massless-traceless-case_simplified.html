@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of the Massless-Traceless Case: The Gauge and Yukawa Processes and a Scalar Sector With No Tree-Level Mass (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Every process whose only scalar two-point vertex was is absent identically. The five connection-carrying types, the quartic and both Yukawa rows…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-the-massless-traceless-case-the-gauge-and-yukawa-processes-and-a-scalar-sector-with-no-tree-level-mass-simplified"><strong>The Applications of the Massless-Traceless Case: The Gauge and Yukawa Processes and a Scalar Sector With No Tree-Level Mass (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-applications-of-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Every process whose only scalar two-point vertex was $\mu_{\Xi}\operatorname{tr}\Xi^{2}$ is absent
+identically. The five connection-carrying types, the quartic and both Yukawa rows survive with the parent's
+vertices. The surviving scalar amplitudes lose their tree-level mass and become infrared-sensitive, while the
+trace's processes stay the parent's.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-seven-types-all-survive">1. The seven types all survive</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>type</th>
+<th>rows</th>
+<th>status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$AAA$, $AAAA$</td>
+<td>$1$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$\bar\xi A\xi$</td>
+<td>$2$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$A\Xi\Xi$, $AA\Xi\Xi$</td>
+<td>$3$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$\Xi\Xi\Xi\Xi$</td>
+<td>$6$–$9$</td>
+<td>present</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\Xi$</td>
+<td>$10$, $11$</td>
+<td>present</td>
+</tr>
+</tbody>
+</table></div>
+<p>A deletion of a two-point row cannot remove a three- or four-point type.</p>
+<h3 id="2-the-absent-object-is-a-propagator-not-a-vertex">2. The absent object is a propagator, not a vertex</h3>
+<p>The fifteen have no two-point vertex at $\mu_{\Xi}=0$: their propagator is $i/k^{2}$, there is no mass shell at
+$k^{2}=\mu_{\Xi}$, and there is no threshold at which to integrate them out.</p>
+<h3 id="3-the-classification-rule">3. The classification rule</h3>
+<p>A process is absent from the case exactly when its only scalar two-point insertion was
+$\mu_{\Xi}\operatorname{tr}\Xi^{2}$. Absent means absent, not suppressed: the vertex is missing from the list.</p>
+<h3 id="4-what-survives-and-in-what-state">4. What survives, and in what state</h3>
+<ul>
+<li><strong>Gauge</strong>: unchanged, massless connections as above $M_{\mathrm{VR}}$.</li>
+<li><strong>Fermion</strong>: vertices unchanged; massless at $\Xi=0$ as in the parent.</li>
+<li><strong>Scalar</strong>: present, and now soft- and collinear-divergent, because the internal and external scalars are
+  massless.</li>
+<li><strong>Yukawa</strong>: both rows present; loops with a fifteen are infrared-sensitive.</li>
+</ul>
+<h3 id="5-the-trace-is-a-separate-sector">5. The trace is a separate sector</h3>
+<p>The trace keeps a two-point vertex, a mass $4\mu_{s}$, and its own $\lambda_{3},\lambda_{4}$ and $y'$
+interactions. Its processes are the parent's and are not infrared-sensitive. The two scalar sectors decouple at
+tree level through $\operatorname{tr}\Xi_{0}=0$ and recouple through $\lambda_{3}$ and the loop.</p>
+<h3 id="6-the-infrared-is-not-an-error">6. The infrared is not an error</h3>
+<p>The divergences of a massless-scalar theory are standard, and resumming them is the same computation that
+generates a scale. The applications article states them and hands them to the effective theory.</p>
+<h3 id="5-three-grades-of-absent">5. Three grades of "absent"</h3>
+<ul>
+<li><strong>Absent identically</strong>: no vertex in the Lagrangian; does not change with scale.</li>
+<li><strong>Suppressed</strong>: a vertex exists; its coefficient runs.</li>
+<li><strong>Kinematically closed</strong>: the amplitude exists, the phase space does not.</li>
+</ul>
+<p>The deletion produces the first and, at the symmetric point, the third — never the second.</p>
+<h3 id="6-the-return-channel">6. The return channel</h3>
+<p>Every absent process returns at one loop with $\mu_{\Xi}$ replaced by $h_{i}\phi^{2}$: a coefficient
+$\lambda/16\pi^{2}$ times a logarithm, two to three orders below the parent's term. Absent and small are not in
+conflict; they are statements at different orders.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Seven types present; no vertex type deleted.</li>
+<li>The absent object is the fifteen's two-point insertion.</li>
+<li>The rule: absent iff the only scalar two-point vertex was the traceless mass.</li>
+<li>The trace's sector is the parent's.</li>
+<li>Scalar amplitudes are infrared-sensitive.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One propagator is missing and one sector is infrared-sensitive; every vertex the parent wrote is still there.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases and Approximations of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule — Biquaternion Universe</title>
+  <meta name="description" content="The question. The case is one point in a lattice of deletions and one set of approximations. Which are the points, which are the limits, and which of the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-and-approximations-of-the-massless-traceless-case-the-deletion-lattice-and-the-point-not-limit-rule"><strong>The Particular Cases and Approximations of the Massless-Traceless Case: The Deletion Lattice and the Point-Not-Limit Rule</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-particular-cases-and-approximations-of-the-massless-traceless-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The case is one point in a lattice of deletions and one set of approximations. Which are the
+points, which are the limits, and which of the two is the case itself?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\mu_{\Xi}=0\ \text{is a point of the deletion lattice and not a limit of the parent, and every approximation the case uses carries an error bar that the deletion does not.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, the case sits in a lattice of five scalar leaves whose members are related by
+whole-row deletions, and the lattice is not a line: the two single deletions are incomparable, and the double
+deletion is their meet. Second, the case is a <em>point</em>: no observable is held fixed while $\mu_{\Xi}$ moves, so
+the case owes no error bar and the parent's $\mu_{\Xi}$-dependent statements do not survive as corrections.
+Third, the approximations the case does use — one loop, leading log, small quartics, near-boundary — each carry
+their own error bar, and the article states them in one place so they are not confused with the deletion's
+exactness.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, and the corners and limits named below.</p>
+<p><strong>Position.</strong> The comparison article of <em>Biquaternion Universe Primordial Model Massless-Traceless</em>. It places
+the case among its siblings and its approximations; it does not re-derive any of them.</p>
+<h2 id="the-deletion-lattice">The Deletion Lattice</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>rows</th>
+<th>types</th>
+<th>constants</th>
+<th>blocks</th>
+<th>ledger</th>
+<th>its scalar spectrum</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>$11$</td>
+<td>$7$</td>
+<td>$10$</td>
+<td>$4$</td>
+<td>$15=10+5$</td>
+<td>$15$ at $\mu_{\Xi}$, $1$ at $\mu_{\Xi}+4\mu_{s}$</td>
+</tr>
+<tr>
+<td>degenerate-scalar</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$9$</td>
+<td>$4$</td>
+<td>$14=9+5$</td>
+<td>$16$ at $\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td><strong>massless-traceless</strong></td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$9$</td>
+<td>$4$</td>
+<td>$14=9+5$</td>
+<td>$15$ at $0$, $1$ at $4\mu_{s}$</td>
+</tr>
+<tr>
+<td>massless-scalar</td>
+<td>$9$</td>
+<td>$7$</td>
+<td>$8$</td>
+<td>$3$</td>
+<td>$13=8+5$</td>
+<td>$16$ at $0$</td>
+</tr>
+<tr>
+<td>no-potential</td>
+<td>$5$</td>
+<td>---</td>
+<td>---</td>
+<td>$3$</td>
+<td>---</td>
+<td>$16$ at $0$, no quartic</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The two single deletions are incomparable.</strong> The degenerate case removes row $5$ ($\mu_{s}=0$); this case
+removes row $4$ ($\mu_{\Xi}=0$). Neither is a limit of the other, and neither's spectrum can be obtained from the
+other's by a substitution: sixteen at one mass and fifteen at zero plus one at $4\mu_{s}$ are different spectra
+of the same sixteen components.</p>
+<p><strong>The double deletion is the meet.</strong> Removing both rows gives the massless-scalar case: nine rows, eight
+constants, three blocks, sixteen massless. It is the meet in the lattice of deletions and not a limit in a
+parameter.</p>
+<p><strong>The no-potential case is the bottom of the potential branch.</strong> Removing rows $4$–$9$ takes the quartics with
+the masses and leaves five rows, three blocks and no scalar self-interaction at all.</p>
+<p><strong>What the lattice says that a table cannot.</strong> Every entry is a different <em>model</em>, not a point on a trajectory.
+The lattice has a partial order — deletion — and no metric: there is no "distance" between the parent and the
+case, and a sentence of the form "the case is close to the parent" has no meaning in it.</p>
+<h2 id="the-point-not-limit-rule">The Point-Not-Limit Rule</h2>
+<p><strong>The rule.</strong> A coefficient that owns a row defines a point; a coefficient that sits inside rows defines a
+family. $\mu_{\Xi}$ owns row $4$, so $\mu_{\Xi}=0$ is a point and the case owes no error bar.</p>
+<p><strong>Why the rule is not pedantry.</strong> If the case were the limit $\mu_{\Xi}\to0$ of the parent, every statement would
+carry a correction of order $\mu_{\Xi}$ and the fifteen's masses would be "small" rather than zero. They are
+zero: the term is absent, and a computation that keeps $\mu_{\Xi}\ln\mu_{\Xi}$ has kept a term the case does not
+have. The two readings agree numerically for small $\mu_{\Xi}$ and differ in what they claim, and the case claims
+the exact one.</p>
+<p><strong>Where a limit does appear.</strong> The <em>physical</em> statement "$\mu_{\Xi}$ is negligible compared with the quartic's
+scale" is a regime, not the case, and it carries an error bar of order $\mu_{\Xi}/(\lambda\phi^{2})$. A reader who
+wants the regime should say so; the category is the point.</p>
+<p><strong>The one place the distinction bites.</strong> The effective potential. In the limit reading the fifteen's masses are
+$\mu_{\Xi}$ and the coefficient $A$ contains $\mu_{\Xi}$; in the point reading they are zero and $A$ is the
+quartic-squared expression of §<em>The One-Loop Coefficient</em>. The two $A$'s differ by terms the limit would keep.</p>
+<h2 id="the-corners">The Corners</h2>
+<p><strong>With $g_{4}=0$.</strong> The force-free branch's corner: rows $1$, $2$ and $3$ empty, eight rows, three types, eight
+constants. The scalar sector is unchanged — fifteen at zero, one at $4\mu_{s}$ — and the coefficient $A$ loses
+its gauge term. This corner is a <em>composition</em> of two deletions and is not a category of its own.</p>
+<p><strong>With $y'=0$.</strong> The traceless-Yukawa corner: row $11$ deleted, nine rows, one Yukawa structure. The scalar
+sector is unchanged. Also a composition.</p>
+<p><strong>With $y=0$.</strong> No Yukawa at all: the fermions decouple from the scalar, the determinant is $\det(iD\!\!\!/)$, and
+$A$ loses the fermion term. The case's direction rule becomes purely scalar-plus-gauge.</p>
+<p><strong>With $\theta_{4}=0$.</strong> No change to any count: the angle has no row and the potential does not see it.</p>
+<p><strong>With $\lambda_{3}=\lambda_{4}=0$.</strong> The trace decouples exactly, not only at tree level: the two sectors become
+independent, and the case becomes a massless fifteen plus a free massive scalar.</p>
+<h2 id="the-approximations-each-with-its-bar">The Approximations, Each With Its Bar</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>approximation</th>
+<th>statement</th>
+<th>its error</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one loop</td>
+<td>$V_{\text{eff}}=V_{0}+V_{1}$</td>
+<td>$O(\lambda^{2}/16\pi^{2})$ relative, a few per cent at $\alpha_{4}=0.058$</td>
+</tr>
+<tr>
+<td>leading log</td>
+<td>keep $A\ln(\phi^{2}/\mu^{2})$, treat $B$ as a constant</td>
+<td>$O(1/\ln)$ when the logarithm is large; the case states the logarithm's size</td>
+</tr>
+<tr>
+<td>small quartics</td>
+<td>$f/A$ as the expansion parameter of the rule</td>
+<td>$O(f/A)$ in the direction comparison</td>
+</tr>
+<tr>
+<td>near-boundary</td>
+<td>$\lambda_{2}\to\tfrac{7}{12}\lvert\lambda_{1}\rvert$ with $\lambda_{1}&lt;0$</td>
+<td>the flat manifold is exact at the boundary and its lifting is one-loop</td>
+</tr>
+<tr>
+<td>large amplitude</td>
+<td>$\phi^{2}\gg\mu_{s}$</td>
+<td>the trace's contribution is $O(\mu_{s}^{2}/\phi^{4})$</td>
+</tr>
+<tr>
+<td>the trace integrated out</td>
+<td>$s=O(\lambda_{3}\phi^{2}/\mu_{s})$</td>
+<td>$O(\lambda_{3}^{2}\phi^{4}/\mu_{s}^{2})$ at dimension six</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The rule for reading the table.</strong> None of these bars is the deletion's. The deletion is exact; the
+approximations are the computation's, and the article that uses one of them states its bar where it is used.</p>
+<p><strong>The one bar that is not small.</strong> If the quartics are of order one, the one-loop expansion's parameter is
+$1/16\pi^{2}$ times an order-one number, and the leading-log treatment is a truncation rather than an
+approximation. The case's numbers are only as good as the quartics are small, and the corpus's declared values
+are small.</p>
+<h2 id="the-lattice-in-a-table">The Lattice in a Table</h2>
+<p><strong>The deletion lattice.</strong> The corpus's cases are the vertices of a hypercube whose axes are the coefficients set
+to zero. The case sits at $\mu_{\Xi}=0$ with every other coefficient at its parent value, and its neighbours are
+one axis away:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>neighbour</th>
+<th>what is also set to zero</th>
+<th>how it differs</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>nothing</td>
+<td>the scalar has a mass $\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>the massless-scalar case</td>
+<td>$\mu_{s}$ as well</td>
+<td>the trace also massless; sixteen flat</td>
+</tr>
+<tr>
+<td>the degenerate-scalar case</td>
+<td>$\mu_{s}$</td>
+<td>the trace massless, the fifteen not</td>
+</tr>
+<tr>
+<td>the no-potential case</td>
+<td>all five quartics</td>
+<td>no potential at all</td>
+</tr>
+<tr>
+<td>the force-free case</td>
+<td>$g_{4}$</td>
+<td>no connection sector</td>
+</tr>
+<tr>
+<td>the traceless-Yukawa case</td>
+<td>$y'$</td>
+<td>no trace Yukawa</td>
+</tr>
+<tr>
+<td>the broken vacuum</td>
+<td>—</td>
+<td>not a coefficient; a different phase</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The reading rule.</strong> Two cases that differ by one axis differ by one term in the action and by one entry in the
+ledger, and nothing else. So a reader can move around the lattice by deleting or restoring one row at a time,
+and the corpus's guarantee is that the counts move by exactly one. The case's own position — ten rows, nine
+constants, a gap at row $4$ — is one step from the parent's eleven and ten, and the step is visible in every
+article's first paragraph.</p>
+<p><strong>Where the lattice stops being a lattice.</strong> The broken vacuum is not an axis: it is a different solution of the
+same equations, and moving to it changes the spectrum without changing a coefficient. So the lattice has seven
+coefficient-vertices and one phase-vertex, and the case's relation to the broken phase is the relation of a
+formula to a solution. That is why the case's articles can say "below $M_{\mathrm{VR}}$ this belongs to the
+restructuring" and mean it structurally.</p>
+<h2 id="each-approximations-bar-quantified">Each Approximation's Bar, Quantified</h2>
+<p><strong>The four approximations and their sizes.</strong> The case's results all carry one of four error bars, and the
+article's job is to attach the right one.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>approximation</th>
+<th>small parameter</th>
+<th>its size at the corpus's values</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>one loop</td>
+<td>$\lambda_{i}/16\pi^{2}$</td>
+<td>$10^{-2}$ for $\lambda\sim1$, $10^{-4}$ for $\lambda\sim0.1$</td>
+</tr>
+<tr>
+<td>leading log</td>
+<td>$1/\lvert\ln(\phi_{*}/\mu)\rvert$</td>
+<td>$1/(2/\lambda)$ — large only when $\lambda$ is small</td>
+</tr>
+<tr>
+<td>large $\mu_{s}$</td>
+<td>$\lambda\phi^{2}/\mu_{s}$</td>
+<td>$10^{-2}$ if $\mu_{s}\sim100\phi^{2}$</td>
+</tr>
+<tr>
+<td>direction independence of $B$</td>
+<td>$\Delta B/\Delta A$</td>
+<td>$\sim1$ — this one is <em>not</em> small</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the fourth is different.</strong> The first three are controlled by a coupling or a ratio and shrink when the
+corpus's parameters are chosen sensibly. The fourth is a ratio of two numbers of the same order — the finite part
+and the coefficient — and it does not shrink. So a computation that keeps $A$ and drops $B$ is not making a
+controlled approximation; it is making an uncontrolled one whose error is of order unity in the exponent. The
+honest statement is the one the effective-theory article makes: the direction rule needs $B$, and $B$ is
+scheme-dependent, so the direction's selection has a scheme-dependent piece at the order where $A$ and $B$
+compete.</p>
+<p><strong>The bars' bookkeeping.</strong> Each article in the category declares which of the four it uses. The origin and the
+fields articles use none — they are exact statements about the Lagrangian. The solutions article uses the tree
+approximation and declares it. The coefficient article is one-loop exact and leading-log approximate. The
+effective-theory article uses all four and is the only one that has to. That distribution is the category's
+answer to "how accurate is this", and it is more informative than a single number would be.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not re-derive the sibling cases' counts, which their own articles fix. It does not compute the
+two-loop correction. And it does not present the lattice as a trajectory: a reader who interpolates between the
+parent and the case is computing a family the corpus does not name.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The four counted scalar leaves have rows $11,10,10,9$ and constants $10,9,9,8$; the no-potential case has five rows and no scalar potential.</li>
+<li>The two single deletions are incomparable; the double deletion is their meet.</li>
+<li>$\mu_{\Xi}$ owns row $4$, so the case is a point and owes no error bar.</li>
+<li>The limit reading would keep terms of order $\mu_{\Xi}$; the case does not.</li>
+<li>The four corners compose deletions and change the counts as the lattice says.</li>
+<li>Each approximation has its own bar, stated in the table.</li>
+<li>The lattice is a partial order without a metric.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case is a point of a partial order, not a limit of its parent: the coefficient owns a row, the row is
+deleted, and no correction of order $\mu_{\Xi}$ survives. Around it sit four sibling leaves, four corners that
+compose further deletions, and a set of approximations each with its own error bar. The article's rule is the one
+the category repeats: the deletion is exact and the approximations are the computation's, and the two are never
+quoted as one number.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>leaf</td>
+<td>a case with no further row deleted</td>
+</tr>
+<tr>
+<td>corner</td>
+<td>a case obtained by composing two or more deletions</td>
+</tr>
+<tr>
+<td>meet</td>
+<td>the case obtained by deleting the union of two deletion sets</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="particular-cases-and-approximations-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime.html">The Particular Cases and Approximations Above $M_{\mathrm{VR}}$</a>. The parent's version of the rule.</li>
+<li><a href="the-particular-cases-and-approximations-of-the-case-with-no-force.html">The Particular Cases and Approximations of the Case With No Force</a>. The sibling lattice.</li>
+<li><a href="origin-of-the-model-the-massless-traceless-value.html">Origin of the Model: The Massless-Traceless Value</a>. The five leaves' physics.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

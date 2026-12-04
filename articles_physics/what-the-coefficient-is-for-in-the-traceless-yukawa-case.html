@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is for in the Traceless-Yukawa Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. The coefficient has a value. What is it for, and what does the case&#x27;s deletion do to the quantity it governs?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-the-traceless-yukawa-case"><strong>What the Coefficient Is for in the Traceless-Yukawa Case</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/what-the-coefficient-is-for-in-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The coefficient has a value. What is it for, and what does the case's deletion do to the quantity it governs?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the coefficient's value is the parent's, so the running, the nine e-folds and }\alpha_{4}(M_{X})=0.058,\ \alpha_{4}(M_{P})=0.0135\text{ are the parent's; the case changes none of them, and the mass ratio is not a running quantity.}\;}
+$$</p>
+<p><strong>The three objects, kept apart.</strong> The running coefficient is a number in a differential equation for a gauge coupling. The nine e-folds are the integral of that equation over the interval. The mass ratio is an eigenvalue ratio of a field-dependent matrix. The third is not obtained from the first two, and the case's contribution to the subject is precisely that separation.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$. The numbers are the parent's; this article says what they are statements about.</p>
+<p><strong>Position.</strong> The coefficient stage's second article in <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>, after the coefficient itself. A carry with a warning.</p>
+<h2 id="the-equation-and-its-solution">The Equation and Its Solution</h2>
+<p><strong>The differential equation.</strong></p>
+<p>$$
+\frac{d\ln g_{4}}{d\ln\mu}=-\frac{b_{0}}{16\pi^{2}}g_{4}^{2}+\dots,
+\qquad
+\frac{d\alpha_{4}}{d\ln\mu}=-\frac{b_{0}}{2\pi}\alpha_{4}^{2}+\dots,
+\qquad
+\alpha_{4}=\frac{g_{4}^{2}}{4\pi}.
+$$</p>
+<p><strong>The one-loop solution.</strong></p>
+<p>$$
+\alpha_{4}(\mu)=\frac{\alpha_{4}(\mu_{0})}{1+\dfrac{b_{0}}{2\pi}\alpha_{4}(\mu_{0})\ln\dfrac{\mu}{\mu_{0}}} .
+$$</p>
+<p>The coupling falls with increasing $\mu$ because $b_{0}&gt;0$. The formula is the parent's, and the case uses it with the same $b_{0}=34/3$.</p>
+<p><strong>What the solution does at the pole.</strong> The denominator vanishes at $\mu=\mu_{0}\exp\bigl(-2\pi/(b_{0}\alpha_{4}(\mu_{0}))\bigr)$, and the one-loop formula fails there. The parent places the pole at $17\ \mathrm{GeV}$, below $M_{\mathrm{VR}}$, where the theory has already changed description. So the pole is a statement about the formula's domain and not about a physical scale of the phase.</p>
+<h2 id="the-three-numbers">The Three Numbers</h2>
+<p><strong>$\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0135$.</strong> Two values of the running coupling, at the two ends of the interval. They are the parent's, and the case's deletion does not move them, because $b_{0}$ is the parent's and the initial condition is the parent's.</p>
+<p><strong>The nine e-folds.</strong> The integral of the beta function over the interval, $9$ in the parent's units: a factor $e^{9}$ in the scale for a fixed change in $1/\alpha$. The count is a property of $b_{0}$ and of the interval's length, and both are the parent's.</p>
+<p><strong>What would move them.</strong> A change in the content — a field added or removed, a representation changed. The case changes none. A change in the interval. The case changes none. A change in the initial condition. The case changes none.</p>
+<p><strong>What does not move them.</strong> The Yukawa block. Its couplings enter the gauge beta at two loops, so the case's one-structure Yukawa changes the running at the next order and not at this one.</p>
+<h2 id="the-mass-ratio-is-not-a-running-quantity">The Mass Ratio Is Not a Running Quantity</h2>
+<p><strong>The temptation.</strong> A reader who has just seen a coupling run may expect the mass matrix's eigenvalues to run with it, and the ratio $-3$ or $3$ to become $3(\mu)$.</p>
+<p><strong>Why it does not.</strong> The ratio is a ratio of eigenvalues of $y\Xi_{0}$ at a point of field space. It contains no scale: $y$ is a common factor and $\Xi_{0}$'s eigenvalues are fixed by the trace condition. A running coupling is a function of $\mu$; this ratio is a function of the direction in field space and of nothing else.</p>
+<p><strong>What does run.</strong> In a more complete treatment the field-dependent masses would be renormalized, and their ratios would run with the anomalous dimensions of the scalar and the fermion. The case does not compute that running: its statement is the ratio of the <em>classical</em> mass matrix, and it says so.</p>
+<p><strong>Why the separation matters.</strong> The case's one quantitative statement would be worthless if it were a running quantity at one loop: it would be a number at a scale, and the scale would have to be chosen. It is not. It is a ratio at a point of field space, and the point is the reference direction.</p>
+<h2 id="what-each-object-is-a-function-of">What Each Object Is a Function Of</h2>
+<p><strong>The cleanest way to keep the three apart is to list their arguments.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>argument</th>
+<th>contingent on</th>
+<th>changes with $\mu$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\alpha_{4}(\mu)$</td>
+<td>the scale</td>
+<td>the content and the initial condition</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>the nine e-folds</td>
+<td>the interval</td>
+<td>the content and the interval's length</td>
+<td>no, it is the integral</td>
+</tr>
+<tr>
+<td>$m_{\ell}/m_{q}$</td>
+<td>the direction in field space</td>
+<td>tracelessness</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A function of one variable against a function of none.</strong> The coupling is a function of the scale; the ratio is not a function of anything — it is a number attached to a point of field space, and the point is fixed by the definition of the case. That is why the ratio can be quoted without a scale and the coupling cannot.</p>
+<p><strong>Contingent on a property, not on a value.</strong> The ratio's independence is contingent on tracelessness, which is a property of the operator and not a value of a coefficient. If the operator were the parent's two-row block, the ratio would be $\kappa=(t-3v)/(t+v)$ — a function of the trace, and therefore a function of where in field space the measurement is made. So the case's number is a number <em>because</em> a projector, not because a coupling is small.</p>
+<h2 id="tracelessness-under-renormalization">Tracelessness Under Renormalization</h2>
+<p><strong>The question a careful reader asks.</strong> The ratio is computed from the classical mass matrix. Does renormalization preserve the tracelessness that makes it scale-free?</p>
+<p><strong>The answer at one loop, and its reason.</strong> Yes, and the reason is the same absence that runs through the category. The scalar's wave-function renormalization multiplies $\Xi$ as a whole; a mixing between $\Xi_{0}$ and $\mathbb 1$ would require a diagram in which the trace structure converts into the traceless one, and that diagram carries a $y'$ vertex. At $y'=0$ there is no such vertex, so the two do not mix, and the traceless part stays traceless to this order.</p>
+<p><strong>What would break it.</strong> A non-zero $y'$, which is the tie; or a gauge sector that coupled differently to the trace part, which it does not, because $[t_{a},\mathbb 1]=0$. So tracelessness is stable for two independent reasons, and the stability is not an assumption of the case but a consequence of two of its statements.</p>
+<p><strong>What the article still does not claim.</strong> That the ratio is renormalization-group invariant to all orders. It claims the one-loop statement, with the reason, and it says the all-orders question is the parent's scalar-sector computation and not this article's.</p>
+<h2 id="the-six-statements-the-running-makes">The Six Statements the Running Makes</h2>
+<p><strong>What a running coupling does say.</strong> That the theory is asymptotically free; that the coupling at one scale fixes it at every other; that the perturbative regime extends over a stated interval; that the interval's length is nine e-folds; that no confinement occurs in the phase; that the pole of the one-loop formula lies outside the phase's domain.</p>
+<p><strong>What it does not say.</strong> Nothing about a mass; nothing about a ratio of masses; nothing about a spectrum; nothing about a mixing angle; nothing about the fermion sector; nothing about the trace direction.</p>
+<p><strong>Why the list is worth printing.</strong> Because the case's central number is on the second list and not the first, and a reader who expects a running coupling to produce a mass ratio has mis-assigned the objects. The corpus's own statement — that this is the one case producing a number instead of a structure — is a statement about the second list, and the coefficient belongs to the first.</p>
+<h2 id="where-the-two-do-meet">Where the Two Do Meet</h2>
+<p><strong>One place, and it is the force.</strong> The running fixes $g_{4}(\mu)$, and $g_{4}$ is the coefficient of the Lorentz and Wong terms. So the <em>strength</em> of the force on a trajectory depends on the scale, through the running, while the <em>inertia</em> the trajectory carries depends on the direction in field space, through $\Xi_{0}$.</p>
+<p><strong>Why the meeting is not a contradiction.</strong> A force is $g_{4}$ times a curvature times a charge, and its overall size runs. The mass matrix is a different object in the same equation, and its eigenvalue ratio does not run. The force law therefore contains one running number and one scale-free ratio, and they multiply different things: the coupling multiplies the field strength, the ratio sits inside the inertia.</p>
+<p><strong>The check.</strong> Set $y=0$. The ratio disappears (there is no mass matrix), and the running is unchanged: $b_{0}$ does not contain $y$. Set $g_{4}=0$ instead: the force disappears, and the ratio is unchanged, because the mass matrix does not contain $g_{4}$. Each number survives the other's deletion, which is the cleanest demonstration that the case has two independent quantitative statements and that only one of them is a running.</p>
+<h2 id="the-nine-e-folds-read-carefully">The Nine E-Folds, Read Carefully</h2>
+<p><strong>An e-fold is a unit of the interval, not of the coupling.</strong> The name counts how many factors of $e$ separate the interval's ends, and the count is a property of the interval's length in units of the scale. The parent quotes nine, and the case quotes nine because it quotes the parent.</p>
+<p><strong>Why the number is robust and the reason it is.</strong> The count follows from $b_{0}$, which the deletion does not move, and from the two endpoints, which are the parent's inputs. A reader who suspects the Yukawa sector influences it should note the direction of influence: the Yukawa enters the gauge coefficient at two loops, so a change to it moves the ninth e-fold's last digits and not the count.</p>
+<p><strong>The comparison a reader will want.</strong> Between the two ends the coupling falls by the factor the parent's two values record, $0.058\to0.0135$, and the fall is the integral of the beta function. The two statements — the factor and the count — are the same information in two forms, and the article uses the count when it talks about the phase's length and the values when it talks about its strength.</p>
+<p><strong>What the count is not.</strong> It is not a duration, a temperature, or a redshift: the phase has no clock except the scale, and the e-fold count is the scale's logarithm. A reader who converts it into a time must supply the relation between scale and time, which the action does not supply — the same absence the thermodynamic article names when it says the temperature is an input.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p><strong>It does not recompute the running.</strong> The parent's solution is quoted and applied.</p>
+<p><strong>It does not fit $\alpha_{4}$.</strong> The two values are the parent's inputs and outputs, and the case does not adjust them.</p>
+<p><strong>It does not run the mass ratio.</strong> The article states that the ratio is scale-free and that a renormalized version would not be, and it stops there.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The beta function is $-\frac{b_{0}}{16\pi^{2}}g_{4}^{3}$ plus higher orders, with $b_{0}=34/3$.</li>
+<li>The one-loop solution is $\alpha_{4}(\mu)=\alpha_{4}(\mu_{0})/(1+\frac{b_{0}}{2\pi}\alpha_{4}(\mu_{0})\ln(\mu/\mu_{0}))$.</li>
+<li>$b_{0}&gt;0$, so the coupling falls with increasing $\mu$.</li>
+<li>The one-loop pole lies at $17\ \mathrm{GeV}$, below $M_{\mathrm{VR}}$, outside the formula's domain.</li>
+<li>$\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0135$ are the parent's and do not move.</li>
+<li>The nine e-folds follow from $b_{0}$ and the interval, both the parent's.</li>
+<li>The mass ratio contains no scale: $y$ cancels and $\Xi_{0}$'s eigenvalues are fixed by tracelessness.</li>
+<li>The case does not compute the renormalized mass running and says so.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The coefficient is for the running: it fixes the beta function, the one-loop solution, the two values $\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0135$, and the nine e-folds. All of those are the parent's, because $b_{0}$ counts content and the case changes no content. The mass ratio is a different object: it is scale-free, it is fixed by tracelessness and by the direction, and it is not obtained from the running. Keeping the two apart is the case's contribution at this stage.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\alpha_{4}$</td>
+<td>$g_{4}^{2}/4\pi$</td>
+</tr>
+<tr>
+<td>$b_{0}$</td>
+<td>$34/3$, the one-loop coefficient</td>
+</tr>
+<tr>
+<td>$M_{X}$, $M_{P}$</td>
+<td>the interval's ends</td>
+</tr>
+<tr>
+<td>nine e-folds</td>
+<td>the integral of the beta function over the interval</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-coefficient-of-the-traceless-yukawa-case.html">The One-Loop Coefficient of the Traceless-Yukawa Case</a>. Where the $34/3$ comes from.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

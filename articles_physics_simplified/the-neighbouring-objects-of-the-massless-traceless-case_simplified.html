@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case has seven neighbours in the corpus and three in the literature, and one distinction organises all of them: this case&#x27;s fifteen are flat by…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-the-massless-traceless-case-eleven-things-it-is-not-simplified"><strong>The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-neighbouring-objects-of-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case has seven neighbours in the corpus and three in the literature, and one distinction organises
+all of them: this case's fifteen are flat <em>by tuning</em> and are lifted at one loop, while a symmetry-protected flat
+direction is flat at every order.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-corpuss-neighbours-each-separated-by-one-thing">1. The corpus's neighbours, each separated by one thing</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>neighbour</th>
+<th>separated by</th>
+<th>why it is not this case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>row $4$</td>
+<td>the fifteen have mass $\mu_{\Xi}$</td>
+</tr>
+<tr>
+<td>degenerate-scalar</td>
+<td>row $5$ instead of row $4$</td>
+<td>sixteen at one mass, no spectator</td>
+</tr>
+<tr>
+<td>massless-scalar</td>
+<td>row $5$ as well</td>
+<td>sixteen massless, no trace mass</td>
+</tr>
+<tr>
+<td>no-potential</td>
+<td>rows $4$–$9$</td>
+<td>no interaction to generate a scale with</td>
+</tr>
+<tr>
+<td>broken phase</td>
+<td>the scale $M_{\mathrm{VR}}$</td>
+<td>massive connections, leptoquarks, an input condensate</td>
+</tr>
+<tr>
+<td>constraint model</td>
+<td>the trace field</td>
+<td>no trace mode at all</td>
+</tr>
+<tr>
+<td>free massless scalar</td>
+<td>the quartic</td>
+<td>no anomaly, no generation, no direction</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-the-literatures-neighbours">2. The literature's neighbours</h3>
+<ul>
+<li><strong>Coleman–Weinberg</strong>: shares the mechanism exactly (classically massless scalar, flat tree potential,
+  exponentially small generated minimum); differs in group, content and the absence of a direction problem.</li>
+<li><strong>Standard Model Higgs</strong>: supplies the doublet number $3\lambda^{2}/16\pi^{2}$ that $0.0570\lambda_{1}^{2}$ is
+  three times; differs by having a tree mass and a tree vacuum — its scale is put in.</li>
+<li><strong>Chiral condensate</strong>: shares the structure, differs in coupling strength. This case's $b_{0}=\tfrac{34}{3}$
+  keeps the coupling weak; the condensate is a strong-coupling object.</li>
+</ul>
+<h3 id="3-flat-by-tuning-versus-flat-by-symmetry">3. Flat by tuning versus flat by symmetry</h3>
+<ul>
+<li><strong>By symmetry</strong>: zero curvature at every order; a mass needs a symmetry-breaking sector. The loop does nothing.</li>
+<li><strong>By tuning</strong>: lifted by the field's own quartics at one loop. The lifting is $A(\hat U)$ and $B(\hat U)$ — the
+  case's whole computation.</li>
+</ul>
+<h3 id="4-why-it-matters">4. Why it matters</h3>
+<p>Reading "fifteen massless scalars" as "a symmetry" predicts massless Goldstones in the low-energy theory. Wrong:
+the loop gives all fifteen a mass of order $A\phi_{*}^{2}$. The would-be Goldstones of the broken phase are a
+different set — six, eaten by six connections.</p>
+<h3 id="5-not-neighbours">5. Not neighbours</h3>
+<p>QCD above its transition (no scalar matrix, no flat direction); the electroweak transition (a different sector
+and scale); a general theory with a <em>small</em> mass ("small" is not "zero", and the difference is the case).</p>
+<h3 id="5-the-literatures-objects-in-one-line-each">5. The literature's objects, in one line each</h3>
+<ul>
+<li><strong>Coleman–Weinberg</strong>: same mechanism, one extra job — choose a direction as well as a scale.</li>
+<li><strong>O'Raifeartaigh</strong>: flat by symmetry and lifted non-perturbatively; the case is the opposite.</li>
+<li><strong>Pseudo-Goldstone</strong>: mass $\propto$ the symmetry-breaking parameter; here $\propto\lambda^{2}$.</li>
+<li><strong>MSSM flat directions</strong>: flat by supersymmetry, lifted by soft terms; here flat by tuning, lifted by the log.</li>
+<li><strong>Conformal window</strong>: a gauge-sector property; the case's gauge sector is the parent's.</li>
+</ul>
+<h3 id="6-three-kinds-of-flat">6. Three kinds of flat</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>kind</th>
+<th>source</th>
+<th>lifted by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tuning</td>
+<td>a coefficient set to zero</td>
+<td>anything</td>
+</tr>
+<tr>
+<td>symmetry</td>
+<td>invariance</td>
+<td>explicit breaking only</td>
+</tr>
+<tr>
+<td>accident</td>
+<td>a degeneracy</td>
+<td>a generic perturbation</td>
+</tr>
+</tbody>
+</table></div>
+<p>The case's radial flatness at the origin is by tuning, its orbit flatness by symmetry, and the edge's coincidence
+is the only place the two meet.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Each corpus neighbour is separated by one row, one scale or one field.</li>
+<li>CW shares the mechanism, not the content.</li>
+<li>$\tfrac{34}{3}&gt;0$: the coupling never grows.</li>
+<li>Tuned flatness is lifted at one loop; symmetric flatness is not.</li>
+<li>Six eaten directions below $M_{\mathrm{VR}}$ are not the fifteen of this phase.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Eleven objects that share something and differ in one stated respect, all sorted by one question: is the
+flatness tuned or protected?</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

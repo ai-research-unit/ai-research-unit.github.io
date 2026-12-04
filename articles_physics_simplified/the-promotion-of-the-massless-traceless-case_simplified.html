@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Massless-Traceless Case: Fifteen Massless Scalars and the Fock Space (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The promotion map is the parent&#x27;s: the same ghosts, commutators, mode expansion and statistics. What masslessness changes is the one-particle space…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-massless-traceless-case-fifteen-massless-scalars-and-the-fock-space-simplified"><strong>The Promotion of the Massless-Traceless Case: Fifteen Massless Scalars and the Fock Space (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-of-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The promotion map is the parent's: the same ghosts, commutators, mode expansion and statistics. What
+masslessness changes is the one-particle space and the zero mode. Fifteen oscillators have
+$\omega_{\mathbf k}=\lvert\mathbf k\rvert$ and fill one adjoint multiplet at every momentum; the trace sits in a
+separate tower at $\sqrt{\mathbf k^{2}+4\mu_{s}}$; and the fifteen's zero mode has $\omega_{0}=0$, so the vacuum
+is a manifold rather than a point.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-nothing-in-the-procedure-depends-on-a-mass">1. Nothing in the procedure depends on a mass</h3>
+<p>The Faddeev–Popov determinant depends on the connection, so the ghosts are the parent's. The commutators are the
+canonical ones. The statistics are the parent's. A mass enters only through $\omega_{\mathbf k}$.</p>
+<h3 id="2-the-mode-expansion">2. The mode expansion</h3>
+<p>$$
+\Xi(x)=\int\frac{d^{3}k}{(2\pi)^{3}}\frac{1}{\sqrt{2\omega_{\mathbf k}}}
+\bigl(a_{\mathbf k}e^{-ikx}+a^{\dagger}_{\mathbf k}e^{ikx}\bigr),
+\qquad
+m^{2}=0\ (\times15),\quad m^{2}=4\mu_{s}\ (\times1).
+$$</p>
+<h3 id="3-the-fifteen-fold-degeneracy">3. The fifteen-fold degeneracy</h3>
+<p>At every momentum the one-particle states form the adjoint at one energy. That is the free spectrum in the
+language of states, and it is not a broken-phase degeneracy: nothing broke, so there are no Goldstones.</p>
+<h3 id="4-the-traces-gap">4. The trace's gap</h3>
+<p>$\omega_{\mathbf k}=\sqrt{\mathbf k^{2}+4\mu_{s}}$, so the tower is separated from the fifteen by $2\sqrt{\mu_{s}}$
+at zero momentum and joins it only in the ultraviolet.</p>
+<h3 id="5-the-zero-mode">5. The zero mode</h3>
+<p>At $\mathbf k=0$ the fifteen's $\omega_{0}=0$: $a^{\dagger}_{\mathbf 0}$ costs no energy, and the "one-particle"
+state at zero momentum is another vacuum. A Fock space is built about a chosen vacuum, so when a direction costs
+no energy the choice of vacuum is a choice of where in that direction one sits.</p>
+<h3 id="6-the-obligation">6. The obligation</h3>
+<p>Something must choose. In the parent the quadratic chose, by giving a curvature. Here the one-loop potential
+chooses, by lifting the flat direction through $A\ln(\varphi^{2}/\mu^{2})$ and producing both a scale and a
+curvature. The promotion article states the obligation; the effective theory discharges it.</p>
+<h3 id="6-the-oscillator-count">6. The oscillator count</h3>
+<p>$$
+15\ \text{(scalars)}+1\ \text{(trace)}+30\ \text{(connections)}+16\ \text{(fermion states)}=62 .
+$$</p>
+<p>No entry moves when $\mu_{\Xi}=0$: a row is a term, not a field.</p>
+<h3 id="7-the-zero-mode-is-the-whole-problem">7. The zero mode is the whole problem</h3>
+<p>At $\mathbf k=0$ the fifteen's frequency vanishes, so the constant mode is a collective coordinate, not an
+oscillator. The Fock vacuum is unique once $(\phi,\hat U)$ is fixed; choosing $(\phi,\hat U)$ is the case's
+problem, and it lives entirely in that one mode.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Ghosts, commutators, statistics: the parent's.</li>
+<li>Fifteen at $\omega=\lvert\mathbf k\rvert$, one at $\sqrt{\mathbf k^{2}+4\mu_{s}}$.</li>
+<li>Gap $2\sqrt{\mu_{s}}$ at zero momentum.</li>
+<li>Zero mode $\omega_{0}=0$ and a degenerate vacuum direction.</li>
+<li>Nothing in the promotion picks a point on the flat manifold.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The same promotion, applied to fifteen massless modes: one degenerate adjoint multiplet, one massive trace, and
+a zero mode that makes the vacuum a manifold the loop must choose from.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of the Traceless-Yukawa Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The regulator and the subtraction are the parent&#x27;s — dimensional regularization, minimal subtraction, the same gauge and scalar counterterms —…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-the-traceless-yukawa-case-simplified"><strong>The Regulator and the Subtraction of the Traceless-Yukawa Case (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-regulator-and-the-subtraction-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The regulator and the subtraction are the parent's — dimensional regularization, minimal subtraction, the same gauge and scalar counterterms — because the content is the parent's. The one entry that disappears is the Yukawa counterterm for the trace structure, and it disappears structurally: the fermion loop's mass matrix is $y\Xi_{0}$, which has no trace component.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-needs-a-counterterm">1. What needs a counterterm</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>divergent</th>
+<th>counterterm</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge</td>
+<td>four contributions</td>
+<td>the parent's</td>
+</tr>
+<tr>
+<td>scalar masses and quartics</td>
+<td>yes</td>
+<td>the parent's</td>
+</tr>
+<tr>
+<td>Yukawa, traceless structure</td>
+<td>yes</td>
+<td>one</td>
+</tr>
+<tr>
+<td>Yukawa, trace structure</td>
+<td>enters no fermion loop</td>
+<td><strong>none</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>A counterterm is needed where a divergence appears, and a divergence appears where a field enters a loop. The trace direction enters scalar and gauge loops; it enters no fermion loop.</p>
+<h3 id="2-why-no-trace-yukawa-counterterm">2. Why no trace-Yukawa counterterm</h3>
+<p>The fermion loop's insertion is $y\Xi_{0}$ and $\Xi_{0}$ is traceless. A counterterm $y'(\operatorname{tr}\Xi)\bar\xi\xi$ would have no divergence to cancel and no observable to fix it, so the case does not introduce one.</p>
+<h3 id="3-the-number-count">3. The number count</h3>
+<p>The parent's Yukawa block has three numbers — $\lvert y\rvert$, $\lvert y'\rvert$ and $\arg(y'/y)$. The case has one, $\lvert y\rvert$, because the axial rotation removes its phase and there is no second coefficient to form a relative phase with.</p>
+<p>With the relative phase goes the matter sector's only $CP$-violating parameter.</p>
+<h3 id="4-what-the-article-does-not-claim">4. What the article does not claim</h3>
+<p>The theory is not finite: the scalar and gauge sectors have divergences, and they are subtracted. The case removes one counterterm; it adds none.</p>
+<h3 id="the-roster-counted">The roster, counted</h3>
+<p>Eleven operators against the parent's twelve, and the missing row is the trace Yukawa. The trace structure is not generated at one loop either: every diagram's flavour trace of a single $\Xi_{0}$ vanishes, so $\beta_{y'}\propto y'$ and $y'=0$ is a fixed line. Tracelessness is protected, not fine-tuned.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>the parent</th>
+<th>the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scheme</td>
+<td>dimensional regularization</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>gauge counterterms</td>
+<td>the parent's</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>scalar counterterms</td>
+<td>the parent's</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>Yukawa structures</td>
+<td>$2$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>Yukawa phase numbers</td>
+<td>$3$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>trace-Yukawa counterterm</td>
+<td>present</td>
+<td>absent, structurally</td>
+</tr>
+</tbody>
+</table></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

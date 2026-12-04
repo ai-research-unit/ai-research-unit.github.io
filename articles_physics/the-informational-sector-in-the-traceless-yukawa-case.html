@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Traceless-Yukawa Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. The informational sector grades the algebra, routes the state through the Gelfand transform, and writes three densities. Which of them sees…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-traceless-yukawa-case"><strong>The Informational Sector in the Traceless-Yukawa Case</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-informational-sector-in-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The informational sector grades the algebra, routes the state through the Gelfand transform, and writes three densities. Which of them sees the Yukawa deletion?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{none: the grading and the entanglement construction are the parent's, and the one difference is that the fermion bilinear couples to fifteen scalar directions, so the trace direction is not part of the fermionic algebra the sector grades.}\;}
+$$</p>
+<p><strong>What the sector is built from.</strong> The grading is a decomposition of the algebra's generators into two classes; the Gelfand route turns a commutative subalgebra into functions on a space; the three densities are the composition, the entanglement and the entropy densities. The first two are properties of the algebra and the real form; the third is a functional of the state. None of them is a Yukawa coefficient.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$. The sector is the parent's.</p>
+<p><strong>Position.</strong> The informational stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>. A connector with one structural remark about the trace direction's place in the fermionic algebra.</p>
+<h2 id="the-grading">The Grading</h2>
+<p><strong>What it is.</strong> A decomposition of the fifteen generators into the two classes the sector uses, with the real form fixing which combinations are physical. The grading is a property of $\mathfrak{su}(4)$ and of the model's declaration of its real slice.</p>
+<p><strong>Why the deletion cannot move it.</strong> The grading is defined on the generators, and the case changes no generator. The Yukawa block is a set of coefficients multiplying singlet contractions; it is not an element of the algebra and it does not enter the grading's definition.</p>
+<p><strong>What could have moved it.</strong> If the deletion had removed a generator — if the trace-Yukawa row had been the only place a particular generator appeared — the grading would have changed. No row has that property: the generators appear in the curvature, in the covariant derivatives and in the gauge vertices, all of which the case keeps.</p>
+<h2 id="the-gelfand-route">The Gelfand Route</h2>
+<p><strong>What it is.</strong> The commutative subalgebra generated by the scalar's invariants is turned into functions on its spectrum, and the state is read as a measure on that space. The route is the parent's.</p>
+<p><strong>What the case's spectrum is.</strong> The same: the invariants of $\Xi$ are $\operatorname{tr}\Xi$, $\operatorname{tr}\Xi^{2}$, $\operatorname{tr}\Xi^{3}$ and $\operatorname{tr}\Xi^{4}$, and the case does not change them. So the Gelfand space is the parent's and the measure's support is the parent's.</p>
+<p><strong>Where the trace direction sits.</strong> It is the coordinate conjugate to $\operatorname{tr}\Xi$, and the Gelfand route sees it as one of the four invariant coordinates. The case does not remove it from the spectrum: it removes it from the fermionic coupling.</p>
+<h2 id="the-three-densities">The Three Densities</h2>
+<p><strong>Composition.</strong> The density that records how the state is composed from the algebra's sectors. It is built from the state and the grading, neither of which the case changes.</p>
+<p><strong>Entanglement.</strong> The density that records the entanglement between the sector's parts. It is built from the state's decomposition, and the case's state is the parent's with one coupling removed. The change is quantitative: one channel of entanglement — the one between the fermions and the trace direction — is absent.</p>
+<p><strong>Entropy.</strong> The functional of the state. Its form is the parent's; its value differs because the state differs.</p>
+<p><strong>What the sector's three densities have in common.</strong> They are functionals of the state. The case's state is the parent's on the traceless directions and different on the trace direction's coupling to fermions, so the densities are the parent's functionals evaluated at the case's state.</p>
+<h2 id="the-trace-direction-and-the-fermionic-algebra">The Trace Direction and the Fermionic Algebra</h2>
+<p><strong>The statement.</strong> The fermion bilinear couples to $\Xi_{0}$, so the fermionic algebra the sector grades is the algebra of the fifteen directions. The trace direction is not in it.</p>
+<p><strong>What that means for the grading's completeness.</strong> A reader might expect the sector to grade sixteen directions because the scalar has sixteen components. It grades the directions the fermions see, which is fifteen, and it grades the trace direction separately as a scalar. The distinction is the case's one structural remark in this stage.</p>
+<p><strong>What it does not mean.</strong> It does not mean the trace direction is unobservable. It is observable through the scalar's and the gauge's sectors, and it carries entropy. It is simply not part of the fermionic algebra.</p>
+<h2 id="the-entanglement-channel-counted">The Entanglement Channel, Counted</h2>
+<p><strong>A channel is a direction the fermions couple to, and the case has fifteen.</strong> Writing the interaction as $\sum_{a}\bar\xi\,T^{a}\xi\,\Xi_{a}$ with $T^{a}$ the generators, each $a$ is a channel between the fermionic sector and one scalar direction. The case's sum runs over fifteen $a$'s; the parent's runs over fifteen plus the identity.</p>
+<p><strong>What the sixteenth channel would be.</strong> The identity direction's coupling, $\bar\xi\xi\,\operatorname{tr}\Xi$. In the case it is absent, so the sixteenth channel has zero capacity — not a small capacity, zero. A reader who computes an entanglement entropy by summing sixteen channels and weighting each by a coupling will find the sixteenth term's weight is zero and the sum is the fifteen-term sum.</p>
+<p><strong>Why the count is a count and not a coupling.</strong> The number of channels is set by the number of directions with nonzero coupling, and a zero coupling removes a channel in the same sense that a zero matrix element removes a transition. The entropy's dependence on the channels is therefore different in kind from its dependence on the couplings' magnitudes: one changes the number of terms, the other their weights.</p>
+<p><strong>The consequence for the entropy's growth.</strong> With fifteen channels the entropy's growth with the state's spread is bounded by fifteen directions' worth of correlations; with sixteen it is bounded by sixteen. The difference is small in magnitude and structural in origin, and the article states it as structural.</p>
+<h2 id="the-three-densities-compared">The Three Densities, Compared</h2>
+<p><strong>The case's densities against its parent's and its sibling's.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>density</th>
+<th>parent</th>
+<th>case</th>
+<th>force-free sibling</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>composition</td>
+<td>from the state and the grading</td>
+<td>the same, with fifteen channels</td>
+<td>the same, with the gauge sector decoupled</td>
+</tr>
+<tr>
+<td>entanglement</td>
+<td>sixteen channels</td>
+<td>fifteen channels</td>
+<td>the same channels, no gauge entanglement</td>
+</tr>
+<tr>
+<td>entropy</td>
+<td>the state's functional</td>
+<td>the same functional, the case's state</td>
+<td>the same functional, the sibling's state</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A footnote to the table's second column.</strong> The case's reduction is one channel and not two. The trace direction's gauge blindness is common to both theories — the identity commutes with the generators in the parent too — so the case removes only the fermionic channel; what it inherits is a direction that was never gauge-entangled. That is why the trace direction cannot be read as "a sixteenth scalar": in neither theory is it one.</p>
+<p><strong>What the table shows.</strong> Three cases of one architecture, and the differences sit in different columns. The force-free sibling changes the <em>gauge</em> sector's participation; the case changes the <em>matter</em> sector's channel count. Neither changes the grading, the Gelfand space or the functionals' form.</p>
+<p><strong>Why the comparison is worth making.</strong> Because the two cases are adjacent in the case tree and a reader may expect their informational sectors to differ in the same way. They do not: the sibling's change is a decoupling, the case's is a channel count, and a table is the shortest way to say so.</p>
+<h2 id="what-the-trace-directions-entropy-is-made-of">What the Trace Direction's Entropy Is Made Of</h2>
+<p><strong>Three contributions, and none of them fermionic.</strong> The trace direction's entropy has a scalar part — its own fluctuations' contribution to the state's entropy — a potential part, through the couplings $\lambda_{3}$ and $\lambda_{4}$ that tie it to the traceless invariants, and a gauge part, through the commutator coupling that is present for the whole matrix. It has no fermionic part, because the coupling is zero.</p>
+<p><strong>Why the potential part is not zero.</strong> The trace direction is not decoupled from the traceless directions: the quartic cross terms correlate it with them, so its entropy is correlated with theirs. That is the same statement the chain article makes about the potential's $t$-dependence, read as a correlation rather than as a source.</p>
+<p><strong>Why the gauge part is zero too.</strong> $[t_{a},t\mathbb 1]=0$, so the connection does not rotate the trace component at all: the trace direction carries no gauge entanglement either, and it carries no gauge charge. That is the same commutation that makes the scalar's $t$-dependence invisible to the gauge sector and the vorticity's denominators blind to $t$.</p>
+<p><strong>The honest summary, and it is sharper than the naive one.</strong> The trace direction's only correlations are with the traceless scalars, through the quartic cross terms $\lambda_{3}$ and $\lambda_{4}$ and the linear term $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}$. It is blind to the fermions and to the connection, and it is not blind to the potential. So its informational content is not "a traceless direction's minus one channel": it is a single channel, the potential's, and a reader who expects it to behave like a sixteenth scalar direction will overcount its correlations twice.</p>
+<h2 id="the-gelfand-space-written">The Gelfand Space, Written</h2>
+<p><strong>The space is the spectrum of the four invariants, and the case writes it with the trace as one coordinate.</strong> A point of the space is $(x_{1},x_{2},x_{3},x_{4})=(\operatorname{tr}\Xi,\operatorname{tr}\Xi^{2},\operatorname{tr}\Xi^{3},\operatorname{tr}\Xi^{4})$, and the state is a measure $\mathrm d\nu$ on it.</p>
+<p><strong>Why the coordinates are the invariants and not the entries.</strong> Because the invariants are the algebra's central functions: two matrices with the same invariants are in the same conjugacy class, so the space of classes is the space of invariant quadruples. The route is the parent's and the case does not change the algebra, so it does not change the space.</p>
+<p><strong>Where the trace coordinate sits in it.</strong> It is $x_{1}$, and it is the one coordinate a shift $\Xi\to\Xi+c\mathbb 1$ moves without touching the others: $x_{1}\to x_{1}+4c$, while $x_{2},x_{3},x_{4}$ all move too — so the shift is not a translation of a single coordinate, it is a curve through the quadruple. A reader who expects the trace to be a free direction of the space should see that it is not: the four invariants are tied by the characteristic polynomial's relations.</p>
+<p><strong>What the case's channel count does to the measure.</strong> Nothing directly. The measure is the state's, and the fermionic sector's coupling enters the state through the Hamiltonian. The channel count enters when the state's correlations are decomposed by channel, which is where the fifteen-versus-sixteen statement lives.</p>
+<p><strong>The honest limit.</strong> The article does not construct the measure; it names the space and locates the trace in it. The construction is the parent's.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p><strong>It does not re-derive the grading.</strong> The decomposition is the parent's.</p>
+<p><strong>It does not compute an entropy.</strong> The three densities are named and their dependence is stated.</p>
+<p><strong>It does not claim a new sector.</strong> The case has the parent's sector with one channel removed.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The grading is defined on the generators, and the case changes no generator.</li>
+<li>No row is the only appearance of a generator, so no generator is removed.</li>
+<li>The Gelfand space is the spectrum of the four invariants, unchanged.</li>
+<li>The composition density is built from the state and the grading, both unchanged in form.</li>
+<li>The entanglement density loses one channel: fermions to the trace direction.</li>
+<li>The entropy's functional form is the parent's; its value differs with the state.</li>
+<li>The fermionic algebra the sector grades is fifteen-dimensional, because the coupling is to $\Xi_{0}$.</li>
+<li>The trace direction is still observable through the scalar and gauge sectors.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The informational sector is the parent's: the same grading on the same generators, the same Gelfand space of four invariants, the same three densities as functionals of the state. The one difference is structural: the fermion bilinear couples to fifteen scalar directions, so the fermionic algebra the sector grades does not include the trace direction. The trace direction keeps its entropy and its observability through the scalar and gauge sectors, and loses only its entanglement channel with the fermions.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>grading</td>
+<td>the decomposition of the fifteen generators into two classes</td>
+</tr>
+<tr>
+<td>Gelfand route</td>
+<td>the map from the invariant subalgebra to functions on its spectrum</td>
+</tr>
+<tr>
+<td>composition, entanglement, entropy</td>
+<td>the sector's three densities</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>the projector that removes the trace from the fermionic algebra</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-chain-of-the-traceless-yukawa-case.html">The Chain of the Traceless-Yukawa Case</a>. Why the fermion sector is trace-blind.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

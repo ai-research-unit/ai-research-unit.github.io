@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Chain of the Traceless-Yukawa Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The fermion integral produces, which depends on alone and therefore on fifteen components and not on the trace. The whole fermion sector — and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-chain-of-the-traceless-yukawa-case-simplified"><strong>The Chain of the Traceless-Yukawa Case (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-chain-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The fermion integral produces $\det(iD\!\!\!/\,+y\Xi_{0})$, which depends on $\Xi_{0}$ alone and therefore on fifteen components and not on the trace. The whole fermion sector — and the whole gauge sector, since $[t_{a},\mathbb 1]=0$ — is trace-blind. The scalar potential is not, so the case has a split of <em>carriers</em>, not a factorisation of the integral.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-determinant">1. The determinant</h3>
+<p>$$
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{i}{\hbar}\int\bar\xi\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi\Bigr)
+=\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
+$$</p>
+<p>The parent's argument is $iD\!\!\!/\,+y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$. The case's differs by the trace term alone.</p>
+<h3 id="2-trace-blindness">2. Trace blindness</h3>
+<p>$$
+\Xi\mapsto\Xi+c\mathbb 1
+\quad\Rightarrow\quad
+\Xi_{0}\mapsto\Xi_{0},
+$$</p>
+<p>for every $c$, so the determinant is unchanged. This is an invariance of the fermion sector, not a symmetry of the theory: the kinetic term and the potential do depend on $t$.</p>
+<h3 id="3-what-it-does-depend-on">3. What it does depend on</h3>
+<p>$\operatorname{tr}\Xi_{0}^{2}$, $\operatorname{tr}\Xi_{0}^{3}$, $\operatorname{tr}\Xi_{0}^{4}$. On $\Xi=t\mathbb 1+vD$:</p>
+<p>$$
+\operatorname{tr}M^{2}=12y^{2}v^{2},
+\qquad
+\operatorname{tr}M^{4}=84y^{4}v^{4},
+\qquad
+\det M=-3y^{4}v^{4},
+$$</p>
+<p>and the determinant is one factor at $9y^{2}v^{2}$ and three at $y^{2}v^{2}$.</p>
+<p>$\operatorname{tr}M=0$ says nothing about the product: the trace is a sum, the determinant is a product.</p>
+<h3 id="4-what-does-depend-on-the-trace">4. What does depend on the trace</h3>
+<p>$$
+V=\mu_{\Xi}\operatorname{tr}\Xi_{0}^{2}+4\mu_{\Xi}t^{2}+16\mu_{s}t^{2}
++\lambda_{1}\bigl(\operatorname{tr}\Xi_{0}^{4}+4t\operatorname{tr}\Xi_{0}^{3}+6t^{2}\operatorname{tr}\Xi_{0}^{2}+4t^{4}\bigr)+\dots
+$$</p>
+<p>The linearly-tilted term $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}$ is the one to notice: the trace direction is not a spectator, and the tilt vanishes only where $\operatorname{tr}\Xi_{0}^{3}=0$.</p>
+<h3 id="5-the-split-exactly">5. The split, exactly</h3>
+<p>$\mathcal D\Xi=\mathcal Dt\,\mathcal D\Xi_{0}$ up to a constant, so</p>
+<p>$$
+Z=\int\mathcal D\Xi_{0}\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,e^{\frac{i}{\hbar}S_{\text{rest}}(\Xi_{0})}
+\int\mathcal Dt\;e^{-\frac{i}{\hbar}\int V(t,\Xi_{0})}.
+$$</p>
+<p>The $t$-integral is a weight and a function of $\Xi_{0}$. It is free of fermions; it is not free of $\Xi_{0}$. That is why the menu calls the split one of carriers.</p>
+<h3 id="the-determinants-route">The determinant's route</h3>
+<p>The same conclusion by the determinant: $\operatorname{tr}\ln(i\not{D}+y\Xi_{0})$ is a function of the quartet's eigenvalues, so the effective action's $t$-dependence stops at the tree potential. The Gaussian route and the determinant route agree, which is the check.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>depends on $t$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fermion determinant</td>
+<td>no</td>
+</tr>
+<tr>
+<td>gauge vertices</td>
+<td>no</td>
+</tr>
+<tr>
+<td>scalar kinetic term</td>
+<td>no</td>
+</tr>
+<tr>
+<td>scalar potential</td>
+<td>yes, through $t^{2}$, $t^{4}$ and a linear term</td>
+</tr>
+<tr>
+<td>measure</td>
+<td>splits exactly</td>
+</tr>
+</tbody>
+</table></div>
+<p>No diagram needs a trace-direction propagator attached to a fermion line.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

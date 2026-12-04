@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of the Traceless-Yukawa Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. Which objects sit next to this case, and why is each of them not a row of its display?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-the-traceless-yukawa-case"><strong>The Neighbouring Objects of the Traceless-Yukawa Case</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-neighbouring-objects-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Which objects sit next to this case, and why is each of them not a row of its display?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{four neighbours — the trace-Yukawa case, the tie, the bare fermion mass and the below-}\mathrm{VR}\text{ Yukawa sector — one deformation class, and one branch not taken, }y\bar\xi\Xi\xi .\;}
+$$</p>
+<p><strong>What a neighbour is.</strong> An object that shares the case's fields or its operator type, differs by one structural choice, and is not a row of the case. Naming the neighbours is how the article shows the case's boundaries: a reader who wants to know what the case is can be told what it is next to.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$ for the first three, below it for the fourth. Nothing here is a new computation.</p>
+<p><strong>Position.</strong> The final stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>, before the summary. A carry.</p>
+<h2 id="the-trace-yukawa-case">The Trace-Yukawa Case</h2>
+<p><strong>What it is.</strong> The leaf with $y=0$ and $y'\neq0$: one row, the fermion pair contracted with the scalar's trace.</p>
+<p><strong>Why it is a neighbour and not a row.</strong> It is the other leaf of the same branch, obtained by deleting the complementary coefficient. It is not a row of this display because the display's row $10$ carries $y$ and its Yukawa matrix is traceless; the trace leaf's matrix is $y'(\operatorname{tr}\Xi)\mathbb 1$.</p>
+<p><strong>What the pair of leaves says together.</strong> A $4\times4$ Hermitian matrix can be coupled to a fermion pair in exactly two singlet ways at dimension four: through the matrix, or through its trace. The branch's two leaves are those two ways, and the case takes the first without the trace.</p>
+<h2 id="the-tie">The Tie</h2>
+<p><strong>What it is.</strong> The parent's two rows at $y'=\tfrac14y$ (census normalization), where they combine into $y\bar\xi\Xi\xi$.</p>
+<p><strong>Why it is a neighbour and not a row.</strong> It is not a deletion: it keeps eleven rows. It is the value of the parent's parameters at which the two structures coincide, and its mass ratio $\kappa=(\tau-3)/(\tau+1)$ is the case's only competitor.</p>
+<p><strong>The relation, kept exact.</strong> At the tie the mass matrix is $y\Xi$; at the case it is $y\Xi_{0}$; the difference is $\tfrac{y}{4}(\operatorname{tr}\Xi)\mathbb 1$. So the tie is a point of the parent's family and the case is the family's projection, and the ratio comparison is the comparison of those two objects.</p>
+<h2 id="the-bare-fermion-mass">The Bare Fermion Mass</h2>
+<p><strong>What it is.</strong> A term $m\,\bar\xi\xi$ with a constant $m$, of the same operator type as row $11$ but with no scalar.</p>
+<p><strong>Why it is a neighbour and not a row.</strong> It is excluded by the same census condition that excludes it in the parent: the list's boundary. The reason is structural and not numerical — a bare mass would be a coefficient with no field to carry its gauge transformation, and the census's conditions reject it at dimension four.</p>
+<p><strong>Why it matters here.</strong> A reader who finds the case's mass matrix traceless may ask whether a bare mass could restore the trace. It could — a constant $m$ adds $m\delta_{ij}$ and makes the matrix's trace $4m$ — but the term is not in the theory, so the trace stays zero.</p>
+<h2 id="the-below-math20-yukawa-sector">The Below-$\mathrm{VR}$ Yukawa Sector</h2>
+<p><strong>What it is.</strong> The Yukawa sector after the vacuum is taken, where the doubling writes the five extra numbers and the mass formulas become the Standard Model's.</p>
+<p><strong>Why it is a neighbour and not a row.</strong> It is below the rung, in a different phase, with a different field content and a different parameter count. The case's mass matrix is a phase's operator, not the low-energy spectrum.</p>
+<p><strong>What it does to the case's number.</strong> It makes the number conditional: $3$ is the phase's ratio on the reference direction, and the observed spectrum is produced below $\mathrm{VR}$ by a construction the case does not touch. A reader who compares $3$ with a measured ratio is comparing a phase operator with a low-energy quantity, and the corpus's below-VR articles are where the comparison belongs.</p>
+<h2 id="the-deformation-class">The Deformation Class</h2>
+<p><strong>The deformation.</strong> Add a trace-Yukawa term with a small coefficient $\varepsilon=y'/y$:</p>
+<p>$$
+\mathcal L_{Y}=y\,\bar\xi\,\Xi_{0}\,\xi+\varepsilon y\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi ,
+$$</p>
+<p>so the mass matrix is $y\bigl(\Xi_{0}+\varepsilon(\operatorname{tr}\Xi)\mathbb 1\bigr)$. On $D$ its ratio is</p>
+<p>$$
+\kappa(\tau,\varepsilon)=\frac{4\varepsilon\tau-3}{4\varepsilon\tau+1},
+$$</p>
+<p>which is $-3$ at $\varepsilon=0$ for every $\tau$ and moves with $\tau$ for every $\varepsilon\neq0$.</p>
+<p><strong>What the deformation says.</strong> The case is a singular point of the deformation family in one sense and not in another: the ratio is continuous in $\varepsilon$ at fixed $\tau$, but the <em>$\tau$-dependence</em> switches on discontinuously, because at $\varepsilon=0$ the dependence cancels identically. A reader who thinks of the case as "the tie with a small correction" should see that the correction's effect is not small: it restores a whole functional dependence.</p>
+<p><strong>The deformation that would restore the trace contraction.</strong> It is exactly this one, with $\varepsilon$ finite; there is no other, because the trace contraction is the only dimension-four singlet the fermion pair can make with the scalar besides the matrix one.</p>
+<h2 id="the-branch-not-taken">The Branch Not Taken</h2>
+<p><strong>The one-matrix model.</strong> $\mathcal L_{Y}=y\,\bar\xi\,\Xi\,\xi$ with no projector.</p>
+<p><strong>Why it is not taken.</strong> It is the parent's block at $y'=0$, and it is a perfectly consistent model — it is the tie's operator. The case does not take it because the printed row $10$ carries the projector, and the projector is what makes the mass matrix traceless.</p>
+<p><strong>What taking it would cost.</strong> The case's one quantitative statement: with the matrix operator the ratio moves with $\tau$ and the trace direction couples to fermions, so the category would have no fixed number and no fermion-blind direction. The branch not taken is therefore the branch in which the category's central article could not be written.</p>
+<h2 id="the-four-neighbours-tabulated">The Four Neighbours, Tabulated</h2>
+<p><strong>The table's third column is the article's subject: what stays.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>neighbour</th>
+<th>difference from the case</th>
+<th>what stays</th>
+<th>what changes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>trace leaf</td>
+<td>$y=0$, $y'\neq0$</td>
+<td>rows, types, constants, blocks</td>
+<td>the mass matrix: $y'\operatorname{tr}\Xi\,\mathbb 1$, four equal masses</td>
+</tr>
+<tr>
+<td>tie</td>
+<td>$y'=\tfrac14y$</td>
+<td>everything else</td>
+<td>the mass matrix: $y\Xi$, the ratio becomes $\kappa(\tau)$</td>
+</tr>
+<tr>
+<td>bare mass</td>
+<td>add $m\bar\xi\xi$</td>
+<td>the display's rows</td>
+<td>the trace of the mass matrix: $4m$</td>
+</tr>
+<tr>
+<td>below-VR sector</td>
+<td>take the vacuum</td>
+<td>the operator's origin</td>
+<td>the spectrum: the doubling's five numbers</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why each is a neighbour and not a leaf.</strong> A leaf changes the row count; a neighbour changes one structural choice and leaves the count or the display intact. The trace leaf is the awkward one: it <em>is</em> a leaf, and it is listed here because it is the case's complement and a reader meets it first. The article says so rather than pretending the classification is clean.</p>
+<p><strong>The two that add nothing.</strong> The bare mass adds a coefficient and no field; the below-VR sector adds fields but lives in another phase. Neither is a row of this display, and both are mentioned because a reader who wants to restore the trace has exactly two ways to think about it — a constant, or a condensate.</p>
+<h2 id="the-deformation-solved">The Deformation, Solved</h2>
+<p><strong>The ratio as a function of two variables.</strong> $\kappa(\tau,\varepsilon)=(4\varepsilon\tau-3)/(4\varepsilon\tau+1)$ depends on $\varepsilon$ and $\tau$ only through the product $4\varepsilon\tau$. So the deformation has one invariant direction, and the case sits on the line $\varepsilon=0$, where the product vanishes for every $\tau$.</p>
+<p><strong>The limits, in order.</strong></p>
+<ol>
+<li>$\varepsilon=0$: $\kappa=-3$ for every $\tau$. The case.</li>
+<li>$\varepsilon\tau=\tfrac14$: $\kappa=(-3+1)/(1+1)=-1$. The tie is at $4\varepsilon\tau=1$, and its ratio is $(\tau-3)/(\tau+1)$, which is not a constant.</li>
+<li>$\varepsilon\tau\to\infty$: $\kappa\to1$. The trace structure's dominance, where the four masses become equal and the ratio is one.</li>
+<li>$\kappa=0$ at $\varepsilon\tau=\tfrac34$: the crossing where the heavy line becomes massless.</li>
+</ol>
+<p><strong>What the limits say.</strong> The family interpolates between a fixed ratio $-3$ and a fixed ratio $+1$, passing through $-1$ at the tie's line and through zero. The case is the only point of the family where $\kappa$ is independent of $\tau$ <em>and</em> negative; the trace limit is independent of $\tau$ and positive.</p>
+<p><strong>The discontinuity, stated precisely.</strong> $\partial\kappa/\partial\tau=16\varepsilon/(4\varepsilon\tau+1)^{2}$ at fixed $\varepsilon$, which is zero at $\varepsilon=0$ for every $\tau$ and nonzero for every $\varepsilon\neq0$. So the function is continuous in $\varepsilon$ at fixed $\tau$ and its <em>derivative in $\tau$</em> is discontinuous in $\varepsilon$ at $\varepsilon=0$. That is the sense in which the case is a singular point of the family, and it is a different sense from a singularity of $\kappa$ itself.</p>
+<h2 id="the-cost-of-the-branch-not-taken-counted">The Cost of the Branch Not Taken, Counted</h2>
+<p><strong>What taking $y\bar\xi\Xi\xi$ would remove, in order of importance.</strong></p>
+<ol>
+<li>The fixed number. With the matrix operator the ratio is $\kappa(\tau)$ and moves with the trace, so the category's central article would have no number to state.</li>
+<li>The fermion-blind direction. The trace direction would couple to fermions with coefficient $\tfrac{y}{4}\operatorname{tr}\Xi$... which is the matrix operator's trace part, non-zero where the trace is.</li>
+<li>The traceless mass matrix, and with it the zero sum of the four masses.</li>
+<li>The stability of tracelessness under renormalization, which rests on the absence of the trace structure's mixing.</li>
+<li>The split of the fluid, the chain and the informational sector's channel count, each of which rests on the projector.</li>
+</ol>
+<p><strong>What it would give.</strong> A model identical to the parent at $y'=0$: consistent, renormalisable, and with no statement of its own. The branch not taken is not wrong; it is the parent with a coefficient set to zero, and the corpus already has that case.</p>
+<p><strong>The lesson the article draws.</strong> A case is defined by what it makes possible to say. The one-matrix model says nothing the parent does not say; the projected model says one number. That is the whole reason the branch was not taken, and it is a reason about statements rather than about consistency.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p><strong>It does not compute the neighbours.</strong> Each is a reference, with its one-line difference from the case.</p>
+<p><strong>It does not add a leaf.</strong> The neighbours are outside the display, by construction.</p>
+<p><strong>It does not resolve the fork.</strong> The tie and the printed row are both stated, and the measurement that decides is <a href="the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter.html">the solutions article</a>'s.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The trace leaf keeps one row and its matrix is $y'(\operatorname{tr}\Xi)\mathbb 1$.</li>
+<li>The tie keeps eleven rows and its matrix is $y\Xi$.</li>
+<li>The case's matrix is $y\Xi_{0}$; the difference from the tie's is $\tfrac{y}{4}(\operatorname{tr}\Xi)\mathbb 1$.</li>
+<li>The bare mass is excluded by the census's boundary condition, not by a numerical accident.</li>
+<li>The below-$\mathrm{VR}$ sector is a different phase with a different parameter count.</li>
+<li>The deformation's ratio is $(4\varepsilon\tau-3)/(4\varepsilon\tau+1)$, equal to $-3$ at $\varepsilon=0$ for every $\tau$.</li>
+<li>The $\tau$-dependence switches on discontinuously at $\varepsilon=0$.</li>
+<li>The one-matrix model is the tie's operator and would remove the case's fixed number.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Four objects sit next to this case. The trace-Yukawa leaf is the complementary singlet; the tie is the parent's coefficient relation at which the two rows combine; the bare fermion mass is the same operator type with a constant and is excluded by the census; the below-$\mathrm{VR}$ Yukawa sector is the low-energy construction that makes the case's number conditional. One deformation class connects the case to the tie: adding $\varepsilon(\operatorname{tr}\Xi)\bar\xi\xi$ makes the ratio $(4\varepsilon\tau-3)/(4\varepsilon\tau+1)$, continuous in $\varepsilon$ but with a discontinuity in its $\tau$-dependence exactly at $\varepsilon=0$. The branch not taken is the one-matrix model, which is consistent, is the tie's operator, and is the branch in which the category's fixed number could not exist.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\varepsilon$</td>
+<td>$y'/y$, the deformation parameter</td>
+</tr>
+<tr>
+<td>$\kappa(\tau,\varepsilon)$</td>
+<td>$(4\varepsilon\tau-3)/(4\varepsilon\tau+1)$</td>
+</tr>
+<tr>
+<td>bare mass</td>
+<td>$m\bar\xi\xi$, excluded by the census</td>
+</tr>
+<tr>
+<td>one-matrix model</td>
+<td>$y\bar\xi\Xi\xi$, the branch not taken</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter.html">The Traceless Yukawa</a>. The number the branch not taken would cost.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

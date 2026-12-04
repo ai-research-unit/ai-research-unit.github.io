@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of the Traceless-Yukawa Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. The divergences of the theory have to be regulated and subtracted. What does the case&#x27;s Yukawa block need, and what does the trace direction…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-the-traceless-yukawa-case"><strong>The Regulator and the Subtraction of the Traceless-Yukawa Case</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The divergences of the theory have to be regulated and subtracted. What does the case's Yukawa block need, and what does the trace direction need?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the regulator and the subtraction are the parent's, and no Yukawa counterterm is needed for the trace direction, because the trace direction is absent from the Yukawa determinant.}\;}
+$$</p>
+<p><strong>The structural remark.</strong> A counterterm is needed where a divergence appears. A divergence appears where a field enters a loop. The trace direction enters the scalar loops and the gauge loops — it is a scalar component and couples to the connection through $\operatorname{tr}F^{2}$-type structures and to itself through the quartics — but it does not enter the fermion loop at all, because the fermion loop's mass matrix is traceless. So the Yukawa block's counterterm list loses the entry for the trace structure, and the scalar's and the gauge's lists are untouched.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$, in the parent's scheme. The regulator, the subtraction and the counterterm roster are the parent's; the sibling case's worked subtraction is not repeated.</p>
+<p><strong>Position.</strong> The regulator stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>. A connector with one structural remark.</p>
+<h2 id="the-regulator">The Regulator</h2>
+<p><strong>The scheme.</strong> Dimensional regularization, as the parent uses it: the loop integrals are continued to $d=4-2\epsilon$, the divergences appear as poles in $\epsilon$, and the subtraction is minimal. Nothing in the scheme refers to the Yukawa block, so the case's regulator is the parent's.</p>
+<p><strong>What the regulator must respect.</strong> Gauge invariance, because the Ward identities are the parent's and are unchanged. The dimensional scheme does, and it does so for the fifteen connections exactly as it does for the three of $\mathrm{SU}(2)$.</p>
+<p><strong>What it need not respect.</strong> The trace direction's fermion coupling, because there is none. A regulator that treats the trace direction differently from the fifteen would be a different scheme, and the case does not need one.</p>
+<h2 id="the-divergences">The Divergences</h2>
+<p><strong>The gauge sector.</strong> The vacuum polarization, the ghost self-energy, the fermion-loop contribution and the scalar-loop contribution. All four are the parent's, with the same coefficients, because the content is the parent's.</p>
+<p><strong>The scalar sector.</strong> The two mass terms and the four quartics, with the parent's one-loop corrections. The trace direction's mass $\mu_{\Xi}+4\mu_{s}$ is corrected by scalar loops and by gauge loops, and not by fermion loops.</p>
+<p><strong>The Yukawa sector.</strong> One structure. The parent has two, and each has its own wave-function and vertex renormalization. The case has the traceless one alone.</p>
+<p><strong>What is absent.</strong> A counterterm of the form $y'\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\xi$. There is no divergence to cancel it: the fermion loop's mass insertion is $y\Xi_{0}$, and $\Xi_{0}$ has no trace component. A counterterm for a structure that never appears would be a free parameter with nothing to fix it, and the case does not introduce one.</p>
+<h2 id="the-yukawa-blocks-number-count">The Yukawa Block's Number Count</h2>
+<p><strong>The parent's.</strong> Three numbers: $\lvert y\rvert$, $\lvert y'\rvert$ and $\arg(y'/y)$, the last being the relative phase that survives the axial rotation.</p>
+<p><strong>The case's.</strong> One number: $\lvert y\rvert$. The axial rotation removes its phase, and there is no second coefficient with which to form a relative phase.</p>
+<p><strong>Why this is a subtraction statement and not only a counting statement.</strong> The counterterm roster is what the subtraction has to determine, and a modulus with no counterterm partner is a modulus whose renormalization is a single line. The Yukawa block's anomalous dimension is one number's, not two numbers' and a phase's.</p>
+<p><strong>What the parent's third number would have done.</strong> The relative phase $\arg(y'/y)$ is a $CP$-violating parameter in the matter sector. Its absence is a statement about the case's $CP$ structure, and <a href="the-gauge-identity-the-anomaly-and-the-axioms-of-the-traceless-yukawa-case.html">the gauge-identity article</a> makes it.</p>
+<h2 id="the-counterterm-roster-written">The Counterterm Roster, Written</h2>
+<p><strong>The roster is the action's constant list, one counterterm per constant.</strong> That is the general rule, and the case's list is shorter by exactly the row the case deleted.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>structure</th>
+<th>coefficient</th>
+<th>parent</th>
+<th>case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\operatorname{tr}F^{2}$</td>
+<td>$1/g_{4}^{2}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\bar\xi\,i\!\!\not\!D\xi$</td>
+<td>$Z_{\xi}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}(D\Xi)^{2}$</td>
+<td>$Z_{\Xi}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}\Xi^{2}$</td>
+<td>$\mu_{\Xi}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$(\operatorname{tr}\Xi)^{2}$</td>
+<td>$\mu_{s}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}\Xi^{4}$</td>
+<td>$\lambda_{1}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$(\operatorname{tr}\Xi^{2})^{2}$</td>
+<td>$\lambda_{2}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$</td>
+<td>$\lambda_{3}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$(\operatorname{tr}\Xi)^{4}$</td>
+<td>$\lambda_{4}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\bar\xi\,\Xi_{0}\,\xi$</td>
+<td>$y$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\,\operatorname{tr}\Xi$</td>
+<td>$y'$</td>
+<td>yes</td>
+<td><strong>no</strong></td>
+</tr>
+<tr>
+<td>$\theta_{4}F\tilde F$</td>
+<td>$\theta_{4}$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Twelve entries against eleven.</strong> The parent's roster carries all twelve; the case's carries eleven, and the missing row is the last Yukawa one. The table's purpose is to show that the roster is the action's constant list read downwards, one line per constant: the case's eight numbers are the entries $1/g_{4}^{2}$, $\mu_{\Xi}$, $\mu_{s}$, $\lambda_{1\text{--}4}$ and $y$, and the wave-function and angle entries are the multiplicative ones.</p>
+<p><strong>What the table makes obvious.</strong> No entry has a partner: each counterterm is fixed by its own divergence. So the absence of the twelfth row is not a relation between counterterms; it is the absence of a divergence, and the section's subject.</p>
+<h2 id="power-counting-and-the-two-operator-block">Power Counting and the Two-Operator Block</h2>
+<p><strong>The parent's Yukawa sector is a two-by-two problem.</strong> The two operators $\mathcal O=\bar\xi\Xi_{0}\xi$ and $\mathcal O'=\bar\xi\xi\operatorname{tr}\Xi$ have equal dimension, so their anomalous-dimension matrix is two-by-two, with diagonal entries $\gamma$ and $\gamma'$ and off-diagonal entries that mix them.</p>
+<p><strong>The mixing entries are proportional to the other coupling.</strong> A diagram that converts $\mathcal O$ into $\mathcal O'$ must contain a vertex of the other structure, because the flavour tensor structures are orthogonal under the trace: $\operatorname{tr}\Xi_{0}=0$ while $\operatorname{tr}\mathbb 1=4$. So the off-diagonal entry that takes $\mathcal O$ to $\mathcal O'$ carries $y'$, and the entry back carries $y$.</p>
+<p><strong>Therefore zero stays zero.</strong> At $y'=0$ the mixing into $\mathcal O'$ vanishes, and the two-by-two system reduces to a one-by-one system with the diagonal entry alone. The statement "no counterterm is needed" and the statement "the anomalous dimension is one number" are the same statement, seen from the roster and from the matrix.</p>
+<p><strong>What would break it.</strong> A scalar background with a component along $\mathbb 1$ does not break it: the background is not a coupling, and the vertex's flavour structure is fixed. Only a non-zero $y'$ breaks it, which is the tie.</p>
+<h2 id="the-anomalous-dimensions-as-one-number">The Anomalous Dimensions, as One Number</h2>
+<p><strong>The set.</strong> $\gamma_{\xi}$, $\gamma_{\Xi}$, $\gamma_{4}$ and $\gamma_{y}$ — the wave-function renormalisations of the two matter fields and the connection, and the Yukawa's. The first three are the parent's, because their diagrams contain no Yukawa vertex that the case lacks. The fourth is one number.</p>
+<p><strong>Its size.</strong> At one loop,</p>
+<p>$$
+\gamma_{y}=-\frac{1}{16\pi^{2}}\Bigl(c_{1}y^{2}-c_{2}g_{4}^{2}\Bigr),
+$$</p>
+<p>with $c_{1}$ counting the scalar's contributions and $c_{2}$ the connection's. The coefficients are the parent's with the trace structure's contribution removed; the article does not recompute them, and the structure of the result — a single number, no matrix — is the case's.</p>
+<p><strong>Why a number is the right output.</strong> The case has one Yukawa coupling, so its renormalisation is a rescaling and not a rotation. A rotation needs two directions, and the case has one.</p>
+<h2 id="the-subtraction-point-and-what-depends-on-it">The Subtraction Point and What Depends on It</h2>
+<p><strong>The scale.</strong> $\mu$, introduced by the dimensional scheme, with the parent's meaning: the scale at which the subtracted couplings are quoted.</p>
+<p><strong>What runs.</strong> $g_{4}$, the four quartics, the two masses and $y$. $\mu_{s}$ runs through the quartics' cross terms and the scalar loops; $y$ runs through its own anomalous dimension.</p>
+<p><strong>What does not run, in the sense that matters here.</strong> The ratio. The case's number is a ratio of eigenvalues of a matrix whose overall scale is $y$; a rescaling of $y$ multiplies all four masses and leaves the ratio. That is <a href="what-the-coefficient-is-for-in-the-traceless-yukawa-case.html">the coefficient article</a>'s point, and the regulator stage is where it can be seen most plainly: the subtraction fixes $y(\mu)$, and no choice of $\mu$ can move $-3$.</p>
+<p><strong>What depends on the scheme.</strong> The value of $y(\mu)$ at a given $\mu$; the value of the ratio, not at all.</p>
+<h2 id="why-the-trace-structure-is-never-generated">Why the Trace Structure Is Never Generated</h2>
+<p><strong>A stronger statement than "no counterterm is needed".</strong> The counterterm roster says the trace structure is not subtracted. A reader should ask the sharper question: could a loop generate it, so that a theory with $y'=0$ at one scale has $y'\neq0$ at another?</p>
+<p><strong>The one-loop answer, with its mechanism.</strong> No. A diagram that would generate $\bar\xi\xi\operatorname{tr}\Xi$ from insertions of $\bar\xi\Xi_{0}\xi$ must close the flavour indices into a trace, and every insertion contributes $\Xi_{0}$, whose trace is zero. With one scalar insertion the flavour trace vanishes identically; with two it gives $\operatorname{tr}(\Xi_{0}^{2})$, which is a <em>two-scalar</em> operator of dimension six and not the dimension-four trace-Yukawa.</p>
+<p><strong>What that means for the beta function of $y'$.</strong> $\beta_{y'}$ is proportional to $y'$ at one loop, so $y'=0$ is a fixed line: a theory that starts traceless stays traceless. The case is therefore not a fine-tuned point of the parent's parameter space but a line of it, and the line is protected by the projector's tracelessness.</p>
+<p><strong>What the article does not claim.</strong> That the protection holds to all orders. Two insertions of $\Xi_{0}$ generate $\operatorname{tr}\Xi_{0}^{2}$, and at higher orders a dimension-six operator can feed back through a divergent sub-diagram; the case does not compute that, and it says so. What it claims is the one-loop fixed line and the reason for it, which is the reason the counterterm roster has no twelfth entry.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p><strong>It does not re-derive the subtraction.</strong> The parent's counterterm roster, its poles and its scheme are the parent's.</p>
+<p><strong>It does not claim the theory is finite.</strong> The scalar and gauge sectors have divergences; they are subtracted, not absent.</p>
+<p><strong>It does not introduce a new counterterm.</strong> The case removes one; it adds none.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The regulator is dimensional regularization, unchanged, and it preserves the parent's Ward identities.</li>
+<li>The gauge sector's four divergent contributions are the parent's, because the content is the parent's.</li>
+<li>The trace direction's mass is corrected by scalar and gauge loops and not by fermion loops.</li>
+<li>The Yukawa sector has one structure, so one vertex renormalization and not two.</li>
+<li>No counterterm of the form $y'(\operatorname{tr}\Xi)\bar\xi\xi$ is needed or introduced.</li>
+<li>The Yukawa block's phase numbers fall from three to one.</li>
+<li>The missing number is the relative phase, which was the matter sector's only $CP$-violating parameter.</li>
+<li>The scalar and gauge divergences are subtracted and not removed.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's regulator and subtraction are the parent's: dimensional regularization, minimal subtraction, the same gauge and scalar counterterms, because the content is the parent's. The one entry that disappears is the Yukawa counterterm for the trace structure, and it disappears for a structural reason: the fermion loop's mass matrix is $y\Xi_{0}$, which has no trace component, so the trace direction never enters a fermion loop and no divergence asks for the counterterm. The Yukawa block's number count falls from three to one, and with the relative phase goes the matter sector's only $CP$-violating parameter.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\epsilon$</td>
+<td>the dimensional-regularization parameter, $d=4-2\epsilon$</td>
+</tr>
+<tr>
+<td>$y'$</td>
+<td>the deleted coefficient; no counterterm for its structure</td>
+</tr>
+<tr>
+<td>$\lvert y\rvert$</td>
+<td>the case's only Yukawa modulus</td>
+</tr>
+<tr>
+<td>$\arg(y'/y)$</td>
+<td>the parent's relative phase, absent in the case</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-coefficient-of-the-traceless-yukawa-case.html">The One-Loop Coefficient of the Traceless-Yukawa Case</a>. What survives the subtraction.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

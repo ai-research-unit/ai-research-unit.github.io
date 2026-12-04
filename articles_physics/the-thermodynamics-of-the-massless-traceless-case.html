@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Thermodynamics of the Massless-Traceless Case: A Radiation-Like Fifteen and a Boltzmann-Suppressed Trace — Biquaternion Universe</title>
+  <meta name="description" content="The question. The thermodynamic description is built from the fluid&#x27;s densities and from the bath&#x27;s species list. What does change in the bath, in the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-thermodynamics-of-the-massless-traceless-case-a-radiation-like-fifteen-and-a-boltzmann-suppressed-trace"><strong>The Thermodynamics of the Massless-Traceless Case: A Radiation-Like Fifteen and a Boltzmann-Suppressed Trace</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-thermodynamics-of-the-massless-traceless-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The thermodynamic description is built from the fluid's densities and from the bath's species
+list. What does $\mu_{\Xi}=0$ change in the bath, in the stress and in the equation of state?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the species list is unchanged and the degeneracy count is unchanged; what changes is that the fifteen are radiation-like and the trace is Boltzmann-suppressed, so the phase has two baths with one coupling between them.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, the bath's construction — four label pressures, one temperature, the trace
+identity — is the parent's, because it is a functional of the chart and of the stress, and the chart moved
+nowhere. Second, the fifteen's thermodynamic functions are those of massless scalars: energy density
+$\propto T^{4}$, pressure $= $ energy density over three, one bosonic degree of freedom each. Third, the trace
+is separated by a gap $2\sqrt{\mu_{s}}$ and its abundance is Boltzmann-suppressed, so below that temperature the
+bath is fifteen massless scalars, fifteen connections, eight Weyl fields and nothing else.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, in the parent's bath. The temperature is an input, as
+in the parent.</p>
+<p><strong>Position.</strong> The thermodynamic stage of <em>Biquaternion Universe Primordial Model Massless-Traceless</em>. A
+connector with one count and one suppression.</p>
+<h2 id="the-species-list-and-the-count">The Species List and the Count</h2>
+<p><strong>The list.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>species</th>
+<th>states</th>
+<th>bosonic/fermionic</th>
+<th>at $T\gg2\sqrt{\mu_{s}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen connections</td>
+<td>$30$</td>
+<td>bosonic</td>
+<td>in the bath</td>
+</tr>
+<tr>
+<td>fifteen scalars</td>
+<td>$15$</td>
+<td>bosonic</td>
+<td>in the bath, massless</td>
+</tr>
+<tr>
+<td>one trace</td>
+<td>$1$</td>
+<td>bosonic</td>
+<td>in the bath, massive</td>
+</tr>
+<tr>
+<td>eight Weyl fields</td>
+<td>$16$</td>
+<td>fermionic</td>
+<td>in the bath, massless at $\Xi=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The effective count.</strong> With the standard weights,</p>
+<p>$$
+g_{*}=30+15+1+\frac78\times16=46+14=60,
+$$</p>
+<p>and below the trace's gap, $g_{*}=59$. The trace's contribution to the energy density is therefore one part in
+sixty when it is in the bath, and zero when it is not: a small but exact number, and the only place the case's
+deletion shows up in the count.</p>
+<p><strong>Why the count is the same as the parent's list.</strong> The parent's list is the same list. The difference is not
+which species exist but which are relativistic: in the parent the fifteen have mass $\mu_{\Xi}$ and drop out
+below it; here they never drop out, and the trace is the one that does.</p>
+<p><strong>The crossing.</strong> In the parent the fifteen leave the bath at $T\sim\sqrt{\mu_{\Xi}}$ and the trace at
+$T\sim2\sqrt{\mu_{s}}$; in the case only the trace leaves. So the case's bath is <em>larger</em> at low temperature by
+fifteen bosonic degrees of freedom — and, since the fifteen are massless, it stays radiation-like down to the
+scale the loop generates.</p>
+<h2 id="the-two-baths">The Two Baths</h2>
+<p><strong>The decoupling.</strong> The fifteen and the trace do not mix at tree level, because $\operatorname{tr}\Xi_{0}=0$.
+They interact through $\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi_{0}^{2}$, which is a
+four-point coupling, and through the loop. So the phase is two baths with one interaction, exactly the structure
+the force-free case's thermodynamics records — there the two baths are decoupled by $g_{4}=0$, here by the
+trace's orthogonality.</p>
+<p><strong>What that means for equilibration.</strong> A trace mode must be created in pairs, or scattered twice, to exchange
+energy with the fifteen; the rate is suppressed by $\lambda_{3}^{2}$ and by the trace's Boltzmann factor. So the
+two baths equilibrate slowly, and a thermodynamic description with one temperature is an approximation whose
+error is the coupling.</p>
+<p><strong>Below the gap.</strong> The trace is absent from the bath, its chemical potential is not a thermodynamic variable any
+more, and the phase is a single radiation bath. That is the case's low-temperature limit and the one the
+cosmology below $M_{\mathrm{VR}}$ would see.</p>
+<h2 id="the-equation-of-state">The Equation of State</h2>
+<p><strong>The fifteen.</strong> $p=\rho/3$, the radiation relation, with $\rho=\tfrac{\pi^{2}}{30}T^{4}$ per bosonic degree of
+freedom. Trace-free, because a massless scalar's stress is traceless — the thermodynamic face of the classical
+scale invariance.</p>
+<p><strong>The trace.</strong> A massive species with $p=\rho/3$ only in the relativistic limit; below the gap its contribution
+to the pressure is exponentially small and its energy density is $m n$ with $n\propto T^{3/2}e^{-m/T}$ and
+$m=2\sqrt{\mu_{s}}$. So the equation of state is radiation-like with a small correction that switches off below
+the gap.</p>
+<p><strong>The vacuum energy.</strong> The thermodynamic zero of energy is the one the effective potential supplies:
+$V_{\text{eff}}(\phi_{*})=-\tfrac12A\phi_{*}^{4}$. So the case's bath sits on a vacuum energy that is <em>negative</em>
+and loop-generated, and a thermodynamic treatment that set the vacuum energy to zero by hand would be discarding
+the case's own scale. The parent's vacuum energy is the tree's; the case has no tree value and its vacuum energy
+is entirely the loop's.</p>
+<p><strong>What the equation of state does not do.</strong> It does not choose the condensate's amplitude. The pressure's
+dependence on $\phi$ is a dependence on a background that the thermodynamic state does not fix; the amplitude is
+the effective potential's, as everywhere else in the category.</p>
+<h2 id="the-trace-identity">The Trace Identity</h2>
+<p><strong>The classical identity.</strong> The stress tensor's trace is $2\mu_{s}s^{2}$ off the traceless surface and zero on
+it, the statement the identity article makes. In the thermodynamic language: the fifteen's fluid is conformal
+and the trace's is not.</p>
+<p><strong>The quantum identity.</strong> The anomaly's contribution is the parent's, with the beta functions of the case's
+couplings. Since the classical trace vanishes on the surface, the thermodynamic trace anomaly is the whole
+trace there — the same sharpening, read at finite temperature.</p>
+<h2 id="the-two-baths-in-numbers">The Two Baths, in Numbers</h2>
+<p><strong>The fifteen.</strong> With fifteen bosonic degrees of freedom at $\omega=\lvert\mathbf k\rvert$,</p>
+<p>$$
+\rho_{15}=\frac{\pi^{2}}{30}\cdot15\,T^{4}=\frac{\pi^{2}}{2}T^{4},\qquad
+p_{15}=\frac{\rho_{15}}{3}=\frac{\pi^{2}}{6}T^{4},\qquad
+s_{15}=\frac{2\pi^{2}}{45}\cdot15\,T^{3}=\frac{2\pi^{2}}{3}T^{3},
+$$</p>
+<p>the exact radiation formulae. There is no mass to expand in and no Bessel function to approximate: the fifteen's
+thermodynamics is the blackbody's, with a multiplicity.</p>
+<p><strong>The trace.</strong> With $m=2\sqrt{\mu_{s}}$, one degree of freedom, and $x=m/T$,</p>
+<p>$$
+p_{m}=\frac{m^{4}}{2\pi^{2}}\frac{K_{2}(x)}{x^{2}},\qquad
+\rho_{m}=3p_{m}+\frac{m^{4}}{2\pi^{2}}\frac{K_{1}(x)}{x},
+$$</p>
+<p>which is the standard massive-scalar result in the Maxwell–Boltzmann approximation. Its limits are
+$p_{m}\to\tfrac{\pi^{2}}{90}T^{4}$, $\rho_{m}\to\tfrac{\pi^{2}}{30}T^{4}$ for $x\ll1$ — the single-boson
+blackbody — and $\rho_{m}\simeq mn\simeq m(mT/2\pi)^{3/2}e^{-m/T}$ for $x\gg1$. So the trace is radiation-like
+above its mass and exponentially rare below it, and the crossover at $T\sim2\sqrt{\mu_{s}}$ has the width of one
+$e$-fold.</p>
+<p><strong>The total.</strong> Adding the two,</p>
+<p>$$
+\rho=\frac{\pi^{2}}{2}T^{4}\Bigl[1+\frac{1}{15}\frac{\rho_{m}}{\rho_{\text{bb}}}\Bigr],\qquad
+w=\frac{p}{\rho}=\frac13\cdot\frac{1+\tfrac{1}{15}\,(p_{m}/p_{\text{bb}})}{1+\tfrac{1}{15}\,(\rho_{m}/\rho_{\text{bb}})},
+$$</p>
+<p>with $\rho_{\text{bb}}=\pi^{2}T^{4}/30$ and $p_{\text{bb}}=\pi^{2}T^{4}/90$ the single-boson values. So
+$w\to\tfrac13$ at high temperature and $w\to0$ at low temperature, with the interpolation controlled by the
+single ratio $m/T$: the case's equation of state is a one-parameter family, and the parameter is the trace's mass
+over the temperature. That is cleaner than the parent's, where two independent masses give two crossovers.</p>
+<h2 id="the-coupling-between-the-baths">The Coupling Between the Baths</h2>
+<p><strong>How the baths talk.</strong> The two sectors are coupled by the $\lambda_{1}s\operatorname{tr}\Xi_{0}^{3}$ mixing and by
+the $\kappa s^{2}\operatorname{tr}\Xi_{0}^{2}$ coupling, so the leading process is $s\leftrightarrow$ two
+fifteen, with a rate</p>
+<p>$$
+\Gamma\sim\frac{\lambda_{1}^{2}T}{16\pi}\quad(T\gg m),\qquad
+\Gamma\sim\frac{\lambda_{1}^{2}m^{2}}{16\pi T}e^{-m/T}\quad(T\ll m),
+$$</p>
+<p>the second being Boltzmann-suppressed by the trace's abundance. The rate's scaling is the standard one for a
+heavy scalar decaying into light bosons.</p>
+<p><strong>Equilibrium or not.</strong> Comparing $\Gamma$ with the expansion rate $H\sim T^{2}/M_{\text{Pl}}$ gives the usual
+decoupling temperature: the trace stays in equilibrium while $\lambda_{1}^{2}M_{\text{Pl}}\gtrsim16\pi T$, i.e.
+essentially always in the regime where the case is defined. So the two baths are in equilibrium, the single
+temperature is a good description, and the "two baths" language of the article is a bookkeeping device rather
+than a physical decoupling. That is worth saying explicitly, because "two baths with one coupling" invites the
+opposite reading.</p>
+<p><strong>The entropy's conservation.</strong> In equilibrium the total entropy density $s=s_{15}+s_{m}$ is conserved by the
+expansion, so the trace's freeze-out is an entropy transfer: as $T$ falls through $m$, the trace's entropy goes
+into the fifteen's, and the fifteen's temperature falls more slowly than $1/a$. The size of the effect is
+$\Delta s/s\sim(m/T)^{2}e^{-m/T}$, small, and it is the case's only thermodynamic signature at the crossover.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not solve the Boltzmann equations, which the corpus's thermodynamic articles do for other phases. It
+does not compute the equilibration rate beyond its parametric form. It does not treat the phase transition, which
+is below $M_{\mathrm{VR}}$ and belongs to the restructuring. And it does not claim that the two baths are
+decoupled: they are coupled by $\lambda_{3}$ and by the loop, and the article says so.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The species list is the parent's: $30+15+1+16$ states.</li>
+<li>$g_{*}=60$ above the gap and $59$ below it.</li>
+<li>The fifteen are radiation-like: $p=\rho/3$, $\rho\propto T^{4}$ per degree of freedom.</li>
+<li>The trace is suppressed by $e^{-2\sqrt{\mu_{s}}/T}$ below its gap.</li>
+<li>The two baths interact only through $\lambda_{3}$ and the loop.</li>
+<li>The vacuum energy is $-\tfrac12A\phi_{*}^{4}$, loop-generated and negative.</li>
+<li>The classical trace is zero on the traceless surface and $2\mu_{s}s^{2}$ off it.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's thermodynamics is the parent's construction applied to a bath in which the fifteen never leave and
+the trace does. The count is sixty above the trace's gap and fifty-nine below it; the fifteen are radiation-like
+and conformal; the trace is Boltzmann-suppressed and non-conformal; the two are coupled only through
+$\lambda_{3}$, so the phase is two baths with one slow coupling. The vacuum energy is the loop's and is negative,
+which is the thermodynamic statement of the same scale the effective potential generates.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{*}$</td>
+<td>the effective relativistic degree count, $60$ or $59$</td>
+</tr>
+<tr>
+<td>$m=2\sqrt{\mu_{s}}$</td>
+<td>the trace's mass</td>
+</tr>
+<tr>
+<td>$s$</td>
+<td>$\operatorname{tr}\Xi$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-case-with-no-force-thermodynamics-two-decoupled-baths-and-a-trace-the-coupling-never-entered.html">The Thermodynamics of the Case With No Force</a>. Two baths, decoupled by $g_{4}=0$.</li>
+<li><a href="the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy.html">The Adiabatic Thermodynamics Above $M_{\mathrm{VR}}$</a>. The parent's bath.</li>
+<li><a href="the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-traceless-case.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Traceless Case</a>. The trace identity.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

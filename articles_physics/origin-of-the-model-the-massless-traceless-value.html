@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Origin of the Model: The Massless-Traceless Value — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent&#x27;s potential has two quadratic coefficients, on the fifteen traceless directions and on the trace. What is the model that remains…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="origin-of-the-model-the-massless-traceless-value"><strong>Origin of the Model: The Massless-Traceless Value</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/origin-of-the-model-the-massless-traceless-value_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent's potential has two quadratic coefficients, $\mu_{\Xi}$ on the fifteen traceless
+directions and $\mu_{s}$ on the trace. What is the model that remains when the traceless coefficient is set to
+zero and the trace coefficient is kept?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the same eleven rows with row }4\text{ deleted: }10\text{ rows},\ 7\text{ types},\ 9\text{ constants},\ 4\text{ blocks},\ \text{fifteen scalars at zero mass and one trace at }4\mu_{s}.\;}
+$$</p>
+<p><strong>Two statements, and the article keeps them apart.</strong> The first is a count. The coefficient $\mu_{\Xi}$ owns
+row $4$ whole — the traceless quadratic — so $\mu_{\Xi}=0$ deletes exactly that row and touches no other, in the
+same way that $y'=0$ deletes row $11$ in the Yukawa branch. The second is a consequence that goes beyond a
+count. Row $4$ is the only term in the display that gives any scalar a mass, so with it gone the potential on
+the traceless hyperplane is homogeneous of degree four in the field, the classical theory has no dimensionful
+parameter at all, and every scalar mass — including the fifteen zeros at the origin — becomes a statement about
+curvature rather than about a coefficient. What follows is that the classical potential cannot choose a
+direction, and the one-loop potential is the only object in the category that can.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$ only: the group is $\mathrm{SU}(4)$, the vacuum is $\Xi=0$, and no gauge
+direction carries a mass. The directions $D$ and $E$ used below are reference directions in the scalar's field
+space. They are not vacuum expectation values, and no mass is computed in the phase.</p>
+<p><strong>Position.</strong> The first article of <em>Biquaternion Universe Primordial Model Massless-Traceless</em>. It cites the
+parent's display and adds one thing: the reading of that display at $\mu_{\Xi}=0$, with the counts that follow
+and the two spectra that follow the counts.</p>
+<h2 id="the-display-and-the-row-that-carries-math15">The Display and the Row That Carries $\mu_{\Xi}$</h2>
+<p>The density above $M_{\mathrm{VR}}$ has eleven written rows in five blocks, plus a gauge-fixing row and its
+ghost pair outside the eleven. The scalar potential is rows $4$–$9$: two quadratics and four quartics,</p>
+<p>$$
+V=\mu_{\Xi}\operatorname{tr}\Xi^{2}+\mu_{s}\bigl(\operatorname{tr}\Xi\bigr)^{2}
++\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
++\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
++\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4},
+$$</p>
+<p>with $\Xi$ the Hermitian $4\times4$ matrix, sixteen real components, and no condition on it. The blocks sit
+where the rows are:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>block</th>
+<th>rows</th>
+<th>constants</th>
+<th>at $\mu_{\Xi}=0$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>gauge kinetic</td>
+<td>$1$</td>
+<td>$g_{4}$</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>fermion kinetic</td>
+<td>$2$</td>
+<td>$g_{4}$</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>scalar kinetic</td>
+<td>$3$</td>
+<td>$g_{4}$</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>scalar potential</td>
+<td>$4$–$9$</td>
+<td>$\mu_{\Xi}$, $\mu_{s}$, $\lambda_{1},\dots,\lambda_{4}$</td>
+<td>row $4$ deleted</td>
+</tr>
+<tr>
+<td>Yukawa</td>
+<td>$10$, $11$</td>
+<td>$y$, $y'$</td>
+<td>unchanged</td>
+</tr>
+<tr>
+<td>topological</td>
+<td>no row</td>
+<td>$\theta_{4}$</td>
+<td>unchanged</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why this row and not a piece of it.</strong> $\mu_{\Xi}$ is the coefficient of one monomial and of no other row.
+The coupling $g_{4}$ is the exception among the parent's constants: it sits inside rows $1$, $2$ and $3$ and is
+no row's coefficient, which is why the force-free case empties interiors and leaves the row list at eleven.
+$\mu_{\Xi}$ is the ordinary kind: one row, one coefficient. Setting it to zero does not empty an interior. It
+removes the row.</p>
+<p><strong>Why the row matters more than its size.</strong> The other rows of the potential are quartics, and a quartic in four
+dimensions is scale invariant. $\mu_{\Xi}\operatorname{tr}\Xi^{2}$ is the one term that is not: it carries mass
+dimension two, and along $\Xi=\chi_{a}t_{a}$ with $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ it is
+$-\tfrac12\mu_{\Xi}\sum_{a}\chi_{a}^{2}$, which is fifteen masses at one number. The trace term
+$\mu_{s}(\operatorname{tr}\Xi)^{2}$ is the second, and it survives. So the deletion is not a small
+perturbation of the parent's scalar sector: it removes the only term that gave the fifteen a scale.</p>
+<h2 id="a-deletion-not-a-value">A Deletion, Not a Value</h2>
+<p><strong>The move is exact.</strong> A truncation deletes rows and owes an error bar, because it discards terms that the full
+theory would have supplied. This deletion discards nothing that the case claims: the case <em>is</em> the model without
+the traceless quadratic. The remainder is zero, and the case owes no error bar.</p>
+<p><strong>The objection, and the answer.</strong> A reader may object that setting a coefficient to zero is a limit, and that a
+limit keeps a leading term. The answer is that above $M_{\mathrm{VR}}$ no observable is held fixed while
+$\mu_{\Xi}$ moves: the scalar masses are the coefficients themselves, not functions of them, so there is no
+trajectory along which a leading term could survive. There is a point.</p>
+<p><strong>The field list does not move.</strong> Fifteen connections in the adjoint, eight Weyl fields in
+$\mathbf4\oplus\bar{\mathbf4}$, one Hermitian $4\times4$ scalar with sixteen real components. A deletion of a
+row is not a deletion of a field: the trace component of the scalar is still a dynamical mode, still has its
+kinetic term, and is now the only massive scalar direction in the phase.</p>
+<p><strong>The two kinds of deletion, kept apart.</strong> The Yukawa branch's $y'=0$ deletes a row and changes a fermion mass
+matrix. This deletion removes a row and changes the <em>curvature</em> of the potential at the origin, from
+$\mu_{\Xi}$ to zero. The force-free case's $g_{4}=0$ is neither: it deletes no row. The three moves compose —
+$g_{4}=0$ with $\mu_{\Xi}=0$ is a corner — but they are three different operations and the counts show it.</p>
+<h2 id="the-four-counts">The Four Counts</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>parent</th>
+<th>the case, $\mu_{\Xi}=0$</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>written rows</td>
+<td>$11$</td>
+<td>$10$</td>
+<td>row $4$ is deleted</td>
+</tr>
+<tr>
+<td>interaction types</td>
+<td>$7$</td>
+<td>$7$</td>
+<td>row $4$ is a two-point term, not one of the seven</td>
+</tr>
+<tr>
+<td>constants of the phase</td>
+<td>$10=1+2+4+3$</td>
+<td>$9=1+1+4+3$</td>
+<td>$\mu_{\Xi}$ leaves; $\mu_{s}$ stays</td>
+</tr>
+<tr>
+<td>constant blocks</td>
+<td>$4$</td>
+<td>$4$</td>
+<td>the scalar-mass block keeps one coefficient</td>
+</tr>
+<tr>
+<td>model ledger</td>
+<td>$15=10+5$</td>
+<td>$14=9+5$</td>
+<td>the five doubling numbers are untouched</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The types do not move, and the reason is different from the Yukawa branch's.</strong> There the types stayed at
+seven because two rows shared one type. Here row $4$ is not an interaction at all: it is a two-point term, and
+the seven interaction types $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$, $\Xi\Xi\Xi\Xi$ and
+$\bar\xi\xi\Xi$ are all four-point or three-point. Deleting a mass term cannot remove a vertex type, and a count
+that expected the types to fall would have counted a propagator as a vertex.</p>
+<p><strong>The constants fall by one.</strong> $\mu_{\Xi}$ is one real number. The parent's ten are $1$ gauge coupling, $2$
+scalar masses, $4$ quartics and $3$ real Yukawa numbers after the axial rotation. With $\mu_{\Xi}$ gone the
+scalar-mass block holds $\mu_{s}$ alone, and the count is $9=1+1+4+3$.</p>
+<p><strong>The blocks do not move.</strong> The four blocks are the gauge block, the scalar-mass block, the quartic block and
+the Yukawa block. A block with one coefficient instead of two is still a block: the scalar-mass block is where
+a mass would be written, and it is still there, one number lighter.</p>
+<p><strong>The ledger is a separate line.</strong> The parent's fifteen is ten phase parameters plus five that the doubling
+below $M_{\mathrm{VR}}$ writes. The five belong to the fermion pair's broken phase and not to the scalar's
+potential, so the deletion of a scalar mass touches none of them: $15-1=14=9+5$. The phase count is $9$; the
+ledger is $14$; the pair's broken-phase count is an entry count and is neither. The three are never printed as
+one subtraction.</p>
+<h2 id="the-spectrum-at-the-origin">The Spectrum at the Origin</h2>
+<p><strong>The fifteen.</strong> With row $4$ gone the quadratic form is $\mu_{s}(\operatorname{tr}\Xi)^{2}$ alone, and it is
+blind on the traceless hyperplane. The Hessian at $\Xi=0$ is therefore</p>
+<p>$$
+m^{2}=0\ \text{on the fifteen traceless directions},
+\qquad
+m^{2}=4\mu_{s}\ \text{on the trace}.
+$$</p>
+<p>The fifteen zeros are exact and they are not a degeneracy of a broken phase: they are the curvature of a
+potential whose only quadratic couples to the trace. The trace is massive at $4\mu_{s}$ — the four is
+$\operatorname{tr}\mathbb 1$, and the same number appears in the parent's $\mu_{\Xi}+4\mu_{s}$.</p>
+<p><strong>The trace is a spectator.</strong> It has a kinetic term, a mass $4\mu_{s}$, and the $\lambda_{3},\lambda_{4}$
+interactions, and at tree level it mixes with none of the fifteen, because $\operatorname{tr}\Xi_{0}=0$ makes
+the two blocks orthogonal under the trace form. So the phase is a massless fifteen and a massive singlet that do
+not talk to each other through the quadratic form. Below $4\mu_{s}$ the trace decouples; above it, it is a
+heavy field whose only rôle is to be integrated out.</p>
+<p><strong>The flat directions, stated precisely.</strong> The fifteen zeros are zero <em>curvature at the origin</em>, not a flat
+potential everywhere. Along a ray $\Xi=\phi\hat U$ with $\operatorname{tr}\hat U^{2}=1$ and
+$\operatorname{tr}\hat U=0$ the tree potential is</p>
+<p>$$
+V_{0}=\phi^{4}\Bigl(\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}\Bigr)\equiv\phi^{4}f(\hat U),
+$$</p>
+<p>which grows as $\phi^{4}$ whenever $f&gt;0$. What is flat is the direction of the gradient at the origin: the
+potential has a degenerate stationary point of order four in fifteen directions, and the classical vacuum is
+the single point $\Xi=0$.</p>
+<p><strong>The tree spectrum at a direction.</strong> The Hessian of $V_{0}$ on the traceless hyperplane, at
+$\Xi=\phi\hat U$, is $\phi^{2}$ times a fifteen-by-fifteen matrix whose eigenvalues depend on $\hat U$ through
+two invariants only. At the two ends of the range $\operatorname{tr}\hat U^{4}\in[\tfrac14,\tfrac{7}{12}]$ it
+diagonalises:</p>
+<p>$$
+\begin{aligned}
+D&amp;=\frac{1}{\sqrt{12}}\operatorname{diag}(-3,1,1,1):&amp;
+m^{2}&amp;=\Bigl(\tfrac12\lambda_{1}+2\lambda_{2}\Bigr)_{8},\
+\Bigl(\tfrac76\lambda_{1}+2\lambda_{2}\Bigr)_{6},\
+\Bigl(\tfrac72\lambda_{1}+6\lambda_{2}\Bigr)_{1},\\
+E&amp;=\tfrac12\operatorname{diag}(1,1,-1,-1):&amp;
+m^{2}&amp;=\Bigl(\tfrac12\lambda_{1}+2\lambda_{2}\Bigr)_{8},\
+\Bigl(\tfrac32\lambda_{1}+2\lambda_{2}\Bigr)_{6},\
+\Bigl(\tfrac32\lambda_{1}+6\lambda_{2}\Bigr)_{1},
+\end{aligned}
+$$</p>
+<p>where the subscript is the multiplicity. The pattern is $8+6+1$ at both ends, which is the decomposition of the
+fifteen under the stabiliser of the direction: $\mathbf{8}\oplus\mathbf{6}\oplus\mathbf{1}$ for
+$S(U(3)\times U(1))$ at $D$ and $\mathbf{4}\oplus\mathbf{4}\oplus\mathbf{3}\oplus\mathbf{3}\oplus\mathbf{1}$
+for $S(U(2)\times U(2))$ at $E$, the two fours and the two threes being degenerate. The eight-block carries the
+same number at both ends; the six and the one do not.</p>
+<p><strong>The two numbers that decide the direction at tree level.</strong> With $\operatorname{tr}D^{4}=\tfrac{7}{12}$ and
+$\operatorname{tr}E^{4}=\tfrac14$,</p>
+<p>$$
+f(D)=\frac{7}{12}\lambda_{1}+\lambda_{2},
+\qquad
+f(E)=\frac{1}{4}\lambda_{1}+\lambda_{2},
+\qquad
+f(D)-f(E)=\frac{1}{3}\lambda_{1}.
+$$</p>
+<p>So the tree potential prefers $D$ when $\lambda_{1}&lt;0$ and the even split when $\lambda_{1}&gt;0$. This is the
+parent's own branch statement, and it is the reason the corpus's declared vacuum is $D$.
+§<em>The Solutions</em> states the flat manifold that appears on an edge of the bounded cone; §<em>The Effective
+Theory</em> states what the loop does to it.</p>
+<h2 id="the-deletion-as-a-statement-about-counterterms">The Deletion as a Statement About Counterterms</h2>
+<p><strong>Why zero is a fixed point.</strong> A mass parameter's renormalisation group flow is proportional to itself,
+$d\mu_{\Xi}/d\ln\mu\propto\mu_{\Xi}$, because a mass term is the only term of its dimension and there is no
+other invariant to mix with it. So $\mu_{\Xi}=0$ is a fixed line of the flow, not a point that drifts: a theory
+defined with $\mu_{\Xi}=0$ at one scale has $\mu_{\Xi}=0$ at every scale, in the same sense that a massless
+fermion stays massless. That is the technical content of the phrase "the deletion is stable", and it is why the
+case is a <em>case</em> and not an initial condition.</p>
+<p><strong>What the fixed point does not protect.</strong> Two things generate a mass anyway, and both are worth naming because
+the category's later articles use them.</p>
+<ul>
+<li><strong>Finite thresholds.</strong> The trace is heavy, at $4\mu_{s}$. Integrating it out at one loop produces a
+  contribution to the fifteen's mass of order $\lambda_{1}^{2}\mu_{s}^{2}/16\pi^{2}$ — finite, calculable, and
+  absent from the dim-reg counterterm structure. So "$\mu_{\Xi}=0$" is exact in the ultraviolet and approximate
+  in the infrared, with the error bar set by $\mu_{s}^{2}/16\pi^{2}$ times couplings.</li>
+<li><strong>The loop's own scale.</strong> At a displaced background the fifteen's masses are $h_{i}\phi^{2}$, which vanish
+  only at $\phi=0$. So the masslessness is a property of the symmetric point, and the loop's condensate is what
+  makes the fifteen massive — the case's central mechanism, and not a violation of the deletion.</li>
+</ul>
+<p><strong>What the deletion is not.</strong> It is not the statement "the scalar sector is conformal". The trace has a mass
+$\mu_{s}$ and the potential has dimensionful parameters; what is absent is one mass term for fifteen of the
+sixteen components. A reader who says "the case is a conformal scalar theory" has dropped $\mu_{s}$ and with it
+the trace sector, which is a different case in the corpus's lattice.</p>
+<h2 id="what-a-limit-would-have-cost">What a Limit Would Have Cost</h2>
+<p><strong>The tempting sentence.</strong> "Take $\mu_{\Xi}\to0$ in the parent and read off what survives." It is tempting
+because the parent's formulas are known and the substitution is one line. It is wrong for a reason worth
+stating precisely, because the same reason governs every article in the category.</p>
+<p><strong>The two things that fail.</strong> First, the parent's vacuum is at $\phi\neq0$ with $\phi$ fixed by $\mu_{\Xi}$; in
+the limit the vacuum moves to the origin and every mass that was $\propto\mu_{\Xi}$ becomes zero, but the
+<em>corrections</em> to those masses — the ones proportional to $\lambda\mu_{\Xi}\ln$ — do not vanish with the masses,
+they vanish faster. A limit that keeps a first-order correction has kept a term that is not in the case.
+Second, the parent's spectrum at the symmetric point has the fifteen at $\mu_{\Xi}$ and the trace at $4\mu_{s}$;
+the limit sets fifteen of the sixteen to zero <em>simultaneously</em>, so any quantity that depends on the ratio
+$m_{15}^{2}/m_{s}^{2}$ — the decoupling of the trace, the matching at $\mu_{s}$, the threshold corrections — has
+no limit at all, only a limiting <em>statement</em> about which term dominates.</p>
+<p><strong>The number that shows the difference.</strong> In the parent at the symmetric point the fifteen's masses are
+$m^{2}=\mu_{\Xi}+\tfrac32\lambda_{1}\phi^{2}$, so the one-loop sum $\sum m^{4}\ln(m^{2}/\mu^{2})$ contains a
+$\mu_{\Xi}^{4}$ piece (the vacuum energy), a $\mu_{\Xi}^{2}\phi^{2}$ piece (a mass correction for the fifteen) and
+a $\phi^{4}$ piece (the running of the quartic). The case keeps only the third: with $\mu_{\Xi}=0$ the sixteen
+masses are all $\tfrac32\lambda_{1}\phi^{2}$, $\sum m^{4}=36\lambda_{1}^{2}\phi^{4}$, and the coefficient is
+$36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$ — no vacuum energy, no mass correction, one number. So
+the limit and the case agree at leading order in $\lambda$ and differ in <em>which</em> terms exist at the order where
+the mass enters, and that is the order the case exists to study.</p>
+<p><strong>The ledger's version of the same statement.</strong> The parent has eleven rows, ten constants, and a mass row that
+carries $\mu_{\Xi}$. The case has ten rows, nine constants, and a gap. "Deleting a row" and "taking a limit"
+differ in the ledger in a way that cannot be undone: the limit would leave the row in place with a zero
+coefficient, and every count downstream — rows, constants, the model ledger $15=10+5$ — would stay at the
+parent's. The case's counts are ten, nine and $14=9+5$. Counting is the cheapest way to see that a deletion is
+not a limit, and it is the reason the category's first article is about rows and not about masses.</p>
+<h2 id="what-the-category-is-not">What the Category Is Not</h2>
+<p><strong>Not the massless-scalar case.</strong> That case sets $\mu_{\Xi}=\mu_{s}=0$, deletes rows $4$ and $5$, and has
+sixteen massless scalars. This case keeps the trace mass. The two differ by the trace's $4\mu_{s}$ and by one
+row.</p>
+<p><strong>Not the degenerate-scalar case.</strong> That case sets $\mu_{s}=0$ with $\mu_{\Xi}\neq0$: sixteen directions at one
+mass. This case is the other single deletion, and the two are not limits of each other.</p>
+<p><strong>Not the no-potential case.</strong> That case deletes rows $4$–$9$, quartics included. This case keeps the quartics,
+and the quartics are what the whole category is about.</p>
+<p><strong>Not the traceless-Yukawa case.</strong> That case sets $y'=0$ and leaves the scalar sector alone. The two compose:
+$\mu_{\Xi}=0$ with $y'=0$ is a corner, and it is not a category of its own.</p>
+<p><strong>Not the constraint $\operatorname{tr}\Xi=0$.</strong> The field is not constrained here. The trace is a dynamical
+mode with a mass, and a sentence that removes it by hand would be a different model with fifteen fields.</p>
+<p><strong>Not a below-$M_{\mathrm{VR}}$ statement.</strong> The phase does not take the vacuum. Everything below
+$M_{\mathrm{VR}}$ — the six leptoquarks at $32v^{2}$, the nine massless connections, the broken-phase
+spectrum — belongs to the restructuring and is cited, not used.</p>
+<h2 id="position-among-the-cases">Position Among the Cases</h2>
+<p>The scalar branch of the case tree has five leaves, and this category is the one that keeps the quartics and
+the trace mass and drops the traceless mass:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>case</th>
+<th>rows</th>
+<th>types</th>
+<th>phase constants</th>
+<th>blocks</th>
+<th>what it deletes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the parent</td>
+<td>$11$</td>
+<td>$7$</td>
+<td>$10$</td>
+<td>$4$</td>
+<td>nothing</td>
+</tr>
+<tr>
+<td>the degenerate-scalar case</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$9$</td>
+<td>$4$</td>
+<td>row $5$, $\mu_{s}=0$</td>
+</tr>
+<tr>
+<td>the massless-traceless case</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$9$</td>
+<td>$4$</td>
+<td>row $4$, $\mu_{\Xi}=0$</td>
+</tr>
+<tr>
+<td>the massless-scalar case</td>
+<td>$9$</td>
+<td>$7$</td>
+<td>$8$</td>
+<td>$3$</td>
+<td>rows $4$ and $5$</td>
+</tr>
+<tr>
+<td>the no-potential case</td>
+<td>$5$</td>
+<td>$3$</td>
+<td>$5$</td>
+<td>$3$</td>
+<td>rows $4$–$9$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two single deletions have the same counts and different physics: the degenerate case has sixteen masses at
+$\mu_{\Xi}$, and this case has fifteen zeros and one mass at $4\mu_{s}$. The composition with the coupling
+branch gives the corner $g_{4}=0$, $\mu_{\Xi}=0$: eight rows, three types, eight constants, and a scalar sector
+that is still a massless fifteen plus a trace.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$\mu_{\Xi}$ is the coefficient of row $4$ and of no other row, so the deletion removes one row and nothing
+   else. The row count is $11\to10$, with a gap at $4$.</li>
+<li>The interaction types stay at $7$, because row $4$ is a two-point term and not one of the seven types.</li>
+<li>The phase constants are $10=1+2+4+3\to9=1+1+4+3$; the scalar-mass block holds $\mu_{s}$ alone.</li>
+<li>The blocks stay at $4$; the ledger is $14=9+5$, and the five doubling numbers are untouched.</li>
+<li>The Hessian at the origin is $0$ on the fifteen and $4\mu_{s}$ on the trace; the two blocks do not mix,
+   because $\operatorname{tr}\Xi_{0}=0$.</li>
+<li>On $\Xi=\phi\hat U$ the tree potential is $\phi^{4}f(\hat U)$ with $f=\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$;
+   it is homogeneous of degree four, so the classical theory has no dimensionful parameter.</li>
+<li>$\operatorname{tr}\hat U^{4}\in[\tfrac14,\tfrac{7}{12}]$ on the traceless hyperplane, with the ends at $E$
+   and $D$; $f(D)-f(E)=\lambda_{1}/3$.</li>
+<li>At $D$ the fifteen masses are $(\tfrac12\lambda_{1}+2\lambda_{2})_{8}$,
+   $(\tfrac76\lambda_{1}+2\lambda_{2})_{6}$, $(\tfrac72\lambda_{1}+6\lambda_{2})_{1}$; at $E$ they are
+   $(\tfrac12\lambda_{1}+2\lambda_{2})_{8}$, $(\tfrac32\lambda_{1}+2\lambda_{2})_{6}$,
+   $(\tfrac32\lambda_{1}+6\lambda_{2})_{1}$. Both spectra sum to $15$ directions and both reproduce
+   $15\times\tfrac32\lambda_{1}$ at $\lambda_{2}=0$ and at $\hat U=\tfrac12\mathbb 1$.</li>
+<li>The gauge sector, the Yukawa block, the ghosts, the anomaly and the angle are unchanged: no representation
+   and no multiplicity moved.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The massless-traceless case is the primordial display read at $\mu_{\Xi}=0$. The coefficient owns row $4$
+whole, so the move is the deletion of one row: ten rows, seven types, nine phase constants, four blocks, and a
+ledger of $14=9+5$ with the five doubling numbers untouched. Row $4$ was the only term that gave the fifteen a
+mass, so the fifteen are massless at the origin, the trace is massive at $4\mu_{s}$ and decouples from them,
+and the potential on the traceless hyperplane is the quartic alone — homogeneous of degree four, with no
+dimensionful parameter anywhere. The classical vacuum is the single point $\Xi=0$; the classical potential
+orders the directions ($D$ for $\lambda_{1}&lt;0$, the even split for $\lambda_{1}&gt;0$) but cannot choose a scale,
+and on an edge of the bounded cone it does not even choose a direction, because a whole orbit of directions
+becomes flat. That is why the one-loop potential is this category's central object.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$M_{\mathrm{VR}}$</td>
+<td>the vacuum-restructuring scale; everything here is above it</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>the traceless and trace quadratic coefficients; the case sets $\mu_{\Xi}=0$</td>
+</tr>
+<tr>
+<td>$\lambda_{1},\dots,\lambda_{4}$</td>
+<td>the four quartic coefficients, rows $6$–$9$</td>
+</tr>
+<tr>
+<td>$\Xi$, $\Xi_{0}$</td>
+<td>the Hermitian $4\times4$ scalar and its traceless part</td>
+</tr>
+<tr>
+<td>$\mathbb 1$</td>
+<td>the $4\times4$ unit matrix, $\operatorname{tr}\mathbb 1=4$</td>
+</tr>
+<tr>
+<td>$D$, $E$</td>
+<td>$\operatorname{diag}(-3,1,1,1)/\sqrt{12}$ and $\operatorname{diag}(1,1,-1,-1)/2$, both with $\operatorname{tr}\hat U^{2}=1$</td>
+</tr>
+<tr>
+<td>$\hat U$</td>
+<td>a direction on the traceless hyperplane, $\operatorname{tr}\hat U^{2}=1$</td>
+</tr>
+<tr>
+<td>$f(\hat U)$</td>
+<td>$\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$, the shape of the tree potential</td>
+</tr>
+<tr>
+<td>$\phi$</td>
+<td>the radial coordinate, $\Xi=\phi\hat U$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-fields-and-admissible-terms-of-the-massless-traceless-case.html">The Fields and Admissible Terms of the Massless-Traceless Case</a>. The roster and the ten rows.</li>
+<li><a href="the-density-and-the-action-of-the-massless-traceless-case.html">The Density and the Action of the Massless-Traceless Case</a>. The action written once.</li>
+<li><a href="the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html">The Two Masses Above $M_{\mathrm{VR}}$</a>. The parent's $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Massless-Traceless</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

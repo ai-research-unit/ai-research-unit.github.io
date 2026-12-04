@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Effective Theory of the Traceless-Yukawa Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. The one-loop effective potential is the parent&#x27;s sum of scalar, gauge and fermion contributions. Which of the three does the deletion move…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-effective-theory-of-the-traceless-yukawa-case"><strong>The Effective Theory of the Traceless-Yukawa Case</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-effective-theory-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The one-loop effective potential is the parent's sum of scalar, gauge and fermion contributions. Which of the three does the deletion move, and by how much?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;V_{\mathrm{eff}}=V_{\mathrm{tree}}+V_{1}^{\Xi}+V_{1}^{A}+V_{1}^{\xi},\quad V_{1}^{\xi}\ \text{depends on }\Xi_{0}\text{ only},\quad \partial_{t}V_{1}^{\xi}=0,\quad \text{and on }D:\ V_{1}^{\xi}=-\frac{y^{4}v^{4}}{16\pi^{2}}\Bigl[81\ln\frac{9y^{2}v^{2}}{\mu^{2}}+3\ln\frac{y^{2}v^{2}}{\mu^{2}}-126\Bigr].\;}
+$$</p>
+<p><strong>What the formula says.</strong> The fermion loop's contribution is a function of the four eigenvalues of $y\Xi_{0}$. On the reference direction those are $-3yv$ and $+yv$ three times, so the potential's fermion term is a sum of one heavy logarithm and three light ones, with the fourth powers $81$ and $3$ in front. It contains $v$ and $y$ and no $t$: the trace coordinate is absent from the fermion loop, and therefore from the gauge-$\Xi$ mixing it would have produced.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$, one loop. The potential, its derivative expansion and its 1PI construction are the parent's.</p>
+<p><strong>Position.</strong> The effective-theory stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>. A carry with one computed term.</p>
+<h2 id="the-three-contributions">The Three Contributions</h2>
+<p><strong>The tree term.</strong> $V_{\mathrm{tree}}$ is the case's six-monomial potential with $y'$ absent from it — which is to say the parent's potential exactly, since $y'$ never appeared in the potential. Its $t$-dependence is the one <a href="the-chain-of-the-traceless-yukawa-case.html">the chain article</a> computes: $t^{2}$, $t^{4}$ and the linear term $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}$.</p>
+<p><strong>The scalar loop.</strong> $V_{1}^{\Xi}$ is the parent's: the sum over the sixteen real components' masses of the standard one-loop form. It depends on $t$, because the trace direction's mass $\mu_{\Xi}+4\mu_{s}$ is one of the sixteen and because the quartics mix the trace with the traceless invariants.</p>
+<p><strong>The gauge loop.</strong> $V_{1}^{A}$ is the parent's: the fifteen connections' masses, generated by the scalar's background through $[t_{a},\Xi]$. Since $[t_{a},\mathbb 1]=0$, the connection mass matrix depends on $\Xi$ only through $\Xi_{0}$, so $V_{1}^{A}$ is $t$-free.</p>
+<p><strong>The fermion loop.</strong> $V_{1}^{\xi}$ is the case's one new object, and it is the only term this article computes.</p>
+<h2 id="the-fermion-term">The Fermion Term</h2>
+<p><strong>The general form.</strong> For a Hermitian mass matrix $M=y\Xi_{0}$ with eigenvalues $m_{i}$,</p>
+<p>$$
+V_{1}^{\xi}=-\frac{1}{16\pi^{2}}\sum_{i=1}^{4}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr).
+$$</p>
+<p>The sign is negative, as a fermion loop's is, and the fourth power is the reason the term is the one that competes with $\lambda_{1}$ in the scalar running.</p>
+<p><strong>On the reference direction.</strong> $M=yvD$, so $m_{i}\in\{-3yv,\,yv,\,yv,\,yv\}$ and $m_{i}^{2}\in\{9y^{2}v^{2},\,y^{2}v^{2},\,y^{2}v^{2},\,y^{2}v^{2}\}$. Therefore $m_{i}^{4}\in\{81y^{4}v^{4},\,y^{4}v^{4}\times3\}$ and</p>
+<p>$$
+V_{1}^{\xi}\big|_{D}
+=-\frac{y^{4}v^{4}}{16\pi^{2}}\Bigl[81\Bigl(\ln\frac{9y^{2}v^{2}}{\mu^{2}}-\frac32\Bigr)
++3\Bigl(\ln\frac{y^{2}v^{2}}{\mu^{2}}-\frac32\Bigr)\Bigr]
+=-\frac{y^{4}v^{4}}{16\pi^{2}}\Bigl[81\ln\frac{9y^{2}v^{2}}{\mu^{2}}+3\ln\frac{y^{2}v^{2}}{\mu^{2}}-126\Bigr].
+$$</p>
+<p><strong>The two coefficients, and what they mean.</strong> The $81$ is $3^{4}$: the heavy line's fourth power. The $3$ is three times $1^{4}$: the three light lines'. Their ratio is $27$, the same factor that appears in the mass-ratio comparison, and it appears here for the same reason: one line is three times heavier and its fourth power is eighty-one times larger.</p>
+<p><strong>The trace-free statement.</strong> $\partial_{t}V_{1}^{\xi}=0$ at every point of field space, because $M$ does not depend on $t$. The fermion loop therefore contributes nothing to the trace direction's equation of motion, and the effective potential's $t$-dependence is exactly the tree potential's plus the scalar loop's.</p>
+<p><strong>Why the fourth power matters for the vacuum.</strong> The one-loop potential's minima are where $\partial V_{\mathrm{eff}}=0$. In the $v$-direction the fermion term contributes $-\frac{1}{16\pi^{2}}\cdot 4y^{4}v^{3}[\dots]$, negative and growing with $v$, which is the standard tendency of a fermion loop to destabilize a symmetric point. In the $t$-direction it contributes nothing. So the deletion does not remove the fermion loop's effect on the potential — it confines it to the fifteen traceless directions.</p>
+<h2 id="the-derivative-along-math53">The Derivative Along $v$</h2>
+<p><strong>The fermion loop's push, written out.</strong> Differentiating the bracket,</p>
+<p>$$
+\frac{\partial V_{1}^{\xi}}{\partial v}\Big|_{t=0}
+=-\frac{y^{4}v^{3}}{16\pi^{2}}\Bigl[324\ln\frac{9y^{2}v^{2}}{\mu^{2}}+12\ln\frac{y^{2}v^{2}}{\mu^{2}}-336\Bigr],
+$$</p>
+<p>with $336=4\times84$ and $84=81+3$. The two coefficients $324=4\times81$ and $12=4\times3$ are the fourth powers differentiated, and the constant is the $\tfrac32$'s differentiated.</p>
+<p><strong>The sign, at large $v$.</strong> For $yv\gg\mu$ the logarithms are positive and dominate, so the bracket is positive and the derivative is negative: the potential falls as $v$ grows. That is the standard fermionic instability — a fermion loop with a Yukawa coupling pushes the symmetric point away from zero.</p>
+<p><strong>The size of the push compared with the scalar's.</strong> The scalar loop's contribution to $\partial_{v}V$ is proportional to $\lambda^{2}v^{3}$ times its own bracket; the fermion's to $y^{4}v^{3}$. So the competition the one-loop-potential article states as $y^{4}&lt;36\lambda_{1}^{2}$ is a competition between two $v^{3}$ terms, and the case's $y$ is one coupling in it.</p>
+<p><strong>Why the derivative is worth writing.</strong> Because it is the object the vacuum's position is found from, and the case's claim is that this derivative exists in the fifteen traceless directions and vanishes identically in the trace direction. A reader who wants to see the claim as a formula rather than as a statement about a projector has it here.</p>
+<h2 id="which-monomials-the-fermion-loop-shifts">Which Monomials the Fermion Loop Shifts</h2>
+<p><strong>The fermion loop is a function of the traceless invariants, so it shifts the traceless combination of quartics and no others.</strong> Expanding $V_{1}^{\xi}$ in powers of $\Xi_{0}$,</p>
+<p>$$
+V_{1}^{\xi}\;\supset\;c_{2}\,y^{2}\operatorname{tr}\Xi_{0}^{2}+c_{4}\,y^{4}\operatorname{tr}\Xi_{0}^{4}+\dots,
+$$</p>
+<p>with the coefficients logarithmic in $\mu$. There is no term in $\operatorname{tr}\Xi_{0}^{3}$ at one loop in four dimensions, because the determinant depends on the mass matrix through $M^{2}$ — the $\ln$'s expansion runs over even powers — so no odd invariant can appear.</p>
+<p><strong>What that means for $\lambda_{4}$.</strong> The pure-trace quartic is $\lambda_{4}(\operatorname{tr}\Xi)^{4}$, and the fermion loop generates no such monomial, because every monomial it generates is a trace of a power of the traceless matrix. So $\lambda_{4}$'s one-loop running has no fermionic contribution, and the same holds for the trace mass $\mu_{s}$.</p>
+<p><strong>What it means for $\lambda_{1}$.</strong>
+$\operatorname{tr}\Xi_{0}^{4}=\operatorname{tr}\Xi^{4}-4t\operatorname{tr}\Xi^{3}+6t^{2}\operatorname{tr}\Xi^{2}-4t^{3}\operatorname{tr}\Xi+4t^{4}$, so the fermion loop shifts $\lambda_{1}$ and, through the expansion, the coefficients of the mixed monomials — but every shift is tied to the traceless invariant's coefficient, and none is independent.</p>
+<p><strong>The rule, in one sentence.</strong> The fermion loop corrects the four traceless-orthogonal combinations and leaves the pure-trace direction alone; the scalar and gauge loops correct both.</p>
+<h2 id="the-fork-at-the-level-of-the-potential">The Fork at the Level of the Potential</h2>
+<p><strong>The two readings give two potentials, and they differ by a term that is easy to write.</strong> The case's fermion loop is a function of $y\Xi_{0}$. The naive reading — put $y'=0$ in the parent's block and keep $y\Xi$ — gives a function of $y\Xi$. On $\Xi=t\mathbb 1+vD$,</p>
+<p>$$
+\operatorname{tr}\bigl(y\Xi_{0}\bigr)^{4}=84y^{4}v^{4},
+\qquad
+\operatorname{tr}\bigl(y\Xi\bigr)^{4}=y^{4}\bigl[(t-3v)^{4}+3(t+v)^{4}\bigr].
+$$</p>
+<p><strong>At $\tau=0$ they agree</strong>, because $t=0$ makes $\Xi=\Xi_{0}$: both give $84y^{4}v^{4}$. That agreement is the reason the fork can be missed. Every measurement made at $\tau=0$ sees one potential; every measurement made away from it sees two.</p>
+<p><strong>Away from $\tau=0$ they differ by a quartic in $t$.</strong> Expanding the naive one, $\operatorname{tr}(y\Xi)^{4}=y^{4}[84v^{4}-96v^{3}t+\dots]$, and the $t$-linear term is nonzero — so the naive potential tilts the trace direction at order $y^{4}$, while the case's does not tilt it at all. The difference is not a small correction to a coefficient; it is the presence or absence of a term.</p>
+<p><strong>Which is right is the fork.</strong> This article does not settle it: it computes the case's term, and the fork is decided by the row the category prints and, ultimately, by measurement. What the article can say is that the potential is a second, independent place where the two readings differ — the mass matrix is the first — and that the difference is a term in $t$ of order $y^{4}$.</p>
+<h2 id="the-logs-scale-and-the-potentials-validity">The Logs' Scale and the Potential's Validity</h2>
+<p><strong>Every term of the one-loop potential carries a logarithm, and a logarithm is a statement about a ratio of scales.</strong> The fermion term's logs are $\ln(9y^{2}v^{2}/\mu^{2})$ and $\ln(y^{2}v^{2}/\mu^{2})$, and the choice of $\mu$ moves them. At $\mu=yv$ the light logs vanish and the heavy one is $\ln 9$; at $\mu=3yv$ the heavy log vanishes and the light ones are $-\ln 9$.</p>
+<p><strong>Why the article chooses no scale.</strong> Because the case's number does not depend on one. The ratio of masses is scale-free; the potential's logs are not. A reader who renormalizes the potential at one scale and reads a ratio off it has mixed two objects, and the mixing is the one <a href="what-the-coefficient-is-for-in-the-traceless-yukawa-case.html">the coefficient article</a> warns against in a different guise.</p>
+<p><strong>Where the truncation bites.</strong> The one-loop potential is the first term of an expansion in $\ln$; at $yv\ll\mu$ the logs are large and the expansion needs resummation, which is the renormalization group's improvement of the potential. The case inherits the parent's improvement, and the improvement's anomalous dimensions are one number's for the Yukawa.</p>
+<p><strong>What the validity statement is.</strong> The potential is a controlled approximation when the logs are of order one, which is when $\mu$ is chosen near the masses it is evaluating. It is not a statement about the phase's vacuum, because the phase has none — the symmetric point is where the expansion is made, and the masses there are zero.</p>
+<h2 id="what-the-effective-theory-is">What the Effective Theory Is</h2>
+<p><strong>The 1PI generating functional.</strong> The case's $\Gamma$ is the parent's with $y\Xi_{0}$ in the fermion determinant and with the trace-Yukawa's contribution absent. The derivative expansion, the wave-function renormalizations and the truncation are the parent's.</p>
+<p><strong>No new operator.</strong> The deletion removes an operator; it does not generate one. The one-loop potential's operators are the tree potential's monomials and the standard $\ln$ structures, all of them present in the parent.</p>
+<p><strong>The effective theory's parameter count.</strong> The tree potential's six coefficients, the gauge coupling, the gauge parameter, the angle $\theta_{4}$ and the one Yukawa modulus. The parent's count minus one modulus.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p><strong>It does not re-derive the scalar and gauge loops.</strong> They are the parent's, and their $t$-dependence is stated rather than computed.</p>
+<p><strong>It does not minimize the potential.</strong> The minimum's position is the parent's subject, and the case does not take a vacuum here.</p>
+<p><strong>It does not claim the fermion term is exact.</strong> It is one loop, in the parent's scheme.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The tree potential is the parent's and contains no $y'$.</li>
+<li>The scalar loop depends on $t$ through the trace direction's mass and through the quartics' mixing.</li>
+<li>The gauge loop is $t$-free, because $[t_{a},\mathbb 1]=0$ makes the connection mass matrix depend on $\Xi_{0}$ only.</li>
+<li>The fermion loop is $-1/16\pi^{2}\sum_{i}m_{i}^{4}(\ln(m_{i}^{2}/\mu^{2})-3/2)$.</li>
+<li>On $D$ the fourth powers are $81y^{4}v^{4}$ and $3y^{4}v^{4}$.</li>
+<li>The bracket is $81\ln(9y^{2}v^{2}/\mu^{2})+3\ln(y^{2}v^{2}/\mu^{2})-126$, since $81+3=84$ and $84\cdot\tfrac32=126$.</li>
+<li>$\partial_{t}V_{1}^{\xi}=0$, so the fermion loop does not act on the trace direction.</li>
+<li>The ratio of the fourth powers is $27$, the cube of the mass ratio.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The effective potential is the parent's four terms. The tree potential and the scalar loop depend on $t$; the gauge loop does not, because the connection's mass matrix is built from commutators and the trace commutes; and the fermion loop does not, because its mass matrix is $y\Xi_{0}$. On the reference direction the fermion term is $-(y^{4}v^{4}/16\pi^{2})[81\ln(9y^{2}v^{2}/\mu^{2})+3\ln(y^{2}v^{2}/\mu^{2})-126]$, with one heavy coefficient and three light ones in the ratio $27$. The deletion does not remove the fermion loop from the potential: it confines it to the fifteen traceless directions.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$V_{\mathrm{eff}}$</td>
+<td>the one-loop effective potential</td>
+</tr>
+<tr>
+<td>$V_{1}^{\Xi}$, $V_{1}^{A}$, $V_{1}^{\xi}$</td>
+<td>the scalar, gauge and fermion loops</td>
+</tr>
+<tr>
+<td>$m_{i}$</td>
+<td>the eigenvalues of $M=y\Xi_{0}$</td>
+</tr>
+<tr>
+<td>$\mu$</td>
+<td>the renormalization scale of the logarithm</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-chain-of-the-traceless-yukawa-case.html">The Chain of the Traceless-Yukawa Case</a>. The tree potential the loop corrects.</li>
+<li><a href="the-regulator-and-the-subtraction-of-the-traceless-yukawa-case.html">The Regulator and the Subtraction of the Traceless-Yukawa Case</a>. Where the one-loop divergence is absorbed.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

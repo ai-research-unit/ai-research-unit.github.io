@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of the Traceless-Yukawa Case: The Gauge and Scalar--Yukawa Processes That Survive — Biquaternion Universe</title>
+  <meta name="description" content="The question. The case keeps the gauge sector and one Yukawa structure. Which of the parent&#x27;s processes survive, which are absent, and by what rule?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-the-traceless-yukawa-case-the-gauge-and-scalar-yukawa-processes-that-survive"><strong>The Applications of the Traceless-Yukawa Case: The Gauge and Scalar--Yukawa Processes That Survive</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-applications-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The case keeps the gauge sector and one Yukawa structure. Which of the parent's processes survive, which are absent, and by what rule?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{a process is absent iff every diagram for it carries the trace-Yukawa vertex; all five connection types and the quartic survive, and the surviving Yukawa gives } \xi\xi\to\xi\xi \text{ and } \Xi\Xi\to\xi\xi .\;}
+$$</p>
+<p><strong>The rule, and why it is a rule.</strong> It is not a list of cancelled amplitudes. The deleted vertex is zero identically, because its scalar leg carried the trace and the trace direction is fermion-blind. So a process whose only Yukawa route is that vertex is absent <em>by structure</em>: there is no amplitude to cancel and no suppression to estimate. A process with at least one surviving route is present, with the parent's amplitude.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$, tree level and the parent's loop order. The vertices and the cross sections are the parent's; this article classifies and does not recompute.</p>
+<p><strong>Position.</strong> The applications stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>. A shelf: it states which of the parent's seven interaction types carry a process of the case, and defers every vertex and every propagator to the parent.</p>
+<h2 id="the-seven-types-and-where-they-land">The Seven Types, and Where They Land</h2>
+<p>The parent's seven interaction types are unchanged in number. The case keeps six of them outright and keeps the seventh with one structure instead of two.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>type</th>
+<th>vertex</th>
+<th>process</th>
+<th>survives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$AAA$</td>
+<td>three connections</td>
+<td>gauge scattering and splitting</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$AAAA$</td>
+<td>four connections</td>
+<td>four-gauge contact</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\bar\xi A\xi$</td>
+<td>fermion, connection, fermion</td>
+<td>Compton, annihilation, bremsstrahlung</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$A\Xi\Xi$</td>
+<td>connection, two scalars</td>
+<td>scalar–gauge scattering</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$AA\Xi\Xi$</td>
+<td>two connections, two scalars</td>
+<td>two-gauge–two-scalar contact</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\Xi^{4}$</td>
+<td>four scalars</td>
+<td>scalar scattering</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\Xi$</td>
+<td>fermion pair, scalar</td>
+<td>Yukawa emission, exchange, annihilation</td>
+<td>yes, one structure</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The five connection-carrying types are untouched.</strong> $g_{4}\neq0$ keeps the commutator in the curvature, the algebra element in each covariant derivative, and the eighty nonzero brackets. Every vertex built from a connection is the parent's, with the parent's colour factor and the parent's momentum dependence.</p>
+<p><strong>The quartic is untouched.</strong> It is built from the scalar's four legs and the four quartic coefficients. No Yukawa coefficient enters it, so no Yukawa deletion can move it.</p>
+<p><strong>The Yukawa type is halved, not removed.</strong> The parent writes two rows of one type — one fermion pair and one scalar, in two singlet contractions. The case keeps the $\mathbf{15}$ contraction. The vertex's <em>external fields</em> are the same, which is why the type count stays at seven while the row count falls to ten.</p>
+<h2 id="the-classification-rule">The Classification Rule</h2>
+<p><strong>The statement.</strong> A process is absent from the case iff every diagram that contributes to it contains at least one trace-Yukawa vertex.</p>
+<p><strong>Why it is exact.</strong> The trace-Yukawa vertex is the coupling of the fermion pair to the scalar's trace. In the case the trace direction is fermion-blind: the projector $\Xi_{0}$ annihilates $\mathbb 1$, so a scalar leg pointed along the trace has coupling exactly zero. There is no small coupling to expand in and no cancellation between diagrams, because the vertex itself is zero.</p>
+<p><strong>The three consequences.</strong></p>
+<ol>
+<li>A process with no Yukawa vertex at all is present whenever its fields are present, which they all are.</li>
+<li>A process with only $\mathbf{15}$-contracted Yukawa vertices is present, with the parent's amplitude and $\Xi_{0}$ in place of $\Xi$.</li>
+<li>A process whose only Yukawa route is the trace contraction is absent. The class is not empty: it is the process in which the fermion pair couples to the scalar's trace quantum.</li>
+</ol>
+<p><strong>What the rule does not say.</strong> It does not say the trace direction is absent from the theory. The trace direction scatters scalars and couples to the connection; it simply does not couple to fermions. A process built from scalars alone and a process built from scalars and connections are untouched by the deletion.</p>
+<h2 id="the-surviving-yukawa-processes">The Surviving Yukawa Processes</h2>
+<p><strong>Fermion scattering.</strong> $\xi\xi\to\xi\xi$ proceeds by scalar exchange. The exchange propagator is the parent's; the two vertices carry $\Xi_{0}$ on each end. On the reference direction the vertex is $yvD$ in the quartet index, so the amplitude is the parent's with $D$ in place of $\Xi$.</p>
+<p><strong>Annihilation into scalars.</strong> $\xi\xi\to\Xi\Xi$ is present, with the vertex's $\Xi_{0}$ and the quartic's contribution. The amplitude has the same shape as the parent's, with one of the two Yukawa structures removed.</p>
+<p><strong>Emission.</strong> $\xi\to\xi+\Xi$ is present for the fifteen traceless scalar polarizations and absent for the trace polarization. A single fermion therefore cannot radiate the trace quantum, and the fifteen-versus-sixteen distinction is a physical distinction at the level of the final state's polarization count.</p>
+<p><strong>What "fifteen" means here.</strong> The scalar's physical polarizations in a process are its sixteen real components; the fermion couples to fifteen of them. A reader who counts sixteen fermion–scalar vertices and expects one of them to be small will be wrong: one of them is zero.</p>
+<h2 id="the-absent-process">The Absent Process</h2>
+<p><strong>Its shape.</strong> The deleted row's vertex couples the fermion pair to $\operatorname{tr}\Xi$. The process it mediates is the emission or absorption of the trace quantum by a fermion pair, and every diagram for it carries that vertex.</p>
+<p><strong>Why it cannot be recovered.</strong> A reader may look for a loop-induced version, in which a fermion pair emits two traceless scalars that recombine into a trace quantum. That diagram exists and is present: it is built from two $\mathbf{15}$ vertices and a scalar self-coupling $\lambda_{3}$ or $\lambda_{4}$. What is absent is the <em>elementary</em> vertex, and the loop process is a different process at a different order. The distinction is the same one the force-free case draws between a vanishing vertex and a vanishing amplitude.</p>
+<p><strong>Why "absent" and not "suppressed".</strong> Suppression would require a small parameter. The vertex is zero for every value of $y$, at every point of field space, on every configuration. There is nothing to be small.</p>
+<h2 id="the-amplitudes-one-line-each">The Amplitudes, One Line Each</h2>
+<p><strong>The surviving Yukawa processes, written schematically.</strong> The point of writing them is not to compute them but to show that $\Xi_{0}$ sits in the same slot the parent's $\Xi$ occupied, so every amplitude is the parent's with a substitution.</p>
+<p>$$
+\mathcal M(\xi\xi\to\xi\xi)\;\propto\;y^{2}\;\bar u\,\Xi_{0}\,\frac{1}{k^{2}+\mathbb M^{2}}\,\Xi_{0}\,u,
+\qquad
+\mathcal M(\xi\xi\to\Xi\Xi)\;\propto\;y\,\bar v\,\Xi_{0}\,u+\lambda_{1\text{--}4}\;\text{contact},
+$$</p>
+<p>$$
+\mathcal M(\Xi\Xi\to\Xi\Xi)\;\propto\;\lambda_{1\text{--}4},
+\qquad
+\mathcal M(\xi\xi\to\bar\xi\bar\xi)\;\propto\;y^{2}\;\bar u\,\Xi_{0}\,v\;\bar v\,\Xi_{0}\,u .
+$$</p>
+<p><strong>Three observations about the lines.</strong> First, every Yukawa amplitude carries $\Xi_{0}$ and never $\operatorname{tr}\Xi$; there is no amplitude in the list into which the trace can enter. Second, the exchange propagator is the fermion's, whose mass matrix is $\mathbb M=y\Xi_{0}$, so the same object appears twice — in the vertex and in the propagator — and the amplitude is a function of $\Xi_{0}$ alone. Third, the quartic amplitudes are untouched: they contain no $y$ at all, so no deletion in the Yukawa block can reach them.</p>
+<p><strong>The polarisation sum.</strong> Summing over the fifteen traceless scalar polarisations gives $\sum_{a=1}^{15}\operatorname{tr}(T^{a}\Xi_{0})\operatorname{tr}(T^{a}\Xi_{0})=\operatorname{tr}\Xi_{0}^{2}$ up to normalisation, and summing over sixteen would add $\operatorname{tr}\Xi_{0}\cdot\operatorname{tr}\Xi_{0}=0$. So the sixteenth polarisation contributes nothing to any fermion amplitude — not small, nothing — and the completeness relation is the traceless one.</p>
+<h2 id="counting-the-diagrams">Counting the Diagrams</h2>
+<p><strong>The parent's counts stand, minus the class.</strong> For a $2\to2$ fermion process the parent has three tree topologies — $s$, $t$ and $u$ — each contributing through both Yukawa structures, so six diagrams; the case has three, because the trace structure contributes to none of them.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>process</th>
+<th>topologies</th>
+<th>parent's diagrams</th>
+<th>case's diagrams</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\xi\xi\to\xi\xi$</td>
+<td>$s$, $t$, $u$</td>
+<td>$3\times2=6$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$\xi\xi\to\Xi\Xi$</td>
+<td>$s$, $t$</td>
+<td>$2\times2=4$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\Xi\Xi\to\Xi\Xi$</td>
+<td>$s$, $t$, $u$, contact</td>
+<td>$4$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>$\gamma_{4}\xi\to\gamma_{4}\xi$</td>
+<td>$s$, $u$</td>
+<td>$2$</td>
+<td>$2$</td>
+</tr>
+<tr>
+<td>$\gamma_{4}\gamma_{4}\to\gamma_{4}\gamma_{4}$</td>
+<td>$s$, $t$, $u$, contact</td>
+<td>$4$</td>
+<td>$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The halving is exact and the doubling is not.</strong> A reader who counts six Yukawa diagrams in the parent and three in the case should not conclude that the case's Yukawa is weaker by a factor two. The two structures are different operators; where both contribute, the parent's amplitude is a sum of two terms and the case's is one of them, and the ratio at a given kinematics depends on the trace. The only place the ratio is a number is the mass matrix on the reference direction, where it is the fork's.</p>
+<p><strong>What the table does not count.</strong> It does not count the diagrams with a trace leg, because those are zero and a count of zero is not a count. Nor does it count loops, which are the diagram article's business.</p>
+<h2 id="the-polarisation-count-as-an-observable">The Polarisation Count as an Observable</h2>
+<p><strong>The statement.</strong> A fermion pair couples to fifteen scalar polarisations and not sixteen, and that is a statement about a final state's particle content, not merely about a coupling.</p>
+<p><strong>Why it is observable in principle.</strong> Take a process that produces scalars from a fermion pair, $\xi\xi\to\Xi\Xi$. The final state's scalars are produced through $\Xi_{0}$, so their polarisation density matrix is supported on the fifteen traceless directions. A subsequent scalar–scalar scattering — which is quartic and therefore couples to all sixteen — can redistribute the population into the trace direction. So the trace quantum is not absolutely stable against production; it is <em>not produced directly</em> by fermions, and it is produced by the scalar sector.</p>
+<p><strong>The two-step structure.</strong> That is the correct statement, and it is why the case's absence is a statement about a vertex and not about a particle: the trace quantum exists, has a mass $\mu_{\Xi}+4\mu_{s}$, scatters scalars, couples to the connection — and has no elementary coupling to a fermion pair.</p>
+<p><strong>The contrast with a decoupled sector.</strong> If the trace direction were decoupled from everything, the statement would be trivial and the particle unobservable. It is not: it is gravitationally and gauge-coupled through $J^{\Xi}$ and it scatters scalars. It is <em>fermion</em>-blind, which is a much narrower statement and a much more checkable one.</p>
+<h2 id="where-the-nine-e-folds-stand">Where the Nine E-Folds Stand</h2>
+<p><strong>The couplings are the parent's.</strong> $g_{4}$ at the scale of the phase is the parent's value, fixed by its nine e-folds; $\lambda_{1\text{--}4}$ and $y$ are the parent's. The deletion removes a coefficient and adds none, so no coupling becomes larger or smaller.</p>
+<p><strong>The consequence for the shelf.</strong> Every statement in this article is exact in the coupling and not perturbative in it. "The trace vertex is absent" does not mean "the trace vertex is negligible at the parent's coupling"; it means the vertex is zero, and no value of $y$ or $g_{4}$ would change it.</p>
+<p><strong>What would move a cross section.</strong> Only the substitution $\Xi\to\Xi_{0}$ in the amplitudes and the loss of the diagrams carrying the trace vertex. The parent's phase-space factors, its colour factors and its coupling values are untouched — which is what makes the shelf a classification rather than a recalculation.</p>
+<h2 id="what-the-shelf-does-not-do">What the Shelf Does Not Do</h2>
+<p><strong>It does not recompute a cross section.</strong> The parent's cross sections stand, with the substitution of $\Xi_{0}$ for $\Xi$. A reader who wants the differential cross section of $\xi\xi\to\xi\xi$ reads it from the parent and applies the substitution.</p>
+<p><strong>It does not add a process.</strong> The case has no process the parent lacks. It has fewer: the trace-Yukawa ones.</p>
+<p><strong>It does not claim the theory is weakly coupled.</strong> The couplings are the parent's; whether a given process is perturbative is the parent's question and the parent's nine e-folds answer it.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The five connection-carrying types survive, because $g_{4}\neq0$ and no Yukawa deletion touches a connection.</li>
+<li>The quartic survives, because no quartic coefficient is a Yukawa coefficient.</li>
+<li>The Yukawa type survives through row $10$, with the $\mathbf{15}$ contraction.</li>
+<li>The type count stays at seven while the row count falls to ten, because rows $10$ and $11$ share one type.</li>
+<li>The trace-Yukawa vertex is zero identically, so every diagram carrying it vanishes.</li>
+<li>$\xi\xi\to\xi\xi$, $\xi\xi\to\Xi\Xi$ and $\xi\to\xi+\Xi$ are present for fifteen polarizations and absent for the sixteenth.</li>
+<li>A loop process built from two traceless vertices is present and is not the absent elementary process.</li>
+<li>No cross section is recomputed; the parent's stand with $\Xi_{0}$ substituted for $\Xi$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case keeps six of the parent's seven interaction types outright and keeps the seventh with one structure instead of two. The classification rule is one sentence: a process is absent iff every diagram for it carries the trace-Yukawa vertex, and that vertex is zero because the trace direction is fermion-blind. So gauge scattering, the four-gauge contact, fermion–gauge processes, scalar–gauge processes, the two-gauge–two-scalar contact and scalar scattering all survive unchanged, and the Yukawa type survives as $\xi\xi\to\xi\xi$ and $\Xi\Xi\to\xi\xi$ with fifteen polarizations and not sixteen. The absence is structural, not numerical: there is no coupling to be small.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$AAA$, $AAAA$</td>
+<td>the three- and four-connection vertices</td>
+</tr>
+<tr>
+<td>$\bar\xi A\xi$</td>
+<td>the fermion–connection vertex</td>
+</tr>
+<tr>
+<td>$A\Xi\Xi$, $AA\Xi\Xi$</td>
+<td>the connection–scalar vertices</td>
+</tr>
+<tr>
+<td>$\Xi^{4}$</td>
+<td>the scalar quartic</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\Xi$</td>
+<td>the Yukawa vertex, one structure in the case</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>the projector that zeroes the trace leg</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-density-and-the-action-of-the-traceless-yukawa-case.html">The Density and the Action of the Traceless-Yukawa Case</a>. The ten rows these vertices are read from.</li>
+<li><a href="the-diagram-and-the-cross-section-of-the-traceless-yukawa-case.html">The Diagram and the Cross Section of the Traceless-Yukawa Case</a>. The same content at the level of individual diagrams.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

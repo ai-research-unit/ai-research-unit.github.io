@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Equations of the Traceless-Yukawa Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent&#x27;s fluid equations are fifteen vorticity equations and four density equations, with continuity an identity because the phase is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-equations-of-the-traceless-yukawa-case"><strong>The Fluid Equations of the Traceless-Yukawa Case</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-fluid-equations-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent's fluid equations are fifteen vorticity equations and four density equations, with continuity an identity because the phase is quotiented. Which of them does the Yukawa deletion touch?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{none of them: the fluid equations are the parent's, and the trace direction is fermion-blind, so no fluid variable built from the fermion bilinear sees it.}\;}
+$$</p>
+<p><strong>The two halves.</strong> The scalar's fluid equations are the eigenvalue chart's: four densities $\rho_{k}$ and twelve frame parameters, with the fifteen vorticities $\Omega_{\imath,kl}$ given by the off-diagonal guidance equation. They contain no Yukawa coefficient at all — the chart is a decomposition of $\Xi$, and $y$ is not in $\Xi$. The fermionic moments are the Dirac bilinears: density, current and spin. Those contain $y$, through the mass matrix, and there the case's substitution lives.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$. The fluid equations and the guidance equation are the parent's.</p>
+<p><strong>Position.</strong> The fluid stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>. A connector: it states which moments the deletion leaves untouched.</p>
+<h2 id="the-scalars-fluid">The Scalar's Fluid</h2>
+<p><strong>The chart.</strong> $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$ with $P=\operatorname{diag}(\rho_{1},\dots,\rho_{4})$ and a frame of twelve physical parameters. The chart is the polar decomposition of a Hermitian matrix, and it is the parent's.</p>
+<p><strong>The four densities.</strong> The eigenvalues $\rho_{k}$ obey the gradient equations that the diagonal part of the matrix identity supplies. They depend on the potential's derivatives, hence on $\mu_{\Xi}$, $\mu_{s}$ and the four quartics, and not on $y$.</p>
+<p><strong>The fifteen vorticities.</strong> The off-diagonal part of the chart's identity is the guidance equation,</p>
+<p>$$
+\Omega_{\imath,kl}=\frac{\bigl[U_{\mathrm{frm}}^{\dagger}D_{\imath}\Xi\,U_{\mathrm{frm}}\bigr]_{kl}}{\rho_{l}-\rho_{k}},
+\qquad k\neq l,
+$$</p>
+<p>and it is a decomposition of the covariant derivative. No Yukawa coefficient enters it, because $\Xi$ does not know about $y$.</p>
+<p><strong>Continuity.</strong> It is an identity at this rung, not an equation: the phase is quotiented by $\mathrm{U}(1)^{4}$, so there is no phase coordinate whose variation could give a continuity equation. The case inherits this. A reader looking for a continuity equation of the scalar's fluid will not find one, and the reason is the chart's, not the case's.</p>
+<p><strong>The trace direction inside the chart.</strong> The four densities include the trace combination; on the reference direction they are $\rho_{k}=t+vD_{k}$, so one of the four carries the trace. The chart does not separate the trace, and the case does not force it to: the scalar's fluid is the parent's, with all four densities.</p>
+<h2 id="the-fermionic-moments">The Fermionic Moments</h2>
+<p><strong>The zeroth moment.</strong> $\xi^{\dagger}\xi$ is the fermion density. It is built from the kinetic row's normalization and contains no $y$.</p>
+<p><strong>The first moment.</strong> $\bar\xi\gamma_{\imath}\xi$ is the current. The Dirac equation with the mass insertion $y\Xi_{0}$ gives it a mass correction, and the correction is the case's substitution: $\Xi_{0}$ where the parent has $\Xi$.</p>
+<p><strong>The bilinear that sees the trace.</strong> In the parent, $\bar\xi\xi$ pairs with $y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$; the trace component of the scalar couples to the scalar density. In the case, $\bar\xi\xi$ pairs with $y\Xi_{0}$, and the trace component is absent. So the <em>only</em> fluid variable that ever saw the trace is the scalar density $\bar\xi\xi$, and the case removes its trace coupling.</p>
+<p><strong>What "fermion-blind" means here.</strong> It does not mean the trace direction has no fluid. It means no fermionic moment — density, current, spin — has a term in which the trace direction appears. The trace's own fluid is the scalar's, and it is present.</p>
+<h2 id="which-moments-the-deletion-leaves-untouched">Which Moments the Deletion Leaves Untouched</h2>
+<p><strong>The scalar's four density equations.</strong> Untouched: they contain the potential's coefficients and no Yukawa coefficient.</p>
+<p><strong>The fifteen vorticity equations.</strong> Untouched: the guidance equation is a decomposition, and $y$ is not in it.</p>
+<p><strong>The fermion's density.</strong> Untouched: the zeroth moment has no mass term.</p>
+<p><strong>The fermion's current.</strong> Touched in one place: the mass correction carries $\Xi_{0}$ instead of $\Xi$ and $y'(\operatorname{tr}\Xi)\mathbb 1$.</p>
+<p><strong>The energy-momentum.</strong> Touched in the same place: the fermion's contribution to the stress contains the mass matrix's invariants, and the trace part of the mass matrix is absent.</p>
+<p><strong>The trace direction's source.</strong> Touched by absence: whatever fermionic source the parent wrote for the trace direction is gone.</p>
+<h2 id="the-densities-written">The Densities, Written</h2>
+<p><strong>The diagonal equation is the potential's gradient in the eigenvalue frame.</strong> With $P=\operatorname{diag}(\rho_{1\text{--}4})$ and $\Omega$ the frame's connection,</p>
+<p>$$
+\partial_{\imath}\partial_{\imath}\rho_{k}+2\sum_{l\neq k}\bigl(\rho_{k}-\rho_{l}\bigr)\,\Omega_{\imath,kl}\Omega_{\imath,lk}
+=\Bigl[U_{\mathrm{frm}}^{\dagger}\frac{\partial V}{\partial\Xi^{\dagger}}U_{\mathrm{frm}}\Bigr]_{kk},
+$$</p>
+<p>with the sum over the frame's rotations. The right-hand side is the potential's gradient rotated to the eigenvalue basis, and it is a function of the four $\rho$'s through the four quartic invariants.</p>
+<p><strong>Where $t$ sits in it.</strong> On the reference direction $\rho_{k}=t+vD_{k}$, so the four densities are shifted by the same $t$ and split by $vD_{k}$. The potential's gradient in the $t$ direction is the sum of the four diagonal entries, which is $\partial V/\partial t$ — the quantity the chain article computes, with the linear term $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}$.</p>
+<p><strong>Where $y$ does not sit.</strong> Nowhere in this equation. A Yukawa coefficient multiplies a fermion bilinear; the densities are the scalar's eigenvalues, and no fermion bilinear appears in their equation.</p>
+<p><strong>The check.</strong> Set $y=0$: the densities' equation is unchanged, because it never contained $y$. That is the case's statement in one line, and it holds for the parent too — which is why this section is a non-change and not a result.</p>
+<h2 id="the-frames-transport">The Frame's Transport</h2>
+<p><strong>The frame rotates, and its rotation is the vorticity.</strong> The twelve frame parameters obey $\partial_{\imath}U_{\mathrm{frm}}=\bigl(\Omega_{\imath}+A_{a,\imath}t_{a}\bigr)U_{\mathrm{frm}}$, so the frame's transport is the sum of the vorticity and the connection. The first is the chart's, the second the gauge field's.</p>
+<p><strong>Which part is the case's.</strong> The vorticity is the scalar's, and $y$ is not in it. The connection's part is the gauge sector's, and $y$ is not in that either. So the frame's transport is untouched by the deletion, for two independent reasons — the same two that make the fermion's mass matrix traceless.</p>
+<p><strong>Where the trace enters after all.</strong> Through the denominators. $\Omega_{\imath,kl}$ is odd under $k\leftrightarrow l$, with its magnitude set by the off-diagonal entries of $D_{\imath}\Xi$ divided by $\rho_{l}-\rho_{k}$. Adding $c$ to $t$ shifts every $\rho_{k}$ equally, so it does not change the differences; adding to $v$ does. So the trace coordinate is invisible to the vorticities, and the traceless amplitude is not. That is the chart's version of the projector: the differences see only the traceless part, exactly as the mass matrix does.</p>
+<p><strong>Why that is worth a paragraph.</strong> It is the same structure in a different chart: three separate constructions — the Yukawa vertex, the mass matrix's eigenvalues, and the vorticity's denominators — all depend on $\Xi$ through differences that annihilate the identity. The corpus's claim that tracelessness is a property of the <em>representations</em> rather than of one formula is what this coincidence shows.</p>
+<h2 id="the-stress-energy-written">The Stress-Energy, Written</h2>
+<p><strong>The fermion's contribution.</strong> For a Dirac field with a matrix mass,</p>
+<p>$$
+T^{\xi}_{\mu\nu}=\tfrac{i}{4}\bigl(\bar\xi\gamma_{\mu}\overset{\leftrightarrow}{D}_{\nu}\xi+\bar\xi\gamma_{\nu}\overset{\leftrightarrow}{D}_{\mu}\xi\bigr)
+-\eta_{\mu\nu}\bigl(\bar\xi\,i\!\!\not\!D\xi-\bar\xi\,\mathbb M\,\xi\bigr),
+$$</p>
+<p>and its trace is</p>
+<p>$$
+T^{\xi\mu}_{\ \ \mu}=-\,\bar\xi\,\mathbb M\,\xi ,
+$$</p>
+<p>up to the kinetic term's vanishing on shell. So the fermion's stress trace is the mass bilinear, and the case's mass bilinear is traceless in flavour but not zero.</p>
+<p><strong>What tracelessness does to the stress's trace.</strong> Nothing directly: $T^{\xi\mu}_{\ \ \mu}$ is a spacetime trace of a flavour-traceless matrix, and the two traces are different. A reader who confuses them will expect the fermion's stress to be traceless on $D$, and it is not: $\operatorname{tr}_{\mathrm{flavour}}\mathbb M=0$ while $\bar\xi\mathbb M\xi$ is a number that need not vanish.</p>
+<p><strong>What does vanish.</strong> The <em>trace-direction</em> contribution to the stress: since $\mathbb M$ does not depend on $t$, no $t$-derivative appears in $T^{\xi}_{\mu\nu}$, and the trace direction exerts no fermionic stress. That is the fluid's version of the force article's statement.</p>
+<h2 id="why-the-fluid-does-not-know-the-trace">Why the Fluid Does Not Know the Trace</h2>
+<p><strong>Three mechanisms, one reason.</strong> The chart sees $\Xi$ through eigenvalue differences; the Yukawa sees it through $\Xi_{0}$; the gauge sector sees it through commutators. Each annihilates $\mathbb 1$, and the reason is the same in all three: the identity commutes with everything and is annihilated by the traceless projector, so no structure built from a commutator or a difference can detect a shift along it.</p>
+<p><strong>What does detect it.</strong> The potential, which is not built from differences but from traces of powers; and the scalar's own mass, $\mu_{\Xi}+4\mu_{s}$, which is the one place the trace's scale appears. So the fluid knows the trace in exactly one way: through the pressure the potential exerts on the four densities.</p>
+<p><strong>The consequence for a reader comparing with the sibling.</strong> In the force-free case the fluid's vorticities become passive and the charge disappears. In this case nothing becomes passive: the vorticities still stir, the connection still transports, and only the fermionic moments lose a trace coupling. The two cases are neighbours in the case tree and their fluids are not similar — one is a decoupling of everything from the connection, the other a decoupling of one direction from the fermions.</p>
+<h2 id="the-equation-of-state-from-the-chart">The Equation of State From the Chart</h2>
+<p><strong>The chart gives the fluid's equation of state as a relation among the four densities, and the relation is the potential's.</strong> Writing $p_{k}$ for the pressure conjugate to $\rho_{k}$, the diagonal identity splits each label's stress into its kinetic share and the potential's share,</p>
+<p>$$
+p_{k}=\tfrac12\dot\rho_{k}^{2}-V_{k}(\rho),\qquad \varepsilon_{k}=\tfrac12\dot\rho_{k}^{2}+V_{k}(\rho),
+$$</p>
+<p>with $V_{k}$ the potential's diagonal entry in the eigenvalue frame and the frame's rotational terms carried by the off-diagonal identity. The equation of state is $p_{k}=p_{k}(\rho_{k},\dot\rho_{k})$, algebraic in the density and its first derivative.</p>
+<p><strong>What the relation does not contain.</strong> The fermions. The chart is the scalar's, so the equation of state it supplies is the scalar's, and the fermionic pressure is added by the bath's construction rather than by the chart. That separation is the parent's and the case's alike.</p>
+<p><strong>The one place the case's Yukawa changes the fluid's equation of state.</strong> Through the total stress: the fermion's contribution to $T_{\mu\nu}$ carries $\mathbb M=y\Xi_{0}$, so the fluid's total equation of state has a fermionic term the parent's has with an extra trace piece. The scalar's relation is untouched and the total relation differs by one term.</p>
+<p><strong>Why the article states it this way.</strong> Because a reader comparing the case's fluid with the sibling's will find that the sibling's <em>vorticities</em> change and the case's <em>equation of state</em> changes, and neither changes the chart. The two cases' differences are in different objects, which is the reason the two articles are not parallel in structure.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p><strong>It does not re-derive the fluid equations.</strong> The chart, the guidance equation and the continuity identity are the parent's.</p>
+<p><strong>It does not compute a moment.</strong> The moments are named and their dependence is stated; the integrals are the parent's.</p>
+<p><strong>It does not claim the fermion fluid is a separate fluid.</strong> The corpus's multi-fluid rule is the parent's; the case's fermion is one of the components and not a new one.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The chart is a decomposition of $\Xi$ and contains no $y$.</li>
+<li>The four densities depend on the potential's coefficients and not on $y$.</li>
+<li>The fifteen vorticities are the guidance equation's and contain no $y$.</li>
+<li>Continuity is an identity because the phase is quotiented by $\mathrm{U}(1)^{4}$.</li>
+<li>The fermion density $\xi^{\dagger}\xi$ contains no mass term.</li>
+<li>The fermion current's mass correction carries $\Xi_{0}$.</li>
+<li>$\bar\xi\xi$ is the only bilinear that ever coupled to the trace, and the case removes that coupling.</li>
+<li>The trace direction still has its scalar fluid; it has no fermionic moment.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's fluid equations are the parent's. The scalar's four densities and fifteen vorticities come from the eigenvalue chart, which contains no Yukawa coefficient, and continuity is an identity because the phase is quotiented. The fermionic moments contain $y$, and their one change is the substitution of $\Xi_{0}$ for $\Xi$ and the trace term. The only bilinear that ever saw the trace direction is $\bar\xi\xi$, and the case removes its trace coupling — so the trace direction keeps its scalar fluid and loses its fermionic one.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\rho_{k}$</td>
+<td>the four densities, the eigenvalues of $\Xi$</td>
+</tr>
+<tr>
+<td>$U_{\mathrm{frm}}$</td>
+<td>the frame, twelve physical parameters</td>
+</tr>
+<tr>
+<td>$\Omega_{\imath,kl}$</td>
+<td>the fifteen vorticities</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi$</td>
+<td>the scalar density, the only trace-coupled bilinear</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-force-on-a-trajectory-in-the-traceless-yukawa-case.html">The Force on a Trajectory in the Traceless-Yukawa Case</a>. The guidance equation's trajectory.</li>
+<li><a href="the-thermodynamics-of-the-traceless-yukawa-case.html">The Thermodynamics of the Traceless-Yukawa Case</a>. The bath built on these densities.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

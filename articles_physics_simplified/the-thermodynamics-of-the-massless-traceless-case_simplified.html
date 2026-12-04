@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Thermodynamics of the Massless-Traceless Case: A Radiation-Like Fifteen and a Boltzmann-Suppressed Trace (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The species list and the count of degrees of freedom are the parent&#x27;s; what changes is which species are relativistic. The fifteen are massless and…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-thermodynamics-of-the-massless-traceless-case-a-radiation-like-fifteen-and-a-boltzmann-suppressed-trace-simplified"><strong>The Thermodynamics of the Massless-Traceless Case: A Radiation-Like Fifteen and a Boltzmann-Suppressed Trace (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-thermodynamics-of-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The species list and the count of degrees of freedom are the parent's; what changes is which species
+are relativistic. The fifteen are massless and radiation-like at every temperature, the trace is separated by a
+gap $2\sqrt{\mu_{s}}$ and Boltzmann-suppressed below it, and the two form two baths coupled only through
+$\lambda_{3}$ and the loop.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-count">1. The count</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>species</th>
+<th>states</th>
+<th>at $T\gg2\sqrt{\mu_{s}}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections</td>
+<td>$30$</td>
+<td>in</td>
+</tr>
+<tr>
+<td>fifteen scalars</td>
+<td>$15$</td>
+<td>in, massless</td>
+</tr>
+<tr>
+<td>one trace</td>
+<td>$1$</td>
+<td>in, massive</td>
+</tr>
+<tr>
+<td>eight Weyl</td>
+<td>$16$</td>
+<td>in, massless at $\Xi=0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>$$
+g_{*}=30+15+1+\tfrac78\times16=60,\qquad \text{below the gap }59 .
+$$</p>
+<p>The trace's one degree of freedom is the only place the deletion shows up in the count.</p>
+<h3 id="2-which-species-leave">2. Which species leave</h3>
+<p>In the parent the fifteen leave at $T\sim\sqrt{\mu_{\Xi}}$ and the trace at $2\sqrt{\mu_{s}}$; here only the
+trace leaves. The case's low-temperature bath is larger by fifteen bosonic degrees of freedom and stays
+radiation-like down to the generated scale.</p>
+<h3 id="3-two-baths">3. Two baths</h3>
+<p>The fifteen and the trace do not mix at tree level ($\operatorname{tr}\Xi_{0}=0$). They exchange energy only
+through $\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi_{0}^{2}$ and the loop, so equilibration is
+slow and a single temperature is an approximation whose error is the coupling.</p>
+<h3 id="4-the-equation-of-state">4. The equation of state</h3>
+<ul>
+<li>Fifteen: $p=\rho/3$, traceless stress — the thermodynamic face of classical scale invariance.</li>
+<li>Trace: $p\simeq\rho/3$ only when relativistic; below the gap $n\propto T^{3/2}e^{-m/T}$, $m=2\sqrt{\mu_{s}}$.</li>
+</ul>
+<h3 id="5-the-vacuum-energy">5. The vacuum energy</h3>
+<p>$$
+V_{\text{eff}}(\phi_{*})=-\tfrac12A\phi_{*}^{4}
+$$</p>
+<p>is negative and entirely loop-generated. The parent has a tree vacuum energy; the case has none, and a
+thermodynamics that set the vacuum energy to zero would discard the case's own scale.</p>
+<h3 id="6-the-trace-identity">6. The trace identity</h3>
+<p>Classically $T^{\mu}_{\ \mu}=0$ on the traceless surface and $2\mu_{s}s^{2}$ off it; the anomaly is the entire
+trace there.</p>
+<h3 id="6-the-numbers">6. The numbers</h3>
+<p>$$
+\rho_{15}=\frac{\pi^{2}}{2}T^{4},\qquad p_{15}=\frac{\pi^{2}}{6}T^{4},\qquad
+p_{m}=\frac{m^{4}}{2\pi^{2}}\frac{K_{2}(x)}{x^{2}},\quad x=\frac{m}{T},
+$$</p>
+<p>with $m=2\sqrt{\mu_{s}}$. The equation of state is a one-parameter interpolation between $w=\tfrac13$ and
+$w=0$, the parameter being $m/T$.</p>
+<h3 id="7-the-baths-are-in-equilibrium">7. The baths are in equilibrium</h3>
+<p>The coupling rate $\Gamma\sim\lambda_{1}^{2}T/16\pi$ beats the expansion rate throughout the regime where the
+case is defined, so "two baths" is bookkeeping and not decoupling. The trace's freeze-out transfers entropy, by
+$\Delta s/s\sim(m/T)^{2}e^{-m/T}$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Species list unchanged: $30+15+1+16$ states.</li>
+<li>$g_{*}=60$ above the gap, $59$ below.</li>
+<li>Fifteen radiation-like; trace suppressed by $e^{-2\sqrt{\mu_{s}}/T}$.</li>
+<li>Vacuum energy $-\tfrac12A\phi_{*}^{4}$.</li>
+<li>Classical trace zero on the surface.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The bath is the same list with the roles of the massive and massless exchanged: fifteen radiation-like scalars
+and one suppressed trace.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

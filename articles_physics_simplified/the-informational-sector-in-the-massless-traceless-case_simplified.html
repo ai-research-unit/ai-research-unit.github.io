@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Informational Sector in the Massless-Traceless Case: The Same Grading and a Degenerate Ground State (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The grading, the Gelfand space and the three densities&#x27; definitions are the parent&#x27;s, because the case deletes a coefficient and not a generator or…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-informational-sector-in-the-massless-traceless-case-the-same-grading-and-a-degenerate-ground-state-simplified"><strong>The Informational Sector in the Massless-Traceless Case: The Same Grading and a Degenerate Ground State (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-informational-sector-in-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The grading, the Gelfand space and the three densities' definitions are the parent's, because the case
+deletes a coefficient and not a generator or an invariant. What moves is the state's low-energy support: fifteen
+directions cost nothing, so the maximally mixed state on the adjoint is degenerate with the vacuum.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-grading-cannot-move">1. The grading cannot move</h3>
+<p>It is defined on $\mathfrak{su}(4)$'s fifteen generators, and all fifteen survive: they appear in the curvature,
+the covariant derivatives and the gauge vertices. A case that removed a generator would move it; this one removes
+a coefficient.</p>
+<h3 id="2-the-gelfand-space-cannot-move">2. The Gelfand space cannot move</h3>
+<p>The four invariants $\operatorname{tr}\Xi$, $\operatorname{tr}\Xi^{2}$, $\operatorname{tr}\Xi^{3}$,
+$\operatorname{tr}\Xi^{4}$ are unchanged, so the space and the support of the measure are the parent's. What
+changes is the <em>weight</em> on the trace coordinate, which is Boltzmann-suppressed.</p>
+<h3 id="3-the-three-densities-same-definition-different-value">3. The three densities: same definition, different value</h3>
+<ul>
+<li><strong>Composition</strong>: unchanged, built from state and grading.</li>
+<li><strong>Entanglement</strong>: the definition is the grading's; the value moves, because the adjoint block can be maximally
+  mixed at zero energy cost. In the parent that costs $\mu_{\Xi}$ per direction.</li>
+<li><strong>Entropy</strong>: the leading count is the parent's — $16$ scalars, $30$ polarisations, $16$ fermion states — so the
+  area coefficient is unchanged. Degeneracy changes which configurations are cheap, not how many there are.</li>
+</ul>
+<h3 id="4-the-informational-face-of-the-flat-direction">4. The informational face of the flat direction</h3>
+<p>The vacuum is a manifold, not a point. The entropy of "which vacuum" is the logarithm of the number of degenerate
+vacua, cut off by the generated scale — the same object the effective potential lifts.</p>
+<h3 id="5-no-new-carrier">5. No new carrier</h3>
+<p>The case adds no field, so no channel is added. "More states at low energy" is not "more states".</p>
+<h3 id="6-the-support-in-one-formula">6. The support, in one formula</h3>
+<p>With $g_{*}=15$ below the trace's mass and $16$ above,</p>
+<p>$$
+\rho(T)=\frac{\pi^{2}}{30}g_{*}(T)T^{4},\qquad g_{*}(T)=15+f\Bigl(\frac{2\sqrt{\mu_{s}}}{T}\Bigr),
+$$</p>
+<p>and the step is sharp because the degeneracy is exact. A degeneracy that is exact gives a step; an approximate
+one gives a slope.</p>
+<h3 id="7-the-gelfand-space-is-two-dimensional-on-the-hyperplane">7. The Gelfand space is two-dimensional on the hyperplane</h3>
+<p>By Cayley–Hamilton, on the traceless hyperplane the invariants are $\operatorname{tr}\Xi_{0}^{2}$ and
+$\det\Xi_{0}$ — two, not three. So the case's informational sector is simpler than the parent's by exactly one
+direction, and the determinant carries the whole shape.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Grading: fifteen generators, all present.</li>
+<li>Invariants: four, unchanged.</li>
+<li>Densities: same definitions, moved values.</li>
+<li>Entropy count: $16+30+16$, unchanged.</li>
+<li>Degeneracy: fifteen directions at zero cost.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The informational skeleton is untouched; its occupation numbers are not, and the degenerate vacuum is the
+informational name for the choice the loop has to make.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

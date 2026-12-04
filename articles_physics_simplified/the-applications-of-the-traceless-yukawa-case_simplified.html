@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of the Traceless-Yukawa Case: The Gauge and Scalar--Yukawa Processes That Survive (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case keeps six of the parent&#x27;s seven interaction types outright and keeps the seventh with one structure instead of two. The classification…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-the-traceless-yukawa-case-the-gauge-and-scalar-yukawa-processes-that-survive-simplified"><strong>The Applications of the Traceless-Yukawa Case: The Gauge and Scalar--Yukawa Processes That Survive (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-applications-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case keeps six of the parent's seven interaction types outright and keeps the seventh with one structure instead of two. The classification rule is one sentence: a process is absent iff every diagram for it carries the trace-Yukawa vertex. That vertex is zero identically, because the scalar's trace direction is fermion-blind, so the absence is structural and not a suppression.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-seven-types-and-where-they-land">1. The seven types, and where they land</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>type</th>
+<th>process</th>
+<th>survives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$AAA$</td>
+<td>gauge scattering, splitting</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$AAAA$</td>
+<td>four-gauge contact</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\bar\xi A\xi$</td>
+<td>Compton, annihilation, bremsstrahlung</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$A\Xi\Xi$</td>
+<td>scalar–gauge scattering</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$AA\Xi\Xi$</td>
+<td>two-gauge–two-scalar contact</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\Xi^{4}$</td>
+<td>scalar scattering</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\Xi$</td>
+<td>Yukawa emission, exchange, annihilation</td>
+<td>yes, one structure</td>
+</tr>
+</tbody>
+</table></div>
+<p>The five connection types survive because $g_{4}\neq0$. The quartic survives because no quartic coefficient is a Yukawa coefficient. The Yukawa type survives through the $\mathbf{15}$ contraction.</p>
+<h3 id="2-why-the-type-count-stays-seven">2. Why the type count stays seven</h3>
+<p>Rows $10$ and $11$ are one vertex type: one fermion pair, one scalar. Deleting a row of a pair leaves the type. The row count falls to ten; the type count does not move.</p>
+<h3 id="3-the-rule-and-why-it-is-exact">3. The rule, and why it is exact</h3>
+<p>The trace-Yukawa vertex couples the fermion pair to $\operatorname{tr}\Xi$. The projector $\Xi_{0}$ annihilates $\mathbb 1$, so a scalar leg along the trace has coupling <em>exactly</em> zero. There is no small parameter, so there is nothing to expand and nothing to cancel.</p>
+<p>Three consequences:</p>
+<ol>
+<li>No Yukawa vertex at all $\Rightarrow$ present, unchanged.</li>
+<li>Only $\mathbf{15}$-contracted Yukawa vertices $\Rightarrow$ present, with $\Xi_{0}$ for $\Xi$.</li>
+<li>Only route through the trace contraction $\Rightarrow$ absent.</li>
+</ol>
+<h3 id="4-fifteen-polarizations-not-sixteen">4. Fifteen polarizations, not sixteen</h3>
+<p>$\xi\to\xi+\Xi$ is present for the fifteen traceless polarizations and absent for the trace one. A reader who counts sixteen fermion–scalar vertices and expects one to be small will be wrong: one is zero.</p>
+<h3 id="5-what-is-absent-and-what-only-looks-absent">5. What is absent, and what only looks absent</h3>
+<p>The elementary emission of a trace quantum by a fermion pair is absent. A loop process in which two traceless scalars recombine into a trace quantum is <em>present</em> — it is built from two $\mathbf{15}$ vertices and $\lambda_{3}$ or $\lambda_{4}$, and it is a different process at a different order.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>interaction types</td>
+<td>$7$, unchanged</td>
+</tr>
+<tr>
+<td>written rows</td>
+<td>$10$</td>
+</tr>
+<tr>
+<td>Yukawa structures</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>gauge vertices changed</td>
+<td>none</td>
+</tr>
+<tr>
+<td>absent processes</td>
+<td>those whose only Yukawa route is the trace vertex</td>
+</tr>
+<tr>
+<td>fermion–scalar polarizations</td>
+<td>$15$ of $16$</td>
+</tr>
+</tbody>
+</table></div>
+<p>No cross section is recomputed. The parent's amplitudes stand with $\Xi_{0}$ substituted for $\Xi$.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

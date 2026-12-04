@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly and the Axioms of the Traceless-Yukawa Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The parent&#x27;s BRST system, Ward identities, anomaly cancellation and axioms all survive, because they are statements about the gauge sector and the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-the-traceless-yukawa-case-simplified"><strong>The Gauge Identity, the Anomaly and the Axioms of the Traceless-Yukawa Case (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The parent's BRST system, Ward identities, anomaly cancellation and axioms all survive, because they are statements about the gauge sector and the algebra. The one substantive change is the Yukawa block's parameter count: three numbers become one, and with the relative phase goes the matter sector's only $CP$-violating parameter.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-brst-is-untouched">1. BRST is untouched</h3>
+<p>$s^{2}=0$ follows from the algebra's Jacobi identity and the ghost assignment. The gauge fixing and the Faddeev–Popov determinant are the parent's. The Yukawa term is a gauge singlet,</p>
+<p>$$
+s\bigl(y\,\bar\xi\,\Xi_{0}\,\xi\bigr)=0,
+$$</p>
+<p>so deleting one singlet cannot break a symmetry the other singlet preserved. No physical state is removed, because no state was created by a Yukawa row.</p>
+<h3 id="2-the-ward-identities">2. The Ward identities</h3>
+<p>$$
+k_{\mu}\Gamma^{\mu}(p+k,p)=S_{F}^{-1}(p+k)-S_{F}^{-1}(p),
+\qquad
+S_{F}^{-1}=i p\!\!\!/\,+y\Xi_{0}.
+$$</p>
+<p>The mass term cancels in the difference. For the scalar's identity, $[t_{a},\Xi_{0}]=[t_{a},\Xi]$, so both sides are the parent's with the trace direction absent.</p>
+<h3 id="3-the-anomaly">3. The anomaly</h3>
+<p>The cubic anomaly is $\operatorname{tr}(\{T^{a},T^{b}\}T^{c})$ over the fermion content, which is unchanged, so it cancels. A Yukawa vertex is not a gauge current, so deleting a Yukawa row cannot create or remove an anomaly.</p>
+<h3 id="4-the-axial-current">4. The axial current</h3>
+<p>$$
+\partial_{\mu}j^{\mu}_{5}=2i\,\bar\xi\,M\gamma_{5}\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon^{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
+\qquad
+M=y\Xi_{0}.
+$$</p>
+<p>The mass term is traceless, so the trace direction contributes nothing. In the parent the trace piece was present.</p>
+<h3 id="5-the-parameter-count-and-math7">5. The parameter count and $CP$</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>the parent</th>
+<th>the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\lvert y\rvert$</td>
+<td>yes</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>$\lvert y'\rvert$</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>$\arg(y'/y)$</td>
+<td>yes</td>
+<td>no</td>
+</tr>
+<tr>
+<td>matter $CP$ parameter</td>
+<td>one</td>
+<td>none</td>
+</tr>
+<tr>
+<td>remaining $CP$-odd angle</td>
+<td>$\theta_{4}$</td>
+<td>$\theta_{4}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>A single coefficient's phase is removable by the axial rotation; a relative phase is not. With one coefficient there is no relative phase, so the matter sector has no $CP$-violating parameter.</p>
+<p>Qualification: this is a statement about the Yukawa block. $\theta_{4}$ and the scalar potential's real coefficients can still combine into $CP$-odd observables, which the case does not compute.</p>
+<h3 id="6-unitarity">6. Unitarity</h3>
+<p>$M$ is Hermitian at every point of field space, so the poles are on the real axis and the norm is positive. Deleting a Hermitian mass structure cannot produce a ghost.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>identity</th>
+<th>survives</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>BRST nilpotency</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>fermion Ward identity</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>scalar Ward identity</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>cubic anomaly cancellation</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>unitarity</td>
+<td>yes</td>
+</tr>
+<tr>
+<td>matter $CP$ phase</td>
+<td>no, by absence of a second modulus</td>
+</tr>
+</tbody>
+</table></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

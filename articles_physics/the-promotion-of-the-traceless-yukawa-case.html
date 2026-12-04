@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Traceless-Yukawa Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. Promotion turns the classical density into a quantum theory: mode expansions, the gauge-fixed action, the ghost, the Fock space. What does…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-traceless-yukawa-case"><strong>The Promotion of the Traceless-Yukawa Case</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-promotion-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Promotion turns the classical density into a quantum theory: mode expansions, the gauge-fixed action, the ghost, the Fock space. What does the deletion of the trace-Yukawa row change in that passage?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{nothing in the promotion, and one thing in the two-point sector: the fermion propagator carries one mass insertion, }y\Xi_{0},\text{ instead of two.}\;}
+$$</p>
+<p><strong>Why so little.</strong> The promotion is built from the kinetic rows, the gauge fixing and the Faddeev–Popov determinant. None of those is a Yukawa row. The ghosts come from the gauge slice, which exists because fifteen connections need one; the Fock space comes from the kinetic terms; the mode expansions come from the free parts. The Yukawa block enters the promotion only in the two-point function, and the case's block has one structure.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$. The promotion is the parent's and is not re-derived.</p>
+<p><strong>Position.</strong> The promotion stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>. A connector: it states the section's content in the case's terms.</p>
+<h2 id="what-the-promotion-is-built-from">What the Promotion Is Built From</h2>
+<p><strong>The mode expansions.</strong> Fifteen connections, eight Weyl fields, one Hermitian scalar. Each carrier is expanded in the flat-space modes of its kinetic term, with the polarizations of its little group. The case keeps every kinetic term, so every expansion is the parent's.</p>
+<p><strong>The gauge-fixed action.</strong> Fifteen connections need a gauge slice, so the fixing with $\zeta$ stays. The Faddeev–Popov determinant is built from the gauge variation of the slice, which depends on the connection and not on the scalar, so it is the parent's.</p>
+<p><strong>The ghosts.</strong> Fifteen Grassmann fields, one per generator, with the parent's ghost action. The count is fifteen because the adjoint is fifteen, and no Yukawa coefficient is involved.</p>
+<p><strong>The Fock space.</strong> Built from the free parts: the gauge oscillators, the fermion oscillators, the scalar oscillators. The free parts are rows $1$, $2$ and $3$, unchanged.</p>
+<p><strong>What is not in the list.</strong> The Yukawa block. It is an interaction, and an interaction does not enter the promotion except through the two-point sector it corrects.</p>
+<h2 id="the-two-point-sector">The Two-Point Sector</h2>
+<p><strong>The parent's inverse propagator.</strong> For the fermion pair,</p>
+<p>$$
+S_{F}^{-1}(p)=i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}+y\,\Xi+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1,
+$$</p>
+<p>with the two structures in the mass slot.</p>
+<p><strong>The case's.</strong> Setting $y'=0$ and keeping the projector,</p>
+<p>$$
+S_{F}^{-1}(p)=i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}+y\,\Xi_{0}
+=\bigl(iD\!\!\!/\,\big|_{\text{free}}\bigr)+y\,\Xi_{0}.
+$$</p>
+<p>One structure, traceless.</p>
+<p><strong>What the number of insertions means.</strong> A two-point function with two structures can mix them: the trace piece and the traceless piece enter with independent coefficients, and the propagator's mass eigenvalues depend on both. With one structure there is nothing to mix, and the eigenvalues are those of $y\Xi_{0}$ alone — on the reference direction, $-3yv$ and $+yv$ three times.</p>
+<p><strong>What it does not mean.</strong> It does not mean the propagator is simpler in momentum space; the momentum dependence is the parent's. It means the mass matrix is a projector times one number, and the projector's properties — tracelessness, invariance under the trace shift — pass to the propagator unchanged.</p>
+<p><strong>Above the symmetric point.</strong> At $\Xi=0$ both the parent's and the case's inverse propagators are $iD\!\!\!/$ and the eight Weyl fields are massless. The difference appears only at $\Xi\neq0$, where the case's mass term is the traceless part.</p>
+<h2 id="carrier-by-carrier">Carrier by Carrier</h2>
+<p><strong>The promotion is four canonical quantisations, and none of them sees the Yukawa block.</strong></p>
+<p><strong>The connections.</strong> The conjugate momentum to $A_{a,\imath}$ is $E_{a,\imath}=F_{a,t\imath}$, and the bracket is the canonical one. The commutator is non-abelian: $[A_{a,\imath}(x),E_{b,\jmath}(y)]=i\delta_{ab}\delta_{\imath\jmath}\delta^{3}(x-y)$ with the labels not mixing at the level of the bracket, but the Hamiltonian carries $f_{abc}$ through the curvature, so the algebra of the fields is the parent's.</p>
+<p><strong>The ghosts.</strong> Fifteen Grassmann fields with the parent's ghost action, which carries $f_{abc}\bar c_{a}A_{b}c_{c}$. The ghost's anticommutator is free; its dynamics are not. This is the stage's sharpest difference from the force-free sibling, where the ghosts are free and the determinant is a constant.</p>
+<p><strong>The Weyl fields.</strong> Eight two-component fields with the kinetic term $\bar\xi\,i\!\!\not\!D\xi$, quantised with the free fermionic anticommutator. The covariant derivative keeps $g_{4}$, so the fermion–connection vertex is present and the fermion's dispersion in a background is the parent's.</p>
+<p><strong>The scalar.</strong> One Hermitian matrix with $\tfrac12\operatorname{tr}(D\Xi)^{2}-V(\Xi)$, quantised with the free bosonic commutator. Its sixteen real components split $15+1$ in the <em>free</em> spectrum, at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$; the split is the content's and not the value's.</p>
+<p><strong>What is absent from all four.</strong> Any $y$ or $y'$. The quantisation of a carrier uses its quadratic part, and the Yukawa block is cubic in the fields.</p>
+<h2 id="the-ghost-is-not-free-here">The Ghost Is Not Free Here</h2>
+<p><strong>The statement, and why it is worth a section.</strong> In the force-free category the ghost operator is fifteen copies of the d'Alembertian, its determinant is a field-independent constant, and the ghost is bookkeeping. In this case the ghost operator is</p>
+<p>$$
+\mathcal O_{\mathrm{gh}}=\Box-g_{4}f_{abc}A_{b,\imath}\partial_{\imath},
+$$</p>
+<p>which depends on the connection, so the determinant is a functional of $A$ and the ghost propagates in the background. The case inherits the parent's ghost sector in full: the ghost–connection vertex, the ghost's wave-function renormalisation, and the Gribov-type ambiguity that comes with a non-abelian slice.</p>
+<p><strong>Why the deletion does not reach it.</strong> The ghost is generated by the gauge slice, and the slice is a condition on fifteen connections. The matter sector contributes to the ghost only through the gauge variation of the matter fields, and that variation is a covariant derivative with $g_{4}$ and no Yukawa.</p>
+<p><strong>The consequence for the reader.</strong> A reader who arrives from the force-free category will expect the case's quantum theory to be as easy as the sibling's. It is not: the case is the parent's gauge sector with a shortened matter sector, so every difficulty located in the gauge sector — the ghost, the Gribov copy, the constrained measure — remains.</p>
+<p><strong>The one place the matter sector enters.</strong> Through the fermion determinant, which is the chain article's subject.</p>
+<h2 id="the-mode-expansions-and-the-count">The Mode Expansions and the Count</h2>
+<p><strong>The four expansions, with the counts.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>carrier</th>
+<th>expansion</th>
+<th>polarisations or components</th>
+<th>states</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen connections</td>
+<td>$A_{a,\imath}=\sum_{s}\int\widetilde{dk}\,\bigl(a_{a,s}\varepsilon^{s}_{\imath}e^{-ikx}+a^{\dagger}_{a,s}\varepsilon^{s*}_{\imath}e^{ikx}\bigr)$</td>
+<td>two transverse per label</td>
+<td>$30$</td>
+</tr>
+<tr>
+<td>fifteen ghosts</td>
+<td>$c_{a}=\int\widetilde{dk}\,\bigl(c_{a}e^{-ikx}+c^{\dagger}_{a}e^{ikx}\bigr)$</td>
+<td>one anticommuting scalar</td>
+<td>$15$, a measure</td>
+</tr>
+<tr>
+<td>eight Weyl fields</td>
+<td>$\xi_{i}=\sum_{s}\int\widetilde{dk}\,\bigl(b_{i,s}u^{s}e^{-ikx}+d^{\dagger}_{i,s}v^{s}e^{ikx}\bigr)$</td>
+<td>two helicities per field</td>
+<td>$16$</td>
+</tr>
+<tr>
+<td>scalar matrix</td>
+<td>$\Xi=\int\widetilde{dk}\,\bigl(\alpha e^{-ikx}+\alpha^{\dagger}e^{ikx}\bigr)$</td>
+<td>sixteen real</td>
+<td>$16$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Sixty-two states.</strong> Thirty transverse connections, sixteen fermions, sixteen scalars. The longitudinal and timelike connections are removed by the fixing and the ghosts are the record of the removal.</p>
+<p><strong>Which of the sixty-two carry a mass.</strong> None of the connections, the fermions only at $\Xi\neq0$ and then with the eigenvalues of $y\Xi_{0}$, the scalars at $\mu_{\Xi}$ and $\mu_{\Xi}+4\mu_{s}$. The promotion's output is a mass spectrum that is the parent's except for the fermion rows, and the fermion rows are the case's one number.</p>
+<p><strong>Why the count is unchanged.</strong> The mode content is set by the representations and the kinetics, and the deletion removes neither. A shortened <em>row list</em> is not a shortened <em>field list</em>: that is the whole point of the case being a value and not a truncation.</p>
+<h2 id="ghost-number-and-nilpotency">Ghost Number and Nilpotency</h2>
+<p><strong>The BRST charge is the parent's.</strong> It contains $f_{abc}$ and the fifteen ghosts, and it closes on the fields through the algebra. Nothing in it contains a Yukawa coefficient.</p>
+<p><strong>Nilpotency still uses Jacobi.</strong> In the force-free sibling nilpotency follows from the anticommutativity of independent ghosts alone, because the ghost transforms to nothing. Here the ghost transforms to $-\tfrac12 g_{4}f_{abc}c_{b}c_{c}$, and $Q^{2}=0$ requires the Jacobi identity. So the case's nilpotency is a non-trivial check and not a triviality — inherited from the parent, and inherited because the algebra is inherited.</p>
+<p><strong>The ghost numbers.</strong> $+1$ for $c$, $-1$ for $\bar c$, $0$ for $A$ and for the matter fields. The physical states are the cohomology at ghost number zero; its count is thirty for the gauge sector, obtained by algebra, which is the same thirty the constraint gives.</p>
+<p><strong>What the deletion would have to touch to matter here.</strong> It would have to change a field's transformation. It cannot: the BRST operator acts on the matter fields through their gauge transformations, $\delta\xi\propto g_{4}A_{a}t_{a}\xi$ and $\delta\Xi\propto g_{4}[A_{a}t_{a},\Xi]$, and the Yukawa block is a gauge singlet that appears in no transformation at all. A coefficient of a singlet operator is invisible to an operator that is built from transformations — which is why the ghost sector cannot see $y$ or $y'$, and why this section's checks are the parent's checks rather than the case's.</p>
+<h2 id="the-fermion-propagator-written">The Fermion Propagator, Written</h2>
+<p><strong>The inversion, done once.</strong> With $D$ replaced by $\partial$ in the free theory,</p>
+<p>$$
+S_{F}(p)=\bigl(p\!\!\!/\,+y\Xi_{0}\bigr)^{-1}=\frac{-p\!\!\!/\,+y\Xi_{0}}{p^{2}+\mathbb M^{2}},
+\qquad \mathbb M=y\Xi_{0},
+$$</p>
+<p>because $\mathbb M$ commutes with $p\!\!\!/$ — the mass matrix acts on flavour and the momentum on spin. The denominator is a matrix in flavour, and the propagator is its inverse there.</p>
+<p><strong>The spectral form.</strong> In the flavour basis where $\Xi_{0}$ is diagonal, the propagator is diagonal too:</p>
+<p>$$
+S_{F}(p)=\sum_{i=1}^{4}\frac{-p\!\!\!/\,+m_{i}}{p^{2}+m_{i}^{2}}\;P_{i},
+\qquad P_{i}=\lvert i\rangle\langle i\rvert,
+$$</p>
+<p>with $m_{i}$ the eigenvalues. So the case's propagator is a sum of four free propagators with four masses and four projectors, and the projectors are the flavour lines'. On $D$: one at $m=-3yv$, three at $m=+yv$.</p>
+<p><strong>Why the residues are positive.</strong> The denominator's pole is at $p^{2}=-m_{i}^{2}$, and the residue is $-p\!\!\!/\,+m_{i}$ projected; the norms are positive because $\mathbb M$ is Hermitian. A reader who worries that a negative eigenvalue could produce a ghost should see that the sign of $m_{i}$ is not the sign of the residue's norm — the norm depends on $m_{i}^{2}$ and on the projector, both of which are positive.</p>
+<p><strong>What the trace does here.</strong> Nothing: $t$ does not appear in the denominator or in the projectors, because $\mathbb M$ does not. The propagator is the promotion's one changed object, and its change is one rule — $\Xi\to\Xi_{0}$ in the mass slot — with no kinematic consequence.</p>
+<p><strong>The compare with the parent.</strong> The parent's propagator has a denominator $p^{2}+(y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1)^{2}$, whose square mixes the trace and the traceless structures. In the case there is nothing to mix, and the four projectors are the eigenvalues' alone.</p>
+<h2 id="what-the-promotion-does-not-do">What the Promotion Does Not Do</h2>
+<p><strong>It does not change the ghost count.</strong> The count is the adjoint's fifteen, and the adjoint is unchanged.</p>
+<p><strong>It does not change the Fock space's grading.</strong> The fermion oscillators carry the quartet index; the gauge oscillators carry the adjoint; the scalar oscillators carry the fifteen plus the trace. All three are the parent's, and the case's only statement is that the fermion oscillators couple to fifteen of the sixteen scalar oscillators.</p>
+<p><strong>It does not need $y'$ for anything.</strong> No step of the promotion contains $y'$. A reader who expects the deletion to simplify the ghost sector will not find it simplified: it was never involved.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The gauge fixing remains, because fifteen connections need a slice.</li>
+<li>The Faddeev–Popov determinant depends on the connection and not on the scalar, so it is unchanged.</li>
+<li>The ghost count is fifteen, the adjoint's dimension.</li>
+<li>The free parts are rows $1$, $2$ and $3$, all kept.</li>
+<li>The fermion inverse propagator carries $y\Xi_{0}$ and not $y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$.</li>
+<li>At $\Xi=0$ both the parent's and the case's fermions are massless.</li>
+<li>The mass eigenvalues on $D$ are $-3yv$ and $+yv$ three times, because there is one structure to diagonalize.</li>
+<li>No step of the promotion contains $y'$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The promotion is the parent's in every step: the mode expansions, the gauge-fixed action, the fifteen ghosts, the Fock space. The deletion touches only the fermion two-point sector, where one mass structure replaces two, so the propagator's mass matrix is $y\Xi_{0}$ and its properties are the projector's. Nothing in the promotion depends on $y'$, and the ghost count and the Fock-space grading are unchanged.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\zeta$</td>
+<td>the gauge parameter of the fixing</td>
+</tr>
+<tr>
+<td>$c_{a}$, $\bar c_{a}$</td>
+<td>the fifteen ghosts and antighosts</td>
+</tr>
+<tr>
+<td>$S_{F}^{-1}(p)$</td>
+<td>the inverse fermion propagator</td>
+</tr>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>the traceless projector in the mass slot</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-chain-of-the-traceless-yukawa-case.html">The Chain of the Traceless-Yukawa Case</a>. What the promoted theory's fermion determinant does.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

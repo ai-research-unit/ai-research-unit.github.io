@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Equations of the Massless-Traceless Case: Four Densities Without a Mass Term (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The chart is the parent&#x27;s — four densities, twelve frame parameters, fifteen vorticities. The only equation that moves is the densities&#x27;: the term…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-equations-of-the-massless-traceless-case-four-densities-without-a-mass-term-simplified"><strong>The Fluid Equations of the Massless-Traceless Case: Four Densities Without a Mass Term (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fluid-equations-of-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The chart is the parent's — four densities, twelve frame parameters, fifteen vorticities. The only
+equation that moves is the densities': the $-\mu_{\Xi}\rho_{k}$ term is gone, so the fifteen directions are
+pressure-only with amplitude-dependent frequency, and the trace's combination keeps its gap $4\mu_{s}$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-chart-is-untouched">1. The chart is untouched</h3>
+<p>$$
+\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger},\qquad P=\operatorname{diag}(\rho_{1},\dots,\rho_{4}),
+$$</p>
+<p>a decomposition of the <em>field</em>, independent of every coefficient. Four densities, twelve frame parameters,
+fifteen vorticities.</p>
+<h3 id="2-the-vorticities-contain-no-coefficient">2. The vorticities contain no coefficient</h3>
+<p>$$
+\Omega_{\imath,kl}=\frac{[U_{\mathrm{frm}}^{\dagger}D_{\imath}\Xi\,U_{\mathrm{frm}}]_{kl}}{\rho_{l}-\rho_{k}},
+\qquad k\neq l,
+$$</p>
+<p>fifteen of them, unchanged. Continuity is an identity, because the four phases are quotiented.</p>
+<h3 id="3-the-densities-lose-their-linear-term">3. The densities lose their linear term</h3>
+<p>$$
+\partial_{\imath}\partial^{\imath}\rho_{k}+\frac{\partial V}{\partial\rho_{k}}=0,
+\qquad
+\frac{\partial V}{\partial\rho_{k}}\ \text{is a quartic polynomial at }\mu_{\Xi}=0 .
+$$</p>
+<p>The parent's $\omega^{2}\sim\mu_{\Xi}+\lambda\rho^{2}$ becomes $\omega^{2}\sim\lambda\rho^{2}$: quartic, not
+harmonic, with a frequency that vanishes with the amplitude.</p>
+<h3 id="4-one-density-is-gapped">4. One density is gapped</h3>
+<p>The trace's combination keeps $4\mu_{s}$, so it oscillates at $2\sqrt{\mu_{s}}$ at zero amplitude while the other
+three do not oscillate at all in the small-amplitude limit. Fifteen massless directions in all.</p>
+<h3 id="5-a-fluid-with-no-scale-cannot-choose-its-density">5. A fluid with no scale cannot choose its density</h3>
+<p>The fifteen's pressure vanishes with the density, so there is no stiffness scale in the fluid. The amplitude is
+the loop's, as in the potential's language.</p>
+<h3 id="6-two-limits">6. Two limits</h3>
+<ul>
+<li><strong>Small amplitude</strong>: harmonic for the trace, quartic for the fifteen — the case differs from the parent here.</li>
+<li><strong>Large amplitude</strong>: the quartics dominate both, and the two fluids coincide.</li>
+</ul>
+<h3 id="7-at-the-boundary">7. At the boundary</h3>
+<p>the flat manifold on the cone's edge is a set of stationary configurations: the fluid can sit anywhere on it at tree level, which is
+the flat direction in the chart's language.</p>
+<h3 id="5-the-charts-content">5. The chart's content</h3>
+<p>$$
+\varepsilon=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}+V,\qquad
+p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}-V,\qquad
+\rho_{a}=\phi^{2}\operatorname{tr}\bigl(\hat U[t_{a},\dot{\hat U}]\bigr).
+$$</p>
+<p>Amplitude and direction carry separate kinetic energies; the charge is the direction's angular momentum.</p>
+<h3 id="6-the-frequency">6. The frequency</h3>
+<p>$\omega^{2}=\tfrac12M(\hat U)\phi^{2}$: proportional to the amplitude, so the period grows as $1/\phi$. At the
+identity $\omega^{2}=\tfrac32\lambda_{1}\phi^{2}$; at $D$ a different curvature that depends on
+$\lambda_{1},\lambda_{2}$; on an edge zero, and the "oscillation" is a drift.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Chart, densities, frame, vorticities: the parent's.</li>
+<li>The densities' linear term is gone.</li>
+<li>Vorticities carry no coefficient.</li>
+<li>Trace density gapped at $4\mu_{s}$.</li>
+<li>Small-amplitude frequency $\propto\rho$; large-amplitude limit coincides with the parent's.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The fluid is the parent's with a cubic force instead of a linear one in fifteen directions, and a gapped trace.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

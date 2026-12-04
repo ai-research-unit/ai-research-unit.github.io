@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Massless-Traceless Case: Fifteen Massless Scalars and the Fock Space — Biquaternion Universe</title>
+  <meta name="description" content="The question. Promotion turns a classical solution into an operator on a Fock space. What happens to that construction when fifteen of the sixteen scalar…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-massless-traceless-case-fifteen-massless-scalars-and-the-fock-space"><strong>The Promotion of the Massless-Traceless Case: Fifteen Massless Scalars and the Fock Space</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-promotion-of-the-massless-traceless-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Promotion turns a classical solution into an operator on a Fock space. What happens to that
+construction when fifteen of the sixteen scalar modes have no mass?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the map is the parent's: the same ghosts, the same mode expansion, the same statistics; what changes is that fifteen oscillators have }\omega_{\mathbf k}=\lvert\mathbf k\rvert\text{ and the zero mode has }\omega_{0}=0.\;}
+$$</p>
+<p><strong>The three statements.</strong> First, nothing in the promotion procedure depends on a mass: the canonical
+commutation relation, the mode expansion, the ghost system and the statistics are the parent's characters for
+character. Second, the fifteen's oscillators are degenerate with $\omega_{\mathbf k}=\lvert\mathbf k\rvert$, so
+the one-particle space carries a fifteen-fold adjoint degeneracy at every momentum. Third, the $\mathbf k=0$
+mode of a massless field has zero frequency, so the vacuum is infinitely degenerate in that direction and the
+Fock construction describes fluctuations about <em>one</em> vacuum at a time — which is exactly why the case needs a
+separate statement about which vacuum, and why that statement is the effective potential's.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, canonical quantisation of the ten-row action. The
+procedure is the parent's and is cited.</p>
+<p><strong>Position.</strong> A connector of <em>Biquaternion Universe Primordial Model Massless-Traceless</em>. It states the parent's
+promotion and the two consequences of masslessness, and defers the procedure to the parent's promotion
+articles.</p>
+<h2 id="the-parents-map-unchanged">The Parent's Map, Unchanged</h2>
+<p><strong>The ghosts.</strong> Fifteen connections need a gauge slice, so the Faddeev–Popov determinant is there and the ghost
+pair is there, with the parent's interactions and the parent's parameter $\zeta$. Nothing about the scalar's
+mass enters the ghost sector: the determinant depends on the connection, and the connection is untouched.</p>
+<p><strong>The measure and the commutators.</strong> The equal-time commutators are the canonical ones for a matrix-valued
+scalar, a connection and a Weyl pair, and the $i$ of the commutator is the framework's independent axiom and not
+a derived object. The case does not touch it.</p>
+<p><strong>The mode expansion.</strong> For each of the sixteen real scalar components,</p>
+<p>$$
+\Xi(x)=\int\frac{d^{3}k}{(2\pi)^{3}}\frac{1}{\sqrt{2\omega_{\mathbf k}}}
+\Bigl(a_{\mathbf k}e^{-ikx}+a^{\dagger}_{\mathbf k}e^{ikx}\Bigr),
+\qquad
+\omega_{\mathbf k}^{2}=\mathbf k^{2}+m^{2},
+$$</p>
+<p>with $m^{2}=0$ fifteen times and $m^{2}=4\mu_{s}$ once, and with the adjoint index carried by the oscillators.</p>
+<p><strong>The statistics.</strong> Scalars are bosons, the Weyl pair is fermionic, and the ghost is fermionic with the wrong
+sign. All three are the parent's assignments, and none of them depends on a mass.</p>
+<h2 id="the-fifteen-fold-degeneracy">The Fifteen-Fold Degeneracy</h2>
+<p><strong>At every momentum.</strong> Since $m^{2}=0$ on the fifteen, $\omega_{\mathbf k}=\lvert\mathbf k\rvert$ on all of
+them, so the one-particle states at a given momentum form a fifteen-dimensional representation of
+$\mathrm{SU}(4)$ at one energy. That is the free spectrum's statement in the language of states: the adjoint
+multiplet is degenerate because the only invariant that could split it is absent.</p>
+<p><strong>What the degeneracy is not.</strong> It is not a symmetry of the vacuum in the sense of a broken phase. The vacuum
+is invariant under $\mathrm{SU}(4)$, the fifteen states fill one irreducible representation, and their degeneracy
+is the representation's dimension. A reader who reads the degeneracy as an "unbroken flavour symmetry with
+massless Goldstones" has the logic backwards: the states are degenerate because nothing broke, not because
+something did.</p>
+<p><strong>The trace's tower.</strong> The one massive tower has $\omega_{\mathbf k}=\sqrt{\mathbf k^{2}+4\mu_{s}}$, so it is
+separated from the fifteen by a gap $2\sqrt{\mu_{s}}$ at zero momentum and becomes degenerate with them only in
+the ultraviolet. That gap is the one scale the action has, and it belongs to a singlet.</p>
+<h2 id="the-zero-mode">The Zero Mode</h2>
+<p><strong>The frequency.</strong> At $\mathbf k=0$ the fifteen's oscillators have $\omega_{0}=0$. The mode expansion still
+makes sense, but the states it creates are degenerate with the vacuum: $a^{\dagger}_{\mathbf 0}$ costs no
+energy, and the "one-particle" state at zero momentum is another vacuum.</p>
+<p><strong>The consequence for the Fock construction.</strong> A Fock space is built about a chosen vacuum. When a direction in
+field space costs no energy, the choice of vacuum is a choice of where in that direction one sits, and the
+Fock space describes fluctuations about that choice and not about the others. The case's classical analysis
+said the same thing from the other side: the potential has a flat manifold on an edge of the bounded
+region, and every point of it is a candidate vacuum.</p>
+<p><strong>The consequent obligation.</strong> Something must choose. In the parent the quadratic term chose, because the
+potential had a single minimum and a curvature. Here the choice is made by the one-loop potential, which lifts
+the flat direction by an amount $\propto A\ln(\varphi^{2}/\mu^{2})$ and produces both a scale and a curvature.
+The promotion article states the obligation; §<em>The Effective Theory</em> discharges it.</p>
+<h2 id="the-ultraviolet-and-the-infrared">The Ultraviolet and the Infrared</h2>
+<p><strong>The ultraviolet.</strong> The mode expansion's short-distance behaviour is the parent's, because the parent's
+kinetic terms are the parent's. The fifteen's propagators differ from the parent's only by the mass, and a
+massless propagator is the $\mu_{\Xi}\to0$ limit of a massive one at the level of the free theory — which is why
+the free promotion is safe and the interacting one is not.</p>
+<p><strong>The infrared.</strong> The massless propagator's $1/k^{2}$ makes the $\mathbf k\to0$ region of every loop
+singular. In the Fock language the statement is that the zero-mode sector is not a small perturbation: the
+would-be "vacuum" is a manifold, and the loop sums over it. The case's regulator article states how that sum is
+defined.</p>
+<h2 id="the-oscillator-count">The Oscillator Count</h2>
+<p><strong>What is promoted.</strong> The promotion assigns a Fock space to the linearised theory: one oscillator per mode, with
+the mode's frequency, its statistics, and its normalisation. The case's fifteen are bosonic with
+$\omega_{\mathbf k}=\lvert\mathbf k\rvert$, the trace is bosonic with $\omega_{\mathbf k}=\sqrt{\mathbf
+k^{2}+4\mu_{s}}$, the connections are bosonic with two polarisations each, and the eight Weyl fields are
+fermionic with two helicities each.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>oscillators</th>
+<th>frequency</th>
+<th>statistics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen scalars</td>
+<td>$15$</td>
+<td>$\lvert\mathbf k\rvert$</td>
+<td>Bose</td>
+</tr>
+<tr>
+<td>trace</td>
+<td>$1$</td>
+<td>$\sqrt{\mathbf k^{2}+4\mu_{s}}$</td>
+<td>Bose</td>
+</tr>
+<tr>
+<td>fifteen connections</td>
+<td>$15\times2$</td>
+<td>$\lvert\mathbf k\rvert$</td>
+<td>Bose</td>
+</tr>
+<tr>
+<td>eight Weyl</td>
+<td>$8\times2$</td>
+<td>$\lvert\mathbf k\rvert$</td>
+<td>Fermi</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The count's two numbers.</strong> Counting bosonic helicities gives $15+1+30=46$; counting fermionic ones gives $16$.
+The difference is not a coincidence and not a bug: the case's field content is the parent's, and the parent's
+content balances the gauge anomaly in the way the corpus's parent article derives. The deletion removes a mass
+and not a field, so no count in the table moves. That is the promotion article's version of the origin
+article's "a row is a term, not a field".</p>
+<p><strong>What degeneracy does to the promotion.</strong> Fifteen oscillators with the same frequency means the Fock space is a
+fifteen-fold tensor product with a common energy ladder, so every level of the fifteen's tower is
+fifteen-fold degenerate and the partition function is $\bigl(\prod_{\mathbf k}(1-e^{-\beta\lvert\mathbf
+k\rvert})^{-1}\bigr)^{15}$. Comparing with the parent's $\prod_{\mathbf k}(1-e^{-\beta\sqrt{\mathbf
+k^{2}+\mu_{\Xi}}})^{-15}$ shows the only change: the exponent's mass is gone. A one-line substitution in the
+partition function and a completely different low-temperature behaviour — which is the subject of the
+thermodynamics article.</p>
+<h2 id="the-zero-mode-and-the-vacuum">The Zero Mode and the Vacuum</h2>
+<p><strong>The zero mode.</strong> At $\mathbf k=0$ the fifteen's frequency is exactly zero, so the oscillator is not an
+oscillator: its "ground state" is infinitely degenerate and the field's constant mode is not normalisable. The
+promotion must handle it, and the corpus's convention is to treat the constant mode separately, as a collective
+coordinate (the amplitude and the direction) rather than as an oscillator. That convention is not a technicality:
+in the case the constant mode is the <em>whole</em> content of the vacuum problem, because the potential's flatness
+lives entirely in the constant mode.</p>
+<p><strong>The vacuum's two parts.</strong> With the constant mode separated, the vacuum is a choice of $(\phi,\hat U)$ times the
+Fock vacuum of the fluctuations. The Fock vacuum is unique once $(\phi,\hat U)$ is fixed; the choice of
+$(\phi,\hat U)$ is the case's problem. So the promotion article's statement "the map is the parent's" is a
+statement about the fluctuations, and the case's novelty is entirely in the zero mode — a cleaner division of
+labour than the parent's, where the zero mode's mass made the choice of $\phi$ a classical problem.</p>
+<p><strong>The infrared and the zero mode.</strong> A massless zero mode makes the $\mathbf k\to0$ limit of every correlator
+singular, and the promotion's normalisation is what fixes the singularity's form. For the fifteen,
+$\langle\chi(x)\chi(0)\rangle=1/(4\pi^{2}x^{2})$ at separated points and the constant-mode divergence is
+logarithmic in the volume; for the trace, the correlator falls off as $e^{-2\sqrt{\mu_{s}}r}$, exponentially. The
+two behaviours are the free-theory statement of the case's two baths, and they are what the thermodynamics
+article's numbers are built on.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not re-derive the Faddeev–Popov procedure, which is the parent's. It does not construct the interacting
+Hilbert space, which the parent's promotion articles do for the massive case. It does not compute the
+effective potential, which is §<em>The Effective Theory</em>'s, and it does not resolve the zero-mode problem, which it
+states.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The ghost sector, the measure, the commutators and the statistics are the parent's and depend on no mass.</li>
+<li>The fifteen have $\omega_{\mathbf k}=\lvert\mathbf k\rvert$; the trace has $\omega_{\mathbf k}=\sqrt{\mathbf k^{2}+4\mu_{s}}$.</li>
+<li>The one-particle states carry the adjoint at every momentum, degenerately.</li>
+<li>The zero mode of the fifteen has $\omega_{0}=0$, so the vacuum is degenerate in fifteen directions.</li>
+<li>The gap between the fifteen and the trace at zero momentum is $2\sqrt{\mu_{s}}$.</li>
+<li>Nothing in the promotion chooses a point on the flat manifold; that choice is the effective potential's.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>Promotion is the parent's procedure applied to a spectrum with fifteen zeros. The ghosts, the commutators, the
+mode expansion and the statistics are unchanged; what changes is the degeneracy of the one-particle space and
+the status of the zero mode. Fifteen oscillators at $\omega=\lvert\mathbf k\rvert$ fill one adjoint multiplet, the
+trace sits in a separate massive tower, and the zero-frequency mode of the fifteen makes the vacuum a manifold
+rather than a point. The Fock space describes fluctuations about one point of that manifold, and the case's
+central computation is what chooses the point.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\omega_{\mathbf k}$</td>
+<td>$\sqrt{\mathbf k^{2}+m^{2}}$ for each mode</td>
+</tr>
+<tr>
+<td>$a_{\mathbf k}$, $a^{\dagger}_{\mathbf k}$</td>
+<td>the fifteen's oscillators, adjoint-valued</td>
+</tr>
+<tr>
+<td>zero mode</td>
+<td>the $\mathbf k=0$ oscillator of a massless field</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-promotion-of-the-traceless-yukawa-case.html">The Promotion of the Traceless-Yukawa Case</a>. The same procedure, one deletion over.</li>
+<li><a href="the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics.html">The Promotion of the Free Fields</a>. The canonical constructions.</li>
+<li><a href="the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case</a>. What chooses the vacuum.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

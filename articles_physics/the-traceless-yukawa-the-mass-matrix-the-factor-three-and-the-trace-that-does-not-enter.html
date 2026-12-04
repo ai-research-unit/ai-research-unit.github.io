@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter — Biquaternion Universe</title>
+  <meta name="description" content="The question. The case&#x27;s fermion equation has one mass insertion,. What spectrum does it produce, where does the factor three come from, and why does the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter"><strong>The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The case's fermion equation has one mass insertion, $y\Xi_{0}$. What spectrum does it produce, where does the factor three come from, and why does the trace coordinate not appear in any ratio?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\mathbb M=y\,\Xi_{0}=yvD,\quad \operatorname{eig}\mathbb M=\bigl(-3yv,\;+yv,\;+yv,\;+yv\bigr),\quad \text{signed ratio }-3,\quad \text{physical ratio }3,\quad \operatorname{tr}\mathbb M=0 .\;}
+$$</p>
+<p><strong>Three statements, and the article keeps them apart.</strong> The first is algebraic: the projector removes the trace, so on $\Xi=t\mathbb 1+vD$ the mass matrix is $yvD$ and the coordinate $t$ is absent. The second is a counting fact about traceless $4\times4$ matrices: one entry against three equal ones forces the ratio $-3$, and no value of $y$, $v$ or $t$ can move it. The third is the case's exposure: the same projector is what the corpus's Yukawa block article does <em>not</em> use when it writes $m_{\ell}=y(t-3v)$, and the two readings cannot both be right.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$. The direction $D$ is a reference direction in the scalar's field space and not a vacuum expectation value; the matrix $\mathbb M$ is field-dependent and the number is its ratio on that direction. No mass is computed in the phase.</p>
+<p><strong>Position.</strong> The solutions stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>, and the category's central article. It carries the category's one quantitative statement, and it states the fork that the corpus has to settle. It cites the parent's dispersions and does not re-derive them.</p>
+<h2 id="the-matrix">The Matrix</h2>
+<p><strong>The projector.</strong> With $\Xi$ Hermitian and $\operatorname{tr}\mathbb 1=4$,</p>
+<p>$$
+\Xi_{0}=\Xi-\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1,
+\qquad
+\operatorname{tr}\Xi_{0}=0,
+\qquad
+\Xi_{0}^{\dagger}=\Xi_{0},
+\qquad
+(\Xi_{0})_{0}=\Xi_{0}.
+$$</p>
+<p>The last line is the projector property: taking the traceless part twice changes nothing, because the traceless part has no trace to remove. Sixteen real components go to fifteen, and the one that leaves is the direction $\mathbb 1$.</p>
+<p><strong>The mass matrix.</strong> The fermion equation of <a href="the-field-equation-of-the-traceless-yukawa-case.html">the field-equation article</a> is $\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi=0$, so the mass insertion is</p>
+<p>$$
+\mathbb M(\Xi)=y\,\Xi_{0}.
+$$</p>
+<p>It is Hermitian, it is traceless, and it is linear in the scalar. At $\Xi=0$ it vanishes and the eight Weyl fields are massless. Nothing about it is a vacuum statement: it is the coefficient of $\bar\xi\xi$ in the quadratic part of the action at a point of field space.</p>
+<p><strong>On the reference direction.</strong> Write</p>
+<p>$$
+\Xi=t\,\mathbb 1+vD,
+\qquad
+D=\operatorname{diag}(-3,1,1,1),
+\qquad
+\operatorname{tr}D=0,
+\qquad
+\operatorname{tr}D^{2}=12 .
+$$</p>
+<p>Because $\operatorname{tr}\Xi=4t$ and $\operatorname{tr}\mathbb 1=4$,</p>
+<p>$$
+\Xi_{0}=\bigl(t\mathbb 1+vD\bigr)-t\,\mathbb 1=vD,
+$$</p>
+<p>and therefore</p>
+<p>$$
+\mathbb M=y\,vD
+=yv\operatorname{diag}(-3,1,1,1),
+\qquad
+\operatorname{eig}\mathbb M=\bigl(-3yv,\;+yv,\;+yv,\;+yv\bigr).
+$$</p>
+<p>The coordinate $t$ has cancelled identically. It has not been set to zero, and it has not been assumed small: the projector removes it for every value.</p>
+<h2 id="the-two-ratios">The Two Ratios</h2>
+<p><strong>Signed.</strong> The eigenvalues give the signed ratio</p>
+<p>$$
+\frac{-3yv}{+yv}=-3,
+\qquad y\neq0,\quad v\neq0 .
+$$</p>
+<p><strong>Physical.</strong> The masses are the absolute values of the eigenvalues, $3\lvert y\rvert v$ and $\lvert y\rvert v$, so the physical-mass ratio is $3$.</p>
+<p><strong>Which one is the statement.</strong> The sign of the lepton entry is a phase of the Dirac pair. A chiral rotation of the lepton field, $\xi_{\ell}\to e^{i\alpha\gamma_{5}}\xi_{\ell}$, flips the sign of its mass term and leaves every other term of the action invariant, because the kinetic row is chiral and the gauge row is vector-like. So the signed ratio $-3$ and the physical ratio $3$ carry the same information, and the physical form is the one a measurement compares against. The article writes the signed ratio where it is doing linear algebra and the physical ratio where it is doing physics.</p>
+<p><strong>Why neither ratio moves with $t$.</strong> $\Xi_{0}$ is a projector on the traceless part: the trace coordinate cancels in the subtraction. There is no expansion in $t/v$ and no remainder.</p>
+<p><strong>Why neither ratio moves with $y$.</strong> The coefficient multiplies all four entries. A common factor cancels in a ratio of two eigenvalues. The case therefore does not need a value for $y$ to state its number, and a reader who asks "for which $y$ is the ratio $-3$?" has asked a question with the answer "every nonzero $y$".</p>
+<p><strong>Why the ratio is a property of four lines and not of $\mathrm{SU}(4)$.</strong> Nothing in the computation uses the group. It uses that the matrix is $4\times4$, Hermitian, traceless, and diagonal on $D$ with one distinguished entry. The factor three is a consequence of the trace condition, as the next section shows.</p>
+<h2 id="the-factor-three">The Factor Three</h2>
+<p><strong>The lemma.</strong> Let $M$ be a traceless diagonal $4\times4$ matrix whose three lower entries are equal and whose first entry is different. Then the first entry is minus three times the others.</p>
+<p><em>Proof.</em> Write $M=\operatorname{diag}(a,b,b,b)$ and impose $a+3b=0$. Then $a=-3b$, and the ratio is $a/b=-3$ for every $b\neq0$. $\square$</p>
+<p><strong>What the lemma explains.</strong> The factor three is not a number imported from the potential, from the coupling, or from the trace direction's normalization. It is what tracelessness does when one line is distinguished and three are not. The case has one fermion quartet, so the mass matrix has four entries; three of them are the quark lines, which the action treats identically; the fourth is the lepton line; and the vanishing trace then fixes the lepton entry at $-3$ times the quark entries.</p>
+<p><strong>What the lemma does not explain.</strong> It does not say why the three quark lines are degenerate. That is a statement about the direction $D$, which is chosen with three equal entries, and the action's flavour structure — the absence of a generator joining two lines — is what makes $D$ a natural direction to test. The lemma says: <em>given</em> one line against three, the ratio is $-3$. The flavour article says why the three are one orbit.</p>
+<p><strong>The same three, seen twice.</strong> $\operatorname{tr}D^{2}=12$ and $\operatorname{tr}D=0$ are the two invariants of $D$; the ratio $-3$ is the sign structure behind them. A reader who wants the number from an invariant rather than from a diagonal can take it from the characteristic polynomial, and it is the same $-3$.</p>
+<h2 id="tracelessness-and-what-follows-from-it">Tracelessness, and What Follows From It</h2>
+<p><strong>The spectral statement.</strong> $\operatorname{tr}\mathbb M=0$ at every point of field space, so the four eigenvalues sum to zero at every point. On $D$: $-3yv+3yv=0$.</p>
+<p><strong>What it forbids.</strong> No direction of field space gives four equal nonzero masses in this case, because four equal masses have a nonzero trace. The trace-Yukawa case, which keeps $y'$ and deletes $y$, is the opposite: its mass matrix is proportional to the identity and its trace is $4y'(\operatorname{tr}\Xi)$. The two cases are the two ways a $4\times4$ Hermitian matrix can be built from a scalar: with the trace or without it.</p>
+<p><strong>What it permits.</strong> A reader may worry that a traceless mass matrix cannot describe the observed spectrum, where the top quark is far heavier than the electron. The worry is about the wrong object: $\mathbb M$ is the field-dependent mass matrix above $M_{\mathrm{VR}}$, and the observed spectrum is built below $M_{\mathrm{VR}}$, where the vacuum is taken and the doubling writes the five extra numbers. The case's tracelessness is a statement about the phase's operator, and it is compatible with any below-VR spectrum that the doubling can produce.</p>
+<p><strong>The mass sum rule.</strong> On $D$ the four masses satisfy $m_{\ell}+3m_{q}=0$ in signed units, and $\lvert m_{\ell}\rvert=3\lvert m_{q}\rvert$ in physical units. The first is a linear relation among the eigenvalues, the second a ratio. A measurement can test the second; the first is a statement about signs and is testable only through a phase-sensitive observable.</p>
+<h2 id="the-tie-and-what-the-trace-does-there">The Tie, and What the Trace Does There</h2>
+<p><strong>The tie.</strong> At $y'=\tfrac14y$ — in the census normalization, where row $11$ is $y'(\operatorname{tr}\Xi)\bar\xi\xi$ — the two rows combine into one:</p>
+<p>$$
+y\,\bar\xi\,\Xi_{0}\,\xi+\tfrac{y}{4}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi
+=y\,\bar\xi\,\Xi\,\xi .
+$$</p>
+<p>The tied model is therefore the one-matrix model, and its mass matrix on $D$ is</p>
+<p>$$
+\mathbb M_{\mathrm{tie}}=y\,\Xi=y\bigl(t\mathbb 1+vD\bigr)
+=y\operatorname{diag}(t-3v,\;t+v,\;t+v,\;t+v).
+$$</p>
+<p><strong>Its ratio.</strong> The eigenvalues are $y(t-3v)$ and $y(t+v)$ three times, so the signed ratio is</p>
+<p>$$
+\kappa=\frac{t-3v}{t+v}=\frac{\tau-3}{\tau+1},
+\qquad
+\tau=\frac{t}{v},
+$$</p>
+<p>and the trace does enter: $\kappa$ moves with $\tau$.</p>
+<p><strong>Where the two agree.</strong> At $\tau=0$ the trace vanishes, $\Xi_{0}=\Xi=vD$, and $\kappa=-3$: the tie and the case coincide. In magnitude they also agree at $\tau=-3$, where $\kappa=\tfrac{-6}{-2}=3$; there the tie's lepton entry is $-6yv$ and its quark entry $-2yv$, so the matrix is $-2yv$ times $D$ — the same direction, a different normalization. Those are the only two values of $\tau$ at which the tie reproduces the case's ratio, and the second is a coincidence of magnitudes and not of matrices.</p>
+<p><strong>What the tie is not.</strong> It is not a fourth leaf of the Yukawa branch. It is a coefficient relation inside the parent, and it has no independent row count: it writes one row of the parent's eleven, with the second row's coefficient fixed by the first's.</p>
+<h2 id="the-fork-at-full-strength">The Fork at Full Strength</h2>
+<p><strong>The two operators.</strong> Row $10$ is printed with the projector. The parent's Yukawa block writes masses from the matrix. The relation between them is exact:</p>
+<p>$$
+y\,\bar\xi\,\Xi_{0}\,\xi
+=y\,\bar\xi\,\Xi\,\xi-\frac{y}{4}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi .
+$$</p>
+<p>At $y'=0$ the two readings give</p>
+<p>$$
+\mathbb M_{\text{printed}}=y\Xi_{0}=yvD\ \Rightarrow\ -3\ \text{signed},\ 3\ \text{physical},
+$$</p>
+<p>$$
+m_{\ell}=y(t-3v),\quad m_{q}=y(t+v)\ \Rightarrow\ \kappa=\frac{\tau-3}{\tau+1}.
+$$</p>
+<p>The first is independent of $\tau$; the second is not. They agree at $\tau=0$ and nowhere else except in magnitude at $\tau=-3$.</p>
+<p><strong>The normalization difference, kept separate.</strong> The census writes row $11$ as $y'(\operatorname{tr}\Xi)\bar\xi\xi$; the Yukawa block writes $y'\,\tfrac14(\operatorname{tr}\Xi)\bar\xi\xi$. The two differ by $y'_{\mathrm{block}}=4y'_{\mathrm{census}}$, a convention and not a physical disagreement. With that normalization the tie is $y'=y$ and the case is $y'=0$, and at $y'=0$ the factor is immaterial. The fork is in row $10$ and not in $y'$, and the article says so because a reader who finds the factor four will otherwise attribute the fork to it.</p>
+<p><strong>The measurement that decides.</strong> The corpus quotes $m_{e}/m_{d}=0.109$. The printed projector gives magnitude $3$, a factor $27$ away. The matrix operator gives $\lvert\kappa\rvert$, which can be tuned to $0.109$ by choosing $\tau$ — but the potential does not choose that $\tau$: The Trace Direction of the Condensate places the minimum at $\tau&lt;0$ with $\lvert\kappa\rvert\ge2.1$. So the measurement excludes the printed ratio and does not rescue the matrix either, and the two statements — the fork and the falsification — are separate.</p>
+<p><strong>What this article does.</strong> It states both readings, states that they cannot both describe the same $y'=0$ model, states which measurement decides, and patches neither. A correction to the Yukawa block article is a decision about the corpus that this article does not take, and it records the two forms the decision can take.</p>
+<h2 id="the-eigenvectors-and-the-flavour-basis">The Eigenvectors and the Flavour Basis</h2>
+<p><strong>On $D$ the matrix is already diagonal, and that is a property of the direction and not of the case.</strong> The four eigenvectors are the four flavour lines, the eigenvalues are $-3yv$ and $+yv$ three times, and no rotation is needed. The mass matrix's diagonal form is the same statement as the direction's: $D$ is diagonal in the flavour basis, so $y v D$ is too.</p>
+<p><strong>Off $D$ the matrix needs a rotation.</strong> For a general traceless Hermitian $\Xi_{0}$ the eigenvalues are the roots of $\lambda^{4}-c_{2}\lambda^{2}-c_{3}\lambda+c_{4}=0$ with $c_{2}=\tfrac12\operatorname{tr}\Xi_{0}^{2}$, $c_{3}=\tfrac13\operatorname{tr}\Xi_{0}^{3}$ and $c_{4}=\det\Xi_{0}$, and the eigenvectors are a unitary rotation $U_{\mathrm{f}}$ of the flavour basis. The trace's vanishing removes the cubic term from the characteristic polynomial — that is what tracelessness does algebraically — but it does not fix the ratio: only the direction $D$ does.</p>
+<p><strong>Why the article states the ratio on $D$ and not in general.</strong> Because in general there is no ratio to state: four eigenvalue functions of three invariants have no common ratio, and a number would require a further choice. The case's number is a number on a direction, and the direction is the one the flavour structure singles out — three lines in one orbit and one outside it.</p>
+<p><strong>What a reader should not infer.</strong> That the case predicts degenerate quarks. The degeneracy is the direction's, and the direction is a coordinate choice in field space; the observed spectrum is built below the rung, where the doubling's five numbers split the lines. The case's statement is the ratio the traceless matrix forces <em>given</em> the orbit structure.</p>
+<h2 id="the-ratio-under-the-symmetries">The Ratio Under the Symmetries</h2>
+<p><strong>Under the trace shift it is invariant, and this is the definition.</strong> $\Xi\to\Xi+c\mathbb 1$ leaves $\Xi_{0}$ fixed, so it leaves the mass matrix fixed and the ratio fixed. A reader who wants a one-line proof of the case's central claim can take this one: the ratio cannot depend on $t$ because the mass matrix does not.</p>
+<p><strong>Under the chiral rotation the sign flips.</strong> $\xi_{\ell}\to e^{i\alpha\gamma_{5}}\xi_{\ell}$ flips the lepton entry's sign and leaves the three quark entries' signs alone, because only the lepton field is rotated. So $-3\mapsto+3$ and the physical ratio is unchanged. The symmetry is what makes "signed" and "physical" two names for one number.</p>
+<p><strong>Under $CP$ the same thing happens.</strong> The mass matrix's phases are the $CP$-odd data, and a single matrix with a real spectrum has none: $\mathbb M=yvD$ is real, so $CP$ acts on it as complex conjugation and leaves it fixed. The sign of the lepton entry is a convention fixed by the chiral rotation and not a $CP$ phase — which is why the case has no matter $CP$ violation, as the gauge-identity article states.</p>
+<p><strong>Under a flavour rotation it moves, and that is the caveat.</strong> A unitary rotation of the quartet sends $\Xi_{0}$ to $U\Xi_{0}U^{\dagger}$ and the eigenvalues are unchanged, but the <em>identification</em> of "the lepton line" changes: the distinguished entry moves. So the number is attached to the orbit structure — one line against three — and not to a labelling. A reader who measures a ratio measures the orbit structure.</p>
+<h2 id="what-a-different-number-of-lines-would-do">What a Different Number of Lines Would Do</h2>
+<p><strong>The general lemma.</strong> If a traceless Hermitian matrix of size $N$ has one distinguished entry and $N-1$ equal ones, the distinguished entry is $-(N-1)$ times the others. The case is $N=4$, so the ratio is $-3$.</p>
+<p><strong>Why the arithmetic is worth printing.</strong> Because it shows where the number comes from and where it does not. It comes from the size of the quartet: four lines, one outside the orbit. It does not come from $y$, from $v$, from the potential, from the coupling, or from any measured quantity. A theory with a triplet would give $-2$; a theory with a quintet would give $-4$. The Standard Model's three colours sit inside the quartet's three degenerate entries, and a reader who confuses the colour triplet with the counting will get $-2$ and be wrong about the object.</p>
+<p><strong>The one place the size enters elsewhere.</strong> The trace's normalization: $\operatorname{tr}\mathbb 1=N$, so the projector is $\Xi-\tfrac1N(\operatorname{tr}\Xi)\mathbb 1$ and the identity's coefficient is $1/N$. The $4$ in $\tfrac14$ is the quartet's, and it is the same $4$ that makes the ratio $-(N-1)$ with $N=4$.</p>
+<h2 id="what-the-number-is-and-is-not">What the Number Is and Is Not</h2>
+<p><strong>It is a conditional.</strong> <em>If</em> the scalar sits on $D$, the physical ratio is $3$. The number is the operator's statement on a direction, and the direction is a coordinate choice in field space.</p>
+<p><strong>It is not a prediction of the phase.</strong> Above $M_{\mathrm{VR}}$ the vacuum is $\Xi=0$ and nothing takes it. A mass matrix at a point of field space is not a spectrum.</p>
+<p><strong>It is not a fit.</strong> The number contains no measured quantity. It is $-3$ because four lines are traceless, and any model with one line against three traceless lines has it.</p>
+<p><strong>It is the model's one quantitative statement.</strong> Every other statement of the case is a count or a non-change. This is the one place where the case says <em>a number</em>, and it is therefore the place where the case is exposed.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$\Xi_{0}=\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ is Hermitian, traceless, and idempotent as a projector; it has fifteen real components.</li>
+<li>On $\Xi=t\mathbb 1+vD$, $\operatorname{tr}\Xi=4t$ and $\Xi_{0}=vD$; the cancellation is exact.</li>
+<li>$\mathbb M=yvD$ has eigenvalues $-3yv$ and $+yv$ three times; they sum to zero.</li>
+<li>The signed ratio is $-3$ and the physical ratio is $3$; the sign is a chiral phase of the lepton line.</li>
+<li>The ratio is independent of $t$ (projector) and of $y$ (common factor).</li>
+<li>Tracelessness plus one line against three equal lines forces the factor three, by the lemma.</li>
+<li>The tie's ratio is $\kappa=(\tau-3)/(\tau+1)$; it equals $-3$ at $\tau=0$ and has magnitude $3$ at $\tau=-3$.</li>
+<li>The tie is $y'=\tfrac14y$ in the census normalization and $y'=y$ in the Yukawa block's; the two differ by a rescaling of $y'$.</li>
+<li>The printed ratio $3$ is a factor $27$ from $m_{e}/m_{d}=0.109$; the potential's minimum gives $\lvert\kappa\rvert\ge2.1$.</li>
+<li>The number is conditional on the direction and is not a mass computed in the phase.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's mass matrix is the traceless part of the scalar times $y$. On the reference direction the trace coordinate cancels, and the matrix is $yvD$ with eigenvalues $-3yv$ and $+yv$ three times: signed ratio $-3$, physical ratio $3$, traceless at every point of field space. The factor three is not imported — it is what tracelessness does when one line is distinguished and three are equal. The tie, $y'=\tfrac14y$, restores the trace and gives $\kappa=(\tau-3)/(\tau+1)$, which coincides with $-3$ at $\tau=0$ and with $3$ in magnitude at $\tau=-3$. Row $10$ as printed and the Yukawa block's matrix operator therefore disagree at every other trace, and a measurement of $m_{\ell}/m_{q}$ decides between them. The article states both and patches neither.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$y$, $y'$</td>
+<td>the coefficients of rows $10$ and $11$; the case sets $y'=0$</td>
+</tr>
+<tr>
+<td>$\Xi$, $\Xi_{0}$</td>
+<td>the Hermitian scalar and its traceless part</td>
+</tr>
+<tr>
+<td>$D$</td>
+<td>the reference direction $\operatorname{diag}(-3,1,1,1)$, $\operatorname{tr}D^{2}=12$</td>
+</tr>
+<tr>
+<td>$t$, $v$</td>
+<td>coordinates on $\Xi=t\mathbb 1+vD$, not a vacuum value</td>
+</tr>
+<tr>
+<td>$\tau$</td>
+<td>$t/v$, the trace coordinate in units of $v$</td>
+</tr>
+<tr>
+<td>$\mathbb M$</td>
+<td>$y\Xi_{0}$, the field-dependent mass matrix</td>
+</tr>
+<tr>
+<td>$\kappa$</td>
+<td>$(\tau-3)/(\tau+1)$, the tie's signed mass ratio</td>
+</tr>
+<tr>
+<td>$y'_{\mathrm{block}}$</td>
+<td>$4y'_{\mathrm{census}}$, the row-$11$ normalization difference</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-field-equation-of-the-traceless-yukawa-case.html">The Field Equation of the Traceless-Yukawa Case</a>. Where the mass matrix comes from.</li>
+<li><a href="the-particular-cases-and-approximations-of-the-traceless-yukawa-case.html">The Particular Cases and Approximations of the Traceless-Yukawa Case</a>. The tie and the corners, placed.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

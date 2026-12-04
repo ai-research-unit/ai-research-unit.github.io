@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Field Equation of the Massless-Traceless Case: A Massless Traceless Block and a Massive Trace (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case&#x27;s field equations are the parent&#x27;s with one term removed. The scalar equation loses its only term linear in alone, so at the fifteen obey…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-field-equation-of-the-massless-traceless-case-a-massless-traceless-block-and-a-massive-trace-simplified"><strong>The Field Equation of the Massless-Traceless Case: A Massless Traceless Block and a Massive Trace (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-field-equation-of-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case's field equations are the parent's with one term removed. The scalar equation loses its only
+term linear in $\Xi$ alone, so at $\Xi=0$ the fifteen obey a free massless matrix wave equation and the trace
+obeys a massive one at $4\mu_{s}$. The connection equation is untouched and has no mass term; the fermion
+equation keeps both Yukawa structures and is massless at the origin.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-scalar-equation">1. The scalar equation</h3>
+<p>$$
+D^{2}\Xi+\mu_{s}(\operatorname{tr}\Xi)\mathbb 1+2\lambda_{1}\Xi^{3}
++2\lambda_{2}\operatorname{tr}(\Xi^{2})\Xi
++\lambda_{3}\bigl[(\operatorname{tr}\Xi)\operatorname{tr}(\Xi^{2})\mathbb 1+(\operatorname{tr}\Xi)^{2}\Xi\bigr]
++2\lambda_{4}(\operatorname{tr}\Xi)^{3}\mathbb 1=0 .
+$$</p>
+<p>The parent's first non-derivative term, $+\mu_{\Xi}\Xi$, is gone. Nothing else changed.</p>
+<h3 id="2-the-linearisation-at-the-symmetric-point">2. The linearisation at the symmetric point</h3>
+<p>$$
+D^{2}\delta\Xi+\mu_{s}(\operatorname{tr}\delta\Xi)\mathbb 1=0
+\quad\Longrightarrow\quad
+D^{2}\delta\Xi_{0}=0,
+\qquad
+(\square+4\mu_{s})\delta\tau=0 .
+$$</p>
+<p>The factor four is $\operatorname{tr}\mathbb 1$, and it is what makes the trace mass $4\mu_{s}$ and not
+$2\mu_{s}$; the canonical trace field is $\tau=s/\sqrt2$.</p>
+<h3 id="3-the-blocks-do-not-mix-at-linear-order">3. The blocks do not mix at linear order</h3>
+<p>The only term that could mix them is $\mu_{\Xi}\Xi$, and it is absent. The quartics do couple them, but at
+second order in the fluctuation: that is an interaction, not a mass.</p>
+<h3 id="4-the-connection-equation-is-the-parents">4. The connection equation is the parent's</h3>
+<p>$$
+D_{\mu}F^{\mu\nu}=g_{4}\bigl(J^{\nu}_{\text{fermion}}+J^{\nu}_{\text{scalar}}\bigr),
+\qquad
+J^{\nu}_{\text{scalar}}=i[\Xi,D^{\nu}\Xi].
+$$</p>
+<p>At $\Xi=0$ the scalar current vanishes, so the symmetric configuration is a solution with $A=0$. No mass term
+appears: a connection mass needs a background with $\operatorname{tr}\Xi^{2}\neq0$, and there is none. The
+fifteen connections are massless and the equation is Yang–Mills, not Proca.</p>
+<h3 id="5-the-fermion-equation">5. The fermion equation</h3>
+<p>$$
+\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi=0 .
+$$</p>
+<p>Both structures are proportional to the scalar, so at $\Xi=0$ the eight Weyl fields are massless. At a
+background the mass matrix is $yvD+4y't\,\mathbb 1$ with eigenvalues $-3yv+4y't$ and $+yv+4y't$; the case does
+not change it.</p>
+<h3 id="6-what-the-equations-do-not-say">6. What the equations do not say</h3>
+<ul>
+<li><strong>They do not select a vacuum.</strong> $\Xi=0$ solves them, and so does every constant configuration with
+  $V'(\Xi)=0$ — one point inside the bounded region, a whole orbit at its boundary.</li>
+<li><strong>They do not fix a scale.</strong> At $\mu_{\Xi}=0$ the equations are invariant under $x\mapsto\lambda x$, so a
+  classical solution carries a free amplitude.</li>
+<li><strong>They do not make the fifteen Goldstones.</strong> Nothing is broken and no vacuum is chosen.</li>
+</ul>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>No term linear in $\Xi$ alone survives in the scalar equation.</li>
+<li>At $\Xi=0$: $D^{2}\delta\Xi_{0}=0$ and $(\square+4\mu_{s})\delta\tau=0$.</li>
+<li>The trace mass is $4\mu_{s}$, consistent with $\tau=s/\sqrt2$.</li>
+<li>The connection equation has no mass term and a vanishing scalar current at the origin.</li>
+<li>The fermion mass matrix vanishes at $\Xi=0$.</li>
+<li>The equations are scale invariant at $\mu_{\Xi}=0$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>One term removed from the scalar equation turns the fifteen into free massless fields and leaves a single
+massive trace, with the gauge and fermion equations exactly as the parent wrote them.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

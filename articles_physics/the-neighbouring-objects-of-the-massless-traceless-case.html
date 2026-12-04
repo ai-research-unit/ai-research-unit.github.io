@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not — Biquaternion Universe</title>
+  <meta name="description" content="The question. An object is a neighbour when it shares the phase and differs in one structural respect. Which objects are this case&#x27;s neighbours, and what…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-the-massless-traceless-case-eleven-things-it-is-not"><strong>The Neighbouring Objects of the Massless-Traceless Case: Eleven Things It Is Not</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-neighbouring-objects-of-the-massless-traceless-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> An object is a neighbour when it shares the phase and differs in one structural respect. Which
+objects are this case's neighbours, and what exactly separates each from it?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{eight cases of the corpus, three objects of the standard literature, and one distinction that runs through all of them: flat by tuning versus flat by symmetry.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, the corpus's neighbours are the four sibling leaves, the broken phase below
+$M_{\mathrm{VR}}$, and the constraint model — each separated by one row, one scale or one field. Second, the
+literature's neighbours are the Coleman–Weinberg model, the Standard Model's Higgs, and the chiral condensate —
+each sharing the mechanism of a generated scale and differing in the content or in the strength of the coupling.
+Third, the distinction that keeps the list honest is the reason for the flatness: this case's fifteen are flat by
+tuning, a supersymmetric or shift-symmetric flat direction is flat by symmetry, and only the first is lifted by
+the loop.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, and the objects named below with their own scopes.</p>
+<p><strong>Position.</strong> The last article of <em>Biquaternion Universe Primordial Model Massless-Traceless</em>. It is a boundary
+article: it fixes what the case is by fixing what it is not.</p>
+<h2 id="the-corpuss-neighbours">The Corpus's Neighbours</h2>
+<p><strong>The parent.</strong> Shares the group, the content, the ten rows minus one, the ghosts, the anomaly and the angle.
+Differs by row $4$. It is not this case because its fifteen have mass $\mu_{\Xi}$, its classical potential has a
+scale, and its vacuum is selected at tree level.</p>
+<p><strong>The degenerate-scalar case.</strong> Shares the row count and the constant count. Differs by deleting row $5$ instead
+of row $4$. It is not this case because its sixteen directions share one mass and it has no massive spectator.</p>
+<p><strong>The massless-scalar case.</strong> Shares the masslessness of the fifteen. Differs by also deleting row $5$. It is
+not this case because it has no trace mass, no spectator, and sixteen massless scalars rather than fifteen.</p>
+<p><strong>The no-potential case.</strong> Shares the absence of a scalar scale. Differs by deleting the quartics too. It is not
+this case because it has no interaction to generate a scale with, and its fifteen are free.</p>
+<p><strong>The broken phase below $M_{\mathrm{VR}}$.</strong> Shares the field content and the direction $D$. Differs by the
+scale at which it is described and by the vacuum it takes. It is not this case because it is below the
+restructuring, has massive connections and leptoquarks, and its condensate is an input rather than a
+computation.</p>
+<p><strong>The constraint model $\operatorname{tr}\Xi=0$.</strong> Shares the fifteen. Differs by having no trace field at all.
+It is not this case because the trace is a dynamical mode here, with a mass, a kinetic term and a Yukawa row,
+and the two models have different constant counts.</p>
+<p><strong>The free massless scalar.</strong> Shares the action's scale invariance. Differs by having no quartic. It is not this
+case because a free theory has no anomaly-driven generation and no direction to choose.</p>
+<h2 id="the-literatures-neighbours">The Literature's Neighbours</h2>
+<p><strong>The Coleman–Weinberg model.</strong> The classic radiative-symmetry-breaking computation: a gauge theory with a
+classically massless scalar, a flat tree potential, and a scale generated at one loop. Shares the mechanism
+exactly — including the leading-log potential and the exponentially small minimum — and differs in the group,
+the content and the number of scalar components. It is not this case because its scalar is a single complex
+field, its potential has one quartic, and its direction problem does not exist.</p>
+<p><strong>The Standard Model's Higgs.</strong> Shares the quartic and the doublet's coefficient $3\lambda^{2}/16\pi^{2}$, which
+is the number this case's identity-background coefficient is three times. Differs in having a tree mass term and
+a tree vacuum. It is not this case because the Standard Model's electroweak scale is put in, and this case's is
+generated.</p>
+<p><strong>The chiral condensate.</strong> Shares the structure "a scale is generated by a sector's dynamics, and a direction is
+chosen". Differs in the strength of the coupling: the chiral condensate is a strong-coupling phenomenon, and this
+case's coupling is asymptotically free and never strong — $b_{0}=\tfrac{34}{3}&gt;0$. It is not this case because
+the mechanism is the loop's logarithm and not a gap equation's critical coupling.</p>
+<p><strong>A supersymmetric flat direction.</strong> Shares the flatness and the degeneracy. Differs in the reason: a
+supersymmetric direction is flat by symmetry and is protected at every loop order, while this case's is flat by
+tuning and is lifted at one loop. It is not this case because the loop does something here and nothing there.</p>
+<h2 id="the-distinction-that-runs-through-the-list">The Distinction That Runs Through the List</h2>
+<p><strong>Flat by tuning versus flat by symmetry.</strong> Three consequences, and they are the article's real content:</p>
+<ul>
+<li><strong>A symmetry-protected flat direction is not lifted by the potential.</strong> Its curvature is zero at every order,
+  and a mass can only come from a symmetry-breaking sector. The case's fifteen are lifted by their own quartics
+  at one loop, which is the signature of tuning.</li>
+<li><strong>A tuned flat direction has a calculable lifting.</strong> The coefficient $A(\hat U)$ and the finite part
+  $B(\hat U)$ are the lifting, and they are what this category computes.</li>
+<li><strong>A symmetry-protected direction has an exact modulus.</strong> The case has none: its modulus is lifted, and the
+  scale of the lifting is the scale of the vacuum.</li>
+</ul>
+<p><strong>Why the distinction is not academic.</strong> A reader who reads "fifteen massless scalars" as "a symmetry" will
+predict a massless Goldstone multiplet in the low-energy theory and will be wrong: the loop gives all fifteen a
+mass of order $A\phi_{*}^{2}$, and the would-be Goldstones of the broken phase below $M_{\mathrm{VR}}$ are a
+different set — six of them, eaten by six connections.</p>
+<h2 id="not-neighbours">Not Neighbours</h2>
+<p><strong>QCD above its transition.</strong> Shares the group-theoretic vocabulary — adjoint, trace, running — and nothing
+structural: no scalar matrix, no flat direction, no fifteen.</p>
+<p><strong>The electroweak phase transition.</strong> Shares the phrase "symmetry breaking" and the direction $D$'s stabiliser.
+It is not a neighbour because it is a finite-temperature phenomenon of a different sector and a different scale.</p>
+<p><strong>A general scalar theory with a small mass.</strong> Shares the spectrum's shape — fifteen light and one heavy. It is
+not a neighbour because "small" is not "zero" and the case's whole content is the difference.</p>
+<h2 id="the-literatures-objects-one-at-a-time">The Literature's Objects, One at a Time</h2>
+<p><strong>The Coleman–Weinberg mechanism.</strong> Coleman and Weinberg's 1973 paper computes the one-loop potential of a
+massless scalar electrodynamics and finds that the loop generates a minimum where the tree had none. The case is
+the same mechanism applied to a matrix-valued scalar with a flat direction in the classical potential; the
+difference is that the classical potential is not merely flat at the origin but flat along a whole orbit, so the
+mechanism has to choose not just a scale but a direction. That is one more job than Coleman–Weinberg had, and it
+is the case's own problem.</p>
+<p><strong>The O'Raifeartaigh model.</strong> A model with a flat direction protected by supersymmetry, where the flatness is
+exact at every order in perturbation theory and is lifted only by non-perturbative effects. The case's flatness
+is not protected: it is a consequence of $\mu_{\Xi}=0$ and of the quartic's homogeneity, and the loop lifts it at
+one loop. So the case is the <em>opposite</em> of O'Raifeartaigh in mechanism — flat by tuning, lifted perturbatively —
+and the comparison is worth making because the two are often confused.</p>
+<p><strong>The pseudo-Goldstone boson.</strong> A particle massless at tree level because of an approximate symmetry, with a mass
+at one loop proportional to the symmetry-breaking parameter squared. The case's fifteen are massless at tree
+level because of a <em>deletion</em> and not a symmetry, so their one-loop mass is not proportional to a small
+symmetry-breaking parameter but to the quartics themselves. The scaling is different: $m^{2}\sim\lambda^{2}\mu_{s}^{2}$
+rather than $m^{2}\sim\epsilon^{2}\Lambda^{2}$.</p>
+<p><strong>The MSSM's flat directions.</strong> In the minimal supersymmetric Standard Model the $D$-flat directions are flat by
+supersymmetry and lifted by the soft masses; the corpus's case is flat by tuning and lifted by the loop. The
+comparison is useful for the <em>language</em>: the MSSM literature says "the flat direction is lifted by soft terms",
+and the case says "the flat direction is lifted by the quartic's own logarithm". The syntax is the same and the
+origin is not.</p>
+<p><strong>The conformal window.</strong> A gauge theory with a bank of massless scalars whose beta function nearly vanishes.
+The case's gauge sector is the parent's, so it is not in a conformal window; only the scalar sector is
+classically scale-free, and only on the hyperplane. The comparison is a warning: "classically conformal" is a
+statement about one sector here, not about the theory.</p>
+<h2 id="flat-by-tuning-flat-by-symmetry-flat-by-accident">Flat by Tuning, Flat by Symmetry, Flat by Accident</h2>
+<p><strong>Three kinds of flat.</strong> The corpus's distinction, stated once and used everywhere in the category:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>kind</th>
+<th>where the flatness comes from</th>
+<th>what lifts it</th>
+<th>the case's relation</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>by tuning</td>
+<td>a coefficient set to zero</td>
+<td>anything, at any order</td>
+<td>this case, with $\mu_{\Xi}=0$</td>
+</tr>
+<tr>
+<td>by symmetry</td>
+<td>an exact or approximate symmetry</td>
+<td>only explicit breaking</td>
+<td>not this case</td>
+</tr>
+<tr>
+<td>by accident</td>
+<td>a degeneracy of a particular potential</td>
+<td>a generic perturbation</td>
+<td>the edges of the cone</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the distinction is load-bearing.</strong> The three behave differently under a change of the potential's
+parameters, and a paper that confuses them will mis-state the case's stability. A flatness by symmetry survives
+a change of the quartics; a flatness by tuning does not. The case's radial flatness at the origin is of the first
+kind — it is $\mu_{\Xi}=0$ that makes it — and the orbit's flatness is of the second. The orbit's flatness is by <em>symmetry</em> — the potential is
+invariant — and it is therefore the only one of the case's flatnesses that survives every perturbation of the
+couplings. That is why the effective-theory article can say "the orbit is not lifted at leading log" without
+qualification, while the radial flatness is lifted at once.</p>
+<p><strong>The one place the three meet.</strong> On an edge of the bounded cone, the radial flatness is by tuning (the
+couplings sit on the boundary), the orbit's is by symmetry, and the two together produce a manifold that is flat
+in both senses. That coincidence is why the edges are the case's most interesting configurations and why the
+solutions article spends most of its length on them.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not analyse any neighbour, each of which has its own article. It does not rank the neighbours by
+closeness, because the corpus's relation is a partial order and the literature's is an analogy. And it does not
+claim that the list is exhaustive: it claims that every object on it differs from the case in a stated respect,
+which is what a boundary article can establish.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The corpus's neighbours are separated by one row (the four leaves), one scale (the broken phase) or one field
+   (the constraint model).</li>
+<li>The Coleman–Weinberg model shares the mechanism and differs in content.</li>
+<li>The Standard Model's Higgs supplies the doublet coefficient $3\lambda^{2}/16\pi^{2}$ that $0.0570\lambda_{1}^{2}$
+   is three times.</li>
+<li>The chiral condensate differs in coupling strength; this case's $b_{0}=\tfrac{34}{3}$ never lets the coupling
+   grow.</li>
+<li>A supersymmetric flat direction is protected; this case's is lifted at one loop.</li>
+<li>The six would-be Goldstones of the broken phase are not the fifteen flat directions of this phase.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's neighbours are its four sibling leaves, its broken phase, the constraint model, and three objects of
+the standard literature: the Coleman–Weinberg model, which shares the mechanism, the Standard Model's Higgs,
+which supplies the comparison number, and the chiral condensate, which shares the structure and not the coupling
+strength. The distinction that organises the list is flat-by-tuning against flat-by-symmetry: this case's fifteen
+are lifted by their own quartics at one loop, and that lifting — $A$, $B$, $\phi_{*}$ and the orbit rule — is the
+category's whole content.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>flat by tuning</td>
+<td>zero curvature of a potential whose coefficients are chosen</td>
+</tr>
+<tr>
+<td>flat by symmetry</td>
+<td>zero curvature protected at every order</td>
+</tr>
+<tr>
+<td>would-be Goldstone</td>
+<td>a broken-phase direction eaten by a connection</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-neighbouring-objects-of-the-case-with-no-force.html">The Neighbouring Objects of the Case With No Force</a>. The sibling boundary article.</li>
+<li><a href="the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html">The Restructuring of the Primordial Model and the Mass of the Six Leptoquarks</a>. The broken phase.</li>
+<li><a href="the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case</a>. The lifting.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

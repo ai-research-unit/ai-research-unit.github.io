@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fluid Equations of the Traceless-Yukawa Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The fluid equations are the parent&#x27;s. The scalar&#x27;s four densities and fifteen vorticities come from the eigenvalue chart, which contains no Yukawa…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fluid-equations-of-the-traceless-yukawa-case-simplified"><strong>The Fluid Equations of the Traceless-Yukawa Case (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fluid-equations-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The fluid equations are the parent's. The scalar's four densities and fifteen vorticities come from the eigenvalue chart, which contains no Yukawa coefficient, and continuity is an identity because the phase is quotiented. The fermionic moments contain $y$, and their one change is that the mass correction carries $\Xi_{0}$. The only bilinear that ever saw the trace is $\bar\xi\xi$, and the case removes that coupling.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-scalars-fluid-has-no-math3-in-it">1. The scalar's fluid has no $y$ in it</h3>
+<p>$$
+\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger},
+\qquad
+P=\operatorname{diag}(\rho_{1},\dots,\rho_{4}),
+$$</p>
+<p>with twelve frame parameters and the fifteen vorticities</p>
+<p>$$
+\Omega_{\imath,kl}=\frac{\bigl[U_{\mathrm{frm}}^{\dagger}D_{\imath}\Xi\,U_{\mathrm{frm}}\bigr]_{kl}}{\rho_{l}-\rho_{k}},
+\qquad k\neq l.
+$$</p>
+<p>The chart is a decomposition of $\Xi$; $y$ is not in $\Xi$. So the four density equations and the fifteen vorticity equations are untouched.</p>
+<p>Continuity is an identity, not an equation: the phase is quotiented by $\mathrm{U}(1)^{4}$, so there is no phase coordinate to vary.</p>
+<h3 id="2-the-fermionic-moments">2. The fermionic moments</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>moment</th>
+<th>contains $y$</th>
+<th>change</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\xi^{\dagger}\xi$ (density)</td>
+<td>no</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$\bar\xi\gamma_{\imath}\xi$ (current)</td>
+<td>yes, mass correction</td>
+<td>$\Xi_{0}$ for $\Xi$</td>
+</tr>
+<tr>
+<td>spin bilinear</td>
+<td>yes</td>
+<td>same substitution</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi$ (scalar density)</td>
+<td>yes</td>
+<td>trace coupling removed</td>
+</tr>
+</tbody>
+</table></div>
+<p>The scalar density is the only bilinear that ever coupled to the trace direction; the case removes that one coupling.</p>
+<h3 id="3-what-fermion-blind-means">3. What "fermion-blind" means</h3>
+<p>It does not mean the trace direction has no fluid. It means no fermionic moment — density, current, spin — contains a term in which the trace direction appears. The trace's own fluid is the scalar's, and it is present.</p>
+<h3 id="4-what-is-untouched">4. What is untouched</h3>
+<p>The scalar's four density equations, the fifteen vorticity equations, the fermion density, and the multi-fluid rule. What is touched: the current's mass correction, the stress's fermion contribution, and the fermionic source of the trace direction, which is absent.</p>
+<h3 id="where-the-trace-enters-the-chart">Where the trace enters the chart</h3>
+<p>Only through the density differences $\rho_{l}-\rho_{k}$: a shift of $t$ moves all four equally and changes none of them, while a change of $v$ does. So the vorticities are blind to the trace exactly as the mass matrix is — the same projector, seen in a different chart.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>the parent</th>
+<th>the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar densities</td>
+<td>$4$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>vorticities</td>
+<td>$15$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>continuity</td>
+<td>identity</td>
+<td>identity</td>
+</tr>
+<tr>
+<td>fermion density</td>
+<td>no mass term</td>
+<td>no mass term</td>
+</tr>
+<tr>
+<td>fermion mass correction</td>
+<td>$y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$</td>
+<td>$y\Xi_{0}$</td>
+</tr>
+</tbody>
+</table></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

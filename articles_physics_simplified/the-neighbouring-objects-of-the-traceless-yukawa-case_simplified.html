@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Neighbouring Objects of the Traceless-Yukawa Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. Four objects sit next to the case — the trace-Yukawa leaf, the tie, the bare fermion mass and the below- Yukawa sector — plus one deformation class…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-neighbouring-objects-of-the-traceless-yukawa-case-simplified"><strong>The Neighbouring Objects of the Traceless-Yukawa Case (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-neighbouring-objects-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> Four objects sit next to the case — the trace-Yukawa leaf, the tie, the bare fermion mass and the below-$\mathrm{VR}$ Yukawa sector — plus one deformation class and one branch not taken. None is a row of the display.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-neighbours">1. The four neighbours</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>neighbour</th>
+<th>what it is</th>
+<th>why not a row</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>trace-Yukawa leaf</td>
+<td>$y'(\operatorname{tr}\Xi)\bar\xi\xi$</td>
+<td>the complementary singlet</td>
+</tr>
+<tr>
+<td>the tie</td>
+<td>$y'=\tfrac14y$, so $y\bar\xi\Xi\xi$</td>
+<td>keeps eleven rows, deletes nothing</td>
+</tr>
+<tr>
+<td>bare mass</td>
+<td>$m\bar\xi\xi$</td>
+<td>excluded by the census' boundary</td>
+</tr>
+<tr>
+<td>below-$\mathrm{VR}$ sector</td>
+<td>the low-energy Yukawa</td>
+<td>a different phase</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two Yukawa leaves are the two singlet ways a $4\times4$ Hermitian matrix can couple to a fermion pair: through the matrix, or through its trace.</p>
+<h3 id="2-the-tie-and-the-case-exactly">2. The tie and the case, exactly</h3>
+<p>$$
+\text{tie: } y\Xi,
+\qquad
+\text{case: } y\Xi_{0},
+\qquad
+\text{difference: } \tfrac{y}{4}(\operatorname{tr}\Xi)\mathbb 1 .
+$$</p>
+<p>The tie is a point of the parent's family; the case is the family's projection.</p>
+<h3 id="3-the-deformation">3. The deformation</h3>
+<p>$$
+\mathcal L_{Y}=y\bar\xi\Xi_{0}\xi+\varepsilon y\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\xi,
+\qquad
+\kappa(\tau,\varepsilon)=\frac{4\varepsilon\tau-3}{4\varepsilon\tau+1}.
+$$</p>
+<p>At $\varepsilon=0$ the ratio is $-3$ for every $\tau$; for any $\varepsilon\neq0$ it moves with $\tau$. The ratio is continuous in $\varepsilon$, but the <em>$\tau$-dependence</em> switches on discontinuously.</p>
+<p>This is the only dimension-four deformation that restores the trace contraction.</p>
+<h3 id="4-the-branch-not-taken">4. The branch not taken</h3>
+<p>$y\bar\xi\Xi\xi$ with no projector: consistent, equal to the tie's operator, and the branch in which the case's fixed number and fermion-blind trace direction would not exist.</p>
+<h3 id="5-what-the-below-math17-sector-does">5. What the below-$\mathrm{VR}$ sector does</h3>
+<p>It makes the number conditional: $3$ is the phase's ratio on the reference direction, and the observed spectrum is produced below $\mathrm{VR}$ by a construction the case does not touch.</p>
+<h3 id="the-deformation-solved">The deformation, solved</h3>
+<p>$\kappa(\tau,\varepsilon)=(4\varepsilon\tau-3)/(4\varepsilon\tau+1)$ depends only on the product $4\varepsilon\tau$: $-3$ on the case's line, $-1$ at the tie, and it tends to $+1$ as the trace structure dominates. The derivative in $\tau$ is $16\varepsilon/(4\varepsilon\tau+1)^{2}$ — zero at $\varepsilon=0$ and nonzero at every other point, which is the sense in which the case is singular.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>the case</th>
+<th>the neighbour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mass matrix</td>
+<td>$y\Xi_{0}$</td>
+<td>tie: $y\Xi$; bare: $y\Xi_{0}+m\mathbb 1$</td>
+</tr>
+<tr>
+<td>trace of the matrix</td>
+<td>$0$</td>
+<td>tie: $4y t/4$; bare: $4m$</td>
+</tr>
+<tr>
+<td>ratio on $D$</td>
+<td>$3$, fixed</td>
+<td>tie: $(4\varepsilon\tau-3)/(4\varepsilon\tau+1)$</td>
+</tr>
+</tbody>
+</table></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

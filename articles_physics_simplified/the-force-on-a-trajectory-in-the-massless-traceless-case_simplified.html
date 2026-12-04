@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Force on a Trajectory in the Massless-Traceless Case: The Parent&#x27;s Wong Terms and a Massless Traceless Block (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The two Wong terms are the parent&#x27;s unchanged, because they are built from the connection. The only change is the scalar&#x27;s contribution to the…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-force-on-a-trajectory-in-the-massless-traceless-case-the-parents-wong-terms-and-a-massless-traceless-block-simplified"><strong>The Force on a Trajectory in the Massless-Traceless Case: The Parent's Wong Terms and a Massless Traceless Block (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-force-on-a-trajectory-in-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The two Wong terms are the parent's unchanged, because they are built from the connection. The only
+change is the scalar's contribution to the force, which loses its linear term: at $\Xi=0$ it vanishes, on the
+fifteen it is cubic in the amplitude, and on the trace it is linear with range $1/(4\mu_{s})$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-wong-system-is-untouched">1. The Wong system is untouched</h3>
+<p>$$
+\frac{dQ}{d\tau}=-ig_{4}[A_{\mu}u^{\mu},Q],
+\qquad
+\frac{d}{d\tau}(mu_{\mu})=g_{4}\operatorname{tr}(QF_{\mu\nu})u^{\nu}+\partial_{\mu}(\text{scalar}).
+$$</p>
+<p>Precession and Lorentz force are built from $g_{4}$, $A_{\mu}$, $F_{\mu\nu}$ and $Q$. None of those changed: the
+deletion is in row $4$.</p>
+<h3 id="2-the-trajectorys-mass-is-the-fermions">2. The trajectory's mass is the fermion's</h3>
+<p>$$
+\mathbb M=y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1,
+\qquad
+m_{i}=y\phi\lvert u_{i}\rvert+4y't .
+$$</p>
+<p>At $\Xi=0$ every $m_{i}$ vanishes. This is not the scalar's mass: $\mu_{\Xi}$ was the scalar's, and it is the
+one that is gone.</p>
+<h3 id="3-the-scalar-force-has-no-linear-term">3. The scalar force has no linear term</h3>
+<p>$$
+-\frac{\partial V}{\partial\Xi}=-\mu_{s}(\operatorname{tr}\Xi)\mathbb 1
+-2\lambda_{1}\Xi^{3}-2\lambda_{2}\operatorname{tr}(\Xi^{2})\Xi-\dots
+$$</p>
+<ul>
+<li>At $\Xi=0$: zero force. In the parent $-\mu_{\Xi}\Xi$ was nonzero and pulled towards the origin.</li>
+<li>On the fifteen: $O(\varphi^{3})$, with no scale in it.</li>
+<li>On the trace: $-\mu_{s}s\,\mathbb 1$, linear, with range $1/(4\mu_{s})$.</li>
+</ul>
+<h3 id="4-what-that-means-for-a-condensate">4. What that means for a condensate</h3>
+<p>A trajectory at rest at $\Xi=0$ stays there; a trajectory on a flat manifold feels no force along it. So the
+classical picture has neither a preferred direction nor a preferred amplitude — the same statement the
+potential made, in the language of forces.</p>
+<h3 id="5-the-three-equations-in-one-block">5. The three equations, in one block</h3>
+<p>$$
+\frac{dx^{\mu}}{d\tau}=u^{\mu},\qquad
+m\frac{du^{\mu}}{d\tau}=g_{4}Q_{a}F^{\mu\nu}_{a}u_{\nu}+f^{\mu}_{\text{scalar}},\qquad
+\frac{dQ}{d\tau}=-ig_{4}[A_{\mu}u^{\mu},Q].
+$$</p>
+<p>Only $f_{\text{scalar}}$ contains $\mu_{\Xi}$, and it contains it in exactly one term.</p>
+<h3 id="6-two-forces-two-orders">6. Two forces, two orders</h3>
+<p>The radial force is $\propto\phi^{3}$ and the orbit force $\propto\phi^{4}$: the direction is slow compared
+with the amplitude, which is why the two-step selection of the effective-theory article is legitimate.</p>
+<h3 id="7-the-edge-test">7. The edge test</h3>
+<p>On an edge $f(\hat U)=0$, so the radial force vanishes at every amplitude and the trajectory is free. A
+configuration that claims to sit on an edge can be tested by releasing a trajectory in it.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Both Wong terms depend only on the connection sector, which is untouched.</li>
+<li>The fermion mass matrix vanishes at $\Xi=0$.</li>
+<li>$-\partial V/\partial\Xi$ has no term linear in $\Xi$ alone.</li>
+<li>Fifteen's force cubic; trace's force linear with range $1/(4\mu_{s})$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The gauge force is exactly the parent's; the scalar force loses its linear term and with it every classical
+preference of direction or amplitude.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

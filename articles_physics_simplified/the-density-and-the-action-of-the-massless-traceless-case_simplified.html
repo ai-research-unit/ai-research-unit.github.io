@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Density and the Action of the Massless-Traceless Case: The Ten-Row Display at $\mu_{\Xi}=0$ and the Trace Spectator (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case&#x27;s action is the parent&#x27;s with one quadratic missing. The gauge sector is untouched, the scalar potential on the traceless hyperplane is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-density-and-the-action-of-the-massless-traceless-case-the-ten-row-display-at-math0-and-the-trace-spectator-simplified"><strong>The Density and the Action of the Massless-Traceless Case: The Ten-Row Display at $\mu_{\Xi}=0$ and the Trace Spectator (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-density-and-the-action-of-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case's action is the parent's with one quadratic missing. The gauge sector is untouched, the
+scalar potential on the traceless hyperplane is two quartics and nothing else, and the trace is a massive
+spectator at $4\mu_{s}$ that decouples without regenerating a traceless mass.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-expression">1. The expression</h3>
+<p>$$
+\begin{aligned}
+\mathcal L={}&amp;-\tfrac14\operatorname{tr}F_{\mu\nu}F^{\mu\nu}
++\bar\xi\,iD\!\!\!/\,\xi+\operatorname{tr}(D_{\mu}\Xi)^{2}\\
+&amp;-\mu_{s}(\operatorname{tr}\Xi)^{2}
+-\lambda_{1}\operatorname{tr}\Xi^{4}-\lambda_{2}(\operatorname{tr}\Xi^{2})^{2}
+-\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}-\lambda_{4}(\operatorname{tr}\Xi)^{4}\\
+&amp;+y\,\bar\xi\Xi_{0}\xi+y'(\operatorname{tr}\Xi)\bar\xi\xi+\text{h.c.}
++\mathcal L_{\mathrm{gf}}+\mathcal L_{\mathrm{gh}}+\mathcal L_{\theta_{4}} .
+\end{aligned}
+$$</p>
+<p>Every character is the parent's except the missing $-\mu_{\Xi}\operatorname{tr}\Xi^{2}$.</p>
+<h3 id="2-the-separation-is-exact">2. The separation is exact</h3>
+<p>With $\Xi=\tfrac14 s\,\mathbb 1+\Xi_{0}$, $\operatorname{tr}\Xi_{0}=0$,</p>
+<p>$$
+V=\mu_{s}s^{2}+\lambda_{4}s^{4}+\lambda_{1}\operatorname{tr}\Xi_{0}^{4}
++\lambda_{2}(\operatorname{tr}\Xi_{0}^{2})^{2}+\lambda_{3}s^{2}\operatorname{tr}\Xi_{0}^{2},
+$$</p>
+<p>and on $s=0$ only the two quartics survive. No quadratic, no cubic, no dimensionful coefficient, no scale.</p>
+<h3 id="3-boundedness-at-the-correct-end">3. Boundedness, at the correct end</h3>
+<p>On the whole space, $\operatorname{tr}\hat U^{4}\in[\tfrac14,1]$, so boundedness needs
+$\lambda_{1}t+\lambda_{2}\ge0$ on that interval:</p>
+<p>$$
+\lambda_{1}+4\lambda_{2}\ge0\quad\text{and}\quad\lambda_{1}+\lambda_{2}\ge0 .
+$$</p>
+<p>For $\lambda_{1}&lt;0$ the binding one is $\lambda_{2}\ge\lvert\lambda_{1}\rvert$. On the <em>traceless hyperplane</em>
+the range shrinks to $[\tfrac14,\tfrac{7}{12}]$ and the bound weakens to $\lambda_{2}\ge\tfrac{7}{12}\lvert\lambda_{1}\rvert$
+— the hyperplane's edge, not the model's.</p>
+<h3 id="4-the-traces-mass">4. The trace's mass</h3>
+<p>With $\operatorname{tr}(\partial\Xi)^{2}=\tfrac12\sum(\partial\chi_{a})^{2}+\tfrac14(\partial s)^{2}$, the
+canonical trace field is $\tau=s/\sqrt2$ and</p>
+<p>$$
+\tfrac14(\partial s)^{2}-\mu_{s}s^{2}=\tfrac12(\partial\tau)^{2}-\tfrac12(4\mu_{s})\tau^{2},
+$$</p>
+<p>so the mass is $4\mu_{s}$ and the Hessian in $s$ is $2\mu_{s}$. Both statements are right; only one is a mass.</p>
+<h3 id="5-the-trace-decouples-cleanly">5. The trace decouples cleanly</h3>
+<p>Its equation of motion gives $s=O(\lambda_{3}\operatorname{tr}\Xi_{0}^{2}/\mu_{s})$, and substituting back
+produces $(\lambda_{3}^{2}/\mu_{s})(\operatorname{tr}\Xi_{0}^{2})^{2}$ — dimension six, and no traceless mass.
+The fifteen stay massless below $4\mu_{s}$.</p>
+<h3 id="6-no-term-can-order-the-fifteen">6. No term can order the fifteen</h3>
+<p>$V(U\Xi U^{\dagger})=V(\Xi)$ for every $U\in\mathrm{SU}(4)$, because the potential is built from traces. An
+invariant that could prefer a direction would have to carry an index, and the display has none. Along the orbit
+$e^{\epsilon t_{a}}\Xi e^{-\epsilon t_{a}}$ the potential is exactly constant, so orbit directions are flat in
+the exponential sense even where the linear Hessian is nonzero.</p>
+<h3 id="7-what-the-action-is-not">7. What the action is not</h3>
+<ul>
+<li><strong>Not the massless-scalar action</strong>: that deletes row $5$ too and has no quadratic at all.</li>
+<li><strong>Not the no-potential action</strong>: that deletes rows $4$–$9$.</li>
+<li><strong>Not the free action</strong>: $g_{4}\neq0$, so the commutator and eighty brackets are present.</li>
+<li><strong>Not the broken-phase action</strong>: no vacuum value is inserted and no connection is massive.</li>
+<li><strong>Not a constrained model</strong>: the trace is a field.</li>
+</ul>
+<h2 id="the-counts-at-a-glance">The Counts at a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>written rows</td>
+<td>$10$</td>
+</tr>
+<tr>
+<td>constants</td>
+<td>$9=1+1+4+3$</td>
+</tr>
+<tr>
+<td>blocks</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>ledger</td>
+<td>$14=9+5$</td>
+</tr>
+<tr>
+<td>gauge parameter, angle</td>
+<td>$1$, $1$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-the-potential-in-slots">5. The potential in slots</h3>
+<p>$$
+V=\mu_{s}s^{2}+\Bigl(\tfrac{\lambda_{1}}{2}+\lambda_{2}\Bigr)\bigl(\operatorname{tr}\Xi_{0}^{2}\bigr)^{2}
+-4\lambda_{1}\det\Xi_{0}+\lambda_{1}s\operatorname{tr}\Xi_{0}^{3}+\kappa s^{2}\operatorname{tr}\Xi_{0}^{2}+\nu s^{4},
+$$</p>
+<p>with $\kappa=\tfrac{3\lambda_{1}}{8}+\tfrac{\lambda_{2}}{2}+\lambda_{3}$ and
+$\nu=\tfrac{\lambda_{1}}{64}+\tfrac{\lambda_{2}}{16}+\tfrac{\lambda_{3}}{4}+\lambda_{4}$. Five couplings, five
+jobs: trace mass, radial stiffness, shape, mixing, trace couplings.</p>
+<h3 id="6-what-the-trace-does-when-integrated-out">6. What the trace does when integrated out</h3>
+<p>Its tree-level solution is $s=0$ exactly at $\Xi_{0}=0$; at $\Xi_{0}\neq0$ it shifts by
+$-\lambda_{1}\operatorname{tr}\Xi_{0}^{3}/(2\mu_{s})$ and induces $-\lambda_{1}^{2}(\operatorname{tr}\Xi_{0}^{3})^{2}/4\mu_{s}$
+— a sextic in the cubic invariant, and nothing else.</p>
+<h3 id="7-one-normalisation-stated-once">7. One normalisation, stated once</h3>
+<p>Canonical means $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$, so the identity masses are
+$\tfrac32\lambda_{1}\phi^{2}$, $\operatorname{tr}H^{2}=36\lambda_{1}^{2}$, and hence
+$A=36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$.
+In the other normalisation every mass doubles and every $\operatorname{tr}H^{2}$ quadruples. Mixing the two is the
+commonest error in this subject.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Ten rows, gap at $4$, $g_{4}$ in rows $1$, $2$, $3$.</li>
+<li>On $s=0$ the potential is $\lambda_{1}\operatorname{tr}\Xi_{0}^{4}+\lambda_{2}(\operatorname{tr}\Xi_{0}^{2})^{2}$.</li>
+<li>Bounds: $\lambda_{1}+4\lambda_{2}\ge0$ and $\lambda_{1}+\lambda_{2}\ge0$; hyperplane: $\tfrac{7}{12}$.</li>
+<li>Trace mass $4\mu_{s}$; Hessian in $s$ equals $2\mu_{s}$.</li>
+<li>Integrating out the trace gives dimension six only.</li>
+<li>$V$ is $\mathrm{SU}(4)$-invariant, so no direction is preferred.</li>
+<li>Nine constants, four blocks, ledger $14$.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>The action is the parent's minus the traceless quadratic: two quartics on the fifteen, a spectator trace at
+$4\mu_{s}$, and a classical scalar sector with no scale in it.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

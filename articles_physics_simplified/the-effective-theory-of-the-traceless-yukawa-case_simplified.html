@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Effective Theory of the Traceless-Yukawa Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The effective potential is the parent&#x27;s four terms. The tree potential and the scalar loop depend on the trace coordinate; the gauge loop does not…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-effective-theory-of-the-traceless-yukawa-case-simplified"><strong>The Effective Theory of the Traceless-Yukawa Case (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-effective-theory-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The effective potential is the parent's four terms. The tree potential and the scalar loop depend on the trace coordinate; the gauge loop does not, because $[t_{a},\mathbb 1]=0$; the fermion loop does not, because its mass matrix is $y\Xi_{0}$. On the reference direction the fermion term is one heavy logarithm and three light ones, in the ratio $27$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-four-terms">1. The four terms</h3>
+<p>$$
+V_{\mathrm{eff}}=V_{\mathrm{tree}}+V_{1}^{\Xi}+V_{1}^{A}+V_{1}^{\xi}.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>depends on $t$</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tree</td>
+<td>yes</td>
+<td>$t^{2}$, $t^{4}$ and $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}$</td>
+</tr>
+<tr>
+<td>scalar loop</td>
+<td>yes</td>
+<td>the trace direction's mass $\mu_{\Xi}+4\mu_{s}$</td>
+</tr>
+<tr>
+<td>gauge loop</td>
+<td>no</td>
+<td>the connection mass matrix is built from $[t_{a},\Xi]=[t_{a},\Xi_{0}]$</td>
+</tr>
+<tr>
+<td>fermion loop</td>
+<td>no</td>
+<td>the mass matrix is $y\Xi_{0}$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-the-fermion-loop-computed">2. The fermion loop, computed</h3>
+<p>$$
+V_{1}^{\xi}=-\frac{1}{16\pi^{2}}\sum_{i=1}^{4}m_{i}^{4}\Bigl(\ln\frac{m_{i}^{2}}{\mu^{2}}-\frac32\Bigr).
+$$</p>
+<p>On $D$: $m_{i}^{2}\in\{9y^{2}v^{2},\,y^{2}v^{2}\times3\}$, so $m_{i}^{4}\in\{81y^{4}v^{4},\,3y^{4}v^{4}\}$ and</p>
+<p>$$
+V_{1}^{\xi}\big|_{D}
+=-\frac{y^{4}v^{4}}{16\pi^{2}}\Bigl[81\ln\frac{9y^{2}v^{2}}{\mu^{2}}+3\ln\frac{y^{2}v^{2}}{\mu^{2}}-126\Bigr].
+$$</p>
+<p>The $81=3^{4}$ is the heavy line's fourth power; the $3=3\cdot1^{4}$ is the three light lines'. Their ratio is $27$, the cube of the mass ratio.</p>
+<h3 id="3-the-trace-free-statement">3. The trace-free statement</h3>
+<p>$$
+\partial_{t}V_{1}^{\xi}=0
+$$</p>
+<p>at every point of field space. The fermion loop contributes nothing to the trace direction's equation of motion, so the potential's $t$-dependence is the tree potential's plus the scalar loop's.</p>
+<p>This does not remove the fermion loop from the potential: in the $v$-direction it still contributes a negative, growing term. It confines it to the fifteen traceless directions.</p>
+<h3 id="4-no-new-operator">4. No new operator</h3>
+<p>The deletion removes an operator; it generates none. The parameter count is the parent's minus one Yukawa modulus.</p>
+<h3 id="4-the-push-along-math22">4. The push along $v$</h3>
+<p>Differentiating the bracket gives $\partial_{v}V_{1}^{\xi}=-(y^{4}v^{3}/16\pi^{2})[324\ln(9y^{2}v^{2}/\mu^{2})+12\ln(y^{2}v^{2}/\mu^{2})-336]$. For $yv\gg\mu$ it is negative: the fermion loop pushes the symmetric point outward. The trace direction has no such term at all, because $\partial_{t}V_{1}^{\xi}=0$.</p>
+<h3 id="5-the-fork-at-the-level-of-the-potential">5. The fork, at the level of the potential</h3>
+<p>The case's loop is a function of $y\Xi_{0}$; the naive reading of $y'=0$ keeps $y\Xi$. On $\Xi=t\mathbb 1+vD$ both give $84y^{4}v^{4}$ at $t=0$ and differ away from it by a $t$-linear term, $-96y^{4}v^{3}t$. The potential is a second place, after the mass matrix, where the two readings differ.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>on $D$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$m_{i}^{2}$</td>
+<td>$9y^{2}v^{2}$, $y^{2}v^{2}$ (three times)</td>
+</tr>
+<tr>
+<td>$m_{i}^{4}$</td>
+<td>$81y^{4}v^{4}$, $3y^{4}v^{4}$</td>
+</tr>
+<tr>
+<td>$\partial_{t}V_{1}^{\xi}$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>ratio of fourth powers</td>
+<td>$27$</td>
+</tr>
+</tbody>
+</table></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The case&#x27;s fermion mass matrix is, the traceless part of the scalar times. On the reference direction the trace coordinate cancels, and with…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter-simplified"><strong>The Traceless Yukawa: The Mass Matrix, the Factor Three and the Trace That Does Not Enter (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The case's fermion mass matrix is $\mathbb M=y\Xi_{0}$, the traceless part of the scalar times $y$. On the reference direction $\Xi=t\mathbb 1+vD$ the trace coordinate cancels, and $\mathbb M=yvD$ with eigenvalues $-3yv$ and $+yv$ three times: signed ratio $-3$, physical ratio $3$, traceless at every point of field space. The tie $y'=\tfrac14y$ restores the trace and gives $\kappa=(\tau-3)/(\tau+1)$; the printed row and that formula cannot both be right.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-projector-removes-the-trace">1. The projector removes the trace</h3>
+<p>$$
+\Xi_{0}=\Xi-\tfrac14\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1,
+\qquad
+\operatorname{tr}\Xi_{0}=0,
+\qquad
+(\Xi_{0})_{0}=\Xi_{0}.
+$$</p>
+<p>Fifteen real directions survive and the identity direction leaves. On $\Xi=t\mathbb 1+vD$ with $D=\operatorname{diag}(-3,1,1,1)$,</p>
+<p>$$
+\Xi_{0}=\bigl(t\mathbb 1+vD\bigr)-t\mathbb 1=vD .
+$$</p>
+<p>The cancellation is exact: it is not a limit in $t/v$ and it holds for every $t$.</p>
+<h3 id="2-the-eigenvalues">2. The eigenvalues</h3>
+<p>$$
+\mathbb M=yvD=yv\operatorname{diag}(-3,1,1,1),
+\qquad
+\operatorname{eig}\mathbb M=\bigl(-3yv,\;+yv,\;+yv,\;+yv\bigr).
+$$</p>
+<p>Signed ratio $-3$; physical masses $3\lvert y\rvert v$ and $\lvert y\rvert v$, ratio $3$. The lepton sign is a chiral phase and is removable. The ratio is independent of $t$ (the projector) and of $y$ (a common factor).</p>
+<h3 id="3-the-factor-three-is-a-trace-condition">3. The factor three is a trace condition</h3>
+<p>If $M=\operatorname{diag}(a,b,b,b)$ is traceless, then $a+3b=0$, so $a/b=-3$ for every $b\neq0$. The factor is what tracelessness does when one line is distinguished and three are equal. It is not imported from the potential or from the coupling.</p>
+<p>What the lemma does not say is why the three quark lines are degenerate: that is a property of the direction $D$, not of the trace condition.</p>
+<h3 id="4-tracelessness-is-a-spectral-statement">4. Tracelessness is a spectral statement</h3>
+<p>The four signed eigenvalues sum to zero, so no direction gives four equal nonzero masses. It does not say the masses are equal, and it does not say they vanish. A vanishing trace is not a vanishing matrix.</p>
+<h3 id="5-the-tie-and-where-the-trace-enters">5. The tie, and where the trace enters</h3>
+<p>At $y'=\tfrac14y$ (census normalization) the two rows combine:</p>
+<p>$$
+y\,\bar\xi\,\Xi_{0}\,\xi+\tfrac{y}{4}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi
+=y\,\bar\xi\,\Xi\,\xi,
+\qquad
+\mathbb M_{\mathrm{tie}}=y\operatorname{diag}(t-3v,\;t+v,\;t+v,\;t+v).
+$$</p>
+<p>Its signed ratio is</p>
+<p>$$
+\kappa=\frac{t-3v}{t+v}=\frac{\tau-3}{\tau+1},
+\qquad
+\tau=\frac{t}{v},
+$$</p>
+<p>and it moves with the trace. It equals $-3$ at $\tau=0$ and has magnitude $3$ at $\tau=-3$, and those are the only coincidences.</p>
+<h3 id="6-the-fork">6. The fork</h3>
+<p>$$
+y\,\bar\xi\,\Xi_{0}\,\xi=y\,\bar\xi\,\Xi\,\xi-\frac{y}{4}\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi .
+$$</p>
+<p>Row $10$ as printed gives the fixed ratio $-3$ / $3$; the Yukawa block article's mass formulas, computed from $y\bar\xi\Xi\xi$, give $\kappa=(\tau-3)/(\tau+1)$. The measurement $m_{e}/m_{d}=0.109$ is a factor $27$ from $3$, and the potential's minimum gives $\lvert\kappa\rvert\ge2.1$, so the measurement excludes the printed ratio and does not rescue the matrix either.</p>
+<p>A separate, smaller difference: row $11$ carries a factor four between the two normalizations, $y'_{\mathrm{article}}=4y'_{\mathrm{census}}$. At $y'=0$ it is immaterial, which is why the fork is in row $10$.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value on $\Xi=t\mathbb 1+vD$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>$vD$</td>
+</tr>
+<tr>
+<td>$\mathbb M$</td>
+<td>$yvD$</td>
+</tr>
+<tr>
+<td>eigenvalues</td>
+<td>$-3yv$, $+yv$, $+yv$, $+yv$</td>
+</tr>
+<tr>
+<td>signed ratio</td>
+<td>$-3$</td>
+</tr>
+<tr>
+<td>physical ratio</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>$\operatorname{tr}\mathbb M$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>tie ratio $\kappa$</td>
+<td>$(\tau-3)/(\tau+1)$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The number is conditional on the direction: it is the operator's statement on $D$, not a mass computed in the phase. The article states both sides of the fork and patches neither.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

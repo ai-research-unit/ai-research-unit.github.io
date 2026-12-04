@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>What the Coefficient Is For in the Massless-Traceless Case: Dimensional Transmutation and the Only Scale in the Phase — Biquaternion Universe</title>
+  <meta name="description" content="The question. The case has no dimensionful parameter in its scalar sector. What does the one-loop coefficient buy, and where does the phase&#x27;s scale come…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="what-the-coefficient-is-for-in-the-massless-traceless-case-dimensional-transmutation-and-the-only-scale-in-the-phase"><strong>What the Coefficient Is For in the Massless-Traceless Case: Dimensional Transmutation and the Only Scale in the Phase</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/what-the-coefficient-is-for-in-the-massless-traceless-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The case has no dimensionful parameter in its scalar sector. What does the one-loop
+coefficient buy, and where does the phase's scale come from?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the coefficient is the exponent: the phase's only scale is }\Lambda=\mu\exp\!\Bigl(-\frac{f+B}{A}-\frac12\Bigr),\ \text{a ratio of couplings turned into a length by the loop.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, the classical theory at $\mu_{\Xi}=0$ is scale invariant, so every scale is
+generated and none is put in. Second, the generation has a standard form — dimensional transmutation — in which
+a dimensionless ratio $f/A$ becomes the logarithm of a scale, and the coefficient is the denominator. Third, the
+same coefficient runs the coupling: $\alpha_{4}$ falls from $0.058$ at $M_{\mathrm{VR}}$ to $0.0135$ at
+$M_{P}$ with $b_{0}=\tfrac{34}{3}$, and that running is the other face of the same logarithm.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$. The running numbers are the parent's, quoted; the
+transmutation formula is the case's.</p>
+<p><strong>Position.</strong> The transmutation article of <em>Biquaternion Universe Primordial Model Massless-Traceless</em>. It says
+what the coefficient is <em>for</em>; the minimisation is the next article's, and the running is the parent's.</p>
+<h2 id="why-a-scale-must-be-generated">Why a Scale Must Be Generated</h2>
+<p><strong>The classical statement.</strong> At $\mu_{\Xi}=0$ the scalar potential is homogeneous of degree four:
+$V_{0}(\lambda\Xi)=\lambda^{4}V_{0}(\Xi)$. The derivative terms are homogeneous of degree two in the derivative
+and the field together. So the classical action has no dimensionful coupling at all, and a classical solution
+comes in a one-parameter family with a free amplitude.</p>
+<p><strong>The consequence.</strong> No classical computation can produce a number with the dimensions of a mass. A condensate's
+amplitude, a scalar's mass, a leptoquark's mass below $M_{\mathrm{VR}}$ — all of them require a scale that the
+classical action does not contain. The corpus's usual route, a coefficient with mass dimension, is closed here
+by construction: that is what the case is.</p>
+<p><strong>The one exception, and why it is not one.</strong> The trace has mass $4\mu_{s}$, and $\mu_{s}$ is dimensionful. So
+the phase is not <em>entirely</em> scale-free: it has one scale, in a singlet, and that scale is a spectator. The
+fifteen's sector, which is where the condensate lives, has none. A reader who says "the case has a scale,
+$\mu_{s}$" is right about the action and wrong about the sector the case is about, and the article states both.</p>
+<h2 id="dimensional-transmutation">Dimensional Transmutation</h2>
+<p><strong>The mechanism, once.</strong> A dimensionless coupling that runs generates a scale by the integration of its beta
+function:</p>
+<p>$$
+\Lambda=\mu\exp\Bigl(-\int^{g}\frac{dg'}{\beta(g')}\Bigr),
+$$</p>
+<p>because the running coupling's dependence on $\mu$ can be traded for a dependence on $\Lambda/\mu$. In a
+one-loop theory with $\beta=-b_{0}g^{3}/16\pi^{2}$ the integral is $8\pi^{2}/b_{0}g^{2}$, and the scale is
+exponentially below the reference scale.</p>
+<p><strong>The case's version.</strong> With a scalar quartic the same mechanism operates, and the coefficient $A$ plays the
+rôle of $b_{0}$:</p>
+<p>$$
+\phi_{*}^{4}=\mu^{4}\exp\Bigl(-\frac{2(f+B)}{A}-1\Bigr),
+\qquad
+V_{\text{eff}}(\phi_{*})=-\frac{A}{2}\phi_{*}^{4},
+$$</p>
+<p>which follows from minimising $\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$. The exponent is a ratio of order-one
+numbers — the tree shape $f$ and the finite part $B$ — to the coefficient $A$, which is itself a sum of
+couplings over $16\pi^{2}$. So the generated scale is exponentially below $\mu$ by an amount set by the
+couplings, and the case can say how far below only once the couplings are fixed.</p>
+<p><strong>The check.</strong> $\partial V_{\text{eff}}/\partial\phi=0$ gives $\phi^{3}[4(f+B+A\ln)+2A]=0$, i.e.
+$\ln(\phi^{2}/\mu^{2})=-(f+B)/A-\tfrac12$, and the second derivative at that point is $8A\phi_{*}^{2}&gt;0$. So the
+stationary point is a minimum when $A&gt;0$, and its depth is $-\tfrac12A\phi_{*}^{4}$, which is negative: the
+loop has lowered the vacuum below $\Xi=0$.</p>
+<p><strong>Why this is the answer to the case's question.</strong> The classical potential could not choose a scale; the loop
+does, and the choosing is not a small correction to a classical value — there is no classical value. That is
+what the case means by saying its central computation generates rather than corrects.</p>
+<h2 id="the-running-face">The Running Face</h2>
+<p><strong>The numbers.</strong> With $b_{0}=\tfrac{34}{3}$ and $\alpha_{4}(M_{\mathrm{VR}})=0.058$,</p>
+<p>$$
+\frac{1}{\alpha_{4}(\mu)}=\frac{1}{0.058}+\frac{34/3}{2\pi}\ln\frac{\mu}{M_{\mathrm{VR}}},
+$$</p>
+<p>and at $M_{P}$ the line gives $\alpha_{4}=0.0135$. The coefficient is the same object: $b_{0}$ is the
+gauge sector's contribution to the running, and $A$ is the full coefficient including the scalar and fermion
+sectors.</p>
+<p><strong>The two faces are one.</strong> The logarithm that runs the coupling and the logarithm that generates the scale are
+the same $\ln(\phi^{2}/\mu^{2})$: one is read at fixed $\phi$ as $\mu$ varies, the other at fixed $\mu$ as
+$\phi$ varies. A theory with a running coupling and no scale is a theory whose vacuum can be anywhere; the
+running is what makes the "anywhere" into a "here".</p>
+<p><strong>What the running does not do.</strong> It does not by itself choose a direction — $b_{0}$ is a number and the
+direction is $\hat U$'s. It does not fix the condensate's amplitude either: the gauge running's scale is
+$\Lambda_{4}$, and the condensate's scale is $\phi_{*}$, and the relation between them is a matching question
+for §<em>The Effective Theory</em>.</p>
+<h2 id="the-size-of-the-effect">The Size of the Effect</h2>
+<p><strong>The exponent.</strong> $\phi_{*}/\mu=\exp(-(f+B)/A-\tfrac14)$ in the fourth root. With $A$ of order $0.01$–$0.05$
+and $f$ of order $0.1$–$1$, the exponent is of order $2$–$50$, so the scale is between $e^{-2}$ and $e^{-50}$
+of the reference scale — a large hierarchy for small couplings and a modest one for larger ones. The case does
+not quote a number, because the number is the couplings' and the couplings are the parent's.</p>
+<p><strong>The comparison with QCD.</strong> QCD's $\Lambda$ is $\mu\exp(-8\pi^{2}/b_{0}g^{2})$, an exponential in
+$1/\alpha$; the case's is an exponential in $f/A$, a ratio of order-one couplings. The two mechanisms are the
+same and the exponents are different in kind: one is driven by a gauge coupling's smallness, the other by a
+quartic's.</p>
+<p><strong>What a reader should not conclude.</strong> That the hierarchy is natural, or that it is a prediction. It is a
+consequence of the case's scale invariance plus the loop, and its size is an input.</p>
+<h2 id="dimensional-transmutation-step-by-step">Dimensional Transmutation, Step by Step</h2>
+<p><strong>Step one: the potential.</strong> $V_{\text{eff}}=\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$, with $A&gt;0$ in the phase.</p>
+<p><strong>Step two: the stationarity condition.</strong> $\partial V_{\text{eff}}/\partial\phi=0$ gives</p>
+<p>$$
+4\phi^{3}\Bigl[f+A\ln\frac{\phi^{2}}{\mu^{2}}+B\Bigr]+\phi^{4}\cdot\frac{2A}{\phi}=0
+\;\Longrightarrow\;
+\ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac{f+B}{A}-\frac12 .
+$$</p>
+<p><strong>Step three: the depth.</strong> Substituting back,</p>
+<p>$$
+V_{\text{eff}}(\phi_{*})=-\frac{A}{2}\phi_{*}^{4},\qquad
+\phi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}.
+$$</p>
+<p>So the vacuum energy is $-\tfrac12 A\mu^{4}e^{-1-2(f+B)/A}$: negative, of order $A\mu^{4}$, and exponentially
+small in $1/A$ when $A$ is small. The scale $\phi_{*}$ is $\mu$ times an exponential of a ratio of couplings —
+the definition of dimensional transmutation.</p>
+<p><strong>What "transmutation" means here, precisely.</strong> No dimensionful parameter of the scalar sector enters
+$\phi_{*}$ except $\mu$, and $\mu$ is the arbitrary renormalisation scale: change $\mu$ and $f,A,B$ change so
+that $\phi_{*}$ does not. So $\phi_{*}$ is a genuine RG invariant, and its value is set by the couplings at the
+scale where the logarithm vanishes. That is the same structure as $\Lambda_{\text{QCD}}$, with the quartic
+playing the role of the gauge coupling and $A$ the role of $b_{0}$.</p>
+<p><strong>The one difference from QCD.</strong> In QCD the coefficient of the logarithm is fixed by the gauge group and the
+matter content, so $\Lambda$ is predicted up to one input. Here $A$ depends on the <em>direction</em> $\hat U$, so the
+transmuted scale is direction-dependent: $\phi_{*}(\hat U)=\mu\exp[-(f+B)/2A-\tfrac14]$. Two directions have
+two different scales, and the ratio is $\exp[-\tfrac12((f+B)/A\big|_D-(f+B)/A\big|_E)]$ — the exponent the
+effective-theory article maximises. So the case's transmutation is not one number but a function on the orbit,
+and the direction choice and the scale choice are the same computation.</p>
+<h2 id="the-size-in-numbers">The Size, in Numbers</h2>
+<p><strong>The exponent.</strong> At the corpus's values, $f\sim\lambda\sim0.1$ and $A\sim g_{4}^{4}/64\pi^{2}\sim6\times10^{-3}$,
+so $-(f+B)/A\sim-30$ and $\phi_{*}\sim\mu e^{-30}\sim10^{-13}\mu$. That is the standard naturalness problem of
+dimensional transmutation, stated without euphemism: the case does <em>not</em> explain why the scale is what it is, it
+explains how a scale arises at all.</p>
+<p><strong>The direction dependence's size.</strong> $\Delta A/64\pi^{2}\sim10^{-2}$ and $\Delta f\sim10^{-1}$, so the exponent's
+difference between the two directions is $\sim10$ — two directions whose scales differ by $e^{10}$. That is a
+large effect, and it is why the direction choice is not a detail: getting it wrong gets $\phi_{*}$ wrong by four
+orders of magnitude.</p>
+<p><strong>What a reader should quote.</strong> The boxed formula, the number $A&gt;0$, and the structure
+$\phi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}$. A reader who quotes "$\phi_{*}$ is exponentially small" without the
+exponent has the mechanism and not the number; a reader who quotes the number without the direction has the
+number and not the mechanism. The article's purpose is that the two cannot be separated.</p>
+<p><strong>The running's face.</strong> $A$ is the coefficient of the logarithm, so it is also (up to a factor) the one-loop beta
+function of the quartic in the direction $\hat U$: $\beta_{\lambda}\supset A$-type terms. So the same number that
+sets the scale's exponent also sets the running of the couplings that produce it — a self-consistency the case
+inherits from the general structure of the CW potential and which the article states as a check rather than as a
+derivation.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not minimise over directions, which is §<em>The Effective Theory</em>'s. It does not compute the spectrum at
+the minimum, which is the same article's second half. It does not re-derive the running, which is the parent's
+coupling article's. And it does not claim that the generated scale is the restructuring scale: that is a
+matching statement, and the case is above $M_{\mathrm{VR}}$.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The classical scalar potential is homogeneous of degree four at $\mu_{\Xi}=0$.</li>
+<li>The only classical scale is the trace's mass $4\mu_{s}$, in a singlet.</li>
+<li>$\Lambda=\mu\exp(-\int dg/\beta)$ is the general transmutation formula; the CW version is
+   $\phi_{*}^{4}=\mu^{4}e^{-2(f+B)/A-1}$.</li>
+<li>$\partial_{\phi}V_{\text{eff}}=0$ at $\ln(\phi^{2}/\mu^{2})=-(f+B)/A-\tfrac12$, and
+   $\partial^{2}_{\phi}V_{\text{eff}}=8A\phi_{*}^{2}$.</li>
+<li>$V_{\text{eff}}(\phi_{*})=-\tfrac12A\phi_{*}^{4}&lt;0$ when $A&gt;0$.</li>
+<li>$b_{0}=\tfrac{34}{3}$, $\alpha_{4}(M_{\mathrm{VR}})=0.058$, $\alpha_{4}(M_{P})=0.0135$.</li>
+<li>The running and the transmutation are the same logarithm read in two ways.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The coefficient is the denominator of the exponent that turns a ratio of couplings into a scale. The case's
+classical scalar sector is scale invariant, so the loop is the only source of a scale, and it supplies one
+through $\phi_{*}^{4}=\mu^{4}e^{-2(f+B)/A-1}$ with a depth $-\tfrac12A\phi_{*}^{4}$: dimensional transmutation
+in its scalar form. The same coefficient runs the gauge coupling from $0.058$ at $M_{\mathrm{VR}}$ to $0.0135$ at
+$M_{P}$ with $b_{0}=\tfrac{34}{3}$, and the two faces are one logarithm read at fixed field or at fixed scale.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\phi_{*}$</td>
+<td>the scale of the one-loop minimum</td>
+</tr>
+<tr>
+<td>$\Lambda$</td>
+<td>a transmuted scale, $\mu\exp(-\int dg/\beta)$</td>
+</tr>
+<tr>
+<td>$f$, $B$</td>
+<td>the tree shape $\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$ and the finite part</td>
+</tr>
+<tr>
+<td>$\alpha_{4}$</td>
+<td>$g_{4}^{2}/4\pi$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling</a>. $b_{0}=\tfrac{34}{3}$ and the running.</li>
+<li><a href="the-one-loop-coefficient-of-the-massless-traceless-case.html">The One-Loop Coefficient of the Massless-Traceless Case</a>. $A$.</li>
+<li><a href="the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case</a>. The minimisation and the spectrum.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

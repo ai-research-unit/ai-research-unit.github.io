@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Diagram and the Cross Section of the Traceless-Yukawa Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. At the level of individual diagrams and their cross sections, what does the case&#x27;s vertex list look like, and which diagrams die?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-diagram-and-the-cross-section-of-the-traceless-yukawa-case"><strong>The Diagram and the Cross Section of the Traceless-Yukawa Case</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-diagram-and-the-cross-section-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> At the level of individual diagrams and their cross sections, what does the case's vertex list look like, and which diagrams die?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the parent's vertex list minus the trace-Yukawa vertex: the surviving Yukawa vertex is momentum-independent and carries }\Xi_{0},\text{ and every diagram with the deleted vertex is identically zero rather than cancelled.}\;}
+$$</p>
+<p><strong>The difference from a cancellation.</strong> A cancelled diagram is a sum of two contributions that annihilate. A diagram with a zero vertex is zero before any sum is formed: the vertex is zero for every external momentum, every polarization and every value of $y$. There is nothing to add and nothing to tune.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$, tree level and the parent's loop order. The rules and the worked diagrams are the parent's.</p>
+<p><strong>Position.</strong> The diagram stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>. A connector: it states the section's content in the case's terms.</p>
+<h2 id="the-vertex-list">The Vertex List</h2>
+<p><strong>The surviving vertices.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>vertex</th>
+<th>structure</th>
+<th>momentum dependence</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$AAA$</td>
+<td>$f_{abc}$ with three momenta</td>
+<td>one momentum per leg</td>
+</tr>
+<tr>
+<td>$AAAA$</td>
+<td>$f_{abe}f_{cde}$ and its permutations</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$\bar\xi A\xi$</td>
+<td>$\gamma_{\imath}t_{a}$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$A\Xi\Xi$</td>
+<td>$[t_{a},\cdot]$ and one momentum</td>
+<td>one momentum</td>
+</tr>
+<tr>
+<td>$AA\Xi\Xi$</td>
+<td>$[t_{a},[t_{b},\cdot]]$</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$\Xi^{4}$</td>
+<td>the four quartics</td>
+<td>none</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\Xi$</td>
+<td>$y\,\Xi_{0}$</td>
+<td>none</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The deleted vertex.</strong> $y'(\operatorname{tr}\Xi)\mathbb 1$ in the fermion–fermion–scalar channel. It is absent, and with it the vertex's momentum dependence, which was also none. The case's Yukawa vertex and the deleted one differ in their matrix structure and not in their kinematics.</p>
+<p><strong>The Yukawa vertex in detail.</strong> Write the scalar's fluctuation in the generator basis, $\delta\Xi=\sum_{a}\delta\Xi_{a}t_{a}+\delta t\,\mathbb 1$, with $\operatorname{tr}t_{a}=0$ and $\operatorname{tr}t_{a}t_{b}=\tfrac12\delta_{ab}$. Because $t_{a}$ is traceless, $(t_{a})_{0}=t_{a}$, so the vertex for the traceless direction $a$ is</p>
+<p>$$
+-i\,y\,(t_{a})_{ij},
+$$</p>
+<p>a matrix in the quartet indices $i,j$ and a number in the leg index $a$. The vertex for the trace direction is the same expression with $\mathbb 1$ in place of $t_{a}$,</p>
+<p>$$
+-i\,y\,\bigl(\mathbb 1_{0}\bigr)_{ij}=-i\,y\,\bigl(\mathbb 1-\tfrac14\operatorname{tr}(\mathbb 1)\mathbb 1\bigr)_{ij}=0 .
+$$</p>
+<p>So the sixteenth scalar leg has a vertex that is not small and not cancelled: it is zero, and it is zero because the identity has no traceless part.</p>
+<h2 id="the-diagrams-that-die">The Diagrams That Die</h2>
+<p><strong>The rule.</strong> A diagram dies iff it contains at least one trace-Yukawa vertex. At tree level the class is: the exchange of a trace quantum between two fermion lines, and the emission or absorption of a trace quantum by a fermion line.</p>
+<p><strong>The one-loop class.</strong> The same vertex inside a loop; a trace quantum attached to a fermion propagator in a self-energy or a vertex correction. All of them are zero by the same line.</p>
+<p><strong>What does not die.</strong> A trace quantum attached to two scalars or to two connections is present, because those vertices are the parent's and do not involve the Yukawa block. So the trace direction appears in the diagram set — on scalar and gauge lines — and only disappears from fermion lines.</p>
+<p><strong>The parent's three worked diagrams.</strong> The kaon, the proton chain and the gluon exchange are built from the gauge and Yukawa vertices and from no trace-Yukawa vertex, so all three survive with $\Xi_{0}$ in their Yukawa insertions. Their cross sections are the parent's, evaluated with the case's mass matrix.</p>
+<h2 id="the-cross-sections">The Cross Sections</h2>
+<p><strong>The statement.</strong> The case's cross sections are the parent's with one vertex removed and one structure substituted. No new cross section appears, and none is recomputed here.</p>
+<p><strong>What changes numerically.</strong> Every amplitude with a Yukawa insertion carries $y\Xi_{0}$ where the parent carries $y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$. On the reference direction that is $yvD$ in place of $y(t-3v)$ and $y(t+v)$ on the diagonal — the substitution <a href="the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter.html">the solutions article</a> reads as the fork.</p>
+<p><strong>What does not change.</strong> The gauge amplitudes, the quartic amplitudes and the phase space are the parent's. The kinematic factors are untouched, because the deleted vertex was momentum-independent and its removal changes no propagator.</p>
+<p><strong>The polarization count again.</strong> A cross section with a scalar in the final state sums over sixteen polarizations in the parent and over fifteen in the case, because the sixteenth leg's coupling to fermions is zero. This is a statement about the sum, not about a cancellation inside it.</p>
+<h2 id="the-vertex-in-the-flavour-basis-and-what-it-says">The Vertex in the Flavour Basis, and What It Says</h2>
+<p><strong>The vertex is diagonalisable, and that is the whole of its simplicity.</strong> In the flavour basis where $\Xi_{0}$ is diagonal, the surviving vertex is a diagonal matrix of couplings: $(y\Xi_{0})_{ii}$ with no off-diagonal entries. So the Yukawa interaction does not mix flavour at the vertex; it weights each flavour by its eigenvalue. That is why the four masses are the four diagonal entries and not the roots of a quartic.</p>
+<p><strong>Where mixing would have to come from.</strong> From a background that does not commute with the flavour basis — a $\Xi_{0}$ with off-diagonal entries. The vertex then has off-diagonal couplings, and the propagator's diagonalisation is a rotation in flavour space. The case permits this; the reference direction does not exercise it, and the number is the diagonal case's.</p>
+<p><strong>The trace leg, in this basis.</strong> The identity matrix is proportional to the unit in <em>every</em> basis, so its traceless part vanishes in every basis. There is no basis in which the sixteenth leg couples: the vanishing is basis-independent, which is a stronger statement than a vanishing in one frame.</p>
+<p><strong>Why this matters for diagrams.</strong> A reader who draws the vertex as a blob with a flavour index may think the trace leg is one column of the matrix. It is not a column: it is the projection of the unit, which is zero. So the vertex list has fifteen entries and not sixteen, and the sixteenth is not "the smallest" — it is absent.</p>
+<h2 id="the-diagrams-that-die-enumerated">The Diagrams That Die, Enumerated</h2>
+<p><strong>Tree level, $2\to2$.</strong> Four topologies carry a trace leg at tree level: the $s$-channel annihilation of a fermion pair into a trace quantum that materialises as two scalars, the $t$- and $u$-channel exchanges of a trace quantum between two fermion lines, and the emission of a trace quantum in a $2\to3$ process. Each is zero, and each is zero at the vertex and not in the sum.</p>
+<p><strong>One loop.</strong> The trace quantum appears inside the fermion self-energy, inside the vertex correction, and in the box with two fermion lines. All three are zero for the same reason, and the zero survives renormalisation because the counterterm for the deleted structure is absent too.</p>
+<p><strong>The class that survives.</strong> A trace quantum attached to two scalars, to two connections, or to one of each. These are not Yukawa diagrams at all; they are the quartic and the $A\Xi\Xi$ vertices, and they are the parent's.</p>
+<p><strong>The count at one loop.</strong> The parent's one-loop $2\to2$ fermion set has, per topology, the two Yukawa structures and the gauge exchange; the case's has the one Yukawa structure and the gauge exchange. The ratio of the Yukawa diagram counts is one half per topology, and the ratio of the amplitudes is not one half, because the structures are different operators.</p>
+<h2 id="the-trace-quantums-only-route-into-a-fermion-process">The Trace Quantum's Only Route into a Fermion Process</h2>
+<p><strong>Two steps, and both are allowed.</strong> A fermion pair cannot produce a trace quantum directly, but it can produce two traceless scalars, and two traceless scalars can scatter into a trace quantum through $\lambda_{3}$ or $\lambda_{4}$. The process $\xi\xi\to\Xi_{0}\Xi_{0}\to\Xi_{\mathrm{tr}}$ therefore exists at order $y^{2}\lambda$.</p>
+<p><strong>Its order.</strong> Two Yukawa vertices and one quartic: $y^{2}\lambda$, one power of the quartic beyond the leading Yukawa process. It is a different process at a different order, and calling it "the trace emission" would conflate it with the absent elementary vertex.</p>
+<p><strong>Why the distinction is worth the paragraph.</strong> The absent vertex and the allowed loop are the case's version of a distinction the corpus draws repeatedly: a vanishing <em>coupling</em> and a vanishing <em>amplitude</em> are different objects. The elementary trace emission is absent at every order in $\lambda$; the two-step process is present at order $y^{2}\lambda$; and a reader who measures the latter and reports the former has measured something else.</p>
+<h2 id="the-substitution-rule-stated-as-a-prescription">The Substitution Rule, Stated as a Prescription</h2>
+<p><strong>The prescription, in three lines.</strong> Take the parent's diagram; replace every Yukawa insertion $y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$ by $y\Xi_{0}$; delete every diagram containing a trace-Yukawa vertex. Nothing else changes.</p>
+<p><strong>Why a prescription is enough.</strong> Because the deleted vertex is momentum-independent and the surviving one differs only in its matrix structure, no propagator, no momentum routing and no symmetry factor changes. A prescription that touched kinematics would need a recomputation; this one does not.</p>
+<p><strong>The one place the prescription needs care.</strong> The polarisation sum. Replacing $\Xi$ by $\Xi_{0}$ inside an amplitude is not the same as replacing the sum over sixteen polarisations by a sum over fifteen, and the two operations must be done together: the amplitude uses $\Xi_{0}$, and the completeness relation is the traceless one. Doing one without the other double-counts or under-counts the trace direction by exactly one polarisation.</p>
+<h2 id="the-phase-space-and-the-one-place-the-spectrum-enters">The Phase Space, and the One Place the Spectrum Enters</h2>
+<p><strong>A cross section is a squared amplitude times a phase-space volume, and the case's spectrum enters only through the volume.</strong> For a two-body final state,</p>
+<p>$$
+\Phi_{2}=\frac{1}{8\pi}\frac{2\lvert\mathbf p\rvert}{\sqrt{s}},
+\qquad
+\lvert\mathbf p\rvert=\frac{\sqrt{\lambda(s,m_{1}^{2},m_{2}^{2})}}{2\sqrt{s}},
+$$</p>
+<p>with $\lambda$ the Källén function. The amplitude carries the vertex's matrix element; the volume carries the masses.</p>
+<p><strong>Where the masses come from.</strong> From the propagator's poles, which are the eigenvalues of $y\Xi_{0}$: one at $3|y|v$ and three at $|y|v$ on the reference direction. So a final state with a lepton line has a larger threshold than one with a quark line, and the difference is $2|y|v$ — the same gap the thermodynamic article's middle regime turns on.</p>
+<p><strong>What the case's phase space is not.</strong> It is not the observed phase space: the observed masses are built below the rung, and above it the masses are the field-dependent ones. A reader who computes a cross section on $D$ and compares it with a measurement has compared a phase's kinematics with a low-energy one, which is the same mixing the mass-matrix article warns against for the ratio.</p>
+<p><strong>Why the article states it at all.</strong> Because the spectrum appears in exactly two places in a calculation — the propagator's poles and the phase-space volume — and both trace back to $\Xi_{0}$'s eigenvalues. A reader who has followed the vertex list to this point has the whole of the case's kinematic dependence in two formulas, and neither involves $t$.</p>
+<p><strong>The check on the statement.</strong> Set $y=0$ and the poles coincide at zero: the phase space is the massless one and the vertex is absent. The case's spectrum and its vertex appear and disappear together, because they are the same coefficient's two appearances.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p><strong>It does not restate the parent's rules.</strong> The three-momentum structure of $AAA$, the algebra of the quartic and the spinor conventions are the parent's.</p>
+<p><strong>It does not compute a cross section.</strong> The article classifies diagrams and states the substitution. A reader who wants a differential cross section reads it from the parent's worked diagrams.</p>
+<p><strong>It does not call the vanished diagrams "forbidden".</strong> They are not forbidden by a conservation law; they are zero because a coupling is zero. The distinction matters if a reader looks for a selection rule to explain them.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The surviving Yukawa vertex is momentum-independent and carries $\Xi_{0}$.</li>
+<li>The trace-Yukawa vertex is $-iy\operatorname{tr}(\mathbb 1\Xi_{0})=0$ in the quartet index.</li>
+<li>A diagram with a zero vertex is zero before any sum is formed, so it is not a cancellation.</li>
+<li>The five connection vertices, the quartic and the surviving Yukawa vertex are the parent's.</li>
+<li>The parent's three worked diagrams survive, with $\Xi_{0}$ in their Yukawa insertions.</li>
+<li>The scalar sum runs over fifteen polarizations on fermion lines and sixteen on scalar and gauge lines.</li>
+<li>No propagator changes, because the deleted vertex was momentum-independent.</li>
+<li>No cross section is recomputed; the parent's stand with the substitution.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's diagram set is the parent's with one vertex removed. The surviving Yukawa vertex is momentum-independent and carries the projector; the deleted vertex is zero, so every diagram containing it is identically zero rather than cancelled. The five connection vertices, the quartic and the surviving Yukawa vertex are unchanged, the parent's three worked diagrams all survive, and the cross sections are the parent's with $y\Xi_{0}$ in place of $y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$. The only count that moves is the scalar polarization sum on fermion lines: fifteen of sixteen.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Xi_{0}$</td>
+<td>the projector carried by the surviving Yukawa vertex</td>
+</tr>
+<tr>
+<td>$t_{a}$</td>
+<td>the fifteen generators, $\operatorname{tr}t_{a}t_{b}=\tfrac12\delta_{ab}$</td>
+</tr>
+<tr>
+<td>$\delta\Xi_{a}$, $\delta t$</td>
+<td>the fifteen traceless and one trace scalar fluctuations</td>
+</tr>
+<tr>
+<td>$f_{abc}$</td>
+<td>the structure constants of the five gauge vertices</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-applications-of-the-traceless-yukawa-case.html">The Applications of the Traceless-Yukawa Case</a>. The same content at the level of processes.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

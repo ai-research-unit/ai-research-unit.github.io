@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Gauge Identity, the Anomaly and the Axioms of the Traceless-Yukawa Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. The parent&#x27;s BRST system, its Ward identities, its anomaly cancellation and its axioms are the architecture&#x27;s invariants. Which of them does…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-gauge-identity-the-anomaly-and-the-axioms-of-the-traceless-yukawa-case"><strong>The Gauge Identity, the Anomaly and the Axioms of the Traceless-Yukawa Case</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The parent's BRST system, its Ward identities, its anomaly cancellation and its axioms are the architecture's invariants. Which of them does the deletion touch?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{none of the identities, and one parameter: the Yukawa block's three numbers become one, and with the relative phase goes the matter sector's only }CP\text{-violating parameter.}\;}
+$$</p>
+<p><strong>Why the identities survive.</strong> They are statements about the gauge sector: the nilpotency of the BRST operator, the Slavnov–Taylor identities of the fifteen connections and ghosts, the triangle's cancellation. The case changes no representation and no gauge coupling, so every one of them stands. What the case changes is a coefficient inside the matter sector, and the matter sector's identities are the ones that must be <em>checked</em>, not assumed.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $y'=0$. The parent's BRST system and the anomaly's content argument are the parent's, and <a href="the-density-and-the-action-of-the-traceless-yukawa-case.html">the density article</a> states the singlet structure.</p>
+<p><strong>Position.</strong> The gauge-identity stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>. A connector, with one statement about $CP$.</p>
+<h2 id="brst">BRST</h2>
+<p><strong>The operator.</strong> $s$ acts on the connection, the ghosts, the scalar and the fermions with the parent's rules. Its nilpotency, $s^{2}=0$, follows from the algebra's Jacobi identity and from the assignment of the ghosts to the adjoint. None of that involves a Yukawa coefficient.</p>
+<p><strong>The gauge-fixing sector.</strong> $s$ acting on the gauge-fixing condition produces the ghost kinetic term; the Faddeev–Popov determinant is the parent's. The case keeps fifteen connections and one gauge parameter, so the sector is the parent's word for word.</p>
+<p><strong>The matter sector's invariance.</strong> The Yukawa term is a singlet:</p>
+<p>$$
+s\bigl(y\,\bar\xi\,\Xi_{0}\,\xi\bigr)=0,
+$$</p>
+<p>because the fermion pair and the traceless scalar are contracted into a gauge singlet and the BRST variation of a singlet vanishes. The trace-Yukawa term, had it been kept, would have been a singlet too — this is why the deletion cannot break BRST even in principle: both rows were invariant, and removing one leaves the other invariant.</p>
+<p><strong>The consequence.</strong> The physical state space is the parent's cohomology, and the case's physical states are the parent's. No state is removed by the deletion, because no state was created by a Yukawa row.</p>
+<h2 id="the-ward-identities">The Ward Identities</h2>
+<p><strong>The fermion two-point identity.</strong> For the gauge current,</p>
+<p>$$
+k_{\mu}\Gamma^{\mu}(p+k,p)=S_{F}^{-1}(p+k)-S_{F}^{-1}(p),
+$$</p>
+<p>with $S_{F}^{-1}(p)=i p\!\!\!/\,+y\Xi_{0}$ in the case. The right-hand side is the difference of two inverse propagators, so the mass term cancels in the difference: $y\Xi_{0}-y\Xi_{0}=0$. The identity is satisfied with the case's propagator for the same reason it is satisfied with the parent's — the mass term is momentum-independent and cancels.</p>
+<p><strong>The scalar's identity.</strong> The gauge variation of the Yukawa term produces the commutator structure that the $A\Xi\Xi$ vertex supplies. In the case the vertex is $[t_{a},\Xi_{0}]$, and since $[t_{a},\mathbb 1]=0$ this is $[t_{a},\Xi]$. So the identity's two sides are the parent's, with the trace direction simply absent from both.</p>
+<p><strong>What a reader should check.</strong> That the projector does not spoil the identity's tensor structure. It does not: $\Xi_{0}$ is a fixed matrix in the quartet index, and the identity's structure is in the Lorentz and gauge indices.</p>
+<h2 id="the-anomaly">The Anomaly</h2>
+<p><strong>The triangle.</strong> The cubic anomaly is proportional to $\operatorname{tr}\bigl(\{T^{a},T^{b}\}T^{c}\bigr)$ summed over the fermion content. The content is the parent's — eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$ — so the sum is the parent's and it cancels.</p>
+<p><strong>Why a Yukawa cannot enter.</strong> The anomaly is a property of the gauge currents' triangle. A Yukawa vertex attaches a scalar to two fermions; it is not a gauge current. Deleting a Yukawa row therefore cannot create or remove an anomaly.</p>
+<p><strong>The axial current.</strong> Its divergence has the standard form</p>
+<p>$$
+\partial_{\mu}j^{\mu}_{5}=2i\,\bar\xi\,M\,\gamma_{5}\,\xi+\frac{g_{4}^{2}}{16\pi^{2}}\epsilon^{\mu\nu\kappa\lambda}\operatorname{tr}F_{\mu\nu}F_{\kappa\lambda},
+$$</p>
+<p>with $M=y\Xi_{0}$. The mass term is traceless, so the trace direction contributes nothing to the axial divergence. In the parent the trace piece $y'(\operatorname{tr}\Xi)\bar\xi\gamma_{5}\xi$ was present; the case removes it.</p>
+<p><strong>What that means for $CP$.</strong> A complex Yukawa coefficient can carry a phase, and a relative phase between two coefficients is invariant under the axial rotation that removes a single coefficient's phase. The parent has two coefficients and therefore one invariant phase, $\arg(y'/y)$. The case has one, whose phase the axial rotation removes. So the matter sector has no $CP$-violating parameter, and the only $CP$-odd parameter left in the theory is the topological angle $\theta_{4}$.</p>
+<p><strong>The honest qualification.</strong> "No matter $CP$ violation" is a statement about the <em>classical</em> Yukawa block and its one-loop renormalization. It is not a theorem that no $CP$-odd observable exists: $\theta_{4}$'s effects and the scalar potential's real coefficients can combine into $CP$-odd observables, and the case does not compute them.</p>
+<h2 id="the-axioms">The Axioms</h2>
+<p><strong>What the axioms are about.</strong> The algebra, the trace form, the reality conditions and the grading. None of them is a Yukawa coefficient: they are properties of $M_{4}(\mathbb{C})$, its biquaternion structure and the real form the model uses.</p>
+<p><strong>Unitarity.</strong> The case's mass matrix is Hermitian at every point of field space, so the fermion propagator's poles are on the real axis and the Fock space's norm is positive. Deleting a Hermitian mass structure cannot produce a ghost.</p>
+<p><strong>Causality and the spectral condition.</strong> The kinetic terms are the parent's and the mass insertion is a constant matrix, so the propagator's analytic structure is the parent's. No new pole is created, because no new field is created.</p>
+<p><strong>The one axiom-adjacent statement the case makes.</strong> The theory's parameter set is the parent's minus one modulus, and the deleted modulus was the only source of a matter $CP$ phase. That is a statement about the axioms' <em>content</em>, not about their truth.</p>
+<h2 id="the-slavnovtaylor-identity-written">The Slavnov–Taylor Identity, Written</h2>
+<p><strong>The identity is one equation, and the case writes it with one term fewer.</strong> With $\Gamma$ the effective action and $S$ the classical action, the Slavnov–Taylor identity reads $\mathcal S(\Gamma)=0$, where $\mathcal S$ is the antibracket with the BRST charge. Splitting it by the number of external matter fields,</p>
+<p>$$
+\mathcal S(\Gamma)=\underbrace{\mathcal S_{AA}(\Gamma)}_{\text{gauge and ghosts}}+\underbrace{\mathcal S_{A\Xi}(\Gamma)}_{\text{scalar}}+\underbrace{\mathcal S_{A\xi}(\Gamma)}_{\text{fermion}}=0,
+$$</p>
+<p>and in the case each piece is the parent's: the first because the gauge sector is; the second because the $A\Xi\Xi$ vertex's commutator does not see the trace; the third because the mass insertion is momentum-independent and drops out of the identity's difference.</p>
+<p><strong>What the identity constrains.</strong> It relates the gauge–fermion vertex's longitudinal part to the difference of inverse propagators, and the gauge–scalar vertex's to the scalar's two-point function. Neither relation contains a Yukawa <em>coupling</em> in the sense of a vertex structure: they contain the mass matrix, which the case's substitution changes, and they are satisfied for every substitution that is momentum-independent.</p>
+<p><strong>The honest limit.</strong> The identity holds order by order in perturbation theory, and the case's proof is the parent's proof with the substituted propagator. A reader who wants the identity's two-loop verification will find it in the parent and will find no place where the deletion changes the diagram set — the deleted vertex is zero, and a zero vertex contributes to no identity.</p>
+<h2 id="the-axial-rotation-worked">The Axial Rotation, Worked</h2>
+<p><strong>One coefficient's phase is unphysical.</strong> The rotation $\xi\to e^{i\alpha\gamma_{5}}\xi$ multiplies every Yukawa insertion by $e^{-2i\alpha}$. So a single complex coefficient's phase can be removed by choosing $\alpha=\tfrac12\arg y$, and the physical Yukawa data is $|y|$ alone.</p>
+<p><strong>Two coefficients leave one invariant.</strong> With $y$ and $y'$ both present, the rotation multiplies both by the same factor, so the ratio $y'/y$ is invariant and its phase $\arg(y'/y)$ is a physical parameter. The parent has one such invariant; the case, having one coefficient, has none.</p>
+<p><strong>Why this is not a symmetry of the case.</strong> The rotation is a field redefinition and not a symmetry of the action: it changes the fermion measure only if the current is anomalous, and here the axial current's anomaly is the triangle's, which the content fixes. The rotation's effect on the <em>parameters</em> is what matters: it removes a phase from the parameter list, and with it the only matter-sector $CP$ phase.</p>
+<p><strong>What survives.</strong> $\theta_{4}$, the topological angle, and the scalar potential's real coefficients. The case's $CP$ structure is therefore the gauge sector's alone — a statement that is easy to state and easy to mis-state: the case does not "conserve $CP$", it has no <em>matter</em> $CP$ phase.</p>
+<h2 id="the-parameter-count-written-down">The Parameter Count, Written Down</h2>
+<p><strong>The eight numbers, with their origins.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>parameter</th>
+<th>count</th>
+<th>what it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$g_{4}$</td>
+<td>$1$</td>
+<td>the gauge coupling</td>
+</tr>
+<tr>
+<td>$\mu_{\Xi}$, $\mu_{s}$</td>
+<td>$2$</td>
+<td>the traceless and trace mass terms</td>
+</tr>
+<tr>
+<td>$\lambda_{1}$, $\lambda_{2}$, $\lambda_{3}$, $\lambda_{4}$</td>
+<td>$4$</td>
+<td>the four quartics</td>
+</tr>
+<tr>
+<td>$\lvert y\rvert$</td>
+<td>$1$</td>
+<td>the surviving Yukawa modulus</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Against the parent's ten.</strong> The parent's extra two are $|y'|$ and $\arg(y'/y)$ — a modulus and a phase, exactly the two the deletion removes. The arithmetic $10\to8$ is the parent's; the table's purpose is to show that the two removed numbers are the two that a second Yukawa row brings, and not, say, a quartic or a mass.</p>
+<p><strong>What the count does not include.</strong> $\zeta$, which is a gauge parameter and not a physical one; $\theta_{4}$, which is an angle and not a coupling; and the scale $\mu$, which is a scheme label. A reader who adds these and reports eleven or twelve is counting different kinds of thing on one line.</p>
+<p><strong>The check that matters.</strong> Remove one more row — set $y=0$ — and the count is seven, the no-Yukawa leaf's. Add the trace row back — set $y'\neq0$ — and the count is ten, the parent's. The table is the case tree's arithmetic at this node.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p><strong>It does not re-derive BRST.</strong> The nilpotency and the Slavnov–Taylor identities are the parent's.</p>
+<p><strong>It does not compute the anomaly coefficient.</strong> The content argument is enough, and the number is the parent's.</p>
+<p><strong>It does not claim $CP$ conservation.</strong> It claims the absence of a matter phase, and it names $\theta_{4}$ as the remaining $CP$-odd parameter.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$s^{2}=0$ follows from the algebra and the ghost assignment, neither of which involves $y$ or $y'$.</li>
+<li>The gauge-fixing and ghost sectors are the parent's, because the connection sector is.</li>
+<li>The Yukawa term is a gauge singlet, so its BRST variation vanishes; so did the deleted row's.</li>
+<li>The fermion Ward identity holds because the mass term cancels in the difference of inverse propagators.</li>
+<li>The scalar's Ward identity holds because $[t_{a},\Xi_{0}]=[t_{a},\Xi]$.</li>
+<li>The cubic anomaly cancels because the fermion content is the parent's.</li>
+<li>The axial divergence's mass term is traceless, so the trace direction contributes nothing.</li>
+<li>The Yukawa block has one modulus and no invariant relative phase; the only $CP$-odd parameter left is $\theta_{4}$.</li>
+<li>The mass matrix is Hermitian everywhere, so no ghost is produced.</li>
+<li>No state is removed from the physical space by the deletion.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The parent's BRST system, Ward identities, anomaly cancellation and axioms all survive, because they are statements about the gauge sector and the algebra, and the case changes neither. The matter sector's identities hold with the traceless mass matrix: the mass term cancels in the Ward identity's difference and the commutator identity is unaffected because the trace commutes. The one substantive change is in the parameter count: the Yukawa block's three numbers become one, and with the relative phase goes the matter sector's only $CP$-violating parameter, leaving $\theta_{4}$ as the theory's only $CP$-odd angle.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$s$</td>
+<td>the BRST operator, $s^{2}=0$</td>
+</tr>
+<tr>
+<td>$\Gamma^{\mu}$</td>
+<td>the amputated fermion–gauge vertex</td>
+</tr>
+<tr>
+<td>$j^{\mu}_{5}$</td>
+<td>the axial current</td>
+</tr>
+<tr>
+<td>$\arg(y'/y)$</td>
+<td>the parent's invariant matter phase, absent</td>
+</tr>
+<tr>
+<td>$\theta_{4}$</td>
+<td>the topological angle, the remaining $CP$-odd parameter</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-density-and-the-action-of-the-traceless-yukawa-case.html">The Density and the Action of the Traceless-Yukawa Case</a>. The singlet structure of the surviving row.</li>
+<li><a href="the-regulator-and-the-subtraction-of-the-traceless-yukawa-case.html">The Regulator and the Subtraction of the Traceless-Yukawa Case</a>. The three-to-one count of the Yukawa numbers.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

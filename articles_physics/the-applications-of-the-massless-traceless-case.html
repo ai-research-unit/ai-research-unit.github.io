@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Applications of the Massless-Traceless Case: The Gauge and Yukawa Processes and a Scalar Sector With No Tree-Level Mass — Biquaternion Universe</title>
+  <meta name="description" content="The question. Which of the parent&#x27;s processes survive the deletion of row, and what happens to the ones that used it?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-applications-of-the-massless-traceless-case-the-gauge-and-yukawa-processes-and-a-scalar-sector-with-no-tree-level-mass"><strong>The Applications of the Massless-Traceless Case: The Gauge and Yukawa Processes and a Scalar Sector With No Tree-Level Mass</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-applications-of-the-massless-traceless-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Which of the parent's processes survive the deletion of row $4$, and what happens to the ones
+that used it?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{every process whose only scalar vertex was the mass insertion is absent identically; the five connection-carrying types, the quartic and both Yukawa rows survive; and every surviving scalar amplitude becomes infrared-sensitive.}\;}
+$$</p>
+<p><strong>The three statements.</strong> The gauge sector's processes are the parent's, because the gauge sector is untouched.
+The quartic's processes are the parent's, because the quartic is untouched. The processes that used the
+$\mu_{\Xi}\operatorname{tr}\Xi^{2}$ vertex are absent — not suppressed, absent — because the vertex does not
+exist. And the scalar amplitudes that survive lose their tree-level mass, so their infrared behaviour is the
+case's own.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, at the level of the Feynman rules. The rules
+themselves are the parent's and are cited, not restated.</p>
+<p><strong>Position.</strong> The applications shelf of <em>Biquaternion Universe Primordial Model Massless-Traceless</em>. A
+connector: it states the split and the classification rule, and defers the vertex list to the parent.</p>
+<h2 id="the-seven-types-row-by-row">The Seven Types, Row by Row</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>type</th>
+<th>rows that feed it</th>
+<th>at $\mu_{\Xi}=0$</th>
+<th>the processes it carries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$AAA$</td>
+<td>$1$</td>
+<td>present</td>
+<td>connection scattering, the running</td>
+</tr>
+<tr>
+<td>$AAAA$</td>
+<td>$1$</td>
+<td>present</td>
+<td>four-connection contact</td>
+</tr>
+<tr>
+<td>$\bar\xi A\xi$</td>
+<td>$2$</td>
+<td>present</td>
+<td>fermion–gauge scattering</td>
+</tr>
+<tr>
+<td>$A\Xi\Xi$</td>
+<td>$3$</td>
+<td>present</td>
+<td>scalar pair production by two connections</td>
+</tr>
+<tr>
+<td>$AA\Xi\Xi$</td>
+<td>$3$</td>
+<td>present</td>
+<td>scalar–gauge contact</td>
+</tr>
+<tr>
+<td>$\Xi\Xi\Xi\Xi$</td>
+<td>$6$–$9$</td>
+<td>present</td>
+<td>scalar scattering</td>
+</tr>
+<tr>
+<td>$\bar\xi\xi\Xi$</td>
+<td>$10$, $11$</td>
+<td>present</td>
+<td>fermion–scalar vertices</td>
+</tr>
+</tbody>
+</table></div>
+<p>The table is the parent's and does not move. What moves is not a row of it but a <em>propagator</em>: the
+two-point scalar vertex, which is not one of the seven types and which the parent's rows $4$ and $5$ supply.</p>
+<h2 id="the-classification-rule">The Classification Rule</h2>
+<p><strong>The rule.</strong> A process is absent from the case exactly when its only scalar two-point insertion was
+$\mu_{\Xi}\operatorname{tr}\Xi^{2}$.</p>
+<p><strong>Why the rule is exact.</strong> The two-point sector of the scalar is $-\mu_{\Xi}\operatorname{tr}\Xi^{2}-\mu_{s}(\operatorname{tr}\Xi)^{2}$.
+With $\mu_{\Xi}=0$ the fifteen have no two-point vertex at all, and the trace has one. So a diagram that needed
+the fifteen's mass insertion to be a tree-level diagram has no tree-level version — the vertex is missing from
+the list, not small.</p>
+<p><strong>Which processes those are.</strong> Three kinds, and they are worth naming because a reader will look for them:</p>
+<ul>
+<li><strong>The fifteen's tree-level propagation at zero momentum.</strong> The propagator is $i/k^{2}$ and not
+  $i/(k^{2}-\mu_{\Xi})$: there is no mass shell at $k^{2}=\mu_{\Xi}$ to put a fifteen on.</li>
+<li><strong>The fifteen's mixing with the trace through the mass matrix.</strong> The parent's quadratic form is block
+  diagonal, so there was no mixing to remove; but the parent could treat the fifteen as heavy and integrate them
+  out at a threshold $\mu_{\Xi}$, and the case has no such threshold.</li>
+<li><strong>Any process whose kinematics assumed a scalar mass.</strong> Threshold production, two-body decays of a fifteen,
+  and the mass-suppressed contributions to the gauge self-energies are all absent at tree level, and they come
+  back only as loop effects with the loop's own scale.</li>
+</ul>
+<h2 id="what-survives-and-in-what-state">What Survives, and in What State</h2>
+<p><strong>Gauge processes.</strong> Unchanged. The vertices are the parent's, the propagators are the parent's, and the
+fifteen connections are massless exactly as above $M_{\mathrm{VR}}$.</p>
+<p><strong>Fermion processes.</strong> Unchanged at the vertices. The fermion propagator is massless at $\Xi=0$, which is also
+the parent's statement at the symmetric point; the difference is that in the parent the scalar background that
+could give a mass is a fluctuation about a massive vacuum, and here it is a fluctuation about a flat one.</p>
+<p><strong>Scalar processes.</strong> Present, and changed in their infrared. $\Xi\Xi\to\Xi\Xi$ through the quartics has
+massless external and internal lines, so the amplitude has collinear and soft divergences that the parent's
+massive fifteen did not have. These are not errors: they are the standard infrared structure of a theory with
+massless scalars, and they are resummed by the same object that generates the scale — the one-loop effective
+potential.</p>
+<p><strong>Yukawa processes.</strong> Present, both rows. At $\Xi=0$ the fermions are massless and the $\bar\xi\xi\Xi$ vertex
+carries an external scalar; the amplitude is finite at tree level and infrared-sensitive in loops with a
+fifteen.</p>
+<h2 id="the-two-sectors-that-must-be-kept-apart">The Two Sectors That Must Be Kept Apart</h2>
+<p><strong>The trace's processes.</strong> The trace is massive at $4\mu_{s}$ and has its own two-point vertex, its own
+$\lambda_{3},\lambda_{4}$ interactions and its own Yukawa row $y'$. So the trace's processes are the parent's
+and are not infrared-sensitive; a reader who applies the fifteen's treatment to the trace will get the
+infrared wrong.</p>
+<p><strong>The fifteen's processes.</strong> Massless, and infrared-sensitive. The two sectors decouple at tree level because
+the quadratic form is block diagonal, and they recouple through $\lambda_{3}$ and through the loop.</p>
+<h2 id="what-absent-means-operationally">What "Absent" Means Operationally</h2>
+<p><strong>Three grades of statement.</strong> A process can be <em>absent identically</em> (the vertex does not exist), <em>suppressed</em>
+(an amplitude exists and is small), or <em>kinematically closed</em> (the amplitude exists and the phase space does
+not). The case's deletion produces the first and, at tree level, the third; it never produces the second, and
+the distinction has experimental content because the three behave differently under a change of scale.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>statement</th>
+<th>what it means</th>
+<th>how it changes with $\mu$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>absent identically</td>
+<td>no vertex in $\mathcal L$</td>
+<td>does not change</td>
+</tr>
+<tr>
+<td>suppressed</td>
+<td>a vertex exists with a small coefficient</td>
+<td>runs with the coefficient</td>
+</tr>
+<tr>
+<td>kinematically closed</td>
+<td>a threshold sits above the energy</td>
+<td>opens when the scale passes it</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the deletion's absences are the first kind.</strong> The fifteen's two-point vertex is a term in the quadratic
+part of the action. Removing row $4$ removes it from the action, not from the amplitude: there is no operator
+whose coefficient could run to a small value and then grow. A cross section computed from the case's Feynman
+rules therefore has no term that approximates the parent's mass insertion at any scale; the parent's term is
+simply not in the answer.</p>
+<p><strong>Why the tree-level absences are the third kind as well.</strong> A process like "fifteen decays into two
+connections" needs a fifteen with a mass above the two-connection threshold. In the case the fifteen has no
+mass, so the process has no threshold to be above: the two-body decay of a massless particle into two massless
+particles is kinematically forbidden, and it is forbidden at every order at which the fifteen stays massless.
+At one loop the fifteen acquires a mass $h_{i}\phi_{*}^{2}$, and the decay channel opens — which is why the
+case's "absent" processes are absent <em>at the symmetric point</em> and are present in the broken phase, a statement
+that belongs to the restructuring and not to this shelf.</p>
+<p><strong>The bookkeeping rule.</strong> A reader checking a claimed absence should ask which of the three grades it is,
+because only the first is a statement about the Lagrangian. The taxonomy above is the article's, and it is used
+by the cross-section article when it counts the channels that survive.</p>
+<h2 id="the-return-channel-at-one-loop">The Return Channel at One Loop</h2>
+<p><strong>What comes back.</strong> Every process made absent by the deletion comes back at one loop, with a coefficient that
+is a product of quartic couplings and a logarithm. The reason is structural: the loop's internal lines are
+fifteen, whose mass at a displaced background is $h_{i}\phi^{2}$, so a diagram with two quartic vertices and
+one internal fifteen reproduces the topology of the deleted mass insertion with $\mu_{\Xi}$ replaced by
+$h_{i}\phi^{2}$.</p>
+<p><strong>The size.</strong> The replacement is the case's whole quantitative content. A parent amplitude proportional to
+$\mu_{\Xi}$ becomes a case amplitude proportional to $\lambda\phi^{2}/16\pi^{2}$ times a logarithm; with
+$\lambda\sim10^{-2}$ and $\phi_{*}$ near $\mu$ the return is two to three orders of magnitude below the parent's
+term at the same nominal scale. So "absent" and "small" are not in conflict: the term is absent from the
+Lagrangian and its replacement is loop-suppressed, and the two statements are made at different orders.</p>
+<p><strong>The shape.</strong> The return carries the logarithm of the ratio of the fifteen's mass to the renormalisation
+scale, $\ln(h_{i}\phi^{2}/\mu^{2})$, so it is not a constant: it grows with $\phi$ and it changes sign at
+$\phi^{2}=\mu^{2}/h_{i}$. A reader who wants a number should take the coefficient from the effective-theory
+article, which is the same logarithm organised by direction, and not from a fixed-order computation at a single
+scale.</p>
+<p><strong>Why the trace's processes do not have a return channel.</strong> The trace's mass $4\mu_{s}$ is a tree-level
+parameter, so its processes are the parent's at every order and there is nothing to return. The asymmetry
+between the two scalar sectors — one with a tree mass and one without — is what makes the case's loop structure
+different from the parent's rather than merely smaller.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p>It does not restate the Feynman rules, which are the parent's. It does not compute a cross section, which is
+§<em>The Diagram and the Cross Section</em>'s. It does not resum the infrared, which is §<em>The Effective Theory</em>'s. And
+it does not claim that a process is "suppressed" when it is absent: the distinction is the rule's whole point.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The seven interaction types are all present; the deletion removes no vertex type.</li>
+<li>The absent object is the fifteen's two-point insertion, which is not one of the seven types.</li>
+<li>A process is absent iff its only scalar two-point vertex was $\mu_{\Xi}\operatorname{tr}\Xi^{2}$.</li>
+<li>The trace keeps a two-point vertex, a mass and its interactions, so its processes are the parent's.</li>
+<li>Scalar amplitudes with massless lines have the standard infrared divergences of a massless-scalar theory.</li>
+<li>No threshold at $\mu_{\Xi}$ exists in the case, because there is no $\mu_{\Xi}$.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's applications are the parent's with one class removed and one class made infrared-sensitive. Every
+gauge and Yukawa process survives with the parent's vertices; the quartic's scalar processes survive and become
+soft- and collinear-divergent because the fifteen are massless; and the processes that needed a fifteen's mass
+insertion are absent identically. The trace's processes are the parent's, and the two scalar sectors decouple at
+tree level and recouple through $\lambda_{3}$ and the loop.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>the seven types</td>
+<td>$AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$, $\Xi\Xi\Xi\Xi$, $\bar\xi\xi\Xi$</td>
+</tr>
+<tr>
+<td>two-point insertion</td>
+<td>the mass vertex of rows $4$ and $5$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen.html">The Feynman Rules of the Primordial Model</a>. The vertices.</li>
+<li><a href="the-applications-of-the-traceless-yukawa-case.html">The Applications of the Traceless-Yukawa Case</a>. The same shelf, one deletion over.</li>
+<li><a href="the-diagram-and-the-cross-section-of-the-massless-traceless-case.html">The Diagram and the Cross Section of the Massless-Traceless Case</a>. The amplitudes and their infrared.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

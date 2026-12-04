@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With — Biquaternion Universe</title>
+  <meta name="description" content="The question. The one-loop potential in a background has the form. What is, what does it depend on, and what is it not?">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-the-massless-traceless-case-math0-and-the-three-computations-it-is-confused-with"><strong>The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-one-loop-coefficient-of-the-massless-traceless-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The one-loop potential in a background $\Xi=\phi\hat U$ has the form
+$\phi^{4}[A(\hat U)\ln(\phi^{2}/\mu^{2})+B(\hat U)]$. What is $A(\hat U)$, what does it depend on, and what is
+it not?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;A(\hat U)=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4y^{4}\operatorname{tr}\hat U^{4}\Bigr),\;}
+$$</p>
+<p>with $H$ the mass-squared matrix of the fifteen at $\phi=1$, $w_{a}$ the connection mass eigenvalues in units of
+$g_{4}^{2}\phi^{2}$, and the three terms the scalar, connection and fermion sectors.</p>
+<p><strong>The three statements.</strong> First, the coefficient is a sum of three positive-definite-or-not contributions, each
+the fourth power of a mass, and the only direction-dependent inputs are the Hessian's spectrum and
+$\operatorname{tr}\hat U^{4}$. Second, it is <em>not</em> the number $0.0570\lambda_{1}^{2}$: that number is the
+coefficient at the identity background, where there is no direction at all, and it is a ceiling. Third, the
+coefficient is not a mass and not a spectrum: it is the coefficient of a logarithm, and the masses at the
+minimum are a second derivative of a different object.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, at one loop, in minimal subtraction.</p>
+<p><strong>Position.</strong> The coefficient article of <em>Biquaternion Universe Primordial Model Massless-Traceless</em>. It
+assembles $A$ from the three sectors and separates it from the two other computations the corpus calls by the
+same name; the minimisation is §<em>The Effective Theory</em>'s.</p>
+<h2 id="the-three-sectors">The Three Sectors</h2>
+<p>The one-loop potential's logarithm is a sum over every field of $\pm\tfrac14 m^{4}\ln(m^{2}/\mu^{2})$, rewritten
+in the background $\Xi=\phi\hat U$ with $m^{2}=\phi^{2}k$:</p>
+<p>$$
+V_{\text{loop}}=\frac{\phi^{4}}{64\pi^{2}}\sum_{i}n_{i}k_{i}^{2}\Bigl(\ln\frac{\phi^{2}k_{i}}{\mu^{2}}-c_{i}\Bigr)
+=\phi^{4}\Bigl[A\ln\frac{\phi^{2}}{\mu^{2}}+B\Bigr],
+$$</p>
+<p>with $n_{i}=+1$ for a real scalar, $+3$ for a connection, $-4$ for a Dirac fermion, and $c_{i}=\tfrac32$ for
+scalars and fermions, $\tfrac56$ for connections.</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>multiplicity</th>
+<th>$k_{i}$</th>
+<th>its term in $A$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen scalars</td>
+<td>$15$</td>
+<td>eigenvalues $h_{i}$ of $H$</td>
+<td>$+\operatorname{tr}H^{2}/64\pi^{2}$</td>
+</tr>
+<tr>
+<td>one trace</td>
+<td>$1$</td>
+<td>$4\mu_{s}/\phi^{2}$</td>
+<td>included in $\operatorname{tr}H^{2}$</td>
+</tr>
+<tr>
+<td>fifteen connections</td>
+<td>$15$</td>
+<td>$g_{4}^{2}w_{a}$</td>
+<td>$+3g_{4}^{4}\sum w_{a}^{2}/64\pi^{2}$</td>
+</tr>
+<tr>
+<td>eight Weyl = four Dirac</td>
+<td>$4$</td>
+<td>$y^{2}\lambda_{i}^{2}$</td>
+<td>$-4y^{4}\operatorname{tr}\hat U^{4}/64\pi^{2}$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The scalar term.</strong> $\operatorname{tr}H^{2}$ is the sum of the fourth powers of the tree masses at
+$\phi=1$. The counting needs one sentence of care, because the trace is a sixteenth scalar with a mass of its
+own. In the normalisation $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$, which is the one that makes
+$\operatorname{tr}(\partial\Xi)^{2}=\tfrac12\sum(\partial\chi_{a})^{2}+\tfrac14(\partial s)^{2}$, the
+fifteen's masses at $\lambda_{2}=0$ are</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>background</th>
+<th>the fifteen</th>
+<th>the trace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$D$</td>
+<td>$8\times\tfrac12\lambda_{1}$, $6\times\tfrac76\lambda_{1}$, $1\times\tfrac72\lambda_{1}$</td>
+<td>$\tfrac92\lambda_{1}$</td>
+</tr>
+<tr>
+<td>$E$</td>
+<td>$8\times\tfrac12\lambda_{1}$, $7\times\tfrac32\lambda_{1}$</td>
+<td>$\tfrac32\lambda_{1}$</td>
+</tr>
+<tr>
+<td>$\mathbb 1$</td>
+<td>$15\times\tfrac32\lambda_{1}$</td>
+<td>$\tfrac32\lambda_{1}$</td>
+</tr>
+</tbody>
+</table></div>
+<p>At the identity all sixteen masses coincide at $\tfrac32\lambda_{1}\phi^{2}$, which is the corpus's
+$36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}$; the fifteen's share is $\tfrac{135}{4}\lambda_{1}^{2}$
+and the trace's is $\tfrac94\lambda_{1}^{2}$. Including the trace at its quartic mass — the $\mu_{s}=0$
+reading, which is the one the identity number uses — the three sums are</p>
+<p>$$
+\operatorname{tr}H^{2}\big|_{D}=\frac{269}{12}\lambda_{1}^{2}+86\lambda_{1}\lambda_{2}+92\lambda_{2}^{2},
+\qquad
+\operatorname{tr}H^{2}\big|_{E}=\frac{71}{4}\lambda_{1}^{2}+70\lambda_{1}\lambda_{2}+92\lambda_{2}^{2},
+$$</p>
+<p>$$
+\operatorname{tr}H^{2}\big|_{\mathbb 1}=36\lambda_{1}^{2}+108\lambda_{1}\lambda_{2}+96\lambda_{2}^{2}.
+$$</p>
+<p>The difference of the first two is the object the direction rule needs:</p>
+<p>$$
+\operatorname{tr}H^{2}\big|_{D}-\operatorname{tr}H^{2}\big|_{E}=\frac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2},
+$$</p>
+<p>and its sign is $\operatorname{sign}\lambda_{1}$ on the whole bounded cone: for $\lambda_{1}&gt;0$ the
+$\lambda_{1}\lambda_{2}$ term is bounded below by $-\tfrac14\lambda_{1}^{2}$ and the bracket is at least
+$\tfrac23\lambda_{1}^{2}$, while for $\lambda_{1}&lt;0$ it is at most $-\tfrac{34}{3}\lambda_{1}^{2}$. So the
+scalar determinant <strong>always prefers the direction the tree disprefers</strong> — $D$ when $\lambda_{1}&gt;0$ and the even
+split when $\lambda_{1}&lt;0$. That is the first of the three sectors' statements, and it is the one a reader is
+most likely to get backwards.</p>
+<p><strong>The connection term.</strong> The masses are $g_{4}^{2}\phi^{2}w_{a}$ with $w_{a}$ the eigenvalues of
+$-\bigl(2\operatorname{tr}([t_{a},\hat U][t_{b},\hat U])\bigr)$ in the same normalisation. At $D$ six
+eigenvalues equal $\tfrac43$ and nine vanish; at $E$ eight equal $1$ and seven vanish. So</p>
+<p>$$
+\sum_a w_a^2\Big|_{D}=\frac{32}{3},
+\qquad
+\sum_a w_a^2\Big|_{E}=8,
+\qquad
+\sum_a w_a=2\bigl(4-(\operatorname{tr}\hat U)^{2}\bigr)=8\ \text{at every traceless }\hat U .
+$$</p>
+<p>The sum rule is worth a line because it separates the two kinds of direction dependence. Writing
+$[t_{a},\hat U]$ in the basis and taking the trace gives
+$\sum_{a}w_{a}=2\sum_{i&lt;j}(u_{i}-u_{j})^{2}=2\bigl(4\operatorname{tr}\hat U^{2}-(\operatorname{tr}\hat U)^{2}\bigr)$,
+which is direction-blind on the hyperplane and vanishes at the identity, where no generator is broken. The
+<em>sum of squares</em> is not direction-blind: it counts the broken generators weighted by how far apart the
+eigenvalues are, and it is four times larger at $D$ than at $E$ per broken generator. So the gauge sector
+prefers $D$, and the identity point — where the gauge determinant contributes nothing at all — is the worst
+of the three.</p>
+<p><strong>The fermion term.</strong> The four Dirac masses are $y\phi\lambda_{i}$ with $\lambda_{i}$ the eigenvalues of
+$\hat U$, so $\sum m^{4}=y^{4}\phi^{4}\operatorname{tr}\hat U^{4}$ and the term is $-4y^{4}\operatorname{tr}\hat U^{4}$.
+It is negative, it is smallest in magnitude at $E$ ($\operatorname{tr}E^{4}=\tfrac14$) and largest at $D$
+($\tfrac{7}{12}$), so it prefers $E$ — the one sector that does on every branch.</p>
+<h2 id="the-coefficient-at-the-two-ends">The Coefficient at the Two Ends</h2>
+<p>$$
+A(D)=\frac{1}{64\pi^{2}}\Bigl[\frac{269}{12}\lambda_{1}^{2}+86\lambda_{1}\lambda_{2}+92\lambda_{2}^{2}
++32g_{4}^{4}-\frac{7}{3}y^{4}\Bigr],
+$$</p>
+<p>$$
+A(E)=\frac{1}{64\pi^{2}}\Bigl[\frac{71}{4}\lambda_{1}^{2}+70\lambda_{1}\lambda_{2}+92\lambda_{2}^{2}
++24g_{4}^{4}-y^{4}\Bigr],
+$$</p>
+<p>and the difference, which is the object the direction rule uses,</p>
+<p>$$
+A(D)-A(E)=\frac{1}{64\pi^{2}}\Bigl[\underbrace{\frac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}}_{\text{scalar}}+\underbrace{8g_{4}^{4}}_{\text{gauge}}-\underbrace{\frac43y^{4}}_{\text{fermion}}\Bigr].
+$$</p>
+<p><strong>The competition, in one table.</strong></p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>prefers</th>
+<th>why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>scalar</td>
+<td>$D$ if $\lambda_{1}&gt;0$, $E$ if $\lambda_{1}&lt;0$</td>
+<td>the $\tfrac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}$ bracket</td>
+</tr>
+<tr>
+<td>gauge</td>
+<td>$D$ always</td>
+<td>$\tfrac{32}{3}$ against $8$, six broken generators against eight but far heavier</td>
+</tr>
+<tr>
+<td>fermion</td>
+<td>$E$ always</td>
+<td>$\operatorname{tr}\hat U^{4}$ is $\tfrac14$ at $E$ against $\tfrac{7}{12}$ at $D$</td>
+</tr>
+</tbody>
+</table></div>
+<p>So the loop is not committed to either direction: it prefers $D$ when $8g_{4}^{4}$ beats the scalar bracket
+plus $\tfrac43y^{4}$, and $E$ otherwise. At the corpus's $\alpha_{4}=0.058$ one has $8g_{4}^{4}\approx4.25$,
+so on the $\lambda_{1}&gt;0$ branch — where the scalar also prefers $D$ — the loop prefers $D$ unless
+$y^{4}\gtrsim6g_{4}^{4}+\tfrac{7}{2}\lambda_{1}^{2}+12\lambda_{1}\lambda_{2}$; on the $\lambda_{1}&lt;0$ branch
+the scalar's $-\tfrac{34}{3}\lambda_{1}^{2}$ opposes the gauge's $+8g_{4}^{4}$, and the crossover sits at
+$\lvert\lambda_{1}\rvert\approx0.5$ for $y\approx1$.</p>
+<p><strong>The statement that survives every choice.</strong> $A&gt;0$ in the phase for every bounded quartic set with a
+non-fermion-dominated spectrum, and $A&gt;0$ is what makes the one-loop potential bounded below in the
+$\phi\to\infty$ direction at fixed $\hat U$. What does <em>not</em> survive is a single preferred direction: $A(D)$ and
+$A(E)$ are within a few per cent of each other, their ordering is one power of the couplings, and the case's
+whole difficulty is that the exponent's coefficient and the tree's energy are of the same order.</p>
+<h2 id="the-three-computations-called-the-coefficient">The Three Computations Called "the Coefficient"</h2>
+<p><strong>The identity-background number.</strong> $0.0570\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$ is $A$ at
+$\hat U=\tfrac12\mathbb 1$, i.e. along the trace direction, where the sixteen masses are all
+$\tfrac32\lambda_{1}\phi^{2}$ and the connection term vanishes because the identity commutes with everything. It
+is the right number for the question "how large is the scalar sector's contribution at equal coupling", and it
+is three times a doublet's $3\lambda^{2}/16\pi^{2}$. It is <strong>not</strong> the case's coefficient: at the identity
+background there is no direction to choose and no $\lambda_{2}$ dependence, and the number is a ceiling for the
+fifteen-direction case, as the parent's article says.</p>
+<p><strong>The direction rule.</strong> The second computation is $A(\hat U)$ minimised together with $f(\hat U)$: the vacuum's
+energy is $-\tfrac12A(\hat U)\phi_{*}^{4}$ with $\phi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}$, so the direction is
+chosen by maximising $A e^{-2(f+B)/A}$. This is the case's own computation and it is neither the identity
+number nor the spectrum.</p>
+<p><strong>The spectrum shift.</strong> The third computation is the second derivative of $V_{\text{eff}}$ at the minimum,
+which gives the physical masses of the fifteen — a loop-induced mass matrix, of order $A\phi_{*}^{2}$ in size,
+with its own eigenvalues. A reader who quotes "the mass" of a fifteen from $A$ has conflated a coefficient of a
+logarithm with a curvature. The three numbers differ by powers of $\phi_{*}^{2}$ and by logarithms, and the
+article's job is to keep them apart.</p>
+<h2 id="what-the-coefficient-is-not">What the Coefficient Is Not</h2>
+<p><strong>Not a mass.</strong> It has mass dimension zero — it multiplies $\phi^{4}\ln$ and is made of dimensionless couplings.</p>
+<p><strong>Not a spectrum.</strong> Its inputs are fourth powers of masses, so two spectra with the same $\operatorname{tr}H^{2}$
+have the same $A$ and different physics.</p>
+<p><strong>Not scheme-independent.</strong> The finite part $B$ depends on the scheme's constants $c_{i}$; $A$ does not, because
+the scheme's constants multiply $k_{i}^{2}$ and not $\ln k_{i}$. So $A$ is a scheme-independent number and the
+minimum's location is not.</p>
+<p><strong>Not the parent's.</strong> The parent's coefficient has $\mu_{\Xi}$ inside $H$ and inside $B$; the case's has
+$\mu_{\Xi}=0$, so the fifteen's contribution is quartic-squared in the quartics alone and vanishes when the
+quartics do. That is why the case's coefficient has a different <em>shape</em> and the same <em>form</em>.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>$A$ is the sum of three sectors with $n=+1,+3,-4$ and no other field.</li>
+<li>$\operatorname{tr}H^{2}$ at $D$, $E$ and the identity is $\tfrac{269}{12}\lambda_{1}^{2}+86\lambda_{1}\lambda_{2}+92\lambda_{2}^{2}$,
+   $\tfrac{71}{4}\lambda_{1}^{2}+70\lambda_{1}\lambda_{2}+92\lambda_{2}^{2}$ and
+   $36\lambda_{1}^{2}+108\lambda_{1}\lambda_{2}+96\lambda_{2}^{2}$.</li>
+<li>$\operatorname{tr}H^{2}|_{D}-\operatorname{tr}H^{2}|_{E}=\tfrac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}$,
+   whose sign is $\operatorname{sign}\lambda_{1}$ on the cone.</li>
+<li>$\sum w_{a}^{2}$ is $\tfrac{32}{3}$ at $D$ and $8$ at $E$; $\sum w_{a}=2(4-(\operatorname{tr}\hat U)^{2})$,
+   i.e. $8$ at both and $0$ at the identity.</li>
+<li>The fermion term is $-4y^{4}\operatorname{tr}\hat U^{4}$, i.e. $-\tfrac73y^{4}$ at $D$ and $-y^{4}$ at $E$.</li>
+<li>$A(D)-A(E)=\bigl[\tfrac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}+8g_{4}^{4}-\tfrac43y^{4}\bigr]/64\pi^{2}$:
+   scalar and gauge prefer $D$ for $\lambda_{1}&gt;0$, the fermion and (for $\lambda_{1}&lt;0$) the scalar prefer $E$.</li>
+<li>$0.0570\lambda_{1}^{2}$ is the identity-background value and is a ceiling.</li>
+<li>$A$ is scheme-independent; the minimum's location is not.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The one-loop coefficient of the case is a sum of three sectors: the fifteen's Hessian squared, the fifteen
+connections' mass-squared eigenvalues squared, and the fermion trace. Its value depends on the direction through
+$\operatorname{tr}H^{2}(\hat U)$, $\sum w_{a}^{2}$ and $\operatorname{tr}\hat U^{4}$; the scalar determinant
+always prefers the direction the tree disprefers, the gauge determinant always prefers the one-against-three,
+and the fermion determinant always prefers the even split. So the loop's own preference is a competition
+between $8g_{4}^{4}$ and the scalar bracket, and it is decided by the size of the quartic, not by the algebra. It is not the identity-background number $0.0570\lambda_{1}^{2}$, which is a ceiling; it is not the
+direction rule, which minimises it against $f$; and it is not the spectrum, which is a second derivative at the
+minimum. Three computations, three different objects, and the case needs all three kept apart.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$H$</td>
+<td>the fifteen's mass-squared matrix at $\phi=1$</td>
+</tr>
+<tr>
+<td>$w_{a}$</td>
+<td>connection mass eigenvalues in units of $g_{4}^{2}\phi^{2}$</td>
+</tr>
+<tr>
+<td>$k_{i}$</td>
+<td>the general mass-squared eigenvalue in units of $\phi^{2}$</td>
+</tr>
+<tr>
+<td>$A(\hat U)$, $B(\hat U)$</td>
+<td>the logarithm's coefficient and the finite part</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components.html">The One-Loop Effective Potential of the Scalar Matrix at Sixteen Real Components</a>. $0.0570\lambda_{1}^{2}$ and its derivation.</li>
+<li><a href="the-one-loop-coefficient-of-the-case-with-no-force.html">The One-Loop Coefficient of the Case With No Force</a>. The same sector with $g_{4}=0$.</li>
+<li><a href="the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case</a>. What is done with $A$.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

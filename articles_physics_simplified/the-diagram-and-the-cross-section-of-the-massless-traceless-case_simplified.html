@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Diagram and the Cross Section of the Massless-Traceless Case: Massless Scalar Propagators and the Infrared (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. No vertex is deleted: what is deleted is a propagator&#x27;s mass. The fifteen&#x27;s propagator is and the trace&#x27;s is, so every amplitude with a fifteen in…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-diagram-and-the-cross-section-of-the-massless-traceless-case-massless-scalar-propagators-and-the-infrared-simplified"><strong>The Diagram and the Cross Section of the Massless-Traceless Case: Massless Scalar Propagators and the Infrared (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-diagram-and-the-cross-section-of-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> No vertex is deleted: what is deleted is a propagator's mass. The fifteen's propagator is $i/k^{2}$
+and the trace's is $i/(k^{2}-4\mu_{s})$, so every amplitude with a fifteen in it has the standard soft and
+collinear divergences of a massless-scalar theory, and the one-loop self-energy at the origin is a constant plus
+a logarithm — not a mass.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-propagators">1. The propagators</h3>
+<p>$$
+\bigl\langle\Xi_{0}^{a}\Xi_{0}^{b}\bigr\rangle=\frac{i\delta^{ab}}{k^{2}+i\epsilon},
+\qquad
+\bigl\langle\tau\tau\bigr\rangle=\frac{i}{k^{2}-4\mu_{s}+i\epsilon}.
+$$</p>
+<p>The fifteen's pole is at zero; the trace's at $4\mu_{s}$; the mixed propagator vanishes at tree level.</p>
+<h3 id="2-the-vertices-that-matter">2. The vertices that matter</h3>
+<p>The four-point quartic closes the scalar self-energy; $A\Xi\Xi$ and $AA\Xi\Xi$ give the gauge contribution;
+$\bar\xi\xi\Xi$ gives the fermion loop, with $\Xi_{0}$ in row $10$ and the trace in row $11$.</p>
+<h3 id="3-the-divergences-are-standard">3. The divergences are standard</h3>
+<p>Soft: a fifteen emitted at $k\to0$ gives $1/k^{2}$ against a vertex that does not vanish. Collinear: a fifteen
+parallel to a massless line gives a splitting pole. Both are universal, and their residues are the parent's
+because the vertices are.</p>
+<h3 id="4-only-infrared-safe-observables-are-finite">4. Only infrared-safe observables are finite</h3>
+<p>A partonic cross section with isolated massless scalars is not infrared-safe. Its divergences are the theory's
+statement that the phase has massless carriers and no scale.</p>
+<h3 id="5-what-resums-them">5. What resums them</h3>
+<p>A mass in the propagator would cut the divergence at $k^{2}\sim m^{2}$, and the generated mass does exactly
+that. The resummation of the leading logs and the generation of the scale are one computation seen twice.</p>
+<h3 id="6-the-self-energy-is-not-a-mass">6. The self-energy is not a mass</h3>
+<p>$$
+\Pi_{ab}(0)=\delta_{ab}\Bigl(c\,\Lambda^{2}+d\ln\frac{\Lambda}{\mu}+\dots\Bigr):
+$$</p>
+<p>the quadratic piece is removed by a counterterm the case does not need, because $\mu_{\Xi}=0$ is radiatively
+stable, and what survives is the running of the quartic. The mass the case discusses is the curvature at the
+minimum of $V_{\mathrm{eff}}$, a different point.</p>
+<h3 id="5-the-two-structures-of-the-quartic-vertex">5. The two structures of the quartic vertex</h3>
+<p>$\lambda_{2}$ gives the $\delta\delta$ contractions, $\lambda_{1}$ adds the $dd$ contractions. The contact
+amplitude therefore sees $\lambda_{1},\lambda_{2}$ and <strong>not</strong> the determinant: the direction dependence appears
+only when a background is turned on.</p>
+<h3 id="6-the-cross-sections-logarithm">6. The cross section's logarithm</h3>
+<p>$$
+\sigma=\sigma_{0}\Bigl[1+\frac{g_{\text{eff}}^{2}}{16\pi^{2}}\ln\frac{s}{m_{\text{IR}}^{2}}\Bigr],
+$$</p>
+<p>with $m_{\text{IR}}^{2}=h_{i}\phi_{*}^{2}$ in the broken phase. The coefficient is the anomalous dimension of the
+four-scalar operator — the same number as the potential's logarithm, seen from the amplitude side.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>No vertex deleted; a propagator's mass deleted.</li>
+<li>Fifteen $i/k^{2}$, trace $i/(k^{2}-4\mu_{s})$, no tree-level mixing.</li>
+<li>Soft and collinear divergences with universal residues.</li>
+<li>Finite cross sections only for infrared-safe observables.</li>
+<li>$\Pi(0)$ is a constant plus a logarithm, not a mass.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>Massless propagators turn every scalar amplitude infrared-sensitive, and the cure — a mass — is exactly the
+object the one-loop potential produces at its minimum.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

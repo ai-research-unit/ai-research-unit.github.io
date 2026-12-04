@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Regulator and the Subtraction of the Massless-Traceless Case: The Missing Mass Counterterm and the Infrared Regulator — Biquaternion Universe</title>
+  <meta name="description" content="The question. The divergences have to be regulated and subtracted. What does change in the ultraviolet roster, and what new obligation does a massless…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-regulator-and-the-subtraction-of-the-massless-traceless-case-the-missing-mass-counterterm-and-the-infrared-regulator"><strong>The Regulator and the Subtraction of the Massless-Traceless Case: The Missing Mass Counterterm and the Infrared Regulator</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-regulator-and-the-subtraction-of-the-massless-traceless-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> The divergences have to be regulated and subtracted. What does $\mu_{\Xi}=0$ change in the
+ultraviolet roster, and what new obligation does a massless fifteen create in the infrared?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{the ultraviolet roster loses one entry and gains none: }\mu_{\Xi}\text{ renormalises multiplicatively, so zero stays zero; and the infrared needs a regulator the parent never needed, because fifteen modes have no mass.}\;}
+$$</p>
+<p><strong>The three statements.</strong> First, the scheme is the parent's and the counterterm list is the parent's minus
+$\delta\mu_{\Xi}$. Second, no new counterterm appears in its place: a mass term is renormalised
+multiplicatively, $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$, so a vanishing mass parameter is a fixed point of the
+renormalisation group and the deletion is radiatively stable. Third, the infrared is new: fifteen massless
+scalars make every loop integral at zero external momentum infrared-divergent, and the case must state how that
+divergence is regulated and why the answer does not depend on the regulator.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$, at $\mu_{\Xi}=0$, in minimal subtraction. The parent's worked
+subtraction is cited, not repeated.</p>
+<p><strong>Position.</strong> The regulator stage of <em>Biquaternion Universe Primordial Model Massless-Traceless</em>. A connector
+with two structural remarks: the missing counterterm and the new infrared.</p>
+<h2 id="the-ultraviolet">The Ultraviolet</h2>
+<p><strong>The scheme.</strong> Dimensional regularisation, $d=4-2\epsilon$, minimal subtraction, as the parent uses it. The
+divergences are poles in $\epsilon$, the counterterms are the poles, and no scheme refers to the value of a
+scalar mass.</p>
+<p><strong>The counterterm roster.</strong> The parent's list is: the gauge coupling and the wave functions of the three
+carriers, the two scalar masses, the four quartics, the two Yukawa structures, the gauge parameter and the
+angle. At $\mu_{\Xi}=0$ the list loses $\delta\mu_{\Xi}$ and loses nothing else. In particular no counterterm is
+added for a structure that the case does not have, and none is added for the trace's mass, which is still
+present.</p>
+<p><strong>The one number that is checked.</strong> The one-loop coefficient of the gauge coupling is computed from the content,
+and the content did not move: fifteen connections, eight Weyl fields, one Hermitian $16$-component scalar. So</p>
+<p>$$
+b_0=\frac{11}{3}C_A-\frac{4}{3}T_RN_f-\frac{1}{6}T_Sn_s
+=\frac{44}{3}-\frac{8}{3}-\frac{2}{3}=\frac{34}{3},
+$$</p>
+<p>with $C_A=4$, $T_RN_f=\tfrac12\times4=2$ and $T_Sn_s=4$ in the parent's convention for the sixteen-component
+Hermitian multiplet. A deletion in the scalar potential cannot change this number, and the arithmetic shows why:
+the three terms count fields, and no field was removed.</p>
+<h2 id="why-zero-stays-zero">Why Zero Stays Zero</h2>
+<p><strong>The statement.</strong> The mass parameter's beta function is proportional to the mass parameter,</p>
+<p>$$
+\mu\frac{d\mu_{\Xi}}{d\mu}=\gamma_{\Xi}\,\mu_{\Xi}+\dots,
+$$</p>
+<p>because a mass term is the only structure of its dimension and its renormalisation is multiplicative. So
+$\mu_{\Xi}=0$ is preserved by the renormalisation group: the case is a fixed line, not a tuning.</p>
+<p><strong>Why this is worth a section.</strong> A reader may expect the loop to generate a mass for a massless scalar, by
+analogy with a quadratically divergent self-energy. The expectation is half right and the half that is wrong
+matters. The self-energy at zero momentum does contain a quadratic divergence; but the counterterm that removes
+it is proportional to $\mu_{\Xi}$, so at $\mu_{\Xi}=0$ the divergence is subtracted by a counterterm the case
+does not have and the renormalised mass stays zero. No symmetry protects the mass; the multiplicative structure
+of the renormalisation does, and that is enough at one loop and at every loop.</p>
+<p><strong>The distinction the case must keep.</strong> The mass that the case generates is not this one. It is the curvature
+of the effective potential at its minimum, a property of the <em>vacuum</em>, not a term in the action. The two are
+computed from different objects — a self-energy at the origin and a second derivative at the minimum — and the
+first is zero while the second is not.</p>
+<h2 id="the-infrared">The Infrared</h2>
+<p><strong>Why the parent did not need this section.</strong> In the parent every scalar has a mass, $\mu_{\Xi}$ on the fifteen
+and $\mu_{\Xi}+4\mu_{s}$ on the trace, so every loop integral has an infrared cutoff at the lightest mass and the
+integrals converge at zero momentum. In the case fifteen masses are zero, so the integrals at zero momentum
+diverge logarithmically and the divergence is physical: it is the statement that the phase has no scale.</p>
+<p><strong>The regulator.</strong> Two devices, and they agree:</p>
+<ul>
+<li><strong>The fictitious mass.</strong> Give each of the fifteen a mass $\epsilon$, compute, and check that the
+  $\epsilon$-dependence cancels in every renormalised quantity. This is the standard device and it is legitimate
+  as long as the quantity computed is infrared-safe.</li>
+<li><strong>Differentiation in the background.</strong> Compute the potential's derivatives with respect to $\phi$ rather than
+  the potential itself. Each derivative lowers the degree of infrared sensitivity by one power of the
+  propagator, and the direction-dependent coefficient $A(\hat U)$ — a sum of mass-squared eigenvalues squared —
+  is finite in the infrared because it is a difference of logarithms at fixed $\phi$.</li>
+</ul>
+<p><strong>The statement the case needs.</strong> The object the case computes is not the potential's absolute value, which is
+infrared-divergent and scheme-dependent, but its <em>shape</em>: the coefficient of $\ln(\phi^{2}/\mu^{2})$ and the
+finite part beside it. Both are infrared-finite, and neither depends on which of the two devices is used.</p>
+<p><strong>What the infrared does to the subtraction.</strong> Nothing in the ultraviolet roster. The infrared divergence is
+not a pole in $\epsilon$ and is not subtracted: it cancels between the tree and the loop in every physical
+quantity, by the standard argument that a massless theory's infrared divergences exponentiate and cancel in
+infrared-safe observables.</p>
+<h2 id="the-finite-part">The Finite Part</h2>
+<p><strong>The form.</strong> In the background $\Xi=\phi\hat U$ the one-loop potential's logarithm has a coefficient and a
+constant,</p>
+<p>$$
+V_{\text{one loop}}=\phi^{4}\Bigl[A(\hat U)\ln\frac{\phi^{2}}{\mu^{2}}+B(\hat U)\Bigr],
+\qquad
+B(\hat U)=\frac{1}{64\pi^{2}}\sum_i n_ik_i^{2}\bigl(\ln k_i-c_i\bigr),
+$$</p>
+<p>where $k_i$ are the mass-squared eigenvalues in units of $\phi^{2}$ and $c_i$ are the scheme's constants
+($\tfrac32$ for scalars and fermions, $\tfrac56$ for connections). The two functions are the case's central
+objects, and §<em>The Effective Theory</em> states them; the regulator's job is to say that both are scheme-finite and
+that their difference across directions is regulator-independent.</p>
+<p><strong>What is not subtracted.</strong> The finite part is not removed by a counterterm. It is the physical content of the
+one-loop potential, and a scheme that removed it would be a scheme that removed the phenomenon.</p>
+<h2 id="the-divergences-enumerated">The Divergences, Enumerated</h2>
+<p><strong>What can diverge.</strong> At one loop the divergences of the case's action are of three kinds and there are exactly
+five of them, one per structure that the counterterm list allows:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>divergence</th>
+<th>counterterm</th>
+<th>does the case have it?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\Lambda^{4}$</td>
+<td>vacuum energy</td>
+<td>yes, and it is subtracted</td>
+</tr>
+<tr>
+<td>$\Lambda^{2}$</td>
+<td>$\mu_{\Xi}\operatorname{tr}\Xi^{2}$</td>
+<td><strong>no</strong> — the row is absent</td>
+</tr>
+<tr>
+<td>$\Lambda^{2}$</td>
+<td>$\mu_{s}(\operatorname{tr}\Xi)^{2}$</td>
+<td>yes, it is row $5$</td>
+</tr>
+<tr>
+<td>$\ln\Lambda$</td>
+<td>$F^{2}$, $\bar\xi iD\xi$, $(\partial\Xi)^{2}$</td>
+<td>yes, the wave-function renormalisations</td>
+</tr>
+<tr>
+<td>$\ln\Lambda$</td>
+<td>the five quartics</td>
+<td>yes, the running</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The line that matters.</strong> The second row is the case's whole ultraviolet statement: a quadratically divergent
+mass for the fifteen would require a counterterm that the action does not contain, and in dimensional
+regularisation it is not generated either — the fifteen's self-energy at one loop is proportional to $p^{2}$ for
+massless internal lines, so its divergence is a wave-function and not a mass. So the deletion is consistent at
+one loop: what is absent at tree level is not regenerated by the loop's divergences. That is the precise sense
+of "$\mu_{\Xi}$ renormalises multiplicatively, so zero stays zero".</p>
+<p><strong>Where the argument is fragile.</strong> In a cutoff scheme the second row <em>is</em> generated, because
+$\int^{\Lambda}d^{4}k/k^{2}\sim\Lambda^{2}$ is nonzero and multiplies $\operatorname{tr}\Xi^{2}$. The case's
+stability statement is therefore a statement in a mass-independent scheme, and a reader who regulates with a
+hard cutoff will find a quadratic sensitivity to the cutoff that has to be fine-tuned away. The article says
+which scheme it uses and why: dim reg, because the case's claim is about the <em>structure</em> of the counterterms and
+not about their size.</p>
+<h2 id="the-infrared-regulator-and-the-order-of-limits">The Infrared Regulator and the Order of Limits</h2>
+<p><strong>Why the infrared needs a regulator.</strong> Fifteen massless modes give every loop an infrared region where the
+internal momentum can vanish, and the integrals diverge there for the same reason they diverge in QED with a
+massless fermion. The parent had no such region: its fifteen were massive and the infrared was cut off at
+$\mu_{\Xi}$.</p>
+<p><strong>The two devices.</strong> Either give the fifteen a small mass $\epsilon^{2}$ and take $\epsilon\to0$ at the end, or
+use dimensional regularisation in the infrared as well and read the divergences as $1/\epsilon_{\text{IR}}$
+poles. The two agree on the divergent parts — that is the standard theorem — and differ in the finite parts by a
+logarithm of the ratio of the two regulators. So a case's finite part $B$ is only defined together with the
+statement of which device was used, which is why the effective-theory article treats $B$ as scheme-dependent and
+$A$ as not.</p>
+<p><strong>The order of limits.</strong> The case has three scales — the ultraviolet cutoff, the renormalisation scale $\mu$, and
+the infrared regulator $\epsilon$ — and the limits do not commute. Taking $\epsilon\to0$ before $\mu$ is fixed
+gives logarithms of $\epsilon/\mu$; taking $\mu$ to the infrared first gives logarithms of $\phi/\epsilon$. The
+physical statement is the one in which the infrared regulator is replaced by the loop-generated mass
+$h_{i}\phi_{*}^{2}$, because that is what actually cuts the region off in the broken phase; the article states
+the regulated result and the replacement, and it does not pretend the two are the same computation.</p>
+<h2 id="what-the-regulator-does-not-do">What the Regulator Does Not Do</h2>
+<p>It does not choose a direction: the coefficient $A(\hat U)$ depends on the direction and no subtraction removes
+that dependence. It does not fix a scale: $\mu$ is a scheme scale and the physical scale is generated
+exponentially. And it does not change $b_0$: the coefficient is a count of fields, and the count is the
+parent's.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The scheme is dimensional regularisation with minimal subtraction, as the parent's.</li>
+<li>The counterterm roster loses $\delta\mu_{\Xi}$ and gains nothing.</li>
+<li>$\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$, so $\mu_{\Xi}=0$ is radiatively stable.</li>
+<li>$b_0=\tfrac{44}{3}-\tfrac{8}{3}-\tfrac23=\tfrac{34}{3}$ from the unchanged content.</li>
+<li>The infrared needs a regulator because fifteen masses are zero; the fictitious mass and the
+   differentiation-in-$\phi$ devices agree.</li>
+<li>$A(\hat U)$ and $B(\hat U)$ are infrared-finite; the absolute value of $V$ is not.</li>
+<li>No counterterm removes the finite part or the direction dependence.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The case's ultraviolet is the parent's minus one counterterm, and the minus is stable: a mass parameter
+renormalises multiplicatively, so zero stays zero and no loop generates a term in the action. The case's
+infrared is new, because fifteen modes have no mass, and it is handled by a fictitious mass or by
+differentiating in the background, with the same answer. What the regulator delivers is a coefficient
+$A(\hat U)$ and a finite part $B(\hat U)$ that are infrared-finite, scheme-finite and direction-dependent — the
+two objects the effective theory is built from.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$\epsilon$</td>
+<td>$4-d$ in $d=4-2\epsilon$</td>
+</tr>
+<tr>
+<td>$\delta\mu_{\Xi}$</td>
+<td>the counterterm the case does not have</td>
+</tr>
+<tr>
+<td>$k_i$</td>
+<td>mass-squared eigenvalues in units of $\phi^{2}$</td>
+</tr>
+<tr>
+<td>$c_i$</td>
+<td>$\tfrac32$ (scalars, fermions), $\tfrac56$ (connections)</td>
+</tr>
+<tr>
+<td>$A(\hat U)$, $B(\hat U)$</td>
+<td>the logarithm's coefficient and the finite part</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html">The Regulator and the Subtraction</a>. The parent's scheme.</li>
+<li><a href="the-primordial-coupling.html">The Primordial Coupling</a>. The $b_0$ arithmetic in full.</li>
+<li><a href="the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case</a>. $A$ and $B$ at work.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Promotion of the Traceless-Yukawa Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The promotion is the parent&#x27;s at every step — the mode expansions, the gauge-fixed action, the fifteen ghosts, the Fock space — because none of…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-promotion-of-the-traceless-yukawa-case-simplified"><strong>The Promotion of the Traceless-Yukawa Case (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-promotion-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The promotion is the parent's at every step — the mode expansions, the gauge-fixed action, the fifteen ghosts, the Fock space — because none of those steps is built from a Yukawa row. The deletion touches exactly one object, the fermion two-point function, where one mass structure replaces two.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-what-the-promotion-is-built-from">1. What the promotion is built from</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>step</th>
+<th>built from</th>
+<th>changed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>mode expansions</td>
+<td>rows $1$, $2$, $3$</td>
+<td>no</td>
+</tr>
+<tr>
+<td>gauge fixing</td>
+<td>fifteen connections need a slice</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Faddeev–Popov determinant</td>
+<td>the gauge variation of the slice</td>
+<td>no</td>
+</tr>
+<tr>
+<td>ghosts</td>
+<td>the adjoint, fifteen</td>
+<td>no</td>
+</tr>
+<tr>
+<td>Fock space</td>
+<td>the free parts</td>
+<td>no</td>
+</tr>
+</tbody>
+</table></div>
+<p>The Yukawa block is an interaction: it does not enter the promotion except in the two-point sector.</p>
+<h3 id="2-the-one-change">2. The one change</h3>
+<p>$$
+S_{F}^{-1}(p)=i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}+y\,\Xi_{0}
+\quad\text{instead of}\quad
+i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}+y\,\Xi+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1 .
+$$</p>
+<p>With one structure there is nothing to mix: the mass eigenvalues are the eigenvalues of $y\Xi_{0}$, which on $D$ are $-3yv$ and $+yv$ three times.</p>
+<h3 id="3-the-projectors-properties-pass-to-the-propagator">3. The projector's properties pass to the propagator</h3>
+<p>Tracelessness and invariance under $\Xi\to\Xi+c\mathbb 1$ are properties of $\Xi_{0}$, so they hold for the mass term of the propagator at every momentum.</p>
+<h3 id="4-what-does-not-change">4. What does not change</h3>
+<p>The ghost count is fifteen; the Fock-space grading is the parent's; at $\Xi=0$ the fermions are massless in both theories. No step of the promotion contains $y'$.</p>
+<h3 id="the-propagator-in-one-line">The propagator, in one line</h3>
+<p>$S_{F}(p)=(-p\!\!\!/+y\Xi_{0})/(p^{2}+\mathbb M^{2})$ with $\mathbb M=y\Xi_{0}$; diagonal in flavour it is a sum of four free propagators, one at $3|y|v$ and three at $|y|v$. The residues are positive because $\mathbb M$ is Hermitian, and $t$ appears nowhere.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>the parent</th>
+<th>the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ghosts</td>
+<td>$15$</td>
+<td>$15$</td>
+</tr>
+<tr>
+<td>mass structures in $S_{F}^{-1}$</td>
+<td>$2$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>mass term</td>
+<td>$y\Xi+y'(\operatorname{tr}\Xi)\mathbb 1$</td>
+<td>$y\Xi_{0}$</td>
+</tr>
+<tr>
+<td>mass at $\Xi=0$</td>
+<td>$0$</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>trace of the mass term</td>
+<td>$4\bigl(y/4+y'\bigr)\operatorname{tr}\Xi$</td>
+<td>$0$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The promotion is otherwise untouched, and the article says so rather than re-deriving the parent's steps.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

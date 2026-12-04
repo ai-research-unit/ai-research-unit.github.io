@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Fields and Admissible Terms of the Massless-Traceless Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. A deletion of a row changes the written list, not the content. At the roster is fifteen connections in the adjoint, eight Weyl fields in (sixteen…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-fields-and-admissible-terms-of-the-massless-traceless-case-fifteen-connections-eight-weyl-fields-and-a-ten-row-display-simplified"><strong>The Fields and Admissible Terms of the Massless-Traceless Case: Fifteen Connections, Eight Weyl Fields and a Ten-Row Display (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-fields-and-admissible-terms-of-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> A deletion of a row changes the written list, not the content. At $\mu_{\Xi}=0$ the roster is
+fifteen connections in the adjoint, eight Weyl fields in $\mathbf4\oplus\bar{\mathbf4}$ (sixteen states) and one
+Hermitian $4\times4$ scalar (sixteen real components); the census ladder $19\to18\to17\to11$ keeps its first
+three rungs and ends at ten; and the one thing that moves is the meaning of the $\mathbf{15}\oplus\mathbf1$
+split, which stops being a bookkeeping device and becomes the mass split.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-a-row-is-a-term-not-a-field">1. A row is a term, not a field</h3>
+<p>$\mu_{\Xi}$ multiplies $\operatorname{tr}\Xi^{2}$. Setting it to zero deletes a term. No field is removed, no
+representation changes, no index disappears. The scalar still has sixteen real components, and the trace
+component still has its kinetic term.</p>
+<h3 id="2-the-scalars-sixteen-is-math7-not-math8">2. The scalar's sixteen is $4^{2}$, not $15+1$</h3>
+<p>The first index is the gauge index of the quartet and the second is the conjugate's. $\operatorname{tr}\Xi$ is
+the singlet contraction, $\Xi_{0}$ the adjoint one. The split is a fact about the representation:
+$\mathbf{4}\otimes\bar{\mathbf4}=\mathbf{15}\oplus\mathbf1$. It is not a constraint, and the case never imposes
+$\operatorname{tr}\Xi=0$.</p>
+<h3 id="3-the-census-does-not-move">3. The census does not move</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>rung</th>
+<th>count</th>
+<th>condition</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>candidates</td>
+<td>$19$</td>
+<td>invariants of dimension $\le4$, one kinetic term per field</td>
+</tr>
+<tr>
+<td>admissible</td>
+<td>$18$</td>
+<td>total derivative removed</td>
+</tr>
+<tr>
+<td>canonical basis</td>
+<td>$17$</td>
+<td>second scalar kinetic term rescaled away</td>
+</tr>
+<tr>
+<td>written</td>
+<td>$11\to10$</td>
+<td>coefficients declared zero</td>
+</tr>
+</tbody>
+</table></div>
+<p>The first three rungs never mention a coefficient: they count what the group can write, and the group is
+untouched. The case declares one structure absent from its expression; it does not remove it from the list.</p>
+<h3 id="4-ten-rows-with-a-gap-at-row-four">4. Ten rows with a gap at row four</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>row</th>
+<th>term</th>
+<th>coefficient</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$1$</td>
+<td>$-\tfrac14F_{\mu\nu}F^{\mu\nu}$</td>
+<td>$g_{4}$</td>
+</tr>
+<tr>
+<td>$2$</td>
+<td>$\bar\xi iD\!\!\!/\xi$</td>
+<td>$g_{4}$</td>
+</tr>
+<tr>
+<td>$3$</td>
+<td>$\operatorname{tr}(D_{\mu}\Xi)^{2}$</td>
+<td>$g_{4}$</td>
+</tr>
+<tr>
+<td>$4$</td>
+<td>$-\mu_{\Xi}\operatorname{tr}\Xi^{2}$</td>
+<td><strong>deleted</strong></td>
+</tr>
+<tr>
+<td>$5$</td>
+<td>$-\mu_{s}(\operatorname{tr}\Xi)^{2}$</td>
+<td>$\mu_{s}$</td>
+</tr>
+<tr>
+<td>$6$–$9$</td>
+<td>the four quartics</td>
+<td>$\lambda_{1},\dots,\lambda_{4}$</td>
+</tr>
+<tr>
+<td>$10$</td>
+<td>$y\bar\xi\Xi_{0}\xi$</td>
+<td>$y$</td>
+</tr>
+<tr>
+<td>$11$</td>
+<td>$y'(\operatorname{tr}\Xi)\bar\xi\xi$</td>
+<td>$y'$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The gap stays open. Renumbering would make the case's row $5$ a different object from the parent's row $5$, and
+every cross-reference in the corpus would shift meaning.</p>
+<h3 id="5-the-six-zeros-and-the-angle-are-inherited">5. The six zeros and the angle are inherited</h3>
+<p>The bare fermion mass, the cubics and the remaining contractions are absent for reasons that never mention
+$\mu_{\Xi}$, and $\theta_{4}$ still multiplies a total derivative and carries no row. A total derivative does
+not notice a mass coefficient.</p>
+<h3 id="6-what-a-deletion-cannot-do">6. What a deletion cannot do</h3>
+<ul>
+<li><strong>No electron-only case.</strong> The quartet index is the gauge index; one line of $\mathbf4$ is not a
+  representation.</li>
+<li><strong>No generation-count case.</strong> The generation index is inert; no coefficient chooses how many copies exist.</li>
+<li><strong>No split Yukawa block.</strong> Rows $10$ and $11$ are untouched, so the fermion mass matrix keeps both
+  structures and still sees fifteen scalar directions plus the trace.</li>
+</ul>
+<h3 id="7-what-it-can-do-reorganise-the-sixteen">7. What it can do: reorganise the sixteen</h3>
+<p>In the parent the sixteen are a massive fifteen and a massive trace, split by $\mu_{s}$ on top of
+$\mu_{\Xi}$. At $\mu_{\Xi}=0$ the same group-theoretic split carries a different statement: one representation
+is massless and the other is at $4\mu_{s}$.</p>
+<h2 id="the-counts-at-a-glance">The Counts at a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>count</th>
+<th>parent</th>
+<th>the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>connections / Weyl / scalar components</td>
+<td>$15$ / $16$ / $16$</td>
+<td>same</td>
+</tr>
+<tr>
+<td>candidates, admissible, canonical</td>
+<td>$19$, $18$, $17$</td>
+<td>same</td>
+</tr>
+<tr>
+<td>written rows</td>
+<td>$11$</td>
+<td>$10$</td>
+</tr>
+<tr>
+<td>constants in the rows</td>
+<td>$10=1+2+4+3$</td>
+<td>$9=1+1+4+3$</td>
+</tr>
+<tr>
+<td>declared zeros</td>
+<td>$6$</td>
+<td>$6$</td>
+</tr>
+<tr>
+<td>angle without a row</td>
+<td>$1$</td>
+<td>$1$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="5-the-determinant-is-the-only-shape">5. The determinant is the only shape</h3>
+<p>By Cayley–Hamilton, for traceless $\Xi_{0}$,</p>
+<p>$$
+\operatorname{tr}\Xi_{0}^{4}=\tfrac12\bigl(\operatorname{tr}\Xi_{0}^{2}\bigr)^{2}-4\det\Xi_{0},
+$$</p>
+<p>so on the hyperplane the four quartics collapse to two, and</p>
+<p>$$
+\lambda_{1}\operatorname{tr}\Xi_{0}^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi_{0}^{2}\bigr)^{2}
+=\Bigl(\tfrac{\lambda_{1}}{2}+\lambda_{2}\Bigr)\bigl(\operatorname{tr}\Xi_{0}^{2}\bigr)^{2}-4\lambda_{1}\det\Xi_{0}.
+$$</p>
+<p>The first term is the radius; the second is the only direction dependence. Hence $\operatorname{tr}\hat U^{4}\in[\tfrac14,\tfrac{7}{12}]$ with the ends at $E$ and $D$, and the whole direction problem is one number.</p>
+<h3 id="6-the-census-and-the-identity-count-different-things">6. The census and the identity count different things</h3>
+<p>The census counts monomials the group can write (nineteen, eighteen, seventeen, eleven). The identity is about
+<em>functions on a submanifold</em>. Both are true and neither contradicts the other: the row list keeps
+$\lambda_{3},\lambda_{4}$, and the hyperplane potential does not use them.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The roster depends on no coefficient.</li>
+<li>The first three census rungs are unchanged; the fourth is ten.</li>
+<li>The gap at row $4$ preserves the parent's numbering.</li>
+<li>The constants are $9=1+1+4+3$.</li>
+<li>The six zeros and $\theta_{4}$ are inherited.</li>
+<li>The Yukawa block keeps both rows.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>A row is deleted and nothing else: the same fifteen connections, eight Weyl fields and sixteen scalar
+components, the same nineteen-structure census, and only the meaning of the fifteen-plus-one split changes.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

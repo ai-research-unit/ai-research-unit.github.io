@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Thermodynamics of the Traceless-Yukawa Case: The Parent&#x27;s Bath and the Traceless Yukawa (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The bath, the stress tensor and the trace identity are the parent&#x27;s. The one change is the fermionic contribution to the equation of state, which…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-thermodynamics-of-the-traceless-yukawa-case-the-parents-bath-and-the-traceless-yukawa-simplified"><strong>The Thermodynamics of the Traceless-Yukawa Case: The Parent's Bath and the Traceless Yukawa (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-thermodynamics-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The bath, the stress tensor and the trace identity are the parent's. The one change is the fermionic contribution to the equation of state, which is one structure's instead of two, and the trace direction's degeneracy, which has no fermionic part because the direction couples to no fermion.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-bath-is-unchanged">1. The bath is unchanged</h3>
+<p>Four label pressures $p_{k}$ and one temperature, supplied by the state and not by the action. The species list — fifteen connections, eight Weyl fields, one Hermitian scalar — is unchanged.</p>
+<h3 id="2-the-stress">2. The stress</h3>
+<p>The scalar's and the gauge's parts are the parent's. The fermion's mass-dependent part is a function of $M=y\Xi_{0}$, so the trace structure of the parent's mass matrix is absent.</p>
+<p>The classical trace identity and the quantum trace anomaly are unchanged: a Yukawa coefficient enters neither.</p>
+<h3 id="3-the-equation-of-state">3. The equation of state</h3>
+<p>The fermionic pressure is a sum over the mass eigenvalues:</p>
+<p>$$
+\text{one heavy term at }3\lvert y\rvert v,\quad
+\text{three light terms at }\lvert y\rvert v .
+$$</p>
+<p>The parent's trace structure would add a further term at $\operatorname{tr}\Xi\neq0$. The case's is absent, not small.</p>
+<p>At $\operatorname{tr}\Xi=0$ the two coincide, because the trace structure vanishes and the matrix structure is traceless — the same coincidence as the mass ratio at $\tau=0$.</p>
+<h3 id="4-the-trace-directions-degeneracy">4. The trace direction's degeneracy</h3>
+<p>The trace direction is one real scalar with no fermionic partner: its coupling to fermions is zero, so its fermionic multiplicity is zero. A count that gave every scalar direction a fermionic multiplicity would overcount it.</p>
+<p>In the parent the trace direction couples through $y'$, so it does have a fermionic multiplicity. This is why the case's bath is not the parent's with a parameter set to zero: one direction's <em>species content</em> differs, and the difference is a count.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>the parent</th>
+<th>the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>label pressures</td>
+<td>$4$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>temperature from the action</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>fermionic pressure structures</td>
+<td>$2$</td>
+<td>$1$</td>
+</tr>
+<tr>
+<td>trace direction's fermionic multiplicity</td>
+<td>nonzero</td>
+<td>$0$</td>
+</tr>
+<tr>
+<td>equation of state at $\operatorname{tr}\Xi=0$</td>
+<td>—</td>
+<td>equals the parent's</td>
+</tr>
+</tbody>
+</table></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases and Approximations of the Traceless-Yukawa Case — Biquaternion Universe</title>
+  <meta name="description" content="The question. Inside the Yukawa branch, which cases are leaves, which is a coefficient relation, and which corners does the composition with the coupling…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-and-approximations-of-the-traceless-yukawa-case"><strong>The Particular Cases and Approximations of the Traceless-Yukawa Case</strong></h1>
+<p>----&gt; <a href="../articles_physics_simplified/the-particular-cases-and-approximations-of-the-traceless-yukawa-case_simplified.html">Simplified version of this article</a></p>
+<!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+<h2 id="introduction">Introduction</h2>
+<p><strong>The question.</strong> Inside the Yukawa branch, which cases are leaves, which is a coefficient relation, and which corners does the composition with the coupling branch produce?</p>
+<p><strong>The answer.</strong></p>
+<p>$$
+\boxed{\;\text{three leaves — no-Yukawa }(9,6,7,3),\ \text{traceless }(10,7,8,4),\ \text{trace }(10,7,8,4)\text{ — the tie is a coefficient relation and not a leaf, and the corner }g_{4}=0,\,y'=0\ \text{is }(10,2,7).\;}
+$$</p>
+<p><strong>The counts, in the order row, type, constant, block.</strong> The three leaves are the two ways to keep one Yukawa structure and the way to keep neither. The tie is not among them: it is the value of the parent's second coefficient at which the two structures combine, and it belongs to the parent's family rather than to the branch.</p>
+<p><strong>The scope.</strong> Above $M_{\mathrm{VR}}$. The branch structure is the parent's; this article reads it at the case.</p>
+<p><strong>Position.</strong> The particular-cases stage of <em>Biquaternion Universe Primordial Model Traceless-Yukawa</em>. A carry.</p>
+<h2 id="the-three-leaves">The Three Leaves</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>leaf</th>
+<th>rows</th>
+<th>types</th>
+<th>constants</th>
+<th>blocks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>no Yukawa ($y=y'=0$)</td>
+<td>$9$</td>
+<td>$6$</td>
+<td>$7$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>traceless ($y'\neq0$ deleted)</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$8$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>trace ($y$ deleted)</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$8$</td>
+<td>$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why the no-Yukawa leaf has nine rows.</strong> Both rows $10$ and $11$ are deleted, so eleven become nine. The types fall to six because the Yukawa type disappears; the constants fall to seven because the Yukawa modulus disappears; the blocks fall to three because one block was the Yukawa's.</p>
+<p><strong>Why the two Yukawa leaves have the same counts.</strong> Each keeps one row of one type, so each has ten rows, seven types and eight constants. The counts cannot distinguish them. What distinguishes them is the matrix: the traceless leaf's mass matrix is $y\Xi_{0}$ and the trace leaf's is $y'(\operatorname{tr}\Xi)\mathbb 1$. The first is traceless and has four distinct eigenvalues on $D$; the second is proportional to the identity and has four equal ones.</p>
+<p><strong>The symmetry of the counts is not a symmetry of the physics.</strong> A reader who classifies leaves by counts will put the two Yukawa cases in one class. They are one class by counts and two by spectrum, and <a href="the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter.html">the solutions article</a> is where the spectrum is read.</p>
+<h2 id="the-tie-is-not-a-leaf">The Tie Is Not a Leaf</h2>
+<p><strong>What the tie is.</strong> The coefficient relation $y'=\tfrac14y$ in the census normalization, at which the parent's two rows combine into one matrix contraction. It is a value of the parent's parameters, not a deletion.</p>
+<p><strong>Why it is not a leaf.</strong> A leaf is a case with its own row count. The tie has the parent's eleven rows: it deletes nothing. A reader who lists it as a fourth Yukawa leaf will get a row count of eleven and will then find that the branch's arithmetic no longer closes.</p>
+<p><strong>The sharp statement.</strong> The printed traceless row is <em>not</em> the $y'\to0$ limit of the parent's two-row block. At $y'=0$ the parent's block is $y\bar\xi\Xi\xi$, which contains the trace contraction; the printed row is $y\bar\xi\Xi_{0}\xi$, which does not. The two differ by $\tfrac{y}{4}(\operatorname{tr}\Xi)\bar\xi\xi$. So the case is the parent's family's <em>traceless projection</em> and not a point of it, and the tie is a point of it. The projection and the family agree exactly where $\operatorname{tr}\Xi=0$, which is the coincidence the ratio records at $\tau=0$.</p>
+<p><strong>What follows.</strong> The corpus has two candidate meanings for "the $y'=0$ case": the limit of the two-row block, and the traceless row. They are different operators. The branch as printed chooses the second; the Yukawa block's formulas use the first. That is the fork, stated in the language of leaves.</p>
+<h2 id="the-corner-with-the-coupling-branch">The Corner With the Coupling Branch</h2>
+<p><strong>The composition.</strong> The Yukawa branch composes with the coupling branch, whose leaves are $g_{4}\neq0$ and $g_{4}=0$. The case is the pair (traceless, $g_{4}\neq0$); the corner is (traceless, $g_{4}=0$).</p>
+<p><strong>The corner's counts.</strong> Ten rows, two types, seven constants.</p>
+<ul>
+<li>Ten rows: the gauge rows remain as free kinetic terms, so no row is deleted by $g_{4}=0$.</li>
+<li>Seven constants: the gauge parameter $\zeta$ is no longer a parameter of an interacting gauge sector, so the count falls by one.</li>
+</ul>
+<p><strong>What the corner is.</strong> It is the force-free case's matter content with the traceless Yukawa kept. It is not a new case of the architecture: it is the intersection of two branches, and its interesting statements are the two branches' separately.</p>
+<h2 id="the-approximations">The Approximations</h2>
+<p><strong>The tie at $\tau=0$.</strong> Setting the trace coordinate to zero makes $\Xi_{0}=\Xi$ and the case's mass matrix $y\Xi$. This is the approximation in which the printed case and the matrix operator agree, and it is exact only on the traceless surface.</p>
+<p><strong>The force-free corner.</strong> Setting $g_{4}=0$ removes the five connection types and leaves the quartic and the Yukawa. It is the approximation in which the gauge sector's statements become trivial.</p>
+<p><strong>Tree level.</strong> Setting the loop order to zero keeps the ten rows and their coefficients; the one-loop potential, the running and the anomaly's quantum part are dropped.</p>
+<p><strong>The derivative cut.</strong> Truncating at dimension four keeps the eleven rows of the parent's list and drops the higher-derivative tower. The case's ten rows are inside the cut.</p>
+<p><strong>Mean field.</strong> The large-$N$ corner where the scalar is replaced by its expectation. The case's mean-field statement is the trace condition's: the four masses sum to zero, so the mean field's fermionic contribution is the traceless one's.</p>
+<p><strong>WKB and eikonal.</strong> The adiabatic corner of the sixteen scalars. The trace direction's slowness is the potential's, and the fermions' adiabatic response is governed by $y\Xi_{0}$.</p>
+<h2 id="the-branch-tree-drawn">The Branch Tree, Drawn</h2>
+<p><strong>The node this category sits at, with its children.</strong> Writing each node as the quadruple (rows, types, constants, blocks),</p>
+<p>$$
+(11,7,10,4)\;\xrightarrow[\;y'=0\;]{}\;(10,7,8,4)\;\xrightarrow[\;y=0\;]{}\;(9,6,7,3),
+$$</p>
+<p>and the third child, the trace leaf, hangs from the same node by the other deletion, $(11,7,10,4)\to(10,7,8,4)$.</p>
+<p><strong>What the arrows are.</strong> Not limits and not flows: each is a deletion of one row, and the quadruple changes as the row's type, constants and block leave with it. The first arrow removes a row and a modulus and a block, keeping the type — because the type has two rows and only one goes. The second arrow removes a row, a type, a modulus and a block, because the surviving row was the type's last.</p>
+<p><strong>Why the drawing is worth making.</strong> Because the first arrow's arithmetic is the case's whole definition and the second's is the no-Yukawa leaf's, and a reader who sees the two side by side sees why the traceless case is "half a type" and the no-Yukawa case is "no type". The counts are not arbitrary: each number changes for a stated reason.</p>
+<p><strong>The absent arrow.</strong> There is no arrow from the traceless leaf to the trace leaf. The two are siblings, not a chain: a theory cannot get from $\Xi_{0}$ to $\operatorname{tr}\Xi\,\mathbb 1$ by deleting a row, because the two operators have different matrix structures and both are built from the same parent block.</p>
+<h2 id="what-a-count-can-and-cannot-distinguish">What a Count Can and Cannot Distinguish</h2>
+<p><strong>The quadruple is a fingerprint, and it is coarse.</strong> Two cases with the same quadruple can have different spectra, different forces and different potentials — the two Yukawa leaves prove it in this very branch. So a count is necessary and not sufficient.</p>
+<p><strong>What refines it.</strong> The mass matrix, which is the operator's matrix structure; the potential, which is the coefficients' pattern; and the force law's inertia. Each is a function of the case's fields and not only of their number.</p>
+<p><strong>Why the corpus still counts.</strong> Because the count is exact, cheap and <em>checkable</em>. A proposed new case can be classified by its quadruple before any dynamics is computed, and a proposed case whose quadruple coincides with an existing one must be distinguished by something else — which is a warning, not a classification. The branch's two Yukawa leaves are the standing example: same quadruple, different physics, and the article says so twice.</p>
+<p><strong>The test for a proposed leaf.</strong> Three questions, in order: does the row count change? if not, does a coefficient change while the rows stay? if not, it is an approximation and not a leaf. The tie answers no and no, which is why it is neither.</p>
+<h2 id="the-approximations-tabulated">The Approximations, Tabulated</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>approximation</th>
+<th>what is set</th>
+<th>what survives</th>
+<th>exact where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tie at $\tau=0$</td>
+<td>$t=0$</td>
+<td>the whole case, with $\Xi_{0}=\Xi$</td>
+<td>$\operatorname{tr}\Xi=0$</td>
+</tr>
+<tr>
+<td>force-free corner</td>
+<td>$g_{4}=0$</td>
+<td>quartic and Yukawa</td>
+<td>never exact as a gauge theory</td>
+</tr>
+<tr>
+<td>tree level</td>
+<td>loop order zero</td>
+<td>ten rows and their coefficients</td>
+<td>weakly coupled</td>
+</tr>
+<tr>
+<td>derivative cut</td>
+<td>dimension four</td>
+<td>the ten rows</td>
+<td>below the tower's scale</td>
+</tr>
+<tr>
+<td>mean field</td>
+<td>$\Xi\to\langle\Xi\rangle$</td>
+<td>the trace condition's spectrum</td>
+<td>large $N$</td>
+</tr>
+<tr>
+<td>WKB</td>
+<td>adiabatic phase</td>
+<td>the sixteen scalars' slow modes</td>
+<td>long wavelength</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the table's fourth column is for.</strong> An approximation is <em>controlled</em> if its error is a stated quantity. The tie at $\tau=0$ is exact on a surface and an approximation off it; the force-free corner is not an approximation at all but a different theory, which is why the force-free <em>category</em> exists and the corner does not.</p>
+<p><strong>The one row that is a value and not an approximation.</strong> The tie. Every other row sets a quantity to zero or to a limit; the tie sets $y'$ to a particular nonzero value, and that is why it is a coefficient relation and not a regime.</p>
+<h2 id="why-the-corner-is-not-a-category">Why the Corner Is Not a Category</h2>
+<p><strong>It has the counts of a case and the content of a composition.</strong> Ten rows, two types, seven constants: the quadruple looks like a leaf's. But it is reached by two independent deletions, and its statements are the two branches' separately — the gauge sector's trivialization from one, the trace direction's blindness from the other.</p>
+<p><strong>The test the corpus uses.</strong> A category is a case with its own articles, its own sections and its own statements; a composition's statements are its parents'. The corner's applications section would contain the force-free applications and the traceless Yukawa's, and nothing of its own. That is the reason the menu has no corner category and this article has one paragraph.</p>
+<p><strong>What would make it a category.</strong> A statement that only the corner makes — a statement about the interaction of the two deletions rather than about either. No such statement is known, and the article does not invent one.</p>
+<h2 id="what-the-article-does-not-do">What the Article Does Not Do</h2>
+<p><strong>It does not re-derive the branch structure.</strong> The parent's fourteen leaves and three gates are the parent's.</p>
+<p><strong>It does not add a leaf.</strong> The case is one of the three; the corner is a composition and not a fourth.</p>
+<p><strong>It does not resolve the fork.</strong> The two candidate meanings are stated; the choice is the corpus's.</p>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>The no-Yukawa leaf has $11-2=9$ rows, six types, seven constants and three blocks.</li>
+<li>Each Yukawa leaf has ten rows, seven types, eight constants and four blocks.</li>
+<li>The two Yukawa leaves are distinguished by their mass matrices and not by their counts.</li>
+<li>The tie has the parent's eleven rows and is a coefficient relation, not a deletion.</li>
+<li>The printed row differs from the $y'\to0$ limit by $\tfrac{y}{4}(\operatorname{tr}\Xi)\bar\xi\xi$.</li>
+<li>The projection and the family agree where $\operatorname{tr}\Xi=0$.</li>
+<li>The corner $g_{4}=0$, $y'=0$ has ten rows, two types and seven constants.</li>
+<li>The corner is the force-free case's content with the traceless Yukawa kept.</li>
+</ol>
+<h2 id="summary">Summary</h2>
+<p>The Yukawa branch has three leaves: no Yukawa, nine rows; traceless, ten rows; trace, ten rows. The two Yukawa leaves have identical counts and different spectra, which is why counts cannot classify them. The tie is not a leaf but the coefficient relation at which the parent's two rows combine, and the sharp statement is that the printed traceless row is not the $y'\to0$ limit of the parent's block but its traceless projection, agreeing with it only where the trace vanishes. Composing with the coupling branch gives the corner $g_{4}=0$, $y'=0$: ten rows, two types, seven constants. The approximations are the tie at $\tau=0$, the force-free corner, tree level, the derivative cut, mean field and WKB.</p>
+<h2 id="summary-of-notation">Summary of Notation</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>symbol</th>
+<th>meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>rows, types, constants, blocks</td>
+<td>the four counts of the branch</td>
+</tr>
+<tr>
+<td>tie</td>
+<td>$y'=\tfrac14y$, a coefficient relation</td>
+</tr>
+<tr>
+<td>corner</td>
+<td>the composition $g_{4}=0$, $y'=0$</td>
+</tr>
+<tr>
+<td>projection</td>
+<td>$\Xi\mapsto\Xi_{0}$, the case's operator</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="further-reading">Further Reading</h2>
+<ul>
+<li><a href="the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter.html">The Traceless Yukawa</a>. The spectra the counts cannot see.</li>
+<li><a href="../physics.html">Biquaternion Universe Primordial Model Traceless-Yukawa</a>. The category.</li>
+</ul>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

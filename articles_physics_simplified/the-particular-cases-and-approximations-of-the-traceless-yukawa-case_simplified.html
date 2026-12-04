@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Particular Cases and Approximations of the Traceless-Yukawa Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim. The Yukawa branch has three leaves — no Yukawa, traceless, trace — and the tie is a coefficient relation, not a leaf. The printed traceless row is…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-particular-cases-and-approximations-of-the-traceless-yukawa-case-simplified"><strong>The Particular Cases and Approximations of the Traceless-Yukawa Case (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-particular-cases-and-approximations-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The Yukawa branch has three leaves — no Yukawa $(9,6,7,3)$, traceless $(10,7,8,4)$, trace $(10,7,8,4)$ — and the tie is a coefficient relation, not a leaf. The printed traceless row is not the $y'\to0$ limit of the parent's block but its traceless projection, and the two agree only where $\operatorname{tr}\Xi=0$.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-three-leaves">1. The three leaves</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>leaf</th>
+<th>rows</th>
+<th>types</th>
+<th>constants</th>
+<th>blocks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>no Yukawa</td>
+<td>$9$</td>
+<td>$6$</td>
+<td>$7$</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>traceless</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$8$</td>
+<td>$4$</td>
+</tr>
+<tr>
+<td>trace</td>
+<td>$10$</td>
+<td>$7$</td>
+<td>$8$</td>
+<td>$4$</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two Yukawa leaves have identical counts and different spectra: $y\Xi_{0}$ is traceless with four distinct eigenvalues on $D$; $y'(\operatorname{tr}\Xi)\mathbb 1$ is proportional to the identity with four equal ones. Counts cannot classify them.</p>
+<h3 id="2-the-tie-is-not-a-leaf">2. The tie is not a leaf</h3>
+<p>A leaf has its own row count. The tie has the parent's eleven rows and deletes nothing; it is the value $y'=\tfrac14y$ at which the two rows combine.</p>
+<h3 id="3-the-sharp-statement-about-the-fork">3. The sharp statement about the fork</h3>
+<p>$$
+y\bar\xi\Xi\xi\Big|_{y'=0}=y\bar\xi\Xi\xi
+\quad\text{versus}\quad
+\text{the printed row } y\bar\xi\Xi_{0}\xi,
+$$</p>
+<p>and the two differ by $\tfrac{y}{4}(\operatorname{tr}\Xi)\bar\xi\xi$. So the case is the family's <em>traceless projection</em>, not a point of it; the tie is a point of the family; they agree where $\operatorname{tr}\Xi=0$, which is $\tau=0$ on the reference direction.</p>
+<h3 id="4-the-corner-with-the-coupling-branch">4. The corner with the coupling branch</h3>
+<p>$g_{4}=0$, $y'=0$: ten rows, two types, seven constants.</p>
+<ul>
+<li>Ten rows: the gauge rows stay as free kinetic terms.</li>
+<li>Two types: the quartic and the surviving Yukawa.</li>
+<li>Seven constants: the gauge parameter $\zeta$ is no longer a parameter of an interacting gauge sector.</li>
+</ul>
+<h3 id="5-the-approximations">5. The approximations</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>approximation</th>
+<th>what it keeps</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>tie at $\tau=0$</td>
+<td>$\Xi_{0}=\Xi$, so the case and the matrix operator agree</td>
+</tr>
+<tr>
+<td>force-free corner</td>
+<td>the quartic and one Yukawa, no connections</td>
+</tr>
+<tr>
+<td>tree level</td>
+<td>the ten rows and their coefficients</td>
+</tr>
+<tr>
+<td>derivative cut</td>
+<td>dimension four, the case inside it</td>
+</tr>
+<tr>
+<td>mean field</td>
+<td>the trace condition's four-mass sum rule</td>
+</tr>
+<tr>
+<td>WKB, eikonal</td>
+<td>the adiabatic response of fermions to $y\Xi_{0}$</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>leaves</td>
+<td>$3$</td>
+</tr>
+<tr>
+<td>tie</td>
+<td>relation, not a leaf</td>
+</tr>
+<tr>
+<td>corner</td>
+<td>$(10,2,7)$</td>
+</tr>
+<tr>
+<td>printed row minus the $y'\to0$ limit</td>
+<td>$-\tfrac{y}{4}(\operatorname{tr}\Xi)\bar\xi\xi$</td>
+</tr>
+</tbody>
+</table></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of the Traceless-Yukawa Case (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="Claim., the parent&#x27;s, unchanged. The coefficient counts representations, and the case deletes a row and not a field. The Yukawa enters at two loops, where…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-the-traceless-yukawa-case-simplified"><strong>The One-Loop Coefficient of the Traceless-Yukawa Case (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-one-loop-coefficient-of-the-traceless-yukawa-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> $b_{0}=34/3$, the parent's, unchanged. The coefficient counts representations, and the case deletes a row and not a field. The Yukawa enters at two loops, where the case's contribution is one structure's instead of two.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-number">1. The number</h3>
+<p>$$
+b_{0}=\frac{11}{3}C_{A}-\frac{4}{3}T_{R}N_{f}-\frac{1}{6}T_{S}n_{s}
+=\frac{44}{3}-\frac{8}{3}-\frac{2}{3}=\frac{34}{3}=11.3\overline{3}.
+$$</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>term</th>
+<th>value</th>
+<th>what it counts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>antiscreening</td>
+<td>$+44/3$</td>
+<td>the adjoint, $C_{A}=4$</td>
+</tr>
+<tr>
+<td>fermion screening</td>
+<td>$-8/3$</td>
+<td>four Dirac fields, $T_{R}=\tfrac12$</td>
+</tr>
+<tr>
+<td>scalar screening</td>
+<td>$-2/3$</td>
+<td>one Hermitian scalar, $T_{S}=4$, weight $1/6$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-why-it-cannot-move">2. Why it cannot move</h3>
+<p>Each term is a function of a representation's data and of the number of fields in it. The case changes neither: a Yukawa coefficient is a number multiplying a contraction, not a representation label. The vacuum polarization's three loops all exist, with the same fields.</p>
+<p>Screening is a property of the field content of the vacuum polarization: the scalar's loop exists whether or not the scalar has a Yukawa vertex.</p>
+<h3 id="3-where-the-yukawa-enters">3. Where the Yukawa enters</h3>
+<ul>
+<li>Not at one loop: no Yukawa coupling appears in $b_{0}$.</li>
+<li>At two loops: a term proportional to the fermion mass matrix's invariant. In the parent both structures contribute; in the case only the traceless one does.</li>
+<li>In the scalar running: $\mathcal C=9\lambda_{1}^{2}/16\pi^{2}$ against the fermion loop's $-\tfrac14y^{4}/16\pi^{2}$, with the sign threshold $y&lt;2.449\sqrt{\lambda_{1}}$ — one $y$, not a two-structured block.</li>
+</ul>
+<h3 id="4-the-coefficient-in-the-case-tree">4. The coefficient in the case tree</h3>
+<p>The primordial category and its descendants all have $34/3$:</p>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>category</th>
+<th>rows</th>
+<th>constants</th>
+<th>$b_{0}$</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Primordial Model</td>
+<td>11</td>
+<td>10</td>
+<td>$34/3$</td>
+</tr>
+<tr>
+<td>Force-Free</td>
+<td>11</td>
+<td>9</td>
+<td>$34/3$</td>
+</tr>
+<tr>
+<td>Traceless-Yukawa</td>
+<td>10</td>
+<td>8</td>
+<td>$34/3$</td>
+</tr>
+<tr>
+<td>no Yukawa</td>
+<td>9</td>
+<td>7</td>
+<td>$34/3$</td>
+</tr>
+</tbody>
+</table></div>
+<p>A branch that moved $b_{0}$ would not be a value: it would be a truncation.</p>
+<h3 id="5-what-the-number-is-not">5. What the number is not</h3>
+<p>It is not a mass, and it is not a measure of the deletion: the deletion changes $b_{0}$ by nothing, and that absence is the case's statement about the coefficient.</p>
+<h2 id="at-a-glance">At a Glance</h2>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>object</th>
+<th>the parent</th>
+<th>the case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>$b_{0}$</td>
+<td>$34/3$</td>
+<td>$34/3$</td>
+</tr>
+<tr>
+<td>representations</td>
+<td>the parent's</td>
+<td>the parent's</td>
+</tr>
+<tr>
+<td>one-loop Yukawa term</td>
+<td>none</td>
+<td>none</td>
+</tr>
+<tr>
+<td>two-loop Yukawa term</td>
+<td>two structures</td>
+<td>one</td>
+</tr>
+<tr>
+<td>sign of $b_{0}$</td>
+<td>positive</td>
+<td>positive</td>
+</tr>
+</tbody>
+</table></div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

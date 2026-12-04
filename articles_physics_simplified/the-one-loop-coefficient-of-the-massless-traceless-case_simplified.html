@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With (simplified) — Biquaternion Universe</title>
+  <meta name="description" content="a sum of three sectors&#x27; fourth powers of masses. It is not (a ceiling), not the direction rule, and not the spectrum at the minimum — three different…">
+  <link rel="stylesheet" href="../assets/css/base.css">
+  <link rel="stylesheet" href="../assets/css/layout.css">
+  <link rel="stylesheet" href="../assets/css/article.css">
+
+  <!-- KaTeX: CSS + JS + auto-render -->
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css"
+        integrity="sha384-n8MVd4RsNIU0tAv4ct0nTaAbDJwPJzDEaqSD1odI+WdtXRGWt2kTvGFasHpSy3SV"
+        crossorigin="anonymous">
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"
+          integrity="sha384-XjKyOOlGwcjNTAIQHIpgOno0Hl1YQqzUOEleOLALmuqehneUG+vnGctmUb0ZY0l8"
+          crossorigin="anonymous"></script>
+  <script>
+    // KaTeX 0.16 has no character metrics for U+03DA (Ϛ), so \tilde is
+    // positioned on the glyph instead of above it. A phantom height raises the
+    // accent without changing the horizontal layout.
+    function fixStigmaTilde() {
+      var render = katex.render;
+      if (render.stigmaFixed) return;
+      katex.render = function (tex, el, opts) {
+        if (typeof tex === 'string') {
+          tex = tex.replace(/\\tilde\s*\{\s*Ϛ\s*\}/g, '\\tilde{\\text{Ϛ}\\vphantom{H}}');
+        }
+        return render.call(this, tex, el, opts);
+      };
+      katex.render.stigmaFixed = true;
+    }
+  </script>
+  <script defer
+          src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"
+          integrity="sha384-+VBxd3r6XgURycqtZ117nYw44OOcIax56Z4dCRWbxyPt0Koah1uHoK0o4+/RRE05"
+          crossorigin="anonymous"
+          onload="fixStigmaTilde(); renderMathInElement(document.body, {
+            delimiters: [
+              {left: '$$', right: '$$', display: true},
+              {left: '$',  right: '$',  display: false}
+            ],
+            macros: {
+              '\\slashed': '\\not{#1}',
+              /* Border-only boxes: KaTeX's \boxed expands through \fbox, so both names are defined here. */
+              '\\boxed': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}',
+              '\\fbox': '\\fcolorbox{black}{transparent}{$\\displaystyle #1$}'
+            },
+            throwOnError: false,
+            errorColor: '#c00'
+          });"></script>
+</head>
+<body>
+  <nav class="sidebar">
+    <div class="sidebar-header">
+      <a href="../index.html" class="site-title">Biquaternion Universe</a>
+    </div>
+    <ul class="sidebar-nav">
+      <li><a href="../index.html">Index</a></li>
+      <li><a href="../maths.html">Maths</a></li>
+      <li><a href="../physics.html">Physics</a></li>
+      <li><a href="../physics_simplified.html">Physics (simplified)</a></li>
+      <li><a href="../disclaimer.html">Disclaimer</a></li>
+      <li><a href="../contact.html">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="page-wrap">
+    <main class="article">
+      <div class="article-body">
+        <h1 id="the-one-loop-coefficient-of-the-massless-traceless-case-math0-and-the-three-computations-it-is-confused-with-simplified"><strong>The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With (simplified)</strong></h1>
+<p>----&gt; <a href="../articles_physics/the-one-loop-coefficient-of-the-massless-traceless-case.html">Full version of this article</a></p>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+<p><strong>Claim.</strong> The coefficient of $\phi^{4}\ln(\phi^{2}/\mu^{2})$ is</p>
+<p>$$
+A(\hat U)=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4y^{4}\operatorname{tr}\hat U^{4}\Bigr),
+$$</p>
+<p>a sum of three sectors' fourth powers of masses. It is not $0.0570\lambda_{1}^{2}$ (a ceiling), not the
+direction rule, and not the spectrum at the minimum — three different computations with one name.</p>
+<h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
+<h3 id="1-the-three-sectors">1. The three sectors</h3>
+<div class="table-scroll"><table>
+<thead>
+<tr>
+<th>sector</th>
+<th>$n$</th>
+<th>$k_{i}$</th>
+<th>term</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>fifteen scalars</td>
+<td>$+1$</td>
+<td>$h_{i}$</td>
+<td>$+\operatorname{tr}H^{2}$</td>
+</tr>
+<tr>
+<td>fifteen connections</td>
+<td>$+3$</td>
+<td>$g_{4}^{2}w_{a}$</td>
+<td>$+3g_{4}^{4}\sum w_{a}^{2}$</td>
+</tr>
+<tr>
+<td>four Dirac</td>
+<td>$-4$</td>
+<td>$y^{2}\lambda_{i}^{2}$</td>
+<td>$-4y^{4}\operatorname{tr}\hat U^{4}$</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="2-the-hessians-fourth-powers">2. The Hessian's fourth powers</h3>
+<p>At $\lambda_{2}=0$: $D$ has nine at $\tfrac12\lambda_{1}$, six at $\tfrac76\lambda_{1}$, one at
+$\tfrac92\lambda_{1}$; $E$ has eight at $\lambda_{1}$, eight at $3\lambda_{1}$; the identity has sixteen at
+$\tfrac32\lambda_{1}$. So</p>
+<p>$$
+\operatorname{tr}H^{2}\big|_{D}=\tfrac{269}{12}\lambda_{1}^{2}+86\lambda_{1}\lambda_{2}+92\lambda_{2}^{2},
+\quad
+\operatorname{tr}H^{2}\big|_{E}=\tfrac{71}{4}\lambda_{1}^{2}+70\lambda_{1}\lambda_{2}+92\lambda_{2}^{2},
+\quad
+\operatorname{tr}H^{2}\big|_{\mathbb 1}=36\lambda_{1}^{2}+108\lambda_{1}\lambda_{2}+96\lambda_{2}^{2}.
+$$</p>
+<h3 id="3-the-connection-eigenvalues">3. The connection eigenvalues</h3>
+<p>At $D$: six at $\tfrac43$, nine at $0$. At $E$: eight at $1$, seven at $0$. So</p>
+<p>$$
+\sum w_{a}^{2}\big|_{D}=\tfrac{32}{3},\qquad \sum w_{a}^{2}\big|_{E}=8,
+\qquad \sum w_{a}=2\bigl(4-(\operatorname{tr}\hat U)^{2}\bigr)=8 \ \text{at every traceless }\hat U .
+$$</p>
+<p>Only the sum of squares is direction-dependent, and it is larger at $D$: six broken generators against eight,
+but each four-thirds against one. The sum itself is direction-blind and vanishes at the identity, where nothing
+is broken.</p>
+<h3 id="4-the-coefficient-at-the-two-ends">4. The coefficient at the two ends</h3>
+<p>$$
+\begin{aligned}
+A(D)&amp;=\frac{1}{64\pi^{2}}\Bigl[\tfrac{269}{12}\lambda_{1}^{2}+86\lambda_{1}\lambda_{2}+92\lambda_{2}^{2}+32g_{4}^{4}-\tfrac73y^{4}\Bigr],\\
+A(E)&amp;=\frac{1}{64\pi^{2}}\Bigl[\tfrac{71}{4}\lambda_{1}^{2}+70\lambda_{1}\lambda_{2}+92\lambda_{2}^{2}+24g_{4}^{4}-y^{4}\Bigr].
+\end{aligned}
+$$</p>
+<p>$$
+A(D)-A(E)=\frac{1}{64\pi^{2}}\Bigl[\tfrac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}+8g_{4}^{4}-\tfrac43y^{4}\Bigr] .
+$$</p>
+<p>Three sectors, three answers: the scalar prefers $D$ when $\lambda_{1}&gt;0$ and $E$ when $\lambda_{1}&lt;0$; the
+gauge always prefers $D$; the fermion always prefers $E$. So the loop prefers $D$ when $8g_{4}^{4}$ beats the
+scalar bracket plus $\tfrac43y^{4}$ — at $g_{4}=0.854$ that is $4.25$ against a few tenths.</p>
+<h3 id="5-the-three-computations-kept-apart">5. The three computations, kept apart</h3>
+<ul>
+<li><strong>$0.0570\lambda_{1}^{2}$</strong> is $A$ at $\hat U=\tfrac12\mathbb 1$: sixteen degenerate masses
+  $\tfrac32\lambda_{1}\phi^{2}$, no gauge term, no direction. It is three times a doublet's
+  $3\lambda^{2}/16\pi^{2}$, and it is a ceiling.</li>
+<li><strong>The direction rule</strong> maximises $A e^{-2(f+B)/A}$: a comparison of $A$ across directions against $f$.</li>
+<li><strong>The spectrum shift</strong> is $\partial^{2}V_{\text{eff}}$ at the minimum: loop-induced masses of order
+  $A\phi_{*}^{2}$. Neither a coefficient nor a logarithm.</li>
+</ul>
+<h3 id="6-what-math56-is-not">6. What $A$ is not</h3>
+<ul>
+<li>Not a mass: dimension zero.</li>
+<li>Not a spectrum: two spectra with the same $\operatorname{tr}H^{2}$ give the same $A$.</li>
+<li>Not scheme-dependent: the scheme constants multiply $k_{i}^{2}$, and $A$ carries $\ln k_{i}$; so $A$ is
+  scheme-independent and the minimum's location is not.</li>
+</ul>
+<h2 id="checks">Checks</h2>
+<ol>
+<li>Three sectors, $n=+1,+3,-4$, nothing else.</li>
+<li>Traces of $H^{2}$ at $D$, $E$, $\mathbb 1$ as above.</li>
+<li>$\sum w^{2}=32/3$ at $D$, $8$ at $E$; $\sum w=8$ at both, $0$ at the identity.</li>
+<li>Fermion term $-\tfrac73y^{4}$ at $D$, $-y^{4}$ at $E$: it prefers $E$.</li>
+<li>$\Delta A=\tfrac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}+8g_{4}^{4}-\tfrac43y^{4}$: scalar sign $=\operatorname{sign}\lambda_{1}$, gauge $+$, fermion $-$.</li>
+<li>$A$ is scheme-independent.</li>
+</ol>
+<h2 id="one-sentence-version">One-Sentence Version</h2>
+<p>$A$ is the sum of three sectors' mass-fourth-powers, direction-dependent through the Hessian, the connection
+sum of squares and the fermion trace, scheme-independent, and regularly confused with a ceiling, a rule and a
+spectrum — and the fact that the scalar prefers the direction the tree disprefers while the gauge prefers the
+other one is the origin of the case's whole difficulty.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
