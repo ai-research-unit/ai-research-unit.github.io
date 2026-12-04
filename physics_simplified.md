@@ -3322,7 +3322,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics_simplified/the-effective-theory-of-the-massless-traceless-case_simplified.html">The Effective Theory of the Massless-Traceless Case: What Chooses the Condensate Direction (simplified)</a>
 <!-- the four determinants, the rule that maximises $A e^{-2(f+B)/A}$, the two orbits, and orbit versus point. -->
 
-### The Gauge Identity, the Anomaly and the Axioms
+### The Gauge Promotion, the Anomaly and the Axioms
 
 <!-- a **connector** with one sharpening: the gauge identity and the gauge anomaly are the parent's unchanged,
      because neither refers to a scalar mass; the scale anomaly is cleaner here than anywhere in the corpus,
@@ -3467,7 +3467,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics_simplified/the-effective-theory-of-the-massless-scalar-case_simplified.html">The Effective Theory of the Massless-Scalar Case: The One-Loop Potential, the Direction and the Condensate's Sole Scale (simplified)</a>
 <!-- the one-loop potential, the selection rule, the candidate directions, the spectrum and the dilaton. -->
 
-### The Gauge Identity, the Anomaly and the Axioms
+### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case: The Scale Anomaly and the Dilaton (simplified)</a>
 <!-- the inherited BRST complex and anomaly, and the scale anomaly. -->
@@ -3598,7 +3598,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics_simplified/the-effective-theory-of-the-degenerate-scalar-case_simplified.html">The Effective Theory of the Degenerate-Scalar Case: The One-Loop Lifting of the Sixteen and the Trace Mass It Generates (simplified)</a>
 <!-- the tadpole's two coefficients, the split, the generated trace mass and the tuning surface. -->
 
-### The Gauge Identity, the Anomaly and the Axioms
+### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-degenerate-scalar-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the Degenerate-Scalar Case: An Accidental $\mathrm{O}(16)$ That Is Not Gauged (simplified)</a>
 <!-- the identities and anomaly inherited, and the symmetry of one term only. -->
@@ -3731,7 +3731,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics_simplified/the-effective-theory-of-the-no-scalar-case_simplified.html">The Effective Theory of the No-Scalar Case: No Scalar, No Potential, and the Chiral Theory Below the Condensation Scale (simplified)</a>
 <!-- No scalar, no potential, and the chiral theory below the condensation scale. -->
 
-### The Gauge Identity, the Anomaly and the Axioms
+### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics_simplified/the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case_simplified.html">The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case: A Vector-Like Theory, an Axial Anomaly and a Removable Theta (simplified)</a>
 <!-- A vector-like theory, an axial anomaly and a removable theta. -->
@@ -5441,7 +5441,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
      compact algebra is u(2) of real dimension four against su(3)'s eight, and every module over the
      biquaternions has even complex dimension against the triplet's three. The octet and the triplet are
      imported, and the category marks every printed colour index as imported. The articles still to write are
-     named at the head of each section; the eleven of the creation note are the category's own, and the
+     named at the head of each section; the eleven are the category's own, and the
      articles they synthesise stand in *Biquaternion Universe Standard Model* and its rungs. -->
 
 ### Origin of the Model

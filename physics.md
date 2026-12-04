@@ -3451,7 +3451,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics/the-effective-theory-of-the-massless-traceless-case.html">The Effective Theory of the Massless-Traceless Case: What Chooses the Condensate Direction</a>
 <!-- the four determinants, the rule that maximises $A e^{-2(f+B)/A}$, the two orbits, and orbit versus point. -->
 
-### The Gauge Identity, the Anomaly and the Axioms
+### The Gauge Promotion, the Anomaly and the Axioms
 
 <!-- a **connector** with one sharpening: the gauge identity and the gauge anomaly are the parent's unchanged,
      because neither refers to a scalar mass; the scale anomaly is cleaner here than anywhere in the corpus,
@@ -3596,7 +3596,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics/the-effective-theory-of-the-massless-scalar-case.html">The Effective Theory of the Massless-Scalar Case: The One-Loop Potential, the Direction and the Condensate's Sole Scale</a>
 <!-- the one-loop potential on the full sixteen, the selection rule, the candidate directions, the spectrum and the dilaton. -->
 
-### The Gauge Identity, the Anomaly and the Axioms
+### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the Massless-Scalar Case: The Scale Anomaly and the Dilaton</a>
 <!-- the inherited BRST complex and anomaly, and the scale anomaly that generates the mass scale. -->
@@ -3727,7 +3727,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics/the-effective-theory-of-the-degenerate-scalar-case.html">The Effective Theory of the Degenerate-Scalar Case: The One-Loop Lifting of the Sixteen and the Trace Mass It Generates</a>
 <!-- the quartic tadpole, $V_{abcc}=(16\lambda_{1}+36\lambda_{2}+4\lambda_{3})\delta_{ab}+(8\lambda_{1}+80\lambda_{3}+96\lambda_{4})P_{ab}$, the split, the generated trace mass, the gauge piece and the tuning surface. -->
 
-### The Gauge Identity, the Anomaly and the Axioms
+### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-degenerate-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the Degenerate-Scalar Case: An Accidental $\mathrm{O}(16)$ That Is Not Gauged</a>
 <!-- the parent's Slavnov--Taylor identities and anomaly, the accidental symmetry of one term and of the measure, and the axioms with a mass gap. -->
@@ -3860,7 +3860,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics/the-effective-theory-of-the-no-scalar-case.html">The Effective Theory of the No-Scalar Case: No Scalar, No Potential, and the Chiral Theory Below the Condensation Scale</a>
 <!-- **The second central article.** The negative result — no effective potential, no dimensional transmutation of a scalar mass — and the chiral theory below the condensation scale as the case's external continuation. -->
 
-### The Gauge Identity, the Anomaly and the Axioms
+### The Gauge Promotion, the Anomaly and the Axioms
 
 <a href="articles_physics/the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case.html">The Gauge Identity, the Anomaly and the Axioms of the No-Scalar Case: A Vector-Like Theory, an Axial Anomaly and a Removable Theta</a>
 <!-- The Slavnov--Taylor identities, the vector-like cancellation, the axial anomaly, the removable theta, the scale anomaly and the axioms with no scalar mass gap. -->
@@ -5572,7 +5572,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
      compact algebra is u(2) of real dimension four against su(3)'s eight, and every module over the
      biquaternions has even complex dimension against the triplet's three. The octet and the triplet are
      imported, and the category marks every printed colour index as imported. The articles still to write are
-     named at the head of each section; the eleven of the creation note are the category's own, and the
+     named at the head of each section; the eleven are the category's own, and the
      articles they synthesise stand in *Biquaternion Universe Standard Model* and its rungs. -->
 
 ### Origin of the Model
