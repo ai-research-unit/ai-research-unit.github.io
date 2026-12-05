@@ -21,7 +21,7 @@ $$
 
 ### 1. One move, two blocks
 
-The corner sends $h/2\pi\to0$ once. The Gaussian determinant is one object, and when the quadratic operator is block diagonal in the two gauge sectors its logarithm is a sum of one term per block. Each term carries its block's coupling. Nothing is sent to zero sector by sector, so the corner is one corner.
+The corner sends $\varepsilon_{\mathrm{cls}}\to0$ once. The Gaussian determinant is one object, and when the quadratic operator is block diagonal in the two gauge sectors its logarithm is a sum of one term per block. Each term carries its block's coupling. Nothing is sent to zero sector by sector, so the corner is one corner.
 
 ### 2. The two rates
 

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** This band is the Standard Model's composite corner, the only corner defined as an ordered composition — $h\to0$ first, then $v/c\to0$ — and that order is the content: the first move leaves a classical spinning particle and the second expands it into $H=\frac{p^{2}}{2m}+V(r)+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S$, whose spin–orbit term is the Thomas half.
+**Claim.** This band is the Standard Model's composite corner, the only corner defined as an ordered composition — $\varepsilon_{\mathrm{cls}}\to0$ first, then $v/c\to0$ — and that order is the content: the first move leaves a classical spinning particle and the second expands it into $H=\frac{p^{2}}{2m}+V(r)+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S$, whose spin–orbit term is the Thomas half.
 
 **Symbols:** $h$ the quantum of action (the algebra carries no $h/2\pi$ to set to zero, so the cut is a two-parameter truncation $\epsilon$ for amplitude and $\beta$ for velocity); $\bar{\tilde\Xi}(i\sum_\mu\varepsilon_\mu\gamma_\mu D_\mu-m)\tilde\Xi$ the fermion row with $\gamma_\mu$ the Dirac matrices, $D_\mu$ the covariant derivative, $\varepsilon=(1,-1,-1,-1)$; $\mathbf p$ momentum, $m$ mass, $V(r)$ potential, $\mathbf L$ orbital angular momentum, $\mathbf S$ spin; $c$ light speed; $\mathbf A$ vector potential, $A_0$ scalar potential, $\vec B$ magnetic field; $g$ the gyromagnetic ratio, $\mu_B=ec/(4\pi\nu_{m_e})$ the Bohr magneton; $a_e$ the anomalous moment; $\alpha$ the fine-structure constant.
 
@@ -11,7 +11,7 @@
 
 ### 1. The order is the case
 
-The two limits act on one row, and the second deletes rather than corrects: $\bar{\tilde\Xi}(i\sum_\mu\varepsilon_\mu\gamma_\mu D_\mu-m)\tilde\Xi\to$ the same at tree level under $h\to0$, then $\tilde\Xi^{\dagger}(\frac{\mathbf p^{2}}{2m}+V+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S)\tilde\Xi$ under $v/c\to0$. The first arrow leaves a classical spinning particle: a worldline, a four-velocity, a spin four-vector with $s\cdot u=0$, and the BMT equation for its precession; the second expands the BMT equation and the spin into powers of $v/c$. The reversed order gives a different Hamiltonian: read $h\to0$ after $v/c\to0$ and the spin has become Galilean before the frame became non-relativistic, so there is no comoving frame left to rotate, there is no Thomas term, and the coefficient is twice too large. Both routes are legitimate limits of the same Lagrangian and they do not reach the same number — not a remainder and not an error, but the section's exact demonstration that two coordinates can fail to commute. The cut in the section's coordinate language is $h\to0$; in the corpus's own it is the two-parameter truncation $\epsilon$ and $\beta$ applied in that order, with the second unable to erase a term the first produced.
+The two limits act on one row, and the second deletes rather than corrects: $\bar{\tilde\Xi}(i\sum_\mu\varepsilon_\mu\gamma_\mu D_\mu-m)\tilde\Xi\to$ the same at tree level under $\varepsilon_{\mathrm{cls}}\to0$, then $\tilde\Xi^{\dagger}(\frac{\mathbf p^{2}}{2m}+V+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S)\tilde\Xi$ under $v/c\to0$. The first arrow leaves a classical spinning particle: a worldline, a four-velocity, a spin four-vector with $s\cdot u=0$, and the BMT equation for its precession; the second expands the BMT equation and the spin into powers of $v/c$. The reversed order gives a different Hamiltonian: read $\varepsilon_{\mathrm{cls}}\to0$ after $v/c\to0$ and the spin has become Galilean before the frame became non-relativistic, so there is no comoving frame left to rotate, there is no Thomas term, and the coefficient is twice too large. Both routes are legitimate limits of the same Lagrangian and they do not reach the same number — not a remainder and not an error, but the section's exact demonstration that two coordinates can fail to commute. The section's coordinate is a limit on the constant; in the corpus's own it is the two-parameter truncation $\varepsilon_{\mathrm{cls}}$ and $\beta$ applied in that order, with the second unable to erase a term the first produced.
 
 ### 2. The Thomas half and why it is kinematic
 
@@ -57,7 +57,7 @@ It does not claim a dynamical magnetic field: $\vec B$ is prescribed. It does no
 
 ## Five-Sentence Summary
 
-1. The case is the ordered double cut, $h\to0$ then $v/c\to0$, and reversing the order changes the Hamiltonian.
+1. The case is the ordered double cut, $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$, and reversing the order changes the Hamiltonian.
 2. The first cut leaves a classical spinning particle and the second produces the spin–orbit term, Larmor plus Thomas summing to one half the Larmor value.
 3. The corner is terminal: Cases $2$ and $4$ flow into it and it feeds nothing.
 4. Three collapses cost the antiparticle, the dynamical magnetic field and radiation, while $c$ survives in the spin–orbit coefficient.

@@ -12,7 +12,7 @@ $$
 \tilde\Xi^{*}\!\left(r-\frac{\vec s}{2}\right)\tilde\Xi\!\left(r+\frac{\vec s}{2}\right),
 $$
 
-an element of $\mathbb{B}$ at each point of the $(r,\vec p)$ space. Its zeroth moment in $\vec p$ is the element $\tilde\Xi^{*}\tilde\Xi$, whose scalar part is $\rho_{\mathrm{num}}$; its first moment is the current density times the mass; and its $h\to0$ limit is the phase-space density of the polar-form fluid on the mass shell. **The scalar extraction is what makes the two marginals column-independent** — the definition contains no carrier — and §*The Internal Index* states what the element carries beyond its scalar part at the rungs that have one.
+an element of $\mathbb{B}$ at each point of the $(r,\vec p)$ space. Its zeroth moment in $\vec p$ is the element $\tilde\Xi^{*}\tilde\Xi$, whose scalar part is $\rho_{\mathrm{num}}$; its first moment is the current density times the mass; and its $\varepsilon_{\mathrm{cls}}\to0$ limit is the phase-space density of the polar-form fluid on the mass shell. **The scalar extraction is what makes the two marginals column-independent** — the definition contains no carrier — and §*The Internal Index* states what the element carries beyond its scalar part at the rungs that have one.
 
 The angle is $\theta_{\mathrm{spa}}=2\pi\vec\nu_\Phi\cdot\vec r$, the spatial part of the plane-wave phase: a real wave vector dotted with a real position, so the angle is real.
 
@@ -243,12 +243,12 @@ where the amplitude's two offsets combine to $\rho_{\mathrm{num}}$ to this order
 
 $$
 \tilde W_\Xi\;\longrightarrow\;\rho_{\mathrm{num}}(r)\,\delta^{3}\!\left(\vec p-\vec\nabla_\Phi S_{\tilde\Xi}\right)
-\qquad\left(h\to0\ \text{at fixed}\ r,\ \vec p\right),
+\qquad\left(\varepsilon_{\mathrm{cls}}\to0\ \text{at fixed}\ r,\ \vec p\right),
 $$
 
 which is the statement that the fluid's phase-space density is supported on the momentum the flow carries. **The support is the mass shell** — the flow momentum is $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and the energy is fixed by the mass-shell relation of the polar-form article — so the classical limit of the Wigner element is a shell-supported density and not a diffuse one.
 
-Two things the limit says. First, the fluid picture is the $h\to0$ limit of the Wigner picture and not an independent description: density and velocity are the two moments of a distribution, and the limit is what makes the higher moments disappear. Second, the limit is a *limit*, and the parameter that controls the correction is the width of the distribution divided by the scale on which the potential varies — which is what the next two subsections measure.
+Two things the limit says. First, the fluid picture is the $\varepsilon_{\mathrm{cls}}\to0$ limit of the Wigner picture and not an independent description: density and velocity are the two moments of a distribution, and the limit is what makes the higher moments disappear. Second, the limit is a *limit*, and the parameter that controls the correction is the width of the distribution divided by the scale on which the potential varies — which is what the next two subsections measure.
 
 ### The width is the quantum, and it is the quantum potential
 
@@ -321,7 +321,7 @@ One awkwardness the algebra produces, recorded rather than hidden. The product $
 
 Established. The definition of the biquaternionic Wigner element, and its reduction to the standard transform in the fixed-unit case. The column table of the zeroth moment: the scalar part is the density at all four rungs, and the remainder is the spin density at the Dirac rung, the polarization at the Proca rung (one rank higher) and the four partial densities at the matrix rung. The zeroth and first moments as density and current, the first stated on the scalar part and justified by the vanishing of the commutator's scalar part. The temporal moment with the element's $i$ restored. The quadrature decomposition, exact in the fixed-unit case. The classical limit $\rho_{\mathrm{num}}\delta^{3}(\vec p-\vec\nabla_\Phi S_{\tilde\Xi})$ to leading order in the offset. The Gaussian identity $Q_{\mathrm{qnt}}(r_0)=\mathrm{Var}(p)/m$. The numerical checks: marginal residuals $7.1\times10^{-7}$ and $4.0\times10^{-6}$, the peak value $1/(\pi \frac{h}{2\pi})$ to the last digit a double holds, $\mathrm{Var}(p)=0.999\,978\,2$ against $\frac{h^{2}}{4\pi^{2}}/(4\sigma^{2})=1$, $Q_{\mathrm{qnt}}(r_0)=0.997\,781\,1$, and the negativity minimum $-0.113\,359\,879\,579\,893\,8$ with $1.89\%$ of the grid negative.
 
-Interpretation. That the Wigner element is the object that mediates between the quantum state and the fluid, and that the fluid description is the $h\to0$ projection of it. Both are standard readings; the article's contribution is the letters in which they are written and the explicit separation of what is imported from what is supplied.
+Interpretation. That the Wigner element is the object that mediates between the quantum state and the fluid, and that the fluid description is the $\varepsilon_{\mathrm{cls}}\to0$ projection of it. Both are standard readings; the article's contribution is the letters in which they are written and the explicit separation of what is imported from what is supplied.
 
 Not claimed. That the Wigner element is non-negative — it is not, and the negativity is quantified above. That the quadrature decomposition is basis-independent — it is not, and the invariant objects are named. That the Gaussian identity for the quantum potential holds for general states — it does not. That the Dirac Wigner element has been constructed in these letters — it has not, and the standard matrix statement is cited rather than reproduced.
 

@@ -73,7 +73,7 @@ S_{\mathrm D}=\int\mathrm d^{4}x\;\bar\psi\bigl(i\gamma_\mu D_\mu-m\bigr)\psi ,
 $$
 
 and it is real for the Hermitian $\gamma$ convention. Its variation gives the field equation, and its
-energy–momentum tensor is the Dirac stress tensor. Nothing in this paragraph changes at $h/2\pi=0$: the action is
+energy–momentum tensor is the Dirac stress tensor. Nothing in this paragraph changes at $\varepsilon_{\mathrm{cls}}=0$: the action is
 a classical functional of a commuting (or anticommuting) spinor, and it is the same functional for every value of
 the constant.
 
@@ -111,13 +111,13 @@ The corner keeps that identity, because it is an identity of the classical equat
 
 **The second-order form.** Squaring the equation gives
 $\bigl(D^{2}+\tfrac{e}{2}\sigma_{\mu\nu}F_{\mu\nu}+m^{2}\bigr)\psi=0$, the Pauli–Dirac equation. The
-$\sigma_{\mu\nu}F_{\mu\nu}$ term is the magnetic moment at tree level, $g=2$, and it is present at $h/2\pi=0$. The
+$\sigma_{\mu\nu}F_{\mu\nu}$ term is the magnetic moment at tree level, $g=2$, and it is present at $\varepsilon_{\mathrm{cls}}=0$. The
 corner's moment is exactly two, with no anomaly, because the anomaly is the loop correction the corner deletes.
 
 ## The Solutions
 
 The solutions are the plane waves of both signs and the bound states of the Coulomb problem. Both are present at
-$h/2\pi=0$ and neither is a pair.
+$\varepsilon_{\mathrm{cls}}=0$ and neither is a pair.
 
 **The plane waves.** For a free field, $u_s(\mathbf p)e^{-ipx}$ and $v_s(\mathbf p)e^{+ipx}$ with
 $p^{0}=+\sqrt{\mathbf p^{2}+m^{2}}$. The $u$'s are the positive-energy solutions and the $v$'s the negative-energy

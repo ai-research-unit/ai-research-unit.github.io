@@ -128,7 +128,7 @@ The phase expands more than the whole post-nucleosynthesis history, by $e^{9.3}=
 
 **It does not make the phase an inflation.** Thirty-one e-folds is short of the sixty that solve the horizon and flatness problems, and more decisively the interval is radiation-dominated and therefore decelerating, $a\propto t^{1/2}$: an interval that decelerates cannot solve the horizon problem however long it lasts. The phase is a hot interval in which the primordial force is the operative force, not an inflationary epoch, and no article in the corpus claims otherwise.
 
-**It does not make any approximation a history.** The nine corners are limits in ratios, and a ratio does not care how long it is maintained. The tree-level corner is exact at $h/2\pi\to0$ whether the phase lasts $10^{-18}\ \mathrm{s}$ or $10^{18}$; the derivative cut's unpaid error does not become paid by waiting. Nothing in the approximation article moves.
+**It does not make any approximation a history.** The nine corners are limits in ratios, and a ratio does not care how long it is maintained. The tree-level corner is exact at $\varepsilon_{\mathrm{cls}}\to0$ whether the phase lasts $10^{-18}\ \mathrm{s}$ or $10^{18}$; the derivative cut's unpaid error does not become paid by waiting. Nothing in the approximation article moves.
 
 **It does not fix the phase's content, its coupling or its scale.** The arrow runs the other way: $M_{\mathrm{VR}}$ and $g_{*}$ are inputs to the clock, and the clock returns a time.
 

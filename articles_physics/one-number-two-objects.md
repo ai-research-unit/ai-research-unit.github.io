@@ -58,7 +58,7 @@ number the case inherits is the phase's number, and the article's content is not
 ## Two Objects in One Category
 
 **The spectrum.** The tree quadratic form is $\mu_{\Xi}\operatorname{tr}\Xi^{2}$, and its curvature at $\Xi=0$ is
-$\mu_{\Xi}$ on all sixteen real components. That is a classical value: it exists at $h/2\pi=0$, it is the answer
+$\mu_{\Xi}$ on all sixteen real components. That is a classical value: it exists at $\varepsilon_{\mathrm{cls}}=0$, it is the answer
 a tree computation gives, and it is the value the one-loop computation corrects. For the spectrum, the loop is a
 correction to something.
 

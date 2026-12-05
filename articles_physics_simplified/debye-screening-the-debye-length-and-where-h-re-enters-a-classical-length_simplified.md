@@ -19,7 +19,7 @@ $$
 
 ### 1. The screened potential
 
-A test charge in the gas is screened: $\phi=\frac{q}{4\pi\epsilon_0r}e^{-r/\lambda_D}$. Poisson's equation with the linearised Boltzmann response, $\delta n=n\,e\phi/kT$, gives the length. The derivation uses the classical distribution — the Boltzmann factor is the $h/2\pi\to0$ limit of the Fermi distribution — and that is where the classicality enters.
+A test charge in the gas is screened: $\phi=\frac{q}{4\pi\epsilon_0r}e^{-r/\lambda_D}$. Poisson's equation with the linearised Boltzmann response, $\delta n=n\,e\phi/kT$, gives the length. The derivation uses the classical distribution — the Boltzmann factor is the $\varepsilon_{\mathrm{cls}}\to0$ limit of the Fermi distribution — and that is where the classicality enters.
 
 ### 2. What the length measures
 

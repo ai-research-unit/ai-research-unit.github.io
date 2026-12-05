@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** At $h/2\pi\to0$ the mode amplitudes become $c$-numbers and the number operator's commutator vanishes. With it vanishes the antisymmetric part of the two-point function, which is the transition amplitude. What survives is the symmetric part, a Green's function of the classical equation. That is why the propagator can be read on both sides of the corner and the cross section cannot.
+**Claim.** At $\varepsilon_{\mathrm{cls}}\to0$ the mode amplitudes become $c$-numbers and the number operator's commutator vanishes. With it vanishes the antisymmetric part of the two-point function, which is the transition amplitude. What survives is the symmetric part, a Green's function of the classical equation. That is why the propagator can be read on both sides of the corner and the cross section cannot.
 
 $$
 \boxed{\;G_2=\underbrace{\tfrac12\langle\{\phi(x),\phi(y)\}\rangle}_{\text{survives}}

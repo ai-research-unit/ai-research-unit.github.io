@@ -200,7 +200,7 @@ exactly the factor the mass supplies.
 ratio of lengths, never as a reduced wave number. The convention is the one the corpus's units article fixes, and it
 is why every formula here carries a $2\pi$ beside its wavelength.
 
-**The two limits confused.** $\varepsilon_{\mathrm{cls}}\to0$ at fixed carrier is not the same limit as $h/2\pi\to0$: the first
+**The two limits confused.** $\varepsilon_{\mathrm{cls}}\to0$ at fixed carrier is not the same limit as $\varepsilon_{\mathrm{cls}}\to0$: the first
 keeps the quantum and makes the wavelength short, the second removes the quantum. This article's corner is the first,
 and its remainder is $Z\alpha$ while the second corner's remainder is $\alpha/\pi$.
 

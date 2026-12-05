@@ -29,7 +29,7 @@ Name the quantity that is zero or fixed; name the ratio the corner needs; show t
 | Knudsen | no distribution function | mean free path over $L$ |
 | electromagnetic projection | no proper ideal | $\alpha_1/\alpha_2$ |
 | de-gauging ray | no scale to hold | $g_4v$ at $g_4\to0$ |
-| classical relativity | no metric | a metric's $h\to0$ |
+| classical relativity | no metric | a metric's $\varepsilon_{\mathrm{cls}}\to0$ |
 | critical | $4-d=0$ | $4-d$ |
 
 Each row names a value and a formula, not an absence.

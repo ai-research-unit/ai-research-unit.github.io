@@ -21,7 +21,7 @@ $$
 \boxed{\;\Gamma[\phi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\phi_{\mathrm{cl}}]+\frac{h}{2\pi}\,(\text{constant})+0\cdot\frac{h^{2}}{4\pi^{2}}+\cdots\;}
 $$
 
-**The four parts.** (1) The corner is the classical limit, $h/2\pi\to0$, and the coordinate it moves is the one the
+**The four parts.** (1) The corner is the classical limit, $\varepsilon_{\mathrm{cls}}\to0$, and the coordinate it moves is the one the
 loop expansion counts in. (2) The term it *exploits* is the Gaussian determinant $\det K^{-1/2}$; the term it would
 *delete* at the next order is a diagram with one vertex, and there is none. (3) The number it prints is $0$: the
 coefficient of every non-constant term in $\frac{h}{2\pi}$ is zero. (4) What it refuses is a truncation error — there is no
@@ -184,7 +184,7 @@ the saddle is exact. A quadratic exponent is a Gaussian, and a Gaussian's saddle
 theory with a vertex breaks the statement at both ends at once, because there the saddle is only the first term of
 one series and the determinant only the first term of another.
 
-**What the corner selects.** $h/2\pi\to0$ does not choose one solution. It declares the space of solutions to be the
+**What the corner selects.** $\varepsilon_{\mathrm{cls}}\to0$ does not choose one solution. It declares the space of solutions to be the
 object, and that space is a vector space: the four leaves' solution spaces add freely, and a sum of two solutions is
 a solution. That is the precise sense in which the corner's one history is a choice of initial data and not a
 collapse. Nothing in the limit is nonlinear, so superposition survives inside the classical theory exactly as it

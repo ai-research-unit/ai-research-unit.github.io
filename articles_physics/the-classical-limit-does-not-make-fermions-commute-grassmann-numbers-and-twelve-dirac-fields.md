@@ -6,7 +6,7 @@
 ## Introduction
 
 **The question.** The classical limit sends every commutator to zero. It sends every anticommutator to zero as
-well. If both algebras become commutative at $h/2\pi\to0$, what is left of the difference between the layer's
+well. If both algebras become commutative at $\varepsilon_{\mathrm{cls}}\to0$, what is left of the difference between the layer's
 thirteen bosonic carriers and its twelve fermionic ones? The naive answer is: nothing. The correct answer is:
 everything that is discrete.
 
@@ -18,14 +18,14 @@ between the thirteen bosonic and the twelve fermionic carriers that the corner d
 **The answer.**
 
 $$
-\boxed{\;\lim_{h\to0}\{\psi_a(x),\psi_b^{\dagger}(y)\}=0,
+\boxed{\;\lim_{\varepsilon_{\mathrm{cls}}\to0}\{\psi_a(x),\psi_b^{\dagger}(y)\}=0,
 \qquad
 \psi_a\psi_b=-\psi_b\psi_a\ \text{at every}\ h,
 \qquad
 13\ \text{bosonic}\neq12\ \text{fermionic}.\;}
 $$
 
-**The four parts.** (1) The corner is $h/2\pi\to0$; the coordinate is the one the commutator carries. (2) The term it
+**The four parts.** (1) The corner is $\varepsilon_{\mathrm{cls}}\to0$; the coordinate is the one the commutator carries. (2) The term it
 would have to touch is the fermion row $\bar\psi_f(i\gamma_\mu\partial_\mu-m_f)\psi_f$; it touches the row's
 normalisation and not its algebra, because the row is even in $\psi$. (3) The number it prints is none: the
 vanishing anticommutator is a zero, and a zero is not a difference between two algebras. (4) What it refuses is a
@@ -179,7 +179,7 @@ never the commuting one. The forty-eight components are the same forty-eight; th
 **The neighbour the corner does not reach.** A commuting classical spinor is a real object of the corpus. It is the
 label of a coherent state, and it is what the classical Dirac field of a condensate is. The corner does not produce
 it, because producing it would need the anticommutator to survive at order $\left(\frac{h}{2\pi}\right)^{0}$, and the anticommutator is
-$\frac{h}{2\pi}$ times the antibracket. The sharpest way to say that the two objects differ: one is the $\frac{h}{2\pi}\to0$ limit of a
+$\frac{h}{2\pi}$ times the antibracket. The sharpest way to say that the two objects differ: one is the $\varepsilon_{\mathrm{cls}}\to0$ limit of a
 fermion, the other is a bosonised label for a state, and the two constructions pass through different limits.
 
 **The count that survives.** Twelve fermionic fields and thirteen bosonic ones is a fact about the roster, and the

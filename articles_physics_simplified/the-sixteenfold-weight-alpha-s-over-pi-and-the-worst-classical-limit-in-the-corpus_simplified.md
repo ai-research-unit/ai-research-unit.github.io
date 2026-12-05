@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 1 is the classical limit, its coordinate is $h/2\pi$, and the term it deletes is the $\frac{h}{2\pi}$-order correction to the coefficient of $\tfrac14G^aG^a$ together with the running that correction generates. No row of the density is deleted and the eight parameters stay. The number the corner prints is $\alpha_s/\pi=0.1179/\pi=3.75\times10^{-2}$, against QED's $2.32\times10^{-3}$: a factor $16.2$, the largest loop weight in the corpus, and the number that fixes every mixed strong–electromagnetic budget.
+**Claim.** Corner 1 is the classical limit, its coordinate is $\varepsilon_{\mathrm{cls}}$, and the term it deletes is the $\frac{h}{2\pi}$-order correction to the coefficient of $\tfrac14G^aG^a$ together with the running that correction generates. No row of the density is deleted and the eight parameters stay. The number the corner prints is $\alpha_s/\pi=0.1179/\pi=3.75\times10^{-2}$, against QED's $2.32\times10^{-3}$: a factor $16.2$, the largest loop weight in the corpus, and the number that fixes every mixed strong–electromagnetic budget.
 
 $$
 \boxed{\;\frac{\alpha_s}{\pi}=\frac{0.1179}{\pi}=3.75\times10^{-2},
@@ -16,7 +16,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 1, the classical limit |
-| coordinate | $h/2\pi\to0$ |
+| coordinate | $\varepsilon_{\mathrm{cls}}\to0$ |
 | term deleted | the $\frac{h}{2\pi}$-order residue $-b_0g_s^3/16\pi^2$ of $\tfrac14G^aG^a$, plus the quark matching and mass anomalous dimension |
 | number printed | $\alpha_s/\pi=3.75\times10^{-2}$ |
 | refused | an error bar, the hadron spectrum, and the word "free" |
@@ -76,13 +76,13 @@ the article's number.
 - It does not claim the corner is bad at one scale; at a single scale the tree value is the whole answer and the error is the next order's.
 
 ### 13. Where the corner sits among the six
-The cut is the same $h/2\pi\to0$ as in every corner of the family; what differs is the size of what it leaves. With
+The cut is the same $\varepsilon_{\mathrm{cls}}\to0$ as in every corner of the family; what differs is the size of what it leaves. With
 $\alpha_s/\pi$ sixteen times the electromagnetic weight, this corner is the family's worst classical limit, and the
 sixteen is the whole of the difference.
 
 ## Five-Sentence Summary
 
-1. Corner 1 sends $h/2\pi$ to zero, deletes the $\frac{h}{2\pi}$-order correction to every coefficient, and keeps the eight parameters.
+1. Corner 1 sends $\varepsilon_{\mathrm{cls}}$ to zero, deletes the $\frac{h}{2\pi}$-order correction to every coefficient, and keeps the eight parameters.
 2. The weight it spends is $\alpha_s/\pi=3.75\times10^{-2}$, sixteen times QED's $2.32\times10^{-3}$.
 3. The residue it deletes is $b_0=11-\tfrac23N_f$, of which the gluon and ghost loops contribute $11$ and the quark bubble $-2/3$ per flavour.
 4. It refuses an error bar because the series is asymptotic, and refuses the hadron spectrum because there the ratio is order one.

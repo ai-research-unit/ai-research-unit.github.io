@@ -20,8 +20,8 @@ $$
 \text{the excess is the Thomas composite, and it needs}\ \mathbf a\neq0.\;}
 $$
 
-**The four parts.** (1) The corner set is $\{\frac{h}{2\pi},\ v/c,\ \varepsilon_{\mathrm{cls}},\ 1/N\}$, four coordinates and four
-corners. (2) The terms they delete are, in order, the vacuum energy, $p^{4}/8m^{3}$, the packet's diffraction and
+**The four parts.** (1) The corner set is four corners on four coordinates — the action, the speed, the length and the
+multiplicity — and the first and the third read one parameter, $\varepsilon_{\mathrm{cls}}=\frac{h/(2\pi)}{S}=\frac{\lambda_m}{2\pi L}$. (2) The terms they delete are, in order, the vacuum energy, $p^{4}/8m^{3}$, the packet's diffraction and
 the quantum potential. (3) The numbers they print are $0$, $v^{2}/4$, $6.1\times10^{-12}$ and $0.333$. (4) What the
 layer refuses is a composite: with no acceleration the two limits of any pair commute, so the pair is an
 intersection.
@@ -38,16 +38,18 @@ The four coordinates are the four ways the layer can be scaled, and each has a c
 
 | corner | coordinate | deleted or corrected term | number printed |
 |---|---|---|---|
-| classical limit | $\frac{h}{2\pi}$ | the vacuum energy, a constant | $0$ |
+| classical limit | $\varepsilon_{\mathrm{cls}}$ | the vacuum energy, a constant | $0$ |
 | non-relativistic | $v/c$ | $p^{4}/8m^{3}$ | $v^{2}/4$ |
 | short wavelength | $\varepsilon_{\mathrm{cls}}$ | the packet's diffraction | $6.1\times10^{-12}$ |
 | mean field | $1/N$ | the quantum potential $\mathcal Q$ | $0.333$ |
 
-**What a coordinate is.** A parameter that can be varied while the content is held fixed: $\frac{h}{2\pi}$ in the density,
-$v$ in the solution, $\lambda_m/L$ in the apparatus, $N$ in the colour label. Each is a knob the layer does not
+**What a coordinate is.** A parameter that can be varied while the content is held fixed: the action in the density,
+$v$ in the solution, $\lambda_m/L$ in the apparatus, $N$ in the colour label. The parameter that moves when the first
+or the third is varied is one number, $\varepsilon_{\mathrm{cls}}$. Each is a knob the layer does not
 have, which is why each is a corner and not a parameter.
 
-**Why four.** The layering has four independent scales: action, speed, length and multiplicity. The fifth candidate,
+**Why four.** The layering has four independent coordinates: action, speed, length and multiplicity. The first and the
+third move one parameter and stay two corners because they delete different terms. The fifth candidate,
 a coupling, is zero and so has no corner of its own — that is [the strong-coupling
 article](../articles_physics/a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero.html)'s
 subject.
@@ -60,8 +62,8 @@ and the next two sections say why.
 The count is an informational statement: each corner's distance is a number, and the numbers do not multiply into a
 fifth.
 
-**The distances.** $\frac{h}{2\pi}\to0$ gives $0$; $v/c\to0$ gives $v^{2}/4$; $\varepsilon_{\mathrm{cls}}\to0$ gives
-$6.1\times10^{-12}$; $1/N\to0$ gives $0.333$. Four numbers, four corners.
+**The distances.** $\varepsilon_{\mathrm{cls}}\to0$ read on the action gives $0$; $v/c\to0$ gives $v^{2}/4$;
+$\varepsilon_{\mathrm{cls}}\to0$ read on the length gives $6.1\times10^{-12}$; $1/N\to0$ gives $0.333$. Four numbers, four corners.
 
 **The composites that would exist.** The Thomas composite is the pair $(v/c,\ \text{acceleration})$. In the display
 the acceleration is supplied by a force, and the pair does not commute. Here the second coordinate is absent, so the
@@ -127,13 +129,13 @@ is the sharpest statement the density can make about them.
 
 The four corners are the cases, and each is a coordinate with a deletion.
 
-**The action.** $\frac{h}{2\pi}\to0$ deletes a constant. It is the only corner whose deletion does not appear in any
+**The action.** $\varepsilon_{\mathrm{cls}}\to0$ at fixed $S$ deletes a constant. It is the only corner whose deletion does not appear in any
 observable, which is why its number is $0$ and not a small quantity.
 
 **The speed.** $v/c\to0$ deletes the tower's tail. Its number is the coordinate squared over four, with no
 coefficient from the layer.
 
-**The length.** $\varepsilon_{\mathrm{cls}}\to0$ deletes the packet's diffraction. Its number is $6.1\times10^{-12}$ for the
+**The length.** $\varepsilon_{\mathrm{cls}}\to0$ at fixed $\lambda_m$ deletes the packet's diffraction. Its number is $6.1\times10^{-12}$ for the
 electron at one centimetre, and it is undefined for the nine massless vectors.
 
 **The multiplicity.** $1/N\to0$ deletes the quantum potential and nothing else. Its number is $0.333$, a ratio of
@@ -186,7 +188,7 @@ exactly the one the previous article states from the algebra's side.
 ## Summary
 
 The free layer counts four corners on four coordinates: action, speed, length and multiplicity. Each has a
-coordinate, a deleted term and a number.
+coordinate, a deleted term and a number, and the first and the third share the parameter $\varepsilon_{\mathrm{cls}}$.
 
 The other categories count one more corner than coordinates, and the excess is the Thomas composite, which needs an
 acceleration. The free layer has no acceleration, so its pairs commute and its composite degenerates to an
@@ -199,9 +201,9 @@ category uses to justify its extra corner.
 
 | symbol | meaning |
 |---|---|
-| $\frac{h}{2\pi}$ | the action |
+| $\varepsilon_{\mathrm{cls}}$, read on the action | $\frac{h/(2\pi)}{S}$ |
 | $v/c$ | the speed |
-| $\varepsilon_{\mathrm{cls}}$ | $\lambda_m/(2\pi L)$, the length |
+| $\varepsilon_{\mathrm{cls}}$, read on the length | $\lambda_m/(2\pi L)$ |
 | $1/N$ | the multiplicity's reciprocal |
 | $\mathbf a$ | the acceleration, zero here |
 | $\binom{4}{2}=6$ | the coordinate pairs, each a vanishing commutator |

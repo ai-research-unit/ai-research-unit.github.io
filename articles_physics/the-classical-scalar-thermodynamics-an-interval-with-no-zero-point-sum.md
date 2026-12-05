@@ -40,7 +40,7 @@ What the limit removes is the gradient's quantum part. The classical stress stil
 One sentence, and it is arithmetic.
 
 $$
-E_{\mathrm{zp}}=\sum_{\text{modes}}\frac{h}{4\pi}\omega\ \xrightarrow{\ h\to0\ }\ 0 .
+E_{\mathrm{zp}}=\sum_{\text{modes}}\frac{h}{4\pi}\omega\ \xrightarrow{\ \varepsilon_{\mathrm{cls}}\to0\ }\ 0 .
 $$
 
 Every mode's zero-point energy is proportional to $h$, so the classical vacuum's energy is exactly zero and no subtraction is needed. The block's other bands either refuse the sum, as [the tree-level corner](the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html) does, or leave it open, as the free bands do; this one has nothing to refuse.
@@ -66,7 +66,7 @@ Two, and the first is why the band is used.
 ## Checks
 
 1. $w=(\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V)/(\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V)\in[-1,1]$, independent of $h$.
-2. $E_{\mathrm{zp}}\propto h\to0$, so the classical vacuum energy vanishes.
+2. $E_{\mathrm{zp}}\propto h/(2\pi)$, so it vanishes as $\varepsilon_{\mathrm{cls}}\to0$.
 3. The classical stress keeps $-\tfrac16(\partial\xi_{\mathrm{scl}})^{2}$ and loses $Q_{\mathrm{qnt}}$.
 4. $w=-1$ at rest with $\varepsilon_{\mathrm{den}}=V$, a potential's energy and not a constant's.
 
@@ -81,7 +81,7 @@ That combination — the block's most robust equation of state and its only unco
 | symbol | meaning |
 |---|---|
 | $w\in[-1,1]$ | the interval, $h$-independent |
-| $E_{\mathrm{zp}}=\sum\frac{h}{4\pi}\omega$ | the zero-point sum, vanishing as $h\to0$ |
+| $E_{\mathrm{zp}}=\sum\frac{h}{4\pi}\omega$ | the zero-point sum, vanishing as $\varepsilon_{\mathrm{cls}}\to0$ |
 
 ## Further Reading
 

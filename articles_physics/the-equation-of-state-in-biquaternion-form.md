@@ -186,7 +186,7 @@ A substance may have any $p_{\mathrm{th}}$ consistent with the three requirement
 
 ### The two limits
 
-The classical limit is $h\to0$ at fixed state, and it leaves the thermal part alone. In that limit $p_{\mathrm{qnt}}\to0$, the equation of state becomes the function $p_{\mathrm{th}}(\rho_{\mathrm{num}},\beta)$, and the fluid is classical. The limit is singular in one respect: $h\to0$ at fixed $\beta$ is $\beta \nu_m\to\infty$, since $\beta \nu_m=\frac{\beta mc}{h}$, so the classical limit is the limit in which the thermal circle is infinitely long compared with the field's length — the low-temperature limit of the same parameter.
+The classical limit is $\varepsilon_{\mathrm{cls}}\to0$ at fixed state, and it leaves the thermal part alone. In that limit $p_{\mathrm{qnt}}\to0$, the equation of state becomes the function $p_{\mathrm{th}}(\rho_{\mathrm{num}},\beta)$, and the fluid is classical. The limit is singular in one respect: $\varepsilon_{\mathrm{cls}}\to0$ at fixed $\beta$ is $\beta \nu_m\to\infty$, since $\beta \nu_m=\frac{\beta mc}{h}$, so the classical limit is the limit in which the thermal circle is infinitely long compared with the field's length — the low-temperature limit of the same parameter.
 
 The other limit is $T\to0$ at fixed $\frac{h}{2\pi}$, and it is the polar-form article's pure state. There the thermal part vanishes and the equation of state is
 

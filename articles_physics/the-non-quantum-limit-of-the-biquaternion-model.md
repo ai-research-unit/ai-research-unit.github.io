@@ -17,7 +17,7 @@ On the algebra, no. The algebra carries no $\frac{h}{2\pi}$. It carries $\nu_m$,
 
 The conventions are those of the companions: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, sectors $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, wave-number biquaternion $\tilde\Upsilon_{\Phi}=i\nu_t^{\prime}e_{t}+\vec\nu_{\Phi}$, where $\nu_t^{\prime}=\frac{E}{h\,c}$, $\vec\nu_{\Phi}=\frac{\vec p}{h}$ and $-\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}=\nu_m^{2}$, the three numbers of *The Three Wavenumbers of a Particle*. Throughout, $\nu_m=\frac{m\,c}{h}$, and $L$ is supplied by the problem.
 
-What is not new. The corpus has the formal character of the $h\to0$ limit in *Similitudes Between the Poisson Bracket and the Quantum Commutator*, the phase forms in two companions, the divide as a count in a third, and the centre as classical sector in a fourth. Added here: the separation of the limit from the approximation, why the limit must be formal, the criterion as one inverse length, the refusal of $1/\nu_m$, the partition it removes, the phase route, the derivation of the equations of motion, the ordering of the three terms, the mass-order rule for a first-order equation, and the sector in which the limit does not exist. The relativistic side of the same expansion is carried out in the companion *Relativistic Mechanics from the Dirac Wave: The Non-Quantum Limit in Biquaternionic Form*.
+What is not new. The corpus has the formal character of the classical limit in *Similitudes Between the Poisson Bracket and the Quantum Commutator*, the phase forms in two companions, the divide as a count in a third, and the centre as classical sector in a fourth. Added here: the separation of the limit from the approximation, why the limit must be formal, the criterion as one inverse length, the refusal of $1/\nu_m$, the partition it removes, the phase route, the derivation of the equations of motion, the ordering of the three terms, the mass-order rule for a first-order equation, and the sector in which the limit does not exist. The relativistic side of the same expansion is carried out in the companion *Relativistic Mechanics from the Dirac Wave: The Non-Quantum Limit in Biquaternionic Form*.
 
 ## The Constant the Algebra Does Not Carry
 
@@ -31,14 +31,14 @@ What is not new. The corpus has the formal character of the $h\to0$ limit in *Si
 
 The three rows do not agree, and that is the argument. The third is the classical result; the first is its opposite, since $\Box_\Phi-4\pi^{2}\nu_m^{2}$ stiffens until propagation is suppressed. One knob cannot deliver both.
 
-At fixed wavelength it does not even leave the other family. On shell $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2}$, so $\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\gamma\beta$ and $\frac{2\pi\nu_t^{\prime}}{2\pi\nu_m}=\gamma$. Send $h\to0$ at fixed $\nu_{\Phi}$: both tend to zero and to one, and the triangle collapses onto the mass side.
+At fixed wavelength it does not even leave the other family. On shell $\nu_t^{\prime\,2}=\nu_{\Phi}^{2}+\nu_m^{2}$, so $\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\gamma\beta$ and $\frac{2\pi\nu_t^{\prime}}{2\pi\nu_m}=\gamma$. Vary the constant down at fixed $\nu_{\Phi}$: both tend to zero and to one, and the triangle collapses onto the mass side.
 
 | $\frac{h}{2\pi}$ | $\nu_m\ (\mathrm{m^{-1}})$ | $\gamma$ | $\beta$ |
 |---|---|---|---|
 | $\frac{h}{2\pi}$ | $2.590\times10^{12}$ | $1.00005$ | $1.000\times10^{-2}$ |
 | $\frac{h}{2\pi 100}$ | $2.590\times10^{14}$ | $1.000000005$ | $1.000\times10^{-4}$ |
 
-The collapse is the rest frame, $\beta\to0$ at fixed $\nu_{\Phi}$. That is a member of the $\beta$ family, not a second limit. The naive $h\to0$ returns a kinematic limit inside the family the companion article already owns.
+The collapse is the rest frame, $\beta\to0$ at fixed $\nu_{\Phi}$. That is a member of the $\beta$ family, not a second limit. The naive variation of the constant returns a kinematic limit inside the family the companion article already owns.
 
 ## The Criterion, and What It Is Not
 

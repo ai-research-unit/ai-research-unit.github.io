@@ -211,10 +211,10 @@ De-gauging does not replace the six coordinates; it composes with them. Each cor
 | Case | The corner | Composed with $\kappa\to0$ | Is it Force-Free? |
 |---|---|---|---|
 | $1$ | none, the general display | the free list itself | yes, and it is the layer's own definition |
-| $2$ | $h\to0$ | free Maxwell, Proca, Dirac, Klein–Gordon | yes, the canonical case |
-| $3$ | $h\to0$, then $v/c\to0$ | a free Newtonian particle with a spin that does not precess | yes, at $v/c\to0$ |
+| $2$ | $\varepsilon_{\mathrm{cls}}\to0$ | free Maxwell, Proca, Dirac, Klein–Gordon | yes, the canonical case |
+| $3$ | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ | a free Newtonian particle with a spin that does not precess | yes, at $v/c\to0$ |
 | $4$ | $v/c\to0$ | free Pauli, then free Schrödinger | yes, at $v/c\to0$ |
-| $5$ | $h\to0$, $\partial S$ large | a straight-line phase with no potential | yes, kinematic face only |
+| $5$ | $\varepsilon_{\mathrm{cls}}\to0$, $\partial S$ large | a straight-line phase with no potential | yes, kinematic face only |
 | $6$ | $p/\Lambda\to0$ | the free $d\le4$ theory, with no contact term | yes, but the corner's own content dies |
 | $7$ | $1/N\to0$, gradients | the free-streaming relativistic spin fluid, $p=\varepsilon_{\mathrm{den}}/3$ | yes, the fluid face |
 | $8$ | $\alpha_s$ large | — | no, there is no expansion to compose with |

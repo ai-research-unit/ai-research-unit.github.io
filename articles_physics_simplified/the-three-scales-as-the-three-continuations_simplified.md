@@ -41,7 +41,7 @@ $$
 
 with $n_{\mathrm{num}}$ the number density, $S$ the action and $\theta_{\mathrm{act}}$ the action angle. The constant appears as $\frac{h}{2\pi}$ and not as $h$ because the exponent must be an angle and one turn is $2\pi$; the corpus writes the quotient and leaves the $2\pi$ on the page wherever a turn is meant. The chemical potential article is where the two writings meet: $\mu_{\mathrm{chm}}=-\partial_{t'}S=\frac{h}{2\pi}\omega_\mu$ ($\mu_{\mathrm{chm}}$ the chemical potential, $\omega_\mu$ its frequency).
 
-Its other entrance is the same rate: the canonical bracket's $i\frac{h}{2\pi}$ and the commutator's $i$ say that the algebra's non-commutativity, read as a physical commutator, has the units of action. So $\frac{h}{2\pi}$ is the rate between the algebra's angle and the reading's action, exactly as $c$ is the rate between the algebra's temporal coefficient and the reading's second. Its limit — $h\to0$ at fixed action — is the ray limit: the phase oscillates without limit, the polar word's interference terms average away, and the fluid's guidance relation becomes the classical one; the reverse-Madelung map is its exact statement.
+Its other entrance is the same rate: the canonical bracket's $i\frac{h}{2\pi}$ and the commutator's $i$ say that the algebra's non-commutativity, read as a physical commutator, has the units of action. So $\frac{h}{2\pi}$ is the rate between the algebra's angle and the reading's action, exactly as $c$ is the rate between the algebra's temporal coefficient and the reading's second. Its limit — $\varepsilon_{\mathrm{cls}}\to0$ at fixed action — is the ray limit: the phase oscillates without limit, the polar word's interference terms average away, and the fluid's guidance relation becomes the classical one; the reverse-Madelung map is its exact statement.
 
 The trap: writing $\frac{h}{2\pi}=1$ is a chart choice and hides that phase and action are different labels; a display that sets it to one and then claims a dimension has forgotten its chart, which is why the exponent is written $\frac{2\pi S}{h}$ and not $S$.
 
@@ -96,7 +96,7 @@ What a fourth would be, and why it is absent: Newton's $G$ is the exchange rate 
 1. The algebra carries no unit, so every dimension belongs to the reading and a constant is the exchange rate between two labels the algebra does not distinguish, setting it to one being a chart choice.
 2. The test of such a constant is that the algebra's statements survive its variation, which holds for all three but not for the mass, a coupling or $\nu_m$.
 3. $c$ converts the temporal and spatial coefficients of one bivector — entering as $i\vec E/c$, $ic\vec B$ and the split of $\tilde F\tilde F^{*}$ — and its $c\to\infty$ limit is the Galilean structure.
-4. $\frac{h}{2\pi}$ converts action to phase in $e^{2\pi iS/h}$, with $h\to0$ the ray limit, while $k_B$ converts the period $\beta=\frac{h}{2\pi k_BT}$ back to a temperature and so marks a unit rather than a regime.
+4. $\frac{h}{2\pi}$ converts action to phase in $e^{2\pi iS/h}$, with $\varepsilon_{\mathrm{cls}}\to0$ the ray limit, while $k_B$ converts the period $\beta=\frac{h}{2\pi k_BT}$ back to a temperature and so marks a unit rather than a regime.
 5. The single combination $L_\beta=c\beta=\frac{hc}{2\pi k_BT}$ carries all three and is the relativistic thermal wavelength, and the count is three because exactly three arrows cross a unit, with $G$ absent along with any gravitational arrow.
 
 ## One-Sentence Version

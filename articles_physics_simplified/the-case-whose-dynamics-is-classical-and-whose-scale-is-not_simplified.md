@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-case-whose-dynamics-is-classical-and-whose-scale-is-not.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** The classical limit $h/2\pi\to0$ is where a quantum theory loses its loops. In this case almost nothing
+**Claim.** The classical limit $\varepsilon_{\mathrm{cls}}\to0$ is where a quantum theory loses its loops. In this case almost nothing
 that matters is a loop object. The thirty plane waves, the two Wong terms, the source-only fluid and the instanton
 all solve **classical** equations, so they survive untouched. What the limit removes is the one loop effect the
 case has: the running of $g_{4}$, hence $b_{0}=12$, hence the Landau pole at $28.4$ GeV — the case's only
@@ -11,7 +11,7 @@ dimensionful number. It also removes the condensate, which needs loops to form. 
 dynamics and deletes the scale, and it is the **largest** corner in the set, not the emptiest.
 
 $$
-\boxed{\;\text{at }h/2\pi\to0\text{ the case keeps thirty plane waves, the two Wong terms, the source-only fluid and
+\boxed{\;\text{at }\varepsilon_{\mathrm{cls}}\to0\text{ the case keeps thirty plane waves, the two Wong terms, the source-only fluid and
 the instanton as a solution; it removes the running, the pole and the condensate.}\;}
 $$
 

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** $h/2\pi\to0$ deletes no term of the fixed density but removes the whole loop-induced $F^{4}$ tower, whose leading rung is the Euler–Heisenberg Lagrangian with coefficient $2\alpha^{2}/45m_e^{4}$. At one tesla the leading rung is $2.4\times10^{-25}$ of the Maxwell term.
+**Claim.** $\varepsilon_{\mathrm{cls}}\to0$ deletes no term of the fixed density but removes the whole loop-induced $F^{4}$ tower, whose leading rung is the Euler–Heisenberg Lagrangian with coefficient $2\alpha^{2}/45m_e^{4}$. At one tesla the leading rung is $2.4\times10^{-25}$ of the Maxwell term.
 
 $$
 \boxed{\;
@@ -28,7 +28,7 @@ with $S=\tfrac12(E^{2}-B^{2})$ and $P=\mathbf E\cdot\mathbf B$. The coefficients
 
 ### 2. Why the whole tower goes
 
-Every operator the determinant generates and no dimension-four counterterm absorbs carries at least four field strengths or two derivatives more than Maxwell, and one factor of $\alpha$ per loop. Sending $h/2\pi\to0$ sends every such factor to zero, so the corner deletes the tower as a whole and not one rung of it. There is no other loop-induced structure, because there is no other interaction.
+Every operator the determinant generates and no dimension-four counterterm absorbs carries at least four field strengths or two derivatives more than Maxwell, and one factor of $\alpha$ per loop. Sending $\varepsilon_{\mathrm{cls}}\to0$ sends every such factor to zero, so the corner deletes the tower as a whole and not one rung of it. There is no other loop-induced structure, because there is no other interaction.
 
 ### 3. The size at a laboratory field
 
@@ -50,7 +50,7 @@ The plan quotes the deleted piece as $\alpha^{2}(F/F_{\mathrm c})^{4}$. The squa
 
 | | corner 1 | corner 5 |
 |---|---|---|
-| coordinate | $h/2\pi\to0$ | $p/\Lambda\to0$ |
+| coordinate | $\varepsilon_{\mathrm{cls}}\to0$ | $p/\Lambda\to0$ |
 | suppression | $\alpha^{2}=5.3\times10^{-5}$ | $(p/m_e)^{4}\le2.8\times10^{-9}$ |
 | at $B\sim B_{\mathrm c}$, $p\sim m_e$ | $10^{-5}$ | $1$ |
 
@@ -86,7 +86,7 @@ Integrating the fermion out gives $\det(i\not D-m_e)$, whose logarithm expands i
 1. The density has no $F^{4}$ term; the one-loop fermion determinant produces it as a finite dimension-eight operator.
 2. Its coefficient is $2\alpha^{2}/45m_e^{4}$, with the invariants in the ratio $4:7$.
 3. Its ratio to the Maxwell term is $\frac{4\alpha^{2}}{45}(B/B_{\mathrm c})^{2}$, which is $2.4\times10^{-25}$ at one tesla.
-4. Every rung of the tower carries a factor $\alpha$, so $h/2\pi\to0$ deletes the tower as a whole, cleanly and without a counterterm.
+4. Every rung of the tower carries a factor $\alpha$, so $\varepsilon_{\mathrm{cls}}\to0$ deletes the tower as a whole, cleanly and without a counterterm.
 5. The same operator is deleted by corner 5 through $(p/m_e)^{4}$, a different small parameter and a larger suppression at atomic momenta.
 
 ## One-Sentence Version

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 1, the classical limit, coordinate $h/2\pi\to0$. The density has four pieces and the previous
+**The corner.** Corner 1, the classical limit, coordinate $\varepsilon_{\mathrm{cls}}\to0$. The density has four pieces and the previous
 articles treated three of them. This one takes the fourth, the term
 $\theta g_s^2/(32\pi^2)\,G^a_{\mu\nu}\tilde G^a_{\mu\nu}$, and asks what survives of it at the corner.
 

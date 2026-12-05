@@ -72,7 +72,7 @@ so the two beams are separated by $\frac{h\,\gamma\,B\,L^{2}}{4\pi \,m\,z\,v^{2}
 
 ### Two Remarks on the Classical Limit
 
-Two remarks on the classical limit clarify what is and is not quantum about the experiment. First, the force formula $F_z = \gamma (dB/dz) S_z$ is classical in form; only the spectrum of $S_z$ is quantum. Second, the separation of the two spots is proportional to $\frac{h}{2\pi}$, so the two beams coalesce in the formal limit $h \to 0$, when the quantum of action disappears. In the biquaternion framework this is the statement that the two idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u_z)$, whose difference produces the splitting, are constructed from the algebra's complex structure: the $\frac{h}{2\pi}$ enters only in the scale of the observable $\tilde{S}_{\Psi,3} =\frac{h}{4\pi} i \vec e_z$, and it is supplied to the framework from outside.
+Two remarks on the classical limit clarify what is and is not quantum about the experiment. First, the force formula $F_z = \gamma (dB/dz) S_z$ is classical in form; only the spectrum of $S_z$ is quantum. Second, the separation of the two spots is proportional to $\frac{h}{2\pi}$, so the two beams coalesce in the limit $\varepsilon_{\mathrm{cls}}\equiv\frac{h/(2\pi)}{S}\to0$, when the action in units of the quantum shrinks. In the biquaternion framework this is the statement that the two idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u_z)$, whose difference produces the splitting, are constructed from the algebra's complex structure: the $\frac{h}{2\pi}$ enters only in the scale of the observable $\tilde{S}_{\Psi,3} =\frac{h}{4\pi} i \vec e_z$, and it is supplied to the framework from outside.
 
 ## The Field Coupling in the Informational Sector
 

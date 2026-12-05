@@ -6,7 +6,7 @@
 ## Introduction
 
 **The corner.** This is the first article of corner 1, the classical limit, and the coordinate it moves is
-$h/2\pi$, sent to zero. No row of the density is deleted by the move and the parameter count stays at eight. What
+$\varepsilon_{\mathrm{cls}}$, sent to zero. No row of the density is deleted by the move and the parameter count stays at eight. What
 the move deletes is the correction the loop makes to every coefficient, and the size of that deletion is what the
 corner prints.
 
@@ -14,7 +14,7 @@ corner prints.
 $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$: the residue $-b_0g_s^3/(16\pi^2)$ that the counterterm absorbs, together with
 the running that residue generates. The quark kinetic term $\bar q\,i\gamma_\mu D_\mu q$ carries a matching
 correction of the same order and the mass term $-\bar q\,m q$ carries an anomalous dimension of the same order. At
-$h/2\pi\to0$ the density is the same four pieces with every coefficient at its tree value.
+$\varepsilon_{\mathrm{cls}}\to0$ the density is the same four pieces with every coefficient at its tree value.
 
 **The number it prints.** $\alpha_s/\pi=0.1179/\pi=3.75\times10^{-2}$, against QED's
 $\alpha/\pi=2.32\times10^{-3}$: a factor $16.2$. It is the largest loop weight in the corpus, and it is the number
@@ -46,7 +46,7 @@ single gluon exchange the weight is $\alpha_s/\pi$ in the $4\pi$ convention that
 convention is fixed once, in
 [The Symbols in the Running](../articles_physics/the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html).
 
-**Why this weight and not another.** The corner's coordinate is $h/2\pi$, and one power of $\frac{h}{2\pi}$ is one closed
+**Why this weight and not another.** The corner's coordinate is $\varepsilon_{\mathrm{cls}}$, and one power of $\frac{h}{2\pi}$ is one closed
 loop. The classical limit therefore deletes the loop and keeps the weight by which the loop was to be counted: the
 weight is what the corner spends, and it spends it once per loop. That is the precise sense in which
 $3.75\times10^{-2}$ is the classical limit's price rather than its error.
@@ -211,7 +211,7 @@ article belongs to spends a section on.
 
 ## Summary
 
-Corner 1 is the classical limit, the coordinate is $h/2\pi$, and the term it deletes is the $\frac{h}{2\pi}$-order correction
+Corner 1 is the classical limit, the coordinate is $\varepsilon_{\mathrm{cls}}$, and the term it deletes is the $\frac{h}{2\pi}$-order correction
 to the coefficient in front of $\tfrac14G^aG^a$ together with the running that correction generates. The number the
 corner prints is $\alpha_s/\pi=3.75\times10^{-2}$ against QED's $2.32\times10^{-3}$, a factor $16.2$, and that factor
 is the reason every mixed strong–electromagnetic budget is set by the strong sector.
@@ -228,7 +228,7 @@ of this plan that involves a loop carries this weight, which is why the note cal
 
 | Symbol | Meaning |
 |---|---|
-| $h/2\pi$ | the corner's coordinate, sent to zero |
+| $\varepsilon_{\mathrm{cls}}$ | the corner's coordinate, sent to zero |
 | $\alpha_s$ | the strong coupling, $0.1179$ at $M_Z$ |
 | $\alpha_s/\pi$ | the loop weight, $3.75\times10^{-2}$ |
 | $\alpha$ | the fine-structure constant, $1/137$ at zero momentum |

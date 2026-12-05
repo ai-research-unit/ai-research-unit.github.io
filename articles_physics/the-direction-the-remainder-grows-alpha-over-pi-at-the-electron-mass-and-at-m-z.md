@@ -7,12 +7,12 @@
 
 **The question.** This is the *Origin of the Model* slot of the classical corner of *Biquaternion Universe
 Quantum Electrodynamics*, and its question is not how large the corner's remainder is but which way it moves when
-the scale moves. The corner sends $h/2\pi\to0$ at a fixed scale, so the remainder it leaves is the ratio of a loop
+the scale moves. The corner sends $\varepsilon_{\mathrm{cls}}\to0$ at a fixed scale, so the remainder it leaves is the ratio of a loop
 correction to the tree term it corrects. That ratio is a function of the scale, and the sign of its derivative is a
 property of the $\beta$ function. The article fixes the ratio at the two ends of the corpus's scale range and reads
 the direction off the sign of $b$.
 
-**The claim.** The remainder of $h/2\pi\to0$ is $\alpha/\pi=2.32\times10^{-3}$ at the electron mass and
+**The claim.** The remainder of $\varepsilon_{\mathrm{cls}}\to0$ is $\alpha/\pi=2.32\times10^{-3}$ at the electron mass and
 $2.49\times10^{-3}$ at $M_Z$, so it grows by seven per cent across five decades of scale, and it grows because
 $b=\tfrac{2}{3\pi}\sum_fQ_f^2$ is positive. The primordial phase's corner runs the other way, with a remainder that
 shrinks toward the ultraviolet, so "the classical limit" names an approximation that improves upward on one side of
@@ -44,7 +44,7 @@ $m_e=0.511$ MeV and $M_Z=91.19$ GeV, and the five decades between them are $\ln(
 
 ## Origin of the Model
 
-The corner is reached by sending $h/2\pi\to0$ inside the fixed density
+The corner is reached by sending $\varepsilon_{\mathrm{cls}}\to0$ inside the fixed density
 
 $$
 \mathcal L_{\mathrm{em}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}
@@ -86,7 +86,7 @@ $\alpha/3\pi$, a third of the magnetic coefficient, and its logarithm is the pie
 both structures at once, because both need the loop.
 
 **The one structure the corner keeps.** The tree-level current–current interaction, the Coulomb potential and the
-tree amplitudes are all present at $h/2\pi=0$; they are the density's own content and the corner's exact part. The
+tree amplitudes are all present at $\varepsilon_{\mathrm{cls}}=0$; they are the density's own content and the corner's exact part. The
 remainder is the price of the two structures above and of nothing else.
 
 ## The One-Loop Coefficient
@@ -170,7 +170,7 @@ direction visible.
 
 **What is not claimed.** The parent's coefficient is not computed here; it belongs to the primordial note, and this
 article uses only its sign. The sign is the input, and the input is stated as an input. The two corners agree on
-the coordinate $h/2\pi$ and disagree on the sign of the remainder's derivative, and that disagreement is the
+the coordinate $\varepsilon_{\mathrm{cls}}$ and disagree on the sign of the remainder's derivative, and that disagreement is the
 content of the comparison.
 
 **The scale where the two meet.** At $M_{\mathrm{VR}}$ the two remainders are equal by construction, since the two
@@ -181,7 +181,7 @@ belong to three different moves.
 ## The Regulator and the Subtraction
 
 **Nothing to subtract.** The corner's remainder is not a counterterm's residue. A counterterm is what survives a
-divergent integral once the divergence has been absorbed, and at $h/2\pi\to0$ there is no divergent integral to
+divergent integral once the divergence has been absorbed, and at $\varepsilon_{\mathrm{cls}}\to0$ there is no divergent integral to
 absorb: the loop is deleted, and what remains of it is a coefficient multiplying an operator the corner still
 carries. The number $\alpha/\pi$ is therefore imported rather than subtracted, and the import costs no accuracy,
 because the coefficient it imports is exact at one loop.

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 1, $h/2\pi\to0$, and its density slot. The corner's parameter list has an angle in it, and this
+**The corner.** Corner 1, $\varepsilon_{\mathrm{cls}}\to0$, and its density slot. The corner's parameter list has an angle in it, and this
 article's claim is that the angle is a parameter and not a coordinate.
 
 **The term it exploits.** $\theta g_s^2/(32\pi^2)G\tilde G$, whose coefficient is the density's second parameter. The
