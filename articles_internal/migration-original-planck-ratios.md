@@ -4,9 +4,13 @@
 
 Internal working note, 2026-12-05. **Step one only.**
 
-**The scope.** This note is the procedure for one operation on one article: replace every dimensional quantity by the ratio to the original Planck scale of its own dimension  -  $m$ by $m/m_P$, $r$ by $r/l_P$, $\nu$ by $\nu\,l_P$, and so for every dimension. It stops there. It does not collapse a ratio to a bare symbol, does not declare an article to be *in Planck units*, and does not drop an SI column.
+**The scope.** This note is the procedure for one operation on one article: replace every dimensional quantity by the adimensional ratio to the original Planck unit of its own dimension  -  $m$ by $m/m_P$, $r$ by $r/l_P$, $\nu$ by $\nu\,l_P$, and so for every dimension. It stops there. It does not collapse a ratio to a bare symbol, does not declare an article to be *in Planck units*, and does not drop an SI column.
 
 **The ratio must stay visible because this step does not spend the declaration.** The corpus's units conventions admit a named unit declaration (the fold and exclusive declaration of *Physics Units and the Original Planck Units*, §*The Original Planck Units*), and this step does not use it: the collapse to a bare symbol is the step that spends the declaration, and the declaration is not taken until then. The reasoning is stated once in *Physics Units and the Original Planck Units*, §*The Original Planck Units*, under *The rule*, and is not repeated here.
+
+**The destination this step serves.** The corpus is built on adimensional ratios. Every physical quantity in it is written as a number times the Planck unit of its own dimension, and no quantity is ever stated in a dimension: there are no metres, no kilograms, no seconds and no kelvins as the subject of a sentence or the entry of an equation. The only dimensional objects left are the Planck scales themselves, and they appear only inside the ratios, where they name the unit the number is in. A dimensional object that survives in an article is a defect, and it is not a defect the token scans catch: a bare $r$, a $\Box_\Phi$ still in $\mathrm{m^{-2}}$, a table column headed "length in metres", and the phrase "one Planck length" used in place of a number are four failures that pass both scans.
+
+**This step introduces the ratios; it does not yet spend them.** The collapse to a bare symbol and the declaration that the article is *in Planck units* are step two. Neither changes the destination: an article is not migrated until every quantity in it is a ratio, and a ratio that is written is already adimensional whether or not it is later collapsed.
 
 **The plan.** The procedure is applied to a few articles, its doubtful cases are recorded, and only then is the propagation decided. The protocol is at the end.
 
@@ -170,6 +174,8 @@ grep -nE '\$\s+(kg|GeV|MeV|TeV|keV|eV|cm|km|mm|Hz|MHz|GHz|mol|J|K|s)\b' ARTICLE.
 
 **Six units are invisible to both scans, in both forms.** $m$, $W$, $N$, $Pa$, $C$ and $V$ are omitted from every list because each collides with a symbol: $m$ is the mass and the metre, $C$ is a counting constant, and $W$, $N$, $Pa$ and $V$ are short words that also name objects. So $10^{-3}$ m and $\mathrm{m}$ both pass, and so does $\mathrm{Pa}$. Those six are read by hand in step 6, and the hand pass is checked against the article's own list of dimensions rather than left to attention.
 
+**The scans find units, and the criterion is wider than the scans.** A dimensionful object need not carry a token, and the four cases named under *The destination this step serves* carry none. The hand pass in step 6 therefore reads the article's symbol table, one row at a time, and every row that names a dimensional quantity must come out as a ratio. A zero token count with a symbol table still in dimensions is a failed migration that the scans call clean.
+
 **Both scans over-report, and that is intended.** $\mathrm{T}$ and $\mathrm{m}$ also name a matrix and a symbol; those hits are read by hand and dismissed. Every other hit is a unit that survived, and a surviving unit is the failure the test looks for.
 
 ## The Test Protocol
@@ -202,6 +208,8 @@ grep -nE '\$\s+(kg|GeV|MeV|TeV|keV|eV|cm|km|mm|Hz|MHz|GHz|mol|J|K|s)\b' ARTICLE.
 **The norm does not change in this step.** The temporal slot is a length because $ct$ is a length and the corpus already writes it that way, not because $c$ is set to one; this step sets nothing to one. The four coefficients of the material position were four lengths before and after.
 
 ## Summary
+
+**The destination is adimensional ratios, and the corpus is built on them.** Every quantity becomes a ratio to the original Planck unit of its dimension, no quantity is stated in a dimension, and a dimensional object is a defect whether or not it carries a unit token: the scans find units, the symbol table finds dimensions.
 
 **This note establishes a procedure, not a set of conventions.** The conventions are in *Physics Units and the Original Planck Units*, §*The Original Planck Units*, and are not repeated here.
 
