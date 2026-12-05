@@ -76,17 +76,17 @@ $$
 
 ### A Display With No Numbers
 
-**Exercises:** the field's classification, and a substitution whose two scales cancel. The Klein-Gordon equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=0$, with $\Box_\Phi$ in $\mathrm{m^{-2}}$, $\nu_m=mc/h$ in $\mathrm{m^{-1}}$, and $\xi$ the real scalar of the field family.
+**Exercises:** the absorption of the scales on an operator and on a wave number, with no numbers to multiply. The Klein-Gordon equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=0$, with $\Box_\Phi$ in $\mathrm{m^{-2}}$, $\nu_m=mc/h$ in $\mathrm{m^{-1}}$, and $\xi$ the real scalar of the field family.
 
-**The coefficients take ratios and the field takes none.** $\Box_\Phi$ is divided by $1/l_P^{2}$ and $\nu_m$ by $1/l_P$; $\xi$ enters linearly and homogeneously, so a scale on it multiplies both terms and cancels, and it carries no ratio. Since $\nu_m l_P=m/m_P$ exactly,
+**Each coefficient absorbs the scale of its own dimension.** A curvature has dimension $\mathrm{L}^{-2}$, so its scale is $1/l_P^{2}$ and $\Box_\Phi$ absorbs $l_P^{2}$; $\nu_m$ has dimension $\mathrm{L}^{-1}$, so it absorbs $l_P$:
 
 $$
-\Bigl(l_P^{2}\Box_\Phi-4\pi^{2}\Bigl(\frac{m}{m_P}\Bigr)^{2}\Bigr)\xi=0 .
+\Bigl(l_P^{2}\Box_\Phi-4\pi^{2}(\nu_m l_P)^{2}\Bigr)\xi=0 .
 $$
 
-**The mass term is now a number times the box scale.** $4\pi^{2}(m/m_P)^{2}$ is dimensionless, $l_P^{2}$ carries the whole $\mathrm{L}^{-2}$ of the equation, and the two terms stay homogeneous. No value changed and step four does not apply.
+**The field absorbs nothing.** $\xi$ enters linearly and homogeneously, so a scale on it multiplies both terms and cancels; it is not fixed by the equation and takes no ratio. This is the classification of step one, and it is the only judgement in the display.
 
-**The case earns its place because the no-op is not one.** $\nu_m$ is gone and $m/m_P$ has taken its place; a substitution that leaves the shape of an equation alone can still have removed every dimensionful coefficient from it.
+**The parenthesis is not a dimensionful factor left behind.** $l_P^{2}\Box_\Phi$ is $\Box_\Phi$ divided by the scale $1/l_P^{2}$; the multiplication is the division, and the product is the dimensionless box operator. The same reading holds for $\nu_m l_P$, which equals $m/m_P$ exactly.
 
 ### A Table Where Every Row Must Reproduce the Division
 
@@ -176,7 +176,7 @@ grep -nE '\$\s+(kg|GeV|MeV|TeV|keV|eV|cm|km|mm|Hz|MHz|GHz|mol|J|K|s)\b' ARTICLE.
 
 **Classification comes first.** Deciding what each symbol is, in step 1, is the hard part; steps 2 to 6 are mechanical once it is done.
 
-**Each worked example tests a different failure mode.** A scale ratio that cancels constants, a $2\pi$ residue that must stay written, an equation whose two terms share one scale so the scale cancels, and a table that must reproduce its own division.
+**Each worked example tests a different failure mode.** A scale ratio that cancels constants, a $2\pi$ residue that must stay written, an equation whose coefficients each absorb their scale, and a table that must reproduce its own division.
 
 **The audit is two scans, a hand pass and the interlock.** A surviving unit token is a failure; six bare units are invisible to the scans and are read by hand; a zero scan without the interlock is not yet a proof.
 
