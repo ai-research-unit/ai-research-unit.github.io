@@ -14,13 +14,44 @@ Internal working note, 2026-12-05. **Step one only.**
 
 **The plan.** The procedure is applied to a few articles, its doubtful cases are recorded, and only then is the propagation decided. The protocol is at the end.
 
+## What a Dimensionless Ratio Is
+
+**One definition, and everything below is an application of it.** A dimensionless ratio is *one* dimensional quantity divided by *the Planck unit of that quantity's own dimension*, and nothing else:
+
+$$
+\tilde Q=\frac{Q}{Q_P},\qquad [Q_P]=[Q],\qquad [\tilde Q]=1 .
+$$
+
+**It has no unit.** Write the SI units of numerator and denominator and they cancel, leaving a pure number. A quantity whose units do not cancel is not a ratio, whatever the symbols look like.
+
+**The test is three questions, asked of every expression.** (1) Does the numerator carry exactly one dimension? (2) Does the denominator carry *that same* dimension? (3) Do they cancel? Any "no" means the expression is not a ratio, and the fix is in the numerator or the denominator, never in the answer.
+
+| Form | Verdict |
+|---|---|
+| $m/m_P$, $E/E_P$, $l/l_P$, $t/t_P$, $T/T_P$, $\nu\,l_P$ | a ratio, if the symbols carry the dimension of the denominator |
+| $m/E_P$, $E/m_P$ | **not a ratio**: $\mathrm{L}^{2}\mathrm{T}^{-2}$ survives |
+| $m_n/m_P-m_p/m_P$ | a ratio, term by term |
+| $(m_n-m_p)/m_P$ | **not a ratio of two symbols**: one quotient standing for two |
+| $\dfrac{\alpha}{2\pi}\dfrac{m_P}{m_e}$ | a ratio, with a pure number outside |
+| $\dfrac{\alpha\,m_P}{2\pi\,m_e}$ | **not a ratio**: the pure number is folded into both numerator and denominator |
+| $\lambda_{m_e}/l_P$ | a ratio |
+| $\dfrac{1}{l_P}\dfrac{\lambda_{m_e}}{2\pi}$ | **not a ratio**: a scale in front, and $2\pi$ buried inside |
+| $\Box_\Phi^{\,P}=l_P^{2}\Box_\Phi$ | a ratio, absorbed into the operator's definition |
+| $l_P^{2}\Box_\Phi$ inside an equation | **not a ratio**: a scale in front of an operator |
+| $r_{\imath}^{\,P}=r_{\imath}/l_P$ | a ratio |
+| $l_P\,r_{\imath}$ | **not a ratio**: multiplied instead of divided |
+
+**The errors are invisible because the numbers coincide.** $E_P=m_Pc^{2}$, so $E/m_P$ and $E/E_P$ give the same digits and the wrong one passes a numeric check. Then the same author, one display later, writes a quotient whose two units do not interlock and the check fails. The dimension is the test, not the arithmetic.
+
+**The invariant, stated once.** No dimensional object survives the migration. The only dimensional objects left in a migrated article are the Planck units themselves, and they appear only as the denominator of a ratio or inside an operator's definition, never as a factor in an expression and never as the subject of a sentence.
+
 ## The Operation
 
 **The substitution is uniform and it changes no equation.** Every symbol that carries a dimension is divided by the scale of that dimension, and every constant *with a dimension* is replaced by its residue from *Physics Units and the Original Planck Units*, §*The Original Planck Units*, under *The residues*. Dimensionless constants are already pure numbers and are left as they are; the special cases below name them.
 
 **Two operations and no others follow the substitution.** The exact scale identities of §*The Original Planck Units*, such as $l_P/m_P=G/c^{2}$, to cancel a constant against a scale; and the rearrangement needed to put the equation in ratio form. No term is dropped, and no form is simplified beyond what those two require. The Schwarzschild example below performs both, and it is the example that fixes what "no algebra" is allowed to mean here.
 
-**The ratio is a name.** $\dfrac{m}{m_P}$ is read *the mass in Planck masses* and is written in full. It is never collapsed to a bare $m$ in this step, and never evaluated to a decimal inside an equation.
+**The ratio is a name.** $\dfrac{m}{m_P}$ is read *the mass in Planck masses* and is written in full. It is never collapsed to a bare $m$ in this step, and never evaluated to a decimal inside an equation. §*What a Dimensionless Ratio Is* is the definition; what follows are its applications.
 
 **The denominator is the Planck unit of the numerator's own dimension, and never another.** A mass is over $m_P$, an energy over $E_P$, a length over $l_P$, a time over $t_P$, a temperature over $T_P$. An energy over $m_P$ is not a ratio at all: it carries $\mathrm{L}^{2}\mathrm{T}^{-2}$ and is a velocity squared. The interlock $E_P=m_Pc^{2}$ makes the two numbers equal, and that is exactly why the error passes unnoticed, but a number that comes out right from a quotient of the wrong dimension is still the wrong quotient and it will be wrong the first time the interlock is not used.
 
