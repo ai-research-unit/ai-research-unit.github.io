@@ -76,17 +76,22 @@ $$
 
 ### A Display With No Numbers
 
-**Exercises:** the absorption of the scales on an operator and on a wave number, with no numbers to multiply. The Klein-Gordon equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=0$, with $\Box_\Phi$ in $\mathrm{m^{-2}}$, $\nu_m=mc/h$ in $\mathrm{m^{-1}}$, and $\xi$ the real scalar of the field family.
+**Exercises:** the absorption of the scale into a differential operator. The Klein-Gordon equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=0$, with $\Box_\Phi$ in $\mathrm{m^{-2}}$, $\nu_m=mc/h$ in $\mathrm{m^{-1}}$, and $\xi$ the real scalar of the field family.
 
-**Each coefficient absorbs the scale of its own dimension, and the substituted symbol does not survive.** A curvature has dimension $\mathrm{L}^{-2}$, so its scale is $1/l_P^{2}$ and $\Box_\Phi$ absorbs $l_P^{2}$. The wave number has dimension $\mathrm{L}^{-1}$ and absorbs $l_P$, which removes it: $\nu_m l_P=m/m_P$ exactly. The display carries the ratios and no $\nu_m$:
+**A derivative of order $n$ absorbs $l_P^{n}$, and the operator that results is dimensionless.** The coordinates take ratios, $\tilde r=l_P^{-1}r$, so each of the three derivatives in $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$ brings $l_P^{-1}$ and the operator as a whole brings $l_P^{-2}$. Absorbing it into $\Box_\Phi$ rather than leaving it in front gives the box in the dimensionless coordinates:
 
 $$
-\left(l_P^{2}\Box_\Phi-4\pi^{2}\left(\frac{m}{m_P}\right)^{2}\right)\xi=0,
+\tilde\Box_\Phi=l_P^{2}\Box_\Phi=\tilde\Delta_\Phi-\frac{\partial^{2}}{\partial\tilde r_t^{2}},
+\qquad \tilde r_t=\frac{r'_t}{l_P},\quad \tilde r_\imath=\frac{r_\imath}{l_P}.
+$$
+
+**The wave number absorbs one power of $l_P$ and leaves the equation**, since $\nu_m l_P=m/m_P$ exactly. The result carries a tilde on every symbol and no scale:
+
+$$
+\left(\tilde\Box_\Phi-4\pi^{2}\left(\frac{m}{m_P}\right)^{2}\right)\xi=0 .
 $$
 
 **The field absorbs nothing.** $\xi$ enters linearly and homogeneously, so a scale on it multiplies both terms and cancels; it is not fixed by the equation and takes no ratio. This is the classification of step one, and it is the only judgement in the display.
-
-**The parenthesis is not a dimensionful factor left behind.** $l_P^{2}\Box_\Phi$ is $\Box_\Phi$ divided by the scale $1/l_P^{2}$; the multiplication is the division, and the product is the dimensionless box operator.
 
 ### A Table Where Every Row Must Reproduce the Division
 
