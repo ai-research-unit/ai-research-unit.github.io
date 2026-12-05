@@ -47,7 +47,7 @@ $$
 
 ## The Operation
 
-**The substitution is uniform and it changes no equation.** Every symbol that carries a dimension is divided by the scale of that dimension, and every constant *with a dimension* is replaced by its residue from *Physics Units and the Original Planck Units*, §*The Original Planck Units*, under *The residues*. Dimensionless constants are already pure numbers and are left as they are; the special cases below name them.
+**The substitution is uniform, it changes no equation, and its goal is to propagate the dimensionless quantity through the equations rather than to name it at their edges.** The objects and their dimensionless forms are listed once in §*The Objects, and Their Dimensionless Forms*, and that list is the master; what follows is how it is applied. Every symbol that carries a dimension is divided by the scale of that dimension, and every constant *with a dimension* is replaced by its residue from *Physics Units and the Original Planck Units*, §*The Original Planck Units*, under *The residues*. Dimensionless constants are already pure numbers and are left as they are; the special cases below name them.
 
 **Two operations and no others follow the substitution.** The exact scale identities of §*The Original Planck Units*, such as $l_P/m_P=G/c^{2}$, to cancel a constant against a scale; and the rearrangement needed to put the equation in ratio form. No term is dropped, and no form is simplified beyond what those two require. The Schwarzschild example below performs both, and it is the example that fixes what "no algebra" is allowed to mean here.
 
@@ -113,6 +113,115 @@ The mass $A_{tP}=1/(\varkappa_P t_P)=1.6603\times10^{55}$ and $A_{\imath P}=5.53
 **The operator carries its scale in its definition, and its display carries none.** An article that introduces $\Box_\Phi^{\,P}$ writes the two lines that define it, $r_{\imath}^{\,P}=r_{\imath}/l_P$ and $\Box_\Phi^{\,P}=l_P^{2}\Box_\Phi$, once, and thereafter prints the dimensionless operator bare.
 
 **Everything the operation needs is stated once, elsewhere.** The constants, the scales, the rule, the residues, the conversion factors and the rest-frame interlock are in *Physics Units and the Original Planck Units*, §*The Original Planck Units*; the dimension table is in its §*The Physics Dimensions*, and the glyph catalogue is in *Common Elements Conventions*. This note does not repeat them; it applies them and reports what the application finds.
+
+## The Objects, and Their Dimensionless Forms
+
+**The goal of the migration is to propagate the dimensionless quantity through the equations, not to decorate their edges.** A ratio declared once above a display and never used again is an annotation, not a migration. The article is migrated when every dimensional object in it has become its own ratio and the algebra that follows is an algebra of pure numbers — from the first line of a derivation to the last value printed in a table. **What is propagated is the quantity, not the label:** the symbol does not keep a dimension with a ratio parked beside it; the symbol *becomes* the ratio.
+
+**Propagation is lawful because it is a substitution, and a substitution satisfies four rules.** For two objects of the same dimension,
+
+$$
+(AB)^{P}=A^{P}B^{P},\qquad \left(\frac{A}{B}\right)^{P}=\frac{A^{P}}{B^{P}},\qquad (A\pm B)^{P}=A^{P}\pm B^{P},\qquad \left(A^{n}\right)^{P}=\left(A^{P}\right)^{n},
+$$
+
+and a function of one dimensionful argument, $f(x)\mapsto f(x^{P})$, with the scale folded into the ratio. **The sum rule holds only because the two terms share a dimension**, which is the same reason the term-by-term rule is not a stylistic preference: a difference whose terms have different dimensions is not one object and cannot take one ratio. The derivative and the integral propagate by absorbing the scale of their own coordinate, which is why they leave the equation dimensionless and why no factor may be left in front of them.
+
+**The test of propagation is one line long: set every scale to 1 and read the equation back.** If what comes back is the equation the article started from, the ratio has propagated. If a scale is still printed, or a display mixes a ratio with a bare dimensionful symbol, the read-back fails and the article is unfinished. This is the arithmetic check run in the other direction — the arithmetic says the number is right, the read-back says the *equation* is dimensionless — and an article needs both.
+
+**The value column below is a scaffold.** It exists so an agent can check a conversion, and it never survives into an article: a migrated article prints $1.669\,758\times10^{-23}$, never $9.109\,383\times10^{-31}\ \mathrm{kg}$.
+
+### Length, time, mass, motion
+
+| Object | Dimension | Scale $Q_P$ | Value | Migrated |
+|---|---|---|---|---|
+| position, $r_{\imath}$ | $\mathrm{L}$ | $l_P$ | $4.051\,350\,5\times10^{-35}$ | $r_{\imath}^{\,P}=r_{\imath}/l_P$ |
+| coordinate time, $r'_t$ | $\mathrm{T}$ | $t_P$ | $1.351\,385\,1\times10^{-43}$ | $r_t^{\,P}=r'_t/t_P$ |
+| velocity, $v$ | $\mathrm{L}\,\mathrm{T}^{-1}$ | $c_P=l_P/t_P=c$ | $2.997\,924\,58\times10^{8}$ | $v^{P}=v/c$ |
+| acceleration, $a$ | $\mathrm{L}\,\mathrm{T}^{-2}$ | $c/t_P$ | $2.218\,409\times10^{51}$ | $a^{P}=a\,t_P/c$ |
+| mass, $m$ | $\mathrm{M}$ | $m_P$ | $5.455\,511\,9\times10^{-8}$ | $m^{P}=m/m_P$ |
+| momentum, $p$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $p_P=m_Pc=h/l_P$ | $1.635\,521\,3\times10^{1}$ | $p^{P}=p/p_P$ |
+| wave number, $k$ | $\mathrm{L}^{-1}$ | $k_P=1/l_P$ | $2.468\,312\,7\times10^{34}$ | $k^{P}=k\,l_P$ |
+| frequency, $\nu$ | $\mathrm{T}^{-1}$ | $1/t_P$ | $7.399\,815\,3\times10^{42}$ | $\nu^{P}=\nu\,t_P$ |
+| action, $S$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h_P=E_Pt_P=h$ | $6.626\,070\,15\times10^{-34}$ | $S^{P}=S/h$ |
+| angular momentum, $J$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h$ | $6.626\,070\,15\times10^{-34}$ | $J^{P}=J/h$ |
+| force, $F$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}$ | $E_P/l_P$ | $1.210\,256\times10^{44}$ | $F^{P}=F\,l_P/E_P$ |
+| power, $\mathfrak P$ | $\mathrm{E}\,\mathrm{T}^{-1}$ | $E_P/t_P$ | $3.628\,255\times10^{52}$ | $\mathfrak P^{P}=\mathfrak P\,t_P/E_P$ |
+| energy, $E$ | $\mathrm{E}$ | $E_P$ | $4.903\,170\times10^{9}$ | $E^{P}=E/E_P$ |
+
+**The velocity is the one row whose ratio is already written in the physics.** $c_P=c$, so $v^{P}=v/c$ is the $\beta$ the relativity articles carry, and it is not touched by the migration: it was a ratio before the migration began. That single row is the model for every other — the migration does not create ratios, it makes explicit the ones the physics already had.
+
+**A wave number and a momentum are not interchangeable rows.** $p^{P}=p/p_P$ carries no $2\pi$, $k^{P}=k\,l_P$ carries none either, but the two are related by $k\,l_P=2\pi\,(p/p_P)$ and it is the $2\pi$ that must be visible. When an article writes a mass where a wave number belongs — $\Box_\Phi-m^{2}$, with $m$ the wave number $2\pi m c/h$ — the ratio is $m\,l_P=2\pi(m/m_P)$ and the term is $4\pi^{2}(m/m_P)^{2}$. **That is the single most frequent error in this corpus**, and it is a row mixture, not an arithmetic slip.
+
+### Energy, temperature, entropy
+
+| Object | Dimension | Scale $Q_P$ | Value | Migrated |
+|---|---|---|---|---|
+| temperature, $T$ | $\Theta$ | $T_P=E_P/k_B$ | $3.551\,351\,2\times10^{32}$ | $T^{P}=T/T_P$ |
+| entropy, $S_{\Theta}$ | $\mathrm{E}\,\Theta^{-1}$ | $k_B$ | $1.380\,649\times10^{-23}$ | $S_{\Theta}^{P}=S_{\Theta}/k_B$ |
+| heat capacity, $C_{\Theta}$ | $\mathrm{E}\,\Theta^{-1}$ | $k_B$ | $1.380\,649\times10^{-23}$ | $C_{\Theta}^{P}=C_{\Theta}/k_B$ |
+| energy density, $u$ | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ | $7.373\,564\times10^{112}$ | $u^{P}=u\,l_P^{3}/E_P$ |
+| pressure, $p$ | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ | $7.373\,564\times10^{112}$ | $p^{P}=p\,l_P^{3}/E_P$ |
+| mass density, $\varrho$ | $\mathrm{M}\,\mathrm{L}^{-3}$ | $m_P/l_P^{3}$ | $8.204\,196\times10^{95}$ | $\varrho^{P}=\varrho\,l_P^{3}/m_P$ |
+| number density, $n$ | $\mathrm{L}^{-3}$ | $n_P=1/l_P^{3}$ | $1.503\,836\,2\times10^{103}$ | $n^{P}=n\,l_P^{3}$ |
+| cross section, $\sigma$ | $\mathrm{L}^{2}$ | $l_P^{2}$ | $1.641\,344\,1\times10^{-69}$ | $\sigma^{P}=\sigma/l_P^{2}$ |
+| decay width, $\Gamma$ | $\mathrm{E}$ | $E_P$ | $4.903\,170\times10^{9}$ | $\Gamma^{P}=\Gamma/E_P$ |
+| curvature, $R$ | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ | $6.092\,568\times10^{68}$ | $R^{P}=R\,l_P^{2}$ |
+
+**A pressure and an energy density are the same row, and a mass density is not.** Three of these rows carry the same dimension $\mathrm{E}\,\mathrm{L}^{-3}$ and therefore the same scale; one carries $\mathrm{M}\,\mathrm{L}^{-3}$ and a different one. An article that puts a mass density over $E_P$ has made the energy-over-mass error in a place the eye does not expect it, because a density of matter and a density of energy are numerically related only through $c^{2}$.
+
+**A number density with the shape $1/l_P^{3}$ is what makes the plasma and fluid articles close.** The factor $n_P$ is the only one in this note that is not built from a single letter of the alphabet plus a subscript, and it is the one an author forgets, because a density rarely looks like a length.
+
+### Fields, potentials and sources
+
+| Object | Dimension | Scale $Q_P$ | Migrated |
+|---|---|---|---|
+| scalar field, $\Xi$ | $\mathrm{L}^{-1}$ | $1/l_P$ | $\Xi^{P}=l_P\Xi$ |
+| spinor field, $\psi$ | $\mathrm{L}^{-3/2}$ | $l_P^{-3/2}$ | $\psi^{P}=l_P^{3/2}\psi$ |
+| gauge potential, temporal, $A_t$ | $1/(q\,\mathrm{T})$ | $A_{tP}=1/(\varkappa_Pt_P)=1.660\,284\times10^{55}$ | $A_t^{P}=A_t/A_{tP}$ |
+| gauge potential, spatial, $A_{\imath}$ | $1/(q\,\mathrm{L})$ | $A_{\imath P}=A_{tP}/c=5.538\,113\times10^{46}$ | $A_{\imath}^{P}=A_{\imath}/A_{\imath P}$ |
+| electric field, $E_{\imath}$ | $1/(q\,\mathrm{L}\,\mathrm{T})$ | $E_{\imath P}=1/(\varkappa_Pl_Pt_P)=4.098\,101\times10^{89}$ | $E_{\imath}^{P}=E_{\imath}/E_{\imath P}$ |
+| magnetic field, $B_{\imath}$ | $1/(q\,\mathrm{L}^{2})$ | $B_{\imath P}=1/(\varkappa_Pl_P^{2})=1.366\,979\times10^{81}$ | $B_{\imath}^{P}=B_{\imath}/B_{\imath P}$ |
+| charge, $q$ | $q$ | $\varkappa_P=\sqrt{hc}=4.456\,956\,2\times10^{-13}$ | $q^{P}=q/\varkappa_P$ |
+| charge density, $\varrho_q$ | $q\,\mathrm{L}^{-3}$ | $\varkappa_P/l_P^{3}$ | $\varrho_q^{P}=\varrho_q\,l_P^{3}/\varkappa_P$ |
+| current density, $J_{\imath}$ | $q\,\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $\varkappa_P/(l_P^{2}t_P)$ | $J_{\imath}^{P}=J_{\imath}\,l_P^{2}t_P/\varkappa_P$ |
+
+**The temporal and the spatial components take different scales, and the ratio between those scales is $c$.** $A_{\imath P}=A_{tP}/c$ and $E_{\imath P}/B_{\imath P}=c$: in each case the two components differ by exactly the factor that separates $t$ from $r$. This is not an artefact of the notation. It is the same asymmetry that makes $\partial_t$ and $\partial_{\imath}$ absorb different powers, and an author who uses one potential scale for all four components finds the temporal one right and the spatial one wrong by $c$.
+
+**A field dimension must be declared before the field can be migrated.** The scalar's $\mathrm{L}^{-1}$ is read from the kinetic term, the spinor's $\mathrm{L}^{-3/2}$ from its own; neither is inferable from a display in which the field enters linearly and homogeneously. **When an article states no dimension and no kinetic term settles it, the migration stops there.** That is a physics declaration and it belongs to the author.
+
+**The spinor is the row that blocks most often, and it is worth naming why.** A bilinear $\bar\psi\psi$ has $\mathrm{L}^{-3}$ and takes one ratio, $n_P\bar\psi\psi$; the two factors separately carry $\mathrm{L}^{-3/2}$ each. An article that writes the pair as one object and the object as a field has already merged two rows, and the migration cannot tell which ratio was meant. Half-integer powers in a table are the signature.
+
+### The constants that define the units
+
+| Constant | Dimension | Its own Planck unit | Ratio |
+|---|---|---|---|
+| $c$ | $\mathrm{L}\,\mathrm{T}^{-1}$ | $c_P=l_P/t_P$ | $1$ |
+| $h$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h_P=E_Pt_P$ | $1$ |
+| $G$ | $\mathrm{M}^{-1}\mathrm{L}^{3}\mathrm{T}^{-2}$ | $G_P=l_P^{3}/(m_Pt_P^{2})$ | $1$ |
+| $k_B$ | $\mathrm{E}\,\Theta^{-1}$ | $k_{BP}=E_P/T_P$ | $1$ |
+
+**These four ratios are exactly 1, to every digit computed, and that is the whole content of "setting the constants to 1".** Nothing is imposed on the theory: the scales were built from these constants, so each constant is its own Planck unit by construction. $c_P/c$, $h_P/h$, $G_P/G$ and $k_{BP}/k_B$ each return $1.000\,000\,000\,000$.
+
+**What is not 1 is the reduced constant, and that residue is physical.** The corpus writes $h$ and never the reduced constant as one glyph. In these units $h=1$ while $h/(2\pi)=1/(2\pi)=0.159\,155\ldots$, so the $2\pi$ does not cancel and must appear wherever a reduced quantity is used:
+
+$$
+k\,l_P=2\pi\,\frac{p}{p_P},\qquad \omega^{P}=2\pi\,\nu^{P},\qquad m\,l_P=2\pi\,\frac{m}{m_P}\ \text{for a mass read as a wave number}.
+$$
+
+**The ratio that closes without a $2\pi$ is the pair that share the same convention.** $E^{P}=\nu^{P}$ exactly, because $E=h\nu$ and $h=E_Pt_P$; the $2\pi$ appears only when the same energy is written on an angular frequency, $\omega^{P}=2\pi\,\nu^{P}$, and it appears on every wave number for the same reason. **A single glyph for the reduced constant would hide whether a given $2\pi$ belongs to the ratio or to the bookkeeping of angles**, and the interlock would stop being checkable. Written as $h$ with the $2\pi$ explicit, the pure number stays outside the ratio and stays visible.
+
+### What propagation forbids in practice
+
+**Six failures, each one visible without recomputing the physics.**
+
+- **A ratio declared and not used.** The definition above the display is right and the display still carries $m$. The article has been annotated, not migrated.
+- **A scale printed in front of a symbol.** $l_P^{2}\Box_\Phi$, $l_P^{4}\int d^{4}r^{P}$, $\frac{1}{l_P}\lambda$. The scale is in the wrong place: it belongs inside the operator, the measure and the ratio.
+- **A quotient of two different dimensions.** $E/m_P$, $\delta m/m_P$ before the difference is split, $k/m_P$.
+- **A display that mixes the two languages.** One term a ratio, the next a dimensionful symbol. The read-back fails on that term alone.
+- **A table column headed by a unit.** A "length in metres" column is a table that has not been migrated, whatever its numbers.
+- **A symbol that keeps its old meaning.** $m$ as a mass and $m$ as a wave number in the same article. The ratio cannot be assigned until the two are told apart, and this is the third block.
+
+**The order is fixed: declare the dimension, name the ratio, substitute, cancel, read back.** Every worked example below is that sequence, and the failures above are the points at which the sequence was skipped.
 
 ## The Claim Being Tested
 
