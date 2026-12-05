@@ -316,7 +316,7 @@ grep -nE '\$\s+(kg|GeV|MeV|TeV|keV|eV|cm|km|mm|Hz|MHz|GHz|mol|J|K|s)\b' ARTICLE.
 
 ## The End State, and the Size of the Job
 
-**Nothing remains in metres, seconds, joules, kelvins or kilograms.** A migrated article prints no value in a unit of measurement. Every value is a pure number, and that number is the value of the adimensional Planck ratio: $6.9556\times10^{19}$ where the article said $2.818\times10^{-15}\ \mathrm{m}$, $1.1371\times10^{-34}$ where it said $3.484\times10^{-12}\ \mathrm{MeV}$, $1.6698\times10^{-23}$ where it said $9.109\times10^{-31}\ \mathrm{kg}$. The unit column does not become a label on a number; it disappears, because the number already carries no unit.
+**Nothing remains in metres, seconds, joules, kelvins or kilograms.** A migrated article prints no value in a unit of measurement. Every value is a pure number, and that number is the value of the adimensional Planck ratio: $6.9556\times10^{19}$ where the article said $2.818\times10^{-15}\ \mathrm{m}$, $1.1384\times10^{-34}$ where it said $3.484\times10^{-12}\ \mathrm{MeV}$, $1.6698\times10^{-23}$ where it said $9.109\times10^{-31}\ \mathrm{kg}$. The unit column does not become a label on a number; it disappears, because the number already carries no unit.
 
 **The census, taken 2026-12-05.**
 
