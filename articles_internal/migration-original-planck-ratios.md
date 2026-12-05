@@ -82,6 +82,9 @@ and a derivative of order $n$ absorbs $l_P^{\,n}$. Multiplying the operator by a
 | measure, four-volume | $d^{4}r$, dimension $\mathrm{L}^{4}$ | $d^{4}r^{P}$, with $\int d^{4}r=l_P^{4}\int d^{4}r^{P}$ |
 | measure, time | $dt$, dimension $\mathrm{T}$ | $dt^{P}$, with $\int dt=t_P\int dt^{P}$ |
 | field, canonical scalar | $\Xi$, dimension $\mathrm{L}^{-1}$ | $\Xi^{P}=l_P\,\Xi$ |
+| gauge potential, temporal | $A_t$, dimension $1/(q\,\mathrm{T})$ | $A_t^{P}=A_t/A_{tP}$, $A_{tP}=1/(\varkappa_P t_P)$ |
+| gauge potential, spatial | $A_{\imath}$, dimension $1/(q\,\mathrm{L})$ | $A_{\imath}^{P}=A_{\imath}/A_{\imath P}$, $A_{\imath P}=A_{tP}/c$ |
+| covariant derivative | $D_\mu=\partial_\mu+i\varkappa QA_\mu$, dimension of $\partial_\mu$ | $D_\mu^{P}=\partial_\mu^{P}+i\,\dfrac{\varkappa}{\varkappa_P}Q\,\dfrac{A_\mu}{A_{\mu P}}$ |
 | Lagrangian density | $\mathcal L$, dimension $\mathrm{E}\,\mathrm{L}^{-3}$ | $\mathcal L^{P}=\mathcal L/(E_P/l_P^{3})$ |
 | action | $S$, the dimension of $h$ | $S^{P}=S/h$ |
 
@@ -90,6 +93,18 @@ and a derivative of order $n$ absorbs $l_P^{\,n}$. Multiplying the operator by a
 **A measure absorbs the scale of the coordinate it integrates, and the display carries the ratio variable.** $\int d^{4}r$ is not divided by $l_P^{4}$; it becomes $\int d^{4}r^{P}$, and the four powers stay in the *definition* written once above the display, never in the display. A time integral becomes $\int dt^{P}$. The same defect appears here as on the operators: $l_P^{4}\int d^{4}r^{P}$ printed inside an equation puts a scale in front of an integral, and a reader cannot tell it from a factor left behind by a mistake.
 
 **A field absorbs the scale of its own dimension, and the dimension must be declared before it can.** The canonical scalar carries $[\Xi]=\mathrm{L}^{-1}$, so $\Xi^{P}=l_P\Xi$. The dimension is read from the article's kinetic term, $\int d^{4}r\,\partial\Xi\,\partial\Xi$ being dimensionless in the action's units, and it is *not* inferable from the display alone: a field entering linearly and homogeneously, as in $(\Box_\Phi+m^{2})\Xi=0$, cancels every scale put on it and the equation fixes nothing. **When an article states no field dimension and its kinetic term does not settle it, the migration stops at that article.** The declaration is a physics statement and belongs to the author, not to this step.
+
+**The covariant derivative is not a fourth rule: it is the test that the other two agree.** It has two terms, and both must carry the same absorbed power or the operator cannot be written at all. The derivative term takes the scale of its own coordinate, so the connection term must take the same one, and that fixes the Planck unit of the gauge potential with no freedom left:
+
+$$
+\varkappa_P A_{tP}=\frac{1}{t_P},\qquad \varkappa_P A_{\imath P}=\frac{1}{l_P},\qquad \frac{A_{tP}}{A_{\imath P}}=c .
+$$
+
+The mass $A_{tP}=1/(\varkappa_P t_P)=1.6603\times10^{55}$ and $A_{\imath P}=5.5381\times10^{46}$ in the corpus's Heaviside charge $\varkappa_P=\sqrt{hc}$; the ratio is $c$ exactly, because the two coordinates differ by $c$ and nothing else. An author who invents a different $A_P$ finds $D_\mu$ no longer equals $\partial_\mu^{P}$ plus a number, and the operator splits into two objects of different dimension. **That is the failure, and it is detected by the operator, not by inspection.**
+
+**The two halves multiply, and the product is the ratio of the product's dimension.** The derivative takes one power of $l_P$ and the field takes one, so $D_\mu\Xi$ takes two and its ratio is $l_P^{2}D_\mu\Xi=(l_PD_\mu)(l_P\Xi)$. A ratio applied to each factor of a product gives the ratio of the product; this is what makes the operator and the field rules consistent instead of merely compatible, and it is why a vertex cannot pick up a scale from one factor and not the other.
+
+**A gauge phase is a pure number and survives untouched.** The transformation multiplies a field by a phase, and a phase is dimensionless by construction, so the migrated field transforms by the same phase and the symmetry is preserved by the migration rather than checked after it. The charge $Q$ is a number for the same reason, and only $\varkappa$ and $A_\mu$ in the connection carry a dimension.
 
 **An object that is dimensionful as a whole takes one overall ratio, and the ratio goes on the left.** A Lagrangian density, an action, an amplitude and a matrix element are not sums of independently scaled terms; they are single objects with a single dimension. Divide the whole display once, by the scale of that object, and write the result as a ratio outside. The scale factor on the left of an equation is legitimate; a power of $l_P$ on one term of a sum is not.
 
