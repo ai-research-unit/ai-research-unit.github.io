@@ -13,7 +13,7 @@ is subtracted, and what finite remainder survives?
 
 $$
 \boxed{\;
-E_0=\frac12\sum_k\hbar\omega_k\ \text{diverges};\qquad
+E_0=\frac12\sum_k\frac{h}{2\pi}\omega_k\ \text{diverges};\qquad
 E_0^{\mathrm{reg}}\ \text{is finite};\qquad
 E_{\mathrm{Casimir}}(d)=E_0(d)-E_0(\infty)\ \text{is finite and measurable}.\;}
 $$
@@ -37,21 +37,21 @@ Each free mode is a harmonic oscillator with frequency $\omega_k$. The vacuum en
 energies:
 
 $$
-E_0=\frac12\sum_k\hbar\omega_k .
+E_0=\frac12\sum_k\frac{h}{2\pi}\omega_k .
 $$
 
 The sum over $k$ diverges. In a box of volume $V$ the density of modes is $V\mathrm d^3k/(2\pi)^3$, and the sum
 becomes
 
 $$
-E_0=\frac{V}{2}\int\frac{\mathrm d^3k}{(2\pi)^3}\hbar\omega_k .
+E_0=\frac{V}{2}\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{h}{2\pi}\omega_k .
 $$
 
 For large $k$, $\omega_k\approx c|k|$, and the integral is quartically divergent:
 
 $$
-E_0\sim V\hbar c\int^{\Lambda}\frac{\mathrm d^3k}{(2\pi)^3}|k|
-\sim V\hbar c\frac{\Lambda^4}{8\pi^2}.
+E_0\sim V\frac{hc}{2\pi}\int^{\Lambda}\frac{\mathrm d^3k}{(2\pi)^3}|k|
+\sim V\frac{hc}{2\pi}\frac{\Lambda^4}{8\pi^2}.
 $$
 
 The divergence is the free layer's one ultraviolet problem. It is not a loop divergence, because there is no loop;
@@ -64,21 +64,21 @@ A regulator makes the sum finite. Three are standard.
 **The cutoff.** Restrict the momentum to $|k|<\Lambda$. The integral becomes finite and depends on $\Lambda$:
 
 $$
-E_0(\Lambda)=V\hbar c\frac{\Lambda^4}{8\pi^2}.
+E_0(\Lambda)=V\frac{hc}{2\pi}\frac{\Lambda^4}{8\pi^2}.
 $$
 
 **Dimensional regularisation.** Continue the momentum integral to $d=4-\epsilon$ dimensions. The integral becomes a
 pole in $\epsilon$:
 
 $$
-E_0\propto V\hbar c\frac{1}{\epsilon}.
+E_0\propto V\frac{hc}{2\pi}\frac{1}{\epsilon}.
 $$
 
 **Pauli–Villars.** Subtract the contribution of a heavy ghost field of mass $M$. The difference is finite and depends
 on $M$:
 
 $$
-E_0(M)-E_0(\infty)\propto V\hbar c\,M^4 .
+E_0(M)-E_0(\infty)\propto V\frac{hc}{2\pi}\,M^4 .
 $$
 
 The three regulators agree on the divergent part and differ on the finite part. The difference is the scheme
@@ -121,21 +121,21 @@ $$
 The energy is
 
 $$
-E_0(d)=\frac{\hbar cA}{2}\int\frac{\mathrm d^2k_\parallel}{(2\pi)^2}
+E_0(d)=\frac{cA h}{4\pi}\int\frac{\mathrm d^2k_\parallel}{(2\pi)^2}
 \sum_{n=1}^{\infty}\sqrt{k_\parallel^2+\left(\frac{n\pi}{d}\right)^2}.
 $$
 
 The sum diverges, and the difference is finite. The standard result is
 
 $$
-E_{\mathrm{Casimir}}(d)=-\frac{\pi^2\hbar cA}{720d^3}.
+E_{\mathrm{Casimir}}(d)=-\frac{\pi^2 cA h}{2\pi 720d^3}.
 $$
 
 The negative sign is the attraction. The force is the derivative:
 
 $$
 F=-\frac{\partial E}{\partial d}
-=-\frac{\pi^2\hbar cA}{240d^4}.
+=-\frac{\pi^2 cA h}{2\pi 240d^4}.
 $$
 
 The force is measurable, and it has been measured. It is the free layer's one finite quantum effect, and it needs no

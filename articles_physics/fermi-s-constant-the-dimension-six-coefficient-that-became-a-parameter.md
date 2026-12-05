@@ -95,7 +95,7 @@ units.
 **The extraction.** The extraction is worth doing once, because it shows why the coefficient is measured so well.
 
 **The lifetime.** The muon's lifetime is $2.197\times10^{-6}$ s, so its width is $2.996\times10^{-19}$ GeV, which is
-$\hbar/\tau$.
+$\frac{h}{2\pi \tau}$.
 
 **The formula.** $\Gamma_\mu=G_F^{2}m_\mu^{5}/(192\pi^{3})$, with $m_\mu=0.10566$ GeV and $192\pi^{3}=5954$.
 
@@ -185,7 +185,7 @@ most precise weak number.
 the cut as an independent quantity. That is the article's content.
 
 **The scale hidden in a number everyone quotes.** $G_F$ is written in textbooks as a constant of nature, in the
-same list as $e$ and $\hbar$. It is not one: it is a coefficient whose dimension already says that a particle was
+same list as $e$ and $\frac{h}{2\pi}$. It is not one: it is a coefficient whose dimension already says that a particle was
 removed to produce it, and whose value names the scale of that removal, $v=246$ GeV. The article's contribution to the
 corpus is to move $G_F$ from the column of constants to the column of matched coefficients, which is where its
 precision and its units both belong.

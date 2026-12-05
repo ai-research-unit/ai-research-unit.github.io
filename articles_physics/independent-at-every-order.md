@@ -83,7 +83,7 @@ expansion small, so its "unchanged" cannot be strengthened — it is unchanged a
 **The functional.** The fermion integral is a determinant, and the determinant's argument is the case's operator:
 
 $$
-\Gamma_{\mathrm{f}}=-i\hbar\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
+\Gamma_{\mathrm{f}}=-i\frac{h}{2\pi}\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
 $$
 
 The only places the scalar enters are the mass insertion $y\Xi_{0}$ and, through the covariant derivative, the
@@ -270,7 +270,7 @@ structure's tracelessness as well as the row's deletion, and the article says so
 | $y$, $y'$ | the traceless Yukawa coupling, and the deleted trace one |
 | $\Xi_{0}$, $t$ | the traceless part, and $t=\tfrac14\operatorname{tr}\Xi$ |
 | $D$ | $\operatorname{diag}(-3,1,1,1)$, a direction in field space, not a vacuum expectation value |
-| $\Gamma_{\mathrm{f}}$ | $-i\hbar\operatorname{tr}\ln(iD\!\!\!/\,+y\Xi_{0})$, the fermion part of the effective action |
+| $\Gamma_{\mathrm{f}}$ | $-i\frac{h}{2\pi}\operatorname{tr}\ln(iD\!\!\!/\,+y\Xi_{0})$, the fermion part of the effective action |
 | $b_{0}$ | $34/3$, the gauge coupling's one-loop coefficient, unchanged in the case |
 | $\operatorname{tr}(Y^{\dagger}Y)$ | the Yukawa invariant that enters the two-loop coefficient |
 

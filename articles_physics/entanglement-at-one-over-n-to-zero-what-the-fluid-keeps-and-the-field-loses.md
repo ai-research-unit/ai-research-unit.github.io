@@ -39,7 +39,7 @@ The fluid description is a projection, and the projection is the corner.
 **The variables.** Five functions of space and time: $n$, $\mathbf u$, $\varepsilon_{\mathrm{den}}$. The field had infinitely many
 degrees of freedom; the fluid has five per point.
 
-**The projection.** The polar decomposition writes the field as $\sqrt n\,e^{i\theta/\hbar}$, and the fluid keeps the
+**The projection.** The polar decomposition writes the field as $\sqrt n\,e^{\frac{2\pi i\theta}{h}}$, and the fluid keeps the
 modulus and the phase gradient. The phase itself, beyond its gradient, is dropped.
 
 **The limit.** In the large-$N$ limit the field's fluctuations are suppressed by $1/N$, and the five variables become
@@ -51,7 +51,7 @@ variables. That is a statement about the description, not about the state.
 
 **Two suppressions, not one.** The large-$N$ limit suppresses the field's fluctuations by $1/\sqrt N$ in
 amplitude, and the derivative expansion suppresses gradients by the wavelength over the variation scale.
-They are independent. The quantum potential of a state of width $\sigma$ is $\hbar^{2}/(2m\sigma^{2})$ ,
+They are independent. The quantum potential of a state of width $\sigma$ is $\frac{h^{2}}{4\pi^{2}}/(2m\sigma^{2})$ ,
 which is of the order of the kinetic energy at the uncertainty limit and small against the rest energy by
 $(\lambda_C/\sigma)^{2}$ . So the fluid description is the leading term in two expansions at once, with two
 different parameters, and an article that called them one parameter would be trading a coincidence of
@@ -62,7 +62,7 @@ smallness for a derivation.
 The quantum potential is the clearest name for what the projection removes.
 
 **The quantum potential.** In the Madelung form of the Schrödinger equation the dynamics contains a term
-$-\hbar^{2}\nabla^{2}\sqrt n/(2m\sqrt n)$. It is the term that carries the wavefunction's non-local information.
+$-\frac{h^{2}}{4\pi^{2}}\nabla^{2}\sqrt n/(2m\sqrt n)$. It is the term that carries the wavefunction's non-local information.
 
 **What it encodes.** The quantum potential depends on the curvature of the amplitude, which is a statement about
 neighbouring points. It is the part of the dynamics that cannot be written as a function of $n$ and $\mathbf u$ at
@@ -141,9 +141,9 @@ entanglement would be wrong; the fluid represents it through $Q$, and the corner
 The deleted term is not small in general, and a Gaussian state shows its size.
 
 **The state.** Take a one-dimensional Gaussian, $n(r)\propto e^{-r^{2}/\sigma^{2}}$. The quantum potential is
-$Q=-\hbar^{2}\nabla^{2}\sqrt n/(2m\sqrt n)=\hbar^{2}(1-r^{2}/\sigma^{2})/(2m\sigma^{2})$.
+$Q=-\frac{h^{2}}{4\pi^{2}}\nabla^{2}\sqrt n/(2m\sqrt n)=\frac{h^{2}}{4\pi^{2}}(1-r^{2}/\sigma^{2})/(2m\sigma^{2})$.
 
-**The scale.** At the centre $Q=\hbar^{2}/(2m\sigma^{2})$. For an electron confined to $\sigma=1$ Å, that is
+**The scale.** At the centre $Q=\frac{h^{2}}{4\pi^{2}}/(2m\sigma^{2})$. For an electron confined to $\sigma=1$ Å, that is
 $6.1\times10^{-19}$ J, or $3.8$ eV.
 
 **The reading.** The deleted term is of the order of the binding energy of an atomic electron. It is not a small

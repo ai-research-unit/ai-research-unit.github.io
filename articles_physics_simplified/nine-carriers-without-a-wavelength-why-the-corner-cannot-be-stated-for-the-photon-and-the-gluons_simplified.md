@@ -6,7 +6,7 @@
 **Claim.** $\varepsilon=\lambda_m/(2\pi L)$ needs a theory-side length, and the nine massless vectors have none. The corner exists on sixteen of the twenty-five carriers — the three massive vectors, the twelve fermions and the scalar — so its domain is a proper subset of the roster. No other corner in the corpus has a restricted domain of this kind: the others take trivial values outside, this one does not exist.
 
 $$
-\boxed{\;\varepsilon=\frac{\hbar}{2\pi m c L};
+\boxed{\;\varepsilon=\frac{h}{4\pi^{2}\,m c L};
 \qquad 3+12+1=16\ \text{of}\ 25;\qquad
 \text{undefined on the nine massless vectors}.\;}
 $$
@@ -18,7 +18,7 @@ $$
 $$
 \phi=A(x)\,e^{iS(x)/\varepsilon},
 \qquad
-\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{\hbar}{2\pi mcL}.
+\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{h}{4\pi^{2}\,mcL}.
 $$
 
 The envelope varies on the apparatus's scale $L$, the phase on the carrier's Compton scale $\lambda_m$. The theory must supply one of the two, and it supplies $\lambda_m$ through the mass.

@@ -119,7 +119,7 @@ theory's at another; the layer has one action and one scale, and the comparison 
 
 The neighbouring objects are the other corners' coordinates, and each is a quantity the layer has.
 
-**The four coordinates.** $\hbar$, $v/c$, $\varepsilon_{\mathrm{cls}}$ and $1/N$ are all formed from the layer's content: the
+**The four coordinates.** $\frac{h}{2\pi}$, $v/c$, $\varepsilon_{\mathrm{cls}}$ and $1/N$ are all formed from the layer's content: the
 action, the mass and the speed, the mass and the length, the colour number. Each is a ratio the layer can write.
 
 **The fifth.** $p/\Lambda$ is not. That is the article's structural statement: the layer has four coordinates and

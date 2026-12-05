@@ -6,14 +6,14 @@
 ## Introduction
 
 **The question.** The short-wavelength corner is built on the adiabatic ratio $\varepsilon_{\mathrm{cls}}=\bar\lambda_{C}/\lambda$ —
-not the sign $\varepsilon_{\mathrm{wrd}}=\pm1$ of spin–velocity locking — with $\bar\lambda_{C}=\hbar/2\pi mc$. In the parent the
+not the sign $\varepsilon_{\mathrm{wrd}}=\pm1$ of spin–velocity locking — with $\bar\lambda_{C}=\frac{h}{4\pi^{2} mc}$. In the parent the
 sixteen scalars split into two masses, so the corner prints two numbers. What does it print when all sixteen share
 the mass $\mu_{\Xi}$?
 
 **The answer.**
 
 $$
-\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\hbar/2\pi\mu_{\Xi}c,\ \text{so }\varepsilon_{\mathrm{cls}}=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\frac{h}{4\pi^{2}\mu_{\Xi}c},\ \text{so }\varepsilon_{\mathrm{cls}}=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
 $$
 
 **The claim.** The deletion does not remove the corner's subject. Every one of the sixteen components keeps a
@@ -38,7 +38,7 @@ the extremal path. Its small parameter is the ratio of the field's own length to
 amplitude's variation,
 
 $$
-\varepsilon_{\mathrm{cls}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\lambda}.
+\varepsilon_{\mathrm{cls}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{h}{4\pi^{2}\,mc\lambda}.
 $$
 
 Small $\varepsilon_{\mathrm{cls}}$ means many Compton wavelengths fit inside one wavelength of variation, and that is what makes
@@ -70,9 +70,9 @@ fifteen traceless directions and $\mu_{\Xi}+4\mu_{s}$ on the trace, the four bei
 **The parent's two lengths.** A mass gives a Compton wavelength, so the parent's corner has two:
 
 $$
-\bar\lambda_{C}^{(15)}=\frac{\hbar}{2\pi\mu_{\Xi}c},
+\bar\lambda_{C}^{(15)}=\frac{h}{4\pi^{2}\mu_{\Xi}c},
 \qquad
-\bar\lambda_{C}^{(1)}=\frac{\hbar}{2\pi(\mu_{\Xi}+4\mu_{s})c}.
+\bar\lambda_{C}^{(1)}=\frac{h}{4\pi^{2}(\mu_{\Xi}+4\mu_{s})c}.
 $$
 
 The fifteen share the first, the trace has the second. The corner's output is therefore a function on the
@@ -84,8 +84,8 @@ the two printings is the parent's mass ratio.
 
 | block | multiplicity | mass | Compton wavelength | the corner's output |
 | --- | --- | --- | --- | --- |
-| traceless | $15$ | $\mu_{\Xi}$ | $\hbar/2\pi\mu_{\Xi}c$ | one number |
-| trace | $1$ | $\mu_{\Xi}+4\mu_{s}$ | $\hbar/2\pi(\mu_{\Xi}+4\mu_{s})c$ | a second number |
+| traceless | $15$ | $\mu_{\Xi}$ | $\frac{h}{4\pi^{2}\mu_{\Xi}c}$ | one number |
+| trace | $1$ | $\mu_{\Xi}+4\mu_{s}$ | $\frac{h}{4\pi^{2}(\mu_{\Xi}+4\mu_{s})c}$ | a second number |
 
 **What the parent's corner was for.** The two numbers are not decoration. Their ratio is
 $(\mu_{\Xi}+4\mu_{s})/\mu_{\Xi}$, which is the deformation parameter read through a length, and the corner is one
@@ -100,7 +100,7 @@ wavelength.
 **The case's output.** The corner's function on the sixteen is constant:
 
 $$
-\varepsilon_{a}=\frac{\hbar}{2\pi\mu_{\Xi}c\lambda}\quad\text{for every }a=1,\dots,16.
+\varepsilon_{a}=\frac{h}{4\pi^{2}\mu_{\Xi}c\lambda}\quad\text{for every }a=1,\dots,16.
 $$
 
 It prints one number sixteen times. The number is not zero and it is not undefined; it is the parent's
@@ -153,7 +153,7 @@ identity is not weakened by the degeneracy: it is the same identity, evaluated a
 So the corner still ties the adiabatic expansion to a velocity statement, and it still prints another corner's
 number.
 
-**The length.** The Compton wavelength $\hbar/2\pi\mu_{\Xi}c$ is a real length at $M_{\mathrm{VR}}$, and it is
+**The length.** The Compton wavelength $\frac{h}{4\pi^{2}\mu_{\Xi}c}$ is a real length at $M_{\mathrm{VR}}$, and it is
 the unique tree length the scalar sector has here. In the parent the trace had a second, shorter length; the case
 has one length for the whole sector.
 
@@ -180,7 +180,7 @@ representation split, because the mass does not carry it.
 | symbol | meaning |
 | --- | --- |
 | $\varepsilon_{\mathrm{cls}}$ | $\bar\lambda_{C}/\lambda$, the adiabatic ratio (not the sign of spin–velocity locking) |
-| $\bar\lambda_{C}$ | $\hbar/2\pi mc$, the reduced Compton wavelength |
+| $\bar\lambda_{C}$ | $\frac{h}{4\pi^{2} mc}$, the reduced Compton wavelength |
 | $\lambda$ | the wavelength of the amplitude's variation |
 | $\mu_{\Xi}$ | the surviving scalar mass, sixteen times |
 | $\mu_{s}$ | the deleted trace mass, zero here |

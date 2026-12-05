@@ -255,7 +255,7 @@ article says so, so the blindness holds throughout the corner's domain.
 The corner's error is $\varepsilon_{\mathrm{cls}}^{2}$ and not $\varepsilon_{\mathrm{cls}}$, and the reason is worth stating because the article
 leans on it.
 
-**The transport equation.** Write the scalar's field as $A\,e^{iS/\hbar}$ with $A$ and $\partial S$ slowly varying.
+**The transport equation.** Write the scalar's field as $A\,e^{\frac{2\pi iS}{h}}$ with $A$ and $\partial S$ slowly varying.
 The leading order gives the eikonal equation $(\partial S)^{2}=m^{2}c^{2}$; the next order gives a transport equation
 for $A$. That equation is a divergence, $\partial\cdot(A^{2}\partial S)=0$, which is conservation of a current and not
 a dynamical equation for the amplitude.

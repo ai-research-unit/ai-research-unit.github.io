@@ -15,7 +15,7 @@ $$
 
 | corner | coordinate | deleted term | number |
 |---|---|---|---|
-| classical | $\hbar$ | vacuum energy (a constant) | $0$ |
+| classical | $\frac{h}{2\pi}$ | vacuum energy (a constant) | $0$ |
 | non-relativistic | $v/c$ | $p^{4}/8m^{3}$ | $v^{2}/4$ |
 | short wavelength | $\varepsilon$ | packet diffraction | $6.1\times10^{-12}$ |
 | mean field | $1/N$ | quantum potential | $0.333$ |

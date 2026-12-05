@@ -10,7 +10,7 @@
 ### 1. The determinant
 
 $$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{i}{\hbar}\int\bar\xi\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi\Bigr)
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{2\pi i}{h}\int\bar\xi\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi\Bigr)
 =\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
 $$
 
@@ -56,8 +56,8 @@ The linearly-tilted term $4\lambda_{1}t\operatorname{tr}\Xi_{0}^{3}$ is the one 
 $\mathcal D\Xi=\mathcal Dt\,\mathcal D\Xi_{0}$ up to a constant, so
 
 $$
-Z=\int\mathcal D\Xi_{0}\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,e^{\frac{i}{\hbar}S_{\text{rest}}(\Xi_{0})}
-\int\mathcal Dt\;e^{-\frac{i}{\hbar}\int V(t,\Xi_{0})}.
+Z=\int\mathcal D\Xi_{0}\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,e^{\frac{2\pi i}{h}S_{\text{rest}}(\Xi_{0})}
+\int\mathcal Dt\;e^{-\frac{2\pi i}{h}\int V(t,\Xi_{0})}.
 $$
 
 The $t$-integral is a weight and a function of $\Xi_{0}$. It is free of fermions; it is not free of $\Xi_{0}$. That is why the menu calls the split one of carriers.

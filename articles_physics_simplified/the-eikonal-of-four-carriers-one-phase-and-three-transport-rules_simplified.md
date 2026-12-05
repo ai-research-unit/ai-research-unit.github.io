@@ -21,11 +21,11 @@ $$
 
 ### 1. One ansatz for four carriers
 
-Write each field as $a(x)e^{iS(x)/\hbar}$, with a slowly varying amplitude and a rapidly varying phase. The phase gradient is the momentum, $\partial_\mu S=p_\mu$, and the leading-order equation is the same for all four carriers.
+Write each field as $a(x)e^{\frac{2\pi iS(x)}{h}}$, with a slowly varying amplitude and a rapidly varying phase. The phase gradient is the momentum, $\partial_\mu S=p_\mu$, and the leading-order equation is the same for all four carriers.
 
 ### 2. The phase equation is universal
 
-To leading order in $\hbar$ every carrier gives $g^{\mu\nu}\partial_\mu S\partial_\nu S=m^2c^2$, with $m=0$
+To leading order in $\frac{h}{2\pi}$ every carrier gives $g^{\mu\nu}\partial_\mu S\partial_\nu S=m^2c^2$, with $m=0$
 for the photon and gluon. The mass and the spin enter only at the next order, so the phase does not know
 which carrier it belongs to. The universality is of the equation's form, not of its solution:
 $(\partial S-eA)^{2}=m^{2}c^{2}$ contains the charge and the mass, so a scalar and a photon share a phase
@@ -57,7 +57,7 @@ the spin, so the spinor's eikonal error is of order $\varepsilon/2$, not merely 
 
 ### 6. The scalar closes
 
-The scalar's amplitude is one complex number, and its transport is one real equation for the modulus: $\partial_\mu(a^2\partial^\mu S)=0$. There is no leftover component, so the equation closes on the ansatz and the eikonal is exact at leading order in $\hbar$.
+The scalar's amplitude is one complex number, and its transport is one real equation for the modulus: $\partial_\mu(a^2\partial^\mu S)=0$. There is no leftover component, so the equation closes on the ansatz and the eikonal is exact at leading order in $\frac{h}{2\pi}$.
 
 ### 7. The refusal
 
@@ -68,7 +68,7 @@ The corner refuses a universal transport and a universal polarisation count. The
 - It does not derive the eikonal approximation; it compares the four carriers' transports.
 - It does not claim the four transports are unrelated; they share the same phase.
 - It does not claim the scalar is the only carrier with an eikonal; it is the only one whose transport closes.
-- It does not claim exactness for the full quantum theory; exactness is at leading order in $\hbar$.
+- It does not claim exactness for the full quantum theory; exactness is at leading order in $\frac{h}{2\pi}$.
 
 ## Five-Sentence Summary
 

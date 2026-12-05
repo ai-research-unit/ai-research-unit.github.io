@@ -72,7 +72,7 @@ $$
 \Phi=\frac{2\pi L}{\lambda_m}=\frac{1}{\varepsilon_{\mathrm{cls}}},
 $$
 
-the number of reduced carrier wavelengths in the apparatus. It equals $p\cdot L/\hbar$ when $p=mc$, which is the
+the number of reduced carrier wavelengths in the apparatus. It equals $\frac{2\pi p\cdot L}{h}$ when $p=mc$, which is the
 case in which the carrier's wavelength is its own Compton length. For the electron at $1$ cm it is
 $1.6\times10^{11}$ rad. The number is large, and it is the number the eikonal approximation is an expansion in.
 
@@ -132,7 +132,7 @@ is the diffraction alone. The two remainders are different objects, and the arti
 separates them.
 
 **The observable.** The eikonal phase is observable as an interference phase between two paths. The phase difference
-$p\cdot\Delta x/\hbar$ is the fringe position's argument; the colour matrix would be observable as a rotation of the
+$\frac{2\pi p\cdot\Delta x}{h}$ is the fringe position's argument; the colour matrix would be observable as a rotation of the
 colour state, and there is none.
 
 **The bookkeeping.** One phase, one direction, one polarisation, one number. The layer's eikonal has four objects and
@@ -143,47 +143,47 @@ the strong sector's has four plus a matrix. That surplus is the interaction, and
 The phase is a number, and the reason it is a number is that the promotion has nothing to promote: the classical
 action of a free trajectory is quadratic, so the semiclassical approximation to the propagator is the propagator.
 
-**The phase oscillates faster as the corner approaches.** The propagator's phase is $S_{\mathrm{cl}}/\hbar$, so
+**The phase oscillates faster as the corner approaches.** The propagator's phase is $S_{\mathrm{cl}}\frac{2\pi}{h}$, so
 sending $h/2\pi\to0$ does not switch the phase off — it makes it oscillate infinitely fast, which is precisely why
 the stationary point dominates. The corner's mechanism is therefore an oscillation argument, and the free case is the
 one in which the argument is exact rather than asymptotic: there is one stationary point and no saddle competition.
 
-**The modulus carries the constant.** The prefactor of the formula below is not $\hbar$-free: its modulus carries
-$\hbar^{3/2}$, because the prefactor is where the density of states enters. That is the only place in the propagator
-where $\hbar$ appears to a positive power rather than as $1/\hbar$ in the exponent. A reader who asks where the
+**The modulus carries the constant.** The prefactor of the formula below is not $\frac{h}{2\pi}$-free: its modulus carries
+$\left(\frac{h}{2\pi}\right)^{3/2}$, because the prefactor is where the density of states enters. That is the only place in the propagator
+where $\frac{h}{2\pi}$ appears to a positive power rather than as $\frac{2\pi}{h}$ in the exponent. A reader who asks where the
 constant sits in a Green's function should be pointed at the prefactor and not at the exponential.
 
 **The path integral's phase.** A propagator is
 
 $$
-K(x,x')=\int\mathcal D\phi\ \exp\!\left(\frac{i}{\hbar}S[\phi]\right),
+K(x,x')=\int\mathcal D\phi\ \exp\!\left(\frac{2\pi i}{h}S[\phi]\right),
 $$
 
-and the stationary-phase evaluation gives $\exp(iS_{\mathrm{cl}}/\hbar)$ times a determinant. For a quadratic action
+and the stationary-phase evaluation gives $\exp(iS_{\mathrm{cl}}\frac{2\pi}{h})$ times a determinant. For a quadratic action
 the stationary phase is exact, and the determinant — the Van Vleck factor — is a function of the endpoints only. So
 the phase of the free propagator is the classical action, with no correction at any order:
 
 $$
-K_{\mathrm{free}}(x,x')=\left(\frac{m}{2\pi i\hbar T}\right)^{3/2}
-\exp\!\left(\frac{i}{\hbar}\left(\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right)\right).
+K_{\mathrm{free}}(x,x')=\left(\frac{m}{i\,hT}\right)^{3/2}
+\exp\!\left(\frac{2\pi i}{h}\left(\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right)\right).
 $$
 
-For a plane wave the bracket is $p\cdot(x-x')$ and the phase is $p\cdot x/\hbar$, which is the eikonal phase of the
+For a plane wave the bracket is $p\cdot(x-x')$ and the phase is $\frac{2\pi p\cdot x}{h}$, which is the eikonal phase of the
 previous section with $\varepsilon_{\mathrm{cls}}$ in the denominator.
 
 **What promotion would add.** In an interacting theory the same formula acquires a series: the determinant's
 logarithm is a one-loop term, the cubic terms of the action give two-loop terms, and the phase becomes
-$S_{\mathrm{cl}}/\hbar$ plus a series in $\hbar$. Every term of that series is a diagram. The layer has one term,
+$S_{\mathrm{cl}}\frac{2\pi}{h}$ plus a series in $\frac{h}{2\pi}$. Every term of that series is a diagram. The layer has one term,
 because the action is quadratic and every higher vertex is absent — the same reason [the empty diagram](../articles_physics/the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section.html)
 has no diagram in it.
 
 **The number.** The accumulated phase over $1$ cm for the electron is $1.6\times10^{11}$ rad, which is the action in
-units of $\hbar$: $pL/\hbar$ at $p=mc$. A large phase is exactly what makes a stationary-phase argument work, and
+units of $\frac{h}{2\pi}$: $\frac{2\pi pL}{h}$ at $p=mc$. A large phase is exactly what makes a stationary-phase argument work, and
 here the argument does not merely work, it terminates.
 
 **What the promotion refuses.** A quantum correction to a phase. The prefactor is the Van Vleck determinant,
-a function of the endpoints alone, and the term that would follow it at relative order $\hbar$ is built from the
-action's cubic and higher derivatives — every one of which is zero. So the series in $\hbar$ stops at the first term,
+a function of the endpoints alone, and the term that would follow it at relative order $\frac{h}{2\pi}$ is built from the
+action's cubic and higher derivatives — every one of which is zero. So the series in $\frac{h}{2\pi}$ stops at the first term,
 and the phase is classical in the exact sense: it is the classical action, and the classical action is all there
 is.
 
@@ -223,7 +223,7 @@ the ray deleted.
 | $\varepsilon_{\mathrm{cls}}$ | the short-wavelength coordinate |
 | $K(x,x')$ | the propagator as a path integral |
 | $S_{\mathrm{cl}}$ | the action on the classical path, quadratic here |
-| Van Vleck factor | the determinant multiplying $\exp(iS_{\mathrm{cl}}/\hbar)$ |
+| Van Vleck factor | the determinant multiplying $\exp(iS_{\mathrm{cl}}\frac{2\pi}{h})$ |
 
 ## Further Reading
 

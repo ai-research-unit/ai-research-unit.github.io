@@ -56,7 +56,7 @@ $v$ is a parameter of the display, and $G_F=1/(\sqrt2\,v^{2})$ survives as a fun
 The tower's leading dimension-six entry is the four-fermion operator, and its coefficient is the first thing
 the cut deletes. That is why $G_F$ is the cut's first casualty: a parameter of the old Fermi theory that the
 display does not carry as an input. The value names the scale it hides: $G_F=1/(\sqrt2\,v^{2})$ at $v=246$
-GeV, so the constant that sits beside $e$ and $\hbar$ is a mass in disguise.
+GeV, so the constant that sits beside $e$ and $\frac{h}{2\pi}$ is a mass in disguise.
 
 ## What Is Not Claimed
 

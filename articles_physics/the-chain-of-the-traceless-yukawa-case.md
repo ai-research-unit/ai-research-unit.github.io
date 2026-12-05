@@ -25,7 +25,7 @@ $$
 
 $$
 Z[J]=\int\mathcal D\Xi\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
-\exp\Bigl(\frac{i}{\hbar}\bigl(S_{y'=0}+\text{source pairings}\bigr)\Bigr).
+\exp\Bigl(\frac{2\pi i}{h}\bigl(S_{y'=0}+\text{source pairings}\bigr)\Bigr).
 $$
 
 The six measures, the source roster and the Faddeev–Popov insertion are the parent's. The action is the case's ten rows.
@@ -33,7 +33,7 @@ The six measures, the source roster and the Faddeev–Popov insertion are the pa
 **The fermion integral.** The eight Weyl fields enter quadratically, so the integral is a determinant:
 
 $$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{i}{\hbar}\int\bar\xi\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi\Bigr)
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{2\pi i}{h}\int\bar\xi\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)\xi\Bigr)
 =\det\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
 $$
 
@@ -106,8 +106,8 @@ so the trace coordinate enters through $t^{2}$, through $t^{4}$, and — the ter
 
 $$
 Z=\int\mathcal D\Xi_{0}\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
-e^{\frac{i}{\hbar}S_{\text{rest}}(\Xi_{0},\dots)}
-\int\mathcal Dt\;e^{-\frac{i}{\hbar}\int V(t,\Xi_{0})},
+e^{\frac{2\pi i}{h}S_{\text{rest}}(\Xi_{0},\dots)}
+\int\mathcal Dt\;e^{-\frac{2\pi i}{h}\int V(t,\Xi_{0})},
 $$
 
 where $S_{\text{rest}}$ contains every row but the potential's $t$-dependence. The inner integral is a weight, and it is a function of $\Xi_{0}$ through the potential's coefficients.
@@ -118,7 +118,7 @@ where $S_{\text{rest}}$ contains every row but the potential's $t$-dependence. T
 
 ## The Connected Functional
 
-**The definition.** $W=-i\hbar\ln Z$, and the classical limit is the action at its stationary point. Nothing in the definition changes.
+**The definition.** $W=-i\frac{h}{2\pi}\ln Z$, and the classical limit is the action at its stationary point. Nothing in the definition changes.
 
 **What the case adds.** The fermion determinant's contribution to $W$ is $\operatorname{tr}\ln(iD\!\!\!/\,+y\Xi_{0})$, which is $t$-independent. So the trace direction's contribution to $W$ is the potential's alone, and the fermionic contribution is a function of $\Xi_{0}$.
 
@@ -129,8 +129,8 @@ where $S_{\text{rest}}$ contains every row but the potential's $t$-dependence. T
 **The Gaussian is done; what is left is the logarithm.** Writing the determinant's contribution to the connected functional,
 
 $$
-\Gamma_{\mathrm{f}}=-\,i\hbar\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)
-=-\frac{i\hbar}{2}\operatorname{tr}\ln\Bigl(\Box+\mathbb M^{2}+\tfrac{i}{2}\sigma_{\mu\nu}F_{\mu\nu}\Bigr),
+\Gamma_{\mathrm{f}}=-\,i\frac{h}{2\pi}\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr)
+=-\frac{i h}{4\pi}\operatorname{tr}\ln\Bigl(\Box+\mathbb M^{2}+\tfrac{i}{2}\sigma_{\mu\nu}F_{\mu\nu}\Bigr),
 $$
 
 the squaring is exact for a constant background and the last term is the spin's coupling to the curvature. The case's insertion enters only through $\mathbb M^{2}=y^{2}\Xi_{0}^{2}$, and $\Xi_{0}^{2}$ is trace-blind for the trivial reason that $\Xi_{0}$ is.

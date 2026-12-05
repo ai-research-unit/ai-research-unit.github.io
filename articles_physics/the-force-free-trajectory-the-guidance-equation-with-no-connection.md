@@ -43,7 +43,7 @@ velocity, and the separation is exact for the free equations.
 **The scalar.** Write
 
 $$
-h=\sqrt{\rho}\,e^{iS/\hbar}.
+h=\sqrt{\rho}\,e^{\frac{2\pi iS}{h}}.
 $$
 
 The Klein–Gordon equation becomes
@@ -57,7 +57,7 @@ $$
 with a quantum potential
 
 $$
-Q=-\frac{\hbar^2}{2m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
+Q=-\frac{h^{2}}{8\pi^{2}m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
 $$
 
 For a plane wave $\rho$ is constant, and the quantum potential vanishes. The velocity is the gradient of the phase
@@ -155,7 +155,7 @@ changing it.
 The scalar polar form has a quantum potential:
 
 $$
-Q=-\frac{\hbar^2}{2m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
+Q=-\frac{h^{2}}{8\pi^{2}m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
 $$
 
 The potential is not a force in the gauge sense; it is the term that the polar decomposition produces when the

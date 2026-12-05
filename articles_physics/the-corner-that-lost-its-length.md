@@ -12,11 +12,11 @@ scalars have no Compton wavelength?
 **The answer.**
 
 $$
-\boxed{\;\varepsilon_{\mathrm{cls}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\lambda}\ \text{and}\ \varepsilon_{\mathrm{cls}}=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
+\boxed{\;\varepsilon_{\mathrm{cls}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{h}{4\pi^{2}\,mc\lambda}\ \text{and}\ \varepsilon_{\mathrm{cls}}=\frac{1}{\gamma\beta}\ \text{both need }m\neq0;\ \text{at }\Xi=0\ \text{fifteen scalars have }m=0,\ \text{so the corner survives on the trace alone.}\;}
 $$
 
 **The claim.** The corner's small parameter is a ratio of lengths, and one of the two lengths is the Compton
-wavelength $\bar\lambda_{C}=\hbar/2\pi mc$, which diverges as $m\to0$. At $\Xi=0$ fifteen of the sixteen scalars have
+wavelength $\bar\lambda_{C}=\frac{h}{4\pi^{2} mc}$, which diverges as $m\to0$. At $\Xi=0$ fifteen of the sixteen scalars have
 $m=0$, so the corner has no numerator for them. The parent grounds the corner on the sixteen scalars having "an
 intrinsic length: their Compton wavelength, $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$", and that number exists only
 because the parent's scalars carry the mass $\mu_{\Xi}$ that this case deletes. There is a second loss: the identity
@@ -32,7 +32,7 @@ the other corner whose parameter runs through a mass that vanishes at the symmet
 
 ## What the Corner Is
 
-**The truncation.** The corner keeps the phase $e^{iS/\hbar}$ fast and the amplitude slow, and discards everything
+**The truncation.** The corner keeps the phase $e^{\frac{2\pi iS}{h}}$ fast and the amplitude slow, and discards everything
 off the extremal path. It applies to a field with an intrinsic length, and in this category only the scalars have
 one: the connections and the Weyl fields are massless at every background and were never given a Compton
 wavelength, so the corner was never applied to them.
@@ -41,7 +41,7 @@ wavelength, so the corner was never applied to them.
 Compton wavelength,
 
 $$
-\varepsilon_{\mathrm{cls}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\lambda}.
+\varepsilon_{\mathrm{cls}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{h}{4\pi^{2}\,mc\lambda}.
 $$
 
 Small $\varepsilon_{\mathrm{cls}}$ means many Compton wavelengths fit inside one wavelength of variation, which is what makes the
@@ -63,7 +63,7 @@ sense the identity needs, and the identity is undefined there.
 ## The Number That Vanishes
 
 **Where $5.0\times10^{-21}$ m comes from.** The parent writes the scalars' intrinsic length as a single number at
-$M_{\mathrm{VR}}$. The number is $\hbar/2\pi\mu_{\Xi}c$ evaluated at the parent's scalar mass, and it is a number
+$M_{\mathrm{VR}}$. The number is $\frac{h}{4\pi^{2}\mu_{\Xi}c}$ evaluated at the parent's scalar mass, and it is a number
 because $\mu_{\Xi}\neq0$ there. In this case the same expression has $\mu_{\Xi}=0$ in its denominator: the length is
 infinite, and "infinite Compton wavelength" is the statement that the field has no length scale of its own.
 
@@ -75,9 +75,9 @@ to keep as an approximation.
 | quantity | the parent | this case |
 |---|---|---|
 | the fifteen's mass at $\Xi=0$ | $\mu_{\Xi}$ | $0$ |
-| their Compton wavelength | $\hbar/2\pi\mu_{\Xi}c$, $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$ | undefined |
+| their Compton wavelength | $\frac{h}{4\pi^{2}\mu_{\Xi}c}$, $5.0\times10^{-21}$ m at $M_{\mathrm{VR}}$ | undefined |
 | the corner's $\varepsilon_{\mathrm{cls}}$ on them | a number | no numerator |
-| the trace's Compton wavelength | $\hbar/4\pi\sqrt{\mu_{s}}c$ | the same |
+| the trace's Compton wavelength | $\frac{h}{8\pi^{2}\sqrt}{\mu_{s}}c$ | the same |
 
 **What is not lost.** The trace mode's mass is $4\mu_{s}$, independent of $\mu_{\Xi}$, so its Compton wavelength is
 the parent's and the corner applies to it exactly as before. That is one component of sixteen, and it is the only
@@ -141,7 +141,7 @@ is what makes a single trajectory the whole story.
 the corner is inapplicable: one says so and moves on. An undefined $\varepsilon_{\mathrm{cls}}$ means there is no series at all, so
 "inapplicable" and "exactly zeroth order" are both wrong words. The fifteen at $\Xi=0$ are in the second state.
 
-**What the trace keeps.** With $\varepsilon_{\mathrm{cls}}=\hbar/(2\pi\cdot2\sqrt{\mu_{s}}c\lambda)$ the whole table above is
+**What the trace keeps.** With $\varepsilon_{\mathrm{cls}}=\frac{h}{2\pi (2\pi\cdot2\sqrt{\mu_{s}}c\lambda)}$ the whole table above is
 available, including the prefactor. That is why the corner's surviving statement is not merely "the trace is
 massive": it is that the trace has a controlled semiclassical expansion, with an eikonal phase and a determinant.
 
@@ -182,7 +182,7 @@ parent's length no.
 | symbol | meaning |
 |---|---|
 | $\varepsilon_{\mathrm{cls}}$ | $\bar\lambda_{C}/\lambda$, the corner's small parameter |
-| $\bar\lambda_{C}$ | $\hbar/2\pi mc$, the reduced Compton wavelength |
+| $\bar\lambda_{C}$ | $\frac{h}{4\pi^{2} mc}$, the reduced Compton wavelength |
 | $\lambda$ | the wavelength of the amplitude's variation |
 | $\beta$, $\gamma$ | $v/c$ and $1/\sqrt{1-\beta^{2}}$ |
 | $\mu_{\Xi}$, $\mu_{s}$ | the deleted scalar mass; the trace mass, giving $4\mu_{s}$ |

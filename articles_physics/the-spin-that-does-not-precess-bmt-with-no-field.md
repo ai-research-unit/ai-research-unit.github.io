@@ -104,7 +104,7 @@ article has to say where it comes from, because a reader will ask.
 
 **The origin.** The BMT equation follows from the Dirac equation in the semiclassical limit: one takes the
 wave packet's centre, applies the Ehrenfest theorem to the position and the spin, and keeps the terms of order
-$\hbar$ in the spin's evolution. The result is an equation for the expectation value of the spin operator along the
+$\frac{h}{2\pi}$ in the spin's evolution. The result is an equation for the expectation value of the spin operator along the
 trajectory, and its right-hand side is built from $F$.
 
 **Why it vanishes here.** The derivation's right-hand side is the commutator of the spin with the interaction

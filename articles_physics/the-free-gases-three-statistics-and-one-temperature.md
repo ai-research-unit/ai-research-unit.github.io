@@ -96,7 +96,7 @@ them out of equilibrium.
 The thermal state satisfies the Kubo–Martin–Schwinger condition:
 
 $$
-\langle A(t)B\rangle=\langle B A(t+i\hbar\beta)\rangle .
+\langle A(t)B\rangle=\langle B A(t+i\frac{h}{2\pi}\beta)\rangle .
 $$
 
 The condition is the definition of a thermal state. The free field satisfies it, because the free Hamiltonian is

@@ -31,7 +31,7 @@ The free Hamiltonian is a sum, so the thermal state is one exponential and the t
 ### 4. The KMS condition
 
 $$
-\langle A(t)B\rangle=\langle BA(t+i\hbar\beta)\rangle .
+\langle A(t)B\rangle=\langle BA(t+i\frac{h}{2\pi}\beta)\rangle .
 $$
 
 The free field satisfies it; it is the definition of the thermal state.

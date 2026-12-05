@@ -20,7 +20,7 @@ Four components go in and four come out. One of them stops being dynamical and b
 $$
 \chi=\frac{\boldsymbol\sigma\cdot\mathbf p}{2m}\varphi,
 \qquad
-i\hbar\frac{\partial\varphi}{\partial t}=-\frac{\hbar^{2}}{2m}\nabla^{2}\varphi .
+i\frac{h}{2\pi}\frac{\partial\varphi}{\partial t}=-\frac{h^{2}}{8\pi^{2}m}\nabla^{2}\varphi .
 $$
 
 The pair $(\varphi,\chi)$ solves a first-order four-component system. The two-component equation is the result of a further step, not of the limit.
@@ -39,7 +39,7 @@ with no $p^{4}$ correction. The corrections belong to the unreduced four-compone
 
 ### 4. The rest-energy phase
 
-The factor $e^{-imc^{2}t/\hbar}$ oscillates at $m_ec^{2}/\hbar=7.76\times10^{20}$ s$^{-1}$ for the electron. It is removed, not set to zero: in an interference between two mass eigenstates it would be observable.
+The factor $e^{-\frac{2\pi imc^{2}t}{h}}$ oscillates at $\frac{2\pi m_ec^{2}}{h}=7.76\times10^{20}$ s$^{-1}$ for the electron. It is removed, not set to zero: in an interference between two mass eigenstates it would be observable.
 
 ### 5. The antiparticle is what is lost
 
@@ -59,7 +59,7 @@ A reader who says "twelve Schrödinger fields" has halved the layer's content. T
 
 The Galilei group is the $c\to\infty$ contraction of Poincaré, and in the contraction the mass becomes a central
 charge, $[K_{i},P_{j}]=iM\delta_{ij}$, that no Galilean transformation can change. A boost therefore multiplies the
-wave function by $\exp(i(m\mathbf u\cdot\mathbf x-\tfrac12mu^{2}t)/\hbar)$, whose phase depends on $m$: a
+wave function by $\exp(\frac{2\pi i(m\mathbf u\cdot\mathbf x-\tfrac12mu^{2}t)}{h})$, whose phase depends on $m$: a
 superposition of two masses is not boost invariant. That is Bargmann's superselection rule, and the relativistic
 theory does not make it.
 

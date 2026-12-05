@@ -20,10 +20,10 @@ $$
 \qquad
 [A,B]_{\pm}=AB\pm BA,
 \qquad
-\frac{2\pi}{h}=\frac{1}{\hbar}\;}
+\frac{2\pi}{h}\;}
 $$
 
-The factor is the inverse quantum. The corpus writes it as $2\pi/h$ and never writes $\hbar$.
+The factor is the inverse quantum. The corpus writes it as $2\pi/h$ and never writes the barred letter.
 
 **What it does not do.** It does not derive the substitution, and it does not choose the sign for a given field. It
 states the rule, applies it to the two carriers of the category, and computes the vacuum and the Fock space.
@@ -302,7 +302,7 @@ end.
 
 ## Checks
 
-1. The factor. $2\pi/(ih)$, the inverse quantum, with no $\hbar$ written.
+1. The factor. $2\pi/(ih)$, the inverse quantum, with no $\frac{h}{2\pi}$ written.
 2. The sign. Antisymmetric bracket to commutator; symmetric to anticommutator.
 3. The canonical pair. $[q,p]=ih/2\pi$ reproduced.
 4. The photon's modes. Four, with $\sigma_{\mathrm{met}}=(-1,+1,+1,+1)$.
@@ -343,7 +343,7 @@ motion, the parameters and the vertex are unchanged.
 | symbol | meaning |
 |---|---|
 | $[\,,\,]_{\pm}$ | commutator ($-$) or anticommutator ($+$) |
-| $2\pi/h$ | the inverse quantum, written $1/\hbar$ elsewhere |
+| $2\pi/h$ | the inverse quantum, written $\frac{2\pi}{h}$ elsewhere |
 | $a_r,a_r^{\dagger}$ | photon annihilation and creation operators, mode $r$ |
 | $b_r,b_r^{\dagger}$ | antifermion annihilation and creation operators |
 | $\sigma_{\mathrm{met}}$ | the metric sign of the four photon modes, $(-1,+1,+1,+1)$ |

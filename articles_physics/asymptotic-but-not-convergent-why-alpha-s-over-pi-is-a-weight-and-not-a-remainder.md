@@ -186,7 +186,7 @@ corner 6 article is where that distinction is priced.
 
 ## Summary
 
-Corner 1 deletes the $\hbar$-order residue of $\tfrac14G^aG^a$ and with it the whole tower behind it, and the tower
+Corner 1 deletes the $\frac{h}{2\pi}$-order residue of $\tfrac14G^aG^a$ and with it the whole tower behind it, and the tower
 does not converge. The coefficients grow factorially at a rate $b_0$ fixes, so the truncation stops improving at order
 $1/\alpha_s=8.5$ with a smallest term $e^{-1/\alpha_s}=2\times10^{-4}$.
 

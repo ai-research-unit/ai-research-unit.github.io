@@ -54,7 +54,7 @@ expects the classical corner to simplify the spectrum has misread which quantiti
 
 **The parameter is not in the action.** $h/2\pi$ is not a coupling of the density and occurs in no coefficient. That
 is the occurrence test's verdict, and it is why the corner's formulas are untouched: nothing in the action carries
-an $\hbar$, so setting it to zero cannot move a coefficient. The corner acts on the class of diagrams admitted and
+an $\frac{h}{2\pi}$, so setting it to zero cannot move a coefficient. The corner acts on the class of diagrams admitted and
 not on the ledger. This is the one corner of the case's nine whose number the deletion cannot reach and whose
 formula the classical limit cannot reach either.
 

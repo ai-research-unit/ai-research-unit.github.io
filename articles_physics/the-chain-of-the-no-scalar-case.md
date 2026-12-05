@@ -129,8 +129,8 @@ scalar's rules deleted and no further adjustment.
 irreducible functional: its tree diagrams are the amplitudes, its second derivatives the inverse propagators, its
 third the proper vertices. The case's $\Gamma$ has the same three types of leg as its density and no scalar leg.
 
-**The order's bookkeeping.** A loop in $\Gamma$ costs $\hbar$; the correspondence between the loop count and the
-power of $\hbar$ is what lets the article speak of *the one-loop coefficient* as a single number. The case's
+**The order's bookkeeping.** A loop in $\Gamma$ costs $\frac{h}{2\pi}$; the correspondence between the loop count and the
+power of $\frac{h}{2\pi}$ is what lets the article speak of *the one-loop coefficient* as a single number. The case's
 first loop is the gauge, ghost and fermion determinants' logarithms' quadratic parts, and their sum is
 $11/3\cdot4-4/3\cdot\tfrac12\cdot4=12$.
 

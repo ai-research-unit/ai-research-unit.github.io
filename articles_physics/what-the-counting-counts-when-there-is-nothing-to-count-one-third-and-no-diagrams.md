@@ -23,7 +23,7 @@ $$
 $$
 
 **The four parts.** (1) The corner is $1/N\to0$; the coordinate is the inverse colour number. (2) The term it
-deletes is the quantum potential $\mathcal Q=-(\hbar^{2}/2m)\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ — and $\mathcal Q$
+deletes is the quantum potential $\mathcal Q=-(\frac{h^{2}}{4\pi^{2}}/2m)\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ — and $\mathcal Q$
 carries no $N$. (3) The number it prints is $0.333$, which is a ratio of integers. (4) What it refuses is a
 truncation: the discarded piece is not a term of a series in the corner's own coordinate.
 
@@ -46,9 +46,9 @@ article](../articles_physics/wick-s-theorem-is-the-master-field-factorisation-at
 content is multiplication: $6\times3=18$. No vertex multiplies a further factor, because there is no vertex.
 
 **What the corner's coordinate measures.** Nothing that the corner deletes. The deletion is $\mathcal Q$, and
-$\mathcal Q$ is proportional to $\hbar^{2}$ and to $1/m$ and to nothing colour-related. So the coordinate and the
+$\mathcal Q$ is proportional to $\frac{h^{2}}{4\pi^{2}}$ and to $1/m$ and to nothing colour-related. So the coordinate and the
 deleted term are indexed by different quantities: the corner is labelled $1/N$ and its only deletion is labelled
-$\hbar^{2}$.
+$\frac{h^{2}}{4\pi^{2}}$.
 
 **The sharp formulation.** A corner is a limit of a coordinate plus a deletion organised by that coordinate. Here
 both halves are present and they do not fit: the coordinate is content, and the deletion is the quantum potential.
@@ -179,15 +179,15 @@ its entries. That is the whole of the corner's distance.
 2. The strong sector's correction. $1/N^{2}=1/9=0.111$, absent here.
 3. The entropy. $\ln3=1.0986$ nats.
 4. The colour copies. $6$ quark fields $\times3=18$; the roster's total is $6+6+12+1+18=37$ print lines.
-5. The deleted term. $\mathcal Q=-(\hbar^{2}/2m)\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ has coefficient $\hbar^{2}/2m$ and
+5. The deleted term. $\mathcal Q=-(\frac{h^{2}}{4\pi^{2}}/2m)\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ has coefficient $\frac{h^{2}}{4\pi^{2}}/2m$ and
    no factor of $N$.
-6. The mismatch. The coordinate is $1/N$ and the deletion is $\hbar^{2}$: different quantities, so the corner's
+6. The mismatch. The coordinate is $1/N$ and the deletion is $\frac{h^{2}}{4\pi^{2}}$: different quantities, so the corner's
    distance does not measure its deletion.
 
 ## Summary
 
 The mean-field coordinate is $1/N=0.333$, a ratio of integers and a fact about content. The corner's only deletion
-is the quantum potential, which carries $\hbar^{2}$ and no colour factor.
+is the quantum potential, which carries $\frac{h^{2}}{4\pi^{2}}$ and no colour factor.
 
 The coordinate and the deletion are therefore indexed by different quantities. The corner survives as a name and a
 number, and its distance no longer measures what it deletes.

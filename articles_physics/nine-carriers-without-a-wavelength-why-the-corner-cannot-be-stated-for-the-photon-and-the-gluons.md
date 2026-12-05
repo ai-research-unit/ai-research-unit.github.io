@@ -17,7 +17,7 @@ others are defined for every carrier and merely take a trivial value outside.
 **The answer.**
 
 $$
-\boxed{\;\varepsilon_{\mathrm{cls}}=\frac{\lambda_m}{2\pi L}=\frac{\hbar}{2\pi m c L};
+\boxed{\;\varepsilon_{\mathrm{cls}}=\frac{\lambda_m}{2\pi L}=\frac{h}{4\pi^{2}\,m c L};
 \qquad
 \text{defined on}\ 3+12+1=16\ \text{of}\ 25\ \text{carriers};
 \qquad
@@ -44,13 +44,13 @@ $\lambda_m$:
 $$
 \phi(x)=A(x)\,e^{iS(x)/\varepsilon_{\mathrm{cls}}},
 \qquad
-\varepsilon_{\mathrm{cls}}=\frac{\lambda_m}{2\pi L}=\frac{\hbar}{2\pi m c L}.
+\varepsilon_{\mathrm{cls}}=\frac{\lambda_m}{2\pi L}=\frac{h}{4\pi^{2}\,m c L}.
 $$
 
 The envelope varies on the scale $L$, the phase on the scale $\lambda_m$, and $\varepsilon_{\mathrm{cls}}$ is the ratio. The corner
 $\varepsilon_{\mathrm{cls}}\to0$ is the statement that the phase varies much faster than the envelope.
 
-**Where the theory-side length comes from.** From the mass: $\lambda_m=\hbar/(mc)$ is the Compton wavelength, the only
+**Where the theory-side length comes from.** From the mass: $\lambda_m=\frac{h}{2\pi (mc)}$ is the Compton wavelength, the only
 length the layer can build without an apparatus. It exists for the massive vectors, for the twelve fermions and for
 the scalar, and for nothing else. A massless carrier has $\lambda_m=\infty$, so the ratio is infinite for every
 finite $L$.
@@ -202,7 +202,7 @@ expansion parameter is the apparatus's, not the layer's.
 | symbol | meaning |
 |---|---|
 | $\varepsilon_{\mathrm{cls}}$ | $\lambda_m/(2\pi L)$, the corner's coordinate |
-| $\lambda_m$ | $\hbar/(mc)$, the carrier's Compton wavelength |
+| $\lambda_m$ | $\frac{h}{2\pi (mc)}$, the carrier's Compton wavelength |
 | $L$ | the apparatus's length |
 | $m$ | the carrier mass, absent for the nine massless vectors |
 | $\phi,A,S$ | the field, its envelope and its phase |

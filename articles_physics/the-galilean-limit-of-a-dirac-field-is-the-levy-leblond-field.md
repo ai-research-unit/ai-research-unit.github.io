@@ -31,7 +31,7 @@ identification of the corner with the Schrödinger equation.
 
 **Standing.** The carrier is one of the twelve Dirac fields, mass $m_f$. The Dirac spinor has four complex
 components; the Schrödinger field has two; the Lévy–Leblond field has four and a first-order equation. The rest
-energy $m_fc^{2}$ is removed by a phase redefinition, and the phase's frequency is $m_fc^{2}/\hbar$.
+energy $m_fc^{2}$ is removed by a phase redefinition, and the phase's frequency is $\frac{2\pi m_fc^{2}}{h}$.
 
 ## Fields, Representations and Admissible Terms
 
@@ -59,7 +59,7 @@ and the factor between the corner's output and Schrödinger's input is exactly t
 
 The solutions show the algebra at work, and the dispersion is the cleanest place to see it.
 
-**The plane waves.** Write the Dirac spinor as $\psi=e^{-imc^{2}t/\hbar}(\varphi,\chi)$ and insert it into the free
+**The plane waves.** Write the Dirac spinor as $\psi=e^{-\frac{2\pi imc^{2}t}{h}}(\varphi,\chi)$ and insert it into the free
 equation. The time derivative of $\chi$ is of order $v^{2}/c^{2}$ relative to the mass term, so at leading order
 
 $$
@@ -69,7 +69,7 @@ $$
 an algebraic relation. Substituting back gives the Schrödinger equation for $\varphi$,
 
 $$
-i\hbar\frac{\partial\varphi}{\partial t}=-\frac{\hbar^{2}}{2m}\nabla^{2}\varphi ,
+i\frac{h}{2\pi}\frac{\partial\varphi}{\partial t}=-\frac{h^{2}}{8\pi^{2}m}\nabla^{2}\varphi ,
 $$
 
 and the constraint for $\chi$. The two together are four components and a first-order system.
@@ -85,7 +85,7 @@ dropped. So the corner's dispersion is the non-relativistic one, and the tower o
 article](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html)
 belongs to the *unreduced* four-component theory, not to the reduced one.
 
-**The rest-energy phase.** The factor $e^{-imc^{2}t/\hbar}$ oscillates at $m_ec^{2}/\hbar=7.76\times10^{20}$ s$^{-1}$
+**The rest-energy phase.** The factor $e^{-\frac{2\pi imc^{2}t}{h}}$ oscillates at $\frac{2\pi m_ec^{2}}{h}=7.76\times10^{20}$ s$^{-1}$
 for the electron. It is unobservable in a single field and becomes observable in an interference between two mass
 eigenstates — which is why the phase is removed and not set to zero.
 
@@ -102,7 +102,7 @@ The Lévy–Leblond equation has a Lagrangian, and the Lagrangian's structure is
 eliminate $\chi$, the large component's Lagrangian is the Schrödinger one,
 
 $$
-\mathcal L_{\mathrm{Sch}}=\varphi^{\dagger}\left(i\hbar\partial_t+\frac{\hbar^{2}}{2m}\nabla^{2}\right)\varphi ,
+\mathcal L_{\mathrm{Sch}}=\varphi^{\dagger}\left(i\frac{h}{2\pi}\partial_t+\frac{h^{2}}{8\pi^{2}m}\nabla^{2}\right)\varphi ,
 $$
 
 and the four-component Lévy–Leblond Lagrangian is its lift, with the constrained component entering without a time
@@ -155,7 +155,7 @@ therefore carries a label $m$ that no Galilean transformation can change, and th
 phase depends on.
 
 **The superselection rule.** A boost of velocity $\mathbf u$ multiplies a wave function by
-$\exp(i(m\mathbf u\cdot\mathbf x-\tfrac12mu^{2}t)/\hbar)$. Because the phase depends on $m$, a superposition of two
+$\exp(\frac{2\pi i(m\mathbf u\cdot\mathbf x-\tfrac12mu^{2}t)}{h})$. Because the phase depends on $m$, a superposition of two
 masses is not invariant under boosts: the relative phase is not a global phase. That is Bargmann's superselection
 rule, and it is a statement the relativistic theory does not make. The corner therefore does not merely change the
 equation; it adds a selection rule.
@@ -185,7 +185,7 @@ antiparticles, which is the content of the next section.
    Foldy–Wouthuysen article](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html)
    is what a reduction in powers of $1/c^{2}$ keeps; the exact Galilean limit drops it. The two reductions differ in
    what they do with $c$, not in what they do with spin.
-5. The rest-energy phase. $m_ec^{2}/\hbar=7.76\times10^{20}$ s$^{-1}$, removed by the phase redefinition.
+5. The rest-energy phase. $\frac{2\pi m_ec^{2}}{h}=7.76\times10^{20}$ s$^{-1}$, removed by the phase redefinition.
 6. The scalar comparison. Klein–Gordon reduces to one component, Dirac to four; the difference is the first-order
    structure that the spin forces.
 

@@ -38,7 +38,7 @@ a detector resolution of about $10$ $\mu$m and an eikonal parameter $\varepsilon
 The short-wavelength corner is the statement that the phase varies slowly over the apparatus. On a bench that
 statement becomes a number.
 
-**The parameter.** Write the field as $a e^{iS/\hbar}$ and let $\lambda_\Phi=2\pi\hbar/|\nabla S|$ be the local
+**The parameter.** Write the field as $a e^{\frac{2\pi iS}{h}}$ and let $\lambda_\Phi=h/|\nabla S|$ be the local
 wavelength of the phase. The corner's parameter is $\varepsilon_{\mathrm{cls}}=\lambda_\Phi/(2\pi L)$, where $L$ is the length over
 which the apparatus changes the phase.
 

@@ -39,7 +39,7 @@ Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\t
 W[\tilde J_{\Phi}]=-i\frac{h}{2\pi}\log Z[\tilde J_{\Phi}],
 $$
 
-and the loop expansion at rung 4 is in powers of $\frac{h}{2\pi}$. The failure the row prevents is a **second symbol**: $e^{iS/\hbar}$ written beside $e^{2\pi iS/h}$ is two symbols for one constant and puts a spurious $2\pi$ into a result. The chain has exactly one place where the quantum enters — the exponent at rung 2 — and the promotion's bracket writes the same constant in another chart.
+and the loop expansion at rung 4 is in powers of $\frac{h}{2\pi}$. The failure the row prevents is a **second symbol**: $e^{\frac{2\pi iS}{h}}$ written beside $e^{2\pi iS/h}$ is two symbols for one constant and puts a spurious $2\pi$ into a result. The chain has exactly one place where the quantum enters — the exponent at rung 2 — and the promotion's bracket writes the same constant in another chart.
 
 ### 5. The sector split factorises five rungs and not the last three
 

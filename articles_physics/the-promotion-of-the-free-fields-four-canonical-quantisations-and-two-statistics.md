@@ -227,7 +227,7 @@ forward and the negative-frequency modes backward. The prescription is the free 
 The vacuum is the no-particle state. Its energy is the zero-point sum:
 
 $$
-E_0=\frac12\sum_k\hbar\omega_k .
+E_0=\frac12\sum_k\frac{h}{2\pi}\omega_k .
 $$
 
 The sum diverges. Normal ordering removes it:

@@ -19,7 +19,7 @@ $$
 $$
 
 The two intensities are kept: each is a ray tube with conserved flux. The phase difference is kept: it is
-$p\cdot(x_1-x_2)/\hbar$, computed exactly by the eikonal. The cross term is deleted in the region where the tubes
+$\frac{2\pi p\cdot(x_1-x_2)}{h}$, computed exactly by the eikonal. The cross term is deleted in the region where the tubes
 would have to diffract into each other.
 
 ### 2. The fringe spacing

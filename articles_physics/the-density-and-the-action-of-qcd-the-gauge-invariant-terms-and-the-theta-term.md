@@ -276,9 +276,9 @@ terms, and those are the quantisation's, not the action's. The action of this ar
 density above, and the difference between the two articles is the difference between an integrand and an integral
 together with the measure.
 
-**The units, stated once.** With $\hbar=c=1$ the action is dimensionless and the density has dimension four. The
-corpus writes the measure so that $S$ is dimensionless in these units; a reader restoring $\hbar$ multiplies the
-density by $1/\hbar$ and the exponent by $i/\hbar$, which is the same statement.
+**The units, stated once.** With $\frac{h}{2\pi}=c=1$ the action is dimensionless and the density has dimension four. The
+corpus writes the measure so that $S$ is dimensionless in these units; a reader restoring $\frac{h}{2\pi}$ multiplies the
+density by $\frac{2\pi}{h}$ and the exponent by $\frac{2\pi i}{h}$, which is the same statement.
 
 ## The Parameter Count, and the Three It Does Not Contain
 

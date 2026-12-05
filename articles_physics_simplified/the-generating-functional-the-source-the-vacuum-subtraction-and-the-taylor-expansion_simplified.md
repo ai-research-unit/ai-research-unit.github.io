@@ -17,7 +17,7 @@ $$
 Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),
 $$
 
-both angles real and both over the same $h$. There is no $\hbar$ in any display of the chain.
+both angles real and both over the same $h$. There is no $\frac{h}{2\pi}$ in any display of the chain.
 
 ### 2. $Z[0]$ is the vacuum at its third level
 

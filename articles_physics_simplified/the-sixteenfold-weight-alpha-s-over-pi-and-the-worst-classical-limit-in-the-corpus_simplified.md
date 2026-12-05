@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 1 is the classical limit, its coordinate is $h/2\pi$, and the term it deletes is the $\hbar$-order correction to the coefficient of $\tfrac14G^aG^a$ together with the running that correction generates. No row of the density is deleted and the eight parameters stay. The number the corner prints is $\alpha_s/\pi=0.1179/\pi=3.75\times10^{-2}$, against QED's $2.32\times10^{-3}$: a factor $16.2$, the largest loop weight in the corpus, and the number that fixes every mixed strong–electromagnetic budget.
+**Claim.** Corner 1 is the classical limit, its coordinate is $h/2\pi$, and the term it deletes is the $\frac{h}{2\pi}$-order correction to the coefficient of $\tfrac14G^aG^a$ together with the running that correction generates. No row of the density is deleted and the eight parameters stay. The number the corner prints is $\alpha_s/\pi=0.1179/\pi=3.75\times10^{-2}$, against QED's $2.32\times10^{-3}$: a factor $16.2$, the largest loop weight in the corpus, and the number that fixes every mixed strong–electromagnetic budget.
 
 $$
 \boxed{\;\frac{\alpha_s}{\pi}=\frac{0.1179}{\pi}=3.75\times10^{-2},
@@ -17,7 +17,7 @@ $$
 |---|---|
 | corner | 1, the classical limit |
 | coordinate | $h/2\pi\to0$ |
-| term deleted | the $\hbar$-order residue $-b_0g_s^3/16\pi^2$ of $\tfrac14G^aG^a$, plus the quark matching and mass anomalous dimension |
+| term deleted | the $\frac{h}{2\pi}$-order residue $-b_0g_s^3/16\pi^2$ of $\tfrac14G^aG^a$, plus the quark matching and mass anomalous dimension |
 | number printed | $\alpha_s/\pi=3.75\times10^{-2}$ |
 | refused | an error bar, the hadron spectrum, and the word "free" |
 
@@ -39,7 +39,7 @@ The series' coefficients are $11$, $-2/3$, $102$, $-38/3$. The product $(\alpha_
 Keeping the residue turns the coefficient one into $1+\tfrac{b_0\alpha_s}{2\pi}\ln(\mu/\mu_0)$. At five flavours and one decade of running the logarithm is $7\times0.1179\times2.303/6.283=0.30$, so a tree calculation is wrong by thirty per cent per decade. The corner is good at one scale and bad across two, and its quality is a function of the ratio of the scales and of nothing else.
 
 ### 6. The vertices the corner keeps
-The three-gluon and four-gluon vertices sit inside $G^a_{\mu\nu}G^a_{\mu\nu}$ with coefficients $g_s$ and $g_s^2$ and no $\hbar$. The classical limit therefore keeps them, and the classical theory of this category is Yang–Mills, not Maxwell. QED's classical limit is free because its $F^2$ has no self-coupling; this density's does, and the difference is a term the loop did not make.
+The three-gluon and four-gluon vertices sit inside $G^a_{\mu\nu}G^a_{\mu\nu}$ with coefficients $g_s$ and $g_s^2$ and no $\frac{h}{2\pi}$. The classical limit therefore keeps them, and the classical theory of this category is Yang–Mills, not Maxwell. QED's classical limit is free because its $F^2$ has no self-coupling; this density's does, and the difference is a term the loop did not make.
 
 ### 7. What it refuses
 An error bar, because the series is asymptotic and the first neglected term is not a bound on what was neglected; the article that follows this one does that arithmetic. The hadron spectrum, because at those scales the ratio is of order one. And the word "free", for the reason in idea 6.
@@ -82,7 +82,7 @@ sixteen is the whole of the difference.
 
 ## Five-Sentence Summary
 
-1. Corner 1 sends $h/2\pi$ to zero, deletes the $\hbar$-order correction to every coefficient, and keeps the eight parameters.
+1. Corner 1 sends $h/2\pi$ to zero, deletes the $\frac{h}{2\pi}$-order correction to every coefficient, and keeps the eight parameters.
 2. The weight it spends is $\alpha_s/\pi=3.75\times10^{-2}$, sixteen times QED's $2.32\times10^{-3}$.
 3. The residue it deletes is $b_0=11-\tfrac23N_f$, of which the gluon and ghost loops contribute $11$ and the quark bubble $-2/3$ per flavour.
 4. It refuses an error bar because the series is asymptotic, and refuses the hadron spectrum because there the ratio is order one.

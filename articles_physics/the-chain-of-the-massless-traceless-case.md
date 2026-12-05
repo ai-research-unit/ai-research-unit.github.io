@@ -36,7 +36,7 @@ With one source per carrier,
 
 $$
 Z[J]=\int\mathcal D\Xi\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
-\exp\Bigl(\frac{i}{\hbar}\bigl(S_{\mu_{\Xi}=0}+\text{source pairings}\bigr)\Bigr).
+\exp\Bigl(\frac{2\pi i}{h}\bigl(S_{\mu_{\Xi}=0}+\text{source pairings}\bigr)\Bigr).
 $$
 
 The six measures and the Faddeev–Popov insertion are the parent's. The action is the case's ten rows, and the
@@ -45,7 +45,7 @@ only difference from the parent's functional is the missing $\mu_{\Xi}$ term ins
 **The fermion integral.** The eight Weyl fields enter quadratically:
 
 $$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{i}{\hbar}\int\bar\xi\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{2\pi i}{h}\int\bar\xi\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
 =\det\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr).
 $$
 
@@ -95,7 +95,7 @@ computes.
 ## The Reorganisation of the Loop Expansion
 
 **In a massive theory.** The Gaussian has a gap $m^{2}=\mu_{\Xi}$, and the loop expansion is an expansion in
-$\hbar$ about a saddle with a mass scale. Each loop brings a factor of the coupling over $16\pi^{2}$ times a
+$\frac{h}{2\pi}$ about a saddle with a mass scale. Each loop brings a factor of the coupling over $16\pi^{2}$ times a
 logarithm of the mass, and the potential's shape is a correction to a mass term that dominates.
 
 **Here.** There is no gap in the fifteen, so the same expansion has no mass to organise it. The quartics are

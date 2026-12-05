@@ -1,6 +1,6 @@
 # __The Three Scales: $c$, $\frac{h}{2\pi}$ and $k_B$ as the Three Continuations__
 
-----> <a href="../articles_physics_simplified/the-three-scales-c-hbar-and-k-b-as-the-three-continuations_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-three-scales-as-the-three-continuations_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

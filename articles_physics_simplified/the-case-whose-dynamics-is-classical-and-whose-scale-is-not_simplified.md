@@ -35,7 +35,7 @@ the article.
    a self-dual configuration. None contains $h/2\pi$, and each is an article of the corpus rather than a residue.
 
 3. **The instanton's action survives; its weight does not.** $S=8\pi^{2}/g_{4}^{2}$ is classical and stays. The
-   weight $e^{-S/\hbar}$ does not, and the companion article is about that split. A reader who says the corner keeps
+   weight $e^{-\frac{2\pi S}{h}}$ does not, and the companion article is about that split. A reader who says the corner keeps
    the instanton is right about the configuration and wrong about the physics.
 
 4. **The scale is the only removal.** $b_{0}=12$ is a one-loop coefficient, so with no loops there is no running and

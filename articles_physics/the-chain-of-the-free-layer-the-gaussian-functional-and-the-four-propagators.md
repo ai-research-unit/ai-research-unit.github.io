@@ -14,7 +14,7 @@ and why the chain stops at the propagator.
 
 $$
 \boxed{\;
-Z[J]=Z[0]\exp\left(-\frac{i}{2\hbar}\int J\Delta J\right),
+Z[J]=Z[0]\exp\left(-\frac{\pi i}{h}\int J\Delta J\right),
 \qquad
 \Delta=K^{-1},
 \qquad
@@ -40,13 +40,13 @@ statement.
 The generating functional is the integral of the exponential of the action with a source:
 
 $$
-Z[J]=\int\mathcal D\phi\,\exp\left(\frac{i}{\hbar}\int\left(\mathcal L_0+J\phi\right)\right).
+Z[J]=\int\mathcal D\phi\,\exp\left(\frac{2\pi i}{h}\int\left(\mathcal L_0+J\phi\right)\right).
 $$
 
 For a quadratic action, the integral is Gaussian. Completing the square gives
 
 $$
-Z[J]=Z[0]\exp\left(-\frac{i}{2\hbar}\int J\Delta J\right),
+Z[J]=Z[0]\exp\left(-\frac{\pi i}{h}\int J\Delta J\right),
 \qquad
 \Delta=K^{-1},
 $$
@@ -58,8 +58,8 @@ For the fermion, the source is Grassmann and the integral gives the determinant 
 
 $$
 Z[\bar\eta,\eta]=\int\mathcal D\bar\psi\mathcal D\psi\,
-\exp\left(\frac{i}{\hbar}\int\left(\bar\psi(i\gamma\partial-m)\psi+\bar\eta\psi+\bar\psi\eta\right)\right)
-=\det(i\gamma\partial-m)\exp\left(-\frac{i}{\hbar}\bar\eta\Delta_D\eta\right).
+\exp\left(\frac{2\pi i}{h}\int\left(\bar\psi(i\gamma\partial-m)\psi+\bar\eta\psi+\bar\psi\eta\right)\right)
+=\det(i\gamma\partial-m)\exp\left(-\frac{2\pi i}{h}\bar\eta\Delta_D\eta\right).
 $$
 
 For the vector, the source is a conserved current and the integral gives the inverse Maxwell or Proca operator.

@@ -81,7 +81,7 @@ $$
 \frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
 $$
 
-Both equations are statements about a prescribed classical connection. There is no $\hbar$ in either, and there is
+Both equations are statements about a prescribed classical connection. There is no $\frac{h}{2\pi}$ in either, and there is
 no third term, because the scalar force that would supply one has no field to act on.
 
 **The fluid.** The connection's equation read as a vorticity transport, with the fermion current as the only

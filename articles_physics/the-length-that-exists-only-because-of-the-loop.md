@@ -12,7 +12,7 @@ component of the theory?
 **The answer.**
 
 $$
-\boxed{\;\bar\lambda_{C}=\frac{\hbar}{2\pi mc}\ \text{needs an } m;\ \text{at tree level all sixteen have } m=0,\ \text{so } \varepsilon_{\mathrm{cls}} \text{ has no numerator — and at the minimum the numerator is itself the loop's output.}\;}
+\boxed{\;\bar\lambda_{C}=\frac{h}{4\pi^{2}\,mc}\ \text{needs an } m;\ \text{at tree level all sixteen have } m=0,\ \text{so } \varepsilon_{\mathrm{cls}} \text{ has no numerator — and at the minimum the numerator is itself the loop's output.}\;}
 $$
 
 **The claim.** $\varepsilon_{\mathrm{cls}}$ needs a Compton wavelength, and a Compton wavelength needs a mass. At tree level sixteen
@@ -38,7 +38,7 @@ ratio.
 quantum length. Written as a ratio of two lengths, it is
 
 $$
-\varepsilon_{\mathrm{cls}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\,\lambda}.
+\varepsilon_{\mathrm{cls}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{h}{4\pi^{2}\,mc\,\lambda}.
 $$
 
 **The three ingredients, and which belongs to whom.** $\lambda$ is the process's, and it always exists. $m$ is the
@@ -48,7 +48,7 @@ about a hierarchy between a probe and a particle.
 | ingredient | whose it is | at tree level here | at the one-loop minimum |
 | --- | --- | --- | --- |
 | $\lambda$ | the process | present | present |
-| $\bar\lambda_{C}=\hbar/2\pi mc$ | the theory | absent: $m=0$ on all sixteen | present: $m_{i}$ from $\partial^{2}V_{\mathrm{eff}}$ |
+| $\bar\lambda_{C}=\frac{h}{4\pi^{2} mc}$ | the theory | absent: $m=0$ on all sixteen | present: $m_{i}$ from $\partial^{2}V_{\mathrm{eff}}$ |
 | $\varepsilon_{\mathrm{cls}}=\bar\lambda_{C}/\lambda$ | the ratio | undefined | defined, and a loop object |
 | $\varepsilon_{\mathrm{cls}}=1/(\gamma\beta)$ | the boost | undefined: no rest frame | defined per massive mode |
 
@@ -65,7 +65,7 @@ every one of them is unavailable when the second length is infinite.
 omitted term smaller than the term kept. The first two are what the parameter's smallness encodes; the third is what
 makes dropping anything legitimate.
 
-**How the case scores.** At tree level it fails the first: the denominator is $\hbar/2\pi mc$ with $m=0$. At the
+**How the case scores.** At tree level it fails the first: the denominator is $\frac{h}{4\pi^{2} mc}$ with $m=0$. At the
 minimum it passes all three, because the mass exists, the wavelength is the process's, and the terms beyond
 $\varepsilon_{\mathrm{cls}}$ are ordered by it.
 
@@ -85,7 +85,7 @@ $\omega=\lvert\mathbf k\rvert$. The scalar row is the one that matters, because 
 was attached to.
 
 **What "no Compton wavelength" means.** Not $\bar\lambda_{C}=\infty$ as a limit, but the absence of the quantity. The
-Compton wavelength is $\hbar/2\pi mc$; with $m=0$ the expression has no value, and the object it names — the length
+Compton wavelength is $\frac{h}{4\pi^{2} mc}$; with $m=0$ the expression has no value, and the object it names — the length
 at which a particle's phase coherently winds — does not exist. An infinite Compton wavelength would license the
 statement "$\varepsilon_{\mathrm{cls}}$ is very small at every $\lambda$"; the truth is that $\varepsilon_{\mathrm{cls}}$ is not a number at all.
 
@@ -108,7 +108,7 @@ case has no mass to put in it.
 
 **The masses come back.** At the one-loop minimum the sixteen masses are the eigenvalues of the Hessian of
 $V_{\mathrm{eff}}$ at $\phi_{*}\hat U_{*}$, and they are proportional to $\phi_{*}$, the generated scale. So
-$\bar\lambda_{C}$ exists for every component, and $\varepsilon_{\mathrm{cls}}$ is a number again: $\hbar/2\pi m_{i}c\lambda$ for the
+$\bar\lambda_{C}$ exists for every component, and $\varepsilon_{\mathrm{cls}}$ is a number again: $\frac{h}{4\pi^{2} m_{i}c\lambda}$ for the
 mode $i$.
 
 **What that costs.** The numerator is now the output of the very calculation the corner is supposed to organise. The
@@ -178,7 +178,7 @@ fixes the comparison with the massless-traceless sibling, where exactly one comp
 | symbol | meaning |
 | --- | --- |
 | $\varepsilon_{\mathrm{cls}}$ | $\bar\lambda_{C}/\lambda$, the short-wavelength parameter |
-| $\bar\lambda_{C}$ | $\hbar/2\pi mc$, the reduced Compton wavelength |
+| $\bar\lambda_{C}$ | $\frac{h}{4\pi^{2} mc}$, the reduced Compton wavelength |
 | $\lambda$ | the probe's wavelength, the process's |
 | $\gamma,\beta$ | the boost data of a mode with a rest frame |
 | $m_{i}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}\hat U_{*}$ |

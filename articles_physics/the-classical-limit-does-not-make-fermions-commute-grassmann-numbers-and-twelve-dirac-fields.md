@@ -11,7 +11,7 @@ thirteen bosonic carriers and its twelve fermionic ones? The naive answer is: no
 everything that is discrete.
 
 **The claim.** The anticommutator and the commutator both vanish, but the classical limit of a Dirac field is a
-**Grassmann-valued** field, not a commuting one. The vanishing of $\{\psi,\psi^{\dagger}\}=\hbar\delta$ removes the
+**Grassmann-valued** field, not a commuting one. The vanishing of $\{\psi,\psi^{\dagger}\}=\frac{h}{2\pi}\delta$ removes the
 c-number, not the grading. Spin–statistics survives the corner intact, and it is the one structural difference
 between the thirteen bosonic and the twelve fermionic carriers that the corner does not erase.
 
@@ -65,34 +65,34 @@ sent to zero. That is the whole argument in one sentence, and the rest of the ar
 
 ## The Promotion
 
-The promotion is where the algebra is written down, and the writing shows exactly which part carries $\hbar$.
+The promotion is where the algebra is written down, and the writing shows exactly which part carries $\frac{h}{2\pi}$.
 
 **The equal-time algebra.** For a Dirac field the canonical anticommutator is
 
 $$
-\{\psi_a(\mathbf x),\psi_b^{\dagger}(\mathbf y)\}=\hbar\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y),
+\{\psi_a(\mathbf x),\psi_b^{\dagger}(\mathbf y)\}=\frac{h}{2\pi}\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y),
 \qquad
 \{\psi_a,\psi_b\}=0 .
 $$
 
-The right-hand side of the first line carries $\hbar$; the right-hand side of the second is zero and carries nothing.
+The right-hand side of the first line carries $\frac{h}{2\pi}$; the right-hand side of the second is zero and carries nothing.
 The corner sends the first to zero and leaves the second where it is. So the limit is an algebra with all
 anticommutators zero except the one that was already zero — which is not the bosonic algebra, it is the Grassmann
 algebra.
 
 **Why the two zeros are different.** A commutator that vanishes says the two objects can be measured together; an
 anticommutator that vanishes says the two objects are odd and their product is odd. The first is a statement about
-$\hbar$; the second is a statement about the grading. Sending $\hbar$ to zero makes the first statement true and
+$\frac{h}{2\pi}$; the second is a statement about the grading. Sending $\frac{h}{2\pi}$ to zero makes the first statement true and
 leaves the second untouched.
 
 **The number operator.** For a fermionic mode $N=a^{\dagger}a$ has eigenvalues $0$ and $1$, because
-$a^{\dagger2}=0$. The commutator $[N,a]=-\hbar a$ vanishes with $\hbar$, so $N$ becomes a c-number; but the
+$a^{\dagger2}=0$. The commutator $[N,a]=-\frac{ha}{2\pi}$ vanishes with $\frac{h}{2\pi}$, so $N$ becomes a c-number; but the
 spectrum $\{0,1\}$ is unchanged, because it came from the nilpotency and not from the commutator. The corner
 collapses the superposition and keeps the exclusion.
 
 **The Berezin integral.** The classical limit of the fermionic path integral is an integral over Grassmann variables,
-with the Berezin rule $\int\mathrm d\theta\,\theta=1$ and $\int\mathrm d\theta\,1=0$. Neither rule contains $\hbar$.
-The measure is not a limit of the quantum measure; it is the same object at every $\hbar$, which is the path-integral
+with the Berezin rule $\int\mathrm d\theta\,\theta=1$ and $\int\mathrm d\theta\,1=0$. Neither rule contains $\frac{h}{2\pi}$.
+The measure is not a limit of the quantum measure; it is the same object at every $\frac{h}{2\pi}$, which is the path-integral
 statement of the same fact.
 
 ## Origin of the Model
@@ -116,9 +116,9 @@ flavour and the vectors do not, but flavour is a mass label. What survives is th
 even, and that is not an asymmetry of couplings at all.
 
 **The comparison with the display.** In the display the same asymmetry exists and is stated by the spin–statistics
-theorem. The corner does not test the theorem; it tests whether the theorem is a statement about $\hbar$. It is not.
+theorem. The corner does not test the theorem; it tests whether the theorem is a statement about $\frac{h}{2\pi}$. It is not.
 A theorem about the sign of an exchange is a statement about the permutation group, and the permutation group does
-not know $\hbar$.
+not know $\frac{h}{2\pi}$.
 
 ## The Solutions
 
@@ -157,19 +157,19 @@ one.
 theory is a graded space with an antibracket. The quantum-to-classical passage is one formula in both cases,
 
 $$
-[\hat F,\hat G]\ \longrightarrow\ i\hbar\,\{F,G\},
+[\hat F,\hat G]\ \longrightarrow\ i\frac{h}{2\pi}\,\{F,G\},
 \qquad
-\{\hat F,\hat G\}\ \longrightarrow\ i\hbar\,\{F,G\}_{\pm},
+\{\hat F,\hat G\}\ \longrightarrow\ i\frac{h}{2\pi}\,\{F,G\}_{\pm},
 $$
 
-and in both cases the right-hand side carries one power of $\hbar$ and vanishes at the corner. What does not vanish
+and in both cases the right-hand side carries one power of $\frac{h}{2\pi}$ and vanishes at the corner. What does not vanish
 is the grading. The bracket's symmetry is
 
 $$
 \{F,G\}_{\pm}=-(-1)^{|F||G|}\{G,F\}_{\pm},
 $$
 
-which is a statement about the symbols and not about $\hbar$, and therefore a structure the corner cannot reach.
+which is a statement about the symbols and not about $\frac{h}{2\pi}$, and therefore a structure the corner cannot reach.
 
 **Why the twelve cannot become twelve commuting fields.** A commuting spinor and a Grassmann spinor have the same
 component count, four each, and the same Lorentz transformation law; they differ in what a product of two of them is.
@@ -178,12 +178,12 @@ never the commuting one. The forty-eight components are the same forty-eight; th
 
 **The neighbour the corner does not reach.** A commuting classical spinor is a real object of the corpus. It is the
 label of a coherent state, and it is what the classical Dirac field of a condensate is. The corner does not produce
-it, because producing it would need the anticommutator to survive at order $\hbar^{0}$, and the anticommutator is
-$\hbar$ times the antibracket. The sharpest way to say that the two objects differ: one is the $\hbar\to0$ limit of a
+it, because producing it would need the anticommutator to survive at order $\left(\frac{h}{2\pi}\right)^{0}$, and the anticommutator is
+$\frac{h}{2\pi}$ times the antibracket. The sharpest way to say that the two objects differ: one is the $\frac{h}{2\pi}\to0$ limit of a
 fermion, the other is a bosonised label for a state, and the two constructions pass through different limits.
 
 **The count that survives.** Twelve fermionic fields and thirteen bosonic ones is a fact about the roster, and the
-corner leaves it intact. The classification into two statistics is made by the grading, the grading is $\hbar$-free,
+corner leaves it intact. The classification into two statistics is made by the grading, the grading is $\frac{h}{2\pi}$-free,
 and so the corner's only effect on the classification is to leave it exactly where it was. A corner that erased the
 grading would have produced a layer of twenty-five commuting fields, which is a different theory and not this one at
 a coarser resolution.
@@ -194,8 +194,8 @@ a coarser resolution.
 2. The fermionic count. $6$ quarks $+6$ leptons $=12$; the component count is $12\times4=48$.
 3. The total. $13+12=25$ carriers; the short-wavelength corner's domain is $16$, the sixteen massive or fermionic
    ones.
-4. The anticommutator. $\{\psi_a,\psi_b^{\dagger}\}=\hbar\delta_{ab}\delta^{3}(0)\to0$, while
-   $\psi_a\psi_b=-\psi_b\psi_a$ at every $\hbar$.
+4. The anticommutator. $\{\psi_a,\psi_b^{\dagger}\}=\frac{h}{2\pi}\delta_{ab}\delta^{3}(0)\to0$, while
+   $\psi_a\psi_b=-\psi_b\psi_a$ at every $\frac{h}{2\pi}$.
 5. The nilpotency. $\psi_a^{2}=0$ for each of the four components, so the mode's occupation is $0$ or $1$ and
    $N^{2}=N$.
 6. The evenness of the density. $\bar\psi\psi$ has two odd factors, so it commutes with every other bilinear; the
@@ -204,7 +204,7 @@ a coarser resolution.
 ## Summary
 
 The classical limit sends both the commutator and the anticommutator to zero, and it does not make fermions commute.
-A Dirac field's values are Grassmann numbers, whose defining relation has no $\hbar$ in it; what carries $\hbar$ is
+A Dirac field's values are Grassmann numbers, whose defining relation has no $\frac{h}{2\pi}$ in it; what carries $\frac{h}{2\pi}$ is
 the c-number on the right of the anticommutator, and that is what vanishes.
 
 The result is that spin–statistics survives the corner intact. The thirteen bosonic carriers become thirteen
@@ -222,7 +222,7 @@ cannot take a limit of a grading.
 | $b_{p,s},d^{\dagger}_{p,s}$ | the Grassmann mode amplitudes |
 | $\{\cdot,\cdot\}$ | the anticommutator |
 | $\delta_{ab}$ | the component delta |
-| $\hbar$ | the quantum of action, the corner's coordinate |
+| $\frac{h}{2\pi}$ | the quantum of action, the corner's coordinate |
 | $\mathbb Z_2$ | the grading that the corner cannot remove |
 | $\{F,G\}_{\pm}$ | the graded (super) Poisson bracket |
 | $\lvert F\rvert$ | the Grassmann parity, $0$ bosonic and $1$ fermionic |

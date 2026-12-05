@@ -45,7 +45,7 @@ $$
 =1.6\times10^{11}\ \text{rad}
 $$
 
-for the electron at $1$ cm: the number of reduced carrier wavelengths in the apparatus, equal to $pL/\hbar$ when
+for the electron at $1$ cm: the number of reduced carrier wavelengths in the apparatus, equal to $\frac{2\pi pL}{h}$ when
 $p=mc$. It is large, and it is what the eikonal expansion is in.
 
 ### 5. Three phases and why two are absent
@@ -61,8 +61,8 @@ because there is no connection. That is the whole object: a line, a phase, and a
 ### 7. The stationary phase is exact for a quadratic action
 
 $$
-K(x,x')=\left(\frac{m}{2\pi i\hbar T}\right)^{3/2}
-\exp\!\left(\frac{i}{\hbar}\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right).
+K(x,x')=\left(\frac{m}{i\,hT}\right)^{3/2}
+\exp\!\left(\frac{2\pi i}{h}\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right).
 $$
 
 For a quadratic action the stationary-phase evaluation is the integral, not an approximation to it, and the Van Vleck

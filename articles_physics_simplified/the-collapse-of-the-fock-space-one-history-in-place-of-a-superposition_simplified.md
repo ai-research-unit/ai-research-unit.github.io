@@ -7,7 +7,7 @@
 
 $$
 \boxed{\;G_2=\underbrace{\tfrac12\langle\{\phi(x),\phi(y)\}\rangle}_{\text{survives}}
-+\underbrace{\tfrac12\langle[\phi(x),\phi(y)]\rangle}_{\text{vanishes with}\ \hbar}.\;}
++\underbrace{\tfrac12\langle[\phi(x),\phi(y)]\rangle}_{\text{vanishes with}\ \frac{h}{2\pi}}.\;}
 $$
 
 ## The Load-Bearing Ideas
@@ -18,10 +18,10 @@ $$
 \phi(x)=\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{\sqrt{2E_p}}
 \left(a_p e^{-ip\cdot x}+a^{\dagger}_p e^{ip\cdot x}\right),
 \qquad
-[a_p,a_q^{\dagger}]=\hbar(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q).
+[a_p,a_q^{\dagger}]=\frac{h}{2\pi}(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q).
 $$
 
-At $\hbar=0$ the amplitudes commute and can be diagonalised together. The tower of $n$-particle states becomes one representation in which every mode has a definite amplitude: one history.
+At $\frac{h}{2\pi}=0$ the amplitudes commute and can be diagonalised together. The tower of $n$-particle states becomes one representation in which every mode has a definite amplitude: one history.
 
 ### 2. It is not decoherence
 
@@ -36,11 +36,11 @@ $$
 The antisymmetric part is
 
 $$
-[\phi(x),\phi(y)]=\hbar\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{2E_p}
+[\phi(x),\phi(y)]=\frac{h}{2\pi}\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{2E_p}
 \left(e^{-ip\cdot(x-y)}-e^{ip\cdot(x-y)}\right),
 $$
 
-which is $\hbar$ times a fixed distribution. The symmetric part's response piece is the inverse of the classical operator.
+which is $\frac{h}{2\pi}$ times a fixed distribution. The symmetric part's response piece is the inverse of the classical operator.
 
 ### 4. What survives is an inverse
 
@@ -50,7 +50,7 @@ G(x-y)=\int\frac{\mathrm d^{4}p}{(2\pi)^{4}}\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}
 G(x)=\frac{1}{4\pi^{2}(x^{2}-i\epsilon)}\ \ (m=0).
 $$
 
-No $\hbar$ appears. The retarded, advanced and Feynman versions differ by solutions of the homogeneous equation — a choice of boundary condition, not of vacuum.
+No $\frac{h}{2\pi}$ appears. The retarded, advanced and Feynman versions differ by solutions of the homogeneous equation — a choice of boundary condition, not of vacuum.
 
 ### 5. The propagator against the cross section
 
@@ -64,7 +64,7 @@ A propagator is an inverse, and an inverse does not need an amplitude. A cross s
 
 ### 6. What is lost
 
-The particle interpretation. A solution is not a state with $n$ quanta; its energy is the integral of the stress tensor, not the sum of $\hbar\omega$ over occupied modes. The two agree in the mean and differ in the fluctuation, and the difference is the corner.
+The particle interpretation. A solution is not a state with $n$ quanta; its energy is the integral of the stress tensor, not the sum of $\frac{h}{2\pi}\omega$ over occupied modes. The two agree in the mean and differ in the fluctuation, and the difference is the corner.
 
 ### 7. The count per mode
 
@@ -89,10 +89,10 @@ a transition amplitude.
 
 ## Five-Sentence Summary
 
-1. The promotion puts all the quantum content into the mode commutator, which is proportional to $\hbar$.
-2. Sending $\hbar$ to zero makes the amplitudes commute and collapses the Fock space to one history.
+1. The promotion puts all the quantum content into the mode commutator, which is proportional to $\frac{h}{2\pi}$.
+2. Sending $\frac{h}{2\pi}$ to zero makes the amplitudes commute and collapses the Fock space to one history.
 3. The two-point function splits into a symmetric Green's function and an antisymmetric transition amplitude.
-4. The antisymmetric part vanishes with $\hbar$; the symmetric part survives and is $\hbar$-free.
+4. The antisymmetric part vanishes with $\frac{h}{2\pi}$; the symmetric part survives and is $\frac{h}{2\pi}$-free.
 5. So the propagator is readable on both sides and the cross section is not.
 
 ## One-Sentence Version

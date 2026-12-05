@@ -270,7 +270,7 @@ at this density.
 
 **The claim.** The trembling motion is the interference of the positive- and negative-frequency branches, its frequency is twice the rest-energy phase's rate, and the algebra's sector split does **not** explain it.
 
-**The standard picture.** The velocity operator has eigenvalues $\pm c$, so a Dirac particle has no sharp velocity; a wave packet built from both branches has a mean position carrying a rapid oscillation. For a particle at rest the angular frequency is $2c\,2\pi\nu_m=2mc^{2}/\hbar\approx2.47\times10^{20}$ s$^{-1}$ for the electron, and the amplitude is $\hbar/(2mc)=1/(4\pi\nu_m)\approx1.93\times10^{-13}$ m.
+**The standard picture.** The velocity operator has eigenvalues $\pm c$, so a Dirac particle has no sharp velocity; a wave packet built from both branches has a mean position carrying a rapid oscillation. For a particle at rest the angular frequency is $2c\,2\pi\nu_m=\frac{4\pimc^{2}}{h}\approx2.47\times10^{20}$ s$^{-1}$ for the electron, and the amplitude is $\frac{h}{2\pi (2mc)}=1/(4\pi\nu_m)\approx1.93\times10^{-13}$ m.
 
 **Why the frequency doubles.** With $\theta_{\mathrm{rst}}=r'_t\,2\pi\nu_m$ the free-evolution phase is $\exp(-i\theta_{\mathrm{rst}})=\cos\theta_{\mathrm{rst}}\,e_t-\sin\theta_{\mathrm{rst}}\,(ie_t)$. The trembling phase is the **square** of that phase, since it is an interference of a branch with its conjugate, so its frequency is twice the sector-rotation frequency. The relation is one of scale and phase, not of identity: the mass sets both rates.
 

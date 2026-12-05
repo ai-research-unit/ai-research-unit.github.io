@@ -61,13 +61,13 @@ is an expansion in the rate at which $\nabla W$ changes, measured in units of $m
 varies from point to point, and the corner is available where it is small.
 
 **In hydrogen.** The momentum at radius $r$ is $p(r)=\sqrt{2m_e(E-V(r))}$, and for the Coulomb potential the virial
-theorem gives $p^{2}=m_e Z\alpha\hbar c/r$. So
+theorem gives $p^{2}=m_e Z\alpha\frac{hc}{2\pi}/r$. So
 
 $$
-\varepsilon_{\mathrm{cls}}(r)=\sqrt{\frac{Z\alpha\,\hbar}{m_ec\,r}}=\sqrt{\frac{Z\alpha\,\lambda_C}{r}},
+\varepsilon_{\mathrm{cls}}(r)=\sqrt{\frac{Z\alpha h}{2\pi m_ec\,r}}=\sqrt{\frac{Z\alpha\,\lambda_C}{r}},
 $$
 
-with $\lambda_C=\hbar/(m_ec)$ the reduced Compton wavelength.
+with $\lambda_C=\frac{h}{2\pi (m_ec)}$ the reduced Compton wavelength.
 
 **At the Bohr radius.** With $a_0=\lambda_C/(Z\alpha)$, the parameter at $r=a_0/Z$ is $\varepsilon_{\mathrm{cls}}=Z\alpha$. That is
 the ground-state value, and it is the number the corpus quotes.
@@ -89,7 +89,7 @@ that only one of the readings survives when the problem changes.
 
 The velocity's ratio to $c$ is the same expression, and the equality is the virial theorem.
 
-**The velocity.** For a circular orbit, $m_ev^{2}/r=Z\alpha\hbar c/r^{2}$, so $v/c=Z\alpha\,(\lambda_C/r)$. At the
+**The velocity.** For a circular orbit, $m_ev^{2}/r=Z\alpha\frac{hc}{2\pi}/r^{2}$, so $v/c=Z\alpha\,(\lambda_C/r)$. At the
 Bohr radius this is $Z\alpha$.
 
 **The equality.** The two readings are equal because $\nabla W=\mathbf p=m_e\mathbf v$ for a non-relativistic
@@ -210,7 +210,7 @@ adds is that split, table and all.
 |---|---|
 | $S$ | the action, $W$ its spatial part |
 | $\varepsilon_{\mathrm{cls}}$ | the short-wavelength parameter, $\lvert\nabla W\rvert/(m_ec)$ |
-| $\lambda_C$ | the reduced Compton wavelength, $\hbar/(m_ec)$ |
+| $\lambda_C$ | the reduced Compton wavelength, $\frac{h}{2\pi (m_ec)}$ |
 | $a_0$ | the Bohr radius, $\lambda_C/(Z\alpha)$ |
 | $Z\alpha$ | the coupling, and the ground-state velocity ratio |
 

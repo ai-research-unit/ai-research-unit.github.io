@@ -17,7 +17,7 @@ exactness is a statement about the potential and can be drawn.
 
 $$
 \boxed{\;
-\oint p\,dq=2\pi\hbar\left(n+\tfrac12\right),
+\oint p\,dq=h\left(n+\tfrac12\right),
 \qquad
 \text{exact for }V\propto r^{2}\ \text{and}\ V\propto-\frac1r
 \;}
@@ -30,20 +30,20 @@ expansion terminates.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
 used are $\alpha=0.007297$, $m_e=0.511$ MeV and the oscillator frequency $\omega$. The values assumed are the
-hydrogen levels $-13.6/n^{2}$ eV and the oscillator levels $\hbar\omega(n+\tfrac12)$.
+hydrogen levels $-13.6/n^{2}$ eV and the oscillator levels $\frac{h}{2\pi}\omega(n+\tfrac12)$.
 
 ## The Condition
 
-The corner quantises by requiring the action to be an integer multiple of $2\pi\hbar$.
+The corner quantises by requiring the action to be an integer multiple of $h$.
 
 **The rule.** For a bound orbit with two turning points,
-$\oint p\,dq=2\pi\hbar(n+\gamma)$, with $\gamma$ fixed by the turning points. For a smooth potential with two simple
+$\oint p\,dq=h(n+\gamma)$, with $\gamma$ fixed by the turning points. For a smooth potential with two simple
 turning points, $\gamma=\tfrac12$.
 
-**The hydrogen case.** With $V=-Z\alpha\hbar c/r$ the integral gives $E_n=-Z^{2}\alpha^{2}m_ec^{2}/(2n^{2})$, which is
+**The hydrogen case.** With $V=-Z\alpha\frac{hc}{2\pi}/r$ the integral gives $E_n=-Z^{2}\alpha^{2}m_ec^{2}/(2n^{2})$, which is
 the exact non-relativistic spectrum. The condition reproduces the Balmer formula exactly, not approximately.
 
-**The oscillator case.** With $V=\tfrac12m\omega^{2}q^{2}$ the integral gives $E_n=\hbar\omega(n+\tfrac12)$, which is
+**The oscillator case.** With $V=\tfrac12m\omega^{2}q^{2}$ the integral gives $E_n=\frac{h}{2\pi}\omega(n+\tfrac12)$, which is
 also exact. The half-integer offset is the same $\tfrac12$ as in the hydrogen case.
 
 **What that means.** In two problems the corner's rule is the exact spectrum. The article asks why those two, and the
@@ -58,9 +58,9 @@ integral and the other about the orbit; the algebra behind them is one.
 
 ## The Expansion Stops
 
-The WKB expansion is a series in $\hbar$, and for two potentials the series terminates at its first term.
+The WKB expansion is a series in $\frac{h}{2\pi}$, and for two potentials the series terminates at its first term.
 
-**The expansion.** Write the wavefunction as $\exp(iS/\hbar)$ and expand $S=S_0+\hbar S_1+\hbar^{2}S_2+\cdots$. The
+**The expansion.** Write the wavefunction as $\exp(\frac{2\pi iS}{h})$ and expand $S=S_0+\frac{hS_1}{2\pi}+\frac{h^{2}}{4\pi^{2}}S_2+\cdots$. The
 leading term gives the Bohr–Sommerfeld condition; the next terms are corrections.
 
 **The first correction.** The first correction is proportional to the Schwarzian derivative of the action,
@@ -90,7 +90,7 @@ The comparison is short and decisive.
 | potential | $S_0'$ | Schwarzian | condition exact? |
 |---|---|---|---|
 | oscillator | $\sqrt{2mE-m^{2}\omega^{2}q^{2}}$ | $0$ | yes |
-| Coulomb | $\sqrt{2mE+2mZ\alpha\hbar c/r}$ | $0$ | yes |
+| Coulomb | $\sqrt{2mE+2mZ\alpha\frac{hc}{2\pi}/r}$ | $0$ | yes |
 | constant field | $\sqrt{2m(E+e\mathcal E q)}$ | $0$, but one turning point | no, needs Airy |
 | quartic | $\sqrt{2m(E-\lambda q^{4})}$ | nonzero | no, asymptotic |
 
@@ -129,7 +129,7 @@ points.
 where it did. It is also the reason the corner cannot be trusted elsewhere without an error estimate.
 
 **What a wrong Maslov index would cost.** For the oscillator the condition with $\gamma=\tfrac12$ gives
-$E_0=\tfrac12\hbar\omega$; with $\gamma=0$ it gives $E_0=0$, and the zero-point energy disappears from the
+$E_0=\tfrac12\frac{h}{2\pi}\omega$; with $\gamma=0$ it gives $E_0=0$, and the zero-point energy disappears from the
 spectrum entirely. For hydrogen the same error shifts the whole ladder, because $\gamma$ enters the index
 and not the series: the levels move by a fixed fraction of the binding rather than by a term that shrinks.
 The offset is therefore not a convention of the condition but the difference between the measured spectrum
@@ -140,13 +140,13 @@ and a spectrum that does not exist.
 The Coulomb case is exact only after a substitution, and the substitution is part of the corner's content.
 
 **The radial equation.** Writing the wavefunction as $u(r)/r$ turns the three-dimensional problem into a
-one-dimensional one on $r>0$, with the effective potential $V_{\mathrm{eff}}=V(r)+\hbar^{2}l(l+1)/(2m_er^{2})$.
+one-dimensional one on $r>0$, with the effective potential $V_{\mathrm{eff}}=V(r)+\frac{h^{2}}{4\pi^{2}}l(l+1)/(2m_er^{2})$.
 
 **The problem at the origin.** The centrifugal barrier diverges as $r\to0$, and the WKB wavefunction's phase
 misbehaves there. The naive condition gives the wrong $l=0$ spectrum.
 
 **The Langer replacement.** Replace $l(l+1)$ by $(l+\tfrac12)^{2}$. The centrifugal term becomes
-$\hbar^{2}(l+\tfrac12)^{2}/(2m_er^{2})$, and $S_0'$ becomes the square root of a quadratic in $1/r$.
+$\frac{h^{2}}{4\pi^{2}}(l+\tfrac12)^{2}/(2m_er^{2})$, and $S_0'$ becomes the square root of a quadratic in $1/r$.
 
 **The consequence.** With the replacement the Schwarzian vanishes and the condition is exact for every $l$ and every
 $n$. Without it the condition is exact only for large $l$.
@@ -212,7 +212,7 @@ problem and not for a quartic. The one thing this article adds is that criterion
 | $\oint p\,dq$ | the action integral over a bound orbit |
 | $\gamma$ | the Maslov offset, $\tfrac12$ for two simple turning points |
 | $\{S_0,q\}$ | the Schwarzian derivative of the action |
-| $\hbar$ | $h/(2\pi)$ |
+| $\frac{h}{2\pi}$ | the action divided by $2\pi$ |
 
 ## Further Reading
 

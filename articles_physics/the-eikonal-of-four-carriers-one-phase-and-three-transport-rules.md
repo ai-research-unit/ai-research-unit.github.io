@@ -40,10 +40,10 @@ vector ($W$ and $Z$). The parameter used is $\varepsilon_{\mathrm{cls}}=\lambda/
 
 The eikonal ansatz is the same for all four carriers, and so is the equation the phase obeys.
 
-**The ansatz.** Write each field as $\phi(x)=a(x)e^{iS(x)/\hbar}$, with $a$ slowly varying and $S$ rapidly varying.
+**The ansatz.** Write each field as $\phi(x)=a(x)e^{\frac{2\pi iS(x)}{h}}$, with $a$ slowly varying and $S$ rapidly varying.
 The gradient of the phase is the momentum: $\partial_\mu S=p_\mu$.
 
-**The phase equation.** To leading order in $\hbar$, every carrier's field equation reduces to the same
+**The phase equation.** To leading order in $\frac{h}{2\pi}$, every carrier's field equation reduces to the same
 Hamilton–Jacobi equation,
 
 $$
@@ -181,7 +181,7 @@ equations, and the leading eikonal truncates them. The truncation is an approxim
 **The exactness claim.** The corner is exact where the transport closes, and it closes only for the scalar. For the
 other three carriers the eikonal is an approximation whose error is the next order in $\varepsilon_{\mathrm{cls}}$.
 
-**The honest scope.** "Exact" here means exact for the eikonal ansatz at leading order in $\hbar$, not exact for the
+**The honest scope.** "Exact" here means exact for the eikonal ansatz at leading order in $\frac{h}{2\pi}$, not exact for the
 full quantum theory. The scalar's leading eikonal has no truncation of its own transport; the others do.
 
 **A worked comparison.** In a Coulomb field the scalar's eikonal reproduces the exact Klein–Gordon phase, because

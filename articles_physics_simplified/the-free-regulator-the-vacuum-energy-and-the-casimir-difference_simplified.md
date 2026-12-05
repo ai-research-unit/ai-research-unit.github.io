@@ -11,7 +11,7 @@ normal ordering subtracts it, and the Casimir difference is the finite, measurab
 ### 1. The vacuum energy
 
 $$
-E_0=\frac12\sum_k\hbar\omega_k .
+E_0=\frac12\sum_k\frac{h}{2\pi}\omega_k .
 $$
 
 The sum diverges quartically, because there are infinitely many modes.
@@ -35,7 +35,7 @@ The subtraction is a choice of the zero of energy, not a counterterm.
 
 $$
 E_{\mathrm{Casimir}}(d)=E_0(d)-E_0(\infty)
-=-\frac{\pi^2\hbar cA}{720d^3}.
+=-\frac{\pi^2 cA h}{2\pi 720d^3}.
 $$
 
 The difference is finite, negative and universal.
@@ -44,7 +44,7 @@ The difference is finite, negative and universal.
 
 $$
 F=-\frac{\partial E}{\partial d}
-=-\frac{\pi^2\hbar cA}{240d^4}.
+=-\frac{\pi^2 cA h}{2\pi 240d^4}.
 $$
 
 The force is measurable, and it has been measured.
