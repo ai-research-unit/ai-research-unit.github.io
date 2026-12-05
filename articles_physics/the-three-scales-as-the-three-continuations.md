@@ -149,7 +149,7 @@ Three constants because the chain crosses a unit exactly three times, and no fou
 - L. D. Landau and E. M. Lifshitz, *Statistical Physics, Part 1* (3rd ed., Pergamon, 1980), §44, for the thermal wavelength and the relativistic thermal scale.
 - John David Jackson, *Classical Electrodynamics* (3rd ed., Wiley, 1999), for the Gaussian and SI writings of $c$ in the field invariants.
 - Michael E. Peskin and Daniel V. Schroeder, *An Introduction to Quantum Field Theory* (Addison-Wesley, 1995), §2 and its units discussion, for the natural-unit chart and what setting $\frac{h}{2\pi}=c=1$ hides.
-- [Physics Units and Common Elements Conventions](physics-units-and-common-elements-conventions.html), for the corpus's own rule that a display carries its whole dimension or none.
+- [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html), for the corpus's own rule that a display carries its whole dimension or none.
 - [The Chemical Potential Is the Phase's Frequency](the-chemical-potential-is-the-phases-frequency.html), where $\frac{h}{2\pi}$ and $k_B$ meet in the twist of the thermal circle.
 - [The Fluid–Wave Correspondence: Which Constant Each Field Carries](the-fluid-wave-correspondence-which-constant-each-field-carries.html), for the same bookkeeping applied to the reverse map's slots.
 - [The Spectral Triple of the Biquaternion Algebra](the-spectral-triple-of-the-biquaternion-algebra.html), the section's other entry.

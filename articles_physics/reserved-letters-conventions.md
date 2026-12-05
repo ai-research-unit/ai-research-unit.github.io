@@ -51,7 +51,7 @@ The imaginary unit of a rotation sits in the exponential. A rotation enters the 
 
 ### Speed of Light: $c$
 
-The glyph $c$ is the speed of light and nothing else. It is the conversion between the temporal slot and the time in seconds, $t'=r'_t/c$, and a local value carries the label, $c_{\mathrm{loc}}$. The two writings of the temporal slot are in *Physics Units and Common Elements Conventions*, §*Physical Units*.
+The glyph $c$ is the speed of light and nothing else. It is the conversion between the temporal slot and the time in seconds, $t'=r'_t/c$, and a local value carries the label, $c_{\mathrm{loc}}$. The two writings of the temporal slot are in *Physics Units and the Original Planck Units*, §*Physical Units*.
 
 The coefficients of an element never carry it. The four coefficients are lengths and no factor stands on any of them, so $c$ appears where a time in seconds is written and nowhere inside an element. A generic constant, or a coefficient of an equation that is not the speed of light, takes $\digamma$ with a label, $\digamma_{\mathrm{cph}}$. The letter is never a count, never a component of a vector and never the unit of a complex structure, which is $i$.
 
@@ -150,6 +150,6 @@ Four families carry the objects, and each is spent once. The generic element is 
 
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), for the base these letters qualify: the element, its coefficients, the remarkable subspaces and the conjugations.
 - [Special Element Conventions](special-element-conventions.html), for the root glyph, the potent tag and the case table of the element families.
-- [Physics Units and Common Elements Conventions](physics-units-and-common-elements-conventions.html), for the units of the three wave numbers and the three wavelengths, and the cautions on $\lambda$ and $\nu$.
+- [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html), for the units of the three wave numbers and the three wavelengths, and the cautions on $\lambda$ and $\nu$.
 - [Index and Notation Conventions](index-and-notation-conventions.html), for the labels, which name which angle and which scale, and for the rules of the subscript.
 - Nicolas Bourbaki, *Éléments de mathématique* (Hermann, then Springer). The model for a notation fixed once and used without variation.

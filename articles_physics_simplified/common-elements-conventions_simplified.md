@@ -1,6 +1,6 @@
-# __Physics Units and Common Elements Conventions (simplified)__
+# __Common Elements Conventions (simplified)__
 
-----> <a href="../articles_physics/physics-units-and-common-elements-conventions.html">Full version of this article</a>
+----> <a href="../articles_physics/common-elements-conventions.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** No element of the algebra carries a metre, a second or a kilogram: a *unit element* is a basis element and a *physical unit* is a convention of measurement, and the two are never exchanged. The units themselves are in the companion article; this one fixes the objects - the wave numbers and the three lengths they invert to, the glyph catalogue a reader meets in every article, and the rule that one letter keeps one object.

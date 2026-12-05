@@ -61,7 +61,8 @@ The gauge entry is a rule of sense and not a refusal: the word keeps one meaning
 - [Frame and Metric Conventions](../articles_physics/frame-and-metric-conventions.html). The two frames, the one metric they share, the Clifford map, and the rule that a frame is declared before it is used.
 - [Matrix Representations Conventions](../articles_physics/matrix-representations-conventions.html). The three displays, the Pauli form, the Clifford structure and the legacy gamma block.
 - [Operator and Calculus Conventions](../articles_physics/operator-and-calculus-conventions.html). The operator that is its element, the Fock exception and the calculus.
-- [Physics Units and Common Elements Conventions](../articles_physics/physics-units-and-common-elements-conventions.html). The physical units and the common glyphs.
+- [Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html). The physical units and the Planck system.
+- [Common Elements Conventions](../articles_physics/common-elements-conventions.html). The common glyphs.
 - [Index and Notation Conventions](../articles_physics/index-and-notation-conventions.html). The marks and the subscripts.
 - [Conceptual Conventions](../articles_physics/conceptual-conventions.html). The same rule at the algebraic layer, where the three kinds of defect are stated in full.
 - [The Differentiable Field: One Primary Equation and the Linear Sector](../articles_physics/the-differentiable-field-one-primary-equation-and-the-linear-sector.html). The ledger of the postulated, the derived and the imported, which classifies claims and not concepts.

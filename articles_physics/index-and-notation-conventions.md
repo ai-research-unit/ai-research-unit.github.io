@@ -95,7 +95,7 @@ The twelve algebraic structures carry no code at all. A product is written by it
 
 ## The Reserved Letter $\lambda$
 
-**The letter $\lambda$ carries the wavelength, and nothing else.** It is written in the three forms of *Physics Units and Common Elements Conventions*, $\lambda_m$, $\lambda_{\Phi}$ and $\lambda_t$. The three inherited names that once kept it now take their own letters: the Gell–Mann matrices are $\digamma_{\mathrm{gmn},a}$, the Wolfenstein parameter of the CKM matrix is $\digamma_{\mathrm{ckm},12}$, and the two-component spinor column of *Helicity in Biquaternionic Form* is $\varpi_{\mathrm{twz}}\in\mathbb{C}^{2}$, because a spinor is not a scalar.
+**The letter $\lambda$ carries the wavelength, and nothing else.** It is written in the three forms of *Physics Units and the Original Planck Units*, $\lambda_m$, $\lambda_{\Phi}$ and $\lambda_t$. The three inherited names that once kept it now take their own letters: the Gell–Mann matrices are $\digamma_{\mathrm{gmn},a}$, the Wolfenstein parameter of the CKM matrix is $\digamma_{\mathrm{ckm},12}$, and the two-component spinor column of *Helicity in Biquaternionic Form* is $\varpi_{\mathrm{twz}}\in\mathbb{C}^{2}$, because a spinor is not a scalar.
 
 **Four letters carry the four scalar roles, and no other use of them is admitted.** An angle is $\theta$, real, and its subscript names it. A wave number is $\nu$, and the wavelength is $\lambda=1/\nu$. An eigenvalue is $\eta$, and a scalar factor is $\digamma$ with a subscript that names its sense. A scalar that is none of these takes a subscripted glyph of its own from the table below and never one of the four.
 
@@ -169,7 +169,7 @@ It is allowed to add subscripts when several elements of the same kind are used.
 
 A subscript counts, or it names. A subscript that only tells one occurrence from another is numeric, so that a family is $\tilde Q_1, \tilde Q_2, \dots$ and a second numbered family of the same statement takes the next numbers. A subscript that names the object or the role it qualifies is a **role label**, and a role label is written in upright roman, as in $\tilde Q_{\mathrm{f}t}$ and $\tilde U_{\mathrm r}$. A glyph of fixed sector carries that sector before the role: $\tilde S_{\Psi,\mathrm{tot},k}$ and $\tilde\Lambda_{\Phi,\mathrm{ret}}$, sector first, because the sector is the coarsest label; the rule is stated in *Algebra and Element Conventions*, §*The Hermitian and Anti-Hermitian Subspaces*.
 
-A letter that names two objects is renamed, not relabelled. When a second object would take a letter already in use in the same article, it takes a new letter and a role label: the scattering element is $\tilde{\mathcal S}_\Psi$ against the spin generator $\tilde S_\Psi$, and the optical element is $\tilde J_{\mathrm{opt}}$ against the four-current $\tilde J_\Phi$. The settled cases are listed in *Physics Units and Common Elements Conventions*, §*The sector label*.
+A letter that names two objects is renamed, not relabelled. When a second object would take a letter already in use in the same article, it takes a new letter and a role label: the scattering element is $\tilde{\mathcal S}_\Psi$ against the spin generator $\tilde S_\Psi$, and the optical element is $\tilde J_{\mathrm{opt}}$ against the four-current $\tilde J_\Phi$. The settled cases are listed in *Common Elements Conventions*, §*The sector label*.
 
 A role-labelled element carries its label in its coefficients. The generic element-valued field is $\tilde Q_{\mathrm f}=Q_{\mathrm{f}h_t}e_t+\vec Q_{\mathrm f}$, and its components are $Q_{\mathrm{f}t}$ and $Q_{\mathrm{f}\imath}$: the label $\mathrm f$ belongs to the element and is carried once into the component subscript, beside the direction, so that the components are $Q_{\mathrm{f}t}$ and $Q_{\mathrm{f}\imath}$; it does not count a family. A numbered family is unaffected, $\tilde Q_1=Q_{1t}e_t+\vec Q_1$.
 
@@ -216,6 +216,7 @@ A label is written first in the subscript and an index already there follows it 
 ## Further Reading
 
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), for the base these conventions qualify.
-- [Physics Units and Common Elements Conventions](physics-units-and-common-elements-conventions.html), for the physical units and the glyphs these marks qualify.
+- [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html), for the physical units.
+- [Common Elements Conventions](common-elements-conventions.html), for the glyphs these marks qualify.
 - [Operator and Calculus Conventions](operator-and-calculus-conventions.html), for the operators that take the Fock mark and the derivative that is never a subscript.
 - [Conventions in Mathematics](../articles_maths/index-and-notation-conventions.html), for the same subscript rules on the mathematical corpus.

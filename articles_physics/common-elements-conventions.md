@@ -1,11 +1,11 @@
-# __Physics Units and Common Elements Conventions__
+# __Common Elements Conventions__
 
-----> <a href="../articles_physics_simplified/physics-units-and-common-elements-conventions_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/common-elements-conventions_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-This article collects the glyphs and the objects a reader meets in every article: the quaternion and biquaternion families, the layer glyphs, the gradient and the operators, the four-vectors and the currents, the fields, and the observables, states and quantum objects of the corpus.
+This article collects the common elements: the glyphs and the objects a reader meets in every article, the quaternion and biquaternion families, the layer glyphs, the gradient and the operators, the four-vectors and the currents, the fields, and the observables, states and quantum objects of the corpus.
 
 The physical units are in the companion article. *Physics Units and the Original Planck Units* fixes the SI units of the series, the two tables of quantities with their dimensions, the two writings of the temporal slot, the refusals that keep a dimension on the page, and the Planck system the corpus declares and uses exclusively. This article assumes that ground and does not restate it: where a dimension appears here, it is the one the companion article assigns.
 
@@ -174,5 +174,5 @@ The tilde-marked glyphs a reader meets in every article are collected here, with
 - [Index and Notation Conventions](index-and-notation-conventions.html), for the marks that the glyphs carry.
 - [Norm and Pairing Conventions](norm-and-pairing-conventions.html), for the norms the glyphs are read against.
 - [Matrix Representations Conventions](matrix-representations-conventions.html), for the matrix images, which carry no tilde.
-- [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), for the three wave numbers and the three lengths of the units table.
+- [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), for the three wave numbers and the three lengths, whose units the companion article fixes.
 - [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html), for the units, the two tables of quantities and the Planck system the corpus declares.

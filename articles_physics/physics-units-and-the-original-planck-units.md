@@ -11,7 +11,7 @@ The first part is the part every article inherits. The series writes the officia
 
 The second part is the Planck layer. There are two Planck systems in the literature, and they differ by $\sqrt{2\pi}$ in every scale that carries the action: Planck's own, built on $h$, and the later reduced set, built on $h/(2\pi)$. **The corpus uses the original set, built on $h$, and uses it exclusively.** The reason is the corpus's own rule and not a preference in taste: the barred letter is never written and the $2\pi$ is never absorbed, so a set built on $h/(2\pi)$ would hide the $2\pi$ one layer below the text, where no reader could check a phase against it.
 
-The units belong to no element of the algebra. They enter where an element is identified with a physical quantity, and the identification is a convention of the article that makes it. The elements are algebraic, and their glyphs are fixed by *Algebra and Element Conventions*; the elements themselves, with the glyph catalogue a reader meets in every article, are collected in the companion article *Physics Units and Common Elements Conventions*.
+The units belong to no element of the algebra. They enter where an element is identified with a physical quantity, and the identification is a convention of the article that makes it. The elements are algebraic, and their glyphs are fixed by *Algebra and Element Conventions*; the elements themselves, with the glyph catalogue a reader meets in every article, are collected in the companion article *Common Elements Conventions*.
 
 The article assumes the base of *Algebra and Element Conventions* and the marks of *Index and Notation Conventions*. It states conventions only. The proofs and the physical interpretations of the objects it names belong to the articles cited beside them.
 
@@ -353,7 +353,7 @@ The Schwarzschild radius is twice it, and that factor of two is the geometry of 
 
 ## Further Reading
 
-- [Physics Units and Common Elements Conventions](physics-units-and-common-elements-conventions.html), the companion article: the quaternion and biquaternion families, the glyph catalogue, the operators, the four-vectors, the fields and the observables.
+- [Common Elements Conventions](common-elements-conventions.html), the companion article: the quaternion and biquaternion families, the glyph catalogue, the operators, the four-vectors, the fields and the observables.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), for the base, the conjugations and the tilde-free glyphs.
 - [Index and Notation Conventions](index-and-notation-conventions.html), for the marks that the glyphs carry.
 - [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), for the three wave numbers and the three lengths of the units table.

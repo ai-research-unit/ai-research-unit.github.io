@@ -5,7 +5,7 @@
 
 **Claim.** The corpus writes the official SI units in five dimensions and refuses every unit whose definition hides a constant; and it works in the **original, $h$-based Planck units, exclusively** - Planck's own 1899 set, not the reduced set built on $h/(2\pi)$ - because the corpus never writes the barred letter and never absorbs the $2\pi$, so a set anchored on $h/(2\pi)$ would hide the $2\pi$ one layer below the text.
 
-The article states conventions only. The elements of the algebra, with the glyph catalogue, are in the companion article *Physics Units and Common Elements Conventions*.
+The article states conventions only. The elements of the algebra, with the glyph catalogue, are in the companion article *Common Elements Conventions*.
 
 ## Part I. The Physics Units
 
