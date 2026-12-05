@@ -262,13 +262,13 @@ $$
 
 Every gamma is a single basis operator. The single basis operators are the pure tensors; they form the seven-dimensional cone $\ell(M)\le1$, and a general element of the algebra is a sum of at most four of them.
 
-**The relations, and where the signs come from.** With $\varepsilon=(1,-1,-1,-1)$,
+**The relations, and where the signs come from.** With $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$,
 $$
 \begin{aligned}
 \{\gamma_{\imath},\gamma_{\jmath}\}&=2\varepsilon_{\imath}\delta_{{\imath}{\jmath}}I_4, & \gamma_0^2&=I_4, & \gamma_1^2=\gamma_2^2=\gamma_3^2&=-I_4,\\
 \{\gamma_{\imath},\gamma_5\}&=0, & \gamma_5^2&=I_4.
 \end{aligned},
-\qquad \varepsilon=(1,-1,-1,-1),$$
+\qquad \varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),$$
 Each entry is the basis operator rule with $i^2=-1$ and $\vec e_k^{\,2}=-e_t$. The first pair, for instance,
 $$
 \begin{aligned}

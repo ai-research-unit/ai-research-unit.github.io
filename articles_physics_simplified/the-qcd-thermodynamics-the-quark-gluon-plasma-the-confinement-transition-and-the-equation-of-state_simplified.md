@@ -20,7 +20,7 @@ In pure gauge theory with $N_c=3$ the transition is first order and the Polyakov
 The chiral and deconfinement crossovers coincide; the category records the coincidence and does not explain it.
 
 ### 5. The equation of state
-The informative quantity is $\Delta=(\epsilon-3p)/T^4$: zero for a conformal gas, peaking near the crossover, falling slowly to the Stefan–Boltzmann limit. Both limits are exact; the middle is numerical.
+The informative quantity is $\Delta=(\varepsilon_{\mathrm{den}}-3p)/T^4$: zero for a conformal gas, peaking near the crossover, falling slowly to the Stefan–Boltzmann limit. Both limits are exact; the middle is numerical.
 
 ### 6. The named gap
 Density and flow come from the block chart; pressure does not. Pressure is a response of the partition function to a change of volume, and the category has no partition function of its own.

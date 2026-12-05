@@ -42,8 +42,8 @@ For massless bosons,
 
 $$
 P=\frac{\pi^2}{90}gT^4,\qquad
-\epsilon=\frac{\pi^2}{30}gT^4,\qquad
-P=\frac13\epsilon .
+\varepsilon_{\mathrm{den}}=\frac{\pi^2}{30}gT^4,\qquad
+P=\frac13\varepsilon_{\mathrm{den}} .
 $$
 
 ### 6. The entropy
@@ -77,7 +77,7 @@ It does not add a collision term or a chemical potential for a conserved charge.
 ## The Checks
 
 The partition check: factorised. The statistics check: three. The temperature check: one. The KMS check: satisfied.
-The equation-of-state check: $P=\epsilon/3$.
+The equation-of-state check: $P=\varepsilon_{\mathrm{den}}/3$.
 
 ## The Bottom Line
 

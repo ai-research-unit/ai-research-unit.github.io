@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;u_{\imath}=\frac{\partial_{\imath}\xi}{\sqrt{(\partial\xi)^{2}}},\qquad \epsilon=\tfrac12 n^{2}+V,\qquad p=\tfrac12 n^{2}-V,\qquad n^{2}=(\partial\xi)^{2},\qquad \omega_{\imath\jmath}=0.\;}
+\boxed{\;u_{\imath}=\frac{\partial_{\imath}\xi}{\sqrt{(\partial\xi)^{2}}},\qquad \varepsilon_{\mathrm{den}}=\tfrac12 n^{2}+V,\qquad p=\tfrac12 n^{2}-V,\qquad n^{2}=(\partial\xi)^{2},\qquad \omega_{\imath\jmath}=0.\;}
 $$
 
 Two statements, and the second is the rung's mark. The real scalar's stress is a **perfect fluid** wherever the gradient is timelike: the flow is the gradient's direction, the energy density and pressure are the two combinations of the gradient's norm and the potential, and **the vorticity vanishes identically** because the velocity is a gradient. But the fluid has no conserved particle number: the density is the energy, and the equation that plays continuity's role is the scalar field equation, not a conservation law.
@@ -47,7 +47,7 @@ in the corpus's inertia $(+,-,-,-)$, so that $(\partial\xi)^{2}=\dot\xi^{2}-\lve
 $$
 n^{2}=(\partial\xi)^{2}>0,\qquad
 u_{\imath}=\frac{\partial_{\imath}\xi}{n},\qquad
-\epsilon=\tfrac12 n^{2}+V,\qquad
+\varepsilon_{\mathrm{den}}=\tfrac12 n^{2}+V,\qquad
 p=\tfrac12 n^{2}-V.
 $$
 
@@ -75,17 +75,17 @@ $$
 The split is along and orthogonal to the flow. Along the flow is the energy equation,
 
 $$
-u^{\imath}\partial_{\imath}\epsilon+(\epsilon+p)\partial_{\imath}u^{\imath}=0,
+u^{\imath}\partial_{\imath}\varepsilon_{\mathrm{den}}+(\varepsilon_{\mathrm{den}}+p)\partial_{\imath}u^{\imath}=0,
 $$
 
 and orthogonal to it is the Euler equation,
 
 $$
-(\epsilon+p)\,u^{\imath}\partial_{\imath}u_{\jmath}
+(\varepsilon_{\mathrm{den}}+p)\,u^{\imath}\partial_{\imath}u_{\jmath}
 =-\Bigl(\partial_{\jmath}p+u_{\jmath}\,u^{\imath}\partial_{\imath}p\Bigr).
 $$
 
-The force is the pressure gradient projected orthogonal to the flow, and there is no other force. The potential enters through $p$ and $\epsilon$; a spatially varying $\xi$ gives a pressure gradient even when the kinetic term is uniform.
+The force is the pressure gradient projected orthogonal to the flow, and there is no other force. The potential enters through $p$ and $\varepsilon_{\mathrm{den}}$; a spatially varying $\xi$ gives a pressure gradient even when the kinetic term is uniform.
 
 The continuity equation is not a conservation of number. There is no current $n u^{\imath}$ that is conserved: its divergence is
 
@@ -102,12 +102,12 @@ The two equations are not independent of the field. The energy equation and the 
 The pressure is a function of two variables, not one.
 
 $$
-p=p(\epsilon,\xi)=\epsilon-2V(\xi),
+p=p(\varepsilon_{\mathrm{den}},\xi)=\varepsilon_{\mathrm{den}}-2V(\xi),
 \qquad
-w=\frac{p}{\epsilon}=1-\frac{2V}{\epsilon}.
+w=\frac{p}{\varepsilon_{\mathrm{den}}}=1-\frac{2V}{\varepsilon_{\mathrm{den}}}.
 $$
 
-For a fixed potential, the pair $(\epsilon,p)$ traces a curve parametrised by $n^{2}$; for a fixed $\epsilon$, $p$ still depends on $\xi$. Two fluid elements with the same energy density and different field values have different pressures, so **the fluid is not barotropic** and the equation of state is a surface and not a line.
+For a fixed potential, the pair $(\varepsilon_{\mathrm{den}},p)$ traces a curve parametrised by $n^{2}$; for a fixed $\varepsilon_{\mathrm{den}}$, $p$ still depends on $\xi$. Two fluid elements with the same energy density and different field values have different pressures, so **the fluid is not barotropic** and the equation of state is a surface and not a line.
 
 The interval is the thermodynamics'.
 
@@ -117,7 +117,7 @@ $$
 
 with $w=-1$ at the potential's dominance, $w=+1$ at the kinetic dominance, and $w=0$ at $n^{2}=2V$. The classical band's interval has no zero-point sum, and the endpoints are the two limits of the same field, not two different fields.
 
-The sound speed is not the ratio $p/\epsilon$. For a canonical scalar the adiabatic sound speed is $c_{s}^{2}=1$ in the short-wavelength limit, because the kinetic term is canonical; the background's $p/\epsilon$ sweeps the interval and is not a propagation speed. The article states the distinction to keep the two uses apart.
+The sound speed is not the ratio $p/\varepsilon_{\mathrm{den}}$. For a canonical scalar the adiabatic sound speed is $c_{s}^{2}=1$ in the short-wavelength limit, because the kinetic term is canonical; the background's $p/\varepsilon_{\mathrm{den}}$ sweeps the interval and is not a propagation speed. The article states the distinction to keep the two uses apart.
 
 ## The Non-Quantum Limit
 
@@ -131,23 +131,23 @@ The corpus's quantum potential is a stress and not a pressure. Its divergence is
 
 Four configurations, and the first is the fluid's only homogeneous solution.
 
-*The homogeneous rolling field.* $\xi=\xi(t)$, $\nabla\xi=0$. Then $n=\dot\xi$, $\epsilon=\tfrac12\dot\xi^{2}+V$, $p=\tfrac12\dot\xi^{2}-V$, and the field equation is $\ddot\xi+V'(\xi)=0$. The fluid is at rest in the comoving frame, its flow is $u=e_{t}$, and its equation of state sweeps the interval as $\dot\xi$ falls. This is the band's scalar condensate, and it is the fluid solution.
+*The homogeneous rolling field.* $\xi=\xi(t)$, $\nabla\xi=0$. Then $n=\dot\xi$, $\varepsilon_{\mathrm{den}}=\tfrac12\dot\xi^{2}+V$, $p=\tfrac12\dot\xi^{2}-V$, and the field equation is $\ddot\xi+V'(\xi)=0$. The fluid is at rest in the comoving frame, its flow is $u=e_{t}$, and its equation of state sweeps the interval as $\dot\xi$ falls. This is the band's scalar condensate, and it is the fluid solution.
 
 *The static field.* $\xi=\xi(\vec r)$, $\dot\xi=0$. The gradient is spacelike, so there is no unit timelike $u$ and **the perfect-fluid reading is not available**; the stress is a pure pressure gradient and the configuration is the central scalar's Yukawa field. The chart is defined only where the gradient is timelike, and this configuration is outside it.
 
 *The massless plane wave.* $\xi=\xi_{0}\cos(k\cdot x)$ with $k^{2}=0$. The gradient is null everywhere, so $n^{2}=0$ and **the perfect-fluid chart is not defined**; the stress is a null dust, $T_{\imath\jmath}\propto k_{\imath}k_{\jmath}$, which carries no rest frame and no pressure, and the wave is the chart's boundary.
 
-*The massive plane wave.* $k^{2}=m^{2}>0$: the gradient is timelike except on the nodes, where it vanishes; **the chart is defined patchwise** and the stress is a perfect fluid with $\epsilon$ and $p$ oscillating between the nodes.
+*The massive plane wave.* $k^{2}=m^{2}>0$: the gradient is timelike except on the nodes, where it vanishes; **the chart is defined patchwise** and the stress is a perfect fluid with $\varepsilon_{\mathrm{den}}$ and $p$ oscillating between the nodes.
 
 No generic solution is known. The field equation is nonlinear for a non-quadratic potential, and the fluid's two projections are not integrable in closed form.
 
 ## Checks
 
 1. The flow is $u=\partial\xi/n$ and the vorticity vanishes identically.
-2. $\epsilon=\tfrac12 n^{2}+V$ and $p=\tfrac12 n^{2}-V$; $w\in[-1,+1]$ for $V\ge0$.
+2. $\varepsilon_{\mathrm{den}}=\tfrac12 n^{2}+V$ and $p=\tfrac12 n^{2}-V$; $w\in[-1,+1]$ for $V\ge0$.
 3. The stress's conservation is the field equation; the energy and Euler equations are its two projections.
 4. The current $n u$ is not conserved: its divergence is the field equation's right side.
-5. The pressure depends on $\xi$ as well as $\epsilon$; the fluid is not barotropic.
+5. The pressure depends on $\xi$ as well as $\varepsilon_{\mathrm{den}}$; the fluid is not barotropic.
 6. The static field has a spacelike gradient and no fluid reading; the massless plane wave is a null dust and the massive one is a patchwise perfect fluid.
 7. The non-quantum pair is the quantum pair with $Q=0$; the real scalar has no phase.
 
@@ -170,9 +170,9 @@ There is no conserved particle number and no phase. The scalar's continuity is t
 | $\xi$ | the real central scalar |
 | $n^{2}=(\partial\xi)^{2}$ | the gradient's norm |
 | $u_{\imath}=\partial_{\imath}\xi/n$ | the flow |
-| $\epsilon=\tfrac12 n^{2}+V$ | the energy density |
+| $\varepsilon_{\mathrm{den}}=\tfrac12 n^{2}+V$ | the energy density |
 | $p=\tfrac12 n^{2}-V$ | the pressure |
-| $w=p/\epsilon$ | the equation-of-state parameter |
+| $w=p/\varepsilon_{\mathrm{den}}$ | the equation-of-state parameter |
 | $Q$ | the quantum potential, absent in the classical band |
 
 ## Further Reading

@@ -114,9 +114,9 @@ The equation of state relates the pressure, the energy and the temperature.
 $$
 P=\frac{\pi^2}{90}gT^4,
 \qquad
-\epsilon=\frac{\pi^2}{30}gT^4,
+\varepsilon_{\mathrm{den}}=\frac{\pi^2}{30}gT^4,
 \qquad
-P=\frac13\epsilon .
+P=\frac13\varepsilon_{\mathrm{den}} .
 $$
 
 **Massive carriers.** For a massive gas, the pressure and the energy are
@@ -124,7 +124,7 @@ $$
 $$
 P=gT\int\frac{\mathrm d^3k}{(2\pi)^3}\ln\left(1-e^{-\beta\omega_k}\right),
 \qquad
-\epsilon=g\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{\omega_k}{e^{\beta\omega_k}-1}.
+\varepsilon_{\mathrm{den}}=g\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{\omega_k}{e^{\beta\omega_k}-1}.
 $$
 
 The equation of state is the gas's thermodynamic content. The free layer's equation of state is exact, because the
@@ -171,7 +171,7 @@ The difference is the vertex.
 
 **The KMS check.** The thermal state satisfies the KMS condition. The check is the trace.
 
-**The equation-of-state check.** The pressure and the energy satisfy $P=\epsilon/3$ for massless carriers. The check is
+**The equation-of-state check.** The pressure and the energy satisfy $P=\varepsilon_{\mathrm{den}}/3$ for massless carriers. The check is
 the integral.
 
 ## The Gas Ledger
@@ -199,7 +199,7 @@ the statement that the free layer is in a thermal state, and the three statistic
 | $\beta$ | the inverse temperature |
 | $n_k$ | the occupation number |
 | $P$ | the pressure |
-| $\epsilon$ | the energy density |
+| $\varepsilon_{\mathrm{den}}$ | the energy density |
 | $S$ | the entropy |
 
 ## Further Reading

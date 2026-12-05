@@ -23,7 +23,7 @@ Order zero is not only a mass shell, and that is the family's characteristic sta
 
 The parent is honest about how much of that is a result, and this article repeats the honesty. The mass-shell relation $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$ is, in the parent's words, *a restatement and not a result*: the hypothesis defines $\tilde\Upsilon_\Phi$ as $ik_m$ times an invertible element, so the conclusion repeats the definition. What survives the objection is the geometric content, and that content is what the limit uses.
 
-The frame's ordering is a hypothesis and it is stated here as one. The scale's derivative is order $\epsilon$ by the criterion; the boost's must be too, because the velocity field of a slowly varying fluid varies on the fluid's own length. The rotor's is order one for a different reason: the spin changes only as the momentum changes, since a boost and a rotor that are functions of $\tilde\Upsilon_\Phi$ change at the rate $\tilde\Upsilon_\Phi$ changes, and that rate is order one. No article in the corpus states either assignment, and this one states both.
+The frame's ordering is a hypothesis and it is stated here as one. The scale's derivative is order $\varepsilon_{\mathrm{ad}}$ by the criterion; the boost's must be too, because the velocity field of a slowly varying fluid varies on the fluid's own length. The rotor's is order one for a different reason: the spin changes only as the momentum changes, since a boost and a rotor that are functions of $\tilde\Upsilon_\Phi$ change at the rate $\tilde\Upsilon_\Phi$ changes, and that rate is order one. No article in the corpus states either assignment, and this one states both.
 
 What the article establishes, in five sentences. The logarithmic derivative is exact and its four brackets are the parent's. The limit assigns order zero to the phase bracket and order one to the other three, and order zero of the equation is the algebraic frame system plus the mass shell. Order one carries three transport laws — the continuity equation, the velocity's transport, and the spin's transport — and the last two are the Lorentz force and the precession. The current and the spin are exact in the parent and the limit does not touch them: $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ and $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{h}{4\pi}i\hat s$. The equation is first order, so the family has no amplitude-curvature term, and its order-two content is the product of two order-one brackets, of which the scalar part reproduces the Klein–Gordon quantum potential on iteration and the spin-dependent part is not derived anywhere in the corpus.
 
@@ -31,7 +31,7 @@ What is not new. The semiclassical Dirac equation's WKB structure, the polarisat
 
 The restriction. The complete polar decomposition exists only for an $N$-regular element, $N(\tilde\Xi)\neq0$, and the parent's boxed statement says so. The limit is defined on that domain and nowhere else, and a node is where both the word and the spin's axis lose their meaning.
 
-Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$ and the boost and rotor real units; $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$; $\tilde\Upsilon_\Phi=i(\frac{E}{h\,c})e_{t}+\frac{\vec p}{h}$; $\tilde P_\Phi=imc\,\tilde U_{\Psi,\mathrm b}^{-2}$ and $\tilde V_\Phi=\tilde P_\Phi/m=\gamma(ic\,e_{t}+\vec v)$; $\nu_m=\frac{mc}{h}$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$ and $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$.
+Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$ and the boost and rotor real units; $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$; $\tilde\Upsilon_\Phi=i(\frac{E}{h\,c})e_{t}+\frac{\vec p}{h}$; $\tilde P_\Phi=imc\,\tilde U_{\Psi,\mathrm b}^{-2}$ and $\tilde V_\Phi=\tilde P_\Phi/m=\gamma(ic\,e_{t}+\vec v)$; $\nu_m=\frac{mc}{h}$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ with $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$ and $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$.
 
 ## The Word and the Four Brackets
 
@@ -72,7 +72,7 @@ The structure that matters for the limit. The first bracket is a gradient of a s
 
 ## The Ordering
 
-The criterion. $\epsilon=1/(2\pi\nu_{\Phi}L)$, one power per derivative of a slowly varying quantity, with the phase the only fast one. The table is the article's premise.
+The criterion. $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$, one power per derivative of a slowly varying quantity, with the phase the only fast one. The table is the article's premise.
 
 | bracket | order | reason |
 |---|---|---|
@@ -206,7 +206,7 @@ Order two is not a term of this equation at all: it is first order, so the quadr
 | $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$ | The boost's inverse square; the chiral link |
 | $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ | The current, exact |
 | $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{h}{4\pi}i\hat s$, $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | The spin, exact |
-| $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The parameter; one power per derivative of a slow quantity |
+| $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ | The parameter; one power per derivative of a slow quantity |
 | $Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The scalar quantum potential |
 
 ## Further Reading

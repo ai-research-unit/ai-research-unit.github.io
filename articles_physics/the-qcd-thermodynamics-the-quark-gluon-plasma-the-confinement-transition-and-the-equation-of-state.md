@@ -18,7 +18,7 @@ a change of variables, and the equation of state is what shows the change.
 ## From the Fluid to the Substance
 
 **The closure.** The fluid equations of the previous article are conservation laws with an undetermined pressure. The
-thermodynamic closure supplies $p=p(\epsilon,n)$ and, with it, a temperature and an entropy current. The system then
+thermodynamic closure supplies $p=p(\varepsilon_{\mathrm{den}},n)$ and, with it, a temperature and an entropy current. The system then
 closes: energy-momentum conservation, charge conservation, and an equation of state are three equations for three
 unknowns.
 
@@ -78,7 +78,7 @@ the finite-temperature pure-gauge theory, and it is the reason the transition ca
 ## The Equation of State
 
 **The quantities.** Pressure, energy density, entropy density and the trace anomaly
-$\Delta=(\epsilon-3p)/T^4$. The last is the most informative: a conformal gas has $\Delta=0$, so $\Delta$ measures
+$\Delta=(\varepsilon_{\mathrm{den}}-3p)/T^4$. The last is the most informative: a conformal gas has $\Delta=0$, so $\Delta$ measures
 exactly how far the plasma is from a gas of free massless particles.
 
 **The shape.** $\Delta$ rises from zero at low temperature, peaks near the crossover at a value of order unity, and
@@ -187,7 +187,7 @@ $T_c$ and to a tenth by $T=1.2T_c$. The fall is the chiral restoration, and its 
 $1.5T_c$ in the renormalised convention. The rise is slower than the condensate's fall, which is why the two
 susceptibilities' peaks are close but not identical.
 
-**The trace anomaly's peak.** $\Delta=(\epsilon-3p)/T^4$ peaks near $1.1T_c$ at a value of about $4$, which is the
+**The trace anomaly's peak.** $\Delta=(\varepsilon_{\mathrm{den}}-3p)/T^4$ peaks near $1.1T_c$ at a value of about $4$, which is the
 statement that the interaction's contribution to the pressure is largest just above the transition. The peak is the
 lattice's most striking thermodynamic feature and it has no perturbative explanation.
 
@@ -196,7 +196,7 @@ for $N_f=2$ and first order for $N_f=3$, and which the physical quark masses pla
 
 ## The Equation of State, in a Table
 
-**The three quantities.** $\epsilon/T^4$, $p/T^4$ and $s/T^3$ with $s=(\epsilon+p)/T$. Two are independent, and the
+**The three quantities.** $\varepsilon_{\mathrm{den}}/T^4$, $p/T^4$ and $s/T^3$ with $s=(\varepsilon_{\mathrm{den}}+p)/T$. Two are independent, and the
 third follows from the thermodynamic identity.
 
 **The shape at low temperature.** A pion gas: $p/T^4=3\pi^2/90\approx0.33$, rising as more species are excited. The
@@ -208,11 +208,11 @@ approached from below with the $\alpha_s$ corrections. The approach is slow and 
 **The interpolation.** No analytic formula covers the crossover. The lattice's tabulated equation of state is the
 category's input for the hydrodynamic simulations, and the parametrisations in use are fits to it.
 
-**The speed of sound.** $c_s^2=\mathrm dp/\mathrm d\epsilon$ falls through a minimum near $T_c$ at about $0.15$ and
+**The speed of sound.** $c_s^2=\mathrm dp/\mathrm d\varepsilon_{\mathrm{den}}$ falls through a minimum near $T_c$ at about $0.15$ and
 rises toward $1/3$. The dip is the softest-point signature and it is measured in heavy-ion collisions through the
 flow's harmonic structure.
 
-**The trace anomaly's integral.** $\int_0^\infty\mathrm dT\,\Delta/T=\epsilon-3p$'s integral is related to the
+**The trace anomaly's integral.** $\int_0^\infty\mathrm dT\,\Delta/T=\varepsilon_{\mathrm{den}}-3p$'s integral is related to the
 vacuum's energy, and the statement is the equation of state's sum rule. The lattice's $\Delta$ satisfies it.
 
 **Why the table is in this article and not in the fluid one.** Because the table is a closure: the fluid article
@@ -230,7 +230,7 @@ measured and lattice values sit near the bound, and the proximity is the categor
 plasma's perfection.
 
 **The bulk viscosity.** $\zeta$ vanishes for a conformal fluid and is nonzero for QCD because the trace anomaly is
-nonzero. The relation $\zeta\propto(\epsilon-3p)$'s deviation is the statement, and the bulk viscosity's peak near
+nonzero. The relation $\zeta\propto(\varepsilon_{\mathrm{den}}-3p)$'s deviation is the statement, and the bulk viscosity's peak near
 $T_c$ is the softest-point signature.
 
 **The conductivity.** The quark-number and colour conductivities are transport coefficients of the plasma and are
@@ -262,7 +262,7 @@ $\mathbb Z_3$ transformation multiplies $L$ by $z$. The check is the symmetry's 
 computed and the dip is measured.
 
 **The consistency check with the fluid article.** The closure this article supplies satisfies the conservation laws of
-the fluid article's charts, and the variables are the same. The check is that the equation of state's $\epsilon$ and $p$
+the fluid article's charts, and the variables are the same. The check is that the equation of state's $\varepsilon_{\mathrm{den}}$ and $p$
 are the charts' $T_{00}$ and $\tfrac13T_{ii}$ in equilibrium.
 
 **The consistency check with the effective theory.** Below $T_c$ the equation of state is the pion gas's, which is the
@@ -272,11 +272,11 @@ chiral Lagrangian's free limit. The check is that the two descriptions' low-temp
 
 | Symbol | Meaning |
 |---|---|
-| $p$, $\epsilon$, $s$ | pressure, energy density, entropy density |
+| $p$, $\varepsilon_{\mathrm{den}}$, $s$ | pressure, energy density, entropy density |
 | $T_c$ | pseudocritical temperature |
 | $L$ | Polyakov loop |
 | $\langle\bar qq\rangle$ | chiral condensate |
-| $\Delta$ | trace anomaly, $(\epsilon-3p)/T^4$ |
+| $\Delta$ | trace anomaly, $(\varepsilon_{\mathrm{den}}-3p)/T^4$ |
 | $c_s$ | speed of sound |
 | $\eta$, $\zeta$ | shear and bulk viscosities |
 | $N_f$ | flavour number |

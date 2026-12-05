@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;A_{\imath}=\varrho u_{\imath},\qquad \partial_{\imath}(\varrho u_{\imath})=0,\qquad \text{Euler}=\text{the part orthogonal to }u,\qquad \epsilon=p=\tfrac12m^{2}\varrho^{2},\qquad c_{s}=c.\;}
+\boxed{\;A_{\imath}=\varrho u_{\imath},\qquad \partial_{\imath}(\varrho u_{\imath})=0,\qquad \text{Euler}=\text{the part orthogonal to }u,\qquad \varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}\varrho^{2},\qquad c_{s}=c.\;}
 $$
 
 Two statements, and the second is the rung's mark. The Proca chart is a density and a direction, and its fluid equations are exact: **continuity is the Lorenz condition**, which is the divergence of the field equation, and the Euler equation is the part of the field equation orthogonal to the flow, whose only force is the density gradient. The equation of state is stiff and barotropic, and the baroclinic torque vanishes identically. There is no phase and therefore no guidance equation: the field is the current, and the current's direction is the velocity.
@@ -75,9 +75,9 @@ The part of the field equation orthogonal to the flow is the acceleration law.
 
 $$
 u^{\imath}\partial_{\imath}u_{\jmath}
-=-\frac{1}{\epsilon+p}\Bigl(\partial_{\jmath}p+u_{\jmath}\,u^{\imath}\partial_{\imath}p\Bigr),
+=-\frac{1}{\varepsilon_{\mathrm{den}}+p}\Bigl(\partial_{\jmath}p+u_{\jmath}\,u^{\imath}\partial_{\imath}p\Bigr),
 \qquad
-p=\epsilon=\tfrac12m^{2}\varrho^{2},
+p=\varepsilon_{\mathrm{den}}=\tfrac12m^{2}\varrho^{2},
 $$
 
 with the bracket the gradient projected orthogonal to the flow. The force is the gradient of the pressure over the enthalpy, and **there is no other force**: no charge, no spin, no baroclinic term.
@@ -105,13 +105,13 @@ $$
 Its stress is isotropic and its coefficient is a function of $\varrho$ alone, so the stress is a perfect fluid's with
 
 $$
-\epsilon=p=\tfrac12m^{2}\varrho^{2},\qquad
-c_{s}^{2}=\frac{\mathrm{d}p}{\mathrm{d}\epsilon}=1.
+\varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}\varrho^{2},\qquad
+c_{s}^{2}=\frac{\mathrm{d}p}{\mathrm{d}\varepsilon_{\mathrm{den}}}=1.
 $$
 
-**The fluid is stiff.** The trace is $\epsilon-3p=-m^{2}\varrho^{2}$, so the conformal violation is the mass and nothing else; a massless vector field would have $\epsilon=3p$ and the stress would be traceless. The equation of state is barotropic in $\varrho$ alone, which is why the vector rung is the one with a clean closure and the scalar rung is not.
+**The fluid is stiff.** The trace is $\varepsilon_{\mathrm{den}}-3p=-m^{2}\varrho^{2}$, so the conformal violation is the mass and nothing else; a massless vector field would have $\varepsilon_{\mathrm{den}}=3p$ and the stress would be traceless. The equation of state is barotropic in $\varrho$ alone, which is why the vector rung is the one with a clean closure and the scalar rung is not.
 
-The pressure is not a thermal pressure. It is the mass term read through the stress, and it exists at zero temperature. The thermal article's $\epsilon$ and $p$ are this stress's, and the temperature enters only through the occupation of the modes.
+The pressure is not a thermal pressure. It is the mass term read through the stress, and it exists at zero temperature. The thermal article's $\varepsilon_{\mathrm{den}}$ and $p$ are this stress's, and the temperature enters only through the occupation of the modes.
 
 ## The Constraint in Place of the Third Polarisation
 
@@ -133,7 +133,7 @@ The fluid equations do not need the limit. They hold for every solution of the P
 
 Three configurations, and the first is the only homogeneous one.
 
-*The constant field.* $A_{\imath}=\varrho u_{\imath}$ with $\varrho$ and $u$ constant. The density is uniform, the velocity is constant, the vorticity vanishes, and $\epsilon=p=\tfrac12m^{2}\varrho^{2}$. The fluid is at rest in its own frame and the pressure is the mass term.
+*The constant field.* $A_{\imath}=\varrho u_{\imath}$ with $\varrho$ and $u$ constant. The density is uniform, the velocity is constant, the vorticity vanishes, and $\varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}\varrho^{2}$. The fluid is at rest in its own frame and the pressure is the mass term.
 
 *The plane wave.* $A_{\imath}=A_{0,\imath}\cos(k\cdot x)$ with $k^{2}=m^{2}$. The amplitude oscillates, so $\varrho=\lvert A_{0}\rvert\lvert\cos(k\cdot x)\rvert$; the density vanishes on the wave's nodes and the chart is defined only between them. The velocity is the wave's direction, and the flow is not steady. This is the configuration that shows why the non-quantum limit is patchwise: the amplitude carries the oscillation and the density has nodes.
 
@@ -146,7 +146,7 @@ No static vortex is known. A massive vector field has no topology that would sta
 1. The chart has four parameters and no phase and no rotor.
 2. Continuity is the Lorenz condition, which is the divergence of the antisymmetric field equation.
 3. The Euler equation is the orthogonal projection; the only force is the density gradient.
-4. $\epsilon=p=\tfrac12m^{2}\varrho^{2}$ and $c_{s}=c$; the trace is $-m^{2}\varrho^{2}$.
+4. $\varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}\varrho^{2}$ and $c_{s}=c$; the trace is $-m^{2}\varrho^{2}$.
 5. The baroclinic torque vanishes because $p=p(\varrho)$.
 6. The Hessian has rank three; the third polarisation is constrained.
 7. The non-quantum limit is patchwise and adds no fluid equation.
@@ -170,7 +170,7 @@ The third polarisation is a constraint and the non-quantum limit is patchwise. T
 | $A_{\imath}=\varrho u_{\imath}$ | the field, which is the current |
 | $\varrho,u_{\imath}$ | the density and the unit direction |
 | $\Gamma_{\imath}$ | the boost's connection |
-| $\epsilon,p$ | $\tfrac12m^{2}\varrho^{2}$ |
+| $\varepsilon_{\mathrm{den}},p$ | $\tfrac12m^{2}\varrho^{2}$ |
 | $c_{s}$ | the sound speed, $c$ |
 | $\nu_m$ | $mc/h$ |
 

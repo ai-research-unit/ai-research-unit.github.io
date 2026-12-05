@@ -18,7 +18,7 @@ In the Klein–Gordon and Proca families the limit is the deletion of one term �
 
 Every velocity enters linearly, so $\mathcal{L}=A_x(q)\dot q^{x}-U(q)$ with the eight coordinates $q=(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rpd}},\text{two angles of }\vec u_{\mathrm b},\text{three of }\tilde u_{\mathrm r})$. The eight momenta are the components of $A$, so three of them vanish identically and the Hessian vanishes identically: no velocity is recoverable from a momentum. The Euler–Lagrange equations are $\Omega_{xy}\dot q^{y}=\partial_x U$ with $\Omega=\mathrm{d}A$, a closed and degenerate two-form.
 
-The vanishing momenta are the primary constraints, and their equations are the algebraic conditions — the mass shell and the polarisation of the frame. The flow $\Omega\dot q=\mathrm{d}U$ is first order in the coordinates and it transports the density, the velocity and the spin. The limit is therefore the split of one first-order system into constraints and flow, and the parameter $\epsilon$ is what separates them.
+The vanishing momenta are the primary constraints, and their equations are the algebraic conditions — the mass shell and the polarisation of the frame. The flow $\Omega\dot q=\mathrm{d}U$ is first order in the coordinates and it transports the density, the velocity and the spin. The limit is therefore the split of one first-order system into constraints and flow, and the parameter $\varepsilon_{\mathrm{ad}}$ is what separates them.
 
 What the article does not claim. It does not claim that the action truncates, because it does not; and it does not claim that a quantum potential emerges from the action, because there is none to emerge: **the Dirac equation is first order, so the amplitude's curvature is not a term of this theory.** A variational treatment that promised a discarded term would be describing a different family.
 
@@ -28,7 +28,7 @@ The first-order Lagrangian form of the Dirac equation, its primary constraints, 
 
 The word exists where $N(\tilde\Xi)\neq0$, and the action is written for the central class's complement — the eight parameters with the frame. The limit is defined on that domain.
 ## Conventions
-The conventions are restated here so that every sign below is checkable from this page alone. Those of the variational polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the complete polar decomposition $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$; $\nu_m=\frac{mc}{h}$; $\vec\omega_{\mathrm r}$ the rotor's body angular velocity; $\hat n_{\mathrm{rot}}$ its axis; $\mathcal V$ the mass function of the frame; $\epsilon=1/(2\pi\nu_{\Phi}L)$.
+The conventions are restated here so that every sign below is checkable from this page alone. Those of the variational polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the complete polar decomposition $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$; $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$; $\nu_m=\frac{mc}{h}$; $\vec\omega_{\mathrm r}$ the rotor's body angular velocity; $\hat n_{\mathrm{rot}}$ its axis; $\mathcal V$ the mass function of the frame; $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$.
 ## The Action in the Non-Quantum Limit: The One-Form
 
 $$
@@ -148,7 +148,7 @@ The Legendre transform of a first-order action is $E=U$, because $p\dot q=A\dot 
 
 *The mass term's direction is the polarisation.* The one object that a naive reading would take as a free choice — the spin's axis — is fixed by the requirement that the mass bilinear not vanish.
 
-*No discarded term and therefore no accuracy estimate.* There is nothing to size, so the variational route cannot say how good the limit is. The equation route's statement that the corrections are order $\epsilon$ has no variational counterpart here, and that is not a defect of the treatment: for a first-order equation there is no amplitude-curvature term whose size could be the measure.
+*No discarded term and therefore no accuracy estimate.* There is nothing to size, so the variational route cannot say how good the limit is. The equation route's statement that the corrections are order $\varepsilon_{\mathrm{ad}}$ has no variational counterpart here, and that is not a defect of the treatment: for a first-order equation there is no amplitude-curvature term whose size could be the measure.
 
 *No quantum potential.* The corpus's other families discard one and could in principle recover it as a term of the action. Here it is absent by construction, and the statements the corpus makes about it in this family are statements about the iterated equation.
 
@@ -173,7 +173,7 @@ The price is exact: with no discarded term there is no accuracy estimate, and wi
 | $\mathcal V$ | The mass function of the frame, independent of $\varrho$ and $\theta_{\mathrm{pha}}$ |
 | $i\vec v$ | The fixed direction, transverse to $\vec e_z$, that the mass term requires |
 | $\Omega=\mathrm{d}A$ | The closed, degenerate two-form |
-| $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The parameter of the ordering |
+| $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ | The parameter of the ordering |
 ## Further Reading
 - [The Lagrangian and the Dirac Equation in Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-lagrangian-and-the-dirac-equation-in-polar-variables.html), the parent: the action, the one-form, the mass term's fixed direction and Takabayasi's multipliers.
 - [The Dirac Equation in the Non-Quantum Limit](the-dirac-equation-in-the-non-quantum-limit.html), the companion: the four brackets, the algebraic frame and the three transport laws.

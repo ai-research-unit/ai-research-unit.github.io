@@ -30,7 +30,7 @@ only. The ordinary divergence fails, and the case has no condensate whose charge
 
 ### 5. The equation of state
 
-Radiation-like at tree level, $p=\epsilon/3$; the trace vanishes at tree level and is the anomaly's, with
+Radiation-like at tree level, $p=\varepsilon_{\mathrm{den}}/3$; the trace vanishes at tree level and is the anomaly's, with
 $b_{0}=12$, at one loop.
 
 ### 6. The complement

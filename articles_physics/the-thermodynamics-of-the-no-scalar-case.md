@@ -13,7 +13,7 @@ version of this article</a>
 
 $$
 \boxed{\;46=30+16\ \text{states},\qquad g_{*}=30+\tfrac78\cdot16=44,\qquad
-p=\frac{\epsilon}{3},\qquad \text{tr}\,T^{\imath}_{\ \imath}=\frac{b_{0}}{32\pi^{2}}F^{2}\ \text{at one loop}.\;}
+p=\frac{\varepsilon_{\mathrm{den}}}{3},\qquad \text{tr}\,T^{\imath}_{\ \imath}=\frac{b_{0}}{32\pi^{2}}F^{2}\ \text{at one loop}.\;}
 $$
 
 The case's bath is fifteen gauge bosons and four Dirac fields: thirty gauge polarisations and sixteen fermion
@@ -50,7 +50,7 @@ potential,
 
 $$
 p=\frac{\pi^{2}}{90}g_{*}T^{4},\qquad
-\epsilon=\frac{\pi^{2}}{30}g_{*}T^{4}=3p,\qquad
+\varepsilon_{\mathrm{den}}=\frac{\pi^{2}}{30}g_{*}T^{4}=3p,\qquad
 s=\frac{2\pi^{2}}{45}g_{*}T^{3},\qquad
 \frac{s}{g_{*}T^{3}}=\frac{2\pi^{2}}{45}\approx0.4386 .
 $$
@@ -61,7 +61,7 @@ thing the case changes is the $g_{*}$ in front.
 **The case's numbers.** With $g_{*}=44$,
 
 $$
-p\approx4.825\,T^{4},\qquad \epsilon\approx14.48\,T^{4},\qquad s\approx19.30\,T^{3},
+p\approx4.825\,T^{4},\qquad \varepsilon_{\mathrm{den}}\approx14.48\,T^{4},\qquad s\approx19.30\,T^{3},
 $$
 
 against the parent's $g_{*}=60$, which gives $6.580$, $19.74$ and $26.32$. The case's bath is $11/15$ of the
@@ -102,7 +102,7 @@ potential is named because its absence would be an error and its presence is a c
 
 ## The Equation of State
 
-**The tree-level statement.** $p=\epsilon/3$: radiation-like, as for any gas of massless fields in four
+**The tree-level statement.** $p=\varepsilon_{\mathrm{den}}/3$: radiation-like, as for any gas of massless fields in four
 dimensions.
 
 **Why it is exact at tree level.** Because every field is massless. There is no mass threshold to break the
@@ -201,11 +201,11 @@ Fluid Equations*'s. And it does not call the case conformal.
 
 1. $46=15\cdot2+4\cdot4$: thirty gauge polarisations and sixteen fermion states.
 2. $g_{*}=30+\tfrac78\cdot16=44$; the parent's $60$ differs by the scalar's sixteen.
-3. $p=\epsilon/3$ at tree level, exact because every field is massless.
+3. $p=\varepsilon_{\mathrm{den}}/3$ at tree level, exact because every field is massless.
 4. The trace vanishes at tree level and is $\frac{b_{0}}{32\pi^{2}}F^{2}$ at one loop with $b_{0}=12$.
 5. The temperature is a boundary condition, not an output of the action.
 6. No phase transition above $M_{\mathrm{VR}}$: no order parameter.
-7. $p=4.825T^{4}$, $\epsilon=14.48T^{4}$, $s=19.30T^{3}$ at $g_{*}=44$; the case is $11/15$ of the parent's bath.
+7. $p=4.825T^{4}$, $\varepsilon_{\mathrm{den}}=14.48T^{4}$, $s=19.30T^{3}$ at $g_{*}=44$; the case is $11/15$ of the parent's bath.
 8. One chemical potential, $\mu_{V}$, because $\mathrm{U}(1)_{V}$ is the only exact charge.
 9. $b_{0}/(32\pi^{2})=3.80\times10^{-2}$; the parent's $3.59\times10^{-2}$; the ratio is $18/17$.
 
@@ -225,7 +225,7 @@ temperature below $M_{\mathrm{VR}}$.
 | --- | --- |
 | $46$ | the degrees of freedom: $30+16$ |
 | $g_{*}=44$ | the thermal weight: $30+\tfrac78\cdot16$ |
-| $p=\epsilon/3$ | the tree-level equation of state |
+| $p=\varepsilon_{\mathrm{den}}/3$ | the tree-level equation of state |
 | $\frac{b_{0}}{32\pi^{2}}F^{2}$ | the one-loop trace |
 | $b_{0}=12$ | the coefficient the trace carries |
 

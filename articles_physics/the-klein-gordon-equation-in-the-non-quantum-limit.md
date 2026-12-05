@@ -11,19 +11,19 @@ The parent prints the pair and the mass shell. [The Klein–Gordon Equation in B
 
 What the second order changes against the first-order family, in one paragraph. The Schrödinger article's eikonal is an energy balance: one condition on the three-momentum, produced by a first-order equation in time. Here the eikonal is a normalisation: one condition on the four-momentum, and it says that the flow is a unit timelike vector. The classical object the limit produces is therefore not a particle with a given energy but a congruence of timelike lines, and the difference is the order of the equation and not a choice of analysis.
 
-A second parameter appears, and it is not the first. $\epsilon=1/(2\pi\nu_{\Phi}L)$ measures the scale's gradient against the phase's. But the mass shell is a relation among quantities of size $mc^{2}$, and the shift produced by the quantum potential can be measured against that too, which gives
+A second parameter appears, and it is not the first. $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ measures the scale's gradient against the phase's. But the mass shell is a relation among quantities of size $mc^{2}$, and the shift produced by the quantum potential can be measured against that too, which gives
 
 $$
-\delta=\frac{1}{2\pi\nu_mL}=\frac{h}{2\pi mcL}=\epsilon\,\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\epsilon\,\gamma\beta ,
+\delta=\frac{1}{2\pi\nu_mL}=\frac{h}{2\pi mcL}=\varepsilon_{\mathrm{ad}}\,\frac{2\pi\nu_{\Phi}}{2\pi\nu_m}=\varepsilon_{\mathrm{ad}}\,\gamma\beta ,
 $$
 
 the Compton wavelength over the length on which the scale varies. **$\delta\ll1$ says the amplitude varies slowly on the Compton scale**, and that is the one-particle precondition: the region must be large against the length at which pairs are made.
 
-The two conditions are not the same condition, and the ordering matters. $\delta<\epsilon$ exactly when the particle is non-relativistic, $\lvert\vec p\rvert<mc$, because $\gamma\beta<1$ there; for an ultra-relativistic particle $\delta>\epsilon$. So the semiclassical limit and the one-particle limit are independent, and a statement that takes $\epsilon\to0$ while holding $\gamma\beta$ fixed says nothing about $\delta$. **Both are needed and neither implies the other.**
+The two conditions are not the same condition, and the ordering matters. $\delta<\varepsilon_{\mathrm{ad}}$ exactly when the particle is non-relativistic, $\lvert\vec p\rvert<mc$, because $\gamma\beta<1$ there; for an ultra-relativistic particle $\delta>\varepsilon_{\mathrm{ad}}$. So the semiclassical limit and the one-particle limit are independent, and a statement that takes $\varepsilon_{\mathrm{ad}}\to0$ while holding $\gamma\beta$ fixed says nothing about $\delta$. **Both are needed and neither implies the other.**
 
 The criterion is written on what the equation differentiates. The covariant derivative acts on the phase, so the large number is $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$ and the small one is $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$. In the coupled families the same rule has to be applied to the mechanical momentum; here the potential is absent and the two coincide.
 
-What the article establishes, in five sentences. The parent's pair is exact, and its two lines are ordered differently: the amplitude line is a series whose order-two term is the quantum potential, and the transport line is a divergence and not a series. Order zero is the mass shell, read in the algebra as $\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_m^{2}$, whose characters are straight timelike lines and whose flow is $\vec v=c^{2}\vec p/E$. Order one is the transport equation, which the limit neither produces nor spoils, and which says the current is the density times the four-velocity. Order two is the quantum potential, and its size depends on the denominator chosen: $\delta^{2}$ against the rest energy and $\epsilon^{2}$ against the kinetic energy.
+What the article establishes, in five sentences. The parent's pair is exact, and its two lines are ordered differently: the amplitude line is a series whose order-two term is the quantum potential, and the transport line is a divergence and not a series. Order zero is the mass shell, read in the algebra as $\langle\tilde\Upsilon_\Phi\rangle_{\natural}=-\nu_m^{2}$, whose characters are straight timelike lines and whose flow is $\vec v=c^{2}\vec p/E$. Order one is the transport equation, which the limit neither produces nor spoils, and which says the current is the density times the four-velocity. Order two is the quantum potential, and its size depends on the denominator chosen: $\delta^{2}$ against the rest energy and $\varepsilon_{\mathrm{ad}}^{2}$ against the kinetic energy.
 
 What is not new. The relativistic Madelung pair is Takabayasi's, the mass shell is the parent's, and the quantum potential's density-functional form is standard. Added here: the separation of the criterion from the one-particle ratio $\delta$, the window between them and the statement that neither implies the other, the norm reading of the mass shell as a normalisation rather than an energy balance, and the two denominators of the discarded term's size.
 
@@ -61,20 +61,20 @@ The current is the proper density times the four-velocity, and the charge densit
 
 ## The Two Parameters
 
-The first parameter is the semiclassical one. $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$, and it compares one derivative of the scale with one derivative of the phase.
+The first parameter is the semiclassical one. $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ with $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$, and it compares one derivative of the scale with one derivative of the phase.
 
 The second is the one-particle one. $\delta=1/(2\pi\nu_mL)$, and it compares the amplitude's length with the Compton wavelength. It is the size of the quantum potential against the rest energy, and its smallness is what makes a one-particle reading possible: a region smaller than the Compton wavelength cannot be described by a single particle's wave function.
 
 The order table, with the two columns that matter.
 
-| object | order in $\epsilon$ | order against $m^{2}c^{2}$ | kept by the limit |
+| object | order in $\varepsilon_{\mathrm{ad}}$ | order against $m^{2}c^{2}$ | kept by the limit |
 |---|---|---|---|
 | $\left(\partial S/\partial r'_{t}\right)^{2}-\lvert\nabla S\rvert^{2}$ | $0$ | $1$ | yes |
 | $\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ | $2$ | $\delta^{2}$ | no |
 
-The second column is the reason a reader can be misled. The discarded term is order $\epsilon^{2}$ against the kinetic energy and order $\delta^{2}$ against the rest energy, and it is the same term. A claim that the limit is good at order $\epsilon^{2}$ and a claim that it is good at order $\delta^{2}$ are claims about two different denominators, and only the first is a statement about the phase.
+The second column is the reason a reader can be misled. The discarded term is order $\varepsilon_{\mathrm{ad}}^{2}$ against the kinetic energy and order $\delta^{2}$ against the rest energy, and it is the same term. A claim that the limit is good at order $\varepsilon_{\mathrm{ad}}^{2}$ and a claim that it is good at order $\delta^{2}$ are claims about two different denominators, and only the first is a statement about the phase.
 
-Which denominator is the right one. The mass shell is a difference of two terms, each of size $m^{2}c^{2}$ for a slow particle, so the error of the relation is not the size of the shift against the largest term. Holding $E$ fixed and shifting the right side by $2mQ_{\mathrm{qnt}}$ moves the momentum by $\delta p/p=mQ/p^{2}=Q/(2T_{\mathrm{kin}})\sim\epsilon^{2}/2$. The momentum is what the limit's equations use, and against the momentum the error is $\epsilon^{2}$.
+Which denominator is the right one. The mass shell is a difference of two terms, each of size $m^{2}c^{2}$ for a slow particle, so the error of the relation is not the size of the shift against the largest term. Holding $E$ fixed and shifting the right side by $2mQ_{\mathrm{qnt}}$ moves the momentum by $\delta p/p=mQ/p^{2}=Q/(2T_{\mathrm{kin}})\sim\varepsilon_{\mathrm{ad}}^{2}/2$. The momentum is what the limit's equations use, and against the momentum the error is $\varepsilon_{\mathrm{ad}}^{2}$.
 
 ## Order Zero: the Mass Shell as a Normalisation
 
@@ -147,12 +147,12 @@ Its size has two readings.
 $$
 \frac{\lvert 2mQ_{\mathrm{qnt}}\rvert}{m^{2}c^{2}}=\frac{h^{2}}{(2\pi)^{2} m^{2}c^{2}L^{2}}=\delta^{2},
 \qquad
-\frac{\lvert Q_{\mathrm{qnt}}\rvert}{T_{\mathrm{kin}}}\sim\epsilon^{2} .
+\frac{\lvert Q_{\mathrm{qnt}}\rvert}{T_{\mathrm{kin}}}\sim\varepsilon_{\mathrm{ad}}^{2} .
 $$
 
-The first says the mass shell is undisturbed on scales large against the Compton wavelength. The second says the momentum is undisturbed at order $\epsilon^{2}$. Both are true and they answer different questions, and a reader who uses the first to bound the limit's error in the momentum is bounding the wrong quantity.
+The first says the mass shell is undisturbed on scales large against the Compton wavelength. The second says the momentum is undisturbed at order $\varepsilon_{\mathrm{ad}}^{2}$. Both are true and they answer different questions, and a reader who uses the first to bound the limit's error in the momentum is bounding the wrong quantity.
 
-Where the approximation stops. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ the ratio to the kinetic energy is the Schrödinger article's, $\epsilon^{2}\lvert x^{2}/4\sigma^{2}-1/2\rvert$, which reaches one at $x\simeq2\sigma/\epsilon$. The non-uniformity is the same non-uniformity, and it is a property of the scale's profile and not of the equation's order.
+Where the approximation stops. With $\varrho=\exp(-x^{2}/4\sigma^{2})$ the ratio to the kinetic energy is the Schrödinger article's, $\varepsilon_{\mathrm{ad}}^{2}\lvert x^{2}/4\sigma^{2}-1/2\rvert$, which reaches one at $x\simeq2\sigma/\varepsilon_{\mathrm{ad}}$. The non-uniformity is the same non-uniformity, and it is a property of the scale's profile and not of the equation's order.
 
 ## What the Second Order Changes, and What It Does Not
 
@@ -162,7 +162,7 @@ It does not change the transport equation's status. That equation is exact in bo
 
 It does not remove the defect. The charge density's sign is the energy's sign in the exact pair, and the limit does not touch the exact pair's second line. A limit that removed a defect would be a limit of a different equation. The corpus records the defect and does not repair it here.
 
-It does not produce a non-relativistic theory by itself. The second truncation, the one that produces Newton's mechanics, is a further step: it needs $\beta\to0$ as well as $\epsilon\to0$, and the two are different limits. This article takes $\epsilon\to0$ at fixed $\beta$ and says so.
+It does not produce a non-relativistic theory by itself. The second truncation, the one that produces Newton's mechanics, is a further step: it needs $\beta\to0$ as well as $\varepsilon_{\mathrm{ad}}\to0$, and the two are different limits. This article takes $\varepsilon_{\mathrm{ad}}\to0$ at fixed $\beta$ and says so.
 
 ## Verification
 
@@ -177,21 +177,21 @@ so the real part vanishes exactly on the parent's amplitude line and the imagina
 
 The norm reading was checked against the pair. The scalar part of $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}$ is $\left(\partial S/\partial r'_{t}\right)^{2}-\lvert\nabla S\rvert^{2}$, which is the left side of the amplitude line, and the parent's right side is $-m^{2}c^{2}+\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ with the sector's sign. The two agree at order zero, which is the statement that the shell is the norm's leading value.
 
-The two parameters were checked against each other. $\delta=\frac{h}{2\pi mcL}$ and $\epsilon=\frac{h}{2\pi (\lvert\vec p\rvert L)}$ give $\delta/\epsilon=\lvert\vec p\rvert/(mc)=\gamma\beta$, so $\delta<\epsilon$ exactly when $\gamma\beta<1$. The relation was checked for $\beta=0.1$ and $\beta=0.9$.
+The two parameters were checked against each other. $\delta=\frac{h}{2\pi mcL}$ and $\varepsilon_{\mathrm{ad}}=\frac{h}{2\pi (\lvert\vec p\rvert L)}$ give $\delta/\varepsilon_{\mathrm{ad}}=\lvert\vec p\rvert/(mc)=\gamma\beta$, so $\delta<\varepsilon_{\mathrm{ad}}$ exactly when $\gamma\beta<1$. The relation was checked for $\beta=0.1$ and $\beta=0.9$.
 
-The discarded term's two sizes were checked. $2m\lvert Q_{\mathrm{qnt}}\rvert/(m^{2}c^{2})=\frac{h^{2}}{4\pi^{2}}/(m^{2}c^{2}L^{2})=\delta^{2}$ and $\lvert Q_{\mathrm{qnt}}\rvert/T_{\mathrm{kin}}=\frac{h^{2}}{4\pi^{2}}|\Box_\Phi \varrho|/(2m\varrho\,T_{\mathrm{kin}})\sim\epsilon^{2}$, the second with the Gaussian profile.
+The discarded term's two sizes were checked. $2m\lvert Q_{\mathrm{qnt}}\rvert/(m^{2}c^{2})=\frac{h^{2}}{4\pi^{2}}/(m^{2}c^{2}L^{2})=\delta^{2}$ and $\lvert Q_{\mathrm{qnt}}\rvert/T_{\mathrm{kin}}=\frac{h^{2}}{4\pi^{2}}|\Box_\Phi \varrho|/(2m\varrho\,T_{\mathrm{kin}})\sim\varepsilon_{\mathrm{ad}}^{2}$, the second with the Gaussian profile.
 
 What was not checked. No numerical solution of the time-dependent Klein–Gordon equation was run and no flux was computed. The claims are about terms and identities, and both were verified as algebra.
 
 ## Summary
 
-The parent's central field is $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_{t}$, and its boxed pair is the amplitude equation and the transport equation, exact and equivalent to the equation. The limit assigns one power of $\epsilon=1/(2\pi\nu_{\Phi}L)$ to each spatial derivative of the scale.
+The parent's central field is $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_{t}$, and its boxed pair is the amplitude equation and the transport equation, exact and equivalent to the equation. The limit assigns one power of $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ to each spatial derivative of the scale.
 
 Order zero is the mass shell, and in the algebra it is the parent's statement that the phase gradient has norm $mc$, $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}c^{2}$. The eikonal is a normalisation and not an energy balance, its characters are straight timelike lines, and its flow is $\vec v=c^{2}\vec p/E$: relativistic mechanics, not Newton's.
 
 Order one is the transport equation, exact and untouched, which says the current is the proper density times the four-velocity and the charge density is that density times $\gamma$. The charge density's sign is the energy's sign, and the limit inherits the defect and does not repair it.
 
-Order two is the quantum potential, a functional of the density alone and built from the d'Alembertian rather than the Laplacian. Its size is $\delta^{2}$ against the rest energy and $\epsilon^{2}$ against the kinetic energy. The second parameter $\delta=\epsilon\gamma\beta$ is the one-particle condition, it is independent of $\epsilon$, and neither implies the other.
+Order two is the quantum potential, a functional of the density alone and built from the d'Alembertian rather than the Laplacian. Its size is $\delta^{2}$ against the rest energy and $\varepsilon_{\mathrm{ad}}^{2}$ against the kinetic energy. The second parameter $\delta=\varepsilon_{\mathrm{ad}}\gamma\beta$ is the one-particle condition, it is independent of $\varepsilon_{\mathrm{ad}}$, and neither implies the other.
 
 ## Summary of Notation
 
@@ -207,8 +207,8 @@ Order two is the quantum potential, a functional of the density alone and built 
 | $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}c^{2}$ | The mass shell as a norm |
 | $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde P_\Phi/m$ | The conserved current |
 | $\rho_{\mathrm{chg}}=\rho_{\mathrm{num}}E/(mc^{2})=\gamma\rho_{\mathrm{num}}$ | The charge density |
-| $\epsilon=1/(2\pi\nu_{\Phi}L)$ | The semiclassical parameter |
-| $\delta=1/(2\pi\nu_mL)=\epsilon\gamma\beta$ | The one-particle parameter |
+| $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ | The semiclassical parameter |
+| $\delta=1/(2\pi\nu_mL)=\varepsilon_{\mathrm{ad}}\gamma\beta$ | The one-particle parameter |
 | $Q_{\mathrm{qnt}}=-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/(2m\varrho)$ | The quantum potential |
 
 ## Further Reading
