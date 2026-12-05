@@ -18,6 +18,29 @@ Internal working note, 2026-12-05. **Step one only.**
 
 **The ratio is a name.** $\dfrac{m}{m_P}$ is read *the mass in Planck masses* and is written in full. It is never collapsed to a bare $m$ in this step, and never evaluated to a decimal inside an equation.
 
+**A derivative absorbs the scale of its own unit, and the operator that results is a new object.** This is the one case where the substitution cannot be done by putting a denominator under a symbol, and it is the case an article fails at most often. The scale of a length is $l_P$, so
+
+$$
+\frac{\partial}{\partial r_{\imath}}=\frac{1}{l_P}\,\frac{\partial}{\partial (r_{\imath}/l_P)},
+$$
+
+and a derivative of order $n$ absorbs $l_P^{\,n}$. Multiplying the operator by a power of $l_P$ and leaving it in front is **not** the substitution: it leaves a dimensionful factor beside a dimensionless claim, which is the same defect as writing $l_P^{2}m$ for $m/m_P$. The scale is carried inside the derivative, and the operator that carries it is a new, dimensionless operator.
+
+**The dimensionless set is built from the ratios of the coordinates, and a superscript $P$ marks it.** One symbol, one meaning, applied to every object of this kind:
+
+| Object | Ratio | Dimensionless form |
+|---|---|---|
+| coordinate | $r_{\imath}/l_P$, $r'_t/l_P$ | $r_{\imath}^{\,P}$, $r_t^{\,P}$ |
+| gradient | $\nabla_\Phi$, dimension $\mathrm{L}^{-1}$ | $\nabla_\Phi^{\,P}=l_P\,\nabla_\Phi=\sum_{\imath}\vec e_{\imath}\,\partial/\partial r_{\imath}^{\,P}$ |
+| Laplacian | $\Delta_\Phi$, dimension $\mathrm{L}^{-2}$ | $\Delta_\Phi^{\,P}=l_P^{2}\,\Delta_\Phi=\sum_{\imath}\partial^{2}/\partial {r_{\imath}^{\,P}}^{2}$ |
+| d'Alembertian | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_t}^{2}$ | $\Box_\Phi^{\,P}=l_P^{2}\,\Box_\Phi=\Delta_\Phi^{\,P}-\partial^{2}/\partial {r_t^{\,P}}^{2}$ |
+
+**Every power of $l_P$ in the table comes from the order of the derivative and from nothing else.** The gradient is first order and absorbs one power, the Laplacian and the d'Alembertian are second order and absorb two. A fourth-order operator absorbs four. An operator with a mixed order, such as $\partial_t\Delta_\Phi$, absorbs the sum.
+
+**The superscript $P$ is not the tilde.** The tilde of the corpus marks an algebra-valued object, $\tilde Q$, $\tilde R_\Phi$, $\tilde\nabla_\Phi$; it says the value is a biquaternion and has nothing to do with units. A superscript $P$ marks the Planck-normalised version of an object and says nothing about its algebra. $\tilde\nabla_\Phi$ is the biquaternionic gradient, still in $\mathrm{m^{-1}}$; $\nabla_\Phi^{\,P}$ is the same gradient in the ratios, dimensionless, and $\tilde\nabla_\Phi^{\,P}$ is both at once.
+
+**The operator carries its scale in its definition, and its display carries none.** An article that introduces $\Box_\Phi^{\,P}$ writes the two lines that define it, $r_{\imath}^{\,P}=r_{\imath}/l_P$ and $\Box_\Phi^{\,P}=l_P^{2}\Box_\Phi$, once, and thereafter prints the dimensionless operator bare.
+
 **Everything the operation needs is stated once, elsewhere.** The constants, the scales, the rule, the residues, the conversion factors and the rest-frame interlock are in *Physics Units and the Original Planck Units*, §*The Original Planck Units*; the dimension table is in its §*The Physics Dimensions*, and the glyph catalogue is in *Common Elements Conventions*. This note does not repeat them; it applies them and reports what the application finds.
 
 ## The Claim Being Tested
@@ -30,7 +53,7 @@ Internal working note, 2026-12-05. **Step one only.**
 
 1. **Classify every symbol.** Read the article's symbol table and mark each symbol as dimensional, dimensionless, or a constant. This is not conversion; it is the decision of what each symbol *is*, and it is where the procedure can go wrong.
 2. **Build the substitution list.** One row per dimensional symbol from the dimension table of §*The Physics Dimensions*, and one row per constant from the residue table of §*The Original Planck Units*.
-3. **Substitute in every display.** Replace each symbol by its ratio, keep the ratio visible, replace each dimensional constant by its residue, and keep the $2\pi$ written out. Then use the two operations above and nothing else.
+3. **Substitute in every display.** Replace each symbol by its ratio, keep the ratio visible, replace each dimensional constant by its residue, and keep the $2\pi$ written out. A derivative is the exception and takes the treatment above: it absorbs the scale of its coordinates and becomes the dimensionless operator of the table, never a scale in front. Then use the two operations above and nothing else.
 4. **Convert every table.** Multiply each value by its conversion factor, name the scale in the column header, and keep the SI column beside it.
 5. **Convert the prose.** A value with a unit becomes a ratio plus the scale name: "the mass is $9.1\times10^{-31}\ \mathrm{kg}$" becomes "the mass is $4.185\times10^{-23}$ Planck masses".
 6. **Scan for unit tokens.** Both scans, given under *The Audit*. The count must be zero.
@@ -76,22 +99,25 @@ $$
 
 ### A Display With No Numbers
 
-**Exercises:** the absorption of the scale into a differential operator. The Klein-Gordon equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=0$, with $\Box_\Phi$ in $\mathrm{m^{-2}}$, $\nu_m=mc/h$ in $\mathrm{m^{-1}}$, and $\xi$ the real scalar of the field family.
+**Exercises:** the absorption of a scale into a differential operator, which is the one case the bare ratio rule does not cover. The Klein-Gordon equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=0$, with $\Box_\Phi$ in $\mathrm{m^{-2}}$, $\nu_m=mc/h$ in $\mathrm{m^{-1}}$, and $\xi$ the real scalar of the field family.
 
-**A derivative of order $n$ absorbs $l_P^{n}$, and the operator that results is dimensionless.** The coordinates take ratios, $\tilde r=l_P^{-1}r$, so each of the three derivatives in $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_{t}}^{2}$ brings $l_P^{-1}$ and the operator as a whole brings $l_P^{-2}$. Absorbing it into $\Box_\Phi$ rather than leaving it in front gives the box in the dimensionless coordinates:
-
-$$
-\tilde\Box_\Phi=l_P^{2}\Box_\Phi=\tilde\Delta_\Phi-\frac{\partial^{2}}{\partial\tilde r_t^{2}},
-\qquad \tilde r_t=\frac{r'_t}{l_P},\quad \tilde r_\imath=\frac{r_\imath}{l_P}.
-$$
-
-**The wave number absorbs one power of $l_P$ and leaves the equation**, since $\nu_m l_P=m/m_P$ exactly. The result carries a tilde on every symbol and no scale:
+**The operator takes the ratio of its coordinates, not a factor in front.** With $r_{\imath}^{\,P}=r_{\imath}/l_P$ and $r_t^{\,P}=r'_t/l_P$, each derivative brings $l_P^{-1}$ and the second-order box brings $l_P^{-2}$:
 
 $$
-\left(\tilde\Box_\Phi-4\pi^{2}\left(\frac{m}{m_P}\right)^{2}\right)\xi=0 .
+\Box_\Phi^{\,P}=l_P^{2}\,\Box_\Phi=\Delta_\Phi^{\,P}-\frac{\partial^{2}}{\partial {r_t^{\,P}}^{2}},
+\qquad
+\nabla_\Phi^{\,P}=l_P\,\nabla_\Phi=\sum_{\imath}\vec e_{\imath}\,\frac{\partial}{\partial r_{\imath}^{\,P}} .
+$$
+
+**The wave number absorbs one power of $l_P$ and leaves the equation**, since $\nu_m l_P=m/m_P$ exactly. Every symbol that carried a dimension now carries the $P$, and no scale appears:
+
+$$
+\left(\Box_\Phi^{\,P}-4\pi^{2}\left(\frac{m}{m_P}\right)^{2}\right)\xi=0 .
 $$
 
 **The field absorbs nothing.** $\xi$ enters linearly and homogeneously, so a scale on it multiplies both terms and cancels; it is not fixed by the equation and takes no ratio. This is the classification of step one, and it is the only judgement in the display.
+
+**What would have been wrong.** $l_P^{2}\Box_\Phi$ printed inside the equation, with the scale still visible in front of the operator, is the failure the table above exists to prevent: it is dimensionless, but it is not substituted, and a reader cannot tell it from a scale left behind by a mistake.
 
 ### A Table Where Every Row Must Reproduce the Division
 
@@ -181,7 +207,9 @@ grep -nE '\$\s+(kg|GeV|MeV|TeV|keV|eV|cm|km|mm|Hz|MHz|GHz|mol|J|K|s)\b' ARTICLE.
 
 **Classification comes first.** Deciding what each symbol is, in step 1, is the hard part; steps 2 to 6 are mechanical once it is done.
 
-**Each worked example tests a different failure mode.** A scale ratio that cancels constants, a $2\pi$ residue that must stay written, an equation whose coefficients each absorb their scale, and a table that must reproduce its own division.
+**A derivative is the one substitution that is not a denominator.** It absorbs the scale of its coordinates - one power of $l_P$ per order - and yields a new dimensionless operator, the gradient $\nabla_\Phi^{\,P}$, the Laplacian $\Delta_\Phi^{\,P}$ and the d'Alembertian $\Box_\Phi^{\,P}$. A power of $l_P$ left in front of an operator is the failure, because it is indistinguishable from a scale left behind by a mistake, and because it is the same defect as writing $l_P^{2}m$ for $m/m_P$.
+
+**Each worked example tests a different failure mode.** A scale ratio that cancels constants, a $2\pi$ residue that must stay written, an operator that absorbs the scale of its coordinates, and a table that must reproduce its own division.
 
 **The audit is two scans, a hand pass and the interlock.** A surviving unit token is a failure; six bare units are invisible to the scans and are read by hand; a zero scan without the interlock is not yet a proof.
 
