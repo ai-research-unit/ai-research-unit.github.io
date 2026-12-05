@@ -1,0 +1,462 @@
+# __Migration Shards: Step One Applied Category by Category__
+
+Internal working note, 2026-12-05. The shard assignment for the step-one
+migration described in *Migration to Original Planck Ratios: Step One, the
+Procedure*. One shard per agent; a shard is worked top to bottom, in order,
+one article at a time, article and simplified mirror together.
+
+**Read the procedure first.** `articles_internal/migration-original-planck-ratios.md`.
+Nothing in this file overrides it.
+
+**A shard is done when** every article on it has been migrated in both
+directories, `git status` is clean, and the per-shard report is written.
+
+## Category 1 — 48 articles, 1 shard(s)
+
+### Shard 1.1 — 48 articles, lines 1 to 48
+
+- `introduction-to-the-biquaternion-universe`
+- `ai-physics-review`
+- `why-biquaternions`
+- `why-complexify-spacetime`
+- `the-quantum-relativity-tension-and-the-biquaternion-framework`
+- `the-biquaternion-universe-as-an-improvement-of-the-quaternionic-quantum-theory`
+- `a-brief-history-of-biquaternions-in-physics`
+- `the-unit-metric-in-the-biquaternion-universe`
+- `the-temporal-dimension-why-the-temporal-unit-is-the-identity`
+- `the-local-complex-structure-and-the-speed-of-light`
+- `energy-and-information-four-conservation-laws-from-one-identity`
+- `the-mass-shell-and-the-scalar-part`
+- `the-spectral-triple-of-the-biquaternion-algebra`
+- `the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom`
+- `the-generalized-bloch-ball-for-spin-1-in-the-biquaternion-framework`
+- `the-majorana-representation-in-biquaternionic-form`
+- `the-berry-phase-and-geometric-phases-in-biquaternionic-form`
+- `the-kinetic-momentum-a-bracket-that-does-not-close`
+- `biorthogonal-quantum-mechanics-and-the-biquaternion-spectrum`
+- `the-light-cone-as-the-biquaternion-zero-divisor-cone`
+- `causality-and-the-light-cone-as-an-information-barrier-in-biquaternionic-form`
+- `relational-time-from-the-sector-exchange-the-material-and-informational-clocks`
+- `the-symplectic-form-and-the-biquaternion-norm-cone`
+- `pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form`
+- `what-the-biquaternion-algebra-cannot-do-a-catalogue-of-algebraic-obstructions`
+- `the-compact-sector-of-the-biquaternions-is-u2`
+- `the-computational-cost-of-biquaternion-arithmetic`
+- `reading-an-extra-component-the-gursey-default-the-reversion-test-and-the-prior-art-warning`
+- `the-hierarchy-problem-and-naturalness`
+- `the-landau-pole-triviality-and-vacuum-stability`
+- `three-gaps-in-the-standard-model`
+- `what-would-count-as-a-test-the-four-conditions-and-the-barrier-of-empirical-equivalence`
+- `the-quantum-classical-divide-in-the-biquaternion-framework`
+- `the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra`
+- `squeezing-beyond-the-biquaternion-algebra`
+- `algebra-and-element-conventions`
+- `product-and-form-conventions`
+- `norm-and-pairing-conventions`
+- `special-element-conventions`
+- `frame-and-metric-conventions`
+- `matrix-representations-conventions`
+- `operator-and-calculus-conventions`
+- `index-and-notation-conventions`
+- `physics-units-and-the-original-planck-units`
+- `common-elements-conventions`
+- `reserved-letters-conventions`
+- `conceptual-conventions`
+- `the-three-scales-as-the-three-continuations`
+
+## Category 2 — 94 articles, 2 shard(s)
+
+### Shard 2.1 — 47 articles, lines 1 to 47
+
+- `introduction-to-the-biquaternion-algebra-physical-interpretations`
+- `the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers`
+- `the-axf-matrices-axis-free-integer-entries`
+- `the-pauli-pair-and-the-gamma-frame-which-statements-survive-conjugation`
+- `idempotents-ideals-and-observables`
+- `the-modules-what-the-algebra-acts-on`
+- `the-spectrum-and-the-two-modes`
+- `the-four-products-composition-probability-causality-and-the-indefinite-form`
+- `the-four-forms-and-the-four-norms`
+- `the-h-norm-amplitude-and-frame`
+- `the-n-norm-mass-angle-and-the-cone`
+- `the-k-norm-and-the-indefinite-structure`
+- `the-partition-two-invariants-and-four-regimes`
+- `the-vacuum-and-the-nilpotent-ladder`
+- `the-group-of-invertibles-the-cone-and-the-orders`
+- `the-two-sectors-the-hermitian-split-and-the-four-bridges`
+- `the-switch-and-the-corners-multiplication-by-i-and-the-peirce-basis`
+- `the-spin-zero-centre-subspace`
+- `the-spin-half-bispinor-spaces`
+- `the-spin-one-anti-hermitian-subspace`
+- `rotor-spin-pair-and-carrier-a-survey-of-the-closure-block`
+- `the-operators-of-the-algebra`
+- `biquaternion-physical-interpretation-of-operator-chirality`
+- `the-derivative-the-field-and-the-transform`
+- `the-harmonic-analysis-a-change-of-description`
+- `the-exponential-and-its-three-pairings`
+- `the-quadratic-map-and-the-singular-sets`
+- `the-lorentz-transformation-as-a-biquaternionic-rotation`
+- `introduction-to-the-lorentz-group-in-biquaternionic-form`
+- `the-lorentz-group-in-biquaternionic-form-structure-and-representations`
+- `the-group-of-unit-norm-biquaternions`
+- `the-two-actions-of-one-group-adjoint-and-congruence`
+- `the-two-sheeted-cover-and-the-topology-of-boosts`
+- `the-isomorphisms-and-their-dimensions`
+- `the-2x2-matrix-model`
+- `the-lorentz-group-as-biquaternion-norm-automorphisms`
+- `the-six-generators-and-their-commutators`
+- `the-two-commuting-complex-triples`
+- `the-two-casimirs-of-the-lorentz-algebra`
+- `the-cartan-subalgebra-the-roots-and-the-three-real-forms`
+- `the-exponential-map-from-algebra-to-group`
+- `similitudes-between-biquaternion-rotors-and-hamiltonian-flow`
+- `the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation`
+- `the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined`
+- `boosts-and-rotations-commute-on-collinear-axes`
+- `composition-of-two-boosts-the-commutator-table-and-non-additivity`
+- `the-wigner-angle-of-two-boosts`
+
+### Shard 2.2 — 47 articles, lines 48 to 94
+
+- `the-four-kinds-of-frame-transformation`
+- `the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form`
+- `the-spinor-module-in-biquaternionic-form-and-its-lorentz-action`
+- `the-self-dual-and-anti-self-dual-split-spin-1-from-the-bivector-plane`
+- `p-t-and-the-representation-labels`
+- `the-finite-dimensional-representations-and-their-unitarity-defect`
+- `the-principal-series-and-the-complementary-series`
+- `the-conformal-group-in-biquaternionic-form`
+- `the-so4-route-to-the-euclidean-frame-an-alternative-to-the-imaginary-time-coordinate`
+- `paravectors-and-the-geometry-of-spacetime`
+- `four-vectors-and-the-interval`
+- `the-region-of-mass-in-motion`
+- `the-massless-regime`
+- `the-null-cone-the-massless-boundary`
+- `the-invariant-measure-on-the-mass-shell`
+- `the-rest-frame-and-the-exceptional-point`
+- `the-field-strength-as-the-sum-of-two-self-dual-halves`
+- `the-dirac-pair-and-the-mass-term`
+- `velocity-space-as-hyperbolic-geometry-in-biquaternionic-form`
+- `aberration-and-the-sky-the-boost-as-a-mobius-flow`
+- `the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase`
+- `the-relativistic-exchange-of-information-and-clock-synchronisation-in-biquaternionic-form`
+- `length-contraction-and-time-dilation-projections-not-deformations`
+- `the-poincare-group-and-the-biquaternion-frame`
+- `wigners-classification-two-casimirs-three-orbits`
+- `the-little-group-of-a-massive-particle-su2`
+- `the-little-group-of-a-null-momentum-e2`
+- `relativistic-mechanics-in-biquaternionic-form`
+- `the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form`
+- `the-relativistic-two-body-problem-in-biquaternionic-form`
+- `the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time`
+- `the-relativistic-central-force-problem-in-biquaternionic-form`
+- `exercise-boosting-a-four-velocity-and-rapidity-composition`
+- `exercise-the-thomas-precession`
+- `exercise-the-relativistic-doppler-effect`
+- `exercise-four-momentum-conservation-in-a-collision`
+- `exercise-the-relativistic-kinematics-of-a-two-body-decay`
+- `states-observables-and-the-born-weight`
+- `the-lorentz-group-on-the-bloch-ball`
+- `bures-isometries-of-the-bloch-ball`
+- `the-exceptional-point-of-a-boosted-state`
+- `the-fubini-study-geometry-and-the-biquaternion-norm`
+- `the-wigner-rotation-in-a-single-state-and-in-a-traced-pair`
+- `the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form`
+- `the-informational-reading-of-the-wigner-angle`
+- `two-readings-of-one-transformation-a-comparison`
+- `the-sector-map-and-its-exact-parts`
+
+## Category 3 — 173 articles, 3 shard(s)
+
+### Shard 3.1 — 58 articles, lines 1 to 58
+
+- `the-same-architecture-underlies-every-action-based-model-in-the-corpus-from-the-lagrangian-to-the-fluid-and-the-thermal-state`
+- `the-carrier-roster-three-spins-and-no-fourth`
+- `spin-1-the-vector-carrier-its-action-and-its-three-states`
+- `spin-half-the-plane-carrier-the-idempotent-and-the-ideal`
+- `spin-zero-the-line-carrier-the-centre-and-the-scalar`
+- `the-invariant-density-which-pairing-the-action-can-integrate`
+- `what-a-group-can-accept-a-carrier-must-transform-in-a-representation`
+- `which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open`
+- `one-obstruction-four-groups-the-gauge-mass-that-is-never-admitted`
+- `the-closure-of-the-term-list-dimension-locality-and-the-count-that-ends-the-search`
+- `two-filters-that-never-meet-invariance-and-helmholtz`
+- `the-lagrangian-of-a-model-four-declarations-fix-one-density`
+- `the-complete-action-of-a-model-the-integral-of-any-density`
+- `the-action-from-the-density-on-a-frame-the-measure-the-boundary-and-the-dimension`
+- `ostrogradsky-or-why-no-rung-goes-past-two-derivatives`
+- `hamiltonian-field-theory-in-biquaternionic-form`
+- `the-dirac-bergmann-algorithm-first-and-second-class-constraints`
+- `noethers-theorem-in-biquaternionic-form`
+- `stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form`
+- `the-minimal-coupling-in-biquaternionic-form`
+- `the-covariant-derivative-and-connection-in-biquaternionic-form`
+- `connection-curvature-and-the-bianchi-identity-in-biquaternionic-form`
+- `non-abelian-connections-in-biquaternionic-form`
+- `the-yang-mills-equation-in-biquaternionic-form`
+- `particle-spins-in-the-biquaternion-algebra-three-carriers-their-meaning-and-their-order`
+- `differentiating-a-first-order-transport-law-force-transport-and-product-rule-terms`
+- `a-matrix-valued-charge-cannot-be-contracted-three-couplings-and-the-operation-the-matrix-rung-uses-instead`
+- `the-mode-expansion-peter-weyl-the-fourier-transform-and-the-character-expansion`
+- `the-lagrangian-and-the-second-quantisation`
+- `the-quantisation-hub-the-sixteen-articles-that-import-the-promotion`
+- `the-functional-integral-in-biquaternionic-form`
+- `the-biquaternion-vacuum-as-a-minimal-idempotent`
+- `fock-space-and-creation-annihilation-operators-in-biquaternionic-form`
+- `the-grading-fermion-parity-and-the-two-sectors-in-biquaternionic-form`
+- `the-superalgebra-reading-and-the-odd-extension-in-biquaternionic-form`
+- `the-hermitian-gns-construction-in-the-biquaternion-framework`
+- `bogoliubov-transformations-in-biquaternionic-form`
+- `the-reeh-schlieder-theorem-under-the-biquaternion-framework`
+- `the-spin-statistics-theorem-in-biquaternionic-form`
+- `the-chain-after-the-action-from-the-integral-to-the-cross-section`
+- `the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n`
+- `the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion`
+- `the-wick-theorem-in-biquaternionic-form`
+- `the-functional-determinant-in-biquaternionic-form`
+- `the-schwinger-dyson-equations-and-the-ward-takahashi-identities-in-biquaternionic-form`
+- `the-klein-gordon-propagator-and-its-greens-functions-in-biquaternionic-form`
+- `the-feynman-propagator-in-biquaternionic-form`
+- `the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram`
+- `the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation`
+- `the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude`
+- `the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables`
+- `the-s-matrix-in-biquaternionic-form`
+- `the-lsz-reduction-formula-in-biquaternionic-form`
+- `crossing-one-amplitude-four-processes-and-the-continuation-that-relates-them`
+- `the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs`
+- `the-beta-function-as-the-residue-of-a-counterterm-scheme-dependence-and-the-running-coupling`
+- `the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent`
+- `the-renormalization-group-in-biquaternionic-form`
+
+### Shard 3.2 — 58 articles, lines 59 to 116
+
+- `wilsonian-blocking-as-a-quantum-channel-fixed-points-are-isometries-and-entropy-is-not-monotone-in-scale`
+- `scheme-dependence-as-a-field-redefinition-which-running-couplings-survive`
+- `the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves`
+- `the-group-theory-the-coefficient-needs-casimirs-indices-and-the-adjoint-trace`
+- `the-vacuum-polarization-transversality-and-the-four-diagrams`
+- `the-gluon-and-ghost-loops-the-transverse-projection-and-five-thirds-of-c-a`
+- `the-fermion-and-scalar-loops-weyl-dirac-majorana-and-the-count-of-states`
+- `the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds`
+- `the-scalar-loop-and-its-seagull-one-sixth-and-the-factor-of-four`
+- `the-gauge-coefficient-from-nsvz-eleven-thirds-of-c-a-from-an-exact-theorem`
+- `the-background-field-gauge-eleven-thirds-of-c-a-in-one-self-energy`
+- `assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying`
+- `several-factors-one-coefficient-per-group-and-no-mixing-at-one-loop`
+- `the-coefficient-across-su-n-a-table-at-seven-group-ranks`
+- `the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from`
+- `the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not`
+- `one-number-one-line-turning-a-single-imported-coupling-into-every-scale-in-the-phase`
+- `the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace`
+- `the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine`
+- `the-content-meter-and-the-size-of-the-truncation`
+- `the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion`
+- `integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another`
+- `bosonization-in-two-dimensions-in-biquaternionic-form`
+- `the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action`
+- `brst-symmetry-in-biquaternionic-form`
+- `the-connection-path-integral-in-biquaternionic-form`
+- `redundancy-and-the-information-in-the-orbit-in-biquaternionic-form`
+- `interpretation-of-the-wick-rotation-in-the-biquaternion-universe`
+- `the-osterwalder-schrader-axioms-in-biquaternionic-form`
+- `the-wightman-axioms-fields-as-distributions-the-spectrum-condition-and-the-reconstruction`
+- `the-conformal-anomaly-in-biquaternionic-form`
+- `the-index-theorem-and-the-zero-mode-count-in-biquaternionic-form`
+- `the-relativistic-quantum-space-as-a-fluid`
+- `the-current-algebra`
+- `the-non-uniqueness-of-the-spin-half-fluid`
+- `the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10`
+- `spin-velocity-locking-on-the-degenerate-sector`
+- `the-domain-of-the-polar-decomposition-invertible-elements-and-the-zero-divisor-cone`
+- `the-two-scales-of-the-field-the-proper-density-and-the-euclidean-size`
+- `the-massless-fluid-where-the-label-and-value-charts-both-fail`
+- `criterion-for-a-fluid-equation-one-polar-coordinates-euler-lagrange-equation-not-a-combination`
+- `five-steps-from-a-lagrangian-to-fluid-equations`
+- `the-spare-derivative-in-the-polar-chart`
+- `base-valued-versus-internal-flow-velocity-a-test-separating-force-laws-from-momentum-balances`
+- `the-pauli-fluid-continuity-the-guidance-equation-and-the-spin-current-in-the-non-relativistic-quantum-band`
+- `schrodinger-fluid-equations-from-the-polar-action`
+- `charged-schrodinger-fluid-equations-from-the-polar-action`
+- `the-classical-scalar-fluid-a-perfect-fluid-whose-density-is-the-energy-and-whose-flow-is-the-gradient`
+- `the-euler-and-continuity-equations-in-biquaternionic-form`
+- `the-vorticity-form-and-the-irrotational-condition`
+- `viscosity-and-the-rayleigh-dissipation-function`
+- `the-equation-of-state-and-the-barotropic-condition`
+- `the-reverse-madelung-map-fluid-to-nonlinear-wave`
+- `the-fluid-wave-correspondence-which-constant-each-field-carries`
+- `the-clebsch-potentials-and-the-rank-of-the-vorticity`
+- `the-one-dimensional-reverse-map-characteristics-kdv-hopf`
+- `superfluids-and-becs-the-gross-pitaevskii-equation-as-the-nonlinear-reverse-map`
+- `impurity-in-a-boosted-frame`
+
+### Shard 3.3 — 57 articles, lines 117 to 173
+
+- `inverse-temperature-as-a-rapidity`
+- `the-gibbs-path-is-not-a-group-orbit`
+- `curies-law-for-the-bloch-radius-expansion-error-and-saturation`
+- `the-thermal-circle-inverse-temperature-is-an-inverse-time`
+- `the-kms-condition-and-the-biquaternion-framework`
+- `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time`
+- `the-hermitian-tomita-takesaki-theory-under-the-biquaternion-framework`
+- `the-modular-hamiltonian-in-biquaternionic-form`
+- `thermal-time-and-the-modular-flow-in-the-biquaternion-framework`
+- `the-partition-function-in-biquaternionic-form`
+- `the-free-energy-functional-at-finite-temperature`
+- `coarse-graining-and-the-biquaternion-entropy-functional`
+- `quantum-thermodynamics-in-biquaternionic-form`
+- `the-matsubara-thermal-formalism-in-biquaternionic-form`
+- `equilibrium-partition-function-in-a-moving-frame`
+- `the-closed-time-path-action-one-action-on-two-branches`
+- `the-schwinger-keldysh-formalism-in-biquaternionic-form`
+- `the-discrete-lattice-and-the-thermal-circle`
+- `the-wigner-function-in-biquaternionic-form`
+- `relativistic-wigner-function-and-quantum-kinetics`
+- `the-local-thermal-state-of-a-fluid`
+- `the-chemical-potential-is-the-phases-frequency`
+- `the-equation-of-state-in-biquaternion-form`
+- `the-local-entropy-current`
+- `covariant-local-equilibrium-and-tolman-temperature`
+- `causal-dissipative-fluid-physics-in-biquaternionic-form`
+- `spin-fluid-physics-in-biquaternionic-form`
+- `spin-conservation-and-the-frenkel-condition`
+- `the-two-fluid-model-in-biquaternionic-form`
+- `the-thermodynamics-of-a-quantum-fluid-status-of-the-derivation`
+- `the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it`
+- `the-non-relativistic-scalar-thermodynamics-two-thirds-a-negative-trace-and-the-order-of-two-limits`
+- `the-classical-scalar-thermodynamics-an-interval-with-no-zero-point-sum`
+- `the-classical-fluid-thermodynamics-a-barotropic-fluid-is-isentropic-and-the-heat-it-cannot-convert`
+- `the-informational-sector-composition-entanglement-and-entropy`
+- `von-neumann-entropy-and-the-biquaternion-norm`
+- `the-holevo-bound-and-accessible-information-in-biquaternionic-form`
+- `povms-and-the-positive-cone-in-biquaternionic-form`
+- `contextuality-and-the-kochen-specker-theorem-in-biquaternionic-form`
+- `mutually-unbiased-bases-and-the-biquaternion-algebra`
+- `the-bell-inequality-for-continuous-variables-in-biquaternionic-form`
+- `quantum-discord-and-correlations-beyond-entanglement-in-biquaternionic-form`
+- `no-cloning-and-the-algebraic-obstruction-in-biquaternionic-form`
+- `decoherence-as-idempotent-projection`
+- `quantum-channels-and-the-reversible-irreversible-dichotomy`
+- `covariant-qubit-channels`
+- `the-polar-decomposition-of-a-kraus-operator-effect-backaction-and-the-measurement-boundary`
+- `superdense-coding-in-biquaternionic-form`
+- `quantum-gates-and-circuits-in-biquaternionic-form`
+- `quantum-error-correction-and-the-stabilizer-formalism-in-biquaternionic-form`
+- `landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form`
+- `maxwells-demon-and-the-informational-sector-in-biquaternionic-form`
+- `the-case-as-a-named-deletion-the-row-numbered-display-and-the-six-step-audit`
+- `specialisation-restriction-and-unification-three-moves-that-change-the-theory-and-no-count`
+- `gauge-frame-and-total-derivative-the-moves-that-change-no-theory`
+- `the-exact-corners-every-model-has-force-free-massless-and-the-closure-that-adds-no-row`
+- `the-ledger-of-a-case-rows-vertices-parameters-and-the-arithmetic-that-closes`
+
+## Category 4 — 102 articles, 2 shard(s)
+
+### Shard 4.1 — 51 articles, lines 1 to 51
+
+- `the-primordial-model-at-universe-creation-su4-as-a-minimal-biquaternion-compatible-symmetry`
+- `the-symmetry-group-su4-of-the-primordial-model`
+- `the-primordial-model-four-lines-fifteen-generators-one-declaration`
+- `the-three-lines-in-su4-a-coordinate-label-on-the-fifteen-not-a-charge`
+- `spin-content-of-m4c-under-its-two-su2-copies-and-su4`
+- `su4-adjoint-under-the-spatial-permutation-five-triplet-orbits-and-the-multiple-of-three-rule`
+- `the-counts-of-the-fifteen-sixteen-cells-six-pairs-twelve-arrays-fifteen-generators`
+- `construction-of-the-axf-matrices-of-the-fifteen-generators`
+- `the-commutation-table-of-the-fifteen-generators-225-entries-105-independent-80-nonzero-and-five-rules`
+- `the-rotors-of-the-fifteen-generators`
+- `construction-of-the-axf-matrices-of-the-rotors`
+- `the-15-axf-matrices-of-the-boson-rotors-in-detail-every-matrix-every-boson-its-entries-its-role`
+- `classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy`
+- `the-15-axf-matrices-of-the-bosons-in-detail`
+- `classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp`
+- `the-eight-weyl-fields-above-m-c`
+- `the-scalars-two-indices-and-the-count-sixteen`
+- `an-introduction-to-flavour`
+- `the-excitation-ladder-theory-of-flavour`
+- `the-number-of-generations-and-the-biquaternion-algebra`
+- `lepton-flavour-in-the-primordial-model`
+- `the-content-above-m-c-fifteen-connections-eight-weyl-fields-and-one-hermitian-scalar`
+- `the-census-rule-above-m-c-four-conditions-two-counting-conventions-and-the-eighteen-candidates`
+- `the-census-above-m-c-nineteen-structures-eighteen-admissible-eleven-written`
+- `universal-constants-of-the-primordial-model-structural-theorems-the-removable-angle-theta-four-and-fifteen-undetermined-parameters`
+- `the-boundary-of-the-list-above-m-c-the-bare-mass-the-cubics-and-theta-four`
+- `the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five`
+- `the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter`
+- `the-canonical-basis-above-m-c-one-rescaling-three-costs-and-the-numbers-that-are-not-invariants`
+- `the-coefficients-above-m-c-fifteen-constants-one-gauge-parameter-and-one-angle-without-a-row`
+- `the-free-parts-above-m-c-three-kinetic-terms-one-derivative-and-one-coupling`
+- `the-covariant-derivative-pieces-above-m-c-fifteen-a-xi-xi-and-one-hundred-and-twenty-aa-xi-xi`
+- `the-gauge-self-couplings-above-m-c-aaa-aaaa-and-the-eighty-brackets`
+- `fermion-masslessness-above-m-vr-one-coefficient-set-to-zero-four-dirac-masses-and-one-ratio-preserved`
+- `the-fermion-connection-pieces-above-m-c-one-lorentz-structure-two-blocks-and-one-untouched-index`
+- `the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase`
+- `the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus`
+- `the-primordial-potential-one-symmetric-minimum-above-m-c`
+- `the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source`
+- `the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third`
+- `five-quartics-and-three-cubics-above-m-c-what-a-four-by-four-matrix-admits`
+- `the-trace-direction-of-the-condensate-above-m-vr-kappa-and-why-the-factor-three-is-not-exact`
+- `the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants`
+- `the-audit-above-m-c-every-constant-against-every-piece`
+- `the-complete-action-of-the-primordial-model-the-integral-of-the-density`
+- `the-lagrangian-and-the-primordial-model`
+- `the-lagrangian-and-the-sixteen-kinetic-term-and-yukawa-coupling`
+- `the-lagrangian-and-the-scalar-matrix-one-field-one-commutator-four-quartics`
+- `the-su4-action-of-the-relativistic-quantum-case-eleven-pmeft-rows-at-the-traceless-vacuum-and-three-scalar-masses`
+- `the-machinery-under-the-primordial-action-trace-curvature-ghosts-and-one-loop`
+- `the-truncated-field-equations-above-m-c-two-second-order-systems-one-first-order-pair-and-the-ghost-the-tower-would-add`
+
+### Shard 4.2 — 51 articles, lines 52 to 102
+
+- `the-tree-level-field-equations-above-m-c-one-sourced-system-and-four-families-that-are-exact`
+- `the-primordial-force-law-and-the-two-wong-terms`
+- `the-generating-functional-of-the-primordial-model-sources-for-the-quartet-the-eight-and-the-fifteen`
+- `the-connected-functional-of-the-primordial-model-the-free-gaussian-and-the-classical-limit`
+- `the-feynman-rules-of-the-primordial-model-the-vertices-of-the-fifteen-and-the-sixteen`
+- `the-fermion-connection-vertex-in-the-quartet-basis-the-fifteen-read-on-the-sixteen`
+- `lsz-at-the-matrix-rung-fifteen-constraints-and-why-amputation-and-the-mass-shell-do-not-commute`
+- `three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange`
+- `the-adiabatic-quantum-apparatus-above-m-vr-the-semiclassical-propagator-and-the-eikonal-phase-shift`
+- `the-quantum-apparatus-of-the-mean-field-one-saddle-one-fluctuation-operator-and-the-propagator-at-shifted-masses`
+- `the-quantum-apparatus-of-the-large-coupling-a-gas-with-no-running-and-no-sixteen-leg-vertex-at-dimension-four`
+- `the-primordial-coupling`
+- `no-confinement-above-m-c`
+- `the-effective-action-of-the-primordial-model-1pi-the-one-loop-potential-and-the-derivative-expansion`
+- `the-one-loop-effective-potential-of-the-scalar-matrix-at-sixteen-real-components`
+- `the-su4-instanton-a-matrix-transcription-outside-the-algebra`
+- `the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates`
+- `su4-fluid-equations-from-the-primordial-action`
+- `the-tree-level-fluid-above-m-c-vorticity-without-velocity-two-pressures-and-the-exchange-that-stays`
+- `the-adiabatic-fluid-above-m-c-potential-flow-one-vorticity-and-the-sound-speed-of-the-quartic`
+- `the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add`
+- `the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero`
+- `the-primordial-fluid-thermodynamics-above-m-c-four-label-pressures-one-trace-and-the-temperature-the-action-does-not-supply`
+- `the-duration-of-the-primordial-phase-a-clock-the-action-does-not-supply-thirty-one-e-folds-and-why-the-duration-is-not-the-description`
+- `the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows`
+- `the-adiabatic-thermodynamics-above-m-c-a-phase-that-supplies-the-chemical-potential-and-a-transport-that-is-not-entropy`
+- `the-truncated-thermodynamics-above-m-c-an-equation-of-state-that-stops-and-a-surface-tension-the-ledger-declares-and-does-not-compute`
+- `the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill`
+- `the-mean-field-thermodynamics-above-m-c-two-densities-one-surface-and-a-determinacy-that-fails-at-one-quarter`
+- `the-large-coupling-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative`
+- `the-informational-sector-in-the-primordial-model-the-grading-the-gelfand-route-and-the-three-densities`
+- `the-particular-cases-above-m-c-one-constant-inside-a-row-fourteen-rows-and-the-difference-from-a-regime`
+- `the-one-error-bar-the-phase-cannot-own`
+- `the-tree-level-action-above-m-c-eleven-rows-at-loop-order-zero-and-the-sixteen-tree-masses`
+- `the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in`
+- `epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number`
+- `the-adiabatic-action-above-m-c-the-eikonal-functional-the-amplitude-transport-and-the-potential-that-enters-the-phase`
+- `the-adiabatic-field-equations-above-m-c-hamilton-jacobi-the-transport-equation-and-the-commuting-wave-that-is-exact`
+- `the-truncated-action-above-m-c-eleven-rows-as-a-ceiling-four-operators-above-it-and-three-kinds-of-absence`
+- `the-quantum-apparatus-of-the-truncated-theory-the-bands-vertices-and-the-towers-missing-inverse-lambda`
+- `the-mean-field-action-above-m-c-one-quarter-two-invariants-and-the-effective-potential-at-large-n`
+- `the-mean-field-gap-equation-above-m-c-a-trivial-saddle-by-symmetry-and-two-self-energies-at-order-one-over-n`
+- `a-bound-is-not-an-error-bar-the-weight-above-strong-coupling`
+- `the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away`
+- `two-thresholds-in-one-row-the-decoupling-limit-above-m-vr`
+- `the-only-ratio-the-phase-owns`
+- `the-phase-has-a-screening-length-after-all`
+- `the-limit-the-one-computed-number-lives-in`
+- `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down`
+- `thirteen-refusals-thirteen-counts`
+- `the-static-corner-used-and-never-named`
+
