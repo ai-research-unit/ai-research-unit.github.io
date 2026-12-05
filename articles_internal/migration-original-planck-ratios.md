@@ -78,15 +78,15 @@ $$
 
 **Exercises:** the absorption of the scales on an operator and on a wave number, with no numbers to multiply. The Klein-Gordon equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=0$, with $\Box_\Phi$ in $\mathrm{m^{-2}}$, $\nu_m=mc/h$ in $\mathrm{m^{-1}}$, and $\xi$ the real scalar of the field family.
 
-**Each coefficient absorbs the scale of its own dimension.** A curvature has dimension $\mathrm{L}^{-2}$, so its scale is $1/l_P^{2}$ and $\Box_\Phi$ absorbs $l_P^{2}$; $\nu_m$ has dimension $\mathrm{L}^{-1}$, so it absorbs $l_P$:
+**Each coefficient absorbs the scale of its own dimension, and the substituted symbol does not survive.** A curvature has dimension $\mathrm{L}^{-2}$, so its scale is $1/l_P^{2}$ and $\Box_\Phi$ absorbs $l_P^{2}$. The wave number has dimension $\mathrm{L}^{-1}$ and absorbs $l_P$, which removes it: $\nu_m l_P=m/m_P$ exactly. The display carries the ratios and no $\nu_m$:
 
 $$
-\Bigl(l_P^{2}\Box_\Phi-4\pi^{2}(\nu_m l_P)^{2}\Bigr)\xi=0 .
+\left(l_P^{2}\Box_\Phi-4\pi^{2}\left(\frac{m}{m_P}\right)^{2}\right)\xi=0,
 $$
 
 **The field absorbs nothing.** $\xi$ enters linearly and homogeneously, so a scale on it multiplies both terms and cancels; it is not fixed by the equation and takes no ratio. This is the classification of step one, and it is the only judgement in the display.
 
-**The parenthesis is not a dimensionful factor left behind.** $l_P^{2}\Box_\Phi$ is $\Box_\Phi$ divided by the scale $1/l_P^{2}$; the multiplication is the division, and the product is the dimensionless box operator. The same reading holds for $\nu_m l_P$, which equals $m/m_P$ exactly.
+**The parenthesis is not a dimensionful factor left behind.** $l_P^{2}\Box_\Phi$ is $\Box_\Phi$ divided by the scale $1/l_P^{2}$; the multiplication is the division, and the product is the dimensionless box operator.
 
 ### A Table Where Every Row Must Reproduce the Division
 
