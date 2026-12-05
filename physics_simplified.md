@@ -2785,6 +2785,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      the action does not carry: no running, no anomaly, no width, no matching beyond the coupling, no vacuum energy and
      no non-relativistic companion, since $46$ of $62$ degrees of freedom are massless. -->
 
+<a href="articles_physics_simplified/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in_simplified.html">The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$: Seven Vertices, Sixteen Scalar Propagators and No Loop to Use Them In</a>
+<!-- the corner as a section that is a copy with nothing to compute: the apparatus a loop needs is present and unused at loop order zero, the seven vertex types unchanged and the sixteen scalar masses from two numbers; what the corner removes are the four corrections that are not rows; the expansion parameter $\alpha_4/\pi$ is an error bar and not a coupling. -->
+
 #### The short-wavelength limit: ε_ad→0
 
 <a href="articles_physics_simplified/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number_simplified.html">$\varepsilon_{\mathrm{ad}}$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number (simplified)</a>

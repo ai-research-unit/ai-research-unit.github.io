@@ -2858,6 +2858,9 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      the action does not carry: no running, no anomaly, no width, no matching beyond the coupling, no vacuum energy and
      no non-relativistic companion, since $46$ of $62$ degrees of freedom are massless. -->
 
+<a href="articles_physics/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html">The Tree-Level Quantum Apparatus Above $M_{\mathrm{VR}}$: Seven Vertices, Sixteen Scalar Propagators and No Loop to Use Them In</a>
+<!-- **the corner as a section that is a copy with nothing to compute.** The apparatus is what a loop needs — propagators, vertices, symmetry factors, a fixing and ghosts — and the loop order is zero, so the machinery is present and unused: the seven vertex types unchanged, the sixteen scalar masses from two numbers, one gauge parameter, no loop in which to use any of it. **What the corner removes** are the four corrections that are not rows (the running with $b_0=34/3$, the one-loop potential, the trace anomaly and the zero-point sum), none of them a vertex and none a propagator at tree level. **Its expansion parameter** is $\alpha_4/\pi$, $1.85\%$ at $M_X$ and $0.53\%$ at $M_P$, an error bar and not a coupling, since no rule carries it. -->
+
 #### The short-wavelength limit: ε_ad→0
 
 <a href="articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html">$\varepsilon_{\mathrm{ad}}$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number</a>

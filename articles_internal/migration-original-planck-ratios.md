@@ -322,11 +322,14 @@ grep -nE '\$\s+(kg|GeV|MeV|TeV|keV|eV|cm|km|mm|Hz|MHz|GHz|mol|J|K|s)\b' ARTICLE.
 
 | Count | Value |
 |---|---|
-| Articles in the physics menu (`physics.md`) | $1045$ distinct, over $1060$ links |
+| Articles in the physics menu (`physics.md`) | $1046$ |
+| Menu links | $1061$ |
 | Article files in `articles_physics/` | $1046$ |
-| Files with no menu entry | $1$ |
+| Files with no menu entry | $0$ |
 | Articles carrying at least one `\mathrm{unit}` token | $200$ |
 | Total token occurrences in those articles | $1779$ |
+
+**The $1061$ is not a duplicate count.** Fifteen articles are linked a second time from a child model section, and every one of those second links carries a comment beginning "the parent's" — it cites the parent rather than restating it. Both menus agree: $1046$ articles, $1061$ links, no broken link, no orphan. Before the repair the count was $1045$ over $1060$ with one article written and reachable only by URL; the tree-level quantum apparatus of the classical limit is now in both menus, after the tree-level action.
 
 **The tokens, by unit.** `GeV` $426$, `kg` $253$, `TeV` $229$, `MeV` $200$, `m` $175$, `s` $143$, `eV` $69$, `K` $62$, `J` $54$, `T` $54$, `C` $50$, `keV` $14$, `MHz` $10$, `cm` $8$, and the remainder single digits. The five worst articles carry $135$, $69$, $66$, $62$ and $53$ tokens.
 
