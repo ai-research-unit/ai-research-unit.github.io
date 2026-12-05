@@ -15,7 +15,7 @@ A reader who identifies the transport with the entropy current has read a conser
 
 ### 1. Where the two words meet
 
-Thermodynamic adiabaticity is $T\,\mathrm{d}\sigma=0$; mechanical adiabaticity here is $\varepsilon=|\partial S|^{-1}|\partial A/A|\ll1$, the ratio of the amplitude's variation to the phase's — with $A$ the slow amplitude, $S$ the fast phase and $\sigma$ the entropy density. The two coincide when the flow's expansion rate is slow against the relaxation rate, a small Knudsen number,
+Thermodynamic adiabaticity is $T\,\mathrm{d}\sigma=0$; mechanical adiabaticity here is $\varepsilon_{\mathrm{ad}}=|\partial S|^{-1}|\partial A/A|\ll1$, the ratio of the amplitude's variation to the phase's — with $A$ the slow amplitude, $S$ the fast phase and $\sigma$ the entropy density. The two coincide when the flow's expansion rate is slow against the relaxation rate, a small Knudsen number,
 
 $$
 \mathrm{Kn}=\frac{\tau_{\mathrm{rel}}\,\partial\!\cdot\!u}{1}\ll1,
@@ -23,7 +23,7 @@ $$
 
 with $\tau_{\mathrm{rel}}$ the relaxation time and $u$ the flow velocity.
 
-Above $M_{\mathrm{VR}}$ that regime exists for a stated reason: the equation of state is $w=\tfrac13$, so the bulk viscosity vanishes and only the shear scale survives, and a shear relaxation time is the shortest one the phase has — so the corner's slowness and the fluid's isentropy are two conditions that can hold together, and neither implies the other. And the corner does not know the Knudsen number: its parameter is $\varepsilon$, while $\mathrm{Kn}$ contains $\tau_{\mathrm{rel}}$, a one-loop transport coefficient the loop cut refuses — so the two adiabaticities can be stated to be compatible and not shown to be simultaneously satisfied without the loop.
+Above $M_{\mathrm{VR}}$ that regime exists for a stated reason: the equation of state is $w=\tfrac13$, so the bulk viscosity vanishes and only the shear scale survives, and a shear relaxation time is the shortest one the phase has — so the corner's slowness and the fluid's isentropy are two conditions that can hold together, and neither implies the other. And the corner does not know the Knudsen number: its parameter is $\varepsilon_{\mathrm{ad}}$, while $\mathrm{Kn}$ contains $\tau_{\mathrm{rel}}$, a one-loop transport coefficient the loop cut refuses — so the two adiabaticities can be stated to be compatible and not shown to be simultaneously satisfied without the loop.
 
 ### 2. The chemical potential, and the half it does not supply
 
@@ -37,9 +37,9 @@ What it cannot supply is the distribution: the transport equation conserves the 
 
 ### 3. Their solutions
 
-A plane wave in vacuum: $S=k\!\cdot\!x$ with $A$ constant, so $\mu=\frac{h}{2\pi}\omega$, $\sigma=0$ and $\varepsilon=0$ — every relation of the closure holds trivially and none is tested. A slowly varying amplitude: with $A=A(x)$ and $\varepsilon\ll1$ the phase is unchanged to first order and the current is conserved to $O(\varepsilon^2)$, but the state is still a single mode, so the entropy is still zero and the thermodynamics is the degenerate one.
+A plane wave in vacuum: $S=k\!\cdot\!x$ with $A$ constant, so $\mu=\frac{h}{2\pi}\omega$, $\sigma=0$ and $\varepsilon_{\mathrm{ad}}=0$ — every relation of the closure holds trivially and none is tested. A slowly varying amplitude: with $A=A(x)$ and $\varepsilon_{\mathrm{ad}}\ll1$ the phase is unchanged to first order and the current is conserved to $O(\varepsilon_{\mathrm{ad}}^2)$, but the state is still a single mode, so the entropy is still zero and the thermodynamics is the degenerate one.
 
-A narrow distribution: if the state is a spread of modes of width $\Delta\omega/\omega\sim\varepsilon$ — the widest the corner can resolve — then the phase is smeared by $\varepsilon$, and the thermal correction and the eikonal error are the same order. That is the corner's one quantitative thermal statement, and it is a statement about the approximation rather than about the world.
+A narrow distribution: if the state is a spread of modes of width $\Delta\omega/\omega\sim\varepsilon_{\mathrm{ad}}$ — the widest the corner can resolve — then the phase is smeared by $\varepsilon_{\mathrm{ad}}$, and the thermal correction and the eikonal error are the same order. That is the corner's one quantitative thermal statement, and it is a statement about the approximation rather than about the world.
 
 ### 4. The scope
 
@@ -61,4 +61,4 @@ The corner yields the chemical potential exactly from the phase's frequency and 
 
 - The checks list, the summary, the notation table and further reading; the position paragraph.
 
-Kept: the boxed supplied/not-supplied pair; the two adiabaticities with $\varepsilon$ and $T\,\mathrm{d}\sigma$; the Knudsen number with $\tau_{\mathrm{rel}}$; the $w=\tfrac13$ reason and the bulk-viscosity vanishing; the loop-cut gap; the chemical-potential display; the Bose $n\to0$ reading; the number-versus-entropy current; the determinacy failure; all three solution cases with $O(\varepsilon^2)$ and $O(\varepsilon)$; and the isentropic disclaimer.
+Kept: the boxed supplied/not-supplied pair; the two adiabaticities with $\varepsilon_{\mathrm{ad}}$ and $T\,\mathrm{d}\sigma$; the Knudsen number with $\tau_{\mathrm{rel}}$; the $w=\tfrac13$ reason and the bulk-viscosity vanishing; the loop-cut gap; the chemical-potential display; the Bose $n\to0$ reading; the number-versus-entropy current; the determinacy failure; all three solution cases with $O(\varepsilon_{\mathrm{ad}}^2)$ and $O(\varepsilon_{\mathrm{ad}})$; and the isentropic disclaimer.

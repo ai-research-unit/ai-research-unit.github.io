@@ -231,7 +231,7 @@ Of the constants, $g=2$ is derived as the double-cover ratio of the rotor and th
 | Symbol | Meaning |
 |---|---|
 | Case $3$ | both coordinates cut, $\frac{h}{2\pi}$ then $v/c$; this category |
-| $\varepsilon_{\mathrm{cls}}=1/(2\pi\nu_\Phi L)$ | the quantum cut's realization, on the amplitude's gradient |
+| $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_\Phi L)$ | the quantum cut's realization, on the amplitude's gradient; equal to $\varepsilon_{\mathrm{cls}}$ on a free solution |
 | $\beta=v/c$ | the velocity cut's ratio |
 | Thomas precession | the Wigner rotation of the comoving frame, $-\tfrac12$ of Larmor |
 | $g=2$ | the double-cover factor of the rotor; derived, not a parameter |

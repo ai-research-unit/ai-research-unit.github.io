@@ -70,7 +70,7 @@ The audit also counts nine limits that clear the test — loop, strong coupling,
 | strong coupling | $1/\alpha_4\to0$ | $9.0\times10^{-48}$ |
 | mean field | $1/N$ | $25\%$ |
 | derivative cut | $(E/\Lambda)^{2}$ | $3.6\times10^{-28}$ |
-| adiabatic | $\varepsilon$ | $\varepsilon^{2}$ |
+| adiabatic | $\varepsilon_{\mathrm{ad}}$ | $\varepsilon_{\mathrm{ad}}^{2}$ |
 | decoupling | $E/\mu_\Xi$ | none |
 | trace mode | $\mu_\Xi/(\mu_\Xi+4\mu_s)$ | none |
 | high temperature | $\mu_\Xi/T$ | none |
