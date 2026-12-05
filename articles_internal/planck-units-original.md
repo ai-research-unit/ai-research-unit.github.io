@@ -2,7 +2,7 @@
 
 ## Status
 
-Internal working note, 2026-12-05. The provenance companion to *Physics Units and the Original Planck Units*, whose Part II adopts this set.
+Internal working note, 2026-12-05. The provenance companion to *Physics Units and the Original Planck Units*, which adopts this set in §*The Original Planck Units*.
 
 **What this note is.** Planck's natural units as he defined them in 1899: length, mass, time and temperature built from $c$, $G$ and $h$. The set that *Physics Units and the Original Planck Units* states is this one; the set the literature states is the later reduced set, built from $h/(2\pi)$ instead of $h$. The two differ by $\sqrt{2\pi}$ in every scale that carries the action, and the difference is not a rewriting: it is a choice of which equality defines the scale.
 
