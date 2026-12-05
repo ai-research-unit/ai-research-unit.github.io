@@ -314,6 +314,28 @@ grep -nE '\$\s+(kg|GeV|MeV|TeV|keV|eV|cm|km|mm|Hz|MHz|GHz|mol|J|K|s)\b' ARTICLE.
 
 **The norm does not change in this step.** The temporal slot is a length because $ct$ is a length and the corpus already writes it that way, not because $c$ is set to one; this step sets nothing to one. The four coefficients of the material position were four lengths before and after.
 
+## The End State, and the Size of the Job
+
+**Nothing remains in metres, seconds, joules, kelvins or kilograms.** A migrated article prints no value in a unit of measurement. Every value is a pure number, and that number is the value of the adimensional Planck ratio: $6.9556\times10^{19}$ where the article said $2.818\times10^{-15}\ \mathrm{m}$, $1.1371\times10^{-34}$ where it said $3.484\times10^{-12}\ \mathrm{MeV}$, $1.6698\times10^{-23}$ where it said $9.109\times10^{-31}\ \mathrm{kg}$. The unit column does not become a label on a number; it disappears, because the number already carries no unit.
+
+**The census, taken 2026-12-05.**
+
+| Count | Value |
+|---|---|
+| Articles in the physics menu (`physics.md`) | $1045$ distinct, over $1060$ links |
+| Article files in `articles_physics/` | $1046$ |
+| Files with no menu entry | $1$ |
+| Articles carrying at least one `\mathrm{unit}` token | $200$ |
+| Total token occurrences in those articles | $1779$ |
+
+**The tokens, by unit.** `GeV` $426$, `kg` $253$, `TeV` $229$, `MeV` $200$, `m` $175$, `s` $143$, `eV` $69$, `K` $62$, `J` $54$, `T` $54$, `C` $50$, `keV` $14$, `MHz` $10$, `cm` $8$, and the remainder single digits. The five worst articles carry $135$, $69$, $66$, $62$ and $53$ tokens.
+
+**Zero is the target and the count is the meter.** The $1779$ is the progress reading: it goes to zero or the migration is not done. Step 6 counts it, and the count is reported per article and in total.
+
+**The $200$ is a floor and not the work list.** The scan sees a markup token; it does not see a bare unit after a display, the six units that collide with symbols, a table column headed "length in metres", or a number in the prose written without either. The remaining $845$ articles still have to pass the symbol-table pass, because an article with no token is not thereby an article with no dimension.
+
+**The order follows the count.** The $200$ articles carry every token the scan can see; they are migrated first and they set the notation. The rest are read by the symbol table, article by article, until the whole menu of $1045$ has been passed once.
+
 ## Summary
 
 **The destination is adimensional ratios, and the corpus is built on them.** Every quantity becomes a ratio to the original Planck unit of its dimension, no quantity is stated in a dimension, and a dimensional object is a defect whether or not it carries a unit token: the scans find units, the symbol table finds dimensions.
