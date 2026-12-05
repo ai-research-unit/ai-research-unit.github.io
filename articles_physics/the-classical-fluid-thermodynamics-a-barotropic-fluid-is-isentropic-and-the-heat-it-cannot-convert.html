@@ -78,7 +78,7 @@
 <p><strong>The question.</strong> <a href="the-equation-of-state-and-the-barotropic-condition.html">The classical fluid band</a> writes an equation of state as a stipulation and a dissipation as a Rayleigh function. Is the thermodynamic closure an extra equation or one of these, and what does the band compute and fail to convert?</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;p=p(\rho)\ \Longrightarrow\ T\,\mathrm{d}\sigma=\mathrm{d}\varepsilon-\mu\,\mathrm{d}n=(\ \cdots)\mathrm{d}\rho\ \Longrightarrow\ \sigma=\sigma(\rho);\qquad T\dot\sigma=\digamma_{\mathrm{dis}},\ \ \digamma_{\mathrm{dis}}\ \text{known},\ T\ \text{not}.\;}
+\boxed{\;p=p(\rho)\ \Longrightarrow\ T\,\mathrm{d}\sigma=\mathrm{d}\varepsilon_{\mathrm{den}}-\mu\,\mathrm{d}n=(\ \cdots)\mathrm{d}\rho\ \Longrightarrow\ \sigma=\sigma(\rho);\qquad T\dot\sigma=\digamma_{\mathrm{dis}},\ \ \digamma_{\mathrm{dis}}\ \text{known},\ T\ \text{not}.\;}
 $$</p>
 <p>Two statements, and the second is the band's limit. <strong>Barotropy implies isentropy</strong>: if the pressure is a function of the density alone, the Gibbs relation makes the entropy a function of the density alone, and continuity then conserves it along every flow. The dissipation is computable and the entropy production is not, because the conversion factor is a temperature the band does not have.</p>
 <p><strong>The article's thesis.</strong> This is the one band where the closure is <strong>already in the fluid</strong>, and the master section says so: for an ordinary fluid the thermodynamic closure <em>is</em> the equation of state, and the band writes it. What the band lacks is a state, and its absence has a precise cost: it can say how much mechanical energy is lost and not how much entropy is gained.</p>
@@ -88,11 +88,11 @@ $$</p>
 <h2 id="barotropy-implies-isentropy">Barotropy Implies Isentropy</h2>
 <p>The argument is three lines and it is the article's core.</p>
 <p>$$
-\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu\,\mathrm{d}n,\qquad p=p(\rho),\qquad \varepsilon=\varepsilon(\rho),\qquad n=n(\rho)
+\mathrm{d}\varepsilon_{\mathrm{den}}=T\,\mathrm{d}\sigma+\mu\,\mathrm{d}n,\qquad p=p(\rho),\qquad \varepsilon_{\mathrm{den}}=\varepsilon_{\mathrm{den}}(\rho),\qquad n=n(\rho)
 $$</p>
 <p>so every differential in the Gibbs relation is a multiple of $\mathrm{d}\rho$, and therefore</p>
 <p>$$
-\mathrm{d}\sigma=\frac{1}{T}\Bigl(\frac{\mathrm{d}\varepsilon}{\mathrm{d}\rho}-\mu\frac{\mathrm{d}n}{\mathrm{d}\rho}\Bigr)\mathrm{d}\rho\equiv \sigma'(\rho)\,\mathrm{d}\rho .
+\mathrm{d}\sigma=\frac{1}{T}\Bigl(\frac{\mathrm{d}\varepsilon_{\mathrm{den}}}{\mathrm{d}\rho}-\mu\frac{\mathrm{d}n}{\mathrm{d}\rho}\Bigr)\mathrm{d}\rho\equiv \sigma'(\rho)\,\mathrm{d}\rho .
 $$</p>
 <p>Two consequences follow and both are exact for the band. <strong>First</strong>, the state space is one-dimensional: density determines pressure, energy and entropy. <strong>Second</strong>, the continuity equation $\partial_{t}\rho+\nabla\!\cdot\!(\rho\vec u)=0$ makes $\sigma$ conserved along every streamline, so the flow is isentropic without any assumption of adiabaticity.</p>
 <p>The converse is the useful half. A non-barotropic equation of state — one with an independent thermal variable — is exactly what makes a flow non-isentropic, and the band's exclusion of such an equation is its exclusion of a temperature.</p>
@@ -112,7 +112,7 @@ $$</p>
 <p><strong>A dissipative flow.</strong> $\digamma_{\mathrm{dis}}&gt;0$: entropy is produced, the sign is known and the amount is $T$-dependent. <strong>The band's one open thermal number.</strong></p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>$p=p(\rho)$, $\varepsilon=\varepsilon(\rho)$ and $n=n(\rho)$ make every term in the Gibbs relation a multiple of $\mathrm{d}\rho$.</li>
+<li>$p=p(\rho)$, $\varepsilon_{\mathrm{den}}=\varepsilon_{\mathrm{den}}(\rho)$ and $n=n(\rho)$ make every term in the Gibbs relation a multiple of $\mathrm{d}\rho$.</li>
 <li>$\sigma=\sigma(\rho)$ and continuity make $\sigma$ conserved along a streamline.</li>
 <li>An incompressible fluid has constant $\sigma$ and no equation of state.</li>
 <li>$T\dot\sigma=\digamma_{\mathrm{dis}}$ with $\digamma_{\mathrm{dis}}=2\mu S_{ij}S^{ij}+\zeta\theta^{2}$.</li>

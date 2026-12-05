@@ -77,8 +77,8 @@
 <h2 id="introduction">Introduction</h2>
 <p>On the spectrally degenerate sector the fluid's speed is a function of its spin angle, and the function is fixed by the algebra. That is the article's whole result. The sector is defined by $B^{2}=0$ with $N\neq0$; on it the two axes of the two frames are orthogonal and the two angles satisfy</p>
 <p>$$
-\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon,
-\qquad \varepsilon=\pm1,
+\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon_{\mathrm{wrd}},
+\qquad \varepsilon_{\mathrm{wrd}}=\pm1,
 $$</p>
 <p>so a field that fixes its spin angle has no freedom left in its rapidity. The velocity is locked to the spin and the lock is not a choice: it is the condition that the element be spectrally degenerate.</p>
 <p>The consequence for the fluid is a one-parameter family of states. A generic element has eight parameters, four of them angles and axes. On the sector the two angles collapse to one and the two axes are constrained to be orthogonal, so the fluid has a single angle and a single direction to play with besides its scale and phase. Speed, Lorentz factor and helicity are then all functions of that one angle, and the table below is the whole kinematics.</p>
@@ -140,12 +140,12 @@ $$</p>
 <p>The count is the sector's dimension and the fluid's degrees of freedom at once. Six real parameters, of which two are the scale and the phase that no motion uses, leave four for the motion: one angle, one direction, and the two components of the transverse rotor axis that the orthogonality leaves.</p>
 <h2 id="the-locking-identity">The Locking Identity</h2>
 <h3 id="the-lemma">The Lemma</h3>
-<p>The closed form of $B^{2}$ on the word contains the sign $\varepsilon$ and a term that is purely imaginary.</p>
+<p>The closed form of $B^{2}$ on the word contains the sign $\varepsilon_{\mathrm{nrm}}$ and a term that is purely imaginary.</p>
 <p><em>Lemma.</em> With $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ and the shorthand $c_b=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$, $s_b=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$, $c_a=\cos\frac{\theta_{\mathrm{axr}}}{2}$, $s_a=\sin\frac{\theta_{\mathrm{axr}}}{2}$,</p>
 <p>$$
-\frac{B^{2}}{\varrho^{2}e^{2i\theta_{\mathrm{pha}}}}=1-\lvert\varepsilon\rvert^{2}+2i\kappa\,c_bc_a\,s_bs_a,
+\frac{B^{2}}{\varrho^{2}e^{2i\theta_{\mathrm{pha}}}}=1-\lvert\varepsilon_{\mathrm{nrm}}\rvert^{2}+2i\kappa\,c_bc_a\,s_bs_a,
 \qquad
-\lvert\varepsilon\rvert^{2}=c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2}.
+\lvert\varepsilon_{\mathrm{nrm}}\rvert^{2}=c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2}.
 $$</p>
 <p><em>Proof.</em> Write $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and multiply the two units out. With $\vec u_{\mathrm b}=\vec u$, $\vec u_{\mathrm r}=\vec v$ and $\vec w=\vec u\times\vec v$,</p>
 <p>$$
@@ -153,17 +153,17 @@ $$</p>
 =\bigl(c_bc_a-i\kappa s_bs_a\bigr)e_t
 +c_bs_a\,\vec v+is_bc_a\,\vec u+is_bs_a\,\vec w,
 $$</p>
-<p>so the scalar part is $\varepsilon$ and the vector part is $\vec Q=c_bs_a\vec v+is_bc_a\vec u+is_bs_a\vec w$. Then</p>
+<p>so the scalar part is $\varepsilon_{\mathrm{nrm}}$ and the vector part is $\vec Q=c_bs_a\vec v+is_bc_a\vec u+is_bs_a\vec w$. Then</p>
 <p>$$
 \vec Q\cdot\vec Q
 =c_b^{2}s_a^{2}-s_b^{2}c_a^{2}-s_b^{2}s_a^{2}\lvert\vec u\times\vec v\rvert^{2}+2i\kappa\,c_bs_as_bc_a,
 $$</p>
-<p>and $\lvert\vec u\times\vec v\rvert^{2}=1-\kappa^{2}$. Replacing $s_a^{2}$ by $1-c_a^{2}$ in the first term turns $c_b^{2}s_a^{2}-s_b^{2}$ into $1-c_b^{2}c_a^{2}$, and the $\kappa^{2}$ term absorbs into $\lvert\varepsilon\rvert^{2}$ as written.</p>
+<p>and $\lvert\vec u\times\vec v\rvert^{2}=1-\kappa^{2}$. Replacing $s_a^{2}$ by $1-c_a^{2}$ in the first term turns $c_b^{2}s_a^{2}-s_b^{2}$ into $1-c_b^{2}c_a^{2}$, and the $\kappa^{2}$ term absorbs into $\lvert\varepsilon_{\mathrm{nrm}}\rvert^{2}$ as written.</p>
 <p>Checked on six random configurations. With $\vec u_{\mathrm b}=\vec e_x$, $\vec u_{\mathrm r}$ at cosine $\kappa$, and six random triples of $(\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},\kappa)$, the computed $B^{2}$ agrees with the display to every printed digit. Two of the six: at $\theta_{\mathrm{rpd}}=0.971$, $\theta_{\mathrm{axr}}=0.935$, $\kappa=0.302$ the value is $0.004741+0.137403i$; at $\theta_{\mathrm{rpd}}=0.217$, $\theta_{\mathrm{axr}}=3.322$, $\kappa=-0.269$ it is $0.992595+0.005292i$.</p>
 <h3 id="the-theorem">The Theorem</h3>
 <p><strong>The sector is exactly the orthogonal locus with the identity's two solutions.</strong></p>
 <p><em>Theorem.</em> $\tilde\Xi$ lies on $\Sigma_{10}$ if and only if $\kappa=0$ and $c_b^{2}c_a^{2}=1$.</p>
-<p><em>Proof.</em> By the lemma, $B^{2}=0$ needs both the real and the imaginary parts of $1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a$ to vanish. The imaginary part is $2\kappa c_bc_as_bs_a$, and $c_b&gt;0$ always, so it vanishes exactly when $\kappa=0$ or $s_a=0$ or $s_b=0$. Take the three cases.</p>
+<p><em>Proof.</em> By the lemma, $B^{2}=0$ needs both the real and the imaginary parts of $1-\lvert\varepsilon_{\mathrm{nrm}}\rvert^{2}+2i\kappa c_bc_as_bs_a$ to vanish. The imaginary part is $2\kappa c_bc_as_bs_a$, and $c_b&gt;0$ always, so it vanishes exactly when $\kappa=0$ or $s_a=0$ or $s_b=0$. Take the three cases.</p>
 <ul>
 <li>$\kappa=0$: the imaginary part vanishes identically and the real part is $1-c_b^{2}c_a^{2}$, so $B^{2}=0$ is the identity $c_b^{2}c_a^{2}=1$.</li>
 <li>$s_a=0$, that is $\theta_{\mathrm{axr}}=0$ or $\pi$: the imaginary part vanishes, and the real part is $1-c_b^{2}c_a^{2}$ with $c_a^{2}=1$, which is $1-c_b^{2}=-s_b^{2}$, vanishing only at $\theta_{\mathrm{rpd}}=0$. That is the scalar line, which is one point of the first case.</li>
@@ -177,7 +177,7 @@ $$</p>
 <li>The branch with $c_a&gt;0$ is $\theta_{\mathrm{axr}}\in[0,\pi)$, and the spin angle runs through the forward half turn.</li>
 <li>The branch with $c_a&lt;0$ is $\theta_{\mathrm{axr}}\in(\pi,2\pi]$, and the same rapidity is reached by the spin angle on the other side of $\pi$.</li>
 </ul>
-<p>The two sheets are the two signs of $\varepsilon$ and they are not related by a symmetry of the algebra. <a href="the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html">The Sign ε and the Rigidity Constraint on Σ₁₀</a> treats the sign's range and its complex extension; here only the consequence matters, that the two sheets cover different halves of the spin angle and give the same speed.</p>
+<p>The two sheets are the two signs of $\varepsilon_{\mathrm{nrm}}$ and they are not related by a symmetry of the algebra. <a href="the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html">The Sign ε and the Rigidity Constraint on Σ₁₀</a> treats the sign's range and its complex extension; here only the consequence matters, that the two sheets cover different halves of the spin angle and give the same speed.</p>
 <h2 id="the-kinematics">The Kinematics</h2>
 <h3 id="speed-is-a-function-of-the-spin-angle">Speed Is a Function of the Spin Angle</h3>
 <p>Eliminating the rapidity gives the Lorentz factor directly in the spin angle. From $c_bc_a=\pm1$, $c_b=1/\lvert c_a\rvert$ and $\cosh\theta_{\mathrm{rpd}}=2c_b^{2}-1$, so</p>
@@ -237,7 +237,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The numbers are exact where they look exact. The Lorentz factors $1$, $3$ and $7$ are $2\sec^{2}-1$ at cosines $1$, $2^{-1/2}$ and $1/2$, and the corresponding speeds are $0$, $2\sqrt{2}/3$ and $10\sqrt{2}/7$. Checked against the word: at $\theta_{\mathrm{axr}}=\pi/2$ the computed $B^{2}$ is $4.4\times10^{-16}$ and $\varepsilon=1.000000$, and at $\theta_{\mathrm{axr}}=2\pi/3$ they are $2.2\times10^{-16}$ and $1.000000$, so the locking identity holds to machine zero.</p>
+<p>The numbers are exact where they look exact. The Lorentz factors $1$, $3$ and $7$ are $2\sec^{2}-1$ at cosines $1$, $2^{-1/2}$ and $1/2$, and the corresponding speeds are $0$, $2\sqrt{2}/3$ and $10\sqrt{2}/7$. Checked against the word: at $\theta_{\mathrm{axr}}=\pi/2$ the computed $B^{2}$ is $4.4\times10^{-16}$ and $\varepsilon_{\mathrm{nrm}}=1.000000$, and at $\theta_{\mathrm{axr}}=2\pi/3$ they are $2.2\times10^{-16}$ and $1.000000$, so the locking identity holds to machine zero.</p>
 <p>The monotonicity is the theorem's second face. Speed rises with the spin's rotation angle, from rest at zero to the speed of light at the half turn, and it does so without bound in the rapidity. A sector field cannot be fast and slowly spinning.</p>
 <h3 id="helicity-in-the-aligned-configuration">Helicity in the Aligned Configuration</h3>
 <p>With the declared axis orthogonal to the rotor axis, the spin direction is a fixed combination of the declared axis and the direction of motion. Write $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ and take $\vec e_z\perp\vec u_{\mathrm r}$. Then</p>
@@ -309,7 +309,7 @@ $$</p>
 <td>$\cos$, $\sin$ of half the rotor angle</td>
 </tr>
 <tr>
-<td>$\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$</td>
+<td>$\varepsilon_{\mathrm{nrm}}=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$</td>
 <td>Scalar part relative to the modulus</td>
 </tr>
 <tr>
