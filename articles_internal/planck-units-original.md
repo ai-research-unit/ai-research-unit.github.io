@@ -227,4 +227,4 @@ The mass wave number is the same number only up to the phase convention: $\nu_m 
 - P. A. M. Dirac, "The quantum theory of the emission and absorption of radiation", *Proc. R. Soc. A* **114** (1927) 243; received 2 December 1926. The paper introduces the barred letter, standing for $h/(2\pi)$.
 - N. Bohr, "On the constitution of atoms and molecules", *Phil. Mag.* **26** (1913) 1. Angular momentum in units of $h/(2\pi)$, ten years before the symbol.
 - *Physics Units and the Original Planck Units*  -  the corpus's declaration of this set, with the working table, the residues and the conversion factors.
-- *Migration to Planck Ratios: Step One, the Procedure*  -  the procedure that applies the scales.
+- *Migration to Original Planck Ratios: Step One, the Procedure*  -  the procedure that applies the scales.

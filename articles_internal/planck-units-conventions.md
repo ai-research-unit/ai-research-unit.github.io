@@ -4,7 +4,7 @@
 
 Internal working note, 2026-12-05. The single statement of the Planck conventions.
 
-**What this note is.** The constants, the scales, the rule, the residues, the working table, the conversion factors and the interlock, each stated once. It is not a procedure. The procedure that applies these conventions to an article is *Migration to Planck Ratios: Step One*.
+**What this note is.** The constants, the scales, the rule, the residues, the working table, the conversion factors and the interlock, each stated once. It is not a procedure. The procedure that applies these conventions to an article is *Migration to Original Planck Ratios: Step One*.
 
 **Why it is separate.** A procedure that restates its conventions drifts from them. The conventions are fixed here; the procedure points at them and never repeats a table.
 
