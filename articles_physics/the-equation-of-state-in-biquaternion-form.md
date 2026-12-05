@@ -166,6 +166,8 @@ so the two differ by $Q_{\mathrm{qnt}}\partial_{\imath}\rho_{\mathrm{num}}$. The
 
 The name "pressure" is inherited and defensible at the level of the stress's scalar part; the *use* of the name as if the fluid equations could be written with $p_{\mathrm{eff}}$ in place of $p$ is not defensible, because the quantum force is not a pressure gradient. The corpus keeps the two labels for exactly this reason, and the next article in the category, [The Local Entropy Current](the-local-entropy-current.html), has to decide which of the two appears in the entropy production — and it appears as neither alone, as that article shows.
 
+**What the difference is called, and what it rules out.** A stress built from gradients of the density is Korteweg's — $\sigma_{\imath\jmath}=\kappa(\partial_{\imath}\partial_{\jmath}\rho_{\mathrm{num}}-\delta_{\imath\jmath}\partial^{2}\rho_{\mathrm{num}})$, the stress a liquid carries at a diffuse interface, with $\kappa$ a property of the interface and not of the state at a point. The name fixes what the fluid is: in the pure state $p_{\mathrm{th}}$ vanishes and $p_{\mathrm{eff}}=p_{\mathrm{qnt}}$ is entirely of this kind, so the free wave equation's fluid is a dust whose only stress is capillary and which carries no $p(\rho_{\mathrm{num}})$ at all. A gas has a pressure and no surface tension; this fluid has a surface tension and no pressure, and that is why a linear wave equation is not the equation of an ordinary fluid — there is nothing in the field for the pressure to be a function of.
+
 ## The Combined Equation of State
 
 ### The display

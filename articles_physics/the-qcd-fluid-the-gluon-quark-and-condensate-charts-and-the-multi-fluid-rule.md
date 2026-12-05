@@ -267,7 +267,9 @@ element, matching the block's $3\times3$ Hermitian matrix's nine entries minus t
 directions counted twice. The arithmetic is the block-fluid article's.
 
 **The consistency check with the field equation.** The gluon chart's colour current is the field equation's source, and
-its covariant conservation is the field equation's Bianchi identity. The two articles' statements agree.
+its covariant conservation is the field equation's Bianchi identity. The two articles' statements agree. What the slot
+carries is therefore a colour charge and not the fluid's density, and its ordinary divergence is not zero: the continuity
+equation here is an identity of the field equation's structure, which is the ladder's third degradation reached by gauging.
 
 **The consistency check with the thermodynamics.** The closure the thermodynamic article supplies is the equation of
 state this article's charts lack, and the two articles' variables are the same. A reader should be able to move from one

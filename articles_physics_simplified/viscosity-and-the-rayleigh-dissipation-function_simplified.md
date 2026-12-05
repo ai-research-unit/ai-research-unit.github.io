@@ -39,7 +39,7 @@ It does not claim no variational principle exists for a viscous fluid: several d
 2. Its work rate is twice the Rayleigh dissipation function, so an isolated viscous flow's energy falls and its entropy production is $2F_{\mathrm{rlh}}/T\geq0$.
 3. No action can carry that fixed-sign term, because it is odd under time reversal, so viscosity removes the phase and no datum.
 4. In one dimension the Hopf–Cole transformation carries Burgers' equation exactly into the linear heat equation, and in three dimensions only for potential flow.
-5. The heat equation is not a wave equation: its frequency is imaginary and its kernel is not cone-supported, being the overdamped limit of a damped wave equation.
+5. The heat equation is not a wave equation: its frequency is imaginary and its kernel is not cone-supported, being the overdamped limit of a damped wave equation — and what that costs is causality, an infinite signal speed, the fault being the instantaneity and not the sign: a relaxation time in the stress makes the fluxes inertial and restores a front speed, $\sqrt{\digamma_{\mathrm{kin}}/\tau}$, bounded by $c$ when $\digamma_{\mathrm{kin}}\le\tau c^{2}$.
 
 ## One-Sentence Version
 

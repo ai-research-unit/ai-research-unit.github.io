@@ -9,7 +9,7 @@ $$
 \underbrace{\partial\!\cdot\!j=0,\qquad \sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=g_4j_{a,\jmath}}_{\text{two derivatives, no gradient stress}}\qquad\text{against}\qquad \underbrace{\sigma_{\imath\jmath}=\frac{\kappa}{\Lambda^2}\bigl(\partial_{\imath}\partial_{\jmath}\rho-\delta_{\imath\jmath}\partial^2\rho\bigr)}_{\text{the Korteweg stress the tower adds}}
 $$
 
-That coincidence is why the derivative cut can be read as a statement about the fluid at all: in an ordinary fluid the gradient expansion is over a mean free path and is unrelated to the Lagrangian's operator content — Navier–Stokes is first order in gradients while the underlying theory is renormalisable at any order in the same counting — but here the fluid variables are the fields.
+That coincidence is why the derivative cut can be read as a statement about the fluid at all: in an ordinary fluid the gradient expansion is over a mean free path and is unrelated to the Lagrangian's operator content — Navier–Stokes is first order in gradients while the underlying theory is renormalisable at any order in the same counting — but here the fluid variables are the fields. That holds for any exact chart, not this one; [Ostrogradsky](ostrogradsky-or-why-no-rung-goes-past-two-derivatives_simplified.html) states it once, and this article supplies the corner and the coefficient.
 
 ## The Load-Bearing Ideas
 

@@ -133,7 +133,7 @@ $$
 J_{\mathrm{ofb}}=0.
 $$
 
-This is the restriction's price, and it is six equations. They are not fluid equations: they do not involve the three densities or the flow, and they constrain the source instead. A reader who omits them has assumed that the strong sector is closed under the parent's dynamics, which it is not.
+This is the restriction's price, and it is six equations. They are not fluid equations: they do not involve the three densities or the flow, and they constrain the source instead. What that costs the continuity slot is worth naming: the three densities are not independently conserved, because the six conditions replace the rates a continuity equation would have given, and the block's conservation statement is the restricted one and not the parent's. A reader who omits them has assumed that the strong sector is closed under the parent's dynamics, which it is not.
 
 The boundary is sharp and it is honest. The strong fluid is the $3\times3$ block's chart on the surface $J_{\mathrm{ofb}}=0$. Where the quark source populates the off-block direction, the chart is not a solution and the restriction is only a parametrisation. The corpus's own tier language calls this a Layer-B statement: the group has an address, and the algebra is not entered.
 

@@ -109,6 +109,6 @@ In biquaternion form the relativistic quantum field is one element per event who
 
 ## What This Simplification Omits
 
-- The introduction's survey of the thirty-five-article fluid family and the roadmap, the derivation of the word (cited to its own articles), the discussion of the cone's geometry and its own article, and the summary, notation and further reading.
+- The introduction's survey of the thirty-six-article fluid family and the roadmap, the derivation of the word (cited to its own articles), the discussion of the cone's geometry and its own article, and the summary, notation and further reading.
 
 Kept: the element and its basis; both equations with the centrality remarks; the "relativistic"/"quantum" readings; the count $1+1+3+3=8$ with the model-versus-coordinates distinction; the four factor types with ranges and the two tables; the scalar velocity remark and the factor-of-two argument; the $N$-regularity box and the cone's two real conditions; the two numerical excursions with all quoted values; the scalar and spinor cone descriptions; the two-factor decomposition; the scalar/spinor table with closure and vorticity; the four denials; and the established/interpretation/not-claimed split.

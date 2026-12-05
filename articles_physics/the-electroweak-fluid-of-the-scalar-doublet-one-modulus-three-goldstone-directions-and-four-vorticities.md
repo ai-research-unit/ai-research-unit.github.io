@@ -100,7 +100,7 @@ with the doublet's current $j^{a}_{\jmath}=i(H^{\dagger}\tau^{a}D_{\jmath}H-(D_{
 
 The Gauss law is the constraint. The temporal components carry no $\partial_{t}^{2}$ of $A^{a}_{0},B_{0}$ because the four connections have no mass term at the tree level; they fix the potentials from the charges. After the breaking, one combination is the photon's Gauss law and the other three are the massive vectors' constraints.
 
-Continuity is the phase's equation. The phase direction's current is the hypercharge current; its ordinary divergence vanishes because the abelian field strength's divergence is identically zero, and its covariant divergence is the statement that the doublet's charge is conserved. The non-abelian part of the current is covariantly conserved and not ordinarily.
+Continuity is the phase's equation. The phase direction's current is the hypercharge current; its ordinary divergence vanishes because the abelian field strength's divergence is identically zero, and its covariant divergence is the statement that the doublet's charge is conserved. The non-abelian part of the current is covariantly conserved and not ordinarily. So the quantity the slot carries is a charge and not a number, and the ladder's degradation of continuity arrives here by a road of its own: not by changing the carrier but by eating the phase, so the flow that would have carried a density rate is spent on the longitudinal gauge field.
 
 ## The Gauge Dependence, and What Is Physical
 

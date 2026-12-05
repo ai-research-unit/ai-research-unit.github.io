@@ -67,7 +67,7 @@ a number. The corner has nothing to say about it.
 large-$N$ limit is not the fluid's potential; the fluid describes the singlet sector.
 
 **The consequence.** The corner's domain is the singlet sector, and the colour index is summed on the way in. That
-is why it never appears on the way out.
+is why it never appears on the way out. So the corner has no colour charge to conserve and no colour continuity to lose: the current the fluid's continuity equation carries is a singlet current, and a non-singlet conservation law is a question the corner cannot be asked.
 
 **Where $N$ appears as a number rather than an index.** The cleanest example is the ratio of hadronic to muonic
 cross sections in electron–positron annihilation, $R=N_c\sum_f Q_f^{2}$. Above the bottom threshold the sum of squared

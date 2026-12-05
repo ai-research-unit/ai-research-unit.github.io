@@ -176,6 +176,10 @@ Dirac's is the electron's and Klein–Gordon's is the scalar's.
 **The siblings.** The interacting fluids have the source and the collisions; the free fluid has neither. The difference
 is the vertex.
 
+**The corner.** At $m=0$ the chart has no value: the density vanishes while the current stays finite, so what remains is a
+wave with momentum and intensity and no rest frame. The massless limit is not a fourth child but the boundary at which the
+fluid reading stops.
+
 ## Five Checks
 
 **The continuity check.** Each chart has a conserved current. The check is the divergence.
@@ -222,3 +226,4 @@ is zero for the scalar and the field strength for the vector; the source is zero
 - Takehiko Takabayasi, “Relativistic Hydrodynamics of the Dirac Matter,” *Progress of Theoretical Physics* 4 (1949), for the Dirac chart.
 - Peter R. Holland, *The Quantum Theory of Motion* (Cambridge University Press, 1993), for the polar reading of the free fields.
 - The internal note *Reducing the Complete Standard Model Density to Its Cases*, for the free-layer fluid branch.
+- [The Massless Fluid, Where the Label and Value Charts Both Fail](the-massless-fluid-where-the-label-and-value-charts-both-fail.html), for the corner.

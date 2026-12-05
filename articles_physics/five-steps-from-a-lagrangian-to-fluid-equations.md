@@ -232,7 +232,7 @@ A rung can fail to close for want of order, and it can fail to close for want of
 
 ## The Classical Layer: The Count the Skeleton Has to Reproduce
 
-An ordinary fluid is the skeleton's degenerate case, and stating it fixes what the skeleton means. The classical equations are not derived here — they are the base, written before any field was read as a fluid, and they sit in *The fluid's equations and their solutions* in *the Standard Model's composite corner*. What belongs here is the one comparison that S2 makes possible, because the comparison is a count and the count is the test.
+An ordinary fluid is the skeleton's degenerate case, and stating it fixes what the skeleton means. The classical equations are not derived here — they are the base, written before any field was read as a fluid, and they sit in *The Skeleton*'s classical layer, in *From the Element to the Fluid Equations*. What belongs here is the one comparison that S2 makes possible, because the comparison is a count and the count is the test.
 
 | Object | Data at a point | Removed by |
 | --- | --- | --- |

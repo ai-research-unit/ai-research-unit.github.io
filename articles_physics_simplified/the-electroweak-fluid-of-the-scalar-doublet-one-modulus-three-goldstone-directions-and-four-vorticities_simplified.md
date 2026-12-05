@@ -41,7 +41,7 @@ The four Yang–Mills equations are the vorticity's: $\sum_\imath\varepsilon_\im
 
 $H\mapsto e^{i\alpha(x)}H$ shifts the phase by $\alpha(x)$: a velocity that shifts by a gradient is a pure gauge field's velocity, not a fluid's. The density is invariant, the two coset directions are Goldstones, the phase is the third; after the gauge choice $H=(0,(v+h)/\sqrt2)$ the flow vanishes and the orientation is fixed. So the physical fluid is one density with no independent velocity, with the four connections' curvature as vorticity and $p=-V$ at the vacuum.
 
-This is a negative mark: the strong sector's fluid also has a gauge-dependent flow, but its density labels are gauge invariant and its three labels are physical; here the flow and the two coset directions are the same Goldstone directions, and the same $1+3$ count serves both as the chart and as the list of what is eaten.
+This is a negative mark: the strong sector's fluid also has a gauge-dependent flow, but its density labels are gauge invariant and its three labels are physical; here the flow and the two coset directions are the same Goldstone directions, and the same $1+3$ count serves both as the chart and as the list of what is eaten. What continuity carries is therefore a charge and not a number, and the phase is eaten rather than varied, so the flow that would have carried a density rate is spent on the longitudinal gauge field.
 
 ### 6. Three configurations, and what is not claimed
 

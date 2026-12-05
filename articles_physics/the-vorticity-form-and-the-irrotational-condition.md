@@ -5,7 +5,7 @@
 
 ## Introduction
 
-Irrotationality is not an assumption about how fluids behave; it is the statement that three components of the velocity are one datum. A flow whose curl vanishes is the gradient of a scalar, so its three velocity components are the three derivatives of one function. A flow whose curl does not vanish carries two further numbers at each point, and those two numbers have no place in a description that carries only a density and a potential. This article states the obstruction, states the exception, and says which curl is meant.ne case the algebra was built for.
+Irrotationality is not an assumption about how fluids behave; it is the statement that three components of the velocity are one datum. A flow whose curl vanishes is the gradient of a scalar, so its three velocity components are the three derivatives of one function. A flow whose curl does not vanish carries two further numbers at each point, and those two numbers have no place in a description that carries only a density and a potential. This article states the obstruction, states the exception, and says which curl is meant. The Galilean curl is the case the algebra was built for, and it is the one the classical fluid uses.
 
 The obstruction is a lemma, not a physical law. If $\vec v=\vec\nabla_\Phi\digamma_{\mathrm{vel}}$ then $\vec\nabla_\Phi\times\vec v=0$ identically; conversely, if $\vec\nabla_\Phi\times\vec v=0$ on a simply connected domain then $\digamma_{\mathrm{vel}}$ exists. The converse is the Poincaré lemma, and its hypothesis is topological: the domain, not the flow. A flow with vanishing curl on a domain with a hole has a potential that is defined only up to a period around the hole. That period is the circulation, and it is the second subject of this article.
 
@@ -81,7 +81,7 @@ The circulation is the period of the potential, and it is not fixed by the local
 
 In a classical fluid the period is free. Potential flow around a cylinder has an arbitrary circulation, and the lift on the cylinder is $\rho_{\mathrm{mass}}U\Gamma_{\mathrm{cir}}$ with $U$ the free-stream speed. Nothing in the fluid equations fixes $\Gamma_{\mathrm{cir}}$; the Kutta condition of aerofoil theory is an extra hypothesis, added to select one value among a continuum.
 
-**A period that is fixed rather than free requires a potential that is an angle.** An angle is defined modulo a full turn, so a loop that returns it to itself plus a whole number of turns fixes the circulation at a discrete set of values. That is a different class of fluid: the potential is a phase, the flow carries a quantised invariant, and the integer is the winding. This article states the free case, and the fixed case is a property of the reading rather than of the equations written here.
+**A period that is fixed rather than free requires a potential that is an angle.** An angle is defined modulo a full turn, so a loop that returns it to itself plus a whole number of turns fixes the circulation at a discrete set of values. That is a different class of fluid: the potential is a phase, the flow carries a quantised invariant, and the integer is the winding. The quantum is $h/m$, and the names are Onsager's and Feynman's. This article states the free case, and the fixed case is a property of the reading rather than of the equations written here.
 
 ## What a Rotational Flow Is
 

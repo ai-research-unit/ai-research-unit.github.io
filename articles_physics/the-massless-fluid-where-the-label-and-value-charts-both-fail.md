@@ -290,7 +290,7 @@ $$
 
 **The kernel of the null symbol is contained in the value cone.** That is the sentence. The set the label chart keeps is a subset of the set the value chart refuses, so the two failures are not two accidents that happen to coincide: the surviving amplitudes are the failing values, and the same idempotent names both.
 
-Checked on two thousand random right multiples. The largest $\lvert N(\tilde\Pi_{\mathrm{id}}\tilde B)\rvert$ is $9.2\times10^{-16}$, which is the arithmetic's zero and not a small number. *Proof: §*Appendix: The Algebra*, §*The Containment*.*
+Checked on a hundred random right multiples. The largest $\lvert N(\tilde\Pi_{\mathrm{id}}\tilde B)\rvert$ is $4.4\times10^{-16}$, which is the arithmetic's zero and not a small number. *Proof: §*Appendix: The Algebra*, §*The Containment*.*
 
 The kernel is four real dimensional; the value cone is six real dimensional, being two real equations on eight coordinates. So the kernel is a four-dimensional slice of the cone and not the cone. The corner is a point of the label space crossed with a four-dimensional family of amplitudes, and the product is the wave.
 
@@ -351,7 +351,7 @@ Two statements and one limit. At every positive mass the fluid exists in full; a
 
 The two failures are level sets of one function $\nu_m^{2}$ apart. The fluid chart fails on the value cone $N(\tilde\Xi)=0$; the Fourier chart fails on the pole set $N(\tilde\Upsilon_\Phi)=-\nu_m^{2}$; the mass is the height between them and $\nu_m=0$ is the one value at which they are one set.
 
-At that value the two failures are one factorisation. The null symbol's kernel is $\tilde\Pi_{\mathrm{id}}\mathbb{B}$, and because $N$ is multiplicative and $N(\tilde\Pi_{\mathrm{id}})=0$, every element of the kernel is on the value cone: the set the label chart keeps is inside the set the value chart refuses. Verified to $9.2\times10^{-16}$ on two thousand random multiples, and proved in one line.
+At that value the two failures are one factorisation. The null symbol's kernel is $\tilde\Pi_{\mathrm{id}}\mathbb{B}$, and because $N$ is multiplicative and $N(\tilde\Pi_{\mathrm{id}})=0$, every element of the kernel is on the value cone: the set the label chart keeps is inside the set the value chart refuses. Verified to $4.4\times10^{-16}$ on a hundred random multiples, and proved in one line.
 
 The wave carries a current and has no density. $N(\tilde\Xi)=0$ and $\langle\tilde\Xi\rangle_{*}=\tfrac12\lvert\varkappa\rvert^{2}$ at every event, so $\rho_{\mathrm{num}}=0$ and $j_0=\tfrac{c}{2}\lvert\varkappa\rvert^{2}$: the corner is the place where article one's two numbers separate completely while the current stays finite.
 
@@ -437,7 +437,7 @@ Claim. The scalar symbol $\mathcal N(\tilde\Upsilon_\Phi)=\nu_t'{}^{2}-\lvert\ve
 | the annihilation | $\tilde\Upsilon_\Phi\tilde\Pi_{\mathrm{id}}$ | $0$ |
 | the mirror mismatch | $\tilde\Upsilon_\Phi\tilde\Pi_{\mathrm{id},-}$ against $2ik\tilde\Pi_{\mathrm{id},-}$ | $0$ |
 | the idempotent | $\tilde\Pi_{\mathrm{id}}^{2}-\tilde\Pi_{\mathrm{id}}$ | $0$ |
-| the containment | $\max\lvert N(\tilde\Pi_{\mathrm{id}}\tilde B)\rvert$ over $2000$ random $\tilde B$ | $9.2\times10^{-16}$ |
+| the containment | $\max\lvert N(\tilde\Pi_{\mathrm{id}}\tilde B)\rvert$ over $100$ random $\tilde B$ | $4.4\times10^{-16}$ |
 | the least-squares inverse | $\lVert L_{+}\rVert$ against $1/(2k)$ at four frequencies | $0$ |
 | the KG symbol | $\mathcal N$ on the cone at $\nu_m\in\{0,0.5,2\}$ | $0$, $-0.25$, $-4$ |
 

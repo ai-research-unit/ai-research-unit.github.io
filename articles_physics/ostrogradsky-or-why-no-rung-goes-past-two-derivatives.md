@@ -7,7 +7,7 @@
 
 **The claim.** A nondegenerate Lagrangian that depends on a field's second derivative — or any higher one — has a Hamiltonian that is linear in one of its momenta, and a linear Hamiltonian is unbounded below. **That is Ostrogradsky's theorem**, and it is why every rung of this corpus is built from the field and its first derivative only. The corpus never states the theorem and never needs to: it is a structural reason for a structural fact, and the fact is that no density in the chain contains a second derivative of a field.
 
-**What is established.** Four things. First, the construction: the extra canonical pair, the momentum that appears linearly, and the resulting state of unbounded energy. Second, the count: an $N$-th order density gives $2N$ pieces of canonical data, and half of the extra ones carry the wrong sign. Third, what the corpus's second-order *appearances* actually are — the Madelung transformation's $\nabla^{2}\varrho/\varrho$, the Korteweg stress, the quantum pressure — and that none of them is a higher-derivative term in an action. Fourth, the two escapes the theorem allows, degeneracy and effective-field-theory truncation, and which of the two each of the corpus's cases uses.
+**What is established.** Five things. First, the construction: the extra canonical pair, the momentum that appears linearly, and the resulting state of unbounded energy. Second, the count: an $N$-th order density gives $2N$ pieces of canonical data, and half of the extra ones carry the wrong sign. Third, what the corpus's second-order *appearances* actually are — the Madelung transformation's $\nabla^{2}\varrho/\varrho$, the Korteweg stress, the quantum pressure — and that none of them is a higher-derivative term in an action; Fourth, the two escapes the theorem allows, degeneracy and effective-field-theory truncation, and which of the two each of the corpus's cases uses. Fifth, in §*The Cut in the Fluid Variables*, what the theorem says when it is read in fluid variables, where the derivative count and the fluid's gradient expansion are the same count.
 
 **Why it belongs here.** The two articles above state a density and its integral, and this one states the ceiling on what a density may contain; the two below are the chart and the constraint algorithm, and the theorem is what keeps a density out of their reach. It answers the question a careful reader will ask at the first gradient correction: why is $\nabla^{2}\varrho$ allowed in the pressure and not in the action?
 
@@ -82,6 +82,18 @@ The same reading applies to the Korteweg stress. Its gradient term is a gradient
 
 The test, in one line. Count the derivatives in the *density*, not in the equation. Second-order equations from first-order densities are the normal case; second-order densities are the pathological one.
 
+### The Cut in the Fluid Variables
+
+The same test reads the other way when the theory is written in fluid variables, and the reading is generic: it needs only that the chart be exact.
+
+**The two expansions coincide.** If the fluid variables are the field's own — an amplitude and a phase, or a density and an orientation — then the chart is an algebraic reparametrisation and not an approximation, so a derivative of a field is a derivative of a fluid variable. A fluid term carrying $n$ gradients of the density is therefore a field operator carrying $n$ more derivatives, and cutting the action at a scale $\Lambda$ cuts the fluid's gradient expansion at the same place. That is not how an ordinary fluid behaves: there the gradient expansion is an expansion in the mean free path, and Navier–Stokes is first order in the velocity's gradient while the theory beneath it is renormalisable at every order in that counting. Here the two counts are one count, and the reason is the exactness of the chart.
+
+**What the first excluded operator is, in the fluid's language.** It is the first term beyond the perfect-fluid level, and its stress is built from gradients of the density — a two-gradient stress, the Korteweg term that a real liquid carries at a vapour interface. It is therefore not a new force: it is the fluid's surface tension, and it appears exactly where the derivative cut is placed.
+
+**Why that makes the cut a statement about well-posedness.** A two-gradient stress raises the flow equation to fourth order, and the extra pair it needs is the ghost this article's theorem counts, sitting at $\Lambda$. So "the action is truncated" and "the fluid is well posed" are one statement and not two: the fluid at the leading order carries no surface tension, and the surface tension it does carry is the visible sign that the expansion has an edge.
+
+**What the coincidence does not do.** It does not make the truncation controlled. That still needs a power counting for the cut and a statement of which scale is integrated out, and the coincidence says only where the cut lands in the fluid's variables — not that the terms below it are small. The model where this section's reading is worked out in full is [The Truncated Fluid Above $M_{\mathrm{VR}}$](the-truncated-fluid-above-m-c-the-second-order-flow-and-the-korteweg-stress-the-tower-would-add.html), which supplies the stress's coefficient and the corner; this section supplies the reason it is a fluid statement at all.
+
 ## The Two Escapes, and Which the Corpus Uses
 
 **Escape one: degeneracy.** If the highest derivative's coefficient is a constraint, the extra pair is removed. The Dirac density is the corpus's case and $f(R)$ gravity is the standard one — a fourth-order-looking theory that is a scalar-tensor theory with no extra state. The corpus's first-order rungs are degenerate in exactly this sense, and the Dirac–Bergmann article is where the removal is performed.
@@ -109,6 +121,8 @@ A nondegenerate density with a second or higher derivative gives an extra canoni
 In this corpus the ghost's scalar part is negative and its norm is negative together, because the energy is the scalar part of a Hermitian element and the norm is the indefinite form's. Stability and unitarity fail as one display, which is the theorem's sharpest form here.
 
 No rung goes past two derivatives because every density is a bilinear in one gradient. The second-order *appearances* are not second-order *actions*: the quantum potential's $\nabla^{2}\varrho/\varrho$ and the Korteweg stress come from gradient energies that are first order in each factor, and a variation raises the equation's order without raising the density's. The test is to count derivatives in the density.
+
+Read in fluid variables, the same count says that cutting the action cuts the fluid's gradient expansion at the same place, that the first excluded operator is a two-gradient Korteweg stress — the fluid's surface tension — and that a fourth-order flow equation carries the ghost at the cut, so well-posedness of the fluid and truncation of the action are one statement.
 
 Two escapes are available and the corpus uses both: degeneracy, which removes the pair as a constraint, and the cutoff, which puts the ghost's mass out of reach. Neither evades the theorem; both are what the theorem permits. The lattice's doublers are the discrete face of the same trade.
 

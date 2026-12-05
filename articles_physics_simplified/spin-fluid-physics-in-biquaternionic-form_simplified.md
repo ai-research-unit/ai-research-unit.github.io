@@ -87,7 +87,7 @@ $$
 \frac{\partial p_{\mathrm{th}}}{\partial\omega_{k\jmath}}\neq S_{\Psi,k\jmath}\qquad\text{when }\omega_{k\jmath}\neq\omega_{\mathrm{eq},k\jmath},
 $$
 
-the two sides being different objects rather than two values of one — the left the derivative of the equation of state along the equilibrium surface, the right the actual spin density, which relaxes towards that surface at its own rate.
+the two sides being different objects rather than two values of one — the left the derivative of the equation of state along the equilibrium surface, the right the actual spin density, which relaxes towards that surface at its own rate. The surface is where the measurements are: the $\Lambda$ hyperon's polarization and vector-meson spin alignment in a heavy-ion collision are read as the polarization the local vorticity and temperature fix, at $\mu_{\mathrm{spn}}=(h/4\pi)\omega$ and $\tanh(\mu_{\mathrm{spn}}/k_BT)$.
 
 The count:
 
