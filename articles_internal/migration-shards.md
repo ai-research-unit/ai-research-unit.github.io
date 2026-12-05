@@ -11,6 +11,43 @@ Nothing in this file overrides it.
 **A shard is done when** every article on it has been migrated in both
 directories, `git status` is clean, and the per-shard report is written.
 
+## Progress
+
+**The census, taken 2026-12-05 before the shards were dispatched.** It is project state, not procedure, and it is here because the procedure note does not carry perishable numbers.
+
+| Count | Value |
+|---|---|
+| Articles in the physics menu (`physics.md`) | $1046$ |
+| Menu links | $1061$ |
+| Article files in `articles_physics/` | $1046$ |
+| Files with no menu entry | $0$ |
+| Articles carrying at least one `\mathrm{unit}` token | $200$ |
+| Total token occurrences in those articles | $1779$ |
+
+**The $1061$ is not a duplicate count.** Fifteen articles are linked a second time from a child model section, and every one of those second links carries a comment beginning "the parent's" — it cites the parent rather than restating it. Both menus agree: $1046$ articles, $1061$ links, no broken link, no orphan.
+
+**The tokens, by unit.** `GeV` $426$, `kg` $253$, `TeV` $229$, `MeV` $200$, `m` $175$, `s` $143$, `eV` $69$, `K` $62$, `J` $54$, `T` $54$, `C` $50$, `keV` $14$, `MHz` $10$, `cm` $8$, the remainder single digits. The five worst articles carry $135$, $69$, $66$, $62$ and $53$ tokens.
+
+**Zero is the target and the count is the meter.** Recount after the merges, per article and in total.
+
+## Shard totals
+
+| Shard | Category | Articles | Agent |
+|---|---|---|---|
+| 1.1 | Biquaternion Universe | 48 | running |
+| 2.1 | Relativity | 47 | running |
+| 2.2 | Relativity | 47 | running |
+| 3.1 | Generic Model | 58 | running |
+| 3.2 | Generic Model | 58 | running |
+| 3.3 | Generic Model | 57 | running |
+| 4.1 | Primordial Model | 51 | running |
+| 4.2 | Primordial Model | 51 | running |
+| 5.1 | Primordial Model Force-Free | 27 | running |
+| 6.1 | Primordial Model Traceless-Yukawa | 26 | running |
+| 7.1 | Primordial Model Massless-Traceless | 32 | running |
+| 8.1 | Primordial Model Massless-Scalar | 30 | **blocked, concurrency cap** |
+| | | **532** | |
+
 ## Category 1 — 48 articles, 1 shard(s)
 
 ### Shard 1.1 — 48 articles, lines 1 to 48
