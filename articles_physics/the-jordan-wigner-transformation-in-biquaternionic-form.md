@@ -313,7 +313,7 @@ $$
 
 and the two differ only by the overall sign that the frame fixes. The Peirce sign is a copy index inside $\mathbb{B}$; the chirality is not. The basis operator is $-iR_{\mathrm{axf},\vec e_z}$, a pure right multiplier, and its side is the right slot; its central form is the sign $\chi=i\tilde{Ζ}_{\mathrm{ad}}$ of the complexified algebra.
 
-The frame is Clifford, with $\varepsilon=(1,-1,-1,-1)$ and $I_4=L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$ the identity basis operator:
+The frame is Clifford, with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ and $I_4=L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$ the identity basis operator:
 
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4 ,
@@ -321,7 +321,7 @@ $$
 \gamma_5^2=I_4 ,
 \qquad
 \{\gamma_{\imath},\gamma_5\}=0 ,
-\qquad \varepsilon=(1,-1,-1,-1),$$
+\qquad \varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),$$
 
 all three checked operator by operator.
 

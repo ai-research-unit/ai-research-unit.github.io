@@ -249,5 +249,5 @@ the corner's error.
 - [Dimension-Six Four-Fermion Operators](dimension-six-four-fermion-operators-allowed-f-cubed-forbidden.html). Why there is no dimension-6 photonic term.
 - [The Photon Gas at Dimension Eight](the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html). The coefficients' thermodynamics.
 - [The Effective Theory](the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html). The construction in general.
-- [The Two Cuts' Order](the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html). The order the matching requires.
+- [The Two Cuts' Order](the-two-cuts-order-the-derivative-cut-before-epsilon-and-the-anomaly-it-buys.html). The order the matching requires.
 - [The Deleted $F^4$ Tower](the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes.html). The coefficients' origin in the deletion.

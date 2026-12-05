@@ -1,4 +1,4 @@
-# __The Four-Component Spinor Without Pair Production: What $h/2\pi\to0$ Keeps and What It Only Deletes__
+# __The Four-Component Spinor Without Pair Production: What $\varepsilon_{\mathrm{cls}}\to0$ Keeps and What It Only Deletes__
 
 ----> <a href="../articles_physics_simplified/the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -8,7 +8,7 @@
 **The question.** This is the *Fields, Representations and Admissible Terms* slot of the classical corner, and its
 question is what becomes of a four-component spinor when the loop coordinate is sent to zero. The naive answer —
 that the spinor becomes a two-component object, as it does in the non-relativistic corner — is wrong, and the
-article's work is to say exactly which structures of the Dirac field survive $h/2\pi\to0$ and which are removed.
+article's work is to say exactly which structures of the Dirac field survive $\varepsilon_{\mathrm{cls}}\to0$ and which are removed, with $\varepsilon_{\mathrm{cls}}\equiv\frac{h/(2\pi)}{S}$ the action of the field in units of the quantum and $S$ that action.
 
 **The claim.** The corner keeps all four components and both signs of the energy, and it deletes only the
 *production* of pairs. The negative-energy solutions remain solutions of the same equation; what disappears is the
@@ -48,7 +48,7 @@ mass term couples them. The Dirac matrices act on the four components; the algeb
 only admissible bilinears at dimension four are $\bar\psi\psi$, $\bar\psi\gamma_\mu\psi$ and
 $\bar\psi\gamma_\mu\gamma_5\psi$ with their antisymmetric partners.
 
-**What the corner keeps.** Every one of these structures. The limit $h/2\pi\to0$ does not change the
+**What the corner keeps.** Every one of these structures. The limit $\varepsilon_{\mathrm{cls}}\to0$ does not change the
 representation, does not project onto a chiral half, and does not remove the mass term. The four components are
 still four, and the two chiral halves are still coupled by $m_f$. The measure of the path integral is what loses
 its $h/2\pi$, not the field's index structure.
@@ -61,7 +61,7 @@ the negative-energy mode is still a mode of the same classical equation.
 
 **The two deletions are not the same operation.** Corner 2's $v/c\to0$ removes the lower two components by the
 Foldy–Wouthuysen transformation, and with them the negative-energy branch as a dynamical object. Corner 1's
-$h/2\pi\to0$ leaves the branch in place and removes the transition. A reader who conflates the two will think the
+$\varepsilon_{\mathrm{cls}}\to0$ leaves the branch in place and removes the transition. A reader who conflates the two will think the
 classical spinor is two-component, which it is not.
 
 ## The Density and the Action from the Force
@@ -148,7 +148,7 @@ and not a chain: one cannot be reached from the other by taking a limit at fixed
 content itself differs.
 
 **The link that is missing.** A chain from the density to a measured rate runs density, propagator, vertex,
-amplitude, rate. Every link is present at $h/2\pi\to0$ except the last: a rate is a squared amplitude summed over
+amplitude, rate. Every link is present at $\varepsilon_{\mathrm{cls}}\to0$ except the last: a rate is a squared amplitude summed over
 final states, and a sum over the states of a pair is a closed fermion line. The corner's chain ends at the amplitude,
 and its cross sections are the tree cross sections for that reason alone.
 
@@ -207,7 +207,7 @@ spinor.
 
 ## Checks
 
-1. The components. Four complex, unchanged by $h/2\pi\to0$.
+1. The components. Four complex, unchanged by $\varepsilon_{\mathrm{cls}}\to0$.
 2. The branches. Two, $E=\pm\sqrt{\mathbf p^{2}+m^{2}}$, both retained as solutions.
 3. The pair threshold. $2m_ec^{2}=1.022$ MeV.
 4. The deleted object. The transition amplitude between branches, of order $\alpha$, not the states.
@@ -228,7 +228,7 @@ The classical corner keeps the whole Dirac structure and deletes one amplitude. 
 signs, the mass term, $C$ as a symmetry of the equation and the tree moment $g=2$ all survive; the pair channel
 and the anomaly do not.
 
-| structure | at $h/2\pi\to0$ |
+| structure | at $\varepsilon_{\mathrm{cls}}\to0$ |
 |---|---|
 | four components | kept |
 | negative-energy solutions | kept |

@@ -144,7 +144,7 @@ reached by the same rule applied to a different syntactic position.
 | corner | where $\mu_{\Xi}$ sits | the rule's verdict |
 | --- | --- | --- |
 | $1$ | not in $h/2\pi$; in the inventory the endpoint keeps | the bar stands, the inventory moves |
-| $2$ | in $\varepsilon=mc/p$, through the mass | the comparator is gone for fifteen scalars |
+| $2$ | in $\varepsilon_{\mathrm{cls}}=mc/p$, through the mass | the comparator is gone for fifteen scalars |
 | $6$ | wholly, in $E/\mu_{\Xi}$ | the parameter is undefined, not small |
 | $7$ | wholly, in $\mu_{\Xi}/(\mu_{\Xi}+4\mu_{s})$ | the parameter is its own endpoint |
 | $8$ | wholly, in $\mu_{\Xi}/T$ | the condition is vacuous at every $T>0$ |

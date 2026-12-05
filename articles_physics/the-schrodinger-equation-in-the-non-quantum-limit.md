@@ -11,7 +11,7 @@ Take the complete polar decomposition of the parent, count one spatial derivativ
 
 What the polar chart settles before any parameter appears. Three things, and none of them is available in a form-first account. The amplitude of the limit is the word's scale $\varrho$ and not a coefficient read off a column. The density of the limit is the parent's Hermitian norm $\rho_{\mathrm{num}}=2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, which equals $2\varrho^{2}$ exactly when the boost is the identity and to no order otherwise. And the frame's two brackets — the boost's connection and the rotor's — carry no derivative of a rapidly varying object, so the parameter does not order them: they are either present or absent, and the parent's own class statement says which case closes.
 
-The pair is closed on the central class, $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$, and the parent proves that class is invariant exactly under a central Hamiltonian. The limit therefore takes place inside the central class. A general field's word has four brackets and its pair is not closed, so there is nothing to order; the limit is not defined on it, and no truncation of the four brackets is claimed here.
+The pair is closed on the central class, $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_{t}$, and the parent proves that class is invariant exactly under a central Hamiltonian. The limit therefore takes place inside the central class. A general field's word has four brackets and its pair is not closed, so there is nothing to order; the limit is not defined on it, and no truncation of the four brackets is claimed here.
 
 The criterion. $\epsilon=1/(2\pi\nu_{\Phi}L)$, with $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$ and $L$ the length over which the scale varies, $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$. The quantum potential over the kinetic energy is $\epsilon^{2}$; the scale's gradient over the phase's is $\epsilon$. The parameter is defined in *The Non-Quantum Limit of the Biquaternion Model*, and it is the same one here, with $\varrho$ in the place of the amplitude.
 
@@ -248,7 +248,7 @@ The cost is one restriction. The pair is closed on the central class, that class
 | $\theta_{\mathrm{pha}}$, $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | The central angle; the action |
 | $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ | Rapidity and axis of the boost |
 | $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | Angle and axis of the rotor |
-| $\varepsilon e_{t}$ | The rotor on the central class |
+| $\varepsilon_{\mathrm{wrd}} e_{t}$ | The rotor on the central class |
 | $\langle\tilde X\rangle_{\natural}=\tilde X\tilde X^{\natural}$ | Quaternionic norm |
 | $\rho_{\mathrm{num}}=2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | Hermitian norm; the density |
 | $\vec\nabla_\Phi S$ | Phase gradient; real quaternion in $\mathbb{B}_{H}$ |

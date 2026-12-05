@@ -23,7 +23,7 @@ What this article does not do. It does not choose a model: the four declarations
 
 **Units.** Time, length and mass are kept as three separate dimensions, $M$, $L$ and $T$, and neither $c$ nor $h$ is set to one. A dimension check made after setting $c=1$ and $h=2\pi$ is a check of the shortcut and not of the integral, and the whole content of §*The Dimension of the Integral* would evaporate under it. The constant of action is written $\frac{h}{2\pi}$ and is never given a private name.
 
-The metric and the weight. The metric is the unit metric, $\delta_{\imath\jmath}=(1,1,1,1)$, with four coefficients all $+1$. The plain weight $\varepsilon=(1,-1,-1,-1)$ is a sign vector of the product and not a metric: it stands inside every sum that contracts a four-vector with itself, it carries no inverse and no determinant, and the one minus of the interval $-\langle\tilde R_\Phi\rangle_{\natural}=-r'^{2}_{t}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ is the square of the $i$ in the temporal coordinate, $Q_t=i r'_{t}$.
+The metric and the weight. The metric is the unit metric, $\delta_{\imath\jmath}=(1,1,1,1)$, with four coefficients all $+1$. The plain weight $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ is a sign vector of the product and not a metric: it stands inside every sum that contracts a four-vector with itself, it carries no inverse and no determinant, and the one minus of the interval $-\langle\tilde R_\Phi\rangle_{\natural}=-r'^{2}_{t}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ is the square of the $i$ in the temporal coordinate, $Q_t=i r'_{t}$.
 
 **The measure.** $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ is the product of the four coordinates of the material four-position
 
@@ -347,7 +347,7 @@ $$
 | $d^{4}r_{\Phi}$ | the measure, of dimension $L^{4}$, written $dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ |
 | $1/c$ | the conversion carrying $TL^{-1}$; $c$ is never set to one, and it turns an energy times a length into an action |
 | $h$, $h/2\pi$ | the action quantum and the reduced action quantum, both $ML^{2}T^{-1}$; $2\pi S/h$ is a pure number |
-| $\varepsilon=(1,-1,-1,-1)$ | the plain sign weight of the product, a sign vector and not a metric |
+| $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | the plain sign weight of the product, a sign vector and not a metric |
 | $\mathcal L^{(d)}$ | the rows of mass dimension $d$; $\mathcal L^{(4)}$ is the truncation |
 | $S^{(4)}$ | the action of the truncation, the object a model article calls its complete action |
 | $n$ | the winding number of a topological density, an integer, whose coefficient is a parameter |

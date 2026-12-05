@@ -47,7 +47,7 @@ G_{\imath}^{2}=\varepsilon_{\imath}\,\mathrm{id},\qquad
 \{\xi,G_{\imath}\}=0\qquad(\imath=t,x,y,z),
 $$
 
-with $\varepsilon=(1,-1,-1,-1)$, the products read as actions and $\mathrm{id}$ the identity action. There is no root, no idempotent and no split behind these five maps: each is a product by units, and nothing else is introduced to hold it.
+with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, the products read as actions and $\mathrm{id}$ the identity action. There is no root, no idempotent and no split behind these five maps: each is a product by units, and nothing else is introduced to hold it.
 
 **The side, which is what chirality is.** A basis operator is the operator $L_aR_b$, acting $Q\mapsto aQb$, and it has two slots: the left one, where $a$ multiplies, and the right one, where $b$ multiplies. An operator multiplies on the left, on the right, or on both, and that is the whole of the corpus's notion of operator chirality ([Operator Chirality on the Biquaternion Algebra](../articles_maths/operator-chirality-on-the-biquaternion-algebra.html)): a property of the operator, not a sign carried by an element. The five maps above are read on that scale and they are not alike. The time generator is $G_t=iR_{\vec e_x}$, a **pure right multiplier**, because $L_{e_t}$ is the identity and a basis operator with the left slot empty is a right multiplication. The three spatial generators occupy **both slots**, $G_{\imath}=iL_{\vec e_k}R_{\vec e_y}$. The chirality is a **pure right multiplier** too,
 
@@ -226,7 +226,7 @@ $$
 
 which vanishes exactly when $m=0$. The mass is the only explicit breaking, and the identity is exact at the classical level. The quantum correction to it — the axial anomaly, which adds a term even at $m=0$ — belongs to the companion articles; the *spontaneous* breaking that a condensate produces is a separate phenomenon from that anomaly.
 
-**Why the sum carries no metric factor.** The metric is already spent inside the generators, since $G_0^{2}=+\mathrm{id}$ and $G_{\imath}^{2}=-\mathrm{id}$ differ in sign exactly as the entries of $g$ do. Hence $j_{5k}$ is the contravariant spatial component and $\sum_{\imath}\partial j_{5\imath}/\partial x_{\imath}=\partial j_5^0/\partial r'_t+\vec\nabla_\Phi\cdot\vec j_5$ is the divergence; an extra $\varepsilon$ would apply the metric a second time.
+**Why the sum carries no metric factor.** The metric is already spent inside the generators, since $G_0^{2}=+\mathrm{id}$ and $G_{\imath}^{2}=-\mathrm{id}$ differ in sign exactly as the entries of $g$ do. Hence $j_{5k}$ is the contravariant spatial component and $\sum_{\imath}\partial j_{5\imath}/\partial x_{\imath}=\partial j_5^0/\partial r'_t+\vec\nabla_\Phi\cdot\vec j_5$ is the divergence; an extra $\varepsilon_{\mathrm{sgn}}$ would apply the metric a second time.
 
 **The companion's notation.** There the identity reads $\langle\tilde\nabla_\Phi,\tilde J_{\Phi,5}\rangle_{\natural}=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,5})=2im\,\tilde{Ξ}^{\natural}\xi\tilde{Ξ}$, the time slot of $\tilde J_{\Phi,5}$ carrying the factor $ic$ that the $i r'_t$ coordinate requires. The two notations name the same operator, and the same glyph: $\xi$ is the corpus's chirality operator, the frame's fifth basis operator, a pure right multiplier, and it takes the value $-1$ on $\tilde{Ξ}_{L}$ and $+1$ on $\tilde{Ξ}_{R}$ in either notation.
 

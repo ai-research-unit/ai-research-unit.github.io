@@ -51,7 +51,7 @@ The truncated theory is constrained, with the mechanical shell as its Hamiltonia
 
 There is no quantum potential. The limit drops the amplitude's second derivative against the phase's squared, and the dropped term is the quantum potential. Without a quantum potential there is no quantum correction, and the flow is the classical one.
 
-The phase is classical, and the current is exact. The word is $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$; the phase's variation gives the transport equation, and the current $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ is conserved. The current is not a particle number and the phase is not an amplitude: the phase is $\theta_{\mathrm{pha}}=2\pi S/h$, and what is absent is a sum over histories weighted by $e^{2\pi iS/h}$, pair creation and the loop. A loop would need a quantum field and a closed circuit; the free scalar has neither.
+The phase is classical, and the current is exact. The word is $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_{t}$; the phase's variation gives the transport equation, and the current $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ is conserved. The current is not a particle number and the phase is not an amplitude: the phase is $\theta_{\mathrm{pha}}=2\pi S/h$, and what is absent is a sum over histories weighted by $e^{2\pi iS/h}$, pair creation and the loop. A loop would need a quantum field and a closed circuit; the free scalar has neither.
 
 ## What the Apparatus Does Not Contain
 

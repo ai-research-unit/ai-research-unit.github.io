@@ -101,7 +101,7 @@ $$
 \gamma_0=iL_{e_t}R_{\vec e_x},\quad \gamma_1=iL_{\vec e_x}R_{\vec e_y},\quad \gamma_2=iL_{\vec e_y}R_{\vec e_y},\quad \gamma_3=iL_{\vec e_z}R_{\vec e_y},\quad \gamma_5=-iL_{e_t}R_{\vec e_z} .
 $$
 
-They satisfy the Clifford relations, with the sign vector $\varepsilon=(1,-1,-1,-1)$.
+They satisfy the Clifford relations, with the sign vector $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$.
 
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}\mathrm I_4,\qquad

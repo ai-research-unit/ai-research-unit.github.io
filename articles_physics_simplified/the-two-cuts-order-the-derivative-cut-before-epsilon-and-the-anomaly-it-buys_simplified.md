@@ -1,6 +1,6 @@
-# __The Two Cuts' Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys__
+# __The Two Cuts' Order: $p/\Lambda$ Before $\varepsilon$ and the Anomaly It Buys__
 
-----> <a href="../articles_physics/the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html">Full version of this article</a>
+----> <a href="../articles_physics/the-two-cuts-order-the-derivative-cut-before-epsilon-and-the-anomaly-it-buys.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The derivative cut must come before the loop cut. In that order the coefficients are matched while the loop still exists — the Pauli coefficient $a_e=\alpha/2\pi=1.1614\times10^{-3}$ and the anomaly's $e^{2}/4\pi^{2}=\alpha/\pi$ — and the loop cut then deletes the loop without deleting the numbers. In the reverse order the anomaly and $a_e$ are zero, with nothing to return to; and where a regulator acts before the cut, it buys a spurious $F\tilde F$ term of order one times $\alpha/\pi$.

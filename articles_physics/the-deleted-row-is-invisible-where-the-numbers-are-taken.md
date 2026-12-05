@@ -58,7 +58,7 @@ deletion moves a printed quantity only if it depends on the fermion masses *and*
 | # | limit | parameter | where it is evaluated | at $y'=0$ |
 | --- | --- | --- | --- | --- |
 | 1 | classical, $h/2\pi\to0$ | $h/2\pi$ | the remainder, $\alpha_{4}/\pi$ and $9\lambda_{1}^{2}$ | unchanged: neither term holds a Yukawa |
-| 2 | short-wavelength, $\varepsilon\to0$ | $\varepsilon$ | the scalars' ratio | unchanged: no Yukawa in it |
+| 2 | short-wavelength, $\varepsilon_{\mathrm{cls}}\to0$ | $\varepsilon_{\mathrm{cls}}$ | the scalars' ratio | unchanged: no Yukawa in it |
 | 3 | low-energy, $p/\Lambda\to0$ | $p/\Lambda$ | the cut | unchanged: the cut is the premise, the row is inside the list |
 | 4 | mean-field, $1/N\to0$ | $1/N$ | the group | unchanged: $N=4$ is the group's |
 | 5 | strong-coupling, $1/g_{4}\to0$ | $1/g_{4}$ | the connection | unchanged: $g_{4}$ holds no Yukawa |

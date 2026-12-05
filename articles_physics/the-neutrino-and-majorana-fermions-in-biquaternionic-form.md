@@ -79,7 +79,7 @@ and they are read at once: $c_0^{2}$ is $\vec e_x^{2}=-1$, $c_{\imath}^{2}$ is $
 
 $$
 D=\sum_{\imath} \varepsilon_{\imath}\, c_{\imath}\,\frac{\partial}{\partial x_{\imath}},\qquad
-\varepsilon=(1,-1,-1,-1),\qquad
+\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),\qquad
 D^{2}=\Box_\Phi=\sum_{\imath}\frac{\partial^{2}}{\partial R_{\imath}^{2}}=-\frac{\partial^{2}}{\partial {r'_{t}}^{2}}+\Delta_\Phi .
 $$
 
@@ -337,7 +337,7 @@ $\gamma_5$ is the reference-frame basis operator of the chirality; the chirality
 
 The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ and the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.
 
-The identities the bodies cite. In the $\gamma$ reading, with $\varepsilon=(1,-1,-1,-1)$ the sign vector of the basis operators,
+The identities the bodies cite. In the $\gamma$ reading, with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ the sign vector of the basis operators,
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
 (\gamma_{\imath})^2=-I_4,\qquad
@@ -390,7 +390,7 @@ The left-handedness of the neutrino is empirical, and the mass values and mixing
 | $c_0:\tilde{Ξ}\mapsto\tilde{Ξ}\vec e_x$; $c_{\imath}:\tilde{Ξ}\mapsto\vec e_{\imath}\tilde{Ξ}\vec e_y$ | The four real multipliers of the frame; $c_0^2=-1$, $c_{\imath}^2=+1$, pairwise anticommuting |
 | $D=\sum_{\imath}\varepsilon_{\imath} c_{\imath}\partial/\partial x_{\imath}$ | Kinetic operator; $D^2=\Box_\Phi$; $D_p=-i\sum_{\imath}\varepsilon_{\imath} p_{\imath} c_{\imath}$ |
 | $\Box_\Phi=-\partial^2/\partial {r'_{t}}^2+\Delta_\Phi$ | d'Alembertian; $\Delta_\Phi$ is the material Laplacian |
-| $\varepsilon=(1,-1,-1,-1)$ | Sign vector of the frame |
+| $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | Sign vector of the frame |
 | $\mathcal{C}:\tilde{Ξ}\mapsto i\bar{\tilde{Ξ}}$ | Charge conjugation; $\mathcal{C}^2=1$, $\xi\mathcal{C}=-\mathcal{C}\xi$, $\mathcal{C}D=D\mathcal{C}$ |
 | $\tilde{Ξ}_c=\mathcal{C}\tilde{Ξ}$ | Charge conjugate; $\tilde{Ξ}_c=\tilde{Ξ}$ defines Majorana |
 | $\tilde{Ξ}=i\bar{\tilde{Ξ}}$ | Majorana condition; equivalent to $\tilde{Ξ}_{L}=i\overline{\tilde{Ξ}_{R}}$ |

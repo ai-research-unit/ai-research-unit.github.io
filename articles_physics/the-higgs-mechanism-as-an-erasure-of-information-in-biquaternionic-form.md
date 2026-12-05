@@ -17,7 +17,7 @@ The reason the two statements do not contradict each other is the subject of the
 The article proceeds as follows. The symmetric phase is set up with its circle of degenerate vacua, and the informational status of the phase is fixed. The erasure is then shown to be the elimination of a redundant direction, with the invariant content of the vacuum isolated. The relocation of the information into the longitudinal mode and the mass is then derived, with the mass coefficient recomputed on a generic connection. The symmetry-breaking map is read as a channel — $*$-unitary on the full degrees of freedom and many-to-one only on the invariant ones — and compared with the loss of confinement and with the redundancy of the orbit. The vacuum is then read as a stable record, in the structure of einselection, and the Landauer comparison is drawn. A ledger separates the framework's own construction from the imports.
 
 $$
-\varepsilon=(1,-1,-1,-1)
+\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)
 $$
 
 on these coordinates, the same convention in which the Maxwell density is $-\tfrac14\sum_{\imath,\jmath}\varepsilon_{\imath}\varepsilon_{\jmath} F_{\imath\jmath}F_{\imath\jmath}$. Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and $c_0$ its vacuum value. The states of the informational sector are $\tilde{Ϛ}_{\Psi}\in\mathbb{B}_{\Psi}$ with $2\,\mathrm{Sc}\tilde{Ϛ}_{\Psi} = 1$, parametrized by the Bloch vector, $\tilde{Ϛ}_{\Psi} = \tfrac12(e_t + i\vec s_{\Psi})$, $|\vec s_{\Psi}|\leq1$; the relative entropy of two states is $S(\tilde{Ϛ}_{\Psi,1}\|\tilde{Ϛ}_{\Psi,2})$.
@@ -287,7 +287,7 @@ This distinguishes the mechanism from the two neighbours. Unlike confinement, wh
 | $m_h^2 = 2\beta v^2$ | Radial-mode mass |
 | $\tilde{A}_{\Phi}\in\mathbb{B}_{\Phi}$, $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ | Connection and transformation law |
 | $D_{\imath} = \partial/\partial R_{\imath} + i\kappa A_{\imath}$, $\kappa =\frac{2\pi ϙ}{h}$ | Covariant derivative and coupling |
-| $\varepsilon=(1,-1,-1,-1)$ | Coordinate signs for contractions |
+| $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | Coordinate signs for contractions |
 | $\Gamma = -(\frac{h}{2\pi ϙ\,v})\vartheta_{\mathrm{fld}}$ | Phase function of the unitary fixing condition |
 | $\mathcal{A}_{\imath} = A_{\imath} + (\frac{h}{2\pi ϙ\,v})\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}$ | Invariant combination carrying the mass |
 | $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$, $M_A =\frac{2\pi ϙ\,v}{h}$ | Connection (Proca) mass; the record |

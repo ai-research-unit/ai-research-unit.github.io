@@ -28,12 +28,12 @@ Four parameters and two branches.
 $$
 \tilde A_\Phi=
 \begin{cases}
-\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}, & \langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}<0,\\[2pt]
+\varepsilon_{\mathrm{wrd}}\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}, & \langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}<0,\\[2pt]
 \varrho\,\tilde U_{\Psi,\mathrm b}\,\hat u, & \langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}>0,
 \end{cases}
 $$
 
-with $\varrho>0$, $\varepsilon=\pm1$ on the timelike branch, a signed rapidity on the spacelike one, and the axis locked to $\vec A$ there. The chart has a scale, a rapidity and two axis angles on each branch; it has no phase and no rotor, because the field is real and a real four-vector has nothing for a phase to act on.
+with $\varrho>0$, $\varepsilon_{\mathrm{wrd}}=\pm1$ on the timelike branch, a signed rapidity on the spacelike one, and the axis locked to $\vec A$ there. The chart has a scale, a rapidity and two axis angles on each branch; it has no phase and no rotor, because the field is real and a real four-vector has nothing for a phase to act on.
 
 Two brackets and not four. The derivative is
 

@@ -33,7 +33,7 @@ The rows are the order of the entry. The four forms first, because they are the 
 
 $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ is the biquaternion algebra, with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t=1$, $\vec e_{\imath}^{2}=-e_t$, and central scalar imaginary $i$, $i^{2}=-1$. A general element is $\tilde Q=\sum_{\imath} Q_{\imath} e_{\imath}$, with $Q_{\imath}\in\mathbb{C}$ and $\mu\in\{t,x,y,z\}$. In the centre–vector split it is $\tilde Q=c+v$, with $c=Q_te_t$ in the centre $\mathbb{B}_C$ and $v=\sum_{\imath\in\{x,y,z\}}Q_{\imath}\vec e_{\imath}$ in the vector subspace $\mathbb{B}_V$.
 
-The three conjugations. The scalar part is $\mathrm{Sc}$, taking the coefficient of $e_t$. The coefficientwise conjugation is $\bar{\cdot}$. The quaternion conjugation is ${}^{\natural}$, with $Q^{\natural}_{\jmath}=\varepsilon_{\jmath} Q_{\jmath}$ and $\varepsilon=(1,-1,-1,-1)$. The Hermitian conjugation is ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, so $Q^{*}_{\jmath}=\varepsilon_{\jmath}\overline{Q_{\jmath}}$. Both ${}^{\natural}$ and ${}^{*}$ are involutions, and ${}^{\natural}$ is an algebra automorphism.
+The three conjugations. The scalar part is $\mathrm{Sc}$, taking the coefficient of $e_t$. The coefficientwise conjugation is $\bar{\cdot}$. The quaternion conjugation is ${}^{\natural}$, with $Q^{\natural}_{\jmath}=\varepsilon_{\jmath} Q_{\jmath}$ and $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$. The Hermitian conjugation is ${}^{*}=\bar{\cdot}\circ{}^{\natural}$, so $Q^{*}_{\jmath}=\varepsilon_{\jmath}\overline{Q_{\jmath}}$. Both ${}^{\natural}$ and ${}^{*}$ are involutions, and ${}^{\natural}$ is an algebra automorphism.
 
 The vector calculus. The vector parts carry the complex bilinear dot product $(\vec Q_1,\vec Q_2)=\sum_{\imath\in\{x,y,z\}} Q_{1k}Q_{2k}$ and the cross product $\vec Q_1\times\vec Q_2$, both complex bilinear, so that
 
@@ -680,7 +680,7 @@ The four cuts are four and not one. A degenerate biquaternion is not the same ob
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{*}$, $H$ | the Hermitian form, the weight, $\mathrm{Sc}(\tilde Q_1\tilde Q_2^{*})$, inertia $(8,0)$ |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural*}$, $\mathrm{Kr}$ | the Krein form, the volume, $\mathrm{Sc}(\tilde Q_1^{\natural}\tilde Q_2^{*})$, inertia $(2,6)$ |
 | $\langle\tilde Q_1,\tilde Q_2\rangle=\mathrm{Sc}\bigl(K_1(\tilde Q_1)K_2(\tilde Q_2)\bigr)$, $\langle\tilde Q\rangle=\langle\tilde Q,\tilde Q\rangle$ | one expression, two arities: two arguments give the form, one gives the algebraic norm; $K_1$ is the identity or ${}^{\natural}$, $K_2$ the identity or ${}^{*}$ |
-| $\varepsilon=(1,-1,-1,-1)$ | the sign vector of the quaternion conjugation, which the first slot applies |
+| $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | the sign vector of the quaternion conjugation, which the first slot applies |
 | $\mathrm E$, $\mathrm I_4$ | the two sets of values on a basis; $\mathrm E$ carries the signs, $\mathrm I_4$ the plus signs |
 | $P(\tilde Q)$, $N(\tilde Q)$, $H(\tilde Q)$, $\mathrm{Kr}(\tilde Q)$ | the four norms, with values in $\mathbb{C}$, $\mathbb{C}$, $\mathbb{R}$, $\mathbb{R}$ |
 | $(4,4)$, $(4,4)$, $(8,0)$, $(2,6)$ | the realified inertias of the four norms |

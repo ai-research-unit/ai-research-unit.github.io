@@ -243,17 +243,17 @@ $Z(\rho)(\partial\rho)^{2}\sim Zk^{2}\rho^{2}$ with the kept term $V\sim m^{2}\r
 and the limit's error on the potential's coefficient is therefore
 
 $$
-\left(\frac{k}{m}\right)^{2}=\left(\frac{2\pi\bar\lambda_C}{\lambda}\right)^{2}=(2\pi\varepsilon)^{2},
+\left(\frac{k}{m}\right)^{2}=\left(\frac{2\pi\bar\lambda_C}{\lambda}\right)^{2}=(2\pi\varepsilon_{\mathrm{cls}})^{2},
 $$
 
-with $\varepsilon=\bar\lambda_C/\lambda$ the adiabatic ratio of the neighbouring article.
+with $\varepsilon_{\mathrm{cls}}=\bar\lambda_C/\lambda$ the adiabatic ratio of the neighbouring article.
 
 **Why the two errors are the same number.** The homogeneous limit's error and the adiabatic corner's error are the same
 ratio, because both ask how fast the background varies compared with the only length the field has. That is not a
 coincidence of notation; it is the same question asked about two different objects, and the corpus's nine limits
 count them separately because they are applied to different quantities.
 
-**What the article can and cannot say about it.** It can say the error is $(2\pi\varepsilon)^{2}$ in shape and that it
+**What the article can and cannot say about it.** It can say the error is $(2\pi\varepsilon_{\mathrm{cls}})^{2}$ in shape and that it
 vanishes with the gradient. It cannot say its size, because neither $\lambda$ nor $m$ is fixed: the relevant
 wavelength is set by whatever configuration one applies the potential to, and $m=\mu_\Xi$ has no value. So the error is
 a function of two unknowns, and the honest statement is exactly the one the internal audit makes: nowhere stated.

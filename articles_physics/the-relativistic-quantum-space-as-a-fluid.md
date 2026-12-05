@@ -23,7 +23,7 @@ all four survive, with [The Spin-Half Fluid of the Biquaternion Dirac Field](../
 Energy-Momentum Tensor](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-energy-momentum-tensor.html) for its spin current and [The Electrodynamic Fluid](the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html) for its coupling, and for why a central connection adds a force and no torque.
 [The Spin-One Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-one-fluid.html) takes the vector case, with [The Charged Proca
 Fluid](../articles_internal/archives/Charged-Proca/the-charged-spin-one-fluid.html) for its coupling. The closing group is the algebra that reads all of them: the bilinears, the choices the word leaves open, the
-sign $\varepsilon$ with its rigidity constraint, the locking of velocity to spin on the degenerate sector, and the boundary at which the chart ends.
+sign $\varepsilon_{\mathrm{nrm}}$ with its rigidity constraint, the locking of velocity to spin on the degenerate sector, and the boundary at which the chart ends.
 
 ## The Object: One Element at Each Event
 
@@ -106,15 +106,15 @@ The reading has two cases, and they differ in how many factors survive and in wh
 | | scalar case | spinor case |
 | --- | --- | --- |
 | element | central, $\tilde\Xi=\Xi_t e_t$ | general, four coefficients |
-| word | $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ | four factors |
-| data at an event | $\rho_{\mathrm{num}}$, $S$, $\varepsilon=\pm1$ | $\rho_{\mathrm{num}}$, $S$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ |
+| word | $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_t$ | four factors |
+| data at an event | $\rho_{\mathrm{num}}$, $S$, $\varepsilon_{\mathrm{wrd}}=\pm1$ | $\rho_{\mathrm{num}}$, $S$, $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$, $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ |
 | equations | two real equations from one complex one | four coupled brackets |
 | closure | closed: continuity and energy | not closed: the brackets are constrained and not determined |
 | vorticity | the four-velocity is a gradient | not a gradient: the frame's curl is the source |
 | domain | the cone is the nodal set | the cone is strictly larger than the nodal set |
 | article | [The Spin-Zero Fluid](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-zero-fluid.html) | [The Spin-Half Fluid and the Takabayasi Correspondence](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-and-the-takabayasi-correspondence.html) |
 
-The scalar case closes because the boost has nothing to carry. With a central field the boost is $e_t$ and the rotor is $\varepsilon e_t$, so two of the four factors collapse to the identity and a sign. A central element has $B^{2}=0$, so it lies on $\Sigma_{10}$, and there $\varepsilon=\pm1$ exactly; off that sector the sign of the scalar part is not a sign. One complex equation separates into two real equations, and the pair is the relativistic Madelung–Takabayasi system: a continuity equation and an energy equation.
+The scalar case closes because the boost has nothing to carry. With a central field the boost is $e_t$ and the rotor is $\varepsilon_{\mathrm{wrd}} e_t$, so two of the four factors collapse to the identity and a sign. A central element has $B^{2}=0$, so it lies on $\Sigma_{10}$, and there $\varepsilon_{\mathrm{wrd}}=\pm1$ exactly; off that sector the sign of the scalar part is not a sign. One complex equation separates into two real equations, and the pair is the relativistic Madelung–Takabayasi system: a continuity equation and an energy equation.
 
 **The spinor case does not close, and the failure is structural.** The derivative of the word separates into four brackets — scale, phase, boost connection, rotor connection — of four different algebraic types. The equation constrains them. No rule of the algebra fixes one from another, because the types are distinct. The non-closure is the underdetermination of the spin-half-fluid formulation, and it is the subject of [The Non-Uniqueness of the Spin-Half Fluid](the-non-uniqueness-of-the-spin-half-fluid.html).
 
@@ -192,7 +192,7 @@ The four factors are of four algebraic types: real central, central imaginary, H
 
 The domain is the set of invertibles, asked at each event. The word exists iff $N(\tilde\Xi)\neq0$, and the complement is the zero-divisor cone. The cone is the nodal set for a scalar field and strictly larger for a spinor field, where the fields of definite value and the one-sided plane waves lie on it with a density that never vanishes. On the cone the two-factor decomposition survives and the four-factor word does not.
 
-The family is thirty-six articles in three places. This one opens the eight that state the algebra of the reading — the bilinears and their non-closure, the choices the word leaves open, the sign $\varepsilon$, the locking on the degenerate sector, the domain, the two scales and the massless corner — and the other seven stand with it in *The Polar Chart*, in *Biquaternion Universe Generic Model*, the first half of *From the Element to the Fluid Equations* and immediately above *The Skeleton* that differentiates it: **the chart is stated where it is differentiated, in a block of its own, and not in the category that states the element.** The place of these eight is a block and not a section, because the reading is optional to the field chain: a reader may stop at the promotion and never reach the chart. The nine on ordinary fluid physics are that same classical layer under *The Skeleton*, in *From the Element to the Fluid Equations*, eight of them with no element of the algebra and no field at all; the general statements they establish are extracted into the four articles of *From the Field Equation to the Fluid*, in *Biquaternion Universe Generic Model*, and are not repeated there as a layer. The remaining nineteen are the fluids themselves, grouped by spin in the per-carrier fluid articles: the scalar ladder, which is the first-order pair below the spin-zero fluid and then that fluid with its stress, its nodal set and its charged companion; the spinor fluid with its frame, its stress and its charged companion; the vector fluid with its charged companion — each of the four rungs carrying its Lagrangian article in the fluid variables at its end, so that the eight Lagrangian articles stand beside the eight fluids they vary.
+The family is thirty-six articles in three places. This one opens the eight that state the algebra of the reading — the bilinears and their non-closure, the choices the word leaves open, the sign $\varepsilon_{\mathrm{nrm}}$, the locking on the degenerate sector, the domain, the two scales and the massless corner — and the other seven stand with it in *The Polar Chart*, in *Biquaternion Universe Generic Model*, the first half of *From the Element to the Fluid Equations* and immediately above *The Skeleton* that differentiates it: **the chart is stated where it is differentiated, in a block of its own, and not in the category that states the element.** The place of these eight is a block and not a section, because the reading is optional to the field chain: a reader may stop at the promotion and never reach the chart. The nine on ordinary fluid physics are that same classical layer under *The Skeleton*, in *From the Element to the Fluid Equations*, eight of them with no element of the algebra and no field at all; the general statements they establish are extracted into the four articles of *From the Field Equation to the Fluid*, in *Biquaternion Universe Generic Model*, and are not repeated there as a layer. The remaining nineteen are the fluids themselves, grouped by spin in the per-carrier fluid articles: the scalar ladder, which is the first-order pair below the spin-zero fluid and then that fluid with its stress, its nodal set and its charged companion; the spinor fluid with its frame, its stress and its charged companion; the vector fluid with its charged companion — each of the four rungs carrying its Lagrangian article in the fluid variables at its end, so that the eight Lagrangian articles stand beside the eight fluids they vary.
 
 ## Summary of Notation
 
@@ -220,7 +220,7 @@ The family is thirty-six articles in three places. This one opens the eight that
 | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\tilde S_{\Psi}$ | The spin element, Hermitian |
 | $\nu_m=\frac{mc}{h}$ | Mass wave number |
-| $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Sign of the scalar part against the modulus; $\pm1$ on $\Sigma_{10}$, where the scalar case sits; $\varrho\,e^{i\theta_{\mathrm{pha}}}$ |
+| $\varepsilon_{\mathrm{nrm}}=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Sign of the scalar part against the modulus; $\pm1$ on $\Sigma_{10}$, where the scalar case sits; $\varrho\,e^{i\theta_{\mathrm{pha}}}$ |
 | $c$ | The limiting speed of the frame structure |
 
 ## Further Reading

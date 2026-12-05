@@ -33,7 +33,7 @@ which the gauge slot's; and it does not choose the density, which the fields slo
 slots act on, and it computes its value on two configurations so that the functional is not an empty symbol.
 
 **Standing.** The conventions are those of *Frame and Metric Conventions*: the metric is $\delta_{\imath\jmath}$ with
-four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the temporal coordinate of the material frame is the length
+four $+1$, the weight is $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, the temporal coordinate of the material frame is the length
 $r'_{t}=ct'$, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$.
 
 ## The Expression

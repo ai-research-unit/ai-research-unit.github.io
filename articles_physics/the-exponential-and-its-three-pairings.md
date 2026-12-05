@@ -68,7 +68,7 @@ The normal case. The two polar factors commute with $\tilde Q$ exactly when $\ti
 
 The non-normal gap. The spectrum determines $\{\varrho,\theta_{\mathrm{pha}},U_t\}$ and stops. The rapidity, the angle and the axes are three further unknowns for one complex equation, and the worked example exhibits two different words with the same spectrum.
 
-The rigid sector. On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon(e_t+\vec\Pi_{\mathrm{nil}})$, the angles satisfy $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon$, the axes are orthogonal on the Jordan part, and the closed form reduces the four parameters to one complex number, one angle and a frame.
+The rigid sector. On $\Sigma_{10}$ the normal form is $\tilde Q=Q_t(e_t+\vec\Pi_{\mathrm{nil}})$ with $\vec\Pi_{\mathrm{nil}}^{2}=0$, the unit factor is $\varepsilon_{\mathrm{wrd}}(e_t+\vec\Pi_{\mathrm{nil}})$, the angles satisfy $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon_{\mathrm{wrd}}$, the axes are orthogonal on the Jordan part, and the closed form reduces the four parameters to one complex number, one angle and a frame.
 
 The three pairings. Quaternion: $\tilde Q=\tilde q\exp(i\tilde\Theta)$ with $\tilde q=\varrho\tilde u_{\mathrm r}$ a real quaternion. Hamilton: $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\exp(\vec U\Theta)$ with $\varrho\,e^{i\theta_{\mathrm{pha}}}$ central and $\vec U$ a root of $-e_t$. Cartan: $\tilde Q=\tilde Q_H\tilde Q_0$ with $\tilde Q_H^{2}=\tilde Q\tilde Q^{*}$ Hermitian positive and $\tilde Q_0$ $*$-unitary.
 
@@ -202,17 +202,17 @@ The sector splits into two strata. The scalar line $\vec\Pi_{\mathrm{nil}}=0$ is
 The unit factor is $\pm$unipotent. With $\varrho\,e^{i\theta_{\mathrm{pha}}}=\pm Q_t$ the principal square root,
 
 $$
-\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\varepsilon\bigl(e_t+\vec\Pi_{\mathrm{nil}}\bigr),\qquad \varepsilon=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1,
+\tilde U=\tilde Q/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\varepsilon_{\mathrm{wrd}}\bigl(e_t+\vec\Pi_{\mathrm{nil}}\bigr),\qquad \varepsilon_{\mathrm{wrd}}=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1,
 $$
 
-so the unit factor is unipotent up to a sign and the sign is the only trace of the scalar part that survives in it. Its scalar part is exactly $\varepsilon$.
+so the unit factor is unipotent up to a sign and the sign is the only trace of the scalar part that survives in it. Its scalar part is exactly $\varepsilon_{\mathrm{wrd}}$.
 
 ### The Rigidity: One Complex Equation on Six Parameters
 
-The word is constrained, not free. On $\Sigma_{11}$ the two angles are independent; here they are tied. The scalar part of the unit factor is $c_{\mathrm b}c_{\mathrm r}-i s_{\mathrm b}s_{\mathrm r}c$, and it must equal the real number $\varepsilon$. Its imaginary part vanishes and its real part is $\varepsilon$:
+The word is constrained, not free. On $\Sigma_{11}$ the two angles are independent; here they are tied. The scalar part of the unit factor is $c_{\mathrm b}c_{\mathrm r}-i s_{\mathrm b}s_{\mathrm r}c$, and it must equal the real number $\varepsilon_{\mathrm{wrd}}$. Its imaginary part vanishes and its real part is $\varepsilon_{\mathrm{wrd}}$:
 
 $$
-\boxed{\;\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon\;},
+\boxed{\;\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon_{\mathrm{wrd}}\;},
 \qquad
 \sinh\frac{\theta_{\mathrm{rpd}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2}\,\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}=0 .
 $$
@@ -223,7 +223,7 @@ The frame is orthogonal on the Jordan part. There $\theta_{\mathrm{rpd}}>0$, $\t
 
 $$
 \Bigl\lvert\cos\frac{\theta_{\mathrm{axr}}}{2}\Bigr\rvert=\frac{1}{\cosh\frac{\theta_{\mathrm{rpd}}}{2}},\qquad
-\varepsilon=\operatorname{sgn}\cos\frac{\theta_{\mathrm{axr}}}{2}.
+\varepsilon_{\mathrm{wrd}}=\operatorname{sgn}\cos\frac{\theta_{\mathrm{axr}}}{2}.
 $$
 
 The rapidity is a function of the spin angle and the sign is a function of the quadrant. The independent data are the angle, the boost axis and the rotor axis in the great circle orthogonal to the boost axis: $1+2+1=4$, the dimension of the punctured nilpotent cone.
@@ -549,7 +549,7 @@ The readings are the archive's. Each of the eight is labelled, bounded, and carr
 
 **The word is a coordinate chart on the group of invertibles.** $\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\mathrm b}\tilde u_{\mathrm r}$ with eight real parameters, unique up to the directions where an axis vanishes, verified to $1.5\times10^{-16}$ on random elements of the regular sector.
 
-Two sectors, two shapes. On $\Sigma_{11}$ the element has two distinct eigenvalues and a two-mode flow with reciprocal exponents. On $\Sigma_{10}$ it is a scalar times a unipotent, the eigenvalues coincide, the angles are tied by $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon$, the axes are orthogonal, and the closed form reduces four parameters to one complex number, one angle and a frame.
+Two sectors, two shapes. On $\Sigma_{11}$ the element has two distinct eigenvalues and a two-mode flow with reciprocal exponents. On $\Sigma_{10}$ it is a scalar times a unipotent, the eigenvalues coincide, the angles are tied by $\cosh(\theta_{\mathrm{rpd}}/2)\cos(\theta_{\mathrm{axr}}/2)=\varepsilon_{\mathrm{wrd}}$, the axes are orthogonal, and the closed form reduces four parameters to one complex number, one angle and a frame.
 
 The two walls fail in opposite directions. At the null cone the word diverges and the element has a limit; at the spectral cone the word has a limit and the eigenbasis diverges. The polar decomposition crosses the spectral wall and the spectral decomposition does not.
 
@@ -586,7 +586,7 @@ Eight readings, each with a boundary. The word is a flow split into rate and fra
 | the regular sector | $\Sigma_{11}$ | $N\neq0$ and $B^{2}\neq0$ |
 | the degenerate sector | $\Sigma_{10}$ | $N\neq0$ and $B^{2}=0$ |
 | the null vector | $\vec\Pi_{\mathrm{nil}}$ | $\vec Q/Q_t$ on $\Sigma_{10}$, with $\vec\Pi_{\mathrm{nil}}^{2}=0$ |
-| the sign | $\varepsilon$ | $Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ on $\Sigma_{10}$ |
+| the sign | $\varepsilon_{\mathrm{wrd}}$ | $Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ on $\Sigma_{10}$ |
 | the quaternion modulus | $\tilde q$ | $\varrho\tilde u_{\mathrm r}$, a real quaternion |
 | the Hamilton axis | $\vec U$ | $\vec Q/B$, a root of $-e_t$ |
 | the Hamilton angle | $\Theta$ | complex, with $\cos\Theta=Q_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ and $\sin\Theta=B/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ |

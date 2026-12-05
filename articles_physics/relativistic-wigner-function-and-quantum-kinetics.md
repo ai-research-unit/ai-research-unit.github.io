@@ -1,4 +1,4 @@
-# __The $\frac{h}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping__
+# __The $\varepsilon_{\mathrm{cls}}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping__
 
 ----> <a href="../articles_physics_simplified/relativistic-wigner-function-and-quantum-kinetics_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->

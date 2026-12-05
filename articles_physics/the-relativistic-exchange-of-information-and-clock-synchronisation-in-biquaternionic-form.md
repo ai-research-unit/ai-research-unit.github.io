@@ -170,20 +170,20 @@ The distance to the mirror is half the round-trip time multiplied by the speed o
 The mid-time rule is a definition of simultaneity at a distance: the reflection event at $B$, at time $r'_{t,2}$, is declared simultaneous with the event at $A$ at the mid-time $(r'_{t,1}+r'_{t,3})/2$. Its operational content is that the one-way speed of light is set to $c$ in both directions by definition. The Reichenbach parametrisation makes the freedom explicit: the reflection time may be assigned
 
 $$
-r'_{t,2} = r'_{t,1} + \varepsilon\,(r'_{t,3}-r'_{t,1}),
+r'_{t,2} = r'_{t,1} + \varepsilon_{\mathrm{int}}\,(r'_{t,3}-r'_{t,1}),
 $$
 
-with $\varepsilon \in (0,1)$, and the standard Einstein choice is $\varepsilon = \tfrac12$. Every value of $\varepsilon$ reproduces the same round-trip time $r'_{t,3}-r'_{t,1}$ and therefore the same measurable two-way speed; only the split between the outgoing and incoming one-way speeds changes. With $\varepsilon = \tfrac12$ the two one-way speeds are equal, $c_+ = c_- = c$; with $\varepsilon \ne \tfrac12$ they are $c_+ = c/[2\varepsilon]$ and $c_- = c/[2(1-\varepsilon)]$, whose harmonic combination is $c$. The round trip is insensitive to $\varepsilon$ because
+with $\varepsilon_{\mathrm{int}} \in (0,1)$, and the standard Einstein choice is $\varepsilon_{\mathrm{int}} = \tfrac12$. Every value of $\varepsilon_{\mathrm{int}}$ reproduces the same round-trip time $r'_{t,3}-r'_{t,1}$ and therefore the same measurable two-way speed; only the split between the outgoing and incoming one-way speeds changes. With $\varepsilon_{\mathrm{int}} = \tfrac12$ the two one-way speeds are equal, $c_+ = c_- = c$; with $\varepsilon_{\mathrm{int}} \ne \tfrac12$ they are $c_+ = c/[2\varepsilon_{\mathrm{int}}]$ and $c_- = c/[2(1-\varepsilon_{\mathrm{int}})]$, whose harmonic combination is $c$. The round trip is insensitive to $\varepsilon_{\mathrm{int}}$ because
 
 $$
-\frac{L}{c_+} + \frac{L}{c_-} = \frac{2L\varepsilon}{c} + \frac{2L(1-\varepsilon)}{c} = \frac{2L}{c},
+\frac{L}{c_+} + \frac{L}{c_-} = \frac{2L\varepsilon_{\mathrm{int}}}{c} + \frac{2L(1-\varepsilon_{\mathrm{int}})}{c} = \frac{2L}{c},
 $$
 
-independent of $\varepsilon$. The one-way speed of light is therefore conventional, and the convention is fixed by the synchronisation; the two-way speed is not conventional and equals $c$. The information-theoretic interpretation is that an exchange of signals determines only the round-trip data, and a convention is needed to convert those data into a statement about distant simultaneity.
+independent of $\varepsilon_{\mathrm{int}}$. The one-way speed of light is therefore conventional, and the convention is fixed by the synchronisation; the two-way speed is not conventional and equals $c$. The information-theoretic interpretation is that an exchange of signals determines only the round-trip data, and a convention is needed to convert those data into a statement about distant simultaneity.
 
 ### Two Frames, Two Conventions
 
-A second consequence of defining simultaneity by exchange is that two inertial frames generally adopt incompatible conventions. If frame $S_2$ moves with velocity $\vec v_b$ along $\vec e_x$ relative to $S$, and each frame synchronises its own clocks by the radar rule with $\varepsilon = \tfrac12$, then the hypersurface $r'_{t,2} = \mathrm{const}$ is not a hypersurface $r'_t = \mathrm{const}$. The discrepancy is computed in the next section from the boost, and it is the relativity of simultaneity. It is not an imperfection of the radar method; it is the statement that the method is frame-relative, and it is why the exchange of information between frames must be described by a Lorentz transformation rather than by a Galilean one.
+A second consequence of defining simultaneity by exchange is that two inertial frames generally adopt incompatible conventions. If frame $S_2$ moves with velocity $\vec v_b$ along $\vec e_x$ relative to $S$, and each frame synchronises its own clocks by the radar rule with $\varepsilon_{\mathrm{int}} = \tfrac12$, then the hypersurface $r'_{t,2} = \mathrm{const}$ is not a hypersurface $r'_t = \mathrm{const}$. The discrepancy is computed in the next section from the boost, and it is the relativity of simultaneity. It is not an imperfection of the radar method; it is the statement that the method is frame-relative, and it is why the exchange of information between frames must be described by a Lorentz transformation rather than by a Galilean one.
 
 ## The k-Factor and the Exchange of Frequency
 
@@ -348,7 +348,7 @@ The exchange of information and the synchronisation of clocks are built from the
 
 2. **Clocks read proper time.** The proper time is $\delta\tau = \int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}/c = \int\sqrt{1-\vec v^2/c^2}\,dr'_t$, and the clock four-velocity is $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\tau = \gamma(ic\,e_t+\vec v)$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$.
 
-3. **Einstein synchronisation is the round trip.** For emission at $r'_{t,1}$, reflection at $r'_{t,2}$, reception at $r'_{t,3}$, the null conditions give $r'_{t,2} = (r'_{t,1}+r'_{t,3})/2$ and the distance $L = c(r'_{t,3}-r'_{t,1})/2$. The split of the round trip into one-way times is fixed by the convention $r'_{t,2} = r'_{t,1}+\varepsilon(r'_{t,3}-r'_{t,1})$; the round-trip time is independent of $\varepsilon$, and only the two-way speed of light is measured.
+3. **Einstein synchronisation is the round trip.** For emission at $r'_{t,1}$, reflection at $r'_{t,2}$, reception at $r'_{t,3}$, the null conditions give $r'_{t,2} = (r'_{t,1}+r'_{t,3})/2$ and the distance $L = c(r'_{t,3}-r'_{t,1})/2$. The split of the round trip into one-way times is fixed by the convention $r'_{t,2} = r'_{t,1}+\varepsilon_{\mathrm{int}}(r'_{t,3}-r'_{t,1})$; the round-trip time is independent of $\varepsilon_{\mathrm{int}}$, and only the two-way speed of light is measured.
 
 4. **The k-factor.** The ratio of received to emitted intervals is $k = 1/[\gamma(1-\beta)] = \sqrt{(1+\beta)/(1-\beta)}$ for a receding pair, with reciprocal $k^{-1}$ for an approaching pair. The velocity is recovered as $\beta = (k^2-1)/(k^2+1)$, a round trip gives the factor $k^2$, and $k$-factors multiply: $\nu_{AC} = \nu_{AB}k_{BC}$, which reproduces the relativistic velocity-addition law.
 
@@ -381,7 +381,7 @@ The exchange of information and the synchronisation of clocks are built from the
 | $\beta = v_b/c$, $\gamma = (1-\beta^2)^{-1/2}$ | Dimensionless speed and Lorentz factor |
 | $\tilde U = \cosh\frac{\theta_{\mathrm{rpd}}}{2}+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ | Boost rotor, $\tanh\theta_{\mathrm{rpd}}=\beta$ |
 | $r'_{t,1},r'_{t,2},r'_{t,3}$ | Emission, reflection and reception times of the radar round trip |
-| $\varepsilon$ | Reichenbach synchronisation parameter, $r'_{t,2}=r'_{t,1}+\varepsilon(r'_{t,3}-r'_{t,1})$ |
+| $\varepsilon_{\mathrm{int}}$ | Reichenbach synchronisation parameter, $r'_{t,2}=r'_{t,1}+\varepsilon_{\mathrm{int}}(r'_{t,3}-r'_{t,1})$ |
 | $k = \sqrt{(1+\beta)/(1-\beta)}$ | Bondi k-factor |
 | $\delta r'_t = \gamma v_b\,\delta x_2/c^2$ | Desynchronisation of a moving frame |
 | $\vec\Omega$, $\vec A$ | Angular velocity and vector area of a rotating loop |

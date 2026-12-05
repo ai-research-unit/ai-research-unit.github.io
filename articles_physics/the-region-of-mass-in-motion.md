@@ -243,14 +243,14 @@ The region is connected. It is the continuous image of a connected parameter spa
 It is not simply connected, and the loop that shows it is the axis turning once.
 
 $$
-\tilde Q(t)=e_t+\varepsilon e^{2\pi it}\vec e_x,\qquad 0\le t\le1,\qquad \varepsilon\neq0.
+\tilde Q(t)=e_t+\varepsilon_{\mathrm{tor}} e^{2\pi it}\vec e_x,\qquad 0\le t\le1,\qquad \varepsilon_{\mathrm{tor}}\neq0.
 $$
 
 The invariants along the loop are
 
 $$
-N(\tilde Q(t))=1+\varepsilon^{2}e^{4\pi it},\qquad
-B^{2}(\tilde Q(t))=\varepsilon^{2}e^{4\pi it},
+N(\tilde Q(t))=1+\varepsilon_{\mathrm{tor}}^{2}e^{4\pi it},\qquad
+B^{2}(\tilde Q(t))=\varepsilon_{\mathrm{tor}}^{2}e^{4\pi it},
 $$
 
 neither of which vanishes. So the loop lies in the region. Its image under the invariant map winds twice around $1$ and twice around $0$, so it is not null-homotopic in the torus $\mathbb{C}^{\times}\times\mathbb{C}^{\times}$, and therefore not null-homotopic in the region.

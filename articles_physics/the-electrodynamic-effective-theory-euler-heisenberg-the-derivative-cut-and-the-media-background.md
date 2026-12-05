@@ -34,7 +34,7 @@ with $m$ the electron's mass. The charged scalar gives a quarter of the fermion'
 include the hadronic contributions, which are an input. The effective theory is the low-energy corner, not the whole.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
+metric carries four $+1$, the weight is $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
 $h$ enters only through the angle $\theta=2\pi S/h$. The fields are the classical background fields, and the
 effective action is the fermion determinant's logarithm.
 

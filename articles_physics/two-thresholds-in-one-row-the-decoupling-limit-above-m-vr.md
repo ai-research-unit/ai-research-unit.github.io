@@ -141,7 +141,7 @@ The nine limits split by one question: is the field list held? Eight answer yes.
 | limit | small parameter | field list held? | what moves |
 |---|---|---|---|
 | classical | $h/2\pi\to0$ | yes | the loops, not the fields |
-| short-wavelength | $\varepsilon\to0$ | yes | the amplitude's second derivative |
+| short-wavelength | $\varepsilon_{\mathrm{cls}}\to0$ | yes | the amplitude's second derivative |
 | low-energy | $p/\Lambda\to0$ | operators, not fields | the operator list |
 | mean-field | $1/N\to0$ | yes | the quantum potential |
 | strong-coupling | $1/g_4\to0$ | yes | the expansion |

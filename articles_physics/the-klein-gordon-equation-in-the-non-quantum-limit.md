@@ -7,7 +7,7 @@
 
 The limit in one sentence. Take the parent's polar word, count one spatial derivative of the scale as the small parameter, and the parent's boxed pair separates into a mass shell at order zero, a continuity equation that no order touches, and a quantum potential at order two.
 
-The parent prints the pair and the mass shell. [The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html) writes the central field as $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$, prints boxed the amplitude equation $\left(\partial_{r'_{t}}S\right)^{2}-\lvert\nabla S\rvert^{2}=m^{2}c^{2}-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ and the transport equation, and reads the first as the mass shell shifted by a quantum potential. This article orders the two lines and states what each order is.
+The parent prints the pair and the mass shell. [The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html) writes the central field as $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_{t}$, prints boxed the amplitude equation $\left(\partial_{r'_{t}}S\right)^{2}-\lvert\nabla S\rvert^{2}=m^{2}c^{2}-\frac{h^{2}}{4\pi^{2}}\Box_\Phi \varrho/\varrho$ and the transport equation, and reads the first as the mass shell shifted by a quantum potential. This article orders the two lines and states what each order is.
 
 What the second order changes against the first-order family, in one paragraph. The Schrödinger article's eikonal is an energy balance: one condition on the three-momentum, produced by a first-order equation in time. Here the eikonal is a normalisation: one condition on the four-momentum, and it says that the flow is a unit timelike vector. The classical object the limit produces is therefore not a particle with a given energy but a congruence of timelike lines, and the difference is the order of the equation and not a choice of analysis.
 
@@ -27,13 +27,13 @@ What the article establishes, in five sentences. The parent's pair is exact, and
 
 What is not new. The relativistic Madelung pair is Takabayasi's, the mass shell is the parent's, and the quantum potential's density-functional form is standard. Added here: the separation of the criterion from the one-particle ratio $\delta$, the window between them and the statement that neither implies the other, the norm reading of the mass shell as a normalisation rather than an energy balance, and the two denominators of the discarded term's size.
 
-The restriction is the parent's. The pair is the central field's, $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_{t}$, and the parent proves that class is invariant only under a central Hamiltonian. The limit is defined there, as in the first-order family.
+The restriction is the parent's. The pair is the central field's, $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon_{\mathrm{wrd}} e_{t}$, and the parent proves that class is invariant only under a central Hamiltonian. The limit is defined there, as in the first-order family.
 
-Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ with $\varrho>0$; $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ on the material sector, with $r'_{t}=ct'$ and no setting of $c=1$; $\rho_{\mathrm{num}}=\varrho^{2}$ the proper density; $\nu_m=\frac{mc}{h}$ and $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$; $\tilde P_\Phi=i(E/c)e_{t}+\vec p$ with $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=-c\,\partial_{r'_{t}}S_{\tilde\Xi}$.
+Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_{t}$ with $\varrho>0$; $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$; $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ on the material sector, with $r'_{t}=ct'$ and no setting of $c=1$; $\rho_{\mathrm{num}}=\varrho^{2}$ the proper density; $\nu_m=\frac{mc}{h}$ and $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$; $\tilde P_\Phi=i(E/c)e_{t}+\vec p$ with $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ and $E=-c\,\partial_{r'_{t}}S_{\tilde\Xi}$.
 
 ## The Word, the Pair, and the Norm
 
-The word and the two functions. On the central class the word is $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$: a scale, an angle and a sign. The parent's reading of the sign is worth one sentence, because it is where the limit's scope is fixed: $\varepsilon=\Xi_{t}/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ is the branch of the modulus, so the angle runs over a half-turn and the sign carries the other half.
+The word and the two functions. On the central class the word is $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_{t}$: a scale, an angle and a sign. The parent's reading of the sign is worth one sentence, because it is where the limit's scope is fixed: $\varepsilon_{\mathrm{wrd}}=\Xi_{t}/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ is the branch of the modulus, so the angle runs over a half-turn and the sign carries the other half.
 
 The two boxed lines.
 
@@ -185,7 +185,7 @@ What was not checked. No numerical solution of the time-dependent Klein–Gordon
 
 ## Summary
 
-The parent's central field is $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$, and its boxed pair is the amplitude equation and the transport equation, exact and equivalent to the equation. The limit assigns one power of $\epsilon=1/(2\pi\nu_{\Phi}L)$ to each spatial derivative of the scale.
+The parent's central field is $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_{t}$, and its boxed pair is the amplitude equation and the transport equation, exact and equivalent to the equation. The limit assigns one power of $\epsilon=1/(2\pi\nu_{\Phi}L)$ to each spatial derivative of the scale.
 
 Order zero is the mass shell, and in the algebra it is the parent's statement that the phase gradient has norm $mc$, $\langle\tilde\nabla_\Phi S_{\tilde\Xi}\rangle_{\natural}=-m^{2}c^{2}$. The eikonal is a normalisation and not an energy balance, its characters are straight timelike lines, and its flow is $\vec v=c^{2}\vec p/E$: relativistic mechanics, not Newton's.
 
@@ -197,9 +197,9 @@ Order two is the quantum potential, a functional of the density alone and built 
 
 | Symbol | Meaning |
 |---|---|
-| $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_{t}$ | The parent's polar word on the central class |
+| $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_{t}$ | The parent's polar word on the central class |
 | $\varrho>0$, $\rho_{\mathrm{num}}=\varrho^{2}$ | The scale; the proper density |
-| $\varepsilon=\pm1$ | The branch of the modulus |
+| $\varepsilon_{\mathrm{wrd}}=\pm1$ | The branch of the modulus |
 | $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ | The action |
 | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r_{t}^{\prime\,2}$ | The d'Alembertian of the material sector |
 | $r'_{t}=ct'$ | The material length |

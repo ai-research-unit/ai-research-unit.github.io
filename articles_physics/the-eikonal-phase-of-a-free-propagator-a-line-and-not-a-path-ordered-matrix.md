@@ -21,10 +21,10 @@ $$
 W_{\mathrm{QCD}}=\mathcal P\exp\left(ig_s\oint A_\mu\mathrm dx^{\mu}\right)\in\mathrm{SU}(3).\;}
 $$
 
-**The four parts.** (1) The corner is $\varepsilon\to0$; the coordinate is the wavelength over the apparatus's
+**The four parts.** (1) The corner is $\varepsilon_{\mathrm{cls}}\to0$; the coordinate is the wavelength over the apparatus's
 length. (2) The term it exploits is the phase of the propagator, $e^{-ip\cdot(x-y)}$; the term it deletes is the
 path-ordered exponential's non-Abelian part. (3) The number it prints is the accumulated phase
-$2\pi L/\lambda=1/\varepsilon=1.6\times10^{11}$ rad for the electron at $1$ cm, and the matrix is the identity.
+$2\pi L/\lambda=1/\varepsilon_{\mathrm{cls}}=1.6\times10^{11}$ rad for the electron at $1$ cm, and the matrix is the identity.
 (4) What it refuses is a colour rotation along the path: there is no path-ordered structure to compute.
 
 **Standing.** The propagator is the free one of [the Chain
@@ -69,7 +69,7 @@ representation of the Lorentz group. Neither carries a colour matrix.
 **The accumulated phase.** Over a path of length $L$ in the direction of $p$,
 
 $$
-\Phi=\frac{2\pi L}{\lambda_m}=\frac{1}{\varepsilon},
+\Phi=\frac{2\pi L}{\lambda_m}=\frac{1}{\varepsilon_{\mathrm{cls}}},
 $$
 
 the number of reduced carrier wavelengths in the apparatus. It equals $p\cdot L/\hbar$ when $p=mc$, which is the
@@ -121,12 +121,12 @@ The first row is the layer's; the second is the strong sector's; the last two ar
 The eikonal is an effective description of the propagator at short wavelength, and its expansion parameter is the
 corner's.
 
-**The expansion.** The eikonal approximation expands the propagator in $\lambda/L=\varepsilon$. The leading term is
+**The expansion.** The eikonal approximation expands the propagator in $\lambda/L=\varepsilon_{\mathrm{cls}}$. The leading term is
 the phase; the first correction is the diffraction of [the ray-limit
 article](../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html).
 In a free theory the leading term is exact for a plane wave, so the expansion has one term on that class.
 
-**The non-Abelian version.** In QCD the expansion is in $\alpha_s\ln(1/x)$ as well as in $\varepsilon$, and the
+**The non-Abelian version.** In QCD the expansion is in $\alpha_s\ln(1/x)$ as well as in $\varepsilon_{\mathrm{cls}}$, and the
 double logarithm is the famous remainder. Here $\alpha_s=0$, so the logarithm's coefficient is zero and the remainder
 is the diffraction alone. The two remainders are different objects, and the article's dimension count is what
 separates them.
@@ -169,7 +169,7 @@ K_{\mathrm{free}}(x,x')=\left(\frac{m}{2\pi i\hbar T}\right)^{3/2}
 $$
 
 For a plane wave the bracket is $p\cdot(x-x')$ and the phase is $p\cdot x/\hbar$, which is the eikonal phase of the
-previous section with $\varepsilon$ in the denominator.
+previous section with $\varepsilon_{\mathrm{cls}}$ in the denominator.
 
 **What promotion would add.** In an interacting theory the same formula acquires a series: the determinant's
 logarithm is a one-loop term, the cubic terms of the action give two-loop terms, and the phase becomes
@@ -191,7 +191,7 @@ is.
 
 1. The free phase. $W=e^{ip\cdot x}$, a $\mathrm{U}(1)$ element of modulus one.
 2. The accumulated phase. $\Phi=2\pi L/\lambda_m=2\pi\times10^{-2}/3.862\times10^{-13}=1.6\times10^{11}$ rad,
-   which is $1/\varepsilon$.
+   which is $1/\varepsilon_{\mathrm{cls}}$.
 3. The Wilson line. With $A_\mu=0$ and $g_s=0$, $\mathcal P\exp(0)=1$, the identity of $\mathrm{SU}(3)$.
 4. The dimensions. $\mathrm{U}(1)$ has one entry; $\mathrm{SU}(3)$ has nine entries and eight generators.
 5. The path ordering. A product of one factor is ordered; the ordering is vacuous.
@@ -205,7 +205,7 @@ the path. The strong sector's phase is an $\mathrm{SU}(3)$ matrix because the gl
 itself.
 
 The corner's object is therefore one-dimensional, and the only structure it carries is the constant polarisation it
-transports. The accumulated phase is $1/\varepsilon$, which is $1.6\times10^{11}$ rad for the electron at one
+transports. The accumulated phase is $1/\varepsilon_{\mathrm{cls}}$, which is $1.6\times10^{11}$ rad for the electron at one
 centimetre.
 
 That is the article's content: a line and not a path-ordered matrix, and the difference is exactly the interaction
@@ -219,8 +219,8 @@ the ray deleted.
 | $\mathcal P$ | path ordering |
 | $A_\mu$ | the gauge potential, zero here |
 | $g_s$ | the strong coupling, zero here |
-| $\Phi$ | the accumulated phase $2\pi L/\lambda_m=1/\varepsilon$ |
-| $\varepsilon$ | the short-wavelength coordinate |
+| $\Phi$ | the accumulated phase $2\pi L/\lambda_m=1/\varepsilon_{\mathrm{cls}}$ |
+| $\varepsilon_{\mathrm{cls}}$ | the short-wavelength coordinate |
 | $K(x,x')$ | the propagator as a path integral |
 | $S_{\mathrm{cl}}$ | the action on the classical path, quadratic here |
 | Van Vleck factor | the determinant multiplying $\exp(iS_{\mathrm{cl}}/\hbar)$ |
@@ -228,7 +228,7 @@ the ray deleted.
 ## Further Reading
 
 - [The Wilson Line as the Eikonal: A Phase That Is an Element of $\mathrm{SU}(3)$](../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html). The object this one is compared with.
-- [The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet](../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html). The line the phase runs along.
+- [The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon_{\mathrm{cls}}$ for a Packet](../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html). The line the phase runs along.
 - [The Chain of the Free Layer: The Gaussian Functional and the Four Propagators](../articles_physics/the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators.html). The propagator whose phase this is.
 - [Interference Without a Force: What the Corner Deletes and What Survives It](../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html). Where the phase is measured.
 - [The Free Gauge Structure: Invariance Without a Vertex](../articles_physics/the-free-gauge-structure-invariance-without-a-vertex.html). Why the connection is absent.

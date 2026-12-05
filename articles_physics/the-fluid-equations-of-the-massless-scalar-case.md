@@ -131,7 +131,7 @@ description are the amplitude $\phi$, the energy density, the momentum density a
 charge $\rho_{a}$ of the $\mathrm{SU}(4)$ current:
 
 $$
-\varepsilon=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}+V(\phi\hat U),
+\varepsilon_{\mathrm{den}}=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}+V(\phi\hat U),
 \qquad
 p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}-V,
 $$
@@ -141,7 +141,7 @@ $$
 $$
 
 The amplitude and the direction carry separate kinetic energies, and the charge is the direction's angular
-momentum. The four equations are the conservation of $\varepsilon$, of the momentum, of $\rho_{a}$, and the Euler
+momentum. The four equations are the conservation of $\varepsilon_{\mathrm{den}}$, of the momentum, of $\rho_{a}$, and the Euler
 equation for $\phi$.
 
 **What is removed.** The Euler equation for $\phi$ contains $\partial V/\partial\phi$, which in the parent has the

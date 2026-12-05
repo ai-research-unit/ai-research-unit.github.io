@@ -55,7 +55,7 @@ $$
 
 with $\bar\xi_{f}$ in the conjugate representation, where the derivative acts with $-t_{a}^{*}$. The index
 $f=1,\dots,8$ runs over the Weyl fields; the sum is over eight summands and sixteen states. Expanding the
-covariant derivative gives the kinetic term $\bar\xi\, i\varepsilon\!\cdot\!\gamma\partial\,\xi$ and the
+covariant derivative gives the kinetic term $\bar\xi\, i\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma\partial\,\xi$ and the
 $\bar\xi A\xi$ structure.
 
 **The multiplicities.** The corpus writes the two rows as $15\,\mathcal L_{\mathrm{conn}}$ and
@@ -120,7 +120,7 @@ S[A,\xi,\bar\xi]=\int\mathrm d^{4}r\;\mathcal L
 =\int\mathrm d^{4}r\Bigl(\mathcal L_{1}+\mathcal L_{2}\Bigr).
 $$
 
-The integral is over the four-volume of the phase, with the corpus's unit metric and its $\varepsilon$-weighted
+The integral is over the four-volume of the phase, with the corpus's unit metric and its $\varepsilon_{\mathrm{sgn}}$-weighted
 contraction. No boundary term is added: the case's configurations are the ones that fall off, and the instanton
 sector is treated by the theta vacuum and not by a boundary counterterm.
 
@@ -144,8 +144,8 @@ kinetic term for each of the fifteen connections. A Lorentzian reading flips the
 $\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ and not $F_{a,\imath\jmath}F_{a}^{\ \imath\jmath}$:
 with the unit metric the two writings coincide and the first is the one that shows the sum of squares.
 
-**The $\varepsilon$ weight.** The fermion row carries $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}
-D_{\imath}$, the corpus's weighted contraction, with $\varepsilon$ the sign pattern that makes the bilinear
+**The $\varepsilon_{\mathrm{sgn}}$ weight.** The fermion row carries $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}
+D_{\imath}$, the corpus's weighted contraction, with $\varepsilon_{\mathrm{sgn}}$ the sign pattern that makes the bilinear
 Hermitian in the biquaternionic representation. The weight is the parent's and is not a choice the case makes.
 
 **The generator normalisation.** $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ fixes the adjoint's
@@ -210,7 +210,7 @@ invertible and breaks the local invariance. Restoring it requires the ghost fiel
 ghost term, fifteen of them. Both the fixing and the ghost are statements about the path integral: they are the
 promotion's, and they are not physical terms of the density.
 
-**The fermion's kernel is the Dirac operator.** $\mathcal K_{f}=-i\varepsilon\!\cdot\!\gamma D$ is invertible for
+**The fermion's kernel is the Dirac operator.** $\mathcal K_{f}=-i\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma D$ is invertible for
 a generic connection, and its determinant $\det(iD)$ is the case's central quantum object. It is the only matter
 determinant the case has: the parent's scalar determinant is absent, and there is no Yukawa to couple the two.
 This is the one place the case is structurally simpler than the parent, and it is why the chain of *The Chain*
@@ -273,7 +273,7 @@ fermion's kernel is the Dirac operator whose determinant is the case's central q
 | symbol | meaning |
 | --- | --- |
 | $\mathcal L_{1}$ | $-\tfrac14\sum F F$, the curvature row |
-| $\mathcal L_{2}$ | $\sum_{f}\bar\xi_{f}(-i\varepsilon\!\cdot\!\gamma D)\xi_{f}$, the fermion row |
+| $\mathcal L_{2}$ | $\sum_{f}\bar\xi_{f}(-i\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma D)\xi_{f}$, the fermion row |
 | $15\,\mathcal L_{\mathrm{conn}}$, $16\,\mathcal L_{\mathrm{Weyl}}$ | the multiplicities: generators and states |
 | $\theta_{4}\varkappa$ | the theta action, an integer times an angle |
 | $\zeta$ | the gauge-fixing parameter, not $\xi$ |

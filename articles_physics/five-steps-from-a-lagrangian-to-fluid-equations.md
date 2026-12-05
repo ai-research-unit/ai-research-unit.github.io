@@ -178,7 +178,7 @@ The claim is that the five steps produce each rung's fluid, and the check is to 
 | | Schrödinger | Klein–Gordon | Dirac | Proca | $\mathrm{SU}(4)$ |
 | --- | --- | --- | --- | --- | --- |
 | S1 the action | first order in time, kinetic $+\tfrac{h^{2}}{8\pi^{2}m}\lvert\nabla\tilde\Xi\rvert^{2}$, potential $V$ | second order, kinetic $+$ mass | first order, the Dirac kinetic term with the bispinor ideal | second order, kinetic $+\tfrac12m^{2}A^{2}$ | second order, $\mathrm{Tr}(D_{\imath}PD_{\imath}P)$ plus the eigenvalue potential |
-| S2 the word | $\varrho e^{i\theta}\varepsilon e_t$, $2+1$ data | $\varrho e^{i\theta}\varepsilon e_t$ | $\varrho e^{i\theta}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, $1+1+3+3$ | $\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ | $U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, $4+12$ |
+| S2 the word | $\varrho e^{i\theta}\varepsilon_{\mathrm{wrd}} e_t$, $2+1$ data | $\varrho e^{i\theta}\varepsilon_{\mathrm{wrd}} e_t$ | $\varrho e^{i\theta}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$, $1+1+3+3$ | $\varepsilon_{\mathrm{wrd}} i\varrho\tilde U_{\Psi,\mathrm b}$ | $U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, $4+12$ |
 | S3 the types | real central, central imaginary | same | four types | real central, Hermitian traceless | four eigenvalues, frame's twelve |
 | S4 the order | phase first order, scale second | phase first order, scale second | phase first order, frame's | frame first order, scale second | frame's guidance algebraic, density second |
 | S5 the sort | velocity is a gradient, in | velocity a four-gradient, in | velocity a direction, in | velocity a direction, in | velocity internal, on |

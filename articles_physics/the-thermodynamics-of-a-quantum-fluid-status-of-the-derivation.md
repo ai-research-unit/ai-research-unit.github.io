@@ -81,7 +81,7 @@ The quantum potential is the mass shell's correction and not a pressure. $Q_{\ma
 
 The entropy inequality is one divergence and one declaration. $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}})\ge0$ with $\tilde J_{\Phi,\mathrm{ent}}$ Hermitian. The inequality is a statement about a real number because the current's four coefficients are real, and the corpus declares that once.
 
-**What the action cannot supply is the distribution.** Amplitudes are not occupations: the action fixes the cold equation of state and the thermal one is a distribution laid over it, which is why the gas limit's $p=\varepsilon/3$ comes from the vanishing trace at mean field and not from the action's pressure.
+**What the action cannot supply is the distribution.** Amplitudes are not occupations: the action fixes the cold equation of state and the thermal one is a distribution laid over it, which is why the gas limit's $p=\varepsilon_{\mathrm{den}}/3$ comes from the vanishing trace at mean field and not from the action's pressure.
 
 The pure state has no entropy. The condensate's current vanishes, the second law is saturated, and the $T\to0$ limit of the two-fluid model is the polar-form article's single fluid. Entropy is friction between components: mutual friction in the two-fluid model, shear and bulk dissipation in the causal model, spin diffusion in the spin model. In every case the dissipative term is a square.
 

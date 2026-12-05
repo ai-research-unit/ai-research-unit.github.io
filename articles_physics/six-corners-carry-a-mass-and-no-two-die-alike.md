@@ -53,10 +53,10 @@ definition, and in a denominator a singularity.
 comparison is not merely satisfied — it has no second term, so the corner stops selecting anything and becomes a
 statement about the model.
 
-**Corner 2, short wavelength.** The parameter is $\varepsilon=\bar\lambda_{C}/\lambda$, and the phase grounds the corner
+**Corner 2, short wavelength.** The parameter is $\varepsilon_{\mathrm{cls}}=\bar\lambda_{C}/\lambda$, and the phase grounds the corner
 on the sixteen scalars having "an intrinsic length: their Compton wavelength", $5.0\times10^{-21}$ m at
 $M_{\mathrm{VR}}$. At $\mu_{\Xi}=0$ fifteen of the sixteen have no mass, so their Compton wavelength
-$\bar\lambda_{C}=\hbar/2\pi mc$ is infinite and $\varepsilon$ is infinite for every mode. The corner survives only on
+$\bar\lambda_{C}=\hbar/2\pi mc$ is infinite and $\varepsilon_{\mathrm{cls}}$ is infinite for every mode. The corner survives only on
 the trace mode at $4\mu_{s}$, which is one scalar and not sixteen.
 
 **Corner 8, high temperature.** The parameter is $\mu_{\Xi}/T$. At $\mu_{\Xi}=0$ it is zero for every $T>0$, so the

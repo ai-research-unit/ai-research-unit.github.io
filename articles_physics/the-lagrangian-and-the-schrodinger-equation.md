@@ -247,7 +247,7 @@ and the factor is the scalar-part convention, $2\,\mathrm{Sc}(\tilde Q)=2Q_t$, n
 
 ### Time translation
 
-Let $r'_t\mapsto r'_t+\varepsilon$ and suppose $\tilde H_\Psi$ constant, which is the setting of the parent's Section *The Equation in Polar Variables*. The Lagrangian has no explicit dependence on $r'_t$, so the canonical energy is conserved, and it is
+Let $r'_t\mapsto r'_t+\varepsilon_{\mathrm{inf}}$ and suppose $\tilde H_\Psi$ constant, which is the setting of the parent's Section *The Equation in Polar Variables*. The Lagrangian has no explicit dependence on $r'_t$, so the canonical energy is conserved, and it is
 
 $$
 E=\mathrm{Sc}\left[\frac{i h\,c}{4\pi}\tilde\Xi^{*}\partial\tilde\Xi-\frac{i h\,c}{4\pi}(\partial\tilde\Xi^{*})\tilde\Xi-\left(\frac{i h\,c}{4\pi}\bigl(\tilde\Xi^{*}\partial\tilde\Xi-(\partial\tilde\Xi^{*})\tilde\Xi\bigr)-\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi\right)\right]

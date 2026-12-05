@@ -18,7 +18,7 @@ description retains — it retains none of the non-local part.
 
 $$
 \boxed{\;
-5\ \text{variables per point}:\ n,\ \mathbf u,\ \varepsilon;
+5\ \text{variables per point}:\ n,\ \mathbf u,\ \varepsilon_{\mathrm{den}};
 \qquad
 S=-k_B\int n\ln n
 \;}
@@ -29,14 +29,14 @@ the fluid description keeps. It is not a derivation of the fluid equations, whic
 articles. It is not a claim that the Boltzmann entropy equals the von Neumann entropy.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The fluid
-variables are the number density $n$, the three-velocity $\mathbf u$ and the energy density $\varepsilon$. The limit
+variables are the number density $n$, the three-velocity $\mathbf u$ and the energy density $\varepsilon_{\mathrm{den}}$. The limit
 is $1/N\to0$ at fixed $g^{2}N$, or the long-wavelength limit of the polar decomposition.
 
 ## The Corner
 
 The fluid description is a projection, and the projection is the corner.
 
-**The variables.** Five functions of space and time: $n$, $\mathbf u$, $\varepsilon$. The field had infinitely many
+**The variables.** Five functions of space and time: $n$, $\mathbf u$, $\varepsilon_{\mathrm{den}}$. The field had infinitely many
 degrees of freedom; the fluid has five per point.
 
 **The projection.** The polar decomposition writes the field as $\sqrt n\,e^{i\theta/\hbar}$, and the fluid keeps the
@@ -86,7 +86,7 @@ density unchanged. The state is not merely hard for the fluid; it is outside the
 The fluid keeps the correlations that are functionals of the five variables, and deletes the rest.
 
 **What survives.** Density–density correlations at equal time are functionals of $n$ at leading order; velocity
-correlations are functionals of $\mathbf u$. The thermodynamic relations are functionals of $\varepsilon$ and $n$.
+correlations are functionals of $\mathbf u$. The thermodynamic relations are functionals of $\varepsilon_{\mathrm{den}}$ and $n$.
 
 **What does not survive.** The two-point correlation of the phase, the entanglement between separated regions, and
 the quantum discord. None is a functional of the five variables at leading order.
@@ -209,7 +209,7 @@ adds is that accounting of what the description keeps and what it loses.
 |---|---|
 | $n$ | the number density |
 | $\mathbf u$ | the three-velocity |
-| $\varepsilon$ | the energy density |
+| $\varepsilon_{\mathrm{den}}$ | the energy density |
 | $S$ | the Boltzmann entropy functional |
 | $N$ | the number of colours or components |
 

@@ -130,7 +130,7 @@ $$
 
 is the Laplace–Beltrami operator acting on the field, with $G$ the inverse metric written as a matrix because it is the inverse and not a component. With $\vec\nabla_\Phi^{*}\vec\nabla_\Phi=-\Box_{g,\Phi}$ the identity is the standard Lichnerowicz formula $\vec\nabla_\Phi^{*}\vec\nabla_\Phi+\tfrac14\mathrm{Ric}$ in Lorentzian signature, the form of *Spin Geometry*.
 
-**The reading.** The square is taken on the **basis operator**: the operator acting on $\mathbb{B}$ read as a four-dimensional complex vector space, that is, its left-regular representation. Its representative is not the coefficient matrix of left multiplication by $\tilde F_{\imath}$ — that matrix squares with a vector cross term left over. It is the sum of the four frame basis operators of the matrix-representation conventions, weighted by the inverse vierbein. The four close on the plain weight $\varepsilon_a$, with $\varepsilon=(1,-1,-1,-1)$:
+**The reading.** The square is taken on the **basis operator**: the operator acting on $\mathbb{B}$ read as a four-dimensional complex vector space, that is, its left-regular representation. Its representative is not the coefficient matrix of left multiplication by $\tilde F_{\imath}$ — that matrix squares with a vector cross term left over. It is the sum of the four frame basis operators of the matrix-representation conventions, weighted by the inverse vierbein. The four close on the plain weight $\varepsilon_a$, with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$:
 
 $$
 \{iL_{\mathrm{axf},e_a}R_{\mathrm{axf},\vec e_{\mathrm{spt}(a)}},\,iL_{\mathrm{axf},e_b}R_{\mathrm{axf},\vec e_{\mathrm{spt}(b)}}\}=2\varepsilon_a\delta_{ab}I_4,
@@ -262,7 +262,7 @@ Minimal electromagnetic coupling adds a field-strength–spin term with the same
 | $\mathrm{Ric}$ | scalar curvature of the Gram metric |
 | $(\tilde F_{\imath} D_{\imath})^2=-\Box_{g,\Phi}+\tfrac14\mathrm{Ric}$ | Lichnerowicz square, taken on the basis operator |
 | $iL_{\mathrm{axf},e_a}R_{\mathrm{axf},\vec e_{\mathrm{spt}(a)}}$ | the four frame basis operators; $\mathrm{spt}(t)=x$, $\mathrm{spt}(\varsigma_{\mathrm{spt}})=y$ |
-| $\varepsilon_a$ | plain weight of the basis operators, $\varepsilon=(1,-1,-1,-1)$ |
+| $\varepsilon_a$ | plain weight of the basis operators, $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ |
 | $S_{\imath\jmath}$ | spin basis operator, one quarter of the commutator of two frame basis operators |
 
 ## Further Reading

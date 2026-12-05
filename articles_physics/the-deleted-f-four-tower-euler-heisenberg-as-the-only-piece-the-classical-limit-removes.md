@@ -261,4 +261,4 @@ statement that the classical corner is Maxwell plus the tree current for every f
 - [The Fermion Loop](the-fermion-loop-a-dirac-trace-one-parameter-integral-and-the-four-thirds.html). The trace that produces the coefficients.
 - [The Regulator and the Subtraction](the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function.html). Why no dimension-eight counterterm is needed.
 - [Matching the Electron Out](matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html). The same coefficient from the matching side.
-- [The Two Cuts' Order](the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html). What happens when the two small parameters are ordered the other way.
+- [The Two Cuts' Order](the-two-cuts-order-the-derivative-cut-before-epsilon-and-the-anomaly-it-buys.html). What happens when the two small parameters are ordered the other way.

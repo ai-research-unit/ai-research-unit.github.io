@@ -72,7 +72,7 @@ $$
 \mathrm{Sc}(e_{\imath}^\natural e_{\jmath})=\delta_{\imath\jmath},
 $$
 
-with $\varepsilon=(1,-1,-1,-1)$ the plain weight. The two tables are:
+with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ the plain weight. The two tables are:
 
 | pair | $\mathrm{Sc}(e_{\imath} e_{\jmath})$ | $\mathrm{Sc}(e_{\imath}^\natural e_{\jmath})$ |
 |---|---|---|
@@ -170,7 +170,7 @@ One formula serves every sector. The norm is one polynomial in four variables. A
 | second home of the minus | held by the coordinate, where the $i$ also marks time imaginary | held by a matrix entry, where the $i$ has no second job |
 | auditable by squaring | yes | no |
 
-The two schemes write the minus in the same number of places, and the count is not the argument in itself: the plain weight $\varepsilon$ is a fact of the multiplication and stays in both. What the table records is which object holds the second copy, and what else that object does.
+The two schemes write the minus in the same number of places, and the count is not the argument in itself: the plain weight $\varepsilon_{\mathrm{sgn}}$ is a fact of the multiplication and stays in both. What the table records is which object holds the second copy, and what else that object does.
 
 ## The Alternative We Do Not Choose
 
@@ -194,7 +194,7 @@ because the real-coordinate interval is $-\varepsilon_{\imath} x_{\imath}^2$: th
 
 - The familiar Clifford relation with a plus. Setting $\gamma'_{\imath}=i\gamma_{\imath}$ gives $\{\gamma'_{\imath},\gamma'_{\jmath}\}=2g_{\imath\jmath}I_4$ with the metric on the right having the textbook signs.
 - The language of the textbooks and of general relativity. There the metric is the leading object, and a reader arrives expecting it.
-- A one-line translation. $g=-\varepsilon$ and $\gamma'=i\gamma$ convert between the two schemes.
+- A one-line translation. $g=-\varepsilon_{\mathrm{sgn}}$ and $\gamma'=i\gamma$ convert between the two schemes.
 
 None of the three is a gain in content. Each is a gain in familiarity, and familiarity is not nothing: it is the reason the alternative is stated here in full rather than dismissed.
 
@@ -210,7 +210,7 @@ None of the three is a gain in content. Each is a gain in familiarity, and famil
 
 The decision. The series keeps the metric $1,1,1,1$ and keeps the $i$ of $i r'_t$ and $i h'_{x_{\imath}}$ in the coordinate, separate and explicit. The sign is written in the product and in the coordinate, and in nothing else.
 
-What the decision does not claim. The absorbed form is not wrong. It is equivalent, and the equivalence is one line: $g=-\varepsilon$. An article that writes it describes the same interval, and a reader who comes from the textbooks should translate once and then work in the coordinate. What the series refuses is not the object but its price, and the price is the seven items above.
+What the decision does not claim. The absorbed form is not wrong. It is equivalent, and the equivalence is one line: $g=-\varepsilon_{\mathrm{sgn}}$. An article that writes it describes the same interval, and a reader who comes from the textbooks should translate once and then work in the coordinate. What the series refuses is not the object but its price, and the price is the seven items above.
 
 ## Two Objections
 
@@ -236,7 +236,7 @@ As for the index, there is nothing to raise. With $\delta_{\imath\jmath}$ the id
 
 ## The Plain Weight Is Not the Metric
 
-The weight $\varepsilon=(1,-1,-1,-1)$ is the square of the units, $\mathrm{Sc}(e_{\imath}^2)=\varepsilon_{\imath}$, and it is the same in both frames. It is not a metric, and the difference matters because one formula merges the two:
+The weight $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ is the square of the units, $\mathrm{Sc}(e_{\imath}^2)=\varepsilon_{\imath}$, and it is the same in both frames. It is not a metric, and the difference matters because one formula merges the two:
 
 $$
 \mathrm{Sc}(e_{\imath} e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}.
@@ -244,7 +244,7 @@ $$
 
 The right-hand side is a product of two objects. The metric is the second factor, the weight is the first, and reading the product as a single object is the error this article exists to prevent.
 
-**The weight looks like a metric, and that is the trap.** Since $g=-\varepsilon$, contracting the real coordinate with $\varepsilon$ rather than with $g$ gives $+{r'_{t}}^2-x^2-y^2-z^2$: the overall negative of the interval. Both objects are diagonal with entries $\pm1$, so the algebra does not catch the substitution, and only the sign of the interval records it.
+**The weight looks like a metric, and that is the trap.** Since $g=-\varepsilon_{\mathrm{sgn}}$, contracting the real coordinate with $\varepsilon_{\mathrm{sgn}}$ rather than with $g$ gives $+{r'_{t}}^2-x^2-y^2-z^2$: the overall negative of the interval. Both objects are diagonal with entries $\pm1$, so the algebra does not catch the substitution, and only the sign of the interval records it.
 
 A repeated label is a sum, never a contraction. No index is raised or lowered, so the pairing of two elements is a quaternionic form and not an index operation. The weight does the sign work in a product; the metric does none, because it is the identity.
 
@@ -264,7 +264,7 @@ The order of the two objects is inverted with respect to the textbook. The inter
 
 The Lorentzian interval follows from the same metric, with the sign delivered by the coordinate rather than by the metric. With $Q_t=i q'_t$ the norm is $(i r'_t)^2+r_x^2+r_y^2+r_z^2=-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$: the minus is the square of the $i$ in the coordinate, the real form has one negative direction, and the coefficient tuple is still $\delta_{\imath\jmath}$. The informational reading gives the mirror, $h_t^2-(h'_{x})^2-(h'_{y})^2-(h'_{z})^2$, with the signs exchanged, from the same metric and a different coordinate.
 
-The alternative is stated and refused. Absorbing the $i$ into a metric on the material sector gives $g=\mathrm{diag}(-1,1,1,1)$, which is $-\varepsilon$, and it recovers the Clifford metric after $\gamma\mapsto i\gamma$. It is equivalent, and it is the textbooks' language. It is refused because it relocates the $i$ into an object instead of removing it, because it makes a frame carry a metric again, because it replaces one substitution by a congruence law, because it brings back the index machinery, because it makes the minus un-auditable, because it removes the anchor of the material reading, and because it opens the door to a mixed text whose symptom is a time term of $+{r'_{t}}^2$.
+The alternative is stated and refused. Absorbing the $i$ into a metric on the material sector gives $g=\mathrm{diag}(-1,1,1,1)$, which is $-\varepsilon_{\mathrm{sgn}}$, and it recovers the Clifford metric after $\gamma\mapsto i\gamma$. It is equivalent, and it is the textbooks' language. It is refused because it relocates the $i$ into an object instead of removing it, because it makes a frame carry a metric again, because it replaces one substitution by a congruence law, because it brings back the index machinery, because it makes the minus un-auditable, because it removes the anchor of the material reading, and because it opens the door to a mixed text whose symptom is a time term of $+{r'_{t}}^2$.
 
 The series therefore keeps the metric $1,1,1,1$ and keeps the $i$ of $i r'_t$ and $i h'_{x_{\imath}}$ in the coordinate, separate and explicit.
 
@@ -277,7 +277,7 @@ The series therefore keeps the metric $1,1,1,1$ and keeps the $i$ of $i r'_t$ an
 | $\langle e_{\imath}\rangle_\natural=+1$ | Every basis unit has norm one: the reason the metric is the identity |
 | $\langle\tilde Q_1,\tilde Q_2\rangle_\natural=\mathrm{Sc}\bigl(\tilde Q_1^\natural\tilde Q_2\bigr)$ | The quaternionic form; Gram matrix $\delta_{\imath\jmath}$ on the base |
 | $\mathrm{Sc}(\tilde Q_1\tilde Q_2)$ | The plain form; $\varepsilon_{\imath}\delta_{\imath\jmath}$ on the base |
-| $\varepsilon=(1,-1,-1,-1)$ | The plain weight, the square of the units; not a metric |
+| $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | The plain weight, the square of the units; not a metric |
 | $Q_t=i q'_t$, $Q_{\imath}=q_{\imath}$ | The material coordinate; the source of the minus of the interval |
 | $Q_t=q_t$, $Q_{\imath}=i q'_{\imath}$ | The informational coordinate; the $i$ on the three space slots |
 | $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ | The material interval, one negative direction |

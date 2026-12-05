@@ -10,12 +10,12 @@
 **The answer.**
 
 $$
-\boxed{\;p=\tfrac23\varepsilon,\quad w=\tfrac23;\qquad \varepsilon-3p=-\varepsilon;\qquad \text{the two limits commute for the free band and not for the interacting one}.\;}
+\boxed{\;p=\tfrac23\varepsilon_{\mathrm{den}},\quad w=\tfrac23;\qquad \varepsilon_{\mathrm{den}}-3p=-\varepsilon_{\mathrm{den}};\qquad \text{the two limits commute for the free band and not for the interacting one}.\;}
 $$
 
-Two statements and one caveat. **A non-relativistic gas has $w=\tfrac23$**, not $\tfrac13$, and the difference is the rest mass's absence from the energy. **Its trace is negative**, $-\varepsilon$, and this is the block's only negative trace at a physical state.
+Two statements and one caveat. **A non-relativistic gas has $w=\tfrac23$**, not $\tfrac13$, and the difference is the rest mass's absence from the energy. **Its trace is negative**, $-\varepsilon_{\mathrm{den}}$, and this is the block's only negative trace at a physical state.
 
-**The article's thesis.** The band's thermal content is a single number and a sign. **The number is $\tfrac23$**, which is the equation of state of every non-relativistic monatomic gas and therefore the one place the corpus's thermal vocabulary can be checked against ordinary thermodynamics. **The sign is the trace's**, and it follows from $\varepsilon$ counting kinetic energy only.
+**The article's thesis.** The band's thermal content is a single number and a sign. **The number is $\tfrac23$**, which is the equation of state of every non-relativistic monatomic gas and therefore the one place the corpus's thermal vocabulary can be checked against ordinary thermodynamics. **The sign is the trace's**, and it follows from $\varepsilon_{\mathrm{den}}$ counting kinetic energy only.
 
 **The scope.** The non-relativistic scalar in the polar word: Schrödinger, mass $m$, $h$, no rest energy, no pair creation. The band's own error is the limit's, $\epsilon^{2}$ on the amplitude's gradient.
 
@@ -26,17 +26,17 @@ Two statements and one caveat. **A non-relativistic gas has $w=\tfrac23$**, not 
 One display, and the standard result is the band's answer.
 
 $$
-\varepsilon=\frac{h^{2}}{8\pi^{2}m}n\bigl\langle k^{2}\bigr\rangle,\qquad p=\frac{2}{3}\varepsilon,\qquad p=nT\ \text{(classical)},\qquad p\propto n^{5/3}\ \text{(degenerate)} .
+\varepsilon_{\mathrm{den}}=\frac{h^{2}}{8\pi^{2}m}n\bigl\langle k^{2}\bigr\rangle,\qquad p=\frac{2}{3}\varepsilon_{\mathrm{den}},\qquad p=nT\ \text{(classical)},\qquad p\propto n^{5/3}\ \text{(degenerate)} .
 $$
 
-The $\tfrac23$ is the equipartition count: three translational degrees of freedom, each carrying $\tfrac12T$, against an energy that counts no rest mass. The relativistic band's $\tfrac13$ is the same argument with $\varepsilon=3p$, so the two numbers differ by the trace and not by a convention.
+The $\tfrac23$ is the equipartition count: three translational degrees of freedom, each carrying $\tfrac12T$, against an energy that counts no rest mass. The relativistic band's $\tfrac13$ is the same argument with $\varepsilon_{\mathrm{den}}=3p$, so the two numbers differ by the trace and not by a convention.
 
 The two limits of the equation of state are both exact for a free gas: $p=nT$ when $n\lambda_{T}^{3}\ll1$ and $p\propto n^{5/3}$ when $n\lambda_{T}^{3}\gg1$, with $\lambda_{T}=h/\sqrt{2\pi mT}$ the thermal wavelength. **The crossover is at $n\lambda_{T}^{3}\sim1$** and it is the band's only scale.
 
 And the trace is negative.
 
 $$
-\varepsilon-3p=\varepsilon-2\varepsilon=-\varepsilon ,
+\varepsilon_{\mathrm{den}}-3p=\varepsilon_{\mathrm{den}}-2\varepsilon_{\mathrm{den}}=-\varepsilon_{\mathrm{den}} ,
 $$
 
 which is the statement that a non-relativistic stress has a spatial part smaller than its temporal part by the rest mass's absence. No other band in the block has a negative trace at a physical state, and the reason is that no other band drops the rest energy.
@@ -55,24 +55,24 @@ The consequence for the closure is one sentence: the band's thermal state is the
 
 Three, and the third is where the quantum potential is dropped.
 
-**A plane wave.** $n$ constant, $\langle k^{2}\rangle=k^{2}$: $p=\tfrac23\varepsilon$, $w=\tfrac23$, **and the quantum potential vanishes** because $\nabla^{2}\sqrt{n}=0$.
+**A plane wave.** $n$ constant, $\langle k^{2}\rangle=k^{2}$: $p=\tfrac23\varepsilon_{\mathrm{den}}$, $w=\tfrac23$, **and the quantum potential vanishes** because $\nabla^{2}\sqrt{n}=0$.
 
-**A classical gas.** $n\lambda_{T}^{3}\ll1$: $p=nT$ and $\varepsilon=\tfrac32nT$, the ideal gas, with $\tfrac32$ and $\tfrac23$ reciprocal as they must be.
+**A classical gas.** $n\lambda_{T}^{3}\ll1$: $p=nT$ and $\varepsilon_{\mathrm{den}}=\tfrac32nT$, the ideal gas, with $\tfrac32$ and $\tfrac23$ reciprocal as they must be.
 
 **A degenerate gas.** $n\lambda_{T}^{3}\gg1$: $p\propto n^{5/3}$ and the pressure is a function of the density alone, which is the band's one exact barotropic statement.
 
 ## Checks
 
-1. $p=\tfrac23\varepsilon$ from three translational degrees of freedom and no rest energy.
-2. $\varepsilon-3p=-\varepsilon$, negative and unique in the block.
-3. $p=nT$ and $\varepsilon=\tfrac32nT$ are consistent with $p=\tfrac23\varepsilon$.
+1. $p=\tfrac23\varepsilon_{\mathrm{den}}$ from three translational degrees of freedom and no rest energy.
+2. $\varepsilon_{\mathrm{den}}-3p=-\varepsilon_{\mathrm{den}}$, negative and unique in the block.
+3. $p=nT$ and $\varepsilon_{\mathrm{den}}=\tfrac32nT$ are consistent with $p=\tfrac23\varepsilon_{\mathrm{den}}$.
 4. $p\propto n^{5/3}$ at $n\lambda_{T}^{3}\gg1$.
 5. The free dispersion is the term-by-term limit of the relativistic one, so the limits commute.
 6. $\nabla^{2}\sqrt{n}=0$ for a plane wave, so $Q_{\mathrm{qnt}}=0$.
 
 ## Summary
 
-The non-relativistic scalar's closure is the ordinary gas's: $w=\tfrac23$, a negative trace $-\varepsilon$, and two exact limits, $p=nT$ and $p\propto n^{5/3}$.
+The non-relativistic scalar's closure is the ordinary gas's: $w=\tfrac23$, a negative trace $-\varepsilon_{\mathrm{den}}$, and two exact limits, $p=nT$ and $p\propto n^{5/3}$.
 
 The band's only subtlety is the order of two limits, and the free field makes it moot: the limit of the state is the state of the limit.
 
@@ -81,7 +81,7 @@ The band's only subtlety is the order of two limits, and the free field makes it
 | symbol | meaning |
 |---|---|
 | $w=\tfrac23$ | the non-relativistic equation-of-state parameter |
-| $\varepsilon-3p=-\varepsilon$ | the negative trace |
+| $\varepsilon_{\mathrm{den}}-3p=-\varepsilon_{\mathrm{den}}$ | the negative trace |
 | $\lambda_{T}=h/\sqrt{2\pi mT}$ | the thermal wavelength |
 
 ## Further Reading

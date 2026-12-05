@@ -249,7 +249,7 @@ its error is the distance from the cutoff measured in the same units.
 ## Further Reading
 
 - [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html). The thresholds the relativistic theory keeps and the corner drops.
-- [The Two Cuts' Order](the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html). The confusion this article's cutoff invites.
+- [The Two Cuts' Order](the-two-cuts-order-the-derivative-cut-before-epsilon-and-the-anomaly-it-buys.html). The confusion this article's cutoff invites.
 - [The Effective Theory](the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html). The derivative cut in its general form.
 - [Four Coefficients at the Electron Mass](four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term.html). The coefficients the matching fixes.
 - [The Positron Returned as a Coefficient](the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html). What the matching buys.

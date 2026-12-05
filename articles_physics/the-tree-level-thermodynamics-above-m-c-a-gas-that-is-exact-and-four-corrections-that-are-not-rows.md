@@ -35,10 +35,10 @@ The display's sign is the corpus's convention, and it is worth naming because a 
 
 And the corner's free energy has no $T=0$ piece at all. That is not a shortcut but the model's statement: the phase's vacuum energy is not computed anywhere, and a thermal calculation that begins at $T^{4}$ is the honest one. A reader who supplies the zero-point sum by hand has added the term the ledger declines.
 
-The pressure is a sum of one-dimensional integrals and the thermodynamics is otherwise standard. $s=\partial p/\partial T$, $\varepsilon=T\partial p/\partial T-p$, and the trace
+The pressure is a sum of one-dimensional integrals and the thermodynamics is otherwise standard. $s=\partial p/\partial T$, $\varepsilon_{\mathrm{den}}=T\partial p/\partial T-p$, and the trace
 
 $$
-\varepsilon-3p=\sum_{i}\frac{m_{i}^{2}}{2\pi^{2}}\int\!\mathrm{d}p\,\frac{p^{2}}{\omega_{i}}f_{i}\ \longrightarrow\ \text{the mass terms' contribution alone},\qquad f_{i}=\bigl(e^{\beta\omega_{i}}\mp1\bigr)^{-1},
+\varepsilon_{\mathrm{den}}-3p=\sum_{i}\frac{m_{i}^{2}}{2\pi^{2}}\int\!\mathrm{d}p\,\frac{p^{2}}{\omega_{i}}f_{i}\ \longrightarrow\ \text{the mass terms' contribution alone},\qquad f_{i}=\bigl(e^{\beta\omega_{i}}\mp1\bigr)^{-1},
 $$
 
 which is the same sentence as the fluid slot's: the trace is filled by masses, and the tree spectrum gives fifteen equal masses and one different.
@@ -50,7 +50,7 @@ The spectrum's $15+1$ split is the equation of state's only structure.
 At $T\gg M_X$ every mode is relativistic and
 
 $$
-p=\frac{\varepsilon}{3},\qquad \varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4},\qquad g_{*}=30+16+\tfrac78\cdot16=60 .
+p=\frac{\varepsilon_{\mathrm{den}}}{3},\qquad \varepsilon_{\mathrm{den}}=\frac{\pi^{2}}{30}g_{*}T^{4},\qquad g_{*}=30+16+\tfrac78\cdot16=60 .
 $$
 
 At $T\sim M_X$ the split matters: fifteen modes at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_{s}}$ decouple at different temperatures, so the equation of state has a **two-step crossover** and not one. That is the thermodynamic shadow of the mass matrix's block structure, and it is the only place the corner's spectrum is visible in a thermal quantity.
@@ -76,7 +76,7 @@ The error's entry point is therefore precise. A thermodynamic quantity computed 
 
 1. At the corner's order no vertex corrects an occupation, so $\ln Z$ is a product of free gases.
 2. $g_{*}=30+16+\tfrac78\cdot16=60$, and $62-60=2$.
-3. $\varepsilon=T\partial p/\partial T-p$ with $p\propto T^{4}$ returns $\varepsilon=3p$.
+3. $\varepsilon_{\mathrm{den}}=T\partial p/\partial T-p$ with $p\propto T^{4}$ returns $\varepsilon_{\mathrm{den}}=3p$.
 4. The trace vanishes for massless modes and is positive for massive ones, fifteen at $\mu_{\Xi}$ and one at $\sqrt{\mu_{\Xi}+4\mu_{s}}$.
 5. $\alpha_{4}/\pi=0.058/\pi=1.85\%$ at $M_X$ and $0.53\%$ at $M_{P}$.
 6. The zero-point sum is the $T=0$ part of $\ln Z$ and the corner refuses it, so $F$ begins at $T^{4}$.

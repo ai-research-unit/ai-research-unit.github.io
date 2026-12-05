@@ -115,7 +115,7 @@ $$
 e_{\imath} e_{\jmath}=\sum_\rho\varepsilon_{\imath\jmath\rho}\,e_\rho,\qquad
 \varepsilon_{\imath\jmath\rho}\in\{0,+1,-1\},
 $$
-and the array $\varepsilon$ is the algebra: the table is that array written out.
+and the array $\varepsilon_{\mathrm{sgn}}$ is the algebra: the table is that array written out.
 
 **Why this frame is first, and why the physics articles print it.** The construction uses the multiplication of the algebra and nothing else: no idempotent is chosen, no direction is singled out, no root is fixed. The display is therefore unique once the basis is, and the basis is the one the algebra comes with. That is why it is the first display of the article, and why a computation that must not favour an axis starts here. The physics articles of the series print it for the same reason: a formula of general physics distinguishes no spatial direction, and a display that distinguishes one would carry a datum the formula does not contain. *The AXF Matrices: Axis-Free, Integer Entries*, §*Why the Pauli and the Gamma Displays Are Refused* makes that argument in full.
 
@@ -230,7 +230,7 @@ R_{\mathrm{axf}}(\tilde Q)=D\,L_{\mathrm{axf}}(\tilde Q)^{\mathsf T}D,
 \qquad
 D=D^{\mathsf T}=D^{-1}.
 $$
-The same array $D$ is the sign vector $\varepsilon$ of the products: the transpose dictionary and the plain weight are one object here. This is the cheapest stitch in the corpus, and it is the reason the transpose is the conjugation above. It is also the reason the metric sign vector of the $\mathbb{B}_{\Phi}$ frame appears in a statement about matrices: $D$ is that sign vector, and no second array is introduced for it.
+The same array $D$ is the sign vector $\varepsilon_{\mathrm{sgn}}$ of the products: the transpose dictionary and the plain weight are one object here. This is the cheapest stitch in the corpus, and it is the reason the transpose is the conjugation above. It is also the reason the metric sign vector of the $\mathbb{B}_{\Phi}$ frame appears in a statement about matrices: $D$ is that sign vector, and no second array is introduced for it.
 
 **The switch matrix, written out.** It is its own transpose and its own inverse,
 $$
@@ -340,7 +340,7 @@ and the coefficients $Q_{\imath} P_{\jmath}$ of a two-sided operator are the sam
 
 **The cost.** No $2\times2$ block appears, no Peirce idempotent is visible, and the sixteen arrays are all of one kind, so no five of them are singled out. The frame that gives the transpose dictionary takes away the block and the gamma frame; the next sections buy them back.
 
-**No gamma set is chosen here.** In the Peirce display the five frame basis operators are selected by hand from the sixteen products, and that selection is what writes a Clifford algebra and a gamma map that look like the printed ones. In the axis-free display the sixteen products are all real signed permutations of determinant $1$, and no five of them are marked out: the gamma map is a choice of frame, not a structure of the algebra. The metric sign vector $\varepsilon$ and the substitution $Q_t=i q'_t$ on the material sector are untouched by a change of frame, because a change of frame is a change of display.
+**No gamma set is chosen here.** In the Peirce display the five frame basis operators are selected by hand from the sixteen products, and that selection is what writes a Clifford algebra and a gamma map that look like the printed ones. In the axis-free display the sixteen products are all real signed permutations of determinant $1$, and no five of them are marked out: the gamma map is a choice of frame, not a structure of the algebra. The metric sign vector $\varepsilon_{\mathrm{sgn}}$ and the substitution $Q_t=i q'_t$ on the material sector are untouched by a change of frame, because a change of frame is a change of display.
 
 **The index is written low in both frames.** The label of a frame basis operator is the coordinate index of its left multiplier, written low as in $iL_{\mathrm{axf},e_{\imath}}R_{\mathrm{axf},\vec e_{\mathrm{spt}(\imath)}}$, and the index is never raised or lowered, in either frame.
 
@@ -752,7 +752,7 @@ $$
 $$
 -iR_{\mathrm{pau},\vec e_z}=i\,(iR_{\mathrm{pau},\vec e_x})(iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y})(iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y})(iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y}),
 $$
-with $\varepsilon=(1,-1,-1,-1)$ the plain weight. No index is raised or lowered, and a contravariant index is not allowed: the metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, which is the identity, and the sign is carried by the weight inside the product. The relations are unchanged by the conjugation, so the same six lines hold with the label $\mathrm{axf}$ throughout, and that is the spelling the physics articles print.
+with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ the plain weight. No index is raised or lowered, and a contravariant index is not allowed: the metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$, which is the identity, and the sign is carried by the weight inside the product. The relations are unchanged by the conjugation, so the same six lines hold with the label $\mathrm{axf}$ throughout, and that is the spelling the physics articles print.
 
 **The sixteen products are the sixteen basis operators.** The five frame basis operators are five basis operators up to a factor $i$, and the sixteen products of the five are the sixteen basis operators:
 
@@ -836,7 +836,7 @@ and §*The Legacy Pauli Gamma Formulation* prints the $\mathbb{B}_{\Phi}$ arrays
 
 The d'Alembertian is one operator, $\Box_\Phi=\partial^2/\partial R_t^2+\Delta_\Phi=\Delta_\Phi-\partial^2/\partial x_0^2$, and only its reading in the frame changes. A frame display in the series is in the $\mathbb{B}_{\Phi}$ frame unless it says otherwise. The other uses of the word are not coordinate frames: the five generators are the image of the Clifford map and are not a coordinate frame, the **axis-free** and **Peirce** frames are the two bases that fix the matrix display, and a **rest frame** is a physical observer.
 
-**The slash is not used.** The Dirac slash is not part of the notation of the corpus. A contraction is written out with the index repeated in the same position, as the basis operator sum below for a momentum. No index is raised or lowered and no metric tensor enters: the metric of the series is the sign vector $\varepsilon$ inside the product, and $Q_t=i q'_t$ is substituted only on the material sector $\mathbb{B}_{\Phi}$. A multi-slot object is written with every slot low, in the order of its definition: row or output first, column or input second; a tetrad is frame first, world second, and a structure constant is output first. An inverse matrix is written $X^{-1}$, so the inverse metric is $(g^{-1})_{\imath\jmath}$ and never a second symbol $g_{\imath\jmath}$. In both frames the momentum contraction is a basis operator sum,
+**The slash is not used.** The Dirac slash is not part of the notation of the corpus. A contraction is written out with the index repeated in the same position, as the basis operator sum below for a momentum. No index is raised or lowered and no metric tensor enters: the metric of the series is the sign vector $\varepsilon_{\mathrm{sgn}}$ inside the product, and $Q_t=i q'_t$ is substituted only on the material sector $\mathbb{B}_{\Phi}$. A multi-slot object is written with every slot low, in the order of its definition: row or output first, column or input second; a tetrad is frame first, world second, and a structure constant is output first. An inverse matrix is written $X^{-1}$, so the inverse metric is $(g^{-1})_{\imath\jmath}$ and never a second symbol $g_{\imath\jmath}$. In both frames the momentum contraction is a basis operator sum,
 $$
 \sum_{\imath} iL_{\mathrm{axf},e_{\imath}}R_{\mathrm{axf},\vec e_{\mathrm{spt}(\imath)}}p_{\imath}=i\bigl(L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_x}p_t+L_{\mathrm{axf},\vec e_x}R_{\mathrm{axf},\vec e_y}p_x+L_{\mathrm{axf},\vec e_y}R_{\mathrm{axf},\vec e_y}p_y+L_{\mathrm{axf},\vec e_z}R_{\mathrm{axf},\vec e_y}p_z\bigr),
 $$
@@ -943,7 +943,7 @@ and Clifford reversal, $\mathrm{rev}(\gamma_{\imath_1}\cdots\gamma_{\imath_{\ima
 
 Over $\mathbb{R}$ the products of the five span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ and the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.
 
-**The identities the bodies cite.** In the $\gamma$ reading, with $\varepsilon=(1,-1,-1,-1)$ the sign vector of the basis operators,
+**The identities the bodies cite.** In the $\gamma$ reading, with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ the sign vector of the basis operators,
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
 (\gamma_{\imath})^2=-I_4,\qquad

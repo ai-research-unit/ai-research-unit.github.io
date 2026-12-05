@@ -246,7 +246,7 @@ lightest charged mass, and the $W$'s is a matching above it.
 ## Further Reading
 
 - [Matching the Electron Out](matching-the-electron-out-the-wilson-coefficients-at-inverse-m.html). The cut's coefficients.
-- [The Two Cuts' Order](the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html). The other ordering question.
+- [The Two Cuts' Order](the-two-cuts-order-the-derivative-cut-before-epsilon-and-the-anomaly-it-buys.html). The other ordering question.
 - [The Effective Theory](the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html). The electron's cut in general.
 - [The Running of the Charge](the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling.html). The thresholds between the cuts.
 - [The Photon Gas at Dimension Eight](the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient.html). The coefficient the electron's cut produces.

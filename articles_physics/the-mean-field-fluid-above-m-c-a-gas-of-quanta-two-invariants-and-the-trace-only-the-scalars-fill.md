@@ -10,14 +10,14 @@
 **The answer.**
 
 $$
-\boxed{\;\varepsilon-3p=4V-\sum_{i}\dot\Xi_{i}^{2},\qquad \text{a gas of quanta: } p=\frac{\varepsilon}{3},\qquad g_{*}=30+16+\tfrac{7}{8}\cdot16=60,\qquad \frac{1}{N}=25\%.\;}
+\boxed{\;\varepsilon_{\mathrm{den}}-3p=4V-\sum_{i}\dot\Xi_{i}^{2},\qquad \text{a gas of quanta: } p=\frac{\varepsilon_{\mathrm{den}}}{3},\qquad g_{*}=30+16+\tfrac{7}{8}\cdot16=60,\qquad \frac{1}{N}=25\%.\;}
 $$
 
 Three statements of three different kinds. The **identity** is exact and holds for any configuration of the scalar sector. The **equation of state** is exact for one distribution — a thermal bath — and it is not a function of the state's density alone. **The counting** is arithmetic and it separates the phase's $62$ degrees of freedom from its thermal weight $60$.
 
-**The article's thesis.** In the mean-field corner the fluid is a gas, and a gas is the one case where the equation of state is supplied: $p=\varepsilon/3$ for a bath of quanta, exactly, because the trace vanishes. Everything else the fluid article would want — four pressures, three sound speeds, a stratification — is absent, and its absence is the symmetric phase's.
+**The article's thesis.** In the mean-field corner the fluid is a gas, and a gas is the one case where the equation of state is supplied: $p=\varepsilon_{\mathrm{den}}/3$ for a bath of quanta, exactly, because the trace vanishes. Everything else the fluid article would want — four pressures, three sound speeds, a stratification — is absent, and its absence is the symmetric phase's.
 
-**One convention, fixed once.** $\rho$ is the **label**, an eigenvalue of $\Xi$, as in [the parent chart](su4-fluid-equations-from-the-primordial-action.html); $\varepsilon$ is the **energy density** of the stress. The corpus uses $\rho$ for both and this article does not, because the identity below relates $\varepsilon$ to $p$ and a reader who confuses $\rho$ with $\varepsilon$ will read the trace identity as a statement about eigenvalues.
+**One convention, fixed once.** $\rho$ is the **label**, an eigenvalue of $\Xi$, as in [the parent chart](su4-fluid-equations-from-the-primordial-action.html); $\varepsilon_{\mathrm{den}}$ is the **energy density** of the stress. The corpus uses $\rho$ for both and this article does not, because the identity below relates $\varepsilon_{\mathrm{den}}$ to $p$ and a reader who confuses $\rho$ with $\varepsilon_{\mathrm{den}}$ will read the trace identity as a statement about eigenvalues.
 
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, vacuum $\Xi=0$, $62$ degrees of freedom. **The mean field's error is $1/N=25\%$** and it is the corner's; no loop integral is evaluated here beyond the count, because the zero-point sum is open.
 
@@ -30,19 +30,19 @@ The received letters, recorded once. The literature writes the sixteen scalar co
 The identity, for the scalar sector, in the homogeneous case.
 
 $$
-\varepsilon=\tfrac12\sum_{i}\dot\Xi_{i}^{2}+V,
+\varepsilon_{\mathrm{den}}=\tfrac12\sum_{i}\dot\Xi_{i}^{2}+V,
 \qquad
 p=\tfrac12\sum_{i}\dot\Xi_{i}^{2}-V,
 \qquad
 \Longrightarrow\qquad
-\varepsilon-3p=4V-\sum_{i}\dot\Xi_{i}^{2}.
+\varepsilon_{\mathrm{den}}-3p=4V-\sum_{i}\dot\Xi_{i}^{2}.
 $$
 
-The computation is two lines and it is worth doing, because the corpus quotes the result: $\varepsilon-3p=(\tfrac12\dot\Xi^{2}+V)-3(\tfrac12\dot\Xi^{2}-V)=4V-\dot\Xi^{2}$ for one field. The four is the number of dimensions and not a normalisation: the trace of $\mathrm{diag}(1,1,1,-1)$ contracted with a stress whose spatial part is $p$ and temporal part $\varepsilon$ is $\varepsilon-3p$.
+The computation is two lines and it is worth doing, because the corpus quotes the result: $\varepsilon_{\mathrm{den}}-3p=(\tfrac12\dot\Xi^{2}+V)-3(\tfrac12\dot\Xi^{2}-V)=4V-\dot\Xi^{2}$ for one field. The four is the number of dimensions and not a normalisation: the trace of $\mathrm{diag}(1,1,1,-1)$ contracted with a stress whose spatial part is $p$ and temporal part $\varepsilon_{\mathrm{den}}$ is $\varepsilon_{\mathrm{den}}-3p$.
 
 Two readings of the identity, and the article needs both.
 
-For a bath of quanta it vanishes. A massless gas has $\varepsilon=3p$ because the trace of a conformal theory's stress is zero; so the identity's left side is zero and its right side must be too, which is a statement about the average and not about each configuration.
+For a bath of quanta it vanishes. A massless gas has $\varepsilon_{\mathrm{den}}=3p$ because the trace of a conformal theory's stress is zero; so the identity's left side is zero and its right side must be too, which is a statement about the average and not about each configuration.
 
 For a single coherent mode it does not. A field oscillating in its potential has $\dot\Xi^{2}\ne4V$ in general, so the trace is non-zero; **a condensate's stress is not conformal**, and that is why the broken phase has a trace and the symmetric one does not.
 
@@ -63,9 +63,9 @@ One distribution, and the equation of state follows exactly.
 For a thermal bath at temperature $T$ far above the masses, every degree of freedom is relativistic and the stress is the equilibrium one:
 
 $$
-p=\frac{\varepsilon}{3},
+p=\frac{\varepsilon_{\mathrm{den}}}{3},
 \qquad
-\varepsilon=\frac{\pi^{2}}{30}g_{*}T^{4},
+\varepsilon_{\mathrm{den}}=\frac{\pi^{2}}{30}g_{*}T^{4},
 \qquad
 g_{*}=30+16+\tfrac{7}{8}\cdot16=60 .
 $$
@@ -74,7 +74,7 @@ The $30$, the $16$ and the $16$ are the phase's own counts — fifteen massless 
 
 The two numbers should be kept apart and usually are not. The $62$ counts components and answers "how many fields are there"; the $60$ weights them thermally and answers "how much does a bath of them hold". A reader who substitutes $62$ into the Stefan–Boltzmann formula has counted the fermions as bosons.
 
-The equation of state is exact and it is not a function of the density. $p=\varepsilon/3$ holds for every $T$ in the relativistic regime, and it says nothing about $\varepsilon$'s value: the relation between $\varepsilon$ and $T$ needs $g_{*}$ and the relation between $p$ and the state needs the distribution. So the fluid has an equation of state of the form $p=w\varepsilon$ with $w=\tfrac13$, which is a line in the $(p,\varepsilon)$ plane and not a curve.
+The equation of state is exact and it is not a function of the density. $p=\varepsilon_{\mathrm{den}}/3$ holds for every $T$ in the relativistic regime, and it says nothing about $\varepsilon_{\mathrm{den}}$'s value: the relation between $\varepsilon_{\mathrm{den}}$ and $T$ needs $g_{*}$ and the relation between $p$ and the state needs the distribution. So the fluid has an equation of state of the form $p=w\varepsilon_{\mathrm{den}}$ with $w=\tfrac13$, which is a line in the $(p,\varepsilon_{\mathrm{den}})$ plane and not a curve.
 
 That is the mean-field fluid's honest content. A gas at a fixed equation-of-state parameter is the simplest fluid there is, and the corner's claim is precisely that the phase supplies this one and no other.
 
@@ -111,20 +111,20 @@ The comparison with the truncation's scale is the article's closing remark. The 
 
 ## Checks
 
-1. $\varepsilon-3p=(\tfrac12\dot\Xi^{2}+V)-3(\tfrac12\dot\Xi^{2}-V)=4V-\dot\Xi^{2}$ for one homogeneous scalar.
-2. The trace's four is the number of dimensions: $\varepsilon-3p$ from $\mathrm{diag}(1,1,1,-1)$.
+1. $\varepsilon_{\mathrm{den}}-3p=(\tfrac12\dot\Xi^{2}+V)-3(\tfrac12\dot\Xi^{2}-V)=4V-\dot\Xi^{2}$ for one homogeneous scalar.
+2. The trace's four is the number of dimensions: $\varepsilon_{\mathrm{den}}-3p$ from $\mathrm{diag}(1,1,1,-1)$.
 3. $30+16+\tfrac78\cdot16=30+16+14=60$, and $62-60=2=16/8$.
 4. Fifteen massless vectors give two polarisations each, hence $30$; eight Weyl fields give two helicities each in four colours, hence $64$.
-5. $p=\varepsilon/3$ is exact in the relativistic regime and fixes $w$ but not $\varepsilon$.
+5. $p=\varepsilon_{\mathrm{den}}/3$ is exact in the relativistic regime and fixes $w$ but not $\varepsilon_{\mathrm{den}}$.
 6. At $O(1/N^{0})$ the effective potential depends on $u$ and $w$ only; the deviation is $O(1/N)$.
 7. $\ell=1/\sqrt{\mu_{\Xi}}$ is the scale below which the uniform gas description fails.
 8. The classical trace vanishes for the connections and the fermions and equals $4V-\sum\dot\Xi^{2}$ for the scalars.
 
 ## Summary
 
-The trace identity $\varepsilon-3p=4V-\sum\dot\Xi^{2}$ is exact for the scalar sector, and its right-hand side is the only classical contribution: the fifteen massless connections and the eight massless Weyl fields are traceless. So the trace is a scalar-sector quantity, zero at the vacuum and zero for a gas of quanta, non-zero for a coherent mode.
+The trace identity $\varepsilon_{\mathrm{den}}-3p=4V-\sum\dot\Xi^{2}$ is exact for the scalar sector, and its right-hand side is the only classical contribution: the fifteen massless connections and the eight massless Weyl fields are traceless. So the trace is a scalar-sector quantity, zero at the vacuum and zero for a gas of quanta, non-zero for a coherent mode.
 
-The mean-field fluid is a gas, and a gas is the one case where the equation of state is supplied: $p=\varepsilon/3$, with the thermal weight $60$ and the component count $62$ differing by the fermionic $7/8$.
+The mean-field fluid is a gas, and a gas is the one case where the equation of state is supplied: $p=\varepsilon_{\mathrm{den}}/3$, with the thermal weight $60$ and the component count $62$ differing by the fermionic $7/8$.
 
 The state space is the two-invariant plane at leading order in $1/N$, and the equation of state lives on it as a surface; a distribution, not the theory, collapses it to a curve — which is the corner's refusal in fluid variables.
 
@@ -132,7 +132,7 @@ The state space is the two-invariant plane at leading order in $1/N$, and the eq
 
 | symbol | meaning |
 |---|---|
-| $\varepsilon$, $p$ | the energy density and the pressure; $\rho$ is reserved for the label |
+| $\varepsilon_{\mathrm{den}}$, $p$ | the energy density and the pressure; $\rho$ is reserved for the label |
 | $4V-\sum\dot\Xi^{2}$ | the scalar sector's classical trace |
 | $g_{*}=60$ | the thermal weight: $30$ vectors, $16$ scalars, $\tfrac78\cdot16$ fermions |
 | $u$, $w$ | the two invariants on which the free energy depends at leading order |

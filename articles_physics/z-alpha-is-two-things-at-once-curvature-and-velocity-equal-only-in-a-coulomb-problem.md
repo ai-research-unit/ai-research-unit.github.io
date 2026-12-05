@@ -17,7 +17,7 @@ both is a property of the potential and not of the density.
 
 $$
 \boxed{\;
-\varepsilon=\frac{|\nabla S|}{m_ec}=Z\alpha\ \text{at}\ r=\frac{a_0}{Z},
+\varepsilon_{\mathrm{cls}}=\frac{|\nabla S|}{m_ec}=Z\alpha\ \text{at}\ r=\frac{a_0}{Z},
 \qquad
 (Z\alpha)^{2}=5.3\times10^{-5}
 \;}
@@ -42,7 +42,7 @@ nucleus.
 **The velocity reading.** $Z\alpha$ is $v/c$ for the ground-state Coulomb orbit. It appears in the non-relativistic
 expansion, in the fine structure, and in the spin–orbit half. In this reading it is a property of the solution.
 
-**The short-wavelength reading.** The short-wavelength corner expands in $\varepsilon=|\nabla S|/(m_ec)$, the
+**The short-wavelength reading.** The short-wavelength corner expands in $\varepsilon_{\mathrm{cls}}=|\nabla S|/(m_ec)$, the
 action's gradient over the carrier's momentum scale. In a Coulomb problem that ratio is $v/c$ at the orbit, and at
 the Bohr radius it is $Z\alpha$.
 
@@ -57,30 +57,30 @@ The action's gradient is the momentum, and the momentum over $m_ec$ is the short
 **The action.** For a stationary state $S=-Et+W(\mathbf x)$, and $\nabla W=\mathbf p$. The short-wavelength expansion
 is an expansion in the rate at which $\nabla W$ changes, measured in units of $m_ec$.
 
-**The parameter.** Define $\varepsilon(\mathbf x)=|\nabla W(\mathbf x)|/(m_ec)=p(\mathbf x)/(m_ec)$. It is local: it
+**The parameter.** Define $\varepsilon_{\mathrm{cls}}(\mathbf x)=|\nabla W(\mathbf x)|/(m_ec)=p(\mathbf x)/(m_ec)$. It is local: it
 varies from point to point, and the corner is available where it is small.
 
 **In hydrogen.** The momentum at radius $r$ is $p(r)=\sqrt{2m_e(E-V(r))}$, and for the Coulomb potential the virial
 theorem gives $p^{2}=m_e Z\alpha\hbar c/r$. So
 
 $$
-\varepsilon(r)=\sqrt{\frac{Z\alpha\,\hbar}{m_ec\,r}}=\sqrt{\frac{Z\alpha\,\lambda_C}{r}},
+\varepsilon_{\mathrm{cls}}(r)=\sqrt{\frac{Z\alpha\,\hbar}{m_ec\,r}}=\sqrt{\frac{Z\alpha\,\lambda_C}{r}},
 $$
 
 with $\lambda_C=\hbar/(m_ec)$ the reduced Compton wavelength.
 
-**At the Bohr radius.** With $a_0=\lambda_C/(Z\alpha)$, the parameter at $r=a_0/Z$ is $\varepsilon=Z\alpha$. That is
+**At the Bohr radius.** With $a_0=\lambda_C/(Z\alpha)$, the parameter at $r=a_0/Z$ is $\varepsilon_{\mathrm{cls}}=Z\alpha$. That is
 the ground-state value, and it is the number the corpus quotes.
 
 **What the curvature reading measures.** The short-wavelength expansion is an expansion in the curvature of the
 wavefront, not in its position. The relevant dimensionless ratio is the Compton wavelength over the length over which
-the phase changes by one radian, $\varepsilon=\lambda_C\,|\nabla^{2}W|/|\nabla W|$, which for a locally plane wave is
+the phase changes by one radian, $\varepsilon_{\mathrm{cls}}=\lambda_C\,|\nabla^{2}W|/|\nabla W|$, which for a locally plane wave is
 the same as $|\nabla W|/(m_ec)$. The two expressions agree because the phase is the action and its second derivative
 is the rate at which the momentum turns. That is why the corner can be stated either as a momentum ratio or as a
 curvature ratio, and why the two statements are one statement in a Coulomb field.
 
-**Why $\varepsilon$ is not the coupling.** Both are dimensionless and both are small in hydrogen, and they are
-nonetheless different objects. $\varepsilon$ is local: it is a function of position, it varies along the orbit, and
+**Why $\varepsilon_{\mathrm{cls}}$ is not the coupling.** Both are dimensionless and both are small in hydrogen, and they are
+nonetheless different objects. $\varepsilon_{\mathrm{cls}}$ is local: it is a function of position, it varies along the orbit, and
 it depends on which state the carrier is in. The coupling is global: it is a property of the vertex, the same for
 every state and every radius. A symbol that is small for two reasons can be read as either, and the article's point is
 that only one of the readings survives when the problem changes.
@@ -97,36 +97,36 @@ carrier. The action's gradient *is* the velocity, up to the mass. In a non-relat
 relation to find.
 
 **What the Coulomb potential adds.** It fixes the radius at which the equality is evaluated. The virial theorem ties
-$p$ to $r$, and the Bohr radius ties $r$ to $Z\alpha$. The two ties together give $\varepsilon=Z\alpha$ at
+$p$ to $r$, and the Bohr radius ties $r$ to $Z\alpha$. The two ties together give $\varepsilon_{\mathrm{cls}}=Z\alpha$ at
 $r=a_0/Z$.
 
 **Why that is a coincidence of the potential.** In another potential the virial relation is different, and the radius
-at which $\varepsilon$ equals the coupling is not fixed by the coupling. The equality becomes an accident of the
+at which $\varepsilon_{\mathrm{cls}}$ equals the coupling is not fixed by the coupling. The equality becomes an accident of the
 orbit rather than a property of the problem.
 
 **The virial theorem is doing the work.** For a power-law potential $V\propto r^{k}$ the virial theorem gives
 $2\langle T\rangle=k\langle V\rangle$, hence $p^{2}\propto r^{k}$. For the Coulomb problem $k=-1$ and
-$p^{2}\propto r^{-1}$, which is what makes $p$ fall as $1/\sqrt{r}$ and $\varepsilon$ fall as $1/\sqrt{r}$ from its
+$p^{2}\propto r^{-1}$, which is what makes $p$ fall as $1/\sqrt{r}$ and $\varepsilon_{\mathrm{cls}}$ fall as $1/\sqrt{r}$ from its
 value $Z\alpha$ at the Bohr radius. For the harmonic oscillator $k=2$ and $p^{2}\propto r^{2}$: the momentum grows
-outward instead of falling, and there is no radius at which $\varepsilon$ equals a coupling. The equality in hydrogen
+outward instead of falling, and there is no radius at which $\varepsilon_{\mathrm{cls}}$ equals a coupling. The equality in hydrogen
 is the $k=-1$ case of a family, and the family has one member.
 
 ## Where They Part
 
 The symbol splits as soon as the problem is not the Coulomb ground state.
 
-**Excited states.** For level $n$ the radius is $n^{2}a_0/Z$, so $\varepsilon=Z\alpha/n$ and the non-relativistic
+**Excited states.** For level $n$ the radius is $n^{2}a_0/Z$, so $\varepsilon_{\mathrm{cls}}=Z\alpha/n$ and the non-relativistic
 parameter is $(Z\alpha/n)^{2}$. The coupling is still $Z\alpha$. The symbol has already split inside hydrogen.
 
 **The harmonic oscillator.** For $V=\tfrac12m\omega^{2}r^{2}$ the coupling is not $Z\alpha$ at all, and the velocity
 at the classical turning point is $\sqrt{2E/m}$, which depends on the quantum number. There is no single symbol.
 
-**A constant field.** For $V=-e\mathcal E x$ the momentum grows without bound, and $\varepsilon$ is not small
+**A constant field.** For $V=-e\mathcal E x$ the momentum grows without bound, and $\varepsilon_{\mathrm{cls}}$ is not small
 anywhere except near the turning point. The corner is local and the coupling is global.
 
 **The table.** The comparison is the article's core.
 
-| problem | coupling | $\varepsilon$ at the orbit | equal? |
+| problem | coupling | $\varepsilon_{\mathrm{cls}}$ at the orbit | equal? |
 |---|---|---|---|
 | Coulomb, $n=1$ | $Z\alpha$ | $Z\alpha$ | yes |
 | Coulomb, $n=2$ | $Z\alpha$ | $Z\alpha/2$ | no |
@@ -185,7 +185,7 @@ position.
 vertex, velocity in the orbit, curvature in the eikonal. The corpus quotes one number because the Coulomb problem
 makes the three equal at one radius.
 
-**What remains.** In hydrogen the ground state has $\varepsilon=Z\alpha=7.3\times10^{-3}$ and the non-relativistic
+**What remains.** In hydrogen the ground state has $\varepsilon_{\mathrm{cls}}=Z\alpha=7.3\times10^{-3}$ and the non-relativistic
 parameter is $5.3\times10^{-5}$. The two are related because the potential is Coulomb, and the relation is a fact
 about the potential.
 
@@ -209,7 +209,7 @@ adds is that split, table and all.
 | symbol | meaning |
 |---|---|
 | $S$ | the action, $W$ its spatial part |
-| $\varepsilon$ | the short-wavelength parameter, $\lvert\nabla W\rvert/(m_ec)$ |
+| $\varepsilon_{\mathrm{cls}}$ | the short-wavelength parameter, $\lvert\nabla W\rvert/(m_ec)$ |
 | $\lambda_C$ | the reduced Compton wavelength, $\hbar/(m_ec)$ |
 | $a_0$ | the Bohr radius, $\lambda_C/(Z\alpha)$ |
 | $Z\alpha$ | the coupling, and the ground-state velocity ratio |

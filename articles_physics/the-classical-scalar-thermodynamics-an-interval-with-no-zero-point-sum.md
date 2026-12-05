@@ -28,7 +28,7 @@ The received letters, recorded once. The literature writes the real scalar φ; t
 One display, and it is unchanged from the quantised band.
 
 $$
-\varepsilon=\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V,\qquad p=\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V,\qquad w=\frac{\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V}{\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V}\in[-1,1].
+\varepsilon_{\mathrm{den}}=\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V,\qquad p=\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V,\qquad w=\frac{\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V}{\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V}\in[-1,1].
 $$
 
 The interval is a ratio and ratios do not carry $h$, so the non-quantum limit leaves it exactly where it was. That is why the band's equation of state is the most robust object in the block: it is the same at $h\neq0$ and $h=0$, and it does not depend on which of the two the reader has in mind.
@@ -45,13 +45,13 @@ $$
 
 Every mode's zero-point energy is proportional to $h$, so the classical vacuum's energy is exactly zero and no subtraction is needed. The block's other bands either refuse the sum, as [the tree-level corner](the-tree-level-thermodynamics-above-m-c-a-gas-that-is-exact-and-four-corrections-that-are-not-rows.html) does, or leave it open, as the free bands do; this one has nothing to refuse.
 
-The corollary is worth stating carefully. The classical band's $w=-1$ configuration has $p=-\varepsilon$ with $\varepsilon=V$ and not $\varepsilon=\Lambda$: a potential's energy and a vacuum's are the same equation of state and different origins, and the band separates them by having no constant term at all.
+The corollary is worth stating carefully. The classical band's $w=-1$ configuration has $p=-\varepsilon_{\mathrm{den}}$ with $\varepsilon_{\mathrm{den}}=V$ and not $\varepsilon_{\mathrm{den}}=\Lambda$: a potential's energy and a vacuum's are the same equation of state and different origins, and the band separates them by having no constant term at all.
 
 ## The Trace Is a Variance, Not a Thermometer
 
-**For the free scalar, $\varepsilon-3p=m^{2}\langle\xi^{2}\rangle$ is the variance of the field and not a temperature.** The trace of the stress is the mass squared times the field's spread, so it measures how uncertain the field is in the state, and it does so whether or not the state is thermal.
+**For the free scalar, $\varepsilon_{\mathrm{den}}-3p=m^{2}\langle\xi^{2}\rangle$ is the variance of the field and not a temperature.** The trace of the stress is the mass squared times the field's spread, so it measures how uncertain the field is in the state, and it does so whether or not the state is thermal.
 
-**A squeezed vacuum has zero entropy and non-zero trace.** It is a pure state, so $S=0$; its field variance is not the thermal one, so $\varepsilon-3p\neq0$. **The trace therefore cannot serve as a thermometer**: a quantity that is non-zero at zero entropy is not a monotone function of the temperature, and the equation of state of the scalar is not thermal in the sense $\varepsilon-3p=0$ would suggest.
+**A squeezed vacuum has zero entropy and non-zero trace.** It is a pure state, so $S=0$; its field variance is not the thermal one, so $\varepsilon_{\mathrm{den}}-3p\neq0$. **The trace therefore cannot serve as a thermometer**: a quantity that is non-zero at zero entropy is not a monotone function of the temperature, and the equation of state of the scalar is not thermal in the sense $\varepsilon_{\mathrm{den}}-3p=0$ would suggest.
 
 **What is missing is the one ingredient a thermometer needs** — a mixed state, with a Gibbs form and a temperature in it. The free scalar's vacuum and its squeezed relatives are pure, and the trace reads their variance. This is the sharpest reason the classical band's thermodynamics is an interval structure rather than a thermodynamics: the quantities survive, and the thermometer does not.
 
@@ -59,7 +59,7 @@ The corollary is worth stating carefully. The classical band's $w=-1$ configurat
 
 Two, and the first is why the band is used.
 
-**A field at rest.** $w=-1$, $\varepsilon=V(\xi_{\mathrm{scl}})$, $p=-V$: a potential-dominated configuration, indistinguishable in equation of state from a cosmological constant and distinguishable in origin.
+**A field at rest.** $w=-1$, $\varepsilon_{\mathrm{den}}=V(\xi_{\mathrm{scl}})$, $p=-V$: a potential-dominated configuration, indistinguishable in equation of state from a cosmological constant and distinguishable in origin.
 
 **A fast roll.** $w\to+1$: the stiff end, reached by a classical field with no quantum potential to spoil it.
 
@@ -68,7 +68,7 @@ Two, and the first is why the band is used.
 1. $w=(\tfrac12\dot\xi_{\mathrm{scl}}^{2}-V)/(\tfrac12\dot\xi_{\mathrm{scl}}^{2}+V)\in[-1,1]$, independent of $h$.
 2. $E_{\mathrm{zp}}\propto h\to0$, so the classical vacuum energy vanishes.
 3. The classical stress keeps $-\tfrac16(\partial\xi_{\mathrm{scl}})^{2}$ and loses $Q_{\mathrm{qnt}}$.
-4. $w=-1$ at rest with $\varepsilon=V$, a potential's energy and not a constant's.
+4. $w=-1$ at rest with $\varepsilon_{\mathrm{den}}=V$, a potential's energy and not a constant's.
 
 ## Summary
 

@@ -76,7 +76,7 @@ which fifteen potentials can be written down.
 
 **What the connection bath is.** A blackbody with $g_{*}=30$: two transverse polarisations for each of the fifteen
 labels, with the longitudinal and timelike modes removed exactly by the Gauss law. The numbers then follow from the
-count — $\varepsilon=\pi^{2}T^{4}$ because $30\cdot\pi^{2}/30=\pi^{2}$, and $p=\varepsilon/3$, so the bath's trace
+count — $\varepsilon_{\mathrm{den}}=\pi^{2}T^{4}$ because $30\cdot\pi^{2}/30=\pi^{2}$, and $p=\varepsilon_{\mathrm{den}}/3$, so the bath's trace
 vanishes. That is a massless content's thermodynamics, and it is the only place in the category where the fifteen
 connections enter a thermal quantity at all.
 
@@ -89,8 +89,8 @@ article keeps everywhere, a rate proportional to a coupling's square evaluated a
 | --- | --- | --- |
 | the entropy | not additive: the exchange term couples the sectors | additive exactly |
 | the temperatures | one, maintained by exchange | two, and no channel between them |
-| the connection bath | a plasma with screening | a blackbody, $g_{*}=30$, $\varepsilon=\pi^{2}T^{4}$ |
-| the joint trace $\varepsilon-3p$ | gauge plus matter | the matter's alone |
+| the connection bath | a plasma with screening | a blackbody, $g_{*}=30$, $\varepsilon_{\mathrm{den}}=\pi^{2}T^{4}$ |
+| the joint trace $\varepsilon_{\mathrm{den}}-3p$ | gauge plus matter | the matter's alone |
 | the thermal parameters | $\mu_{k}$ for the conserved numbers | the same, plus fifteen unpopulated $\varkappa_{a}$ |
 
 **What the table's last row says.** The case's thermal state space is the parent's plus an extension, and the
@@ -103,7 +103,7 @@ the closure adds to this setting rather than what the setting is.
 **The thermodynamic relation.** With the currents closed, the state space's first law reads
 
 $$
-\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\sum_{k}\mu_{k}\,\mathrm{d}\rho_{k}+\sum_{a=1}^{15}\varkappa_{a}\,\mathrm{d}q_{a},
+\mathrm{d}\varepsilon_{\mathrm{den}}=T\,\mathrm{d}\sigma+\sum_{k}\mu_{k}\,\mathrm{d}\rho_{k}+\sum_{a=1}^{15}\varkappa_{a}\,\mathrm{d}q_{a},
 $$
 
 where the last sum is the parent's missing term: fifteen potentials, one per closed current.
@@ -158,7 +158,7 @@ carries the parent's refusal across will think the case closed a gap, when it op
 them. The fugacity is $z=e^{\varkappa/T}$, so $z\to0$ is $\varkappa\to-\infty$ at fixed $T$; for it to be a limit,
 states of different $\varkappa$ must differ.
 
-**What the case supplies.** The derivative $\partial\varepsilon/\partial q_{a}$ exists and equals $\varkappa_{a}$, so
+**What the case supplies.** The derivative $\partial\varepsilon_{\mathrm{den}}/\partial q_{a}$ exists and equals $\varkappa_{a}$, so
 the potential is a well-defined function; but $q_{a}=0$ for every state, so every state sits at one point of it. A
 limit in a function evaluated at a single point selects nothing, and "satisfied by every state at once" is that
 statement read forwards.

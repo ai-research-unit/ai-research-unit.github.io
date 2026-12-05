@@ -71,7 +71,7 @@ definition; they are the tree's degeneracy, and the case's answer lives away fro
 
 **What the corner does not supply there.** The size of $m^{2}$. The masses come from the Hessian of $V_{\mathrm{eff}}$,
 and the corner uses them; it does not produce them. So at the minimum the corner works, with a mass it did not supply —
-the same ordering point the length article makes about $\varepsilon$.
+the same ordering point the length article makes about $\varepsilon_{\mathrm{cls}}$.
 
 **What the minimum's working costs.** The statement "the background varies slowly compared with the lightest mass"
 requires knowing the lightest mass. On the cone's edges that is zero, and the statement has no content; at the minimum

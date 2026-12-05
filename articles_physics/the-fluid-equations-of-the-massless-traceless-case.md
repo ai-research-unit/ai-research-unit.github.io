@@ -107,11 +107,11 @@ configuration has all fifteen zero and is stationary. That is the fluid picture 
 ## The Densities in the Polar Chart
 
 **The chart.** Writing $\Xi=\phi\hat U$ with $\operatorname{tr}\hat U^{2}=1$, the four densities of the fluid
-description are the amplitude $\phi$, the energy density $\varepsilon=\tfrac12\dot\Xi^{2}+V$, the momentum
+description are the amplitude $\phi$, the energy density $\varepsilon_{\mathrm{den}}=\tfrac12\dot\Xi^{2}+V$, the momentum
 density along the orbit, and the adjoint charge $\rho_{a}$ of the $\mathrm{SU}(4)$ current. In the chart they are
 
 $$
-\varepsilon=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}+V(\phi\hat U),\qquad
+\varepsilon_{\mathrm{den}}=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}+V(\phi\hat U),\qquad
 p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}-V,
 $$
 
@@ -120,7 +120,7 @@ $$
 $$
 
 so the amplitude and the direction carry separate kinetic energies and the charge is the direction's angular
-momentum. The four equations of the article are the conservation of $\varepsilon$, of the momentum, of $\rho_{a}$,
+momentum. The four equations of the article are the conservation of $\varepsilon_{\mathrm{den}}$, of the momentum, of $\rho_{a}$,
 and the Euler equation for $\phi$; written in the chart they are the standard ones for a system with a
 compact internal space and a radial coordinate.
 

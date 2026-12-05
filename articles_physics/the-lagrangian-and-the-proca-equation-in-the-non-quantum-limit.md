@@ -12,7 +12,7 @@ $$
 S=\int\mathrm{d}^{4}\varrho\;\Bigl\{\tfrac12\sum_{\imath}\varepsilon_{\imath}\bigl(\partial_{\imath} \varrho\bigr)^{2}-\tfrac124\pi^{2}\nu_m^{2}\varrho^{2}+\text{(the frame's terms)}\Bigr\},
 $$
 
-in the timelike branch's word $\tilde A_\Phi=\varepsilon i \varrho\tilde U$, with $\varepsilon_{\imath}$ the metric signs of the material sector. The first and second terms are the amplitude's kinetic term and the mass term, and the frame's terms carry the boost's connection.
+in the timelike branch's word $\tilde A_\Phi=\varepsilon_{\mathrm{wrd}} i \varrho\tilde U$, with $\varepsilon_{\imath}$ the metric signs of the material sector. The first and second terms are the amplitude's kinetic term and the mass term, and the frame's terms carry the boost's connection.
 
 Why the two terms are the same size, in one line. For a real plane wave $\varrho=\lvert\vec A_0\rvert\lvert\cos(\omega t')\rvert$ with $\omega^{2}-\lvert2\pi\vec\nu_{\Phi}\rvert^{2}=4\pi^{2}\nu_m^{2}$, the kinetic term is $\omega^{2}\varrho^{2}\tan^{2}$ and the mass term is $\nu_m^{2}\varrho^{2}$, so their ratio is $\omega^{2}/\nu_m^{2}$ up to the tangent. The ratio is of order one, so neither term dominates and no truncation of the pair is controlled.
 

@@ -153,7 +153,7 @@ combination is empty. The layer's chain can give every mass in kilograms and eve
 have used $\hbar$ twice as a conversion and measured it never.
 
 **The corollary for the corner.** A corner needs a dimensionless coordinate. The only dimensionless coordinate the
-layer can build from $\hbar$ is $\hbar/(mL)$, which is $\varepsilon$ up to $2\pi$: the third corner of the plan.
+layer can build from $\hbar$ is $\hbar/(mL)$, which is $\varepsilon_{\mathrm{cls}}$ up to $2\pi$: the third corner of the plan.
 So the first corner, stated as a limit of $\hbar$, is really the third corner stated in different words. That is not
 a defect; it is the reason the plan counts four coordinates and not five.
 

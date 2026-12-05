@@ -5,7 +5,7 @@
 
 ## Introduction
 
-This article writes the biquaternionic Schrödinger equation in the polar variables of the $N$-regular element. The general element's word has all four factors: the field's rapidity is a constant of the motion and the axis of the field's own boost precesses (§*The Equation in Polar Variables*), so the boost is not trivial in general. The central class is the separate case, in which the word collapses to $\varrho\,e^{i\theta_{\mathrm{pha}}}\,\varepsilon e_t$ and the equation separates into two exact real equations: a continuity equation for $\rho_{\mathrm{num}}=\varrho^{2}$ and a quantum Hamilton–Jacobi equation with quantum potential $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$. That is Madelung's pair, exact and not an approximation, away from the nodal set. The general solution of the constant-element case is the propagator $\tilde Q(t')\tilde\Xi(0)$, and the complete polar decomposition is the lens on it; the central collapse is the Madelung reading of that lens.
+This article writes the biquaternionic Schrödinger equation in the polar variables of the $N$-regular element. The general element's word has all four factors: the field's rapidity is a constant of the motion and the axis of the field's own boost precesses (§*The Equation in Polar Variables*), so the boost is not trivial in general. The central class is the separate case, in which the word collapses to $\varrho\,e^{i\theta_{\mathrm{pha}}}\,\varepsilon_{\mathrm{wrd}} e_t$ and the equation separates into two exact real equations: a continuity equation for $\rho_{\mathrm{num}}=\varrho^{2}$ and a quantum Hamilton–Jacobi equation with quantum potential $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$. That is Madelung's pair, exact and not an approximation, away from the nodal set. The general solution of the constant-element case is the propagator $\tilde Q(t')\tilde\Xi(0)$, and the complete polar decomposition is the lens on it; the central collapse is the Madelung reading of that lens.
 
 The Schrödinger equation of this corpus is one element of $\mathbb{B}$ acting on another by left multiplication. *The Schrödinger Equation in Biquaternionic Form* writes it as
 
@@ -134,7 +134,7 @@ $$
 
 The four brackets are a real scale term, a central imaginary phase term, a Hermitian boost connection and a real-vector rotor connection; the right-hand side is the Hamiltonian conjugated by the field. The identity is exact and no term is dropped. Because the equation is first order in time, the four brackets are not four equations to be solved: they are the four parts of one element, and they fix the rates of the eight parameters once $\tilde\Xi^{-1}\tilde H_\Psi\tilde\Xi$ is known.
 
-**The reductions.** On a central field the boost is $e_t$ and the rotor is $\varepsilon e_t$, so the third and fourth brackets vanish and the first two remain; that is the pair of §*The Central Field*. On a general field all four are present, and the flow they describe is the subject of this section.
+**The reductions.** On a central field the boost is $e_t$ and the rotor is $\varepsilon_{\mathrm{wrd}} e_t$, so the third and fourth brackets vanish and the first two remain; that is the pair of §*The Central Field*. On a general field all four are present, and the flow they describe is the subject of this section.
 
 ### The propagator is a phase times a rotor
 
@@ -235,10 +235,10 @@ It does not fix the field's rotor. The propagator's word is the same for every i
 A field is **central** when it is a complex multiple of $e_t$, $\tilde\Xi=\Xi_t\,e_t$. Its word degenerates:
 
 $$
-\varrho=|\Xi_t|,\qquad \varrho\,e^{i\theta_{\mathrm{pha}}}=\pm\Xi_t,\qquad \varepsilon=\frac{\Xi_t}{\varrho\,e^{i\theta_{\mathrm{pha}}}}=\pm1,\qquad \tilde U_{\Psi,\mathrm b}=e_t,\qquad \tilde u_{\mathrm r}=\varepsilon e_t,\qquad \theta_{\mathrm{pha}}=\arg(\varrho\,e^{i\theta_{\mathrm{pha}}}),
+\varrho=|\Xi_t|,\qquad \varrho\,e^{i\theta_{\mathrm{pha}}}=\pm\Xi_t,\qquad \varepsilon_{\mathrm{nrm}}=\frac{\Xi_t}{\varrho\,e^{i\theta_{\mathrm{pha}}}}=\pm1,\qquad \tilde U_{\Psi,\mathrm b}=e_t,\qquad \tilde u_{\mathrm r}=\varepsilon_{\mathrm{wrd}} e_t,\qquad \theta_{\mathrm{pha}}=\arg(\varrho\,e^{i\theta_{\mathrm{pha}}}),
 $$
 
-where $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is the principal square root of $N=\Xi_t^{2}$ and $\varepsilon$ its branch. The sign of the rotor is the sign of the modulus: the half-turn branch of the angle is carried by $\varepsilon$ and not by a free choice. A central field's word is therefore a scale, a phase and a sign, and three of the four factors have collapsed. This is exactly Madelung's pair, with $A=\varrho$ and $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$.
+where $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is the principal square root of $N=\Xi_t^{2}$ and $\varepsilon_{\mathrm{nrm}}$ its branch. The sign of the rotor is the sign of the modulus: the half-turn branch of the angle is carried by $\varepsilon_{\mathrm{nrm}}$ and not by a free choice. A central field's word is therefore a scale, a phase and a sign, and three of the four factors have collapsed. This is exactly Madelung's pair, with $A=\varrho$ and $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$.
 
 The central class is not invariant under a general Hamiltonian. If $\vec h_\Psi\neq0$ then $\tilde H_\Psi\tilde\Xi$ has a vector part, so a central field is carried off the centre at once; the class is invariant exactly when the Hamiltonian is central.
 
@@ -246,7 +246,7 @@ No topological defect is left over. The field has eight real components, the wor
 
 ### The exact pair
 
-For a central field the equation is the ordinary one-component equation, and the word's two real functions satisfy a pair that is exact and not an approximation. Write $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ and $\tilde H_\Psi=V\,e_t$, with $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ the action. Substituting into the equation and separating the real and the imaginary parts gives
+For a central field the equation is the ordinary one-component equation, and the word's two real functions satisfy a pair that is exact and not an approximation. Write $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_t$ and $\tilde H_\Psi=V\,e_t$, with $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ the action. Substituting into the equation and separating the real and the imaginary parts gives
 
 $$
 \boxed{\;\frac{\partial S}{\partial t'}+\frac{|\vec\nabla_\Phi S|^{2}}{2m}+V+Q=0,\qquad
@@ -350,7 +350,7 @@ A central field's word collapses to a scale, a phase and a sign, and that case i
 | $\theta_{\mathrm{axr}},\ \vec u_{\mathrm r}$ | Angle and axis of the rotor |
 | $\Xi_t$ | The scalar coefficient of the field; on a central field the whole field |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | Modulus of the norm; the principal square root of $\langle\tilde\Xi\rangle_{\natural}$ |
-| $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ | Branch of the modulus; on a central field the rotor is $\varepsilon e_t$ |
+| $\varepsilon_{\mathrm{nrm}}=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ | Branch of the modulus; on a central field the rotor is $\varepsilon_{\mathrm{wrd}} e_t$ |
 | $\tilde Q(t')=\exp(-i\theta_{\mathrm{evo}})=e^{i\theta_{\mathrm{pha},Q}}\tilde u_Q$ | The propagator and its word |
 | $\theta=\frac{2\pi \lvert\vec h_\Psi\rvert t'}{h}$ | The parent's angle; the rotor's half-angle |
 | $\tilde u_Q=\cos\theta\,e_t+\sin\theta\,\vec u_\Psi$ | The propagator's rotor |

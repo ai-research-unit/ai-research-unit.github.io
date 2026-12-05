@@ -65,7 +65,7 @@ The table is the article's first result. The density and the equation of state a
 The equation of state is the single scalar's.
 
 $$
-\varepsilon=\tfrac12\dot\rho^{2}+V(\rho),\qquad
+\varepsilon_{\mathrm{den}}=\tfrac12\dot\rho^{2}+V(\rho),\qquad
 p=\tfrac12\dot\rho^{2}-V(\rho),\qquad
 w=\frac{\tfrac12\dot\rho^{2}-V}{\tfrac12\dot\rho^{2}+V}\in[-1,+1].
 $$
@@ -161,7 +161,7 @@ The chart's flow is the Goldstone direction. After gauge fixing the flow vanishe
 | $A^{a}_{\imath},B_{\imath}$ | the three $\mathrm{SU}(2)$ connections and the hypercharge connection |
 | $\mathbb{F}^{a}_{\imath\jmath}$ | the $\mathrm{SU}(2)$ curvature |
 | $V(\rho)$ | $-\mu^{2}\rho^{2}+\lambda\rho^{4}$ |
-| $w$ | $p/\varepsilon$ |
+| $w$ | $p/\varepsilon_{\mathrm{den}}$ |
 
 ## Further Reading
 

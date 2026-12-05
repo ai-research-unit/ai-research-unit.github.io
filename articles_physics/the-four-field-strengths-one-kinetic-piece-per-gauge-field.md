@@ -21,7 +21,7 @@ Why four and not two. A reader who expects a Yang–Mills term for the gluons an
 
 ## Conventions
 
-The metric and the indices. The standard reference writes these pieces with $g_{\mu\nu}=(1,-1,-1,-1)$ and one index raised. The corpus writes the same pieces with every index low and the weight written out, $\sum_{\mu}\varepsilon_{\mu}X_{\mu}Y_{\mu}$ with $\varepsilon=(1,-1,-1,-1)$; the dictionary is that one line, and it is stated in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
+The metric and the indices. The standard reference writes these pieces with $g_{\mu\nu}=(1,-1,-1,-1)$ and one index raised. The corpus writes the same pieces with every index low and the weight written out, $\sum_{\mu}\varepsilon_{\mu}X_{\mu}Y_{\mu}$ with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$; the dictionary is that one line, and it is stated in [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html).
 
 The covariant derivative on the charged field. On $W_{+,\mu}$,
 

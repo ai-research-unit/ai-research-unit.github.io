@@ -163,7 +163,7 @@ $$
 -i\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}\xi_{f}=0 .
 $$
 
-It is the massless Dirac equation in the corpus's convention: the $\varepsilon$-weighted gamma contraction, the
+It is the massless Dirac equation in the corpus's convention: the $\varepsilon_{\mathrm{sgn}}$-weighted gamma contraction, the
 covariant derivative with $t_{a}$ on the fundamental, and no mass term. The masslessness is a value and not a
 protection: the mass structure exists and its coefficient is the declared zero.
 

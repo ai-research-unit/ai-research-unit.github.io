@@ -84,7 +84,7 @@ The fluid has five variables per point, and none of them carries colour.
 
 **The velocity.** $\mathbf u$ is a flow velocity, a colour singlet by construction.
 
-**The energy density.** $\varepsilon$ is a singlet. Every thermodynamic variable is a singlet, because
+**The energy density.** $\varepsilon_{\mathrm{den}}$ is a singlet. Every thermodynamic variable is a singlet, because
 thermodynamics is defined on colour-averaged states.
 
 **The comparison.** The colour-charge density $n^{a}$ would be a non-singlet variable, and the fluid does not have
@@ -96,7 +96,7 @@ it. The fluid's $n$ is the trace part; the adjoint part is not in the descriptio
 |---|---|---|
 | number density $n$ | singlet | yes |
 | velocity $\mathbf u$ | singlet | yes |
-| energy density $\varepsilon$ | singlet | yes |
+| energy density $\varepsilon_{\mathrm{den}}$ | singlet | yes |
 | colour charge $n^{a}$ | adjoint | no |
 | octet potential | adjoint | no |
 

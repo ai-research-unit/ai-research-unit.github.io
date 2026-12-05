@@ -25,7 +25,7 @@ Two statements, and the second corrects a natural mistake. The **chemical potent
 
 One regime, and it is an inequality on the expansion rate.
 
-**Thermodynamic adiabaticity is $T\,\mathrm{d}\sigma=0$.** Mechanical adiabaticity here is $\varepsilon=\lvert\partial S\rvert^{-1}\lvert\partial A/A\rvert\ll1$, the ratio of the amplitude's variation to the phase's. The two coincide when the flow's expansion rate is slow against the relaxation rate, which is a small Knudsen number:
+**Thermodynamic adiabaticity is $T\,\mathrm{d}\sigma=0$.** Mechanical adiabaticity here is $\varepsilon_{\mathrm{cls}}=\lvert\partial S\rvert^{-1}\lvert\partial A/A\rvert\ll1$, the ratio of the amplitude's variation to the phase's. The two coincide when the flow's expansion rate is slow against the relaxation rate, which is a small Knudsen number:
 
 $$
 \mathrm{Kn}=\frac{\tau_{\mathrm{rel}}\,\partial\!\cdot\!u}{1}\ll1 .
@@ -33,7 +33,7 @@ $$
 
 Above $M_{\mathrm{VR}}$ that regime exists for a stated reason: the equation of state is $w=\tfrac13$, so the bulk viscosity vanishes and only the shear scale survives, and a shear relaxation time is the shortest one the phase has. So the corner's slowness and the fluid's isentropy are two conditions that can hold together — and neither implies the other.
 
-The corner does not know the Knudsen number. Its parameter is $\varepsilon$, and $\mathrm{Kn}$ contains $\tau_{\mathrm{rel}}$, which is a one-loop transport coefficient the loop cut refuses. That gap is the article's honest boundary: the two adiabaticities can be *stated* to be compatible and not *shown* to be simultaneously satisfied without the loop.
+The corner does not know the Knudsen number. Its parameter is $\varepsilon_{\mathrm{cls}}$, and $\mathrm{Kn}$ contains $\tau_{\mathrm{rel}}$, which is a one-loop transport coefficient the loop cut refuses. That gap is the article's honest boundary: the two adiabaticities can be *stated* to be compatible and not *shown* to be simultaneously satisfied without the loop.
 
 ## The Chemical Potential, and the Half It Does Not Supply
 
@@ -59,19 +59,19 @@ This is why the corner is not a thermodynamics. The master section's first test,
 
 Three cases, and the third is the corner's error statement.
 
-A plane wave in vacuum. $S=k\!\cdot\!x$, $A$ constant: $\mu=\frac{h}{2\pi}\omega$, $\sigma=0$, $\varepsilon=0$. The closure's every relation holds trivially and none of them is tested.
+A plane wave in vacuum. $S=k\!\cdot\!x$, $A$ constant: $\mu=\frac{h}{2\pi}\omega$, $\sigma=0$, $\varepsilon_{\mathrm{cls}}=0$. The closure's every relation holds trivially and none of them is tested.
 
-**A slowly varying amplitude.** $A=A(x)$ with $\varepsilon\ll1$: the phase is unchanged to first order and the current is conserved to $O(\varepsilon^{2})$. The state is still a single mode, so the entropy is still zero and the "thermodynamics" is the degenerate one.
+**A slowly varying amplitude.** $A=A(x)$ with $\varepsilon_{\mathrm{cls}}\ll1$: the phase is unchanged to first order and the current is conserved to $O(\varepsilon_{\mathrm{cls}}^{2})$. The state is still a single mode, so the entropy is still zero and the "thermodynamics" is the degenerate one.
 
-**A narrow distribution.** If the state is a spread of modes of width $\Delta\omega/\omega\sim\varepsilon$ — which is the widest the corner can resolve — then the phase is smeared by $\varepsilon$ and the thermal correction and the eikonal error are the same order. That is the corner's one quantitative thermal statement, and it is a statement about the approximation rather than about the world.
+**A narrow distribution.** If the state is a spread of modes of width $\Delta\omega/\omega\sim\varepsilon_{\mathrm{cls}}$ — which is the widest the corner can resolve — then the phase is smeared by $\varepsilon_{\mathrm{cls}}$ and the thermal correction and the eikonal error are the same order. That is the corner's one quantitative thermal statement, and it is a statement about the approximation rather than about the world.
 
 ## Checks
 
 1. $\mu_{\mathrm{chm}}=-\partial_{t'}S$ is a frequency in units of $h/2\pi$, so no amplitude enters it.
 2. $\partial\!\cdot\!(A^{2}\partial S)=0$ follows from the imaginary part of the substituted equation and carries $A^{2}$ only.
 3. For a plane wave, $\partial S$ is constant, the transport is trivial and $\sigma=0$.
-4. The eikonal error is $\partial^{2}A/A$ against $(\partial S)^{2}$, i.e. $O(\varepsilon^{2})$ in the phase.
-5. A distribution of width $\varepsilon\omega$ smears the phase by $O(\varepsilon)$, the corner's own order.
+4. The eikonal error is $\partial^{2}A/A$ against $(\partial S)^{2}$, i.e. $O(\varepsilon_{\mathrm{cls}}^{2})$ in the phase.
+5. A distribution of width $\varepsilon_{\mathrm{cls}}\omega$ smears the phase by $O(\varepsilon_{\mathrm{cls}})$, the corner's own order.
 6. Bulk viscosity vanishes at $w=\tfrac13$, so only the shear scale sets $\tau_{\mathrm{rel}}$.
 
 ## Summary
@@ -85,7 +85,7 @@ The two senses of "adiabatic" coincide in one regime, small Knudsen number, and 
 | symbol | meaning |
 |---|---|
 | $S$, $A$ | the fast phase and the slow amplitude |
-| $\varepsilon$ | the corner's parameter, $\lvert\partial A/A\rvert/\lvert\partial S\rvert$ |
+| $\varepsilon_{\mathrm{cls}}$ | the corner's parameter, $\lvert\partial A/A\rvert/\lvert\partial S\rvert$ |
 | $\mathrm{Kn}=\tau_{\mathrm{rel}}\partial\!\cdot\!u$ | the Knudsen number at which the two adiabaticities agree |
 | $\mu_{\mathrm{chm}}=\frac{h}{2\pi}\omega_{\mu}$ | the chemical potential the phase supplies |
 

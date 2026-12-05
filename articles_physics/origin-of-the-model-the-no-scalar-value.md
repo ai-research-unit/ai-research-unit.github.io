@@ -58,7 +58,7 @@ rows. The model ledger is therefore $1=1+0$ where the parent's is $15=10+5$.
 | row | what it is | coefficient | fate |
 |---|---|---|---|
 | $1$ | the curvature square, $\sum F_{a,\imath\jmath}F_{a,\imath\jmath}$ | $-\tfrac14$ | kept |
-| $2$ | the fermion kinetic term, $\bar\xi\,i\varepsilon\!\cdot\!\gamma D\,\xi$ | $1$ | kept |
+| $2$ | the fermion kinetic term, $\bar\xi\,i\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma D\,\xi$ | $1$ | kept |
 | $3$ | the scalar kinetic term, $\operatorname{tr}(D\Xi)^{2}$ | $1$ | deleted |
 | $4$ | the traceless mass, $\operatorname{tr}\Xi^{2}$ | $\mu_{\Xi}$ | deleted |
 | $5$ | the trace mass, $(\operatorname{tr}\Xi)^{2}$ | $\mu_{s}$ | deleted |

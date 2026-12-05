@@ -443,7 +443,7 @@ $$
 \gamma_5:\tilde{Ξ}\longmapsto-ie_t\tilde{Ξ}\vec e_z.
 $$
 
-They satisfy $\gamma_0^2=I_4$, $\gamma_{\imath}^2=-I_4$, $\gamma_5^2=I_4$, $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ with $\varepsilon=(1,-1,-1,-1)$, $\{\gamma_5,\gamma_{\imath}\}=0$, and $\gamma_0\gamma_1\gamma_2\gamma_3=-i\gamma_5$; $\gamma_0$ and $\gamma_5$ are Hermitian and the three vector generators anti-Hermitian, and the pattern of squares is the sign pattern $(+,-,-,-)$ of the corpus. All of it was checked on the arrays.
+They satisfy $\gamma_0^2=I_4$, $\gamma_{\imath}^2=-I_4$, $\gamma_5^2=I_4$, $\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4$ with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, $\{\gamma_5,\gamma_{\imath}\}=0$, and $\gamma_0\gamma_1\gamma_2\gamma_3=-i\gamma_5$; $\gamma_0$ and $\gamma_5$ are Hermitian and the three vector generators anti-Hermitian, and the pattern of squares is the sign pattern $(+,-,-,-)$ of the corpus. All of it was checked on the arrays.
 
 $\gamma_5$ is the chiral right action written as an array. The chirality of the body is right multiplication by $-i\vec e_z$, and $\gamma_5$ multiplies by $-i\vec e_z$ as well, from the right; the factor $e_t$ in front changes nothing, $e_t$ being the identity of the algebra. The central grading is a different object, $\chi=i\tilde{Ζ}_{\mathrm{ad}}=e_+-e_-$, the difference of the two central idempotents of the complexified algebra, with $\chi^2=e_t$ while $\tilde{Ζ}_{\mathrm{ad}}$ itself is a root of $-1$.
 

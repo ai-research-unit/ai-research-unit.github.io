@@ -133,7 +133,7 @@ minimal term is $e^{-137}=10^{-59.5}=3\times10^{-60}$. Against this corner's $2\
 $e^{128.5}=10^{55.8}$, so the electromagnetic series is fifty-six orders more accurate at its best than this one is at
 its best. That is the quantitative form of the phrase "the worst classical limit in the corpus".
 
-**The convergent neighbours.** Not every small parameter in the corpus is asymptotic. The $\varepsilon$ expansion of
+**The convergent neighbours.** Not every small parameter in the corpus is asymptotic. The $\varepsilon_{\mathrm{cls}}$ expansion of
 corner 4 is a truncation of a renormalisation-group flow and its terms are not factorial; the $1/N$ expansion of corner
 5 is a counting whose terms are powers of $1/3$ with no factorial growth. Both are small parameters whose truncations
 improve, and this corner is the one where improvement stops.

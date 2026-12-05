@@ -86,7 +86,7 @@ $$
 
 The energy enters on the right through $\vec e_x$; each momentum component enters on the left through $\vec e_{\imath}$ and on the right through $\vec e_y$. That asymmetry is the reference frame's, not a slip of notation: it is what makes the action square to the Lorentz square of the momentum.
 
-**The four squares do not share a sign.** The signs of $G_t$ and $G_{\imath}$ are read from one application followed by another, and they are the plain weight $\varepsilon$ of *Frame and Metric Conventions*:
+**The four squares do not share a sign.** The signs of $G_t$ and $G_{\imath}$ are read from one application followed by another, and they are the plain weight $\varepsilon_{\mathrm{sgn}}$ of *Frame and Metric Conventions*:
 
 $$
 G_t^2=\mathrm{id},\qquad G_{\imath}^2=-\mathrm{id},\qquad \{G_{\imath},G_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}\,\mathrm{id},
@@ -387,7 +387,7 @@ $$
 \sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}p_{\imath}=\gamma_0p_0-\sum_{\imath\in\{x,y,z\}}\gamma_{\imath} p_{\imath} ,
 $$
 
-the spatial signs being those of $\varepsilon=(1,-1,-1,-1)$. The frame satisfies the Clifford relation
+the spatial signs being those of $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$. The frame satisfies the Clifford relation
 
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}\mathbf{1},
@@ -434,7 +434,7 @@ and the prescription is a deformation of the mass-shell scalar. The added term $
 | $\mathbb{B}_{C}$ | The centre of $\mathbb{B}$ (*Algebra and Element Conventions*) |
 | $\mathrm{id}$ | The identity, as an action on $\mathbb{B}$ |
 | $G_t$, $G_{\imath}$ | The four frame basis operators written as actions, $\tilde Q\mapsto i\tilde Q\vec e_x$ and $\tilde Q\mapsto i\vec e_{\imath}\tilde Q\vec e_y$; $G_t^2=\mathrm{id}$, $G_{\imath}^2=-\mathrm{id}$, $\{G_{\imath},G_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}\mathrm{id}$ |
-| $\varepsilon$ | The plain weight of the four directions, the square of the units (*Frame and Metric Conventions*) |
+| $\varepsilon_{\mathrm{sgn}}$ | The plain weight of the four directions, the square of the units (*Frame and Metric Conventions*) |
 | $\mathcal{A}_p$ | The momentum action, $p_0G_t-\sum_{\imath\in\{x,y,z\}} p_{\imath} G_{\imath}$, written out as $\tilde Q\mapsto ip_0\tilde Q\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\vec e_{\imath}\tilde Q\vec e_y$; $\mathcal{A}_p^2=-N\mathrm{id}$ |
 | $\tilde\nabla_\Phi$ | Biquaternionic gradient (*Operator and Calculus Conventions*); $Q_t$ is the time coordinate, $i r'_t$ on $\mathbb{B}_{\Phi}$ |
 | $\Box_\Phi$ | The d'Alembertian, the gradient squared through its conjugate (*Operator and Calculus Conventions*) |

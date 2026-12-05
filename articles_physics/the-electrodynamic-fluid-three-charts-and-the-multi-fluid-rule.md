@@ -37,7 +37,7 @@ does — and it does not take the non-relativistic limit, which is another categ
 its rule.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
-with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the $1/c$ in the time
+with four $+1$, the weight is $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the $1/c$ in the time
 slot, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through the phase
 $\varsigma$ counted in units of $h$. The velocity is measured in units of $c$, so $v_\mu v_\mu=1$ on shell for the
 scalar's central class.

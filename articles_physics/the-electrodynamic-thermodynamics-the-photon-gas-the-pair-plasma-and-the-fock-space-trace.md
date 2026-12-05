@@ -34,7 +34,7 @@ with the photon's two polarisations and the pair's two spin states counted.
 plasma's transport. It states the two ideal gases, their mixture, and the trace that defines them.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
-with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the $1/c$ in the time
+with four $+1$, the weight is $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the $1/c$ in the time
 slot, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$. The thermal weight uses $k_B$ explicitly, and the
 mode count uses $h$, the action per cycle: one state occupies the phase-space volume $h^{3}$, and a quantum carries the
 action $h$.
@@ -92,7 +92,7 @@ $\partial\omega/\partial V=-\omega/(3V)$ and
 $$
 p=\frac{k_BT}{Z}\frac{\partial Z}{\partial V}
 =-\sum_r\langle n_r\rangle\frac{\partial\omega_r}{\partial V}
-=\frac{1}{3V}\sum_r\omega_r\langle n_r\rangle=\frac{\varepsilon}{3}.
+=\frac{1}{3V}\sum_r\omega_r\langle n_r\rangle=\frac{\varepsilon_{\mathrm{den}}}{3}.
 $$
 
 The factor $\frac13$ is therefore not an equation of state assumed for radiation; it is the scaling of a massless mode's
@@ -132,7 +132,7 @@ $$
 The number is not conserved — the photon is its own antiparticle and the chemical potential is zero — so the number is a
 function of $T$ and not an independent variable.
 
-**The entropy.** From $S=k_B(\log Z+E/k_BT)$ and $p=\varepsilon/3$,
+**The entropy.** From $S=k_B(\log Z+E/k_BT)$ and $p=\varepsilon_{\mathrm{den}}/3$,
 $s_\gamma=(\varepsilon_\gamma+p_\gamma)/T=4\varepsilon_\gamma/(3T)=4aT^{3}/3$. It scales as $T^{3}$ while the energy
 scales as $T^{4}$, so their ratio is $\varepsilon_\gamma/s_\gamma=3T/4$; at $2.725\ \mathrm{K}$ that is $2.04\ \mathrm{K}$
 in energy units, or $2.82\times10^{-23}\ \mathrm{J}$ per unit entropy.
@@ -181,7 +181,7 @@ temperature; the $\frac34$ is the Fermi–Dirac trace's, and it comes from the f
 
 **The energy and the pressure.** $\varepsilon_{e^{-}+e^{+}}=\frac78\frac{\pi^{2}}{15}\frac{(k_BT)^{4}}{h^{3}c^{3}}$
 per species in the massless limit, so the pair contributes $\frac74\varepsilon_\gamma=1.75\,aT^{4}$ in total, and
-$p=\varepsilon/3$. The $\frac78$ is the fermionic analogue of the photon's $1$, and it comes from
+$p=\varepsilon_{\mathrm{den}}/3$. The $\frac78$ is the fermionic analogue of the photon's $1$, and it comes from
 $1-2^{-3}=\frac78$ in the energy series.
 
 **The threshold.** Below $k_BT\sim m_ec^{2}$ the pairs annihilate and the density is Boltzmann-suppressed by
@@ -212,14 +212,14 @@ identity.
 **The total pressure.** $p=p_\gamma+p_{e^{-}}+p_{e^{+}}$, and the total energy is the sum. The two gases have one
 temperature when they are in equilibrium, and two when they decouple.
 
-**The effective count.** Write the total energy as $\varepsilon=g_*\,aT^{4}/2$, where the factor $\frac12$ is the
+**The effective count.** Write the total energy as $\varepsilon_{\mathrm{den}}=g_*\,aT^{4}/2$, where the factor $\frac12$ is the
 photon's two polarisations. Then
 
 $$
 g_*=2+\frac78\times4=2+3.5=5.5 ,
 $$
 
-so $\varepsilon=2.75\,aT^{4}$ above the pair threshold. The same $g_*$ counts the entropy, because every species is
+so $\varepsilon_{\mathrm{den}}=2.75\,aT^{4}$ above the pair threshold. The same $g_*$ counts the entropy, because every species is
 massless there and the $\frac78$ is the same for energy and entropy.
 
 | species | spin states | weight | contribution to $g_*$ |
@@ -244,7 +244,7 @@ that the two temperatures evolve differently. The category's thermodynamics is t
 case is the cosmology's, and the corpus treats it there.
 
 **The trace anomaly's thermal reading.** The trace anomaly is a zero-temperature statement, but it survives at finite
-temperature as a contribution to the pressure's deviation from $\varepsilon/3$. The deviation is of order
+temperature as a contribution to the pressure's deviation from $\varepsilon_{\mathrm{den}}/3$. The deviation is of order
 $\alpha^{2}(k_BT)^{4}/m^{4}$ in the low-temperature expansion, and it is the thermal Euler–Heisenberg term. At
 $k_BT=m_ec^{2}$ its relative size is $\alpha^{2}=(1/137)^{2}=5.3\times10^{-5}$, and it falls as $(k_BT/m_ec^{2})^{4}$.
 The category does not compute it here; it states where it comes from.
@@ -261,7 +261,7 @@ p=\frac{1}{5m}\Bigl(\frac{6\pi^{2}}{g}\Bigr)^{2/3}n^{5/3}\ \text{(non-relativist
 p\propto n^{4/3}\ \text{(ultra-relativistic)},
 $$
 
-and both powers are exact. **A gas with a pressure at zero temperature is a gas with a pressure that costs no heat** — degeneracy pressure, which no classical fluid and no photon gas has. The two powers differ because the trace identity differs: the ultra-relativistic gas has $\varepsilon=3p$, the non-relativistic one does not, and **the trace fixes which power of $n$ the pressure carries** rather than the other way round.
+and both powers are exact. **A gas with a pressure at zero temperature is a gas with a pressure that costs no heat** — degeneracy pressure, which no classical fluid and no photon gas has. The two powers differ because the trace identity differs: the ultra-relativistic gas has $\varepsilon_{\mathrm{den}}=3p$, the non-relativistic one does not, and **the trace fixes which power of $n$ the pressure carries** rather than the other way round.
 
 **The count of independent data is the real content.** A classical gas needs one number at $T=0$ and two above it; this gas needs two above $T=0$ in **every** regime, degenerate or not:
 
@@ -277,10 +277,10 @@ and both powers are exact. **A gas with a pressure at zero temperature is a gas 
 **The trace, exactly.** For the massive gas
 
 $$
-\varepsilon-3p=\frac{g\,m}{(2\pi)^{3}}\int\!\mathrm d^{3}k\,\frac{m}{\omega}f_F=\bigl\langle m\bar{\tilde\Xi}\,\tilde{\Xi}\bigr\rangle ,
+\varepsilon_{\mathrm{den}}-3p=\frac{g\,m}{(2\pi)^{3}}\int\!\mathrm d^{3}k\,\frac{m}{\omega}f_F=\bigl\langle m\bar{\tilde\Xi}\,\tilde{\Xi}\bigr\rangle ,
 $$
 
-which vanishes at $m=0$ and is positive at every finite mass. **The trace measures the condensate and not the occupation**: a gas of any density has $\varepsilon=3p$ in the massless limit, and every departure from that is proportional to $\langle m\bar\psi\psi\rangle$. This is the fermionic counterpart of the scalar's trace identity, and it holds at $T=0$ as well — the degenerate limit is not a separate thermodynamics, only a corner of the same one.
+which vanishes at $m=0$ and is positive at every finite mass. **The trace measures the condensate and not the occupation**: a gas of any density has $\varepsilon_{\mathrm{den}}=3p$ in the massless limit, and every departure from that is proportional to $\langle m\bar\psi\psi\rangle$. This is the fermionic counterpart of the scalar's trace identity, and it holds at $T=0$ as well — the degenerate limit is not a separate thermodynamics, only a corner of the same one.
 
 **The gap, now with a sharper face.** The Fock space **knows the spin**: the label is in the mode set, and a polarised state is a distinct state of the same field with a different Fermi surface for each species. The closure nevertheless has **no spin potential** $\mu_{\mathrm{spn}}$ to price the polarisation, so $P$ is a variable without a conjugate. **This is worse than the classical band's version of the same gap**, not better: there the spin was a classical vector whose potential nobody had written; here the label exists in the algebra and the potential is still absent. The gap is therefore not an artefact of the classical description — **it survives the quantisation that supplies the label**, which is the strongest statement the corpus can make about it.
 
@@ -311,27 +311,27 @@ $g_*=5.5$ and the photon's two polarisations are one part in $5.5$ of the total.
 1. The trace. $Z=\mathrm{Tr}\,e^{-H/k_BT}$ over the Fock space; the modes factorise.
 2. The occupations. Bose–Einstein and Fermi–Dirac, with $\mu=0$ for the photon.
 3. The photon density. $aT^{4}$ with $a=7.566\times10^{-16}\ \mathrm{J\,m^{-3}K^{-4}}$.
-4. The photon pressure. $\varepsilon/3$ from $\partial\omega/\partial V=-\omega/(3V)$.
+4. The photon pressure. $\varepsilon_{\mathrm{den}}/3$ from $\partial\omega/\partial V=-\omega/(3V)$.
 5. The photon number. $2.029\times10^{7}(T/\mathrm K)^{3}\ \mathrm{m^{-3}}$.
-6. The present numbers. $T=2.725\ \mathrm{K}$ gives $n=4.11\times10^{8}\ \mathrm{m^{-3}}$ and $\varepsilon=4.17\times10^{-14}\ \mathrm{J\,m^{-3}}$.
-7. The present mass density. $\varepsilon/c^{2}=4.64\times10^{-31}\ \mathrm{kg\,m^{-3}}$.
+6. The present numbers. $T=2.725\ \mathrm{K}$ gives $n=4.11\times10^{8}\ \mathrm{m^{-3}}$ and $\varepsilon_{\mathrm{den}}=4.17\times10^{-14}\ \mathrm{J\,m^{-3}}$.
+7. The present mass density. $\varepsilon_{\mathrm{den}}/c^{2}=4.64\times10^{-31}\ \mathrm{kg\,m^{-3}}$.
 8. The pair's $\mu$. Zero by neutrality, because $n(\mu)$ is strictly increasing.
 9. The pair's number. $\frac34$ of the photon's per species; $12\pi\zeta(3)$ against $16\pi\zeta(3)$.
 10. The pair's energy. $\frac78$ of the photon's per species; $\frac74$ in total, so $1.75\,aT^{4}$.
 11. The threshold. $2m_ec^{2}=1.022\ \mathrm{MeV}$; $1.19\times10^{10}\ \mathrm{K}$, with suppression from $5.93\times10^{9}\ \mathrm{K}$.
 12. The freeze-out. $k_BT\sim25\ \mathrm{keV}$; $e^{-20}=2.06\times10^{-9}$.
-13. The mixture. $g_*=2+\frac78\times4=5.5$; $\varepsilon=2.75\,aT^{4}$.
+13. The mixture. $g_*=2+\frac78\times4=5.5$; $\varepsilon_{\mathrm{den}}=2.75\,aT^{4}$.
 14. The residue. $\alpha^{2}(k_BT)^{4}/m^{4}$; $5.3\times10^{-5}$ relative at $k_BT=m_ec^{2}$.
 
 ## Summary
 
 The thermal state is the Gibbs trace over the promoted Fock space. The photon gas has two polarisations,
-$\varepsilon=aT^{4}$, $p=\varepsilon/3$ and zero chemical potential; the pair plasma has two species with opposite
+$\varepsilon_{\mathrm{den}}=aT^{4}$, $p=\varepsilon_{\mathrm{den}}/3$ and zero chemical potential; the pair plasma has two species with opposite
 chemical potentials, neutrality giving $\mu=0$, and $\frac34$ of the photon's number and $\frac78$ of its energy per
 species in the massless limit.
 
-The mixture has one temperature in equilibrium, $g_*=5.5$, and $\varepsilon=2.75\,aT^{4}$ above the pair threshold. The
-trace anomaly's thermal residue is the pressure's deviation from $\varepsilon/3$, of order
+The mixture has one temperature in equilibrium, $g_*=5.5$, and $\varepsilon_{\mathrm{den}}=2.75\,aT^{4}$ above the pair threshold. The
+trace anomaly's thermal residue is the pressure's deviation from $\varepsilon_{\mathrm{den}}/3$, of order
 $\alpha^{2}(k_BT)^{4}/m^{4}$. Second quantisation changes the statistics, the vacuum energy's convention and the
 chemical potentials, and nothing else.
 
@@ -344,7 +344,7 @@ chemical potentials, and nothing else.
 | $a$ | $8\pi^{5}k_B^{4}/(15h^{3}c^{3})$, the radiation constant |
 | $n_\gamma$ | the photon number density |
 | $\mu$ | the pair's chemical potential, zero by neutrality |
-| $\varepsilon$ | the energy density |
+| $\varepsilon_{\mathrm{den}}$ | the energy density |
 | $p$ | the pressure |
 | $g_*$ | $2+\frac78\times4=5.5$, the effective species count |
 

@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;p=\varepsilon=\tfrac12m^{2}r^{2}\ \text{(inherited, exact)};\qquad \sigma\ \text{undefined};\qquad \text{the constraint replaces the third polarisation}.\;}
+\boxed{\;p=\varepsilon_{\mathrm{den}}=\tfrac12m^{2}r^{2}\ \text{(inherited, exact)};\qquad \sigma\ \text{undefined};\qquad \text{the constraint replaces the third polarisation}.\;}
 $$
 
 Two statements and a substitution. The equation of state survives the non-quantum limit unchanged, because it was never quantum: the stiff relation is the mass term's algebraicity. **The entropy does not survive**, because a classical field has configurations and no occupations.
@@ -26,7 +26,7 @@ Two statements and a substitution. The equation of state survives the non-quantu
 One line, and it is inherited rather than derived here.
 
 $$
-\varepsilon=p=\tfrac12m^{2}r^{2},\qquad c_{s}^{2}=1 .
+\varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}r^{2},\qquad c_{s}^{2}=1 .
 $$
 
 The non-quantum limit changes the action's derivative count and not its algebra, so the only equation of state the band can have is the stiff one. That is worth stating because it is a case where a limit does nothing: the thermal content is the same at $h\neq0$ and $h=0$ for the single-mode configuration.
@@ -51,13 +51,13 @@ That is the band's boundary and it is not a gap in the physics. A classical fiel
 
 Two, and the second is the band's own.
 
-**A single mode.** $\varepsilon=p=\tfrac12m^{2}r^{2}$, the stiff fluid, unchanged from the quantised band's classical limit.
+**A single mode.** $\varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}r^{2}$, the stiff fluid, unchanged from the quantised band's classical limit.
 
 **A constrained configuration.** With $A_{0}$ eliminated, the energy is a functional of the transverse field alone and the pressure is the same function of the same $r$ — so the constraint does not alter the equation of state, only the count of variables.
 
 ## Checks
 
-1. $\varepsilon=p=\tfrac12m^{2}r^{2}$ and $c_{s}^{2}=1$, inherited from the mass term.
+1. $\varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}r^{2}$ and $c_{s}^{2}=1$, inherited from the mass term.
 2. The Proca equation gives one primary constraint and determines $A_{0}$.
 3. A point in solution space has no entropy.
 4. A thermal state would need a functional measure, which the band does not write.
@@ -73,7 +73,7 @@ Its one structural addition is the constraint, which is where the third polarisa
 
 | symbol | meaning |
 |---|---|
-| $r=\sqrt{-A^{2}}$ | the amplitude that fixes both $\varepsilon$ and $p$ |
+| $r=\sqrt{-A^{2}}$ | the amplitude that fixes both $\varepsilon_{\mathrm{den}}$ and $p$ |
 | $c_{s}^{2}=1$ | the stiff sound speed |
 | constraint | the primary relation replacing the third oscillator |
 

@@ -85,7 +85,7 @@ The vacuum energies of the two theories differ by the factor of two between $\fr
 
 **The field measure is formal in four dimensions, and the article says so once.** The product of the flat differentials at each point of a continuum does not exist as a countably additive object; the determinants above are formal, the momentum integrals need their prescriptions, and no non-perturbative statement is made. This is the same gap as in the Klein–Gordon companion, and the algebra does not repair it: the algebra supplies the coordinates of the element, not the topology of the space of configurations.
 
-What is well defined is the short-time product. Cut the interval into $N$ steps of length $\varepsilon$ in $r'_t$, insert a resolution of the identity at each intermediate time, and take $N\to\infty$: the resulting object is the single-particle kernel, a limit of finite-dimensional Fresnel integrals, and it converges in the standard sense. The field measure is the shadow of that construction, and where the two differ the kernel is the one that carries the meaning.
+What is well defined is the short-time product. Cut the interval into $N$ steps of length $\varepsilon_{\mathrm{stp}}$ in $r'_t$, insert a resolution of the identity at each intermediate time, and take $N\to\infty$: the resulting object is the single-particle kernel, a limit of finite-dimensional Fresnel integrals, and it converges in the standard sense. The field measure is the shadow of that construction, and where the two differ the kernel is the one that carries the meaning.
 
 The measure is flat in the coordinates of the element and not in the word. The eight real coordinates of $\tilde\Xi$ carry the flat measure; the eight parameters of the polar word carry it with a Jacobian. That is the whole content of the polar companion's section on the measure, and it is why the chart has to be discussed separately at all.
 
@@ -127,10 +127,10 @@ $$
 
 with caustic poles where $\omega r'_t/c=n\pi$. Its composition was verified to a relative $3.3\times10^{-11}$ in the Euclidean chart, its free limit falls back on $K_0$ as $\omega\to0$, and after the rotation $r'_t\to-i\tau$ it becomes the Mehler kernel. Both kernels are central, and both are closed forms of one construction: the short-time kernel's Fresnel integral, iterated.
 
-The kernel reproduces the equation, and that is the equivalence of the two formulations. Expanding the free kernel at a step $\varepsilon$,
+The kernel reproduces the equation, and that is the equivalence of the two formulations. Expanding the free kernel at a step $\varepsilon_{\mathrm{stp}}$,
 
 $$
-\tilde\Xi(\vec r,r'_t+\varepsilon)=\tilde\Xi-\frac{i\varepsilon}{h}V\tilde\Xi+\frac{i\,c\,\varepsilon}{4\pi\nu_m}\Delta_\Phi\tilde\Xi+O(\varepsilon^{2}),
+\tilde\Xi(\vec r,r'_t+\varepsilon_{\mathrm{stp}})=\tilde\Xi-\frac{i\varepsilon_{\mathrm{stp}}}{h}V\tilde\Xi+\frac{i\,c\,\varepsilon_{\mathrm{stp}}}{4\pi\nu_m}\Delta_\Phi\tilde\Xi+O(\varepsilon_{\mathrm{stp}}^{2}),
 $$
 
 which is the parent's equation rearranged, with the module factor untouched on both sides. The path integral and the state-vector equation are the same statement for a central Hamiltonian, and the equivalence is a statement about the scalar envelope alone.

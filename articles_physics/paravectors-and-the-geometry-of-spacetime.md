@@ -321,7 +321,7 @@ Their anticommutation relations, their chirality and their volume product are
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t},
 \qquad
-\varepsilon=(1,-1,-1,-1),
+\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),
 \qquad
 \gamma_5^{2}=L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t},
 \qquad
@@ -335,7 +335,7 @@ In the axis-free display:
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}L_{\mathrm{axf},e_t}R_{\mathrm{axf},e_t},
 \qquad
-\varepsilon=(1,-1,-1,-1),
+\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),
 \qquad
 \gamma_5^{2}=L_{\mathrm{axf},e_t}R_{\mathrm{axf},e_t},
 \qquad
@@ -344,7 +344,7 @@ $$
 \gamma_0\gamma_1\gamma_2\gamma_3=-i\gamma_5=-L_{\mathrm{axf},e_t}R_{\mathrm{axf},\vec e_z}.
 $$
 
-The signs here are the mostly-minus $\varepsilon=(1,-1,-1,-1)$, in which $\gamma_0^2=L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$ and $\gamma_{\imath}^2=-L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$. It is not the interval of the material sector; the two differ by an overall sign, and the sign shows up as the sign of $\gamma_0^2$. A frame whose time basis operator squares to $+1$ carries the weight $\varepsilon$; one whose time basis operator squares to $-1$ carries the interval.
+The signs here are the mostly-minus $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, in which $\gamma_0^2=L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$ and $\gamma_{\imath}^2=-L_{\mathrm{pau},e_t}R_{\mathrm{pau},e_t}$. It is not the interval of the material sector; the two differ by an overall sign, and the sign shows up as the sign of $\gamma_0^2$. A frame whose time basis operator squares to $+1$ carries the weight $\varepsilon_{\mathrm{sgn}}$; one whose time basis operator squares to $-1$ carries the interval.
 
 The letter $\gamma$ is also used, in the algebra-of-physical-space literature, for the three **generators** of that algebra. That is a different object: the element
 

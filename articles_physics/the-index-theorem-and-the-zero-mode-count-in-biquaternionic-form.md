@@ -43,7 +43,7 @@ $$
 \Box_\Phi=\mathrm{Sc}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi\bigr)
 =\frac{\partial^2}{\partial R_t^2}+\Delta_\Phi ,
 \qquad
-\varepsilon=(1,-1,-1,-1).
+\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1).
 $$
 
 Each term is a left multiplication by one frame unit. The symbol is the same sum with the derivative replaced by the covector component, so it is an element of the algebra and not an array.

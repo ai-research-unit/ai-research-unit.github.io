@@ -155,7 +155,7 @@ $$
 
 so the condensate's modulus is one number and the two traceless directions are the label differences. The identification is the chart's reading and not a derivation of the condensate's value; the value is the sector's dynamics and the corpus does not compute it.
 
-The pressure is not the trace anomaly. [The sector's thermodynamics](the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits.html) supplies the anomaly identity $\varepsilon-3p=(\beta/2g)\langle F^{2}\rangle$, which is one combination. The equation of state above is the piece the thermal closure was missing, and it is available here because the block's potential is available.
+The pressure is not the trace anomaly. [The sector's thermodynamics](the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits.html) supplies the anomaly identity $\varepsilon_{\mathrm{den}}-3p=(\beta/2g)\langle F^{2}\rangle$, which is one combination. The equation of state above is the piece the thermal closure was missing, and it is available here because the block's potential is available.
 
 ## Their Solutions
 
