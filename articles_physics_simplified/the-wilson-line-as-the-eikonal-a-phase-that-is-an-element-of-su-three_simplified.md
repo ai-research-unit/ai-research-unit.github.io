@@ -15,7 +15,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 4, the short-wavelength limit |
-| coordinate | $\varepsilon=\lambda/(2\pi L)\to0$ |
+| coordinate | $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$ |
 | term exploited | the bilinear's coupling summed along the light-like path |
 | number printed | $\alpha_s=0.2672$, $\alpha_s^2=0.0714$, trace bound $3$ |
 | refused | the phase as a number, one-scattering truncation, gauge invariance without a path |

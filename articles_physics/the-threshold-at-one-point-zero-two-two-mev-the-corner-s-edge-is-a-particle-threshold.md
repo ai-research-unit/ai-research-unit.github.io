@@ -156,7 +156,7 @@ Every corner ends somewhere. The question is what kind of object ends it.
 | non-relativistic | $v/c\to0$ | $2m_ec^{2}=1.022$ MeV | a particle threshold |
 | decoupling | $p/\Lambda\to0$ | $\Lambda$, unnamed | a matching scale |
 | mean-field | $1/N\to0$ | $N=3$ | a count |
-| short-wavelength | $\varepsilon_{\mathrm{cls}}\to0$ | the apparatus's resolution | an experimental limit |
+| short-wavelength | $\varepsilon_{\mathrm{ad}}\to0$ | the apparatus's resolution | an experimental limit |
 | strong-coupling | $1/\alpha_s\to0$ | none: the corner is the regime | a series deleted |
 
 **What the second row says.** The non-relativistic corner is the only one whose ceiling is a particle threshold. The

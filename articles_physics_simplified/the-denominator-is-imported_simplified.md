@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-denominator-is-imported.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** The short-wavelength corner is the ratio $\varepsilon=\bar\lambda_{C}/\lambda$, and in this case both
+**Claim.** The short-wavelength corner is the ratio $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$, and in this case both
 halves of it are external. There is **no numerator**: all forty-six states are exactly massless, the thirty
 connections by gauge invariance and the sixteen fermion states by the chiral limit. There is **no denominator
 either**: the case has no scale of its own, so the length $\lambda$ would be compared to is the imported $\Lambda_{4}$
@@ -15,7 +15,7 @@ $$
 \text{no denominator either: the length is the imported }\Lambda_{4}\text{ or }M_{\mathrm{VR}}.\;}
 $$
 
-Here $\varepsilon$ is the adiabatic ratio $\bar\lambda_{C}/\lambda$ and **not** the sign pattern
+Here $\varepsilon_{\mathrm{ad}}$ is the adiabatic ratio $\bar\lambda_{C}/\lambda$ and **not** the sign pattern
 $\varepsilon_{\imath}$ in the fermion weight $\sum_{\imath}\varepsilon_{\imath}\gamma_{\imath}D_{\imath}$. The case
 is a truncation and not a value, so the scalar sector is the error bar on every comparison with the parent.
 
@@ -47,17 +47,17 @@ exact-by-degeneration and the other is an exact law rewritten, and neither order
 6. **Nothing is ordered.** There is no slowly varying background to expand about: the vacuum is $A=0$, $\xi=0$, and
    the plane waves are exact. So the corner can be stated and cannot do work.
 
-7. **The notation is fixed at first use.** The corpus's other $\varepsilon$ is the fermion weight's sign pattern;
+7. **The notation is fixed at first use.** The corpus's other letter, $\varepsilon_{\mathrm{nrm}}$, is the fermion weight's sign pattern;
    confusing the two would turn a statement about lengths into a statement about signs.
 
 ## What Is Not Claimed
 
 - It is not claimed that the corner is destroyed, or that the case has no lengths anywhere. Once an external scale is
-  supplied, $\varepsilon$ is well defined; the lengths the case has are the imported ones, and the pole lies below
+  supplied, $\varepsilon_{\mathrm{ad}}$ is well defined; the lengths the case has are the imported ones, and the pole lies below
   the phase.
 - It is not claimed that the numerator's absence is a dynamics statement. It is a statement about gauge invariance,
   the absence of a Yukawa row and the field list.
-- It is not claimed that any value of $\varepsilon$ is known, or that the derivative count is unavailable. The count
+- It is not claimed that any value of $\varepsilon_{\mathrm{ad}}$ is known, or that the derivative count is unavailable. The count
   is writable; it simply has no varying amplitude to suppress.
 - It is not claimed that the massless-scalar article's "sixteen of sixteen" is wrong. It is the weaker half of this
   statement, and it leaves the denominator in place.

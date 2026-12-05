@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 4, coordinate $\varepsilon_{\mathrm{cls}}=\lambda/(2\pi L)\to0$. The solutions in this corner are classified by
+**The corner.** Corner 4, coordinate $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$. The solutions in this corner are classified by
 how the exchanged gluon's momentum scales with the small parameter, and this article separates the two modes that matter.
 
 **The term it exploits.** The propagator's denominator in the corner's kinematics. A gluon whose minus component

@@ -9,7 +9,7 @@ The non-relativistic limit of *The Non-Relativistic Limit of Relativistic Mechan
 
 Can a second limit of the same kind remove the quantum? The answer has two halves.
 
-On the solutions, yes. A state written as an amplitude and a phase carries one dimensionless number, $\epsilon=1/(2\pi\nu_{\Phi}L)$, where $L$ is the length over which the amplitude varies. When it is small the phase obeys the Hamilton–Jacobi equation alone and the amplitude obeys the transport equation. The state has become a ray.
+On the solutions, yes. A state written as an amplitude and a phase carries one dimensionless number, $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$, where $L$ is the length over which the amplitude varies. When it is small the phase obeys the Hamilton–Jacobi equation alone and the amplitude obeys the transport equation. The state has become a ray.
 
 What that removes is a partition, not a wave. *The Quantum–Classical Divide in the Biquaternion Framework* places the divide in a count: two projective measurements make a case quantum, one makes it classical, and wave phenomena are not the criterion. A superposition of two rays is one excitation across two modes, so two partitions. A single ray is one partition carrying the excitation with no second to sort, which is the corpus's classical class, Subset III. The limit removes the second partition, and that is the sense in which it is non-quantum. Classical optics performs the same passage, so the mathematics alone does not settle it and the count does.
 
@@ -49,13 +49,13 @@ Every internal ratio is already one number. The three wave numbers form a right 
 | candidate | electron, $\beta=0.01$, $L=1\times10^{-9}\ \mathrm{m}$ | verdict |
 |---|---|---|
 | $\beta=\lvert\vec v\rvert/c$ | $10^{-2}$ | the other limit |
-| $\epsilon=1/(2\pi\nu_{\Phi}L)$ | $3.86\times10^{-2}$ | the non-quantum limit |
+| $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ | $3.86\times10^{-2}$ | the non-quantum limit |
 | $1/(\nu_mL)$ | $3.86\times10^{-4}$ | a change of theory |
 | $\frac{\Omega}{2\pi\nu_m}=\gamma-1$ | $5.00\times10^{-5}$ | the other limit again |
 
 The last row is not independent: $\frac{\Omega}{2\pi\nu_m}=\gamma-1=\frac{\beta^{2}}{2}$. Two parameters remain, one internal and one external.
 
-The third row is not a limit. A small $1/(\nu_mL)$ says the region is large against the mass length, the validity of the one-particle description: a precondition of quantum mechanics, not its removal. *The Klein–Gordon Equation in the Non-Quantum Limit* derives the same verdict from the mass shell's sensitivity and states the nesting: $\delta=\epsilon\lvert\vec p\rvert/(mc)<\epsilon$, so the limit implies the window and the window does not imply the limit. The two criteria differ by $\frac{2\pi\nu_m}{2\pi\nu_{\Phi}}=\frac{1}{\gamma\beta}=99.995$, so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $3.86\times10^{-13}\ \mathrm{m}$ where it lies at $3.86\times10^{-11}\ \mathrm{m}$.
+The third row is not a limit. A small $1/(\nu_mL)$ says the region is large against the mass length, the validity of the one-particle description: a precondition of quantum mechanics, not its removal. *The Klein–Gordon Equation in the Non-Quantum Limit* derives the same verdict from the mass shell's sensitivity and states the nesting: $\delta=\varepsilon_{\mathrm{ad}}\lvert\vec p\rvert/(mc)<\varepsilon_{\mathrm{ad}}$, so the limit implies the window and the window does not imply the limit. The two criteria differ by $\frac{2\pi\nu_m}{2\pi\nu_{\Phi}}=\frac{1}{\gamma\beta}=99.995$, so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $3.86\times10^{-13}\ \mathrm{m}$ where it lies at $3.86\times10^{-11}\ \mathrm{m}$.
 
 The mass is not the quantum either. Setting $\nu_m=0$ gives $\nu_t^{\prime}=\nu_{\Phi}$, the photon: linear dispersion, exact interference, no particle scale, and more wave-like than the massive case. A plane wave is semiclassical already, so the limit acts only where $A$ varies.
 
@@ -63,7 +63,7 @@ The mass is not the quantum either. Setting $\nu_m=0$ gives $\nu_t^{\prime}=\nu_
 
 ## The Limit and the Approximation
 
-Two words, and they answer different questions. The limit says which equations survive as $\epsilon$ goes to zero. The approximation says how much of the discarded term is put back, and what the putting back costs.
+Two words, and they answer different questions. The limit says which equations survive as $\varepsilon_{\mathrm{ad}}$ goes to zero. The approximation says how much of the discarded term is put back, and what the putting back costs.
 
 **The limit is a passage, not a truncation.** It acts on a family of solutions that share one phase and one amplitude, and it is formal, because the algebra puts no topology on its solution space and no sequence converges. What it delivers is a pair of equations, and both are exact statements about $S_{\tilde\Xi}$ and $A$.
 
@@ -73,14 +73,14 @@ One number separates them. The limit has no error, only a discarded term. The ap
 
 The limit is not the truncation of everything at order zero. The continuity equation survives untouched, because it never contained $\frac{h}{2\pi}$. A reader who truncates both equations at order zero deletes the density and keeps the phase.
 
-The approximation needs a domain and the limit does not. The Gaussian ratio $\rho=\epsilon^{2}\lvert x^{2}/4\sigma^{2}-\tfrac12\rvert$ reaches one at $x\simeq2\sigma/\epsilon$ for every $\epsilon$, so the truncated equation holds on a region of a solution and never on the solution.
+The approximation needs a domain and the limit does not. The Gaussian ratio $\rho=\varepsilon_{\mathrm{ad}}^{2}\lvert x^{2}/4\sigma^{2}-\tfrac12\rvert$ reaches one at $x\simeq2\sigma/\varepsilon_{\mathrm{ad}}$ for every $\varepsilon_{\mathrm{ad}}$, so the truncated equation holds on a region of a solution and never on the solution.
 
 | | the limit | the approximation |
 |---|---|---|
-| the operation | $\epsilon\to0$, formal | keep terms to order $N$ |
+| the operation | $\varepsilon_{\mathrm{ad}}\to0$, formal | keep terms to order $N$ |
 | taken on | a family of solutions with one phase | one solution, one region |
 | what survives | eikonal, and the exact continuity | eikonal, the amplitude correction, and $Q$ at $N=2$ |
-| the error | a discarded term, not bounded | order $\epsilon^{N+1}$ in the region |
+| the error | a discarded term, not bounded | order $\varepsilon_{\mathrm{ad}}^{N+1}$ in the region |
 | fails at | nowhere; the passage is formal | caustics, and a fast-varying amplitude |
 | who needs it | the twelve limit articles | the Fourier articles, which price $Q$ |
 
@@ -93,8 +93,8 @@ Three terms, and the criterion sizes them. In the momentum, the real part is the
 | term | size | who retains it |
 |---|---|---|
 | $\vec\nabla_\Phi S_{\tilde\Xi}$ | $1$ | the limit, and every order above it |
-| $\frac{h}{2\pi}\,\vec\nabla_\Phi\ln A$ | $\epsilon$ | the first correction to the momentum |
-| $\frac{h^{2}}{4\pi^{2}}\,\Delta_\Phi A/A$ | $\epsilon^{2}$ | the exact rewriting; the limit drops it |
+| $\frac{h}{2\pi}\,\vec\nabla_\Phi\ln A$ | $\varepsilon_{\mathrm{ad}}$ | the first correction to the momentum |
+| $\frac{h^{2}}{4\pi^{2}}\,\Delta_\Phi A/A$ | $\varepsilon_{\mathrm{ad}}^{2}$ | the exact rewriting; the limit drops it |
 
 Order zero is the eikonal and order two is the return of the quantum. The limit keeps the first row and drops the third. The exact rewriting keeps all three, and that pair is Madelung's. The first order between them corrects the momentum and not the equation.
 
@@ -111,9 +111,9 @@ $$
 The real part keeps its leading term and the imaginary part carries the first correction. The two ratios are
 
 $$
-\frac{\lvert\vec\nabla_\Phi\ln A\rvert}{2\pi\nu_{\Phi}}\sim\epsilon ,
+\frac{\lvert\vec\nabla_\Phi\ln A\rvert}{2\pi\nu_{\Phi}}\sim\varepsilon_{\mathrm{ad}} ,
 \qquad
-\frac{1}{4\pi^{2}\nu_{\Phi}^{2}}\left\lvert\frac{\Delta_\Phi A}{A}\right\rvert\sim\epsilon^{2} .
+\frac{1}{4\pi^{2}\nu_{\Phi}^{2}}\left\lvert\frac{\Delta_\Phi A}{A}\right\rvert\sim\varepsilon_{\mathrm{ad}}^{2} .
 $$
 
 The second is the quantum potential over the kinetic energy.
@@ -127,7 +127,7 @@ The rule is written for the scalar problem; the criterion does not depend on tha
 | the object limited | the element $\tilde V_{\Phi}$ | the solution $\tilde{Ξ}$ |
 | the parts compared | $\gamma c$ against $\gamma v$ | $\vec\nabla_\Phi S_{\tilde\Xi}$ against $\frac{h}{2\pi}\vec\nabla_\Phi\ln A$ |
 | the parameter | internal to the element | external to the algebra |
-| the dropped pieces | $\frac{3}{8}\beta^{4}$ temporal, $\frac{1}{2}\beta^{2}$ vector | order $\epsilon^{2}$ in the amplitude |
+| the dropped pieces | $\frac{3}{8}\beta^{4}$ temporal, $\frac{1}{2}\beta^{2}$ vector | order $\varepsilon_{\mathrm{ad}}^{2}$ in the amplitude |
 | the error | a number, in closed form | an operator, with changing sign |
 
 ## The Mass Sits Below the Derivative
@@ -155,7 +155,7 @@ Four sectors, and the free Proca field is the one that refuses. The limit needs 
 | Dirac | yes, on the square | yes, on the square, with the spin transport |
 | Proca | no: the word is a scale and a boost | yes: the phase comes from the connection |
 
-**The refusal is structural and not a gap in a derivation.** The free Proca word has no phase slot, so the criterion $\epsilon=1/(2\pi\nu_{\Phi}L)$ has nothing to size and no order can be collected. That is why the twelve limit articles cover six families and not eight.
+**The refusal is structural and not a gap in a derivation.** The free Proca word has no phase slot, so the criterion $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)$ has nothing to size and no order can be collected. That is why the twelve limit articles cover six families and not eight.
 
 ## The Classical Equations
 
@@ -178,7 +178,7 @@ $$
 Drop the third term of the first. It is the quantum potential $Q$, and its size against the kinetic term is the criterion:
 
 $$
-\frac{\lvert Q\rvert}{\lvert\vec\nabla_\Phi S_{\tilde\Xi}\rvert^{2}/2m}=\frac{h^{2}}{(2\pi)^{2} p^{2}L^{2}}=\epsilon^{2} .
+\frac{\lvert Q\rvert}{\lvert\vec\nabla_\Phi S_{\tilde\Xi}\rvert^{2}/2m}=\frac{h^{2}}{(2\pi)^{2} p^{2}L^{2}}=\varepsilon_{\mathrm{ad}}^{2} .
 $$
 
 When it is small the phase equation is Hamilton–Jacobi and the continuity equation is untouched, because it never contained $Q$:
@@ -203,23 +203,23 @@ $$
 
 The force is the gradient of the same $V$ that stood in the Hamiltonian, and the energy is not a parameter of the limit: it is $E=-\partial_t S_{\tilde\Xi}$, read off the phase.
 
-Two qualifications, both structural. The continuity equation was never approximated, so the limit delivers a flow and its density rather than one trajectory; a trajectory is a single characteristic of that flow. And the derivation holds while $A$ stays finite. At a caustic $A$ diverges, $\epsilon$ is not small, and the ray picture ends.
+Two qualifications, both structural. The continuity equation was never approximated, so the limit delivers a flow and its density rather than one trajectory; a trajectory is a single characteristic of that flow. And the derivation holds while $A$ stays finite. At a caustic $A$ diverges, $\varepsilon_{\mathrm{ad}}$ is not small, and the ray picture ends.
 
 ## The Error Is an Operator
 
-A Gaussian waist gives the ratio in closed form. Take $A=\exp\left(-x^{2}/(4\sigma^{2})\right)$, $\epsilon=1/(2\pi\nu_{\Phi}\sigma)$. Then
+A Gaussian waist gives the ratio in closed form. Take $A=\exp\left(-x^{2}/(4\sigma^{2})\right)$, $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}\sigma)$. Then
 
 $$
-\rho(x)=\epsilon^{2}\left\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\right\rvert ,
+\rho(x)=\varepsilon_{\mathrm{ad}}^{2}\left\lvert\frac{x^{2}}{4\sigma^{2}}-\frac{1}{2}\right\rvert ,
 \qquad
 \rho=\frac{\lvert Q\rvert}{E-V} .
 $$
 
 | $\lvert x\rvert/\sigma$ | $0$ | $1$ | $\sqrt{2}$ | $2$ | $3$ |
 |---|---|---|---|---|---|
-| $\rho/\epsilon^{2}$ | $0.500$ | $0.250$ | $0$ | $0.500$ | $1.750$ |
+| $\rho/\varepsilon_{\mathrm{ad}}^{2}$ | $0.500$ | $0.250$ | $0$ | $0.500$ | $1.750$ |
 
-The table is the argument. The ratio vanishes at $\sqrt{2}\sigma$ and grows as $x^{2}$ beyond it. For any $\epsilon$ it reaches one at $x\simeq\frac{2\sigma}{\epsilon}$, so no value of the parameter makes the expansion uniform. The $\beta$ error $\frac{\gamma+1}{2\gamma^{2}}$ is bounded, positive and monotone on $0\le\beta<1$, and no position enters it.
+The table is the argument. The ratio vanishes at $\sqrt{2}\sigma$ and grows as $x^{2}$ beyond it. For any $\varepsilon_{\mathrm{ad}}$ it reaches one at $x\simeq\frac{2\sigma}{\varepsilon_{\mathrm{ad}}}$, so no value of the parameter makes the expansion uniform. The $\beta$ error $\frac{\gamma+1}{2\gamma^{2}}$ is bounded, positive and monotone on $0\le\beta<1$, and no position enters it.
 
 ## What the Limit Does Not Do
 
@@ -237,7 +237,7 @@ and the difference is the interference term. Read against the count, that is the
 
 The electron at $\beta=0.01$. The mass wave number is $2\pi\nu_m=2.589605\times10^{12}\ \mathrm{m^{-1}}$, so $\frac{1}{2\pi\nu_m}=3.86159\times10^{-13}\ \mathrm{m}$ and $\lambda_m=2.426\times10^{-12}\ \mathrm{m}$; the momentum wave number is $2\pi\nu_{\Phi}=2.589735\times10^{10}\ \mathrm{m^{-1}}$.
 
-| $L$ | $\epsilon$ | $1/(\nu_mL)$ | the limit |
+| $L$ | $\varepsilon_{\mathrm{ad}}$ | $1/(\nu_mL)$ | the limit |
 |---|---|---|---|
 | $1\times10^{-12}\ \mathrm{m}$ | $38.61$ | $0.386$ | fails |
 | $1\times10^{-9}\ \mathrm{m}$ | $3.861\times10^{-2}$ | $3.862\times10^{-4}$ | holds to $7.5\times10^{-4}$ |
@@ -251,20 +251,20 @@ The macroscopic end is true and empty. For the Earth in its orbit, over $L=1\ \m
 
 The non-quantum limit cannot truncate an element, because the algebra holds no quantum constant. $\frac{h}{2\pi}$ enters only as $\frac{h}{2\pi}$. Lowered at fixed mass it stiffens the mass term while it softens the bracket; at fixed wavelength it brings the particle to rest.
 
-The limit and the approximation are two objects and one number. The limit is the formal passage, and it yields two equations with no error. The approximation is the passage stopped at a stated order, and it yields an error that is a function of position and a region where the error is small. The third term of the expansion, the quantum potential, is order $\epsilon^{2}$ against the kinetic term, so the limit drops it and the second-order approximation puts it back.
+The limit and the approximation are two objects and one number. The limit is the formal passage, and it yields two equations with no error. The approximation is the passage stopped at a stated order, and it yields an error that is a function of position and a region where the error is small. The third term of the expansion, the quantum potential, is order $\varepsilon_{\mathrm{ad}}^{2}$ against the kinetic term, so the limit drops it and the second-order approximation puts it back.
 
-What remains is one external number, $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$. When it is small the phase obeys Hamilton–Jacobi and the amplitude obeys transport, so $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$, $\vec v=\vec p/m$ and $m\ddot{\vec r}=-\vec\nabla_\Phi V$. The error is an operator that changes sign, so the limit acts on solutions: it does not commute with superposition, does not select a subalgebra and does not produce a state. Those three refusals are one, since it takes a wave to its rays and the second partition with it, and that is why it needs no new constant.
+What remains is one external number, $\varepsilon_{\mathrm{ad}}=\frac{1}{2\pi\nu_{\Phi}L}$. When it is small the phase obeys Hamilton–Jacobi and the amplitude obeys transport, so $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$, $\vec v=\vec p/m$ and $m\ddot{\vec r}=-\vec\nabla_\Phi V$. The error is an operator that changes sign, so the limit acts on solutions: it does not commute with superposition, does not select a subalgebra and does not produce a state. Those three refusals are one, since it takes a wave to its rays and the second partition with it, and that is why it needs no new constant.
 
 ## Summary of Notation
 
 | Symbol | Meaning |
 |---|---|
-| $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}$ | The parameter of the limit; the only dimensionless combination the model offers |
+| $\varepsilon_{\mathrm{ad}}=\frac{1}{2\pi\nu_{\Phi}L}$ | The parameter of the limit; the only dimensionless combination the model offers |
 | $L$ | The length over which the amplitude varies; supplied by the problem |
 | $\tilde{Ξ}=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$ | The state in amplitude and phase; $A>0$ real and central, $S_{\tilde\Xi}$ the action of the state, real and central |
 | $\rho=\frac{1}{4\pi^{2}\nu_{\Phi}^{2}}\left\lvert\frac{\Delta_\Phi A}{A}\right\rvert$ | The quantum potential over the kinetic energy; the error of the limit |
 | $N$ | The order kept by the approximation; the limit keeps order $0$ in the phase equation and all orders in the continuity equation |
-| $\epsilon^{N+1}$ | The size of the remainder the approximation drops |
+| $\varepsilon_{\mathrm{ad}}^{N+1}$ | The size of the remainder the approximation drops |
 | $Q=-\frac{m\,c^{2}}{8\pi^{2}\nu_m^{2}}\frac{\Delta_\Phi A}{A}$ | The quantum potential; central, real, and the term the limit drops |
 | $\nu_{\Phi}=\frac{\lvert\vec p\rvert}{h}$, $\nu_m=\frac{m\,c}{h}$ | The momentum and mass wave numbers; $\frac{h}{2\pi}$ is the product $\frac{h}{2\pi}$ |
 | $\beta=\lvert\vec v\rvert/c$ | The parameter of the other limit, internal to $\tilde V_{\Phi}$ |

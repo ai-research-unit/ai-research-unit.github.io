@@ -70,7 +70,7 @@ is $0.049$: a five per cent correction at one loop. That is large enough to be t
 a per cent resolution, and the article quotes it because it is the corner's largest number after $Z\alpha$.
 
 **The remainder's separation.** The double log is a radiative correction to the cross section and not a correction
-to the eikonal's phase; its small parameter is $\alpha\ln^{2}$ and not $\varepsilon_{\mathrm{cls}}$ or $Z\alpha$. The article
+to the eikonal's phase; its small parameter is $\alpha\ln^{2}$ and not $\varepsilon_{\mathrm{ad}}$ or $Z\alpha$. The article
 separates the three because the corner's remainder is $Z\alpha$ and the double log can be larger at high resolution.
 
 ## The One-Loop Coefficient

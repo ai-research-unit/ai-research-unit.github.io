@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The Coulomb eikonal phase is $\chi(b)=2\eta\ln(b_0/b)$ with $\eta=Z\alpha/v$, exact in $Z\alpha$ at leading order in $\varepsilon$: the exponentiated amplitude sums every power of $Z\alpha$ and gives the Rutherford cross section. The approximation is in $\varepsilon=1/(pb)$, and the remainder carries a $Z\alpha$ coefficient.
+**Claim.** The Coulomb eikonal phase is $\chi(b)=2\eta\ln(b_0/b)$ with $\eta=Z\alpha/v$, exact in $Z\alpha$ at leading order in $\varepsilon_{\mathrm{ad}}$: the exponentiated amplitude sums every power of $Z\alpha$ and gives the Rutherford cross section. The approximation is in $\varepsilon_{\mathrm{ad}}=1/(pb)$, and the remainder carries a $Z\alpha$ coefficient.
 
 $$
 \boxed{\;
@@ -31,7 +31,7 @@ A $1/r$ potential has no scale, so its line integral can only be logarithmic. Th
 
 ### 2. Exact in $Z\alpha$
 
-The phase is linear in the potential; the amplitude is its exponential. Expanding the exponential gives the Born series, and each term is a ladder of exchanges; the exponential sums them all. Nothing is truncated in $Z\alpha$ — the exactness is the exactness of $e^{i\chi}$, and the only truncation is in $\varepsilon$.
+The phase is linear in the potential; the amplitude is its exponential. Expanding the exponential gives the Born series, and each term is a ladder of exchanges; the exponential sums them all. Nothing is truncated in $Z\alpha$ — the exactness is the exactness of $e^{i\chi}$, and the only truncation is in $\varepsilon_{\mathrm{ad}}$.
 
 ### 3. The transform
 
@@ -51,7 +51,7 @@ The complex power carries a phase $\exp(-4i\eta\ln q)$: invisible in the modulus
 
 ### 5. The remainder and the trade
 
-The eikonal's next order is a power of $\varepsilon$ whose coefficient is $Z\alpha$: the long-range potential's corrections accumulate. The two small parameters therefore trade — $Z\alpha\ll1$ at $\varepsilon\sim1$, or $Z\alpha\sim1$ at $\varepsilon\ll1$ — and for a heavy nucleus at moderate energy neither is small. The trade is the corner's honesty clause.
+The eikonal's next order is a power of $\varepsilon_{\mathrm{ad}}$ whose coefficient is $Z\alpha$: the long-range potential's corrections accumulate. The two small parameters therefore trade — $Z\alpha\ll1$ at $\varepsilon_{\mathrm{ad}}\sim1$, or $Z\alpha\sim1$ at $\varepsilon_{\mathrm{ad}}\ll1$ — and for a heavy nucleus at moderate energy neither is small. The trade is the corner's honesty clause.
 
 ### 6. The logarithm's regulator
 
@@ -69,11 +69,11 @@ The phase's logarithm diverges as the integration range grows, so the phase is d
 
 ### 7. Exact in one parameter, approximate in another
 
-The phase is exact in $Z\alpha$ and approximate in $\varepsilon=\lambda/(2\pi L)$. A fast electron in a strong field has a large $Z\alpha$ and a small $\varepsilon$, and the eikonal's accuracy is then set by the second parameter alone.
+The phase is exact in $Z\alpha$ and approximate in $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)$. A fast electron in a strong field has a large $Z\alpha$ and a small $\varepsilon_{\mathrm{ad}}$, and the eikonal's accuracy is then set by the second parameter alone.
 
 ## What the Article Does Not Claim
 
-- It does not claim the eikonal is exact; it is exact in $Z\alpha$ and approximate in $\varepsilon$.
+- It does not claim the eikonal is exact; it is exact in $Z\alpha$ and approximate in $\varepsilon_{\mathrm{ad}}$.
 - It does not include the spin (Mott) or the recoil.
 - It does not claim the phase's constant is observable.
 - It does not claim the eikonal works for a heavy nucleus at moderate energy.
@@ -81,14 +81,14 @@ The phase is exact in $Z\alpha$ and approximate in $\varepsilon=\lambda/(2\pi L)
 ## Five-Sentence Summary
 
 1. The Coulomb eikonal phase is $2\eta\ln(b_0/b)$ with $\eta=Z\alpha/v$, the potential's line integral; it is $2Z\alpha\ln(b_0/b)$ at $v\to c$.
-2. Its exponential sums the Born series exactly in $Z\alpha$, truncating only in $\varepsilon=1/(pb)$.
+2. Its exponential sums the Born series exactly in $Z\alpha$, truncating only in $\varepsilon_{\mathrm{ad}}=1/(pb)$.
 3. Its Fourier transform is the power $q^{-2-4i\eta}$, whose modulus squared is Rutherford.
 4. The complex power's phase is the observable Coulomb logarithm, invisible in the cross section but visible in interference.
-5. The remainder is $\varepsilon^{n}$ with a $Z\alpha$ coefficient, and the two small parameters trade.
+5. The remainder is $\varepsilon_{\mathrm{ad}}^{n}$ with a $Z\alpha$ coefficient, and the two small parameters trade.
 
 ## One-Sentence Version
 
-The Coulomb eikonal phase is a logarithm exact in $Z\alpha$ whose exponential transforms to Rutherford, with the Coulomb logarithm surviving as the amplitude's phase and the error carried by $\varepsilon$ times $Z\alpha$.
+The Coulomb eikonal phase is a logarithm exact in $Z\alpha$ whose exponential transforms to Rutherford, with the Coulomb logarithm surviving as the amplitude's phase and the error carried by $\varepsilon_{\mathrm{ad}}$ times $Z\alpha$.
 
 ## What This Simplification Omits
 

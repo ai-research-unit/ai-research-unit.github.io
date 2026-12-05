@@ -3,11 +3,11 @@
 ----> <a href="../articles_physics/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The short-wavelength corner's parameter is $\varepsilon=\lambda_\gamma/L$, the photon's wavelength over the potential's scale, and it vanishes. The electron's ratio over the same scale is $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$, which does not vanish and is the coefficient of the eikonal's remainder; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_ec^{2}$ is a third ratio, which is the photon's softness.
+**Claim.** The short-wavelength corner's parameter is $\varepsilon_{\mathrm{ad}}=\lambda_\gamma/L$, the photon's wavelength over the potential's scale, and it vanishes. The electron's ratio over the same scale is $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$, which does not vanish and is the coefficient of the eikonal's remainder; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_ec^{2}$ is a third ratio, which is the photon's softness.
 
 $$
 \boxed{\;
-\varepsilon=\frac{\lambda_\gamma}{L}\to0,
+\varepsilon_{\mathrm{ad}}=\frac{\lambda_\gamma}{L}\to0,
 \qquad
 \frac{\lambda_{m_e}}{2\pi L}=Z\alpha=7.3\times10^{-3},
 \qquad
@@ -56,7 +56,7 @@ The electron's Compton wavelength is fixed: the corner takes $\lambda_\gamma/L\t
 
 ### 6. Where the remainder sits
 
-The eikonal's error is a power of $\varepsilon$ with a coefficient that, for the Coulomb potential, is $Z\alpha=7.3\times10^{-3}$ — the electron's ratio of the same name. The Compton ratio does not enter the remainder: it enters the physics the corner keeps. Confusing the three turns a short-wavelength limit into a soft-photon or non-relativistic one and misplaces the remainder.
+The eikonal's error is a power of $\varepsilon_{\mathrm{ad}}$ with a coefficient that, for the Coulomb potential, is $Z\alpha=7.3\times10^{-3}$ — the electron's ratio of the same name. The Compton ratio does not enter the remainder: it enters the physics the corner keeps. Confusing the three turns a short-wavelength limit into a soft-photon or non-relativistic one and misplaces the remainder.
 
 ### 7. The three lengths
 
@@ -80,11 +80,11 @@ The two are never equal for a massive carrier: equality needs $\gamma v=c$, whic
 
 ## Five-Sentence Summary
 
-1. The corner's parameter is $\varepsilon=\lambda_\gamma/L$, the photon's wavelength over the potential's extent.
+1. The corner's parameter is $\varepsilon_{\mathrm{ad}}=\lambda_\gamma/L$, the photon's wavelength over the potential's extent.
 2. The electron's ratio $\lambda_{m_e}/(2\pi L)=Z\alpha$ is a different number, fixed at $7.3\times10^{-3}$, and the photon's ratio $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_ec^{2}$ is small only for soft photons.
 3. For an atom the eikonal starts at keV; for a nucleus it needs hundreds of MeV, where the Compton ratio is in the hundreds.
 4. The corner holds the Compton wavelength fixed, and that fixed length is what makes the spin's dynamics non-trivial.
-5. The eikonal's remainder is a power of $\varepsilon$ with a $Z\alpha$ coefficient; the Compton ratio belongs to the physics kept.
+5. The eikonal's remainder is a power of $\varepsilon_{\mathrm{ad}}$ with a $Z\alpha$ coefficient; the Compton ratio belongs to the physics kept.
 
 ## One-Sentence Version
 

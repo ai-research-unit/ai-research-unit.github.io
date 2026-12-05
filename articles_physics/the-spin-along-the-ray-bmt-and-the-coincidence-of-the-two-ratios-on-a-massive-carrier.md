@@ -1,4 +1,4 @@
-# __The Spin Along the Ray: BMT and the Coincidence $\varepsilon_{\mathrm{cls}}=v/c$ on a Massive Carrier__
+# __The Spin Along the Ray: BMT and the Coincidence $\varepsilon_{\mathrm{ad}}=v/c$ on a Massive Carrier__
 
 ----> <a href="../articles_physics_simplified/the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -15,7 +15,7 @@ the momentum's rotation rate is $g/2$, and on a massive carrier this ratio coinc
 ratio, which is $1$, exactly when $g=2$. The coincidence is broken at one loop by $g-2=\alpha/\pi=2.32\times10^{-3}$.
 The title's second coincidence is the kinematical one: on a massive carrier the de Broglie relation
 $p=\gamma mv$ ties the short-wavelength parameter to the velocity ratio,
-$\varepsilon_{\mathrm{cls}}=\lambda/(2\pi L)=(\lambda_{m_e}/(2\pi L))c/(\gamma v)$, so $\varepsilon_{\mathrm{cls}}$ can be made small only by
+$\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)=(\lambda_{m_e}/(2\pi L))c/(\gamma v)$, so $\varepsilon_{\mathrm{ad}}$ can be made small only by
 sending $v\to c$.
 
 **The answer.**
@@ -76,10 +76,10 @@ identifies the two.
 
 **The velocity coincidence.** On a massive carrier the wavelength is not an independent datum: it is
 $\lambda=2\pi/p$ with $p=\gamma mv$, so the short-wavelength parameter is
-$\varepsilon_{\mathrm{cls}}=1/(pL)=(\lambda_{m_e}/(2\pi L))\,c/(\gamma v)$. For a Coulomb centre the bracket is $Z\alpha$, so
-$\varepsilon_{\mathrm{cls}}=Z\alpha\,c/(\gamma v)$: at $\gamma=1$ the parameter is larger than $Z\alpha$ and grows as the
+$\varepsilon_{\mathrm{ad}}=1/(pL)=(\lambda_{m_e}/(2\pi L))\,c/(\gamma v)$. For a Coulomb centre the bracket is $Z\alpha$, so
+$\varepsilon_{\mathrm{ad}}=Z\alpha\,c/(\gamma v)$: at $\gamma=1$ the parameter is larger than $Z\alpha$ and grows as the
 carrier slows, and it falls only as the carrier becomes ultra-relativistic. The short-wavelength corner is therefore
-a high-velocity corner on a massive carrier, and $\varepsilon_{\mathrm{cls}}$ and $v/c$ are one number up to the factor
+a high-velocity corner on a massive carrier, and $\varepsilon_{\mathrm{ad}}$ and $v/c$ are one number up to the factor
 $\lambda_{m_e}/(2\pi L)$ — the identity the title calls the coincidence. On a massless carrier the wavelength and
 the speed are both fixed by the energy, and the two parameters collapse into the single statement $v=c$.
 
@@ -155,18 +155,18 @@ the comparison because the spin's transport is not the corner's limiting error.
 ## The Regulator and the Subtraction
 
 **The spin's expansion.** The spin's precession is computed in the same small-wavelength expansion as the orbital
-phase, with the same parameter $\varepsilon_{\mathrm{cls}}$. To leading order the spin's rotation is the field's, and the correction
-is the Thomas precession's, of order $\varepsilon_{\mathrm{cls}}$ relative.
+phase, with the same parameter $\varepsilon_{\mathrm{ad}}$. To leading order the spin's rotation is the field's, and the correction
+is the Thomas precession's, of order $\varepsilon_{\mathrm{ad}}$ relative.
 
 **The anomaly's place.** The magnetic moment's deviation from $g=2$ adds a precession rate proportional to $a_e$, and
 the addition is of order $\alpha$ relative to the leading precession. The corner carries the coefficient and the
 regulator does not touch it.
 
-**Nothing divergent to subtract.** The precession is finite and its only expansion is in $\varepsilon_{\mathrm{cls}}$. The
+**Nothing divergent to subtract.** The precession is finite and its only expansion is in $\varepsilon_{\mathrm{ad}}$. The
 subtraction the article has in mind is of the Thomas precession, which is a kinematic term removed by a choice of
 frame rather than a divergence removed by a counterterm.
 
-**The regulator's price.** The finite-$\varepsilon_{\mathrm{cls}}$ correction to the precession is of order $\varepsilon_{\mathrm{cls}}^{2}$ times
+**The regulator's price.** The finite-$\varepsilon_{\mathrm{ad}}$ correction to the precession is of order $\varepsilon_{\mathrm{ad}}^{2}$ times
 $Z\alpha$, and it is the same price the orbital phase pays. The two ratios' coincidence is therefore a statement at
 leading order, and the corrections differ.
 
@@ -206,7 +206,7 @@ automatically, which is why the corpus's exact-solution articles can bypass the 
 13. The curved ray. Spin follows momentum at $g=2$.
 14. The muon. The anomalous precession's measurement.
 15. The two comparisons. $\alpha/\pi$ against $Z\alpha=7.3\times10^{-3}$; and
-$\varepsilon_{\mathrm{cls}}=(\lambda_{m_e}/(2\pi L))c/(\gamma v)=Z\alpha\,c/(\gamma v)$, so $\varepsilon_{\mathrm{cls}}$ is a velocity
+$\varepsilon_{\mathrm{ad}}=(\lambda_{m_e}/(2\pi L))c/(\gamma v)=Z\alpha\,c/(\gamma v)$, so $\varepsilon_{\mathrm{ad}}$ is a velocity
 parameter on a massive carrier.
 
 ## Summary
