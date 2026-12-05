@@ -22,6 +22,11 @@ Internal working note, 2026-12-05. **Step one only.**
 
 **The ratio is a name.** $\dfrac{m}{m_P}$ is read *the mass in Planck masses* and is written in full. It is never collapsed to a bare $m$ in this step, and never evaluated to a decimal inside an equation.
 
+**A pure number stands outside the ratio, and a scale never stands in front of a symbol.** The ratio is $m/m_P$ and it is one object; $2\pi$, $\alpha$ and any other pure number multiply it from the outside and are never folded into its numerator or denominator. The rule has two faces:
+
+- Write $\dfrac{\alpha}{2\pi}\dfrac{m_P}{m_e}$, never $\dfrac{\alpha\,m_P}{2\pi\,m_e}$. The first states a pure number times a ratio; the second states a ratio of two products and the reader cannot see which factor is the ratio.
+- Write $\dfrac{\lambda_{m_e}}{l_P}$, and divide that ratio by $2\pi$ where the article's quantity is $\lambda_{m_e}/(2\pi)$. Never $\dfrac{1}{l_P}\dfrac{\lambda_{m_e}}{2\pi}$, which puts a scale in front of a symbol — the same defect as $l_P^{2}\Box_\Phi$ — and buries the pure number inside the ratio.
+
 **A derivative absorbs the scale of its own unit, and the operator that results is a new object.** This is the one case where the substitution cannot be done by putting a denominator under a symbol, and it is the case an article fails at most often. The scale of a length is $l_P$, so
 
 $$
