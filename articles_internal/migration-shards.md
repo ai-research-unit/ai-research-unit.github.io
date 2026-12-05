@@ -51,9 +51,11 @@ directories, `git status` is clean, and the per-shard report is written.
 | 12.1 | Quantum Chromodynamics | 58 | running |
 | 13.1 | Quantum Electrodynamics | 96 | running |
 | 14.1 | Gravity and Cosmology | 47 | running |
-| | | **844** | |
-| — | Standard Model (parent), 202 fresh articles | 202 | **unassigned** |
+| 15.1–15.4 | Standard Model | 202 | dispatched |
 | | | **1046** | |
+
+**The partition is complete: every one of the 1046 articles is on exactly one shard.**
+
 
 ## Category 1 — 48 articles, 1 shard(s)
 
@@ -986,4 +988,222 @@ directories, `git status` is clean, and the per-shard report is written.
 - `the-instanton-monad-the-euclidean-route-and-the-passages-moved-here`
 - `congruence-twistors-and-the-fields-they-generate`
 - `the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry`
+
+## Category 15 — Standard Model, 202 articles, 4 shards
+
+**One of the two hundred and three entries is excluded.** `origin-of-the-model-the-de-gauging` is a citation of the article carried by Category 6 and is on shard 6.1. The fresh list is 202, in menu order, split into four.
+
+### Shard 15.1 — 51 articles, lines 1 to 51
+
+- `the-centraliser-the-complement-and-the-index-dimension-and-rank`
+- `the-symmetric-diagonal-frame-of-the-fifteen`
+- `the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks`
+- `the-scalar-content-one-matrix-and-ten-survivors`
+- `the-charge-theorem-the-sextet-cannot-be-recomposed-into-the-weak-pair`
+- `charge-quantisation-from-the-fourth-line-one-trace-one-third`
+- `six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound`
+- `rank-five-from-three-the-weak-factors-as-a-condensate-index`
+- `the-rank-five-stage-the-left-right-group-at-m-vr-its-zero-width-and-the-scalar-census-it-costs`
+- `matching-at-m-c`
+- `the-one-coupling-that-returns-the-standard-model`
+- `gauge-groups-at-each-energy-interval-of-the-biquaternion-model`
+- `the-symmetry-group-su3-of-the-strong-force`
+- `instantons-and-solitons-in-biquaternionic-form`
+- `the-adhm-construction-and-biquaternion-instanton-data`
+- `the-semiclassical-expansion-and-the-instanton-gas-in-biquaternionic-form`
+- `the-theta-parameter-and-strong-cp-in-biquaternionic-form`
+- `electric-magnetic-duality-and-the-modular-group-in-biquaternionic-form`
+- `quantum-chromodynamics-as-the-residual-of-su4`
+- `the-theta-vacuum-in-biquaternionic-form`
+- `the-gluon-an-octet-outside-the-biquaternion-algebra`
+- `the-eight-axf-matrices-of-the-gluons-in-detail-every-matrix-every-gluon-its-entries-its-spectrum-and-its-fate`
+- `the-three-lines-in-su3-a-coordinate-label-on-the-eight-not-a-charge`
+- `the-spin-charge-hilbert-space-and-the-su3-supermultiplets-in-biquaternionic-form`
+- `su3-representations-and-the-gell-mann-okubo-mass-formula-in-biquaternionic-form`
+- `confinement-and-the-loss-of-partonic-information-in-biquaternionic-form`
+- `the-symmetry-group-su2l-times-u1y-of-the-electroweak-force`
+- `the-fourth-generator-the-abelian-factor-on-the-ladder`
+- `the-electroweak-symmetry-group-and-the-hypercharge-assignment`
+- `the-weinberg-angle-and-the-three-neutral-states`
+- `the-electroweak-pair-in-the-biquaternion-framework-the-quotient-and-the-parity-lock`
+- `su2l-times-su2r-two-sides-six-generators-one-group`
+- `electroweak-theory-in-the-biquaternion-framework-the-u2-reach-and-the-chiral-wall`
+- `the-extension-of-the-central-phase-the-centre-bounds-the-symmetry-group`
+- `representation-is-a-function-of-spin`
+- `the-connection-carrier-of-the-material-sector-why-the-action-is-one-sided`
+- `electroweak-precision-observables-the-oblique-parameters-s-t-u`
+- `custodial-symmetry-and-the-rho-parameter`
+- `fixing-the-representative-in-the-electroweak-theory-r-xi-conditions-ghosts-and-the-goldstone-equivalence-theorem`
+- `the-weak-sector-below-m-c-three-neutrals-of-rank-two-a-charged-pair-and-rho-equals-one`
+- `chiral-fermions-in-the-biquaternion-framework`
+- `the-neutrino-and-majorana-fermions-in-biquaternionic-form`
+- `the-higgs-mechanism-as-an-erasure-of-information-in-biquaternionic-form`
+- `the-data-boundary`
+- `the-standard-model-content-quantum-numbers-and-the-nineteen-parameters`
+- `the-census-rule-dimension-four-residual-invariance-and-one-canonical-term-per-field`
+- `the-completeness-of-the-list-why-no-other-dimension-four-piece-exists`
+- `the-broken-phase-content-twelve-gauge-fields-one-scalar-twelve-species-in-twenty-four-fields`
+- `the-coefficients-the-list-carries-eighteen-constants-and-the-one-that-multiplies-no-piece`
+- `nineteen-and-nineteen-the-parameter-count-before-and-after-the-rotation`
+- `the-unitary-gauge-image-the-lineage-of-every-piece-and-where-the-three-goldstones-went`
+
+### Shard 15.2 — 51 articles, lines 52 to 102
+
+- `the-quantum-numbers-below-the-restructuring-the-strong-group-b-l-weak-isospin-and-the-electric-charge`
+- `the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one`
+- `addition-of-angular-momenta-and-clebsch-gordan-coefficients-in-biquaternionic-form`
+- `the-wigner-eckart-theorem-and-tensor-operators-in-biquaternionic-form`
+- `the-jordan-wigner-transformation-in-biquaternionic-form`
+- `the-broken-vacuum-the-matrix-direction-id-the-negative-minimum-and-the-classical-source`
+- `the-mass-matrix-of-the-fifteen-connections`
+- `the-four-field-strengths-one-kinetic-piece-per-gauge-field`
+- `the-gauge-self-interactions-two-triple-vertices-and-four-quartic-vertices`
+- `the-two-vector-masses-proca-as-the-representative-of-the-condensate`
+- `the-twelve-fermion-kinetic-pieces-nine-massive-species-three-neutrinos-and-their-currents`
+- `the-nine-dirac-masses-and-the-tenth-the-minimal-model-omits`
+- `the-higgs-kinetic-and-mass-pieces-and-the-tadpole-condition-that-fixes-v`
+- `the-replacement-of-the-derivative-five-blocks-and-nothing-else`
+- `the-qcd-piece-eight-generators-three-colours-one-coupling`
+- `the-qed-piece-one-charge-matrix-and-the-charge-table-it-fixes`
+- `the-charged-current-piece-two-terms-one-ckm-matrix-one-purely-left-vertex`
+- `the-neutral-current-piece-two-coefficient-tables-and-the-two-zeros-that-are-not-the-same`
+- `the-connection-below-the-restructuring`
+- `the-hvv-pieces-two-mass-term-normalisations-two-couplings-and-the-photon-that-does-not-appear`
+- `the-higgs-self-pieces-two-couplings-and-one-quartic`
+- `the-hff-pieces-nine-couplings-fixed-by-nine-masses`
+- `the-complete-lagrangian-density-of-the-standard-model`
+- `the-complete-action-of-the-standard-model-the-integral-of-the-density`
+- `the-lagrangian-and-the-central-scalar-field`
+- `the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields`
+- `the-nonlinear-sigma-model-in-biquaternionic-form`
+- `the-skyrme-model-and-the-topological-baryon-in-biquaternionic-form`
+- `the-axion-and-the-peccei-quinn-mechanism-in-biquaternionic-form`
+- `the-w-and-z-bosons-in-biquaternionic-form`
+- `the-stueckelberg-mechanism-in-biquaternionic-form`
+- `the-majorana-equation-in-biquaternionic-form`
+- `the-higgs-mechanism-in-biquaternionic-form`
+- `electroweak-symmetry-breaking-the-doublet-the-potential-and-the-vector-boson-masses`
+- `goldstones-theorem-in-biquaternionic-form`
+- `the-strong-force-on-a-trajectory-the-chromatic-wong-equation-and-the-precession-of-colour`
+- `the-weak-force-in-biquaternionic-form`
+- `the-generating-functional-of-the-standard-model-sources-fixing-the-ghosts-and-the-angle`
+- `the-connected-functional-of-the-standard-model-the-propagator-table-and-the-tree-level-amplitude`
+- `the-yang-mills-path-integral-and-the-faddeev-popov-procedure-in-biquaternionic-form`
+- `lattice-connection-theory-and-the-biquaternion-path-integral`
+- `continuum-yang-mills-without-a-measure-correlations-reconstruction-and-the-subsequential-limit`
+- `wilson-loops-in-biquaternionic-form`
+- `the-quantum-apparatus-of-the-electroweak-particular-cases-five-propagators-four-ghost-pairs-and-one-parameter`
+- `the-parton-model-and-deep-inelastic-scattering`
+- `jets-the-qcd-cross-section-and-the-infrared-structure`
+- `the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form`
+- `the-neutron-in-biquaternionic-form`
+- `hadron-structure-from-qcd-the-bound-state-problem`
+- `the-proton-in-biquaternionic-form`
+- `the-seesaw-mechanism-and-majorana-mass-in-biquaternionic-form`
+
+### Shard 15.3 — 50 articles, lines 103 to 152
+
+- `the-electric-dipole-moment-and-the-biquaternion-anti-hermitian-structure`
+- `the-ckm-matrix-and-cp-violation-in-biquaternionic-form`
+- `the-pmns-matrix-and-lepton-mixing`
+- `meson-mixing-rare-decays-and-the-unitarity-triangle-as-a-closure-test`
+- `the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add`
+- `asymptotic-freedom-and-the-running-of-the-strong-coupling`
+- `the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter`
+- `the-effective-action-of-the-standard-model-1pi-the-smeft-tower-and-the-quantum-equation-of-motion`
+- `the-effective-potential-and-the-coleman-weinberg-mechanism-in-biquaternionic-form`
+- `the-loop-induced-pieces-the-tree-level-census-omits`
+- `what-the-list-omits-ghosts-the-theta-term-neutrino-mass-and-gravity`
+- `the-threshold-scales`
+- `the-heavy-sector-below-its-threshold-decoupling-matching-and-the-one-loop`
+- `the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model`
+- `the-fujikawa-method-and-the-path-integral-anomaly-in-biquaternionic-form`
+- `the-su3-block-fluid-of-the-chiral-condensate-three-densities-eight-vorticities-and-six-constraints`
+- `the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities`
+- `the-strong-sector-thermodynamics-the-block-chart-the-trace-anomaly-and-the-free-energy-that-waits`
+- `the-electroweak-sector-thermodynamics-the-doublet-chart-the-two-charges-and-the-free-energy-the-sector-does-not-write`
+- `the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds`
+- `the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case`
+- `the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon`
+- `the-lagrangian-and-quantum-chromodynamics-the-triplet-the-octet-and-the-feynman-rules`
+- `the-lagrangian-and-the-nonlinear-sigma-model`
+- `the-chiral-theory-and-the-lagrangian-the-pion-and-the-decay-constant`
+- `the-lagrangian-and-the-skyrme-model`
+- `the-lagrangian-and-the-axion`
+- `the-lagrangian-and-the-w-and-z-bosons`
+- `the-lagrangian-and-the-weak-force`
+- `the-lagrangian-and-the-stueckelberg-mechanism`
+- `the-lagrangian-and-the-electroweak-theory`
+- `the-lagrangian-and-the-higgs-field`
+- `two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget`
+- `the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi`
+- `every-resonance-is-infinitely-narrow-the-width-the-corner-deletes`
+- `relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-loop-cut-alone-the-amplitude-that-varies-slowly-and-the-ledger-that-does-not-move`
+- `relativistic-mechanics-from-the-dirac-wave`
+- `the-null-four-momentum`
+- `the-non-quantum-limit-of-the-biquaternion-model`
+- `the-quantum-apparatus-of-a-non-quantum-vector-field-the-greens-function-without-a-loop`
+- `the-classical-spin-one-fluid-the-proca-current-the-stiff-equation-of-state-and-the-constraint`
+- `the-classical-spin-one-thermodynamics-a-stress-without-a-state`
+- `the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit`
+- `the-dirac-equation-in-the-non-quantum-limit`
+- `the-quantum-apparatus-of-a-non-quantum-spinor-a-classical-propagator-and-no-fermi-sea`
+- `the-classical-spin-half-fluid-continuity-the-lorentz-force-and-the-bmt-spin-transport`
+- `the-klein-gordon-equation-in-the-non-quantum-limit`
+- `the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust`
+- `the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s`
+- `the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold`
+
+### Shard 15.4 — 50 articles, lines 153 to 202
+
+- `the-muon-at-gamma-equals-twenty-nine-point-three-one-coordinate-two-verdicts`
+- `spin-1-2-quantum-physics-in-biquaternionic-form`
+- `exercise-spin-precession-in-a-magnetic-field`
+- `the-stern-gerlach-experiment-in-biquaternionic-form`
+- `magnetic-resonance-and-rabi-oscillations-in-biquaternionic-form`
+- `spin-squeezing-and-the-tavis-cummings-model-in-biquaternionic-form`
+- `the-lagrangian-and-the-schrodinger-equation`
+- `the-schrodinger-equation-in-biquaternionic-form`
+- `the-schrodinger-equation-in-biquaternionic-polar-variables`
+- `the-fourier-transform-and-the-schrodinger-equation-in-biquaternionic-form`
+- `the-path-integral-and-the-schrodinger-equation-in-biquaternionic-form`
+- `the-free-particle-and-wave-packets-in-biquaternionic-form`
+- `the-harmonic-oscillator-in-biquaternionic-form`
+- `one-dimensional-scattering-in-biquaternionic-form`
+- `the-unstable-state-and-the-complex-energy-pole-in-biquaternionic-form`
+- `the-coulomb-path-integral-and-the-duru-kleinert-transformation-in-biquaternionic-form`
+- `the-lagrangian-and-the-pauli-equation`
+- `the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift`
+- `two-second-order-forms-from-one-dirac-equation-where-the-half-comes-from`
+- `nine-carriers-have-a-thomas-half-and-three-do-not-the-corner-that-needs-a-rest-frame`
+- `non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into`
+- `the-schrodinger-equation-in-the-non-quantum-limit`
+- `the-non-quantum-limit-of-the-action-principle-and-the-lagrangian`
+- `similitudes-between-the-poisson-bracket-and-the-quantum-commutator`
+- `hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form`
+- `the-quantum-apparatus-of-a-classical-elastic-solid-normal-modes-without-quanta`
+- `the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds`
+- `the-galilean-vector-fluid-the-displacement-rate-as-a-velocity-the-strain-as-a-stress-and-the-two-speeds`
+- `the-galilean-spin-one-thermodynamics-kinematics-that-enters-no-gibbs-relation`
+- `the-quantum-apparatus-of-a-classical-magnetic-moment-precession-without-a-path-integral`
+- `larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form`
+- `the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form`
+- `the-galilean-spin-half-thermodynamics-the-intrinsic-moment-and-the-only-thermal-law-the-band-owns`
+- `the-quantum-apparatus-of-classical-mechanics-the-action-without-an-amplitude`
+- `the-classical-free-particle-and-inertial-frames-in-biquaternionic-form`
+- `the-classical-harmonic-oscillator-and-the-two-sector-structure-in-biquaternionic-form`
+- `the-central-scalar-limit-of-classical-mechanics-in-biquaternionic-form`
+- `central-forces-and-the-classical-kepler-problem-in-biquaternionic-form`
+- `the-classical-coulomb-problem-and-its-hidden-so4-symmetry-in-biquaternionic-form`
+- `the-foucault-pendulum-and-classical-holonomy-in-biquaternionic-form`
+- `z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem`
+- `the-eikonal-of-four-carriers-one-phase-and-three-transport-rules`
+- `the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge`
+- `bohr-sommerfeld-survives-twice-the-two-actions-whose-expansion-terminates`
+- `fifty-nine-and-one-what-the-cut-removes-and-what-it-cannot-bound`
+- `matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter`
+- `fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter`
+- `entanglement-at-one-over-n-to-zero-what-the-fluid-keeps-and-the-field-loses`
+- `the-fluid-carries-no-colour-why-the-large-n-limit-forgets-the-index`
+- `three-is-not-an-approximation-the-only-count-no-experiment-can-move`
 
