@@ -460,3 +460,140 @@ directories, `git status` is clean, and the per-shard report is written.
 - `thirteen-refusals-thirteen-counts`
 - `the-static-corner-used-and-never-named`
 
+## Category 5 — Primordial Model Force-Free, 27 articles, 1 shard
+
+**Thirteen of the forty entries in this menu section are the parent's,** already on shards 4.1 and 4.2 and excluded here: the SU(4) premise, the content, the census, the complete Lagrangian, the force law, the generating functional, the effective action, the coupling, no-confinement, the one-loop potential, BRST, the informational sector, the particular cases. **Do not migrate them from this shard.**
+
+### Shard 5.1 — 27 articles, lines 1 to 27
+
+- `origin-of-the-model-the-force-free-value`
+- `the-fields-and-admissible-terms-of-the-case-with-no-force`
+- `the-particular-case-with-no-force-above-vr-fifteen-constants-to-fourteen-and-no-proca-equation`
+- `the-field-equations-of-the-case-with-no-force-fifteen-free-connections-one-matrix-wave-equation-and-sixteen-massless-weyl-systems`
+- `the-solutions-of-the-case-with-no-force`
+- `the-applications-of-the-case-with-no-force`
+- `the-force-on-a-trajectory-in-the-case-with-no-force`
+- `the-promotion-of-the-case-with-no-force`
+- `the-chain-of-the-case-with-no-force`
+- `the-feynman-rules-at-g-four-zero-two-vertex-types-fifteen-free-ghosts-and-no-ward-identity`
+- `the-regulator-and-the-subtraction-of-the-case-with-no-force`
+- `the-one-loop-coefficient-of-the-case-with-no-force`
+- `what-the-coefficient-is-for-in-the-case-with-no-force`
+- `the-effective-theory-of-the-case-with-no-force`
+- `anomalies-and-anomaly-cancellation`
+- `the-gauge-identity-the-anomaly-and-the-axioms-of-the-case-with-no-force`
+- `the-fluid-equations-of-the-case-with-no-force-fifteen-passive-vorticities-one-decoupled-frame-and-fifteen-ordinary-continuities`
+- `the-case-with-no-force-thermodynamics-two-decoupled-baths-and-a-trace-the-coupling-never-entered`
+- `the-informational-sector-in-the-case-with-no-force`
+- `origin-of-the-model-the-de-gauging`
+- `the-neighbouring-objects-of-the-case-with-no-force`
+- `the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves`
+- `the-improvement-was-on-the-wrong-background`
+- `the-gauge-loop-is-absent-not-small`
+- `the-corner-that-was-made-of-the-coupling`
+- `the-fugacity-that-varies-nothing`
+- `the-bound-that-becomes-zero`
+
+## Category 6 — Primordial Model Traceless-Yukawa, 26 articles, 1 shard
+
+### Shard 6.1 — 26 articles, lines 1 to 26
+
+- `origin-of-the-model-the-traceless-yukawa-value`
+- `the-fields-and-admissible-terms-of-the-traceless-yukawa-case`
+- `the-density-and-the-action-of-the-traceless-yukawa-case`
+- `the-field-equation-of-the-traceless-yukawa-case`
+- `the-traceless-yukawa-the-mass-matrix-the-factor-three-and-the-trace-that-does-not-enter`
+- `the-applications-of-the-traceless-yukawa-case`
+- `the-force-on-a-trajectory-in-the-traceless-yukawa-case`
+- `the-promotion-of-the-traceless-yukawa-case`
+- `the-chain-of-the-traceless-yukawa-case`
+- `the-diagram-and-the-cross-section-of-the-traceless-yukawa-case`
+- `the-regulator-and-the-subtraction-of-the-traceless-yukawa-case`
+- `the-one-loop-coefficient-of-the-traceless-yukawa-case`
+- `what-the-coefficient-is-for-in-the-traceless-yukawa-case`
+- `the-effective-theory-of-the-traceless-yukawa-case`
+- `the-gauge-identity-the-anomaly-and-the-axioms-of-the-traceless-yukawa-case`
+- `the-fluid-equations-of-the-traceless-yukawa-case`
+- `the-thermodynamics-of-the-traceless-yukawa-case`
+- `the-informational-sector-in-the-traceless-yukawa-case`
+- `the-neighbouring-objects-of-the-traceless-yukawa-case`
+- `the-particular-cases-of-the-traceless-yukawa-case`
+- `the-deleted-row-is-invisible-where-the-numbers-are-taken`
+- `not-a-correction-a-term`
+- `the-radius-that-moves-with-the-trace`
+- `the-potential-the-row-never-entered`
+- `the-spectrum-that-does-not-translate`
+- `independent-at-every-order`
+
+## Category 7 — Primordial Model Massless-Traceless, 32 articles, 1 shard
+
+### Shard 7.1 — 32 articles, lines 1 to 32
+
+- `origin-of-the-model-the-massless-traceless-value`
+- `the-fields-and-admissible-terms-of-the-massless-traceless-case`
+- `the-density-and-the-action-of-the-massless-traceless-case`
+- `the-field-equation-of-the-massless-traceless-case`
+- `the-solutions-of-the-massless-traceless-case`
+- `the-applications-of-the-massless-traceless-case`
+- `the-force-on-a-trajectory-in-the-massless-traceless-case`
+- `the-promotion-of-the-massless-traceless-case`
+- `the-chain-of-the-massless-traceless-case`
+- `the-diagram-and-the-cross-section-of-the-massless-traceless-case`
+- `the-regulator-and-the-subtraction-of-the-massless-traceless-case`
+- `the-one-loop-coefficient-of-the-massless-traceless-case`
+- `what-the-coefficient-is-for-in-the-massless-traceless-case`
+- `the-effective-theory-of-the-massless-traceless-case`
+- `the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-traceless-case`
+- `the-fluid-equations-of-the-massless-traceless-case`
+- `the-thermodynamics-of-the-massless-traceless-case`
+- `the-informational-sector-in-the-massless-traceless-case`
+- `the-neighbouring-objects-of-the-massless-traceless-case`
+- `the-particular-cases-of-the-massless-traceless-case-the-deletion-lattice-and-the-point-not-limit-rule`
+- `the-classical-limit-keeps-the-spectrum-and-loses-the-condensate`
+- `the-error-bar-is-the-loops-not-the-deletions`
+- `a-remainder-becomes-a-cause`
+- `the-corner-that-lost-its-length`
+- `nine-marginal-and-one-relevant`
+- `two-thresholds-become-one`
+- `the-corner-the-case-already-is`
+- `the-screening-length-without-the-regime`
+- `the-limit-with-no-small-parameter-at-the-vacuum`
+- `sixty-one-of-sixty-two`
+- `six-corners-carry-a-mass-and-no-two-die-alike`
+- `three-corners-never-mention-a-mass`
+
+## Category 8 — Primordial Model Massless-Scalar, 30 articles, 1 shard
+
+### Shard 8.1 — 30 articles, lines 1 to 30
+
+- `origin-of-the-model-the-massless-scalar-value`
+- `the-fields-and-admissible-terms-of-the-massless-scalar-case`
+- `the-density-and-the-action-of-the-massless-scalar-case`
+- `the-field-equation-of-the-massless-scalar-case`
+- `the-solutions-of-the-massless-scalar-case`
+- `the-applications-of-the-massless-scalar-case`
+- `the-force-on-a-trajectory-in-the-massless-scalar-case`
+- `the-promotion-of-the-massless-scalar-case`
+- `the-chain-of-the-massless-scalar-case`
+- `the-diagram-and-the-cross-section-of-the-massless-scalar-case`
+- `the-regulator-and-the-subtraction-of-the-massless-scalar-case`
+- `the-one-loop-coefficient-of-the-massless-scalar-case`
+- `what-the-coefficient-is-for-in-the-massless-scalar-case`
+- `the-effective-theory-of-the-massless-scalar-case`
+- `the-gauge-identity-the-anomaly-and-the-axioms-of-the-massless-scalar-case`
+- `the-fluid-equations-of-the-massless-scalar-case`
+- `the-thermodynamics-of-the-massless-scalar-case`
+- `the-informational-sector-in-the-massless-scalar-case`
+- `the-neighbouring-objects-of-the-massless-scalar-case`
+- `the-particular-cases-of-the-massless-scalar-case-the-scalar-branch-the-corners-and-the-scale-invariant-points`
+- `the-corner-that-restores-the-symmetry-the-case-exists-to-break`
+- `nothing-at-tree-level-to-approximate`
+- `one-point-eight-five-per-cent-of-nothing`
+- `the-length-that-exists-only-because-of-the-loop`
+- `nine-marginal-and-no-relevant`
+- `the-transmutation-that-is-not-the-instanton`
+- `zero-over-zero`
+- `no-temperature-can-fail-the-inequality`
+- `the-limit-that-fails-where-the-answer-is-least-determined`
+- `sixty-two-of-sixty-two`
+
