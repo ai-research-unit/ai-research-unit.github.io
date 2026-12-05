@@ -45,8 +45,15 @@ directories, `git status` is clean, and the per-shard report is written.
 | 5.1 | Primordial Model Force-Free | 27 | running |
 | 6.1 | Primordial Model Traceless-Yukawa | 26 | running |
 | 7.1 | Primordial Model Massless-Traceless | 32 | running |
-| 8.1 | Primordial Model Massless-Scalar | 30 | **blocked, concurrency cap** |
-| | | **532** | |
+| 8.1 | Primordial Model Massless-Scalar | 30 | running |
+| 9.1 + 10.1 | Degenerate-Scalar + No-Scalar, one agent | 58 | running |
+| 11.1 | Standard Model Force-Free | 53 | running |
+| 12.1 | Quantum Chromodynamics | 58 | running |
+| 13.1 | Quantum Electrodynamics | 96 | running |
+| 14.1 | Gravity and Cosmology | 47 | running |
+| | | **844** | |
+| — | Standard Model (parent), 202 fresh articles | 202 | **unassigned** |
+| | | **1046** | |
 
 ## Category 1 — 48 articles, 1 shard(s)
 
