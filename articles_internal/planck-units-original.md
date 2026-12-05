@@ -6,7 +6,7 @@ Internal working note, 2026-12-05. The companion to *Planck Units: The Conventio
 
 **What this note is.** Planck's natural units as he defined them in 1899: length, mass, time and temperature built from $c$, $G$ and $h$. The set that *Conventions* states is the later reduced set, built from $h/(2\pi)$ instead of $h$. The two differ by $\sqrt{2\pi}$ in every scale that carries the action, and the difference is not a rewriting: it is a choice of which equality defines the scale.
 
-**Why it is not pedantry.** A factor of $\sqrt{2\pi}$ on a length is invisible in a table with two significant figures and fatal in a claim such as "the Planck length is the Compton wavelength of the Planck mass". Under $h$ that sentence is exactly true of the plain Compton wavelength; under $h/(2\pi)$ it is true only of the reduced one, and the plain one is $2\pi$ times longer. The corpus writes $2\pi$ out at every step and never hides it in a letter, so it is the corpus, of all places, that must keep its Planck set straight.
+**Why it is not pedantry.** A factor of $\sqrt{2\pi}$ on a length survives in a table with two significant figures ($1.6$ against $4.1$) but disappears in the order of magnitude $10^{-35}\ \mathrm{m}$ by which Planck scales are usually quoted, and it is fatal in a claim such as "the Planck length is the Compton wavelength of the Planck mass". Under $h$ that sentence is exactly true of the plain Compton wavelength; under $h/(2\pi)$ it is true only of the reduced one, and the plain one is $2\pi$ times longer. The corpus writes $2\pi$ out at every step and never hides it in a letter, so it is the corpus, of all places, that must keep its Planck set straight.
 
 **Contents.** Sec. 1 Provenance; Sec. 2 The definitions; Sec. 3 The numbers; Sec. 4 What the set asserts; Sec. 5 Why the reduced set took over; Sec. 6 The ledger; Sec. 7 The third candidate; Sec. 8 Which set this corpus uses; Sec. 9 The audit; Sec. 10 Summary.
 
@@ -14,13 +14,13 @@ Internal working note, 2026-12-05. The companion to *Planck Units: The Conventio
 
 **The paper.** Max Planck, "Ueber irreversible Strahlungsvorgaenge", *Sitzungsberichte der Koeniglich Preussischen Akademie der Wissenschaften zu Berlin* **5** (1899) 440-480. At the end of it he proposes units of length, mass, time and temperature that depend on no terrestrial body.
 
-**The constants he had in hand.** The two constants of the radiation law, which he wrote $a$ and $b$, together with the gravitational constant, which he wrote $f$. In the notation that settled after 1900 those two constants are $k_B$ and $h$. So "Planck's units are built from $c$, $G$, $h$ and $k_B$" is a statement in later letters about constants he already had.
+**The constants he had in hand.** The two constants of the radiation law, which he wrote $a$ and $b$, together with the gravitational constant, which he wrote $f$. In the notation that settled after 1900 the pair is $h$ and $k_B$. So "Planck's units are built from $c$, $G$, $h$ and $k_B$" is a statement in later letters about constants he already had.
 
 **It is one year early.** The paper is 1899; the quantum hypothesis is December 1900. The action constant entered through the Wien approximation to the black-body law, before it had a quantum to belong to.
 
 **The claim he made for the units.** That units so built are independent of special bodies or substances and therefore keep their meaning *for all times and for all, including extraterrestrial and non-human, cultures*  -  the sentence that makes them natural rather than conventional. It is a metrological claim, not a quantum one, and it survives the later quantum reading unchanged.
 
-**He used no barred letter, and could not have.** The barred symbol for $h/(2\pi)$ was introduced by Dirac in 1926, in the paper that put the emission and absorption of radiation into quantum-field form; this corpus does not write it at all. The quantity $h/(2\pi)$ is older than the symbol  -  it is the unit of angular momentum in Bohr's 1913 quantization  -  but in 1899 neither the quantity nor the letter was in play. Planck's action constant is $h$, whole.
+**He used no barred letter, and could not have.** The barred symbol for $h/(2\pi)$ was introduced by Dirac in a paper received in December 1926 and published in 1927, the one that put the emission and absorption of radiation into quantum-field form; this corpus does not write it at all. The quantity $h/(2\pi)$ is older than the symbol  -  it is the unit of angular momentum in Bohr's 1913 quantization  -  but in 1899 neither the quantity nor the letter was in play. Planck's action constant is $h$, whole.
 
 **Hence the historical fact this note records.** The Planck scales of the modern literature are not Planck's. His definitions differ from them by a factor of $\sqrt{2\pi}$, because the modern definitions use $h/(2\pi)$ where he used $h$. The modern set is the reduced set; his is the original one.
 
@@ -34,7 +34,7 @@ t_P=\sqrt{\frac{hG}{c^{5}}},\qquad
 m_P=\sqrt{\frac{hc}{G}} .
 $$
 
-**The rest of the set follows from these and from the constants, with no new choice.**
+**The rest of the set follows from these and from the constants.** Planck's own four are length, mass, time and temperature; $E_P$, $f_P$, $\nu_P$ and $p_P$ are those four read through $c$ and $h$, and the charge row is the one addition, since a charge scale needs $\epsilon_0$ and 1899 had no use for it. The addition costs nothing here: $q_P$ appears only in the ledger's charge row.
 
 $$
 E_P=m_Pc^{2}=\sqrt{\frac{hc^{5}}{G}},\qquad
@@ -70,7 +70,7 @@ and the same division for $t$, $E$, $T$, $p$ and $q$. Speeds, forces, powers and
 
 ## 3. The Numbers
 
-**The two sets side by side, computed with the 2019 SI values of the constants.** The ratio is $\sqrt{2\pi}=2.506\,628\,275$ in every row that carries $h$.
+**The two sets side by side, computed with the 2019 SI values of the constants.** The ratio of each single scale is $\sqrt{2\pi}=2.506\,628\,275$; the two composites in the last rows take products of scales and are explained below. The $\sqrt{2\pi}$ is not $2\pi$: it is the square root of the action ratio $h/(h/2\pi)$, and confusing the two is the commonest error in reading such a table.
 
 | Quantity | Original ($h$) | Reduced ($h/(2\pi)$) |
 |---|---|---|
@@ -173,13 +173,15 @@ The mass wave number is the same number only up to the phase convention: $\nu_m 
 
 **Two lengths can be equated, and the factor in front of the gravitational radius is $1$, $2\pi$ or $2$.** Writing the imposed equality as $\lambda_C=\kappa\,Gm/c^{2}$ fixes the mass and the length:
 
-| Imposed | $\kappa$ | Mass | $Gm/c^{2}$ | Name |
-|---|---|---|---|---|
-| $\lambda_C=Gm/c^{2}$ | $1$ | $\sqrt{hc/G}$ | $l_P$ | original, Planck 1899 |
-| $\lambda_C=2\pi\,Gm/c^{2}$ | $2\pi$ | $\sqrt{hc/(2\pi G)}$ | $l^{\mathrm{red}}_P$ | reduced, the modern default |
-| $\lambda_C=2\,Gm/c^{2}$ | $2$ | $\sqrt{hc/(2G)}$ | $\sqrt{\pi}\,l^{\mathrm{red}}_P$ | the wave spans the horizon |
+| Imposed | $\kappa$ | Mass | $\lambda_C$ | $Gm/c^{2}$ | Name |
+|---|---|---|---|---|---|
+| $\lambda_C=Gm/c^{2}$ | $1$ | $\sqrt{hc/G}$ | $l_P$ | $l_P$ | original, Planck 1899 |
+| $\lambda_C=2\pi\,Gm/c^{2}$ | $2\pi$ | $\sqrt{hc/(2\pi G)}$ | $2\pi\,l^{\mathrm{red}}_P$ | $l^{\mathrm{red}}_P$ | reduced, the modern default |
+| $\lambda_C=2\,Gm/c^{2}$ | $2$ | $\sqrt{hc/(2G)}$ | $2\sqrt{\pi}\,l^{\mathrm{red}}_P$ | $\sqrt{\pi}\,l^{\mathrm{red}}_P$ | the wave equals the horizon radius |
 
-**The third row is not Planck's and is not anyone's.** It equates the Compton wavelength to the Schwarzschild radius instead of the gravitational radius, giving $m=\sqrt{hc/(2G)}=3.857\,629\times10^{-8}\ \mathrm{kg}$ and a wavelength of $5.729\,475\times10^{-35}\ \mathrm{m}$, which is $2\sqrt{\pi}$ times the reduced Planck length and $\sqrt{2}$ times the original. It has a reading  -  the wave is exactly one horizon across  -  but it is a different coincidence from Planck's, and calling its mass *the* Planck mass would be a fourth convention.
+**The two length columns differ by the same $\kappa$, and the name belongs to the set, not to the wavelength.** Only in the first row are the two columns equal. In the second the gravitational radius is the reduced Planck length and the Compton wavelength is $2\pi$ times it; in the third the gravitational radius is $\sqrt{\pi}$ reduced Planck lengths and the wavelength is twice that. A reader who checks the middle row against Sec. 4 will find the same $2\pi$ there and not a discrepancy.
+
+**The third row is not Planck's and is not anyone's.** It equates the Compton wavelength to the Schwarzschild radius instead of the gravitational radius, giving $m=\sqrt{hc/(2G)}=3.857\,629\times10^{-8}\ \mathrm{kg}$ and a wavelength of $5.729\,475\times10^{-35}\ \mathrm{m}$, which is $2\sqrt{\pi}$ times the reduced Planck length and $\sqrt{2}$ times the original. It has a reading  -  the wavelength equals the Schwarzschild radius, so the wave reaches the horizon and stops halfway through it  -  but it is a different coincidence from Planck's, and calling its mass *the* Planck mass would be a fourth convention.
 
 **The middle row is the one in use, and it is the one with the $2\pi$ in the definition.** Read as a statement about a wavelength it says that a length divided into $2\pi$ equal arcs matches the gravitational radius; read as a statement about phase it says that one radian of the Compton wave matches it. That is the same relocation of $2\pi$ as the ledger records.
 
@@ -205,7 +207,7 @@ The mass wave number is the same number only up to the phase convention: $\nu_m 
 1. $p_Pl_P/h$ and $E_Pt_P/h$ are each $1$ to twelve digits, in the original set. In the reduced set they are $1/(2\pi)$.
 2. $l_P/m_P=G/c^{2}$ to machine precision, in both sets  -  the identity is normalization-independent, which is why it cannot be used to tell them apart.
 3. $\lambda_C(m_P)/l_P=1$ and $r_s(m_P)/l_P=2$ in the original set; $\lambda_C(m_P)/l_P=2\pi$ in the reduced set.
-4. The ratio of every action-carrying scale between the sets is $\sqrt{2\pi}=2.506\,628\,275$ to nine digits; the ratio of $c$, $F_P$ and $E_P/t_P= c^{5}/G$ between the sets is $1$.
+4. The ratio of every single action-carrying scale between the sets is $\sqrt{2\pi}=2.506\,628\,275$ to nine digits; the density ratio is $1/(2\pi)$ and the acceleration ratio $1/\sqrt{2\pi}$, as the products of scales require; the ratio of $c$, $F_P$ and $E_P/t_P=c^{5}/G$ between the sets is $1$.
 5. $e/q_P$ is $\sqrt{\alpha/(2\pi)}$ in the original set and $\sqrt{\alpha}$ in the reduced one, with $\alpha=7.297\,352\,6\times10^{-3}$ in both.
 6. The black-hole coefficient $k_BA/(4l_P^{2})$ is $\pi/2$ per original Planck area and $1/4$ per reduced one.
 7. The barred letter occurs zero times in this note.
@@ -225,7 +227,7 @@ The mass wave number is the same number only up to the phase convention: $\nu_m 
 ## Further Reading
 
 - M. Planck, "Ueber irreversible Strahlungsvorgaenge", *Sitzungsber. Kgl. Preuss. Akad. Wiss. Berlin* **5** (1899) 440-480. The proposal is in its closing pages, together with the universality sentence.
-- P. A. M. Dirac, "The quantum theory of the emission and absorption of radiation", *Proc. R. Soc. A* **114** (1927) 243. The paper introduces the barred letter, standing for $h/(2\pi)$.
+- P. A. M. Dirac, "The quantum theory of the emission and absorption of radiation", *Proc. R. Soc. A* **114** (1927) 243; received 2 December 1926. The paper introduces the barred letter, standing for $h/(2\pi)$.
 - N. Bohr, "On the constitution of atoms and molecules", *Phil. Mag.* **26** (1913) 1. Angular momentum in units of $h/(2\pi)$, ten years before the symbol.
 - *Planck Units: The Conventions*  -  the reduced set, stated once, with the working table and the residues.
 - *Migration to Planck Ratios: Step One, the Procedure*  -  the procedure that applies the scales.
