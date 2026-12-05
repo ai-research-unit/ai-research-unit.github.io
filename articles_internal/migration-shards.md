@@ -634,3 +634,349 @@ directories, `git status` is clean, and the per-shard report is written.
 - `the-limit-that-fails-where-the-answer-is-least-determined`
 - `sixty-two-of-sixty-two`
 
+## Category 9 — Primordial Model Degenerate-Scalar, 29 articles
+
+### Shard 9.1 — 29 articles, lines 1 to 29
+
+- `origin-of-the-model-the-degenerate-scalar-value`
+- `the-fields-and-admissible-terms-of-the-degenerate-scalar-case`
+- `the-density-and-the-action-of-the-degenerate-scalar-case`
+- `the-field-equation-of-the-degenerate-scalar-case`
+- `the-solutions-of-the-degenerate-scalar-case`
+- `the-applications-of-the-degenerate-scalar-case`
+- `the-force-on-a-trajectory-in-the-degenerate-scalar-case`
+- `the-promotion-of-the-degenerate-scalar-case`
+- `the-chain-of-the-degenerate-scalar-case`
+- `the-diagram-and-the-cross-section-of-the-degenerate-scalar-case`
+- `the-regulator-and-the-subtraction-of-the-degenerate-scalar-case`
+- `the-one-loop-coefficient-of-the-degenerate-scalar-case`
+- `what-the-coefficient-is-for-in-the-degenerate-scalar-case`
+- `the-effective-theory-of-the-degenerate-scalar-case`
+- `the-gauge-identity-the-anomaly-and-the-axioms-of-the-degenerate-scalar-case`
+- `the-fluid-equations-of-the-degenerate-scalar-case`
+- `the-thermodynamics-of-the-degenerate-scalar-case`
+- `the-informational-sector-in-the-degenerate-scalar-case`
+- `the-neighbouring-objects-of-the-degenerate-scalar-case`
+- `the-particular-cases-of-the-degenerate-scalar-case-the-scalar-branch-the-corners-and-the-point-not-limit-rule`
+- `the-corner-that-cannot-see-what-decides-its-question`
+- `one-number-two-objects`
+- `the-corner-that-prints-one-number-sixteen-times`
+- `the-relevant-operator-the-ceiling-left-standing`
+- `the-source-that-is-largest-where-the-formula-fails`
+- `the-sign-the-loop-supplies`
+- `the-corner-that-is-exactly-one`
+- `the-parameter-the-answer-splits`
+- `the-count-that-answers-to-one-row`
+
+## Category 10 — Primordial Model No-Scalar, 29 articles
+
+### Shard 10.1 — 29 articles, lines 1 to 29
+
+- `origin-of-the-model-the-no-scalar-value`
+- `the-fields-and-admissible-terms-of-the-no-scalar-case`
+- `the-density-and-the-action-of-the-no-scalar-case`
+- `the-field-equation-of-the-no-scalar-case`
+- `the-solutions-of-the-no-scalar-case`
+- `the-applications-of-the-no-scalar-case`
+- `the-force-on-a-trajectory-in-the-no-scalar-case`
+- `the-promotion-of-the-no-scalar-case`
+- `the-chain-of-the-no-scalar-case`
+- `the-diagram-and-the-cross-section-of-the-no-scalar-case`
+- `the-regulator-and-the-subtraction-of-the-no-scalar-case`
+- `the-one-loop-coefficient-of-the-no-scalar-case`
+- `what-the-coefficient-is-for-in-the-no-scalar-case`
+- `the-effective-theory-of-the-no-scalar-case`
+- `the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case`
+- `the-fluid-equations-of-the-no-scalar-case`
+- `the-thermodynamics-of-the-no-scalar-case`
+- `the-informational-sector-in-the-no-scalar-case`
+- `the-neighbouring-objects-of-the-no-scalar-case`
+- `the-particular-cases-of-the-no-scalar-case-pure-yang-mills-the-free-layer-the-chiral-limit-and-the-theta-zero-case`
+- `the-case-whose-dynamics-is-classical-and-whose-scale-is-not`
+- `the-instanton-that-survives-as-a-solution-and-not-as-a-weight`
+- `the-denominator-is-imported`
+- `the-ceiling-that-coincides-with-the-lagrangian`
+- `the-three-expansions-the-case-does-not-have`
+- `the-scale-generated-outside-the-case`
+- `the-case-that-decouples-and-cannot-name-it`
+- `the-ratio-with-no-operands`
+- `the-count-that-the-loop-cannot-change`
+
+**Shards 9.1 and 10.1 go to one agent,** 58 articles, the two cases in sequence: the degenerate scalar and the case with no scalar. They are the last two case studies of the primordial model and they share an author's notation; one agent keeps the ratio choices consistent between them.
+
+## Category 11 — Standard Model Force-Free, 53 articles, 1 shard
+
+**One of the fifty-four entries in this section is cited from elsewhere,** `origin-of-the-model-the-de-gauging`, which also appears in Category 6 and is on shard 6.1. It is excluded here.
+
+### Shard 11.1 — 53 articles, lines 1 to 53
+
+- `a-particular-case-of-the-smeft-lagrangian-dimension-four-the-coupling-blind-tower-and-why-the-truncation-comes-first`
+- `the-fields-and-admissible-terms-of-the-free-layer`
+- `the-symmetry-group-su1-of-the-force-free-case`
+- `the-density-and-the-action-of-the-free-layer`
+- `the-field-equation-of-the-free-layer-proca-maxwell-dirac-and-klein-gordon`
+- `the-force-free-trajectory-the-guidance-equation-with-no-connection`
+- `the-promotion-of-the-free-fields-four-canonical-quantisations-and-two-statistics`
+- `the-free-fields-second-quantisation-the-field-operator-and-the-fock-space`
+- `the-chain-of-the-free-layer-the-gaussian-functional-and-the-four-propagators`
+- `the-empty-diagram-the-free-s-matrix-and-why-there-is-no-cross-section`
+- `the-free-regulator-the-vacuum-energy-and-the-casimir-difference`
+- `the-zero-coefficient-why-the-free-layer-has-no-beta-function`
+- `no-running-what-the-free-layer-cannot-measure`
+- `the-free-effective-theory-the-leading-term-and-the-interaction-sized-error`
+- `the-free-gauge-structure-invariance-without-a-vertex`
+- `the-free-fluids-three-charts-and-no-source`
+- `the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source`
+- `the-free-gases-three-statistics-and-one-temperature`
+- `the-free-thermal-field-the-matsubara-modes-and-the-thermal-propagator`
+- `the-free-entropy-current-local-thermal-equilibrium-without-collisions`
+- `the-informational-sector-in-the-force-free-layer-one-carrier-no-charge-and-the-cut`
+- `wave-particle-duality-and-the-fourier-transform`
+- `wave-particle-duality-and-the-count-of-degrees-of-freedom`
+- `wave-particle-duality-and-the-three-positions-of-one-zero`
+- `wave-particle-duality-and-the-weight-of-a-level-set`
+- `the-differentiable-field-one-primary-equation-and-the-linear-sector`
+- `the-three-wavenumbers-of-a-particle`
+- `the-biquaternion-dalembertian-and-its-greens-functions`
+- `helicity-in-biquaternionic-form`
+- `conformal-invariance-and-the-massless-limit-in-biquaternionic-form`
+- `the-free-components-maxwell-proca-dirac-and-klein-gordon`
+- `the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves`
+- `the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory`
+- `the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields`
+- `the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition`
+- `foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not`
+- `the-spin-that-does-not-precess-bmt-with-no-field`
+- `the-corner-with-no-theory-side-number-v-squared-over-four-and-nothing-else`
+- `the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field`
+- `the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner`
+- `nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons`
+- `the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet`
+- `the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix`
+- `interference-without-a-force-what-the-corner-deletes-and-what-survives-it`
+- `the-constraint-that-cannot-be-imposed-g-squared-n-fixed-at-g-equals-zero`
+- `wick-s-theorem-is-the-master-field-factorisation-at-large-n-without-a-diagram`
+- `what-the-counting-counts-when-there-is-nothing-to-count-one-third-and-no-diagrams`
+- `the-many-colour-limit-as-a-case-three-copies-of-every-quark-and-not-a-limit-of-anything`
+- `why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration`
+- `four-corners-on-four-coordinates-the-only-category-without-a-composite`
+- `the-cut-the-couplings-were-doing-why-dimension-six-survives-the-ray-and-not-the-census`
+- `decoupling-without-a-distance-the-corner-that-became-the-premise`
+- `a-corner-needs-a-coupling-one-over-alpha-to-infinity-where-alpha-equals-zero`
+
+## Category 12 — Quantum Chromodynamics, 58 articles, 1 shard
+
+### Shard 12.1 — 58 articles, lines 1 to 58
+
+- `origin-of-the-model-the-strong-projection-and-the-colour-wall`
+- `the-fields-and-admissible-terms-of-qcd-the-octet-the-triplet-and-the-dimension-four-list`
+- `the-density-and-the-action-of-qcd-the-gauge-invariant-terms-and-the-theta-term`
+- `the-field-equation-of-qcd-the-yang-mills-equation-with-a-colour-current`
+- `the-solutions-of-qcd-instantons-the-theta-vacuum-and-the-solitons`
+- `the-applications-of-qcd-the-parton-model-jets-and-hadron-structure`
+- `the-force-on-a-trajectory-in-qcd-the-wong-equation-and-the-limit-of-the-probe`
+- `the-promotion-of-the-gluon-quark-system-mode-expansions-the-gauge-fixed-action-and-the-ghost`
+- `the-chain-of-qcd-the-generating-functional-the-colour-trace-and-the-cross-section`
+- `the-qcd-feynman-rules-four-vertices-three-propagators-and-the-tree-amplitudes`
+- `the-regulator-and-the-subtraction-of-qcd-the-lattice-the-slavnov-taylor-identity-and-the-gribov-question`
+- `the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient`
+- `what-the-coefficient-is-for-in-qcd-the-running-the-scale-and-the-content-meter`
+- `the-effective-theory-of-qcd-chiral-perturbation-theory-the-derivative-cut-and-the-matching-at-the-qcd-scale`
+- `the-gauge-identity-the-anomaly-and-the-axioms-of-qcd`
+- `the-qcd-fluid-the-gluon-quark-and-condensate-charts-and-the-multi-fluid-rule`
+- `the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state`
+- `the-informational-sector-in-qcd-confinement-the-loss-of-partonic-information-and-the-singlet-algebra`
+- `the-neighbouring-objects-of-qcd-the-enlarged-carrier-the-octonions-and-the-primordial-su-4`
+- `fermion-doubling-and-the-nielsen-ninomiya-theorem-in-biquaternionic-form`
+- `dirac-matter-graphene-dirac-cones-and-topological-insulators-in-biquaternionic-form`
+- `anyons-and-braid-statistics-in-biquaternionic-form`
+- `the-gauss-linking-number-is-parity-odd-a-nonzero-link-cannot-be-cp-invariant`
+- `the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-and-heavy-quarks`
+- `the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus`
+- `asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder`
+- `the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order`
+- `the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop`
+- `the-dimension-six-operator-count-tr-f-cubed-and-its-siblings`
+- `the-quark-loop-is-the-whole-difference-what-quenching-removes-from-the-coefficient`
+- `the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s`
+- `colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower`
+- `four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier`
+- `why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy`
+- `the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails`
+- `the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds`
+- `the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess`
+- `wong-s-equation-as-the-thomas-half-s-non-abelian-twin`
+- `static-chromo-coulomb-exact-at-zeroth-order-and-wrong-at-first`
+- `the-factor-of-two-survives-and-the-coefficient-does-not`
+- `the-undamped-colour-plasmon-and-the-eight-directions-it-oscillates-in`
+- `electric-screening-without-magnetic-screening-the-corner-s-one-classical-length`
+- `two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner`
+- `alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy`
+- `the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three`
+- `the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops`
+- `colour-transparency-why-the-singlet-exponentiates-and-the-octet-does-not`
+- `the-planar-limit-and-the-two-small-parameters-at-n-equals-three`
+- `the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three`
+- `the-baryon-as-n-quarks-why-only-one-mass-grows`
+- `the-eta-prime-and-the-anomaly-s-one-over-n-the-ninth-goldstone-that-is-heavy`
+- `what-the-planar-limit-does-not-do-confinement-at-n-equals-three`
+- `dimensional-transmutation-makes-two-coordinates-one`
+- `the-weight-and-the-ambiguity-the-instanton-against-the-renormalon`
+- `the-three-substitutes-and-none-general-symmetry-lattice-and-large-n`
+- `confinement-is-a-statement-about-the-spectrum-not-a-term-of-the-density`
+- `the-chiral-condensate-an-order-parameter-the-corner-produces-and-cannot-compute`
+- `why-the-angle-is-a-parameter-and-not-a-corner`
+
+## Category 13 — Quantum Electrodynamics, 96 articles, 1 shard
+
+### Shard 13.1 — 96 articles, lines 1 to 96
+
+- `electromagnetism-as-a-particular-case-of-the-smeft-lagrangian-the-projection-the-decoupling-and-the-boundary-of-the-category`
+- `the-fields-and-admissible-terms-of-electrodynamics`
+- `the-photon-as-the-unbroken-mixture`
+- `the-field-strength-biquaternion-and-its-invariants`
+- `exercise-duality-rotation-and-the-riemann-silberstein-vector`
+- `the-census-rule-of-electrodynamics-one-charge-matrix-and-the-four-term-list`
+- `the-completeness-of-the-abelian-list-why-no-other-dimension-four-piece-exists`
+- `the-density-and-the-action-of-electrodynamics`
+- `exercise-the-electromagnetic-energy-momentum-tensor`
+- `the-complete-action-of-electrodynamics-the-integral-of-the-density`
+- `the-noether-current-and-the-traceless-stress-tensor-of-electrodynamics`
+- `the-hamiltonian-and-the-constraints-of-electrodynamics-gauss-law-as-a-first-class-constraint`
+- `maxwells-equations-in-the-biquaternionic-formulation`
+- `the-time-harmonic-maxwell-operator-and-the-quaternionic-cauchy-integral`
+- `the-parabolic-dirac-operator-and-the-fourier-reformulation-of-maxwells-equations`
+- `the-cokernel-of-maxwells-symbol-charge-conservation-and-the-second-condition-on-the-cone`
+- `the-lorentz-force-in-biquaternion-form`
+- `exercise-the-electromagnetic-field-of-a-moving-charge`
+- `exercise-the-electromagnetic-field-of-a-uniformly-moving-charge`
+- `the-promotion-of-the-coupled-maxwell-dirac-system-one-substitution-two-statistics-and-the-fock-space`
+- `the-photon-in-biquaternionic-form`
+- `the-fock-space-of-electrodynamics-two-statistics-and-two-transverse-polarisations`
+- `the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section`
+- `the-generating-functional-of-electrodynamics-the-source-the-vacuum-subtraction-and-the-taylor-expansion`
+- `the-two-propagators-of-electrodynamics-the-photon-gauge-parameter-and-the-dirac-inverse`
+- `the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes`
+- `the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation`
+- `crossing-in-electrodynamics-one-amplitude-four-processes`
+- `the-regulator-and-the-subtraction-of-electrodynamics-z-three-the-ward-identity-and-the-beta-function`
+- `the-vector-ward-identity-and-why-the-charge-is-not-renormalised`
+- `the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running`
+- `the-running-of-the-charge-the-thresholds-and-the-piecewise-coupling`
+- `what-the-one-loop-coefficient-is-for-in-electrodynamics`
+- `the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background`
+- `electromagnetism-in-media-the-local-complex-structure-at-work`
+- `the-effective-optical-metric-of-the-local-complex-structure`
+- `exercise-plane-wave-propagation-in-a-medium`
+- `maxwells-equations-in-chiral-media-the-quaternionic-reformulation`
+- `scattering-for-the-quaternionic-dirac-operator-the-lippmann-schwinger-equation-the-radiation-condition-and-faddeevs-greens-function`
+- `the-gauge-identity-the-anomaly-and-the-axioms-of-electrodynamics`
+- `local-transformations-of-the-first-and-second-kind-in-biquaternionic-form`
+- `the-current-algebra-of-electrodynamics-the-vector-the-axial-and-the-charge-in-the-polar-chart`
+- `the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule`
+- `the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace`
+- `the-photon-gas-and-the-pair-plasma-two-statistics-and-one-temperature`
+- `the-informational-sector-in-electrodynamics-the-relativistic-qubit-the-non-copy-reduction-and-frame-dependence`
+- `maxwells-theory-on-non-commutative-spaces-and-quaternions`
+- `nonlinear-maxwell-equations-in-biquaternionic-form`
+- `the-electro-gravimagnetic-field-and-the-magnetic-charge-mass-hypothesis`
+- `harmonic-elementary-particles-and-the-periodic-system-of-atoms`
+- `the-ether-and-photons-in-the-electro-gravimagnetic-programme`
+- `subluminal-and-superluminal-electromagnetic-waves-in-biquaternionic-form`
+- `the-complex-potential-of-a-self-dual-maxwell-field`
+- `null-electromagnetic-fields-and-the-shear-free-congruence`
+- `the-boost-of-an-electromagnetic-plane-wave-as-a-rotation-and-a-dilation`
+- `shock-electromagnetic-waves`
+- `radiation-from-accelerated-charges-in-biquaternionic-form`
+- `exercise-the-retarded-potentials-and-the-greens-function`
+- `the-complex-displaced-singularity-and-the-circle-electron`
+- `the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z`
+- `the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes`
+- `the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes`
+- `the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run`
+- `the-rayleigh-jeans-failure-equipartition-unbounded-modes-and-the-photon-gas-the-corner-cannot-have`
+- `radiation-reaction-without-h-the-runaway-and-pre-acceleration-the-quantisation-does-not-cure`
+- `the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile`
+- `the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit`
+- `four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term`
+- `the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out`
+- `three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment`
+- `the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total`
+- `the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged`
+- `the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle`
+- `positronium-the-bound-state-of-the-pair-the-corner-integrated-out`
+- `the-proton-radius-a-length-the-corner-cannot-supply-and-the-precision-it-caps`
+- `the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar`
+- `the-zeeman-and-stark-effects-in-biquaternionic-form`
+- `the-aharonov-casher-effect-in-biquaternionic-form`
+- `the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case`
+- `landau-levels-in-biquaternionic-form`
+- `the-ledger-of-two-collapses-which-two-of-the-four-terms-survive`
+- `the-darwin-lagrangian-the-exact-inverse-c-squared-current-current-term-and-its-z-alpha-squared-error`
+- `ampere-without-maxwells-addition-infinite-signal-speed-and-the-equation-it-changes`
+- `the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have`
+- `debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length`
+- `two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron`
+- `the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford`
+- `the-ladder-and-the-cancelling-log-the-eikonal-as-exponentiated-exchange`
+- `the-spin-along-the-ray-bmt-and-the-coincidence-of-the-two-ratios-on-a-massive-carrier`
+- `bloch-nordsieck-at-one-loop-the-double-log-the-corner-produces`
+- `lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused`
+- `the-two-cuts-order-the-derivative-cut-before-epsilon-and-the-anomaly-it-buys`
+- `matching-the-electron-out-the-wilson-coefficients-at-inverse-m`
+- `the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one`
+- `dimension-six-four-fermion-operators-allowed-f-cubed-forbidden`
+- `the-photon-gas-at-dimension-eight-alpha-squared-t-over-m-e-to-the-fourth-and-the-casimir-coefficient`
+
+## Category 14 — Gravity and Cosmology, 47 articles, 1 shard
+
+### Shard 14.1 — 47 articles, lines 1 to 47
+
+- `curved-spacetime-and-the-biquaternion-framework`
+- `the-gram-matrix-as-the-only-metric`
+- `the-two-sided-derivative-and-the-star-eigenvalue`
+- `the-curved-dirac-operator-and-its-square`
+- `torsion-contorsion-and-the-spin-connection-in-biquaternionic-form`
+- `linearized-gravity-in-biquaternionic-form`
+- `the-lagrangian-and-linearised-gravity`
+- `gravitational-waves-in-biquaternionic-form`
+- `the-kerr-schild-sub-class-and-the-vacuum-wave`
+- `newman-penrose-and-general-relativity-the-equivalence-that-is-a-change-of-basis`
+- `the-newman-penrose-formalism-in-biquaternionic-form`
+- `the-twelve-spin-coefficients-in-the-null-tetrad`
+- `the-five-weyl-scalars-ten-real-components-one-quartic`
+- `the-gap`
+- `the-einstein-field-equations-in-the-biquaternion-framework-the-linearised-dictionary-and-the-non-linear-gap`
+- `the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation`
+- `extrinsic-curvature-on-a-frame`
+- `power-counting-on-a-frame`
+- `the-variation-in-frame-letters`
+- `gravitation-as-curvature`
+- `quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature`
+- `matter-into-the-frame-the-variation-that-defines-the-source`
+- `the-scalar-sector-on-a-frame`
+- `the-maxwell-sector-on-a-frame`
+- `the-dirac-sector-on-a-frame`
+- `minimal-coupling-and-the-total-action-with-the-primordial-model`
+- `minimal-coupling-and-the-total-action-with-the-standard-model`
+- `minimal-coupling-at-one-loop-the-primordial-model-on-a-frame-the-curvature-potential-and-the-vacuum-energy`
+- `minimal-coupling-at-one-loop-the-standard-model-on-a-frame-the-running-vacuum-and-the-trace`
+- `conservation-as-a-consequence`
+- `the-newtonian-limit-closing-the-chain`
+- `horizons-without-a-global-structure`
+- `black-hole-thermodynamics-in-biquaternionic-form`
+- `hawking-radiation-in-biquaternionic-form`
+- `curved-spacetime-kms-and-modular-flow`
+- `the-unruh-effect-in-biquaternionic-form`
+- `the-bisognano-wichmann-theorem-under-the-biquaternion-framework`
+- `the-modular-hamiltonian-and-the-first-law-of-entanglement-in-biquaternionic-form`
+- `cosmology-in-the-biquaternion-framework-the-carried-metric-and-the-missing-source`
+- `flrw-in-the-frame-route`
+- `an-external-construction-of-space-from-quaternionic-spinors`
+- `the-biquaternion-basis-of-a-unified-field-fibre-bundle`
+- `the-weyl-curvature-hypothesis-and-twistor-space-as-the-arena`
+- `twistor-theory-and-biquaternions`
+- `the-instanton-monad-the-euclidean-route-and-the-passages-moved-here`
+- `congruence-twistors-and-the-fields-they-generate`
+- `the-algebrodynamical-programme-nonlinear-cauchy-riemann-conditions-self-quantized-charge-and-induced-causal-geometry`
+
