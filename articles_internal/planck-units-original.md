@@ -2,9 +2,9 @@
 
 ## Status
 
-Internal working note, 2026-12-05. The companion to *Planck Units: The Conventions*, and the correction of its provenance.
+Internal working note, 2026-12-05. The provenance companion to *Physics Units and the Original Planck Units*, whose Part II adopts this set.
 
-**What this note is.** Planck's natural units as he defined them in 1899: length, mass, time and temperature built from $c$, $G$ and $h$. The set that *Conventions* states is the later reduced set, built from $h/(2\pi)$ instead of $h$. The two differ by $\sqrt{2\pi}$ in every scale that carries the action, and the difference is not a rewriting: it is a choice of which equality defines the scale.
+**What this note is.** Planck's natural units as he defined them in 1899: length, mass, time and temperature built from $c$, $G$ and $h$. The set that *Physics Units and the Original Planck Units* states is this one; the set the literature states is the later reduced set, built from $h/(2\pi)$ instead of $h$. The two differ by $\sqrt{2\pi}$ in every scale that carries the action, and the difference is not a rewriting: it is a choice of which equality defines the scale.
 
 **Why it is not pedantry.** A factor of $\sqrt{2\pi}$ on a length survives in a table with two significant figures ($1.6$ against $4.1$) but disappears in the order of magnitude $10^{-35}\ \mathrm{m}$ by which Planck scales are usually quoted, and it is fatal in a claim such as "the Planck length is the Compton wavelength of the Planck mass". Under $h$ that sentence is exactly true of the plain Compton wavelength; under $h/(2\pi)$ it is true only of the reduced one, and the plain one is $2\pi$ times longer. The corpus writes $2\pi$ out at every step and never hides it in a letter, so it is the corpus, of all places, that must keep its Planck set straight.
 
@@ -59,7 +59,7 @@ $$
 
 Each identity is one quantum, whole. That is what the $h$-based set buys: the action of one Planck cell in each dimension is $h$, not a radian's worth of it.
 
-**With the reduced constant in place the same construction gives the reduced set,** which is the one *Conventions* states:
+**With the reduced constant in place the same construction gives the reduced set,** which is the literature's and is no longer the corpus's:
 
 $$
 l_P^{\mathrm{red}}=\sqrt{\frac{hG}{2\pi c^{3}}}=\frac{l_P}{\sqrt{2\pi}},\qquad
@@ -144,7 +144,7 @@ The mass wave number is the same number only up to the phase convention: $\nu_m 
 
 **The benefit is real and is not to be dismissed.** Angular variables are the ones in which rotations, commutators and Fourier transforms are linear; a set that makes $\omega$ and $2\pi\nu$ the natural rows is the right set for quantum field theory, and that is why it won.
 
-**A corpus that writes $2\pi$ out can have both.** It can use the reduced *scales* for bookkeeping, as *Conventions* does, and keep the $2\pi$ visible, which is what the no-barred-letter rule already forces. What it cannot do is call the reduced set "Planck's" without saying which of the two it means. That is the only thing this note asks to be fixed.
+**A corpus that writes $2\pi$ out can have both.** It could use the reduced *scales* for bookkeeping and keep the $2\pi$ visible, which is what the no-barred-letter rule already forces. What it cannot do is call the reduced set "Planck's" without saying which of the two it means. That is the only thing this note asks to be fixed.
 
 ## 6. The Ledger
 
@@ -183,22 +183,19 @@ The mass wave number is the same number only up to the phase convention: $\nu_m 
 
 **The third row is not Planck's and is not anyone's.** It equates the Compton wavelength to the Schwarzschild radius instead of the gravitational radius, giving $m=\sqrt{hc/(2G)}=3.857\,629\times10^{-8}\ \mathrm{kg}$ and a wavelength of $5.729\,475\times10^{-35}\ \mathrm{m}$, which is $2\sqrt{\pi}$ times the reduced Planck length and $\sqrt{2}$ times the original. It has a reading  -  the wavelength equals the Schwarzschild radius, so the wave reaches the horizon and stops halfway through it  -  but it is a different coincidence from Planck's, and calling its mass *the* Planck mass would be a fourth convention.
 
-**The middle row is the one in use, and it is the one with the $2\pi$ in the definition.** Read as a statement about a wavelength it says that a length divided into $2\pi$ equal arcs matches the gravitational radius; read as a statement about phase it says that one radian of the Compton wave matches it. That is the same relocation of $2\pi$ as the ledger records.
+**The middle row is the one the literature uses, and it is the one with the $2\pi$ in the definition.** Read as a statement about a wavelength it says that a length divided into $2\pi$ equal arcs matches the gravitational radius; read as a statement about phase it says that one radian of the Compton wave matches it. That is the same relocation of $2\pi$ as the ledger records.
 
 **The table is the answer to "which Planck mass".** There is no such thing as the Planck mass without the equality that defines it. Planck's is the first row, the only one whose factor is $1$: there the wavelength and the gravitational radius are the same length, not the same length up to a radian.
 
 ## 8. Which Set This Corpus Uses
 
-**The published corpus prints no Planck number at all.** Scans of *articles_physics*, *articles_physics_simplified* and both menus find no occurrence of $1.616$, $2.176$, $1.854\times10^{43}$, $5.391\times10^{-44}$, $1.416\times10^{32}$ or $1.956$: the forty-six published articles that mention Planck mention it symbolically, as a regime label, and never evaluate a scale. The choice of set therefore costs the published corpus nothing.
+**The internal corpus printed one.** Both internal notes tabulated the reduced set until this decision. Their scales, conversion factors, residues and worked numbers are now the original set's, and the two notes are the record of the change.
 
-**The internal corpus prints one.** *Planck Units: The Conventions* tabulates the reduced set, and *Migration to Planck Ratios: Step One* applies it. Every number in those two notes is the reduced one, by a factor $\sqrt{2\pi}$ from Planck's.
+**The published corpus prints a few, and the earlier claim that it printed none was wrong.** The first version of this section searched for $1.616$, $2.176$, $1.854\times10^{43}$, $5.391\times10^{-44}$, $1.416\times10^{32}$ and $1.956$, found none, and concluded that no published article evaluates a Planck scale. It does: the reduced Planck energy is printed as $1.22\times10^{19}\ \mathrm{GeV}$ in the running of $\alpha_4$, the reduced Planck scale as $1.2\times10^{16}$ and $1.22\times10^{16}\ \mathrm{TeV}$, the reduced Planck time as $5.4\times10^{-44}\ \mathrm{s}$, the reduced Planck length as $1.6\times10^{-35}\ \mathrm{m}$, and Planck-mass counts of $1.5\times10^{22}$ and $2.8\times10^{5}$. One of those articles carries $\alpha_4(M_P)=0.0135$ in its title. The search missed them because it looked for mantissas with more digits than the pages print.
 
-**Two options, and the cost of each is small.**
+**So the choice is not free, and it was taken with the cost in view.** The corpus adopts the original set; the five places above are conversions owed, listed with their new values in *Physics Units and the Original Planck Units*, Part II, under *The fold, and the exclusive declaration*. The $\alpha_4$ chain is the one that moves a title.
 
-1. **Keep the reduced set as the working convention and say so.** One sentence at the head of *Conventions*, naming it the reduced set and pointing here for the original, closes the provenance gap. The migration procedure is unaffected; the frequency rows of *Conventions* Sec. 2 are split into hertz and radian rows in either case.
-2. **Migrate to the original set.** Every scale in *Conventions* Sec. 2, every conversion factor in Sec. 6, the residue table of Sec. 4 and the worked numbers of the procedure are recomputed. Nothing published changes. The gain is that the corpus's own rule  -  $h$ written, $2\pi$ written out, no barred letter  -  is then matched by the scales themselves, and the three-way coincidence $\lambda_C=Gm/c^{2}=l_P$ holds in the corpus's own units.
-
-**The recommendation is the second, on the corpus's own logic.** The no-barred-letter rule was adopted because the barred letter hides the $2\pi$; a Planck set built on $h/(2\pi)$ hides exactly the same $2\pi$ one layer down, where no scan can see it. That the reduced set is what the literature uses is a reason to record the conversion, not a reason to make it the unrecorded default.
+**The gain is now the corpus's.** The rule that $h$ is written and the $2\pi$ written out is matched by the scales themselves, and the three-way coincidence $\lambda_C=Gm/c^{2}=l_P$ holds in the corpus's own units with no factor in front.
 
 ## 9. The Audit
 
@@ -222,12 +219,12 @@ The mass wave number is the same number only up to the phase convention: $\nu_m 
 
 **The original set is the one in which the Compton wavelength, the gravitational radius and the Planck length are the same length,** in which one Planck cell carries one quantum of action, and in which the Planck frequency is a frequency in hertz. The reduced set moves the $2\pi$ onto the quantum side: one radian per cell, and a reduced Compton wavelength.
 
-**Nothing published depends on the choice.** One internal note tabulates the reduced numbers; it should say so, and the corpus's own rule about $2\pi$ argues for tabulating Planck's.
+**The corpus now uses it, and the switch has a bill.** The reduced numbers printed on published pages are five places, listed in *Physics Units and the Original Planck Units*, Part II Sec. 9, and each is a conversion owed. Nothing else on a published page depends on the choice.
 
 ## Further Reading
 
 - M. Planck, "Ueber irreversible Strahlungsvorgaenge", *Sitzungsber. Kgl. Preuss. Akad. Wiss. Berlin* **5** (1899) 440-480. The proposal is in its closing pages, together with the universality sentence.
 - P. A. M. Dirac, "The quantum theory of the emission and absorption of radiation", *Proc. R. Soc. A* **114** (1927) 243; received 2 December 1926. The paper introduces the barred letter, standing for $h/(2\pi)$.
 - N. Bohr, "On the constitution of atoms and molecules", *Phil. Mag.* **26** (1913) 1. Angular momentum in units of $h/(2\pi)$, ten years before the symbol.
-- *Planck Units: The Conventions*  -  the reduced set, stated once, with the working table and the residues.
+- *Physics Units and the Original Planck Units*  -  the corpus's declaration of this set, with the working table, the residues and the conversion factors.
 - *Migration to Planck Ratios: Step One, the Procedure*  -  the procedure that applies the scales.
