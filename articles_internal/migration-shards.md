@@ -51,7 +51,10 @@ directories, `git status` is clean, and the per-shard report is written.
 | 12.1 | Quantum Chromodynamics | 58 | running |
 | 13.1 | Quantum Electrodynamics | 96 | running |
 | 14.1 | Gravity and Cosmology | 47 | running |
-| 15.1–15.4 | Standard Model | 202 | dispatched |
+| 15.1 | Standard Model | 51 | running |
+| 15.2 | Standard Model | 51 | running |
+| 15.3 | Standard Model | 50 | running |
+| 15.4 | Standard Model | 50 | running |
 | | | **1046** | |
 
 **The partition is complete: every one of the 1046 articles is on exactly one shard.**
