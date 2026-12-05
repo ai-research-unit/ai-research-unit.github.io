@@ -308,7 +308,7 @@ grep -nE '\$\s+(kg|GeV|MeV|TeV|keV|eV|cm|km|mm|Hz|MHz|GHz|mol|J|K|s)\b' ARTICLE.
 
 **The collapse is not here.** Step one leaves the ratio visible: $M/m_P$, not $M$. The article is not declared to be in Planck units, though the corpus now admits that declaration; the declaration belongs to step two.
 
-**No SI column is dropped here.** The SI value stays beside the ratio, because the pair is what makes the conversion checkable.
+**The SI column is a scaffold and it comes down.** While an article is being converted the SI value is the check on the arithmetic — $r_e/l_P=\alpha m_P/(2\pi m_e)=6.9556\times10^{19}$ is wrong if the metre column disagrees — but the check is done at conversion time and its result goes into the commit message and the shard report, not into the finished article. A migrated article prints no metre, second, joule, kelvin, kilogram, eV or GeV anywhere: not in a table, not in a caption, not in a parenthetical after a display. **The column does not survive the article;** leaving it behind is the defect the end-state section names, and a reader who finds $\mathrm{m}$ in a "migrated" article has found an unfinished one. The only place a unit may still be written is a sentence that says what the article no longer does, such as this one.
 
 **The Coulomb fold is not here.** Charge is divided by $q_P$ and nothing more; the residue $\sqrt{\alpha/(2\pi)}$ stays visible, and the fine-structure constant $\alpha$ appears only as its square. Setting $4\pi\epsilon_0$ to one is a separate declaration, admitted from the head of an article and taken in step two or not at all, and it deletes the dimension label of charge without changing any ratio of this step.
 
