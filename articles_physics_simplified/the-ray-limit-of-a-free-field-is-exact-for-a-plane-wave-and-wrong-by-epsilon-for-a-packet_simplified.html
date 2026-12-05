@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet — Biquaternion Universe</title>
+  <title>The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon_{\mathrm{ad}}$ for a Packet — Biquaternion Universe</title>
   <meta name="description" content="Claim. With zero curvature the transport equation is trivial and the polarisation is constant along a straight ray, so a plane wave is reproduced exactly…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
@@ -70,24 +70,24 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-math0-for-a-packet"><strong>The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet</strong></h1>
+        <h1 id="the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-math0-for-a-packet"><strong>The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon_{\mathrm{ad}}$ for a Packet</strong></h1>
 <p>----&gt; <a href="../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html">Full version of this article</a></p>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-<p><strong>Claim.</strong> With zero curvature the transport equation is trivial and the polarisation is constant along a straight ray, so a plane wave is reproduced exactly at every order. The entire remainder is the diffraction of a packet, of order $\varepsilon$. At $L=1$ cm the electron gives $\varepsilon=3.86\times10^{-13}/(2\pi\times10^{-2})=6.1\times10^{-12}$, and that single number is the whole budget.</p>
+<p><strong>Claim.</strong> With zero curvature the transport equation is trivial and the polarisation is constant along a straight ray, so a plane wave is reproduced exactly at every order. The entire remainder is the diffraction of a packet, of order $\varepsilon_{\mathrm{ad}}$. At $L=1$ cm the electron gives $\varepsilon_{\mathrm{ad}}=3.86\times10^{-13}/(2\pi\times10^{-2})=6.1\times10^{-12}$, and that single number is the whole budget.</p>
 <p>$$
 \boxed{\;\text{plane wave}:\ \text{remainder}=0;\qquad
-\text{packet}:\ \text{remainder}=\mathcal O(\varepsilon)=6.1\times10^{-12}.\;}
+\text{packet}:\ \text{remainder}=\mathcal O(\varepsilon_{\mathrm{ad}})=6.1\times10^{-12}.\;}
 $$</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-two-equations-from-one-substitution">1. Two equations from one substitution</h3>
 <p>$$
-\phi=A(x)e^{iS(x)/\varepsilon},
+\phi=A(x)e^{iS(x)/\varepsilon_{\mathrm{ad}}},
 \qquad
 k_\mu=\partial_\mu S,
 $$</p>
-<p>give the dispersion $k^{2}-m^{2}=0$ at order $\varepsilon^{-2}$ and the transport equation
-$k\cdot\partial A+\tfrac12(\partial\cdot k)A=0$ at order $\varepsilon^{-1}$. The corner is the statement that the
+<p>give the dispersion $k^{2}-m^{2}=0$ at order $\varepsilon_{\mathrm{ad}}^{-2}$ and the transport equation
+$k\cdot\partial A+\tfrac12(\partial\cdot k)A=0$ at order $\varepsilon_{\mathrm{ad}}^{-1}$. The corner is the statement that the
 first equation is the whole story.</p>
 <h3 id="2-in-a-free-theory-the-transport-is-trivial">2. In a free theory the transport is trivial</h3>
 <p>The dispersion has no $x$-dependence, so $k_\mu$ is constant along the ray, $\partial\cdot k=0$, and</p>
@@ -102,9 +102,9 @@ there is no dropped term to estimate. The corner is an identity on this class of
 <h3 id="4-a-packet-is-where-the-error-lives">4. A packet is where the error lives</h3>
 <p>For a packet of width $w$ the dropped $\nabla^{2}A$ gives an amplitude error of order</p>
 <p>$$
-\frac{1}{k^{2}w^{2}}=\left(\frac{\lambda}{2\pi w}\right)^{2}=(2\pi\varepsilon)^{2},
+\frac{1}{k^{2}w^{2}}=\left(\frac{\lambda}{2\pi w}\right)^{2}=(2\pi\varepsilon_{\mathrm{ad}})^{2},
 $$</p>
-<p>and a phase error of order $\varepsilon$. The corner's budget is the phase: $2\pi\varepsilon=3.8\times10^{-11}$ rad
+<p>and a phase error of order $\varepsilon_{\mathrm{ad}}$. The corner's budget is the phase: $2\pi\varepsilon_{\mathrm{ad}}=3.8\times10^{-11}$ rad
 for the electron at $1$ cm.</p>
 <p>The Fresnel number is the same statement in the apparatus:
 $N_F=a^{2}/(\lambda L)=4.2\times10^{7}$ for $a=1$ mm and $L=1$ cm, so the geometric error is
@@ -115,7 +115,7 @@ $1/N_F=2.4\times10^{-8}$. The two parameters agree when the aperture is comparab
 <tr>
 <th>carrier</th>
 <th>$\lambda_m$</th>
-<th>$\varepsilon$ at $1$ cm</th>
+<th>$\varepsilon_{\mathrm{ad}}$ at $1$ cm</th>
 </tr>
 </thead>
 <tbody>
@@ -140,7 +140,7 @@ $1/N_F=2.4\times10^{-8}$. The two parameters agree when the aperture is comparab
 theory-side scale.</p>
 <h3 id="6-the-transport-equation-is-trivial-when-the-ray-is-straight">6. The transport equation is trivial when the ray is straight</h3>
 <p>$$
-A(x)=a(x)\,e^{i\Phi(x)/\varepsilon},
+A(x)=a(x)\,e^{i\Phi(x)/\varepsilon_{\mathrm{ad}}},
 \qquad
 \partial\cdot\left(a^{2}\,\partial\Phi\right)=0 .
 $$</p>
@@ -148,12 +148,12 @@ $$</p>
 $\partial\Phi\cdot\partial(a^{2})=0$: the amplitude is constant along the ray and unconstrained across it. No
 focusing, because focusing needs neighbouring rays to converge, and convergence is curvature.</p>
 <p>The polarisation is constant too, since with $F=0$ there is no birefringence. For a plane wave every correction
-vanishes; the whole remainder is the packet's diffraction, $O(\varepsilon)$.</p>
+vanishes; the whole remainder is the packet's diffraction, $O(\varepsilon_{\mathrm{ad}})$.</p>
 <h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
 <ul>
 <li>It does not claim the corner is uniformly good; it is exact on plane waves and approximate on packets.</li>
 <li>It does not claim the packet error is a defect of the layer; it is a property of the object.</li>
-<li>It does not claim $\varepsilon$ and $1/N_F$ are the same parameter; they agree when $a\sim L$.</li>
+<li>It does not claim $\varepsilon_{\mathrm{ad}}$ and $1/N_F$ are the same parameter; they agree when $a\sim L$.</li>
 <li>It does not claim the polarisation rotates; with no connection it cannot.</li>
 </ul>
 <h2 id="five-sentence-summary">Five-Sentence Summary</h2>
@@ -161,16 +161,16 @@ vanishes; the whole remainder is the packet's diffraction, $O(\varepsilon)$.</p>
 <li>The eikonal substitution gives a dispersion and a transport equation.</li>
 <li>In a free theory the transport equation says the envelope is constant along a straight ray.</li>
 <li>A plane wave is therefore reproduced exactly, with no remainder at any order.</li>
-<li>A packet diffracts, and the diffraction is of order $\varepsilon$.</li>
+<li>A packet diffracts, and the diffraction is of order $\varepsilon_{\mathrm{ad}}$.</li>
 <li>For the electron at one centimetre that number is $6.1\times10^{-12}$, and it is the corner's whole budget.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
-<p>The ray limit is exact for a plane wave because a free transport equation is trivial, and wrong by $\varepsilon=6.1\times10^{-12}$ for a packet, because a packet is the only object with an envelope to diffract.</p>
+<p>The ray limit is exact for a plane wave because a free transport equation is trivial, and wrong by $\varepsilon_{\mathrm{ad}}=6.1\times10^{-12}$ for a packet, because a packet is the only object with an envelope to diffract.</p>
 <h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
 <ul>
 <li>The conventions preamble, the bicharacteristic derivation, the curved-background comparison, the applications to beams and interference, the six checks, the notation table and the further reading.</li>
 </ul>
-<p>Kept: the two eikonal equations; the trivial transport; the exact plane wave; the packet's $(2\pi\varepsilon)^{2}$ and $\varepsilon$ errors; the Fresnel number; the table of carriers.</p>
+<p>Kept: the two eikonal equations; the trivial transport; the exact plane wave; the packet's $(2\pi\varepsilon_{\mathrm{ad}})^{2}$ and $\varepsilon_{\mathrm{ad}}$ errors; the Fresnel number; the table of carriers.</p>
       </div>
     </main>
   </div>
