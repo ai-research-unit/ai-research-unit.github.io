@@ -43,8 +43,20 @@ and a derivative of order $n$ absorbs $l_P^{\,n}$. Multiplying the operator by a
 | gradient | $\nabla_\Phi$, dimension $\mathrm{L}^{-1}$ | $\nabla_\Phi^{\,P}=l_P\,\nabla_\Phi=\sum_{\imath}\vec e_{\imath}\,\partial/\partial r_{\imath}^{\,P}$ |
 | Laplacian | $\Delta_\Phi$, dimension $\mathrm{L}^{-2}$ | $\Delta_\Phi^{\,P}=l_P^{2}\,\Delta_\Phi=\sum_{\imath}\partial^{2}/\partial {r_{\imath}^{\,P}}^{2}$ |
 | d'Alembertian | $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial {r'_t}^{2}$ | $\Box_\Phi^{\,P}=l_P^{2}\,\Box_\Phi=\Delta_\Phi^{\,P}-\partial^{2}/\partial {r_t^{\,P}}^{2}$ |
+| time derivative | $\partial/\partial t$, dimension $\mathrm{T}^{-1}$ | $\partial/\partial t^{P}=t_P\,\partial/\partial t$, $t^{P}=t/t_P$ |
+| measure, four-volume | $d^{4}r$, dimension $\mathrm{L}^{4}$ | $d^{4}r^{P}$, with $\int d^{4}r=l_P^{4}\int d^{4}r^{P}$ |
+| measure, time | $dt$, dimension $\mathrm{T}$ | $dt^{P}$, with $\int dt=t_P\int dt^{P}$ |
+| field, canonical scalar | $\Xi$, dimension $\mathrm{L}^{-1}$ | $\Xi^{P}=l_P\,\Xi$ |
+| Lagrangian density | $\mathcal L$, dimension $\mathrm{E}\,\mathrm{L}^{-3}$ | $\mathcal L^{P}=\mathcal L/(E_P/l_P^{3})$ |
+| action | $S$, the dimension of $h$ | $S^{P}=S/h$ |
 
 **Every power of $l_P$ in the table comes from the order of the derivative and from nothing else.** The gradient is first order and absorbs one power, the Laplacian and the d'Alembertian are second order and absorb two. A fourth-order operator absorbs four. An operator with a mixed order, such as $\partial_t\Delta_\Phi$, absorbs the sum.
+
+**A measure absorbs the scale of the coordinate it integrates, and the display carries the ratio variable.** $\int d^{4}r$ is not divided by $l_P^{4}$; it becomes $\int d^{4}r^{P}$, and the four powers stay in the *definition* written once above the display, never in the display. A time integral becomes $\int dt^{P}$. The same defect appears here as on the operators: $l_P^{4}\int d^{4}r^{P}$ printed inside an equation puts a scale in front of an integral, and a reader cannot tell it from a factor left behind by a mistake.
+
+**A field absorbs the scale of its own dimension, and the dimension must be declared before it can.** The canonical scalar carries $[\Xi]=\mathrm{L}^{-1}$, so $\Xi^{P}=l_P\Xi$. The dimension is read from the article's kinetic term, $\int d^{4}r\,\partial\Xi\,\partial\Xi$ being dimensionless in the action's units, and it is *not* inferable from the display alone: a field entering linearly and homogeneously, as in $(\Box_\Phi+m^{2})\Xi=0$, cancels every scale put on it and the equation fixes nothing. **When an article states no field dimension and its kinetic term does not settle it, the migration stops at that article.** The declaration is a physics statement and belongs to the author, not to this step.
+
+**An object that is dimensionful as a whole takes one overall ratio, and the ratio goes on the left.** A Lagrangian density, an action, an amplitude and a matrix element are not sums of independently scaled terms; they are single objects with a single dimension. Divide the whole display once, by the scale of that object, and write the result as a ratio outside. The scale factor on the left of an equation is legitimate; a power of $l_P$ on one term of a sum is not.
 
 **The superscript $P$ is not the tilde.** The tilde of the corpus marks an algebra-valued object, $\tilde Q$, $\tilde R_\Phi$, $\tilde\nabla_\Phi$; it says the value is a biquaternion and has nothing to do with units. A superscript $P$ marks the Planck-normalised version of an object and says nothing about its algebra. $\tilde\nabla_\Phi$ is the biquaternionic gradient, still in $\mathrm{m^{-1}}$; $\nabla_\Phi^{\,P}$ is the same gradient in the ratios, dimensionless, and $\tilde\nabla_\Phi^{\,P}$ is both at once.
 
@@ -58,8 +70,9 @@ and a derivative of order $n$ absorbs $l_P^{\,n}$. Multiplying the operator by a
 
 ## The Procedure
 
-**Seven steps. The first is classification, and it is the hard one; the rest are mechanical.**
+**Eight steps. The first is the field's dimension and the second is classification; those two are the hard ones, and the rest are mechanical.**
 
+0. **Declare the field's dimension, or stop.** Read the kinetic term for the dimension of the field that appears in every display. A field whose dimension is stated nowhere and cannot be read from the kinetic term blocks the migration, because every correlator and every amplitude depends on it. Record the block and go to the next article.
 1. **Classify every symbol.** Read the article's symbol table and mark each symbol as dimensional, dimensionless, or a constant. This is not conversion; it is the decision of what each symbol *is*, and it is where the procedure can go wrong.
 2. **Build the substitution list.** One row per dimensional symbol from the dimension table of §*The Physics Dimensions*, and one row per constant from the residue table of §*The Original Planck Units*.
 3. **Substitute in every display.** Replace each symbol by its ratio, keep the ratio visible, replace each dimensional constant by its residue, and keep the $2\pi$ written out. A derivative is the exception and takes the treatment above: it absorbs the scale of its coordinates and becomes the dimensionless operator of the table, never a scale in front. Then use the two operations above and nothing else.
@@ -69,6 +82,16 @@ and a derivative of order $n$ absorbs $l_P^{\,n}$. Multiplying the operator by a
 7. **Record the doubtful cases.** Every symbol that did not fall cleanly into step 1, every reading that could go two ways, every sentence whose meaning changed.
 
 **The rule for a doubtful symbol.** If it has a dimension, it takes a ratio; if it has none, it does not. There is no third case. A symbol that seems to fall in a third case was misclassified in step 1, and the fix belongs in step 1, not later.
+
+## When the Article Blocks the Migration
+
+**Three blocks, and all three are reported rather than worked around.** A block is a statement about the article, not a licence to leave a dimensionful expression in place. The article stays as it is, the block is recorded in step 7, and the next article is taken.
+
+**The field's dimension is undeclared.** Any article that writes a correlator, an amplitude, a vertex function or a functional integral needs the field's dimension, because those objects are built from powers of the field. If the kinetic term is present, the dimension is read from it and the block does not arise. If it is absent, the display cannot be migrated and the article waits.
+
+**The display is malformed in the source.** A matrix whose row lengths differ, a bracket that closes nothing, a sum of objects of different rank: the migration multiplies every symbol by a scale and cannot repair an equation that does not add up, and a migrated display of a broken one hides the break under new notation. The break is reported and the article is not touched.
+
+**The symbol is carrying two objects.** A letter that names a mass in one display and a wave number in the next has one dimension too many for step 1's single row. The case that recurs is $m$ inside $\Box_\Phi-m^{2}$: the box needs $m$ in $\mathrm{L}^{-1}$, so the letter there is the reduced wave number $2\pi mc/h$ and not the mass in kilograms. The ratio is then $m\,l_P$ and not $m/m_P$, and the two differ by $2\pi$. The collision is recorded, and the article's own notation is repaired before the migration, not during it.
 
 ## Worked Examples
 
@@ -127,6 +150,35 @@ $$
 **The field absorbs nothing.** $\xi$ enters linearly and homogeneously, so a scale on it multiplies both terms and cancels; it is not fixed by the equation and takes no ratio. This is the classification of step one, and it is the only judgement in the display.
 
 **What would have been wrong.** $l_P^{2}\Box_\Phi$ printed inside the equation, with the scale still visible in front of the operator, is the failure the table above exists to prevent: it is dimensionless, but it is not substituted, and a reader cannot tell it from a scale left behind by a mistake.
+
+### A Display Where the Scales Do Not Stand in Front
+
+**Exercises:** a measure, a product of operators and a correlator in one display, all three dimensionful, plus a $2\pi$ hidden by a reduced wave number. The LSZ reduction is written with $N=n+m$ external legs.
+
+**The source display carries three kinds of dimensionful object.** Each $d^{4}r$ is a four-volume, each $(\Box_\Phi-m^{2})$ is an inverse length squared, and each field is an inverse length; the exponential phases are numbers and take nothing. Writing what each absorbs and leaving it in front is the failure, not the substitution:
+
+$$
+\int d^{4}r_j=l_P^{4}\int d^{4}r_j^{P},
+\qquad
+\Box_\Phi-m^{2}=\frac{1}{l_P^{2}}\Bigl(\Box_\Phi^{P}-4\pi^{2}\Bigl(\frac{m}{m_P}\Bigr)^{2}\Bigr),
+\qquad
+\Xi=l_P^{-1}\Xi^{P}.
+$$
+
+**These three lines are the definitions, and they belong above the display, once.** The display itself carries only the ratio variables, so no scale stands in front of an integral, an operator or a field:
+
+$$
+\frac{\langle p_{n+1}\cdots p_{n+m}|S|p_{1}\cdots p_{n}\rangle}{l_P^{\,N}}
+=\Big[\prod_{j}\int d^{4}r_j^{\,P}\Big]\Big[\prod_{i}\int d^{4}r_i^{\,P}\Big]
+\Big[\prod_{k}\bigl(\Box_\Phi^{P}-4\pi^{2}\bigl(\tfrac{m}{m_P}\bigr)^{2}\bigr)\Big]
+\big\langle 0\big|T\,\Xi^{P}(r_1)\cdots\Xi^{P}(r_N)\big|0\big\rangle ,
+$$
+
+with $N=n+m$ and $\prod_{j}$ running over the outgoing legs and $\prod_{i}$ over the incoming ones.
+
+**The leftover power is one overall factor and it is placed on the left.** With $[\Xi]=\mathrm{L}^{-1}$ the exponents are $+4N$ from the measure, $-2N$ from the boxes and $-N$ from the fields, so the display is homogeneous of degree $N$ and its ratio is the amplitude in Planck lengths. An overall factor is legitimate because it divides the whole object; a factor on one term of a sum is not.
+
+**The $4\pi^{2}$ is the tell that the source wrote $h/(2\pi)$ and called it $1$.** The box needs $m$ in $\mathrm{L}^{-1}$, so the letter in $\Box_\Phi-m^{2}$ is the reduced wave number $2\pi mc/h$ and not the mass. Its ratio is $m\,l_P=2\pi\,m/m_P$, and the square brings $4\pi^{2}$. An author who migrates the term as $(m/m_P)^{2}$ has lost a $2\pi$ and cannot say where.
 
 ### A Table Where Every Row Must Reproduce the Division
 
@@ -222,7 +274,7 @@ grep -nE '\$\s+(kg|GeV|MeV|TeV|keV|eV|cm|km|mm|Hz|MHz|GHz|mol|J|K|s)\b' ARTICLE.
 
 **A derivative is the one substitution that is not a denominator.** It absorbs the scale of its coordinates - one power of $l_P$ per order - and yields a new dimensionless operator, the gradient $\nabla_\Phi^{\,P}$, the Laplacian $\Delta_\Phi^{\,P}$ and the d'Alembertian $\Box_\Phi^{\,P}$. A power of $l_P$ left in front of an operator is the failure, because it is indistinguishable from a scale left behind by a mistake, and because it is the same defect as writing $l_P^{2}m$ for $m/m_P$.
 
-**Each worked example tests a different failure mode.** A scale ratio that cancels constants, a $2\pi$ residue that must stay written, an operator that absorbs the scale of its coordinates, and a table that must reproduce its own division.
+**Each worked example tests a different failure mode.** A scale ratio that cancels constants, a $2\pi$ residue that must stay written, an operator that absorbs the scale of its coordinates, a measure and a correlator that each absorb their own, and a table that must reproduce its own division.
 
 **The audit is two scans, a hand pass and the interlock.** A surviving unit token is a failure; six bare units are invisible to the scans and are read by hand; a zero scan without the interlock is not yet a proof.
 
