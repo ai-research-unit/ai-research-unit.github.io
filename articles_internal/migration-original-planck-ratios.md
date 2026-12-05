@@ -22,6 +22,10 @@ Internal working note, 2026-12-05. **Step one only.**
 
 **The ratio is a name.** $\dfrac{m}{m_P}$ is read *the mass in Planck masses* and is written in full. It is never collapsed to a bare $m$ in this step, and never evaluated to a decimal inside an equation.
 
+**The denominator is the Planck unit of the numerator's own dimension, and never another.** A mass is over $m_P$, an energy over $E_P$, a length over $l_P$, a time over $t_P$, a temperature over $T_P$. An energy over $m_P$ is not a ratio at all: it carries $\mathrm{L}^{2}\mathrm{T}^{-2}$ and is a velocity squared. The interlock $E_P=m_Pc^{2}$ makes the two numbers equal, and that is exactly why the error passes unnoticed, but a number that comes out right from a quotient of the wrong dimension is still the wrong quotient and it will be wrong the first time the interlock is not used.
+
+**A sum or a difference is migrated term by term, each term over its own scale.** The rule is one symbol over one Planck unit, so $m_n-m_p$ does not become $(m_n-m_p)/m_P$ in one step; it becomes $m_n/m_P-m_p/m_P$, and only then is the difference taken. The same holds for a sum in a Lagrangian, a difference of energies, and a bracketed combination of two symbols. Combining first hides which symbols were migrated and by which scale.
+
 **A pure number stands outside the ratio, and a scale never stands in front of a symbol.** The ratio is $m/m_P$ and it is one object; $2\pi$, $\alpha$ and any other pure number multiply it from the outside and are never folded into its numerator or denominator. The rule has two faces:
 
 - Write $\dfrac{\alpha}{2\pi}\dfrac{m_P}{m_e}$, never $\dfrac{\alpha\,m_P}{2\pi\,m_e}$. The first states a pure number times a ratio; the second states a ratio of two products and the reader cannot see which factor is the ratio.
