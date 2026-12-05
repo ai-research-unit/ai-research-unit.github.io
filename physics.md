@@ -2839,7 +2839,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      same name: the solutions, the field equation, the diagram, the instanton, the fluid and the
      thermodynamics. The audit is in articles_internal/migration-primordial-approximations.md. -->
 
-#### The classical limit: ε_cls→0
+#### The classical limit: ε→0 on the action
 
 <a href="articles_physics/the-one-error-bar-the-phase-cannot-own.html">The One Error Bar the Phase Cannot Own: $\alpha_4/\pi$ and the Number It Was Matched To</a>
 
@@ -2855,7 +2855,7 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      the action does not carry: no running, no anomaly, no width, no matching beyond the coupling, no vacuum energy and
      no non-relativistic companion, since $46$ of $62$ degrees of freedom are massless. -->
 
-#### The short-wavelength limit: ε→0
+#### The short-wavelength limit: ε→0 on the length
 
 <a href="articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html">$\varepsilon$ Is $1/(\gamma\beta)$: The Corner That Prints Another Corner's Number</a>
 
@@ -3534,14 +3534,14 @@ and the tower above dimension four, whose operators carry coefficients of dimens
      that decides which corner a value can reach, and the fugacity limit checked and refused are in
      articles_internal/approximations-of-the-primordial-force-free-case.md. -->
 
-#### The classical limit: ε_cls→0
+#### The classical limit: ε→0 on the action
 
 <a href="articles_physics/the-improvement-was-on-the-wrong-background.html">The Improvement Was on the Wrong Background: A Thirty-Fold Gain That Reverses on the Vacuum</a>
 
 <a href="articles_physics/the-gauge-loop-is-absent-not-small.html">The Gauge Loop Is Absent, Not Small</a>
 <!-- at $g_{4}=0$ the gauge determinant is field-independent, so $\alpha_{4}/\pi$ is undefined as a remainder rather than small, and the surviving coefficient $0.0570\lambda_{1}^{2}$ is the scalar's alone. -->
 
-#### The high-temperature limit: muXi/T goes to 0
+#### The high-temperature limit: μΞ/T→0
 
 <a href="articles_physics/the-corner-that-was-made-of-the-coupling.html">The Corner That Was Made of the Coupling: No Debye Length and Fourteen Charges Nothing Carries</a>
 
@@ -4062,7 +4062,7 @@ display with no remainder and no error bar. -->
      others, plus the phase's 46-of-62 count becoming 61 of 62. The audit and the per-corner count are in
      articles_internal/approximations-of-the-primordial-massless-traceless-case.md. -->
 
-#### The classical limit: ε_cls→0
+#### The classical limit: ε→0 on the action
 
 <a href="articles_physics/the-classical-limit-keeps-the-spectrum-and-loses-the-condensate.html">The Classical Limit Keeps the Spectrum and Loses the Condensate</a>
 <!-- **At tree level the vacuum is Xi = 0** and the spectrum is fifteen massless and one at 4 mus: there is no orbit
@@ -4078,12 +4078,12 @@ deletion and says nothing about the condensate. -->
 
 #### The classical limit: the remainder becomes the effect
 
-<a href="articles_physics/a-remainder-becomes-a-cause.html">A Remainder Becomes a Cause: α₄/π at ε_cls→0</a>
+<a href="articles_physics/a-remainder-becomes-a-cause.html">A Remainder Becomes a Cause: α₄/π at ε→0</a>
 <!-- **In four categories alpha4/pi = 1.85% is the remainder on a classical result.** Here the classical result holds
 no condensate at all, so the same number is the magnitude of the effect that produces the category's central
 answer, and reading it as a correction reverses the relation. -->
 
-#### The short-wavelength limit: ε→0
+#### The short-wavelength limit: ε→0 on the length
 
 <a href="articles_physics/the-corner-that-lost-its-length.html">The Corner That Lost Its Length</a>
 <!-- **epsilon = lambda-bar_C/lambda needs a Compton wavelength**, and fifteen of sixteen scalars have none at Xi = 0.
@@ -4271,7 +4271,7 @@ display with no remainder and no error bar. -->
      The audit, the per-corner count, the three corners whose parameter stops being a number and the two that are
      untouched are in articles_internal/approximations-of-the-primordial-massless-scalar-case.md. -->
 
-#### The classical limit: ε_cls→0
+#### The classical limit: ε→0 on the action
 
 <a href="articles_physics/the-corner-that-restores-the-symmetry-the-case-exists-to-break.html">The Corner That Restores the Symmetry the Case Exists to Break</a>
 <!-- the dilatation is exact at $\varepsilon_{\mathrm{cls}}\to0$, and the case's only scale is that symmetry's anomaly: the limit deletes the mechanism, not its output. -->
@@ -4282,7 +4282,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics/one-point-eight-five-per-cent-of-nothing.html">One Point Eight Five Per Cent of Nothing: $\alpha_{4}/\pi$ at $\varepsilon_{\mathrm{cls}}\to0$</a>
 <!-- $\alpha_{4}/\pi$ is a remainder only where a classical term exists, and here the tree condensate is flat and the spectrum degenerate. -->
 
-#### The short-wavelength limit: ε→0
+#### The short-wavelength limit: ε→0 on the length
 
 <a href="articles_physics/the-length-that-exists-only-because-of-the-loop.html">The Length That Exists Only Because of the Loop</a>
 <!-- sixteen of sixteen have no Compton wavelength at tree level, and at the minimum the numerator is generated by the loop. -->
@@ -4458,7 +4458,7 @@ display with no remainder and no error bar. -->
      corner that is exactly one and the corner whose parameter the answer splits are in
      articles_internal/approximations-of-the-primordial-degenerate-scalar-case.md. -->
 
-#### The classical limit: ε_cls→0
+#### The classical limit: ε→0 on the action
 
 <a href="articles_physics/the-corner-that-cannot-see-what-decides-its-question.html">The Corner That Cannot See What Decides Its Question</a>
 <!-- the split is decided by a logarithm and by $4g_{4}^{2}$, and neither exists at tree, so the corner deletes both routes to the answer and leaves the weaker tuning. -->
@@ -4468,7 +4468,7 @@ display with no remainder and no error bar. -->
 
 
 
-#### The short-wavelength limit: ε→0
+#### The short-wavelength limit: ε→0 on the length
 
 <a href="articles_physics/the-corner-that-prints-one-number-sixteen-times.html">The Corner That Prints One Number Sixteen Times</a>
 <!-- the sixteen share one mass, so $\varepsilon$'s two-valued output collapses to a constant with nothing absent: the deletion shows as a degeneracy, not an absence. -->
@@ -4643,7 +4643,7 @@ display with no remainder and no error bar. -->
      refusals that leave only the coupling's expansion, the two thresholds the decoupling corner cannot name and the
      operandless ratio are in articles_internal/approximations-of-the-primordial-no-scalar-case.md. -->
 
-#### The classical limit: ε_cls→0
+#### The classical limit: ε→0 on the action
 
 <a href="articles_physics/the-case-whose-dynamics-is-classical-and-whose-scale-is-not.html">The Case Whose Dynamics Is Classical and Whose Scale Is Not</a>
 <!-- the plane waves, the Wong force, the fluids and the instanton all solve classical equations, so the corner keeps the dynamics and removes only the running, the pole and the condensate. -->
@@ -4651,7 +4651,7 @@ display with no remainder and no error bar. -->
 <a href="articles_physics/the-instanton-that-survives-as-a-solution-and-not-as-a-weight.html">The Instanton That Survives as a Solution and Not as a Weight</a>
 <!-- a saddle's weight is $e^{-\frac{2\pi S}{h}}$, so the corner keeps the configuration and deletes every contribution to it; the two removals are of different kinds. -->
 
-#### The short-wavelength limit: ε→0
+#### The short-wavelength limit: ε→0 on the length
 
 <a href="articles_physics/the-denominator-is-imported.html">The Denominator Is Imported</a>
 <!-- the forty-six states have no Compton wavelength and the case has no scale of its own, so both halves of $\varepsilon$ are external. -->
@@ -5563,7 +5563,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
      band's order. The migration and its accounting are in
      articles_internal/migration-standard-approximations.md. -->
 
-#### The classical limit: ε_cls→0
+#### The classical limit: ε→0 on the action
 
 <a href="articles_physics/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget.html">Two Couplings, One Corner: $\alpha_s/\pi$ Sets Every Mixed Budget</a>
 
@@ -5676,7 +5676,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <!-- the Dirac action in the rest frame to first order in $1/m$; the Schrödinger action plus $\frac{q}{m}\vec S\cdot\vec B$; $g=2$ as the ratio of two currents and not a parameter; the error term displayed; the three losses of the limit. **And Foldy–Wouthuysen is the odd part divided by the mass: the generator is $-iO/2m$ and the split is the algebra's parity grading, not a matrix arrangement.** -->
 
 
-#### The composite: ε_cls→0 then v/c→0
+#### The composite: ε→0 then v/c→0
 
 <a href="articles_physics/the-term-nobody-adds-alpha-over-pi-times-z-alpha-squared-is-the-size-of-the-lamb-shift.html">The Term Nobody Adds: $\alpha/\pi\cdot(Z\alpha)^2=1.2\times10^{-7}$ Is the Size of the Lamb Shift</a>
 
@@ -5757,7 +5757,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <!-- inertial and rotating frames; the pendulum in the rotating frame; the geometric meaning, geodesic turning and holonomy; the rotor and the double cover; the relation to other geometric phases. Spin 0 in origin by its carrier, but the content is a holonomy statement: the article continues the geometric-phase chain that runs through Hannay's angles. -->
 
 
-#### The short-wavelength limit: ε→0
+#### The short-wavelength limit: ε→0 on the length
 
 <a href="articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html">$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem</a>
 
@@ -6168,7 +6168,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
      articles_internal/approximation-Standard-Model-Force-Free.md. The slugs below are fixed; no article is written
      yet. -->
 
-#### The classical limit: ε_cls→0
+#### The classical limit: ε→0 on the action
 
 <a href="articles_physics/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves.html">The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves</a>
 <!-- origin of the model: with no vertex there is no diagram to draw, so the only $h/2\pi$-dependent piece of the layer is the Gaussian determinant, which is the vacuum energy: it shifts no row, no mass and no propagator, so every quantity built from the rows is exact at order zero and the corner's remainder is a constant, observable only as a difference between two boundary conditions and not as a truncation error. -->
@@ -6199,7 +6199,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics/the-nine-masses-and-the-one-ratio-which-carrier-obeys-the-corner.html">The Nine Masses and the One Ratio: Which Carrier Obeys the Corner</a>
 <!-- the applications: at a fixed kinetic energy $v/c\propto 1/\sqrt m$, so $1$ eV gives $2.0\times10^{-3}$ for the electron and $3.4\times10^{-6}$ for the top, a factor $582$: the corner's availability is a property of the process and not of the carrier, and the free layer is the only place this can be said without a binding energy setting $v$. -->
 
-#### The short-wavelength corner: ε→0
+#### The short-wavelength corner: ε→0 on the length
 
 <a href="articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html">Nine Carriers Without a Wavelength: Why the Corner Cannot Be Stated for the Photon and the Gluons</a>
 <!-- origin of the model: $\varepsilon=\lambda_m/(2\pi L)$ needs a theory-side length, and the nine massless vectors have none: the corner exists on sixteen of the twenty-five carrier fields, the three massive vectors, the twelve fermions and the scalar, so its domain is a subset of the roster — a restriction no other corner of the corpus carries. -->
@@ -6543,7 +6543,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
      articles_internal/approximation-Quantum-Chromodynamics.md. The slugs below are fixed; no article is written
      yet. -->
 
-#### The classical limit: ε_cls→0
+#### The classical limit: ε→0 on the action
 
 <a href="articles_physics/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus.html">The Sixteenfold Weight: $\alpha_s/\pi=3.75\times10^{-2}$ and the Worst Classical Limit in the Corpus</a>
 <!-- origin of the model: the loop weight is $0.1179/\pi=3.75\times10^{-2}$ against QED's $2.32\times10^{-3}$, a factor $16.2$, and every mixed QCD–QED budget is therefore set by the strong sector: no amount of electromagnetic work recovers what the loop cut already spent. -->
@@ -6583,7 +6583,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds.html">The Octet Is Repulsive: $+\tfrac16$ Against $-\tfrac43$</a>
 <!-- the field equation: the same corner that binds the singlet at $-\tfrac43\alpha_s/r$ repels the octet at $+\tfrac16\alpha_s/r$, and no abelian theory can produce a sign flip from the same exchange because a $\mathrm{U}(1)$ charge has no second channel. -->
 
-#### The composite corner: ε_cls→0 then v/c→0
+#### The composite corner: ε→0 then v/c→0
 
 <a href="articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html">The Ledger of Two Collapses in a Non-Abelian Theory: Terms That Survive and Charges That Precess</a>
 <!-- origin of the model: the two collapses remove the magnetic half and then its dynamics, and what is left is not QED's Coulomb plus a static current but a theory whose colour vector turns while it moves: the survivor of the double cut is a precessing charge, which the abelian composite cannot have. -->
@@ -6603,7 +6603,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics/electric-screening-without-magnetic-screening-the-corner-s-one-classical-length.html">Electric Screening Without Magnetic Screening: The Corner's One Classical Length</a>
 <!-- from the fluid equations to the thermodynamic equations: $\lambda_D$ is built from $kT$, $n$ and $g_s$ and is fully classical, while the magnetic screening length is not classical at all: it is generated at one loop and vanishes at the corner, so the corner has one screening length where QED's plasma is usually credited with two. -->
 
-#### The short-wavelength corner: ε→0
+#### The short-wavelength corner: ε→0 on the length
 
 <a href="articles_physics/two-ratios-and-neither-is-z-alpha-the-photon-and-the-parton-in-one-corner.html">Two Ratios and Neither Is $Z\alpha$: The Photon and the Parton in One Corner</a>
 <!-- origin of the model: there is no $Z$ in this density, so the corner's value cannot be $Z\alpha$: the photon's ratio is $\lambda/L$ and the parton's is $\lambda_m/(2\pi L)$, and the parton's is set by $\alpha_s$ and a logarithm rather than by a nuclear charge — the one place where QED's sharpest number has no analogue. -->
@@ -6985,7 +6985,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
      articles_internal/approximation-Quantum-Electrodynamics.md. The slugs below are fixed; no article is written
      yet. -->
 
-#### The classical limit: ε_cls→0
+#### The classical limit: ε→0 on the action
 
 <a href="articles_physics/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html">The Direction the Remainder Grows: $\alpha/\pi$ at the Electron Mass and at $M_Z$</a>
 <!-- origin of the model: $2.32\times10^{-3}\to2.49\times10^{-3}$ across five decades of scale, growing because $b>0$; the primordial corner's remainder shrinks toward the UV and this one's grows, so “the classical limit” means opposite things on the two sides of $M_{\mathrm{VR}}$. -->
@@ -7056,7 +7056,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics/landau-levels-in-biquaternionic-form.html">Landau Levels in Biquaternionic Form</a>
 <!-- the charged particle in the framework; the Landau condition; the symmetric representative and the guiding centre; degeneracy and the flux quantum; spin, and what is not here. -->
 
-#### The composite corner: ε_cls→0 then v/c→0
+#### The composite corner: ε→0 then v/c→0
 
 <a href="articles_physics/the-ledger-of-two-collapses-which-two-of-the-four-terms-survive.html">The Ledger of Two Collapses: Which Two of the Four Terms Survive</a>
 <!-- origin of the model: $\tfrac12(\nabla A_0)^2+\tfrac12(\nabla\times\mathbf A)^2$ loses its magnetic half to the velocity cut and its magnetic *dynamics* to the loop cut; the two losses are at different orders and the ledger says which is which – a distinction no other corner can draw, because elsewhere a deletion is either exact or approximate and never both. -->
@@ -7073,7 +7073,7 @@ projected leaves a smaller exact display, and neither move owes an error bar. --
 <a href="articles_physics/debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length.html">Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length</a>
 <!-- from the fluid equations to the thermodynamic equations: $\lambda_D=\sqrt{\epsilon_0kT/ne^2}$ is built from $k$ and $e$ and not from $h$, so the corner's one thermodynamic length is fully classical; the article shows where $h$ returns – the degeneracy pressure at high density – and why the corner's thermodynamics stops at the ideal gas. -->
 
-#### The short-wavelength corner: ε→0
+#### The short-wavelength corner: ε→0 on the length
 
 <a href="articles_physics/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html">Two Ratios That Are Not One: $\lambda/L$ for the Photon and $\lambda_m/(2\pi L)=Z\alpha$ for the Electron</a>
 <!-- origin of the model: the corner's coordinate is $\varepsilon$, but the photon's is $\lambda/L$ and the electron's is $\lambda_m/(2\pi L)$; in hydrogen the second is $7.3\times10^{-3}$ and the first is not, and no other category can state the difference because no other has a massive carrier and a massless one in the same density. -->
