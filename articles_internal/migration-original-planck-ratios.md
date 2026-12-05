@@ -76,27 +76,17 @@ $$
 
 ### A Display With No Numbers
 
-**Exercises:** the classification of a field, and a substitution that has nothing to multiply. The Klein-Gordon equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=0$, the field written $\xi$ as the real scalar of the field family and never as a capital resolved against the element $X$, with $\Box_\Phi$ in $\mathrm{m^{-2}}$ and $\nu_m=mc/h$ in $\mathrm{m^{-1}}$.
+**Exercises:** the field's classification, and a substitution whose two scales cancel. The Klein-Gordon equation is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\xi=0$, with $\Box_\Phi$ in $\mathrm{m^{-2}}$, $\nu_m=mc/h$ in $\mathrm{m^{-1}}$, and $\xi$ the real scalar of the field family.
 
-**Step one classifies three symbols, and the field is the one that needs the judgement.** $\Box_\Phi$ carries $\mathrm{L}^{-2}$ and $\nu_m$ carries $\mathrm{L}^{-1}$. The field enters linearly and homogeneously, so the equation does not fix its dimension: a scale on $\xi$ multiplies both terms and cancels. $\xi$ therefore takes no scale here, and the two terms of the sum must share one dimension, which they do.
-
-**The substitution divides each symbol by the scale of its own dimension.** The scales are the box scale $\Box_P=1/l_P^{2}$ and the wave-number scale $\nu_P=1/l_P$, so
+**The coefficients take ratios and the field takes none.** $\Box_\Phi$ is divided by $1/l_P^{2}$ and $\nu_m$ by $1/l_P$; $\xi$ enters linearly and homogeneously, so a scale on it multiplies both terms and cancels, and it carries no ratio. Since $\nu_m l_P=m/m_P$ exactly,
 
 $$
-\frac{\Box_\Phi}{\Box_P}-4\pi^{2}\Bigl(\frac{\nu_m}{\nu_P}\Bigr)^{2}=0 ,
-\qquad \Box_P=\nu_P^{2}=\frac{1}{l_P^{2}} .
+\Bigl(l_P^{2}\Box_\Phi-4\pi^{2}\Bigl(\frac{m}{m_P}\Bigr)^{2}\Bigr)\xi=0 .
 $$
 
-**The two scales are equal — both are $1/l_P^{2}$ — so one scale serves both terms and cancels:**
+**The mass term is now a number times the box scale.** $4\pi^{2}(m/m_P)^{2}$ is dimensionless, $l_P^{2}$ carries the whole $\mathrm{L}^{-2}$ of the equation, and the two terms stay homogeneous. No value changed and step four does not apply.
 
-$$
-\frac{\Box_\Phi}{\Box_P}-4\pi^{2}\Bigl(\frac{\nu_m}{\nu_P}\Bigr)^{2}
-=\Bigl(l_P^{2}\Box_\Phi-4\pi^{2}(\nu_m l_P)^{2}\Bigr)=0 .
-$$
-
-**The middle expression is the definition of the ratio, not the equation.** $l_P^{2}\Box_\Phi$ *is* $\Box_\Phi/\Box_P$ and $\nu_m l_P$ *is* $\nu_m/\nu_P$; the parenthesis is dimensionless and the scale inside it cancels between its two terms. A display that stops at the parenthesis has left a dimensionful scale in an equation claimed to be dimensionless, which is the same error as writing $m$ where $m/m_P$ is meant; the tilde is the letter that removes it.
-
-**What the case shows.** No value changes, because there is no value. The substitution is dimensional, not numeric, and the equation's shape is recovered rather than altered: the scale appears twice with opposite powers and leaves. Step four of the procedure does not apply, and applying it would be an error.
+**The case earns its place because the no-op is not one.** $\nu_m$ is gone and $m/m_P$ has taken its place; a substitution that leaves the shape of an equation alone can still have removed every dimensionful coefficient from it.
 
 ### A Table Where Every Row Must Reproduce the Division
 
