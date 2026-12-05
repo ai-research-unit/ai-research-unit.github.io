@@ -77,7 +77,7 @@
 <p><strong>Claim.</strong> At $h/2\pi\to0$ the mode amplitudes become $c$-numbers and the number operator's commutator vanishes. With it vanishes the antisymmetric part of the two-point function, which is the transition amplitude. What survives is the symmetric part, a Green's function of the classical equation. That is why the propagator can be read on both sides of the corner and the cross section cannot.</p>
 <p>$$
 \boxed{\;G_2=\underbrace{\tfrac12\langle\{\phi(x),\phi(y)\}\rangle}_{\text{survives}}
-+\underbrace{\tfrac12\langle[\phi(x),\phi(y)]\rangle}_{\text{vanishes with}\ \hbar}.\;}
++\underbrace{\tfrac12\langle[\phi(x),\phi(y)]\rangle}_{\text{vanishes with}\ \frac{h}{2\pi}}.\;}
 $$</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-quantum-content-sits-in-one-commutator">1. The quantum content sits in one commutator</h3>
@@ -85,9 +85,9 @@ $$</p>
 \phi(x)=\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{\sqrt{2E_p}}
 \left(a_p e^{-ip\cdot x}+a^{\dagger}_p e^{ip\cdot x}\right),
 \qquad
-[a_p,a_q^{\dagger}]=\hbar(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q).
+[a_p,a_q^{\dagger}]=\frac{h}{2\pi}(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q).
 $$</p>
-<p>At $\hbar=0$ the amplitudes commute and can be diagonalised together. The tower of $n$-particle states becomes one representation in which every mode has a definite amplitude: one history.</p>
+<p>At $\frac{h}{2\pi}=0$ the amplitudes commute and can be diagonalised together. The tower of $n$-particle states becomes one representation in which every mode has a definite amplitude: one history.</p>
 <h3 id="2-it-is-not-decoherence">2. It is not decoherence</h3>
 <p>Decoherence selects one branch and hands the others to an environment. The corner removes the algebra that made the branches distinct, so a superposition of one particle and two is not suppressed — it ceases to be expressible.</p>
 <h3 id="3-the-split-of-the-two-point-function">3. The split of the two-point function</h3>
@@ -96,17 +96,17 @@ $$</p>
 $$</p>
 <p>The antisymmetric part is</p>
 <p>$$
-[\phi(x),\phi(y)]=\hbar\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{2E_p}
+[\phi(x),\phi(y)]=\frac{h}{2\pi}\int\frac{\mathrm d^{3}p}{(2\pi)^{3}}\frac{1}{2E_p}
 \left(e^{-ip\cdot(x-y)}-e^{ip\cdot(x-y)}\right),
 $$</p>
-<p>which is $\hbar$ times a fixed distribution. The symmetric part's response piece is the inverse of the classical operator.</p>
+<p>which is $\frac{h}{2\pi}$ times a fixed distribution. The symmetric part's response piece is the inverse of the classical operator.</p>
 <h3 id="4-what-survives-is-an-inverse">4. What survives is an inverse</h3>
 <p>$$
 G(x-y)=\int\frac{\mathrm d^{4}p}{(2\pi)^{4}}\frac{e^{-ip\cdot(x-y)}}{p^{2}-m^{2}+i\epsilon},
 \qquad
 G(x)=\frac{1}{4\pi^{2}(x^{2}-i\epsilon)}\ \ (m=0).
 $$</p>
-<p>No $\hbar$ appears. The retarded, advanced and Feynman versions differ by solutions of the homogeneous equation — a choice of boundary condition, not of vacuum.</p>
+<p>No $\frac{h}{2\pi}$ appears. The retarded, advanced and Feynman versions differ by solutions of the homogeneous equation — a choice of boundary condition, not of vacuum.</p>
 <h3 id="5-the-propagator-against-the-cross-section">5. The propagator against the cross section</h3>
 <div class="table-scroll"><table>
 <thead>
@@ -136,7 +136,7 @@ $$</p>
 </table></div>
 <p>A propagator is an inverse, and an inverse does not need an amplitude. A cross section is a squared overlap, and the overlap has gone with the algebra.</p>
 <h3 id="6-what-is-lost">6. What is lost</h3>
-<p>The particle interpretation. A solution is not a state with $n$ quanta; its energy is the integral of the stress tensor, not the sum of $\hbar\omega$ over occupied modes. The two agree in the mean and differ in the fluctuation, and the difference is the corner.</p>
+<p>The particle interpretation. A solution is not a state with $n$ quanta; its energy is the integral of the stress tensor, not the sum of $\frac{h}{2\pi}\omega$ over occupied modes. The two agree in the mean and differ in the fluctuation, and the difference is the corner.</p>
 <h3 id="7-the-count-per-mode">7. The count per mode</h3>
 <p>$$
 \operatorname{span}\{|0\rangle,|1\rangle,\dots\}\ \longrightarrow\ \mathbb{R}^{2}=\{(q,p)\},
@@ -156,10 +156,10 @@ a transition amplitude.</p>
 </ul>
 <h2 id="five-sentence-summary">Five-Sentence Summary</h2>
 <ol>
-<li>The promotion puts all the quantum content into the mode commutator, which is proportional to $\hbar$.</li>
-<li>Sending $\hbar$ to zero makes the amplitudes commute and collapses the Fock space to one history.</li>
+<li>The promotion puts all the quantum content into the mode commutator, which is proportional to $\frac{h}{2\pi}$.</li>
+<li>Sending $\frac{h}{2\pi}$ to zero makes the amplitudes commute and collapses the Fock space to one history.</li>
 <li>The two-point function splits into a symmetric Green's function and an antisymmetric transition amplitude.</li>
-<li>The antisymmetric part vanishes with $\hbar$; the symmetric part survives and is $\hbar$-free.</li>
+<li>The antisymmetric part vanishes with $\frac{h}{2\pi}$; the symmetric part survives and is $\frac{h}{2\pi}$-free.</li>
 <li>So the propagator is readable on both sides and the cross section is not.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
