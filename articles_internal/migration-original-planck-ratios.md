@@ -55,7 +55,7 @@ and a derivative of order $n$ absorbs $l_P^{\,n}$. Multiplying the operator by a
 2. **Build the substitution list.** One row per dimensional symbol from the dimension table of §*The Physics Dimensions*, and one row per constant from the residue table of §*The Original Planck Units*.
 3. **Substitute in every display.** Replace each symbol by its ratio, keep the ratio visible, replace each dimensional constant by its residue, and keep the $2\pi$ written out. A derivative is the exception and takes the treatment above: it absorbs the scale of its coordinates and becomes the dimensionless operator of the table, never a scale in front. Then use the two operations above and nothing else.
 4. **Convert every table.** Multiply each value by its conversion factor, name the scale in the column header, and keep the SI column beside it.
-5. **Convert the prose.** A value with a unit becomes a ratio plus the scale name: "the mass is $9.1\times10^{-31}\ \mathrm{kg}$" becomes "the mass is $4.185\times10^{-23}$ Planck masses".
+5. **Convert the prose.** A value with a unit becomes a ratio plus the scale name: "the mass is $9.1\times10^{-31}\ \mathrm{kg}$" becomes "the mass is $1.670\times10^{-23}$ Planck masses", the number the table below computes exactly.
 6. **Scan for unit tokens.** Both scans, given under *The Audit*. The count must be zero.
 7. **Record the doubtful cases.** Every symbol that did not fall cleanly into step 1, every reading that could go two ways, every sentence whose meaning changed.
 
