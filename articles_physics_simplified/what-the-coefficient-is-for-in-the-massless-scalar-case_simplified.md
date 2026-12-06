@@ -50,7 +50,7 @@ $\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$.
 ### 5. What it is not
 
 $A$ is not a mass (it has dimensions of a coupling squared), and it is not a prediction (it is a function of
-couplings and direction). The case predicts the form of $v$, not a number of GeV, and it does not solve the
+couplings and direction). The case predicts the form of $v$, not a number, and it does not solve the
 hierarchy problem.
 
 ## What This Simplification Omits

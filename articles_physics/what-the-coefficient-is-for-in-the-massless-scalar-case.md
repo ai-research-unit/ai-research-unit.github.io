@@ -138,7 +138,7 @@ driven by a gauge coupling's smallness, the other by a quartic's ratio to its ow
 **The comparison with the Standard Model.** The Standard Model's electroweak scale is an input: the Higgs mass
 parameter is put in and the vacuum expectation value follows. Here nothing is put in, so the comparison is not
 "the same number, differently derived" but "a number where the Standard Model has a parameter". A reader looking
-for a prediction of $v$ in GeV will not find one, and should not: the case predicts the *form* of $v$ in terms of
+for a predicted value of $v$ will not find one, and should not: the case predicts the *form* of $v$ in terms of
 the quartics.
 
 **What a reader should not conclude.** That the hierarchy is natural, or that it is a solution of the hierarchy
