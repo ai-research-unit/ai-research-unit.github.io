@@ -18,7 +18,7 @@ Internal working note, 2026-12-06. The provenance companion to *Physics Units an
 
 **The claim he made for the units.** That units so built are independent of special bodies or substances and therefore keep their meaning *for all times and for all, including extraterrestrial and non-human, cultures*  -  the sentence that makes them natural rather than conventional. It is a metrological claim, not a quantum one, and it survives the later quantum reading unchanged.
 
-**The constant he called the quantum of action, later denoted $h$, is whole.** It is the action of one cycle, and, in the quantum language that came a year later, every equality below is one quantum of it.
+**The action constant, later denoted $h$ and later called the quantum of action, is whole.** It is the action of one cycle, and, in the quantum language that came a year later, every equality below is one quantum of it.
 
 ## 2. The Definitions
 
@@ -69,7 +69,7 @@ Each identity is one quantum, whole, read retrospectively. The action of one Pla
 | Planck temperature | $T_P=E_P/k_B$ | $3.551\,351\times10^{32}\ \mathrm{K}$ |
 | Planck momentum | $p_P=m_Pc$ | $16.355\,21\ \mathrm{kg\,m\,s^{-1}}$ |
 | Planck frequency | $f_P=1/t_P$ | $7.399\,815\times10^{42}\ \mathrm{Hz}$ |
-| Planck wave number | $\nu_P=1/l_P$ | $2.468\,313\times10^{34}\ \mathrm{m^{-1}}$ |
+| Planck wavenumber | $\nu_P=1/l_P$ | $2.468\,313\times10^{34}\ \mathrm{m^{-1}}$ |
 | Planck force | $F_P=c^{4}/G$ | $1.210\,256\times10^{44}\ \mathrm{N}$ |
 | Planck power | $c^{5}/G$ | $3.628\,255\times10^{52}\ \mathrm{W}$ |
 | Planck density | $m_P/l_P^{3}$ | $8.204\,196\times10^{95}\ \mathrm{kg\,m^{-3}}$ |
@@ -83,7 +83,7 @@ Each identity is one quantum, whole, read retrospectively. The action of one Pla
 
 ## 4. What the Set Asserts
 
-**One exact identity and no residue: the Compton wavelength, the gravitational radius and the Planck length are one length.**
+**One exact identity: the Compton wavelength, the gravitational radius and the Planck length are one length.**
 
 $$
 \lambda_C(m_P)=\frac{h}{m_Pc}=l_P,\qquad
@@ -116,7 +116,7 @@ where $\nu_m=mc/h$ is the mass read as a cyclic wavenumber, in turns per metre. 
 | $k_B$ | $1$ | $k_B=E_P/T_P$ |
 | $\epsilon_0$ | $1$ | the charge anchor is $\epsilon_0$, Coulomb's law being $F=q_1q_2/(\epsilon_0r^{2})$ |
 | $\mu_0$ | $1$ | $\mu_0\epsilon_0=1/c^{2}$, and both anchors read $1$ |
-| $e$ | $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ | it is not the charge anchor; $q_P$ is |
+| $e$ | $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ | it is not the charge anchor; $\alpha_u=e^{2}/(\epsilon_0hc)=1/861.023$ |
 
 **Every constant reads $1$, and one ratio does not.** The five independent settings $c$, $G$, $h$, $k_B$ and $\epsilon_0$ read $1$; $\mu_0$ follows from $\mu_0\epsilon_0=1/c^{2}$ and also reads $1$. The charge scale is not a sixth constant: it is $\sqrt{\epsilon_0hc}$, built from three of the settings, and it reads $1$ because they do. The single measured number in the table is $e/q_P$.
 

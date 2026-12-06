@@ -76,7 +76,7 @@ $$
 | Planck force | $F_P=\dfrac{c^{4}}{G}$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}$ | $1.210\,256\times10^{44}\ \mathrm{N}$ |
 | Planck power | $E_P/t_P=\dfrac{c^{5}}{G}$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-3}$ | $3.628\,255\times10^{52}\ \mathrm{W}$ |
 | Planck frequency | $f_P=\dfrac{1}{t_P}$ | $\mathrm{T}^{-1}$ | $7.399\,815\times10^{42}\ \mathrm{Hz}$ |
-| Planck wave number | $\nu_P=\dfrac{1}{l_P}$ | $\mathrm{L}^{-1}$ | $2.468\,313\times10^{34}\ \mathrm{m^{-1}}$ |
+| Planck wavenumber | $\nu_P=\dfrac{1}{l_P}$ | $\mathrm{L}^{-1}$ | $2.468\,313\times10^{34}\ \mathrm{m^{-1}}$ |
 | Planck area | $l_P^{2}$ | $\mathrm{L}^{2}$ | $1.641\,344\times10^{-69}\ \mathrm{m^{2}}$ |
 | Planck volume | $l_P^{3}$ | $\mathrm{L}^{3}$ | $6.649\,660\times10^{-104}\ \mathrm{m^{3}}$ |
 | Planck density | $\dfrac{m_P}{l_P^{3}}$ | $\mathrm{M}\,\mathrm{L}^{-3}$ | $8.204\,196\times10^{95}\ \mathrm{kg\,m^{-3}}$ |
@@ -132,7 +132,7 @@ and the ratio is a name, not a division: $m/m_P$ is read *the mass in Planck mas
 | $k_B$ | $1$ | $k_B=E_P/T_P$, so $k_B$ is its own scale |
 | $\epsilon_0$ | $1$ | the charge anchor is $\epsilon_0$ |
 | $\mu_0$ | $1$ | $\mu_0\epsilon_0=1/c^{2}$, and both anchors read $1$ |
-| $e$ | $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ | it is not the charge anchor; $q_P$ is |
+| $e$ | $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ | it is not the charge anchor; $\alpha_u=e^{2}/(\epsilon_0hc)=1/861.023$ |
 
 **Five independent settings are one, and one ratio differs.** $c$, $G$, $h$, $k_B$ and $\epsilon_0$ read $1$; $\mu_0$ follows from $\mu_0\epsilon_0=1/c^{2}$ and also reads $1$. The charge scale is not a sixth setting: it is $\sqrt{\epsilon_0hc}$, built from three of them, and it reads $1$ because they do. The single measured number in the table is $e/q_P$.
 
@@ -152,7 +152,7 @@ $$
 \frac{E_{\mathrm{rest}}}{E_P}=\frac{m}{m_P}=\frac{T}{T_P}=\nu_m l_P ,
 $$
 
-and the mass wave number is that number. Away from rest the energy takes the temporal chain, $E/E_P=\nu_t^{\prime}l_P$ and $p/p_P=\nu_\Phi l_P$, from $\nu_t^{\prime}=E/(hc)$, $\nu_\Phi=p/h$ and $hc/l_P=E_P$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ survives multiplication by $l_P^{2}$, so the substitution changes no relation.
+and the mass wavenumber $\nu_m=mc/h$ is that number, in turns per metre. Away from rest the energy takes the temporal chain, $E/E_P=\nu_t^{\prime}l_P$ and $p/p_P=\nu_\Phi l_P$, from $\nu_t^{\prime}=E/(hc)$, $\nu_\Phi=p/h$ and $hc/l_P=E_P$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ survives multiplication by $l_P^{2}$, so the substitution changes no relation.
 
 **The physics lives in the ratios that remain.** Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m/m_P,\,T/T_P,\,r/l_P)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha_u=1/861.023$ in this set's convention, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number written in Planck units converts back by $Q=Q_{\mathrm{ratio}}\,Q_P$, so the change is bookkeeping and no information is lost.
 
