@@ -23,7 +23,7 @@ Why the question is not merely verbal, said once and then used. A force, in the 
 
 ## Conventions
 
-The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with inverse $G_{\imath\jmath}$, indices low. The Schwarzschild function is $f=1-2M/r$ in units $c=1$, so $M$ carries units of length; the orthonormal tetrad is $e_{\mathrm{frm},t}=f^{-1/2}\partial_{t}$, $e_{\mathrm{frm},r}=f^{1/2}\partial_{r}$, $e_{\mathrm{frm},\theta}=r^{-1}\partial_{\theta}$, $e_{\mathrm{frm},\theta_{\mathrm{azm}}}=(r\sin\theta)^{-1}\partial_{\theta_{\mathrm{azm}}}$.
+The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with inverse $G_{\imath\jmath}$, indices low. The Schwarzschild function is $f=1-2M/r$, so $M$ carries units of length; the orthonormal tetrad is $e_{\mathrm{frm},t}=f^{-1/2}\partial_{t}$, $e_{\mathrm{frm},r}=f^{1/2}\partial_{r}$, $e_{\mathrm{frm},\theta}=r^{-1}\partial_{\theta}$, $e_{\mathrm{frm},\theta_{\mathrm{azm}}}=(r\sin\theta)^{-1}\partial_{\theta_{\mathrm{azm}}}$.
 
 Two objects are used throughout, and the distinction between them is the article. The electric part of the curvature is $E_{\mathrm{frm},\imath\jmath}=R_{\mathrm{frm},\imath t\jmath t}$, the magnetic part is its dual, and the four-acceleration is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$. The first is what a gradiometer reads; the second is what an accelerometer reads.
 
@@ -74,12 +74,14 @@ Both statements are exact and were checked symbolically. The computation is on t
 The vanishing trace is the sharpest single fact in the article. The trace is $R_{\mathrm{frm},tt}$, and for a perfect fluid with density $\rho$ and pressure $p$,
 
 $$
-\operatorname{tr}E=R_{\mathrm{frm},tt}=8\pi G\left(T_{\mathrm{frm},tt}+\tfrac12 T\right)=4\pi G\left(\rho+3p\right),
+\operatorname{tr}E=R_{\mathrm{frm},tt}=8\pi\left(T_{\mathrm{frm},tt}+\tfrac12 T\right)=4\pi\left(\rho+3p\right),
 $$
 
 which is the active gravitational mass density and is zero in vacuum. Two consequences follow, and both are about what gravity is. First, the field has no local energy density of its own, which is why the energy of the gravitational field can be written only as a pseudotensor and never as a tensor: a genuinely local field energy would have to appear on the right-hand side, and there is no invariant place to put it. Second, pressure gravitates, and it gravitates with the same coefficient as density, which no force law whose charge is mass alone can reproduce.
 
-Two numbers from one planet, and they are read by two different instruments. At the Earth's surface $r_{s}/R=1.3923\times10^{-9}$, one part in $7.18\times10^{8}$. Half of that number is the Newtonian potential depth, $GM/(c^{2}R)=6.96\times10^{-10}$, which is also the fractional slowing of a clock at the surface, $1-r_{s}/2R=0.999999999304$. The tidal reading at the same place is $2GM/R^{3}=3.08\times10^{-6}\ \mathrm{s^{-2}}$, which is what a gradiometer measures. The first is a statement about clock rates and is removable by choosing a different frame; the second is curvature and is not.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+Two numbers from one planet, and they are read by two different instruments. At the Earth's surface $r_{s}/R=1.3923\times10^{-9}$, one part in $7.18\times10^{8}$. Half of that number is the Newtonian potential depth, $M/R=6.96\times10^{-10}$, which is also the fractional slowing of a clock at the surface, $1-r_{s}/2R=0.999999999304$. The tidal reading at the same place is $2M/R^{3}=1.69\times10^{80}$, which is what a gradiometer measures. The first is a statement about clock rates and is removable by choosing a different frame; the second is curvature and is not.
 
 ## The Curvature That Remains Is the Tidal Field, and the Correspondence Is Exact
 
@@ -140,7 +142,7 @@ The consequence is the strongest form of the dissent usually stated as "gravity 
 
 **The gauge formulation.** Gravity can be written with a tetrad and a spin connection, as a Poincaré gauge theory, or as a MacDowell–Mansouri model whose connection unifies the Lorentz group with translations. The construction is not decorative: it reproduces the Palatini action and makes the similarity to Yang–Mills structural rather than verbal. *The price.* The group acts on the frame bundle and the connection is the spin connection of the tangent bundle, so what is gauged is the local Lorentz freedom, which is a redundancy of the description and not a charge. Universality survives the reformulation: the charge is energy–momentum, which cannot be switched off, and a force whose charge is universal is one that no source configuration can remove. The gauge reading therefore does not restore the Newtonian sense of force; it relocates the question.
 
-The Newtonian limit is a force. At low energy and weak field the theory reduces to $F=GMm/r^{2}$, and celestial mechanics is done with that formula every day. *The price.* The limit is a limit. [The Newtonian Limit](the-newtonian-limit-closing-the-chain.html) closes this chain inside the framework's letters and shows that the potential is the time–time component of the frame perturbation, $h_{00}=r_{s}/r$, with $\gamma=1$ forced by the same trace reversal. Nothing is restored by the limit; the force is what the geometry looks like when it is truncated to first order.
+The Newtonian limit is a force. At low energy and weak field the theory reduces to $F=Mm/r^{2}$, and celestial mechanics is done with that formula every day. *The price.* The limit is a limit. [The Newtonian Limit](the-newtonian-limit-closing-the-chain.html) closes this chain inside the framework's letters and shows that the potential is the time–time component of the frame perturbation, $h_{00}=r_{s}/r$, with $\gamma=1$ forced by the same trace reversal. Nothing is restored by the limit; the force is what the geometry looks like when it is truncated to first order.
 
 **Gravitons.** If the metric is quantised, its quanta are exchanged, and an exchange diagram is a force in the same sense as photon exchange. *The price.* The statement is about a quantisation programme on a background, and this framework's quantisation is obstructed: [the quantum-gravity article](quantum-gravity-in-the-biquaternion-framework-the-two-sided-obstruction-and-the-modular-temperature.html) records the two-sided obstruction, and the graviton is not among the fifteen generators. Even where the programme succeeds, "force" then means a term in an effective action on a fixed background, which is the same truncation as the Newtonian limit and not a rival to the geometric description.
 
@@ -158,7 +160,7 @@ A third possibility the corpus cannot exclude. If the metric is not fundamental 
 
 ## What This Article Does Not Decide
 
-It does not fix a coupling. The constant $16\pi G/c^{4}$ is calibrated by the Newtonian limit and not derived, and the calibration is the same whether the description is geometric or force-like.
+It does not fix a coupling. The constant $16\pi$ is calibrated by the Newtonian limit and not derived, and the calibration is the same whether the description is geometric or force-like.
 
 It does not write the action. The exact frame functional, its variation and its boundary term are the subject of the articles cited above, and the absence of the first is what keeps the framework's own answer to this article's question provisional.
 
@@ -184,7 +186,7 @@ The count of forces is fixed by what is fundamental, and the corpus does not fix
 | --- | --- |
 | $\tilde E_{\Phi,\imath}$ | frame leg, a $\mathbb{B}_{\Phi}$-valued object |
 | $g_{\imath\jmath}$, $G_{\imath\jmath}$ | Gram matrix of the legs and its inverse |
-| $f$ | $1-2M/r$ in units $c=1$ |
+| $f$ | $1-2M/r$ |
 | $a_{\mu}$ | four-acceleration $\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$, what an accelerometer reads |
 | $E_{\mathrm{frm},\imath\jmath}$ | electric part of the curvature, $R_{\mathrm{frm},\imath t\jmath t}$ |
 | $B_{\mathrm{frm},\imath\jmath}$ | magnetic part, the dual of the same Riemann tensor |
@@ -196,7 +198,7 @@ The count of forces is fixed by what is fundamental, and the corpus does not fix
 
 - [The Force Content of the Primordial Model: One Connection, a Nine-Dimensional Kernel, and Rank Five](the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five.html), for the inventory argument this article does not repeat: the graviton is not among the fifteen.
 - [The Exact Gravitational Action](the-exact-gravitational-action-the-functional-the-boundary-term-and-the-variation.html), for the connection, the curvature two-form, the two natural functionals and what separates them.
-- [The Newtonian Limit: Closing the Chain](the-newtonian-limit-closing-the-chain.html), for the potential as $h_{00}$, the calibration of $16\pi G/c^{4}$ and the value of $\gamma$.
+- [The Newtonian Limit: Closing the Chain](the-newtonian-limit-closing-the-chain.html), for the potential as $h_{00}$, the calibration of $16\pi$ and the value of $\gamma$.
 - [Matter Into the Frame: The Variation That Defines the Source](matter-into-the-frame-the-variation-that-defines-the-source.html), for the dictionary that needs no assumption about the matter Lagrangian, which is universal coupling read as a chain rule.
 - [Conservation as a Consequence](conservation-as-a-consequence.html), for the two divergences and the frame version of the conservation laws.
 - [Extrinsic Curvature on a Frame](extrinsic-curvature-on-a-frame.html), for the boundary geometry that the geometric reading requires and the force reading does not.
