@@ -158,6 +158,8 @@ The phase's other corners are explicit about their remainders. The loop prints $
 and calls it a warning; the cut prints $(E/\Lambda)^2$ and calls it unpaid; the decoupling limit prints a symbol. The
 homogeneous limit prints nothing.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | corner | the number it uses | the remainder it states |
 |---|---|---|
 | classical | $\alpha_4/\pi$ | $1.85\%$ |
