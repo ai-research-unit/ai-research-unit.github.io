@@ -180,13 +180,90 @@ with $\nu_m=mc/h$ the cyclic wavenumber in Planck units, in turns per Planck len
 
 **Six checks, and each is arithmetic.** (1) $p_Pl_P/h$ and $E_Pt_P/h$ are each one to twelve digits. (2) $l_P/m_P=G/c^{2}$ to machine precision. (3) $\lambda_C(m_P)/l_P=1$ and $r_s(m_P)/l_P=2$. (4) $\sqrt{hG/c^{3}}$ from the 2019 SI values reproduces $4.051\,351\times10^{-35}\ \mathrm{m}$. (5) $m_Pc^{2}/k_B$ from the same values reproduces $3.551\,351\times10^{32}\ \mathrm{K}$. (6) $F_P=c^{4}/G$ and $c^{5}/G$ contain no radiation constant and are unchanged by any revaluation of $h$ or $k_B$.
 
+**Every object the corpus writes, and the unit its letter counts.** The tables above give the scales and what they are worth; this one gives the other half of the convention, the dimension of each object and therefore the Planck unit its letter is a number of. $\mathrm{E}$ abbreviates $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$ in this table alone, to keep three columns readable.
+
+| Object | Dimension | Planck unit |
+|---|---|---|
+| position | $\mathrm{L}$ | $l_P$ |
+| coordinate time | $\mathrm{T}$ | $t_P$ |
+| velocity | $\mathrm{L}\,\mathrm{T}^{-1}$ | $c_P=c$ |
+| acceleration | $\mathrm{L}\,\mathrm{T}^{-2}$ | $c/t_P$ |
+| mass | $\mathrm{M}$ | $m_P$ |
+| moment of inertia | $\mathrm{M}\,\mathrm{L}^{2}$ | $m_Pl_P^{2}=hl_P/c$ |
+| momentum | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $p_P=m_Pc=h/l_P$ |
+| wave number | $\mathrm{L}^{-1}$ | $k_P=1/l_P$ |
+| frequency, decay rate | $\mathrm{T}^{-1}$ | $1/t_P$ |
+| action | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h_P=E_Pt_P=h$ |
+| angular momentum, spin | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h$ |
+| force | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}$ | $E_P/l_P$ |
+| power | $\mathrm{E}\,\mathrm{T}^{-1}$ | $E_P/t_P$ |
+| energy | $\mathrm{E}$ | $E_P$ |
+| temperature | $\Theta$ | $T_P=E_P/k_B$ |
+| entropy, heat capacity | $\mathrm{E}\,\Theta^{-1}$ | $k_B$ |
+| entropy density | $\mathrm{E}\,\mathrm{L}^{-3}\,\Theta^{-1}$ | $k_B/l_P^{3}$ |
+| specific heat, specific entropy | $\mathrm{L}^{2}\,\mathrm{T}^{-2}\,\Theta^{-1}$ | $k_B/m_P$ |
+| thermal conductivity | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-3}\,\Theta^{-1}$ | $k_B/(l_Pt_P)$ |
+| energy density, pressure | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ |
+| mass density | $\mathrm{M}\,\mathrm{L}^{-3}$ | $m_P/l_P^{3}$ |
+| areal mass density | $\mathrm{M}\,\mathrm{L}^{-2}$ | $m_P/l_P^{2}$ |
+| number density | $\mathrm{L}^{-3}$ | $n_P=1/l_P^{3}$ |
+| mass flow rate | $\mathrm{M}\,\mathrm{T}^{-1}$ | $m_P/t_P$ |
+| area, cross section | $\mathrm{L}^{2}$ | $l_P^{2}$ |
+| volume | $\mathrm{L}^{3}$ | $l_P^{3}$ |
+| cross section times velocity | $\mathrm{L}^{3}\,\mathrm{T}^{-1}$ | $l_P^{3}/t_P$ |
+| number flux | $\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $1/(l_P^{2}t_P)$ |
+| intensity, energy flux | $\mathrm{M}\,\mathrm{T}^{-3}$ | $E_P/(l_P^{2}t_P)$ |
+| power density | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-3}$ | $E_P/(l_P^{3}t_P)$ |
+| diffusivity, kinematic viscosity | $\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $l_P^{2}/t_P$ |
+| dynamic viscosity | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $m_P/(l_Pt_P)$ |
+| surface tension | $\mathrm{M}\,\mathrm{T}^{-2}$ | $m_P/t_P^{2}$ |
+| specific energy, gravitational potential | $\mathrm{L}^{2}\,\mathrm{T}^{-2}$ | $c^{2}$ |
+| curvature | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ |
+| gradient | $\mathrm{L}^{-1}$ | $1/l_P$ |
+| Laplacian | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ |
+| d'Alembertian | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ |
+| time derivative | $\mathrm{T}^{-1}$ | $1/t_P$ |
+| measure, four-volume | $\mathrm{L}^{4}$ | $l_P^{4}$ |
+| measure, time | $\mathrm{T}$ | $t_P$ |
+| scalar field | $\mathrm{L}^{-1}$ | $1/l_P$ |
+| spinor field | $\mathrm{L}^{-3/2}$ | $l_P^{-3/2}$ |
+| Green's function, propagator | $\mathrm{L}^{n-4}$ | $l_P^{n-4}$ |
+| charge | $\mathrm{Q}$ | $q_P=\sqrt{\epsilon_0hc}$ |
+| current | $\mathrm{Q}\,\mathrm{T}^{-1}$ | $q_P/t_P$ |
+| charge density | $\mathrm{Q}\,\mathrm{L}^{-3}$ | $q_P/l_P^{3}$ |
+| surface charge density | $\mathrm{Q}\,\mathrm{L}^{-2}$ | $q_P/l_P^{2}$ |
+| current density | $\mathrm{Q}\,\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $q_P/(l_P^{2}t_P)$ |
+| electric dipole moment | $\mathrm{Q}\,\mathrm{L}$ | $q_Pl_P$ |
+| magnetic dipole moment | $\mathrm{Q}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $q_Pl_P^{2}/t_P$ |
+| gauge potential | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $A_P=p_P/q_P=h/(l_Pq_P)$ |
+| electric field | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}\,\mathrm{Q}^{-1}$ | $E_{\imath P}=F_P/q_P$ |
+| magnetic field | $\mathrm{M}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $B_{\imath P}=E_{\imath P}/c$ |
+| $H$ field, magnetisation | $\mathrm{Q}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $H_{\imath P}=h/(q_Pl_P^{2})=A_P/l_P$ |
+| magnetic flux | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $h/q_P$ |
+| vacuum permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ |
+| permeability | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=1/(\epsilon_{0P}c^{2})$ |
+| impedance | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-2}$ | $Z_P=h/q_P^{2}=1/(\epsilon_0c)$ |
+| covariant derivative | of $\partial_\mu$ | $l_P$ |
+| Fermi constant | $\mathrm{E}^{-2}$ | $E_P^{-2}$ |
+| Lagrangian density | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ |
+
+**A composite takes the product of its rows, and no composite needs a row of its own.** Pressure is the force row over the area row and also the energy-density row; a luminosity is the power row; a Hubble rate is the frequency row; a cosmological constant is the curvature row; $\langle\sigma v\rangle$ is the area row times the velocity row; a power per volume is the power row over the volume row. Multiplying the rows multiplies their units, and the product of the ratios is the ratio of the product.
+
+**A dimensionless object takes no row and no unit.** $\alpha$, $\beta=v/c$, an angle, a mass ratio, the $g$ factor, a strain and the argument of an exponential are numbers already; a row for one of them would divide a pure number by a Planck unit of a dimension it does not have.
+
+**A velocity is the one row the physics had already written as a ratio.** $\beta=v/c$ is a ratio before the convention names it, and it is the model for the rest: the convention creates no ratios, it removes the units in which they were quoted.
+
+**A mass and an angular wavenumber are different rows, and the dispersion box takes the second.** The letter in $\Box_\Phi-\kappa_m^{2}$ is an angular wavenumber in Planck units, not the mass ratio $m$. One full turn relates the two, and the turn is a conversion that appears where a reader passes between them and nowhere in a display that already carries $\kappa_m$.
+
+**The electromagnetic rows are unrationalized and carry no circle constant.** With Coulomb's law $F=q_1q_2/(\epsilon_0r^{2})$ and $\epsilon_0=1$, the charge is $q_P=\sqrt{\epsilon_0hc}$, and it reads $1$ because $\epsilon_0$, $h$ and $c$ do. The permittivity row is $\epsilon_{0P}=q_P^{2}/(hc)$, the permeability row follows from $\mu_{0P}\epsilon_{0P}=1/c^{2}$, and the impedance row is $Z_P=h/q_P^{2}=1/(\epsilon_0c)$. **The four components of the potential take one unit, because the temporal slot is a length:** $A_\mu$ carries $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ in all four slots, so it is written in $A_P=p_P/q_P=h/(l_Pq_P)$, and a writing that puts the scalar potential in volts and the vector in $\mathrm{Wb\,m^{-1}}$ carries a factor $c$ between them, which is not a second unit. The fields follow from the same unit, $E_{\imath P}=F_P/q_P$ and $B_{\imath P}=E_{\imath P}/c$, so $q_PE_{\imath P}=F_P$ and $q_PcB_{\imath P}=F_P$ read that the Planck charge in the Planck field feels the Planck force. **A field unit invented independently of this one is the failure mode of the block:** it shows up as a coupling that is not a number.
+
 ## Summary
 
 **Five dimensions.** Length, time, mass, temperature and charge, with $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$ and $\mathrm{Q}$ written only in tables; every other dimension is a product of powers of them. A display carries its whole dimension or none, a conversion goes through a constant on the page, and a pure number is the only argument a transcendental function may take.
 
 **Planck's 1899 set.** Four constants, the charge anchor and five scales: $c=G=h=k_B=\epsilon_0=1$, with $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$ and $q_P=4.701\,297\times10^{-18}\ \mathrm{C}$. The charge scale is $\sqrt{\epsilon_0hc}$, read from Coulomb's law with the unrationalized permittivity, and it reads $1$; the single residue of the set is $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$.
 
-**Only ratios.** Every physical quantity is the number of Planck units of its dimension, carried by the letter itself: $m$ is the mass in Planck masses, $r$ the length in Planck lengths, $E$ the energy in Planck energies. No denominator is printed, no dimensional quantity survives, and the SI value is quoted beside the number and never inside an equation.
+**Only ratios.** Every physical quantity is the number of Planck units of its dimension, carried by the letter itself: $m$ is the mass in Planck masses, $r$ the length in Planck lengths, $E$ the energy in Planck energies, and the table above settles the unit for every other object the corpus writes. No denominator is printed, no dimensional quantity survives, and the SI value is quoted beside the number and never inside an equation.
 
 ## Further Reading
 

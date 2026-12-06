@@ -194,7 +194,7 @@
 <!-- the two superscript tokens; the subscripts, count against name, role labels, signs and the allowed forms; the labels and the Fock and opposite marks. no physical readings. -->
 
 <a href="articles_physics_simplified/physics-units-and-the-original-planck-units_simplified.html">Physics Units and the Original Planck Units (simplified)</a>
-<!-- the five dimensions and the rule of the display; the original h-based Planck units the corpus uses exclusively; the two sets and the factor sqrt(2 pi); the ratio rule, the two residues and the fold -->
+<!-- the five dimensions and the rule of the display; the original h-based Planck units the corpus uses exclusively, with their provenance and their interlock; the ratio rule, the one residue and the fold c=G=h=k_B=epsilon_0=1 -->
 <a href="articles_physics_simplified/common-elements-conventions_simplified.html">Common Elements Conventions (simplified)</a>
 <!-- the element conventions: the rule that the coefficients of one element share one unit; the glyph catalogue, the operators, the four-vectors, the fields and the observables; the units and the Planck system are in Physics Units and the Original Planck Units -->
 

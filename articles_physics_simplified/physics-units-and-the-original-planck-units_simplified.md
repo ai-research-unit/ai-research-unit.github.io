@@ -58,6 +58,6 @@ The corpus works in Planck's 1899 units, the constants set to one and every quan
 
 ## What This Simplification Omits
 
-- The constants table, the eighteen-row scale table, the conversion factors by unit, and the dimension table of the derived quantities.
+- The constants table, the eighteen-row scale table, the conversion factors by unit, the sixty-two-row table that gives every object the corpus writes with the Planck unit its letter counts, and the dimension table of the derived quantities.
 
 Kept: the five dimensions and the dimension rule; the four constants and their scales; the rule that the letter is the ratio; the residues; the exclusive naming of the set.

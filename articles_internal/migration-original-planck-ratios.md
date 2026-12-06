@@ -57,72 +57,7 @@ It is permitted only where the dimension convention is in play, it is written on
 
 **The test is one line: no scale may be printed.** Read the display and look for $l_P$, $t_P$, $m_P$, $E_P$, $T_P$, $q_P$ as a factor or a denominator. A display that shows one is unfinished even when its arithmetic is right.
 
-**One table, and this is the master list.** Every dimension the corpus prints, with its Planck unit. A dimension with no row of its own is a product of rows that have one, and its unit is the product of their units. The numerical value of each Planck unit is in *Physics Units and the Original Planck Units*, §*The Original Planck Units*, and is not repeated here. Each object is written with its own letter, the letter carries the ratio, and the unit column is what the letter counts.
-
-| Object | Dimension | Planck unit |
-|---|---|---|
-| position | $\mathrm{L}$ | $l_P$ |
-| coordinate time | $\mathrm{T}$ | $t_P$ |
-| velocity | $\mathrm{L}\,\mathrm{T}^{-1}$ | $c_P=c$ |
-| acceleration | $\mathrm{L}\,\mathrm{T}^{-2}$ | $c/t_P$ |
-| mass | $\mathrm{M}$ | $m_P$ |
-| moment of inertia | $\mathrm{M}\,\mathrm{L}^{2}$ | $m_Pl_P^{2}=hl_P/c$ |
-| momentum | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $p_P=m_Pc=h/l_P$ |
-| wave number | $\mathrm{L}^{-1}$ | $k_P=1/l_P$ |
-| frequency, decay rate | $\mathrm{T}^{-1}$ | $1/t_P$ |
-| action | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h_P=E_Pt_P=h$ |
-| angular momentum, spin | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h$ |
-| force | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}$ | $E_P/l_P$ |
-| power | $\mathrm{E}\,\mathrm{T}^{-1}$ | $E_P/t_P$ |
-| energy | $\mathrm{E}$ | $E_P$ |
-| temperature | $\Theta$ | $T_P=E_P/k_B$ |
-| entropy, heat capacity | $\mathrm{E}\,\Theta^{-1}$ | $k_B$ |
-| entropy density | $\mathrm{E}\,\mathrm{L}^{-3}\,\Theta^{-1}$ | $k_B/l_P^{3}$ |
-| specific heat, specific entropy | $\mathrm{L}^{2}\,\mathrm{T}^{-2}\,\Theta^{-1}$ | $k_B/m_P$ |
-| thermal conductivity | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-3}\,\Theta^{-1}$ | $k_B/(l_Pt_P)$ |
-| energy density, pressure | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ |
-| mass density | $\mathrm{M}\,\mathrm{L}^{-3}$ | $m_P/l_P^{3}$ |
-| areal mass density | $\mathrm{M}\,\mathrm{L}^{-2}$ | $m_P/l_P^{2}$ |
-| number density | $\mathrm{L}^{-3}$ | $n_P=1/l_P^{3}$ |
-| mass flow rate | $\mathrm{M}\,\mathrm{T}^{-1}$ | $m_P/t_P$ |
-| area, cross section | $\mathrm{L}^{2}$ | $l_P^{2}$ |
-| volume | $\mathrm{L}^{3}$ | $l_P^{3}$ |
-| cross section times velocity | $\mathrm{L}^{3}\,\mathrm{T}^{-1}$ | $l_P^{3}/t_P$ |
-| number flux | $\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $1/(l_P^{2}t_P)$ |
-| intensity, energy flux | $\mathrm{M}\,\mathrm{T}^{-3}$ | $E_P/(l_P^{2}t_P)$ |
-| power density | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-3}$ | $E_P/(l_P^{3}t_P)$ |
-| diffusivity, kinematic viscosity | $\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $l_P^{2}/t_P$ |
-| dynamic viscosity | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $m_P/(l_Pt_P)$ |
-| surface tension | $\mathrm{M}\,\mathrm{T}^{-2}$ | $m_P/t_P^{2}$ |
-| specific energy, gravitational potential | $\mathrm{L}^{2}\,\mathrm{T}^{-2}$ | $c^{2}$ |
-| curvature | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ |
-| gradient | $\mathrm{L}^{-1}$ | $1/l_P$ |
-| Laplacian | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ |
-| d'Alembertian | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ |
-| time derivative | $\mathrm{T}^{-1}$ | $1/t_P$ |
-| measure, four-volume | $\mathrm{L}^{4}$ | $l_P^{4}$ |
-| measure, time | $\mathrm{T}$ | $t_P$ |
-| scalar field | $\mathrm{L}^{-1}$ | $1/l_P$ |
-| spinor field | $\mathrm{L}^{-3/2}$ | $l_P^{-3/2}$ |
-| Green's function, propagator | $\mathrm{L}^{n-4}$ | $l_P^{n-4}$ |
-| charge | $\mathrm{Q}$ | $q_P=\sqrt{\epsilon_0hc}$ |
-| current | $\mathrm{Q}\,\mathrm{T}^{-1}$ | $q_P/t_P$ |
-| charge density | $\mathrm{Q}\,\mathrm{L}^{-3}$ | $q_P/l_P^{3}$ |
-| surface charge density | $\mathrm{Q}\,\mathrm{L}^{-2}$ | $q_P/l_P^{2}$ |
-| current density | $\mathrm{Q}\,\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $q_P/(l_P^{2}t_P)$ |
-| electric dipole moment | $\mathrm{Q}\,\mathrm{L}$ | $q_Pl_P$ |
-| magnetic dipole moment | $\mathrm{Q}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $q_Pl_P^{2}/t_P$ |
-| gauge potential | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $A_P=p_P/q_P=h/(l_Pq_P)$ |
-| electric field | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}\,\mathrm{Q}^{-1}$ | $E_{\imath P}=F_P/q_P$ |
-| magnetic field | $\mathrm{M}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $B_{\imath P}=E_{\imath P}/c$ |
-| $H$ field, magnetisation | $\mathrm{Q}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $H_{\imath P}=h/(q_Pl_P^{2})=A_P/l_P$ |
-| magnetic flux | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $h/q_P$ |
-| vacuum permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ |
-| permeability | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=1/(\epsilon_{0P}c^{2})$ |
-| impedance | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-2}$ | $Z_P=h/q_P^{2}=1/(\epsilon_0c)$ |
-| covariant derivative | of $\partial_\mu$ | $l_P$ |
-| Fermi constant | $\mathrm{E}^{-2}$ | $E_P^{-2}$ |
-| Lagrangian density | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ |
+**One table, and it is the units article's.** Every dimension the corpus prints, with its Planck unit, is in *Physics Units and the Original Planck Units*, §*The Original Planck Units: The 1899 Set*, under *Every object the corpus writes, and the unit its letter counts*, and it is not repeated here. A dimension with no row of its own is a product of rows that have one, and its unit is the product of their units; the numerical value of each scale is in the table above.
 
 **A composite takes the product of its rows, and the corpus prints no composite that needs a row of its own.** Pressure is the force row over the area row and is also the energy-density row; a luminosity is the power row; a Hubble rate is the frequency row; a cosmological constant is the curvature row; $\langle\sigma v\rangle$ is the area row times the velocity row; a conductivity over a density is the diffusivity row; a power per volume is the power row over the volume row. Multiplying the rows multiplies their units, and the product of the ratios is the ratio of the product.
 

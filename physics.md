@@ -167,7 +167,7 @@
 <!-- the two superscript tokens; the subscripts, count against name, role labels, signs and the allowed forms; the labels and the Fock and opposite marks. no physical readings. -->
 
 <a href="articles_physics/physics-units-and-the-original-planck-units.html">Physics Units and the Original Planck Units</a>
-<!-- the five dimensions with their SI units and the rule that a display carries its whole dimension or none; then Planck's original h-based units, the scales, the ratio rule, the residues (h/(2 pi) to 1/(2 pi) and e/q_P to sqrt(alpha/(2 pi))), the conversion factors and the fold c=G=h=k_B=4 pi epsilon_0=1, declared the corpus's system exclusively -->
+<!-- the five dimensions with their SI units and the rule that a display carries its whole dimension or none; then Planck's original h-based units, the provenance, the scales, the interlock, the ratio rule, the residues (the single one being e/q_P to sqrt(alpha_u)), the conversion factors, the table that gives every object the corpus writes with the Planck unit its letter counts, and the fold c=G=h=k_B=epsilon_0=1, unrationalized, declared the corpus's system exclusively -->
 <a href="articles_physics/common-elements-conventions.html">Common Elements Conventions</a>
 <!-- the element conventions: the rule that the coefficients of one element share one unit; the glyph catalogue, the operators, the four-vectors, the fields and the observables; the units and the Planck system are in Physics Units and the Original Planck Units -->
 
