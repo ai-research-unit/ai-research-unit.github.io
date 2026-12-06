@@ -179,13 +179,15 @@ The charge follows from the two indices and needs no separate rule. Moving a lep
 
 And $\bar X$ is not a different kind of object. It is the reverse amplitude of the same plane, which is why its mass is the same and its charge is the opposite. A reader who takes $X$ and $\bar X$ for two species has read a factor of two into the sextet that is not there: there are six particles because there are three spatial planes and two directions each.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The mass, and where it comes from. In the unbroken phase the mass of the sextet is exactly zero, and that zero is a property of the phase and not of the particle: with $Ξ=0$ there is no vacuum direction, the mass form is the zero operator, and the local symmetry is unbroken, so the zero survives to every order. The restructuring is what gives the six a mass, and it gives all of them the same one:
 
 $$
 32=2\cdot4^{2},
 $$
 
-where the four is the difference of the two $B-L$ eigenvalues of the vacuum, $-3$ and $+1$. The number is not free and it is the same for all six, because the six differ only in which spatial line they occupy. The full matrix, its diagonal form and the eigenvalue count are [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html), and the physics of the six — the $K_L\to\mu e$ bound at $250\ \mathrm{TeV}$ and why they are heavy rather than gone — is [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html).
+where the four is the difference of the two $B-L$ eigenvalues of the vacuum, $-3$ and $+1$. The number is not free and it is the same for all six, because the six differ only in which spatial line they occupy. The full matrix, its diagonal form and the eigenvalue count are [The Restructuring of the Primordial Model](the-restructuring-of-the-primordial-model-and-the-mass-of-the-six-leptoquarks.html), and the physics of the six — the $K_L\to\mu e$ bound at $8.17\times10^{-15}$ and why they are heavy rather than gone — is [Six Leptoquarks Above $M_{\mathrm{VR}}$](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html).
 
 ## The Spectrum: Fifteen Generators, Fifteen Particles
 
