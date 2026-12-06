@@ -33,6 +33,8 @@ If the ceiling were raised, the new vertices would be suppressed by powers of $\
 
 The cut is a stability condition as well as a bookkeeping rule. Raising the connections to three derivatives through $\operatorname{tr}F^{3}/\Lambda^{2}$ and the scalar to four through $\Xi D^{4}\Xi/\Lambda^{2}$ would introduce a fourth-order equation and, with it, an Ostrogradsky ghost. The apparatus of the tower would therefore contain a ghost-like degree that the truncated theory does not have, and that is a statement about the spectrum rather than about a vertex.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The cut's error has no value. The neglected term is $(E/\Lambda)^{2}$, and $\Lambda$ is not a parameter of the phase; the corner asserts $\Lambda>M_X$ and nothing more. The two evaluations that exist, $3.6\times10^{-28}$ at $M_P$ and $1$ at $M_X$, are quoted with the second excluded. So the apparatus section cannot carry a numerical error bar either.
 
 ## Why the Section Is Not Empty
