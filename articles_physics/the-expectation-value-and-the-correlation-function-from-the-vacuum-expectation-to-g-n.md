@@ -52,7 +52,7 @@ the expectation *in the presence of the source*, and its value at zero source is
 
 **The definition, operator side.** With the field promoted to an operator-valued field by the six canonical quantisations, the $n$-point function is the vacuum expectation of the time-ordered product,
 $$
-G_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,T\big\{\hat{\tilde\Xi}(x_1)\cdots\hat{\tilde\Xi}(x_n)\big\}\,\Big|\,0\Big\rangle ,
+G_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,T\big\{\tilde{Ξ}_{\mathrm{fop}}(x_1)\cdots\tilde{Ξ}_{\mathrm{fop}}(x_n)\big\}\,\Big|\,0\Big\rangle ,
 $$
 where $T$ orders the factors by the material time $r'_t$ and supplies, for each exchange of two odd factors, the sign the grading dictates. This is the object the $S$-matrix's Dyson series contracts; its contraction into propagators is [The Wick Theorem](the-wick-theorem-in-biquaternionic-form.html)'s.
 

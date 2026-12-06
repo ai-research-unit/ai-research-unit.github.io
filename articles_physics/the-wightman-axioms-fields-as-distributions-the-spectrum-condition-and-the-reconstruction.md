@@ -11,7 +11,7 @@
 
 **The four statements**, in the order the article argues them.
 
-- **The $W_n$ are tempered distributions, not functions.** A field at a point does not exist; a field smeared against a test function does. Every axiom is stated for the smeared object, and the corpus's habit of writing $\langle0|\hat{\tilde\Xi}(x)\cdots|0\rangle$ is a shorthand for a distributional pairing that the axiom makes precise.
+- **The $W_n$ are tempered distributions, not functions.** A field at a point does not exist; a field smeared against a test function does. Every axiom is stated for the smeared object, and the corpus's habit of writing $\langle0|\tilde{Ξ}_{\mathrm{fop}}(x)\cdots|0\rangle$ is a shorthand for a distributional pairing that the axiom makes precise.
 - **The five axioms, and which one carries the content.** Temperedness, covariance, the spectrum condition, locality, positivity. Four of the five are conditions of smoothness, symmetry or support; **positivity is the one with content**, and it is the one that makes a Hilbert space.
 - **The reconstruction turns the $W_n$ into a theory**, and its input is exactly the positivity. The Hilbert space is the completion of the span of smeared field products acting on the vacuum, modulo the null vectors that positivity alone permits.
 - **On the Euclidean side this is one operation read twice.** Reflection positivity and the pair (positivity, spectrum) are two faces of one map, and in this chart the map has a name: the conjugation $\flat$, whose fixed and anti-fixed loci are the two sectors.
@@ -22,19 +22,19 @@
 
 **The objects.** For each $n$ there is a **Wightman function**
 $$
-W_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,\hat{\tilde\Xi}(x_1)\cdots\hat{\tilde\Xi}(x_n)\,\Big|\,0\Big\rangle ,
+W_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,\tilde{Ξ}_{\mathrm{fop}}(x_1)\cdots\tilde{Ξ}_{\mathrm{fop}}(x_n)\,\Big|\,0\Big\rangle ,
 $$
 a module-valued object — a section of $\tilde\Xi^{\otimes n}$, exactly as [The Expectation Value and the Correlation Function](the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n.html) states for $G_n$ — and the two differ only in the ordering: $W_n$ is unordered and $G_n$ is time-ordered. **The distinction is worth making at the outset** because the axioms are stated for the unordered object, and a reader who substitutes the time-ordered one will find that the locality axiom fails.
 
-**W0 — temperedness.** Each $W_n$ is a **tempered distribution**: a continuous linear functional on the Schwartz space of $n$ four-vectors, of finite order. The axiom exists because a field at a point is not an operator: $\hat{\tilde\Xi}(x)$ is an operator-valued distribution, and its product at coincident points is not defined. The smeared field
+**W0 — temperedness.** Each $W_n$ is a **tempered distribution**: a continuous linear functional on the Schwartz space of $n$ four-vectors, of finite order. The axiom exists because a field at a point is not an operator: $\tilde{Ξ}_{\mathrm{fop}}(x)$ is an operator-valued distribution, and its product at coincident points is not defined. The smeared field
 $$
-\hat{\tilde\Xi}(f)=\int d^{4}x\,f(x)\,\hat{\tilde\Xi}(x)
+\tilde{Ξ}_{\mathrm{fop}}(f)=\int d^{4}x\,f(x)\,\tilde{Ξ}_{\mathrm{fop}}(x)
 $$
 is an operator for every test function $f$, and every statement below is about smeared objects. **The corpus's displays are shorthand for this**, and the shorthand is harmless as long as the coincident-point limits are taken last, which is what the renormalisation of [The Regulator and the Subtraction](the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html) is: the short-distance behaviour of the product of two fields at nearly the same point is exactly where the divergence and its local counterterm live.
 
 **W1 — covariance.** There is a strongly continuous unitary representation $U$ of the covering group of the Lorentz group — in this chart the **rotor group**, acting by congruence — under which
 $$
-U(\Lambda,a)\,\hat{\tilde\Xi}(x)\,U(\Lambda,a)^{-1}=R(\Lambda)^{-1}\,\hat{\tilde\Xi}(\Lambda x+a),
+U(\Lambda,a)\,\tilde{Ξ}_{\mathrm{fop}}(x)\,U(\Lambda,a)^{-1}=R(\Lambda)^{-1}\,\tilde{Ξ}_{\mathrm{fop}}(\Lambda x+a),
 $$
 with $R$ the finite-dimensional representation the field carries, and the vacuum is invariant: $U(\Lambda,a)|0\rangle=|0\rangle$. Two features of this axiom are the chart's and not the general theory's.
 
@@ -72,9 +72,9 @@ This is the axiom with content: it says the sesquilinear form that the $W_n$ def
 
 ## The Reconstruction
 
-**The statement.** Let $W_n$ satisfy W0–W4. Then there exist a Hilbert space $\mathcal H$, a strongly continuous unitary representation $U$ of the covering group with an invariant vector $|0\rangle$, and operator-valued distributions $\hat{\tilde\Xi}$ on $\mathcal H$ such that
+**The statement.** Let $W_n$ satisfy W0–W4. Then there exist a Hilbert space $\mathcal H$, a strongly continuous unitary representation $U$ of the covering group with an invariant vector $|0\rangle$, and operator-valued distributions $\tilde{Ξ}_{\mathrm{fop}}$ on $\mathcal H$ such that
 $$
-W_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,\hat{\tilde\Xi}(x_1)\cdots\hat{\tilde\Xi}(x_n)\,\Big|\,0\Big\rangle ,
+W_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,\tilde{Ξ}_{\mathrm{fop}}(x_1)\cdots\tilde{Ξ}_{\mathrm{fop}}(x_n)\,\Big|\,0\Big\rangle ,
 $$
 and the representation is unique up to unitary equivalence. **This is the Wightman reconstruction theorem**, and its content is that the $W_n$ are not merely consistent numbers: they *are* a theory, and the theory is determined by them.
 

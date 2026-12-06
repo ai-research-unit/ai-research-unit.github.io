@@ -94,10 +94,10 @@ The hand check. Take the scalar's derived bracket and substitute:
 $$
 \{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')
 \quad\longrightarrow\quad
-[\hat\xi_{\mathrm{pot}}(\vec r),\hat\pi(\vec r')]=i \frac{h}{2\pi}\,\delta^{3}(\vec r-\vec r').
+[\xi_{\mathrm{fop,pot}}(\vec r),\pi_{\mathrm{fop}}(\vec r')]=i \frac{h}{2\pi}\,\delta^{3}(\vec r-\vec r').
 $$
 
-Then expand $\hat\xi_{\mathrm{pot}}$ in the modes of the free action, $\hat\xi_{\mathrm{pot}}=\sum_{\imath}(a_{\imath} u_{\imath}+a_{\imath}^{\dagger}u_{\imath}^{*})$, and the commutator forces $[a_{\imath},a_{k'}^{\dagger}]=\delta_{kk'}$: the mode coefficients become creation and annihilation operators. The Fock space is the representation of that algebra, and the vacuum is the state annihilated by every $a_{\imath}$. Four lines, and every one of them is absent from the corpus.
+Then expand $\xi_{\mathrm{fop,pot}}$ in the modes of the free action, $\xi_{\mathrm{fop,pot}}=\sum_{\imath}(a_{\imath} u_{\imath}+a_{\imath}^{\dagger}u_{\imath}^{*})$, and the commutator forces $[a_{\imath},a_{k'}^{\dagger}]=\delta_{kk'}$: the mode coefficients become creation and annihilation operators. The Fock space is the representation of that algebra, and the vacuum is the state annihilated by every $a_{\imath}$. Four lines, and every one of them is absent from the corpus.
 
 Why the substitution is a postulate and not a theorem. No classical statement forces it: the bracket's algebraic properties are consistent with many deformations, and the promotion is selected by its agreement with experiment and by its consistency, not by a derivation from the action. A reader who expects the promotion to follow from the variational principle will not find it there, and the corpus would be wrong to pretend otherwise.
 
@@ -134,7 +134,7 @@ The route from a one-particle action to a quantum field theory has four steps: t
 $$
 \{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')
 \qquad\longrightarrow\qquad
-[\hat\xi_{\mathrm{pot}}(\vec r),\hat\pi(\vec r')]=i \frac{h}{2\pi}\,\delta^{3}(\vec r-\vec r')
+[\xi_{\mathrm{fop,pot}}(\vec r),\pi_{\mathrm{fop}}(\vec r')]=i \frac{h}{2\pi}\,\delta^{3}(\vec r-\vec r')
 \qquad\longrightarrow\qquad
 [a_{\imath},a_{k'}^{\dagger}]=\delta_{kk'} .
 $$

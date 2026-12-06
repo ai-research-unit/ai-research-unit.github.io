@@ -163,7 +163,7 @@ function and one arbitrary time derivative, and the two constraints are the two 
 statement that the state is invariant under them. In the quantum theory this becomes an operator condition:
 
 $$
-\bigl(\partial_i\hat\Pi_i-\hat j_0\bigr)\lvert\text{phys}\rangle=0 ,
+\bigl(\partial_i\Pi_i-j_0\bigr)\lvert\text{phys}\rangle=0 ,
 $$
 
 the Dirac condition for constrained quantisation. It is the sharpest statement of what "physical state" means in QED:
@@ -275,7 +275,7 @@ the transverse ones, and the two that do not are the scalar and the longitudinal
 5. First class. All three brackets vanish on the surface.
 6. The count. $(2\cdot4-2\cdot2)/2=2$.
 7. The generator. $\delta A_i=\partial_i\beta$; $\delta A_0=\alpha$.
-8. The quantum condition. $(\partial_i\hat\Pi_i-\hat j_0)\lvert\text{phys}\rangle=0$.
+8. The quantum condition. $(\partial_i\Pi_i-j_0)\lvert\text{phys}\rangle=0$.
 9. The Coulomb gauge. $\nabla^{2}A_0=-j_0$; instantaneous potential.
 10. The Hamiltonian. Transverse radiation plus Coulomb energy.
 11. The fermion. $\Pi_\psi=i\psi^{\dagger}$; second class; Dirac bracket gives the anticommutator.

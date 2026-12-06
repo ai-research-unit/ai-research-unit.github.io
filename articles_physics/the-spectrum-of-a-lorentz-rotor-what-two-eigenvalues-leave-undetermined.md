@@ -128,11 +128,11 @@ $$
 \Pi_\pm^{2}=\Pi_\pm,\quad \Pi_\pm^{*}=\Pi_\pm,\quad \operatorname{tr}\Pi_\pm=1,\quad \Pi_+\Pi_-=0 .
 $$
 
-A Hermitian idempotent of trace one is determined by a point of $S^{2}$ — it is $\tfrac12(e_t+\hat n\cdot\vec\sigma)$ in matrix language — so the eigenprojectors carry two real parameters. Two from the spectrum plus two from the projectors is four, which is the dimension of the normal elements.
+A Hermitian idempotent of trace one is determined by a point of $S^{2}$ — it is $\tfrac12(e_t+\vec u_n\cdot\vec\sigma)$ in matrix language — so the eigenprojectors carry two real parameters. Two from the spectrum plus two from the projectors is four, which is the dimension of the normal elements.
 
 ### What the Projectors Are
 
-Physically, $\Pi_+$ is the state that the boost stretches and $\Pi_-$ the state that it squeezes. For a boost along $\hat u$ they are the two spin states along $\hat u$. So "the frame" is exactly the choice of the two states, and the axis is the line that separates them.
+Physically, $\Pi_+$ is the state that the boost stretches and $\Pi_-$ the state that it squeezes. For a boost along $\vec u$ they are the two spin states along $\vec u$. So "the frame" is exactly the choice of the two states, and the axis is the line that separates them.
 
 ### The Remaining Freedom
 

@@ -22,7 +22,7 @@ The order of business. The expansion is set up first, from the Moyal bracket, wi
 The Wigner element's time derivative is the Moyal bracket of the Hamiltonian element with the Wigner element. Write the Hamiltonian of the scalar field's non-relativistic reduction as the element built from the operator
 
 $$
-\hat H=\frac{\lvert\hat{\vec p}\rvert^{2}}{2m}+V(\hat r),
+H=\frac{\lvert\vec u_p\rvert^{2}}{2m}+V(\vec u_r),
 $$
 
 and let $H(r,\vec p)=\lvert\vec p\rvert^{2}/(2m)+V(r)$ be its symbol. Then the exact equation for the Wigner function is

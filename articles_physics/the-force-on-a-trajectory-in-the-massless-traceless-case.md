@@ -54,7 +54,7 @@ The trajectory's mass terms are the fermion's, and the fermion mass matrix is th
 $$
 \mathbb M(\Xi)=y\,\Xi_{0}+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1,
 \qquad
-m_{i}=y\phi\lvert u_{i}\rvert+4y't\ \ \text{on}\ \Xi=t\mathbb 1+\phi\hat U .
+m_{i}=y\phi\lvert u_{i}\rvert+4y't\ \ \text{on}\ \Xi=t\mathbb 1+\phi U_{\mathrm{dir}} .
 $$
 
 **At $\Xi=0$ every $m_{i}$ vanishes.** A trajectory in the symmetric phase is massless, and its acceleration is
@@ -119,13 +119,13 @@ preserve is untouched.
 
 ## The Scalar Force, at Leading Order and Beyond
 
-**Leading order.** For a slowly moving trajectory in a background $\Xi=\phi\hat U$, the force is
-$\mathbf f=-\partial_{\mathbf x}V=-4\phi^{3}f(\hat U)\nabla\phi$ plus a term along the orbit. In the case
-$f(\hat U)$ can vanish — on the edges — and then the force vanishes identically at every amplitude: the
+**Leading order.** For a slowly moving trajectory in a background $\Xi=\phi U_{\mathrm{dir}}$, the force is
+$\mathbf f=-\partial_{\mathbf x}V=-4\phi^{3}f(U_{\mathrm{dir}})\nabla\phi$ plus a term along the orbit. In the case
+$f(U_{\mathrm{dir}})$ can vanish — on the edges — and then the force vanishes identically at every amplitude: the
 trajectory is free. That is the particle-level statement of the flat manifold, and it is the sharpest test of
 whether a configuration really sits on an edge.
 
-**The orbit force.** The component of the force along the orbit is $-4\phi^{4}\partial_{\hat U}\det\hat U$-type,
+**The orbit force.** The component of the force along the orbit is $-4\phi^{4}\partial_{U_{\mathrm{dir}}}\det U_{\mathrm{dir}}$-type,
 i.e. it pushes the direction toward the determinant's extremum selected by $\operatorname{sign}\lambda_{1}$. So a
 trajectory in a background feels two forces of different orders in $\phi$: a radial one at order $\phi^{3}$ and
 an orbit one at order $\phi^{4}$. The ratio is $1/\phi$, which is why the direction is "slow" compared with the

@@ -13,8 +13,8 @@ questions are the details the Promotion article states and this one derives.
 
 $$
 \boxed{\;
-\hat h(f)=\int\mathrm d^4x\,f(x)\hat h(x),\qquad
-[\hat h(f),\hat\pi(g)]=i\int\mathrm d^3x\,f(x)g(x),\qquad
+h_{\mathrm{fop}}(f)=\int\mathrm d^4x\,f(x)h_{\mathrm{fop}}(x),\qquad
+[h_{\mathrm{fop}}(f),\pi_{\mathrm{fop}}(g)]=i\int\mathrm d^3x\,f(x)g(x),\qquad
 \mathcal F=\text{the Fock representation}.\;}
 $$
 
@@ -37,7 +37,7 @@ Fock space.
 The classical free field is a function. The quantum free field is an operator-valued distribution:
 
 $$
-\hat h(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
+h_{\mathrm{fop}}(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
 \left(a_{\mathrm{fop},k} e^{ikx}+a_{\mathrm{fop},k}^\dagger e^{-ikx}\right).
 $$
 
@@ -49,7 +49,7 @@ the article establishes.
 The field operator satisfies the free equation:
 
 $$
-(\Box-m^2)\hat h(x)=0,
+(\Box-m^2)h_{\mathrm{fop}}(x)=0,
 $$
 
 because each mode satisfies it. The operator is therefore a solution of the free equation, with operator
@@ -60,7 +60,7 @@ coefficients.
 The smearing is the integral against a test function:
 
 $$
-\hat h(f)=\int\mathrm d^4x\,f(x)\hat h(x).
+h_{\mathrm{fop}}(f)=\int\mathrm d^4x\,f(x)h_{\mathrm{fop}}(x).
 $$
 
 The test function is a smooth function of compact support. The smeared field is an operator, and the algebra is the
@@ -74,10 +74,10 @@ objects that have commutation relations. The smeared field's algebra is the cano
 The canonical algebra is
 
 $$
-[\hat h(f),\hat\pi(g)]=i\int\mathrm d^3x\,f(x)g(x),
+[h_{\mathrm{fop}}(f),\pi_{\mathrm{fop}}(g)]=i\int\mathrm d^3x\,f(x)g(x),
 $$
 
-with the conjugate momentum $\hat\pi$. For the scalar, $\hat\pi=\dot{\hat h}$, and the algebra is the equal-time
+with the conjugate momentum $\pi_{\mathrm{fop}}$. For the scalar, $\pi_{\mathrm{fop}}=\dot{h_{\mathrm{fop}}}$, and the algebra is the equal-time
 commutator.
 
 The algebra is the free one. It is the algebra of the free field, and it is the input to the Fock representation. The
@@ -92,7 +92,7 @@ The Fock representation is built from a vacuum vector $|0\rangle$ and the creati
 
 $$
 |k_1,\dots,k_n\rangle
-=\hat a_{k_1}^\dagger\cdots\hat a_{k_n}^\dagger|0\rangle .
+=a_{\mathrm{fop},k_1}^\dagger\cdots a_{\mathrm{fop},k_n}^\dagger|0\rangle .
 $$
 
 The states are the $n$-particle states. The representation is irreducible, and it is the free field's.
@@ -118,13 +118,13 @@ and the choice is the free layer's.
 The Hamiltonian is
 
 $$
-\hat H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,a_{\mathrm{fop},k}^\dagger\,a_{\mathrm{fop},k},
+H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,a_{\mathrm{fop},k}^\dagger\,a_{\mathrm{fop},k},
 $$
 
 after normal ordering. The charge is
 
 $$
-\hat Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(a_{\mathrm{fop},k}^\dagger\,a_{\mathrm{fop},k}-b_{\mathrm{fop},k}^\dagger\,b_{\mathrm{fop},k}\right),
+Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(a_{\mathrm{fop},k}^\dagger\,a_{\mathrm{fop},k}-b_{\mathrm{fop},k}^\dagger\,b_{\mathrm{fop},k}\right),
 $$
 
 for a complex field; the free layer's real scalar has no charge, and the second operator $b_{\mathrm{fop},k}$ appears only when
@@ -138,9 +138,9 @@ translation; the charge generates the phase rotation.
 The statistics is the bracket's:
 
 $$
-[a_{\mathrm{fop},k},\hat a_{k'}^\dagger]=\delta(k-k')
+[a_{\mathrm{fop},k},a_{\mathrm{fop},k'}^\dagger]=\delta(k-k')
 \quad\text{or}\quad
-\{a_{\mathrm{fop},k},\hat a_{k'}^\dagger\}=\delta(k-k').
+\{a_{\mathrm{fop},k},a_{\mathrm{fop},k'}^\dagger\}=\delta(k-k').
 $$
 
 The commutator gives Bose–Einstein and the anticommutator gives Fermi–Dirac. The Pauli principle is the
@@ -181,9 +181,9 @@ The field operator's modes are the free solutions. The positive-frequency modes 
 and the negative-frequency modes multiply the creation operators. The split is the vacuum's:
 
 $$
-\hat h(x)=\hat h^{(+)}(x)+\hat h^{(-)}(x),
+h_{\mathrm{fop}}(x)=h_{\mathrm{fop}}^{(+)}(x)+h_{\mathrm{fop}}^{(-)}(x),
 \qquad
-\hat h^{(+)}|0\rangle=0 .
+h_{\mathrm{fop}}^{(+)}|0\rangle=0 .
 $$
 
 The split is the representation's, not the equation's. The equation has both frequencies; the vacuum chooses which is
@@ -205,7 +205,7 @@ and the charge are the free layer's conserved operators, and the statistics is t
 
 | symbol | meaning |
 |---|---|
-| $\hat h(x)$ | the field operator |
+| $h_{\mathrm{fop}}(x)$ | the field operator |
 | $f$ | the test function |
 | $a_{\mathrm{fop},k}$ | the annihilation operator |
 | $b_{\mathrm{fop},k}$ | the second annihilation operator, for a complex scalar |

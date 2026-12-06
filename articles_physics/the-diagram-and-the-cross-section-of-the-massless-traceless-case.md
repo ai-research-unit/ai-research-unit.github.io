@@ -121,9 +121,9 @@ where "$(\delta\delta)$" stands for the three pairings of the four adjoint indic
 three pairings with a $d$-tensor on each side. The important structural point is not the normalisation but the
 counting: the contact amplitude sees $\lambda_{1}$ and $\lambda_{2}$ and **not** the determinant. The
 direction dependence of the theory is invisible in the symmetric-point amplitude and appears only when a
-background is turned on, because $\det\hat U$ is a property of the background and not of the fluctuations.
+background is turned on, because $\det U_{\mathrm{dir}}$ is a property of the background and not of the fluctuations.
 
-**The massless exchange.** At a displaced background $\bar\Xi=\phi\hat U$ the $t$-channel exchange of a
+**The massless exchange.** At a displaced background $\bar\Xi=\phi U_{\mathrm{dir}}$ the $t$-channel exchange of a
 fifteen with mass $h_{i}\phi^{2}$ gives
 
 $$

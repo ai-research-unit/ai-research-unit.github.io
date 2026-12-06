@@ -107,8 +107,8 @@ case has no mass to put in it.
 ## The Numerator at the Minimum
 
 **The masses come back.** At the one-loop minimum the sixteen masses are the eigenvalues of the Hessian of
-$V_{\mathrm{eff}}$ at $\phi_{*}\hat U_{*}$, and they are proportional to $\phi_{*}$, the generated scale. So
-$\bar\lambda_{C}$ exists for every component, and $\varepsilon$ is a number again: $\hbar/2\pi m_{i}c\lambda$ for the
+$V_{\mathrm{eff}}$ at $\phi_{*}U_{\mathrm{dir},*}$, and they are proportional to $\phi_{*}$, the generated scale. So
+$\bar\lambda_{C}$ exists for every component, and $\varepsilon$ is a number again: $\frac{h}{4\pi^{2} m_{i}c\lambda}$ for the
 mode $i$.
 
 **What that costs.** The numerator is now the output of the very calculation the corner is supposed to organise. The
@@ -181,7 +181,7 @@ fixes the comparison with the massless-traceless sibling, where exactly one comp
 | $\bar\lambda_{C}$ | $\hbar/2\pi mc$, the reduced Compton wavelength |
 | $\lambda$ | the probe's wavelength, the process's |
 | $\gamma,\beta$ | the boost data of a mode with a rest frame |
-| $m_{i}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}\hat U_{*}$ |
+| $m_{i}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}U_{\mathrm{dir},*}$ |
 | $\phi_{*}$ | the generated amplitude, the only scale in the phase |
 
 ## Further Reading

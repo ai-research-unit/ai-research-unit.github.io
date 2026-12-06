@@ -157,9 +157,9 @@ one.
 theory is a graded space with an antibracket. The quantum-to-classical passage is one formula in both cases,
 
 $$
-[\hat F,\hat G]\ \longrightarrow\ i\hbar\,\{F,G\},
+[F,G]\ \longrightarrow\ i\hbar\,\{F,G\},
 \qquad
-\{\hat F,\hat G\}\ \longrightarrow\ i\hbar\,\{F,G\}_{\pm},
+\{F,G\}\ \longrightarrow\ i\hbar\,\{F,G\}_{\pm},
 $$
 
 and in both cases the right-hand side carries one power of $\hbar$ and vanishes at the corner. What does not vanish

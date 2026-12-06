@@ -15,7 +15,7 @@ an input.
 |---|---|---|---|
 | connections | $30$ | $0$ | $0$ at the identity, $g_{4}v$ otherwise |
 | scalars | $16$ | $0$ | $\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$ |
-| Weyl fields | $16$ | $0$ | $\phi_{*}(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U_{*})$ |
+| Weyl fields | $16$ | $0$ | $\phi_{*}(y\vec u_{i}+(y'-\tfrac14y)\operatorname{tr}U_{\mathrm{dir},*})$ |
 
 $$
 g_{*}=30+16+\tfrac78\cdot16=60 .

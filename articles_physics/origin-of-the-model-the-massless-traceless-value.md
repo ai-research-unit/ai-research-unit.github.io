@@ -142,11 +142,11 @@ not talk to each other through the quadratic form. Below $4\mu_{s}$ the trace de
 heavy field whose only rôle is to be integrated out.
 
 **The flat directions, stated precisely.** The fifteen zeros are zero *curvature at the origin*, not a flat
-potential everywhere. Along a ray $\Xi=\phi\hat U$ with $\operatorname{tr}\hat U^{2}=1$ and
-$\operatorname{tr}\hat U=0$ the tree potential is
+potential everywhere. Along a ray $\Xi=\phi U_{\mathrm{dir}}$ with $\operatorname{tr}U_{\mathrm{dir}}^{2}=1$ and
+$\operatorname{tr}U_{\mathrm{dir}}=0$ the tree potential is
 
 $$
-V_{0}=\phi^{4}\Bigl(\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}\Bigr)\equiv\phi^{4}f(\hat U),
+V_{0}=\phi^{4}\Bigl(\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}\Bigr)\equiv\phi^{4}f(U_{\mathrm{dir}}),
 $$
 
 which grows as $\phi^{4}$ whenever $f>0$. What is flat is the direction of the gradient at the origin: the
@@ -154,8 +154,8 @@ potential has a degenerate stationary point of order four in fifteen directions,
 the single point $\Xi=0$.
 
 **The tree spectrum at a direction.** The Hessian of $V_{0}$ on the traceless hyperplane, at
-$\Xi=\phi\hat U$, is $\phi^{2}$ times a fifteen-by-fifteen matrix whose eigenvalues depend on $\hat U$ through
-two invariants only. At the two ends of the range $\operatorname{tr}\hat U^{4}\in[\tfrac14,\tfrac{7}{12}]$ it
+$\Xi=\phi U_{\mathrm{dir}}$, is $\phi^{2}$ times a fifteen-by-fifteen matrix whose eigenvalues depend on $U_{\mathrm{dir}}$ through
+two invariants only. At the two ends of the range $\operatorname{tr}U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$ it
 diagonalises:
 
 $$
@@ -298,15 +298,15 @@ that is still a massless fifteen plus a trace.
 4. The blocks stay at $4$; the ledger is $14=9+5$, and the five doubling numbers are untouched.
 5. The Hessian at the origin is $0$ on the fifteen and $4\mu_{s}$ on the trace; the two blocks do not mix,
    because $\operatorname{tr}\Xi_{0}=0$.
-6. On $\Xi=\phi\hat U$ the tree potential is $\phi^{4}f(\hat U)$ with $f=\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$;
+6. On $\Xi=\phi U_{\mathrm{dir}}$ the tree potential is $\phi^{4}f(U_{\mathrm{dir}})$ with $f=\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}$;
    it is homogeneous of degree four, so the classical theory has no dimensionful parameter.
-7. $\operatorname{tr}\hat U^{4}\in[\tfrac14,\tfrac{7}{12}]$ on the traceless hyperplane, with the ends at $E$
+7. $\operatorname{tr}U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$ on the traceless hyperplane, with the ends at $E$
    and $D$; $f(D)-f(E)=\lambda_{1}/3$.
 8. At $D$ the fifteen masses are $(\tfrac12\lambda_{1}+2\lambda_{2})_{8}$,
    $(\tfrac76\lambda_{1}+2\lambda_{2})_{6}$, $(\tfrac72\lambda_{1}+6\lambda_{2})_{1}$; at $E$ they are
    $(\tfrac12\lambda_{1}+2\lambda_{2})_{8}$, $(\tfrac32\lambda_{1}+2\lambda_{2})_{6}$,
    $(\tfrac32\lambda_{1}+6\lambda_{2})_{1}$. Both spectra sum to $15$ directions and both reproduce
-   $15\times\tfrac32\lambda_{1}$ at $\lambda_{2}=0$ and at $\hat U=\tfrac12\mathbb 1$.
+   $15\times\tfrac32\lambda_{1}$ at $\lambda_{2}=0$ and at $U_{\mathrm{dir}}=\tfrac12\mathbb 1$.
 9. The gauge sector, the Yukawa block, the ghosts, the anomaly and the angle are unchanged: no representation
    and no multiplicity moved.
 
@@ -331,10 +331,10 @@ becomes flat. That is why the one-loop potential is this category's central obje
 | $\lambda_{1},\dots,\lambda_{4}$ | the four quartic coefficients, rows $6$–$9$ |
 | $\Xi$, $\Xi_{0}$ | the Hermitian $4\times4$ scalar and its traceless part |
 | $\mathbb 1$ | the $4\times4$ unit matrix, $\operatorname{tr}\mathbb 1=4$ |
-| $D$, $E$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{12}$ and $\operatorname{diag}(1,1,-1,-1)/2$, both with $\operatorname{tr}\hat U^{2}=1$ |
-| $\hat U$ | a direction on the traceless hyperplane, $\operatorname{tr}\hat U^{2}=1$ |
-| $f(\hat U)$ | $\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$, the shape of the tree potential |
-| $\phi$ | the radial coordinate, $\Xi=\phi\hat U$ |
+| $D$, $E$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{12}$ and $\operatorname{diag}(1,1,-1,-1)/2$, both with $\operatorname{tr}U_{\mathrm{dir}}^{2}=1$ |
+| $U_{\mathrm{dir}}$ | a direction on the traceless hyperplane, $\operatorname{tr}U_{\mathrm{dir}}^{2}=1$ |
+| $f(U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}$, the shape of the tree potential |
+| $\phi$ | the radial coordinate, $\Xi=\phi U_{\mathrm{dir}}$ |
 
 ## Further Reading
 

@@ -107,7 +107,7 @@ logarithm: a mass in the propagator would cut the divergence off at $k^{2}\sim m
 exactly that. So the resummation of the leading logs and the generation of the scale are one computation seen
 twice — which is why this article hands the resummation to the effective-theory article and does not perform it.
 
-**The identity's exception, at the level of diagrams.** If the vacuum sits at $\hat U=\tfrac12\mathbb 1$ the
+**The identity's exception, at the level of diagrams.** If the vacuum sits at $U_{\mathrm{dir}}=\tfrac12\mathbb 1$ the
 connections stay massless, so a soft *gauge* boson's divergence is not cut by any gauge mass; only the scalars'
 masses cut theirs. The infrared structure of the broken phase therefore depends on which direction is chosen, and
 the identity is the direction in which the gauge infrared survives.
@@ -176,7 +176,7 @@ no sum over a mass spectrum, because there is only one mass (zero).
 
 ## The Cross Section and Its Logarithm
 
-**The partonic cross section.** $\hat\sigma\propto\lvert\mathcal M_{0}\rvert^{2}/s$ at tree level, with
+**The partonic cross section.** $\sigma\propto\lvert\mathcal M_{0}\rvert^{2}/s$ at tree level, with
 $\lvert\mathcal M_{0}\rvert^{2}$ a quartic polynomial in the couplings and a rational function of the scattering
 angle from the index contractions. It is finite at tree level and has no scale in it: the cross section is a pure
 number times $1/s$.

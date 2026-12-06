@@ -56,7 +56,7 @@ $$
 
 the four being $\operatorname{tr}\mathbb 1$. The two blocks do not mix, because $\operatorname{tr}\Xi_{0}=0$.
 The fifteen zeros are zero *curvature at the origin*, not a flat potential everywhere: on a ray
-$\Xi=\phi\hat U$ the tree potential is $\phi^{4}f(\hat U)$ with $f=\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$,
+$\Xi=\phi U_{\mathrm{dir}}$ the tree potential is $\phi^{4}f(U_{\mathrm{dir}})$ with $f=\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}$,
 which grows as $\phi^{4}$. The trace is a massive spectator and decouples below $4\mu_{s}$.
 
 ### 5. What the deletion costs: the scale
@@ -68,7 +68,7 @@ opportunity: a dimensionful scale can only come from the loop.
 
 ### 6. The direction, at tree level
 
-On the traceless hyperplane $\operatorname{tr}\hat U^{4}\in[\tfrac14,\tfrac{7}{12}]$, with the ends at
+On the traceless hyperplane $\operatorname{tr}U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$, with the ends at
 
 $$
 E=\tfrac12\operatorname{diag}(1,1,-1,-1),\quad \operatorname{tr}E^{4}=\tfrac14,
@@ -124,7 +124,7 @@ ghosts stay, and the anomaly cancellation is unchanged. The deletion is in one r
 3. The phase constants are $9=1+1+4+3$.
 4. The ledger is $14=9+5$; the doubling numbers are untouched.
 5. The Hessian is $0$ on the fifteen and $4\mu_{s}$ on the trace, with no mixing.
-6. $\operatorname{tr}\hat U^{4}\in[\tfrac14,\tfrac{7}{12}]$, and $f(D)-f(E)=\lambda_{1}/3$.
+6. $\operatorname{tr}U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$, and $f(D)-f(E)=\lambda_{1}/3$.
 7. Both tree spectra reproduce $15\times\tfrac32\lambda_{1}$ at $\lambda_{2}=0$, the identity-background value.
 
 ## One-Sentence Version

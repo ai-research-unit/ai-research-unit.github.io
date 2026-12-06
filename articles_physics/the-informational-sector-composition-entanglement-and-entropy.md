@@ -196,7 +196,7 @@ three numbers of one kind — two entanglements and one mixedness — filling th
 
 ## Relative Entropy
 
-**The quantity is Umegaki's and is not modified.** $S(\rho\|\sigma)=\operatorname{tr}\rho\log\rho-\operatorname{tr}\rho\log\sigma$. What the framework supplies is a closed form. With $\rho=\tfrac12(\mathrm I+\vec s\cdot\boldsymbol\sigma)$, $\sigma=\tfrac12(\mathrm I+\vec s'\cdot\boldsymbol\sigma)$, $r=|\vec s\,|$, $r'=|\vec s'|$ and $\hat s'=\vec s'/r'$, the weights $q_\pm=\tfrac12(1\pm\vec s\cdot\hat s')$ are the probabilities of the two outcomes of $\sigma$'s eigenprojectors in $\rho$, so
+**The quantity is Umegaki's and is not modified.** $S(\rho\|\sigma)=\operatorname{tr}\rho\log\rho-\operatorname{tr}\rho\log\sigma$. What the framework supplies is a closed form. With $\rho=\tfrac12(\mathrm I+\vec s\cdot\boldsymbol\sigma)$, $\sigma=\tfrac12(\mathrm I+\vec s'\cdot\boldsymbol\sigma)$, $r=|\vec s\,|$, $r'=|\vec s'|$ and $\vec u_s'=\vec s'/r'$, the weights $q_\pm=\tfrac12(1\pm\vec s\cdot\vec u_s')$ are the probabilities of the two outcomes of $\sigma$'s eigenprojectors in $\rho$, so
 
 $$
 S(\rho\|\sigma)=-h\!\left(\frac{1+r}{2}\right)-\sum_{\pm}q_\pm\log\frac{1\pm r'}{2},

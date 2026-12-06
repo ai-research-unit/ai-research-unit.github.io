@@ -132,7 +132,7 @@ property of a surface.
   classically, and its charge generates dilatations on the classical solution space.
 - **The amplitude is a modulus.** A classical solution's amplitude can be changed by a dilatation without changing
   the energy, which is the field-theoretic form of the flat direction.
-- **The direction is not a dilatation.** $\hat U$ is not scaled by a dilatation, so the classical symmetry acts on
+- **The direction is not a dilatation.** $U_{\mathrm{dir}}$ is not scaled by a dilatation, so the classical symmetry acts on
   $\phi$ and not on the shape. The shape's degeneracy is a separate, non-symmetry accident — the tuning the
   neighbouring-objects article insists on.
 
@@ -162,8 +162,8 @@ anomaly and the potential's scale dependence are one number, which is the articl
 ## The Dilaton
 
 **The identification.** The radial mode $\phi$ is the dilaton: it is the field the classical dilatation scales, its
-potential is flat at tree level, and its mass is a loop effect. In the chart $\Xi=\phi\hat U$ it is the coordinate
-along $\mathbb R_{+}$, and the fifteen $\hat U$ coordinates are the shape.
+potential is flat at tree level, and its mass is a loop effect. In the chart $\Xi=\phi U_{\mathrm{dir}}$ it is the coordinate
+along $\mathbb R_{+}$, and the fifteen $U_{\mathrm{dir}}$ coordinates are the shape.
 
 **What the anomaly does to it.** The anomaly gives the dilaton a potential, hence a mass of order
 $\sqrt{A}\,\phi_{*}$, and a coupling to $F\tilde F$-like operators through the beta functions. The article states
@@ -243,7 +243,7 @@ dilaton whose mass is the anomaly's.
 | --- | --- |
 | $T^{\mu}_{\ \mu}$ | the stress tensor's trace |
 | $\beta_{g}$, $\beta_{\lambda_{i}}$, $\gamma_{\Xi}$ | the beta functions and the scalar's anomalous dimension |
-| $\phi$, $\hat U$ | the dilaton and the fifteen shape coordinates |
+| $\phi$, $U_{\mathrm{dir}}$ | the dilaton and the fifteen shape coordinates |
 
 ## Further Reading
 

@@ -88,8 +88,8 @@ has a scale. In this case the only classical dimensionful object is $\mu$, and $
 
 ## Three Ways the Leading Term Is Zero
 
-**The amplitude.** The tree potential is $V_{0}=\phi^{4}f(\hat U)$ with $f>0$ in the cone's interior, so
-$\partial_{\phi}V_{0}=4\phi^{3}f(\hat U)$ vanishes only at $\phi=0$, and there it vanishes for every direction. The
+**The amplitude.** The tree potential is $V_{0}=\phi^{4}f(U_{\mathrm{dir}})$ with $f>0$ in the cone's interior, so
+$\partial_{\phi}V_{0}=4\phi^{3}f(U_{\mathrm{dir}})$ vanishes only at $\phi=0$, and there it vanishes for every direction. The
 amplitude is undetermined rather than zero, which is worse for the remainder reading: a zero amplitude could at least
 be corrected, an undetermined one cannot.
 
@@ -155,8 +155,8 @@ value of $O$ rather than a fraction of it.
 | quantity | tree value | $O_{0}(1+0.0185)$ | what the case has |
 | --- | --- | --- | --- |
 | the amplitude | $0$ | $0$ | $\phi_{*}\neq0$ from $e^{-2(f/A+c)}$ |
-| the direction | undetermined | undetermined | $\hat U_{*}$ from minimising |
-| the masses | $0$ | $0$ | eigenvalues at $\phi_{*}\hat U_{*}$ |
+| the direction | undetermined | undetermined | $U_{\mathrm{dir},*}$ from minimising |
+| the masses | $0$ | $0$ | eigenvalues at $\phi_{*}U_{\mathrm{dir},*}$ |
 
 **Why the table is the article's title.** "One point eight five per cent of nothing" is not a joke about smallness. It
 is the multiplicative formula applied to a zero leading term, and it shows why the number has to be reclassified
@@ -178,7 +178,7 @@ the form a reader can carry: the loop term which produces the condensate is two 
 | $b_{0}$ | $34/3$, the one-loop coefficient, the parent's |
 | $C_{A},T_{R},T_{S}$ | adjoint, fermion and scalar representation data |
 | $N_{f},n_{s}$ | four Dirac fields; sixteen scalars |
-| $f(\hat U)$ | the quartic shape, $\phi^{2}=\operatorname{tr}\hat U^{2}$ |
+| $f(U_{\mathrm{dir}})$ | the quartic shape, $\phi^{2}=\operatorname{tr}U_{\mathrm{dir}}^{2}$ |
 | $A,c$ | the one-loop coefficient and the weighted mean of $\ln k_{i}$ |
 | $\mu$ | the subtraction point, not a mass of the case |
 

@@ -69,13 +69,13 @@ The numbers are exact where they look exact: the factors $1$, $3$, $7$ are $2\se
 
 ### 4. Helicity: maximum at $\gamma=3$, not at the speed of light
 
-Take $\vec e_z\perp\vec u_{\mathrm{r}}$, so $\hat s=\cos\theta_{\mathrm{axr}}\vec e_z+\sin\theta_{\mathrm{axr}}\vec u_{\mathrm{r}}\times\vec e_z$, and in the configuration where $\vec u_{\mathrm{r}}\times\vec e_z=\vec u_{\mathrm{b}}$:
+Take $\vec e_z\perp\vec u_{\mathrm{r}}$, so $\vec u_s=\cos\theta_{\mathrm{axr}}\vec e_z+\sin\theta_{\mathrm{axr}}\vec u_{\mathrm{r}}\times\vec e_z$, and in the configuration where $\vec u_{\mathrm{r}}\times\vec e_z=\vec u_{\mathrm{b}}$:
 
 $$
-\frac{\hat s\cdot\vec v}{\lvert\vec v\rvert}=\sin\theta_{\mathrm{axr}},\qquad \lvert\hat s_{\perp}\rvert=\lvert\cos\theta_{\mathrm{axr}}\rvert.
+\frac{\vec u_s\cdot\vec v}{\lvert\vec v\rvert}=\sin\theta_{\mathrm{axr}},\qquad \lvert\vec u_s_{\perp}\rvert=\lvert\cos\theta_{\mathrm{axr}}\rvert.
 $$
 
-Checked on three sector elements: at $\theta_{\mathrm{axr}}=0.5$ the spin is $(0.4794,0,0.8776)$ with $\hat s\cdot\hat v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ with $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ with $+0.909297$ — $\sin\theta_{\mathrm{axr}}$ in each case. So the fully helical state is at $\gamma=3$, not at the speed of light: at $\theta_{\mathrm{axr}}=\pi/2$ the spin is entirely along the motion and the speed is $0.9428c$ — on this sector the maximum helicity is attained at a definite subluminal speed, because higher speeds belong to larger spin angles whose spin turns back out of alignment. Without $\vec e_z\perp\vec u_{\mathrm{r}}$ the helicity is $\cos\theta_{\mathrm{axr}}(\vec e_z\cdot\hat v)+\sin\theta_{\mathrm{axr}}((\vec u_{\mathrm{r}}\times\vec e_z)\cdot\hat v)$, weighted by the frame's orientation, so the maximum is not at $\pi/2$; the lock on the speed is unaffected because it does not involve the declared axis.
+Checked on three sector elements: at $\theta_{\mathrm{axr}}=0.5$ the spin is $(0.4794,0,0.8776)$ with $\vec u_s\cdot\vec u_v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ with $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ with $+0.909297$ — $\sin\theta_{\mathrm{axr}}$ in each case. So the fully helical state is at $\gamma=3$, not at the speed of light: at $\theta_{\mathrm{axr}}=\pi/2$ the spin is entirely along the motion and the speed is $0.9428c$ — on this sector the maximum helicity is attained at a definite subluminal speed, because higher speeds belong to larger spin angles whose spin turns back out of alignment. Without $\vec e_z\perp\vec u_{\mathrm{r}}$ the helicity is $\cos\theta_{\mathrm{axr}}(\vec e_z\cdot\vec u_v)+\sin\theta_{\mathrm{axr}}((\vec u_{\mathrm{r}}\times\vec e_z)\cdot\vec u_v)$, weighted by the frame's orientation, so the maximum is not at $\pi/2$; the lock on the speed is unaffected because it does not involve the declared axis.
 
 ### 5. The antipode: a divergence in the chart, not a massless element
 

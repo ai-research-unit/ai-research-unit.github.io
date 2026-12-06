@@ -134,25 +134,25 @@ The monotonicity is the theorem's second face. Speed rises with the spin's rotat
 
 ### Helicity in the Aligned Configuration
 
-With the declared axis orthogonal to the rotor axis, the spin direction is a fixed combination of the declared axis and the direction of motion. Write $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ and take $\vec e_z\perp\vec u_{\mathrm r}$. Then
+With the declared axis orthogonal to the rotor axis, the spin direction is a fixed combination of the declared axis and the direction of motion. Write $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ and take $\vec e_z\perp\vec u_{\mathrm r}$. Then
 
 $$
-\hat s=\cos\theta_{\mathrm{axr}}\,\vec e_z+\sin\theta_{\mathrm{axr}}\,\vec u_{\mathrm r}\times\vec e_z,
+\vec u_s=\cos\theta_{\mathrm{axr}}\,\vec e_z+\sin\theta_{\mathrm{axr}}\,\vec u_{\mathrm r}\times\vec e_z,
 $$
 
 and with $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$ the second vector is along $\vec u_{\mathrm b}$ up to the sign of the triple product. In the configuration where $\vec u_{\mathrm r}\times\vec e_z=\vec u_{\mathrm b}$,
 
 $$
-\frac{\hat s\cdot\vec v}{\lvert\vec v\rvert}=\sin\theta_{\mathrm{axr}},
+\frac{\vec u_s\cdot\vec v}{\lvert\vec v\rvert}=\sin\theta_{\mathrm{axr}},
 \qquad
-\lvert\hat s_{\perp}\rvert=\lvert\cos\theta_{\mathrm{axr}}\rvert.
+\lvert\vec u_s_{\perp}\rvert=\lvert\cos\theta_{\mathrm{axr}}\rvert.
 $$
 
-Checked on three sector elements. At $\theta_{\mathrm{axr}}=0.5$ the spin is $(0.4794,0,0.8776)$ and $\hat s\cdot\hat v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ and $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ and $+0.909297$. The values are $\sin\theta_{\mathrm{axr}}$ in each case.
+Checked on three sector elements. At $\theta_{\mathrm{axr}}=0.5$ the spin is $(0.4794,0,0.8776)$ and $\vec u_s\cdot\vec u_v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ and $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ and $+0.909297$. The values are $\sin\theta_{\mathrm{axr}}$ in each case.
 
 **So the sector's fully helical state is at $\gamma=3$ and not at the speed of light.** At $\theta_{\mathrm{axr}}=\pi/2$ the spin is entirely along the motion and the speed is $0.9428c$. That is the article's sharpest physical statement: on this sector the maximum helicity is attained at a definite subluminal speed, because higher speeds belong to larger spin angles whose spin is turning back out of alignment.
 
-The general configuration has the same structure with a different projection. Without $\vec e_z\perp\vec u_{\mathrm r}$ the helicity is $\cos\theta_{\mathrm{axr}}(\vec e_z\cdot\hat v)+\sin\theta_{\mathrm{axr}}((\vec u_{\mathrm r}\times\vec e_z)\cdot\hat v)$, so the two terms are weighted by the frame's orientation and the maximum is not attained at $\pi/2$. The lock on the speed is unaffected, because it does not involve the declared axis.
+The general configuration has the same structure with a different projection. Without $\vec e_z\perp\vec u_{\mathrm r}$ the helicity is $\cos\theta_{\mathrm{axr}}(\vec e_z\cdot\vec u_v)+\sin\theta_{\mathrm{axr}}((\vec u_{\mathrm r}\times\vec e_z)\cdot\vec u_v)$, so the two terms are weighted by the frame's orientation and the maximum is not attained at $\pi/2$. The lock on the speed is unaffected, because it does not involve the declared axis.
 
 ## The Antipode
 
@@ -215,7 +215,7 @@ The lock is a constraint on the state and not a dynamics: it ties the velocity's
 | $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Scalar part relative to the modulus |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | Modulus of the norm |
 | $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor |
-| $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
+| $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 
 ## Further Reading
 

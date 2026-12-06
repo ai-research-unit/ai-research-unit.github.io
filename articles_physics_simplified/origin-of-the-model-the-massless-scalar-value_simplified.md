@@ -64,11 +64,11 @@ point, not Goldstones — a Goldstone needs a nonzero vacuum to break something,
 
 ### 5. The tree potential chooses no scale and, generically, no direction
 
-On $\Xi=\phi\hat U$ the potential is $\phi^{4}f(\hat U)$ with
+On $\Xi=\phi U_{\mathrm{dir}}$ the potential is $\phi^{4}f(U_{\mathrm{dir}})$ with
 
 $$
-f(\hat U)=\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}
-+\lambda_{3}\bigl(\operatorname{tr}\hat U\bigr)^{2}+\lambda_{4}\bigl(\operatorname{tr}\hat U\bigr)^{4},
+f(U_{\mathrm{dir}})=\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}
++\lambda_{3}\bigl(\operatorname{tr}U_{\mathrm{dir}}\bigr)^{2}+\lambda_{4}\bigl(\operatorname{tr}U_{\mathrm{dir}}\bigr)^{4},
 $$
 
 homogeneous of degree four. In the interior of the boundedness cone $f>0$ on the sphere and the only stationary
@@ -78,14 +78,14 @@ and the direction is chosen only when $f$ is degenerate.
 ## The Central Question, in One Paragraph
 
 With no quadratic term to set a scale and no tree curvature to choose a direction, what generates $v$, what
-chooses $\hat U$, and what produces the masses? The one-loop effective potential must do all three:
+chooses $U_{\mathrm{dir}}$, and what produces the masses? The one-loop effective potential must do all three:
 
 $$
-V_{\mathrm{eff}}(\phi\hat U)=\phi^{4}\Bigl[f(\hat U)+A(\hat U)\Bigl(\ln\frac{\phi^{2}}{\mu^{2}}+c(\hat U)\Bigr)\Bigr],
+V_{\mathrm{eff}}(\phi U_{\mathrm{dir}})=\phi^{4}\Bigl[f(U_{\mathrm{dir}})+A(U_{\mathrm{dir}})\Bigl(\ln\frac{\phi^{2}}{\mu^{2}}+c(U_{\mathrm{dir}})\Bigr)\Bigr],
 $$
 
 with $A$ from the scalar Hessian, the massive connections and the fermion determinant. The logarithm is the
-trace anomaly's footprint; it fixes $\phi=v$ by dimensional transmutation, and the $\hat U$-dependence of $f$ and
+trace anomaly's footprint; it fixes $\phi=v$ by dimensional transmutation, and the $U_{\mathrm{dir}}$-dependence of $f$ and
 $A$ decides which direction wins among $D$, the even split, the identity and the mixed directions. The identity
 is stationary iff $\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}=0$. The value of $A$, the winner and
 the dilaton mass are the effective-theory article's and are not claimed here.
@@ -98,5 +98,5 @@ the dilaton mass are the effective-theory article's and are not claimed here.
 
 Kept: both displays of the potential; the two-deletion statement with its contrast to the force-free move; all
 five counts; the dimensionless-coefficient list and the dilatation; the sixteen-zero spectrum with the Goldstone
-refusal; $f(\hat U)$ and the two cases of its positivity; the central question with the one-loop formula, the
+refusal; $f(U_{\mathrm{dir}})$ and the two cases of its positivity; the central question with the one-loop formula, the
 identity condition, and the four candidate directions.

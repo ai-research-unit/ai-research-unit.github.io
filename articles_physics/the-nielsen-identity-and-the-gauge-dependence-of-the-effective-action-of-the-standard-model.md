@@ -122,7 +122,7 @@ and the sum is over the three fields whose masses the fixing moves. Two of the t
 
 ## The Background-Field Route
 
-**The alternative, and what it buys.** If the fixing is imposed on the background field rather than on the fluctuating one, $\Gamma[\hat A]$ is invariant under the background gauge transformation — the symmetry is not broken by the fixing because the fixing is written in terms of a field that transforms. The invariance is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action.html)'s, and it is what makes $\Gamma$ a gauge-invariant functional of one argument.
+**The alternative, and what it buys.** If the fixing is imposed on the background field rather than on the fluctuating one, $\Gamma[A]$ is invariant under the background gauge transformation — the symmetry is not broken by the fixing because the fixing is written in terms of a field that transforms. The invariance is [the background-field article](the-background-field-method-the-split-the-background-covariant-derivative-and-the-gauge-invariant-effective-action.html)'s, and it is what makes $\Gamma$ a gauge-invariant functional of one argument.
 
 **What it costs.** The background-field effective action is not the same functional as the ordinary one: it is invariant but it computes the 1PI functions of the fluctuation in a special gauge, and the relation between the two is a gauge transformation at one loop and a more complicated statement beyond. The Ward identity $Z_{g}=Z_{B}^{-1/2}$ — the coupling's renormalisation equal to minus half the background field's — is the background-field method's one-loop gift, and it is why the method is used for the beta functions and not for the potential.
 
@@ -159,7 +159,7 @@ and the sum is over the three fields whose masses the fixing moves. Two of the t
 2. **The value is invariant and the location is not.** The total derivative splits into the partial and the stationary term; the first vanishes by the identity and the second by stationarity, while $d\phi_{*}/d\zeta\neq0$. $\checkmark$
 3. **The four parameters.** One per factor, the identity in each direction, the common $\zeta$ a curve through the four-dimensional space. $\checkmark$
 4. **The pole is physical.** The mass is read from the propagator; the potential's second derivative at a moving point is not the mass. $\checkmark$
-5. **The background field trades one invariance for another.** $\Gamma[\hat A]$ invariant, $Z_{g}=Z_{B}^{-1/2}$ at one loop, and the potential best computed the ordinary way. $\checkmark$
+5. **The background field trades one invariance for another.** $\Gamma[A]$ invariant, $Z_{g}=Z_{B}^{-1/2}$ at one loop, and the potential best computed the ordinary way. $\checkmark$
 
 ## Summary
 
@@ -172,7 +172,7 @@ $\Gamma$ is gauge-dependent because the fixing is, and at the broken vacuum the 
 | $\zeta_{W},\zeta_{Z},\zeta_{A},\zeta_{g}$ | the four gauge parameters, or one common $\zeta$ |
 | $\mathcal{F}[\phi_{c}]$ | the fixing sector's variation, contracted with the field |
 | $\phi_{*}(\zeta)$ | the minimum's location |
-| $\hat A$ | the background field |
+| $A$ | the background field |
 
 ## Further Reading
 

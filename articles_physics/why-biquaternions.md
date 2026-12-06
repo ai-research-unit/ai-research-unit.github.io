@@ -219,7 +219,7 @@ and the four brackets are of four different types.
 | $\tilde u_{\mathrm r}^{-1}(\tilde U_{\Psi,\mathrm b}^{-1}\partial_{\imath}\tilde U_{\Psi,\mathrm b})\tilde u_{\mathrm r}$ | Hermitian | the boost is constant |
 | $\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}$ | real vector part | the rotor is constant |
 
-The types are the four transport laws of the fluid. The first is the continuity equation for the density. The second is the guidance equation, since the gradient of the phase is the momentum element $\tilde\Upsilon_{\Phi}=\tilde\nabla_{\Phi}\theta_{\mathrm{pha}}$. The third is the transport of the velocity, which is the logarithmic derivative of the boost, the element whose inverse square is the four-velocity. The fourth is the transport of the spin direction, $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$.
+The types are the four transport laws of the fluid. The first is the continuity equation for the density. The second is the guidance equation, since the gradient of the phase is the momentum element $\tilde\Upsilon_{\Phi}=\tilde\nabla_{\Phi}\theta_{\mathrm{pha}}$. The third is the transport of the velocity, which is the logarithmic derivative of the boost, the element whose inverse square is the four-velocity. The fourth is the transport of the spin direction, $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$.
 
 ### The current and the spin
 
@@ -230,9 +230,9 @@ $$
 \qquad
 \tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi},
 \qquad
-\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{h}{4\pi}i\,\hat s,
+\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{h}{4\pi}i\,\vec u_s,
 \qquad
-\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}.
+\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}.
 $$
 
 The velocity is the inverse square of the boost. The spin direction is the rotor's image of the declared axis. The scale multiplies both. The phase appears in neither, and it is read only by the argument of the norm, which is $2\theta_{\mathrm{pha}}$.
@@ -435,8 +435,8 @@ The strongest objection is that this is a reformulation. It is, and the corpus a
 | $\tilde u_{\mathrm r}$ | Spatial rotor, real |
 | $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity, $\tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=-c^{2}$ |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | Current |
-| $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
-| $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{h}{4\pi}i\hat s$ | Spin element |
+| $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
+| $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{h}{4\pi}i\vec u_s$ | Spin element |
 | $\tilde\Upsilon_{\Phi}=\tilde\nabla_{\Phi}\theta_{\mathrm{pha}}$ | Momentum element: four-momentum divided by $\frac{h}{2\pi}$ |
 | $\tilde F=i(\vec E+ic\vec B)=i\vec E-c\vec B$ | Field strength element |
 | $\tilde\varsigma_{\Psi}$ | State of the informational sector, positive and of trace one |

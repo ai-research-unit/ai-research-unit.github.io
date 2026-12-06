@@ -135,26 +135,23 @@ interaction regenerates a mass difference, and that is a computation, not a read
 
 ## The Potential Along a Ray
 
-**One function of one variable.** Writing $\Xi=\phi\hat U$ with $\operatorname{tr}\hat U^{2}=\tfrac12$, the
-potential along the ray through $\hat U$ is
+**One function of one variable.** Writing $\Xi=\phi U_{\mathrm{dir}}$ with $\operatorname{tr}U_{\mathrm{dir}}^{2}=\tfrac12$, the
+potential along the ray through $U_{\mathrm{dir}}$ is
 
 $$
-V(\phi\hat U)=\frac{\mu_{\Xi}}{2}\phi^{2}+\phi^{4}\Bigl[\lambda_{1}\operatorname{tr}\hat
-U^{4}+\frac{\lambda_{2}}{4}+\frac{\lambda_{3}}{2}(\operatorname{tr}\hat
-U)^{2}+\lambda_{4}(\operatorname{tr}\hat U)^{4}\Bigr],
+V(\phi U_{\mathrm{dir}})=\frac{\mu_{\Xi}}{2}\phi^{2}+\phi^{4}\Bigl[\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\frac{\lambda_{2}}{4}+\frac{\lambda_{3}}{2}(\operatorname{tr}U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}U_{\mathrm{dir}})^{4}\Bigr],
 $$
 
 so every statement about the scalar equation's radial content is a statement about one quartic polynomial per
-direction. For $\hat U$ the normalised identity direction the bracket is
+direction. For $U_{\mathrm{dir}}$ the normalised identity direction the bracket is
 $(\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4})/16$, which is the trace line's quartic coefficient.
 
 **The static equation along the ray.** $\mathrm dV/\mathrm d\phi=0$ gives
 
 $$
-\phi\Bigl[\mu_{\Xi}+4f(\hat U)\phi^{2}\Bigr]=0,
+\phi\Bigl[\mu_{\Xi}+4f(U_{\mathrm{dir}})\phi^{2}\Bigr]=0,
 \qquad
-f=\lambda_{1}\operatorname{tr}\hat U^{4}+\frac{\lambda_{2}}{4}+\frac{\lambda_{3}}{2}(\operatorname{tr}\hat
-U)^{2}+\lambda_{4}(\operatorname{tr}\hat U)^{4},
+f=\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\frac{\lambda_{2}}{4}+\frac{\lambda_{3}}{2}(\operatorname{tr}U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}U_{\mathrm{dir}})^{4},
 $$
 
 So a nonzero static amplitude exists only where $f<0$, and on the boundedness cone $f>0$ for every direction.
@@ -163,12 +160,12 @@ outside the cone or absent, and the origin is the only static homogeneous soluti
 
 **Why the identity is worth writing.** It turns "the potential has one minimum" into an algebraic statement
 about one bracket, and it shows that the deletion's effect is entirely in the quadratic term: $\mu_{s}$ would
-have added $2\mu_{s}(\operatorname{tr}\hat U)^{2}\phi^{2}$ to the first bracket, changing the mass along the
+have added $2\mu_{s}(\operatorname{tr}U_{\mathrm{dir}})^{2}\phi^{2}$ to the first bracket, changing the mass along the
 ray and not the quartic at all. A reader who wants to see the deletion in one formula has it here.
 
 **The convention-free check.** The two statements — the trace line's quartic coefficient and the identity
-direction's bracket — agree, and they agree because $\operatorname{tr}\hat U^{4}=\tfrac1{16}$,
-$(\operatorname{tr}\hat U)^{2}=2$ and $(\operatorname{tr}\hat U)^{4}=4$ at $\hat U=\mathbb 1/(2\sqrt2)$. The
+direction's bracket — agree, and they agree because $\operatorname{tr}U_{\mathrm{dir}}^{4}=\tfrac1{16}$,
+$(\operatorname{tr}U_{\mathrm{dir}})^{2}=2$ and $(\operatorname{tr}U_{\mathrm{dir}})^{4}=4$ at $U_{\mathrm{dir}}=\mathbb 1/(2\sqrt2)$. The
 arithmetic is a check on the normalisation and not a new result.
 
 ## The Equation's Four Projections

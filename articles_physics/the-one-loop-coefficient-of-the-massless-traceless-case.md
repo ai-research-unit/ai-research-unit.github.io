@@ -1,18 +1,18 @@
-# __The One-Loop Coefficient of the Massless-Traceless Case: $A(\hat U)$ and the Three Computations It Is Confused With__
+# __The One-Loop Coefficient of the Massless-Traceless Case: $A(U_{\mathrm{dir}})$ and the Three Computations It Is Confused With__
 
 ----> <a href="../articles_physics_simplified/the-one-loop-coefficient-of-the-massless-traceless-case_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
 
-**The question.** The one-loop potential in a background $\Xi=\phi\hat U$ has the form
-$\phi^{4}[A(\hat U)\ln(\phi^{2}/\mu^{2})+B(\hat U)]$. What is $A(\hat U)$, what does it depend on, and what is
+**The question.** The one-loop potential in a background $\Xi=\phi U_{\mathrm{dir}}$ has the form
+$\phi^{4}[A(U_{\mathrm{dir}})\ln(\phi^{2}/\mu^{2})+B(U_{\mathrm{dir}})]$. What is $A(U_{\mathrm{dir}})$, what does it depend on, and what is
 it not?
 
 **The answer.**
 
 $$
-\boxed{\;A(\hat U)=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4y^{4}\operatorname{tr}\hat U^{4}\Bigr),\;}
+\boxed{\;A(U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4y^{4}\operatorname{tr}U_{\mathrm{dir}}^{4}\Bigr),\;}
 $$
 
 with $H$ the mass-squared matrix of the fifteen at $\phi=1$, $w_{a}$ the connection mass eigenvalues in units of
@@ -20,7 +20,7 @@ $g_{4}^{2}\phi^{2}$, and the three terms the scalar, connection and fermion sect
 
 **The three statements.** First, the coefficient is a sum of three positive-definite-or-not contributions, each
 the fourth power of a mass, and the only direction-dependent inputs are the Hessian's spectrum and
-$\operatorname{tr}\hat U^{4}$. Second, it is *not* the number $0.0570\lambda_{1}^{2}$: that number is the
+$\operatorname{tr}U_{\mathrm{dir}}^{4}$. Second, it is *not* the number $0.0570\lambda_{1}^{2}$: that number is the
 coefficient at the identity background, where there is no direction at all, and it is a ceiling. Third, the
 coefficient is not a mass and not a spectrum: it is the coefficient of a logarithm, and the masses at the
 minimum are a second derivative of a different object.
@@ -34,7 +34,7 @@ same name; the minimisation is §*The Effective Theory*'s.
 ## The Three Sectors
 
 The one-loop potential's logarithm is a sum over every field of $\pm\tfrac14 m^{4}\ln(m^{2}/\mu^{2})$, rewritten
-in the background $\Xi=\phi\hat U$ with $m^{2}=\phi^{2}k$:
+in the background $\Xi=\phi U_{\mathrm{dir}}$ with $m^{2}=\phi^{2}k$:
 
 $$
 V_{\text{loop}}=\frac{\phi^{4}}{64\pi^{2}}\sum_{i}n_{i}k_{i}^{2}\Bigl(\ln\frac{\phi^{2}k_{i}}{\mu^{2}}-c_{i}\Bigr)
@@ -49,7 +49,7 @@ scalars and fermions, $\tfrac56$ for connections.
 | fifteen scalars | $15$ | eigenvalues $h_{i}$ of $H$ | $+\operatorname{tr}H^{2}/64\pi^{2}$ |
 | one trace | $1$ | $4\mu_{s}/\phi^{2}$ | included in $\operatorname{tr}H^{2}$ |
 | fifteen connections | $15$ | $g_{4}^{2}w_{a}$ | $+3g_{4}^{4}\sum w_{a}^{2}/64\pi^{2}$ |
-| eight Weyl = four Dirac | $4$ | $y^{2}\lambda_{i}^{2}$ | $-4y^{4}\operatorname{tr}\hat U^{4}/64\pi^{2}$ |
+| eight Weyl = four Dirac | $4$ | $y^{2}\lambda_{i}^{2}$ | $-4y^{4}\operatorname{tr}U_{\mathrm{dir}}^{4}/64\pi^{2}$ |
 
 **The scalar term.** $\operatorname{tr}H^{2}$ is the sum of the fourth powers of the tree masses at
 $\phi=1$. The counting needs one sentence of care, because the trace is a sixteenth scalar with a mass of its
@@ -92,7 +92,7 @@ split when $\lambda_{1}<0$. That is the first of the three sectors' statements, 
 most likely to get backwards.
 
 **The connection term.** The masses are $g_{4}^{2}\phi^{2}w_{a}$ with $w_{a}$ the eigenvalues of
-$-\bigl(2\operatorname{tr}([t_{a},\hat U][t_{b},\hat U])\bigr)$ in the same normalisation. At $D$ six
+$-\bigl(2\operatorname{tr}([t_{a},U_{\mathrm{dir}}][t_{b},U_{\mathrm{dir}}])\bigr)$ in the same normalisation. At $D$ six
 eigenvalues equal $\tfrac43$ and nine vanish; at $E$ eight equal $1$ and seven vanish. So
 
 $$
@@ -100,12 +100,12 @@ $$
 \qquad
 \sum_a w_a^2\Big|_{E}=8,
 \qquad
-\sum_a w_a=2\bigl(4-(\operatorname{tr}\hat U)^{2}\bigr)=8\ \text{at every traceless }\hat U .
+\sum_a w_a=2\bigl(4-(\operatorname{tr}U_{\mathrm{dir}})^{2}\bigr)=8\ \text{at every traceless }U_{\mathrm{dir}} .
 $$
 
 The sum rule is worth a line because it separates the two kinds of direction dependence. Writing
-$[t_{a},\hat U]$ in the basis and taking the trace gives
-$\sum_{a}w_{a}=2\sum_{i<j}(u_{i}-u_{j})^{2}=2\bigl(4\operatorname{tr}\hat U^{2}-(\operatorname{tr}\hat U)^{2}\bigr)$,
+$[t_{a},U_{\mathrm{dir}}]$ in the basis and taking the trace gives
+$\sum_{a}w_{a}=2\sum_{i<j}(u_{i}-u_{j})^{2}=2\bigl(4\operatorname{tr}U_{\mathrm{dir}}^{2}-(\operatorname{tr}U_{\mathrm{dir}})^{2}\bigr)$,
 which is direction-blind on the hyperplane and vanishes at the identity, where no generator is broken. The
 *sum of squares* is not direction-blind: it counts the broken generators weighted by how far apart the
 eigenvalues are, and it is four times larger at $D$ than at $E$ per broken generator. So the gauge sector
@@ -113,7 +113,7 @@ prefers $D$, and the identity point — where the gauge determinant contributes 
 of the three.
 
 **The fermion term.** The four Dirac masses are $y\phi\lambda_{i}$ with $\lambda_{i}$ the eigenvalues of
-$\hat U$, so $\sum m^{4}=y^{4}\phi^{4}\operatorname{tr}\hat U^{4}$ and the term is $-4y^{4}\operatorname{tr}\hat U^{4}$.
+$U_{\mathrm{dir}}$, so $\sum m^{4}=y^{4}\phi^{4}\operatorname{tr}U_{\mathrm{dir}}^{4}$ and the term is $-4y^{4}\operatorname{tr}U_{\mathrm{dir}}^{4}$.
 It is negative, it is smallest in magnitude at $E$ ($\operatorname{tr}E^{4}=\tfrac14$) and largest at $D$
 ($\tfrac{7}{12}$), so it prefers $E$ — the one sector that does on every branch.
 
@@ -141,7 +141,7 @@ $$
 | --- | --- | --- |
 | scalar | $D$ if $\lambda_{1}>0$, $E$ if $\lambda_{1}<0$ | the $\tfrac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}$ bracket |
 | gauge | $D$ always | $\tfrac{32}{3}$ against $8$, six broken generators against eight but far heavier |
-| fermion | $E$ always | $\operatorname{tr}\hat U^{4}$ is $\tfrac14$ at $E$ against $\tfrac{7}{12}$ at $D$ |
+| fermion | $E$ always | $\operatorname{tr}U_{\mathrm{dir}}^{4}$ is $\tfrac14$ at $E$ against $\tfrac{7}{12}$ at $D$ |
 
 So the loop is not committed to either direction: it prefers $D$ when $8g_{4}^{4}$ beats the scalar bracket
 plus $\tfrac43y^{4}$, and $E$ otherwise. At the corpus's $\alpha_{4}=0.058$ one has $8g_{4}^{4}\approx4.25$,
@@ -152,22 +152,22 @@ $\lvert\lambda_{1}\rvert\approx0.5$ for $y\approx1$.
 
 **The statement that survives every choice.** $A>0$ in the phase for every bounded quartic set with a
 non-fermion-dominated spectrum, and $A>0$ is what makes the one-loop potential bounded below in the
-$\phi\to\infty$ direction at fixed $\hat U$. What does *not* survive is a single preferred direction: $A(D)$ and
+$\phi\to\infty$ direction at fixed $U_{\mathrm{dir}}$. What does *not* survive is a single preferred direction: $A(D)$ and
 $A(E)$ are within a few per cent of each other, their ordering is one power of the couplings, and the case's
 whole difficulty is that the exponent's coefficient and the tree's energy are of the same order.
 
 ## The Three Computations Called "the Coefficient"
 
 **The identity-background number.** $0.0570\lambda_{1}^{2}=9\lambda_{1}^{2}/16\pi^{2}$ is $A$ at
-$\hat U=\tfrac12\mathbb 1$, i.e. along the trace direction, where the sixteen masses are all
+$U_{\mathrm{dir}}=\tfrac12\mathbb 1$, i.e. along the trace direction, where the sixteen masses are all
 $\tfrac32\lambda_{1}\phi^{2}$ and the connection term vanishes because the identity commutes with everything. It
 is the right number for the question "how large is the scalar sector's contribution at equal coupling", and it
 is three times a doublet's $3\lambda^{2}/16\pi^{2}$. It is **not** the case's coefficient: at the identity
 background there is no direction to choose and no $\lambda_{2}$ dependence, and the number is a ceiling for the
 fifteen-direction case, as the parent's article says.
 
-**The direction rule.** The second computation is $A(\hat U)$ minimised together with $f(\hat U)$: the vacuum's
-energy is $-\tfrac12A(\hat U)\phi_{*}^{4}$ with $\phi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}$, so the direction is
+**The direction rule.** The second computation is $A(U_{\mathrm{dir}})$ minimised together with $f(U_{\mathrm{dir}})$: the vacuum's
+energy is $-\tfrac12A(U_{\mathrm{dir}})\phi_{*}^{4}$ with $\phi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}$, so the direction is
 chosen by maximising $A e^{-2(f+B)/A}$. This is the case's own computation and it is neither the identity
 number nor the spectrum.
 
@@ -200,9 +200,9 @@ quartics do. That is why the case's coefficient has a different *shape* and the 
    $36\lambda_{1}^{2}+108\lambda_{1}\lambda_{2}+96\lambda_{2}^{2}$.
 3. $\operatorname{tr}H^{2}|_{D}-\operatorname{tr}H^{2}|_{E}=\tfrac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}$,
    whose sign is $\operatorname{sign}\lambda_{1}$ on the cone.
-4. $\sum w_{a}^{2}$ is $\tfrac{32}{3}$ at $D$ and $8$ at $E$; $\sum w_{a}=2(4-(\operatorname{tr}\hat U)^{2})$,
+4. $\sum w_{a}^{2}$ is $\tfrac{32}{3}$ at $D$ and $8$ at $E$; $\sum w_{a}=2(4-(\operatorname{tr}U_{\mathrm{dir}})^{2})$,
    i.e. $8$ at both and $0$ at the identity.
-5. The fermion term is $-4y^{4}\operatorname{tr}\hat U^{4}$, i.e. $-\tfrac73y^{4}$ at $D$ and $-y^{4}$ at $E$.
+5. The fermion term is $-4y^{4}\operatorname{tr}U_{\mathrm{dir}}^{4}$, i.e. $-\tfrac73y^{4}$ at $D$ and $-y^{4}$ at $E$.
 6. $A(D)-A(E)=\bigl[\tfrac{14}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}+8g_{4}^{4}-\tfrac43y^{4}\bigr]/64\pi^{2}$:
    scalar and gauge prefer $D$ for $\lambda_{1}>0$, the fermion and (for $\lambda_{1}<0$) the scalar prefer $E$.
 7. $0.0570\lambda_{1}^{2}$ is the identity-background value and is a ceiling.
@@ -212,7 +212,7 @@ quartics do. That is why the case's coefficient has a different *shape* and the 
 
 The one-loop coefficient of the case is a sum of three sectors: the fifteen's Hessian squared, the fifteen
 connections' mass-squared eigenvalues squared, and the fermion trace. Its value depends on the direction through
-$\operatorname{tr}H^{2}(\hat U)$, $\sum w_{a}^{2}$ and $\operatorname{tr}\hat U^{4}$; the scalar determinant
+$\operatorname{tr}H^{2}(U_{\mathrm{dir}})$, $\sum w_{a}^{2}$ and $\operatorname{tr}U_{\mathrm{dir}}^{4}$; the scalar determinant
 always prefers the direction the tree disprefers, the gauge determinant always prefers the one-against-three,
 and the fermion determinant always prefers the even split. So the loop's own preference is a competition
 between $8g_{4}^{4}$ and the scalar bracket, and it is decided by the size of the quartic, not by the algebra. It is not the identity-background number $0.0570\lambda_{1}^{2}$, which is a ceiling; it is not the
@@ -226,7 +226,7 @@ minimum. Three computations, three different objects, and the case needs all thr
 | $H$ | the fifteen's mass-squared matrix at $\phi=1$ |
 | $w_{a}$ | connection mass eigenvalues in units of $g_{4}^{2}\phi^{2}$ |
 | $k_{i}$ | the general mass-squared eigenvalue in units of $\phi^{2}$ |
-| $A(\hat U)$, $B(\hat U)$ | the logarithm's coefficient and the finite part |
+| $A(U_{\mathrm{dir}})$, $B(U_{\mathrm{dir}})$ | the logarithm's coefficient and the finite part |
 
 ## Further Reading
 
