@@ -17,6 +17,8 @@ Two statements and a warning. **A self-dual configuration's stress vanishes poin
 
 **The article's thesis.** The difference between $w=0$ and $w=-1$ is the difference between a gas of extended objects and a vacuum energy, and the corpus can tell them apart because it knows what the energy is: $e^{-2\pi/\alpha_{4}}$ counts units and not the vacuum's zero-point sum, which the ledger refuses. A reader who assumes the latter will get the sign of the pressure wrong and the magnitude by $10^{31}$.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The scope.** Above $M_{\mathrm{VR}}$: group $\mathrm{SU}(4)$, $\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$, diluteness $(2\pi/\alpha_{4})^{8}e^{-2\pi/\alpha_{4}}=1.7\times10^{-31}$ at $M_X$. No condensate, no confined phase, and no bath.
 
 **Position.** Seventh article above VR: [the large-coupling action](the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away.html) gives the weight, [the self-dual equations](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html) give the configuration, [the gas](the-dilute-instanton-gas-above-m-c-no-condensate-a-quantised-helicity-and-a-trace-that-stays-zero.html) gives the fluid, and this one reads the state.

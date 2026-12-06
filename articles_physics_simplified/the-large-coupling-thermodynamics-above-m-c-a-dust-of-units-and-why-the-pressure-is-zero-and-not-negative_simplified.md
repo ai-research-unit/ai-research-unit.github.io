@@ -29,6 +29,8 @@ $$
 
 the two differing in the pressure's sign and in the pressure's existence. A $\theta$-vacuum would give the first, and this phase has no $\theta$ dependence at all: $\theta_4$ is a total derivative by the census and removable again by a chiral rotation of the sixteen massless Weyl fields — so the sector's energy cannot be the $\theta$-dependent vacuum energy, and its equation of state cannot be $-1$.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The magnitude settles it independently: $\varepsilon_{\text{vac}}$ would be the zero-point sum, which the ledger refuses, while the gas's energy is $n\cdot2\pi/\alpha_4$ with $n$ carrying the diluteness $1.7\times10^{-31}$ — so the two differ by the reciprocal of the diluteness and not by a factor of order one.
 
 ### 3. Their solutions
