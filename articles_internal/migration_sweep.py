@@ -76,7 +76,7 @@ WORD_CTX = [
 
 # A unit followed by _ , ^, { or a closing $ is inside math, so it is a letter
 # (the m of m_{\text{IR}}, the m of $m$), not a metre.
-BARE_TAIL = re.compile(r"\s*(?:\\,)?\s*(" + UNIT_ALT + r")(?![A-Za-z_^{$=])")
+BARE_TAIL = re.compile(r"\s*(?:\\,)?\s*(" + UNIT_ALT + r")(?![A-Za-z_^{$=(])")
 HYBRID = re.compile(r"(?<![A-Za-z0-9])(" + UNIT_ALT + r")\s*\$\s*\^\s*\{?\s*[-−]?\d")
 # M_{P} is the Planck mass, a scale name like M_X; the rest are units.
 SYMBOL = re.compile(r"\\ell_\{?P\}?|(?<![A-Za-z\\])(?:l|t|m|E|T|q|p|F|A|B|H)_\{?P\}?|(?<![A-Za-z\\])[A-LN-Z]_\{?\\mathrm\{P\}")
@@ -214,6 +214,9 @@ def sweep(path):
         if cmd == "text" and re.fullmatch(r"\s*[A-Za-z]+\s*", inner) and text[max(0, off - 2):off] in ("_{", "^{"):
             continue
         if re.fullmatch(r"\s*[A-Za-z]\s*", inner) and text[max(0, off - 2):off] in ("_{", "^{"):
+            continue
+        # A single letter followed by "(" is a function or kernel name: \mathrm{K}(X,Y).
+        if re.fullmatch(r"\s*[A-Za-z]\s*", inner) and text[end:end + 1] == "(":
             continue
         if unit_content(inner):
             ln = line_of(text, off)
