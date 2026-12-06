@@ -12,17 +12,21 @@ Internal working note, 2026-12-06. Instructions for the agent doing the migratio
 
 ## Status, 2026-12-06
 
-Measured with `articles_internal/migration_sweep.py --all`, on branch `migrate/ratios`.
+Measured with `articles_internal/migration_sweep.py --all`, on branch `migrate/ratios`, after the instrument
+corrections listed at the end of this note.
 
 | | count |
 |---|---|
 | files in scope | 2226 |
-| pairs | 1044 |
-| pairs clean | 570 |
-| pairs failing | 475 — 334 on a unit shape, 141 on $\hbar$ alone |
-| files failing | 900 — 618 carrying a unit shape, 282 that carry nothing but $\hbar$ |
+| pairs | 1045 |
+| pairs clean | 594 |
+| pairs failing | 451 — 308 on a unit shape, 143 on $\hbar$ alone |
+| files clean | 1368 |
+| files failing | 858 — 575 carrying a unit shape, 283 that carry nothing but $\hbar$ |
+| $\hbar$-bearing files / occurrences | 487 / 2711 |
 
-**Committed, one pair per commit** (`0b7bcf3` … `bdc6bb6`; reports in `articles_internal/migration-reports/`):
+**Committed, one pair per commit.** The first five (`0b7bcf3` … `bdc6bb6`) were the pilot set; the ten below
+are the second session, `13c4118` … `a37177f`. Reports in `articles_internal/migration-reports/`.
 
 | pair | what moved |
 |---|---|
@@ -30,9 +34,33 @@ Measured with `articles_internal/migration_sweep.py --all`, on branch `migrate/r
 | [the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace](../articles_physics/the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html) | $1\ \mathrm{GeV}$ ×4, "a GeV" ×7 |
 | [the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops](../articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html) | $\mathrm{GeV}^{2}/\mathrm{fm}$, $5\ \mathrm{fm}$, $5\ \mathrm{GeV}^{2}$, $2.2\ \mathrm{GeV}$ |
 | [the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three](../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html) | $0.04\ \mathrm{GeV}^{2}$, $5\ \mathrm{fm}$ ×3, $10$ and $1\ \mathrm{GeV}$ |
-| [the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from](../articles_physics/the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html) | $17\ \mathrm{GeV}$, $1\ \mathrm{GeV}$, $1\ \mathrm{TeV}$, $M_X$, $M_P$ ×3 |
+| [the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from](../articles_physics/the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html) | $17\ \mathrm{GeV}$, $1\ \mathrm{GeV}$, $1\ \mathrm{TeV}$, $1/g^{2}$ table |
+| [the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not](../articles_physics/the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not.html) | $17\ \mathrm{GeV}$, $1\ \mathrm{GeV}$ |
+| [what-the-coefficient-is-for-in-the-case-with-no-force](../articles_physics/what-the-coefficient-is-for-in-the-case-with-no-force.html) | $17\ \mathrm{GeV}$ ×3 |
+| [the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter](../articles_physics/the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter.html) | $1.5$, $2$, $30\ \mathrm{GeV}$, $10\ \mathrm{TeV}$, four $\Lambda_Q$ in MeV |
+| [one-number-one-line-turning-a-single-imported-coupling-into-every-scale-in-the-phase](../articles_physics/one-number-one-line-turning-a-single-imported-coupling-into-every-scale-in-the-phase.html) | $M_X$, $M_P$, $10^{7}\ \mathrm{GeV}$ ×6, $1\ \mathrm{TeV}$ ×5, $17\ \mathrm{GeV}$ ×4 |
+| [the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine](../articles_physics/the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html) | $17$, $16.8$, $0.8$, $29$, $2.0\times10^{3}\ \mathrm{GeV}$, $M_{\mathrm{VR}}$, $0.09$, $0.21\ \mathrm{GeV}$ |
+| [the-boson-classification-grid](../articles_physics/classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html) | $250\ \mathrm{TeV}$ |
+| [four-coefficients-at-the-electron-mass](../articles_physics/four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term.html) | $0.511\ \mathrm{MeV}$ |
+| [alpha-s-log-one-over-x](../articles_physics/alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy.html) | $1\ \mathrm{GeV}$ |
+| [central-forces-and-the-kepler-problem](../articles_physics/central-forces-and-the-classical-kepler-problem-in-biquaternionic-form.html) | the unit name only: "in seconds" → "in Planck times" |
+| [curved-spacetime-and-the-biquaternion-framework](../articles_physics/curved-spacetime-and-the-biquaternion-framework.html) | the unit name only: "all four in metres" → "in Planck lengths" |
 
-**What is not started:** the $\hbar$ class (§*The Five Replacements*) and the articles whose claim *is* a constant, which no conversion reaches — [the local thermal structure](../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html) is the type case, since setting $k_B=1$ removes its subject. That class waits on a decision; it is not "blocked by the sweep".
+**Verified clean without an edit** — these six pairs were in the failing count only through detector false
+positives, and the corrected instrument passes them with no change to the files:
+[flrw-in-the-frame-route](../articles_physics/flrw-in-the-frame-route.html),
+[the-content-meter-and-the-size-of-the-truncation](../articles_physics/the-content-meter-and-the-size-of-the-truncation.html)
+(the "meter of the content" is a gauge, not a length),
+[the-quantum-apparatus-of-a-non-quantum-spinor](../articles_physics/the-quantum-apparatus-of-a-non-quantum-spinor-a-classical-propagator-and-no-fermi-sea.html)
+(a Fermi sea), [horizons-without-a-global-structure](../articles_physics/horizons-without-a-global-structure.html)
+(a Gram matrix), [the-tree-level-quantum-apparatus](../articles_physics/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html)
+("mass$^2$" as a column label), [the-variation-in-frame-letters](../articles_physics/the-variation-in-frame-letters.html)
+(machine-precision numbers, not Planck numbers).
+
+**What is not started:** the $\hbar$ class (§*The Five Replacements*) and the articles whose claim *is* a
+constant, which no conversion reaches — [the local thermal structure](../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html)
+is the type case, since setting $k_B=1$ removes its subject. That class waits on a decision; it is not
+"blocked by the sweep".
 
 ## The Core Operation
 
@@ -89,6 +117,21 @@ Nothing is set to one by hand. An equation that keeps one of these has not been 
 
 Fold the turn into its own expression. A blind substitution leaves $2\pi\cdot1/(2\pi)$ printed in a display, which is the same quantity written worse. This is the one replacement in the note that cannot be made by search and replace.
 
+**Scale names are not units, and a scale name stays.** The per-unit symbols are the lowercase ones —
+$\ell_P$, $l_P$, $t_P$, $m_P$, $E_P$, $T_P$, $p_P$, $q_P$, $F_P$, $A_P$, and the capitalised $S_{\mathrm{P}}$,
+$B_{\mathrm{P}}$, $H_{\mathrm{P}}$ that name a unit — and each is deleted with the quantity it divides.
+$M_X$, $M_Z$, $M_{\mathrm{VR}}$ and $M_P$ are not units: they are names of scales, and they stay, because
+the corpus uses them as labels and a page that prints $M_{\mathrm{VR}}$ beside a number is naming a place,
+not measuring a length. Two consequences, both measured:
+
+- **$M_P$ is the reduced Planck mass.** The corpus writes $M_P=1.22\times10^{19}\ \mathrm{GeV}$, which under
+  $h=1$ is $1/\sqrt{2\pi}=3.987\times10^{-1}$ and **not** $1$; the unit is $m_P=\sqrt{hc/G}=3.060\,318\times10^{19}\ \mathrm{GeV}$.
+  A page that prints $M_P$ in GeV converts the value to $0.399$; a page that writes $M_P$ bare keeps the letter.
+  Writing $M_P=1$ is wrong twice over — wrong value and wrong object — and three sites in
+  `the-symbols-in-the-running` were corrected for it (`e91180c`).
+- **$M_X$, $M_Z$, $M_{\mathrm{VR}}$, $M_P$ are not touched by the sweep** for that reason. `M_{\mathrm{P}}`
+  is excluded explicitly in `SYMBOL`; the exclusion is a rule, not a convenience.
+
 **Their numeric values in SI go the same way.** $c=299\,792\,458\ \mathrm{m\,s^{-1}}$ becomes $c=1$, not $2.998\times10^{8}$ and not $1$ with the unit left standing.
 
 ## The Four Deletions
@@ -117,6 +160,17 @@ Fold the turn into its own expression. A blind substitution leaves $2\pi\cdot1/(
 **And a seventh that carries no unit at all:** a per-unit symbol printed on an operator — $l_P^{2}\Box_\Phi$, $l_P^{4N}$, $l_P^{-2N}$. $l_P^{-2N}$ is a power of a conversion factor, not a number. It is the migration's own backlog left inside a display, and the sweep sees it only where the letter is printed.
 
 **And an eighth that is not a unit: $\hbar$.** It survives every unit scan because it is a constant and not a dimension, and it is the largest class in the corpus (487 files). It is a shape of the migration in the same sense the per-unit symbols are — a quantity printed in the old alphabet.
+
+**And a ninth that has no number at all: the unit named, not measured.** "The clock is $t'=r'_t/c$ *in seconds*",
+"all four *in metres*", "a mass *in kilograms*". There is nothing to multiply; the fix is to name the new unit —
+"in Planck times", "in Planck lengths" — or to drop the phrase, since the letter already carries the ratio.
+Two pairs were of this kind (`central-forces-and-the-kepler-problem`, `curved-spacetime-and-the-biquaternion-framework`)
+and both took the sentence, because a named Planck unit is the reader's first contact with the convention.
+
+**A bare magnitude takes its unit from the nearest antecedent, and moves with it.** "Divergence at $17$" after
+"the pole at $17\ \mathrm{GeV}$" is $17$ in GeV; when the antecedent is converted the bare one is converted with it
+(`the-pole-at-seventeen-gev`: "divergence at $5.56\times10^{-19}$", and the two bare "$0.21$" cells for
+$\Lambda_{\overline{\mathrm{MS}}}$). A sweep cannot see this; only the read does.
 
 **A squared or cubed unit uses the squared or cubed entry**, not a multiplied row: $(3.267\,634\times10^{-20})^{2}=1.067\,744\times10^{-39}$ per $\mathrm{GeV^{2}}$.
 
@@ -350,5 +404,10 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | the shards run 27 / 112 / 250 / 656 | 475 failing pairs, and no shard boundary matches a measurement |
 | "the other four … all five" shapes | eight, counting the per-unit symbol and $\hbar$ — corrected in place |
 | the sweep prints `0 0 0 0 0` | nine fields, so a clean pair prints `0` nine times |
+| the sweep's word rule fires on "a meter", "a Gram", "a Fermi sea" | an indefinite article with a singular unit word is an instrument or a name, so it is review, not hard; a capitalised unit word is skipped outright |
+| the sweep's hybrid rule fires on "mass$^2$" | a unit token must start a word; `(?<![A-Za-z0-9])` added, and the 13/9/6 real hybrids are unchanged |
+| the sweep's symbol rule fires on $M_{\mathrm{P}}$ | $M_{\mathrm{P}}$ is a scale name, excluded by rule; the other $X_{\mathrm{P}}$ symbols still fire |
+| a converted display chain still balances | it keeps the page's own rounding: $2.33\times10^{5}\times7.19\times10^{-5}=16.75$ printed as $16.8$ becomes $7.61\times10^{-15}\times7.19\times10^{-5}=5.47\times10^{-19}$, and the round $17\ \mathrm{GeV}$ is $5.56\times10^{-19}$; the 0.3 per cent is the page's, not the migration's |
+| the sentence is demanded by a file with no unit | the trigger is a hard unit shape, or a Planck number of the form $10^{-18}$ and beyond (or $10^{+30}$ and beyond); $10^{-15}$–$10^{-17}$ are float tolerances (`the-variation-in-frame-letters` was failing on $8.9\times10^{-16}$) |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
