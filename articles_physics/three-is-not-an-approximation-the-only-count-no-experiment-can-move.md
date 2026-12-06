@@ -160,8 +160,10 @@ one.
 
 **Where it bites.** The parameter's size shows up in the places where the planar approximation fails, and one failure is famous.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The $\eta'$ mass.** In the planar limit the $\eta'$ should be a ninth pseudoscalar Goldstone boson with a mass of
-order $1/N$. It is heavy — $958$ MeV — because the axial anomaly is not suppressed by $1/N$ in the way the planar
+order $1/N$. It is heavy — $3.13\times10^{-20}$ — because the axial anomaly is not suppressed by $1/N$ in the way the planar
 counting assumes.
 
 **The reading.** The $\eta'$ is the corpus's clearest case where the $33\%$ is not a small correction but a
@@ -210,7 +212,7 @@ that characterisation and the comparison table with the corpus's other expansion
 | $N_c$ | the number of colours, $3$ |
 | $\lambda$ | $g_s^{2}N_c$, held fixed in the limit |
 | $R$ | the hadron-to-muon ratio, $N_c\sum Q_f^{2}$ at leading order |
-| $\Lambda_3$ | the short-wavelength matching scale, $142$ MeV |
+| $\Lambda_3$ | the short-wavelength matching scale, $4.64\times10^{-21}$ |
 
 ## Further Reading
 

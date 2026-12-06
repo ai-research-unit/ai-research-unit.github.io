@@ -64,7 +64,9 @@ The hadron-to-muon ratio is $N_c\sum Q_f^{2}$ at leading order, and it confirms 
 
 ### 7. Where the $33\%$ bites
 
-The $\eta'$ should be a ninth Goldstone boson with a mass of order $1/N$, and it is $958$ MeV, because the axial anomaly is not suppressed as the planar counting assumes. The parameter does not predict the error uniformly, which is why it is a warning.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The $\eta'$ should be a ninth Goldstone boson with a mass of order $1/N$, and it is $3.13\times10^{-20}$, because the axial anomaly is not suppressed as the planar counting assumes. The parameter does not predict the error uniformly, which is why it is a warning.
 
 ## What Is Not Claimed
 
