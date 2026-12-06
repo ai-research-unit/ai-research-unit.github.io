@@ -207,11 +207,13 @@ once.
 built from a $\beta$-odd operator times a field, and with the field absent each is identically zero rather than
 merely small — a distinction the next section takes up.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Checks
 
 1. The square root. $\sqrt{m^{2}+p^{2}}=m(1+p^{2}/2m^{2}-p^{4}/8m^{4}+p^{6}/16m^{6}-\cdots)$, so the coefficients
    are $1,\tfrac12,-\tfrac18,\tfrac1{16}$.
-2. The first correction's size. At $1$ eV kinetic energy the electron has $v/c=1.98\times10^{-3}$, so
+2. The first correction's size. At $3.27\times10^{-29}$ kinetic energy the electron has $v/c=1.98\times10^{-3}$, so
    $p^{2}/4m^{2}=v^{2}/4=9.8\times10^{-7}$.
 3. The second correction. $p^{6}/16m^{5}$ relative to $p^{2}/2m$ is $p^{4}/8m^{4}=v^{4}/8=1.9\times10^{-12}$.
 4. The Darwin term. $(e/8m^{2})\nabla\cdot\mathbf E$; with $\mathbf E=0$ and $e=0$ it is zero twice over.

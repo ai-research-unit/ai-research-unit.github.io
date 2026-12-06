@@ -55,7 +55,9 @@ The corner $v/c\to0$ and the ray $e\to0$ do not commute in an interacting theory
 
 ### 6. Sizes
 
-At $1$ eV the electron has $v/c=1.98\times10^{-3}$, so the first correction is $v^{2}/4=9.8\times10^{-7}$ and the second is $v^{4}/8=1.9\times10^{-12}$. The tower converges fast, and every term of it is spin-blind.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+At $3.27\times10^{-29}$ kinetic energy the electron has $v/c=1.98\times10^{-3}$, so the first correction is $v^{2}/4=9.8\times10^{-7}$ and the second is $v^{4}/8=1.9\times10^{-12}$. The tower converges fast, and every term of it is spin-blind.
 
 ### 7. The reduction is a rotation, and the angle is the corner
 
