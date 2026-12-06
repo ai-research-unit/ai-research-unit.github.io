@@ -17,7 +17,7 @@ and three things in that line need naming: $g$, the coupling; $\mu$, the scale a
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Why the article exists.** Every number in this section is one of these symbols evaluated: the slope $b_0/8\pi^{2}=0.1435$, the line from $1/g_4^{2}=1.370$ at $M_X$ to $5.904$ at $1$, the pole at $5.55\times10^{-19}$. A reader who does not know which of these symbols is a measurement can read the corpus's numbers as predictions of the model rather than of the line, and there is one more distinction that is easy to lose and is worth an article: the *bare* coupling $g_0$ does not run at all, and each force has its own.
+**Why the article exists.** Every number in this section is one of these symbols evaluated: the slope $b_0/8\pi^{2}=0.1435$, the line from $1/g_4^{2}=1.370$ at $M_X$ to $5.904$ at $M_P$, the pole at $5.55\times10^{-19}$. A reader who does not know which of these symbols is a measurement can read the corpus's numbers as predictions of the model rather than of the line, and there is one more distinction that is easy to lose and is worth an article: the *bare* coupling $g_0$ does not run at all, and each force has its own.
 
 **The standing.** Definitions, units, one sign convention, and the arithmetic of $16\pi^{2}$. Nothing here is beyond the one-loop formula.
 
@@ -129,7 +129,7 @@ Four parameters, four coefficients, four running lines. A grand unified embeddin
 2. **The exponent.** The derivative is odd in $g$: $g^{3}$ at one loop, $g^{5}$ at two ✓.
 3. **The loop factor.** $1/(4\pi)^{2}=1/16\pi^{2}$ per loop ✓.
 4. **The slope.** $\frac{34/3}{8\pi^{2}}=0.14354$ ✓.
-5. **The expansion parameter.** $g_4^{2}/16\pi^{2}=0.0046$ at $M_X$, $0.0011$ at $1$ ✓.
+5. **The expansion parameter.** $g_4^{2}/16\pi^{2}=0.0046$ at $M_X$, $0.0011$ at $M_P$ ✓.
 6. **The values.** $g_4(M_X)=\sqrt{0.730}=0.854$; $g_s(3.27\times10^{-20})=\sqrt{5.906}=2.43$; $e=\sqrt{4\pi/137.036}=0.303$ ✓.
 7. **The bare coupling.** $\mu\,dg_0/d\mu=0$ by construction; $g_0=\mu^{\epsilon}Z_gg$ ✓.
 8. **Four forces, four coefficients.** $7$, $\frac{19}{6}$, $-\frac{41}{10}$, $\frac{34}{3}$ ✓.
@@ -169,4 +169,4 @@ $\alpha\equiv g^{2}/4\pi$ is a rescaling: every $g^{2}$ in the equations is repl
 
 Two rescalings, then, and nothing more. Remove both and what remains is the content of the article: one dimensionless coupling per force, one scale, one loop factor, and one bare constant that does not run.
 
-The earlier articles use the rescaled variable because the numbers read more easily: $g_4^{2}(M_X)=0.730$ is $0.058$ as an $\alpha$, and $g_4^{2}(1)=0.169$ is $0.0135$. Where this section quotes $0.058$ or $0.0135$ in a table, those are $\alpha$ values carried in from the model articles; the equations here are in $g$, and the conversion is $\alpha=g^{2}/4\pi$ throughout.
+The earlier articles use the rescaled variable because the numbers read more easily: $g_4^{2}(M_X)=0.730$ is $0.058$ as an $\alpha$, and $g_4^{2}(M_P)=0.169$ is $0.0135$. Where this section quotes $0.058$ or $0.0135$ in a table, those are $\alpha$ values carried in from the model articles; the equations here are in $g$, and the conversion is $\alpha=g^{2}/4\pi$ throughout.
