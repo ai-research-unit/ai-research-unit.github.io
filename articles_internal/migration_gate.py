@@ -120,6 +120,11 @@ def main(path):
         print(f"    {i}: {t}")
     fail += [(i, "dead link") for i, _ in bad]
 
+    # 8. the convention sentence: informational, never fatal.  Only the reading
+    #    says whether the article should carry it.
+    has = "Original Planck Units" in text
+    print(f"[8] convention sentence: {'present' if has else 'absent'} (not a failure)")
+
     print(f"\nRESULT {'PASS' if not fail else 'FAIL'}  ({len(fail)} hard hits)")
     return 0 if not fail else 1
 

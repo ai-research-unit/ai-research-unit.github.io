@@ -26,6 +26,18 @@ Nothing is set to one by hand. The units were built on these constants, so they 
 
 **4. SI columns go.** A table column in kilograms, metres, seconds or $\mathrm{GeV}$ is deleted, not converted beside the numbers.
 
+## The Sentence, Once
+
+**The first time the convention is used in an article, write this sentence.** No migration is complete without it, and it is written once:
+
+> We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Where it goes.** At the first display or table in which a letter stands for a number of Planck units — the point where a reader first needs to know what the letters count. Not at the article's head: it belongs to the passage where the convention bites, and it is written there once.
+
+**How it varies.** The five clauses are fixed; only the voice may change — "We work in…" in a first-person article, "This article works in…" in an impersonal one. Do not add examples to it, do not append the scales, and do not repeat it in the next section.
+
+**An article with no dimensional quantity takes no sentence.** Pure algebra, pure geometry, a piece of the algebra of biquaternions: nothing is a number of Planck units, so the convention is not in use and the sentence would claim a thing the article does not do. The trigger is the first letter that is a number of Planck units, not the first word of the file.
+
 ## Converting a Number
 
 **Multiply by the entry, delete the unit.** The entries are the units article's and exact:
@@ -84,7 +96,11 @@ The caption says "in Planck units" once and names the dimensions in words. Colum
 
 **A display.** $\delta m_H^{2}=\dfrac{2.489}{16\pi^{2}}\Lambda^{2}$ is untouched: $\Lambda$ is already a number. A display holding a unit, a constant or a printed scale is rewritten whole — both sides in the same pass, or neither.
 
-**A sentence.** "New physics at $1\ \mathrm{TeV}$" becomes "new physics at $3.268\times10^{-17}$, in Planck units". Name the dimension in words where a reader first meets a number; do not repeat the name in every sentence, and never write the quotient.
+**A passage.** Before: "New physics at $1\ \mathrm{TeV}$ costs nothing." After, with the sentence at the first use and the dimension named once:
+
+> We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives. New physics at $3.268\times10^{-17}$, in Planck units, costs nothing.
+
+Name the dimension where a reader first meets a number; do not repeat the name in every sentence, and never write the quotient.
 
 ## What Is Left Alone
 
@@ -118,10 +134,11 @@ The caption says "in Planck units" once and names the dimensions in words. Colum
 1. Read both files: `articles_physics/<slug>.md` and `articles_physics_simplified/<slug>_simplified.md`.
 2. List every dimensional value and convert it with the script. Keep the list — it is the commit message.
 3. Delete the five constants, the Planck symbols and the unit tokens from every display. Dimension both sides of each rewritten display.
-4. Convert the tables, delete the SI columns, name the dimension in words once in the caption.
-5. Convert the numbers in prose, naming the dimension at first use.
-6. Write the simplified mirror from its own sentences.
-7. Check, then commit.
+4. At the first letter that is a number of Planck units, write the sentence of §*The Sentence, Once* — once, in the article's voice, and nowhere else.
+5. Convert the tables, delete the SI columns, name the dimension in words once in the caption.
+6. Convert the numbers in prose, naming the dimension at first use.
+7. Write the simplified mirror from its own sentences, sentence included.
+8. Check, then commit.
 
 ## Check
 
@@ -134,6 +151,8 @@ node /tmp/ktx/check2.js articles_physics/<slug>.md
 Zero hard hits and `checked N spans, 0 failed`. Seven checks: unit tokens, a unit after a number, a printed Planck scale, a quotient over a Planck unit, a display mixing a unit with a number, five algebra shapes, dead links. A hit is a question — `$T$` is a temperature letter, `$N$` a count — so read each and dismiss the collisions in the commit.
 
 **The gate cannot see** a scale printed on an operator, a column headed "length in metres", a number whose dimension is named nowhere, or a wrong Planck energy. Those are found by reading the article's symbol table against the table above.
+
+**Check the sentence by hand, in the same pass.** An article that carries a number of Planck units must carry the sentence once; an article that carries none must not carry it. The gate prints `[8] convention sentence: present` or `absent` without failing, because only the reading tells you which it should be.
 
 ## Commit
 
