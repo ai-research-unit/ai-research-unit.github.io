@@ -10,7 +10,7 @@ Internal working note, 2026-12-06. **Step one only.**
 
 **What it does not do.** It introduces no declaration and no head-matter: the units are the convention the corpus is written in, not a setting an article adopts. The one exception is a sentence, and it is a reminder rather than an addition. An article that uses the dimension convention may say in one line that it works in the Original Planck Units, so every equation is written in dimensionless ratios in those units, the ratio implicit in the letter, and no dimensionful number survives. That sentence is permitted only where the dimension convention is in play, it is written once, and it is not repeated at the head of every article. It keeps no SI column; that column is a scaffold for checking the arithmetic, and it is removed.
 
-**The defect need not carry a unit token.** A printed $l_P$ in front of an operator, a quotient $E/E_P$ inside a display, a table column headed "length in metres" and the phrase "one Planck length" where a number belongs all pass a token scan.
+**The defect need not carry a unit token.** A printed $l_P$ in front of an operator, a quotient $E/E_P$ inside a display, a table column headed "length in metres" and the phrase "one Planck length" used in place of a number all pass a token scan. The last is the one a reader argues about, so the line is worth drawing: naming the unit beside a number in prose, "the mass is $1.669\,758\times10^{-23}$ Planck masses", is the convention working, because the number is the ratio and the unit merely says which dimension it counts; a unit standing where the number itself belongs, in a display or in prose, is the defect. The test is whether a number is present. If the unit is doing the work a number should do, it is a printed scale.
 
 ## The Ratio Is Implicit in the Letter
 
@@ -28,7 +28,7 @@ The division is never printed. **The test of an expression is therefore not whet
 |---|---|
 | $m$, $E$, $r$, $t$, $T$, $\nu$ | the convention: the letter is the ratio |
 | $m/m_P$, $E/E_P$, $r/l_P$ | **a defect, though a correct one**: the scale is printed |
-| $m/E_P$, $E/m_P$ | **a defect and wrong**: the dimensions do not interlock and $\mathrm{L^{2}T^{-2}}$ survives |
+| $E/m_P$, $m/E_P$ | **a defect and wrong**: the dimensions do not interlock. $E/m_P$ leaves $\mathrm{L}^{2}\,\mathrm{T}^{-2}$ and $m/E_P$ leaves the exact inverse, $\mathrm{L}^{-2}\,\mathrm{T}^{2}$; neither is a pure number |
 | $l_P^{2}\Box_\Phi$ | **a defect**: a scale in front of an operator |
 | $\dfrac{1}{l_P}\lambda$ | **a defect**: a scale in front of a letter |
 | $\alpha$, $v/c$, $m_e/m_p$, an angle | a pure number already: no scale and no change |
@@ -114,12 +114,12 @@ It is permitted only where the dimension convention is in play, it is written on
 
 **Six steps, numbered from zero. The first is the field's dimension and the second is classification; those two are the hard ones, and the rest are mechanical.**
 
-0. **Declare the field's dimension, or stop.** Read the kinetic term for the dimension of the field that appears in every display. A field whose dimension is stated nowhere and cannot be read from the kinetic term blocks the migration, because every correlator and every amplitude depends on it. Record the block and go to the next article.
-1. **Classify every letter.** Read the article's symbol table and mark each letter as dimensional, dimensionless, or a constant. This is not conversion; it is the decision of what each letter *is*, and it is where the procedure can go wrong.
-2. **Convert every number.** Divide each quoted value by the Planck unit of its dimension — the table of §*The Objects, and Their Units*, with the values in *Physics Units and the Original Planck Units* — and write the result as a pure number, naming the unit once in the sentence or in the column header.
-3. **Delete every scale and every token.** Remove each printed $l_P$, $t_P$, $m_P$, $E_P$, $T_P$, $q_P$ from the algebra, each quotient $Q/Q_P$, and each $\mathrm{kg}$, $\mathrm{m}$, $\mathrm{s}$, $\mathrm{J}$, $\mathrm{K}$, $\mathrm{C}$.
-4. **Scan.** Both scans, given under *The Audit*. Read every hit, dismiss the symbol collisions, and the surviving count must be zero.
-5. **Record the doubtful cases.** Every letter that did not fall cleanly into step 1, every reading that could go two ways, every sentence whose meaning changed.
+**Step 0. Declare the field's dimension, or stop.** Read the kinetic term for the dimension of the field that appears in every display. A field whose dimension is stated nowhere and cannot be read from the kinetic term blocks the migration, because every correlator and every amplitude depends on it. Record the block and go to the next article.
+**Step 1. Classify every letter.** Read the article's symbol table and mark each letter as dimensional, dimensionless, or a constant. This is not conversion; it is the decision of what each letter *is*, and it is where the procedure can go wrong.
+**Step 2. Convert every dimensional number.** Divide each quoted value by the Planck unit of its dimension — the table of §*The Objects, and Their Units*, with the values in *Physics Units and the Original Planck Units* — and write the result as a pure number, naming the unit once in the sentence or in the column header.
+**Step 3. Delete every scale and every token.** Remove each printed $l_P$, $t_P$, $m_P$, $E_P$, $T_P$, $q_P$ from the algebra, each quotient $Q/Q_P$, and each $\mathrm{kg}$, $\mathrm{m}$, $\mathrm{s}$, $\mathrm{J}$, $\mathrm{K}$, $\mathrm{C}$.
+**Step 4. Scan.** Both scans, given under *The Audit*. Read every hit, dismiss the symbol collisions, and the surviving count must be zero.
+**Step 5. Record the doubtful cases.** Every letter that did not fall cleanly into step 1, every reading that could go two ways, every sentence whose meaning changed.
 
 **The rule for a doubtful letter.** If it names a quantity of one dimension, its number is the value in the Planck unit of that dimension; if it is a pure number, it is left alone. There is no third case. A letter that seems to fall in a third case was misclassified in step 1, and the fix belongs in step 1, not later.
 
@@ -195,7 +195,7 @@ $$
 
 **$\kappa_m$ is the angular wave number in Planck units, and it is a full turn times the mass ratio.** For the electron, $m=1.669\,758\times10^{-23}$, so $\kappa_m$ is a full turn times that number, which is $1.049\,140\times10^{-22}$. **The turn appears here and nowhere in an equation,** because the letter in the box is already the angular wave number.
 
-**The field absorbs nothing.** $\xi$ enters linearly and homogeneously, so a unit on it multiplies both terms and cancels; it is not fixed by the equation and takes no declaration. This is the classification of step 1, and it is the only judgement in the display.
+**The field absorbs nothing.** $\xi$ enters linearly and homogeneously, so a unit on it multiplies both terms and cancels. The equation therefore does not fix the field's dimension; the corpus's declaration of the canonical scalar, $[\Xi]=\mathrm{L}^{-1}$, does. This is the classification of step 1, and it is the only judgement in the display.
 
 **What would have been wrong.** Two mistakes are the ones to expect here. Writing the mass ratio where the angular wave number belongs, $(\Box_\Phi-m^{2})\xi=0$, loses a turn and cannot be repaired by inspection. Writing $l_P^{2}\Box_\Phi$ inside the equation prints a scale in front of an operator, and a reader cannot tell it from a scale left behind by a mistake. **The first is a row mixture and the second is a notation failure, and the two need different fixes.**
 
@@ -253,7 +253,7 @@ with $N=n+m$, $\prod_{j}$ running over the outgoing legs and $\prod_{i}$ over th
 
 **The SI column is a scaffold and it comes down.** It checks the arithmetic at conversion time and the result goes into the commit message and the shard report, not into the article. A reader who finds $\mathrm{m}$ in a "migrated" article has found an unfinished one. The single permitted exception is a sentence that says what the article no longer does.
 
-**The count is the meter, and the meter lives in the shard note.** The census, the token totals and the per-unit breakdown are in §*Progress* of *Migration Shards: Step One*: they are project state, not procedure, and they change every day. **The token count is a floor and not the work list.** The scan sees a markup token; it does not see a bare unit after a display, the two units that escape both lists, a table column headed "length in metres", or a number in prose written without either. The symbol table finds those, and an article with no token is not thereby an article with no dimension.
+**The count is the measure of progress, and the measure lives in the shard note.** The census, the token totals and the per-unit breakdown are in §*Progress* of *Migration Shards: Step One*: they are project state, not procedure, and they change every day. **The token count is a floor and not the work list.** The scan sees a markup token; it does not see a bare unit after a display, the two units that escape both lists, a table column headed "length in metres", or a number in prose written without either. The symbol table finds those, and an article with no token is not thereby an article with no dimension.
 
 **There is no collapse, because the convention is collapsed.** A letter written bare is already the ratio, and the article has no earlier stage in which a quotient stood in its place. An article that writes $M/m_P$ has not deferred a collapse; it has printed a denominator that the convention does not print.
 
