@@ -237,6 +237,12 @@ def sweep(path):
         # A single letter followed by "(" is a function or kernel name: \mathrm{K}(X,Y).
         if re.fullmatch(r"\s*[A-Za-z]\s*", inner) and text[end:end + 1] == "(":
             continue
+        # A single letter is a unit only when a number precedes it: 5\,\mathrm{J} is joules,
+        # but the bare \mathrm{J} of a reflection operator is a label.
+        if re.fullmatch(r"\s*[A-Za-z]\s*", inner):
+            prev = text[max(0, off - 8):off]
+            if not re.search(r"[}\d]\s*(?:\\[ ,;])?\s*$", prev):
+                continue
         if unit_content(inner):
             ln = line_of(text, off)
             add(ln, "token", lines[ln - 1] if ln <= len(lines) else inner)
