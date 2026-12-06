@@ -387,7 +387,7 @@ $$
 
 **Theorem.** For every real $s$, $H^s(\mathbb{R}^n)$ is a Hilbert space under the inner product $\langle f, g \rangle_{H^s} = \int (1 + |\zeta|^2)^s (\mathcal F f)(\zeta) \overline{(\mathcal F g)(\zeta)} d\zeta$, and the Fourier transform is a $*$-unitary isomorphism onto $L^2(\mathbb{R}^n, (1 + |\zeta|^2)^s d\zeta)$. For $s = k$ a non-negative integer, $H^k(\mathbb{R}^n) = W^{k,2}(\mathbb{R}^n)$ with equivalent norms.
 
-The **homogeneous** Sobolev space $\mathring{H}^s$ uses the seminorm $\|f\|_{\mathring{H}^s}^2 = \int |\zeta|^{2s} |(\mathcal F f)(\zeta)|^2 d\zeta$, and $\partial^\alpha : H^s \to H^{s - |\alpha|}$ is bounded for all real $s$.
+The **homogeneous** Sobolev space $H^{s}_{\mathrm{hgn}}$ uses the seminorm $\|f\|_{H^{s}_{\mathrm{hgn}}}^2 = \int |\zeta|^{2s} |(\mathcal F f)(\zeta)|^2 d\zeta$, and $\partial^\alpha : H^s \to H^{s - |\alpha|}$ is bounded for all real $s$.
 
 ### Sobolev Embedding
 

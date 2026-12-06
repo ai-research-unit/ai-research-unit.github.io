@@ -98,7 +98,7 @@ a compact subset of $\mathbb{C}$; the **basin of infinity** is $A(\infty) = \hat
 
 **(a)** $J(f) = \partial K(f) = \partial A(\infty)$;
 
-**(b)** $F(f) = \mathring{K}(f) \cup A(\infty)$, the union of the interior of the filled Julia set and the basin of infinity;
+**(b)** $F(f) = K_{\mathrm{itr}}(f) \cup A(\infty)$, the union of the interior of the filled Julia set and the basin of infinity;
 
 **(c)** $A(\infty)$ is connected and simply connected, and $K(f)$ is connected if and only if $A(\infty)$ is simply connected;
 
@@ -106,7 +106,7 @@ a compact subset of $\mathbb{C}$; the **basin of infinity** is $A(\infty) = \hat
 
 **(e)** $K(f)$ is connected if and only if every critical point of $f$ lies in $K(f)$; for the quadratic family this reads $K(f_c)$ connected $\iff 0 \in K(f_c) \iff c \in M$, where $M$ is the Mandelbrot set of *The Mandelbrot Set and the Quadratic Family*.
 
-**Proof sketch.** (a) A point of $\partial K$ is not in the basin and cannot have a neighbourhood on which the iterates are normal and bounded, so it lies in $J$; conversely the iterates near a point of $A(\infty)$ converge locally uniformly to $\infty$, so $A(\infty) \subseteq F$, and near a point of $\mathring K$ the iterates are bounded and hence normal, so $F = \mathring K \cup A(\infty)$ and $J = \partial K = \partial A(\infty)$. (c) $A(\infty)$ is the domain of the Böttcher coordinate, whose construction is the subject of *The Escape Radius and the Green's Function*; a Riemann-map argument shows that $K$ is connected exactly when $A(\infty)$ is simply connected. (d) Each Fatou component is mapped eventually into a periodic component, and the boundary of every component is carried onto the boundary of its image by the open map $f$; the common boundary is therefore a closed completely invariant set with more than two points, hence $J$ by the corollary above. (e) If a critical point lies in $A(\infty)$ then its image and the whole critical orbit escape, and the preimages of a neighbourhood of $\infty$ disconnect $K$; conversely the escape of the critical orbit forces $K$ disconnected. The detailed arguments are in *The Geometry of the Julia Sets* and in the local-connectivity theory cited there.
+**Proof sketch.** (a) A point of $\partial K$ is not in the basin and cannot have a neighbourhood on which the iterates are normal and bounded, so it lies in $J$; conversely the iterates near a point of $A(\infty)$ converge locally uniformly to $\infty$, so $A(\infty) \subseteq F$, and near a point of $K_{\mathrm{itr}}$ the iterates are bounded and hence normal, so $F = K_{\mathrm{itr}} \cup A(\infty)$ and $J = \partial K = \partial A(\infty)$. (c) $A(\infty)$ is the domain of the Böttcher coordinate, whose construction is the subject of *The Escape Radius and the Green's Function*; a Riemann-map argument shows that $K$ is connected exactly when $A(\infty)$ is simply connected. (d) Each Fatou component is mapped eventually into a periodic component, and the boundary of every component is carried onto the boundary of its image by the open map $f$; the common boundary is therefore a closed completely invariant set with more than two points, hence $J$ by the corollary above. (e) If a critical point lies in $A(\infty)$ then its image and the whole critical orbit escape, and the preimages of a neighbourhood of $\infty$ disconnect $K$; conversely the escape of the critical orbit forces $K$ disconnected. The detailed arguments are in *The Geometry of the Julia Sets* and in the local-connectivity theory cited there.
 
 ## Self-Similarity and Coding
 

@@ -7,7 +7,7 @@ A CW complex is a topological space assembled from discs, one dimension at a tim
 
 The companion article *The Fundamental Group and Covering Spaces* supplies homotopy, the fundamental group and the covering theory. The present article adds the assembling procedure, the **homotopy extension property** that makes the gluing homotopically well behaved, the **cellular approximation theorem** that lets a map be deformed until it respects the cell structure, and the **cellular chain complex** that computes the homology of a CW complex from its cells. The homology theory itself, simplicial and singular, is not covered here; it is used here only in the form of the standard facts that $H_n(S^n) \cong \mathbb{Z}$ and that a map of spheres has an integral degree, both of which are standard mathematics quoted with a citation and are developed in their own place there.
 
-Throughout, $D^n = \{x \in \mathbb{R}^n : |x| \leq 1\}$ is the closed unit disc, $S^{n-1} = \partial D^n$ its boundary, and $D^n \setminus S^{n-1}$ its interior, written $\mathring D^n$. A map means a continuous map. No measure, integral or derivative is used; the theory is combinatorial and topological, and where a smooth statement would be natural it is deferred.
+Throughout, $D^n = \{x \in \mathbb{R}^n : |x| \leq 1\}$ is the closed unit disc, $S^{n-1} = \partial D^n$ its boundary, and $D^n \setminus S^{n-1}$ its interior, written $D^{n}_{\mathrm{itr}}$. A map means a continuous map. No measure, integral or derivative is used; the theory is combinatorial and topological, and where a smooth statement would be natural it is deferred.
 
 ## CW Complexes
 
@@ -19,9 +19,9 @@ $$
 \digamma_{\mathrm{map},\alpha} : D^n \longrightarrow X, \qquad \alpha \in \mathcal{E}_n,
 $$
 
-such that, writing $e^n_\alpha = \digamma_{\mathrm{map},\alpha}(\mathring D^n)$ for the associated **open $n$-cell**:
+such that, writing $e^n_\alpha = \digamma_{\mathrm{map},\alpha}(D^{n}_{\mathrm{itr}})$ for the associated **open $n$-cell**:
 
-1. the restriction $\digamma_{\mathrm{map},\alpha}|_{\mathring D^n}$ is a homeomorphism onto $e^n_\alpha$, and $X$ is the disjoint union of the cells $e^n_\alpha$;
+1. the restriction $\digamma_{\mathrm{map},\alpha}|_{D^{n}_{\mathrm{itr}}}$ is a homeomorphism onto $e^n_\alpha$, and $X$ is the disjoint union of the cells $e^n_\alpha$;
 2. the **closure finiteness** condition: for each $n$ and $\alpha$ the closure $\overline{e^n_\alpha}$ meets only finitely many cells;
 3. the **weak topology** condition: a subset $A \subseteq X$ is closed if and only if $A \cap \overline{e^n_\alpha}$ is closed for every cell, equivalently $\digamma_{\mathrm{map},\alpha}^{-1}(A)$ is closed in $D^n$ for every attaching map.
 
@@ -186,9 +186,9 @@ The cellular chain complex is free on the cells in each degree, with boundary gi
 
 | Symbol | Meaning |
 |---|---|
-| $D^n$, $S^{n-1} = \partial D^n$, $\mathring D^n$ | Closed disc, its boundary sphere, its interior |
+| $D^n$, $S^{n-1} = \partial D^n$, $D^{n}_{\mathrm{itr}}$ | Closed disc, its boundary sphere, its interior |
 | $\digamma_{\mathrm{map},\alpha} : D^n \to X$ | Attaching map of a cell |
-| $e^n_\alpha = \digamma_{\mathrm{map},\alpha}(\mathring D^n)$ | Open $n$-cell |
+| $e^n_\alpha = \digamma_{\mathrm{map},\alpha}(D^{n}_{\mathrm{itr}})$ | Open $n$-cell |
 | $X^n$ | $n$-skeleton; $\bigcup_{k \leq n} X^k$ |
 | $X/A$ | Quotient by a subcomplex; collapsible when $(X,A)$ has the HEP |
 | $(X,A)$ has the HEP | Homotopy extension property; equivalently the inclusion is a cofibration |

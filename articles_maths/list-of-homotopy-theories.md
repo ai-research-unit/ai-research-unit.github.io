@@ -50,7 +50,7 @@ The CW complexes are the spaces assembled from discs, and the homotopy extension
 | Object or theorem | The statement or the structure | Introduced in |
 |---|---|---|
 | a CW complex $X$ | a space with a cell filtration $X^n$ and the weak topology on the cells; Hausdorff and paracompact | *CW Complexes and Cellular Approximation* |
-| the attaching maps and the cells | $\digamma_{\mathrm{map},\alpha} : D^n \to X$, with open cell $e^n_\alpha = \digamma_{\mathrm{map},\alpha}(\mathring D^n)$ | *CW Complexes and Cellular Approximation* |
+| the attaching maps and the cells | $\digamma_{\mathrm{map},\alpha} : D^n \to X$, with open cell $e^n_\alpha = \digamma_{\mathrm{map},\alpha}(D^{n}_{\mathrm{itr}})$ | *CW Complexes and Cellular Approximation* |
 | the homotopy extension property (HEP) | the extension of a homotopy from $A$ to $X$; for a relative CW pair, equivalently the inclusion is a cofibration | *CW Complexes and Cellular Approximation* |
 | the cellular approximation theorem | every map of CW complexes is homotopic to a cellular one; $\pi_n(S^n) \cong \mathbb{Z}$ and $\pi_k(S^n) = 0$ for $k < n$ | *CW Complexes and Cellular Approximation* |
 | the cellular chain complex | free on the $n$-cells, with $\partial_n e^n_\alpha = \sum_\beta \deg(q_\beta\digamma_{\mathrm{map},\alpha})e^{n-1}_\beta$; its homology is the singular homology | *CW Complexes and Cellular Approximation* |

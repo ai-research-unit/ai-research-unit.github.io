@@ -138,9 +138,9 @@ which is independent of which of the two roots is chosen. The cycle is attractin
 
 **Proof sketch.** The attracting cycle depends holomorphically on $c$ by the implicit function theorem, so $\lambda$ is holomorphic; it is a proper map onto the disk, because a cycle that reaches $|\lambda| = 1$ is no longer attracting and the component is left. The properness and the normality of the family give that $\lambda$ is a finite covering of the disk; the argument principle applied to the cycle of period $p$ shows that the covering is of degree one, hence a biholomorphism. The details are the theory of the multiplier and the hyperbolic components of *The Geometry of the Julia Sets*.
 
-**Theorem.** The interior of $M$ is exactly the union of the hyperbolic components: a parameter lies in $\mathring M$ if and only if $f_c$ has an attracting cycle.
+**Theorem.** The interior of $M$ is exactly the union of the hyperbolic components: a parameter lies in $M_{\mathrm{itr}}$ if and only if $f_c$ has an attracting cycle.
 
-**Proof sketch.** If $c \in \mathring M$ then the critical point $0$ does not escape and the family is stable near $c$; the stability implies that the critical point cannot be in the Julia set, by the $\lambda$-lemma, and the classification of *The Fatou Components and the Classification of the Dynamics* then places the critical orbit in an attracting basin, so $f_c$ is hyperbolic. Conversely, an attracting cycle persists under small perturbations, so a neighbourhood of $c$ is in $M$. The theorem is Douady–Hubbard's; the full proof is Part IV's.
+**Proof sketch.** If $c \in M_{\mathrm{itr}}$ then the critical point $0$ does not escape and the family is stable near $c$; the stability implies that the critical point cannot be in the Julia set, by the $\lambda$-lemma, and the classification of *The Fatou Components and the Classification of the Dynamics* then places the critical orbit in an attracting basin, so $f_c$ is hyperbolic. Conversely, an attracting cycle persists under small perturbations, so a neighbourhood of $c$ is in $M$. The theorem is Douady–Hubbard's; the full proof is Part IV's.
 
 **Remark.** The main cardioid is the hyperbolic component of period one, and the period-two bulb is the component of period two attached to it at $c = -3/4$. The remaining hyperbolic components are the period bulbs, attached to the main cardioid and to one another at their roots; the values of the multiplier at the root determine the **bifurcation** by which the daughter component is attached.
 
@@ -189,7 +189,7 @@ The Mandelbrot set is contained in the closed disk of radius $2$, its real slice
 | $R(c) = \tfrac12(1+\sqrt{1+4\lvert c\rvert})$ | Optimal escape radius, quoted from *The Escape Radius and the Green's Function* |
 | $\mathcal{C}$, $\mu$ | Main cardioid and the multiplier of its fixed point, $c = \mu/2-\mu^2/4$ |
 | $\lambda_2(c) = 4(c+1)$ | Multiplier of the period-two cycle |
-| hyperbolic component, centre, root | Component of $\mathring M$; its superattracting parameter; the parabolic parameters on its boundary |
+| hyperbolic component, centre, root | Component of $M_{\mathrm{itr}}$; its superattracting parameter; the parabolic parameters on its boundary |
 | $\lambda : H \to \mathbb{U}$ | Multiplier map, a biholomorphism |
 | $\partial M$, antenna | Boundary of $M$; the part $\partial M \cap \mathbb{R}$ |
 | $c_\infty$ | Feigenbaum accumulation parameter of the period-doubling cascade |
