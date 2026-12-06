@@ -5,7 +5,7 @@ migration described in *Migration to Original Planck Ratios: Step One, the
 Procedure*. One shard per agent; a shard is worked top to bottom, in order,
 one article at a time, article and simplified mirror together.
 
-**Read the procedure first.** `articles_internal/migration-original-planck-ratios.md`.
+**Read the runbook first.** `articles_internal/migration-runbook-original-planck-ratios.md`.
 Nothing in this file overrides it.
 
 **A shard is done when** every article on it has been migrated in both

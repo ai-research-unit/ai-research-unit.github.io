@@ -1,0 +1,120 @@
+#!/usr/bin/env python3
+"""Gate for the Original-Planck-ratio migration.  One file per run.
+
+    python3 articles_internal/migration_gate.py articles_physics/<slug>.md
+
+Exit 0 = every check passed, exit 1 = at least one hard failure.
+Every hit is printed with its line number: a hit is a question, not a verdict.
+"""
+import re
+import sys
+import pathlib
+
+UNITS = ("kg g mg ug t km cm mm nm pm fm m s ms ns us ps fs min h yr kyr Myr Gyr "
+         "pc kpc Mpc Gpc ly AU K J eV keV MeV GeV TeV Hz kHz MHz GHz mol C V W N "
+         "Pa Wb dyn rad sr atm barn nb pb fb mb").split()
+
+TOKEN = re.compile(r"\\mathrm\{(" + "|".join(UNITS) + r")\}")
+BARE = re.compile(r"(?:§|[0-9])\s*(" + "|".join(UNITS) + r")\b")
+SCALE = re.compile(r"\b(l|t|m|E|T|q|p|A|F|B|H)_[P]\b")
+MANTISSA = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^")
+SUSPECT = [
+    (re.compile(r"/\(\s*[A-Za-z]\\?[A-Za-z]*\^\{?2\}?\s*\)"), "a quotient by a square: did the base lose a factor?"),
+    (re.compile(r"\\hbar"), "\\hbar is banned: the corpus writes h"),
+    (re.compile(r"(?<![A-Za-z\\])h\s*/\s*\(?2\\pi"), "h/2pi: the reduced constant is not written"),
+    (re.compile(r"\\pi\s*[a-zA-Z]"), "a symbol immediately after \\pi: check the multiplication"),
+    (re.compile(r"\^\{\}\^|\^\^"), "double superscript"),
+    (re.compile(r"\\frac\{[^{}]*\}\{\s*\}"), "empty denominator"),
+]
+
+
+def blocks(text):
+    """Yield (start_line, kind, body) for $$…$$ and $…$ spans."""
+    out = []
+    for m in re.finditer(r"\$\$([\s\S]+?)\$\$", text):
+        out.append((text[: m.start()].count("\n") + 1, "display", m.group(1)))
+    rest = re.sub(r"\$\$[\s\S]+?\$\$", lambda m: "\n" * m.group(0).count("\n"), text)
+    for m in re.finditer(r"\$([^$\n]+?)\$", rest):
+        out.append((rest[: m.start()].count("\n") + 1, "inline", m.group(1)))
+    return out
+
+
+def main(path):
+    p = pathlib.Path(path)
+    text = p.read_text(encoding="utf-8")
+    lines = text.splitlines()
+    fail = []
+
+    print(f"== {p}")
+
+    # 1. unit tokens
+    hits = [(i + 1, l) for i, l in enumerate(lines) if TOKEN.search(l)]
+    print(f"[1] unit tokens: {len(hits)}")
+    for i, l in hits:
+        print(f"    {i}: {l.strip()[:150]}")
+    fail += [(i, "unit token") for i, _ in hits]
+
+    # 2. bare unit after a number or after a display, outside math
+    prose = re.sub(r"\$\$[\s\S]+?\$\$",
+                   lambda m: "\n" * m.group(0).count("\n") + "§", text)
+    prose = re.sub(r"\$[^$\n]+?\$", "§", prose)
+    hits = []
+    for i, l in enumerate(prose.splitlines()):
+        if BARE.search(l):
+            hits.append((i + 1, lines[i]))
+    print(f"[2] bare unit after a number or display: {len(hits)}")
+    for i, l in hits:
+        print(f"    {i}: {l.strip()[:150]}")
+    fail += [(i, "bare unit") for i, _ in hits]
+
+    # 3. printed Planck scale in a display only
+    hits = []
+    for ln, kind, body in blocks(text):
+        if kind != "display":
+            continue
+        for m in SCALE.finditer(body):
+            hits.append((ln, body.strip()[:120]))
+    print(f"[3] Planck scale inside a display: {len(hits)}")
+    for i, b in hits:
+        print(f"    {i}: {b}")
+    fail += [(i, "printed scale") for i, _ in hits]
+
+    # 4. mixed display: a unit token and a mantissa in the same display
+    hits = []
+    for ln, kind, body in blocks(text):
+        if kind != "display":
+            continue
+        if TOKEN.search(body) and MANTISSA.search(body):
+            hits.append((ln, body.strip()[:120]))
+    print(f"[4] display carrying both a unit and a ratio: {len(hits)}")
+    for i, b in hits:
+        print(f"    {i}: {b}")
+    fail += [(i, "mixed display") for i, _ in hits]
+
+    # 5. algebra suspects
+    for rx, why in SUSPECT:
+        hits = [(i + 1, l) for i, l in enumerate(lines) if rx.search(l)]
+        if hits:
+            print(f"[5] {why}: {len(hits)}")
+            for i, l in hits:
+                print(f"    {i}: {l.strip()[:150]}")
+            fail += [(i, why) for i, _ in hits]
+
+    # 6. relative links to .html must exist beside the .md
+    bad = []
+    for i, l in enumerate(lines):
+        for m in re.finditer(r"\]\(([^)#:]+?\.html)", l):
+            target = p.parent / m.group(1).replace("%20", " ")
+            if not target.with_suffix(".md").exists():
+                bad.append((i + 1, m.group(1)))
+    print(f"[6] relative links with no .md beside them: {len(bad)}")
+    for i, t in bad:
+        print(f"    {i}: {t}")
+    fail += [(i, "dead link") for i, _ in bad]
+
+    print(f"\nRESULT {'PASS' if not fail else 'FAIL'}  ({len(fail)} hard hits)")
+    return 0 if not fail else 1
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1]))
