@@ -170,7 +170,7 @@ With no force there is no acceleration, $\dot K=0$, the commutator vanishes, and
 
 **The size.** For two small boosts of rapidities $\theta_1,\theta_2$ at angle $\phi$ the rotation angle is
 $\Omega\approx\tfrac12\theta_1\theta_2\sin\phi$. At $\theta_1=\theta_2=0.1$ and $\phi=\pi/2$ this is
-$\Omega=5.0\times10^{-3}$ rad $=0.29°$. The layer's value is zero, and the gap is the whole content of the missing
+$\Omega=5.0\times10^{-3}=0.29°$. The layer's value is zero, and the gap is the whole content of the missing
 half.
 
 **Why the count of corners is what it is.** Each coordinate of the display's six supplies one corner, and the
