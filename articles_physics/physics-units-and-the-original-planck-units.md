@@ -9,7 +9,7 @@ The article does two things. It fixes the physical dimensions the corpus writes,
 
 The first part is short: five dimensions, their SI units, and the one rule that makes a dimension check possible - both sides of a display carry the same dimension.
 
-The second part is the Planck layer. **The corpus uses Planck's set of 1899, built on four constants and anchored on $h$, and uses it exclusively.** Working in these units is the statement that a physical quantity is written as a dimensionless ratio to the Planck scale of its dimension, and the rest of the article is that statement made exact.
+The second part is the Planck layer. **The corpus uses Planck's set of 1899, built on four constants and anchored on $h$, and uses it exclusively.** Working in these units is the statement that a physical quantity is a number of Planck units of its dimension, carried by its own letter, and the rest of the article is that statement made exact.
 
 **A unit element is not a physical unit.** The base $e_t,\vec e_x,\vec e_y,\vec e_z$ of *Algebra and Element Conventions*, §*The Base and Its Units* is algebraic: its structure constants are $0$ or $\pm1$, and the biquaternion norm is a sum of four squares of coefficients. No element of $\mathbb{B}$ carries a metre, a second or a kilogram. A physical unit enters only where an element is identified with a physical quantity, and that identification is a convention of the article that makes it.
 
@@ -112,17 +112,17 @@ $$
 
 The square root is the ratio of two charges, so it is the square root of the coupling and not the coupling itself. **No circle constant stands in $\alpha_u$ or in $e/q_P$, and the only residue of the set is this one.**
 
-**The charge scale is what lets the corpus drop the coulomb.** Every charge in the corpus is written as $q/q_P$, so no charge in coulombs survives a migrated equation, and the SI value appears beside the ratio and nowhere inside it.
+**The charge scale is what lets the corpus drop the coulomb.** Every charge in the corpus is written as a number of Planck charges, so no charge in coulombs survives a migrated equation, and the SI value appears beside the number and nowhere inside an equation.
 
-**The rule: every quantity is its ratio to the scale of its dimension.** A dimensionful quantity is replaced by
+**The rule: the letter is the ratio, and no denominator is written.** The corpus is written in these units, so a dimensional symbol denotes its ratio to the Planck unit of its own dimension and nothing else:
 
 $$
-m\longmapsto\frac{m}{m_P},\qquad r\longmapsto\frac{r}{l_P},\qquad t\longmapsto\frac{t}{t_P},\qquad E\longmapsto\frac{E}{E_P},\qquad T\longmapsto\frac{T}{T_P},\qquad q\longmapsto\frac{q}{q_P},
+m=\text{the mass in Planck masses},\qquad r=\text{the length in Planck lengths},\qquad E=\text{the energy in Planck energies},\qquad q=\text{the charge in Planck charges},
 $$
 
-and the ratio is a name, not a division: $m/m_P$ is read *the mass in Planck masses* and is written in full, with the SI value beside it. Collapsing it to the bare symbol is a separate declaration, taken at the head of an article, and it is not part of the substitution. This is the whole of what working in Planck units means: **the theory is written in dimensionless ratios, and no dimensionful number survives.**
+and the same for time and temperature. The quotient is not printed, because the choice of units performs it once and the letter then carries it: $m$ stands for $m/m_P$ the way a length in metres stands for a length divided by the metre. Writing $m/m_P$ would print the denominator the units have already divided by, and writing $m$ in kilograms would print a quantity the units have already removed. This is the whole of what working in Planck units means: **the theory is written in dimensionless ratios, the ratio is implicit in the letter, and no dimensionful number survives.**
 
-**The residues.** Under that substitution each constant becomes a fixed number, so a constant is never a free symbol:
+**The residues.** Because the units were built on the constants, each constant becomes the number one, so a constant is never a free symbol:
 
 | Constant | Residue | Because |
 |---|---|---|
@@ -134,27 +134,27 @@ and the ratio is a name, not a division: $m/m_P$ is read *the mass in Planck mas
 | $\mu_0$ | $1$ | $\mu_0\epsilon_0=1/c^{2}$, and both anchors read $1$ |
 | $e$ | $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ | it is not the charge anchor; $\alpha_u=e^{2}/(\epsilon_0hc)=1/861.023$ |
 
-**Five independent settings are one, and one ratio differs.** $c$, $G$, $h$, $k_B$ and $\epsilon_0$ read $1$; $\mu_0$ follows from $\mu_0\epsilon_0=1/c^{2}$ and also reads $1$. The charge scale is not a sixth setting: it is $\sqrt{\epsilon_0hc}$, built from three of them, and it reads $1$ because they do. The single measured number in the table is $e/q_P$.
+**Five independent settings are one, and one number is not.** $c$, $G$, $h$, $k_B$ and $\epsilon_0$ read $1$; $\mu_0$ follows from $\mu_0\epsilon_0=1/c^{2}$ and also reads $1$. The charge scale is not a sixth setting: it is $\sqrt{\epsilon_0hc}$, built from three of them, and it reads $1$ because they do. The single measured number in the table is $e/q_P$.
 
-**The fold, and the exclusive declaration.** Full Planck units are written once, at the head of an article, as
+**The fold, and the exclusive declaration.** The set is named by its five settings, written once at the head of an article:
 
 $$
 c=G=h=k_B=\epsilon_0=1 ,
 $$
 
-**These five settings are Planck's set, and this article declares no other.** The charge scale is not a sixth setting: it follows from $\epsilon_0$, $h$ and $c$, and it reads $1$ because they do.
+**These five settings are Planck's set, and this article declares no other.** Naming them says which set the article uses; it is not a step of conversion, because the letters are already the ratios before the sentence is read. The charge scale is not a sixth setting: it follows from $\epsilon_0$, $h$ and $c$, and it reads $1$ because they do.
 
-**The conversions, for a page that meets an SI number.** Multiplying a value in an SI unit by the entry gives its ratio: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=2.127\,073\times10^{17}$, $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$.
+**The conversions, for a page that meets an SI number.** Multiplying a value in an SI unit by the entry gives its number of Planck units: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=2.127\,073\times10^{17}$, $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$.
 
-**At rest, one number carries three of the scales.** Since $E_{\mathrm{rest}}=mc^{2}$, $T=mc^{2}/k_B$ and $\nu_m=mc/h$, with $m_Pc\,l_P=h$,
+**At rest, one number carries four letters.** Since $E_{\mathrm{rest}}=mc^{2}$, $T=mc^{2}/k_B$ and $\nu_m=mc/h$, and since $hc/l_P=E_P$,
 
 $$
-\frac{E_{\mathrm{rest}}}{E_P}=\frac{m}{m_P}=\frac{T}{T_P}=\nu_m l_P ,
+E_{\mathrm{rest}}=m=T=\nu_m ,
 $$
 
-and the mass wavenumber $\nu_m=mc/h$ is that number, in turns per metre. Away from rest the energy takes the temporal chain, $E/E_P=\nu_t^{\prime}l_P$ and $p/p_P=\nu_\Phi l_P$, from $\nu_t^{\prime}=E/(hc)$, $\nu_\Phi=p/h$ and $hc/l_P=E_P$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ survives multiplication by $l_P^{2}$, so the substitution changes no relation.
+with $\nu_m=mc/h$ the cyclic wavenumber in Planck units, in turns per Planck length. Away from rest the energy takes the temporal chain, $E=\nu_t^{\prime}$ and $p=\nu_\Phi$, from $\nu_t^{\prime}=E/(hc)$ and $\nu_\Phi=p/h$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ is unchanged: the units relabel each letter and alter no relation.
 
-**The physics lives in the ratios that remain.** Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m/m_P,\,T/T_P,\,r/l_P)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha_u=1/861.023$ in this set's convention, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number written in Planck units converts back by $Q=Q_{\mathrm{ratio}}\,Q_P$, so the change is bookkeeping and no information is lost.
+**The physics lives in the ratios that remain.** Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m,\,T,\,r)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha_u=1/861.023$ in this set's convention, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number in these units converts back by multiplying by the Planck unit of its dimension, so the change is bookkeeping and no information is lost.
 
 **The exact identity that names the set.** With $m=m_P$ the Compton wavelength, the gravitational radius and the Planck length are one length with no factor in front, $\lambda_C(m_P)=h/(m_Pc)=l_P$ and $Gm_P/c^{2}=l_P$, hence $\lambda_C(m_P)=Gm_P/c^{2}$. The Schwarzschild radius is twice it, and that factor of two is the geometry of the horizon rather than a convention.
 
@@ -164,7 +164,7 @@ and the mass wavenumber $\nu_m=mc/h$ is that number, in turns per metre. Away fr
 
 **Planck's 1899 set.** Four constants, the charge anchor and five scales: $c=G=h=k_B=\epsilon_0=1$, with $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$ and $q_P=4.701\,297\times10^{-18}\ \mathrm{C}$. The charge scale is $\sqrt{\epsilon_0hc}$, read from Coulomb's law with the unrationalized permittivity, and it reads $1$; the single residue of the set is $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$.
 
-**Only ratios.** Every physical quantity is written as its ratio to the Planck scale of its dimension - $m/m_P$, $r/l_P$, $t/t_P$, $E/E_P$, $T/T_P$, $q/q_P$ - so the corpus works in dimensionless ratios, no dimensional quantity survives, and the SI value is quoted beside the ratio and never inside it.
+**Only ratios.** Every physical quantity is the number of Planck units of its dimension, carried by the letter itself: $m$ is the mass in Planck masses, $r$ the length in Planck lengths, $E$ the energy in Planck energies. No denominator is printed, no dimensional quantity survives, and the SI value is quoted beside the number and never inside an equation.
 
 ## Further Reading
 

@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/physics-units-and-the-original-planck-units.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The full article fixes the physical dimensions the corpus writes, and it states the Planck units the corpus works in - and in those units every physical quantity is a dimensionless ratio to a Planck scale, $m/m_P$, $r/l_P$, $t/t_P$, $E/E_P$, $T/T_P$, with nothing dimensionful left on the page. The set is Planck's own of 1899, built on four constants and anchored on $h$, and it is exclusive.
+**Claim.** The full article fixes the physical dimensions the corpus writes, and it states the Planck units the corpus works in - and in those units every physical quantity is a number of Planck units of its dimension, carried by its own letter: $m$ is the mass in Planck masses, $r$ the length in Planck lengths, $E$ the energy in Planck energies, with nothing dimensionful left on the page. The set is Planck's own of 1899, built on four constants and anchored on $h$, and it is exclusive.
 
 ## The Load-Bearing Ideas
 
@@ -35,29 +35,29 @@ The set is unrationalized. $\epsilon_0$ is defined by Coulomb's law, $F=q_1q_2/(
 
 The coupling is $\alpha_u=e^{2}/(\epsilon_0hc)=1.161\,410\times10^{-3}=1/861.023$, and $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ is the ratio of two charges, root of the coupling rather than the coupling.
 
-### 4. One rule of substitution
+### 4. One rule, and no denominator
 
-Every quantity is its ratio to the scale of its dimension, written in full with its SI value beside it; collapsing the ratio to a bare symbol is a separate declaration, taken at the head of an article. Each constant then becomes a number, and here every one of them is $1$.
+The letter is the ratio. Because the corpus is written in these units, $m$ is the mass in Planck masses, $r$ the length in Planck lengths, $E$ the energy in Planck energies, and no quotient is printed: the choice of units performs the division once and the letter carries it thereafter. Writing $m/m_P$ would print the denominator the units have already divided by. Each constant then becomes the number one.
 
-At rest one number carries three scales, $E_{\mathrm{rest}}/E_P=m/m_P=T/T_P=\nu_m l_P$, since $m_Pc\,l_P=h$, where $\nu_m=mc/h$ is the mass read as a cyclic wavenumber.
+At rest one number carries four letters, $E_{\mathrm{rest}}=m=T=\nu_m$, since $m_Pc\,l_P=h$, where $\nu_m=mc/h$ is the mass read as a cyclic wavenumber.
 
 ### 5. The fold, and the exclusive declaration
 
-Full Planck units are written once at the head of an article as $c=G=h=k_B=\epsilon_0=1$, with $\mu_0=1$ following from $\mu_0\epsilon_0=1/c^{2}$. **That is Planck's set, and no article declares another.** The identity that names the set is exact: $\lambda_C(m_P)=Gm_P/c^{2}=l_P$ with no factor in front. The physics then lives in the ratios that remain, the couplings and the hierarchies - $\alpha_u=1/861.023$, $m_e/m_P=1.669\,758\times10^{-23}$ - which is where the content was all along.
+The set is named once at the head of an article by its five settings, $c=G=h=k_B=\epsilon_0=1$, with $\mu_0=1$ following from $\mu_0\epsilon_0=1/c^{2}$. **That is Planck's set, and no article declares another;** naming it says which set is used and is not a step of conversion. The identity that names the set is exact: $\lambda_C(m_P)=Gm_P/c^{2}=l_P$ with no factor in front. The physics then lives in the ratios that remain, the couplings and the hierarchies - $\alpha_u=1/861.023$, $m_e/m_P=1.669\,758\times10^{-23}$ - which is where the content was all along.
 
 ## Five-Sentence Summary
 
 1. The corpus writes five dimensions, $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$, $\mathrm{Q}$, every other dimension being a product of powers of them, and a display carries its whole dimension or none.
 2. Planck's units of 1899 are built on four constants, $c$, $G$, $h$ and $k_B$, and they give the scales of length, time, mass and temperature with the action anchored on $h$; charge is the fifth, $q_P=\sqrt{\epsilon_0hc}$, which reads $1$.
-3. Every physical quantity is written as its ratio to the Planck scale of its dimension, with the ratio in full and the SI value beside it, so the theory is written in dimensionless ratios.
-4. The constants become the number one, the fold $c=G=h=k_B=\epsilon_0=1$ is declared exclusively, and the physics is left in the couplings and hierarchies, where $e/q_P=\sqrt{\alpha_u}$ is the single measured residue.
+3. Every physical quantity is the number of Planck units of its dimension, and the letter carries that number: no quotient is printed, so the theory is written in dimensionless ratios.
+4. The constants become the number one, the set $c=G=h=k_B=\epsilon_0=1$ is named exclusively, and the physics is left in the couplings and hierarchies, where $e/q_P=\sqrt{\alpha_u}$ is the single measured residue.
 
 ## One-Sentence Version
 
-The corpus works in Planck's 1899 units, the constants set to one and every quantity, charge included, written as a dimensionless ratio to a Planck scale.
+The corpus works in Planck's 1899 units, the constants set to one and every quantity, charge included, a number of Planck units carried by its letter.
 
 ## What This Simplification Omits
 
 - The constants table, the eighteen-row scale table, the conversion factors by unit, and the dimension table of the derived quantities.
 
-Kept: the five dimensions and the dimension rule; the four constants and their scales; the ratio rule; the residues; the exclusive declaration.
+Kept: the five dimensions and the dimension rule; the four constants and their scales; the rule that the letter is the ratio; the residues; the exclusive naming of the set.

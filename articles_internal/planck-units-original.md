@@ -99,10 +99,10 @@ The Schwarzschild radius is twice it, $r_s=2Gm_P/c^{2}=2l_P$, and that factor of
 **Rest energy, mass and temperature remain one number.**
 
 $$
-\frac{E_{\mathrm{rest}}}{E_P}=\frac{m}{m_P}=\frac{T}{T_P},\qquad\text{and}\qquad \nu_m l_P=\frac{m}{m_P},
+E_{\mathrm{rest}}=m=T=\nu_m ,
 $$
 
-where $\nu_m=mc/h$ is the mass read as a cyclic wavenumber, in turns per metre. Read as a cyclic frequency instead, the same statement is $f_m/f_P=m/m_P$, with $f_m=mc^{2}/h$.
+where $\nu_m=mc/h$ is the mass read as a cyclic wavenumber, in turns per metre. Read as a cyclic frequency instead, the same statement is $f_m=m$, with $f_m=mc^{2}/h$.
 
 ## 5. The Residues
 
