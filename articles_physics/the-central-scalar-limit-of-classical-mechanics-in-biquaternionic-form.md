@@ -35,7 +35,7 @@ $$
 \vec v = d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dt', \qquad \vec a = d^2(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/d{t'}^2, \qquad \vec p = m\vec v, \qquad \vec F = m\vec a ,
 $$
 
-each obtained from the others by differentiation with respect to the clock or by multiplication by the central scalar $m$. The clock is $t'=r'_t/c$ in seconds: the element carries the length $r'_t$, the dynamics is written against $t'$, and the two are one parameter in two units. A derivative left as $d/dr'_t$ would be a derivative per metre, and a velocity would come out dimensionless. The three directions are rotated among themselves by the unit real quaternions, and the rotation is the adjoint action $R(\cdot)R^{*}$ of the companion article *The Reflection and the Rotation in Biquaternionic Form*.
+each obtained from the others by differentiation with respect to the clock or by multiplication by the central scalar $m$. The clock is $t'=r'_t$: the element carries the length $r'_t$, the dynamics is written against $t'$, and the two are one parameter. A derivative with respect to either is a derivative with respect to time, and a velocity comes out dimensionless. The three directions are rotated among themselves by the unit real quaternions, and the rotation is the adjoint action $R(\cdot)R^{*}$ of the companion article *The Reflection and the Rotation in Biquaternionic Form*.
 
 ### Scalars Are Central
 
