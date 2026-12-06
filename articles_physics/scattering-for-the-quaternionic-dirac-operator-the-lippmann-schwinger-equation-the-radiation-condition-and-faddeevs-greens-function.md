@@ -76,7 +76,7 @@ D_{\mu} \vec{\mathcal H} = 2\pi i\nu_{\Phi}\vec{\mathcal E} + Z\,\vec j, \qquad
 D_\alpha = D_3 + \tfrac12\operatorname{grad}\ln\alpha,
 $$
 
-the physical fields being recovered as $\vec E=\vec{\mathcal E}$ and $\vec H=\vec{\mathcal H}/Z$. Both halves of the pair are in volts per square metre, and the source terms are too: $\rho/\epsilon$ and $Z\vec j$. The source's own pair, with the square root of the permittivity under the electric field and the square root of the permeability under the magnetic field, is this one scaled by a constant.
+the physical fields being recovered as $\vec E=\vec{\mathcal E}$ and $\vec H=\vec{\mathcal H}/Z$. Both halves of the pair carry the same dimension, and the source terms do too: $\rho/\epsilon$ and $Z\vec j$. The source's own pair, with the square root of the permittivity under the electric field and the square root of the permeability under the magnetic field, is this one scaled by a constant.
 
 with $2\pi\nu_{\Phi}=\omega\sqrt{\epsilon\mu}=\omega/c$ the angular wavenumber of the medium, so that $\nu_{\Phi}=\omega/(2\pi c)$. The operator $D_\alpha$ here carries the same symbol as the corpus's $D_\alpha = D_3+R_\alpha$ but is **not the same operator**: the coefficient is the gradient coefficient $\tfrac12\operatorname{grad}\ln\alpha$, which *Electromagnetism in Media: The Local Complex Structure at Work* writes $D\pm L_{\vec\alpha_f}$, a **fixed vector field** multiplying on the left, rather than a constant element of the algebra. The pair above is the Kravchenko reformulation of Maxwell's equations in inhomogeneous media that the corpus's electromagnetic articles already record; it enters this article only as the reason the scattering problem below is a Maxwell problem.
 
