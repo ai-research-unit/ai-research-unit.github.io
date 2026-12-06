@@ -58,8 +58,10 @@ The model sets $m=0$ above $M_{\mathrm{VR}}$, and the setting is of the same kin
 
 Why the choice is not arbitrary. Three reasons, in order of strength.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 - *A mass at that scale is unobserved.* If $m$ were nonzero, the fermions would be massive at every scale and the lightest generation would weigh $m$, and the masses would not come from the vacuum that the other articles are about.
-- *The observed spectrum is the constraint.* The electron's mass is $9.1\times10^{-31}\ \mathrm{kg}$, and a Dirac mass at the primordial scale would be at least fourteen orders of magnitude larger unless $m$ were tuned. Tuning $m$ to zero is a choice; tuning it to $10^{-18}$ of the primordial scale is a coincidence, and the model prefers the choice it can state.
+- *The observed spectrum is the constraint.* The electron's mass is $1.67\times10^{-23}$, and a Dirac mass at the primordial scale would be at least fourteen orders of magnitude larger unless $m$ were tuned. Tuning $m$ to zero is a choice; tuning it to $10^{-18}$ of the primordial scale is a coincidence, and the model prefers the choice it can state.
 - *The local symmetry does not care either way.* Because the content is vector-like, a mass term is a singlet and the theory is consistent with or without it. A chiral theory would have forbidden it, which is the one place where being vector-like costs nothing and buys nothing.
 
 ### The Bosons Are Protected and the Fermions Are Not

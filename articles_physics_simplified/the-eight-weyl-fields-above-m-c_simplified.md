@@ -23,7 +23,9 @@ with $m$ a single complex number and the contraction over $\alpha$ the singlet o
 | the eight | $m\bar\xi\xi$ | yes | assumed |
 | the scalar | $m^2\operatorname{tr}\Xi^2$ | yes | assumed |
 
-Two of the three sectors have an assumed masslessness and only one a protected one; a reader who takes "all fifteen directions are massless above $M_{\mathrm{VR}}$" as a theorem should take "the eight are massless" as an assumption. The setting is of the same kind as $\mu_{\Xi}>0$ in the potential: a coefficient the group does not fix, chosen so that the phase has the spectrum the block describes. Why the choice is not arbitrary: if $m$ were nonzero the fermions would be massive at every scale, the lightest generation would weigh $m$, and the masses would not come from the vacuum; the observed spectrum constrains it — the electron's mass is $9.1\times10^{-31}\ \mathrm{kg}$, and a Dirac mass at the primordial scale would be at least fourteen orders of magnitude larger unless $m$ were tuned, and tuning $m$ to zero is a choice while tuning it to $10^{-18}$ of the primordial scale is a coincidence; and the local symmetry does not care either way — because the content is vector-like a mass term is a singlet, and the theory is consistent with or without it; a chiral theory would have forbidden it, which is where being vector-like costs nothing and buys nothing.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+Two of the three sectors have an assumed masslessness and only one a protected one; a reader who takes "all fifteen directions are massless above $M_{\mathrm{VR}}$" as a theorem should take "the eight are massless" as an assumption. The setting is of the same kind as $\mu_{\Xi}>0$ in the potential: a coefficient the group does not fix, chosen so that the phase has the spectrum the block describes. Why the choice is not arbitrary: if $m$ were nonzero the fermions would be massive at every scale, the lightest generation would weigh $m$, and the masses would not come from the vacuum; the observed spectrum constrains it — the electron's mass is $1.67\times10^{-23}$, and a Dirac mass at the primordial scale would be at least fourteen orders of magnitude larger unless $m$ were tuned, and tuning $m$ to zero is a choice while tuning it to $10^{-18}$ of the primordial scale is a coincidence; and the local symmetry does not care either way — because the content is vector-like a mass term is a singlet, and the theory is consistent with or without it; a chiral theory would have forbidden it, which is where being vector-like costs nothing and buys nothing.
 
 ### 2. Vector-like is a theorem, and the anomaly count costs nothing
 
@@ -76,7 +78,7 @@ The generation row is neither because the benefit was never on offer: a chiral t
 
 ## Numbers Kept from the Original
 
-- Content $4+4=8$; states $8\times2=16$ per colour, or $4\times4=16$ as Dirac fields; cubic indices $+1$, $-1$; $\mathrm{SU}(4)^3$ coefficient $0$; mixed coefficients none; global anomaly absent with $\pi_4(\mathrm{SU}(4))=0$; $g_*=30+14=44$; the electron mass $9.1\times10^{-31}\ \mathrm{kg}$.
+- Content $4+4=8$; states $8\times2=16$ per colour, or $4\times4=16$ as Dirac fields; cubic indices $+1$, $-1$; $\mathrm{SU}(4)^3$ coefficient $0$; mixed coefficients none; global anomaly absent with $\pi_4(\mathrm{SU}(4))=0$; $g_*=30+14=44$; the electron mass $1.67\times10^{-23}$.
 - One decomposition, three consequences: the singlet of $\mathbf{4}\otimes\bar{\mathbf{4}}=\mathbf{15}\oplus\mathbf{1}$ is the same singlet that makes the mass term invariant, that makes the anomaly cancel, and that made the coupling article's coefficient blind to the scalar's representation.
 
 ## Five-Sentence Summary
