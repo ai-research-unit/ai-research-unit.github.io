@@ -38,24 +38,19 @@ At rest one number carries three scales, $E_{\mathrm{rest}}/E_P=m/m_P=T/T_P=\nu_
 
 Full Planck units are written once at the head of an article as $c=G=h=k_B=1$. **That is Planck's set, and no article declares another.** The coincidence that names the set is exact: $\lambda_C(m_P)=Gm_P/c^{2}=l_P$ with no factor in front. The physics then lives in the ratios that remain, the couplings and the hierarchies - $\alpha=1/137.036$, $m_e/m_P=1.669\,758\times10^{-23}$ - which is where the content was all along.
 
-### 5. The charge row, which is not Planck's
-
-Charge is a fifth dimension the corpus writes and Planck did not have. It takes two settings, $\epsilon_0=1$ and $\mu_0=1$, and one scale, $q_P^{2}=4\pi\epsilon_0hc=4\pi$, so $q_P=\sqrt{4\pi}=3.544\,907$ once the settings are applied, and $4.701\,297\times10^{-18}\ \mathrm{C}$ in SI. The $4\pi$ is the sphere's area and stands only in Coulomb's law $F=q_1q_2/(4\pi r^{2})$ and in that definition; the flux law $\nabla\cdot E=\rho$ carries none.
-
 ## Five-Sentence Summary
 
 1. The corpus writes five dimensions, $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$, $\mathrm{Q}$, every other dimension being a product of powers of them, and a display carries its whole dimension or none.
 2. Planck's units of 1899 are built on four constants, $c$, $G$, $h$ and $k_B$, and they give four scales with the action anchored on $h$.
 3. Every physical quantity is written as its ratio to the Planck scale of its dimension, with the ratio in full and the SI value beside it, so the theory is written in dimensionless ratios.
 4. The four constants become the number one, the fold $c=G=h=k_B=1$ is declared exclusively, and the physics is left in the couplings and hierarchies.
-5. Charge is a fifth dimension added after Planck, with $\epsilon_0=\mu_0=1$ and $q_P=\sqrt{4\pi}$.
 
 ## One-Sentence Version
 
-The corpus works in Planck's 1899 units, four constants set to one and every quantity written as a dimensionless ratio to a Planck scale; charge is the fifth dimension, added later, with $\epsilon_0=\mu_0=1$.
+The corpus works in Planck's 1899 units, four constants set to one and every quantity written as a dimensionless ratio to a Planck scale.
 
 ## What This Simplification Omits
 
 - The constants table, the eighteen-row scale table, the conversion factors by unit, and the dimension table of the derived quantities.
 
-Kept: the five dimensions and the dimension rule; the four constants and their scales; the ratio rule; the residues; the exclusive declaration; the charge row.
+Kept: the five dimensions and the dimension rule; the four constants and their scales; the ratio rule; the residues; the exclusive declaration.

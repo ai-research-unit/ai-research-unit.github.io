@@ -9,7 +9,7 @@ The article does two things. It fixes the physical dimensions the corpus writes,
 
 The first part is short: five dimensions, their SI units, and the one rule that makes a dimension check possible - both sides of a display carry the same dimension.
 
-The second part is the Planck layer. **The corpus uses Planck's set of 1899, built on four constants and anchored on $h$, and uses it exclusively.** Working in these units is the statement that a physical quantity is written as a dimensionless ratio to the Planck scale of its dimension, and the rest of the article is that statement made exact. Charge is a fifth dimension the corpus writes; it is not Planck's, and it is recorded at the end.
+The second part is the Planck layer. **The corpus uses Planck's set of 1899, built on four constants and anchored on $h$, and uses it exclusively.** Working in these units is the statement that a physical quantity is written as a dimensionless ratio to the Planck scale of its dimension, and the rest of the article is that statement made exact.
 
 **A unit element is not a physical unit.** The base $e_t,\vec e_x,\vec e_y,\vec e_z$ of *Algebra and Element Conventions*, §*The Base and Its Units* is algebraic: its structure constants are $0$ or $\pm1$, and the biquaternion norm is a sum of four squares of coefficients. No element of $\mathbb{B}$ carries a metre, a second or a kilogram. A physical unit enters only where an element is identified with a physical quantity, and that identification is a convention of the article that makes it.
 
@@ -87,6 +87,8 @@ $$
 
 **The speed, the force and the power do not know the action.** $c$, $c^{4}/G$ and $c^{5}/G$ are built from $c$ and $G$ alone, and no radiation constant enters them.
 
+**The set has four dimensions and no charge.** Length, time, mass and temperature each get a scale; charge does not, because a scale for it needs a fifth constant and Planck had four. Where an article writes a charge it writes it in the SI unit or as a ratio to another charge, and a charge scale is not part of this article.
+
 **The rule: every quantity is its ratio to the scale of its dimension.** A dimensionful quantity is replaced by
 
 $$
@@ -126,25 +128,11 @@ and the mass wave number is that number. Away from rest the energy takes the tem
 
 **The coincidence that names the set.** With $m=m_P$ the Compton wavelength, the gravitational radius and the Planck length are one length with no factor in front, $\lambda_C(m_P)=h/(m_Pc)=l_P$ and $Gm_P/c^{2}=l_P$, hence $\lambda_C(m_P)=Gm_P/c^{2}$. The Schwarzschild radius is twice it, and that factor of two is the geometry of the horizon rather than a convention.
 
-## The Charge Row, Which Is Not Planck's
-
-**Planck's set has four dimensions and no charge.** Charge is a fifth dimension, and it is the corpus's addition; it is recorded here so that the corpus has a charge scale, and it is not part of the 1899 set.
-
-**Two settings.** $\epsilon_0=1$ and $\mu_0=1$, so $\mu_0\epsilon_0=1/c^{2}$ reads $1=1$ and $c$ needs no setting of its own.
-
-**The charge scale.** $q_P^{2}=4\pi\epsilon_0hc=4\pi$, so $q_P=\sqrt{4\pi}=3.544\,907$ once the settings are applied, and $4.701\,297\times10^{-18}\ \mathrm{C}$ in SI. The $4\pi$ is the area of a unit sphere, and it stands in exactly two places: Coulomb's law $F=q_1q_2/(4\pi r^{2})$, and this definition. The flux law $\nabla\cdot E=\rho$ does not carry it, because it divides by $\epsilon_0$ and not by $4\pi\epsilon_0$.
-
-**The elementary charge.** $e/q_P=\sqrt{\alpha/(2\pi)}=0.034\,079\,5$, with $\alpha=1/137.036$. The $2\pi$ is there because $\alpha$ is defined against $h/(2\pi)$ while the anchor is $h$; it is a residue and not a setting.
-
-**Conversion.** $1\ \mathrm{C}=2.127\,073\times10^{17}$ Planck charges.
-
 ## Summary
 
 **Five dimensions.** Length, time, mass, temperature and charge, with $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$ and $\mathrm{Q}$ written only in tables; every other dimension is a product of powers of them. A display carries its whole dimension or none, a conversion goes through a constant on the page, and a pure number is the only argument a transcendental function may take.
 
 **Planck's 1899 set.** Four constants, four scales, four ones: $c=G=h=k_B=1$, with $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$. No residue in the set is other than one.
-
-**Charge is an addition, not Planck's.** It is a fifth dimension with $\epsilon_0=\mu_0=1$ and $q_P=\sqrt{4\pi}=3.544\,907$ once the settings are applied; its $4\pi$ is the sphere's area and lives in Coulomb's law and in that definition.
 
 **Only ratios.** Every physical quantity is written as its ratio to the Planck scale of its dimension - $m/m_P$, $r/l_P$, $t/t_P$, $E/E_P$, $T/T_P$ - so the corpus works in dimensionless ratios and in no other units at the Planck layer.
 
