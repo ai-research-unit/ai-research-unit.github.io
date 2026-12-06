@@ -34,7 +34,7 @@ Momentum balance $\rho\ddot u_\imath=\sum_\jmath\partial_\jmath\sigma_{\imath\jm
 | Transverse | $\hat\epsilon\cdot\vec k=0$ | $\rho\omega^{2}=\mu k^{2}$ | $c_T=\sqrt{\mu/\rho}$ | $2$ |
 | Longitudinal | $\hat\epsilon\parallel\vec k$ | $\rho\omega^{2}=(K+\frac43\mu)k^{2}$ | $c_L=\sqrt{(K+\frac43\mu)/\rho}$ | $1$ |
 
-The transverse branch is doubly degenerate and the longitudinal single: three polarisations in total, at two speeds; the triad $\{\hat k,\hat e_1,\hat e_2\}$ is an orthonormal basis of the adjoint, and the transverse pair is degenerate because rotations about $\hat k$ leave the wavevector fixed.
+The transverse branch is doubly degenerate and the longitudinal single: three polarisations in total, at two speeds; the triad $\{\hat k,\hat e_1,\hat e_2\}$ is an orthonormal basis of the adjoint, and the transverse pair is degenerate because rotations about $\vec u_k$ leave the wavevector fixed.
 
 ### 4. One number sets the split, and one limit removes the third polarisation
 

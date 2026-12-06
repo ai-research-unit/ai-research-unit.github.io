@@ -5,7 +5,7 @@
 
 **Claim.** The Dirac action is already first order in every velocity, so there is no kinetic term to delete: the non-quantum limit in this family removes nothing, and what it says is that the three vanishing momenta are the order-zero constraints while the flow $\Omega\dot q=\mathrm{d}U$ is the order-one transport — an exact limit with no truncation error, because there is no truncation.
 
-**Symbols:** the action $S=\int dt'\{\frac{h}{2\pi}c\varrho^{2}[\cosh\theta_{\mathrm{rpd}}\,d\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\,\hat n_{\mathrm{rot}}\cdot(\tilde u_{\mathrm r}^{-1}d\tilde u_{\mathrm r})]-U\}$ with potential $U=\frac{h}{2\pi}c\,2\pi\nu_m\varrho^{2}\mathcal V$; $\varrho$ the scale, $\theta_{\mathrm{pha}}$ the phase, $\theta_{\mathrm{rpd}}$ the rapidity; $\hat n_{\mathrm{rot}}$ and $\tilde u_{\mathrm r}$ the rotation axis and rotor; $\mathcal V$ a function of the boost, the rotor and the fixed direction; $q$ the eight coordinates $(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rpd}},\text{two angles of }\vec u_{\mathrm b},\text{three of }\tilde u_{\mathrm r})$; $A_x(q)$ the one-form; $\Omega=dA$ the closed, degenerate two-form; $\Pi_\pm$ the chirality projectors, $\tilde\Xi_L,\tilde\Xi_R$ the chiral halves; $\mathrm{Sc}$ the scalar part; $\nu_m=mc/h$.
+**Symbols:** the action $S=\int dt'\{\frac{h}{2\pi}c\varrho^{2}[\cosh\theta_{\mathrm{rpd}}\,d\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\,\vec u_n_{\mathrm{rot}}\cdot(\tilde u_{\mathrm r}^{-1}d\tilde u_{\mathrm r})]-U\}$ with potential $U=\frac{h}{2\pi}c\,2\pi\nu_m\varrho^{2}\mathcal V$; $\varrho$ the scale, $\theta_{\mathrm{pha}}$ the phase, $\theta_{\mathrm{rpd}}$ the rapidity; $\vec u_n_{\mathrm{rot}}$ and $\tilde u_{\mathrm r}$ the rotation axis and rotor; $\mathcal V$ a function of the boost, the rotor and the fixed direction; $q$ the eight coordinates $(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rpd}},\text{two angles of }\vec u_{\mathrm b},\text{three of }\tilde u_{\mathrm r})$; $A_x(q)$ the one-form; $\Omega=dA$ the closed, degenerate two-form; $\Pi_\pm$ the chirality projectors, $\tilde\Xi_L,\tilde\Xi_R$ the chiral halves; $\mathrm{Sc}$ the scalar part; $\nu_m=mc/h$.
 
 ## The Load-Bearing Ideas
 
@@ -15,7 +15,7 @@ The action is a one-form plus a potential: the bracket is the phase's momentum p
 
 ### 2. Three momenta vanish, and that is the constraint content
 
-Every velocity enters linearly, so $\mathcal L=A_x(q)\dot q^{x}-U(q)$, and $p_x=A_x(q)$ gives $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi}c\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, $p_{\tilde u_{\mathrm r}}=-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$ and $p_\varrho=p_{\theta_{\mathrm{rpd}}}=p_{\vec u_{\mathrm b}}=0$. Three momenta vanish and the Hessian vanishes for all eight: the first is the constraint content, the second is why the equations are first order in the coordinates and not in their rates. The flow is $\Omega_{xy}\dot q^{y}=\partial_xU$ with $\Omega=dA$ closed because $d^{2}=0$ and degenerate for the same reason the Hessian is — eight first-order equations.
+Every velocity enters linearly, so $\mathcal L=A_x(q)\dot q^{x}-U(q)$, and $p_x=A_x(q)$ gives $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi}c\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, $p_{\tilde u_{\mathrm r}}=-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_n_{\mathrm{rot}}$ and $p_\varrho=p_{\theta_{\mathrm{rpd}}}=p_{\vec u_{\mathrm b}}=0$. Three momenta vanish and the Hessian vanishes for all eight: the first is the constraint content, the second is why the equations are first order in the coordinates and not in their rates. The flow is $\Omega_{xy}\dot q^{y}=\partial_xU$ with $\Omega=dA$ closed because $d^{2}=0$ and degenerate for the same reason the Hessian is — eight first-order equations.
 
 ### 3. The limit is exact, hence vacuous as an approximation
 
@@ -31,7 +31,7 @@ With $\tilde\Xi_L=\tilde\Xi\Pi_+$ and $\tilde\Xi_R=\tilde\Xi\Pi_-$, $\mathrm{Sc}
 
 ### 6. The Noether currents
 
-The phase rotation is a symmetry and its conserved quantity is the momentum the one-form carries, $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi}c\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; division by $\frac{h}{2\pi}c$ gives the density. The rotor's momentum is $-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$, a vector along the boost axis weighted by the rapidity, whose conservation says the spin direction is transported with the frame. The Legendre transform of a first-order action is $E=U$, because $p\dot q=A\dot q$ cancels the kinetic term, so the energy of a configuration is the mass term evaluated on it.
+The phase rotation is a symmetry and its conserved quantity is the momentum the one-form carries, $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi}c\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; division by $\frac{h}{2\pi}c$ gives the density. The rotor's momentum is $-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_n_{\mathrm{rot}}$, a vector along the boost axis weighted by the rapidity, whose conservation says the spin direction is transported with the frame. The Legendre transform of a first-order action is $E=U$, because $p\dot q=A\dot q$ cancels the kinetic term, so the energy of a configuration is the mass term evaluated on it.
 
 ## What the Article Does Not Claim
 

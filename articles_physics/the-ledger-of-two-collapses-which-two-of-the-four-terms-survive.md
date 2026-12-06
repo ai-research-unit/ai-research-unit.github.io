@@ -25,7 +25,7 @@ distinction, because elsewhere a deletion is either exact or approximate and nev
 $$
 \boxed{\;
 \mathcal L_{\mathrm{D}}=\sum_a\frac12m_av_a^{2}
-+\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})}{r},
++\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}{r},
 \qquad
 \text{two terms survive, two do not}
 \;}
@@ -81,7 +81,7 @@ article computes exactly at its order.
 **The longitudinal current–current term.** The piece of the current–current interaction along the separation
 combines with the $O(v^{2})$ correction to the Coulomb term. It does not disappear; it merges. The merged object is
 the Darwin interaction,
-$\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})]$,
+$\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$,
 and it is the second survivor.
 
 **The ledger in one table.**
@@ -106,8 +106,8 @@ displacement current.
 **The matter's equation.** The charges obey Newton's law with the Coulomb and Darwin forces:
 
 $$
-m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\hat{\mathbf r}_{ab}}{r_{ab}^{2}}
-+\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\hat{\mathbf r})\hat{\mathbf r}}{r_{ab}}\Bigr]+\cdots .
+m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\vec u_r_{ab}}{r_{ab}^{2}}
++\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\vec u_r)\vec u_r}{r_{ab}}\Bigr]+\cdots .
 $$
 
 **The field's equation.** The scalar potential is the instantaneous Coulomb potential, and the vector potential is
@@ -202,7 +202,7 @@ which powers are large.
 4. The charge–current term. Odd in $v/c$, vanishes for a static pair.
 5. The transverse current–current term. Even, $1/c^{2}$, survives.
 6. The longitudinal current–current term. Merges with the Coulomb $O(v^{2})$ correction.
-7. The Darwin interaction. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})]$.
+7. The Darwin interaction. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$.
 8. The independent survivors. Two.
 9. The deleted structures. One vanished, one merged.
 10. The remainder. $(Z\alpha)^{4}=2.8\times10^{-9}$.
@@ -238,7 +238,7 @@ spin as an exact label and the next relativistic order as its error.
 | $h/2\pi\to0$ | the first collapse |
 | $v/c\to0$ | the second collapse |
 | $\mathbf r_{ab}$ | the separation of charges $a$ and $b$ |
-| $\hat{\mathbf r}$ | the unit separation |
+| $\vec u_r$ | the unit separation |
 | Darwin interaction | the $1/c^{2}$ survivor |
 | $(Z\alpha)^{4}$ | $2.8\times10^{-9}$ |
 

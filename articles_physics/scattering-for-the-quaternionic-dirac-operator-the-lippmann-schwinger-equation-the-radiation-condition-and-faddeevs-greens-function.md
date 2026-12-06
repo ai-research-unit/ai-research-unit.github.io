@@ -414,7 +414,7 @@ This last estimate is printed with the *opposite* dependence on $\digamma_{\math
 4. **The vector factorisation.** $(D_3\pm2\pi\vec\nu_\Phi)(D_3\mp2\pi\vec\nu_\Phi)=-\Delta_\Phi-4\pi^2\vec\nu_\Phi^2=-\Delta_\Phi+|2\pi\vec\nu_\Phi|^2$, using $4\pi^2\vec\nu_\Phi^2=-|2\pi\vec\nu_\Phi|^2$.
 5. **The imaginary shift.** $2\pi\vec\nu_\Phi\mapsto i2\pi\vec\nu_\Phi$ in the same line gives $-\Delta_\Phi-i^24\pi^2\vec\nu_\Phi^2=-\Delta_\Phi-|2\pi\vec\nu_\Phi|^2$, the Helmholtz companion.
 6. **The vector products.** $kb=-k\cdot b+k\times b$ and $bk=-k\cdot b-k\times b$ add to $-2k\cdot b$: the cross terms cancel and the sum is a pure scalar.
-7. **The shifted kernel.** $\partial_r\mathrm{Sd}_\alpha=(i\alpha-1/r)\mathrm{Sd}_\alpha$ with $e^{i\alpha r}/(4\pi r^2)=-\mathrm{Sd}_\alpha/r$ gives $-(D_3-\alpha)\mathrm{Sd}_\alpha=(\alpha+\hat r/r-i\alpha\hat r)\mathrm{Sd}_\alpha$.
+7. **The shifted kernel.** $\partial_r\mathrm{Sd}_\alpha=(i\alpha-1/r)\mathrm{Sd}_\alpha$ with $e^{i\alpha r}/(4\pi r^2)=-\mathrm{Sd}_\alpha/r$ gives $-(D_3-\alpha)\mathrm{Sd}_\alpha=(\alpha+\vec u_r/r-i\alpha\vec u_r)\mathrm{Sd}_\alpha$.
 8. **The far field.** $|x-y|=|x|-\vec u_x\cdot y+O(|x|^{-1})$ turns the kernel's phase into $e^{2\pi i\nu_{\Phi}|x|}e^{-2\pi i\nu_{\Phi}\vec u_x\cdot y}$, and the next term is $O(|x|^{-2})$.
 9. **The refractive index.** $N=n+i\kappa$ gives $N^2=n^2-\kappa^2+2in\kappa$, so $\operatorname{Re}\mu_r\epsilon_r=n^2-\kappa^2$ and $\operatorname{Im}\mu_r\epsilon_r=2n\kappa$.
 10. **The zero divisor.** $(1+i\vec u_x)(1-i\vec u_x)=1+|\vec u_x|^2=0$, so the radiation condition cannot be divided by it and the extra hypothesis $f=o(r^{-1})$ carries the decay.

@@ -139,9 +139,9 @@ The transverse branch is doubly degenerate and the longitudinal branch is single
 
 ### The Triad Is the Adjoint
 
-The three directions $\{\hat k,\hat e_{1},\hat e_{2}\}$ form an orthonormal basis of the adjoint, with $\hat k$ the unit vector along the wavevector and $\hat e_{1},\hat e_{2}$ spanning the plane orthogonal to it. The polarization triad of the elastic wave and the weight basis of the adjoint are the same triad. The single direction along $\hat k$ is the direction picked out by the wavevector, and it is the direction named by the index $k$ in the construction of the weight basis.
+The three directions $\{\hat k,\hat e_{1},\hat e_{2}\}$ form an orthonormal basis of the adjoint, with $\vec u_k$ the unit vector along the wavevector and $\hat e_{1},\hat e_{2}$ spanning the plane orthogonal to it. The polarization triad of the elastic wave and the weight basis of the adjoint are the same triad. The single direction along $\vec u_k$ is the direction picked out by the wavevector, and it is the direction named by the index $k$ in the construction of the weight basis.
 
-The split $3=1+2$ is therefore the split of the adjoint by a unit vector, and it has a reading in terms of symmetry. The transverse pair is degenerate because the rotations about $\hat k$ leave the wavevector fixed: the two transverse states form a doublet of the stability group of $\hat k$, and the degeneracy of their speed is that symmetry and not a coincidence of the moduli. The longitudinal state is a singlet of the same group. This is exactly the pattern that the Proca triad shows, and the elastic solid reproduces it without a mass.
+The split $3=1+2$ is therefore the split of the adjoint by a unit vector, and it has a reading in terms of symmetry. The transverse pair is degenerate because the rotations about $\vec u_k$ leave the wavevector fixed: the two transverse states form a doublet of the stability group of $\vec u_k$, and the degeneracy of their speed is that symmetry and not a coincidence of the moduli. The longitudinal state is a singlet of the same group. This is exactly the pattern that the Proca triad shows, and the elastic solid reproduces it without a mass.
 
 ## The Ratio of the Two Speeds
 
@@ -183,7 +183,7 @@ The same division appears in the spin assignments of the subcategory. The dilata
 
 ## Summary
 
-The displacement of a classical solid is a real pure quaternion at each point, so its configuration is the vector part of the material sector, which is the adjoint representation of the rotation algebra and therefore the spin-one carrier. Its plane waves carry three polarizations, the three directions of a basis of the adjoint adapted to the wavevector: one longitudinal along $\hat k$ and two transverse in the plane orthogonal to it.
+The displacement of a classical solid is a real pure quaternion at each point, so its configuration is the vector part of the material sector, which is the adjoint representation of the rotation algebra and therefore the spin-one carrier. Its plane waves carry three polarizations, the three directions of a basis of the adjoint adapted to the wavevector: one longitudinal along $\vec u_k$ and two transverse in the plane orthogonal to it.
 
 The gradient of the displacement splits as $3\otimes3=1\oplus3\oplus5$ into a dilatation, a local rotation and a shear. The isotropic elastic energy contains the dilatation and the shear and not the local rotation,
 

@@ -38,7 +38,7 @@ The classical free field is a function. The quantum free field is an operator-va
 
 $$
 \hat h(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
-\left(\hat a_k e^{ikx}+\hat a_k^\dagger e^{-ikx}\right).
+\left(a_{\mathrm{fop},k} e^{ikx}+a_{\mathrm{fop},k}^\dagger e^{-ikx}\right).
 $$
 
 The single operator is the real scalar's: the free layer's $h$ is real, so the negative-frequency term creates the same
@@ -105,7 +105,7 @@ with a vacuum and a positive energy. The choice is the free layer's, and it is u
 The vacuum is the no-particle state:
 
 $$
-\hat a_k|0\rangle=0
+a_{\mathrm{fop},k}|0\rangle=0
 $$
 
 for every $k$. The state is cyclic: every state is a polynomial in the creation operators applied to the vacuum.
@@ -118,16 +118,16 @@ and the choice is the free layer's.
 The Hamiltonian is
 
 $$
-\hat H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,\hat a_k^\dagger\hat a_k,
+\hat H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,a_{\mathrm{fop},k}^\dagger\,a_{\mathrm{fop},k},
 $$
 
 after normal ordering. The charge is
 
 $$
-\hat Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(\hat a_k^\dagger\hat a_k-\hat b_k^\dagger\hat b_k\right),
+\hat Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(a_{\mathrm{fop},k}^\dagger\,a_{\mathrm{fop},k}-b_{\mathrm{fop},k}^\dagger\,b_{\mathrm{fop},k}\right),
 $$
 
-for a complex field; the free layer's real scalar has no charge, and the second operator $\hat b_k$ appears only when
+for a complex field; the free layer's real scalar has no charge, and the second operator $b_{\mathrm{fop},k}$ appears only when
 the scalar is complexified. The number operator is the integral of the creation-annihilation product.
 
 The Hamiltonian and the charge are the free layer's two conserved operators. The Hamiltonian generates the time
@@ -138,9 +138,9 @@ translation; the charge generates the phase rotation.
 The statistics is the bracket's:
 
 $$
-[\hat a_k,\hat a_{k'}^\dagger]=\delta(k-k')
+[a_{\mathrm{fop},k},\hat a_{k'}^\dagger]=\delta(k-k')
 \quad\text{or}\quad
-\{\hat a_k,\hat a_{k'}^\dagger\}=\delta(k-k').
+\{a_{\mathrm{fop},k},\hat a_{k'}^\dagger\}=\delta(k-k').
 $$
 
 The commutator gives Bose–Einstein and the anticommutator gives Fermi–Dirac. The Pauli principle is the
@@ -207,8 +207,8 @@ and the charge are the free layer's conserved operators, and the statistics is t
 |---|---|
 | $\hat h(x)$ | the field operator |
 | $f$ | the test function |
-| $\hat a_k$ | the annihilation operator |
-| $\hat b_k$ | the second annihilation operator, for a complex scalar |
+| $a_{\mathrm{fop},k}$ | the annihilation operator |
+| $b_{\mathrm{fop},k}$ | the second annihilation operator, for a complex scalar |
 | $|0\rangle$ | the vacuum |
 | $\mathcal F$ | the Fock space |
 

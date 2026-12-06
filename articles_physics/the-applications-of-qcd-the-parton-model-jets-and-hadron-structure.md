@@ -186,7 +186,7 @@ only the real emission gets a divergent answer and concludes that the theory is 
 error the theorem corrects.
 
 **The thrust distribution, as an example.** Thrust measures how collimated the energy is, $T=\max_{\hat n}
-\sum_i|\vec p_i\cdot\hat n|/\sum_i|\vec p_i|$. Its distribution has a peak in the two-jet region, a tail in the
+\sum_i|\vec p_i\cdot\vec u_n|/\sum_i|\vec p_i|$. Its distribution has a peak in the two-jet region, a tail in the
 three-jet region, and the tail's normalisation is $\alpha_s$-suppressed. The measured tail gives one of the most
 precise determinations of $\alpha_s(M_Z)$, and the precision is limited by the same hadronisation corrections the
 category does not compute.

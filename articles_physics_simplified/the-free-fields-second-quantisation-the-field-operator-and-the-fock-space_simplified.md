@@ -12,7 +12,7 @@ is the equal-time bracket, and the Fock space is the algebra's irreducible repre
 
 $$
 \hat\phi(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
-\left(\hat a_k e^{ikx}+\hat b_k^\dagger e^{-ikx}\right).
+\left(a_{\mathrm{fop},k} e^{ikx}+b_{\mathrm{fop},k}^\dagger e^{-ikx}\right).
 $$
 
 The operator satisfies $(\Box-m^2)\hat\phi=0$.
@@ -45,7 +45,7 @@ The representation is irreducible and has a vacuum.
 ### 5. The vacuum
 
 $$
-\hat a_k|0\rangle=0 .
+a_{\mathrm{fop},k}|0\rangle=0 .
 $$
 
 The vacuum is cyclic; every state is a polynomial in the creation operators applied to it.
@@ -53,8 +53,8 @@ The vacuum is cyclic; every state is a polynomial in the creation operators appl
 ### 6. The Hamiltonian and the charge
 
 $$
-\hat H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,\hat a_k^\dagger\hat a_k,\qquad
-\hat Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(\hat a_k^\dagger\hat a_k-\hat b_k^\dagger\hat b_k\right).
+\hat H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,a_{\mathrm{fop},k}^\dagger\,a_{\mathrm{fop},k},\qquad
+\hat Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(a_{\mathrm{fop},k}^\dagger\,a_{\mathrm{fop},k}-b_{\mathrm{fop},k}^\dagger\,b_{\mathrm{fop},k}\right).
 $$
 
 ### 7. The statistics

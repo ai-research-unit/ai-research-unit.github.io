@@ -7,7 +7,7 @@
 
 $$
 \boxed{\;
-L_{\mathrm{int}}=\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})}{r},
+L_{\mathrm{int}}=\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}{r},
 \qquad
 \frac{\delta L_{\mathrm{int}}}{L_{\mathrm{int}}}\sim\Bigl(\frac{v}{c}\Bigr)^{2}=(Z\alpha)^{2}
 \;}
@@ -23,7 +23,7 @@ At order $1/c^{2}$ the coefficient is fixed by the charge and current densities:
 
 $$
 L_{\mathrm{int}}=\frac{e^{2}}{8\pi r}\Bigl[\underbrace{\mathbf v_1\cdot\mathbf v_2}_{\text{transverse}}
-+\underbrace{(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})}_{\text{longitudinal}}\Bigr].
++\underbrace{(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}_{\text{longitudinal}}\Bigr].
 $$
 
 The transverse and longitudinal pieces come from the same vector potential, and the longitudinal weight is fixed by the continuity equation that the Coulomb correction also satisfies. Galilean invariance at order $1/c^{2}$ fixes the $1:1$ weight a second time: any other weight would break it. Two independent arguments, one coefficient.
@@ -31,8 +31,8 @@ The transverse and longitudinal pieces come from the same vector potential, and 
 ### 3. The force and the Hamiltonian
 
 $$
-m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\hat{\mathbf r}_{ab}}{r_{ab}^{2}}
-+\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\hat{\mathbf r})\hat{\mathbf r}}{r_{ab}}\Bigr].
+m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\vec u_r_{ab}}{r_{ab}^{2}}
++\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\vec u_r)\vec u_r}{r_{ab}}\Bigr].
 $$
 
 The Darwin force is velocity-dependent and acceleration-dependent through the time derivative, which is why the interaction is a Lagrangian and not a potential. The Legendre transform gives the Hamiltonian whose quantum transcription is the hydrogen Hamiltonian's $1/c^{2}$ part.

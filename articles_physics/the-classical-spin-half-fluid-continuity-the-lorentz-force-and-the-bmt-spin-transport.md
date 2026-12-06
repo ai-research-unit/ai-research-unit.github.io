@@ -38,14 +38,14 @@ $$
 \qquad
 \tilde V_\Phi=ic\,\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
-\tilde S_\Psi=\rho_{\mathrm{num}}\,\frac{h}{4\pi}\,i\,\hat s,
+\tilde S_\Psi=\rho_{\mathrm{num}}\,\frac{h}{4\pi}\,i\,\vec u_s,
 \qquad
-\hat s=\tilde u_{\mathrm r}\,\vec e_z\,\tilde u_{\mathrm r}^{\natural}.
+\vec u_s=\tilde u_{\mathrm r}\,\vec e_z\,\tilde u_{\mathrm r}^{\natural}.
 $$
 
 The current is the density times the four-velocity and the spin is the density times the rotated axis. Both are exact in the parent; **the limit does not rescale either**, and that is the article's first inheritance.
 
-The spin's magnitude is fixed and its direction is the rotor's. The factor $h/4\pi$ is the Dirac field's value; in the classical band the magnitude is a parameter $S_{0}$, and the equations below use $S_{0}$ where the parent writes $h/4\pi$. The direction $\hat s$ is a unit spacelike element orthogonal to $\tilde V_\Phi$, and the orthogonality is the spin's constraint.
+The spin's magnitude is fixed and its direction is the rotor's. The factor $h/4\pi$ is the Dirac field's value; in the classical band the magnitude is a parameter $S_{0}$, and the equations below use $S_{0}$ where the parent writes $h/4\pi$. The direction $\vec u_s$ is a unit spacelike element orthogonal to $\tilde V_\Phi$, and the orthogonality is the spin's constraint.
 
 The density is a scalar and the spin is a vector. The density's bracket is the phase's and the spin's is the rotor's; **the two are independent**, which is why the fluid has a continuity equation and a precession equation and no equation mixing them at order one.
 
@@ -57,7 +57,7 @@ The density is a scalar and the spin is a vector. The density's bracket is the p
 **What it explains here, and nothing in §*The Velocity Transport* or §*The Spin Transport* does.**
 
 - **The Lorentz force is a force and not a torque.** The momentum balance gains $-ϙF_{\imath\jmath}J_{\jmath}$ and the spin term is the free one's; a torque would be a term in the rotor bracket, which is closed. **The magnetic moment is not a rotor rotation in this chart**, and a reader expecting Larmor precession written as a rotor equation will not find it — the absence is structural, not an omission.
-- **The spin's kinematics is exact and coupling-blind.** The direction $\hat s$ is a function of the rotor alone, and a central phase cannot touch the rotor; the coupling does not weaken that.
+- **The spin's kinematics is exact and coupling-blind.** The direction $\vec u_s$ is a function of the rotor alone, and a central phase cannot touch the rotor; the coupling does not weaken that.
 - **The BMT equation is an addition, and visibly so.** §*The Spin Transport* has precession in the rotor's equation, and that is possible only because the BMT term is **non-central**. A term in the rotor bracket is the chart's definition of a non-minimal coupling, which is why the moment and the transport law arrive as additions rather than as consequences of minimal coupling.
 - **Thomas precession is a composition, not a torque.** The field curves the boost and the spin's transport follows the boost's; the observed precession is the rotor's own rate composed with the frame's transport.
 
@@ -144,7 +144,7 @@ The fluid is not barotropic. The pressure depends on $\Omega=\rho_{\mathrm{num}}
 
 Four configurations, and the first two are exact.
 
-*The homogeneous spinor.* $\rho$ constant, $\tilde V$ constant, $\hat s$ constant in the fluid frame, and a constant field. The density is uniform, the velocity is constant, and the spin precesses at the Larmor frequency. **This is the band's Larmor solution**, and it is the fluid at rest with a rotating polarisation.
+*The homogeneous spinor.* $\rho$ constant, $\tilde V$ constant, $\vec u_s$ constant in the fluid frame, and a constant field. The density is uniform, the velocity is constant, and the spin precesses at the Larmor frequency. **This is the band's Larmor solution**, and it is the fluid at rest with a rotating polarisation.
 
 *The plane wave.* $\tilde\Xi=\tilde\Xi_{0}e^{i(k\cdot x)}$ with $k^{2}=m^{2}$ and a constant spinor. The density is uniform, the velocity is $p/m$, and the spin precesses. **This is a polarised beam**, and it is the fluid's uniform-flow solution.
 
@@ -156,7 +156,7 @@ No generic solution is known. The charged flow's trajectories and the spin's pre
 
 ## Checks
 
-1. $\tilde J=\rho\tilde V$ and $\tilde S=\rho S_{0}i\hat s$ are exact in the parent; the limit does not rescale them.
+1. $\tilde J=\rho\tilde V$ and $\tilde S=\rho S_{0}i\vec u_s$ are exact in the parent; the limit does not rescale them.
 2. Continuity is the phase's equation and is spin-independent.
 3. The velocity transport is the Lorentz force; the quantum potential is order two and is dropped.
 4. The spin transport is BMT; the coefficients are fixed by orthogonality and the rest-frame torque.
@@ -185,7 +185,7 @@ The pressure is the stress's isotropic part, fixed by one trace identity and not
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | the proper density |
 | $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | the four-velocity |
 | $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ | the current |
-| $\tilde S_\Psi=\rho_{\mathrm{num}}S_{0}i\hat s$ | the spin element |
+| $\tilde S_\Psi=\rho_{\mathrm{num}}S_{0}i\vec u_s$ | the spin element |
 | $g$ | the gyromagnetic factor |
 | $T_{\imath\jmath}$ | the stress |
 | $p$ | the isotropic part of the stress |
