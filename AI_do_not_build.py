@@ -58,9 +58,9 @@ REDIRECTS = {
     ("physics", "classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp"):
         "classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp",
     ("physics", "strong-field-the-non-perturbative-corner"):
-        "the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses",
+        "a-bound-is-not-an-error-bar-the-weight-above-strong-coupling",
     ("physics", "strong-field-above-m-c-an-empty-corner-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-one-sixty-five"):
-        "the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two",
+        "the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away",
     ("physics", "the-strong-field-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away"):
         "the-large-coupling-action-above-m-c-the-euclidean-weight-sixteen-moduli-and-an-angle-that-rotates-away",
     ("physics", "the-strong-field-thermodynamics-above-m-c-a-dust-of-units-and-why-the-pressure-is-zero-and-not-negative"):
@@ -76,11 +76,11 @@ REDIRECTS = {
     ("physics", "classification-of-the-bosons-in-the-su4-model-one-grid-fifteen-generators-nine-massless-six-heavy"):
         "classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy",
     ("physics", "classification-of-the-fermions-in-the-su4-model-sixteen-weyl-fields-closed-under-c-and-cp"):
-        "classification-of-the-fermions-in-the-primordial-model-sixteen-weyl-fields-closed-under-c-and-cp",
+        "classification-of-the-fermions-in-the-primordial-model-eight-weyl-fields-closed-under-c-and-cp",
     ("physics", "three-diagrams-of-the-su4-model-the-kaon-the-proton-chain-and-a-gluon-exchange"):
         "three-diagrams-of-the-primordial-model-the-kaon-the-proton-chain-and-a-gluon-exchange",
     ("physics", "the-yukawa-sector-of-the-su4-model-one-matrix-and-its-diagonalisation"):
-        "the-yukawa-sector-of-the-primordial-model-one-matrix-and-its-diagonalisation",
+        "the-yukawa-sector-of-the-primordial-model-one-number-and-its-modulus",
     ("physics", "the-force-content-of-the-su4-model-one-connection-a-nine-dimensional-kernel-and-rank-five"):
         "the-force-content-of-the-primordial-model-one-connection-a-nine-dimensional-kernel-and-rank-five",
     ("physics", "the-breaking-of-the-primordial-force-and-the-mass-of-the-six-leptoquarks"):
@@ -95,28 +95,28 @@ REDIRECTS = {
         "the-lagrangian-of-a-model-four-declarations-fix-one-density",
     # the fourteen articles of The Lagrangian Method folded into five
     ("physics", "the-observables-correlation-functions-and-their-reduction"):
-        "the-leading-order-tree-diagrams-as-the-stationary-phase-of-the-path-integral",
+        "the-leading-order-tree-diagrams-as-the-stationary-phase-and-the-ladder-to-the-observables",
     ("physics", "renormalisation-as-an-operation-the-arbitrary-scale"):
-        "integrating-out-and-matching-from-one-effective-field-theory-to-another",
+        "integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another",
     ("physics", "the-dictionary-field-redefinition-and-change-of-representation"):
-        "integrating-out-and-matching-from-one-effective-field-theory-to-another",
+        "integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another",
     ("physics", "the-parameterised-action-an-ordered-family-of-effective-field-theories"):
         "the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram",
     ("physics", "the-limits-of-the-expansion-gauge-fixing-asymptotic-series-and-strong-coupling"):
-        "integrating-out-and-matching-from-one-effective-field-theory-to-another",
+        "integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another",
     ("physics", "the-expansion-parameter-order-counting-and-non-commuting-truncations"):
         "the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation",
     ("physics", "term-selection-in-an-effective-field-theory-accuracy-power-counting-and-the-size-of-what-is-cut"):
         "the-action-as-input-the-quadratic-part-the-interaction-part-and-the-truncation",
     ("physics", "the-generating-functional-and-the-exact-gaussian-the-quadratic-part-inverted-into-the-propagator"):
-        "the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors",
+        "the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude",
     ("physics", "the-interaction-series-and-the-vertex-wick-contraction-from-the-polynomial-part-of-the-action"):
-        "the-feynman-rules-and-the-diagram-expansion-propagators-vertices-loops-and-symmetry-factors",
+        "the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude",
     # the six filters folded into four, and Belinfante into the stress–energy article
     ("physics", "the-inverse-problem-of-the-calculus-of-variations-helmholtz-conditions"):
         "two-filters-that-never-meet-invariance-and-helmholtz",
     ("physics", "what-invariance-cannot-decide-declared-coefficients-signs-and-normalisations"):
-        "which-terms-survive-invariance-as-a-linear-condition-on-a-density",
+        "which-terms-survive-and-what-invariance-cannot-decide-a-linear-condition-and-the-coefficients-it-leaves-open",
     ("physics", "belinfante-rosenfeld-why-the-canonical-stress-tensor-is-not-symmetric"):
         "stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form",
     # the census article's slug caught up with the title it was given
