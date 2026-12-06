@@ -209,7 +209,7 @@ $$
 
 The correspondence is **one-to-one**, and it is this, not the mere rewriting of the curl equations, that the article records: a time-harmonic electromagnetic field in a homogeneous medium is the same object as a pair of mutually conjugate hyperholomorphic functions, and the map between the two descriptions is the explicit matrix $C$ of $(11)$. Every property of the pair — the Cauchy integral formula, the mean value property, the removable singularities — is then a property of the field, and every operation on the field has an interpretation in the function theory. The value of the quaternionic formulation is exactly this transfer, and it is why the source insists that the general operator is worth more than the physical one.
 
-The lossless normalised variables of the chiral article are the special case $\sigma_*=0$, and they are worth spelling out because they connect the present article to the rest of the series. With $\tilde E_{\Phi}=\vec E$ — the electric field is real, so anti-Hermitian and material — and $\tilde H=Z\vec H$, both in volts per metre, and $\sigma_*=0$ one has $\alpha=2\pi\nu_{\Phi}$, the coherence factor $(9)$ is $b=iZ$, the impedance, and $(10)$ becomes
+The lossless normalised variables of the chiral article are the special case $\sigma_*=0$, and they are worth spelling out because they connect the present article to the rest of the series. With $\tilde E_{\Phi}=\vec E$ — the electric field is real, so anti-Hermitian and material — and $\tilde H=Z\vec H$, both carrying the same dimension, and $\sigma_*=0$ one has $\alpha=2\pi\nu_{\Phi}$, the coherence factor $(9)$ is $b=iZ$, the impedance, and $(10)$ becomes
 
 $$
 Ξ\propto\tilde E_{\Phi}+i\tilde H,
