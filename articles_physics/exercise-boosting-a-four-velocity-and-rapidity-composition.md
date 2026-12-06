@@ -217,7 +217,7 @@ This is exact; it was checked numerically for $\theta_{\mathrm{rpd}} = 0.5, 1, 1
 $$
 P = \tilde U_{\Psi,\mathrm b,2}\tilde U_{\Psi,\mathrm b,1} = 1.125 + 0.375\,i\,\vec e_x + 0.375\,i\,\vec e_y + 0.125\,\vec e_z,
 $$
-which is not Hermitian: the real $\vec e_z$ term $s_1s_2 = 0.125$ is the antisymmetric part. From (8), $\theta_{\mathrm{rpd}} = 1.0163481$ and the composed frame has speed $c\tanh\theta_{\mathrm{rpd}} = 0.7683749c$; the velocity-addition formula (2) applied twice gives the same speed. The Wigner angle (9)–(10) is $\theta_W = 12.68038^{\circ} = 0.2213144$ rad, with
+which is not Hermitian: the real $\vec e_z$ term $s_1s_2 = 0.125$ is the antisymmetric part. From (8), $\theta_{\mathrm{rpd}} = 1.0163481$ and the composed frame has speed $c\tanh\theta_{\mathrm{rpd}} = 0.7683749c$; the velocity-addition formula (2) applied twice gives the same speed. The Wigner angle (9)–(10) is $\theta_W = 12.68038^{\circ} = 0.2213144$, with
 $$
 \tilde u_{\mathrm r} = \cos\frac{\theta_W}{2} + \sin\frac{\theta_W}{2}\vec u_{e,3} = 0.9938837 + 0.1104315\,\vec u_{e,3} .
 $$
