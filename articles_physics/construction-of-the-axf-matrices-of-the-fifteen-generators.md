@@ -423,7 +423,7 @@ The matrix has its own article. [The Restructuring of the Primordial Model](the-
 
 They do not identify the carrier with spacetime. The quartet is a formal copy of the carrier, and a rotor of its three-space is a rotor of that three-space. The theorem and its consequence are in [The Primordial Model](the-primordial-model-four-lines-fifteen-generators-one-declaration.html), §*The Carrier Is a Copy*.
 
-They do not fix a coupling. The model's one coupling is symbolic, so the numbers in the mass column are coefficients of $v^{2}$ and not predictions in kilograms. [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html) records what the model does and does not supply.
+They do not fix a coupling. The model's one coupling is symbolic, so the numbers in the mass column are coefficients of $v^{2}$ and not measured masses. [The One Coupling That Returns the Standard Model](the-one-coupling-that-returns-the-standard-model.html) records what the model does and does not supply.
 
 ## The Checks
 

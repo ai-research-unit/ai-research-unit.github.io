@@ -87,7 +87,7 @@ Read $32$ off the eigenvalues: $32=2\times4^2$, and $4=1-(-3)$ is a diagonal ent
 
 - They do not boost: no exponential of the fifteen is a Lorentz boost; the generator of a boost in a plane is the Hermitian $-i$ times the cell, and it is not in the algebra.
 - They do not identify the carrier with spacetime: the quartet is a formal copy of the carrier, and a rotor of its three-space is a rotor of that three-space.
-- They do not fix a coupling: the model's one coupling is symbolic, so the numbers in the mass column are coefficients of $v^2$ and not predictions in kilograms.
+- They do not fix a coupling: the model's one coupling is symbolic, so the numbers in the mass column are coefficients of $v^2$ and not measured masses.
 
 ## Five-Sentence Summary
 
