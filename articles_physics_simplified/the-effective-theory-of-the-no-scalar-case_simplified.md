@@ -17,7 +17,9 @@ transmutation.
 
 ### 2. The scale is imported
 
-$\Lambda_{4}$ comes from the density fluctuations at $2.33\times10^{5}$ GeV and $2.5\times10^{5}$ GeV. The model
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+$\Lambda_{4}$ comes from the density fluctuations at $7.61\times10^{-15}$ and $8.17\times10^{-15}$. The model
 explains the relations among the scales, not their generation — and with no scalar there is nothing in the phase
 to generate one.
 

@@ -46,8 +46,10 @@ wavelength. It is a length made of the coupling and the temperature, and it is t
 theory's long-wavelength modes are cut off at that scale, so the plasma's infrared behaviour is organised by it and
 not by the thermal wavelength $1/T$, which is shorter by the factor $g_{4}$.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **How long it is.** The corpus prints the size once, for the adjoint contribution alone at $g_{4}=0.854$ and
-$T=250\ \mathrm{TeV}$: $\lambda_{D}\approx8\times10^{-22}\ \mathrm{m}$. The fermion and scalar terms shorten it a
+$T=8.17\times10^{-15}$: $\lambda_{D}\approx2.0\times10^{13}$. The fermion and scalar terms shorten it a
 little. The number matters here only as a scale: it is what the value's divergence is compared against, and it is the
 statement that the parent's corner has a length at all.
 

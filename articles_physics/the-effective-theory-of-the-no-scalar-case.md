@@ -68,8 +68,9 @@ exist at all.
 
 ## The Scale Question
 
-**What the corpus says.** The scale is imported — density fluctuations at $2.33\times10^{5}$ GeV and $2.5\times10^{5}$
-GeV — and the model's job is to explain the *relations* among the scales, not to generate them. That reading was
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**What the corpus says.** The scale is imported — density fluctuations at $7.61\times10^{-15}$ and $8.17\times10^{-15}$ — and the model's job is to explain the *relations* among the scales, not to generate them. That reading was
 already the parent's, and the case sharpens it: with no scalar there is nothing even in principle to generate a
 scale in the phase.
 

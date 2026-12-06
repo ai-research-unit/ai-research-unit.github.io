@@ -23,9 +23,10 @@ m_{D}^{2}=g_{4}^{2}T^{2}\Bigl(\tfrac13 C_{A}+\tfrac16 N_{f}+\cdots\Bigr),\qquad 
 $$
 
 with the adjoint term largest and every term positive. The static potential is therefore screened over
-$\lambda_{D}\sim1/(g_{4}T)$ — the only length the phase has besides the scalars' Compton wavelength. The corpus
-prints its size once, for the adjoint term alone at $g_{4}=0.854$ and $T=250\ \mathrm{TeV}$:
-$\lambda_{D}\approx8\times10^{-22}\ \mathrm{m}$.
+$\lambda_{D}\sim1/(g_{4}T)$ — the only length the phase has besides the scalars' Compton wavelength. We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+The corpus
+prints its size once, for the adjoint term alone at $g_{4}=0.854$ and $T=8.17\times10^{-15}$:
+$\lambda_{D}\approx2.0\times10^{13}$.
 
 ### 2. At the value the length diverges
 

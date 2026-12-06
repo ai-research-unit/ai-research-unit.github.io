@@ -1,5 +1,7 @@
 # __The OZI Rule: A Theorem at $N=\infty$ and a Rule at $N=3$__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="../articles_physics_simplified/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
@@ -127,8 +129,8 @@ $1/m_Q^2$: smaller again, and the case where the rule is at its best.
 3. **The strict data.** $10^{-2}$: ratio $33.3$.
 4. **The chain count.** Two chains for the allowed diagram, one for the violating one: the difference is one power of
    $N$.
-5. **The heavy-quark suppression.** $1/m_Q^2$ at $m_Q=1.5$ GeV is $0.44\ \mathrm{GeV}^{-2}$, which times a typical
-   hadronic scale squared $0.25\ \mathrm{GeV}^2$ is $0.11$: an extra order of magnitude.
+5. **The heavy-quark suppression.** $1/m_Q^2$ at $m_Q=4.90\times10^{-20}$ is $4.12\times10^{38}$, which times a typical
+   hadronic scale squared $2.67\times10^{-40}$ is $0.11$: an extra order of magnitude.
 6. **The combined estimate.** $0.333\times0.11=0.037$: closer to the data than $1/N$ alone.
 
 ## Summary

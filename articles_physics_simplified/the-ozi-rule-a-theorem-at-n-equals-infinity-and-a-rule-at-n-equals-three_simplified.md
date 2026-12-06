@@ -1,5 +1,7 @@
 # __The OZI Rule: A Theorem at $N=\infty$ and a Rule at $N=3$__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ----> <a href="../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
@@ -38,7 +40,7 @@ Quark masses, phase space and the joining's dynamics add suppressions. The $1/N$
 $0.333$ from counting; $10^{-1}$ to $10^{-2}$ observed; the gap is a factor $3$ to $33$.
 
 ### 6. The heavy-quark case
-The joining needs a heavy pair's annihilation, adding $1/m_Q^2$: at $m_Q=1.5$ GeV, an extra order of magnitude, giving $0.037$ – closer to the data.
+The joining needs a heavy pair's annihilation, adding $1/m_Q^2$: at $m_Q=4.90\times10^{-20}$, an extra order of magnitude, giving $0.037$ – closer to the data.
 
 ### 7. Why the rule still works
 It is a selection rule: a process that must join chains is suppressed, and the suppression's order is known even when its coefficient is not.
