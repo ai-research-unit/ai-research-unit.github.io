@@ -5,13 +5,13 @@
 
 **Claim.** Substituting the polar word into the Proca functional integral changes no value and produces no second integral; what it does is locate each object — the weight has no chart coordinate because the chart is a chart of the carrier and the weight is not in it, the measure's radial power is $\varrho^3$ because the carrier has four dimensions, the constraint is a displayed square $\frac12S^2$ whose saddle is the Lorenz condition, and the kernel is outside the chart because a bivector is not a material-sector element.
 
-**Symbols:** $\tilde A_\Phi=\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ timelike and $\varrho\tilde U_{\Psi,\mathrm b}\hat u$ spacelike; $\varrho>0$ the scale; $\varepsilon=\pm1$ the branch label; $\tilde U_{\Psi,\mathrm b}=\cosh u+i\sinh u\,\hat u_{\mathrm b}$ the boost of rapidity $2u$ about unit axis $\hat u_{\mathrm b}$; $\hat u$ a real unit vector; parameters $(\varrho,u,\vartheta_1,\vartheta_2)$ per branch; $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $\Gamma_\imath=\tilde U_{\Psi,\mathrm b}^{-1}\partial\tilde U_{\Psi,\mathrm b}/\partial R_\imath$; $\nu_m=mc/h$; $P$ the Proca operator; $h$ Planck's constant.
+**Symbols:** $\tilde A_\Phi=\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ timelike and $\varrho\tilde U_{\Psi,\mathrm b}\vec u$ spacelike; $\varrho>0$ the scale; $\varepsilon=\pm1$ the branch label; $\tilde U_{\Psi,\mathrm b}=\cosh u+i\sinh u\,\vec u_{\mathrm b}$ the boost of rapidity $2u$ about unit axis $\vec u_{\mathrm b}$; $\vec u$ a real unit vector; parameters $(\varrho,u,\vartheta_1,\vartheta_2)$ per branch; $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $\Gamma_\imath=\tilde U_{\Psi,\mathrm b}^{-1}\partial\tilde U_{\Psi,\mathrm b}/\partial R_\imath$; $\nu_m=mc/h$; $P$ the Proca operator; $h$ Planck's constant.
 
 ## The Load-Bearing Ideas
 
 ### 1. The word of a value, and why the branch is a label
 
-The chart is a bijection and its two branches are the two signs of the Minkowski form: the timelike norm is $- \varrho^2$ because the boost is a $\natural$-unit, the spacelike norm $+\varrho^2$ for the same reason with $\hat u\hat u^{\natural}=+1$ — checked on random values, giving $-0.810000000000$ for $\varrho=0.9$ and $+0.810000000000$.
+The chart is a bijection and its two branches are the two signs of the Minkowski form: the timelike norm is $- \varrho^2$ because the boost is a $\natural$-unit, the spacelike norm $+\varrho^2$ for the same reason with $\vec u\vec u^{\natural}=+1$ — checked on random values, giving $-0.810000000000$ for $\varrho=0.9$ and $+0.810000000000$.
 
 The lightlike set is outside both branches and of measure zero: where $\langle\tilde A_\Phi\rangle_{\natural}=0$ the field is a zero divisor of $\mathbb{B}$ with no polar reading, and being a cone in four dimensions its four-volume is zero, so the chart misses nothing the integral sees.
 
@@ -47,7 +47,7 @@ The mechanism is not the scalar chart's, and the difference is the order in the 
 
 The classical field is readable and it is the saddle: $\tilde A_{\mathrm{cl},\Phi}=-P^{-1}\tilde J_\Phi$, which lies in $\mathbb{B}_\Phi$ because $P$ maps the sector into itself, and its chart is a scale, a rapidity and an axis.
 
-The kernel is not readable, and the count is the reason: the two-point function $\langle\tilde A_\Phi(x)\tilde A_\Phi(y)\rangle=i\frac{h}{2\pi}P^{-1}(x-y)$ is a bivector-valued distribution, sixteen real components at each pair of points, while the chart reads four. What can be read is the kernel's action on a fixed direction: for a fixed real unit $\hat e$ the object $P^{-1}\hat e$ is a material-sector element at each point, so the chart reads a column of the propagator and not the propagator.
+The kernel is not readable, and the count is the reason: the two-point function $\langle\tilde A_\Phi(x)\tilde A_\Phi(y)\rangle=i\frac{h}{2\pi}P^{-1}(x-y)$ is a bivector-valued distribution, sixteen real components at each pair of points, while the chart reads four. What can be read is the kernel's action on a fixed direction: for a fixed real unit $\vec u_e$ the object $P^{-1}\vec u_e$ is a material-sector element at each point, so the chart reads a column of the propagator and not the propagator.
 
 The product of two field values leaves the sector, so the word cannot be multiplied at all: $\vec e_x\vec e_x=-e_t$ is central and real, and the product of two anti-Hermitian elements is Hermitian. The kernel composes, and its composition is outside the chart — a matrix product in the four-valued indices and a convolution in position. So this pair has no composition law of its own; the composition that matters is the kernel's, and the kernel is a bivector.
 

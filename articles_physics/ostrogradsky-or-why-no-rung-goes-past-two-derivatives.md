@@ -151,5 +151,4 @@ Two escapes are available and the corpus uses both: degeneracy, which removes th
 - [The Dirac–Bergmann Algorithm: First- and Second-Class Constraints](the-dirac-bergmann-algorithm-first-and-second-class-constraints.html), for the constraint that removes the degenerate pair.
 - [Stress–Energy, Conservation and the Field Action](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), for the Korteweg stress as constitutive rather than bookkeeping.
 - [Viscosity and the Rayleigh Dissipation Function](viscosity-and-the-rayleigh-dissipation-function.html), for a second-order appearance in the equations that is not one in the density.
-- [The Three Scales: $c$, $\frac{h}{2\pi}$ and $k_B$ as the Three Continuations](the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html), for the three constants as continuations, of which a density's integral carries two.
 - [The Discrete Lattice and the Thermal Circle](the-discrete-lattice-and-the-thermal-circle.html), for the corpus's discreteness and the doublers' home.

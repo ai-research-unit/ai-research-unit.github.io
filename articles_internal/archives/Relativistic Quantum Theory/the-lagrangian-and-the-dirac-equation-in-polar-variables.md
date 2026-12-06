@@ -17,7 +17,7 @@ The word is a bijection from eight parameters onto the invertibles of $\mathbb{B
 
 Two things are found, and they are the article's content.
 
-*First, the kinetic term comes out in closed form, and the closed form settles the momentum table.* Writing $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ for the rotor's body angular velocity and $\hat n_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ for the boost axis carried into the body frame, the kinetic term is $\frac{h}{2\pi} c\,\varrho^{2}(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\,\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$. The momentum conjugate to the angle is $\frac{h}{2\pi} c\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, the density times the Lorentz factor; the momenta conjugate to the scale, to the rapidity and to the two boost-axis angles are absent from the display and are therefore zero identically, on every configuration and not merely on the parent's flow; and the rotor's momentum is $-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$, a closed form rather than a projector.
+*First, the kinetic term comes out in closed form, and the closed form settles the momentum table.* Writing $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ for the rotor's body angular velocity and $\vec u_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ for the boost axis carried into the body frame, the kinetic term is $\frac{h}{2\pi} c\,\varrho^{2}(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$. The momentum conjugate to the angle is $\frac{h}{2\pi} c\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, the density times the Lorentz factor; the momenta conjugate to the scale, to the rapidity and to the two boost-axis angles are absent from the display and are therefore zero identically, on every configuration and not merely on the parent's flow; and the rotor's momentum is $-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$, a closed form rather than a projector.
 
 *Second, the mass term needs a fixed direction.* Written on the frame's parts, the element-form mass bilinear vanishes identically, because the two parts sit in complementary right ideals and $\mathrm{Sc}$ is cyclic. The mass returns only when the bilinear carries a fixed unit direction inside it, which is the parent's value-consistent display $\tilde\Xi_R\mapsto\tilde\Xi_Ri\vec v$. The polar action therefore carries a direction that the element action does not, and the direction is the price of writing the two parts as values. The direction is not free: only the directions perpendicular to the frame's third direction give a mass.
 
@@ -91,18 +91,18 @@ The closed form. The parent's bilinear is $\tilde\Xi^{*}\tilde\Xi=\varrho^{2}\ti
 $$
 \mathrm{Sc}\bigl[\tilde\Xi^{*}\dot{\tilde\Xi}\bigr]
 =\varrho^{2}\Bigl(\gamma\frac{\dot \varrho}{\varrho}+\tfrac12\dot\gamma\Bigr)
-+i\,\varrho^{2}\Bigl(\gamma\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr).
++i\,\varrho^{2}\Bigl(\gamma\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr).
 $$
 
-Four of the five contributions are real and drop out of the imaginary part. The scale's is $\dot \varrho/\varrho$, real. The boost's is $\mathrm{Sc}[\tilde U_{\Psi,\mathrm b}\dot{\tilde U}_{\Psi,\mathrm b}]=\tfrac12\dot\gamma$, real because $\mathrm{Sc}[\tilde U_{\Psi,\mathrm b}^{2}]=\gamma$ is real. The rotor's diagonal part is $\mathrm{Sc}[\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}]=0$, because that connection is a pure vector. The fifth is the rotor's cross term with the boost axis, $\mathrm{Sc}[\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\dot{\tilde u}_{\mathrm r}]=-\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}$: the minus is the quaternion product of two pure vectors, $\mathrm{Sc}[\vec a\vec b]=-\vec a\cdot\vec b$, and $\dot{\tilde u}_{\mathrm r}=\tilde u_{\mathrm r}\vec\omega_{\mathrm r}$. Hence
+Four of the five contributions are real and drop out of the imaginary part. The scale's is $\dot \varrho/\varrho$, real. The boost's is $\mathrm{Sc}[\tilde U_{\Psi,\mathrm b}\dot{\tilde U}_{\Psi,\mathrm b}]=\tfrac12\dot\gamma$, real because $\mathrm{Sc}[\tilde U_{\Psi,\mathrm b}^{2}]=\gamma$ is real. The rotor's diagonal part is $\mathrm{Sc}[\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}]=0$, because that connection is a pure vector. The fifth is the rotor's cross term with the boost axis, $\mathrm{Sc}[\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\dot{\tilde u}_{\mathrm r}]=-\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}$: the minus is the quaternion product of two pure vectors, $\mathrm{Sc}[\vec a\vec b]=-\vec a\cdot\vec b$, and $\dot{\tilde u}_{\mathrm r}=\tilde u_{\mathrm r}\vec\omega_{\mathrm r}$. Hence
 
 $$
-\boxed{\;\mathcal{L}_{\mathrm{kin}}=\frac{h}{2\pi} c\,\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr).\;}
+\boxed{\;\mathcal{L}_{\mathrm{kin}}=\frac{h}{2\pi} c\,\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr).\;}
 $$
 
-with $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ the rotor's body angular velocity and $\hat n_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ the boost axis carried into the body frame.
+with $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ the rotor's body angular velocity and $\vec u_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ the boost axis carried into the body frame.
 
-The momenta follow by inspection. The display contains the rates of $\varrho$, of $\theta_{\mathrm{rpd}}$ and of $\vec u_{\mathrm b}$ nowhere: those three enter through $\varrho^{2}$, $\cosh\theta_{\mathrm{rpd}}$ and $\hat n_{\mathrm{rot}}$ alone. So
+The momenta follow by inspection. The display contains the rates of $\varrho$, of $\theta_{\mathrm{rpd}}$ and of $\vec u_{\mathrm b}$ nowhere: those three enter through $\varrho^{2}$, $\cosh\theta_{\mathrm{rpd}}$ and $\vec u_{\mathrm{rot}}$ alone. So
 
 $$
 p_r=0,\qquad p_{\theta_{\mathrm{rpd}}}=0,\qquad p_{u_{\mathrm b}}=0\ \text{(two components)},
@@ -113,7 +113,7 @@ identically, for every configuration and every velocity. The other four are
 $$
 p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi} c\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\frac{h}{2\pi} c\,\rho_{\mathrm{num}}\gamma,
 \qquad
-\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\hat n_{\mathrm{rot}},
+\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}},
 $$
 
 where $\vec p_{\mathrm{spin}}$ is the vector whose contraction with $\vec\omega_{\mathrm r}$ gives the rotor's three momenta. These are identities about the word and not samples: the three vanishing momenta are the absence of three rates from the display, and the two surviving ones are read off it.
@@ -146,7 +146,7 @@ $$
 with the eight coordinates $q=(\varrho,\theta_{\mathrm{pha}},\theta_{\mathrm{rpd}}$, two angles of $\vec u_{\mathrm b}$, three of $\tilde u_{\mathrm r})$, and with the one-form
 
 $$
-A=\frac{h}{2\pi} c\,\varrho^{2}\Bigl[\cosh\theta_{\mathrm{rpd}}\,d\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\hat n_{\mathrm{rot}}\cdot\bigl(\tilde u_{\mathrm r}^{-1}d\tilde u_{\mathrm r}\bigr)\Bigr].
+A=\frac{h}{2\pi} c\,\varrho^{2}\Bigl[\cosh\theta_{\mathrm{rpd}}\,d\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\vec u_{\mathrm{rot}}\cdot\bigl(\tilde u_{\mathrm r}^{-1}d\tilde u_{\mathrm r}\bigr)\Bigr].
 $$
 
 The eight momenta are the components of $A$: $p_x=A_x(q)$. That is why three of them vanish, and it is also why no velocity can be recovered from a momentum — the Hessian $\partial^{2}\mathcal L/\partial\dot q^{x}\partial\dot q^{y}$ vanishes identically.
@@ -170,7 +170,7 @@ the conservation of the phase momentum, which is the polar form of the electric 
 Vary the scale. The scale appears as $\varrho^{2}$ in every term, and the rotor term carries the same $\varrho^{2}$ as the phase term, so the equation is
 
 $$
-\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}=2\pi\nu_m\,\mathcal V .
+\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}=2\pi\nu_m\,\mathcal V .
 $$
 
 The term $\partial(\frac{h}{2\pi} c\,\mathcal L_{\mathrm{rot}})/\partial \varrho$ is zero: the rotor's kinetic term depends on $\varrho$ only through the common factor $\varrho^{2}$, which is what makes the whole Lagrangian a one-form. What the scale's equation carries instead is the rotor term itself, at the same weight as in the kinetic display.
@@ -178,23 +178,23 @@ The term $\partial(\frac{h}{2\pi} c\,\mathcal L_{\mathrm{rot}})/\partial \varrho
 Vary the rapidity. The rapidity appears through $\cosh\theta_{\mathrm{rpd}}$ and $\sinh\theta_{\mathrm{rpd}}$, so its equation is
 
 $$
-\sinh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\cosh\theta_{\mathrm{rpd}}\;\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}=2\pi\nu_m\,\frac{\partial\mathcal V}{\partial\theta_{\mathrm{rpd}}}.
+\sinh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\cosh\theta_{\mathrm{rpd}}\;\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}=2\pi\nu_m\,\frac{\partial\mathcal V}{\partial\theta_{\mathrm{rpd}}}.
 $$
 
-The two together fix the phase rate. The pair is linear in $\dot\theta_{\mathrm{pha}}$ and in $\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}$, and its determinant is $\cosh^{2}\theta_{\mathrm{rpd}}-\sinh^{2}\theta_{\mathrm{rpd}}=1$. Hence
+The two together fix the phase rate. The pair is linear in $\dot\theta_{\mathrm{pha}}$ and in $\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}$, and its determinant is $\cosh^{2}\theta_{\mathrm{rpd}}-\sinh^{2}\theta_{\mathrm{rpd}}=1$. Hence
 
 $$
 \dot\theta_{\mathrm{pha}}=2\pi\nu_m\Bigl(\cosh\theta_{\mathrm{rpd}}\,\mathcal V-\sinh\theta_{\mathrm{rpd}}\,\frac{\partial\mathcal V}{\partial\theta_{\mathrm{rpd}}}\Bigr),
 \qquad
-\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}=2\pi\nu_m\Bigl(\sinh\theta_{\mathrm{rpd}}\,\mathcal V-\cosh\theta_{\mathrm{rpd}}\,\frac{\partial\mathcal V}{\partial\theta_{\mathrm{rpd}}}\Bigr).
+\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}=2\pi\nu_m\Bigl(\sinh\theta_{\mathrm{rpd}}\,\mathcal V-\cosh\theta_{\mathrm{rpd}}\,\frac{\partial\mathcal V}{\partial\theta_{\mathrm{rpd}}}\Bigr).
 $$
 
 At rest the first line is $\dot\theta_{\mathrm{pha}}=2\pi\nu_m\mathcal V$, which is the parent's rate.
 
-Vary the boost axis. The axis enters only through $\hat n_{\mathrm{rot}}$, and $\mathcal V$ depends on it as well, so its two equations are
+Vary the boost axis. The axis enters only through $\vec u_{\mathrm{rot}}$, and $\mathcal V$ depends on it as well, so its two equations are
 
 $$
-\sinh\theta_{\mathrm{rpd}}\;\frac{\partial}{\partial u_{\mathrm b}}\bigl(\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\bigr)+2\pi\nu_m\,\frac{\partial\mathcal V}{\partial u_{\mathrm b}}=0 .
+\sinh\theta_{\mathrm{rpd}}\;\frac{\partial}{\partial u_{\mathrm b}}\bigl(\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\bigr)+2\pi\nu_m\,\frac{\partial\mathcal V}{\partial u_{\mathrm b}}=0 .
 $$
 
 They contain $\vec\omega_{\mathrm r}$ and not $\dot\theta_{\mathrm{pha}}$, so they fix the rotor's rotation transverse to the boost axis.
@@ -213,7 +213,7 @@ for every $\varrho>0$. One non-vanishing bracket is enough: the constraints are 
 
 What the system is, honestly. Eight equations, eight parameters. Four momenta vanish identically and four do not; of the four that do not, one is the phase's and three are the rotor's. Closing the system — the Dirac bracket and the closed flow that reproduces the parent's rates — is not done here. What the closed form settles is the table, which is now an identity, the reason each entry has the value it has, and the character of the rotor's momentum, which is proportional to the boost's $\sinh$ and therefore absent at rest.
 
-The parent's flow, at rest. At $\theta_{\mathrm{rpd}}=0$ the two rate equations give $\dot\theta_{\mathrm{pha}}=2\pi\nu_m\mathcal V$ and $\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}=-2\pi\nu_m\partial_{\theta_{\mathrm{rpd}}}\mathcal V$, with $\varrho$ and the rapidity constant. The phase rate is the parent's. The rotor's rate along the boost axis comes from the potential's rapidity dependence, and the two rates transverse to it come from the rotor's own equations. Whether that reproduces the parent's gap rate is the closure question, and the article does not assume the answer.
+The parent's flow, at rest. At $\theta_{\mathrm{rpd}}=0$ the two rate equations give $\dot\theta_{\mathrm{pha}}=2\pi\nu_m\mathcal V$ and $\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}=-2\pi\nu_m\partial_{\theta_{\mathrm{rpd}}}\mathcal V$, with $\varrho$ and the rapidity constant. The phase rate is the parent's. The rotor's rate along the boost axis comes from the potential's rapidity dependence, and the two rates transverse to it come from the rotor's own equations. Whether that reproduces the parent's gap rate is the closure question, and the article does not assume the answer.
 
 The parameter basis and the four brackets. Two bases of the eight-dimensional tangent space at an invertible element, and one change of basis.
 
@@ -280,10 +280,10 @@ The polar action, in full.
 
 $$
 \boxed{\;
-S=\int\mathrm{d}t'\;\frac{h}{2\pi} c\,\Bigl\{\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr)-\varrho^{2}\,2\pi\nu_m\,\mathcal{V}\Bigr\}\;}
+S=\int\mathrm{d}t'\;\frac{h}{2\pi} c\,\Bigl\{\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr)-\varrho^{2}\,2\pi\nu_m\,\mathcal{V}\Bigr\}\;}
 $$
 
-The scale enters as $\varrho^{2}$ in both terms. The phase enters only through its velocity. The boost enters through $\cosh\theta_{\mathrm{rpd}}$, through $\sinh\theta_{\mathrm{rpd}}$ and through the axis $\hat n_{\mathrm{rot}}$, and not through its own rate. The rotor enters through its body angular velocity and through the axis it carries. Nothing else enters.
+The scale enters as $\varrho^{2}$ in both terms. The phase enters only through its velocity. The boost enters through $\cosh\theta_{\mathrm{rpd}}$, through $\sinh\theta_{\mathrm{rpd}}$ and through the axis $\vec u_{\mathrm{rot}}$, and not through its own rate. The rotor enters through its body angular velocity and through the axis it carries. Nothing else enters.
 
 The overall factor. The element action carries $\frac{h}{2\pi} c/2$; the box has $\frac{h}{2\pi} c$. The factor is a convention on the action and cancels from every Euler–Lagrange equation, and the article writes it this way so that the phase momentum comes out $\frac{h}{2\pi} c\rho_{\mathrm{num}}\gamma$, the time component of the density current and the normalization of the standard Dirac action, whose kinetic term carries no $\tfrac12$. The sign, and the reason it is opposite to the Schrödinger companion's, is in §*The Kinetic Term*.
 
@@ -292,10 +292,10 @@ The overall factor. The element action carries $\frac{h}{2\pi} c/2$; the box has
 The reconstruction here is not the scalar field's. The word recovers the element from eight parameters, and for the Dirac field the rotor is not decoration: the kinetic term is
 
 $$
-\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr),
+\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr),
 $$
 
-so the rotor's angular velocity enters the action and its reconstruction is part of what the chart must deliver. **The inverse map must recover the rotor axis as well as the angle**, and it must recover the direction $\hat n_{\mathrm{rot}}$ that couples the boost and the rotor.
+so the rotor's angular velocity enters the action and its reconstruction is part of what the chart must deliver. **The inverse map must recover the rotor axis as well as the angle**, and it must recover the direction $\vec u_{\mathrm{rot}}$ that couples the boost and the rotor.
 
 The limit that this field has and the scalar field does not. The cross term is proportional to $\sinh\theta_{\mathrm{rpd}}$, so at $\theta_{\mathrm{rpd}}=0$ it vanishes and with it every trace of the rotor's rate. **A reconstruction performed at zero rapidity cannot recover $\vec\omega_{\mathrm r}$**, because the quantity that would carry it is not in the action there. This is not a defect of the inverse map: the map recovers the rotor angle, and the action then declines to use it. The article states the distinction because a reader who saw the rotor drop out at $\theta_{\mathrm{rpd}}=0$ could conclude that it had been lost in the change of variables, and it has not.
 
@@ -323,11 +323,11 @@ The spin. The rotor $\tilde u_{\mathrm r}$ carries the spin, and its conjugate m
 
 ## What the Principle Adds and What It Relabels: In the Polar Chart
 
-Adds. The polar form of the element action in one closed display: the kinetic term is $\frac{h}{2\pi} c\,\varrho^{2}(\cosh\theta_{\mathrm{rpd}}\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$. The momentum table as an identity rather than a sample: $p_r=p_{\theta_{\mathrm{rpd}}}=p_{u_{\mathrm b}}=0$, $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi} c\rho_{\mathrm{num}}\gamma$ and $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$. The reason for each entry, which is the reality of three contributions to the scalar part. The reason the mass term needs a fixed direction, which is the variational form of the parent's value-reading warning, together with the fact that the direction must be perpendicular to the frame's third direction. The bracket that makes the four primary constraints second class, computed and not assumed.
+Adds. The polar form of the element action in one closed display: the kinetic term is $\frac{h}{2\pi} c\,\varrho^{2}(\cosh\theta_{\mathrm{rpd}}\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r})$. The momentum table as an identity rather than a sample: $p_r=p_{\theta_{\mathrm{rpd}}}=p_{u_{\mathrm b}}=0$, $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi} c\rho_{\mathrm{num}}\gamma$ and $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$. The reason for each entry, which is the reality of three contributions to the scalar part. The reason the mass term needs a fixed direction, which is the variational form of the parent's value-reading warning, together with the fact that the direction must be perpendicular to the frame's third direction. The bracket that makes the four primary constraints second class, computed and not assumed.
 
 **Does not add.** No new prediction: the equation is the parent's. No new solution: the flow is the parent's. No closure of the constrained system. No simplification of the four brackets, which remain the natural form.
 
-The structural statement, stated exactly. Away from rest the canonical objects are the phase and the spin: $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi} c\rho_{\mathrm{num}}\gamma$ and $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$, both non-zero, both functions of the coordinates alone, and neither recoverable from the other. The scale and the velocity are never canonical: their momenta vanish identically in every frame.
+The structural statement, stated exactly. Away from rest the canonical objects are the phase and the spin: $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi} c\rho_{\mathrm{num}}\gamma$ and $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$, both non-zero, both functions of the coordinates alone, and neither recoverable from the other. The scale and the velocity are never canonical: their momenta vanish identically in every frame.
 
 The qualification is part of the statement. The spin's momentum is proportional to $\sinh\theta_{\mathrm{rpd}}$, so at rest it vanishes and the spin is not canonical either. The unconditional form of the claim fails at $\theta_{\mathrm{rpd}}=0$, and the closed form is what shows it: the spin enters the kinetic term only through its cross term with the boost, so a frame at rest has no spin momentum to speak of. What survives at rest is the phase alone.
 
@@ -335,13 +335,13 @@ The qualification is part of the statement. The spin's momentum is proportional 
 
 The comparison is worth stating precisely, because the two formulations are usually confused.
 
-Takabayasi's tensor formulation carries three multipliers. The spin-$1/2$ field is written with a unit vector field for the spin direction, and the unit condition $\hat s^{2}=-e_t$ is imposed by a Lagrange multiplier $A_1$. Further conditions on the velocity and on the spin's transport carry $A_2$ and $A_3$. The multipliers are not optional in that formulation: the spin direction is a vector constrained to the unit hyperboloid, and the constraint has to be imposed.
+Takabayasi's tensor formulation carries three multipliers. The spin-$1/2$ field is written with a unit vector field for the spin direction, and the unit condition $\vec u_s^{2}=-e_t$ is imposed by a Lagrange multiplier $A_1$. Further conditions on the velocity and on the spin's transport carry $A_2$ and $A_3$. The multipliers are not optional in that formulation: the spin direction is a vector constrained to the unit hyperboloid, and the constraint has to be imposed.
 
-The word absorbs the unit conditions. The rotor is $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$ with a unit axis, so $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ satisfies $\hat s^{2}=\tilde u_{\mathrm r}\vec e_z^{2}\tilde u_{\mathrm r}^{-1}=-e_t$ identically, for every value of the three parameters. The unit condition is not imposed; it is a consequence of the parameterisation. The same holds for the boost: $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural}=e_t$ identically.
+The word absorbs the unit conditions. The rotor is $\tilde u_{\mathrm r}=\exp(\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r})$ with a unit axis, so $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ satisfies $\vec u_s^{2}=\tilde u_{\mathrm r}\vec e_z^{2}\tilde u_{\mathrm r}^{-1}=-e_t$ identically, for every value of the three parameters. The unit condition is not imposed; it is a consequence of the parameterisation. The same holds for the boost: $\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural}=e_t$ identically.
 
 So no multipliers are needed for the unit conditions, and the article says exactly that. It does not say that the polar action has no constraints. The constraints are there, four of them, and they are Euler–Lagrange equations: the vanishing of the momenta conjugate to the scale and to the boost. Those constraints come from the *structure* of the kinetic term, not from an invertible element condition, and a multiplier would not remove them.
 
-The correspondence is exact in one respect and only one. Takabayasi's velocity field enters the Lagrangian algebraically, without a time derivative, and so does the boost here: $p_{\theta_{\mathrm{rpd}}}=0=p_{u_{\mathrm b}}$. Takabayasi's spin direction carries a transport equation, and so does the rotor here: away from rest its three momenta are non-zero, they are $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$, and its three equations are dynamical. The agreement with Takabayasi is therefore an agreement about a boosted frame. At rest the spin's momentum vanishes, and the polar action's spin sector becomes constrained as well; the article states this because the closed form makes it visible, and does not claim it for Takabayasi's formulation, where the spin momentum is not proportional to a rapidity.
+The correspondence is exact in one respect and only one. Takabayasi's velocity field enters the Lagrangian algebraically, without a time derivative, and so does the boost here: $p_{\theta_{\mathrm{rpd}}}=0=p_{u_{\mathrm b}}$. Takabayasi's spin direction carries a transport equation, and so does the rotor here: away from rest its three momenta are non-zero, they are $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$, and its three equations are dynamical. The agreement with Takabayasi is therefore an agreement about a boosted frame. At rest the spin's momentum vanishes, and the polar action's spin sector becomes constrained as well; the article states this because the closed form makes it visible, and does not claim it for Takabayasi's formulation, where the spin momentum is not proportional to a rapidity.
 
 ## Open Questions
 
@@ -356,10 +356,10 @@ The direction in the mass term. The mass bilinear on the frame's parts needs a f
 The polar action of the biquaternionic Dirac field is the element action of the companion with the word substituted, and its kinetic term has a closed form:
 
 $$
-S=\int\mathrm{d}t'\;\frac{h}{2\pi} c\,\Bigl\{\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr)-\varrho^{2}\,2\pi\nu_m\,\mathcal{V}\Bigr\}.
+S=\int\mathrm{d}t'\;\frac{h}{2\pi} c\,\Bigl\{\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\;\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr)-\varrho^{2}\,2\pi\nu_m\,\mathcal{V}\Bigr\}.
 $$
 
-Everything the article says about the momenta follows from that one display, by inspection rather than by sampling. The scale, the rapidity and the boost axis appear without their rates, so their three momenta vanish identically. The phase appears linearly, with coefficient $\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\rho_{\mathrm{num}}\gamma$, so its momentum is the density times the Lorentz factor, the time component of the density current. The rotor appears through its cross term with the boost axis, so its momentum is $-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$: a closed form, and one that vanishes at rest.
+Everything the article says about the momenta follows from that one display, by inspection rather than by sampling. The scale, the rapidity and the boost axis appear without their rates, so their three momenta vanish identically. The phase appears linearly, with coefficient $\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\rho_{\mathrm{num}}\gamma$, so its momentum is the density times the Lorentz factor, the time component of the density current. The rotor appears through its cross term with the boost axis, so its momentum is $-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$: a closed form, and one that vanishes at rest.
 
 The mass term needs a fixed direction, perpendicular to the frame's third direction, and the direction sits on the same side of the bilinear in both halves; with the direction on the right in both, the real part cancels and the mass term vanishes.
 
@@ -388,10 +388,10 @@ What the revision of this article rests on. The three vanishing momenta and the 
 | $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor of the frame |
 | $\Pi_\pm=\tfrac12(e_t\pm i\vec e_z)$ | Frame idempotents; the parts are $\tilde\Xi\Pi_\pm$ |
 | $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$ | Rotor's body angular velocity |
-| $\hat n_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ | Boost axis carried into the body frame |
-| $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$ | Spin momentum; contracts with $\vec\omega_{\mathrm r}$ |
+| $\vec u_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ | Boost axis carried into the body frame |
+| $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$ | Spin momentum; contracts with $\vec\omega_{\mathrm r}$ |
 | $A=A_x\,\mathrm{d}q^{x}$, $\Omega=\mathrm{d}A$ | Momentum one-form and its exterior derivative |
-| $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction, $\hat s^{2}=-e_t$ |
+| $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction, $\vec u_s^{2}=-e_t$ |
 | $\mathcal{V}$ | Potential factor, the mass term divided by $-\frac{h}{2\pi} ck_mr^{2}$ |
 | $\nu_m=\frac{mc}{h}$ | Mass wave number |
 | $\vec v$ | The fixed unit direction the mass term needs |

@@ -23,7 +23,7 @@ Squaring, $\tilde A_\Phi^2=-((a_t^{\prime})^2+\vec A^2)+2ia_t^{\prime}\vec A$; o
 
 So every non-zero lightlike potential is in $\Sigma_{01}$. There are no nilpotents: $\mathrm{Sc}(\tilde A_\Phi^2)=-((a_t^{\prime})^2+\vec A^2)$ is a negative real number unless the field vanishes, so $\tilde A_\Phi^2=0$ forces $\tilde A_\Phi=0$ and $\Sigma_{00}\cap\mathbb{B}_\Phi=\{0\}$.
 
-The sector's idempotent is $\tilde\Pi_{\mathrm{id}}=\tilde A_\Phi/\eta$; putting $\hat u=\vec A/a_t^{\prime}$, a unit vector carrying the sign of $a_t^{\prime}$, gives $\tilde\Pi_{\mathrm{id}}=\frac{ie_t+\hat u}{2i}=\frac12(e_t-i\hat u)$, Hermitian, idempotent and null — so the sector keeps a null direction (the potential's spatial direction) and the weight (its scalar part).
+The sector's idempotent is $\tilde\Pi_{\mathrm{id}}=\tilde A_\Phi/\eta$; putting $\vec u=\vec A/a_t^{\prime}$, a unit vector carrying the sign of $a_t^{\prime}$, gives $\tilde\Pi_{\mathrm{id}}=\frac{ie_t+\vec u}{2i}=\frac12(e_t-i\vec u)$, Hermitian, idempotent and null — so the sector keeps a null direction (the potential's spatial direction) and the weight (its scalar part).
 
 ### 3. The field strength sits in the other sector
 
@@ -70,7 +70,7 @@ A caveat: neither statement survives a sum of modes with different momenta, beca
 
 Not a zero field: the lightlike potential $ie_t+\vec e_z$ has $\langle\cdot\rangle_{\natural}=0$ and definite norm $2$, so it has a size and no $\natural$ norm — the exception is a node, where the value is the apex. Not a failure of the equation: the Proca equation, the Lorenz condition and the field strength all hold at a degenerate point; what fails is the reading of the potential in the chart's coordinates. Not imposed by the mass: the mass enters the identity as a coefficient and keeps the plane-wave amplitude spacelike, so it acts on degeneracy rather than causing it. Not two conditions on the potential, since the norm is one real equation. Not a condition on a single component: what vanishes is a quadratic form, and no component need vanish. And not the same statement for the two objects, which are different conditions on different carriers in different sectors.
 
-In the polar word's terms, the chart is piecewise with four parameters on each branch and none on the light cone; on the boundary $r=0$, so the scale vanishes and the direction $\hat u$ survives alone, with the apex the one point where the direction is undetermined as well.
+In the polar word's terms, the chart is piecewise with four parameters on each branch and none on the light cone; on the boundary $r=0$, so the scale vanishes and the direction $\vec u$ survives alone, with the apex the one point where the direction is undetermined as well.
 
 ## Five-Sentence Summary
 

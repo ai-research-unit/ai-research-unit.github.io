@@ -22,10 +22,10 @@ carries eight real parameters, and it is a bijection onto the N-regular set. The
 $$
 \tilde A_\Phi=\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}\quad(\langle\tilde A_\Phi\rangle_\natural<0),
 \qquad
-\tilde A_\Phi=\varrho\,\tilde U_{\Psi,\mathrm b}\,\hat u\quad(\langle\tilde A_\Phi\rangle_\natural>0),
+\tilde A_\Phi=\varrho\,\tilde U_{\Psi,\mathrm b}\,\vec u\quad(\langle\tilde A_\Phi\rangle_\natural>0),
 $$
 
-with $\varrho>0$ the modulus of the quaternionic norm, $\varepsilon=\pm1$ the sign of the scalar potential, $\tilde U_{\Psi,\mathrm b}$ the boost, and $\hat u$ a real unit vector. Each branch carries four parameters for four components, so the chart is exact and no condition is lost or added. The lightlike set $\langle\tilde A_\Phi\rangle_\natural=0$ is outside both branches: there the field is a zero divisor of $\mathbb{B}$ and has no polar reading at all.
+with $\varrho>0$ the modulus of the quaternionic norm, $\varepsilon=\pm1$ the sign of the scalar potential, $\tilde U_{\Psi,\mathrm b}$ the boost, and $\vec u$ a real unit vector. Each branch carries four parameters for four components, so the chart is exact and no condition is lost or added. The lightlike set $\langle\tilde A_\Phi\rangle_\natural=0$ is outside both branches: there the field is a zero divisor of $\mathbb{B}$ and has no polar reading at all.
 
 *Second, the logarithmic derivative has two brackets and not four.* For a timelike field value
 
@@ -36,7 +36,7 @@ $$
 \Gamma_{\imath}=\tilde U_{\Psi,\mathrm b}^{-1}\frac{\partial\tilde U_{\Psi,\mathrm b}}{\partial R_{\imath}},
 $$
 
-and for a spacelike one the same expression with the frame conjugated by $\hat u$ and one term added. The central bracket of the Dirac word is absent identically in both branches, and the scalar bracket is exactly the gradient of $\ln \varrho$. That absence is the polar form of the source article's central statement that the Proca field is real: a real four-vector has no phase to differentiate.
+and for a spacelike one the same expression with the frame conjugated by $\vec u$ and one term added. The central bracket of the Dirac word is absent identically in both branches, and the scalar bracket is exactly the gradient of $\ln \varrho$. That absence is the polar form of the source article's central statement that the Proca field is real: a real four-vector has no phase to differentiate.
 
 *Third, the equation separates into a scale equation and a transport equation.* Multiplying the Proca equation by $\tilde A_\Phi^{-1}$ and splitting into scalar and scalar-free parts gives
 
@@ -72,7 +72,7 @@ $$
 
 The norm of $i\tilde A_\Phi$ is the negative of the norm of $\tilde A_\Phi$. On timelike field values, where $\langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}$, the element $i\tilde A_\Phi$ is Hermitian with norm $+\varrho^{2}$; on spacelike ones it is Hermitian with norm $-\varrho^{2}$. Writing $(i\tilde A_\Phi)^{\natural}=-i\tilde A_\Phi^{\natural}$ instead — the natural guess, and the wrong one — reverses the branches.
 
-**Second trap: the rotor is unitary, not anti-Hermitian.** A real unit quaternion satisfies $\tilde u_{\mathrm r}^{*}=\overline{\tilde u_{\mathrm r}}^{\natural}=\tilde u_{\mathrm r}^{\natural}=\tilde u_{\mathrm r}^{-1}$, so it is unitary, neither Hermitian nor anti-Hermitian, and $\tilde u_{\mathrm r}^{*}=-\tilde u_{\mathrm r}$ only for $\tilde u_{\mathrm r}=\pm e_t$ and $\pm\hat u$. With this in hand the counting can be done honestly, and it is worse than awkward: for a generic boost and a generic rotor **no** central angle makes $e^{i\theta}\tilde U\tilde u_{\mathrm r}$ anti-Hermitian. On a sample with rapidity $0.9$ and rotor angle $0.6$ the least residual $\sup\lvert\tilde Q^{*}+\tilde Q\rvert$ over $\theta$ is $0.56$. The only rotor for which a phase works is $\pm e_t$, and then $\theta=\pm\pi/2$ exactly — the endpoints of the Schrödinger word's phase range, not interior points of it. The material sector's word is therefore a chart of its own: the timelike branch sits on the boundary of the Schrödinger phase range, and the spacelike branch is not in that range at all.
+**Second trap: the rotor is unitary, not anti-Hermitian.** A real unit quaternion satisfies $\tilde u_{\mathrm r}^{*}=\overline{\tilde u_{\mathrm r}}^{\natural}=\tilde u_{\mathrm r}^{\natural}=\tilde u_{\mathrm r}^{-1}$, so it is unitary, neither Hermitian nor anti-Hermitian, and $\tilde u_{\mathrm r}^{*}=-\tilde u_{\mathrm r}$ only for $\tilde u_{\mathrm r}=\pm e_t$ and $\pm\vec u$. With this in hand the counting can be done honestly, and it is worse than awkward: for a generic boost and a generic rotor **no** central angle makes $e^{i\theta}\tilde U\tilde u_{\mathrm r}$ anti-Hermitian. On a sample with rapidity $0.9$ and rotor angle $0.6$ the least residual $\sup\lvert\tilde Q^{*}+\tilde Q\rvert$ over $\theta$ is $0.56$. The only rotor for which a phase works is $\pm e_t$, and then $\theta=\pm\pi/2$ exactly — the endpoints of the Schrödinger word's phase range, not interior points of it. The material sector's word is therefore a chart of its own: the timelike branch sits on the boundary of the Schrödinger phase range, and the spacelike branch is not in that range at all.
 
 **The route that works: the Minkowski polar decomposition.** Write $\tilde A_\Phi=i\,a'_t\,e_t+\vec A$ and read it as the real four-vector $(a'_t,\vec A)$. The quaternionic norm is the Minkowski form,
 
@@ -88,27 +88,27 @@ $$
 \tilde A_\Phi=\mp\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}=\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b},
 $$
 
-the two signs being one pair written twice. The scalar potential is $a'_t=\varepsilon \varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}$, so $\varepsilon=\mathrm{sign}\,a'_t$; the continuous parameters are $\varrho$, the rapidity and the two angles of $\hat u_{\mathrm b}$, and $\varepsilon$ is a label.
+the two signs being one pair written twice. The scalar potential is $a'_t=\varepsilon \varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}$, so $\varepsilon=\mathrm{sign}\,a'_t$; the continuous parameters are $\varrho$, the rapidity and the two angles of $\vec u_{\mathrm b}$, and $\varepsilon$ is a label.
 
-**Spacelike branch.** Let $\langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}$. The first form is excluded by its norm, which is $-\varrho^{2}$ whatever the boost, so the decomposition has to be built from the direction. Write $\tilde A_\Phi=\varrho\tilde U\hat u$ with $\hat u$ a real unit vector. The boost of axis $\hat u$ is built from $e_t$ and $i\hat u$, both of which commute with $\hat u$, so $\tilde U\hat u=\hat u\tilde U$, and
+**Spacelike branch.** Let $\langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}$. The first form is excluded by its norm, which is $-\varrho^{2}$ whatever the boost, so the decomposition has to be built from the direction. Write $\tilde A_\Phi=\varrho\tilde U\vec u$ with $\vec u$ a real unit vector. The boost of axis $\vec u$ is built from $e_t$ and $i\vec u$, both of which commute with $\vec u$, so $\tilde U\vec u=\vec u\tilde U$, and
 
 $$
 \tilde A_\Phi^{*}=\overline{\tilde A_\Phi}^{\natural}
-=\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}\hat u^{\natural}+i\,\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}
-=-\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}\hat u+i\,\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}
+=\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}\vec u^{\natural}+i\,\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}
+=-\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}\vec u+i\,\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}
 =-\tilde A_\Phi ,
 $$
 
 so the element is anti-Hermitian with no condition left over. In components,
 
 $$
-\tilde A_\Phi=\varrho\Bigl(\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\hat u+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\hat u\hat u\Bigr)
-=-i\,\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t+\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\hat u ,
+\tilde A_\Phi=\varrho\Bigl(\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u\vec u\Bigr)
+=-i\,\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t+\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u ,
 $$
 
-so $a'_t=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}$ and $\vec A=\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}\hat u$. The norm is $\varrho^{2}(\cosh^{2}-\sinh^{2})=\varrho^{2}$, and the rapidity is signed on this branch, because $\vec A$ points along $+\hat u$ and the sign of $a'_t$ must be carried by the rapidity.
+so $a'_t=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}$ and $\vec A=\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}\vec u$. The norm is $\varrho^{2}(\cosh^{2}-\sinh^{2})=\varrho^{2}$, and the rapidity is signed on this branch, because $\vec A$ points along $+\vec u$ and the sign of $a'_t$ must be carried by the rapidity.
 
-**The locking is a consequence, not an extra condition.** The axis appears in the boost as $i\hat u$ and in the field as $\hat u$; it is one vector, so the boost axis and the direction of $\vec A$ are one parameter pair and not two. That is the whole content of the locking, and it is why the spacelike branch has four parameters — $\varrho$, one signed rapidity, two angles — and not five. Geometrically the branch is the hyperboloid $\vec A^{2}-(a'_t)^{2}=\varrho^{2}$, which is $\mathbb{R}_{+}\times S^{2}\times\mathbb{R}$ with the coordinates $\varrho$, $\hat u$ and the signed rapidity, and the reconstruction is everywhere smooth because a spacelike four-vector has $\vec A\neq0$.
+**The locking is a consequence, not an extra condition.** The axis appears in the boost as $i\vec u$ and in the field as $\vec u$; it is one vector, so the boost axis and the direction of $\vec A$ are one parameter pair and not two. That is the whole content of the locking, and it is why the spacelike branch has four parameters — $\varrho$, one signed rapidity, two angles — and not five. Geometrically the branch is the hyperboloid $\vec A^{2}-(a'_t)^{2}=\varrho^{2}$, which is $\mathbb{R}_{+}\times S^{2}\times\mathbb{R}$ with the coordinates $\varrho$, $\vec u$ and the signed rapidity, and the reconstruction is everywhere smooth because a spacelike four-vector has $\vec A\neq0$.
 
 **No third branch.** The two branches exhaust the non-null elements by the sign of the norm, and the lightlike set has no branch. A lightlike element is a zero divisor: its norm vanishes, $\varrho=0$, and the scale degenerates. There is no limit of either branch that reaches a lightlike four-vector with a finite non-zero $\varrho$, and the next section states this as the excluded set.
 
@@ -120,31 +120,31 @@ $$
 \boxed{\;
 \tilde A_\Phi=
 \begin{cases}
-\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}},\hat u_{\mathrm b}), & \langle\tilde A_\Phi\rangle_\natural=-\varrho^2<0,\\[4pt]
-\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}},\hat u)\,, & \langle\tilde A_\Phi\rangle_\natural=+\varrho^2>0,
+\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}},\vec u_{\mathrm b}), & \langle\tilde A_\Phi\rangle_\natural=-\varrho^2<0,\\[4pt]
+\varrho\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}},\vec u)\,, & \langle\tilde A_\Phi\rangle_\natural=+\varrho^2>0,
 \end{cases}
 \qquad
-\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\hat u_{\mathrm b}
+\tilde U_{\Psi,\mathrm b}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}
 \;}
 $$
 
-with $\varrho>0$, $\varepsilon=\pm1$, $\theta_{\mathrm{rpd}}\ge0$ and $\hat u_{\mathrm b}\in S^2$ on the timelike branch, and $\theta_{\mathrm{rpd}}\in\mathbb{R}$ with the axis $\hat u$ locked to the direction of $\vec A$ on the spacelike branch.
+with $\varrho>0$, $\varepsilon=\pm1$, $\theta_{\mathrm{rpd}}\ge0$ and $\vec u_{\mathrm b}\in S^2$ on the timelike branch, and $\theta_{\mathrm{rpd}}\in\mathbb{R}$ with the axis $\vec u$ locked to the direction of $\vec A$ on the spacelike branch.
 
 In components the two branches read
 
 $$
-\text{timelike:}\quad a'_t=\varepsilon\,\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2},\quad \vec A=-\varepsilon\,\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\hat u_{\mathrm b};
+\text{timelike:}\quad a'_t=\varepsilon\,\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2},\quad \vec A=-\varepsilon\,\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b};
 $$
 
 $$
-\text{spacelike:}\quad a'_t=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2},\quad \vec A=\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\hat u,\quad \hat u=\frac{\vec A}{\lvert\vec A\rvert}.
+\text{spacelike:}\quad a'_t=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2},\quad \vec A=\varrho\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u,\quad \vec u=\frac{\vec A}{\lvert\vec A\rvert}.
 $$
 
-**The count is four on each branch.** The timelike branch has $\varrho$, the two angles of $\hat u_{\mathrm b}$, the rapidity, and the discrete $\varepsilon$: four continuous parameters and one sign, for four components with a fixed sign of the norm. The spacelike branch has $\varrho$, the signed rapidity and the two angles of $\hat u$: four continuous parameters, no sign. The Minkowski square is $-\varrho^2$ on the first and $+\varrho^2$ on the second, so the two branches meet only on the light cone, which neither contains.
+**The count is four on each branch.** The timelike branch has $\varrho$, the two angles of $\vec u_{\mathrm b}$, the rapidity, and the discrete $\varepsilon$: four continuous parameters and one sign, for four components with a fixed sign of the norm. The spacelike branch has $\varrho$, the signed rapidity and the two angles of $\vec u$: four continuous parameters, no sign. The Minkowski square is $-\varrho^2$ on the first and $+\varrho^2$ on the second, so the two branches meet only on the light cone, which neither contains.
 
-**Uniqueness.** On the timelike branch $\varrho=\sqrt{-\langle\tilde A_\Phi\rangle_\natural}$ and $\varepsilon=\mathrm{sign}\,a'_t$; the boost is recovered from $\cosh\frac{\theta_{\mathrm{rpd}}}{2}=\lvert a'_t\rvert/\varrho$ and $\sinh\frac{\theta_{\mathrm{rpd}}}{2}=\lvert\vec A\rvert/\varrho$, and $\hat u_{\mathrm b}=-\varepsilon\vec A/\lvert\vec A\rvert$. The reconstruction fails only at $\vec A=0$, where the axis is undefined: that is the coordinate singularity of the branch, at the pure scalar-potential line, and it is a property of the chart and not of the field. On the spacelike branch $\hat u=\vec A/\lvert\vec A\rvert$ is determined by the field, and so is $\varrho=\sqrt{\langle\tilde A_\Phi\rangle_\natural}$ and $\theta_{\mathrm{rpd}}=2\,\mathrm{arsinh}(-a'_t/\varrho)$; the reconstruction is unique with no singularity, because a spacelike four-vector always has $\vec A\neq0$.
+**Uniqueness.** On the timelike branch $\varrho=\sqrt{-\langle\tilde A_\Phi\rangle_\natural}$ and $\varepsilon=\mathrm{sign}\,a'_t$; the boost is recovered from $\cosh\frac{\theta_{\mathrm{rpd}}}{2}=\lvert a'_t\rvert/\varrho$ and $\sinh\frac{\theta_{\mathrm{rpd}}}{2}=\lvert\vec A\rvert/\varrho$, and $\vec u_{\mathrm b}=-\varepsilon\vec A/\lvert\vec A\rvert$. The reconstruction fails only at $\vec A=0$, where the axis is undefined: that is the coordinate singularity of the branch, at the pure scalar-potential line, and it is a property of the chart and not of the field. On the spacelike branch $\vec u=\vec A/\lvert\vec A\rvert$ is determined by the field, and so is $\varrho=\sqrt{\langle\tilde A_\Phi\rangle_\natural}$ and $\theta_{\mathrm{rpd}}=2\,\mathrm{arsinh}(-a'_t/\varrho)$; the reconstruction is unique with no singularity, because a spacelike four-vector always has $\vec A\neq0$.
 
-**Compared with the Schrödinger word, two of the four factors are gone.** A real four-vector has no phase to endow with a parameter, so the central factor has nothing to carry; and the rotor has collapsed, to a sign on the timelike branch and to the direction $\hat u$ on the spacelike one. The word has two brackets, not four, and the missing two are exactly the phase and the rotor angle. The next section proves that in the algebra, and it is the local statement of the difference.
+**Compared with the Schrödinger word, two of the four factors are gone.** A real four-vector has no phase to endow with a parameter, so the central factor has nothing to carry; and the rotor has collapsed, to a sign on the timelike branch and to the direction $\vec u$ on the spacelike one. The word has two brackets, not four, and the missing two are exactly the phase and the rotor angle. The next section proves that in the algebra, and it is the local statement of the difference.
 
 ## The Logarithmic Derivative and the Two Brackets
 
@@ -159,22 +159,22 @@ $$
 Write $\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U$ for the frame bracket, with $\partial_{\imath}=\partial/\partial R_{\imath}$. Its decomposition is fixed by the two elementary derivatives of the boost,
 
 $$
-\Gamma_{\imath}=\tfrac12\frac{\partial\theta_{\mathrm{rpd}}}{\partial R_{\imath}}\,i\hat u_{\mathrm b}
-+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\frac{\partial\hat u_{\mathrm b}}{\partial R_{\imath}}
-+\sinh^2\frac{\theta_{\mathrm{rpd}}}{2}\,\hat u_{\mathrm b}\frac{\partial\hat u_{\mathrm b}}{\partial R_{\imath}},
+\Gamma_{\imath}=\tfrac12\frac{\partial\theta_{\mathrm{rpd}}}{\partial R_{\imath}}\,i\vec u_{\mathrm b}
++i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\frac{\partial\vec u_{\mathrm b}}{\partial R_{\imath}}
++\sinh^2\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}\frac{\partial\vec u_{\mathrm b}}{\partial R_{\imath}},
 $$
 
-in which the first term is a Hermitian vector, the second is a Hermitian vector because $i$ times a real vector is Hermitian, and the third is a real vector because $\hat u_{\mathrm b}\partial_{\imath}\hat u_{\mathrm b}$ has no scalar part. So the frame bracket carries two types and no more, and its scalar part vanishes identically.
+in which the first term is a Hermitian vector, the second is a Hermitian vector because $i$ times a real vector is Hermitian, and the third is a real vector because $\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$ has no scalar part. So the frame bracket carries two types and no more, and its scalar part vanishes identically.
 
-**The spacelike branch.** Differentiate $\tilde A_\Phi=\varrho\tilde U\hat u$ and divide by it. Since $\tilde A_\Phi^{-1}=(1/\varrho)\hat u^{-1}\tilde U^{-1}=-(1/\varrho)\hat u\tilde U^{-1}$,
+**The spacelike branch.** Differentiate $\tilde A_\Phi=\varrho\tilde U\vec u$ and divide by it. Since $\tilde A_\Phi^{-1}=(1/\varrho)\vec u^{-1}\tilde U^{-1}=-(1/\varrho)\vec u\tilde U^{-1}$,
 
 $$
 \tilde A_\Phi^{-1}\frac{\partial\tilde A_\Phi}{\partial R_{\imath}}
 =\frac{\partial\ln \varrho}{\partial R_{\imath}}
--\hat u\,\Gamma_{\imath}\,\hat u-\hat u\frac{\partial\hat u}{\partial R_{\imath}},
+-\vec u\,\Gamma_{\imath}\,\vec u-\vec u\frac{\partial\vec u}{\partial R_{\imath}},
 $$
 
-where the conjugation by $\hat u$ acts on the boost generator and returns a boost generator with its axis reflected, and the last term is a real vector because a unit vector field is orthogonal to its own derivative. The two identities are exact and are checked by finite differences on a smooth configuration at the level of $10^{-11}$.
+where the conjugation by $\vec u$ acts on the boost generator and returns a boost generator with its axis reflected, and the last term is a real vector because a unit vector field is orthogonal to its own derivative. The two identities are exact and are checked by finite differences on a smooth configuration at the level of $10^{-11}$.
 
 **The bracket table.** The two brackets that the word carries are the scale and the frame; the two that the Dirac word carries in addition are the phase and the rotor angle. In the material sector they are as follows.
 
@@ -182,10 +182,10 @@ where the conjugation by $\hat u$ acts on the boost generator and returns a boos
 | --- | --- | --- | --- |
 | scale | real central scalar | $\partial_{\imath}\ln \varrho$ | $\partial_{\imath}\ln \varrho$ |
 | phase | central imaginary | $0$ identically | $0$ identically |
-| frame, rapidity part | Hermitian vector | $\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\hat u_{\mathrm b}$ | $-\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\hat u$ |
-| frame, axis part | real vector | $\sinh^2\frac{\theta_{\mathrm{rpd}}}{2}\hat u_{\mathrm b}\partial_{\imath}\hat u_{\mathrm b}$ | $-\hat u\partial_{\imath}\hat u$ and the conjugated rapidity term |
+| frame, rapidity part | Hermitian vector | $\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}$ | $-\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u$ |
+| frame, axis part | real vector | $\sinh^2\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$ | $-\vec u\partial_{\imath}\vec u$ and the conjugated rapidity term |
 
-**The absence of the central bracket is the whole difference.** In the spinor case the central bracket is the gradient of the angle and it is the guidance equation: $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$. In the material sector there is no central bracket at all, so there is no phase gradient, no guidance, and no Madelung pair. What replaces it is a direction $\hat u$ carried by the frame, and the transport of that direction is a real-vector bracket, which the spinor's rotor also has. The material sector keeps the scale, the boost and the rotor's rôle, and it loses the phase. That is the polar form of "the Proca field is real".
+**The absence of the central bracket is the whole difference.** In the spinor case the central bracket is the gradient of the angle and it is the guidance equation: $\vec p=\frac{h}{2\pi}\nabla\theta_{\mathrm{pha}}$. In the material sector there is no central bracket at all, so there is no phase gradient, no guidance, and no Madelung pair. What replaces it is a direction $\vec u$ carried by the frame, and the transport of that direction is a real-vector bracket, which the spinor's rotor also has. The material sector keeps the scale, the boost and the rotor's rôle, and it loses the phase. That is the polar form of "the Proca field is real".
 
 ## The Proca Equation in Polar Variables
 
@@ -229,9 +229,9 @@ where the second display is an equation in the scalar-free part of $\mathbb{B}$,
 
 **Why the scalar-free equation subtracts a trace.** The Maurer–Cartan term $\sum_{\imath}(\partial_{\imath}\Gamma_{\imath}+\Gamma_{\imath}^2)$ is not scalar-free: its scalar part is $\sum_{\imath}\mathrm{Sc}(\Gamma_{\imath}^2)$, and that piece is already the source of the first equation. Splitting the identity into scalar and scalar-free parts therefore requires the subtraction, and the second display without it would carry a scalar component that duplicates the first. The cross term needs no correction, because $\mathrm{Sc}(\Gamma_{\imath})=0$ identically. The two displays together are the identity, and neither alone is.
 
-**The subtraction is empty on a fixed axis.** For $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\hat u_{\mathrm b}$ the square is $\Gamma_{\imath}^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rpd}})^{2}(i\hat u_{\mathrm b})^{2}=\tfrac14(\partial_{\imath}\theta_{\mathrm{rpd}})^{2}$, a central element, so $\mathrm{Sc}(\Gamma_{\imath}^2)=\Gamma_{\imath}^2$ and the subtraction removes nothing. That is why the fixed-axis reduction below is unaffected, and why a form derived only on a fixed axis cannot reveal the missing term.
+**The subtraction is empty on a fixed axis.** For $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}$ the square is $\Gamma_{\imath}^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rpd}})^{2}(i\vec u_{\mathrm b})^{2}=\tfrac14(\partial_{\imath}\theta_{\mathrm{rpd}})^{2}$, a central element, so $\mathrm{Sc}(\Gamma_{\imath}^2)=\Gamma_{\imath}^2$ and the subtraction removes nothing. That is why the fixed-axis reduction below is unaffected, and why a form derived only on a fixed axis cannot reveal the missing term.
 
-**The first equation is a Klein–Gordon equation with a source.** The source is $\sum_{\imath}\mathrm{Sc}(\Gamma_{\imath}^2)$, the trace of the square of the frame's Maurer–Cartan form. It vanishes when the frame is constant, and it is positive for a pure rapidity gradient, because $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\hat u_{\mathrm b}$ gives $\Gamma_{\imath}^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rpd}})^2(i\hat u_{\mathrm b})^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rpd}})^2$ using $(i\hat u_{\mathrm b})^2=+e_t$. So
+**The first equation is a Klein–Gordon equation with a source.** The source is $\sum_{\imath}\mathrm{Sc}(\Gamma_{\imath}^2)$, the trace of the square of the frame's Maurer–Cartan form. It vanishes when the frame is constant, and it is positive for a pure rapidity gradient, because $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}$ gives $\Gamma_{\imath}^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rpd}})^2(i\vec u_{\mathrm b})^2=\tfrac14(\partial_{\imath}\theta_{\mathrm{rpd}})^2$ using $(i\vec u_{\mathrm b})^2=+e_t$. So
 
 $$
 \bigl(\Box_\Phi-4\pi^{2}\nu_m^2\bigr)\varrho+\tfrac14\,\varrho\sum_{\imath}\Bigl(\frac{\partial\theta_{\mathrm{rpd}}}{\partial R_{\imath}}\Bigr)^2=0
@@ -240,17 +240,17 @@ $$
 
 This is the closest analogue in this sector to the quantum potential of the scalar case: a term quadratic in the gradient of an angular parameter, added to the mass equation of the modulus. It is not the same object, because there is no phase and the term is built from the rapidity, not from the phase.
 
-**The second equation is a transport law with a conservation form.** With the axis fixed, the frame bracket is $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\hat u_{\mathrm b}$ and $\Gamma_{\imath}^2$ is central, so the traceless part of the second display reduces to
+**The second equation is a transport law with a conservation form.** With the axis fixed, the frame bracket is $\Gamma_{\imath}=\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}$ and $\Gamma_{\imath}^2$ is central, so the traceless part of the second display reduces to
 
 $$
-\tfrac12 i\hat u_{\mathrm b}\Bigl(\Box_\Phi\theta_{\mathrm{rpd}}+2\sum_{\imath}\frac{\partial\ln \varrho}{\partial R_{\imath}}\frac{\partial\theta_{\mathrm{rpd}}}{\partial R_{\imath}}\Bigr)=0
+\tfrac12 i\vec u_{\mathrm b}\Bigl(\Box_\Phi\theta_{\mathrm{rpd}}+2\sum_{\imath}\frac{\partial\ln \varrho}{\partial R_{\imath}}\frac{\partial\theta_{\mathrm{rpd}}}{\partial R_{\imath}}\Bigr)=0
 \qquad\Longleftrightarrow\qquad
 \sum_{\imath}\frac{\partial}{\partial R_{\imath}}\Bigl(\varrho^2\frac{\partial\theta_{\mathrm{rpd}}}{\partial R_{\imath}}\Bigr)=0 .
 $$
 
 The rapidity flows with density $\varrho^2$, and the conservation is exact. This is the polar form of the statement that the boost is the velocity: in the spinor case the velocity is the boost, $\tilde V_\Phi=ic\tilde U^{-2}$, and its transport is the third bracket; here the same object appears as a conserved flux with the modulus as its density. The identity is verified on a smooth configuration at the level of $10^{-9}$.
 
-**The spacelike branch.** The same three steps apply with $\tilde A_\Phi=\varrho\tilde U\hat u$, and they are longer because the direction $\hat u$ is differentiated as well as the frame. The result has the same shape: one real equation for $\varrho$ with a source quadratic in the frame's connection, and one equation in the traceless part — three real equations — for the frame and the direction together. This article does not display the second in full; it states the structure and records the explicit form as an open item, because the branch is the one where the direction and the boost axis are locked and the two cannot be varied independently.
+**The spacelike branch.** The same three steps apply with $\tilde A_\Phi=\varrho\tilde U\vec u$, and they are longer because the direction $\vec u$ is differentiated as well as the frame. The result has the same shape: one real equation for $\varrho$ with a source quadratic in the frame's connection, and one equation in the traceless part — three real equations — for the frame and the direction together. This article does not display the second in full; it states the structure and records the explicit form as an open item, because the branch is the one where the direction and the boost axis are locked and the two cannot be varied independently.
 
 ## The Lorenz Condition in Polar Variables
 
@@ -263,11 +263,11 @@ $$
 and substituting the word gives, with $c=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ and $s=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$,
 
 $$
-S=\varepsilon\Bigl[c\,\frac{\partial \varrho}{\partial r'_t}-s\,\hat u_{\mathrm b}\cdot\nabla \varrho
-+\tfrac12 rs\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r'_t}-\tfrac12 rc\,\hat u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rpd}}-rs\,\vec\nabla_\Phi\cdot\hat u_{\mathrm b}\Bigr]=0 .
+S=\varepsilon\Bigl[c\,\frac{\partial \varrho}{\partial r'_t}-s\,\vec u_{\mathrm b}\cdot\nabla \varrho
++\tfrac12 rs\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r'_t}-\tfrac12 rc\,\vec u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rpd}}-rs\,\vec\nabla_\Phi\cdot\vec u_{\mathrm b}\Bigr]=0 .
 $$
 
-The display is the divergence of the four-vector written in the word's variables, and nothing more: the first two terms are $\partial_{r'_t}(\varepsilon rc)$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon rs\hat u_{\mathrm b})$. It is one equation on four parameters, and on shell it removes one of them, leaving the three polarizations of the source article's count.
+The display is the divergence of the four-vector written in the word's variables, and nothing more: the first two terms are $\partial_{r'_t}(\varepsilon rc)$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon rs\vec u_{\mathrm b})$. It is one equation on four parameters, and on shell it removes one of them, leaving the three polarizations of the source article's count.
 
 **What it is.** The divergence of the four-potential is a continuity equation outright, because on the timelike branch the four-potential is the current: with $\varrho=\sqrt{-\langle\tilde A_\Phi\rangle_\natural}$ and $u_{\imath}=A_{\imath}/\varrho$ one has $A_{\imath}=\varrho u_{\imath}$ and $S=\sum_{\imath}\partial_{\imath}(ru_{\imath})$, so the Lorenz condition is the conservation of the field's own current in the flow's own density. That reading is [The Spin-One Fluid](the-spin-one-fluid.html)'s, and it is exact.
 
@@ -322,7 +322,7 @@ so the boost is fixed by the amplitude and the whole spacetime dependence sits i
 
 ## Summary
 
-The Proca potential is an element of the material sector, and the material sector's polar word is piecewise. On timelike field values $\tilde A_\Phi=\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ with four parameters and a sign; on spacelike ones $\tilde A_\Phi=\varrho\tilde U_{\Psi,\mathrm b}\hat u$ with four parameters, the boost axis locked to $\hat u$; on lightlike values there is no word. The branches are the two signs of the Minkowski form of the real four-vector, obtained by polar decomposition and not by restricting the eight-parameter Schrödinger word: no central angle makes that word anti-Hermitian except for the rotor $\pm e_t$, at the excluded endpoint of the phase range.
+The Proca potential is an element of the material sector, and the material sector's polar word is piecewise. On timelike field values $\tilde A_\Phi=\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ with four parameters and a sign; on spacelike ones $\tilde A_\Phi=\varrho\tilde U_{\Psi,\mathrm b}\vec u$ with four parameters, the boost axis locked to $\vec u$; on lightlike values there is no word. The branches are the two signs of the Minkowski form of the real four-vector, obtained by polar decomposition and not by restricting the eight-parameter Schrödinger word: no central angle makes that word anti-Hermitian except for the rotor $\pm e_t$, at the excluded endpoint of the phase range.
 
 The logarithmic derivative is $\tilde A_\Phi^{-1}\partial_{\imath}\tilde A_\Phi=\partial_{\imath}\ln \varrho+\Gamma_{\imath}$ with $\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U$, and the central bracket vanishes identically. The Proca equation separates into
 
@@ -348,9 +348,9 @@ with the second in the traceless part; for a fixed axis they reduce to a massive
 | $\tilde F=\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ | Field-strength biquaternion |
 | $\Box_\Phi=\Delta_\Phi-\partial^2/\partial{r'_t}^2$ | d'Alembertian of the corpus |
 | $\partial/\partial R_t=-i\,\partial/\partial r'_t$ | The time-slot derivative |
-| $\tilde U_{\Psi,\mathrm b}$ | Boost, $\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\hat u_{\mathrm b}$ |
-| $\theta_{\mathrm{rpd}}$, $\hat u_{\mathrm b}$ | Rapidity and boost axis |
-| $\hat u$ | Real unit vector, the direction of $\vec A$ on the spacelike branch |
+| $\tilde U_{\Psi,\mathrm b}$ | Boost, $\cosh\frac{\theta_{\mathrm{rpd}}}{2}e_t+i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ |
+| $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$ | Rapidity and boost axis |
+| $\vec u$ | Real unit vector, the direction of $\vec A$ on the spacelike branch |
 | $\varepsilon=\pm1$ | Sign of $a'_t$ on the timelike branch |
 | $\Gamma_{\imath}=\tilde U^{-1}\partial_{\imath}\tilde U$ | Frame bracket, the Maurer–Cartan form |
 | $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ | Lorenz scalar |

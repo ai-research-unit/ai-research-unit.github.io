@@ -97,13 +97,13 @@ $$
 
 The restriction is worth stating plainly: the Proca potential never sits in the nilpotent sector, at any point of any solution. The nilpotent sector is not a rare case here; it is an absent one.
 
-**The idempotent.** The sector's idempotent is $\tilde\Pi_{\mathrm{id}}=\tilde A_\Phi/\eta$. On the light cone put $\hat u=\vec A/a'_t$, which is a unit vector because $\lvert\vec A\rvert=\lvert a'_t\rvert$ and which carries the sign of $a'_t$. Then $\tilde A_\Phi=a'_t\,(ie_t+\hat u)$ and $\eta=2i\,a'_t$, so
+**The idempotent.** The sector's idempotent is $\tilde\Pi_{\mathrm{id}}=\tilde A_\Phi/\eta$. On the light cone put $\vec u=\vec A/a'_t$, which is a unit vector because $\lvert\vec A\rvert=\lvert a'_t\rvert$ and which carries the sign of $a'_t$. Then $\tilde A_\Phi=a'_t\,(ie_t+\vec u)$ and $\eta=2i\,a'_t$, so
 
 $$
-\tilde\Pi_{\mathrm{id}}=\frac{ie_t+\hat u}{2i}=\tfrac12\bigl(e_t-i\hat u\bigr),
+\tilde\Pi_{\mathrm{id}}=\frac{ie_t+\vec u}{2i}=\tfrac12\bigl(e_t-i\vec u\bigr),
 $$
 
-which is Hermitian, idempotent and null. The sector therefore keeps a null direction $\hat u$ and the weight $2i\,a'_t$; the direction is the spatial direction of the potential, and the weight is its scalar part. That is the material-sector form of the Dirac article's "a ray with a direction and a weight".
+which is Hermitian, idempotent and null. The sector therefore keeps a null direction $\vec u$ and the weight $2i\,a'_t$; the direction is the spatial direction of the potential, and the weight is its scalar part. That is the material-sector form of the Dirac article's "a ray with a direction and a weight".
 
 What the boundary is not. It is not a set of measure zero in the field's history. For a solution the local value of the potential moves in $\mathbb{B}_\Phi$, so the sign of the norm is a function of the point, and the boundary is a three-dimensional surface in spacetime whenever the field crosses it. The next sections say which solutions cross it, and the answer is less obvious than it looks.
 
@@ -240,10 +240,10 @@ Why the mass is the switch. At $\nu_m\neq0$ the identity gives $\tilde F_0^2=-4\
 $$
 \tilde A_\Phi=\varepsilon\,i\,r\,\tilde U_{\Psi,\mathrm b}\ \ (\langle\tilde A_\Phi\rangle_\natural<0),
 \qquad
-\tilde A_\Phi=r\,\tilde U_{\Psi,\mathrm b}\,\hat u\ \ (\langle\tilde A_\Phi\rangle_\natural>0),
+\tilde A_\Phi=r\,\tilde U_{\Psi,\mathrm b}\,\vec u\ \ (\langle\tilde A_\Phi\rangle_\natural>0),
 $$
 
-with $r>0$, $\varepsilon=\pm1$, $\tilde U_{\Psi,\mathrm b}$ a boost, and $\hat u$ a real unit vector locked to the direction of $\vec A$. Four parameters on each branch, and no branch on the light cone. The word is not derived here; the polar article derives it, and this article cites it.
+with $r>0$, $\varepsilon=\pm1$, $\tilde U_{\Psi,\mathrm b}$ a boost, and $\vec u$ a real unit vector locked to the direction of $\vec A$. Four parameters on each branch, and no branch on the light cone. The word is not derived here; the polar article derives it, and this article cites it.
 
 **What the codimension explains.** The two branches exist because the failure set is a hypersurface: a connected open set cut by a hypersurface has two sides, and the sign of the norm labels them. On the full algebra the failure set is codimension two, so the complement is connected, and one word suffices there. That is the structural reason the material sector's word is piecewise and the spinor's is not, and it is a fact about the codimension and not about the fields.
 
@@ -251,7 +251,7 @@ The origin of the codimension. The material sector's norm is real, so its zero s
 
 Where the boundary sits for a solution. For a solution, the branch is a spacetime region, and the boundary is the set where the local value is lightlike. By the previous sections, a single massive mode meets it only at its nodes, where the value is the apex and the chart's scale is zero; a single massless longitudinal mode is entirely on it; and a superposition crosses it on surfaces, where the value is lightlike and not zero. The polar article's statement that the chart fails on "a family of three-dimensional surfaces" is therefore the statement about superpositions, and the plane-wave cases are its two extremes.
 
-The scale at the boundary. On the boundary $r=0$, so the scale of the chart vanishes and the direction $\hat u$ survives alone. The apex is the one point where the direction is undetermined as well. The chart therefore loses its scale before it loses its direction, which is the polar article's statement that $r=0$ is only the corner of the failure set.
+The scale at the boundary. On the boundary $r=0$, so the scale of the chart vanishes and the direction $\vec u$ survives alone. The apex is the one point where the direction is undetermined as well. The chart therefore loses its scale before it loses its direction, which is the polar article's statement that $r=0$ is only the corner of the failure set.
 
 ## What Degeneracy Is Not
 
@@ -273,7 +273,7 @@ The degenerate solutions of the biquaternionic Proca equation are the solutions 
 
 The cone of the material sector is one real equation on four real parameters, of dimension three and codimension one, because the carrier is real and its norm is real. That codimension is why the polar word is piecewise: a hypersurface cuts the carrier into the timelike and spacelike halves, and the two branches of the word are those halves.
 
-Every non-zero lightlike potential satisfies $\tilde A_\Phi^2=\eta\tilde A_\Phi$ with $\eta=2i\,a'_t$, so it is in $\Sigma_{01}$ with a purely imaginary weight and the idempotent $\tfrac12(e_t-i\hat u)$. The scalar part of the square is $-((a'_t)^2+\vec A^2)$, so the nilpotent sector meets the material sector only at the apex: the Proca potential is never a nilpotent.
+Every non-zero lightlike potential satisfies $\tilde A_\Phi^2=\eta\tilde A_\Phi$ with $\eta=2i\,a'_t$, so it is in $\Sigma_{01}$ with a purely imaginary weight and the idempotent $\tfrac12(e_t-i\vec u)$. The scalar part of the square is $-((a'_t)^2+\vec A^2)$, so the nilpotent sector meets the material sector only at the apex: the Proca potential is never a nilpotent.
 
 The field strength's carrier is the complex vector part, of six real dimensions and codimension two, and its cone is entirely $\Sigma_{00}$: a pure vector squares to a scalar, so $\Sigma_{01}$ does not meet that carrier. The trace decides both assignments — $2i\,a'_t$ for the potential, zero for the field strength — and the two objects of the Proca field therefore carry one sector each, where the Dirac field carries both in one object.
 
@@ -295,7 +295,7 @@ Degenerate values of the potential therefore arise from superpositions, which cr
 | $\mathcal N$ | The cone $\langle\tilde Q\rangle_\natural=0$, the zero divisors |
 | $\Sigma_{01}$, $\Sigma_{00}$ | The sectors $Q^2=\eta Q$ with $\eta\neq0$, and $Q^2=0$ |
 | $\eta=2Q_t$ | The non-zero eigenvalue of a $\Sigma_{01}$ element |
-| $\tilde\Pi_{\mathrm{id}}=\tilde A_\Phi/\eta$ | The idempotent of a lightlike potential, $\tfrac12(e_t-i\hat u)$ |
+| $\tilde\Pi_{\mathrm{id}}=\tilde A_\Phi/\eta$ | The idempotent of a lightlike potential, $\tfrac12(e_t-i\vec u)$ |
 | $B^2=Q_x^2+Q_y^2+Q_z^2$ | Square of the vector part; $N=Q_t^2+B^2$ |
 | $\tilde P_\Phi=i(\omega/c)e_t+2\pi\vec\nu_\Phi$ | Four-wavevector biquaternion |
 | $\theta_{\mathrm{pwp}}=\omega r'_t/c-2\pi\vec\nu_\Phi\cdot\vec r$ | Plane-wave angle |

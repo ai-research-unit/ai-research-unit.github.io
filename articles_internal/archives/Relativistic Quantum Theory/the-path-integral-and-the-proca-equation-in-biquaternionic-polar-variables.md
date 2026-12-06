@@ -24,10 +24,10 @@ Conventions. The algebra and the pairing are the element companion's. The word i
 $$
 \tilde A_\Phi=\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}\ \ (\langle\tilde A_\Phi\rangle_\natural<0),
 \qquad
-\tilde A_\Phi=\varrho\,\tilde U_{\Psi,\mathrm b}\,\hat u\ \ (\langle\tilde A_\Phi\rangle_\natural>0),
+\tilde A_\Phi=\varrho\,\tilde U_{\Psi,\mathrm b}\,\vec u\ \ (\langle\tilde A_\Phi\rangle_\natural>0),
 $$
 
-with $\varrho>0$, $\varepsilon=\pm1$, $\tilde U_{\Psi,\mathrm b}=\cosh u+i\sinh u\,\hat u_{\mathrm b}$ the boost of rapidity $2u$ about the unit axis $\hat u_{\mathrm b}$, and $\hat u$ a real unit vector. The parameters are $(\varrho,u,\vartheta_1,\vartheta_2)$ on each branch: four for four components. The chart's statements and its two branches are the polar equation article's, and this article cites them rather than deriving them.
+with $\varrho>0$, $\varepsilon=\pm1$, $\tilde U_{\Psi,\mathrm b}=\cosh u+i\sinh u\,\vec u_{\mathrm b}$ the boost of rapidity $2u$ about the unit axis $\vec u_{\mathrm b}$, and $\vec u$ a real unit vector. The parameters are $(\varrho,u,\vartheta_1,\vartheta_2)$ on each branch: four for four components. The chart's statements and its two branches are the polar equation article's, and this article cites them rather than deriving them.
 
 ## The Word of a Value
 
@@ -37,7 +37,7 @@ $$
 (\varepsilon i\varrho\tilde U_{\Psi,\mathrm b})(\varepsilon i\varrho\tilde U_{\Psi,\mathrm b})^{\natural}=\varepsilon^{2}i^{2}\varrho^{2}\tilde U_{\Psi,\mathrm b}\tilde U_{\Psi,\mathrm b}^{\natural}=-\varrho^{2},
 $$
 
-because the boost is a $\natural$-unit. The norm of the spacelike branch is $+\varrho^{2}$, for the same reason with $\hat u\hat u^{\natural}=+1$. Both computations were checked on random values: the timelike branch gave $-0.810000000000$ for $\varrho=0.9$, the spacelike branch $+0.810000000000$, and the anti-Hermiticity $\tilde A_\Phi^{*}+\tilde A_\Phi=0$ held exactly rather than to a tolerance.
+because the boost is a $\natural$-unit. The norm of the spacelike branch is $+\varrho^{2}$, for the same reason with $\vec u\vec u^{\natural}=+1$. Both computations were checked on random values: the timelike branch gave $-0.810000000000$ for $\varrho=0.9$, the spacelike branch $+0.810000000000$, and the anti-Hermiticity $\tilde A_\Phi^{*}+\tilde A_\Phi=0$ held exactly rather than to a tolerance.
 
 The lightlike set is outside both branches and it is of measure zero. Where $\langle\tilde A_\Phi\rangle_\natural=0$ the field is a zero divisor of $\mathbb{B}$ and has no polar reading at all. The set is a cone in four dimensions, so its four-volume is zero and the chart misses nothing that the integral can see. This is the material sector's version of the scalar chart's nodal set, and the mechanism is the same: the excluded set is where the chart's coordinates fail, and it carries no weight.
 
@@ -73,7 +73,7 @@ with $\mathrm{d}\Omega_2$ the measure on the axis's sphere and $\mathrm{d}^{4}A=
 
 The $\varrho^{3}$ was checked pointwise and the checks are exact. The $4\times4$ Jacobian of the timelike chart at three random parameter points matched $\varrho^{3}\sinh^{2}u\,\sin\vartheta$ to a relative $5.6\times10^{-10}$, the residual being the finite difference's step. **Three powers of $\varrho$ against four components: the radial power is the carrier's dimension less one**, because the scale is a radial coordinate and the other three parameters are angles.
 
-The four pieces sum to the Cartesian integral, and the sum was checked twice. In two dimensions, where the chart is the hyperbolic analogue of polar coordinates and the axis is a point, the four pieces — timelike with $\varepsilon=\pm1$, spacelike with $\hat u=\pm\vec e_z$ — reproduce $\pi=\int\!\!\int e^{-(a^{2}+b^{2})}\mathrm{d}a\,\mathrm{d}b$ to a relative $7.5\times10^{-11}$. In four dimensions the two branches reproduce $\pi^{2}/a^{2}=\int\mathrm{d}^{4}A\,e^{-a(a_t'^{2}+\vec A^{2})}$ to $1.6\times10^{-9}$, with the timelike part contributing $1.061070739$ and the spacelike part $4.778931874$ of the total $5.840002613$.
+The four pieces sum to the Cartesian integral, and the sum was checked twice. In two dimensions, where the chart is the hyperbolic analogue of polar coordinates and the axis is a point, the four pieces — timelike with $\varepsilon=\pm1$, spacelike with $\vec u=\pm\vec e_z$ — reproduce $\pi=\int\!\!\int e^{-(a^{2}+b^{2})}\mathrm{d}a\,\mathrm{d}b$ to a relative $7.5\times10^{-11}$. In four dimensions the two branches reproduce $\pi^{2}/a^{2}=\int\mathrm{d}^{4}A\,e^{-a(a_t'^{2}+\vec A^{2})}$ to $1.6\times10^{-9}$, with the timelike part contributing $1.061070739$ and the spacelike part $4.778931874$ of the total $5.840002613$.
 
 The measure does not cancel against the exponent, and the reason is the order in time. The mass term is $\mp\frac12\nu_m^{2}\varrho^{2}$ on the two branches, so it is a function of $\varrho^{2}$ alone, and the radial integral is
 
@@ -136,7 +136,7 @@ The classical field is readable, and it is the saddle. The saddle of the sourced
 
 The kernel is not readable, and the count is the reason. The two-point function $\langle\tilde A_\Phi(x)\tilde A_\Phi(y)\rangle=i \frac{h}{2\pi} P^{-1}(x-y)$ is a bivector-valued distribution: sixteen real components at each pair of points, symmetric in the pair. A bivector is not a four-vector, so the two-branch word has nothing to act on. **The chart's carrier is four; the kernel's carrier is sixteen; the chart cannot be applied to an object that is not in its carrier.**
 
-What can be read is the kernel's action on a fixed direction. For a fixed real unit $\hat e$ the object $P^{-1}\hat e$ is a material-sector element at each point, and the chart reads it. So the chart reads a column of the propagator and not the propagator, and the column is enough for the statements about a source that points one way — the transverse and longitudinal responses, the $1/\nu_m^{2}$ term and its divergence — but not for a statement about the kernel's own structure.
+What can be read is the kernel's action on a fixed direction. For a fixed real unit $\vec u_e$ the object $P^{-1}\vec u_e$ is a material-sector element at each point, and the chart reads it. So the chart reads a column of the propagator and not the propagator, and the column is enough for the statements about a source that points one way — the transverse and longitudinal responses, the $1/\nu_m^{2}$ term and its divergence — but not for a statement about the kernel's own structure.
 
 The propagator's split has a chart reading through the column, and it is the branch's. A transverse source's response is a spacelike-dominated value and a longitudinal source's is not, so the two projector images fall on the two sides of the lightlike cone in the leading case. The chart therefore displays the three–one split as a split between the branches, not as a split of a bivector; the count is the same three plus one, and the presentation is the carrier's.
 
@@ -189,9 +189,9 @@ The divergence's square is a displayed term of the exponent and its saddle is th
 | Symbol | Meaning |
 | --- | --- |
 | $\varrho$ | Scale of the field value; the modulus of the Minkowski square |
-| $u$ | Half the boost's rapidity; $\tilde U_{\Psi,\mathrm b}=\cosh u+i\sinh u\,\hat u_{\mathrm b}$ |
+| $u$ | Half the boost's rapidity; $\tilde U_{\Psi,\mathrm b}=\cosh u+i\sinh u\,\vec u_{\mathrm b}$ |
 | $\varepsilon=\pm1$ | Sign of the scalar potential; a label, not a coordinate |
-| $\hat u$ | Axis of the boost, or the direction of $\vec A$ on the spacelike branch |
+| $\vec u$ | Axis of the boost, or the direction of $\vec A$ on the spacelike branch |
 | $\langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}$ | Timelike branch |
 | $\langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}$ | Spacelike branch |
 | $\mp\frac12\nu_m^{2}\varrho^{2}$ | The mass term; the sign is the branch's |

@@ -13,7 +13,7 @@
 
 With $\tilde A_\Phi=(ia_t^{\prime}e_t+\vec A_0)\cos\theta_{\mathrm{pwp}}$ and $a_t^{\prime}=\vec\nu_\Phi\cdot\vec A_0/\nu_t^{\prime}$, the dispersion relation being $\nu_t^{\prime2}=\nu_\Phi^2+\nu_m^2$, the vector amplitude's three real components determine the scalar amplitude: the solution space at fixed wavevector is three-dimensional.
 
-In the circular basis $\varepsilon_{\mathrm{fop},\pm}=(\hat e_1\pm i\hat e_2)/\sqrt2$ with $\hat\nu_\Phi\times\varepsilon_{\mathrm{fop},\pm}=\mp i\varepsilon_{\mathrm{fop},\pm}$, the decomposition $\vec A_0=A_+\varepsilon_{\mathrm{fop},+}+A_-\varepsilon_{\mathrm{fop},-}+A_L\hat\nu_\Phi$ has all three coefficients free — the whole difference from the massless case, where the Lorenz condition degenerates to $\vec\nu_\Phi\cdot\vec A_0=0$ and removes $A_L$. The two circular states are the helicity eigenstates; the third is longitudinal.
+In the circular basis $\varepsilon_{\mathrm{fop},\pm}=(\vec u_{e,1}\pm i\vec u_{e,2})/\sqrt2$ with $\vec u_{\nu,\Phi}\times\varepsilon_{\mathrm{fop},\pm}=\mp i\varepsilon_{\mathrm{fop},\pm}$, the decomposition $\vec A_0=A_+\varepsilon_{\mathrm{fop},+}+A_-\varepsilon_{\mathrm{fop},-}+A_L\vec u_{\nu,\Phi}$ has all three coefficients free — the whole difference from the massless case, where the Lorenz condition degenerates to $\vec\nu_\Phi\cdot\vec A_0=0$ and removes $A_L$. The two circular states are the helicity eigenstates; the third is longitudinal.
 
 ### 2. Both chiral coordinates are nonzero, parallel, and separated by the mass
 
@@ -23,7 +23,7 @@ $$
 \vec N=\Bigl(1+\sigma\frac{ck_\Phi}{\omega}\Bigr)\vec E,\qquad \vec N^*=\Bigl(1-\sigma\frac{ck_\Phi}{\omega}\Bigr)\vec E ,
 $$
 
-with weights $1\pm ck_\Phi/\omega$; for the longitudinal state $\vec B=0$ and $\vec N=\vec N^*=\vec E=\frac{4\pi^2\nu_m^2}{\omega}A_L\hat\nu_\Phi\sin\theta_{\mathrm{pwp}}$.
+with weights $1\pm ck_\Phi/\omega$; for the longitudinal state $\vec B=0$ and $\vec N=\vec N^*=\vec E=\frac{4\pi^2\nu_m^2}{\omega}A_L\vec u_{\nu,\Phi}\sin\theta_{\mathrm{pwp}}$.
 
 Three statements follow. First, both coordinates are nonzero for every massive mode, since $ck_\Phi/\omega=2\pi\nu_\Phi/\sqrt{4\pi^2\nu_\Phi^2+4\pi^2\nu_m^2}<1$ for every $\nu_m>0$. Second, the two coordinates are parallel: the weights are real, so both are multiples of the same $\vec E$, and $\vec N\cdot\vec N=I_1+2icI_2=I_1$ is real, so $\vec N$ has a definite phase. Third, the mass measures the distance from purity:
 
@@ -39,7 +39,7 @@ In the algebra's letters the two chiral coordinates are the two projections, the
 
 The two projectors are built from the Hodge dual, and the dual's eigenspaces at a given wavevector are spanned by the two circular directions: the two circular states are the split's two halves, one each; the third state is the direction the halves are transverse to, and neither projector has an image along it.
 
-It is tempting to read the three states as two transverse plus one the split should also carry, but the split decomposes the field strength, and the longitudinal field strength is a pure electric vector along $\hat\nu_\Phi$ — the split classifies transverse polarization content, which is why $(1,0)$ and $(0,1)$ are exactly the two circular polarizations.
+It is tempting to read the three states as two transverse plus one the split should also carry, but the split decomposes the field strength, and the longitudinal field strength is a pure electric vector along $\vec u_{\nu,\Phi}$ — the split classifies transverse polarization content, which is why $(1,0)$ and $(0,1)$ are exactly the two circular polarizations.
 
 The structural reason is the carriers: the potential is a four-vector, whose rotation representation is $1\oplus0$ — three vector components plus a scalar — while the field strength carries the $(1,0)\oplus(0,1)$ pair; the counts differ because the objects differ.
 
@@ -51,7 +51,7 @@ Quantified: $\rho=0$ exactly at $\nu_m=0$, $\rho=\frac13$ at $\omega=2ck_\Phi$ (
 
 ### 5. The rest frame, and what this says about the programme
 
-At $\vec\nu_\Phi=0$, $\omega=ck_m$, so $ck_\Phi/\omega=0$ and both weights are $1$: $\vec N=\vec N^*=\vec E$ for every state, the three states being the three directions of $\vec A_0$. Helicity is undefined there: it is the projection of spin on momentum, and with $\vec\nu_\Phi=0$ there is no axis to project on, so the circular and longitudinal states are not distinguished by any rotation-invariant label. A boost along $\hat\nu_\Phi$ carries the triplet into the triplet, turning "the third component" into the longitudinal state. Consistency check: with $\gamma=\omega/(ck_m)$ and $\gamma\beta=ck_\Phi/(ck_m)$ one has $ck_\Phi/\omega=\beta$, so the weights are $1\pm\beta$ and the ratio $(1-\beta)/(1+\beta)$.
+At $\vec\nu_\Phi=0$, $\omega=ck_m$, so $ck_\Phi/\omega=0$ and both weights are $1$: $\vec N=\vec N^*=\vec E$ for every state, the three states being the three directions of $\vec A_0$. Helicity is undefined there: it is the projection of spin on momentum, and with $\vec\nu_\Phi=0$ there is no axis to project on, so the circular and longitudinal states are not distinguished by any rotation-invariant label. A boost along $\vec u_{\nu,\Phi}$ carries the triplet into the triplet, turning "the third component" into the longitudinal state. Consistency check: with $\gamma=\omega/(ck_m)$ and $\gamma\beta=ck_\Phi/(ck_m)$ one has $ck_\Phi/\omega=\beta$, so the weights are $1\pm\beta$ and the ratio $(1-\beta)/(1+\beta)$.
 
 For the massless sector the split is the helicity classification and that is enough: the two halves are the two helicities, the redundancy removes the third direction, and the two triplets are exactly the two physical states. For the massive sector the split classifies two of the three states and is blind to the third, and the blindness is structural: the third state is the potential's scalar admixture made physical by the mass, while the split acts on the field strength.
 

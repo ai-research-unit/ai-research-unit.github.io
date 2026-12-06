@@ -9,7 +9,7 @@ The Dirac operator is mixed in position space and pure in momentum space, and th
 
 Under the transform the separation is a multiplication by one central $i$. The symbol rule of *Derivatives, Fields and Transforms* sends $\partial/\partial R_{\imath}$ to $2\pi\rho\,\omega_{\imath}$ with $\rho=i$, so the gradient becomes $2\pi i\tilde\Upsilon_\Phi$ and its conjugate $2\pi i\tilde\Upsilon_\Phi^{\natural}$. Multiplication by the central $i$ carries an anti-Hermitian element to a Hermitian one. The momentum-space operator is therefore Hermitian-valued everywhere, and the mixed character of the position-space operator is gone.
 
-Three statements organise the article. The light cone is exactly the locus of idempotent momenta, and the idempotent it produces is $\tfrac12(e_t-i\hat n\cdot\vec e)$ with $\hat n$ the momentum's direction; the two signs of $\hat n$ are the two massless ideals. The transform preserves the Hermitian form and breaks the quaternionic norm, so the indefinite quadratic structure survives on the symbol as a level set and not on fields as a norm. And the mechanism behind both is one coefficient: the sector change from $\mathbb{B}_\Phi$ to $\mathbb{B}_\Psi$ is the $i$ in the multiplier, never a change in the image of a function.
+Three statements organise the article. The light cone is exactly the locus of idempotent momenta, and the idempotent it produces is $\tfrac12(e_t-i\vec u_n\cdot\vec e)$ with $\vec u_n$ the momentum's direction; the two signs of $\vec u_n$ are the two massless ideals. The transform preserves the Hermitian form and breaks the quaternionic norm, so the indefinite quadratic structure survives on the symbol as a level set and not on fields as a norm. And the mechanism behind both is one coefficient: the sector change from $\mathbb{B}_\Phi$ to $\mathbb{B}_\Psi$ is the $i$ in the multiplier, never a change in the image of a function.
 
 The denial is stated once, here. The transform acts on $\mathbb{B}$-valued functions and returns $\mathbb{B}$-valued functions. A $\mathbb{B}_\Phi$-valued field does not become $\mathbb{B}_\Psi$-valued. Every sector flip below is a statement about the coefficient of one multiplier, and none is a statement about a function.
 
@@ -86,12 +86,12 @@ The right side is the interval: it vanishes exactly where the norm $\tilde\Upsil
 Divide by the temporal part and the wave-number element becomes a projector. Put
 
 $$
-\tilde\Pi_{\mathrm{id}}=\frac{\tilde\Upsilon_\Phi}{2i2\pi\nu_t'}=\tfrac12\bigl(e_t-i\hat n\cdot\vec e\bigr),
+\tilde\Pi_{\mathrm{id}}=\frac{\tilde\Upsilon_\Phi}{2i2\pi\nu_t'}=\tfrac12\bigl(e_t-i\vec u_n\cdot\vec e\bigr),
 \qquad
-\hat n=\frac{2\pi\vec\nu_\Phi}{2\pi\nu_t'},
+\vec u_n=\frac{2\pi\vec\nu_\Phi}{2\pi\nu_t'},
 $$
 
-where $\hat n$ is a real unit vector on the cone. The defect of idempotency is the interval, in closed form:
+where $\vec u_n$ is a real unit vector on the cone. The defect of idempotency is the interval, in closed form:
 
 $$
 \tilde\Pi_{\mathrm{id}}^{2}-\tilde\Pi_{\mathrm{id}}=-\frac{\nu_t'{}^{2}-\nu_{\Phi}^{2}}{4\nu_t'{}^{2}}\,e_t .
@@ -103,10 +103,10 @@ The computation is one line from the identity above, and the check covered five 
 
 ### The Two Signs of the Direction
 
-The other sign of $\hat n$ is the other projector, and the two are orthogonal.
+The other sign of $\vec u_n$ is the other projector, and the two are orthogonal.
 
 $$
-\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\hat n\cdot\vec e\bigr),
+\tilde\Pi_{\mathrm{id},\pm}=\tfrac12\bigl(e_t\pm i\vec u_n\cdot\vec e\bigr),
 \qquad
 \tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0,
 \qquad
@@ -121,7 +121,7 @@ with the product checked at $5.6\times10^{-17}$ over the same five momenta. The 
 
 ### The Two Massless Ideals
 
-The two members of the pair annihilate the two complementary ideals. With $\hat n$ the direction of $\vec\nu_\Phi$,
+The two members of the pair annihilate the two complementary ideals. With $\vec u_n$ the direction of $\vec\nu_\Phi$,
 
 $$
 \tilde\Upsilon_\Phi=2i\nu_t'\,\tilde\Pi_{\mathrm{id},-},
@@ -148,7 +148,7 @@ The other form is not preserved, and its failure is not a normalization. The sca
 The numbers are unambiguous. On the same 64 samples the summed scalar part of the quaternionic norm went from $-16.861768-42.722374\,i$ in position space to $-15.112387-17.526486\,i$ in momentum space: the real part moved by a tenth and the imaginary part changed by more than a factor of two. For a field with real coefficients the failure is starkest, because the quaternionic norm is then real and the transform's value is not. One 64-sample real field gave $56.651597$ before the transform and $-6.686526$ after, and the exact identity behind the number is
 
 $$
-\sum_{\imath}\hat c_{\imath}^{2}=\sum_n c_nc_{-n},
+\sum_{\imath}\mathcal F[c]_{\imath}^{2}=\sum_n c_nc_{-n},
 $$
 
 which held to $1.6\times10^{-13}$. **The transform of the norm is the reflected overlap of the field with itself**, not the norm, and the two agree only for a field symmetric under reflection.
@@ -193,9 +193,9 @@ Two adjacent questions belong to other articles. A symbol that depends on positi
 
 In position space the Dirac operator is mixed: the gradient is anti-Hermitian and the mass coefficient is Hermitian, and the two stand in one pair with opposite characters. Under the transform each derivative becomes multiplication by the central $i$ times the wave-number element, and multiplication by $i$ carries the anti-Hermitian symbol to a Hermitian one. The momentum-space operator is therefore Hermitian in every entry, and that is what a pure $\mathbb{B}_\Psi$ symbol means.
 
-The light cone is exactly the locus where $\tilde\Upsilon_\Phi/(2i\nu_t')$ is idempotent. The defect of idempotency is $-\frac{\nu_t'{}^{2}-\nu_{\Phi}^{2}}{4\nu_t'{}^{2}}e_t$, a central multiple of the interval, and on the cone the projector is $\tfrac12(e_t-i\hat n\cdot\vec e)$ of trace one, with the other sign of $\hat n$ giving the orthogonal partner. The two members of the massless pair have the two complementary minimal left ideals for their solution spaces, and the sign of the momentum's direction selects which is which.
+The light cone is exactly the locus where $\tilde\Upsilon_\Phi/(2i\nu_t')$ is idempotent. The defect of idempotency is $-\frac{\nu_t'{}^{2}-\nu_{\Phi}^{2}}{4\nu_t'{}^{2}}e_t$, a central multiple of the interval, and on the cone the projector is $\tfrac12(e_t-i\vec u_n\cdot\vec e)$ of trace one, with the other sign of $\vec u_n$ giving the orthogonal partner. The two members of the massless pair have the two complementary minimal left ideals for their solution spaces, and the sign of the momentum's direction selects which is which.
 
-The transform preserves the Hermitian form, by Plancherel, and breaks the quaternionic norm, whose scalar part is a holomorphic quadratic form: the summed scalar part of the norm of a real 64-sample field went from $56.651597$ to $-6.686526$, with the exact identity $\sum_{\imath}\hat c_{\imath}^{2}=\sum_nc_nc_{-n}$ holding to $1.6\times10^{-13}$. So the indefinite quadratic structure lives on the symbol, where it is a level set: the Dirac shell is the level $-\nu_m^{2}$, and at $\nu_m=0$ that level set is the idempotent variety.
+The transform preserves the Hermitian form, by Plancherel, and breaks the quaternionic norm, whose scalar part is a holomorphic quadratic form: the summed scalar part of the norm of a real 64-sample field went from $56.651597$ to $-6.686526$, with the exact identity $\sum_{\imath}\mathcal F[c]_{\imath}^{2}=\sum_nc_nc_{-n}$ holding to $1.6\times10^{-13}$. So the indefinite quadratic structure lives on the symbol, where it is a level set: the Dirac shell is the level $-\nu_m^{2}$, and at $\nu_m=0$ that level set is the idempotent variety.
 
 ## Summary of Notation
 
@@ -205,13 +205,13 @@ The transform preserves the Hermitian form, by Plancherel, and breaks the quater
 | $2\pi i\tilde\Upsilon_\Phi$ | The symbol of the gradient; Hermitian, in $\mathbb{B}_\Psi$ |
 | $\mathcal{D}(\tilde\Upsilon_\Phi)$ | The pair's symbol; every entry Hermitian |
 | $\tilde\Upsilon_\Phi^{2}-2i\nu_t'\tilde\Upsilon_\Phi=(\nu_t'{}^{2}-\nu_{\Phi}^{2})e_t$ | The identity that holds on the light cone only |
-| $\tilde\Pi_{\mathrm{id}}=\tilde\Upsilon_\Phi/(2i2\pi\nu_t')=\tfrac12(e_t-i\hat n\cdot\vec e)$ | The idempotent of a null momentum; rank one |
+| $\tilde\Pi_{\mathrm{id}}=\tilde\Upsilon_\Phi/(2i2\pi\nu_t')=\tfrac12(e_t-i\vec u_n\cdot\vec e)$ | The idempotent of a null momentum; rank one |
 | $\tilde\Pi_{\mathrm{id}}^{2}-\tilde\Pi_{\mathrm{id}}=-\frac{\nu_t'{}^{2}-\nu_{\Phi}^{2}}{4\nu_t'{}^{2}}e_t$ | The defect off the cone; the interval |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\hat n\cdot\vec e)$ | The two orthogonal projectors; $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ |
+| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_n\cdot\vec e)$ | The two orthogonal projectors; $\tilde\Pi_{\mathrm{id},+}\tilde\Pi_{\mathrm{id},-}=0$ |
 | $\tilde\Upsilon_\Phi=2i\nu_t'\tilde\Pi_{\mathrm{id},-}$, $\tilde\Upsilon_\Phi^{\natural}=2i\nu_t'\tilde\Pi_{\mathrm{id},+}$ | The two massless members |
 | $\int\mathrm{Sc}(f^{*}g)$ | The Hermitian form; preserved by the transform |
 | $\mathrm{Sc}(ff^{\natural})=\sum_\alpha c_\alpha^{2}$ | The quaternionic norm's scalar part; not preserved |
-| $\sum_{\imath}\hat c_{\imath}^{2}=\sum_nc_nc_{-n}$ | What the transform makes of it; the reflected overlap |
+| $\sum_{\imath}\mathcal F[c]_{\imath}^{2}=\sum_nc_nc_{-n}$ | What the transform makes of it; the reflected overlap |
 | $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\nu_t'{}^{2}+\nu_{\Phi}^{2}$ | The indefinite form on the symbol; level sets are shells |
 | $\mathrm{Sc}(\tilde\Upsilon_\Phi^{*}\tilde\Upsilon_\Phi)=\nu_t'{}^{2}+\nu_{\Phi}^{2}$ | The positive form on the symbol; level sets are spheres |
 

@@ -191,7 +191,7 @@ In position space the stationary phase of the Fourier integral puts the momentum
 
 The rotor of the kernel is the spin transport, and the statement needs its scope fixed, because the free case is the one that tests it.
 
-The companion's integral carries the spin factor $\mathcal{F}[x]$, the integral over the odd variables. It is an element of $\mathbb{B}$, and order by order it is a path-ordered product of the elements at the successive points of the worldline. Its classical value, at the stationary path, is invertible: the transport along that path. In the polar reading that unit has a word, and its rotor is the rotation of the spin frame, $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ carried from $x_i$ to $x_f$. In the semiclassical limit it is the rotor that the variational companion's transport equation generates along the classical path, and that is the path-integral form of the variational statement that the rotor is carried.
+The companion's integral carries the spin factor $\mathcal{F}[x]$, the integral over the odd variables. It is an element of $\mathbb{B}$, and order by order it is a path-ordered product of the elements at the successive points of the worldline. Its classical value, at the stationary path, is invertible: the transport along that path. In the polar reading that unit has a word, and its rotor is the rotation of the spin frame, $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ carried from $x_i$ to $x_f$. In the semiclassical limit it is the rotor that the variational companion's transport equation generates along the classical path, and that is the path-integral form of the variational statement that the rotor is carried.
 
 **The free case tests the claim and narrows it.** In the free case the spin factor is the unit, with no generator inserted, so the transport is trivial. The exact free kernel's word nevertheless has a non-trivial rotor: a $\pi$ rotation about the boost axis, checked to $10^{-15}$ on one hundred boosts. The two statements are consistent and they are not the same statement. The transport is what the integrand carries; the reversal is what the numerator carries; and in the free case the second is not the first. A reader who identifies the kernel's rotor with the transport without qualification is wrong in the free case, and this article says so rather than smoothing it.
 
@@ -307,7 +307,7 @@ None of this is a new integral. It is the companion's integral read in the coord
 | $\tilde R_\Phi=ir'_{t}e_t+\vec r$ | Material position |
 | $\langle\tilde R_\Phi\rangle_{\natural}=-{r'_{t}}^{2}+|\vec r|^{2}$ | Interval of the material sector |
 | $d$ | Number of integrated directions in the Fresnel integral |
-| $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction carried by the rotor |
+| $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction carried by the rotor |
 
 ## Further Reading
 

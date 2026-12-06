@@ -5,7 +5,7 @@
 
 **Claim.** Varying the Proca polar action gives four Euler–Lagrange equations, none of which is a fluid coordinate's equation: continuity is the divergence across all four — the identity that the divergence of an antisymmetric field strength vanishes, which is the Lorenz condition, and since the field is the current $A_\imath=\varrho u_\imath$ it is the continuity equation — while the Euler equation is the projection transverse to the flow, and the mass term alone yields the stiff equation of state $\epsilon=p=\frac12m^2\varrho^2$.
 
-**Symbols:** $\tilde A_\Phi=\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ the timelike branch with $\varrho>0$ the scale, $\varepsilon=\pm1$ the branch label, $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rpd}}$ about unit axis $\hat u_{\mathrm b}$; $u_\imath$ the unit four-velocity; $A_\imath=\varrho u_\imath$; $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $F_{\mathrm{gco}}=r\Omega+dr\wedge u$ the field strength in the chart; $\nu_m=mc/h$; $m^2$ the mass-squared; $\epsilon$ energy density and $p$ pressure; $\gamma$ the Lorentz factor.
+**Symbols:** $\tilde A_\Phi=\varepsilon i\varrho\tilde U_{\Psi,\mathrm b}$ the timelike branch with $\varrho>0$ the scale, $\varepsilon=\pm1$ the branch label, $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rpd}}$ about unit axis $\vec u_{\mathrm b}$; $u_\imath$ the unit four-velocity; $A_\imath=\varrho u_\imath$; $S=\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi)$ the divergence; $F_{\mathrm{gco}}=r\Omega+dr\wedge u$ the field strength in the chart; $\nu_m=mc/h$; $m^2$ the mass-squared; $\epsilon$ energy density and $p$ pressure; $\gamma$ the Lorentz factor.
 
 ## The Load-Bearing Ideas
 

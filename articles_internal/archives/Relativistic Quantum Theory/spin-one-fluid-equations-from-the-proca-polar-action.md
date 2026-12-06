@@ -24,10 +24,10 @@ The conventions are the polar companion's, restated so that every sign is checka
 $$
 \tilde A_\Phi=\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}\quad(\langle\tilde A_\Phi\rangle_\natural<0),
 \qquad
-\tilde A_\Phi=\varrho\,\tilde U_{\Psi,\mathrm b}\,\hat u\quad(\langle\tilde A_\Phi\rangle_\natural>0),
+\tilde A_\Phi=\varrho\,\tilde U_{\Psi,\mathrm b}\,\vec u\quad(\langle\tilde A_\Phi\rangle_\natural>0),
 $$
 
-with $\varrho>0$, $\varepsilon=\pm1$, and $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rpd}}$ about the unit axis $\hat u_{\mathrm b}$. The branch followed here is the timelike one; the spacelike branch is named where it matters.
+with $\varrho>0$, $\varepsilon=\pm1$, and $\tilde U_{\Psi,\mathrm b}$ the boost of rapidity $\theta_{\mathrm{rpd}}$ about the unit axis $\vec u_{\mathrm b}$. The branch followed here is the timelike one; the spacelike branch is named where it matters.
 
 The letters. The measure is $\mathrm{d}^{4}r$, $\partial/\partial R_t=-i\,\partial/\partial r'_t$, $\Box_\Phi=\Delta_\Phi-\partial^{2}/\partial r^{\prime 2}_{t}$, and $\nu_m=\frac{mc}{h}$. The fluid's velocity is the unit four-vector $u_{\imath}$, the field is $A_{\imath}=\varrho u_{\imath}$, and the derivative of the direction is $\Omega_{\imath\jmath}=D_{\imath}u_{\jmath}-D_{\jmath}u_{\imath}$ with $D$ the projected gradient. The field strength splits algebraically,
 
@@ -152,7 +152,7 @@ The Proca polar action varies into four equations, and the fluid's two are the d
 | --- | --- |
 | $\tilde A_\Phi$ | the field, an anti-Hermitian material element |
 | $\varrho>0$, $\varepsilon=\pm1$ | modulus and branch sign |
-| $\tilde U_{\Psi,\mathrm b}$ | boost of rapidity $\theta_{\mathrm{rpd}}$ about $\hat u_{\mathrm b}$ |
+| $\tilde U_{\Psi,\mathrm b}$ | boost of rapidity $\theta_{\mathrm{rpd}}$ about $\vec u_{\mathrm b}$ |
 | $A_{\imath}=\varrho u_{\imath}$ | the field as density times unit flow |
 | $\Omega_{\imath\jmath}=D_{\imath}u_{\jmath}-D_{\jmath}u_{\imath}$ | derivative of the direction |
 | $F_{\mathrm{gco}}=r\Omega+\mathrm{d}r\wedge u$ | the algebraic split of the field strength |

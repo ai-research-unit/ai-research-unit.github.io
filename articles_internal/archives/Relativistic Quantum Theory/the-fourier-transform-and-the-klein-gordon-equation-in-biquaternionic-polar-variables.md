@@ -69,18 +69,18 @@ What the finding does not say. It does not say that the phase of a general field
 Finding 2. For a field $\varrho\,e^{-i\theta}$ with $\theta$ linear, the transform is the transform of $\varrho$ translated by the wave number:
 
 $$
-\mathcal{F}\bigl[\varrho\,e^{-i\theta}\bigr](k)=\hat r\,(k-k_\theta).
+\mathcal{F}\bigl[\varrho\,e^{-i\theta}\bigr](k)=\vec u_r\,(k-k_\theta).
 $$
 
 The proof is the shift rule and nothing else. Multiplication by a unit-modulus exponential of a linear phase is a translation of the transform's argument, so the exponential moves the support and the amplitude multiplies it. The convolution form is the general statement; the translation is the linear-phase case, and the linear-phase case is the one a mode is defined in.
 
-The identity is measured, and the measurement is a convolution check. For a Gaussian amplitude of width $0.6$ multiplied by a linear phase, the transform of the product equalled the transform of the amplitude alone shifted by the wave number, to $2.6\times10^{-16}$ of the peak. The coefficient at the peak equalled $\hat r(0)$, which is the mean of $\varrho$, at $0.239365$ — the amplitude's mean and not its maximum, as the shift rule requires.
+The identity is measured, and the measurement is a convolution check. For a Gaussian amplitude of width $0.6$ multiplied by a linear phase, the transform of the product equalled the transform of the amplitude alone shifted by the wave number, to $2.6\times10^{-16}$ of the peak. The coefficient at the peak equalled $\vec u_r(0)$, which is the mean of $\varrho$, at $0.239365$ — the amplitude's mean and not its maximum, as the shift rule requires.
 
 The counts are the same counts, and that is the article's structural point. On a grid of $128$ samples the occupied count of the transform of $\varrho\,e^{-i\theta}$ matched the occupied count of the transform of $\varrho$ alone in every case tried: $1$ for a constant amplitude, $2$ for $\cos$, $49$ for a Gaussian of width $0.3$, and $128$ for a Gaussian of width $1.2$. The phase does not appear in the count.
 
-**So a symbol exists for the polar theory exactly when the amplitude is constant.** A symbol is a single coefficient at a single wave number; by the shift rule the coefficients of the transform are the coefficients of $\hat r$, moved; those coefficients are one number at one point exactly when $\hat r$ is a delta, which is exactly when $\varrho$ is constant. The condition is on $\varrho$ and not on $\theta$, and it is the polar form's version of the constant-coefficient licence that the element form states as a hypothesis about $\tilde M$.
+**So a symbol exists for the polar theory exactly when the amplitude is constant.** A symbol is a single coefficient at a single wave number; by the shift rule the coefficients of the transform are the coefficients of $\vec u_r$, moved; those coefficients are one number at one point exactly when $\vec u_r$ is a delta, which is exactly when $\varrho$ is constant. The condition is on $\varrho$ and not on $\theta$, and it is the polar form's version of the constant-coefficient licence that the element form states as a hypothesis about $\tilde M$.
 
-The reading of the word changes with the count. For a constant amplitude the central word has one free entry, the phase, and the transform reads it exactly through its gradient. For a varying amplitude the word has two, and the transform reads $\hat r$, which is a function and not a number. **The amplitude is the only entry of the word that a transform cannot represent by a label.**
+The reading of the word changes with the count. For a constant amplitude the central word has one free entry, the phase, and the transform reads it exactly through its gradient. For a varying amplitude the word has two, and the transform reads $\vec u_r$, which is a function and not a number. **The amplitude is the only entry of the word that a transform cannot represent by a label.**
 
 A constant amplitude is where the two readings meet. In the element form the free theory is the case of a central coefficient, and its plane waves have a constant amplitude; in the polar form the constant amplitude is exactly the condition under which the transform is a single mode. The two descriptions agree there, and they part company as soon as either the coefficient or the amplitude varies.
 
@@ -150,7 +150,7 @@ Where the symbol fails the amplitude equation carries $\Box_\Phi \varrho/\varrho
 | $\tilde\nabla_\Phi S_{\tilde\Xi}=\tilde P_\Phi=h\,\tilde\Upsilon_\Phi$ | The parent's seed: the gradient of the action is the four-momentum |
 | $\theta_{\mathrm{pwp}}=\mathrm{Sc}(\tilde\Upsilon_\Phi\tilde R_\Phi^\natural)$ | The transform's angle; equal to $\frac{2\pi S_{\tilde\Xi}}{h}$ |
 | $\varrho$ | The amplitude; the only entry that spreads the support |
-| $\hat r(k-k_\theta)$ | The transform of $\varrho\,e^{-i\theta}$; a translated amplitude transform |
+| $\vec u_r(k-k_\theta)$ | The transform of $\varrho\,e^{-i\theta}$; a translated amplitude transform |
 | $\Box_\Phi \varrho/\varrho$ | The quantum potential; the residue of the missing symbol |
 | $\langle\tilde\Upsilon_\Phi\rangle_\natural=-4\pi^{2}\nu_m^{2}+\Box_\Phi \varrho/\varrho$ | The amplitude equation as a shifted dispersion relation |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | The density; the transport equation's quadratic term |

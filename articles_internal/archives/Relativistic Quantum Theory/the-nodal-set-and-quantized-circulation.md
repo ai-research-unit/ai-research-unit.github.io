@@ -111,7 +111,7 @@ The sign of the charge is the orientation of the loop and nothing else. Reversin
 
 ### The current is regular where the velocity is not
 
-The velocity diverges at the node and the current does not, because the density vanishes faster. With a phase winding $n$ the gradient of the phase is $\vec\nabla_\Phi\theta_{\mathrm{phs}}=n\,\hat{\omicron_{\mathrm{azi}}}/r$ in cylindrical coordinates about the axis, so the velocity's magnitude is
+The velocity diverges at the node and the current does not, because the density vanishes faster. With a phase winding $n$ the gradient of the phase is $\vec\nabla_\Phi\theta_{\mathrm{phs}}=n\,\vec u_{\mathrm{azi}}/r$ in cylindrical coordinates about the axis, so the velocity's magnitude is
 
 $$
 \lvert\vec v\rvert=\frac{h\lvert n\rvert}{2\pi m\,r},
@@ -167,7 +167,7 @@ $$
 \tilde\Xi=f(r)\,e^{in\omicron_{\mathrm{ang}}}\,e^{-ik_t r'_t}\,e_t
 $$
 
-with $f$ real and positive away from the axis, $r$ the distance from the axis, $\omicron_{\mathrm{ang}}$ the angle about it and $\nu_t$ the temporal wave number of the ansatz, the energy being $E=\frac{h}{2\pi} c\,2\pi\nu_t$. The action is $S_{\tilde\Xi}=\frac{h}{2\pi}(n\omicron_{\mathrm{ang}}-2\pi\nu_t r'_t)$, so $\vec\nabla_\Phi S_{\tilde\Xi}=\frac{h}{2\pi} n\,\hat{\omicron_{\mathrm{azi}}}/r$ and $\partial S_{\tilde\Xi}/\partial r'_t=-h\,2\pi\nu_t$.
+with $f$ real and positive away from the axis, $r$ the distance from the axis, $\omicron_{\mathrm{ang}}$ the angle about it and $\nu_t$ the temporal wave number of the ansatz, the energy being $E=\frac{h}{2\pi} c\,2\pi\nu_t$. The action is $S_{\tilde\Xi}=\frac{h}{2\pi}(n\omicron_{\mathrm{ang}}-2\pi\nu_t r'_t)$, so $\vec\nabla_\Phi S_{\tilde\Xi}=\frac{h}{2\pi} n\,\vec u_{\mathrm{azi}}/r$ and $\partial S_{\tilde\Xi}/\partial r'_t=-h\,2\pi\nu_t$.
 
 The transport equation is satisfied identically. It reads $\vec\nabla_\Phi\cdot(\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi})-\partial(\rho_{\mathrm{num}}\partial S_{\tilde\Xi}/\partial r'_t)/\partial r'_t=0$; the first term is the divergence of a purely azimuthal field whose magnitude depends on $r$ alone, and the second is the time derivative of a quantity that does not depend on time. Both vanish.
 

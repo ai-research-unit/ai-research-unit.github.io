@@ -248,4 +248,3 @@ absent, and the absence is the content.
 - [The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves](../articles_physics/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves.html). What the corner leaves instead of a correction.
 - [The Zero Coefficient: Why the Free Layer Has No Beta Function](../articles_physics/the-zero-coefficient-why-the-free-layer-has-no-beta-function.html). The other parameter that is zero by absence.
 - [Origin of the Model: The De-Gauging](../articles_physics/origin-of-the-model-the-de-gauging.html). The move that removed the couplings and kept the masses.
-- [The Three Scales: $c$, $\hbar$ and $k_B$ as the Three Continuations](../articles_physics/the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html). Why the constant is a unit and not a coefficient.

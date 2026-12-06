@@ -62,7 +62,7 @@ The identity is not restricted to linear phases; only the point support is. For 
 A phase is a translation, and that is the identity in its most useful form. For a linear angle $\theta$,
 
 $$
-\mathcal{F}\bigl[e^{i\theta}f\bigr](\omega)=\hat f\bigl(\omega-\vec\nabla_\Phi\theta\bigr),
+\mathcal{F}\bigl[e^{i\theta}f\bigr](\omega)=\mathcal F[f]\bigl(\omega-\vec\nabla_\Phi\theta\bigr),
 $$
 
 so multiplying by a phase moves the support by the phase gradient and changes nothing else. The check used 64 samples with $m=7$: the two sides agreed to $1.1\times10^{-14}$, and the coefficient that had stood at index $0$ with modulus $0.087043$ stood at index $7$ with the same modulus. **The action's phase becomes a place, and a place carries no phase.** §*The Cross-Check with the Polar Path Integral* is this sentence applied to the kernel.
@@ -89,9 +89,9 @@ For one mode the momentum-space object is a point and a density. A free solution
 
 The mode's own word has four factors, and they are constants. The amplitude $\tilde\Xi_{0}$ can be written in the complete polar decomposition like any other $N$-regular element, and its scale, angle, rapidity and rotor are numbers of the mode. None of them depends on the wave number, because there is only one wave number per mode. So the four factors have not been traded for four momentum-space functions; they have become four constants attached to a point.
 
-What is momentum-dependent is the support and its direction. The support point $\tilde\Upsilon_\Phi$ carries the frequency and the wave vector. Its direction $\hat n=2\pi\vec\nu_\Phi/\nu_t'$ is the only other data the point carries, and on the massless shell it is the data that divides the cone into the two idempotents: $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\hat n\cdot\vec e)$. *The Fourier Transform and the Dirac Equation in Biquaternionic Form* proves that these are the two massless ideals, and the sign of $\hat n$ is what selects between them.
+What is momentum-dependent is the support and its direction. The support point $\tilde\Upsilon_\Phi$ carries the frequency and the wave vector. Its direction $\vec u_n=2\pi\vec\nu_\Phi/\nu_t'$ is the only other data the point carries, and on the massless shell it is the data that divides the cone into the two idempotents: $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_n\cdot\vec e)$. *The Fourier Transform and the Dirac Equation in Biquaternionic Form* proves that these are the two massless ideals, and the sign of $\vec u_n$ is what selects between them.
 
-So the four factors become one label, one direction and two signs. The label is the four-momentum, the direction is its unit vector, and the two signs are the sign of the frequency, which selects the branch, and the sign of $\hat n$, which selects the idempotent. The word's eight parameters have become a point, a direction and two discrete signs, and the amplitude's four constants are not momentum-space structures at all.
+So the four factors become one label, one direction and two signs. The label is the four-momentum, the direction is its unit vector, and the two signs are the sign of the frequency, which selects the branch, and the sign of $\vec u_n$, which selects the idempotent. The word's eight parameters have become a point, a direction and two discrete signs, and the amplitude's four constants are not momentum-space structures at all.
 
 This is the article's finding about the polar variables, and it is a statement about where the reading lives. The word is a reading of the field at an event. The transform replaces the event by a point of the shell, and a point has no scale, no angle, no boost and no rotor of its own — it has a position and, on the cone, a direction. **The polar reading is a position-space reading**, and no momentum-space version of it is claimed or expected here.
 
@@ -107,7 +107,7 @@ The two statements are one statement, and the difference between them is the tra
 
 Constant coefficients. The word's gradient identity is exact for any field; the transform's algebraic reading needs constant coefficients, because a symbol that depends on the position turns the transform of the equation into a convolution. The mass is constant, so the free case is exact throughout. *The Coupled Dirac Equation in Biquaternionic Polar Variables* and *The Minimal Coupling of the Biquaternion Dirac Field to Electromagnetism* are where the potential is treated.
 
-The Legendre momenta are not the Fourier variable. The canonical momenta conjugate to the word's parameters, $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi} c\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\frac{h}{2\pi} c\rho\gamma$ and $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$, are Legendre momenta of the variational problem, with four partners that vanish identically. They are not $h\,\tilde\Upsilon_\Phi$, and the operation that produces them is not the transform. The polar variational parent calls them canonical and records them as primary constraints; what this article adds is one sentence, that the Fourier variable is a different conjugacy from theirs.
+The Legendre momenta are not the Fourier variable. The canonical momenta conjugate to the word's parameters, $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi} c\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\frac{h}{2\pi} c\rho\gamma$ and $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$, are Legendre momenta of the variational problem, with four partners that vanish identically. They are not $h\,\tilde\Upsilon_\Phi$, and the operation that produces them is not the transform. The polar variational parent calls them canonical and records them as primary constraints; what this article adds is one sentence, that the Fourier variable is a different conjugacy from theirs.
 
 The denial, once more. The transform of a $\mathbb{B}_\Phi$-valued field is a $\mathbb{B}_\Phi$-valued field. The four factors are a parametrisation of one element at one event, and the transform's amplitude at one wave number is one element at one point of the shell. At no step does a sector change, and no display above mixes one.
 
@@ -121,9 +121,9 @@ The question is well posed because the object it asks about exists. The amplitud
 
 ## Summary
 
-The transform's variable is the gradient of the field's own phase. The polar parent proves $\tilde\nabla_\Phi\theta_{\mathrm{pha}}=\tilde\Upsilon_\Phi$ for any real angle, and this article reads the transform as extracting that coefficient: on a linear phase the transform is supported on the single wave number equal to the gradient, with modulus $\sqrt{N}$ on a lattice of $N$ samples and every other coefficient at round-off. The general statement is that a phase is a translation, $\mathcal{F}[e^{i\theta}f](\omega)=\hat f(\omega-\vec\nabla_\Phi\theta)$, so the action's phase becomes a place and contributes nothing to the place.
+The transform's variable is the gradient of the field's own phase. The polar parent proves $\tilde\nabla_\Phi\theta_{\mathrm{pha}}=\tilde\Upsilon_\Phi$ for any real angle, and this article reads the transform as extracting that coefficient: on a linear phase the transform is supported on the single wave number equal to the gradient, with modulus $\sqrt{N}$ on a lattice of $N$ samples and every other coefficient at round-off. The general statement is that a phase is a translation, $\mathcal{F}[e^{i\theta}f](\omega)=\mathcal F[f](\omega-\vec\nabla_\Phi\theta)$, so the action's phase becomes a place and contributes nothing to the place.
 
-The word is a product of four element-valued functions, and the transform of a product is a convolution, checked to $1.4\times10^{-15}$ on 64 samples. So the four factors do not survive the transform as four factors, and no momentum-space function is the scale, the angle, the boost or the rotor. What survives is one element-valued density per mode, supported at the wave number, together with the direction of that wave number and two signs: the sign of the frequency and the sign of the direction, which on the massless shell selects between the two idempotents $\tfrac12(e_t\pm i\hat n\cdot\vec e)$.
+The word is a product of four element-valued functions, and the transform of a product is a convolution, checked to $1.4\times10^{-15}$ on 64 samples. So the four factors do not survive the transform as four factors, and no momentum-space function is the scale, the angle, the boost or the rotor. What survives is one element-valued density per mode, supported at the wave number, together with the direction of that wave number and two signs: the sign of the frequency and the sign of the direction, which on the massless shell selects between the two idempotents $\tfrac12(e_t\pm i\vec u_n\cdot\vec e)$.
 
 The amplitude's own word has four factors, and they are constants of the mode, because a mode has one wave number. The polar reading is therefore a position-space reading. The polar path-integral article's finding that the momentum-space free Dirac kernel carries no action phase is the same statement from the kernel's side, and the reason is the one above: the transform of a phase is a place.
 
@@ -134,12 +134,12 @@ The amplitude's own word has four factors, and they are constants of the mode, b
 | $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | The polar word; four factors, eight parameters |
 | $\theta_{\mathrm{pha}}$ | The word's angle; the action's phase per $\frac{h}{2\pi}$ |
 | $\tilde\Upsilon_\Phi=\tilde\nabla_\Phi\theta_{\mathrm{pha}}$ | The wave number; the gradient of the angle |
-| $\mathcal{F}[e^{i\theta}f](\omega)=\hat f(\omega-\vec\nabla_\Phi\theta)$ | A phase is a translation of the support |
+| $\mathcal{F}[e^{i\theta}f](\omega)=\mathcal F[f](\omega-\vec\nabla_\Phi\theta)$ | A phase is a translation of the support |
 | $\mathcal{F}[fg]=\mathcal{F}[f]*\mathcal{F}[g]$ | The transform of a product is a convolution |
-| $\hat n=2\pi\vec\nu_\Phi/\nu_t'$ | The direction of the support point |
-| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\hat n\cdot\vec e)$ | The two idempotents the direction selects on the cone |
+| $\vec u_n=2\pi\vec\nu_\Phi/\nu_t'$ | The direction of the support point |
+| $\tilde\Pi_{\mathrm{id},\pm}=\tfrac12(e_t\pm i\vec u_n\cdot\vec e)$ | The two idempotents the direction selects on the cone |
 | $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi} c\,\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ | The Legendre momentum of the angle; not the Fourier variable |
-| $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$ | The rotor's Legendre momentum; zero at rest |
+| $\vec p_{\mathrm{spin}}=-\frac{h}{2\pi} c\,\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$ | The rotor's Legendre momentum; zero at rest |
 
 ## Further Reading
 

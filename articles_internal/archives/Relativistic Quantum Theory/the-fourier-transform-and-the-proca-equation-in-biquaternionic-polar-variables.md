@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The Proca word has four parameters and two brackets, and one of its four bracket slots is empty. *The Proca Equation in Biquaternionic Polar Variables* decomposes the potential as $\tilde A_\Phi=\varepsilon i\,\varrho\,\tilde U$ on the timelike branch and as $\tilde A_\Phi=\varrho\,\tilde U\,\hat u$ on the spacelike one, computes the logarithmic derivative, and tabulates four bracket slots: the scale, which is real central; the phase, which vanishes identically on both branches; the frame's rapidity, which is a Hermitian vector; and the frame's axis, which is a real vector. It then says the sentence that organises everything: in the material sector there is no central bracket, so there is no phase gradient, no guidance equation, and no Madelung pair.
+The Proca word has four parameters and two brackets, and one of its four bracket slots is empty. *The Proca Equation in Biquaternionic Polar Variables* decomposes the potential as $\tilde A_\Phi=\varepsilon i\,\varrho\,\tilde U$ on the timelike branch and as $\tilde A_\Phi=\varrho\,\tilde U\,\vec u$ on the spacelike one, computes the logarithmic derivative, and tabulates four bracket slots: the scale, which is real central; the phase, which vanishes identically on both branches; the frame's rapidity, which is a Hermitian vector; and the frame's axis, which is a real vector. It then says the sentence that organises everything: in the material sector there is no central bracket, so there is no phase gradient, no guidance equation, and no Madelung pair.
 
 In frequency space that empty slot has a name, and the name is parity. The Proca symbol is even in the four-wave-number; the Dirac symbol is odd; the Klein–Gordon scalar is even; the Schrödinger symbol is neither. An odd symbol is what a phase bracket can live in and an even one has no room for it, and that is the article's first finding. The parent's bracket table and the symbol's parity table are one table read in two registers.
 
@@ -36,19 +36,19 @@ The word and its parameters are the parent's:
 $$
 \text{timelike:}\quad \tilde A_\Phi=\varepsilon\,i\,\varrho\,\tilde U ,
 \qquad
-\text{spacelike:}\quad \tilde A_\Phi=\varrho\,\tilde U\,\hat u ,
+\text{spacelike:}\quad \tilde A_\Phi=\varrho\,\tilde U\,\vec u ,
 \qquad
-\tilde U=\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\hat u_{\mathrm b}\Bigr) ,
+\tilde U=\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr) ,
 $$
 
-with $\varrho\ge0$ the scale, $\varepsilon=\pm1$ the branch label, $\theta_{\mathrm{rpd}}\ge0$ the rapidity, $\hat u_{\mathrm b}$ the boost axis and $\hat u$ a real unit vector. The parent's bracket table is quoted and not re-derived:
+with $\varrho\ge0$ the scale, $\varepsilon=\pm1$ the branch label, $\theta_{\mathrm{rpd}}\ge0$ the rapidity, $\vec u_{\mathrm b}$ the boost axis and $\vec u$ a real unit vector. The parent's bracket table is quoted and not re-derived:
 
 | bracket | type | timelike branch | spacelike branch |
 | --- | --- | --- | --- |
 | scale | real central scalar | $\partial_{\imath}\ln \varrho$ | $\partial_{\imath}\ln \varrho$ |
 | phase | central imaginary | $0$ identically | $0$ identically |
-| frame, rapidity part | Hermitian vector | $\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\hat u_{\mathrm b}$ | $-\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\hat u$ |
-| frame, axis part | real vector | $\sinh^{2}\frac{\theta_{\mathrm{rpd}}}{2}\,\hat u_{\mathrm b}\partial_{\imath}\hat u_{\mathrm b}$ | $-\hat u\,\partial_{\imath}\hat u$ and the conjugated rapidity term |
+| frame, rapidity part | Hermitian vector | $\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}$ | $-\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u$ |
+| frame, axis part | real vector | $\sinh^{2}\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$ | $-\vec u\,\partial_{\imath}\vec u$ and the conjugated rapidity term |
 
 **The invariant is the only one the field carries.** $\langle\tilde A_\Phi\rangle_\natural=-(a_t')^{2}+\vec A^{2}$, real and indefinite, and the two branches are its two signs. On a mode the same number is $\langle A\rangle_\natural=-\lvert a_t'\rvert^{2}+\lvert\vec a\rvert^{2}$, an indefinite quadratic form on the amplitude. Everything the article says about the branch is a statement about that form.
 
@@ -147,11 +147,11 @@ What would be needed to recover the piecewiseness is a statement about the phase
 **The parent's divergence display becomes one algebraic equation on a mode.** The parent writes
 
 $$
-S=\varepsilon\Bigl[c\,\frac{\partial \varrho}{\partial r'_t}-s\,\hat u_{\mathrm b}\cdot\nabla \varrho
-+\tfrac12 rs\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r'_t}-\tfrac12 rc\,\hat u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rpd}}-rs\,\vec\nabla_\Phi\cdot\hat u_{\mathrm b}\Bigr]=0 ,
+S=\varepsilon\Bigl[c\,\frac{\partial \varrho}{\partial r'_t}-s\,\vec u_{\mathrm b}\cdot\nabla \varrho
++\tfrac12 rs\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r'_t}-\tfrac12 rc\,\vec u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rpd}}-rs\,\vec\nabla_\Phi\cdot\vec u_{\mathrm b}\Bigr]=0 ,
 $$
 
-with $c=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ and $s=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$, and observes that the first two terms are $\partial_{r'_t}(\varepsilon rc)$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon rs\hat u_{\mathrm b})$. On a mode every derivative becomes a multiplication, so the display collapses to
+with $c=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ and $s=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$, and observes that the first two terms are $\partial_{r'_t}(\varepsilon rc)$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon rs\vec u_{\mathrm b})$. On a mode every derivative becomes a multiplication, so the display collapses to
 
 $$
 [kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a=0 ,
@@ -200,8 +200,8 @@ What the transform does with the piecewiseness is relocate it. A Fourier mode is
 | $\tilde\Upsilon_\Phi=i\nu_t'e_t+\vec\nu_\Phi$ | The four-wave number; $2\pi\nu_t'=\omega/c$ |
 | $k^{2}=4\pi^{2}\nu_t'{}^{2}-4\pi^{2}\nu_{\Phi}^{2}$ | The interval in wave numbers |
 | $\nu_m=\frac{mc}{h}$ | The mass wave number |
-| $\tilde A_\Phi=\varepsilon i \varrho\tilde U$, $\varrho\tilde U\hat u$ | The word on the timelike and spacelike branches |
-| $\varrho,\ \varepsilon,\ \theta_{\mathrm{rpd}},\ \hat u_{\mathrm b},\ \hat u$ | Scale, branch label, rapidity, boost axis, spacelike direction |
+| $\tilde A_\Phi=\varepsilon i \varrho\tilde U$, $\varrho\tilde U\vec u$ | The word on the timelike and spacelike branches |
+| $\varrho,\ \varepsilon,\ \theta_{\mathrm{rpd}},\ \vec u_{\mathrm b},\ \vec u$ | Scale, branch label, rapidity, boost axis, spacelike direction |
 | $\langle A\rangle_\natural=-\lvert a_t'\rvert^{2}+\lvert\vec a\rvert^{2}$ | The invariant; an indefinite quadratic form on the amplitudes |
 | $[kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a$ | The Lorenz form of a mode; the parent's $S$ up to $-i$ |
 | $\sigma_{\imath\jmath}=(k^{2}-4\pi^{2}\nu_m^{2})\delta_{\imath\jmath}-2\pi\nu_{\imath} 2\pi\nu_{\jmath}$ | The Proca symbol, quoted from the form companion |

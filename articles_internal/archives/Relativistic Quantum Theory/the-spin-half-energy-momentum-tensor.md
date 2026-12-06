@@ -119,7 +119,7 @@ What the two results say together is that the pressure of a massive field is int
 | the tensor | $S_{k\imath\jmath}$, antisymmetric in $\mu\jmath$ | 24 |
 | the Frenkel condition | $\sum_{\jmath} S_{k\imath\jmath}v_{\Phi,\jmath}=0$ | 12 |
 | the time slice at an event | $S^{0ij}$ | 3 |
-| the polar element | $\rho\tfrac{h}{4\pi}i\hat s$ | 3 |
+| the polar element | $\rho\tfrac{h}{4\pi}i\vec u_s$ | 3 |
 
 The first cut is the condition and the second is a slice. The Frenkel condition removes, for each $\upsilon$, the one component along the flow, leaving twelve. Of the twelve, the slice at an event with the flow's own time direction is the spin density and has three independent components; the other nine are the spatial current of the spin, and they are not slots of the element that carries the density.
 
@@ -157,7 +157,7 @@ $$
 \tau_{k\jmath}=\tfrac12\Bigl(\sum_\rho\varepsilon_\rho\,\Omega_{k\rho}S_{\rho\jmath}-\sum_\rho\varepsilon_\rho\,\Omega_{\jmath\rho}S_{\rho k}\Bigr).
 $$
 
-The display is the rotor's own equation in components. The rotor's equation is $\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}\tilde u_{\mathrm r}$, and differentiating the spin direction $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ gives the commutator of the connection with the spin. The conservation law is that statement with the indices put back. [Spin Conservation and the Frenkel Condition](../../../articles_physics/spin-conservation-and-the-frenkel-condition.html) derives it and this article quotes it.
+The display is the rotor's own equation in components. The rotor's equation is $\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}\tilde u_{\mathrm r}$, and differentiating the spin direction $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ gives the commutator of the connection with the spin. The conservation law is that statement with the indices put back. [Spin Conservation and the Frenkel Condition](../../../articles_physics/spin-conservation-and-the-frenkel-condition.html) derives it and this article quotes it.
 
 The torque vanishes when the connection turns about the spin's own axis. That is the free rotor's conservation, and it is a statement about the geometry of the rotation and not about the field equation.
 
@@ -185,11 +185,11 @@ The strongest objection is that this is bookkeeping. The objection says that the
 
 ## The Frenkel Condition as the Scalar Part's Vanishing
 
-**The Frenkel condition says the spin has no component along the flow, and in the element it says the scalar slot is zero.** With the spin element $\tilde S_{\Psi}=\rho\tfrac{h}{4\pi}i\hat s$ and $\hat s$ a real vector, the scalar part is $\rho\tfrac{h}{4\pi}i\,\hat s_t$, which vanishes exactly when $\hat s$ has no temporal component.
+**The Frenkel condition says the spin has no component along the flow, and in the element it says the scalar slot is zero.** With the spin element $\tilde S_{\Psi}=\rho\tfrac{h}{4\pi}i\vec u_s$ and $\vec u_s$ a real vector, the scalar part is $\rho\tfrac{h}{4\pi}i\,\vec u_{s,t}$, which vanishes exactly when $\vec u_s$ has no temporal component.
 
 *Proposition.* $\mathrm{Sc}\,\tilde S_{\Psi}=0$ if and only if $\sum_{\jmath} S_{\imath\jmath}v_{\Phi,\jmath}=0$ in the flow's rest frame.
 
-*Proof.* In the rest frame $v_{\Phi}=e_t$, and the spin tensor of a spin vector $\hat s$ is $S_{\imath\jmath}=\sum_{\rho\sigma}\varepsilon_{\imath\jmath\rho\sigma}v_{\Phi,\rho}\hat s_{\sigma}$, which has $S_{0i}=0$ exactly when $\hat s$ is spatial. The element's scalar part is the temporal component of $\hat s$, so the two conditions are the same condition.
+*Proof.* In the rest frame $v_{\Phi}=e_t$, and the spin tensor of a spin vector $\vec u_s$ is $S_{\imath\jmath}=\sum_{\rho\sigma}\varepsilon_{\imath\jmath\rho\sigma}v_{\Phi,\rho}\vec u_{\sigma}$, which has $S_{0i}=0$ exactly when $\vec u_s$ is spatial. The element's scalar part is the temporal component of $\vec u_s$, so the two conditions are the same condition.
 
 The condition is automatic in the polar word and that is the point. The rotor is a real unit, so its image of the declared axis is a real vector with no temporal part; the scalar slot of the spin element therefore vanishes identically and the Frenkel condition is not a constraint to be imposed. That is the framework's simplification: a condition that other formulations impose is here a property of the decomposition.
 
@@ -223,8 +223,8 @@ The trace of the symmetric part is the mass term, $\sum_{\imath}\varepsilon_{\im
 | $T_{\imath\jmath}$, $T_{[\imath\jmath]}$ | Stress and its antisymmetric part |
 | $S_{k\imath\jmath}$ | Spin current, antisymmetric in the last two indices |
 | $S_{\Psi,k,k\jmath}$ | Its components in the corpus's letters |
-| $\tilde S_{\Psi}=\rho\tfrac{h}{4\pi}i\hat s$ | Spin density element |
-| $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
+| $\tilde S_{\Psi}=\rho\tfrac{h}{4\pi}i\vec u_s$ | Spin density element |
+| $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\tilde u_{\mathrm r}^{-1}\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}$ | Rotor connection |
 | $\tau_{k\jmath}$ | Torque, the spin law's source |
 | $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ | Vorticity 2-form |
