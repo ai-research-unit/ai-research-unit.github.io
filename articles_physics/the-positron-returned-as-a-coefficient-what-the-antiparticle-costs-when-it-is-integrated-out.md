@@ -33,7 +33,9 @@ article's; it is not the list of the four coefficients, which is the previous ar
 article's matching calculation, though it uses the same step. It is the account of the commerce: what is deleted,
 what is retained, and where the retained part is booked.
 
-**Standing.** The charge is $e$, the mass $m_e=0.511$ MeV, and the expansion parameter is $v/c\sim Z\alpha$. The
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the expansion parameter is $v/c\sim Z\alpha$. The
 two-component field is the large component of the Dirac spinor; the small component is eliminated algebraically. The
 one-loop matching is at $\mu=m_e$, and the contact coefficient $c_{4}$ is the coefficient of the four-fermion
 operator in units of $1/m^{2}$.
