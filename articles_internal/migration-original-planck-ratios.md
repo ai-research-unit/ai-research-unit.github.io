@@ -103,7 +103,7 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 | scalar field | $\mathrm{L}^{-1}$ | $1/l_P$ | $\Xi^{P}=l_P\,\Xi$ |
 | spinor field | $\mathrm{L}^{-3/2}$ | $l_P^{-3/2}$ | $\psi^{P}=l_P^{3/2}\psi$ |
 | Green's function, propagator | $\mathrm{L}^{n-4}$ | $l_P^{n-4}$ | $G^{P}=G\,l_P^{4-n}$ |
-| charge | $\mathrm{Q}$ | $q_P=\sqrt{4\pi\epsilon_0hc}$ | $q^{P}=q/q_P$ |
+| charge | $\mathrm{Q}$ | $q_P=\sqrt{\epsilon_0hc}$ | $q^{P}=q/q_P$ |
 | current | $\mathrm{Q}\,\mathrm{T}^{-1}$ | $q_P/t_P$ | $I^{P}=I\,t_P/q_P$ |
 | charge density | $\mathrm{Q}\,\mathrm{L}^{-3}$ | $q_P/l_P^{3}$ | $\varrho_q^{P}=\varrho_q\,l_P^{3}/q_P$ |
 | surface charge density | $\mathrm{Q}\,\mathrm{L}^{-2}$ | $q_P/l_P^{2}$ | $\sigma_q^{P}=\sigma_q\,l_P^{2}/q_P$ |
@@ -113,11 +113,11 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 | gauge potential | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $A_P=p_P/q_P=h/(l_Pq_P)$ | $A_\mu^{P}=A_\mu/A_P$ |
 | electric field | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}\,\mathrm{Q}^{-1}$ | $E_{\imath P}=F_P/q_P$ | $E_{\imath}^{P}=E_{\imath}/E_{\imath P}$ |
 | magnetic field | $\mathrm{M}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $B_{\imath P}=E_{\imath P}/c$ | $B_{\imath}^{P}=B_{\imath}/B_{\imath P}$ |
-| $H$ field, magnetisation | $\mathrm{Q}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $H_{\imath P}=q_P/(4\pi l_Pt_P)$ | $H_{\imath}^{P}=H_{\imath}/H_{\imath P}$ |
+| $H$ field, magnetisation | $\mathrm{Q}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $H_{\imath P}=h/(q_Pl_P^{2})=A_P/l_P$ | $H_{\imath}^{P}=H_{\imath}/H_{\imath P}$ |
 | magnetic flux | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $h/q_P$ | $\Phi_B^{P}=\Phi_B\,q_P/h$ |
-| vacuum permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(4\pi hc)$ | $\epsilon_0/\epsilon_{0P}=1$ |
+| vacuum permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ | $\epsilon_0/\epsilon_{0P}=1$ |
 | permeability | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=1/(\epsilon_{0P}c^{2})$ | $\mu_0/\mu_{0P}=1$ |
-| impedance | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-2}$ | $Z_P=h/q_P^{2}$ | $Z/Z_P=4\pi$ |
+| impedance | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-2}$ | $Z_P=h/q_P^{2}=1/(\epsilon_0c)$ | $Z/Z_P=1$ |
 | covariant derivative | of $\partial_\mu$ | $l_P$ | $D_\mu^{P}=l_PD_\mu=\partial_\mu^{P}+i\,\dfrac{q}{q_P}\,\dfrac{A_\mu}{A_P}$ |
 | Fermi constant | $\mathrm{E}^{-2}$ | $E_P^{-2}$ | $G_F^{P}=G_FE_P^{2}$ |
 | Lagrangian density | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ | $\mathcal L^{P}=\mathcal L/(E_P/l_P^{3})$ |
@@ -130,9 +130,9 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 
 **A mass and a wave number are different rows.** $m^{P}=m/m_P$ and $k^{P}=k\,l_P$ are related by $k\,l_P=2\pi\,(p/p_P)$, and it is the $2\pi$ that must stay visible. When an article writes a mass where a wave number belongs — $\Box_\Phi-m^{2}$ — the letter there is $2\pi mc/h$, its ratio is $m\,l_P=2\pi(m/m_P)$, and the term is $4\pi^{2}(m/m_P)^{2}$. **This is the most frequent error in the corpus, and it is a row mixture, not an arithmetic slip.**
 
-**The electromagnetic rows are the corpus's, and the charge is the corpus's charge.** The charge is in $\mathrm{Q}$, with $q_P=\sqrt{4\pi\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C}$ its unit, so $q^{P}=q/q_P$. **$\epsilon_0$ is the anchor and $\mu_0$ is a whole number too:** $\epsilon_0=1$ and $\mu_0=1$, so $\mu_0\epsilon_0=1/c^{2}$ reads $1=1$ and $c$ needs no setting. Both laws then carry their own $4\pi$: $F=q_1q_2/(4\pi\epsilon_0r^{2})$ becomes $F=q_1q_2/(4\pi r^{2})$, and $\nabla\cdot E=\rho/\epsilon_0$ becomes $\nabla\cdot E=\rho$. $q_P^{2}=4\pi\epsilon_0hc=4\pi$, so $q_P=\sqrt{4\pi}=3.544\,907$ and $e/q_P=\sqrt{\alpha/(2\pi)}$ is unchanged, because both $e$ and $q_P$ carry the same $\sqrt{4\pi}$.
+**The electromagnetic rows are the corpus's, and the charge scale carries no circle constant.** The set is unrationalized: Coulomb's law reads $F=q_1q_2/(\epsilon_0r^{2})$ and $\epsilon_0=1$, so $q_P=\sqrt{\epsilon_0hc}=1.326\,211\times10^{-18}\ \mathrm{C}$ is the unit and $q^{P}=q/q_P$. **$\epsilon_0$ is the anchor and $\mu_0$ is a whole number too:** $\epsilon_0=1$ and $\mu_0=1$, so $\mu_0\epsilon_0=1/c^{2}$ reads $1=1$ and $c$ needs no setting. With those settings $q_P$ reads $1$, which is the point of the unrationalized choice: nothing in the definition is a fraction and nothing in it is a circle constant. The solid angle of a sphere appears only in the flux form of the law, $\nabla\cdot E=4\pi\rho$, where it is geometry. The elementary charge is $e/q_P=\sqrt{2\alpha}=0.120\,809$, the $2$ being the collapse of $h$ against $h/(2\pi)$ in the definition of $\alpha$. **The SI-printed Planck charge is the same charge with the rationalization folded in,** $4.701\,297\times10^{-18}\ \mathrm{C}$, larger by $3.544\,907$; a page that quotes that number has quoted the SI's square root of $4\pi$ and not a separate scale.
 
-**The four components of the potential take one scale, because the corpus's temporal slot is a length.** $A_\mu$ carries $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ in all four slots — *Common Elements Conventions*, §*The Four-Vectors and the Currents* — so $A_P=p_P/q_P=h/(l_Pq_P)=3.4789\times10^{18}\ \mathrm{Wb\,m^{-1}}$ and $A_\mu^{P}=A_\mu/A_P$. A writing that puts the scalar potential in volts and the vector potential in $\mathrm{Wb\,m^{-1}}$ carries a factor $c$ between the two, and that factor stands on the page; it is not a second scale. The fields follow from the same unit: $E_{\imath P}=F_P/q_P=2.5743\times10^{61}\ \mathrm{V\,m^{-1}}$ and $B_{\imath P}=E_{\imath P}/c=8.5869\times10^{52}\ \mathrm{T}$, with $q_PE_{\imath P}=F_P$ and $q_PcB_{\imath P}=F_P$ the statements that the Planck charge in the Planck field feels the Planck force. **A field scale invented independently is the failure mode of this block:** it shows up as a coupling that is not a number.
+**The four components of the potential take one scale, because the corpus's temporal slot is a length.** $A_\mu$ carries $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ in all four slots — *Common Elements Conventions*, §*The Four-Vectors and the Currents* — so $A_P=p_P/q_P=h/(l_Pq_P)=1.233\,23\times10^{19}\ \mathrm{Wb\,m^{-1}}$ and $A_\mu^{P}=A_\mu/A_P$. A writing that puts the scalar potential in volts and the vector potential in $\mathrm{Wb\,m^{-1}}$ carries a factor $c$ between the two, and that factor stands on the page; it is not a second scale. The fields follow from the same unit: $E_{\imath P}=F_P/q_P=9.125\,66\times10^{61}\ \mathrm{V\,m^{-1}}$ and $B_{\imath P}=E_{\imath P}/c=3.043\,99\times10^{53}\ \mathrm{T}$, with $q_PE_{\imath P}=F_P$ and $q_PcB_{\imath P}=F_P$ the statements that the Planck charge in the Planck field feels the Planck force. **A field scale invented independently is the failure mode of this block:** it shows up as a coupling that is not a number.
 
 **The constants that define the units are their own Planck units, exactly, and the charge anchor is $\epsilon_0$.**
 
@@ -142,10 +142,10 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 | $h$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h_P=E_Pt_P$ | $1$ |
 | $G$ | $\mathrm{M}^{-1}\mathrm{L}^{3}\mathrm{T}^{-2}$ | $G_P=l_P^{3}/(m_Pt_P^{2})$ | $1$ |
 | $k_B$ | $\mathrm{E}\,\Theta^{-1}$ | $k_{BP}=E_P/T_P$ | $1$ |
-| $\epsilon_0$ | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(4\pi hc)$ | $1$ |
+| $\epsilon_0$ | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ | $1$ |
 | $\mu_0$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=1/(\epsilon_{0P}c^{2})$ | $1$ |
 
-**Setting them to 1 is therefore a consequence, not a convention.** The scales were built from these constants, so each is its own unit by construction; $c_P/c$, $h_P/h$, $G_P/G$, $k_{BP}/k_B$ and $\epsilon_{0P}/\epsilon_0$ each return $1.000\,000\,000\,000$, and neither charge constant carries a $4\pi$, because the $4\pi$ sits in the laws and in the definition of $q_P$. **What is not 1 is the reduced constant:** $h=1$ while $h/(2\pi)=0.159\,155\ldots$, so the $2\pi$ does not cancel and must appear wherever a reduced quantity is used:
+**Setting them to 1 is therefore a consequence, not a convention.** The scales were built from these constants, so each is its own unit by construction; $c_P/c$, $h_P/h$, $G_P/G$, $k_{BP}/k_B$ and $\epsilon_{0P}/\epsilon_0$ each return $1.000\,000\,000\,000$, and no charge constant carries a circle constant, because the charge scale is $\sqrt{\epsilon_0hc}$ and the only $4\pi$ in the system is the sphere's solid angle in the flux law. **What is not 1 is the reduced constant:** $h=1$ while $h/(2\pi)=0.159\,155\ldots$, so the $2\pi$ does not cancel and must appear wherever a reduced quantity is used:
 
 $$
 k\,l_P=2\pi\,\frac{p}{p_P},\qquad \omega^{P}=2\pi\,\nu^{P},\qquad m\,l_P=2\pi\,\frac{m}{m_P}\ \text{for a mass read as a wave number}.
@@ -190,7 +190,7 @@ $$
 q_PA_P=p_P=\frac{h}{l_P},\qquad D_\mu^{P}=l_PD_\mu=\partial_\mu^{P}+i\,\frac{q}{q_P}\,\frac{A_\mu}{A_P},\qquad \frac{B_{\imath P}}{E_{\imath P}}=\frac{1}{c}.
 $$
 
-The scale $A_P=p_P/q_P=3.4789\times10^{18}\ \mathrm{Wb\,m^{-1}}$, and the product $q_PA_P=h/l_P$ is what makes the connection dimensionless, since $qA_\mu/h$ is an inverse length and $l_P$ is the unit of it. Both factors of the connection are ratios, so the term is a number and adds to $\partial_\mu^{P}$. An author who invents a different $A_P$ finds $D_\mu^{P}$ no longer equals $\partial_\mu^{P}$ plus a number, and the operator splits into two objects of different dimension. **That is the failure, and it is detected by the operator, not by inspection.**
+The scale $A_P=p_P/q_P=1.233\,23\times10^{19}\ \mathrm{Wb\,m^{-1}}$, and the product $q_PA_P=h/l_P$ is what makes the connection dimensionless, since $qA_\mu/h$ is an inverse length and $l_P$ is the unit of it. Both factors of the connection are ratios, so the term is a number and adds to $\partial_\mu^{P}$. An author who invents a different $A_P$ finds $D_\mu^{P}$ no longer equals $\partial_\mu^{P}$ plus a number, and the operator splits into two objects of different dimension. **That is the failure, and it is detected by the operator, not by inspection.**
 
 **The two halves multiply, and the product is the ratio of the product's dimension.** The derivative takes one power of $l_P$ and the field takes one, so $D_\mu\Xi$ takes two and its ratio is $l_P^{2}D_\mu\Xi=(l_PD_\mu)(l_P\Xi)$. A ratio applied to each factor of a product gives the ratio of the product; this is what makes the operator and the field rules consistent instead of merely compatible, and it is why a vertex cannot pick up a scale from one factor and not the other.
 
@@ -363,7 +363,7 @@ with $N=n+m$ and $\prod_{j}$ running over the outgoing legs and $\prod_{i}$ over
 
 **The collapse is taken at the head, and it is the declaration.** Once $m_P$ is set to one the ratio has nothing left to carry, so $M/m_P$ and $M$ are the same number and the article writes $M$. The ratio is not a separate stage that a later step removes; it is the substitution that the declaration performs, and an article that writes $M/m_P$ after declaring the fold has written a one.
 
-**The electrical setting is two rows, and it is not a second step.** The fold declares $\epsilon_0=1$ together with $c$, $G$, $h$ and $k_B$, and $\mu_0=1$ follows from $\mu_0\epsilon_0=1/c^{2}$; no $4\pi\epsilon_0$ is written and no $4\pi$ is carried in a setting. The residue $\sqrt{\alpha/(2\pi)}$ stays visible because it is a residue and not a setting: $\alpha$ is defined against $h/(2\pi)$ while the anchor is $h$, so the $2\pi$ is written out and $\alpha$ appears only as its square. A charge divided by $q_P$ and a charge divided by $\sqrt{hc}$ are the same number, because $q_P^{2}=hc/k_e=hc$.
+**The electrical setting is two rows, and it is not a second step.** The fold declares $\epsilon_0=1$ together with $c$, $G$, $h$ and $k_B$, and $\mu_0=1$ follows from $\mu_0\epsilon_0=1/c^{2}$; no rationalization factor is written and none is carried in a setting. The charge scale is read from Coulomb's law written without a rationalization factor, $F=q_1q_2/(\epsilon_0r^{2})$, so $q_P=\sqrt{\epsilon_0hc}$ and it reads $1$. The one residue that is not a whole number is the elementary charge, $e/q_P=\sqrt{2\alpha}=0.120\,809$: the $2$ is the collapse of $h$ against $h/(2\pi)$ inside the definition of $\alpha$, and it is a whole number and not a circle constant.
 
 **The norm does not change.** The temporal slot is a length because $ct$ is a length and the corpus already writes it that way; the fold makes $c$ read as one, it does not redefine the slot.
 

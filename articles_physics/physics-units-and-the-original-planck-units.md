@@ -57,10 +57,10 @@ The second part is the Planck layer. **The corpus uses Planck's set of 1899, bui
 | Gravitational constant | $G$ | $\mathrm{M}^{-1}\,\mathrm{L}^{3}\,\mathrm{T}^{-2}$ | $6.674\,30\times10^{-11}\ \mathrm{m^{3}\,kg^{-1}\,s^{-2}}$ |
 | Boltzmann constant | $k_B$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}\,\Theta^{-1}$ | $1.380\,649\times10^{-23}\ \mathrm{J\,K^{-1}}$ |
 
-**Four scales, one per dimension, and the action anchor is $h$:**
+**Five scales, one per dimension, and the action anchor is $h$:**
 
 $$
-l_P=\sqrt{\frac{hG}{c^{3}}},\qquad t_P=\sqrt{\frac{hG}{c^{5}}},\qquad m_P=\sqrt{\frac{hc}{G}},\qquad T_P=\frac{m_Pc^{2}}{k_B}.
+l_P=\sqrt{\frac{hG}{c^{3}}},\qquad t_P=\sqrt{\frac{hG}{c^{5}}},\qquad m_P=\sqrt{\frac{hc}{G}},\qquad T_P=\frac{m_Pc^{2}}{k_B},\qquad q_P=\sqrt{\epsilon_0hc}.
 $$
 
 | Quantity | Formula | Dimension | Value |
@@ -82,17 +82,48 @@ $$
 | Planck density | $\dfrac{m_P}{l_P^{3}}$ | $\mathrm{M}\,\mathrm{L}^{-3}$ | $8.204\,196\times10^{95}\ \mathrm{kg\,m^{-3}}$ |
 | Planck acceleration | $\dfrac{l_P}{t_P^{2}}$ | $\mathrm{L}\,\mathrm{T}^{-2}$ | $2.218\,409\times10^{51}\ \mathrm{m\,s^{-2}}$ |
 | Planck pressure | $F_P/l_P^{2}$ | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-2}$ | $7.373\,564\times10^{112}\ \mathrm{Pa}$ |
+| Planck charge | $q_P=\sqrt{\epsilon_0hc}$ | $\mathrm{Q}$ | $1.326\,211\times10^{-18}\ \mathrm{C}$ |
 
 **The frequency row is a rate in hertz.** Under $h$ the energy of one cycle is $hf$, so $f_P=1/t_P$ and $E_P=hf_P$ exactly, and the wave number is turns per metre, $\nu_P=1/l_P$. The same two scales read in radians are not given rows, because $h$ counts cycles and this set has no natural radian.
 
 **The speed, the force and the power do not know the action.** $c$, $c^{4}/G$ and $c^{5}/G$ are built from $c$ and $G$ alone, and no radiation constant enters them.
 
-**The set has four dimensions and no charge.** Length, time, mass and temperature each get a scale; charge does not, because a scale for it needs a fifth constant and Planck had four. Where an article writes a charge it writes it in the SI unit or as a ratio to another charge, and a charge scale is not part of this article.
+**The original Planck charge is defined without a circle constant, and the definition is a force law.** Take Coulomb's law as the field of one charge writes it, with no rationalization factor in front:
+
+$$
+F=\frac{q_1q_2}{\epsilon_0r^{2}} .
+$$
+
+The charge that makes the Planck force at the Planck length, in a set where $\epsilon_0=1$, is then
+
+$$
+q_P=\sqrt{\epsilon_0hc}=1.326\,211\times10^{-18}\ \mathrm{C} ,
+$$
+
+and it reads $1$. **That is the definition of the charge scale of this set: it contains $\epsilon_0$, $h$ and $c$ and nothing else, and it contains no circle constant because the law it is read from carries none.** The integral form of the same law is $\oint E\cdot dA=q/\epsilon_0$, which is also free of a circle constant; a circle constant appears only if a reader chooses a spherical surface and writes its area out, and that is the geometry of the surface the reader chose and not a property of the charge.
+
+**What the rationalized charge is, and why this set does not take it.** Write the same law with the SI rationalization factor restored, dividing the right side by the area of a unit sphere, and the charge that gives the same force is larger by $3.544\,907$:
+
+$$
+q_P^{\mathrm{SI}}=3.544\,907\,\sqrt{\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C} .
+$$
+
+That is the number SI tables print as the Planck charge, and it is the same physical charge written against a law that has been divided through by the area of a unit sphere. **It is a second definition, not a correction of the first.** The corpus takes the unrationalized one, because the whole point of the set is that a constant is a whole number and no setting hides a factor: with $\epsilon_0=1$ the unrationalized charge reads $1$, and the rationalized one reads $3.544\,907$ and would be a residue for no physical reason.
+
+**The elementary charge is the one residue that is not a whole number.** $\alpha$ is defined with one factor of $2$ against the anchor, $e^{2}=2\alpha\epsilon_0hc$, so
+
+$$
+\frac{e}{q_P}=\sqrt{2\alpha}=0.120\,809 .
+$$
+
+The $2$ is the whole of the difference from the radian convention, and no circle constant enters it. Against the rationalized charge the same number is $0.034\,079\,5$, which is the literature's figure and which the corpus does not write, because it is this number divided by the same $3.544\,907$.
+
+**The charge scale is what lets the corpus drop the coulomb.** Every charge in the corpus is written as $q/q_P$, so no charge in coulombs survives a migrated equation, and the SI value appears beside the ratio and nowhere inside it.
 
 **The rule: every quantity is its ratio to the scale of its dimension.** A dimensionful quantity is replaced by
 
 $$
-m\longmapsto\frac{m}{m_P},\qquad r\longmapsto\frac{r}{l_P},\qquad t\longmapsto\frac{t}{t_P},\qquad E\longmapsto\frac{E}{E_P},\qquad T\longmapsto\frac{T}{T_P},
+m\longmapsto\frac{m}{m_P},\qquad r\longmapsto\frac{r}{l_P},\qquad t\longmapsto\frac{t}{t_P},\qquad E\longmapsto\frac{E}{E_P},\qquad T\longmapsto\frac{T}{T_P},\qquad q\longmapsto\frac{q}{q_P},
 $$
 
 and the ratio is a name, not a division: $m/m_P$ is read *the mass in Planck masses* and is written in full, with the SI value beside it. Collapsing it to the bare symbol is a separate declaration, taken at the head of an article, and it is not part of the substitution. This is the whole of what working in Planck units means: **the theory is written in dimensionless ratios, and no dimensionful number survives.**
@@ -105,16 +136,21 @@ and the ratio is a name, not a division: $m/m_P$ is read *the mass in Planck mas
 | $G$ | $1$ | $G=l_Pc^{2}/m_P$ exactly, so $G$ is its own scale |
 | $h$ | $1$ | the action anchor is $h$ |
 | $k_B$ | $1$ | $k_B=E_P/T_P$, so $k_B$ is its own scale |
+| $\epsilon_0$ | $1$ | the charge anchor is $\epsilon_0$ |
+| $q_P$ | $1$ | the charge scale is $\sqrt{\epsilon_0hc}$, so it is its own unit |
+| $e$ | $e/q_P=\sqrt{2\alpha}=0.120\,809$ | it is not the charge anchor; $q_P$ is |
 
-**Every residue in this set is one.** Four constants, four ones. The set has no fraction, no residue that is not a whole number, and no constant left over to be read against another.
+**Five constants are one and one differs.** $c$, $G$, $h$, $k_B$ and $\epsilon_0$ each read $1$, and the charge scale reads $1$ because it is built from three of them. The single residue that is not a whole number is $e/q_P$.
 
 **The fold, and the exclusive declaration.** Full Planck units are written once, at the head of an article, as
 
 $$
-c=G=h=k_B=1 ,
+c=G=h=k_B=\epsilon_0=1 ,
 $$
 
-**These four settings are Planck's set, and this article declares no other.**
+**These five settings are Planck's set, and this article declares no other.** The charge scale is not a sixth setting: it follows from $\epsilon_0$, $h$ and $c$, and it reads $1$ because they do.
+
+**The conversions, for a page that meets an SI number.** Multiplying a value in an SI unit by the entry gives its ratio: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=7.540\,276\times10^{17}$, $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$. The coulomb entry is the unrationalized one; against the SI-written Planck charge it would read $2.127\,073\times10^{17}$, smaller by the same $3.544\,907$.
 
 **At rest, one number carries three of the scales.** Since $E_{\mathrm{rest}}=mc^{2}$, $T=mc^{2}/k_B$ and $\nu_m=mc/h$, with $m_Pc\,l_P=h$,
 
@@ -132,9 +168,9 @@ and the mass wave number is that number. Away from rest the energy takes the tem
 
 **Five dimensions.** Length, time, mass, temperature and charge, with $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$ and $\mathrm{Q}$ written only in tables; every other dimension is a product of powers of them. A display carries its whole dimension or none, a conversion goes through a constant on the page, and a pure number is the only argument a transcendental function may take.
 
-**Planck's 1899 set.** Four constants, four scales, four ones: $c=G=h=k_B=1$, with $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$. No residue in the set is other than one.
+**Planck's 1899 set.** Four constants, the charge anchor and five scales: $c=G=h=k_B=\epsilon_0=1$, with $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$ and $q_P=1.326\,211\times10^{-18}\ \mathrm{C}$. The charge scale is $\sqrt{\epsilon_0hc}$ and it reads $1$, so the unrationalized charge is a whole number like the other four; the single residue that is not is $e/q_P=\sqrt{2\alpha}=0.120\,809$.
 
-**Only ratios.** Every physical quantity is written as its ratio to the Planck scale of its dimension - $m/m_P$, $r/l_P$, $t/t_P$, $E/E_P$, $T/T_P$ - so the corpus works in dimensionless ratios and in no other units at the Planck layer.
+**Only ratios.** Every physical quantity is written as its ratio to the Planck scale of its dimension - $m/m_P$, $r/l_P$, $t/t_P$, $E/E_P$, $T/T_P$, $q/q_P$ - so the corpus works in dimensionless ratios, no dimensional quantity survives, and the SI value is quoted beside the ratio and never inside it.
 
 ## Further Reading
 

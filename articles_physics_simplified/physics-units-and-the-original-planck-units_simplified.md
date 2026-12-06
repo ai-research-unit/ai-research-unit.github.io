@@ -23,31 +23,36 @@ Planck's paper of 1899 builds the set from four constants and no others: the spe
 | time | $t_P=\sqrt{hG/c^{5}}$ | $1.351\,385\times10^{-43}\ \mathrm{s}$ |
 | mass | $m_P=\sqrt{hc/G}$ | $5.455\,512\times10^{-8}\ \mathrm{kg}$ |
 | temperature | $T_P=m_Pc^{2}/k_B$ | $3.551\,351\times10^{32}\ \mathrm{K}$ |
+| charge | $q_P=\sqrt{\epsilon_0hc}$ | $1.326\,211\times10^{-18}\ \mathrm{C}$ |
 
 Every other scale is a product of these three plus one: energy $E_P=m_Pc^{2}=3.060\,318\times10^{19}\ \mathrm{GeV}$, momentum $p_P=m_Pc$, force $F_P=c^{4}/G$, power $c^{5}/G$. The speed, the force and the power carry no action and are built from $c$ and $G$ alone.
 
-Each of the four constants becomes the number one, and no other number appears anywhere in the set.
+Each of the constants becomes the number one, and the charge scale is one too: $q_P$ is built from $\epsilon_0$, $h$ and $c$, so with $\epsilon_0=1$ it reads $1$. The elementary charge is the only number in the set that is not a whole one, $e/q_P=\sqrt{2\alpha}=0.120\,809$.
 
-### 3. One rule of substitution
+### 3. The charge scale, and where the circle constant went
+
+The set is unrationalized: Coulomb's law reads $F=q_1q_2/(\epsilon_0r^{2})$ with $\epsilon_0=1$, so the charge scale is $q_P=\sqrt{\epsilon_0hc}$ and no circle constant enters its definition. The rationalization of the SI is what lifts the printed Planck charge from $1.326\,211\times10^{-18}\ \mathrm{C}$ to $4.701\,297\times10^{-18}\ \mathrm{C}$; it is a property of the SI and not of the charge. The solid angle of a sphere survives only in the flux form of the law, where it is geometry.
+
+### 4. One rule of substitution
 
 Every quantity is its ratio to the scale of its dimension, written in full with its SI value beside it; collapsing the ratio to a bare symbol is a separate declaration, taken at the head of an article. Each constant then becomes a number, and here every one of them is $1$.
 
 At rest one number carries three scales, $E_{\mathrm{rest}}/E_P=m/m_P=T/T_P=\nu_m l_P$, since $m_Pc\,l_P=h$.
 
-### 4. The fold, and the exclusive declaration
+### 5. The fold, and the exclusive declaration
 
-Full Planck units are written once at the head of an article as $c=G=h=k_B=1$. **That is Planck's set, and no article declares another.** The coincidence that names the set is exact: $\lambda_C(m_P)=Gm_P/c^{2}=l_P$ with no factor in front. The physics then lives in the ratios that remain, the couplings and the hierarchies - $\alpha=1/137.036$, $m_e/m_P=1.669\,758\times10^{-23}$ - which is where the content was all along.
+Full Planck units are written once at the head of an article as $c=G=h=k_B=\epsilon_0=1$. **That is Planck's set, and no article declares another.** The coincidence that names the set is exact: $\lambda_C(m_P)=Gm_P/c^{2}=l_P$ with no factor in front. The physics then lives in the ratios that remain, the couplings and the hierarchies - $\alpha=1/137.036$, $m_e/m_P=1.669\,758\times10^{-23}$ - which is where the content was all along.
 
 ## Five-Sentence Summary
 
 1. The corpus writes five dimensions, $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$, $\mathrm{Q}$, every other dimension being a product of powers of them, and a display carries its whole dimension or none.
-2. Planck's units of 1899 are built on four constants, $c$, $G$, $h$ and $k_B$, and they give four scales with the action anchored on $h$.
+2. Planck's units of 1899 are built on four constants, $c$, $G$, $h$ and $k_B$, and they give the scales of length, time, mass and temperature with the action anchored on $h$; charge is the fifth, $q_P=\sqrt{\epsilon_0hc}$, which reads $1$.
 3. Every physical quantity is written as its ratio to the Planck scale of its dimension, with the ratio in full and the SI value beside it, so the theory is written in dimensionless ratios.
-4. The four constants become the number one, the fold $c=G=h=k_B=1$ is declared exclusively, and the physics is left in the couplings and hierarchies.
+4. The constants become the number one, the fold $c=G=h=k_B=\epsilon_0=1$ is declared exclusively, and the physics is left in the couplings and hierarchies, where $e/q_P=\sqrt{2\alpha}$ is the single residue that is not a whole one.
 
 ## One-Sentence Version
 
-The corpus works in Planck's 1899 units, four constants set to one and every quantity written as a dimensionless ratio to a Planck scale.
+The corpus works in Planck's 1899 units, the constants set to one and every quantity, charge included, written as a dimensionless ratio to a Planck scale.
 
 ## What This Simplification Omits
 

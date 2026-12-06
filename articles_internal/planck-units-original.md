@@ -30,7 +30,7 @@ t_P=\sqrt{\frac{hG}{c^{5}}},\qquad
 m_P=\sqrt{\frac{hc}{G}} .
 $$
 
-**The rest of the set follows from these and from the constants.** Planck's own four are length, mass, time and temperature; the others are those four read through $c$, $h$ and $k_B$:
+**The rest of the set follows from these and from the constants.** Planck's own four are length, mass, time and temperature; the others are those four read through $c$, $h$ and $k_B$, plus the charge row, which is the one addition: 1899 had no charge, and a charge scale needs a permittivity.
 
 $$
 E_P=m_Pc^{2}=\sqrt{\frac{hc^{5}}{G}},\qquad
@@ -49,6 +49,7 @@ l_Pm_P=\frac{h}{c},\qquad
 E_Pt_P=h,\qquad
 p_Pl_P=h,\qquad
 E_P=hf_P,\qquad
+q_P=\sqrt{\epsilon_0hc},\qquad
 \frac{l_P}{m_P}=\frac{G}{c^{2}} .
 $$
 
@@ -76,6 +77,7 @@ Each identity is one quantum, whole. The action of one Planck cell, in each dime
 | Planck area | $l_P^{2}$ | $1.641\,344\times10^{-69}\ \mathrm{m^{2}}$ |
 | Planck volume | $l_P^{3}$ | $6.649\,660\times10^{-104}\ \mathrm{m^{3}}$ |
 | Planck pressure | $F_P/l_P^{2}$ | $7.373\,564\times10^{112}\ \mathrm{Pa}$ |
+| Planck charge | $q_P=\sqrt{\epsilon_0hc}$ | $1.326\,211\times10^{-18}\ \mathrm{C}$ |
 
 **Planck's own figures are not these.** He evaluated his formulas with the constants of 1899, when $G$ and the radiation constants were known to a few parts in a thousand and worse. The formula is his; the arithmetic above is ours, and it is reproducible from the SI values in *Conventions* Sec. 1.
 
@@ -110,13 +112,18 @@ $$
 | $G$ | $1$ | $G=l_Pc^{2}/m_P$ exactly |
 | $h$ | $1$ | the action anchor is $h$ |
 | $k_B$ | $1$ | $k_B=E_P/T_P$ |
+| $\epsilon_0$ | $1$ | the charge anchor is $\epsilon_0$, Coulomb's law being $F=q_1q_2/(\epsilon_0r^{2})$ |
+| $q_P$ | $1$ | the charge scale is $\sqrt{\epsilon_0hc}$, built from three settings |
+| $e$ | $e/q_P=\sqrt{2\alpha}=0.120\,809$ | it is not the charge anchor; $q_P$ is |
 
-**Every residue in this set is one.** Four constants, four ones; the set contains no fraction and no free constant.
+**Every residue but one is a whole number.** Five constants read $1$, the charge scale reads $1$ because three of them build it, and $e/q_P$ is the single number that is neither.
+
+**The charge scale carries no circle constant.** The definition is $\sqrt{\epsilon_0hc}$; the rationalization that SI tables fold into it is why the same charge is printed as $4.701\,297\times10^{-18}\ \mathrm{C}$ in SI and $1.326\,211\times10^{-18}\ \mathrm{C}$ here. The sphere's solid angle survives only in the flux form of the law.
 
 **The fold.**
 
 $$
-c=G=h=k_B=1 .
+c=G=h=k_B=\epsilon_0=1 .
 $$
 
 ## 6. The Audit
@@ -138,7 +145,7 @@ $$
 
 **The set is the one in which the Compton wavelength, the gravitational radius and the Planck length are the same length,** in which one Planck cell carries one quantum of action, and in which the Planck frequency is a frequency in hertz.
 
-**The four constants become four ones,** and the fold $c=G=h=k_B=1$ is declared once at the head of an article.
+**The constants become ones,** the charge scale among them, and the fold $c=G=h=k_B=\epsilon_0=1$ is declared once at the head of an article; the only residue that is not a whole number is $e/q_P=\sqrt{2\alpha}$.
 
 ## Further Reading
 
