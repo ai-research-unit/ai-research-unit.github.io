@@ -33,6 +33,8 @@ $$
 \frac{N}{V}\ \sim\ \Bigl(\frac{2\pi}{\alpha_4}\Bigr)^8e^{-2\pi/\alpha_4}\times\frac{1}{\rho^4},\qquad \text{dilute}\iff \Bigl(\frac{2\pi}{\alpha_4}\Bigr)^8e^{-2\pi/\alpha_4}\ll1,
 $$
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 a superposition of well-separated instantons, with $\rho$ the instanton size: the density is the one-instanton weight times the volume, and the interactions are the overlaps. The diluteness is a statement about the weight and not about the density, and it is satisfied at both ends of the phase's window — $1.7\times10^{-31}$ at $M_X$ and $1.6\times10^{-181}$ at $M_P$ — the one quantitative statement the sector supports.
 
 The interactions are the sixteen-fermion vertex and the long-range dipole forces between instantons of equal and opposite charge, both corrections to the free gas. And the gas is not a condensate: its density is not an order parameter and its weight is not an expectation value — a reader who calls it a "topological condensate" has taken a sum over sectors for a background.

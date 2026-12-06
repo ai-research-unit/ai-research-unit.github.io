@@ -65,6 +65,8 @@ $$
 \text{dilute}\iff \Bigl(\frac{2\pi}{\alpha_{4}}\Bigr)^{8}e^{-2\pi/\alpha_{4}}\ll1 .
 $$
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The diluteness is a statement about the weight and not about the density, and it is satisfied at both ends of the phase's window — $1.7\times10^{-31}$ at $M_X$ and $1.6\times10^{-181}$ at $M_{P}$. So the gas is dilute, which is the one quantitative statement the sector supports.
 
 The interactions are the sixteen-fermion vertex and the long-range dipole forces. The vertex is [the previous article](the-self-dual-field-equations-above-m-c-the-bpst-transcription-and-the-sixteen-collective-coordinates.html)'s; the dipole force is the standard one between instantons of equal and opposite charge, and both are corrections to the free gas.
