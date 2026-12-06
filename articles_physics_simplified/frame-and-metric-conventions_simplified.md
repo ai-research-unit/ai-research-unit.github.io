@@ -35,7 +35,7 @@ $$
 x_0=r'_t,\qquad x_1=r_x,\qquad x_2=r_y,\qquad x_3=r_z,
 $$
 
-with $r'_t,r_{\imath}$ real and all four in metres. It is the $\mathbb{B}$ frame restricted to $\mathbb{B}_{\Phi}$ — not a second universe and not a second algebra — and its one change is the time coordinate: $Q_t=iq'_t$ becomes the real $x_0=r'_t$, so a display writes $r'_t$ with no $i$ attached. The $i$ does not disappear; its square becomes the sign of the time term, so the interval reads $-x_0^{2}+x_1^{2}+x_2^{2}+x_3^{2}$, with one minus on time and none on space. The sign is now explicit in the coordinate, and no metric is written. The purpose of the frame is display — familiar equations in their familiar shape — and nothing is added to the content.
+with $r'_t,r_{\imath}$ real and all four of one dimension, a length. It is the $\mathbb{B}$ frame restricted to $\mathbb{B}_{\Phi}$ — not a second universe and not a second algebra — and its one change is the time coordinate: $Q_t=iq'_t$ becomes the real $x_0=r'_t$, so a display writes $r'_t$ with no $i$ attached. The $i$ does not disappear; its square becomes the sign of the time term, so the interval reads $-x_0^{2}+x_1^{2}+x_2^{2}+x_3^{2}$, with one minus on time and none on space. The sign is now explicit in the coordinate, and no metric is written. The purpose of the frame is display — familiar equations in their familiar shape — and nothing is added to the content.
 
 | | $\mathbb{B}$ frame | $\mathbb{B}_{\Phi}$ frame |
 |---|---|---|

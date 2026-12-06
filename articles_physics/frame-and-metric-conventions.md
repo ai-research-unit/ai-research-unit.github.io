@@ -51,7 +51,7 @@ The material case. On $\mathbb{B}_{\Phi}$ the coefficients are
 $$
 Q_t=i q'_t,\qquad Q_x=q_x,\qquad Q_y=q_y,\qquad Q_z=q_z ,
 $$
-with $q'_t=r'_t$ and $q_{\imath}=r_{\imath}$ real and all four in metres. This is the coordinate the physics corpus writes by default. It is a sector condition on the $\mathbb{B}$ frame, not the definition of the frame.
+with $q'_t=r'_t$ and $q_{\imath}=r_{\imath}$ real and all four of one dimension, a length. This is the coordinate the physics corpus writes by default. It is a sector condition on the $\mathbb{B}$ frame, not the definition of the frame.
 
 ## The $\mathbb{B}_{\Phi}$ Frame
 
