@@ -91,7 +91,26 @@ HEADER_UNIT = re.compile(
     r"\(\s*(?:" + "|".join(u for u in sorted(UNITS,) if len(u) > 1) + r")\s*\)"
     r"|\b(?:in|per)\s+(?:" + UNIT_ALT + r")\b(?!\.\s*[A-Z])"
 )
-PLANCK_NUM = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^\{?\s*(?:-(?:1[89]|[2-4]\d)|[3-9]\d)\s*\}?")  # not -15..-17: float tolerances
+PLANCK_NUM = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^\{?\s*(?:-(?:1[89]|[2-4]\d)|[3-9]\d)\s*\}?")  # -18..-49 and +30..+99; residuals excluded by has_quantity
+# A number quoted as a numerical residual is a tolerance, not a quantity:
+# "matched to 4e-18", "zero to 5e-12", "agreement to 1e-16".
+RESIDUAL = re.compile(r"discrepanc|residual|matched|vanish|zero\s+to|agreement|tolerance|"
+                      r"round[\s-]?off|precision|accura|holding|holds?\s+to|"
+                      r"verified|reproduc|finite[\s-]differenc", re.I)
+
+
+def has_quantity(text):
+    """True when some Planck-scale number in the text is a quantity and not a residual."""
+    for m in PLANCK_NUM.finditer(text):
+        before = text[max(0, m.start() - 8):m.start()]
+        if re.search(r"\bto\s*\$?\s*$", before):
+            continue                      # "vanishes to 4e-39", "1.0 to 1e-39"
+        ls = text.rfind("\n", 0, m.start()) + 1
+        le = text.find("\n", m.end())
+        line = text[ls:le if le != -1 else len(text)]
+        if not RESIDUAL.search(line):
+            return True
+    return False
 BARE_MAG = re.compile(r"(?<![\\\w.^{])(?:[1-9]\d{1,6})(?:\.\d+)?(?![0-9}])(?!\s*\\(?:pi|times|alpha|gamma|beta|mu|Lambda))")
 
 EXCLUDED_NAME = {"physics-units-and-the-original-planck-units.md",
@@ -326,7 +345,7 @@ def sweep(path):
     present = text.count(SENTENCE)
     # Only a real unit, or a number already written in Planck units, calls for
     # the sentence; a review-level hit is a question, not a dimension.
-    needs = any(h[3] and h[1] != "mixed" for h in hits) or bool(PLANCK_NUM.search(text))
+    needs = any(h[3] and h[1] != "mixed" for h in hits) or has_quantity(text)
     sentence_state = "once" if present == 1 else ("absent" if present == 0 else f"{present}x")
 
     bad_sentence = bool(needs) and present != 1
