@@ -51,7 +51,9 @@ The contrast with the connections is the whole difference of kinds. The vector m
 
 ### 4. Three reasons for the zero, of three strengths
 
-**The observed spectrum.** At the one-sided bound $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ the phase's own scale is $4.9\times10^{8}$ electron masses. A mass there is nine orders above the observed fermions; setting $m=0$ costs one number, tuning it to a part in $10^9$ costs a coincidence.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The observed spectrum.** At the one-sided bound $M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$ the phase's own scale is $4.9\times10^{8}$ electron masses. A mass there is nine orders above the observed fermions; setting $m=0$ costs one number, tuning it to a part in $10^9$ costs a coincidence.
 **The single source of mass.** The Yukawa $\bar\xi\Xi\xi$ is the only other channel, and it contributes nothing at $\langle\Xi\rangle=0$. So the phase has two independent zeros, one a coefficient and one a property of the phase, and exactly one source of fermion mass, downstream.
 **The ratio.** Below the restructuring the masses are $m_\alpha=yvD_\alpha$ with $D=\operatorname{diag}(-3,1,1,1)$. A bare mass adds to all four equally, giving $-3yv+m$ and $yv+m$ three times, hence
 

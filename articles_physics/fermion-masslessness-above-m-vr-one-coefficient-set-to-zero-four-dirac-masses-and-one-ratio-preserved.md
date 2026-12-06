@@ -76,7 +76,9 @@ A declaration needs a reason even when it cannot have a proof. Three are availab
 
 ### The Observed Spectrum and the Bound
 
-The phase has one scale, and it is bounded below and not fixed. The corpus's one-sided bound from the leptoquark sector is $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$, which puts a scalar sitting at the scale at $4.5\times10^{-22}\ \mathrm{kg}$, that is $4.9\times10^{8}$ electron masses.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The phase has one scale, and it is bounded below and not fixed. The corpus's one-sided bound from the leptoquark sector is $M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$, which puts a scalar sitting at the scale at $8.25\times10^{-15}$, that is $4.9\times10^{8}$ electron masses.
 
 A fermion mass at the phase's own scale would sit at that order, and the observed fermion masses sit nine orders below it at the bound and further below it if the scale is higher. Setting $m=0$ costs one number and no tuning. Setting $m$ to a part in $10^{9}$ of the primordial scale so that the electron comes out right costs a coincidence, and a coincidence is not a statement a ledger can carry. Between a choice that can be printed and a tuning that cannot, the phase prints the choice.
 
