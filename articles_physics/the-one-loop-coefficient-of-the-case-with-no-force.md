@@ -48,7 +48,9 @@ and the case evaluates it at $g_{4}=0$. The right-hand side is zero, not small: 
 
 **It does not mean the question is empty.** The zero answers a real question: *does the strength of the primordial force change with scale in this case?* No, and the reason is visible in one line. The zero is a result about the case, and the parent's nine e-folds are a result about the parent, and the two are the same computation read at two values.
 
-**What the zero does to the parent's numbers.** $\alpha_{4}(M_{X})=0.058$, $\alpha_{4}(M_{P})=0.0135$ and the pole at $17\ \mathrm{GeV}$ are all values of a running coupling. At the value there is no running coupling: $\alpha_{4}=0$ at every scale, so none of the three numbers is a statement about this case. Quoting them here, even as "the numbers the case would have", would be wrong: the case has no such numbers.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**What the zero does to the parent's numbers.** $\alpha_{4}(M_{X})=0.058$, $\alpha_{4}(M_{P})=0.0135$ and the pole at $5.56\times10^{-19}$ are all values of a running coupling. At the value there is no running coupling: $\alpha_{4}=0$ at every scale, so none of the three numbers is a statement about this case. Quoting them here, even as "the numbers the case would have", would be wrong: the case has no such numbers.
 
 ## The Running That Survives
 
@@ -140,7 +142,7 @@ The corpus's QCD article reads $b_{0}$ as a *content meter*: the number says how
 1. $b_{0}=34/3$ is a property of the content and is unchanged by the value.
 2. The three terms — antiscreening, fermion screening, scalar screening — all survive.
 3. The beta function is $-(b_{0}/16\pi^{2})g_{4}^{3}$, evaluated at $g_{4}=0$, so it vanishes identically.
-4. $\alpha_{4}=0$ at every scale; the parent's $0.058$, $0.0135$ and $17$ GeV are not statements about this case.
+4. $\alpha_{4}=0$ at every scale; the parent's $0.058$, $0.0135$ and $5.56\times10^{-19}$ are not statements about this case.
 5. The quartic coefficient $0.0570\lambda_{1}^{2}$ contains no $g_{4}$ and survives.
 6. The Yukawa loop subtracts, and the sign flip at $y=2.449\sqrt{\lambda_{1}}$ is untouched.
 7. The absence of the negative gauge contribution makes the case's quartic run slower than the parent's.

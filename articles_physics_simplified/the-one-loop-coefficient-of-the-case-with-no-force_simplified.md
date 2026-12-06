@@ -35,7 +35,9 @@ At $g_{4}=0$ the right-hand side is exactly zero, not small. The coefficient is 
 - Not an undefined coefficient: $34/3$ is correct.
 - Not a free content: the quartic and the Yukawa interact and run.
 - Not an empty question: it answers whether the force's strength changes with scale here — no, in one line.
-- Not the parent's numbers: $\alpha_{4}=0.058$, $0.0135$ and the $17$ GeV pole are values of a running coupling, and this case has none.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+- Not the parent's numbers: $\alpha_{4}=0.058$, $0.0135$ and the $5.56\times10^{-19}$ pole are values of a running coupling, and this case has none.
 
 ### 4. The running that survives
 
