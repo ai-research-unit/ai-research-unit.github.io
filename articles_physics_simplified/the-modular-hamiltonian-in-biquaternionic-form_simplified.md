@@ -106,6 +106,8 @@ $$
 \tilde H_{\Psi,\mathrm{modular}}=\beta\tilde H_{\Psi}+(\log Z)e_t,\qquad Z=1+\exp(-\beta\omega)=1.339596,\qquad \log Z=0.292368,
 $$
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 and on independent data $h_t=0.7$, $\vec h_{\Psi}=(0.3,-0.5,0.8)$, $\beta=1.2$ the same identity was checked with $Z=2\exp(-\beta h_t)\cosh(\beta\lvert\vec h_{\Psi}\rvert)=1.547753$, the difference vanishing to $4\times10^{-39}$.
 
 The failure when positivity is dropped: with $\tilde{Ϛ}_{\Psi}=\mathrm{diag}(1,0)$, $\Omega=e_t$ is not separating — a nonzero $\tilde Q_3$ has $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde Q_3^{*}\tilde Q_3)=0$, hence $\tilde Q_3\Omega=0$ — the Tomita rule is not single-valued, $\mathcal{M}_{\mathrm{mod}}$ has a kernel, $-\log\mathcal{M}_{\mathrm{mod}}$ diverges along that direction, and no modular Hamiltonian exists; the GNS inner product is degenerate and the closed form is not even available.
