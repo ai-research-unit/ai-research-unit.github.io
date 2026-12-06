@@ -25,7 +25,7 @@ the check that the case has not silently broken the colour Casimir.
 ### 2. The trajectory's mass
 
 $$
-m_{i}=\phi\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr).
+m_{i}=\phi\bigl(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U\bigr).
 $$
 
 At $\Xi=0$ every $m_{i}=0$: the worldline is massless and its acceleration is purely gauge. The trajectory's mass is
@@ -57,7 +57,7 @@ the force vanishes exactly where the mass does.**
 
 ### 5. How the loop resolves it
 
-$V_{\mathrm{eff}}$ is not flat. At $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ the trajectory has $m_{i}\neq0$ and the scalar force is
+$V_{\mathrm{eff}}$ is not flat. At $\phi_{*}\hat U_{*}$ the trajectory has $m_{i}\neq0$ and the scalar force is
 zero with nonzero curvature. The mass that makes the force consistent and the curvature that makes it restoring
 arrive in the same term — the loop.
 

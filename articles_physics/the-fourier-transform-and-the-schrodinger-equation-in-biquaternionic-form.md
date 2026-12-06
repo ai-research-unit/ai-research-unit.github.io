@@ -19,7 +19,7 @@ The other three readings are companions. *The Fourier Transform and the Schrödi
 
 ## Conventions
 
-The algebra and its units are those of *Algebra and Element Conventions*, the gradient and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles those of *Common Elements Conventions*, the material time that of *Physics Units and the Original Planck Units*.
+The algebra and its units are those of *Algebra and Element Conventions*, the gradient and the symbol rule those of *Operator and Calculus Conventions*, the two forms those of *Norm and Pairing Conventions*, the invertibles and the material time those of *Physics Units and Common Elements Conventions*.
 
 The bookkeeping is quoted once. With $t'$ the time and $r'_t=c\,t'$ the material time, a positive-frequency plane wave is $\tilde\Xi=\tilde\Xi_0\exp(-i\omega t'+2\pi i\vec\nu_\Phi\cdot\vec r)$, so
 
@@ -37,10 +37,10 @@ The constant setting is the licence. The Hamiltonian is a constant element $\til
 
 ## The Symbol of the Transform
 
-The transform of the equation. Write $\tilde{Ξ}_{\mathrm{fop}}(\omega)=\int\mathrm{d}t'\,e^{i\omega t'}\tilde\Xi(t')$. The transform of $i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ is
+The transform of the equation. Write $\hat{\tilde\Xi}(\omega)=\int\mathrm{d}t'\,e^{i\omega t'}\tilde\Xi(t')$. The transform of $i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ is
 
 $$
-\big(hf_{\mathrm{frq}}\,e_t-\tilde H_\Psi\big)\tilde{Ξ}_{\mathrm{fop}}(\omega)=0,
+\big(hf_{\mathrm{frq}}\,e_t-\tilde H_\Psi\big)\hat{\tilde\Xi}(\omega)=0,
 $$
 
 because $i \frac{h}{2\pi}\times(-i\omega)=hf_{\mathrm{frq}}$ and $\tilde H_\Psi$ is constant. The operator has become an element. The element is the symbol, and it depends on one real number.
@@ -169,7 +169,7 @@ The off-shell rank is four. The symbol is invertible at every frequency that is 
 
 **The transform does not leave the algebra, and it does not leave the sector.** Every transform here acts on a $\mathbb{B}$-valued function and returns one. No step carries a field out of $\mathbb{B}$, and no step pairs a material-sector element with an informational one. The sector statements of §*Conventions* are statements about one constant Hamiltonian.
 
-The symbol is not the spectrum of the operator setting. A symbol exists where the coefficients are constant. With $\tilde H_\Psi=H\,e_t$ and $H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/(2m)+V$, the frequency-space object is a convolution whose kernel is the transform of $V$, and there is no array to read. **The constant setting is a licence and not a convenience.**
+The symbol is not the spectrum of the operator setting. A symbol exists where the coefficients are constant. With $\tilde H_\Psi=\hat H\,e_t$ and $\hat H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/(2m)+V$, the frequency-space object is a convolution whose kernel is the transform of $V$, and there is no array to read. **The constant setting is a licence and not a convenience.**
 
 The article does not re-derive the solution. The flow, its $*$-unitarity and the two rates are the parent's and the polar companion's. What is added here is the shape of the zero set and the rank of the symbol, and nothing else.
 

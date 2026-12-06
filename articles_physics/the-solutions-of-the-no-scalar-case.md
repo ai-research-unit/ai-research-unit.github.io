@@ -55,8 +55,8 @@ polarisation.
 
 ## The Fermion Plane Waves
 
-**The dispersion.** The massless Dirac equation on a plane wave, $(\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma k)u=0$, has a
-nonzero solution only for $k^{2}=0$; the matrix $\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma k$ is nilpotent at $k^{2}=0$ and
+**The dispersion.** The massless Dirac equation on a plane wave, $(\varepsilon\!\cdot\!\gamma k)u=0$, has a
+nonzero solution only for $k^{2}=0$; the matrix $\varepsilon\!\cdot\!\gamma k$ is nilpotent at $k^{2}=0$ and
 invertible otherwise. So the fermions are massless and their dispersion is the light cone.
 
 **The count.** Eight Weyl fields, each with one helicity state and its antiparticle: sixteen states. In the
@@ -76,7 +76,7 @@ polarisation sum with a mass term in it.
 
 **The relation.** Every state of the case satisfies $k^{2}=0$: the gauge bosons because the curvature's
 quadratic part is $(\partial A)^{2}$ with no mass term, the fermions because the Dirac equation is
-$\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma k\,u=0$.
+$\varepsilon\!\cdot\!\gamma k\,u=0$.
 
 **The pole.** In a frame with $k=(|\vec k|,\vec k)$ the dispersion is $\omega=|\vec k|$: the states travel at the
 speed of light and have no rest frame. A massive state would have $\omega^{2}=|\vec k|^{2}+m^{2}$ and a rest

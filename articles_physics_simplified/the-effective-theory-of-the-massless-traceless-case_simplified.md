@@ -24,14 +24,14 @@ the orbit is not chosen at all.
 |---|---|---|---|
 | sixteen scalars | $+1$ | $\tfrac32$ | $+\operatorname{tr}H^{2}$ |
 | connections + ghosts (three polarisations) | $+3$ | $\tfrac56$ | $+3g_{4}^{4}\sum w_{a}^{2}$ |
-| four Dirac | $-4$ | $\tfrac32$ | $-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ |
+| four Dirac | $-4$ | $\tfrac32$ | $-4y^{4}\operatorname{tr}\hat U^{4}$ |
 
 The gauge term has three polarisations and not four because the fixing plus the ghost removes the longitudinal
 one. Using four with a scalar's constant gets the term wrong by $\tfrac43$.
 
 ### 2. The rule
 
-For fixed $\mathsf U_{\mathrm{dir}}$ the $\phi$ minimum is at $\ln(\phi_{*}^{2}/\mu^{2})=-(f+B)/A-\tfrac12$, with depth
+For fixed $\hat U$ the $\phi$ minimum is at $\ln(\phi_{*}^{2}/\mu^{2})=-(f+B)/A-\tfrac12$, with depth
 $-\tfrac12A\phi_{*}^{4}$. So the direction maximises $A e^{-2(f+B)/A}$.
 
 - **Tree limit** ($f\gg A$): minimise $f$.
@@ -40,7 +40,7 @@ $-\tfrac12A\phi_{*}^{4}$. So the direction maximises $A e^{-2(f+B)/A}$.
 
 ### 3. The two reference directions
 
-On the traceless hyperplane $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$, with the ends at the even
+On the traceless hyperplane $\operatorname{tr}\hat U^{4}\in[\tfrac14,\tfrac{7}{12}]$, with the ends at the even
 split $E$ and the one-against-three direction $D$.
 
 $$

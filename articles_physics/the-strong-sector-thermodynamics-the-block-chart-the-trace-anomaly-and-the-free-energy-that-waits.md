@@ -10,10 +10,10 @@
 **The answer.**
 
 $$
-\boxed{\;\varepsilon_{\mathrm{den}}-3p=\frac{\beta(g)}{2g}\bigl\langle F^{2}\bigr\rangle\ \text{(one combination)},\qquad p=p(n_{B},T)\ \text{(needs the chart)},\qquad \text{one equation, two unknowns}.\;}
+\boxed{\;\varepsilon-3p=\frac{\beta(g)}{2g}\bigl\langle F^{2}\bigr\rangle\ \text{(one combination)},\qquad p=p(n_{B},T)\ \text{(needs the chart)},\qquad \text{one equation, two unknowns}.\;}
 $$
 
-Two statements, and the second is the refusal. The **trace anomaly** gives one linear combination of $\varepsilon_{\mathrm{den}}$ and $p$ in the sector's own variables, and it is the sector's one thermodynamic identity. The pressure itself needs a free energy: the chart supplies the density and the flow, and the finite-temperature potential is what the corpus does not compute below $M_{\mathrm{VR}}$.
+Two statements, and the second is the refusal. The **trace anomaly** gives one linear combination of $\varepsilon$ and $p$ in the sector's own variables, and it is the sector's one thermodynamic identity. The pressure itself needs a free energy: the chart supplies the density and the flow, and the finite-temperature potential is what the corpus does not compute below $M_{\mathrm{VR}}$.
 
 **The article's thesis.** A thermodynamics of the strong sector is not forbidden by the phase; it is blocked by the free energy, and not by the chart, and this article says so in the closure's own vocabulary instead of leaving the slot blank. One identity is available and it is not enough, because a closure needs two.
 
@@ -28,12 +28,12 @@ The received letters, recorded once. The literature writes the off-block source 
 The anomaly is exact and it is a trace.
 
 $$
-T^{\mu}{}_{\mu}=\varepsilon_{\mathrm{den}}-3p=\frac{\beta(g)}{2g}\bigl\langle F^{a}_{\mu\nu}F^{a\mu\nu}\bigr\rangle ,
+T^{\mu}{}_{\mu}=\varepsilon-3p=\frac{\beta(g)}{2g}\bigl\langle F^{a}_{\mu\nu}F^{a\mu\nu}\bigr\rangle ,
 $$
 
-the standard statement, and the corpus uses it in the same form at [the primordial vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). For a conformal sector the right side vanishes and $\varepsilon_{\mathrm{den}}=3p$; **for this sector it does not**, because the coupling runs, and the running is what makes the condensate possible.
+the standard statement, and the corpus uses it in the same form at [the primordial vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html). For a conformal sector the right side vanishes and $\varepsilon=3p$; **for this sector it does not**, because the coupling runs, and the running is what makes the condensate possible.
 
-So the sector supplies one equation in two unknowns. A closure needs $\varepsilon_{\mathrm{den}}$ and $p$ separately, which needs the partition function, which needs the chart: the density to differentiate against, the flow to boost, and the volume to vary. The anomaly gives the difference and not either term.
+So the sector supplies one equation in two unknowns. A closure needs $\varepsilon$ and $p$ separately, which needs the partition function, which needs the chart: the density to differentiate against, the flow to boost, and the volume to vary. The anomaly gives the difference and not either term.
 
 That is a stronger statement than "not written". The sector is not silent: it says exactly which combination it knows, and why the other is missing.
 
@@ -57,12 +57,12 @@ None, and the reason is the free energy, not the chart.
 
 The closure's three tests cannot be run, because a test needs a potential: the chart supplies the density and the flow, and the free energy is not written. **Determinacy is not failed but undefined**; consistency would be Gibbs–Duhem and the chart's variables have no free energy to relate; integrability would need one potential per proper volume and the potential is the missing object.
 
-The one limit that could be stated is the conformal one, where the anomaly vanishes and $\varepsilon_{\mathrm{den}}=3p$; but the strong sector is precisely where the anomaly does not vanish, so the limit is the wrong end of the theory.
+The one limit that could be stated is the conformal one, where the anomaly vanishes and $\varepsilon=3p$; but the strong sector is precisely where the anomaly does not vanish, so the limit is the wrong end of the theory.
 
 ## Checks
 
-1. $\varepsilon_{\mathrm{den}}-3p=(\beta/2g)\langle F^{2}\rangle$ is one equation in two unknowns.
-2. A conformal sector has $\beta=0$ and $\varepsilon_{\mathrm{den}}=3p$; the strong sector has $\beta\neq0$.
+1. $\varepsilon-3p=(\beta/2g)\langle F^{2}\rangle$ is one equation in two unknowns.
+2. A conformal sector has $\beta=0$ and $\varepsilon=3p$; the strong sector has $\beta\neq0$.
 3. A pressure needs a volume derivative of a partition function, hence a zero-temperature subtraction.
 4. The condensate supplies a modulus and not a number density.
 5. The block chart descends the $\mathrm{SU}(4)$ label chart to $\mathrm{SU}(3)$, conditionally on $J_{\mathrm{ofb}}=0$.

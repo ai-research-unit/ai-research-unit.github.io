@@ -47,7 +47,7 @@ and it is the entry that decides whether the identity is stationary.
 
 ### 5. The identity minimum's consequence for channel counting
 
-If the vacuum sits at $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ the gauge group is unbroken and the connections stay massless, so
+If the vacuum sits at $\hat U=\tfrac12\mathbb 1$ the gauge group is unbroken and the connections stay massless, so
 the channels that need a gauge threshold stay closed even in the broken phase; only scalar–scalar channels open.
 
 ### 6. The return channel

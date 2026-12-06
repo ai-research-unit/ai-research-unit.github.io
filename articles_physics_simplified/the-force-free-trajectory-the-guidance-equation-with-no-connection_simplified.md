@@ -39,7 +39,7 @@ rest.
 The scalar polar form carries
 
 $$
-Q=-\frac{h^{2}}{8\pi^{2}m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
+Q=-\frac{\hbar^2}{2m}\frac{\Box\sqrt{\rho}}{\sqrt{\rho}}.
 $$
 
 It vanishes for a plane wave and produces the packet's spreading otherwise. It is a kinetic effect, not an

@@ -48,7 +48,7 @@ $1/e$.
 $\delta n=n(e\phi/kT)$, gives
 $\nabla^{2}\phi-\lambda_D^{-2}\phi=-q\delta^{3}(\mathbf r)/\epsilon_0$, and the solution is the screened Coulomb
 potential. The derivation uses the classical distribution, and that is where the classicality enters: the
-Boltzmann factor is the $\varepsilon_{\mathrm{cls}}\to0$ limit of the Fermi distribution.
+Boltzmann factor is the $h/2\pi\to0$ limit of the Fermi distribution.
 
 **The length's content.** $\lambda_D$ is the distance over which the gas can rearrange its charge. It grows with the
 temperature, because a hotter gas has more thermal energy to spend on rearrangement, and shrinks with the density

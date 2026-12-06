@@ -97,7 +97,7 @@ $\phi$ varies. A theory with a running coupling and no scale is a theory whose v
 running is what makes the "anywhere" into a "here".
 
 **What the running does not do.** It does not by itself choose a direction — $b_{0}$ is a number and the
-direction is $\mathsf U_{\mathrm{dir}}$'s. It does not fix the condensate's amplitude either: the gauge running's scale is
+direction is $\hat U$'s. It does not fix the condensate's amplitude either: the gauge running's scale is
 $\Lambda_{4}$, and the condensate's scale is $\phi_{*}$, and the relation between them is a matching question
 for §*The Effective Theory*.
 
@@ -146,8 +146,8 @@ scale where the logarithm vanishes. That is the same structure as $\Lambda_{\tex
 playing the role of the gauge coupling and $A$ the role of $b_{0}$.
 
 **The one difference from QCD.** In QCD the coefficient of the logarithm is fixed by the gauge group and the
-matter content, so $\Lambda$ is predicted up to one input. Here $A$ depends on the *direction* $\mathsf U_{\mathrm{dir}}$, so the
-transmuted scale is direction-dependent: $\phi_{*}(\mathsf U_{\mathrm{dir}})=\mu\exp[-(f+B)/2A-\tfrac14]$. Two directions have
+matter content, so $\Lambda$ is predicted up to one input. Here $A$ depends on the *direction* $\hat U$, so the
+transmuted scale is direction-dependent: $\phi_{*}(\hat U)=\mu\exp[-(f+B)/2A-\tfrac14]$. Two directions have
 two different scales, and the ratio is $\exp[-\tfrac12((f+B)/A\big|_D-(f+B)/A\big|_E)]$ — the exponent the
 effective-theory article maximises. So the case's transmutation is not one number but a function on the orbit,
 and the direction choice and the scale choice are the same computation.
@@ -170,7 +170,7 @@ exponent has the mechanism and not the number; a reader who quotes the number wi
 number and not the mechanism. The article's purpose is that the two cannot be separated.
 
 **The running's face.** $A$ is the coefficient of the logarithm, so it is also (up to a factor) the one-loop beta
-function of the quartic in the direction $\mathsf U_{\mathrm{dir}}$: $\beta_{\lambda}\supset A$-type terms. So the same number that
+function of the quartic in the direction $\hat U$: $\beta_{\lambda}\supset A$-type terms. So the same number that
 sets the scale's exponent also sets the running of the couplings that produce it — a self-consistency the case
 inherits from the general structure of the CW potential and which the article states as a check rather than as a
 derivation.
@@ -208,7 +208,7 @@ $M_{P}$ with $b_{0}=\tfrac{34}{3}$, and the two faces are one logarithm read at 
 | --- | --- |
 | $\phi_{*}$ | the scale of the one-loop minimum |
 | $\Lambda$ | a transmuted scale, $\mu\exp(-\int dg/\beta)$ |
-| $f$, $B$ | the tree shape $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$ and the finite part |
+| $f$, $B$ | the tree shape $\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$ and the finite part |
 | $\alpha_{4}$ | $g_{4}^{2}/4\pi$ |
 
 ## Further Reading

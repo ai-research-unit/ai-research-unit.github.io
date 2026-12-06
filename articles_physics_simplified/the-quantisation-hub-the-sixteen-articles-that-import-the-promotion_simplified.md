@@ -13,7 +13,7 @@ An import is bound to what it imports, so the sixteen are spread across the corp
 
 ### 2. The order is bracket, ladder, state space, objects
 
-Bracket first, then the ladder, then the vacuum and the state space, then the objects built on them: the Wick theorem, the functional integral, the generating functional, the determinant, the $S$-matrix, LSZ, the spin–statistics theorem and the group flow. A reader who starts at the $S$-matrix will not know which of the sixteen carries the postulate — and the postulate sits in the six canonical-quantisation articles and nowhere else: they write $[\xi_{\mathrm{fop,pot}},\pi_{\mathrm{fop}}]=i\frac{h}{2\pi}\delta$, and the other ten use the result. The classical half of that equation is the variational family's, and the companion article derives it from the action.
+Bracket first, then the ladder, then the vacuum and the state space, then the objects built on them: the Wick theorem, the functional integral, the generating functional, the determinant, the $S$-matrix, LSZ, the spin–statistics theorem and the group flow. A reader who starts at the $S$-matrix will not know which of the sixteen carries the postulate — and the postulate sits in the six canonical-quantisation articles and nowhere else: they write $[\hat\xi_{\mathrm{pot}},\hat\pi]=i\frac{h}{2\pi}\delta$, and the other ten use the result. The classical half of that equation is the variational family's, and the companion article derives it from the action.
 
 ### 3. The section is a place, with five slots and twelve rows
 
@@ -60,4 +60,4 @@ The corpus quantises by import: sixteen articles apply a postulated bracket-to-c
 
 - The per-row descriptions of all twelve section articles, the summary of notation, the summary section, and the further reading. The full six-subsection layout and the individual link lists of the sixteen are also reduced to their groups.
 
-Kept: the distribution of the sixteen across the corpus, the reading order, the location of the postulate with the $[\xi_{\mathrm{fop,pot}},\pi_{\mathrm{fop}}]=i\frac{h}{2\pi}\delta$ display, the six-slot table with what each imports, the distinction between the sixteen and the section, the four kinds of import with the six algebra-native rows, the accumulation of imports (rows 8, 11, 19), and the three things the sixteen do not do with $[a,a^{\dagger}]=e_{t}$, the quartic vertex and $\mathrm{U}(2)$.
+Kept: the distribution of the sixteen across the corpus, the reading order, the location of the postulate with the $[\hat\xi_{\mathrm{pot}},\hat\pi]=i\frac{h}{2\pi}\delta$ display, the six-slot table with what each imports, the distinction between the sixteen and the section, the four kinds of import with the six algebra-native rows, the accumulation of imports (rows 8, 11, 19), and the three things the sixteen do not do with $[a,a^{\dagger}]=e_{t}$, the quartic vertex and $\mathrm{U}(2)$.

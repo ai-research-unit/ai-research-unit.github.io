@@ -154,11 +154,11 @@ $$
 with two spin states for the particle and two for the antiparticle. The dispersion is again
 \(E^2=p^2c^2+m^2c^4\).
 
-The non-relativistic limit is the Pauli equation. Write $\psi=e^{-\frac{2\pi imc^2t}{h}}(\varphi,\chi)$ and keep the large
+The non-relativistic limit is the Pauli equation. Write $\psi=e^{-imc^2t/\hbar}(\varphi,\chi)$ and keep the large
 component $\varphi$; the Dirac equation becomes
 
 $$
-i\frac{h}{2\pi}\partial_t\varphi=\frac{(\sigma\cdot p)^2}{2m}\varphi,
+i\hbar\partial_t\varphi=\frac{(\sigma\cdot p)^2}{2m}\varphi,
 $$
 
 which is the free Pauli equation. The coupling terms of the full Pauli equation, $eA_0$ and $-e\sigma\cdot B/2m$, are
@@ -192,10 +192,10 @@ vertex that could pair them. The free layer's scalar is real, so the two branche
 field: the *same* operator multiplies $e^{ikx}$ and $e^{-ikx}$, and the count of degrees of freedom stays one.
 
 The static limit is the Yukawa potential, with range \(1/m\). The non-relativistic limit is the Schrödinger
-equation: writing $h=e^{-\frac{2\pi imc^2t}{h}}\eta$ and keeping the slowly varying $\eta$ gives
+equation: writing $h=e^{-imc^2t/\hbar}\eta$ and keeping the slowly varying $\eta$ gives
 
 $$
-i\frac{h}{2\pi}\partial_t\eta=-\frac{h^{2}}{8\pi^{2}m}\nabla^2\eta .
+i\hbar\partial_t\eta=-\frac{\hbar^2}{2m}\nabla^2\eta .
 $$
 
 The scalar is the radial mode of the display's doublet. The three Goldstones are not separate fields in the free

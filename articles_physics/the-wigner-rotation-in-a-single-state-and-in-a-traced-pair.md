@@ -45,7 +45,7 @@ So $\tilde R$ has content exactly when something fails to rotate with it. Two ca
 
 ### A rotation that varies over a discarded label
 
-Take one spin, two branches, unequal weights, and a different rotation on each branch. The state is $\sqrt{w}\,\lvert\uparrow\rangle\lvert p_a\rangle+\sqrt{1-w}\,\lvert\uparrow\rangle\lvert p_b\rangle$ with $w=0.7$, the branch $a$ is left alone, and branch $b$ is rotated by $\omicron_{\mathrm{ang}}$ about $\vec u_x$; the label is then traced out.
+Take one spin, two branches, unequal weights, and a different rotation on each branch. The state is $\sqrt{w}\,\lvert\uparrow\rangle\lvert p_a\rangle+\sqrt{1-w}\,\lvert\uparrow\rangle\lvert p_b\rangle$ with $w=0.7$, the branch $a$ is left alone, and branch $b$ is rotated by $\omicron_{\mathrm{ang}}$ about $\hat x$; the label is then traced out.
 
 | $\omicron_{\mathrm{ang}}$ | $\lvert\vec s\rvert$ | $N$ |
 | --- | --- | --- |
@@ -73,7 +73,7 @@ So a Wigner rotation applied to one spin, or to both with the same angle, does n
 
 ### The pair that does change
 
-Distribute the rotation over a label and discard the label. The state is $\bigl(\lvert\digamma_{\mathrm{st}}\rangle\lvert p_a\rangle+\lvert\digamma_{\mathrm{st}}\rangle\lvert p_b\rangle\bigr)/\sqrt2$ with $\lvert\digamma_{\mathrm{st}}\rangle=(\lvert\uparrow\uparrow\rangle+\lvert\downarrow\downarrow\rangle)/\sqrt2$; branch $a$ gets the identity on both spins and branch $b$ gets $\mathrm{SU}(2)_{\vec u_z}(\omicron_{\mathrm{ang}})$ on both; the label is traced out.
+Distribute the rotation over a label and discard the label. The state is $\bigl(\lvert\digamma_{\mathrm{st}}\rangle\lvert p_a\rangle+\lvert\digamma_{\mathrm{st}}\rangle\lvert p_b\rangle\bigr)/\sqrt2$ with $\lvert\digamma_{\mathrm{st}}\rangle=(\lvert\uparrow\uparrow\rangle+\lvert\downarrow\downarrow\rangle)/\sqrt2$; branch $a$ gets the identity on both spins and branch $b$ gets $\mathrm{SU}(2)_{\hat z}(\omicron_{\mathrm{ang}})$ on both; the label is traced out.
 
 | $\omicron_{\mathrm{ang}}$ | concurrence | purity |
 | --- | --- | --- |

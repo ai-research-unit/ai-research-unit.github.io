@@ -41,11 +41,11 @@ The surplus in the second row — eight generators, nine entries — is the inte
 ### 4. The accumulated phase is the corner's number
 
 $$
-\Phi=\frac{2\pi L}{\lambda_m}=\frac1\varepsilon_{\mathrm{ad}}
+\Phi=\frac{2\pi L}{\lambda_m}=\frac1\varepsilon
 =1.6\times10^{11}\ \text{rad}
 $$
 
-for the electron at $1$ cm: the number of reduced carrier wavelengths in the apparatus, equal to $\frac{2\pi pL}{h}$ when
+for the electron at $1$ cm: the number of reduced carrier wavelengths in the apparatus, equal to $pL/\hbar$ when
 $p=mc$. It is large, and it is what the eikonal expansion is in.
 
 ### 5. Three phases and why two are absent
@@ -61,8 +61,8 @@ because there is no connection. That is the whole object: a line, a phase, and a
 ### 7. The stationary phase is exact for a quadratic action
 
 $$
-K(x,x')=\left(\frac{m}{i\,hT}\right)^{3/2}
-\exp\!\left(\frac{2\pi i}{h}\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right).
+K(x,x')=\left(\frac{m}{2\pi i\hbar T}\right)^{3/2}
+\exp\!\left(\frac{i}{\hbar}\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right).
 $$
 
 For a quadratic action the stationary-phase evaluation is the integral, not an approximation to it, and the Van Vleck
@@ -86,7 +86,7 @@ loops, each term a diagram. The layer's series stops at the first term, for the 
 3. The strong sector's Wilson line is an $\mathrm{SU}(3)$ matrix because the gluons do not commute.
 4. The dimension count — one entry against nine — is the interaction the ray deleted.
 5. The accumulated phase is $2\pi L/\lambda_m=1.6\times10^{11}$ rad for the electron at one centimetre, the
-   reciprocal of $\varepsilon_{\mathrm{ad}}$.
+   reciprocal of $\varepsilon$.
 
 ## One-Sentence Version
 

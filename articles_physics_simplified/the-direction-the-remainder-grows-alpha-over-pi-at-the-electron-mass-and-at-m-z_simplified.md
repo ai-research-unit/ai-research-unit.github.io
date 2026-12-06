@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The remainder of $\varepsilon_{\mathrm{cls}}\to0$ is $\alpha/\pi$ evaluated at the scale of the observable, so it grows with the scale because $\beta>0$: $2.32\times10^{-3}$ at the electron mass and $2.49\times10^{-3}$ at $M_Z$. The primordial phase's corner runs the other way.
+**Claim.** The remainder of $h/2\pi\to0$ is $\alpha/\pi$ evaluated at the scale of the observable, so it grows with the scale because $\beta>0$: $2.32\times10^{-3}$ at the electron mass and $2.49\times10^{-3}$ at $M_Z$. The primordial phase's corner runs the other way.
 
 $$
 \boxed{\;
@@ -19,7 +19,7 @@ $$
 
 ### 1. The corner deletes a correction, not a term
 
-The density is fixed, $-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_f\bar\psi_f(i\gamma_\mu D_\mu-m_f)\psi_f$, and no term in it carries $h/2\pi$ explicitly. Sending $\varepsilon_{\mathrm{cls}}\to0$ therefore deletes the *loop correction* to each coefficient, not the coefficient. The remainder is the correction over the tree term, which is one, so it is a pure number: $\alpha/\pi$ times a logarithm or a constant. There is no absolute size to quote, because the density offers no unit for one.
+The density is fixed, $-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_f\bar\psi_f(i\gamma_\mu D_\mu-m_f)\psi_f$, and no term in it carries $h/2\pi$ explicitly. Sending $h/2\pi\to0$ therefore deletes the *loop correction* to each coefficient, not the coefficient. The remainder is the correction over the tree term, which is one, so it is a pure number: $\alpha/\pi$ times a logarithm or a constant. There is no absolute size to quote, because the density offers no unit for one.
 
 ### 2. Where the ratio comes from
 
@@ -29,7 +29,7 @@ The density is fixed, $-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_f\bar\psi_f(i\gamma_\m
 | the vacuum polarisation | $\alpha/3\pi$ times $(\ln(k^{2}/m^{2})-\tfrac53)$ | deleted |
 | the tree current–current term | $1$ | kept exactly |
 
-The two loop structures are the whole remainder. The tree amplitudes, the Coulomb potential and the current–current interaction survive $\varepsilon_{\mathrm{cls}}=0$ untouched, which is why the corner has an exact part and a priced part.
+The two loop structures are the whole remainder. The tree amplitudes, the Coulomb potential and the current–current interaction survive $h/2\pi=0$ untouched, which is why the corner has an exact part and a priced part.
 
 ### 3. The direction is the sign of $b$
 

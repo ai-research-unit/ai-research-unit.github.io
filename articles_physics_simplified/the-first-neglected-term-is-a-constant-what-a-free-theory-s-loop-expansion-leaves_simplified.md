@@ -6,7 +6,7 @@
 **Claim.** A free theory's loop expansion has two terms and stops. The second is the Gaussian determinant, whose logarithm is the vacuum energy density — a constant. The third would need a vertex and is exactly zero. The corner's remainder shifts no row, no mass and no propagator, and is visible only as a difference between two boundary conditions.
 
 $$
-\boxed{\;\Gamma[\phi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\phi_{\mathrm{cl}}]+\frac{h}{2\pi}\,(\text{constant})+0\cdot\frac{h^{2}}{4\pi^{2}}+\cdots\;}
+\boxed{\;\Gamma[\phi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\phi_{\mathrm{cl}}]+\hbar\,(\text{constant})+0\cdot\hbar^{2}+\cdots\;}
 $$
 
 ## The Load-Bearing Ideas
@@ -16,7 +16,7 @@ $$
 Around the saddle the generating functional is the classical exponential times the Gaussian determinant times a bracket. In an interacting theory that bracket is a sum of one-vertex diagrams, then two-vertex diagrams. Here every vertex is zero, so every bracket is the empty sum:
 
 $$
-Z[J]=e^{\frac{2\pi i}{h}S[\phi_{\mathrm{cl}}]}\;\det(K)^{-1/2}\left(1+0+0+\cdots\right).
+Z[J]=e^{\frac{i}{\hbar}S[\phi_{\mathrm{cl}}]}\;\det(K)^{-1/2}\left(1+0+0+\cdots\right).
 $$
 
 The series is not asymptotic. It ends, for want of objects to add.
@@ -26,7 +26,7 @@ The series is not asymptotic. It ends, for want of objects to add.
 The determinant's logarithm is
 
 $$
-\frac{h}{4\pi}\mathrm{Tr}\ln K=-\int\mathrm d^{4}x\;\mathcal E_{0},
+\frac{\hbar}{2}\mathrm{Tr}\ln K=-\int\mathrm d^{4}x\;\mathcal E_{0},
 $$
 
 the zero-point energy density times the volume. In the display the one-loop term is a function of the field, because the loop's mass depends on the field. Here the masses are constants, so the trace is field independent and the term is a constant.
@@ -46,8 +46,8 @@ Every Euler–Lagrange equation is blind to a constant, because a derivative of 
 Between two plates the zero-point sum depends on the separation, and the difference is finite:
 
 $$
-\frac{E}{A}=-\frac{\pi^{2} hc}{2\pi 720L^{3}},\qquad
-P=\frac{\pi^{2} hc}{2\pi 240L^{4}}=1.3\times10^{-3}\ \mathrm{Pa}\ \text{at}\ L=1\ \mu\mathrm{m}.
+\frac{E}{A}=-\frac{\pi^{2}\hbar c}{720L^{3}},\qquad
+P=\frac{\pi^{2}\hbar c}{240L^{4}}=1.3\times10^{-3}\ \mathrm{Pa}\ \text{at}\ L=1\ \mu\mathrm{m}.
 $$
 
 That pressure is a difference of two constants, which is the only way a constant becomes a measurement.
@@ -65,12 +65,12 @@ There is no order at which anything is left out. That is why this is the weakest
 A Gaussian integral equals its saddle-point value,
 
 $$
-Z[J]=\exp\!\left(\frac{2\pi i}{h}S_{\mathrm{cl}}[J]\right)\det K^{-1/2},
+Z[J]=\exp\!\left(\frac{i}{\hbar}S_{\mathrm{cl}}[J]\right)\det K^{-1/2},
 $$
 
 and both factors are exact. "The classical solution" is therefore not the first term of a series; it is the object.
 
-$\varepsilon_{\mathrm{cls}}\to0$ does not pick one solution: it declares the space of solutions to be the answer. That space is linear, so
+$h/2\pi\to0$ does not pick one solution: it declares the space of solutions to be the answer. That space is linear, so
 superposition survives the corner, and the one history is a choice of initial data rather than a collapse.
 
 ### 8. The determinant is a function of the operator, not of the solution

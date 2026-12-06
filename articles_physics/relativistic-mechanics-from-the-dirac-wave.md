@@ -9,7 +9,7 @@ The biquaternionic Dirac equation is first order and its solutions are waves. At
 
 The claim, stated narrowly. The mass shell is the leading term of a short-wavelength expansion of the Dirac wave. It is not predicted by the algebra nor created by the limit: $\nu_m=\frac{m\,c}{h}$ is already there. What the limit supplies is the reading of the phase gradient as the mechanical momentum, and with it the flow.
 
-The parameter is the companion's. With $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$, the spinor phase $\theta_{\mathrm{phs}}=\frac{2\pi S_{\tilde\Xi}}{h}$ real because the action of the field is real, the small quantity is $\varepsilon_{\mathrm{ad}}=1/(2\pi\nu_{\Phi}L)=\frac{h}{2\pi pL}$, $L$ the length over which $A$ varies. The criterion and the error operator are established in *The Non-Quantum Limit of the Biquaternion Model* and are used here, not restated.
+The parameter is the companion's. With $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$, the spinor phase $\theta_{\mathrm{phs}}=\frac{2\pi S_{\tilde\Xi}}{h}$ real because the action of the field is real, the small quantity is $\epsilon=1/(2\pi\nu_{\Phi}L)=\frac{h}{2\pi pL}$, $L$ the length over which $A$ varies. The criterion and the error operator are established in *The Non-Quantum Limit of the Biquaternion Model* and are used here, not restated.
 
 What this is not. It is not the $\beta\ll1$ limit of *The Dirac Equation in Biquaternionic Form: Solutions and the Non-Relativistic Limit*, which subtracts the rest phase and yields a non-relativistic wave; this yields a relativistic flow. The two compose, as §*Where the Two Limits Meet* says.
 
@@ -34,7 +34,7 @@ The expansion. Write $\tilde\Xi=Ae^{i\theta_{\mathrm{phs}}}\xi$ with $A>0$ real,
 Throughout, $\theta_{\mathrm{phs}}:=\frac{2\pi S_{\tilde\Xi}}{h}$ is the spinor phase, a real angle: the polar form separates the amplitude $\lVert\tilde\Xi\rVert$ from the phase, so $S_{\tilde\Xi}$ is real and $\exp(i\theta_{\mathrm{phs}})$ has modulus one.
 
 $$
-\tilde\nabla_\Phi\tilde\Xi=\frac{2\pi}{h}\left(\frac{\partial_{t}S_{\tilde\Xi}}{c}e_{t}+i\nabla S_{\tilde\Xi}\right)\tilde\Xi+\mathcal{O}(\varepsilon_{\mathrm{ad}}),
+\tilde\nabla_\Phi\tilde\Xi=\frac{2\pi}{h}\left(\frac{\partial_{t}S_{\tilde\Xi}}{c}e_{t}+i\nabla S_{\tilde\Xi}\right)\tilde\Xi+\mathcal{O}(\epsilon),
 $$
 
 so the gradient acts, to leading order, as multiplication by $2\pi i\tilde\Upsilon_{\Phi}$, with $\tilde\Upsilon_{\Phi}=\frac{\tilde P_{\Phi}}{h}$ the element of *The Three Wavenumbers of a Particle*. Its $e_{t}$ entry is real and its vector part imaginary, as the display shows. The limit is the statement that this term dominates.
@@ -53,15 +53,15 @@ $$
 
 No line is dropped and no order taken: one identity in the two real functions $A$ and $S_{\tilde\Xi}$.
 
-Three lines, three orders. The first is a difference of energies, of scale $p^{2}$, with no $\frac{h}{2\pi}$ in it. The second, over the first, is $\frac{h^{2}}{(2\pi)^{2} p^{2}L^{2}}=\varepsilon_{\mathrm{ad}}^{2}$; its bracket is the companion's quantum potential. The third, over the first, is $\frac{h}{2\pi pL}=\varepsilon_{\mathrm{ad}}$. The identity reads $1:\varepsilon_{\mathrm{ad}}^{2}:\varepsilon_{\mathrm{ad}}$, and $\frac{h}{2\pi}$ is never set to zero.
+Three lines, three orders. The first is a difference of energies, of scale $p^{2}$, with no $\frac{h}{2\pi}$ in it. The second, over the first, is $\frac{h^{2}}{(2\pi)^{2} p^{2}L^{2}}=\epsilon^{2}$; its bracket is the companion's quantum potential. The third, over the first, is $\frac{h}{2\pi pL}=\epsilon$. The identity reads $1:\epsilon^{2}:\epsilon$, and $\frac{h}{2\pi}$ is never set to zero.
 
-Order zero. Dropping the $\varepsilon_{\mathrm{ad}}^{2}$ line leaves the first line zero, which with $E=-\partial_{t}S_{\tilde\Xi}$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ reads
+Order zero. Dropping the $\epsilon^{2}$ line leaves the first line zero, which with $E=-\partial_{t}S_{\tilde\Xi}$ and $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ reads
 
 $$
 \boxed{\;\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}\;}
 $$
 
-which is the mass shell and the relativistic Hamilton–Jacobi equation: the phase is a complete integral and its gradient the four-momentum. **The limit discards the quantum potential; the $\varepsilon_{\mathrm{ad}}$ line is not an error but the next order's equation**, as §*Order One* shows. The relative error is $\varepsilon_{\mathrm{ad}}^{2}$.
+which is the mass shell and the relativistic Hamilton–Jacobi equation: the phase is a complete integral and its gradient the four-momentum. **The limit discards the quantum potential; the $\epsilon$ line is not an error but the next order's equation**, as §*Order One* shows. The relative error is $\epsilon^{2}$.
 
 The mass is recovered, not derived. The first line carries $m$ because $\nu_m$ did; the expansion adds only $E=-\partial_{t}S_{\tilde\Xi}$, $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$.
 
@@ -122,7 +122,7 @@ What this is, precisely. Minimal coupling supplies the charge and the potentials
 
 ## Order One: the Transport Equation, and the Spin
 
-The $\varepsilon_{\mathrm{ad}}$ line is the current. Vanishing of the third line of the identity above is
+The $\epsilon$ line is the current. Vanishing of the third line of the identity above is
 
 $$
 \frac{1}{c^{2}}\partial_{t}\!\left(A^{2}\partial_{t}S_{\tilde\Xi}\right)-\vec\nabla_\Phi\cdot\left(A^{2}\vec\nabla_\Phi S_{\tilde\Xi}\right)=0,
@@ -132,7 +132,7 @@ which is $\sum_{\imath}\partial_{\imath}(A^{2}\partial_{\imath} S_{\tilde\Xi})=0
 
 Why the spin cannot appear at order zero. The leading multiplier is a single biquaternion and the eikonal is its norm, $\langle\tilde\Upsilon_{\Phi}\rangle_{\natural}$. A norm is central, so it commutes with $\xi$ and cannot act on it. **The spin is an order-one effect by construction, not by neglect.**
 
-Where the spin sits, in the corpus's own terms. *From the Spin to the Carriers and the Closures* defines $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$, Hermitian in $\mathbb{B}_{\Psi}$, with $\mathsf{M}_2(\tilde S_{\Psi,k})=\frac{h}{4\pi}\sigma_{\imath}$. Three consequences follow, and all three hold here. $\frac{h}{2\pi}$ is not sent to zero in this limit, only $\varepsilon_{\mathrm{ad}}$, so $\frac{h}{4\pi}$ survives and the passage removes no spin. The leading eikonal being central, it commutes with every $\tilde S_{\Psi,k}$, which is why the force above carried none. And at order one the operator is the failure of the two orderings to commute, whose tangent form is the field strength contracted with $\sigma_{\imath\jmath}$; its space–space part is $\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}B_{\imath}$, so the expected term is $-\frac{ϙ}{m}\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}B_{\imath}$, which is $g=2$ as *The Classical Origin of $g=2$ in Biquaternionic Form* has it. This article locates that term rather than deriving it; *The Classical Spinning Particle* names it as open question four, and its $d\tilde P_{\Phi}/d\tau=ϙ\,\mathrm{F}(\tilde V_{\Phi})$ of *The Lorentz Force in Biquaternion Form* is the covariant form of the result above.
+Where the spin sits, in the corpus's own terms. *From the Spin to the Carriers and the Closures* defines $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_{\imath}$, Hermitian in $\mathbb{B}_{\Psi}$, with $\mathsf{M}_2(\tilde S_{\Psi,k})=\frac{h}{4\pi}\sigma_{\imath}$. Three consequences follow, and all three hold here. $\frac{h}{2\pi}$ is not sent to zero in this limit, only $\epsilon$, so $\frac{h}{4\pi}$ survives and the passage removes no spin. The leading eikonal being central, it commutes with every $\tilde S_{\Psi,k}$, which is why the force above carried none. And at order one the operator is the failure of the two orderings to commute, whose tangent form is the field strength contracted with $\sigma_{\imath\jmath}$; its space–space part is $\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}B_{\imath}$, so the expected term is $-\frac{ϙ}{m}\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}B_{\imath}$, which is $g=2$ as *The Classical Origin of $g=2$ in Biquaternionic Form* has it. This article locates that term rather than deriving it; *The Classical Spinning Particle* names it as open question four, and its $d\tilde P_{\Phi}/d\tau=ϙ\,\mathrm{F}(\tilde V_{\Phi})$ of *The Lorentz Force in Biquaternion Form* is the covariant form of the result above.
 
 ## Where the Two Limits Meet
 
@@ -142,7 +142,7 @@ $$
 m\frac{d\vec v}{dt}=ϙ\left(\vec E+\vec v\times\vec B\right).
 $$
 
-The other order is the companion's. Subtracting the rest phase first gives the non-relativistic wave, whose eikonal is the non-relativistic Hamilton–Jacobi equation. They share no parameter: $\beta$ and $\varepsilon_{\mathrm{ad}}$ are independent, four orders of magnitude apart at $\beta=0.01$.
+The other order is the companion's. Subtracting the rest phase first gives the non-relativistic wave, whose eikonal is the non-relativistic Hamilton–Jacobi equation. They share no parameter: $\beta$ and $\epsilon$ are independent, four orders of magnitude apart at $\beta=0.01$.
 
 ## Case Checked
 
@@ -157,7 +157,7 @@ The first row is exact at every $\beta$, since $\vec p\,c^{2}/E=\gamma m\vec v\,
 
 The checks. The identity of §*Order Zero* was tested at five hundred values of $(x,t)$: its real line to $4.3\times10^{-14}$, its imaginary line to $3.6\times10^{-15}$, the latter equal to the continuity equation to $2.7\times10^{-15}$. The Lorentz force was derived symbolically for arbitrary $S_{\tilde\Xi}$, $\xi_{\mathrm{pot}}$, $\vec A$, with zero residual.
 
-A plane wave is already there. For $\tilde\Xi=\xi e^{-i\theta_{\mathrm{pwp}}}$ the amplitude is constant and $\varepsilon_{\mathrm{ad}}=0$, so the eikonal is the dispersion relation $\frac{\omega^{2}}{c^{2}}-\lvert2\pi\vec\nu_\Phi\rvert^{2}=4\pi^{2}\nu_m^{2}$ exactly. At the other end a caustic makes $A$ diverge, $\varepsilon_{\mathrm{ad}}$ large, the expansion void.
+A plane wave is already there. For $\tilde\Xi=\xi e^{-i\theta_{\mathrm{pwp}}}$ the amplitude is constant and $\epsilon=0$, so the eikonal is the dispersion relation $\frac{\omega^{2}}{c^{2}}-\lvert2\pi\vec\nu_\Phi\rvert^{2}=4\pi^{2}\nu_m^{2}$ exactly. At the other end a caustic makes $A$ diverge, $\epsilon$ large, the expansion void.
 
 The angle is $\theta_{\mathrm{pwp}}=\frac{p\cdot x}{h}=\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r$: a real four-momentum paired with a real position over $\frac{h}{2\pi}$, so the angle is real.
 
@@ -172,7 +172,7 @@ The mass is recovered rather than derived: $\nu_m$ carried it. The spin is absen
 | Symbol | Meaning |
 |---|---|
 | $\tilde\Xi=A\exp\!\left(i\theta_{\mathrm{phs}}\right)\xi$ | The wave in amplitude and phase; $A>0$ real, $S_{\tilde\Xi}$ the action of the field, $\xi$ slowly varying; the companion writes the exponent $\frac{\nu_miS_{\tilde\Xi}}{m\,c}$, which is the same number |
-| $\varepsilon_{\mathrm{ad}}=\frac{1}{2\pi\nu_{\Phi}L}=\frac{h}{2\pi pL}$ | The parameter of the limit; $L$ the length over which $A$ varies |
+| $\epsilon=\frac{1}{2\pi\nu_{\Phi}L}=\frac{h}{2\pi pL}$ | The parameter of the limit; $L$ the length over which $A$ varies |
 | $\nu_m=\frac{m\,c}{h}$ | The mass wave number; the reciprocal of the Compton wavelength |
 | $E=-\partial_{t}S_{\tilde\Xi}$, $\vec p=\vec\nabla_\Phi S_{\tilde\Xi}$ | Energy and momentum read off the phase |
 | $\Pi_{t}=\partial_{t}S_{\tilde\Xi}+ϙ\xi_{\mathrm{pot}}$, $\vec\pi=\vec\nabla_\Phi S_{\tilde\Xi}-ϙ\vec A$ | The canonical and the kinetic momentum, minimally coupled |

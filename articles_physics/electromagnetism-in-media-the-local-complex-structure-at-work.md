@@ -944,7 +944,7 @@ Basis operators compose by composing their factors, $L_aR_b\,L_cR_d=L_{ac}R_{db}
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,
 \qquad
-\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),
+\varepsilon=(1,-1,-1,-1),
 $$
 
 $$

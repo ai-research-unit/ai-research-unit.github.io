@@ -197,7 +197,7 @@ which is the reality condition of the real slice. For a complexified momentum th
 
 ## The Brackets as the Invariant Pairing
 
-The spinor module carries the invariant symplectic form $\varepsilon_{\mathrm{sym}}(\tilde{Ξ},\xi_{\mathrm{alt}})=\tilde{Ξ}^T\epsilon\,\xi_{\mathrm{alt}}$ (*The Spinor Module in Biquaternionic Form and Its Lorentz Action*), and the two brackets of the formalism are that form applied to the factors of two different momenta:
+The spinor module carries the invariant symplectic form $\varepsilon(\tilde{Ξ},\xi_{\mathrm{alt}})=\tilde{Ξ}^T\epsilon\,\xi_{\mathrm{alt}}$ (*The Spinor Module in Biquaternionic Form and Its Lorentz Action*), and the two brackets of the formalism are that form applied to the factors of two different momenta:
 
 $$
 \langle ij\rangle=\varpi_{\mathrm{twz},i}^{T}\epsilon\,\varpi_{\mathrm{twz},j}=-\langle ji\rangle,

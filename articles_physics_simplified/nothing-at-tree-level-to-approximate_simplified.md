@@ -4,14 +4,14 @@
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
 **Claim.** The case's three outputs — an amplitude, a direction, a spectrum — exist only at one loop. $\phi_{*}$ comes
-from $\partial_{\phi}V_{\mathrm{eff}}=0$, $\mathsf U_{\mathrm{dir}}_{*}$ from minimising $f/A+c-\ln A$, and the sixteen masses from the
+from $\partial_{\phi}V_{\mathrm{eff}}=0$, $\hat U_{*}$ from minimising $f/A+c-\ln A$, and the sixteen masses from the
 eigenvalues of the Hessian of $V_{\mathrm{eff}}$, which are not proportional to the tree $h_{i}$: the one-loop
 logarithm adds $2A$ to every diagonal entry at leading log and mixes the entries through $\partial^{2}c$. At tree level
 the potential is homogeneous of degree four, $\partial_{\phi}V_{0}=0$ holds identically on the zero set, no direction
 is preferred, and the spectrum is sixteen at zero.
 
 $$
-\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir}}_{*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.}\;}
+\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \hat U_{*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.}\;}
 $$
 
 The inventory is short because the potential is short: one function and three readings of it, with no fourth object
@@ -22,7 +22,7 @@ what the loop must supply without also saying what it must not.
 ## The Load-Bearing Ideas
 
 1. **One function, three readings.** $V_{\mathrm{eff}}=\phi^{4}[f+A\ln(\phi^{2}/\mu^{2})+B]$ has one stationary
-   point in $\phi$, one in $\mathsf U_{\mathrm{dir}}$, and one curvature at the pair. If there is no stationary point away from the
+   point in $\phi$, one in $\hat U$, and one curvature at the pair. If there is no stationary point away from the
    origin, none of the three readings exists.
 
 2. **The amplitude.** $\partial_{\phi}V_{\mathrm{eff}}=\phi^{3}[4(f+A\ln)+2A]$ gives
@@ -37,8 +37,8 @@ what the loop must supply without also saying what it must not.
    and off-diagonal structure through $\partial^{2}c$. So the spectrum at the minimum is a curvature of a function the
    tree never wrote down.
 
-5. **The tree's own statement.** $V_{0}=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ gives $\partial_{\phi}V_{0}=4\phi^{3}f(\mathsf U_{\mathrm{dir}})$, which
-   vanishes at $\phi=0$ for every $\mathsf U_{\mathrm{dir}}$. The amplitude is undetermined, not approximately free.
+5. **The tree's own statement.** $V_{0}=\phi^{4}f(\hat U)$ gives $\partial_{\phi}V_{0}=4\phi^{3}f(\hat U)$, which
+   vanishes at $\phi=0$ for every $\hat U$. The amplitude is undetermined, not approximately free.
 
 6. **The tree's positive content.** A vacuum at $\Xi=0$, sixteen flat directions, the quartic shape as a ranking, the
    four reference directions with exact $\operatorname{tr}H^{2}$, and the identity's tree eigenvalues

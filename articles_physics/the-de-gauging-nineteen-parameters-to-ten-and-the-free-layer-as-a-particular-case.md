@@ -211,12 +211,12 @@ De-gauging does not replace the six coordinates; it composes with them. Each cor
 | Case | The corner | Composed with $\kappa\to0$ | Is it Force-Free? |
 |---|---|---|---|
 | $1$ | none, the general display | the free list itself | yes, and it is the layer's own definition |
-| $2$ | $\varepsilon_{\mathrm{cls}}\to0$ | free Maxwell, Proca, Dirac, Klein–Gordon | yes, the canonical case |
-| $3$ | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ | a free Newtonian particle with a spin that does not precess | yes, at $v/c\to0$ |
+| $2$ | $h\to0$ | free Maxwell, Proca, Dirac, Klein–Gordon | yes, the canonical case |
+| $3$ | $h\to0$, then $v/c\to0$ | a free Newtonian particle with a spin that does not precess | yes, at $v/c\to0$ |
 | $4$ | $v/c\to0$ | free Pauli, then free Schrödinger | yes, at $v/c\to0$ |
-| $5$ | $\varepsilon_{\mathrm{cls}}\to0$, $\partial S$ large | a straight-line phase with no potential | yes, kinematic face only |
+| $5$ | $h\to0$, $\partial S$ large | a straight-line phase with no potential | yes, kinematic face only |
 | $6$ | $p/\Lambda\to0$ | the free $d\le4$ theory, with no contact term | yes, but the corner's own content dies |
-| $7$ | $1/N\to0$, gradients | the free-streaming relativistic spin fluid, $p=\varepsilon_{\mathrm{den}}/3$ | yes, the fluid face |
+| $7$ | $1/N\to0$, gradients | the free-streaming relativistic spin fluid, $p=\varepsilon/3$ | yes, the fluid face |
 | $8$ | $\alpha_s$ large | — | no, there is no expansion to compose with |
 
 A "yes" in the last column means the layer, and the category is one step further in every row. The composition draws the arrow of §*The Lagrangian of the Layer* from that corner rather than from the general display; the field-content truncation and the dictionary are then applied exactly as they are at Case 1, and they are the same in all eight rows because they touch no coupling and no coordinate. So the column records which corners have a free limit at all, not which corners land on the category unaided.
@@ -227,7 +227,7 @@ Cases 3 and 4 land on the layer's non-relativistic faces, and that is a statemen
 
 Case 6 is the composition that is well defined and empty. The Fermi theory's entire content is $G_F$, and $G_F/\sqrt2=g^2/8M_W^2$ goes to zero under the ray at fixed $M_W$. So the composition is the free $d\le4$ theory, which is Force-Free, and it is empty of the corner's characteristic result: the muon lifetime is not merely inaccurately predicted, it is not predicted. A composition can be correct and useless, and saying so is cheaper than hiding it.
 
-Case 7 is the composition that keeps something. A free relativistic gas has $p=\varepsilon_{\mathrm{den}}/3$ from its stress tensor alone, so the free-streaming fluid is not pressureless and the layer's own fluid articles are its description. This is the one composition in which the corner's characteristic structure survives the ray.
+Case 7 is the composition that keeps something. A free relativistic gas has $p=\varepsilon/3$ from its stress tensor alone, so the free-streaming fluid is not pressureless and the layer's own fluid articles are its description. This is the one composition in which the corner's characteristic structure survives the ray.
 
 Case 8 is the exception, and the exception is not a gap. The non-perturbative corner removes the expansion rather than a term, so there is no place in it to draw the arrow from: no order of its own machinery produces a zero coupling, and its objects — instantons of weight $e^{-2\pi/\alpha_s}$, confinement, the chiral condensate — are defined by the coupling being *large*. Composing it with de-gauging does not give the free layer; it gives nothing, because the composite requires simultaneously $\alpha_s\to0$ and $\alpha_s$ large.
 

@@ -34,8 +34,8 @@ the quartic-squared expression, and that is the transmutation exponent's.
 | corner | what is deleted | effect |
 |---|---|---|
 | force-free | $g_{4}=0$ | six rows, four types, six constants; $A$ loses its gauge term |
-| traceless-Yukawa | $y'=0$ | eight rows; masses $\phi y\,u_{\mathrm{eig},i}$ only |
-| trace-Yukawa | $y=0$ | eight rows; masses through $\operatorname{tr}\mathsf U_{\mathrm{dir}}$ only |
+| traceless-Yukawa | $y'=0$ | eight rows; masses $\phi y\hat u_{i}$ only |
+| trace-Yukawa | $y=0$ | eight rows; masses through $\operatorname{tr}\hat U$ only |
 | no-Yukawa | $y=y'=0$ | fermions decouple; $A$ loses its fermion term |
 | no-angle | $\theta_{4}=0$ | no count changes |
 | no-self-coupling | $\lambda_{i}=0$ | masses back, scalar Gaussian: the case's opposite corner |

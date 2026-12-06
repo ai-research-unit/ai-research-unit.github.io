@@ -15,7 +15,7 @@ The agreement is not the point. The point is what each route can see. The equati
 
 **The strongest objection, stated before it is answered.** Madelung wrote this variational principle in 1927, and the polar companion says so in one sentence: "These are Madelung's pair read on a constant Hamiltonian." An article that varies a polar action and finds continuity and a quantum Hamilton–Jacobi equation is therefore either a restatement or a rediscovery.
 
-The answer has two parts. First, for the central class the objection holds and the article says so: that case is closed, standard, and cited. Second, the central class is the case in which the word collapses to $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_t$ and four of the eight parameters are frozen. It cannot show the frame, and the frame is not decoration. The density of the biquaternionic field is $\varrho^{2}$, the charge density is $\gamma\varrho^{2}$ with $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the phase's conjugate momentum is $-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$. A chart in which the momentum of the phase is not the density is a chart in which the identification "phase momentum equals $-\frac{h}{2\pi}\rho_{\mathrm{num}}$" has already failed, and the failure is a statement about the fluid: the fluid's density is the proper density, and the phase moves the charge.
+The answer has two parts. First, for the central class the objection holds and the article says so: that case is closed, standard, and cited. Second, the central class is the case in which the word collapses to $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ and four of the eight parameters are frozen. It cannot show the frame, and the frame is not decoration. The density of the biquaternionic field is $\varrho^{2}$, the charge density is $\gamma\varrho^{2}$ with $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the phase's conjugate momentum is $-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$. A chart in which the momentum of the phase is not the density is a chart in which the identification "phase momentum equals $-\frac{h}{2\pi}\rho_{\mathrm{num}}$" has already failed, and the failure is a statement about the fluid: the fluid's density is the proper density, and the phase moves the charge.
 
 **Position in the block.** This is the variational companion of [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html), and the fluid-variable form of the action is the section above, so the two charts sit on one page. The difference between them is the chart: the section above writes the action in the fluid's two variables, $\varrho$ and $S_{\tilde\Xi}$, and this one writes it in the eight parameters of the complete word. The two-field chart is the central class of this one, and the six parameters it drops are the frame.
 
@@ -71,7 +71,7 @@ and the logarithmic derivative is the sum of four objects: a real central scale 
 
 Two cases of the substitution, and they are different calculations.
 
-**The central class.** $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon_{\mathrm{wrd}} e_t$, so the word is three parameters and the kinetic term is $-\frac{h}{2\pi}\varrho^{2}\dot\theta_{\mathrm{pha}}$. The action becomes Madelung's,
+**The central class.** $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_t$, so the word is three parameters and the kinetic term is $-\frac{h}{2\pi}\varrho^{2}\dot\theta_{\mathrm{pha}}$. The action becomes Madelung's,
 
 $$
 \mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{hc}{8\pi^{2}\nu_m}\bigl(\vec\nabla_\Phi\varrho\bigr)^{2},
@@ -127,7 +127,7 @@ with $Q=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ and the sign fixe
 
 **Each chart is kept for what it alone shows.** The element chart makes the algebra's symmetry manifest. The polar chart makes the constraint count a computation, because four parameters have four momenta. The fluid chart makes the interpretation available, because density and velocity are what a medium is described by. **A claim that survives all three is a claim about the object; a claim that survives one is a claim about a coordinate choice.**
 
-**And the charts fail in the same place.** The word $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon_{\mathrm{wrd}} e_t$ is a bijection onto the $N$-regular elements and not onto the algebra: at $\varrho=0$ the phase is undefined. In the element chart that is a singularity of a change of variables; here it is a place where the phase's gradient — and therefore the velocity — is undefined. **The action does not fail there**, because it is a functional of a field that is perfectly regular at a node. So the two languages agree about where the *description* stops and disagree about nothing else, and a reader who finds the nodal set alarming in one chart should note that it is the same set in the other.
+**And the charts fail in the same place.** The word $\tilde\Xi=\varrho e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ is a bijection onto the $N$-regular elements and not onto the algebra: at $\varrho=0$ the phase is undefined. In the element chart that is a singularity of a change of variables; here it is a place where the phase's gradient — and therefore the velocity — is undefined. **The action does not fail there**, because it is a functional of a field that is perfectly regular at a node. So the two languages agree about where the *description* stops and disagree about nothing else, and a reader who finds the nodal set alarming in one chart should note that it is the same set in the other.
 
 ## The Variation: The Phase Equation Is Continuity
 
@@ -226,7 +226,7 @@ Three quantities disappear in passing from the second-order rung to this one, an
 
 **The reading, and the mistake it prevents.** Each row is a property of the **order of the equation** and not of the correspondence. The correspondence is the same at both rungs — an exact word, a reverse map defined on a class, and a Korteweg stress that makes the fluid a classical medium — so a reader who takes the relativistic fluid's two sheets, its $\gamma$ or its mass shell as features of the fluid-wave map will look for them here and conclude the map has failed. It has not: those three are what the second derivative was doing.
 
-**The limits are deletions, not changes of kind.** This fluid is the $\gamma\to1$ limit of the spin-zero fluid, and the pressureless Euler equation is its own $\varepsilon_{\mathrm{cls}}\to0$ limit, the quantum stress vanishing with $h^{2}/4\pi^{2}$. Each step deletes one structure and none changes the kind of object being described.
+**The limits are deletions, not changes of kind.** This fluid is the $\gamma\to1$ limit of the spin-zero fluid, and the pressureless Euler equation is its own $h\to0$ limit, the quantum stress vanishing with $h^{2}/4\pi^{2}$. Each step deletes one structure and none changes the kind of object being described.
 
 ## The Noether Currents: Density, Energy and the Absence of a Charge
 

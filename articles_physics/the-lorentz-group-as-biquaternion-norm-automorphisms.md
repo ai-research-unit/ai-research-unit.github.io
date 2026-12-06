@@ -399,16 +399,16 @@ The source prints $T^2-|\vec X|^2=S^2\equiv|z_0|^2$; the two differ by $|z_0|^2$
 Differentiating the unit-norm condition gives the Lie algebra of infinitesimal biquaternion-norm automorphisms. Let
 
 $$
-\tilde U_{\mathrm{lor}} = e_t + \varepsilon_{\mathrm{inf}}\,\tilde{Q},
-\qquad \varepsilon_{\mathrm{inf}}\in\mathbb{R},\quad \varepsilon_{\mathrm{inf}}\ll1 .
+\tilde U_{\mathrm{lor}} = e_t + \varepsilon\,\tilde{Q},
+\qquad \varepsilon\in\mathbb{R},\quad \varepsilon\ll1 .
 $$
 
 The condition $\langle\tilde U_{\mathrm{lor}}\rangle_{\natural} = 1$ becomes
 
 $$
-\langle e_t+\varepsilon_{\mathrm{inf}}\tilde{Q}\rangle_{\natural} = (e_t+\varepsilon_{\mathrm{inf}}\tilde{Q})(e_t+\varepsilon_{\mathrm{inf}}\tilde{Q}^{\natural})
-= e_t + \varepsilon_{\mathrm{inf}}\left(\tilde{Q}+\tilde{Q}^{\natural}\right) + O(\varepsilon_{\mathrm{inf}}^2)
-= e_t + 2\varepsilon_{\mathrm{inf}}\,\mathrm{Sc}(\tilde{Q}) + O(\varepsilon_{\mathrm{inf}}^2),
+\langle e_t+\varepsilon\tilde{Q}\rangle_{\natural} = (e_t+\varepsilon\tilde{Q})(e_t+\varepsilon\tilde{Q}^{\natural})
+= e_t + \varepsilon\left(\tilde{Q}+\tilde{Q}^{\natural}\right) + O(\varepsilon^2)
+= e_t + 2\varepsilon\,\mathrm{Sc}(\tilde{Q}) + O(\varepsilon^2),
 $$
 
 so the tangent space at the identity is

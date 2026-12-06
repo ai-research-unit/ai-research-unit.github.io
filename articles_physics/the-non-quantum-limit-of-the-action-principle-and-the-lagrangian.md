@@ -11,7 +11,7 @@ $$
 S[\tilde q]=\int \mathrm{Lag}\,dt',\qquad \delta S=0\quad\Longleftrightarrow\quad \frac{d}{dt'}\frac{\partial \mathrm{Lag}}{\partial\left(d\tilde q/dt'\right)}-\frac{\partial \mathrm{Lag}}{\partial\tilde q}=0 .
 $$
 
-The **non-quantum limit** is the second statement. When a sum over trajectories is weighted by the phase $\exp(i\theta_{\mathrm{act}})$, the sum is dominated as $\varepsilon_{\mathrm{cls}}\to0$ by the trajectories near the stationary ones, so the classical paths are exactly the critical points of the action. That is a theorem of analysis — the stationary-phase lemma of Kelvin, developed by many hands — and it is not a quantisation.
+The **non-quantum limit** is the second statement. When a sum over trajectories is weighted by the phase $\exp(i\theta_{\mathrm{act}})$, the sum is dominated as $h\to0$ by the trajectories near the stationary ones, so the classical paths are exactly the critical points of the action. That is a theorem of analysis — the stationary-phase lemma of Kelvin, developed by many hands — and it is not a quantisation.
 
 **Nothing here is new in the physics.** Both formulations and both statements are textbook material, and this article derives none of them. What it does is write them in the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ and state exactly which parts of the two formulations the algebra fixes and which it does not reach.
 
@@ -731,7 +731,7 @@ The rotor action is the second reason the biquaternion formulation is useful for
 
 ### The Stationary-Phase Lemma
 
-The purely analytic statement is the following. Let $S(x)$ be a real smooth function with a single nondegenerate critical point $x_0$, $dS/dx(x_0)=0$, $d^2S/dx^2(x_0)\neq0$, and let $g$ be smooth. Then as $\varepsilon_{\mathrm{cls}}\equiv\frac{h/(2\pi)}{S(x_0)}\to0^+$,
+The purely analytic statement is the following. Let $S(x)$ be a real smooth function with a single nondegenerate critical point $x_0$, $dS/dx(x_0)=0$, $d^2S/dx^2(x_0)\neq0$, and let $g$ be smooth. Then as $h\to0^+$,
 
 $$
 \boxed{\;\int  g(x)\,\exp\!\left(i\frac{2\pi S(x)}{h}\right)dx

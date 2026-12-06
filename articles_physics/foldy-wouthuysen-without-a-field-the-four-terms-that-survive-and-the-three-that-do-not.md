@@ -169,11 +169,11 @@ The reduction is a rotation, and in the free case the rotation is available in c
 corner's four surviving terms exact rather than approximate.
 
 **The rotation.** Write the free Hamiltonian as $H=m\beta+\boldsymbol\alpha\cdot\mathbf p$. The two operators $\beta$
-and $\boldsymbol\alpha\cdot\vec u_p$ anticommute and square to one, so they span a plane, and a rotation in
+and $\boldsymbol\alpha\cdot\hat{\mathbf p}$ anticommute and square to one, so they span a plane, and a rotation in
 that plane diagonalises $H$:
 
 $$
-U=\exp\!\left(-\tfrac{\theta}{2}\,\beta\,\boldsymbol\alpha\cdot\vec u_p\right),
+U=\exp\!\left(-\tfrac{\theta}{2}\,\beta\,\boldsymbol\alpha\cdot\hat{\mathbf p}\right),
 \qquad
 \tan\theta=\frac{|\mathbf p|}{m},
 \qquad

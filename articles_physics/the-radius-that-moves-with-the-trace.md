@@ -184,18 +184,18 @@ which is the whole of the difference as far as the corner's validity is concerne
 
 ## The Accuracy as a Region
 
-**The condition, solved.** A corner is used by fixing a tolerance $\varepsilon_{\mathrm{cls}}$ and asking where the first neglected term
-is below it. With the remainder $(E/\mu)^{2}$ that is the inequality $\mu>E/\sqrt{\varepsilon_{\mathrm{cls}}}$, and since the radius is
+**The condition, solved.** A corner is used by fixing a tolerance $\varepsilon$ and asking where the first neglected term
+is below it. With the remainder $(E/\mu)^{2}$ that is the inequality $\mu>E/\sqrt{\varepsilon}$, and since the radius is
 affine in $t$ the inequality can be solved exactly rather than estimated:
 
 $$
-\text{the parent:}\quad \lvert t-t_{*}\rvert>\frac{E}{\lvert y+4y'\rvert\sqrt{\varepsilon_{\mathrm{cls}}}},
+\text{the parent:}\quad \lvert t-t_{*}\rvert>\frac{E}{\lvert y+4y'\rvert\sqrt{\varepsilon}},
 \qquad
-\text{the case:}\quad 3\lvert y\rvert v>\frac{E}{\sqrt{\varepsilon_{\mathrm{cls}}}}\ \text{ or not, for every }t .
+\text{the case:}\quad 3\lvert y\rvert v>\frac{E}{\sqrt{\varepsilon}}\ \text{ or not, for every }t .
 $$
 
 **What the two answers are.** In the parent the condition defines the complement of an interval centred on $t_{*}$, with
-half-width $E/(\lvert y+4y'\rvert\sqrt{\varepsilon_{\mathrm{cls}}})$: the corner is legitimate far from the zero and illegitimate near
+half-width $E/(\lvert y+4y'\rvert\sqrt{\varepsilon})$: the corner is legitimate far from the zero and illegitimate near
 it, and how far is a computable distance in field space. In the case the condition contains no $t$ at all, so it is
 either true of the model or false of it, once and for all. The corner's error budget has become a statement about a
 region, and in the case the region is the whole line or the empty set.
@@ -204,7 +204,7 @@ region, and in the case the region is the whole line or the empty set.
 accuracy is a number. It is a number only when $\mu$ is one; otherwise it is a function, and a function of the coordinate
 the case deleted a term from. Solving the inequality is what turns "the radius moves" into a statement a user can act on:
 where in field space the expansion may be trusted, and — in the parent — how that region contracts as the tolerance is
-tightened, since its half-width is proportional to $E/\sqrt{\varepsilon_{\mathrm{cls}}}$ and vanishes as $\varepsilon_{\mathrm{cls}}\to0$.
+tightened, since its half-width is proportional to $E/\sqrt{\varepsilon}$ and vanishes as $\varepsilon\to0$.
 
 ## A Shift, Not a Deletion
 

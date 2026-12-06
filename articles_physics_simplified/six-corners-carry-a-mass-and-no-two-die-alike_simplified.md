@@ -36,7 +36,7 @@ Its parameter $h/2\pi$ holds no mass and its endpoint holds the sixteen masses, 
 ### 3. The selector evaporates: corners 2 and 8
 
 Corner $2$'s parameter is $\varepsilon=\bar\lambda_{C}/\lambda$, grounded on the sixteen scalars' Compton wavelength; at
-$\mu_{\Xi}=0$ fifteen have $m=0$, so $\bar\lambda_{C}=\frac{h}{4\pi^{2} mc}$ is infinite. Corner $8$'s parameter is $\mu_{\Xi}/T$,
+$\mu_{\Xi}=0$ fifteen have $m=0$, so $\bar\lambda_{C}=\hbar/2\pi mc$ is infinite. Corner $8$'s parameter is $\mu_{\Xi}/T$,
 zero for every $T>0$, so $T\gg\mu_{\Xi}$ holds at every temperature and the Debye length $\lambda_{D}\sim1/(g_{4}T)$ is
 present at all of them. Both define a regime by a ratio to a mass; with the mass gone they become statements about the model.
 

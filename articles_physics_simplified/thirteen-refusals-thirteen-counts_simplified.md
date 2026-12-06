@@ -29,7 +29,7 @@ Name the quantity that is zero or fixed; name the ratio the corner needs; show t
 | Knudsen | no distribution function | mean free path over $L$ |
 | electromagnetic projection | no proper ideal | $\alpha_1/\alpha_2$ |
 | de-gauging ray | no scale to hold | $g_4v$ at $g_4\to0$ |
-| classical relativity | no metric | a metric's $\varepsilon_{\mathrm{cls}}\to0$ |
+| classical relativity | no metric | a metric's $h\to0$ |
 | critical | $4-d=0$ | $4-d$ |
 
 Each row names a value and a formula, not an absence.
@@ -70,7 +70,7 @@ The audit also counts nine limits that clear the test — loop, strong coupling,
 | strong coupling | $1/\alpha_4\to0$ | $9.0\times10^{-48}$ |
 | mean field | $1/N$ | $25\%$ |
 | derivative cut | $(E/\Lambda)^{2}$ | $3.6\times10^{-28}$ |
-| adiabatic | $\varepsilon_{\mathrm{ad}}$ | $\varepsilon_{\mathrm{ad}}^{2}$ |
+| adiabatic | $\varepsilon$ | $\varepsilon^{2}$ |
 | decoupling | $E/\mu_\Xi$ | none |
 | trace mode | $\mu_\Xi/(\mu_\Xi+4\mu_s)$ | none |
 | high temperature | $\mu_\Xi/T$ | none |

@@ -15,7 +15,7 @@ $\varepsilon=\frac12\dot\xi_{\mathrm{scl}}^{2}+V$, $p=\frac12\dot\xi_{\mathrm{sc
 
 ### 2. No zero-point sum
 
-The arithmetic is one line: $E_{\mathrm{zp}}=\sum_{\mathrm{modes}}\frac{h}{4\pi}\omega\to0$ as $\varepsilon_{\mathrm{cls}}\to0$, because every mode's zero-point energy is proportional to $h$, so the classical vacuum's energy is exactly zero and no subtraction is needed. The block's other bands either refuse the sum or leave it open; this one cannot have one, which makes it the only band where the cosmological constant problem does not appear — as an artefact of the limit, not as a solution. The corollary: the classical band's $w=-1$ configuration has $p=-\varepsilon$ with $\varepsilon=V$ and not $\varepsilon=\Lambda$ — a potential's energy and a vacuum's are the same equation of state with different origins, and the band separates them by having no constant term at all.
+The arithmetic is one line: $E_{\mathrm{zp}}=\sum_{\mathrm{modes}}\frac{h}{4\pi}\omega\to0$ as $h\to0$, because every mode's zero-point energy is proportional to $h$, so the classical vacuum's energy is exactly zero and no subtraction is needed. The block's other bands either refuse the sum or leave it open; this one cannot have one, which makes it the only band where the cosmological constant problem does not appear — as an artefact of the limit, not as a solution. The corollary: the classical band's $w=-1$ configuration has $p=-\varepsilon$ with $\varepsilon=V$ and not $\varepsilon=\Lambda$ — a potential's energy and a vacuum's are the same equation of state with different origins, and the band separates them by having no constant term at all.
 
 ### 3. Two solutions
 

@@ -49,11 +49,11 @@ anticommuting scalar in the adjoint, and it appears only in closed loops.
 **The fermion propagator.**
 
 $$
-S_{f}(k)=\frac{i\,\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma k}{k^{2}},
+S_{f}(k)=\frac{i\,\varepsilon\!\cdot\!\gamma k}{k^{2}},
 $$
 
-with the corpus's $\varepsilon_{\mathrm{sgn}}$-weighted contraction. It is the inverse of the quadratic kernel
-$\mathcal K_{f}=-i\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma k$, and it is massless: the numerator is $\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma
+with the corpus's $\varepsilon$-weighted contraction. It is the inverse of the quadratic kernel
+$\mathcal K_{f}=-i\varepsilon\!\cdot\!\gamma k$, and it is massless: the numerator is $\varepsilon\!\cdot\!\gamma
 k$ and there is no $m$ to add to it.
 
 **The missing fourth.** The parent's scalar propagator $i/(k^{2}-\mu_{\Xi})$ and its trace-direction partner are
@@ -135,7 +135,7 @@ propagator, and it is the parent's check.
 |---|---|---|---|
 | gauge propagator | $-i\delta_{ab}(g_{\imath\jmath}-(1-\zeta)k_{\imath}k_{\jmath}/k^{2})/k^{2}$ | $a,b$; $\imath,\jmath$ | $\delta_{ab}$ |
 | ghost propagator | $i\delta_{ab}/k^{2}$ | $a,b$ | $\delta_{ab}$ |
-| fermion propagator | $i\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma k/k^{2}$ | $f$; spinor | $\delta_{ff'}$ |
+| fermion propagator | $i\varepsilon\!\cdot\!\gamma k/k^{2}$ | $f$; spinor | $\delta_{ff'}$ |
 | three-gauge vertex | $g_{4}f_{abc}[(k_{1}-k_{2})_{\kappa}g_{\imath\jmath}+\text{cyc}]$ | $a,b,c$; $\imath,\jmath,\kappa$ | $f_{abc}$ |
 | four-gauge vertex | $-ig_{4}^{2}[f_{abe}f_{cde}(g_{\imath\kappa}g_{\jmath\lambda}-g_{\imath\lambda}g_{\jmath\kappa})+\text{perm}]$ | $a,b,c,d$; four | $f_{abe}f_{cde}$ |
 | fermion–gauge vertex | $-ig_{4}\gamma_{\imath}t_{a}$ | $a$; spinor pair | $t_{a}$ |
@@ -247,7 +247,7 @@ the rules at one loop, which is *The One-Loop Coefficient*'s.
 1. Three vertex types: $AAA$, $AAAA$, $\bar\xi A\xi$; one coupling.
 2. Three propagators: gauge, ghost, fermion; no scalar propagator, no mixed propagator.
 3. The gauge propagator is transverse plus a $\zeta$-dependent longitudinal part; the physical sum is two states.
-4. The fermion propagator is $i\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma k/k^{2}$: massless.
+4. The fermion propagator is $i\varepsilon\!\cdot\!\gamma k/k^{2}$: massless.
 5. $C_{A}=4$, $C_{F}=15/8$, $C_{A}/C_{F}=32/15$.
 6. Four tree processes; no scalar exchange and no longitudinal external state.
 7. The tree amplitudes are the massless QCD amplitudes with $\mathrm{SU}(4)$ and $N_{f}=4$.

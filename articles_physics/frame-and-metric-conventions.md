@@ -25,7 +25,7 @@ The two coordinate frames have names. The names are read $\mathbb{B}$ for biquat
 
 $Q_{\imath}$ stays the name of the complex coordinate and $x_{\imath}$ the name of the real one; the frame name and the coordinate name are separate. The coefficient letters are $q$, $Q_{\imath}=q_{\imath}+iq'_{\imath}$ throughout the series, so the material reading is $Q_t=i q'_t$ and $Q_{\imath}=q_{\imath}$, with $q'_t=r'_t$ the material time, written $x_0$ in the real chart, and $q_{\imath}=r_{\imath}$ the material space, written $x_{\imath}$. No $r$ attaches to $Q$. The four values of the map carry the index low and no frame label: they are one set of arrays, the same in both frames, and the arrays themselves are displayed in §*The Clifford Map*. The frame is named on the coordinate, $Q_{\imath}$ or $x_{\imath}$, and never on the array.
 
-The frame and the invariant are read together. The plain weight is an invariant: $\mathrm{Sc}(e_t^2)=+1$ and $\mathrm{Sc}(\vec e_{\imath}^2)=-1$ hold in both frames, so $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ belongs to the product and not to a frame. What a frame supplies is the coordinate, and the coordinate alone fixes the interval. There is one metric, $\delta_{\imath\jmath}$, and it is the same in both frames. The weight and the metric are two objects, and no sentence needs both to be read.
+The frame and the invariant are read together. The plain weight is an invariant: $\mathrm{Sc}(e_t^2)=+1$ and $\mathrm{Sc}(\vec e_{\imath}^2)=-1$ hold in both frames, so $\varepsilon=(1,-1,-1,-1)$ belongs to the product and not to a frame. What a frame supplies is the coordinate, and the coordinate alone fixes the interval. There is one metric, $\delta_{\imath\jmath}$, and it is the same in both frames. The weight and the metric are two objects, and no sentence needs both to be read.
 
 A change of frame is a substitution with a law. On the material sector it is $Q_t=i q'_t$ and $Q_{\imath}=q_{\imath}$ for $k=1,2,3$, with the inverse $x_0=-iQ_t$ and $x_{\imath}=Q_{\imath}$. A display is read only in the frame that produced it, and the substitution is written wherever a display passes from one frame to the other.
 
@@ -73,7 +73,7 @@ The squares are the same in both frames.
 $$
 \mathrm{Sc}(e_t^2)=+1,\qquad \mathrm{Sc}(\vec e_{\imath}^2)=-1,\qquad \mathrm{Sc}(e_{\imath} e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath} ,
 $$
-with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ the plain weight. The split is in the weight, not in the frame: the same two squares hold in both, and the time direction is the one the weight leaves positive.
+with $\varepsilon=(1,-1,-1,-1)$ the plain weight. The split is in the weight, not in the frame: the same two squares hold in both, and the time direction is the one the weight leaves positive.
 
 ## The Two Frames Side by Side
 
@@ -84,10 +84,10 @@ Each column uses its own coordinate; the $\mathbb{B}$ column is the general fram
 | coordinate | $Q_{\imath}\in\mathbb{C}$; on $\mathbb{B}_{\Phi}$, $Q_t=i q'_t$ | the same $Q_{\imath}$; on $\mathbb{B}_{\Phi}$, $x_0=r'_{t}$ and $Q_t=i q'_t$ |
 | interval $\sum_{\imath} Q_{\imath}^2$ | coefficients $(1,1,1,1)$; complex in general | $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ on $\mathbb{B}_{\Phi}$ |
 | metric | $\delta_{\imath\jmath}=(1,1,1,1)$ | $\delta_{\imath\jmath}=(1,1,1,1)$ |
-| plain weight $\varepsilon_{\mathrm{sgn}}$ | $(1,-1,-1,-1)$ | $(1,-1,-1,-1)$ |
-| squares of the four units | $\mathrm{Sc}(e_t^2)=+1$ and $\mathrm{Sc}(\vec e_{\imath}^2)=-1$, that is $\varepsilon_{\mathrm{sgn}}$ | the same, that is $\varepsilon_{\mathrm{sgn}}$ |
+| plain weight $\varepsilon$ | $(1,-1,-1,-1)$ | $(1,-1,-1,-1)$ |
+| squares of the four units | $\mathrm{Sc}(e_t^2)=+1$ and $\mathrm{Sc}(\vec e_{\imath}^2)=-1$, that is $\varepsilon$ | the same, that is $\varepsilon$ |
 
-**There is one metric and one weight, and the two frames differ in the coordinate.** The metric is $\delta_{\imath\jmath}=(1,1,1,1)$ in both frames, and it is the coefficient tuple of the interval $\sum_{\imath} Q_{\imath}^2$. In the $\mathbb{B}_{\Phi}$ frame the interval still has every coefficient $+1$ in the $Q$'s; written in the real coordinate it reads $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$, and the one minus is the $i$ of $Q_t=i q'_t$, which is $i^2=-1$ on the time slot. The plain weight $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ is the square of the units, the same in both frames, and it is not the metric. A reader who carries the weight from one frame to the other as if it were the interval gets a sign that no algebra check will catch.
+**There is one metric and one weight, and the two frames differ in the coordinate.** The metric is $\delta_{\imath\jmath}=(1,1,1,1)$ in both frames, and it is the coefficient tuple of the interval $\sum_{\imath} Q_{\imath}^2$. In the $\mathbb{B}_{\Phi}$ frame the interval still has every coefficient $+1$ in the $Q$'s; written in the real coordinate it reads $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$, and the one minus is the $i$ of $Q_t=i q'_t$, which is $i^2=-1$ on the time slot. The plain weight $\varepsilon=(1,-1,-1,-1)$ is the square of the units, the same in both frames, and it is not the metric. A reader who carries the weight from one frame to the other as if it were the interval gets a sign that no algebra check will catch.
 
 One metric, and neither real sector adds one. The metric is $\delta_{\imath\jmath}=(1,1,1,1)$, the coefficient tuple of $\sum_{\imath} Q_{\imath}^2$, and a sector is a condition on the four coefficients, not another frame: $\mathbb{B}_{\Phi}$ makes $Q_t$ imaginary, so its one minus is the square of one $i$; $\mathbb{B}_{\Psi}$ makes the three space coefficients imaginary, so its three minuses are the squares of three $i$'s. Neither touches the metric. A metric that differed on one sector would be a second object, and there is none. The sign a reader sees belongs to the coordinate the square was taken in, not to the metric.
 
@@ -107,7 +107,7 @@ $$
 $$
 Its values are fixed by the anticommutator,
 $$
-\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad \varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),
+\{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad \varepsilon=(1,-1,-1,-1),
 $$
 and it is linear over the complex field in either frame. The two squares are $\gamma_0^2=+I_4$ and $\gamma_{\imath}^2=-I_4$ in both frames, and that is the weight written in the arrays. Earlier versions called the five images the gamma frame; this article names the map the Clifford map, because the object is a map and not a frame, and calls the five the gamma set. The letter $\gamma$ stays for the four images.
 
@@ -133,9 +133,9 @@ Nine rules follow.
 6. $Q_t=i q'_t$ is material. The substitution is made on $\mathbb{B}_{\Phi}$ and is not carried to $\mathbb{B}_{\Psi}$ without saying so.
 7. A change of frame is a written substitution. It has a law, $Q_t=i q'_t$ in the coordinates, and the article gives it. The frame is named on the coordinate and no metric is written, because the substitution carries the interval at once. A display is read only in the frame that produced it. The substitution does not touch the matrices.
 8. The interval is a norm, not a metric. The interval of an element is squared by multiplying it by its conjugate, $\langle\tilde X\rangle_\natural=\tilde X\tilde X^\natural$. In the $\mathbb{B}$ frame this is the plain sum $\sum_{\imath} Q_{\imath}^2$, with every coefficient $+1$. In the $\mathbb{B}_{\Phi}$ frame the interval is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$: one minus, the square of the one $i$ of $Q_t=i q'_t$, which is $i^2=-1$ on the time slot. The minus is the $i$ squared, not a declared sign, and no metric is written in either frame. The weight is not the negative of a metric: it records the square of each unit, and it is the same in both frames. The letter $\delta$ is the metric and nothing else.
-9. The word *signature* is not used, and the metric has no signature to carry. There is one metric, $\delta_{\imath\jmath}=(1,1,1,1)$, its four coefficients are $+1$, and an object with four equal coefficients has nothing to sign. The signs a reader meets belong to the coordinate, $i^2=-1$ in $Q_t=iq'_t$, and to the plain weight $\varepsilon_{\mathrm{sgn}}$ of the product; neither is carried by the metric. What is counted is named directly. The **inertia** of a form is the triple $(n,m,r)$ of its positive, negative and null directions, and the integer $\sigma=n-m$ is the **excess** of the positive over the negative directions. A metric, an interval and a norm therefore take no such word at all, and a sentence that needs one is a sentence that has attached a count to the wrong object.
+9. The word *signature* is not used, and the metric has no signature to carry. There is one metric, $\delta_{\imath\jmath}=(1,1,1,1)$, its four coefficients are $+1$, and an object with four equal coefficients has nothing to sign. The signs a reader meets belong to the coordinate, $i^2=-1$ in $Q_t=iq'_t$, and to the plain weight $\varepsilon$ of the product; neither is carried by the metric. What is counted is named directly. The **inertia** of a form is the triple $(n,m,r)$ of its positive, negative and null directions, and the integer $\sigma=n-m$ is the **excess** of the positive over the negative directions. A metric, an interval and a norm therefore take no such word at all, and a sentence that needs one is a sentence that has attached a count to the wrong object.
 
-**The plain weight is not a metric.** $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ follows from the multiplication of the units, $\mathrm{Sc}(e_t^2)=+1$ and $\mathrm{Sc}(\vec e_{\imath}^2)=-1$. It belongs to the product, it is the same in both frames, and no frame changes it or raises it.
+**The plain weight is not a metric.** $\varepsilon=(1,-1,-1,-1)$ follows from the multiplication of the units, $\mathrm{Sc}(e_t^2)=+1$ and $\mathrm{Sc}(\vec e_{\imath}^2)=-1$. It belongs to the product, it is the same in both frames, and no frame changes it or raises it.
 
 The calculus is not a frame rule. It belongs to *Operator and Calculus Conventions*. The frame supplies the coordinate and the interval, and the index stays low in both frames.
 
@@ -145,7 +145,7 @@ The word *frame* here means a spacetime frame: a choice of coordinates on the bi
 
 The $\mathbb{B}$ frame is the biquaternion space read in its own coordinate, $Q_{\imath}\in\mathbb{C}$: the natural complete frame, the general frame of the biquaternion universe, with interval coefficients $(1,1,1,1)$, the Euclidean form, and no reality condition. The material case is $Q_t=i q'_t$, $Q_{\imath}=q_{\imath}$, and there the interval is the Minkowski one. The $\mathbb{B}_{\Phi}$ frame is a particular case of it, kept for convenience: the material real frame, $x_0=r'_{t}$ on $\mathbb{B}_{\Phi}$, where the interval reads $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$; the time direction is the one the weight leaves positive. On the material case the two differ by $Q_t=i q'_t$.
 
-The metric is one, and it is the tuple of the interval in the $Q$'s: $\delta_{\imath\jmath}=(1,1,1,1)$ with $\sum_{\imath} Q_{\imath}^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$. In the $\mathbb{B}_{\Phi}$ frame the same interval reads $-x_0^2+x_1^2+x_2^2+x_3^2$, and the one minus is the $i$ of $Q_t=i q'_t$, which is $i^2=-1$ on the time slot. The plain weight $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ is a different object: it belongs to the product and is the same in both frames. Naming the frame and its coordinate together is what keeps a sign from moving silently.
+The metric is one, and it is the tuple of the interval in the $Q$'s: $\delta_{\imath\jmath}=(1,1,1,1)$ with $\sum_{\imath} Q_{\imath}^2=Q_t^2+Q_x^2+Q_y^2+Q_z^2$. In the $\mathbb{B}_{\Phi}$ frame the same interval reads $-x_0^2+x_1^2+x_2^2+x_3^2$, and the one minus is the $i$ of $Q_t=i q'_t$, which is $i^2=-1$ on the time slot. The plain weight $\varepsilon=(1,-1,-1,-1)$ is a different object: it belongs to the product and is the same in both frames. Naming the frame and its coordinate together is what keeps a sign from moving silently.
 
 The Clifford map carries the directions, not a basis. It sends the four directions of a frame into $M_4(\mathbb{C})$; its image is four-dimensional and not closed, and its products leave it. It is a dictionary for the physics literature, not a map of $\mathbb{B}$: the framework studies physics by the change of frame, $\mathbb{B}$ in the general case and the real frame of $\mathbb{B}_{\Phi}$ in the material case. The base change is the substitution $Q_t=i q'_t$, written once, and the interval is read in the new coordinate after it.
 
@@ -157,7 +157,7 @@ The word is not used, and there is nothing for it to name. The one metric has fo
 |---|---|
 | $Q_{\imath}$ | The $\mathbb{B}$-frame coordinate, $Q_{\imath}\in\mathbb{C}$; material case $Q_t=i q'_t$, $Q_{\imath}=q_{\imath}$; interval coefficients $(1,1,1,1)$ |
 | $x_{\imath}$ | The coordinate of the $\mathbb{B}_{\Phi}$ frame, on $\mathbb{B}_{\Phi}$, $x_0=r'_{t}$, $x_{\imath}=r_{\imath}$; $Q_t=i q'_t$, so the interval reads $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |
-| $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | The plain weight, $\mathrm{Sc}(e_{\imath} e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$; the same in both frames |
+| $\varepsilon=(1,-1,-1,-1)$ | The plain weight, $\mathrm{Sc}(e_{\imath} e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$; the same in both frames |
 | $\langle\tilde Q\rangle_\natural=\sum_{\imath} Q_{\imath}^2$ | The quaternionic interval; coefficients $\delta_{\imath\jmath}=(1,1,1,1)$ in the $Q$ coordinate (complex in general), and $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ read on $\mathbb{B}_{\Phi}$ |
 | $\delta_{\imath\jmath}$ | The unit metric, the one metric of the series: diagonal, $(1,1,1,1)$ on the four $Q_{\imath}$, the same on the general frame and on the two real sectors |
 | $(n,m,r)$ | The **inertia** of a form: its counts of positive, negative and null directions, positive counted first |
@@ -170,7 +170,7 @@ The word is not used, and there is nothing for it to name. The one metric has fo
 - [Conventions in the Biquaternion Universe](algebra-and-element-conventions.html), for the algebra, the two sectors and the coordinate $Q_t$.
 - [Operator and Calculus Conventions](operator-and-calculus-conventions.html), for the calculus these frames read.
 - [Conventions of the Matrix Models](matrix-representations-conventions.html), for the explicit arrays and the one set of gamma matrices.
-- [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html), for the two writings of the temporal slot.
+- [Physics Units and Common Elements Conventions](physics-units-and-common-elements-conventions.html), for the two writings of the temporal slot.
 - [Index and Notation Conventions](index-and-notation-conventions.html), for the index rule.
 - [The Four Forms and the Four Algebraic Norms over the Biquaternion Algebra](../articles_maths/the-four-forms-and-the-four-algebraic-norms-over-the-biquaternion-algebra.html), for the interval, the plain weight and the other two norms.
 - [The Gamma Frame and the Complexified Dirac Algebra of $M_4(\mathbb{C})$](../articles_maths/the-gamma-frame-and-the-complexified-dirac-algebra-of-m4c.html), for the gamma matrices read as an object of their own.

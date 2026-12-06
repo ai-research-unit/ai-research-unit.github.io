@@ -23,7 +23,7 @@ so the deletions touch none. Continuity stays an identity because the chart quot
 ### 2. Every density loses its linear term
 
 $$
-\omega^{2}=12f(\mathsf U_{\mathrm{dir}})\,\phi_{0}^{2}\quad\text{instead of}\quad \mu_{\Xi}+\lambda\rho^{2}.
+\omega^{2}=12f(\hat U)\,\phi_{0}^{2}\quad\text{instead of}\quad \mu_{\Xi}+\lambda\rho^{2}.
 $$
 
 Sixteen flat directions, not fifteen plus a gapped trace: the trace combination has no $4\mu_{s}$ either, because
@@ -40,7 +40,7 @@ parent's fluid and this one converge, because the mass term is negligible agains
 ### 4. The radial equation
 
 $$
-\ddot\phi-\phi\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}+4f(\mathsf U_{\mathrm{dir}})\phi^{3}=0 .
+\ddot\phi-\phi\operatorname{tr}\dot{\hat U}^{2}+4f(\hat U)\phi^{3}=0 .
 $$
 
 The middle term is the centrifugal one; the force is cubic with no linear piece, so with the shape at rest the

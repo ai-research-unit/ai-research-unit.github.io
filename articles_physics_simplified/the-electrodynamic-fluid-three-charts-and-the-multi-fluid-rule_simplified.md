@@ -45,14 +45,14 @@ $$
 m v_\nu\partial_\nu v_\mu=ϙ F_{\mu\nu}v_\nu-\frac{1}{n}\partial_\mu p ,
 $$
 
-obtained by projecting $\partial_\mu T_{\mu\nu}=ϙ F_{\nu\rho}j_\rho$ transverse to $v$ with $T_{\mu\nu}=(\varepsilon_{\mathrm{den}}+p)v_\mu v_\nu-p\,\delta_{\mu\nu}$; the projector is why only the transverse pressure gradient accelerates, and for cold matter $\varepsilon_{\mathrm{den}}=mn$, $p=0$ the division by $n$ returns the display. Maxwell's equation is $\partial_\mu F_{\mu\nu}=j_\nu$ with the fluid's current as source; there is no $4\pi$ in it because the charge $ϙ$ carries it, which is why $ϙ^2=4\pi\alpha$.
+obtained by projecting $\partial_\mu T_{\mu\nu}=ϙ F_{\nu\rho}j_\rho$ transverse to $v$ with $T_{\mu\nu}=(\epsilon+p)v_\mu v_\nu-p\,\delta_{\mu\nu}$; the projector is why only the transverse pressure gradient accelerates, and for cold matter $\epsilon=mn$, $p=0$ the division by $n$ returns the display. Maxwell's equation is $\partial_\mu F_{\mu\nu}=j_\nu$ with the fluid's current as source; there is no $4\pi$ in it because the charge $ϙ$ carries it, which is why $ϙ^2=4\pi\alpha$.
 
 | equation | the display | what it states | the flattening limit |
 |---|---|---|---|
 | continuity | $\partial_\mu j_\mu=0$ | number conservation | incompressible: $\nabla\cdot\vec v=0$ |
 | Euler | $m v\cdot\partial v=ϙ F\cdot v-\partial\Pi$ | momentum balance along the flow | neutral: Bernoulli |
 | Maxwell | $\partial_\mu F_{\mu\nu}=j_\nu$ | the field is sourced by the fluid | vacuum: free waves |
-| state | $p=p(n,\varepsilon_{\mathrm{den}})$ | the closure | dust: $p=0$ |
+| state | $p=p(n,\epsilon)$ | the closure | dust: $p=0$ |
 
 ### 5. Vorticity and the sound speed
 
@@ -64,7 +64,7 @@ $$
 \vec\omega_c=\vec\omega+\frac{ϙ}{m}\vec B ,
 $$
 
-so for barotropic flow the right side vanishes and $\vec\omega_c$ is frozen into the flow. The field does not create vorticity; it adds a piece to the conserved circulation — Kelvin's theorem with the canonical momentum. For a degenerate electron gas $p=\frac15nmv_F^2$ and $\varepsilon_{\mathrm{den}}=nmc^2$, so $c_s^2=\mathrm dp/\mathrm d\varepsilon_{\mathrm{den}}=v_F^2/3$; at copper density $v_F=1.57\times10^{6}\ \mathrm{m\,s^{-1}}$ gives $c_s=9.1\times10^{5}\ \mathrm{m\,s^{-1}}$. The $\frac13$ is the same tracelessness that gives the photon gas $p=\varepsilon_{\mathrm{den}}/3$; a non-relativistic gas trades it for $\frac53$ and recovers $\frac13$ only as $v_F\to c$.
+so for barotropic flow the right side vanishes and $\vec\omega_c$ is frozen into the flow. The field does not create vorticity; it adds a piece to the conserved circulation — Kelvin's theorem with the canonical momentum. For a degenerate electron gas $p=\frac15nmv_F^2$ and $\epsilon=nmc^2$, so $c_s^2=\mathrm dp/\mathrm d\epsilon=v_F^2/3$; at copper density $v_F=1.57\times10^{6}\ \mathrm{m\,s^{-1}}$ gives $c_s=9.1\times10^{5}\ \mathrm{m\,s^{-1}}$. The $\frac13$ is the same tracelessness that gives the photon gas $p=\epsilon/3$; a non-relativistic gas trades it for $\frac53$ and recovers $\frac13$ only as $v_F\to c$.
 
 ### 6. The multi-fluid rule
 

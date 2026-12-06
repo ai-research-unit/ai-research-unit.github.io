@@ -98,7 +98,7 @@ $$
 =\Bigl(\tfrac{\lambda_{1}}{2}+\lambda_{2}\Bigr)\bigl(\operatorname{tr}\Xi_{0}^{2}\bigr)^{2}-4\lambda_{1}\det\Xi_{0}.
 $$
 
-The first term is the radius; the second is the only direction dependence. Hence $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$ with the ends at $E$ and $D$, and the whole direction problem is one number.
+The first term is the radius; the second is the only direction dependence. Hence $\operatorname{tr}\hat U^{4}\in[\tfrac14,\tfrac{7}{12}]$ with the ends at $E$ and $D$, and the whole direction problem is one number.
 
 ### 6. The census and the identity count different things
 

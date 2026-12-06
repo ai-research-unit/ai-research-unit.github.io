@@ -5,15 +5,15 @@
 
 ## Introduction
 
-**The question.** The short-wavelength corner is built on the adiabatic ratio $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ —
-not the sign $\varepsilon_{\mathrm{wrd}}=\pm1$ of spin–velocity locking — with $\bar\lambda_{C}=\frac{h}{4\pi^{2} mc}$. In the parent the
+**The question.** The short-wavelength corner is built on the adiabatic ratio $\varepsilon=\bar\lambda_{C}/\lambda$ —
+not the sign $\varepsilon=\pm1$ of spin–velocity locking — with $\bar\lambda_{C}=\hbar/2\pi mc$. In the parent the
 sixteen scalars split into two masses, so the corner prints two numbers. What does it print when all sixteen share
 the mass $\mu_{\Xi}$?
 
 **The answer.**
 
 $$
-\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\frac{h}{4\pi^{2}\mu_{\Xi}c},\ \text{so }\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\hbar/2\pi\mu_{\Xi}c,\ \text{so }\varepsilon=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
 $$
 
 **The claim.** The deletion does not remove the corner's subject. Every one of the sixteen components keeps a
@@ -31,30 +31,30 @@ applied at tree; the one-loop split is cited as the small correction it is, not 
 Model Degenerate-Scalar*. Its companion is *The Parameter the Answer Splits*, the other corner whose parameter is
 a number about a mass in this category, and its parent is the phase's *Epsilon Is One Over Gamma Beta*.
 
-## The Parameter, and the Other $\varepsilon_{\mathrm{ad}}$
+## The Parameter, and the Other $\varepsilon$
 
 **The parameter.** The corner keeps one fast phase and one slowly varying amplitude and discards everything off
 the extremal path. Its small parameter is the ratio of the field's own length to the wavelength of the
 amplitude's variation,
 
 $$
-\varepsilon_{\mathrm{ad}}=\frac{\bar\lambda_{C}}{\lambda}=\frac{h}{4\pi^{2}\,mc\lambda}.
+\varepsilon=\frac{\bar\lambda_{C}}{\lambda}=\frac{\hbar}{2\pi mc\lambda}.
 $$
 
-Small $\varepsilon_{\mathrm{ad}}$ means many Compton wavelengths fit inside one wavelength of variation, and that is what makes
+Small $\varepsilon$ means many Compton wavelengths fit inside one wavelength of variation, and that is what makes
 the adiabatic expansion converge.
 
-**The other $\varepsilon_{\mathrm{ad}}$, named so it is not confused.** In this corpus $\varepsilon_{\mathrm{ad}}$ carries a second meaning.
-*Spin–Velocity Locking on the Degenerate Sector* writes $\varepsilon_{\mathrm{nrm}}=\Xi_{t}/(\varrho e^{i\theta_{\mathrm{pha}}})$,
-a scalar part relative to a modulus, and on the words it is a sign $\varepsilon_{\mathrm{wrd}}=\pm1$. That object is a sign on a
-biquaternionic word and has nothing to do with an adiabatic ratio. Every $\varepsilon_{\mathrm{ad}}$ in this article is
+**The other $\varepsilon$, named so it is not confused.** In this corpus $\varepsilon$ carries a second meaning.
+*Spin–Velocity Locking on the Degenerate Sector* writes $\varepsilon=\Xi_{t}/(\varrho e^{i\theta_{\mathrm{pha}}})$,
+a scalar part relative to a modulus, and on the words it is a sign $\varepsilon=\pm1$. That object is a sign on a
+biquaternionic word and has nothing to do with an adiabatic ratio. Every $\varepsilon$ in this article is
 $\bar\lambda_{C}/\lambda$. A reader who greps this category for the symbol will find both, and the two must not be
 identified.
 
 | symbol | where it lives | what it is | range |
 | --- | --- | --- | --- |
-| $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ | this article, the short-wavelength corner | an adiabatic length ratio | small |
-| $\varepsilon_{\mathrm{nrm}}=\Xi_{t}/(\varrho e^{i\theta_{\mathrm{pha}}})$ | spin–velocity locking | a scalar part relative to a modulus | $\pm1$ on a word |
+| $\varepsilon=\bar\lambda_{C}/\lambda$ | this article, the short-wavelength corner | an adiabatic length ratio | small |
+| $\varepsilon=\Xi_{t}/(\varrho e^{i\theta_{\mathrm{pha}}})$ | spin–velocity locking | a scalar part relative to a modulus | $\pm1$ on a word |
 
 **Why the collision matters.** The two symbols share a letter and a category, and nothing else. One is a
 dimensionless ratio built from a mass and a wavelength; the other is a sign that labels a sheet of a word. A
@@ -70,22 +70,22 @@ fifteen traceless directions and $\mu_{\Xi}+4\mu_{s}$ on the trace, the four bei
 **The parent's two lengths.** A mass gives a Compton wavelength, so the parent's corner has two:
 
 $$
-\bar\lambda_{C}^{(15)}=\frac{h}{4\pi^{2}\mu_{\Xi}c},
+\bar\lambda_{C}^{(15)}=\frac{\hbar}{2\pi\mu_{\Xi}c},
 \qquad
-\bar\lambda_{C}^{(1)}=\frac{h}{4\pi^{2}(\mu_{\Xi}+4\mu_{s})c}.
+\bar\lambda_{C}^{(1)}=\frac{\hbar}{2\pi(\mu_{\Xi}+4\mu_{s})c}.
 $$
 
 The fifteen share the first, the trace has the second. The corner's output is therefore a function on the
 sixteen with two values, and the function's two values are the corner's two numbers.
 
-**The parent's two identities.** On each block the identity $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda=mc/p=1/(\gamma\beta)$
+**The parent's two identities.** On each block the identity $\varepsilon=\bar\lambda_{C}/\lambda=mc/p=1/(\gamma\beta)$
 holds, with the block's own $m$. So the corner prints the identity twice, once per mass, and the ratio between
 the two printings is the parent's mass ratio.
 
 | block | multiplicity | mass | Compton wavelength | the corner's output |
 | --- | --- | --- | --- | --- |
-| traceless | $15$ | $\mu_{\Xi}$ | $\frac{h}{4\pi^{2}\mu_{\Xi}c}$ | one number |
-| trace | $1$ | $\mu_{\Xi}+4\mu_{s}$ | $\frac{h}{4\pi^{2}(\mu_{\Xi}+4\mu_{s})c}$ | a second number |
+| traceless | $15$ | $\mu_{\Xi}$ | $\hbar/2\pi\mu_{\Xi}c$ | one number |
+| trace | $1$ | $\mu_{\Xi}+4\mu_{s}$ | $\hbar/2\pi(\mu_{\Xi}+4\mu_{s})c$ | a second number |
 
 **What the parent's corner was for.** The two numbers are not decoration. Their ratio is
 $(\mu_{\Xi}+4\mu_{s})/\mu_{\Xi}$, which is the deformation parameter read through a length, and the corner is one
@@ -100,7 +100,7 @@ wavelength.
 **The case's output.** The corner's function on the sixteen is constant:
 
 $$
-\varepsilon_{a}=\frac{h}{4\pi^{2}\mu_{\Xi}c\lambda}\quad\text{for every }a=1,\dots,16.
+\varepsilon_{a}=\frac{\hbar}{2\pi\mu_{\Xi}c\lambda}\quad\text{for every }a=1,\dots,16.
 $$
 
 It prints one number sixteen times. The number is not zero and it is not undefined; it is the parent's
@@ -113,7 +113,7 @@ fifteen-block number, now the number for all sixteen.
 | distinct masses among the sixteen | two | one |
 | distinct Compton wavelengths | two | one |
 | times the corner prints its number | twice | sixteen times |
-| times the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ holds | twice | sixteen times |
+| times the identity $\varepsilon=1/(\gamma\beta)$ holds | twice | sixteen times |
 | what the output is a function of | the block | nothing: it is a constant |
 
 **Why "sixteen times" is the right description and not "once".** The corner is a statement about components. It
@@ -148,12 +148,12 @@ printed nothing are different, and this article's subject is the first.
 
 ## What the Corner Still Measures
 
-**The identity.** On every component, $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda=mc/p=1/(\gamma\beta)$ holds. The
+**The identity.** On every component, $\varepsilon=\bar\lambda_{C}/\lambda=mc/p=1/(\gamma\beta)$ holds. The
 identity is not weakened by the degeneracy: it is the same identity, evaluated at the same mass, sixteen times.
 So the corner still ties the adiabatic expansion to a velocity statement, and it still prints another corner's
 number.
 
-**The length.** The Compton wavelength $\frac{h}{4\pi^{2}\mu_{\Xi}c}$ is a real length at $M_{\mathrm{VR}}$, and it is
+**The length.** The Compton wavelength $\hbar/2\pi\mu_{\Xi}c$ is a real length at $M_{\mathrm{VR}}$, and it is
 the unique tree length the scalar sector has here. In the parent the trace had a second, shorter length; the case
 has one length for the whole sector.
 
@@ -171,7 +171,7 @@ so even at one loop the corner's output is very nearly constant.
 
 The internal note records that the corner's output collapses from a two-valued function to a constant and that
 nothing is absent. This article makes the collapse a counted object — two printings become sixteen — separates
-the two meanings of $\varepsilon_{\mathrm{ad}}$ in this category at first use, and places the case between the parent's
+the two meanings of $\varepsilon$ in this category at first use, and places the case between the parent's
 two-valued output and the massless-traceless case's undefined one. It also states what the corner cannot see: the
 representation split, because the mass does not carry it.
 
@@ -179,8 +179,8 @@ representation split, because the mass does not carry it.
 
 | symbol | meaning |
 | --- | --- |
-| $\varepsilon_{\mathrm{ad}}$ | $\bar\lambda_{C}/\lambda$, the adiabatic ratio (not the sign of spin–velocity locking) |
-| $\bar\lambda_{C}$ | $\frac{h}{4\pi^{2} mc}$, the reduced Compton wavelength |
+| $\varepsilon$ | $\bar\lambda_{C}/\lambda$, the adiabatic ratio (not the sign of spin–velocity locking) |
+| $\bar\lambda_{C}$ | $\hbar/2\pi mc$, the reduced Compton wavelength |
 | $\lambda$ | the wavelength of the amplitude's variation |
 | $\mu_{\Xi}$ | the surviving scalar mass, sixteen times |
 | $\mu_{s}$ | the deleted trace mass, zero here |
@@ -191,5 +191,5 @@ representation split, because the mass does not carry it.
 - [The Solutions of the Degenerate-Scalar Case](the-solutions-of-the-degenerate-scalar-case.html). Sixteen modes at $\mu_{\Xi}$ and the deformation toward $\mathbf{15}\oplus\mathbf{1}$.
 - [The Effective Theory of the Degenerate-Scalar Case](the-effective-theory-of-the-degenerate-scalar-case.html). The one-loop split that would restore a second number.
 - [Epsilon Is One Over Gamma Beta](../articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html). The identity the corner prints, and the corner that owns it.
-- [Spin–Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html). The other $\varepsilon_{\mathrm{ad}}$, the sign on a word.
+- [Spin–Velocity Locking on the Degenerate Sector](spin-velocity-locking-on-the-degenerate-sector.html). The other $\varepsilon$, the sign on a word.
 - [The Corner That Lost Its Length](the-corner-that-lost-its-length.html). The massless-traceless case, where the parameter is undefined rather than constant.

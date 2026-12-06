@@ -3,10 +3,10 @@
 ----> <a href="../articles_physics/nine-carriers-without-a-wavelength-why-the-corner-cannot-be-stated-for-the-photon-and-the-gluons.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$ needs a theory-side length, and the nine massless vectors have none. The corner exists on sixteen of the twenty-five carriers — the three massive vectors, the twelve fermions and the scalar — so its domain is a proper subset of the roster. No other corner in the corpus has a restricted domain of this kind: the others take trivial values outside, this one does not exist.
+**Claim.** $\varepsilon=\lambda_m/(2\pi L)$ needs a theory-side length, and the nine massless vectors have none. The corner exists on sixteen of the twenty-five carriers — the three massive vectors, the twelve fermions and the scalar — so its domain is a proper subset of the roster. No other corner in the corpus has a restricted domain of this kind: the others take trivial values outside, this one does not exist.
 
 $$
-\boxed{\;\varepsilon_{\mathrm{ad}}=\frac{h}{4\pi^{2}\,m c L};
+\boxed{\;\varepsilon=\frac{\hbar}{2\pi m c L};
 \qquad 3+12+1=16\ \text{of}\ 25;\qquad
 \text{undefined on the nine massless vectors}.\;}
 $$
@@ -16,16 +16,16 @@ $$
 ### 1. A ratio needs two lengths
 
 $$
-\phi=A(x)\,e^{iS(x)/\varepsilon_{\mathrm{ad}}},
+\phi=A(x)\,e^{iS(x)/\varepsilon},
 \qquad
-\varepsilon_{\mathrm{ad}}=\frac{\lambda_m}{2\pi L}=\frac{h}{4\pi^{2}\,mcL}.
+\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{\hbar}{2\pi mcL}.
 $$
 
 The envelope varies on the apparatus's scale $L$, the phase on the carrier's Compton scale $\lambda_m$. The theory must supply one of the two, and it supplies $\lambda_m$ through the mass.
 
 ### 2. Massless means no coordinate, not a large one
 
-For a massless carrier $\lambda_m=\infty$ and $\varepsilon_{\mathrm{ad}}=\infty$ at every finite $L$. Its actual wavelength is set by the apparatus, $\lambda\sim2L$, so
+For a massless carrier $\lambda_m=\infty$ and $\varepsilon=\infty$ at every finite $L$. Its actual wavelength is set by the apparatus, $\lambda\sim2L$, so
 
 $$
 \varepsilon_\gamma\sim\frac{2L}{2\pi L}=\frac1\pi\approx0.32.
@@ -35,7 +35,7 @@ The coordinate is pinned at order one, and no process makes it small without cha
 
 ### 3. The domain table
 
-| group | carriers | $\lambda_m$ | $\varepsilon_{\mathrm{ad}}$ at $1$ cm |
+| group | carriers | $\lambda_m$ | $\varepsilon$ at $1$ cm |
 |---|---|---|---|
 | photon, gluons | $9$ | $\infty$ | undefined |
 | $W^{\pm}$, $Z$ | $3$ | $2.5\times10^{-18}$ m | $3.9\times10^{-17}$ |
@@ -75,7 +75,7 @@ same fact read as a symmetry is conformal invariance: a conformal theory has no 
 - It does not claim the photon has no short-wavelength behaviour; it claims the behaviour is not this corner.
 - It does not claim masslessness is approximate; the nine have no mass row.
 - It does not claim the polarisation count causes the restriction; the mass does.
-- It does not claim the sixteen are otherwise alike; their $\varepsilon_{\mathrm{ad}}$ spans five orders.
+- It does not claim the sixteen are otherwise alike; their $\varepsilon$ spans five orders.
 
 ## Five-Sentence Summary
 

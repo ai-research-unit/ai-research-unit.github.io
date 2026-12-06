@@ -5,14 +5,14 @@
 
 ## Introduction
 
-**The question.** The classical limit $\varepsilon_{\mathrm{cls}}\to0$ asks a quantum theory what it retains when the loops are switched
+**The question.** The classical limit $h/2\pi\to0$ asks a quantum theory what it retains when the loops are switched
 off. In most categories of this set the answer is "very little": the condensate, the generated masses and the
 generated scale are loop objects, so the corner leaves a degenerate residue. Does the same corner empty this case?
 
 **The answer.**
 
 $$
-\boxed{\;\text{at }\varepsilon_{\mathrm{cls}}\to0\text{ the case keeps thirty plane waves, the two Wong terms, the source-only fluid and
+\boxed{\;\text{at }h/2\pi\to0\text{ the case keeps thirty plane waves, the two Wong terms, the source-only fluid and
 the instanton as a solution; it removes the running, the pole and the condensate.}\;}
 $$
 
@@ -35,7 +35,7 @@ which takes the one object whose fate the corner divides in two and states the d
 
 ## Two Removals, and Only One Is the Corner's Usual Business
 
-**The usual expectation.** A loop is a correction to a coefficient and not a term of the density, so $\varepsilon_{\mathrm{cls}}\to0$
+**The usual expectation.** A loop is a correction to a coefficient and not a term of the density, so $h/2\pi\to0$
 does not delete a row. It deletes the loop-produced part of every coefficient: the running, the anomalous
 dimensions, the effective potential's logarithm and any mass those generate. In the parent that list is long,
 because the parent has a scalar whose potential is the logarithm's argument.
@@ -47,7 +47,7 @@ generated scalar mass and no flat direction to lift.
 
 **The table.** Every object the case owns, sorted by whether a loop produced it.
 
-| object | what produces it | fate at $\varepsilon_{\mathrm{cls}}\to0$ |
+| object | what produces it | fate at $h/2\pi\to0$ |
 | --- | --- | --- |
 | thirty gauge plane waves at $k^{2}=0$ | the classical field equation | kept, exactly |
 | sixteen fermion plane waves at $k^{2}=0$ | the classical Dirac equation | kept, exactly |
@@ -81,7 +81,7 @@ $$
 \frac{\mathrm d Q_{a}}{\mathrm d s}=-g_{4}\sum_{b,c}f_{abc}\dot r^{\jmath}A_{b,\jmath}Q_{c}.
 $$
 
-Both equations are statements about a prescribed classical connection. There is no $\frac{h}{2\pi}$ in either, and there is
+Both equations are statements about a prescribed classical connection. There is no $\hbar$ in either, and there is
 no third term, because the scalar force that would supply one has no field to act on.
 
 **The fluid.** The connection's equation read as a vorticity transport, with the fermion current as the only
@@ -130,14 +130,13 @@ deletes a physical effect rather than a number, and the next section is about it
 
 **The chain.** $b_{0}=12$ is a one-loop coefficient. With it the coupling runs,
 $1/g_{4}^{2}(\mu)=1/g_{4}^{2}(M_{X})+(12/8\pi^{2})\ln(\mu/M_{X})$, and the one-loop line crosses zero at
-$M_{\mathrm{pole}}\approx28.4$ GeV, $3.9$ decades below $M_{\mathrm{VR}}$. At $\varepsilon_{\mathrm{cls}}\to0$ the coefficient is not
+$M_{\mathrm{pole}}\approx28.4$ GeV, $3.9$ decades below $M_{\mathrm{VR}}$. At $h/2\pi\to0$ the coefficient is not
 there to run, so the crossing is not there either, and no dimensionful number is left in the theory at all.
 
 **What that means dimensionally.** With $[r]=-1$, $[A]=1$, $[\xi]=3/2$ and $[g_{4}]=0$, every term of the two rows
 has dimension four and the only dimensionful quantities are the coordinates. The classical action is invariant
 under $r\to\lambda r$ with the fields rescaled, because every coefficient is a number. The removal is exact rather
-than approximate: the corner deletes a class of diagrams and not a power of a small parameter, so no
-fraction of a one-loop coefficient is left behind.
+than approximate: a limit on $h/2\pi$ cannot leave a fraction of a one-loop coefficient behind.
 
 | field or parameter | mass dimension | comment |
 | --- | --- | --- |
@@ -158,7 +157,7 @@ energy-momentum tensor, $T^{\imath}_{\ \imath}=(b_{0}/32\pi^{2})F^{2}$ at one lo
 coefficient counts the eight Weyl fields; and the theta angle's unobservability, which the anomaly makes exact
 because the fermions are massless.
 
-| quantum object | the statement | at $\varepsilon_{\mathrm{cls}}\to0$ |
+| quantum object | the statement | at $h/2\pi\to0$ |
 | --- | --- | --- |
 | the running | $b_{0}=12$; slope $1.9099$ in $1/\alpha_{4}$ | removed |
 | the trace | $b_{0}F^{2}/32\pi^{2}$, purely quantum | removed, leaving zero |
@@ -230,7 +229,7 @@ articles are not residues of a limit but the case's own classical content.
 
 | symbol | meaning |
 | --- | --- |
-| $h/2\pi$ | the loop-counting parameter; the corner is $\varepsilon_{\mathrm{cls}}\to0$ |
+| $h/2\pi$ | the loop-counting parameter; the corner is $h/2\pi\to0$ |
 | $A_{a,\imath}$ | the fifteen connections in the adjoint of $\mathrm{SU}(4)$ |
 | $\xi_{f}$ | the eight Weyl fields, four Dirac, massless |
 | $g_{4}$ | the case's one constant, dimensionless |

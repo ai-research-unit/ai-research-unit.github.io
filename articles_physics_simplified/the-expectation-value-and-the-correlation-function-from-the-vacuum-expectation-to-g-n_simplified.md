@@ -28,7 +28,7 @@ The vanishing is at the point about which the density is expanded. A model whose
 ### 4. The ordering belongs to the contour
 
 $$
-G_n(x_1,\dots,x_n)=\Big\langle 0\,\Big|\,T\{\tilde{Ξ}_{\mathrm{fop}}(x_1)\cdots\tilde{Ξ}_{\mathrm{fop}}(x_n)\}\,\Big|\,0\Big\rangle
+G_n(x_1,\dots,x_n)=\Big\langle 0\,\Big|\,T\{\hat{\tilde\Xi}(x_1)\cdots\hat{\tilde\Xi}(x_n)\}\,\Big|\,0\Big\rangle
 =\Big(-i\frac{h}{2\pi}\Big)^{n}\frac{1}{Z[0]}\,\frac{\delta^{n}Z}{\delta\tilde J_{\Phi}^{\,n}}\Big|_{\tilde J_{\Phi}=0}.
 $$
 

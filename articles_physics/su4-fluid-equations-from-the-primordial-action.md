@@ -97,7 +97,7 @@ j_{a,\jmath}=\sum_{f}\bar\xi_{f}\gamma_{\jmath}t_{a}\xi_{f}
 +2i\operatorname{tr}\bigl((D_{\jmath}Ξ)[t_{a},Ξ]\bigr).
 $$
 
-Why the sign is plus, and why the current carries no $\varepsilon_{\mathrm{sgn}}$ of its own. The weighted variation gives $\delta S/\delta A_{a,\nu}=\varepsilon_{\nu}\bigl(\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\nu}-g_{4}j_{a,\nu}\bigr)$, so stationarity is $+g_{4}j_{a,\nu}$: the $\varepsilon_{\nu}$ cancels between the terms, and the matter piece's minus ends up on the left. **The fermion term does the same**, contributing $-g_{4}\varepsilon_{\nu}\bar\xi\gamma_{\nu}t_{a}\xi$ — which is why the current carries a lower index and no $\varepsilon_{\mathrm{sgn}}$ of its own; a display that keeps one inside the bilinear has cancelled one and left the other. **The cross-check is free Maxwell**: $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\nu}=j_{\nu}$ is the component form of the same equation with the weight written out; keeping a lower index on the left and a $\varepsilon_{\nu}$ on the right counts the metric twice.
+Why the sign is plus, and why the current carries no $\varepsilon$ of its own. The weighted variation gives $\delta S/\delta A_{a,\nu}=\varepsilon_{\nu}\bigl(\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\nu}-g_{4}j_{a,\nu}\bigr)$, so stationarity is $+g_{4}j_{a,\nu}$: the $\varepsilon_{\nu}$ cancels between the terms, and the matter piece's minus ends up on the left. **The fermion term does the same**, contributing $-g_{4}\varepsilon_{\nu}\bar\xi\gamma_{\nu}t_{a}\xi$ — which is why the current carries a lower index and no $\varepsilon$ of its own; a display that keeps one inside the bilinear has cancelled one and left the other. **The cross-check is free Maxwell**: $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}F_{\imath\nu}=j_{\nu}$ is the component form of the same equation with the weight written out; keeping a lower index on the left and a $\varepsilon_{\nu}$ on the right counts the metric twice.
 
 The spatial components are the Euler equation. A vorticity whose covariant divergence is a current is carried by a flow and stressed by a source; the fifteen components are the fifteen internal directions, and the statement holds component by component.
 
@@ -326,7 +326,7 @@ The constraint is the Gauss law and not incompressibility: the fifteen have no m
 | $\rho_{k}$, $k=1,\dots,4$ | the four eigenvalues, ordered; signed labels, densities only on a non-traceless branch |
 | $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$ | the frame velocity, covariant, anti-Hermitian; $\mathfrak{u}(4)$-valued, 16 real components (12 off-diagonal physical) |
 | $A_{\imath}=\sum_{a}A_{a,\imath}t_{a}$ | the connection, Hermitian; the vorticity potential |
-| $\mathbb{F}_{\imath\jmath}$ | the vorticity, all indices lower, $\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-ig_{4}[A_{\imath},A_{\jmath}]$; raising costs one $\varepsilon_{\mathrm{sgn}}$ per index |
+| $\mathbb{F}_{\imath\jmath}$ | the vorticity, all indices lower, $\partial_{\imath}A_{\jmath}-\partial_{\jmath}A_{\imath}-ig_{4}[A_{\imath},A_{\jmath}]$; raising costs one $\varepsilon$ per index |
 | $g_{4}$ | the one coupling; in the fluid reading it enters $\mathbb{F}$ and $\Omega$ |
 | $j_{a,\jmath}$ | the current: a fermion bilinear plus $2i\operatorname{tr}((D_{\jmath}Ξ)[t_{a},Ξ])$ |
 | $\sum_{\imath}\varepsilon_{\imath}D_{\imath}F_{a,\imath\jmath}=+g_{4}j_{a,\jmath}$ | the Euler equation |
@@ -361,7 +361,7 @@ $$
 $$
 This is the whole of the apparent "$-i$." Read as a commutator, the exchange carries $+ig_{4}$; read in structure constants it is real, $-g_{4}$; and they are the same term, the $i$ being the one inside $[t_{b},t_{c}]=if_{bc}{}^{d}t_{d}$, which multiplies the $-ig_{4}$ of $D$ to give $-i\cdot i=+1$. Writing $+ig_{4}f_{abc}A_{b}j_{c}$ keeps the commutator's $i$ while using the structure-constant form, and that is the only "factor $-i$" there is.
 
-Step 4 — the Euler side, for comparison. The same cancellation acts on the field strength, $D_{\mu}F_{a}=\partial_{\mu}F_{a}+g_{4}\sum_{b,c}f_{abc}A_{b}F_{c}$, so $\varepsilon_{\mathrm{sgn}} D F=g_{4}j$ rearranges to
+Step 4 — the Euler side, for comparison. The same cancellation acts on the field strength, $D_{\mu}F_{a}=\partial_{\mu}F_{a}+g_{4}\sum_{b,c}f_{abc}A_{b}F_{c}$, so $\varepsilon D F=g_{4}j$ rearranges to
 $$
 \sum_{\mu}\varepsilon_{\mu}\partial_{\mu}F_{a,\mu\nu}=-g_{4}\sum_{\mu}\varepsilon_{\mu}\sum_{b,c}f_{abc}A_{b,\mu}F_{c,\mu\nu}+g_{4}j_{a,\nu}.
 $$

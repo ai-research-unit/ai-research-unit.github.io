@@ -165,7 +165,7 @@ This is the first article of *Biquaternion Universe Generic Model*. It precedes 
 | $\mathcal{L}$ | the Lagrangian density, a real scalar |
 | $S$ | the action, $\int d^{4}r\,\mathcal{L}$ |
 | $\omega_\beta$ | the thermal state at inverse temperature $\beta$ |
-| $\beta$ | the corpus's inverse temperature, $\beta=h/(2\pi k_BT)=\frac{h}{2\pi (k_BT)}$, the $\frac{h}{2\pi}$ convention and not $1/(k_BT)$; it has the dimension of time, or inverse frequency |
+| $\beta$ | the corpus's inverse temperature, $\beta=h/(2\pi k_BT)=\hbar/(k_BT)$, the $\hbar$ convention and not $1/(k_BT)$; it has the dimension of time, or inverse frequency |
 | $T$, $\mu$ | the temperature and the chemical potential |
 | $g$ | a coupling, supplied by the model and run by the regulator |
 

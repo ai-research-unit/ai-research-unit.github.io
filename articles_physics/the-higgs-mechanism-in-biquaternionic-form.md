@@ -316,7 +316,7 @@ One gap is left visible and is not closed. The framework's scalar lies in the ce
 | $\beta$ | Quartic self-coupling of the scalar (distinct from the phase $\digamma_{\mathrm{cph}}$) |
 | $h$ | Radial (Higgs) mode, $m_h^2 = 2\beta v^2$ |
 | $\vartheta_{\mathrm{fld}}$ | Angular (would-be Goldstone) mode, the phase $\vartheta_{\mathrm{fld}}/v$ |
-| $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | coordinate signs for contractions |
+| $\varepsilon=(1,-1,-1,-1)$ | coordinate signs for contractions |
 | $\mathcal{L}_\text{scalar} = -\sum_{\imath,\jmath}g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi) - V$ | Invariant scalar Lagrangian |
 | $-\sum_{\imath,\jmath} g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)\big|_\text{vac} = -\frac{ϙ^{2}\,v^{2}}{2\,\frac{h^{2}}{4\pi^{2}}}\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi})_{\natural}$ | Kinetic term at the vacuum = mass term |
 | $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$ | Connection mass-squared from the kinetic term |

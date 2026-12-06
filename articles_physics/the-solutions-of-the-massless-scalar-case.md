@@ -63,7 +63,7 @@ the category's central computation has to work with: there is no scale in the sp
 ## The Classical Vacuum Is a Point
 
 **The minimum.** Inside the boundedness cone the quartic is strictly positive on the unit sphere, so
-$V=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ is non-negative and vanishes only at $\phi=0$. The minimum is therefore the single point
+$V=\phi^{4}f(\hat U)$ is non-negative and vanishes only at $\phi=0$. The minimum is therefore the single point
 $\Xi=0$, and its value is $V=0$.
 
 **Degenerate curvature is not a valley.** At $\Xi=0$ the Hessian is the zero matrix — sixteen zero eigenvalues —
@@ -110,7 +110,7 @@ $$
 a single cubic matrix relation, so every stationary direction has at most three distinct eigenvalues. The four
 reference directions are the ones the category prints, and their values are the direction rule's input:
 
-| direction | pattern | $\operatorname{tr}\mathsf U_{\mathrm{dir}}$ | $f(\mathsf U_{\mathrm{dir}})$ |
+| direction | pattern | $\operatorname{tr}\hat U$ | $f(\hat U)$ |
 | --- | --- | --- | --- |
 | $D$ | $(-3,1,1,1)/\sqrt{12}$ | $0$ | $7\lambda_{1}/12+\lambda_{2}$ |
 | $E$ | $(1,1,-1,-1)/2$ | $0$ | $\lambda_{1}/4+\lambda_{2}$ |
@@ -122,15 +122,15 @@ the potential, and only the gauge and fermion determinants can separate them. Th
 what the trace channel is for.
 
 **The orbit is free.** Because $V$ is $\mathrm{SU}(4)$-invariant, every direction on the orbit
-$\{U\mathsf U_{\mathrm{dir}}U^{\dagger}\}$ has the same $f$. Rotating a candidate costs nothing, at any amplitude, so the
+$\{U\hat UU^{\dagger}\}$ has the same $f$. Rotating a candidate costs nothing, at any amplitude, so the
 direction rule decides only the *shape* and the rotation is a gauge choice. The number of independent shapes is
 therefore the number of eigenvalue patterns, which the cubic relation caps at three.
 
 ## The Edges of the Cone
 
 **When $f$ has a zero.** If the couplings sit on the boundary of the boundedness cone, $f$ vanishes at some
-direction $\mathsf U_{\mathrm{dir},0}$. Then the potential vanishes along the whole ray $\phi\mathsf U_{\mathrm{dir},0}$ and along its orbit,
-and the minimum set is no longer a point: it is the manifold $\{c\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$.
+direction $\hat U_{0}$. Then the potential vanishes along the whole ray $\phi\hat U_{0}$ and along its orbit,
+and the minimum set is no longer a point: it is the manifold $\{c\,U\hat U_{0}U^{\dagger}\}$.
 
 **What that would mean.** A manifold of minima is a genuine degenerate vacuum, and then the would-be Goldstones
 are real: at $D$ the stabiliser is $S(U(3)\times U(1))$ of dimension nine, so the orbit has dimension
@@ -199,10 +199,10 @@ a scale-free spectrum that only the loop can organise.
 
 | symbol | meaning |
 | --- | --- |
-| $\mathsf U_{\mathrm{dir}}$ | a direction on the sphere $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ |
-| $f(\mathsf U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}+\lambda_{3}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{4}$ |
+| $\hat U$ | a direction on the sphere $\operatorname{tr}\hat U^{2}=1$ |
+| $f(\hat U)$ | $\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}+\lambda_{3}(\operatorname{tr}\hat U)^{2}+\lambda_{4}(\operatorname{tr}\hat U)^{4}$ |
 | $D$, $E$, $I$, $P$ | the four reference directions of the table |
-| $\phi$ | the radial coordinate, $\Xi=\phi\mathsf U_{\mathrm{dir}}$ |
+| $\phi$ | the radial coordinate, $\Xi=\phi\hat U$ |
 | $c_{i}$ | the coefficients $h_{i}$ of the Hessian's eigenvalues at a background, $H=\phi^{2}\operatorname{diag}(c_{i})$ |
 
 ## What This Article Does Not Do

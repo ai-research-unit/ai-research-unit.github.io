@@ -19,7 +19,7 @@ $$
 $$
 
 The two intensities are kept: each is a ray tube with conserved flux. The phase difference is kept: it is
-$\frac{2\pi p\cdot(x_1-x_2)}{h}$, computed exactly by the eikonal. The cross term is deleted in the region where the tubes
+$p\cdot(x_1-x_2)/\hbar$, computed exactly by the eikonal. The cross term is deleted in the region where the tubes
 would have to diffract into each other.
 
 ### 2. The fringe spacing
@@ -31,8 +31,8 @@ $$
 $$
 
 At $L=1$ cm and $d=1$ mm the electron gives $2.43\times10^{-11}$ m with its Compton wavelength and
-$1.2\times10^{-8}$ m with its $1$ eV de Broglie wavelength. The corner's own parameter $\varepsilon_{\mathrm{ad}}$ enters through
-the Compton length and must be multiplied by $c/v$ to give the pattern's wavelength: $\varepsilon_{\mathrm{ad}}$ alone does not
+$1.2\times10^{-8}$ m with its $1$ eV de Broglie wavelength. The corner's own parameter $\varepsilon$ enters through
+the Compton length and must be multiplied by $c/v$ to give the pattern's wavelength: $\varepsilon$ alone does not
 print the spacing, and that is why the corner's edge is a statement about the apparatus.
 
 ### 3. The transport survives
@@ -86,7 +86,7 @@ is exact for the energy and wrong for the pattern.
 - It does not claim interference is deleted; the geometric phase is kept and the fringes are predicted.
 - It does not claim the cross term is zero everywhere; it is zero where the tubes do not overlap.
 - It does not claim the optical case is this corner; the photon has no coordinate.
-- It does not claim $\varepsilon_{\mathrm{ad}}$ alone prints the spacing; the pattern's wavelength is the de Broglie one.
+- It does not claim $\varepsilon$ alone prints the spacing; the pattern's wavelength is the de Broglie one.
 
 ## Five-Sentence Summary
 

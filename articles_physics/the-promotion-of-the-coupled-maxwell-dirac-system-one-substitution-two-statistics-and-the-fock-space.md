@@ -20,10 +20,10 @@ $$
 \qquad
 [A,B]_{\pm}=AB\pm BA,
 \qquad
-\frac{2\pi}{h}\;}
+\frac{2\pi}{h}=\frac{1}{\hbar}\;}
 $$
 
-The factor is the inverse quantum. The corpus writes it as $2\pi/h$ and never writes the barred letter.
+The factor is the inverse quantum. The corpus writes it as $2\pi/h$ and never writes $\hbar$.
 
 **What it does not do.** It does not derive the substitution, and it does not choose the sign for a given field. It
 states the rule, applies it to the two carriers of the category, and computes the vacuum and the Fock space.
@@ -73,7 +73,7 @@ its own, and the ordering is its only change to the product.
 **What the map is not.** It is not an algebra homomorphism: the ordering of a product is the ambiguity, and normal
 ordering is how the corpus records it. It is linear on the bracket as a bilinear operation, and it preserves the
 algebraic relations up to terms of order $h^{2}$. The factor is there so that the classical bracket is recovered as
-$\varepsilon_{\mathrm{cls}}\to0$.
+$h\to0$.
 
 **What it does not change.** The equation of motion. The promoted field obeys the same Maxwell and Dirac equations,
 now for operators. The promotion changes what the fields are, not what they are of. The one exception is the
@@ -295,14 +295,14 @@ the charge is the same charge. The promotion adds no field, no symmetry and no d
 against, and it is the object the thermodynamics traces over. [The Thermodynamics of Electrodynamics](the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html)
 takes it as its starting point.
 
-**The classical limit.** Send $\varepsilon_{\mathrm{cls}}\to0$. The substitution's factor $2\pi/(ih)$ diverges, so the commutator must vanish
+**The classical limit.** Send $h\to0$. The substitution's factor $2\pi/(ih)$ diverges, so the commutator must vanish
 faster: the promoted fields commute to leading order, and the Poisson bracket is recovered from
-$[A,B]/(ih/2\pi)$. The promotion is a deformation with $\varepsilon_{\mathrm{cls}}$ the small parameter, and the classical theory is its $\varepsilon_{\mathrm{cls}}\to0$
+$[A,B]/(ih/2\pi)$. The promotion is a deformation with $h$ the parameter, and the classical theory is its $h\to0$
 end.
 
 ## Checks
 
-1. The factor. $2\pi/(ih)$, the inverse quantum, with no $\frac{h}{2\pi}$ written.
+1. The factor. $2\pi/(ih)$, the inverse quantum, with no $\hbar$ written.
 2. The sign. Antisymmetric bracket to commutator; symmetric to anticommutator.
 3. The canonical pair. $[q,p]=ih/2\pi$ reproduced.
 4. The photon's modes. Four, with $\sigma_{\mathrm{met}}=(-1,+1,+1,+1)$.
@@ -343,7 +343,7 @@ motion, the parameters and the vertex are unchanged.
 | symbol | meaning |
 |---|---|
 | $[\,,\,]_{\pm}$ | commutator ($-$) or anticommutator ($+$) |
-| $2\pi/h$ | the inverse quantum, written $\frac{2\pi}{h}$ elsewhere |
+| $2\pi/h$ | the inverse quantum, written $1/\hbar$ elsewhere |
 | $a_r,a_r^{\dagger}$ | photon annihilation and creation operators, mode $r$ |
 | $b_r,b_r^{\dagger}$ | antifermion annihilation and creation operators |
 | $\sigma_{\mathrm{met}}$ | the metric sign of the four photon modes, $(-1,+1,+1,+1)$ |

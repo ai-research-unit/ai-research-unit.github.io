@@ -18,7 +18,7 @@ description retains — it retains none of the non-local part.
 
 $$
 \boxed{\;
-5\ \text{variables per point}:\ n,\ \mathbf u,\ \varepsilon_{\mathrm{den}};
+5\ \text{variables per point}:\ n,\ \mathbf u,\ \varepsilon;
 \qquad
 S=-k_B\int n\ln n
 \;}
@@ -29,17 +29,17 @@ the fluid description keeps. It is not a derivation of the fluid equations, whic
 articles. It is not a claim that the Boltzmann entropy equals the von Neumann entropy.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The fluid
-variables are the number density $n$, the three-velocity $\mathbf u$ and the energy density $\varepsilon_{\mathrm{den}}$. The limit
+variables are the number density $n$, the three-velocity $\mathbf u$ and the energy density $\varepsilon$. The limit
 is $1/N\to0$ at fixed $g^{2}N$, or the long-wavelength limit of the polar decomposition.
 
 ## The Corner
 
 The fluid description is a projection, and the projection is the corner.
 
-**The variables.** Five functions of space and time: $n$, $\mathbf u$, $\varepsilon_{\mathrm{den}}$. The field had infinitely many
+**The variables.** Five functions of space and time: $n$, $\mathbf u$, $\varepsilon$. The field had infinitely many
 degrees of freedom; the fluid has five per point.
 
-**The projection.** The polar decomposition writes the field as $\sqrt n\,e^{\frac{2\pi i\theta}{h}}$, and the fluid keeps the
+**The projection.** The polar decomposition writes the field as $\sqrt n\,e^{i\theta/\hbar}$, and the fluid keeps the
 modulus and the phase gradient. The phase itself, beyond its gradient, is dropped.
 
 **The limit.** In the large-$N$ limit the field's fluctuations are suppressed by $1/N$, and the five variables become
@@ -51,7 +51,7 @@ variables. That is a statement about the description, not about the state.
 
 **Two suppressions, not one.** The large-$N$ limit suppresses the field's fluctuations by $1/\sqrt N$ in
 amplitude, and the derivative expansion suppresses gradients by the wavelength over the variation scale.
-They are independent. The quantum potential of a state of width $\sigma$ is $\frac{h^{2}}{4\pi^{2}}/(2m\sigma^{2})$ ,
+They are independent. The quantum potential of a state of width $\sigma$ is $\hbar^{2}/(2m\sigma^{2})$ ,
 which is of the order of the kinetic energy at the uncertainty limit and small against the rest energy by
 $(\lambda_C/\sigma)^{2}$ . So the fluid description is the leading term in two expansions at once, with two
 different parameters, and an article that called them one parameter would be trading a coincidence of
@@ -62,7 +62,7 @@ smallness for a derivation.
 The quantum potential is the clearest name for what the projection removes.
 
 **The quantum potential.** In the Madelung form of the Schrödinger equation the dynamics contains a term
-$-\frac{h^{2}}{4\pi^{2}}\nabla^{2}\sqrt n/(2m\sqrt n)$. It is the term that carries the wavefunction's non-local information.
+$-\hbar^{2}\nabla^{2}\sqrt n/(2m\sqrt n)$. It is the term that carries the wavefunction's non-local information.
 
 **What it encodes.** The quantum potential depends on the curvature of the amplitude, which is a statement about
 neighbouring points. It is the part of the dynamics that cannot be written as a function of $n$ and $\mathbf u$ at
@@ -86,7 +86,7 @@ density unchanged. The state is not merely hard for the fluid; it is outside the
 The fluid keeps the correlations that are functionals of the five variables, and deletes the rest.
 
 **What survives.** Density–density correlations at equal time are functionals of $n$ at leading order; velocity
-correlations are functionals of $\mathbf u$. The thermodynamic relations are functionals of $\varepsilon_{\mathrm{den}}$ and $n$.
+correlations are functionals of $\mathbf u$. The thermodynamic relations are functionals of $\varepsilon$ and $n$.
 
 **What does not survive.** The two-point correlation of the phase, the entanglement between separated regions, and
 the quantum discord. None is a functional of the five variables at leading order.
@@ -141,9 +141,9 @@ entanglement would be wrong; the fluid represents it through $Q$, and the corner
 The deleted term is not small in general, and a Gaussian state shows its size.
 
 **The state.** Take a one-dimensional Gaussian, $n(r)\propto e^{-r^{2}/\sigma^{2}}$. The quantum potential is
-$Q=-\frac{h^{2}}{4\pi^{2}}\nabla^{2}\sqrt n/(2m\sqrt n)=\frac{h^{2}}{4\pi^{2}}(1-r^{2}/\sigma^{2})/(2m\sigma^{2})$.
+$Q=-\hbar^{2}\nabla^{2}\sqrt n/(2m\sqrt n)=\hbar^{2}(1-r^{2}/\sigma^{2})/(2m\sigma^{2})$.
 
-**The scale.** At the centre $Q=\frac{h^{2}}{4\pi^{2}}/(2m\sigma^{2})$. For an electron confined to $\sigma=1$ Å, that is
+**The scale.** At the centre $Q=\hbar^{2}/(2m\sigma^{2})$. For an electron confined to $\sigma=1$ Å, that is
 $6.1\times10^{-19}$ J, or $3.8$ eV.
 
 **The reading.** The deleted term is of the order of the binding energy of an atomic electron. It is not a small
@@ -209,7 +209,7 @@ adds is that accounting of what the description keeps and what it loses.
 |---|---|
 | $n$ | the number density |
 | $\mathbf u$ | the three-velocity |
-| $\varepsilon_{\mathrm{den}}$ | the energy density |
+| $\varepsilon$ | the energy density |
 | $S$ | the Boltzmann entropy functional |
 | $N$ | the number of colours or components |
 

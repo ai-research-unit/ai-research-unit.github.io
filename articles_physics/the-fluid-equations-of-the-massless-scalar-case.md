@@ -76,7 +76,7 @@ inherits the identity and the reason for it.
 four densities are on an equal footing at tree level here, because the potential is symmetric under the full
 $\mathrm{SU}(4)$ and there is no mass term to distinguish the trace combination. A reader of the parent's chart who
 looks for the privileged diagonal direction will not find it; it appears at one loop, when the Hessian at
-$\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ distinguishes directions.
+$\phi_{*}\hat U_{*}$ distinguishes directions.
 
 ## What Loses Its Linear Term, All Sixteen Times
 
@@ -126,33 +126,33 @@ differ in what they claim, exactly as the particular-cases article's point-not-l
 
 ## The Densities in the Polar Chart
 
-**The chart.** Writing $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$, the four densities of the fluid
+**The chart.** Writing $\Xi=\phi\hat U$ with $\operatorname{tr}\hat U^{2}=1$, the four densities of the fluid
 description are the amplitude $\phi$, the energy density, the momentum density along the orbit, and the adjoint
 charge $\rho_{a}$ of the $\mathrm{SU}(4)$ current:
 
 $$
-\varepsilon_{\mathrm{den}}=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}+V(\phi\mathsf U_{\mathrm{dir}}),
+\varepsilon=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}+V(\phi\hat U),
 \qquad
-p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}-V,
+p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}-V,
 $$
 
 $$
-\rho_{a}=\phi^{2}\operatorname{tr}\bigl(\mathsf U_{\mathrm{dir}}[t_{a},\dot{\mathsf U_{\mathrm{dir}}}]\bigr).
+\rho_{a}=\phi^{2}\operatorname{tr}\bigl(\hat U[t_{a},\dot{\hat U}]\bigr).
 $$
 
 The amplitude and the direction carry separate kinetic energies, and the charge is the direction's angular
-momentum. The four equations are the conservation of $\varepsilon_{\mathrm{den}}$, of the momentum, of $\rho_{a}$, and the Euler
+momentum. The four equations are the conservation of $\varepsilon$, of the momentum, of $\rho_{a}$, and the Euler
 equation for $\phi$.
 
 **What is removed.** The Euler equation for $\phi$ contains $\partial V/\partial\phi$, which in the parent has the
 linear term $2\mu_{\Xi}\phi$. Its absence is the article's boxed claim: the radial equation loses its linear term
 and becomes purely quartic, so $\phi=0$ is a solution for every direction and every amplitude of the other fields.
 
-**The radial equation, written.** With $V=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ at tree level and the kinetic term
-$\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}$,
+**The radial equation, written.** With $V=\phi^{4}f(\hat U)$ at tree level and the kinetic term
+$\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}$,
 
 $$
-\ddot\phi-\phi\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}+4f(\mathsf U_{\mathrm{dir}})\phi^{3}=0
+\ddot\phi-\phi\operatorname{tr}\dot{\hat U}^{2}+4f(\hat U)\phi^{3}=0
 $$
 
 on a homogeneous background, and the last term is the whole force: cubic in $\phi$, with no linear piece. The middle
@@ -175,7 +175,7 @@ transmutation article's stationary point are the same equation.
 direction, the restoring term is $12f\phi_{0}^{2}$, so
 
 $$
-\omega^{2}=12f(\mathsf U_{\mathrm{dir}})\,\phi_{0}^{2},
+\omega^{2}=12f(\hat U)\,\phi_{0}^{2},
 $$
 
 which vanishes with the amplitude: there is no frequency at zero amplitude, and the "oscillation" about $\Xi=0$ is
@@ -196,7 +196,7 @@ transmuted scale.
 $m_{i}^{2}=h_{i}^{\mathrm{eff}}\phi^{2}$, so the fluid's pressure acquires a term that is not quartic:
 
 $$
-p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}-V_{0}-V_{1},
+p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}-V_{0}-V_{1},
 \qquad
 V_{1}=\phi^{4}\bigl[A\ln(\phi^{2}/\mu^{2})+B\bigr],
 $$
@@ -258,8 +258,8 @@ frequency exists only because the loop made one.
 | --- | --- |
 | $\rho_{k}$ | the four diagonal densities |
 | $\Omega_{\imath,kl}$ | the fifteen vorticities |
-| $\phi$, $\mathsf U_{\mathrm{dir}}$ | the dilaton and the shape |
-| $f(\mathsf U_{\mathrm{dir}})$ | the tree potential's shape function, $V_{0}=\phi^{4}f$ |
+| $\phi$, $\hat U$ | the dilaton and the shape |
+| $f(\hat U)$ | the tree potential's shape function, $V_{0}=\phi^{4}f$ |
 
 ## Further Reading
 

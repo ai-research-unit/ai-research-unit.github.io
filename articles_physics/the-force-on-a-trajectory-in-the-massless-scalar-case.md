@@ -59,7 +59,7 @@ the current of the scalar field, which is the case's sixteen-component current, 
 $$
 \mathbb M(\Xi)=y\Xi_{0}+y'\bigl(\operatorname{tr}\Xi\bigr)\mathbb 1,
 \qquad
-m_{i}=\phi\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr).
+m_{i}=\phi\bigl(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U\bigr).
 $$
 
 **At $\Xi=0$ every $m_{i}$ vanishes.** A trajectory in the symmetric phase is massless. Its acceleration is
@@ -71,7 +71,7 @@ The deleted $\mu_{\Xi}$ and $\mu_{s}$ were the scalar's, built from the potentia
 keeps the first, so a trajectory can be massive while every scalar is massless — and at $\Xi=0$ both statements are
 trivially true, which is exactly where a reader is most likely to conflate them.
 
-**What makes the trajectory massive.** Only a displaced background: $m_{i}\neq0$ requires $\phi\mathsf U_{\mathrm{dir}}\neq0$. That
+**What makes the trajectory massive.** Only a displaced background: $m_{i}\neq0$ requires $\phi\hat U\neq0$. That
 is the force-level version of "the condensate is the sole origin of the scale". A trajectory's inertia in this
 phase is not a parameter of the theory; it is a function of where the condensate sits.
 
@@ -98,8 +98,8 @@ except through the quartics' index structure.
 - **At $\Xi=0$ the force vanishes identically.** Not "is small": every term is at least cubic. In the parent the
   term $-2\mu_{\Xi}\Xi$ was nonzero at every $\Xi\neq0$ and pulled the trajectory to the origin over a range
   $1/\sqrt{\mu_{\Xi}}$; the case has no such term.
-- **Along a flat manifold the force vanishes at tree level.** If $\mathsf U_{\mathrm{dir}}$ minimises $f$, then $\partial V$
-  vanishes along the whole ray $\phi\mathsf U_{\mathrm{dir}}$, so a trajectory displaced into the flat manifold stays there. The
+- **Along a flat manifold the force vanishes at tree level.** If $\hat U$ minimises $f$, then $\partial V$
+  vanishes along the whole ray $\phi\hat U$, so a trajectory displaced into the flat manifold stays there. The
   classical picture has no preferred amplitude and no preferred direction — the potential's statement, in the
   language of a single worldline.
 - **The force has no scale in it.** $\partial V$ is a product of a quartic coupling and $\Xi^{3}$; there is no
@@ -118,7 +118,7 @@ holds trivially, but only because the trajectory is stuck in the flat manifold. 
 the force article can make:** a massless trajectory in this phase cannot be accelerated by the scalar, not because
 the coupling is zero, but because the scalar's force is zero exactly where the trajectory's mass is zero.
 
-**How the loop resolves it.** $V_{\mathrm{eff}}$ is not flat: it has a minimum at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$, the
+**How the loop resolves it.** $V_{\mathrm{eff}}$ is not flat: it has a minimum at $\phi_{*}\hat U_{*}$, the
 trajectory there has mass $m_{i}\neq0$, and the scalar force at the minimum is zero with a nonzero curvature. So
 the loop supplies both the mass that makes the force consistent and the curvature that makes it a restoring force
 about the minimum. The two arrive together, as they must.
@@ -160,7 +160,7 @@ purely quartic.
 **At one loop.** The effective potential adds $\phi^{4}A\ln(\phi^{2}/\mu^{2})$, whose gradient is
 $4\phi^{3}A[\ln(\phi^{2}/\mu^{2})+\tfrac12]$ along the radial direction; the force is still cubic in $\phi$ but
 now carries a logarithm, and the logarithm is what produces a zero at $\phi_{*}$. The transverse force is the
-gradient of $A(\mathsf U_{\mathrm{dir}})$ and $c(\mathsf U_{\mathrm{dir}})$ and requires the derivatives of the coefficient, which the effective-theory
+gradient of $A(\hat U)$ and $c(\hat U)$ and requires the derivatives of the coefficient, which the effective-theory
 article does not compute.
 
 **What is not claimed.** No trajectory is integrated, no orbit is computed, and no statement is made about the
@@ -210,7 +210,7 @@ vanishes exactly where the trajectory is massless.
 | $Q=Q_{a}t_{a}$ | the matrix-valued charge of the trajectory |
 | $u^{\mu}$, $\tau$ | worldline tangent and parameter |
 | $f^{\mu}_{\text{scalar}}$ | $-\partial^{\mu}V$ on the worldline |
-| $m_{i}$ | the trajectory's fermion mass, $\phi(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}})$ |
+| $m_{i}$ | the trajectory's fermion mass, $\phi(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U)$ |
 
 ## Further Reading
 

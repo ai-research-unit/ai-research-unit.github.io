@@ -92,7 +92,7 @@ $$
 \Gamma_\beta[\varrho]=S_E[\varrho]+\tfrac12\,\mathrm{STr}\log\Bigl(\frac{\delta^{2}S_E}{\delta\tilde\Xi\,\delta\tilde\Xi^{*}}\Bigr)\Big|_{\tilde\Xi=\varrho}+\cdots,
 $$
 
-the **effective potential** when $\varrho$ is uniform: $V_{\mathrm{eff}}(\varrho)=V_0(\varrho)+\tfrac12\mathrm{STr}\log\bigl(K(\varrho)\bigr)$, with $K$ the fluctuation operator. The finite-temperature part is the thermal sum over the Matsubara frequencies, and the zero-temperature part is the corpus's one-loop article.
+the **effective potential** when $\varrho$ is uniform: $V_{\mathrm{eff}}(\varrho)=V_0(\varrho)+\tfrac12\mathrm{STr}\log\bigl(\hat K(\varrho)\bigr)$, with $\hat K$ the fluctuation operator. The finite-temperature part is the thermal sum over the Matsubara frequencies, and the zero-temperature part is the corpus's one-loop article.
 
 Three readings of one display, and the corpus uses all three.
 
@@ -128,7 +128,7 @@ The free-energy functional is the Legendre transform of $\log Z$ at inverse temp
 
 Its derivatives are the response functions, so Euler's relation is its homogeneity, Gibbs–Duhem is its chain rule, and the Maxwell relations are the symmetry of its second derivatives. The three tests of the local thermal state are three properties of the one object: integrability is that it exists, consistency is that the response functions are its derivatives, determinacy is that its derivative expansion is truncated at a stated order.
 
-The one-loop form is $V_{\mathrm{eff}}=V_0+\tfrac12\mathrm{STr}\log\,K$, whose minimum is the state, whose curvature is the thermal mass, and whose deviation from $V_0$ is the quantum pressure. The corpus's split $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ is the zeroth and second orders of one expansion, so the split is a truncation and not a definition.
+The one-loop form is $V_{\mathrm{eff}}=V_0+\tfrac12\mathrm{STr}\log\hat K$, whose minimum is the state, whose curvature is the thermal mass, and whose deviation from $V_0$ is the quantum pressure. The corpus's split $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ is the zeroth and second orders of one expansion, so the split is a truncation and not a definition.
 
 It comes in two faces, imaginary time for the equilibrium potential and the closed time path for the response, and the fluid's closure needs only the first. It gives no transport coefficients, no closed exact form, no transition resolution and no renormalisation. It gives the potential, and the potential is what generates the ledger.
 
@@ -143,7 +143,7 @@ It comes in two faces, imaginary time for the equilibrium potential and the clos
 | $\delta\Gamma_\beta/\delta\varrho=0$ | The field equation at $\beta$, as a stationarity condition |
 | $\Omega_\beta=-p_{\mathrm{th}}V_0=\Gamma_\beta[\varrho_*]$ | The thermodynamic potential as the functional's value at the stationary point |
 | $s_{\mathrm{ent}},n_{\mathrm{num}},w_{\mathrm{fl}}$ | Entropy density, number density, energy density; $-\partial_T\Omega$, $-\partial_\mu\Omega$, and the Euler combination |
-| $V_{\mathrm{eff}}=V_0+\tfrac12\mathrm{STr}\log\,K$ | The one-loop effective potential; $K$ the fluctuation operator |
+| $V_{\mathrm{eff}}=V_0+\tfrac12\mathrm{STr}\log\hat K$ | The one-loop effective potential; $\hat K$ the fluctuation operator |
 | $\mathrm{STr}$ | The supertrace, the corpus's scalar part at $2\times2$ |
 | $p_{\mathrm{th}},p_{\mathrm{qnt}}$ | The thermal and quantum parts of the pressure, the zeroth and second orders of the expansion |
 | $\beta=\frac{h}{2\pi k_BT}$ | The thermal period; the circumference of the imaginary-time circle |

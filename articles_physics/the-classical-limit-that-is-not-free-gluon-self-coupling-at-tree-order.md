@@ -5,13 +5,13 @@
 
 ## Introduction
 
-**The corner.** Corner 1, the classical limit, coordinate $\varepsilon_{\mathrm{cls}}\to0$. The two previous articles priced the move
+**The corner.** Corner 1, the classical limit, coordinate $h/2\pi\to0$. The two previous articles priced the move
 and described the kind of number it prints. This one asks what survives of the density when the move is taken, and
 the answer is not the free theory.
 
 **The term it exploits.** The curvature square, $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$, contains three pieces when it is
 expanded: the quadratic one that gives the propagator, the three-gluon vertex with coefficient $g_sf^{abc}$, and the
-four-gluon vertex with coefficient $g_s^2f^{abc}f^{ade}$. None of the three carries an $\frac{h}{2\pi}$. The corner deletes the
+four-gluon vertex with coefficient $g_s^2f^{abc}f^{ade}$. None of the three carries an $\hbar$. The corner deletes the
 loop corrections to their coefficients and keeps the vertices themselves, so the surviving density is interacting.
 
 **The number it prints.** The gluon's own colour charge against the quark's: $C_A/C_F=3/(4/3)=9/4=2.25$. A gluon
@@ -92,7 +92,7 @@ the abelian case the same bracket closes on zero and the constraint is a single 
 
 **What the equation says about a static source.** A static colour charge produces a Coulomb-like field only in the
 linearised approximation. The nonlinear terms are of the same order as the linear one at distances where
-$g_sA/\nabla A$ is of order one, and that distance is set by the size of the source and not by $\frac{h}{2\pi}$. The corner
+$g_sA/\nabla A$ is of order one, and that distance is set by the size of the source and not by $\hbar$. The corner
 therefore has no exact Coulomb solution for a coloured source, and this is the difference the corner 3 articles develop
 into a whole ledger.
 
@@ -140,7 +140,7 @@ same cut in both theories; the difference is the size of what the cut leaves beh
 
 **Two tree vertices, no loop.** The density's expansion carries a three-gluon vertex of weight $g_s f^{abc}$ and a
 four-gluon vertex of weight $g_s^2 f^{abe}f^{cde}$. Both are tree: neither is a loop correction, and neither is deleted
-by $\varepsilon_{\mathrm{cls}}\to0$. The four-gluon vertex's colour weight is $C_A=3$, so the contact interaction is not suppressed
+by $h/2\pi\to0$. The four-gluon vertex's colour weight is $C_A=3$, so the contact interaction is not suppressed
 relative to exchange.
 
 **The counting that follows.** A tree amplitude with $n$ external gluons carries $g_s^{n-2}$ and a colour factor of
@@ -189,7 +189,7 @@ structure constant is not zero. The import is not an approximation with an error
 
 Corner 1 deletes the loop's correction to the curvature square's coefficient and keeps the curvature square's
 vertices, so its classical limit is self-coupled Yang–Mills and not Maxwell. The three-gluon vertex is order $g_s$ and
-the four-gluon vertex order $g_s^2$, both with no $\frac{h}{2\pi}$, and the gluon's charge under its own group is
+the four-gluon vertex order $g_s^2$, both with no $\hbar$, and the gluon's charge under its own group is
 $C_A/C_F=9/4$ times the quark's.
 
 The corner refuses superposition, an exact Coulomb solution for a coloured source, a free Fock space, and the abelian

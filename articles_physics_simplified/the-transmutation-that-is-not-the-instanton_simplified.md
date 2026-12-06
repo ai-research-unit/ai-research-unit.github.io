@@ -29,7 +29,7 @@ it is.
    sector.
 
 3. **The case's coefficient has three sectors.** $\operatorname{tr}H^{2}$ from the scalars,
-   $3g_{4}^{4}\sum_{a}w_{a}^{2}$ from the connections, and $-4\sum_{i}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}})^{4}$
+   $3g_{4}^{4}\sum_{a}w_{a}^{2}$ from the connections, and $-4\sum_{i}(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U)^{4}$
    from the four Dirac fields — all over $64\pi^{2}$.
 
 4. **The ratio puts the quartics on top.** The exponent is $f/A$: a quartic form over a sum of determinants. It is

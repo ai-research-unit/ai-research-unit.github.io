@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;p=p(\rho)\ \Longrightarrow\ T\,\mathrm{d}\sigma=\mathrm{d}\varepsilon_{\mathrm{den}}-\mu\,\mathrm{d}n=(\ \cdots)\mathrm{d}\rho\ \Longrightarrow\ \sigma=\sigma(\rho);\qquad T\dot\sigma=\digamma_{\mathrm{dis}},\ \ \digamma_{\mathrm{dis}}\ \text{known},\ T\ \text{not}.\;}
+\boxed{\;p=p(\rho)\ \Longrightarrow\ T\,\mathrm{d}\sigma=\mathrm{d}\varepsilon-\mu\,\mathrm{d}n=(\ \cdots)\mathrm{d}\rho\ \Longrightarrow\ \sigma=\sigma(\rho);\qquad T\dot\sigma=\digamma_{\mathrm{dis}},\ \ \digamma_{\mathrm{dis}}\ \text{known},\ T\ \text{not}.\;}
 $$
 
 Two statements, and the second is the band's limit. **Barotropy implies isentropy**: if the pressure is a function of the density alone, the Gibbs relation makes the entropy a function of the density alone, and continuity then conserves it along every flow. The dissipation is computable and the entropy production is not, because the conversion factor is a temperature the band does not have.
@@ -28,13 +28,13 @@ The received letters, recorded once. The literature writes the Rayleigh dissipat
 The argument is three lines and it is the article's core.
 
 $$
-\mathrm{d}\varepsilon_{\mathrm{den}}=T\,\mathrm{d}\sigma+\mu\,\mathrm{d}n,\qquad p=p(\rho),\qquad \varepsilon_{\mathrm{den}}=\varepsilon_{\mathrm{den}}(\rho),\qquad n=n(\rho)
+\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu\,\mathrm{d}n,\qquad p=p(\rho),\qquad \varepsilon=\varepsilon(\rho),\qquad n=n(\rho)
 $$
 
 so every differential in the Gibbs relation is a multiple of $\mathrm{d}\rho$, and therefore
 
 $$
-\mathrm{d}\sigma=\frac{1}{T}\Bigl(\frac{\mathrm{d}\varepsilon_{\mathrm{den}}}{\mathrm{d}\rho}-\mu\frac{\mathrm{d}n}{\mathrm{d}\rho}\Bigr)\mathrm{d}\rho\equiv \sigma'(\rho)\,\mathrm{d}\rho .
+\mathrm{d}\sigma=\frac{1}{T}\Bigl(\frac{\mathrm{d}\varepsilon}{\mathrm{d}\rho}-\mu\frac{\mathrm{d}n}{\mathrm{d}\rho}\Bigr)\mathrm{d}\rho\equiv \sigma'(\rho)\,\mathrm{d}\rho .
 $$
 
 Two consequences follow and both are exact for the band. **First**, the state space is one-dimensional: density determines pressure, energy and entropy. **Second**, the continuity equation $\partial_{t}\rho+\nabla\!\cdot\!(\rho\vec u)=0$ makes $\sigma$ conserved along every streamline, so the flow is isentropic without any assumption of adiabaticity.
@@ -69,7 +69,7 @@ Three, and the third is the conversion's absence.
 
 ## Checks
 
-1. $p=p(\rho)$, $\varepsilon_{\mathrm{den}}=\varepsilon_{\mathrm{den}}(\rho)$ and $n=n(\rho)$ make every term in the Gibbs relation a multiple of $\mathrm{d}\rho$.
+1. $p=p(\rho)$, $\varepsilon=\varepsilon(\rho)$ and $n=n(\rho)$ make every term in the Gibbs relation a multiple of $\mathrm{d}\rho$.
 2. $\sigma=\sigma(\rho)$ and continuity make $\sigma$ conserved along a streamline.
 3. An incompressible fluid has constant $\sigma$ and no equation of state.
 4. $T\dot\sigma=\digamma_{\mathrm{dis}}$ with $\digamma_{\mathrm{dis}}=2\mu S_{ij}S^{ij}+\zeta\theta^{2}$.

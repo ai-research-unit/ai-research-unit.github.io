@@ -1,4 +1,4 @@
-# __The Four-Component Spinor Without Pair Production: What $\varepsilon_{\mathrm{cls}}\to0$ Keeps and What It Only Deletes__
+# __The Four-Component Spinor Without Pair Production: What $h/2\pi\to0$ Keeps and What It Only Deletes__
 
 ----> <a href="../articles_physics/the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -19,13 +19,13 @@ $$
 
 ### 1. The representation does not change
 
-The spinor stays four-component: two Weyl halves $\psi_{\mathrm L}\oplus\psi_{\mathrm R}$ coupled by the mass. Sending $\varepsilon_{\mathrm{cls}}\to0$ removes the constant from the loop measure, not from the field's index structure. Nothing in the dimension-four list — $\bar\psi\psi$, $\bar\psi\gamma_\mu\psi$, $\bar\psi\gamma_\mu\gamma_5\psi$ — is deleted. A reader who expects a two-component spinor is thinking of corner 2.
+The spinor stays four-component: two Weyl halves $\psi_{\mathrm L}\oplus\psi_{\mathrm R}$ coupled by the mass. Sending $h/2\pi\to0$ removes the constant from the loop measure, not from the field's index structure. Nothing in the dimension-four list — $\bar\psi\psi$, $\bar\psi\gamma_\mu\psi$, $\bar\psi\gamma_\mu\gamma_5\psi$ — is deleted. A reader who expects a two-component spinor is thinking of corner 2.
 
 ### 2. The deletion is of the rate, not of the solutions
 
 A pair is a transition between a negative-energy and a positive-energy solution, and its amplitude is a matrix element of the quantised interaction. With no quantisation there are no states to transition between, and with no loop no amplitude. The negative-energy mode remains a solution of the same classical equation.
 
-| | corner 1, $\varepsilon_{\mathrm{cls}}\to0$ | corner 2, $v/c\to0$ |
+| | corner 1, $h/2\pi\to0$ | corner 2, $v/c\to0$ |
 |---|---|---|
 | components | four | two after Foldy–Wouthuysen |
 | negative-energy states | present as solutions | integrated out |
@@ -56,7 +56,7 @@ A potential step of height $V_{0}>2m_ec^{2}=1.022$ MeV over a Compton wavelength
 
 ### 7. The chain, and the link it lacks
 
-Density, propagator, vertex, amplitude, rate: every link is present at $\varepsilon_{\mathrm{cls}}\to0$ except the rate, because a sum over a pair's final states is a closed fermion line. The corner's chain ends at the amplitude, which is why its cross sections are the tree ones. It reaches them without corner 2's elimination of the small component, so the two corners are siblings, not a chain.
+Density, propagator, vertex, amplitude, rate: every link is present at $h/2\pi\to0$ except the rate, because a sum over a pair's final states is a closed fermion line. The corner's chain ends at the amplitude, which is why its cross sections are the tree ones. It reaches them without corner 2's elimination of the small component, so the two corners are siblings, not a chain.
 
 ### 8. Where the deletion stops being exact
 
@@ -91,7 +91,7 @@ $B_{\mathrm c}=m_e^{2}c^{2}/(e\,h/2\pi)=4.4\times10^{9}$ T marks where the negat
 
 ## One-Sentence Version
 
-$\varepsilon_{\mathrm{cls}}\to0$ on the Dirac density keeps every solution and deletes one amplitude, so the classical corner is a four-component spinor with a $C$-symmetric equation, an unbounded energy and no pair channel.
+$h/2\pi\to0$ on the Dirac density keeps every solution and deletes one amplitude, so the classical corner is a four-component spinor with a $C$-symmetric equation, an unbounded energy and no pair channel.
 
 ## What This Simplification Omits
 

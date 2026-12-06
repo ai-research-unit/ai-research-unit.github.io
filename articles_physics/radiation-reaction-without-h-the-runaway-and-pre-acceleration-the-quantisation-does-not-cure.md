@@ -11,7 +11,7 @@ equation has runaway solutions and accelerates before the force is applied, and 
 quantum must cure it. The article tests that reflex against the corner's own coordinate.
 
 **The claim.** The radiation-reaction term is of order $e^{2}$ and carries no $h/2\pi$. It survives the corner,
-because it is present at $\varepsilon_{\mathrm{cls}}=0$; it survives the return of $h/2\pi$, because the classical limit of the quantum
+because it is present at $h/2\pi=0$; it survives the return of $h/2\pi$, because the classical limit of the quantum
 theory reproduces it. The cure is the extended charge — a cutoff at the charge's own size — and not the quantum.
 That is the sharpest statement the corpus can make about the difference between quantisation and regularisation.
 
@@ -51,7 +51,7 @@ $c=1$.
 
 **Where $h$ would enter.** Nowhere. The expansion uses the classical field, the classical trajectory and the
 classical charge; $h/2\pi$ does not appear at any step. The radiation-reaction force is therefore present at
-$\varepsilon_{\mathrm{cls}}=0$, and the corner inherits it whole. This is the first half of the claim: the corner does not delete it,
+$h/2\pi=0$, and the corner inherits it whole. This is the first half of the claim: the corner does not delete it,
 because it is not a loop.
 
 **Why the third derivative is the problem.** A second-order equation needs two initial data, position and
@@ -209,7 +209,7 @@ modifies is the charge's own width and the high-frequency end of the spectrum, b
 4. The pre-acceleration. Of order $\tau_{0}$ before a switched-on force.
 5. The order. Third; three initial data; one unphysical branch.
 6. The coefficient. $e^{2}/6\pi$, of order $e^{2}$ and independent of $h/2\pi$.
-7. The corner. The term is present at $\varepsilon_{\mathrm{cls}}=0$.
+7. The corner. The term is present at $h/2\pi=0$.
 8. The return of $h$. The classical limit reproduces the same third-derivative coefficient.
 9. The frequency. $1/\tau_{0}=1.6\times10^{23}\ \mathrm{s^{-1}}$.
 10. The energy. $h/(2\pi\tau_{0})=105$ MeV, above the pair threshold $1.022$ MeV.

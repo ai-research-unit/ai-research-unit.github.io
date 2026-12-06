@@ -168,7 +168,7 @@ $$
 
 | rung | velocity | vorticity | rank |
 | --- | --- | --- | --- |
-| Euler, $\varepsilon_{\mathrm{cls}}\to0$ | $\vec\nabla_\Phi\digamma_{\mathrm{vel}}$, a gradient | $0$ | $0$ |
+| Euler, $h\to0$ | $\vec\nabla_\Phi\digamma_{\mathrm{vel}}$, a gradient | $0$ | $0$ |
 | Schrödinger | $\vec\nabla_\Phi S/m$, a gradient | $0$ | $0$ |
 | charged Schrödinger | $\vec\pi/m$, a gradient plus a potential | $\varkappa\vec B/m$ | $2$ |
 | Klein–Gordon | $\tilde P_\Phi/m$, a gradient | $0$ | $0$ |

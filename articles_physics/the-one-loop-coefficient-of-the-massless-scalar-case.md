@@ -13,17 +13,17 @@ quote?
 
 $$
 \boxed{\;b_{0}=\frac{34}{3}\ \text{(inherited, unchanged)};\qquad
-A(\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1)\Big|_{\lambda_{2}=0}=\frac{36\lambda_{1}^{2}}{64\pi^{2}}=0.0570\,\lambda_{1}^{2};\qquad
+A(\hat U=\tfrac12\mathbb 1)\Big|_{\lambda_{2}=0}=\frac{36\lambda_{1}^{2}}{64\pi^{2}}=0.0570\,\lambda_{1}^{2};\qquad
 \beta_{\mu_{\Xi}}=\beta_{\mu_{s}}=0\ \text{at the origin}.\;}
 $$
 
 **The three statements.** The gauge coefficient is the parent's to the digit, because setting two scalar masses to
 zero changes no representation, no multiplicity and no fermion count. The scalar coefficient at the identity is
-$0.0570\lambda_{1}^{2}$ — already in the $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ normalisation — and it is the
+$0.0570\lambda_{1}^{2}$ — already in the $\operatorname{tr}\hat U^{2}=1$ normalisation — and it is the
 $\lambda_{2}=0$ value of a polynomial this article prints. And the mass coefficients do not run at the origin:
 the sixteen stay massless in the symmetric phase, at every scale.
 
-**What the case's own coefficient is.** Not a number but a function of direction: $A(\mathsf U_{\mathrm{dir}})$ is a polynomial in
+**What the case's own coefficient is.** Not a number but a function of direction: $A(\hat U)$ is a polynomial in
 the four quartics, $g_{4}^{4}$ and $y^{4}$ whose values at the four reference directions this article and the
 effective-theory article print. The number $0.0570\lambda_{1}^{2}$ is one entry of that function, chosen because
 it is the one the corpus already states.
@@ -32,7 +32,7 @@ it is the one the corpus already states.
 
 **Position.** The coefficient article of *Biquaternion Universe Primordial Model Massless-Scalar*. It fixes the
 inherited gauge number, the scalar polynomial at the reference directions and the running of the quartics; the
-general-$(\mathsf U_{\mathrm{dir}})$ minimisation is the effective-theory article's.
+general-$(\hat U)$ minimisation is the effective-theory article's.
 
 ## The Gauge Coefficient Is the Parent's
 
@@ -63,12 +63,12 @@ e-folds of perturbative coupling without a single change.**
 **The general form.** The one-loop coefficient is
 
 $$
-A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\mathsf U_{\mathrm{dir}})+3g_{4}^{4}\sum_{a}w_{a}^{2}(\mathsf U_{\mathrm{dir}})
--4\sum_{i=1}^{4}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{4}\Bigr),
+A(\hat U)=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\hat U)+3g_{4}^{4}\sum_{a}w_{a}^{2}(\hat U)
+-4\sum_{i=1}^{4}\bigl(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U\bigr)^{4}\Bigr),
 $$
 
 with $H$ the Hessian of $V_{0}$ in canonical components divided by $\phi^{2}$, $w_{a}$ the weights of
-$\mathrm{ad}(\mathsf U_{\mathrm{dir}})$, and $u_{\mathrm{eig},i}$ the eigenvalues of $\mathsf U_{\mathrm{dir}}$.
+$\mathrm{ad}(\hat U)$, and $\hat u_{i}$ the eigenvalues of $\hat U$.
 
 **The scalar piece at the four directions.** Computed from $V_{0}$ in the sixteen canonical components, exactly,
 without approximation:
@@ -108,7 +108,7 @@ $$
 so $\operatorname{tr}H^{2}=15h_{15}^{2}+h_{1}^{2}$ — the single eigenvalue $h_{1}$ being exactly the radial
 curvature of the identity ray, hence zero precisely when the identity is stationary.
 
-**The number the corpus quotes.** At $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ with $\lambda_{2}=\lambda_{3}=\lambda_{4}=0$ all
+**The number the corpus quotes.** At $\hat U=\tfrac12\mathbb 1$ with $\lambda_{2}=\lambda_{3}=\lambda_{4}=0$ all
 sixteen eigenvalues are equal to $\tfrac32\lambda_1$, and
 
 $$
@@ -118,7 +118,7 @@ A=\frac{36\lambda_{1}^{2}}{64\pi^{2}}=\frac{9\lambda_{1}^{2}}{16\pi^{2}}=0.0570\
 $$
 
 **The normalisation, stated once.** $\phi^{2}=\operatorname{tr}\Xi^{2}=\operatorname{tr}\Xi_{0}^{2}+\tfrac14 s^{2}$
-in this article, so $0.0570$ is already in the $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ chart and may be quoted as it
+in this article, so $0.0570$ is already in the $\operatorname{tr}\hat U^{2}=1$ chart and may be quoted as it
 stands. A number computed in the generator normalisation $\operatorname{tr}T^{2}=\tfrac12$ with
 $\phi_{\mathrm{gen}}=\sqrt2\,\phi$ would need multiplying by four; the factor four is that conversion and nothing
 else. A reader who multiplies $0.0570$ by four has applied the conversion twice.
@@ -160,7 +160,7 @@ category.
 
 - It is not a new gauge coefficient. The case adds nothing to $b_{0}=\tfrac{34}{3}$, and an article that quoted a
   different number would have changed $N_{f}$ or $T_{S}$.
-- It is not the identity value. $0.0570\lambda_{1}^{2}$ is one entry of $A(\mathsf U_{\mathrm{dir}})$, not $A$ itself.
+- It is not the identity value. $0.0570\lambda_{1}^{2}$ is one entry of $A(\hat U)$, not $A$ itself.
 - It is not a mass. Its dimensions are those of a quartic coupling squared; the masses are $\phi^{2}h_{i}$.
 - It is not the broken-phase $D$-vacuum coefficient. That computation uses $v^{2}=\mu_{\Xi}/(14\lambda_{1}+24\lambda_{2})$,
   $\lambda_{5}=-\lambda_{1}$ and $\mu_{s}\neq0$, and none of those three ingredients exists here.
@@ -186,7 +186,7 @@ category.
    and the Weyl-for-Dirac error gives $\tfrac{26}{3}$.
 2. The scalar coefficient is a direction-dependent polynomial; at the identity with $\lambda_{2}=0$ it is
    $36\lambda_{1}^{2}/64\pi^{2}=9\lambda_{1}^{2}/16\pi^{2}=0.0570\lambda_{1}^{2}$, already in the
-   $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ chart.
+   $\operatorname{tr}\hat U^{2}=1$ chart.
 3. Keeping $\lambda_{2}$ replaces $36\lambda_{1}^{2}$ by
    $15(\tfrac32\lambda_{1}+2\lambda_{2})^{2}+(\tfrac32\lambda_{1}+6\lambda_{2})^{2}$, and at a traceless
    background the $D$-$E$ difference is $\tfrac{32}{3}\lambda_{1}^{2}+16\lambda_{1}\lambda_{2}$.
@@ -206,7 +206,7 @@ the origin.
 | --- | --- |
 | $b_{0}$ | the one-loop gauge coefficient, $\tfrac{34}{3}$ |
 | $C_{A}$, $T_{R}$, $T_{S}$, $N_{f}$ | adjoint Casimir, fundamental index, scalar index, Dirac count |
-| $A(\mathsf U_{\mathrm{dir}})$ | the one-loop scalar coefficient of $V_{\mathrm{eff}}$ |
+| $A(\hat U)$ | the one-loop scalar coefficient of $V_{\mathrm{eff}}$ |
 | $h_{15}$, $h_{1}$ | the identity's fifteen degenerate and one radial Hessian eigenvalues |
 
 ## What This Article Does Not Do

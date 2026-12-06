@@ -19,7 +19,7 @@ to itself, because the omitted $1/c^{4}$ terms are smaller by $(v/c)^{2}$.
 $$
 \boxed{\;
 L_{\mathrm{int}}=\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2
-+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}{r},
++(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})}{r},
 \qquad
 \frac{\delta L_{\mathrm{int}}}{L_{\mathrm{int}}}\sim\Bigl(\frac{v}{c}\Bigr)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}
 \;}
@@ -49,7 +49,7 @@ claim that the term is the whole interaction — it is a claim that the term's c
 approximate. The distinction matters because the corner's other terms are approximate in the stronger sense: they
 have free coefficients that only matching can fix.
 
-**The two pieces.** The term has a $\mathbf v_1\cdot\mathbf v_2$ piece and a $(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)$
+**The two pieces.** The term has a $\mathbf v_1\cdot\mathbf v_2$ piece and a $(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})$
 piece. The first is the magnetic interaction of two current elements at right angles to the separation; the second
 is the longitudinal piece that the previous article found merged with the Coulomb correction. Their sum is the
 Darwin interaction, and the relative weight $1:1$ is exact.
@@ -69,8 +69,8 @@ The Darwin Lagrangian's equations of motion are Newton's law with the Darwin for
 **The force.** Varying the Lagrangian gives
 
 $$
-m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\vec u_r_{ab}}{r_{ab}^{2}}
-+\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\vec u_r)\vec u_r}{r_{ab}}\Bigr],
+m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\hat{\mathbf r}_{ab}}{r_{ab}^{2}}
++\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\hat{\mathbf r})\hat{\mathbf r}}{r_{ab}}\Bigr],
 $$
 
 and the second bracket is the Darwin force. It is velocity-dependent and depends on the relative acceleration through
@@ -200,7 +200,7 @@ of order $m_ec^{2}$, and in a Coulomb bound state $(v/c)^{2}$ is $(Z\alpha)^{2}$
 therefore one order in the Lagrangian's parameter and four structures in the spectrum.
 ## Checks
 
-1. The term. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$.
+1. The term. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})]$.
 2. The order. $1/c^{2}$.
 3. The coefficient. $e^{2}/8\pi=\alpha/2$ in the article's units; no free parameter.
 4. The exactness. Exact at its order; the $1:1$ weight is fixed by Galilean invariance and the continuity equation.
@@ -225,7 +225,7 @@ to itself, which in the spectrum is $(Z\alpha)^{4}=2.8\times10^{-9}$ of $m_ec^{2
 
 | quantity | value |
 |---|---|
-| the term | $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$ |
+| the term | $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})]$ |
 | order | $1/c^{2}$ |
 | coefficient | $e^{2}/8\pi$, no freedom |
 | error | $(Z\alpha)^{2}=5.3\times10^{-5}$ relative |
@@ -240,7 +240,7 @@ coefficient is not a matching parameter.
 | symbol | meaning |
 |---|---|
 | $L_{\mathrm{int}}$ | the Darwin interaction |
-| $\vec u_r$ | the unit separation |
+| $\hat{\mathbf r}$ | the unit separation |
 | $e^{2}/8\pi$ | the coefficient, $\alpha/2$ |
 | $(Z\alpha)^{2}$ | $5.3\times10^{-5}$, the term's error |
 | Darwin term | $\frac{e}{8m^{2}}\nabla\!\cdot\!\mathbf E$, a different object |

@@ -1,15 +1,15 @@
-# __The Two Cuts' Order: $p/\Lambda$ Before $\varepsilon$ and the Anomaly It Buys__
+# __The Two Cuts' Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys__
 
-----> <a href="../articles_physics/the-two-cuts-order-the-derivative-cut-before-epsilon-and-the-anomaly-it-buys.html">Full version of this article</a>
+----> <a href="../articles_physics/the-two-cuts-order-the-derivative-cut-before-the-loop-cut-and-the-anomaly-it-buys.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The derivative cut must come before the loop cut. In that order the coefficients are matched while the loop still exists — the Pauli coefficient $a_e=\alpha/2\pi=1.1614\times10^{-3}$ and the anomaly's $e^{2}/4\pi^{2}=\alpha/\pi$ — and the loop cut then deletes the loop without deleting the numbers. In the reverse order the anomaly and $a_e$ are zero, with nothing to return to; and where a regulator acts before the cut, it buys a spurious $F\tilde F$ term of order one times $\alpha/\pi$.
 
 $$
 \boxed{\;
-\frac{p}{\Lambda}\to0\ \text{then}\ \varepsilon_{\mathrm{cls}}\to0:\ \ a_e=\frac{\alpha}{2\pi},\ \partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F\tilde F
+\frac{p}{\Lambda}\to0\ \text{then}\ \frac{h}{2\pi}\to0:\ \ a_e=\frac{\alpha}{2\pi},\ \partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F\tilde F
 \qquad\text{against}\qquad
-\varepsilon_{\mathrm{cls}}\to0\ \text{then}\ \frac{p}{\Lambda}\to0:\ \ a_e=0,\ \text{no anomaly}
+\frac{h}{2\pi}\to0\ \text{then}\ \frac{p}{\Lambda}\to0:\ \ a_e=0,\ \text{no anomaly}
 \;}
 $$
 
@@ -17,7 +17,7 @@ $$
 
 ### 1. The two cuts
 
-The derivative cut truncates the momentum dependence at $p/\Lambda$ and preserves every symmetry, because each operator is built from the full theory's fields. The loop cut is $\varepsilon_{\mathrm{cls}}\to0$: it deletes the closed fermion line, and with it the triangle that supplies $a_e$ and the anomaly. It is an exact deletion, not a truncation — which is why the two orders give two different theories.
+The derivative cut truncates the momentum dependence at $p/\Lambda$ and preserves every symmetry, because each operator is built from the full theory's fields. The loop cut is $h/2\pi\to0$: it deletes the closed fermion line, and with it the triangle that supplies $a_e$ and the anomaly. It is an exact deletion, not a truncation — which is why the two orders give two different theories.
 
 ### 2. Why the order matters
 
@@ -74,7 +74,7 @@ Inserting a regulator between the cuts restores the anomaly and adds the regulat
 
 ## Five-Sentence Summary
 
-1. The derivative cut $p/\Lambda\to0$ and the loop cut $\varepsilon_{\mathrm{cls}}\to0$ do not commute, and the derivative cut must come first.
+1. The derivative cut $p/\Lambda\to0$ and the loop cut $h/2\pi\to0$ do not commute, and the derivative cut must come first.
 2. In that order the coefficients are matched while the loop exists, so $a_e=\alpha/2\pi$ and the anomaly $e^{2}/4\pi^{2}$ survive as numbers.
 3. In the reverse order both are zero, and nothing later recovers them.
 4. A regulated loop taken before the cut can also buy a spurious $F\tilde F$ term of order one times $\alpha/\pi$.

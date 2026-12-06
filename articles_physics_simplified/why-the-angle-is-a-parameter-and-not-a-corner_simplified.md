@@ -15,7 +15,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 1, the classical limit, at its density slot |
-| coordinate | $\varepsilon_{\mathrm{cls}}\to0$ |
+| coordinate | $h/2\pi\to0$ |
 | term exploited | $\theta g_s^2/(32\pi^2)G\tilde G$ |
 | number printed | $\theta<10^{-10}$ |
 | refused | $\theta$ as a coordinate, smallness as a corner effect, removal by symmetry |

@@ -282,7 +282,7 @@ it as such.
 
 **The index structure.** The equation's free indices are $a$ (adjoint) and $\imath$ (spacetime); the current's are the
 same two. The contracted index $\jmath$ runs over the four spacetime directions and appears once up and once down in
-the covariant divergence, with every index written low and the sign carried by $\varepsilon_{\mathrm{sgn}}$. The count of free
+the covariant divergence, with every index written low and the sign carried by $\varepsilon$. The count of free
 indices is two, on both sides.
 
 **The dimension check.** $[G_{a,\imath\jmath}]=2$, $[D]=1$, so $[D G]=3$; $[j]=3$ and $[g_s]=0$. Both sides have

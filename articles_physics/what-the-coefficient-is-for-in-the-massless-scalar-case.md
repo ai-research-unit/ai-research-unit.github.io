@@ -38,7 +38,7 @@ is *for*, without repeating either computation.
 **The classical statement.** The potential is homogeneous of degree four,
 $V_{0}(\kappa\Xi)=\kappa^{4}V_{0}(\Xi)$, and the kinetic term is homogeneous of degree two in the derivative and
 the field together. So the classical action has no dimensionful coupling at all, and a classical solution comes in
-a one-parameter family with a free amplitude: $\phi\mathsf U_{\mathrm{dir}}$ is a solution for every $\phi$ whenever $\mathsf U_{\mathrm{dir}}$ is a
+a one-parameter family with a free amplitude: $\phi\hat U$ is a solution for every $\phi$ whenever $\hat U$ is a
 stationary direction.
 
 **The inventory of dimensionful objects.** There are exactly three candidates in the parent: $\mu_{\Xi}$, $\mu_{s}$
@@ -54,7 +54,7 @@ statement of the mechanism in the corpus, and it is why the effective-theory art
 category's central result.
 
 **The one thing the classical theory does have.** A direction, or rather a set of them: the stationary points of
-$f(\mathsf U_{\mathrm{dir}})$ on the bounded cone. So the classical theory can answer "which shape" and cannot answer "how big". The
+$f(\hat U)$ on the bounded cone. So the classical theory can answer "which shape" and cannot answer "how big". The
 loop answers both, and the two answers come from the same coefficient.
 
 ## Dimensional Transmutation
@@ -111,7 +111,7 @@ the Planck scale. The number is the parent's and the case changes nothing in it:
 coefficient did not.
 
 **The quartic running.** The four $\beta_{\lambda_{i}}$ are the parent's, and their one-loop form is a sum of
-squares of quartics and Yukawas minus the gauge contribution. Their sum at a direction is what $A(\mathsf U_{\mathrm{dir}})$
+squares of quartics and Yukawas minus the gauge contribution. Their sum at a direction is what $A(\hat U)$
 measures, so the running of the quartics and the coefficient of the potential are the same object read at fixed
 $\phi$ and at fixed $\mu$.
 
@@ -121,7 +121,7 @@ that makes the amplitude a function of coupling. The case's central sentence is 
 therefore that the running and the vacuum are one computation.
 
 **What the running does not do.** It does not choose the direction: $b_{0}$ is a number and the direction is
-$\mathsf U_{\mathrm{dir}}$'s. It does not fix the amplitude either, in the sense of giving a number: it gives the amplitude as an
+$\hat U$'s. It does not fix the amplitude either, in the sense of giving a number: it gives the amplitude as an
 exponential of the couplings, and the couplings are inputs. The case predicts a *relation*, not a value.
 
 ## The Size of the Effect
@@ -148,7 +148,7 @@ article refuses that name explicitly, and this article does not use it.
 ## Dimensional Transmutation, Step by Step
 
 **Step one: the classical flatness.** $V_{0}$ is homogeneous of degree four, so $\phi=0$ is stationary for every
-$\mathsf U_{\mathrm{dir}}$ and every amplitude is degenerate. There is no classical scale.
+$\hat U$ and every amplitude is degenerate. There is no classical scale.
 
 **Step two: the loop's logarithm.** The one-loop potential adds $\phi^{4}A\ln(\phi^{2}/\mu^{2})$, which breaks the
 degeneracy in $\phi$: the logarithm is not homogeneous, because $\mu$ is in it.
@@ -165,8 +165,8 @@ $\phi_{*}$ a physical scale rather than a bookkeeping artefact.
 chosen by maximising $A\phi_{*}^{4}$, i.e. by the rule of the effective-theory article. The scale and the shape are
 chosen by the same coefficient at the same order, which is why the case cannot separate them.
 
-**Step six: the spectrum.** Every mass is a curvature of $V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$: gauge
-$g_{4}\phi_{*}$, fermion $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}_{*})$, scalar
+**Step six: the spectrum.** Every mass is a curvature of $V_{\mathrm{eff}}$ at $\phi_{*}\hat U_{*}$: gauge
+$g_{4}\phi_{*}$, fermion $\phi_{*}(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U_{*})$, scalar
 $\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$. So every mass in the phase is a multiple of the one transmuted scale, and
 the ratios are the coefficients'.
 
@@ -196,7 +196,7 @@ a $\mu_{\Xi}$ this case does not have.
 
 1. Three dimensionful candidates in the parent — $\mu_{\Xi}$, $\mu_{s}$, $\mu$ — and the case sets the first two to
    zero.
-2. $V_{0}$ is homogeneous of degree four; $\phi\mathsf U_{\mathrm{dir}}$ is a solution for every $\phi$ when $\mathsf U_{\mathrm{dir}}$ is stationary.
+2. $V_{0}$ is homogeneous of degree four; $\phi\hat U$ is a solution for every $\phi$ when $\hat U$ is stationary.
 3. $\partial_{\phi}V_{\mathrm{eff}}=0$ gives $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$, and the second derivative
    is $8A\phi_{*}^{2}>0$ for $A>0$.
 4. $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$; a reader who quotes $e^{-f/(4A)}$ has dropped the $-1$ and the $-2c$.
@@ -226,8 +226,8 @@ mass in the phase is a curvature of the one-loop potential times the scale so ma
 
 | symbol | meaning |
 | --- | --- |
-| $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient, $(\operatorname{tr}H^{2}+3g_{4}^{4}\sum w^{2}-4\sum m_{F}^{4})/64\pi^{2}$ |
-| $c(\mathsf U_{\mathrm{dir}})$ | $B/A$, the weighted mean of $\ln k_{i}$ |
+| $A(\hat U)$ | the one-loop coefficient, $(\operatorname{tr}H^{2}+3g_{4}^{4}\sum w^{2}-4\sum m_{F}^{4})/64\pi^{2}$ |
+| $c(\hat U)$ | $B/A$, the weighted mean of $\ln k_{i}$ |
 | $\phi_{*}$ | the generated amplitude, $v$ |
 | $\mu$ | the renormalisation scale, not a physical input |
 

@@ -18,7 +18,7 @@ $$
 sectors; what changes is that all sixteen scalar oscillators have frequency $\lvert\mathbf k\rvert$, so the
 scalar sector has no gap at all. Second, the constant mode cannot be promoted as an oscillator: at
 $\mathbf k=0$ its frequency is zero, its "ground state" is infinitely degenerate, and the correct treatment is as
-a collective coordinate — an amplitude $\phi\ge0$ and a direction $\mathsf U_{\mathrm{dir}}\in S^{15}$, the moduli space being
+a collective coordinate — an amplitude $\phi\ge0$ and a direction $\hat U\in S^{15}$, the moduli space being
 $\mathbb R_{+}\times S^{15}$. Third, because there is no gap, the Fock space built over $\Xi=0$ is not the
 physical Hilbert space: the physical one is built about the one-loop minimum, where the sixteen have masses
 $h_{i}\phi_{*}^{2}$. The promotion at the symmetric point is *formal*, and the article says so in the box.
@@ -37,11 +37,11 @@ the collective coordinate, and the sense in which the result is formal.
 
 ## The Parent's Map, Unchanged
 
-**The bracket to the commutator.** $\{f,g\}\to\frac{2\pi}{i\,h}[f,g]$, applied to the sixteen real components
+**The bracket to the commutator.** $\{f,g\}\to\frac{1}{i\hbar}[f,g]$, applied to the sixteen real components
 $s_{a}$ and their conjugates $\pi_{a}$:
 
 $$
-[s_{a}(\mathbf x,t),\pi_{b}(\mathbf y,t)]=i\frac{h}{2\pi}\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y).
+[s_{a}(\mathbf x,t),\pi_{b}(\mathbf y,t)]=i\hbar\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y).
 $$
 
 **The field to the operator.** Every carrier becomes an operator-valued distribution: the sixteen scalars, the
@@ -94,14 +94,14 @@ this: no field was removed, so no anomaly coefficient moved.
 is a free particle, not a harmonic one: its "ground state" is a plane wave of infinite norm, and its energy is
 zero for every amplitude. The promotion must therefore separate it.
 
-**The collective coordinate.** Write $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $\phi=\sqrt{\operatorname{tr}\Xi^{2}}\ge0$ and
-$\mathsf U_{\mathrm{dir}}\in S^{15}$. Then the constant mode is a point of
+**The collective coordinate.** Write $\Xi=\phi\hat U$ with $\phi=\sqrt{\operatorname{tr}\Xi^{2}}\ge0$ and
+$\hat U\in S^{15}$. Then the constant mode is a point of
 
 $$
 \mathcal M=\mathbb R_{+}\times S^{15},
 $$
 
-with $\phi$ the amplitude and $\mathsf U_{\mathrm{dir}}$ the direction. The measure on $\mathcal M$ is $\phi^{15}d\phi\,d\Omega_{15}$
+with $\phi$ the amplitude and $\hat U$ the direction. The measure on $\mathcal M$ is $\phi^{15}d\phi\,d\Omega_{15}$
 — the flat measure on $\mathbb R^{16}$ written in polar coordinates — and the $\phi^{15}$ is not optional: it is
 what makes the constant-mode integral the sixteen-dimensional one.
 
@@ -138,7 +138,7 @@ consequences for the promotion are three, and they are not technicalities:
   overlap between the free and interacting vacua, so the free Fock space built at $\Xi=0$ is not the representation
   space of the interacting algebra. This is the precise sense in which the promotion is *formal*.
 - **The physical Fock space is built about the minimum.** Once the one-loop potential gives the sixteen masses
-  $h_{i}\phi_{*}^{2}$ and the vacuum sits at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$, the fluctuations have a gap, the vacuum is
+  $h_{i}\phi_{*}^{2}$ and the vacuum sits at $\phi_{*}\hat U_{*}$, the fluctuations have a gap, the vacuum is
   normalisable, and the Fock space is the ordinary massive one. The promotion at $\Xi=0$ is the formal step that
   the physical spectrum replaces.
 
@@ -204,7 +204,7 @@ than an oscillator, and a free Fock space with no gap — formal, and replaced b
 | symbol | meaning |
 | --- | --- |
 | $s_{a}$ | the sixteen real components, $\operatorname{tr}\Xi^{2}=\sum s_{a}^{2}$ |
-| $\phi$, $\mathsf U_{\mathrm{dir}}$ | amplitude $\sqrt{\operatorname{tr}\Xi^{2}}$ and direction on $S^{15}$ |
+| $\phi$, $\hat U$ | amplitude $\sqrt{\operatorname{tr}\Xi^{2}}$ and direction on $S^{15}$ |
 | $\mathcal M$ | the moduli space of the constant mode, $\mathbb R_{+}\times S^{15}$ |
 | $h_{i}$ | Hessian eigenvalues at $\phi=1$ |
 

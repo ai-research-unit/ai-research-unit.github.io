@@ -27,7 +27,7 @@ A single mode: $\varepsilon=p=\frac12m^{2}r^{2}$, the stiff fluid, unchanged fro
 
 ## What the Article Does Not Claim
 
-It does not claim an entropy, a thermal state, occupation numbers or a Fock space. It does not claim that the equation of state changes under the limit. It does not claim that a temperature enters anywhere: the band has no bath. The scope is the Proca field with $\varepsilon_{\mathrm{cls}}\to0$: four components, a primary constraint, the longitudinal mode determined.
+It does not claim an entropy, a thermal state, occupation numbers or a Fock space. It does not claim that the equation of state changes under the limit. It does not claim that a temperature enters anywhere: the band has no bath. The scope is the Proca field with $h\to0$: four components, a primary constraint, the longitudinal mode determined.
 
 ## Five-Sentence Summary
 

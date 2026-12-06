@@ -23,7 +23,7 @@ What this article does not do. It does not choose a model: the four declarations
 
 **Units.** Time, length and mass are kept as three separate dimensions, $M$, $L$ and $T$, and neither $c$ nor $h$ is set to one. A dimension check made after setting $c=1$ and $h=2\pi$ is a check of the shortcut and not of the integral, and the whole content of §*The Dimension of the Integral* would evaporate under it. The constant of action is written $\frac{h}{2\pi}$ and is never given a private name.
 
-The metric and the weight. The metric is the unit metric, $\delta_{\imath\jmath}=(1,1,1,1)$, with four coefficients all $+1$. The plain weight $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ is a sign vector of the product and not a metric: it stands inside every sum that contracts a four-vector with itself, it carries no inverse and no determinant, and the one minus of the interval $-\langle\tilde R_\Phi\rangle_{\natural}=-r'^{2}_{t}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ is the square of the $i$ in the temporal coordinate, $Q_t=i r'_{t}$.
+The metric and the weight. The metric is the unit metric, $\delta_{\imath\jmath}=(1,1,1,1)$, with four coefficients all $+1$. The plain weight $\varepsilon=(1,-1,-1,-1)$ is a sign vector of the product and not a metric: it stands inside every sum that contracts a four-vector with itself, it carries no inverse and no determinant, and the one minus of the interval $-\langle\tilde R_\Phi\rangle_{\natural}=-r'^{2}_{t}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ is the square of the $i$ in the temporal coordinate, $Q_t=i r'_{t}$.
 
 **The measure.** $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ is the product of the four coordinates of the material four-position
 
@@ -165,7 +165,7 @@ Two constants stand in the display, and neither is a parameter of the algebra.
 
 $c$ stands in the measure, and it is an exchange rate between a time and a length. $r'_{t}=c\,t'$ is a definition of the fourth coordinate, so $c$ is the number of metres in a second and is not a coupling: it multiplies no field and no row. $h$ stands in the phase, and it is an exchange rate between an action and a count. $2\pi S/h$ is the number of cycles in a configuration's phase, so $h$ is the action per cycle and is not a coupling either. Each converts one thing into another and neither measures the strength of anything, which is why a density can be written without either of them and an action cannot be read without both.
 
-The third constant is not here. $k_B$ converts an energy into a temperature and stands in the thermal weight, not in the phase; it belongs to the thermal category and to [The Three Scales](the-three-scales-as-the-three-continuations.html), which states all three together and their common form. A reader who expects three constants in this article should expect two: the action's display carries $c$ and $h/2\pi$ because the two objects it defines — a four-volume and a phase — are the two that the two constants convert.
+The third constant is not here. $k_B$ converts an energy into a temperature and stands in the thermal weight, not in the phase; it belongs to the thermal category and to [The Three Scales](the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html), which states all three together and their common form. A reader who expects three constants in this article should expect two: the action's display carries $c$ and $h/2\pi$ because the two objects it defines — a four-volume and a phase — are the two that the two constants convert.
 
 Where each constant enters a row, and where neither does. No row of any density in this corpus is proportional to $h$ or to $c$: no term is a term in the constants. But two kinds of coefficient carry them as conversions. A mass enters a quadratic row as its wave number $mc/h$, so the constant stands in the coefficient as the unit of that conversion. A coupling enters a cubic row as $g\sqrt{\frac{h}{2\pi}c}$ made dimensionless, so the constant stands there as the unit of that one. The parameters themselves — masses, couplings, the vacuum expectation value, the mixing angles — are free of both, and that is the corpus's statement that the density is a classical object and the constants are the units in which its quantum reading is expressed.
 
@@ -347,7 +347,7 @@ $$
 | $d^{4}r_{\Phi}$ | the measure, of dimension $L^{4}$, written $dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ |
 | $1/c$ | the conversion carrying $TL^{-1}$; $c$ is never set to one, and it turns an energy times a length into an action |
 | $h$, $h/2\pi$ | the action quantum and the reduced action quantum, both $ML^{2}T^{-1}$; $2\pi S/h$ is a pure number |
-| $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | the plain sign weight of the product, a sign vector and not a metric |
+| $\varepsilon=(1,-1,-1,-1)$ | the plain sign weight of the product, a sign vector and not a metric |
 | $\mathcal L^{(d)}$ | the rows of mass dimension $d$; $\mathcal L^{(4)}$ is the truncation |
 | $S^{(4)}$ | the action of the truncation, the object a model article calls its complete action |
 | $n$ | the winding number of a topological density, an integer, whose coefficient is a parameter |
@@ -359,7 +359,7 @@ $$
 - [The Invariant Density](the-invariant-density-which-pairing-the-action-can-integrate.html) — which pairing the density is written on, and why the integral receives a real scalar and never an element.
 - [The Complete Action of the Standard Model](the-complete-action-of-the-standard-model-the-integral-of-the-density.html) and [The Complete Action of the Primordial Model](the-complete-action-of-the-primordial-model-the-integral-of-the-density.html) — the two instances worked through in full, each with its own rows and its own five checks.
 - [The Complete Lagrangian Density of the Standard Model](the-complete-lagrangian-density-of-the-standard-model.html) and [The Complete Lagrangian Density of the Primordial Model](the-complete-lagrangian-above-m-c-eleven-structures-seven-vertex-types-and-fifteen-constants.html) — the two densities this article integrates.
-- [The Three Scales](the-three-scales-as-the-three-continuations.html) — the two constants of the display and the third, $k_B$, which belongs to the thermal weight.
+- [The Three Scales](the-three-scales-c-hbar-and-k-b-as-the-three-continuations.html) — the two constants of the display and the third, $k_B$, which belongs to the thermal weight.
 - [The Limits of the Expansion](integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another.html) — why the tower above the truncation is asymptotic and what that means for its integral.
 - [Minimal Coupling and the Total Action with the Standard Model](minimal-coupling-and-the-total-action-with-the-standard-model.html) — the same integral with $\sqrt{|g|}$ in the measure.
 - [Operator and Calculus Conventions](operator-and-calculus-conventions.html) and [Index and Notation Conventions](index-and-notation-conventions.html) — the notation this article follows, including the fraction form of every partial derivative.

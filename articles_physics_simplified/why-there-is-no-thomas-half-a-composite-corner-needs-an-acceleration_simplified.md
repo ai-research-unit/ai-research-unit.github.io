@@ -67,7 +67,7 @@ $$
 
 and the composite corner's $\tfrac12$ is that coefficient. The two generators that fail to commute are a boost $K$
 and the boost the velocity has turned into, $\dot K\propto a$; the commutator is a rotation about
-$\vec u_v\times\mathbf a$.
+$\hat{\mathbf v}\times\mathbf a$.
 
 With no force there is no acceleration, so $\dot K=0$, the commutator vanishes and the series is $A+B$ exactly. For
 two small boosts at right angles, $\Omega\approx\tfrac12\theta_1\theta_2$ is $0.29°$ at $\theta=0.1$; the layer's

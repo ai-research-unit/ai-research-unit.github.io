@@ -188,7 +188,7 @@ uses; no convention moves because a field left.
 ## The Equation of State
 
 **What it is.** The relation between the fluid's pressure and its energy density, read from the action's
-translation invariance: at tree level the gauge–fermion fluid is radiation-like, $p=\varepsilon_{\mathrm{den}}/3$.
+translation invariance: at tree level the gauge–fermion fluid is radiation-like, $p=\epsilon/3$.
 
 **Why it is the same as the parent's at tree level.** Because the parent's tree-level equation of state is also
 radiation-like; the scalar's contribution is a separate term and its absence changes the count of degrees of

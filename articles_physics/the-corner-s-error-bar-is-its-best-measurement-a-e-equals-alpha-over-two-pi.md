@@ -46,7 +46,7 @@ places outside the forty-nine.
 
 The anomalous moment is the one observable for which the corner's discarded piece is the entire signal.
 
-**At the corner.** At $\varepsilon_{\mathrm{cls}}=0$ the electron's gyromagnetic ratio is $g=2$ and the anomaly
+**At the corner.** At $h/2\pi=0$ the electron's gyromagnetic ratio is $g=2$ and the anomaly
 $a_e=(g-2)/2$ is zero. The tree-level density prints $g=2$ because the Dirac equation prints it; no row of the
 forty-nine carries a Pauli term. The corner is therefore not approximately right about $a_e$; it is exactly zero,
 and the whole measured number is the first term beyond it.
@@ -191,7 +191,7 @@ fluctuates into hadrons.
 
 The corner refuses the number, and the refusal has a precise shape.
 
-**It refuses a tree-level anomaly.** There is no $g-2$ at the corner. Any calculation that stays at $\varepsilon_{\mathrm{cls}}=0$ gives
+**It refuses a tree-level anomaly.** There is no $g-2$ at the corner. Any calculation that stays at $h/2\pi=0$ gives
 zero and is exactly right about a quantity that is not zero in nature.
 
 **It refuses a density-level explanation.** No rearrangement of the forty-nine rows produces $\alpha/2\pi$. The

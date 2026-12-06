@@ -3,10 +3,10 @@
 ----> <a href="../articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 3 takes two coordinates, $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$. Its ledger has four entries: $-\tfrac14G^2$ survives as the static potential, the bilinear as kinetic plus magnetic moment, the mass as a constant, and the $\theta$ term is deleted. The two collapses do not commute – the difference is $\alpha_sv^2=0.067$ – and the colour charge does not survive as a label but precesses with $\omega=g_sB$.
+**Claim.** Corner 3 takes two coordinates, $h/2\pi\to0$ then $v/c\to0$. Its ledger has four entries: $-\tfrac14G^2$ survives as the static potential, the bilinear as kinetic plus magnetic moment, the mass as a constant, and the $\theta$ term is deleted. The two collapses do not commute – the difference is $\alpha_sv^2=0.067$ – and the colour charge does not survive as a label but precesses with $\omega=g_sB$.
 
 $$
-\boxed{\;\mathcal L\xrightarrow[\varepsilon_{\mathrm{cls}}\to0]{}\mathcal L_{\text{cl}}\xrightarrow[v/c\to0]{}
+\boxed{\;\mathcal L\xrightarrow[h\to0]{}\mathcal L_{\text{cl}}\xrightarrow[v/c\to0]{}
 \psi^\dagger\Big(iD_0+\tfrac{\vec D^{\,2}}{2m}\Big)\psi-\tfrac14G^2+\frac{c_F}{2m}\psi^\dagger\vec\sigma\cdot g_s\vec B\psi;
 \qquad \frac{dQ^a}{d\tau}=-g_sf^{abc}u^\mu A^b_\mu Q^c\;}
 $$
@@ -16,7 +16,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 3, the composite |
-| coordinates | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ |
+| coordinates | $h/2\pi\to0$, then $v/c\to0$ |
 | terms deleted | loops and the $\theta$ contribution; lower spinors and relativity |
 | number printed | $\alpha_sv^2=0.067$; $\omega=g_sB=0.75$ GeV |
 | refused | commutation of the two collapses, a fixed colour label |
@@ -24,7 +24,7 @@ $$
 ## The Load-Bearing Ideas
 
 ### 1. The first collapse's ledger
-$\varepsilon_{\mathrm{cls}}\to0$ removes the loop weight: $\theta$ becomes a total derivative and its contribution vanishes, $G^2$ becomes a classical square, the bilinear a classical current, the mass a constant.
+$h\to0$ removes the loop weight: $\theta$ becomes a total derivative and its contribution vanishes, $G^2$ becomes a classical square, the bilinear a classical current, the mass a constant.
 
 ### 2. The second collapse's ledger
 $v/c\to0$ removes the lower components: the bilinear becomes kinetic plus magnetic moment, $G^2$ becomes the Coulomb source, the mass stays constant, $\theta$ is already gone.

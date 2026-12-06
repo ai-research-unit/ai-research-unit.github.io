@@ -52,7 +52,7 @@ Three states, and the third is the test's failure made visible.
 
 **The symmetric state.** $u=w=0$: $p=0$, and the potentials vanish. The state is a gas and not a condensate, because $V$ is even and $\mu_{\Xi}>0$, so the saddle is the origin at every order.
 
-**A bath of quanta.** $p=\varepsilon_{\mathrm{den}}/3$, $g_{*}=60$, and the trace vanishes: the thermal weight's exact content, written out in [the fluid article](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html).
+**A bath of quanta.** $p=\varepsilon/3$, $g_{*}=60$, and the trace vanishes: the thermal weight's exact content, written out in [the fluid article](the-mean-field-fluid-above-m-c-a-gas-of-quanta-two-invariants-and-the-trace-only-the-scalars-fill.html).
 
 A state at the corner's own accuracy. Moving off the origin by $\delta u\sim1/N$ changes the pressure by the same order as the neglected term, so the equation of state's slope in $u$ is known to $25\%$ and its intercept is known exactly. That asymmetry — exact at the origin, quarter-accurate away from it — is the corner's real thermal statement.
 

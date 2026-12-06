@@ -74,7 +74,7 @@ The phase and number are conjugate, $[\varsigma(\vec x),n(\vec y)]=i(h/2\pi)\del
 
 ### 8. Zitterbewegung, and what the sector split does not explain
 
-The trembling is the interference of the $\pm$-frequency branches: angular frequency $\frac{4\pimc^{2}}{h}\approx2.47\times10^{20}$ s$^{-1}$ and amplitude $\frac{h}{2\pi (2mc)\approx1}.93\times10^{-13}$ m for the electron. The frequency is twice the rest-energy phase's rate because the trembling phase is the **square** of the evolution phase. The spin term of the Gordon split is the current this trembling contributes. What fails is the identification of the $\pm$-energy parts with the two sectors: the energy sign comes from a right-multiplication and the sector from a conjugation, so they cut the space differently. A relation of scale and phase survives; an identity does not.
+The trembling is the interference of the $\pm$-frequency branches: angular frequency $2mc^{2}/\hbar\approx2.47\times10^{20}$ s$^{-1}$ and amplitude $\hbar/(2mc)\approx1.93\times10^{-13}$ m for the electron. The frequency is twice the rest-energy phase's rate because the trembling phase is the **square** of the evolution phase. The spin term of the Gordon split is the current this trembling contributes. What fails is the identification of the $\pm$-energy parts with the two sectors: the energy sign comes from a right-multiplication and the sector from a conjugation, so they cut the space differently. A relation of scale and phase survives; an identity does not.
 
 ## What the Article Does Not Claim
 

@@ -79,7 +79,7 @@ F_{\imath\jmath}\tilde F_{\imath\jmath}\ \propto\ \vec E\cdot\vec B ,
 \tilde F_{\imath\jmath}=\tfrac12\epsilon_{\imath\jmath\rho\sigma}F_{\rho\sigma},
 $$
 
-where the contraction is taken with the plain weight $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ and the proportionality in the second
+where the contraction is taken with the plain weight $\varepsilon=(1,-1,-1,-1)$ and the proportionality in the second
 line is a convention-dependent factor of $4$. The first is the invariant that the density keeps; the second is the
 invariant it omits, and the omission is the $\theta$ angle's.
 

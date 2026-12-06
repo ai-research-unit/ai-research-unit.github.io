@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 1, the classical limit, coordinate $\varepsilon_{\mathrm{cls}}\to0$. The density has four terms at dimension four
+**The corner.** Corner 1, the classical limit, coordinate $h/2\pi\to0$. The density has four terms at dimension four
 and nothing above. The corner's claim is that the terms above are loop-induced, so the corner deletes the whole
 tower at once. This article counts what was deleted and prints the price of the counting.
 
@@ -67,7 +67,7 @@ So the count grows with the algebra's rank and not with the number of loops, and
 having a non-abelian group at all.
 
 **Why the corner can delete them all at once.** Each dimension-six coefficient contains an explicit factor of
-$\alpha_s$ or $\alpha_s^2$ from the loop that generated it. Setting $\varepsilon_{\mathrm{cls}}\to0$ removes the loop and with it the
+$\alpha_s$ or $\alpha_s^2$ from the loop that generated it. Setting $h/2\pi\to0$ removes the loop and with it the
 whole tower, in one move and with one error. The corner does not delete them one by one; it deletes the mechanism that
 makes them.
 

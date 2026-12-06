@@ -48,7 +48,7 @@ $$
 
 **Proof.** A product of $i$ and of $j$ frame vectors is a sum of terms of grades $i+j$, $i+j-2$, $\dots$, all of the same parity $i+j$; so the product of an even and an even element is even, of an even and an odd element is odd, and of two odd elements is even, which gives the three inclusions. The bracket is the commutator unless both elements are odd, in which case it is the anticommutator, and the parity of a commutator or an anticommutator is the sum of the parities.
 
-**The grades and their parity.** The ambient algebra is filtered by the number of vector factors, and the parity is that number reduced modulo two; the filtration is not a grading, because a product of two vectors is a scalar plus a bivector. The four generators satisfy $\{v_{\imath},v_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}e_t$ with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, so $v_0^2=e_t$ and $v_{\imath}^2=-e_t$. The table gives the five grades with a basis, the dimension and the part of the ambient algebra that each occupies. The superscript of $A_i$ is the **parity** and not the grade: $A^0=\mathbb{B}$ collects the grades $0$, $2$ and $4$, and $A^1$ collects the grades $1$ and $3$.
+**The grades and their parity.** The ambient algebra is filtered by the number of vector factors, and the parity is that number reduced modulo two; the filtration is not a grading, because a product of two vectors is a scalar plus a bivector. The four generators satisfy $\{v_{\imath},v_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}e_t$ with $\varepsilon=(1,-1,-1,-1)$, so $v_0^2=e_t$ and $v_{\imath}^2=-e_t$. The table gives the five grades with a basis, the dimension and the part of the ambient algebra that each occupies. The superscript of $A_i$ is the **parity** and not the grade: $A^0=\mathbb{B}$ collects the grades $0$, $2$ and $4$, and $A^1$ collects the grades $1$ and $3$.
 
 | Grade | A basis | Dimension | Parity | Part |
 |---|---|---|---|---|
@@ -307,7 +307,7 @@ $$
 \gamma_{\imath}^2=i^2L_{\mathrm{axf},\vec e_k^{2}}R_{\mathrm{axf},\vec e_y^{2}}=i^2L_{\mathrm{axf},-e_t}R_{\mathrm{axf},-e_t}=-I_4 .
 $$
 
-Each square is the product of $i^{2}=-1$ with one minus for every spacelike multiplier: one such multiplier for $\gamma_0$, two for each $\gamma_{\imath}$. The products are $(-1)(-1)=+1$ and $(-1)(-1)(-1)=-1$, which is the metric sign. So the four carry the signs $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, and
+Each square is the product of $i^{2}=-1$ with one minus for every spacelike multiplier: one such multiplier for $\gamma_0$, two for each $\gamma_{\imath}$. The products are $(-1)(-1)=+1$ and $(-1)(-1)(-1)=-1$, which is the metric sign. So the four carry the signs $\varepsilon=(1,-1,-1,-1)$, and
 
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad

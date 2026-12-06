@@ -42,8 +42,8 @@ The nine limits are usually tabulated by their endpoints. Tabulated by *whose qu
 
 | limit | small parameter | whose quantity | the phase owns it? |
 |---|---|---|---|
-| classical | $\varepsilon_{\mathrm{cls}}\to0$ | a solution's loops | yes: $S$, and not the constant |
-| short-wavelength | $\varepsilon_{\mathrm{ad}}\to0$ | a solution's variation | no: it is a velocity |
+| classical | $h/2\pi\to0$ | a solution's loops | the constant, not the value |
+| short-wavelength | $\varepsilon\to0$ | a solution's variation | no: it is a velocity |
 | low-energy | $p/\Lambda\to0$ | a process's momentum | no: $\Lambda$ is unnamed |
 | mean-field | $1/N\to0$ | the group's $N=4$ | yes, and it is not small |
 | strong-coupling | $1/g_4\to0$ | the coupling | the slot, not the value |

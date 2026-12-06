@@ -9,7 +9,7 @@
 
 ### 1. The five axioms
 
-$W_n(x_1,\dots,x_n)=\langle 0|\tilde{Ξ}_{\mathrm{fop}}(x_1)\cdots\tilde{Ξ}_{\mathrm{fop}}(x_n)|0\rangle$, **unordered** (the time-ordered one is $G_n$, and substituting it makes the locality axiom fail).
+$W_n(x_1,\dots,x_n)=\langle 0|\hat{\tilde\Xi}(x_1)\cdots\hat{\tilde\Xi}(x_n)|0\rangle$, **unordered** (the time-ordered one is $G_n$, and substituting it makes the locality axiom fail).
 
 | axiom | statement | what it buys |
 |---|---|---|

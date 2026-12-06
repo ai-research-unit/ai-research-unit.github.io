@@ -3,8 +3,8 @@
 ----> <a href="../articles_physics/the-instanton-that-survives-as-a-solution-and-not-as-a-weight.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** A saddle point enters a path integral with weight $e^{-\frac{2\pi S}{h}}$, and the exponent diverges as
-$\varepsilon_{\mathrm{cls}}\to0$. So the instanton **survives as a configuration and vanishes as a contribution**. The action
+**Claim.** A saddle point enters a path integral with weight $e^{-S/\hbar}$, and the exponent diverges as
+$h/2\pi\to0$. So the instanton **survives as a configuration and vanishes as a contribution**. The action
 $S=8\pi^{2}/g_{4}^{2}$ is classical and untouched; the sixteen moduli and the eight fermionic zero modes are
 geometric and untouched; the theta weights $e^{i\theta_{4}\varkappa}$ are phases of unit modulus and survive. What
 dies is every tunnelling amplitude, every 't Hooft-induced process and every non-perturbative contribution to any
@@ -13,7 +13,7 @@ loops, the weight disappears because the loop count *is* the exponent.
 
 $$
 \boxed{\;\text{the configuration survives, }S=\frac{8\pi^{2}}{g_{4}^{2}}\text{ survives, sixteen moduli survive;}
-\qquad\text{the weight }e^{-\frac{2\pi S}{h}}\text{ does not.}\;}
+\qquad\text{the weight }e^{-S/\hbar}\text{ does not.}\;}
 $$
 
 No numerical weight is computed, and none should be: $g_{4}$ at the pole is not the case's value. The case is a
@@ -27,7 +27,7 @@ in two places at once — the sector weight and the size integral — because bo
 
 ## The Load-Bearing Ideas
 
-1. **The weight is an exponential, not a correction.** The leading contribution of a saddle is $e^{-\frac{2\pi S}{h}}$, so
+1. **The weight is an exponential, not a correction.** The leading contribution of a saddle is $e^{-S/\hbar}$, so
    the classical limit removes it rather than making it small. A correction multiplies the answer; this replaces it
    with zero.
 
@@ -43,11 +43,11 @@ in two places at once — the sector weight and the size integral — because bo
 5. **The zero modes are an index.** Eight, one per Weyl field, with $2T(\mathbf4)=1$ in the fundamental. An index is
    a representation count and holds at any coupling.
 
-6. **The theta weights are phases.** $e^{i\theta_{4}\varkappa}$ has unit modulus, so the $e^{-\frac{2\pi S}{h}}$ argument does
+6. **The theta weights are phases.** $e^{i\theta_{4}\varkappa}$ has unit modulus, so the $e^{-S/\hbar}$ argument does
    not apply and the theta vacuum survives even though the tunnelling between its sectors does not.
 
 7. **Two removals, two kinds.** The pole goes because a one-loop coefficient's logarithm is absent; the weight goes
-   because $\frac{2\pi}{h}$ is the loop count. They are not the same statement, and a case could in principle have one
+   because $1/\hbar$ is the loop count. They are not the same statement, and a case could in principle have one
    without the other.
 
 ## What Is Not Claimed
@@ -55,7 +55,7 @@ in two places at once — the sector weight and the size integral — because bo
 - It is not claimed that the instanton disappears, or that the corner keeps its prefactor. The moduli table, the
   solution and $S$ are the corpus's; the fluctuation determinant is a one-loop object and goes with the loops.
 - It is not claimed that the corpus already states the weighting's fate. *The Chain* prints $e^{-S+\sum JA}$ with no
-  explicit $\frac{2\pi}{h}$; the exponent's fate is this article's claim.
+  explicit $1/\hbar$; the exponent's fate is this article's claim.
 - It is not claimed that a numerical weight is known at any scale, or that the theta vacuum's survival is a
   tunnelling statement. The article is about exponents; the vacuum survives as a formal sum of decoupled sectors.
 - It is not claimed that every tunnelling-induced process was there to kill. A $\Delta B$-type process needs a Yukawa

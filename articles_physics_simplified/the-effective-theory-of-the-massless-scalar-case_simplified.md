@@ -5,7 +5,7 @@
 
 **Claim.** The tree has no scale and, for generic quartics, no direction. The one-loop potential supplies both:
 $\phi_{*}$ sits exponentially below $\mu$, and the direction minimises $f/A+c-\ln A$. The case's novelty is that
-the identity $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ can generate a scale **without** breaking the gauge group.
+the identity $\hat U=\tfrac12\mathbb 1$ can generate a scale **without** breaking the gauge group.
 
 ## The Load-Bearing Ideas
 
@@ -69,9 +69,9 @@ penalises $I$ by $24g_4^4+256y'^4$. The identity can therefore win only when the
 
 ### 5. The identity: a scale without a breaking
 
-At $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ the residual group is all of $\mathrm{SU}(4)$ and $w_{a}=0$ for every generator, so
+At $\hat U=\tfrac12\mathbb 1$ the residual group is all of $\mathrm{SU}(4)$ and $w_{a}=0$ for every generator, so
 no connection acquires a mass: $v\neq0$ with the gauge group intact. The bosons are massless because
-$\mathrm{ad}(\mathsf U_{\mathrm{dir}})=0$, not because $g_4=0$ — the coupling and the eighty brackets are untouched. That is the
+$\mathrm{ad}(\hat U)=0$, not because $g_4=0$ — the coupling and the eighty brackets are untouched. That is the
 sharpest signature the case has, and the opposite of the broken-phase rule "$v$ implies $g_4v$".
 
 ### 6. What is chosen
@@ -83,15 +83,15 @@ radial direction, leaving the whole orbit at $\phi_{*}$.
 ### 7. The generated spectrum
 
 Gauge: $g_4v$ outside the stabiliser, zero at the identity. Fermions:
-$\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}_{*})$, i.e. $2y'v$ for all four at the identity and
+$\phi_{*}(y\hat u_{i}+(y'-\tfrac14y)\operatorname{tr}\hat U_{*})$, i.e. $2y'v$ for all four at the identity and
 $-3/+3$ at $D$, with no fixed ratio off the traceless directions. Scalars: the Hessian of $V_{\mathrm{eff}}$, not
-of $V_{0}$. Dilaton: **not computed here** — it needs the $\partial_{\mathsf U_{\mathrm{dir}}}A$ and $\partial_{\mathsf U_{\mathrm{dir}}}c$ terms that
+of $V_{0}$. Dilaton: **not computed here** — it needs the $\partial_{\hat U}A$ and $\partial_{\hat U}c$ terms that
 leading-log bookkeeping drops, so quoting it from the anomaly coefficient would be quoting another model.
 
 ### 8. What this article does not compute
 
 Three things are called "the coefficient" and none is interchangeable with another: (i) the identity-background
-$0.0570\lambda_1^2$, which is one entry of $A(\mathsf U_{\mathrm{dir}})$, not $A$, and produces no $v$; (ii) the broken-phase
+$0.0570\lambda_1^2$, which is one entry of $A(\hat U)$, not $A$, and produces no $v$; (ii) the broken-phase
 $D$-vacuum computation, which needs $\mu_{\Xi}\neq0$, $\lambda_5=-\lambda_1$ and $\mu_s\neq0$, all absent here;
 (iii) this article's all-massless sixteen-direction potential with a generated $v$. Mixing them gives a
 consistent-looking but wrong spectrum.

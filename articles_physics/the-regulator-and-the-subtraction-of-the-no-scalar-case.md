@@ -56,7 +56,7 @@ does not re-derive the treatment.
 | counterterm | absorbs | present in the parent? |
 | --- | --- | --- |
 | $Z_{3}$ on $\sum F F$ | the gauge vacuum polarisation | yes |
-| $Z_{2}$ on $\bar\xi\,i\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma\partial\,\xi$ | the fermion self-energy | yes |
+| $Z_{2}$ on $\bar\xi\,i\varepsilon\!\cdot\!\gamma\partial\,\xi$ | the fermion self-energy | yes |
 | $Z_{1}$ on $\bar\xi A\xi$ | the vertex | yes |
 | $Z_{g}$ on $g_{4}$ | the coupling's divergence | yes |
 | $Z_{\zeta}$ on $\zeta$ | the gauge-parameter's running | yes |

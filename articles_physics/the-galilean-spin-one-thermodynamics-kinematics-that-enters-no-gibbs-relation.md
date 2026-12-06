@@ -26,7 +26,7 @@ $$
 One display, and it is a list of absences.
 
 $$
-\varepsilon_{\mathrm{den}}=\tfrac12\rho\lvert\vec v\rvert^{2},\qquad p:\ \text{from the elastic stress the fluid slot writes},\qquad \sigma:\ \text{undefined}.
+\varepsilon=\tfrac12\rho\lvert\vec v\rvert^{2},\qquad p:\ \text{from the elastic stress the fluid slot writes},\qquad \sigma:\ \text{undefined}.
 $$
 
 The energy is kinetic and the velocity is Galilean, so the only equation of state available is the ideal gas's $p=nT$ with $T$ an external unit. Nothing in the band fixes $T$ and nothing in the band is fixed by it.
@@ -45,7 +45,7 @@ The same degeneration removes the bound that made the two limits one. The corpus
 
 Two, and neither is a thermal state.
 
-**A uniform flow.** $\rho$ and $\vec v$ constant: $\varepsilon_{\mathrm{den}}$ fixed, $p=-K\theta$ from the elastic stress, **the band's only exact configuration.**
+**A uniform flow.** $\rho$ and $\vec v$ constant: $\varepsilon$ fixed, $p=-K\theta$ from the elastic stress, **the band's only exact configuration.**
 
 **A Galilean boost.** The same state in another frame, with the velocity composed and the energy shifted by the boost — the shift is the band's substitute for a thermal relation and it is kinematic.
 

@@ -36,7 +36,7 @@ With one source per carrier,
 
 $$
 Z[J]=\int\mathcal D\Xi\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
-\exp\Bigl(\frac{2\pi i}{h}\bigl(S_{\mu_{\Xi}=0}+\text{source pairings}\bigr)\Bigr).
+\exp\Bigl(\frac{i}{\hbar}\bigl(S_{\mu_{\Xi}=0}+\text{source pairings}\bigr)\Bigr).
 $$
 
 The six measures and the Faddeev–Popov insertion are the parent's. The action is the case's ten rows, and the
@@ -45,7 +45,7 @@ only difference from the parent's functional is the missing $\mu_{\Xi}$ term ins
 **The fermion integral.** The eight Weyl fields enter quadratically:
 
 $$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{2\pi i}{h}\int\bar\xi\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{i}{\hbar}\int\bar\xi\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
 =\det\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr).
 $$
 
@@ -95,7 +95,7 @@ computes.
 ## The Reorganisation of the Loop Expansion
 
 **In a massive theory.** The Gaussian has a gap $m^{2}=\mu_{\Xi}$, and the loop expansion is an expansion in
-$\frac{h}{2\pi}$ about a saddle with a mass scale. Each loop brings a factor of the coupling over $16\pi^{2}$ times a
+$\hbar$ about a saddle with a mass scale. Each loop brings a factor of the coupling over $16\pi^{2}$ times a
 logarithm of the mass, and the potential's shape is a correction to a mass term that dominates.
 
 **Here.** There is no gap in the fifteen, so the same expansion has no mass to organise it. The quartics are
@@ -154,8 +154,8 @@ leading term to correct: the loop is the leading term. That inversion is the rea
 category rather than a paragraph in the parent.
 
 **The three-term structure.** The one-loop potential has exactly three pieces and they scale differently:
-$f(\mathsf U_{\mathrm{dir}})\phi^{4}$ from the tree quartics, $A(\mathsf U_{\mathrm{dir}})\phi^{4}\ln(\phi^{2}/\mu^{2})$ from the loop, and
-$B(\mathsf U_{\mathrm{dir}})\phi^{4}$ from the finite part. The first is scale-independent, the second is the only one that knows
+$f(\hat U)\phi^{4}$ from the tree quartics, $A(\hat U)\phi^{4}\ln(\phi^{2}/\mu^{2})$ from the loop, and
+$B(\hat U)\phi^{4}$ from the finite part. The first is scale-independent, the second is the only one that knows
 about $\mu$, and the third is scheme-dependent. A one-loop computation that drops $B$ gets the minimum's
 location wrong by a factor of $\sqrt e$; one that drops $f$ gets the direction wrong; one that drops $A$ gets
 nothing at all. The case's articles are organised along this line, one article per piece.

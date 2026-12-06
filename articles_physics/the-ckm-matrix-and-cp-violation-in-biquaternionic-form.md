@@ -260,7 +260,7 @@ The Pauli and gamma formulation is legacy: the reasons are explained in the arti
 
 The body of the article is written in elements: a generator is the action $X\mapsto ie_{\imath} X\vec e_{\mathrm{spt}(\imath)}$, the field carries the label $L$ or $R$, and the mixing is the number $V_{ab}$. The older literature writes the same five generators as arrays, and they are collected here — with the basis operators that display them — so that a reader who comes from the matrix literature can translate; they enter nowhere else in the article. The letter $\gamma$ of the unitarity triangle, in the section on the Wolfenstein parametrisation, is the triangle's angle and has nothing to do with $\gamma_{\imath}$.
 
-**The frame and the signs.** The names below are the $\mathbb{B}_{\Phi}$ frame, $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, with the index low and $\epsilon_{0123}=+1$. The generator basis operator of the coordinate $x_{\imath}$ is $\gamma_{\imath}$, and $\gamma_5$ is the chirality basis operator:
+**The frame and the signs.** The names below are the $\mathbb{B}_{\Phi}$ frame, $\varepsilon=(1,-1,-1,-1)$, with the index low and $\epsilon_{0123}=+1$. The generator basis operator of the coordinate $x_{\imath}$ is $\gamma_{\imath}$, and $\gamma_5$ is the chirality basis operator:
 
 $$
 \gamma_0=iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_x},\quad \gamma_1=iL_{\mathrm{pau},\vec e_x}R_{\mathrm{pau},\vec e_y},\quad \gamma_2=iL_{\mathrm{pau},\vec e_y}R_{\mathrm{pau},\vec e_y},\quad \gamma_3=iL_{\mathrm{pau},\vec e_z}R_{\mathrm{pau},\vec e_y},\quad \gamma_5=-iL_{\mathrm{pau},e_t}R_{\mathrm{pau},\vec e_z} .
@@ -307,7 +307,7 @@ $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
 \gamma_5^2=I_4,\qquad
 \{\gamma_{\imath},\gamma_5\}=0 ,
-\qquad \varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),$$
+\qquad \varepsilon=(1,-1,-1,-1),$$
 
 $$
 [\gamma_{\imath},\gamma_{\jmath}]=2\gamma_{\imath}\gamma_{\jmath}\quad(\imath\ne\jmath),\qquad

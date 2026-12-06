@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\mathrm{d}\varepsilon_{\mathrm{den}}=T\,\mathrm{d}\sigma+\mu_{B}\,\mathrm{d}n_{B}+\mu_{L}\,\mathrm{d}n_{L}\ \text{(perturbatively)},\qquad \text{exactly one charge, }B-L,\ \text{survives};\qquad \text{the chart exists and its flow is eaten}.\;}
+\boxed{\;\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\mu_{B}\,\mathrm{d}n_{B}+\mu_{L}\,\mathrm{d}n_{L}\ \text{(perturbatively)},\qquad \text{exactly one charge, }B-L,\ \text{survives};\qquad \text{the chart exists and its flow is eaten}.\;}
 $$
 
 Two statements, and the second is the reason the first is written in the conditional. A thermal state of the sector would be labelled by **two** numbers perturbatively and by **one** exactly: $B$ and $L$ are separately conserved by the renormalisable couplings, and only their difference survives the sector's own non-perturbative dynamics. And the chart that would make the two densities is [the doublet fluid](the-electroweak-fluid-of-the-scalar-doublet-one-modulus-three-goldstone-directions-and-four-vorticities.html): one modulus and three Goldstone directions, whose flow is pure gauge. The finite-temperature free energy is still not written.
@@ -43,7 +43,7 @@ A pressure needs a free energy; the chart is now written and the free energy is 
 
 What the chart supplies: the condensate's modulus as a density, the four connections as a flow, and the potential whose minimum is the vacuum. What it does not supply is the finite-temperature free energy, and in unitary gauge the flow is pure gauge, so the density is the only physical variable.
 
-The missing piece is not the anomaly. Unlike the strong sector, this one is not even in a position to quote $\varepsilon_{\mathrm{den}}-3p$: the trace anomaly's coefficient for the electroweak factor is a number the corpus does not carry, and quoting the Standard Model's would import a computation the ledger does not contain.
+The missing piece is not the anomaly. Unlike the strong sector, this one is not even in a position to quote $\varepsilon-3p$: the trace anomaly's coefficient for the electroweak factor is a number the corpus does not carry, and quoting the Standard Model's would import a computation the ledger does not contain.
 
 What can be said without the free energy is a statement about orders of magnitude of the *variables* and not of the values: the sector's temperature range is bounded below by the condensate's scale and above by $M_{\mathrm{VR}}$, and that interval is where a thermal electroweak description would live.
 

@@ -106,21 +106,21 @@ configuration has all fifteen zero and is stationary. That is the fluid picture 
 
 ## The Densities in the Polar Chart
 
-**The chart.** Writing $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$, the four densities of the fluid
-description are the amplitude $\phi$, the energy density $\varepsilon_{\mathrm{den}}=\tfrac12\dot\Xi^{2}+V$, the momentum
+**The chart.** Writing $\Xi=\phi\hat U$ with $\operatorname{tr}\hat U^{2}=1$, the four densities of the fluid
+description are the amplitude $\phi$, the energy density $\varepsilon=\tfrac12\dot\Xi^{2}+V$, the momentum
 density along the orbit, and the adjoint charge $\rho_{a}$ of the $\mathrm{SU}(4)$ current. In the chart they are
 
 $$
-\varepsilon_{\mathrm{den}}=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}+V(\phi\mathsf U_{\mathrm{dir}}),\qquad
-p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}-V,
+\varepsilon=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}+V(\phi\hat U),\qquad
+p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\hat U}^{2}-V,
 $$
 
 $$
-\rho_{a}=\phi^{2}\operatorname{tr}\bigl(\mathsf U_{\mathrm{dir}}[t_{a},\dot{\mathsf U_{\mathrm{dir}}}]\bigr),
+\rho_{a}=\phi^{2}\operatorname{tr}\bigl(\hat U[t_{a},\dot{\hat U}]\bigr),
 $$
 
 so the amplitude and the direction carry separate kinetic energies and the charge is the direction's angular
-momentum. The four equations of the article are the conservation of $\varepsilon_{\mathrm{den}}$, of the momentum, of $\rho_{a}$,
+momentum. The four equations of the article are the conservation of $\varepsilon$, of the momentum, of $\rho_{a}$,
 and the Euler equation for $\phi$; written in the chart they are the standard ones for a system with a
 compact internal space and a radial coordinate.
 
@@ -138,18 +138,18 @@ sentence about one term.
 
 ## The Frequency at Small Amplitude
 
-**The oscillation.** For a homogeneous configuration displaced along a direction $\mathsf U_{\mathrm{dir}}$ by a small amount,
-the equation is $\ddot{\delta\phi}=-\tfrac12M(\mathsf U_{\mathrm{dir}})\phi^{2}\,\delta\phi$, with $M(\mathsf U_{\mathrm{dir}})$ the curvature of the
+**The oscillation.** For a homogeneous configuration displaced along a direction $\hat U$ by a small amount,
+the equation is $\ddot{\delta\phi}=-\tfrac12M(\hat U)\phi^{2}\,\delta\phi$, with $M(\hat U)$ the curvature of the
 direction's potential, so
 
 $$
-\omega^{2}=\tfrac12M(\mathsf U_{\mathrm{dir}})\phi^{2}\quad\text{(small amplitude)},
+\omega^{2}=\tfrac12M(\hat U)\phi^{2}\quad\text{(small amplitude)},
 $$
 
 i.e. the frequency is proportional to the amplitude and not to a mass. The period therefore grows as $1/\phi$ —
 the hallmark of a potential whose leading term is quartic.
 
-**The identity value.** At $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ all sixteen modes have $\omega^{2}=\tfrac32\lambda_{1}\phi^{2}$:
+**The identity value.** At $\hat U=\tfrac12\mathbb 1$ all sixteen modes have $\omega^{2}=\tfrac32\lambda_{1}\phi^{2}$:
 the corpus's calibration number, the same one the coefficient article's $36\lambda_{1}^{2}$ is built from. At
 $D$ the amplitude mode's curvature is a different number and depends on both $\lambda_{1}$ and $\lambda_{2}$, so
 the frequency is direction-dependent even when the amplitude is not. On an edge the curvature vanishes and the

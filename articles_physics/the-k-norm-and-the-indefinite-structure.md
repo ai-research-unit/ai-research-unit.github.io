@@ -103,7 +103,7 @@ The K norm is the diagonal of the general quaternionic sesquilinear form.
 $$
 \langle\tilde P,\tilde Q\rangle_{\natural*}=\sum_{\imath}\varepsilon_{\imath} P_{\imath}\overline{Q_{\imath}},
 \qquad
-\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),
+\varepsilon=(1,-1,-1,-1),
 \qquad
 \mathrm{Kr}(\tilde Q)=\langle\tilde Q,\tilde Q\rangle_{\natural*}=|Q_t|^{2}-\lVert\vec Q\rVert^{2}.
 $$

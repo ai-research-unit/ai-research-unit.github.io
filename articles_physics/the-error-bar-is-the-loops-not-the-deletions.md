@@ -48,7 +48,7 @@ itself.
 | the parameter | kind | what is truncated | error owed |
 |---|---|---|---|
 | $\mu_{\Xi}=0$ | a point in a coefficient | nothing: no ratio is taken | none |
-| $\varepsilon_{\mathrm{cls}}\to0$ | a limit | every loop | one power of $\alpha_{4}$ |
+| $h/2\pi\to0$ | a limit | every loop | one power of $\alpha_{4}$ |
 | $E/\mu_{\Xi}\to0$ | a limit | the heavy mode's contributions | powers of $E/\mu_{\Xi}$ |
 | $\partial^{2}/m^{2}\to0$ | a limit | $Z(\rho)$, the kinetic field-dependence | $O(\partial^{2}/m^{2})$ |
 
@@ -212,7 +212,7 @@ being mistaken for an error on $\mu_{\Xi}$.
 | $\mu_{\Xi}$ | the deleted scalar mass, set to zero |
 | $\mu_{s}$ | the trace mass; the trace sits at $4\mu_{s}$ |
 | $A$, $B$ | the one-loop coefficient and finite part of $V_{\text{eff}}$ |
-| $f(\mathsf U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$ |
+| $f(\hat U)$ | $\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$ |
 | $\phi_{*}$ | the loop-selected amplitude |
 | $\alpha_{4}$, $b_{0}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$; $34/3$ |
 

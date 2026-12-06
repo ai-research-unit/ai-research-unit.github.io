@@ -22,7 +22,7 @@ The companion articles supply the pieces:
 - Companion article *Angular Momentum and Spin in Biquaternionic Form*, for the rotation bracket and the cross product as a commutator.
 - Companion article *Local Transformations of the First and Second Kind in Biquaternionic Form*, for the central phase and its transformation law.
 
-**Notation, once.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with $e_t=1$ and $\vec e_j^2=-e_t$. The unit of action is $\frac{h}{2\pi}$, so $i \frac{h}{2\pi}$ is that unit times $i$. Position is $\vec r=(r_x,r_y,r_z)$. The canonical momentum is $p_{\imath}=-i \frac{h}{2\pi}\,\partial/\partial r_{\imath}$. The mechanical momentum is $\pi_{\imath}=p_{\imath}-ϙA_{\imath}$ and its algebra element is $\tilde\pi_{\imath}=\pi_{\imath}\,e_t$. The charge is $ϙ$ in coulomb. Units are SI throughout, as *Physics Units and the Original Planck Units* fixes them.
+**Notation, once.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with $e_t=1$ and $\vec e_j^2=-e_t$. The unit of action is $\frac{h}{2\pi}$, so $i \frac{h}{2\pi}$ is that unit times $i$. Position is $\vec r=(r_x,r_y,r_z)$. The canonical momentum is $p_{\imath}=-i \frac{h}{2\pi}\,\partial/\partial r_{\imath}$. The mechanical momentum is $\pi_{\imath}=p_{\imath}-ϙA_{\imath}$ and its algebra element is $\tilde\pi_{\imath}=\pi_{\imath}\,e_t$. The charge is $ϙ$ in coulomb. Units are SI throughout, as *Physics Units and Common Elements Conventions* fixes them.
 
 ## The Two Momenta
 

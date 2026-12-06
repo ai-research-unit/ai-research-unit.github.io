@@ -1,4 +1,4 @@
-# __The $\varepsilon_{\mathrm{cls}}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping__
+# __The $\frac{h}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping__
 
 ----> <a href="../articles_physics_simplified/relativistic-wigner-function-and-quantum-kinetics_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
@@ -22,7 +22,7 @@ The order of business. The expansion is set up first, from the Moyal bracket, wi
 The Wigner element's time derivative is the Moyal bracket of the Hamiltonian element with the Wigner element. Write the Hamiltonian of the scalar field's non-relativistic reduction as the element built from the operator
 
 $$
-H=\frac{\lvert\vec u_p\rvert^{2}}{2m}+V(\vec u_r),
+\hat H=\frac{\lvert\hat{\vec p}\rvert^{2}}{2m}+V(\hat r),
 $$
 
 and let $H(r,\vec p)=\lvert\vec p\rvert^{2}/(2m)+V(r)$ be its symbol. Then the exact equation for the Wigner function is

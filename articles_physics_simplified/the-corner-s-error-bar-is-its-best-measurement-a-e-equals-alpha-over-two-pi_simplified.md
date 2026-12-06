@@ -21,7 +21,7 @@ $$
 
 ### 1. At the corner the answer is zero
 
-At $\varepsilon_{\mathrm{cls}}=0$ the Dirac equation gives $g=2$, so $a_e=(g-2)/2=0$. No row of the forty-nine carries a Pauli term. The corner is exactly right about a quantity that is not zero in nature, and the whole measured anomaly is the first term beyond it.
+At $h/2\pi=0$ the Dirac equation gives $g=2$, so $a_e=(g-2)/2=0$. No row of the forty-nine carries a Pauli term. The corner is exactly right about a quantity that is not zero in nature, and the whole measured anomaly is the first term beyond it.
 
 ### 2. One loop is the whole signal
 

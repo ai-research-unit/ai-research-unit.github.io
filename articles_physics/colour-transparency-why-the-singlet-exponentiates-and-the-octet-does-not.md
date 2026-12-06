@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 4, coordinate $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$. The cross section's colour structure is the
+**The corner.** Corner 4, coordinate $\varepsilon=\lambda/(2\pi L)\to0$. The cross section's colour structure is the
 corner's last link, and this article explains why one colour channel's amplitude exponentiates and the other's does
 not.
 

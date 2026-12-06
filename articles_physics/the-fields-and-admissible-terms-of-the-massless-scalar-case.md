@@ -149,7 +149,7 @@ built from traces, each is real for Hermitian $\Xi$, and no field redefinition r
 four.
 
 **Four necessary conditions, and a warning.** On the reference directions the quartic must be non-negative for
-the potential to be bounded below. At the rank-one direction $\mathsf U_{\mathrm{dir}}=\operatorname{diag}(1,0,0,0)$ and at the
+the potential to be bounded below. At the rank-one direction $\hat U=\operatorname{diag}(1,0,0,0)$ and at the
 identity the conditions read
 
 $$
@@ -221,7 +221,7 @@ directions with a genuine trace.
 | $s$ | $\operatorname{tr}\Xi$, the trace component |
 | $\chi_{a}$ | the fifteen traceless coefficients, $\operatorname{tr}(t_{a}t_{b})=\tfrac12\delta_{ab}$ |
 | $\Xi_{0}$ | $\Xi-\tfrac{s}{4}\mathbb 1$, the traceless part |
-| $f(\mathsf U_{\mathrm{dir}})$ | the quartic shape on the unit sphere |
+| $f(\hat U)$ | the quartic shape on the unit sphere |
 
 ## What This Article Does Not Do
 

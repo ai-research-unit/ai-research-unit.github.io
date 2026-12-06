@@ -82,24 +82,24 @@ $$
 the mean field and the difference. The quadratic part of the doubled action then takes the standard form
 
 $$
-S_{\mathrm{CTP}}^{(2)}=\int \tilde\Xi_{\mathrm{q}}\,K_{\mathrm{adv}}\,\tilde\Xi_{\mathrm{cl}}
-+\int \tilde\Xi_{\mathrm{cl}}\,K_{\mathrm{ret}}\,\tilde\Xi_{\mathrm{q}}
-+\int \tilde\Xi_{\mathrm{q}}\,K_{\mathrm{K}}\,\tilde\Xi_{\mathrm{q}} ,
+S_{\mathrm{CTP}}^{(2)}=\int \tilde\Xi_{\mathrm{q}}\,\hat K_{\mathrm{adv}}\,\tilde\Xi_{\mathrm{cl}}
++\int \tilde\Xi_{\mathrm{cl}}\,\hat K_{\mathrm{ret}}\,\tilde\Xi_{\mathrm{q}}
++\int \tilde\Xi_{\mathrm{q}}\,\hat K_{\mathrm{K}}\,\tilde\Xi_{\mathrm{q}} ,
 $$
 
-with $K_{\mathrm{ret}}$ and $K_{\mathrm{adv}}$ the retarded and advanced kernels and $K_{\mathrm{K}}$ the Keldysh one. Three components, and each has a name and a role.
+with $\hat K_{\mathrm{ret}}$ and $\hat K_{\mathrm{adv}}$ the retarded and advanced kernels and $\hat K_{\mathrm{K}}$ the Keldysh one. Three components, and each has a name and a role.
 
 | component | what it multiplies | what its variation gives | what it is |
 | --- | --- | --- | --- |
-| $\tilde\Xi_{\mathrm{q}}K_{\mathrm{adv}}\tilde\Xi_{\mathrm{cl}}$ | mean field × difference | the mean field's equation, with the Keldysh term as its source | the retarded response |
-| $\tilde\Xi_{\mathrm{cl}}K_{\mathrm{ret}}\tilde\Xi_{\mathrm{q}}$ | difference × mean field | the difference's equation | the advanced response |
-| $\tilde\Xi_{\mathrm{q}}K_{\mathrm{K}}\tilde\Xi_{\mathrm{q}}$ | difference squared | the noise's correlation | the Keldysh component, the fluctuation |
+| $\tilde\Xi_{\mathrm{q}}\hat K_{\mathrm{adv}}\tilde\Xi_{\mathrm{cl}}$ | mean field × difference | the mean field's equation, with the Keldysh term as its source | the retarded response |
+| $\tilde\Xi_{\mathrm{cl}}\hat K_{\mathrm{ret}}\tilde\Xi_{\mathrm{q}}$ | difference × mean field | the difference's equation | the advanced response |
+| $\tilde\Xi_{\mathrm{q}}\hat K_{\mathrm{K}}\tilde\Xi_{\mathrm{q}}$ | difference squared | the noise's correlation | the Keldysh component, the fluctuation |
 
 The structure is the content. The first two components are the two orderings of one kernel, which is why the retarded and advanced responses are transposes of one another; the third is symmetric and quadratic in the difference, which is why it is the only term that survives when the mean field is zero — it is the fluctuation spectrum. A single-branch action has no place for the third term, because a single branch has no difference.
 
 The equations, read in the fluid's language. Varying $\tilde\Xi_{\mathrm{q}}$ gives the mean field's transport equation with the influence functional's real part as a friction and its imaginary part as a source. Varying $\tilde\Xi_{\mathrm{cl}}$ gives the response equation. The first is the fluid's equation of motion; the second is its linear response. They are the two halves of one variation, and the corpus's linear-response articles use the second without naming the first.
 
-The fluctuation–dissipation theorem, as one sentence about the kernel. The real and imaginary parts of $K_{\mathrm{K}}$ are not independent: the symmetric part of the kernel is fixed by the antisymmetric part and the temperature. That relation is the content of the Keldysh component, and it is why a dissipative coefficient and a noise correlation are one number at a given temperature. A reader who wants the theorem should be told that it is the statement that $K_{\mathrm{K}}$ comes from one kernel and not two.
+The fluctuation–dissipation theorem, as one sentence about the kernel. The real and imaginary parts of $\hat K_{\mathrm{K}}$ are not independent: the symmetric part of the kernel is fixed by the antisymmetric part and the temperature. That relation is the content of the Keldysh component, and it is why a dissipative coefficient and a noise correlation are one number at a given temperature. A reader who wants the theorem should be told that it is the statement that $\hat K_{\mathrm{K}}$ comes from one kernel and not two.
 
 ## Where the Dissipation Went
 
@@ -160,8 +160,8 @@ The corpus's own doubling — the two sectors — is a doubling of reality type 
 | $\mathcal F[\tilde\Xi_+,\tilde\Xi_-]$ | The influence functional, nonlocal in time, the trace of the environment |
 | $\tilde\Xi_{\mathrm{cl}}=\tfrac12(\tilde\Xi_++\tilde\Xi_-)$ | The mean field, the physical component |
 | $\tilde\Xi_{\mathrm{q}}=\tilde\Xi_+-\tilde\Xi_-$ | The difference, the quantum component |
-| $K_{\mathrm{ret}},K_{\mathrm{adv}}$ | The retarded and advanced kernels, one kernel's two orderings |
-| $K_{\mathrm{K}}$ | The Keldysh kernel, the noise; its real and imaginary parts are related by the fluctuation–dissipation theorem |
+| $\hat K_{\mathrm{ret}},\hat K_{\mathrm{adv}}$ | The retarded and advanced kernels, one kernel's two orderings |
+| $\hat K_{\mathrm{K}}$ | The Keldysh kernel, the noise; its real and imaginary parts are related by the fluctuation–dissipation theorem |
 | $\mathcal R=\tfrac12\gamma\dot\xi^{2}$ | Rayleigh's function, the real part of the influence functional's kernel |
 | $\exp(iS)$ | The weight, with $S$ in units of the action quantum |
 

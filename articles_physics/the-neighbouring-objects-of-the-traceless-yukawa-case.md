@@ -53,23 +53,23 @@ $$
 
 ## The Deformation Class
 
-**The deformation.** Add a trace-Yukawa term with a small coefficient $\varepsilon_{\mathrm{dfm}}=y'/y$:
+**The deformation.** Add a trace-Yukawa term with a small coefficient $\varepsilon=y'/y$:
 
 $$
-\mathcal L_{Y}=y\,\bar\xi\,\Xi_{0}\,\xi+\varepsilon_{\mathrm{dfm}} y\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi ,
+\mathcal L_{Y}=y\,\bar\xi\,\Xi_{0}\,\xi+\varepsilon y\bigl(\operatorname{tr}\Xi\bigr)\bar\xi\,\xi ,
 $$
 
-so the mass matrix is $y\bigl(\Xi_{0}+\varepsilon_{\mathrm{dfm}}(\operatorname{tr}\Xi)\mathbb 1\bigr)$. On $D$ its ratio is
+so the mass matrix is $y\bigl(\Xi_{0}+\varepsilon(\operatorname{tr}\Xi)\mathbb 1\bigr)$. On $D$ its ratio is
 
 $$
-\kappa(\tau,\varepsilon_{\mathrm{dfm}})=\frac{4\varepsilon_{\mathrm{dfm}}\tau-3}{4\varepsilon_{\mathrm{dfm}}\tau+1},
+\kappa(\tau,\varepsilon)=\frac{4\varepsilon\tau-3}{4\varepsilon\tau+1},
 $$
 
-which is $-3$ at $\varepsilon_{\mathrm{dfm}}=0$ for every $\tau$ and moves with $\tau$ for every $\varepsilon_{\mathrm{dfm}}\neq0$.
+which is $-3$ at $\varepsilon=0$ for every $\tau$ and moves with $\tau$ for every $\varepsilon\neq0$.
 
-**What the deformation says.** The case is a singular point of the deformation family in one sense and not in another: the ratio is continuous in $\varepsilon_{\mathrm{dfm}}$ at fixed $\tau$, but the *$\tau$-dependence* switches on discontinuously, because at $\varepsilon_{\mathrm{dfm}}=0$ the dependence cancels identically. A reader who thinks of the case as "the tie with a small correction" should see that the correction's effect is not small: it restores a whole functional dependence.
+**What the deformation says.** The case is a singular point of the deformation family in one sense and not in another: the ratio is continuous in $\varepsilon$ at fixed $\tau$, but the *$\tau$-dependence* switches on discontinuously, because at $\varepsilon=0$ the dependence cancels identically. A reader who thinks of the case as "the tie with a small correction" should see that the correction's effect is not small: it restores a whole functional dependence.
 
-**The deformation that would restore the trace contraction.** It is exactly this one, with $\varepsilon_{\mathrm{dfm}}$ finite; there is no other, because the trace contraction is the only dimension-four singlet the fermion pair can make with the scalar besides the matrix one.
+**The deformation that would restore the trace contraction.** It is exactly this one, with $\varepsilon$ finite; there is no other, because the trace contraction is the only dimension-four singlet the fermion pair can make with the scalar besides the matrix one.
 
 ## The Branch Not Taken
 
@@ -96,18 +96,18 @@ which is $-3$ at $\varepsilon_{\mathrm{dfm}}=0$ for every $\tau$ and moves with 
 
 ## The Deformation, Solved
 
-**The ratio as a function of two variables.** $\kappa(\tau,\varepsilon_{\mathrm{dfm}})=(4\varepsilon_{\mathrm{dfm}}\tau-3)/(4\varepsilon_{\mathrm{dfm}}\tau+1)$ depends on $\varepsilon_{\mathrm{dfm}}$ and $\tau$ only through the product $4\varepsilon_{\mathrm{dfm}}\tau$. So the deformation has one invariant direction, and the case sits on the line $\varepsilon_{\mathrm{dfm}}=0$, where the product vanishes for every $\tau$.
+**The ratio as a function of two variables.** $\kappa(\tau,\varepsilon)=(4\varepsilon\tau-3)/(4\varepsilon\tau+1)$ depends on $\varepsilon$ and $\tau$ only through the product $4\varepsilon\tau$. So the deformation has one invariant direction, and the case sits on the line $\varepsilon=0$, where the product vanishes for every $\tau$.
 
 **The limits, in order.**
 
-1. $\varepsilon_{\mathrm{dfm}}=0$: $\kappa=-3$ for every $\tau$. The case.
-2. $\varepsilon_{\mathrm{dfm}}\tau=\tfrac14$: $\kappa=(-3+1)/(1+1)=-1$. The tie is at $4\varepsilon_{\mathrm{dfm}}\tau=1$, and its ratio is $(\tau-3)/(\tau+1)$, which is not a constant.
-3. $\varepsilon_{\mathrm{dfm}}\tau\to\infty$: $\kappa\to1$. The trace structure's dominance, where the four masses become equal and the ratio is one.
-4. $\kappa=0$ at $\varepsilon_{\mathrm{dfm}}\tau=\tfrac34$: the crossing where the heavy line becomes massless.
+1. $\varepsilon=0$: $\kappa=-3$ for every $\tau$. The case.
+2. $\varepsilon\tau=\tfrac14$: $\kappa=(-3+1)/(1+1)=-1$. The tie is at $4\varepsilon\tau=1$, and its ratio is $(\tau-3)/(\tau+1)$, which is not a constant.
+3. $\varepsilon\tau\to\infty$: $\kappa\to1$. The trace structure's dominance, where the four masses become equal and the ratio is one.
+4. $\kappa=0$ at $\varepsilon\tau=\tfrac34$: the crossing where the heavy line becomes massless.
 
 **What the limits say.** The family interpolates between a fixed ratio $-3$ and a fixed ratio $+1$, passing through $-1$ at the tie's line and through zero. The case is the only point of the family where $\kappa$ is independent of $\tau$ *and* negative; the trace limit is independent of $\tau$ and positive.
 
-**The discontinuity, stated precisely.** $\partial\kappa/\partial\tau=16\varepsilon_{\mathrm{dfm}}/(4\varepsilon_{\mathrm{dfm}}\tau+1)^{2}$ at fixed $\varepsilon_{\mathrm{dfm}}$, which is zero at $\varepsilon_{\mathrm{dfm}}=0$ for every $\tau$ and nonzero for every $\varepsilon_{\mathrm{dfm}}\neq0$. So the function is continuous in $\varepsilon_{\mathrm{dfm}}$ at fixed $\tau$ and its *derivative in $\tau$* is discontinuous in $\varepsilon_{\mathrm{dfm}}$ at $\varepsilon_{\mathrm{dfm}}=0$. That is the sense in which the case is a singular point of the family, and it is a different sense from a singularity of $\kappa$ itself.
+**The discontinuity, stated precisely.** $\partial\kappa/\partial\tau=16\varepsilon/(4\varepsilon\tau+1)^{2}$ at fixed $\varepsilon$, which is zero at $\varepsilon=0$ for every $\tau$ and nonzero for every $\varepsilon\neq0$. So the function is continuous in $\varepsilon$ at fixed $\tau$ and its *derivative in $\tau$* is discontinuous in $\varepsilon$ at $\varepsilon=0$. That is the sense in which the case is a singular point of the family, and it is a different sense from a singularity of $\kappa$ itself.
 
 ## The Cost of the Branch Not Taken, Counted
 
@@ -138,20 +138,20 @@ which is $-3$ at $\varepsilon_{\mathrm{dfm}}=0$ for every $\tau$ and moves with 
 3. The case's matrix is $y\Xi_{0}$; the difference from the tie's is $\tfrac{y}{4}(\operatorname{tr}\Xi)\mathbb 1$.
 4. The bare mass is excluded by the census's boundary condition, not by a numerical accident.
 5. The below-$\mathrm{VR}$ sector is a different phase with a different parameter count.
-6. The deformation's ratio is $(4\varepsilon_{\mathrm{dfm}}\tau-3)/(4\varepsilon_{\mathrm{dfm}}\tau+1)$, equal to $-3$ at $\varepsilon_{\mathrm{dfm}}=0$ for every $\tau$.
-7. The $\tau$-dependence switches on discontinuously at $\varepsilon_{\mathrm{dfm}}=0$.
+6. The deformation's ratio is $(4\varepsilon\tau-3)/(4\varepsilon\tau+1)$, equal to $-3$ at $\varepsilon=0$ for every $\tau$.
+7. The $\tau$-dependence switches on discontinuously at $\varepsilon=0$.
 8. The one-matrix model is the tie's operator and would remove the case's fixed number.
 
 ## Summary
 
-Four objects sit next to this case. The trace-Yukawa leaf is the complementary singlet; the tie is the parent's coefficient relation at which the two rows combine; the bare fermion mass is the same operator type with a constant and is excluded by the census; the below-$\mathrm{VR}$ Yukawa sector is the low-energy construction that makes the case's number conditional. One deformation class connects the case to the tie: adding $\varepsilon_{\mathrm{dfm}}(\operatorname{tr}\Xi)\bar\xi\xi$ makes the ratio $(4\varepsilon_{\mathrm{dfm}}\tau-3)/(4\varepsilon_{\mathrm{dfm}}\tau+1)$, continuous in $\varepsilon_{\mathrm{dfm}}$ but with a discontinuity in its $\tau$-dependence exactly at $\varepsilon_{\mathrm{dfm}}=0$. The branch not taken is the one-matrix model, which is consistent, is the tie's operator, and is the branch in which the category's fixed number could not exist.
+Four objects sit next to this case. The trace-Yukawa leaf is the complementary singlet; the tie is the parent's coefficient relation at which the two rows combine; the bare fermion mass is the same operator type with a constant and is excluded by the census; the below-$\mathrm{VR}$ Yukawa sector is the low-energy construction that makes the case's number conditional. One deformation class connects the case to the tie: adding $\varepsilon(\operatorname{tr}\Xi)\bar\xi\xi$ makes the ratio $(4\varepsilon\tau-3)/(4\varepsilon\tau+1)$, continuous in $\varepsilon$ but with a discontinuity in its $\tau$-dependence exactly at $\varepsilon=0$. The branch not taken is the one-matrix model, which is consistent, is the tie's operator, and is the branch in which the category's fixed number could not exist.
 
 ## Summary of Notation
 
 | symbol | meaning |
 | --- | --- |
-| $\varepsilon_{\mathrm{dfm}}$ | $y'/y$, the deformation parameter |
-| $\kappa(\tau,\varepsilon_{\mathrm{dfm}})$ | $(4\varepsilon_{\mathrm{dfm}}\tau-3)/(4\varepsilon_{\mathrm{dfm}}\tau+1)$ |
+| $\varepsilon$ | $y'/y$, the deformation parameter |
+| $\kappa(\tau,\varepsilon)$ | $(4\varepsilon\tau-3)/(4\varepsilon\tau+1)$ |
 | bare mass | $m\bar\xi\xi$, excluded by the census |
 | one-matrix model | $y\bar\xi\Xi\xi$, the branch not taken |
 

@@ -39,7 +39,7 @@ the flatness holds.
 ### 3. The distinction
 
 - Symmetry-protected flatness is not lifted by the potential: its curvature vanishes at every order.
-- Tuned flatness is lifted at one loop, and the lifting — $A(\mathsf U_{\mathrm{dir}})$, $B(\mathsf U_{\mathrm{dir}})$ — is what this category computes.
+- Tuned flatness is lifted at one loop, and the lifting — $A(\hat U)$, $B(\hat U)$ — is what this category computes.
 - This case adds a third kind: flat by *degree*. The potential is a degree-four form, so all sixteen directions share
   the scaling degeneracy, and the sibling's "one massive spectator" is gone. It is a tuning of both masses at once,
   which is the case's definition.
@@ -52,7 +52,7 @@ phrase and not a structure.
 
 ### 5. The open question
 
-Which direction the loop selects, and at what scale, needs $f(\mathsf U_{\mathrm{dir}})$, $A(\mathsf U_{\mathrm{dir}})$, $B(\mathsf U_{\mathrm{dir}})$ evaluated on the
+Which direction the loop selects, and at what scale, needs $f(\hat U)$, $A(\hat U)$, $B(\hat U)$ evaluated on the
 bounded cone and $A\phi_{*}^{4}$ compared. The deletions do not determine it, the sibling leaves it open too, and the
 article ends there rather than claiming a direction.
 

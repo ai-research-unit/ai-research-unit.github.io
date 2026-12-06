@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The word has four factors, the algebra has three independent bilinears, and the whole observable content of the fluid is that mismatch. The bilinears of the complete polar decomposition are the current, the spin and the quaternionic norm. The current is $\rho_{\mathrm{num}}\tilde V_{\Phi}$ and it reads the scale and the boost. The spin is $\rho_{\mathrm{num}}\frac{h}{4\pi}i\vec u_s$ and it reads the scale and the rotor. The norm is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ and it reads the scale and the phase. Each reads two of the four factors, none reads three, and between them they read all four exactly once except for the scale, which appears in all three.
+The word has four factors, the algebra has three independent bilinears, and the whole observable content of the fluid is that mismatch. The bilinears of the complete polar decomposition are the current, the spin and the quaternionic norm. The current is $\rho_{\mathrm{num}}\tilde V_{\Phi}$ and it reads the scale and the boost. The spin is $\rho_{\mathrm{num}}\frac{h}{4\pi}i\hat s$ and it reads the scale and the rotor. The norm is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ and it reads the scale and the phase. Each reads two of the four factors, none reads three, and between them they read all four exactly once except for the scale, which appears in all three.
 
 The phase and the spin therefore never meet in one bilinear. That sentence is the structural fact of this article. A current cannot carry spin information and a spin cannot carry phase information, not because the field is arranged that way but because the two factors are of types that no single quadratic product can reach at once. The algebra's own candidate for a current, $i\tilde\Xi\tilde\Xi^{*}$, does not repair this: it cancels the rotor and keeps the boost, so it is a second reading of the same two factors with the spatial part reversed.
 
@@ -26,9 +26,9 @@ $$
 \qquad
 \tilde V_{\Phi}=ic\,\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
-\tilde S_{\Psi}=\rho_{\mathrm{num}}\,\frac{h}{4\pi}\,i\,\vec u_s,
+\tilde S_{\Psi}=\rho_{\mathrm{num}}\,\frac{h}{4\pi}\,i\,\hat s,
 \qquad
-\vec u_s=\tilde u_{\mathrm r}\,\vec e_z\,\tilde u_{\mathrm r}^{\natural},
+\hat s=\tilde u_{\mathrm r}\,\vec e_z\,\tilde u_{\mathrm r}^{\natural},
 \qquad
 \langle\tilde\Xi\rangle_{\natural}=\rho_{\mathrm{num}}\,e^{2i\theta_{\mathrm{pha}}}.
 $$
@@ -53,11 +53,11 @@ so the current is a timelike element of fixed square and the density is its modu
 
 ### The Spin Reads the Scale and the Rotor
 
-The spin is invariant under the phase and under the boost. The spin direction $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ is built from the rotor alone, so no boost enters it; and the density carries no central factor, so no phase enters it. On the generic element above, $\vec u_s=0.932039\,\vec e_x+0.362358\,\vec e_z$ with $\vec u_s\cdot\vec u_s=1$ and $\vec u_s^{2}=-e_t$, and neither number moves when the phase or the rapidity is changed.
+The spin is invariant under the phase and under the boost. The spin direction $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ is built from the rotor alone, so no boost enters it; and the density carries no central factor, so no phase enters it. On the generic element above, $\hat s=0.932039\,\vec e_x+0.362358\,\vec e_z$ with $\hat s\cdot\hat s=1$ and $\hat s^{2}=-e_t$, and neither number moves when the phase or the rapidity is changed.
 
-The spin direction is a unit vector and the element that carries it is Hermitian. The product $\rho_{\mathrm{num}}\frac{h}{4\pi}i\vec u_s$ has a real scalar part only if $\vec u_s$ has none, which it does not, and its three vector coefficients are purely imaginary, so the spin element lies in the informational sector. That is the same placement as the energy–flux element of [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), and it is forced by the single $i$ in the definition.
+The spin direction is a unit vector and the element that carries it is Hermitian. The product $\rho_{\mathrm{num}}\frac{h}{4\pi}i\hat s$ has a real scalar part only if $\hat s$ has none, which it does not, and its three vector coefficients are purely imaginary, so the spin element lies in the informational sector. That is the same placement as the energy–flux element of [The Quantum Stress Tensor of the Biquaternion Scalar Field](stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.html), and it is forced by the single $i$ in the definition.
 
-Two of the rotor's three parameters reach the spin and one does not. The rotor is an angle and an axis. The spin direction is the image of the declared axis, so it is a unit vector with two parameters; the third, the rotation about the spin direction itself, leaves $\vec u_s$ fixed. The rotation about the spin's own axis is the one motion the spin bilinear cannot see, and it is the same motion that the torque of [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html) leaves sourceless.
+Two of the rotor's three parameters reach the spin and one does not. The rotor is an angle and an axis. The spin direction is the image of the declared axis, so it is a unit vector with two parameters; the third, the rotation about the spin direction itself, leaves $\hat s$ fixed. The rotation about the spin's own axis is the one motion the spin bilinear cannot see, and it is the same motion that the torque of [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html) leaves sourceless.
 
 ### The Norm Reads the Scale and the Phase
 
@@ -139,7 +139,7 @@ The table of types is the content of the display. Four terms, four types, and no
 
 This is the precise sense in which the four brackets are underdetermined. The equation constrains the four brackets jointly. No bilinear of the field returns one bracket in isolation, so no bilinear can be used to eliminate one in favour of the others. The underdetermination is the spin-half fluid's, not the algebra's: it is the same freedom that the tensor formulations close by adding a subsidiary condition, and [The Spin-Half Fluid and the Takabayasi Correspondence](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-spin-half-fluid-and-the-takabayasi-correspondence.html) records how Takabayasi closes it.
 
-The scalar case has two brackets and closes. With the boost at $e_t$ and the rotor at $\varepsilon_{\mathrm{wrd}} e_t$ the third and fourth brackets vanish, and what remains is the scale and the phase. The one complex equation separates into two real equations, a continuity equation and an energy equation, and the separation is exact because two real equations for two real functions is a determined system. That is why the scalar fluid of this reading is a closed fluid physics and the spinor fluid is not.
+The scalar case has two brackets and closes. With the boost at $e_t$ and the rotor at $\varepsilon e_t$ the third and fourth brackets vanish, and what remains is the scale and the phase. The one complex equation separates into two real equations, a continuity equation and an energy equation, and the separation is exact because two real equations for two real functions is a determined system. That is why the scalar fluid of this reading is a closed fluid physics and the spinor fluid is not.
 
 ## What the Bilinears Signify
 
@@ -176,11 +176,11 @@ The derivative of the word separates into four brackets of four types, and the b
 | $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | Phase; the range that makes the norm's argument injective |
 | $\theta_{\mathrm{rpd}}$, $\vec u_{\mathrm b}$, $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Rapidity, boost axis, Lorentz factor |
 | $\theta_{\mathrm{axr}}$, $\vec u_{\mathrm r}$ | Rotor angle and axis |
-| $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
+| $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\langle\tilde Q\rangle_{\natural}$, $\tilde Q^{*}$ | Quaternionic norm and star conjugation |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | Current |
 | $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity |
-| $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{h}{4\pi}i\vec u_s$ | Spin element |
+| $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{h}{4\pi}i\hat s$ | Spin element |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | Modulus of the norm |
 | $\tilde\nabla_\Phi$ | Algebra's derivative, $-ie_t\partial_{r'_{t}}+\vec\nabla_\Phi$ |
 

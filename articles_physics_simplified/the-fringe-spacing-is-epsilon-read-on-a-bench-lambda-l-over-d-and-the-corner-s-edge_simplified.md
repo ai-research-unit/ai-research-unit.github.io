@@ -1,17 +1,17 @@
-# __The Fringe Spacing Is $\varepsilon_{\mathrm{ad}}$ Read on a Bench: $\lambda L/d$ and the Corner's Edge__
+# __The Fringe Spacing Is $\varepsilon$ Read on a Bench: $\lambda L/d$ and the Corner's Edge__
 
 ----> <a href="../articles_physics/the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** The eikonal parameter is $\varepsilon_{\mathrm{ad}}=\lambda_\Phi/(2\pi L)$, a theory wavelength over an apparatus length. Young's fringe spacing is $\Delta y=\lambda L/d$, which equals $(2\pi L^{2}/d)\varepsilon_{\mathrm{ad}}$: the same ratio read in the detector. The corner is exact exactly when the fringes are unresolved, so its error is measurable and its edge is in the apparatus.
+**Claim.** The eikonal parameter is $\varepsilon=\lambda_\Phi/(2\pi L)$, a theory wavelength over an apparatus length. Young's fringe spacing is $\Delta y=\lambda L/d$, which equals $(2\pi L^{2}/d)\varepsilon$: the same ratio read in the detector. The corner is exact exactly when the fringes are unresolved, so its error is measurable and its edge is in the apparatus.
 
 $$
 \boxed{\;
-\varepsilon_{\mathrm{ad}}=\frac{\lambda_\Phi}{2\pi L}=8\times10^{-8},
+\varepsilon=\frac{\lambda_\Phi}{2\pi L}=8\times10^{-8},
 \qquad
 \Delta y=\frac{\lambda L}{d}=0.5\ \mathrm{mm},
 \qquad
-\Delta y=\frac{2\pi L^{2}}{d}\,\varepsilon_{\mathrm{ad}}
+\Delta y=\frac{2\pi L^{2}}{d}\,\varepsilon
 \;}
 $$
 
@@ -19,7 +19,7 @@ $$
 
 ### 1. The parameter on a bench
 
-For green light at $500$ nm and a one-metre apparatus, $\varepsilon_{\mathrm{ad}}=5\times10^{-7}/(2\pi)=8\times10^{-8}$ .
+For green light at $500$ nm and a one-metre apparatus, $\varepsilon=5\times10^{-7}/(2\pi)=8\times10^{-8}$ .
 The phase changes by $8\times10^{-8}$ of a cycle over the apparatus, and the corner is excellent. The bench
 does not work at every scale: a $100$ eV electron has $\lambda=0.12$ nm and its fringes are $120$ nm apart,
 so the apparatus shrinks as the carrier gets heavier while the parameter falls by four orders.
@@ -30,24 +30,24 @@ Slits separated by $d$ at distance $L$ give $\Delta y=\lambda L/d$. For $\lambda
 
 ### 3. The same ratio
 
-Substituting $\lambda=2\pi L\varepsilon_{\mathrm{ad}}$ gives $\Delta y=(2\pi L^{2}/d)\varepsilon_{\mathrm{ad}}$. The spacing is the corner's parameter times a purely geometric factor, which is what "read on a bench" means.
+Substituting $\lambda=2\pi L\varepsilon$ gives $\Delta y=(2\pi L^{2}/d)\varepsilon$. The spacing is the corner's parameter times a purely geometric factor, which is what "read on a bench" means.
 
 ### 4. Exact when the fringes are unresolved
 
 The eikonal is ray optics, and ray optics is exact when the fringes are too fine for the detector. As
-$\varepsilon_{\mathrm{ad}}\to0$, $\Delta y\to0$ and the detector sees uniform intensity. The corner's error is the fringe
+$\varepsilon\to0$, $\Delta y\to0$ and the detector sees uniform intensity. The corner's error is the fringe
 spacing itself. Sending $d\to\infty$ also removes the fringes but turns no corner: the eikonal limit is
 $\lambda\to0$ at fixed geometry, and the other limit deletes the interference instead of resolving it.
 
 ### 5. The edge is a resolution
 
-The criterion is $\Delta y<\delta y$, so $\varepsilon_{\mathrm{ad}}<d\,\delta y/(2\pi L^{2})$. For $d=1$ mm,
+The criterion is $\Delta y<\delta y$, so $\varepsilon<d\,\delta y/(2\pi L^{2})$. For $d=1$ mm,
 $\delta y=10$ $\mu$ m and $L=1$ m, the bound is $1.6\times10^{-9}$. The bench's $8\times10^{-8}$ is above
-it, so the fringes are seen. The apparatus has its own $\varepsilon_{\mathrm{ad}}$ : a mirror flat to $\lambda/10$ is a
+it, so the fringes are seen. The apparatus has its own $\varepsilon$ : a mirror flat to $\lambda/10$ is a
 wave-optics object, so the corner is exact only where the bench's imperfections are smaller than the
 wavelength.
 
-| regime | $\varepsilon_{\mathrm{ad}}$ | $\Delta y$ at $L=1$ m, $d=1$ mm | what is seen |
+| regime | $\varepsilon$ | $\Delta y$ at $L=1$ m, $d=1$ mm | what is seen |
 |---|---|---|---|
 | ray exact | $8\times10^{-11}$ | $0.5$ $\mu$m | unresolved |
 | marginal | $1.6\times10^{-9}$ | $10$ $\mu$m | at the limit |
@@ -55,24 +55,24 @@ wavelength.
 
 ### 6. A fringe count measures the corner
 
-Across a detector of width $W$ the count is $N=Wd/(2\pi L^{2}\varepsilon_{\mathrm{ad}})$. Twenty fringes give $\varepsilon_{\mathrm{ad}}$ to five per cent; a thousand give a tenth of a per cent. The measurement's precision is the fringe count.
+Across a detector of width $W$ the count is $N=Wd/(2\pi L^{2}\varepsilon)$. Twenty fringes give $\varepsilon$ to five per cent; a thousand give a tenth of a per cent. The measurement's precision is the fringe count.
 
 ### 7. The refusal
 
-The corner refuses "the spacing is the parameter" (it is the parameter times $2\pi L^{2}/d$), refuses "the edge is fundamental" (a better detector moves it), and refuses "small $\varepsilon_{\mathrm{ad}}$ means no fringes" (it means fine fringes).
+The corner refuses "the spacing is the parameter" (it is the parameter times $2\pi L^{2}/d$), refuses "the edge is fundamental" (a better detector moves it), and refuses "small $\varepsilon$ means no fringes" (it means fine fringes).
 
 ## What Is Not Claimed
 
 - It does not derive the double-slit pattern; it prices the eikonal parameter on a bench.
-- It does not claim the fringe spacing equals $\varepsilon_{\mathrm{ad}}$; it is $\varepsilon_{\mathrm{ad}}$ times a geometric factor.
+- It does not claim the fringe spacing equals $\varepsilon$; it is $\varepsilon$ times a geometric factor.
 - It does not claim the edge is fundamental; the edge is the detector's resolution.
-- It does not claim small $\varepsilon_{\mathrm{ad}}$ removes the fringes; it makes them unresolvable.
+- It does not claim small $\varepsilon$ removes the fringes; it makes them unresolvable.
 
 ## Five-Sentence Summary
 
-1. The eikonal parameter is $\varepsilon_{\mathrm{ad}}=\lambda_\Phi/(2\pi L)=8\times10^{-8}$ for a metre-long bench.
+1. The eikonal parameter is $\varepsilon=\lambda_\Phi/(2\pi L)=8\times10^{-8}$ for a metre-long bench.
 2. Young's spacing is $\Delta y=\lambda L/d=0.5$ mm.
-3. The two are related by $\Delta y=(2\pi L^{2}/d)\varepsilon_{\mathrm{ad}}$.
+3. The two are related by $\Delta y=(2\pi L^{2}/d)\varepsilon$.
 4. The corner is exact when the spacing is below the detector's resolution.
 5. The fringe count measures both the spacing and the corner's error.
 

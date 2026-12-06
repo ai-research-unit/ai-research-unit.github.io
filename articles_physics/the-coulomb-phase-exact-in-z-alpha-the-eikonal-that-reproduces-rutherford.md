@@ -11,8 +11,8 @@ logarithm, and its exponential is a power of the impact parameter. The article a
 approximate, and where the two meet.
 
 **The claim.** The Coulomb eikonal phase is $\chi(b)=2\eta\ln(b_0/b)$ with $\eta=Z\alpha/v$, exact in $Z\alpha$ at leading order in
-$\varepsilon_{\mathrm{ad}}$: the exponentiated amplitude sums every power of $Z\alpha$ and reproduces the Rutherford cross
-section. The approximation is the eikonal's, in $\varepsilon_{\mathrm{ad}}$, and its error is a power of $\varepsilon_{\mathrm{ad}}$ with a
+$\varepsilon$: the exponentiated amplitude sums every power of $Z\alpha$ and reproduces the Rutherford cross
+section. The approximation is the eikonal's, in $\varepsilon$, and its error is a power of $\varepsilon$ with a
 $Z\alpha$ coefficient.
 
 **The answer.**
@@ -36,7 +36,7 @@ the structure.
 
 **Standing.** The charge is $Ze$ for the target and $e$ for the projectile, $Z\alpha=7.3\times10^{-3}$, the momentum
 transfer is $q=2p\sin(\theta/2)$, and the phase's reference length is $b_0$. The eikonal's parameter is
-$\varepsilon_{\mathrm{ad}}=1/(pb)$, and the Rutherford formula is quoted with $m$ the projectile's mass and $v$ its speed.
+$\varepsilon=1/(pb)$, and the Rutherford formula is quoted with $m$ the projectile's mass and $v$ its speed.
 
 ## The Solutions
 
@@ -52,7 +52,7 @@ $\chi(b)=2\eta\ln(b_0/b)$ with $\eta=Z\alpha/v$ — the $1/v$ is the definition'
 constant. The logarithm is the Coulomb potential's: a $1/r$ potential has no scale, so its integral can only be
 logarithmic. For the corner's carrier $v\to c$ and $\eta\to Z\alpha$, which is the value quoted in the box; the
 $1/v$ is kept because it is the same ratio the short-wavelength parameter carries,
-$\varepsilon_{\mathrm{ad}}=Z\alpha c/(\gamma v)$.
+$\varepsilon=Z\alpha c/(\gamma v)$.
 
 **Why only $1/r$.** The phase's Fourier transform is a power, $(b_0/b)^{4i\eta}\to q^{-2-4i\eta}$, only because
 the phase is a single logarithm of $b$. A screened or a Yukawa potential has a phase that is not a pure logarithm,
@@ -63,7 +63,7 @@ accident the article's title names.
 **Why the phase is exact in $Z\alpha$.** The phase is linear in the potential and the amplitude is its exponential.
 Expanding the exponential gives the Born series, and each term is a ladder of exchanges; the exponential sums them
 all. Nothing in the sum is truncated in $Z\alpha$: the exactness is the exactness of $e^{i\chi}$, and the only
-truncation is in $\varepsilon_{\mathrm{ad}}$.
+truncation is in $\varepsilon$.
 
 **The amplitude.** The eikonal amplitude is the two-dimensional Fourier transform of $e^{2i\chi}-1$, and the power
 law $(b_0/b)^{4i\eta}$ transforms to a power of $q$. The power is $q^{-2-4i\eta}$, whose modulus squared is
@@ -74,10 +74,10 @@ the modulus.
 $\exp(-4iZ\alpha\ln q)$, which is the Coulomb phase's observable residue. It does not change the cross section; it
 changes the interference with other amplitudes, and it is measured in the asymmetry of the interference pattern.
 
-**The remainder.** The eikonal's next order is a power of $\varepsilon_{\mathrm{ad}}$ with a coefficient that, for the Coulomb
+**The remainder.** The eikonal's next order is a power of $\varepsilon$ with a coefficient that, for the Coulomb
 potential, is $Z\alpha$: the Coulomb parameter multiplies the expansion parameter because the potential is long-ranged
 and its corrections accumulate. That product is the corner's remainder, $Z\alpha=7.3\times10^{-3}$ relative at
-$\varepsilon_{\mathrm{ad}}\sim1$.
+$\varepsilon\sim1$.
 
 ## The Chain
 
@@ -89,11 +89,11 @@ The chain from the density to Rutherford has three links, and the middle one is 
 Fourier transform gives the cross section. The chain's middle link is the only approximation.
 
 **The observable.** The cross section's modulus is Rutherford's; its phase is the Coulomb logarithm's. The chain's
-end is exact in $Z\alpha$ and approximate in $\varepsilon_{\mathrm{ad}}$.
+end is exact in $Z\alpha$ and approximate in $\varepsilon$.
 
 **The chain's check.** The eikonal's Rutherford result agrees with the exact Coulomb partial-wave sum in the
 high-energy limit, and the agreement is the check that the exponentiation is right. The exact sum's corrections are
-the $\varepsilon_{\mathrm{ad}}$ expansion's, and the eikonal captures the leading term of each partial wave.
+the $\varepsilon$ expansion's, and the eikonal captures the leading term of each partial wave.
 
 ## The Regulator and the Subtraction
 
@@ -137,8 +137,8 @@ The application is the classical orbit's reconstruction.
 the deviation from Rutherford at large $q$ measures the target's radius. The application is the corner's and the
 radius is the input it cannot supply, as the proton-radius article states.
 
-**The limit.** The eikonal is valid for $Z\alpha\ll1$ at $\varepsilon_{\mathrm{ad}}$ of order one, and for $Z\alpha$ of order one
-at $\varepsilon_{\mathrm{ad}}\ll1$: the two small parameters can trade. For a heavy nucleus at moderate energy neither is small,
+**The limit.** The eikonal is valid for $Z\alpha\ll1$ at $\varepsilon$ of order one, and for $Z\alpha$ of order one
+at $\varepsilon\ll1$: the two small parameters can trade. For a heavy nucleus at moderate energy neither is small,
 and the eikonal fails. The article states the trade because it is the region where the remainder's $Z\alpha$
 coefficient is not small.
 
@@ -150,7 +150,7 @@ successive exchanges do not obstruct one another at small wavelength.
 
 **The cross section's shape.** The squared amplitude gives $\mathrm d\sigma/\mathrm d\Omega$ equal to the Rutherford
 formula, with the phase cancelling from the modulus. The cross section is therefore the corner's, and it is exact in
-$Z\alpha$ at fixed $\varepsilon_{\mathrm{ad}}$.
+$Z\alpha$ at fixed $\varepsilon$.
 
 **The interference the phase produces.** In a two-path arrangement the phase difference $2\eta\ln(b_0/b)$ shifts the
 fringes, and the shift is measurable. The phase is therefore not a gauge artefact: it is the observable's argument,
@@ -172,7 +172,7 @@ eikonal by a spin-dependent factor.
 
 **The deformation to include recoil.** Keeping the target's recoil makes the potential momentum-dependent and the
 exponentiation approximate. The deformation's first effect is of order $m_e/M$, which for a proton target is
-$5.4\times10^{-4}$, and it is larger than the corner's $\varepsilon_{\mathrm{ad}}^{2}$ error for atomic beams.
+$5.4\times10^{-4}$, and it is larger than the corner's $\varepsilon^{2}$ error for atomic beams.
 
 **The branch not taken.** One could solve the Dirac equation exactly in the Coulomb field and read the phase from the
 exact solution. That branch gives the same phase at small wavelength and loses the exponentiated form, which is why
@@ -186,8 +186,8 @@ parameters. The phase is therefore not small even when $Z\alpha$ is, which is wh
 probability. Its content is the interference it produces between paths, and that content is measurable in a
 two-slit arrangement and in the deflection of a wave packet.
 
-**The exactness's boundary.** The phase is exact in $Z\alpha$ and approximate in $\varepsilon_{\mathrm{ad}}$, and the two
-parameters are independent: a fast electron in a strong field has a large $Z\alpha$ and a small $\varepsilon_{\mathrm{ad}}$, and
+**The exactness's boundary.** The phase is exact in $Z\alpha$ and approximate in $\varepsilon$, and the two
+parameters are independent: a fast electron in a strong field has a large $Z\alpha$ and a small $\varepsilon$, and
 the eikonal's accuracy is then set by the second alone.
 
 **The eikonal's two approximations.** The straight-line trajectory assumes the deflection is small, and the
@@ -209,18 +209,18 @@ and it is why the article treats the phase as an observable and not as a calcula
 7. The cross section. $(\mathrm d\sigma/\mathrm d\Omega)=(2Z\alpha m/q^{2})^{2}$.
 8. The deflection. $\theta=-(1/p)\mathrm d\chi/\mathrm db=2\eta/(pb)=2Z\alpha/(mv^{2}b)$.
 9. The exactness. In $Z\alpha$; the exponential sums the Born series.
-10. The approximation. In $\varepsilon_{\mathrm{ad}}=1/(pb)$.
-11. The remainder. A power of $\varepsilon_{\mathrm{ad}}$ with a $Z\alpha=7.3\times10^{-3}$ coefficient.
+10. The approximation. In $\varepsilon=1/(pb)$.
+11. The remainder. A power of $\varepsilon$ with a $Z\alpha=7.3\times10^{-3}$ coefficient.
 12. The phase's residue. $\exp(-4iZ\alpha\ln q)$, invisible in the modulus.
 13. The interference. The phase's observable.
 14. The form factor. The extended charge's deviation from Rutherford.
-15. The trade. $Z\alpha\ll1$ at $\varepsilon_{\mathrm{ad}}\sim1$ against $Z\alpha\sim1$ at $\varepsilon_{\mathrm{ad}}\ll1$.
+15. The trade. $Z\alpha\ll1$ at $\varepsilon\sim1$ against $Z\alpha\sim1$ at $\varepsilon\ll1$.
 
 ## Summary
 
 The Coulomb eikonal phase is a logarithm, its exponential is a power of the impact parameter, and its Fourier
-transform is Rutherford. The phase is exact in $Z\alpha$ and approximate in $\varepsilon_{\mathrm{ad}}$, and the remainder is a
-power of $\varepsilon_{\mathrm{ad}}$ with a $Z\alpha$ coefficient.
+transform is Rutherford. The phase is exact in $Z\alpha$ and approximate in $\varepsilon$, and the remainder is a
+power of $\varepsilon$ with a $Z\alpha$ coefficient.
 
 | quantity | expression |
 |---|---|
@@ -229,8 +229,8 @@ power of $\varepsilon_{\mathrm{ad}}$ with a $Z\alpha$ coefficient.
 | amplitude's power | $q^{-2-4iZ\alpha}$ |
 | cross section | $(2Z\alpha m/q^{2})^{2}$ |
 | exact in | $Z\alpha$ |
-| approximate in | $\varepsilon_{\mathrm{ad}}=1/(pb)$ |
-| remainder | $\varepsilon_{\mathrm{ad}}^{n}\times Z\alpha$ |
+| approximate in | $\varepsilon=1/(pb)$ |
+| remainder | $\varepsilon^{n}\times Z\alpha$ |
 
 The article's point is that the corner's two small parameters can trade, and that the Coulomb potential is the one
 case where the trade is visible in closed form.
@@ -244,7 +244,7 @@ case where the trade is visible in closed form.
 | $b$ | the impact parameter |
 | $b_0$ | the phase's reference length |
 | $q$ | the momentum transfer, $2p\sin(\theta/2)$ |
-| $\varepsilon_{\mathrm{ad}}$ | the eikonal parameter, $1/(pb)$ |
+| $\varepsilon$ | the eikonal parameter, $1/(pb)$ |
 | Rutherford | $(2Z\alpha m/q^{2})^{2}$ |
 
 ## Further Reading

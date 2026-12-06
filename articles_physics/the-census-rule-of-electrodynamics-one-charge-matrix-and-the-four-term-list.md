@@ -34,7 +34,7 @@ dimension four — the effective theory's truncation is a choice of order, not a
 values of the coefficients it counts. A census counts citizens; it does not weigh them.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, the charge is $ϙ$
+metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$
 with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through the angle $\theta=2\pi S/h$.
 
 ## The Rule in Four Steps

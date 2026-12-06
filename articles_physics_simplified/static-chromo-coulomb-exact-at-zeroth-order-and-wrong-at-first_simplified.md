@@ -15,7 +15,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 3, the composite |
-| coordinates | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ |
+| coordinates | $h/2\pi\to0$, then $v/c\to0$ |
 | term exploited | the static field equation with $f^{abc}$ dropped |
 | number printed | coefficient $7$; $0.149$ per logarithm; errors $0.27$ vs $0.25$ |
 | refused | "the solution" as a name, an ordering of the expansions |

@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 1 again, the classical limit, coordinate $\varepsilon_{\mathrm{cls}}\to0$. The previous article priced the move:
+**The corner.** Corner 1 again, the classical limit, coordinate $h/2\pi\to0$. The previous article priced the move:
 $\alpha_s/\pi=3.75\times10^{-2}$. This one asks what kind of a number that price is, and the answer is that it is a
 weight and never a remainder.
 
@@ -133,7 +133,7 @@ minimal term is $e^{-137}=10^{-59.5}=3\times10^{-60}$. Against this corner's $2\
 $e^{128.5}=10^{55.8}$, so the electromagnetic series is fifty-six orders more accurate at its best than this one is at
 its best. That is the quantitative form of the phrase "the worst classical limit in the corpus".
 
-**The convergent neighbours.** Not every small parameter in the corpus is asymptotic. The $\varepsilon_{\mathrm{cls}}$ expansion of
+**The convergent neighbours.** Not every small parameter in the corpus is asymptotic. The $\varepsilon$ expansion of
 corner 4 is a truncation of a renormalisation-group flow and its terms are not factorial; the $1/N$ expansion of corner
 5 is a counting whose terms are powers of $1/3$ with no factorial growth. Both are small parameters whose truncations
 improve, and this corner is the one where improvement stops.
@@ -186,7 +186,7 @@ corner 6 article is where that distinction is priced.
 
 ## Summary
 
-Corner 1 deletes the $\frac{h}{2\pi}$-order residue of $\tfrac14G^aG^a$ and with it the whole tower behind it, and the tower
+Corner 1 deletes the $\hbar$-order residue of $\tfrac14G^aG^a$ and with it the whole tower behind it, and the tower
 does not converge. The coefficients grow factorially at a rate $b_0$ fixes, so the truncation stops improving at order
 $1/\alpha_s=8.5$ with a smallest term $e^{-1/\alpha_s}=2\times10^{-4}$.
 

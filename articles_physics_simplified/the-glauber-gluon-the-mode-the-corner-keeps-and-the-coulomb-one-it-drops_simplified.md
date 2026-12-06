@@ -15,7 +15,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 4, the short-wavelength limit |
-| coordinate | $\varepsilon_{\mathrm{ad}}=\lambda/(2\pi L)\to0$ |
+| coordinate | $\varepsilon=\lambda/(2\pi L)\to0$ |
 | term exploited | the propagator's virtuality in the corner's kinematics |
 | number printed | $\lambda^4$ against $\lambda^2$; ratio $0.01$ |
 | refused | the Coulomb mode at leading power, the Glauber's corrections, the on-shell reading |

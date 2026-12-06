@@ -6,7 +6,7 @@
 ## Introduction
 
 **The question.** This is the *What the Coefficient Is For* sub-slot of the classical limit, corner 1. The loop
-corner is reached by sending $\varepsilon_{\mathrm{cls}}\to0$ at fixed content, and a loop correction is priced by the coupling the loop
+corner is reached by sending $h/2\pi\to0$ at fixed content, and a loop correction is priced by the coupling the loop
 carries. The content has two gauge groups, so the corner appears to have two prices. Is it two corners, or one corner
 with a divided budget, and which number does a calculation that carries both relics actually quote?
 
@@ -50,7 +50,7 @@ determinant. The determinant is one object. When the quadratic operator is block
 logarithm is a sum of one term per block, and each term carries the coupling of its block. That is the whole origin
 of the two numbers: one determinant, two blocks, two coefficients.
 
-**Why the corner is still one corner.** A corner is a limit, and the limit is taken once. The endpoint is $\varepsilon_{\mathrm{cls}}=0$;
+**Why the corner is still one corner.** A corner is a limit, and the limit is taken once. The endpoint is $h/2\pi=0$;
 nothing is sent to zero sector by sector. What differs between the blocks is the rate at which the expansion
 approaches the endpoint, and that rate is a property of the coupling, not of the coordinate. One coordinate, one
 corner, two rates.

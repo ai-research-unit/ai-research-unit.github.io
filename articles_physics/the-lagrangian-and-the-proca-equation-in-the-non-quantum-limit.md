@@ -12,7 +12,7 @@ $$
 S=\int\mathrm{d}^{4}\varrho\;\Bigl\{\tfrac12\sum_{\imath}\varepsilon_{\imath}\bigl(\partial_{\imath} \varrho\bigr)^{2}-\tfrac124\pi^{2}\nu_m^{2}\varrho^{2}+\text{(the frame's terms)}\Bigr\},
 $$
 
-in the timelike branch's word $\tilde A_\Phi=\varepsilon_{\mathrm{wrd}} i \varrho\tilde U$, with $\varepsilon_{\imath}$ the metric signs of the material sector. The first and second terms are the amplitude's kinetic term and the mass term, and the frame's terms carry the boost's connection.
+in the timelike branch's word $\tilde A_\Phi=\varepsilon i \varrho\tilde U$, with $\varepsilon_{\imath}$ the metric signs of the material sector. The first and second terms are the amplitude's kinetic term and the mass term, and the frame's terms carry the boost's connection.
 
 Why the two terms are the same size, in one line. For a real plane wave $\varrho=\lvert\vec A_0\rvert\lvert\cos(\omega t')\rvert$ with $\omega^{2}-\lvert2\pi\vec\nu_{\Phi}\rvert^{2}=4\pi^{2}\nu_m^{2}$, the kinetic term is $\omega^{2}\varrho^{2}\tan^{2}$ and the mass term is $\nu_m^{2}\varrho^{2}$, so their ratio is $\omega^{2}/\nu_m^{2}$ up to the tangent. The ratio is of order one, so neither term dominates and no truncation of the pair is controlled.
 
@@ -87,7 +87,7 @@ The absence of a quantum potential. With no small parameter there is no term tha
 ## The Variation: Two of Them
 Two variations of one display, and a third for the constraint. The chart's action has an amplitude block with two derivatives, a mass block with none, and the frame's sigma-model term. Varying the amplitude gives an equation with a second derivative and the mass term; varying the frame's angles gives the transport of the boost, which is the article's *What Survives*; varying the connection gives the Lorenz condition.
 
-The boundary term. The amplitude's variation produces one, because its block carries two derivatives; on a region with fixed amplitude on the boundary it vanishes, and on a region that reaches infinity the fall-off kills it. The frame's variation produces none, because the frame enters algebraically through $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$ and through no derivative of its own beyond the covariant one.
+The boundary term. The amplitude's variation produces one, because its block carries two derivatives; on a region with fixed amplitude on the boundary it vanishes, and on a region that reaches infinity the fall-off kills it. The frame's variation produces none, because the frame enters algebraically through $\vec A=-\varrho\sinh\frac{\theta_{\mathrm{rpd}}}{2}\hat u_{\mathrm b}$ and through no derivative of its own beyond the covariant one.
 
 Why the constraint is not a choice. The Lorenz condition is the scalar part of the connection's variation, so it is one of the Euler–Lagrange equations and not a fixing. In the massless limit the same variation gives an identity instead, and that change of status is the article's *The Truncation and Its Error* read from the variation side.
 

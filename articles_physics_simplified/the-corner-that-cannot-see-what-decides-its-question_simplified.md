@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-corner-that-cannot-see-what-decides-its-question.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** In this case the classical limit $\varepsilon_{\mathrm{cls}}\to0$ is asked a question about a loop: does the accidental
+**Claim.** In this case the classical limit $h/2\pi\to0$ is asked a question about a loop: does the accidental
 $\mathrm{O}(16)$ survive? The split between the fifteen and the trace is decided by two terms, a logarithm and
 the gauge coefficient $4g_{4}^{2}$. Neither exists at tree. So the corner deletes both routes to the answer and
 leaves only the quartics' tuning surface, which is the weaker route because the gauge piece cannot be tuned away
@@ -11,7 +11,7 @@ without tuning the gauge coupling. A classical reading overestimates how recover
 the gauge sector's contribution.
 
 $$
-\boxed{\;\varepsilon_{\mathrm{cls}}\to0\ \text{deletes the logarithm and }4g_{4}^{2};\ \text{what remains is the quartic tuning surface, the weaker route.}\;}
+\boxed{\;h/2\pi\to0\ \text{deletes the logarithm and }4g_{4}^{2};\ \text{what remains is the quartic tuning surface, the weaker route.}\;}
 $$
 
 | what the corner can see | what it cannot see |

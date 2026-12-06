@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 3, the composite, after $\varepsilon_{\mathrm{cls}}\to0$ and $v/c\to0$. The corner's trajectory is described by a
+**The corner.** Corner 3, the composite, after $h/2\pi\to0$ and $v/c\to0$. The corner's trajectory is described by a
 force equation and a precession equation, and this article compares the precession's structure with the spin's.
 
 **The term it exploits.** The force on a trajectory from the guidance equation: the colour Lorentz force

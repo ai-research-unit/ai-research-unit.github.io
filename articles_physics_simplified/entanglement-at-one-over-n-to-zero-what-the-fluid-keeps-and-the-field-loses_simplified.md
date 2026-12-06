@@ -25,15 +25,15 @@ parameters.
 
 ### 2. The projection is the polar decomposition
 
-Writing the field as $\sqrt n\,e^{\frac{2\pi i\theta}{h}}$ keeps the modulus and the phase gradient. The phase itself, beyond its gradient, is dropped, and with it everything the phase carried.
+Writing the field as $\sqrt n\,e^{i\theta/\hbar}$ keeps the modulus and the phase gradient. The phase itself, beyond its gradient, is dropped, and with it everything the phase carried.
 
 ### 3. The quantum potential is what is deleted
 
-The Madelung form contains $-\frac{h^{2}}{4\pi^{2}}\nabla^{2}\sqrt n/(2m\sqrt n)$, the term that depends on the curvature of the amplitude. Dropping it gives the classical Euler equations, and the dropped term is the entire non-local part of the dynamics.
+The Madelung form contains $-\hbar^{2}\nabla^{2}\sqrt n/(2m\sqrt n)$, the term that depends on the curvature of the amplitude. Dropping it gives the classical Euler equations, and the dropped term is the entire non-local part of the dynamics.
 
 ### 4. The deleted term is not small in atoms
 
-For a one-dimensional Gaussian of width $\sigma$, the quantum potential at the centre is $\frac{h^{2}}{4\pi^{2}}/(2m\sigma^{2})$. For an electron confined to $1$ Å that is $3.8$ eV, the size of an atomic binding energy.
+For a one-dimensional Gaussian of width $\sigma$, the quantum potential at the centre is $\hbar^{2}/(2m\sigma^{2})$. For an electron confined to $1$ Å that is $3.8$ eV, the size of an atomic binding energy.
 
 ### 5. What correlations survive
 

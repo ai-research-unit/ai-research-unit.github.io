@@ -58,7 +58,7 @@ is a coupling times a structure, so at the endpoint every vertex is exactly zero
 which every resonance is infinitely narrow, and it is a neighbouring object reached by a ray on the other axis, not a
 corner of the six coordinates.
 
-**Why the loop corner is different.** The loop corner sends $\varepsilon_{\mathrm{cls}}\to0$ at fixed couplings. Tree-level decay
+**Why the loop corner is different.** The loop corner sends $h/2\pi\to0$ at fixed couplings. Tree-level decay
 amplitudes are built from couplings and are untouched by that limit. The $Z$ decays to fermion pairs at tree level,
 the top decays to a $W$ and a bottom at tree level, and the Higgs decays to a fermion pair at tree level. Those
 widths survive the loop corner exactly. What the corner deletes is the loop correction to them, not the widths
@@ -188,7 +188,7 @@ parameters, computed at a definite order.
 
 **It refuses an exact narrow-width approximation at the loop corner.** The approximation is exact at the free
 layer, where the width vanishes, and it is accurate at the physical point because the ratios are small. It is not
-exact at $\varepsilon_{\mathrm{cls}}=0$ with couplings fixed, because the tree widths survive that limit.
+exact at $h/2\pi=0$ with couplings fixed, because the tree widths survive that limit.
 
 **It refuses the stronger row claim.** The row says no loop means no decay. The truth is no vertex means no decay.
 The free layer deletes the vertices and the loop corner does not, so the two deletions are different and the article

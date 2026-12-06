@@ -94,7 +94,7 @@ below $M_{\mathrm{VR}}$; above it there is no ratio to project.
 the ray has no length and degenerates to its endpoint. The count is the number of scales that could be held, and it is
 zero.
 
-**Classical relativity.** It is not a separate corner at all: the corpus uses that name for the $\varepsilon_{\mathrm{cls}}\to0$ corner,
+**Classical relativity.** It is not a separate corner at all: the corpus uses that name for the $h/2\pi\to0$ corner,
 which is the first of the nine. The count that keeps it from being a second corner is the number of metrics in the
 phase, and it is zero — the phase is written on flat space, and the metric arrives with the gravitational extension,
 not with the density.
@@ -112,7 +112,7 @@ count is the dimension deficit, and it is zero. This one is not a failure, and t
 | 6 | Knudsen | no distribution function | mean free path over $L$ |
 | 7 | electromagnetic projection | no proper ideal | $\alpha_1/\alpha_2$ |
 | 8 | de-gauging ray | no scale to hold | $g_4v$ at $g_4\to0$ |
-| 9 | classical relativity | no metric | a metric's $\varepsilon_{\mathrm{cls}}\to0$ |
+| 9 | classical relativity | no metric | a metric's $h\to0$ |
 | 10 | critical | $4-d=0$ | $4-d$ |
 
 **What the table is not.** It is not a table of absences, because the third column is a value and the fourth is a
@@ -226,7 +226,7 @@ is what makes the refusal a statement about content rather than a mood.
 | strong coupling | $1/\alpha_4\to0$ | bound | $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$ |
 | mean field | $1/N$ | warning | $25\%$ |
 | derivative cut | $(E/\Lambda)^{2}$ | unpaid remainder | $3.6\times10^{-28}$ at $\Lambda=M_P$ |
-| adiabatic | $\varepsilon_{\mathrm{ad}}=\bar\lambda_C/\lambda$ | duplicate of $v/c$ | $\varepsilon_{\mathrm{ad}}^{2}$ |
+| adiabatic | $\varepsilon=\bar\lambda_C/\lambda$ | duplicate of $v/c$ | $\varepsilon^{2}$ |
 | decoupling | $E/\mu_\Xi$ | symbol | none: $\mu_\Xi$ unvalued |
 | trace mode | $\mu_\Xi/(\mu_\Xi+4\mu_s)$ | symbol | none: a ratio |
 | high temperature | $\mu_\Xi/T$ | symbol | $m_D^{2}\propto g_4^{2}T^{2}$ |

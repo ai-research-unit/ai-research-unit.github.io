@@ -11,7 +11,7 @@ The three choices are independent and each has a literature. The density can be 
 
 None of the three is arbitrary, and that is the article's second point. Each choice is constrained: the density must be the one the conservation law conserves, the split must reproduce the current, and the subsidiary condition must be compatible with the field equation. The freedom is a freedom of parametrisation inside a constraint, not a licence.
 
-The sign $\varepsilon_{\mathrm{nrm}}$ that the polar articles carry looks like a choice and is not one: it is a function of four of the word's parameters, it is $\pm1$ exactly on the degenerate sector, a statement [The Sign ε and the Rigidity Constraint on Σ₁₀](the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html)
+The sign $\varepsilon$ that the polar articles carry looks like a choice and is not one: it is a function of four of the word's parameters, it is $\pm1$ exactly on the degenerate sector, a statement [The Sign ε and the Rigidity Constraint on Σ₁₀](the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html)
 turns into a theorem, and the continuous word does not carry it as data. The last section states this because a reader who has met the sign in the Dirac literature will expect it to be a branch label that a formulation may choose.
 
 ## The Map and the Section
@@ -114,10 +114,10 @@ The other closures are conditions on the spin's transport. A condition of Frenke
 
 ## The Discrete Label
 
-The sign $\varepsilon_{\mathrm{nrm}}=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is a function of four parameters and not an independent datum. Its display is
+The sign $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ is a function of four parameters and not an independent datum. Its display is
 
 $$
-\varepsilon_{\mathrm{nrm}}=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}
+\varepsilon=\cosh\frac{\theta_{\mathrm{rpd}}}{2}\cos\frac{\theta_{\mathrm{axr}}}{2}
 -i\,\kappa\,\sinh\frac{\theta_{\mathrm{rpd}}}{2}\sin\frac{\theta_{\mathrm{axr}}}{2},
 \qquad
 \kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r},
@@ -125,9 +125,9 @@ $$
 
 so it is complex off the orthogonal locus, it vanishes at a rotor angle of a half turn with orthogonal axes, and it is $\pm1$ exactly on the degenerate sector.
 
-A reader who expects a branch label is not wrong, and the label has moved. In the standard spinor treatment the sign of the energy is a label of the solution, carried outside the spinor and chosen by the representation. Here the amplitude is positive and the phase's range is a half turn, so the sign has no separate slot: it appears as the sign of the scalar part relative to the modulus, which is $\varepsilon_{\mathrm{nrm}}$. The word's ranges are what put it there.
+A reader who expects a branch label is not wrong, and the label has moved. In the standard spinor treatment the sign of the energy is a label of the solution, carried outside the spinor and chosen by the representation. Here the amplitude is positive and the phase's range is a half turn, so the sign has no separate slot: it appears as the sign of the scalar part relative to the modulus, which is $\varepsilon$. The word's ranges are what put it there.
 
-The consequence is that the word cannot be "continued" through $\varepsilon_{\mathrm{nrm}}=0$ by a relabelling. A formulation with a signed amplitude would pass through zero and change sign; this one has $\varrho>0$ and the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ never vanishes on the $N$-regular set, so $\varepsilon_{\mathrm{nrm}}$ has no zero to cross. The sign changes only on the locus where $\varepsilon_{\mathrm{nrm}}$ is complex, and there it is not a sign.
+The consequence is that the word cannot be "continued" through $\varepsilon=0$ by a relabelling. A formulation with a signed amplitude would pass through zero and change sign; this one has $\varrho>0$ and the modulus $\varrho\,e^{i\theta_{\mathrm{pha}}}$ never vanishes on the $N$-regular set, so $\varepsilon$ has no zero to cross. The sign changes only on the locus where $\varepsilon$ is complex, and there it is not a sign.
 
 **The article therefore counts three choices and not four.** The density, the split and the subsidiary condition are choices; the sign is derived. That is the whole of the article's answer to the question of how many spin fluids one field admits.
 
@@ -145,9 +145,9 @@ The second objection is that the corpus should have made the choice once and for
 
 ## What Is Established and What Is Interpretation
 
-Established. That the map from parameters to elements is injective on the stated ranges except at $\theta_{\mathrm{rpd}}=0$ and $\theta_{\mathrm{axr}}=0$, where a circle of parameter choices returns one element and the fluid variables are constant on the circle. That the ranges remove the identification $(\varrho,\theta_{\mathrm{pha}})\sim(-\varrho,\theta_{\mathrm{pha}}+\pi)$, checked to $3.55\times10^{-16}$. That the Gordon split is defined up to a total divergence. That the sign $\varepsilon_{\mathrm{nrm}}$ is a function of four parameters.
+Established. That the map from parameters to elements is injective on the stated ranges except at $\theta_{\mathrm{rpd}}=0$ and $\theta_{\mathrm{axr}}=0$, where a circle of parameter choices returns one element and the fluid variables are constant on the circle. That the ranges remove the identification $(\varrho,\theta_{\mathrm{pha}})\sim(-\varrho,\theta_{\mathrm{pha}}+\pi)$, checked to $3.55\times10^{-16}$. That the Gordon split is defined up to a total divergence. That the sign $\varepsilon$ is a function of four parameters.
 
-Interpretation. That the choice of density is a choice of fluid and not a renaming, since the two values $\rho_{\mathrm{num}}$ and $\gamma\rho_{\mathrm{num}}$ obey different equations. That the choice of subsidiary condition is a choice of spin fluid. That the sign's relocation into $\varepsilon_{\mathrm{nrm}}$ is a consequence of the ranges rather than a convention. Each is argued here and none is proved.
+Interpretation. That the choice of density is a choice of fluid and not a renaming, since the two values $\rho_{\mathrm{num}}$ and $\gamma\rho_{\mathrm{num}}$ obey different equations. That the choice of subsidiary condition is a choice of spin fluid. That the sign's relocation into $\varepsilon$ is a consequence of the ranges rather than a convention. Each is argued here and none is proved.
 
 Not claimed. It is not claimed that any of the three choices is better; the corpus has not compared them on a solution. It is not claimed that the fibre structure exhausts the non-uniqueness of the word; only the two degenerate loci are exhibited. It is not claimed that Takabayasi's and Halbwachs–Hillion's readings are equivalent; the corpus has not compared them.
 
@@ -157,7 +157,7 @@ The word is a section of a map from eight parameters to one element. The map is 
 
 The ranges do real work: a signed amplitude would identify $(\varrho,\theta_{\mathrm{pha}})$ with $(-\varrho,\theta_{\mathrm{pha}}+\pi)$, and the corpus's choice of a positive amplitude and a half-turn phase range removes that identification.
 
-On top of the word a fluid needs three choices: which density is conserved, how the current is split into a transport and a bound part, and which subsidiary condition closes the spin's transport. Each choice is constrained and none is forced. The sign $\varepsilon_{\mathrm{nrm}}$ is not a fourth choice; it is a function of four parameters, and it is $\pm1$ only on the degenerate sector.
+On top of the word a fluid needs three choices: which density is conserved, how the current is split into a transport and a bound part, and which subsidiary condition closes the spin's transport. Each choice is constrained and none is forced. The sign $\varepsilon$ is not a fourth choice; it is a function of four parameters, and it is $\pm1$ only on the degenerate sector.
 
 ## Summary of Notation
 
@@ -167,7 +167,7 @@ On top of the word a fluid needs three choices: which density is conserved, how 
 | $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\tfrac{\pi}{2},\tfrac{\pi}{2}]$ | The ranges that make the map injective |
 | $\rho_{\mathrm{num}}=\varrho^{2}$, $\gamma\rho_{\mathrm{num}}$ | Marker density and charge density |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | Modulus of the norm |
-| $\varepsilon_{\mathrm{nrm}}=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Sign, a function of four parameters |
+| $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Sign, a function of four parameters |
 | $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ | Cosine between the two axes |
 | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\Sigma_{\imath\jmath}$ | Spin generator |

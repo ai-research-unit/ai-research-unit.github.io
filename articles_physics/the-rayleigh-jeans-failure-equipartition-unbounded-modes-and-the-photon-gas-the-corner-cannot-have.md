@@ -30,7 +30,7 @@ thermodynamics; it is not the Stefan–Boltzmann law, which is the same mode cou
 it is not a statement that the classical field has no thermodynamics. It is the statement that the corner's
 thermodynamics has no equilibrium, and the diagnosis of where the missing constant sits.
 
-**Standing.** The corner is $\varepsilon_{\mathrm{cls}}\to0$ at fixed $e$ and fixed masses, so the Maxwell field is the classical field
+**Standing.** The corner is $h/2\pi\to0$ at fixed $e$ and fixed masses, so the Maxwell field is the classical field
 of the density and the modes are its normal modes. The mode density $8\pi\nu^{2}/c^{3}$ counts two polarisations
 per wave vector; $k$ is Boltzmann's constant and $T$ the temperature. The classical result is the Rayleigh–Jeans
 law, and the comparison is with $u=aT^{4}$ with $a=7.57\times10^{-16}\ \mathrm{J\,m^{-3}\,K^{-4}}$.
@@ -115,7 +115,7 @@ field is the same in both theories; the counting of its states is not.
 
 **The number of accessible modes.** Setting $h\nu=kT$ gives $\nu=kT/h=6.25\times10^{12}$ Hz at $300$ K. Modes
 below that frequency are classical; modes above it are frozen. The crossover is the whole content of the Planck
-spectrum's peak, and it moves linearly with $T$. A corner that has sent $\varepsilon_{\mathrm{cls}}\to0$ has sent the crossover to
+spectrum's peak, and it moves linearly with $T$. A corner that has sent $h\to0$ has sent the crossover to
 infinity, which is the same statement as the divergence.
 
 ## Neighbouring Objects, Deformations and Branches Not Taken
@@ -161,7 +161,7 @@ which is the sharpest statement of what equipartition alone can deliver.
 
 **The chain's links.** The corner's chain runs from the field element to the stress tensor, from the stress tensor to
 the fluid equations, from the fluid equations to the thermodynamic identities. Each link is a theorem of the classical
-field, and each is exact at $\varepsilon_{\mathrm{cls}}\to0$.
+field, and each is exact at $h/2\pi\to0$.
 
 **Where the chain breaks.** It breaks at the mode sum, which is not a link of the field theory but a statistical
 assumption laid on top of it. Equipartition is the assumption, and it is the only place in the chain where $h$ would

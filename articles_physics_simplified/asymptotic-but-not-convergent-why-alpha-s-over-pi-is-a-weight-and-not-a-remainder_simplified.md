@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/asymptotic-but-not-convergent-why-alpha-s-over-pi-is-a-weight-and-not-a-remainder.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 1, coordinate $\varepsilon_{\mathrm{cls}}$, deletes the whole tower of $\frac{h}{2\pi}$-order corrections behind $-b_0g_s^3/16\pi^2$ in front of $\tfrac14G^aG^a$, and that tower does not converge. The coefficients grow factorially at a rate $b_0$ fixes, so the truncation stops improving at order $1/\alpha_s=8.5$ with a smallest term $e^{-1/\alpha_s}=2\times10^{-4}$. That number is a weight, not a remainder: it says what a loop costs, not what was left out.
+**Claim.** Corner 1, coordinate $h/2\pi$, deletes the whole tower of $\hbar$-order corrections behind $-b_0g_s^3/16\pi^2$ in front of $\tfrac14G^aG^a$, and that tower does not converge. The coefficients grow factorially at a rate $b_0$ fixes, so the truncation stops improving at order $1/\alpha_s=8.5$ with a smallest term $e^{-1/\alpha_s}=2\times10^{-4}$. That number is a weight, not a remainder: it says what a loop costs, not what was left out.
 
 $$
 \boxed{\;n_*\approx\frac{1}{\alpha_s}=\frac{1}{0.1179}=8.5,
@@ -16,7 +16,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 1, the classical limit |
-| coordinate | $\varepsilon_{\mathrm{cls}}\to0$ |
+| coordinate | $h/2\pi\to0$ |
 | term deleted | the $\mathcal O(\alpha_s^n)$ tower behind the curvature-square residue |
 | number printed | $n_*=8.5$ and $e^{-1/\alpha_s}=2\times10^{-4}$ |
 | refused | an error bar, the instruction to add orders, the instanton identification |

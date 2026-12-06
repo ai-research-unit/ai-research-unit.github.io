@@ -196,7 +196,7 @@ Five properties, and each is the negation of a property the parent had.
 | superposition | fails at order $g_{4}$ | exact at any amplitude |
 | label degeneracy | the free operator is blind to $a$; the interaction and the source distinguish the labels | exact — the whole equation is label-blind |
 
-One row needs care, and it is the last. At either value of $g_{4}$ the free kinetic operator is the same for all fifteen labels — $\varepsilon_{\mathrm{sgn}}\partial\partial$ carries no $a$ — so what the structure constants break at $g_{4}\ne0$ is the *interaction*, helped by a source that is label-dependent too. At $g_{4}=0$ neither survives, and the equation is label-blind in every one of its terms. That is the sense in which the degeneracy is exact, and it is stronger than "the same kinetic term".
+One row needs care, and it is the last. At either value of $g_{4}$ the free kinetic operator is the same for all fifteen labels — $\varepsilon\partial\partial$ carries no $a$ — so what the structure constants break at $g_{4}\ne0$ is the *interaction*, helped by a source that is label-dependent too. At $g_{4}=0$ neither survives, and the equation is label-blind in every one of its terms. That is the sense in which the degeneracy is exact, and it is stronger than "the same kinetic term".
 
 The word for the resulting object is *passive*, and it is meant precisely. A passive field is one that neither stirs nor is stirred:
 

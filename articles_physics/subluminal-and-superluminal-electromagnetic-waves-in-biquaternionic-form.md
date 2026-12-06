@@ -17,7 +17,7 @@ A third claim follows, and it is the other half of the paper's title. The family
 
 The corpus records the programme and does not endorse it. Its value here lies in the structural part: the spinor representation of the field, the criterion that selects the linear equation, and the axial-current form of the massless equation. That part is **rigorous and checkable**, and it bears directly on questions the corpus states elsewhere: the invariant classification of *The Field-Strength Biquaternion and Its Invariants*, which classifies the field by its two invariants and notes that they are not conserved by the free evolution, but does not exhibit the family of free solutions that carry non-null invariants; the Dirac–Hestenes formulation of *The Dirac–Hestenes Equation and Spacetime Algebra in Biquaternionic Form*, which already carries the Yvon–Takabayasi angle as an "angle zero for a pure electron state" but not the criterion that makes the equation linear; and the axial-current form of the massless equation, which the spinor bilinear reproduces.
 
-The source's conventions are close to the corpus's, and the places where they part are flagged as they come up, so that formulas are not misread between the two. The invertibles, the central $i$ and the sign vector $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ are those of *Conventions in the Biquaternion Universe*; the field $\tilde F$, the spinor $\tilde{Ξ}$ and the volume element $\omega$ are elements of the biquaternion algebra $\mathbb{B}$.
+The source's conventions are close to the corpus's, and the places where they part are flagged as they come up, so that formulas are not misread between the two. The invertibles, the central $i$ and the sign vector $\varepsilon=(1,-1,-1,-1)$ are those of *Conventions in the Biquaternion Universe*; the field $\tilde F$, the spinor $\tilde{Ξ}$ and the volume element $\omega$ are elements of the biquaternion algebra $\mathbb{B}$.
 
 **The calculus.** Everything below is written with the biquaternionic gradient of *Operator and Calculus Conventions*,
 
@@ -499,7 +499,7 @@ The programme of Rodrigues and Vaz works in a bundle of differential forms and p
 | Symbol | Meaning |
 |+-|+-|
 | $\mathbb{B}$ | The biquaternion algebra, of which the field and the spinor are elements |
-| $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | sign vector of the layer |
+| $\varepsilon=(1,-1,-1,-1)$ | sign vector of the layer |
 | $\omega=-\vec e_z$ | Volume element, the pseudoscalar; $\omega^2=-e_t$; the source's "$i$", its duality generator, not the corpus's central $i$ |
 | $-\vec e_z$ | Fixed spin-plane bivector; as the element $\omega$ it multiplies the spinor on the right |
 | $\tilde\nabla_\Phi$ | The biquaternionic gradient, $e_t\partial/\partial R_t+\vec e_x\partial/\partial R_x+\vec e_y\partial/\partial R_y+\vec e_z\partial/\partial R_z$; an element with derivative coefficients, acting on the left |

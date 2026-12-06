@@ -37,7 +37,7 @@ does — and it does not take the non-relativistic limit, which is another categ
 its rule.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
-with four $+1$, the weight is $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the $1/c$ in the time
+with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the $1/c$ in the time
 slot, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and $h$ enters only through the phase
 $\varsigma$ counted in units of $h$. The velocity is measured in units of $c$, so $v_\mu v_\mu=1$ on shell for the
 scalar's central class.
@@ -182,15 +182,15 @@ $$
 
 The first term is the Lorentz force density per charge, and the second is the pressure's. The equation is the
 conservation of the stress tensor's projection along the flow. Write the perfect fluid's stress as
-$T_{\mu\nu}=(\varepsilon_{\mathrm{den}}+p)v_\mu v_\nu-p\,\delta_{\mu\nu}$ and impose
+$T_{\mu\nu}=(\epsilon+p)v_\mu v_\nu-p\,\delta_{\mu\nu}$ and impose
 $\partial_\mu T_{\mu\nu}=ϙ F_{\nu\rho}j_\rho$; projecting transverse to $v$,
 
 $$
-(\varepsilon_{\mathrm{den}}+p)v_\mu\partial_\mu v_\nu
+(\epsilon+p)v_\mu\partial_\mu v_\nu
 =\bigl(\delta_{\nu\rho}-v_\nu v_\rho\bigr)\bigl(ϙ nF_{\rho\sigma}v_\sigma-\partial_\rho p\bigr),
 $$
 
-and for cold matter $\varepsilon_{\mathrm{den}}=mn$, $p=0$, the division by $n$ returns the display. The projector is why only the
+and for cold matter $\epsilon=mn$, $p=0$, the division by $n$ returns the display. The projector is why only the
 transverse pressure gradient accelerates: the longitudinal part is absorbed into the enthalpy, and that absorption is
 the definition of $\Pi$.
 
@@ -206,7 +206,7 @@ frequency below has no stray $4\pi$.
 | continuity | $\partial_\mu j_\mu=0$ | number conservation | incompressible: $\nabla\cdot\vec v=0$ |
 | Euler | $m v\cdot\partial v=ϙ F\cdot v-\partial\Pi$ | momentum balance along the flow | neutral: $q=0$, Bernoulli |
 | Maxwell | $\partial_\mu F_{\mu\nu}=j_\nu$ | the field is sourced by the fluid | vacuum: $j=0$, free waves |
-| state | $p=p(n,\varepsilon_{\mathrm{den}})$ | the closure | dust: $p=0$ |
+| state | $p=p(n,\epsilon)$ | the closure | dust: $p=0$ |
 
 **The vorticity, and what the field does to it.** Take the curl of the Euler equation in the Eulerian chart:
 
@@ -230,10 +230,10 @@ For barotropic flow the right side vanishes, and $\vec\omega_c$ is frozen into t
 loop is constant. The field does not create vorticity; it adds a piece to the conserved circulation. That is Kelvin's
 theorem with the canonical momentum in place of the mechanical one.
 
-**The sound speed.** For a degenerate electron gas $p=\frac15nmv_F^{2}$ and $\varepsilon_{\mathrm{den}}=nmc^{2}$, so
-$c_s^{2}=\mathrm dp/\mathrm d\varepsilon_{\mathrm{den}}=v_F^{2}/3$. At the copper density $v_F=1.57\times10^{6}\ \mathrm{m\,s^{-1}}$
+**The sound speed.** For a degenerate electron gas $p=\frac15nmv_F^{2}$ and $\epsilon=nmc^{2}$, so
+$c_s^{2}=\mathrm dp/\mathrm d\epsilon=v_F^{2}/3$. At the copper density $v_F=1.57\times10^{6}\ \mathrm{m\,s^{-1}}$
 gives $c_s=9.1\times10^{5}\ \mathrm{m\,s^{-1}}$. The factor $\frac13$ is the same tracelessness that gives the photon
-gas $p=\varepsilon_{\mathrm{den}}/3$; a non-relativistic gas trades it for $\frac53$ in $p(n)$ and recovers $\frac13$ only at $v_F\to c$.
+gas $p=\epsilon/3$; a non-relativistic gas trades it for $\frac53$ in $p(n)$ and recovers $\frac13$ only at $v_F\to c$.
 
 **The two-fluid limit.** Below a critical temperature a charged condensate and a normal component coexist, and the
 condensate's phase is rigid while the normal component's is not. The model is the superconductivity's, and it is a

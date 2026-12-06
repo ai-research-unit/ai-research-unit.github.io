@@ -27,7 +27,7 @@ The article proceeds as follows. The next section reduces the framework to the t
 
 Bosonization lives in two dimensions, and the framework must be reduced before it can be stated.
 
-**The frame.** The arena is the material frame of *Frame and Metric Conventions* read in two slots, $Q_t$ and $Q_x$, reached from the four-slot frame by dropping the two spatial directions $Q_y$ and $Q_z$. The two directions of the arena are $e_t$ and $\vec e_x$. Every display below contracts with the plain weight $\varepsilon_{\mathrm{sgn}}=(1,-1)$ of *Frame and Metric Conventions*, §*The Rules*, read in the arena's two slots, and every coordinate derivative is written $\partial/\partial R_{\imath}$ as *Operator and Calculus Conventions* fixes it. Nothing else of the frame is restated here.
+**The frame.** The arena is the material frame of *Frame and Metric Conventions* read in two slots, $Q_t$ and $Q_x$, reached from the four-slot frame by dropping the two spatial directions $Q_y$ and $Q_z$. The two directions of the arena are $e_t$ and $\vec e_x$. Every display below contracts with the plain weight $\varepsilon=(1,-1)$ of *Frame and Metric Conventions*, §*The Rules*, read in the arena's two slots, and every coordinate derivative is written $\partial/\partial R_{\imath}$ as *Operator and Calculus Conventions* fixes it. Nothing else of the frame is restated here.
 
 **The two generator actions.** The two directions act on an element by multiplication on the two sides. The timelike direction is the action $A_t:Q\mapsto iQ\vec e_x$, and the spacelike direction is the action $A_x:Q\mapsto i\vec e_xQ\vec e_y$. Both are the frame's two basis operators read in the arena, and their products are derived here. Composing each with itself,
 $$
@@ -322,7 +322,7 @@ $\gamma_5$ is the reference-frame basis operator of the chirality $\Gamma$; the 
 
 The dictionary is complex-linear; over $\mathbb{R}$ the products span $\mathrm{Cl}_{1,3}(\mathbb{R})\cong M_2(\mathbb{H})$ and the basis operators span $\mathrm{Cl}_{3,1}(\mathbb{R})\cong M_4(\mathbb{R})$.
 
-**The standard gamma identities.** In the $\gamma$ reading, with $\epsilon_{0123}=+1$ and $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$,
+**The standard gamma identities.** In the $\gamma$ reading, with $\epsilon_{0123}=+1$ and $\varepsilon=(1,-1,-1,-1)$,
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
 (\gamma_{\imath})^2=-I_4,\qquad
@@ -383,7 +383,7 @@ and the framework's contribution is to name the two sides: the fermion is an ele
 | $\tilde{Ξ}^*$ | The Hermitian conjugation, the one the adjoint is read through |
 | $j_t$, $j_x$ | The two current components, the scalar parts $\mathrm{Sc}(\tilde{Ξ}^*\tilde{Ξ})$ and $\mathrm{Sc}(\tilde{Ξ}^*\vec e_x\tilde{Ξ}\vec e_z)$ |
 | $j_{5,t}$, $j_{5,x}$ | The axial components, $-j_x$ and $-j_t$ |
-| $\varepsilon_{\mathrm{sgn}}=(1,-1)$ | The plain weight of the arena's two slots (*Frame and Metric Conventions*, §*The Rules*) |
+| $\varepsilon=(1,-1)$ | The plain weight of the arena's two slots (*Frame and Metric Conventions*, §*The Rules*) |
 | $\epsilon_{\imath\jmath}$ | Antisymmetric symbol, $\epsilon_{01}=+1$ |
 | $\xi_{\mathrm{scl}}$ | The real boson field, central |
 | $\alpha$ | Short-distance cutoff in the dictionary |

@@ -31,7 +31,7 @@ The free Hamiltonian is a sum, so the thermal state is one exponential and the t
 ### 4. The KMS condition
 
 $$
-\langle A(t)B\rangle=\langle BA(t+i\frac{h}{2\pi}\beta)\rangle .
+\langle A(t)B\rangle=\langle BA(t+i\hbar\beta)\rangle .
 $$
 
 The free field satisfies it; it is the definition of the thermal state.
@@ -42,8 +42,8 @@ For massless bosons,
 
 $$
 P=\frac{\pi^2}{90}gT^4,\qquad
-\varepsilon_{\mathrm{den}}=\frac{\pi^2}{30}gT^4,\qquad
-P=\frac13\varepsilon_{\mathrm{den}} .
+\epsilon=\frac{\pi^2}{30}gT^4,\qquad
+P=\frac13\epsilon .
 $$
 
 ### 6. The entropy
@@ -77,7 +77,7 @@ It does not add a collision term or a chemical potential for a conserved charge.
 ## The Checks
 
 The partition check: factorised. The statistics check: three. The temperature check: one. The KMS check: satisfied.
-The equation-of-state check: $P=\varepsilon_{\mathrm{den}}/3$.
+The equation-of-state check: $P=\epsilon/3$.
 
 ## The Bottom Line
 

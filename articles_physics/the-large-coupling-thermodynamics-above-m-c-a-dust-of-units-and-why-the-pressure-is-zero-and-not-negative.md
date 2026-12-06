@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;T^{\mu\nu}_{\text{one unit}}=0\ \text{identically for a self-dual field};\qquad \varepsilon_{\mathrm{den}}>0,\quad p=0,\quad w=0;\qquad p\neq-\varepsilon_{\mathrm{den}}\ \text{because } \theta_{4}\ \text{rotates away}.\;}
+\boxed{\;T^{\mu\nu}_{\text{one unit}}=0\ \text{identically for a self-dual field};\qquad \varepsilon>0,\quad p=0,\quad w=0;\qquad p\neq-\varepsilon\ \text{because } \theta_{4}\ \text{rotates away}.\;}
 $$
 
 Two statements and a warning. **A self-dual configuration's stress vanishes pointwise**, so its energy is not the integral of a $T^{00}$: it is the integral of a topological density times $1/g_{4}^{2}$, fixed by the unit count and independent of the box. **That independence is the pressure's vanishing**, $p=-\partial E/\partial V|_{N}=0$, while the energy density is $E/V$ — a dust, $w=0$, and not a cosmological constant.
@@ -33,7 +33,7 @@ $$
 
 **with $\vec B=\pm\vec E$.** The two statements are not in conflict, because the energy is the topological charge's and not the stress's. $T^{00}$ vanishes with the rest of the stress; what is positive is $E$, the integral of $\operatorname{tr}(F\wedge\star F)$, which is $8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$ per unit and does not depend on the box.
 
-So the pressure is zero and the energy is positive. A gas of such units at density $n$ has $\varepsilon_{\mathrm{den}}=n\cdot 2\pi/\alpha_{4}$ and $p=0$: **a dust**.
+So the pressure is zero and the energy is positive. A gas of such units at density $n$ has $\varepsilon=n\cdot 2\pi/\alpha_{4}$ and $p=0$: **a dust**.
 
 The trace vanishes for the ordinary reason too, which is why the two articles agree: a conformal field's stress has zero trace, and a (anti-)self-dual one has a zero stress.
 
@@ -53,7 +53,7 @@ The magnitude settles it independently. $\varepsilon_{\mathrm{vac}}$ would be th
 
 Three states, and only the first is a state at all.
 
-**The dilute gas.** $\varepsilon_{\mathrm{den}}=n\,2\pi/\alpha_{4}$, $p=0$, $w=0$, and no temperature: a dust has a stress and no state, so the closure's first datum is missing and the other two are vacuous.
+**The dilute gas.** $\varepsilon=n\,2\pi/\alpha_{4}$, $p=0$, $w=0$, and no temperature: a dust has a stress and no state, so the closure's first datum is missing and the other two are vacuous.
 
 **A single unit.** The same with $n=1/V$: the energy is a boundary term and the pressure is zero, and the configuration is not in equilibrium with anything because there is nothing to equilibrate with.
 
@@ -63,7 +63,7 @@ A hypothetical gas with a box-dependent measure. If the moduli measure depended 
 
 1. $T^{\mu\nu}=0$ pointwise for $F=\pm\tilde F$, so $p=-\partial E/\partial V\vert_{N}=0$; the energy is the topological charge's and is not $\int T^{00}$.
 2. $\varepsilon_{\text{unit}}=8\pi^{2}/g_{4}^{2}=2\pi/\alpha_{4}$.
-3. $w=p/\varepsilon_{\mathrm{den}}=0$ against a vacuum's $w=-1$.
+3. $w=p/\varepsilon=0$ against a vacuum's $w=-1$.
 4. $\theta_{4}$ is a total derivative and is removable by a chiral rotation, so no $\theta$-dependent energy exists.
 5. The diluteness parameter is $1.7\times10^{-31}$ at $M_X$, so $n$ is exponentially small.
 6. $p=-\partial E/\partial V$ needs the measure's volume dependence, hence the running.

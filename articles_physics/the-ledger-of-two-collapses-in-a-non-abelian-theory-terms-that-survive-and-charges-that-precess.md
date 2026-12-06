@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 3, the composite: first $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$. It is the only corner that takes two
+**The corner.** Corner 3, the composite: first $h/2\pi\to0$, then $v/c\to0$. It is the only corner that takes two
 coordinates, and this article keeps its ledger: which terms of the density survive the two collapses, and what happens
 to the colour charge while they happen.
 
@@ -25,7 +25,7 @@ survival, and it refuses a "classical non-relativistic" theory in which the colo
 **The answer.**
 
 $$
-\boxed{\;\mathcal L\;\xrightarrow[\varepsilon_{\mathrm{cls}}\to0]{}\;\mathcal L_{\text{cl}}\;\xrightarrow[v/c\to0]{}\;
+\boxed{\;\mathcal L\;\xrightarrow[h\to0]{}\;\mathcal L_{\text{cl}}\;\xrightarrow[v/c\to0]{}\;
 \psi^\dagger\Big(iD_0+\tfrac{\vec D^{\,2}}{2m}\Big)\psi-\tfrac14G^2+\frac{c_F}{2m}\psi^\dagger\vec\sigma\cdot g_s\vec B\psi;
 \qquad \frac{dQ^a}{d\tau}=-g_sf^{abc}u^\mu A^b_\mu Q^c\;}
 $$
@@ -35,7 +35,7 @@ the precession equation is the colour charge's. Colour indices are imported.
 
 ## Origin of the Model
 
-**The first collapse's ledger.** Sending $\varepsilon_{\mathrm{cls}}\to0$ removes the loop weight. The $\theta$ term is a total derivative
+**The first collapse's ledger.** Sending $h/2\pi\to0$ removes the loop weight. The $\theta$ term is a total derivative
 at this order, so its contribution vanishes; the $G^2$ term becomes a classical field strength's square; the bilinear
 becomes a classical Dirac current; the mass term a constant. Two terms change character and two become bookkeeping.
 
@@ -88,7 +88,7 @@ potential's source and one is the kinetic term. So the corner's model is a two-t
 that this count is the corner's definition.
 
 **What the solutions refuse to be.** They refuse to be a one-collapse model: a $v/c\to0$ alone leaves a running
-coupling, and an $\varepsilon_{\mathrm{cls}}\to0$ alone leaves relativity. The two-collapse model is the one that has neither, and that is its
+coupling, and an $h\to0$ alone leaves relativity. The two-collapse model is the one that has neither, and that is its
 content.
 
 ## The Field Equation
@@ -165,7 +165,7 @@ charge is a fixed label. The last refusal is the whole non-abelian content of th
 
 | Symbol | Meaning |
 |---|---|
-| $\varepsilon_{\mathrm{cls}}$ | the first coordinate |
+| $h/2\pi$ | the first coordinate |
 | $v/c$ | the second coordinate |
 | $\theta$ | the vacuum angle, deleted by the first collapse |
 | $Q^a$ | the colour charge vector, eight components |

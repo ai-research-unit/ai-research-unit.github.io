@@ -106,7 +106,7 @@ not the usual infrared problem of a theory with massless particles: there the ex
 cutoff, and here the external momenta are zero when the potential is evaluated at constant background.
 
 **Why it is not fatal.** Because the potential is evaluated at a *constant* background, and a constant background
-is exactly a mass: at $\Xi=\phi\mathsf U_{\mathrm{dir}}$ the fluctuations have $m_{i}^{2}=\phi^{2}h_{i}$, so as long as $\phi\neq0$
+is exactly a mass: at $\Xi=\phi\hat U$ the fluctuations have $m_{i}^{2}=\phi^{2}h_{i}$, so as long as $\phi\neq0$
 and $h_{i}\neq0$ the propagators are massive and the integrals converge. The infrared problem exists only at
 $\phi=0$, i.e. exactly where the potential is being used to decide whether $\phi$ should be zero. The resolution
 is that the one-loop potential is computed at $\phi\neq0$ and continued to $\phi\to0$, where it is finite because

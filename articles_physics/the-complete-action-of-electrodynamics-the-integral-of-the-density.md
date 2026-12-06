@@ -33,7 +33,7 @@ which the gauge slot's; and it does not choose the density, which the fields slo
 slots act on, and it computes its value on two configurations so that the functional is not an empty symbol.
 
 **Standing.** The conventions are those of *Frame and Metric Conventions*: the metric is $\delta_{\imath\jmath}$ with
-four $+1$, the weight is $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, the temporal coordinate of the material frame is the length
+four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the temporal coordinate of the material frame is the length
 $r'_{t}=ct'$, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$.
 
 ## The Expression
@@ -128,7 +128,7 @@ quantum enters the classical action.
 A functional that is never evaluated is a symbol. Two exact evaluations fix its meaning.
 
 **A plane wave, anywhere.** For a free plane wave $\vec E=\vec E_0\cos(\vec k\cdot\vec r-\omega t)$,
-$\vec B=\vec u_k\times\vec E$ with $|\vec E_0|=|\vec B_0|$, so
+$\vec B=\hat k\times\vec E$ with $|\vec E_0|=|\vec B_0|$, so
 
 $$
 F^{2}=2\bigl(|\vec B|^{2}-|\vec E|^{2}\bigr)=0
@@ -144,7 +144,7 @@ not zero — it is $\int(|\vec E|^{2}+|\vec B|^{2})/2$ — and the action is. A 
 result is wrong; the distinction between $\mathcal L$ and the Hamiltonian density is exactly the distinction this
 article's next slot makes.
 
-**A static Coulomb field.** For $\vec E=ϙ\vec u_r/(4\pi r^{2})$ and $\vec B=0$, the density is
+**A static Coulomb field.** For $\vec E=ϙ\hat r/(4\pi r^{2})$ and $\vec B=0$, the density is
 $-\tfrac12|\vec E|^{2}$, and over a time $T$ and a ball of radius $r_0$,
 
 $$

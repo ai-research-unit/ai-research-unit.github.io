@@ -76,7 +76,7 @@ unwritable. There is no $A\Xi\Xi$ and no $AA\Xi\Xi$ because there is no $\Xi$ to
 | structure | operator | status |
 | --- | --- | --- |
 | the curvature square | $\sum_{a,\imath,\jmath}F_{a,\imath\jmath}F_{a,\imath\jmath}$ | admitted, written (row $1$) |
-| the fermion kinetic term | $\sum_{f}\bar\xi_{f}\,i\varepsilon_{\mathrm{sgn}}\!\cdot\!\gamma D\,\xi_{f}$ | admitted, written (row $2$) |
+| the fermion kinetic term | $\sum_{f}\bar\xi_{f}\,i\varepsilon\!\cdot\!\gamma D\,\xi_{f}$ | admitted, written (row $2$) |
 | the bare mass | $\sum_{f}\bar\xi_{f}\xi_{f}$ | admitted, canonical, declared zero |
 | the theta term | $\sum_{a,\imath,\jmath}F_{a,\imath\jmath}\tilde F_{a,\imath\jmath}$ | admitted, removed by a total derivative |
 

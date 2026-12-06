@@ -43,7 +43,7 @@ $$
 [a_\lambda(\vec k),a^{\dagger}_{\lambda'}(\vec k')]=\varepsilon_{\lambda}\delta_{\lambda\lambda'}\,
 (2\pi)^{3}2\omega_k\,\delta^{3}(\vec k-\vec k'),
 \qquad
-\varepsilon_{\mathrm{sgn}}=(+1,-1,-1,-1),
+\varepsilon=(+1,-1,-1,-1),
 $$
 
 or, in the corpus's weight notation, the spatial modes are positive and the timelike mode is negative.

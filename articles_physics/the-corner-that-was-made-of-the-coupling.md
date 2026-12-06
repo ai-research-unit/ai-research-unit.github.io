@@ -114,7 +114,7 @@ free vector field has.
 **The numbers that follow.** With $g_{*}=30$ the blackbody formulas are exact:
 
 $$
-\varepsilon_{\mathrm{cxn}}=\frac{\pi^{2}}{30}\,g_{*}T^{4}=\pi^{2}T^{4},\qquad p=\frac{\varepsilon_{\mathrm{den}}}{3}=\frac{\pi^{2}}{3}T^{4},\qquad s=\frac{4}{3}\frac{\varepsilon_{\mathrm{den}}}{T}=\frac{4\pi^{2}}{3}T^{3}.
+\varepsilon_{\mathrm{cxn}}=\frac{\pi^{2}}{30}\,g_{*}T^{4}=\pi^{2}T^{4},\qquad p=\frac{\varepsilon}{3}=\frac{\pi^{2}}{3}T^{4},\qquad s=\frac{4}{3}\frac{\varepsilon}{T}=\frac{4\pi^{2}}{3}T^{3}.
 $$
 
 The coefficient is $\pi^{2}$ with no residual fraction, because $30\cdot\tfrac{\pi^{2}}{30}=\pi^{2}$ exactly. A
@@ -135,7 +135,7 @@ the algebra is abelian and fifteen ordinary continuities hold, each with a conse
 **A conserved charge is a thermodynamic variable.** The state space therefore acquires fifteen chemical potentials,
 
 $$
-\mathrm{d}\varepsilon_{\mathrm{den}}=T\,\mathrm{d}\sigma+\sum_{k}\mu_{k}\,\mathrm{d}\rho_{k}+\sum_{a=1}^{15}\varkappa_{a}\,\mathrm{d}q_{a},
+\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\sum_{k}\mu_{k}\,\mathrm{d}\rho_{k}+\sum_{a=1}^{15}\varkappa_{a}\,\mathrm{d}q_{a},
 $$
 
 where the parent has none. The gain is not a relabelling of the parent's constraints: a constraint removes states and
@@ -171,7 +171,7 @@ the charges are labels, the potentials are well defined, and the limit is still 
 $z\to0$ is satisfied by every state at once.
 
 **What a limit needs.** A family of states that the parameter orders, with the parameter's value selecting among
-them. Here the parameter orders nothing: the derivative $\partial\varepsilon_{\mathrm{den}}/\partial q_{a}$ exists and is zero for
+them. Here the parameter orders nothing: the derivative $\partial\varepsilon/\partial q_{a}$ exists and is zero for
 every state in the space, which is a well-formed function and a constant. A limit taken in a constant is not a
 limit; it is a restatement.
 
@@ -199,7 +199,7 @@ the two temperatures equal, because there is no process that would carry the ene
 
 **What follows for the two-temperature state.** A state with $T_{\mathrm{cxn}}\neq T_{\mathrm{sca}}$ is not
 fine-tuned; it is generic. Its stress is the sum of two equilibrium stresses and is not an equilibrium stress: the
-total $\varepsilon_{\mathrm{den}}-3p$ is the sum of two zeros, so the trace still vanishes, and a reader who takes a vanishing trace
+total $\varepsilon-3p$ is the sum of two zeros, so the trace still vanishes, and a reader who takes a vanishing trace
 as a sign of equilibrium has drawn a conclusion the case does not support.
 
 **Why this belongs beside the Debye length.** Because both are lengths or times made of the coupling, and the case
@@ -249,7 +249,7 @@ different theories.
 8. Every state has $q_{a}=0$, so the fugacity limit is satisfied by all states at once.
 9. The corner keeps $\mu_{\Xi}/T$; the length is what it loses.
 10. There is no dimensionally reduced gauge theory at the value, because the reduction's coupling vanished.
-11. The connection bath is a blackbody with $g_{*}=30$ and $\varepsilon_{\mathrm{den}}=\pi^{2}T^{4}$.
+11. The connection bath is a blackbody with $g_{*}=30$ and $\varepsilon=\pi^{2}T^{4}$.
 12. The exchange rate is $\propto g_{4}^{2}$, so the two baths do not equilibrate.
 
 ## What This Article Adds

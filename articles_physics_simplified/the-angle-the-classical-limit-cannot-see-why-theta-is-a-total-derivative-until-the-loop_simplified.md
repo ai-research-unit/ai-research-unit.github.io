@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-angle-the-classical-limit-cannot-see-why-theta-is-a-total-derivative-until-the-loop.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 1, coordinate $\varepsilon_{\mathrm{cls}}\to0$, keeps the coefficient $\theta g_s^2/32\pi^2$ of the fourth piece and deletes everything it multiplies, because $G\tilde G=\partial_\mu K^\mu$ is a total derivative whose integral is an integer. The number the corner prints is exactly zero: no classical observable depends on the angle. The first nonzero effect is a phase $e^{i\theta\nu}$ on a winding sector, and the sector's weight is $e^{-2\pi/\alpha_s}=7\times10^{-24}$.
+**Claim.** Corner 1, coordinate $h/2\pi\to0$, keeps the coefficient $\theta g_s^2/32\pi^2$ of the fourth piece and deletes everything it multiplies, because $G\tilde G=\partial_\mu K^\mu$ is a total derivative whose integral is an integer. The number the corner prints is exactly zero: no classical observable depends on the angle. The first nonzero effect is a phase $e^{i\theta\nu}$ on a winding sector, and the sector's weight is $e^{-2\pi/\alpha_s}=7\times10^{-24}$.
 
 $$
 \boxed{\;G^a_{\mu\nu}\tilde G^a_{\mu\nu}=\partial_\mu K^\mu,
@@ -17,7 +17,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 1, the classical limit |
-| coordinate | $\varepsilon_{\mathrm{cls}}\to0$ |
+| coordinate | $h/2\pi\to0$ |
 | term deleted | everything the coefficient $\theta g_s^2/32\pi^2$ multiplies |
 | number printed | $0$ exactly; then $e^{-2\pi/\alpha_s}=7\times10^{-24}$ beyond the corner |
 | refused | calling $\theta$ zero, strong CP as classical, the angle as a coordinate |

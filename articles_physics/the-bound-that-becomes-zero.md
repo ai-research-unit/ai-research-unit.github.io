@@ -41,7 +41,7 @@ reciprocal to zero, which is why the parent writes $1/g_{4}\to0$ rather than $g_
 
 | corner | small parameter | what the endpoint leaves | in what currency |
 | --- | --- | --- | --- |
-| classical | $\varepsilon_{\mathrm{cls}}$ | a remainder | a percentage of $\alpha_{4}$ |
+| classical | $h/2\pi$ | a remainder | a percentage of $\alpha_{4}$ |
 | mean field | $1/N$ | a warning | $25\%$ |
 | strong coupling | $1/g_{4}$ | a bound | a weight, $9.0\times10^{-48}$ |
 

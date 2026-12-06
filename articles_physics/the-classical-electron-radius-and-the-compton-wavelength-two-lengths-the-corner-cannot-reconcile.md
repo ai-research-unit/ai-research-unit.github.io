@@ -57,7 +57,7 @@ is the scale of the classical theory's breakdown and not a measured radius.
 **The Compton wavelength.** The length associated with the rest phase is $\lambda_{m_e}=h/(m_ec)=2.426\times10^{-12}$ m,
 and one radian of the same phase spans $\lambda_{m_e}/(2\pi)=3.862\times10^{-13}$ m. The second is the one the
 corpus writes where a radian is meant; it contains $h/2\pi$ explicitly, and it is the length the corner cannot
-build. Sending $\varepsilon_{\mathrm{cls}}\to0$ sends it to zero, so the corner has no Compton scale at all.
+build. Sending $h/2\pi\to0$ sends it to zero, so the corner has no Compton scale at all.
 
 **The Bohr radius.** $a_0=h/(2\pi\alpha m_ec)=5.292\times10^{-11}$ m is the third rung, and it is built from
 $h/2\pi$, $\alpha$ and $m_e$.
@@ -213,7 +213,7 @@ and a measurement, and the corner has only the definition.
 5. The second rung. $a_0=\lambda_{m_e}/(2\pi\alpha)=5.292\times10^{-11}$ m.
 6. The ladder. $a_0/r_e=1/\alpha^{2}=1.877\times10^{4}$.
 7. The corner's content. $e$, $m_e$, $c$; no $h/2\pi$; $r_e$ built, $\lambda_{m_e}$ not.
-8. The limit. $\varepsilon_{\mathrm{cls}}\to0$ sends $\lambda_{m_e}\to0$ and leaves $r_e$ fixed.
+8. The limit. $h/2\pi\to0$ sends $\lambda_{m_e}\to0$ and leaves $r_e$ fixed.
 9. The Thomson area. $8\pi r_e^{2}/3=6.652\times10^{-29}\ \mathrm{m^{2}}$.
 10. The optical ratio. $r_e/500\,\mathrm{nm}=5.6\times10^{-6}$.
 11. The binding. $\frac12\alpha^{2}m_ec^{2}=13.6$ eV, written without $h$ explicitly.

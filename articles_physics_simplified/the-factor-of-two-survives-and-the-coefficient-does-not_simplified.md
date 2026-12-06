@@ -15,7 +15,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 3, the composite |
-| coordinates | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ |
+| coordinates | $h/2\pi\to0$, then $v/c\to0$ |
 | term exploited | the magnetic moment coupling $\tfrac{c_F}{2m}\vec\sigma\cdot g_s\vec B$ |
 | number printed | $g=2$; weights $3.75\times10^{-2}$ vs $2.32\times10^{-3}$, ratio $16.2$ |
 | refused | a tree-level $g$ at loop precision, the colour attached to the two |

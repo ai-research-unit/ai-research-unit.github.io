@@ -33,7 +33,7 @@ direction is flat at every order.
 ### 3. Flat by tuning versus flat by symmetry
 
 - **By symmetry**: zero curvature at every order; a mass needs a symmetry-breaking sector. The loop does nothing.
-- **By tuning**: lifted by the field's own quartics at one loop. The lifting is $A(\mathsf U_{\mathrm{dir}})$ and $B(\mathsf U_{\mathrm{dir}})$ — the
+- **By tuning**: lifted by the field's own quartics at one loop. The lifting is $A(\hat U)$ and $B(\hat U)$ — the
   case's whole computation.
 
 ### 4. Why it matters

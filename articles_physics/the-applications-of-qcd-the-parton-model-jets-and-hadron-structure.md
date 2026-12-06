@@ -100,7 +100,7 @@ distributions $f_{i/H}(x,\mu^2)$, one per parton and hadron, and summed over par
 
 $$
 \sigma(H_1H_2\to X)=\sum_{i,j}\int\mathrm dx_1\,\mathrm dx_2\,f_{i/H_1}(x_1,\mu^2)f_{j/H_2}(x_2,\mu^2)\,
-\sigma_{ij}(x_1x_2s,\mu^2).
+\hat\sigma_{ij}(x_1x_2s,\mu^2).
 $$
 
 **What the factorisation theorem supplies, and what it does not.** It supplies the statement that the cross section
@@ -185,8 +185,8 @@ category's simplest example of the cancellation that makes the perturbative expa
 only the real emission gets a divergent answer and concludes that the theory is sick; the conclusion is the standard
 error the theorem corrects.
 
-**The thrust distribution, as an example.** Thrust measures how collimated the energy is, $T=\max_{\vec u_n}
-\sum_i|\vec p_i\cdot\vec u_n|/\sum_i|\vec p_i|$. Its distribution has a peak in the two-jet region, a tail in the
+**The thrust distribution, as an example.** Thrust measures how collimated the energy is, $T=\max_{\hat n}
+\sum_i|\vec p_i\cdot\hat n|/\sum_i|\vec p_i|$. Its distribution has a peak in the two-jet region, a tail in the
 three-jet region, and the tail's normalisation is $\alpha_s$-suppressed. The measured tail gives one of the most
 precise determinations of $\alpha_s(M_Z)$, and the precision is limited by the same hadronisation corrections the
 category does not compute.

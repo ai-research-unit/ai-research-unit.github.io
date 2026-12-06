@@ -34,7 +34,7 @@ free equations; the Field Equation rung does. It writes the three charts and the
 The polar chart is the decomposition of a field into a density and a velocity:
 
 $$
-\phi=\sqrt{\rho}\,e^{\frac{2\pi iS}{h}},
+\phi=\sqrt{\rho}\,e^{iS/\hbar},
 \qquad
 u_\mu=\frac{\partial_\mu S}{m}.
 $$

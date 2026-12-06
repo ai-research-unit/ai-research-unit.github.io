@@ -29,7 +29,7 @@ Setting $F=1$ drops the derivative term and gives $\langle\delta S/\delta\tilde\
 
 $$
 \Bigl\langle\frac{\delta S}{\delta\tilde\Xi(x)}\tilde\Xi(y_{1})\cdots\tilde\Xi(y_{n})\Bigr\rangle_{J}
-=i\frac{h}{2\pi}\Bigl(\tilde J_{\Phi}(x)\bigl\langle\tilde\Xi(y_{1})\cdots\tilde\Xi(y_{n})\bigr\rangle_{J}+\sum_{\imath\in\{x,y,z\}}\delta(y_{\imath}-x)\bigl\langle\tilde\Xi(y_{1})\cdots\tilde{Ξ}_{\mathrm{fop}}(y_{k})\cdots\tilde\Xi(y_{n})\bigr\rangle_{J}\Bigr),
+=i\frac{h}{2\pi}\Bigl(\tilde J_{\Phi}(x)\bigl\langle\tilde\Xi(y_{1})\cdots\tilde\Xi(y_{n})\bigr\rangle_{J}+\sum_{\imath\in\{x,y,z\}}\delta(y_{\imath}-x)\bigl\langle\tilde\Xi(y_{1})\cdots\hat{\tilde\Xi}(y_{k})\cdots\tilde\Xi(y_{n})\bigr\rangle_{J}\Bigr),
 $$
 
 the divergence of the current-like object $\delta S/\delta\tilde\Xi$ equalling a source term plus *contact terms* — the contact terms being the whole of the difference between the quantum and the naive classical insertion, distributional at coincident points. In generating form, because inserting $\tilde\Xi(x)$ under the integral is applying $\delta/\delta\tilde J_{\Phi}(x)$ to $Z$, the working identity with generic $F$ is equivalent to the master equation

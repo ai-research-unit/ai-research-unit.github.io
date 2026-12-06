@@ -3,14 +3,14 @@
 ----> <a href="../articles_physics/the-corner-that-prints-one-number-sixteen-times.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** The short-wavelength corner uses $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ with
-$\bar\lambda_{C}=\frac{h}{4\pi^{2} mc}$. In the parent the sixteen scalars have two masses, fifteen at $\mu_{\Xi}$ and one
-at $\mu_{\Xi}+4\mu_{s}$, so the corner prints two numbers and the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ holds
+**Claim.** The short-wavelength corner uses $\varepsilon=\bar\lambda_{C}/\lambda$ with
+$\bar\lambda_{C}=\hbar/2\pi mc$. In the parent the sixteen scalars have two masses, fifteen at $\mu_{\Xi}$ and one
+at $\mu_{\Xi}+4\mu_{s}$, so the corner prints two numbers and the identity $\varepsilon=1/(\gamma\beta)$ holds
 twice. Here all sixteen have $\mu_{\Xi}$, so it prints one number sixteen times. Nothing is absent: every
 component keeps a mass and a length. The deletion shows as a collapse of a dispersion, not as an absence.
 
 $$
-\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\frac{h}{4\pi^{2}\mu_{\Xi}c},\ \text{so }\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
+\boxed{\;\text{one number, sixteen times: every component has the same Compton wavelength }\hbar/2\pi\mu_{\Xi}c,\ \text{so }\varepsilon=1/(\gamma\beta)\ \text{holds identically sixteen times.}\;}
 $$
 
 | quantity | the parent | this case |
@@ -21,8 +21,8 @@ $$
 
 ## The Load-Bearing Ideas
 
-1. **Two symbols, one letter.** In this corpus $\varepsilon_{\mathrm{nrm}}$ also means the sign $\pm1$ of spin–velocity
-   locking, $\varepsilon_{\mathrm{nrm}}=\Xi_{t}/(\varrho e^{i\theta_{\mathrm{pha}}})$. Every other $\varepsilon_{\mathrm{ad}}$ here is the adiabatic
+1. **Two symbols, one letter.** In this corpus $\varepsilon$ also means the sign $\pm1$ of spin–velocity
+   locking, $\varepsilon=\Xi_{t}/(\varrho e^{i\theta_{\mathrm{pha}}})$. Every $\varepsilon$ here is the adiabatic
    ratio $\bar\lambda_{C}/\lambda$. The two objects must not be identified.
 
 2. **The parent printed two numbers.** Fifteen components at $\mu_{\Xi}$ have one Compton wavelength; the trace
@@ -37,7 +37,7 @@ $$
 5. **A collapse, not a loss.** No mass vanished, no length diverged, no rest frame disappeared. The image of the
    corner's output fell from two points to one.
 
-6. **The identity survives.** $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ holds on every component at the common mass, so the
+6. **The identity survives.** $\varepsilon=1/(\gamma\beta)$ holds on every component at the common mass, so the
    corner still ties the adiabatic expansion to a velocity statement. It prints the same velocity ratio sixteen
    times, not sixteen different ones.
 
@@ -52,4 +52,4 @@ $$
 - It is not claimed that the corner can tell the fifteen from the trace. It cannot; the mass is the same.
 - It is not claimed that the one-loop split restores a visible second number. The relative split is of order
   $10^{-3}$, so the output stays very nearly constant.
-- It is not claimed that $\varepsilon_{\mathrm{nrm}}$ — the sign on a word — is related to this one in any way.
+- It is not claimed that the other $\varepsilon$ — the sign on a word — is related to this one in any way.

@@ -10,7 +10,7 @@
 **The answer.**
 
 $$
-\boxed{\;\sigma=\sigma_{\mathrm{sca}}+\sigma_{\mathrm{cxn}},\qquad \varepsilon_{\mathrm{den}}-3p=4V-\sum_{k}\dot\Xi_{k}^{2}\ \text{unchanged},\qquad 15\ \text{currents, 14 independent potentials, where the parent has none}.\;}
+\boxed{\;\sigma=\sigma_{\mathrm{sca}}+\sigma_{\mathrm{cxn}},\qquad \varepsilon-3p=4V-\sum_{k}\dot\Xi_{k}^{2}\ \text{unchanged},\qquad 15\ \text{currents, 14 independent potentials, where the parent has none}.\;}
 $$
 
 Three statements, and only the third is new. The **additivity of the entropy** is exact at $g_{4}=0$, because the exchange term that couples the two sectors is the one term the substitution deletes. The **trace identity does not move**, because the coupling never appeared in it. The fifteen currents are the case's own discovery — fourteen independent potentials, since one direction is the trace — and they exist for a reason that has nothing to do with thermodynamics.
@@ -48,7 +48,7 @@ At $g_{4}\neq0$ no combination of the fifteen currents is ordinarily conserved, 
 At $g_{4}=0$ the algebra is abelian and fifteen ordinary continuities hold, each with a conserved charge. A conserved charge is a thermodynamic variable, so the case's state space acquires fifteen chemical potentials:
 
 $$
-\mathrm{d}\varepsilon_{\mathrm{den}}=T\,\mathrm{d}\sigma+\sum_{k}\mu_{k}\,\mathrm{d}\rho_{k}+\sum_{a=1}^{15}\varkappa_{a}\,\mathrm{d}q_{a}.
+\mathrm{d}\varepsilon=T\,\mathrm{d}\sigma+\sum_{k}\mu_{k}\,\mathrm{d}\rho_{k}+\sum_{a=1}^{15}\varkappa_{a}\,\mathrm{d}q_{a}.
 $$
 
 One of the fifteen is not independent of the densities — the condensate's $\mathrm{U}(1)$ direction is the trace flow and its charge is a function of $\sum_{k}\rho_{k}$ — so the count is fifteen currents and fourteen independent charges. That is the reduction the spectrum makes on the other side, where the sixteen scalars split fifteen-plus-one: the same trace direction, met once as a mass and once as a constraint.
@@ -59,11 +59,11 @@ And nothing is charged under them. The case's own fluid article proves that the 
 
 Three states, and the third is the case's signature.
 
-**The vacuum.** Unchanged from the parent: $\rho_{k}=0$, $p=\varepsilon_{\mathrm{den}}=0$, no temperature.
+**The vacuum.** Unchanged from the parent: $\rho_{k}=0$, $p=\varepsilon=0$, no temperature.
 
-**A scalar-only bath.** The connections are at their vacuum and the scalar is at temperature $T_{\mathrm{s}}$; $\varepsilon_{\mathrm{den}}-3p=4V-\sum\dot\Xi^{2}$ is non-zero for a coherent mode and zero for a bath, exactly as in the parent, and $g_{*}$ counts only the scalar's sixteen.
+**A scalar-only bath.** The connections are at their vacuum and the scalar is at temperature $T_{\mathrm{s}}$; $\varepsilon-3p=4V-\sum\dot\Xi^{2}$ is non-zero for a coherent mode and zero for a bath, exactly as in the parent, and $g_{*}$ counts only the scalar's sixteen.
 
-**A two-temperature state.** With $T_{\mathrm{cxn}}\neq T_{\mathrm{sca}}$ the stress is the sum of two equilibrium stresses and is **not** an equilibrium stress: the total $\varepsilon_{\mathrm{den}}-3p$ is the sum of two zeros, so the trace still vanishes, and a reader who takes a vanishing trace as a sign of equilibrium has drawn a conclusion the case does not support. That is the sharpest thermal difference between the case and its parent: at $g_{4}\neq0$ the exchange term drives the two temperatures together, and at $g_{4}=0$ nothing does.
+**A two-temperature state.** With $T_{\mathrm{cxn}}\neq T_{\mathrm{sca}}$ the stress is the sum of two equilibrium stresses and is **not** an equilibrium stress: the total $\varepsilon-3p$ is the sum of two zeros, so the trace still vanishes, and a reader who takes a vanishing trace as a sign of equilibrium has drawn a conclusion the case does not support. That is the sharpest thermal difference between the case and its parent: at $g_{4}\neq0$ the exchange term drives the two temperatures together, and at $g_{4}=0$ nothing does.
 
 ## The Blackbody Numbers
 
@@ -72,9 +72,9 @@ Three states, and the third is the case's signature.
 $$
 \varepsilon_{\mathrm{cxn}}=\frac{\pi^{2}}{30}\,g_{*}\,T^{4}\Big|_{g_{*}=30}=\pi^{2}T^{4},
 \qquad
-p=\frac{\varepsilon_{\mathrm{den}}}{3}=\frac{\pi^{2}}{3}T^{4},
+p=\frac{\varepsilon}{3}=\frac{\pi^{2}}{3}T^{4},
 \qquad
-s=\frac{4}{3}\frac{\varepsilon_{\mathrm{den}}}{T}=\frac{4\pi^{2}}{3}T^{3}.
+s=\frac{4}{3}\frac{\varepsilon}{T}=\frac{4\pi^{2}}{3}T^{3}.
 $$
 
 **Why $g_{*}=30$ and not $32$.** Two transverse polarisations per label and fifteen labels, so thirty. The longitudinal and timelike modes are removed by the Gauss law, whose right-hand side is zero here; the count is the transverse one and the removal is exact rather than approximate.
@@ -83,7 +83,7 @@ $$
 
 **The matter bath's coefficient is not fixed this way.** Its $g_{*}$ is computed from the sixteen scalars' and sixteen fermions' mass spectrum, which depends on the condensate and therefore on the fifteen constants. So the connection bath's thermodynamics is content-only and exact, while the matter bath's is a function of the parameters — another instance of the split the article keeps making.
 
-**The pressure and the trace.** $p=\varepsilon_{\mathrm{den}}/3$ gives $\varepsilon_{\mathrm{den}}-3p=0$ for the connection bath. That is not an accident of the blackbody law: it is the statement that the connection's stress is traceless because the connection is massless at every background, which is the section above's point read as a thermodynamic identity.
+**The pressure and the trace.** $p=\varepsilon/3$ gives $\varepsilon-3p=0$ for the connection bath. That is not an accident of the blackbody law: it is the statement that the connection's stress is traceless because the connection is massless at every background, which is the section above's point read as a thermodynamic identity.
 
 ## What Equilibrium Would Require
 
@@ -103,15 +103,15 @@ The two-temperature state is easiest to read as a table, and the table is the ar
 
 | quantity | the connection bath | the matter bath | the sum |
 | --- | --- | --- | --- |
-| $\varepsilon_{\mathrm{den}}$ | $\pi^{2}T_{\mathrm{c}}^{4}$ | $\varepsilon_{\mathrm{m}}(T_{\mathrm{s}})$ | $\pi^{2}T_{\mathrm{c}}^{4}+\varepsilon_{\mathrm{m}}$ |
+| $\varepsilon$ | $\pi^{2}T_{\mathrm{c}}^{4}$ | $\varepsilon_{\mathrm{m}}(T_{\mathrm{s}})$ | $\pi^{2}T_{\mathrm{c}}^{4}+\varepsilon_{\mathrm{m}}$ |
 | $p$ | $\pi^{2}T_{\mathrm{c}}^{4}/3$ | $p_{\mathrm{m}}(T_{\mathrm{s}})$ | $\pi^{2}T_{\mathrm{c}}^{4}/3+p_{\mathrm{m}}$ |
-| $\varepsilon_{\mathrm{den}}-3p$ | $0$ | $\varepsilon_{\mathrm{m}}-3p_{\mathrm{m}}$ | $\varepsilon_{\mathrm{m}}-3p_{\mathrm{m}}$ |
+| $\varepsilon-3p$ | $0$ | $\varepsilon_{\mathrm{m}}-3p_{\mathrm{m}}$ | $\varepsilon_{\mathrm{m}}-3p_{\mathrm{m}}$ |
 | $s$ | $4\pi^{2}T_{\mathrm{c}}^{3}/3$ | $s_{\mathrm{m}}(T_{\mathrm{s}})$ | the sum |
-| $w=p/\varepsilon_{\mathrm{den}}$ | $1/3$ | $w_{\mathrm{m}}$ | a weighted mean |
+| $w=p/\varepsilon$ | $1/3$ | $w_{\mathrm{m}}$ | a weighted mean |
 
-**What the sum is not.** It is not an equilibrium equation of state. A single equilibrium state has one temperature, and the sum has two; the total $p$ is not a function of the total $\varepsilon_{\mathrm{den}}$ alone, because the two temperatures are independent variables. So the pair $(\varepsilon_{\mathrm{den}},p)$ does not determine the state, and a reader who fits a single $w$ to the sum has fitted a two-parameter family with one number.
+**What the sum is not.** It is not an equilibrium equation of state. A single equilibrium state has one temperature, and the sum has two; the total $p$ is not a function of the total $\varepsilon$ alone, because the two temperatures are independent variables. So the pair $(\varepsilon,p)$ does not determine the state, and a reader who fits a single $w$ to the sum has fitted a two-parameter family with one number.
 
-**What the table shows about the trace.** The connection bath's row contributes a zero to $\varepsilon_{\mathrm{den}}-3p$ and drops out of the sum. So the total trace is the matter's, at every pair of temperatures — which is the section above's statement, made arithmetic.
+**What the table shows about the trace.** The connection bath's row contributes a zero to $\varepsilon-3p$ and drops out of the sum. So the total trace is the matter's, at every pair of temperatures — which is the section above's statement, made arithmetic.
 
 **The weighted mean and its range.** $w=(\varepsilon_{\mathrm{c}}/3+\varepsilon_{\mathrm{m}}w_{\mathrm{m}})/(\varepsilon_{\mathrm{c}}+\varepsilon_{\mathrm{m}})$ lies between $w_{\mathrm{m}}$ and $1/3$, and it moves as the temperature ratio moves. So the case's effective $w$ is not a constant: it is a function of the ratio, and the ratio is not determined by the case's dynamics. That is the thermal face of the decoupling.
 

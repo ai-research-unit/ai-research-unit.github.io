@@ -69,7 +69,7 @@ $$
 \sum_{\imath}\varepsilon_{\imath} Q_{1\imath}\overline{Q_{2\imath}},
 $$
 
-with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, and they are what the next entry of the category treats as the four forms and the four norms.
+with $\varepsilon=(1,-1,-1,-1)$, and they are what the next entry of the category treats as the four forms and the four norms.
 
 ### The Property Table
 

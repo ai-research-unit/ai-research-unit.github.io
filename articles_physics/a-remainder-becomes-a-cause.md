@@ -80,8 +80,8 @@ scale, as this case does, and the sentence's subject disappears while its number
 
 ## The Role It Plays Here
 
-**The classical answer is empty.** At $\mu_{\Xi}=0$ the tree potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$; its only zero inside
-the cone is $\phi=0$; the amplitude is undetermined because $\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(\mathsf U_{\mathrm{dir}})$
+**The classical answer is empty.** At $\mu_{\Xi}=0$ the tree potential is $\phi^{4}f(\hat U)$; its only zero inside
+the cone is $\phi=0$; the amplitude is undetermined because $\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(\hat U)$
 vanishes identically on the zero set. There is no classical amplitude for a loop to correct. The one-loop potential
 supplies the amplitude, $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$, and the direction, by maximising
 $Ae^{-2(f+B)/A}$.
@@ -197,7 +197,7 @@ identity of the two roles can be checked rather than asserted.
 
 - [The Classical Limit Keeps the Spectrum and Loses the Condensate](the-classical-limit-keeps-the-spectrum-and-loses-the-condensate.html). The classical theory has a vacuum and no condensate.
 - [The Error Bar Is the Loop's, Not the Deletion's](the-error-bar-is-the-loops-not-the-deletions.html). Whose error bar this number is.
-- [The One-Loop Coefficient of the Massless-Traceless Case](the-one-loop-coefficient-of-the-massless-traceless-case.html). $A(\mathsf U_{\mathrm{dir}})$ and the three computations it is confused with.
+- [The One-Loop Coefficient of the Massless-Traceless Case](the-one-loop-coefficient-of-the-massless-traceless-case.html). $A(\hat U)$ and the three computations it is confused with.
 - [The Effective Theory of the Massless-Traceless Case](the-effective-theory-of-the-massless-traceless-case.html). The exponent that the number now measures.
 - [The One Error Bar the Phase Cannot Own](the-one-error-bar-the-phase-cannot-own.html). The parent's reading of the same figure.
 - [What the Coefficient Is For in the Massless-Traceless Case](what-the-coefficient-is-for-in-the-massless-traceless-case.html). The running and the transmutation.

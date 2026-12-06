@@ -5,14 +5,14 @@
 
 ## Introduction
 
-**The question.** The classical limit $\varepsilon_{\mathrm{cls}}\to0$ is the first of the case's nine corners. In four categories of the
+**The question.** The classical limit $h/2\pi\to0$ is the first of the case's nine corners. In four categories of the
 corpus it is where a remainder is printed and a leading term is assumed. What does it do to a case whose only
 dimensionful parameter is one the loop supplies?
 
 **The answer.**
 
 $$
-\boxed{\;\text{at } \varepsilon_{\mathrm{cls}}\to0 \text{ the dilatation is exact; the case's only source of scale is that symmetry's anomaly, so the corner deletes the premise and not a correction.}\;}
+\boxed{\;\text{at } h/2\pi\to0 \text{ the dilatation is exact; the case's only source of scale is that symmetry's anomaly, so the corner deletes the premise and not a correction.}\;}
 $$
 
 **The claim.** With both scalar masses zero, every coefficient that survives in the action is dimensionless:
@@ -53,29 +53,29 @@ not one doubling number. With them gone the coefficient list is $g_{4}$, $\lambd
 three Yukawa numbers — eight, all of them pure.
 
 **What the limit does to the count.** Nothing. A loop is a correction to a coefficient and not a term of the
-display, so $\varepsilon_{\mathrm{cls}}\to0$ leaves nine rows, seven vertex types, eight constants and three blocks exactly where they
+display, so $h/2\pi\to0$ leaves nine rows, seven vertex types, eight constants and three blocks exactly where they
 were. The corner is not a truncation of the theory. It is a truncation of the theory's *scale dependence*, and in
 this case that truncation is total.
 
-**Why exactness is not a small statement.** A limit that sets $\varepsilon_{\mathrm{cls}}$ to zero normally leaves a classical theory
+**Why exactness is not a small statement.** A limit that sets $h/2\pi$ to zero normally leaves a classical theory
 whose answers the loop then corrects. Here the classical theory answers a different question. It says: the action has
 no preferred amplitude, so there is no such thing as "the" condensate to be corrected, and the symmetry that would
 have to be broken for a scale to appear is intact.
 
 ## What the Corner Deletes, and Why Everything Goes Together
 
-| object | at $\varepsilon_{\mathrm{cls}}\to0$ | the reason |
+| object | at $h/2\pi\to0$ | the reason |
 | --- | --- | --- |
 | the dilatation | exact | every surviving coefficient is dimensionless |
 | the running | gone | $b_{0}=34/3$ is a one-loop coefficient |
 | the anomalous trace | gone | it is the beta functions read on a background |
 | the condensate $\phi_{*}$ | gone | fixed by $\partial_{\phi}V_{\mathrm{eff}}=0$ |
-| the direction $\mathsf U_{\mathrm{dir}}_{*}$ | gone | fixed by minimising $f/A+c-\ln A$ |
+| the direction $\hat U_{*}$ | gone | fixed by minimising $f/A+c-\ln A$ |
 | the sixteen masses | zero | curvatures of $V_{\mathrm{eff}}$, not of $V_{0}$ |
 
 **The table is one deletion read six ways.** Each entry is a loop object. The classical limit does not make them
 small; it makes them undefined, because there is no classical equation for them to solve. $\phi_{*}$ is not
-"approximately zero" at $\varepsilon_{\mathrm{cls}}\to0$: the equation that determines it does not exist there.
+"approximately zero" at $h/2\pi\to0$: the equation that determines it does not exist there.
 
 **The mechanism has one moving part.** The case's chain is a classical symmetry, an anomaly that makes the scale
 dependence explicit, and a spontaneous breaking that gives every mass a common origin. The corner removes the first
@@ -149,7 +149,7 @@ the condensate is two per cent of the couplings' scale.
 
 ## A Limit That Changes Nothing
 
-**The trivial case of a limit.** $\varepsilon_{\mathrm{cls}}\to0$ removes loop corrections. In a theory whose answers carry no $h/2\pi$
+**The trivial case of a limit.** $h/2\pi\to0$ removes loop corrections. In a theory whose answers carry no $h/2\pi$
 already, the limit removes nothing: the map is the identity, and the classical theory *is* the theory.
 
 **Why that is not a compliment.** A leading term is identified by surviving when the loop is switched off. Here every
@@ -179,8 +179,8 @@ object.
 | $\Xi$ | the scalar matrix, $\Xi=t\mathbb{1}+\Xi_{0}$, $t=\tfrac14\operatorname{tr}\Xi$ |
 | $\mu_{\Xi},\ \mu_{s}$ | the two scalar masses, both zero here |
 | $\omega$ | the dilatation parameter, a real number |
-| $f(\mathsf U_{\mathrm{dir}})$ | the quartic evaluated on the direction $\mathsf U_{\mathrm{dir}}$, $\phi^{2}=\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$ |
-| $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient over $64\pi^{2}$ |
+| $f(\hat U)$ | the quartic evaluated on the direction $\hat U$, $\phi^{2}=\operatorname{tr}\hat U^{2}$ |
+| $A(\hat U)$ | the one-loop coefficient over $64\pi^{2}$ |
 | $c$ | the weighted mean of $\ln k_{i}$, $B=Ac$ |
 | $\phi_{*}$ | the generated amplitude, $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ |
 | $\alpha_{4}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$ |

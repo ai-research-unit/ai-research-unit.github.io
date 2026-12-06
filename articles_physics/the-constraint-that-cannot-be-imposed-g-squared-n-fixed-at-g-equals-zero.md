@@ -22,7 +22,7 @@ $$
 
 **The four parts.** (1) The corner is $1/N\to0$; the coordinate is the inverse colour number, and in the strong
 sector it is tied to the coupling by the planarity constraint. (2) The term it deletes is the quantum potential,
-$-\tfrac{\frac{h^{2}}{4\pi^{2}}}{2m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ in the polar form of the free density, which vanishes
+$-\tfrac{\hbar^{2}}{2m}\nabla^{2}\sqrt{\rho}/\sqrt{\rho}$ in the polar form of the free density, which vanishes
 in the mean field; the weight it would need in order to delete anything else, $g^{2}N$, is zero. (3) The number it
 prints is $0.333$ for $1/N$ at $N=3$, and $0$ for the coupling; the product is $0$. (4) What it refuses is a
 topological expansion: with no vertex there is nothing to draw at any order.
@@ -67,7 +67,7 @@ coupling. That is the article's title in one sentence.
 carries one term that the mean field removes,
 
 $$
-\mathcal Q=-\frac{h^{2}}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+\mathcal Q=-\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 the quantum potential of the scalar $h$. Its sign is the one the guidance equation carries in [the
@@ -139,15 +139,15 @@ the whole of the article.
 The polar form of the field equation is where the quantum potential appears, and it is also where the mean field's
 meaning is clearest.
 
-**The polar substitution.** Write $\psi=\sqrt{\rho}\,e^{\frac{2\pi iS}{h}}$. The free equation becomes two real ones: the
+**The polar substitution.** Write $\psi=\sqrt{\rho}\,e^{iS/\hbar}$. The free equation becomes two real ones: the
 continuity equation and the Hamilton–Jacobi equation
 
 $$
 \partial_tS+\frac{(\nabla S)^{2}}{2m}+V+\mathcal Q=0 .
 $$
 
-**The mean field.** $\mathcal Q$ is the only term carrying $\frac{h^{2}}{4\pi^{2}}$, and it vanishes when $\rho$ is smooth on the
-scale $\frac{h}{2\pi p}$. The large-$N$ reading is the same statement: the collective field's fluctuation about its mean is
+**The mean field.** $\mathcal Q$ is the only term carrying $\hbar^{2}$, and it vanishes when $\rho$ is smooth on the
+scale $\hbar/p$. The large-$N$ reading is the same statement: the collective field's fluctuation about its mean is
 $O(N^{-1/2})$, $\mathcal Q$ is built from that fluctuation's derivatives, and the term disappears in the limit.
 
 **What the equation becomes.** Without $\mathcal Q$ the equation is the classical Hamilton–Jacobi equation and the

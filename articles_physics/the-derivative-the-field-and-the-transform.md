@@ -499,7 +499,7 @@ The elementary functions are the flows written out. Every direct function lies i
 | the variable | $\tilde R$ | $\sum_{\imath} R_{\imath} e_{\imath}$, with $R_{\imath}=r_{\imath}+ir'_{\imath}$ |
 | the field | $\tilde\Xi$ | a biquaternion-valued function of $\tilde R$ |
 | the gradient | $\tilde\nabla_\Phi$ | $\sum_{\imath} e_{\imath}\partial/\partial R_{\imath}$ |
-| the conjugate gradient | $(\tilde\nabla_\Phi)^{\natural}$ | $\sum_{\imath}\varepsilon_{\imath} e_{\imath}\partial/\partial R_{\imath}$, $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ |
+| the conjugate gradient | $(\tilde\nabla_\Phi)^{\natural}$ | $\sum_{\imath}\varepsilon_{\imath} e_{\imath}\partial/\partial R_{\imath}$, $\varepsilon=(1,-1,-1,-1)$ |
 | the d'Alembertian | $\Box_\Phi$ | $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\partial^2/\partial R_t^2+\Delta_\Phi$ |
 | the spatial Laplacian | $\Delta_\Phi$ | $\sum_{\imath\in\{x,y,z\}}\partial^2/\partial R_{\imath}^2$ |
 | the Euclidean Laplacian | $\Box_\Phi$ | $\sum_{\imath}\partial^2/\partial q_{\imath}^2$ on $\mathbb{B}_{H}$ |

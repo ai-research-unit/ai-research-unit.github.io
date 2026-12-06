@@ -33,7 +33,7 @@ The de-gauging ray sends the couplings to zero at fixed masses, so the vertex co
 
 ### 4. The loop corner keeps the tree decays
 
-The loop corner sends $\varepsilon_{\mathrm{cls}}\to0$ at fixed couplings. The $Z$, the top and the Higgs all decay at tree level, and those widths survive the limit unchanged. The loop deletes the correction to the width, not the width. The row's phrase "with no loop there is no decay" is too strong.
+The loop corner sends $h/2\pi\to0$ at fixed couplings. The $Z$, the top and the Higgs all decay at tree level, and those widths survive the limit unchanged. The loop deletes the correction to the width, not the width. The row's phrase "with no loop there is no decay" is too strong.
 
 ### 5. The four ratios
 

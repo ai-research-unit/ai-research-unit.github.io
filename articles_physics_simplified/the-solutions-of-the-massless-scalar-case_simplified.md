@@ -24,7 +24,7 @@ in its spectrum at all.
 
 ### 2. The vacuum is a point
 
-Inside the cone $f>0$ on the sphere, so $V=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ vanishes only at $\phi=0$. The Hessian there is the
+Inside the cone $f>0$ on the sphere, so $V=\phi^{4}f(\hat U)$ vanishes only at $\phi=0$. The Hessian there is the
 zero matrix: sixteen zero eigenvalues. That is degenerate curvature at one point, not a family of minima — the
 potential grows quartically along each of the sixteen. The distinction is load-bearing: because the sixteen are
 not a manifold of minima, their masslessness is not symmetry-protected and the loop may gap them.
@@ -41,7 +41,7 @@ $16+2\times15=46$. The corpus refuses the word "Goldstone" for exactly this reas
 On $\operatorname{tr}\Xi^{2}=\phi^{2}$ the stationary directions satisfy a cubic matrix relation and have at
 most three distinct eigenvalues:
 
-| direction | pattern | $\operatorname{tr}\mathsf U_{\mathrm{dir}}$ | $f$ |
+| direction | pattern | $\operatorname{tr}\hat U$ | $f$ |
 |---|---|---|---|
 | $D$ | $(-3,1,1,1)/\sqrt{12}$ | $0$ | $7\lambda_{1}/12+\lambda_{2}$ |
 | $E$ | $(1,1,-1,-1)/2$ | $0$ | $\lambda_{1}/4+\lambda_{2}$ |
@@ -53,7 +53,7 @@ Rotating a candidate along its orbit is free at any amplitude, so the rule decid
 
 ### 5. The edges of the cone
 
-If $f$ vanishes at some $\mathsf U_{\mathrm{dir},0}$, the minimum set becomes the orbit $\{c\,U\mathsf U_{\mathrm{dir},0}U^{\dagger}\}$ and the
+If $f$ vanishes at some $\hat U_{0}$, the minimum set becomes the orbit $\{c\,U\hat U_{0}U^{\dagger}\}$ and the
 would-be Goldstones become real: dimension $6$ at $D$, $8$ at $E$, $0$ at the identity. That is flat by
 *tuning* the quartics to the cone's edge, not flat by symmetry, and it is the only way this case produces
 Goldstones. The generic vacuum is the point.

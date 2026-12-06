@@ -34,13 +34,13 @@ The sections that follow fix the operator, its dimension, and the size of the ef
 **The signs and the field strength.** The frame signs and the components are
 
 $$
-\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),\qquad
+\varepsilon=(1,-1,-1,-1),\qquad
 \epsilon_{0123}=+1,\qquad
 F_{0i}=E_i,\qquad
 F_{ij}=-\epsilon_{\imath\jmath\ell}B_{\imath} ,
 $$
 
-so that $\varepsilon_0=+1$ and $\varepsilon_{\imath}=-1$. The weight $\varepsilon_\rho$ is the corpus's plain weight (*Frame and Metric Conventions*): the sign with which the $\rho$-th unit squares. The two signs of $\varepsilon_{\mathrm{sgn}}$ are not decoration: they are what turns a lower pair of indices into an upper pair, and the weighted contraction that reproduces the dual below uses them.
+so that $\varepsilon_0=+1$ and $\varepsilon_{\imath}=-1$. The weight $\varepsilon_\rho$ is the corpus's plain weight (*Frame and Metric Conventions*): the sign with which the $\rho$-th unit squares. The two signs of $\varepsilon$ are not decoration: they are what turns a lower pair of indices into an upper pair, and the weighted contraction that reproduces the dual below uses them.
 
 **The two Dirac equations.** The mass is the linear Dirac pair
 
@@ -442,7 +442,7 @@ $$
 
 **The normalisation of $\sigma_{\imath\jmath}$.** The tensor is the Dirac one, $\sigma_{\imath\jmath}=\frac{i}{2}[\gamma_{\imath},\gamma_{\jmath}]=i\gamma_{\imath}\gamma_{\jmath}$ for ${\imath}\ne\jmath$. The companion *Matrix Representations Conventions* writes the same symbol for the half bivector $\frac14[\gamma_{\imath},\gamma_{\jmath}]=\frac12\gamma_{\imath}\gamma_{\jmath}$, which is $-\frac{i}{2}\sigma_{\imath\jmath}$. The factor is complex rather than real, so the two symbols carry opposite Hermiticity: with the half-bivector convention the electric family is Hermitian and the magnetic family anti-Hermitian. The sector assignment stated in this article belongs to the Dirac tensor, the object that enters the bilinear.
 
-**The four contractions.** The weight $\varepsilon_{\mathrm{sgn}}$ is what carries the metric into the sum, and the anticommutation relations do the rest:
+**The four contractions.** The weight $\varepsilon$ is what carries the metric into the sum, and the anticommutation relations do the rest:
 
 $$
 \sum_{\imath}\varepsilon_{\imath}\,\gamma_{\imath}\gamma_{\imath}=4I_4,\qquad
@@ -454,7 +454,7 @@ $$
 \sum_{\imath}\varepsilon_{\imath}\,\gamma_{\imath}\gamma_\alpha\gamma_\beta\gamma_\rho\gamma_{\imath}=+2\gamma_\alpha\gamma_\beta\gamma_\rho .
 $$
 
-In the frame used here the weight is $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, and the four sums read $4I_4$, $-2\gamma_\alpha$, $4\varepsilon_\alpha\delta_{\alpha\beta}I_4$ and $+2\gamma_\alpha\gamma_\beta\gamma_\rho$. The unweighted sum $\sum_{\imath}\gamma_{\imath}\gamma_{\imath}$ equals $-2I_4$, one $+1$ and three $-1$; it is a different object and not one of the four.
+In the frame used here the weight is $\varepsilon=(1,-1,-1,-1)$, and the four sums read $4I_4$, $-2\gamma_\alpha$, $4\varepsilon_\alpha\delta_{\alpha\beta}I_4$ and $+2\gamma_\alpha\gamma_\beta\gamma_\rho$. The unweighted sum $\sum_{\imath}\gamma_{\imath}\gamma_{\imath}$ equals $-2I_4$, one $+1$ and three $-1$; it is a different object and not one of the four.
 
 **The display.** Every array printed in this section is given twice: in the Peirce display first, labelled $\mathrm{pau}$, whose arrays are the ones the literature prints, and in the axis-free display after it, labelled $\mathrm{axf}$, which is the display of the body and of the corpus. The two are carried into one another by $L_{\mathrm{axf},e_{\imath}}=C_{\Pi}L_{\mathrm{pau},e_{\imath}}C_{\Pi}^{-1}$, and a conjugation by $C_{\Pi}$ changes no product, no anticommutator, no trace and no determinant, so every identity of the section holds in both. An array is a statement about one display; a basis operator named in the running text keeps the Peirce label, and its axis-free array is the conjugate. The label names the array and not the operator.
 
@@ -510,7 +510,7 @@ exhibits the magnetic moment $F_2$ and the EDM $F_3$ as the Hermitian and anti-H
 | $\mathcal{O}_{0k}:\ Q\mapsto-\vec e_{\imath} Q$; $\mathcal{O}_{ij}:\ Q\mapsto\vec e_{\imath} Q\vec e_z$ | The six EDM insertions; each is the bivector of its pair composed with the chirality basis operator |
 | $\mathcal{D}$ | The Hodge dual on the insertions; $\mathcal{D}(\mathcal{G}_{0k})=+\mathcal{G}_{k\imath}$, $\mathcal{D}(\mathcal{G}_{k\imath})=-\mathcal{G}_{0k}$, $\mathcal{D}^{2}=-1$, and $\mathcal{D}(\mathcal{G}_{\imath\jmath})=\tfrac12\sum_{\rho\sigma}\epsilon_{\imath\jmath\rho\sigma}\varepsilon_\rho\varepsilon_\sigma\mathcal{G}_{\rho\sigma}$ |
 | $\mathcal{O}_{\imath\jmath}=i\,\mathcal{D}(\mathcal{G}_{\imath\jmath})$ | The EDM insertion as $i$ times the dual of the bivector; on the timelike pair, $i\,(i\vec e_{\imath})=-\vec e_{\imath}$ |
-| $\varepsilon_\rho$ | The plain weight of *Frame and Metric Conventions*; with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, $\varepsilon_0=+1$ and $\varepsilon_{\imath}=-1$ |
+| $\varepsilon_\rho$ | The plain weight of *Frame and Metric Conventions*; with $\varepsilon=(1,-1,-1,-1)$, $\varepsilon_0=+1$ and $\varepsilon_{\imath}=-1$ |
 | $F_{0i}=E_i$, $F_{ij}=-\epsilon_{\imath\jmath\ell}B_{\imath}$ | The field strength components |
 | $\mathcal{L}_{\mathrm{EDM}}=i\,d\sum_{\imath\in\{x,y,z\}} E_{\imath}\tilde{Ξ}^*i(\vec e_{\imath}\tilde{Ξ})\vec e_x + i\,d\sum_{\imath\in\{x,y,z\}} B_{\imath}\tilde{Ξ}^*i(\vec e_{\imath}\tilde{Ξ}\vec e_z)\vec e_x$ | EDM Lagrangian |
 | $H_{\mathrm{NR}}=-d\sum_{\imath\in\{x,y,z\}} E_{\imath}\,i\vec e_{\imath}$ | EDM nonrelativistic Hamiltonian |

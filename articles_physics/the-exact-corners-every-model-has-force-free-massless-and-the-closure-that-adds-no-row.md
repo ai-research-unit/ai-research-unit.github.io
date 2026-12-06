@@ -29,7 +29,7 @@
 
 ## The Closure, `[C]`
 
-**What the closure is.** A fluid is the same density in other variables plus one input. The change of variables is the polar substitution — density, phase and spin frame — exact wherever the field is invertible and applied identically at every node. The input is the equation of state $\varepsilon_{\mathrm{den}}(\rho)$, which is not a row and not the output of any variation.
+**What the closure is.** A fluid is the same density in other variables plus one input. The change of variables is the polar substitution — density, phase and spin frame — exact wherever the field is invertible and applied identically at every node. The input is the equation of state $\varepsilon(\rho)$, which is not a row and not the output of any variation.
 
 **What it adds.** Nothing to the row count. The closure adds no row anywhere, changes no parameter and changes no vertex. Its entire content is a change of variables plus one function, and the function is the only part not derivable from the display.
 
@@ -54,11 +54,11 @@ Force-free, massless and single-group are the three corners every model has, and
 | Symbol | Meaning |
 |---|---|
 | `[C]` | the closure: polar substitution plus one supplied function, no row added |
-| $\varepsilon_{\mathrm{den}}(\rho)$ | the equation of state; the closure's only input |
+| $\varepsilon(\rho)$ | the equation of state; the closure's only input |
 | force-free | every source row struck; all invariant rows standing |
 | massless | every row that is an image of the vacuum struck |
 | single-group | every row needing a second coupling struck |
-| derived, supplied | the two provenances of $\varepsilon_{\mathrm{den}}(\rho)$, one per node |
+| derived, supplied | the two provenances of $\varepsilon(\rho)$, one per node |
 
 ## Further Reading
 

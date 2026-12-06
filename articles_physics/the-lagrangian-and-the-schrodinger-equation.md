@@ -25,7 +25,7 @@ This is the element-form variational principle. The field is one element $\tilde
 
 Nothing here is new in the physics. The action is the standard first-order action of a complex field, rewritten in the algebra. It predicts nothing the parent does not predict and solves nothing the parent does not solve. What it supplies is a compact statement of the equation, one derivation of the two currents, and a variational reading of the parent's two writings. The honest ledger is the subject of the sixth section.
 
-The two settings are distinguished from the first line. The parent has a constant-element setting, $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t$ and $\vec h_\Psi$ fixed numbers, and an operator setting, $\tilde H_\Psi=H\,e_t$ with $H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/2m+V$. The action below is written in both, but every result about a solution is a result of the constant setting, and no result is transferred from one setting to the other.
+The two settings are distinguished from the first line. The parent has a constant-element setting, $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t$ and $\vec h_\Psi$ fixed numbers, and an operator setting, $\tilde H_\Psi=\hat H\,e_t$ with $\hat H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/2m+V$. The action below is written in both, but every result about a solution is a result of the constant setting, and no result is transferred from one setting to the other.
 
 The formalism is that of *The Lagrangian and Hamiltonian Mechanics*, and the action principle is that of *The Non-Quantum Limit of the Action Principle and the Lagrangian*; this article applies the principle to the Schrödinger equation in its element form.
 
@@ -128,7 +128,7 @@ $$
 
 a form the companion article uses, because there the parameters are real and the variation cannot be complexified.
 
-Why the kinetic term is antisymmetrized. The symmetric combination $\mathrm{Sc}(\tilde\Xi^{*}\partial\tilde\Xi)$ is complex. Its real part is a total derivative, $\mathrm{Re}\,\mathrm{Sc}(\tilde\Xi^{*}\partial\tilde\Xi)=\tfrac14\partial\rho$ with $\rho=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2\,\mathrm{Sc}(\tilde\Xi\tilde\Xi^{*})$, and its imaginary part is the whole of the kinetic Lagrangian. The antisymmetrization keeps the imaginary part and discards the total derivative, which is the same device as in the standard action $\int\bigl[(i\frac{h}{2\pi 2})(Ξ_{\mathrm{wfn}}^{*}\dotΞ_{\mathrm{wfn}}-\dotΞ_{\mathrm{wfn}}^{*}Ξ_{\mathrm{wfn}})-Ξ_{\mathrm{wfn}}^{*}HΞ_{\mathrm{wfn}}\bigr]$. The companion uses the same identity once, in its kinetic term, and the identity is not repeated there.
+Why the kinetic term is antisymmetrized. The symmetric combination $\mathrm{Sc}(\tilde\Xi^{*}\partial\tilde\Xi)$ is complex. Its real part is a total derivative, $\mathrm{Re}\,\mathrm{Sc}(\tilde\Xi^{*}\partial\tilde\Xi)=\tfrac14\partial\rho$ with $\rho=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2\,\mathrm{Sc}(\tilde\Xi\tilde\Xi^{*})$, and its imaginary part is the whole of the kinetic Lagrangian. The antisymmetrization keeps the imaginary part and discards the total derivative, which is the same device as in the standard action $\int\bigl[(i\frac{h}{2\pi 2})(Ξ_{\mathrm{wfn}}^{*}\dotΞ_{\mathrm{wfn}}-\dotΞ_{\mathrm{wfn}}^{*}Ξ_{\mathrm{wfn}})-Ξ_{\mathrm{wfn}}^{*}\hat HΞ_{\mathrm{wfn}}\bigr]$. The companion uses the same identity once, in its kinetic term, and the identity is not repeated there.
 
 ### The Two Settings
 
@@ -136,7 +136,7 @@ The parent's two settings are different equations, and the variational principle
 
 **The constant setting.** $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t$ and $\vec h_\Psi$ fixed numbers. The equation is an ordinary differential equation in $r'_t$, the action is an integral over that one variable, and its Euler–Lagrange equation is the equation. The solution is the closed form $\tilde Q(r'_t)=\exp(-i\theta_{\mathrm{evo}})$, and along it the two currents of the previous section are conserved. Everything in this article about solutions is about this setting.
 
-**The operator setting.** $\tilde H_\Psi=H\,e_t$ with $H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/2m+V$. The equation is the ordinary Schrödinger equation, a partial differential equation. The action is the same expression with the operator in the coupling and an integral over $r'_t$ and the three space coordinates, and its Euler–Lagrange equation is the same equation, now a field equation. Its solution is not a finite product of exponentials, and the closed form of the constant setting does not apply.
+**The operator setting.** $\tilde H_\Psi=\hat H\,e_t$ with $\hat H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/2m+V$. The equation is the ordinary Schrödinger equation, a partial differential equation. The action is the same expression with the operator in the coupling and an integral over $r'_t$ and the three space coordinates, and its Euler–Lagrange equation is the same equation, now a field equation. Its solution is not a finite product of exponentials, and the closed form of the constant setting does not apply.
 
 **No transfer.** A statement about the constant setting is not a statement about the operator setting. The conserved energy of the previous section is a number in the first and a density in the second. The closed-form propagator of the first has no counterpart in the second. The variational principle is stated for the constant setting here; the operator setting's action is the standard field-theoretic one with a central operator, and its working out belongs to *The Hydrogen Atom in Biquaternionic Form: The Non-Relativistic Case* and to the companion article's Madelung section.
 
@@ -247,7 +247,7 @@ and the factor is the scalar-part convention, $2\,\mathrm{Sc}(\tilde Q)=2Q_t$, n
 
 ### Time translation
 
-Let $r'_t\mapsto r'_t+\varepsilon_{\mathrm{inf}}$ and suppose $\tilde H_\Psi$ constant, which is the setting of the parent's Section *The Equation in Polar Variables*. The Lagrangian has no explicit dependence on $r'_t$, so the canonical energy is conserved, and it is
+Let $r'_t\mapsto r'_t+\varepsilon$ and suppose $\tilde H_\Psi$ constant, which is the setting of the parent's Section *The Equation in Polar Variables*. The Lagrangian has no explicit dependence on $r'_t$, so the canonical energy is conserved, and it is
 
 $$
 E=\mathrm{Sc}\left[\frac{i h\,c}{4\pi}\tilde\Xi^{*}\partial\tilde\Xi-\frac{i h\,c}{4\pi}(\partial\tilde\Xi^{*})\tilde\Xi-\left(\frac{i h\,c}{4\pi}\bigl(\tilde\Xi^{*}\partial\tilde\Xi-(\partial\tilde\Xi^{*})\tilde\Xi\bigr)-\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi\right)\right]
@@ -325,7 +325,7 @@ The article adds a compact statement, one derivation of the two currents, and a 
 | $E=\mathrm{Sc}(\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi)$ | Energy; the time-translation charge |
 | $\tilde Q(r'_t)=\exp(-i\theta_{\mathrm{evo}})(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi)$ | Propagator of the constant setting; $\theta_{\mathrm{evo}}=\frac{2\pi h_t r'_t}{h\,c}$, $\theta=\frac{2\pi \lvert\vec h_\Psi\rvert r'_t}{h\,c}$ |
 | $h_t,\ \vec h_\Psi$ | Scalar and vector parts of $\tilde H_\Psi$, numbers in the constant setting |
-| $H$ | The operator of the operator setting |
+| $\hat H$ | The operator of the operator setting |
 
 ## Further Reading
 

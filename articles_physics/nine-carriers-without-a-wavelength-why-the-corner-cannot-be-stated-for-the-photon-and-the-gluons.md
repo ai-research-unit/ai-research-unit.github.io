@@ -5,11 +5,11 @@
 
 ## Introduction
 
-**The question.** The short-wavelength corner's coordinate is $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$, the carrier's
+**The question.** The short-wavelength corner's coordinate is $\varepsilon=\lambda_m/(2\pi L)$, the carrier's
 wavelength against the apparatus's length. A wavelength needs a mass. Nine of the layer's twenty-five carriers have
 none. What is the corner for them, and what does the answer say about the corner's domain?
 
-**The claim.** $\varepsilon_{\mathrm{ad}}$ needs a theory-side length, and the nine massless vectors have none. The corner exists
+**The claim.** $\varepsilon$ needs a theory-side length, and the nine massless vectors have none. The corner exists
 on sixteen of the twenty-five carrier fields — the three massive vectors, the twelve fermions and the scalar — so its
 domain is a proper subset of the roster. No other corner in the corpus has a restricted domain of this kind: the
 others are defined for every carrier and merely take a trivial value outside.
@@ -17,16 +17,16 @@ others are defined for every carrier and merely take a trivial value outside.
 **The answer.**
 
 $$
-\boxed{\;\varepsilon_{\mathrm{ad}}=\frac{\lambda_m}{2\pi L}=\frac{h}{4\pi^{2}\,m c L};
+\boxed{\;\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{\hbar}{2\pi m c L};
 \qquad
 \text{defined on}\ 3+12+1=16\ \text{of}\ 25\ \text{carriers};
 \qquad
 \text{undefined on the}\ 9\ \text{massless vectors}.\;}
 $$
 
-**The four parts.** (1) The corner is $\varepsilon_{\mathrm{ad}}\to0$, the short-wavelength limit; the coordinate is the carrier's
+**The four parts.** (1) The corner is $\varepsilon\to0$, the short-wavelength limit; the coordinate is the carrier's
 wavelength over the apparatus's length. (2) The term it deletes is the diffraction of a packet, of order
-$\varepsilon_{\mathrm{ad}}$; on a massless carrier there is no term to delete because there is no packet scale. (3) The number it
+$\varepsilon$; on a massless carrier there is no term to delete because there is no packet scale. (3) The number it
 prints is $6.1\times10^{-12}$ for the electron at $L=1$ cm, and nothing at all for the photon. (4) What it refuses is
 a universal domain: it is the only corner whose coordinate does not exist for every carrier.
 
@@ -42,15 +42,15 @@ The coordinate is a ratio, and a ratio needs two lengths; one of them has to com
 $\lambda_m$:
 
 $$
-\phi(x)=A(x)\,e^{iS(x)/\varepsilon_{\mathrm{ad}}},
+\phi(x)=A(x)\,e^{iS(x)/\varepsilon},
 \qquad
-\varepsilon_{\mathrm{ad}}=\frac{\lambda_m}{2\pi L}=\frac{h}{4\pi^{2}\,m c L}.
+\varepsilon=\frac{\lambda_m}{2\pi L}=\frac{\hbar}{2\pi m c L}.
 $$
 
-The envelope varies on the scale $L$, the phase on the scale $\lambda_m$, and $\varepsilon_{\mathrm{ad}}$ is the ratio. The corner
-$\varepsilon_{\mathrm{ad}}\to0$ is the statement that the phase varies much faster than the envelope.
+The envelope varies on the scale $L$, the phase on the scale $\lambda_m$, and $\varepsilon$ is the ratio. The corner
+$\varepsilon\to0$ is the statement that the phase varies much faster than the envelope.
 
-**Where the theory-side length comes from.** From the mass: $\lambda_m=\frac{h}{2\pi (mc)}$ is the Compton wavelength, the only
+**Where the theory-side length comes from.** From the mass: $\lambda_m=\hbar/(mc)$ is the Compton wavelength, the only
 length the layer can build without an apparatus. It exists for the massive vectors, for the twelve fermions and for
 the scalar, and for nothing else. A massless carrier has $\lambda_m=\infty$, so the ratio is infinite for every
 finite $L$.
@@ -82,7 +82,7 @@ and the coordinate is exactly undefined.
 
 **The table.**
 
-| group | carriers | mass | $\lambda_m$ | $\varepsilon_{\mathrm{ad}}$ at $L=1$ cm |
+| group | carriers | mass | $\lambda_m$ | $\varepsilon$ at $L=1$ cm |
 |---|---|---|---|---|
 | photon, gluons | $9$ | $0$ | $\infty$ | undefined |
 | $W^{\pm}$, $Z$ | $3$ | $80$–$91$ GeV | $2.5\times10^{-18}$ m | $3.9\times10^{-17}$ |
@@ -107,9 +107,9 @@ against its Compton wavelength.
 
 **The massless packet.** A photon packet has no minimum spread: it can be localised as sharply as the apparatus
 allows. Its diffraction angle is $\lambda/L$ with $\lambda$ the apparatus's wavelength, and there is no
-theory-side scale to compare it with. So the corner's remainder is of order one, not of order $\varepsilon_{\mathrm{ad}}$.
+theory-side scale to compare it with. So the corner's remainder is of order one, not of order $\varepsilon$.
 
-**The phase.** For a massive carrier the accumulated phase over $L$ is $2\pi L/\lambda_m=1/\varepsilon_{\mathrm{ad}}$, which is
+**The phase.** For a massive carrier the accumulated phase over $L$ is $2\pi L/\lambda_m=1/\varepsilon$, which is
 $1.6\times10^{11}$ for the electron at $1$ cm. For a photon the accumulated phase is $2\pi L/\lambda$, of order
 $2\pi$. The two numbers are the same formula with different $\lambda$, and only the first is a large parameter.
 
@@ -168,7 +168,7 @@ the carrier's $\lambda_m$ are of the same kind only if both are wavelengths. $L$
 is a length of the carrier. Dividing an arena length by a carrier length is exactly what the coordinate does, and
 with no carrier length there is nothing to divide.
 
-**What the chain refuses.** A ray limit for a massless carrier. A ray is the $\varepsilon_{\mathrm{ad}}\to0$ limit of a wave, and a
+**What the chain refuses.** A ray limit for a massless carrier. A ray is the $\varepsilon\to0$ limit of a wave, and a
 wave with no wavelength has no such limit; the geometric-optics limit of a scale-invariant field is the field itself,
 unchanged. That is the precise sense in which the corner cannot be *stated* for the nine: not that it is hard, but
 that its coordinate does not exist.
@@ -176,12 +176,12 @@ that its coordinate does not exist.
 ## Checks
 
 1. The electron. $\lambda_e=3.862\times10^{-13}$ m gives
-   $\varepsilon_{\mathrm{ad}}=6.1\times10^{-12}$ at $L=1$ cm.
+   $\varepsilon=6.1\times10^{-12}$ at $L=1$ cm.
 2. The $W$. $\lambda_W=1.973\times10^{-13}/8.038\times10^{4}=2.45\times10^{-18}$ m (MeV·m over MeV), so
-   $\varepsilon_{\mathrm{ad}}=3.9\times10^{-17}$ at $1$ cm.
-3. The top. $\lambda_t=1.973\times10^{-13}/172760=1.14\times10^{-18}$ m, so $\varepsilon_{\mathrm{ad}}=1.8\times10^{-17}$.
-4. The scalar. $\lambda_h=1.973\times10^{-13}/125250=1.58\times10^{-18}$ m, so $\varepsilon_{\mathrm{ad}}=2.5\times10^{-17}$.
-5. The photon. $\lambda\sim2L$, so $\varepsilon_{\mathrm{ad}}\sim1/\pi=0.32$; the coordinate is of order one at every $L$.
+   $\varepsilon=3.9\times10^{-17}$ at $1$ cm.
+3. The top. $\lambda_t=1.973\times10^{-13}/172760=1.14\times10^{-18}$ m, so $\varepsilon=1.8\times10^{-17}$.
+4. The scalar. $\lambda_h=1.973\times10^{-13}/125250=1.58\times10^{-18}$ m, so $\varepsilon=2.5\times10^{-17}$.
+5. The photon. $\lambda\sim2L$, so $\varepsilon\sim1/\pi=0.32$; the coordinate is of order one at every $L$.
 6. The domain. $3+12+1=16$ of $25$; the nine massless vectors are the complement.
 
 ## Summary
@@ -201,8 +201,8 @@ expansion parameter is the apparatus's, not the layer's.
 
 | symbol | meaning |
 |---|---|
-| $\varepsilon_{\mathrm{ad}}$ | $\lambda_m/(2\pi L)$, the corner's coordinate |
-| $\lambda_m$ | $\frac{h}{2\pi (mc)}$, the carrier's Compton wavelength |
+| $\varepsilon$ | $\lambda_m/(2\pi L)$, the corner's coordinate |
+| $\lambda_m$ | $\hbar/(mc)$, the carrier's Compton wavelength |
 | $L$ | the apparatus's length |
 | $m$ | the carrier mass, absent for the nine massless vectors |
 | $\phi,A,S$ | the field, its envelope and its phase |
@@ -212,7 +212,7 @@ expansion parameter is the apparatus's, not the layer's.
 
 ## Further Reading
 
-- [The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon_{\mathrm{ad}}$ for a Packet](../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html). What the coordinate does on the sixteen.
+- [The Ray Limit of a Free Field Is Exact for a Plane Wave and Wrong by $\varepsilon$ for a Packet](../articles_physics/the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet.html). What the coordinate does on the sixteen.
 - [Interference Without a Force: What the Corner Deletes and What Survives It](../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html). Where the corner's edge sits.
 - [The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory](../articles_physics/the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory.html). The other corner that turns on the same length.
 - [The Photon as the Unbroken Mixture: One Null Direction, Three Parents](../articles_physics/the-photon-as-the-unbroken-mixture.html). The massless carrier's content.

@@ -32,7 +32,7 @@ For a plane wave, $\vec E\perp\vec B$ and $|\vec E|=|\vec B|$, so
 $$
 F^{2}=2\bigl(|\vec B|^{2}-|\vec E|^{2}\bigr)=0\quad\Longrightarrow\quad\mathcal L_{\mathrm{em}}=-\tfrac14F^{2}=0\quad\Longrightarrow\quad S_{\text{wave}}=0
 $$
-over every region — not a paradox, since the energy $\int(|\vec E|^{2}+|\vec B|^{2})/2$ is nonzero and the two densities are equal pointwise. A reader who confuses the two will think the result is wrong; the density and the Hamiltonian density are different objects, and their difference is exactly the energy the wave carries. For a Coulomb field $\vec E=ϙ\vec u_r/(4\pi r^{2})$, $\vec B=0$, the density is $-\tfrac12|\vec E|^{2}$, and over time $T$ and a ball of radius $r_0$,
+over every region — not a paradox, since the energy $\int(|\vec E|^{2}+|\vec B|^{2})/2$ is nonzero and the two densities are equal pointwise. A reader who confuses the two will think the result is wrong; the density and the Hamiltonian density are different objects, and their difference is exactly the energy the wave carries. For a Coulomb field $\vec E=ϙ\hat r/(4\pi r^{2})$, $\vec B=0$, the density is $-\tfrac12|\vec E|^{2}$, and over time $T$ and a ball of radius $r_0$,
 $$
 S=-\frac T2\int_{r<r_0}\mathrm d^{3}r\,|\vec E|^{2}=-\frac T2\cdot\frac{ϙ^{2}}{4\pi r_0}=-\frac{ϙ^{2}T}{8\pi r_0},
 $$

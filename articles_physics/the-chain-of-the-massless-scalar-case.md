@@ -41,9 +41,9 @@ With one source per carrier,
 
 $$
 Z[J]=\int\mathcal D\Xi\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
-\exp\Bigl(\frac{2\pi i}{h}\bigl(S_{\mu_{\Xi}=\mu_{s}=0}+\text{source pairings}\bigr)\Bigr),
+\exp\Bigl(\frac{i}{\hbar}\bigl(S_{\mu_{\Xi}=\mu_{s}=0}+\text{source pairings}\bigr)\Bigr),
 \qquad
-W=-i\frac{h}{2\pi}\ln Z,\qquad
+W=-i\hbar\ln Z,\qquad
 \Gamma[\Phi]=W[J]-\int J\Phi .
 $$
 
@@ -53,7 +53,7 @@ only difference from the parent's functional is the two missing quadratic terms 
 **The fermion integral.** The eight Weyl fields enter quadratically:
 
 $$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{2\pi i}{h}\int\bar\xi\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{i}{\hbar}\int\bar\xi\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
 =\det\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr),
 $$
 
@@ -104,14 +104,14 @@ determinant was saved by the one.
 
 ## The Reorganisation of the Loop Expansion
 
-**The ordinary counting.** In a theory with a mass $m$ the loop expansion is an expansion in $\frac{h}{2\pi}$ at fixed
+**The ordinary counting.** In a theory with a mass $m$ the loop expansion is an expansion in $\hbar$ at fixed
 $m$, and the logarithmic corrections are functions of $\ln(k^{2}/m^{2})$. The mass provides the scale that makes
 $\ln$ well defined and gives the series a small parameter when the external momentum is far from $m$.
 
 **The counting here.** There is no $m$. The only dimensionful quantity in the classical action is the
 renormalisation scale $\mu$ that the regulator introduces, and the only dimensionless quantities are the
-couplings. So the loop expansion is an expansion in the quartics — $\frac{h}{2\pi}\lambda_{i}$, $\frac{hg_{4}^{2}}{2\pi}$,
-$\frac{hy^{2}}{2\pi}$ — and its logarithms are $\ln(k^{2}/\mu^{2})$. The series is well defined; what it lacks is a
+couplings. So the loop expansion is an expansion in the quartics — $\hbar\lambda_{i}$, $\hbar g_{4}^{2}$,
+$\hbar y^{2}$ — and its logarithms are $\ln(k^{2}/\mu^{2})$. The series is well defined; what it lacks is a
 preferred scale to evaluate it at.
 
 **The consequence.** The one-loop effective potential is not a small correction to a tree mass: it is the first
@@ -154,12 +154,12 @@ theory, decides where the field sits.
 
 ## Why the Loop Is Organised by the Quartics
 
-**No mass to order by.** A loop with $L$ loops and $V$ quartic vertices scales as $\left(\frac{h}{2\pi}\right)^{L}$ times a product of
+**No mass to order by.** A loop with $L$ loops and $V$ quartic vertices scales as $\hbar^{L}$ times a product of
 couplings, and every internal scalar line contributes $1/k^{2}$. With no mass in the propagator the only
 dimensionful objects are the external momenta and $\mu$, so each diagram is a homogeneous function of them, and
 the whole series reorganises into powers of the quartics times logarithms of dimensionless ratios.
 
-**The consequence for the coefficient.** The one-loop coefficient $A(\mathsf U_{\mathrm{dir}})$ is a sum of squares of the
+**The consequence for the coefficient.** The one-loop coefficient $A(\hat U)$ is a sum of squares of the
 couplings — $\operatorname{tr}H^{2}$, $g_{4}^{4}\sum w^{2}$, $y^{4}$ — and not a sum of masses. That is the
 structural statement the coefficient article takes as its starting point: the case's one-loop coefficient is
 quadratic in the couplings because there is no mass to make it linear.
@@ -172,7 +172,7 @@ that both are present and that the split between them is the subject of the effe
 
 It does not re-derive the generating functional, the source roster or the connected functional, which are the
 parent's. It does not regulate the determinants or perform the subtraction, which is the regulator article's. It
-does not evaluate $A(\mathsf U_{\mathrm{dir}})$ or minimise the potential, which is the effective-theory article's. It does not
+does not evaluate $A(\hat U)$ or minimise the potential, which is the effective-theory article's. It does not
 choose between a mass regulator and a momentum cutoff: it states that either makes the Gaussian finite and
 leaves the choice to the article that does the sum.
 

@@ -33,7 +33,7 @@ $\frac74\varepsilon_\gamma$ and the mixture's energy is $(1+\frac74)aT^{4}=\frac
 background. It states the two ideal gases and their mixture.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\imath\jmath}$
-with four $+1$, the weight is $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the $1/c$ in the time
+with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the $1/c$ in the time
 slot, and the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$. The mode count uses $h$: one state occupies
 $h^{3}$ of phase space, and $k_B$ is written explicitly in every thermal factor.
 
@@ -86,7 +86,7 @@ $$
 
 **The pressure and the entropy.** The pressure is one third of the energy density, $p_\gamma=\varepsilon_\gamma/3$,
 because a massless mode's energy scales as $V^{-1/3}$ and $p=-\partial E/\partial V$ at fixed entropy. The entropy
-density follows from $s=(\varepsilon_{\mathrm{den}}+p)/T$:
+density follows from $s=(\varepsilon+p)/T$:
 
 $$
 s_\gamma=\frac{4}{3}\frac{\varepsilon_\gamma}{T}=\frac{4}{3}aT^{3},
@@ -104,8 +104,8 @@ per unit of entropy.
 | $n_\gamma$ | $4.11\times10^{8}\ \mathrm{m^{-3}}$ | $2.029\times10^{7}\times2.725^{3}$ |
 | $\varepsilon_\gamma$ | $4.17\times10^{-14}\ \mathrm{J\,m^{-3}}$ | $aT^{4}$ |
 | $\varepsilon_\gamma$ in mixed units | $0.260\ \mathrm{eV\,cm^{-3}}$ | $4.17\times10^{-14}/1.602\times10^{-19}/10^{6}$ |
-| $p_\gamma$ | $1.39\times10^{-14}\ \mathrm{Pa}$ | $\varepsilon_{\mathrm{den}}/3$ |
-| $\rho_\gamma=\varepsilon_{\mathrm{den}}/c^{2}$ | $4.64\times10^{-31}\ \mathrm{kg\,m^{-3}}$ | $\varepsilon_{\mathrm{den}}/8.988\times10^{16}$ |
+| $p_\gamma$ | $1.39\times10^{-14}\ \mathrm{Pa}$ | $\varepsilon/3$ |
+| $\rho_\gamma=\varepsilon/c^{2}$ | $4.64\times10^{-31}\ \mathrm{kg\,m^{-3}}$ | $\varepsilon/8.988\times10^{16}$ |
 | $s_\gamma$ | $2.04\times10^{-14}\ \mathrm{J\,m^{-3}K^{-1}}$ | $\frac43aT^{3}$ |
 
 The mass density is $2.8\times10^{-4}$ of a proton mass per cubic metre, which is why the microwave background gravitates
@@ -152,14 +152,14 @@ The $\frac34$ is the factor $1-2^{-2}$: the exclusion principle removes one quar
 **The energy, in full.** One more power of $x$:
 
 $$
-\varepsilon_{\mathrm{den}}=2\int\frac{\mathrm d^{3}p}{h^{3}}\frac{cp}{e^{cp/k_BT}+1}
+\varepsilon=2\int\frac{\mathrm d^{3}p}{h^{3}}\frac{cp}{e^{cp/k_BT}+1}
 =\frac{8\pi(k_BT)^{4}}{h^{3}c^{3}}\int_0^\infty\frac{x^{3}\mathrm dx}{e^{x}+1}.
 $$
 
 Now $\int x^{3}\mathrm dx/(e^{x}+1)=(1-2^{-3})\Gamma(4)\zeta(4)=\frac78\cdot\frac{\pi^{4}}{15}$, so
 
 $$
-\varepsilon_{\mathrm{den}}=\frac78\cdot\frac{8\pi^{5}}{15}\frac{(k_BT)^{4}}{h^{3}c^{3}}=\frac78\varepsilon_\gamma .
+\varepsilon=\frac78\cdot\frac{8\pi^{5}}{15}\frac{(k_BT)^{4}}{h^{3}c^{3}}=\frac78\varepsilon_\gamma .
 $$
 
 The exponent in the suppression factor is $1-2^{-3}$ and not $1-2^{-2}$: the energy integral weights the high-$x$ tail
@@ -195,10 +195,10 @@ n=n_0\left[1-\frac{\ln 2}{3\zeta(3)}\left(\frac{m_ec^{2}}{k_BT}\right)^{2}\right
 $$
 
 so at $k_BT=2m_ec^{2}$ the density is low by $0.192/4=4.8$ per cent. The energy's correction has a different
-coefficient, and that difference is why a massive pair plasma has $p<\varepsilon_{\mathrm{den}}/3$: the trace of the stress tensor is
+coefficient, and that difference is why a massive pair plasma has $p<\varepsilon/3$: the trace of the stress tensor is
 proportional to the mass, and the mass is the only scale that can break the tracelessness.
 
-**The pressure.** $p=\varepsilon_{\mathrm{den}}/3$ in the massless limit; the mass makes the equation of state softer, and the
+**The pressure.** $p=\varepsilon/3$ in the massless limit; the mass makes the equation of state softer, and the
 correction is of order $(m/k_BT)^{2}$.
 
 **The threshold and the two temperatures.** The pair threshold is $2m_ec^{2}=1.022\ \mathrm{MeV}$, which is
@@ -240,7 +240,7 @@ article states it as an order.
 **The total energy.** Sum the two gases at one temperature:
 
 $$
-\varepsilon_{\mathrm{den}}=\varepsilon_\gamma+\varepsilon_{e^{+}e^{-}}
+\varepsilon=\varepsilon_\gamma+\varepsilon_{e^{+}e^{-}}
 =aT^{4}\Bigl(1+\frac74\Bigr)=\frac{11}{4}aT^{4}=2.75\,aT^{4},
 \qquad
 g_{*}=2+\frac78\times4=5.5 .
@@ -248,7 +248,7 @@ $$
 
 The two ways of writing the same number are worth keeping side by side: $g_*$ counts degrees of freedom with the
 fermionic weight $\frac78$, and $\frac{11}{4}$ is what the count gives when the photon's two polarisations are the unit.
-The relation is $\varepsilon_{\mathrm{den}}=g_*\,aT^{4}/2$, the factor $\frac12$ being the photon's two states.
+The relation is $\varepsilon=g_*\,aT^{4}/2$, the factor $\frac12$ being the photon's two states.
 
 **The effective count, itemised.**
 
@@ -269,9 +269,9 @@ decoupling is the standard example. The category's thermodynamics is the equilib
 the cosmology's. After decoupling the photon temperature falls as $1/a$ and the neutrino temperature as $1/a$ with a
 different effective count, so the ratio is fixed by the entropy transfer at the decoupling.
 
-**The two limits.** For $k_BT\gg m_ec^{2}$, $g_*=5.5$ and $\varepsilon_{\mathrm{den}}=2.75\,aT^{4}$. For $k_BT\ll m_ec^{2}$ the pairs
+**The two limits.** For $k_BT\gg m_ec^{2}$, $g_*=5.5$ and $\varepsilon=2.75\,aT^{4}$. For $k_BT\ll m_ec^{2}$ the pairs
 are Boltzmann-suppressed and $g_*\to2$: at $k_BT=0.1\ \mathrm{MeV}$ the factor $e^{-5.11}=6.0\times10^{-3}$ makes the
-pair contribution to $g_*$ about $0.02$, so $g_*=2.02$ and $\varepsilon_{\mathrm{den}}=aT^{4}$ to two per cent. The crossover is not a
+pair contribution to $g_*$ about $0.02$, so $g_*=2.02$ and $\varepsilon=aT^{4}$ to two per cent. The crossover is not a
 step; it is the exponential, and its width is the factor twenty between $25\ \mathrm{keV}$ and $511\ \mathrm{keV}$.
 
 **Entropy, and the temperature's history.** The entropy density is $s=\frac43aT^{3}$ for the photon gas and
@@ -289,7 +289,7 @@ number this article can state without computing the decoupling in detail.
 
 ## The Trace Anomaly's Residue
 
-The pressure's deviation from $\varepsilon_{\mathrm{den}}/3$ has a piece of order $\alpha^{2}(k_BT)^{4}/m^{4}$ at low temperature, and
+The pressure's deviation from $\varepsilon/3$ has a piece of order $\alpha^{2}(k_BT)^{4}/m^{4}$ at low temperature, and
 the piece is the thermal Euler–Heisenberg term. It is the trace anomaly's finite-temperature residue, and the
 effective theory's article computes the coefficient. At $k_BT=m_ec^{2}$ the relative size is
 $\alpha^{2}=(1/137.036)^{2}=5.3\times10^{-5}$, and it falls as $(k_BT/m_ec^{2})^{4}$.
@@ -306,12 +306,12 @@ available, and the fourth power is the dimension of the energy density.
 3. The photon number. $\int x^{2}\mathrm dx/(e^{x}-1)=2\zeta(3)$; $n_\gamma=2.029\times10^{7}(T/\mathrm K)^{3}\ \mathrm{m^{-3}}$.
 4. The present number. $T=2.725\ \mathrm{K}$ gives $n_\gamma=4.11\times10^{8}\ \mathrm{m^{-3}}$.
 5. The present energy. $\varepsilon_\gamma=4.17\times10^{-14}\ \mathrm{J\,m^{-3}}=0.260\ \mathrm{eV\,cm^{-3}}$.
-6. The present mass density. $\varepsilon_{\mathrm{den}}/c^{2}=4.64\times10^{-31}\ \mathrm{kg\,m^{-3}}$.
+6. The present mass density. $\varepsilon/c^{2}=4.64\times10^{-31}\ \mathrm{kg\,m^{-3}}$.
 7. The present entropy. $s=\frac43aT^{3}=2.04\times10^{-14}\ \mathrm{J\,m^{-3}K^{-1}}=1.48\times10^{9}k_B\,\mathrm{m^{-3}}$.
 8. The pair's neutrality. $\mu=0$, because $n(\mu)$ is strictly increasing and $n(\mu)=n(-\mu)$.
 9. The pair's number. $12\pi\zeta(3)/(16\pi\zeta(3))=\frac34$.
 10. The pair's energy. $(1-2^{-3})=\frac78$ per species; $\frac74$ in total.
-11. The mixture. $g_*=2+\frac78\times4=5.5$; $\varepsilon_{\mathrm{den}}=2.75\,aT^{4}$.
+11. The mixture. $g_*=2+\frac78\times4=5.5$; $\varepsilon=2.75\,aT^{4}$.
 12. The threshold. $2m_ec^{2}=1.022\ \mathrm{MeV}$; $1.19\times10^{10}\ \mathrm{K}$, with suppression from $5.93\times10^{9}\ \mathrm{K}$.
 13. The freeze-out. $k_BT\sim25\ \mathrm{keV}$; $e^{-20}=2.06\times10^{-9}$.
 14. The residue. $\alpha^{2}(k_BT)^{4}/m^{4}$; $5.3\times10^{-5}$ relative at $k_BT=m_ec^{2}$.
@@ -322,8 +322,8 @@ The photon gas is $aT^{4}$ with two polarisations and zero chemical potential. T
 opposite potentials, neutrality giving $\mu=0$, and $\frac34$ and $\frac78$ of the photon's number and energy per
 species in the massless limit.
 
-The mixture has $g_{*}=5.5$, $\varepsilon_{\mathrm{den}}=2.75\,aT^{4}$ and one temperature in equilibrium. The trace anomaly's residue
-is the pressure's deviation from $\varepsilon_{\mathrm{den}}/3$, of order $\alpha^{2}(k_BT)^{4}/m^{4}$, and the entropy count fixes the
+The mixture has $g_{*}=5.5$, $\varepsilon=2.75\,aT^{4}$ and one temperature in equilibrium. The trace anomaly's residue
+is the pressure's deviation from $\varepsilon/3$, of order $\alpha^{2}(k_BT)^{4}/m^{4}$, and the entropy count fixes the
 temperature's history through $T\propto1/(a g_{*s}^{1/3})$.
 
 ## Summary of Notation
@@ -335,7 +335,7 @@ temperature's history through $T\propto1/(a g_{*s}^{1/3})$.
 | $\mu$ | the pair's chemical potential, zero by neutrality |
 | $g_{*}$ | $2+\frac78\times4=5.5$, the effective species count |
 | $g_{*s}$ | the entropy-weighted count, equal to $g_*$ when all species are massless |
-| $\varepsilon_{\mathrm{den}}$ | the energy density |
+| $\varepsilon$ | the energy density |
 | $T$ | the common temperature |
 
 ## Further Reading

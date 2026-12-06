@@ -453,7 +453,7 @@ M_{\imath} N_i^* + N_i M_{\imath} = 0, \qquad
 N_i N_j = \delta_{ij}\mathbf{1} + i\varepsilon_{\imath\jmath\ell}N_{\imath},
 $$
 
-which is the role the Dirac algebra plays in the standard formalism; the free Lagrangian is Klein–Gordon compatible because of it. The sign of the $\varepsilon_{\mathrm{sgn}}$ term is not fixed by the algebra: the source takes it $+$ for a right-handed triad $n_i$ and $-$ for a left-handed one, and the displayed plus is that choice. The covariant derivative is
+which is the role the Dirac algebra plays in the standard formalism; the free Lagrangian is Klein–Gordon compatible because of it. The sign of the $\varepsilon$ term is not fixed by the algebra: the source takes it $+$ for a right-handed triad $n_i$ and $-$ for a left-handed one, and the displayed plus is that choice. The covariant derivative is
 
 $$
 \partial/\partial x_{\imath}\,\tilde{Ξ}_{\rho} \;\longmapsto\;
@@ -611,7 +611,7 @@ What is missing is not a technical detail but the theory. Nothing determines the
 | $\tilde F_{\imath} = g_{\imath\jmath}\tilde E_{\Phi,\jmath}$, $\langle \tilde F_{\imath}, \tilde E_{\Phi,\jmath}\rangle_{\natural} = \delta_{\imath\jmath}$ | Material dual frame (inverse tetrad) |
 | $iL_{\mathrm{axf},e_a}R_{\mathrm{axf},\vec e_{\mathrm{spt}(a)}}$ | The four frame basis operators of the vector legs, with $\mathrm{spt}(t)=x$ and $\mathrm{spt}(\varsigma_{\mathrm{spt}})=y$; the fifth basis operator of the frame is $\mathsf{V}_{\mathrm{vol}}=-iR_{\vec e_z}$, a pure right multiplier |
 | $S_{ab}=\tfrac14[iL_{e_a}R_{\vec e_{\mathrm{spt}(a)}},iL_{e_b}R_{\vec e_{\mathrm{spt}(b)}}]$ | Spin basis operator, a quarter of the commutator of two frame basis operators; a derived form |
-| $\varepsilon_a$, $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ | The plain weight of a contraction, the basis operators' multiplication weight; a property of the multiplication, not of a frame; not the Levi-Civita $\varepsilon_{\imath\jmath\rho\sigma}$ and not the world metric $g_{\imath\jmath}$ |
+| $\varepsilon_a$, $\varepsilon=(1,-1,-1,-1)$ | The plain weight of a contraction, the basis operators' multiplication weight; a property of the multiplication, not of a frame; not the Levi-Civita $\varepsilon_{\imath\jmath\rho\sigma}$ and not the world metric $g_{\imath\jmath}$ |
 | $e_{\mathrm{inf},a}=(e_t,i\vec e_x,i\vec e_y,i\vec e_z)$ | Informational basis; the basis operator of $e_{\mathrm{inf},a}$ is even, and multiplication by the odd basis operator $iR_{\mathrm{axf},\vec e_x}$ carries it to the vector generators |
 | $F_{\mathrm{inf},\imath}=e_{\imath a}e_{\mathrm{inf},a}$ | Informational dual frame; the exact transcription of the source's Dirac operator uses it |
 | $e_{\imath a}$ | Inverse vierbein components; world slot first, frame label second |

@@ -17,7 +17,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 1, the classical limit |
-| coordinate | $\varepsilon_{\mathrm{cls}}\to0$ |
+| coordinate | $h/2\pi\to0$ |
 | term deleted | the quark bubble $-\tfrac23N_f$ in $b_0$ |
 | number printed | $\tfrac{2}{11}=18\%$ at three flavours, $\tfrac{4}{11}=36\%$ at six |
 | refused | that quenching is small, and that it equals $N_f=0$ |

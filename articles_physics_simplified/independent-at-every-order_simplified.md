@@ -49,7 +49,7 @@ expansion small. Its "unchanged" cannot be strengthened anywhere, so it is not i
 ### 5. The sixth: a function of $\Xi_{0}$ alone
 
 $$
-\Gamma_{\mathrm{f}}=-i\frac{h}{2\pi}\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
+\Gamma_{\mathrm{f}}=-i\hbar\,\operatorname{tr}\ln\bigl(iD\!\!\!/\,+y\Xi_{0}\bigr).
 $$
 
 The scalar enters only through the mass insertion $y\Xi_{0}$ and the commutator $[t_{a},\Xi_{0}]$; the trace direction

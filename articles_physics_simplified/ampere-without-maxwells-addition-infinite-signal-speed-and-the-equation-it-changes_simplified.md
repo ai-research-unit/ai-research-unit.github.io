@@ -23,7 +23,7 @@ $$
 
 ### 1. Only one of the two collapses touches the field
 
-$\varepsilon_{\mathrm{cls}}\to0$ changes the matter's currents and not the field's equations: the photon is classical at every $h/2\pi$. The $v/c\to0$ collapse does everything. The magnetic field is order $v/c$ relative to the electric one and its time derivative order $(v/c)^{2}$, so Faraday's law becomes $\nabla\times\mathbf E=0$ and Ampère's law loses its displacement current, which is of the same order.
+$h/2\pi\to0$ changes the matter's currents and not the field's equations: the photon is classical at every $h/2\pi$. The $v/c\to0$ collapse does everything. The magnetic field is order $v/c$ relative to the electric one and its time derivative order $(v/c)^{2}$, so Faraday's law becomes $\nabla\times\mathbf E=0$ and Ampère's law loses its displacement current, which is of the same order.
 
 ### 2. The equation that changes
 
@@ -74,7 +74,7 @@ An elliptic equation needs a boundary condition and no initial condition, so the
 ## What the Article Does Not Claim
 
 - It does not claim the corner is inconsistent; the inconsistency appears only when $\partial_t\rho\neq0$.
-- It does not claim the field sector is affected by $\varepsilon_{\mathrm{cls}}\to0$.
+- It does not claim the field sector is affected by $h/2\pi\to0$.
 - It does not derive Maxwell's equations.
 - It does not claim the displacement current is numerically large; it claims it is structurally necessary.
 

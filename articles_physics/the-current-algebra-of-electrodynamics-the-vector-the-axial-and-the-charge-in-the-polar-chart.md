@@ -34,7 +34,7 @@ spontaneously. It states the abelian algebra and its representation. It does not
 coefficient from first principles; the coefficient is the vacuum polarisation's, and the one-loop slot carries it.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
-metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$, the measure is
+metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the measure is
 $\mathrm d^4r_\Phi$ with the $1/c$ in the time slot, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and $h$
 enters only through the angle $\theta=2\pi S/h$. Every count below is a count of quanta, and a quantum carries the
 action $h$.
@@ -270,7 +270,7 @@ at this density.
 
 **The claim.** The trembling motion is the interference of the positive- and negative-frequency branches, its frequency is twice the rest-energy phase's rate, and the algebra's sector split does **not** explain it.
 
-**The standard picture.** The velocity operator has eigenvalues $\pm c$, so a Dirac particle has no sharp velocity; a wave packet built from both branches has a mean position carrying a rapid oscillation. For a particle at rest the angular frequency is $2c\,2\pi\nu_m=\frac{4\pimc^{2}}{h}\approx2.47\times10^{20}$ s$^{-1}$ for the electron, and the amplitude is $\frac{h}{2\pi (2mc)}=1/(4\pi\nu_m)\approx1.93\times10^{-13}$ m.
+**The standard picture.** The velocity operator has eigenvalues $\pm c$, so a Dirac particle has no sharp velocity; a wave packet built from both branches has a mean position carrying a rapid oscillation. For a particle at rest the angular frequency is $2c\,2\pi\nu_m=2mc^{2}/\hbar\approx2.47\times10^{20}$ s$^{-1}$ for the electron, and the amplitude is $\hbar/(2mc)=1/(4\pi\nu_m)\approx1.93\times10^{-13}$ m.
 
 **Why the frequency doubles.** With $\theta_{\mathrm{rst}}=r'_t\,2\pi\nu_m$ the free-evolution phase is $\exp(-i\theta_{\mathrm{rst}})=\cos\theta_{\mathrm{rst}}\,e_t-\sin\theta_{\mathrm{rst}}\,(ie_t)$. The trembling phase is the **square** of that phase, since it is an interference of a branch with its conjugate, so its frequency is twice the sector-rotation frequency. The relation is one of scale and phase, not of identity: the mass sets both rates.
 

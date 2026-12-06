@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-thermodynamics-of-the-no-scalar-case.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The case's thermodynamics is a gauge–fermion gas: $46$ states, $g_{*}=44$, $p=\varepsilon_{\mathrm{den}}/3$ at tree level,
+**Claim.** The case's thermodynamics is a gauge–fermion gas: $46$ states, $g_{*}=44$, $p=\epsilon/3$ at tree level,
 and a trace that vanishes at tree level and is the anomaly's at one loop with $b_{0}=12$.
 
 ## The Load-Bearing Ideas
@@ -20,7 +20,7 @@ bosonic states.
 
 ### 3. The equation of state
 
-$p=\varepsilon_{\mathrm{den}}/3$, exact at tree level because every field is massless: no mass threshold, since the scalar's masses
+$p=\epsilon/3$, exact at tree level because every field is massless: no mass threshold, since the scalar's masses
 are gone.
 
 ### 4. The trace

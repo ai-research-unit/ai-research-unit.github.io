@@ -114,10 +114,10 @@ the one-particle-irreducible vertices — the diagrams that cannot be cut in two
 sum of those diagrams is the object the Feynman-rules article's tables feed.
 
 **Why irreducible and not connected.** Because the reducible diagrams are the propagators that connect the irreducible
-blocks. Splitting the theory into blocks plus propagators is what makes the loop expansion a series in $\frac{h}{2\pi}$ with a
+blocks. Splitting the theory into blocks plus propagators is what makes the loop expansion a series in $\hbar$ with a
 diagram per term, and the split is exact at every order.
 
-**The tree-level identity.** $\Gamma$ at zeroth order in $\frac{h}{2\pi}$ is the gauge-fixed action with the fields replaced by
+**The tree-level identity.** $\Gamma$ at zeroth order in $\hbar$ is the gauge-fixed action with the fields replaced by
 their expectations. This is the statement that the classical theory is the leading term of the effective action, and
 it is why the field equation article's classical equations are the first approximation to the quantum ones.
 
@@ -212,8 +212,8 @@ vacuum's energy, which is $\Gamma[0]$. The check is the Legendre transform's con
 **The derivative count.** $n$ derivatives of $W$ give the $n$-point connected function; $n$ derivatives of $\Gamma$ give
 the $n$-point irreducible one. The counts match and the difference is the propagators that connect the blocks.
 
-**The tree-level limit.** $\Gamma$ at order $\left(\frac{h}{2\pi}\right)^{0}$ equals the action. The check is dimensional: the action and
-$\Gamma$ have the same dimension $\left(\frac{h}{2\pi}\right)^{0}$, and the loop terms carry powers of $\frac{h}{2\pi}$.
+**The tree-level limit.** $\Gamma$ at order $\hbar^0$ equals the action. The check is dimensional: the action and
+$\Gamma$ have the same dimension $\hbar^0$, and the loop terms carry powers of $\hbar$.
 
 **The trace identities.** $\mathrm{Tr}(T_aT_b)=\tfrac12\delta_{ab}$, $\mathrm{Tr}(T_a)=0$,
 $\mathrm{Tr}(T_aT_bT_c)=\tfrac14(d_{abc}+if_{abc})$, $\sum_aT_{a,ij}T_{a,kl}=C_F(\delta_{il}\delta_{jk}-\tfrac1{N_c}

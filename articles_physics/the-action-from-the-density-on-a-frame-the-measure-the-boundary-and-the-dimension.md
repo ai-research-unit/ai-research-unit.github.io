@@ -147,10 +147,10 @@ so the integration adds no coefficient, removes no row and reorders nothing. The
 **The fact.** Every term of a frame action carries $\sqrt{|g|}$ except the topological one, and the exception is not an oversight. The $\theta$ term is a density of weight one already:
 
 $$
-\mathcal L_{\theta}=\theta_{4}\,\frac{g_{4}^{2}}{32\pi^{2}}\sum_{\imath\jmath mn}\varepsilon_{\mathrm{sgn}}^{\imath\jmath mn}\operatorname{tr}\bigl(F_{\imath\jmath}F_{mn}\bigr),
+\mathcal L_{\theta}=\theta_{4}\,\frac{g_{4}^{2}}{32\pi^{2}}\sum_{\imath\jmath mn}\varepsilon^{\imath\jmath mn}\operatorname{tr}\bigl(F_{\imath\jmath}F_{mn}\bigr),
 $$
 
-with $\varepsilon_{\mathrm{sgn}}$ the alternating symbol. Under a change of coordinates $d^{4}r_{\Phi}$ carries the Jacobian and $\varepsilon_{\mathrm{sgn}}$ carries its inverse, so their product is invariant and no $\sqrt{|g|}$ is wanted; inserting one would make the term coordinate-dependent. In the same way the fermion's measure is not a second factor, because $\det E=\sqrt{|g|}$ — the two statements are the same statement, that the frame's bookkeeping supplies one weight per term and that a term which already has a weight must not be given another.
+with $\varepsilon$ the alternating symbol. Under a change of coordinates $d^{4}r_{\Phi}$ carries the Jacobian and $\varepsilon$ carries its inverse, so their product is invariant and no $\sqrt{|g|}$ is wanted; inserting one would make the term coordinate-dependent. In the same way the fermion's measure is not a second factor, because $\det E=\sqrt{|g|}$ — the two statements are the same statement, that the frame's bookkeeping supplies one weight per term and that a term which already has a weight must not be given another.
 
 **The consequence.** The coefficient $\theta_{4}$ does not move when the content is put on a frame: it is the one parameter of the ledger whose dimension and whose invariance are both settled by the density and not by the metric. The primordial chain's $\theta_{4}$ and the broken phase's $\theta_{\mathrm{QCD}}$ therefore survive the substitution untouched, and the corpus's remark that the $\theta$ term is a total derivative while its integral is not zero is a statement about $\partial\Omega$ and not about $g$.
 
@@ -218,7 +218,7 @@ and the "constant" is the cosmological term. The two statements are one statemen
 3. **The Einstein–Hilbert normalisation**: $[c^{4}/G]=L^{4}T^{-4}/(M^{-1}L^{3}T^{-2})=MLT^{-2}$, and $MLT^{-2}\cdot L^{-2}=ML^{-1}T^{-2}$. $\checkmark$
 4. **The Einstein equation's dimensions**: $[8\pi G/c^{4}]=M^{-1}L^{-1}T^{2}$, times an energy density gives $L^{-2}=[\mathcal G]$. $\checkmark$
 5. **The GHY term**: $MLT^{-2}\cdot L^{-1}\cdot L^{3}\cdot TL^{-1}=ML^{2}T^{-1}$, and its coefficient is half the bulk's. $\checkmark$
-6. **The $\theta$ term's weight**: $d^{4}r_{\Phi}$ and $\varepsilon_{\mathrm{sgn}}$ carry inverse Jacobians, so their product is invariant and no $\sqrt{|g|}$ enters; inserting one would break coordinate invariance. $\checkmark$
+6. **The $\theta$ term's weight**: $d^{4}r_{\Phi}$ and $\varepsilon$ carry inverse Jacobians, so their product is invariant and no $\sqrt{|g|}$ enters; inserting one would break coordinate invariance. $\checkmark$
 7. **The zero of the action**: shifting $\mathcal L$ by $-\Lambda$ leaves $\delta S/\delta\tilde\Xi$ unchanged and adds $-\Lambda g_{\imath\jmath}$ to $\Theta$, which is the cosmological term. $\checkmark$
 8. **One measure**: $\det E=\sqrt{|g|}$ by the definition of the Gram matrix, so the fermionic measure carries no second factor — the parents' statement, checked against the definition. $\checkmark$
 
@@ -244,7 +244,7 @@ And the last result is the one that could not be stated flat: the freedom to add
 | $S_{\mathrm{GHY}}$ | $\frac{1}{c}\frac{c^{4}}{8\pi G}\int_{\partial\Omega}d^{3}r_{\Phi}\sqrt{\lvert h\rvert}K$ |
 | $\Lambda$ | a constant of dimension energy density; the shift of the density, on a frame |
 | $\theta_{4}$, $\theta_{\mathrm{QCD}}$ | the $\theta$ coefficients; weight one without $\sqrt{\lvert g\rvert}$ |
-| $\varepsilon_{\mathrm{sgn}}^{\imath\jmath mn}$ | the alternating symbol; supplies the $\theta$ term's weight |
+| $\varepsilon^{\imath\jmath mn}$ | the alternating symbol; supplies the $\theta$ term's weight |
 | $\Theta_{\imath\jmath}$ | the source, $G_{\imath\jmath}\mathcal L+2\partial\mathcal L/\partial g_{\imath\jmath}$ |
 | $\mathcal G_{\imath\jmath}$ | the Einstein tensor of the Gram metric |
 

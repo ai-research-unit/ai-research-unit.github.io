@@ -64,25 +64,25 @@ The closed form is checked against the series on random traceless complex matric
 
 ### The Compact Case
 
-When $\Rho$ is real and nonzero, write $\tilde X=\Rho\,X_{\mathrm{uni}}$ with $X_{\mathrm{uni}}$ scalar-free and $X_{\mathrm{uni}}^{2}=-e_t$. Then
+When $\Rho$ is real and nonzero, write $\tilde X=\Rho\hat X$ with $\hat X$ scalar-free and $\hat X^{2}=-e_t$. Then
 
 $$
-\exp(\tilde X)=\cos\Rho+\sin\Rho\,X_{\mathrm{uni}},
-\qquad \tilde X^{2}=-\Rho^{2},\quad X_{\mathrm{uni}}^{2}=-e_t .
+\exp(\tilde X)=\cos\Rho+\sin\Rho\,\hat{\tilde X},
+\qquad \tilde X^{2}=-\Rho^{2},\quad \hat X^{2}=-e_t .
 $$
 
-This is the rotation family: $X_{\mathrm{uni}}$ is a real unit vector $\vec u_{\mathrm r}$ and $\Rho=\tfrac12\theta_{\mathrm{axr}}$, so the formula is $\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, the rotor of *The Lorentz Transformation as a Biquaternionic Rotation*.
+This is the rotation family: $\hat X$ is a real unit vector $\vec u_{\mathrm r}$ and $\Rho=\tfrac12\theta_{\mathrm{axr}}$, so the formula is $\cos\tfrac{\theta_{\mathrm{axr}}}{2}+\sin\tfrac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}$, the rotor of *The Lorentz Transformation as a Biquaternionic Rotation*.
 
 ### The Split Case
 
-When $\Rho$ is imaginary, write $\Rho=i\vartheta$ with $\vartheta$ real and $\tilde X=\vartheta\,X_{\mathrm{uni}}$ with $X_{\mathrm{uni}}^{2}=+e_t$. Then
+When $\Rho$ is imaginary, write $\Rho=i\vartheta$ with $\vartheta$ real and $\tilde X=\vartheta\hat X$ with $\hat X^{2}=+e_t$. Then
 
 $$
-\exp(\tilde X)=\cosh\vartheta+\sinh\vartheta\,X_{\mathrm{uni}},
-\qquad \tilde X^{2}=+\vartheta^{2},\quad X_{\mathrm{uni}}^{2}=+e_t .
+\exp(\tilde X)=\cosh\vartheta+\sinh\vartheta\,\hat{\tilde X},
+\qquad \tilde X^{2}=+\vartheta^{2},\quad \hat X^{2}=+e_t .
 $$
 
-This is the boost family: $X_{\mathrm{uni}}=i\vec u_{\mathrm b}$ and $\vartheta=\tfrac12\theta_{\mathrm{rpd}}$, so the formula is $\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$.
+This is the boost family: $\hat X=i\vec u_{\mathrm b}$ and $\vartheta=\tfrac12\theta_{\mathrm{rpd}}$, so the formula is $\cosh\tfrac{\theta_{\mathrm{rpd}}}{2}+\sinh\tfrac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}$.
 
 The menu writes the split case with the letter $\Rho$ for what is $\vartheta$ here and the compact case with the same letter for the real $\Rho$. Both are the same complex modulus evaluated on two different ranges of the complex plane, and the one formula above covers both.
 
@@ -119,7 +119,7 @@ The third case is the one the closed form's limit produces, and it is the case t
 ### What the Parameters Are
 
 The traceless algebra has six real parameters. The closed form uses
-$\Rho$ (two real parameters, since it is complex) and the direction of $X_{\mathrm{uni}}$ (four real parameters, modulo the two real scalings already counted in $\Rho$). The count is consistent, and the parametrisation is the exponential chart of the next section.
+$\Rho$ (two real parameters, since it is complex) and the direction of $\hat X$ (four real parameters, modulo the two real scalings already counted in $\Rho$). The count is consistent, and the parametrisation is the exponential chart of the next section.
 
 ## What Is True and What Is Not
 
@@ -271,7 +271,7 @@ The exponential of a scalar-free biquaternion has the closed form $\exp(\tilde X
 |---|---|
 | $\tilde X$ | a scalar-free element of the algebra |
 | $\Rho^{2}=\mathrm{Sc}(\tilde X^{2})=-\langle\tilde X\rangle_{\natural}$ | the complex modulus of the generator |
-| $X_{\mathrm{uni}}$ | an invertible element generator, $X_{\mathrm{uni}}^{2}=\pm e_t$ |
+| $\hat{\tilde X}$ | an invertible element generator, $\hat X^{2}=\pm e_t$ |
 | $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{axr}}$ | rapidity and rotation angle, twice the arguments |
 | $\mathfrak{k}$, $\mathfrak{p}$ | rotations and boosts |
 | $\tilde N$ | a nilpotent, $\tilde N^{2}=0$, $\tilde N\neq0$ |

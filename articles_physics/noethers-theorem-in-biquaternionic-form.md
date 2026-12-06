@@ -44,7 +44,7 @@ The angle is the Minkowski pairing of the four-momentum with the position, $\the
 
 The symbols and the signs are fixed once, here, so that the derivations below can be checked without the companion articles.
 
-**The algebra.** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_x,\vec e_y,\vec e_z$ the quaternion units, $\vec e_{\imath}^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is $\tilde Q=Q_te_t+\vec Q$ with four complex coefficients, $\mathrm{Sc}\,\tilde Q=Q_t$ is its **scalar part**, and $\mathrm{Sc}(e_{\imath}e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$ with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$.
+**The algebra.** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_x,\vec e_y,\vec e_z$ the quaternion units, $\vec e_{\imath}^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is $\tilde Q=Q_te_t+\vec Q$ with four complex coefficients, $\mathrm{Sc}\,\tilde Q=Q_t$ is its **scalar part**, and $\mathrm{Sc}(e_{\imath}e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$ with $\varepsilon=(1,-1,-1,-1)$.
 
 | map | mark | action on $\tilde Q=Q_te_t+\vec Q$ |
 |---|---|---|
@@ -130,7 +130,7 @@ the overall sign of $\mathcal{L}$ being immaterial for the equation and fixed he
 
 ### Symmetries of the Action and of the Equations
 
-A one-parameter family $\tilde{Ξ}_\varepsilon_{\mathrm{inf}}$ with $\tilde{Ξ}_0 = \tilde{Ξ}$ is a **symmetry of the action** if $S[\tilde{Ξ}_\varepsilon_{\mathrm{inf}}] = S[\tilde{Ξ}]$ for every field configuration, and a **symmetry of the equations of motion** if it preserves the solution set. A symmetry of the action is the stronger notion, and it is the one that yields a conserved current by Noether's theorem.
+A one-parameter family $\tilde{Ξ}_\varepsilon$ with $\tilde{Ξ}_0 = \tilde{Ξ}$ is a **symmetry of the action** if $S[\tilde{Ξ}_\varepsilon] = S[\tilde{Ξ}]$ for every field configuration, and a **symmetry of the equations of motion** if it preserves the solution set. A symmetry of the action is the stronger notion, and it is the one that yields a conserved current by Noether's theorem.
 
 ### The Theorem in the Two Forms the Framework Needs
 
@@ -226,7 +226,7 @@ $$
 \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}\right) = \sum_{\imath}\partial/\partial R_{\imath}\,J_{\imath} = \langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural} ,
 $$
 
-the sum being plain, because the signs of $\varepsilon_{\mathrm{inf}}$ are spent inside $(\tilde\nabla_\Phi)^{\natural}$: on the diagonal $\mathrm{Sc}(e_{\imath}^{\natural}e_{\imath})=1$ for all four $\mu$. Using the definitions and the d'Alembertian,
+the sum being plain, because the signs of $\varepsilon$ are spent inside $(\tilde\nabla_\Phi)^{\natural}$: on the diagonal $\mathrm{Sc}(e_{\imath}^{\natural}e_{\imath})=1$ for all four $\mu$. Using the definitions and the d'Alembertian,
 
 $$
 \boxed{\ \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}\right) = i\,\mathrm{Sc}\!\left[(\Box_\Phi\tilde{Ξ}^{*})\tilde{Ξ} - \tilde{Ξ}^{*}(\Box_\Phi\tilde{Ξ})\right]\ }
@@ -570,7 +570,7 @@ The first says that the two-valued chirality of the Dirac field is right multipl
 
 **What that gives for the currents.** Inserting the third identity in $\mathrm{Sc}(\tilde\Xi^{*}e_{\imath}\tilde\Xi\,b_{\imath})$ returns the vector current as $\tilde\Xi^{\dagger}\gamma_{\imath}\tilde\Xi$ up to the right factor $b_{\imath}$, and the axial current as $\tilde\Xi^{\dagger}iR_{\vec e_x}\gamma_{\imath}\gamma_5\tilde\Xi$, the left insertion $iR_{\vec e_x}$ being what the dagger convention of this series carries and the literature does not. And the mass term of the two-sided equation, $-mi\bar{\tilde\Xi}\vec e_z$, is $m\bar{\tilde\Xi}\gamma_5$ in the frame, because $-iR_{\vec e_z}$ is $\gamma_5$: the mass is a gamma-five insertion and nothing else, which is the statement that it is chirality-off-diagonal.
 
-**The Clifford relations.** With $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$,
+**The Clifford relations.** With $\varepsilon=(1,-1,-1,-1)$,
 
 $$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
@@ -618,7 +618,7 @@ The field translation current is the canonical energy–momentum, $-\partial T_{
 | Symbol | Meaning |
 |---|---|
 | $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ | Biquaternion algebra, $\cong M_2(\mathbb{C})$ |
-| $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$; $\mathrm{Sc}(e_{\imath} e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$, $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$ |
+| $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ | Quaternion basis, $\vec e_{\imath}^2 = -e_t$; $\mathrm{Sc}(e_{\imath} e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$, $\varepsilon=(1,-1,-1,-1)$ |
 | $i$ | Scalar imaginary, $i^2 = -1$ |
 | $\mathbb{B}_{\Phi}, \mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $\mathbb{B}_{H}, \mathbb{B}_{C} = \mathrm{span}_{\mathbb{R}}\{e_t, ie_t\}$ | Real-quaternion subspace; complex scalar line (the centre) |

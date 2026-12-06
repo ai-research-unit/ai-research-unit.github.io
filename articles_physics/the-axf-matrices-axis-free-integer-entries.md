@@ -437,7 +437,7 @@ The frame is named in brackets and it is $\mathbb{B}_{\Phi}$ throughout this art
 
 $$
 \{\gamma_{\imath}[\mathbb{B}_{\Phi}],\gamma_{\jmath}[\mathbb{B}_{\Phi}]\}=2\varepsilon_{\imath}\delta_{\imath\jmath}\,\mathrm I_4,\qquad
-\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1),$$
+\varepsilon=(1,-1,-1,-1),$$
 
 so that $\gamma_0[\mathbb{B}_{\Phi}]^2=+\mathrm I_4$ and $\gamma_{\imath}[\mathbb{B}_{\Phi}]^2=-\mathrm I_4$; their product is the fifth, $\gamma_5[\mathbb{B}_{\Phi}]=i\gamma_0[\mathbb{B}_{\Phi}]\gamma_1[\mathbb{B}_{\Phi}]\gamma_2[\mathbb{B}_{\Phi}]\gamma_3[\mathbb{B}_{\Phi}]$, with $\gamma_5[\mathbb{B}_{\Phi}]^2=\mathrm I_4$. All of this was verified on the arrays.
 

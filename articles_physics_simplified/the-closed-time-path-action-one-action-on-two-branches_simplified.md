@@ -50,18 +50,18 @@ with $\mathcal F$ the influence functional — nonlocal in time, not a differenc
 With $\tilde\Xi_{\mathrm{cl}}=\tfrac12(\tilde\Xi_++\tilde\Xi_-)$ and $\tilde\Xi_{\mathrm{q}}=\tilde\Xi_+-\tilde\Xi_-$, the quadratic part of the doubled action is
 
 $$
-S_{\mathrm{CTP}}^{(2)}=\int\tilde\Xi_{\mathrm{q}}K_{\mathrm{adv}}\tilde\Xi_{\mathrm{cl}}+\int\tilde\Xi_{\mathrm{cl}}K_{\mathrm{ret}}\tilde\Xi_{\mathrm{q}}+\int\tilde\Xi_{\mathrm{q}}K_{\mathrm{K}}\tilde\Xi_{\mathrm{q}},
+S_{\mathrm{CTP}}^{(2)}=\int\tilde\Xi_{\mathrm{q}}\hat K_{\mathrm{adv}}\tilde\Xi_{\mathrm{cl}}+\int\tilde\Xi_{\mathrm{cl}}\hat K_{\mathrm{ret}}\tilde\Xi_{\mathrm{q}}+\int\tilde\Xi_{\mathrm{q}}\hat K_{\mathrm{K}}\tilde\Xi_{\mathrm{q}},
 $$
 
-with $K_{\mathrm{ret}}$, $K_{\mathrm{adv}}$, $K_{\mathrm{K}}$ the retarded, advanced and Keldysh kernels.
+with $\hat K_{\mathrm{ret}}$, $\hat K_{\mathrm{adv}}$, $\hat K_{\mathrm{K}}$ the retarded, advanced and Keldysh kernels.
 
 | component | what it multiplies | what its variation gives | what it is |
 |---|---|---|---|
-| $\tilde\Xi_{\mathrm{q}}K_{\mathrm{adv}}\tilde\Xi_{\mathrm{cl}}$ | mean field × difference | the mean field's equation, with the Keldysh term as source | the retarded response |
-| $\tilde\Xi_{\mathrm{cl}}K_{\mathrm{ret}}\tilde\Xi_{\mathrm{q}}$ | difference × mean field | the difference's equation | the advanced response |
-| $\tilde\Xi_{\mathrm{q}}K_{\mathrm{K}}\tilde\Xi_{\mathrm{q}}$ | difference squared | the noise's correlation | the Keldysh component, the fluctuation |
+| $\tilde\Xi_{\mathrm{q}}\hat K_{\mathrm{adv}}\tilde\Xi_{\mathrm{cl}}$ | mean field × difference | the mean field's equation, with the Keldysh term as source | the retarded response |
+| $\tilde\Xi_{\mathrm{cl}}\hat K_{\mathrm{ret}}\tilde\Xi_{\mathrm{q}}$ | difference × mean field | the difference's equation | the advanced response |
+| $\tilde\Xi_{\mathrm{q}}\hat K_{\mathrm{K}}\tilde\Xi_{\mathrm{q}}$ | difference squared | the noise's correlation | the Keldysh component, the fluctuation |
 
-The structure is the content: the first two are two orderings of one kernel — hence retarded and advanced responses are transposes — and the third is symmetric and quadratic in the difference, so it is the only term surviving when the mean field is zero: it is the fluctuation spectrum. A single-branch action has no place for the third term, because a single branch has no difference. In the fluid's language, varying $\tilde\Xi_{\mathrm{q}}$ gives the mean field's transport equation with the influence functional's real part as friction and its imaginary part as source, and varying $\tilde\Xi_{\mathrm{cl}}$ gives the response equation — the first is the fluid's equation of motion, the second its linear response, the two halves of one variation. The fluctuation–dissipation theorem is then one sentence about the kernel: the real and imaginary parts of $K_{\mathrm{K}}$ are not independent — the symmetric part is fixed by the antisymmetric part and the temperature — which is why a dissipative coefficient and a noise correlation are one number at a given temperature, the theorem being the statement that $K_{\mathrm{K}}$ comes from one kernel and not two.
+The structure is the content: the first two are two orderings of one kernel — hence retarded and advanced responses are transposes — and the third is symmetric and quadratic in the difference, so it is the only term surviving when the mean field is zero: it is the fluctuation spectrum. A single-branch action has no place for the third term, because a single branch has no difference. In the fluid's language, varying $\tilde\Xi_{\mathrm{q}}$ gives the mean field's transport equation with the influence functional's real part as friction and its imaginary part as source, and varying $\tilde\Xi_{\mathrm{cl}}$ gives the response equation — the first is the fluid's equation of motion, the second its linear response, the two halves of one variation. The fluctuation–dissipation theorem is then one sentence about the kernel: the real and imaginary parts of $\hat K_{\mathrm{K}}$ are not independent — the symmetric part is fixed by the antisymmetric part and the temperature — which is why a dissipative coefficient and a noise correlation are one number at a given temperature, the theorem being the statement that $\hat K_{\mathrm{K}}$ comes from one kernel and not two.
 
 ### 4. Where the dissipation went: the Rayleigh function and the price
 

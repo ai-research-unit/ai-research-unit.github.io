@@ -83,8 +83,8 @@ tuning and is lifted at one loop. It is not this case because the loop does some
 - **A symmetry-protected flat direction is not lifted by the potential.** Its curvature is zero at every order,
   and a mass can only come from a symmetry-breaking sector. The case's fifteen are lifted by their own quartics
   at one loop, which is the signature of tuning.
-- **A tuned flat direction has a calculable lifting.** The coefficient $A(\mathsf U_{\mathrm{dir}})$ and the finite part
-  $B(\mathsf U_{\mathrm{dir}})$ are the lifting, and they are what this category computes.
+- **A tuned flat direction has a calculable lifting.** The coefficient $A(\hat U)$ and the finite part
+  $B(\hat U)$ are the lifting, and they are what this category computes.
 - **A symmetry-protected direction has an exact modulus.** The case has none: its modulus is lifted, and the
   scale of the lifting is the scale of the vacuum.
 

@@ -88,7 +88,7 @@ diverge logarithmically and the divergence is physical: it is the statement that
   as long as the quantity computed is infrared-safe.
 - **Differentiation in the background.** Compute the potential's derivatives with respect to $\phi$ rather than
   the potential itself. Each derivative lowers the degree of infrared sensitivity by one power of the
-  propagator, and the direction-dependent coefficient $A(\mathsf U_{\mathrm{dir}})$ — a sum of mass-squared eigenvalues squared —
+  propagator, and the direction-dependent coefficient $A(\hat U)$ — a sum of mass-squared eigenvalues squared —
   is finite in the infrared because it is a difference of logarithms at fixed $\phi$.
 
 **The statement the case needs.** The object the case computes is not the potential's absolute value, which is
@@ -102,13 +102,13 @@ infrared-safe observables.
 
 ## The Finite Part
 
-**The form.** In the background $\Xi=\phi\mathsf U_{\mathrm{dir}}$ the one-loop potential's logarithm has a coefficient and a
+**The form.** In the background $\Xi=\phi\hat U$ the one-loop potential's logarithm has a coefficient and a
 constant,
 
 $$
-V_{\text{one loop}}=\phi^{4}\Bigl[A(\mathsf U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],
+V_{\text{one loop}}=\phi^{4}\Bigl[A(\hat U)\ln\frac{\phi^{2}}{\mu^{2}}+B(\hat U)\Bigr],
 \qquad
-B(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\sum_i n_ik_i^{2}\bigl(\ln k_i-c_i\bigr),
+B(\hat U)=\frac{1}{64\pi^{2}}\sum_i n_ik_i^{2}\bigl(\ln k_i-c_i\bigr),
 $$
 
 where $k_i$ are the mass-squared eigenvalues in units of $\phi^{2}$ and $c_i$ are the scheme's constants
@@ -169,7 +169,7 @@ the regulated result and the replacement, and it does not pretend the two are th
 
 ## What the Regulator Does Not Do
 
-It does not choose a direction: the coefficient $A(\mathsf U_{\mathrm{dir}})$ depends on the direction and no subtraction removes
+It does not choose a direction: the coefficient $A(\hat U)$ depends on the direction and no subtraction removes
 that dependence. It does not fix a scale: $\mu$ is a scheme scale and the physical scale is generated
 exponentially. And it does not change $b_0$: the coefficient is a count of fields, and the count is the
 parent's.
@@ -182,7 +182,7 @@ parent's.
 4. $b_0=\tfrac{44}{3}-\tfrac{8}{3}-\tfrac23=\tfrac{34}{3}$ from the unchanged content.
 5. The infrared needs a regulator because fifteen masses are zero; the fictitious mass and the
    differentiation-in-$\phi$ devices agree.
-6. $A(\mathsf U_{\mathrm{dir}})$ and $B(\mathsf U_{\mathrm{dir}})$ are infrared-finite; the absolute value of $V$ is not.
+6. $A(\hat U)$ and $B(\hat U)$ are infrared-finite; the absolute value of $V$ is not.
 7. No counterterm removes the finite part or the direction dependence.
 
 ## Summary
@@ -191,7 +191,7 @@ The case's ultraviolet is the parent's minus one counterterm, and the minus is s
 renormalises multiplicatively, so zero stays zero and no loop generates a term in the action. The case's
 infrared is new, because fifteen modes have no mass, and it is handled by a fictitious mass or by
 differentiating in the background, with the same answer. What the regulator delivers is a coefficient
-$A(\mathsf U_{\mathrm{dir}})$ and a finite part $B(\mathsf U_{\mathrm{dir}})$ that are infrared-finite, scheme-finite and direction-dependent — the
+$A(\hat U)$ and a finite part $B(\hat U)$ that are infrared-finite, scheme-finite and direction-dependent — the
 two objects the effective theory is built from.
 
 ## Summary of Notation
@@ -202,7 +202,7 @@ two objects the effective theory is built from.
 | $\delta\mu_{\Xi}$ | the counterterm the case does not have |
 | $k_i$ | mass-squared eigenvalues in units of $\phi^{2}$ |
 | $c_i$ | $\tfrac32$ (scalars, fermions), $\tfrac56$ (connections) |
-| $A(\mathsf U_{\mathrm{dir}})$, $B(\mathsf U_{\mathrm{dir}})$ | the logarithm's coefficient and the finite part |
+| $A(\hat U)$, $B(\hat U)$ | the logarithm's coefficient and the finite part |
 
 ## Further Reading
 

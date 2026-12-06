@@ -8,8 +8,8 @@
 On the spectrally degenerate sector the fluid's speed is a function of its spin angle, and the function is fixed by the algebra. That is the article's whole result. The sector is defined by $B^{2}=0$ with $N\neq0$; on it the two axes of the two frames are orthogonal and the two angles satisfy
 
 $$
-\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon_{\mathrm{wrd}},
-\qquad \varepsilon_{\mathrm{wrd}}=\pm1,
+\cosh\frac{\theta_{\mathrm{rpd}}}{2}\,\cos\frac{\theta_{\mathrm{axr}}}{2}=\varepsilon,
+\qquad \varepsilon=\pm1,
 $$
 
 so a field that fixes its spin angle has no freedom left in its rapidity. The velocity is locked to the spin and the lock is not a choice: it is the condition that the element be spectrally degenerate.
@@ -50,14 +50,14 @@ The count is the sector's dimension and the fluid's degrees of freedom at once. 
 
 ### The Lemma
 
-The closed form of $B^{2}$ on the word contains the sign $\varepsilon_{\mathrm{nrm}}$ and a term that is purely imaginary.
+The closed form of $B^{2}$ on the word contains the sign $\varepsilon$ and a term that is purely imaginary.
 
 *Lemma.* With $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ and the shorthand $c_b=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$, $s_b=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$, $c_a=\cos\frac{\theta_{\mathrm{axr}}}{2}$, $s_a=\sin\frac{\theta_{\mathrm{axr}}}{2}$,
 
 $$
-\frac{B^{2}}{\varrho^{2}e^{2i\theta_{\mathrm{pha}}}}=1-\lvert\varepsilon_{\mathrm{nrm}}\rvert^{2}+2i\kappa\,c_bc_a\,s_bs_a,
+\frac{B^{2}}{\varrho^{2}e^{2i\theta_{\mathrm{pha}}}}=1-\lvert\varepsilon\rvert^{2}+2i\kappa\,c_bc_a\,s_bs_a,
 \qquad
-\lvert\varepsilon_{\mathrm{nrm}}\rvert^{2}=c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2}.
+\lvert\varepsilon\rvert^{2}=c_b^{2}c_a^{2}+\kappa^{2}s_b^{2}s_a^{2}.
 $$
 
 *Proof.* Write $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and multiply the two units out. With $\vec u_{\mathrm b}=\vec u$, $\vec u_{\mathrm r}=\vec v$ and $\vec w=\vec u\times\vec v$,
@@ -68,14 +68,14 @@ $$
 +c_bs_a\,\vec v+is_bc_a\,\vec u+is_bs_a\,\vec w,
 $$
 
-so the scalar part is $\varepsilon_{\mathrm{nrm}}$ and the vector part is $\vec Q=c_bs_a\vec v+is_bc_a\vec u+is_bs_a\vec w$. Then
+so the scalar part is $\varepsilon$ and the vector part is $\vec Q=c_bs_a\vec v+is_bc_a\vec u+is_bs_a\vec w$. Then
 
 $$
 \vec Q\cdot\vec Q
 =c_b^{2}s_a^{2}-s_b^{2}c_a^{2}-s_b^{2}s_a^{2}\lvert\vec u\times\vec v\rvert^{2}+2i\kappa\,c_bs_as_bc_a,
 $$
 
-and $\lvert\vec u\times\vec v\rvert^{2}=1-\kappa^{2}$. Replacing $s_a^{2}$ by $1-c_a^{2}$ in the first term turns $c_b^{2}s_a^{2}-s_b^{2}$ into $1-c_b^{2}c_a^{2}$, and the $\kappa^{2}$ term absorbs into $\lvert\varepsilon_{\mathrm{nrm}}\rvert^{2}$ as written.
+and $\lvert\vec u\times\vec v\rvert^{2}=1-\kappa^{2}$. Replacing $s_a^{2}$ by $1-c_a^{2}$ in the first term turns $c_b^{2}s_a^{2}-s_b^{2}$ into $1-c_b^{2}c_a^{2}$, and the $\kappa^{2}$ term absorbs into $\lvert\varepsilon\rvert^{2}$ as written.
 
 Checked on six random configurations. With $\vec u_{\mathrm b}=\vec e_x$, $\vec u_{\mathrm r}$ at cosine $\kappa$, and six random triples of $(\theta_{\mathrm{rpd}},\theta_{\mathrm{axr}},\kappa)$, the computed $B^{2}$ agrees with the display to every printed digit. Two of the six: at $\theta_{\mathrm{rpd}}=0.971$, $\theta_{\mathrm{axr}}=0.935$, $\kappa=0.302$ the value is $0.004741+0.137403i$; at $\theta_{\mathrm{rpd}}=0.217$, $\theta_{\mathrm{axr}}=3.322$, $\kappa=-0.269$ it is $0.992595+0.005292i$.
 
@@ -85,7 +85,7 @@ Checked on six random configurations. With $\vec u_{\mathrm b}=\vec e_x$, $\vec 
 
 *Theorem.* $\tilde\Xi$ lies on $\Sigma_{10}$ if and only if $\kappa=0$ and $c_b^{2}c_a^{2}=1$.
 
-*Proof.* By the lemma, $B^{2}=0$ needs both the real and the imaginary parts of $1-\lvert\varepsilon_{\mathrm{nrm}}\rvert^{2}+2i\kappa c_bc_as_bs_a$ to vanish. The imaginary part is $2\kappa c_bc_as_bs_a$, and $c_b>0$ always, so it vanishes exactly when $\kappa=0$ or $s_a=0$ or $s_b=0$. Take the three cases.
+*Proof.* By the lemma, $B^{2}=0$ needs both the real and the imaginary parts of $1-\lvert\varepsilon\rvert^{2}+2i\kappa c_bc_as_bs_a$ to vanish. The imaginary part is $2\kappa c_bc_as_bs_a$, and $c_b>0$ always, so it vanishes exactly when $\kappa=0$ or $s_a=0$ or $s_b=0$. Take the three cases.
 
 - $\kappa=0$: the imaginary part vanishes identically and the real part is $1-c_b^{2}c_a^{2}$, so $B^{2}=0$ is the identity $c_b^{2}c_a^{2}=1$.
 - $s_a=0$, that is $\theta_{\mathrm{axr}}=0$ or $\pi$: the imaginary part vanishes, and the real part is $1-c_b^{2}c_a^{2}$ with $c_a^{2}=1$, which is $1-c_b^{2}=-s_b^{2}$, vanishing only at $\theta_{\mathrm{rpd}}=0$. That is the scalar line, which is one point of the first case.
@@ -102,7 +102,7 @@ The identity $c_bc_a=\pm1$ has one branch per sign, and the branches are the two
 - The branch with $c_a>0$ is $\theta_{\mathrm{axr}}\in[0,\pi)$, and the spin angle runs through the forward half turn.
 - The branch with $c_a<0$ is $\theta_{\mathrm{axr}}\in(\pi,2\pi]$, and the same rapidity is reached by the spin angle on the other side of $\pi$.
 
-The two sheets are the two signs of $\varepsilon_{\mathrm{nrm}}$ and they are not related by a symmetry of the algebra. [The Sign ε and the Rigidity Constraint on Σ₁₀](the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html) treats the sign's range and its complex extension; here only the consequence matters, that the two sheets cover different halves of the spin angle and give the same speed.
+The two sheets are the two signs of $\varepsilon$ and they are not related by a symmetry of the algebra. [The Sign ε and the Rigidity Constraint on Σ₁₀](the-sign-epsilon-and-the-rigidity-constraint-on-sigma-10.html) treats the sign's range and its complex extension; here only the consequence matters, that the two sheets cover different halves of the spin angle and give the same speed.
 
 ## The Kinematics
 
@@ -128,31 +128,31 @@ Each row is a spin angle, and the speed is not a free entry.
 | $5\pi/6$ | $0.258819$ | $4.05518$ | $28.8564$ | $0.999399$ |
 | $\pi$ | $0$ | $\infty$ | $\infty$ | $1$ |
 
-The numbers are exact where they look exact. The Lorentz factors $1$, $3$ and $7$ are $2\sec^{2}-1$ at cosines $1$, $2^{-1/2}$ and $1/2$, and the corresponding speeds are $0$, $2\sqrt{2}/3$ and $10\sqrt{2}/7$. Checked against the word: at $\theta_{\mathrm{axr}}=\pi/2$ the computed $B^{2}$ is $4.4\times10^{-16}$ and $\varepsilon_{\mathrm{nrm}}=1.000000$, and at $\theta_{\mathrm{axr}}=2\pi/3$ they are $2.2\times10^{-16}$ and $1.000000$, so the locking identity holds to machine zero.
+The numbers are exact where they look exact. The Lorentz factors $1$, $3$ and $7$ are $2\sec^{2}-1$ at cosines $1$, $2^{-1/2}$ and $1/2$, and the corresponding speeds are $0$, $2\sqrt{2}/3$ and $10\sqrt{2}/7$. Checked against the word: at $\theta_{\mathrm{axr}}=\pi/2$ the computed $B^{2}$ is $4.4\times10^{-16}$ and $\varepsilon=1.000000$, and at $\theta_{\mathrm{axr}}=2\pi/3$ they are $2.2\times10^{-16}$ and $1.000000$, so the locking identity holds to machine zero.
 
 The monotonicity is the theorem's second face. Speed rises with the spin's rotation angle, from rest at zero to the speed of light at the half turn, and it does so without bound in the rapidity. A sector field cannot be fast and slowly spinning.
 
 ### Helicity in the Aligned Configuration
 
-With the declared axis orthogonal to the rotor axis, the spin direction is a fixed combination of the declared axis and the direction of motion. Write $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ and take $\vec e_z\perp\vec u_{\mathrm r}$. Then
+With the declared axis orthogonal to the rotor axis, the spin direction is a fixed combination of the declared axis and the direction of motion. Write $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ and take $\vec e_z\perp\vec u_{\mathrm r}$. Then
 
 $$
-\vec u_s=\cos\theta_{\mathrm{axr}}\,\vec e_z+\sin\theta_{\mathrm{axr}}\,\vec u_{\mathrm r}\times\vec e_z,
+\hat s=\cos\theta_{\mathrm{axr}}\,\vec e_z+\sin\theta_{\mathrm{axr}}\,\vec u_{\mathrm r}\times\vec e_z,
 $$
 
 and with $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$ the second vector is along $\vec u_{\mathrm b}$ up to the sign of the triple product. In the configuration where $\vec u_{\mathrm r}\times\vec e_z=\vec u_{\mathrm b}$,
 
 $$
-\frac{\vec u_s\cdot\vec v}{\lvert\vec v\rvert}=\sin\theta_{\mathrm{axr}},
+\frac{\hat s\cdot\vec v}{\lvert\vec v\rvert}=\sin\theta_{\mathrm{axr}},
 \qquad
-\lvert\vec u_{s,\perp}\rvert=\lvert\cos\theta_{\mathrm{axr}}\rvert.
+\lvert\hat s_{\perp}\rvert=\lvert\cos\theta_{\mathrm{axr}}\rvert.
 $$
 
-Checked on three sector elements. At $\theta_{\mathrm{axr}}=0.5$ the spin is $(0.4794,0,0.8776)$ and $\vec u_s\cdot\vec u_v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ and $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ and $+0.909297$. The values are $\sin\theta_{\mathrm{axr}}$ in each case.
+Checked on three sector elements. At $\theta_{\mathrm{axr}}=0.5$ the spin is $(0.4794,0,0.8776)$ and $\hat s\cdot\hat v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ and $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ and $+0.909297$. The values are $\sin\theta_{\mathrm{axr}}$ in each case.
 
 **So the sector's fully helical state is at $\gamma=3$ and not at the speed of light.** At $\theta_{\mathrm{axr}}=\pi/2$ the spin is entirely along the motion and the speed is $0.9428c$. That is the article's sharpest physical statement: on this sector the maximum helicity is attained at a definite subluminal speed, because higher speeds belong to larger spin angles whose spin is turning back out of alignment.
 
-The general configuration has the same structure with a different projection. Without $\vec e_z\perp\vec u_{\mathrm r}$ the helicity is $\cos\theta_{\mathrm{axr}}(\vec e_z\cdot\vec u_v)+\sin\theta_{\mathrm{axr}}((\vec u_{\mathrm r}\times\vec e_z)\cdot\vec u_v)$, so the two terms are weighted by the frame's orientation and the maximum is not attained at $\pi/2$. The lock on the speed is unaffected, because it does not involve the declared axis.
+The general configuration has the same structure with a different projection. Without $\vec e_z\perp\vec u_{\mathrm r}$ the helicity is $\cos\theta_{\mathrm{axr}}(\vec e_z\cdot\hat v)+\sin\theta_{\mathrm{axr}}((\vec u_{\mathrm r}\times\vec e_z)\cdot\hat v)$, so the two terms are weighted by the frame's orientation and the maximum is not attained at $\pi/2$. The lock on the speed is unaffected, because it does not involve the declared axis.
 
 ## The Antipode
 
@@ -212,10 +212,10 @@ The lock is a constraint on the state and not a dynamics: it ties the velocity's
 | $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ | Cosine between the boost and rotor axes |
 | $c_b,s_b$ | $\cosh$, $\sinh$ of half the rapidity |
 | $c_a,s_a$ | $\cos$, $\sin$ of half the rotor angle |
-| $\varepsilon_{\mathrm{nrm}}=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Scalar part relative to the modulus |
+| $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})$ | Scalar part relative to the modulus |
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | Modulus of the norm |
 | $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor |
-| $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
+| $\hat s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 
 ## Further Reading
 

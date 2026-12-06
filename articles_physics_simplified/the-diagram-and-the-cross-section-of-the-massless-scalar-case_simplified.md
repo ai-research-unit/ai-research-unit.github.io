@@ -59,7 +59,7 @@ A reader who keeps only $\lambda_{1},\lambda_{2}$ has computed the fifteen-compo
 
 ### 6. The cross section and its logarithm
 
-Tree: $\sigma\propto\lvert\mathcal M_{0}\rvert^{2}/s$, a pure number over $s$. One loop:
+Tree: $\hat\sigma\propto\lvert\mathcal M_{0}\rvert^{2}/s$, a pure number over $s$. One loop:
 $\lvert\mathcal M_{0}\rvert^{2}(\alpha_{i}/4\pi)(c\ln(s/\mu^{2})+d)$, resummed by running the quartics to
 $\sqrt{s}$. At $\sqrt{s}\sim\phi_{*}$ the logarithm is $\ln(\phi_{*}^{2}/\mu^{2})=-\tfrac12-f/A-c$ — **the cross
 section's logarithm and the condensate's scale are the same number.** What it cannot be: a partonic cross section
@@ -67,7 +67,7 @@ with an isolated massless scalar in the final state, or a resonance scan.
 
 ### 7. The identity minimum's exception
 
-At $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ the connections stay massless, so a soft gauge boson's divergence is cut by no gauge
+At $\hat U=\tfrac12\mathbb 1$ the connections stay massless, so a soft gauge boson's divergence is cut by no gauge
 mass; only the scalars' masses cut theirs. The broken phase's infrared structure depends on which direction wins.
 
 ## What This Simplification Omits

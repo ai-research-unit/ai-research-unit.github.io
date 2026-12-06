@@ -47,7 +47,7 @@ The curvature square is invariant because the curvature transforms in the adjoin
 A density is a local expression; an action is its integral, and the integral adds boundary data, the theta angle's quantisation, and the variational principle. The distinction is the reason the theta term is physical in the action and invisible in the equations of motion.
 
 ### 11. The parameter count, and the three it does not contain
-One coupling, six masses, one angle. The count does not contain $\frac{h}{2\pi}$ (a unit), $N_c$ (a group fact), or $\Lambda$ (a derived scale). A reader who counts four parameters has included one of the three.
+One coupling, six masses, one angle. The count does not contain $\hbar$ (a unit), $N_c$ (a group fact), or $\Lambda$ (a derived scale). A reader who counts four parameters has included one of the three.
 
 ## The One-Line Version
 Four pieces: a curvature square whose third term is the non-abelianity, a covariant kinetic term that is minimal coupling, a mass term the projection allows, and an angle the equations cannot fix. And the four pieces are forced: the two invariants of dimension four that the census allows, plus the total derivative that the topology adds.

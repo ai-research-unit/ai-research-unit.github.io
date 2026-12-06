@@ -110,7 +110,7 @@ And it "does not mean the equation of state is the parent's with a small correct
 absent, not small: at $\operatorname{tr}\Xi\neq0$ the parent's fermionic pressure has a term the case does not have at
 all."
 
-**Why both are true at once.** A trace identity is a relation among the energy density $\varepsilon_{\mathrm{den}}$, the pressure $p$, the
+**Why both are true at once.** A trace identity is a relation among the energy density $\varepsilon$, the pressure $p$, the
 potential and the masses, of the form
 
 $$
@@ -131,13 +131,13 @@ has a fermionic entry in one model and not the other.
 | the object | survives the deletion? | what does not survive |
 | --- | --- | --- |
 | the identity's form | yes, term by term | nothing: no coefficient moves |
-| the relation among $\varepsilon_{\mathrm{den}}$, $p$, $V$ and the masses | yes, as a schema | the fermionic content of the $p$ that enters it |
+| the relation among $\varepsilon$, $p$, $V$ and the masses | yes, as a schema | the fermionic content of the $p$ that enters it |
 | the fermionic pressure at $\operatorname{tr}\Xi\neq0$ | no | the trace structure's contribution, whole |
 | an error bar computed in one model | no | its transfer to the other: no parameter puts it below the kept terms |
 | the agreement at $\operatorname{tr}\Xi=0$ | yes | it lapses as soon as the trace moves |
 
 **The consequence for error bars.** An estimate computed at finite temperature in one model does not bound the other. "The
-correction is of order $\varepsilon_{\mathrm{den}}$" needs the difference below the terms the expansion keeps; here it tracks the mass
+correction is of order $\varepsilon$" needs the difference below the terms the expansion keeps; here it tracks the mass
 corrections those terms carry at every order, so it never falls relatively below them. That is the absence of a bar.
 
 ## The Two Guards, and Where the Two Models Coincide

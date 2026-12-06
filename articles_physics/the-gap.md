@@ -44,16 +44,16 @@ The gap is the curvature itself. The algebra supplies the tetrad, the dyad, the 
 | $Ξ$ | matrix realization $\mathbb{B}\to M_2(\mathbb{C})$, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$ |
 | $S$, $\bar S$ | spinor module and its conjugate, $S\cong\mathbb{C}^2$ |
 | $\mathrm{sym}^4 S$ | self-dual Weyl spinors, complex dimension $5$ |
-| $o,o'$ | normalized spinor dyad, $\varepsilon_{\mathrm{sym}}(o,o')=1$ |
+| $o,o'$ | normalized spinor dyad, $\varepsilon(o,o')=1$ |
 | $\tilde\Pi_{\mathrm{id},1},\tilde\Pi_{\mathrm{id},2},\vec\Pi_{\mathrm{nil},1},\vec\Pi_{\mathrm{nil},2}$ | matrix units $E_{11},E_{22},E_{12},E_{21}$ in $\mathbb{B}$ |
 | $E_{ij}$ | matrix with $1$ in position $(i,j)$ |
 | $l,n,m,\bar m$ | null tetrad legs; $l,n$ real and material ($\star l=-l$), $m,\bar m$ exchanged by star; components $l_a,n_a,m_a,\bar m_a$ |
 | $\sigma=\sqrt2\,i$ | the common normalisation, $l=\sigma\tilde\Pi_{\mathrm{id},1}$, $n=\sigma\tilde\Pi_{\mathrm{id},2}$, $m=\sigma x$, $\bar m=\sigma y$; the multiplication table is linear in it |
 | $\mathcal N=\{\tilde Q:\langle\tilde Q\rangle_{\natural}=0\}$ | the null cone, equal to the zero-divisor set with the origin; real dimension six, link $S^{2}\times S^{3}$ |
 | $g_{ab}[\mathrm{NP}]$ | tetrad metric, off-diagonal |
-| $\varepsilon_{\mathrm{sym}}(o,o')$ | symplectic pairing of the spinor module |
+| $\varepsilon(o,o')$ | symplectic pairing of the spinor module |
 | $\Gamma_{abc}=(\nabla_a e_b)\cdot e_c$ | connection coefficients in the tetrad |
-| $\kappa,\sigma,\rho,\tau,\pi,\varsigma_{\mathrm{nps}},\imath,\jmath,\varepsilon_{\mathrm{sym}},\gamma,\beta,\alpha$ | the twelve spin coefficients |
+| $\kappa,\sigma,\rho,\tau,\pi,\varsigma_{\mathrm{nps}},\imath,\jmath,\varepsilon,\gamma,\beta,\alpha$ | the twelve spin coefficients |
 | $D,\mathcal{N}_{\mathrm{NP}},\delta,\bar\delta$ | directional derivatives along $l,n,m,\bar m$ |
 | $C_{abcd}$ | Weyl tensor |
 | $\tilde{Ξ}_{0},\dots,\tilde{Ξ}_{4}$ | the five Weyl scalars |

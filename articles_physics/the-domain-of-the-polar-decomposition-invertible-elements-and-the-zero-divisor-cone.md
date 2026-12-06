@@ -138,7 +138,7 @@ The consequence for the reading is that the chart is local in time as well as in
 
 ### The Non-Relativistic Limit
 
-The word degenerates to a scale, a phase and a sign, and the fluid to a Madelung fluid. With the boost at $e_t$ and the rotor at $\varepsilon_{\mathrm{wrd}} e_t$ the velocity is zero and the spin is the declared axis; the brackets reduce to the scale and the phase, and the equation to a continuity equation and a Hamilton–Jacobi equation with the quantum potential. That limit is a limit of the reading and not of the field: a slow field still has a spin, and the reading drops it because the rotor's angle has no effect on the remaining brackets.
+The word degenerates to a scale, a phase and a sign, and the fluid to a Madelung fluid. With the boost at $e_t$ and the rotor at $\varepsilon e_t$ the velocity is zero and the spin is the declared axis; the brackets reduce to the scale and the phase, and the equation to a continuity equation and a Hamilton–Jacobi equation with the quantum potential. That limit is a limit of the reading and not of the field: a slow field still has a spin, and the reading drops it because the rotor's angle has no effect on the remaining brackets.
 
 The limit's error is of order the velocity squared over $c^{2}$ and is not uniform in the spin angle. A sector field at a small spin angle has a small velocity and the non-relativistic reading is accurate; the same field at a large spin angle has a large velocity and the reading fails. The limit is therefore not a limit in the field's amplitude but in its motion.
 

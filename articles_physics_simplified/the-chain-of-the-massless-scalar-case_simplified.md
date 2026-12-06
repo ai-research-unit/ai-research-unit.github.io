@@ -14,7 +14,7 @@ expansion is organised by the quartics, and the one-loop potential is the first 
 
 $$
 Z[J]=\int\mathcal D\Xi\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
-\exp\Bigl(\frac{2\pi i}{h}\bigl(S+\text{sources}\bigr)\Bigr),\qquad W=-i\frac{h}{2\pi}\ln Z,\qquad \Gamma=W-\int J\Phi .
+\exp\Bigl(\frac{i}{\hbar}\bigl(S+\text{sources}\bigr)\Bigr),\qquad W=-i\hbar\ln Z,\qquad \Gamma=W-\int J\Phi .
 $$
 
 The measures, the sources, the ghost insertion and the fermion determinant
@@ -47,7 +47,7 @@ free theory has no normalisable ground state in infinite volume; the quartic res
 
 ### 4. The loop counting, reorganised
 
-The loop expansion is an expansion in $\frac{h}{2\pi}\lambda_{i}$, $\frac{hg_{4}^{2}}{2\pi}$ and $\frac{hy^{2}}{2\pi}$, with logarithms
+The loop expansion is an expansion in $\hbar\lambda_{i}$, $\hbar g_{4}^{2}$ and $\hbar y^{2}$, with logarithms
 $\ln(k^{2}/\mu^{2})$; there is no mass to organise it by. So the one-loop coefficient is a sum of *squares* of
 couplings — $\operatorname{tr}H^{2}$, $g_{4}^{4}\sum w^{2}$, $y^{4}$ — and never a sum of masses. The term that
 is not a square is $B$, which carries the $\ln k_{i}$ and hence the direction dependence.

@@ -153,10 +153,10 @@ Each of the eight corners has an electromagnetic face, and the category's own se
 | Case | The corner | Composed with the projection | Where the category carries it |
 |---|---|---|---|
 | $1$ | none | the sector itself, rows $2$, $13$–$21$, $26$, $30$–$38$ | *Generalities*, the field and its invariants |
-| $2$ | $\varepsilon_{\mathrm{cls}}\to0$ | classical Maxwell, and the Lorentz force on a worldline | *The Lorentz Force*, *Radiation from Accelerated Charges* |
-| $3$ | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ | electrostatics and magnetostatics, then their union | the static limits, Coulomb and Biot–Savart |
+| $2$ | $h\to0$ | classical Maxwell, and the Lorentz force on a worldline | *The Lorentz Force*, *Radiation from Accelerated Charges* |
+| $3$ | $h\to0$, then $v/c\to0$ | electrostatics and magnetostatics, then their union | the static limits, Coulomb and Biot–Savart |
 | $4$ | $v/c\to0$ | the non-relativistic field of a moving charge | *The Field of a Uniformly Moving Charge* |
-| $5$ | $\varepsilon_{\mathrm{cls}}\to0$, $\partial S$ large | geometric optics: the eikonal, the ray, the optical metric | *The Effective Optical Metric* |
+| $5$ | $h\to0$, $\partial S$ large | geometric optics: the eikonal, the ray, the optical metric | *The Effective Optical Metric* |
 | $6$ | $p/\Lambda\to0$ | the sector as the leading term, with no Euler–Heisenberg correction | *Local and Low Energy*, and this article's decoupling |
 | $7$ | $1/N\to0$, gradients | the fluid form of Maxwell, and the plasma | *Shock Electromagnetic Waves*, the fluid reading |
 | $8$ | $\alpha_s$ large | hadronic electromagnetism: the photon coupling to composites, not to quarks | *The Field in Media* |
@@ -177,7 +177,7 @@ No charge quantisation, and the sector is silent about why. $Q=T_3+Y$ is an assi
 
 No magnetic monopole, and the reason is topological rather than parametric. The sector's field is a connection on a trivial bundle over the punctured space of its sources; a monopole needs a non-trivial bundle, and nothing in twenty rows supplies one. The absence is exact in the same sense that $\mathrm{d}F=0$ is exact, and no choice of the ten parameters changes it.
 
-No running and no light-by-light, at this order. Both are loop effects. The sector's $\beta$ function is not zero, so $\alpha$ runs — but the running is a correction to a coefficient and not a row, which is the same distinction [the lattice hub](../articles_internal/archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) draws for the $\varepsilon_{\mathrm{cls}}\to0$ corner.
+No running and no light-by-light, at this order. Both are loop effects. The sector's $\beta$ function is not zero, so $\alpha$ runs — but the running is a correction to a coefficient and not a row, which is the same distinction [the lattice hub](../articles_internal/archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html) draws for the $h\to0$ corner.
 
 And no self-interaction, which is the sharpest of the absences. Because the projection removes the six gauge self-coupling structures, nothing cubic in $A$ survives, and the equation of motion cannot become nonlinear. The reasons are three and each is exact. $F^{3}$ has zero trace, being the trace of an odd power of an antisymmetric matrix. $F\tilde F$ is dimension four but a total derivative, and its coefficient is the $\theta$ angle the display omits on purpose. $F^{4}$ and $(F\tilde F)^{2}$ are dimension eight. So the first operator that could make the abelian equation nonlinear is of dimension eight, and the category's nonlinear-Maxwell, non-commutative and electro-gravimagnetic articles are therefore not particular cases of the display at all — they are programmes with their own postulates, and the menu records them as external. That is not a weakness of the category; it is the correct statement of where the display stops, and the category says it in the same breath as it states what the display gives.
 
