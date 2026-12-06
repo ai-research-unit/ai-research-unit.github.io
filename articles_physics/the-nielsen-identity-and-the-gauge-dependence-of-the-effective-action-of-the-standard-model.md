@@ -116,7 +116,9 @@ and the sum is over the three fields whose masses the fixing moves. Two of the t
 - **The residue is invariant.** The wavefunction renormalisation that defines the residue carries its own $\zeta$-dependence, and the product is invariant.
 - **The potential's coefficients are not.** A coefficient of $V_{\mathrm{eff}}$ is a bookkeeping device at a truncation order, and the identity's failure at that order is its error bar.
 
-**The cost, stated plainly.** The only gauge-invariant reading of the potential is its value at the minimum. The position, the curvature and every coefficient are gauge-dependent at the truncation order, so a statement of the form "the potential's minimum is at $246\ \mathrm{GeV}$" is a statement about a gauge and a truncation, and a statement of the form "the depth is $X$" is not. That asymmetry is the price of using a truncated effective potential at all.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The cost, stated plainly.** The only gauge-invariant reading of the potential is its value at the minimum. The position, the curvature and every coefficient are gauge-dependent at the truncation order, so a statement of the form "the potential's minimum is at $8.04\times10^{-18}$" is a statement about a gauge and a truncation, and a statement of the form "the depth is $X$" is not. That asymmetry is the price of using a truncated effective potential at all.
 
 **What a reader should do with a truncated potential.** Compute the observable, not the coefficient; vary $\zeta$ and quote the variation as the truncation error; and if the variation is large, compute at the next order rather than at another gauge.
 
