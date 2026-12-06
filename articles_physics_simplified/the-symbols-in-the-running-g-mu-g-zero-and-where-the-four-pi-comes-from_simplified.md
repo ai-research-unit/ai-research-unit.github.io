@@ -11,10 +11,12 @@
 
 The coupling multiplies every vertex through $D_\mu=\partial_\mu-igA^{a}_{\mu}T^{a}$. In four dimensions it is dimensionless, which is why no Standard Model gauge coupling carries a mass. In $d=4-2\epsilon$, with the kinetic term $\frac14F^{2}$, it carries dimension $\epsilon$ — and that $\epsilon$ is what makes it run.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | coupling | value | where |
 | --- | --- | --- |
 | $g_4$ | $0.854$ | primordial at $M_X$ |
-| $g_s$ | $2.43$ | $\mathrm{SU}(3)$ at $1\ \mathrm{GeV}$ |
+| $g_s$ | $2.43$ | $\mathrm{SU}(3)$ at $3.268\times10^{-20}$ |
 | $e$ | $0.303$ | $\mathrm{U}(1)_{\mathrm{em}}$ |
 
 ### 2. $\mu$ is not physics
