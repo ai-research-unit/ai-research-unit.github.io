@@ -14,7 +14,9 @@ $$
 
 so the *same* $b_0$ that fixes the direction of the running fixes the size of the conformal anomaly. The object multiplying $F^{2}$ is half the derivative of $\ln g$ — the running rate itself, scaled — and no new coefficient is introduced by the anomaly. Read in units of the gauge Lagrangian density $-\frac14F^{2}$ the coefficient is $+\frac{b_0g^{2}}{8\pi^{2}}$ — which is also $d\ln g^{-2}/d\ln\mu$, the logarithmic rate at which the inverse coupling runs. Two names — asymptotic freedom and the trace anomaly — for one number, evaluated at one coupling.
 
-**Why the article exists.** [Minimal coupling and the total action](minimal-coupling-and-the-total-action-with-the-primordial-model.html) uses this identity in one sentence — "the same number that makes the primordial force asymptotically free makes it trace-anomalous" — as the reason the primordial phase gravitates differently from the broken one. That sentence is doing real work and deserves its own derivation, its normalisation stated, and its numerical size fixed: $0.105$ for the primordial content at $M_X$, against $0.67$ for $\mathrm{SU}(3)$ at a GeV. The vacuum ledger the anomaly sits in belongs to [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html) and is not repeated here; what this article adds is the identity with the running rate, the arithmetic of the normalisation, and the flavour correction that moves QCD's comparison number from $0.56$ to $0.67$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Why the article exists.** [Minimal coupling and the total action](minimal-coupling-and-the-total-action-with-the-primordial-model.html) uses this identity in one sentence — "the same number that makes the primordial force asymptotically free makes it trace-anomalous" — as the reason the primordial phase gravitates differently from the broken one. That sentence is doing real work and deserves its own derivation, its normalisation stated, and its numerical size fixed: $0.105$ for the primordial content at $M_X$, against $0.67$ for $\mathrm{SU}(3)$ at $3.27\times10^{-20}$. The vacuum ledger the anomaly sits in belongs to [The Primordial Vacuum](the-primordial-vacuum-zero-classical-trace-zero-stress-and-a-purely-quantum-source.html) and is not repeated here; what this article adds is the identity with the running rate, the arithmetic of the normalisation, and the flavour correction that moves QCD's comparison number from $0.56$ to $0.67$.
 
 **The standing.** The anomaly's existence is a theorem; its coefficient is $b_0$ by that theorem. The article's contributions are the normalisation ledger, the numbers in the corpus's two phases, and the boundary of what the number says.
 
@@ -62,20 +64,20 @@ $$
 
 and the coefficient of $F^{2}$ is $-\frac{0.1048}{4}=-0.0262$.
 
-**At the $\mathrm{SU}(3)$ scale.** Here the flavour count must match the scale, and this is where a factor of two in the literature comes from. At $1\ \mathrm{GeV}$ only three flavours are active, so $b_0=11-\frac23\times3=9$, and with $g_s^{2}(1\ \mathrm{GeV})\approx5.91$,
+**At the $\mathrm{SU}(3)$ scale.** Here the flavour count must match the scale, and this is where a factor of two in the literature comes from. At $3.27\times10^{-20}$ only three flavours are active, so $b_0=11-\frac23\times3=9$, and with $g_s^{2}(3.27\times10^{-20})\approx5.91$,
 
 $$
 \frac{b_0g_s^{2}}{8\pi^{2}}=\frac{9\times5.906}{78.957}=0.673 .
 $$
 
-At $M_Z$ with five flavours, $b_0=\frac{23}{3}$ and $g_s^{2}=1.483$, giving $0.144$. The often-quoted $0.56$ is $b_0=7$ — six flavours — evaluated with the $1\ \mathrm{GeV}$ coupling, and it mixes two scales' content; the correct three-flavour value at that scale is $0.67$. The comparison the corpus needs is unaffected in direction and affected by about $20\%$ in size.
+At $M_Z$ with five flavours, $b_0=\frac{23}{3}$ and $g_s^{2}=1.483$, giving $0.144$. The often-quoted $0.56$ is $b_0=7$ — six flavours — evaluated with the $3.27\times10^{-20}$ coupling, and it mixes two scales' content; the correct three-flavour value at that scale is $0.67$. The comparison the corpus needs is unaffected in direction and affected by about $20\%$ in size.
 
 **Electrodynamics, for scale.** $b_0=-\frac43$ and $e^{2}=0.0917$: $\left|b_0g^{2}/8\pi^{2}\right|=1.5\times10^{-3}$. The anomaly exists there and is seventy times smaller than the primordial one, which is why nobody quotes it.
 
 | theory | $b_0$ | $g^{2}$ | $\frac{b_0g^{2}}{8\pi^{2}}$ |
 | --- | --- | --- | --- |
 | primordial $\mathrm{SU}(4)$ at $M_X$ | $\frac{34}{3}$ | $0.730$ | $0.105$ |
-| $\mathrm{SU}(3)$ at $1\ \mathrm{GeV}$, 3 flavours | $9$ | $5.91$ | $0.673$ |
+| $\mathrm{SU}(3)$ at $3.268\times10^{-20}$, 3 flavours | $9$ | $5.91$ | $0.673$ |
 | $\mathrm{SU}(3)$ at $M_Z$, 5 flavours | $\frac{23}{3}$ | $1.483$ | $0.144$ |
 | $\mathrm{U}(1)_{\mathrm{em}}$ at low energy | $-\frac43$ | $0.0917$ | $1.5\times10^{-3}$ |
 
@@ -97,14 +99,14 @@ At $M_Z$ with five flavours, $b_0=\frac{23}{3}$ and $g_s^{2}=1.483$, giving $0.1
 2. **The factor of four.** $-\frac{b_0g^{2}}{32\pi^{2}}F^{2}=\frac{b_0g^{2}}{8\pi^{2}}\left(-\frac14F^{2}\right)$ ✓.
 3. **The identity.** $\frac{d\ln g^{-2}}{d\ln\mu}=g^{2}\frac{d(g^{-2})}{d\ln\mu}=g^{2}\frac{b_0}{8\pi^{2}}$ ✓ — the same expression ✓.
 4. **The primordial number.** $11.3333\times0.730/78.957=0.1048$ ✓.
-5. **$\mathrm{SU}(3)$ at a GeV.** $b_0=9$, $9\times5.906/78.957=0.673$ ✓; the five-flavour value at $M_Z$ is $0.144$ ✓.
+5. **$\mathrm{SU}(3)$ at $3.27\times10^{-20}$.** $b_0=9$, $9\times5.906/78.957=0.673$ ✓; the five-flavour value at $M_Z$ is $0.144$ ✓.
 6. **Electrodynamics.** $\frac43\times0.0917/78.957=1.5\times10^{-3}$ ✓.
 7. **The sign.** $b_0>0$ gives a positive coefficient of the Lagrangian density, the bag-constant sign for a positive field energy ✓.
 8. **The scheme.** $b_0$ is scheme-independent; hence the anomaly's coefficient is ✓.
 
 ## Summary
 
-The trace anomaly is $\Theta^{\mu}{}_{\mu}\supset\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, which in units of the gauge Lagrangian density is $\frac{b_0g^{2}}{8\pi^{2}}$ — the same number as $d\ln g^{-2}/d\ln\mu$. The primordial phase's value is $0.105$ at $M_X$; $\mathrm{SU}(3)$'s is $0.673$ at a GeV with the three flavours that are active there; electromagnetism's is $1.5\times10^{-3}$.
+The trace anomaly is $\Theta^{\mu}{}_{\mu}\supset\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, which in units of the gauge Lagrangian density is $\frac{b_0g^{2}}{8\pi^{2}}$ — the same number as $d\ln g^{-2}/d\ln\mu$. The primordial phase's value is $0.105$ at $M_X$; $\mathrm{SU}(3)$'s is $0.673$ at $3.27\times10^{-20}$ with the three flavours that are active there; electromagnetism's is $1.5\times10^{-3}$.
 
 The anomaly is the quantum breaking of scale invariance, its coefficient is the running coefficient, and it is scheme-independent because that coefficient is. What it is not is a vacuum source — it vanishes at $F=0$ — nor a mass fraction, nor a mass gap. The one coefficient is read twice, and both readings are the same number at the same coupling.
 
@@ -115,7 +117,7 @@ The anomaly is the quantum breaking of scale invariance, its coefficient is the 
 | $\Theta^{\mu}{}_{\mu}$ | the trace of the energy-momentum tensor |
 | $\frac{1}{2g}\frac{dg}{d\ln\mu}$ | the anomaly's coefficient; $-\frac{b_0g^{2}}{32\pi^{2}}$ |
 | $\frac{b_0g^{2}}{8\pi^{2}}$ | the coefficient in units of $-\frac14F^{2}$; equals $d\ln g^{-2}/d\ln\mu$ |
-| $0.105$, $0.673$, $0.144$ | primordial at $M_X$; $\mathrm{SU}(3)$ at a GeV (3 flavours); $\mathrm{SU}(3)$ at $M_Z$ (5 flavours) |
+| $0.105$, $0.673$, $0.144$ | primordial at $M_X$; $\mathrm{SU}(3)$ at $3.27\times10^{-20}$ (3 flavours); $\mathrm{SU}(3)$ at $M_Z$ (5 flavours) |
 
 ## Further Reading
 
@@ -129,4 +131,4 @@ The anomaly is the quantum breaking of scale invariance, its coefficient is the 
 
 The anomaly's coefficient is written above as $\frac{1}{2g}\frac{dg}{d\ln\mu}$, which is the running rate divided by $g$ — the derivative itself, not a name for it. The literature usually writes the same object as $\frac{\beta(g)}{2g}$ and calls it the anomaly's beta-function coefficient; that is the same expression with one letter substituted, and the corpus's earlier articles use it. The article's point stands in either notation: the anomaly is the same $b_0$ that sets the direction of the running, read as a trace rather than as a flow.
 
-With $\alpha=g^{2}/4\pi$ the coefficient reads $\frac{b_0\alpha}{2\pi}$ — the form the corpus and the QCD literature usually quote — and the coefficient of $F^{2}$ reads $-\frac{b_0\alpha}{8\pi}$. The numbers are unchanged, because $\Theta$ is: $0.105$ at $M_X$, $0.67$ at a GeV, $0.144$ at $M_Z$. That is the point of the rescaling — it moves factors of $4\pi$ between the coupling and its normalisation, and leaves every physical coefficient where it was.
+With $\alpha=g^{2}/4\pi$ the coefficient reads $\frac{b_0\alpha}{2\pi}$ — the form the corpus and the QCD literature usually quote — and the coefficient of $F^{2}$ reads $-\frac{b_0\alpha}{8\pi}$. The numbers are unchanged, because $\Theta$ is: $0.105$ at $M_X$, $0.67$ at $3.27\times10^{-20}$, $0.144$ at $M_Z$. That is the point of the rescaling — it moves factors of $4\pi$ between the coupling and its normalisation, and leaves every physical coefficient where it was.

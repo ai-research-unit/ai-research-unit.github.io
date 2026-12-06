@@ -3,7 +3,9 @@
 ----> <a href="../articles_physics/the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** $\Theta^{\mu}{}_{\mu}\supset\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, which in units of the gauge Lagrangian density $-\frac14F^{2}$ is $+\frac{b_0g^{2}}{8\pi^{2}}$ — the same number as $d\ln g^{-2}/d\ln\mu$. Asymptotic freedom and the conformal anomaly are one coefficient read twice. The primordial value is $0.105$ at $M_X$; $\mathrm{SU}(3)$'s is $0.673$ at a GeV with three flavours; electromagnetism's is $1.5\times10^{-3}$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** $\Theta^{\mu}{}_{\mu}\supset\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}=-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, which in units of the gauge Lagrangian density $-\frac14F^{2}$ is $+\frac{b_0g^{2}}{8\pi^{2}}$ — the same number as $d\ln g^{-2}/d\ln\mu$. Asymptotic freedom and the conformal anomaly are one coefficient read twice. The primordial value is $0.105$ at $M_X$; $\mathrm{SU}(3)$'s is $0.673$ at $3.27\times10^{-20}$ with three flavours; electromagnetism's is $1.5\times10^{-3}$.
 
 ## The Load-Bearing Ideas
 
@@ -26,11 +28,11 @@ The corpus quotes the coefficient of the *density*, $\frac{b_0g^{2}}{8\pi^{2}}$,
 | theory | $b_0$ | $g^{2}$ | $\frac{b_0g^{2}}{8\pi^{2}}$ |
 | --- | --- | --- | --- |
 | primordial at $M_X$ | $\frac{34}{3}$ | $0.730$ | $0.105$ |
-| $\mathrm{SU}(3)$ at a GeV, 3 flavours | $9$ | $5.91$ | $0.673$ |
+| $\mathrm{SU}(3)$ at $3.27\times10^{-20}$, 3 flavours | $9$ | $5.91$ | $0.673$ |
 | $\mathrm{SU}(3)$ at $M_Z$, 5 flavours | $\frac{23}{3}$ | $1.483$ | $0.144$ |
 | $\mathrm{U}(1)_{\mathrm{em}}$ | $-\frac43$ | $0.0917$ | $1.5\times10^{-3}$ |
 
-The often-quoted $0.56$ is six flavours' $b_0=7$ with the $1\ \mathrm{GeV}$ coupling: a mismatch of scale and content worth about $20\%$.
+The often-quoted $0.56$ is six flavours' $b_0=7$ with the $3.27\times10^{-20}$ coupling: a mismatch of scale and content worth about $20\%$.
 
 ### 4. The sign, read physically
 
@@ -44,7 +46,7 @@ Not a vacuum source (it vanishes at $F=0$); not a mass fraction (that needs the 
 
 1. The quantum trace of a gauge theory is $\frac{1}{2g}\frac{dg}{d\ln\mu}F^{2}$, i.e. $-\frac{b_0g^{2}}{32\pi^{2}}F^{2}$, i.e. $\frac{b_0g^{2}}{8\pi^{2}}$ times the gauge Lagrangian density.
 2. That coefficient is also $d\ln g^{-2}/d\ln\mu$: the running's rate and the anomaly's size are one number.
-3. The primordial phase gives $0.105$ at $M_X$; $\mathrm{SU}(3)$ gives $0.673$ at a GeV once three flavours are used, and electromagnetism $1.5\times10^{-3}$.
+3. The primordial phase gives $0.105$ at $M_X$; $\mathrm{SU}(3)$ gives $0.673$ at $3.27\times10^{-20}$ once three flavours are used, and electromagnetism $1.5\times10^{-3}$.
 4. The sign is the bag-constant sign: a positive energy density in proportion to the field's.
 5. It is not a vacuum source, not a mass fraction, and not a gap — and it is scheme-independent because $b_0$ is.
 
