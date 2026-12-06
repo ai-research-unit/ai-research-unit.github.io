@@ -33,7 +33,9 @@ Equation*; it is not the calculation of $c_D$'s atomic effect, which is the Lamb
 matching at the electron mass, which is the cutoff article's. It is the table itself, with the values the corner's
 remainder is measured against.
 
-**Standing.** The charge is $e$, the mass $m_e=0.511$ MeV, and the spin matrix $\boldsymbol\sigma$ is written without
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the spin matrix $\boldsymbol\sigma$ is written without
 its factor of one half. With that convention the tree magnetic term $(e/2m)\boldsymbol\sigma\cdot\mathbf B$ is the
 $g=2$ coupling, so $c_F$ is $g/2$ and $c_F-1$ is the anomaly itself: $c_F-1=a_e=\alpha/2\pi=1.1614\times10^{-3}$,
 while $g-2=\alpha/\pi=2.32\times10^{-3}$ is twice that. A shorthand writes the one-loop coefficient as
