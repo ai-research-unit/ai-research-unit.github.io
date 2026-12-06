@@ -61,6 +61,8 @@ The consequence for vocabulary: "the phase has no anomalous moment" is a sentenc
 
 ### 4. The error, and why the scale cannot be named
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
 \frac{\delta\mathcal{L}}{\mathcal{L}}\sim\Bigl(\frac{E}{\Lambda}\Bigr)^{d-4},\qquad \frac{E}{\Lambda}=1.9\times10^{-14}\ \text{at}\ \Lambda=M_P,\ E=M_X,\qquad \Bigl(\frac{E}{\Lambda}\Bigr)^{2}=3.6\times10^{-28}\ \text{at}\ \Lambda=M_P .
 $$

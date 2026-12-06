@@ -89,6 +89,8 @@ The consequence for how the phase should be described. A sentence of the form "t
 
 The truncation's error is set by the first neglected operator, one power of $E/\Lambda$ per dimension above four.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
 \frac{\delta\mathcal{L}}{\mathcal{L}}\sim\Bigl(\frac{E}{\Lambda}\Bigr)^{d-4},
 \qquad
