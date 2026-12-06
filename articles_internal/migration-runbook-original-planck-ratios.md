@@ -59,10 +59,10 @@ positives, and the corrected instrument passes them with no change to the files:
 
 **What remains is itemised in §What Remains, class by class, with the queue named.**
 
-**What is not started:** the $\hbar$ class (§*The Five Replacements*) and the articles whose claim *is* a
-constant, which no conversion reaches — [the local thermal structure](../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html)
-is the type case, since setting $k_B=1$ removes its subject. That class waits on a decision; it is not
-"blocked by the sweep".
+**What is not started:** the $\hbar$ class (§*The Five Replacements*). **Nothing is blocked and nothing is
+exempt.** The five constants are $1$ — $c=G=h=k_B=\epsilon_0=1$ — and a page whose *subject* is one of them is
+migrated like any other: [the local thermal structure](../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html)
+sets $k_B=1$ and its claim is then a statement about the period, which is what the page was always about.
 
 ## The Core Operation
 
@@ -387,15 +387,15 @@ the fifteen pairs committed so far. The pair is the working unit and one commit 
 | **A.** a unit shape, no $\hbar$ | 188 | 371 | convert the number, delete the unit, place the sentence | 4318 numbers |
 | **B.** a unit shape and $\hbar$ | 121 | 204 | the same, after the $\hbar$ pass | 2136 numbers, 1297 $\hbar$ |
 | **C.** $\hbar$ only | 143 | 283 | the $\hbar$ rule alone (§*The Five Replacements*) | 1414 $\hbar$ |
-| **D.** the constant is the claim | 2 verified | 4 | **a decision, not a conversion** | blocked |
 | clean | 594 | 1368 | nothing | — |
 | **total** | **1045** | **2226** | | |
 
-A, B and C are disjoint and add to 452 — 309 pairs carry a unit shape and 143 carry $\hbar$ alone. **451 of the 452
-fail the sweep and one does not**: `the-content-meter-and-the-size-of-the-truncation` has two review hits, both "a
-meter" in the sense of a gauge, so it is clean, and it is the reason the Status table above counts 308 unit-shape pairs
-and not 309. D is not a fourth bucket — it is a cut across A, B and C, and it is listed separately because no conversion
-reaches it. The class is not yet enumerated; the criterion is in D below.
+A, B and C are disjoint, cover every pair that is not clean, and add to 452 — 309 pairs carry a unit shape and 143
+carry $\hbar$ alone. **451 of the 452 fail the sweep and one does not**: `the-content-meter-and-the-size-of-the-truncation`
+has two review hits, both "a meter" in the sense of a gauge, so it is clean, and it is the reason the Status table above
+counts 308 unit-shape pairs and not 309. **There is no fourth class.** A page whose subject is a constant is an A, B
+or C pair (§*D* below), and migrating it is the same operation: the constant is $1$, so the page is converted, not
+excused.
 
 ### A. The 188 with a unit shape and no $\hbar$ — this is the queue
 
@@ -450,23 +450,25 @@ $\hbar$, a $2\pi\hbar$ that must fold, an $\hbar/2$, and an $\hbar c$.
 becomes $1$, and the $2\pi$ must not survive as $2\pi\cdot1/(2\pi)$; $\hbar c$ becomes $1/(2\pi)$. A blind substitution
 leaves a display that is arithmetically right and unreadable.
 
-### D. Where the constant is the claim — blocked, and why
+### D. The constant is the claim — no exemption, the constant is $1$
 
-| pair | the claim | at $c=k_B=1$ |
-|---|---|---|
-| `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` | "is $k_B$ a scale of the same kind as $c$?" | "is $1$ a scale of the same kind as $1$?" |
-| `the-thermal-circle-inverse-temperature-is-an-inverse-time` | $\beta=h/(2\pi k_BT)$, circle $hc/(2\pi k_BT)$ | $\beta=1/(2\pi T)$: still a circle, still an inverse energy |
+**$c=G=h=k_B=\epsilon_0=1$. That is the whole of it.** A page whose *question* is whether a constant is a scale is
+not set aside; it is migrated, and the question is answered by the rewrite rather than left standing. The two pages
+that were flagged as needing a decision take it as ordinary queue work:
 
-**The criterion for the rest of the class.** A page belongs here when its *question* or *claim* is that a named
-constant is a scale, has a value, or could have differed. It does **not** belong here when it merely uses the constant,
-or when its subject is a ratio the constant cancels out of — `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down`
-is about $\beta$, and it migrates like any other page.
+| pair | class | before | after |
+|---|---|---|---|
+| `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` | B ($\hbar$ 11, tokens 3) | "is $k_B$ a scale of the same kind as $c$?"; $\beta=h/(2\pi k_BT)$ | $k_B=1$, $c=1$; $\beta=1/(2\pi T)$. The question is settled: both are $1$, and what the page proves is that the imaginary-time direction is the algebra's fixed one and the circumference is $1/(2\pi T)$ |
+| `the-thermal-circle-inverse-temperature-is-an-inverse-time` | C ($\hbar$ 12, no token) | $\beta=h/(2\pi k_BT)$ sets the circle | $\beta=1/(2\pi T)$, still an inverse energy, still a circle |
 
-**The recommendation, for the author to accept or refuse.** Migrate them and rewrite the claim as the statement about
-the period that survives: the period is $1/(2\pi T)$ and the imaginary direction is still the algebra's fixed one. The
-alternative is an explicit exemption for pages whose subject is a constant. Either way it is one line in this note, and
-until that line is written these pairs stay out of the queue and out of the count, so they must not appear as a failure
-in a progress report.
+**What the migration owes these pages is one sentence, not one exception.** Where a display said "and $k_B$ is a
+free scale", it now says what the number is: $1$, with the period $1/(2\pi T)$ carrying the physics. Nothing is
+deleted that the page needed; the constant was a placeholder for the period and the period is still printed.
+
+**The test for a page in this family:** after the rewrite, is every claim still a claim about a ratio? If a sentence
+said only "the constant could have been otherwise", it is removed — that sentence is false in these units, and leaving
+it would be the one way to fail the migration. If the page argued that the constant *anchors* a direction, the anchor
+is $1$ and the direction is unchanged.
 
 ### E. What the sweep cannot see, so no pair is done at nine zeros
 
@@ -487,7 +489,8 @@ tracked only because it was force-added. A report that exists on one disk is not
 ### G. The order, and the check that the queue is moving
 
 1. A's 27 singletons. 2. A, band by band. 3. B, band by band, $\hbar$ first inside each pair. 4. C, after the one
-probe. 5. D, when the decision is written.
+probe. There is no step 5: nothing is waiting on a decision, and the constant-is-the-claim pages (D) are inside A, B
+and C and are taken where their band puts them.
 
 **Every ten pairs, remeasure the corpus.** Clean should rise by ten and the class should fall by ten. If clean rises by
 fewer, a pair was counted twice or a file was out of scope; if a class moves that had no commits, the instrument
@@ -496,8 +499,8 @@ measurements, so no two counts were comparable and "459 failing" was never a mea
 instrument only when a false positive has been read and named, and re-run `--all` afterwards so the before and after
 are taken on the same rule.
 
-**The end state**: A, B and C at zero; D decided one way or the other; `--all` printing 1045 pairs and 1045 clean, or
-1041 clean and the four exempt. Nothing else counts as done.
+**The end state**: `migration_sweep.py --all` printing **1045 pairs and 1045 clean** — A, B and C at zero, no
+exemption list, no blocked class. Nothing else counts as done.
 
 ## Corrections found while running this note
 
