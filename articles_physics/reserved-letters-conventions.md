@@ -31,7 +31,7 @@ The glyph $\varrho$ carries a scale and nothing else. A polar decomposition writ
 
 ### Wavenumbers: $\nu$
 
-The glyph $\nu$ carries a wave number and nothing else. The wave number is the number of turns per unit length, $\nu=k/2\pi=1/\lambda$, and a particle has three of them, $\nu_m$, $\nu_{\Phi}$ and $\nu_t^{\prime}$. The letter is never an index, because the space index is $k$; never a frequency in hertz, which is $f$ or $\omega$; never a mass; and never a particle species, the neutrino carrying the field letter and the role subscript, $\xi_{\mathrm{neu}}$.
+The glyph $\nu$ carries a wave number and nothing else. The wave number is the number of turns per unit length, $\nu=k/2\pi=1/\lambda$, and a particle has three of them, $\nu_m$, $\nu_{\Phi}$ and $\nu_t^{\prime}$. The letter is never an index, because the space index is $k$; never a frequency, which is $f$ or $\omega$; never a mass; and never a particle species, the neutrino carrying the field letter and the role subscript, $\xi_{\mathrm{neu}}$.
 
 ### Wavelengths: $\lambda$
 
@@ -51,9 +51,9 @@ The imaginary unit of a rotation sits in the exponential. A rotation enters the 
 
 ### Speed of Light: $c$
 
-The glyph $c$ is the speed of light and nothing else. It is the conversion between the temporal slot and the time in seconds, $t'=r'_t/c$, and a local value carries the label, $c_{\mathrm{loc}}$. The two writings of the temporal slot are in *Physics Units and Common Elements Conventions*, §*Physical Units*.
+The glyph $c$ is the speed of light and nothing else, and in the Original Planck Units it is $1$. It converts between the temporal slot and the time, $t'=r'_t$, which is the identity here, and a local value carries the label, $c_{\mathrm{loc}}$. The two writings of the temporal slot are in *Physics Units and Common Elements Conventions*, §*Physical Units*.
 
-The coefficients of an element never carry it. The four coefficients are lengths and no factor stands on any of them, so $c$ appears where a time in seconds is written and nowhere inside an element. A generic constant, or a coefficient of an equation that is not the speed of light, takes $\digamma$ with a label, $\digamma_{\mathrm{cph}}$. The letter is never a count, never a component of a vector and never the unit of a complex structure, which is $i$.
+The coefficients of an element never carry it. The four coefficients are lengths and no factor stands on any of them, so no $c$ stands where a time is written, and none inside an element: the letter is spent only where a speed is named. A generic constant, or a coefficient of an equation that is not the speed of light, takes $\digamma$ with a label, $\digamma_{\mathrm{cph}}$. The letter is never a count, never a component of a vector and never the unit of a complex structure, which is $i$.
 
 ### Sectors: $\Phi$ and $\Psi$
 
@@ -133,7 +133,7 @@ Four families carry the objects, and each is spent once. The generic element is 
 |---|---|
 | $\theta$ | The angle, real; a purely imaginary angle is written $i\theta$ at the point of use and the $\theta$ inside stays real — the central phase is the real argument and the boost the imaginary one (§*The Reserved Letters*) |
 | $\varrho$ | The scale of a polar decomposition, $\tilde\Xi=\varrho\,\tilde u$ with $\varrho\ge0$, and the amplitude of a wave (§*The Reserved Letters*) |
-| $\nu$; $\nu_m$, $\nu_{\Phi}$, $\nu_t^{\prime}$ | The wave number, $\nu=k/2\pi=1/\lambda$; the three of a particle; never an index, never a frequency in hertz, and never a particle species — the neutrino is $\xi_{\mathrm{neu}}$ (§*The Reserved Letters*) |
+| $\nu$; $\nu_m$, $\nu_{\Phi}$, $\nu_t^{\prime}$ | The wave number, $\nu=k/2\pi=1/\lambda$; the three of a particle; never an index, never a frequency, and never a particle species — the neutrino is $\xi_{\mathrm{neu}}$ (§*The Reserved Letters*) |
 | $\lambda$; $\lambda_m$, $\lambda_{\Phi}$, $\lambda_t$ | The wavelength, $\lambda=1/\nu$; the three of a particle; never an eigenvalue or a coupling (§*The Reserved Letters*) |
 | $\eta$; $\eta_\pm$, $\eta_{1,2}$, $\eta_i$ | The eigenvalue, a root of $\eta^{2}-2Q_t\eta+N=0$; never an index and never a scale (§*The Reserved Letters*) |
 | $i$ | The scalar imaginary, $i^{2}=-1$, central in $\mathbb{B}$; the space index is the dotless $\imath$ and the second one $\jmath$ (§*Scalar Imaginary*) |

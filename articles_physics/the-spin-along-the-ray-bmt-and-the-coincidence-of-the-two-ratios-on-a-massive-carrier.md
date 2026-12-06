@@ -71,7 +71,7 @@ which the spin's transport is the momentum's, and it is exact at tree level.
 
 **The breaking.** At one loop $g-2=\alpha/\pi=2.32\times10^{-3}$, so the ratio is $1+\alpha/2\pi$ and the helicity
 is no longer conserved: the spin precesses relative to the momentum by
-$a_e=1.1614\times10^{-3}$ radians per radian of orbit. The breaking is the anomalous moment, and the article
+$a_e=1.1614\times10^{-3}$ of a turn per turn of orbit. The breaking is the anomalous moment, and the article
 identifies the two.
 
 **The velocity coincidence.** On a massive carrier the wavelength is not an independent datum: it is
@@ -199,7 +199,7 @@ automatically, which is why the corpus's exact-solution articles can bypass the 
 6. The tree-level value. $g=2$.
 7. The breaking. $g-2=\alpha/\pi=2.32\times10^{-3}$.
 8. The anomalous part. $a_e=\alpha/2\pi=1.1614\times10^{-3}$.
-9. The precession per orbit. $a_e$ radians per radian.
+9. The precession per orbit. $a_e$ of a turn per turn.
 10. The Thomas term. $\boldsymbol\beta\times\mathbf E$, absorbed in BMT.
 11. The spin's length. Preserved; the label $\frac12$.
 12. The straight ray. Helicity constant at $g=2$.
@@ -222,7 +222,7 @@ zero, exactly at $g=2$; the coincidence is broken at one loop by $g-2=\alpha/\pi
 | tree level | $g=2$ |
 | one loop | $g-2=\alpha/\pi=2.32\times10^{-3}$ |
 | anomalous part | $a_e=1.1614\times10^{-3}$ |
-| precession per orbit | $a_e$ rad/rad |
+| precession per orbit | $a_e$, turn per turn |
 
 The article's point is that the coincidence is the Dirac equation's minimal structure and its breaking is the
 anomaly: the two ratios that coincide at tree level differ by exactly the one-loop coefficient.

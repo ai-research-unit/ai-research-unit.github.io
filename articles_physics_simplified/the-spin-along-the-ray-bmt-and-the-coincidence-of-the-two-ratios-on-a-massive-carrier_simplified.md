@@ -38,10 +38,10 @@ g-2=\frac{\alpha}{\pi}=2.32\times10^{-3},
 \qquad
 a_e=\frac{g-2}{2}=\frac{\alpha}{2\pi}=1.1614\times10^{-3},
 \qquad
-\text{precession per orbit}=a_e\ \mathrm{rad/rad}.
+\text{precession per orbit}=a_e.
 $$
 
-At one loop the coincidence is broken by exactly the anomaly: the spin precesses relative to the momentum by $a_e$ radians per radian of orbit. The two ratios that coincide at tree level differ by the one-loop coefficient.
+At one loop the coincidence is broken by exactly the anomaly: the spin precesses relative to the momentum by $a_e$ of a turn per turn of orbit. The two ratios that coincide at tree level differ by the one-loop coefficient.
 
 ### 5. The observable
 
@@ -81,7 +81,7 @@ At $\gamma=1$ the small-wavelength parameter equals $v/c$, so the eikonal's expa
 1. The spin is transported along the eikonal ray by the BMT equation, with relative precession $(g/2-1)$ times the bending.
 2. A massless carrier has helicity ratio exactly one; a massive carrier with $g=2$ has the same ratio in its rest frame.
 3. The coincidence of the two ratios holds exactly at $g=2$ and is the Dirac equation's minimal structure.
-4. One loop breaks it by $g-2=\alpha/\pi=2.32\times10^{-3}$, i.e. $a_e=1.1614\times10^{-3}$ rad/rad.
+4. One loop breaks it by $g-2=\alpha/\pi=2.32\times10^{-3}$, i.e. $a_e=1.1614\times10^{-3}$ of a turn per turn.
 5. The breaking is the anomaly, its measurement the stored-muon precession, and the corner's short-wavelength parameter is on a massive carrier a velocity parameter, $\varepsilon=Z\alpha\,c/(\gamma v)$.
 
 ## One-Sentence Version
