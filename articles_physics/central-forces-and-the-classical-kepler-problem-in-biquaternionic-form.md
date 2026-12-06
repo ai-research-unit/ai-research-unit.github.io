@@ -21,7 +21,9 @@ $$
 \vec a\vec b = -\vec a\cdot\vec b\,e_t + \vec a\times\vec b, \qquad [\vec a,\vec b] = 2\,\vec a\times\vec b,
 $$
 
-so that the angular momentum is $\vec L = \vec r\times\vec p = \tfrac12[\vec r,\vec p]$, the vector part of the quaternion product. The clock is $t'=r'_t/c$ in seconds, the material coordinate carrying the length $r'_t$, and every rate below is written against $t'$: $\vec v=d\vec r/dt'$, $\vec p=m\,d\vec r/dt'$, and $\vec v=c\,d\vec r/dr'_t$ when the derivative is taken in the material coordinate. The radial unit vector is $\vec u_r = \vec r/|\vec r|$ with $|\vec r| = \sqrt{\langle \vec r\rangle_{\natural}}$. The symbol $\kappa$ denotes the coupling of the attractive inverse-square force; for gravity $\kappa = GMm$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+so that the angular momentum is $\vec L = \vec r\times\vec p = \tfrac12[\vec r,\vec p]$, the vector part of the quaternion product. The clock is $t'=r'_t/c$ in Planck times, the material coordinate carrying the length $r'_t$, and every rate below is written against $t'$: $\vec v=d\vec r/dt'$, $\vec p=m\,d\vec r/dt'$, and $\vec v=c\,d\vec r/dr'_t$ when the derivative is taken in the material coordinate. The radial unit vector is $\vec u_r = \vec r/|\vec r|$ with $|\vec r| = \sqrt{\langle \vec r\rangle_{\natural}}$. The symbol $\kappa$ denotes the coupling of the attractive inverse-square force; for gravity $\kappa = GMm$.
 
 ## The Kepler Potential
 
