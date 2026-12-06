@@ -183,7 +183,7 @@ has the dimension of that manifold's tangent space.
 
 **Why the symbol is enough for the loop.** The one-loop effective action is
 $\tfrac12\operatorname{tr}\ln(-\partial^{2}+H)$, which is a function of the symbol's eigenvalues only. So every
-statement about the loop in this category is a statement about the eigenvalues of $H(\hat U)$, and none of them
+statement about the loop in this category is a statement about the eigenvalues of $H(U_{\mathrm{dir}})$, and none of them
 needs the eigenvectors — which is why the coefficient article can quote traces and sums of squares and never a
 diagonalisation.
 
@@ -210,10 +210,10 @@ eigenvalues**. The condition is satisfied by both two-value patterns for every $
 stationarity of the direction is generic and the *choice* among the stationary directions is what the couplings
 decide.
 
-**The amplitude, at fixed direction.** Along the ray the potential is $\phi^{4}f(\hat U)$, whose derivative is
+**The amplitude, at fixed direction.** Along the ray the potential is $\phi^{4}f(U_{\mathrm{dir}})$, whose derivative is
 $4\phi^{3}f$; so the amplitude is stationary at $\phi=0$ or where $f$ vanishes. Combining the two statements:
 the equation's constant solutions are $\Xi=0$ everywhere in the interior, and the flat manifolds
-$\{c\,U\hat U_{0}U^{\dagger}\}$ on the edges.
+$\{c\,U U_{\mathrm{dir}}_{0}U^{\dagger}\}$ on the edges.
 
 **The orbit directions are flat at every configuration.** Because $V(U\Xi U^{\dagger})=V(\Xi)$, the potential is
 constant along the curve $\Xi(\epsilon)=e^{\epsilon t}\Xi e^{-\epsilon t}$ for any generator $t$. So its first
@@ -225,7 +225,7 @@ both statements are true and they are not the same statement. The distinction ma
 where the potential is flat but the Hessian is not semidefinite in every direction.
 
 **The amplitude directions.** What the orbit argument does not give is flatness in the amplitude. Along the ray
-$\phi\mapsto\phi\hat U$ the potential is $\phi^{4}f(\hat U)$, whose second derivative is $12f(\hat U)\phi^{2}$:
+$\phi\mapsto\phi U_{\mathrm{dir}}$ the potential is $\phi^{4}f(U_{\mathrm{dir}})$, whose second derivative is $12f(U_{\mathrm{dir}})\phi^{2}$:
 flat in amplitude exactly where $f$ vanishes, i.e. on the edges. So the zero set of the equation at a constant
 configuration is "orbit times amplitude" on the edges and "a point times an amplitude" elsewhere, and the
 constant solutions of the case are classified by which of the two they are.

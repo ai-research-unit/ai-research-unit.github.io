@@ -173,8 +173,7 @@ respect it, which is why the full integrand does not.
 
 **The normalisation's one trap.** Changing the normalisation of the trace generator rescales
 $\operatorname{tr}\Xi$ and hence $\mu_{s}$, $\lambda_{3}$ and $\lambda_{4}$. The case's $\mu_{s}=0$ is
-therefore a statement in a fixed normalisation, and the article fixes it by $\operatorname{tr}\hat
-U^{2}=\tfrac12$ on the normalised directions. A reader comparing numbers across papers should check the
+therefore a statement in a fixed normalisation, and the article fixes it by $\operatorname{tr}U_{\mathrm{dir}}^{2}=\tfrac12$ on the normalised directions. A reader comparing numbers across papers should check the
 generator normalisation before comparing $\mu_{s}$'s.
 
 **What the normalisation does not touch.** The trace/untraced ratio, the four counts, the spectrum at the

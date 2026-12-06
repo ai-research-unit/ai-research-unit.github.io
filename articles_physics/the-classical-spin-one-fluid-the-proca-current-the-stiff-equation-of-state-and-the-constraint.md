@@ -29,7 +29,7 @@ $$
 \tilde A_\Phi=
 \begin{cases}
 \varepsilon_{\mathrm{wrd}}\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}, & \langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}<0,\\[2pt]
-\varrho\,\tilde U_{\Psi,\mathrm b}\,\hat u, & \langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}>0,
+\varrho\,\tilde U_{\Psi,\mathrm b}\,\vec u, & \langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}>0,
 \end{cases}
 $$
 

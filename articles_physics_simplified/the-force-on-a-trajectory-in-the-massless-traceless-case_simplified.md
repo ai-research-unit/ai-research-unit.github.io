@@ -65,7 +65,7 @@ with the amplitude, which is why the two-step selection of the effective-theory 
 
 ### 7. The edge test
 
-On an edge $f(\hat U)=0$, so the radial force vanishes at every amplitude and the trajectory is free. A
+On an edge $f(U_{\mathrm{dir}})=0$, so the radial force vanishes at every amplitude and the trajectory is free. A
 configuration that claims to sit on an edge can be tested by releasing a trajectory in it.
 
 ## Checks

@@ -176,10 +176,10 @@ $\omega^{2}=\mathbf k^{2}+h_{i}$.
 | background | $H$'s spectrum | dispersion |
 | --- | --- | --- |
 | $\bar\Xi=0$ | sixteen at $0$ | $\omega=\lvert\mathbf k\rvert$, sixteen times |
-| $\bar\Xi=\phi\hat U$ inside the cone | sixteen values, four blocks at the reference directions | gapped where $h_{i}>0$, gapless where $h_{i}=0$ |
+| $\bar\Xi=\phi U_{\mathrm{dir}}$ inside the cone | sixteen values, four blocks at the reference directions | gapped where $h_{i}>0$, gapless where $h_{i}=0$ |
 | $\bar\Xi$ on the cone's edge | zero on a subspace | gapless on that subspace |
 
-The middle row is the one that matters for the loop: the eigenvalues of $H(\hat U)$ are what the coefficient
+The middle row is the one that matters for the loop: the eigenvalues of $H(U_{\mathrm{dir}})$ are what the coefficient
 article squares, and the operator is diagonalisable in the trace basis at the reference directions.
 
 **Why the symbol is enough.** The one-loop effective action is $\tfrac12\operatorname{tr}\ln(-\partial^{2}+H)$,
@@ -210,9 +210,9 @@ that family: $D$ and $E$ with two values, the identity and the rank-one directio
 algebraic consequence of the equation and not a numerical finding; a reader can check it by multiplying the
 display by an eigenvector.
 
-**The amplitude, at fixed direction.** Along a ray the potential is $\phi^{4}f(\hat U)$, stationary at $\phi=0$
+**The amplitude, at fixed direction.** Along a ray the potential is $\phi^{4}f(U_{\mathrm{dir}})$, stationary at $\phi=0$
 or where $f$ vanishes. Combining the two statements: the equation's constant solutions are $\Xi=0$ inside the
-cone and the flat manifolds $\{c\,U\hat U_{0}U^{\dagger}\}$ on its edges.
+cone and the flat manifolds $\{c\,U U_{\mathrm{dir}}_{0}U^{\dagger}\}$ on its edges.
 
 **The orbit is flat at every configuration.** Because $V(U\Xi U^{\dagger})=V(\Xi)$, the potential is constant
 along $\Xi(\epsilon)=e^{\epsilon t}\Xi e^{-\epsilon t}$ for any generator $t$. Its first and second derivatives

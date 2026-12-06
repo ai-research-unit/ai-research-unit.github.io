@@ -11,7 +11,7 @@ The sixteen are not a block. They are distributed, because an import is bound to
 
 **The order matters.** The bracket comes first, then the ladder, then the vacuum and the state space, then the objects built on them: the Wick theorem, the functional integral, the generating functional, the determinant, the S-matrix, LSZ, the spin–statistics theorem and the group flow. A reader who starts at the S-matrix will not know which of the sixteen carries the postulate.
 
-**Where the postulate sits.** In the six canonical-quantisation articles, and nowhere else. They write $[\hat\xi_{\mathrm{pot}},\hat\pi]=i \frac{h}{2\pi}\delta$, and the other ten use the result. The classical half of that equation is the family's, and [The Lagrangian and the Second Quantisation](the-lagrangian-and-the-second-quantisation.html) derives it from the action.
+**Where the postulate sits.** In the six canonical-quantisation articles, and nowhere else. They write $[\xi_{\mathrm{fop,pot}},\pi_{\mathrm{fop}}]=i \frac{h}{2\pi}\delta$, and the other ten use the result. The classical half of that equation is the family's, and [The Lagrangian and the Second Quantisation](the-lagrangian-and-the-second-quantisation.html) derives it from the action.
 
 Where each of the sixteen sits. The six quantisations are in the spin band of their carrier: Maxwell and Proca in *Biquaternion Universe Quantum Electrodynamics* and *The Promotion of the Free Fields*, Dirac and Klein–Gordon in *The Promotion of the Free Fields*, Rarita–Schwinger in *The Rarita–Schwinger Equation*, the graviton in *Biquaternion Universe Gravity and Cosmology*. The ladder — vacuum, Fock space — and the functional integral are in *The Promotion*, and the spin–statistics theorem is there as well, because it is a statement about the bracket and not about a field. The rest of the objects follow the chain into the sections below it: the Wick theorem, the determinant and the Schwinger–Dyson equations in *The Chain*, the S-matrix and LSZ in *The Diagram and the Cross Section*, and the group flow in *The Regulator and the Subtraction*, where the running of a coupling is a statement about the measure and not a classical continuation.
 
@@ -85,7 +85,7 @@ Sixteen articles, four groups, five sections of the corpus, and one section of t
 
 | Symbol | Meaning |
 |---|---|
-| $\hat\xi_{\mathrm{pot}},\hat\pi$ | field and conjugate momentum, promoted to operators |
+| $\xi_{\mathrm{fop,pot}},\pi_{\mathrm{fop}}$ | field and conjugate momentum, promoted to operators |
 | $[\,,\,]$ | the commutator the promotion introduces |
 | $a,a^{\dagger}$ | annihilation and creation operators on the module |
 | $\mathcal F$ | Fock space, the symmetric or exterior algebra of the one-particle module |

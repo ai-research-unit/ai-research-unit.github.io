@@ -58,7 +58,7 @@ No entry moves when $\mu_{\Xi}=0$: a row is a term, not a field.
 ### 7. The zero mode is the whole problem
 
 At $\mathbf k=0$ the fifteen's frequency vanishes, so the constant mode is a collective coordinate, not an
-oscillator. The Fock vacuum is unique once $(\phi,\hat U)$ is fixed; choosing $(\phi,\hat U)$ is the case's
+oscillator. The Fock vacuum is unique once $(\phi,U_{\mathrm{dir}})$ is fixed; choosing $(\phi,U_{\mathrm{dir}})$ is the case's
 problem, and it lives entirely in that one mode.
 
 ## Checks

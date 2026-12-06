@@ -47,7 +47,7 @@ $$
 $$
 So $\Pi_0$ shifts $A_0$ and $G$ shifts $\vec A$ by a gradient. On shell the two are one transformation, with $\Lambda=\beta$ and $\dot\Lambda=\alpha$; off shell they are two functions, the Hamiltonian's way of saying the gauge symmetry has one arbitrary function and one arbitrary time derivative. $G$ generates the time-independent gauge transformations, and its vanishing is the statement that the state is invariant under them — a condition on the state rather than a failure to be projected out. In the quantum theory this is the Dirac condition
 $$
-(\partial_i\hat\Pi_i-\hat j_0)\lvert\text{phys}\rangle=0:
+(\partial_i\Pi_i-j_0)\lvert\text{phys}\rangle=0:
 $$
 a physical state is one on which Gauss's law holds, not one on which it fails and is then projected.
 
@@ -75,7 +75,7 @@ the transverse radiation Hamiltonian plus the instantaneous Coulomb energy, and 
 1. $A_0$ has no canonical momentum, so $\Pi_0\approx0$ is a primary constraint, and $A_0$ is a Lagrange multiplier whose equation is Gauss's law.
 2. Requiring $\Pi_0$ to be preserved gives the secondary constraint $G=\partial_i\Pi_i-j_0\approx0$, and current conservation terminates the chain with no tertiary.
 3. Both constraints are first class, so the count is $\mathrm{DOF}=\tfrac12(2\cdot4-2\cdot2)=2$, the two transverse polarisations.
-4. The constraints generate the gauge transformations, and Gauss's law becomes the Dirac condition $(\partial_i\hat\Pi_i-\hat j_0)\lvert\text{phys}\rangle=0$.
+4. The constraints generate the gauge transformations, and Gauss's law becomes the Dirac condition $(\partial_i\Pi_i-j_0)\lvert\text{phys}\rangle=0$.
 5. In the Coulomb gauge $A_0$ is the instantaneous potential, and eliminating the constraint returns its energy as the Coulomb interaction in the Hamiltonian.
 
 ## One-Sentence Version

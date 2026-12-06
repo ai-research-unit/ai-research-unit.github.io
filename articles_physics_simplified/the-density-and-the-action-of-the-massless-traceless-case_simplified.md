@@ -38,7 +38,7 @@ and on $s=0$ only the two quartics survive. No quadratic, no cubic, no dimension
 
 ### 3. Boundedness, at the correct end
 
-On the whole space, $\operatorname{tr}\hat U^{4}\in[\tfrac14,1]$, so boundedness needs
+On the whole space, $\operatorname{tr}U_{\mathrm{dir}}^{4}\in[\tfrac14,1]$, so boundedness needs
 $\lambda_{1}t+\lambda_{2}\ge0$ on that interval:
 
 $$

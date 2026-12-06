@@ -48,13 +48,13 @@ an antisymmetric array with $\binom{4}{2}=6$ entries. The six belong to $\mathrm
 
 ## Boosts and Rotations
 
-The two families. A **rotation** fixes the time axis and acts on space by an orthogonal matrix; it has an axis $\hat{\mathbf n}$ and an angle $\theta$, is $R(\hat{\mathbf n},\theta)=\exp(-\theta\,\hat{\mathbf n}\cdot\mathbf J)$, and returns to the identity at $\theta=2\pi$. A **boost** fixes a plane through the time axis and acts on the other two directions by a hyperbolic rotation. With $\boldsymbol\beta=\beta\hat{\mathbf n}$ and $\gamma=(1-\beta^2)^{-1/2}$,
+The two families. A **rotation** fixes the time axis and acts on space by an orthogonal matrix; it has an axis $\vec u_n$ and an angle $\theta$, is $R(\vec u_n,\theta)=\exp(-\theta\,\vec u_n\cdot\mathbf J)$, and returns to the identity at $\theta=2\pi$. A **boost** fixes a plane through the time axis and acts on the other two directions by a hyperbolic rotation. With $\boldsymbol\beta=\beta\vec u_n$ and $\gamma=(1-\beta^2)^{-1/2}$,
 
 $$
-\Lambda_{\mathrm b}(\hat{\mathbf n},w)=
+\Lambda_{\mathrm b}(\vec u_n,w)=
 \begin{pmatrix}
 \gamma & -\gamma\boldsymbol\beta^{\mathsf T}\\
--\gamma\boldsymbol\beta & I+(\gamma-1)\,\hat{\mathbf n}\hat{\mathbf n}^{\mathsf T}
+-\gamma\boldsymbol\beta & I+(\gamma-1)\,\vec u_n\vec u_n^{\mathsf T}
 \end{pmatrix},
 \qquad
 \beta=\tanh w,\quad \gamma=\cosh w .
@@ -65,7 +65,7 @@ Rapidity is the additive parameter. The velocity addition law is the addition th
 The group is made of their products. Every element of $\mathrm{SO}^{+}(1,3)$ is a boost followed by a rotation,
 
 $$
-\boxed{\ \Lambda=\Lambda_{\mathrm b}(\vec\beta)\,\Lambda_{\mathrm{rot}}(\hat{\mathbf n},\theta)\ }
+\boxed{\ \Lambda=\Lambda_{\mathrm b}(\vec\beta)\,\Lambda_{\mathrm{rot}}(\vec u_n,\theta)\ }
 $$
 
 and the three parameters are unique: the first column of $\Lambda$ is $(\gamma,-\gamma\vec\beta)$, so $\vec\beta$ is read off, and what remains after the boost is removed fixes the time axis and is therefore a rotation. So the boosts and the rotations generate the group, and two factors suffice: a frame is fixed by the velocity of the observer and the orientation of the observer's axes, and by nothing else.
@@ -166,7 +166,7 @@ $$
 \tilde X\longmapsto\tilde U_{\mathrm b}\bigl(\tilde u_{\mathrm r}\tilde X\tilde u_{\mathrm r}^{*}\bigr)\tilde U_{\mathrm b}^{*}.
 $$
 
-The congruence of $\tilde U_{\mathrm b}$ is the boost matrix written above and the congruence of $\tilde u_{\mathrm r}$ is $R(\hat{\mathbf n},\theta)$, so the algebra reproduces the group decomposition element by element. The angle is halved in the element and whole in its action, because the congruence squares it: the parameters acting on a four-vector are $\theta_{\mathrm{rpd}}$ and $\theta_{\mathrm{axr}}$, and not half of them.
+The congruence of $\tilde U_{\mathrm b}$ is the boost matrix written above and the congruence of $\tilde u_{\mathrm r}$ is $R(\vec u_n,\theta)$, so the algebra reproduces the group decomposition element by element. The angle is halved in the element and whole in its action, because the congruence squares it: the parameters acting on a four-vector are $\theta_{\mathrm{rpd}}$ and $\theta_{\mathrm{axr}}$, and not half of them.
 
 **The half-angle is not a convenience.** The eigenvalues of $\tilde U_{\mathrm b}$ are $e^{\pm\theta_{\mathrm{rpd}}/2}$, and $\tilde u_{\mathrm r}$ is minus the identity at $\theta_{\mathrm{axr}}=2\pi$ while its congruence is the identity: the half is what the algebra needs so that its own elements square to the transformation, and the sign it produces is the two-to-one cover.
 

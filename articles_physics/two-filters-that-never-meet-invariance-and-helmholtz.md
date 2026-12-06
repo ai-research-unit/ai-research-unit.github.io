@@ -106,10 +106,10 @@ whose Euler–Lagrange equation is $e^{\gamma t/m}(m\ddot\xi+\gamma\dot\xi+k\xi)
 Why the corpus does not take the escape. Three reasons, and only the third is decisive. The Lagrangian is explicitly time-dependent, so the energy it defines is not conserved and the Hamiltonian is not the physical energy. The multiplier depends on the absolute time and not on the state, so the action is not a functional of a history in the way the corpus's actions are. And the escape does not survive the field case: when the damping is a spatial operator rather than a number, the multiplier that condition 2 demands is
 
 $$
-\hat\mu=\exp\Bigl(\frac{1}{m}\int^{t}\hat\gamma\,dt'\Bigr)
+\mu=\exp\Bigl(\frac{1}{m}\int^{t}\gamma\,dt'\Bigr)
 $$
 
-with $\hat\gamma$ an operator on the spatial dependence, which is not a function of the event and is not local. A multiplier that is nonlocal in space repairs the equation only by an action that is nonlocal in space, and the corpus's actions are densities.
+with $\gamma$ an operator on the spatial dependence, which is not a function of the event and is not local. A multiplier that is nonlocal in space repairs the equation only by an action that is nonlocal in space, and the corpus's actions are densities.
 
 This is the distinction the corpus needs and did not have. A damping that is algebraic in the velocity — Rayleigh's $\mathcal R=\tfrac12\gamma\dot\xi^2$, whose force is $\partial\mathcal R/\partial\dot\xi$ — can be absorbed by a time-only multiplier. A damping that is a spatial operator — the $\nu\nabla^2\vec v$ of viscosity — cannot be absorbed by any local multiplier, because the operator it must invert is the Laplacian. Rayleigh's function and viscosity are two different objects, and the theorem is what separates them. [Viscosity and the Rayleigh Dissipation Function](viscosity-and-the-rayleigh-dissipation-function.html) writes the function; this article says why it cannot be a density.
 

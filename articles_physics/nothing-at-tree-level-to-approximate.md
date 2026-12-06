@@ -11,7 +11,7 @@ tree level, and if none does, what exactly does the classical limit leave behind
 **The answer.**
 
 $$
-\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \hat U_{*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.}\;}
+\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad U_{\mathrm{dir},*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.}\;}
 $$
 
 **The claim.** Three objects exist only at one loop, and the classical limit deletes all three together: the
@@ -40,7 +40,7 @@ what the tree says about each.
 **The one-loop potential.** The whole inventory comes from a single expression,
 
 $$
-V_{\mathrm{eff}}=\phi^{4}\Bigl[f(\hat U)+A(\hat U)\ln\frac{\phi^{2}}{\mu^{2}}+B(\hat U)\Bigr],
+V_{\mathrm{eff}}=\phi^{4}\Bigl[f(U_{\mathrm{dir}})+A(U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(U_{\mathrm{dir}})\Bigr],
 \qquad B=Ac,
 $$
 
@@ -50,12 +50,12 @@ a weighted mean of $\ln k_{i}$. Everything the case computes is a derivative or 
 | object | its defining equation | its kind | exists at tree level? |
 | --- | --- | --- | --- |
 | $\phi_{*}$ | $\partial_{\phi}V_{\mathrm{eff}}=0$, giving $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ | a scale | no |
-| $\hat U_{*}$ | minimises $f/A+c-\ln A$ | a direction | no |
-| $m_{i}^{2}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}\hat U_{*}$ | a spectrum | no |
+| $U_{\mathrm{dir},*}$ | minimises $f/A+c-\ln A$ | a direction | no |
+| $m_{i}^{2}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}U_{\mathrm{dir},*}$ | a spectrum | no |
 | $V_{\mathrm{eff}}(\phi_{*})$ | $-\tfrac12A\phi_{*}^{4}$ | a depth | no |
 
 **Why all four fail together.** They are not four computations. They are one function and three readings of it: the
-stationary point in $\phi$, the stationary point in $\hat U$, and the curvature at the pair. If the function has no
+stationary point in $\phi$, the stationary point in $U_{\mathrm{dir}}$, and the curvature at the pair. If the function has no
 stationary point away from the origin, none of the three readings exists. That is the sense in which the inventory is
 one object and not a list.
 
@@ -79,9 +79,9 @@ amplitude is dimensionful because $\mu$ is, and $\mu$ is a subtraction point and
 degree four. A reader who quotes $\phi_{*}\propto\mu e^{-f/(4A)}$ has taken a fourth root and dropped the $-1$ and
 the $-2c$ with it; the corpus's formula is the fourth power and the exponent is $-\tfrac12-f/A-c$.
 
-**What the tree says here.** $V_{0}=\phi^{4}f(\hat U)$, so $\partial_{\phi}V_{0}=4\phi^{3}f(\hat U)$. On the zero
+**What the tree says here.** $V_{0}=\phi^{4}f(U_{\mathrm{dir}})$, so $\partial_{\phi}V_{0}=4\phi^{3}f(U_{\mathrm{dir}})$. On the zero
 set inside the boundedness cone $f>0$, so the derivative vanishes only at $\phi=0$ — and at $\phi=0$ the equation
-$\partial_{\phi}V_{0}=0$ is satisfied for *every* $\hat U$. The amplitude is not approximately free; it is
+$\partial_{\phi}V_{0}=0$ is satisfied for *every* $U_{\mathrm{dir}}$. The amplitude is not approximately free; it is
 undetermined, because the condition that would fix it is satisfied identically.
 
 ## The Direction
@@ -90,15 +90,15 @@ undetermined, because the condition that would fix it is satisfied identically.
 that minimises
 
 $$
-\frac{f(\hat U)}{A(\hat U)}+c(\hat U)-\ln A(\hat U).
+\frac{f(U_{\mathrm{dir}})}{A(U_{\mathrm{dir}})}+c(U_{\mathrm{dir}})-\ln A(U_{\mathrm{dir}}).
 $$
 
 **The three terms and their sizes.** $f/A$ is a coupling over a coupling squared and is large when the quartics are
 small; $-\ln A$ is the logarithm of a coupling squared and is positive, growing as the couplings shrink; $c$ is a
-weighted mean of $\ln k_{i}$ and varies with $\hat U$ by the spread of the logarithms. A rule that dropped
+weighted mean of $\ln k_{i}$ and varies with $U_{\mathrm{dir}}$ by the spread of the logarithms. A rule that dropped
 $-\ln A$ would be the tree's rule, a rule that dropped $f/A$ the loop's, and the case lives where both matter.
 
-**What the tree says here.** $f(\hat U)$ is a quartic form on the unit sphere, and for generic couplings in the
+**What the tree says here.** $f(U_{\mathrm{dir}})$ is a quartic form on the unit sphere, and for generic couplings in the
 interior of the cone it has no stationary point except the trivial one. So the tree has a shape but no preference: it
 can rank directions by the *value* of $f$, and the value is not what the loop minimises. The candidates the case
 discusses — the identity, the even split, the one-against-three, the rank-one direction — are compared by
@@ -111,7 +111,7 @@ $V_{0}=0$ at $\phi=0$ and no direction has a stationary $\phi$ away from zero. T
 ## The Sixteen Masses
 
 **The definition.** The masses at the minimum are the eigenvalues of the Hessian of $V_{\mathrm{eff}}$ at
-$\phi_{*}\hat U_{*}$, and the article's sharpest statement is that these are **not** proportional to the tree $h_{i}$.
+$\phi_{*}U_{\mathrm{dir},*}$, and the article's sharpest statement is that these are **not** proportional to the tree $h_{i}$.
 
 **Why not.** At leading log the one-loop logarithm adds $2A$ to every diagonal entry of the scalar Hessian, a common
 shift, and the direction dependence of $c$ adds off-diagonal structure through $\partial^{2}c$. Neither term is in
@@ -125,7 +125,7 @@ the tree Hessian. So the spectrum at the minimum is a curvature of a function th
 | proportional to $h_{i}$? | — | no |
 
 **The identity's closed form is a tree statement.** $h_{15}$ and $h_{1}$ are the exact tree Hessian eigenvalues at
-$\hat U=\tfrac12\mathbb 1$, in the trace split, and $\operatorname{tr}H^{2}(I)=15h_{15}^{2}+h_{1}^{2}$ is what feeds
+$U_{\mathrm{dir}}=\tfrac12\mathbb 1$, in the trace split, and $\operatorname{tr}H^{2}(I)=15h_{15}^{2}+h_{1}^{2}$ is what feeds
 $A$. That is why the identity is the direction at which the scalar piece of the coefficient can be written in one
 line — and it is still a tree eigenvalue used as *input* to the loop, not the mass the loop produces.
 
@@ -141,7 +141,7 @@ the spectrum has no tree value. This is the consequence of the previous article'
 saying in one sentence that it is a consequence rather than an independent fact — the reason the three objects are
 loop objects is that every coefficient is dimensionless, and that is the dilatation.
 
-**What the tree does supply.** A vacuum at $\Xi=0$, sixteen flat directions through it, a quartic shape $f(\hat U)$
+**What the tree does supply.** A vacuum at $\Xi=0$, sixteen flat directions through it, a quartic shape $f(U_{\mathrm{dir}})$
 that ranks directions, the four reference directions with their exact $\operatorname{tr}H^{2}$, and the tree values
 $h_{15}$ and $h_{1}$ that the coefficient consumes. That is a real inventory, and the article's claim is about what is
 missing from it, not about what is there.
@@ -149,14 +149,14 @@ missing from it, not about what is there.
 **One loop, leading log, all three.** The three objects are readings of one potential, computed at one loop with the
 logarithm's constant absorbed into $B=Ac$. All three inherit that truncation, and none is more precise than it.
 
-**What the truncation costs.** Set $A\to0$ and the stationary set of $\phi^{4}f(\hat U)$ is $\phi=0$ with the cone
+**What the truncation costs.** Set $A\to0$ and the stationary set of $\phi^{4}f(U_{\mathrm{dir}})$ is $\phi=0$ with the cone
 $f=0$: the amplitude returns zero, the direction no minimiser, the masses sixteen zeroes.
 
 | object | tree level | one loop, leading log | two loops |
 | --- | --- | --- | --- |
 | $\phi_{*}$ | $0$ | $\mu e^{-\frac14-\frac12(f/A+c)}$ | not computed |
-| $\hat U_{*}$ | any direction with $f=0$ | the minimiser of $f/A+c-\ln A$ | not computed |
-| $m_{i}^{2}$ | sixteen zeroes | eigenvalues at $\phi_{*}\hat U_{*}$ | not computed |
+| $U_{\mathrm{dir},*}$ | any direction with $f=0$ | the minimiser of $f/A+c-\ln A$ | not computed |
+| $m_{i}^{2}$ | sixteen zeroes | eigenvalues at $\phi_{*}U_{\mathrm{dir},*}$ | not computed |
 
 **The sentence the table earns.** The inventory lists one-loop quantities; its precision is the potential's.
 
@@ -176,9 +176,9 @@ $\partial^{2}c$ mixing explicitly, because that is the technical reason the spec
 
 | symbol | meaning |
 | --- | --- |
-| $\phi^{2}$ | $\operatorname{tr}\hat U^{2}$, the radial coordinate |
-| $f(\hat U)$ | the quartic shape on the direction |
-| $A(\hat U)$ | the one-loop coefficient, $(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4\sum_{i}m_{F,i}^{4})/64\pi^{2}$ |
+| $\phi^{2}$ | $\operatorname{tr}U_{\mathrm{dir}}^{2}$, the radial coordinate |
+| $f(U_{\mathrm{dir}})$ | the quartic shape on the direction |
+| $A(U_{\mathrm{dir}})$ | the one-loop coefficient, $(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4\sum_{i}m_{F,i}^{4})/64\pi^{2}$ |
 | $c$ | the weighted mean of $\ln k_{i}$ |
 | $h_{15},\ h_{1}$ | the identity's tree Hessian eigenvalues, fifteen and one |
 | $H$ | the tree scalar Hessian at $\phi=1$ |

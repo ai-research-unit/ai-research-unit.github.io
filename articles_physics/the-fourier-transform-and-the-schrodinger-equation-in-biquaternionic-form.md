@@ -169,7 +169,7 @@ The off-shell rank is four. The symbol is invertible at every frequency that is 
 
 **The transform does not leave the algebra, and it does not leave the sector.** Every transform here acts on a $\mathbb{B}$-valued function and returns one. No step carries a field out of $\mathbb{B}$, and no step pairs a material-sector element with an informational one. The sector statements of §*Conventions* are statements about one constant Hamiltonian.
 
-The symbol is not the spectrum of the operator setting. A symbol exists where the coefficients are constant. With $\tilde H_\Psi=\hat H\,e_t$ and $\hat H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/(2m)+V$, the frequency-space object is a convolution whose kernel is the transform of $V$, and there is no array to read. **The constant setting is a licence and not a convenience.**
+The symbol is not the spectrum of the operator setting. A symbol exists where the coefficients are constant. With $\tilde H_\Psi=H\,e_t$ and $H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/(2m)+V$, the frequency-space object is a convolution whose kernel is the transform of $V$, and there is no array to read. **The constant setting is a licence and not a convenience.**
 
 The article does not re-derive the solution. The flow, its $*$-unitarity and the two rates are the parent's and the polar companion's. What is added here is the shape of the zero set and the rank of the symbol, and nothing else.
 

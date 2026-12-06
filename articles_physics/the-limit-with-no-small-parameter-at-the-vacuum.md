@@ -102,7 +102,7 @@ potential is kept to all orders, which is exactly the approximation under which 
 whole story. Outside the corner the number is the leading term of a series in $\partial^{2}/m^{2}$, and the corpus
 does not state the next term.
 
-**What the number is not.** It is not a mass, not a condensate, and not the coefficient $A(\hat U)$ at a general
+**What the number is not.** It is not a mass, not a condensate, and not the coefficient $A(U_{\mathrm{dir}})$ at a general
 direction. It is the identity-background value, and the coefficient article calls it a ceiling for that reason.
 
 ## Two Functionals, Two Truncations
@@ -136,7 +136,7 @@ homogeneous corner's error in $Z$ is nowhere stated. Both debts are recorded in 
 ## Where the Case Computes
 
 **The rule.** The case computes at displaced backgrounds. The condensate is $\phi_{*}\neq0$; the identity-background
-coefficient is at $\phi\neq0$ with $\hat U=\mathbb 1$; the matching statements are at the trace's threshold. Every one
+coefficient is at $\phi\neq0$ with $U_{\mathrm{dir}}=\mathbb 1$; the matching statements are at the trace's threshold. Every one
 of those is a $\rho\neq0$ statement, and at every one of them the fifteen's masses are nonzero.
 
 **So the corner applies where the numbers are.** This is not a coincidence: the corner's premise is that the
@@ -200,6 +200,6 @@ error in view without pretending to compute it.
 
 - [The Corner That Lost Its Length](the-corner-that-lost-its-length.html). The other corner restored off the symmetric point.
 - [The Effective Theory of the Massless-Traceless Case](the-effective-theory-of-the-massless-traceless-case.html). The condensate at which the case computes.
-- [The One-Loop Coefficient of the Massless-Traceless Case](the-one-loop-coefficient-of-the-massless-traceless-case.html). $0.0570\lambda_{1}^{2}$ as a ceiling, not as $A(\hat U)$.
+- [The One-Loop Coefficient of the Massless-Traceless Case](the-one-loop-coefficient-of-the-massless-traceless-case.html). $0.0570\lambda_{1}^{2}$ as a ceiling, not as $A(U_{\mathrm{dir}})$.
 - [The Solutions of the Massless-Traceless Case](the-solutions-of-the-massless-traceless-case.html). The fifteen zero modes whose Hessian this corner divides by.
 - [Origin of the Model: The Massless-Traceless Value](origin-of-the-model-the-massless-traceless-value.html). The count $\sum m^{4}=36\lambda_{1}^{2}\phi^{4}$.

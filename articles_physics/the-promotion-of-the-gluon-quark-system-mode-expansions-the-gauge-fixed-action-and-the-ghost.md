@@ -30,8 +30,8 @@ remains once it is imposed. The constraint's own content is in
 and the non-abelian version differs only in that the constraint algebra closes with structure constants rather than
 with zero.
 
-**The substitution.** $\{F,G\}\mapsto\frac1i[\hat F,\hat G]$ for the gluon, and
-$\{F,G\}\mapsto\frac1i[\hat F,\hat G]_{+}$ for the quark, with the sign fixed by the bracket's and the
+**The substitution.** $\{F,G\}\mapsto\frac1i[F,G]$ for the gluon, and
+$\{F,G\}\mapsto\frac1i[F,G]_{+}$ for the quark, with the sign fixed by the bracket's and the
 anticommutator carrying a subscript so that it is not confused with the Poisson bracket it replaces. The postulate adds no
 parameter, no field, no symmetry and no dynamics; it changes what a field *is*, from a function to an operator, and
 nothing else. It cannot be derived from the classical theory, and the corpus states it as a postulate rather than as a

@@ -56,8 +56,8 @@ A free Dirac solution is a plane-wave expansion whose amplitudes $b$ and $d^{\da
 
 ### 7. The grading is the part that survives
 
-The quantum-to-classical passage is $[\hat F,\hat G]\to i\frac{h}{2\pi}\{F,G\}$ for bosons and
-$\{\hat F,\hat G\}\to i\frac{h}{2\pi}\{F,G\}_{\pm}$ for fermions: one power of $\frac{h}{2\pi}$ in both, vanishing at the corner. What
+The quantum-to-classical passage is $[F,G]\to i\frac{h}{2\pi}\{F,G\}$ for bosons and
+$\{F,G\}\to i\frac{h}{2\pi}\{F,G\}_{\pm}$ for fermions: one power of $\frac{h}{2\pi}$ in both, vanishing at the corner. What
 does not vanish is the graded symmetry, $\{F,G\}_{\pm}=-(-1)^{|F||G|}\{G,F\}_{\pm}$, which is a statement about the
 symbols.
 

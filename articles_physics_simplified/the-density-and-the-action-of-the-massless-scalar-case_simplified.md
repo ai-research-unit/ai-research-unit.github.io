@@ -32,10 +32,10 @@ $$
 V_{0}=\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr}\Xi^{2}\bigr)^{2}
 +\lambda_{3}\bigl(\operatorname{tr}\Xi\bigr)^{2}\operatorname{tr}\Xi^{2}
 +\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}
-=\phi^{4}f(\hat U).
+=\phi^{4}f(U_{\mathrm{dir}}).
 $$
 
-| direction | $\operatorname{tr}\hat U$ | $\operatorname{tr}\hat U^{4}$ | $f$ |
+| direction | $\operatorname{tr}U_{\mathrm{dir}}$ | $\operatorname{tr}U_{\mathrm{dir}}^{4}$ | $f$ |
 |---|---|---|---|
 | $D=\operatorname{diag}(-3,1,1,1)/\sqrt{12}$ | $0$ | $7/12$ | $7\lambda_{1}/12+\lambda_{2}$ |
 | $E=\operatorname{diag}(1,1,-1,-1)/2$ | $0$ | $1/4$ | $\lambda_{1}/4+\lambda_{2}$ |

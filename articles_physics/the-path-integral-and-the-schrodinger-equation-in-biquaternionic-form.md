@@ -13,7 +13,7 @@ The action is first order in time, and that fixes the shape of the whole integra
 
 No new prediction, no new solution, no new particle. The functional integral is the standard one of a non-relativistic scalar field, written in the algebra's letters. What the algebra contributes is the centrality of the kernel, the scalar reduction of the integral on the state module, and the identity of the determinant's power with the order in time. Each is stated where it is used.
 
-The two settings are kept apart. The parent distinguishes a constant-element setting, in which the Hamiltonian is a fixed element $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$, from an operator setting, in which it is $\tilde H_\Psi=\hat H\,e_t$ with $\hat H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/2m+V$. The integral below is written in both, but every closed-form kernel is a kernel of the operator setting, where the Hamiltonian is central, and no result is transferred from one setting to the other. The general constant element is treated once, in §*The Kernel and Its Centrality*, because its kernel is the central kernel times a rotor and that exception states the rule.
+The two settings are kept apart. The parent distinguishes a constant-element setting, in which the Hamiltonian is a fixed element $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$, from an operator setting, in which it is $\tilde H_\Psi=H\,e_t$ with $H=-\frac{h^{2}}{4\pi^{2}}\Delta_\Phi/2m+V$. The integral below is written in both, but every closed-form kernel is a kernel of the operator setting, where the Hamiltonian is central, and no result is transferred from one setting to the other. The general constant element is treated once, in §*The Kernel and Its Centrality*, because its kernel is the central kernel times a rotor and that exception states the rule.
 
 Conventions. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary, $i^{2}=-e_t$. $\mathbb{B}_{C}=\mathrm{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the Hermitian and anti-Hermitian fixed subspaces. The asterisk is Hermitian conjugation, $\natural$ quaternion conjugation, $\mathrm{Sc}$ the coefficient of $e_t$, $2\,\mathrm{Sc}(\tilde Q)=2Q_t$. The variable is $r'_t=c\,t'$, and $i \frac{h}{2\pi} c\,\partial_{r'_t}=i \frac{h}{2\pi}\,\partial_{t'}$; $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length. The density is $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$, and the parent's $\rho=2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2n$ is twice it. The step variables are lengths along $r'_t$, and $\mathrm{Lag}$ is the Lagrangian per unit $r'_t$, that is $L/c$.
 
@@ -48,22 +48,22 @@ The convergence factor is the centre's. The integral is oscillatory, and it is d
 $$
 S=\int dt'\,d^{3}x\;\tilde\Xi^{*}A\tilde\Xi,
 \qquad
-A=i \frac{h}{2\pi}\,\partial_{t'}-\hat H,
+A=i \frac{h}{2\pi}\,\partial_{t'}-H,
 $$
 
-with $\hat H=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi+V$ central. The operator $A$ is first order in the time derivative and second order in the space derivatives, and it is self-adjoint for the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$ because the kinetic term was antisymmetrised. This is a first-order quadratic form, and the name for its integral is the first-order or Feynman-type integral, not the Gaussian.
+with $H=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi+V$ central. The operator $A$ is first order in the time derivative and second order in the space derivatives, and it is self-adjoint for the pairing $\mathrm{Sc}(\cdot^{*}\cdot)$ because the kinetic term was antisymmetrised. This is a first-order quadratic form, and the name for its integral is the first-order or Feynman-type integral, not the Gaussian.
 
 Its value is the inverse operator, and that is the exact statement. Completing the square in the field at fixed source gives the saddle $\tilde\Xi_{\mathrm{cl}}=-GJ$ and
 
 $$
-\boxed{\;Z[J]=\det(A)^{-1}\exp\Bigl(-\frac{2\pi i}{h}\int dt'\,d^{3}x\;J^{*}G\,J\Bigr),\qquad G=A^{-1}=\bigl(i \frac{h}{2\pi}\partial_{t'}-\hat H+i\epsilon\bigr)^{-1},\;}
+\boxed{\;Z[J]=\det(A)^{-1}\exp\Bigl(-\frac{2\pi i}{h}\int dt'\,d^{3}x\;J^{*}G\,J\Bigr),\qquad G=A^{-1}=\bigl(i \frac{h}{2\pi}\partial_{t'}-H+i\epsilon\bigr)^{-1},\;}
 $$
 
 with $J$ a complex source and the sign of the exponent fixed by the same $i\epsilon$ that defines $G$. The Gaussian's fluctuation factor is absent and its place is taken by the inverse operator: the integral does not produce $\det^{-1/2}$ times a kernel, it produces $\det^{-1}$ times the kernel itself.
 
 The zero-dimensional case verifies the sign and the normalisation. Take one point, one real frequency $w>0$ and one source, and integrate $\exp[-\mathrm{Sc}(w\tilde\Xi^{*}\tilde\Xi+J^{*}\tilde\Xi+\tilde\Xi^{*}J)]$ over the two real coordinates of $\tilde\Xi$, which is the Euclidean rotation of the one-point integral above. The value is $\frac{\pi}{w}\exp(|J|^{2}/w)$, and a two-dimensional quadrature of the same integrand on a $1601^{2}$ grid reproduces it to a relative $8.0\times10^{-15}$. The exponent's sign, the determinant's power and the source's normalisation are all in that identity, and all three are checked.
 
-The Euclidean rotation turns it into a Gaussian without changing the order. With $t'\to-i\tau$, $A\to \frac{h}{2\pi}\partial_\tau-\hat H$, which is positive for a confining $\hat H$, and the integral is a genuine Gaussian of a first-order operator, $\det(\frac{h}{2\pi}\partial_\tau-\hat H)^{-1}$. The Matsubara sum of the propagator is this determinant's logarithm, the free case being $\sum_{\omega_n}\ln(hf_{\mathrm{frq},n}+\vec p^{2}/2m)$ with no fermionic shift, because the field is bosonic. The rotation is a computation device and it does not make the action second order: the operator stays first order in the rotated time too.
+The Euclidean rotation turns it into a Gaussian without changing the order. With $t'\to-i\tau$, $A\to \frac{h}{2\pi}\partial_\tau-H$, which is positive for a confining $H$, and the integral is a genuine Gaussian of a first-order operator, $\det(\frac{h}{2\pi}\partial_\tau-H)^{-1}$. The Matsubara sum of the propagator is this determinant's logarithm, the free case being $\sum_{\omega_n}\ln(hf_{\mathrm{frq},n}+\vec p^{2}/2m)$ with no fermionic shift, because the field is bosonic. The rotation is a computation device and it does not make the action second order: the operator stays first order in the rotated time too.
 
 ## The Power of the Determinant Counts the Order in Time
 
@@ -91,7 +91,7 @@ The measure is flat in the coordinates of the element and not in the word. The e
 
 ## The Kernel and Its Centrality
 
-**The single-particle kernel is the two-point function read in the position representation.** With $\hat H$ central the operator $A$ is central, its inverse is central, and the two-point function is a complex scalar times $e_t$:
+**The single-particle kernel is the two-point function read in the position representation.** With $H$ central the operator $A$ is central, its inverse is central, and the two-point function is a complex scalar times $e_t$:
 
 $$
 G_{\mathrm{prop}}(\vec r_f,r'_{t,f};\vec r_i,r'_{t,i})=\langle \vec r_f|\,\tilde Q(r'_{t,f}-r'_{t,i})\,|\vec r_i\rangle=K\,e_t,
@@ -111,7 +111,7 @@ $$
 
 a central phase times a real rotor. The kernel is then $K\,\tilde Q$ with $K$ the central scalar kernel: the rotor is position-independent and rides along, and the position integral is untouched. Centrality of the kernel is therefore exactly centrality of the Hamiltonian, no more and no less, and for the Dirac field neither holds.
 
-The free kernel, exactly. For $\hat H=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi$ the kernel is the free propagator,
+The free kernel, exactly. For $H=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi$ the kernel is the free propagator,
 
 $$
 \boxed{\;K_0(\vec r,r'_t)=\Bigl(\frac{2\pi\nu_m}{2\pi i\,r'_t}\Bigr)^{3/2}\exp\Bigl(\frac{i\,2\pi\nu_m|\vec r|^{2}}{2\,r'_t}\Bigr),\qquad \vec r=\vec r_f-\vec r_i,\;}
@@ -119,7 +119,7 @@ $$
 
 with the one-dimensional case the square root of the same expression with one power of the prefactor. Its composition law is exact, and a Euclidean quadrature of the composition of two factors on a $400001$-point grid reproduces the single factor to a relative $2.3\times10^{-12}$. The Maslov phases are the phases of the square root of the central $i$: the prefactor is $(2\pi i\,r'_t)^{-3/2}$ and the root is taken in the centre, where $i$ has two branches and the choice of branch is the choice of the kernel's overall phase.
 
-The oscillator kernel, exactly. For $\hat H=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi+\frac{m\omega^{2}}{2}|\vec r|^{2}$ the kernel is
+The oscillator kernel, exactly. For $H=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\Phi+\frac{m\omega^{2}}{2}|\vec r|^{2}$ the kernel is
 
 $$
 K_{\mathrm{osc}}=\Bigl(\frac{m\omega}{2\pi i \frac{h}{2\pi}\sin(\omega r'_t/c)}\Bigr)^{3/2}\exp\Bigl[\frac{im\omega}{2\frac{h}{2\pi}\sin(\omega r'_t/c)}\bigl((|\vec r_f|^{2}+|\vec r_i|^{2})\cos(\omega r'_t/c)-2\vec r_f\cdot\vec r_i\bigr)\Bigr],
@@ -165,7 +165,7 @@ The continuum field measure is formal, and the algebra does not change that. The
 
 1. Can the field measure be built from the algebra's own structure? The element's eight real coordinates carry a flat measure, and the centre carries a two-dimensional one. Whether the zero-divisor cone of $\mathbb{B}_{\Phi}$, which is the light cone of the material sector, supports a distinguished measure for the integral is open. The Schrödinger equation has no light cone of its own, so the question enters here only through the relativistic parent.
 
-2. Does the first-order determinant admit a biquaternionic regulator? The determinant of $i \frac{h}{2\pi}\partial_{t'}-\hat H$ is a formal object, and the algebra offers a natural cutoff in the finite number of coordinates of the element. Whether that number can be used as a regulator, rather than as a fact about each point, is not known.
+2. Does the first-order determinant admit a biquaternionic regulator? The determinant of $i \frac{h}{2\pi}\partial_{t'}-H$ is a formal object, and the algebra offers a natural cutoff in the finite number of coordinates of the element. Whether that number can be used as a regulator, rather than as a fact about each point, is not known.
 
 3. What is the second-quantised statement? The integral here is over a commuting field with no many-body content. The Fock-space structure and the choice of statistics belong to a second quantisation that the corpus has not written for the Schrödinger field, and the Dirac companion's limitation is the same gap seen from the other side.
 
@@ -175,7 +175,7 @@ The continuum field measure is formal, and the algebra does not change that. The
 
 ## Summary
 
-The Schrödinger field's functional integral is the sum of $\exp(\frac{2\pi iS}{h})$ over the elements of $\mathbb{B}$, with the variational companion's first-order action. Because the action carries one time derivative the integral is not a Gaussian: its value is $\det(A)^{-1}\exp(-\frac{2\pi i}{h}\int J^{*}GJ)$ with $A=i \frac{h}{2\pi}\partial_{t'}-\hat H$ and $G=A^{-1}$, so the determinant enters to the first power and the kernel is the inverse operator itself. The power counts the time derivatives and the sign counts the statistics, which places Schrödinger's $\det^{-1}$ between Klein–Gordon's $\det^{-1/2}$ and Dirac's $\det^{+1}$.
+The Schrödinger field's functional integral is the sum of $\exp(\frac{2\pi iS}{h})$ over the elements of $\mathbb{B}$, with the variational companion's first-order action. Because the action carries one time derivative the integral is not a Gaussian: its value is $\det(A)^{-1}\exp(-\frac{2\pi i}{h}\int J^{*}GJ)$ with $A=i \frac{h}{2\pi}\partial_{t'}-H$ and $G=A^{-1}$, so the determinant enters to the first power and the kernel is the inverse operator itself. The power counts the time derivatives and the sign counts the statistics, which places Schrödinger's $\det^{-1}$ between Klein–Gordon's $\det^{-1/2}$ and Dirac's $\det^{+1}$.
 
 The kernel is central whenever the Hamiltonian is, and only then: for the operator setting it is $K e_t$ and the integral acts on the state module as scalar multiplication; for a general constant element it is the central kernel times the parent's rotor. The free kernel is $K_0=(2\pi\nu_m/2\pi i r'_t)^{3/2}\exp(2\pi i\nu_m|\vec r|^{2}/2r'_t)$, exact, with its composition verified to $2.3\times10^{-12}$; the oscillator kernel is the standard closed form with caustics at $\omega r'_t/c=n\pi$, its composition verified to $3.3\times10^{-11}$. The semiclassical form is van Vleck's determinant times the phase of the classical action, central for the same reason as the exact kernel, with the Maslov phases read off the central square root of $i$.
 
@@ -192,7 +192,7 @@ The saddle of the field integral is source-fixed rather than boundary-fixed, whi
 | $\tilde\Xi$ | The Schrödinger field, one element of $\mathbb{B}$ |
 | $n=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$, $\rho=2n$ | Density, and the parent's normalisation |
 | $S[\tilde\Xi,\tilde\Xi^{*}]$ | The first-order action; $\mathrm{Lag}$ per unit $r'_t$ |
-| $A=i \frac{h}{2\pi}\partial_{t'}-\hat H$ | The first-order quadratic form's operator |
+| $A=i \frac{h}{2\pi}\partial_{t'}-H$ | The first-order quadratic form's operator |
 | $G=A^{-1}$ | The free two-point function; the propagator |
 | $Z[J]=\det(A)^{-1}\exp(-\frac{2\pi i}{h}\int J^{*}GJ)$ | Generating functional |
 | $K e_t$ | The position kernel; central when the Hamiltonian is |

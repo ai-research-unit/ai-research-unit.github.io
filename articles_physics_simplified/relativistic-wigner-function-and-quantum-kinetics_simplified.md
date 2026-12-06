@@ -9,7 +9,7 @@
 
 ### 1. The exact equation, and the counting that organises its expansion
 
-With $\hat H=\lvert\hat{\vec p}\rvert^{2}/2m+V(\hat r)$ ($m$ the mass, $V$ the potential) and symbol $H(r,\vec p)=\lvert\vec p\rvert^{2}/(2m)+V(r)$,
+With $H=\lvert\vec u_p\rvert^{2}/2m+V(\vec u_r)$ ($m$ the mass, $V$ the potential) and symbol $H(r,\vec p)=\lvert\vec p\rvert^{2}/(2m)+V(r)$,
 
 $$
 \frac{\partial W}{\partial t}=\frac{4\pi}{h}\sin\!\Bigl(\frac{h}{4\pi}\Lambda\Bigr)(HW),\qquad \Lambda=\overleftarrow{\frac{\partial}{\partial r_{\imath}}}\overrightarrow{\frac{\partial}{\partial p_{\imath}}}-\overleftarrow{\frac{\partial}{\partial p_{\imath}}}\overrightarrow{\frac{\partial}{\partial r_{\imath}}},

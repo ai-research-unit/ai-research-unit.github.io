@@ -182,22 +182,22 @@ controlled by $\lambda_{1}$ alone, with $\lambda_{2}$ setting the overall normal
 the structural reason the case's whole direction problem is one-dimensional, and the reason the two reference
 directions are the two ends of the determinant's range.
 
-**The determinant's range.** On the unit sphere $\operatorname{tr}\hat U^{2}=1$ with $\operatorname{tr}\hat U=0$,
+**The determinant's range.** On the unit sphere $\operatorname{tr}U_{\mathrm{dir}}^{2}=1$ with $\operatorname{tr}U_{\mathrm{dir}}=0$,
 the eigenvalues are four real numbers summing to zero with squares summing to one. A Lagrange multiplier
 computation — or the observation that an extremum of a symmetric function on an orbit must have at most two
 distinct eigenvalues — puts the extrema at the two patterns with two values, and evaluating there gives
 
 $$
-\det\hat U\in\Bigl[-\frac{1}{48},\frac{1}{16}\Bigr],
+\det U_{\mathrm{dir}}\in\Bigl[-\frac{1}{48},\frac{1}{16}\Bigr],
 \qquad
-\hat U=D=\frac{\operatorname{diag}(-3,1,1,1)}{\sqrt{12}}\ \text{at the minimum},\qquad
-\hat U=E=\frac{\operatorname{diag}(1,1,-1,-1)}{2}\ \text{at the maximum}.
+U_{\mathrm{dir}}=D=\frac{\operatorname{diag}(-3,1,1,1)}{\sqrt{12}}\ \text{at the minimum},\qquad
+U_{\mathrm{dir}}=E=\frac{\operatorname{diag}(1,1,-1,-1)}{2}\ \text{at the maximum}.
 $$
 
-Hence $\operatorname{tr}\hat U^{4}=\tfrac12-4\det\hat U\in[\tfrac14,\tfrac{7}{12}]$, with $\tfrac{7}{12}$ at $D$
+Hence $\operatorname{tr}U_{\mathrm{dir}}^{4}=\tfrac12-4\det U_{\mathrm{dir}}\in[\tfrac14,\tfrac{7}{12}]$, with $\tfrac{7}{12}$ at $D$
 and $\tfrac14$ at $E$ — the range the corpus quotes, now derived rather than asserted. Off the hyperplane the
-range widens to $[ \tfrac14,1]$: the maximum $\operatorname{tr}\hat U^{4}=1$ is attained at the rank-one
-directions $\hat U=\lvert\psi\rangle\langle\psi\rvert$, whose determinant vanishes and whose trace does not. The
+range widens to $[ \tfrac14,1]$: the maximum $\operatorname{tr}U_{\mathrm{dir}}^{4}=1$ is attained at the rank-one
+directions $U_{\mathrm{dir}}=\lvert\psi\rangle\langle\psi\rvert$, whose determinant vanishes and whose trace does not. The
 difference between the two ranges is exactly the difference between the two edges of the bounded cone, and it is
 the subject of the solutions article.
 
@@ -208,7 +208,7 @@ parent's: $\lambda_{1}\operatorname{tr}\Xi^{4}$, $\lambda_{2}(\operatorname{tr}\
 $\lambda_{3}(\operatorname{tr}\Xi)^{2}\operatorname{tr}\Xi^{2}$, $\lambda_{4}(\operatorname{tr}\Xi)^{4}$. At
 $s=0$ the last two vanish identically, and the first two collapse by Cayley–Hamilton into the two combinations
 above. So the traceless sector's potential at the origin has **two couplings' worth of freedom and one shape**,
-and a statement about it can always be recast as a statement about $\det\hat U$.
+and a statement about it can always be recast as a statement about $\det U_{\mathrm{dir}}$.
 
 **Why the census does not shrink.** This is worth separating from the census of section *The Census Does Not
 Move*, because the two count different things. The census counts *monomials the group can write*: nineteen
@@ -230,7 +230,7 @@ not there. The case does neither: it keeps the row list and uses the identity wh
 | $\operatorname{tr}\Xi_{0}^{4}$ | radius and $\det$ | eliminated by Cayley–Hamilton |
 
 A reader who wants a single sentence: *on the traceless hyperplane the classical potential is
-$(\tfrac{\lambda_{1}}{2}+\lambda_{2})\phi^{4}-4\lambda_{1}\phi^{4}\det\hat U$, and every question about the
+$(\tfrac{\lambda_{1}}{2}+\lambda_{2})\phi^{4}-4\lambda_{1}\phi^{4}\det U_{\mathrm{dir}}$, and every question about the
 direction is a question about the determinant of a traceless Hermitian matrix on the unit sphere.*
 
 ## What a Deletion Cannot Do

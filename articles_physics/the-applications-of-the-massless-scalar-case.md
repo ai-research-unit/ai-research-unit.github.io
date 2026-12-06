@@ -88,7 +88,7 @@ into two massless particles is kinematically forbidden, and it is forbidden at e
 particle stays massless. At one loop the sixteen acquire masses $h_{i}\phi_{*}^{2}$, the decay opens, and the
 channel belongs to the broken phase. So the case's "closed" channels are closed at the symmetric point only.
 
-**The identity's exception.** If the one-loop vacuum sits at $\hat U=\tfrac12\mathbb 1$ the gauge group is
+**The identity's exception.** If the one-loop vacuum sits at $U_{\mathrm{dir}}=\tfrac12\mathbb 1$ the gauge group is
 unbroken and the connections stay massless while the scalars acquire mass. Then the scalar two-body channels that
 need a *gauge* threshold stay closed even in the broken phase, and the only open channels are scalar–scalar ones.
 That is the applications-level version of the effective-theory article's sharpest statement, and it is stated
@@ -197,7 +197,7 @@ process infrared-singular, and every threshold moved to one loop.
 | the seven types | $AAA$, $AAAA$, $\bar\xi A\xi$, $A\Xi\Xi$, $AA\Xi\Xi$, $\Xi\Xi\Xi\Xi$, $\bar\xi\xi\Xi$ |
 | $h_{i}$ | the Hessian eigenvalues at $\phi=1$, the one-loop masses in units of $\phi^{2}$ |
 | $y$, $y'$ | the two Yukawa numbers, both present |
-| the identity | $\hat U=\tfrac12\mathbb 1$, the direction that generates $v$ without breaking $\mathrm{SU}(4)$ |
+| the identity | $U_{\mathrm{dir}}=\tfrac12\mathbb 1$, the direction that generates $v$ without breaking $\mathrm{SU}(4)$ |
 
 ## Further Reading
 

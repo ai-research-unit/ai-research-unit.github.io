@@ -137,9 +137,9 @@ coordinate (the amplitude and the direction) rather than as an oscillator. That 
 in the case the constant mode is the *whole* content of the vacuum problem, because the potential's flatness
 lives entirely in the constant mode.
 
-**The vacuum's two parts.** With the constant mode separated, the vacuum is a choice of $(\phi,\hat U)$ times the
-Fock vacuum of the fluctuations. The Fock vacuum is unique once $(\phi,\hat U)$ is fixed; the choice of
-$(\phi,\hat U)$ is the case's problem. So the promotion article's statement "the map is the parent's" is a
+**The vacuum's two parts.** With the constant mode separated, the vacuum is a choice of $(\phi,U_{\mathrm{dir}})$ times the
+Fock vacuum of the fluctuations. The Fock vacuum is unique once $(\phi,U_{\mathrm{dir}})$ is fixed; the choice of
+$(\phi,U_{\mathrm{dir}})$ is the case's problem. So the promotion article's statement "the map is the parent's" is a
 statement about the fluctuations, and the case's novelty is entirely in the zero mode — a cleaner division of
 labour than the parent's, where the zero mode's mass made the choice of $\phi$ a classical problem.
 

@@ -41,7 +41,7 @@ neighbourhood; where it does not, the same result describes a point of an orbit 
 6. **The failure survives the loop.** If all sixteen were lifted, the corner's failure would be the tree's only.
    Fifteen staying massless at leading log means the family is still a family at the order the corpus computes.
 
-7. **The number the corner licenses.** At $\hat U=\tfrac12\mathbb 1$ with $\lambda_{2}=\lambda_{3}=\lambda_{4}=0$ all
+7. **The number the corner licenses.** At $U_{\mathrm{dir}}=\tfrac12\mathbb 1$ with $\lambda_{2}=\lambda_{3}=\lambda_{4}=0$ all
    sixteen tree eigenvalues are $\tfrac32\lambda_{1}$, so $\operatorname{tr}H^{2}=36\lambda_{1}^{2}$ and
    $A=9\lambda_{1}^{2}/16\pi^{2}=0.0570\lambda_{1}^{2}$ — a constant-background coefficient, exactly what the corner
    is needed for.
@@ -53,7 +53,7 @@ neighbourhood; where it does not, the same result describes a point of an orbit 
 - It is not claimed that the loop breaks the degeneracy completely. It lifts one direction and leaves fifteen
   massless at leading log.
 - It is not claimed that the dilaton mass is known. It is the radial curvature and the corpus does not compute it.
-- It is not claimed that $0.0570\lambda_{1}^{2}$ is the case's vacuum coefficient. It is one entry of $A(\hat U)$ at
+- It is not claimed that $0.0570\lambda_{1}^{2}$ is the case's vacuum coefficient. It is one entry of $A(U_{\mathrm{dir}})$ at
   the identity, on a slice, and it produces no $v$.
 - It is not claimed that two-loop or derivative terms cannot restore the corner. They might, and the corpus does not
   compute them.
