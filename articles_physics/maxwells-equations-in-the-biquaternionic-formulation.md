@@ -115,7 +115,7 @@ $$
 \tilde{F} = \vec F, \qquad \vec F = i\vec E - c\,\vec B = i\vec N.
 $$
 
-Here $\vec F$ is a complex three-vector combining the electric and magnetic fields, with an **imaginary** electric part and a **real** magnetic part: the electric field carries a time index, and in the $i r'_t$ convention it is the time direction that supplies the factor $i$. The tilde signals that $\tilde{F}$ is a biquaternion with vanishing scalar part. The factors are $i$ on the electric half and $c$ on the magnetic one, and neither is a normalising root: $\vec E$ and $c\vec B=c\mu\vec H$ both carry volts per metre, so the two halves of $\tilde F$ are one field in one unit, $\mathrm{V\,m^{-1}}=\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}\,\mathrm{Q}^{-1}$.
+Here $\vec F$ is a complex three-vector combining the electric and magnetic fields, with an **imaginary** electric part and a **real** magnetic part: the electric field carries a time index, and in the $i r'_t$ convention it is the time direction that supplies the factor $i$. The tilde signals that $\tilde{F}$ is a biquaternion with vanishing scalar part. The factors are $i$ on the electric half and $c$ on the magnetic one, and neither is a normalising root: $\vec E$ and $c\vec B=c\mu\vec H$ have the same dimension, so the two halves of $\tilde F$ are one field and their ratio is a number.
 
 The field strength is the antisymmetric part of the gradient of the potential. In the biquaternion algebra it is the vector part of $(\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}$, multiplied by the speed $c$:
 
