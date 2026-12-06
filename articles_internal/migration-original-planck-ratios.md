@@ -115,8 +115,8 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 | magnetic field | $\mathrm{M}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $B_{\imath P}=E_{\imath P}/c$ | $B_{\imath}^{P}=B_{\imath}/B_{\imath P}$ |
 | $H$ field, magnetisation | $\mathrm{Q}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $H_{\imath P}=q_P/(4\pi l_Pt_P)$ | $H_{\imath}^{P}=H_{\imath}/H_{\imath P}$ |
 | magnetic flux | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $h/q_P$ | $\Phi_B^{P}=\Phi_B\,q_P/h$ |
-| permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ | $\epsilon_0/\epsilon_{0P}=1/(4\pi)$ |
-| permeability | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=h/(q_P^{2}c)$ | $\mu_0/\mu_{0P}=4\pi$ |
+| vacuum permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(4\pi hc)$ | $\epsilon_0/\epsilon_{0P}=1$ |
+| permeability | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=1/(\epsilon_{0P}c^{2})$ | $\mu_0/\mu_{0P}=1$ |
 | impedance | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-2}$ | $Z_P=h/q_P^{2}$ | $Z/Z_P=4\pi$ |
 | covariant derivative | of $\partial_\mu$ | $l_P$ | $D_\mu^{P}=l_PD_\mu=\partial_\mu^{P}+i\,\dfrac{q}{q_P}\,\dfrac{A_\mu}{A_P}$ |
 | Fermi constant | $\mathrm{E}^{-2}$ | $E_P^{-2}$ | $G_F^{P}=G_FE_P^{2}$ |
@@ -130,11 +130,11 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 
 **A mass and a wave number are different rows.** $m^{P}=m/m_P$ and $k^{P}=k\,l_P$ are related by $k\,l_P=2\pi\,(p/p_P)$, and it is the $2\pi$ that must stay visible. When an article writes a mass where a wave number belongs — $\Box_\Phi-m^{2}$ — the letter there is $2\pi mc/h$, its ratio is $m\,l_P=2\pi(m/m_P)$, and the term is $4\pi^{2}(m/m_P)^{2}$. **This is the most frequent error in the corpus, and it is a row mixture, not an arithmetic slip.**
 
-**The electromagnetic rows are the corpus's, and the charge is the corpus's charge.** The charge is in $\mathrm{Q}$, with $q_P=\sqrt{4\pi\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C}$ its unit, so $q^{P}=q/q_P$. **$4\pi\epsilon_0$ is the anchor, not $\epsilon_0$:** its ratio is $1$, the $4\pi$ lands on $\epsilon_0$ as $1/(4\pi)$ and on $\mu_0$ as $4\pi$, and $\mu_0\epsilon_0=1/c^{2}$ survives as $(4\pi)(1/4\pi)/c^{2}$. A writer who carries the Heaviside charge $\varkappa=q/\sqrt{4\pi\epsilon_0}$ gets the same ratio, $\varkappa/\varkappa_P=q/q_P$, with $\varkappa_P=\sqrt{hc}$; what is not allowed is to put $q$ over $\sqrt{hc}$, because the two differ by $\sqrt{4\pi\epsilon_0}$ and the $4\pi$ then goes missing from every field.
+**The electromagnetic rows are the corpus's, and the charge is the corpus's charge.** The charge is in $\mathrm{Q}$, with $q_P=\sqrt{4\pi\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C}$ its unit, so $q^{P}=q/q_P$. **$\epsilon_0$ is the anchor and $\mu_0$ is a whole number too:** $\epsilon_0=1$ and $\mu_0=1$, so $\mu_0\epsilon_0=1/c^{2}$ reads $1=1$ and $c$ needs no setting. Both laws then carry their own $4\pi$: $F=q_1q_2/(4\pi\epsilon_0r^{2})$ becomes $F=q_1q_2/(4\pi r^{2})$, and $\nabla\cdot E=\rho/\epsilon_0$ becomes $\nabla\cdot E=\rho$. $q_P^{2}=4\pi\epsilon_0hc=4\pi$, so $q_P=\sqrt{4\pi}=3.544\,907$ and $e/q_P=\sqrt{\alpha/(2\pi)}$ is unchanged, because both $e$ and $q_P$ carry the same $\sqrt{4\pi}$.
 
 **The four components of the potential take one scale, because the corpus's temporal slot is a length.** $A_\mu$ carries $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ in all four slots — *Common Elements Conventions*, §*The Four-Vectors and the Currents* — so $A_P=p_P/q_P=h/(l_Pq_P)=3.4789\times10^{18}\ \mathrm{Wb\,m^{-1}}$ and $A_\mu^{P}=A_\mu/A_P$. A writing that puts the scalar potential in volts and the vector potential in $\mathrm{Wb\,m^{-1}}$ carries a factor $c$ between the two, and that factor stands on the page; it is not a second scale. The fields follow from the same unit: $E_{\imath P}=F_P/q_P=2.5743\times10^{61}\ \mathrm{V\,m^{-1}}$ and $B_{\imath P}=E_{\imath P}/c=8.5869\times10^{52}\ \mathrm{T}$, with $q_PE_{\imath P}=F_P$ and $q_PcB_{\imath P}=F_P$ the statements that the Planck charge in the Planck field feels the Planck force. **A field scale invented independently is the failure mode of this block:** it shows up as a coupling that is not a number.
 
-**The constants that define the units are their own Planck units, exactly, and the charge anchor is $4\pi\epsilon_0$.**
+**The constants that define the units are their own Planck units, exactly, and the charge anchor is $\epsilon_0$.**
 
 | Constant | Dimension | Its Planck unit | Ratio |
 |---|---|---|---|
@@ -142,11 +142,10 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 | $h$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h_P=E_Pt_P$ | $1$ |
 | $G$ | $\mathrm{M}^{-1}\mathrm{L}^{3}\mathrm{T}^{-2}$ | $G_P=l_P^{3}/(m_Pt_P^{2})$ | $1$ |
 | $k_B$ | $\mathrm{E}\,\Theta^{-1}$ | $k_{BP}=E_P/T_P$ | $1$ |
-| $4\pi\epsilon_0$ | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $4\pi\epsilon_{0P}=4\pi q_P^{2}/(hc)$ | $1$ |
-| $\epsilon_0$ | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ | $1/(4\pi)$ |
-| $\mu_0$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=h/(q_P^{2}c)$ | $4\pi$ |
+| $\epsilon_0$ | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(4\pi hc)$ | $1$ |
+| $\mu_0$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=1/(\epsilon_{0P}c^{2})$ | $1$ |
 
-**Setting them to 1 is therefore a consequence, not a convention.** The scales were built from these constants, so each is its own unit by construction; $c_P/c$, $h_P/h$, $G_P/G$, $k_{BP}/k_B$ and $(4\pi\epsilon_0)/(4\pi\epsilon_{0P})$ each return $1.000\,000\,000\,000$, and the two charge constants carry the $4\pi$ between them, $\epsilon_0$ at $1/(4\pi)$ and $\mu_0$ at $4\pi$. **What is not 1 is the reduced constant:** $h=1$ while $h/(2\pi)=0.159\,155\ldots$, so the $2\pi$ does not cancel and must appear wherever a reduced quantity is used:
+**Setting them to 1 is therefore a consequence, not a convention.** The scales were built from these constants, so each is its own unit by construction; $c_P/c$, $h_P/h$, $G_P/G$, $k_{BP}/k_B$ and $\epsilon_{0P}/\epsilon_0$ each return $1.000\,000\,000\,000$, and neither charge constant carries a $4\pi$, because the $4\pi$ sits in the laws and in the definition of $q_P$. **What is not 1 is the reduced constant:** $h=1$ while $h/(2\pi)=0.159\,155\ldots$, so the $2\pi$ does not cancel and must appear wherever a reduced quantity is used:
 
 $$
 k\,l_P=2\pi\,\frac{p}{p_P},\qquad \omega^{P}=2\pi\,\nu^{P},\qquad m\,l_P=2\pi\,\frac{m}{m_P}\ \text{for a mass read as a wave number}.
@@ -362,11 +361,11 @@ with $N=n+m$ and $\prod_{j}$ running over the outgoing legs and $\prod_{i}$ over
 
 **The count is the meter, and the meter lives in the shard note.** The census, the token totals and the per-unit breakdown are in §*Progress* of *Migration Shards: Step One*: they are project state, not procedure, and they change every day. **The token count is a floor and not the work list.** The scan sees a markup token; it does not see a bare unit after a display, the two units that escape both lists, a table column headed "length in metres", or a number in prose written without either. The symbol table finds those, and an article with no token is not thereby an article with no dimension.
 
-**The collapse is not here.** Step one leaves the ratio visible: $M/m_P$, not $M$. The article is not declared to be in Planck units, though the corpus now admits that declaration.
+**The collapse is taken at the head, and it is the declaration.** Once $m_P$ is set to one the ratio has nothing left to carry, so $M/m_P$ and $M$ are the same number and the article writes $M$. The ratio is not a separate stage that a later step removes; it is the substitution that the declaration performs, and an article that writes $M/m_P$ after declaring the fold has written a one.
 
-**The Coulomb fold is not here.** Charge is divided by $q_P$ and nothing more; the residue $\sqrt{\alpha/(2\pi)}$ stays visible, and $\alpha$ appears only as its square. Setting $4\pi\epsilon_0$ to one is a separate declaration, taken in step two or not at all.
+**The electrical setting is two rows, and it is not a second step.** The fold declares $\epsilon_0=1$ together with $c$, $G$, $h$ and $k_B$, and $\mu_0=1$ follows from $\mu_0\epsilon_0=1/c^{2}$; no $4\pi\epsilon_0$ is written and no $4\pi$ is carried in a setting. The residue $\sqrt{\alpha/(2\pi)}$ stays visible because it is a residue and not a setting: $\alpha$ is defined against $h/(2\pi)$ while the anchor is $h$, so the $2\pi$ is written out and $\alpha$ appears only as its square. A charge divided by $q_P$ and a charge divided by $\sqrt{hc}$ are the same number, because $q_P^{2}=hc/k_e=hc$.
 
-**The norm does not change in this step.** The temporal slot is a length because $ct$ is a length and the corpus already writes it that way, not because $c$ is set to one; this step sets nothing to one.
+**The norm does not change.** The temporal slot is a length because $ct$ is a length and the corpus already writes it that way; the fold makes $c$ read as one, it does not redefine the slot.
 
 ## Further Reading
 
