@@ -98,9 +98,11 @@ made explicit.
 
 ## The Applications
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The measurement.** Colour transparency is measured by comparing the absorption of a small singlet pair with that of a
 large one: the small pair's cross section falls with its size, and the fall is the $r^2$ of the dipole picture. At
-$r=0.1$ fm against $r=1$ fm the ratio is $10^{-2}$ in the cross section and $10^{-1}$ in the exponent.
+$r=2.468\times10^{18}$ against $r=2.468\times10^{19}$ the ratio is $10^{-2}$ in the cross section and $10^{-1}$ in the exponent.
 
 **What the application establishes.** An absorption that depends on the pair's colour representation and on its size,
 with the representation fixed by the Casimirs and the size by the wavefunction. The corner supplies the first and
