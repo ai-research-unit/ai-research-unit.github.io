@@ -17,6 +17,7 @@ UNITS = ("kg g mg ug t km cm mm nm pm fm m s ms ns us ps fs min h yr kyr Myr Gyr
 TOKEN = re.compile(r"\\mathrm\{(" + "|".join(UNITS) + r")\}")
 BARE = re.compile(r"(?:§|[0-9])\s*(" + "|".join(UNITS) + r")\b")
 SCALE = re.compile(r"\b(l|t|m|E|T|q|p|A|F|B|H)_[P]\b")
+QUOTIENT = re.compile(r"[A-Za-z0-9}\]]\s*/\s*\(?\s*(l|t|m|E|T|q|p|A|F|B|H)_\{?P\}?")
 MANTISSA = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^")
 SUSPECT = [
     (re.compile(r"/\(\s*[A-Za-z]\\?[A-Za-z]*\^\{?2\}?\s*\)"), "a quotient by a square: did the base lose a factor?"),
@@ -79,35 +80,42 @@ def main(path):
         print(f"    {i}: {b}")
     fail += [(i, "printed scale") for i, _ in hits]
 
-    # 4. mixed display: a unit token and a mantissa in the same display
+    # 4. a quotient over a Planck unit: the denominator the units already divided by
+    hits = [(i + 1, l) for i, l in enumerate(lines) if QUOTIENT.search(l)]
+    print(f"[4] quotient over a Planck unit: {len(hits)}")
+    for i, l in hits:
+        print(f"    {i}: {l.strip()[:150]}")
+    fail += [(i, "printed denominator") for i, _ in hits]
+
+    # 5. mixed display: a unit token and a mantissa in the same display
     hits = []
     for ln, kind, body in blocks(text):
         if kind != "display":
             continue
         if TOKEN.search(body) and MANTISSA.search(body):
             hits.append((ln, body.strip()[:120]))
-    print(f"[4] display carrying both a unit and a ratio: {len(hits)}")
+    print(f"[5] display carrying both a unit and a number: {len(hits)}")
     for i, b in hits:
         print(f"    {i}: {b}")
     fail += [(i, "mixed display") for i, _ in hits]
 
-    # 5. algebra suspects
+    # 6. algebra suspects
     for rx, why in SUSPECT:
         hits = [(i + 1, l) for i, l in enumerate(lines) if rx.search(l)]
         if hits:
-            print(f"[5] {why}: {len(hits)}")
+            print(f"[6] {why}: {len(hits)}")
             for i, l in hits:
                 print(f"    {i}: {l.strip()[:150]}")
             fail += [(i, why) for i, _ in hits]
 
-    # 6. relative links to .html must exist beside the .md
+    # 7. relative links to .html must exist beside the .md
     bad = []
     for i, l in enumerate(lines):
         for m in re.finditer(r"\]\(([^)#:]+?\.html)", l):
             target = p.parent / m.group(1).replace("%20", " ")
             if not target.with_suffix(".md").exists():
                 bad.append((i + 1, m.group(1)))
-    print(f"[6] relative links with no .md beside them: {len(bad)}")
+    print(f"[7] relative links with no .md beside them: {len(bad)}")
     for i, t in bad:
         print(f"    {i}: {t}")
     fail += [(i, "dead link") for i, _ in bad]
