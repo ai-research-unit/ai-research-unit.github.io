@@ -117,6 +117,8 @@ The Standard Model's field equations are the generic equations applied to its ow
 
 ## Summary of Notation
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | symbol | meaning |
 |---|---|
 | $A_{\imath}$ | a connection field; $G_{a}$, $W_{a}$, $B$ for the three factors |
@@ -127,7 +129,7 @@ The Standard Model's field equations are the generic equations applied to its ow
 | $M_{f}$ | the Yukawa mass matrix at the vacuum, $y_{f}v/\sqrt2$ |
 | $H$ | the Higgs doublet |
 | $V(H)$ | the scalar potential, $-\mu^{2}H^{\dagger}H+\lambda(H^{\dagger}H)^{2}$ |
-| $v$ | the vacuum value, $246.22\ \mathrm{GeV}$ |
+| $v$ | the vacuum value, $8.05\times10^{-18}$ |
 | $m_{h}$ | the Higgs mass, $\sqrt{2\lambda v^{2}}$ |
 
 ## Further Reading
