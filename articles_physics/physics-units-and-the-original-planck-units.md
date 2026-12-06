@@ -46,7 +46,7 @@ The second part is the Planck layer. There are two Planck systems in the literat
 
 **No reduced quantity is written.** The corpus writes no reduced length, no reduced wavelength and no phase length $\lambda/(2\pi)$ under a letter of its own. The wavelength is one full turn of the phase, $\lambda_m=1/\nu_m=h/(mc)$, $\lambda_\Phi=h/p_\Phi$ and $\lambda_t=h\,c/E$; one radian of the same phase is the quotient $\lambda/(2\pi)=1/(2\pi\nu)$, written where the radian is meant, with the $2\pi$ on the page. A letter for the quotient hides the $2\pi$, so a reader cannot check a phase against it, and the adjective *reduced* invites the reader to take the shorter length for the wavelength and lose a factor $2\pi$ in every ratio built on it. This is the rule that decides the Planck set below: it is the reason the corpus takes Planck's set and not the reduced one.
 
-## The Original Planck Units
+## The Original Planck Units: The 1899 Set
 
 **The constants that build the set.** Six constants enter, and the action anchor is $h$. $h/(2\pi)$ is listed as a seventh row because the reduced set anchors on it, and because it survives here as a residue and not as a scale.
 
@@ -110,8 +110,12 @@ and the ratio is a name, not a division: $m/m_P$ is read *the mass in Planck mas
 | $h$ | $1$ | the action anchor is $h$ |
 | $k_B$ | $1$ | $k_B=E_P/T_P$, so $k_B$ is its own scale |
 | $4\pi\epsilon_0$ | $1$ | the charge anchor is $4\pi\epsilon_0$, since $q_P^{2}=4\pi\epsilon_0hc$ |
+| $\epsilon_0$ | $1/(4\pi)=0.079\,577\,5$ | it is not the anchor; $4\pi\epsilon_0$ is |
+| $\mu_0$ | $4\pi=12.566\,371$ | $\mu_0\epsilon_0=1/c^{2}$, so $\mu_0=1/\epsilon_0$ |
 | $h/(2\pi)$ | $1/(2\pi)=0.159\,154\,9$ | it is not the action anchor; $h$ is |
 | $e$ | $e/q_P=\sqrt{\alpha/(2\pi)}=0.034\,079\,5$ | it is not the charge anchor; $q_P$ is |
+
+**The two electrical residues are one anchor read twice.** The fold sets $4\pi\epsilon_0$ and not $\epsilon_0$, so neither $\epsilon_0$ nor $\mu_0$ is one: they are $1/(4\pi)$ and $4\pi$, and their product is $1$, which is why $c_0=1/\sqrt{\epsilon_0\mu_0}=1$ and the speed needs no second setting. A law is migrated by keeping its $4\pi$ visible and not by moving it: $F=q_1q_2/(4\pi\epsilon_0r^{2})$ becomes $F=q_1q_2/r^{2}$ because the law's $4\pi$ cancels the residue's, and $\nabla\cdot E=\rho/\epsilon_0$ becomes $\nabla\cdot E=4\pi\rho$ because it does not carry one. **Neither $4\pi$ is a convention and neither is dropped;** the sphere supplies the first and the anchor supplies the second, and the two are the same number for the same reason.
 
 **The $1/(2\pi)$ is the whole of the difference, and it is the reason for the choice.** Every $2\pi$ that the reduced set absorbs into its scales appears here once, as $1/(2\pi)$, on the page, so the corpus's rule that the $2\pi$ is written is satisfied by the arithmetic and not by a convention.
 
@@ -131,7 +135,7 @@ $$
 c=G=h=k_B=4\pi\epsilon_0=1 ,
 $$
 
-with $h/(2\pi)$ left at $1/(2\pi)$ and $e$ at $\sqrt{\alpha/(2\pi)}$. **These five settings, with these two residues, are the corpus's Planck system, and no article declares another.** The reduced set, $c=G=h/(2\pi)=k_B=4\pi\epsilon_0=1$, is what most of the literature uses and is not the corpus's; where a reduced number is needed because a source prints one, it is converted on the page, by $\sqrt{2\pi}$ for a length, time, mass, energy, temperature, charge, momentum or frequency and by $1/(2\pi)$ for a density or an energy density, with the factor written beside the number and never absorbed into it.
+with $h/(2\pi)$ left at $1/(2\pi)$, $e$ at $\sqrt{\alpha/(2\pi)}$, and the electrical pair split as $\epsilon_0=1/(4\pi)$ and $\mu_0=4\pi$. **These five settings, with these four residues, are the corpus's Planck system, and no article declares another.** The reduced set, $c=G=h/(2\pi)=k_B=4\pi\epsilon_0=1$, is what most of the literature uses and is not the corpus's; where a reduced number is needed because a source prints one, it is converted on the page, by $\sqrt{2\pi}$ for a length, time, mass, energy, temperature, charge, momentum or frequency and by $1/(2\pi)$ for a density or an energy density, with the factor written beside the number and never absorbed into it.
 
 **The conversion factors.** Multiplying a value in an SI unit by the entry gives its value in these Planck units: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=2.127\,073\times10^{17}$, $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$, $1\ \mathrm{J\,s}=1.509\,190\times10^{33}$.
 
@@ -145,9 +149,9 @@ with $h/(2\pi)$ left at $1/(2\pi)$ and $e$ at $\sqrt{\alpha/(2\pi)}$. **These fi
 
 **Five dimensions.** Length, time, mass, temperature and charge, with $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$ and $\mathrm{Q}$ written only in tables; every other dimension is a product of powers of them. A display carries its whole dimension or none, a conversion goes through a constant on the page, and a pure number is the only argument a transcendental function may take.
 
-**Planck's original set.** Six constants, one scale per dimension, and the action anchor is $h$: $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$, $q_P=4.701\,297\times10^{-18}\ \mathrm{C}$. The constants become residues, all $1$ except $h/(2\pi)\to1/(2\pi)$ and $e/q_P\to\sqrt{\alpha/(2\pi)}$.
+**Planck's original set.** Six constants, one scale per dimension, and the action anchor is $h$: $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$, $q_P=4.701\,297\times10^{-18}\ \mathrm{C}$. The constants become residues, all $1$ except $h/(2\pi)\to1/(2\pi)$, $e/q_P\to\sqrt{\alpha/(2\pi)}$, and the electrical pair $\epsilon_0\to1/(4\pi)$, $\mu_0\to4\pi$.
 
-**Only ratios, and only this set.** Every physical quantity is written as its ratio to the Planck scale of its dimension - $m/m_P$, $r/l_P$, $t/t_P$, $E/E_P$, $T/T_P$ - so the corpus works in dimensionless ratios and in no other units at the Planck layer. The fold is $c=G=h=k_B=4\pi\epsilon_0=1$ with those two residues, declared at the head of an article, and no article declares another system.
+**Only ratios, and only this set.** Every physical quantity is written as its ratio to the Planck scale of its dimension - $m/m_P$, $r/l_P$, $t/t_P$, $E/E_P$, $T/T_P$ - so the corpus works in dimensionless ratios and in no other units at the Planck layer. The fold is $c=G=h=k_B=4\pi\epsilon_0=1$ with those four residues, declared at the head of an article, and no article declares another system.
 
 ## Further Reading
 
