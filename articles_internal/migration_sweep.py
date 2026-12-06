@@ -261,15 +261,19 @@ def sweep(path):
                 hard=verdict)
 
     # 5. unit in a table header or a caption
+    # A unit inside math is not a label: "(pb)" in $1/(pb)$ is momentum and an
+    # impact parameter, not a picobarn.
+    masked_lines = masked.split("\n")
     for i in range(len(lines)):
+        bare_line = masked_lines[i] if i < len(masked_lines) else lines[i]
         if is_header_row(lines, i):
             line = lines[i]
             inner = re.findall(r"\\(?:mathrm|text)\{([^{}]*)\}", line)
             if any(unit_content(x) for x in inner):
                 add(i + 1, "header", line)
-            elif HEADER_UNIT.search(line):
+            elif HEADER_UNIT.search(bare_line):
                 add(i + 1, "header", line)
-        elif lines[i].lstrip().startswith("**") and HEADER_UNIT.search(lines[i]):
+        elif lines[i].lstrip().startswith("**") and HEADER_UNIT.search(bare_line):
             add(i + 1, "header", lines[i])
 
     # 6. per-unit symbols in a display
