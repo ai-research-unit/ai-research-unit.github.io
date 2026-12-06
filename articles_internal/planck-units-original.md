@@ -12,13 +12,13 @@ Internal working note, 2026-12-06. The provenance companion to *Physics Units an
 
 **The paper.** Max Planck, "Ueber irreversible Strahlungsvorgaenge", *Sitzungsberichte der Koeniglich Preussischen Akademie der Wissenschaften zu Berlin* **5** (1899) 440-480. At the end of it he proposes units of length, mass, time and temperature that depend on no terrestrial body.
 
-**The constants he had in hand.** The two constants of the radiation law, which he wrote $a$ and $b$, together with the gravitational constant, which he wrote $f$. In the notation that settled after 1900 the pair is $h$ and $k_B$. So "built from $c$, $G$, $h$ and $k_B$" is a statement in later letters about constants he already had.
+**The constants he had in hand.** The two constants of the radiation law, together with the gravitational constant. Those two radiation constants determine the action and the ratio of that action to the temperature scale, so the pair this set uses, $h$ and $k_B$, is fixed by them; the letters $h$ and $k_B$ are the notation that settled after 1900.
 
 **It is one year early.** The paper is 1899; the quantum hypothesis is December 1900. The action constant entered through the Wien approximation to the black-body law, before it had a quantum to belong to.
 
 **The claim he made for the units.** That units so built are independent of special bodies or substances and therefore keep their meaning *for all times and for all, including extraterrestrial and non-human, cultures*  -  the sentence that makes them natural rather than conventional. It is a metrological claim, not a quantum one, and it survives the later quantum reading unchanged.
 
-**His action constant is $h$, whole.** It is the action of one cycle, and every equality below is one quantum of it.
+**His action constant is $h$, whole.** It is the action of one cycle, and, in the quantum language that came a year later, every equality below is one quantum of it.
 
 ## 2. The Definitions
 
@@ -53,7 +53,7 @@ q_P=\sqrt{\epsilon_0hc},\qquad
 \frac{l_P}{m_P}=\frac{G}{c^{2}} .
 $$
 
-Each identity is one quantum, whole. The action of one Planck cell, in each dimension, is $h$.
+Each identity is one quantum, whole, read retrospectively. The action of one Planck cell, in each dimension, is $h$.
 
 ## 3. The Numbers
 
@@ -77,7 +77,7 @@ Each identity is one quantum, whole. The action of one Planck cell, in each dime
 | Planck area | $l_P^{2}$ | $1.641\,344\times10^{-69}\ \mathrm{m^{2}}$ |
 | Planck volume | $l_P^{3}$ | $6.649\,660\times10^{-104}\ \mathrm{m^{3}}$ |
 | Planck pressure | $F_P/l_P^{2}$ | $7.373\,564\times10^{112}\ \mathrm{Pa}$ |
-| Planck charge | $q_P=\sqrt{\epsilon_0hc}$ | $1.326\,211\times10^{-18}\ \mathrm{C}$ |
+| Planck charge | $q_P=\sqrt{\epsilon_0hc}$ | $4.701\,297\times10^{-18}\ \mathrm{C}$ |
 
 **Planck's own figures are not these.** He evaluated his formulas with the constants of 1899, when $G$ and the radiation constants were known to a few parts in a thousand and worse. The formula is his; the arithmetic above is ours, and it is reproducible from the SI values in *Conventions* Sec. 1.
 
@@ -92,7 +92,7 @@ $$
 
 The Schwarzschild radius is twice it, $r_s=2Gm_P/c^{2}=2l_P$, and that factor of two is the geometry of the horizon and not a convention.
 
-**The action of a Planck cell is one quantum.** $p_Pl_P=h$ and $E_Pt_P=h$.
+**The action of a Planck cell is one quantum, retrospectively.** $p_Pl_P=h$ and $E_Pt_P=h$.
 
 **The frequency rows are hertz and turns per metre.** Under $h$, $E=hf$ holds with $f=1/t_P$, so "the Planck frequency" is a frequency in hertz and "the Planck wave number" is turns per metre.
 
@@ -113,12 +113,14 @@ $$
 | $h$ | $1$ | the action anchor is $h$ |
 | $k_B$ | $1$ | $k_B=E_P/T_P$ |
 | $\epsilon_0$ | $1$ | the charge anchor is $\epsilon_0$, Coulomb's law being $F=q_1q_2/(\epsilon_0r^{2})$ |
-| $q_P$ | $1$ | the charge scale is $\sqrt{\epsilon_0hc}$, built from three settings |
-| $e$ | $e/q_P=\sqrt{2\alpha}=0.120\,809$ | it is not the charge anchor; $q_P$ is |
+| $\mu_0$ | $1$ | $\mu_0\epsilon_0=1/c^{2}$, and both anchors read $1$ |
+| $e$ | $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ | it is not the charge anchor; $q_P$ is |
 
-**Every residue but one is a whole number.** Five constants read $1$, the charge scale reads $1$ because three of them build it, and $e/q_P$ is the single number that is neither.
+**Every constant reads $1$, and one ratio does not.** The five settings read $1$, and $e/q_P$ is the single measured number in the table. The charge scale is not a sixth constant: it is $\sqrt{\epsilon_0hc}$, built from three of the settings, and it reads $1$ because they do.
 
-**The charge scale carries no circle constant.** The definition is $\sqrt{\epsilon_0hc}$; the rationalization that SI tables fold into it is why the same charge is printed as $4.701\,297\times10^{-18}\ \mathrm{C}$ in SI and $1.326\,211\times10^{-18}\ \mathrm{C}$ here. The sphere's solid angle survives only in the flux form of the law.
+**One convention, and it is unrationalized.** $\epsilon_0$ is the unrationalized permittivity, $12.566\,370$ times the SI value: $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$, and $\mu_0=10^{-7}\ \mathrm{H\,m^{-1}}$, with $\mu_0\epsilon_0=1/c^{2}$ either way. Coulomb's law is $F=q_1q_2/(\epsilon_0r^{2})$ with this $\epsilon_0$, and $q_P=\sqrt{\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C}$. **Writing $\epsilon_0=8.854\,188\times10^{-12}$ in that law and keeping the same $q_P$ is the one arithmetic error to avoid;** the SI value belongs to the rationalized law, which divides the right side by the area of a unit sphere, and there the same charge is larger by $3.544\,907$.
+
+**The coupling in this convention.** $\alpha_u=e^{2}/(\epsilon_0hc)=1.161\,410\times10^{-3}=1/861.023$, and $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$. The familiar $1/137.036$ is not this number: it is $6.283\,185$ times larger, that factor being the full turn that the familiar definition carries in a denominator.
 
 **The fold.**
 
@@ -145,7 +147,7 @@ $$
 
 **The set is the one in which the Compton wavelength, the gravitational radius and the Planck length are the same length,** in which one Planck cell carries one quantum of action, and in which the Planck frequency is a frequency in hertz.
 
-**The constants become ones,** the charge scale among them, and the fold $c=G=h=k_B=\epsilon_0=1$ is declared once at the head of an article; the only residue that is not a whole number is $e/q_P=\sqrt{2\alpha}$.
+**The constants become ones,** the charge scale among them, and the fold $c=G=h=k_B=\epsilon_0=1$ is declared once at the head of an article; the only residue that is not a whole number is $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$, with $\alpha_u=e^{2}/(\epsilon_0hc)=1/861.023$.
 
 ## Further Reading
 
