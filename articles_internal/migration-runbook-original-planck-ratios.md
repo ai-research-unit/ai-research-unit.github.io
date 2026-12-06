@@ -26,6 +26,43 @@ Nothing is set to one by hand. The units were built on these constants, so they 
 
 **4. SI columns go.** A table column in kilograms, metres, seconds or $\mathrm{GeV}$ is deleted, not converted beside the numbers.
 
+## Nothing Dimensional Survives
+
+**The completion criterion of the whole migration, stated flatly.** When the migration is finished, the corpus contains no dimensional quantity of any kind: not a metre, a second, a kilogram, a kelvin, a coulomb, a joule, a newton, a pascal, a watt, a hertz, an electronvolt or any multiple of one, and not any other unit of measurement that appears in the text. A quantity that carries a unit is not migrated, whatever else has been done to the article.
+
+**What is left in the corpus, measured 2026-12-06, in `articles_physics/`:**
+
+| token | count | token | count | token | count |
+|---|---:|---|---:|---|---:|
+| $\mathrm{GeV}$ | $426$ | $\mathrm{eV}$ | $69$ | $\mathrm{cm}$ | $8$ |
+| $\mathrm{kg}$ | $253$ | $\mathrm{K}$ | $63$ | $\mathrm{fm}$ | $6$ |
+| $\mathrm{TeV}$ | $229$ | $\mathrm{J}$ | $54$ | $\mathrm{Pa}$ | $4$ |
+| $\mathrm{MeV}$ | $200$ | $\mathrm{C}$ | $50$ | $\mathrm{W}$ | $2$ |
+| $\mathrm{m}$ | $176$ | $\mathrm{keV}$ | $14$ | $\mathrm{N}$ | $2$ |
+| $\mathrm{s}$ | $143$ | $\mathrm{Hz}$ | $5$ | $\mathrm{nm}$ | $1$ |
+
+**$190$ files carry at least one of them, in `articles_physics/` alone.** The file count is the progress measure of the campaign: it falls by one per article pair converted, and the migration is not finished while it is above zero.
+
+**A dimensional quantity takes three shapes, and all three are deleted.**
+
+- **A token in math.** $6.2\ \mathrm{TeV}$, $1.78\times10^{-24}\ \mathrm{kg}$, $e\cdot\mathrm{cm}$, $\mathrm{rad\,s^{-1}}$, $1.39\times10^{-14}\ \mathrm{Pa}$.
+- **A unit written as a word.** "in kilograms", "a few metres", "electronvolts", "solar masses", "light-years". These are the same defect and are not caught by a token scan. The words are ambiguous — "second" is also an ordinal, "mass" is also a property — so no regex finds them; read for them.
+- **A unit in a heading.** A column headed "(kg)", a table caption reading "in $\mathrm{GeV^{2}}$", a section titled "the TeV window", a figure label.
+
+**The one exception, and it is outside the corpus.** `physics-units-and-the-original-planck-units` prints units because they are its subject: it defines the five dimensions with their SI units, states the conversions, and gives the value of every Planck scale. Its units are the definitions the rest of the corpus converts against, so deleting them would delete the scale every article divides by. Every other file in `articles_physics/` and `articles_physics_simplified/` ends at zero.
+
+**A symbol that looks like a unit and is not.** $p_{\mathrm{cm}}$ is the centre-of-mass momentum; $\mathrm{cm}$ there is a subscript, not a centimetre. $\mathrm{T}$ in a dimension table is a temperature dimension; $\mathrm{C}$ alone may be a counting constant; $\mathrm{rad}$ is a radian, which is a number and carries nothing. Read the hit before deleting it.
+
+**The sweep, at the end of a bucket:**
+
+```
+grep -rcE '\\mathrm\{(kg|g|mg|m|cm|mm|nm|fm|km|s|ms|ns|K|C|J|eV|keV|MeV|GeV|TeV|Hz|N|Pa|W|rad)\}' \
+  articles_physics articles_physics_simplified \
+  | grep -v ':0$' | grep -v 'physics-units-and-the-original-planck-units'
+```
+
+It must print nothing. The definitional article is filtered out by name, and it is the only name filtered out. If the sweep prints a file, that file is not migrated, whatever the gate said about it.
+
 ## The Sentence, Once
 
 **The first time the convention is used in an article, write this sentence.** No migration is complete without it, and it is written once:
@@ -174,5 +211,7 @@ Values replaced (audit trail, not published):
 ## Order
 
 Pilot three first, one commit each: `the-hierarchy-problem-and-naturalness` (units, constants and tables all present), `frame-and-metric-conventions` (symbolic), `introduction-to-the-biquaternion-universe` (two tokens, prose). Then the 27 articles over 40 units, then the 112, the 250, the 656.
+
+**At the end of a bucket run the sweep** of §*Nothing Dimensional Survives* over both trees; it must print nothing.
 
 **Exempt:** `physics-units-and-the-original-planck-units` (its SI values are the definitions), `articles_external/`, `articles_internal/archives/`, `articles_internal/audits/`.
