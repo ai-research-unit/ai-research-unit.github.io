@@ -67,7 +67,7 @@ with an isolated massless scalar in the final state, or a resonance scan.
 
 ### 7. The identity minimum's exception
 
-At $U_{\mathrm{dir}}=\tfrac12\mathbb 1$ the connections stay massless, so a soft gauge boson's divergence is cut by no gauge
+At $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ the connections stay massless, so a soft gauge boson's divergence is cut by no gauge
 mass; only the scalars' masses cut theirs. The broken phase's infrared structure depends on which direction wins.
 
 ## What This Simplification Omits

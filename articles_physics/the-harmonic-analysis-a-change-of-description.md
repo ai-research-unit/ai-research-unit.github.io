@@ -238,7 +238,7 @@ The exponential type of the kernel is $2\pi\rho$, where $\rho$ is the distance o
 
 A pole on the axis gives no decay at all. The contour cannot be closed, the integral is a principal value, and the residue contributes half of itself. The kernel is then merely bounded, and the mathematics records that the inversion is not a bounded operator on $L^{2}$. The two facts are the same fact, and it is the fact behind every statement about a continuum.
 
-Compact support forces a vanishing datum at every pole. A function of compact support has an entire transform, so a solution whose transform carries a pole cannot be of compact support unless the source's transform vanishes at that pole. The mathematics states it exactly: if $g(\omega_0)\neq0$ at a pole of $\Sigma^{-1}$, the solution is not of compact support. A source that switches on and off cannot excite a pole without leaving a tail.
+Compact support forces a vanishing datum at every pole. A function of compact support has an entire transform, so a solution whose transform carries a pole cannot be of compact support unless the source's transform vanishes at that pole. The mathematics states it exactly: if $g_{\mathrm{trf}}(\omega_0)\neq0$ at a pole of $\Sigma^{-1}$, the solution is not of compact support. A source that switches on and off cannot excite a pole without leaving a tail.
 
 ### In More Than One Variable
 
@@ -353,7 +353,7 @@ The limit. The condition is on the element and not on the transform, so no choic
 
 The object. The zero set of the symbol $\Sigma(\omega)$, the set where $N(\Sigma)$ vanishes, and the poles of $\Sigma^{-1}=\bar\Sigma/N(\Sigma)$.
 
-The warrant. Division by the symbol is available exactly where the symbol is invertible, the rank of left multiplication falls from four to two at a simple null point, and the transform of a solution of $\Sigma(f)=g$ is supported on the zero set of $\Sigma$.
+The warrant. Division by the symbol is available exactly where the symbol is invertible, the rank of left multiplication falls from four to two at a simple null point, and the transform of a solution of $\Sigma(f_{\mathrm{trf}})=g_{\mathrm{trf}}$ is supported on the zero set of $\Sigma$.
 
 The reading. A pole of a propagator is a zero of a symbol, and a zero of a symbol is a shell. The mass shell is the pole set of the massive symbol, the null cone is the pole set of the massless one, and the exceptional point is where two poles meet: the archive's *The Zero-Divisor Cone and the Massless Spectrum*, *The Massless Limit as a Boundary Value of the Polar Word* and *The Rest Frame and the Exceptional Point* are the three cases. The sharp edge that the mathematics states and the physics must not soften is this: the support of a transform is the pole set of its partner's kernel, so a coupling that enters the symbol linearly can translate the pole set and cannot reshape it. A shift moves a shell; it does not make a continuum.
 

@@ -30,8 +30,8 @@ one loop. So $b_{0}$, asymptotic freedom and the parent's nine e-folds are inher
 ### 3. The scalar coefficient
 
 $$
-A(U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}
--4\sum_{i}\bigl(y\vec u_{i}+(y'-\tfrac14y)\operatorname{tr}U_{\mathrm{dir}}\bigr)^{4}\Bigr).
+A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}
+-4\sum_{i}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{4}\Bigr).
 $$
 
 At the four reference directions, exactly:
@@ -50,14 +50,14 @@ the identity is stationary.
 
 ### 4. The quotable number
 
-At $U_{\mathrm{dir}}=\tfrac12\mathbb 1$ with $\lambda_2=\lambda_3=\lambda_4=0$, all sixteen eigenvalues are
+At $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ with $\lambda_2=\lambda_3=\lambda_4=0$, all sixteen eigenvalues are
 $\tfrac32\lambda_1$:
 
 $$
 \operatorname{tr}H^{2}=36\lambda_1^2,\qquad A=\frac{36\lambda_1^2}{64\pi^2}=\frac{9\lambda_1^2}{16\pi^2}=0.0570\,\lambda_1^2 .
 $$
 
-It is already in the $\operatorname{tr}U_{\mathrm{dir}}^2=1$ chart; the factor four belongs only to the generator
+It is already in the $\operatorname{tr}\mathsf U_{\mathrm{dir}}^2=1$ chart; the factor four belongs only to the generator
 normalisation $\operatorname{tr}T^2=\tfrac12$ with $\phi_{\mathrm{gen}}=\sqrt2\phi$. Keeping $\lambda_2$ replaces
 $36\lambda_1^2$ by $15(\tfrac32\lambda_1+2\lambda_2)^2+(\tfrac32\lambda_1+6\lambda_2)^2$. At a traceless
 background the $D$-$E$ difference is $\tfrac{32}{3}\lambda_1^2+16\lambda_1\lambda_2$, free of $\lambda_3$ and

@@ -11,16 +11,16 @@ is the equal-time bracket, and the Fock space is the algebra's irreducible repre
 ### 1. The field operator
 
 $$
-\phi(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
+\phi_{\mathrm{fop}}(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
 \left(a_{\mathrm{fop},k} e^{ikx}+b_{\mathrm{fop},k}^\dagger e^{-ikx}\right).
 $$
 
-The operator satisfies $(\Box-m^2)\phi=0$.
+The operator satisfies $(\Box-m^2)\phi_{\mathrm{fop}}=0$.
 
 ### 2. The smearing
 
 $$
-\phi(f)=\int\mathrm d^4x\,f(x)\phi(x).
+\phi_{\mathrm{fop}}(f)=\int\mathrm d^4x\,f(x)\phi_{\mathrm{fop}}(x).
 $$
 
 The field is a distribution; the smeared field is an operator.
@@ -28,7 +28,7 @@ The field is a distribution; the smeared field is an operator.
 ### 3. The canonical algebra
 
 $$
-[\phi(f),\pi_{\mathrm{fop}}(g)]=i\int\mathrm d^3x\,f(x)g(x).
+[\phi_{\mathrm{fop}}(f),\pi_{\mathrm{fop}}(g)]=i\int\mathrm d^3x\,f(x)g(x).
 $$
 
 The bracket is a commutator for integer spin and an anticommutator for half-integer spin.
@@ -37,7 +37,7 @@ The bracket is a commutator for integer spin and an anticommutator for half-inte
 
 $$
 |k_1,\dots,k_n\rangle
-=a_{\mathrm{fop},k_1}^\dagger\cdots a_{\mathrm{fop},k_n}^\dagger|0\rangle .
+=a_{\mathrm{fop},k_1}^\dagger\cdots\,a_{\mathrm{fop},k_n}^\dagger|0\rangle .
 $$
 
 The representation is irreducible and has a vacuum.

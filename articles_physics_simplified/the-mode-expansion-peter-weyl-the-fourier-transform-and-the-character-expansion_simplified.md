@@ -23,7 +23,7 @@ makes $\sqrt{d_{\pi}}\,\pi_{ij}$ an orthonormal basis of $L^{2}(K)$ with $L^{2}(
 
 ### 3. The abelian degeneration is the Fourier transform, and the biquaternion kernel is its $\mathbb{R}^{4}$ case
 
-If $K$ is abelian, every irreducible is one-dimensional, $d_{\pi}=1$, $(\mathcal Ff)(\pi)$ is a scalar, and $\operatorname{Irr}(K)=K^{\vee}$ acquires a group structure: the product of two characters is a character and the label adds. The transform is then $f(\chi)=\int_{K}f\overline{\chi}\,dk$, and Peter–Weyl reads: the characters are an orthonormal basis of $L^{2}(K)$ — which is all of Fourier analysis, the four standard cases (torus, circle, finite abelian group, $\mathbb{R}^{n}$) being one theorem. The biquaternion transform is the case $K=\mathbb{R}^{4}$, with the kernel built from an element whose square is the unit and a complex scalar beside it,
+If $K$ is abelian, every irreducible is one-dimensional, $d_{\pi}=1$, $(\mathcal Ff)(\pi)$ is a scalar, and $\operatorname{Irr}(K)=K^{\vee}$ acquires a group structure: the product of two characters is a character and the label adds. The transform is then $f_{\mathrm{trf}}(\chi)=\int_{K}f\overline{\chi}\,dk$, and Peter–Weyl reads: the characters are an orthonormal basis of $L^{2}(K)$ — which is all of Fourier analysis, the four standard cases (torus, circle, finite abelian group, $\mathbb{R}^{n}$) being one theorem. The biquaternion transform is the case $K=\mathbb{R}^{4}$, with the kernel built from an element whose square is the unit and a complex scalar beside it,
 
 $$
 W(t,\omega)=\exp(-2\pi i\,\tilde Z\,\omega t),\qquad \tilde Z^{2}=e_{t},

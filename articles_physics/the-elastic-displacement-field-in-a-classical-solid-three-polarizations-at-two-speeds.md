@@ -115,31 +115,31 @@ The equation is second order in time, and its symbol carries two branches. The H
 Take a plane wave with a central phase and a vector amplitude,
 
 $$
-\vec u=\vec u_\epsilon\,e^{i\theta_{\mathrm{pwp}}},
+\vec u=\vec\epsilon\,e^{i\theta_{\mathrm{pwp}}},
 \qquad
 \theta_{\mathrm{pwp}}=(\omega/c)\,r'_t-2\pi\,\vec\nu\cdot\vec r,
 \qquad
-\vec u_\epsilon=\sum_{\imath}\epsilon_{\imath}\vec e_{\imath},
+\vec\epsilon=\sum_{\imath}\epsilon_{\imath}\vec e_{\imath},
 $$
 
 in the convention of the companion articles: $r'_t=c\,t'$ is the temporal length, $t'$ the clock written $t$ below, $\vec\nu$ the wave number vector and $\vec k=2\pi\vec\nu$ the angular wavevector, so that $\theta_{\mathrm{pwp}}=\vec k\cdot\vec r-\omega t$. The phase is central and the amplitude is material: the frequency and the wavevector are central data, and the polarization is the only material direction the wave carries. Substitution gives
 
 $$
-\rho\omega^{2}\vec u_\epsilon=\mu k^{2}\vec u_\epsilon+\bigl(K+\tfrac13\mu\bigr)\vec k\,(\vec k\cdot\vec u_\epsilon).
+\rho\omega^{2}\vec\epsilon=\mu k^{2}\vec\epsilon+\bigl(K+\tfrac13\mu\bigr)\vec k\,(\vec k\cdot\vec\epsilon).
 $$
 
-The wavevector is itself a material vector, so the equation compares vectors in one three-dimensional space and asks for the directions in which $\vec u_\epsilon$ is an eigenvector. There are two cases.
+The wavevector is itself a material vector, so the equation compares vectors in one three-dimensional space and asks for the directions in which $\vec\epsilon$ is an eigenvector. There are two cases.
 
 | Case | Condition | Dispersion | Speed | Count |
 |---|---|---|---|---|
-| Transverse | $\vec u_\epsilon\cdot\vec k=0$ | $\rho\omega^{2}=\mu k^{2}$ | $c_{T}=\sqrt{\mu/\rho}$ | $2$ |
-| Longitudinal | $\vec u_\epsilon\parallel\vec k$ | $\rho\omega^{2}=\bigl(K+\tfrac43\mu\bigr)k^{2}$ | $c_{L}=\sqrt{(K+\tfrac43\mu)/\rho}$ | $1$ |
+| Transverse | $\vec\epsilon\cdot\vec k=0$ | $\rho\omega^{2}=\mu k^{2}$ | $c_{T}=\sqrt{\mu/\rho}$ | $2$ |
+| Longitudinal | $\vec\epsilon\parallel\vec k$ | $\rho\omega^{2}=\bigl(K+\tfrac43\mu\bigr)k^{2}$ | $c_{L}=\sqrt{(K+\tfrac43\mu)/\rho}$ | $1$ |
 
 The transverse branch is doubly degenerate and the longitudinal branch is single. Three polarizations in total, at two speeds.
 
 ### The Triad Is the Adjoint
 
-The three directions $\{\vec u_k,e_{1},e_{2}\}$ form an orthonormal basis of the adjoint, with $\vec u_k$ the unit vector along the wavevector and $e_{1},e_{2}$ spanning the plane orthogonal to it. The polarization triad of the elastic wave and the weight basis of the adjoint are the same triad. The single direction along $\vec u_k$ is the direction picked out by the wavevector, and it is the direction named by the index $k$ in the construction of the weight basis.
+The three directions $\{\vec u_k,\vec e_1,\vec e_2\}$ form an orthonormal basis of the adjoint, with $\vec u_k$ the unit vector along the wavevector and $\vec e_1,\vec e_2$ spanning the plane orthogonal to it. The polarization triad of the elastic wave and the weight basis of the adjoint are the same triad. The single direction along $\vec u_k$ is the direction picked out by the wavevector, and it is the direction named by the index $k$ in the construction of the weight basis.
 
 The split $3=1+2$ is therefore the split of the adjoint by a unit vector, and it has a reading in terms of symmetry. The transverse pair is degenerate because the rotations about $\vec u_k$ leave the wavevector fixed: the two transverse states form a doublet of the stability group of $\vec u_k$, and the degeneracy of their speed is that symmetry and not a coincidence of the moduli. The longitudinal state is a singlet of the same group. This is exactly the pattern that the Proca triad shows, and the elastic solid reproduces it without a mass.
 
@@ -226,7 +226,7 @@ The algebra supplies the count, the decomposition and the degeneracy; the materi
 | $\sigma_{\imath\jmath}=K\theta\delta_{\imath\jmath}+2\mu\Sigma_{\imath\jmath}$ | Stress |
 | $\vec\nu$, $\vec k=2\pi\vec\nu$ | Wave number vector; angular wavevector |
 | $\theta_{\mathrm{pwp}}=(\omega/c)r'_t-2\pi\vec\nu\cdot\vec r$ | Plane-wave phase |
-| $\vec u_\epsilon$ | Polarization amplitude of unit norm |
+| $\vec\epsilon$ | Polarization amplitude of unit norm |
 | $c_{T}=\sqrt{\mu/\rho}$ | Transverse speed; two polarizations |
 | $c_{L}=\sqrt{(K+\tfrac43\mu)/\rho}$ | Longitudinal speed; one polarization |
 | $c_{L}^{2}/c_{T}^{2}=2(1-\nu)/(1-2\nu)$ | Ratio of the two speeds |

@@ -36,7 +36,7 @@ One species more at low temperature, and no Boltzmann-suppressed trace term.
 
 ### 3. The collective coordinate
 
-Write $\Xi=\phi U_{\mathrm{dir}}$ with $\phi=\sqrt{\operatorname{tr}\Xi^{2}}\ge0$ and $U_{\mathrm{dir}}\in S^{15}$. The constant mode is
+Write $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $\phi=\sqrt{\operatorname{tr}\Xi^{2}}\ge0$ and $\mathsf U_{\mathrm{dir}}\in S^{15}$. The constant mode is
 a point of
 
 $$

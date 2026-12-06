@@ -66,15 +66,15 @@ case's own exponent is written down.
 
 ## What the Case's Exponent Is Made Of
 
-**The coefficient.** The case's transmutation is driven by $A(U_{\mathrm{dir}})$, and the version that shows its structure is
+**The coefficient.** The case's transmutation is driven by $A(\mathsf U_{\mathrm{dir}})$, and the version that shows its structure is
 
 $$
-A(U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(U_{\mathrm{dir}})+3g_{4}^{4}\sum_{a}w_{a}^{2}(U_{\mathrm{dir}})
--4\sum_{i=1}^{4}\bigl(y\vec u_{i}+(y'-\tfrac14y)\operatorname{tr}U_{\mathrm{dir}}\bigr)^{4}\Bigr).
+A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\mathsf U_{\mathrm{dir}})+3g_{4}^{4}\sum_{a}w_{a}^{2}(\mathsf U_{\mathrm{dir}})
+-4\sum_{i=1}^{4}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{4}\Bigr).
 $$
 
 **The three sectors, additively.** $\operatorname{tr}H^{2}$ is the scalar Hessian's spectrum in the background;
-$3g_{4}^{4}\sum_{a}w_{a}^{2}$ is the connection determinant with the weights of $\mathrm{ad}(U_{\mathrm{dir}})$; the last term is
+$3g_{4}^{4}\sum_{a}w_{a}^{2}$ is the connection determinant with the weights of $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$; the last term is
 the Yukawa determinant with the four fermion masses in units of $\phi$. Every sector the case has contributes, and
 they contribute with different signs.
 
@@ -106,7 +106,7 @@ $\mu$ and the weight is an amplitude.
 number the moment $g_{4}$ is a number, and it is the same number at every point of the scalar field space.
 
 **The argument, on the case's side.** A ratio whose numerator is a quartic form and whose denominator is a sum of
-three background-dependent determinants. It varies with $U_{\mathrm{dir}}$, it vanishes where $f$ vanishes, and it is the
+three background-dependent determinants. It varies with $\mathsf U_{\mathrm{dir}}$, it vanishes where $f$ vanishes, and it is the
 object the vacuum minimises.
 
 **The test a reader can apply.** Ask what happens to the exponent when the quartics are changed. The instanton's
@@ -117,7 +117,7 @@ case's exponent, and an exponent that notices nothing but $g_{4}$ is the instant
 | question | the instanton's exponent | the case's exponent |
 | --- | --- | --- |
 | does it see the quartics? | no | yes, in the numerator |
-| does it see the direction $U_{\mathrm{dir}}$? | no | yes, in numerator and denominator |
+| does it see the direction $\mathsf U_{\mathrm{dir}}$? | no | yes, in numerator and denominator |
 | does it see the fermions? | no | yes, through the Yukawa determinant |
 | is it minimised over anything? | no | yes: $f/A+c-\ln A$ |
 
@@ -134,7 +134,7 @@ transmutation would then be a gauge effect, and the case's central computation, 
 would be describing something else.
 
 **The second cost: no direction.** An exponent built from $g_{4}$ alone is constant on the whole field space, so it
-selects no $U_{\mathrm{dir}}$. The case's vacuum is at the direction that minimises $f/A+c-\ln A$; a borrowed exponent would
+selects no $\mathsf U_{\mathrm{dir}}$. The case's vacuum is at the direction that minimises $f/A+c-\ln A$; a borrowed exponent would
 leave the direction unexplained, and the identity, the even split, the one-against-three and the rank-one directions
 would be indistinguishable.
 
@@ -159,7 +159,7 @@ numbers, and the corpus has no values for those.
 | $b_{0}$ | the representation census | $34/3$ | yes |
 | $\alpha_{4}(M_{X})$ | one imported measurement | $0.0581$ | yes |
 | the instanton weight | $g_{4}$ alone | $9.0\times10^{-48}$ | yes |
-| $f/A$ | the quartics, the Yukawas, $U_{\mathrm{dir}}$ | a formula | no |
+| $f/A$ | the quartics, the Yukawas, $\mathsf U_{\mathrm{dir}}$ | a formula | no |
 
 **What the asymmetry protects.** The two exponentials cannot be confused while one of them has a number and the other
 has a direction in it. The absence of values is doing argumentative work here, not merely recording a gap.
@@ -179,10 +179,10 @@ wrong kind of object — rather than being dismissed as a confusion.
 | --- | --- |
 | $g_{4}$ | the gauge coupling, $0.854$ at $M_{X}$ |
 | $\alpha_{4}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$ |
-| $A(U_{\mathrm{dir}})$ | the one-loop coefficient over $64\pi^{2}$ |
-| $f(U_{\mathrm{dir}})$ | the tree quartic form on the direction, $\phi^{2}=\operatorname{tr}U_{\mathrm{dir}}^{2}$ |
+| $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient over $64\pi^{2}$ |
+| $f(\mathsf U_{\mathrm{dir}})$ | the tree quartic form on the direction, $\phi^{2}=\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}$ |
 | $c$ | the weighted mean of $\ln k_{i}$, $B=Ac$ |
-| $w_{a}$ | the weights of $\mathrm{ad}(U_{\mathrm{dir}})$ |
+| $w_{a}$ | the weights of $\mathrm{ad}(\mathsf U_{\mathrm{dir}})$ |
 | $\phi_{*}$ | the generated amplitude, $\mu e^{-\frac14-\frac12(f/A+c)}$ |
 
 ## Further Reading

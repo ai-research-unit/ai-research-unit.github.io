@@ -159,10 +159,10 @@ word is refused for the reason the corpus refuses it everywhere — a symmetry b
 broken by the vacuum, and $\Xi=0$ is not a vacuum that breaks $\mathrm{SU}(4)$.
 
 **The origin is the classical minimum.** For quartics in the interior of the boundedness cone the form
-$f(U_{\mathrm{dir}})=\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}+\lambda_{3}(\operatorname{tr}U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}U_{\mathrm{dir}})^{4}$
-is strictly positive on the unit sphere, so $V=\phi^{4}f(U_{\mathrm{dir}})$
+$f(\mathsf U_{\mathrm{dir}})=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}+\lambda_{3}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{4}$
+is strictly positive on the unit sphere, so $V=\phi^{4}f(\mathsf U_{\mathrm{dir}})$
 has its only stationary point at $\phi=0$. On the boundary of the cone $f$ has zeros, and a whole ray
-$\phi U_{\mathrm{dir}}$ is stationary — a degenerate classical family and not a chosen direction. Which of the two
+$\phi\mathsf U_{\mathrm{dir}}$ is stationary — a degenerate classical family and not a chosen direction. Which of the two
 situations the couplings sit in is the shape question of the action article; either way the scale is not chosen.
 
 ## The Symmetry the Deletions Buy
@@ -202,19 +202,19 @@ it has no nonzero minimum and chooses no direction: the only stationary point is
 direction is distinguished. The category's central question follows:
 
 > With no quadratic term to set a scale and no tree-level curvature to choose a direction, what generates $v$,
-> what chooses the direction $U_{\mathrm{dir}}$ of the condensate, and what produces the masses?
+> what chooses the direction $\mathsf U_{\mathrm{dir}}$ of the condensate, and what produces the masses?
 
 The answer the other nineteen articles develop has one object at its centre: the one-loop effective potential
-on the full sixteen. At a background $\Xi=\phi U_{\mathrm{dir}}$ it has the leading form
+on the full sixteen. At a background $\Xi=\phi\mathsf U_{\mathrm{dir}}$ it has the leading form
 
 $$
-V_{\mathrm{eff}}(\phi U_{\mathrm{dir}})=\phi^{4}\Bigl[f(U_{\mathrm{dir}})+A(U_{\mathrm{dir}})\Bigl(\ln\frac{\phi^{2}}{\mu^{2}}+c(U_{\mathrm{dir}})\Bigr)\Bigr],
+V_{\mathrm{eff}}(\phi\mathsf U_{\mathrm{dir}})=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\Bigl(\ln\frac{\phi^{2}}{\mu^{2}}+c(\mathsf U_{\mathrm{dir}})\Bigr)\Bigr],
 $$
 
 with $f$ the quartic shape and $A$ the coefficient assembled from the scalar Hessian, the massive connections
 and the fermion determinant. The logarithm is the anomaly's footprint, and it is what makes a nonzero $\phi$
 possible: the competition between $f$ and $A\ln\phi^{2}$ fixes $\phi=v$ by dimensional transmutation, and the
-$U_{\mathrm{dir}}$-dependence of $f$ and $A$ decides which direction wins. The candidates are $D$, the even split, the
+$\mathsf U_{\mathrm{dir}}$-dependence of $f$ and $A$ decides which direction wins. The candidates are $D$, the even split, the
 identity and the mixed trace–traceless directions, and the identity is stationary only when
 $\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}=0$.
 
@@ -245,7 +245,7 @@ one-sentence distinction.
 3. The phase parameters are $10=1+2+4+3\to8=1+4+3$; the two deleted numbers are the two masses.
 4. The blocks go $4\to3$; the ledger is $13=8+5$, with the five doubling numbers untouched.
 5. The tree Hessian is zero on all sixteen directions at $\Xi=0$; there is no massive trace.
-6. On $\Xi=\phi U_{\mathrm{dir}}$ the tree potential is $\phi^{4}f(U_{\mathrm{dir}})$, homogeneous of degree four, with no
+6. On $\Xi=\phi\mathsf U_{\mathrm{dir}}$ the tree potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$, homogeneous of degree four, with no
    dimensionful parameter anywhere.
 7. Every remaining coefficient is dimensionless: $g_{4}$, $\lambda_{1},\dots,\lambda_{4}$, and the three Yukawa
    numbers $\lvert y\rvert$, $\lvert y'\rvert$, $\arg(y'/y)$.
@@ -269,7 +269,7 @@ one-sentence distinction.
 ## One-Sentence Version
 
 Two coefficient deletions leave a scale-invariant classical theory whose sixteen scalars are massless, so the
-one-loop potential must do everything: generate $v$ by dimensional transmutation, choose $U_{\mathrm{dir}}$, and give
+one-loop potential must do everything: generate $v$ by dimensional transmutation, choose $\mathsf U_{\mathrm{dir}}$, and give
 every mass its common origin.
 
 ## Summary of Notation
@@ -281,11 +281,11 @@ every mass its common origin.
 | $\lambda_{1},\dots,\lambda_{4}$ | the four quartic coefficients, rows $6$–$9$ |
 | $y$, $y'$ | the two complex Yukawa rows; three physical numbers |
 | $\Xi$ | the Hermitian $4\times4$ scalar, sixteen real components |
-| $D$, $E$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{12}$ and $\operatorname{diag}(1,1,-1,-1)/2$, both with $\operatorname{tr}U_{\mathrm{dir}}^{2}=1$ |
-| $U_{\mathrm{dir}}$ | a direction on the unit sphere of the scalar space, $\operatorname{tr}U_{\mathrm{dir}}^{2}=1$ |
-| $f(U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}+\lambda_{3}(\operatorname{tr}U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}U_{\mathrm{dir}})^{4}$ |
-| $A(U_{\mathrm{dir}})$ | the one-loop coefficient of $\phi^{4}\ln(\phi^{2}/\mu^{2})$ |
-| $\phi$ | the radial coordinate, $\Xi=\phi U_{\mathrm{dir}}$ |
+| $D$, $E$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{12}$ and $\operatorname{diag}(1,1,-1,-1)/2$, both with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ |
+| $\mathsf U_{\mathrm{dir}}$ | a direction on the unit sphere of the scalar space, $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ |
+| $f(\mathsf U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}+\lambda_{3}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}+\lambda_{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{4}$ |
+| $A(\mathsf U_{\mathrm{dir}})$ | the one-loop coefficient of $\phi^{4}\ln(\phi^{2}/\mu^{2})$ |
+| $\phi$ | the radial coordinate, $\Xi=\phi\mathsf U_{\mathrm{dir}}$ |
 
 ## What This Article Does Not Do
 

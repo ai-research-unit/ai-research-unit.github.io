@@ -132,7 +132,7 @@ A Hermitian idempotent of trace one is determined by a point of $S^{2}$ — it i
 
 ### What the Projectors Are
 
-Physically, $\Pi_+$ is the state that the boost stretches and $\Pi_-$ the state that it squeezes. For a boost along $\vec u$ they are the two spin states along $\vec u$. So "the frame" is exactly the choice of the two states, and the axis is the line that separates them.
+Physically, $\Pi_+$ is the state that the boost stretches and $\Pi_-$ the state that it squeezes. For a boost along $\vec u_{\mathrm b}$ they are the two spin states along $\vec u_{\mathrm b}$. So "the frame" is exactly the choice of the two states, and the axis is the line that separates them.
 
 ### The Remaining Freedom
 

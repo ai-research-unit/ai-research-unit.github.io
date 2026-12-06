@@ -32,8 +32,8 @@ value at a scale nobody chose.
 3. **A remainder needs two things.** A coefficient with a value — which $\alpha_{4}$ has, by matching at $M_{X}$ — and
    a leading term to be a fraction of. The first need is met and the second is not.
 
-4. **The amplitude's leading term is absent.** $V_{0}=\phi^{4}f(U_{\mathrm{dir}})$ gives
-   $\partial_{\phi}V_{0}=4\phi^{3}f(U_{\mathrm{dir}})$, which vanishes at $\phi=0$ for every direction. The amplitude is
+4. **The amplitude's leading term is absent.** $V_{0}=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ gives
+   $\partial_{\phi}V_{0}=4\phi^{3}f(\mathsf U_{\mathrm{dir}})$, which vanishes at $\phi=0$ for every direction. The amplitude is
    undetermined, not small.
 
 5. **The direction's leading term is absent.** $f$ ranks directions and cannot choose one, because at $\phi=0$ every

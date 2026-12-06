@@ -69,19 +69,19 @@ V_{0}(\Xi)=\lambda_{1}\operatorname{tr}\Xi^{4}+\lambda_{2}\bigl(\operatorname{tr
 +\lambda_{4}\bigl(\operatorname{tr}\Xi\bigr)^{4}.
 $$
 
-Every term is homogeneous of degree four. On a normalised direction $\Xi=\phi U_{\mathrm{dir}}$ with
-$\operatorname{tr}U_{\mathrm{dir}}^{2}=1$,
+Every term is homogeneous of degree four. On a normalised direction $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with
+$\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$,
 
 $$
-V_{0}=\phi^{4}f(U_{\mathrm{dir}}),\qquad
-f(U_{\mathrm{dir}})=\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}
-+\lambda_{3}\bigl(\operatorname{tr}U_{\mathrm{dir}}\bigr)^{2}
-+\lambda_{4}\bigl(\operatorname{tr}U_{\mathrm{dir}}\bigr)^{4},
+V_{0}=\phi^{4}f(\mathsf U_{\mathrm{dir}}),\qquad
+f(\mathsf U_{\mathrm{dir}})=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}
++\lambda_{3}\bigl(\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{2}
++\lambda_{4}\bigl(\operatorname{tr}\mathsf U_{\mathrm{dir}}\bigr)^{4},
 $$
 
 and the four reference directions give the values the category uses everywhere:
 
-| direction | $U_{\mathrm{dir}}$ | $\operatorname{tr}U_{\mathrm{dir}}$ | $\operatorname{tr}U_{\mathrm{dir}}^{4}$ | $f(U_{\mathrm{dir}})$ |
+| direction | $\mathsf U_{\mathrm{dir}}$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ | $f(\mathsf U_{\mathrm{dir}})$ |
 | --- | --- | --- | --- | --- |
 | $D$ | $\operatorname{diag}(-3,1,1,1)/\sqrt{12}$ | $0$ | $7/12$ | $7\lambda_{1}/12+\lambda_{2}$ |
 | even split $E$ | $\operatorname{diag}(1,1,-1,-1)/2$ | $0$ | $1/4$ | $\lambda_{1}/4+\lambda_{2}$ |
@@ -107,9 +107,9 @@ $\lambda_{1}+4\lambda_{2}+16\lambda_{3}+64\lambda_{4}=0$. When the bracket is ze
 when it is positive the quartic alone fixes the amplitude at zero. This is the one reference direction at which
 the trace channel is a genuine competitor, and the condition is stated wherever the direction rule is used.
 
-**The bound, for orientation.** On the traceless hyperplane $\operatorname{tr}U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$
+**The bound, for orientation.** On the traceless hyperplane $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$
 with the ends at $E$ and $D$, so $f_{D}\ge f_{E}$ for $\lambda_{1}\ge0$ and the ordering reverses for
-$\lambda_{1}<0$. On the full sixteen the trace adds $\lambda_{3}t^{2}+\lambda_{4}t^{4}$ with $t=\operatorname{tr}U_{\mathrm{dir}}\in[-2,2]$,
+$\lambda_{1}<0$. On the full sixteen the trace adds $\lambda_{3}t^{2}+\lambda_{4}t^{4}$ with $t=\operatorname{tr}\mathsf U_{\mathrm{dir}}\in[-2,2]$,
 which is what lifts the identity and the rank-one direction above the traceless pair when $\lambda_{3},\lambda_{4}>0$.
 
 ## The Block Ledger
@@ -183,7 +183,7 @@ are either the origin or, on the boundary of the cone, whole rays. In the interi
 stationary point is $\Xi=0$, and at that point the potential is scale invariant — every $\phi$ is equivalent
 because there is no $\phi$ to compare with.
 
-**It does not choose a direction, except on the cone's boundary.** Inside the cone $U_{\mathrm{dir}}$ is selected only if
+**It does not choose a direction, except on the cone's boundary.** Inside the cone $\mathsf U_{\mathrm{dir}}$ is selected only if
 $f$ is degenerate on the sphere, which requires a relation among the four quartics. On the boundary $f$ has
 zeros and the degenerate family appears. The generic situation is therefore no direction and no scale, which is
 the case's starting point.
@@ -243,7 +243,7 @@ scale nor, generically, a direction.
 | $\mathcal L_{\mathrm{gf}}$, $\mathcal L_{\mathrm{gh}}$ | gauge fixing and ghosts |
 | $\mathcal L_{\theta_{4}}$ | the topological angle's term |
 | $\Xi_{0}$ | $\Xi-\tfrac14(\operatorname{tr}\Xi)\mathbb 1$ |
-| $f(U_{\mathrm{dir}})$ | the quartic shape on the unit sphere |
+| $f(\mathsf U_{\mathrm{dir}})$ | the quartic shape on the unit sphere |
 | $\omega$ | the dilatation parameter |
 
 ## What This Article Does Not Do

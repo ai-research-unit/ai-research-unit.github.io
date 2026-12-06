@@ -29,7 +29,7 @@ The counterexample is two boosts of the same rapidity along distinct axes: $\til
 
 ### 4. What must be added
 
-The spectrum plus the two eigenprojectors $\Pi_\pm$ fixes the element completely, $\tilde U=\mu_+\Pi_++\mu_-\Pi_-$ with $\Pi_\pm^{2}=\Pi_\pm$, $\Pi_\pm^{*}=\Pi_\pm$, $\operatorname{tr}\Pi_\pm=1$, $\Pi_+\Pi_-=0$. A Hermitian idempotent of trace one is determined by a point of $S^{2}$ — it is $\tfrac12(e_t+\vec u_n\cdot\vec\sigma)$ in matrix language — so the projectors carry two real parameters, and two plus two is four, the dimension of the normal elements. Physically $\Pi_+$ is the state the boost stretches and $\Pi_-$ the state it squeezes; for a boost along $\vec u$ they are the two spin states along $\vec u$ — "the frame" is exactly the choice of the two states, and the axis is the line that separates them.
+The spectrum plus the two eigenprojectors $\Pi_\pm$ fixes the element completely, $\tilde U=\mu_+\Pi_++\mu_-\Pi_-$ with $\Pi_\pm^{2}=\Pi_\pm$, $\Pi_\pm^{*}=\Pi_\pm$, $\operatorname{tr}\Pi_\pm=1$, $\Pi_+\Pi_-=0$. A Hermitian idempotent of trace one is determined by a point of $S^{2}$ — it is $\tfrac12(e_t+\vec u_n\cdot\vec\sigma)$ in matrix language — so the projectors carry two real parameters, and two plus two is four, the dimension of the normal elements. Physically $\Pi_+$ is the state the boost stretches and $\Pi_-$ the state it squeezes; for a boost along $\vec u_{\mathrm b}$ they are the two spin states along $\vec u_{\mathrm b}$ — "the frame" is exactly the choice of the two states, and the axis is the line that separates them.
 
 | data | real parameters | what it fixes |
 |---|---|---|

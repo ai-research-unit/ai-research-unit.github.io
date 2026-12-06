@@ -23,9 +23,9 @@ Why the question is not merely verbal, said once and then used. A force, in the 
 
 ## Conventions
 
-The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with inverse $G_{\imath\jmath}$, indices low. The Schwarzschild function is $f=1-2M/r$ in units $c=1$, so $M$ carries units of length; the orthonormal tetrad is $e_{t}=f^{-1/2}\partial_{t}$, $e_{\vec u_r}=f^{1/2}\partial_{r}$, $e_{\theta}=r^{-1}\partial_{\theta}$, $e_{\theta_{\mathrm{azm}}}=(r\sin\theta)^{-1}\partial_{\theta_{\mathrm{azm}}}$.
+The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with inverse $G_{\imath\jmath}$, indices low. The Schwarzschild function is $f=1-2M/r$ in units $c=1$, so $M$ carries units of length; the orthonormal tetrad is $e_{\mathrm{frm},t}=f^{-1/2}\partial_{t}$, $e_{\mathrm{frm},r}=f^{1/2}\partial_{r}$, $e_{\mathrm{frm},\theta}=r^{-1}\partial_{\theta}$, $e_{\mathrm{frm},\theta_{\mathrm{azm}}}=(r\sin\theta)^{-1}\partial_{\theta_{\mathrm{azm}}}$.
 
-Two objects are used throughout, and the distinction between them is the article. The electric part of the curvature is $E_{\imath\jmath}=R_{\imath t\jmath t}$, the magnetic part is its dual, and the four-acceleration is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$. The first is what a gradiometer reads; the second is what an accelerometer reads.
+Two objects are used throughout, and the distinction between them is the article. The electric part of the curvature is $E_{\mathrm{frm},\imath\jmath}=R_{\mathrm{frm},\imath t\jmath t}$, the magnetic part is its dual, and the four-acceleration is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$. The first is what a gradiometer reads; the second is what an accelerometer reads.
 
 ## What "Not a Force" Means, in the Only Sense That Survives
 
@@ -61,20 +61,20 @@ The sentence that survives, and it is the whole of the classical claim. Gravity 
 **What cannot be removed.** The second derivatives cannot be absorbed, and their invariant content at a point is the curvature. For a static field the electric part is the whole of it, and the magnetic part vanishes.
 
 $$
-E_{\imath\jmath}=R_{\imath t\jmath t}
+E_{\mathrm{frm},\imath\jmath}=R_{\mathrm{frm},\imath t\jmath t}
 =\operatorname{diag}\!\left(-\frac{2M}{r^{3}},\ \frac{M}{r^{3}},\ \frac{M}{r^{3}}\right),
 \qquad
 \operatorname{tr}E=0,
 \qquad
-B_{\imath\jmath}=0 .
+B_{\mathrm{frm},\imath\jmath}=0 .
 $$
 
 Both statements are exact and were checked symbolically. The computation is on the Schwarzschild metric with $M$ and $r$ symbolic, not at a point: the three diagonal entries come out as $-2M/r^{3}$ radially and $+M/r^{3}$ in each tangential direction, the six off-diagonal entries of the electric part and all six components of the dual vanish identically, and the trace is zero for every $r$. The Kretschmann scalar of the same field is $48M^{2}/r^{6}$, and the sum of the squares of the three eigenvalues is $6M^{2}/r^{6}$.
 
-The vanishing trace is the sharpest single fact in the article. The trace is $R_{t t}$, and for a perfect fluid with density $\rho$ and pressure $p$,
+The vanishing trace is the sharpest single fact in the article. The trace is $R_{\mathrm{frm},tt}$, and for a perfect fluid with density $\rho$ and pressure $p$,
 
 $$
-\operatorname{tr}E=R_{t t}=8\pi G\left(T_{t t}+\tfrac12 T\right)=4\pi G\left(\rho+3p\right),
+\operatorname{tr}E=R_{\mathrm{frm},tt}=8\pi G\left(T_{\mathrm{frm},tt}+\tfrac12 T\right)=4\pi G\left(\rho+3p\right),
 $$
 
 which is the active gravitational mass density and is zero in vacuum. Two consequences follow, and both are about what gravity is. First, the field has no local energy density of its own, which is why the energy of the gravitational field can be written only as a pseudotensor and never as a tensor: a genuinely local field energy would have to appear on the right-hand side, and there is no invariant place to put it. Second, pressure gravitates, and it gravitates with the same coefficient as density, which no force law whose charge is mass alone can reproduce.
@@ -86,7 +86,7 @@ Two numbers from one planet, and they are read by two different instruments. At 
 Component for component, the two descriptions coincide in the static field. The Newtonian tidal tensor of $\xi_{\mathrm{grv}}=-M/r$ is $\partial_{\imath}\partial_{\jmath}\xi_{\mathrm{grv}}$, and on the same Schwarzschild solution the electric part is the same array:
 
 $$
-E_{\imath\jmath}=\partial_{\imath}\partial_{\jmath}\xi_{\mathrm{grv}}
+E_{\mathrm{frm},\imath\jmath}=\partial_{\imath}\partial_{\jmath}\xi_{\mathrm{grv}}
 =\operatorname{diag}\!\left(-\frac{2M}{r^{3}},\ \frac{M}{r^{3}},\ \frac{M}{r^{3}}\right),
 \qquad
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath} \partial_{\imath}\xi_{\mathrm{grv}}=0 .
@@ -186,8 +186,8 @@ The count of forces is fixed by what is fundamental, and the corpus does not fix
 | $g_{\imath\jmath}$, $G_{\imath\jmath}$ | Gram matrix of the legs and its inverse |
 | $f$ | $1-2M/r$ in units $c=1$ |
 | $a_{\mu}$ | four-acceleration $\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$, what an accelerometer reads |
-| $E_{\imath\jmath}$ | electric part of the curvature, $R_{\imath t\jmath t}$ |
-| $B_{\imath\jmath}$ | magnetic part, the dual of the same Riemann tensor |
+| $E_{\mathrm{frm},\imath\jmath}$ | electric part of the curvature, $R_{\mathrm{frm},\imath t\jmath t}$ |
+| $B_{\mathrm{frm},\imath\jmath}$ | magnetic part, the dual of the same Riemann tensor |
 | $\xi_{\mathrm{grv}}$ | Newtonian potential, $-M/r$ |
 | $\vec\Gamma_{\imath}$, $\tilde F_{\imath\jmath}$ | the $\mathbb{B}$-valued connection and its curvature two-form |
 | $C^{2}$ | square of the Weyl tensor |

@@ -40,8 +40,8 @@ the right size?", and the two answers are different sentences built from the sam
    classical calculation is the leading term. That claim holds wherever the tree potential has a minimum away from the
    origin.
 
-4. **Here the tree has no amplitude.** $V_{\text{tree}}=\phi^{4}f(U_{\mathrm{dir}})$ has its only zero at $\phi=0$, and
-   $\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(U_{\mathrm{dir}})$ vanishes identically on the zero set. There is no classical
+4. **Here the tree has no amplitude.** $V_{\text{tree}}=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ has its only zero at $\phi=0$, and
+   $\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(\mathsf U_{\mathrm{dir}})$ vanishes identically on the zero set. There is no classical
    answer for a loop to correct.
 
 5. **The loop supplies the amplitude.** $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$ and the orbit maximises

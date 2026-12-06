@@ -145,7 +145,7 @@ and with $\vec u_{\mathrm b}\perp\vec u_{\mathrm r}$ the second vector is along 
 $$
 \frac{\vec u_s\cdot\vec v}{\lvert\vec v\rvert}=\sin\theta_{\mathrm{axr}},
 \qquad
-\lvert\vec u_s_{\perp}\rvert=\lvert\cos\theta_{\mathrm{axr}}\rvert.
+\lvert\vec u_{s,\perp}\rvert=\lvert\cos\theta_{\mathrm{axr}}\rvert.
 $$
 
 Checked on three sector elements. At $\theta_{\mathrm{axr}}=0.5$ the spin is $(0.4794,0,0.8776)$ and $\vec u_s\cdot\vec u_v=+0.479426$; at $\pi/2$ it is $(1,0,0)$ and $+1.000000$; at $2.0$ it is $(0.9093,0,-0.4161)$ and $+0.909297$. The values are $\sin\theta_{\mathrm{axr}}$ in each case.

@@ -154,8 +154,8 @@ leading term to correct: the loop is the leading term. That inversion is the rea
 category rather than a paragraph in the parent.
 
 **The three-term structure.** The one-loop potential has exactly three pieces and they scale differently:
-$f(U_{\mathrm{dir}})\phi^{4}$ from the tree quartics, $A(U_{\mathrm{dir}})\phi^{4}\ln(\phi^{2}/\mu^{2})$ from the loop, and
-$B(U_{\mathrm{dir}})\phi^{4}$ from the finite part. The first is scale-independent, the second is the only one that knows
+$f(\mathsf U_{\mathrm{dir}})\phi^{4}$ from the tree quartics, $A(\mathsf U_{\mathrm{dir}})\phi^{4}\ln(\phi^{2}/\mu^{2})$ from the loop, and
+$B(\mathsf U_{\mathrm{dir}})\phi^{4}$ from the finite part. The first is scale-independent, the second is the only one that knows
 about $\mu$, and the third is scheme-dependent. A one-loop computation that drops $B$ gets the minimum's
 location wrong by a factor of $\sqrt e$; one that drops $f$ gets the direction wrong; one that drops $A$ gets
 nothing at all. The case's articles are organised along this line, one article per piece.

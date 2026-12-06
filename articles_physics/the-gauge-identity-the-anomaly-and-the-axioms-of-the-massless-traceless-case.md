@@ -139,7 +139,7 @@ connection stays massless at every order. The case's gauge group is $\mathrm{SU}
 the identity is the parent's word for word: no coefficient in it carries $\mu_{\Xi}$, because $\mu_{\Xi}$ is a
 scalar mass and the identity is a consequence of the gauge symmetry alone.
 
-**What a scalar background would do.** At $\Xi=\phi U_{\mathrm{dir}}\neq0$ the identity changes character: the fifteen
+**What a scalar background would do.** At $\Xi=\phi\mathsf U_{\mathrm{dir}}\neq0$ the identity changes character: the fifteen
 connections split into the unbroken ones and the broken ones, and for the broken ones the transverse projector
 is replaced by $k_{\mu}k_{\nu}/k^{2}-g_{\mu\nu}$ plus a longitudinal piece proportional to the would-be
 Goldstone's coupling. That is the standard Higgs mechanism and it is the parent's, not the case's — the case's

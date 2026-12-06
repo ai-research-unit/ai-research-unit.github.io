@@ -22,7 +22,7 @@ parent's fifteen masses taken to zero by hand: the term that carried the mass is
 
 ### 2. The classical vacuum is a point
 
-Inside the bounded region $f(U_{\mathrm{dir}})=\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}>0$ on the cone, so
+Inside the bounded region $f(\mathsf U_{\mathrm{dir}})=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}>0$ on the cone, so
 $V_{0}=\phi^{4}f=0$ only at $\phi=0$. The trace sits at $s=0$ because that is where its potential is lowest; the
 trace condition is a consequence and not a constraint.
 
@@ -36,7 +36,7 @@ vanishes on a manifold, and that manifold is the case's flat direction.
 At $\lambda_{1}<0$, $\lambda_{2}=\lvert\lambda_{1}\rvert$,
 
 $$
-V_{0}=\lvert\lambda_{1}\rvert\phi^{4}\bigl(1-\operatorname{tr}U_{\mathrm{dir}}^{4}\bigr)\ge0,
+V_{0}=\lvert\lambda_{1}\rvert\phi^{4}\bigl(1-\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\bigr)\ge0,
 $$
 
 with equality exactly on the rank-one directions:
@@ -54,7 +54,7 @@ dimensions — flat by tuning, not by symmetry.
 At $\lambda_{1}>0$, $\lambda_{2}=\tfrac14\lambda_{1}$,
 
 $$
-V_{0}=\lambda_{1}\phi^{4}\Bigl(\operatorname{tr}U_{\mathrm{dir}}^{4}-\tfrac14\Bigr)\ge0,
+V_{0}=\lambda_{1}\phi^{4}\Bigl(\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}-\tfrac14\Bigr)\ge0,
 $$
 
 zero exactly at the even splits: $\mathcal M_{E}=\{c\,UEU^{\dagger}\}$, $\dim=1+8=9$. The Hessian at $E$ gives

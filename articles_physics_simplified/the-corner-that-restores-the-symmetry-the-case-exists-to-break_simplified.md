@@ -30,7 +30,7 @@ is why the corner's behaviour is a consequence of the double deletion and not of
    dependence, not the theory.
 
 3. **Everything the case computes is a loop object.** The condensate $\phi_{*}$ from $\partial_{\phi}V_{\mathrm{eff}}=0$,
-   the direction $U_{\mathrm{dir},*}$ from minimising $f/A+c-\ln A$, the sixteen masses from the Hessian of $V_{\mathrm{eff}}$.
+   the direction $\mathsf U_{\mathrm{dir}}_{*}$ from minimising $f/A+c-\ln A$, the sixteen masses from the Hessian of $V_{\mathrm{eff}}$.
    The limit does not make them small; it makes their equations absent.
 
 4. **The mechanism has one moving part.** Classical symmetry, anomalous scale dependence, spontaneous breaking. The

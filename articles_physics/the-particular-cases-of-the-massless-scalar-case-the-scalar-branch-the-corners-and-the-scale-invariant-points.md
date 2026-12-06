@@ -82,11 +82,11 @@ constants, and $A$ loses its gauge term. The scalar sector is unchanged — sixt
 category.
 
 **With $y'=0$.** The traceless-Yukawa corner: row $11$ deleted, eight rows, one Yukawa structure, and the fermion
-masses are $\phi y\vec u_{i}$ with no trace term. Also a composition.
+masses are $\phi y\,u_{\mathrm{eig},i}$ with no trace term. Also a composition.
 
 **With $y=0$.** The trace-Yukawa corner: row $10$ deleted, the fermions couple only through
-$(y'-\tfrac14 y)\operatorname{tr}U_{\mathrm{dir}}$, i.e. $U_{\mathrm{dir}}$'s trace alone. The direction rule becomes blind to
-$\vec u_{i}$ except through $\operatorname{tr}U_{\mathrm{dir}}$, which flattens the comparison across unitary orbits.
+$(y'-\tfrac14 y)\operatorname{tr}\mathsf U_{\mathrm{dir}}$, i.e. $\mathsf U_{\mathrm{dir}}$'s trace alone. The direction rule becomes blind to
+$u_{\mathrm{eig},i}$ except through $\operatorname{tr}\mathsf U_{\mathrm{dir}}$, which flattens the comparison across unitary orbits.
 
 **With $y=y'=0$.** No Yukawa at all: the fermions decouple, the determinant is $\det(iD\!\!\!/)$, and $A$ loses the
 fermion term. The case's direction rule becomes purely scalar-plus-gauge.

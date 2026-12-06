@@ -24,7 +24,7 @@ case's answer, because the case's answer is an amplitude and a direction, and bo
 | the fifteen | massless | massless |
 | the trace | $4\mu_{s}$ | $4\mu_{s}$ |
 | the amplitude $\phi_{*}$ | undetermined | $\mu e^{-(f+B)/(2A)-1/4}$ |
-| the direction $U_{\mathrm{dir}}$ | undetermined | the maximum of $Ae^{-2(f+B)/A}$ |
+| the direction $\mathsf U_{\mathrm{dir}}$ | undetermined | the maximum of $Ae^{-2(f+B)/A}$ |
 
 **Why the row that matters is the last two.** The first three rows are what the corner keeps, and they are the whole
 of the spectrum. The last two are what it loses, and they are the whole of the case. A reader can check the article's
@@ -48,8 +48,8 @@ is a property of the class of diagrams and not a defect of the model.
    lowest, the second is a nonzero amplitude with a selected direction. The corner loses the second and keeps the
    first, which is why the case survives the limit as a model and not as this model.
 
-4. **Homogeneity makes the amplitude undetermined.** With $V_{\text{tree}}=\phi^{4}f(U_{\mathrm{dir}})$,
-   $\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(U_{\mathrm{dir}})$ vanishes at $\phi=0$ for every direction and nowhere else.
+4. **Homogeneity makes the amplitude undetermined.** With $V_{\text{tree}}=\phi^{4}f(\mathsf U_{\mathrm{dir}})$,
+   $\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(\mathsf U_{\mathrm{dir}})$ vanishes at $\phi=0$ for every direction and nowhere else.
    The stationarity condition is an identity on the zero set and says nothing about $\phi$. A potential homogeneous
    of degree four in the amplitude cannot fix the amplitude; that is dimensional analysis, not a defect.
 

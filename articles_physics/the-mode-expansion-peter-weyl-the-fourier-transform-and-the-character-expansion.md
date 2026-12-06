@@ -75,7 +75,7 @@ Three features of this statement govern everything below. The output is an opera
 
 ## The Abelian Degeneration: the Fourier Transform
 
-Suppose $K$ is abelian. Then every irreducible unitary representation is one-dimensional, so $d_\pi=1$, the operator $(\mathcal F f)(\pi)$ is a scalar, and the index set $\operatorname{Irr}(K)=K^{\vee}$ acquires a group structure: the tensor product of two one-dimensional representations is one-dimensional and irreducible, the product of characters is a character, and the label adds. The scalar is the character, the transform is $f(\chi)=\int_K f\,\overline{\chi}\,dk$, and Peter–Weyl reads: the characters are an orthonormal basis of $L^2(K)$.
+Suppose $K$ is abelian. Then every irreducible unitary representation is one-dimensional, so $d_\pi=1$, the operator $(\mathcal F f)(\pi)$ is a scalar, and the index set $\operatorname{Irr}(K)=K^{\vee}$ acquires a group structure: the tensor product of two one-dimensional representations is one-dimensional and irreducible, the product of characters is a character, and the label adds. The scalar is the character, the transform is $f_{\mathrm{trf}}(\chi)=\int_K f\,\overline{\chi}\,dk$, and Peter–Weyl reads: the characters are an orthonormal basis of $L^2(K)$.
 
 Fourier analysis is exactly this case, and there is nothing else to it. For $K=\mathbb{R}^n$ the characters are $x\mapsto e^{2\pi i\langle\nu,x\rangle}$; for $K=S^1$ they are $e^{2\pi in\theta}$; for a finite abelian group they are the $|K|$ homomorphisms into the roots of unity, and (b) is the discrete Fourier transform with the Wedderburn decomposition of the group algebra. The four standard cases are one theorem.
 
