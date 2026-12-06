@@ -62,7 +62,7 @@ ratio of quartics. Same mechanism, different kind of exponent.
 
 ### 7. What it does not do
 
-It does not choose a direction ($b_{0}$ is a number; the direction is $U_{\mathrm{dir}}$'s), and it does not by itself
+It does not choose a direction ($b_{0}$ is a number; the direction is $\mathsf U_{\mathrm{dir}}$'s), and it does not by itself
 fix the amplitude — that is the minimisation's job.
 
 ### 7. Three steps to the scale

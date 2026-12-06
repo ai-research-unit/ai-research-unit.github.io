@@ -48,7 +48,7 @@ Two devices, agreeing:
 - **Fictitious mass $\epsilon$** on each of the fifteen, with the $\epsilon$-dependence cancelling in
   renormalised quantities.
 - **Differentiation in the background**, which lowers the infrared degree and makes the direction-dependent
-  coefficient $A(U_{\mathrm{dir}})$ finite.
+  coefficient $A(\mathsf U_{\mathrm{dir}})$ finite.
 
 ### 6. What is computed is a shape, not a value
 
@@ -57,7 +57,7 @@ infrared-finite and scheme-finite; the absolute value of $V$ is neither.
 
 ### 7. What the regulator does not do
 
-It does not choose a direction ($A$ depends on $U_{\mathrm{dir}}$), does not fix the scale ($\mu$ is a scheme scale), and
+It does not choose a direction ($A$ depends on $\mathsf U_{\mathrm{dir}}$), does not fix the scale ($\mu$ is a scheme scale), and
 does not change $b_0$.
 
 ### 5. Five divergences, and the one that is missing
@@ -78,7 +78,7 @@ says which scheme it means.
 2. $b_0=34/3$ from unchanged content.
 3. $\beta_{\mu_{\Xi}}\propto\mu_{\Xi}$.
 4. Two infrared devices agree.
-5. $A(U_{\mathrm{dir}})$, $B(U_{\mathrm{dir}})$ finite; $V$ itself not.
+5. $A(\mathsf U_{\mathrm{dir}})$, $B(\mathsf U_{\mathrm{dir}})$ finite; $V$ itself not.
 6. No counterterm removes the finite part.
 
 ## One-Sentence Version

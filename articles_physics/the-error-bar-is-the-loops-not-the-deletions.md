@@ -212,7 +212,7 @@ being mistaken for an error on $\mu_{\Xi}$.
 | $\mu_{\Xi}$ | the deleted scalar mass, set to zero |
 | $\mu_{s}$ | the trace mass; the trace sits at $4\mu_{s}$ |
 | $A$, $B$ | the one-loop coefficient and finite part of $V_{\text{eff}}$ |
-| $f(U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}$ |
+| $f(\mathsf U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$ |
 | $\phi_{*}$ | the loop-selected amplitude |
 | $\alpha_{4}$, $b_{0}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$; $34/3$ |
 

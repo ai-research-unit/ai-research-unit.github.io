@@ -78,8 +78,8 @@ $$
 two quartics, no quadratic, no cubic — and therefore no dimensionful coefficient and no scale.
 
 **Boundedness, stated correctly.** The quartic is not the traceless one: the trace direction is a field and the
-condition must hold on the whole space. Writing $\Xi=\phi U_{\mathrm{dir}}$ with $\operatorname{tr}U_{\mathrm{dir}}^{2}=1$, the
-invariant $\operatorname{tr}U_{\mathrm{dir}}^{4}$ ranges over $[\tfrac14,1]$ — the minimum at the identity-type directions
+condition must hold on the whole space. Writing $\Xi=\phi\mathsf U_{\mathrm{dir}}$ with $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$, the
+invariant $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ ranges over $[\tfrac14,1]$ — the minimum at the identity-type directions
 such as the even split $\operatorname{diag}(1,1,-1,-1)/2$, the maximum at the rank-one directions
 $|\psi\rangle\langle\psi|$. So boundedness below requires $\lambda_{1}t+\lambda_{2}\ge0$ for every
 $t\in[\tfrac14,1]$, i.e.
@@ -250,7 +250,7 @@ four times; a paper that mixes the two will report $92/3\lambda_{1}^{2}$ where t
 $269/12\lambda_{1}^{2}$, and both numbers are "right" in their own bookkeeping. The article fixes the canonical
 one and states it once.
 
-**The identity check.** At $U_{\mathrm{dir}}=\tfrac12\mathbb 1$ the Hessian is proportional to the unit matrix,
+**The identity check.** At $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ the Hessian is proportional to the unit matrix,
 $H=\tfrac32\lambda_{1}\mathbb 1$ over the fifteen and the same over the trace, so
 $\operatorname{tr}H^{2}=16\cdot\tfrac94\lambda_{1}^{2}=36\lambda_{1}^{2}$ and
 $A=36\lambda_{1}^{2}/64\pi^{2}=0.0570\lambda_{1}^{2}$. That single number is the corpus's calibration of the
@@ -304,7 +304,7 @@ bounded region.
 | $F_{\mu\nu}$ | $\partial_{\mu}A_{\nu}-\partial_{\nu}A_{\mu}-ig_{4}[A_{\mu},A_{\nu}]$ |
 | $\mathcal L_{\mathrm{gf}}$, $\mathcal L_{\mathrm{gh}}$ | the $-\tfrac{1}{2\zeta}\operatorname{tr}(\partial A)^{2}$ fixing and its ghosts |
 | $\theta_{4}$ | the vacuum angle, no row |
-| $t(U_{\mathrm{dir}})$ | $\operatorname{tr}U_{\mathrm{dir}}^{4}$ at $\operatorname{tr}U_{\mathrm{dir}}^{2}=1$, ranging over $[\tfrac14,1]$ (over $[\tfrac14,\tfrac{7}{12}]$ on the traceless hyperplane) |
+| $t(\mathsf U_{\mathrm{dir}})$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ at $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$, ranging over $[\tfrac14,1]$ (over $[\tfrac14,\tfrac{7}{12}]$ on the traceless hyperplane) |
 
 ## Further Reading
 

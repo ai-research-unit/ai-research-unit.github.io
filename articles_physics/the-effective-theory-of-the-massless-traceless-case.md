@@ -11,14 +11,14 @@ can do both. Which direction does it choose, and in what sense is a direction ch
 **The answer.**
 
 $$
-\boxed{\;V_{\text{eff}}(\phi U_{\mathrm{dir}})=\phi^{4}\Bigl[f(U_{\mathrm{dir}})+A(U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(U_{\mathrm{dir}})\Bigr],\quad
+\boxed{\;V_{\text{eff}}(\phi\mathsf U_{\mathrm{dir}})=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],\quad
 \phi_{*}^{4}=\mu^{4}e^{-2(f+B)/A-1},\quad
 \text{the orbit maximises }A\,e^{-2(f+B)/A};\ \text{the point on the orbit is a rotation.}\;}
 $$
 
 **The three statements.** First, the one-loop potential is a sum of four determinants — the sixteen scalars, the
 fifteen connections with their ghosts, and the eight Weyl fields — and in a background it is a function of the
-direction through two invariants only, $\operatorname{tr}U_{\mathrm{dir}}^{4}$ and the Hessian's spectrum. Second, the
+direction through two invariants only, $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ and the Hessian's spectrum. Second, the
 vacuum is selected in two steps that must be kept apart: the *orbit* of the direction is chosen by maximising
 $A e^{-2(f+B)/A}$, and the *point* on the orbit is not chosen at all, because $V_{\text{eff}}$ is
 $\mathrm{SU}(4)$-invariant and every point of an orbit is the same physics rotated. Third, the radial scale is
@@ -41,7 +41,7 @@ background:
 | --- | --- | --- | --- | --- |
 | sixteen scalars | $\det(-D^{2}+H)^{-1/2}$ | $+1$ | $\tfrac32$ | $+\operatorname{tr}H^{2}$ |
 | fifteen connections + fixing + ghosts | $\det(\Delta_{1})^{-1/2}\det(\Delta_{\mathrm{gh}})$ | $+3$ | $\tfrac56$ | $+3g_{4}^{4}\sum w_{a}^{2}$ |
-| eight Weyl fields | $\det(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1)^{+1}$ | $-4$ | $\tfrac32$ | $-4y^{4}\operatorname{tr}U_{\mathrm{dir}}^{4}$ |
+| eight Weyl fields | $\det(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1)^{+1}$ | $-4$ | $\tfrac32$ | $-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ |
 
 **Why three and not four.** The connection's determinant has four polarisations before the fixing and the ghost
 determinant removes the longitudinal one, leaving three with the constant $\tfrac56$ — the would-be Goldstones
@@ -56,20 +56,20 @@ kept for completeness.
 **The result.** With $H$ the fifteen's mass-squared matrix at $\phi=1$ and $w_{a}$ the connection eigenvalues,
 
 $$
-A(U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(U_{\mathrm{dir}})+3g_{4}^{4}\sum_{a}w_{a}^{2}(U_{\mathrm{dir}})-4y^{4}\operatorname{tr}U_{\mathrm{dir}}^{4}\Bigr),
+A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\mathsf U_{\mathrm{dir}})+3g_{4}^{4}\sum_{a}w_{a}^{2}(\mathsf U_{\mathrm{dir}})-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\Bigr),
 $$
 
 $$
-B(U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\sum_{i}h_{i}^{2}\ln h_{i}
+B(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\sum_{i}h_{i}^{2}\ln h_{i}
 +3g_{4}^{4}\sum_{a}w_{a}^{2}\ln\bigl(g_{4}^{2}w_{a}\bigr)
--4y^{4}\operatorname{tr}U_{\mathrm{dir}}^{4}\ln\bigl(y^{2}\lambda^{2}\bigr)\Bigr)-\frac{3}{2}A,
+-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\ln\bigl(y^{2}\lambda^{2}\bigr)\Bigr)-\frac{3}{2}A,
 $$
 
 up to the scheme's constants collected in $-\tfrac32A$.
 
 ## The Rule
 
-**The minimisation.** $V_{\text{eff}}$ is a function of $\phi$ and of $U_{\mathrm{dir}}$. For fixed $U_{\mathrm{dir}}$ the $\phi$
+**The minimisation.** $V_{\text{eff}}$ is a function of $\phi$ and of $\mathsf U_{\mathrm{dir}}$. For fixed $\mathsf U_{\mathrm{dir}}$ the $\phi$
 minimum is at
 
 $$
@@ -83,7 +83,7 @@ $$
 So the depth is $-\tfrac12A\mu^{4}e^{-1}e^{-2(f+B)/A}$, and the direction is selected by
 
 $$
-\boxed{\;U_{\mathrm{dir},*}\ \text{maximises}\ A(U_{\mathrm{dir}})\,e^{-2(f(U_{\mathrm{dir}})+B(U_{\mathrm{dir}}))/A(U_{\mathrm{dir}})}.\;}
+\boxed{\;\mathsf U_{\mathrm{dir}}_{*}\ \text{maximises}\ A(\mathsf U_{\mathrm{dir}})\,e^{-2(f(\mathsf U_{\mathrm{dir}})+B(\mathsf U_{\mathrm{dir}}))/A(\mathsf U_{\mathrm{dir}})}.\;}
 $$
 
 **The two limits.** When the exponent's variation dominates — $f$ large compared with $A$ — the rule is
@@ -98,7 +98,7 @@ minimising $f+A\ln+B$, which is a different comparison.
 ## The Direction Comparison
 
 **The two reference directions.** On the traceless hyperplane the invariant's range is
-$\operatorname{tr}U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$, with the ends attained at the even split $E$ and the
+$\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$, with the ends attained at the even split $E$ and the
 one-against-three direction $D$. They are the two reference directions of the corpus, and the comparison below
 is made between them. (Off the hyperplane the range extends to $1$, attained at the rank-one directions, and
 the edge of the bounded cone is where that end matters; it is treated at the end of the section.)
@@ -167,9 +167,9 @@ $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$, an exponential of a ratio of couplings.
 
 **At the edge of the bounded cone the two steps collapse.** The cone is $\lambda_{1}+4\lambda_{2}\ge0$ and
 $\lambda_{1}+\lambda_{2}\ge0$. On its first edge ($\lambda_{1}>0$, $\lambda_{2}=-\tfrac14\lambda_{1}$) the
-potential is $\lambda_{1}\phi^{4}(\operatorname{tr}U_{\mathrm{dir}}^{4}-\tfrac14)$ and vanishes on the even-split orbit; on
+potential is $\lambda_{1}\phi^{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}-\tfrac14)$ and vanishes on the even-split orbit; on
 its second ($\lambda_{1}<0$, $\lambda_{2}=\lvert\lambda_{1}\rvert$) it is
-$\lvert\lambda_{1}\rvert\phi^{4}(1-\operatorname{tr}U_{\mathrm{dir}}^{4})$ and vanishes on the rank-one directions, the
+$\lvert\lambda_{1}\rvert\phi^{4}(1-\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4})$ and vanishes on the rank-one directions, the
 orbit $\{c\lvert\psi\rangle\langle\psi\rvert\}$. Either way the zero set is a single orbit times a scale, and
 $A$ is constant on it by invariance. So the one-loop potential lifts the radial direction and *not* the orbit:
 at leading log the vacuum is the whole of that manifold at $\phi=\phi_{*}$. The orbit is lifted only by moving
@@ -238,11 +238,11 @@ exponentially.
 
 | symbol | meaning |
 | --- | --- |
-| $f(U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}$ |
-| $A(U_{\mathrm{dir}})$, $B(U_{\mathrm{dir}})$ | the logarithm's coefficient and the finite part |
+| $f(\mathsf U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$ |
+| $A(\mathsf U_{\mathrm{dir}})$, $B(\mathsf U_{\mathrm{dir}})$ | the logarithm's coefficient and the finite part |
 | $\phi_{*}$ | the radial minimum |
 | $\mathcal M$ | the zero set at a cone edge, a single orbit times a scale |
-| orbit | the set $\{U U_{\mathrm{dir}} U^{\dagger}\}$ at fixed $U_{\mathrm{dir}}$ |
+| orbit | the set $\{U\mathsf U_{\mathrm{dir}} U^{\dagger}\}$ at fixed $\mathsf U_{\mathrm{dir}}$ |
 
 ## Further Reading
 

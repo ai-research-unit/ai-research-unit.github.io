@@ -1,4 +1,4 @@
-# __The One-Loop Coefficient of the Massless-Traceless Case: $A(U_{\mathrm{dir}})$ and the Three Computations It Is Confused With (simplified)__
+# __The One-Loop Coefficient of the Massless-Traceless Case: $A(\mathsf U_{\mathrm{dir}})$ and the Three Computations It Is Confused With (simplified)__
 
 ----> <a href="../articles_physics/the-one-loop-coefficient-of-the-massless-traceless-case.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
@@ -6,7 +6,7 @@
 **Claim.** The coefficient of $\phi^{4}\ln(\phi^{2}/\mu^{2})$ is
 
 $$
-A(U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4y^{4}\operatorname{tr}U_{\mathrm{dir}}^{4}\Bigr),
+A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}+3g_{4}^{4}\sum_{a}w_{a}^{2}-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\Bigr),
 $$
 
 a sum of three sectors' fourth powers of masses. It is not $0.0570\lambda_{1}^{2}$ (a ceiling), not the
@@ -20,7 +20,7 @@ direction rule, and not the spectrum at the minimum — three different computat
 |---|---|---|---|
 | fifteen scalars | $+1$ | $h_{i}$ | $+\operatorname{tr}H^{2}$ |
 | fifteen connections | $+3$ | $g_{4}^{2}w_{a}$ | $+3g_{4}^{4}\sum w_{a}^{2}$ |
-| four Dirac | $-4$ | $y^{2}\lambda_{i}^{2}$ | $-4y^{4}\operatorname{tr}U_{\mathrm{dir}}^{4}$ |
+| four Dirac | $-4$ | $y^{2}\lambda_{i}^{2}$ | $-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ |
 
 ### 2. The Hessian's fourth powers
 
@@ -42,7 +42,7 @@ At $D$: six at $\tfrac43$, nine at $0$. At $E$: eight at $1$, seven at $0$. So
 
 $$
 \sum w_{a}^{2}\big|_{D}=\tfrac{32}{3},\qquad \sum w_{a}^{2}\big|_{E}=8,
-\qquad \sum w_{a}=2\bigl(4-(\operatorname{tr}U_{\mathrm{dir}})^{2}\bigr)=8 \ \text{at every traceless }U_{\mathrm{dir}} .
+\qquad \sum w_{a}=2\bigl(4-(\operatorname{tr}\mathsf U_{\mathrm{dir}})^{2}\bigr)=8 \ \text{at every traceless }\mathsf U_{\mathrm{dir}} .
 $$
 
 Only the sum of squares is direction-dependent, and it is larger at $D$: six broken generators against eight,
@@ -68,7 +68,7 @@ scalar bracket plus $\tfrac43y^{4}$ — at $g_{4}=0.854$ that is $4.25$ against 
 
 ### 5. The three computations, kept apart
 
-- **$0.0570\lambda_{1}^{2}$** is $A$ at $U_{\mathrm{dir}}=\tfrac12\mathbb 1$: sixteen degenerate masses
+- **$0.0570\lambda_{1}^{2}$** is $A$ at $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$: sixteen degenerate masses
   $\tfrac32\lambda_{1}\phi^{2}$, no gauge term, no direction. It is three times a doublet's
   $3\lambda^{2}/16\pi^{2}$, and it is a ceiling.
 - **The direction rule** maximises $A e^{-2(f+B)/A}$: a comparison of $A$ across directions against $f$.

@@ -35,7 +35,7 @@ $V_{\mathrm{eff}}$.
    the second deletion removes the last component that had a Compton wavelength.
 
 4. **At the minimum the numerator is a loop output.** The masses are eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at
-   $\phi_{*}U_{\mathrm{dir},*}$, so $\varepsilon_{\mathrm{ad}}$ exists only after the loop has been computed — the corner consumes the
+   $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$, so $\varepsilon_{\mathrm{ad}}$ exists only after the loop has been computed — the corner consumes the
    answer instead of organising the calculation.
 
 5. **The ordering statement.** A small parameter can be used after the dynamics are solved, but it cannot be used to

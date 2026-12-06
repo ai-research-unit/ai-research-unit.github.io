@@ -107,7 +107,7 @@ case has no mass to put in it.
 ## The Numerator at the Minimum
 
 **The masses come back.** At the one-loop minimum the sixteen masses are the eigenvalues of the Hessian of
-$V_{\mathrm{eff}}$ at $\phi_{*}U_{\mathrm{dir},*}$, and they are proportional to $\phi_{*}$, the generated scale. So
+$V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$, and they are proportional to $\phi_{*}$, the generated scale. So
 $\bar\lambda_{C}$ exists for every component, and $\varepsilon_{\mathrm{ad}}$ is a number again: $\frac{h}{4\pi^{2} m_{i}c\lambda}$ for the
 mode $i$.
 
@@ -181,7 +181,7 @@ fixes the comparison with the massless-traceless sibling, where exactly one comp
 | $\bar\lambda_{C}$ | $\frac{h}{4\pi^{2} mc}$, the reduced Compton wavelength |
 | $\lambda$ | the probe's wavelength, the process's |
 | $\gamma,\beta$ | the boost data of a mode with a rest frame |
-| $m_{i}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}U_{\mathrm{dir},*}$ |
+| $m_{i}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ |
 | $\phi_{*}$ | the generated amplitude, the only scale in the phase |
 
 ## Further Reading

@@ -92,7 +92,7 @@ The Fock representation is built from a vacuum vector $|0\rangle$ and the creati
 
 $$
 |k_1,\dots,k_n\rangle
-=a_{\mathrm{fop},k_1}^\dagger\cdots a_{\mathrm{fop},k_n}^\dagger|0\rangle .
+=a_{\mathrm{fop},k_1}^\dagger\cdots\,a_{\mathrm{fop},k_n}^\dagger|0\rangle .
 $$
 
 The states are the $n$-particle states. The representation is irreducible, and it is the free field's.

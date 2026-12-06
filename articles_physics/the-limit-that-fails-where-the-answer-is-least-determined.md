@@ -60,12 +60,12 @@ is what allows them to be the whole answer.
 
 ## The Parameter at the Minimum
 
-**What exists there.** At $\phi_{*}U_{\mathrm{dir},*}$ the sixteen masses are the eigenvalues of $\partial^{2}V_{\mathrm{eff}}$,
+**What exists there.** At $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ the sixteen masses are the eigenvalues of $\partial^{2}V_{\mathrm{eff}}$,
 and they are non-zero: the one-loop logarithm adds $2A$ to every diagonal entry and the direction dependence of $c$
 adds off-diagonal structure, so the exact degeneracy of the tree is lifted. The ratio exists, and the corner can be
 applied.
 
-**Why the point is not "where the case is defined".** The case's numbers — $\phi_{*}$, $U_{\mathrm{dir},*}$, the spectrum —
+**Why the point is not "where the case is defined".** The case's numbers — $\phi_{*}$, $\mathsf U_{\mathrm{dir}}_{*}$, the spectrum —
 are computed at $\rho\neq0$, at the minimum. The article's guard is that the flat directions are not the case's
 definition; they are the tree's degeneracy, and the case's answer lives away from them.
 
@@ -145,7 +145,7 @@ at $\rho=0$" would suggest.
 ## What the Corner Still Licenses
 
 **The constant-background result.** The corner is what licenses using a Hessian computed at constant background as the
-whole answer. The corpus's own coefficient is such a result: at $U_{\mathrm{dir}}=\tfrac12\mathbb 1$ on the
+whole answer. The corpus's own coefficient is such a result: at $\mathsf U_{\mathrm{dir}}=\tfrac12\mathbb 1$ on the
 $\lambda_{2}=\lambda_{3}=\lambda_{4}=0$ slice, all sixteen tree eigenvalues equal $\tfrac32\lambda_{1}$, so
 $\operatorname{tr}H^{2}=36\lambda_{1}^{2}$ and
 
@@ -158,7 +158,7 @@ background. It is exact in the derivative expansion's zeroth order, and its use 
 $Z(\rho)$ terms and the higher-derivative corrections are dropped. So the corner's availability at the identity — where
 the sixteen masses are all $\tfrac32\lambda_{1}$ and non-zero — is what makes the number usable.
 
-**What the number is not.** It is one entry of $A(U_{\mathrm{dir}})$, not $A$ itself; it does not minimise, does not include the
+**What the number is not.** It is one entry of $A(\mathsf U_{\mathrm{dir}})$, not $A$ itself; it does not minimise, does not include the
 trace quartics, and produces no $v$. The corner licenses the constant-background reading of it, not a vacuum.
 
 **The guard, in one sentence.** The corner is not undefined "exactly where the case is defined": the case's numbers are
@@ -182,7 +182,7 @@ constant-background coefficient is exactly the kind of object the corner is need
 | $m^{2}$ | a mass squared of the spectrum, the ratio's denominator |
 | $V(\rho)$, $Z(\rho)$ | the potential and the coefficient of $(\partial\rho)^{2}$ |
 | $H$ | the tree scalar Hessian at $\phi=1$ |
-| $U_{\mathrm{dir},*}$ | the selected direction at the one-loop minimum |
+| $\mathsf U_{\mathrm{dir}}_{*}$ | the selected direction at the one-loop minimum |
 | $A$ | the one-loop coefficient over $64\pi^{2}$ |
 
 ## Further Reading

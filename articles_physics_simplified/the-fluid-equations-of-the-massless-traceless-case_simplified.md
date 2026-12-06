@@ -61,16 +61,16 @@ the flat direction in the chart's language.
 ### 5. The chart's content
 
 $$
-\varepsilon=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{U_{\mathrm{dir}}}^{2}+V,\qquad
-p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{U_{\mathrm{dir}}}^{2}-V,\qquad
-\rho_{a}=\phi^{2}\operatorname{tr}\bigl(U_{\mathrm{dir}}[t_{a},\dot{U_{\mathrm{dir}}}]\bigr).
+\varepsilon=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}+V,\qquad
+p=\tfrac12\dot\phi^{2}+\tfrac12\phi^{2}\operatorname{tr}\dot{\mathsf U_{\mathrm{dir}}}^{2}-V,\qquad
+\rho_{a}=\phi^{2}\operatorname{tr}\bigl(\mathsf U_{\mathrm{dir}}[t_{a},\dot{\mathsf U_{\mathrm{dir}}}]\bigr).
 $$
 
 Amplitude and direction carry separate kinetic energies; the charge is the direction's angular momentum.
 
 ### 6. The frequency
 
-$\omega^{2}=\tfrac12M(U_{\mathrm{dir}})\phi^{2}$: proportional to the amplitude, so the period grows as $1/\phi$. At the
+$\omega^{2}=\tfrac12M(\mathsf U_{\mathrm{dir}})\phi^{2}$: proportional to the amplitude, so the period grows as $1/\phi$. At the
 identity $\omega^{2}=\tfrac32\lambda_{1}\phi^{2}$; at $D$ a different curvature that depends on
 $\lambda_{1},\lambda_{2}$; on an edge zero, and the "oscillation" is a drift.
 

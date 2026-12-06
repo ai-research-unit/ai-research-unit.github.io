@@ -104,11 +104,11 @@ fluid's way of saying that the $\mathbf{15}\oplus\mathbf{1}$ split is a represen
 split.
 
 **The amplitude correction.** The quartic terms make the frequency amplitude-dependent. Along a direction
-$U_{\mathrm{dir}}$ the potential is $V=\tfrac12\mu_{\Xi}\phi^{2}+f(U_{\mathrm{dir}})\phi^{4}$ with $f$ the bracket of *The Field
+$\mathsf U_{\mathrm{dir}}$ the potential is $V=\tfrac12\mu_{\Xi}\phi^{2}+f(\mathsf U_{\mathrm{dir}})\phi^{4}$ with $f$ the bracket of *The Field
 Equation*, so the curvature at amplitude $\phi_{0}$ is
 
 $$
-\omega^{2}(\phi_{0})=\mu_{\Xi}+12f(U_{\mathrm{dir}})\,\phi_{0}^{2},
+\omega^{2}(\phi_{0})=\mu_{\Xi}+12f(\mathsf U_{\mathrm{dir}})\,\phi_{0}^{2},
 $$
 
 a coefficient that is a quartic polynomial in the direction and vanishes nowhere on the boundedness cone. So
@@ -165,7 +165,7 @@ $\phi^{3}$ in the amplitude. A fluid displaced by $\phi_{0}$ and released theref
 $\omega^{2}=\mu_{\Xi}+O(\phi_{0}^{2})$ with no $O(\phi_{0})$ correction in the frequency.
 
 **Why this is a check on the frequency formula.** The curvature at amplitude $\phi_{0}$ is
-$\mu_{\Xi}+12f(U_{\mathrm{dir}})\phi_{0}^{2}$, and the absence of a linear term is the same statement as the absence of
+$\mu_{\Xi}+12f(\mathsf U_{\mathrm{dir}})\phi_{0}^{2}$, and the absence of a linear term is the same statement as the absence of
 the cubic vertex. A reader who computed a term linear in $\phi_{0}$ would have found either an odd term in the
 potential or an error.
 

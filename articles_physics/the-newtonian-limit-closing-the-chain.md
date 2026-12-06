@@ -162,10 +162,10 @@ $$
 \qquad
 \tilde E_{\Phi,\theta}=r\,\vec e_\theta,
 \qquad
-\tilde E_{\Phi,\theta_{\mathrm{azm}}}=r\sin\theta\,\vec e_{\theta_{\mathrm{azm}}},
+\tilde E_{\Phi,\theta_{\mathrm{azm}}}=r\sin\theta\,\vec e_{\mathrm{frm},\theta_{\mathrm{azm}}},
 $$
 
-with $\vec e_r,\vec e_\theta,\vec e_{\theta_{\mathrm{azm}}}$ the unit vectors of the spherical frame expanded in $\vec e_x,\vec e_y,\vec e_z$ by the ordinary rotation. The Gram matrix is $\mathrm{diag}\big(-f^{2},\,1/f^{2},\,r^{2},\,r^{2}\sin^{2}\theta\big)$, and the point of writing it is that the radial leg is *free*: it is $1/f$, not $f$, and the freedom is exactly the one the parent article identifies as the difference between a metric class that can hold a vacuum solution and one that cannot.
+with $\vec e_r,\vec e_\theta,\vec e_{\mathrm{frm},\theta_{\mathrm{azm}}}$ the unit vectors of the spherical frame expanded in $\vec e_x,\vec e_y,\vec e_z$ by the ordinary rotation. The Gram matrix is $\mathrm{diag}\big(-f^{2},\,1/f^{2},\,r^{2},\,r^{2}\sin^{2}\theta\big)$, and the point of writing it is that the radial leg is *free*: it is $1/f$, not $f$, and the freedom is exactly the one the parent article identifies as the difference between a metric class that can hold a vacuum solution and one that cannot.
 
 **The check.** The exact frame was evaluated at $r=3r_{s}$ and $r=10r_{s}$ with $\theta=0.9$, $\theta_{\mathrm{azm}}=1.3$. The diagonal entries reproduce $-f^{2}$, $1/f^{2}$ and $r^{2}$ to machine precision, and the largest off-diagonal entry at $r=10r_{s}$ is $3.5\times10^{-8}$ against $g_{\theta\theta}=8.7\times10^{8}$ — a relative $4\times10^{-17}$, which is the round-off of the arithmetic and not a residual of the frame.
 

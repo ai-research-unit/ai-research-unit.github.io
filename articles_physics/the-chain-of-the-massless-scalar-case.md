@@ -159,7 +159,7 @@ couplings, and every internal scalar line contributes $1/k^{2}$. With no mass in
 dimensionful objects are the external momenta and $\mu$, so each diagram is a homogeneous function of them, and
 the whole series reorganises into powers of the quartics times logarithms of dimensionless ratios.
 
-**The consequence for the coefficient.** The one-loop coefficient $A(U_{\mathrm{dir}})$ is a sum of squares of the
+**The consequence for the coefficient.** The one-loop coefficient $A(\mathsf U_{\mathrm{dir}})$ is a sum of squares of the
 couplings — $\operatorname{tr}H^{2}$, $g_{4}^{4}\sum w^{2}$, $y^{4}$ — and not a sum of masses. That is the
 structural statement the coefficient article takes as its starting point: the case's one-loop coefficient is
 quadratic in the couplings because there is no mass to make it linear.
@@ -172,7 +172,7 @@ that both are present and that the split between them is the subject of the effe
 
 It does not re-derive the generating functional, the source roster or the connected functional, which are the
 parent's. It does not regulate the determinants or perform the subtraction, which is the regulator article's. It
-does not evaluate $A(U_{\mathrm{dir}})$ or minimise the potential, which is the effective-theory article's. It does not
+does not evaluate $A(\mathsf U_{\mathrm{dir}})$ or minimise the potential, which is the effective-theory article's. It does not
 choose between a mass regulator and a momentum cutoff: it states that either makes the Gaussian finite and
 leaves the choice to the article that does the sum.
 

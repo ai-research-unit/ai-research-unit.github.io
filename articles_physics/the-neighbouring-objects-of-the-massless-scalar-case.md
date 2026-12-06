@@ -64,7 +64,7 @@ because a free theory has no anomaly-driven generation and no direction to choos
 **The force-free case.** $g_{4}=0$: the full potential, the quartics, the Yukawas, and no gauge interaction. It is
 not this case because $A$ loses its gauge term and the direction rule is purely scalar-plus-Yukawa.
 
-**The traceless-Yukawa case.** $y'=0$: the trace row absent, the fermion masses $\phi y\vec u_{i}$. It is not this
+**The traceless-Yukawa case.** $y'=0$: the trace row absent, the fermion masses $\phi y\,u_{\mathrm{eig},i}$. It is not this
 case because the fermion sector's trace contribution to $A$ is gone.
 
 **The broken vacuum, below $M_{\mathrm{VR}}$.** $\langle\Xi\rangle=vD$ and a mass spectrum, with $v$ an input. It is
@@ -112,7 +112,7 @@ and lifted at one loop.
 - **A symmetry-protected flat direction is not lifted by the potential.** Its curvature is zero at every order, and
   a mass can only come from a symmetry-breaking sector. The case's sixteen are lifted by their own quartics at one
   loop, which is the signature of tuning.
-- **A tuned flat direction has a calculable lifting.** $A(U_{\mathrm{dir}})$ and $B(U_{\mathrm{dir}})$ are the lifting, and they are what
+- **A tuned flat direction has a calculable lifting.** $A(\mathsf U_{\mathrm{dir}})$ and $B(\mathsf U_{\mathrm{dir}})$ are the lifting, and they are what
   this category computes.
 - **A symmetry-protected direction has an exact modulus.** The case has none: its modulus is lifted, and the scale
   of the lifting is the scale of the vacuum.
@@ -154,7 +154,7 @@ line each rather than elaborating: a shared phrase is not a shared mechanism.
 ## The Open Question
 
 **What the case does not answer.** Which direction the one-loop potential selects, and at what scale, is the
-effective-theory article's computation: it requires evaluating $f(U_{\mathrm{dir}})$, $A(U_{\mathrm{dir}})$ and $B(U_{\mathrm{dir}})$ on the
+effective-theory article's computation: it requires evaluating $f(\mathsf U_{\mathrm{dir}})$, $A(\mathsf U_{\mathrm{dir}})$ and $B(\mathsf U_{\mathrm{dir}})$ on the
 bounded cone and comparing $A\phi_{*}^{4}$. The case's deletions do not determine the answer, and the article says
 so rather than implying a preferred direction.
 

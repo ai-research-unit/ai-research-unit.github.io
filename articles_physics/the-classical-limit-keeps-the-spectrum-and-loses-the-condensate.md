@@ -62,16 +62,16 @@ formula the classical limit cannot reach either.
 
 **The guard, first.** The tree theory has a vacuum. The solutions article's box lists it among the solutions:
 fifteen plane waves at $k^{2}=0$, one at $k^{2}+4\mu_{s}=0$, and one classical vacuum $\Xi=0$. Inside the bounded
-cone the only constant solution of the potential is the origin, $V_{0}=\phi^{4}f(U_{\mathrm{dir}})=0$ if and only if
+cone the only constant solution of the potential is the origin, $V_{0}=\phi^{4}f(\mathsf U_{\mathrm{dir}})=0$ if and only if
 $\phi=0$, so the symmetry is unbroken there. What the tree theory lacks is not a vacuum but a **condensate**: a
 nonzero amplitude, a selected direction, and a scale at which the symmetry is realized differently.
 
-**Why the tree cannot choose an amplitude.** Write the tree potential as $V_{\text{tree}}=\phi^{4}f(U_{\mathrm{dir}})$ with
-$f=\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}$ and $\phi$ the amplitude. Along a fixed direction the
+**Why the tree cannot choose an amplitude.** Write the tree potential as $V_{\text{tree}}=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ with
+$f=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$ and $\phi$ the amplitude. Along a fixed direction the
 potential is a pure quartic, so
 
 $$
-\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(U_{\mathrm{dir}}),
+\partial_{\phi}V_{\text{tree}}=4\phi^{3}f(\mathsf U_{\mathrm{dir}}),
 $$
 
 which vanishes at $\phi=0$ for every direction and vanishes nowhere else inside the cone. The stationarity condition
@@ -80,7 +80,7 @@ homogeneous of degree four in the amplitude cannot fix the amplitude; that is di
 the computation. The tree theory's vacuum is a point because the potential is lowest there, and the point carries
 $\phi=0$, which is the one amplitude at which every scalar mass vanishes.
 
-**Why the tree cannot choose a direction either.** Every direction $U_{\mathrm{dir}}$ costs the same at $\phi=0$, because
+**Why the tree cannot choose a direction either.** Every direction $\mathsf U_{\mathrm{dir}}$ costs the same at $\phi=0$, because
 every direction costs zero. The statement is stronger than degeneracy: at the origin the potential has no direction
 dependence at all, so the question "which direction" has no referent. The tree Hessian in the fifteen traceless
 directions is zero, and the zero is what the homogeneous limit will later find undefined.
@@ -105,7 +105,7 @@ who calls them loop objects has attributed to the logarithm what belongs to a tu
 **The one-loop potential.** The effective theory's formula is
 
 $$
-V_{\text{eff}}(\phi U_{\mathrm{dir}})=\phi^{4}\Bigl[f(U_{\mathrm{dir}})+A(U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(U_{\mathrm{dir}})\Bigr],
+V_{\text{eff}}(\phi\mathsf U_{\mathrm{dir}})=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],
 $$
 
 with $A$ the sum of the four determinants' coefficients and $B$ its finite partner. The logarithm is what breaks the
@@ -125,7 +125,7 @@ $$
 The amplitude is an exponential of a ratio of couplings. That is the object the classical limit deletes, and it is
 not a small correction to anything classical: at tree level there is no equation for $\phi$ to correct.
 
-**The selection in two steps.** The orbit is chosen by maximising $A(U_{\mathrm{dir}})e^{-2(f(U_{\mathrm{dir}})+B(U_{\mathrm{dir}}))/A(U_{\mathrm{dir}})}$;
+**The selection in two steps.** The orbit is chosen by maximising $A(\mathsf U_{\mathrm{dir}})e^{-2(f(\mathsf U_{\mathrm{dir}})+B(\mathsf U_{\mathrm{dir}}))/A(\mathsf U_{\mathrm{dir}})}$;
 the point on the orbit is not chosen at all, because $V_{\text{eff}}$ is $\mathrm{SU}(4)$-invariant and every point
 of an orbit is the same physics rotated. Both steps are loop statements. At tree level the first reduces to
 minimising $f$, which at the origin is a comparison of zeros, and the second has no orbit to be a point of.
@@ -207,9 +207,9 @@ the loop condensate. It adds no number, because the corner has none.
 
 | symbol | meaning |
 |---|---|
-| $\Xi=t\mathbb 1+\Xi_{0}$; $\phi$, $U_{\mathrm{dir}}$ | the scalar; the amplitude and direction, $\Xi=\phi U_{\mathrm{dir}}$ |
+| $\Xi=t\mathbb 1+\Xi_{0}$; $\phi$, $\mathsf U_{\mathrm{dir}}$ | the scalar; the amplitude and direction, $\Xi=\phi\mathsf U_{\mathrm{dir}}$ |
 | $\mu_{\Xi}$, $\mu_{s}$ | the deleted scalar mass, zero here; the trace mass, $4\mu_{s}$ at the trace |
-| $f(U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}$, the quartic shape |
+| $f(\mathsf U_{\mathrm{dir}})$ | $\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$, the quartic shape |
 | $A$, $B$ | the one-loop coefficient and finite part |
 | $\phi_{*}$ | the loop-selected amplitude, $\phi_{*}^{4}=\mu^{4}e^{-1-2(f+B)/A}$ |
 | $\alpha_{4}$, $b_{0}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$; $34/3$ |

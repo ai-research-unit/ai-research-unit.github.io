@@ -63,7 +63,7 @@ term the case does not have.
 ## The Constant Solutions
 
 **Inside the bounded region.** Take $\Xi$ constant and traceless. The potential is
-$V_{0}=\phi^{4}f(U_{\mathrm{dir}})$ with $f=\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2}$, and $f>0$ everywhere on
+$V_{0}=\phi^{4}f(\mathsf U_{\mathrm{dir}})$ with $f=\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$, and $f>0$ everywhere on
 the cone when $\lambda_{2}$ exceeds the bound. So
 
 $$
@@ -80,18 +80,18 @@ sits at the origin because that is where its potential is lowest, and its mass t
 
 ## The Two Edges of the Bounded Cone and the Flat Manifolds
 
-**The cone.** $V_{0}=\phi^{4}(\lambda_{1}\operatorname{tr}U_{\mathrm{dir}}^{4}+\lambda_{2})$ with
-$\operatorname{tr}U_{\mathrm{dir}}^{4}\in[\tfrac14,1]$, so it is bounded below exactly on
+**The cone.** $V_{0}=\phi^{4}(\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2})$ with
+$\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\in[\tfrac14,1]$, so it is bounded below exactly on
 $\lambda_{1}+4\lambda_{2}\ge0$ and $\lambda_{1}+\lambda_{2}\ge0$. On an edge it is non-negative and vanishes on a
 manifold: that manifold is the case's flat direction, and it exists only on the edge.
 
 **The negative edge.** Let $\lambda_{1}<0$ and $\lambda_{2}=\lvert\lambda_{1}\rvert$. Then
 
 $$
-V_{0}=\lvert\lambda_{1}\rvert\,\phi^{4}\bigl(1-\operatorname{tr}U_{\mathrm{dir}}^{4}\bigr)\ge0,
+V_{0}=\lvert\lambda_{1}\rvert\,\phi^{4}\bigl(1-\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\bigr)\ge0,
 $$
 
-with equality exactly when $\operatorname{tr}U_{\mathrm{dir}}^{4}=1$, i.e. for the rank-one directions $U_{\mathrm{dir}}=\lvert\psi\rangle\langle\psi\rvert$.
+with equality exactly when $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=1$, i.e. for the rank-one directions $\mathsf U_{\mathrm{dir}}=\lvert\psi\rangle\langle\psi\rvert$.
 So the zero set is the product of the rank-one orbit with the scale:
 
 $$
@@ -102,7 +102,7 @@ $$
 
 whose stabiliser is $S(\mathrm{U}(3)\times\mathrm{U}(1))$ — the one-against-three pattern.
 
-**The check that the dimension is right.** At $U_{\mathrm{dir}}=\operatorname{diag}(1,0,0,0)$ the Hessian is seven zeros
+**The check that the dimension is right.** At $\mathsf U_{\mathrm{dir}}=\operatorname{diag}(1,0,0,0)$ the Hessian is seven zeros
 and nine at $2\lvert\lambda_{1}\rvert$: six orbit directions and one radial. The count of zero modes and the
 dimension of the manifold agree, which is the classical statement of Goldstone's theorem applied to a flat
 manifold that is flat by tuning and not by symmetry.
@@ -110,10 +110,10 @@ manifold that is flat by tuning and not by symmetry.
 **The positive edge.** Let $\lambda_{1}>0$ and $\lambda_{2}=-\tfrac14\lambda_{1}$. Then
 
 $$
-V_{0}=\lambda_{1}\phi^{4}\Bigl(\operatorname{tr}U_{\mathrm{dir}}^{4}-\tfrac14\Bigr)\ge0,
+V_{0}=\lambda_{1}\phi^{4}\Bigl(\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}-\tfrac14\Bigr)\ge0,
 $$
 
-with equality at $\operatorname{tr}U_{\mathrm{dir}}^{4}=\tfrac14$, i.e. at the even splits — the orbit of $E$ — so
+with equality at $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}=\tfrac14$, i.e. at the even splits — the orbit of $E$ — so
 
 $$
 \mathcal M_{E}=\bigl\{\,c\,U E\,U^{\dagger}\,\bigr\},
@@ -204,7 +204,7 @@ $\Xi_{0}$ exhibits $\Xi_{0}^{4}$ as a combination of $\Xi_{0}^{2}$ and $\Xi_{0}$
 degree at most two and the eigenvalues take at most two values. There are then exactly two patterns,
 distinguished by their multiplicities:
 
-| pattern | eigenvalues | the orbit | $\dim$ of the orbit | $\operatorname{tr}U_{\mathrm{dir}}^{4}$ |
+| pattern | eigenvalues | the orbit | $\dim$ of the orbit | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ |
 | --- | --- | --- | --- | --- |
 | one against three | $(-3,1,1,1)/\sqrt{12}$ | $\mathbb{CP}^{3}$-type, stabiliser $S(U(3)\times U(1))$ | $6$ | $\tfrac{7}{12}$ |
 | two against two | $(1,1,-1,-1)/2$ | Grassmannian-type, stabiliser $S(U(2)\times U(2))$ | $8$ | $\tfrac14$ |
@@ -214,15 +214,15 @@ couplings — and the amplitude is a separate question, settled by homogeneity: 
 constant solution with $\phi\neq0$ at all.
 
 **Which pattern is a minimum.** On the hyperplane the potential is
-$(\tfrac{\lambda_{1}}{2}+\lambda_{2})\phi^{4}-4\lambda_{1}\phi^{4}\det U_{\mathrm{dir}}$, so the direction is decided by
-the single term $-4\lambda_{1}\det U_{\mathrm{dir}}$. The determinant is $-\tfrac{1}{48}$ at $D$ and $+\tfrac{1}{16}$ at
+$(\tfrac{\lambda_{1}}{2}+\lambda_{2})\phi^{4}-4\lambda_{1}\phi^{4}\det\mathsf U_{\mathrm{dir}}$, so the direction is decided by
+the single term $-4\lambda_{1}\det\mathsf U_{\mathrm{dir}}$. The determinant is $-\tfrac{1}{48}$ at $D$ and $+\tfrac{1}{16}$ at
 $E$, so the term is *lowered* at $E$ when $\lambda_{1}>0$ and at $D$ when $\lambda_{1}<0$: the tree prefers the
 two-against-two for a positive quartic and the one-against-three for a negative one. Both patterns are
 stationary for every $(\lambda_{1},\lambda_{2})$ — the stationarity is the identity, the choice is the sign —
 and that is why the corpus can say "the two endpoints" without saying "the two minima".
 
 **The amplitude is a separate question.** Stationarity in the *direction* does not imply stationarity in the
-*amplitude*: along the ray $\phi U_{\mathrm{dir}}$ the potential is $\phi^{4}f(U_{\mathrm{dir}})$, whose derivative is
+*amplitude*: along the ray $\phi\mathsf U_{\mathrm{dir}}$ the potential is $\phi^{4}f(\mathsf U_{\mathrm{dir}})$, whose derivative is
 $4\phi^{3}f$ — zero at $\phi=0$ and, away from it, only where $f$ vanishes. So a constant solution with
 $\phi\neq0$ exists only on the edge of the cone, and elsewhere the only constant solution is $\Xi=0$. That is
 the precise content of "the tree potential has no condensate in the interior", and it is the reason the case's
@@ -277,7 +277,7 @@ one-loop potential exists to address.
 | symbol | meaning |
 | --- | --- |
 | $\mathcal M_{1}$, $\mathcal M_{E}$ | the flat manifolds on the cone's edges, $\{c|\psi\rangle\langle\psi|\}$ and $\{cUEU^{\dagger}\}$ |
-| $t(U_{\mathrm{dir}})$ | $\operatorname{tr}U_{\mathrm{dir}}^{4}$ on $\operatorname{tr}U_{\mathrm{dir}}^{2}=1$ |
+| $t(\mathsf U_{\mathrm{dir}})$ | $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ on $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{2}=1$ |
 | $7$, $9$ | $1+\dim(\text{orbit})$ at $D$ and at $E$ |
 
 ## Further Reading
