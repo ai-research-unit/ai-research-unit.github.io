@@ -76,10 +76,10 @@ WORD_CTX = [
 
 # A unit followed by _ , ^, { or a closing $ is inside math, so it is a letter
 # (the m of m_{\text{IR}}, the m of $m$), not a metre.
-BARE_TAIL = re.compile(r"\s*(?:\\,)?\s*(" + UNIT_ALT + r")(?![A-Za-z_^{$])")
+BARE_TAIL = re.compile(r"\s*(?:\\,)?\s*(" + UNIT_ALT + r")(?![A-Za-z_^{$=])")
 HYBRID = re.compile(r"(?<![A-Za-z0-9])(" + UNIT_ALT + r")\s*\$\s*\^\s*\{?\s*[-−]?\d")
 # M_{P} is the Planck mass, a scale name like M_X; the rest are units.
-SYMBOL = re.compile(r"\\ell_\{?P\}?|(?<![A-Za-z\\])(?:l|t|m|E|T|q|p|F|A|B|H)_\{?P\}?|(?<![A-Za-z\\])[A-LN-Z]_\{?\\mathrm\{P\}?")
+SYMBOL = re.compile(r"\\ell_\{?P\}?|(?<![A-Za-z\\])(?:l|t|m|E|T|q|p|F|A|B|H)_\{?P\}?|(?<![A-Za-z\\])[A-LN-Z]_\{?\\mathrm\{P\}")
 QUOTIENT = re.compile(
     r"(?:\\frac\{[^{}]*\}\{\s*|(?<![A-Za-z0-9])[A-Za-z0-9}\]]*\s*/\s*\(?\s*)"
     r"(?:\\ell_\{?P\}?|(?:l|t|m|E|T|q|p|A|F|B|H)_\{?P\}?)"
@@ -89,7 +89,7 @@ HBAR = re.compile(r"\\hbar|\\frac\{\s*h\s*\}\{\s*2\s*\\pi(?:\s*\})?|h\s*/\s*\(?\
 # -- \beta(g), "kind (c)" -- so a parenthesised unit must be two characters or more.
 HEADER_UNIT = re.compile(
     r"\(\s*(?:" + "|".join(u for u in sorted(UNITS,) if len(u) > 1) + r")\s*\)"
-    r"|\b(?:in|per)\s+(?:" + UNIT_ALT + r")\b"
+    r"|\b(?:in|per)\s+(?:" + UNIT_ALT + r")\b(?!\.\s*[A-Z])"
 )
 PLANCK_NUM = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^\{?\s*(?:-(?:1[89]|[2-4]\d)|[3-9]\d)\s*\}?")  # not -15..-17: float tolerances
 BARE_MAG = re.compile(r"(?<![\\\w.^{])(?:[1-9]\d{1,6})(?:\.\d+)?(?![0-9}])(?!\s*\\(?:pi|times|alpha|gamma|beta|mu|Lambda))")
@@ -138,7 +138,9 @@ def unit_content(body):
     'h.c.' is an abbreviation, not an hour and a c; a period therefore
     disqualifies the content, as does any word that is not a unit.
     """
-    if "." in body:
+    # "'s" is a possessive, not a second; "h.c." is an abbreviation, not an
+    # hour and a c.
+    if "." in body or "'" in body or "\u2019" in body:
         return False
     words = re.findall(r"[A-Za-z]+", body)
     if not words:
@@ -219,6 +221,10 @@ def sweep(path):
 
     # 2. bare unit right after a math span
     for s, e, _kind in spans:
+        # "frame$'$s" is a possessive: a unit glued to the word before the span
+        # is the tail of that word, not a unit.
+        if s and no_displays[s - 1].isalpha():
+            continue
         m = BARE_TAIL.match(no_displays, e)
         # "J. Fredsted" is an author's initial, not a joule.
         if m and re.fullmatch(r"[A-Z]", m.group(1)) and no_displays[m.end():m.end() + 1] == ".":
