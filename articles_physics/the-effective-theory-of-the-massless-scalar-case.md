@@ -13,7 +13,7 @@ can supply both. Which direction does it choose, and where does the scale come f
 $$
 \boxed{\;V_{\mathrm{eff}}=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],\quad
 \ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac12-\frac{f}{A}-c,\quad
-\mathsf U_{\mathrm{dir}}_{*}\ \text{minimises}\ \frac{f}{A}+c-\ln A.\;}
+\mathsf U_{\mathrm{dir},*}\ \text{minimises}\ \frac{f}{A}+c-\ln A.\;}
 $$
 
 **The three statements.** First, the one-loop potential is a sum of four determinants — sixteen scalars, fifteen
@@ -225,10 +225,10 @@ separated only by moving off the edge or by two-loop and derivative terms, which
 
 ## The Generated Spectrum
 
-**Gauge bosons.** $g_{4}v$ for every generator outside the stabiliser of $\mathsf U_{\mathrm{dir}}_{*}$ — six at $D$, eight at
+**Gauge bosons.** $g_{4}v$ for every generator outside the stabiliser of $\mathsf U_{\mathrm{dir},*}$ — six at $D$, eight at
 $E$, six at $P$ — and **zero at the identity**, for the reason above.
 
-**Fermions.** $\phi_{*}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}_{*}\bigr)$; at the identity this is
+**Fermions.** $\phi_{*}\bigl(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*}\bigr)$; at the identity this is
 $2y'v$ for all four Dirac fields, four equal masses and no splitting. On $D$ the ratio is the traceless-Yukawa
 $-3/+3$; off the traceless directions the ratio is a function of the direction through $\operatorname{tr}\mathsf U_{\mathrm{dir}}$
 and the eigenvalues, and the case predicts no fixed number. That is a structural difference from the
@@ -316,7 +316,7 @@ present, and whether a background is being minimised over.
 4. The identity is penalised by the loop ($16\lambda_{1}^{2}-24g_{4}^{4}-256y'^{4}$ at $\lambda_{3}=\lambda_{4}=0$)
    and can only win when the tree strongly prefers it, so it is a candidate and not a conclusion.
 5. The generated spectrum has gauge masses $g_{4}v$ except at the identity, fermion masses
-   $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}_{*})$, scalar masses from the Hessian of
+   $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$, scalar masses from the Hessian of
    $V_{\mathrm{eff}}$, and a dilaton mass this article does not compute.
 
 ## One-Sentence Version

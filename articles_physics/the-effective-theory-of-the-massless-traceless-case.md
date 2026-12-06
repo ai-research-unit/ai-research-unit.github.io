@@ -83,7 +83,7 @@ $$
 So the depth is $-\tfrac12A\mu^{4}e^{-1}e^{-2(f+B)/A}$, and the direction is selected by
 
 $$
-\boxed{\;\mathsf U_{\mathrm{dir}}_{*}\ \text{maximises}\ A(\mathsf U_{\mathrm{dir}})\,e^{-2(f(\mathsf U_{\mathrm{dir}})+B(\mathsf U_{\mathrm{dir}}))/A(\mathsf U_{\mathrm{dir}})}.\;}
+\boxed{\;\mathsf U_{\mathrm{dir},*}\ \text{maximises}\ A(\mathsf U_{\mathrm{dir}})\,e^{-2(f(\mathsf U_{\mathrm{dir}})+B(\mathsf U_{\mathrm{dir}}))/A(\mathsf U_{\mathrm{dir}})}.\;}
 $$
 
 **The two limits.** When the exponent's variation dominates — $f$ large compared with $A$ — the rule is

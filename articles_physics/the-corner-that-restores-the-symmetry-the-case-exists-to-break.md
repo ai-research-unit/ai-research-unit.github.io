@@ -70,7 +70,7 @@ have to be broken for a scale to appear is intact.
 | the running | gone | $b_{0}=34/3$ is a one-loop coefficient |
 | the anomalous trace | gone | it is the beta functions read on a background |
 | the condensate $\phi_{*}$ | gone | fixed by $\partial_{\phi}V_{\mathrm{eff}}=0$ |
-| the direction $\mathsf U_{\mathrm{dir}}_{*}$ | gone | fixed by minimising $f/A+c-\ln A$ |
+| the direction $\mathsf U_{\mathrm{dir},*}$ | gone | fixed by minimising $f/A+c-\ln A$ |
 | the sixteen masses | zero | curvatures of $V_{\mathrm{eff}}$, not of $V_{0}$ |
 
 **The table is one deletion read six ways.** Each entry is a loop object. The classical limit does not make them

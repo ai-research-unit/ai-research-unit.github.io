@@ -118,7 +118,7 @@ holds trivially, but only because the trajectory is stuck in the flat manifold. 
 the force article can make:** a massless trajectory in this phase cannot be accelerated by the scalar, not because
 the coupling is zero, but because the scalar's force is zero exactly where the trajectory's mass is zero.
 
-**How the loop resolves it.** $V_{\mathrm{eff}}$ is not flat: it has a minimum at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$, the
+**How the loop resolves it.** $V_{\mathrm{eff}}$ is not flat: it has a minimum at $\phi_{*}\mathsf U_{\mathrm{dir},*}$, the
 trajectory there has mass $m_{i}\neq0$, and the scalar force at the minimum is zero with a nonzero curvature. So
 the loop supplies both the mass that makes the force consistent and the curvature that makes it a restoring force
 about the minimum. The two arrive together, as they must.

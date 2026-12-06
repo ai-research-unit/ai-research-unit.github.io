@@ -11,7 +11,7 @@ tree level, and if none does, what exactly does the classical limit leave behind
 **The answer.**
 
 $$
-\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir}}_{*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.}\;}
+\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir},*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.\;}
 $$
 
 **The claim.** Three objects exist only at one loop, and the classical limit deletes all three together: the
@@ -50,8 +50,8 @@ a weighted mean of $\ln k_{i}$. Everything the case computes is a derivative or 
 | object | its defining equation | its kind | exists at tree level? |
 | --- | --- | --- | --- |
 | $\phi_{*}$ | $\partial_{\phi}V_{\mathrm{eff}}=0$, giving $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$ | a scale | no |
-| $\mathsf U_{\mathrm{dir}}_{*}$ | minimises $f/A+c-\ln A$ | a direction | no |
-| $m_{i}^{2}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ | a spectrum | no |
+| $\mathsf U_{\mathrm{dir},*}$ | minimises $f/A+c-\ln A$ | a direction | no |
+| $m_{i}^{2}$ | eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir},*}$ | a spectrum | no |
 | $V_{\mathrm{eff}}(\phi_{*})$ | $-\tfrac12A\phi_{*}^{4}$ | a depth | no |
 
 **Why all four fail together.** They are not four computations. They are one function and three readings of it: the
@@ -111,7 +111,7 @@ $V_{0}=0$ at $\phi=0$ and no direction has a stationary $\phi$ away from zero. T
 ## The Sixteen Masses
 
 **The definition.** The masses at the minimum are the eigenvalues of the Hessian of $V_{\mathrm{eff}}$ at
-$\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$, and the article's sharpest statement is that these are **not** proportional to the tree $h_{i}$.
+$\phi_{*}\mathsf U_{\mathrm{dir},*}$, and the article's sharpest statement is that these are **not** proportional to the tree $h_{i}$.
 
 **Why not.** At leading log the one-loop logarithm adds $2A$ to every diagonal entry of the scalar Hessian, a common
 shift, and the direction dependence of $c$ adds off-diagonal structure through $\partial^{2}c$. Neither term is in
@@ -155,8 +155,8 @@ $f=0$: the amplitude returns zero, the direction no minimiser, the masses sixtee
 | object | tree level | one loop, leading log | two loops |
 | --- | --- | --- | --- |
 | $\phi_{*}$ | $0$ | $\mu e^{-\frac14-\frac12(f/A+c)}$ | not computed |
-| $\mathsf U_{\mathrm{dir}}_{*}$ | any direction with $f=0$ | the minimiser of $f/A+c-\ln A$ | not computed |
-| $m_{i}^{2}$ | sixteen zeroes | eigenvalues at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ | not computed |
+| $\mathsf U_{\mathrm{dir},*}$ | any direction with $f=0$ | the minimiser of $f/A+c-\ln A$ | not computed |
+| $m_{i}^{2}$ | sixteen zeroes | eigenvalues at $\phi_{*}\mathsf U_{\mathrm{dir},*}$ | not computed |
 
 **The sentence the table earns.** The inventory lists one-loop quantities; its precision is the potential's.
 

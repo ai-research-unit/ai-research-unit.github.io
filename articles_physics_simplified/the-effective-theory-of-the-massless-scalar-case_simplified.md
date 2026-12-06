@@ -83,7 +83,7 @@ radial direction, leaving the whole orbit at $\phi_{*}$.
 ### 7. The generated spectrum
 
 Gauge: $g_4v$ outside the stabiliser, zero at the identity. Fermions:
-$\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}_{*})$, i.e. $2y'v$ for all four at the identity and
+$\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$, i.e. $2y'v$ for all four at the identity and
 $-3/+3$ at $D$, with no fixed ratio off the traceless directions. Scalars: the Hessian of $V_{\mathrm{eff}}$, not
 of $V_{0}$. Dilaton: **not computed here** — it needs the $\partial_{\mathsf U_{\mathrm{dir}}}A$ and $\partial_{\mathsf U_{\mathrm{dir}}}c$ terms that
 leading-log bookkeeping drops, so quoting it from the anomaly coefficient would be quoting another model.

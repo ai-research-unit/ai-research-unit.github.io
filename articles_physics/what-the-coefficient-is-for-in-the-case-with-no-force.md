@@ -108,7 +108,7 @@ The parent's article quotes three numbers, and the case's answer to each is the 
 9. The value separates content from running.
 10. The parent's statements are untouched.
 11. The three parent numbers are a value, a ratio and a pole, and the case's zero reaches each by a different route.
-12. The case is the $g_{4}	o0$ limit of the parent in every value, and not in the important statement.
+12. The case is the $g_{4}\to0$ limit of the parent in every value, and not in the important statement.
 13. $b_{0}$ is a multiplet label and the polarisation is a loop: the first survives the value, the second is proportional to its square.
 14. The nine e-folds survive as a scale span and describe no movement.
 

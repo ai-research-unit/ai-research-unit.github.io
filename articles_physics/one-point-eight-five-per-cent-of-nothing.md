@@ -155,8 +155,8 @@ value of $O$ rather than a fraction of it.
 | quantity | tree value | $O_{0}(1+0.0185)$ | what the case has |
 | --- | --- | --- | --- |
 | the amplitude | $0$ | $0$ | $\phi_{*}\neq0$ from $e^{-2(f/A+c)}$ |
-| the direction | undetermined | undetermined | $\mathsf U_{\mathrm{dir}}_{*}$ from minimising |
-| the masses | $0$ | $0$ | eigenvalues at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ |
+| the direction | undetermined | undetermined | $\mathsf U_{\mathrm{dir},*}$ from minimising |
+| the masses | $0$ | $0$ | eigenvalues at $\phi_{*}\mathsf U_{\mathrm{dir},*}$ |
 
 **Why the table is the article's title.** "One point eight five per cent of nothing" is not a joke about smallness. It
 is the multiplicative formula applied to a zero leading term, and it shows why the number has to be reclassified

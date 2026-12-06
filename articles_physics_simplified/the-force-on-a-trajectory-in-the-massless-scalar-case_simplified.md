@@ -57,7 +57,7 @@ the force vanishes exactly where the mass does.**
 
 ### 5. How the loop resolves it
 
-$V_{\mathrm{eff}}$ is not flat. At $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ the trajectory has $m_{i}\neq0$ and the scalar force is
+$V_{\mathrm{eff}}$ is not flat. At $\phi_{*}\mathsf U_{\mathrm{dir},*}$ the trajectory has $m_{i}\neq0$ and the scalar force is
 zero with nonzero curvature. The mass that makes the force consistent and the curvature that makes it restoring
 arrive in the same term — the loop.
 

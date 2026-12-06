@@ -67,7 +67,7 @@ $$
 against the parent's $g_{*}=60$, which gives $6.580$, $19.74$ and $26.32$. The case's bath is $11/15$ of the
 parent's — $44/60=11/15=0.7333$ — and the missing part is the scalar's, exactly.
 
-**The QCD comparison.** $\mathrm{SU}(3)$ with six massless flavours has $g_{*}=16+	frac78\cdot72=79$, so
+**The QCD comparison.** $\mathrm{SU}(3)$ with six massless flavours has $g_{*}=16+\tfrac78\cdot72=79$, so
 $p\approx8.66\,T^{4}$: QCD's bath is larger than the case's, because six flavours of three colours are
 seventy-two fermion states against the case's sixteen. The comparison of the two gases is a comparison of
 contents and nothing else, since both are free at leading order.
@@ -130,7 +130,7 @@ gauge fixing and not to $g_{*}$.
 
 **The fermions.** Four Dirac fields, four states each, sixteen, weighted by seven-eighths: $14$.
 
-**The two subtracted.** $46-44=2$, and the two are $	frac18\cdot16$: the difference between counting fermion
+**The two subtracted.** $46-44=2$, and the two are $\tfrac18\cdot16$: the difference between counting fermion
 states and weighting them. The forty-six is a count of states and the forty-four is a count of thermal weight,
 and the two numbers answer different questions.
 

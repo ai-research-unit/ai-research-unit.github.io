@@ -436,7 +436,8 @@ The angle is real and is one letter: $\theta$, with a subscript naming it, the $
 - [Conventions of the Frames](frame-and-metric-conventions.html), for the $\mathbb{B}$ frame, the $\mathbb{B}_{\Phi}$ frame, the Clifford map and the one metric they share.
 - [Conventions of the Matrix Models](matrix-representations-conventions.html), for the $2\times2$ isomorphism, the $4\times4$ regular representation and the Clifford structure.
 - [Operator and Calculus Conventions](operator-and-calculus-conventions.html), for the operators and for the derivative marks, the gradient and the d'Alembertian.
-- [Physics Units and Common Elements Conventions](physics-units-and-common-elements-conventions.html), for the SI units, the two writings of the temporal slot and the catalogue of the tilde glyphs.
+- [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html), for the SI units and the two writings of the temporal slot.
+- [Common Elements Conventions](common-elements-conventions.html), for the catalogue of the tilde glyphs.
 - [Index and Notation Conventions](index-and-notation-conventions.html), for the two superscript tokens and the rules of the subscripts.
 - [Reserved Letters Conventions](reserved-letters-conventions.html), for the letters spent once and the fallback glyph of every other scalar.
 - [The Algebraic Vocabulary: Element, Conjugations, Six Subspaces and Two Ledgers](the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.html), companion article, for the relations among the subspaces defined here — their coordinate blocks, intersections, spans, gradings and biquaternion norms.

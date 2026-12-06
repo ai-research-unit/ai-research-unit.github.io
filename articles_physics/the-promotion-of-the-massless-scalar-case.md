@@ -138,7 +138,7 @@ consequences for the promotion are three, and they are not technicalities:
   overlap between the free and interacting vacua, so the free Fock space built at $\Xi=0$ is not the representation
   space of the interacting algebra. This is the precise sense in which the promotion is *formal*.
 - **The physical Fock space is built about the minimum.** Once the one-loop potential gives the sixteen masses
-  $h_{i}\phi_{*}^{2}$ and the vacuum sits at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$, the fluctuations have a gap, the vacuum is
+  $h_{i}\phi_{*}^{2}$ and the vacuum sits at $\phi_{*}\mathsf U_{\mathrm{dir},*}$, the fluctuations have a gap, the vacuum is
   normalisable, and the Fock space is the ordinary massive one. The promotion at $\Xi=0$ is the formal step that
   the physical spectrum replaces.
 

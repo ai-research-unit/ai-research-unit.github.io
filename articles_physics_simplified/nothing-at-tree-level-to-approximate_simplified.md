@@ -4,14 +4,14 @@
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
 **Claim.** The case's three outputs — an amplitude, a direction, a spectrum — exist only at one loop. $\phi_{*}$ comes
-from $\partial_{\phi}V_{\mathrm{eff}}=0$, $\mathsf U_{\mathrm{dir}}_{*}$ from minimising $f/A+c-\ln A$, and the sixteen masses from the
+from $\partial_{\phi}V_{\mathrm{eff}}=0$, $\mathsf U_{\mathrm{dir},*}$ from minimising $f/A+c-\ln A$, and the sixteen masses from the
 eigenvalues of the Hessian of $V_{\mathrm{eff}}$, which are not proportional to the tree $h_{i}$: the one-loop
 logarithm adds $2A$ to every diagonal entry at leading log and mixes the entries through $\partial^{2}c$. At tree level
 the potential is homogeneous of degree four, $\partial_{\phi}V_{0}=0$ holds identically on the zero set, no direction
 is preferred, and the spectrum is sixteen at zero.
 
 $$
-\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir}}_{*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.}\;}
+\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir},*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.\;}
 $$
 
 The inventory is short because the potential is short: one function and three readings of it, with no fourth object

@@ -272,7 +272,7 @@ The framework fixes none of the nineteen. Its own parameters — the charge $ϙ$
 | $Y$ | Hypercharge, with $Ϙ=Y+T_3$; the reference writes $Y_W=2Y$ |
 | $T_3$ | Third weak-isospin eigenvalue, $\pm\tfrac12$ in a doublet, $0$ in a singlet |
 | $Ϙ$ | Electric charge in units of the elementary charge |
-| $ϙ$ | The framework's charge parameter of the minimal coupling; the charge glyph of [Physics Units](physics-units-and-common-elements-conventions.html) |
+| $ϙ$ | The framework's charge parameter of the minimal coupling; the charge glyph of [Physics Units and the Original Planck Units](physics-units-and-the-original-planck-units.html) |
 | $W_{a,\imath}$, $B_{\imath}$, $G_{a,\imath}$ | Weak, hypercharge and strong connections |
 | $W_{\pm,\imath}$, $Z_{\imath}$, $A_{\imath}$ | Charged, neutral massive and electromagnetic fields after mixing |
 | $\theta_W$ | Weinberg angle, $\tan\theta_W=g_{\mathrm Y}/g$ |

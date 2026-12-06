@@ -42,7 +42,7 @@ the background preserved only a subgroup. So "no preferred basis" is exact here,
 ### 5. The entropy of the choice, and its collapse
 
 The entropy of "which vacuum" is the logarithm of the manifold's volume: infinite in the continuum, cut off by the
-one-loop scale. When the potential selects $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ the support collapses to the fluctuations' width,
+one-loop scale. When the potential selects $\phi_{*}\mathsf U_{\mathrm{dir},*}$ the support collapses to the fluctuations' width,
 the mixing costs the masses, and the entropy of the choice goes to zero up to fluctuations. Condensation is exactly
 the event that converts information the theory could not supply into information it has supplied.
 

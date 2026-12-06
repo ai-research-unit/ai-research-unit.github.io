@@ -76,7 +76,7 @@ inherits the identity and the reason for it.
 four densities are on an equal footing at tree level here, because the potential is symmetric under the full
 $\mathrm{SU}(4)$ and there is no mass term to distinguish the trace combination. A reader of the parent's chart who
 looks for the privileged diagonal direction will not find it; it appears at one loop, when the Hessian at
-$\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ distinguishes directions.
+$\phi_{*}\mathsf U_{\mathrm{dir},*}$ distinguishes directions.
 
 ## What Loses Its Linear Term, All Sixteen Times
 

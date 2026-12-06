@@ -115,7 +115,7 @@ different. A ratio needs a numerator and a denominator that are not both zero, a
 
 ## The Loop's Resolution, Not a Refutation
 
-**What the loop does.** At one loop the potential has a minimum at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ and the sixteen masses are the
+**What the loop does.** At one loop the potential has a minimum at $\phi_{*}\mathsf U_{\mathrm{dir},*}$ and the sixteen masses are the
 eigenvalues of $\partial^{2}V_{\mathrm{eff}}$ there. The one-loop logarithm adds a common $2A$ to the diagonal and the
 direction dependence of $c$ adds off-diagonal structure, so the exact degeneracy of the tree is lifted.
 

@@ -45,7 +45,7 @@ condensate's numbers to the effective-theory article.
 | --- | --- | --- | --- | --- |
 | fifteen connections | $30$ | Bose | $0$ | $0$ at the identity, $g_{4}v$ otherwise |
 | sixteen scalars | $16$ | Bose | $0$ | $\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$ |
-| eight Weyl fields | $16$ | Fermi | $0$ | $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}_{*})$ |
+| eight Weyl fields | $16$ | Fermi | $0$ | $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$ |
 
 **The count.** With the standard weights,
 
@@ -78,7 +78,7 @@ suppression, because there is no mass: the sixteen scatter off each other at a r
 the standard radiation-bath rate. So the case's bath equilibrates as fast as a gauge theory's, and the
 one-temperature description is exact in the free-gas limit and corrected only by the couplings.
 
-**Below the condensation.** Once the one-loop potential selects $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$, the sixteen acquire masses and
+**Below the condensation.** Once the one-loop potential selects $\phi_{*}\mathsf U_{\mathrm{dir},*}$, the sixteen acquire masses and
 the single bath becomes a massive bath with sixteen thresholds. That is the *other* thermodynamic phase, and it is
 reached by condensation rather than by cooling through a pre-existing gap. The article states both phases and the
 event between them.

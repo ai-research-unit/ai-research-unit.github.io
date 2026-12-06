@@ -165,8 +165,8 @@ $\phi_{*}$ a physical scale rather than a bookkeeping artefact.
 chosen by maximising $A\phi_{*}^{4}$, i.e. by the rule of the effective-theory article. The scale and the shape are
 chosen by the same coefficient at the same order, which is why the case cannot separate them.
 
-**Step six: the spectrum.** Every mass is a curvature of $V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$: gauge
-$g_{4}\phi_{*}$, fermion $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir}}_{*})$, scalar
+**Step six: the spectrum.** Every mass is a curvature of $V_{\mathrm{eff}}$ at $\phi_{*}\mathsf U_{\mathrm{dir},*}$: gauge
+$g_{4}\phi_{*}$, fermion $\phi_{*}(y\,u_{\mathrm{eig},i}+(y'-\tfrac14y)\operatorname{tr}\mathsf U_{\mathrm{dir},*})$, scalar
 $\sqrt{h_{i}^{\mathrm{eff}}}\,\phi_{*}$. So every mass in the phase is a multiple of the one transmuted scale, and
 the ratios are the coefficients'.
 

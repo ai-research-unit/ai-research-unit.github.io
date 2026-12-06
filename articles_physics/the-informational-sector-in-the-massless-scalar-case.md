@@ -120,7 +120,7 @@ action — not merely under the subgroup that preserves a background, as in the 
 with the trace treated separately, as in the sibling.
 
 **The support's two regimes.** At tree level the support is $\mathcal M$ times the Fock vacuum of the fluctuations.
-Once the one-loop potential selects $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$, the support collapses to a neighbourhood of that point
+Once the one-loop potential selects $\phi_{*}\mathsf U_{\mathrm{dir},*}$, the support collapses to a neighbourhood of that point
 whose width is the fluctuation's, and the state becomes the ordinary vacuum of a massive theory. So the support's
 change *is* the condensation, stated informationally.
 
@@ -154,7 +154,7 @@ manifold; the densities say the entropy of the choice is the manifold's logarith
 which is why the article can claim the informational sector and the effective theory are the same statement in two
 languages.
 
-**What the minimum does to all three.** At $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$ the grading still does not select a direction — the
+**What the minimum does to all three.** At $\phi_{*}\mathsf U_{\mathrm{dir},*}$ the grading still does not select a direction — the
 algebra is the same — but the *state* does: the support collapses, the entanglement's maximal mixing costs the
 masses, and the entropy of the choice becomes zero up to the fluctuations. So the condensation is the event that
 turns "information the theory cannot supply" into "information the theory has supplied", and the amount supplied is
@@ -187,7 +187,7 @@ which belongs below $M_{\mathrm{VR}}$.
    approximate.
 4. The entropy of "which vacuum" is the logarithm of the manifold's volume, divergent and cut off by the one-loop
    scale; that is the informational form of the transmutation.
-5. The condensation collapses the support to a neighbourhood of $\phi_{*}\mathsf U_{\mathrm{dir}}_{*}$, turning information the theory
+5. The condensation collapses the support to a neighbourhood of $\phi_{*}\mathsf U_{\mathrm{dir},*}$, turning information the theory
    could not supply into information it has supplied.
 
 ## One-Sentence Version

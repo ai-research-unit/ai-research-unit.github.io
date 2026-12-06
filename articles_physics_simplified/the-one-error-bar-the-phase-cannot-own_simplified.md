@@ -77,7 +77,7 @@ $\alpha_4/\pi$ is paid with a foreign cheque; $(E/\Lambda)^2$ is an IOU with no 
 
 ### 11. The corpus has one primordial bound and no primordial error bar
 
-The $K_L	o\mu e$ bound on $M_X$ is the corpus's only confrontation with data above the restructuring. It constrains the handover scale, not $lpha_4$, and it does not turn the borrowed remainder into an owned one. Owning an error bar would require a coefficient measured in the phase, and nothing is measured at $250\ \mathrm{TeV}$.
+The $K_L\to\mu e$ bound on $M_X$ is the corpus's only confrontation with data above the restructuring. It constrains the handover scale, not $\alpha_4$, and it does not turn the borrowed remainder into an owned one. Owning an error bar would require a coefficient measured in the phase, and nothing is measured at $250\ \mathrm{TeV}$.
 
 ## What Is Not Claimed
 
