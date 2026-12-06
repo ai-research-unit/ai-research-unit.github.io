@@ -33,13 +33,15 @@ The sharpest sentence about the value: it separates the *inventory* from the *dy
 
 Not "the coefficient is useless" — it is the clearest place to read the decomposition. Not "the case is asymptotically free". Not a claim about the parent, whose nine e-folds stand untouched.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ### 5. The three parent numbers, and the ratio
 
 | scale | $\alpha_{4}$ | the kind of statement |
 |---|---|---|
 | $M_{\mathrm{VR}}$ | $0.058$ | a value at the matching |
 | the Planck scale | $0.0135$ | a comparison, nine e-folds later |
-| $17\ \mathrm{GeV}$ | the Landau pole | a pole below the theory's claim |
+| $5.56\times10^{-19}$ | the Landau pole | a pole below the theory's claim |
 
 The first two become zero and the third becomes no object: a pole needs a running line, and the case has none. The ratio $0.058/0.0135\approx4.3$ is a ratio of two zeros at the value, which is a stronger failure than a divergence — a ratio of equals, not a blow-up.
 

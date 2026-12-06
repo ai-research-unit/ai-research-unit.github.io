@@ -21,7 +21,9 @@ $$
 
 ## The Parent's Nine E-Folds
 
-**What the parent has.** A coupling that starts at $\alpha_{4}=0.058$ near the restructuring and falls to $0.0135$ at the Planck scale, a span of nine e-folds in which the coupling is perturbative and shrinks. No confinement, because the coupling never grows; no Landau pole above the matching scale, because the coefficient's sign is the one that makes the coupling fall. The pole at $17\ \mathrm{GeV}$ sits below the restructuring and outside the theory's claim.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**What the parent has.** A coupling that starts at $\alpha_{4}=0.058$ near the restructuring and falls to $0.0135$ at the Planck scale, a span of nine e-folds in which the coupling is perturbative and shrinks. No confinement, because the coupling never grows; no Landau pole above the matching scale, because the coefficient's sign is the one that makes the coupling fall. The pole at $5.56\times10^{-19}$ sits below the restructuring and outside the theory's claim.
 
 **What makes each of those a statement.** Each is a comparison between two scales: the coupling at $\mu_{1}$ against the coupling at $\mu_{2}$. It is meaningful only because the coupling has different values at different scales.
 
@@ -65,7 +67,7 @@ The parent's article quotes three numbers, and the case's answer to each is the 
 | --- | --- | --- | --- |
 | the restructuring, $M_{\mathrm{VR}}$ | $0.058$ | weakly coupled at the matching | $0$ |
 | the Planck scale | $0.0135$ | four times weaker, nine e-folds later | $0$ |
-| $17\ \mathrm{GeV}$ | the Landau pole | below the theory's claim | no object |
+| $5.56\times10^{-19}$ | the Landau pole | below the theory's claim | no object |
 
 **The ratio $0.058/0.0135\approx4.3$ is the parent's sharpest running statement**, and it is a ratio. At the value the numerator and the denominator are both zero, so the ratio is neither $1$ nor infinite: both of its terms have become scale-independent, and the comparison they encoded no longer exists. A ratio of equals is not a blow-up, and it is not a pass either.
 
