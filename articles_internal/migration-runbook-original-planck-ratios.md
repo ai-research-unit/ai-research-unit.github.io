@@ -20,14 +20,21 @@ corrections listed at the end of this note.
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
 | pairs clean | 594 |
-| pairs failing | 450 — 307 on a unit shape, 143 on $\hbar$ alone |
-| internal files clean | 69 |
-| internal files failing | 68 — 48 on a unit shape, 20 on $\hbar$ alone |
-| files failing | 857 — 789 physics, 68 internal |
+| pairs failing | 450 — 175 on a unit shape alone, 119 on a unit shape and $\hbar$, 145 on $\hbar$ alone, 11 on the sentence alone |
+| internal files clean | 68 |
+| internal files failing | 69 — 30 on a unit shape alone, 18 on a unit shape and $\hbar$, 20 on $\hbar$ alone, 1 on the sentence alone |
+| files failing | 870 — 801 physics, 69 internal |
 | $\hbar$-bearing files / occurrences | 487 / 2711 |
 
-**Committed, one pair per commit.** The first five (`0b7bcf3` … `bdc6bb6`) were the pilot set; the ten below
-are the second session, `13c4118` … `a37177f`. Reports in `articles_internal/migration-reports/`.
+**Four numbers, four different questions, and the first session mixed them.** A *pair* fails if either file does; a
+*file* fails if it has a hard shape or a missing sentence; a *hit* is a line, so one file can carry dozens; and a
+*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 870  hard hits 7343`), and the JSON
+carries `fail` per file. Any count quoted without saying which of the four it is has been the source of every
+disagreement in this note.
+
+**Committed, one pair per commit.** The first five (`0b7bcf3` … `bdc6bb6`) were the pilot set; the fifteen below
+are the second and third sessions, `13c4118` … `4c101e8`; the five after them are this session. Reports in
+`articles_internal/migration-reports/`.
 
 | pair | what moved |
 |---|---|
@@ -47,7 +54,17 @@ are the second session, `13c4118` … `a37177f`. Reports in `articles_internal/m
 | [central-forces-and-the-kepler-problem](../articles_physics/central-forces-and-the-classical-kepler-problem-in-biquaternionic-form.html) | the unit name only: "in seconds" → "in Planck times" |
 | [curved-spacetime-and-the-biquaternion-framework](../articles_physics/curved-spacetime-and-the-biquaternion-framework.html) | the unit name only: "all four in metres" → "in Planck lengths" |
 
-**Verified clean without an edit** — these six pairs were in the failing count only through detector false
+The five below are the fourth session, `bc2c0e2` … `4c101e8`, all class A singletons:
+
+| pair | what moved |
+|---|---|
+| [gravitation-as-curvature](../articles_physics/gravitation-as-curvature.html) | $3.08\times10^{-6}\ \mathrm{s^{-2}}$ → $1.69\times10^{80}$ |
+| [the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle](../articles_physics/the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle.html) | $0.511\ \mathrm{MeV}$ → $1.67\times10^{-23}$ |
+| [the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one](../articles_physics/the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one.html) | $0.511\ \mathrm{MeV}$ → $1.67\times10^{-23}$ |
+| [the-case-that-decouples-and-cannot-name-it](../articles_physics/the-case-that-decouples-and-cannot-name-it.html) | $2.5\times10^{5}\ \mathrm{GeV}$ → $8.17\times10^{-15}$ |
+| [the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case](../articles_physics/the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case.html) | $13.6\ \mathrm{eV}$ → $4.44\times10^{-28}$; $c^2$ deleted |
+
+**Verified clean without an edit** — these eleven pairs were in the failing count only through detector false
 positives, and the corrected instrument passes them with no change to the files:
 [flrw-in-the-frame-route](../articles_physics/flrw-in-the-frame-route.html),
 [the-content-meter-and-the-size-of-the-truncation](../articles_physics/the-content-meter-and-the-size-of-the-truncation.html)
@@ -56,13 +73,22 @@ positives, and the corrected instrument passes them with no change to the files:
 (a Fermi sea), [horizons-without-a-global-structure](../articles_physics/horizons-without-a-global-structure.html)
 (a Gram matrix), [the-tree-level-quantum-apparatus](../articles_physics/the-tree-level-quantum-apparatus-above-m-vr-seven-vertices-sixteen-scalar-propagators-and-no-loop-to-use-them-in.html)
 ("mass$^2$" as a column label), [the-variation-in-frame-letters](../articles_physics/the-variation-in-frame-letters.html)
-(machine-precision numbers, not Planck numbers).
+(machine-precision numbers, not Planck numbers),
+[instantons-and-solitons-in-biquaternionic-form](../articles_physics/instantons-and-solitons-in-biquaternionic-form.html)
+($S_{\text{min}}$ is a subscript label, not a minute),
+[su4-fluid-equations-from-the-primordial-action](../articles_physics/su4-fluid-equations-from-the-primordial-action.html)
+("in second order" is an ordinal),
+[the-covariant-derivative-and-connection-in-biquaternionic-form](../articles_physics/the-covariant-derivative-and-connection-in-biquaternionic-form.html)
+("J. Fredsted" is an author's initial),
+[the-diagram-and-the-cross-section-of-the-no-scalar-case](../articles_physics/the-diagram-and-the-cross-section-of-the-no-scalar-case.html)
+and [its traceless partner](../articles_physics/the-diagram-and-the-cross-section-of-the-massless-traceless-case.html)
+(the $m$ of $m_{\text{IR}}$, and a lone $m$, is a mass letter, not a metre).
 
 **What remains is itemised in §What Remains, class by class, with the queue named.**
 
-**What is not started:** the $\hbar$ class (§*The Five Replacements*) and the whole **internal corpus** — 137
-files under `articles_internal/` that no pair covers and no report has ever counted. **Nothing is blocked and nothing
-is exempt** beyond the authority and its mirror (§*F*). The five constants are $1$ — $c=G=h=k_B=\epsilon_0=1$ — and a page whose *subject* is one of them is
+**What is not started:** every $\hbar$ occurrence (2711, class B and C, §*The Five Replacements*) and the whole
+**internal corpus** — 137 files under `articles_internal/` that no pair covers, 69 of them failing. **Nothing is blocked
+and nothing is exempt** beyond the authority and its mirror (§*F*). The five constants are $1$ — $c=G=h=k_B=\epsilon_0=1$ — and a page whose *subject* is one of them is
 migrated like any other: [the local thermal structure](../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html)
 sets $k_B=1$ and its claim is then a statement about the period, which is what the page was always about.
 
@@ -388,66 +414,66 @@ the collisions, the blocks. The commit carries the two article files — or the 
 ## What Remains
 
 **Counted, not estimated.** `articles_internal/migration_sweep.py --all`, branch `migrate/ratios`, 2026-12-06, after
-the fifteen committed pairs. Two corpora, and the second one is the omission the first session never counted: the
+the twenty committed pairs. Two corpora, and the second one is the omission the first session never counted: the
 **physics pairs** (`articles_physics/` with its `_simplified` mirror) and the **internal articles**
 (`articles_internal/`, 137 files, no mirrors, therefore one file per commit).
 
 | class | pairs | files | numbers left | $\hbar$ left |
 |---|---|---|---|---|
-| **A.** physics, a unit shape, no $\hbar$ | 186 | 372 | 3560 | 0 |
-| **B.** physics, a unit shape and $\hbar$ | 121 | 242 | 2073 | 1223 |
-| **C.** physics, $\hbar$ only | 143 | 286 | 0 | 1247 |
-| **D1.** internal, a unit shape, no $\hbar$ | — | 30 | 394 | 0 |
-| **D2.** internal, a unit shape and $\hbar$ | — | 18 | 388 | 154 |
+| **A.** physics, a unit shape, no $\hbar$ | 175 | 306 | 3506 | 0 |
+| **B.** physics, a unit shape and $\hbar$ | 119 | 227 | 1994 | 1183 |
+| **C.** physics, $\hbar$ only | 145 | 247 | 0 | 1287 |
+| **S.** physics, the sentence alone | 11 | 21 | 0 | 0 |
+| **D1.** internal, a unit shape, no $\hbar$ | — | 30 | 392 | 0 |
+| **D2.** internal, a unit shape and $\hbar$ | — | 18 | 385 | 154 |
 | **D3.** internal, $\hbar$ only | — | 20 | 0 | 87 |
+| **S.** internal, the sentence alone | — | 1 | 0 | 0 |
 | clean | 594 | 1188 | — | — |
-| clean internal | — | 69 | — | — |
-| **total** | **1044** | **2225** | **6415** | **2711** |
+| clean internal | — | 68 | — | — |
+| **total** | **1044** | **2225** | **6277** | **2711** |
 
-**Read the table as two independent queues that share one rule.** Physics: 450 failing pairs, 789 failing files.
-Internal: 68 failing files out of 137. Together 857 failing files, and 6415 unit shapes plus 2711 $\hbar$ to remove.
+**Read the table as two independent queues that share one rule.** Physics: 450 failing pairs, 801 failing files.
+Internal: 69 failing files out of 137. Together 870 failing files, 6277 unit shapes and 2711 $\hbar$ to remove.
 **No further class exists; there is no exemption list and no blocked set** — a page whose subject is a constant is an
 A, B or C pair (§*E*) and is converted, because the constants are $1$.
 
-### A. Physics, a unit shape and no $\hbar$ — 186 pairs, and here is the sitting
+**Class S is new and it is the cheapest work in the corpus.** Twenty-two files print a number already at Planck scale
+($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all; they need the sentence and nothing else.
+Fifteen are the simplified half of a pair whose article is otherwise clean, which is why they were invisible: they were
+never a unit, and the old sweep counted them as clean and then demanded a sentence it had not counted.
+
+### A. Physics, a unit shape and no $\hbar$ — 175 pairs, and here is the sitting
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 27 | 53 | 35 | 44 | 27 |
+| pairs | 18 | 51 | 36 | 44 | 26 |
 
-**The 27 singletons, verified slug by slug against the sweep** (their file sets match exactly), one number, one
+**The 18 singletons, verified slug by slug against the sweep** (their file sets match exactly), one number, one
 sentence, one commit each:
 
 ```
-gravitation-as-curvature                                      instantons-and-solitons-in-biquaternionic-form
-su4-fluid-equations-from-the-primordial-action                 the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle
-the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one
-the-case-that-decouples-and-cannot-name-it                     the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford
-the-covariant-derivative-and-connection-in-biquaternionic-form the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case
-the-diagram-and-the-cross-section-of-the-massless-traceless-case  the-diagram-and-the-cross-section-of-the-no-scalar-case
-the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields
-the-fluid-equations-of-the-massless-scalar-case                the-fluid-equations-of-the-massless-traceless-case
-the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source
-the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case
-the-mode-expansion-peter-weyl-the-fourier-transform-and-the-character-expansion
-the-newtonian-limit-closing-the-chain                          the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model
-the-one-loop-coefficient-of-the-no-scalar-case                 the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out
-the-scalar-sector-on-a-frame                                    the-spinor-module-in-biquaternionic-form-and-its-lorentz-action
-the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add
-the-three-expansions-the-case-does-not-have                    what-the-coefficient-is-for-in-the-massless-scalar-case
-why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration
+the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford   the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields
+the-fluid-equations-of-the-massless-scalar-case                             the-fluid-equations-of-the-massless-traceless-case
+the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source         the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case
+the-lorentz-force-in-biquaternion-form                                      the-mode-expansion-peter-weyl-the-fourier-transform-and-the-character-expansion
+the-newtonian-limit-closing-the-chain                                       the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model
+the-one-loop-coefficient-of-the-no-scalar-case                              the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out
+the-scalar-sector-on-a-frame                                                the-spinor-module-in-biquaternionic-form-and-its-lorentz-action
+the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add the-three-expansions-the-case-does-not-have
+what-the-coefficient-is-for-in-the-massless-scalar-case                     why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration
 ```
 
-**The other 159 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully, not
-63 operations.
+**The other 157 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully, not
+63 operations. Nine of the original twenty-seven left this list without an edit: five were migrated and four were
+detector false positives, named in §*Corrections*.
 
-### B. Physics, a unit shape and $\hbar$ — 121 pairs, order inside the pair
+### B. Physics, a unit shape and $\hbar$ — 119 pairs, order inside the pair
 
 **$\hbar$ first, then the units, then the sentence.** The $\hbar$ pass rewrites displays, and the sentence must land at
-the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 16 / 26 /
-37 / 29 / 13 over 1, 2–5, 6–15, 16–40, 41+ units.
+the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 15 / 29 /
+37 / 26 / 12 over 1, 2–5, 6–15, 16–40, 41+ units.
 
-### C. Physics, $\hbar$ only — 143 pairs, 1247 occurrences
+### C. Physics, $\hbar$ only — 145 pairs, 1287 occurrences
 
 **Nothing is undecided here.** The convention is in §*The Five Replacements*: $h=1$, so $\hbar=1/2\pi$ printed and never
 $1$; $2\pi\hbar\to1$; $\hbar c\to1/(2\pi)$; $\hbar/2\to1/(4\pi)$. What remains is that it has not been applied to a
@@ -461,12 +487,12 @@ $\hbar$, a $2\pi\hbar$ that must fold, an $\hbar/2$, and an $\hbar c$.
 becomes $1$, and the $2\pi$ must not survive as $2\pi\cdot1/(2\pi)$. A blind substitution leaves a display that is
 arithmetically right and unreadable.
 
-### D. The internal articles — 68 files, no pairs, never counted before
+### D. The internal articles — 69 failing files, no pairs, never counted before
 
 The task names "the physics **and internal** articles corpus", and `articles_internal/` is in the sweep's scope
-(`**/*.md`, minus `archives/`, `audits/`, `migration-reports/`). It has **137 files, 68 failing**, 782 unit shapes and
-241 $\hbar$; those numbers are inside the `--all` totals and outside the pair counts, which is why a pair-only report
-says "450 failing" while the sweep says 857 failing files.
+(`**/*.md`, minus `archives/`, `audits/`, `migration-reports/`). It has **137 files, 69 failing**, 777 unit shapes,
+241 $\hbar$ and one sentence-only file; those numbers are inside the `--all` totals and outside the pair counts, which
+is why a pair-only report says "450 failing" while the sweep says 870 failing files.
 
 **No file here has a `_simplified` mirror**, so there is no pair to keep in step: **one file per commit**, and the
 report file is named after the file, not after a pair. Everything else is §*Per-Article Steps* unchanged, including the
@@ -474,9 +500,10 @@ sentence — placed once, at the first number of Planck units, and absent if the
 
 | | files | numbers | $\hbar$ |
 |---|---|---|---|
-| D1. a unit shape, no $\hbar$ | 30 | 394 | 0 |
-| D2. a unit shape and $\hbar$ | 18 | 388 | 154 |
+| D1. a unit shape, no $\hbar$ | 30 | 392 | 0 |
+| D2. a unit shape and $\hbar$ | 18 | 385 | 154 |
 | D3. $\hbar$ only | 20 | 0 | 87 |
+| S. the sentence alone | 1 | 0 | 0 |
 
 **Start with D3**: twenty files, 87 occurrences, the rule already written — the cheapest work in the corpus and the
 right rehearsal for C. Then D1, then D2 ($\hbar$ first, as in B). The three largest are
@@ -488,6 +515,34 @@ right rehearsal for C. Then D1, then D2 ($\hbar$ first, as in B). The three larg
 sentences like "the value is $0.23$ in GeV" that were never meant to be published. The conversion still applies — the
 number is the number — but where a note's arithmetic is a scratch calculation rather than a claim, convert it and say so
 in the report rather than rewriting the note's argument, which the migration has no business touching.
+
+### D4. The five constants — the queue no count in this note has ever held
+
+**The sweep sees nine unit shapes and $\hbar$. It has never seen $c$, $G$, $h$, $k_B$ or $\epsilon_0$**, and §*The
+Five Replacements* requires them deleted from every display. A page can print nine zeros, convert every number correctly,
+and still carry $2GM/c^{2}$ — that is what happened to `gravitation-as-curvature` on the first pass of this session, and
+the gate caught it only where a constant sat next to $\pi$.
+
+A first screen over the math spans of the 2225 files, counting a standalone symbol:
+
+| symbol | occurrences | files |
+|---|---|---|
+| $c$ | 13426 | 1207 |
+| $h$ | 8582 | 890 |
+| $G$ | 3293 | 428 |
+| $k_B$ | 772 | 88 |
+| $\epsilon_0$ | 286 | 96 |
+| any of the five | — | **1589** |
+
+**Read those numbers as an upper bound, not a queue.** `c` is also the subscript of $c_F$, $c_D$, $c_S$; `h` is also
+$h_{00}$ and the height; the screen above excludes subscripted names but not every legitimate use. It still says the
+order of magnitude: **of order 1500 files carry a constant in a display**, so "nine zeros" has been a necessary and
+never a sufficient test, and the corpus has a queue that no class A–D line counts.
+
+**What this costs the plan:** each migrated page needs one extra read — §*The Five Replacements* against every display,
+with $c$ and $h$ read in context rather than matched. No new class is needed; the work belongs to the pair or file
+already being migrated, and a pair is not done until the read is done. The count above is the size of the read, not a
+new queue.
 
 ### E. The constant is the claim — no exemption, the constant is $1$
 
@@ -526,8 +581,13 @@ because it was force-added. A report that exists on one disk is not an audit tra
 
 ### H. The order, and the check that the queue is moving
 
-1. A's 27 singletons. 2. A, band by band. 3. D3, then D1, then D2 — the internal queue, cheapest class first. 4. B, band
-by band, $\hbar$ first inside each pair. 5. C, after the one probe. There is no step 6: nothing waits on a decision.
+1. S, the 22 sentence-only files, and A's 18 singletons. 2. A, band by band. 3. D3, then D1, then D2 — the internal
+queue, cheapest class first. 4. B, band by band, $\hbar$ first inside each pair. 5. C, after the one probe. There is no
+step 6: nothing waits on a decision.
+
+**Inside every pair, and before its commit: the constant read.** The sweep cannot see $c$, $G$, $h$, $k_B$ or
+$\epsilon_0$ (§*D4*); one pass of §*The Five Replacements* against every display is part of the pair, not an extra
+step.
 
 **Every ten pairs — or ten internal files — remeasure the corpus.** Clean should rise by the number committed and the
 class should fall by the same. If a class moves that had no commits, the instrument changed rather than the corpus.
@@ -535,7 +595,8 @@ class should fall by the same. If a class moves that had no commits, the instrum
 comparable, and the internal corpus was never in the count at all. Change the instrument only for a false positive that
 has been read and named, then re-run `--all` so before and after sit on the same rule.
 
-**The end state**: `migration_sweep.py --all` printing **2225 files, 0 failing** — A, B, C, D1, D2 and D3 all at zero,
+**The end state**: `migration_sweep.py --all` printing **2225 files, 0 failing** — A, B, C, S, D1, D2 and D3 all at zero,
+every display read once for the five constants,
 no exemption beyond the authority and its mirror, no blocked class. Nothing else counts as done.
 
 ## Corrections found while running this note
@@ -555,6 +616,11 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a converted display chain still balances | it keeps the page's own rounding: $2.33\times10^{5}\times7.19\times10^{-5}=16.75$ printed as $16.8$ becomes $7.61\times10^{-15}\times7.19\times10^{-5}=5.47\times10^{-19}$, and the round $17\ \mathrm{GeV}$ is $5.56\times10^{-19}$; the 0.3 per cent is the page's, not the migration's |
 | the sentence is demanded by a file with no unit | the trigger is a hard unit shape, or a Planck number of the form $10^{-18}$ and beyond (or $10^{+30}$ and beyond); $10^{-15}$–$10^{-17}$ are float tolerances (`the-variation-in-frame-letters` was failing on $8.9\times10^{-16}$) |
 | "2226 files, 857 failing" beside a table of 1045 pairs | the **internal corpus** (137 files, 68 failing) is inside the file count and outside every pair; the queue table omitted it until this revision |
+| a subscript label is a unit | `S_{\text{min}}` is the minimum, not a minute: a `\text{...}` label in a subscript is skipped, and 3 files left the count |
+| "in second order" is a duration | an ordinal; the word rule asks whether the match is clause-final, and 2 pairs left the count |
+| a bare unit follows every math span | the unit must not be followed by `_`, `^`, `{` or `$`, which put it inside math; the `m` of `m_{\text{IR}}` and of `$m$` is a mass. An author's initial (`J. Fredsted`) is not a joule, and 3 files left the count |
+| "files failing 879" beside a JSON of 855 | the summary counted hard *hits*, one per line, and printed them as files. Four quantities are now printed separately and each file carries `fail` |
+| nine zeros means a pair is done | it means the nine shapes and $\hbar$ are gone. `gravitation-as-curvature` passed the sweep and still carried $8\pi G T$, $F=GMm/r^{2}$ and $16\pi G/c^{4}$; the constant read is part of the check, and the screen in §*D4* puts it at of order 1500 files |
 | the authority is exempt | only its article name was excluded; its `_simplified` mirror (39 unit shapes, one file) was being counted as work, so it joins `EXCLUDED_NAME` — the scope is 2225 files, and the mirror of a definition is a definition |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.

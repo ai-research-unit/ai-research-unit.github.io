@@ -74,7 +74,9 @@ WORD_CTX = [
     re.compile(r"\b(?:a|an|one|per|in)\s+(?:GeV|MeV|TeV|keV|eV)(?![A-Za-z])"),
 ]
 
-BARE_TAIL = re.compile(r"\s*(?:\\,)?\s*(" + UNIT_ALT + r")(?![A-Za-z])")
+# A unit followed by _ , ^, { or a closing $ is inside math, so it is a letter
+# (the m of m_{\text{IR}}, the m of $m$), not a metre.
+BARE_TAIL = re.compile(r"\s*(?:\\,)?\s*(" + UNIT_ALT + r")(?![A-Za-z_^{$])")
 HYBRID = re.compile(r"(?<![A-Za-z0-9])(" + UNIT_ALT + r")\s*\$\s*\^\s*\{?\s*[-−]?\d")
 # M_{P} is the Planck mass, a scale name like M_X; the rest are units.
 SYMBOL = re.compile(r"\\ell_\{?P\}?|(?<![A-Za-z\\])(?:l|t|m|E|T|q|p|F|A|B|H)_\{?P\}?|(?<![A-Za-z\\])[A-LN-Z]_\{?\\mathrm\{P\}?")
@@ -206,6 +208,9 @@ def sweep(path):
         # the Coulomb channel, the K of the Keldysh kernel, not a coulomb or a kelvin.
         if cmd == "text" and re.fullmatch(r"\s*[A-Za-z]\s*", inner):
             continue
+        # A subscript label is never a unit: S_{\text{min}} is the minimum, not a minute.
+        if cmd == "text" and re.fullmatch(r"\s*[A-Za-z]+\s*", inner) and text[max(0, off - 2):off] in ("_{", "^{"):
+            continue
         if re.fullmatch(r"\s*[A-Za-z]\s*", inner) and text[max(0, off - 2):off] in ("_{", "^{"):
             continue
         if unit_content(inner):
@@ -215,6 +220,9 @@ def sweep(path):
     # 2. bare unit right after a math span
     for s, e, _kind in spans:
         m = BARE_TAIL.match(no_displays, e)
+        # "J. Fredsted" is an author's initial, not a joule.
+        if m and re.fullmatch(r"[A-Z]", m.group(1)) and no_displays[m.end():m.end() + 1] == ".":
+            m = None
         if m:
             ln = line_of(text, e)
             add(ln, "bare", m.group(0).strip() + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
@@ -242,6 +250,13 @@ def sweep(path):
                 # is surfaced for review and does not gate.
                 if det.lower() in ("a", "an") and not word.lower().endswith("s"):
                     verdict = False
+                if word.lower() == "second":
+                    verdict = False
+            # "in second order" is an ordinal; only a clause-final "in second"
+            # would be a duration.
+            if re.search(r"\bsecond\b", m.group(0), re.I) and not re.match(
+                    r"\s*(?:[.,;:)]|$|and\b|or\b)", masked[m.end():m.end() + 12]):
+                verdict = False
             add(ln, "word", m.group(0) + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""),
                 hard=verdict)
 
@@ -301,10 +316,13 @@ def sweep(path):
     needs = any(h[3] and h[1] != "mixed" for h in hits) or bool(PLANCK_NUM.search(text))
     sentence_state = "once" if present == 1 else ("absent" if present == 0 else f"{present}x")
 
+    bad_sentence = bool(needs) and present != 1
     return dict(path=str(p), hits=hits, counts=counts, present=present,
                 needs=bool(needs), sentence=sentence_state,
                 hard=sum(1 for h in hits if h[3]),
-                review=sum(1 for h in hits if not h[3]))
+                review=sum(1 for h in hits if not h[3]),
+                sentence_fail=bad_sentence,
+                fail=bool(sum(1 for h in hits if h[3]) or bad_sentence))
 
 
 def report(r, strict=False):
@@ -368,15 +386,17 @@ def main(argv):
         return 2
     results = []
     failed = 0
+    hits = 0
     for f in files:
         r = sweep(f)
         results.append(r)
         hard = report(r, strict)
+        hits += hard
         if hard:
             failed += 1
     tot = {k: sum(r["counts"][k] for r in results) for k in results[0]["counts"]}
     print("\nTOTAL " + " ".join(f"{k}={v}" for k, v in tot.items()))
-    print(f"files {len(results)}  failing {failed}  "
+    print(f"files {len(results)}  failing {failed}  hard hits {hits}  "
           f"with sentence {sum(1 for r in results if r['present'])}")
     if as_json:
         pathlib.Path(as_json).write_text(json.dumps(results, indent=1))
