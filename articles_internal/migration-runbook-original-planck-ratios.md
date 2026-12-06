@@ -17,12 +17,13 @@ corrections listed at the end of this note.
 
 | | count |
 |---|---|
-| files in scope | 2226 |
-| pairs | 1045 |
+| files in scope | 2225 — 2088 in the physics pairs, 137 internal |
+| physics pairs | 1044 |
 | pairs clean | 594 |
-| pairs failing | 451 — 308 on a unit shape, 143 on $\hbar$ alone |
-| files clean | 1368 |
-| files failing | 858 — 575 carrying a unit shape, 283 that carry nothing but $\hbar$ |
+| pairs failing | 450 — 307 on a unit shape, 143 on $\hbar$ alone |
+| internal files clean | 69 |
+| internal files failing | 68 — 48 on a unit shape, 20 on $\hbar$ alone |
+| files failing | 857 — 789 physics, 68 internal |
 | $\hbar$-bearing files / occurrences | 487 / 2711 |
 
 **Committed, one pair per commit.** The first five (`0b7bcf3` … `bdc6bb6`) were the pilot set; the ten below
@@ -59,8 +60,9 @@ positives, and the corrected instrument passes them with no change to the files:
 
 **What remains is itemised in §What Remains, class by class, with the queue named.**
 
-**What is not started:** the $\hbar$ class (§*The Five Replacements*). **Nothing is blocked and nothing is
-exempt.** The five constants are $1$ — $c=G=h=k_B=\epsilon_0=1$ — and a page whose *subject* is one of them is
+**What is not started:** the $\hbar$ class (§*The Five Replacements*) and the whole **internal corpus** — 137
+files under `articles_internal/` that no pair covers and no report has ever counted. **Nothing is blocked and nothing
+is exempt** beyond the authority and its mirror (§*F*). The five constants are $1$ — $c=G=h=k_B=\epsilon_0=1$ — and a page whose *subject* is one of them is
 migrated like any other: [the local thermal structure](../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html)
 sets $k_B=1$ and its claim is then a statement about the period, which is what the page was always about.
 
@@ -356,9 +358,14 @@ The sweep is only worth the gate if it is quiet on finished files and loud on br
 
 **A file that fails one of these is not migrated, whatever else was done to it.** The remaining shape is named in the report and left for the next pass; it is never left unnamed.
 
+**An internal file has no pair.** Six of the seven apply as written; the seventh becomes "the one file, one commit, sweep
+`CLEAN` on it, KaTeX $0$". Nothing else changes — the sentence is still placed once at the first number of Planck units,
+and a note with no dimensional quantity still takes none.
+
 ## Commit
 
-One article pair per commit, on branch `migrate/ratios`.
+One article pair per commit, on branch `migrate/ratios`; one internal file per commit, the same message with the pair's
+second half dropped.
 
 ```
 Migrate <slug> to original Planck ratios
@@ -373,39 +380,43 @@ Values replaced (audit trail, not published):
   1.00e6 GeV^2 -> 1.067 7e-33  1.78e-24 kg -> 3.262 8e-17
 ```
 
-**Report** one file per article at `articles_internal/migration-reports/<slug>.md`: the value list, the sweep output, the collisions, the blocks. The commit carries the two article files and nothing else.
+**Report** one file per article at `articles_internal/migration-reports/<slug>.md`: the value list, the sweep output,
+the collisions, the blocks. The commit carries the two article files — or the one internal file — and nothing else.
 
 **The reports and the sweep are not in history.** `.gitignore` line 20 excludes `articles_internal/`; this note and `migration_gate.py` are tracked only because they were force-added, and `migration_sweep.py` and `migration-reports/` were not. A report that exists on one disk is not an audit trail — `git add -f` the sweep, or accept that the gate cannot be reproduced from the repository.
 
 ## What Remains
 
 **Counted, not estimated.** `articles_internal/migration_sweep.py --all`, branch `migrate/ratios`, 2026-12-06, after
-the fifteen pairs committed so far. The pair is the working unit and one commit is one pair.
+the fifteen committed pairs. Two corpora, and the second one is the omission the first session never counted: the
+**physics pairs** (`articles_physics/` with its `_simplified` mirror) and the **internal articles**
+(`articles_internal/`, 137 files, no mirrors, therefore one file per commit).
 
-| class | pairs | files | what has to happen | left |
+| class | pairs | files | numbers left | $\hbar$ left |
 |---|---|---|---|---|
-| **A.** a unit shape, no $\hbar$ | 188 | 371 | convert the number, delete the unit, place the sentence | 4318 numbers |
-| **B.** a unit shape and $\hbar$ | 121 | 204 | the same, after the $\hbar$ pass | 2136 numbers, 1297 $\hbar$ |
-| **C.** $\hbar$ only | 143 | 283 | the $\hbar$ rule alone (§*The Five Replacements*) | 1414 $\hbar$ |
-| clean | 594 | 1368 | nothing | — |
-| **total** | **1045** | **2226** | | |
+| **A.** physics, a unit shape, no $\hbar$ | 186 | 372 | 3560 | 0 |
+| **B.** physics, a unit shape and $\hbar$ | 121 | 242 | 2073 | 1223 |
+| **C.** physics, $\hbar$ only | 143 | 286 | 0 | 1247 |
+| **D1.** internal, a unit shape, no $\hbar$ | — | 30 | 394 | 0 |
+| **D2.** internal, a unit shape and $\hbar$ | — | 18 | 388 | 154 |
+| **D3.** internal, $\hbar$ only | — | 20 | 0 | 87 |
+| clean | 594 | 1188 | — | — |
+| clean internal | — | 69 | — | — |
+| **total** | **1044** | **2225** | **6415** | **2711** |
 
-A, B and C are disjoint, cover every pair that is not clean, and add to 452 — 309 pairs carry a unit shape and 143
-carry $\hbar$ alone. **451 of the 452 fail the sweep and one does not**: `the-content-meter-and-the-size-of-the-truncation`
-has two review hits, both "a meter" in the sense of a gauge, so it is clean, and it is the reason the Status table above
-counts 308 unit-shape pairs and not 309. **There is no fourth class.** A page whose subject is a constant is an A, B
-or C pair (§*D* below), and migrating it is the same operation: the constant is $1$, so the page is converted, not
-excused.
+**Read the table as two independent queues that share one rule.** Physics: 450 failing pairs, 789 failing files.
+Internal: 68 failing files out of 137. Together 857 failing files, and 6415 unit shapes plus 2711 $\hbar$ to remove.
+**No further class exists; there is no exemption list and no blocked set** — a page whose subject is a constant is an
+A, B or C pair (§*E*) and is converted, because the constants are $1$.
 
-### A. The 188 with a unit shape and no $\hbar$ — this is the queue
+### A. Physics, a unit shape and no $\hbar$ — 186 pairs, and here is the sitting
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 27 | 54 | 35 | 45 | 27 |
-| median units in the band | 1 | 3 | 8 | 26 | 63 |
+| pairs | 27 | 53 | 35 | 44 | 27 |
 
-**The 27 singletons are the next sitting** — one number, one sentence, one commit each, and the routine is already
-written in §*Per-Article Steps*:
+**The 27 singletons, verified slug by slug against the sweep** (their file sets match exactly), one number, one
+sentence, one commit each:
 
 ```
 gravitation-as-curvature                                      instantons-and-solitons-in-biquaternionic-form
@@ -427,80 +438,105 @@ the-three-expansions-the-case-does-not-have                    what-the-coeffici
 why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration
 ```
 
-**The other 161 are the same routine at length**, taken in band order, smallest first. A pair of 63 numbers is one page
-read carefully, not 63 operations; the band is a measure of sitting time, not of difficulty.
+**The other 159 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully, not
+63 operations.
 
-### B. The 121 that carry both — order inside the pair
+### B. Physics, a unit shape and $\hbar$ — 121 pairs, order inside the pair
 
 **$\hbar$ first, then the units, then the sentence.** The $\hbar$ pass rewrites displays, and the sentence must land at
-the first number of Planck units, which the rewrite can move; placing it first means moving it twice. B's bands are
-16 / 26 / 37 / 29 / 13 over 1, 2–5, 6–15, 16–40, 41+ units.
+the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 16 / 26 /
+37 / 29 / 13 over 1, 2–5, 6–15, 16–40, 41+ units.
 
-### C. The 143 that carry $\hbar$ and nothing else
+### C. Physics, $\hbar$ only — 143 pairs, 1247 occurrences
 
-**Nothing is undecided here.** The convention is written in §*The Five Replacements*: $h=1$, so $\hbar=1/2\pi$ printed
-and never $1$; $2\pi\hbar\to1$; $\hbar c\to1/(2\pi)$; $\hbar/2\to1/(4\pi)$. What remains is that it has not been applied
-to a single page.
+**Nothing is undecided here.** The convention is in §*The Five Replacements*: $h=1$, so $\hbar=1/2\pi$ printed and never
+$1$; $2\pi\hbar\to1$; $\hbar c\to1/(2\pi)$; $\hbar/2\to1/(4\pi)$. What remains is that it has not been applied to a
+single page.
 
 **Probe once before any bulk pass**: `similitudes-between-the-poisson-bracket-and-the-quantum-commutator`, 103
-occurrences, the largest in the corpus, and the one page where all four cases appear together — a commutator carrying
+occurrences, the largest in the corpus and the one page where all four cases appear together — a commutator carrying
 $\hbar$, a $2\pi\hbar$ that must fold, an $\hbar/2$, and an $\hbar c$.
 
 **The trap, and the only one**: this is not search-and-replace. $[x,p]=i\hbar$ becomes $[x,p]=i/(2\pi)$; $2\pi\hbar$
-becomes $1$, and the $2\pi$ must not survive as $2\pi\cdot1/(2\pi)$; $\hbar c$ becomes $1/(2\pi)$. A blind substitution
-leaves a display that is arithmetically right and unreadable.
+becomes $1$, and the $2\pi$ must not survive as $2\pi\cdot1/(2\pi)$. A blind substitution leaves a display that is
+arithmetically right and unreadable.
 
-### D. The constant is the claim — no exemption, the constant is $1$
+### D. The internal articles — 68 files, no pairs, never counted before
 
-**$c=G=h=k_B=\epsilon_0=1$. That is the whole of it.** A page whose *question* is whether a constant is a scale is
-not set aside; it is migrated, and the question is answered by the rewrite rather than left standing. The two pages
-that were flagged as needing a decision take it as ordinary queue work:
+The task names "the physics **and internal** articles corpus", and `articles_internal/` is in the sweep's scope
+(`**/*.md`, minus `archives/`, `audits/`, `migration-reports/`). It has **137 files, 68 failing**, 782 unit shapes and
+241 $\hbar$; those numbers are inside the `--all` totals and outside the pair counts, which is why a pair-only report
+says "450 failing" while the sweep says 857 failing files.
 
-| pair | class | before | after |
+**No file here has a `_simplified` mirror**, so there is no pair to keep in step: **one file per commit**, and the
+report file is named after the file, not after a pair. Everything else is §*Per-Article Steps* unchanged, including the
+sentence — placed once, at the first number of Planck units, and absent if the file has none.
+
+| | files | numbers | $\hbar$ |
 |---|---|---|---|
-| `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` | B ($\hbar$ 11, tokens 3) | "is $k_B$ a scale of the same kind as $c$?"; $\beta=h/(2\pi k_BT)$ | $k_B=1$, $c=1$; $\beta=1/(2\pi T)$. The question is settled: both are $1$, and what the page proves is that the imaginary-time direction is the algebra's fixed one and the circumference is $1/(2\pi T)$ |
+| D1. a unit shape, no $\hbar$ | 30 | 394 | 0 |
+| D2. a unit shape and $\hbar$ | 18 | 388 | 154 |
+| D3. $\hbar$ only | 20 | 0 | 87 |
+
+**Start with D3**: twenty files, 87 occurrences, the rule already written — the cheapest work in the corpus and the
+right rehearsal for C. Then D1, then D2 ($\hbar$ first, as in B). The three largest are
+`vacuum-value-normalization-energy-mass-wave-number-and-length` (128 units), `the-large-coupling-corner-why-one-over-alpha-s-deletes-the-expansion`
+(105) and `the-adiabatic-corner-what-one-wavelength-over-one-scale-measures-in-fifteen-worked-examples` (45 units and
+47 $\hbar$); they come last in their bands.
+
+**A caution that only applies here.** These are working notes, not articles: they carry shorthand, tables of numbers and
+sentences like "the value is $0.23$ in GeV" that were never meant to be published. The conversion still applies — the
+number is the number — but where a note's arithmetic is a scratch calculation rather than a claim, convert it and say so
+in the report rather than rewriting the note's argument, which the migration has no business touching.
+
+### E. The constant is the claim — no exemption, the constant is $1$
+
+**$c=G=h=k_B=\epsilon_0=1$. That is the whole of it.** A page whose *question* is whether a constant is a scale is not
+set aside; it is migrated, and the question is answered by the rewrite rather than left standing. Two pages look like
+exceptions and are not:
+
+| file | class | before | after |
+|---|---|---|---|
+| `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` | B ($\hbar$ 11, tokens 3) | "is $k_B$ a scale of the same kind as $c$?"; $\beta=h/(2\pi k_BT)$ | $k_B=1$, $c=1$; $\beta=1/(2\pi T)$. Both are $1$; what the page proves is that the imaginary direction is the algebra's fixed one and the circumference is $1/(2\pi T)$ |
 | `the-thermal-circle-inverse-temperature-is-an-inverse-time` | C ($\hbar$ 12, no token) | $\beta=h/(2\pi k_BT)$ sets the circle | $\beta=1/(2\pi T)$, still an inverse energy, still a circle |
 
-**What the migration owes these pages is one sentence, not one exception.** Where a display said "and $k_B$ is a
-free scale", it now says what the number is: $1$, with the period $1/(2\pi T)$ carrying the physics. Nothing is
-deleted that the page needed; the constant was a placeholder for the period and the period is still printed.
+**What the migration owes these pages is one sentence, not one exception.** Where a display said "and $k_B$ is a free
+scale", it now says what the number is: $1$, with the period $1/(2\pi T)$ carrying the physics. Nothing is deleted that
+the page needed; the constant was a placeholder for the period and the period is still printed.
 
-**The test for a page in this family:** after the rewrite, is every claim still a claim about a ratio? If a sentence
-said only "the constant could have been otherwise", it is removed — that sentence is false in these units, and leaving
-it would be the one way to fail the migration. If the page argued that the constant *anchors* a direction, the anchor
-is $1$ and the direction is unchanged.
+**The test:** after the rewrite, is every claim still a claim about a ratio? A sentence that said only "the constant
+could have been otherwise" is removed — it is false in these units, and leaving it is the one way to fail the migration.
+A page that argued the constant *anchors* a direction keeps the argument, with the anchor at $1$.
 
-### E. What the sweep cannot see, so no pair is done at nine zeros
+### F. What the sweep cannot see, so no pair is done at nine zeros
 
-The sweep counts shapes. §*The Shapes a Unit Takes* lists nine of them, and the last three are read-only: the unit
-named rather than measured ("in seconds"), the bare magnitude that takes its unit from the antecedent ("divergence at
-$17$"), and the chain whose rounding the page owns. A pair is done when the sweep prints nine zeros **and** the read
-against §*What Is Left Alone*, §*Check* and §*Done Means* passes. The zeros are a necessary condition and never a
-sufficient one.
+The sweep counts shapes. §*The Shapes a Unit Takes* lists nine, and the last three are read-only: the unit named rather
+than measured ("in seconds"), the bare magnitude that takes its unit from the antecedent ("divergence at $17$"), and the
+chain whose rounding the page owns. A file is done when the sweep prints nine zeros **and** the read against
+§*What Is Left Alone*, §*Check* and §*Done Means* passes. The zeros are necessary and never sufficient.
 
-### F. Out of scope, fixed
+### G. Out of scope, fixed
 
 [Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html) —
-its SI values are the definitions. `articles_external/`, `articles_internal/archives/`, `articles_internal/audits/`.
-Every `migration-*.md`, so this note and the reports are never scanned. `articles_internal/migration_sweep.py` and
-`articles_internal/migration-reports/` are tooling, not corpus, and are not tracked (`.gitignore` line 20); this note is
-tracked only because it was force-added. A report that exists on one disk is not an audit trail.
+its SI values are the definitions — **and its `_simplified` mirror**, which is the same text simplified; both are now
+excluded by name in `EXCLUDED_NAME`, which is why the file count is 2225 and not 2226. `articles_external/`,
+`articles_internal/archives/`, `articles_internal/audits/`. Every `migration-*.md`. `migration_sweep.py` and
+`migration-reports/` are tooling, not corpus, and are not tracked (`.gitignore` line 20); this note is tracked only
+because it was force-added. A report that exists on one disk is not an audit trail.
 
-### G. The order, and the check that the queue is moving
+### H. The order, and the check that the queue is moving
 
-1. A's 27 singletons. 2. A, band by band. 3. B, band by band, $\hbar$ first inside each pair. 4. C, after the one
-probe. There is no step 5: nothing is waiting on a decision, and the constant-is-the-claim pages (D) are inside A, B
-and C and are taken where their band puts them.
+1. A's 27 singletons. 2. A, band by band. 3. D3, then D1, then D2 — the internal queue, cheapest class first. 4. B, band
+by band, $\hbar$ first inside each pair. 5. C, after the one probe. There is no step 6: nothing waits on a decision.
 
-**Every ten pairs, remeasure the corpus.** Clean should rise by ten and the class should fall by ten. If clean rises by
-fewer, a pair was counted twice or a file was out of scope; if a class moves that had no commits, the instrument
-changed rather than the corpus. **That is the failure mode of the first session**: the detector was edited between
-measurements, so no two counts were comparable and "459 failing" was never a measurement of the articles. Change the
-instrument only when a false positive has been read and named, and re-run `--all` afterwards so the before and after
-are taken on the same rule.
+**Every ten pairs — or ten internal files — remeasure the corpus.** Clean should rise by the number committed and the
+class should fall by the same. If a class moves that had no commits, the instrument changed rather than the corpus.
+**That is the failure mode of the first session**: the detector was edited between measurements, so no two counts were
+comparable, and the internal corpus was never in the count at all. Change the instrument only for a false positive that
+has been read and named, then re-run `--all` so before and after sit on the same rule.
 
-**The end state**: `migration_sweep.py --all` printing **1045 pairs and 1045 clean** — A, B and C at zero, no
-exemption list, no blocked class. Nothing else counts as done.
+**The end state**: `migration_sweep.py --all` printing **2225 files, 0 failing** — A, B, C, D1, D2 and D3 all at zero,
+no exemption beyond the authority and its mirror, no blocked class. Nothing else counts as done.
 
 ## Corrections found while running this note
 
@@ -518,5 +554,7 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | the sweep's symbol rule fires on $M_{\mathrm{P}}$ | $M_{\mathrm{P}}$ is a scale name, excluded by rule; the other $X_{\mathrm{P}}$ symbols still fire |
 | a converted display chain still balances | it keeps the page's own rounding: $2.33\times10^{5}\times7.19\times10^{-5}=16.75$ printed as $16.8$ becomes $7.61\times10^{-15}\times7.19\times10^{-5}=5.47\times10^{-19}$, and the round $17\ \mathrm{GeV}$ is $5.56\times10^{-19}$; the 0.3 per cent is the page's, not the migration's |
 | the sentence is demanded by a file with no unit | the trigger is a hard unit shape, or a Planck number of the form $10^{-18}$ and beyond (or $10^{+30}$ and beyond); $10^{-15}$–$10^{-17}$ are float tolerances (`the-variation-in-frame-letters` was failing on $8.9\times10^{-16}$) |
+| "2226 files, 857 failing" beside a table of 1045 pairs | the **internal corpus** (137 files, 68 failing) is inside the file count and outside every pair; the queue table omitted it until this revision |
+| the authority is exempt | only its article name was excluded; its `_simplified` mirror (39 unit shapes, one file) was being counted as work, so it joins `EXCLUDED_NAME` — the scope is 2225 files, and the mirror of a definition is a definition |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.

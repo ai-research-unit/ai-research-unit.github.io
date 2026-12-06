@@ -1,0 +1,388 @@
+#!/usr/bin/env python3
+"""Sweep for the Original-Planck-units migration.
+
+    python3 articles_internal/migration_sweep.py FILE [FILE ...]
+    python3 articles_internal/migration_sweep.py --all [--json OUT] [--strict]
+    python3 articles_internal/migration_sweep.py --scope
+
+Exit 0 when every file is clean, 1 otherwise.  Every hit is printed with its
+line and its shape: a hit is a question, not a verdict.
+
+Shapes it reads:
+  1  token        \\mathrm{unit} or \\text{unit}, including compound units
+  2  bare         a unit right after a math span:  $420$ MeV
+  3  hybrid       a unit with a $^{-2}$ exponent:  GeV$^{-2}$
+  4  word         a unit word in prose:  in kilograms, a few metres
+  5  header       a unit in a table header or a caption
+  6  symbol       a per-unit symbol in a display:  l_P, m_P, \\ell_P
+  7  quotient     a denominator that is a Planck unit:  m/m_P, \\frac{r}{l_P}
+  8  hbar         \\hbar or h/2\\pi, which is 1/2\\pi when h is 1
+  9  sentence     the convention sentence: exactly once, and only if needed
+ 10  mixed        a row or display holding both a Planck number and an SI one
+
+What it cannot see, and the reader must: a column headed "length in metres"
+whose cells are already numbers, a quantity whose dimension is named nowhere, a
+wrong Planck energy, and whether the prose still makes its claim.
+"""
+import json
+import pathlib
+import re
+import sys
+
+# ---------------------------------------------------------------- vocabulary
+
+UNITS = set("""
+m cm mm nm pm fm km s ms ns ps fs min h hr yr K J eV keV MeV GeV TeV Hz kHz
+MHz GHz kg g mg ug t C V W N Pa Wb dyn rad sr atm barn nb pb fb mb mol AU pc
+kpc Mpc ly kyr Myr Gyr
+""".split())
+AUX = {"c"}          # allowed inside a compound unit, never a unit on its own
+UNIT_ALT = "|".join(sorted(UNITS | AUX, key=len, reverse=True))
+UNIT_ALT_ONLY = "|".join(sorted(UNITS, key=len, reverse=True))
+
+SENTENCE = (
+    "We work in the Original Planck Units, so every equation is written in "
+    "dimensionless ratios in those units, with the ratio implicit in the "
+    "letter, and no dimensionful number survives."
+)
+
+WORD_SAFE = (
+    r"(?:kilograms?|grammes?|grams?|metres?|meters?|centimetres?|centimeters?|"
+    r"millimetres?|millimeters?|nanometres?|nanometers?|femtometres?|"
+    r"femtometers?|kilometres?|kilometers?|kelvins?|joules?|coulombs?|"
+    r"amperes?|volts?|watts?|newtons?|pascals?|fermis?|barns?|solar masses?)"
+)
+WORD_SEC = r"(?:seconds?)"
+WORD_UNAMB = (
+    r"(?:electronvolts?|kiloelectronvolts?|megaelectronvolts?|"
+    r"gigaelectronvolts?|teraelectronvolts?)"
+)
+# "a second" is the ordinal as often as the unit: only a number or a
+# preposition licenses it as a unit.
+WORD_CTX = [
+    re.compile(r"\b(?:in|per|into|from|expressed in|measured in)\s+" + WORD_SAFE + r"(?![A-Za-z])", re.I),
+    re.compile(r"\b(?:in|per)\s+" + WORD_SEC + r"(?![A-Za-z])", re.I),
+    re.compile(r"\b(a|an|one|two|three|four|five|six|seven|eight|nine|ten|"
+               r"few|several|many)\s+(" + WORD_SAFE + r")(?![A-Za-z])", re.I),
+    re.compile(r"\b\d[\d.,]*\s*(?:\\times\s*10\^\{?-?\d+\}?)?\s*(?:" + WORD_SAFE +
+               r"|" + WORD_SEC + r")(?![A-Za-z])", re.I),
+    re.compile(r"\b" + WORD_UNAMB + r"(?![A-Za-z])", re.I),
+    # A unit symbol in prose: "5 GeV", "at a GeV".  The eV family and the few
+    # unambiguous length symbols only; a bare "g" or "T" would be a letter.
+    re.compile(r"(?<![\w$\\])\d[\d.,]*(?:\s*\\times\s*10\^\{?-?\d+\}?)?\s*"
+               r"(?:GeV|MeV|TeV|keV|eV|fm|kg|nm|cm|mm|km|Hz)(?![A-Za-z])"),
+    re.compile(r"\b(?:a|an|one|per|in)\s+(?:GeV|MeV|TeV|keV|eV)(?![A-Za-z])"),
+]
+
+BARE_TAIL = re.compile(r"\s*(?:\\,)?\s*(" + UNIT_ALT + r")(?![A-Za-z])")
+HYBRID = re.compile(r"(?<![A-Za-z0-9])(" + UNIT_ALT + r")\s*\$\s*\^\s*\{?\s*[-−]?\d")
+# M_{P} is the Planck mass, a scale name like M_X; the rest are units.
+SYMBOL = re.compile(r"\\ell_\{?P\}?|(?<![A-Za-z\\])(?:l|t|m|E|T|q|p|F|A|B|H)_\{?P\}?|(?<![A-Za-z\\])[A-LN-Z]_\{?\\mathrm\{P\}?")
+QUOTIENT = re.compile(
+    r"(?:\\frac\{[^{}]*\}\{\s*|(?<![A-Za-z0-9])[A-Za-z0-9}\]]*\s*/\s*\(?\s*)"
+    r"(?:\\ell_\{?P\}?|(?:l|t|m|E|T|q|p|A|F|B|H)_\{?P\}?)"
+)
+HBAR = re.compile(r"\\hbar|\\frac\{\s*h\s*\}\{\s*2\s*\\pi(?:\s*\})?|h\s*/\s*\(?\s*2\s*\\pi")
+# A single letter in parentheses is a function argument or an enumeration label
+# -- \beta(g), "kind (c)" -- so a parenthesised unit must be two characters or more.
+HEADER_UNIT = re.compile(
+    r"\(\s*(?:" + "|".join(u for u in sorted(UNITS,) if len(u) > 1) + r")\s*\)"
+    r"|\b(?:in|per)\s+(?:" + UNIT_ALT + r")\b"
+)
+PLANCK_NUM = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^\{?\s*(?:-(?:1[89]|[2-4]\d)|[3-9]\d)\s*\}?")  # not -15..-17: float tolerances
+BARE_MAG = re.compile(r"(?<![\\\w.^{])(?:[1-9]\d{1,6})(?:\.\d+)?(?![0-9}])(?!\s*\\(?:pi|times|alpha|gamma|beta|mu|Lambda))")
+
+EXCLUDED_NAME = {"physics-units-and-the-original-planck-units.md",
+                 "physics-units-and-the-original-planck-units_simplified.md"}
+EXCLUDED_DIRS = {"archives", "audits", "migration-reports", "__pycache__"}
+
+
+# ---------------------------------------------------------------- helpers
+
+def split_math(text):
+    """Return (spans, masked, no_displays).
+
+    masked        both kinds of math blanked, for prose checks
+    no_displays   only $$...$$ blanked, so inline $...$ survives
+    """
+    spans = []
+    for m in re.finditer(r"\$\$(.+?)\$\$", text, re.S):
+        spans.append((m.start(), m.end(), "display"))
+    chars = list(text)
+    for s, e, _ in spans:
+        for i in range(s, e):
+            if chars[i] != "\n":
+                chars[i] = "\0"
+    masked_inline = "".join(chars)
+    for m in re.finditer(r"\$([^$\n\0]+?)\$", masked_inline):
+        spans.append((m.start(), m.end(), "inline"))
+    spans.sort()
+
+    masked = list(text)
+    no_displays = list(text)
+    for s, e, kind in spans:
+        for i in range(s, e):
+            if text[i] == "\n":
+                continue
+            masked[i] = " "
+            if kind == "display":
+                no_displays[i] = " "
+    return spans, "".join(masked), "".join(no_displays)
+
+
+def unit_content(body):
+    """True when the inside of \\mathrm{...} is a unit expression.
+
+    'h.c.' is an abbreviation, not an hour and a c; a period therefore
+    disqualifies the content, as does any word that is not a unit.
+    """
+    if "." in body:
+        return False
+    words = re.findall(r"[A-Za-z]+", body)
+    if not words:
+        return False
+    if not all(w in UNITS or w in AUX for w in words):
+        return False
+    return any(w in UNITS for w in words)
+
+
+def is_header_row(lines, i):
+    """A table row is a header only when a separator line follows it."""
+    if not lines[i].lstrip().startswith("|"):
+        return False
+    j = i + 1
+    while j < len(lines) and not lines[j].strip():
+        j += 1
+    if j >= len(lines):
+        return False
+    nxt = lines[j]
+    return "-" in nxt and bool(re.fullmatch(r"\s*\|?[\s:|-]*-[\s:|-]*\|?\s*", nxt))
+
+
+def math_commands(text, spans, commands=("mathrm", "text")):
+    """Yield (line, offset, rendered) for each \\mathrm{...}-like command in math."""
+    for s, e, _ in spans:
+        body = text[s:e]
+        for m in re.finditer(r"\\(?:" + "|".join(commands) + r")\{", body):
+            i = m.end()
+            depth = 1
+            while i < len(body) and depth:
+                if body[i] == "{":
+                    depth += 1
+                elif body[i] == "}":
+                    depth -= 1
+                i += 1
+            inner = body[m.end():i - 1]
+            yield s + m.start(), s + i, inner, m.group(0)[1:-1]
+
+
+def line_of(text, offset):
+    return text.count("\n", 0, offset) + 1
+
+
+def lineno_table(text):
+    return text.splitlines()
+
+
+# ---------------------------------------------------------------- the sweep
+
+def sweep(path):
+    p = pathlib.Path(path)
+    text = p.read_text(encoding="utf-8", errors="replace")
+    spans, masked, no_displays = split_math(text)
+    lines = lineno_table(text)
+    hits = []          # (line, shape, excerpt, hard)
+    counts = {k: 0 for k in
+              ("token", "bare", "hybrid", "word", "header", "symbol",
+               "quotient", "hbar", "mixed")}
+
+    def add(line, shape, excerpt, hard=True):
+        hits.append((line, shape, excerpt.strip()[:160], hard))
+        counts[shape] += 1
+
+    # 1. unit tokens inside math
+    for off, end, inner, cmd in math_commands(text, spans):
+        # A single letter in \text or a subscripted \mathrm is a label: the C of
+        # the Coulomb channel, the K of the Keldysh kernel, not a coulomb or a kelvin.
+        if cmd == "text" and re.fullmatch(r"\s*[A-Za-z]\s*", inner):
+            continue
+        if re.fullmatch(r"\s*[A-Za-z]\s*", inner) and text[max(0, off - 2):off] in ("_{", "^{"):
+            continue
+        if unit_content(inner):
+            ln = line_of(text, off)
+            add(ln, "token", lines[ln - 1] if ln <= len(lines) else inner)
+
+    # 2. bare unit right after a math span
+    for s, e, _kind in spans:
+        m = BARE_TAIL.match(no_displays, e)
+        if m:
+            ln = line_of(text, e)
+            add(ln, "bare", m.group(0).strip() + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
+
+    # 3. hybrid unit
+    for m in HYBRID.finditer(text):
+        ln = line_of(text, m.start())
+        add(ln, "hybrid", m.group(0) + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
+
+    # 4. unit word in prose
+    for rx in WORD_CTX:
+        for m in rx.finditer(masked):
+            ln = line_of(text, m.start())
+            # "### 3. Second result" is a heading's ordinal, not a duration.
+            if lines[ln - 1].lstrip().startswith("#") and re.search(r"[A-Z]", m.group(0)):
+                continue
+            verdict = True
+            if m.re.groups >= 2:
+                det, word = m.group(1), m.group(2)
+                # "a Gram matrix" is a proper name, not a mass.
+                if word[:1].isupper():
+                    continue
+                # "a meter of the content", "a fermi sea": singular with an
+                # indefinite article reads as an instrument or a name, so it
+                # is surfaced for review and does not gate.
+                if det.lower() in ("a", "an") and not word.lower().endswith("s"):
+                    verdict = False
+            add(ln, "word", m.group(0) + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""),
+                hard=verdict)
+
+    # 5. unit in a table header or a caption
+    for i in range(len(lines)):
+        if is_header_row(lines, i):
+            line = lines[i]
+            inner = re.findall(r"\\(?:mathrm|text)\{([^{}]*)\}", line)
+            if any(unit_content(x) for x in inner):
+                add(i + 1, "header", line)
+            elif HEADER_UNIT.search(line):
+                add(i + 1, "header", line)
+        elif lines[i].lstrip().startswith("**") and HEADER_UNIT.search(lines[i]):
+            add(i + 1, "header", lines[i])
+
+    # 6. per-unit symbols in a display
+    for s, e, kind in spans:
+        body = text[s:e]
+        for m in SYMBOL.finditer(body):
+            ln = line_of(text, s + m.start())
+            add(ln, "symbol", m.group(0) + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
+
+    # 7. quotient over a Planck unit
+    for m in QUOTIENT.finditer(text):
+        ln = line_of(text, m.start())
+        add(ln, "quotient", m.group(0) + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
+
+    # 8. hbar and h/2pi
+    for m in HBAR.finditer(text):
+        ln = line_of(text, m.start())
+        add(ln, "hbar", m.group(0) + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
+
+    # 10. a row, a display or a paragraph holding both a Planck number and an
+    #     SI magnitude.  Review only: a ratio such as 1/137.036 is legitimate.
+    for s, e, kind in spans:
+        body = text[s:e]
+        if PLANCK_NUM.search(body) and BARE_MAG.search(body):
+            ln = line_of(text, s)
+            add(ln, "mixed", body.strip()[:120], hard=False)
+    for i, line in enumerate(lines, 1):
+        if line.lstrip().startswith("|"):
+            if PLANCK_NUM.search(line) and BARE_MAG.search(line):
+                add(i, "mixed", line, hard=False)
+        elif PLANCK_NUM.search(line):
+            for m in PLANCK_NUM.finditer(line):
+                window = line[max(0, m.start() - 60):m.end() + 60]
+                found = [b for b in BARE_MAG.finditer(window)
+                         if not re.match(r"\s*\\?/", window[b.end():b.end() + 3])]
+                if found:
+                    add(i, "mixed", line, hard=False)
+                    break
+
+    # 9. the convention sentence
+    present = text.count(SENTENCE)
+    # Only a real unit, or a number already written in Planck units, calls for
+    # the sentence; a review-level hit is a question, not a dimension.
+    needs = any(h[3] and h[1] != "mixed" for h in hits) or bool(PLANCK_NUM.search(text))
+    sentence_state = "once" if present == 1 else ("absent" if present == 0 else f"{present}x")
+
+    return dict(path=str(p), hits=hits, counts=counts, present=present,
+                needs=bool(needs), sentence=sentence_state,
+                hard=sum(1 for h in hits if h[3]),
+                review=sum(1 for h in hits if not h[3]))
+
+
+def report(r, strict=False):
+    print(f"== {r['path']}")
+    agg = {}
+    for line, shape, excerpt, hard in r["hits"]:
+        key = (line, shape)
+        if key in agg:
+            agg[key][1] += 1
+        else:
+            agg[key] = [excerpt, 1, hard]
+    for (line, shape), (excerpt, n, hard) in sorted(
+            agg.items(), key=lambda x: (x[0][1] != "mixed", x[0][1], x[0][0])):
+        mark = "" if hard else "  (review)"
+        more = f"  x{n}" if n > 1 else ""
+        print(f"   {shape:8s} {line:5d}: {excerpt}{more}{mark}")
+    c = r["counts"]
+    print(f"   [token {c['token']}  bare {c['bare']}  hybrid {c['hybrid']}  "
+          f"word {c['word']}  header {c['header']}  symbol {c['symbol']}  "
+          f"quotient {c['quotient']}  hbar {c['hbar']}  mixed {c['mixed']}]")
+    state = r["sentence"]
+    bad_sentence = (r["needs"] and state != "once")
+    print(f"   sentence: {state}" + ("  NEEDED HERE" if bad_sentence else ""))
+    rows = sum(1 for k, v in agg.items() if v[2])
+    hard = rows + (1 if bad_sentence else 0) + (r["review"] if strict else 0)
+    print(f"   RESULT {'PASS' if not hard else 'FAIL'}  ({hard} hard, {r['review']} review)")
+    return hard
+
+
+def scope():
+    root = pathlib.Path(".")
+    out = []
+    for d, pat in (("articles_physics", "*.md"),
+                   ("articles_physics_simplified", "*.md"),
+                   ("articles_internal", "**/*.md")):
+        for p in sorted((root / d).glob(pat)):
+            if p.name in EXCLUDED_NAME:
+                continue
+            if EXCLUDED_DIRS & set(p.parts):
+                continue
+            if p.name.startswith("migration-"):
+                continue
+            out.append(p)
+    return out
+
+
+def main(argv):
+    if "--scope" in argv:
+        for p in scope():
+            print(p)
+        return 0
+    files = [a for a in argv if not a.startswith("--")]
+    as_json = None
+    if "--json" in argv:
+        as_json = argv[argv.index("--json") + 1]
+    strict = "--strict" in argv
+    if "--all" in argv:
+        files = [str(p) for p in scope()]
+    if not files:
+        print(__doc__)
+        return 2
+    results = []
+    failed = 0
+    for f in files:
+        r = sweep(f)
+        results.append(r)
+        hard = report(r, strict)
+        if hard:
+            failed += 1
+    tot = {k: sum(r["counts"][k] for r in results) for k in results[0]["counts"]}
+    print("\nTOTAL " + " ".join(f"{k}={v}" for k, v in tot.items()))
+    print(f"files {len(results)}  failing {failed}  "
+          f"with sentence {sum(1 for r in results if r['present'])}")
+    if as_json:
+        pathlib.Path(as_json).write_text(json.dumps(results, indent=1))
+        print(f"written {as_json}")
+    return 1 if failed else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))
