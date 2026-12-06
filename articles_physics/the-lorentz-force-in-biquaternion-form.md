@@ -532,7 +532,7 @@ $$
 \vec J = c\,\mu\,\vec j_E - i\,\vec j_H,
 $$
 
-where $\rho_E = \mathrm{div}\,\vec D$ and $\rho_H = -\mathrm{div}\,\vec B$ are the electric and magnetic charge densities, $\vec j_E$ and $\vec j_H$ the corresponding currents, $\vec D = \epsilon\vec E$, and $\vec B = \mu\vec H$. No half power appears, and every entry is the field strength divided by a length: $\rho_E/\epsilon = \mathrm{div}\,\vec E$, $c\,\rho_H$, $c\,\mu\,\vec j_E$ and $\vec j_H$ are all in $\mathrm{V\,m^{-2}}$, the unit of $\tilde F$ over a metre, so the four coefficients of the element share it. The speed of light carries the two conversions, and the impedance is never named: it is $c\,\mu$, which is also $1/(c\,\epsilon)$. Let a second field have field strength
+where $\rho_E = \mathrm{div}\,\vec D$ and $\rho_H = -\mathrm{div}\,\vec B$ are the electric and magnetic charge densities, $\vec j_E$ and $\vec j_H$ the corresponding currents, $\vec D = \epsilon\vec E$, and $\vec B = \mu\vec H$. No half power appears, and every entry is the field strength divided by a length: $\rho_E/\epsilon = \mathrm{div}\,\vec E$, $c\,\rho_H$, $c\,\mu\,\vec j_E$ and $\vec j_H$ are each a field strength divided by a length, so the four coefficients of the element share one dimension. The speed of light carries the two conversions, and the impedance is never named: it is $c\,\mu$, which is also $1/(c\,\epsilon)$. Let a second field have field strength
 
 $$
 \tilde F_2 = i\vec E_2 - c\vec B_2,
@@ -660,7 +660,7 @@ At the level of densities the companion programme replaces the per-particle forc
 | $\vec E, \vec H, \vec B = \mu\vec H$ | Electric field, magnetic field, magnetic induction |
 | $\epsilon, \mu$ | Permittivity and permeability of the medium |
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
-| $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | Speed of light in vacuum |
+| $c_0 = 1$, from $\epsilon_0 = \mu_0 = 1$ | Speed of light in vacuum; the vacuum constants read $1$, so $c_0$ is the ratio's unit and the letter $c$ above is $1/\sqrt{\epsilon\mu}$, a property of the medium |
 | $ϙ$ | Particle charge |
 | $\vec v$ | Particle three-velocity |
 | $\vec v_b$ | Frame (boost) three-velocity |
