@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-transmutation-that-is-not-the-instanton.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The instanton weight $e^{-8\pi^{2}/g_{4}^{2}}=9.0\times10^{-48}$ at $M_{X}$ is built from $g_{4}$ alone,
 so deleting the two scalar masses cannot reach it: of the nine corners it is the only one that keeps both its printed
 number and its subject. The case's own scale is $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$, whose exponent $f/A$ has the

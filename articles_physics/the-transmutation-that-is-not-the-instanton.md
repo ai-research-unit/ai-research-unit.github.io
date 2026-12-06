@@ -5,6 +5,8 @@
 
 ## Introduction
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The question.** Two exponentials stand in this corpus: the instanton weight
 $e^{-8\pi^{2}/g_{4}^{2}}=9.0\times10^{-48}$ at $M_{X}$, and the transmuted amplitude
 $\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)}$. Both are exponentials of a small number's reciprocal, and both are called
