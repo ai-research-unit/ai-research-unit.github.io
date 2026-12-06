@@ -174,7 +174,7 @@ Several special cases are worth recording.
 $$
 \theta_{\mathrm{wgn}}\approx\frac{1}{2}\frac{|\vec v_1\times\vec v_2|}{c^2},
 $$
-the familiar leading Thomas-precession angle. For two boosts of $0.01\,c$ at right angles this gives $\theta_{\mathrm{wgn}}\approx5.0\times10^{-5}$ rad.
+the familiar leading Thomas-precession angle. For two boosts of $0.01\,c$ at right angles this gives $\theta_{\mathrm{wgn}}\approx5.0\times10^{-5}$.
 - **Large rapidities.** If $\theta_{\mathrm{rpd},1},\theta_{\mathrm{rpd},2}\to\infty$ at fixed $\theta\in(0,\pi)$, the formula gives $\tan(\theta_{\mathrm{wgn}}/2)\to\tan(\theta/2)$, hence $\theta_{\mathrm{wgn}}\to\theta$. The limiting Wigner angle is the angle between the two boost directions.
 
 The composition law of a boost $\tilde U_{\Psi,\mathrm b}$ and a rotation $\tilde u_{\mathrm r}$ is immediate: $\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and $\tilde u_{\mathrm r}\tilde U_{\Psi,\mathrm b}$ are both unit-norm biquaternions and both correspond to general Lorentz transformations, but they are generally different elements of the group, differing by the rotation $\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}^{-1}\tilde u_{\mathrm r}\tilde U_{\Psi,\mathrm b}$; the non-commutativity of boosts and rotations is the group-level statement of the same non-closure.

@@ -75,7 +75,7 @@ $$
 v_C=\frac{\sqrt2\,v}{g_4},\qquad M_X^2=16g_4^2v_C^2=32v^2,
 $$
 
-the $\sqrt2$ being arithmetic and not a fit — and every article quoting the sextet's mass uses this conversion. What is not claimed: $32v^2$ is not a mass in kilograms, because all couplings here are symbolic and the conversion of $v_C$ into a number is an experimental question.
+the $\sqrt2$ being arithmetic and not a fit — and every article quoting the sextet's mass uses this conversion. What is not claimed: $32v^2$ is not a mass, because all couplings here are symbolic and the conversion of $v_C$ into a number is an experimental question.
 
 ### 4. The nine that survive, and why they are exactly nine
 

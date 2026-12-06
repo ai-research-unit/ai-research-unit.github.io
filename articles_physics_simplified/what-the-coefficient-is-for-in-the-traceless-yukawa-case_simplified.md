@@ -15,7 +15,9 @@ $$
 \alpha_{4}(\mu)=\frac{\alpha_{4}(\mu_{0})}{1+\dfrac{b_{0}}{2\pi}\alpha_{4}(\mu_{0})\ln\dfrac{\mu}{\mu_{0}}}.
 $$
 
-$b_{0}=34/3>0$, so the coupling falls. The one-loop pole sits at $17\ \mathrm{GeV}$, below $M_{\mathrm{VR}}$ and outside the formula's domain.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+$b_{0}=34/3>0$, so the coupling falls. The one-loop pole sits at $5.56\times10^{-19}$, below $M_{\mathrm{VR}}$ and outside the formula's domain.
 
 ### 2. The three numbers, and what would move them
 

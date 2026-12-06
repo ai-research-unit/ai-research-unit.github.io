@@ -74,7 +74,7 @@ $$
 
 **What the cancellation means.** The coefficient $b_{1}$ is unchanged, and $b_{0}$ was unchanged at the previous order by the same mechanism one order down. The mechanism is not an accident of the first two orders: it is that a scheme change is a coordinate change on the space of couplings, and the first two coefficients of a vector field's expansion at a zero are coordinate-invariant in the sense that the *location* and the *slope ratio* are, while the next coefficient is not.
 
-**Where it fails, and why exactly there.** At third order the same computation produces a residual $\kappa_{1}$-dependent term, because the shift from $\beta$'s third term, from the first term's expansion to third order, and from the second term's expansion to second order no longer align: three contributions, two cancellations. Hence $b_{2}$ is scheme-dependent, and so is every statement built on it — the location of a Landau pole in a named scheme, the value of $\Lambda_{\mathrm{QCD}}$ in MeV, and the size of a "two-loop correction" quoted without a scheme.
+**Where it fails, and why exactly there.** At third order the same computation produces a residual $\kappa_{1}$-dependent term, because the shift from $\beta$'s third term, from the first term's expansion to third order, and from the second term's expansion to second order no longer align: three contributions, two cancellations. Hence $b_{2}$ is scheme-dependent, and so is every statement built on it — the location of a Landau pole in a named scheme, the value of $\Lambda_{\mathrm{QCD}}$, and the size of a "two-loop correction" quoted without a scheme.
 
 ## The Values
 

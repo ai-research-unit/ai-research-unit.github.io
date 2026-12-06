@@ -15,6 +15,8 @@ $$
 
 **The three objects, kept apart.** The running coefficient is a number in a differential equation for a gauge coupling. The nine e-folds are the integral of that equation over the interval. The mass ratio is an eigenvalue ratio of a field-dependent matrix. The third is not obtained from the first two, and the case's contribution to the subject is precisely that separation.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The scope.** Above $M_{\mathrm{VR}}$, at $y'=0$. The numbers are the parent's; this article says what they are statements about.
 
 **Position.** The coefficient stage's second article in *Biquaternion Universe Primordial Model Traceless-Yukawa*, after the coefficient itself. A carry with a warning.
@@ -39,7 +41,7 @@ $$
 
 The coupling falls with increasing $\mu$ because $b_{0}>0$. The formula is the parent's, and the case uses it with the same $b_{0}=34/3$.
 
-**What the solution does at the pole.** The denominator vanishes at $\mu=\mu_{0}\exp\bigl(-2\pi/(b_{0}\alpha_{4}(\mu_{0}))\bigr)$, and the one-loop formula fails there. The parent places the pole at $17\ \mathrm{GeV}$, below $M_{\mathrm{VR}}$, where the theory has already changed description. So the pole is a statement about the formula's domain and not about a physical scale of the phase.
+**What the solution does at the pole.** The denominator vanishes at $\mu=\mu_{0}\exp\bigl(-2\pi/(b_{0}\alpha_{4}(\mu_{0}))\bigr)$, and the one-loop formula fails there. The parent places the pole at $5.56\times10^{-19}$, below $M_{\mathrm{VR}}$, where the theory has already changed description. So the pole is a statement about the formula's domain and not about a physical scale of the phase.
 
 ## The Three Numbers
 
@@ -124,7 +126,7 @@ The coupling falls with increasing $\mu$ because $b_{0}>0$. The formula is the p
 1. The beta function is $-\frac{b_{0}}{16\pi^{2}}g_{4}^{3}$ plus higher orders, with $b_{0}=34/3$.
 2. The one-loop solution is $\alpha_{4}(\mu)=\alpha_{4}(\mu_{0})/(1+\frac{b_{0}}{2\pi}\alpha_{4}(\mu_{0})\ln(\mu/\mu_{0}))$.
 3. $b_{0}>0$, so the coupling falls with increasing $\mu$.
-4. The one-loop pole lies at $17\ \mathrm{GeV}$, below $M_{\mathrm{VR}}$, outside the formula's domain.
+4. The one-loop pole lies at $5.56\times10^{-19}$, below $M_{\mathrm{VR}}$, outside the formula's domain.
 5. $\alpha_{4}(M_{X})=0.058$ and $\alpha_{4}(M_{P})=0.0135$ are the parent's and do not move.
 6. The nine e-folds follow from $b_{0}$ and the interval, both the parent's.
 7. The mass ratio contains no scale: $y$ cancels and $\Xi_{0}$'s eigenvalues are fixed by tracelessness.

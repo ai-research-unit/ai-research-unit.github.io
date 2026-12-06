@@ -55,7 +55,7 @@ To make it a computation: evaluate the two-loop vacuum polarisation with a real 
 ## Five-Sentence Summary
 
 1. $b_0$ and $b_1$ are scheme-independent because a scheme change is a coordinate change and the shift in the second coefficient cancels against the inversion of the first.
-2. At third order the cancellation fails, so $b_2$, $\Lambda$ in MeV, and any "two-loop correction" quoted without a scheme are scheme-dependent.
+2. At third order the cancellation fails, so $b_2$, $\Lambda$, read as a number,, and any "two-loop correction" quoted without a scheme are scheme-dependent.
 3. The values are $\frac{34}{3}C_A^2$ for pure Yang–Mills, $102-\frac{38}{3}N_f$ for QCD, and $6C_A^2$ for super-Yang–Mills, the last from the exact NSVZ expression.
 4. The two-loop fixed point $\alpha^{*}=-4\pi b_0/b_1$ is physical between $8.0526$ and $16.5$ flavours.
 5. The corpus's two-per-cent figure is an order-of-magnitude estimate with a stated purpose, not a computation, and the missing ingredient is the primordial $b_1$.
