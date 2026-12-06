@@ -243,7 +243,7 @@ with $\nu_m=mc/h$ the cyclic wave number in Planck units, in turns per Planck le
 | vacuum permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ |
 | permeability | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=1/(\epsilon_{0P}c^{2})$ |
 | impedance | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-2}$ | $Z_P=h/q_P^{2}=1/(\epsilon_0c)$ |
-| covariant derivative | of $\partial_\mu$ | $l_P$ |
+| covariant derivative | of $\partial_\mu$, $\mathrm{L}^{-1}$ | $1/l_P$ |
 | Fermi constant | $\mathrm{E}^{-2}$ | $E_P^{-2}$ |
 | Lagrangian density | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ |
 

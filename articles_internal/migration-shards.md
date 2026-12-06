@@ -28,7 +28,7 @@ directories, `git status` is clean, and the per-shard report is written.
 
 **The tokens, by unit.** `GeV` $426$, `kg` $253$, `TeV` $229$, `MeV` $200$, `m` $175$, `s` $143$, `eV` $69$, `K` $62$, `J` $54$, `T` $54$, `C` $50$, `keV` $14$, `MHz` $10$, `cm` $8$, the remainder single digits. The five worst articles carry $135$, $69$, $66$, $62$ and $53$ tokens.
 
-**Zero is the target and the count is the meter.** Recount after the merges, per article and in total.
+**Zero is the target and the count is the measure.** Recount after the merges, per article and in total.
 
 ## Shard totals
 
