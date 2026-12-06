@@ -19,23 +19,28 @@ corrections listed at the end of this note.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 624 |
-| pairs failing | 420 — 145 on a unit shape alone, 117 on a unit shape and $\hbar$, 147 on $\hbar$ alone, 11 on the sentence alone |
-| internal files clean | 74 |
+| pairs clean | 602 |
+| pairs failing | 404 — 141 on a unit shape alone, 114 on a unit shape and $\hbar$, 149 on $\hbar$ alone, 0 on the sentence alone |
+| internal files clean | 72 |
 | internal files failing | 63 — 24 on a unit shape alone, 18 on a unit shape and $\hbar$, 20 on $\hbar$ alone, 1 on the sentence alone |
-| files failing | 830 — 767 physics, 63 internal |
+| files failing | 802 — 739 physics, 63 internal |
 | $\hbar$-bearing files / occurrences | 487 / 2711 |
+
+**Measured after the seventh session** (13 pairs: 11 sentence-only, 2 unit-shape). The sentence-only queue is now
+**empty**: 26 S pairs and 52 files are clean, and the class no longer appears in the failing count. Four instrument
+corrections were made in the session and each is listed at the end of this note.
 
 **Four numbers, four different questions, and the first session mixed them.** A *pair* fails if either file does; a
 *file* fails if it has a hard shape or a missing sentence; a *hit* is a line, so one file can carry dozens; and a
-*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 830  hard hits 7211  with sentence 51`), and the JSON
+*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 802  hard hits 7134  with sentence 73`), and the JSON
 carries `fail` per file. Any count quoted without saying which of the four it is has been the source of every
 disagreement in this note.
 
 **Committed, one pair per commit.** The first five (`0b7bcf3` … `bdc6bb6`) were the pilot set; the fifteen below
 are the second and third sessions, `13c4118` … `4c101e8`; the five after them are the fourth, the eleven after
-those the fifth (`f9812855` … `5b0ba4f2`), and the eight after those the sixth (`e62b3891` … `43d6bdc5`).
-Thirty-five pairs in all. Reports in `articles_internal/migration-reports/`.
+those the fifth (`f9812855` … `5b0ba4f2`), the eight after those the sixth (`e62b3891` … `43d6bdc5`), and the thirteen of the seventh
+(`bdf66287e` … `583626995`, plus `b92211bd9` and `633708212`).
+Forty-eight pairs in all. Reports in `articles_internal/migration-reports/`.
 
 | pair | what moved |
 |---|---|
@@ -463,55 +468,55 @@ the thirty-five committed pairs. Two corpora, and the second one is the omission
 
 | class | pairs | files | numbers left | $\hbar$ left |
 |---|---|---|---|---|
-| **A.** physics, a unit shape, no $\hbar$ | 145 | 290 | 3439 | 0 |
-| **B.** physics, a unit shape and $\hbar$ | 117 | 234 | 1971 | 1145 |
-| **C.** physics, $\hbar$ only | 147 | 294 | 0 | 1325 |
-| **S.** physics, the sentence alone | 11 | 22 | 0 | 0 |
-| **D1.** internal, a unit shape, no $\hbar$ | — | 24 | 385 | 0 |
-| **D2.** internal, a unit shape and $\hbar$ | — | 18 | 385 | 154 |
-| **D3.** internal, $\hbar$ only | — | 20 | 0 | 87 |
-| **S.** internal, the sentence alone | — | 1 | 0 | 0 |
-| clean | 624 | 1248 | — | — |
-| clean internal | — | 74 | — | — |
-| **total** | **1044** | **2225** | **6180** | **2711** |
+| **A.** physics, a unit shape, no $\hbar$ | 141 | 282 | 3399 | 0 |
+| **B.** physics, a unit shape and $\hbar$ | 114 | 228 | 1952 | 1124 |
+| **C.** physics, $\hbar$ only | 149 | 298 | 0 | 1345 |
+| **S.** physics, the sentence alone | 26 | 52 | 0 | 0 |
+| **review only**, false positives read and dismissed | 12 | 24 | 0 | 0 |
+| **D1.** internal, a unit shape, no $\hbar$ | — | 24 | 381 | 0 |
+| **D2.** internal, a unit shape and $\hbar$ | — | 18 | 533 | 154 |
+| **D3.** internal, $\hbar$ only | — | 20 | 87 | 87 |
+| **S.** internal, the sentence alone | — | 3 | 0 | 0 |
+| clean | 602 | 1204 | — | — |
+| clean internal | — | 72 | — | — |
+| **total** | **1044** | **2225** | **6352** | **2711** |
 
-**Read the table as two independent queues that share one rule.** Physics: 420 failing pairs, 767 failing files.
-Internal: 63 failing files out of 137, four of them migrated in the sixth session. Together 830 failing files, 6180
-unit shapes and 2711 $\hbar$ to remove.
+**Read the table as two independent queues that share one rule.** Physics: 404 failing pairs, 739 failing files.
+Internal: 63 failing files out of 137. Together 802 failing files, 6352 unit shapes and 2711 $\hbar$ to remove.
 **No further class exists; there is no exemption list and no blocked set** — a page whose subject is a constant is an
 A, B or C pair (§*E*) and is converted, because the constants are $1$.
 
-**Class S is new and it is the cheapest work in the corpus.** Twenty-two files print a number already at Planck scale
-($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all; they need the sentence and nothing else.
-Fifteen are the simplified half of a pair whose article is otherwise clean, which is why they were invisible: they were
-never a unit, and the old sweep counted them as clean and then demanded a sentence it had not counted.
+**Class S is closed.** It was the cheapest work in the corpus: fifty-two files that print a number already at Planck
+scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all, needing the sentence and nothing else.
+All 26 pairs are clean, thirteen of them committed in the seventh session. What the class taught is in §*Corrections*:
+two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 145 pairs, and the singleton queue is empty
+### A. Physics, a unit shape and no $\hbar$ — 141 pairs, and the singleton queue is empty
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 0 | 39 | 36 | 44 | 26 |
+| pairs | 0 | 37 | 34 | 43 | 26 |
 
-**No pair in this class has a single unit any more.** The eighteen singletons are closed: eleven migrated, six that
-the instrument had been falsely failing, and the eighteenth — the Lorentz force — migrated in the sixth session with
-the ruling recorded in §*Corrections*.
+**No pair in this class has a single unit any more.** Nineteen singletons are closed: eleven migrated, seven that the
+instrument had been falsely failing, and the last — `the-conformal-group-in-biquaternionic-form` — whose "unit" was the
+$C$ in $\tilde U_{\mathrm C}$, a table header's symbol column. The Lorentz force closed in the sixth session.
 
-**The 39 two-to-five-unit pairs are the front of the queue**, because each is one sitting. Seven of them were closed in
-the sixth session, and the pattern they established is the one to repeat: find the value in the table or the display,
+**The 37 two-to-five-unit pairs are the front of the queue**, because each is one sitting. Nine of them are closed (seven
+in the sixth session, two in the seventh), and the pattern they established is the one to repeat: find the value in the table or the display,
 multiply by the entry, delete the unit, place the sentence at the first Planck number *in each file that has one*, and
 commit the pair. Two of those seven needed a claim rewritten as well, and §*Corrections* names both.
 
 **The remaining 106 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
 not 63 operations.
 
-### B. Physics, a unit shape and $\hbar$ — 117 pairs, order inside the pair
+### B. Physics, a unit shape and $\hbar$ — 114 pairs, order inside the pair
 
 **$\hbar$ first, then the units, then the sentence.** The $\hbar$ pass rewrites displays, and the sentence must land at
-the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 16 / 26 /
-37 / 26 / 12 over 1, 2–5, 6–15, 16–40, 41+ units. Sixteen single-unit pairs are the cheapest entry into this class,
+the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 15 / 25 /
+37 / 26 / 12 over 1, 2–5, 6–15, 16–40, 41+ units. Fifteen single-unit pairs are the cheapest entry into this class,
 and they are the queue's next visible step after class A.
 
-### C. Physics, $\hbar$ only — 147 pairs, 1325 occurrences
+### C. Physics, $\hbar$ only — 149 pairs, 1345 occurrences
 
 **Nothing is undecided here.** The convention is in §*The Five Replacements*: $h=1$, so $\hbar=1/2\pi$ printed and never
 $1$; $2\pi\hbar\to1$; $\hbar c\to1/(2\pi)$; $\hbar/2\to1/(4\pi)$. What remains is that it has not been applied to a
@@ -552,9 +557,9 @@ see §*Corrections*.
 it is the place to test any bulk method before applying it to the twenty-three others.
 
 The task names "the physics **and internal** articles corpus", and `articles_internal/` is in the sweep's scope
-(`**/*.md`, minus `archives/`, `audits/`, `migration-reports/`). It has **137 files, 63 failing**, 770 unit shapes,
-241 $\hbar$ and one sentence-only file; those numbers are inside the `--all` totals and outside the pair counts, which
-is why a pair-only report says "420 failing" while the sweep says 830 failing files.
+(`**/*.md`, minus `archives/`, `audits/`, `migration-reports/`). It has **137 files, 63 failing**, 1001 unit shapes,
+241 $\hbar$ and three sentence-only files, one of them still failing; those numbers are inside the `--all` totals and
+outside the pair counts, which is why a pair-only report says "404 failing" while the sweep says 802 failing files.
 
 **No file here has a `_simplified` mirror**, so there is no pair to keep in step: **one file per commit**, and the
 report file is named after the file, not after a pair. Everything else is §*Per-Article Steps* unchanged, including the
@@ -691,6 +696,9 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | the mixed-scheme review is a defect | it is a heuristic: a Planck number next to small integers fires it. `the-eight-weyl-fields-above-m-c`'s mirror fires on "$g_*=44$; the electron mass $1.67\times10^{-23}$", where the neighbours are counts of states. Review hits are read and dismissed one at a time, and the dismissal is written in the report. |
 | **every prefix of $\mathrm{eV}$ is one decade step** | it is three. $\mathrm{eV}$ is $3.267\,634\times10^{-29}$, $\mathrm{keV}$ $10^{-26}$, $\mathrm{MeV}$ $10^{-23}$, $\mathrm{GeV}$ $10^{-20}$; the note's table lists only $\mathrm{GeV}$ and $\mathrm{TeV}$, and a run at $\mathrm{eV}$ written as $\mathrm{MeV}$ costs $10^{9}$. `structure-so-n-over-the-reals-in-physics` was first written $-4.44\times10^{-19}$ for $13.6\ \mathrm{eV}$ and is now $-4.44\times10^{-28}$; the joules cross-check ($13.6\ \mathrm{eV}=2.179\times10^{-18}\ \mathrm{J}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$) is what caught it, and every $\mathrm{eV}$-family conversion now carries that check in its report. |
 | a unit removed always leaves a number | a radian does not: it is a ratio of two lengths, so `$\theta=0.3$ rad` is `$\theta=0.3$` and the file then measures nothing. `structure-SU4-basis-construction` takes **no** sentence, verified by running the sweep on a copy with the sentence removed (`PASS`, `sentence: absent`). The same holds for degrees, and for any other unit that is a pure ratio. |
+| a Planck-scale number calls for the sentence | a *residual* does not. `exercise-the-electromagnetic-field-of-a-moving-charge` prints $7\times10^{-12}$ only as "maximum componentwise discrepancy" and $4\times10^{-18}$ as "matched to"; `the-modular-hamiltonian-in-biquaternionic-form` prints $4\times10^{-39}$ as "vanishes to" and $1.0$ "to $10^{-39}$". The sweep now skips a Planck-scale number whose own line says discrepancy, residual, matched, vanishing, agreement or tolerance, or whose number is preceded by "to". Both sentences were left in place: true of the page, uncalled for by the instrument. |
+| a single-letter `\mathrm{}` is a unit | only after a number. `$\mathrm{J}$` is the reflection operator and `$\mathrm{J}_{\mathrm{rfl}}$` its matrix; `$5\,\mathrm{J}$` is joules. The test reads the four characters before the command and accepts a digit, a closing brace or an exponent followed by a space, `\,`, `\;` or `\ `. Six files left the failing set with no edit. |
+| a single-letter table header is a unit column | it is a symbol column. `the-conformal-group-in-biquaternionic-form` failed on `| Locus | Condition on $\tilde U_{\mathrm C}$ | Character |`, where the $C$ is the conformal generator. A real unit header is written "(GeV)" or "in GeV", which `HEADER_UNIT` still catches; the last A-class singleton closed with no edit. |
 | nine zeros means the pair is finished for the reader | it means the nine shapes and $\hbar$ are gone. A wrong exponent passes the sweep unchanged: $-4.44\times10^{-19}$ and $-4.44\times10^{-28}$ are both "a Planck number". The arithmetic cross-check in the report is the only screen, and it is why the reports carry the multiplication rather than only the result. |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
