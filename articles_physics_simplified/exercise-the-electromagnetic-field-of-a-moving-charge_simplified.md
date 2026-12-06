@@ -42,6 +42,8 @@ $R|\vec E_a|$ is independent of $R$ where the velocity field falls one power fas
 
 ### 7. The boost law for the field is a similarity, not a four-vector conjugation
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The field strength is a rank-two object, so the four-vector law $\tilde Q\mapsto\tilde U\tilde Q\tilde U^*$ does not apply to it; the correct boost is the similarity $\tilde F_2=\tilde U_{\Psi,\mathrm b}^\natural\tilde F\tilde U_{\Psi,\mathrm b}=\tilde U_{\Psi,\mathrm b}^{-1}\tilde F\tilde U_{\Psi,\mathrm b}$, which reproduces $\vec E_{\parallel,2}=\vec E_\parallel$, $\vec E_{\perp,2}=\gamma(\vec E_\perp+\vec v_b\times\vec B_\perp)$ and $\vec B_{\perp,2}=\gamma(\vec B_\perp-\frac{1}{c^2}\vec v_b\times\vec E_\perp)$. Across six random boosts and random test fields the similarity matched the standard formulas to $4\times10^{-16}$. Boosting the rest-frame Coulomb field to the lab reproduces the velocity field exactly: for $\vec v=(0.35,-0.25,0.45)c$ with $R=2.609$ and $\kappa=0.439$, the two agreed to $7\times10^{-18}$.
 
 ## What the Article Does Not Claim

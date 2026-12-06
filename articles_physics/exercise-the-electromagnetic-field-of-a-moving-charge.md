@@ -191,6 +191,8 @@ $$
 $$
 whose first term reproduces $\vec E_v$ and whose second reproduces $\vec E_a$ when $D = R\kappa$ and $\vec R = R\vec u_R$ are used. The two factors $1-\beta^2$ and $d\vec\beta/dt'_{\mathrm{ret}}$ make the two parts transform differently under $d\vec\beta/dt'_{\mathrm{ret}}\to-d\vec\beta/dt'_{\mathrm{ret}}$: $\vec E_v$ is even, $\vec E_a$ odd.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The full identity $c\,\mathrm{Vect}\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}\bigr) = \tilde F = i\vec E-c\vec B$ with the component formulas above was verified by finite differencing the potential on accelerated subluminal worldlines, with maximum componentwise discrepancy $7\times10^{-12}$; the scalar part of $(\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}$ was zero to $5\times10^{-12}$. Separately, the velocity bracket $\tilde{F}_v$ matched $i\vec E_v-c\vec B_v$ to $4\times10^{-18}$ and the acceleration bracket $\tilde{F}_a$ matched $i\vec E_a-c\vec B_a$ to $2\times10^{-18}$, so the biquaternion split and the component split are the same split.
 
 ## Problem 3: The Velocity Field and Its $1/R^2$ Falloff
