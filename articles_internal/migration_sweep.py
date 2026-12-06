@@ -95,6 +95,7 @@ PLANCK_NUM = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^\{?\s*(?:-(?:1[89]|[2-4]\
 # A number quoted as a numerical residual is a tolerance, not a quantity:
 # "matched to 4e-18", "zero to 5e-12", "agreement to 1e-16".
 RESIDUAL = re.compile(r"discrepanc|residual|matched|vanish|zero\s+to|agreement|tolerance|"
+                      r"checks?\b[^.]{0,40}?\b(?:gave|give|agree)|agrees?\s+to|"
                       r"round[\s-]?off|precision|accura|holding|holds?\s+to|"
                       r"verified|reproduc|finite[\s-]differenc", re.I)
 
