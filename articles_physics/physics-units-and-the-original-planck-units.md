@@ -90,7 +90,7 @@ Each identity is one quantum of action, whole: $h$ is the action of one cycle, a
 | Planck force | $F_P=\dfrac{c^{4}}{G}$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}$ | $1.210\,256\times10^{44}\ \mathrm{N}$ |
 | Planck power | $E_P/t_P=\dfrac{c^{5}}{G}$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-3}$ | $3.628\,255\times10^{52}\ \mathrm{W}$ |
 | Planck frequency | $f_P=\dfrac{1}{t_P}$ | $\mathrm{T}^{-1}$ | $7.399\,815\times10^{42}\ \mathrm{Hz}$ |
-| Planck wavenumber | $\nu_P=\dfrac{1}{l_P}$ | $\mathrm{L}^{-1}$ | $2.468\,313\times10^{34}\ \mathrm{m^{-1}}$ |
+| Planck wave number | $\nu_P=\dfrac{1}{l_P}$ | $\mathrm{L}^{-1}$ | $2.468\,313\times10^{34}\ \mathrm{m^{-1}}$ |
 | Planck area | $l_P^{2}$ | $\mathrm{L}^{2}$ | $1.641\,344\times10^{-69}\ \mathrm{m^{2}}$ |
 | Planck volume | $l_P^{3}$ | $\mathrm{L}^{3}$ | $6.649\,660\times10^{-104}\ \mathrm{m^{3}}$ |
 | Planck density | $\dfrac{m_P}{l_P^{3}}$ | $\mathrm{M}\,\mathrm{L}^{-3}$ | $8.204\,196\times10^{95}\ \mathrm{kg\,m^{-3}}$ |
@@ -164,7 +164,7 @@ $$
 
 **That sentence is a reminder and not a step.** It is permitted only where the dimension convention is in play, and there it is written once. It is not stamped at the head of every article, because the set is the convention the corpus is written in and not a setting each page adopts; what the sentence says is what the letter already does.
 
-**The conversions, for a page that meets an SI number.** Multiplying a value in an SI unit by the entry gives its number of Planck units: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=2.127\,073\times10^{17}$, $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$.
+**The conversions, for a page that meets an SI number.** Multiplying a value in an SI unit by the entry gives its number of Planck units: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=2.127\,073\times10^{17}$, and $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$ in Planck energies.
 
 **At rest, one number carries four letters.** Since $E_{\mathrm{rest}}=mc^{2}$, $T=mc^{2}/k_B$ and $\nu_m=mc/h$, and since $hc/l_P=E_P$,
 
@@ -172,7 +172,7 @@ $$
 E_{\mathrm{rest}}=m=T=\nu_m ,
 $$
 
-with $\nu_m=mc/h$ the cyclic wavenumber in Planck units, in turns per Planck length; read as a cyclic frequency instead, the same statement is $f_m=m$, with $f_m=mc^{2}/h$. Away from rest the energy takes the temporal chain, $E=\nu_t^{\prime}$ and $p=\nu_\Phi$, from $\nu_t^{\prime}=E/(hc)$ and $\nu_\Phi=p/h$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ is unchanged: the units relabel each letter and alter no relation.
+with $\nu_m=mc/h$ the cyclic wave number in Planck units, in turns per Planck length; read as a cyclic frequency instead, the same statement is $f_m=m$, with $f_m=mc^{2}/h$. Away from rest the energy takes the temporal chain, $E=\nu_t^{\prime}$ and $p=\nu_\Phi$, from $\nu_t^{\prime}=E/(hc)$ and $\nu_\Phi=p/h$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ is unchanged: the units relabel each letter and alter no relation.
 
 **The physics lives in the ratios that remain.** Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m,\,T,\,r)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha_u=1/861.023$ in this set's convention, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number in these units converts back by multiplying by the Planck unit of its dimension, so the change is bookkeeping and no information is lost.
 
@@ -180,7 +180,7 @@ with $\nu_m=mc/h$ the cyclic wavenumber in Planck units, in turns per Planck len
 
 **Six checks, and each is arithmetic.** (1) $p_Pl_P/h$ and $E_Pt_P/h$ are each one to twelve digits. (2) $l_P/m_P=G/c^{2}$ to machine precision. (3) $\lambda_C(m_P)/l_P=1$ and $r_s(m_P)/l_P=2$. (4) $\sqrt{hG/c^{3}}$ from the 2019 SI values reproduces $4.051\,351\times10^{-35}\ \mathrm{m}$. (5) $m_Pc^{2}/k_B$ from the same values reproduces $3.551\,351\times10^{32}\ \mathrm{K}$. (6) $F_P=c^{4}/G$ and $c^{5}/G$ contain no radiation constant and are unchanged by any revaluation of $h$ or $k_B$.
 
-**Every object the corpus writes, and the unit its letter counts.** The tables above give the scales and what they are worth; this one gives the other half of the convention, the dimension of each object and therefore the Planck unit its letter is a number of. $\mathrm{E}$ abbreviates $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$ in this table alone, to keep three columns readable.
+**Every object the corpus writes, and the unit its letter counts.** The tables above give the scales and what they are worth; this one gives the other half of the convention, the dimension of each object and therefore the Planck unit its letter is a number of. $\mathrm{E}$ abbreviates $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$ in this table alone, to keep three columns readable. Each entry in the third column is an identity with the constants in place, before the fold; after it every Planck unit reads $1$, so an entry whose dimension disagrees with the row beside it is a mistake in the entry and not a difference of convention.
 
 | Object | Dimension | Planck unit |
 |---|---|---|
@@ -237,8 +237,8 @@ with $\nu_m=mc/h$ the cyclic wavenumber in Planck units, in turns per Planck len
 | magnetic dipole moment | $\mathrm{Q}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $q_Pl_P^{2}/t_P$ |
 | gauge potential | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $A_P=p_P/q_P=h/(l_Pq_P)$ |
 | electric field | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}\,\mathrm{Q}^{-1}$ | $E_{\imath P}=F_P/q_P$ |
-| magnetic field | $\mathrm{M}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $B_{\imath P}=E_{\imath P}/c$ |
-| $H$ field, magnetisation | $\mathrm{Q}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $H_{\imath P}=h/(q_Pl_P^{2})=A_P/l_P$ |
+| magnetic field | $\mathrm{M}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $B_{\imath P}=E_{\imath P}/c=A_P/l_P$ |
+| $H$ field, magnetisation | $\mathrm{Q}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $H_{\imath P}=B_{\imath P}/\mu_{0P}=c\,q_P/l_P^{2}$ |
 | magnetic flux | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $h/q_P$ |
 | vacuum permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ |
 | permeability | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=1/(\epsilon_{0P}c^{2})$ |
@@ -249,13 +249,15 @@ with $\nu_m=mc/h$ the cyclic wavenumber in Planck units, in turns per Planck len
 
 **A composite takes the product of its rows, and no composite needs a row of its own.** Pressure is the force row over the area row and also the energy-density row; a luminosity is the power row; a Hubble rate is the frequency row; a cosmological constant is the curvature row; $\langle\sigma v\rangle$ is the area row times the velocity row; a power per volume is the power row over the volume row. Multiplying the rows multiplies their units, and the product of the ratios is the ratio of the product.
 
+**The spin row counts action, and the spin quantum is a fraction of it.** $h$ is the action of one full turn, so a state of spin $s$ carries $S=h\sqrt{s(s+1)}/(2\pi)$, and a spin-$\tfrac12$ object has $S_z=h/(4\pi)$. The row says that spin is an action, not that one quantum of spin is $h$.
+
 **A dimensionless object takes no row and no unit.** $\alpha$, $\beta=v/c$, an angle, a mass ratio, the $g$ factor, a strain and the argument of an exponential are numbers already; a row for one of them would divide a pure number by a Planck unit of a dimension it does not have.
 
 **A velocity is the one row the physics had already written as a ratio.** $\beta=v/c$ is a ratio before the convention names it, and it is the model for the rest: the convention creates no ratios, it removes the units in which they were quoted.
 
-**A mass and an angular wavenumber are different rows, and the dispersion box takes the second.** The letter in $\Box_\Phi-\kappa_m^{2}$ is an angular wavenumber in Planck units, not the mass ratio $m$. One full turn relates the two, and the turn is a conversion that appears where a reader passes between them and nowhere in a display that already carries $\kappa_m$.
+**A mass and an angular wave number are different rows, and the dispersion box takes the second.** The letter in $(\Box_\Phi-\kappa_m^{2})\tilde\Xi$ is an angular wave number in Planck units, not the mass ratio $m$. One full turn relates the two, and the turn is a conversion that appears where a reader passes between them and nowhere in a display that already carries $\kappa_m$.
 
-**The electromagnetic rows are unrationalized and carry no circle constant.** With Coulomb's law $F=q_1q_2/(\epsilon_0r^{2})$ and $\epsilon_0=1$, the charge is $q_P=\sqrt{\epsilon_0hc}$, and it reads $1$ because $\epsilon_0$, $h$ and $c$ do. The permittivity row is $\epsilon_{0P}=q_P^{2}/(hc)$, the permeability row follows from $\mu_{0P}\epsilon_{0P}=1/c^{2}$, and the impedance row is $Z_P=h/q_P^{2}=1/(\epsilon_0c)$. **The four components of the potential take one unit, because the temporal slot is a length:** $A_\mu$ carries $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ in all four slots, so it is written in $A_P=p_P/q_P=h/(l_Pq_P)$, and a writing that puts the scalar potential in volts and the vector in $\mathrm{Wb\,m^{-1}}$ carries a factor $c$ between them, which is not a second unit. The fields follow from the same unit, $E_{\imath P}=F_P/q_P$ and $B_{\imath P}=E_{\imath P}/c$, so $q_PE_{\imath P}=F_P$ and $q_PcB_{\imath P}=F_P$ read that the Planck charge in the Planck field feels the Planck force. **A field unit invented independently of this one is the failure mode of the block:** it shows up as a coupling that is not a number.
+**The electromagnetic rows are unrationalized and carry no circle constant.** With Coulomb's law $F=q_1q_2/(\epsilon_0r^{2})$ and $\epsilon_0=1$, the charge is $q_P=\sqrt{\epsilon_0hc}$, and it reads $1$ because $\epsilon_0$, $h$ and $c$ do. The permittivity row is $\epsilon_{0P}=q_P^{2}/(hc)$, the permeability row follows from $\mu_{0P}\epsilon_{0P}=1/c^{2}$, and the impedance row is $Z_P=h/q_P^{2}=1/(\epsilon_0c)$. **The four components of the potential take one unit, because the temporal slot is a length:** $A_\mu$ carries $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ in all four slots, so it is written in $A_P=p_P/q_P=h/(l_Pq_P)$, and a writing that puts the scalar potential in volts and the vector in $\mathrm{Wb\,m^{-1}}$ carries a factor $c$ between them, which is not a second unit. The fields follow from the same unit, $E_{\imath P}=F_P/q_P$, $B_{\imath P}=E_{\imath P}/c$ and $H_{\imath P}=B_{\imath P}/\mu_{0P}$, so $q_PE_{\imath P}=F_P$ and $q_PcB_{\imath P}=F_P$ read that the Planck charge in the Planck field feels the Planck force. **A field unit invented independently of this one is the failure mode of the block:** it shows up as a coupling that is not a number.
 
 ## Summary
 

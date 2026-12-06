@@ -39,7 +39,7 @@ The coupling is $\alpha_u=e^{2}/(\epsilon_0hc)=1.161\,410\times10^{-3}=1/861.023
 
 The letter is the ratio. Because the corpus is written in these units, $m$ is the mass in Planck masses, $r$ the length in Planck lengths, $E$ the energy in Planck energies, and no quotient is printed: the choice of units performs the division once and the letter carries it thereafter. Writing $m/m_P$ would print the denominator the units have already divided by. Each constant then becomes the number one.
 
-At rest one number carries four letters, $E_{\mathrm{rest}}=m=T=\nu_m$, since $m_Pc\,l_P=h$, where $\nu_m=mc/h$ is the mass read as a cyclic wavenumber.
+At rest one number carries four letters, $E_{\mathrm{rest}}=m=T=\nu_m$, since $m_Pc\,l_P=h$, where $\nu_m=mc/h$ is the mass read as a cyclic wave number.
 
 ### 5. The fold, and the exclusive declaration
 

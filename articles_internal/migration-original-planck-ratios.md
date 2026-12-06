@@ -65,7 +65,7 @@ It is permitted only where the dimension convention is in play, it is written on
 
 **A velocity is the one object whose ratio the physics already wrote.** $v/c$ is the $\beta$ the relativity articles carry, and it was a ratio before the migration began. That row is the model for the rest: the migration does not create ratios, it removes the units in which the ratios were quoted.
 
-**A mass and an angular wavenumber are different objects, and the corpus's box needs the second.** The letter in $\Box_\Phi-\kappa_m^{2}$ is the angular wavenumber in Planck units, $\kappa_m$, not the mass ratio $m$. The two are related by one full turn: $\kappa_m$ is a full turn times $m$. **The turn is a conversion and not a notation,** so it appears where a reader passes between the two and nowhere in a display that already carries $\kappa_m$. Writing $m^{2}$ in the box and meaning the mass ratio is the row mixture, and the missing turn is the whole of the error.
+**A mass and an angular wave number are different objects, and the corpus's box needs the second.** The letter in $\Box_\Phi-\kappa_m^{2}$ is the angular wave number in Planck units, $\kappa_m$, not the mass ratio $m$. The two are related by one full turn: $\kappa_m$ is a full turn times $m$. **The turn is a conversion and not a notation,** so it appears where a reader passes between the two and nowhere in a display that already carries $\kappa_m$. Writing $m^{2}$ in the box and meaning the mass ratio is the row mixture, and the missing turn is the whole of the error.
 
 **The electromagnetic rows are the corpus's, and the charge unit carries no circle constant.** The set is unrationalized: Coulomb's law reads $F=q_1q_2/(\epsilon_0r^{2})$ and $\epsilon_0=1$, so the charge unit is $q_P=\sqrt{\epsilon_0hc}$ and the letter $q$ is the charge in those units. **$\epsilon_0$ is the anchor and $\mu_0$ is a whole number too:** $\epsilon_0=1$ and $\mu_0=1$, so $\mu_0\epsilon_0=1/c^{2}$ reads $1=1$ and $c$ needs no setting. With those settings $q_P$ reads $1$, which is the point of the unrationalized choice: nothing in the definition is a fraction and nothing in it is a circle constant. The permittivity is the unrationalized one, $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$; an $\epsilon_0$ taken from a rationalized table belongs to a different law and describes a different charge. The elementary charge is the one number in the set that is not a whole one: $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$, with $\alpha_u=e^{2}/(\epsilon_0hc)=1/861.023$.
 
@@ -84,7 +84,7 @@ It is permitted only where the dimension convention is in play, it is written on
 
 **Setting them to 1 is therefore a consequence, not a convention.** The units were built from these constants, so $c_P/c$, $h_P/h$, $G_P/G$, $k_{BP}/k_B$ and $\epsilon_{0P}/\epsilon_0$ each return $1.000\,000\,000\,000$; $\mu_0$ follows from $\mu_0\epsilon_0=1/c^{2}$ and reads $1$ too; and no charge constant carries a circle constant, because the charge unit is $\sqrt{\epsilon_0hc}$. **The one number in the block that is not $1$ is the elementary charge,** $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$, and it is a measured residue and not a setting.
 
-**The turn lives in one conversion and in no equation.** A display carries $\kappa_m$ where a mass enters the box, and $\kappa_m$ is already the angular wavenumber, so the display is turn-free; the turn appears only when a reader converts $\kappa_m$ into the mass ratio or into the cyclic $\nu$. That is the whole of its effect, and it is why an equation can be turn-free while the convention is built on $h$.
+**The turn lives in one conversion and in no equation.** A display carries $\kappa_m$ where a mass enters the box, and $\kappa_m$ is already the angular wave number, so the display is turn-free; the turn appears only when a reader converts $\kappa_m$ into the mass ratio or into the cyclic $\nu$. That is the whole of its effect, and it is why an equation can be turn-free while the convention is built on $h$.
 
 ## The Operation
 
@@ -131,7 +131,7 @@ It is permitted only where the dimension convention is in play, it is written on
 
 **The display is malformed in the source.** A matrix whose row lengths differ, a bracket that closes nothing, a sum of objects of different rank: the migration rewrites every number and cannot repair an equation that does not add up, and a migrated display of a broken one hides the break under new notation. The break is reported and the article is not touched.
 
-**The letter is carrying two objects.** A letter that names a mass in one display and a wavenumber in the next has one dimension too many for step 1's single row. The case that recurs is $m$ inside $\Box_\Phi-m^{2}$: the box needs an angular wavenumber, so the letter there is $\kappa_m$ and not the mass ratio. The collision is recorded, and the article's own notation is repaired before the migration, not during it.
+**The letter is carrying two objects.** A letter that names a mass in one display and a wave number in the next has one dimension too many for step 1's single row. The case that recurs is $m$ inside $\Box_\Phi-m^{2}$: the box needs an angular wave number, so the letter there is $\kappa_m$ and not the mass ratio. The collision is recorded, and the article's own notation is repaired before the migration, not during it.
 
 ## The Audit
 
@@ -185,7 +185,7 @@ $$
 
 ### A Display Where the Letter in the Box Is an Angular Wavenumber
 
-**Exercises:** the one letter in the corpus that does not mean what it looks like. The Klein-Gordon equation is written with an angular wavenumber in the box, $(\Box_\Phi-\kappa_m^{2})\xi=0$, where $\Box_\Phi$ is the d'Alembertian in Planck lengths and $\xi$ is the real scalar of the field family.
+**Exercises:** the one letter in the corpus that does not mean what it looks like. The Klein-Gordon equation is written with an angular wave number in the box, $(\Box_\Phi-\kappa_m^{2})\xi=0$, where $\Box_\Phi$ is the d'Alembertian in Planck lengths and $\xi$ is the real scalar of the field family.
 
 **The box already carries the ratio of its coordinate.** With $r$ in Planck lengths, $\Box_\Phi$ is dimensionless and needs no factor: there is no $l_P^{2}$ to print and none to absorb. Every letter that carried a dimension now carries its number, and no scale appears:
 
@@ -193,11 +193,11 @@ $$
 \left(\Box_\Phi-\kappa_m^{2}\right)\xi=0 .
 $$
 
-**$\kappa_m$ is the angular wavenumber in Planck units, and it is a full turn times the mass ratio.** For the electron, $m=1.669\,758\times10^{-23}$, so $\kappa_m$ is a full turn times that number, which is $1.049\,140\times10^{-22}$. **The turn appears here and nowhere in an equation,** because the letter in the box is already the angular wavenumber.
+**$\kappa_m$ is the angular wave number in Planck units, and it is a full turn times the mass ratio.** For the electron, $m=1.669\,758\times10^{-23}$, so $\kappa_m$ is a full turn times that number, which is $1.049\,140\times10^{-22}$. **The turn appears here and nowhere in an equation,** because the letter in the box is already the angular wave number.
 
 **The field absorbs nothing.** $\xi$ enters linearly and homogeneously, so a unit on it multiplies both terms and cancels; it is not fixed by the equation and takes no declaration. This is the classification of step 1, and it is the only judgement in the display.
 
-**What would have been wrong.** Two mistakes are the ones to expect here. Writing the mass ratio where the angular wavenumber belongs, $(\Box_\Phi-m^{2})\xi=0$, loses a turn and cannot be repaired by inspection. Writing $l_P^{2}\Box_\Phi$ inside the equation prints a scale in front of an operator, and a reader cannot tell it from a scale left behind by a mistake. **The first is a row mixture and the second is a notation failure, and the two need different fixes.**
+**What would have been wrong.** Two mistakes are the ones to expect here. Writing the mass ratio where the angular wave number belongs, $(\Box_\Phi-m^{2})\xi=0$, loses a turn and cannot be repaired by inspection. Writing $l_P^{2}\Box_\Phi$ inside the equation prints a scale in front of an operator, and a reader cannot tell it from a scale left behind by a mistake. **The first is a row mixture and the second is a notation failure, and the two need different fixes.**
 
 ### An SI Table Becoming a Table of Numbers of Planck Units
 
@@ -210,9 +210,9 @@ $$
 | Compton time | $t$ | $5.988\,892\times10^{22}$ | $8.093\,300\times10^{-21}\ \mathrm{s}$ |
 | Rest energy | $E$ | $1.669\,758\times10^{-23}$ | $8.187\,106\times10^{-14}\ \mathrm{J}$ |
 | Rest temperature | $T$ | $1.669\,758\times10^{-23}$ | $5.929\,897\times10^{9}\ \mathrm{K}$ |
-| Cyclic wavenumber | $\nu$ | $1.669\,758\times10^{-23}$ | $4.121\,484\times10^{11}\ \mathrm{m^{-1}}$ |
+| Cyclic wave number | $\nu$ | $1.669\,758\times10^{-23}$ | $4.121\,484\times10^{11}\ \mathrm{m^{-1}}$ |
 
-**The SI column is the step-2 scaffold and it does not survive.** It is kept here to check the row, and a migrated article prints only the number and the unit's name. **What the case shows.** Every row must equal the SI value divided by its Planck unit. The mass, the energy, the temperature and the cyclic wavenumber are one number here, which is the rest-frame interlock of §*The Original Planck Units*; the *angular* wavenumber of the same electron is that number times a full turn, and it is not this column. When the two routes disagree, the wrong unit was divided into the number.
+**The SI column is the step-2 scaffold and it does not survive.** It is kept here to check the row, and a migrated article prints only the number and the unit's name. **What the case shows.** Every row must equal the SI value divided by its Planck unit. The mass, the energy, the temperature and the cyclic wave number are one number here, which is the rest-frame interlock of §*The Original Planck Units*; the *angular* wave number of the same electron is that number times a full turn, and it is not this column. When the two routes disagree, the wrong unit was divided into the number.
 
 ### A Display Where No Scale Stands in Front
 
@@ -267,4 +267,4 @@ with $N=n+m$, $\prod_{j}$ running over the outgoing legs and $\prod_{i}$ over th
 - *Common Elements Conventions*  -  the glyph catalogue, the operators and the observables.
 - *Norm and Pairing Conventions*  -  the four norms and the sum of four squares.
 - *Audit: The SI Base Dimensions*  -  the dimension-count scan that step 1 makes unnecessary and step 2 makes coarser.
-- *The Three Wavenumbers of a Particle*  -  $\lambda_m$, $\lambda_\Phi$, $\lambda_t$ and the angular wavenumber used above.
+- *The Three Wavenumbers of a Particle*  -  $\lambda_m$, $\lambda_\Phi$, $\lambda_t$ and the angular wave number used above.
