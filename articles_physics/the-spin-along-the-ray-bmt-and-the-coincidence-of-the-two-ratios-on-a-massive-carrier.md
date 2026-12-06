@@ -38,7 +38,7 @@ claim that the coincidence is exact. It is the transport law, the two ratios and
 
 **Standing.** The charge is $e$, the mass $m_e$, the field $\mathbf B$, and the gyromagnetic ratio $g$. The
 anomalous part is $a_e=(g-2)/2=\alpha/2\pi=1.1614\times10^{-3}$, and the tree-level value is $g=2$. The ray's
-direction is $\hat{\mathbf p}$, and the spin's component along it is the helicity.
+direction is $\vec u_p$, and the spin's component along it is the helicity.
 
 ## The Force on a Trajectory from the Guidance Equation
 

@@ -75,12 +75,12 @@ time-dependent problem even when it is numerically small.
 
 The solutions are the static fields, and their signal speed is infinite.
 
-**The Coulomb solution.** $\mathbf E=\frac{q}{4\pi\epsilon_0}\frac{\hat{\mathbf r}}{r^{2}}$ for a point charge at
+**The Coulomb solution.** $\mathbf E=\frac{q}{4\pi\epsilon_0}\frac{\vec u_r}{r^{2}}$ for a point charge at
 rest. If the charge moves, the field at a distance $r$ changes at the same instant, because the equation has no
 time derivative and no retardation. The signal speed is infinite, and the infinity is the statement that the
 equation is elliptic.
 
-**The Biot–Savart solution.** $\mathbf B=\frac{\mu_0}{4\pi}\int\frac{\mathbf j\times\hat{\mathbf r}}{r^{2}}\,\mathrm d^{3}r'$
+**The Biot–Savart solution.** $\mathbf B=\frac{\mu_0}{4\pi}\int\frac{\mathbf j\times\vec u_r}{r^{2}}\,\mathrm d^{3}r'$
 for a steady current. It too is instantaneous: changing the current changes the field everywhere at once.
 
 **No wave.** The wave equation for the potentials becomes Poisson's equation, $\nabla^{2}\phi=-\rho/\epsilon_0$ with
@@ -204,7 +204,7 @@ order $10^{-3}$ at a metre's scale, which is why the corner's circuit laws are a
 7. The induced electric field. Order $(v/c)^{2}$; $\nabla\times\mathbf E=0$ at leading order.
 8. The displacement current's order. $(v/c)^{2}$ times the conduction current.
 9. The circuit's drift velocity. Of order $10^{-3}$ m/s, so $(v/c)^{2}\sim10^{-23}$.
-10. The Coulomb solution. $\frac{q}{4\pi\epsilon_0}\hat{\mathbf r}/r^{2}$, instantaneous.
+10. The Coulomb solution. $\frac{q}{4\pi\epsilon_0}\vec u_r/r^{2}$, instantaneous.
 11. The Biot–Savart solution. Instantaneous, with relative error $(v/c)^{2}$.
 12. The capacitor. $\nabla\!\cdot\!\mathbf j\neq0$; the corner has no solution.
 13. The repair. $\epsilon_0\partial_t\mathbf E$ restores continuity.

@@ -37,10 +37,10 @@ The constant setting is the licence. The Hamiltonian is a constant element $\til
 
 ## The Symbol of the Transform
 
-The transform of the equation. Write $\hat{\tilde\Xi}(\omega)=\int\mathrm{d}t'\,e^{i\omega t'}\tilde\Xi(t')$. The transform of $i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ is
+The transform of the equation. Write $\tilde{Ξ}_{\mathrm{fop}}(\omega)=\int\mathrm{d}t'\,e^{i\omega t'}\tilde\Xi(t')$. The transform of $i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ is
 
 $$
-\big(hf_{\mathrm{frq}}\,e_t-\tilde H_\Psi\big)\hat{\tilde\Xi}(\omega)=0,
+\big(hf_{\mathrm{frq}}\,e_t-\tilde H_\Psi\big)\tilde{Ξ}_{\mathrm{fop}}(\omega)=0,
 $$
 
 because $i \frac{h}{2\pi}\times(-i\omega)=hf_{\mathrm{frq}}$ and $\tilde H_\Psi$ is constant. The operator has become an element. The element is the symbol, and it depends on one real number.

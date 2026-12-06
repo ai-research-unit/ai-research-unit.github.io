@@ -281,7 +281,7 @@ and the same with $Z_L$ and $\xi_{0}$. An amplitude with a longitudinal vector i
 The longitudinal polarisation vector of a vector of mass $M$ and momentum $p$ is
 
 $$
-\epsilon_{L,\imath}=\left(\frac{\lvert\vec p\rvert}{M},\ \frac{E}{M}\hat p\right),
+\epsilon_{L,\imath}=\left(\frac{\lvert\vec p\rvert}{M},\ \frac{E}{M}\vec u_p\right),
 $$
 
 and it satisfies $\sum_{\imath}\varepsilon_{\imath} p_{\imath}\epsilon_{L,\imath}=0$ and $\sum_{\imath}\varepsilon_{\imath}\epsilon_{L,\imath}\epsilon_{L,\imath}=-1$ exactly. Comparing it with $p_{\imath}/M$,

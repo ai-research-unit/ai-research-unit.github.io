@@ -8,7 +8,7 @@
 $$
 \boxed{\;
 \mathcal L_{\mathrm{D}}=\sum_a\frac12m_av_a^{2}
-+\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})}{r}
++\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}{r}
 \;}
 $$
 
@@ -33,7 +33,7 @@ The charge–current term is odd because reversing the current reverses its sign
 
 $$
 \mathcal L_{\mathrm{D}}=\sum_a\frac12m_av_a^{2}
-+\frac{e^{2}}{8\pi r}\Bigl[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})\Bigr],
++\frac{e^{2}}{8\pi r}\Bigl[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)\Bigr],
 $$
 
 the Galilean-invariant $1/c^{2}$ interaction. Its force law is Newton's with the Coulomb force plus the Darwin force, and its solutions are the classical orbits whose $1/c^{2}$ corrections are the spin-independent fine structure.

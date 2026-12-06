@@ -186,7 +186,7 @@ $$
 
 The boost axis runs at the gap, the rate at which every carried direction runs, so the boost of the field's word is not a constant of the motion: its rapidity is an invariant and its axis is a frame datum.
 
-The rotor is carried by the propagator's rotor. $\tilde u_{\mathrm r}(t')=\tilde u_Q(t')\tilde u_{\mathrm r}(0)$, a left multiplication and not a similarity. Its content is geometric: every real direction the field carries, $\hat s=\tilde u_{\mathrm r}\hat s_0\tilde u_{\mathrm r}^{\natural}$, is carried to $\tilde u_Q\hat s\tilde u_Q^{\natural}$, so the whole carried frame turns rigidly.
+The rotor is carried by the propagator's rotor. $\tilde u_{\mathrm r}(t')=\tilde u_Q(t')\tilde u_{\mathrm r}(0)$, a left multiplication and not a similarity. Its content is geometric: every real direction the field carries, $\vec u_s=\tilde u_{\mathrm r}\vec u_s_0\tilde u_{\mathrm r}^{\natural}$, is carried to $\tilde u_Q\vec u_s\tilde u_Q^{\natural}$, so the whole carried frame turns rigidly.
 
 Two of the eight parameters are frozen, and six move. The scale and the rapidity stay where they are. The phase, the rotor's angle, the rotor's axis and the boost's axis all move: the rotor's angle because a product of two rotors is a third rotor whose angle is not that of either factor, the rotor's axis because that composite rotation has an axis of its own, and the boost's axis because the boost is conjugated. The two frozen parameters are $\varrho$ and $\theta_{\mathrm{rpd}}$, and they are the two that unitarity fixes: the flow preserves $\rho_{\mathrm{num}}=2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, and with $\varrho$ fixed that is the same statement as $\theta_{\mathrm{rpd}}$ fixed. The density is therefore preserved too, but it is not a third parameter; it is a function of the two. The six that move are the frame's.
 
@@ -202,10 +202,10 @@ $$
 
 The central phase of the field advances at minus the mean of the two eigenvalues.
 
-Every carried direction runs at the gap. Differentiating $\hat s(t')=\tilde u_Q\hat s(0)\tilde u_Q^{\natural}$ gives
+Every carried direction runs at the gap. Differentiating $\vec u_s(t')=\tilde u_Q\vec u_s(0)\tilde u_Q^{\natural}$ gives
 
 $$
-\frac{d\hat s}{dt'}=\frac{2\pi 2}{h}\,\vec h_\Psi\times\hat s,
+\frac{d\vec u_s}{dt'}=\frac{2\pi 2}{h}\,\vec h_\Psi\times\vec u_s,
 $$
 
 The angular velocity is $2|\vec h_\Psi|\frac{2\pi}{h}$, which is the gap between the eigenvalues and not half of it, because a direction turns at twice the half-angle. In the word's own parameter the half-angle runs at half the gap: $d\theta_{\mathrm{axr}}/dt'=2|\vec h_\Psi|\frac{2\pi}{h}$ for the rotor angle, that is $|\vec h_\Psi|\frac{2\pi}{h}$ for its half. The boost's axis is one more direction carried in this way, and its precession obeys the same law (§*The field's scale and rapidity are constants*).
@@ -322,7 +322,7 @@ Madelung's pair is one case, and the case is characterised. The central field is
 
 The Schrödinger equation is one element of $\mathbb{B}$ acting on another by left multiplication, and the polar word of the second element is substituted into it. The word exists exactly on the invertibles of the algebra, which is the complement of the zero-divisor cone; a generic field is invertible and the flow preserves the cone, so the word exists for all time or for none.
 
-The propagator's word is a central phase times a rotor, with the scale frozen at $1$, the rapidity at $0$ and the boost's axis carrying no data: only the phase and the rotor's angle move. The field's own scale and rapidity are constants of the motion, and they are the only two: the phase and the rotor's angle run, the rotor's axis and the boost's axis precess at the gap, and the flow moves six of the eight parameters. The phase runs at minus the mean of the Hamiltonian's two eigenvalues and the rotor's half-angle at half their gap; a direction the field carries runs at the gap, $d\hat s/dt'=\frac{2\pi 2\vec h_\Psi\times\hat s}{h}$.
+The propagator's word is a central phase times a rotor, with the scale frozen at $1$, the rapidity at $0$ and the boost's axis carrying no data: only the phase and the rotor's angle move. The field's own scale and rapidity are constants of the motion, and they are the only two: the phase and the rotor's angle run, the rotor's axis and the boost's axis precess at the gap, and the flow moves six of the eight parameters. The phase runs at minus the mean of the Hamiltonian's two eigenvalues and the rotor's half-angle at half their gap; a direction the field carries runs at the gap, $d\vec u_s/dt'=\frac{2\pi 2\vec h_\Psi\times\vec u_s}{h}$.
 
 The two norms read different factors: the quaternionic norm is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ and reads the scale and the phase, and the Hermitian norm is $2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ and reads the scale and the boost. Neither reads the rotor.
 

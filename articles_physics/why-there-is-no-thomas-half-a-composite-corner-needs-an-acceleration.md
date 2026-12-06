@@ -80,7 +80,7 @@ $$
 and the composition is symmetric in the two. The order does not matter, and there is no rotation.
 
 **Non-collinear boosts.** Two boosts of rapidities $\theta_1,\theta_2$ whose directions meet at an angle $\phi$
-compose to a boost plus a rotation about the axis $\hat n_1\times\hat n_2$: the axis is perpendicular to both boost
+compose to a boost plus a rotation about the axis $\vec u_n_1\times\vec u_n_2$: the axis is perpendicular to both boost
 directions, so the rotation is a rotation of the spatial frame and not a further boost. The angle is zero if and only
 if $\phi=0$ or $\theta_1=0$ or $\theta_2=0$; a collinear pair and a single boost are the two ways to have no
 rotation.
@@ -165,7 +165,7 @@ the two limits not commute.
 
 **Which commutator.** The two exponentials that fail to commute are a boost $K$ and a boost along a direction the
 velocity has turned into. The turn is supplied by an acceleration, so the second generator is
-$\dot K\propto a$. The commutator is then $[K,\dot K]$, and it is a rotation about $\hat{\mathbf v}\times\mathbf a$.
+$\dot K\propto a$. The commutator is then $[K,\dot K]$, and it is a rotation about $\vec u_v\times\mathbf a$.
 With no force there is no acceleration, $\dot K=0$, the commutator vanishes, and the BCH series is $A+B$ exactly.
 
 **The size.** For two small boosts of rapidities $\theta_1,\theta_2$ at angle $\phi$ the rotation angle is

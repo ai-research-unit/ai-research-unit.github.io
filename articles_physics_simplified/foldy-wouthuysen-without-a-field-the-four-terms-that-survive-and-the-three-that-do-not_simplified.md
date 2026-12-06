@@ -60,12 +60,12 @@ At $1$ eV the electron has $v/c=1.98\times10^{-3}$, so the first correction is $
 ### 7. The reduction is a rotation, and the angle is the corner
 
 $$
-U=\exp\!\left(-\tfrac{\theta}{2}\beta\,\boldsymbol\alpha\cdot\hat{\mathbf p}\right),
+U=\exp\!\left(-\tfrac{\theta}{2}\beta\,\boldsymbol\alpha\cdot\vec u_p\right),
 \qquad \tan\theta=\frac{|\mathbf p|}{m},
 \qquad UHU^{\dagger}=\beta\sqrt{m^{2}+\mathbf p^{2}} .
 $$
 
-The transformed Hamiltonian is diagonal exactly: no remainder, because $\beta$ and $\boldsymbol\alpha\cdot\hat{\mathbf p}$
+The transformed Hamiltonian is diagonal exactly: no remainder, because $\beta$ and $\boldsymbol\alpha\cdot\vec u_p$
 anticommute and square to one. A field would carry $\beta$-odd pieces the rotation cannot remove at any order.
 
 The angle is the corner: $\theta\approx|\mathbf p|/m\approx v/c$, and $\theta\to0$ is the identity, so at rest the
