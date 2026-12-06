@@ -75,7 +75,7 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 <h2 id="introduction">Introduction</h2>
-<p>The Proca word has four parameters and two brackets, and one of its four bracket slots is empty. <em>The Proca Equation in Biquaternionic Polar Variables</em> decomposes the potential as $\tilde A_\Phi=\varepsilon i\,\varrho\,\tilde U$ on the timelike branch and as $\tilde A_\Phi=\varrho\,\tilde U\,\hat u$ on the spacelike one, computes the logarithmic derivative, and tabulates four bracket slots: the scale, which is real central; the phase, which vanishes identically on both branches; the frame's rapidity, which is a Hermitian vector; and the frame's axis, which is a real vector. It then says the sentence that organises everything: in the material sector there is no central bracket, so there is no phase gradient, no guidance equation, and no Madelung pair.</p>
+<p>The Proca word has four parameters and two brackets, and one of its four bracket slots is empty. <em>The Proca Equation in Biquaternionic Polar Variables</em> decomposes the potential as $\tilde A_\Phi=\varepsilon i\,\varrho\,\tilde U$ on the timelike branch and as $\tilde A_\Phi=\varrho\,\tilde U\,\vec u$ on the spacelike one, computes the logarithmic derivative, and tabulates four bracket slots: the scale, which is real central; the phase, which vanishes identically on both branches; the frame's rapidity, which is a Hermitian vector; and the frame's axis, which is a real vector. It then says the sentence that organises everything: in the material sector there is no central bracket, so there is no phase gradient, no guidance equation, and no Madelung pair.</p>
 <p>In frequency space that empty slot has a name, and the name is parity. The Proca symbol is even in the four-wave-number; the Dirac symbol is odd; the Klein–Gordon scalar is even; the Schrödinger symbol is neither. An odd symbol is what a phase bracket can live in and an even one has no room for it, and that is the article's first finding. The parent's bracket table and the symbol's parity table are one table read in two registers.</p>
 <p>The sign of $\langle\tilde A_\Phi\rangle_\natural$ is an indefinite quadratic form on the amplitudes, not a linear functional of the mode coefficients. Two lightlike modes can sum to a timelike one; the invariant of a sum is not the sum of the invariants. So no function of the spectrum determines which branch a field is on, and the chart's piecewiseness cannot be read off the transform's support.</p>
 <p>The parent shows that the word is piecewise in spacetime, because the sign of the invariant varies from event to event. Mode by mode it is not: a Fourier mode is a constant frame, so every mode sits strictly inside one branch. The transform does not remove the branch structure; it moves it from spacetime to the space of amplitudes, where its boundary is the cone $\langle A\rangle_\natural=0$.</p>
@@ -96,11 +96,11 @@ $$</p>
 <p>$$
 \text{timelike:}\quad \tilde A_\Phi=\varepsilon\,i\,\varrho\,\tilde U ,
 \qquad
-\text{spacelike:}\quad \tilde A_\Phi=\varrho\,\tilde U\,\hat u ,
+\text{spacelike:}\quad \tilde A_\Phi=\varrho\,\tilde U\,\vec u ,
 \qquad
-\tilde U=\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\hat u_{\mathrm b}\Bigr) ,
+\tilde U=\exp\Bigl(i\frac{\theta_{\mathrm{rpd}}}{2}\vec u_{\mathrm b}\Bigr) ,
 $$</p>
-<p>with $\varrho\ge0$ the scale, $\varepsilon=\pm1$ the branch label, $\theta_{\mathrm{rpd}}\ge0$ the rapidity, $\hat u_{\mathrm b}$ the boost axis and $\hat u$ a real unit vector. The parent's bracket table is quoted and not re-derived:</p>
+<p>with $\varrho\ge0$ the scale, $\varepsilon=\pm1$ the branch label, $\theta_{\mathrm{rpd}}\ge0$ the rapidity, $\vec u_{\mathrm b}$ the boost axis and $\vec u$ a real unit vector. The parent's bracket table is quoted and not re-derived:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -126,14 +126,14 @@ $$</p>
 <tr>
 <td>frame, rapidity part</td>
 <td>Hermitian vector</td>
-<td>$\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\hat u_{\mathrm b}$</td>
-<td>$-\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\hat u$</td>
+<td>$\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u_{\mathrm b}$</td>
+<td>$-\tfrac12\partial_{\imath}\theta_{\mathrm{rpd}}\,i\vec u$</td>
 </tr>
 <tr>
 <td>frame, axis part</td>
 <td>real vector</td>
-<td>$\sinh^{2}\frac{\theta_{\mathrm{rpd}}}{2}\,\hat u_{\mathrm b}\partial_{\imath}\hat u_{\mathrm b}$</td>
-<td>$-\hat u\,\partial_{\imath}\hat u$ and the conjugated rapidity term</td>
+<td>$\sinh^{2}\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b}\partial_{\imath}\vec u_{\mathrm b}$</td>
+<td>$-\vec u\,\partial_{\imath}\vec u$ and the conjugated rapidity term</td>
 </tr>
 </tbody>
 </table></div>
@@ -225,10 +225,10 @@ $$</p>
 <h2 id="the-lorenz-condition-in-the-chart-on-a-mode">The Lorenz Condition in the Chart on a Mode</h2>
 <p><strong>The parent's divergence display becomes one algebraic equation on a mode.</strong> The parent writes</p>
 <p>$$
-S=\varepsilon\Bigl[c\,\frac{\partial \varrho}{\partial r'_t}-s\,\hat u_{\mathrm b}\cdot\nabla \varrho
-+\tfrac12 rs\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r'_t}-\tfrac12 rc\,\hat u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rpd}}-rs\,\vec\nabla_\Phi\cdot\hat u_{\mathrm b}\Bigr]=0 ,
+S=\varepsilon\Bigl[c\,\frac{\partial \varrho}{\partial r'_t}-s\,\vec u_{\mathrm b}\cdot\nabla \varrho
++\tfrac12 rs\,\frac{\partial\theta_{\mathrm{rpd}}}{\partial r'_t}-\tfrac12 rc\,\vec u_{\mathrm b}\cdot\nabla\theta_{\mathrm{rpd}}-rs\,\vec\nabla_\Phi\cdot\vec u_{\mathrm b}\Bigr]=0 ,
 $$</p>
-<p>with $c=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ and $s=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$, and observes that the first two terms are $\partial_{r'_t}(\varepsilon rc)$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon rs\hat u_{\mathrm b})$. On a mode every derivative becomes a multiplication, so the display collapses to</p>
+<p>with $c=\cosh\frac{\theta_{\mathrm{rpd}}}{2}$ and $s=\sinh\frac{\theta_{\mathrm{rpd}}}{2}$, and observes that the first two terms are $\partial_{r'_t}(\varepsilon rc)$ and the last three are $-\vec\nabla_\Phi\cdot(\varepsilon rs\vec u_{\mathrm b})$. On a mode every derivative becomes a multiplication, so the display collapses to</p>
 <p>$$
 [kA]=2\pi\nu_t'a_t'-2\pi\vec\nu_\Phi\cdot\vec a=0 ,
 $$</p>
@@ -272,11 +272,11 @@ $$</p>
 <td>The mass wave number</td>
 </tr>
 <tr>
-<td>$\tilde A_\Phi=\varepsilon i \varrho\tilde U$, $\varrho\tilde U\hat u$</td>
+<td>$\tilde A_\Phi=\varepsilon i \varrho\tilde U$, $\varrho\tilde U\vec u$</td>
 <td>The word on the timelike and spacelike branches</td>
 </tr>
 <tr>
-<td>$\varrho,\ \varepsilon,\ \theta_{\mathrm{rpd}},\ \hat u_{\mathrm b},\ \hat u$</td>
+<td>$\varrho,\ \varepsilon,\ \theta_{\mathrm{rpd}},\ \vec u_{\mathrm b},\ \vec u$</td>
 <td>Scale, branch label, rapidity, boost axis, spacelike direction</td>
 </tr>
 <tr>

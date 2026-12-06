@@ -93,7 +93,7 @@
 \tilde u_{\mathrm r}=\exp\Bigl(\frac{\theta_{\mathrm{axr}}}{2}\vec u_{\mathrm r}\Bigr),
 $$</p>
 <p>with $\varrho&gt;0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd}}\ge0$, $\theta_{\mathrm{axr}}\in[0,2\pi]$, unit real axes, and the ordering above. The coupled companion orders the rotor on the left; the two orderings differ by a conjugation of the boost axis and the free ordering is used here throughout.</p>
-<p>The letters. The proper density is $\rho_{\mathrm{num}}=\varrho^{2}$ and the Lorentz factor is $\gamma=\cosh\theta_{\mathrm{rpd}}$, so the charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$. The action variable is $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$. The rotor's <strong>body</strong> angular velocity is $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$, and $\hat n_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ is the boost axis carried into the body frame. The idempotents of the declared direction are $\Pi_\pm=\tfrac12(e_t\pm i\vec e_z)$. The mass wave number is $\nu_m=\frac{mc}{h}$.</p>
+<p>The letters. The proper density is $\rho_{\mathrm{num}}=\varrho^{2}$ and the Lorentz factor is $\gamma=\cosh\theta_{\mathrm{rpd}}$, so the charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$. The action variable is $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$. The rotor's <strong>body</strong> angular velocity is $\vec\omega_{\mathrm r}=\tilde u_{\mathrm r}^{-1}\dot{\tilde u}_{\mathrm r}$, and $\vec u_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$ is the boost axis carried into the body frame. The idempotents of the declared direction are $\Pi_\pm=\tfrac12(e_t\pm i\vec e_z)$. The mass wave number is $\nu_m=\frac{mc}{h}$.</p>
 <h2 id="the-action-in-the-word">The Action in the Word</h2>
 <p>The element form. The polar companion's action is</p>
 <p>$$
@@ -102,11 +102,11 @@ $$</p>
 <p>and it is first order: the gradient is the only derivative.</p>
 <p>The kinetic term, in closed form. With the ordering above,</p>
 <p>$$
-L_{\mathrm{kin}}=\frac{h}{2\pi}c\,\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\,\hat n_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr),
+L_{\mathrm{kin}}=\frac{h}{2\pi}c\,\varrho^{2}\Bigl(\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}-\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}\cdot\vec\omega_{\mathrm r}\Bigr),
 $$</p>
 <p>which is the polar companion's display and is quoted, not re-derived. Two features matter and neither is present at the scalar rungs.</p>
 <p>The phase momentum carries $\cosh\theta_{\mathrm{rpd}}$. $p_{\theta_{\mathrm{pha}}}=\frac{h}{2\pi}c\varrho^{2}\cosh\theta_{\mathrm{rpd}}=\frac{h}{2\pi}c\,\rho_{\mathrm{chg}}$. The phase momentum is the charge density, exactly as at the scalar rungs.</p>
-<p>The spin momentum is a vector and it is not zero. $p_{\theta_{\mathrm{axr}}}\hat{\ }=-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\hat n_{\mathrm{rot}}$. This is the article's hinge: at the scalar rungs the rotor's momentum vanishes and the fluid has no spin; here it does not vanish, and the rotor is transported.</p>
+<p>The spin momentum is a vector and it is not zero. $p_{\theta_{\mathrm{axr}}}=-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}$. This is the article's hinge: at the scalar rungs the rotor's momentum vanishes and the fluid has no spin; here it does not vanish, and the rotor is transported.</p>
 <p>The mass term, and the direction it needs. Written on the frame's parts the mass bilinear vanishes identically, because the two parts sit in complementary right ideals and $\mathrm{Sc}$ is cyclic. It returns only when the bilinear carries a fixed unit direction, $\tilde\Xi_R\mapsto\tilde\Xi_R i\vec v$. So the polar action carries a direction the element action does not, and only the directions perpendicular to the frame's third direction give a mass.</p>
 <p>That direction is a ninth object and it is not a coordinate of the word. It is worth stating plainly: the action route at this rung needs data the chart does not supply. The word is a bijection onto the field; the mass direction is data of the value decomposition. A fluid reading that counts eight parameters therefore counts the field and not the action.</p>
 <h2 id="the-variation-the-phase-equation-is-continuity">The Variation: The Phase Equation Is Continuity</h2>
@@ -131,9 +131,9 @@ $$</p>
 <p><strong>The four vanishing momenta.</strong> $p_\varrho=0$, $p_{\theta_{\mathrm{rpd}}}=0$, and the two conjugate to the boost axis vanish identically, on every configuration. Those four coordinates are the scale, the rapidity and the two angles of the boost axis, so their equations are the four constraints, and the four whose momenta do not vanish — the phase and the rotor's three — are the evolutions. The Dirac bracket is built on the four.</p>
 <p>Why the count matters for the fluid. A fluid whose velocity is a unit element fixed by a constraint has no independent acceleration law. That is the sharp difference from the scalar rungs, where the velocity is a gradient and its acceleration is the gradient of the guidance equation. At this rung the acceleration is not a derived object: it is part of the constraint surface, and the spin-half fluid's Euler equation is a consequence of the constraint plus the spin transport, not a third variation.</p>
 <h2 id="the-variation-the-rotors-equation-is-the-spin-transport">The Variation: The Rotor's Equation Is the Spin Transport</h2>
-<p>Varying $\theta_{\mathrm{axr}}$ and the rotor's axis. The rotor appears in the kinetic term through $\vec\omega_{\mathrm r}$ contracted with $\hat n_{\mathrm{rot}}$, and the momenta are the three-vector $-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$. The Euler–Lagrange equation is</p>
+<p>Varying $\theta_{\mathrm{axr}}$ and the rotor's axis. The rotor appears in the kinetic term through $\vec\omega_{\mathrm r}$ contracted with $\vec u_{\mathrm{rot}}$, and the momenta are the three-vector $-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$. The Euler–Lagrange equation is</p>
 <p>$$
-\partial_{t'}\Bigl(-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\hat n_{\mathrm{rot}}\Bigr)=\frac{\partial L}{\partial\theta_{\mathrm{axr}}},
+\partial_{t'}\Bigl(-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,\vec u_{\mathrm{rot}}\Bigr)=\frac{\partial L}{\partial\theta_{\mathrm{axr}}},
 $$</p>
 <p>and on the flow the left side is the spin current's rate.</p>
 <p>The spin current is a momentum. This is what the action route adds: the spin current is $\partial L/\partial\dot\theta_{\mathrm{axr}}$, so it is a derivative and not a bilinear. Under the equation route the same current is written $\tilde\Xi^{*}(\text{generator})\tilde\Xi$, and the two agree. The action route's version says why it is conserved: the action is invariant under a shift of the rotor's angle, and Noether's theorem supplies the current.</p>
@@ -187,7 +187,7 @@ $$</p>
 <td>rotor's body angular velocity</td>
 </tr>
 <tr>
-<td>$\hat n_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$</td>
+<td>$\vec u_{\mathrm{rot}}=\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$</td>
 <td>boost axis in the body frame</td>
 </tr>
 <tr>
@@ -195,7 +195,7 @@ $$</p>
 <td>phase momentum</td>
 </tr>
 <tr>
-<td>$p_{\theta_{\mathrm{axr}}}=-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\hat n_{\mathrm{rot}}$</td>
+<td>$p_{\theta_{\mathrm{axr}}}=-\frac{h}{2\pi}c\varrho^{2}\sinh\theta_{\mathrm{rpd}}\vec u_{\mathrm{rot}}$</td>
 <td>spin momentum</td>
 </tr>
 <tr>
