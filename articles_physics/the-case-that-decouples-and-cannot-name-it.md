@@ -205,12 +205,14 @@ reading — the undefined parameter against the abundant subject — and not the
 
 ## Notation
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | symbol | meaning |
 | --- | --- |
 | $E$ | the energy of the process being asked about |
 | $\mu_{\Xi}$ | the traceless scalar mass; deleted with row $4$ |
 | $\mu_{s}$ | the trace scalar mass; deleted with row $5$ |
-| $M_{\mathrm{VR}}$ | $2.5\times10^{5}$ GeV, the top of the phase |
+| $M_{\mathrm{VR}}$ | $8.17\times10^{-15}$, the top of the phase |
 | $f$ | the chiral decay constant, a low-energy constant and not a case parameter |
 
 ## Further Reading
