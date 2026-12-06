@@ -274,6 +274,12 @@ def sweep(path):
             if lines[ln - 1].lstrip().startswith("#") and re.search(r"[A-Z]", m.group(0)):
                 continue
             verdict = True
+            # A capitalised *spelled* unit word is a proper name: "deviation
+            # from Coulomb", "in Coulomb the virial". Symbols are exempt --
+            # "in GeV" is capitalised and is a unit.
+            tail = m.group(0).split()[-1]
+            if tail[:1].isupper() and re.fullmatch(WORD_SAFE, tail.lower()):
+                continue
             if m.re.groups >= 2:
                 det, word = m.group(1), m.group(2)
                 # "a Gram matrix" is a proper name, not a mass.
