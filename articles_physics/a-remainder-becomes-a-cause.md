@@ -42,10 +42,12 @@ $$
 evaluated on the case's content: the adjoint connections, four Dirac fields from the eight Weyl, and the scalar
 multiplicity. The sign is positive, so $1/\alpha_{4}$ climbs with the energy and the remainder falls.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | scale | $1/\alpha_{4}$ | $\alpha_{4}$ | $\alpha_{4}/\pi$ |
 |---|---|---|---|
-| $M_{X}=2.33\times10^{5}\ \mathrm{GeV}$ | $17.2$ | $0.0581$ | $1.85\%$ |
-| $M_{P}=1.22\times10^{19}\ \mathrm{GeV}$ | $74.2$ | $0.0135$ | $0.43\%$ |
+| $M_{X}=7.61\times10^{-15}$ | $17.2$ | $0.0581$ | $1.85\%$ |
+| $M_{P}=3.99\times10^{-1}$ | $74.2$ | $0.0135$ | $0.43\%$ |
 
 **Two per cent and half a per cent.** The two figures are the same quantity evaluated at two ends of one run. They
 are not a range and not an uncertainty; they are the size of the loop term at two energies, and they fall because
