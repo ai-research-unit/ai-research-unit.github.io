@@ -97,7 +97,9 @@ The fermion mass is multiplicatively renormalised with a divergence proportional
 
 ### 7. Seven counterterms, one identity, one protected zero
 
-Seven structures in the functional give seven counterterms: $\delta Z_A$; $\delta Z_\psi$ and $\delta m_\psi$; $\delta Z_\Xi$ and $\delta m_\Xi$; $\delta q$; and $\delta\varpi$. The Ward identity $Z_1=Z_2$ gives $\delta q/q=\tfrac12\delta Z_A$, so one divergence is dependent and six are independent — the factor $\tfrac12$ is the field strength's square root at a three-field vertex. The seventh, a photon mass, is not merely absent but **forbidden**: a mass term breaks the local phase symmetry, and the same identity that makes the vacuum polarisation transverse forbids the counterterm that would cancel it. So $\delta m_A^{2}=0$ at every order, and $m_\gamma<10^{-18}$ eV is a test of the protection rather than of a tuning.
+Seven structures in the functional give seven counterterms: $\delta Z_A$; $\delta Z_\psi$ and $\delta m_\psi$; $\delta Z_\Xi$ and $\delta m_\Xi$; $\delta q$; and $\delta\varpi$. The Ward identity $Z_1=Z_2$ gives $\delta q/q=\tfrac12\delta Z_A$, so one divergence is dependent and six are independent — the factor $\tfrac12$ is the field strength's square root at a three-field vertex. The seventh, a photon mass, is not merely absent but **forbidden**: a mass term breaks the local phase symmetry, and the same identity that makes the vacuum polarisation transverse forbids We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+the counterterm that would cancel it. So $\delta m_A^{2}=0$ at every order, and $m_\gamma<3.27\times10^{-47}$ is a test of the protection rather than of a tuning.
 
 ## What the Article Does Not Claim
 

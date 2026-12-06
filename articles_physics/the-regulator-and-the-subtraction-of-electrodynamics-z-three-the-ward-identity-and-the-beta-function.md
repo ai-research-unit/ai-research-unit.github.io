@@ -334,7 +334,9 @@ does not compute.
 
 **The identity.** $\delta q/q=\tfrac12\,\delta Z_A$. The Ward identity $Z_1=Z_2$ makes the vertex's renormalisation equal the fermion's, so $Z_q=Z_1^{-1}Z_2Z_A^{-1/2}=Z_A^{-1/2}$ and one divergence is not independent. The factor of $\tfrac12$ is the field strength's square root at a three-field vertex; a missing half gives a beta function wrong by two.
 
-**The protected zero.** $\delta m_A^{2}=0$, protected rather than assumed: a photon mass term would break the local phase symmetry, and the same Ward identity that makes the vacuum polarisation transverse forbids the counterterm that would cancel it. With no mass term and no mechanism to generate one, the photon is exactly massless — a prediction confirmed to twenty orders of magnitude, $m_\gamma<10^{-18}$ eV.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The protected zero.** $\delta m_A^{2}=0$, protected rather than assumed: a photon mass term would break the local phase symmetry, and the same Ward identity that makes the vacuum polarisation transverse forbids the counterterm that would cancel it. With no mass term and no mechanism to generate one, the photon is exactly massless — a prediction confirmed to twenty orders of magnitude, $m_\gamma<3.27\times10^{-47}$.
 
 **What the count buys.** A reader with the inventory can read off the model's divergences without computing a loop: seven structures, six independent, one forbidden. The count is also the reason the theory is renormalisable in the strict sense — no structure missing, none added.
 
