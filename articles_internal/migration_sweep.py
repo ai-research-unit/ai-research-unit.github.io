@@ -258,6 +258,13 @@ def sweep(path):
         # "J. Fredsted" is an author's initial, not a joule.
         if m and re.fullmatch(r"[A-Z]", m.group(1)) and no_displays[m.end():m.end() + 1] == ".":
             m = None
+        # "$\mathfrak{su}(2)$s" and "two $1$s" are plurals: a suffix glued to the
+        # closing delimiter continues the word, it does not start one. A unit is
+        # spaced ("5$ GeV") or carries a prefix of its own ("$\mu$s").
+        if m and m.start() == e:
+            body = text[s:e].strip("$")
+            if body.endswith(")") or re.fullmatch(r"[-+\d.]+", body):
+                m = None
         if m:
             ln = line_of(text, e)
             add(ln, "bare", m.group(0).strip() + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
