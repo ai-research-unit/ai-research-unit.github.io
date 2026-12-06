@@ -11,6 +11,8 @@ Standing: the coefficient is measured, not predicted. The framework supplies the
 
 ## The Load-Bearing Ideas
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ### 1. The running is one line
 
 At one loop,
@@ -19,7 +21,7 @@ $$
 \frac{1}{\alpha(\mu)}=\frac{1}{\alpha(\mu_{0})}-\frac{b_{0}}{2\pi}\ln\frac{\mu}{\mu_{0}},
 $$
 
-or $1/g^{2}(\mu)=1/g^{2}(\mu_{0})-(b_{0}/8\pi^{2})\ln(\mu/\mu_{0})$ for a general factor. A measurement at $\mu_{0}$ fixes the intercept; $b_{0}$ fixes the slope; every other scale is read off. The strong coupling falls from $0.2975$ at $1.5\ \mathrm{GeV}$ to $0.0726$ at $10\ \mathrm{TeV}$, with the flavour number changed at each quark threshold.
+or $1/g^{2}(\mu)=1/g^{2}(\mu_{0})-(b_{0}/8\pi^{2})\ln(\mu/\mu_{0})$ for a general factor. A measurement at $\mu_{0}$ fixes the intercept; $b_{0}$ fixes the slope; every other scale is read off. The strong coupling falls from $0.2975$ at $4.9\times10^{-20}$ to $0.0726$ at $3.27\times10^{-16}$, with the flavour number changed at each quark threshold.
 
 ### 2. The sign is a direction, not a proof of confinement
 

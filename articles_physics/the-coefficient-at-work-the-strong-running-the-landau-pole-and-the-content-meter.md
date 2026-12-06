@@ -21,9 +21,11 @@ $$
 
 for a $U(1)$-like normalisation, or $1/g^{2}(\mu)=1/g^{2}(\mu_{0})-(b_{0}/8\pi^{2})\ln(\mu/\mu_{0})$ for a general factor. The two writings differ by the conversion $\alpha=g^{2}/4\pi$; the coefficient is the same number.
 
-The line is the whole content. A measurement at $\mu_{0}$ fixes the intercept; the coefficient fixes the slope; every other scale is read off. The strong coupling falls from $0.2975$ at $1.5\ \mathrm{GeV}$ to $0.0726$ at $10\ \mathrm{TeV}$, with the flavour number changed at each quark threshold. The electroweak couplings run more slowly, and the hypercharge coupling has a Landau pole far above the reach of the theory. The three lines are the same equation with three coefficients.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**Why one loop is enough for the statement.** The two-loop correction is smaller by one power of $\alpha$, and the article that carries the numbers shows the one- and two-loop values converging from ten per cent apart at $2\ \mathrm{GeV}$ to one per cent at $30\ \mathrm{GeV}$. The purpose article does not need the two-loop term; it needs the fact that the line is the leading statement and that the correction is a correction.
+The line is the whole content. A measurement at $\mu_{0}$ fixes the intercept; the coefficient fixes the slope; every other scale is read off. The strong coupling falls from $0.2975$ at $4.9\times10^{-20}$ to $0.0726$ at $3.27\times10^{-16}$, with the flavour number changed at each quark threshold. The electroweak couplings run more slowly, and the hypercharge coupling has a Landau pole far above the reach of the theory. The three lines are the same equation with three coefficients.
+
+**Why one loop is enough for the statement.** The two-loop correction is smaller by one power of $\alpha$, and the article that carries the numbers shows the one- and two-loop values converging from ten per cent apart at $6.54\times10^{-20}$ to one per cent at $9.8\times10^{-19}$. The purpose article does not need the two-loop term; it needs the fact that the line is the leading statement and that the correction is a correction.
 
 ## The Sign: What It Licenses and What It Does Not
 
@@ -49,7 +51,7 @@ $$
 \Lambda=\mu_{0}\exp\!\left(-\frac{2\pi}{b_{0}\alpha(\mu_{0})}\right),
 $$
 
-so the coupling is not a free number at all: it is the statement of a scale. That is dimensional transmutation. The scale is scheme-dependent, not a mass, and not well determined — a $0.0009$ uncertainty in $\alpha_{s}$ becomes a $5.3$ per cent uncertainty in $\Lambda$. The article that carries the numbers gives $\Lambda_{5}=87\ \mathrm{MeV}$, $\Lambda_{4}=119\ \mathrm{MeV}$, $\Lambda_{3}=142\ \mathrm{MeV}$ and $\Lambda_{6}=42\ \mathrm{MeV}$, computed from the same coupling at different flavour numbers.
+so the coupling is not a free number at all: it is the statement of a scale. That is dimensional transmutation. The scale is scheme-dependent, not a mass, and not well determined — a $0.0009$ uncertainty in $\alpha_{s}$ becomes a $5.3$ per cent uncertainty in $\Lambda$. The article that carries the numbers gives $\Lambda_{5}=2.84\times10^{-21}$, $\Lambda_{4}=3.89\times10^{-21}$, $\Lambda_{3}=4.64\times10^{-21}$ and $\Lambda_{6}=1.37\times10^{-21}$, computed from the same coupling at different flavour numbers.
 
 **What the scale is for.** It is the location of the pole of the one-loop solution, and the pole is where perturbation theory dies. It is also the scale that makes the proton mass mostly a strong-field energy rather than a sum of quark masses: the trace anomaly converts the coefficient into a quantum trace, and the trace gives the proton its mass. The purpose article states the connection; the arithmetic is the running article's and the trace-anomaly article's.
 
@@ -71,7 +73,7 @@ The Standard Model's strong coefficient is measured. The value $b_{0}=7$ at six 
 
 - **The line.** The slope $b_{0}/2\pi$ reproduces the table's $1.220$ against $1.220$.
 - **The sign.** $b_{0}=7$ at six flavours is positive; the coupling falls.
-- **The scale.** $\Lambda_{5}=87\ \mathrm{MeV}$ from $\alpha_{s}(M_{Z})=0.1179$; the scale is scheme-dependent.
+- **The scale.** $\Lambda_{5}=2.84\times10^{-21}$ from $\alpha_{s}(M_{Z})=0.1179$; the scale is scheme-dependent.
 - **The count.** $11-\tfrac23\cdot6=7$; the gauge, fermion and scalar terms are the three contributions.
 - **The boundary.** The coupling at $M_{Z}$ and $\Lambda$ are measured; the group factors and the count are the framework's.
 
