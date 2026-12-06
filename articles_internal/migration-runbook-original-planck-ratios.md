@@ -10,6 +10,30 @@ Internal working note, 2026-12-06. Instructions for the agent doing the migratio
 
 **If anything below contradicts the units article, the units article wins.** Report the contradiction rather than choosing.
 
+## Status, 2026-12-06
+
+Measured with `articles_internal/migration_sweep.py --all`, on branch `migrate/ratios`.
+
+| | count |
+|---|---|
+| files in scope | 2226 |
+| pairs | 1044 |
+| pairs clean | 570 |
+| pairs failing | 475 — 334 on a unit shape, 141 on $\hbar$ alone |
+| files failing | 900 — 618 carrying a unit shape, 282 that carry nothing but $\hbar$ |
+
+**Committed, one pair per commit** (`0b7bcf3` … `bdc6bb6`; reports in `articles_internal/migration-reports/`):
+
+| pair | what moved |
+|---|---|
+| [lepton-flavour-in-the-primordial-model](../articles_physics/lepton-flavour-in-the-primordial-model.html) | $230$, $250\ \mathrm{TeV}$ → $7.52$, $8.17\times10^{-15}$ |
+| [the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace](../articles_physics/the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html) | $1\ \mathrm{GeV}$ ×4, "a GeV" ×7 |
+| [the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops](../articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html) | $\mathrm{GeV}^{2}/\mathrm{fm}$, $5\ \mathrm{fm}$, $5\ \mathrm{GeV}^{2}$, $2.2\ \mathrm{GeV}$ |
+| [the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three](../articles_physics/the-wilson-line-as-the-eikonal-a-phase-that-is-an-element-of-su-three.html) | $0.04\ \mathrm{GeV}^{2}$, $5\ \mathrm{fm}$ ×3, $10$ and $1\ \mathrm{GeV}$ |
+| [the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from](../articles_physics/the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html) | $17\ \mathrm{GeV}$, $1\ \mathrm{GeV}$, $1\ \mathrm{TeV}$, $M_X$, $M_P$ ×3 |
+
+**What is not started:** the $\hbar$ class (§*The Five Replacements*) and the articles whose claim *is* a constant, which no conversion reaches — [the local thermal structure](../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html) is the type case, since setting $k_B=1$ removes its subject. That class waits on a decision; it is not "blocked by the sweep".
+
 ## The Core Operation
 
 **Every quantity written in a unit of measurement is replaced by its value in the Original Planck Units. The number changes; the unit disappears. This is a multiplication, not a deletion.**
@@ -20,7 +44,7 @@ $$
 
 **A unit is never simply struck out.** Deleting $\mathrm{TeV}$ from $6.2\ \mathrm{TeV}$ leaves $6.2$, which is wrong by $10^{16}$; the correct result is $2.026\times10^{-16}$. Deleting $\mathrm{kg}$ from $1.78\times10^{-24}\ \mathrm{kg}$ leaves $1.78\times10^{-24}$, which is wrong by $10^{7}$; the correct result is $3.263\times10^{-17}$. **The number and the unit are one object; converting it produces a different number.**
 
-**The five exact conversions, and the arithmetic worked out:**
+**The exact conversions, and the arithmetic worked out:**
 
 | before | multiply by | after |
 |---|---|---|
@@ -53,6 +77,18 @@ The units are built on five constants, so those constants read $1$ and are delet
 
 Nothing is set to one by hand. An equation that keeps one of these has not been migrated.
 
+**$\hbar$ is a sixth replacement and not a sixth constant** — it is $h/2\pi$ — and this note never listed it. The authority anchors on $h$ and states no $\hbar$: $m_P=\sqrt{hc/G}$, and a spin-$\tfrac12$ state carries $S_z=h/(4\pi)$ (§*The Unit of Each Object*). Measured: 487 files carry $\hbar$ or $h/2\pi$, 2711 occurrences, and 282 files fail on nothing else. The convention, decided and recorded here because the authority is silent:
+
+| write | because |
+|---|---|
+| $h=1$ | the action anchor |
+| $\hbar=1/2\pi$, printed | $\hbar=h/2\pi$ with $h=1$ — never $\hbar=1$ |
+| $2\pi\hbar\to1$ | the turn and the constant cancel where they stand |
+| $\hbar c\to1/(2\pi)$ | $c=1$ |
+| $\hbar/2\to1/(4\pi)$ | the spin quantum |
+
+Fold the turn into its own expression. A blind substitution leaves $2\pi\cdot1/(2\pi)$ printed in a display, which is the same quantity written worse. This is the one replacement in the note that cannot be made by search and replace.
+
 **Their numeric values in SI go the same way.** $c=299\,792\,458\ \mathrm{m\,s^{-1}}$ becomes $c=1$, not $2.998\times10^{8}$ and not $1$ with the unit left standing.
 
 ## The Four Deletions
@@ -67,17 +103,20 @@ Nothing is set to one by hand. An equation that keeps one of these has not been 
 
 ## The Shapes a Unit Takes
 
-**A token scan finds the first shape and misses the other four.** Look for all five, in this order.
+**A token scan finds the first shape and misses the other five.** Look for all six, in this order.
 
 | shape | looks like | where |
 |---|---|---|
 | a $\mathrm{...}$ token | $\mathrm{GeV}$, $\mathrm{kg}$, $\mathrm{m\,s^{-1}}$ | inside math, the obvious one |
-| a bare unit after math | `$420$ MeV`, `$1.57\times10^{-27}$ kg` | $174$ occurrences, $17$ files |
-| a hybrid unit | `GeV$^{-2}$`, `m$^{-3}$`, `kg m$^{-1}$ s$^{-1}$` | $32$ occurrences, $8$ files |
+| a bare unit after math | `$420$ MeV`, `$1.57\times10^{-27}$ kg` | 1541 occurrences, 323 files |
+| a hybrid unit | `GeV$^{-2}$`, `m$^{-3}$`, `kg m$^{-1}$ s$^{-1}$` | 73 occurrences, 50 files |
 | a unit word | "in kilograms", "a few metres", "electronvolts" | prose, no token present |
 | a unit in a header or caption | `(GeV$^2$)`, "in $\mathrm{GeV^{2}}$" | table headers, captions, figure labels |
+| a unit in a section heading | "The Bound: Two Hundred and Fifty Teraelectronvolts" | `six-leptoquarks-above-m-c`, §*The Bound* |
 
-**And a sixth that carries no unit at all:** a per-unit symbol printed on an operator — $l_P^{2}\Box_\Phi$, $l_P^{4N}$, $l_P^{-2N}$. $l_P^{-2N}$ is a power of a conversion factor, not a number. It is the migration's own backlog left inside a display, and no sweep for units will see it.
+**And a seventh that carries no unit at all:** a per-unit symbol printed on an operator — $l_P^{2}\Box_\Phi$, $l_P^{4N}$, $l_P^{-2N}$. $l_P^{-2N}$ is a power of a conversion factor, not a number. It is the migration's own backlog left inside a display, and the sweep sees it only where the letter is printed.
+
+**And an eighth that is not a unit: $\hbar$.** It survives every unit scan because it is a constant and not a dimension, and it is the largest class in the corpus (487 files). It is a shape of the migration in the same sense the per-unit symbols are — a quantity printed in the old alphabet.
 
 **A squared or cubed unit uses the squared or cubed entry**, not a multiplied row: $(3.267\,634\times10^{-20})^{2}=1.067\,744\times10^{-39}$ per $\mathrm{GeV^{2}}$.
 
@@ -107,6 +146,8 @@ The units article's entries, exact, and the only multipliers this work uses:
 | $A_P$ | $3.478\,873\times10^{18}\ \mathrm{Wb\,m^{-1}}$ |
 
 **$\mathrm{MeV}$ is $3.267\,634\times10^{-23}$, $\mathrm{keV}$ is $3.267\,634\times10^{-26}$, $\mathrm{eV}$ is $3.267\,634\times10^{-29}$.** Never divide by a remembered number; multiply the $\mathrm{GeV}$ entry by the power of ten.
+
+**An inverse length is not the reciprocal of the energy entry.** The wave number is one full turn times the mass (the authority's $\kappa_m$ row), so $1\ \mathrm{GeV}^{-1}=4.8706\times10^{18}$, **not** $1/(3.267\,634\times10^{-20})=3.06\times10^{19}$. Inverting the entry is wrong by $2\pi$ on every length, wave number, fermi and momentum transfer. Check against the imported number: $1\ \mathrm{GeV}^{-1}=0.1973\ \mathrm{fm}=0.1973\times2.468\,312\times10^{19}$.
 
 **$E_P=3.060\times10^{19}\ \mathrm{GeV}$, not $1.22\times10^{19}$.** The second is the reduced Planck mass, built on $\hbar$; this corpus is built on $h$, so its Planck energy is $\sqrt{2\pi}$ times larger. A page that cites $1.22\times10^{19}$ as a cutoff converts faithfully to $0.3987$ and keeps its meaning.
 
@@ -142,7 +183,7 @@ print(f"E_P {EP/eV/1e9:.4e} GeV   1 TeV {e(1,'TeV'):.6e}")
 
 **How it varies.** The five clauses are fixed; only the voice may change. Do not add examples to it, do not append the scales, and do not repeat it.
 
-**An article with no dimensional quantity takes no sentence.** The trigger is the first number of Planck units, not the first word of the file.
+**An article with no dimensional quantity takes no sentence.** The trigger is the first number of Planck units, not the first word of the file. **A mirror can be that article while its full version is not**: the simplified text often drops the only display that carried a number, and then it takes no sentence — `the-glauber-gluon` and `the-wilson-line-as-the-eikonal` are both that case.
 
 ## Three Worked Cases
 
@@ -198,26 +239,64 @@ Name the dimension once where a reader first meets a number; do not repeat it in
 ## Check
 
 ```
-python3 articles_internal/migration_sweep.py articles_physics/<slug>.md
+python3 articles_internal/migration_sweep.py articles_physics/<slug>.md \
+    articles_physics_simplified/<slug>_simplified.md
 node /tmp/ktx/check2.js articles_physics/<slug>.md
 ```
 
-Zero hard hits, `checked N spans, 0 failed`. The sweep reads five shapes: a $\mathrm{...}$ unit token, a unit after a number with no wrapper ($420\ \mathrm{MeV}$ written $420$ MeV), a hybrid unit written $m$**$^{-3}$**, a unit word in prose, and a quotient over a Planck unit. It prints every hit with its line and why it is a hit; a hit is a question, so read it and dismiss the collisions in the commit.
+Zero hard hits in both files, `checked N spans, 0 failed` in both. The sweep takes `--all` (whole scope), `--json <path>` (the audit trail), `--strict` (review hits count as failures) and `--scope` (the file list it would read).
 
-**The sweep cannot see** a per-unit symbol on an operator, a column headed "length in metres" with the numbers already converted, a number whose dimension is named nowhere, or a wrong Planck energy. Those are found by reading the article's symbol table against the object table above.
+**Nine shapes, not five.** It reads a $\mathrm{...}$ unit token, a bare unit after math, a hybrid unit ($m$**$^{-3}$**), a unit word in prose, a unit in a header or caption, a per-unit symbol ($l_P^{2}\Box_\Phi$), a quotient over a Planck unit, $\hbar$, and the sentence. Its counter prints them in that order, so a clean pair reads `0 0 0 0 0 0 0 0 0`; anything else is read, not accepted. The last two fields — `mixed` and the review column — are a net for bare magnitudes in dense prose and are never a gate: 180 files trip it and 51 files carry nothing but review hits.
+
+**The sentence is checked against the file, not the pair.** A mirror that carries no dimensional quantity reports `sentence: absent` and passes.
+
+**The sweep cannot see** a per-unit symbol bound to an operator in a way the pattern misses, a column headed "length in metres" with the numbers already converted, a number whose dimension is named nowhere, a wrong Planck energy, or a wrong turn of $2\pi$ in a wave number. Those are found by reading the article's symbol table against the object table above.
 
 **Read the finished article once, as a reader.** Is every quantity a number? Does the first number of Planck units have the sentence? Does any sentence still say metres, seconds, kilograms, electronvolts?
 
+## Calibration
+
+The sweep is only worth the gate if it is quiet on finished files and loud on broken ones. Both directions have to be tested whenever a detector is touched, and the collisions below have each already been mistaken for a hit — do not "fix" them back in.
+
+**Fixtures that must fail**, one per shape, with the count the detector must return:
+
+| shape | article | hits |
+|---|---|---|
+| token | [the-three-wavenumbers-of-a-particle](../articles_physics/the-three-wavenumbers-of-a-particle.html) | 222 |
+| bare | [the-lamb-shift-in-three-terms](../articles_physics/the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html) | 53 |
+| hybrid | [fermi-s-constant](../articles_physics/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter.html) | 13 |
+| word | [the-local-complex-structure-and-the-speed-of-light](../articles_physics/the-local-complex-structure-and-the-speed-of-light.html) | 24 |
+| header | [asymptotic-freedom-and-the-running-of-the-strong-coupling](../articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html) | 3 |
+| symbol and quotient | [black-hole-thermodynamics](../articles_physics/black-hole-thermodynamics-in-biquaternionic-form.html) | 22 and 6 |
+| $\hbar$ | [the-density-that-does-not-know-h](../articles_physics/the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory.html) | 94 |
+
+**Pairs that must pass:** the five committed above. **The four synthetic fixtures the detectors were calibrated on live in `/tmp/fixtures/` and in no repository** — they were re-cut by hand each time a pattern changed, and they will not survive a reboot. Any shape added above needs its exemplar row here before the change is trusted.
+
+**Collisions that are not hits.**
+
+| form | is | rule |
+|---|---|---|
+| `\text{C}`, `K_{\mathrm{K}}`, `K_{\mathrm{ret}}` | the Coulomb channel, the Keldysh kernel | a single letter in `\text` or in a subscript is a label |
+| `\beta(g)`, "kind (c)" | a function argument, an enumeration label | a parenthesised unit takes two characters or more |
+| `\mathrm{SU}(3)`, `\mathrm{U}(1)_{\mathrm{em}}` | a group | a model name is not a unit |
+| `\mathrm{h.c.}` | hermitian conjugate | not an hour |
+| "Gauss law" | a person | the word list carries no eponyms |
+| "### 3. Second result" | an ordinal | a capitalised word in a heading is not a duration |
+| "a second", "a fermi" | an article, a name | a unit word needs a number or a preposition |
+
+**Hits that look like collisions and are not.** "Two Hundred and Fifty Teraelectronvolts" in a heading is a real unit in a real article; "at a GeV" ×7 in `the-trace-anomaly` were seven real conversions the first version of the sweep could not see, because the eV family in prose was not in its word list.
+
 ## Done Means
 
-**A file is migrated when all six hold. Any one failing means it is not.**
+**A file is migrated when all seven hold. Any one failing means it is not.**
 
-- No $\mathrm{...}$ unit token, no bare unit after math, no hybrid unit, no unit word, no unit in a header or caption.
+- No $\mathrm{...}$ unit token, no bare unit after math, no hybrid unit, no unit word, no unit in a header, caption or section heading.
+- No $\hbar$, and no $h/2\pi$ left unfolded: $\hbar$ reads $1/2\pi$ where it stands alone, and the turn is cancelled where it is printed beside one.
 - No per-unit symbol in a display: no $l_P$, $t_P$, $m_P$, $E_P$, $T_P$, $q_P$, $p_P$, $F_P$, $A_P$.
 - No quotient over a Planck unit: no $m/m_P$, $E/E_P$, $r/l_P$, $Q/Q_P$.
 - Every quantity is a number; every rewritten display dimensions on both sides.
 - The sentence appears once, at the first number of Planck units, and nowhere else — or the article carries no dimensional quantity and takes none.
-- Both files of the pair, one commit, sweep `CLEAN`, KaTeX $0$ failed.
+- Both files of the pair, one commit, sweep `CLEAN` on each separately, KaTeX $0$ failed.
 
 **A file that fails one of these is not migrated, whatever else was done to it.** The remaining shape is named in the report and left for the next pass; it is never left unnamed.
 
@@ -238,10 +317,38 @@ Values replaced (audit trail, not published):
   1.00e6 GeV^2 -> 1.067 7e-33  1.78e-24 kg -> 3.262 8e-17
 ```
 
-**Report** one file per article at `articles_internal/migration-reports/<slug>.md`: the value list, the sweep output, the collisions, the blocks.
+**Report** one file per article at `articles_internal/migration-reports/<slug>.md`: the value list, the sweep output, the collisions, the blocks. The commit carries the two article files and nothing else.
+
+**The reports and the sweep are not in history.** `.gitignore` line 20 excludes `articles_internal/`; this note and `migration_gate.py` are tracked only because they were force-added, and `migration_sweep.py` and `migration-reports/` were not. A report that exists on one disk is not an audit trail — `git add -f` the sweep, or accept that the gate cannot be reproduced from the repository.
 
 ## Order
 
-Pilot three first, one commit each: `the-hierarchy-problem-and-naturalness` (units, constants and tables all present), `frame-and-metric-conventions` (symbolic), `introduction-to-the-biquaternion-universe` (two tokens, prose). Then the 27 articles over 40 units, then the 112, the 250, the 656.
+**The pilot three are spent.** `frame-and-metric-conventions` had one unit word and no token, `introduction-to-the-biquaternion-universe` had one number, and all three were committed before this note was rewritten. They are no longer a test of anything.
+
+**The shard sizes in this note do not match the corpus.** Measured: 475 pairs fail. Order by shape instead, smallest file first within each class, because a class is a single skill and a size is a single sitting:
+
+| class | files | pairs |
+|---|---|---|
+| a unit shape, no $\hbar$ | 413 | 334 |
+| $\hbar$ only | 282 | 141 |
+| a unit shape and $\hbar$ | 205 | inside the 334 |
+
+Then the constants class, last and separately, because it is not a conversion (§*Status*).
 
 **Exempt:** [Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html) (its SI values are the definitions), `articles_external/`, `articles_internal/archives/`, `articles_internal/audits/`.
+
+**Tooling, not corpus:** `articles_internal/migration_sweep.py` and `articles_internal/migration-reports/`. The sweep skips every file whose name begins `migration-`, so this note and the reports are never scanned. Neither directory is tracked (`.gitignore` line 20), while this note is — so the rules are in history and the instrument that checks them is not.
+
+## Corrections found while running this note
+
+None of these changes a rule. Each is a count or a label that the corpus contradicts; the rule was applied as written.
+
+| this note says | measured |
+|---|---|
+| a bare unit in "$174$ occurrences, $17$ files" | 1541 occurrences, 323 files — corrected in the table above |
+| a hybrid unit in "$32$ occurrences, $8$ files" | 73 occurrences, 50 files — corrected in the table above |
+| the shards run 27 / 112 / 250 / 656 | 475 failing pairs, and no shard boundary matches a measurement |
+| "the other four … all five" shapes | eight, counting the per-unit symbol and $\hbar$ — corrected in place |
+| the sweep prints `0 0 0 0 0` | nine fields, so a clean pair prints `0` nine times |
+
+**What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
