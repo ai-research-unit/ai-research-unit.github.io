@@ -29,7 +29,9 @@ $$
 it is not the matching's statement, which the previous article carries; and it is not a claim that the six diagrams
 are separately gauge invariant. It is the count, the contraction and the vertex.
 
-**Standing.** The charge is $e$, the mass $m_e=0.511$ MeV, and the loop is the fermion box. The six diagrams are the
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Standing.** The charge is $e$, the mass $m_e=1.67\times10^{-23}$, and the loop is the fermion box. The six diagrams are the
 cyclic orderings; the reversal is the charge conjugate and is not counted. The coefficients are the matching's,
 $\alpha^{2}/(90m_e^{4})$ and $7\alpha^{2}/(360m_e^{4})$.
 
