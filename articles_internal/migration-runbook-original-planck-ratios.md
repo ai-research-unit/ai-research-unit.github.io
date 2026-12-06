@@ -122,7 +122,7 @@ them closed by the instrument rather than by an edit:
 | [maxwells-equations-in-the-biquaternionic-formulation](../articles_physics/maxwells-equations-in-the-biquaternionic-formulation.html) | "$\vec E$ and $c\vec B$ both carry volts per metre … $\mathrm{V\,m^{-1}}=\mathrm{M\,L\,T^{-2}\,Q^{-1}}$" → "have the same dimension"; no sentence (no Planck number) |
 | [minimal-coupling-and-the-total-action](../articles_physics/minimal-coupling-and-the-total-action-with-the-primordial-model.html) | $250\ \mathrm{TeV}$ → $8.17\times10^{-15}$; "QCD's $0.56$ at a GeV" → at $3.27\times10^{-20}$; sentence |
 | [exercise-the-electromagnetic-field-of-a-uniformly-moving-charge](../articles_physics/exercise-the-electromagnetic-field-of-a-uniformly-moving-charge.html) | no edit: every Planck-scale number is a check residual |
-| [the-one-loop-coefficient-of-electrodynamics](../articles_physics/the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation.html) | no edit: Coulomb is a name, not coulombs |
+| [the-one-loop-coefficient-of-electrodynamics](../articles_physics/the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html) | no edit: Coulomb is a name, not coulombs |
 | [the-central-scalar-limit-of-classical-mechanics](../articles_physics/the-central-scalar-limit-of-classical-mechanics-in-biquaternionic-form.html) | $t'=r'_t/c$ "in seconds" and "$d/dr'_t$ per metre" → $t'=r'_t$, one derivative; $c$ deleted |
 | [the-foucault-pendulum](../articles_physics/the-foucault-pendulum-and-classical-holonomy-in-biquaternionic-form.html) | $67\ \mathrm{m}$ → $1.65\times10^{36}$; $0.9$ rad → $0.9$; sentence at the converted length |
 | [the-gibbs-path-is-not-a-group-orbit](../articles_physics/the-gibbs-path-is-not-a-group-orbit.html) | $0.9$ rad → $0.9$, both files |
@@ -138,7 +138,7 @@ them); all class A, two closed by the instrument and twelve by an edit, and ever
 | pair | what moved |
 |---|---|
 | [exercise-plane-wave-propagation-in-a-medium](../articles_physics/exercise-plane-wave-propagation-in-a-medium.html) | the unit named only: $\mathrm{A\,m^{-2}}$ and $\mathrm{V\,m^{-2}}$ → "both terms one current" |
-| [fermion-masslessness-above-m-vr](../articles_physics/fermion-masslessness-above-m-vr-four-dirac-masses-and-one-ratio-preserved.html) | $250\ \mathrm{TeV}$ → $8.17\times10^{-15}$ ×2; $4.5\times10^{-22}\ \mathrm{kg}$ → $4.9\times10^{8}$ electron masses |
+| [fermion-masslessness-above-m-vr](../articles_physics/fermion-masslessness-above-m-vr-one-coefficient-set-to-zero-four-dirac-masses-and-one-ratio-preserved.html) | $250\ \mathrm{TeV}$ → $8.17\times10^{-15}$ ×2; $4.5\times10^{-22}\ \mathrm{kg}$ → $4.9\times10^{8}$ electron masses |
 | [four-coefficients-and-one-casimir](../articles_physics/four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier.html) | $2$ GeV ×3 → $6.54\times10^{-20}$ |
 | [matching-is-one-computation-read-twice](../articles_physics/matching-is-one-computation-read-twice-why-the-tower-adds-no-parameter.html) | $1$ GeV → $3.27\times10^{-20}$; $80.4$ GeV → $2.63\times10^{-18}$; $G_F=1.166\times10^{-5}\ \mathrm{GeV}^{-2}$ → $1.09\times10^{34}$ |
 | [reserved-letters-conventions](../articles_physics/reserved-letters-conventions.html) | no number: "in seconds" ×3 and "in hertz" ×3 go, and the $c$ section is rewritten to $c=1$; see §*Corrections* |
@@ -180,7 +180,7 @@ the seventh session added six more, all instrument shapes: the free-fluids chart
 (a $g$ followed by $=$ is a variable being defined); the eighth session adds the two it closed by rule:
 [exercise-the-electromagnetic-field-of-a-uniformly-moving-charge](../articles_physics/exercise-the-electromagnetic-field-of-a-uniformly-moving-charge.html)
 (its three bounds are the level at which identity checks pass) and
-[the-one-loop-coefficient-of-electrodynamics](../articles_physics/the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation.html)
+[the-one-loop-coefficient-of-electrodynamics](../articles_physics/the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html)
 ("from Coulomb" names the law); and the ninth adds the two the plural-suffix rule closed:
 [the-algebras-of-the-two-sectors](../articles_physics/the-algebras-of-the-two-sectors-the-strong-group-on-three-dimensions-weak-isospin-on-two-the-photon-on-one.html)
 ($\mathfrak{su}(2)$s and $\mathfrak u(1)$s are the plural of an algebra, not seconds) and
