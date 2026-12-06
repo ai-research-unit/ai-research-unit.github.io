@@ -318,7 +318,9 @@ which is the inhomogeneous transformation expected of a connection on the field.
 
 ### The Curved Dirac Operator and the Equation
 
-The biquaternion gradient $\tilde\nabla_\Phi$ is the operator of *Operator and Calculus Conventions*, §*The Gradient*; read on the material sector in the physical coordinates $x_{\imath}=(r'_t,r_x,r_y,r_z)$, all four in metres, it is
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The biquaternion gradient $\tilde\nabla_\Phi$ is the operator of *Operator and Calculus Conventions*, §*The Gradient*; read on the material sector in the physical coordinates $x_{\imath}=(r'_t,r_x,r_y,r_z)$, all four in Planck lengths, it is
 $$
 \tilde\nabla_\Phi = -i\,e_t\,\partial/\partial r'_t + \sum_{\imath\in\{x,y,z\}}\,\vec e_{\imath}\,\partial/\partial x_{\imath},
 $$
