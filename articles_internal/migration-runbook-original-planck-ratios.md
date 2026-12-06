@@ -57,6 +57,8 @@ positives, and the corrected instrument passes them with no change to the files:
 ("mass$^2$" as a column label), [the-variation-in-frame-letters](../articles_physics/the-variation-in-frame-letters.html)
 (machine-precision numbers, not Planck numbers).
 
+**What remains is itemised in §What Remains, class by class, with the queue named.**
+
 **What is not started:** the $\hbar$ class (§*The Five Replacements*) and the articles whose claim *is* a
 constant, which no conversion reaches — [the local thermal structure](../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html)
 is the type case, since setting $k_B=1$ removes its subject. That class waits on a decision; it is not
@@ -375,23 +377,127 @@ Values replaced (audit trail, not published):
 
 **The reports and the sweep are not in history.** `.gitignore` line 20 excludes `articles_internal/`; this note and `migration_gate.py` are tracked only because they were force-added, and `migration_sweep.py` and `migration-reports/` were not. A report that exists on one disk is not an audit trail — `git add -f` the sweep, or accept that the gate cannot be reproduced from the repository.
 
-## Order
+## What Remains
 
-**The pilot three are spent.** `frame-and-metric-conventions` had one unit word and no token, `introduction-to-the-biquaternion-universe` had one number, and all three were committed before this note was rewritten. They are no longer a test of anything.
+**Counted, not estimated.** `articles_internal/migration_sweep.py --all`, branch `migrate/ratios`, 2026-12-06, after
+the fifteen pairs committed so far. The pair is the working unit and one commit is one pair.
 
-**The shard sizes in this note do not match the corpus.** Measured: 475 pairs fail. Order by shape instead, smallest file first within each class, because a class is a single skill and a size is a single sitting:
+| class | pairs | files | what has to happen | left |
+|---|---|---|---|---|
+| **A.** a unit shape, no $\hbar$ | 188 | 371 | convert the number, delete the unit, place the sentence | 4318 numbers |
+| **B.** a unit shape and $\hbar$ | 121 | 204 | the same, after the $\hbar$ pass | 2136 numbers, 1297 $\hbar$ |
+| **C.** $\hbar$ only | 143 | 283 | the $\hbar$ rule alone (§*The Five Replacements*) | 1414 $\hbar$ |
+| **D.** the constant is the claim | 2 verified | 4 | **a decision, not a conversion** | blocked |
+| clean | 594 | 1368 | nothing | — |
+| **total** | **1045** | **2226** | | |
 
-| class | files | pairs |
+A, B and C are disjoint and add to 452 — 309 pairs carry a unit shape and 143 carry $\hbar$ alone. **451 of the 452
+fail the sweep and one does not**: `the-content-meter-and-the-size-of-the-truncation` has two review hits, both "a
+meter" in the sense of a gauge, so it is clean, and it is the reason the Status table above counts 308 unit-shape pairs
+and not 309. D is not a fourth bucket — it is a cut across A, B and C, and it is listed separately because no conversion
+reaches it. The class is not yet enumerated; the criterion is in D below.
+
+### A. The 188 with a unit shape and no $\hbar$ — this is the queue
+
+| units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
+|---|---|---|---|---|---|
+| pairs | 27 | 54 | 35 | 45 | 27 |
+| median units in the band | 1 | 3 | 8 | 26 | 63 |
+
+**The 27 singletons are the next sitting** — one number, one sentence, one commit each, and the routine is already
+written in §*Per-Article Steps*:
+
+```
+gravitation-as-curvature                                      instantons-and-solitons-in-biquaternionic-form
+su4-fluid-equations-from-the-primordial-action                 the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle
+the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one
+the-case-that-decouples-and-cannot-name-it                     the-coulomb-phase-exact-in-z-alpha-the-eikonal-that-reproduces-rutherford
+the-covariant-derivative-and-connection-in-biquaternionic-form the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case
+the-diagram-and-the-cross-section-of-the-massless-traceless-case  the-diagram-and-the-cross-section-of-the-no-scalar-case
+the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields
+the-fluid-equations-of-the-massless-scalar-case                the-fluid-equations-of-the-massless-traceless-case
+the-free-fluids-vector-chart-vorticity-stress-and-the-absent-source
+the-gauge-identity-the-anomaly-and-the-axioms-of-the-no-scalar-case
+the-mode-expansion-peter-weyl-the-fourier-transform-and-the-character-expansion
+the-newtonian-limit-closing-the-chain                          the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model
+the-one-loop-coefficient-of-the-no-scalar-case                 the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out
+the-scalar-sector-on-a-frame                                    the-spinor-module-in-biquaternionic-form-and-its-lorentz-action
+the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add
+the-three-expansions-the-case-does-not-have                    what-the-coefficient-is-for-in-the-massless-scalar-case
+why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration
+```
+
+**The other 161 are the same routine at length**, taken in band order, smallest first. A pair of 63 numbers is one page
+read carefully, not 63 operations; the band is a measure of sitting time, not of difficulty.
+
+### B. The 121 that carry both — order inside the pair
+
+**$\hbar$ first, then the units, then the sentence.** The $\hbar$ pass rewrites displays, and the sentence must land at
+the first number of Planck units, which the rewrite can move; placing it first means moving it twice. B's bands are
+16 / 26 / 37 / 29 / 13 over 1, 2–5, 6–15, 16–40, 41+ units.
+
+### C. The 143 that carry $\hbar$ and nothing else
+
+**Nothing is undecided here.** The convention is written in §*The Five Replacements*: $h=1$, so $\hbar=1/2\pi$ printed
+and never $1$; $2\pi\hbar\to1$; $\hbar c\to1/(2\pi)$; $\hbar/2\to1/(4\pi)$. What remains is that it has not been applied
+to a single page.
+
+**Probe once before any bulk pass**: `similitudes-between-the-poisson-bracket-and-the-quantum-commutator`, 103
+occurrences, the largest in the corpus, and the one page where all four cases appear together — a commutator carrying
+$\hbar$, a $2\pi\hbar$ that must fold, an $\hbar/2$, and an $\hbar c$.
+
+**The trap, and the only one**: this is not search-and-replace. $[x,p]=i\hbar$ becomes $[x,p]=i/(2\pi)$; $2\pi\hbar$
+becomes $1$, and the $2\pi$ must not survive as $2\pi\cdot1/(2\pi)$; $\hbar c$ becomes $1/(2\pi)$. A blind substitution
+leaves a display that is arithmetically right and unreadable.
+
+### D. Where the constant is the claim — blocked, and why
+
+| pair | the claim | at $c=k_B=1$ |
 |---|---|---|
-| a unit shape, no $\hbar$ | 413 | 334 |
-| $\hbar$ only | 282 | 141 |
-| a unit shape and $\hbar$ | 205 | inside the 334 |
+| `the-local-thermal-structure-kb-as-the-scale-of-imaginary-time` | "is $k_B$ a scale of the same kind as $c$?" | "is $1$ a scale of the same kind as $1$?" |
+| `the-thermal-circle-inverse-temperature-is-an-inverse-time` | $\beta=h/(2\pi k_BT)$, circle $hc/(2\pi k_BT)$ | $\beta=1/(2\pi T)$: still a circle, still an inverse energy |
 
-Then the constants class, last and separately, because it is not a conversion (§*Status*).
+**The criterion for the rest of the class.** A page belongs here when its *question* or *claim* is that a named
+constant is a scale, has a value, or could have differed. It does **not** belong here when it merely uses the constant,
+or when its subject is a ratio the constant cancels out of — `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down`
+is about $\beta$, and it migrates like any other page.
 
-**Exempt:** [Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html) (its SI values are the definitions), `articles_external/`, `articles_internal/archives/`, `articles_internal/audits/`.
+**The recommendation, for the author to accept or refuse.** Migrate them and rewrite the claim as the statement about
+the period that survives: the period is $1/(2\pi T)$ and the imaginary direction is still the algebra's fixed one. The
+alternative is an explicit exemption for pages whose subject is a constant. Either way it is one line in this note, and
+until that line is written these pairs stay out of the queue and out of the count, so they must not appear as a failure
+in a progress report.
 
-**Tooling, not corpus:** `articles_internal/migration_sweep.py` and `articles_internal/migration-reports/`. The sweep skips every file whose name begins `migration-`, so this note and the reports are never scanned. Neither directory is tracked (`.gitignore` line 20), while this note is — so the rules are in history and the instrument that checks them is not.
+### E. What the sweep cannot see, so no pair is done at nine zeros
+
+The sweep counts shapes. §*The Shapes a Unit Takes* lists nine of them, and the last three are read-only: the unit
+named rather than measured ("in seconds"), the bare magnitude that takes its unit from the antecedent ("divergence at
+$17$"), and the chain whose rounding the page owns. A pair is done when the sweep prints nine zeros **and** the read
+against §*What Is Left Alone*, §*Check* and §*Done Means* passes. The zeros are a necessary condition and never a
+sufficient one.
+
+### F. Out of scope, fixed
+
+[Physics Units and the Original Planck Units](../articles_physics/physics-units-and-the-original-planck-units.html) —
+its SI values are the definitions. `articles_external/`, `articles_internal/archives/`, `articles_internal/audits/`.
+Every `migration-*.md`, so this note and the reports are never scanned. `articles_internal/migration_sweep.py` and
+`articles_internal/migration-reports/` are tooling, not corpus, and are not tracked (`.gitignore` line 20); this note is
+tracked only because it was force-added. A report that exists on one disk is not an audit trail.
+
+### G. The order, and the check that the queue is moving
+
+1. A's 27 singletons. 2. A, band by band. 3. B, band by band, $\hbar$ first inside each pair. 4. C, after the one
+probe. 5. D, when the decision is written.
+
+**Every ten pairs, remeasure the corpus.** Clean should rise by ten and the class should fall by ten. If clean rises by
+fewer, a pair was counted twice or a file was out of scope; if a class moves that had no commits, the instrument
+changed rather than the corpus. **That is the failure mode of the first session**: the detector was edited between
+measurements, so no two counts were comparable and "459 failing" was never a measurement of the articles. Change the
+instrument only when a false positive has been read and named, and re-run `--all` afterwards so the before and after
+are taken on the same rule.
+
+**The end state**: A, B and C at zero; D decided one way or the other; `--all` printing 1045 pairs and 1045 clean, or
+1041 clean and the four exempt. Nothing else counts as done.
 
 ## Corrections found while running this note
 
