@@ -12,7 +12,9 @@ Two sentences that are easy to confuse, and the article keeps them apart.
 
 What the model does fix: the six leptoquarks, their charges, their mass, the equality of the two chiralities' coefficients, the group factor of one, the $\Delta F=0$ contact term that certainly exists, the selection rule that picks $K_L$ over $K_S$, and the fourth-power shape of the rate. It does not fix whether a lepton can change generation, because it has no generation to change.
 
-Why the distinction matters: the bound $M_X\gtrsim230\ \mathrm{TeV}$ is quoted in the literature as the model's strongest statement, and it is not a prediction and not a bound of this model — it is a two-generation channel with the mixing matrix set to one, and it should be quoted as an assumption.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+Why the distinction matters: the bound $M_X\gtrsim7.52\times10^{-15}$ is quoted in the literature as the model's strongest statement, and it is not a prediction and not a bound of this model — it is a two-generation channel with the mixing matrix set to one, and it should be quoted as an assumption.
 
 ## The Load-Bearing Ideas
 
@@ -76,7 +78,7 @@ $$
 \Gamma(K_L\to\mu e)=\frac{g_4^4\,\lvert U_{de}U_{s\mu}\rvert^2f_K^2m_\mu^2m_K}{128\pi\,M_X^4}.
 $$
 
-At $M_X=250\ \mathrm{TeV}$ with $|U_{de}U_{s\mu}|=1$ this is $3.5\times10^{-12}$, against a measured limit of $4.7\times10^{-12}$ — the corner of parameter space where the matrix is maximal sits at the limit, and that is why the number $230\ \mathrm{TeV}$ is quoted: it is the floor the maximal assumption produces, and a floor on an assumption.
+At $M_X=8.17\times10^{-15}$ with $|U_{de}U_{s\mu}|=1$ this is $3.5\times10^{-12}$, against a measured limit of $4.7\times10^{-12}$ — the corner of parameter space where the matrix is maximal sits at the limit, and that is why the number $7.52\times10^{-15}$ is quoted: it is the floor the maximal assumption produces, and a floor on an assumption.
 
 If the matrix is the identity, every channel is zero: $K_L\to\mu e$, $K_S\to\mu e$, $\mu\to e\gamma$, $\mu\to eee$ and $\mu$–$e$ conversion would all vanish at tree level, and no kaon or muon measurement would constrain $M_X$ at all.
 
@@ -99,7 +101,7 @@ The group factor of one: two vertices on one spatial line, a propagator diagonal
 1. No vertex of the fifteen moves a lepton into a lepton: the spatial planes and the corner do not, and the mixed planes send it into a quark.
 2. The generators acting inside $\mathbb{C}e_t$ span one dimension, so a second lepton cannot be produced, and the absent index is a doublet slot rather than a generation.
 3. The integrated sextet gives one operator with equal chiral coefficients, group factor one, and coefficient $g_4^2/(2M_X^2)=1/(32v_C^2)$.
-4. One Yukawa matrix means the mixing is the identity and every flavour-changing channel vanishes, so the $230\ \mathrm{TeV}$ bound rests on an assumed maximal mixing.
+4. One Yukawa matrix means the mixing is the identity and every flavour-changing channel vanishes, so the $7.52\times10^{-15}$ bound rests on an assumed maximal mixing.
 5. What survives is the $K_L$ selection rule with $K_S$ suppressed by $|\epsilon_K|^2\sim10^{-20}$, the unit group factor, the invisible $\Delta F=0$ shift $1/32$, and the absence of any lepton–lepton vertex.
 
 ## One-Sentence Version
@@ -110,4 +112,4 @@ The model's lepton physics is exact where the operator is concerned — equal ch
 
 - The checks table, the summary, the notation table and further reading; the vertex article's proof that the commutant is the identity; and the derivation of the adjoint mass matrix.
 
-Kept: the claim and the no-generator proof sketch; the two-sentences-apart pair; the list of what is fixed and not fixed; the $230\ \mathrm{TeV}$ attribution; the operator display and the absent $LR$ term; the group-factor-one argument; $M_X^2=32v^2=16g_4^2v_C^2$ with $1/(32v_C^2)$; the $\Delta F=0$ shift of order $1/32$; the $\mathbf{4}=\mathbb{C}e_t\oplus B_V$ split; the three-family table with $-3i$ and $+i$; the $\mp\tfrac43$ species statement; the entry-count argument; the copy-index commutation and the doublet-versus-generation distinction; the one-matrix argument with $m_\ell=3m_q$ and the factor $27$; the seven-row status table; the rate formula with $250\ \mathrm{TeV}$, $3.5\times10^{-12}$ and $4.7\times10^{-12}$; the identity-matrix list; the $M_X^{-4}$ remark; the parity selection rule with the vanishing matrix element and $|\epsilon_K|^2\sim10^{-20}$; the $N_c$ remark; the invisible contact term; and the no-lepton–lepton-vertex argument.
+Kept: the claim and the no-generator proof sketch; the two-sentences-apart pair; the list of what is fixed and not fixed; the $7.52\times10^{-15}$ attribution; the operator display and the absent $LR$ term; the group-factor-one argument; $M_X^2=32v^2=16g_4^2v_C^2$ with $1/(32v_C^2)$; the $\Delta F=0$ shift of order $1/32$; the $\mathbf{4}=\mathbb{C}e_t\oplus B_V$ split; the three-family table with $-3i$ and $+i$; the $\mp\tfrac43$ species statement; the entry-count argument; the copy-index commutation and the doublet-versus-generation distinction; the one-matrix argument with $m_\ell=3m_q$ and the factor $27$; the seven-row status table; the rate formula with $8.17\times10^{-15}$, $3.5\times10^{-12}$ and $4.7\times10^{-12}$; the identity-matrix list; the $M_X^{-4}$ remark; the parity selection rule with the vanishing matrix element and $|\epsilon_K|^2\sim10^{-20}$; the $N_c$ remark; the invisible contact term; and the no-lepton–lepton-vertex argument.
