@@ -39,7 +39,7 @@ $$
 
 **The errors are invisible because the numbers coincide.** $E_P=m_Pc^{2}$, so $E/m_P$ and $E/E_P$ give the same digits and the wrong one passes a numeric check. Then the same author, one display later, writes a quotient whose two units do not interlock and the check fails. The dimension is the test, not the arithmetic.
 
-**The invariant, stated once.** No dimensional object survives the migration. The only dimensional objects left in a migrated article are the Planck units themselves, and they appear only as the denominator of a ratio or inside an operator's definition, never as a factor in an expression and never as the subject of a sentence.
+**The invariant, stated once.** No dimensional quantity survives the migration. Every quantity the text names is a ratio to the Planck unit of its own dimension, and that ratio is a pure number. The Planck scales themselves survive, but only as the denominator of a ratio or inside an operator's definition: a scale is never a factor in an expression, never the subject of a sentence, and never a quantity the article reports. A scale in a denominator does not make the article dimensional; what is dimensional is a quantity stated in a unit, and no such quantity is left.
 
 ## The Objects, and Their Dimensionless Forms
 
@@ -55,7 +55,7 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 
 **The test is one line: set every scale to 1 and read the equation back.** If what comes back is the equation the article started from, the ratio has propagated. If a scale is still printed, or one term of a display is a ratio and the next is a bare symbol, the read-back fails and the article is unfinished. The arithmetic says the number is right; the read-back says the *equation* is dimensionless.
 
-**One table, and this is the master list.** Every dimensional object the corpus uses, with its dimension, its Planck unit and its Planck form. The numerical value of each Planck unit is in *Physics Units and the Original Planck Units*, §*The Original Planck Units*, and is not repeated here.
+**One table, and this is the master list.** Every dimension the corpus prints, and every composite the articles build from them, with its Planck unit and its Planck form. A dimension with no row of its own is a product of rows that have one, and its scale is the product of their scales; §*The Operation* applies that rule. The numerical value of each Planck unit is in *Physics Units and the Original Planck Units*, §*The Original Planck Units*, and is not repeated here.
 
 | Object | Dimension | Planck unit | Planck form |
 |---|---|---|---|
@@ -64,20 +64,35 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 | velocity | $\mathrm{L}\,\mathrm{T}^{-1}$ | $c_P=c$ | $v^{P}=v/c$ |
 | acceleration | $\mathrm{L}\,\mathrm{T}^{-2}$ | $c/t_P$ | $a^{P}=a\,t_P/c$ |
 | mass | $\mathrm{M}$ | $m_P$ | $m^{P}=m/m_P$ |
+| moment of inertia | $\mathrm{M}\,\mathrm{L}^{2}$ | $m_Pl_P^{2}=hl_P/c$ | $I^{P}=I/(m_Pl_P^{2})$ |
 | momentum | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$ | $p_P=m_Pc=h/l_P$ | $p^{P}=p/p_P$ |
 | wave number | $\mathrm{L}^{-1}$ | $k_P=1/l_P$ | $k^{P}=k\,l_P$ |
-| frequency | $\mathrm{T}^{-1}$ | $1/t_P$ | $\nu^{P}=\nu\,t_P$ |
+| frequency, decay rate | $\mathrm{T}^{-1}$ | $1/t_P$ | $\nu^{P}=\nu\,t_P$ |
 | action | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h_P=E_Pt_P=h$ | $S^{P}=S/h$ |
-| angular momentum | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h$ | $J^{P}=J/h$ |
+| angular momentum, spin | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h$ | $J^{P}=J/h$ |
 | force | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}$ | $E_P/l_P$ | $F^{P}=F\,l_P/E_P$ |
 | power | $\mathrm{E}\,\mathrm{T}^{-1}$ | $E_P/t_P$ | $\mathfrak P^{P}=\mathfrak P\,t_P/E_P$ |
 | energy | $\mathrm{E}$ | $E_P$ | $E^{P}=E/E_P$ |
 | temperature | $\Theta$ | $T_P=E_P/k_B$ | $T^{P}=T/T_P$ |
 | entropy, heat capacity | $\mathrm{E}\,\Theta^{-1}$ | $k_B$ | $S_{\Theta}^{P}=S_{\Theta}/k_B$ |
+| entropy density | $\mathrm{E}\,\mathrm{L}^{-3}\,\Theta^{-1}$ | $k_B/l_P^{3}$ | $s_{\Theta}^{P}=s_{\Theta}\,l_P^{3}/k_B$ |
+| specific heat, specific entropy | $\mathrm{L}^{2}\,\mathrm{T}^{-2}\,\Theta^{-1}$ | $k_B/m_P$ | $c^{P}=c\,m_P/k_B$ |
+| thermal conductivity | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-3}\,\Theta^{-1}$ | $k_B/(l_Pt_P)$ | $\kappa^{P}=\kappa\,l_Pt_P/k_B$ |
 | energy density, pressure | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ | $u^{P}=u\,l_P^{3}/E_P$ |
 | mass density | $\mathrm{M}\,\mathrm{L}^{-3}$ | $m_P/l_P^{3}$ | $\varrho^{P}=\varrho\,l_P^{3}/m_P$ |
+| areal mass density | $\mathrm{M}\,\mathrm{L}^{-2}$ | $m_P/l_P^{2}$ | $\Sigma^{P}=\Sigma\,l_P^{2}/m_P$ |
 | number density | $\mathrm{L}^{-3}$ | $n_P=1/l_P^{3}$ | $n^{P}=n\,l_P^{3}$ |
-| cross section | $\mathrm{L}^{2}$ | $l_P^{2}$ | $\sigma^{P}=\sigma/l_P^{2}$ |
+| mass flow rate | $\mathrm{M}\,\mathrm{T}^{-1}$ | $m_P/t_P$ | $\dot m^{P}=\dot m\,t_P/m_P$ |
+| area, cross section | $\mathrm{L}^{2}$ | $l_P^{2}$ | $\sigma^{P}=\sigma/l_P^{2}$ |
+| volume | $\mathrm{L}^{3}$ | $l_P^{3}$ | $V^{P}=V/l_P^{3}$ |
+| cross section times velocity | $\mathrm{L}^{3}\,\mathrm{T}^{-1}$ | $l_P^{3}/t_P$ | $\langle\sigma v\rangle^{P}=\langle\sigma v\rangle\,t_P/l_P^{3}$ |
+| number flux | $\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $1/(l_P^{2}t_P)$ | $\Phi^{P}=\Phi\,l_P^{2}t_P$ |
+| intensity, energy flux | $\mathrm{M}\,\mathrm{T}^{-3}$ | $E_P/(l_P^{2}t_P)$ | $I^{P}=I\,l_P^{2}t_P/E_P$ |
+| power density | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-3}$ | $E_P/(l_P^{3}t_P)$ | $w^{P}=w\,l_P^{3}t_P/E_P$ |
+| diffusivity, kinematic viscosity | $\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $l_P^{2}/t_P$ | $D^{P}=D\,t_P/l_P^{2}$ |
+| dynamic viscosity | $\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $m_P/(l_Pt_P)$ | $\eta^{P}=\eta\,l_Pt_P/m_P$ |
+| surface tension | $\mathrm{M}\,\mathrm{T}^{-2}$ | $m_P/t_P^{2}$ | $\gamma^{P}=\gamma\,t_P^{2}/m_P$ |
+| specific energy, gravitational potential | $\mathrm{L}^{2}\,\mathrm{T}^{-2}$ | $c^{2}$ | $\Phi^{P}=\Phi/c^{2}$ |
 | curvature | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ | $R^{P}=R\,l_P^{2}$ |
 | gradient | $\mathrm{L}^{-1}$ | $1/l_P$ | $\nabla_\Phi^{\,P}=l_P\,\nabla_\Phi=\sum_{\imath}\vec e_{\imath}\,\partial/\partial r_{\imath}^{\,P}$ |
 | Laplacian | $\mathrm{L}^{-2}$ | $1/l_P^{2}$ | $\Delta_\Phi^{\,P}=l_P^{2}\,\Delta_\Phi=\sum_{\imath}\partial^{2}/\partial {r_{\imath}^{\,P}}^{2}$ |
@@ -87,23 +102,39 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 | measure, time | $\mathrm{T}$ | $t_P$ | $dt^{P}$, with $\int dt=t_P\int dt^{P}$ |
 | scalar field | $\mathrm{L}^{-1}$ | $1/l_P$ | $\Xi^{P}=l_P\,\Xi$ |
 | spinor field | $\mathrm{L}^{-3/2}$ | $l_P^{-3/2}$ | $\psi^{P}=l_P^{3/2}\psi$ |
-| gauge potential, temporal | $1/(q\,\mathrm{T})$ | $A_{tP}=1/(\varkappa_Pt_P)$ | $A_t^{P}=A_t/A_{tP}$ |
-| gauge potential, spatial | $1/(q\,\mathrm{L})$ | $A_{\imath P}=A_{tP}/c$ | $A_{\imath}^{P}=A_{\imath}/A_{\imath P}$ |
-| electric field | $1/(q\,\mathrm{L}\,\mathrm{T})$ | $E_{\imath P}=1/(\varkappa_Pl_Pt_P)$ | $E_{\imath}^{P}=E_{\imath}/E_{\imath P}$ |
-| magnetic field | $1/(q\,\mathrm{L}^{2})$ | $B_{\imath P}=1/(\varkappa_Pl_P^{2})$ | $B_{\imath}^{P}=B_{\imath}/B_{\imath P}$ |
-| charge | $q$ | $\varkappa_P=\sqrt{hc}$ | $q^{P}=q/\varkappa_P$ |
-| charge density | $q\,\mathrm{L}^{-3}$ | $\varkappa_P/l_P^{3}$ | $\varrho_q^{P}=\varrho_q\,l_P^{3}/\varkappa_P$ |
-| current density | $q\,\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $\varkappa_P/(l_P^{2}t_P)$ | $J_{\imath}^{P}=J_{\imath}\,l_P^{2}t_P/\varkappa_P$ |
-| covariant derivative | of $\partial_\mu$ | — | $D_\mu^{P}=\partial_\mu^{P}+i\,\dfrac{\varkappa}{\varkappa_P}Q\,\dfrac{A_\mu}{A_{\mu P}}$ |
+| Green's function, propagator | $\mathrm{L}^{n-4}$ | $l_P^{n-4}$ | $G^{P}=G\,l_P^{4-n}$ |
+| charge | $\mathrm{Q}$ | $q_P=\sqrt{4\pi\epsilon_0hc}$ | $q^{P}=q/q_P$ |
+| current | $\mathrm{Q}\,\mathrm{T}^{-1}$ | $q_P/t_P$ | $I^{P}=I\,t_P/q_P$ |
+| charge density | $\mathrm{Q}\,\mathrm{L}^{-3}$ | $q_P/l_P^{3}$ | $\varrho_q^{P}=\varrho_q\,l_P^{3}/q_P$ |
+| surface charge density | $\mathrm{Q}\,\mathrm{L}^{-2}$ | $q_P/l_P^{2}$ | $\sigma_q^{P}=\sigma_q\,l_P^{2}/q_P$ |
+| current density | $\mathrm{Q}\,\mathrm{L}^{-2}\,\mathrm{T}^{-1}$ | $q_P/(l_P^{2}t_P)$ | $J_{\imath}^{P}=J_{\imath}\,l_P^{2}t_P/q_P$ |
+| electric dipole moment | $\mathrm{Q}\,\mathrm{L}$ | $q_Pl_P$ | $d^{P}=d/(q_Pl_P)$ |
+| magnetic dipole moment | $\mathrm{Q}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $q_Pl_P^{2}/t_P$ | $\mu^{P}=\mu\,t_P/(q_Pl_P^{2})$ |
+| gauge potential | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $A_P=p_P/q_P=h/(l_Pq_P)$ | $A_\mu^{P}=A_\mu/A_P$ |
+| electric field | $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}\,\mathrm{Q}^{-1}$ | $E_{\imath P}=F_P/q_P$ | $E_{\imath}^{P}=E_{\imath}/E_{\imath P}$ |
+| magnetic field | $\mathrm{M}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $B_{\imath P}=E_{\imath P}/c$ | $B_{\imath}^{P}=B_{\imath}/B_{\imath P}$ |
+| $H$ field, magnetisation | $\mathrm{Q}\,\mathrm{L}^{-1}\,\mathrm{T}^{-1}$ | $H_{\imath P}=q_P/(4\pi l_Pt_P)$ | $H_{\imath}^{P}=H_{\imath}/H_{\imath P}$ |
+| magnetic flux | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ | $h/q_P$ | $\Phi_B^{P}=\Phi_B\,q_P/h$ |
+| permittivity | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ | $\epsilon_0/\epsilon_{0P}=1/(4\pi)$ |
+| permeability | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=h/(q_P^{2}c)$ | $\mu_0/\mu_{0P}=4\pi$ |
+| impedance | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-2}$ | $Z_P=h/q_P^{2}$ | $Z/Z_P=4\pi$ |
+| covariant derivative | of $\partial_\mu$ | $l_P$ | $D_\mu^{P}=l_PD_\mu=\partial_\mu^{P}+i\,\dfrac{q}{q_P}\,\dfrac{A_\mu}{A_P}$ |
+| Fermi constant | $\mathrm{E}^{-2}$ | $E_P^{-2}$ | $G_F^{P}=G_FE_P^{2}$ |
 | Lagrangian density | $\mathrm{E}\,\mathrm{L}^{-3}$ | $E_P/l_P^{3}$ | $\mathcal L^{P}=\mathcal L/(E_P/l_P^{3})$ |
+
+**A composite takes the product of its rows, and the corpus prints no composite that needs a row of its own.** Pressure is the force row over the area row and is also the energy density row; a luminosity is the power row; a Hubble rate is the frequency row; a cosmological constant is the curvature row; $\langle\sigma v\rangle$ is the area row times the velocity row; a conductivity over a density is the diffusivity row; a power per volume is the power row over the volume row. Multiplying the rows multiplies their scales, and the product rule of §*What a Dimensionless Ratio Is* is what makes the composite ratio right.
+
+**The dimensionless objects are absent from the table on purpose.** $\alpha$, $\beta=v/c$, an angle, a mass ratio, the $g$ factor, a strain, an efficiency and the argument of an exponential take no row and no scale; a row for them would divide a pure number by a Planck unit of a dimension it does not have.
 
 **A velocity is the one row whose ratio was already written in the physics.** $c_P=c$, so $v^{P}=v/c$ is the $\beta$ the relativity articles carry; it was a ratio before the migration began. That row is the model for the rest: the migration does not create ratios, it makes explicit the ones the physics already had.
 
 **A mass and a wave number are different rows.** $m^{P}=m/m_P$ and $k^{P}=k\,l_P$ are related by $k\,l_P=2\pi\,(p/p_P)$, and it is the $2\pi$ that must stay visible. When an article writes a mass where a wave number belongs — $\Box_\Phi-m^{2}$ — the letter there is $2\pi mc/h$, its ratio is $m\,l_P=2\pi(m/m_P)$, and the term is $4\pi^{2}(m/m_P)^{2}$. **This is the most frequent error in the corpus, and it is a row mixture, not an arithmetic slip.**
 
-**The temporal and spatial components take different scales, and their ratio is $c$.** $A_{\imath P}=A_{tP}/c$ and $E_{\imath P}/B_{\imath P}=c$. An author who uses one potential scale for all four components gets the temporal one right and the spatial one wrong by $c$.
+**The electromagnetic rows are the corpus's, and the charge is the corpus's charge.** The charge is in $\mathrm{Q}$, with $q_P=\sqrt{4\pi\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C}$ its unit, so $q^{P}=q/q_P$. **$4\pi\epsilon_0$ is the anchor, not $\epsilon_0$:** its ratio is $1$, the $4\pi$ lands on $\epsilon_0$ as $1/(4\pi)$ and on $\mu_0$ as $4\pi$, and $\mu_0\epsilon_0=1/c^{2}$ survives as $(4\pi)(1/4\pi)/c^{2}$. A writer who carries the Heaviside charge $\varkappa=q/\sqrt{4\pi\epsilon_0}$ gets the same ratio, $\varkappa/\varkappa_P=q/q_P$, with $\varkappa_P=\sqrt{hc}$; what is not allowed is to put $q$ over $\sqrt{hc}$, because the two differ by $\sqrt{4\pi\epsilon_0}$ and the $4\pi$ then goes missing from every field.
 
-**The four constants that define the units are their own Planck units, exactly.**
+**The four components of the potential take one scale, because the corpus's temporal slot is a length.** $A_\mu$ carries $\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$ in all four slots — *Common Elements Conventions*, §*The Four-Vectors and the Currents* — so $A_P=p_P/q_P=h/(l_Pq_P)=3.4789\times10^{18}\ \mathrm{Wb\,m^{-1}}$ and $A_\mu^{P}=A_\mu/A_P$. A writing that puts the scalar potential in volts and the vector potential in $\mathrm{Wb\,m^{-1}}$ carries a factor $c$ between the two, and that factor stands on the page; it is not a second scale. The fields follow from the same unit: $E_{\imath P}=F_P/q_P=2.5743\times10^{61}\ \mathrm{V\,m^{-1}}$ and $B_{\imath P}=E_{\imath P}/c=8.5869\times10^{52}\ \mathrm{T}$, with $q_PE_{\imath P}=F_P$ and $q_PcB_{\imath P}=F_P$ the statements that the Planck charge in the Planck field feels the Planck force. **A field scale invented independently is the failure mode of this block:** it shows up as a coupling that is not a number.
+
+**The constants that define the units are their own Planck units, exactly, and the charge anchor is $4\pi\epsilon_0$.**
 
 | Constant | Dimension | Its Planck unit | Ratio |
 |---|---|---|---|
@@ -111,8 +142,11 @@ and $f(x)\mapsto f(x^{P})$ for a function of one argument. The sum rule holds on
 | $h$ | $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$ | $h_P=E_Pt_P$ | $1$ |
 | $G$ | $\mathrm{M}^{-1}\mathrm{L}^{3}\mathrm{T}^{-2}$ | $G_P=l_P^{3}/(m_Pt_P^{2})$ | $1$ |
 | $k_B$ | $\mathrm{E}\,\Theta^{-1}$ | $k_{BP}=E_P/T_P$ | $1$ |
+| $4\pi\epsilon_0$ | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $4\pi\epsilon_{0P}=4\pi q_P^{2}/(hc)$ | $1$ |
+| $\epsilon_0$ | $\mathrm{Q}^{2}\mathrm{M}^{-1}\mathrm{L}^{-3}\mathrm{T}^{2}$ | $\epsilon_{0P}=q_P^{2}/(hc)$ | $1/(4\pi)$ |
+| $\mu_0$ | $\mathrm{M}\,\mathrm{L}\,\mathrm{Q}^{-2}$ | $\mu_{0P}=h/(q_P^{2}c)$ | $4\pi$ |
 
-**Setting them to 1 is therefore a consequence, not a convention.** The scales were built from these constants, so each is its own unit by construction; $c_P/c$, $h_P/h$, $G_P/G$ and $k_{BP}/k_B$ each return $1.000\,000\,000\,000$. **What is not 1 is the reduced constant:** $h=1$ while $h/(2\pi)=0.159\,155\ldots$, so the $2\pi$ does not cancel and must appear wherever a reduced quantity is used:
+**Setting them to 1 is therefore a consequence, not a convention.** The scales were built from these constants, so each is its own unit by construction; $c_P/c$, $h_P/h$, $G_P/G$, $k_{BP}/k_B$ and $(4\pi\epsilon_0)/(4\pi\epsilon_{0P})$ each return $1.000\,000\,000\,000$, and the two charge constants carry the $4\pi$ between them, $\epsilon_0$ at $1/(4\pi)$ and $\mu_0$ at $4\pi$. **What is not 1 is the reduced constant:** $h=1$ while $h/(2\pi)=0.159\,155\ldots$, so the $2\pi$ does not cancel and must appear wherever a reduced quantity is used:
 
 $$
 k\,l_P=2\pi\,\frac{p}{p_P},\qquad \omega^{P}=2\pi\,\nu^{P},\qquad m\,l_P=2\pi\,\frac{m}{m_P}\ \text{for a mass read as a wave number}.
@@ -154,14 +188,14 @@ and a derivative of order $n$ absorbs $l_P^{\,n}$. Multiplying the operator by a
 **The covariant derivative is not a fourth rule: it is the test that the other two agree.** It has two terms, and both must carry the same absorbed power or the operator cannot be written at all. The derivative term takes the scale of its own coordinate, so the connection term must take the same one, and that fixes the Planck unit of the gauge potential with no freedom left:
 
 $$
-\varkappa_P A_{tP}=\frac{1}{t_P},\qquad \varkappa_P A_{\imath P}=\frac{1}{l_P},\qquad \frac{A_{tP}}{A_{\imath P}}=c .
+q_PA_P=p_P=\frac{h}{l_P},\qquad D_\mu^{P}=l_PD_\mu=\partial_\mu^{P}+i\,\frac{q}{q_P}\,\frac{A_\mu}{A_P},\qquad \frac{B_{\imath P}}{E_{\imath P}}=\frac{1}{c}.
 $$
 
-The mass $A_{tP}=1/(\varkappa_P t_P)=1.6603\times10^{55}$ and $A_{\imath P}=5.5381\times10^{46}$ in the corpus's Heaviside charge $\varkappa_P=\sqrt{hc}$; the ratio is $c$ exactly, because the two coordinates differ by $c$ and nothing else. An author who invents a different $A_P$ finds $D_\mu$ no longer equals $\partial_\mu^{P}$ plus a number, and the operator splits into two objects of different dimension. **That is the failure, and it is detected by the operator, not by inspection.**
+The scale $A_P=p_P/q_P=3.4789\times10^{18}\ \mathrm{Wb\,m^{-1}}$, and the product $q_PA_P=h/l_P$ is what makes the connection dimensionless, since $qA_\mu/h$ is an inverse length and $l_P$ is the unit of it. Both factors of the connection are ratios, so the term is a number and adds to $\partial_\mu^{P}$. An author who invents a different $A_P$ finds $D_\mu^{P}$ no longer equals $\partial_\mu^{P}$ plus a number, and the operator splits into two objects of different dimension. **That is the failure, and it is detected by the operator, not by inspection.**
 
 **The two halves multiply, and the product is the ratio of the product's dimension.** The derivative takes one power of $l_P$ and the field takes one, so $D_\mu\Xi$ takes two and its ratio is $l_P^{2}D_\mu\Xi=(l_PD_\mu)(l_P\Xi)$. A ratio applied to each factor of a product gives the ratio of the product; this is what makes the operator and the field rules consistent instead of merely compatible, and it is why a vertex cannot pick up a scale from one factor and not the other.
 
-**A gauge phase is a pure number and survives untouched.** The transformation multiplies a field by a phase, and a phase is dimensionless by construction, so the migrated field transforms by the same phase and the symmetry is preserved by the migration rather than checked after it. The charge $Q$ is a number for the same reason, and only $\varkappa$ and $A_\mu$ in the connection carry a dimension.
+**A gauge phase is a pure number and survives untouched.** The transformation multiplies a field by a phase, and a phase is dimensionless by construction, so the migrated field transforms by the same phase and the symmetry is preserved by the migration rather than checked after it. The charge $Q$ is a number for the same reason, and only $q$ and $A_\mu$ in the connection carry a dimension.
 
 **An object that is dimensionful as a whole takes one overall ratio, and the ratio goes on the left.** A Lagrangian density, an action, an amplitude and a matrix element are not sums of independently scaled terms; they are single objects with a single dimension. Divide the whole display once, by the scale of that object, and write the result as a ratio outside. The scale factor on the left of an equation is legitimate; a power of $l_P$ on one term of a sum is not.
 
@@ -181,7 +215,7 @@ The mass $A_{tP}=1/(\varkappa_P t_P)=1.6603\times10^{55}$ and $A_{\imath P}=5.53
 3. **Substitute in every display.** Replace each symbol by its ratio, keep the ratio visible, replace each dimensional constant by its residue, and keep the $2\pi$ written out. A derivative is the exception and takes the treatment above: it absorbs the scale of its coordinates and becomes the dimensionless operator of the table, never a scale in front. Then use the two operations above and nothing else.
 4. **Convert every table.** Multiply each value by its conversion factor, name the scale in the column header, and check the row against the SI column, which is then removed.
 5. **Convert the prose.** A value with a unit becomes a ratio plus the scale name: "the mass is $9.1\times10^{-31}\ \mathrm{kg}$" becomes "the mass is $1.670\times10^{-23}$ Planck masses", the number the worked example below computes exactly.
-6. **Scan for unit tokens.** Both scans, given under *The Audit*. The count must be zero.
+6. **Scan for unit tokens.** Both scans, given under *The Audit*. Read every hit, dismiss the symbol collisions, and the surviving count must be zero.
 7. **Record the doubtful cases.** Every symbol that did not fall cleanly into step 1, every reading that could go two ways, every sentence whose meaning changed.
 
 **The rule for a doubtful symbol.** If it has a dimension, it takes a ratio; if it has none, it does not. There is no third case. A symbol that seems to fall in a third case was misclassified in step 1, and the fix belongs in step 1, not later.
@@ -198,27 +232,27 @@ The mass $A_{tP}=1/(\varkappa_P t_P)=1.6603\times10^{55}$ and $A_{\imath P}=5.53
 
 ## The Audit
 
-**The rest-frame interlock of §*The Original Planck Units* must hold, and both scans must return zero.** A zero scan without the interlock is not yet a proof, and the interlock without a zero scan is not a conversion.
+**The rest-frame interlock of §*The Original Planck Units* must hold, and both scans must end at zero once the symbol collisions are read and dismissed.** A zero scan without the interlock is not yet a proof, and the interlock without a zero scan is not a conversion.
 
 **The first scan finds a markup token,** $\mathrm{kg}$, $\mathrm{eV}$, $\mathrm{J}$, $\mathrm{cm}$ and the like:
 
 ```
-grep -nE '\\mathrm\{(kg|g|mg|km|cm|mm|nm|fm|s|ms|ns|K|J|eV|keV|MeV|GeV|TeV|Hz|MHz|GHz|mol|C|V|W|N|Pa)\}' ARTICLE.md
+grep -nE '\\mathrm\{(kg|g|mg|ug|km|cm|mm|nm|pm|fm|s|ms|ns|us|ps|fs|min|yr|kyr|Myr|Gyr|pc|kpc|Mpc|Gpc|ly|AU|K|J|eV|keV|MeV|GeV|TeV|Hz|kHz|MHz|GHz|mol|C|V|W|N|Pa|Wb|dyn|rad|sr|atm|barn|nb|pb|fb|mb)\}' ARTICLE.md
 ```
 
 **The second scan finds a bare word after a display,** as in `$m = 1.67\times10^{-27}$ kg`:
 
 ```
-grep -nE '\$\s+(kg|GeV|MeV|TeV|keV|eV|cm|km|mm|Hz|MHz|GHz|mol|J|K|s)\b' ARTICLE.md
+grep -nE '\$\s+(kg|g|mg|GeV|MeV|TeV|keV|eV|cm|km|mm|nm|pm|fm|Hz|kHz|MHz|GHz|mol|J|K|s|ms|ns|us|ps|fs|min|yr|kyr|Myr|Gyr|pc|kpc|Mpc|Gpc|ly|AU|Wb|dyn|rad|sr|atm|nb|pb|fb|mb)\b' ARTICLE.md
 ```
 
 **The second scan is the one that is easy to forget, and it catches real cases.** A check of the corpus found an article whose units were all markup tokens except one bare `kg` after a display; the first scan alone would have certified it as converted.
 
-**Six units are invisible to both scans, in both forms.** $m$, $W$, $N$, $Pa$, $C$ and $V$ are omitted from every list because each collides with a symbol: $m$ is the mass and the metre, $C$ is a counting constant, and $W$, $N$, $Pa$ and $V$ are short words that also name objects. So $10^{-3}$ m and $\mathrm{m}$ both pass, and so does $\mathrm{Pa}$. Those six are read by hand in step 6, and the hand pass is checked against the article's own list of dimensions rather than left to attention.
+**Two units escape both scans, and both are read by hand.** $m$ is the mass and the metre, so $10^{-3}$ m and $\mathrm{m}$ pass both lists; $b$ is the barn and the colour label of the $b$ quark, so the base unit stays out of the lists and only its multiples are scanned. The corpus prints no tesla, gauss, henry, farad or siemens, so $T$, $G$, $H$, $F$ and $S$ stay out of the lists and are read as symbols. **A unit printed only as a multiple is scanned only as a multiple:** $nb$, $pb$, $mb$ and $fb$ are in both lists, and the tree-amplitude and precision articles print cross sections in $nb$ and $pb$ more often than any other dimensional number, so a scan built on the base units alone would pass them.
 
-**The scans find units, and the criterion is wider than the scans.** A dimensionful object need not carry a token, and the four cases named under *The destination this step serves* carry none. The hand pass in step 6 therefore reads the article's symbol table, one row at a time, and every row that names a dimensional quantity must come out as a ratio. A zero token count with a symbol table still in dimensions is a failed migration that the scans call clean.
+**The scans find units, and the criterion is wider than the scans.** A dimensionful object need not carry a token, and the four cases named under *Scope* carry none. The hand pass in step 6 therefore reads the article's symbol table, one row at a time, and every row that names a dimensional quantity must come out as a ratio. A zero token count with a symbol table still in dimensions is a failed migration that the scans call clean.
 
-**Both scans over-report, and that is intended.** $\mathrm{T}$ and $\mathrm{m}$ also name a matrix and a symbol; those hits are read by hand and dismissed. Every other hit is a unit that survived, and a surviving unit is the failure the test looks for.
+**The first scan over-reports by design, because a unit and a symbol share a letter.** $\mathrm{C}$, $\mathrm{W}$, $\mathrm{N}$, $\mathrm{V}$ and $\mathrm{Pa}$ are also a counting constant, work, a number, a volume and a word; $K$ is also a kernel label; $rad$ is also a subscript. Every hit is read: a hit that is a symbol is dismissed, and a hit that is a unit is a failure.
 
 ## Worked Examples
 
@@ -293,7 +327,7 @@ with $N=n+m$ and $\prod_{j}$ running over the outgoing legs and $\prod_{i}$ over
 
 **Exercises:** the table audit. An SI table of electron quantities becomes a table of ratios.
 
-| Quantity | Ratio to its scale | Value | SI value |
+| Quantity | Ratio to its scale | Value | SI value (audit only) |
 |---|---|---|---|
 | Mass | $m/m_P$ | $1.669\,758\times10^{-23}$ | $9.109\,384\times10^{-31}\ \mathrm{kg}$ |
 | Compton length | $\lambda_m/l_P$ | $5.988\,892\times10^{22}$ | $2.426\,310\times10^{-12}\ \mathrm{m}$ |
@@ -302,7 +336,7 @@ with $N=n+m$ and $\prod_{j}$ running over the outgoing legs and $\prod_{i}$ over
 | Rest temperature | $T/T_P$ | $1.669\,758\times10^{-23}$ | $5.929\,897\times10^{9}\ \mathrm{K}$ |
 | Wave number | $\nu_m l_P$ | $1.669\,758\times10^{-23}$ | $4.121\,484\times10^{11}\ \mathrm{m^{-1}}$ |
 
-**What the case shows.** Every converted row must equal the SI value times the conversion factor, and equal the direct division. The mass, the energy, the temperature and the wave number are one number here, which is the rest-frame interlock of §*The Original Planck Units*; the reduced set would have put the wave number at that number over $2\pi$. The two routes are the audit; when they disagree, the factor was applied to the wrong unit.
+**The SI column is the step-4 scaffold and it does not survive.** It is kept here to check the row, and a migrated article prints only the ratio and its value. **What the case shows.** Every converted row must equal the SI value times the conversion factor, and equal the direct division. The mass, the energy, the temperature and the wave number are one number here, which is the rest-frame interlock of §*The Original Planck Units*; the reduced set would have put the wave number at that number over $2\pi$. The two routes are the audit; when they disagree, the factor was applied to the wrong unit.
 
 ## Special Cases of Application
 
@@ -326,7 +360,7 @@ with $N=n+m$ and $\prod_{j}$ running over the outgoing legs and $\prod_{i}$ over
 
 **The SI column is a scaffold and it comes down.** It checks the arithmetic at conversion time — $r_e/l_P=\alpha m_P/(2\pi m_e)$ is wrong if the metre column disagrees — and the result goes into the commit message and the shard report, not into the article. A reader who finds $\mathrm{m}$ in a "migrated" article has found an unfinished one. The single permitted exception is a sentence that says what the article no longer does.
 
-**The count is the meter, and the meter lives in the shard note.** The census, the token totals and the per-unit breakdown are in §*Progress* of *Migration Shards: Step One*: they are project state, not procedure, and they change every day. **The token count is a floor and not the work list.** The scan sees a markup token; it does not see a bare unit after a display, the six units that collide with symbols, a table column headed "length in metres", or a number in prose written without either. The symbol table finds those, and an article with no token is not thereby an article with no dimension.
+**The count is the meter, and the meter lives in the shard note.** The census, the token totals and the per-unit breakdown are in §*Progress* of *Migration Shards: Step One*: they are project state, not procedure, and they change every day. **The token count is a floor and not the work list.** The scan sees a markup token; it does not see a bare unit after a display, the two units that escape both lists, a table column headed "length in metres", or a number in prose written without either. The symbol table finds those, and an article with no token is not thereby an article with no dimension.
 
 **The collapse is not here.** Step one leaves the ratio visible: $M/m_P$, not $M$. The article is not declared to be in Planck units, though the corpus now admits that declaration.
 
