@@ -111,8 +111,8 @@
 </table></div>
 <p>Why the question is not merely verbal, said once and then used. A force, in the only sense mechanics gives the word, is a term in an equation of motion that produces <em>proper</em> acceleration. Proper acceleration is what an accelerometer reads, and every observer agrees on its value at an event. So "is gravity a force?" has a frame-independent answer at the level of what an instrument reads, and a frame-dependent answer at the level of what appears in a coordinate equation. Both answers are correct; they are answers about different objects, and most of the disagreement in the literature is a failure to say which object is meant.</p>
 <h2 id="conventions">Conventions</h2>
-<p>The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with inverse $G_{\imath\jmath}$, indices low. The Schwarzschild function is $f=1-2M/r$ in units $c=1$, so $M$ carries units of length; the orthonormal tetrad is $\hat e_{\hat t}=f^{-1/2}\partial_{t}$, $\hat e_{\hat r}=f^{1/2}\partial_{r}$, $\hat e_{\hat\theta}=r^{-1}\partial_{\theta}$, $\hat e_{\theta_{\mathrm{azm}}}=(r\sin\theta)^{-1}\partial_{\theta_{\mathrm{azm}}}$.</p>
-<p>Two objects are used throughout, and the distinction between them is the article. The electric part of the curvature is $E_{\hat\imath\hat\jmath}=R_{\hat\imath\hat t\hat\jmath\hat t}$, the magnetic part is its dual, and the four-acceleration is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$. The first is what a gradiometer reads; the second is what an accelerometer reads.</p>
+<p>The frame is $\tilde E_{\Phi,\imath}$, the Gram matrix $g_{\imath\jmath}=\langle\tilde E_{\Phi,\imath},\tilde E_{\Phi,\jmath}\rangle_{\natural}$ with inverse $G_{\imath\jmath}$, indices low. The Schwarzschild function is $f=1-2M/r$ in units $c=1$, so $M$ carries units of length; the orthonormal tetrad is $e_{\mathrm{frm},t}=f^{-1/2}\partial_{t}$, $e_{\mathrm{frm},r}=f^{1/2}\partial_{r}$, $e_{\mathrm{frm},\theta}=r^{-1}\partial_{\theta}$, $e_{\mathrm{frm},\theta_{\mathrm{azm}}}=(r\sin\theta)^{-1}\partial_{\theta_{\mathrm{azm}}}$.</p>
+<p>Two objects are used throughout, and the distinction between them is the article. The electric part of the curvature is $E_{\mathrm{frm},\imath\jmath}=R_{\mathrm{frm},\imath t\jmath t}$, the magnetic part is its dual, and the four-acceleration is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$. The first is what a gradiometer reads; the second is what an accelerometer reads.</p>
 <h2 id="what-not-a-force-means-in-the-only-sense-that-survives">What "Not a Force" Means, in the Only Sense That Survives</h2>
 <p>A force is what an accelerometer reads. Newtonian mechanics defines a force by its effect on motion, $F=ma$, and the relativistic form of that statement is $a_{\mu}=\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}\neq0$. The definition is operational and frame-independent: it names a quantity an instrument measures, not a term in a particular coordinate equation.</p>
 <p>Free fall is the zero of that instrument. A body in free fall follows a geodesic, and along a geodesic $\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}=0$ identically. An accelerometer released with the apple reads zero for the whole of its fall. This is not an idealisation: it is the operating principle of every drag-free satellite, and it is why a gravimeter in a falling lift reads nothing.</p>
@@ -165,24 +165,24 @@ $$</p>
 <p><strong>What can be removed.</strong> At any point $p$ there are coordinates in which $\Gamma_{\mu,\nu\rho}(p)=0$. In those coordinates the gravitational term in the geodesic equation vanishes at $p$, exactly as the centrifugal term vanishes at the axis of a rotating frame. This is the local form of the equivalence principle, and it is the precise sense in which "gravity is a force" fails: the term is absorbable into the frame, and a term that can be absorbed by a change of frame is not a force in the operational sense.</p>
 <p><strong>What cannot be removed.</strong> The second derivatives cannot be absorbed, and their invariant content at a point is the curvature. For a static field the electric part is the whole of it, and the magnetic part vanishes.</p>
 <p>$$
-E_{\hat\imath\hat\jmath}=R_{\hat\imath\hat t\hat\jmath\hat t}
+E_{\mathrm{frm},\imath\jmath}=R_{\mathrm{frm},\imath t\jmath t}
 =\operatorname{diag}\!\left(-\frac{2M}{r^{3}},\ \frac{M}{r^{3}},\ \frac{M}{r^{3}}\right),
 \qquad
 \operatorname{tr}E=0,
 \qquad
-B_{\hat\imath\hat\jmath}=0 .
+B_{\mathrm{frm},\imath\jmath}=0 .
 $$</p>
 <p>Both statements are exact and were checked symbolically. The computation is on the Schwarzschild metric with $M$ and $r$ symbolic, not at a point: the three diagonal entries come out as $-2M/r^{3}$ radially and $+M/r^{3}$ in each tangential direction, the six off-diagonal entries of the electric part and all six components of the dual vanish identically, and the trace is zero for every $r$. The Kretschmann scalar of the same field is $48M^{2}/r^{6}$, and the sum of the squares of the three eigenvalues is $6M^{2}/r^{6}$.</p>
-<p>The vanishing trace is the sharpest single fact in the article. The trace is $R_{\hat t\hat t}$, and for a perfect fluid with density $\rho$ and pressure $p$,</p>
+<p>The vanishing trace is the sharpest single fact in the article. The trace is $R_{\mathrm{frm},tt}$, and for a perfect fluid with density $\rho$ and pressure $p$,</p>
 <p>$$
-\operatorname{tr}E=R_{\hat t\hat t}=8\pi G\left(T_{\hat t\hat t}+\tfrac12 T\right)=4\pi G\left(\rho+3p\right),
+\operatorname{tr}E=R_{\mathrm{frm},tt}=8\pi G\left(T_{\mathrm{frm},tt}+\tfrac12 T\right)=4\pi G\left(\rho+3p\right),
 $$</p>
 <p>which is the active gravitational mass density and is zero in vacuum. Two consequences follow, and both are about what gravity is. First, the field has no local energy density of its own, which is why the energy of the gravitational field can be written only as a pseudotensor and never as a tensor: a genuinely local field energy would have to appear on the right-hand side, and there is no invariant place to put it. Second, pressure gravitates, and it gravitates with the same coefficient as density, which no force law whose charge is mass alone can reproduce.</p>
 <p>Two numbers from one planet, and they are read by two different instruments. At the Earth's surface $r_{s}/R=1.3923\times10^{-9}$, one part in $7.18\times10^{8}$. Half of that number is the Newtonian potential depth, $GM/(c^{2}R)=6.96\times10^{-10}$, which is also the fractional slowing of a clock at the surface, $1-r_{s}/2R=0.999999999304$. The tidal reading at the same place is $2GM/R^{3}=3.08\times10^{-6}\ \mathrm{s^{-2}}$, which is what a gradiometer measures. The first is a statement about clock rates and is removable by choosing a different frame; the second is curvature and is not.</p>
 <h2 id="the-curvature-that-remains-is-the-tidal-field-and-the-correspondence-is-exact">The Curvature That Remains Is the Tidal Field, and the Correspondence Is Exact</h2>
 <p>Component for component, the two descriptions coincide in the static field. The Newtonian tidal tensor of $\xi_{\mathrm{grv}}=-M/r$ is $\partial_{\imath}\partial_{\jmath}\xi_{\mathrm{grv}}$, and on the same Schwarzschild solution the electric part is the same array:</p>
 <p>$$
-E_{\hat\imath\hat\jmath}=\partial_{\imath}\partial_{\jmath}\xi_{\mathrm{grv}}
+E_{\mathrm{frm},\imath\jmath}=\partial_{\imath}\partial_{\jmath}\xi_{\mathrm{grv}}
 =\operatorname{diag}\!\left(-\frac{2M}{r^{3}},\ \frac{M}{r^{3}},\ \frac{M}{r^{3}}\right),
 \qquad
 \sum_{\imath}\varepsilon_{\imath}\partial_{\imath} \partial_{\imath}\xi_{\mathrm{grv}}=0 .
@@ -260,11 +260,11 @@ $$</p>
 <td>four-acceleration $\sum_{\nu}\varepsilon_{\nu}u_{\nu} \nabla_{\nu}u_{\mu}$, what an accelerometer reads</td>
 </tr>
 <tr>
-<td>$E_{\hat\imath\hat\jmath}$</td>
-<td>electric part of the curvature, $R_{\hat\imath\hat t\hat\jmath\hat t}$</td>
+<td>$E_{\mathrm{frm},\imath\jmath}$</td>
+<td>electric part of the curvature, $R_{\mathrm{frm},\imath t\jmath t}$</td>
 </tr>
 <tr>
-<td>$B_{\hat\imath\hat\jmath}$</td>
+<td>$B_{\mathrm{frm},\imath\jmath}$</td>
 <td>magnetic part, the dual of the same Riemann tensor</td>
 </tr>
 <tr>

@@ -76,14 +76,14 @@
 
 <h2 id="introduction">Introduction</h2>
 <p><strong>The question.</strong> The case's one non-perturbative object is the $\mathrm{SU}(4)$ instanton. What does the classical
-limit $\varepsilon_{\mathrm{cls}}\to0$ do to it: does it vanish with the loops, or does it survive with the solutions?</p>
+limit $h/2\pi\to0$ do to it: does it vanish with the loops, or does it survive with the solutions?</p>
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;\text{the configuration survives, }S=\frac{8\pi^{2}}{g_{4}^{2}}\text{ survives, sixteen moduli survive;}
-\qquad\text{the weight }e^{-\frac{2\pi S}{h}}\text{ does not.}\;}
+\qquad\text{the weight }e^{-S/\hbar}\text{ does not.}\;}
 $$</p>
-<p><strong>The claim.</strong> A saddle point contributes to a path integral with weight $e^{-\frac{2\pi S}{h}}$, and the exponent diverges as
-$\varepsilon_{\mathrm{cls}}\to0$. So the instanton <strong>survives as a configuration and vanishes as a contribution</strong>, and the two
+<p><strong>The claim.</strong> A saddle point contributes to a path integral with weight $e^{-S/\hbar}$, and the exponent diverges as
+$h/2\pi\to0$. So the instanton <strong>survives as a configuration and vanishes as a contribution</strong>, and the two
 statements are not in tension: they are the two halves of one object's fate. The corner's removal of the instanton's
 physics and its removal of the pole are removals of <em>different kinds</em>. The pole disappears because there are no
 loops; the weight disappears because the loop count is the exponent. A reader who says "the classical corner keeps
@@ -99,16 +99,16 @@ which sorts every object the corner keeps and removes; this article takes the on
 <p><strong>The saddle.</strong> A path integral's saddle-point approximation writes the integral as the exponential of the classical
 action times a determinant factor,</p>
 <p>$$
-Z\;\sim\;\sum_{\varkappa}e^{i\theta_{4}\varkappa}\,e^{-\frac{2\pi S_{\varkappa}}{h}}\,
+Z\;\sim\;\sum_{\varkappa}e^{i\theta_{4}\varkappa}\,e^{-S_{\varkappa}/\hbar}\,
 \bigl(\det M\bigr)^{-1/2},
 $$</p>
 <p>with $S_{\varkappa}$ the action of the charge-$\varkappa$ sector and $M$ the quadratic fluctuation operator about the
 saddle. The prefactor is a loop statement; the exponent is the classical action divided by the loop-counting
 parameter.</p>
 <p><strong>The two factors.</strong> $S$ is a functional of the field and the coupling only, so it has no $h/2\pi$ in it. The
-exponent $\frac{2\pi S}{h}$ does, and it is the only place the loop-counting parameter enters the leading weight. That
+exponent $S/\hbar$ does, and it is the only place the loop-counting parameter enters the leading weight. That
 asymmetry is the whole article: the corner can touch one factor and not the other.</p>
-<p><strong>The limit.</strong> As $\varepsilon_{\mathrm{cls}}\to0$ at fixed $S&gt;0$, the exponent diverges and the exponential tends to zero faster than any
+<p><strong>The limit.</strong> As $h/2\pi\to0$ at fixed $S&gt;0$, the exponent diverges and the exponential tends to zero faster than any
 power. The Gaussian width about the saddle shrinks, the configuration remains a configuration, and its contribution
 to every sum over sectors tends to zero.</p>
 <p><strong>Why the weight is not a small correction.</strong> A correction is a term that multiplies the leading answer by something
@@ -116,9 +116,9 @@ small but nonzero. Here the leading answer <em>is</em> the exponential, so the l
 is what makes the corner's treatment of the instanton a deletion of a class of contributions rather than a
 rescaling of one.</p>
 <h2 id="two-removals-of-different-kinds">Two Removals of Different Kinds</h2>
-<p><strong>The pole.</strong> The Landau pole is where $1/g_{4}^{2}(\mu)$, a one-loop expression, crosses zero. At $\varepsilon_{\mathrm{cls}}\to0$ there
+<p><strong>The pole.</strong> The Landau pole is where $1/g_{4}^{2}(\mu)$, a one-loop expression, crosses zero. At $h/2\pi\to0$ there
 is no one-loop expression to cross, so the pole is absent. It is absent because a coefficient's logarithm is absent.</p>
-<p><strong>The weight.</strong> The weight is absent because the exponent is $\frac{2\pi}{h}$. It is not a coefficient at all: it is the
+<p><strong>The weight.</strong> The weight is absent because the exponent is $1/\hbar$. It is not a coefficient at all: it is the
 bookkeeping of how many loops the saddle's contribution carries, and the limit sends that bookkeeping to infinity.</p>
 <p><strong>The table.</strong> The two removals side by side, with the kind of statement each is.</p>
 <div class="table-scroll"><table>
@@ -141,7 +141,7 @@ bookkeeping of how many loops the saddle's contribution carries, and the limit s
 <td>a dynamical object requires loops</td>
 </tr>
 <tr>
-<td>the instanton's weight $e^{-\frac{2\pi S}{h}}$</td>
+<td>the instanton's weight $e^{-S/\hbar}$</td>
 <td>the exponent diverges</td>
 <td>the loop count is the exponent</td>
 </tr>
@@ -209,14 +209,14 @@ case.</p>
 $\mathrm{SU}(4)$ at unit charge is $2T(\mathbf4)=1$ per Weyl field, and eight fields give eight. This is a
 representation count and not a dynamical statement: it holds at any coupling, so the corner cannot move it.</p>
 <p><strong>The theta weights.</strong> The vacuum is the sum over sectors with weights $e^{i\theta_{4}\varkappa}$. Each has unit
-modulus, so each is a phase and not a weight: the corner's $e^{-\frac{2\pi S}{h}}$ argument does not apply to it. The theta
+modulus, so each is a phase and not a weight: the corner's $e^{-S/\hbar}$ argument does not apply to it. The theta
 vacuum survives as a sum of phases even though every tunnelling amplitude between its sectors has gone.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>quantity</th>
 <th>depends on $h/2\pi$?</th>
-<th>at $\varepsilon_{\mathrm{cls}}\to0$</th>
+<th>at $h/2\pi\to0$</th>
 </tr>
 </thead>
 <tbody>
@@ -246,8 +246,8 @@ vacuum survives as a sum of phases even though every tunnelling amplitude betwee
 <td>survive as phases</td>
 </tr>
 <tr>
-<td>the weight $e^{-\frac{2\pi S}{h}}$</td>
-<td>yes, as $\frac{2\pi}{h}$</td>
+<td>the weight $e^{-S/\hbar}$</td>
+<td>yes, as $1/\hbar$</td>
 <td>vanishes</td>
 </tr>
 <tr>
@@ -267,14 +267,14 @@ the coefficient and is steeper than the parent's by the scalar's $2/3$.</p>
 <p><strong>What the corner does with that.</strong> It removes the steepening and restores the flat measure, for the same reason it
 removes the pole: the exponent $b_{0}$ is a one-loop coefficient. So the corner's action on the instanton is not one
 removal but two of the same object read at different places — the weight in the sector sum and the measure in the
-size integral are both functions of $\frac{2\pi S}{h}$ and of $b_{0}$, and both go.</p>
+size integral are both functions of $S/\hbar$ and of $b_{0}$, and both go.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>quantity</th>
 <th>tree level</th>
 <th>one loop</th>
-<th>at $\varepsilon_{\mathrm{cls}}\to0$</th>
+<th>at $h/2\pi\to0$</th>
 </tr>
 </thead>
 <tbody>
@@ -292,7 +292,7 @@ size integral are both functions of $\frac{2\pi S}{h}$ and of $b_{0}$, and both 
 </tr>
 <tr>
 <td>the weight</td>
-<td>$e^{-\frac{2\pi S}{h}}$</td>
+<td>$e^{-S/\hbar}$</td>
 <td>corrected by the determinant</td>
 <td>vanishes</td>
 </tr>
@@ -310,7 +310,7 @@ classical theory says when it has no scale. The corner leaves exactly that, and 
 place where the case's only scale is the coupling's.</p>
 <h2 id="what-dies">What Dies</h2>
 <p><strong>Every tunnelling amplitude.</strong> An amplitude that connects two topological sectors is a sum of saddle
-contributions, and each is weighted by $e^{-\frac{2\pi S}{h}}$. In the limit the sum is zero, so the sectors do not mix and
+contributions, and each is weighted by $e^{-S/\hbar}$. In the limit the sum is zero, so the sectors do not mix and
 the theta vacuum's sum is a formal sum of decoupled sectors rather than a superposition with transition amplitudes.</p>
 <p><strong>The 't Hooft vertex's induced interactions.</strong> The vertex is built from the eight zero modes and carries the
 weight. With the weight gone, the induced multi-fermion interactions are gone as contributions, although the zero
@@ -333,7 +333,7 @@ necessary: a table that listed them together would credit the corner with a dele
 <tr>
 <th>process</th>
 <th>exists in the case?</th>
-<th>at $\varepsilon_{\mathrm{cls}}\to0$</th>
+<th>at $h/2\pi\to0$</th>
 </tr>
 </thead>
 <tbody>
@@ -384,22 +384,22 @@ removes the vertex's weight; the truncation had already removed its most familia
 <p><strong>What the corpus prints.</strong> <em>The Solutions</em> lists the instanton with sixteen moduli and
 $S=8\pi^{2}/g_{4}^{2}$; <em>The Chain</em> prints the generating functional as
 $e^{-S+\sum JA+\sum(\bar\eta\xi+\bar\xi\eta)}$ with no $h/2\pi$ in the exponent at all. Neither article states what
-the classical limit does to the weighting. <strong>That absence is this article's claim</strong>: the exponent's $\frac{2\pi}{h}$ is
-what the corner acts on, and it is invisible in a generating functional written with $\frac{h}{2\pi}=1$.</p>
+the classical limit does to the weighting. <strong>That absence is this article's claim</strong>: the exponent's $1/\hbar$ is
+what the corner acts on, and it is invisible in a generating functional written with $\hbar=1$.</p>
 <p><strong>Why the guard is needed.</strong> A reader who takes "the instanton vanishes" from the weight's fate will conclude that
 the case has no instanton. It has one: the <em>Solutions</em> article's last sections are about it, and the moduli table
 above is the corpus's. The correct sentence is narrower and stranger: the instanton is a solution of the case's
 classical equation and not a weight in the case's quantum sum.</p>
 <p><strong>The number that is not computed.</strong> No numerical weight is given here. $S=8\pi^{2}/g_{4}^{2}$ evaluated at the pole
 would use a coupling the case does not have there, and the corpus prints no instanton weight for any scale. The
-article's content is the $\frac{h}{2\pi}$-dependence of the two factors, and that is a statement about exponents rather than
+article's content is the $\hbar$-dependence of the two factors, and that is a statement about exponents rather than
 about numbers.</p>
 <h2 id="what-this-article-adds">What This Article Adds</h2>
 <p>The internal note's §3(b) states the split in one paragraph. This article separates the two removals into a table of
-kinds, prints the $\frac{h}{2\pi}$-dependence of seven quantities at once, follows the corner into the size measure where the
+kinds, prints the $\hbar$-dependence of seven quantities at once, follows the corner into the size measure where the
 same coefficient appears a second time, and sorts the tunnelling-induced processes into those the corner kills and
 those the truncation never created. It states the guard the note asks for: the chain article writes the generating
-functional without an explicit $\frac{2\pi}{h}$, so the weighting's fate is not printed anywhere in the corpus and is this
+functional without an explicit $1/\hbar$, so the weighting's fate is not printed anywhere in the corpus and is this
 article's own claim.</p>
 <h2 id="notation">Notation</h2>
 <div class="table-scroll"><table>
@@ -412,7 +412,7 @@ article's own claim.</p>
 <tbody>
 <tr>
 <td>$h/2\pi$</td>
-<td>the loop-counting parameter; the corner is $\varepsilon_{\mathrm{cls}}\to0$</td>
+<td>the loop-counting parameter; the corner is $h/2\pi\to0$</td>
 </tr>
 <tr>
 <td>$S$</td>

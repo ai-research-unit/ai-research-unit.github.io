@@ -123,11 +123,11 @@ $$</p>
 $$</p>
 <p>the mean field and the difference. The quadratic part of the doubled action then takes the standard form</p>
 <p>$$
-S_{\mathrm{CTP}}^{(2)}=\int \tilde\Xi_{\mathrm{q}}\,\hat K_{\mathrm{adv}}\,\tilde\Xi_{\mathrm{cl}}
-+\int \tilde\Xi_{\mathrm{cl}}\,\hat K_{\mathrm{ret}}\,\tilde\Xi_{\mathrm{q}}
-+\int \tilde\Xi_{\mathrm{q}}\,\hat K_{\mathrm{K}}\,\tilde\Xi_{\mathrm{q}} ,
+S_{\mathrm{CTP}}^{(2)}=\int \tilde\Xi_{\mathrm{q}}\,K_{\mathrm{adv}}\,\tilde\Xi_{\mathrm{cl}}
++\int \tilde\Xi_{\mathrm{cl}}\,K_{\mathrm{ret}}\,\tilde\Xi_{\mathrm{q}}
++\int \tilde\Xi_{\mathrm{q}}\,K_{\mathrm{K}}\,\tilde\Xi_{\mathrm{q}} ,
 $$</p>
-<p>with $\hat K_{\mathrm{ret}}$ and $\hat K_{\mathrm{adv}}$ the retarded and advanced kernels and $\hat K_{\mathrm{K}}$ the Keldysh one. Three components, and each has a name and a role.</p>
+<p>with $K_{\mathrm{ret}}$ and $K_{\mathrm{adv}}$ the retarded and advanced kernels and $K_{\mathrm{K}}$ the Keldysh one. Three components, and each has a name and a role.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -139,19 +139,19 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$\tilde\Xi_{\mathrm{q}}\hat K_{\mathrm{adv}}\tilde\Xi_{\mathrm{cl}}$</td>
+<td>$\tilde\Xi_{\mathrm{q}}K_{\mathrm{adv}}\tilde\Xi_{\mathrm{cl}}$</td>
 <td>mean field × difference</td>
 <td>the mean field's equation, with the Keldysh term as its source</td>
 <td>the retarded response</td>
 </tr>
 <tr>
-<td>$\tilde\Xi_{\mathrm{cl}}\hat K_{\mathrm{ret}}\tilde\Xi_{\mathrm{q}}$</td>
+<td>$\tilde\Xi_{\mathrm{cl}}K_{\mathrm{ret}}\tilde\Xi_{\mathrm{q}}$</td>
 <td>difference × mean field</td>
 <td>the difference's equation</td>
 <td>the advanced response</td>
 </tr>
 <tr>
-<td>$\tilde\Xi_{\mathrm{q}}\hat K_{\mathrm{K}}\tilde\Xi_{\mathrm{q}}$</td>
+<td>$\tilde\Xi_{\mathrm{q}}K_{\mathrm{K}}\tilde\Xi_{\mathrm{q}}$</td>
 <td>difference squared</td>
 <td>the noise's correlation</td>
 <td>the Keldysh component, the fluctuation</td>
@@ -160,7 +160,7 @@ $$</p>
 </table></div>
 <p>The structure is the content. The first two components are the two orderings of one kernel, which is why the retarded and advanced responses are transposes of one another; the third is symmetric and quadratic in the difference, which is why it is the only term that survives when the mean field is zero — it is the fluctuation spectrum. A single-branch action has no place for the third term, because a single branch has no difference.</p>
 <p>The equations, read in the fluid's language. Varying $\tilde\Xi_{\mathrm{q}}$ gives the mean field's transport equation with the influence functional's real part as a friction and its imaginary part as a source. Varying $\tilde\Xi_{\mathrm{cl}}$ gives the response equation. The first is the fluid's equation of motion; the second is its linear response. They are the two halves of one variation, and the corpus's linear-response articles use the second without naming the first.</p>
-<p>The fluctuation–dissipation theorem, as one sentence about the kernel. The real and imaginary parts of $\hat K_{\mathrm{K}}$ are not independent: the symmetric part of the kernel is fixed by the antisymmetric part and the temperature. That relation is the content of the Keldysh component, and it is why a dissipative coefficient and a noise correlation are one number at a given temperature. A reader who wants the theorem should be told that it is the statement that $\hat K_{\mathrm{K}}$ comes from one kernel and not two.</p>
+<p>The fluctuation–dissipation theorem, as one sentence about the kernel. The real and imaginary parts of $K_{\mathrm{K}}$ are not independent: the symmetric part of the kernel is fixed by the antisymmetric part and the temperature. That relation is the content of the Keldysh component, and it is why a dissipative coefficient and a noise correlation are one number at a given temperature. A reader who wants the theorem should be told that it is the statement that $K_{\mathrm{K}}$ comes from one kernel and not two.</p>
 <h2 id="where-the-dissipation-went">Where the Dissipation Went</h2>
 <p>The Rayleigh function, and its place in this structure. <a href="viscosity-and-the-rayleigh-dissipation-function.html">Viscosity and the Rayleigh Dissipation Function</a> writes $\mathcal R=\tfrac12\gamma\dot\xi^{2}$, whose force $\partial\mathcal R/\partial\dot\xi$ enters the equation beside the conservative force. In the doubled action $\mathcal R$ is the real part of the influence functional's kernel, and the noise is its imaginary part: one kernel, two readings, and the reading is fixed by whether it multiplies $\tilde\Xi_{\mathrm{cl}}\tilde\Xi_{\mathrm{q}}$ or $\tilde\Xi_{\mathrm{q}}^{2}$.</p>
 <p>Why Helmholtz's theorem is not violated. The theorem says there is no $\mathcal L(\xi,\dot\xi)$ whose variation gives the damped equation at a local multiplier. It says nothing about a functional of two fields. The doubled action's variation gives the damped equation only after the environment has been integrated out, and the equation so obtained is stochastic: the deterministic damped equation is the mean of a Langevin equation, and it is not the variation of anything on one branch. The theorem stands, and the CTP action is the object that lives beside it rather than against it.</p>
@@ -257,11 +257,11 @@ $$</p>
 <td>The difference, the quantum component</td>
 </tr>
 <tr>
-<td>$\hat K_{\mathrm{ret}},\hat K_{\mathrm{adv}}$</td>
+<td>$K_{\mathrm{ret}},K_{\mathrm{adv}}$</td>
 <td>The retarded and advanced kernels, one kernel's two orderings</td>
 </tr>
 <tr>
-<td>$\hat K_{\mathrm{K}}$</td>
+<td>$K_{\mathrm{K}}$</td>
 <td>The Keldysh kernel, the noise; its real and imaginary parts are related by the fluctuation–dissipation theorem</td>
 </tr>
 <tr>

@@ -77,7 +77,7 @@
 <h2 id="introduction">Introduction</h2>
 <p><strong>The question.</strong> This is the <em>Density and the Action from the Force</em> slot of the composite corner, and its question
 is what is left of the interaction when the two limits are taken in order. Corner 3 is not a new coordinate: it is
-the composition $\varepsilon_{\mathrm{cls}}\to0$ followed by $v/c\to0$. The article keeps the ledger of what the first collapse leaves,
+the composition $h/2\pi\to0$ followed by $v/c\to0$. The article keeps the ledger of what the first collapse leaves,
 what the second removes, and what remains when both have been paid.</p>
 <p><strong>The claim.</strong> The double limit keeps two of the four interaction terms: the instantaneous Coulomb term and the
 $1/c^{2}$ current–current term. The charge–current term is odd in $v/c$ and vanishes; the longitudinal current–current
@@ -92,7 +92,7 @@ distinction, because elsewhere a deletion is either exact or approximate and nev
 <p>$$
 \boxed{\;
 \mathcal L_{\mathrm{D}}=\sum_a\frac12m_av_a^{2}
-+\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})}{r},
++\frac{e^{2}}{8\pi}\frac{\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)}{r},
 \qquad
 \text{two terms survive, two do not}
 \;}
@@ -100,19 +100,19 @@ $$</p>
 <p><strong>What this article is not.</strong> It is not the Darwin Lagrangian's derivation, which is the next article's; it is not
 the non-relativistic corner's reduction, which removes the antiparticle in one step; and it is not a new corner of
 the density. It is the composition of two corners already taken, and the ledger of the double deletion.</p>
-<p><strong>Standing.</strong> The charge is $e$, the masses $m_a$, and the two limits are $\varepsilon_{\mathrm{cls}}\to0$ and $v/c\to0$. The
+<p><strong>Standing.</strong> The charge is $e$, the masses $m_a$, and the two limits are $h/2\pi\to0$ and $v/c\to0$. The
 $(Z\alpha)^{4}$ remainder is $2.8\times10^{-9}$ of $m_ec^{2}$, and the spin label is exactly $\frac12$. The
 interaction is expanded to order $1/c^{2}$; the terms beyond it are the next order's.</p>
 <h2 id="the-density-and-the-action-from-the-force">The Density and the Action from the Force</h2>
 <p>The two collapses are operations on different objects, and the order matters.</p>
-<p><strong>The first collapse.</strong> $\varepsilon_{\mathrm{cls}}\to0$ removes the loop. The field becomes a classical Dirac field, the pair channel
+<p><strong>The first collapse.</strong> $h/2\pi\to0$ removes the loop. The field becomes a classical Dirac field, the pair channel
 closes, and the coefficients of the effective action lose their $\alpha$ series. The first collapse changes the
 <em>content</em>: what diagrams exist.</p>
 <p><strong>The second collapse.</strong> $v/c\to0$ removes the small component. The Dirac field becomes a two-component Pauli field,
 the antiparticle leaves the spectrum if it had not already, and the interaction's expansion begins. The second
 collapse changes the <em>representation</em>: which components exist.</p>
 <p><strong>Why the order is fixed.</strong> The two collapses do not commute in their bookkeeping. If $v/c\to0$ is taken first, the
-theory is still quantum and the reduction's coefficients carry the loop's $\alpha/\pi$; if $\varepsilon_{\mathrm{cls}}\to0$ is taken
+theory is still quantum and the reduction's coefficients carry the loop's $\alpha/\pi$; if $h/2\pi\to0$ is taken
 first, the coefficients are exactly one and the reduction is the classical Darwin one. The corpus takes the
 classical limit first, and the ledger is written for that order. The composition's remainder is therefore the
 classical one, $(Z\alpha)^{4}$, and not the quantum one, which would carry $\alpha/\pi$.</p>
@@ -134,7 +134,7 @@ article computes exactly at its order.</p>
 <p><strong>The longitudinal current–current term.</strong> The piece of the current–current interaction along the separation
 combines with the $O(v^{2})$ correction to the Coulomb term. It does not disappear; it merges. The merged object is
 the Darwin interaction,
-$\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})]$,
+$\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$,
 and it is the second survivor.</p>
 <p><strong>The ledger in one table.</strong></p>
 <div class="table-scroll"><table>
@@ -182,8 +182,8 @@ bookkeeping and the bookkeeping must be exact.</p>
 displacement current.</p>
 <p><strong>The matter's equation.</strong> The charges obey Newton's law with the Coulomb and Darwin forces:</p>
 <p>$$
-m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\hat{\mathbf r}_{ab}}{r_{ab}^{2}}
-+\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\hat{\mathbf r})\hat{\mathbf r}}{r_{ab}}\Bigr]+\cdots .
+m_a\mathbf a_a=\sum_{b\neq a}\Bigl[-\frac{e^{2}}{4\pi}\frac{\vec u_{r,ab}}{r_{ab}^{2}}
++\frac{e^{2}}{8\pi}\frac{\mathrm d}{\mathrm dt}\frac{\mathbf v_a+\mathbf v_b-(\mathbf v_a\cdot\vec u_r)\vec u_r}{r_{ab}}\Bigr]+\cdots .
 $$</p>
 <p><strong>The field's equation.</strong> The scalar potential is the instantaneous Coulomb potential, and the vector potential is
 the instantaneous Ampère potential of the currents. There is no displacement current, and the next article shows
@@ -214,7 +214,7 @@ why the corner is the natural home of the classical fine structure and not of th
 <h2 id="the-chain">The Chain</h2>
 <p><strong>The chain's head.</strong> The fixed density, with the loop present and the small component present. The double corner
 starts from the density and takes two limits in a fixed order, and the order is the chain's first link.</p>
-<p><strong>The first link.</strong> $\varepsilon_{\mathrm{cls}}\to0$ deletes the loop and leaves the field a classical one, with the four-fermion
+<p><strong>The first link.</strong> $h/2\pi\to0$ deletes the loop and leaves the field a classical one, with the four-fermion
 interaction and the vacuum polarisation gone. The Dirac field survives with four components, so the second link has
 something to act on.</p>
 <p><strong>The second link.</strong> $v/c\to0$ eliminates the small component and expands the interaction in $1/c$. The expansion
@@ -234,7 +234,7 @@ deformation is legitimate and it costs the closed two-body form, which is why th
 moment, and the Coulomb potential becomes a running one at short distances. The deformation's first effect is a
 $(Z\alpha)^{2}\alpha$ correction to the levels, smaller than the corner's truncation by one power of $\alpha$.</p>
 <p><strong>The branch with the collapses reversed.</strong> Taking $v/c\to0$ first gives the non-relativistic corner with the loop
-present, and then $\varepsilon_{\mathrm{cls}}\to0$ gives the same Darwin Lagrangian with the loop's coefficients frozen at their
+present, and then $h/2\pi\to0$ gives the same Darwin Lagrangian with the loop's coefficients frozen at their
 one-loop values. The two orders agree on the terms and differ on the coefficients, which is the commutativity
 statement the ledger's introduction makes.</p>
 <p><strong>The branch not taken.</strong> One could keep the field's degrees of freedom and expand only the matter, which gives a
@@ -249,13 +249,13 @@ kinematics and not by order. That is why the ledger is a statement about which s
 which powers are large.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>The two limits. $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$.</li>
+<li>The two limits. $h/2\pi\to0$ then $v/c\to0$.</li>
 <li>The order's effect. Classical coefficients first, then the reduction; the remainder is classical.</li>
 <li>The Coulomb term. $-\frac{e^{2}}{4\pi r}$, $1/c^{0}$, survives.</li>
 <li>The charge–current term. Odd in $v/c$, vanishes for a static pair.</li>
 <li>The transverse current–current term. Even, $1/c^{2}$, survives.</li>
 <li>The longitudinal current–current term. Merges with the Coulomb $O(v^{2})$ correction.</li>
-<li>The Darwin interaction. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\hat{\mathbf r})(\mathbf v_2\cdot\hat{\mathbf r})]$.</li>
+<li>The Darwin interaction. $\frac{e^{2}}{8\pi r}[\mathbf v_1\cdot\mathbf v_2+(\mathbf v_1\cdot\vec u_r)(\mathbf v_2\cdot\vec u_r)]$.</li>
 <li>The independent survivors. Two.</li>
 <li>The deleted structures. One vanished, one merged.</li>
 <li>The remainder. $(Z\alpha)^{4}=2.8\times10^{-9}$.</li>
@@ -316,7 +316,7 @@ spin as an exact label and the next relativistic order as its error.</p>
 </thead>
 <tbody>
 <tr>
-<td>$\varepsilon_{\mathrm{cls}}\to0$</td>
+<td>$h/2\pi\to0$</td>
 <td>the first collapse</td>
 </tr>
 <tr>
@@ -328,7 +328,7 @@ spin as an exact label and the next relativistic order as its error.</p>
 <td>the separation of charges $a$ and $b$</td>
 </tr>
 <tr>
-<td>$\hat{\mathbf r}$</td>
+<td>$\vec u_r$</td>
 <td>the unit separation</td>
 </tr>
 <tr>

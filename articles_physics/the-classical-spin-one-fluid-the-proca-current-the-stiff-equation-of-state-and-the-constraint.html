@@ -78,7 +78,7 @@
 <p><strong>The question.</strong> <a href="../physics.html">The non-quantum spin-one band</a> has a stress and no state. What are the fluid equations of a classical massive vector field, and what does the absence of a phase do to them?</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;A_{\imath}=\varrho u_{\imath},\qquad \partial_{\imath}(\varrho u_{\imath})=0,\qquad \text{Euler}=\text{the part orthogonal to }u,\qquad \varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}\varrho^{2},\qquad c_{s}=c.\;}
+\boxed{\;A_{\imath}=\varrho u_{\imath},\qquad \partial_{\imath}(\varrho u_{\imath})=0,\qquad \text{Euler}=\text{the part orthogonal to }u,\qquad \epsilon=p=\tfrac12m^{2}\varrho^{2},\qquad c_{s}=c.\;}
 $$</p>
 <p>Two statements, and the second is the rung's mark. The Proca chart is a density and a direction, and its fluid equations are exact: <strong>continuity is the Lorenz condition</strong>, which is the divergence of the field equation, and the Euler equation is the part of the field equation orthogonal to the flow, whose only force is the density gradient. The equation of state is stiff and barotropic, and the baroclinic torque vanishes identically. There is no phase and therefore no guidance equation: the field is the current, and the current's direction is the velocity.</p>
 <p><strong>The article's thesis.</strong> The classical spin-one fluid is the quantum Proca fluid with the quantum reading removed and nothing else changed. The chart has no phase at either rung, so the equations are the same; what the non-quantum band adds is the statement that the oscillation lives in the amplitude, that the slow ordering is unavailable, and that the third polarisation is a constraint rather than a mode.</p>
@@ -89,11 +89,11 @@ $$</p>
 <p>$$
 \tilde A_\Phi=
 \begin{cases}
-\varepsilon_{\mathrm{wrd}}\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}, &amp; \langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}&lt;0,\\[2pt]
-\varrho\,\tilde U_{\Psi,\mathrm b}\,\hat u, &amp; \langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}&gt;0,
+\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}, &amp; \langle\tilde A_\Phi\rangle_\natural=-\varrho^{2}&lt;0,\\[2pt]
+\varrho\,\tilde U_{\Psi,\mathrm b}\,\vec u_{\mathrm b}, &amp; \langle\tilde A_\Phi\rangle_\natural=+\varrho^{2}&gt;0,
 \end{cases}
 $$</p>
-<p>with $\varrho&gt;0$, $\varepsilon_{\mathrm{wrd}}=\pm1$ on the timelike branch, a signed rapidity on the spacelike one, and the axis locked to $\vec A$ there. The chart has a scale, a rapidity and two axis angles on each branch; it has no phase and no rotor, because the field is real and a real four-vector has nothing for a phase to act on.</p>
+<p>with $\varrho&gt;0$, $\varepsilon=\pm1$ on the timelike branch, a signed rapidity on the spacelike one, and the axis locked to $\vec A$ there. The chart has a scale, a rapidity and two axis angles on each branch; it has no phase and no rotor, because the field is real and a real four-vector has nothing for a phase to act on.</p>
 <p>Two brackets and not four. The derivative is</p>
 <p>$$
 \partial_{\imath}\tilde A_\Phi=\tilde A_\Phi\Bigl(\partial_{\imath}\ln\varrho+\Gamma_{\imath}\Bigr),
@@ -122,9 +122,9 @@ $$</p>
 <p>The part of the field equation orthogonal to the flow is the acceleration law.</p>
 <p>$$
 u^{\imath}\partial_{\imath}u_{\jmath}
-=-\frac{1}{\varepsilon_{\mathrm{den}}+p}\Bigl(\partial_{\jmath}p+u_{\jmath}\,u^{\imath}\partial_{\imath}p\Bigr),
+=-\frac{1}{\epsilon+p}\Bigl(\partial_{\jmath}p+u_{\jmath}\,u^{\imath}\partial_{\imath}p\Bigr),
 \qquad
-p=\varepsilon_{\mathrm{den}}=\tfrac12m^{2}\varrho^{2},
+p=\epsilon=\tfrac12m^{2}\varrho^{2},
 $$</p>
 <p>with the bracket the gradient projected orthogonal to the flow. The force is the gradient of the pressure over the enthalpy, and <strong>there is no other force</strong>: no charge, no spin, no baroclinic term.</p>
 <p>The force is a density gradient and the equation of state is barotropic, so the vorticity has no source.</p>
@@ -142,11 +142,11 @@ S[\tilde A_\Phi]=\int\mathrm{d}^{4}r\;\Bigl[\tfrac12\,\mathrm{Re}\,\mathrm{Sc}(\
 $$</p>
 <p>Its stress is isotropic and its coefficient is a function of $\varrho$ alone, so the stress is a perfect fluid's with</p>
 <p>$$
-\varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}\varrho^{2},\qquad
-c_{s}^{2}=\frac{\mathrm{d}p}{\mathrm{d}\varepsilon_{\mathrm{den}}}=1.
+\epsilon=p=\tfrac12m^{2}\varrho^{2},\qquad
+c_{s}^{2}=\frac{\mathrm{d}p}{\mathrm{d}\epsilon}=1.
 $$</p>
-<p><strong>The fluid is stiff.</strong> The trace is $\varepsilon_{\mathrm{den}}-3p=-m^{2}\varrho^{2}$, so the conformal violation is the mass and nothing else; a massless vector field would have $\varepsilon_{\mathrm{den}}=3p$ and the stress would be traceless. The equation of state is barotropic in $\varrho$ alone, which is why the vector rung is the one with a clean closure and the scalar rung is not.</p>
-<p>The pressure is not a thermal pressure. It is the mass term read through the stress, and it exists at zero temperature. The thermal article's $\varepsilon_{\mathrm{den}}$ and $p$ are this stress's, and the temperature enters only through the occupation of the modes.</p>
+<p><strong>The fluid is stiff.</strong> The trace is $\epsilon-3p=-m^{2}\varrho^{2}$, so the conformal violation is the mass and nothing else; a massless vector field would have $\epsilon=3p$ and the stress would be traceless. The equation of state is barotropic in $\varrho$ alone, which is why the vector rung is the one with a clean closure and the scalar rung is not.</p>
+<p>The pressure is not a thermal pressure. It is the mass term read through the stress, and it exists at zero temperature. The thermal article's $\epsilon$ and $p$ are this stress's, and the temperature enters only through the occupation of the modes.</p>
 <h2 id="the-constraint-in-place-of-the-third-polarisation">The Constraint in Place of the Third Polarisation</h2>
 <p>The chart's Hessian has rank three and not four. The missing direction is the one that changes the scalar potential at fixed vector potential; that is the primary constraint of a massive vector field, and the Lorenz condition is its secondary partner. The chart relabels both and removes neither.</p>
 <p>The count of helicities is three, and the third is constrained. On the Lorenz surface the four equations reduce to three; the longitudinal mode is a functional of the transverse ones and not an independent degree of freedom. A fluid reading that counts four components and four equations has counted the constraint as a mode.</p>
@@ -158,7 +158,7 @@ $$</p>
 <p>The fluid equations do not need the limit. They hold for every solution of the Proca equation, because they are the chart's reading of the equation. The non-quantum band's contribution is the interpretation: the oscillation is in the amplitude, the flow has no guidance equation, and the third polarisation is the constraint.</p>
 <h2 id="their-solutions">Their Solutions</h2>
 <p>Three configurations, and the first is the only homogeneous one.</p>
-<p><em>The constant field.</em> $A_{\imath}=\varrho u_{\imath}$ with $\varrho$ and $u$ constant. The density is uniform, the velocity is constant, the vorticity vanishes, and $\varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}\varrho^{2}$. The fluid is at rest in its own frame and the pressure is the mass term.</p>
+<p><em>The constant field.</em> $A_{\imath}=\varrho u_{\imath}$ with $\varrho$ and $u$ constant. The density is uniform, the velocity is constant, the vorticity vanishes, and $\epsilon=p=\tfrac12m^{2}\varrho^{2}$. The fluid is at rest in its own frame and the pressure is the mass term.</p>
 <p><em>The plane wave.</em> $A_{\imath}=A_{0,\imath}\cos(k\cdot x)$ with $k^{2}=m^{2}$. The amplitude oscillates, so $\varrho=\lvert A_{0}\rvert\lvert\cos(k\cdot x)\rvert$; the density vanishes on the wave's nodes and the chart is defined only between them. The velocity is the wave's direction, and the flow is not steady. This is the configuration that shows why the non-quantum limit is patchwise: the amplitude carries the oscillation and the density has nodes.</p>
 <p><em>The vacuum.</em> $A_{\imath}=0$, $\varrho=0$. <strong>The chart is not defined there</strong>; the cone $\langle\tilde A_\Phi\rangle_\natural=0$ is its boundary, and the vacuum is the boundary's limit.</p>
 <p>No static vortex is known. A massive vector field has no topology that would stabilise one, and the corpus does not claim a solution it does not have.</p>
@@ -167,7 +167,7 @@ $$</p>
 <li>The chart has four parameters and no phase and no rotor.</li>
 <li>Continuity is the Lorenz condition, which is the divergence of the antisymmetric field equation.</li>
 <li>The Euler equation is the orthogonal projection; the only force is the density gradient.</li>
-<li>$\varepsilon_{\mathrm{den}}=p=\tfrac12m^{2}\varrho^{2}$ and $c_{s}=c$; the trace is $-m^{2}\varrho^{2}$.</li>
+<li>$\epsilon=p=\tfrac12m^{2}\varrho^{2}$ and $c_{s}=c$; the trace is $-m^{2}\varrho^{2}$.</li>
 <li>The baroclinic torque vanishes because $p=p(\varrho)$.</li>
 <li>The Hessian has rank three; the third polarisation is constrained.</li>
 <li>The non-quantum limit is patchwise and adds no fluid equation.</li>
@@ -200,7 +200,7 @@ $$</p>
 <td>the boost's connection</td>
 </tr>
 <tr>
-<td>$\varepsilon_{\mathrm{den}},p$</td>
+<td>$\epsilon,p$</td>
 <td>$\tfrac12m^{2}\varrho^{2}$</td>
 </tr>
 <tr>

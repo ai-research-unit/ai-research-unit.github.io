@@ -149,8 +149,8 @@ $$</p>
 <p><strong>Definition.</strong> A <strong>hyperbolic component</strong> of $M$ is a connected component of the interior of $M$; it is <strong>of period $p$</strong> if the corresponding map $f_c$ has an attracting cycle of exact period $p$.</p>
 <p><strong>Theorem (the multiplier map).</strong> Let $H$ be a hyperbolic component of period $p$. The <strong>multiplier map</strong> $\lambda : H \to \mathbb{U}$, sending $c$ to the multiplier of the attracting cycle of period $p$, is a biholomorphism onto the unit disk; in particular $H$ contains exactly one parameter at which the cycle is superattracting, the <strong>centre</strong>, and exactly one parameter of each multiplier, and the closure of $H$ meets the rest of $M$ in finitely many points, the <strong>roots</strong>, at which the cycle is parabolic with multiplier a root of unity.</p>
 <p><strong>Proof sketch.</strong> The attracting cycle depends holomorphically on $c$ by the implicit function theorem, so $\lambda$ is holomorphic; it is a proper map onto the disk, because a cycle that reaches $|\lambda| = 1$ is no longer attracting and the component is left. The properness and the normality of the family give that $\lambda$ is a finite covering of the disk; the argument principle applied to the cycle of period $p$ shows that the covering is of degree one, hence a biholomorphism. The details are the theory of the multiplier and the hyperbolic components of <em>The Geometry of the Julia Sets</em>.</p>
-<p><strong>Theorem.</strong> The interior of $M$ is exactly the union of the hyperbolic components: a parameter lies in $\mathring M$ if and only if $f_c$ has an attracting cycle.</p>
-<p><strong>Proof sketch.</strong> If $c \in \mathring M$ then the critical point $0$ does not escape and the family is stable near $c$; the stability implies that the critical point cannot be in the Julia set, by the $\lambda$-lemma, and the classification of <em>The Fatou Components and the Classification of the Dynamics</em> then places the critical orbit in an attracting basin, so $f_c$ is hyperbolic. Conversely, an attracting cycle persists under small perturbations, so a neighbourhood of $c$ is in $M$. The theorem is Douady–Hubbard's; the full proof is Part IV's.</p>
+<p><strong>Theorem.</strong> The interior of $M$ is exactly the union of the hyperbolic components: a parameter lies in $M_{\mathrm{itr}}$ if and only if $f_c$ has an attracting cycle.</p>
+<p><strong>Proof sketch.</strong> If $c \in M_{\mathrm{itr}}$ then the critical point $0$ does not escape and the family is stable near $c$; the stability implies that the critical point cannot be in the Julia set, by the $\lambda$-lemma, and the classification of <em>The Fatou Components and the Classification of the Dynamics</em> then places the critical orbit in an attracting basin, so $f_c$ is hyperbolic. Conversely, an attracting cycle persists under small perturbations, so a neighbourhood of $c$ is in $M$. The theorem is Douady–Hubbard's; the full proof is Part IV's.</p>
 <p><strong>Remark.</strong> The main cardioid is the hyperbolic component of period one, and the period-two bulb is the component of period two attached to it at $c = -3/4$. The remaining hyperbolic components are the period bulbs, attached to the main cardioid and to one another at their roots; the values of the multiplier at the root determine the <strong>bifurcation</strong> by which the daughter component is attached.</p>
 <h2 id="the-boundary-and-the-standing-questions">The Boundary and the Standing Questions</h2>
 <h3 id="the-antenna">The Antenna</h3>
@@ -209,7 +209,7 @@ $$</p>
 </tr>
 <tr>
 <td>hyperbolic component, centre, root</td>
-<td>Component of $\mathring M$; its superattracting parameter; the parabolic parameters on its boundary</td>
+<td>Component of $M_{\mathrm{itr}}$; its superattracting parameter; the parabolic parameters on its boundary</td>
 </tr>
 <tr>
 <td>$\lambda : H \to \mathbb{U}$</td>

@@ -81,8 +81,8 @@ questions are the details the Promotion article states and this one derives.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;
-\hat h(f)=\int\mathrm d^4x\,f(x)\hat h(x),\qquad
-[\hat h(f),\hat\pi(g)]=i\int\mathrm d^3x\,f(x)g(x),\qquad
+h_{\mathrm{fop}}(f)=\int\mathrm d^4x\,f(x)h_{\mathrm{fop}}(x),\qquad
+[h_{\mathrm{fop}}(f),\pi_{\mathrm{fop}}(g)]=i\int\mathrm d^3x\,f(x)g(x),\qquad
 \mathcal F=\text{the Fock representation}.\;}
 $$</p>
 <p>The free field is an operator-valued distribution; the smearing makes it an operator; the algebra is the canonical
@@ -99,8 +99,8 @@ Fock space.</p>
 <h2 id="the-field-operator">The Field Operator</h2>
 <p>The classical free field is a function. The quantum free field is an operator-valued distribution:</p>
 <p>$$
-\hat h(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
-\left(\hat a_k e^{ikx}+\hat a_k^\dagger e^{-ikx}\right).
+h_{\mathrm{fop}}(x)=\int\frac{\mathrm d^3k}{(2\pi)^3}\frac{1}{\sqrt{2\omega_k}}
+\left(a_{\mathrm{fop},k} e^{ikx}+a_{\mathrm{fop},k}^\dagger e^{-ikx}\right).
 $$</p>
 <p>The single operator is the real scalar's: the free layer's $h$ is real, so the negative-frequency term creates the same
 quantum the positive-frequency term annihilates. The operator is not a function of $x$ in the ordinary sense; it is a
@@ -108,14 +108,14 @@ distribution that becomes an operator only after smearing with a test function. 
 the article establishes.</p>
 <p>The field operator satisfies the free equation:</p>
 <p>$$
-(\Box-m^2)\hat h(x)=0,
+(\Box-m^2)h_{\mathrm{fop}}(x)=0,
 $$</p>
 <p>because each mode satisfies it. The operator is therefore a solution of the free equation, with operator
 coefficients.</p>
 <h2 id="the-smearing">The Smearing</h2>
 <p>The smearing is the integral against a test function:</p>
 <p>$$
-\hat h(f)=\int\mathrm d^4x\,f(x)\hat h(x).
+h_{\mathrm{fop}}(f)=\int\mathrm d^4x\,f(x)h_{\mathrm{fop}}(x).
 $$</p>
 <p>The test function is a smooth function of compact support. The smeared field is an operator, and the algebra is the
 algebra of the smeared fields.</p>
@@ -124,9 +124,9 @@ objects that have commutation relations. The smeared field's algebra is the cano
 <h2 id="the-canonical-algebra">The Canonical Algebra</h2>
 <p>The canonical algebra is</p>
 <p>$$
-[\hat h(f),\hat\pi(g)]=i\int\mathrm d^3x\,f(x)g(x),
+[h_{\mathrm{fop}}(f),\pi_{\mathrm{fop}}(g)]=i\int\mathrm d^3x\,f(x)g(x),
 $$</p>
-<p>with the conjugate momentum $\hat\pi$. For the scalar, $\hat\pi=\dot{\hat h}$, and the algebra is the equal-time
+<p>with the conjugate momentum $\pi_{\mathrm{fop}}$. For the scalar, $\pi_{\mathrm{fop}}=\dot{h_{\mathrm{fop}}}$, and the algebra is the equal-time
 commutator.</p>
 <p>The algebra is the free one. It is the algebra of the free field, and it is the input to the Fock representation. The
 interaction would change the algebra; the free layer has none.</p>
@@ -136,7 +136,7 @@ anticommutator for half-integer spin. The choice is forced by the positivity of 
 <p>The Fock representation is built from a vacuum vector $|0\rangle$ and the creation operators:</p>
 <p>$$
 |k_1,\dots,k_n\rangle
-=\hat a_{k_1}^\dagger\cdots\hat a_{k_n}^\dagger|0\rangle .
+=a_{\mathrm{fop},k_1}^\dagger\cdots\,a_{\mathrm{fop},k_n}^\dagger|0\rangle .
 $$</p>
 <p>The states are the $n$-particle states. The representation is irreducible, and it is the free field's.</p>
 <p>The representation is the algebra's. The canonical algebra has many representations; the Fock representation is the one
@@ -144,7 +144,7 @@ with a vacuum and a positive energy. The choice is the free layer's, and it is u
 <h2 id="the-vacuum">The Vacuum</h2>
 <p>The vacuum is the no-particle state:</p>
 <p>$$
-\hat a_k|0\rangle=0
+a_{\mathrm{fop},k}|0\rangle=0
 $$</p>
 <p>for every $k$. The state is cyclic: every state is a polynomial in the creation operators applied to the vacuum.</p>
 <p>The vacuum is the representation's base point. The normal ordering is the choice of the vacuum as the zero of energy,
@@ -152,22 +152,22 @@ and the choice is the free layer's.</p>
 <h2 id="the-hamiltonian-and-the-charge">The Hamiltonian and the Charge</h2>
 <p>The Hamiltonian is</p>
 <p>$$
-\hat H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,\hat a_k^\dagger\hat a_k,
+H=\int\frac{\mathrm d^3k}{(2\pi)^3}\,\omega_k\,a_{\mathrm{fop},k}^\dagger\,a_{\mathrm{fop},k},
 $$</p>
 <p>after normal ordering. The charge is</p>
 <p>$$
-\hat Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(\hat a_k^\dagger\hat a_k-\hat b_k^\dagger\hat b_k\right),
+Q=\int\frac{\mathrm d^3k}{(2\pi)^3}\left(a_{\mathrm{fop},k}^\dagger\,a_{\mathrm{fop},k}-b_{\mathrm{fop},k}^\dagger\,b_{\mathrm{fop},k}\right),
 $$</p>
-<p>for a complex field; the free layer's real scalar has no charge, and the second operator $\hat b_k$ appears only when
+<p>for a complex field; the free layer's real scalar has no charge, and the second operator $b_{\mathrm{fop},k}$ appears only when
 the scalar is complexified. The number operator is the integral of the creation-annihilation product.</p>
 <p>The Hamiltonian and the charge are the free layer's two conserved operators. The Hamiltonian generates the time
 translation; the charge generates the phase rotation.</p>
 <h2 id="the-statistics">The Statistics</h2>
 <p>The statistics is the bracket's:</p>
 <p>$$
-[\hat a_k,\hat a_{k'}^\dagger]=\delta(k-k')
+[a_{\mathrm{fop},k},a_{\mathrm{fop},k'}^\dagger]=\delta(k-k')
 \quad\text{or}\quad
-\{\hat a_k,\hat a_{k'}^\dagger\}=\delta(k-k').
+\{a_{\mathrm{fop},k},a_{\mathrm{fop},k'}^\dagger\}=\delta(k-k').
 $$</p>
 <p>The commutator gives Bose–Einstein and the anticommutator gives Fermi–Dirac. The Pauli principle is the
 anticommutator's: two fermions cannot occupy the same state. The Bose enhancement is the commutator's: two bosons can.</p>
@@ -175,9 +175,9 @@ anticommutator's: two fermions cannot occupy the same state. The Bose enhancemen
 the algebra's representation is the Fock space.</p>
 <h2 id="the-classical-limit-is-bosonic">The Classical Limit Is Bosonic</h2>
 <p><strong>The claim.</strong> The classical field is the expectation of the quantised field in a <strong>coherent state</strong>, and for a fermion that construction does not produce a commuting classical field at all. The correspondence principle holds for the photon and the scalar and fails <em>in kind</em> for the electron.</p>
-<p><strong>The bosonic case.</strong> For $a\lvert\alpha\rangle=\alpha\lvert\alpha\rangle$ the expectation of the field is the classical amplitude, the spread is $\sqrt{\frac{h}{2\pi}}$, and the limit $\varepsilon_{\mathrm{cls}}\to0$ is the statement that the mean is $O(1)$ while the spread vanishes. No separate axiom is needed: the coherent state <em>is</em> the bridge between the operator field and the classical one, and the limit reproduces the classical functional from which the quantisation started.</p>
+<p><strong>The bosonic case.</strong> For $a\lvert\alpha\rangle=\alpha\lvert\alpha\rangle$ the expectation of the field is the classical amplitude, the spread is $\sqrt{\hbar}$, and the limit $\hbar\to0$ is the statement that the mean is $O(1)$ while the spread vanishes. No separate axiom is needed: the coherent state <em>is</em> the bridge between the operator field and the classical one, and the limit reproduces the classical functional from which the quantisation started.</p>
 <p><strong>The fermionic exception.</strong> The annihilation operators anticommute, so a coherent state's eigenvalue must anticommute with the operator that produces it. The eigenvalue is therefore <strong>Grassmann-valued</strong>, and the "classical" fermion field is a nilpotent object with no numerical values.</p>
-<p><strong>What the exception means.</strong> The fermion has no ordinary classical limit. What is usually called the classical Dirac field — a spinor solving the Dirac equation — is a <strong>one-particle</strong> object, not a field's expectation value. The distinction matters because the two are routinely conflated: the one-particle picture is not the field's classical limit, and a limit that varies the constant at fixed particle number is a different operation from the one that takes the occupation numbers to infinity, which is $\varepsilon_{\mathrm{cls}}\to0$.</p>
+<p><strong>What the exception means.</strong> The fermion has no ordinary classical limit. What is usually called the classical Dirac field — a spinor solving the Dirac equation — is a <strong>one-particle</strong> object, not a field's expectation value. The distinction matters because the two are routinely conflated: the one-particle picture is not the field's classical limit, and a limit that takes $\hbar\to0$ at fixed particle number is a different operation from the one that takes the occupation numbers to infinity.</p>
 <p><strong>Why it is not a defect.</strong> It is the statistics' consequence. A commuting classical limit for a fermion would violate the anticommutator, so the Grassmann limit is the consistent one; the exception is the theory's consistency rather than its failure.</p>
 <p><strong>What it changes for the framework.</strong> The two sectors do not behave alike under the limit either: whatever carries the bosonic classical limit is the sector whose algebra element can be read as a field, and the fermionic sector's "classical" reading is restricted to the one-particle module.</p>
 <h2 id="five-checks">Five Checks</h2>
@@ -190,9 +190,9 @@ the algebra's representation is the Fock space.</p>
 <p>The field operator's modes are the free solutions. The positive-frequency modes multiply the annihilation operators
 and the negative-frequency modes multiply the creation operators. The split is the vacuum's:</p>
 <p>$$
-\hat h(x)=\hat h^{(+)}(x)+\hat h^{(-)}(x),
+h_{\mathrm{fop}}(x)=h_{\mathrm{fop}}^{(+)}(x)+h_{\mathrm{fop}}^{(-)}(x),
 \qquad
-\hat h^{(+)}|0\rangle=0 .
+h_{\mathrm{fop}}^{(+)}|0\rangle=0 .
 $$</p>
 <p>The split is the representation's, not the equation's. The equation has both frequencies; the vacuum chooses which is
 annihilation and which is creation.</p>
@@ -214,7 +214,7 @@ and the charge are the free layer's conserved operators, and the statistics is t
 </thead>
 <tbody>
 <tr>
-<td>$\hat h(x)$</td>
+<td>$h_{\mathrm{fop}}(x)$</td>
 <td>the field operator</td>
 </tr>
 <tr>
@@ -222,11 +222,11 @@ and the charge are the free layer's conserved operators, and the statistics is t
 <td>the test function</td>
 </tr>
 <tr>
-<td>$\hat a_k$</td>
+<td>$a_{\mathrm{fop},k}$</td>
 <td>the annihilation operator</td>
 </tr>
 <tr>
-<td>$\hat b_k$</td>
+<td>$b_{\mathrm{fop},k}$</td>
 <td>the second annihilation operator, for a complex scalar</td>
 </tr>
 <tr>

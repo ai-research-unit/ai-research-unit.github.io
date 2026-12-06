@@ -75,7 +75,7 @@
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 <p><strong>Claim.</strong> The elastic displacement is a spin-one vector whose gradient splits as $3\otimes3=1\oplus3\oplus5$ — dilatation, local rotation, shear — but the energy prices only the spin-zero dilatation and the spin-two shear, so the local rotation is free and the field carries three polarisations at exactly two speeds.</p>
-<p><strong>Symbols:</strong> $\vec u(\vec r,t)=\sum_\imath u_\imath\vec e_\imath$ the displacement, a pure real quaternion; $\theta=\sum_\imath\partial_\imath u_\imath$ the dilatation; $\Omega_{\imath\jmath}=\frac12(\partial_\imath u_\jmath-\partial_\jmath u_\imath)$ the local rotation; $\Sigma_{\imath\jmath}=\frac12(\partial_\imath u_\jmath+\partial_\jmath u_\imath)-\frac13\theta\delta_{\imath\jmath}$ the shear; $\rho$ density; $\lambda,\mu$ Lamé parameters, $K=\lambda+\frac23\mu$ the bulk modulus; $\mathcal E$ energy density, $\sigma_{\imath\jmath}$ stress; $c_L,c_T$ longitudinal and transverse speeds; $\omega$ frequency, $\vec k$ angular wavevector, $\vec\nu=\vec k/2\pi$ wave number vector; $\hat\epsilon$ polarisation amplitude; $\nu$ Poisson ratio; $D=\sum_\imath\vec e_\imath\partial_\imath$ the vector derivative.</p>
+<p><strong>Symbols:</strong> $\vec u(\vec r,t)=\sum_\imath u_\imath\vec e_\imath$ the displacement, a pure real quaternion; $\theta=\sum_\imath\partial_\imath u_\imath$ the dilatation; $\Omega_{\imath\jmath}=\frac12(\partial_\imath u_\jmath-\partial_\jmath u_\imath)$ the local rotation; $\Sigma_{\imath\jmath}=\frac12(\partial_\imath u_\jmath+\partial_\jmath u_\imath)-\frac13\theta\delta_{\imath\jmath}$ the shear; $\rho$ density; $\lambda,\mu$ Lamé parameters, $K=\lambda+\frac23\mu$ the bulk modulus; $\mathcal E$ energy density, $\sigma_{\imath\jmath}$ stress; $c_L,c_T$ longitudinal and transverse speeds; $\omega$ frequency, $\vec k$ angular wavevector, $\vec\nu=\vec k/2\pi$ wave number vector; $\vec\epsilon$ polarisation amplitude; $\nu$ Poisson ratio; $D=\sum_\imath\vec e_\imath\partial_\imath$ the vector derivative.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-displacement-is-spin-one-and-the-gradient-has-three-irreducible-pieces">1. The displacement is spin one and the gradient has three irreducible pieces</h3>
 <p>$\vec u$ lies in the vector part of the material sector, the same three directions as position, and it is spin one; the mass density, the Lamé moduli, the energy density and the dilatation are central scalars. Its gradient splits under rotations as $\partial_\imath u_\jmath=\frac13\theta\delta_{\imath\jmath}+\Omega_{\imath\jmath}+\Sigma_{\imath\jmath}$.</p>
@@ -117,7 +117,7 @@
 <h3 id="2-the-energy-sees-two-of-the-three">2. The energy sees two of the three</h3>
 <p>The isotropic elastic energy density is $\mathcal E=\frac12\lambda\theta^{2}+\mu\,\varepsilon_{\imath\jmath}\varepsilon_{\imath\jmath}=\frac12K\theta^{2}+\mu\,\Sigma_{\imath\jmath}\Sigma_{\imath\jmath}$; the cross term between shear and trace vanishes because $\Sigma$ is traceless, and the local rotation does not appear at all. The energy is the price of volume change plus the price of shape change at fixed volume, the bulk modulus pricing the spin-zero piece and the shear modulus the spin-two piece; the spin-one piece is free, since a body rotated as a whole stores nothing. The stress $\sigma_{\imath\jmath}=K\theta\delta_{\imath\jmath}+2\mu\Sigma_{\imath\jmath}$ inherits the same absence: no term carries $\Omega$. The claim is not that three components give three modes — a three-component field can be constrained to two as Maxwell's is, or keep three as Proca's does; rather, the elastic field takes the massive route and keeps all three.</p>
 <h3 id="3-the-equation-of-motion-and-the-two-speeds">3. The equation of motion and the two speeds</h3>
-<p>Momentum balance $\rho\ddot u_\imath=\sum_\jmath\partial_\jmath\sigma_{\imath\jmath}$ gives $\rho\ddot{\vec u}=(K+\frac13\mu)\nabla\theta+\mu\nabla^{2}\vec u=(\lambda+\mu)\nabla(\nabla\cdot\vec u)+\mu\nabla^{2}\vec u$. The Helmholtz decomposition $\vec u=\nabla\xi_{\mathrm{scl}}+\nabla\times\vec A$ with $\nabla\cdot\vec A=0$ separates the branches. For a plane wave $\vec u=\hat\epsilon e^{i\theta_{\mathrm{pwp}}}$ with $\theta_{\mathrm{pwp}}=\vec k\cdot\vec r-\omega t$, $\rho\omega^{2}\hat\epsilon=\mu k^{2}\hat\epsilon+(K+\frac13\mu)\vec k(\vec k\cdot\hat\epsilon)$, whose eigen-directions give two cases.</p>
+<p>Momentum balance $\rho\ddot u_\imath=\sum_\jmath\partial_\jmath\sigma_{\imath\jmath}$ gives $\rho\ddot{\vec u}=(K+\frac13\mu)\nabla\theta+\mu\nabla^{2}\vec u=(\lambda+\mu)\nabla(\nabla\cdot\vec u)+\mu\nabla^{2}\vec u$. The Helmholtz decomposition $\vec u=\nabla\xi_{\mathrm{scl}}+\nabla\times\vec A$ with $\nabla\cdot\vec A=0$ separates the branches. For a plane wave $\vec u=\vec\epsilon e^{i\theta_{\mathrm{pwp}}}$ with $\theta_{\mathrm{pwp}}=\vec k\cdot\vec r-\omega t$, $\rho\omega^{2}\vec\epsilon=\mu k^{2}\vec\epsilon+(K+\frac13\mu)\vec k(\vec k\cdot\vec\epsilon)$, whose eigen-directions give two cases.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -131,21 +131,21 @@
 <tbody>
 <tr>
 <td>Transverse</td>
-<td>$\hat\epsilon\cdot\vec k=0$</td>
+<td>$\vec\epsilon\cdot\vec k=0$</td>
 <td>$\rho\omega^{2}=\mu k^{2}$</td>
 <td>$c_T=\sqrt{\mu/\rho}$</td>
 <td>$2$</td>
 </tr>
 <tr>
 <td>Longitudinal</td>
-<td>$\hat\epsilon\parallel\vec k$</td>
+<td>$\vec\epsilon\parallel\vec k$</td>
 <td>$\rho\omega^{2}=(K+\frac43\mu)k^{2}$</td>
 <td>$c_L=\sqrt{(K+\frac43\mu)/\rho}$</td>
 <td>$1$</td>
 </tr>
 </tbody>
 </table></div>
-<p>The transverse branch is doubly degenerate and the longitudinal single: three polarisations in total, at two speeds; the triad $\{\hat k,\hat e_1,\hat e_2\}$ is an orthonormal basis of the adjoint, and the transverse pair is degenerate because rotations about $\hat k$ leave the wavevector fixed.</p>
+<p>The transverse branch is doubly degenerate and the longitudinal single: three polarisations in total, at two speeds; the triad $\{\vec u_k,e_1,e_2\}$ is an orthonormal basis of the adjoint, and the transverse pair is degenerate because rotations about $\vec u_k$ leave the wavevector fixed.</p>
 <h3 id="4-one-number-sets-the-split-and-one-limit-removes-the-third-polarisation">4. One number sets the split, and one limit removes the third polarisation</h3>
 <p>The ratio is fixed by the Poisson ratio $\nu=\lambda/[2(\lambda+\mu)]$: $\frac{c_L^{2}}{c_T^{2}}=\frac{\lambda+2\mu}{\mu}=\frac{2(1-\nu)}{1-2\nu}$, increasing monotonically over the stability range $-1&lt;\nu\le\frac12$. At $\nu=\frac14$ it is $\sqrt3\approx1.73$, the value a lattice of central forces gives, where $\lambda=\mu$. It is bounded below and unbounded above, running from $\sqrt{4/3}\approx1.15$ in the auxetic limit $\nu\to-1$, where the bulk modulus vanishes, to infinity as $\nu\to\frac12$; the longitudinal branch is always the faster. The moduli are recoverable from the speeds — $\nu=\frac{c_L^{2}-2c_T^{2}}{2(c_L^{2}-c_T^{2})}$ and $\mu/\rho=c_T^{2}$ — but are not separately visible in them; the algebra fixes the count and the degeneracy, no number. As $\nu\to\frac12$ the bulk modulus and $c_L$ diverge, the dilatation is driven to zero, and the constraint $\nabla\cdot\vec u=0$ replaces the longitudinal branch — the classical image of a constrained field losing a polarisation, though honestly the incompressible solid does not lose the mode from its equations, only from the acoustic window.</p>
 <h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>

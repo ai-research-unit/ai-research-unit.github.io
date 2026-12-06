@@ -79,7 +79,7 @@
 <p><strong>What this article is.</strong> The Lorentzian axioms — the <strong>Wightman axioms</strong> — in the corpus's chart, their reconstruction, and the correspondence with the neighbouring article's five. It is deliberately a companion and not a duplicate: the five Euclidean axioms, their proof, and their reconstruction are the OS article's and are cited, never restated.</p>
 <p><strong>The four statements</strong>, in the order the article argues them.</p>
 <ul>
-<li><strong>The $W_n$ are tempered distributions, not functions.</strong> A field at a point does not exist; a field smeared against a test function does. Every axiom is stated for the smeared object, and the corpus's habit of writing $\langle0|\hat{\tilde\Xi}(x)\cdots|0\rangle$ is a shorthand for a distributional pairing that the axiom makes precise.</li>
+<li><strong>The $W_n$ are tempered distributions, not functions.</strong> A field at a point does not exist; a field smeared against a test function does. Every axiom is stated for the smeared object, and the corpus's habit of writing $\langle0|\tilde{Ξ}_{\mathrm{fop}}(x)\cdots|0\rangle$ is a shorthand for a distributional pairing that the axiom makes precise.</li>
 <li><strong>The five axioms, and which one carries the content.</strong> Temperedness, covariance, the spectrum condition, locality, positivity. Four of the five are conditions of smoothness, symmetry or support; <strong>positivity is the one with content</strong>, and it is the one that makes a Hilbert space.</li>
 <li><strong>The reconstruction turns the $W_n$ into a theory</strong>, and its input is exactly the positivity. The Hilbert space is the completion of the span of smeared field products acting on the vacuum, modulo the null vectors that positivity alone permits.</li>
 <li><strong>On the Euclidean side this is one operation read twice.</strong> Reflection positivity and the pair (positivity, spectrum) are two faces of one map, and in this chart the map has a name: the conjugation $\flat$, whose fixed and anti-fixed loci are the two sectors.</li>
@@ -88,17 +88,17 @@
 <h2 id="the-lorentzian-axioms">The Lorentzian Axioms</h2>
 <p><strong>The objects.</strong> For each $n$ there is a <strong>Wightman function</strong>
 $$
-W_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,\hat{\tilde\Xi}(x_1)\cdots\hat{\tilde\Xi}(x_n)\,\Big|\,0\Big\rangle ,
+W_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,\tilde{Ξ}_{\mathrm{fop}}(x_1)\cdots\tilde{Ξ}_{\mathrm{fop}}(x_n)\,\Big|\,0\Big\rangle ,
 $$
 a module-valued object — a section of $\tilde\Xi^{\otimes n}$, exactly as <a href="the-expectation-value-and-the-correlation-function-from-the-vacuum-expectation-to-g-n.html">The Expectation Value and the Correlation Function</a> states for $G_n$ — and the two differ only in the ordering: $W_n$ is unordered and $G_n$ is time-ordered. <strong>The distinction is worth making at the outset</strong> because the axioms are stated for the unordered object, and a reader who substitutes the time-ordered one will find that the locality axiom fails.</p>
-<p><strong>W0 — temperedness.</strong> Each $W_n$ is a <strong>tempered distribution</strong>: a continuous linear functional on the Schwartz space of $n$ four-vectors, of finite order. The axiom exists because a field at a point is not an operator: $\hat{\tilde\Xi}(x)$ is an operator-valued distribution, and its product at coincident points is not defined. The smeared field
+<p><strong>W0 — temperedness.</strong> Each $W_n$ is a <strong>tempered distribution</strong>: a continuous linear functional on the Schwartz space of $n$ four-vectors, of finite order. The axiom exists because a field at a point is not an operator: $\tilde{Ξ}_{\mathrm{fop}}(x)$ is an operator-valued distribution, and its product at coincident points is not defined. The smeared field
 $$
-\hat{\tilde\Xi}(f)=\int d^{4}x\,f(x)\,\hat{\tilde\Xi}(x)
+\tilde{Ξ}_{\mathrm{fop}}(f)=\int d^{4}x\,f(x)\,\tilde{Ξ}_{\mathrm{fop}}(x)
 $$
 is an operator for every test function $f$, and every statement below is about smeared objects. <strong>The corpus's displays are shorthand for this</strong>, and the shorthand is harmless as long as the coincident-point limits are taken last, which is what the renormalisation of <a href="the-regulator-and-the-subtraction-what-a-divergence-is-and-what-removing-it-costs.html">The Regulator and the Subtraction</a> is: the short-distance behaviour of the product of two fields at nearly the same point is exactly where the divergence and its local counterterm live.</p>
 <p><strong>W1 — covariance.</strong> There is a strongly continuous unitary representation $U$ of the covering group of the Lorentz group — in this chart the <strong>rotor group</strong>, acting by congruence — under which
 $$
-U(\Lambda,a)\,\hat{\tilde\Xi}(x)\,U(\Lambda,a)^{-1}=R(\Lambda)^{-1}\,\hat{\tilde\Xi}(\Lambda x+a),
+U(\Lambda,a)\,\tilde{Ξ}_{\mathrm{fop}}(x)\,U(\Lambda,a)^{-1}=R(\Lambda)^{-1}\,\tilde{Ξ}_{\mathrm{fop}}(\Lambda x+a),
 $$
 with $R$ the finite-dimensional representation the field carries, and the vacuum is invariant: $U(\Lambda,a)|0\rangle=|0\rangle$. Two features of this axiom are the chart's and not the general theory's.</p>
 <p><em>The representation is of the covering group</em>, and the double cover is not a technicality here: an odd field returns with a minus sign under a rotation by $2\pi$, and that minus sign is exactly the one <a href="the-spin-statistics-theorem-in-biquaternionic-form.html">The Spin–Statistics Theorem</a> uses to prove the theorem. <strong>The covariance axiom contains the spin–statistics sign as a special case</strong>, and the article notes it because a reader who has read the theorem will recognise the sign and a reader who has not will find it here.</p>
@@ -125,9 +125,9 @@ This is the axiom with content: it says the sesquilinear form that the $W_n$ def
 </ul>
 <p><strong>The consequence for how axioms are used.</strong> An axiom set is not a definition of a theory; it is a <em>test</em> for one. A construction — a lattice limit, a constructive model, an exact solution — is a candidate, and the axioms decide whether it is a theory. <strong>The corpus's own position is that no four-dimensional interacting model has been shown to pass the test</strong>, and <a href="the-osterwalder-schrader-axioms-in-biquaternionic-form.html">The Osterwalder–Schrader Axioms</a> records the same fact on the Euclidean side. The article states it as the standing of the subject and not as a defect of the corpus.</p>
 <h2 id="the-reconstruction">The Reconstruction</h2>
-<p><strong>The statement.</strong> Let $W_n$ satisfy W0–W4. Then there exist a Hilbert space $\mathcal H$, a strongly continuous unitary representation $U$ of the covering group with an invariant vector $|0\rangle$, and operator-valued distributions $\hat{\tilde\Xi}$ on $\mathcal H$ such that
+<p><strong>The statement.</strong> Let $W_n$ satisfy W0–W4. Then there exist a Hilbert space $\mathcal H$, a strongly continuous unitary representation $U$ of the covering group with an invariant vector $|0\rangle$, and operator-valued distributions $\tilde{Ξ}_{\mathrm{fop}}$ on $\mathcal H$ such that
 $$
-W_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,\hat{\tilde\Xi}(x_1)\cdots\hat{\tilde\Xi}(x_n)\,\Big|\,0\Big\rangle ,
+W_n(x_1,\ldots,x_n)=\Big\langle 0\,\Big|\,\tilde{Ξ}_{\mathrm{fop}}(x_1)\cdots\tilde{Ξ}_{\mathrm{fop}}(x_n)\,\Big|\,0\Big\rangle ,
 $$
 and the representation is unique up to unitary equivalence. <strong>This is the Wightman reconstruction theorem</strong>, and its content is that the $W_n$ are not merely consistent numbers: they <em>are</em> a theory, and the theory is determined by them.</p>
 <p><strong>How the Hilbert space is built, in three steps.</strong> The construction is short enough to state and the article states it because the OS article's reconstruction is the Euclidean analogue and a reader needs to see that the two are the same construction.</p>

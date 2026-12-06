@@ -74,16 +74,16 @@
 <h2 id="introduction">Introduction</h2>
 <p>A CW complex is a topological space assembled from discs, one dimension at a time: one starts with a discrete set of points, glues on copies of the interval, then copies of the disc, and so on, taking the union with the topology in which a set is open exactly when its intersection with every closed disc is closed. The definition is combinatorial — it is a recipe in terms of attaching maps — and the resulting spaces carry two structures at once. They are general enough to include every space a geometer meets in this corpus, namely the spheres, the projective spaces, the Grassmannians, the classical groups, the surfaces and the simplicial complexes; and they are rigid enough that their algebraic invariants can be computed from the combinatorial data alone.</p>
 <p>The companion article <em>The Fundamental Group and Covering Spaces</em> supplies homotopy, the fundamental group and the covering theory. The present article adds the assembling procedure, the <strong>homotopy extension property</strong> that makes the gluing homotopically well behaved, the <strong>cellular approximation theorem</strong> that lets a map be deformed until it respects the cell structure, and the <strong>cellular chain complex</strong> that computes the homology of a CW complex from its cells. The homology theory itself, simplicial and singular, is not covered here; it is used here only in the form of the standard facts that $H_n(S^n) \cong \mathbb{Z}$ and that a map of spheres has an integral degree, both of which are standard mathematics quoted with a citation and are developed in their own place there.</p>
-<p>Throughout, $D^n = \{x \in \mathbb{R}^n : |x| \leq 1\}$ is the closed unit disc, $S^{n-1} = \partial D^n$ its boundary, and $D^n \setminus S^{n-1}$ its interior, written $\mathring D^n$. A map means a continuous map. No measure, integral or derivative is used; the theory is combinatorial and topological, and where a smooth statement would be natural it is deferred.</p>
+<p>Throughout, $D^n = \{x \in \mathbb{R}^n : |x| \leq 1\}$ is the closed unit disc, $S^{n-1} = \partial D^n$ its boundary, and $D^n \setminus S^{n-1}$ its interior, written $D^{n}_{\mathrm{itr}}$. A map means a continuous map. No measure, integral or derivative is used; the theory is combinatorial and topological, and where a smooth statement would be natural it is deferred.</p>
 <h2 id="cw-complexes">CW Complexes</h2>
 <h3 id="the-construction">The Construction</h3>
 <p><strong>Definition.</strong> A <strong>CW complex</strong> is a pair $(X, \mathcal{E})$ where $X$ is a topological space and $\mathcal{E} = \coprod_{n \geq 0} \mathcal{E}_n$ is a family of maps, the <strong>attaching maps</strong>,</p>
 <p>$$
 \digamma_{\mathrm{map},\alpha} : D^n \longrightarrow X, \qquad \alpha \in \mathcal{E}_n,
 $$</p>
-<p>such that, writing $e^n_\alpha = \digamma_{\mathrm{map},\alpha}(\mathring D^n)$ for the associated <strong>open $n$-cell</strong>:</p>
+<p>such that, writing $e^n_\alpha = \digamma_{\mathrm{map},\alpha}(D^{n}_{\mathrm{itr}})$ for the associated <strong>open $n$-cell</strong>:</p>
 <ol>
-<li>the restriction $\digamma_{\mathrm{map},\alpha}|_{\mathring D^n}$ is a homeomorphism onto $e^n_\alpha$, and $X$ is the disjoint union of the cells $e^n_\alpha$;</li>
+<li>the restriction $\digamma_{\mathrm{map},\alpha}|_{D^{n}_{\mathrm{itr}}}$ is a homeomorphism onto $e^n_\alpha$, and $X$ is the disjoint union of the cells $e^n_\alpha$;</li>
 <li>the <strong>closure finiteness</strong> condition: for each $n$ and $\alpha$ the closure $\overline{e^n_\alpha}$ meets only finitely many cells;</li>
 <li>the <strong>weak topology</strong> condition: a subset $A \subseteq X$ is closed if and only if $A \cap \overline{e^n_\alpha}$ is closed for every cell, equivalently $\digamma_{\mathrm{map},\alpha}^{-1}(A)$ is closed in $D^n$ for every attaching map.</li>
 </ol>
@@ -187,7 +187,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$D^n$, $S^{n-1} = \partial D^n$, $\mathring D^n$</td>
+<td>$D^n$, $S^{n-1} = \partial D^n$, $D^{n}_{\mathrm{itr}}$</td>
 <td>Closed disc, its boundary sphere, its interior</td>
 </tr>
 <tr>
@@ -195,7 +195,7 @@ $$</p>
 <td>Attaching map of a cell</td>
 </tr>
 <tr>
-<td>$e^n_\alpha = \digamma_{\mathrm{map},\alpha}(\mathring D^n)$</td>
+<td>$e^n_\alpha = \digamma_{\mathrm{map},\alpha}(D^{n}_{\mathrm{itr}})$</td>
 <td>Open $n$-cell</td>
 </tr>
 <tr>

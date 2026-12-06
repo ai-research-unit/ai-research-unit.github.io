@@ -97,19 +97,19 @@ $$</p>
 \qquad
 \tilde V_\Phi=ic\,\tilde U_{\Psi,\mathrm b}^{-2},
 \qquad
-\tilde S_\Psi=\rho_{\mathrm{num}}\,\frac{h}{4\pi}\,i\,\hat s,
+\tilde S_\Psi=\rho_{\mathrm{num}}\,\frac{h}{4\pi}\,i\,\vec u_s,
 \qquad
-\hat s=\tilde u_{\mathrm r}\,\vec e_z\,\tilde u_{\mathrm r}^{\natural}.
+\vec u_s=\tilde u_{\mathrm r}\,\vec e_z\,\tilde u_{\mathrm r}^{\natural}.
 $$</p>
 <p>The current is the density times the four-velocity and the spin is the density times the rotated axis. Both are exact in the parent; <strong>the limit does not rescale either</strong>, and that is the article's first inheritance.</p>
-<p>The spin's magnitude is fixed and its direction is the rotor's. The factor $h/4\pi$ is the Dirac field's value; in the classical band the magnitude is a parameter $S_{0}$, and the equations below use $S_{0}$ where the parent writes $h/4\pi$. The direction $\hat s$ is a unit spacelike element orthogonal to $\tilde V_\Phi$, and the orthogonality is the spin's constraint.</p>
+<p>The spin's magnitude is fixed and its direction is the rotor's. The factor $h/4\pi$ is the Dirac field's value; in the classical band the magnitude is a parameter $S_{0}$, and the equations below use $S_{0}$ where the parent writes $h/4\pi$. The direction $\vec u_s$ is a unit spacelike element orthogonal to $\tilde V_\Phi$, and the orthogonality is the spin's constraint.</p>
 <p>The density is a scalar and the spin is a vector. The density's bracket is the phase's and the spin's is the rotor's; <strong>the two are independent</strong>, which is why the fluid has a continuity equation and a precession equation and no equation mixing them at order one.</p>
 <h2 id="what-the-coupling-can-reach-at-this-rung">What the Coupling Can Reach, at This Rung</h2>
 <p><strong>The type argument, in one paragraph.</strong> The word's logarithmic derivative splits into four brackets of four irreducible types — real central (density), central imaginary (phase, hence momentum), Hermitian (boost, hence rapidity and axis), real vector part (rotor, hence spin). Minimal coupling adds a <strong>central</strong> element, which is a combination of the first two types, and multiplication by a central element preserves type. So the connection reaches the phase and the boost and <strong>cannot reach the density or the rotor</strong>, at every order and every field strength. <a href="the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html">The Electrodynamic Fluid</a> states the general form across the three carrier charts; this section reads it at this rung.</p>
 <p><strong>What it explains here, and nothing in §<em>The Velocity Transport</em> or §<em>The Spin Transport</em> does.</strong></p>
 <ul>
 <li><strong>The Lorentz force is a force and not a torque.</strong> The momentum balance gains $-ϙF_{\imath\jmath}J_{\jmath}$ and the spin term is the free one's; a torque would be a term in the rotor bracket, which is closed. <strong>The magnetic moment is not a rotor rotation in this chart</strong>, and a reader expecting Larmor precession written as a rotor equation will not find it — the absence is structural, not an omission.</li>
-<li><strong>The spin's kinematics is exact and coupling-blind.</strong> The direction $\hat s$ is a function of the rotor alone, and a central phase cannot touch the rotor; the coupling does not weaken that.</li>
+<li><strong>The spin's kinematics is exact and coupling-blind.</strong> The direction $\vec u_s$ is a function of the rotor alone, and a central phase cannot touch the rotor; the coupling does not weaken that.</li>
 <li><strong>The BMT equation is an addition, and visibly so.</strong> §<em>The Spin Transport</em> has precession in the rotor's equation, and that is possible only because the BMT term is <strong>non-central</strong>. A term in the rotor bracket is the chart's definition of a non-minimal coupling, which is why the moment and the transport law arrive as additions rather than as consequences of minimal coupling.</li>
 <li><strong>Thomas precession is a composition, not a torque.</strong> The field curves the boost and the spin's transport follows the boost's; the observed precession is the rotor's own rate composed with the frame's transport.</li>
 </ul>
@@ -165,14 +165,14 @@ $$</p>
 <p>The fluid is not barotropic. The pressure depends on $\Omega=\rho_{\mathrm{num}}\cos\theta_{\mathrm{pha}}$ and therefore on the phase and not on the density alone, and the baroclinic torque does not vanish in general. That is the sharp difference from the spin-one rung, where the mass term is the only non-derivative and the equation of state is barotropic.</p>
 <h2 id="their-solutions">Their Solutions</h2>
 <p>Four configurations, and the first two are exact.</p>
-<p><em>The homogeneous spinor.</em> $\rho$ constant, $\tilde V$ constant, $\hat s$ constant in the fluid frame, and a constant field. The density is uniform, the velocity is constant, and the spin precesses at the Larmor frequency. <strong>This is the band's Larmor solution</strong>, and it is the fluid at rest with a rotating polarisation.</p>
+<p><em>The homogeneous spinor.</em> $\rho$ constant, $\tilde V$ constant, $\vec u_s$ constant in the fluid frame, and a constant field. The density is uniform, the velocity is constant, and the spin precesses at the Larmor frequency. <strong>This is the band's Larmor solution</strong>, and it is the fluid at rest with a rotating polarisation.</p>
 <p><em>The plane wave.</em> $\tilde\Xi=\tilde\Xi_{0}e^{i(k\cdot x)}$ with $k^{2}=m^{2}$ and a constant spinor. The density is uniform, the velocity is $p/m$, and the spin precesses. <strong>This is a polarised beam</strong>, and it is the fluid's uniform-flow solution.</p>
 <p><em>The BMT solution in a constant field.</em> A constant electromagnetic field, a constant velocity, and the spin obeying the BMT equation; the solution is the band's classical spinning particle's, and the fluid reads it as a flow with a precessing polarisation.</p>
 <p><em>The free geodesic flow.</em> $q=0$, a constant velocity, and a spin that is parallel-transported. The spin's direction is fixed in the Fermi–Walker frame, and the fluid is the relativistic dust of the free Dirac wave.</p>
 <p>No generic solution is known. The charged flow's trajectories and the spin's precession couple through the field, and the coupled system is not integrable in closed form.</p>
 <h2 id="checks">Checks</h2>
 <ol>
-<li>$\tilde J=\rho\tilde V$ and $\tilde S=\rho S_{0}i\hat s$ are exact in the parent; the limit does not rescale them.</li>
+<li>$\tilde J=\rho\tilde V$ and $\tilde S=\rho S_{0}i\vec u_s$ are exact in the parent; the limit does not rescale them.</li>
 <li>Continuity is the phase's equation and is spin-independent.</li>
 <li>The velocity transport is the Lorentz force; the quantum potential is order two and is dropped.</li>
 <li>The spin transport is BMT; the coefficients are fixed by orthogonality and the rest-frame torque.</li>
@@ -209,7 +209,7 @@ $$</p>
 <td>the current</td>
 </tr>
 <tr>
-<td>$\tilde S_\Psi=\rho_{\mathrm{num}}S_{0}i\hat s$</td>
+<td>$\tilde S_\Psi=\rho_{\mathrm{num}}S_{0}i\vec u_s$</td>
 <td>the spin element</td>
 </tr>
 <tr>

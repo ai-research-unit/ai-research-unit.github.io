@@ -99,7 +99,7 @@ $$</p>
 <p><strong>The Dirac field, once.</strong> The Dirac content of the later sections is the element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, whose two parts carry the two values: the value of $\tilde{Ξ}_{L}$ is $-1$, the value of $\tilde{Ξ}_{R}$ is $+1$, and only the zero element carries both. A product takes the value of its right factor, and left multiplication keeps the value, so the two parts are stable under multiplication on the left. The adjoint with which the currents are formed is the algebra's own conjugation, $\tilde{Ξ}^*$. The same objects under their legacy names are collected in the closing section <em>The Legacy Pauli Gamma Formulation</em>, and none of those names is used before it.</p>
 <h2 id="conventions">Conventions</h2>
 <p>The symbols and the signs are fixed once, here, so that the derivations below can be checked without the companion articles.</p>
-<p><strong>The algebra.</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_x,\vec e_y,\vec e_z$ the quaternion units, $\vec e_{\imath}^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is $\tilde Q=Q_te_t+\vec Q$ with four complex coefficients, $\mathrm{Sc}\,\tilde Q=Q_t$ is its <strong>scalar part</strong>, and $\mathrm{Sc}(e_{\imath}e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$ with $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$.</p>
+<p><strong>The algebra.</strong> $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_x,\vec e_y,\vec e_z$ the quaternion units, $\vec e_{\imath}^{2}=-e_t$ and $\vec e_x\vec e_y=\vec e_z$ cyclically. An element is $\tilde Q=Q_te_t+\vec Q$ with four complex coefficients, $\mathrm{Sc}\,\tilde Q=Q_t$ is its <strong>scalar part</strong>, and $\mathrm{Sc}(e_{\imath}e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$ with $\varepsilon=(1,-1,-1,-1)$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -203,7 +203,7 @@ $$</p>
 $$</p>
 <p>the overall sign of $\mathcal{L}$ being immaterial for the equation and fixed here by the positivity of the energy density. Both the action and the equation are those of the read list; $\mathcal{L}$ is exhibited only because a Noether current is read off a Lagrangian. Here $\nu_m$ is the mass wave number, the inverse of the mass length up to $2\pi$.</p>
 <h3 id="symmetries-of-the-action-and-of-the-equations">Symmetries of the Action and of the Equations</h3>
-<p>A one-parameter family $\tilde{Ξ}_\varepsilon_{\mathrm{inf}}$ with $\tilde{Ξ}_0 = \tilde{Ξ}$ is a <strong>symmetry of the action</strong> if $S[\tilde{Ξ}_\varepsilon_{\mathrm{inf}}] = S[\tilde{Ξ}]$ for every field configuration, and a <strong>symmetry of the equations of motion</strong> if it preserves the solution set. A symmetry of the action is the stronger notion, and it is the one that yields a conserved current by Noether's theorem.</p>
+<p>A one-parameter family $\tilde{Ξ}_\varepsilon$ with $\tilde{Ξ}_0 = \tilde{Ξ}$ is a <strong>symmetry of the action</strong> if $S[\tilde{Ξ}_\varepsilon] = S[\tilde{Ξ}]$ for every field configuration, and a <strong>symmetry of the equations of motion</strong> if it preserves the solution set. A symmetry of the action is the stronger notion, and it is the one that yields a conserved current by Noether's theorem.</p>
 <h3 id="the-theorem-in-the-two-forms-the-framework-needs">The Theorem in the Two Forms the Framework Needs</h3>
 <p>For an internal symmetry, the theorem states that there is a current biquaternion $\tilde{J}_{\Phi} = J_t\,e_t + \sum_{\imath\in\{x,y,z\}} J_{\imath}\,\vec e_{\imath}$ whose divergence vanishes when the field obeys its equation:</p>
 <p>$$
@@ -269,7 +269,7 @@ The $c^{2}$ and not a single $c$ is the whole content of the two conventions bei
 <p>$$
 \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}\right) = \sum_{\imath}\partial/\partial R_{\imath}\,J_{\imath} = \langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural} ,
 $$</p>
-<p>the sum being plain, because the signs of $\varepsilon_{\mathrm{inf}}$ are spent inside $(\tilde\nabla_\Phi)^{\natural}$: on the diagonal $\mathrm{Sc}(e_{\imath}^{\natural}e_{\imath})=1$ for all four $\mu$. Using the definitions and the d'Alembertian,</p>
+<p>the sum being plain, because the signs of $\varepsilon$ are spent inside $(\tilde\nabla_\Phi)^{\natural}$: on the diagonal $\mathrm{Sc}(e_{\imath}^{\natural}e_{\imath})=1$ for all four $\mu$. Using the definitions and the d'Alembertian,</p>
 <p>$$
 \boxed{\ \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}\right) = i\,\mathrm{Sc}\!\left[(\Box_\Phi\tilde{Ξ}^{*})\tilde{Ξ} - \tilde{Ξ}^{*}(\Box_\Phi\tilde{Ξ})\right]\ }
 $$</p>
@@ -564,7 +564,7 @@ i\gamma_{\imath}=-L_{e_{\imath}}R_{\vec e_{\tau(\imath)}},\qquad
 $$</p>
 <p>The first says that the two-valued chirality of the Dirac field is right multiplication by $\vec e_z$: the unit that appears in the two-sided equation and in the axial current is the gamma-five of the literature, with a factor $-i$ that the display absorbs. The second says that $i$ times a gamma is a plain generator basis operator; that is why a product of four gammas carries $i^{4}=+1$ and no residual unit. The third is the one the axial current needs: multiplying the two identities, the $i$ of the generator and the $-i$ of $\gamma_5$ cancel, and what survives is the <strong>ordered</strong> product $\vec e_z\vec e_{\tau(\imath)}$ on the right — the same order that §<em>The Dirac Field: the Pair, the Two-Sided Form, and the Axial Current</em> shows cannot be reversed without flipping the sign.</p>
 <p><strong>What that gives for the currents.</strong> Inserting the third identity in $\mathrm{Sc}(\tilde\Xi^{*}e_{\imath}\tilde\Xi\,b_{\imath})$ returns the vector current as $\tilde\Xi^{\dagger}\gamma_{\imath}\tilde\Xi$ up to the right factor $b_{\imath}$, and the axial current as $\tilde\Xi^{\dagger}iR_{\vec e_x}\gamma_{\imath}\gamma_5\tilde\Xi$, the left insertion $iR_{\vec e_x}$ being what the dagger convention of this series carries and the literature does not. And the mass term of the two-sided equation, $-mi\bar{\tilde\Xi}\vec e_z$, is $m\bar{\tilde\Xi}\gamma_5$ in the frame, because $-iR_{\vec e_z}$ is $\gamma_5$: the mass is a gamma-five insertion and nothing else, which is the statement that it is chirality-off-diagonal.</p>
-<p><strong>The Clifford relations.</strong> With $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$,</p>
+<p><strong>The Clifford relations.</strong> With $\varepsilon=(1,-1,-1,-1)$,</p>
 <p>$$
 \{\gamma_{\imath},\gamma_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}I_4,\qquad
 (\gamma_{\imath})^{2}=-I_4,\qquad
@@ -607,7 +607,7 @@ $$</p>
 </tr>
 <tr>
 <td>$e_t = 1, \vec e_x, \vec e_y, \vec e_z$</td>
-<td>Quaternion basis, $\vec e_{\imath}^2 = -e_t$; $\mathrm{Sc}(e_{\imath} e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$, $\varepsilon_{\mathrm{sgn}}=(1,-1,-1,-1)$</td>
+<td>Quaternion basis, $\vec e_{\imath}^2 = -e_t$; $\mathrm{Sc}(e_{\imath} e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$, $\varepsilon=(1,-1,-1,-1)$</td>
 </tr>
 <tr>
 <td>$i$</td>

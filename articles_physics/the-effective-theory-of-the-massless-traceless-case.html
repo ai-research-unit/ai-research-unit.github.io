@@ -79,13 +79,13 @@
 can do both. Which direction does it choose, and in what sense is a direction chosen at all?</p>
 <p><strong>The answer.</strong></p>
 <p>$$
-\boxed{\;V_{\text{eff}}(\phi\hat U)=\phi^{4}\Bigl[f(\hat U)+A(\hat U)\ln\frac{\phi^{2}}{\mu^{2}}+B(\hat U)\Bigr],\quad
+\boxed{\;V_{\text{eff}}(\phi\mathsf U_{\mathrm{dir}})=\phi^{4}\Bigl[f(\mathsf U_{\mathrm{dir}})+A(\mathsf U_{\mathrm{dir}})\ln\frac{\phi^{2}}{\mu^{2}}+B(\mathsf U_{\mathrm{dir}})\Bigr],\quad
 \phi_{*}^{4}=\mu^{4}e^{-2(f+B)/A-1},\quad
 \text{the orbit maximises }A\,e^{-2(f+B)/A};\ \text{the point on the orbit is a rotation.}\;}
 $$</p>
 <p><strong>The three statements.</strong> First, the one-loop potential is a sum of four determinants — the sixteen scalars, the
 fifteen connections with their ghosts, and the eight Weyl fields — and in a background it is a function of the
-direction through two invariants only, $\operatorname{tr}\hat U^{4}$ and the Hessian's spectrum. Second, the
+direction through two invariants only, $\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$ and the Hessian's spectrum. Second, the
 vacuum is selected in two steps that must be kept apart: the <em>orbit</em> of the direction is chosen by maximising
 $A e^{-2(f+B)/A}$, and the <em>point</em> on the orbit is not chosen at all, because $V_{\text{eff}}$ is
 $\mathrm{SU}(4)$-invariant and every point of an orbit is the same physics rotated. Third, the radial scale is
@@ -129,7 +129,7 @@ background:</p>
 <td>$\det(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1)^{+1}$</td>
 <td>$-4$</td>
 <td>$\tfrac32$</td>
-<td>$-4y^{4}\operatorname{tr}\hat U^{4}$</td>
+<td>$-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}$</td>
 </tr>
 </tbody>
 </table></div>
@@ -143,16 +143,16 @@ $\bigl(4\mu_{s}/\phi^{2}\bigr)^{2}$ to $\operatorname{tr}H^{2}$, so it is neglig
 kept for completeness.</p>
 <p><strong>The result.</strong> With $H$ the fifteen's mass-squared matrix at $\phi=1$ and $w_{a}$ the connection eigenvalues,</p>
 <p>$$
-A(\hat U)=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\hat U)+3g_{4}^{4}\sum_{a}w_{a}^{2}(\hat U)-4y^{4}\operatorname{tr}\hat U^{4}\Bigr),
+A(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\operatorname{tr}H^{2}(\mathsf U_{\mathrm{dir}})+3g_{4}^{4}\sum_{a}w_{a}^{2}(\mathsf U_{\mathrm{dir}})-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\Bigr),
 $$</p>
 <p>$$
-B(\hat U)=\frac{1}{64\pi^{2}}\Bigl(\sum_{i}h_{i}^{2}\ln h_{i}
+B(\mathsf U_{\mathrm{dir}})=\frac{1}{64\pi^{2}}\Bigl(\sum_{i}h_{i}^{2}\ln h_{i}
 +3g_{4}^{4}\sum_{a}w_{a}^{2}\ln\bigl(g_{4}^{2}w_{a}\bigr)
--4y^{4}\operatorname{tr}\hat U^{4}\ln\bigl(y^{2}\lambda^{2}\bigr)\Bigr)-\frac{3}{2}A,
+-4y^{4}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\ln\bigl(y^{2}\lambda^{2}\bigr)\Bigr)-\frac{3}{2}A,
 $$</p>
 <p>up to the scheme's constants collected in $-\tfrac32A$.</p>
 <h2 id="the-rule">The Rule</h2>
-<p><strong>The minimisation.</strong> $V_{\text{eff}}$ is a function of $\phi$ and of $\hat U$. For fixed $\hat U$ the $\phi$
+<p><strong>The minimisation.</strong> $V_{\text{eff}}$ is a function of $\phi$ and of $\mathsf U_{\mathrm{dir}}$. For fixed $\mathsf U_{\mathrm{dir}}$ the $\phi$
 minimum is at</p>
 <p>$$
 \ln\frac{\phi_{*}^{2}}{\mu^{2}}=-\frac{f+B}{A}-\frac12,
@@ -163,7 +163,7 @@ V_{\text{eff}}\big|_{\phi_{*}}=-\frac{A}{2}\phi_{*}^{4},
 $$</p>
 <p>So the depth is $-\tfrac12A\mu^{4}e^{-1}e^{-2(f+B)/A}$, and the direction is selected by</p>
 <p>$$
-\boxed{\;\hat U_{*}\ \text{maximises}\ A(\hat U)\,e^{-2(f(\hat U)+B(\hat U))/A(\hat U)}.\;}
+\boxed{\;\mathsf U_{\mathrm{dir},*}\ \text{maximises}\ A(\mathsf U_{\mathrm{dir}})\,e^{-2(f(\mathsf U_{\mathrm{dir}})+B(\mathsf U_{\mathrm{dir}}))/A(\mathsf U_{\mathrm{dir}})}.\;}
 $$</p>
 <p><strong>The two limits.</strong> When the exponent's variation dominates — $f$ large compared with $A$ — the rule is
 "minimise $f$", the tree's rule. When $f$ is small compared with $A$, the rule is "maximise $A$", the loop's
@@ -174,7 +174,7 @@ The rule is not "minimise the potential at fixed $\phi$" — at fixed $\phi$ the
 minimising $f+A\ln+B$, which is a different comparison.</p>
 <h2 id="the-direction-comparison">The Direction Comparison</h2>
 <p><strong>The two reference directions.</strong> On the traceless hyperplane the invariant's range is
-$\operatorname{tr}\hat U^{4}\in[\tfrac14,\tfrac{7}{12}]$, with the ends attained at the even split $E$ and the
+$\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}\in[\tfrac14,\tfrac{7}{12}]$, with the ends attained at the even split $E$ and the
 one-against-three direction $D$. They are the two reference directions of the corpus, and the comparison below
 is made between them. (Off the hyperplane the range extends to $1$, attained at the rank-one directions, and
 the edge of the bounded cone is where that end matters; it is treated at the end of the section.)</p>
@@ -232,9 +232,9 @@ the direction: $\partial_{\phi}V_{\text{eff}}=0$ gives
 $\phi_{*}^{4}=\mu^{4}\exp(-2(f+B)/A-1)$, an exponential of a ratio of couplings.</p>
 <p><strong>At the edge of the bounded cone the two steps collapse.</strong> The cone is $\lambda_{1}+4\lambda_{2}\ge0$ and
 $\lambda_{1}+\lambda_{2}\ge0$. On its first edge ($\lambda_{1}&gt;0$, $\lambda_{2}=-\tfrac14\lambda_{1}$) the
-potential is $\lambda_{1}\phi^{4}(\operatorname{tr}\hat U^{4}-\tfrac14)$ and vanishes on the even-split orbit; on
+potential is $\lambda_{1}\phi^{4}(\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}-\tfrac14)$ and vanishes on the even-split orbit; on
 its second ($\lambda_{1}&lt;0$, $\lambda_{2}=\lvert\lambda_{1}\rvert$) it is
-$\lvert\lambda_{1}\rvert\phi^{4}(1-\operatorname{tr}\hat U^{4})$ and vanishes on the rank-one directions, the
+$\lvert\lambda_{1}\rvert\phi^{4}(1-\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4})$ and vanishes on the rank-one directions, the
 orbit $\{c\lvert\psi\rangle\langle\psi\rvert\}$. Either way the zero set is a single orbit times a scale, and
 $A$ is constant on it by invariance. So the one-loop potential lifts the radial direction and <em>not</em> the orbit:
 at leading log the vacuum is the whole of that manifold at $\phi=\phi_{*}$. The orbit is lifted only by moving
@@ -299,11 +299,11 @@ exponentially.</p>
 </thead>
 <tbody>
 <tr>
-<td>$f(\hat U)$</td>
-<td>$\lambda_{1}\operatorname{tr}\hat U^{4}+\lambda_{2}$</td>
+<td>$f(\mathsf U_{\mathrm{dir}})$</td>
+<td>$\lambda_{1}\operatorname{tr}\mathsf U_{\mathrm{dir}}^{4}+\lambda_{2}$</td>
 </tr>
 <tr>
-<td>$A(\hat U)$, $B(\hat U)$</td>
+<td>$A(\mathsf U_{\mathrm{dir}})$, $B(\mathsf U_{\mathrm{dir}})$</td>
 <td>the logarithm's coefficient and the finite part</td>
 </tr>
 <tr>
@@ -316,7 +316,7 @@ exponentially.</p>
 </tr>
 <tr>
 <td>orbit</td>
-<td>the set $\{U\hat U U^{\dagger}\}$ at fixed $\hat U$</td>
+<td>the set $\{U\mathsf U_{\mathrm{dir}} U^{\dagger}\}$ at fixed $\mathsf U_{\mathrm{dir}}$</td>
 </tr>
 </tbody>
 </table></div>

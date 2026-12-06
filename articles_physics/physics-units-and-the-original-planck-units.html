@@ -77,7 +77,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>The article does two things. It fixes the physical dimensions the corpus writes, and it states the Planck units the corpus works in.</p>
 <p>The first part is short: five dimensions, their SI units, and the one rule that makes a dimension check possible - both sides of a display carry the same dimension.</p>
-<p>The second part is the Planck layer. There are two Planck systems in the literature, and they differ by $\sqrt{2\pi}$ in every scale that carries the action: Planck's own of 1899, built on $h$, and the later reduced set, built on $h/(2\pi)$. <strong>The corpus uses the original set, built on $h$, and uses it exclusively.</strong> The reason is a rule of the corpus and not a preference of taste: the barred letter is never written and the $2\pi$ is never absorbed, so a set built on $h/(2\pi)$ would hide the $2\pi$ one layer below the text, where no reader could check a phase against it. Working in these units is the statement that a physical quantity is written as a dimensionless ratio to the Planck scale of its dimension, and the rest of the article is that statement made exact.</p>
+<p>The second part is the Planck layer. <strong>The corpus uses Planck's set of 1899, built on four constants and anchored on $h$, and uses it exclusively.</strong> Working in these units is the statement that a physical quantity is a number of Planck units of its dimension, carried by its own letter, and the rest of the article is that statement made exact.</p>
 <p><strong>A unit element is not a physical unit.</strong> The base $e_t,\vec e_x,\vec e_y,\vec e_z$ of <em>Algebra and Element Conventions</em>, §<em>The Base and Its Units</em> is algebraic: its structure constants are $0$ or $\pm1$, and the biquaternion norm is a sum of four squares of coefficients. No element of $\mathbb{B}$ carries a metre, a second or a kilogram. A physical unit enters only where an element is identified with a physical quantity, and that identification is a convention of the article that makes it.</p>
 <h2 id="the-physics-dimensions">The Physics Dimensions</h2>
 <p><strong>The series uses the SI.</strong> Length is measured in metres, time in seconds, mass in kilograms, temperature in kelvin and charge in coulomb. Four of the five are base units of the SI. The coulomb is not: the base unit of current is the ampere, and the coulomb is $\mathrm{C}=\mathrm{A\,s}$.</p>
@@ -182,9 +182,9 @@
 <p><strong>The dimension letters stand only in tables.</strong> The corpus writes a dimension in upright roman, $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$, $\mathrm{Q}$, and a derived dimension as a product of powers, $\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$. Three of the letters carry another meaning elsewhere - $\mathsf M_2$ is the matrix map, $\mathsf T_{\imath\jmath}$ the energy-momentum tensor, $\Theta$ the complex angle of <em>Algebra and Element Conventions</em> - so a dimension letter stands in a table and never in an expression.</p>
 <p><strong>Nothing is hidden: a display carries its whole dimension or none.</strong> The two sides of a display carry the same dimension, every term of a sum carries it, and the argument of a logarithm, an exponential or a sine is a number. A conversion between quantities of different dimension goes through a constant on the page, and a display that drops one is a claim that the constant is one. A ratio of two quantities of one dimension is a pure number and hides nothing; the fine-structure constant $\alpha$, the electron $g$ factor and a mass ratio are of that kind, and they are the only numbers a transcendental function may take.</p>
 <p><strong>The temporal coordinate is a length in the default writing.</strong> The material position is $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$ with $r'_t$ in metres, and the four coefficients of an element are lengths. The seconds are $t'=r'_t/c$, and $c$ is the only conversion between the two writings; an article that reads a clock states it where the temporal slot is used.</p>
-<p><strong>No reduced quantity is written.</strong> The corpus writes no reduced length, no reduced wavelength and no phase length $\lambda/(2\pi)$ under a letter of its own. The wavelength is one full turn of the phase, $\lambda_m=1/\nu_m=h/(mc)$, $\lambda_\Phi=h/p_\Phi$ and $\lambda_t=h\,c/E$; one radian of the same phase is the quotient $\lambda/(2\pi)=1/(2\pi\nu)$, written where the radian is meant, with the $2\pi$ on the page. A letter for the quotient hides the $2\pi$, so a reader cannot check a phase against it, and the adjective <em>reduced</em> invites the reader to take the shorter length for the wavelength and lose a factor $2\pi$ in every ratio built on it. This is the rule that decides the Planck set below: it is the reason the corpus takes Planck's set and not the reduced one.</p>
-<h2 id="the-original-planck-units">The Original Planck Units</h2>
-<p><strong>The constants that build the set.</strong> Six constants enter, and the action anchor is $h$. $h/(2\pi)$ is listed as a seventh row because the reduced set anchors on it, and because it survives here as a residue and not as a scale.</p>
+<p><strong>A wavelength is one full turn of the phase, and it keeps its own letter.</strong> The corpus writes $\lambda_m=1/\nu_m=h/(mc)$, $\lambda_\Phi=h/p_\Phi$ and $\lambda_t=h\,c/E$. The radian form of the same phase gets no letter of its own; it is written where the radian is meant, with the quotient on the page, so that a reader can check a phase against it. A letter for the quotient would hide the quotient under the text, where no reader could reach it.</p>
+<h2 id="the-original-planck-units-the-1899-set">The Original Planck Units: The 1899 Set</h2>
+<p><strong>Four constants and no others.</strong> Planck's paper of 1899 builds the set from the speed of light, the gravitational constant, and the two radiation constants that became $h$ and $k_B$. Nothing else enters.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -208,12 +208,6 @@
 <td>$6.626\,070\,15\times10^{-34}\ \mathrm{J\,s}$</td>
 </tr>
 <tr>
-<td>Action over $2\pi$</td>
-<td>$h/(2\pi)$</td>
-<td>$\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$</td>
-<td>$1.054\,572\times10^{-34}\ \mathrm{J\,s}$</td>
-</tr>
-<tr>
 <td>Gravitational constant</td>
 <td>$G$</td>
 <td>$\mathrm{M}^{-1}\,\mathrm{L}^{3}\,\mathrm{T}^{-2}$</td>
@@ -225,24 +219,11 @@
 <td>$\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}\,\Theta^{-1}$</td>
 <td>$1.380\,649\times10^{-23}\ \mathrm{J\,K^{-1}}$</td>
 </tr>
-<tr>
-<td>Vacuum permittivity</td>
-<td>$\epsilon_0$</td>
-<td>$\mathrm{Q}^{2}\,\mathrm{M}^{-1}\,\mathrm{L}^{-3}\,\mathrm{T}^{2}$</td>
-<td>$8.854\,188\times10^{-12}\ \mathrm{F\,m^{-1}}$</td>
-</tr>
-<tr>
-<td>Elementary charge</td>
-<td>$e$</td>
-<td>$\mathrm{Q}$</td>
-<td>$1.602\,176\,634\times10^{-19}\ \mathrm{C}$</td>
-</tr>
 </tbody>
 </table></div>
-<p><strong>Planck had four of them.</strong> $c$, $G$ and the two radiation constants that became $h$ and $k_B$: his paper of 1899 builds length, mass, time and temperature from those four alone. $\epsilon_0$ and $e$ enter only for the charge row below, which is the one addition the modern set makes to his. He used no barred letter - the symbol for $h/(2\pi)$ was introduced in 1926, and this corpus does not write it.</p>
-<p><strong>The scales.</strong> One scale per dimension, and the action anchor is $h$:</p>
+<p><strong>Five scales, one per dimension, and the action anchor is $h$:</strong></p>
 <p>$$
-l_P=\sqrt{\frac{hG}{c^{3}}},\qquad t_P=\sqrt{\frac{hG}{c^{5}}},\qquad m_P=\sqrt{\frac{hc}{G}} .
+l_P=\sqrt{\frac{hG}{c^{3}}},\qquad t_P=\sqrt{\frac{hG}{c^{5}}},\qquad m_P=\sqrt{\frac{hc}{G}},\qquad T_P=\frac{m_Pc^{2}}{k_B},\qquad q_P=\sqrt{\epsilon_0hc}.
 $$</p>
 <div class="table-scroll"><table>
 <thead>
@@ -321,7 +302,7 @@ $$</p>
 <td>$7.399\,815\times10^{42}\ \mathrm{Hz}$</td>
 </tr>
 <tr>
-<td>Planck wave number</td>
+<td>Planck wavenumber</td>
 <td>$\nu_P=\dfrac{1}{l_P}$</td>
 <td>$\mathrm{L}^{-1}$</td>
 <td>$2.468\,313\times10^{34}\ \mathrm{m^{-1}}$</td>
@@ -358,20 +339,36 @@ $$</p>
 </tr>
 <tr>
 <td>Planck charge</td>
-<td>$q_P=\sqrt{4\pi\epsilon_0hc}$</td>
+<td>$q_P=\sqrt{\epsilon_0hc}$</td>
 <td>$\mathrm{Q}$</td>
 <td>$4.701\,297\times10^{-18}\ \mathrm{C}$</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The frequency row is a rate in hertz.</strong> Under $h$ the energy of one cycle is $hf$, so $f_P=1/t_P$ and $E_P=hf_P$ exactly, and the wave number is turns per metre, $\nu_P=1/l_P$. The angular forms $2\pi f_P$ and $2\pi\nu_P$ are the same two scales read in radians, and neither gets a row, because $h$ counts cycles and this set has no natural radian.</p>
-<p><strong>The speed, the force and the power do not know the action.</strong> $c$, $c^{4}/G$ and $c^{5}/G$ are built from $c$ and $G$ alone and read the same in every Planck set. Only the scales that carry the action move between the sets, by $\sqrt{2\pi}$, and a composite that divides by such a scale moves the other way.</p>
-<p><strong>The rule: every quantity is its ratio to the scale of its dimension.</strong> A dimensionful quantity is replaced by</p>
+<p><strong>The frequency row is a rate in hertz.</strong> Under $h$ the energy of one cycle is $hf$, so $f_P=1/t_P$ and $E_P=hf_P$ exactly, and the wave number is turns per metre, $\nu_P=1/l_P$. The same two scales read in radians are not given rows, because $h$ counts cycles and this set has no natural radian.</p>
+<p><strong>The speed, the force and the power do not know the action.</strong> $c$, $c^{4}/G$ and $c^{5}/G$ are built from $c$ and $G$ alone, and no radiation constant enters them.</p>
+<p><strong>The charge scale is read from Coulomb's law, and the set uses one convention for that law.</strong> The convention is unrationalized: the permittivity is $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$, and the law reads</p>
 <p>$$
-m\longmapsto\frac{m}{m_P},\qquad r\longmapsto\frac{r}{l_P},\qquad t\longmapsto\frac{t}{t_P},\qquad E\longmapsto\frac{E}{E_P},\qquad T\longmapsto\frac{T}{T_P},
+F=\frac{q_1q_2}{\epsilon_0r^{2}}
 $$</p>
-<p>and the ratio is a name, not a division: $m/m_P$ is read <em>the mass in Planck masses</em> and is written in full, with the SI value beside it. Collapsing it to the bare symbol is a separate declaration, taken at the head of an article, and it is not part of the substitution. This is the whole of what working in Planck units means: <strong>the theory is written in dimensionless ratios, and no dimensionful number survives.</strong></p>
-<p><strong>The residues.</strong> Under that substitution each constant becomes a fixed number, so a constant is never a free symbol:</p>
+<p>with no factor in front. <strong>This $\epsilon_0$ is the unrationalized permittivity and not the SI one;</strong> every electromagnetic formula of the corpus uses it, and its value is fixed by the convention rather than chosen. The charge that makes the Planck force at the Planck length, with $\epsilon_0=1$, is</p>
+<p>$$
+q_P=\sqrt{\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C} ,
+$$</p>
+<p>and it reads $1$. The definition contains $\epsilon_0$, $h$ and $c$ and nothing else, and it contains no circle constant because the law it is read from carries none. The integral form, $\oint E\cdot dA=q/\epsilon_0$, is free of a circle constant too; one appears only if a reader picks a spherical surface and writes its area out, which is the geometry of the surface and not a property of the charge.</p>
+<p><strong>A rationalized convention would rescale $\epsilon_0$ and $q_P$ by a fixed convention factor; that factor is not part of this set and is not quoted here.</strong> The one arithmetic error to avoid is taking an $\epsilon_0$ from a rationalized table and using it in the law above while keeping this $q_P$: the pair then describes a different charge. <strong>The charge is the same physical object in either convention; only the permittivity that divides the law changes.</strong> This article fixes the unrationalized one and does not mix it.</p>
+<p><strong>The coupling in this convention is the residue.</strong> With $\epsilon_0$ unrationalized, $\alpha_u=e^{2}/(\epsilon_0hc)=1.161\,410\times10^{-3}=1/861.023$, and</p>
+<p>$$
+\frac{e}{q_P}=\sqrt{\alpha_u}=0.034\,079\,5 .
+$$</p>
+<p>The square root is the ratio of two charges, so it is the square root of the coupling and not the coupling itself. <strong>No circle constant stands in $\alpha_u$ or in $e/q_P$, and the only residue of the set is this one.</strong></p>
+<p><strong>The charge scale is what lets the corpus drop the coulomb.</strong> Every charge in the corpus is written as a number of Planck charges, so no charge in coulombs survives a migrated equation, and the SI value appears beside the number and nowhere inside an equation.</p>
+<p><strong>The rule: the letter is the ratio, and no denominator is written.</strong> The corpus is written in these units, so a dimensional symbol denotes its ratio to the Planck unit of its own dimension and nothing else:</p>
+<p>$$
+m=\text{the mass in Planck masses},\qquad r=\text{the length in Planck lengths},\qquad E=\text{the energy in Planck energies},\qquad q=\text{the charge in Planck charges},
+$$</p>
+<p>and the same for time and temperature. The quotient is not printed, because the choice of units performs it once and the letter then carries it: $m$ stands for $m/m_P$ the way a length in metres stands for a length divided by the metre. Writing $m/m_P$ would print the denominator the units have already divided by, and writing $m$ in kilograms would print a quantity the units have already removed. This is the whole of what working in Planck units means: <strong>the theory is written in dimensionless ratios, the ratio is implicit in the letter, and no dimensionful number survives.</strong></p>
+<p><strong>The residues.</strong> Because the units were built on the constants, each constant becomes the number one, so a constant is never a free symbol:</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
@@ -402,42 +399,40 @@ $$</p>
 <td>$k_B=E_P/T_P$, so $k_B$ is its own scale</td>
 </tr>
 <tr>
-<td>$4\pi\epsilon_0$</td>
+<td>$\epsilon_0$</td>
 <td>$1$</td>
-<td>the charge anchor is $4\pi\epsilon_0$, since $q_P^{2}=4\pi\epsilon_0hc$</td>
+<td>the charge anchor is $\epsilon_0$</td>
 </tr>
 <tr>
-<td>$h/(2\pi)$</td>
-<td>$1/(2\pi)=0.159\,154\,9$</td>
-<td>it is not the action anchor; $h$ is</td>
+<td>$\mu_0$</td>
+<td>$1$</td>
+<td>$\mu_0\epsilon_0=1/c^{2}$, and both anchors read $1$</td>
 </tr>
 <tr>
 <td>$e$</td>
-<td>$e/q_P=\sqrt{\alpha/(2\pi)}=0.034\,079\,5$</td>
-<td>it is not the charge anchor; $q_P$ is</td>
+<td>$e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$</td>
+<td>it is not the charge anchor; $\alpha_u=e^{2}/(\epsilon_0hc)=1/861.023$</td>
 </tr>
 </tbody>
 </table></div>
-<p><strong>The $1/(2\pi)$ is the whole of the difference, and it is the reason for the choice.</strong> Every $2\pi$ that the reduced set absorbs into its scales appears here once, as $1/(2\pi)$, on the page, so the corpus's rule that the $2\pi$ is written is satisfied by the arithmetic and not by a convention.</p>
-<p><strong>The charge residue differs from the literature's by $\sqrt{2\pi}$.</strong> $\alpha$ is defined through $h/(2\pi)$, so $e^{2}/(4\pi\epsilon_0hc)=\alpha/(2\pi)$ and $e/q_P=\sqrt{\alpha/(2\pi)}$. The familiar $\sqrt{\alpha}=0.085\,424\,5$ belongs to the reduced set and is larger by $\sqrt{2\pi}$; the two are the same charge read against two scales. With charge in $q_P$, Coulomb's law $F=q_1q_2/(4\pi\epsilon_0r^{2})$ becomes $F=q_1q_2/r^{2}$, the $4\pi$ of the law cancelling the $4\pi$ of the anchor.</p>
-<p><strong>At rest, one number carries three of the scales.</strong> Since $E_{\mathrm{rest}}=mc^{2}$, $T=mc^{2}/k_B$ and $\nu_m=mc/h$, with $m_Pc\,l_P=h$,</p>
+<p><strong>Five independent settings are one, and one number is not.</strong> $c$, $G$, $h$, $k_B$ and $\epsilon_0$ read $1$; $\mu_0$ follows from $\mu_0\epsilon_0=1/c^{2}$ and also reads $1$. The charge scale is not a sixth setting: it is $\sqrt{\epsilon_0hc}$, built from three of them, and it reads $1$ because they do. The single measured number in the table is $e/q_P$.</p>
+<p><strong>The fold, and the exclusive declaration.</strong> The set is named by its five settings, written once at the head of an article:</p>
 <p>$$
-\frac{E_{\mathrm{rest}}}{E_P}=\frac{m}{m_P}=\frac{T}{T_P}=\nu_m l_P ,
+c=G=h=k_B=\epsilon_0=1 ,
 $$</p>
-<p>and the mass wave number is that number and not its $2\pi$ reciprocal. This is the first place the original set is simpler: the reduced set would put a $2\pi$ into the identity. Away from rest the energy takes the temporal chain, $E/E_P=\nu_t^{\prime}l_P$ and $p/p_P=\nu_\Phi l_P$, from $\nu_t^{\prime}=E/(hc)$, $\nu_\Phi=p/h$ and $hc/l_P=E_P$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ survives multiplication by $l_P^{2}$, so the substitution changes no relation.</p>
-<p><strong>The fold, and the exclusive declaration.</strong> Full Planck units are written once, at the head of an article, as</p>
+<p><strong>These five settings are Planck's set, and this article declares no other.</strong> Naming them says which set the article uses; it is not a step of conversion, because the letters are already the ratios before the sentence is read. The charge scale is not a sixth setting: it follows from $\epsilon_0$, $h$ and $c$, and it reads $1$ because they do.</p>
+<p><strong>The conversions, for a page that meets an SI number.</strong> Multiplying a value in an SI unit by the entry gives its number of Planck units: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=2.127\,073\times10^{17}$, $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$.</p>
+<p><strong>At rest, one number carries four letters.</strong> Since $E_{\mathrm{rest}}=mc^{2}$, $T=mc^{2}/k_B$ and $\nu_m=mc/h$, and since $hc/l_P=E_P$,</p>
 <p>$$
-c=G=h=k_B=4\pi\epsilon_0=1 ,
+E_{\mathrm{rest}}=m=T=\nu_m ,
 $$</p>
-<p>with $h/(2\pi)$ left at $1/(2\pi)$ and $e$ at $\sqrt{\alpha/(2\pi)}$. <strong>These five settings, with these two residues, are the corpus's Planck system, and no article declares another.</strong> The reduced set, $c=G=h/(2\pi)=k_B=4\pi\epsilon_0=1$, is what most of the literature uses and is not the corpus's; where a reduced number is needed because a source prints one, it is converted on the page, by $\sqrt{2\pi}$ for a length, time, mass, energy, temperature, charge, momentum or frequency and by $1/(2\pi)$ for a density or an energy density, with the factor written beside the number and never absorbed into it.</p>
-<p><strong>The conversion factors.</strong> Multiplying a value in an SI unit by the entry gives its value in these Planck units: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=2.127\,073\times10^{17}$, $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$, $1\ \mathrm{J\,s}=1.509\,190\times10^{33}$.</p>
-<p><strong>The action factor is the one to check first.</strong> $1\ \mathrm{J\,s}$ is $h^{-1}$ Planck actions here and $(h/2\pi)^{-1}$ in the reduced set; the ratio is $2\pi$ and not $\sqrt{2\pi}$, because action is the one dimension in which the two scales differ by the full turn. An article whose action column carries $9.48\times10^{33}$ has converted with the other set.</p>
-<p><strong>The physics lives in the ratios that remain.</strong> Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m/m_P,\,T/T_P,\,r/l_P)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha=1/137.036$, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number written in Planck units converts back by $Q=Q_{\mathrm{ratio}}\,Q_P$, so the change is bookkeeping and no information is lost.</p>
-<p><strong>The coincidence that names the set.</strong> With $m=m_P$ the Compton wavelength, the gravitational radius and the Planck length are one length with no factor in front, $\lambda_C(m_P)=h/(m_Pc)=l_P$ and $Gm_P/c^{2}=l_P$, hence $\lambda_C(m_P)=Gm_P/c^{2}$. The Schwarzschild radius is twice it, and that factor of two is the geometry of the horizon rather than a convention. In the reduced set the same statement reads $\lambda_C(m_P^{\mathrm{red}})/(2\pi)=l_P^{\mathrm{red}}=Gm_P^{\mathrm{red}}/c^{2}$: the $2\pi$ has moved onto the quantum side. Both readings are true; only the first is Planck's.</p>
+<p>with $\nu_m=mc/h$ the cyclic wavenumber in Planck units, in turns per Planck length. Away from rest the energy takes the temporal chain, $E=\nu_t^{\prime}$ and $p=\nu_\Phi$, from $\nu_t^{\prime}=E/(hc)$ and $\nu_\Phi=p/h$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ is unchanged: the units relabel each letter and alter no relation.</p>
+<p><strong>The physics lives in the ratios that remain.</strong> Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m,\,T,\,r)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha_u=1/861.023$ in this set's convention, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number in these units converts back by multiplying by the Planck unit of its dimension, so the change is bookkeeping and no information is lost.</p>
+<p><strong>The exact identity that names the set.</strong> With $m=m_P$ the Compton wavelength, the gravitational radius and the Planck length are one length with no factor in front, $\lambda_C(m_P)=h/(m_Pc)=l_P$ and $Gm_P/c^{2}=l_P$, hence $\lambda_C(m_P)=Gm_P/c^{2}$. The Schwarzschild radius is twice it, and that factor of two is the geometry of the horizon rather than a convention.</p>
 <h2 id="summary">Summary</h2>
 <p><strong>Five dimensions.</strong> Length, time, mass, temperature and charge, with $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$ and $\mathrm{Q}$ written only in tables; every other dimension is a product of powers of them. A display carries its whole dimension or none, a conversion goes through a constant on the page, and a pure number is the only argument a transcendental function may take.</p>
-<p><strong>Planck's original set.</strong> Six constants, one scale per dimension, and the action anchor is $h$: $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$, $q_P=4.701\,297\times10^{-18}\ \mathrm{C}$. The constants become residues, all $1$ except $h/(2\pi)\to1/(2\pi)$ and $e/q_P\to\sqrt{\alpha/(2\pi)}$.</p>
-<p><strong>Only ratios, and only this set.</strong> Every physical quantity is written as its ratio to the Planck scale of its dimension - $m/m_P$, $r/l_P$, $t/t_P$, $E/E_P$, $T/T_P$ - so the corpus works in dimensionless ratios and in no other units at the Planck layer. The fold is $c=G=h=k_B=4\pi\epsilon_0=1$ with those two residues, declared at the head of an article, and no article declares another system.</p>
+<p><strong>Planck's 1899 set.</strong> Four constants, the charge anchor and five scales: $c=G=h=k_B=\epsilon_0=1$, with $l_P=4.051\,351\times10^{-35}\ \mathrm{m}$, $m_P=5.455\,512\times10^{-8}\ \mathrm{kg}$, $t_P=1.351\,385\times10^{-43}\ \mathrm{s}$, $T_P=3.551\,351\times10^{32}\ \mathrm{K}$ and $q_P=4.701\,297\times10^{-18}\ \mathrm{C}$. The charge scale is $\sqrt{\epsilon_0hc}$, read from Coulomb's law with the unrationalized permittivity, and it reads $1$; the single residue of the set is $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$.</p>
+<p><strong>Only ratios.</strong> Every physical quantity is the number of Planck units of its dimension, carried by the letter itself: $m$ is the mass in Planck masses, $r$ the length in Planck lengths, $E$ the energy in Planck energies. No denominator is printed, no dimensional quantity survives, and the SI value is quoted beside the number and never inside an equation.</p>
 <h2 id="further-reading">Further Reading</h2>
 <ul>
 <li><a href="common-elements-conventions.html">Common Elements Conventions</a>, for the glyph catalogue, the operators, the four-vectors, the fields and the observables.</li>

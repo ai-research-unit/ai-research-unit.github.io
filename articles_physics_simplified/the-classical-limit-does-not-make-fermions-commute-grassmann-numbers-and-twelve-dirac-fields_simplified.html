@@ -74,9 +74,9 @@
 <p>----&gt; <a href="../articles_physics/the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields.html">Full version of this article</a></p>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-<p><strong>Claim.</strong> The commutator and the anticommutator both vanish as $\varepsilon_{\mathrm{cls}}\to0$, but the classical limit of a Dirac field is a Grassmann-valued field, not a commuting one. The vanishing removes the c-number $\frac{h}{2\pi}$ from $\{\psi,\psi^{\dagger}\}$, not the sign in $\psi\eta=-\eta\psi$. Spin–statistics survives the corner intact, and it is the one structural difference between the thirteen bosonic carriers and the twelve fermionic ones that the corner does not erase.</p>
+<p><strong>Claim.</strong> The commutator and the anticommutator both vanish as $h/2\pi\to0$, but the classical limit of a Dirac field is a Grassmann-valued field, not a commuting one. The vanishing removes the c-number $\hbar$ from $\{\psi,\psi^{\dagger}\}$, not the sign in $\psi\eta=-\eta\psi$. Spin–statistics survives the corner intact, and it is the one structural difference between the thirteen bosonic carriers and the twelve fermionic ones that the corner does not erase.</p>
 <p>$$
-\boxed{\;\lim_{\varepsilon_{\mathrm{cls}}\to0}\{\psi_a,\psi_b^{\dagger}\}=0,
+\boxed{\;\lim_{h\to0}\{\psi_a,\psi_b^{\dagger}\}=0,
 \qquad
 \psi_a\psi_b=-\psi_b\psi_a\ \text{at every}\ h,
 \qquad
@@ -86,13 +86,13 @@ $$</p>
 <h3 id="1-two-different-zeros">1. Two different zeros</h3>
 <p>The equal-time algebra is</p>
 <p>$$
-\{\psi_a(\mathbf x),\psi_b^{\dagger}(\mathbf y)\}=\frac{h}{2\pi}\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y),
+\{\psi_a(\mathbf x),\psi_b^{\dagger}(\mathbf y)\}=\hbar\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y),
 \qquad
 \{\psi_a,\psi_b\}=0 .
 $$</p>
-<p>The first right-hand side carries $\frac{h}{2\pi}$ and goes to zero. The second is already zero and carries nothing. A vanishing commutator says two objects can be measured together; a vanishing anticommutator says two objects are odd. The corner makes the first true and leaves the second untouched.</p>
-<h3 id="2-the-grading-has-no-math7-in-it">2. The grading has no $\frac{h}{2\pi}$ in it</h3>
-<p>A Grassmann number obeys $\theta^{2}=0$ and $\theta\eta=-\eta\theta$. Neither relation contains $\frac{h}{2\pi}$, so neither can be reached by a limit in $\frac{h}{2\pi}$. The corner can move every continuous parameter — mass, normalisation, wave function — and cannot move a $\mathbb Z_2$.</p>
+<p>The first right-hand side carries $\hbar$ and goes to zero. The second is already zero and carries nothing. A vanishing commutator says two objects can be measured together; a vanishing anticommutator says two objects are odd. The corner makes the first true and leaves the second untouched.</p>
+<h3 id="2-the-grading-has-no-math7-in-it">2. The grading has no $\hbar$ in it</h3>
+<p>A Grassmann number obeys $\theta^{2}=0$ and $\theta\eta=-\eta\theta$. Neither relation contains $\hbar$, so neither can be reached by a limit in $\hbar$. The corner can move every continuous parameter — mass, normalisation, wave function — and cannot move a $\mathbb Z_2$.</p>
 <h3 id="3-the-density-is-even-so-it-is-safe">3. The density is even, so it is safe</h3>
 <p>The fermion row is a bilinear, $\bar\psi_f(i\gamma_\mu\partial_\mu-m_f)\psi_f$, and a bilinear in odd objects is even. The density commutes with itself, the action is a number, and every observable is a bilinear. That is why a classical fermion can have an energy density and a fluid description even though the field that generates them is odd.</p>
 <h3 id="4-the-count">4. The count</h3>
@@ -129,12 +129,12 @@ $$</p>
 </table></div>
 <p>Thirteen even and twelve odd, twenty-five in all. The short-wavelength corner's domain is the sixteen massive or fermionic ones.</p>
 <h3 id="5-exclusion-survives-the-collapse">5. Exclusion survives the collapse</h3>
-<p>For a fermionic mode $N=a^{\dagger}a$ has eigenvalues $0$ and $1$, because $a^{\dagger2}=0$. The commutator $[N,a]=-\frac{ha}{2\pi}$ vanishes, so $N$ becomes a c-number; the spectrum does not change, because it came from the nilpotency. The corner collapses the superposition and keeps the exclusion.</p>
+<p>For a fermionic mode $N=a^{\dagger}a$ has eigenvalues $0$ and $1$, because $a^{\dagger2}=0$. The commutator $[N,a]=-\hbar a$ vanishes, so $N$ becomes a c-number; the spectrum does not change, because it came from the nilpotency. The corner collapses the superposition and keeps the exclusion.</p>
 <h3 id="6-the-classical-solution">6. The classical solution</h3>
 <p>A free Dirac solution is a plane-wave expansion whose amplitudes $b$ and $d^{\dagger}$ are Grassmann numbers; the spinors $u$ and $v$ are ordinary complex vectors. The oddness sits in the amplitudes, not in the spinors, and every bilinear built from them is ordinary.</p>
 <h3 id="7-the-grading-is-the-part-that-survives">7. The grading is the part that survives</h3>
-<p>The quantum-to-classical passage is $[\hat F,\hat G]\to i\frac{h}{2\pi}\{F,G\}$ for bosons and
-$\{\hat F,\hat G\}\to i\frac{h}{2\pi}\{F,G\}_{\pm}$ for fermions: one power of $\frac{h}{2\pi}$ in both, vanishing at the corner. What
+<p>The quantum-to-classical passage is $[F,G]\to i\hbar\{F,G\}$ for bosons and
+$\{F,G\}\to i\hbar\{F,G\}_{\pm}$ for fermions: one power of $\hbar$ in both, vanishing at the corner. What
 does not vanish is the graded symmetry, $\{F,G\}_{\pm}=-(-1)^{|F||G|}\{G,F\}_{\pm}$, which is a statement about the
 symbols.</p>
 <p>A commuting spinor and a Grassmann spinor have the same four components and the same Lorentz transformation; they
@@ -145,24 +145,24 @@ delivers the Grassmann field and never the commuting one.</p>
 transformation acts identically on both. What differs is the product: Grassmann components anticommute, commuting ones
 do not, and the difference is what a two-point function is made of.</p>
 <p>So the corner's limit produces the forty-eight components with one algebra and not the other, and the choice is made
-by the $\frac{h}{2\pi}$ that multiplies the anticommutator rather than by the representation.</p>
+by the $\hbar$ that multiplies the anticommutator rather than by the representation.</p>
 <h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
 <ul>
 <li>It does not claim the classical fermion is unobservable; its bilinears are ordinary functions.</li>
 <li>It does not claim the corner is trivial; it claims the corner is blind to one specific structure.</li>
-<li>It does not derive the spin–statistics theorem; it shows the theorem is not a statement about $\frac{h}{2\pi}$.</li>
+<li>It does not derive the spin–statistics theorem; it shows the theorem is not a statement about $\hbar$.</li>
 <li>It does not put colour into the algebra; colour is a multiplicity here.</li>
 </ul>
 <h2 id="five-sentence-summary">Five-Sentence Summary</h2>
 <ol>
 <li>Both the commutator and the anticommutator vanish in the classical limit.</li>
-<li>What vanishes is the c-number $\frac{h}{2\pi}$ on the right of the anticommutator, not the anticommutation relation.</li>
+<li>What vanishes is the c-number $\hbar$ on the right of the anticommutator, not the anticommutation relation.</li>
 <li>The classical Dirac field is therefore Grassmann-valued, with forty-eight odd components.</li>
 <li>The thirteen bosonic carriers become thirteen commuting fields; the asymmetry survives.</li>
 <li>Spin–statistics is a statement about a grading, and a grading is not a number that can be sent to zero.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
-<p>The classical limit of twelve Dirac fields is twelve Grassmann-valued fields, because the limit removes the $\frac{h}{2\pi}$ in the anticommutator and cannot remove the minus sign in the exchange.</p>
+<p>The classical limit of twelve Dirac fields is twelve Grassmann-valued fields, because the limit removes the $\hbar$ in the anticommutator and cannot remove the minus sign in the exchange.</p>
 <h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
 <ul>
 <li>The conventions preamble, the representation theory, the promotion's full algebra, the Berezin-integral section, the comparison with the display, the six checks, the notation table and the further reading.</li>
