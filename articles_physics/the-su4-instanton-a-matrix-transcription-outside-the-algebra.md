@@ -9,6 +9,8 @@
 
 **The answer.** It has one, and it cannot.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
 \boxed{\;S_{\mathrm{inst}}=\frac{8\pi^{2}}{g_4^{2}}=\frac{2\pi}{\alpha_4(M_X)}=108.2,
 \qquad

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-su4-instanton-a-matrix-transcription-outside-the-algebra.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The primordial phase has non-perturbative structure, and it cannot be written in the algebra: one $\mathrm{SU}(4)$ instanton has action $S=8\pi^2/g_4^2=2\pi/\alpha_4(M_X)=108.2$, is suppressed by $e^{-S}=1.1\times10^{-47}$, and stands on the transcribed side of the ceiling with the fifteen generators and the group itself.
 
 $$
