@@ -40,7 +40,9 @@ $$
 
 ## The Corpus's Line
 
-**The two endpoints.** $M_X=2.33\times10^{5}\ \mathrm{GeV}$ with $g_4^{2}(M_X)=0.730$, so $1/g_4^{2}(M_X)=1.370$; and $M_P=1.22\times10^{19}\ \mathrm{GeV}$. The slope is
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The two endpoints.** $M_X=7.61\times10^{-15}$ with $g_4^{2}(M_X)=0.730$, so $1/g_4^{2}(M_X)=1.370$; and $M_P=3.99\times10^{-1}$. The slope is
 
 $$
 \frac{b_0}{8\pi^{2}}=\frac{34/3}{8\pi^{2}}=0.14354 .
@@ -62,9 +64,9 @@ $$
 
 That is the computation behind the corpus's Planck-scale number: one imported value, one rational slope, one logarithm.
 
-**An intermediate scale, as a check — and as a warning.** At $10^{7}\ \mathrm{GeV}$, inside the phase and above the matching point, $\ln(10^{7}/2.33\times10^{5})=3.759$ and the shift is $+0.540$, so $1/g_4^{2}(10^{7}\ \mathrm{GeV})=1.910$ and $g_4^{2}=0.524$: smaller than at $M_X$, as $b_0>0$ requires, and monotone, which is the whole of the one-loop statement. Continuing the same line to $1\ \mathrm{TeV}$ gives $1/g^{2}=0.587$ and $g_4^{2}=1.704$ — arithmetic that is correct and physics that is not, because $1\ \mathrm{TeV}$ lies two and a half decades below $M_{\mathrm{VR}}$. The number is quoted here only to be labelled: below the boundary the line has no referent, which is the subject of the next section.
+**An intermediate scale, as a check — and as a warning.** At $3.27\times10^{-13}$, inside the phase and above the matching point, $\ln(3.27\times10^{-13}/7.61\times10^{-15})=3.759$ and the shift is $+0.540$, so $1/g_4^{2}(3.27\times10^{-13})=1.910$ and $g_4^{2}=0.524$: smaller than at $M_X$, as $b_0>0$ requires, and monotone, which is the whole of the one-loop statement. Continuing the same line to $3.27\times10^{-17}$ gives $1/g^{2}=0.587$ and $g_4^{2}=1.704$ — arithmetic that is correct and physics that is not, because $3.27\times10^{-17}$ lies two and a half decades below $M_{\mathrm{VR}}$. The number is quoted here only to be labelled: below the boundary the line has no referent, which is the subject of the next section.
 
-**The line read backwards.** The same equation locates where $1/g^{2}$ would vanish: $\ln\frac{\mu}{M_X}=-\frac{8\pi^{2}}{b_0}\cdot\frac{1}{g_4^{2}(M_X)}=-9.541$, giving $\mu=17\ \mathrm{GeV}$. [The pole article](the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html) is about why that number is arithmetic and not a scale of nature; here it is only the statement that the line is straight and can be continued in both directions.
+**The line read backwards.** The same equation locates where $1/g^{2}$ would vanish: $\ln\frac{\mu}{M_X}=-\frac{8\pi^{2}}{b_0}\cdot\frac{1}{g_4^{2}(M_X)}=-9.541$, giving $\mu=5.56\times10^{-19}$. [The pole article](the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html) is about why that number is arithmetic and not a scale of nature; here it is only the statement that the line is straight and can be continued in both directions.
 
 ## What One Imported Number Buys
 
@@ -72,7 +74,7 @@ That is the computation behind the corpus's Planck-scale number: one imported va
 
 **Not a second independent number.** The anchor fixes the height and nothing else. A second measurement at another scale either agrees with the line — a check of $b_0$ — or disagrees, which means the content or the truncation is wrong. That is the sense in which the running *tests* the content: [the content-meter article](the-content-meter-and-the-size-of-the-truncation.html) quantifies how much a second measurement would discriminate.
 
-**Not the truth of the line outside the phase.** The line is the asymptotic one-loop line of the phase in which $b_0$ was computed. Below $M_{\mathrm{VR}}$ the group is different and the line is not the theory's; the corpus's $17\ \mathrm{GeV}$ pole is exactly a continuation into a region where the line has no referent.
+**Not the truth of the line outside the phase.** The line is the asymptotic one-loop line of the phase in which $b_0$ was computed. Below $M_{\mathrm{VR}}$ the group is different and the line is not the theory's; the corpus's $5.56\times10^{-19}$ pole is exactly a continuation into a region where the line has no referent.
 
 ## The Error Ledger
 
@@ -90,13 +92,13 @@ That is the computation behind the corpus's Planck-scale number: one imported va
 2. **The slope.** $\frac{34/3}{8\pi^{2}}=0.14354$ ✓.
 3. **The interval.** $\ln(5.24\times10^{13})=31.59$ ✓.
 4. **The shift.** $0.14354\times31.59=4.534$ ✓; $1.370+4.534=5.904$ ✓; $1/5.904=0.1694$ ✓.
-5. **Monotonicity.** $g_4^{2}(10^{7}\ \mathrm{GeV})=0.524$, $g_4^{2}(M_X)=0.730$, $g_4^{2}(M_P)=0.169$: falling as the scale rises, as $b_0>0$ requires ✓.
+5. **Monotonicity.** $g_4^{2}(3.27\times10^{-13})=0.524$, $g_4^{2}(M_X)=0.730$, $g_4^{2}(M_P)=0.169$: falling as the scale rises, as $b_0>0$ requires ✓.
 6. **The error.** $\delta(1/g^{2})=\delta g^{2}/g^{4}=0.0073/0.533=0.0137$, conserved along the line ✓; that is $0.23\%$ of $5.904$ ✓.
-7. **$\mathrm{SU}(3)$ as the calibration, and its limit.** From $g_s^{2}(M_Z)=1.483$ down to $1\ \mathrm{GeV}$ the same formula gives $g_s^{2}=6.25$ with three flavours ($b_0/8\pi^{2}=0.1140$) and $3.65$ with six ($0.0887$), against the measured $5.91$: six per cent at one extreme, forty at the other, and the spread is the flavour bookkeeping, which no one-loop line can supply. The formula is calibrated where its content is right and not otherwise ✓.
+7. **$\mathrm{SU}(3)$ as the calibration, and its limit.** From $g_s^{2}(M_Z)=1.483$ down to $3.27\times10^{-20}$ the same formula gives $g_s^{2}=6.25$ with three flavours ($b_0/8\pi^{2}=0.1140$) and $3.65$ with six ($0.0887$), against the measured $5.91$: six per cent at one extreme, forty at the other, and the spread is the flavour bookkeeping, which no one-loop line can supply. The formula is calibrated where its content is right and not otherwise ✓.
 
 ## Summary
 
-$\mu\,dg/d\mu=-\frac{b_0}{16\pi^{2}}g^{3}$ integrates to a straight line in $1/g^{2}$ with slope $b_0/8\pi^{2}$ and intercept fixed by one measurement. For the primordial phase the slope is $0.14354$ and the line runs from $1.370$ at $M_X$ to $5.904$ at $M_P$, giving $g_4^{2}(M_P)=0.169$; the same line gives $g_4^{2}=0.524$ at $10^{7}\ \mathrm{GeV}$ and $1.70$ at $1\ \mathrm{TeV}$ (below the boundary, hence arithmetic only), and crosses zero at $17\ \mathrm{GeV}$.
+$\mu\,dg/d\mu=-\frac{b_0}{16\pi^{2}}g^{3}$ integrates to a straight line in $1/g^{2}$ with slope $b_0/8\pi^{2}$ and intercept fixed by one measurement. For the primordial phase the slope is $0.14354$ and the line runs from $1.370$ at $M_X$ to $5.904$ at $M_P$, giving $g_4^{2}(M_P)=0.169$; the same line gives $g_4^{2}=0.524$ at $3.27\times10^{-13}$ and $1.70$ at $3.27\times10^{-17}$ (below the boundary, hence arithmetic only), and crosses zero at $5.56\times10^{-19}$.
 
 What one anchored value buys is the whole line and every ratio on it; what it does not buy is the truth of the line outside the phase, the content's identity, or the size of the truncation. The absolute error in $1/g^{2}$ is conserved, so the longest extrapolation is also the most precise in relative terms — and the content, not the measurement, is what limits the answer.
 

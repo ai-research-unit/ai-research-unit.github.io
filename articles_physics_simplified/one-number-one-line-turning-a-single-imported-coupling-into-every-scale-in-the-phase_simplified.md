@@ -15,13 +15,15 @@ Here $\mu_0$ is the *reference* scale — where the line is anchored, a choice �
 
 ### 2. The corpus's line
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $1/g_4^{2}(M_X)=1.370$, slope $0.14354$, $\ln(M_P/M_X)=\ln(5.24\times10^{13})=31.59$:
 
 $$
 0.14354\times31.59=4.534,\qquad 1/g_4^{2}(M_P)=5.904,\qquad g_4^{2}(M_P)=0.1694 .
 $$
 
-At $10^{7}\ \mathrm{GeV}$, inside the phase, the same line gives $1/g^{2}=1.910$ and $g^{2}=0.524$ — smaller at the higher scale, as $b_0>0$ requires. Continued to $1\ \mathrm{TeV}$ it gives $1/g^{2}=0.587$ and $g^{2}=1.704$: correct arithmetic below the boundary, where the line has no referent. Read backwards it crosses zero at $17\ \mathrm{GeV}$.
+At $3.27\times10^{-13}$, inside the phase, the same line gives $1/g^{2}=1.910$ and $g^{2}=0.524$ — smaller at the higher scale, as $b_0>0$ requires. Continued to $3.27\times10^{-17}$ it gives $1/g^{2}=0.587$ and $g^{2}=1.704$: correct arithmetic below the boundary, where the line has no referent. Read backwards it crosses zero at $5.56\times10^{-19}$.
 
 ### 3. What one imported number buys
 
@@ -40,7 +42,7 @@ Not the distance: the logarithm is exact. The coefficient's truncation and the c
 ## Five-Sentence Summary
 
 1. $\mu\,dg/d\mu=-b_0g^{3}/16\pi^{2}$ integrates to a straight line in $1/g^{2}$ with slope $b_0/8\pi^{2}=0.14354$ and one anchored intercept.
-2. For the primordial phase the line runs from $1.370$ at $M_X$ to $5.904$ at $M_P$, so $g_4^{2}(M_P)=0.169$; at $10^{7}\ \mathrm{GeV}$ the line gives $g_4^{2}=0.524$, and at $1\ \mathrm{TeV}$ — below the boundary — $1.70$.
+2. For the primordial phase the line runs from $1.370$ at $M_X$ to $5.904$ at $M_P$, so $g_4^{2}(M_P)=0.169$; at $3.27\times10^{-13}$ the line gives $g_4^{2}=0.524$, and at $3.27\times10^{-17}$ — below the boundary — $1.70$.
 3. The slope is computed and the height imported: one number gives every ratio on the line and no more.
 4. The absolute error in $1/g^{2}$ is conserved, so the longest extrapolation is the most precise in relative terms — $0.23$ per cent at $M_P$ from one per cent at $M_X$.
 5. What limits the answer is the content and the truncation, not the decade count.
@@ -54,7 +56,7 @@ A slope you compute and a height you import: the line follows, all the way to th
 - The $\mathrm{SU}(3)$ calibration, the full error ledger, and the derivation of the two solution forms.
 - The check list is folded into the five ideas.
 
-Kept: the linear variable and both solution forms; the endpoint arithmetic; the monotonicity check at a TeV; the conserved absolute error with its numbers; the two dominant uncertainties.
+Kept: the linear variable and both solution forms; the endpoint arithmetic; the monotonicity check at $3.27\times10^{-17}$; the conserved absolute error with its numbers; the two dominant uncertainties.
 
 ## A Remark on $\beta$ and $\alpha$
 
