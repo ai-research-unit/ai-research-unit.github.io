@@ -88,7 +88,7 @@ $$
 
 **The speed, the force and the power do not know the action.** $c$, $c^{4}/G$ and $c^{5}/G$ are built from $c$ and $G$ alone, and no radiation constant enters them.
 
-**The charge scale is read from Coulomb's law, and the set uses one convention for that law.** The convention is unrationalized: the permittivity is $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$, which is the SI value multiplied by $12.566\,370$, and the law reads
+**The charge scale is read from Coulomb's law, and the set uses one convention for that law.** The convention is unrationalized: the permittivity is $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$, and the law reads
 
 $$
 F=\frac{q_1q_2}{\epsilon_0r^{2}}
@@ -102,7 +102,7 @@ $$
 
 and it reads $1$. The definition contains $\epsilon_0$, $h$ and $c$ and nothing else, and it contains no circle constant because the law it is read from carries none. The integral form, $\oint E\cdot dA=q/\epsilon_0$, is free of a circle constant too; one appears only if a reader picks a spherical surface and writes its area out, which is the geometry of the surface and not a property of the charge.
 
-**The same charge under the rationalized law.** Divide the right side of the law by the area of a unit sphere, so that $F=q_1q_2/(\epsilon_0^{\mathrm{SI}}r^{2})$ with the SI permittivity $8.854\,188\times10^{-12}\ \mathrm{F\,m^{-1}}$, and the charge that gives the same force is larger by $3.544\,907$. That is why a table which prints the Planck charge as $4.701\,297\times10^{-18}\ \mathrm{C}$ alongside $\epsilon_0=8.854\,188\times10^{-12}$ has kept the charge and changed the permittivity, and why the pair $\epsilon_0=8.854\,188\times10^{-12}$ with $q_P=\sqrt{\epsilon_0hc}=1.326\,211\times10^{-18}\ \mathrm{C}$ is a different charge altogether. **The charge is the same in both conventions; only the permittivity that divides the law changes.** This article fixes the unrationalized one and does not mix it.
+**A rationalized convention would rescale $\epsilon_0$ and $q_P$ by a fixed convention factor; that factor is not part of this set and is not quoted here.** The one arithmetic error to avoid is taking an $\epsilon_0$ from a rationalized table and using it in the law above while keeping this $q_P$: the pair then describes a different charge. **The charge is the same physical object in either convention; only the permittivity that divides the law changes.** This article fixes the unrationalized one and does not mix it.
 
 **The coupling in this convention is the residue.** With $\epsilon_0$ unrationalized, $\alpha_u=e^{2}/(\epsilon_0hc)=1.161\,410\times10^{-3}=1/861.023$, and
 
@@ -110,7 +110,7 @@ $$
 \frac{e}{q_P}=\sqrt{\alpha_u}=0.034\,079\,5 .
 $$
 
-The familiar $1/137.036$ is $6.283\,185$ times larger than $\alpha_u$, that factor being the full turn carried in the denominator of the familiar definition. **No circle constant stands in $\alpha_u$ or in $e/q_P$, and the only residue of the set is this one.**
+The square root is the ratio of two charges, so it is the square root of the coupling and not the coupling itself. **No circle constant stands in $\alpha_u$ or in $e/q_P$, and the only residue of the set is this one.**
 
 **The charge scale is what lets the corpus drop the coulomb.** Every charge in the corpus is written as $q/q_P$, so no charge in coulombs survives a migrated equation, and the SI value appears beside the ratio and nowhere inside it.
 
@@ -134,7 +134,7 @@ and the ratio is a name, not a division: $m/m_P$ is read *the mass in Planck mas
 | $\mu_0$ | $1$ | $\mu_0\epsilon_0=1/c^{2}$, and both anchors read $1$ |
 | $e$ | $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ | it is not the charge anchor; $q_P$ is |
 
-**Five settings are one and one ratio differs.** $c$, $G$, $h$, $k_B$ and $\epsilon_0$ each read $1$, and $\mu_0$ reads $1$ because $\mu_0\epsilon_0=1/c^{2}$. The charge scale is not a sixth setting: it is $\sqrt{\epsilon_0hc}$, built from three of them, and it reads $1$ because they do. The single measured number in the table is $e/q_P$.
+**Five independent settings are one, and one ratio differs.** $c$, $G$, $h$, $k_B$ and $\epsilon_0$ read $1$; $\mu_0$ follows from $\mu_0\epsilon_0=1/c^{2}$ and also reads $1$. The charge scale is not a sixth setting: it is $\sqrt{\epsilon_0hc}$, built from three of them, and it reads $1$ because they do. The single measured number in the table is $e/q_P$.
 
 **The fold, and the exclusive declaration.** Full Planck units are written once, at the head of an article, as
 
@@ -154,9 +154,9 @@ $$
 
 and the mass wave number is that number. Away from rest the energy takes the temporal chain, $E/E_P=\nu_t^{\prime}l_P$ and $p/p_P=\nu_\Phi l_P$, from $\nu_t^{\prime}=E/(hc)$, $\nu_\Phi=p/h$ and $hc/l_P=E_P$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ survives multiplication by $l_P^{2}$, so the substitution changes no relation.
 
-**The physics lives in the ratios that remain.** Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m/m_P,\,T/T_P,\,r/l_P)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha=1/137.036$, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number written in Planck units converts back by $Q=Q_{\mathrm{ratio}}\,Q_P$, so the change is bookkeeping and no information is lost.
+**The physics lives in the ratios that remain.** Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m/m_P,\,T/T_P,\,r/l_P)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha_u=1/861.023$ in this set's convention, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number written in Planck units converts back by $Q=Q_{\mathrm{ratio}}\,Q_P$, so the change is bookkeeping and no information is lost.
 
-**The coincidence that names the set.** With $m=m_P$ the Compton wavelength, the gravitational radius and the Planck length are one length with no factor in front, $\lambda_C(m_P)=h/(m_Pc)=l_P$ and $Gm_P/c^{2}=l_P$, hence $\lambda_C(m_P)=Gm_P/c^{2}$. The Schwarzschild radius is twice it, and that factor of two is the geometry of the horizon rather than a convention.
+**The exact identity that names the set.** With $m=m_P$ the Compton wavelength, the gravitational radius and the Planck length are one length with no factor in front, $\lambda_C(m_P)=h/(m_Pc)=l_P$ and $Gm_P/c^{2}=l_P$, hence $\lambda_C(m_P)=Gm_P/c^{2}$. The Schwarzschild radius is twice it, and that factor of two is the geometry of the horizon rather than a convention.
 
 ## Summary
 

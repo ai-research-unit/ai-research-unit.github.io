@@ -29,19 +29,21 @@ Every other scale is a product of these three plus one: energy $E_P=m_Pc^{2}=3.0
 
 Each of the constants becomes the number one, and the charge scale is one too: $q_P$ is built from $\epsilon_0$, $h$ and $c$, so with $\epsilon_0=1$ it reads $1$. The elementary charge is the only number in the set that is not a whole one, $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$.
 
-### 3. The charge scale, and where the circle constant went
+### 3. The charge scale, and the one convention it uses
 
-The set is unrationalized, and that is a statement about which permittivity it uses: $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$, the SI value multiplied by $12.566\,370$. Coulomb's law then reads $F=q_1q_2/(\epsilon_0r^{2})$ with no factor in front, so the charge scale is $q_P=\sqrt{\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C}$ and no circle constant enters its definition. Using the SI permittivity in that same law instead gives $1.326\,211\times10^{-18}\ \mathrm{C}$, which is a different charge and the error to avoid. The solid angle of a sphere survives only in the flux form of the law, where it is geometry.
+The set is unrationalized. $\epsilon_0$ is defined by Coulomb's law, $F=q_1q_2/(\epsilon_0r^{2})$, and its value in this convention is $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$, with $\mu_0=10^{-7}\ \mathrm{H\,m^{-1}}$ and $\mu_0\epsilon_0=1/c^{2}$. The charge scale is then $q_P=\sqrt{\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C}$, and no circle constant enters the definition. A rationalized convention would rescale $\epsilon_0$ and $q_P$ by a fixed convention factor; that factor is not part of this set and is not quoted here. The error to avoid is taking an $\epsilon_0$ from a rationalized table and using it in this law while keeping this $q_P$, which describes a different charge.
+
+The coupling is $\alpha_u=e^{2}/(\epsilon_0hc)=1.161\,410\times10^{-3}=1/861.023$, and $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ is the ratio of two charges, root of the coupling rather than the coupling.
 
 ### 4. One rule of substitution
 
 Every quantity is its ratio to the scale of its dimension, written in full with its SI value beside it; collapsing the ratio to a bare symbol is a separate declaration, taken at the head of an article. Each constant then becomes a number, and here every one of them is $1$.
 
-At rest one number carries three scales, $E_{\mathrm{rest}}/E_P=m/m_P=T/T_P=\nu_m l_P$, since $m_Pc\,l_P=h$.
+At rest one number carries three scales, $E_{\mathrm{rest}}/E_P=m/m_P=T/T_P=\nu_m l_P$, since $m_Pc\,l_P=h$, where $\nu_m=mc/h$ is the mass read as a cyclic wavenumber.
 
 ### 5. The fold, and the exclusive declaration
 
-Full Planck units are written once at the head of an article as $c=G=h=k_B=\epsilon_0=1$. **That is Planck's set, and no article declares another.** The coincidence that names the set is exact: $\lambda_C(m_P)=Gm_P/c^{2}=l_P$ with no factor in front. The physics then lives in the ratios that remain, the couplings and the hierarchies - $\alpha=1/137.036$, $m_e/m_P=1.669\,758\times10^{-23}$ - which is where the content was all along.
+Full Planck units are written once at the head of an article as $c=G=h=k_B=\epsilon_0=1$, with $\mu_0=1$ following from $\mu_0\epsilon_0=1/c^{2}$. **That is Planck's set, and no article declares another.** The identity that names the set is exact: $\lambda_C(m_P)=Gm_P/c^{2}=l_P$ with no factor in front. The physics then lives in the ratios that remain, the couplings and the hierarchies - $\alpha_u=1/861.023$, $m_e/m_P=1.669\,758\times10^{-23}$ - which is where the content was all along.
 
 ## Five-Sentence Summary
 

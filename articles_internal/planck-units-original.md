@@ -12,13 +12,13 @@ Internal working note, 2026-12-06. The provenance companion to *Physics Units an
 
 **The paper.** Max Planck, "Ueber irreversible Strahlungsvorgaenge", *Sitzungsberichte der Koeniglich Preussischen Akademie der Wissenschaften zu Berlin* **5** (1899) 440-480. At the end of it he proposes units of length, mass, time and temperature that depend on no terrestrial body.
 
-**The constants he had in hand.** The two constants of the radiation law, together with the gravitational constant. Those two radiation constants determine the action and the ratio of that action to the temperature scale, so the pair this set uses, $h$ and $k_B$, is fixed by them; the letters $h$ and $k_B$ are the notation that settled after 1900.
+**The constants he had in hand.** The two constants of the radiation law, together with the gravitational constant. Those two radiation constants correspond to the modern pair $h$ and $k_B$: the first is the action, the second the action divided by the temperature scale. The letters $h$ and $k_B$ are the notation that settled after 1900.
 
 **It is one year early.** The paper is 1899; the quantum hypothesis is December 1900. The action constant entered through the Wien approximation to the black-body law, before it had a quantum to belong to.
 
 **The claim he made for the units.** That units so built are independent of special bodies or substances and therefore keep their meaning *for all times and for all, including extraterrestrial and non-human, cultures*  -  the sentence that makes them natural rather than conventional. It is a metrological claim, not a quantum one, and it survives the later quantum reading unchanged.
 
-**His action constant is $h$, whole.** It is the action of one cycle, and, in the quantum language that came a year later, every equality below is one quantum of it.
+**The constant he called the quantum of action, later denoted $h$, is whole.** It is the action of one cycle, and, in the quantum language that came a year later, every equality below is one quantum of it.
 
 ## 2. The Definitions
 
@@ -77,13 +77,13 @@ Each identity is one quantum, whole, read retrospectively. The action of one Pla
 | Planck area | $l_P^{2}$ | $1.641\,344\times10^{-69}\ \mathrm{m^{2}}$ |
 | Planck volume | $l_P^{3}$ | $6.649\,660\times10^{-104}\ \mathrm{m^{3}}$ |
 | Planck pressure | $F_P/l_P^{2}$ | $7.373\,564\times10^{112}\ \mathrm{Pa}$ |
-| Planck charge | $q_P=\sqrt{\epsilon_0hc}$ | $4.701\,297\times10^{-18}\ \mathrm{C}$ |
+| Planck charge | $q_P=\sqrt{\epsilon_{0,\mathrm{unrat}}hc}$ | $4.701\,297\times10^{-18}\ \mathrm{C}$ |
 
-**Planck's own figures are not these.** He evaluated his formulas with the constants of 1899, when $G$ and the radiation constants were known to a few parts in a thousand and worse. The formula is his; the arithmetic above is ours, and it is reproducible from the SI values in *Conventions* Sec. 1.
+**Planck's own figures are not these.** He evaluated his formulas with the constants of 1899, which were known much less precisely than today's. The formula is his; the arithmetic above is ours, and it is reproducible from the SI values in *Conventions* Sec. 1.
 
 ## 4. What the Set Asserts
 
-**One coincidence and no residue: the Compton wavelength, the gravitational radius and the Planck length are one length.**
+**One exact identity and no residue: the Compton wavelength, the gravitational radius and the Planck length are one length.**
 
 $$
 \lambda_C(m_P)=\frac{h}{m_Pc}=l_P,\qquad
@@ -94,13 +94,15 @@ The Schwarzschild radius is twice it, $r_s=2Gm_P/c^{2}=2l_P$, and that factor of
 
 **The action of a Planck cell is one quantum, retrospectively.** $p_Pl_P=h$ and $E_Pt_P=h$.
 
-**The frequency rows are hertz and turns per metre.** Under $h$, $E=hf$ holds with $f=1/t_P$, so "the Planck frequency" is a frequency in hertz and "the Planck wave number" is turns per metre.
+**The frequency rows are cyclic: hertz and turns per metre.** Under $h$, $E=hf$ holds with $f=1/t_P$, so "the Planck frequency" is a cyclic frequency in hertz, and "the Planck wavenumber" is a cyclic wavenumber in turns per metre. Neither is an angular quantity: no full turn stands in either definition.
 
 **Rest energy, mass and temperature remain one number.**
 
 $$
-\frac{E_{\mathrm{rest}}}{E_P}=\frac{m}{m_P}=\frac{T}{T_P},\qquad\text{and}\qquad \nu_m l_P=\frac{m}{m_P}.
+\frac{E_{\mathrm{rest}}}{E_P}=\frac{m}{m_P}=\frac{T}{T_P},\qquad\text{and}\qquad \nu_m l_P=\frac{m}{m_P},
 $$
+
+where $\nu_m=mc/h$ is the mass read as a cyclic wavenumber, in turns per metre. Read as a cyclic frequency instead, the same statement is $f_m/f_P=m/m_P$, with $f_m=mc^{2}/h$.
 
 ## 5. The Residues
 
@@ -116,16 +118,36 @@ $$
 | $\mu_0$ | $1$ | $\mu_0\epsilon_0=1/c^{2}$, and both anchors read $1$ |
 | $e$ | $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$ | it is not the charge anchor; $q_P$ is |
 
-**Every constant reads $1$, and one ratio does not.** The five settings read $1$, and $e/q_P$ is the single measured number in the table. The charge scale is not a sixth constant: it is $\sqrt{\epsilon_0hc}$, built from three of the settings, and it reads $1$ because they do.
+**Every constant reads $1$, and one ratio does not.** The five independent settings $c$, $G$, $h$, $k_B$ and $\epsilon_0$ read $1$; $\mu_0$ follows from $\mu_0\epsilon_0=1/c^{2}$ and also reads $1$. The charge scale is not a sixth constant: it is $\sqrt{\epsilon_0hc}$, built from three of the settings, and it reads $1$ because they do. The single measured number in the table is $e/q_P$.
 
-**One convention, and it is unrationalized.** $\epsilon_0$ is the unrationalized permittivity, $12.566\,370$ times the SI value: $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$, and $\mu_0=10^{-7}\ \mathrm{H\,m^{-1}}$, with $\mu_0\epsilon_0=1/c^{2}$ either way. Coulomb's law is $F=q_1q_2/(\epsilon_0r^{2})$ with this $\epsilon_0$, and $q_P=\sqrt{\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C}$. **Writing $\epsilon_0=8.854\,188\times10^{-12}$ in that law and keeping the same $q_P$ is the one arithmetic error to avoid;** the SI value belongs to the rationalized law, which divides the right side by the area of a unit sphere, and there the same charge is larger by $3.544\,907$.
+**The charge anchor is unrationalized.** $\epsilon_0$ is defined by Coulomb's law
 
-**The coupling in this convention.** $\alpha_u=e^{2}/(\epsilon_0hc)=1.161\,410\times10^{-3}=1/861.023$, and $e/q_P=\sqrt{\alpha_u}=0.034\,079\,5$. The familiar $1/137.036$ is not this number: it is $6.283\,185$ times larger, that factor being the full turn that the familiar definition carries in a denominator.
+$$
+F=\frac{q_1q_2}{\epsilon_0r^{2}} ,
+$$
+
+and its value in this convention is $\epsilon_0=1.112\,650\times10^{-10}\ \mathrm{F\,m^{-1}}$, with $\mu_0=10^{-7}\ \mathrm{H\,m^{-1}}$ and $\mu_0\epsilon_0=1/c^{2}$. The charge scale is
+
+$$
+q_P=\sqrt{\epsilon_0hc}=4.701\,297\times10^{-18}\ \mathrm{C} .
+$$
+
+**A rationalized convention would rescale $\epsilon_0$ and $q_P$ by a fixed convention factor; that factor is not part of this set and is not quoted here.** The one arithmetic error to avoid is taking an $\epsilon_0$ from a rationalized table and using it in the law above while keeping this $q_P$: the pair then describes a different charge.
+
+**The coupling in this convention.**
+
+$$
+\alpha_u=\frac{e^{2}}{\epsilon_0hc}=1.161\,410\times10^{-3}=\frac{1}{861.023},
+\qquad
+\frac{e}{q_P}=\sqrt{\alpha_u}=0.034\,079\,5 .
+$$
+
+The square root is the ratio of two charges, so it is the square root of the coupling and not the coupling itself: $\alpha_u=1/861.023$ and $e/q_P=0.034\,079\,5$ are the same statement written once for a squared charge and once for a charge.
 
 **The fold.**
 
 $$
-c=G=h=k_B=\epsilon_0=1 .
+c=G=h=k_B=\epsilon_0=1,\qquad\text{and}\qquad \mu_0=1\ \text{follows} .
 $$
 
 ## 6. The Audit
