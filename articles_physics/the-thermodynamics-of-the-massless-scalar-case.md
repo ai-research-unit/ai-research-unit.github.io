@@ -162,7 +162,7 @@ none, because the action has no scale. The crossover happens when $T\sim\phi_{*}
 transmutation's output. A thermodynamic treatment that treats $T_{c}$ as an input has imported the scale the case
 exists to generate.
 
-**The number the article will not quote.** $T_{c}$ in GeV. It is $\phi_{*}$, and $\phi_{*}$ is the couplings'.
+**The number the article will not quote.** $T_{c}$ as a number. It is $\phi_{*}$, and $\phi_{*}$ is the couplings'.
 
 ## What the Article Does Not Do
 
