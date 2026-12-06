@@ -89,8 +89,10 @@ exchange, and the broadening grows linearly with the path length: $\langle k_\pe
 transport coefficient. The Glauber mode is the mode that does it, and its $\lambda^4$ virtuality is why the broadening
 is a leading effect and not a correction.
 
-**The number the applications print.** With $q$ of order $1\ \mathrm{GeV}^2$/fm and $L=5$ fm the broadening is
-$5\ \mathrm{GeV}^2$, so the transverse momentum is $2.2$ GeV — comparable to the jet's own. That is why the medium's
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The number the applications print.** With $q$ of order $4.33\times10^{-59}$ and $L=1.23\times10^{20}$ the broadening is
+$5.34\times10^{-39}$, so the transverse momentum is $7.31\times10^{-20}$ — comparable to the jet's own. That is why the medium's
 effect on a jet is not a small perturbation: the mode the corner keeps dominates the observable.
 
 **What the applications refuse.** A perturbative medium. The broadening is linear in $L$ and its coefficient is not
