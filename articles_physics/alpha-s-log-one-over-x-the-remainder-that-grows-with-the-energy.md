@@ -95,8 +95,10 @@ transverse momentum than the last, and the ordering is what turns the nested int
 regulator that does not preserve the ordering — a cutoff on energy rather than on transverse momentum — destroys the
 resummation and leaves the logarithms unsummed.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The scale in the coupling.** The coupling in each rung is evaluated at the rung's $k_\perp$, so the resummation needs
-the running coupling inside the ladder. At $x=10^{-4}$ the relevant $k_\perp$ is of order $1$ GeV, where
+the running coupling inside the ladder. At $x=10^{-4}$ the relevant $k_\perp$ is of order $3.27\times10^{-20}$, where
 $\alpha_s\approx0.4$, and the exponent $1.09$ becomes $0.4\times9.21/0.1179\times0.1179=3.7$: the running makes the
 resummation larger, not smaller.
 
