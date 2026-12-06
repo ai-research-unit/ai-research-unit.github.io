@@ -39,10 +39,12 @@ which says why the absence is structural.
 as $\tfrac{11}{3}C_{A}-\tfrac43T_{R}N_{f}-\tfrac16T_{S}n_{s}$: fifteen connections, four Dirac fields, sixteen scalars.
 The sign is positive, so $1/\alpha_{4}$ climbs with the energy and the fraction falls.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | scale | $1/\alpha_{4}$ | $\alpha_{4}$ | $\alpha_{4}/\pi$ |
 | --- | --- | --- | --- |
-| $M_{X}=2.33\times10^{5}\ \mathrm{GeV}$ | $17.2$ | $0.0581$ | $1.85\%$ |
-| $M_{P}=1.22\times10^{19}\ \mathrm{GeV}$ | $74.2$ | $0.0135$ | $0.43\%$ |
+| $M_{X}=7.61\times10^{-15}$ | $17.2$ | $0.0581$ | $1.85\%$ |
+| $M_{P}=3.99\times10^{-1}$ | $74.2$ | $0.0135$ | $0.43\%$ |
 
 **The two figures are one run.** They are not a range and not an uncertainty. $1.85\%$ at $M_{X}$ and $0.43\%$ at
 $M_{P}$ are one function of the energy evaluated twice, and the fall is the positive beta function's. A reader who
