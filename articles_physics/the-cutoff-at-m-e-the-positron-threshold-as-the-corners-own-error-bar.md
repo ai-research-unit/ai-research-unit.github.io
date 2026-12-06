@@ -10,18 +10,20 @@ is what the corner's cutoff is. The non-relativistic theory is an effective theo
 scale is the electron mass. The article asks where the cutoff sits, what it cuts, and why the cutoff and the error
 bar are the same number.
 
-**The claim.** The cutoff is $\Lambda=m_ec^{2}=0.511$ MeV, the positron threshold, and the corner's own error bar is
+**The claim.** The cutoff is $\Lambda=m_ec^{2}=1.67\times10^{-23}$, the positron threshold, and the corner's own error bar is
 the expansion parameter at that cutoff: $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact terms'
 divergences are absorbed by the matching at $\Lambda$ and add no new counterterm. The corner's regulator is its
 coordinate, and its subtraction is one matching.
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **The answer.**
 
 $$
 \boxed{\;
-\Lambda=m_ec^{2}=0.511\ \mathrm{MeV},
+\Lambda=m_ec^{2}=1.67\times10^{-23},
 \qquad
-\frac{1}{\Lambda}=\frac{\lambda_{m_e}}{2\pi}=3.862\times10^{-13}\ \mathrm{m},
+\frac{1}{\Lambda}=\frac{\lambda_{m_e}}{2\pi}=9.53\times10^{21},
 \qquad
 \frac{p}{\Lambda}\Big|_{\mathrm{atomic}}=Z\alpha=7.3\times10^{-3},
 \qquad
@@ -185,9 +187,9 @@ one the parent theory takes; the corner takes the other, and the cutoff is its p
 content is the four coefficients plus the Coulomb problem. Every statement beyond those three is either the parent
 theory's or another corner's.
 
-**The cutoff's two readings.** Read as an energy, $\Lambda=m_ec^{2}=0.511$ MeV is the pair threshold. Read as a
-momentum, $\Lambda=m_ec$ gives $\Lambda/(h/2\pi)=1.29\times10^{13}\ \mathrm{m^{-1}}$, and as a length, the Compton
-wavelength $2.426\times10^{-12}$ m. The three are one scale and the conversion between them is the corpus's
+**The cutoff's two readings.** Read as an energy, $\Lambda=m_ec^{2}=1.67\times10^{-23}$ is the pair threshold. Read as a
+momentum, $\Lambda=m_ec$ gives $\Lambda/(h/2\pi)=5.23\times10^{-22}$, and as a length, the Compton
+wavelength $5.99\times10^{22}$. The three are one scale and the conversion between them is the corpus's
 convention, not a physical statement.
 
 **The error bar's uniformity.** Every observable carries $(p/\Lambda)^{2}$ with the same $\Lambda$, so the corner's

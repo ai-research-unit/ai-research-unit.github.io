@@ -3,13 +3,15 @@
 ----> <a href="../articles_physics/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The cutoff is $\Lambda=m_ec^{2}=0.511$ MeV, the positron threshold, and the corner's error bar is the expansion parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact divergences are absorbed by one matching at $\Lambda$; the cutoff and the error bar are the same number.
+**Claim.** The cutoff is $\Lambda=m_ec^{2}=1.67\times10^{-23}$, the positron threshold, and the corner's error bar is the expansion parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact divergences are absorbed by one matching at $\Lambda$; the cutoff and the error bar are the same number.
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 $$
 \boxed{\;
-\Lambda=m_ec^{2}=0.511\ \mathrm{MeV},
+\Lambda=m_ec^{2}=1.67\times10^{-23},
 \qquad
-\frac{1}{\Lambda}=\frac{\lambda_{m_e}}{2\pi}=3.862\times10^{-13}\ \mathrm{m},
+\frac{1}{\Lambda}=\frac{\lambda_{m_e}}{2\pi}=9.53\times10^{21},
 \qquad
 \frac{p}{\Lambda}\Big|_{\mathrm{atomic}}=Z\alpha=7.3\times10^{-3}
 \;}
@@ -32,7 +34,7 @@ The matching at $\Lambda$ fixes the four coefficients, and each coefficient's di
 ### 4. The cutoff is the error bar
 
 $$
-p=Z\alpha m_ec=3.7\ \mathrm{keV},
+p=Z\alpha m_ec=1.21\times10^{-25},
 \qquad
 \frac{p}{\Lambda}=Z\alpha=7.3\times10^{-3},
 \qquad
@@ -49,13 +51,13 @@ The matching is one loop, so the coefficients are known to $\alpha/\pi=2.3\times
 
 At $p\sim\Lambda$ the expansion parameter is one, the contact series diverges, and the four-component theory must be used. The corner is an effective theory with a threshold, not a fundamental one, and the boundary is sharp because the cutoff is a threshold: the error is a power of $p/\Lambda$, not a logarithm.
 
-## The Cutoff in Three Units
+## The Cutoff Read Three Ways
 
 | reading | value |
 |---|---|
-| energy | $m_ec^{2}=0.511$ MeV |
-| momentum | $m_ec=1.29\times10^{13}\ \mathrm{m^{-1}}$ times $h/2\pi$ |
-| length | $\lambda_{m_e}=2.426\times10^{-12}$ m |
+| energy | $m_ec^{2}=1.67\times10^{-23}$ |
+| momentum | $m_ec=5.23\times10^{-22}$ |
+| length | $\lambda_{m_e}=5.99\times10^{22}$ |
 | error bar | $(p/m_e)^{2}$ uniformly |
 
 ### 7. One scale, two corners
