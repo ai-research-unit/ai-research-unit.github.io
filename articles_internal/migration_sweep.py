@@ -303,6 +303,9 @@ def sweep(path):
         if is_header_row(lines, i):
             line = lines[i]
             inner = re.findall(r"\\(?:mathrm|text)\{([^{}]*)\}", line)
+            # A header cell naming a single letter is a symbol column, not a unit column:
+            # "| Locus | Condition on $\tilde{U}_{\mathrm{C}}$ | Character |".
+            inner = [x for x in inner if len(x.strip()) > 1]
             if any(unit_content(x) for x in inner):
                 add(i + 1, "header", line)
             elif HEADER_UNIT.search(bare_line):
