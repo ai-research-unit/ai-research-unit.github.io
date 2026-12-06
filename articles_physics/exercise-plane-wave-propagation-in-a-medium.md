@@ -294,7 +294,7 @@ an envelope $\cos(\delta \nu_{\Phi}\,r_z-\delta\omega\,r'_t/c)$ modulating the c
 
 Throughout, $\theta_{\mathrm{pwt}}:=\omega r'_t/c$ is the plane-wave time angle: $\omega$ is real for a monochromatic wave, so the factor $\exp(-i\theta_{\mathrm{pwt}})$ is a phase of modulus one and it is the time part of the plane-wave angle of the full wave form.
 
-**Solution (a).** In the corpus's three-vector form the field satisfies $\partial/\partial R_t\tilde F+\mathrm{rot}\,\tilde F=-\vec j$, with $\vec j = Z\,\vec J_{\mathrm{e}} - i\,\vec J_{\mathrm{m}}$ and $\partial/\partial R_t=-i\partial/\partial r'_t$, where $\vec J_{\mathrm{e}}$ is the electric current density in $\mathrm{A\,m^{-2}}$ and $\vec J_{\mathrm{m}}$ the magnetic current density in $\mathrm{V\,m^{-2}}$, so that both terms are in $\mathrm{V\,m^{-2}}$. For the harmonic dependence $\partial/\partial R_t=-2\pi\nu_{\Phi}$, so
+**Solution (a).** In the corpus's three-vector form the field satisfies $\partial/\partial R_t\tilde F+\mathrm{rot}\,\tilde F=-\vec j$, with $\vec j = Z\,\vec J_{\mathrm{e}} - i\,\vec J_{\mathrm{m}}$ and $\partial/\partial R_t=-i\partial/\partial r'_t$, where $\vec J_{\mathrm{e}}$ is the electric current density and $\vec J_{\mathrm{m}}$ the magnetic one; with $\epsilon_0=\mu_0=1$ the impedance $Z$ is one, so the two terms are one current and add. For the harmonic dependence $\partial/\partial R_t=-2\pi\nu_{\Phi}$, so
 
 $$
 \mathrm{rot}\,\tilde F - 2\pi\nu_{\Phi}\,\tilde F = -\vec j,
@@ -410,7 +410,7 @@ The exercise confirms the parent's plane-wave results on cases the parent did no
 | $\vec\nu_\Phi, \omega, \vec u_\Phi = \vec\nu_\Phi/\lvert\vec\nu_\Phi\rvert$ | Wavevector, angular frequency, unit wavevector |
 | $\tilde P_{\Phi} = \frac{i\omega}{c}e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector biquaternion, in $\mathbb{B}_{\Phi}$ |
 | $\tilde{A}_{\Phi} = i\,a'_te_t + \vec A$ | Potential biquaternion |
-| $\vec j = Z\,\vec J_{\mathrm{e}} - i\,\vec J_{\mathrm{m}}$ | Complex current of the field equation, in $\mathrm{V\,m^{-2}}$ |
+| $\vec j = Z\,\vec J_{\mathrm{e}} - i\,\vec J_{\mathrm{m}}$ | Complex current of the field equation; both terms one current |
 | $2\pi\nu_{\Phi} = \omega/c=n(\omega)\omega/c_0$ | Wave number in the medium |
 | $\nu_{\Phi,\pm}=\nu_{\Phi}/(1\pm \nu_{\Phi}\beta)$ | The two chiral wave numbers; $\nu_{\Phi}^{s}$ with $s=\mp1$ |
 | $Ξ, \tilde{Ξ}$ | Scalar and vector potentials of the stationary field |
