@@ -53,15 +53,21 @@ Nothing is set to one by hand. The units were built on these constants, so they 
 
 **A symbol that looks like a unit and is not.** $p_{\mathrm{cm}}$ is the centre-of-mass momentum; $\mathrm{cm}$ there is a subscript, not a centimetre. $\mathrm{T}$ in a dimension table is a temperature dimension; $\mathrm{C}$ alone may be a counting constant; $\mathrm{rad}$ is a radian, which is a number and carries nothing. Read the hit before deleting it.
 
-**The sweep, at the end of a bucket:**
+**The sweep is one command, and it is the campaign's scoreboard:**
 
 ```
-grep -rcE '\\mathrm\{(kg|g|mg|m|cm|mm|nm|fm|km|s|ms|ns|K|C|J|eV|keV|MeV|GeV|TeV|Hz|N|Pa|W|rad)\}' \
-  articles_physics articles_physics_simplified \
-  | grep -v ':0$' | grep -v 'physics-units-and-the-original-planck-units'
+python3 articles_internal/migration_sweep.py            # census
+python3 articles_internal/migration_sweep.py --files    # file, kind, line numbers
+python3 articles_internal/migration_sweep.py --json     # for a report or a diff
 ```
 
-It must print nothing. The definitional article is filtered out by name, and it is the only name filtered out. If the sweep prints a file, that file is not migrated, whatever the gate said about it.
+It scans both trees, exits $0$ only when the corpus is clean, and prints three numbers: **token total**, **word units**, and **collisions dismissed**. It excludes the definitional article by name and nothing else.
+
+**It reads the words as well as the tokens.** `$1.78\times10^{-24}$ kg` is caught; "the mass is 1.78 in kilograms" is caught too, because the second shape is the one no token scan has ever seen. A word counts only next to a numeral or a quantifier, so "in kilograms" is a hit and "the Gram matrix", "Coulomb's law", "Gauss's law", "Fermi surface" and "a second look" are not.
+
+**It dismisses what looks like a unit and is not:** any token in a subscript or an exponent ($p_{\mathrm{cm}}$, $n_{\mathrm{dyn}}$, $\mathrm{H}_{\mathrm{hvs}}$), a dimension letter in a table, and a bare $\mathrm{C}$ that counts something. Every dismissal is printed with its reason, so the number is auditable and not a silent filter.
+
+**Today it reads $2071$ tokens in $331$ files and $75$ word units in $45$ files, with $316$ collisions dismissed.** Both numbers must reach zero. Run it at the end of every bucket, and paste the three numbers into the bucket's tag message.
 
 ## The Sentence, Once
 
@@ -212,6 +218,6 @@ Values replaced (audit trail, not published):
 
 Pilot three first, one commit each: `the-hierarchy-problem-and-naturalness` (units, constants and tables all present), `frame-and-metric-conventions` (symbolic), `introduction-to-the-biquaternion-universe` (two tokens, prose). Then the 27 articles over 40 units, then the 112, the 250, the 656.
 
-**At the end of a bucket run the sweep** of §*Nothing Dimensional Survives* over both trees; it must print nothing.
+**At the end of a bucket run** `python3 articles_internal/migration_sweep.py`; it must report `CLEAN`, with token total and word units both zero.
 
 **Exempt:** `physics-units-and-the-original-planck-units` (its SI values are the definitions), `articles_external/`, `articles_internal/archives/`, `articles_internal/audits/`.
