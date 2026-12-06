@@ -261,7 +261,7 @@ def sweep(path):
         # "$\mathfrak{su}(2)$s" and "two $1$s" are plurals: a suffix glued to the
         # closing delimiter continues the word, it does not start one. A unit is
         # spaced ("5$ GeV") or carries a prefix of its own ("$\mu$s").
-        if m and m.start() == e:
+        if m and e < len(no_displays) and not no_displays[e].isspace():
             body = text[s:e].strip("$")
             if body.endswith(")") or re.fullmatch(r"[-+\d.]+", body):
                 m = None
