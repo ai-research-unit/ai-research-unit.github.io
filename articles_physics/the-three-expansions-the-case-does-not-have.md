@@ -217,13 +217,15 @@ failure domain.
 
 ## Notation
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | symbol | meaning |
 | --- | --- |
 | $g_{4}$ | the case's one constant; the only expansion parameter |
 | $N_{c}$ | $4$, the rank of $\mathrm{SU}(4)$; not a parameter |
 | $b_{0}$ | $12$, the one-loop coefficient; positive, so $g_{4}$ grows in the infrared |
 | $\partial^{2}$ | the gradient operator a derivative expansion would order |
-| $M_{\mathrm{pole}}$ | $\approx28.4$ GeV, where $1/g_{4}^{2}$ crosses zero |
+| $M_{\mathrm{pole}}$ | $\approx9.28\times10^{-19}$, where $1/g_{4}^{2}$ crosses zero |
 
 ## Further Reading
 
