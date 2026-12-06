@@ -48,6 +48,12 @@ The second part is the Planck layer. **The corpus uses Planck's set of 1899, bui
 
 ## The Original Planck Units: The 1899 Set
 
+**The paper.** Max Planck, "Ueber irreversible Strahlungsvorgaenge", *Sitzungsberichte der Koeniglich Preussischen Akademie der Wissenschaften zu Berlin* **5** (1899) 440-480. Its closing pages propose units of length, mass, time and temperature that depend on no terrestrial body.
+
+**It is one year early.** The paper is 1899; the quantum hypothesis is December 1900. The action constant entered through the Wien approximation to the black-body law, before it had a quantum to belong to, and the letters $h$ and $k_B$ are the notation that settled afterwards.
+
+**The claim he made for the units.** That units so built are independent of special bodies or substances and keep their meaning for all times and for all cultures, human or not - the sentence that makes them natural rather than conventional. It is a metrological claim and not a quantum one, and the later quantum reading leaves it unchanged.
+
 **Four constants and no others.** Planck's paper of 1899 builds the set from the speed of light, the gravitational constant, and the two radiation constants that became $h$ and $k_B$. Nothing else enters.
 
 | Constant | Symbol | Dimension | Value |
@@ -62,6 +68,14 @@ The second part is the Planck layer. **The corpus uses Planck's set of 1899, bui
 $$
 l_P=\sqrt{\frac{hG}{c^{3}}},\qquad t_P=\sqrt{\frac{hG}{c^{5}}},\qquad m_P=\sqrt{\frac{hc}{G}},\qquad T_P=\frac{m_Pc^{2}}{k_B},\qquad q_P=\sqrt{\epsilon_0hc}.
 $$
+
+**Every scale is one object read through a constant.** $l_P=h/(m_Pc)$ is the Compton wavelength of the Planck mass, $t_P=l_P/c$ its light-crossing time, $f_P=m_Pc^{2}/h$ its rest frequency, $T_P$ its rest temperature and $p_P=m_Pc$ its rest momentum; nothing independent enters. **The interlock is exact:**
+
+$$
+l_Pm_P=\frac{h}{c},\qquad E_Pt_P=h,\qquad p_Pl_P=h,\qquad E_P=hf_P,\qquad q_P=\sqrt{\epsilon_0hc},\qquad \frac{l_P}{m_P}=\frac{G}{c^{2}} .
+$$
+
+Each identity is one quantum of action, whole: $h$ is the action of one cycle, and the action of one Planck cell in each dimension is that same quantum.
 
 | Quantity | Formula | Dimension | Value |
 |---|---|---|---|
@@ -144,6 +158,12 @@ $$
 
 **These five settings are Planck's set, and this article declares no other.** Naming them says which set the article uses; it is not a step of conversion, because the letters are already the ratios before the sentence is read. The charge scale is not a sixth setting: it follows from $\epsilon_0$, $h$ and $c$, and it reads $1$ because they do.
 
+**The sentence that may stand for the declaration.** Where an article uses the dimension convention, it may carry the declaration in words rather than in the fold:
+
+> This article works in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**That sentence is a reminder and not a step.** It is permitted only where the dimension convention is in play, and there it is written once. It is not stamped at the head of every article, because the set is the convention the corpus is written in and not a setting each page adopts; what the sentence says is what the letter already does.
+
 **The conversions, for a page that meets an SI number.** Multiplying a value in an SI unit by the entry gives its number of Planck units: $1\ \mathrm{m}=2.468\,313\times10^{34}$, $1\ \mathrm{s}=7.399\,815\times10^{42}$, $1\ \mathrm{kg}=1.833\,009\times10^{7}$, $1\ \mathrm{K}=2.815\,830\times10^{-33}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$, $1\ \mathrm{C}=2.127\,073\times10^{17}$, $1\ \mathrm{GeV}=3.267\,635\times10^{-20}$.
 
 **At rest, one number carries four letters.** Since $E_{\mathrm{rest}}=mc^{2}$, $T=mc^{2}/k_B$ and $\nu_m=mc/h$, and since $hc/l_P=E_P$,
@@ -152,11 +172,13 @@ $$
 E_{\mathrm{rest}}=m=T=\nu_m ,
 $$
 
-with $\nu_m=mc/h$ the cyclic wavenumber in Planck units, in turns per Planck length. Away from rest the energy takes the temporal chain, $E=\nu_t^{\prime}$ and $p=\nu_\Phi$, from $\nu_t^{\prime}=E/(hc)$ and $\nu_\Phi=p/h$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ is unchanged: the units relabel each letter and alter no relation.
+with $\nu_m=mc/h$ the cyclic wavenumber in Planck units, in turns per Planck length; read as a cyclic frequency instead, the same statement is $f_m=m$, with $f_m=mc^{2}/h$. Away from rest the energy takes the temporal chain, $E=\nu_t^{\prime}$ and $p=\nu_\Phi$, from $\nu_t^{\prime}=E/(hc)$ and $\nu_\Phi=p/h$, and the triangle $\nu_t^{\prime\,2}=\nu_\Phi^{2}+\nu_m^{2}$ is unchanged: the units relabel each letter and alter no relation.
 
 **The physics lives in the ratios that remain.** Setting the constants to one removes no content, it relocates it: every prediction is a dimensionless function of dimensionless inputs, $f(m,\,T,\,r)$, and the parameters of that function are the physics. The couplings are of this kind, $\alpha_u=1/861.023$ in this set's convention, and so are the hierarchies: $m_e/m_P=1.669\,758\times10^{-23}$, and the smallness of a Higgs mass in Planck masses is the hierarchy problem stated in these units. A number in these units converts back by multiplying by the Planck unit of its dimension, so the change is bookkeeping and no information is lost.
 
 **The exact identity that names the set.** With $m=m_P$ the Compton wavelength, the gravitational radius and the Planck length are one length with no factor in front, $\lambda_C(m_P)=h/(m_Pc)=l_P$ and $Gm_P/c^{2}=l_P$, hence $\lambda_C(m_P)=Gm_P/c^{2}$. The Schwarzschild radius is twice it, and that factor of two is the geometry of the horizon rather than a convention.
+
+**Six checks, and each is arithmetic.** (1) $p_Pl_P/h$ and $E_Pt_P/h$ are each one to twelve digits. (2) $l_P/m_P=G/c^{2}$ to machine precision. (3) $\lambda_C(m_P)/l_P=1$ and $r_s(m_P)/l_P=2$. (4) $\sqrt{hG/c^{3}}$ from the 2019 SI values reproduces $4.051\,351\times10^{-35}\ \mathrm{m}$. (5) $m_Pc^{2}/k_B$ from the same values reproduces $3.551\,351\times10^{32}\ \mathrm{K}$. (6) $F_P=c^{4}/G$ and $c^{5}/G$ contain no radiation constant and are unchanged by any revaluation of $h$ or $k_B$.
 
 ## Summary
 
@@ -168,6 +190,7 @@ with $\nu_m=mc/h$ the cyclic wavenumber in Planck units, in turns per Planck len
 
 ## Further Reading
 
+- M. Planck, "Ueber irreversible Strahlungsvorgaenge", *Sitzungsber. Kgl. Preuss. Akad. Wiss. Berlin* **5** (1899) 440-480. The proposal is in its closing pages, together with the universality sentence.
 - [Common Elements Conventions](common-elements-conventions.html), for the glyph catalogue, the operators, the four-vectors, the fields and the observables.
 - [Algebra and Element Conventions](algebra-and-element-conventions.html), for the base, the conjugations and the tilde-free glyphs.
 - [The Three Wavenumbers of a Particle](the-three-wavenumbers-of-a-particle.html), for the three wave numbers and the three wavelengths whose units are fixed here.

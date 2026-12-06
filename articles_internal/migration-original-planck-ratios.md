@@ -8,7 +8,7 @@ Internal working note, 2026-12-06. **Step one only.**
 
 **The operation.** Read every dimensional letter as the ratio it already is, delete every printed scale, every quotient over a scale and every unit token, and convert every quoted number from its SI unit into the number of Planck units. The goal is a text in which no dimensional object and no printed scale survives.
 
-**What it does not do.** It introduces no declaration and no head-matter: the units are the convention the corpus is written in, not a setting an article adopts. It keeps no SI column; that column is a scaffold for checking the arithmetic, and it is removed.
+**What it does not do.** It introduces no declaration and no head-matter: the units are the convention the corpus is written in, not a setting an article adopts. The one exception is a sentence, and it is a reminder rather than an addition. An article that uses the dimension convention may say in one line that it works in the Original Planck Units, so every equation is written in dimensionless ratios in those units, the ratio implicit in the letter, and no dimensionful number survives. That sentence is permitted only where the dimension convention is in play, it is written once, and it is not repeated at the head of every article. It keeps no SI column; that column is a scaffold for checking the arithmetic, and it is removed.
 
 **The defect need not carry a unit token.** A printed $l_P$ in front of an operator, a quotient $E/E_P$ inside a display, a table column headed "length in metres" and the phrase "one Planck length" where a number belongs all pass a token scan.
 
@@ -40,6 +40,14 @@ The division is never printed. **The test of an expression is therefore not whet
 **The third row is invisible because the numbers coincide.** $E_P=m_Pc^{2}$, so $E/m_P$ and $E/E_P$ give the same digits and the wrong one passes a numeric check. The dimension is the test, not the arithmetic.
 
 **The invariant, stated once.** No dimensional quantity survives and no scale is printed. Every number in a migrated article is a pure number, and every letter names a quantity of one dimension whose value is that number of Planck units. The Planck units survive in prose and in table headers as the name of the unit a number is expressed in, and never as a factor in an equation.
+
+**The goal of step one, in one line.** Rewrite every equation of the corpus in ratios. Each dimensional letter already is its ratio to the Planck unit of its dimension, so the rewrite removes the printed scale and the unit token and leaves the letter in place; when it is done no dimensional quantity remains and only ratios do.
+
+**The sentence that may say so.** An article that uses the dimension convention may carry the goal in one line, as a reminder and not as a setting:
+
+> This article works in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+It is permitted only where the dimension convention is in play, it is written once, and it changes no symbol. It is not head-matter for every article: the set is the convention the corpus is written in, and the letter is already the ratio before the sentence is read.
 
 ## The Objects, and Their Units
 
