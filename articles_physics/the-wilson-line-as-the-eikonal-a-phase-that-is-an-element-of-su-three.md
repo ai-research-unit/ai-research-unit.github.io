@@ -75,12 +75,14 @@ $\varphi_i$ summing to zero modulo $2\pi$, and $\mathrm{tr}\,U=\sum_ie^{i\varphi
 That bound is the corner's most robust statement: however strong the field, the phase cannot accumulate without bound in
 the trace, because the trace is a unitary matrix's.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The phase's size.** A single line through a field of strength $A$ and length $L$ accumulates $\varphi\sim g_sAL$, and
-at $g_s=1.5$, $A\sim T^2=0.04\ \mathrm{GeV}^2$ and $L=5\ \mathrm{fm}=25\ \mathrm{GeV}^{-1}$ the phase is $1.5$ — of
+at $g_s=1.5$, $A\sim T^2=4.27\times10^{-41}$ and $L=1.23\times10^{20}$ the phase is $1.5$ — of
 order one. So the eikonal phase is not a small expansion parameter at hadronic lengths, and the exponentiation is what
 keeps the answer bounded.
 
-**What the solutions establish.** A unitary phase, a bound of $3$, and an accumulated angle of order one at $5$ fm. The
+**What the solutions establish.** A unitary phase, a bound of $3$, and an accumulated angle of order one at $1.23\times10^{20}$. The
 three together are the reason the eikonal is written as a phase and not as a series: the series would need many terms
 where the phase needs one exponential.
 
@@ -92,7 +94,7 @@ theory's whole content: the particle becomes a static colour source moving at th
 become a phase.
 
 **The size of the neglected terms.** The correction to the eikonal propagator is of order $k_\perp/(xE)$, which at
-$x=0.1$, $E=10$ GeV and $k_\perp=1$ GeV is $1/(1\times10)=0.1$: ten per cent. At $x=0.01$ it is one per cent, and at
+$x=0.1$, $E=3.27\times10^{-19}$ and $k_\perp=3.27\times10^{-20}$ is $1/10=0.1$: ten per cent. At $x=0.01$ it is one per cent, and at
 $x=10^{-4}$ it is $10^{-3}$. So the effective theory's accuracy is a function of $x$, and that is the same parameter
 that appears in the logarithm.
 
@@ -113,7 +115,7 @@ is a measurement of their differences.
 
 **What the applications refuse.** A phase-free eikonal. The eikonal amplitude is a phase and the phase is unitary, so a
 calculation that treats the eikonal as a small perturbation of the identity is treating a unitary matrix as close to
-one — which is true only when all three phases are small, and at $5$ fm they are not.
+one — which is true only when all three phases are small, and at $1.23\times10^{20}$ they are not.
 
 ## The Particular Cases
 
