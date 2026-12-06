@@ -88,7 +88,9 @@ annihilation coefficients. At leading order all four are $1$, and their colour d
 The one-loop corrections differ: $c_F=1+C_F\alpha_s/\pi$, $c_D=1+C_F\alpha_s/\pi$ with a different finite part, and the
 $f$'s carry $C_A$ pieces as well because the annihilation is not a single-gluon exchange.
 
-**The size of the corrections.** With $C_F\alpha_s/\pi=0.050$ at $2$ GeV, the one-loop correction to a coefficient is
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The size of the corrections.** With $C_F\alpha_s/\pi=0.050$ at $6.54\times10^{-20}$, the one-loop correction to a coefficient is
 five per cent, and the spread between the four is a few per cent on top of that. So the table is four numbers of order
 one, each known to five per cent, and no one of them can be predicted from another.
 
@@ -113,7 +115,7 @@ only for the combination that the observables use.
 
 ## The One-Loop Coefficient
 
-**The four corrections.** $c_F$ and $c_D$ are corrected by $C_F\alpha_s/\pi=0.050$ at $2$ GeV; $f_1$ and $f_2$ carry
+**The four corrections.** $c_F$ and $c_D$ are corrected by $C_F\alpha_s/\pi=0.050$ at $6.54\times10^{-20}$; $f_1$ and $f_2$ carry
 $C_A\alpha_s/\pi=0.113$ as well, because their diagrams include a gluon exchanged between the annihilating pair. So the
 table's corrections are not one number but a pattern: two at five per cent and two at eleven.
 
@@ -146,7 +148,7 @@ four-fermion terms need a box), and $\alpha$ in place of $C_F\alpha_s$. The coun
 3. **The Casimir's value.** $C_F=\tfrac43$, so each operator's colour weight is $\tfrac43$ at leading order.
 4. **The coefficients' leading values.** $c_F=c_D=1$ at tree level; the loop correction is of order
    $\alpha_s/\pi=3.75\times10^{-2}$, a four per cent effect.
-5. **The annihilation's order.** $f_1$ and $f_2$ start at $\alpha_s^2=0.0714$ at $2$ GeV, so they are a seven per cent
+5. **The annihilation's order.** $f_1$ and $f_2$ start at $\alpha_s^2=0.0714$ at $6.54\times10^{-20}$, so they are a seven per cent
    effect there.
 6. **The truncation's cost.** Dropping $1/m^3$ costs $v^3$: $0.125$ in charm and $0.032$ in bottom.
 
