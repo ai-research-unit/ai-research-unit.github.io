@@ -1,6 +1,6 @@
 # the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle
 
-Class A, one unit. Committed on `migrate/ratios`.
+Class A, one unit.
 
 ## Values
 

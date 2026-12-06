@@ -1,6 +1,6 @@
 # the-case-that-decouples-and-cannot-name-it
 
-Class A, one unit, in a table. Committed on `migrate/ratios`.
+Class A, one unit, in a table.
 
 ## Values
 

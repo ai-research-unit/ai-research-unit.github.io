@@ -1,7 +1,6 @@
 # the-lorentz-force-in-biquaternion-form
 
-Class A singleton (one unit shape), but the page is 699 lines and carries the most `c` in the corpus. Committed on
-`migrate/ratios`.
+Class A singleton (one unit shape), but the page is 699 lines and carries the most `c` in the corpus.
 
 ## Values
 

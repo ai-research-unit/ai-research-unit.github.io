@@ -1,6 +1,6 @@
 # gravitation-as-curvature
 
-Class A, one unit. Committed on `migrate/ratios`.
+Class A, one unit.
 
 ## Values
 

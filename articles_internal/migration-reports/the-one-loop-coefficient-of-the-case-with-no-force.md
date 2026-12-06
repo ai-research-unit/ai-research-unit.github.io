@@ -1,6 +1,6 @@
 # the-one-loop-coefficient-of-the-case-with-no-force
 
-Class A, three numbers. Committed on `migrate/ratios`.
+Class A, three numbers.
 
 ## Values
 

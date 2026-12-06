@@ -1,6 +1,4 @@
 # curved-spacetime-and-the-biquaternion-framework
-
-Migrated 2026-12-06, branch `migrate/ratios`.
 Article only, and again a name rather than a number: "all four in metres".
 
 ## Values replaced

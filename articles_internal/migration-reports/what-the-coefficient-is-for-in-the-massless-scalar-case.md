@@ -1,6 +1,6 @@
 # what-the-coefficient-is-for-in-the-massless-scalar-case
 
-Class A singleton, one word. Committed on `migrate/ratios`.
+Class A singleton, one word.
 
 ## Values
 

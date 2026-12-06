@@ -1,6 +1,6 @@
 # the-thermodynamics-of-the-massless-scalar-case
 
-Class A singleton, one word. Committed on `migrate/ratios`.
+Class A singleton, one word.
 
 ## Values
 

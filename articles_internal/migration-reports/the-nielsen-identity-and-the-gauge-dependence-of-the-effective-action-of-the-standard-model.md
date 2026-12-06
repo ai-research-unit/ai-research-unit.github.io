@@ -1,6 +1,6 @@
 # the-nielsen-identity-and-the-gauge-dependence-of-the-effective-action-of-the-standard-model
 
-Class A singleton, one number. Committed on `migrate/ratios`.
+Class A singleton, one number.
 
 ## Values
 

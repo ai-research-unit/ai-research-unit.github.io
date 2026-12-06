@@ -1,6 +1,6 @@
 # the-one-loop-coefficient-of-the-no-scalar-case
 
-Class A singleton, one number. Committed on `migrate/ratios`.
+Class A singleton, one number.
 
 ## Values
 

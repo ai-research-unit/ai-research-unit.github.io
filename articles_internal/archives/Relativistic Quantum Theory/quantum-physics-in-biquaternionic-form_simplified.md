@@ -1,0 +1,55 @@
+# __Quantum Physics in Biquaternionic Form (simplified)__
+
+----> <a href="quantum-physics-in-biquaternionic-form.html">Full version of this article</a>
+<!-- link back to the full physics article, of which this is the simplified version. -->
+
+**Claim.** Quantum physics is already in the biquaternion algebra: the states and observables of a qubit are exactly the Hermitian elements of $\mathbb{B}_{\Psi}$, the Born rule is the normalised Hermitian form rather than a separate postulate, and the Bloch ball is the slice of the future light cone of the biquaternion norm — so the cut of the star, not an added structure, is what separates quantum physics from its symmetry generators.
+
+**Symbols:** $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ the biquaternion algebra; $\mathbb{B}_{\Psi}$ the Hermitian sector (elements fixed by ${}^{*}$), $\mathbb{B}_{\Phi}$ the anti-Hermitian sector, $\mathbb{B}=\mathbb{B}_{\Psi}\oplus\mathbb{B}_{\Phi}$; $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ an element of $\mathbb{B}_{\Psi}$ with real scalar part $h_t$ and real vector $\vec h_\Psi$; $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ a state with Bloch vector $\vec s_\Psi$; $\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\frac12(e_t\pm i\vec u)$ the idempotents, $\vec u$ a unit pure real quaternion; $\langle\cdot,\cdot\rangle_{*}=\operatorname{Sc}(\cdot\,\cdot^{*})$ the Hermitian form; $\langle\cdot\rangle_{\natural}=\cdot\,\cdot^{\natural}$ the biquaternion norm; $\eta_\pm$ eigenvalues; $p_\pm$ outcome probabilities; $\vec u_\Psi=\vec h_\Psi/|\vec h_\Psi|$ the measurement direction; $\mathsf M_2$ the matrix isomorphism with $\vec e_\imath\mapsto-i\sigma_\imath$; $\operatorname{Sc}_2$ the partial scalar part; $\mathrm{U}(2)$ the $*$-unitary group, $SU(2)$ its unit-quaternion subgroup, $SO(3)$ its action on the Bloch sphere.
+
+## The Load-Bearing Ideas
+
+### 1. Two forms, and the states they define
+
+On $\mathbb{B}_{\Psi}$ the four general forms pair off, leaving two:
+
+| form | expression on $\mathbb{B}_{\Psi}$ | inertia |
+| --- | --- | --- |
+| Hermitian form, equal to the plain bilinear form | $\langle\tilde H_{\Psi,1},\tilde H_{\Psi,2}\rangle_{*}=h_{t,1}h_{t,2}+\vec h_{\Psi,1}\cdot\vec h_{\Psi,2}$ | $(4,0)$, Euclidean |
+| biquaternion norm, and its polarisation | $\langle\tilde H_\Psi\rangle_{\natural}=h_t^2-\lvert\vec h_\Psi\rvert^2$ and $h_{t,1}h_{t,2}-\vec h_{\Psi,1}\cdot\vec h_{\Psi,2}$ | $(1,3)$, Lorentzian |
+
+The Hermitian form is the inner product on the space of operators, the analogue of the Hilbert–Schmidt product and the form the Born rule uses; the biquaternion norm is the Lorentzian form whose future light cone carries the states, its nonzero cone elements being the zero divisors of $\mathbb{B}$ that lie in $\mathbb{B}_{\Psi}$. The norm is a quadratic form and the second line is its bilinear form, not a third object.
+
+### 2. Pure states are idempotents, mixed states are the Bloch ball
+
+The rank-one projections in $\mathbb{B}_{\Psi}$ are the idempotents $\tilde\Pi_{\mathrm{id},1,2}(\vec u)=\frac12(e_t\pm i\vec u)$ with $|\vec u|=1$: Hermitian, idempotent, of scalar part $\frac12$, complementary ($\tilde\Pi_{\mathrm{id},1}+\tilde\Pi_{\mathrm{id},2}=e_t$ and the cross-products vanish), and zero divisors, $\langle\tilde\Pi_{\mathrm{id}}\rangle_{\natural}=0$. Under $\mathsf M_2$, with $\vec e_\imath\mapsto-i\sigma_\imath$, the idempotent becomes $\frac12(I+\vec u\cdot\vec\sigma)$, the Bloch density matrix of the spin-up state along $\vec u$, reducing to $\operatorname{diag}(1,0)$ on the axis; so the pure states are the sphere $S^2$. A general state is $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ with positivity $|\vec s_\Psi|^2\le1$, its eigenvalues $\eta_\pm=(1\pm|\vec s_\Psi|)/2$ non-negative exactly then; it is pure iff $|\vec s_\Psi|=1$ (iff it is idempotent), mixed if $|\vec s_\Psi|<1$, and maximally mixed at $\vec s_\Psi=0$. The structural observation is the boxed identity $\langle\tilde{Ϛ}_\Psi\rangle_{\natural}=\frac14(1-|\vec s_\Psi|^2)e_t$: the Bloch ball is the intersection of the affine hyperplane $\{\operatorname{Sc}=\frac12\}$ with the future light cone of the biquaternion norm, whose boundary — the pure states — is the set of zero divisors. So states are the positive cone elements of $\mathbb{B}_{\Psi}$ of unit weight, and the geometry is forced by the algebra rather than chosen.
+
+### 3. The Born rule is the normalised Hermitian form
+
+For $\tilde H_\Psi=h_te_t+i\vec h_\Psi$ and $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$ the expectation value is $\langle\tilde H_\Psi\rangle_{\tilde{Ϛ}_\Psi,*}=\frac{\operatorname{Sc}(\tilde{Ϛ}_\Psi\tilde H_\Psi^{*})}{\operatorname{Sc}(\tilde{Ϛ}_\Psi)}=h_t+\vec s_\Psi\cdot\vec h_\Psi$, the cross term contributing only its scalar part. The two outcomes of a projective measurement are $\eta_\pm=h_t\pm|\vec h_\Psi|$ with $p_\pm=\frac12(1\pm\vec u_\Psi\cdot\vec s_\Psi)$, depending only on the angle between measurement direction and Bloch vector. After outcome $+$ the von Neumann–Lüders update $\tilde{Ϛ}_{\Psi,\mathrm{out}}=\frac{\tilde\Pi_{\mathrm{id},1}\tilde{Ϛ}_\Psi\tilde\Pi_{\mathrm{id},1}}{2\operatorname{Sc}(\tilde\Pi_{\mathrm{id},1}\tilde{Ϛ}_\Psi^{*})}$ collapses to $\tilde\Pi_{\mathrm{id},1}(\vec u_\Psi)$, because a rank-one projection satisfies $PRP=(\operatorname{Tr}PR)P$ in $M_2(\mathbb{C})$. The weight $\frac12$ is forced, not conventional: writing $\tilde\Pi_{\mathrm{id}}=\alpha(e_t+i\vec u)$ gives $\tilde\Pi_{\mathrm{id}}^2=2\alpha^2\tilde\Pi_{\mathrm{id}}$, so idempotency forces $\alpha=\frac12$, while $\alpha=1$ gives twice a projection and not a projection. The Born weight is a ratio of two scalar parts, $p=\frac{\operatorname{Sc}(\tilde{Ϛ}_\Psi\tilde H_\Psi^{*})}{\operatorname{Sc}(\tilde{Ϛ}_\Psi)}$, the star being inert on Hermitian arguments; the factor $2$ the matrix image carries cancels in the ratio, since the trace belongs to the image alone.
+
+### 4. Dynamics is rotor conjugation, and symmetries split the algebra
+
+A pure state $\tilde\Pi_{\mathrm{id}}=\frac12(e_t+i\vec u)$ evolves by conjugation with a one-parameter group of $*$-unitary elements, which is the Schrödinger picture for the rotor and the von Neumann equation for a general state. The $*$-unitary group $\mathrm U(2)$ acts by $\tilde{Ϛ}_\Psi\mapsto\tilde Q\tilde{Ϛ}_\Psi\tilde Q^{*}$, preserving the Hermitian property and the scalar part, hence mapping states to states and observables to observables; the unit quaternions form $SU(2)\subset\mathrm U(2)$, whose action rotates the Bloch vector, giving $SO(3)$ on the sphere. The Lie algebra of the group is $\mathbb{B}_{\Phi}$ — the anti-Hermitian sector — under the commutator, so the exponential map sends generators to $*$-unitary biquaternions; $\mathbb{B}_{\Phi}$ is a Lie algebra but not a subalgebra of $\mathbb{B}$. This is the division of labour: $\mathbb{B}_{\Psi}$ carries states and observables, $\mathbb{B}_{\Phi}$ carries the generators of symmetry.
+
+### 5. The ten-item checklist is met, with one open question
+
+State space (positive elements with $2\operatorname{Sc}=1$), observables (Hermitian elements with idempotents as eigenprojectors), Born rule (the normalised Hermitian form, a consequence rather than a postulate), dynamics (rotor conjugation), measurement rule (form for probability, two-sided operation for update, the reversible–irreversible distinction being $*$-unitary against idempotent), symmetry group ($\mathrm U(2)$ with $SU(2)$ spins and $SO(3)$ on the sphere), relativistic extension (the Lorentz group through $SL(2,\mathbb{C})$, with $\mathbb{B}_{\Phi}$ carrying four-vectors), classical limit (the classical spin vector for the qubit), and interpretation (algebraic: the quantum structure follows from the algebra). Composition is the one item with a caveat: two qubits give $\mathbb{B}\otimes_\mathbb{C}\mathbb{B}\cong M_4(\mathbb{C})$ and reduction over one factor is the doubled partial scalar part, $\tilde{Ϛ}_{\Psi,A}=2\operatorname{Sc}_2(\tilde{Ϛ}_{\Psi,AB})$, which is the partial trace on the image, $\operatorname{Tr}_2(a\otimes b)=2a\operatorname{Sc}(b)$ — but whether the Hermitian elements of $\mathbb{B}\otimes\mathbb{B}$ exhaust those of $M_4(\mathbb{C})$ is left as an open question.
+
+## Five-Sentence Summary
+
+1. The Hermitian sector $\mathbb{B}_{\Psi}$ carries two forms, a Euclidean Hermitian form and the Lorentzian biquaternion norm, and states are its positive cone elements of scalar part $\frac12$.
+2. Pure states are the idempotents on the sphere $S^2$ and mixed states fill the Bloch ball, which is exactly the slice of the future light cone by $\{\operatorname{Sc}=\frac12\}$.
+3. The Born rule is the normalised Hermitian form, giving $p_\pm=\frac12(1\pm\vec u_\Psi\cdot\vec s_\Psi)$, with the $\frac12$ forced by idempotency and collapse to the idempotent.
+4. Dynamics is conjugation by $*$-unitary biquaternions, with $\mathrm U(2)$ acting on states and $\mathbb{B}_{\Phi}$ as its Lie algebra.
+5. The ten-item checklist is met from the algebra, with only the exhaustiveness of the Hermitian elements of $\mathbb{B}\otimes\mathbb{B}$ left open.
+
+## One-Sentence Version
+
+Quantum physics in biquaternionic form identifies states with the positive elements of $\mathbb{B}_{\Psi}$ of unit scalar part and observables with its Hermitian elements, so that the Born rule, the Bloch ball, unitary dynamics and projective collapse all follow from the algebra's forms rather than being postulated.
+
+## What This Simplification Omits
+
+- The compatibility conditions for general observables, the explicit Schrödinger-picture rotor solutions, the purity, entropy and fidelity section, the detailed relativistic-extension and structural-versus-new discussion, the open-questions list, and the notation table.
+
+Kept: the claim; the symbol list; both forms with their inertia; the idempotents with all five properties, the matrix image, the positivity bound, the eigenvalues and the boxed cone identity; the Born rule with the expectation value, both probabilities, the Lüders update, the forced $\frac12$ and the ratio argument; the symmetry section's group, covering and Lie algebra; and the checklist with all ten items and the composition caveat.

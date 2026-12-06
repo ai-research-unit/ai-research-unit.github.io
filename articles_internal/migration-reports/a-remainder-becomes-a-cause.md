@@ -1,6 +1,6 @@
 # a-remainder-becomes-a-cause
 
-Class A, two numbers. Committed on `migrate/ratios`.
+Class A, two numbers.
 
 ## Values
 

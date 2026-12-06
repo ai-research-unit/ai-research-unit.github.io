@@ -1,6 +1,6 @@
 # the-lagrangian-and-the-nonlinear-sigma-model
 
-Class A, two numbers, and one sentence that had to be rewritten. Committed on `migrate/ratios`.
+Class A, two numbers, and one sentence that had to be rewritten.
 
 ## Values
 

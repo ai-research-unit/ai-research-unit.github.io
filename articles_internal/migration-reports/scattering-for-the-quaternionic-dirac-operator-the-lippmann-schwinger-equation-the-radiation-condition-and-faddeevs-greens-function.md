@@ -1,6 +1,6 @@
 # scattering-for-the-quaternionic-dirac-operator-the-lippmann-schwinger-equation-the-radiation-condition-and-faddeevs-greens-function
 
-Class A singleton, one word. Committed on `migrate/ratios`.
+Class A singleton, one word.
 
 ## Values
 

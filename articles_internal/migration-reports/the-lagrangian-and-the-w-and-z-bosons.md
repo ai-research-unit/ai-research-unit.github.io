@@ -1,6 +1,6 @@
 # the-lagrangian-and-the-w-and-z-bosons
 
-Class A, two numbers, one value. Committed on `migrate/ratios`.
+Class A, two numbers, one value.
 
 ## Values
 

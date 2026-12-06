@@ -1,6 +1,6 @@
 # three-is-not-an-approximation-the-only-count-no-experiment-can-move
 
-Class A, three numbers, two values. Committed on `migrate/ratios`.
+Class A, three numbers, two values.
 
 ## Values
 

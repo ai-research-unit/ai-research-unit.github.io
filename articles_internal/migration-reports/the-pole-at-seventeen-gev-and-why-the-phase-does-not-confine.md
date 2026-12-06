@@ -1,6 +1,4 @@
 # the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine
-
-Migrated 2026-12-06, branch `migrate/ratios`.
 ## Values replaced
 
 | before | after | where |

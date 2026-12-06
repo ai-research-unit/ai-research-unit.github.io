@@ -1,6 +1,4 @@
 # one-number-one-line-turning-a-single-imported-coupling-into-every-scale-in-the-phase
-
-Migrated 2026-12-06, branch `migrate/ratios`.
 ## Values replaced
 
 | before | after | where |

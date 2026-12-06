@@ -1,6 +1,6 @@
 # structure-SO4-basis-construction
 
-Internal file, class D1, one number. Committed on `migrate/ratios`.
+Internal file, class D1, one number.
 
 ## Values
 

@@ -1,6 +1,4 @@
 # central-forces-and-the-classical-kepler-problem-in-biquaternionic-form
-
-Migrated 2026-12-06, branch `migrate/ratios`.
 Article only, and this pair had a name rather than a number: "$t'=r'_t/c$ in seconds".
 
 ## Values replaced

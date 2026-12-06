@@ -1,6 +1,6 @@
 # the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one
 
-Class A, one unit. Committed on `migrate/ratios`.
+Class A, one unit.
 
 ## Values
 

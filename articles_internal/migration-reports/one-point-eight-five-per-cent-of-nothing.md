@@ -1,6 +1,6 @@
 # one-point-eight-five-per-cent-of-nothing
 
-Class A, two numbers. Committed on `migrate/ratios`.
+Class A, two numbers.
 
 ## Values
 

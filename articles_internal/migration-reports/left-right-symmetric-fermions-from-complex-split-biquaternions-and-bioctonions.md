@@ -1,6 +1,6 @@
 # left-right-symmetric-fermions-from-complex-split-biquaternions-and-bioctonions
 
-Internal file, class D1, one number. Committed on `migrate/ratios`.
+Internal file, class D1, one number.
 
 ## Values
 

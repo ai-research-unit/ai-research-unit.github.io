@@ -1,6 +1,6 @@
 # the-field-equations-of-the-standard-model-yang-mills-dirac-and-klein-gordon-on-its-own-fields
 
-Class A singleton, one number. Committed on `migrate/ratios`.
+Class A singleton, one number.
 
 ## Values
 

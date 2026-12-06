@@ -1,6 +1,4 @@
 # the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not
-
-Migrated 2026-12-06, branch `migrate/ratios`.
 Article only. The mirror carries no dimensionful quantity.
 
 ## Values replaced

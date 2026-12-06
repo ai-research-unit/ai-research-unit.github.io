@@ -12,7 +12,7 @@ Internal working note, 2026-12-06. Instructions for the agent doing the migratio
 
 ## Status, 2026-12-06
 
-Measured with `articles_internal/migration_sweep.py --all`, on branch `migrate/ratios`, after the instrument
+Measured with `articles_internal/migration_sweep.py --all`, after the instrument
 corrections listed at the end of this note.
 
 | | count |
@@ -433,7 +433,7 @@ and a note with no dimensional quantity still takes none.
 
 ## Commit
 
-One article pair per commit, on branch `migrate/ratios`; one internal file per commit, the same message with the pair's
+One article pair per commit; one internal file per commit, the same message with the pair's
 second half dropped.
 
 ```
@@ -456,7 +456,7 @@ the collisions, the blocks. The commit carries the two article files — or the 
 
 ## What Remains
 
-**Counted, not estimated.** `articles_internal/migration_sweep.py --all`, branch `migrate/ratios`, 2026-12-06, after
+**Counted, not estimated.** `articles_internal/migration_sweep.py --all`, 2026-12-06, after
 the thirty-five committed pairs. Two corpora, and the second one is the omission the first session never counted: the
 **physics pairs** (`articles_physics/` with its `_simplified` mirror) and the **internal articles**
 (`articles_internal/`, 137 files, no mirrors, therefore one file per commit).

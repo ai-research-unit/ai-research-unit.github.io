@@ -1,6 +1,6 @@
 # the-three-expansions-the-case-does-not-have
 
-Class A singleton, one number. Committed on `migrate/ratios`.
+Class A singleton, one number.
 
 ## Values
 

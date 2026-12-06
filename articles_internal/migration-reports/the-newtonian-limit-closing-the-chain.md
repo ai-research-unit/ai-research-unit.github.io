@@ -1,6 +1,6 @@
 # the-newtonian-limit-closing-the-chain
 
-Class A singleton, one word. Committed on `migrate/ratios`.
+Class A singleton, one word.
 
 ## Values
 

@@ -1,6 +1,4 @@
 # classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy
-
-Migrated 2026-12-06, branch `migrate/ratios`.
 Article only.
 
 ## Values replaced

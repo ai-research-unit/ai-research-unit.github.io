@@ -1,6 +1,4 @@
 # alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy
-
-Migrated 2026-12-06, branch `migrate/ratios`.
 Article only.
 
 ## Values replaced

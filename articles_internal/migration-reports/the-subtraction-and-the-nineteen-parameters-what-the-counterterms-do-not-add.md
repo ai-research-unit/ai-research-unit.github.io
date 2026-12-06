@@ -1,6 +1,6 @@
 # the-subtraction-and-the-nineteen-parameters-what-the-counterterms-do-not-add
 
-Class A singleton, one number. Committed on `migrate/ratios`.
+Class A singleton, one number.
 
 ## Values
 

@@ -1,6 +1,4 @@
 # four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term
-
-Migrated 2026-12-06, branch `migrate/ratios`.
 Article only.
 
 ## Values replaced

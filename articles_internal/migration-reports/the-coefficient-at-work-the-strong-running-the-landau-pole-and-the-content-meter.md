@@ -1,6 +1,4 @@
 # the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter
-
-Migrated 2026-12-06, branch `migrate/ratios`.
 ## Values replaced
 
 | before | after | where |

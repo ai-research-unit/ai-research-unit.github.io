@@ -1,6 +1,6 @@
 # why-there-is-no-thomas-half-a-composite-corner-needs-an-acceleration
 
-Class A singleton, one word. Committed on `migrate/ratios`.
+Class A singleton, one word.
 
 ## Values
 

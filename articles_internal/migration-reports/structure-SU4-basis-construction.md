@@ -1,6 +1,6 @@
 # structure-SU4-basis-construction
 
-Internal file, class D1, one number that is not a quantity. Committed on `migrate/ratios`.
+Internal file, class D1, one number that is not a quantity.
 
 ## Values
 

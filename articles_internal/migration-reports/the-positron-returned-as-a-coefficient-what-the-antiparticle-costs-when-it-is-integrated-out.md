@@ -1,6 +1,6 @@
 # the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out
 
-Class A singleton, one number. Committed on `migrate/ratios`.
+Class A singleton, one number.
 
 ## Values
 

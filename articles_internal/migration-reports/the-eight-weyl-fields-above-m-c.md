@@ -1,6 +1,6 @@
 # the-eight-weyl-fields-above-m-c
 
-Class A, three numbers, one value. Committed on `migrate/ratios`.
+Class A, three numbers, one value.
 
 ## Values
 

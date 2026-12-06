@@ -1,6 +1,6 @@
 # the-de-gauging-nineteen-parameters-to-ten-and-the-free-layer-as-a-particular-case
 
-Class A, one unit, and one constant to delete. Committed on `migrate/ratios`.
+Class A, one unit, and one constant to delete.
 
 ## Values
 

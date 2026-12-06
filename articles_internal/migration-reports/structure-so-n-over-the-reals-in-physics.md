@@ -1,6 +1,6 @@
 # structure-so-n-over-the-reals-in-physics
 
-Internal file, class D1, two numbers, one value. Committed on `migrate/ratios`.
+Internal file, class D1, two numbers, one value.
 
 ## Values
 
