@@ -5,6 +5,8 @@
 
 **Claim.** The large-coupling corner's action is the phase's action continued to Euclidean signature and restricted to a topological sector, whose weight spans a hundred and fifty-five orders of magnitude across the phase's window; but the sector's contribution is not the small exponential alone, because the one-instanton measure carries a large power $(2\pi/\alpha_4)^8$; and the angle $\theta_4$ carries no physics, because the eight Weyl fields are massless and a chiral rotation removes it.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
 S_E=\frac{8\pi^2}{g_4^2}|n|=\frac{2\pi}{\alpha_4}|n|,\qquad n\in\mathbb{Z},\qquad e^{-2\pi/\alpha_4}=\begin{cases}9.0\times10^{-48}, & \alpha_4=0.058\\ 3.7\times10^{-203}, & \alpha_4=0.0135\end{cases},\qquad \theta_4\ \text{rotates away}
 $$

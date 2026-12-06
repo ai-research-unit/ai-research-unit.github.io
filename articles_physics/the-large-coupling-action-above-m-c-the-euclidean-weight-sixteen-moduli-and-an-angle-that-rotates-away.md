@@ -9,6 +9,8 @@
 
 **The answer.**
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
 \boxed{\;S_{E}=\frac{8\pi^{2}}{g_{4}^{2}}|n|=\frac{2\pi}{\alpha_{4}}|n|,\qquad n\in\mathbb{Z},\qquad e^{-2\pi/\alpha_{4}}=\begin{cases}9.0\times10^{-48}, & \alpha_{4}=0.058\\ 3.7\times10^{-203}, & \alpha_{4}=0.0135\end{cases},\qquad \theta_{4}\ \text{rotates away}.\;}
 $$
