@@ -67,7 +67,9 @@ so for $b_0>0$ the reciprocal $1/g^{2}$ decreases as $\mu$ *decreases* and the l
 
 The confusion is easy to see once stated: $\mathrm{SU}(3)$ is asymptotically free *and* confining because the same sign does both jobs at the two ends of the line. So "asymptotically free" cannot be the reason a theory fails to confine, and it cannot be the reason it confines either — it is a statement about the ultraviolet end only.
 
-**Two: the scale at which the coupling becomes strong.** The line's slope is $b_0/8\pi^{2}$ and its intercept is a measurement. The sign fixes the slope's sign; the intercept fixes where the line hits a given value. Neither alone gives a scale. That is why the corpus's $17\ \mathrm{GeV}$ pole is a computation from an imported $g_4^{2}(M_X)$ and not a consequence of $b_0>0$.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Two: the scale at which the coupling becomes strong.** The line's slope is $b_0/8\pi^{2}$ and its intercept is a measurement. The sign fixes the slope's sign; the intercept fixes where the line hits a given value. Neither alone gives a scale. That is why the corpus's $5.56\times10^{-19}$ pole is a computation from an imported $g_4^{2}(M_X)$ and not a consequence of $b_0>0$.
 
 **Three: the absence of a fixed point at two loops.** $b_0>0$ says the one-loop line runs to zero; a two-loop term can produce a fixed point at $g^{*2}=-16\pi^{2}b_0/b_1$ if $b_1$ has the opposite sign, and [the second-coefficient article](the-second-coefficient-why-b-zero-and-b-one-are-scheme-independent.html) computes where those sit in the corpus's groups. The one-loop sign is not the whole flow.
 
@@ -86,7 +88,7 @@ The confusion is easy to see once stated: $\mathrm{SU}(3)$ is asymptotically fre
 3. **The ledger.** $\frac{11}{3}C_A$ against $\frac43T_RN_f+\frac16T_Sn_s$, with $C_A=N$ at $\mathrm{SU}(N)$ ✓.
 4. **The edge.** $N_f=\frac{11}{2}C_A-\frac14T_Sn_s$: $16.5$ at $\mathrm{SU}(3)$ with no scalars, $22$ at $\mathrm{SU}(4)$ with none, $21$ at $\mathrm{SU}(4)$ with $T_Sn_s=4$ ✓.
 5. **Electrodynamics.** $b_0=-\frac43$, $g^{2}$ rises with energy: $e^{2}$ from $0.0917$ at zero momentum to $0.0975$ at $M_Z$ ✓.
-6. **$\mathrm{SU}(3)$.** $b_0=7$, $g_s^{2}$ falls from $5.91$ at $1\ \mathrm{GeV}$ to $1.48$ at $M_Z$ ✓.
+6. **$\mathrm{SU}(3)$.** $b_0=7$, $g_s^{2}$ falls from $5.91$ at $3.27\times10^{-20}$ to $1.48$ at $M_Z$ ✓.
 7. **The counterexample pair.** $\mathrm{U}(1)_{\mathrm{em}}$: $b_0<0$, no confinement. $\mathrm{SU}(3)$: $b_0>0$, confinement. Neither sign implies the other property ✓.
 8. **The primordial.** $b_0=\frac{34}{3}>0$; $g_4^{2}$ falls from $0.730$ at $M_X$ to $0.169$ at $M_P$ ✓.
 
