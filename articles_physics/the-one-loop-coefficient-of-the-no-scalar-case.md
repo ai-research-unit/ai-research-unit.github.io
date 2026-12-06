@@ -129,8 +129,10 @@ dimensionless nature cannot move them.
 A reader who suspects that $12$ is an artefact of $\overline{\mathrm{MS}}$ can check: the same twelve comes out of
 any mass-independent scheme, and the schemes differ only from the third coefficient on.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **What is scheme-dependent.** The coupling's value at a scale, the pole's position, and the two-loop coefficient's
-sub-leading part. The article's $28.4$ GeV is therefore scheme-dependent and its $12$ is not, and the two are
+sub-leading part. The article's $9.28\times10^{-19}$ is therefore scheme-dependent and its $12$ is not, and the two are
 labelled accordingly.
 
 **Why the distinction is stated.** Because the case quotes both numbers and a reader could take them for the same
