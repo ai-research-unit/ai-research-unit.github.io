@@ -39,9 +39,11 @@ $$
 
 **What does move.** Every one of the eighteen constants acquires a scale dependence, and the fields acquire anomalous dimensions. The gauge couplings run with their $b_{0}$'s — $b_{0}=7$ for $\mathrm{SU}(3)$ at six flavours, $11-\tfrac23\times6$ — the quartic and the Yukawas run with their own coefficients, and the masses run with the mass anomalous dimension, which is not the field's.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The three statements a reader should be able to keep apart.**
 
-- **A coefficient's value is scale-dependent.** The number written at $M_{Z}$ is not the number written at $1\ \mathrm{TeV}$, and both are correct.
+- **A coefficient's value is scale-dependent.** The number written at $M_{Z}$ is not the number written at $3.27\times10^{-17}$, and both are correct.
 - **The list of coefficients is scale-independent.** Eighteen and one at every scale, because the divergence of a coefficient is a coefficient and not a structure.
 - **The measured value is a combination.** The measured coupling is the Lagrangian's plus the counterterm's, and neither alone is measurable; what is measurable is the cross section, and the scheme dependence cancels in it.
 
