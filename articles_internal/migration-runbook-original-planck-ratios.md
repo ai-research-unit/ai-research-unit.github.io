@@ -77,7 +77,7 @@ coefficient can carry the unit, and $M_{\mathrm{Pl}}$ is not the mass the page's
 is held, with the twenty-three sites written out in its report.
 
 **Measured after the thirteenth session** (five pairs of class A, one of them units-only; two pages held before any
-edit; one instrument correction). Failing files 701 → **691**, failing pairs 351 → **346**, class A 87 → **82** with its
+edit; two instrument corrections on one fault). Failing files 701 → **691**, failing pairs 351 → **346**, class A 87 → **82** with its
 unit numbers 3116 → **3070**; B and C untouched to the pair and to the occurrence (114 / 1947 / 1120 and 150 / 0 /
 1350). Unit shapes 5798 → **5752**. Files carrying the sentence 129 → **139**, which is exactly the ten edited files.
 $\hbar$ total 2706 → 2706, unchanged. **The file arithmetic closes**: 701 − 10 = 691, and the ten are five pairs of two.
