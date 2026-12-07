@@ -114,8 +114,7 @@ $k^{\imath}\Gamma_{a,\imath}(p,p-k)=g_sT_a\bigl[S^{-1}(p)-S^{-1}(p-k)\bigr]+\tex
 transformation's parameter is a field. The extra term is not a correction; it is what restores the identity's
 consequence.
 
-**The identity for the three-gluon vertex.** $k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}
-=g_sf_{abc}\bigl[\Pi_{\jmath\rho}(k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$, with $\Pi$ the transverse part of the inverse
+**The identity for the three-gluon vertex.** $k^{\imath}\Gamma^{3g}_{\imath\jmath\rho}=g_sf_{abc}\bigl[\Pi_{\jmath\rho}(k_2)-\Pi_{\jmath\rho}(k_3)\bigr]$, with $\Pi$ the transverse part of the inverse
 propagator. The longitudinal part of the vertex is fixed by the propagator's transverse projection.
 
 **Why the ghost is the price.** The non-abelian gauge transformation is $G\mapsto\Omega G\Omega^{-1}+\Omega\partial
@@ -179,9 +178,11 @@ $$
 m_{\eta'}^2=\frac{2N_f}{f_\pi^2}\chi_t ,
 $$
 
-ties the $\eta'$'s mass to the topological susceptibility. With $N_f=3$, $f_\pi=92\ \mathrm{MeV}$ and
-$\chi_t\approx(180\ \mathrm{MeV})^4$, the relation gives $m_{\eta'}\approx950\ \mathrm{MeV}$ against the measured
-$958\ \mathrm{MeV}$. The agreement is the category's one quantitative success in the topological sector.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+ties the $\eta'$'s mass to the topological susceptibility. With $N_f=3$, $f_\pi=3.0062\times10^{-21}$ and
+$\chi_t\approx1.1968\times10^{-81}$, the relation gives $m_{\eta'}\approx3.1043\times10^{-20}$ against the measured
+$3.1304\times10^{-20}$. The agreement is the category's one quantitative success in the topological sector.
 
 **Why the relation works in the large-$N_c$ limit.** The derivation assumes that the anomaly's contribution is
 suppressed by $1/N_c$, which is the large-$N_c$ counting. At $N_c=3$ the suppression is approximate and the relation
@@ -201,8 +202,8 @@ lattice tests it.
 physical, because an axial rotation can move the angle between the two terms.
 
 **The bound.** A nonzero $\bar\theta$ induces a neutron electric dipole moment
-$d_n\approx\bar\theta\times3\times10^{-16}\ e\cdot\mathrm{cm}$. The measured bound
-$|d_n|<1.8\times10^{-26}\ e\cdot\mathrm{cm}$ gives $|\bar\theta|<10^{-10}$.
+$d_n\approx\bar\theta\times1.5857\times10^{16}$. The measured bound
+$|d_n|<9.5139\times10^{5}$ gives $|\bar\theta|<10^{-10}$.
 
 **Why the bound is a problem.** Nothing in the category fixes $\bar\theta$; it is a parameter like a mass. The
 parameter's value is smaller than any other dimensionless number in the Standard Model by eight orders of magnitude,
@@ -255,11 +256,11 @@ identity's consequence and it is verified in the $\overline{\mathrm{MS}}$ scheme
 **The anomaly check.** The triangle's coefficient is $N_f/16\pi^2$ times $g_s^2$, with no higher-order correction. The
 check is Adler–Bardeen's theorem and the agreement with the $\pi^0\to2\gamma$ rate.
 
-**The $\eta'$ check.** $m_{\eta'}^2=(2N_f/f_\pi^2)\chi_t$ gives $m_{\eta'}\approx950\ \mathrm{MeV}$ against the
-measured $958\ \mathrm{MeV}$, a ten per cent agreement consistent with the large-$N_c$ truncation.
+**The $\eta'$ check.** $m_{\eta'}^2=(2N_f/f_\pi^2)\chi_t$ gives $m_{\eta'}\approx3.1043\times10^{-20}$ against the
+measured $3.1304\times10^{-20}$, a ten per cent agreement consistent with the large-$N_c$ truncation.
 
-**The theta check.** $|d_n|\lesssim\bar\theta\times3\times10^{-16}\ e\cdot\mathrm{cm}$ and
-$|d_n|<1.8\times10^{-26}\ e\cdot\mathrm{cm}$ give $|\bar\theta|<10^{-10}$. The arithmetic is one multiplication.
+**The theta check.** $|d_n|\lesssim\bar\theta\times1.5857\times10^{16}$ and
+$|d_n|<9.5139\times10^{5}$ give $|\bar\theta|<10^{-10}$. The arithmetic is one multiplication.
 
 **The vector-current check.** The triangle with three vector currents vanishes, so the colour current has no anomaly.
 The check is the trace's antisymmetry and it holds for any vector-like content.
