@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-s-matrix-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 The **S-matrix** is the operator that carries the state of a scattering experiment from the remote past to the remote future. In the interaction picture it is the time-ordered exponential of the interaction Hamiltonian,
@@ -11,7 +13,7 @@ $$
 S \;=\; T\exp\!\left(-i\int d^4r\;\mathcal{H}_I(x)\right),
 $$
 
-and the transition probability is the squared matrix element of $S$ between the initial state and the final state. Its defining property is **unitarity**, $S^{\dagger} S = 1$. It is the object in which the dynamics of an interacting field theory is summarized. Throughout, $i$ is the central scalar imaginary of the algebra, with $i^2=-1$; $\frac{h}{2\pi}$ and $c$ are written explicitly wherever a momentum or an energy appears.
+and the transition probability is the squared matrix element of $S$ between the initial state and the final state. Its defining property is **unitarity**, $S^{\dagger} S = 1$. It is the object in which the dynamics of an interacting field theory is summarized. Throughout, $i$ is the central scalar imaginary of the algebra, with $i^2=-1$; $\frac{1}{2\pi}$ and $c$ are written explicitly wherever a momentum or an energy appears.
 
 **The object this article computes is the one-mode truncation, and it has a carrier.** Everything below is conditional on the Fock article's identification of a single fermionic mode inside $\mathbb{B}$; the *field's* S-matrix is an operator on a module-valued Fock space and is not an element of the algebra, and that gap is stated below rather than closed. **So the S-matrix here is the spin-$\tfrac12$ column's one-mode truncation**, and a reader who needs another column's scattering should read [The LSZ Reduction Formula](the-lsz-reduction-formula-in-biquaternionic-form.html), whose scope paragraph states which external legs are and are not written. The algebra's contribution is the two notions of unitarity and the element formula for the transition probability; the rest is imported.
 
@@ -143,19 +145,19 @@ $$
 \tilde{\mathcal S}_{\Psi} = \exp(-i\theta_{\mathrm{evo}}\tilde H_\Psi),
 $$
 
-and $\tilde H_\Psi^{*} = \tilde H_\Psi$ with $i$ central gives $\tilde{\mathcal S}_{\Psi}^{*} = \exp(+i\theta_{\mathrm{evo}}\tilde H_\Psi) = \tilde{\mathcal S}_{\Psi}^{-1}$, so $\tilde{\mathcal S}_{\Psi}$ is star-unitary, as it must be. The evolution angle is $\theta_{\mathrm{evo}}=\frac{2\pi \tau}{h}$, the real interval over the constant of action, so the angle is real. What the quaternionic norm computes here is instructive. Write $\tilde H_\Psi = h_t e_t + \tilde V_{\Phi,\mathrm{pu}}$, with $h_t=\mathrm{Sc}(\tilde H_\Psi)$ real and $\tilde V_{\Phi,\mathrm{pu}}$ the pure part; the Hermiticity of $\tilde H_\Psi$ makes $\tilde V_{\Phi,\mathrm{pu}}$ equal to $i\vec h_\Psi$ with $\vec h_\Psi$ real, so $-\frac{2\pi i\tau\tilde H_\Psi}{h}= -\frac{2\pi i\tau h_t\,e_t}{h}+\frac{2\pi \tau\vec h_\Psi}{h}$, and the two terms commute. Hence
+and $\tilde H_\Psi^{*} = \tilde H_\Psi$ with $i$ central gives $\tilde{\mathcal S}_{\Psi}^{*} = \exp(+i\theta_{\mathrm{evo}}\tilde H_\Psi) = \tilde{\mathcal S}_{\Psi}^{-1}$, so $\tilde{\mathcal S}_{\Psi}$ is star-unitary, as it must be. The evolution angle is $\theta_{\mathrm{evo}}=2\pi \tau$, the real interval over the constant of action, so the angle is real. What the quaternionic norm computes here is instructive. Write $\tilde H_\Psi = h_t e_t + \tilde V_{\Phi,\mathrm{pu}}$, with $h_t=\mathrm{Sc}(\tilde H_\Psi)$ real and $\tilde V_{\Phi,\mathrm{pu}}$ the pure part; the Hermiticity of $\tilde H_\Psi$ makes $\tilde V_{\Phi,\mathrm{pu}}$ equal to $i\vec h_\Psi$ with $\vec h_\Psi$ real, so $-2\pi i\tau\tilde H_\Psi=-2\pi i\tau h_t\,e_t+2\pi \tau\vec h_\Psi$, and the two terms commute. Hence
 
 $$
-\tilde{\mathcal S}_{\Psi} = \exp(-\frac{2\pi i\tau h_t}{h})\,\tilde V_{\Phi,\mathrm{pu},\tau}, \qquad \tilde V_{\Phi,\mathrm{pu},\tau} = \exp(\frac{2\pi \tau\vec h_\Psi}{h}).
+\tilde{\mathcal S}_{\Psi} = \exp(-2\pi i\tau h_t)\,\tilde V_{\Phi,\mathrm{pu},\tau}, \qquad \tilde V_{\Phi,\mathrm{pu},\tau} = \exp(2\pi \tau\vec h_\Psi).
 $$
 
-The second factor is inverted by its own quaternionic conjugate, because $\natural$ negates $\vec h_\Psi$, so $\tilde V_{\Phi,\mathrm{pu},\tau}\tilde V_{\Phi,\mathrm{pu},\tau}^{\natural}=e_t$ and its quaternionic norm is $1$. The first factor is central, with norm $\exp(-\frac{2\pi 2i\tau h_t}{h})$. The quaternionic norm is multiplicative, so
+The second factor is inverted by its own quaternionic conjugate, because $\natural$ negates $\vec h_\Psi$, so $\tilde V_{\Phi,\mathrm{pu},\tau}\tilde V_{\Phi,\mathrm{pu},\tau}^{\natural}=e_t$ and its quaternionic norm is $1$. The first factor is central, with norm $\exp(-2\pi\,2i\tau h_t)$. The quaternionic norm is multiplicative, so
 
 $$
-\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural} = \exp\!\left(-2i\tau\,\mathrm{Sc}(\tilde H_\Psi)\frac{2\pi}{h}\right).
+\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural} = \exp\!\left(-2i\tau\,\mathrm{Sc}(\tilde H_\Psi)2\pi\right).
 $$
 
-So the quaternionic norm of the one-mode S-matrix is the exponential of the scalar part of its generator. It equals $1$ whenever the generator has no scalar part, $\mathrm{Sc}(\tilde H_\Psi) = 0$. For a generic duration $\tau$ this is the only way it returns to $1$; at the special durations with $2\tau\,\mathrm{Sc}(\tilde H_\Psi)\frac{2\pi}{h}\in 2\pi\mathbb{Z}$ it returns to $1$ with a nonzero scalar part as well — $\tilde H_\Psi=\pi \frac{h}{2\pi}\,\mathrm{s^{-1}}e_t$ at $\tau=1\ \mathrm{s}$ gives $\tilde{\mathcal S}_{\Psi}=-e_t$, which is star-unitary with $\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural}=1$. This was verified numerically for Hermitian generators with and without a scalar part: for $\mathrm{Sc}(\tilde H_\Psi)=0$ the quaternionic norm was $1$ to $10^{-15}$; for $\mathrm{Sc}(\tilde H_\Psi)=0.8\,\frac{h}{2\pi}\,\mathrm{s^{-1}}$ it matched $\exp(-2i\tau\,\mathrm{Sc}(\tilde H_\Psi)\frac{2\pi}{h})$ at both $\tau = 0.6\ \mathrm{s}$ and $\tau = 1.7\ \mathrm{s}$; and the star condition held in every case. The quaternionic norm is thus not a unitarity condition at all: it measures the scalar part of the generator, and unitarity is blind to it.
+So the quaternionic norm of the one-mode S-matrix is the exponential of the scalar part of its generator. It equals $1$ whenever the generator has no scalar part, $\mathrm{Sc}(\tilde H_\Psi) = 0$. For a generic duration $\tau$ this is the only way it returns to $1$; at the special durations with $2\tau\,\mathrm{Sc}(\tilde H_\Psi)2\pi\in 2\pi\mathbb{Z}$ it returns to $1$ with a nonzero scalar part as well — $\tilde H_\Psi=\tfrac12\times1.351\times10^{-43}e_t$ at $\tau=7.400\times10^{42}$ gives $\tilde{\mathcal S}_{\Psi}=-e_t$, which is star-unitary with $\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural}=1$. This was verified numerically for Hermitian generators with and without a scalar part: for $\mathrm{Sc}(\tilde H_\Psi)=0$ the quaternionic norm was $1$ to $10^{-15}$; for $\mathrm{Sc}(\tilde H_\Psi)=1.72\times10^{-44}$ it matched $\exp(-2i\tau\,\mathrm{Sc}(\tilde H_\Psi)2\pi)$ at both $\tau=4.44\times10^{42}$ and $\tau=1.26\times10^{43}$; and the star condition held in every case. The quaternionic norm is thus not a unitarity condition at all: it measures the scalar part of the generator, and unitarity is blind to it.
 
 ### The Cartan Factor of the S-Matrix
 
@@ -169,7 +171,7 @@ $$
 
 A star-unitary $\tilde{\mathcal S}_{\Psi}$ carries only phase: its Cartan amplitude is the identity. This is the scattering form of the statement that unitarity is the triviality of the Hermitian factor: the S-matrix's polar word has scale one and no boost, and its content is the central phase and the spin rotation.
 
-The non-trivial case is a truncation, not the full S-matrix. If probability leaves the one-mode sector — a channel to unobserved modes, or an open-system effective S-matrix — the element can be $\tilde{\mathcal S}_{\Psi}=\tilde\Pi_{\mathrm{id},+} + a\tilde\Pi_{\mathrm{id},-}$ with $0<a<1$ (or $a>1$ for gain). Then $\tilde A_{\Phi}=\tilde\Pi_{\mathrm{id},+} + a\tilde\Pi_{\mathrm{id},-}$ and $\tilde Q_0=e_t$; the two values of $\tilde A_{\Phi}$ are the absorption factors, and $1-a^{2}$ is the probability lost (negative for gain). The same amplitude-versus-phase split appears for a resonance pole, where the Cartan amplitude of the pole term is $\exp(-\frac{\Gamma\,t}{2\,\frac{h}{2\pi}})$ (see *The Unstable State and the Complex Energy Pole in Biquaternionic Form*, §*The Complex Angle of the Resonance*). At $a=0$ the amplitude is not invertible, the second factor is the partial isometry $\tilde\Pi_{\mathrm{id},+}$, and the generalized pairing is the one that applies. The article's S-matrix is star-unitary by construction, so its Cartan factor is $e_t$; the non-star-unitary reading belongs to the truncation and is not claimed for the field S-matrix.
+The non-trivial case is a truncation, not the full S-matrix. If probability leaves the one-mode sector — a channel to unobserved modes, or an open-system effective S-matrix — the element can be $\tilde{\mathcal S}_{\Psi}=\tilde\Pi_{\mathrm{id},+} + a\tilde\Pi_{\mathrm{id},-}$ with $0<a<1$ (or $a>1$ for gain). Then $\tilde A_{\Phi}=\tilde\Pi_{\mathrm{id},+} + a\tilde\Pi_{\mathrm{id},-}$ and $\tilde Q_0=e_t$; the two values of $\tilde A_{\Phi}$ are the absorption factors, and $1-a^{2}$ is the probability lost (negative for gain). The same amplitude-versus-phase split appears for a resonance pole, where the Cartan amplitude of the pole term is $\exp(-\pi\,\Gamma\,t)$ (see *The Unstable State and the Complex Energy Pole in Biquaternionic Form*, §*The Complex Angle of the Resonance*). At $a=0$ the amplitude is not invertible, the second factor is the partial isometry $\tilde\Pi_{\mathrm{id},+}$, and the generalized pairing is the one that applies. The article's S-matrix is star-unitary by construction, so its Cartan factor is $e_t$; the non-star-unitary reading belongs to the truncation and is not claimed for the field S-matrix.
 
 **Then the algebra stops.** A second mode already needs the operators on a module of complex dimension four, a complex space of dimension sixteen, which does not embed in the four-dimensional $\mathbb{B}$ over $\mathbb{C}$; this is the Fock article's capacity count, and the S-matrix inherits it. Consequently the S-matrix of a spin flip between two modes, or of any genuinely multi-mode process, is not an element of $\mathbb{B}$ on any interpretation. The finite-dimensional S-matrix is not a truncation of the field S-matrix to a subalgebra; it is the field S-matrix's action on the single module the algebra happens to carry.
 
@@ -272,7 +274,7 @@ The one-mode S-matrix is not of this kind. It is a single multiplier, the action
 - *A finite-dimensional S-matrix.* Conditional on the Fock article's one-mode identification, the S-matrix of the single mode is a star-unitary element, and the star condition is an exact condition inside $\mathbb{B}$.
 - *The right unitarity group.* The algebra distinguishes $\mathrm{U}(2)$, the physical one, from $\mathrm{SL}(2,\mathbb{C})$, the unit-norm group of the Lorentz rotors; the intersection is the spin rotations $\mathrm{SU}(2)$. The S-matrix's overall phase is the central $\mathrm{U}(1)$ and its spin part is a real unit quaternion.
 - *The Born rule for the process.* The transition probability is the normalised Hermitian form, read as $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},f}\tilde{\mathcal S}_{\Psi}\tilde{Ϛ}_{\Psi,i}\tilde{\mathcal S}_{\Psi}^{*})$, an element-level formula using only the informational sector.
-- *The generator's meaning.* When the one-mode S-matrix is generated by a Hermitian $\tilde H_\Psi \in \mathbb{B}_{\Psi}$, its quaternionic norm is $\exp(-2i\tau\,\mathrm{Sc}(\tilde H_\Psi)\frac{2\pi}{h})$: the norm measures the scalar part of the generator, and unitarity is independent of it.
+- *The generator's meaning.* When the one-mode S-matrix is generated by a Hermitian $\tilde H_\Psi \in \mathbb{B}_{\Psi}$, its quaternionic norm is $\exp(-2i\tau\,\mathrm{Sc}(\tilde H_\Psi)2\pi)$: the norm measures the scalar part of the generator, and unitarity is independent of it.
 - *The Cartan amplitude.* A star-unitary $\tilde{\mathcal S}_{\Psi}$ has $\tilde A_{\Phi}=e_t$: unitarity is the triviality of the amplitude. A truncation that is not star-unitary has $\tilde A_{\Phi}\neq e_t$, and the values of $\tilde A_{\Phi}$ are the absorption or gain factors.
 
 **What it only transcribes.**
@@ -329,7 +331,7 @@ $$
 whose quaternionic norm is the scalar phase $\exp(i(\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1}))$, generally not $1$. When the one-mode S-matrix is generated by a Hermitian $\tilde H_\Psi \in \mathbb{B}_{\Psi}$, $\tilde{\mathcal S}_{\Psi} = \exp(-i\theta_{\mathrm{evo}}\tilde H_\Psi)$ and
 
 $$
-\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural} = \exp\!\left(-2i\tau\,\mathrm{Sc}(\tilde H_\Psi)\frac{2\pi}{h}\right),
+\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural} = \exp\!\left(-2i\tau\,\mathrm{Sc}(\tilde H_\Psi)2\pi\right),
 $$
 
 so the quaternionic norm measures the scalar part of the generator while unitarity is independent of it. The transition probability is the Born rule applied to the star-unitary channel,
