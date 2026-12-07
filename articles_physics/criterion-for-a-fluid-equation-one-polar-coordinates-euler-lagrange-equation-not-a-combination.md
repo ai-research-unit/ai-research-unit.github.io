@@ -340,7 +340,7 @@ Third, the precise place where each claim can be attacked. The table of §*Which
 
 **Three objects are exactly the free ones.**
 
-- *The gradient energy.* $-\dfrac{hc}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath}\varrho)^{2}$, unchanged: it carries the amplitude, and the connection acts on the phase.
+- *The gradient energy.* $-\dfrac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath}\varrho)^{2}$, unchanged: it carries the amplitude, and the connection acts on the phase.
 - *The quantum potential and the quantum stress.* $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and its derivatives, and the identity $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_{\imath}Q_{\mathrm{qnt}}$ holds in the same letters.
 - *The right-hand side of the mass shell.* $-c^{2}-2Q_{\mathrm{qnt}}/m$ is the free display's; the coupling's only trace in the shell is that the velocity beside it is mechanical.
 

@@ -204,7 +204,7 @@ H=\sum_{\lambda}\int\frac{\mathrm d^{3}k}{(2\pi)^{3}2\omega_k}\,
 +\underbrace{\sum_\lambda\int\frac{\mathrm d^{3}k}{(2\pi)^{3}}\,\tfrac12\varepsilon_\lambda\omega_k}_{\text{the zero-point sum}},
 $$
 
-and the second term is formally $\sum\tfrac12h\nu$ per mode, with the timelike mode's sign negative. The corpus's
+and the second term is formally $\sum\tfrac12\nu$ per mode, with the timelike mode's sign negative. The corpus's
 normal ordering removes it, and the removal is a choice of the energy's zero and not a cancellation of a physical
 effect.
 

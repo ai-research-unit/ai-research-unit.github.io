@@ -37,11 +37,11 @@ the collective coordinate, and the sense in which the result is formal.
 
 ## The Parent's Map, Unchanged
 
-**The bracket to the commutator.** $\{f,g\}\to\frac{1}{i\hbar}[f,g]$, applied to the sixteen real components
+**The bracket to the commutator.** $\{f,g\}\to\frac{1}{i\frac{1}{2\pi}}[f,g]$, applied to the sixteen real components
 $s_{a}$ and their conjugates $\pi_{a}$:
 
 $$
-[s_{a}(\mathbf x,t),\pi_{b}(\mathbf y,t)]=i\hbar\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y).
+[s_{a}(\mathbf x,t),\pi_{b}(\mathbf y,t)]=i\frac{1}{2\pi}\,\delta_{ab}\,\delta^{3}(\mathbf x-\mathbf y).
 $$
 
 **The field to the operator.** Every carrier becomes an operator-valued distribution: the sixteen scalars, the

@@ -5,7 +5,7 @@
 
 **Claim.** The number of polarisations a field has is one integer, and that integer is a rank: left multiplication by $i\tilde\Upsilon_\Phi$ on the vector part has rank three off the light cone and rank two on it, so the count is a function of the frequency point rather than of the field — three off the cone, two on it, and nothing in between.
 
-**Symbols:** $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ the wave-number element with energy wave number $\nu_t^{\prime}=E/(hc)$ and spatial wave number $\vec\nu_\Phi$; $\Sigma_\Phi:=i\tilde\Upsilon_\Phi$ the normalised symbol, the physical symbol being $2\pi\Sigma_\Phi$; $\nu_\Phi=|\vec\nu_\Phi|$; $\vec u_\Phi=\vec\nu_\Phi/\nu_\Phi$ the propagation direction; $\varepsilon_{\mathrm{fop},\pm}$ the circular basis vectors; $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_t^{\prime2}+\nu_\Phi^2$ the quaternion norm, equal to $-\nu_m^2$ on the mass shell; $\nu_m=mc/h$; $\natural$ the quaternion conjugation.
+**Symbols:** $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ the wave-number element with energy wave number $\nu_t^{\prime}=E$ and spatial wave number $\vec\nu_\Phi$; $\Sigma_\Phi:=i\tilde\Upsilon_\Phi$ the normalised symbol, the physical symbol being $2\pi\Sigma_\Phi$; $\nu_\Phi=|\vec\nu_\Phi|$; $\vec u_\Phi=\vec\nu_\Phi/\nu_\Phi$ the propagation direction; $\varepsilon_{\mathrm{fop},\pm}$ the circular basis vectors; $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_t^{\prime2}+\nu_\Phi^2$ the quaternion norm, equal to $-\nu_m^2$ on the mass shell; $\nu_m=m$; $\natural$ the quaternion conjugation.
 
 ## The Load-Bearing Ideas
 
@@ -44,7 +44,7 @@ Off the cone the map is three in and four out, so rank three is the largest poss
 
 The first two rows were checked on one hundred random frequency points each, rank by singular value decomposition at a tolerance of $10^{-9}$ and cokernel dimension as $4-r$; the last two are exact. No intermediate rank occurs: over the hundred sample points of each forward kind the rank took exactly one value, so there is no third stratum between the cone and its complement — one branch crosses zero, and the rank drops by one.
 
-The domain is the forward cone: $\nu_t^{\prime}\ge0$ and $\nu_\Phi>0$, which is what $\nu_t^{\prime}=E/(hc)$ with $E>0$ and non-zero momentum give; neither restriction is cosmetic, since at negative energy the drop happens at $\nu_t^{\prime}=-\nu_\Phi$ with the other circular direction lost.
+The domain is the forward cone: $\nu_t^{\prime}\ge0$ and $\nu_\Phi>0$, which is what $\nu_t^{\prime}=E$ with $E>0$ and non-zero momentum give; neither restriction is cosmetic, since at negative energy the drop happens at $\nu_t^{\prime}=-\nu_\Phi$ with the other circular direction lost.
 
 ### 4. The eigenvalues carry the shell, and the conjugate kills the other direction
 

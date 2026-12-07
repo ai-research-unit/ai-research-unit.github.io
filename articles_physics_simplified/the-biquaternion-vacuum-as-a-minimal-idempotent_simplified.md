@@ -59,7 +59,7 @@ is the vacuum manifold, with three properties immediate from the definitions: th
 
 ### 6. The zero-point sum: the coefficient is $2$, not $4$
 
-Normal-ordering the four covariant polarisations leaves, per mode, $\sum_r\sigma_{{\mathrm{met}},r}\,\tfrac12 hf=-1+1+1+1=2$ halves — so the zero-point contribution is $hf$ per mode, and **the coefficient $2$ is the signature's trace**, not the polarisation count. **The divergence is a central scalar**, the same in every frame and independent of separation, so **a force (a derivative with respect to separation) cannot see it**: the parallel-plate Casimir force is finite, and the subtraction that makes it finite happens in the central direction. Discarding the constant is not throwing physics away — it is declining to count a property of the *state* (a c-number in a module) among the properties of the field.
+Normal-ordering the four covariant polarisations leaves, per mode, $\sum_r\sigma_{{\mathrm{met}},r}\,\tfrac12 f=-1+1+1+1=2$ halves — so the zero-point contribution is $f$ per mode, and **the coefficient $2$ is the signature's trace**, not the polarisation count. **The divergence is a central scalar**, the same in every frame and independent of separation, so **a force (a derivative with respect to separation) cannot see it**: the parallel-plate Casimir force is finite, and the subtraction that makes it finite happens in the central direction. Discarding the constant is not throwing physics away — it is declining to count a property of the *state* (a c-number in a module) among the properties of the field.
 
 ### 7. For a field the vacuum is not an element at all
 

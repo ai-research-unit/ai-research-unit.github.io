@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 1 sends $\varepsilon_{\mathrm{cls}}$ to zero and deletes the loop corrections to the curvature square's coefficients, but it cannot delete the vertices inside $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$. Expanding the square gives a kinetic term, a three-gluon vertex of order $g_s$ and a four-gluon vertex of order $g_s^2$, none of them carrying $\hbar$. So the classical limit of this density is self-coupled Yang–Mills, not Maxwell, and the gluon's charge under its own group is $C_A/C_F=9/4$ times the quark's.
+**Claim.** Corner 1 sends $\varepsilon_{\mathrm{cls}}$ to zero and deletes the loop corrections to the curvature square's coefficients, but it cannot delete the vertices inside $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$. Expanding the square gives a kinetic term, a three-gluon vertex of order $g_s$ and a four-gluon vertex of order $g_s^2$, none of them carrying $\frac{1}{2\pi}$. So the classical limit of this density is self-coupled Yang–Mills, not Maxwell, and the gluon's charge under its own group is $C_A/C_F=9/4$ times the quark's.
 
 $$
 \boxed{\;\mathcal L_{\text{tree}}
@@ -69,7 +69,7 @@ classical limit of QCD is interacting at leading order.
 
 ## Five-Sentence Summary
 
-1. The curvature square's vertices carry no $\hbar$, so the classical limit keeps a three-gluon and a four-gluon vertex.
+1. The curvature square's vertices carry no $\frac{1}{2\pi}$, so the classical limit keeps a three-gluon and a four-gluon vertex.
 2. Those vertices make the classical theory nonlinear, so superposition, plane waves and the Coulomb solution all fail.
 3. The gluon's charge under its own group exceeds the quark's by $C_A/C_F=9/4=2.25$.
 4. The corner therefore refuses the word Maxwell, a free Fock space, and the statement that the field carries no charge.
@@ -77,7 +77,7 @@ classical limit of QCD is interacting at leading order.
 
 ## One-Sentence Version
 
-The classical limit of this density keeps the three- and four-gluon vertices because they carry no $\hbar$, so it is a self-coupled Yang–Mills theory whose gluon charge exceeds the quark's by $9/4$, and it refuses every linear-theory statement including superposition and the Coulomb solution.
+The classical limit of this density keeps the three- and four-gluon vertices because they carry no $\frac{1}{2\pi}$, so it is a self-coupled Yang–Mills theory whose gluon charge exceeds the quark's by $9/4$, and it refuses every linear-theory statement including superposition and the Coulomb solution.
 
 ## What This Simplification Omits
 

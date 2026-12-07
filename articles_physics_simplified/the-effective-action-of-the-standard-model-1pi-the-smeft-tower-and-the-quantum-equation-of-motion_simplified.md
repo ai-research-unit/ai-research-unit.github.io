@@ -10,12 +10,12 @@
 ### 1. Two sums over one object, and neither orders the other
 
 $$
-\Gamma=\sum_{d\ge4}S^{(d)}\;+\;\frac{h}{2\pi}\Gamma_{1}+\cdots
+\Gamma=\sum_{d\ge4}S^{(d)}\;+\;\frac{1}{2\pi}\Gamma_{1}+\cdots
 $$
 
 $d$ and the loop order are independent labels. So the dimension-four truncation is not the classical limit, a dimension-six operator is not evidence of new physics at low energy, and the density is simultaneously the leading tower term and the zeroth loop term.
 
-Said as a sentence about the object: $\Gamma$ is one functional of one field, and the two sums are two ways of ordering its terms. The derivative series orders by dimension, because a local density has finitely many terms at each dimension; the loop series orders by $\frac{h}{2\pi}$, because the path integral's expansion is in $h$. A reader who reads $d$ as a proxy for the loop order will conclude that dimension six is one-loop, and it is neither.
+Said as a sentence about the object: $\Gamma$ is one functional of one field, and the two sums are two ways of ordering its terms. The derivative series orders by dimension, because a local density has finitely many terms at each dimension; the loop series orders by $\frac{1}{2\pi}$, because the path integral's expansion is in $h$. A reader who reads $d$ as a proxy for the loop order will conclude that dimension six is one-loop, and it is neither.
 
 ### 2. The effective potential and the vacuum
 

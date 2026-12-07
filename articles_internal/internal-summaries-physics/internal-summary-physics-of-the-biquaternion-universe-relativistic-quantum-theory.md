@@ -68,7 +68,7 @@ $$
 **The three wavenumbers.** One four-momentum, divided by $h$, gives three numbers:
 
 $$
-\tilde\Upsilon_\Phi=\frac{\tilde P_\Phi}{h}=i\,\nu_t^{\prime}\,e_t+\vec\nu_\Phi,\qquad \nu_t^{\prime}=\frac{E}{h c},\quad \vec\nu_\Phi=\frac{\vec p}{h},\quad \nu_m=\frac{mc}{h},
+\tilde\Upsilon_\Phi=\frac{\tilde P_\Phi}{h}=i\,\nu_t^{\prime}\,e_t+\vec\nu_\Phi,\qquad \nu_t^{\prime}=E,\quad \vec\nu_\Phi=\frac{\vec p}{h},\quad \nu_m=\frac{mc}{h},
 $$
 
 $$
@@ -281,7 +281,7 @@ The FW transformation is the unitary that removes $O$ order by order; in the alg
 **Zitterbewegung.** The velocity operator is $\pm c$ on the two branches, so the position has a drift and a trembling term:
 
 $$
-\boxed{\;\vec r(r'_t)=\vec r(0)+\frac{c^{2}\vec p}{H}r'_t-\frac{i h c}{4\pi H}\bigl(e^{2i\theta_{\mathrm{evo}}}-1\bigr)\vec A\;}
+\boxed{\;\vec r(r'_t)=\vec r(0)+\frac{c^{2}\vec p}{H}r'_t-\frac{i}{4\pi H}\bigl(e^{2i\theta_{\mathrm{evo}}}-1\bigr)\vec A\;}
 $$
 
 with $\theta_{\mathrm{evo}}=\mathrm{Sc}(\tilde H_\Psi)4\pi^{2} \,r'_t$ and $\vec A=\vec\alpha(0)-c\vec p/H$. Because $\{\alpha_k,H\}=2cp_k\,\mathrm{id}$, the velocity splits exactly into a drift and a trembling term, and the trembling frequency is $\frac{2\pi 2E}{h}$. The non-trivial point is that the frequency is twice the energy over $\frac{1}{2\pi}$: the interference is between the two branches.

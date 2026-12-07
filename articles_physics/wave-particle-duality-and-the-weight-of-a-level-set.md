@@ -283,7 +283,7 @@ The count is the level set plus the weight, and that is where the two arms meet.
 | $\mathcal{F}[\tilde F]$ | the transform of a field, written without a mark on the field |
 | $\tilde\Upsilon_{\Phi}$ | the wave-number element $i\,\nu_t^{\prime}e_t+\vec\nu_{\Phi}$ |
 | $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$ | its norm, $-\nu_t^{\prime\,2}+\nu_{\Phi}^{2}$, and $-\nu_m^{2}$ on shell |
-| $\nu_t^{\prime}$ | the energy wave number, $\frac{E}{h\,c}$ |
+| $\nu_t^{\prime}$ | the energy wave number, $E$ |
 | $\vec\nu_{\Phi}$, $\nu_{\Phi}$ | the momentum wave number and its modulus |
 | $\nu_m$ | the mass wave number, $\nu_m$ |
 | $\kappa$ | a value of the energy wave number; a constant, not a variable |

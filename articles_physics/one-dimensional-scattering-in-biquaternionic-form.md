@@ -10,7 +10,7 @@ One-dimensional scattering is the simplest problem in which a quantum system mee
 The biquaternion content is again a consequence of centrality. For an external potential $V(x)$ the Hamiltonian is
 
 $$
-H = \left[-\frac{hc}{8\pi^{2}\nu_m}\partial^2/\partial R_x^2 + V(r_x)\right]e_t \in  \mathbb{B}_{C},
+H = \left[-\frac{1}{8\pi^{2}\nu_m}\partial^2/\partial R_x^2 + V(r_x)\right]e_t \in  \mathbb{B}_{C},
 $$
 
 Here $\nu_m=\frac{mc}{h}$ is the mass wave number, the inverse of the mass length.
@@ -30,13 +30,13 @@ For a particle of mass $m$ in a real potential $V(x)$, the stationary equation i
 $$
 H\,\tilde{Ξ} = E\,\tilde{Ξ},
 \qquad
-H = \left[-\frac{hc}{8\pi^{2}\nu_m}\frac{d^2}{dx^2} + V(r_x)\right]e_t = h_t(r_x)\,e_t,
+H = \left[-\frac{1}{8\pi^{2}\nu_m}\frac{d^2}{dx^2} + V(r_x)\right]e_t = h_t(r_x)\,e_t,
 $$
 
 with $\tilde{Ξ}$ a field taking values in the state module $\mathbb{B}\tilde\Pi_{\mathrm{id}}$. Since $H$ is central, the equation is componentwise the scalar equation
 
 $$
--\frac{hc}{8\pi^{2}\nu_m}\frac{d^2\xi_{\mathrm{scl}}}{dx^2}(x) + V(x)\xi_{\mathrm{scl}}(x) = E\,\xi_{\mathrm{scl}}(x)
+-\frac{1}{8\pi^{2}\nu_m}\frac{d^2\xi_{\mathrm{scl}}}{dx^2}(x) + V(x)\xi_{\mathrm{scl}}(x) = E\,\xi_{\mathrm{scl}}(x)
 $$
 
 for the scalar envelope $\xi_{\mathrm{scl}}$, and every solution has the form $\tilde{Ξ} = \xi_{\mathrm{scl}}\,\xi$ with $\xi$ a constant module element, or more generally a finite sum of such terms. The potential does not mix the components; the module factor is a fixed vector in $\mathbb{C}^2$ throughout.
@@ -353,7 +353,7 @@ $$
 and the scattering is invariant under the module's transformations. The amplitudes $r,r_2,t,t_2$ are scalar functions of $\nu_{\Phi}$; the reflection and transmission phases are central; the Wigner time delay
 
 $$
-\tau_W =\frac{h}{2\pi E}\arg t(E)
+\tau_W =\frac{1}{2\pi E}\arg t(E)
 $$
 
 is a scalar. In the same way that the free propagator is central and the free module factor is frozen, the scattering matrix is central and the module is scattered trivially. The whole dynamical content of one-dimensional scattering in this framework is the scalar envelope's matching problem.
@@ -428,7 +428,7 @@ so the phase runs from $\pi/2$ at threshold to zero at infinite energy, a change
 
 ## Summary
 
-The one-dimensional biquaternion Schrödinger equation with a real potential is $(-\frac{hc}{8\pi^{2}\nu_m}\partial^2/\partial R_x^2 + V(r_x))e_t\,\tilde{Ξ} = E\tilde{Ξ}$. The Hamiltonian is central, so the equation reduces to a scalar equation for the envelope, $\tilde{Ξ} = \xi_{\mathrm{scl}}\xi$ with $\xi$ a constant module element, and no potential treated here acts on the module.
+The one-dimensional biquaternion Schrödinger equation with a real potential is $(-\frac{1}{8\pi^{2}\nu_m}\partial^2/\partial R_x^2 + V(r_x))e_t\,\tilde{Ξ} = E\tilde{Ξ}$. The Hamiltonian is central, so the equation reduces to a scalar equation for the envelope, $\tilde{Ξ} = \xi_{\mathrm{scl}}\xi$ with $\xi$ a constant module element, and no potential treated here acts on the module.
 
 The current is $J =\frac{c}{4\pi i\nu_m}2\,\mathrm{Sc}(\tilde{Ξ}^{\dagger}\frac{d\tilde{Ξ}}{dx} - \left(\frac{d\tilde{Ξ}}{dx}\right)^\dagger\tilde{Ξ})$, which for a superposition $A\exp(ikx)+B\exp(-ikx)$ reduces to $J = c\,\nu_{\Phi}/\nu_m(|A|^2-|B|^2)$: the oscillatory interference terms contribute nothing to the imaginary part. Flux conservation across the scattering region is $|A|^2+|D|^2 = |B|^2+|C|^2$, which is exactly the unitarity $S^{*} S = I_2$, and which for incidence from the left is $R+T=1$.
 
@@ -446,7 +446,7 @@ The biquaternion content is that the potential couples only to the scalar slot, 
 | $\mathbb{B}_{C}$ | Centre; the Hamiltonian multiplies $e_t$ |
 | $\mathbb{B}_{\Psi}$, $\mathbb{B}_{\Phi}$ | Hermitian and anti-Hermitian sectors |
 | $\mathbb{B}\tilde\Pi_{\mathrm{id}}\cong \mathbb{C}^2$ | State module |
-| $H = [-\frac{hc}{8\pi^{2}\nu_m}\partial^2/\partial R_x^2 + V(r_x)]e_t$ | Central Hamiltonian |
+| $H = [-\frac{1}{8\pi^{2}\nu_m}\partial^2/\partial R_x^2 + V(r_x)]e_t$ | Central Hamiltonian |
 | $\tilde{Ξ} = \xi_{\mathrm{scl}}\,\xi$ | Factorised stationary state |
 | $\nu_{\Phi,j} = \frac{\sqrt{2m(E-V_j)}}{h}$ | Wave vector in region $j$; imaginary when $E<V_j$ |
 | $\nu_{\Phi,\mathrm{ev},j} = \frac{\sqrt{2m(V_j-E)}}{h}$ | Decay constant in a forbidden region |

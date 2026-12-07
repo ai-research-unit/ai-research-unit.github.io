@@ -3,17 +3,17 @@
 ----> <a href="../articles_physics/the-higgs-mechanism-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The connection mass is not written by hand but produced by the scalar's invariant kinetic term: at a constant vacuum $\langle\tilde{\Xi}\rangle=\langle\xi\rangle e_t$ the covariant derivative is proportional to the connection, $D_\imath\tilde{\Xi}|_{\langle\tilde{\Xi}\rangle}=\frac{2\pi iQ}{h}A_\imath\langle\tilde{\Xi}\rangle$, so the quadratic kinetic term becomes quadratic in the connection and $M_A=\frac{2\pi Qv}{h}$.
+**Claim.** The connection mass is not written by hand but produced by the scalar's invariant kinetic term: at a constant vacuum $\langle\tilde{\Xi}\rangle=\langle\xi\rangle e_t$ the covariant derivative is proportional to the connection, $D_\imath\tilde{\Xi}|_{\langle\tilde{\Xi}\rangle}=2\pi\,iQA_\imath\langle\tilde{\Xi}\rangle$, so the quadratic kinetic term becomes quadratic in the connection and $M_A=2\pi\,Qv$.
 
-**Symbols:** $\tilde{\Xi}=\xi e_t\in\mathbb{B}_C$ the complex central scalar with $\xi\in\mathbb{C}$; $Q$ the charge; $h$ the constant carried by the units; $\Gamma$ the real local parameter with $\theta_{\mathrm{cph}}=Q\frac{2\pi\Gamma}{h}$ the connection angle; $A_\imath$ the abelian connection with $\tilde{A}_{\Phi,2}=\tilde{A}_{\Phi}-\tilde{\nabla}_\Phi\Gamma$; $v$ the vacuum value; $\beta>0$ the quartic coupling; $h(\tilde{Q})$ the radial fluctuation; $\vartheta_{\mathrm{fld}}$ the angular fluctuation with $\theta_{\mathrm{gld}}=\vartheta_{\mathrm{fld}}/v$.
+**Symbols:** $\tilde{\Xi}=\xi e_t\in\mathbb{B}_C$ the complex central scalar with $\xi\in\mathbb{C}$; $Q$ the charge; $h$ the constant carried by the units; $\Gamma$ the real local parameter with $\theta_{\mathrm{cph}}=Q2\pi\Gamma$ the connection angle; $A_\imath$ the abelian connection with $\tilde{A}_{\Phi,2}=\tilde{A}_{\Phi}-\tilde{\nabla}_\Phi\Gamma$; $v$ the vacuum value; $\beta>0$ the quartic coupling; $h(\tilde{Q})$ the radial fluctuation; $\vartheta_{\mathrm{fld}}$ the angular fluctuation with $\theta_{\mathrm{gld}}=\vartheta_{\mathrm{fld}}/v$.
 
-The covariant derivative is $D_\imath=\partial/\partial R_\imath+\frac{2\pi iQ}{h}A_\imath$.
+The covariant derivative is $D_\imath=\partial/\partial R_\imath+2\pi\,iQA_\imath$.
 
 ## The Load-Bearing Ideas
 
 ### 1. The abelian case is the clean one because the connection is central
 
-The connection coefficients $A_\imath$ are complex scalars and therefore central, so left and right multiplication by them agree; acting on $\tilde{\Xi}=\xi e_t$, the connection term stays proportional to $e_t$: $D_\imath\tilde{\Xi}=(\partial_\imath\xi+\frac{2\pi iQ}{h}A_\imath\xi)e_t=(D_\imath\xi)e_t$.
+The connection coefficients $A_\imath$ are complex scalars and therefore central, so left and right multiplication by them agree; acting on $\tilde{\Xi}=\xi e_t$, the connection term stays proportional to $e_t$: $D_\imath\tilde{\Xi}=(\partial_\imath\xi+2\pi\,iQA_\imath\xi)e_t=(D_\imath\xi)e_t$.
 
 The covariant derivative of the scalar is again a scalar, acquiring no components along $\vec e_x,\vec e_y,\vec e_z$ — exactly the property that fails in the non-abelian case, where the connection does not commute with the field and $D_\imath\tilde{\Xi}$ acquires directions the field did not have. That is the reason the abelian mechanism closes here and the non-abelian one does not.
 
@@ -29,12 +29,12 @@ Before any connection is considered, the scalar alone contributes $2$ real degre
 
 Under $\tilde{A}_{\Phi,2}=\tilde{A}_{\Phi}-\tilde{\nabla}_\Phi\Gamma$ the combination $\langle\tilde{A}_\Phi\rangle$ does not return to itself in general, so $m^2\sum_\imath A_\imath A_\imath$ is exactly the term the symmetry forbids, and the mechanism must generate it from something invariant. The invariant object available is the scalar's kinetic term.
 
-At $\xi=v/\sqrt2$ the ordinary derivative vanishes and only the connection term survives: $D_\imath\xi|_{\mathrm{vac}}=\frac{2\pi iQ}{h}A_\imath\frac{v}{\sqrt2}$ — the covariant derivative is proportional to the connection once the scalar is frozen.
+At $\xi=v/\sqrt2$ the ordinary derivative vanishes and only the connection term survives: $D_\imath\xi|_{\mathrm{vac}}=2\pi\,iQA_\imath\frac{v}{\sqrt2}$ — the covariant derivative is proportional to the connection once the scalar is frozen.
 
 Inserting this in $-\sum_{\imath,\jmath}g_{\imath\jmath}(D_\imath\xi)^*(D_\jmath\xi)$ gives $-\frac{Q^2v^2}{2h^2/4\pi^2}\sum_{\imath,\jmath}g_{\imath\jmath}A_\imath^*A_\jmath$, and with the biquaternion norm $\sum_{\imath,\jmath}g_{\imath\jmath}A_\imath^*A_\jmath=\mathrm{Sc}(\tilde{A}_\Phi^{\natural}\tilde{A}_\Phi)$ (whose $A_0$ is imaginary, so $A_0^2=-|A_0|^2$) a Proca mass term whose comparison with $-\tfrac12M_A^2\mathrm{Sc}(\tilde{A}_\Phi^{\natural}\tilde{A}_\Phi)$ gives
 
 $$
-M_A^2=\frac{(2\pi)^2Q^2v^2}{h^2},\qquad\text{i.e.}\qquad M_A=\frac{2\pi Qv}{h}.
+M_A^2=(2\pi)^2Q^2v^2,\qquad\text{i.e.}\qquad M_A=2\pi\,Qv.
 $$
 
 Three traps avoided: the mass came from the kinetic term, with the potential used only to supply $v$ — its curvature gives the scalar mass $m_h^2=2\beta v^2$ and $M_A$ involves $\beta$ not at all; no connection mass term was written by hand; and the kinetic term itself remains invariant, since $D_\imath\xi\mapsto e^{i\theta_{\mathrm{cph}}}D_\imath\xi$ and $|e^{i\theta_{\mathrm{cph}}}|^2=1$.
@@ -43,9 +43,9 @@ In the $ir'_t$ form the same result reads $-\sum_{\imath,\jmath}g_{\imath\jmath}
 
 ### 4. The phase is a redundant direction, and the count balances
 
-Choosing $\Gamma(\tilde{Q})=-\frac{h}{2\pi Qv}\vartheta_{\mathrm{fld}}(\tilde{Q})$ gives $\xi\mapsto e^{-i\theta_{\mathrm{gld}}}\xi=\frac{1}{\sqrt2}(v+h)$, real: the angular field is removed, and this choice is the unitary fixing condition for the abelian model, leaving the single real field $h$ with $m_h^2=2\beta v^2$.
+Choosing $\Gamma(\tilde{Q})=-\frac{1}{2\pi Qv}\vartheta_{\mathrm{fld}}(\tilde{Q})$ gives $\xi\mapsto e^{-i\theta_{\mathrm{gld}}}\xi=\frac{1}{\sqrt2}(v+h)$, real: the angular field is removed, and this choice is the unitary fixing condition for the abelian model, leaving the single real field $h$ with $m_h^2=2\beta v^2$.
 
-The phase does not disappear; the same transformation shifts the connection, $A_{2,\imath}=A_\imath+\frac{h}{2\pi Qv}\partial_\imath\vartheta_{\mathrm{fld}}$, so the invariant combination depends on $A_\imath$ plus that gradient — what the connection gained as a mass is exactly the longitudinal component it lacked as a massless field.
+The phase does not disappear; the same transformation shifts the connection, $A_{2,\imath}=A_\imath+\frac{1}{2\pi Qv}\partial_\imath\vartheta_{\mathrm{fld}}$, so the invariant combination depends on $A_\imath$ plus that gradient — what the connection gained as a mass is exactly the longitudinal component it lacked as a massless field.
 
 The count in four dimensions: before, the complex scalar has $2$ real massless components and the massless connection has $4$ field components with local invariance removing $2$, leaving $2$ transverse polarisations — total $2+2=4$. After, the scalar has $1$ physical component and the massive connection has $3$ polarisations — total $1+3=4$. It balances only because the connection gained one polarisation and the scalar lost one mode: the two events are the same event, and the number of would-be Goldstones equals the number of broken generators, here $1$.
 

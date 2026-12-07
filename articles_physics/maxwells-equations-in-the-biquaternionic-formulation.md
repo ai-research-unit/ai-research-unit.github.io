@@ -428,7 +428,7 @@ The scalar field $S$ has no independent physical meaning. It is an artifact of t
 
 $$
 4\pi^{2}\nu_{\Phi}^{2}=\alpha^{2},\qquad
-\alpha=-\Bigl(\frac{iE}{hc}\vec e_x+\vec e_y\,2\pi\nu_m\Bigr),\qquad
+\alpha=-\Bigl(iE\vec e_x+\vec e_y\,2\pi\nu_m\Bigr),\qquad
 \alpha^{2}=\frac{(2\pi)^{2}E^{2}}{h^{2}c^{2}}-4\pi^{2}\nu_m^{2},
 $$
 

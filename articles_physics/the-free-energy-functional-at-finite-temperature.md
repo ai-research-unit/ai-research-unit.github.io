@@ -146,7 +146,7 @@ It comes in two faces, imaginary time for the equilibrium potential and the clos
 | $V_{\mathrm{eff}}=V_0+\tfrac12\mathrm{STr}\log\,K$ | The one-loop effective potential; $K$ the fluctuation operator |
 | $\mathrm{STr}$ | The supertrace, the corpus's scalar part at $2\times2$ |
 | $p_{\mathrm{th}},p_{\mathrm{qnt}}$ | The thermal and quantum parts of the pressure, the zeroth and second orders of the expansion |
-| $\beta=\frac{h}{2\pi k_BT}$ | The thermal period; the circumference of the imaginary-time circle |
+| $\beta=\frac{1}{2\pi k_BT}$ | The thermal period; the circumference of the imaginary-time circle |
 
 ## Further Reading
 

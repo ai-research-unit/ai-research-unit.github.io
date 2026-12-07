@@ -11,7 +11,7 @@
 
 ### 1. The standard solution
 
-The state is $\lvert+x\rangle=\frac{1}{\sqrt2}\begin{pmatrix}1\\1\end{pmatrix}$; the Hamiltonian is $H=-\vec\mu\cdot\vec B=-\gamma B_0S_z=-\frac{hf_{\mathrm{frq},L}}{2}\sigma_3$. The evolution operator is $T(r'_t)=\exp(-i\theta_{\mathrm{evo}}\sigma_3/2)=\exp(i\omega_L r'_t\sigma_3/(2c))=\operatorname{diag}(e^{i\theta_{\mathrm{spp}}},e^{-i\theta_{\mathrm{spp}}})$, so the evolved state is $\frac{1}{\sqrt2}(e^{i\theta_{\mathrm{spp}}},e^{-i\theta_{\mathrm{spp}}})$. The matrix element $\langle\sigma_1\rangle=\frac12(e^{-i\theta_{\mathrm{pwt}}}+e^{i\theta_{\mathrm{pwt}}})$ gives $\langle S_x\rangle(r'_t)=\frac{1}{4\pi}\cos(\omega_L r'_t/c)$. The angles are real and dimensionless because a real frequency times a real interval over $c$ is a number; the half-angle $\theta_{\mathrm{spp}}$ is the angle the spinor carries.
+The state is $\lvert+x\rangle=\frac{1}{\sqrt2}\begin{pmatrix}1\\1\end{pmatrix}$; the Hamiltonian is $H=-\vec\mu\cdot\vec B=-\gamma B_0S_z=-\frac{f_{\mathrm{frq},L}}{2}\sigma_3$. The evolution operator is $T(r'_t)=\exp(-i\theta_{\mathrm{evo}}\sigma_3/2)=\exp(i\omega_L r'_t\sigma_3/(2c))=\operatorname{diag}(e^{i\theta_{\mathrm{spp}}},e^{-i\theta_{\mathrm{spp}}})$, so the evolved state is $\frac{1}{\sqrt2}(e^{i\theta_{\mathrm{spp}}},e^{-i\theta_{\mathrm{spp}}})$. The matrix element $\langle\sigma_1\rangle=\frac12(e^{-i\theta_{\mathrm{pwt}}}+e^{i\theta_{\mathrm{pwt}}})$ gives $\langle S_x\rangle(r'_t)=\frac{1}{4\pi}\cos(\omega_L r'_t/c)$. The angles are real and dimensionless because a real frequency times a real interval over $c$ is a number; the half-angle $\theta_{\mathrm{spp}}$ is the angle the spinor carries.
 
 ### 2. The biquaternion solution: Hamiltonian, rotor, conjugation
 

@@ -167,7 +167,7 @@ Off the cone the rank is three. The map is three in and four out, so rank three 
 
 **On the cone the rank is two.** The first eigenvalue vanishes, so $\varepsilon_{\mathrm{fop},+}$ joins the kernel, the rank falls by one and the cokernel becomes two-dimensional. The second eigenvalue is $-2\nu_{\Phi}$, non-zero at every non-zero wave number, so $\varepsilon_{\mathrm{fop},-}$ is never annihilated.
 
-The domain is the forward cone. The count is stated for $\nu_t^{\prime}\ge0$ and $\nu_{\Phi}>0$, which is what $\nu_t^{\prime}=\frac{E}{h\,c}$ with $E>0$ and a non-zero momentum give. Neither restriction is cosmetic. At negative energy the drop does not disappear but moves: at $\nu_t^{\prime}=-\nu_{\Phi}$ the branch that vanishes is $\varepsilon_{\mathrm{fop},-}$, and $\varepsilon_{\mathrm{fop},+}$ is scaled by $+2\nu_{\Phi}$, so the mirror statement of §*The conjugate symbol kills the other direction* holds with the two circular labels exchanged. At $\vec\nu_{\Phi}=0$ the unit direction $\vec u_\Phi$ does not exist and the circular basis is undefined; there the symbol is the central scalar $i \nu_t^{\prime}e_t$, of rank three on the vector part for $\nu_t^{\prime}\ne0$ and of rank zero at the origin, where both eigenvalues vanish at once.
+The domain is the forward cone. The count is stated for $\nu_t^{\prime}\ge0$ and $\nu_{\Phi}>0$, which is what $\nu_t^{\prime}=E$ with $E>0$ and a non-zero momentum give. Neither restriction is cosmetic. At negative energy the drop does not disappear but moves: at $\nu_t^{\prime}=-\nu_{\Phi}$ the branch that vanishes is $\varepsilon_{\mathrm{fop},-}$, and $\varepsilon_{\mathrm{fop},+}$ is scaled by $+2\nu_{\Phi}$, so the mirror statement of §*The conjugate symbol kills the other direction* holds with the two circular labels exchanged. At $\vec\nu_{\Phi}=0$ the unit direction $\vec u_\Phi$ does not exist and the circular basis is undefined; there the symbol is the central scalar $i \nu_t^{\prime}e_t$, of rank three on the vector part for $\nu_t^{\prime}\ne0$ and of rank zero at the origin, where both eigenvalues vanish at once.
 
 The four rows, in one table. The first two were checked on one hundred random frequency points each, with the rank taken by singular value decomposition at a tolerance of $10^{-9}$ and the cokernel dimension taken as $4-r$. The last two are exact: the negative cone is the positive cone with $\nu_t^{\prime}$ reflected, and the origin is a zero map.
 
@@ -325,7 +325,7 @@ What is not derived. Local invariance, the value of a mass, the mechanism of the
 | $\tilde\Upsilon_{\Phi}$ | the wave-number element $i\,\nu_t^{\prime}e_t+\vec\nu_{\Phi}$ |
 | $\tilde\Upsilon_{\Phi}^{\natural}$ | its quaternion conjugate $i\,\nu_t^{\prime}e_t-\vec\nu_{\Phi}$ |
 | $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$ | the central quaternion norm, $-\nu_t^{\prime\,2}+\nu_{\Phi}^{2}$, equal to $-\nu_m^{2}$ on shell |
-| $\nu_t^{\prime}$ | the energy wave number, $\frac{E}{h\,c}=\omega/(2\pi c)$ |
+| $\nu_t^{\prime}$ | the energy wave number, $E=\omega/(2\pi c)$ |
 | $\nu_{\Phi}$ | the modulus of the momentum wave number, $\frac{\lvert\vec p\rvert}{h}$ |
 | $\nu_m$ | the mass wave number, $\nu_m$ |
 | $\vec u_\Phi$ | the unit propagation direction, $\vec\nu_{\Phi}/\nu_{\Phi}$ |

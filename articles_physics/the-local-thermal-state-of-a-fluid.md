@@ -155,7 +155,7 @@ $$
 
 the first being Euler's relation and the second Gibbs–Duhem's. Both are quoted; both are standard; and both are the local statement, in the sense that every symbol carries an $x$ that is suppressed for readability.
 
-Since $\beta(x)=A/T(x)$ with $A=\frac{h}{2\pi k_B}$ a constant, $dT=-(T/\beta)\,d\beta$, so the Gibbs–Duhem relation reads in the corpus's variable as
+Since $\beta(x)=A/T(x)$ with $A=\frac{1}{2\pi k_B}$ a constant, $dT=-(T/\beta)\,d\beta$, so the Gibbs–Duhem relation reads in the corpus's variable as
 
 $$
 \frac{\partial p_{\mathrm{th}}}{\partial\beta}=-\frac{\beta}{T}\,s_{\mathrm{ent}}
@@ -196,8 +196,8 @@ With
 
 $$
 p_{\mathrm{qnt}}=\rho_{\mathrm{num}}\,Q_{\mathrm{qnt}}
-=-\frac{hc}{16\pi^{2}\nu_m}\Box_\Phi\rho_{\mathrm{num}}
-+\frac{hc}{32\pi^{2}\nu_m}\frac{\partial_{\imath}\rho_{\mathrm{num}}\,\partial_{\imath}\rho_{\mathrm{num}}}{\rho_{\mathrm{num}}},
+=-\frac{1}{16\pi^{2}\nu_m}\Box_\Phi\rho_{\mathrm{num}}
++\frac{1}{32\pi^{2}\nu_m}\frac{\partial_{\imath}\rho_{\mathrm{num}}\,\partial_{\imath}\rho_{\mathrm{num}}}{\rho_{\mathrm{num}}},
 $$
 
 with $Q_{\mathrm{qnt}}$ the quantum potential and its minus sign, the pressure at an event depends on the second derivative of the density at that event. A second derivative is a property of the neighbourhood, so $p_{\mathrm{qnt}}$ is not a function of the local data in the sense of requirement 1; it is a functional of the density field's germ at the event.
@@ -234,7 +234,7 @@ The three requirements are stated in a form that can be checked on any candidate
 
 ## Summary
 
-The local thermal state of the fluid is the triple $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ at the pointwise period $\beta(x)=\frac{h}{2\pi k_BT(x)}$, with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, and $\tilde V_\Phi=\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$, every component written with a low index and never raised. The temperature is a field at each event — a pointwise period, not a pointwise metric — and the article uses the gate article's verdict without reopening it.
+The local thermal state of the fluid is the triple $\bigl(\rho_{\mathrm{num}}(x),p_{\mathrm{th}}(x),\tilde V_\Phi(x)\bigr)$ at the pointwise period $\beta(x)=\frac{1}{2\pi k_BT(x)}$, with $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$, $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$, and $\tilde V_\Phi=\tilde P_\Phi/m$, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$, every component written with a low index and never raised. The temperature is a field at each event — a pointwise period, not a pointwise metric — and the article uses the gate article's verdict without reopening it.
 
 The flow's gradient decomposes into $\theta=\partial_{\imath} v_{\Phi,\imath}$, $\omega_{\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ and $a_{\Phi,\jmath}=v_{\Phi,\imath}\partial_{\imath} v_{\Phi,\jmath}$; the rigidity condition $\partial_{\imath} v_{\Phi,\jmath}+\partial_{\jmath} v_{\Phi,\imath}=0$ makes the first two vanish and leaves the vorticity free, so rigid flows may rotate.
 
@@ -252,7 +252,7 @@ The quantum part violates determinacy at second order: $p_{\mathrm{qnt}}=\rho_{\
 | $p_{\mathrm{th}}$ | Thermal pressure |
 | $p_{\mathrm{qnt}}$ | Quantum part of the pressure |
 | $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$ | Effective pressure |
-| $Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$ | Quantum potential, with the minus sign |
+| $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\Box_\Phi\lVert\tilde\Xi\rVert/\lVert\tilde\Xi\rVert$ | Quantum potential, with the minus sign |
 | $w_{\mathrm{fl}}$ | Energy density |
 | $s_{\mathrm{ent}}$ | Entropy density |
 | $n_{\mathrm{num}}$ | Number density |

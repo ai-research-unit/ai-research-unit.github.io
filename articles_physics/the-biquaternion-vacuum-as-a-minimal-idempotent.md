@@ -250,13 +250,13 @@ the fluid-physics block.
 
 ## The Zero-Point Sum, and Why Its Coefficient Is $2$ and Not $4$
 
-**The vacuum's energy is the place where the metric's signature becomes a number, and the number is not the one a naive count gives.** Expanding the free potential in the four covariant polarisations and normal-ordering, the constant discarded per mode is $\sum_r\sigma_{\mathrm{met},r}\,\tfrac12 hf_{\mathrm{frq},k}$, and
+**The vacuum's energy is the place where the metric's signature becomes a number, and the number is not the one a naive count gives.** Expanding the free potential in the four covariant polarisations and normal-ordering, the constant discarded per mode is $\sum_r\sigma_{\mathrm{met},r}\,\tfrac12 f_{\mathrm{frq},k}$, and
 
 $$
 \sum_{r=0}^{3}\sigma_{\mathrm{met},r}=-1+1+1+1=2 ,
 $$
 
-so the zero-point contribution is $hf_{\mathrm{frq},k}$ per mode and not $2hf_{\mathrm{frq},k}$. **The four polarisations do not contribute four half-quanta: the negative-metric one cancels one of the positive ones**, and the coefficient $2$ is the signature's trace.
+so the zero-point contribution is $f_{\mathrm{frq},k}$ per mode and not $2f_{\mathrm{frq},k}$. **The four polarisations do not contribute four half-quanta: the negative-metric one cancels one of the positive ones**, and the coefficient $2$ is the signature's trace.
 
 **What that buys is the Casimir subtraction, stated as a statement about type.** The zero-point sum diverges, and the divergence is a **central scalar**: it is the trace part, the same in every frame and independent of the separation of any two boundaries. **A force is a derivative with respect to separation, so a central constant cannot contribute to it** — which is why the parallel-plate force is finite and why the subtraction that makes it finite is a subtraction in the central direction rather than a cancellation of two large numbers that happen to be equal.
 

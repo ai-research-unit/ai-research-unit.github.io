@@ -5,7 +5,7 @@
 
 ## Introduction
 
-The Higgs mechanism is the statement that a local symmetry which is exact in the action can be hidden by the vacuum, and that the hiding is not free. The scalar acquires a vacuum expectation value $\langle|\xi|\rangle = v/\sqrt{2}$; the would-be Goldstone mode of the scalar, which the vacuum makes massless, is absorbed into the connection as its longitudinal polarization; and the connection acquires the mass $M_A =\frac{2\pi ϙ\,v}{h}$. The two events are one event, and the degree-of-freedom count records it: the symmetric phase has $2$ real scalar degrees of freedom and $2$ transverse longitudinal polarisations, the broken phase has $1$ real scalar and $3$ longitudinal polarisations, and $2+2 = 1+3$.
+The Higgs mechanism is the statement that a local symmetry which is exact in the action can be hidden by the vacuum, and that the hiding is not free. The scalar acquires a vacuum expectation value $\langle|\xi|\rangle = v/\sqrt{2}$; the would-be Goldstone mode of the scalar, which the vacuum makes massless, is absorbed into the connection as its longitudinal polarization; and the connection acquires the mass $M_A =2\pi\,ϙ\,v$. The two events are one event, and the degree-of-freedom count records it: the symmetric phase has $2$ real scalar degrees of freedom and $2$ transverse longitudinal polarisations, the broken phase has $1$ real scalar and $3$ longitudinal polarisations, and $2+2 = 1+3$.
 
 This article reads that mechanism information-theoretically. The word the title uses is **erasure**, and the article's central claim is that the word is exact in one sense and misleading in another, with the distinction being the whole content.
 
@@ -107,7 +107,7 @@ The important point for the erasure interpretation is that the flat direction is
 The elimination of the phase is an explicit local transformation. With the parametrization above, choose
 
 $$
-\Gamma(\tilde{Q}) = -\,\frac{h}{2\pi ϙ\,v}\,\vartheta_{\mathrm{fld}}(\tilde{Q}),
+\Gamma(\tilde{Q}) = -\,\frac{1}{2\pi ϙ\,v}\,\vartheta_{\mathrm{fld}}(\tilde{Q}),
 $$
 
 so that the covariant phase factor is $\exp(i\theta_{\mathrm{cph}}) = \exp(-i\theta_{\mathrm{gld}})$ and
@@ -116,7 +116,7 @@ $$
 \xi \;\longmapsto\; \exp(i\theta_{\mathrm{cph}})\xi = \tfrac{1}{\sqrt{2}}(v+h)\exp(i\theta_{\mathrm{gld}})\exp(-i\theta_{\mathrm{gld}}) = \tfrac{1}{\sqrt{2}}(v+h),
 $$
 
-Here $\theta_{\mathrm{cph}}:=ϙ\,\frac{2\pi \Gamma}{h}$ is the connection angle: the charge $ϙ$ and the phase function $\Gamma$ are real, so the exponent is $i$ times a real number and the link is a phase of modulus one.
+Here $\theta_{\mathrm{cph}}:=ϙ\,2\pi\Gamma$ is the connection angle: the charge $ϙ$ and the phase function $\Gamma$ are real, so the exponent is $i$ times a real number and the link is a phase of modulus one.
 
 real. This is the **unitary fixing condition** of the abelian model. In it the scalar is a single real field $h$, and the angular field $\vartheta_{\mathrm{fld}}$ has been removed from the scalar. The removal is effected entirely by a local transformation, which is what makes the erased object a redundant label: it is the coordinate along the orbit of the vacuum, and the orbit's information content was fixed in the companion article to be nil.
 
@@ -125,13 +125,13 @@ real. This is the **unitary fixing condition** of the abelian model. In it the s
 The same local transformation shifts the connection,
 
 $$
-A_{2,\imath} = A_{\imath} - \partial/\partial R_{\imath}\,\Gamma = A_{\imath} +\frac{h}{2\pi ϙ\,v}\,\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}} ,
+A_{2,\imath} = A_{\imath} - \partial/\partial R_{\imath}\,\Gamma = A_{\imath} +\frac{1}{2\pi ϙ\,v}\,\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}} ,
 $$
 
 so that the combination
 
 $$
-\mathcal{A}_{\imath} := A_{\imath} +\frac{h}{2\pi ϙ\,v}\,\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}
+\mathcal{A}_{\imath} := A_{\imath} +\frac{1}{2\pi ϙ\,v}\,\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}
 $$
 
 is invariant, and the mass term of the next section depends on it rather than on $A_{\imath}$ alone. The two terms are not separately physical. What appears as the removal of one field and the shift of another is a single local transformation; the erasure of $\vartheta_{\mathrm{fld}}$ and the modification of $A_{\imath}$ are the same operation seen from the two ends.
@@ -156,7 +156,7 @@ The balance $2+2 = 1+3$ is the conservation statement. One scalar mode ceased to
 The physical content of the relocation is the mass, and its derivation is the derivation of a record. At the constant vacuum $\xi = v/\sqrt{2}$ — that is, in the unitary fixing condition of the previous section, in which $\mathcal{A}_{\imath} = A_{\imath}$ — the ordinary derivative vanishes and the covariant derivative is proportional to the connection,
 
 $$
-D_{\imath}\xi\Big|_{\mathrm{vac}} =\frac{2\pi i\,ϙ}{h}A_{\imath}\frac{v}{\sqrt{2}},
+D_{\imath}\xi\Big|_{\mathrm{vac}} =2\pi\,i\,ϙA_{\imath}\frac{v}{\sqrt{2}},
 $$
 
 so the invariant kinetic term becomes a quadratic form in the connection,
@@ -170,12 +170,12 @@ $$
 the last step using the material-sector reality condition $\tilde{A}_{\Phi}\in\mathbb{B}_{\Phi}$, which makes $\sum_{\imath,\jmath}g_{\imath\jmath}A_{\imath}^*A_{\jmath} = A_0^2+\vec A^2 = \mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\tilde{A}_{\Phi}) = \langle\tilde{A}_{\Phi},\tilde{A}_{\Phi}\rangle_{\natural}$ — the two sides would differ for a connection with four unconstrained complex components, so the reality condition is what lets the covariant-derivative form and the biquaternion form be identified. Comparing with the Proca normalization $-\tfrac12 M_A^2\,\langle\tilde{A}_{\Phi}\rangle_{\natural}$ gives the mass
 
 $$
-\boxed{\;M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}},
+\boxed{\;M_A^2 =(2\pi)^{2} ϙ^{2}\,v^{2},
 \qquad
-M_A =\frac{2\pi ϙ\,v}{h}\;}.
+M_A =2\pi\,ϙ\,v\;}.
 $$
 
-This was recomputed by two independent routes on an explicit non-axis-aligned connection, $A_0 = 0.37i$, $A_1 = 0.82$, $A_2 = -0.51$, $A_3 = 0.29$ — with $A_0$ imaginary and $A_1,A_2,A_3$ real, as $\tilde{A}_{\Phi}\in\mathbb{B}_{\Phi}$ requires — at the generic parameter values $\kappa = \frac{2\pi ϙ}{h}= 0.7$ and $v = 1.3$. Directly from $-\sum_{\imath,\jmath}g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)$ at the vacuum the kinetic density was $-0.3642397850$; independently, the biquaternion prediction $-\tfrac12\kappa^2v^2\,\langle\tilde{A}_{\Phi}\rangle_{\natural}$ was $-0.3642397850$ as well. The two routes agree to all digits and confirm $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$, with $\frac{2\pi ϙv}{h}= 0.910000$. The mass is invariant, because it is read from an invariant term; the phase is invisible in it, because it depends only on $v$.
+This was recomputed by two independent routes on an explicit non-axis-aligned connection, $A_0 = 0.37i$, $A_1 = 0.82$, $A_2 = -0.51$, $A_3 = 0.29$ — with $A_0$ imaginary and $A_1,A_2,A_3$ real, as $\tilde{A}_{\Phi}\in\mathbb{B}_{\Phi}$ requires — at the generic parameter values $\kappa = 2\pi\,ϙ= 0.7$ and $v = 1.3$. Directly from $-\sum_{\imath,\jmath}g_{\imath\jmath}(D_{\imath}\xi)^*(D_{\jmath}\xi)$ at the vacuum the kinetic density was $-0.3642397850$; independently, the biquaternion prediction $-\tfrac12\kappa^2v^2\,\langle\tilde{A}_{\Phi}\rangle_{\natural}$ was $-0.3642397850$ as well. The two routes agree to all digits and confirm $M_A^2 =(2\pi)^{2} ϙ^{2}\,v^{2}$, with $2\pi\,ϙv= 0.910000$. The mass is invariant, because it is read from an invariant term; the phase is invisible in it, because it depends only on $v$.
 
 The informational interpretation is that the mass is the **record** of the breaking. The vacuum family is a circle, but every member yields the same $v$, hence the same mass. The information that survives is a single invariant number; the phase information that the erasure removed was never physical, and the physical information that the breaking produced is $v$, recorded in $M_A$ and in $m_h$. This is a compression of the description, not a loss of physics.
 
@@ -228,7 +228,7 @@ One consequence is worth recording as a caution. If the phase were a *physical* 
 
 ## What the Framework Supplies and Does Not Supply
 
-**Supplied by the algebra, and recomputed here.** The complex central scalar $\tilde{Ξ} = \xi e_t$ with its single invariant combination $\xi^*\xi$, checked to be invariant under phase rotations; the degenerate circle of vacua and the $*$-unitary representative elimination of the phase by a local transformation, which is the redundancy the mechanism spends; the identification of the phase as the coordinate along that orbit, so that the relocation of the Goldstone mode into the longitudinal polarization is a relocation of a redundant direction; the Proca mass with $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$, recomputed on a generic connection and a generic parameter set; and the invariance of the relative entropy under the $*$-unitary re-encoding, checked on generic states. The informational reading — erasure of a redundant coordinate, conservation of the physical content, the mass as the record — is the article's interpretation, and it is the framework's own because the phase is central.
+**Supplied by the algebra, and recomputed here.** The complex central scalar $\tilde{Ξ} = \xi e_t$ with its single invariant combination $\xi^*\xi$, checked to be invariant under phase rotations; the degenerate circle of vacua and the $*$-unitary representative elimination of the phase by a local transformation, which is the redundancy the mechanism spends; the identification of the phase as the coordinate along that orbit, so that the relocation of the Goldstone mode into the longitudinal polarization is a relocation of a redundant direction; the Proca mass with $M_A^2 =(2\pi)^{2} ϙ^{2}\,v^{2}$, recomputed on a generic connection and a generic parameter set; and the invariance of the relative entropy under the $*$-unitary re-encoding, checked on generic states. The informational reading — erasure of a redundant coordinate, conservation of the physical content, the mass as the record — is the article's interpretation, and it is the framework's own because the phase is central.
 
 **Transcribed from standard physics.** The Higgs mechanism itself; the Goldstone theorem, the count of would-be Goldstone bosons, and the degree-of-freedom balance $2+2 = 1+3$; the unitary fixing condition; the Proca mass form; the identification of the longitudinal polarization; and Landauer's principle. The physics companion derives the mechanism; this article reads it.
 
@@ -248,7 +248,7 @@ One consequence is worth recording as a caution. If the phase were a *physical* 
 
 ## Open Questions
 
-1. **An information-theoretic mass formula.** The mass is the record of the erasure. Is there a framework-internal functional — an entropy, or a relative entropy between the symmetric and broken descriptions — whose extremization or whose value yields $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$? No such functional is known.
+1. **An information-theoretic mass formula.** The mass is the record of the erasure. Is there a framework-internal functional — an entropy, or a relative entropy between the symmetric and broken descriptions — whose extremization or whose value yields $M_A^2 =(2\pi)^{2} ϙ^{2}\,v^{2}$? No such functional is known.
 
 2. **The count as a channel invariant.** The balance $2+2 = 1+3$ is a conservation of the count of local degrees of freedom. Is it the statement that, for a natural channel modelling the map, the input and the output carry the same information about the physical degrees of freedom, and if so, which channel? No such channel is identified here.
 
@@ -262,11 +262,11 @@ One consequence is worth recording as a caution. If the phase were a *physical* 
 
 ## Summary
 
-The Higgs mechanism hides a local symmetry in the vacuum, gives the connection the mass $M_A =\frac{2\pi ϙ\,v}{h}$, and absorbs the would-be Goldstone mode as the longitudinal polarization. Read information-theoretically, it is an **erasure** of a redundant label and a **relocation** of physical content, not a loss.
+The Higgs mechanism hides a local symmetry in the vacuum, gives the connection the mass $M_A =2\pi\,ϙ\,v$, and absorbs the would-be Goldstone mode as the longitudinal polarization. Read information-theoretically, it is an **erasure** of a redundant label and a **relocation** of physical content, not a loss.
 
-The erased object is the phase of the scalar. It is a coordinate on the circle of degenerate vacua, $|\xi| = v/\sqrt{2}$, but it is a **representative** coordinate: the central phase acts trivially on the informational sector, so no Hermitian observable is conjugate to it, and the invariant content of the vacuum is the single number $|\xi| = v/\sqrt{2}$, checked to be independent of the phase. A local transformation removes the phase from the scalar and shifts the connection by a gradient, and the combination $A_{\imath} + (\frac{h}{2\pi ϙ\,v})\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}$ is what the mass term depends on. The erasure of the phase and the shift of the connection are one operation, which is why the mechanism is best described as *using* the redundancy rather than suffering it.
+The erased object is the phase of the scalar. It is a coordinate on the circle of degenerate vacua, $|\xi| = v/\sqrt{2}$, but it is a **representative** coordinate: the central phase acts trivially on the informational sector, so no Hermitian observable is conjugate to it, and the invariant content of the vacuum is the single number $|\xi| = v/\sqrt{2}$, checked to be independent of the phase. A local transformation removes the phase from the scalar and shifts the connection by a gradient, and the combination $A_{\imath} + (\frac{1}{2\pi ϙ\,v})\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}$ is what the mass term depends on. The erasure of the phase and the shift of the connection are one operation, which is why the mechanism is best described as *using* the redundancy rather than suffering it.
 
-The relocated content is the longitudinal mode, and the record is the mass. The degree-of-freedom count balances, $2+2 = 1+3$: one scalar mode became the third longitudinal polarisation, and nothing was created or destroyed. The mass $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$ was recomputed on a generic connection and a generic parameter set, and the relative entropy was shown to be invariant under the $*$-unitary re-encoding. On the full degrees of freedom the symmetry-breaking map is $*$-unitary and information-preserving; on the invariant observables it is many-to-one, with the fibre being the orbit — whose information content is zero. The erasure is the quotient map, and its kernel is an orbit.
+The relocated content is the longitudinal mode, and the record is the mass. The degree-of-freedom count balances, $2+2 = 1+3$: one scalar mode became the third longitudinal polarisation, and nothing was created or destroyed. The mass $M_A^2 =(2\pi)^{2} ϙ^{2}\,v^{2}$ was recomputed on a generic connection and a generic parameter set, and the relative entropy was shown to be invariant under the $*$-unitary re-encoding. On the full degrees of freedom the symmetry-breaking map is $*$-unitary and information-preserving; on the invariant observables it is many-to-one, with the fibre being the orbit — whose information content is zero. The erasure is the quotient map, and its kernel is an orbit.
 
 This distinguishes the mechanism from the two neighbours. Unlike confinement, which removes partonic labels from the asymptotic algebra with no record surviving, the Higgs mechanism leaves an invariant record, the mass, and conserves the total count. Unlike a bare orbit, which has no physical consequence, the exploitation of the orbit generates the mass. The vacuum is then a stable record in the structure of einselection — the radial variable massive and observable, the phase a redundant coordinate — and the erasure costs no heat, in contrast with Landauer's principle, precisely because the object erased is a redundant coordinate rather than a bit of record. The mechanism's own construction is standard and is imported; the informational interpretation is the framework's, and it rests on the framework's central scalar.
 
@@ -286,11 +286,11 @@ This distinguishes the mechanism from the two neighbours. Unlike confinement, wh
 | $h,\ \vartheta_{\mathrm{fld}}$ | Radial and angular (would-be Goldstone) fields |
 | $m_h^2 = 2\beta v^2$ | Radial-mode mass |
 | $\tilde{A}_{\Phi}\in\mathbb{B}_{\Phi}$, $\tilde{A}_{\Phi,2} = \tilde{A}_{\Phi} - \tilde\nabla_\Phi\Gamma$ | Connection and transformation law |
-| $D_{\imath} = \partial/\partial R_{\imath} + i\kappa A_{\imath}$, $\kappa =\frac{2\pi ϙ}{h}$ | Covariant derivative and coupling |
+| $D_{\imath} = \partial/\partial R_{\imath} + i\kappa A_{\imath}$, $\kappa =2\pi\,ϙ$ | Covariant derivative and coupling |
 | $\varepsilon=(1,-1,-1,-1)$ | Coordinate signs for contractions |
-| $\Gamma = -(\frac{h}{2\pi ϙ\,v})\vartheta_{\mathrm{fld}}$ | Phase function of the unitary fixing condition |
-| $\mathcal{A}_{\imath} = A_{\imath} + (\frac{h}{2\pi ϙ\,v})\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}$ | Invariant combination carrying the mass |
-| $M_A^2 =\frac{(2\pi)^{2} ϙ^{2}\,v^{2}}{h^{2}}$, $M_A =\frac{2\pi ϙ\,v}{h}$ | Connection (Proca) mass; the record |
+| $\Gamma = -(\frac{1}{2\pi ϙ\,v})\vartheta_{\mathrm{fld}}$ | Phase function of the unitary fixing condition |
+| $\mathcal{A}_{\imath} = A_{\imath} + (\frac{1}{2\pi ϙ\,v})\partial/\partial R_{\imath}\,\vartheta_{\mathrm{fld}}$ | Invariant combination carrying the mass |
+| $M_A^2 =(2\pi)^{2} ϙ^{2}\,v^{2}$, $M_A =2\pi\,ϙ\,v$ | Connection (Proca) mass; the record |
 | $-\tfrac12 M_A^2\,\langle\tilde{A}_{\Phi}\rangle_{\natural}$ | Proca mass term |
 | $2+2 = 1+3$ | Degree-of-freedom balance; conservation |
 | $S(\tilde{Ϛ}_{\Psi,1}\|\tilde{Ϛ}_{\Psi,2})$ | Relative entropy; invariant under the re-encoding |

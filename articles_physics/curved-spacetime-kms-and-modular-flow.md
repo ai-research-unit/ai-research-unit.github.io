@@ -31,7 +31,7 @@ F_{AB}\ \text{analytic in}\ 0<\mathrm{Im}r'_t<c\beta,
 F_{AB}(r'_t+i c\beta)=F_{BA}(-r'_t).
 $$
 
-This is [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html)'s statement, and the corpus's $\beta=\frac{h}{2\pi k_B\,T}$ is a time and $c\beta$ the imaginary-time circumference, a length. Nothing in this article changes the statement; what it changes is what the width is a function of.
+This is [The KMS Condition and the Biquaternion Framework](the-kms-condition-and-the-biquaternion-framework.html)'s statement, and the corpus's $\beta=\frac{1}{2\pi k_B\,T}$ is a time and $c\beta$ the imaginary-time circumference, a length. Nothing in this article changes the statement; what it changes is what the width is a function of.
 
 ### Two widths, and why there are two
 
@@ -233,7 +233,7 @@ This is standard relativistic thermodynamics in the corpus's letters, with no fr
 | $\mathbb{B}_{\Phi}$, $\mathbb{B}_{\Psi}$ | Material and informational sectors |
 | $i$ | Central scalar imaginary |
 | $r'_t$ | Temporal coordinate of the material sector, a length |
-| $\beta=\frac{h}{2\pi k_B\,T}$ | Inverse temperature, an imaginary-time circumference |
+| $\beta=\frac{1}{2\pi k_B\,T}$ | Inverse temperature, an imaginary-time circumference |
 | $\beta_H=\frac{c\,h}{2\pi k_B\,T_H}$ | The flow's inverse temperature on the horizon, in length units |
 | $\beta(x)=\beta_H\,\ell(x)$ | The observer's local inverse temperature |
 | $\ell(x)$ | Lapse: proper time per unit Killing time; $0$ at the horizon, $1$ at infinity |

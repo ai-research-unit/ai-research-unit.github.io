@@ -37,7 +37,7 @@ is the same theory for every $N$: a multiplicity that multiplies nothing. The li
 ### 4. The one term still deleted
 
 $$
-\mathcal Q=\frac{\hbar^{2}}{2m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+\mathcal Q=\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 the quantum potential. It vanishes when the field is mean-field classical, because the $N$ copies average. It is the only term the corner deletes. The non-planar weights and the topological series were never there to delete.
