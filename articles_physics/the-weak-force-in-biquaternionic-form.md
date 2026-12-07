@@ -5,12 +5,14 @@
 
 ## Introduction
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The **weak force** is the interaction that changes flavour. A neutron becomes a proton by emitting an electron and an antineutrino, a muon becomes an electron, an antineutrino and a muon neutrino, and a strange quark becomes an up quark. The interaction is short-ranged, and below the W mass it is described by a **four-fermion contact**: four fermion fields at one point, with no propagator between them. Enrico Fermi wrote the first such contact in 1934 for beta decay, with a vector coupling. The modern form was fixed in 1958 by Feynman and Gell-Mann and, independently, by Marshak and Sudarshan: the current is $V-A$, the difference of a vector and an axial vector, and the difference is what makes the interaction **maximally parity-violating**, established experimentally by Wu and her collaborators in 1957 on polarized cobalt-60.
 
 This article treats the process level, and not the bosons. The companion *The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form* settles what the framework reaches for the carriers — the Proca kinematics, the charges as eigenvalues of the adjoint action, the neutral mixing, the self-couplings — and states plainly that it stops at the chiral coupling. The present article starts there, asks what the framework has for the **current** itself and for the contact built from two of them, and answers in the three categories the corpus uses.
 
 - **Established, and derived below.** On the Dirac module the vector vertex $\Gamma_{\imath}$ and the axial vertex $\Gamma_{\imath}\xi$ are each a single basis operator. Their combination $\Gamma_{\imath}(g_V-g_A\xi)$ is again a single basis operator, with a right multiplier that is the sum of the two, $g_Vi\vec e_x-g_A\vec e_y$ in the time component and $g_Vi\vec e_y+g_A\vec e_x$ in a spatial one, and the square of the whole operator is $(g_V^2-g_A^2)\Gamma_{\imath}^2$. It follows that the chiral vertex is **nilpotent exactly at $|g_A|=|g_V|$**, that is exactly for the two chiral mixtures $V-A$ and $V+A$, and invertible for every other pair of weights; and that at $g_A=+g_V$ and $g_A=-g_V$ the right multiplier is exactly $2\vec\Pi_{\mathrm{nil},1}$ and $2\vec\Pi_{\mathrm{nil},2}$, the two standard Peirce nilpotents of the algebra. The $V-A$ structure, which the Standard Model takes as input, is therefore one of the only two weight assignments that make the weak vertex a **null** element, the other being $V+A$, which differs from it only in the sign of the axial half; and the framework states the same identity that the Dirac matrices satisfy.
-- **Transcribed, and recomputed here.** The contact coefficient, $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$; the contact's accuracy at low momentum transfer; the muon lifetime, $2.1873\times10^{-6}$ s at the tree level against the measured $2.1969811\times10^{-6}$ s; and the ratio of the two pion decay rates, $1.2833\times10^{-4}$ at the tree level against the measured $1.2300\times10^{-4}$, the difference being the radiative correction. These are standard results, and the framework neither improves nor spoils them.
+- **Transcribed, and recomputed here.** The contact coefficient, $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$; the contact's accuracy at low momentum transfer; the muon lifetime, $1.6186\times10^{37}$ at the tree level against the measured $1.6257\times10^{37}$; and the ratio of the two pion decay rates, $1.2833\times10^{-4}$ at the tree level against the measured $1.2300\times10^{-4}$, the difference being the radiative correction. These are standard results, and the framework neither improves nor spoils them.
 - **Not supplied, and left visible as a gap.** The framework does not derive the coupling, does not select the left-handed half, has no generation structure and no mixing matrix, and its own symmetry group, the $*$-unitary part of the centre, acts as a scalar and is therefore vector-like on the module, a chiral symmetry group requiring a non-central action that *Chiral Fermions in the Biquaternion Framework* records as the gap. The algebra supplies the *shape* of the vertex and not the *strength* with which nature uses it.
 
 The article is organised as follows. The next section transcribes the process, the contact and the rates. A section then writes the charged current as a basis operator, derives the multiplier table, and proves the square identity and the nilpotency criterion. A section turns the criterion on the neutral current and shows that the measured $Z$ coupling sits away from the null point, with the parity-violating asymmetry as the size of the departure. A section treats parity, the mass bilinear and what nilpotency means for a fermion line. A closing section separates what the framework supplies from what it imports, and names the one connection construction that would close the gap. The summary, the notation table and the literature follow.
@@ -41,13 +43,13 @@ $$
 \frac{G_{\mathrm F}}{\sqrt2}=\frac{g^2}{8M_W^2}.
 $$
 
-What this article uses from that result is the coefficient and nothing else. The same elimination applies to the neutral current, and the parity-violating asymmetry it produces is written out in full below — *The Asymmetry, Written Out* — as the neutral counterpart of what follows. With the standard inputs $G_{\mathrm F}=11.6638\ \mathrm{TeV}^{-2}$ and $M_W=1.4328\times10^{-25}$ kg, the relation was verified to give $g=0.65283$, the accepted value to four figures, and it inverts to $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=246.22\ \mathrm{GeV}$.
+What this article uses from that result is the coefficient and nothing else. The same elimination applies to the neutral current, and the parity-violating asymmetry it produces is written out in full below — *The Asymmetry, Written Out* — as the neutral counterpart of what follows. With the standard inputs $G_{\mathrm F}=1.0924\times10^{34}$ and $M_W=2.6263\times10^{-18}$, the relation was verified to give $g=0.65283$, the accepted value to four figures, and it inverts to $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=8.0456\times10^{-18}$.
 
 **The current in the algebra's own generators.** The charged current is $\bar\Xi\,\vec e_+\,\Xi$ up to normalisation, and the factor $\sqrt2$ in the contact coefficient is not a convention that has to be looked up: with $\vec e_\pm=\tfrac12(\vec e_x\pm i\vec e_y)$ the ladder moves the neutral label by one unit, $[\vec e_z,\vec e_\pm]=\mp i\,\vec e_\pm$, and the normalisation the current needs is the one for which the pair has unit scalar part, $\mathrm{Sc}(\sqrt2\vec e_+\cdot\sqrt2\vec e_-)=2\cdot(-\tfrac12)=-1$, the sign being carried by the metric as everywhere in the corpus. So a current normalised to unit charge carries the $\sqrt2$ and the contact coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ follows from it. The group is the one the standard theory calls $SU(2)$, and in this algebra it is $\mathrm{SU}(2)=\mathrm{Spin}(3)$: the objects in the current are two elements of its triple, $\vec e_\pm$, and the $\sqrt2$ is their length. No matrix display of the group is used anywhere in the computation. The ladder and the naming are fixed in [The $W$, $Z$ and $W_R$ Bosons in Biquaternionic Form](the-w-and-z-bosons-in-biquaternionic-form.html).
 
 ### The contact is a very good approximation, and that is the point
 
-The eliminated propagator was expanded at $q^2/M_W^2$. For a momentum transfer of $99.99\ \mathrm{MeV}$ the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and the W never appears as a propagating degree of freedom. That fact fixes the shape of the question this article asks: whatever the framework does or does not supply for the W's mass, the process does not see it, so a framework that could supply the current exactly would be tested by the contact and not by the carrier. What the process exhibits directly is the **vertex**, and the vertex is what the algebra can be asked about.
+The eliminated propagator was expanded at $q^2/M_W^2$. For a momentum transfer of $3.2673\times10^{-21}$ the ratio is $1.55\times10^{-6}$, so the contact is accurate to a part per million for nuclear beta decay, and the W never appears as a propagating degree of freedom. That fact fixes the shape of the question this article asks: whatever the framework does or does not supply for the W's mass, the process does not see it, so a framework that could supply the current exactly would be tested by the contact and not by the carrier. What the process exhibits directly is the **vertex**, and the vertex is what the algebra can be asked about.
 
 ### What the rates say
 
@@ -56,16 +58,16 @@ Two rates are worth recomputing, because between them they exhibit the two faces
 $$
 \Gamma(\mu\to e\xi_{\mathrm{neu},e}\bar\xi_{\mathrm{neu},\imath})=\frac{G_{\mathrm F}^2m_\mu^5}{192\pi^3},
 \qquad
-\tau_{\imath}=\frac{1}{\Gamma(\mu\to e\xi_{\mathrm{neu},e}\bar\xi_{\mathrm{neu},\imath})}=2.1873\times10^{-6}\ \mathrm{s},
+\tau_{\imath}=\frac{1}{\Gamma(\mu\to e\xi_{\mathrm{neu},e}\bar\xi_{\mathrm{neu},\imath})}=1.6186\times10^{37},
 $$
 
-against the measured $2.1969811\times10^{-6}\ \mathrm{s}$, the residual $0.44\%$ being the radiative and electron-mass corrections. The charged pion decays to a lepton and a neutrino through the same contact, and the rate is
+against the measured $1.6257\times10^{37}$, the residual $0.44\%$ being the radiative and electron-mass corrections. The charged pion decays to a lepton and a neutrino through the same contact, and the rate is
 
 $$
-\Gamma(\pi\to l\xi_{\mathrm{neu},l})=\frac{G_{\mathrm F}^2f_\pi^2m_\pi m_l^2}{8\pi}\Big(1-\frac{m_l^2}{m_\pi^2}\Big)^{2},
+\Gamma(\pi\to l\xi_{\mathrm{neu},l})=\frac{G_{\mathrm F}^2f_\pi^2\,m_\pi\,m_l^2}{8\pi\,}\Big(1-\frac{m_l^2}{m_\pi^2}\Big)^{2},
 $$
 
-with $f_\pi=130.2\ \mathrm{MeV}$. The factor $m_l^2$ is the whole content of the chiral structure: the pion is spinless and the antineutrino is right-handed, so angular momentum forces the charged lepton into the wrong helicity, which the $V-A$ vertex meets with one power of the mass for the one chirality flip, hence a factor $m_l^2$ in the rate. The measurable consequence is the ratio of the two rates,
+with $f_\pi=4.2545\times10^{-21}$. The factor $m_l^2$ is the whole content of the chiral structure: the pion is spinless and the antineutrino is right-handed, so angular momentum forces the charged lepton into the wrong helicity, which the $V-A$ vertex meets with one power of the mass for the one chirality flip, hence a factor $m_l^2$ in the rate. The measurable consequence is the ratio of the two rates,
 
 $$
 \frac{\Gamma(\pi\to e\xi_{\mathrm{neu},e})}{\Gamma(\pi\to\mu\xi_{\mathrm{neu},\imath})}=\frac{m_e^2}{m_\mu^2}\frac{\big(1-m_e^2/m_\pi^2\big)^2}{\big(1-m_\mu^2/m_\pi^2\big)^2}=1.2833\times10^{-4},
@@ -214,7 +216,7 @@ with $E_{\mathrm{beam}}$ the **laboratory** beam energy and not the centre-of-ma
 
 **Why this is the section the neutral current needed.** $A_{\mathrm{PV}}\propto Q_{W,e}=1-4\sin^2\theta_{\mathrm W}$ is exactly the bracket that said the neutral current is **not** null. The asymmetry therefore vanishes where the vertex is purely axial, at $\sin^2\theta_{\mathrm W}=\tfrac14$, and not where the vertex is null — the two zeros are different zeros, which is the distinction the null-point section was drawing. The parity-violating asymmetry is the measurement of that bracket and nothing else.
 
-**The numbers.** Of order $10^{-7}$: $m_ec^{2}E_{\mathrm{beam}}\sim1.6\times10^{-3}\ \mathrm{eV}^{2}$ against $G_{\mathrm F}/(\sqrt2\pi\alpha)\sim1\times10^{23}\ \mathrm{TeV}^{-2}$ gives a hundred parts per billion. SLAC E158 measured $A_{\mathrm{PV}}=-131\pm14\pm10$ ppb and extracted $\sin^2\theta_{\mathrm W}$; the approved MOLLER experiment at Jefferson Laboratory, at $E_{\mathrm{beam}}=11\ \mathrm{GeV}$, targets $A_{\mathrm{PV}}\approx-4\times10^{-8}$, forty parts per billion. The first discussion is Zel'dovich's, 1959.
+**The numbers.** Of order $10^{-7}$: $m_ec^{2}E_{\mathrm{beam}}\sim1.708\times10^{-60}$ against $G_{\mathrm F}/(\sqrt2\pi\alpha)\sim9.366\times10^{55}$ gives a hundred parts per billion. SLAC E158 measured $A_{\mathrm{PV}}=-131\pm14\pm10$ ppb and extracted $\sin^2\theta_{\mathrm W}$; the approved MOLLER experiment at Jefferson Laboratory, at $E_{\mathrm{beam}}=3.5944\times10^{-19}$, targets $A_{\mathrm{PV}}\approx-4\times10^{-8}$, forty parts per billion. The first discussion is Zel'dovich's, 1959.
 
 **What the framework does and does not do here.** It supplies the criterion — parity reverses the axial weight, $g_A\mapsto-g_A$, so the interference term is chirality-odd and the asymmetry measures the axial half — and it does not supply $G_{\mathrm F}$, $M_Z$, or $\sin^2\theta_{\mathrm W}$, which are imported as everywhere else in this article. The asymmetry is the cleanest experimental reason Møller scattering is still studied, and it is a **test of the imported mixing angle** rather than of the algebra.
 
@@ -229,7 +231,7 @@ with $E_{\mathrm{beam}}$ the **laboratory** beam energy and not the centre-of-ma
 | The Peirce pair as the right multipliers | **Supplied.** $\vec\Pi_{\mathrm{nil},1}$ for $L$, $\vec\Pi_{\mathrm{nil},2}$ for $R$ |
 | Maximal parity violation | **Supplied.** The null condition is $|g_A|=|g_V|$ |
 | The contact coefficient $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | **Transcribed.** Standard input |
-| The muon lifetime and the pion ratio | **Transcribed and recomputed.** $2.1873$ $\mu$s and $1.2833\times10^{-4}$ |
+| The muon lifetime and the pion ratio | **Transcribed and recomputed.** $1.6186\times10^{37}$ and $1.2833\times10^{-4}$ |
 | The coupling $g$ and the W mass | **Imported.** The framework has no scale |
 | The choice that only $L$ couples | **Not supplied.** An input, not a consequence |
 | A chiral connection action | **Gap.** The framework's own group is central and therefore vector-like; a non-central action is not built |
@@ -252,7 +254,7 @@ verified to $2.3\times10^{-16}$, so the chiral vertex is nilpotent if and only i
 
 The neutral current does not sit at the null point: its weight ratio is $(1-4\sin^2\theta_W)^{-1}$, a number near thirteen, and the smallness of the parity-violating asymmetry in Møller scattering — written out below — is the measured face of that distance. Parity reverses the sign of the axial weight, $g_A\mapsto-g_A$, so it exchanges $V-A$ with $V+A$ and leaves only the pure vector self-conjugate; maximal violation is $|g_A|=|g_V|$, where the two halves enter with equal magnitude. The mass bilinear is chirality-odd, and the identity $P_LR_{\vec e_x}=R_{\vec e_x}P_R$ is what makes it vanish on a field of definite chirality. Two adjacent weak vertices on one line annihilate for every pair of indices, and a propagator between them revives the product; that is the chirality flip, and the pion ratio measures the same flip on one decay.
 
-What the framework does not supply is the coupling, the scale, the selection of the left half, the generations and the mixing. The rates are transcribed: $\tau_{\imath}=2.1873$ $\mu$s at the tree level against $2.1969811$ measured, and $\Gamma(\pi\to e\xi_{\mathrm{neu},e})/\Gamma(\pi\to\mu\xi_{\mathrm{neu},\imath})=1.2833\times10^{-4}$ against $1.2300\times10^{-4}$ measured. The one construction that would close the gap is the separate making local of the basis operators, which the companion article on the $SO(4)$ route records as a proposal and not as a result. The table above does not supply it: a nilpotent multiplier is not a group element.
+What the framework does not supply is the coupling, the scale, the selection of the left half, the generations and the mixing. The rates are transcribed: $\tau_{\imath}=1.6186\times10^{37}$ at the tree level against $1.6257\times10^{37}$ measured, and $\Gamma(\pi\to e\xi_{\mathrm{neu},e})/\Gamma(\pi\to\mu\xi_{\mathrm{neu},\imath})=1.2833\times10^{-4}$ against $1.2300\times10^{-4}$ measured. The one construction that would close the gap is the separate making local of the basis operators, which the companion article on the $SO(4)$ route records as a proposal and not as a result. The table above does not supply it: a nilpotent multiplier is not a group element.
 
 ## Summary of Notation
 
@@ -274,13 +276,13 @@ What the framework does not supply is the coupling, the scale, the selection of 
 | $\tilde{Ξ}^{\dagger}iR_{\vec e_x}$ | Dirac adjoint |
 | $\mathcal{L}_{\mathrm{eff}}=-\frac{4G_{\mathrm F}}{\sqrt2}\sum_{\imath}\varepsilon_{\imath} J_{+,\imath} J_{-,\imath}$ | Four-fermion contact |
 | $G_{\mathrm F}/\sqrt2=g^2/(8M_W^2)$ | Contact coefficient |
-| $G_{\mathrm F}=11.6638\ \mathrm{TeV}^{-2}$ | Fermi constant |
-| $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=246.22\ \mathrm{GeV}$ | Electroweak scale |
+| $G_{\mathrm F}=1.0924\times10^{34}$ | Fermi constant |
+| $v=(\sqrt2\,G_{\mathrm F})^{-1/2}=8.0456\times10^{-18}$ | Electroweak scale |
 | $g_V=T_3-2ϙ\sin^2\theta_W$, $g_A=T_3$ | Neutral current weights; the charged current has $g_V=g_A=1$ |
 | $\varsigma_{\mathrm{pty}}=iR_{\vec e_x}$ | Internal parity factor, $\varsigma_{\mathrm{pty}}^2=I_4$, $\varsigma_{\mathrm{pty,P}}P_R=P_L\varsigma_{\mathrm{pty}}$, $\varsigma_{\mathrm{pty}}\xi\varsigma_{\mathrm{pty}}=-\xi$ |
 | $Q_W=1-4\sin^2\theta_W$ | Weak charge of the electron; **its measured value is an input, and this article carries the symbol** |
 | $\tau_{\imath}=192\pi^3/(G_{\mathrm F}^2m_\mu^5)$ | Muon lifetime at the tree level |
-| $\Gamma(\pi\to l\xi_{\mathrm{neu},l})=G_{\mathrm F}^2f_\pi^2m_\pi m_l^2(1-m_l^2/m_\pi^2)^2/(8\pi)$ | Pion decay rate, $f_\pi=130.2\ \mathrm{MeV}$ |
+| $\Gamma(\pi\to l\xi_{\mathrm{neu},l})=G_{\mathrm F}^2f_\pi^2\,m_\pi\,m_l^2(1-m_l^2/m_\pi^2)^2/(8\pi)$ | Pion decay rate, $f_\pi=4.2545\times10^{-21}$ |
 
 ## Further Reading
 
