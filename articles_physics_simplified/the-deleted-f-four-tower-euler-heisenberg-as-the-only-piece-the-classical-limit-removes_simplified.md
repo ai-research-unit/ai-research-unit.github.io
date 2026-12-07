@@ -3,13 +3,15 @@
 ----> <a href="../articles_physics/the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** $\varepsilon_{\mathrm{cls}}\to0$ deletes no term of the fixed density but removes the whole loop-induced $F^{4}$ tower, whose leading rung is the Euler–Heisenberg Lagrangian with coefficient $2\alpha^{2}/45m_e^{4}$. At one tesla the leading rung is $2.4\times10^{-25}$ of the Maxwell term.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** $\varepsilon_{\mathrm{cls}}\to0$ deletes no term of the fixed density but removes the whole loop-induced $F^{4}$ tower, whose leading rung is the Euler–Heisenberg Lagrangian with coefficient $2\alpha^{2}/45m_e^{4}$. At $1.16\times10^{-53}$ the leading rung is $2.4\times10^{-25}$ of the Maxwell term.
 
 $$
 \boxed{\;
 \mathcal L_{\mathrm{EH}}=\frac{2\alpha^{2}}{45m_e^{4}}\Bigl[\bigl(E^{2}-B^{2}\bigr)^{2}+7\bigl(\mathbf E\cdot\mathbf B\bigr)^{2}\Bigr],
 \qquad
-\frac{\mathcal L_{\mathrm{EH}}}{S}=\frac{4\alpha^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2}=2.4\times10^{-25}\ \text{at }1\ \mathrm T
+\frac{\mathcal L_{\mathrm{EH}}}{S}=\frac{4\alpha^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2}=2.4\times10^{-25}\ \text{at }1.16\times10^{-53}
 \;}
 $$
 
@@ -35,12 +37,12 @@ Every operator the determinant generates and no dimension-four counterterm absor
 $$
 \frac{\mathcal L_{\mathrm{EH}}}{S}=\frac{4\alpha^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2},
 \qquad
-B_{\mathrm c}=4.4\times10^{9}\ \mathrm T,
+B_{\mathrm c}=5.12\times10^{-44},
 \qquad
-\frac{B}{B_{\mathrm c}}\Big|_{1\,\mathrm T}=2.27\times10^{-10}.
+\frac{B}{B_{\mathrm c}}\Big|_{1.16\times10^{-53}}=2.27\times10^{-10}.
 $$
 
-Then $(B/B_{\mathrm c})^{2}=5.16\times10^{-20}$ and the ratio is $2.4\times10^{-25}$: one part in $4\times10^{24}$. At $10^{2}$ T it is $2.4\times10^{-21}$; at the magnetar field $10^{11}$ T it is $2.4\times10^{-7}$.
+Then $(B/B_{\mathrm c})^{2}=5.16\times10^{-20}$ and the ratio is $2.4\times10^{-25}$: one part in $4\times10^{24}$. At $1.16\times10^{-51}$ it is $2.4\times10^{-21}$; at the magnetar field $1.16\times10^{-42}$ it is $2.4\times10^{-7}$.
 
 ### 4. The two readings of the plan's number
 
@@ -85,7 +87,7 @@ Integrating the fermion out gives $\det(i\not D-m_e)$, whose logarithm expands i
 
 1. The density has no $F^{4}$ term; the one-loop fermion determinant produces it as a finite dimension-eight operator.
 2. Its coefficient is $2\alpha^{2}/45m_e^{4}$, with the invariants in the ratio $4:7$.
-3. Its ratio to the Maxwell term is $\frac{4\alpha^{2}}{45}(B/B_{\mathrm c})^{2}$, which is $2.4\times10^{-25}$ at one tesla.
+3. Its ratio to the Maxwell term is $\frac{4\alpha^{2}}{45}(B/B_{\mathrm c})^{2}$, which is $2.4\times10^{-25}$ at $1.16\times10^{-53}$.
 4. Every rung of the tower carries a factor $\alpha$, so $\varepsilon_{\mathrm{cls}}\to0$ deletes the tower as a whole, cleanly and without a counterterm.
 5. The same operator is deleted by corner 5 through $(p/m_e)^{4}$, a different small parameter and a larger suppression at atomic momenta.
 

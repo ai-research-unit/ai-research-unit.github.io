@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-chain-of-the-massless-scalar-case_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The chain goes from the action to the generating functional, then to the connected functional,
@@ -41,9 +43,9 @@ With one source per carrier,
 
 $$
 Z[J]=\int\mathcal D\Xi\,\mathcal D\xi\,\mathcal D\bar\xi\,\mathcal DA\,\mathcal Dc\,\mathcal D\bar c\;
-\exp\Bigl(\frac{i}{\hbar}\bigl(S_{\mu_{\Xi}=\mu_{s}=0}+\text{source pairings}\bigr)\Bigr),
+\exp\Bigl(2\pi i\bigl(S_{\mu_{\Xi}=\mu_{s}=0}+\text{source pairings}\bigr)\Bigr),
 \qquad
-W=-i\hbar\ln Z,\qquad
+W=-\frac{i}{2\pi}\ln Z,\qquad
 \Gamma[\Phi]=W[J]-\int J\Phi .
 $$
 
@@ -53,7 +55,7 @@ only difference from the parent's functional is the two missing quadratic terms 
 **The fermion integral.** The eight Weyl fields enter quadratically:
 
 $$
-\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(\frac{i}{\hbar}\int\bar\xi\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
+\int\mathcal D\xi\,\mathcal D\bar\xi\;\exp\Bigl(2\pi i\int\bar\xi\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr)\xi\Bigr)
 =\det\bigl(iD\!\!\!/+y\Xi_{0}+y'(\operatorname{tr}\Xi)\mathbb 1\bigr),
 $$
 
@@ -104,14 +106,14 @@ determinant was saved by the one.
 
 ## The Reorganisation of the Loop Expansion
 
-**The ordinary counting.** In a theory with a mass $m$ the loop expansion is an expansion in $\hbar$ at fixed
+**The ordinary counting.** In a theory with a mass $m$ the loop expansion is an expansion in $\frac{1}{2\pi}$ at fixed
 $m$, and the logarithmic corrections are functions of $\ln(k^{2}/m^{2})$. The mass provides the scale that makes
 $\ln$ well defined and gives the series a small parameter when the external momentum is far from $m$.
 
 **The counting here.** There is no $m$. The only dimensionful quantity in the classical action is the
 renormalisation scale $\mu$ that the regulator introduces, and the only dimensionless quantities are the
-couplings. So the loop expansion is an expansion in the quartics — $\hbar\lambda_{i}$, $\hbar g_{4}^{2}$,
-$\hbar y^{2}$ — and its logarithms are $\ln(k^{2}/\mu^{2})$. The series is well defined; what it lacks is a
+couplings. So the loop expansion is an expansion in the quartics — $\frac{\lambda_{i}}{2\pi}$, $\frac{g_{4}^{2}}{2\pi}$,
+$\frac{y^{2}}{2\pi}$ — and its logarithms are $\ln(k^{2}/\mu^{2})$. The series is well defined; what it lacks is a
 preferred scale to evaluate it at.
 
 **The consequence.** The one-loop effective potential is not a small correction to a tree mass: it is the first
@@ -154,7 +156,7 @@ theory, decides where the field sits.
 
 ## Why the Loop Is Organised by the Quartics
 
-**No mass to order by.** A loop with $L$ loops and $V$ quartic vertices scales as $\hbar^{L}$ times a product of
+**No mass to order by.** A loop with $L$ loops and $V$ quartic vertices scales as $\frac{1}{(2\pi)^{L}}$ times a product of
 couplings, and every internal scalar line contributes $1/k^{2}$. With no mass in the propagator the only
 dimensionful objects are the external momenta and $\mu$, so each diagram is a homogeneous function of them, and
 the whole series reorganises into powers of the quartics times logarithms of dimensionless ratios.

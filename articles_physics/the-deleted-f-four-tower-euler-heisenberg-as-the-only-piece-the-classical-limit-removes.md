@@ -26,7 +26,7 @@ $$
 \qquad
 \frac{\mathcal L_{\mathrm{EH}}}{\tfrac12(E^{2}-B^{2})}
 =\frac{4\alpha^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2}
-=2.4\times10^{-25}\ \text{at }1\ \mathrm T
+=2.4\times10^{-25}\ \text{at }1.16\times10^{-53}
 \;}
 $$
 
@@ -35,9 +35,11 @@ theory article carries; it is not the birefringence or the light-by-light cross 
 applications; and it is not corner 5's derivative cut, which deletes the *same operator* for a different reason.
 It is the accounting of what the loop coordinate deletes, and of nothing else.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Standing.** The field strength is $F_{\mu\nu}=\partial_\mu A_\nu-\partial_\nu A_\mu$, the invariants are
 $S=-\tfrac14F_{\mu\nu}F_{\mu\nu}=\tfrac12(E^{2}-B^{2})$ and $P=-\tfrac14F_{\mu\nu}\tilde F_{\mu\nu}=\mathbf E\cdot\mathbf B$,
-and the critical field is $B_{\mathrm c}=m_e^{2}/e=4.4\times10^{9}$ T with $E_{\mathrm c}=cB_{\mathrm c}$.
+and the critical field is $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$ with $E_{\mathrm c}=cB_{\mathrm c}$.
 The coefficient is quoted for one charged species of unit charge; $n_f$ species multiply it by $n_fQ_f^{2}$.
 
 ## The Density and the Action from the Force
@@ -82,7 +84,7 @@ $$
 =\frac{4\alpha^{2}}{45}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2}.
 $$
 
-**The arithmetic at one tesla.** $B/B_{\mathrm c}=1/4.4\times10^{9}=2.27\times10^{-10}$, so
+**The arithmetic at $B=1.16\times10^{-53}$.** $B/B_{\mathrm c}=1.16\times10^{-53}/5.12\times10^{-44}=2.27\times10^{-10}$, so
 $(B/B_{\mathrm c})^{2}=5.16\times10^{-20}$ and the ratio is
 
 $$
@@ -91,9 +93,9 @@ $$
 =2.4\times10^{-25}.
 $$
 
-The corner's deletion at one tesla is therefore one part in $4\times10^{24}$ of the term it corrects. The
-strongest laboratory field, some $10^{2}$ T, improves the ratio by $10^{4}$ and leaves it at $2.4\times10^{-21}$.
-The magnetar field, $10^{11}$ T, is the first astrophysical field within a factor $10^{3}$ of $B_{\mathrm c}$, and
+The corner's deletion at that field is therefore one part in $4\times10^{24}$ of the term it corrects. The
+strongest laboratory field, some $1.16\times10^{-51}$, improves the ratio by $10^{4}$ and leaves it at $2.4\times10^{-21}$.
+The magnetar field, $1.16\times10^{-42}$, is the first astrophysical field within a factor $10^{3}$ of $B_{\mathrm c}$, and
 there the ratio is $2.4\times10^{-7}$.
 
 **The fourth-power reading.** The plan for this corner quotes the deleted piece as $\alpha^{2}(F/F_{\mathrm c})^{4}$.
@@ -115,7 +117,7 @@ the tree current, and the loop's absence is invisible.
 The same operator is deleted by two different corners for two different reasons, and separating them is the
 article's structural point.
 
-| corner | coordinate | what suppresses $F^{4}$ | the ratio at $B\sim m_e^{2}/e$ | the ratio at $B\sim1$ T |
+| corner | coordinate | what suppresses $F^{4}$ | the ratio at $B\sim m_e^{2}/e$ | the ratio at $B=1.16\times10^{-53}$ |
 |---|---|---|---|---|
 | 1, classical | $\varepsilon_{\mathrm{cls}}\to0$ | $\alpha^{2}$ | $10^{-5}$ | $2.4\times10^{-25}$ |
 | 5, low energy | $p/\Lambda\to0$ | $(p/m_e)^{4}$ | $1$ at $p\sim m_e$ | $5\times10^{-20}$ |
@@ -187,12 +189,12 @@ second one is available.
 
 ## The Applications
 
-**The magnetar.** At $10^{11}$ T the ratio of the leading rung to the Maxwell term is $2.4\times10^{-7}$, which is
+**The magnetar.** At $1.16\times10^{-42}$ the ratio of the leading rung to the Maxwell term is $2.4\times10^{-7}$, which is
 small but no longer negligible for timing precision: the tower's first rung shifts the propagation of polarised light
 in the magnetosphere at that order, and the shift is the corner's prediction at the edge of its own accuracy.
 
-**The focused laser.** A laboratory field of $10^{2}$ T gives $2.4\times10^{-21}$, and even the planned
-$10^{4}$–$10^{5}$ T coils give ratios below $10^{-19}$. The corner's Maxwell equation is therefore exact to better
+**The focused laser.** A laboratory field of $1.16\times10^{-51}$ gives $2.4\times10^{-21}$, and even the planned
+$1.16\times10^{-49}$–$1.16\times10^{-48}$ coils give ratios below $10^{-19}$. The corner's Maxwell equation is therefore exact to better
 than the measurement's precision in every laboratory field, and the tower's interest is structural rather than
 numerical.
 
@@ -209,14 +211,14 @@ absence, read at weak field as a tower of small corrections and at strong field 
 
 1. The coefficient. $2\alpha^{2}/45m_e^{4}$, for one unit-charge species.
 2. The invariants. $S=\tfrac12(E^{2}-B^{2})$, $P=\mathbf E\cdot\mathbf B$; the coefficients are in the ratio $4:7$.
-3. The critical field. $B_{\mathrm c}=m_e^{2}/e=4.4\times10^{9}$ T.
-4. The field ratio at one tesla. $B/B_{\mathrm c}=2.27\times10^{-10}$.
+3. The critical field. $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$.
+4. The field ratio at $1.16\times10^{-53}$. $B/B_{\mathrm c}=2.27\times10^{-10}$.
 5. The squared ratio. $(B/B_{\mathrm c})^{2}=5.16\times10^{-20}$.
-6. The EH-over-Maxwell ratio at one tesla. $2.4\times10^{-25}$.
+6. The EH-over-Maxwell ratio at the same field. $2.4\times10^{-25}$.
 7. The fourth-power reading. $\alpha^{2}(B/B_{\mathrm c})^{4}=1.4\times10^{-43}$.
 8. The plan's rounded figure. $10^{-48}$ is not reproduced by either reading; the computed pair is quoted.
-9. The magnetar field. At $10^{11}$ T the ratio is $2.4\times10^{-7}$.
-10. The laboratory ceiling. At $10^{2}$ T the ratio is $2.4\times10^{-21}$.
+9. The magnetar field. At $1.16\times10^{-42}$ the ratio is $2.4\times10^{-7}$.
+10. The laboratory ceiling. At $1.16\times10^{-51}$ the ratio is $2.4\times10^{-21}$.
 11. The dimension. $F^{4}$ is dimension eight; its coefficient has dimension $m^{-4}$.
 12. The finiteness. No dimension-eight counterterm exists in the density, so the coefficient is unsubtracted.
 13. The tower's rungs. $F^{4}$ with $\alpha^{2}$, $F^{6}$ with $\alpha^{3}$, each with two more powers of $1/m$.
@@ -227,14 +229,14 @@ absence, read at weak field as a tower of small corrections and at strong field 
 
 The classical corner deletes one tower, and the tower's leading rung is the Euler–Heisenberg $F^{4}$ term. Its
 coefficient is $2\alpha^{2}/45m_e^{4}$, its ratio to the Maxwell term is $\frac{4\alpha^{2}}{45}(B/B_{\mathrm c})^{2}$,
-and at one tesla that ratio is $2.4\times10^{-25}$.
+and at $1.16\times10^{-53}$ that ratio is $2.4\times10^{-25}$.
 
 | quantity | value |
 |---|---|
 | $\mathcal L_{\mathrm{EH}}$ | $\frac{2\alpha^{2}}{45m_e^{4}}[(E^{2}-B^{2})^{2}+7(\mathbf E\cdot\mathbf B)^{2}]$ |
-| $B_{\mathrm c}$ | $4.4\times10^{9}$ T |
-| ratio at $1$ T | $2.4\times10^{-25}$ |
-| ratio at $10^{11}$ T | $2.4\times10^{-7}$ |
+| $B_{\mathrm c}$ | $5.12\times10^{-44}$ |
+| ratio at $1.16\times10^{-53}$ | $2.4\times10^{-25}$ |
+| ratio at $1.16\times10^{-42}$ | $2.4\times10^{-7}$ |
 | finite? | yes, no dimension-eight counterterm |
 | deleted by corner 5 too? | yes, but by $(p/m_e)^{4}$ instead of $\alpha^{2}$ |
 
@@ -248,9 +250,9 @@ statement that the classical corner is Maxwell plus the tree current for every f
 | $F_{\mu\nu}$ | the field strength |
 | $S,P$ | $-\tfrac14F^{2}$ and $-\tfrac14F\tilde F$ |
 | $\mathcal L_{\mathrm{EH}}$ | the one-loop $F^{4}$ Lagrangian |
-| $B_{\mathrm c}$ | $m_e^{2}/e=4.4\times10^{9}$ T |
-| $E_{\mathrm c}$ | $cB_{\mathrm c}=1.3\times10^{18}$ V/m |
-| $m_e$ | $0.511$ MeV, the fermion in the determinant |
+| $B_{\mathrm c}$ | $m_e^{2}/e=5.12\times10^{-44}$ |
+| $E_{\mathrm c}$ | $cB_{\mathrm c}=5.12\times10^{-44}$ |
+| $m_e$ | $1.67\times10^{-23}$, the fermion in the determinant |
 | $\alpha$ | $e^{2}/(4\pi)$ |
 | $n_f$ | the number of species, each with $Q_f^{2}$ |
 
