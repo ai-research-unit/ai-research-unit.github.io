@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/the-dimension-six-operator-count-tr-f-cubed-and-its-siblings_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -17,12 +18,12 @@ they exist only at the order the corner removes.
 **The number it prints.** Three against one. The quartic in the field strength has three independent colour
 structures here and one in the abelian case, and the cubic $\operatorname{tr}F^3$ has no abelian analogue at all
 because it needs a nonzero structure constant. The further number is the scale:
-$1/\Lambda_3^2=1/(0.142\ \mathrm{GeV})^2 =49.6\ \mathrm{GeV}^{-2}$ , so at $E=1$ GeV the expansion parameter of
+$1/\Lambda_3^2=1/(4.64\times10^{-21})^2 =4.65\times10^{40}$ , so at $E=3.27\times10^{-20}$ the expansion parameter of
 the tower is $E^2/\Lambda_3^2=49.6$ and the tower is not suppressed.
 
 **What it refuses.** It refuses the usual justification for truncating at dimension four. In the electroweak theory
-the tower is suppressed by $E^2/M^2$ with $M=80$ GeV; here the suppression, where the coefficient is generated at
-$\Lambda$, is $E^2/\Lambda_3^2$ with $\Lambda_3=142$ MeV, and it is larger than one exactly where the theory is strong.
+the tower is suppressed by $E^2/M^2$ with $M=2.61\times10^{-18}$; here the suppression, where the coefficient is generated at
+$\Lambda$, is $E^2/\Lambda_3^2$ with $\Lambda_3=4.64\times10^{-21}$, and it is larger than one exactly where the theory is strong.
 
 **The answer.**
 
@@ -30,13 +31,13 @@ $$
 \boxed{\;\dim 4:\ 4\ \text{terms};\qquad
 \dim 6:\ \operatorname{tr}F^3,\ (\operatorname{tr}F^2)^2,\ \operatorname{tr}F^4,\ \text{the four-quark set};
 \qquad
-\frac{1}{\Lambda_3^2}=\frac{1}{(0.142\ \mathrm{GeV})^2}=49.6\ \mathrm{GeV}^{-2}\;}
+\frac{1}{\Lambda_3^2}=\frac{1}{(4.64\times10^{-21})^2}=4.65\times10^{40}\;}
 $$
 
 **Standing.** $F_{\mu\nu}=F^a_{\mu\nu}T^a$ in the triplet, and every printed colour index is imported. The three
 quartic structures are the single-trace $\operatorname{tr}F^4$ and the double-trace $(\operatorname{tr}F^2)^2$ and the
 mixed $\operatorname{tr}F^2\operatorname{tr}F\tilde F$; the cubic is $\operatorname{tr}F^3$. The scale is
-$\Lambda_3=2.53\times10^{-28}$ kg $=142$ MeV, always with its subscript.
+$\Lambda_3=4.64\times10^{-21}$, always with its subscript.
 
 ## Fields, Representations and Admissible Terms
 
@@ -75,12 +76,12 @@ makes them.
 
 **The derivative expansion, and its parameter.** A tower of higher-dimension operators is an expansion in
 $E/\Lambda$, where $E$ is the process energy and $\Lambda$ the scale at which the coefficients are generated. In the
-electroweak theory $\Lambda\approx M_W=80$ GeV and the parameter is $E/80\ \mathrm{GeV}$. Here, if the coefficients are
-generated at the confinement scale, $\Lambda=\Lambda_3=142$ MeV and the parameter is $E/0.142\ \mathrm{GeV}$.
+electroweak theory $\Lambda\approx M_W=2.61\times10^{-18}$ and the parameter is $E/2.61\times10^{-18}$. Here, if the coefficients are
+generated at the confinement scale, $\Lambda=\Lambda_3=4.64\times10^{-21}$ and the parameter is $E/4.64\times10^{-21}$.
 
-**The number, at three energies.** At $E=0.1$ GeV the parameter is $0.70$; at $E=1$ GeV it is $7.04$; at
-$E=10$ GeV it is $70.4$. The squared parameter, which multiplies dimension-six operators, is $49.6$ at $1$ GeV. So the
-tower is a good expansion only below about $100$ MeV, which is to say only where there are no quarks and no gluons as
+**The number, at three energies.** At $E=3.27\times10^{-21}$ the parameter is $0.70$; at $E=3.27\times10^{-20}$ it is $7.04$; at
+$E=3.27\times10^{-19}$ it is $70.4$. The squared parameter, which multiplies dimension-six operators, is $49.6$ at $3.27\times10^{-20}$. So the
+tower is a good expansion only below about $3.27\times10^{-22}$, which is to say only where there are no quarks and no gluons as
 such.
 
 **What this means for the density's truncation.** The corpus's density is the dimension-four truncation, and the
@@ -113,7 +114,7 @@ coefficient, and the corner's single number $3.75\times10^{-2}$ prices the whole
 
 **What the coefficient does not fix.** The coefficient's magnitude does not fix the operator's effect, because the
 effect also carries $(E/\Lambda)^{d-4}$. The two factors pull in opposite directions: at the $Z$ pole the first is
-$3.75\times10^{-2}$ and the second is huge; at $100$ MeV the first is of order one and the second is small. Their
+$3.75\times10^{-2}$ and the second is huge; at $3.27\times10^{-22}$ the first is of order one and the second is small. Their
 product is what a calculation evaluates, and the corner has set the first to zero and left the second alone.
 
 **Why the count matters for the corner's accuracy.** If the tower had one structure, its deletion would cost one
@@ -133,7 +134,7 @@ matrix with nine entries against the abelian $1\times1$. The matrix's largest ei
 is why a single dimension-six coefficient is a poor description: the three run at different rates and the description
 needs all three.
 
-**What the solutions establish.** A tower whose size is set by the operator count, not by a coupling. At $E=1$ GeV the
+**What the solutions establish.** A tower whose size is set by the operator count, not by a coupling. At $E=3.27\times10^{-20}$ the
 expansion parameter is $E^2/\Lambda_3^2=49.6$, so the tower is not a correction at all: it is the whole answer. The
 corner's classification is what tells the reader that the classification, and not the expansion, is the useful part.
 
@@ -169,7 +170,7 @@ leaves the gauge sector's untouched.
 
 **What the corner refuses to promise.** It refuses to promise that the truncated density is accurate at any energy,
 because the truncation's smallness is a coupling statement and the tower's parameter is a scale statement. A reader
-who wants the truncated density to be the theory at $1$ GeV is asking for both statements to hold at once, and they do
+who wants the truncated density to be the theory at $3.27\times10^{-20}$ is asking for both statements to hold at once, and they do
 not.
 
 ## Checks
@@ -180,10 +181,10 @@ not.
    $(\operatorname{tr}F^2)^2$, against one abelian structure at the same order.
 3. **The cubic's vanishing.** $\operatorname{tr}F^3\propto f^{abc}$ with all three indices on one field strength, so
    it is $0$ in the abelian theory; here $f^{abc}\neq0$ and the operator exists.
-4. **The scale's inverse square.** $1/\Lambda_3^2=1/(0.142\ \mathrm{GeV})^2=49.6\ \mathrm{GeV}^{-2}$, which is
-   $1/(2.53\times10^{-28}\ \mathrm{kg}\times c^2)$ in the corpus's other unit.
-5. **The tower's parameter.** $E^2/\Lambda_3^2$ is $0.49$ at $E=0.1$ GeV, $49.6$ at $1$ GeV and $4.96\times10^3$ at
-   $10$ GeV, so it passes one at $E=\Lambda_3=0.142$ GeV.
+4. **The scale's inverse square.** $1/\Lambda_3^2=1/(4.64\times10^{-21})^2=4.65\times10^{40}$, which is
+   $1/(4.64\times10^{-21})^2$ written out.
+5. **The tower's parameter.** $E^2/\Lambda_3^2$ is $0.49$ at $E=3.27\times10^{-21}$, $49.6$ at $3.27\times10^{-20}$ and $4.96\times10^3$ at
+   $3.27\times10^{-19}$, so it passes one at $E=\Lambda_3=4.64\times10^{-21}$.
 6. **The generation weight.** Every dimension-six coefficient carries at least one factor of $\alpha_s/\pi$, which is
    $3.75\times10^{-2}$; so the corner deletes the tower by deleting one weight, not by deleting several.
 
@@ -198,7 +199,7 @@ vanishes identically in the abelian theory because the structure constant is zer
 rank and not with the number of loops, which is the non-abelian price of the same truncation.
 
 The corner refuses the usual defence of the truncation. The tower's parameter is $E/\Lambda_3$ with
-$\Lambda_3=142$ MeV, and $1/\Lambda_3^2=49.6\ \mathrm{GeV}^{-2}$: at $1$ GeV the parameter is seven and the tower is not
+$\Lambda_3=4.64\times10^{-21}$, and $1/\Lambda_3^2=4.65\times10^{40}$: at $3.27\times10^{-20}$ the parameter is seven and the tower is not
 small. The truncation is licensed by the coupling's smallness and not by the scale's smallness, and the corner's
 refusal is the statement that those are two different licences.
 
@@ -210,7 +211,7 @@ refusal is the statement that those are two different licences.
 | $\operatorname{tr}F^3$ | the cubic invariant, $f^{abc}F^aF^bF^c$ |
 | $\operatorname{tr}F^4$ | the single-trace quartic |
 | $(\operatorname{tr}F^2)^2$ | the double-trace quartic |
-| $\Lambda_3$ | the three-flavour scale, $142$ MeV |
+| $\Lambda_3$ | the three-flavour scale, $4.64\times10^{-21}$ |
 | $E$ | the process energy, the tower's expansion variable |
 | $\alpha_s/\pi$ | the loop weight, $3.75\times10^{-2}$ |
 
