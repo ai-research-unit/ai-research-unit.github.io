@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-pauli-fluid-continuity-the-guidance-equation-and-the-spin-current-in-the-non-relativistic-quantum-band_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** [The band's fluid slot](../physics.html) has a two-component spinor and no action. Can a fluid be read from the Pauli equation itself, and what does the spin add to the Schrödinger fluid one rung below?
@@ -10,14 +12,14 @@
 **The answer.**
 
 $$
-\boxed{\;\rho=\chi^{\dagger}\chi,\qquad \vec v=\frac{h}{2\pi m}\nabla S-\frac{q}{m}\vec A,\qquad \vec s=\frac{h}{4\pi}\chi^{\dagger}\vec\sigma\chi;\qquad \partial_{t}\rho+\nabla\cdot(\rho\vec v)=0,\qquad \text{three forces and one precession.}\;}
+\boxed{\;\rho=\chi^{\dagger}\chi,\qquad \vec v=\frac{1}{2\pi m}\nabla S-\frac{q}{m}\vec A,\qquad \vec s=\frac{1}{4\pi}\chi^{\dagger}\vec\sigma\chi;\qquad \partial_{t}\rho+\nabla\cdot(\rho\vec v)=0,\qquad \text{three forces and one precession.}\;}
 $$
 
 Two statements, and the second is the boundary. The Pauli equation supplies a complete fluid reading: a positive density, a velocity that is the phase gradient minus the vector potential, and a spin density that is the spinor's polarisation. Continuity is exact and spin-independent; the guidance equation carries the Lorentz force, the quantum potential and the Stern–Gerlach force; the spin precesses at the Larmor frequency. The band's action slot is empty, so the fluid is read from the equation and not varied from an action, and the pressure is a stress rather than a thermodynamic function.
 
 **The article's thesis.** The Pauli fluid is the Schrödinger fluid with one more bilinear and one more force. The density and the flow are the Schrödinger fluid's; the spin density is new, and its two effects are the Stern–Gerlach force on the flow and the Larmor precession of the spin. Nothing else is added, and the absence of an action is the only gap.
 
-**The scope.** Non-relativistic spin-$\tfrac12$, Galilean kinematics, $h$ present, an external electromagnetic field, no pair creation. **The band's action slot is empty**; the equation is the band's content and the fluid is its reading.
+**The scope.** Non-relativistic spin-$\tfrac12$, Galilean kinematics, the constant of action present, an external electromagnetic field, no pair creation. **The band's action slot is empty**; the equation is the band's content and the fluid is its reading.
 
 **Position.** The band's fluid slot, between [the band's content](spin-1-2-quantum-physics-in-biquaternionic-form.html) and [the band's thermal slot](the-non-relativistic-spin-half-thermodynamics-the-pauli-gas-the-band-does-not-write-and-the-limit-that-would-produce-it.html). It is the Galilean companion of [the Schrödinger fluid](schrodinger-fluid-equations-from-the-polar-action.html).
 
@@ -30,18 +32,18 @@ The received letters, recorded once. The literature writes the electric scalar p
 $$
 \chi=\begin{pmatrix}\chi_{\uparrow}\\\chi_{\downarrow}\end{pmatrix},\qquad
 \rho=\chi^{\dagger}\chi,\qquad
-\vec s=\frac{h}{4\pi}\chi^{\dagger}\vec\sigma\chi,\qquad
-\vec v=\frac{h}{4\pi m i}\frac{\chi^{\dagger}\nabla\chi-(\nabla\chi^{\dagger})\chi}{\rho}-\frac{q}{m}\vec A .
+\vec s=\frac{1}{4\pi}\chi^{\dagger}\vec\sigma\chi,\qquad
+\vec v=\frac{1}{4\pi m i}\frac{\chi^{\dagger}\nabla\chi-(\nabla\chi^{\dagger})\chi}{\rho}-\frac{q}{m}\vec A .
 $$
 
-The density is positive and vanishes only where both components vanish. The velocity is the phase gradient over the mass, shifted by the vector potential; it is the same object as the Schrödinger fluid's, with the minimal coupling included. The spin density is the polarisation vector: its magnitude is $\frac{h}{4\pi}\rho$ identically for a pure spinor, because a two-component spinor's Bloch vector has unit length. A mixed state would have a shorter Bloch vector, and the band's fluid is pure.
+The density is positive and vanishes only where both components vanish. The velocity is the phase gradient over the mass, shifted by the vector potential; it is the same object as the Schrödinger fluid's, with the minimal coupling included. The spin density is the polarisation vector: its magnitude is $\frac{1}{4\pi}\rho$ identically for a pure spinor, because a two-component spinor's Bloch vector has unit length. A mixed state would have a shorter Bloch vector, and the band's fluid is pure.
 
-The spin is not the velocity and it is not independent of the density. The spinor's four real components are the density, the phase and the two angles of the spin direction; **the magnitude is fixed at $\frac{h}{4\pi}\rho$**, so the polarisation is a direction and not a fourth density. The fluid's element therefore carries a density, a flow and a polarisation, and the polarisation is the new object relative to the Schrödinger rung.
+The spin is not the velocity and it is not independent of the density. The spinor's four real components are the density, the phase and the two angles of the spin direction; **the magnitude is fixed at $\frac{1}{4\pi}\rho$**, so the polarisation is a direction and not a fourth density. The fluid's element therefore carries a density, a flow and a polarisation, and the polarisation is the new object relative to the Schrödinger rung.
 
 The word is the polar decomposition. Write
 
 $$
-\chi=\sqrt{\rho}\,e^{2\pi iS/h}\,\xi,\qquad
+\chi=\sqrt{\rho}\,e^{2\pi iS}\,\xi,\qquad
 \xi^{\dagger}\xi=1,
 $$
 
@@ -52,9 +54,9 @@ with $\xi$ a unit two-spinor modulo its own phase. The phase $S$ gives the veloc
 The equation, with the electromagnetic field and $g$ kept.
 
 $$
-i\frac{h}{2\pi}\frac{\partial\chi}{\partial t}
-=\left[\frac{1}{2m}\Bigl(-i\frac{h}{2\pi}\nabla-q\vec A\Bigr)^{2}
--\frac{gq}{2m}\frac{h}{4\pi}\vec\sigma\cdot\vec B+q\,\omicron_{\mathrm{pot}}\right]\chi .
+i\frac{1}{2\pi}\frac{\partial\chi}{\partial t}
+=\left[\frac{1}{2m}\Bigl(-i\frac{1}{2\pi}\nabla-q\vec A\Bigr)^{2}
+-\frac{gq}{2m}\frac{1}{4\pi}\vec\sigma\cdot\vec B+q\,\omicron_{\mathrm{pot}}\right]\chi .
 $$
 
 Multiply by $\chi^{\dagger}$ and take the imaginary part.
@@ -62,7 +64,7 @@ Multiply by $\chi^{\dagger}$ and take the imaginary part.
 $$
 \frac{\partial\rho}{\partial t}+\nabla\cdot(\rho\vec v)=0,
 \qquad
-\vec v=\frac{h}{2\pi m}\nabla S-\frac{q}{m}\vec A .
+\vec v=\frac{1}{2\pi m}\nabla S-\frac{q}{m}\vec A .
 $$
 
 The continuity equation is exact, and the spin does not enter it. The reason is the same one the Dirac fluid gives: the spin's bracket is Hermitian and traceless, and the density's bracket is the identity; a variation of the phase cannot see the spin. The current is $\rho\vec v$, and the velocity is the gradient of the phase minus the vector potential.
@@ -79,7 +81,7 @@ m\frac{\mathrm{D}\vec v}{\mathrm{D}t}
 -\nabla Q
 +\nabla\bigl(\vec\mu\cdot\vec B\bigr),
 \qquad
-Q=-\frac{h^{2}}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
+Q=-\frac{1}{8\pi^{2}m}\frac{\nabla^{2}\sqrt{\rho}}{\sqrt{\rho}},
 $$
 
 with $\vec\mu=(gq/2m)\vec s$ the magnetic moment and $\mathrm{D}/\mathrm{D}t=\partial_{t}+\vec v\cdot\nabla$. **Three forces and no pressure**: the Lorentz force, the gradient of the quantum potential, and the Stern–Gerlach force. The quantum potential is the Schrödinger fluid's; the spin force is the new term.
@@ -89,7 +91,7 @@ The spin force is the gradient of the magnetic coupling. It is not a pressure an
 The quantum potential is a stress, not an equation of state. The stress's divergence is minus the density times the gradient of $Q$, and the stress is
 
 $$
-\sigma_{Q,ij}=\frac{h^{2}}{16\pi^{2}m}\rho\,\partial_{i}\partial_{j}\ln\rho,
+\sigma_{Q,ij}=\frac{1}{16\pi^{2}m}\rho\,\partial_{i}\partial_{j}\ln\rho,
 $$
 
 which is the Schrödinger fluid's stress. The spin adds a momentum flux whose divergence is the Stern–Gerlach force; its explicit form is the gradient of the coupling $\vec\mu\cdot\vec B$, not an isotropic pressure. Neither stress is a function of the density alone, so the fluid has no equation of state in the thermodynamic sense.
@@ -121,7 +123,7 @@ Four configurations, and the first two are exact.
 
 *The homogeneous spinor.* $\rho$ and $\xi$ constant, $\vec A=0$, $\vec B$ uniform. The velocity vanishes, the continuity is trivial, and the spin precesses at $\omega_{L}$. **This is the band's Larmor solution**, and it is the fluid at rest with a rotating polarisation.
 
-*The plane wave.* $\chi=\sqrt{\rho}\,e^{i(\vec k\cdot\vec r-\omega t)}\xi$ with $\xi$ constant. The density is uniform, the velocity is $\frac{h}{2\pi m}\vec k-\frac{q}{m}\vec A$, and the spin precesses. **This is a polarised beam**, and it is the fluid's uniform-flow solution.
+*The plane wave.* $\chi=\sqrt{\rho}\,e^{i(\vec k\cdot\vec r-\omega t)}\xi$ with $\xi$ constant. The density is uniform, the velocity is $\frac{1}{2\pi m}\vec k-\frac{q}{m}\vec A$, and the spin precesses. **This is a polarised beam**, and it is the fluid's uniform-flow solution.
 
 *The Stern–Gerlach beam.* A spinor in a field with a linear gradient, $\vec B=B(z)\vec e_{z}$. The spin force $\nabla(\vec\mu\cdot\vec B)$ splits the up and down components; the two components follow different guidance equations, and the beam splits. The solution is the band's Stern–Gerlach article's, read as a two-fluid flow.
 
@@ -131,7 +133,7 @@ No generic solution is known. The three forces couple the density, the phase and
 
 ## Checks
 
-1. $\rho=\chi^{\dagger}\chi$ is positive; $\vec v=\frac{h}{2\pi m}\nabla S-\frac{q}{m}\vec A$; $\lvert\vec s\rvert\le\frac{h}{4\pi}\rho$.
+1. $\rho=\chi^{\dagger}\chi$ is positive; $\vec v=\frac{1}{2\pi m}\nabla S-\frac{q}{m}\vec A$; $\lvert\vec s\rvert\le\frac{1}{4\pi}\rho$.
 2. Continuity is exact and spin-independent; the spin's bracket is traceless.
 3. The guidance equation has three forces: Lorentz, quantum, Stern–Gerlach.
 4. The spin precesses at $\omega_{L}=gqB/2m$; $g=2$ is the band's value.
@@ -156,9 +158,9 @@ The band's missing action is the only gap. The fluid has stresses and no equatio
 |---|---|
 | $\chi$ | the two-component Pauli spinor |
 | $\rho=\chi^{\dagger}\chi$ | the density |
-| $S$ | the phase, $\chi=\sqrt{\rho}e^{2\pi iS/h}\xi$ |
-| $\vec v$ | $\frac{h}{2\pi m}\nabla S-\frac{q}{m}\vec A$ |
-| $\vec s=\frac{h}{4\pi}\chi^{\dagger}\vec\sigma\chi$ | the spin density |
+| $S$ | the phase, $\chi=\sqrt{\rho}e^{2\pi iS}\xi$ |
+| $\vec v$ | $\frac{1}{2\pi m}\nabla S-\frac{q}{m}\vec A$ |
+| $\vec s=\frac{1}{4\pi}\chi^{\dagger}\vec\sigma\chi$ | the spin density |
 | $\vec\mu=\frac{gq}{2m}\vec s$ | the magnetic moment |
 | $Q$ | the quantum potential |
 | $\sigma_{Q}$ | the quantum stress; the spin momentum flux is $\nabla(\vec\mu\cdot\vec B)$ |
