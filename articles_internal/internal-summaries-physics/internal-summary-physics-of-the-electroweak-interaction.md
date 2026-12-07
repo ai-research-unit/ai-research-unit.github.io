@@ -67,7 +67,7 @@ $$
 \qquad
 \tilde A_{\Xi_{\mathrm{Hig}},2}=\tilde A_{\Xi_{\mathrm{Hig}}}-\tilde\nabla_{\Xi_{\mathrm{Hig}}}\Gamma,
 \qquad
-D=\tilde\nabla_{\Xi_{\mathrm{Hig}}}+\frac{2\pi i\,ϙ}{h}\tilde A_{\Xi_{\mathrm{Hig}}},
+D=\tilde\nabla_{\Xi_{\mathrm{Hig}}}+\frac{2\pi\,i\,ϙ}{h}\tilde A_{\Xi_{\mathrm{Hig}}},
 $$
 
 $$
@@ -159,7 +159,7 @@ and its consequence is the rule the whole flavour sector runs on: **a bare Dirac
 **The quantised central phase.**
 
 $$
-\boxed{\;L=\pi i m\,e_t+\pi n\,\vec U,\qquad m\equiv n\pmod 2\;}
+\boxed{\;L=\pi\,i\,m\,e_t+\pi\,n\,\vec U,\qquad m\equiv n\pmod 2\;}
 $$
 
 **The non-trivial claim.** The allowed central phases are quantised and their two labels are **locked mod $2$**: a half-turn in the centre and a half-turn in the representative direction must come together. The intrinsic group is therefore $(\mathrm{SU}(2)\times\mathrm{U}(1))/\mathbb{Z}_2$, and the kernel fixes which theta angles are available. This is the part's one dynamical-looking constraint that is genuinely the algebra's: it comes from the topology of $\mathrm{U}(2)$, not from an added assumption.
@@ -175,7 +175,7 @@ $$
 **The abelian mechanism, which works, and the non-abelian one, which does not.** The framework's scalar is $\tilde\Xi=\xi e_t\in\mathbb{B}_{C}$, central, and the connection coefficient is central too, so left and right multiplication agree and the covariant derivative stays on $e_t$:
 
 $$
-D_{\imath}\tilde{\Xi}\Big|_{\langle\tilde{\Xi}\rangle}=\frac{2\pi i\,ϙ}{h}\,A_{\imath}\,\langle\tilde{\Xi}\rangle,
+D_{\imath}\tilde{\Xi}\Big|_{\langle\tilde{\Xi}\rangle}=\frac{2\pi\,i\,ϙ}{h}\,A_{\imath}\,\langle\tilde{\Xi}\rangle,
 \qquad
 V(\xi^{*}\xi)=\beta\Bigl(\xi^{*}\xi-\frac{v^{2}}{2}\Bigr)^{2},\qquad |\xi|=\frac{v}{\sqrt2},
 \qquad
@@ -199,7 +199,9 @@ $$
 
 **The non-trivial claim.** The condensate proportional to the identity is what makes the breaking custodial: the potential depends only on $\mathrm{tr}(\Xi_{\mathrm{Hig}}^{\dagger}\Xi_{\mathrm{Hig}})$, so it has an $SU(2)_L\times SU(2)_R$ larger than the local one, and the vacuum breaks it to the diagonal $SU(2)_V$. The tree-level $\rho$ is then exactly one, and $M_{W^1}=M_{W^2}$ is the residual $\mathrm{U}(1)_{\mathrm{em}}$ and not an arithmetic accident.
 
-**Two checkable numbers.** The sector has five measured quantities and four tree-level relations, so one combination is a genuine test; it passes at tree level to the accuracy of the one-loop correction. Route A — measured $g$, $g_Y$, $v$ — gives $80.24$ and $91.51$ GeV and is a consistency check on the relations, not a pure tree statement.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Two checkable numbers.** The sector has five measured quantities and four tree-level relations, so one combination is a genuine test; it passes at tree level to the accuracy of the one-loop correction. Route A — measured $g$, $g_Y$, $v$ — gives $2.6220\times10^{-18}$ and $2.9901\times10^{-18}$ and is a consistency check on the relations, not a pure tree statement.
 
 **One member without a block.** `the-higgs-mechanism-as-an-erasure-of-information-in-biquaternionic-form` reads the same breaking as a loss of information; it adds a reading and no equation, which is why the section's block stands on the potential and this article is listed.
 
@@ -237,7 +239,7 @@ $$
 
 **The non-trivial claim.** Three and not more, because the vacuum polarisation has more freedom than the three inputs fix, and the freedom is three-dimensional: eight transverse components, less two from the photon's local invariance, less three from the three inputs. Each parameter measures one thing — $S$ the isospin-breaking slope, $T$ the custodial-breaking value (that is, $\rho$ written as a deviation), $U$ the custodial-breaking slope. The fit is over-determined: some twenty quantities against three parameters, which is why it can fail and why the fact that it does not is a test.
 
-**The prediction.** The fit put the Higgs in a window, and it was found at $125$ GeV inside it. This is the one place in the sector where a precision fit predicted a mass before discovery, and the prediction assumed the Standard Model content, the oblique truncation and the measured top mass. It does not generalise: a new sector enters with three unknown parameters, so what the fit supplies there is a region in the $S$–$T$ plane.
+**The prediction.** The fit put the Higgs in a window, and it was found at $4.0845\times10^{-18}$ inside it. This is the one place in the sector where a precision fit predicted a mass before discovery, and the prediction assumed the Standard Model content, the oblique truncation and the measured top mass. It does not generalise: a new sector enters with three unknown parameters, so what the fit supplies there is a region in the $S$–$T$ plane.
 
 **What the algebra contributes and does not.** It gives the *reason* three combinations survive; it does not give their values, which are set by the particle content, and the particle content is the row marked *no route yet*. Two of the three parameters were used earlier in the part — $\rho=1$ at tree level, and $\rho-1\approx\alpha T$ — and this article is where $T$ is finally defined.
 
@@ -353,7 +355,7 @@ J^{+}_{\imath}=\tilde{\Xi}_{\mathrm u}^{\dagger}iR_{\vec e_x}\,\gamma_{\imath}(1
 $$
 
 $$
-\Gamma(\mu\to e\nu_{\mathrm{neu},e}\bar\nu_{\mathrm{neu},\imath})=\frac{G_{\mathrm F}^2m_\mu^5}{192\pi^3},\qquad \tau_{\imath}=\frac{1}{\Gamma}=2.1873\ \mu\mathrm{s}.
+\Gamma(\mu\to e\nu_{\mathrm{neu},e}\bar\nu_{\mathrm{neu},\imath})=\frac{G_{\mathrm F}^2m_\mu^5}{192\pi^3},\qquad \tau_{\imath}=\frac{1}{\Gamma}=4.0572\times10^{37}.
 $$
 
 **The non-trivial claim.** The chiral vertex is **one basis operator**, its multipliers are named, and its nilpotency is a theorem; that shape is algebraic and exact. What is not algebraic is any reason for nature to have used that shape with that strength, or on the left half only. The shape is the framework's; the strength and the asymmetry are inputs. That sentence is the part's verdict in miniature.
@@ -406,7 +408,7 @@ $$
 **The part in six formulas.**
 
 $$
-\exp(\mathbb B_{\Xi_{\mathrm{Hig}}})=\mathrm{U}(2),\qquad L=\pi i m e_t+\pi n\vec U,\ m\equiv n\pmod 2,\qquad \varkappa_L=\varkappa_R\ \text{(mass invariant)},
+\exp(\mathbb B_{\Xi_{\mathrm{Hig}}})=\mathrm{U}(2),\qquad L=\pi\,i\,m\,e_t+\pi\,n\,\vec U,\ m\equiv n\pmod 2,\qquad \varkappa_L=\varkappa_R\ \text{(mass invariant)},
 $$
 
 $$
