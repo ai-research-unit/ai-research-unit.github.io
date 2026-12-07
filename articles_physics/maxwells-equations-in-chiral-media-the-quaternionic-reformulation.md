@@ -65,7 +65,7 @@ $$
 \vec j_{\mathrm n}=Z\,\vec j,
 $$
 
-in which both halves are electric field strengths in volts per metre and the current slot is a field gradient in volts per square metre. This balances the electric and magnetic halves in the same way as the field-strength biquaternion $\tilde F=i\vec E-c\vec B$ of *The Field-Strength Biquaternion and Its Invariants*. The source's own §4 normalisation, which puts the square root of the permeability under the electric field and the square root of the permittivity under the magnetic field, differs from this one by a constant factor, and a constant factor does not change $(12)$. Substituting the Drude–Born–Fedorov relations in the time-harmonic Maxwell equations and using $2\pi\nu_{\Phi}=\omega\sqrt{\epsilon\mu}$ gives the chiral system
+in which both halves are electric field strengths of the same dimension and the current slot is a field gradient, one power above them. This balances the electric and magnetic halves in the same way as the field-strength biquaternion $\tilde F=i\vec E-c\vec B$ of *The Field-Strength Biquaternion and Its Invariants*. The source's own §4 normalisation, which puts the square root of the permeability under the electric field and the square root of the permittivity under the magnetic field, differs from this one by a constant factor, and a constant factor does not change $(12)$. Substituting the Drude–Born–Fedorov relations in the time-harmonic Maxwell equations and using $2\pi\nu_{\Phi}=\omega\sqrt{\epsilon\mu}$ gives the chiral system
 
 $$
 \mathrm{rot}\,\vec{\mathcal E}=ik_\Phi\bigl(\vec{\mathcal H}+\beta\,\mathrm{rot}\,\vec{\mathcal H}\bigr),
@@ -488,8 +488,8 @@ The two things a reader should carry away are the two wavenumbers and the fact t
 | $2\pi\nu_{\Phi}=\omega\sqrt{\epsilon\mu}=\omega/c$ | Medium wavenumber |
 | $c=1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
 | $\vec D=\epsilon(\vec E+\beta\,\mathrm{rot}\,\vec E)$, $\vec B=\mu(\vec H+\beta\,\mathrm{rot}\,\vec H)$ | Drude–Born–Fedorov constitutive relations |
-| $\vec{\mathcal E}=\vec E$, $\vec{\mathcal H}=Z\vec H$ | §4 normalised fields of the reformulation, both in $\mathrm{V\,m^{-1}}$ |
-| $\vec j_{\mathrm n}=Z\vec j$ | Normalised current density, in $\mathrm{V\,m^{-2}}$; the scalar of $(18)$ is $\mathrm{div}\,\vec{\mathcal E}$ |
+| $\vec{\mathcal E}=\vec E$, $\vec{\mathcal H}=Z\vec H$ | §4 normalised fields of the reformulation, both of the same dimension |
+| $\vec j_{\mathrm n}=Z\vec j$ | Normalised current density, a gradient above the fields; the scalar of $(18)$ is $\mathrm{div}\,\vec{\mathcal E}$ |
 | $\tilde F=i\vec E-c\vec B=i\vec E-Z\vec H$ | Field-strength biquaternion of the rest of the series; $Ξ=-i\tilde F$ |
 | $Ξ=\vec{\mathcal E}+i\vec{\mathcal H}$, $\tilde{Ξ}=\vec{\mathcal E}-i\vec{\mathcal H}$ | The two diagonalising combinations; $\tilde{Ξ}=Ξ^{*}$ for real fields |
 | $\nu_{\Phi}^+=\nu_{\Phi}/(1+\nu_{\Phi}\beta)$, $\nu_{\Phi}^-=\nu_{\Phi}/(1-\nu_{\Phi}\beta)$ | The two chiral wavenumbers; both $=\nu_{\Phi}$ at $\beta=0$ |
