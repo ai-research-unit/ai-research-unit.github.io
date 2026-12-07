@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/what-the-one-loop-coefficient-is-for-in-electrodynamics_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the coefficient slot of *Biquaternion Universe Quantum Electrodynamics*, and its question is what the
@@ -21,7 +23,7 @@ $$
 \alpha^{-1}(0)=137.036,\qquad
 \alpha^{-1}(m_Z)=127.952,\qquad
 a_e=\frac{\alpha}{2\pi}+\cdots=1.1597\times10^{-3},\qquad
-\Delta E_{2S-2P}=1\,057.8\ \mathrm{MHz}
+\Delta E_{2S-2P}=1.430\times10^{-34}
 \;}
 $$
 
@@ -30,7 +32,7 @@ $$
 | the input, $\alpha^{-1}(0)$ | $137.035\,999\,084(21)$ |
 | the prediction at the $Z$ scale, $\alpha^{-1}(m_Z)$ | $127.952(9)$ |
 | the magnetic moment, $a_e$ | $1.159\,652\,180\,59(13)\times10^{-3}$ |
-| the Lamb shift, $2S_{1/2}-2P_{1/2}$ | $1\,057.8$ MHz |
+| the Lamb shift, $2S_{1/2}-2P_{1/2}$ | $1.430\times10^{-34}$ |
 
 **What it does not do.** It does not derive $\alpha$. The charge is the category's parameter, and its value is the
 measurement's. The coefficient's business is the *relation* between the values at different scales, not the value
@@ -38,7 +40,7 @@ itself.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
 metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
-$h$ enters only through the angle $\theta=2\pi S/h$.
+$h$ enters only through the angle $\theta=2\pi S$.
 
 ## The Input
 
@@ -145,7 +147,7 @@ down to $1.1596\times10^{-3}$. The three-loop term is $+1.48\times10^{-8}$, thre
 value sits at the sum, which is why the series is a test and not a fit.
 
 **What the agreement tests.** The coefficient's finite part, the number of charged species (through the two-loop
-piece), and the absence of a constituent structure in the electron down to $10^{-18}$ m. It does not test the
+piece), and the absence of a constituent structure in the electron down to $2.468\times10^{16}$. It does not test the
 category's high-scale completion, because the moment is an infrared quantity: the loop momentum is of order $m_e$,
 and the $Z$ scale never enters.
 
@@ -161,10 +163,10 @@ hydrogen levels that the Dirac equation leaves degenerate. The Bethe estimate is
 $$
 \Delta E_{2S_{1/2}-2P_{1/2}}
 \simeq\frac{\alpha^{5}m_ec^{2}}{3\pi}\ln\frac{1}{\pi\alpha}
-\approx1.02\ \mathrm{GHz},
+\approx1.378\times10^{-34},
 $$
 
-against a measured $1\,057.8$ MHz. The estimate is the logarithm's, and the three-per-cent difference is the
+against a measured $1.430\times10^{-34}$. The estimate is the logarithm's, and the three-per-cent difference is the
 non-logarithmic part the estimate omits.
 
 **Where the logarithm comes from.** The Uehling potential's correction is a Fourier transform whose argument is
@@ -179,19 +181,19 @@ atomic signature, and it is the measurement that made the coefficient's scale de
 was reachable.
 
 **The correction to the stub's formula.** The stub printed $\frac{4\alpha^{5}m_ec^{2}}{3\pi}\ln\frac1\alpha$, which
-evaluates to $5.34$ GHz, five times the measured value. The correct estimate is the one above: the coefficient
-$\frac{1}{3\pi}$ with the logarithm $\ln\frac{1}{\pi\alpha}$, which is $1.02$ GHz. The two changes are the factor four
+evaluates to $7.216\times10^{-34}$, five times the measured value. The correct estimate is the one above: the coefficient
+$\frac{1}{3\pi}$ with the logarithm $\ln\frac{1}{\pi\alpha}$, which is $1.378\times10^{-34}$. The two changes are the factor four
 and the $\pi$ inside the logarithm; the first is the stub's error and the second is the convention's, and together they
 account for the factor five.
 
 ## The Shift Is Three Terms, and the Smallest One Has the Memorable Sign
 
-**The single most common misreading of the Lamb shift.** "The Lamb shift is the Uehling potential." It is not. The measured $1\,057.8$ MHz is a sum of **three** one-loop contributions of the same order in $\alpha$, and the Uehling term is not the largest — it is the smallest, and it is **negative**:
+**The single most common misreading of the Lamb shift.** "The Lamb shift is the Uehling potential." It is not. The measured $1.430\times10^{-34}$ is a sum of **three** one-loop contributions of the same order in $\alpha$, and the Uehling term is not the largest — it is the smallest, and it is **negative**:
 
 | contribution | the loop | sign | size |
 |---|---|---|---|
-| Uehling (vacuum polarisation) | the bubble on the Coulomb line | **lowers** the $s$-state | $\approx-27$ MHz |
-| vertex correction | the triangle at the proton's line | **raises** it | $\approx+1\,017$ MHz |
+| Uehling (vacuum polarisation) | the bubble on the Coulomb line | **lowers** the $s$-state | $\approx-3.65\times10^{-36}$ |
+| vertex correction | the triangle at the proton's line | **raises** it | $\approx+1.374\times10^{-34}$ |
 | magnetic (anomalous moment) | $F_2$'s term in the bound state | depends on $j$ | the remainder |
 
 **Why the total is positive and the vacuum polarisation is not the reason.** The vertex correction dominates by a factor of nearly forty, so the observed shift's sign is the vertex's. A reader who has understood "the vacuum polarisation screens the charge, so the potential is steeper at short range" and expects that to *be* the Lamb shift has understood a real effect and attached it to the wrong observable. **The Uehling term is a small negative part of a positive whole**, and its being the term with the cleanest physical story is exactly why the misreading survives.
@@ -257,8 +259,8 @@ produce the whole electromagnetic sector, and the coefficient is why.
 8. The one-loop moment. $\alpha/(2\pi)=1.1614\times10^{-3}$.
 9. The two-loop term. $-0.328\,478\,965(\alpha/\pi)^{2}=-1.77\times10^{-6}$.
 10. The moment's agreement. Twelve digits.
-11. The Lamb estimate. $1.02$ GHz against $1\,057.8$ MHz.
-12. The stub's error. $5.34$ GHz, five times too large.
+11. The Lamb estimate. $1.378\times10^{-34}$ against $1.430\times10^{-34}$.
+12. The stub's error. $7.216\times10^{-34}$, five times too large.
 13. The bound. New charged physics enters the running and the moment.
 14. The input count. One charge and the masses.
 
@@ -266,8 +268,8 @@ produce the whole electromagnetic sector, and the coefficient is why.
 
 The coefficient has four uses: it fixes the charge, predicts its scale dependence, predicts the magnetic moment and
 the Lamb shift, and bounds new physics. The input is $\alpha^{-1}(0)=137.036$; the prediction at the $Z$ is
-$127.952$; the moment agrees to twelve digits; the Lamb shift is $1\,057.8$ MHz against a Bethe estimate of
-$1.02$ GHz.
+$127.952$; the moment agrees to twelve digits; the Lamb shift is $1.430\times10^{-34}$ against a Bethe estimate of
+$1.378\times10^{-34}$.
 
 It does not derive the charge's value and does not compute the hadronic piece. It turns the one input into the
 relations, and the relations are the category's predictions. The running is the relation between scales, the moment

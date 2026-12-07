@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/what-the-one-loop-coefficient-is-for-in-electrodynamics.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The one-loop coefficient has four uses: it fixes the charge at one scale, predicts it at every other scale, predicts the magnetic moment and the Lamb shift, and bounds new physics through the agreement of the three. It does not explain the value it fixes and does not supply the hadronic piece:
 
 $$
@@ -10,7 +12,7 @@ $$
 \alpha^{-1}(0)=137.036,\qquad
 \alpha^{-1}(m_Z)=127.952,\qquad
 a_e=\frac{\alpha}{2\pi}+\cdots=1.1597\times10^{-3},\qquad
-\Delta E_{2S-2P}=1\,057.8\ \mathrm{MHz}
+\Delta E_{2S-2P}=1.430\times10^{-34}
 \;}
 $$
 
@@ -19,7 +21,7 @@ $$
 | the input, $\alpha^{-1}(0)$ | $137.035\,999\,084(21)$ |
 | the prediction at the $Z$ scale, $\alpha^{-1}(m_Z)$ | $127.952(9)$ |
 | the magnetic moment, $a_e$ | $1.159\,652\,180\,59(13)\times10^{-3}$ |
-| the Lamb shift, $2S_{1/2}-2P_{1/2}$ | $1\,057.8$ MHz |
+| the Lamb shift, $2S_{1/2}-2P_{1/2}$ | $1.430\times10^{-34}$ |
 
 ## The Load-Bearing Ideas
 
@@ -67,7 +69,7 @@ a_e=\frac{\alpha}{2\pi}-0.328\,478\,965\left(\frac{\alpha}{\pi}\right)^{2}
 =1.159\,652\,180\,59(13)\times10^{-3}.
 $$
 
-The one-loop term is $\alpha/(2\pi)=1.1614\times10^{-3}$; the two-loop term is $-1.770\times10^{-6}$, about $0.15$ per cent of the first, moving the moment down to $1.1596\times10^{-3}$; the three-loop term is $+1.48\times10^{-8}$, three orders smaller again. The measured value sits at the sum; the twelve-digit agreement is the category's most precise test. It tests the finite part, the species count through the two-loop piece, and the absence of constituent structure in the electron down to $10^{-18}$ m — but not the high-scale completion, because the loop momentum is of order $m_e$ and the $Z$ scale never enters. A deviation would mean a new charged particle or interaction coupling to the electron.
+The one-loop term is $\alpha/(2\pi)=1.1614\times10^{-3}$; the two-loop term is $-1.770\times10^{-6}$, about $0.15$ per cent of the first, moving the moment down to $1.1596\times10^{-3}$; the three-loop term is $+1.48\times10^{-8}$, three orders smaller again. The measured value sits at the sum; the twelve-digit agreement is the category's most precise test. It tests the finite part, the species count through the two-loop piece, and the absence of constituent structure in the electron down to $2.468\times10^{16}$ — but not the high-scale completion, because the loop momentum is of order $m_e$ and the $Z$ scale never enters. A deviation would mean a new charged particle or interaction coupling to the electron.
 
 ### 4. The Lamb shift
 
@@ -76,14 +78,14 @@ The coefficient also splits the levels the Dirac equation leaves degenerate. The
 $$
 \Delta E_{2S_{1/2}-2P_{1/2}}
 \simeq\frac{\alpha^{5}m_ec^{2}}{3\pi}\ln\frac{1}{\pi\alpha}
-\approx1.02\ \mathrm{GHz},
+\approx1.378\times10^{-34},
 $$
 
-against a measured $1\,057.8$ MHz; the three-per-cent difference is the non-logarithmic part the estimate omits. The logarithm comes from the Uehling potential's Fourier transform: the atomic wavefunction samples $r\sim1/(\alpha m_e)$, so the logarithm is $\ln(1/\alpha)$ up to the $\pi$ inside the coupling's definition, the ratio of Compton wavelength to Bohr radius. The splitting is the running read at two scales, the electron's mass and the Bohr radius — the running's atomic signature, visible before the $Z$ scale was reachable. The stub printed $\frac{4\alpha^{5}m_ec^{2}}{3\pi}\ln\frac1\alpha$, which is $5.34$ GHz, five times too large: the factor four is the stub's error and the $\pi$ inside the logarithm the convention's, together accounting for the factor five.
+against a measured $1.430\times10^{-34}$; the three-per-cent difference is the non-logarithmic part the estimate omits. The logarithm comes from the Uehling potential's Fourier transform: the atomic wavefunction samples $r\sim1/(\alpha m_e)$, so the logarithm is $\ln(1/\alpha)$ up to the $\pi$ inside the coupling's definition, the ratio of Compton wavelength to Bohr radius. The splitting is the running read at two scales, the electron's mass and the Bohr radius — the running's atomic signature, visible before the $Z$ scale was reachable. The stub printed $\frac{4\alpha^{5}m_ec^{2}}{3\pi}\ln\frac1\alpha$, which is $7.216\times10^{-34}$, five times too large: the factor four is the stub's error and the $\pi$ inside the logarithm the convention's, together accounting for the factor five.
 
 ### 5. The shift is three terms
 
-"The Lamb shift is the Uehling potential" is the most common misreading of the measurement. The measured $1\,057.8$ MHz is a sum of three one-loop terms of the same order: the **Uehling** term (the bubble), about $-27$ MHz, which **lowers** the $s$-state; the **vertex** correction, about $+1\,017$ MHz, which raises it; and the **magnetic** term from $F_2$, whose sign depends on $j$. **The total's sign is the vertex's**, and the term with the clearest physical story is the smallest and negative.
+"The Lamb shift is the Uehling potential" is the most common misreading of the measurement. The measured $1.430\times10^{-34}$ is a sum of three one-loop terms of the same order: the **Uehling** term (the bubble), about $-3.65\times10^{-36}$, which **lowers** the $s$-state; the **vertex** correction, about $+1.374\times10^{-34}$, which raises it; and the **magnetic** term from $F_2$, whose sign depends on $j$. **The total's sign is the vertex's**, and the term with the clearest physical story is the smallest and negative.
 
 The Uehling term is still worth isolating, for two reasons: it is **radius-free** (the proton's charge radius enters the measured shift and not this term, which is why the shift measures the radius), and its **coefficient is fixed** by the same $-\tfrac53$, so a new light charged particle moves it by a computable amount. Small, sign-definite and coefficient-fixed is a better instrument than large and parameter-dependent.
 
@@ -108,14 +110,14 @@ The input, the running, the moment and the bound on new physics are not four com
 2. The running is $\alpha^{-1}(\mu)=\alpha^{-1}(0)-\frac{2}{3\pi}\sum_{f:m_f<\mu}Q_f^{2}\ln(\mu/m_f)$, piecewise across nine thresholds, giving $\alpha^{-1}(m_Z)=127.952(9)$.
 3. The fraction rows sum to $0.05902$ ($8.09$); the per-species logarithms sum to $9.09$; both endpoints give $127.95$.
 4. The magnetic moment is $\alpha/(2\pi)$ plus two- and three-loop terms, agreeing to twelve digits at $1.159\,652\,180\,59\times10^{-3}$.
-5. The Lamb shift is the Bethe $1.02$ GHz against $1\,057.8$ MHz, the stub's $5.34$ GHz being five times too large.
+5. The Lamb shift is the Bethe $1.378\times10^{-34}$ against $1.430\times10^{-34}$, the stub's $7.216\times10^{-34}$ being five times too large.
 
 ## One-Sentence Version
 
-The coefficient turns one measured charge into the scale dependence, the twelve-digit magnetic moment and the $1\,057.8$ MHz Lamb shift, and its agreement across the three bounds new charged physics — without ever deriving the charge itself.
+The coefficient turns one measured charge into the scale dependence, the twelve-digit magnetic moment and the $1.430\times10^{-34}$ Lamb shift, and its agreement across the three bounds new charged physics — without ever deriving the charge itself.
 
 ## What This Simplification Omits
 
-- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi S/h$), the checks list, the summary, the notation table and the further reading.
+- The conventions preamble (metric with four $+1$, weight $\varepsilon=(1,-1,-1,-1)$, $ϙ^{2}/(4\pi)=\alpha$, the angle $2\pi S$), the checks list, the summary, the notation table and the further reading.
 
-Kept: the four numbers and their table; the input's zero-momentum condition, one-generator argument and the charge-matrix eigenvalues; the $\beta$ function, the integrated piecewise formula, the four-row staircase and the step table with the $0.05902$ fractions, the $4.84+4.25=9.09$ logarithms and the $127.95$ endpoint; the moment series with its one-, two- and three-loop sizes and what it tests; the Bethe estimate, the logarithm's origin and the stub's $5.34$ GHz error; the four uses as one calculation and the input/prediction ledger.
+Kept: the four numbers and their table; the input's zero-momentum condition, one-generator argument and the charge-matrix eigenvalues; the $\beta$ function, the integrated piecewise formula, the four-row staircase and the step table with the $0.05902$ fractions, the $4.84+4.25=9.09$ logarithms and the $127.95$ endpoint; the moment series with its one-, two- and three-loop sizes and what it tests; the Bethe estimate, the logarithm's origin and the stub's $7.216\times10^{-34}$ error; the four uses as one calculation and the input/prediction ledger.
