@@ -15,6 +15,11 @@ Internal working note, 2026-12-06. Instructions for the agent doing the migratio
 **The table immediately below is the state *before* the six branches were merged; the post-merge measurement and
 its audit are at the end of this section.**
 
+**After the $c$ pass, 2026-12-06.** `migration_sweep.py --all` reads 2 226 files, **37 failing**, **1 188 counted hard
+hits**, **584 carrying the sentence**; 161 further files carry review-level questions and no hard hit. The `files
+failing` row of the table below (335) is that older census's own count on its own instrument, not today's 37, and the
+two are not to be subtracted from one another.
+
 Measured with `articles_internal/migration_sweep.py --all`, after the instrument
 corrections listed at the end of this note, and counted on the **hard flag** — a review-level hit is a question, not a
 number; see the seventeenth-session block for the switch and its cost.
@@ -1513,6 +1518,80 @@ manifests). The merge runs `scan.py` over the 523 for the residual, `migration_s
 regression, and `check2.js` over every touched file. **The residual is not expected to be zero**: the medium lines and
 the names are held, and the report of this pass is the list of survivors with reasons, not a zero.
 
+### What the eight found: 398 of 523, and the queue was a glyph count
+
+**All eight returned, one commit each, no conflict and no file outside its manifest.** The measured result:
+
+| agent | 01 | 02 | 03 | 04 | 05 | 06 | 07 | 08 |
+|---|---|---|---|---|---|---|---|---|
+| changed | 42 | 50 | 44 | 56 | 48 | 61 | 49 | 48 |
+| untouched | 20 | 13 | 21 | 11 | 15 | 6 | 17 | 22 |
+
+**398 changed, 125 untouched.** On the 398 the screen reads 10 320 before and 1 960 after: **8 360 of weight
+converted**, about four thousand sites. KaTeX over the same files: **83 494 spans, 0 errors**. The sweep on the 398
+moves from 399 hard hits in 40 failing files to **320 in 11** — the c work does not touch the sweep's classes, so that
+movement is the incidental repair of unit tokens, and no file regressed.
+
+**The 125 untouched are the finding, not the failure.** Eleven carry a strong shape and every one of them is a hold:
+`velocity-space-as-hyperbolic-geometry` says in its own conventions "throughout, $c$ is the **speed of light in the
+medium**"; `the-adiabatic-fluid-above-m-c` spends $c$ as a **field amplitude** ($V(c)$, $V'(c)/c=\mu_\Xi+4\mu_s c^{2}$);
+`the-gauge-identity-the-anomaly` spends it as the **Faddeev–Popov ghost** ($s\psi=-i\varkappa c\psi$, $c^{2}=0$);
+`what-the-biquaternion-algebra-cannot-do` uses $c^{2}=c$ for an **idempotent eigenvalue**. The other 114 were dispatched
+on bare-$c$ count alone and never read.
+
+**What the residual actually is.** After the pass the corpus carries 827 $c^{2}$, 77 $c\,t'$ and 689 $/c$ inside math
+spans, in 141 + 30 + 94 files. The 827 classify: **536 medium** (55 files that declare $c=1/\sqrt{\epsilon\mu}$),
+**28 ghost** (14 files), **21 subject** (the three pairs of §*Three pairs*), and **242 in 69 files** that are a mixed
+bag — the $c$ field of the "above $m c$" family, the coefficient $c$ of a matrix, the pages whose parent is still
+open. **The old count of 2 494 $c^{2}$ was a glyph count.** The letter $c$ in this corpus is the ghost, the Wilson
+coefficient $c_F$, the field amplitude, $\cos\theta$ abbreviated, an eigenvalue, and the medium's speed; the vacuum
+anchor is a minority of its uses. That is why `mc^{2}` could not be swept, and it is also why the queue was smaller
+than the count.
+
+**Two defects the pass found by reading, not by counting.** (1) **The prose residue.** `exercise-the-relativistic-
+kinematics-of-a-two-body-decay` lost every $c$ in its displays and kept both the sentence that declared $c$ the
+medium's speed and the notation row that defined $c$ and $c_0$. A page whose sentences still set up a symbol its
+displays no longer print is half-migrated, and no counter sees it: the shapes are gone, the algebra is legal, and the
+page reads as if the letter were about to return. (2) **A link's title is the target's title.** `the-eikonal-of-four-
+carriers` retitled its link to "Above $m_e$" in the same commit that left the target's heading at $M_{\mathrm{VR}}$;
+the link now repeats the heading. **The rule for both: a page is done when nothing outside the displays still assumes
+the constant** — the sentence, the notation table, and the cross-reference are part of the read.
+
+**The resolution that took the longest, and it goes in the doctrine.** A page that declares $c$ the speed *in the
+medium* is not a $c$-queue page. Its $c$ is a ratio already — $c/c_0$ with $c_0=1$ — and deleting it would delete the
+material's optics. The corpus says so itself: `the-classical-free-particle` writes "$c = 1/\sqrt{\epsilon\mu}$, and
+$c_0=1$ the vacuum speed of light; **in vacuum $c=c_0$**". So there are three letters and not one:
+
+| letter | is | the move |
+|---|---|---|
+| $c$ in a page that declares a medium | the ratio $c/c_0$, dimensionless, $<1$ | **keep**, and the page is already migrated |
+| $c_0$ | the vacuum anchor, which the corpus already sets to 1 | **replace by 1** where a display prints it |
+| $c$ in a vacuum page | the anchor | **delete** (§*The Five Replacements*) |
+
+That distinction is the reason 55 files keep 536 $c^{2}$ sites and are done, and it is the reason the next session must
+not re-open them.
+
+### The general-$c$ group: four pages, and the constant as their subject
+
+**What is left of the letter is two groups and nothing else.** The first is a group of pages that keep $c$ general by
+their own declaration while their content is the vacuum, and they need the whole-page read the eight agents were told
+not to attempt:
+
+| pair | sites | why it is open | the rewrite |
+|---|---|---|---|
+| `the-classical-free-particle-and-inertial-frames` | 18 + 16 | declares $c=1/\sqrt{\epsilon\mu}$ and $c_0=1$, then treats the vacuum; its thesis is the **contraction** $c\to\infty$ | $c\to1$ throughout; the contraction becomes the slow-motion corner, $V\to0$, and the sentence that called the Galilean group "the $c\to\infty$ limit" says instead that it is the limit in which every velocity is small |
+| `the-null-four-momentum` | 47 + 24 | its heading is *The Cone Derives $c$* — the page's subject **is** the constant | the cone derives the **unit** speed, not a value: "the propagation speed is $1$, and it is $1$ in every inertial frame, from the multiplicativity of the norm"; the argument is untouched, the number is stated |
+
+**The second group is the three subject pairs**, and the $c$ pass changed nothing about their standing: they are queue 5
+and they are decisions (§*Three pairs*). `the-null-four-momentum` belongs with them in kind even though it is not in
+their list, and that is the honest reading — a page whose question is *what fixes the speed* is the same page as one
+whose question is *what fixes the charge*. **The two are not to be swept; they are to be answered.**
+
+**The method, since it is the method this pass proved.** One reader per pair, both sides in the same hand; convert the
+displays, then re-read every sentence that mentions the constant, then the notation table, then the cross-references
+that name the page's title. The gate is the same three commands, and the sign that the page is done is not a zero — it
+is that removing the letter left every claim standing at the value $1$.
+
 ## Three pairs that are not migration work
 
 **The three physics pairs the sweep still fails are pages whose subject is the constant**, and reading them settles
@@ -1996,24 +2075,28 @@ is right about `-A` and wrong about the file, because a tracked file ignores `.g
 
 ## What Remains
 
-**The queue on 2026-12-06, after the six branches and the second pass.** The table below this block is the pre-merge
-census; this is the measured state of the same tree the second pass left — `migration_sweep.py --all`: 2 226 files,
-**37 failing, 1 191 hard hits**.
+**The queue on 2026-12-06, after the six branches, the second pass and the $c$ pass.** The table below this block is the
+pre-merge census; this is the measured state of the same tree the $c$ pass left — `migration_sweep.py --all`: 2 226
+files, **37 failing, 1 188 hard hits**. Corpus-wide the pass moved 3 hard hits and repaired four files, all of it
+incidental — the instrument is blind to $c$ — while on the 398 pages it touched it took 40 failing files to 11 by
+repairing unit tokens the pages also carried.
 
 | queue | files | what is left | the move |
 |---|---|---|---|
 | **1. internal, unit shapes** | 31 | token 398 (17 files), bare 196 (16), mixed 96 (18), word 69 (11), header 15 (9), angle 29 (5), ħ 160 (17), action 198 (12) | the value conversion with the table, page by page; mechanical, no decision |
-| **2. the constant $c$** | 409 | 2 494 $c^{2}$ sites, 145 $c\,t'$, 16 $v/c$ | per page: $mc^{2}\to m$ where the quantity is a rest energy, $c$ kept where it is the medium's speed |
+| **2. the constant $c$** | 398 written, 141 holding | 827 $c^{2}$ — of which **536 medium, 28 ghost, 21 subject, 242 open** — and 77 $c\,t'$, 689 $/c$ | **two groups only**: the pages of §*The General-$c$ Group* and the subject pairs; the medium and the names are closed |
 | **3. $k_B$** | 71 | 656 sites | $T$ becomes an energy; per page, with the temperature's own definition |
 | **4. the action constant** | 3 + 17 | ħ 126 + 60 + 160, action 80 + 28 + 198 | the internal 17 are queue 1; the six physics files are queue 5 |
 | **5. the six subject files** | 6 | three pairs, 221 + 55 token hits and 126 + 60 ħ | decisions, not edits (§*Three pairs*) |
 | **6. the brace class** | 5 | 41 of the 124 sites, 38 + 2 + 1 | waits on queue 5 |
 
 **The honest reading of the sweep's 37.** Thirty-one are internal pages with unit shapes still in place — queue 1, and
-the only queue that is mechanical. Six are the subject pairs, which no amount of editing decides. **And the two
-thousand five hundred $c$ sites are in no queue the instrument has ever held:** they sit on pages the sweep calls clean,
-spread over 409 of the 1 044 pairs, and they are the same defect as the constant of action one level down. A corpus
-count of "clean pairs" that does not carry the $c$ queue is not a count of the migration.
+the only queue that is mechanical. Six are the subject pairs, which no amount of editing decides. **The $c$ sites are
+now counted and classified** (§*What the eight found*): 8 360 units of weight were written on 398 pages, and what is
+left of the letter is 536 medium sites that are already ratios, 28 ghost sites, 21 subject sites, and 242 in 69 files
+that divide into the general-$c$ group, the field amplitude of the "above $m c$" family, and the coefficient $c$ of a
+matrix. **A corpus count of "clean pairs" still does not carry the $c$ queue**, but the queue is now two named groups
+and no longer a number.
 
 **Counted, not estimated — the pre-merge census, kept as it was measured.** `articles_internal/migration_sweep.py --all`, 2026-12-06, after
 the one hundred committed pairs — one of them, `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down`, units
@@ -2068,6 +2151,12 @@ fifty-two pairs and B's ninety-nine**, untouched since the fifteenth session and
 in A alone, 101 failing files, and its 41+ band holds eleven pairs. (7) **The two sentence-only pairs**, each needing
 the sentence at the first Planck number and nothing else. (8) **Markup, last because it is cheapest**: 158 sites in 53
 files, mechanical, and it needs no unit judgement at all (§*M*).
+
+**The $c$ pass leaves two items this list did not have.** (a) **The 114 bare-$c$ files that were dispatched and never
+read** — 63 physics, 54 mirrors, 8 internal. They entered a manifest on a bare-letter count of six or more, which is the
+weakest screen in the pass, and they are the only part of the 523 that no one has looked at. Each needs one question:
+is this letter the anchor, the medium's ratio, or a name. (b) **The four general-$c$ pages of §*The General-$c$ Group***
+and the three subject pairs, which are the whole of what is left of the letter in the class that matters.
 
 **What this session changed about the shape of the queue.** The instrument now sees `h c` without a thin space, so class
 C is **not** a residue of odd glyphs: 489 of its sites are the plainest possible writing of the constant, and the pass
