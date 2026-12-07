@@ -11,13 +11,15 @@
 The display keeps operators of dimension at most four. The effective theory keeps operators of any dimension but orders them by $p/\Lambda$. Different cuts, and different kinds of statement.
 
 ### 2. Chiral perturbation theory
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 With $N_f$ massless flavours the quark kinetic term has $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$, broken to the diagonal by the condensate. The pions are the $N_f^2-1$ broken generators, collected in $U=\exp(2i\Pi/f_\pi)$.
 
 $$
 \mathcal L_\chi=\frac{f_\pi^2}{4}\sum_{\imath}\mathrm{Tr}\big(\partial_{\imath} U\,\partial_{\imath} U^\dagger\big)+\frac{f_\pi^2}{4}\mathrm{Tr}\big(\chi U^\dagger+U\chi^\dagger\big).
 $$
 
-$f_\pi\simeq92\ \mathrm{MeV}$ measured; Gell-Mann–Oakes–Renner, $m_\pi^2=-2(m_u+m_d)\langle\bar qq\rangle/f_\pi^2$, fixes the *form* and leaves the condensate measured.
+$f_\pi\simeq3.01\times10^{-21}$ measured; Gell-Mann–Oakes–Renner, $m_\pi^2=-2(m_u+m_d)\langle\bar qq\rangle/f_\pi^2$, fixes the *form* and leaves the condensate measured.
 
 ### 3. Three more effective theories
 The nonlinear sigma model on its own; the Skyrme model, where the four-derivative term stabilises a soliton whose winding number is baryon number; the axion, where the theta angle becomes a field with a periodic potential.

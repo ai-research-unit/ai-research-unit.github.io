@@ -36,6 +36,8 @@ crossover region in which neither is systematic, and no article pretends the cro
 
 ## Chiral Perturbation Theory
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The symmetry that organises it.** With $N_f$ massless flavours the quark kinetic term has an
 $\mathrm{SU}(N_f)_L\times\mathrm{SU}(N_f)_R$ symmetry that the vacuum breaks to the diagonal $\mathrm{SU}(N_f)_V$ by
 the quark condensate. The broken generators are the pions: $N_f^2-1$ of them, eight for three flavours.
@@ -53,7 +55,7 @@ $$
 with $\chi$ proportional to the quark mass matrix. The first term is the nonlinear sigma model; the second is what the
 quark masses do, and it is the only place they enter at this order.
 
-**The two numbers that follow.** $f_\pi\simeq92\ \mathrm{MeV}$, measured, and the Gell-Mann–Oakes–Renner relation
+**The two numbers that follow.** $f_\pi\simeq3.01\times10^{-21}$, measured, and the Gell-Mann–Oakes–Renner relation
 $m_\pi^2=-2(m_u+m_d)\langle\bar qq\rangle/f_\pi^2$, which converts a measured pion mass into a statement about the
 condensate. The relation is a prediction of the *form*; its content is the measured condensate.
 
@@ -259,8 +261,8 @@ not a theory. The statement is the expansion's definition and not a limitation o
 **The counting check.** Two leading constants plus ten next-order ones for $N_f=3$; the numbers match the
 Gasser–Leutwyler list and the category's parameter counts elsewhere.
 
-**The mass-relation check.** $m_{\pi^\pm}^2=B_0(m_u+m_d)$ with $B_0\approx2.7\ \mathrm{GeV}$ and
-$m_u+m_d\approx7\ \mathrm{MeV}$ gives $m_\pi\approx139\ \mathrm{MeV}$. The check is the GMOR relation read as a
+**The mass-relation check.** $m_{\pi^\pm}^2=B_0(m_u+m_d)$ with $B_0\approx8.82\times10^{-20}$ and
+$m_u+m_d\approx2.29\times10^{-22}$ gives $m_\pi\approx4.54\times10^{-21}$. The check is the GMOR relation read as a
 prediction for the mass ratio.
 
 **The Gell-Mann–Okubo check.** $4m_K^2=3m_\eta^2+m_\pi^2$ holds to a few per cent with the measured masses, and the
