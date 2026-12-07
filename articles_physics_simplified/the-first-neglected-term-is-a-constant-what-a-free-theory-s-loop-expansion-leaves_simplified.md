@@ -3,10 +3,12 @@
 ----> <a href="../articles_physics/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** A free theory's loop expansion has two terms and stops. The second is the Gaussian determinant, whose logarithm is the vacuum energy density — a constant. The third would need a vertex and is exactly zero. The corner's remainder shifts no row, no mass and no propagator, and is visible only as a difference between two boundary conditions.
 
 $$
-\boxed{\;\Gamma[\phi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\phi_{\mathrm{cl}}]+\hbar\,(\text{constant})+0\cdot\hbar^{2}+\cdots\;}
+\boxed{\;\Gamma[\phi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\phi_{\mathrm{cl}}]+\frac{1}{2\pi}\,(\text{constant})+0+\cdots\;}
 $$
 
 ## The Load-Bearing Ideas
@@ -16,7 +18,7 @@ $$
 Around the saddle the generating functional is the classical exponential times the Gaussian determinant times a bracket. In an interacting theory that bracket is a sum of one-vertex diagrams, then two-vertex diagrams. Here every vertex is zero, so every bracket is the empty sum:
 
 $$
-Z[J]=e^{\frac{i}{\hbar}S[\phi_{\mathrm{cl}}]}\;\det(K)^{-1/2}\left(1+0+0+\cdots\right).
+Z[J]=e^{2\pi iS[\phi_{\mathrm{cl}}]}\;\det(K)^{-1/2}\left(1+0+0+\cdots\right).
 $$
 
 The series is not asymptotic. It ends, for want of objects to add.
@@ -26,7 +28,7 @@ The series is not asymptotic. It ends, for want of objects to add.
 The determinant's logarithm is
 
 $$
-\frac{\hbar}{2}\mathrm{Tr}\ln K=-\int\mathrm d^{4}x\;\mathcal E_{0},
+\frac{1}{4\pi}\mathrm{Tr}\ln K=-\int\mathrm d^{4}x\;\mathcal E_{0},
 $$
 
 the zero-point energy density times the volume. In the display the one-loop term is a function of the field, because the loop's mass depends on the field. Here the masses are constants, so the trace is field independent and the term is a constant.
@@ -46,8 +48,8 @@ Every Euler–Lagrange equation is blind to a constant, because a derivative of 
 Between two plates the zero-point sum depends on the separation, and the difference is finite:
 
 $$
-\frac{E}{A}=-\frac{\pi^{2}\hbar c}{720L^{3}},\qquad
-P=\frac{\pi^{2}\hbar c}{240L^{4}}=1.3\times10^{-3}\ \mathrm{Pa}\ \text{at}\ L=1\ \mu\mathrm{m}.
+\frac{E}{A}=-\frac{\pi c}{1440L^{3}},\qquad
+P=\frac{\pi c}{480L^{4}}=1.76\times10^{-116}\ \text{at}\ L=2.468\times10^{28}.
 $$
 
 That pressure is a difference of two constants, which is the only way a constant becomes a measurement.
@@ -65,7 +67,7 @@ There is no order at which anything is left out. That is why this is the weakest
 A Gaussian integral equals its saddle-point value,
 
 $$
-Z[J]=\exp\!\left(\frac{i}{\hbar}S_{\mathrm{cl}}[J]\right)\det K^{-1/2},
+Z[J]=\exp\!\left(2\pi iS_{\mathrm{cl}}[J]\right)\det K^{-1/2},
 $$
 
 and both factors are exact. "The classical solution" is therefore not the first term of a series; it is the object.
@@ -95,7 +97,7 @@ difference of two such constants, and the Casimir energy is that difference.
 2. The determinant's logarithm is the vacuum energy density, a constant.
 3. The next term needs a vertex, and the layer has none, so it is identically zero.
 4. The constant shifts no row, no mass and no propagator, so every quantity built from the rows is exact.
-5. Its only observable shadow is a difference between boundary conditions — the Casimir pressure, $1.3\times10^{-3}$ Pa at one micrometre.
+5. Its only observable shadow is a difference between boundary conditions — the Casimir pressure, $1.76\times10^{-116}$ at one micrometre.
 
 ## One-Sentence Version
 

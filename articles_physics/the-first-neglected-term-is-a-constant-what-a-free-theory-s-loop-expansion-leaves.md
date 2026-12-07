@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The loop expansion is an expansion in powers of the quantum of action. Its first term is
@@ -18,13 +20,13 @@ number added to the action, and the only way to see that number is to compare tw
 **The answer.**
 
 $$
-\boxed{\;\Gamma[\phi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\phi_{\mathrm{cl}}]+\hbar\,(\text{constant})+0\cdot\hbar^{2}+\cdots\;}
+\boxed{\;\Gamma[\phi_{\mathrm{cl}}]=S_{\mathrm{cl}}[\phi_{\mathrm{cl}}]+\frac{1}{2\pi}\,(\text{constant})+0+\cdots\;}
 $$
 
 **The four parts.** (1) The corner is the classical limit, $\varepsilon_{\mathrm{cls}}\to0$, and the coordinate it moves is the one the
 loop expansion counts in. (2) The term it *exploits* is the Gaussian determinant $\det K^{-1/2}$; the term it would
 *delete* at the next order is a diagram with one vertex, and there is none. (3) The number it prints is $0$: the
-coefficient of every non-constant term in $\hbar$ is zero. (4) What it refuses is a truncation error — there is no
+coefficient of every non-constant term is zero. (4) What it refuses is a truncation error — there is no
 order at which anything is left out, only a constant that is there.
 
 **Standing.** The density is $\mathcal L_{\mathrm{free}}$, twenty-nine rows, no vertex, ten parameters. The
@@ -34,30 +36,30 @@ difference. Both are stated in [the Regulator article](../articles_physics/the-f
 
 ## Origin of the Model
 
-The loop expansion is a bookkeeping of powers of $\hbar$, and in a theory with no vertex the bookkeeping stops after
+The loop expansion is a bookkeeping of powers of the loop count, and in a theory with no vertex the bookkeeping stops after
 one line.
 
 **The expansion.** For a field $\phi$ with action $S$, the generating functional is
 
 $$
-Z[J]=\int\mathcal D\phi\;\exp\left(\frac{i}{\hbar}\left(S[\phi]+\int J\phi\right)\right).
+Z[J]=\int\mathcal D\phi\;\exp\left(2\pi i\left(S[\phi]+\int J\phi\right)\right).
 $$
 
 Expanding around the saddle $\phi_{\mathrm{cl}}$ and keeping the quadratic term gives
 
 $$
-Z[J]=e^{\frac{i}{\hbar}S[\phi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+\mathcal O(\hbar)\right),
+Z[J]=e^{2\pi iS[\phi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+\mathcal O(\text{one loop})\right),
 $$
 
 where $K$ is the second variation of the action at the saddle. The determinant is the one-loop term; the
-$\mathcal O(\hbar)$ is the first term that a vertex could correct.
+$\mathcal O(\text{one loop})$ is the first term that a vertex could correct.
 
-**Where the series stops.** In an interacting theory the $\mathcal O(\hbar)$ bracket is a sum over diagrams with one
+**Where the series stops.** In an interacting theory the $\mathcal O(\text{one loop})$ bracket is a sum over diagrams with one
 vertex, the next order a sum over two, and the expansion is asymptotic. In this layer every vertex is deleted, so
 every bracket beyond the determinant is the empty sum:
 
 $$
-Z[J]=e^{\frac{i}{\hbar}S[\phi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+0+0+\cdots\right).
+Z[J]=e^{2\pi iS[\phi_{\mathrm{cl}}]}\;\det\left(K\right)^{-1/2}\left(1+0+0+\cdots\right).
 $$
 
 The series does not fail to converge. It terminates, at the second term, for want of objects to sum.
@@ -66,7 +68,7 @@ The series does not fail to converge. It terminates, at the second term, for wan
 second is the determinant, which is the product of the eigenvalues of $K$ and whose logarithm is
 
 $$
-\frac{\hbar}{2}\mathrm{Tr}\ln K=-\int\mathrm d^4x\;\mathcal E_0,
+\frac{1}{4\pi}\mathrm{Tr}\ln K=-\int\mathrm d^4x\;\mathcal E_0,
 $$
 
 with $\mathcal E_0$ the zero-point energy density. The right-hand side is a constant times the volume: the
@@ -113,12 +115,12 @@ absolute value is not a prediction. What is finite is the difference between two
 parallel plates separated by $L$ the difference is
 
 $$
-\frac{E_{\mathrm{Casimir}}}{A}=-\frac{\pi^{2}\hbar c}{720L^{3}},
+\frac{E_{\mathrm{Casimir}}}{A}=-\frac{\pi c}{1440L^{3}},
 \qquad
-P=\frac{\pi^{2}\hbar c}{240L^{4}}.
+P=\frac{\pi c}{480L^{4}}.
 $$
 
-At $L=1\ \mu$m the pressure is $1.3\times10^{-3}$ Pa. That number is the corner's only observable shadow, and it is a
+At $L=2.468\times10^{28}$ the pressure is $1.76\times10^{-116}$. That number is the corner's only observable shadow, and it is a
 difference, not a term.
 
 ## The Chain
@@ -153,7 +155,7 @@ functional; its derivative gives the one-particle-irreducible vertices. In an in
 one-particle-irreducible diagrams. In this layer there are no such diagrams beyond the determinant, so
 
 $$
-\Gamma[\phi_{\mathrm{cl}}]=S[\phi_{\mathrm{cl}}]+\frac{\hbar}{2}\mathrm{Tr}\ln K.
+\Gamma[\phi_{\mathrm{cl}}]=S[\phi_{\mathrm{cl}}]+\frac{1}{4\pi}\mathrm{Tr}\ln K.
 $$
 
 **The comparison with the display.** The display's effective action begins with the classical action, continues with
@@ -204,7 +206,7 @@ fourth article's subject. A solution carries an energy, a momentum and a polaris
 three exhaust it. A reader who expects the corner to hand back a particle with a lifetime has asked the corner for
 something the layer never had.
 
-| object | order in $h/2\pi$ | changes a row? | changes a solution? |
+| object | loop order | changes a row? | changes a solution? |
 |---|---|---|---|
 | the classical action $S_{\mathrm{cl}}$ | $0$ | no | yes: it is the solution |
 | the determinant $\det K^{-1/2}$ | $1$ | no | no: it multiplies by a constant |
@@ -213,17 +215,17 @@ something the layer never had.
 
 ## Checks
 
-1. The determinant's order. $\Gamma=S+\tfrac{\hbar}{2}\mathrm{Tr}\ln K+\mathcal O(\hbar^{2})$, and the
-   $\mathcal O(\hbar^{2})$ term needs a vertex, so it is $0$.
+1. The determinant's order. $\Gamma=S+\tfrac{1}{4\pi}\mathrm{Tr}\ln K+\mathcal O(\text{two loops})$, and the
+   $\mathcal O(\text{two loops})$ term needs a vertex, so it is $0$.
 2. The scan of the vertex count. $53$ printed vertices, $53$ deleted by the ray, $0$ available, so the number of
    diagrams at every loop order is $0$.
 3. The mass shift. $\delta m^{2}\propto g^{2}\Lambda^{2}$ with $g=0$, so $\delta m^{2}=0$ and
    $\delta m^{2}/m^{2}=0$.
 4. The wave function. $Z=1+0$, so $\gamma=\tfrac12\mu\,\mathrm d\ln Z/\mathrm d\mu=0$.
-5. The Casimir pressure. $P=\pi^{2}\hbar c/(240L^{4})$; at $L=10^{-6}$ m,
-   $P=\pi^{2}(3.16\times10^{-26})/(240\times10^{-24})=1.3\times10^{-3}$ Pa.
-6. The energy per area. $|E|/A=\pi^{2}\hbar c/(720L^{3})=3.12\times10^{-25}/(7.2\times10^{-16})=4.3\times10^{-10}$
-   J m$^{-2}$ at the same $L$, and the product $P\cdot L=1.3\times10^{-9}$ J m$^{-2}$ equals $3|E|/A$, as it must
+5. The Casimir pressure. $P=\pi c/(480L^{4})$; at $L=2.468\times10^{28}$,
+   $P=1.76\times10^{-116}$.
+6. The energy per area. $|E|/A=\pi c/(1440L^{3})=1.45\times10^{-88}$ at the same $L$,
+   and the product $P\cdot L=4.35\times10^{-88}$ equals $3|E|/A$, as it must
    for a Casimir energy.
 
 ## Summary
@@ -234,7 +236,7 @@ identically zero, not small.
 
 The determinant shifts no row, no mass and no propagator, so every quantity built from the rows is exact. The
 corner's remainder is a constant, and a constant is observable only as a difference between two boundary
-conditions. The Casimir pressure at one micrometre, $1.3\times10^{-3}$ Pa, is the whole of what the corner leaves
+conditions. The Casimir pressure at one micrometre, $1.76\times10^{-116}$, is the whole of what the corner leaves
 behind.
 
 The corner is therefore both the weakest and the cleanest in the layer: it changes no formula, prints one number,
@@ -249,7 +251,7 @@ and the number is a zero.
 | $K$ | the second variation of the action at the saddle |
 | $\mathcal E_0$ | the zero-point energy density |
 | $L$ | the plate separation in the Casimir comparison |
-| $\hbar$ | the quantum of action, the corner's coordinate |
+| $\frac{1}{2\pi}$ | the quantum of action, the corner's coordinate |
 | $K$ | the fluctuation operator, field-independent here |
 | $S_{\mathrm{cl}}[J]$ | the classical action on the solution of $K\phi=J$ |
 | $Z[J]$ | the generating functional, a Gaussian in $J$ |
