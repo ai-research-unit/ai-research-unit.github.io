@@ -19,11 +19,11 @@ corrections listed at the end of this note.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 698 |
-| pairs failing | 346 — 82 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
+| pairs clean | 704 |
+| pairs failing | 340 — 76 on a unit shape alone, 114 on a unit shape and $\hbar$, 150 on $\hbar$ alone, 0 on the sentence alone |
 | internal files clean | 83 |
 | internal files failing | 54 — 21 on a unit shape alone, 15 on a unit shape and $\hbar$, 18 on $\hbar$ alone, 0 on the sentence alone |
-| files failing | 691 — 637 physics, 54 internal |
+| files failing | 679 — 625 physics, 54 internal |
 | $\hbar$-bearing files / occurrences | 482 / 2706 |
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
@@ -109,9 +109,51 @@ a letter that closes a bracket.
 
 **Four numbers, four different questions, and the first session mixed them.** A *pair* fails if either file does; a
 *file* fails if it has a hard shape or a missing sentence; a *hit* is a line, so one file can carry dozens; and a
-*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 691  hard hits 6759  with sentence 139`), and the JSON
+*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 679  hard hits 6694  with sentence 151`), and the JSON
 carries `fail` per file. Any count quoted without saying which of the four it is has been the source of every
 disagreement in this note.
+
+**Measured after the fourteenth session** (six pairs of class A: the QCD applications, the QCD thermodynamics, the
+muon, the index page, the gauge identity and the weak force). Failing files 691 → **679**, failing pairs 346 → **340**,
+class A 82 → **76** with its unit numbers 3078 → **3010**; B and C untouched to the pair and to the occurrence
+(114 / 1949 / 0). Unit shapes over the physics pairs 5030 → **4962**, the internal corpus unchanged at 736. Files carrying the sentence 139 → **151**, which is exactly the twelve
+edited files. $\hbar$ total 2706 → 2706, unchanged — six class-A pairs, so no machine word should move, and none did.
+**The file arithmetic closes**: 691 − 12 = 679, and the twelve are six pairs of two.
+
+**The A band table now reads 0 / 0 / 8 / 42 / 26 over 0 / 1 / 2–5 / 6–15 / 16–40 / 41+.** All six pairs this session
+were in the 6–15 band, 14 → 8. The 41+ count is 26, not the 25 printed in the last session's table: one pair carries
+exactly 41 unit occurrences and the boundary is `>=41`, so the previous table's `16–40` was one pair too wide. The
+class's remaining work is now nine tenths in the 16–40 and 41+ bands.
+
+**The session's real finding is a unit, not a page.** Five of the six pairs carried a **length, a time or a mass**, and
+on those the note's own table and a remembered number disagree by a factor that no page shows:
+
+$\sqrt{2\pi}=2.5066$: $1\ \mathrm m$ is $2.468\,312\times10^{34}$ in the table against $6.187\,141\times10^{34}$
+from the $\hbar$-based $l_P$, and the same $2.5066$ on $t_P$ ($7.399\,816\times10^{42}$ against $1.854\,9\times10^{43}$)
+and on the mass ($1.833\,009\times10^{7}$ per kg against $4.594\,7\times10^{7}$), and its **cube** on a length cubed. The first five
+pages were committed with the remembered numbers and were corrected in the sixth commit; the values in §*The
+Conversion Entries* are unchanged, because they were always right and are the reason the table exists. **A page whose
+units are energies needs no table; a page with one metre, one microsecond or one kilogram needs the table and nothing
+else.** The audit that closed the question: `git grep -E '6\.187|1\.8549|2\.1764'` returns nothing on `HEAD` before
+the session, so the five pages were the only lapses and no earlier session left one behind.
+
+**What the six pairs were, in the order of the queue.** (1) `the-applications-of-qcd` — nine MeV energies, one of them
+cubed, and a GMOR check that does not close on the page's own inputs: $139^{2}92^{2}/(2\cdot7)=1.168\times10^{7}$ is
+$(227\ \mathrm{MeV})^{3}$, not $(270\ \mathrm{MeV})^{3}$, a factor $0.593$ no conversion moves. (2) `the-qcd-thermodynamics`
+— the first **energy density**, $0.42\ \mathrm{GeV/fm}^{3}$, where the length unit enters as $(2.468\,312\times
+10^{19})^{3}$ and the page's "factor of thirty" is the check. (3) `the-muon-at-gamma-…` — units **and** the $c$-pass in
+one edit, because $v/c$ is the page's coordinate: five shapes, every one a cancellation, every ratio after the arrow
+unchanged, which is the proof $c$ was not lost. (4) `ai-physics-review` — the index page, four scales in summary
+tables, and six `\pi`-adjacency thin spaces the gate required on two rows. (5) `the-gauge-identity` — $e\cdot
+\mathrm{cm}$, a unit that is charge **times** length, both factors moving; and an $\eta'$ check that does not close
+either ($\sqrt6\cdot180^{2}/92=862.6$ MeV against the printed $950$). (6) `the-lagrangian-and-the-weak-force` —
+$M_W$, $G_F$ in two units, and the mirror carrying $1.2878\times10^{-8}$ **J**.
+
+**Two held classes, both new.** A *one-sided* pair: the weak-force mirror had been migrated to SI joules with the unit
+left in while its article still read $\mathrm{GeV}$ — the sweep flagged it as `bare` in every run of the last two
+sessions and no session opened the pair. A *unit that is the coordinate*: the muon page needed the §*E* rewrite of
+$v/c\to v$, which is the second page in the corpus (after `forty-six-of-sixty-two`) whose thesis is a ratio and whose
+migration is therefore a rewrite, not a factor.
 
 **Committed, one pair per commit.** The first five (`0b7bcf3` … `bdc6bb6`) were the pilot set; the fifteen below
 are the second and third sessions, `13c4118` … `4c101e8`; the five after them are the fourth, the eleven after
@@ -120,13 +162,14 @@ those the fifth (`f9812855` … `5b0ba4f2`), the eight after those the sixth (`e
 (`295f70b8b` … `3e6ef1ec4`, with the two instrument commits `866ba31c1` and `e8dd7d9c6` before them), the nine
 of the twelfth (`9e33d1926` … `1d5a142f6`, no instrument commit among them), and the five of the thirteenth
 (the octet pair, the Yukawa pair, the field-strength pair, the Gell-Mann–Okubo pair with the header fix inside it, and
-the non-relativistic-limit pair units-only).
+the non-relativistic-limit pair units-only). The fourteenth session's six pairs came in six commits,
+`04229b989` … `4af382d92`, the last of them carrying the five corrected pages and the weak-force pair together.
 The ninth session's fourteen pairs came in six commits, `c8402274a` … `bd1bb3ad9`, with the instrument commit
 `390897973` between the fourth and the fifth of them. The tenth session's twelve pairs came in twelve commits,
 `07bbbdfe0` … `e23a2f3b6`, with the instrument correction that closed class S (`7a074f03b`) between the tenth and
 the eleventh of them. The eleventh session's four pairs came in four commits, `a4d514647` … `1fe8bc5f9`, with the
 instrument commit `831bd1701` carried inside the third of them and five internal D3 files inside the fourth.
-**Ninety-one pairs and nine internal files in all.** Reports in `articles_internal/migration-reports/`.
+**Ninety-seven pairs and nine internal files in all.** Reports in `articles_internal/migration-reports/`.
 
 | pair | what moved |
 |---|---|
@@ -637,11 +680,11 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 82 pairs, and the two-to-five band is empty
+### A. Physics, a unit shape and no $\hbar$ — 76 pairs, and the two-to-five band is empty
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 0 | 0 | 14 | 43 | 25 |
+| pairs | 0 | 0 | 8 | 42 | 26 |
 
 **No pair in this class has a single unit any more.** Nineteen singletons are closed: eleven migrated, seven that the
 instrument had been falsely failing, and the last — `the-conformal-group-in-biquaternionic-form` — whose "unit" was the
@@ -653,7 +696,7 @@ established is the one to repeat in every band: find the value in the table or t
 delete the unit, place the sentence at the first Planck number *in each file that has one*, and commit the pair. Five
 of them needed a claim rewritten as well, and §*Corrections* names them.
 
-**The remaining 82 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
+**The remaining 76 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
 not 63 operations. The 26 pairs in the 41+ band are the class's largest single item and its most uniform: they are the
 phenomenology series — running couplings, hadron structure, the Landau pole, the Lamb shift, the proton radius, the
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
@@ -857,6 +900,15 @@ displayed quantity in SI units of integer dimension". Reading (a) — the struct
 `the-field-strength-biquaternion-and-its-invariants` now says — is a rewrite of one section; reading (b) makes the page
 a record of a convention it no longer uses. That is the author's call, as with the darwin lagrangian's $1/c^{2}$.
 
+**An inline `$` that crosses a line break is not math, and no count sees it.** Found on the gauge-identity page: its
+three-gluon identity was written with one `$` before the left side and the closing `$` two lines later, so every
+renderer printed the LaTeX and none of the sweep's nine shapes moved — the pattern is a `$` on a prose line, which the
+masking step treats as an opening delimiter and quietly deletes the rest of the line. **163 lines in 56 files** carry an
+odd number of unescaped `$` outside displays (measured: `sum(1 for l if l.count('$')%2)` per prose line, displays
+skipped). The repair is mechanical — join the two lines, or wrap the display — but it is *not* a unit repair, so it does
+not belong in a pair's migration; it belongs in a pass of its own, and until then the count of "clean pairs" overstates
+what a reader can read. Candidate for the next instrument: a ninth check that fails a file with an odd `$` in prose.
+
 **Inside every pair, and before its commit: the constant read.** The sweep cannot see $c$, $G$, $h$, $k_B$ or
 $\epsilon_0$ (§*D4*); one pass of §*The Five Replacements* against every display is part of the pair, not an extra
 step.
@@ -923,5 +975,12 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a table header's unit is the column's unit | the Gell-Mann–Okubo table printed "$m_{\mathrm{exp}}$ (kg)" over $1318$, $1192$, $1115$, $939$ — MeV. The header was wrong in the original, and the migration deletes it rather than repairing it; the MeV path ($1318\ \mathrm{MeV}\to4.307\times10^{-20}$) and the kg path ($2.3495\times10^{-27}$ kg $\to4.3067\times10^{-20}$) then agree, which is how the error was caught. `su3-representations-and-the-gell-mann-okubo…` |
 | a table column carries one unit | the same page's other table had three rows in eV and the fourth in joules, under an "$E\ (\mathrm{eV})$" header: $511\ \mathrm{keV}\times\gamma(0.9)=1.172\ \mathrm{MeV}=1.8783\times10^{-13}$ J. Convert each row by the unit it is actually in; the ratio column is the check that it was the last row's unit and not its value. `the-non-relativistic-limit…` |
 | a `\mathrm{}` group in a table header is a unit column | only when it is not a subscript. `\mathrm{dyn}` in `n_{\mathrm{dyn}}` is "dynamical", not the dyne, and the header extractor had no subscript exemption although the prose path had one since the eleventh session. Ten files left the failing set on the correction, all of them edits. `su3-representations-and-the-gell-mann-okubo…` |
+
+| a remembered Planck length is the table's | it is not, and this is the session's one real failure. The remembered $l_P$, $t_P$, $m_P$ are the $\hbar$-based ones, smaller by $\sqrt{2\pi}=2.5066$ than the table's ($1\ \mathrm m=2.468\,312\times10^{34}$ not $6.187\,141\times10^{34}$; $1\ \mathrm s=7.399\,816\times10^{42}$ not $1.854\,9\times10^{43}$), and a length *cubed* carries its cube. Five pages were committed with the remembered numbers before the discrepancy was noticed — the correction is one commit and the values in §*The Conversion Entries* never moved. **The energy entries are safe to remember; nothing else is.** |
+| a mirror's migrated value is its article's | not when the pair was migrated on one side only. `the-lagrangian-and-the-weak-force_simplified` carried $M_W=1.2878\times10^{-8}$ **J** from a pre-queue commit while its article still read $80.378\ \mathrm{GeV}$ — the same constant in two systems, in one pair. The sweep had been printing it as `bare 8: J` for two sessions and no session opened the pair. **A `bare` hit in a mirror is a disagreement with the article, not a formatting slip.** |
+| `\pi` followed by a letter is the gate's business only when it closes a bracket | the rule fires on any letter, so products with a *variable* need the thin space too: `2\pi i\nu`, `2\pi\nu`, `2\pi\,n/\beta`, `4\pi\,M_W/g`. Six occurrences across two table rows of `ai-physics-review` and one display of the weak-force page; the gate is right and the space is the fix. |
+| 163 lines in 56 files carry an odd `$` | a display-math span that crosses a line break renders as raw LaTeX and moves no count. Found on the gauge identity, measured corpus-wide, and queued as its own pass — see §*F*. |
+| the A band's 16–40 count was 43 | it is 42, and the 41+ band is 26: one pair carries exactly 41 unit occurrences, so the band edge is `>= 41` and the previous table's `16–40` was one pair too wide. |
+| "unit shapes 5752" is reproducible | no: the present script gives 5030 over the physics pairs and 736 over the internal corpus for the commit the figure was quoted from ($5766$ together). From this session the number is quoted with its definition — `token+bare+hybrid+word+header+quotient`, physics pairs alone — and the internal corpus is reported separately. |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
