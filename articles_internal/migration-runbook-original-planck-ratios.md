@@ -12,12 +12,15 @@ note (§*The exemptions audited*). The title and slug pass is closed (four pairs
 | # | remaining | size | what it needs |
 |---|---|---|---|
 | 1 | **`the-complete-action-of-the-primordial-model`** | 40 + 16 hard shapes in the pair | three normalisations re-derived in the Planck units (`c/h`, `\sqrt{2\pi/hc}`, `2\pi S/h`) and one paragraph rewritten; it argues the opposite convention in §*Units*. The only physics page left that does |
-| 2 | **the letter $c$** | **796 open files, 2 005 working sites, 2 907 names** (`migration_c_scan.py --all`); seven pages closed 2026-12-07/08 (§*The $c$ queue opened*, §*Three more pairs*) | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read |
-| 3 | **bare dimensionful numbers** | 541 `mixed` lines, none hard | a reader pass; the last thing to do, not the first |
-| 4 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
-| 5 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
-| 6 | **the exemptions, now audited** | 5 files, 241 shapes | two earned, two rewritten, one pair withdrawn (§*The exemptions audited*) |
-| 7 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
+| 2 | **`the-classical-electron-radius…` mirror** | 7 `m_ec` sites, 5 numbers | the mirror was never converted and its numbers are in a $2\pi$-shifted length convention; **recompute, do not substitute** (§*Three more pairs*) |
+| 3 | **the letter $c$** | **796 open files, 2 005 working sites, 2 907 names** (`migration_c_scan.py --all`); seven pages closed 2026-12-07 (§*The $c$ queue opened*, §*Three more pairs*) | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read |
+| 4 | **bare dimensionful numbers** | 541 `mixed` lines, none hard | a reader pass; the last thing to do, not the first |
+| 5 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
+| 6 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
+| 7 | **the exemptions, now audited** | 5 files, 241 shapes | two earned, two rewritten, one pair withdrawn (§*The exemptions audited*) |
+| 8 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
+
+**The instruments have two blind spots** — the unbraced `\mathrm m` and the letter `h` used as a step (§*Three more pairs*). Neither can be matched; both must be read.
 
 **The corpus is still being written.** One note (`the-classical-and-the-quantum-are-two-derivatives-of-one-function`)
 was rewritten at 19:21 after being converted at 19:12, and had to be converted a second time in the same hour; three
@@ -2696,6 +2699,28 @@ fails with 2 hard shapes at lines 228 and 230: `h` there is the **step of a fini
 in a residual table), not the constant of action. The `action` class matches `/h^{2}` and cannot tell the two apart.
 The file was being edited at 19:45, after the conversion at 19:12, so it is left alone and the false positive is
 recorded rather than papered over by renaming the author's step.
+
+**A blind spot found while checking the result, and one page behind it.** The sweep's unit patterns require
+`\mathrm{...}` **with braces**, or a numeral followed directly by the unit. The corpus also writes `\mathrm m` —
+unbraced, one space — and that form is invisible to every instrument. 5 388 `\mathrm ` tokens are unbraced in the
+two physics directories and almost all are named objects (`\mathrm T` the transpose, `\mathrm A` the potential,
+`\mathrm F` the field), so the form cannot be made a unit pattern without hundreds of false positives. **It has to be
+read, not matched.** Read, the metres are in one pair —
+`the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile`:
+
+| site | what it was | what it is |
+|---|---|---|
+| the boxed display, both mirrors | `r_e=e^{2}/4\pi m=2.818\times10^{-15}\ \mathrm m` | `r_e=e^{2}/4\pi m`; the numerals are the units article's |
+| the same display | `\lambda_{m_e}/2\pi=1/2\pi m=3.862\times10^{-13}\ \mathrm m` | `1/2\pi m` |
+| the cross-section sentence | `\sigma_T=8\pi r_e^{2}/3=6.652\times10^{-29}\ \mathrm m^{2}` | `8\pi r_e^{2}/3` |
+| the ratio check | `2.818\times10^{-15}/3.862\times10^{-13}=7.297\times10^{-3}` | `r_e/(\lambda_{m_e}/2\pi)=\alpha` |
+
+**That pair was migrated in shape and not in fact** — Planck-unit formulas with SI values bolted on, which is why no
+run of the sweep flagged it. **Its mirror was never converted at all**: it still reads `m_ec^{2}` and `m_ec` in seven
+places while the main reads `m`. It is left for the next pass because its five numbers are in a **$2\pi$-shifted length
+convention** — the mirror calls `\lambda=1/(m_ec)=5.988\times10^{22}` and "one radian of it $9.532\times10^{21}$",
+which is `2\pi/m` and not `1/m`. **Those numbers must be recomputed, not substituted**; converting the letter and
+leaving them would repeat exactly the failure §*D5* records. One page, five numbers, and a mirror.
 
 **The reading at the end of the pass.**
 

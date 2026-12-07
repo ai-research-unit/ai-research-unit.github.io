@@ -9,9 +9,9 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-r_e=\frac{e^{2}}{4\pi m_ec^{2}}=2.818\times10^{-15}\ \mathrm m,
+r_e=\frac{e^{2}}{4\pi m},
 \qquad
-\frac{\lambda_{m_e}}{2\pi}=\frac{1}{2\pi m_ec}=3.862\times10^{-13}\ \mathrm m,
+\frac{\lambda_{m_e}}{2\pi}=\frac{1}{2\pi m},
 \qquad
 \frac{r_e}{\lambda_{m_e}/(2\pi)}=\alpha
 \;}
@@ -26,7 +26,7 @@ Setting the electrostatic self-energy equal to the rest energy gives
 $$
 \frac{e^{2}}{4\pi r_e}=m_ec^{2}
 \quad\Longrightarrow\quad
-r_e=\frac{e^{2}}{4\pi m_ec^{2}}=2.818\times10^{-15}\ \mathrm m .
+r_e=\frac{e^{2}}{4\pi m}.
 $$
 
 No action constant appears: the corner has $e$, $m_e$ and $c$, and $r_e$ is what they make. It is the scale at which the classical self-energy becomes comparable with the rest energy, not a measured radius: experiment puts the electron's size below $2.468\times10^{16}$, five hundred times smaller.
@@ -49,7 +49,7 @@ with $a_0=1/(2\pi\alpha m_ec)=1.306\times10^{24}$. Each rung is one factor of $\
 
 ### 4. Why it cannot reconcile them
 
-A reconciliation would derive $\lambda_{m_e}$ from $r_e$. It cannot: one needs $h$ and the other does not. The corner can write the ratio and compute it — $2.818\times10^{-15}/3.862\times10^{-13}=7.297\times10^{-3}=\alpha$ — but the ratio is an input, not a consequence.
+A reconciliation would derive $\lambda_{m_e}$ from $r_e$. It cannot: one needs $h$ and the other does not. The corner can write the ratio and compute it — $r_e/(\lambda_{m_e}/2\pi)=\alpha$ — but the ratio is an input, not a consequence.
 
 ### 5. The ratio and the remainder are the same number
 
