@@ -3130,7 +3130,8 @@ GeV") and the threshold pair ("The Threshold at 1.022 MeV") although both articl
 entry is a copy of a title, and nothing checks the copy against the original** — the build's `check_redirects()`
 checks only that a link resolves, and both of these do. That is a fourth blind spot, and it is the subject of item 7.
 
-**2. The letter $c$ — 796 open files, 2 000 working sites, 2 907 names — about 250 pages of real work.** Not one site
+**2. The letter $c$ — 775 open files, 1 725 working sites, 2 870 names** (re-read at `a6667ff01`; 11 further pages
+`stated` and 119 sites with them — §*The conversion factor that no sweep can see*, item 5). Not one site
 is visible to `migration_sweep.py`; `migration_c_scan.py` is the only instrument that sees them. **The measurement of
 this pass is that two open pages in three hold no speed** (§*The $c$ queue opened*): the letter is a commutator
 constant, a coefficient, a matrix, an integration constant, a charge conjugation, a colour index or a central charge,
@@ -3142,7 +3143,9 @@ and the page was the measure's own page, where the conversion is the subject and
 `electromagnetism-in-media-the-local-complex-structure-at-work` (174, legitimate medium `c`) and
 `velocity-space-as-hyperbolic-geometry-in-biquaternionic-form` (101).
 
-**3. A dimensionful number with no unit after it, and the $2\pi$ it hides in a letter.** The sweep matches a unit; it cannot match a bare
+**3. A dimensionful number with no unit after it, and the $2\pi$ it hides in a letter.** *(The `mixed` half of this
+item is closed: all 529 lines were read against the Planck mass and every number is a ratio — §*The conversion factor
+that no sweep can see*, item 6, which carries the five worked checks and the one-line test.)* The sweep matches a unit; it cannot match a bare
 `3\times10^{19}` that means a voltage, nor a `7` that means a coupling. Two things mitigate: the corpus converts
 numbers with their units at the point of measurement, and the `mixed` shape flags any line holding both a Planck
 magnitude and an SI-sized one for review (543 such lines, none of them hard). A reader pass over those 543 lines is
@@ -4259,3 +4262,138 @@ reading `\mathrm{m}` that no sweep could see and a limit stated about an unnamed
 $(\hbar c)^{3}$ in its central derivation that was decoration and a count of the wrong quantity (the electron's mass in
 the old unit, used as a count of the anchor). **None of these is a physics judgement about whether a note may name its
 subject.** Each is a number that had stopped being checked, and the marker is what stopped it.
+
+## The conversion factor that no sweep can see, and the census re-read — 2026-12-07, second pass at `a6667ff01`
+
+The shape audit reads zero on 2 231 files. This pass looked for the two things a zero cannot exclude: **the letter
+`c` doing arithmetic in a display**, and **a twin that disagrees with its parent**. It found both, in the same family.
+
+### 1. `[1/c]` survived in the dimensional grading, and it was the last conversion factor in a display
+
+`the-complete-action-of-electrodynamics-the-integral-of-the-density` (both mirrors) still reasoned in SI:
+
+$$
+[\mathrm d^{4}r_{\Phi}]=L^{4},\qquad [1/c]=TL^{-1},\qquad
+[S]=TL^{-1}\cdot ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1}.
+$$
+
+The sweep certifies this page because `TL^{-1}` is not a unit token and `1/c` is not a unit shape. **The page's own
+sibling, `the-action-from-the-density-on-a-frame…`, was converted on 2026-12-07 and passes; the electrodynamics page
+was the last member of the family still dividing by the speed.** It now reads
+
+$$
+[\mathrm d^{4}r_{\Phi}]=L^{4},\qquad
+[S]=ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2},
+$$
+
+with the arithmetic spelled out: the density's `L^{-1}` against the measure's `L^{3}` leaves `L^{2}`, the `T^{-2}` stays,
+and the grading is **one factor of `L/T`, the speed, away from an action** — a factor that is one and is therefore not
+printed. The page names what the older writing inserted and says both gradings are the same number, so the conversion
+is recorded as history rather than silently dropped. The table row `1/c | TL^{-1}` is gone, `a joule-second` and
+`a joule-metre` are gone with it, and the checks and notation table now print `ML^{3}T^{-2}=1`.
+
+**The lesson is arithmetic, not editorial.** `ML^{-1}T^{-2}·L^{4}` is `ML^{3}T^{-2}`; the SI answer `ML^{2}T^{-1}` differs
+by exactly `L/T`. Any page that reaches `ML^{2}T^{-1}` from `L^{4}` has a `c` in it, printed or implied, and the letter
+is invisible to every instrument in this note.
+
+### 2. Two twins lagged their parents, and one of them argued with it
+
+| page | shape | verdict |
+|---|---|---|
+| `the-complete-action-of-the-standard-model…` parent vs twin | the parent says *"the temporal coordinate is already a length, so no conversion stands in front of the integral"*; the twin listed the conversion `TL^{-1}` as part of the current statement and called the action *"a joule-second"* | twin aligned to the parent; table row `ML^{2}T^{-1}` → `ML^{3}T^{-2}=1` |
+| `the-lagrangian-of-a-model-four-declarations-fix-one-density`, notation row | `\| $1$ \| The conversion $TL^{-1}$ **that stands once in front of the action** \|` | kept as the declaration that the conversion **is** 1, reworded so it no longer claims a factor stands there |
+| `the-complete-action-of-the-standard-model…`, check 2 | *"in the parent's SI grading … `[d^{4}r_{\Phi}]=L^{4}`"* — in SI the measure is `L^{3}T`, which is why the product was `ML^{2}T^{-1}` | the aside is now arithmetically true: `[d^{4}x]=L^{3}T` |
+
+**A twin is a check on its parent, and it was the only check that caught this.** The parent and the twin are edited in
+separate passes, and neither the build nor the sweep compares them.
+
+### 3. The duality page was the photon's case and had not been converted
+
+`electric-magnetic-duality-and-the-modular-group-in-biquaternionic-form` wrote the SI rotation of the free field —
+`\vec E\mapsto c\vec B`, `\vec B\mapsto-(1/c)\vec E`, and the Riemann–Silberstein vector `\vec E+i\,c\vec B`. The page
+declares no medium and is about the free field, so the corpus's photon rule applies (the photon article's own
+`c\vec B → \vec B`): five sites, now `\vec E\mapsto\vec B`, `\vec B\mapsto-\vec E`, `\vec E+i\vec B`, `F_{\mathrm{dual}}=i\vec E-\vec B`.
+
+### 4. Two pages whose letter was a prefactor
+
+| page | letter | converted |
+|---|---|---|
+| `the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit` + mirror | `(\tfrac{1}{2\pi}c)` in 16 places, `\nu_m=mc` | `\tfrac{1}{2\pi}` (and the element action's half of it, `\tfrac{1}{4\pi}`), `\nu_m=m` |
+| `the-relativistic-quantum-space-as-a-fluid` + mirror | `\vec v=c\tanh\theta\,\vec u`, `\tilde V_{\Phi}=ic\tilde U^{-2}`, `\nu_m=mc` | the speed is one; the notation row keeps the name and says *"which is one"* |
+
+**The notation row is the corpus's one allowed occurrence.** `the-complete-action-of-the-primordial-model` already
+keeps `| $c$ | the local speed of light, $TL^{-1}=1$ … which is the identity |`, and a page that drops the letter from
+every formula may keep the row that says why.
+
+### 5. The census, re-read, and the role it can now decide
+
+```
+open   files  775  letter  4595  named 2870  work 1725  c2  101  quo  24
+stated files   11  letter   139  named   20  work  119  c2    6  quo   2
+medium files  139  letter  3794  named  146  work 3648  c2  498  quo 504
+ghost  files   58  letter   765  named  461  work  304  c2   16  quo   2
+field  files   45  letter   241  named   67  work  174  c2   48  quo   3
+name   files    8  letter   115  named   16  work   99  c2    6  quo   0
+```
+
+**One new role, and it is a shortcut rather than a verdict.** A notation table that gives `c` a meaning
+(`| $c$ | the weighted mean of $\ln k_{i}$ |`) is the page saying what its letter is. Eleven open pages do it —
+central charge, `β`-function coefficient, weighted mean of `ln k`, Weyl-anomaly coefficients, *"the limiting speed of
+the frame structure"* — and they are now role `stated`: **read the row against the shapes**, not *no work*. The prose
+form was tried and withdrawn: `$c$ is the whole of the difference — and it is one` on the vacuum page matched it and is
+not a definition at all. **A loose definition test hides work; a notation row is a claim the page has made.**
+
+Two smaller corrections to the instrument: the unbraced `\mathrm c` (the critical field `B_{\mathrm c}`, the transpose)
+is no longer counted as the letter, and the totals line prints `stated` beside the other roles.
+
+### 6. The `mixed` bucket is closed, and the test that closes it
+
+529 rows carry one Planck-magnitude number and one SI-sized number on the same line. **All 529 are dimensionless
+Planck ratios**; the flagged numbers are the ratios and the "SI" numbers are exponents, counts and `2\pi` factors. The
+test is arithmetic, not editorial:
+
+> **multiply the number by `m_P = √(2π)·1.22×10^19 GeV = 3.06×10^19 GeV`.** A ratio lands on a familiar scale; a
+> leftover is already the familiar scale.
+
+Five worked checks, different pages and different quantity types:
+
+| page | number | × 3.06×10^19 GeV | what it is |
+|---|---|---|---|
+| `the-direction-the-remainder-grows…` | `m_e = 1.670×10^{-23}` | `0.511 MeV` | the electron mass |
+| `the-muon-at-γ=29.31…` | `p = 1.0097×10^{-19}` | `3.09 GeV` | `γ m_μ`, `29.31×0.1057` |
+| `the-bound-that-becomes-zero` | `M_{\mathrm{VR}} = 8.169×10^{-15}` | `2.5×10^5 GeV` | the left–right scale |
+| `three-gaps-in-the-standard-model` | `E_{\mathrm{sph}} = 2.938×10^{-16}` | `9 TeV` | the sphaleron |
+| `the-hierarchy-problem-and-naturalness` | `Λ = 3.27×10^{-17}`, `Λ^2 = 1.07×10^{-33}` | `1 GeV`, `1.07×10^{-33}` | the cutoff, and its square as a ratio |
+
+**A reader pass over the 44 lines whose numbers sit in the human band (`10^{-16}`–`10^{16}`) found no leftover**: every
+one is a ratio, a ratio squared, a coupling, `e^{-20}`, or a reciprocal. The bucket is closed; it is the strongest
+evidence in the corpus that the conversion was applied consistently, because the ratios reconstruct the SI masses they
+came from.
+
+### 7. What is left, in order
+
+**1. The letter `c`: 775 open files, 1 725 work sites, 2 870 names.** The reading queue, and nothing else can close it.
+Three facts make it smaller than the file count: **a third of the letters in the open pages are names** (the scan
+counts them); **11 pages state their letter in a notation row**; and of the eighteen open pages that say in prose or in
+a table that `c` is the light speed, **three say it in a table** — and one of those three
+(`curved-spacetime-kms-and-modular-flow`) is a page whose whole subject is a **varying local** speed in a medium and on
+a horizon, which is an **exception candidate, not a conversion** (`in units of r_s and c` is the shape). The other two
+are `ai-physics-review` (its bare `c` are `\det c`, a matrix, and `SU(3)_c`, a colour index — no speed at all) and the
+relativistic fluid, converted above.
+
+**2. The `\mathrm m` form stays read-not-matched.** Unchanged from §*F*: 5 388 unbraced `\mathrm ` tokens, almost all
+named objects (`\mathrm T` the transpose, `\mathrm A` the potential); a unit pattern would drown in false positives.
+
+**3. Three things the sweep still cannot see, all named, none counted.** A dimensionful bare number (no unit after
+it); the `2\pi` that is `\hbar` in one place and the speed in another; and a **twin that disagrees with its parent**,
+which is the only check that found this pass's defects. The first two need a reader; the third can be fitted as a
+comparison — the twins are named by convention (`_simplified`), and nothing yet diffs them.
+
+**4. `word = 6`, `angle = 61`.** Both verified false: the six `word` hits are `\mathrm{rad}` multiplying another unit
+(`\mathrm{V}\,\mathrm{rad}`), `20.7` with `\mathrm{rad}` in a damping column, and prose *"the ordinary sense"*; the `61`
+are `rad`, `mrad`, `urad`, `sr` in angle columns — **allowed by `DIMENSIONLESS`**. One oddity worth recording rather
+than fixing: `\omega_c = 2.378×10^{-32}\ \mathrm{rad}` prints an angular frequency with `rad` as its unit, which is
+right for `ω` and not for `ν`.
+
+**The sweep is still zero, and it is still not the measure of the work.** The measure of this pass was `grep` for a
+conversion factor in a display and a diff between a page and its twin; both found work the zero had already certified.

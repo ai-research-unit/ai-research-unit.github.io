@@ -22,9 +22,13 @@ Roles, decided from the page, not from the character:
           that name.  The cosines c_a, c_b, the coefficients c_F, c_d, c_s,
           the colour number N_c and the structure constant c_{{ij}} are
           counted as names inside any role, in the `named` column.
+  stated  a notation table gives c a meaning ("| $c$ | the weighted mean of
+          ln k |").  Half an answer: read the row against the shapes.  The
+          prose form ("one factor c is the whole of the difference") is not a
+          definition and is deliberately not matched.
   open    nothing on the page says what c is, so c is the speed of light and
-          c = 1.  This is the queue, and a hit is still a question: 2 905 of
-          the 5 356 letters in these pages turn out to be names.
+          c = 1.  This is the queue, and a hit is still a question: 2 870 of
+          the 4 595 letters in these pages turn out to be names.
 
 Shapes inside the open role, which is the work:
 
