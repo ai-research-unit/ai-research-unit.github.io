@@ -3,12 +3,12 @@
 ----> <a href="../articles_physics/forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Forty-six of the phase's 62 real components are massless: fifteen connections at two polarisations and eight Weyl fields at two components. A massless population moves at $c$ at every temperature, with no rest frame and no $\sqrt{T/m}$ to expand in, so the composition decides before the temperature does. The sixteen scalars do have a mass, but they sit at $T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_\Xi$, which points the inequality the wrong way. The limit is missing not for want of a bath but for want of a carrier with a rest frame.
+**Claim.** Forty-six of the phase's 62 real components are massless: fifteen connections at two polarisations and eight Weyl fields at two components. A massless population moves at $1$ at every temperature, with no rest frame and no $\sqrt{T/m}$ to expand in, so the composition decides before the temperature does. The sixteen scalars do have a mass, but they sit at $T\gtrsim M_{\mathrm{VR}}\gtrsim\mu_\Xi$, which points the inequality the wrong way. The limit is missing not for want of a bath but for want of a carrier with a rest frame.
 
 $$
 \boxed{\;46=\underbrace{15\times2}_{\text{connections}}+\underbrace{8\times2}_{\text{Weyl}}\ \text{ massless of }62,
 \qquad
-v_{\mathrm{pop}}=c\ \text{at every }T,\qquad \frac{T}{\mu_\Xi}\gtrsim1\;}
+v_{\mathrm{pop}}=1\ \text{at every }T,\qquad \frac{T}{\mu_\Xi}\gtrsim1\;}
 $$
 
 ## One Count, Two Readings
@@ -37,9 +37,9 @@ Two polarisations per massless connection, two helicities per Weyl field, one pe
 
 On a configuration, $v$ is the speed of a solution; the phase's backgrounds are static, so $v=0$ is available and already used. On a population, $v$ is a mean speed, and $v/c\to0$ needs a bath *and* a carrier with a mass. The phase has the bath and not the carrier.
 
-### 3. A massless population is at $c$ at every $T$
+### 3. A massless population is at $1$ at every $T$
 
-For a massless particle $\omega=cp$, so the mean speed is $c$ and there is no rest frame. For a massive particle the mean speed is $\sqrt{T/m}$ only when $T\ll m$. The 46 are in the first case at every temperature; the 16 are in the second only if $T\ll\mu_\Xi$, which is false.
+For a massless particle $\omega=p$, so the mean speed is $1$ and there is no rest frame. For a massive particle the mean speed is $\sqrt{T/m}$ only when $T\ll m$. The 46 are in the first case at every temperature; the 16 are in the second only if $T\ll\mu_\Xi$, which is false.
 
 ### 4. Composition decides before temperature
 
@@ -69,7 +69,7 @@ The phase has a temperature, $g_{*}=60$, $\rho=\pi^{2}g_{*}T^{4}/30$ and $n\appr
 
 ### 9. The mean speed is a function of $T/m$
 
-For a non-relativistic gas $\langle v\rangle/c=\sqrt{8T/\pi mc^{2}}$: $0.016$ at $T/m=10^{-4}$, $0.16$ at $10^{-2}$, and the formula fails at $T/m\sim1$. A massless population has $\langle v\rangle=c$ at every $T$, with no ratio to expand in. The phase's carriers sit at the bottom of the function because their masses are zero.
+For a non-relativistic gas $\langle v\rangle/c=\sqrt{8T/\pi\,m}$: $0.016$ at $T/m=10^{-4}$, $0.16$ at $10^{-2}$, and the formula fails at $T/m\sim1$. A massless population has $\langle v\rangle=1$ at every $T$, with no ratio to expand in. The phase's carriers sit at the bottom of the function because their masses are zero.
 
 | population | $T/m$ | $\langle v\rangle/c$ |
 |---|---|---|
@@ -95,7 +95,7 @@ $g_4$ cannot mass the connections (gauge invariance); the three Yukawas cannot m
 
 ## Five-Sentence Summary
 
-1. Forty-six of 62 real components of the phase are massless, and a massless population moves at $c$ at every temperature.
+1. Forty-six of 62 real components of the phase are massless, and a massless population moves at $1$ at every temperature.
 2. So $v/c\to0$ has nothing to slow down: the composition decides before the temperature does.
 3. The sixteen scalars do have a mass, but they are relativistic at the phase's own scale, so they do not help.
 4. The equation of state and the duration agree: $w$ reaches $1/3$, $g_{*}=60$, and the phase lasts $3.70\times10^{25}$.
