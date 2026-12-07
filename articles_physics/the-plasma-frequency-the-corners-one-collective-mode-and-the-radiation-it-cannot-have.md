@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *Solutions* slot of the composite corner, and its question is what collective motion
@@ -17,8 +19,8 @@ decoupled in the double limit, so the mode exists but cannot emit: the corner ha
 
 $$
 \boxed{\;
-\omega_p=\sqrt{\frac{ne^{2}}{\epsilon_0m_e}}=1.4\times10^{16}\ \mathrm{rad/s}
-\quad(n=6\times10^{28}\ \mathrm{m^{-3}}),
+\omega_p=\sqrt{\frac{ne^{2}}{\epsilon_0m_e}}=1.892\times10^{-27}
+\quad(n=3.990\times10^{-75}),
 \qquad
 \omega^{2}=\omega_p^{2}\ \text{at}\ k\to0,
 \qquad
@@ -30,9 +32,9 @@ $$
 the ion-acoustic branch, which needs the ion dynamics; and it is not a claim that the corner's plasma radiates. It
 is the corner's one mode, its frequency and its silence, with the conditions on the word "one" stated.
 
-**Standing.** The charge is $e$, the mass $m_e$, the number density $n$. For $n=6\times10^{28}$ m$^{-3}$ — a metal's
-conduction density — the frequency is $1.4\times10^{16}$ rad/s and the quantum $\frac{h}{2\pi}\omega_p$ is $9.1$ eV.
-The corresponding free-space wavelength is $2\pi c/\omega_p=1.35\times10^{-7}$ m.
+**Standing.** The charge is $e$, the mass $m_e$, the number density $n$. For $n=3.990\times10^{-75}$ — a metal's
+conduction density — the frequency is $1.892\times10^{-27}$ and the quantum $\frac{1}{2\pi}\omega_p$ is $2.974\times10^{-28}$.
+The corresponding free-space wavelength is $2\pi c/\omega_p=3.332\times10^{27}$.
 
 ## The Solutions
 
@@ -143,7 +145,7 @@ cannot shine.
 ## The Chain
 
 **The chain's head.** The density's electron field, coarse-grained into a fluid with a number density and a velocity
-field. The coarse-graining is the corner's, and it uses no $h/2\pi$.
+field. The coarse-graining is the corner's, and it uses no $1/(2\pi)$.
 
 **The chain's mode.** The fluid's longitudinal displacement obeys a harmonic equation with frequency
 $\omega_p=(ne^{2}/\epsilon_0m_e)^{1/2}$, and the frequency is independent of the wavelength at the corner's order.
@@ -172,20 +174,19 @@ because it is a ratio of the restoring force to the inertia. That exactness is w
 best-defined collective number.
 
 **The comparison with the quantised plasma.** In the quantised theory the mode's quanta are plasmons with energy
-$h\nu_p$, and the zero-point energy is subtracted by normal ordering. The corner keeps the frequency and loses the
+$\nu_p$, and the zero-point energy is subtracted by normal ordering. The corner keeps the frequency and loses the
 quanta, and the loss is the same loss the photon gas suffers.
 
 **The frequency's independence of $h$.** $\omega_p$ is built from $n$, $e$, $m_e$ and $\epsilon_0$, and it contains no
-$h/2\pi$. The mode's quantum would have energy $h\nu_p$, but the frequency itself is the corner's, and the plasma's
+$1/(2\pi)$. The mode's quantum would have energy $\nu_p$, but the frequency itself is the corner's, and the plasma's
 reflectivity is a classical prediction that the quantised theory inherits.
 
 **The mode's longitudinal character.** A longitudinal oscillation has no magnetic field to first order, so it cannot
 radiate in the corner and cannot couple to a transverse wave. The decoupling is the reason the mode is the corner's
 only one and the reason a plasma cannot amplify light in this description.
 
-**The frequency's scale.** For a metal's conduction density, $n\approx6\times10^{28}\ \mathrm{m^{-3}}$, the frequency
-is $1.4\times10^{16}$ rad/s, in the ultraviolet; for the ionosphere's $10^{12}\ \mathrm{m^{-3}}$ it is $5.6\times10^{7}$
-rad/s, in the short-wave radio band. The two numbers are the same formula's, and the range is nine orders of density.
+**The frequency's scale.** For a metal's conduction density, $n\approx3.990\times10^{-75}$, the frequency
+is $1.892\times10^{-27}$, in the ultraviolet; for the ionosphere's $6.650\times10^{-92}$ it is $7.568\times10^{-36}$, in the short-wave radio band. The two numbers are the same formula's, and the range is nine orders of density.
 
 **The mode's damping.** Collisional damping gives a width $\gamma=\nu_{\mathrm c}$, and the fluid's ohmic loss is the
 corner's only dissipation mechanism. Landau damping, which needs a distribution function, is the kinetic branch's and
@@ -201,9 +202,9 @@ the difference between a plasma and a dielectric.
 ## Checks
 
 1. The frequency. $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$.
-2. The value. $1.4\times10^{16}$ rad/s at $n=6\times10^{28}$ m$^{-3}$.
-3. The energy. $\frac{h}{2\pi}\omega_p=9.1$ eV.
-4. The wavelength. $2\pi c/\omega_p=1.35\times10^{-7}$ m.
+2. The value. $1.892\times10^{-27}$ at $n=3.990\times10^{-75}$.
+3. The energy. $\frac{1}{2\pi}\omega_p=2.974\times10^{-28}$.
+4. The wavelength. $2\pi c/\omega_p=3.332\times10^{27}$.
 5. The mode's character. Longitudinal; $\nabla\times\mathbf E=0$.
 6. The dispersion. $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$.
 7. The gap. $\omega\to\omega_p$ as $k\to0$.
@@ -224,7 +225,7 @@ mode cannot radiate: the corner has an oscillator and no antenna.
 
 | quantity | value |
 |---|---|
-| $\omega_p$ | $1.4\times10^{16}$ rad/s at $n=6\times10^{28}$ m$^{-3}$ |
+| $\omega_p$ | $1.892\times10^{-27}$ at $n=3.990\times10^{-75}$ |
 | mode | longitudinal, gapped |
 | dispersion | $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$ |
 | transverse sector | decoupled at $c\to\infty$ |
