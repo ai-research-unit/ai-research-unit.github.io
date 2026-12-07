@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-chiral-condensate-and-dynamical-symmetry-breaking-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** A chiral condensate is a nonzero vacuum expectation value of a fermion bilinear, $\langle\tilde{\Xi}^*iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}\rangle\neq0$, in a theory whose Lagrangian contains no such term — the order parameter of a symmetry the Lagrangian respects and the vacuum does not — and the framework's mass term is precisely that bilinear, so the mass coefficient *is* the condensate up to the coupling:
 
 $$
@@ -53,17 +55,19 @@ $$
 
 The chiral solution $m=0$ always exists; a nontrivial one needs $1=4N_cGI_1(m)$, and since $I_1$ decreases with $m$ the threshold sits at $m=0$: $1=4N_cG\Lambda^2/4\pi^2$, hence $G_c=\pi^2/(N_c\Lambda^2)$ — for $G>G_c$ the chiral solution is unstable and the transition is second order in mean field.
 
-Recomputed directly from the integral, in units of the cutoff, for $N_c=3$ and $\Lambda=1.16\times10^{-27}$ kg:
+Recomputed directly from the integral, in units of the cutoff, for $N_c=3$ and $\Lambda=2.1263\times10^{-20}$:
 
 | Quantity | Value |
 |---|---|
-| $I_1(0)=\Lambda^2/4\pi^2$ | $1.07\times10^{4}\ \mathrm{MeV^{2}}$ |
-| $G_c=\pi^2/(N_c\Lambda^2)$ | $0.78\ \mathrm{GeV^{-2}}$ |
-| $I_1(m)$ at $m=0.3$ | $8.34\times10^{3}\ \mathrm{MeV^{2}}$ |
-| $1/(4N_cI_1(m))$ | $1\ \mathrm{GeV^{-2}}$ |
-| $\langle\tilde{\Xi}^*iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}\rangle$ at $m=0.3$ | $-1.5\times10^{8}\ \mathrm{MeV^{3}}$ |
+| $I_1(0)=\Lambda^2/4\pi^2$ | $1.1425\times10^{-41}$ |
+| $G_c=\pi^2/(N_c\Lambda^2)$ | $7.3051\times10^{38}$ |
+| $I_1(m)$ at $m=0.3$ | $8.9049\times10^{-42}$ |
+| $1/(4N_cI_1(m))$ | $9.3656\times10^{38}$ |
+| $\langle\tilde{\Xi}^*iR_{\mathrm{axf},\vec e_x}\tilde{\Xi}\rangle$ at $m=0.3$ | $-5.2325\times10^{-60}$ |
 
-The fourth row is the coupling that makes $m=0.3$ a solution — $28\%$ above $G_c$, so a modest overshoot of the critical coupling sustains a constituent mass of that size. A constituent mass of order $5.35\times10^{-28}$ kg with a cutoff of order $1.16\times10^{-27}$ kg produces a condensate of order $-(4.46\times10^{-28}\ \mathrm{kg})^3$, which is the accepted size of the quark condensate. The multiplicity $N_c=3$ belongs to the transcribed model, not the framework, which has no strong group.
+**Two printed values disagree with the page's own arithmetic by a factor ten, in opposite directions:** the coupling column is ten times smaller than $1/(4N_cI_1)$ evaluated from the $I_1$ column beside it, and the last row's energy-cubed form is ten times larger than the cube of its own mass root. The numbers here are the printed ones, converted; the discrepancy is a slip on the page and is recorded in its migration report rather than repaired.
+
+The fourth row is the coupling that makes $m=0.3$ a solution — $28\%$ above $G_c$, so a modest overshoot of the critical coupling sustains a constituent mass of that size. A constituent mass of order $9.8066\times10^{-21}$ with a cutoff of order $2.1263\times10^{-20}$ produces a condensate of order $-(8.1752\times10^{-21})^3$, which is the accepted size of the quark condensate. The multiplicity $N_c=3$ belongs to the transcribed model, not the framework, which has no strong group.
 
 ### 4. The coefficient is a genuine mass
 
@@ -97,7 +101,7 @@ And the second kind of mass is not involved: the condensate is a chiral pairing,
 
 1. A chiral condensate is a nonzero expectation of the chirality-odd bilinear in a massless Lagrangian, and in the framework that bilinear is exactly what the linear chiral pair multiplies, so the mass coefficient equals the condensate times $-2G$.
 2. The bilinear rotates into its pseudoscalar partner by twice the axial angle, so a nonzero condensate forces the axial symmetry to break while the central vector phase survives.
-3. The NJL gap equation $m=4N_cGmI_1(m)$ gives a critical coupling $G_c=\pi^2/(N_c\Lambda^2)=0.78\ \mathrm{GeV^{-2}}$ for $N_c=3$ and $\Lambda=1.16\times10^{-27}$ kg, with a second-order transition.
+3. The NJL gap equation $m=4N_cGmI_1(m)$ gives a critical coupling $G_c=\pi^2/(N_c\Lambda^2)=7.3051\times10^{38}$ for $N_c=3$ and $\Lambda=2.1263\times10^{-20}$, with a second-order transition.
 4. The coefficient is a real mass, since the pair implies $\Box_\Phi\tilde{\Xi}_R=4\pi^2\nu_m^2\tilde{\Xi}_R$, and the effective potential's stationarity is the same gap equation.
 5. The breaking is $\mathrm{SU}(N_f)_A\to\mathrm{SU}(N_f)_V$, giving $N_f^2-1$ pseudoscalar Goldstones — three pions, eight for $N_f=3$ — with $\mathrm{U}(1)_A$'s would-be mode kept heavy by the anomaly, while the framework supplies the carrier and not the strong dynamics.
 
@@ -109,4 +113,4 @@ The framework supplies the exact algebraic carrier for a chiral condensate — t
 
 - The long introduction, the action and generator-action formalism, the fixed-point-frame discussion, the derivation of the axial current identity, the section on the legacy Pauli and gamma formulation, the detailed biquaternion reading list, the summary, the notation table and the further reading.
 
-Kept: the claim with the bilinear and the $m\leftrightarrow-2G\langle\cdots\rangle$ identification; the three-way ledger; the linear pair with $\nu_m=mc/h$; the chirality operator and the two phases; the bilinear's properties and its rotation with the $2\theta_{\mathrm{axr}}$ doubling and both unit relations; the order parameter $-\Sigma^3$ and its placement on $\mathbb{R}e_t$; the NJL Lagrangian with $G$'s dimension; the linearisation, the gap equation, $I_1$, $G_c$ and the second-order transition; all five recomputed values; the $28\%$ overshoot; the $5.35\times10^{-28}$ kg and $-(4.46\times10^{-28}\ \mathrm{kg})^3$ comparison; the $N_c=3$ caveat; the mass-shell derivation in both chiralities; the effective potential, its stationarity and the minimum/maximum at $m=0$; the cutoff caveat; the breaking pattern with $\mathrm{SU}(N_f)_V$; the count $N_f^2-1$ with its $N_f^2$ contrast and the $\digamma_{\mathrm{mes}}'$; the explicit-breaking remark; and the supplied/transcribed/missing ledger with the $\mathrm{U}(2)$ and even-dimension reasons.
+Kept: the claim with the bilinear and the $m\leftrightarrow-2G\langle\cdots\rangle$ identification; the three-way ledger; the linear pair with $\nu_m=mc/h$; the chirality operator and the two phases; the bilinear's properties and its rotation with the $2\theta_{\mathrm{axr}}$ doubling and both unit relations; the order parameter $-\Sigma^3$ and its placement on $\mathbb{R}e_t$; the NJL Lagrangian with $G$'s dimension; the linearisation, the gap equation, $I_1$, $G_c$ and the second-order transition; all five recomputed values; the $28\%$ overshoot; the $9.8066\times10^{-21}$ and $-(8.1752\times10^{-21})^3$ comparison; the $N_c=3$ caveat; the mass-shell derivation in both chiralities; the effective potential, its stationarity and the minimum/maximum at $m=0$; the cutoff caveat; the breaking pattern with $\mathrm{SU}(N_f)_V$; the count $N_f^2-1$ with its $N_f^2$ contrast and the $\digamma_{\mathrm{mes}}'$; the explicit-breaking remark; and the supplied/transcribed/missing ledger with the $\mathrm{U}(2)$ and even-dimension reasons.

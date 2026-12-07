@@ -5,6 +5,8 @@
 
 ## Introduction
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 A **chiral condensate** is a nonzero vacuum expectation value of a fermion bilinear, $\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle\neq0$, in a theory whose Lagrangian contains no such term. It is the order parameter of a symmetry that the Lagrangian respects and the vacuum does not: the fermion field is massless as written, the vacuum pairs its two chiralities, and the fermion propagates with a mass it was never given. The mechanism is **dynamical symmetry breaking**, and it is why the pion is light: the pion is the Goldstone boson of a symmetry that the Lagrangian has and the vacuum does not.
 
 In the biquaternion framework the fermion is the Dirac field of the companion articles and its mass is the **linear, chirality-off-diagonal pair**
@@ -336,17 +338,19 @@ $$
 \approx -\frac{N_c\,m\,\Lambda^2}{2\pi^2} ,
 $$
 
-where the second form is the leading term for $m\ll\Lambda$. At the values used below the leading form overestimates by about $30\%$, so the table quotes the exact integral. The numbers were recomputed directly from the integral, in units of the cutoff, for $N_c=3$ and $\Lambda=1.16\times10^{-27}$ kg:
+where the second form is the leading term for $m\ll\Lambda$. At the values used below the leading form overestimates by about $30\%$, so the table quotes the exact integral. The numbers were recomputed directly from the integral, in units of the cutoff, for $N_c=3$ and $\Lambda=2.1263\times10^{-20}$:
 
 | quantity | value (recomputed) |
 |---|---|
-| $I_1(0)=\Lambda^2/(4\pi^2)$ | $1.07\times10^{4}\ \mathrm{MeV^{2}}$ |
-| $G_c=\pi^2/(N_c\Lambda^2)$ | $0.78\ \mathrm{GeV^{-2}}$ |
-| $I_1(m)$ at $m=0.3$ | $8.34\times10^{3}\ \mathrm{MeV^{2}}$ |
-| $1/(4N_cI_1(m))$ | $1\ \mathrm{GeV^{-2}}$ |
-| $\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle$ at $m=0.3$ | $-1.5\times10^{8}\ \mathrm{MeV^{3}} = -(8.54\times10^{-83}\ \mathrm{kg})^3$ |
+| $I_1(0)=\Lambda^2/(4\pi^2)$ | $1.1425\times10^{-41}$ |
+| $G_c=\pi^2/(N_c\Lambda^2)$ | $7.3051\times10^{38}$ |
+| $I_1(m)$ at $m=0.3$ | $8.9049\times10^{-42}$ |
+| $1/(4N_cI_1(m))$ | $9.3656\times10^{38}$ |
+| $\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle$ at $m=0.3$ | $-5.2325\times10^{-60}$ |
 
-The fourth row is the coupling that makes $m=0.3$ a solution of the gap equation: it is $28\%$ above $G_c$, so a modest overshoot of the critical coupling sustains a constituent mass of that size. The last row is the point of the table: a constituent mass of order $5.35\times10^{-28}$ kg with a cutoff of order $1.16\times10^{-27}$ kg produces a condensate of order $-(4.46\times10^{-28}\ \mathrm{kg})^3$, which is the accepted size of the quark condensate. The multiplicity $N_c=3$ is part of the transcribed model and not of the framework, which has no strong group; it enters here because it is what fixes the size in nature. Nothing in the computation is the framework's; it is the standard NJL mean field, reproduced to fix the size of the object the framework is naming.
+**Two printed values disagree with the page's own arithmetic by a factor ten, in opposite directions:** the coupling column is ten times smaller than $1/(4N_cI_1)$ evaluated from the $I_1$ column beside it, and the last row's energy-cubed form is ten times larger than the cube of its own mass root. The numbers here are the printed ones, converted; the discrepancy is a slip on the page and is recorded in its migration report rather than repaired.
+
+The fourth row is the coupling that makes $m=0.3$ a solution of the gap equation: it is $28\%$ above $G_c$, so a modest overshoot of the critical coupling sustains a constituent mass of that size. The last row is the point of the table: a constituent mass of order $9.8066\times10^{-21}$ with a cutoff of order $2.1263\times10^{-20}$ produces a condensate of order $-(8.1752\times10^{-21})^3$, which is the accepted size of the quark condensate. The multiplicity $N_c=3$ is part of the transcribed model and not of the framework, which has no strong group; it enters here because it is what fixes the size in nature. Nothing in the computation is the framework's; it is the standard NJL mean field, reproduced to fix the size of the object the framework is naming.
 
 **Which symmetry is broken, and where.** The nonzero condensate breaks $\mathrm{U}(1)_A$ for one flavour and $SU(N_f)_A$ for $N_f$ flavours, down to the vector subgroup $SU(N_f)_V$. The vector symmetry — the one the framework's central phase generates, and the one the linear chiral pair preserves — is *not* broken. This is the exact pattern the biquaternion mass term produces: the mass conserves the central phase and breaks the axial one, and the condensate does the same spontaneously.
 
@@ -500,7 +504,7 @@ $$
 
 and it is the order parameter of the axial symmetry that the framework's **linear chiral mass pair** $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$ breaks. The two writings are kept apart throughout: the pair is the one-sided statement in the algebra, and the two-sided equation $(\mathcal{D}-\nu_m)\tilde{Ξ}=0$ with $\mathcal{D}\tilde{Ξ}=-\sum_{\imath} e_{\imath}(\partial_{\imath}\tilde{Ξ})\vec e_{\mathrm{spt}(\imath)}$ is the writing in which the bilinears are read. Chirality is a **side** and not a sign carried by an element: $\xi=-iR_{\vec e_z}$ is the frame's fifth basis operator and multiplies on the right, the gradient multiplies on the left, and the mass is the one term of the equation with both slots and therefore no side. The massless two-sided equation carries both the vector and the axial phase, $\tilde{Ξ}\mapsto\exp(i\theta_{\mathrm{cen}})\tilde{Ξ}$ and $\tilde{Ξ}\mapsto\exp(i\theta_{\mathrm{axr}}\xi)\tilde{Ξ}=\tilde{Ξ}\exp(\theta_{\mathrm{axr}}\vec e_z)$; the mass term preserves the central one and breaks the axial one, with $\sum_{\imath}\partial j_{5\imath}/\partial x_{\imath}=2m\,\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}(\tilde{Ξ}\vec e_z)$. A nonzero condensate reproduces exactly this breaking, spontaneously, and its value is the coefficient of the same linear chiral pair: $m=-2G\langle\tilde{Ξ}^*iR_{\mathrm{axf},\vec e_x}\tilde{Ξ}\rangle$. The order parameter sits on the real central line, and it is not the antilinear pairing built on the algebra's real structure $\flat$.
 
-The standard mean-field account was verified. With $N_c$ spatial lines and cutoff $\Lambda$ the gap equation is $1=4N_cG\,I_1(m)$, the critical coupling is $G_c=\pi^2/(N_c\Lambda^2)$, and for $N_c=3$, $\Lambda=1.16\times10^{-27}$ kg, and a constituent mass $m=5.35\times10^{-28}$ kg the condensate is $-(4.40\times10^{-28}\ \mathrm{kg})^3$ — the accepted order of magnitude. The Goldstone count is $N_f^2-1$, giving three pions for $N_f=2$ and eight modes for $N_f=3$, the ninth would-be mode being the $\digamma_{\mathrm{mes}}'$, which the anomaly keeps heavy; the spin-$0$ effective description of those modes belongs to another subcategory and is not developed here.
+The standard mean-field account was verified. With $N_c$ spatial lines and cutoff $\Lambda$ the gap equation is $1=4N_cG\,I_1(m)$, the critical coupling is $G_c=\pi^2/(N_c\Lambda^2)$, and for $N_c=3$, $\Lambda=2.1263\times10^{-20}$, and a constituent mass $m=9.8066\times10^{-21}$ the condensate is $-(8.0652\times10^{-21})^3$ — the accepted order of magnitude. The Goldstone count is $N_f^2-1$, giving three pions for $N_f=2$ and eight modes for $N_f=3$, the ninth would-be mode being the $\digamma_{\mathrm{mes}}'$, which the anomaly keeps heavy; the spin-$0$ effective description of those modes belongs to another subcategory and is not developed here.
 
 The framework supplies the carrier, the symmetry pattern and the sector placement. It supplies no dynamics: a QCD-like condensate cannot be derived in it, and the scale is empirical input.
 
