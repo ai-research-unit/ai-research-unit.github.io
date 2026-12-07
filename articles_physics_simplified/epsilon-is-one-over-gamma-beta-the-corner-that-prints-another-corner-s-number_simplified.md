@@ -3,12 +3,14 @@
 ----> <a href="../articles_physics/epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** On the sixteen scalars the adiabatic ratio is a ratio of two lengths: the mode's de Broglie length over the Compton wavelength. That ratio is $mc/p=1/(\gamma\beta)$, so the short-wavelength corner and the velocity ratio are one coordinate, not two. The corner keeps the eikonal phase and the amplitude transport, but its small parameter is borrowed. The spin it is said to lose was never there: the eight Weyl fields have helicity, no mass and no rest frame, so the BMT equation has no carrier.
 
 $$
 \boxed{\;\varepsilon=\frac{\lambda}{\bar\lambda_C}=\frac{\lambda\,|\partial^{2}S|}{|\partial S|^{2}}
 =\frac{mc}{p}=\frac{1}{\gamma\beta}\quad\text{on the sixteen scalars},\qquad
-\bar\lambda_C=5.0\times10^{-21}\ \mathrm{m}\ \text{at }M_{\mathrm{VR}}\;}
+\bar\lambda_C=1.23\times10^{14}\ \text{at }M_{\mathrm{VR}}\;}
 $$
 
 ## Two Corners, One Interval
@@ -28,14 +30,14 @@ The map $\beta\mapsto1/(\gamma\beta)$ is monotone on $(0,1)$, so it reparametris
 |---|---|---|---|
 | connections | $0$ | none | no |
 | Weyl fields | $0$ | none | no |
-| scalars | $\mu_\Xi$ | $\bar\lambda_C=h/2\pi mc$ | yes |
+| scalars | $\mu_\Xi$ | $\bar\lambda_C=1/(2\pi mc)$ | yes |
 
 A corner needs a length to measure with, and only the massive scalar supplies one.
 
 ### 2. The identity is three substitutions
 
 $$
-\varepsilon=\frac{\lambda}{L},\qquad \lambda=\frac{h/2\pi}{p},\qquad L=\bar\lambda_C=\frac{h/2\pi}{mc},
+\varepsilon=\frac{\lambda}{L},\qquad \lambda=\frac{1}{2\pi p},\qquad L=\bar\lambda_C=\frac{1}{2\pi mc},
 $$
 
 so $\varepsilon=\lambda/\bar\lambda_C=mc/p$. The mass cancels: the ratio depends on $\beta$ and on nothing else.
@@ -54,7 +56,7 @@ At $\beta=0.01$, $1/(\gamma\beta)=99.995$; at $0.9$ it is $0.484$; at $0.99$ it 
 
 ### 6. Redundant in the parameter, productive in the output
 
-The corner still produces the eikonal equation $(\partial S)^{2}=V'(A)/A$, the transport equation $\partial\cdot(A^{2}\partial S)=0$, and the phase $\chi=-2\pi/h\,v\int V\,dz$. Those are not a restatement of $\beta$. The parameter is borrowed; the products are not.
+The corner still produces the eikonal equation $(\partial S)^{2}=V'(A)/A$, the transport equation $\partial\cdot(A^{2}\partial S)=0$, and the phase $\chi=-2\pi\,v\int V\,dz$. Those are not a restatement of $\beta$. The parameter is borrowed; the products are not.
 
 ### 7. The spin was absent before the limit
 

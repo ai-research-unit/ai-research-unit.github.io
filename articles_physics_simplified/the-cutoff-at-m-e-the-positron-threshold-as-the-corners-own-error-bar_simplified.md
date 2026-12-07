@@ -3,9 +3,9 @@
 ----> <a href="../articles_physics/the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The cutoff is $\Lambda=m_ec^{2}=1.67\times10^{-23}$, the positron threshold, and the corner's error bar is the expansion parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact divergences are absorbed by one matching at $\Lambda$; the cutoff and the error bar are the same number.
-
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The cutoff is $\Lambda=m_ec^{2}=1.67\times10^{-23}$, the positron threshold, and the corner's error bar is the expansion parameter at that cutoff, $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$. The contact divergences are absorbed by one matching at $\Lambda$; the cutoff and the error bar are the same number.
 
 $$
 \boxed{\;
@@ -21,7 +21,7 @@ $$
 
 ### 1. What the cutoff cuts
 
-Above $\Lambda$ a photon can make a pair, and the two-component field has no pair to make. The cutoff therefore cuts exactly the modes the corner deleted, at the energy at which they would appear: $2\Lambda=1.022$ MeV is the pair threshold. The length $1/\Lambda$ is one radian of the Compton wavelength, $3.862\times10^{-13}$ m.
+Above $\Lambda$ a photon can make a pair, and the two-component field has no pair to make. The cutoff therefore cuts exactly the modes the corner deleted, at the energy at which they would appear: $2\Lambda=3.34\times10^{-23}$ is the pair threshold. The length $1/\Lambda$ is one radian of the Compton wavelength, $9.53\times10^{21}$.
 
 ### 2. A threshold, not a scheme
 
@@ -56,7 +56,7 @@ At $p\sim\Lambda$ the expansion parameter is one, the contact series diverges, a
 | reading | value |
 |---|---|
 | energy | $m_ec^{2}=1.67\times10^{-23}$ |
-| momentum | $m_ec=5.23\times10^{-22}$ |
+| momentum | $m_ec=1.67\times10^{-23}$ |
 | length | $\lambda_{m_e}=5.99\times10^{22}$ |
 | error bar | $(p/m_e)^{2}$ uniformly |
 
@@ -77,7 +77,7 @@ Every diagram with internal momenta below $m_ec$ survives; every diagram needing
 
 ## Five-Sentence Summary
 
-1. The cutoff is the positron threshold, $\Lambda=0.511$ MeV, and $1/\Lambda=3.862\times10^{-13}$ m.
+1. The cutoff is the positron threshold, $\Lambda=1.67\times10^{-23}$, and $1/\Lambda=9.53\times10^{21}$.
 2. Above it the deleted pair channel opens, so it cuts exactly what the corner removed.
 3. One matching at $\Lambda$ absorbs the contact divergences and fixes the four coefficients.
 4. The error bar is $(p/\Lambda)^{2}=(Z\alpha)^{2}=5.3\times10^{-5}$, the same at every link.
