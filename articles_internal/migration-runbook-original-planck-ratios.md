@@ -58,12 +58,20 @@ real, and it is read one page at a time:
   Two deliberate SI asides remain on the Maxwell parent — the 2019-redefinition paragraph and the $c_0\sqrt{\epsilon_0\mu_0}=1$
   comparison — and they are about the SI, say so in the sentence, and print no value of a quantity in this corpus.
   `velocity-space-…` and the chiral-media article were already clean and were miscounted in the earlier queue;
-- **the vacuum pages that print the medium form**: `the-self-dual-and-anti-self-dual-split…` (24 parent + 15 simplified),
-  `exercise-duality-rotation…` (33 + 10), `the-vacuum-and-the-nilpotent-ladder` (8 + 4). Each is the photon's case: if
-  the page sets $\epsilon=\mu=1$, its $c\vec B$ is a $\vec B$ and its $c$ is $1$;
-- **`the-lorentz-force-in-biquaternion-form`** (15 + 6) and **`radiation-from-accelerated-charges…`** (7 + simplified):
-  the force is medium-general, so $c$ there is the medium speed and stays; what moves is the $\varrho/c$ prefactor and
-  the $\varrho\,P(\tilde V\tilde F)$ pair, which are the same convention as the conventions page;
+- **the vacuum pages that print the medium form.** Three were queued and one needed the work.
+  `the-self-dual-and-anti-self-dual-split…` **was converted**: its Hodge dual $\star(\vec E,\vec B)=(c\vec B,-\vec E/c)$
+  is the SI form of $(\vec B,-\vec E)$, because $c$ is there only to put the two halves in one unit, and with $c=1$
+  the components of a 2-form share a unit already. Its opening also declared a medium constant that no equation used;
+  it now declares vacuum fields.
+  `exercise-duality-rotation…` and `the-vacuum-and-the-nilpotent-ladder` **are not that case**: both declare
+  $\vec B=\mu\vec H$ and $c=1/\sqrt{\epsilon\mu}$, and their $c$ is the medium speed inside a rotation that mixes
+  $\vec E$ with $c\vec B$. They are correct as they stand, like the field strength, and the earlier queue counted
+  their sites as work when they are not. **Two of the three queued items were false.**
+- **`the-lorentz-force-in-biquaternion-form`** (15 + 6) declares $\rho=\rho_E/\epsilon-i c\rho_H$ and splits the force
+  into $c\rho_E\vec B_2$ and $\vec E_2\times\vec j_E/c$: again the medium form, correct as it stands. The same
+  applies to `radiation-from-accelerated-charges…`. **The only open question on both is whether the conventions page,
+  which now writes the four-force prefactor as $\varrho$, still matches their $\varrho/c$** — a cross-page check, not
+  a conversion;
 - **the 529 `mixed` lines** are the last pass: a surviving count of an old unit hides in the prose, and no instrument
   sees it;
 - **the retarded-time family** (14 sites in 5 files) and the **61 `angle` sites** are review-level, not hard.
