@@ -67,7 +67,7 @@ Seven articles turn the triple into a fluid with an equation of state, an entrop
 
 [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html) assembles $(\rho_{\mathrm{num}},p_{\mathrm{th}},\tilde V_\Phi)$ at $\beta(x)$ and states what a local equation of state requires. [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html) writes $p_{\mathrm{eff}}=p_{\mathrm{th}}+p_{\mathrm{qnt}}$. [The Local Entropy Current](the-local-entropy-current.html) declares the current Hermitian and writes the second law as one divergence. [The Two-Fluid Model in Biquaternionic Form](the-two-fluid-model-in-biquaternionic-form.html) splits the density into a condensate and a normal part with mutual friction. [Spin Fluid Physics in Biquaternionic Form](spin-fluid-physics-in-biquaternionic-form.html) adds $\mu_{\mathrm{spn}}$ and states the closure failure. [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html) reads the spin's conservation off the rotor. [Causal Dissipative Fluid Physics in Biquaternionic Form](causal-dissipative-fluid-physics-in-biquaternionic-form.html) is the transcription that makes the layer's equations hyperbolic.
 
-What the layer establishes. That the field's thermodynamics is a fluid thermodynamics with one new thermodynamic variable — the spin potential — and one non-thermal pressure — the quantum potential. The requirement a local equation of state must meet is threefold — determinacy, the pointwise Euler and Gibbs–Duhem pair, and one potential per volume — and the layer's two failures are on the first: expansion adds $-\zeta\theta$ and the quantum pressure is nonlocal in the density at $O(h^{2})$, so what is local is the statement to that order and not all orders. That the second law is one divergence and its positivity one declaration. That the pure state has zero entropy production, so entropy in this framework is friction between components and never a property of the condensate.
+What the layer establishes. That the field's thermodynamics is a fluid thermodynamics with one new thermodynamic variable — the spin potential — and one non-thermal pressure — the quantum potential. The requirement a local equation of state must meet is threefold — determinacy, the pointwise Euler and Gibbs–Duhem pair, and one potential per volume — and the layer's two failures are on the first: expansion adds $-\zeta\theta$ and the quantum pressure is nonlocal in the density at second order in the gradient expansion, so what is local is the statement to that order and not all orders. That the second law is one divergence and its positivity one declaration. That the pure state has zero entropy production, so entropy in this framework is friction between components and never a property of the condensate.
 
 ## What the Algebra Supplies, and Where
 
@@ -75,7 +75,7 @@ What the layer establishes. That the field's thermodynamics is a fluid thermodyn
 
 The velocity is a boost, not an independent field. $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(ic\,e_t+\vec v)$ with $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$. The unit norm is not imposed; it is what a boost supplies. The mass shell is the statement that the factor is a boost, so the constraint and the kinematics are one display.
 
-The spin is a rotor, not an independent field. $\tilde S_{\Psi}=\rho\tfrac{h}{4\pi}i\vec s$ with $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$. The Frenkel condition is then automatic, because a rotation cannot produce a temporal component, and [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html) states the equivalence as $\mathrm{Sc}(\tilde S_{\Psi})=0\Leftrightarrow\mathcal{F}$.
+The spin is a rotor, not an independent field. $\tilde S_{\Psi}=\rho\tfrac{1}{4\pi}i\vec s$ with $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$. The Frenkel condition is then automatic, because a rotation cannot produce a temporal component, and [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html) states the equivalence as $\mathrm{Sc}(\tilde S_{\Psi})=0\Leftrightarrow\mathcal{F}$.
 
 The spin's conservation is the rotor's equation. $\partial_{\imath}\tilde u_{\mathrm r}=\tfrac12\vec\Omega_{\imath}\tilde u_{\mathrm r}$ with $\vec\Omega_{\imath}$ real, and the spin current's divergence is the antisymmetric part of $\vec\Omega_{\imath}$ contracted with the spin. No separate spin equation is added to the framework.
 
@@ -235,7 +235,7 @@ Ten questions are open, and the ledger names them so that the next article need 
 | $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+(i/c)\vec S_{\mathrm P}$ | Energy–momentum element |
 | $w_{\mathrm{fl}}$, $p_{\mathrm{th}}$, $p_{\mathrm{qnt}}$, $p_{\mathrm{eff}}$ | Energy density, thermal and quantum pressures, their sum |
 | $Q_{\mathrm{qnt}}$ | Quantum potential, minus sign, always with the mass shell |
-| $\tilde S_{\Psi}=\rho\tfrac{h}{4\pi}i\vec s$ | Spin element |
+| $\tilde S_{\Psi}=\rho\tfrac{1}{4\pi}i\vec s$ | Spin element |
 | $\vec s$ | Spin direction |
 | $\mu_{\mathrm{spn}}$ | Spin potential |
 | $\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\gamma(e_t+\vec\beta_{\mathrm{vel}})$ | Entropy current, Hermitian |
