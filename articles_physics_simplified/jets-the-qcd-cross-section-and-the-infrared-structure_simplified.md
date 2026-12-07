@@ -8,6 +8,7 @@
 The four statements that carry it: the total cross section is computable and blind, $R=N_c\sum_fQ_f^2[1+\alpha_s/\pi+c_2(\alpha_s/\pi)^2+\cdots]$ with $N_c=3$ the number of colours and $Q_f$ the quark charges; a jet is a definition and the definition is part of the prediction; the divergences cancel because the measurement is inclusive; and what survives is a logarithm that must be summed into an exponential.
 
 The article's standing: everything below is standard theory in the corpus's coordinates — standard input, not a framework result — since the strong group is the sharpest boundary in the corpus.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Load-Bearing Ideas
 
@@ -67,7 +68,7 @@ $$
 
 the factor two counting the two fermions of the dipole.
 
-At $Q=M_Z$ with $\alpha_s=0.118$ and $Q_0=5\ \mathrm{GeV}$, $\ln(91.19/5)=2.903$ and $W=\frac{2\times0.1179\times\frac43}{\pi}\times2.904^2=0.844$: $W$ is of order one, which is the whole reason the truncation fails — the expansion parameter is not $\alpha_s$ but $\alpha_s\ln^2$. The no-emission probability is its exponential,
+At $Q=M_Z$ with $\alpha_s=0.118$ and $Q_0=1.63\times10^{-19}$, $\ln(2.98\times10^{-18}/1.63\times10^{-19})=2.903$ and $W=\frac{2\times0.1179\times\frac43}{\pi}\times2.904^2=0.844$: $W$ is of order one, which is the whole reason the truncation fails — the expansion parameter is not $\alpha_s$ but $\alpha_s\ln^2$. The no-emission probability is its exponential,
 
 $$
 \mathcal{R}_{\mathrm{ev}}(Q,Q_0)=\exp\Bigl[-\frac{2\alpha_sC_F}{\pi}\ln^2\frac{Q}{Q_0}\Bigr],
@@ -75,9 +76,9 @@ $$
 
 the Sudakov form factor, which is not an approximation to a sum but *is* the sum of the leading double logarithms to all orders, because independent emissions multiply probabilities.
 
-The numbers: at $Q_0=5\ \mathrm{GeV}$ only $43$ per cent of $Z$ events are two-jet, at $20\ \mathrm{GeV}$, $79$ per cent, and at $3\ \mathrm{GeV}$, $31$ per cent; replacing one log by $\ln(Q/\Lambda_{\mathrm{eff}})$, as the modified leading-log approximation does, changes the exponent from $0.844$ to $1.779$ and the no-emission probability from $0.43$ to $0.17$. Neither number is a prediction of the measured two-jet fraction, which needs the full shower and hadronisation.
+The numbers: at $Q_0=1.63\times10^{-19}$ only $43$ per cent of $Z$ events are two-jet, at $6.54\times10^{-19}$, $79$ per cent, and at $9.80\times10^{-20}$, $31$ per cent; replacing one log by $\ln(Q/\Lambda_{\mathrm{eff}})$, as the modified leading-log approximation does, changes the exponent from $0.844$ to $1.779$ and the no-emission probability from $0.43$ to $0.17$. Neither number is a prediction of the measured two-jet fraction, which needs the full shower and hadronisation.
 
-The shower is the numerical evaluation of this resummation: draw a random number, solve $\mathcal{R}_{\mathrm{ev}}(t,t_1)=r$ for the next scale, branch if above the cutoff — the splitting functions plus a random number generator, with the ordering variable not optional, the angle version being the one that gets coherence right. Below a cutoff of order $1\ \mathrm{GeV}$ a fitted model hadronises, with an event-shape correction $\langle1-T\rangle_{\text{had}}\approx500\ \mathrm{MeV}/Q$ — $0.036$ at $14\ \mathrm{GeV}$, $0.015$ at $34\ \mathrm{GeV}$, $0.0055$ at $M_Z$, roughly ten per cent of the perturbative $0.05$ there — scaling as a power because it is a non-perturbative mass scale over the hard scale.
+The shower is the numerical evaluation of this resummation: draw a random number, solve $\mathcal{R}_{\mathrm{ev}}(t,t_1)=r$ for the next scale, branch if above the cutoff — the splitting functions plus a random number generator, with the ordering variable not optional, the angle version being the one that gets coherence right. Below a cutoff of order $3.27\times10^{-20}$ a fitted model hadronises, with an event-shape correction $\langle1-T\rangle_{\text{had}}\approx1.63\times10^{-20}/Q$ — $0.036$ at $4.57\times10^{-19}$, $0.015$ at $1.11\times10^{-18}$, $0.0055$ at $M_Z$, roughly ten per cent of the perturbative $0.05$ there — scaling as a power because it is a non-perturbative mass scale over the hard scale.
 
 ### 6. Infrared safety is the criterion
 
@@ -101,7 +102,7 @@ What the algebra supplies is kinematic only — the null structure hosting the l
 1. $R$ is the cleanest QCD prediction, with exact Born plateaus $2$, $10/3$, $11/3$, $5$ measuring $N_c$, and it is the bluntest coupling determination because the correction is four per cent.
 2. A jet is an algorithm, and since the number of jets depends on the resolution, a cross section without a stated algorithm is not a prediction.
 3. Soft and collinear divergences appear when an $n$-parton configuration is indistinguishable from an $(n+1)$-parton one, and they cancel only in inclusive quantities, by Bloch–Nordsieck and Kinoshita–Lee–Nauenberg.
-4. What survives is a double logarithm, $W=\frac{2\alpha_sC_F}{\pi}\ln^2(Q/Q_0)=0.844$ at $Q_0=5\ \mathrm{GeV}$, which must be exponentiated into the Sudakov form factor.
+4. What survives is a double logarithm, $W=\frac{2\alpha_sC_F}{\pi}\ln^2(Q/Q_0)=0.844$ at $Q_0=1.63\times10^{-19}$, which must be exponentiated into the Sudakov form factor.
 5. The splitting functions obey exact sum rules — $\int P_{qq}=0$ and $\int z(P_{qq}+P_{gq})=0$ — and observables must be infrared safe to have a perturbative expansion at all.
 
 ## One-Sentence Version
