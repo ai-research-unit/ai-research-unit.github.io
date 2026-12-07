@@ -14,7 +14,7 @@ UNITS = ("kg g mg ug t km cm mm nm pm fm m s ms ns us ps fs min h yr kyr Myr Gyr
          "pc kpc Mpc Gpc ly AU K J eV keV MeV GeV TeV Hz kHz MHz GHz mol C V W N "
          "Pa Wb dyn rad sr atm barn nb pb fb mb").split()
 
-TOKEN = re.compile(r"\\mathrm\{(" + "|".join(UNITS) + r")\}")
+TOKEN = re.compile(r"(?<![_^{])\\mathrm\{(" + "|".join(UNITS) + r")\}")
 BARE = re.compile(r"(?:§|[0-9])\s*(" + "|".join(UNITS) + r")\b")
 SCALE = re.compile(r"\b(l|t|m|E|T|q|p|A|F|B|H)_[P]\b")
 QUOTIENT = re.compile(r"[A-Za-z0-9}\]]\s*/\s*\(?\s*(l|t|m|E|T|q|p|A|F|B|H)_\{?P\}?")
