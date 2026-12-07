@@ -171,11 +171,11 @@ The bound as a function of cutoff.
 
 | Cutoff $\Lambda$ | $\varpi_{\mathrm{cpl},\max}$ | $m_H$ ceiling | $m_{H,\text{meas}}/m_{H,\max}$ |
 |---|---|---|---|
-| $3.268\times10^{-17}$ | $4.69$ | $1.344\times10^{-24}$ | $0.166$ |
-| $3.268\times10^{-16}$ | $1.78$ | $8.270\times10^{-25}$ | $0.270$ |
-| $3.268\times10^{-14}$ | $0.792$ | $5.526\times10^{-25}$ | $0.404$ |
-| $3.268\times10^{-9}$ | $0.332$ | $3.583\times10^{-25}$ | $0.624$ |
-| $M_{\mathrm{Pl}}$ | $0.171$ | $2.567\times10^{-25}$ | $0.868$ |
+| $3.268\times10^{-17}$ | $4.69$ | $2.464\times10^{-17}$ | $0.166$ |
+| $3.268\times10^{-16}$ | $1.78$ | $1.516\times10^{-17}$ | $0.270$ |
+| $3.268\times10^{-14}$ | $0.792$ | $1.013\times10^{-17}$ | $0.404$ |
+| $3.268\times10^{-9}$ | $0.332$ | $6.568\times10^{-18}$ | $0.624$ |
+| $M_{\mathrm{Pl}}$ | $0.171$ | $4.705\times10^{-18}$ | $0.868$ |
 
 The direction of the bound, which is the counter-intuitive part. A *larger* cutoff gives a *tighter* bound. At $3.268\times10^{-17}$ a Higgs of $2.464\times10^{-17}$ is allowed; at the Planck scale only $4.705\times10^{-18}$ is. So triviality says: the further the theory is claimed to reach, the lighter the scalar must be.
 
@@ -281,13 +281,13 @@ The window in the top mass. For $m_H=4.088\times10^{-18}$:
 | Top mass | Status |
 |---|---|
 | $m_t<5.598\times10^{-18}$ | Absolute stability: $\varpi_{\mathrm{cpl}}>0$ to $M_{\mathrm{Pl}}$ |
-| $3.054\times10^{-25}<m_t<5.816\times10^{-18}$ | Metastable, lifetime exceeding the age |
+| $5.598\times10^{-18}<m_t<5.816\times10^{-18}$ | Metastable, lifetime exceeding the age |
 | $m_t>5.816\times10^{-18}$ | Lifetime shorter than the age: effectively unstable |
 
 And the measurement:
 
 $$
-m_t=3.079\times10^{-25}\pm9.715\times10^{-21},
+m_t=5.644\times10^{-18}\pm9.715\times10^{-21},
 \qquad
 m_t-m_{\mathrm{crit},t}=4.546\times10^{-20}=4.6\sigma .
 $$
