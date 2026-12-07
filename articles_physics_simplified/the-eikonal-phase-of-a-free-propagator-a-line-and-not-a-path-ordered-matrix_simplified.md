@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-eikonal-phase-of-a-free-propagator-a-line-and-not-a-path-ordered-matrix.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The eikonal phase is $e^{ip\cdot x}$, a number, because there is no connection to order along the path. The corner's object is one-dimensional where the strong sector's is $\mathrm{SU}(3)$-valued, and the only structure the phase carries is the constant polarisation it transports.
 
 $$
@@ -42,10 +44,10 @@ The surplus in the second row — eight generators, nine entries — is the inte
 
 $$
 \Phi=\frac{2\pi L}{\lambda_m}=\frac1\varepsilon
-=1.6\times10^{11}\ \text{rad}
+=1.6\times10^{11}
 $$
 
-for the electron at $1$ cm: the number of reduced carrier wavelengths in the apparatus, equal to $pL/\hbar$ when
+for the electron at $L=6.19\times10^{32}$: the number of reduced carrier wavelengths in the apparatus, equal to $pL$ when
 $p=mc$. It is large, and it is what the eikonal expansion is in.
 
 ### 5. Three phases and why two are absent
@@ -61,8 +63,8 @@ because there is no connection. That is the whole object: a line, a phase, and a
 ### 7. The stationary phase is exact for a quadratic action
 
 $$
-K(x,x')=\left(\frac{m}{2\pi i\hbar T}\right)^{3/2}
-\exp\!\left(\frac{i}{\hbar}\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right).
+K(x,x')=\left(\frac{m}{2\pi i T}\right)^{3/2}
+\exp\!\left(i\frac{m|\mathbf x-\mathbf x'|^{2}}{2T}\right).
 $$
 
 For a quadratic action the stationary-phase evaluation is the integral, not an approximation to it, and the Van Vleck
@@ -85,7 +87,7 @@ loops, each term a diagram. The layer's series stops at the first term, for the 
 2. The phase is a $\mathrm{U}(1)$ number because there is no connection to order along the path.
 3. The strong sector's Wilson line is an $\mathrm{SU}(3)$ matrix because the gluons do not commute.
 4. The dimension count — one entry against nine — is the interaction the ray deleted.
-5. The accumulated phase is $2\pi L/\lambda_m=1.6\times10^{11}$ rad for the electron at one centimetre, the
+5. The accumulated phase is $2\pi L/\lambda_m=1.6\times10^{11}$ for the electron at $L=6.19\times10^{32}$, the
    reciprocal of $\varepsilon$.
 
 ## One-Sentence Version
