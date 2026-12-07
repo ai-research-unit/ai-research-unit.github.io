@@ -31,10 +31,12 @@ Why the three-gluon rule has no explicit $i$ and the four-gluon rule has one: th
 
 Nothing in the algebra or in the Lagrangian's structure fixes $N_c=3$: the number is measured, four independent ways.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 | Measurement | Dependence on $N_c$ | What is seen |
 |---|---|---|
 | $R=\sigma(e^+e^-\to\text{hadrons})/\sigma(e^+e^-\to\mu^+\mu^-)$ | $N_c\sum_fQ_f^2$ | $11/3$ above the bottom threshold, against $3.9$ measured |
-| $\Gamma(\pi\to\gamma\gamma)$ | $N_c^2$ | $7.5\ \mathrm{eV}$ measured, against $7.5\ \mathrm{eV}$ predicted for $N_c=3$ |
+| $\Gamma(\pi\to\gamma\gamma)$ | $N_c^2$ | $2.451\times10^{-28}$ measured, against $2.451\times10^{-28}$ predicted for $N_c=3$ |
 | $\Gamma(Z\to\text{hadrons})/\Gamma(Z\to\ell^+\ell^-)$ | $N_c$ | $20.77$, the factor three times the coupling ratio |
 | Existence of $\mathcal{B}^{++}$ and $\Omega^-$ | rank of the antisymmetric invariant | three quarks in a totally antisymmetric triplet state |
 
@@ -89,4 +91,4 @@ QCD is one Lagrangian whose four pieces and four vertices follow from a single c
 
 - The introduction, conventions, the element-form derivation, the generator and covariant-derivative sections, the eight Gauss laws and orbit discussion, the derivation of each vertex, the group-factor algebra verified, the checks section, the summary, the notation table and the further reading.
 
-Kept: the claim with the full Lagrangian and every symbol glossed; the standing caveat and the $\mathfrak{su}(3)$ boundary; the four pieces and the $\theta$ term; the fixing-and-ghost necessity with $\zeta$ and the propagator; the one-coupling statement; the four-vertex table with group factors and Lorentz structures; the $i$-cancellation explanation; the two $\mathrm{U}(1)$-like caveats on $N_c$; the four-measurement table with $11/3$, $3.9$, $7.5\ \mathrm{eV}$, $20.77$; the $R$ staircase; the counting-versus-structure argument; the representations and decompositions; $C_F$, $C_A$, $T_R$ and $16.5$; the variation's two equations, the Bianchi identity and the absent fixing/ghost; the covariant-versus-ordinary conservation and the anomaly; the full imported/derived ledger; and the four things the article does not do.
+Kept: the claim with the full Lagrangian and every symbol glossed; the standing caveat and the $\mathfrak{su}(3)$ boundary; the four pieces and the $\theta$ term; the fixing-and-ghost necessity with $\zeta$ and the propagator; the one-coupling statement; the four-vertex table with group factors and Lorentz structures; the $i$-cancellation explanation; the two $\mathrm{U}(1)$-like caveats on $N_c$; the four-measurement table with $11/3$, $3.9$, $2.451\times10^{-28}$, $20.77$; the $R$ staircase; the counting-versus-structure argument; the representations and decompositions; $C_F$, $C_A$, $T_R$ and $16.5$; the variation's two equations, the Bianchi identity and the absent fixing/ghost; the covariant-versus-ordinary conservation and the anomaly; the full imported/derived ledger; and the four things the article does not do.
