@@ -2,6 +2,7 @@
 
 ----> <a href="../articles_physics_simplified/matching-at-m-c_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -16,8 +17,8 @@
 $$
 \boxed{\;
 M_{\mathrm{VR}}\ >\ v,\qquad
-M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV},\qquad
-v=246\ \mathrm{GeV} ;
+M_{\mathrm{VR}}\gtrsim8.17\times10^{-15},\qquad
+v=8.04\times10^{-18} ;
 \;}
 $$
 
@@ -63,10 +64,10 @@ fifteen above the restructuring and twelve at $M_{\mathrm{VR}}$; the nine are th
 The sextet is a bound and not a value, because $v_C$ is not fixed by the model. The kaon null result bounds the operator coefficient, and the mass that follows carries one coefficient the corpus does not compute — the generation mixing,
 
 $$
-M_X>\frac{\Lambda\,g_4}{\sqrt2}\,C,\qquad \Lambda>449\ \mathrm{TeV},\quad g_4=0.854,
+M_X>\frac{\Lambda\,g_4}{\sqrt2}\,C,\qquad \Lambda>1.47\times10^{-14},\quad g_4=0.854,
 $$
 
-so the number is $271\,C$ TeV. At unit mixing, $C=1$, the bound is $271$ TeV; the corpus's adopted $233$ TeV is the $C=0.86$ reading, and the round $250$ TeV is the $C=0.92$ reading. All three are the same formula at three values of one coefficient, and none is a bound on the matching scale, which the coupling fixes separately at about $250$ TeV through $\alpha_s$. [The Six Leptoquarks](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) derives the three.
+so the number is $8.86\times10^{-15}\,C$. At unit mixing, $C=1$, the bound is $8.86\times10^{-15}$; the corpus's adopted $7.61\times10^{-15}$ is the $C=0.86$ reading, and the round $8.17\times10^{-15}$ is the $C=0.92$ reading. All three are the same formula at three values of one coefficient, and none is a bound on the matching scale, which the coupling fixes separately at about $8.17\times10^{-15}$ through $\alpha_s$. [The Six Leptoquarks](six-leptoquarks-above-m-c-quantum-numbers-mass-and-the-bound.html) derives the three.
 
 And the couplings are the one item that needs an act of matching rather than a computation. That act is the subject of §*The Coupling at the Matching*, and it is where the corpus's one serious tension lives.
 
@@ -76,8 +77,8 @@ Two scales, and each has a different status.
 
 | scale | status | value |
 | --- | --- | --- |
-| $M_{\mathrm{VR}}$ | fixed by $\alpha_4=\alpha_s$ | $2.50\times10^{2}$ TeV |
-| $v$ | measured | $246$ GeV |
+| $M_{\mathrm{VR}}$ | fixed by $\alpha_4=\alpha_s$ | $8.17\times10^{-15}$ |
+| $v$ | measured | $8.04\times10^{-18}$ |
 
 The ordering is forced, and the reason is separation of sectors. The three vacua act on disjoint factors — $Ξ$ on $\mathrm{SU}(4)$, $\Delta_R$ on $\mathrm{SU}(2)_R$, $H$ on the electroweak group — so none can undo another, and the order is fixed by the scales alone. One condition fixes the order: the field of each step must carry that step's index.
 
@@ -110,7 +111,7 @@ The rank, in the same reading. It rises by two at the arrival, $3\to5$, and fall
 
 The second arrow is $v$, and it is the Standard Model's. The weak bosons acquire mass from $H$, and the nine of the kernel remain, with $B-L$ and $T_{3R}$ mixed into hypercharge and then into the photon and $Z$. The interval's twelve massless are eight gluons, three weak vectors, and one hypercharge vector.
 
-And the values, in the two-unit convention the corpus uses. The sextet's bound is $250\ \mathrm{TeV}$, which is $2.5\times10^{2}$ TeV; the weak scale is $80.4$ GeV; the ratio is $3.1\times10^{3}$, three and a half decades, and that is the whole of the hierarchy the first step is allowed to create.
+And the values, in the two-unit convention the corpus uses. The sextet's bound is $8.17\times10^{-15}$, which is $8.17\times10^{-15}$; the weak scale is $2.63\times10^{-18}$; the ratio is $3.1\times10^{3}$, three and a half decades, and that is the whole of the hierarchy the first step is allowed to create.
 
 ## The Coupling at the Matching
 
@@ -124,7 +125,7 @@ $$
 
 The first two are inheritance; the last two are matched only by the corpus's threshold assumption. Hypercharge is then the combination $Y=T_{3R}+\tfrac12(B-L)$, so $g_Y$ is fixed by $g_R$ and $g_{B-L}$.
 
-The corpus's condition, and its failure, stated once. The natural boundary condition is equal couplings at the restructuring, $g_3=g_{B-L}=g_4$. That condition fixes one number, the normalisation $\sin^{2}\theta_W=\tfrac38$ at $M_{\mathrm{VR}}$, and the corpus computes that the measured couplings are met four decades apart: $1.02\times10^{10}\ \mathrm{TeV}$ and $9.8\times10^{13}\ \mathrm{TeV}$, that is $1.0\times10^{13}$ GeV and $9.8\times10^{16}$ GeV. **No single threshold satisfies it.**
+The corpus's condition, and its failure, stated once. The natural boundary condition is equal couplings at the restructuring, $g_3=g_{B-L}=g_4$. That condition fixes one number, the normalisation $\sin^{2}\theta_W=\tfrac38$ at $M_{\mathrm{VR}}$, and the corpus computes that the measured couplings are met four decades apart: $3.33\times10^{-7}$ and $3.20\times10^{-3}$, that is $3.27\times10^{-7}$ and $3.20\times10^{-3}$. **No single threshold satisfies it.**
 
 What the migration does about it: nothing, and that is the correct amount. The failure is a statement about unification — about whether one coupling at one scale can reproduce three measured ones — and the migration is a statement about origins. A construction that births a group does not have to unify its couplings, and pretending otherwise would be the kind of overreach that makes a reframing look like a solution.
 
@@ -166,8 +167,8 @@ The corpus contains two distinct large scales, and they answer different questio
 
 | scale | what it is | how it is obtained |
 | --- | --- | --- |
-| $M_{\mathrm{VR}}\gtrsim250$ TeV | a floor on the restructuring | $K_L\to\mu e$, the sextet's own bound |
-| $\sim10^{13}$ GeV | where one coupling would reproduce the measured ones | the equal-coupling condition, which fails |
+| $M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$ | a floor on the restructuring | $K_L\to\mu e$, the sextet's own bound |
+| $\sim3.27\times10^{-7}$ | where one coupling would reproduce the measured ones | the equal-coupling condition, which fails |
 
 They differ by a factor of about forty million, and both are correct. The first is a lower bound from a flavour-changing decay; the second is the scale a unification would prefer. A restructuring anywhere between them satisfies the flavour bound and misses the unification preference, which is exactly the tension the corpus records.
 
@@ -194,20 +195,20 @@ The two counts that are easy to confuse. The scalar content is the matrix $\Xi$ 
 | the group at $M_{\mathrm{VR}}$ | dimension $9+3+3$ | $15$, rank $5$ |
 | the massless count at $M_{\mathrm{VR}}$ | nine kernel $+$ three left | $12$ |
 | the vector ledger | kernel $15-6=9$; stage $9+3=12$ | $9$ and $12$ |
-| the sextet's energy | $16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$ | bounded by $271\,C$ TeV, $C$ the mixing |
+| the sextet's energy | $16g_4^{2}v_C^{2}$ with $Ξ_0=v_CD$ | bounded by $8.86\times10^{-15}\,C$, $C$ the mixing |
 | the ordering | one breaking, then the Standard Model's | $M_{\mathrm{VR}}>v$ |
 | the hierarchy created by step one | $M_{\mathrm{VR}}/M_W$ at the floor | $3.1\times10^{3}$ |
 | the coupling condition | $\sin^{2}\theta_W=\frac38$ and $g_3=g_{B-L}$ | met four decades apart |
-| the two large scales | flavour floor against unification preference | $250$ TeV against $10^{13}$ GeV |
+| the two large scales | flavour floor against unification preference | $8.17\times10^{-15}$ against $3.27\times10^{-7}$ |
 | the confinement argument at the floor | $M_{\mathrm{VR}}/M_W$ | $3.5$ decades |
-| the confinement argument at $10^{13}$ GeV | $10^{13}\ \mathrm{GeV}/8.04\times10^{1}\ \mathrm{GeV}$ | $11$ decades |
+| the confinement argument at $3.27\times10^{-7}$ | $3.27\times10^{-7}/2.63\times10^{-18}$ | $11$ decades |
 | the photon | null direction of a rank-two matrix | massless, downstream |
 
 ## Distinctions That Are Easy to Lose
 
 A matching is not a unification. The group and the spectrum cross the scale; the couplings are matched and the matching fails, as the corpus already says (*The Coupling at the Matching*).
 
-A floor is not a prediction. $M_{\mathrm{VR}}\gtrsim250$ TeV says where the restructuring cannot be, not where it is (*Two Numbers That Must Not Be Confused*).
+A floor is not a prediction. $M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$ says where the restructuring cannot be, not where it is (*Two Numbers That Must Not Be Confused*).
 
 Created at $M_{\mathrm{VR}}$ is not passed down at $M_{\mathrm{VR}}$. The group factor and the twelve massless vectors stand (*What Is Not Passed Down*).
 
@@ -215,13 +216,13 @@ The energy ledger is not a hierarchy problem. Every energy level is at its own v
 
 ## Summary
 
-The matching is at $M_{\mathrm{VR}}\gtrsim250$ TeV, bounded by $K_L\to\mu e$ and not by proton decay.
+The matching is at $M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$, bounded by $K_L\to\mu e$ and not by proton decay.
 
 **Four quantities cross.** The group $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, exact at $M_{\mathrm{VR}}$, rank five; the twelve massless vectors — nine of the kernel and three of $\mathrm{SU}(2)_L$; the six heavy vectors at $M_X^{2}=16g_4^{2}v_C^{2}$ and the right triplet at the same scale; and the couplings, to be matched.
 
 The ordering follows from separate sectors, $M_{\mathrm{VR}}>v$, and the only hierarchy the first step creates is three and a half decades at the floor. **The four-factor group has no width**: it is the group at $M_{\mathrm{VR}}$, and the vacuum that produces it makes the sextet and the right triplet heavy.
 
-Every mass comes from the vacuum that made it. The sextet from the $\mathrm{SU}(4)$ index of $Ξ$ at $M_{\mathrm{VR}}$, the right triplet from the right index of $\Delta_R$ at the same scale, $W$ and $Z$ from $v=246$ GeV, and the photon and the gluons from structure — a null direction and a stabiliser. No composite, no binding energy, no difference of large numbers.
+Every mass comes from the vacuum that made it. The sextet from the $\mathrm{SU}(4)$ index of $Ξ$ at $M_{\mathrm{VR}}$, the right triplet from the right index of $\Delta_R$ at the same scale, $W$ and $Z$ from $v=8.04\times10^{-18}$, and the photon and the gluons from structure — a null direction and a stabiliser. No composite, no binding energy, no difference of large numbers.
 
 Two things are not passed down. The photon is a mixture formed after the matching; the mixing angle is computed after it. And that is why the $45^\circ$ of the identities cannot be the electroweak mixing: the mass matrix it would have to be an angle of does not exist yet.
 
@@ -231,8 +232,8 @@ The corpus below $M_{\mathrm{VR}}$ stands. It is the second and third sections o
 
 | symbol | meaning |
 | --- | --- |
-| $M_{\mathrm{VR}}$ | the Vacuum Restructuring energy, $\gtrsim250$ TeV |
-| $v$ | the electroweak vacuum, $246$ GeV |
+| $M_{\mathrm{VR}}$ | the Vacuum Restructuring energy, $\gtrsim8.17\times10^{-15}$ |
+| $v$ | the electroweak vacuum, $8.04\times10^{-18}$ |
 | $v_C$ | the magnitude of the $\mathrm{SU}(4)$-breaking condensate |
 | $Ξ$ | the scalar $(\mathbf{15}\oplus\mathbf1)$ that does the $\mathrm{SU}(4)$ breaking |
 | $\Delta_R$ | the stage doublet $(\mathbf4,\mathbf1,\mathbf2)$ that carries the right index and breaks $\mathrm{SU}(2)_R$ |

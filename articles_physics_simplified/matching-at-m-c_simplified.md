@@ -6,13 +6,14 @@
 **Claim.** The vacuum is the same vacuum on both sides of the matching, so no eigenvalue moves: what crosses $M_{\mathrm{VR}}$ is a group and a spectrum — $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$, rank $5$, twelve massless vectors — and every energy level in the final spectrum sits at the scale of the vacuum that produced it. The group has no width: the same vacuum makes the right triplet heavy, leaving $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ of rank $4$ in the interval.
 
 $$
-M_{\mathrm{VR}}>v,\qquad M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV},\qquad v=246\ \mathrm{GeV}
+M_{\mathrm{VR}}>v,\qquad M_{\mathrm{VR}}\gtrsim8.17\times10^{-15},\qquad v=8.04\times10^{-18}
 $$
 $$
 \text{at }M_{\mathrm{VR}}:\ \mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R,\ \text{rank }5,\ \text{twelve massless vectors}
 $$
 
 So the matching is a matching of a group and a spectrum, not of a Lagrangian; the restructuring leaves behind a sector, a set of masses at the scale, and four couplings to be matched. Not established: the numerical value of the mega coupling — it is fixed by a boundary condition the corpus already says fails, and that is the corpus's defect rather than one introduced here.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Load-Bearing Ideas
 
@@ -29,14 +30,14 @@ The group is the item that matters, and it is exact at the scale — not an appr
 
 The group has no width, and that is the article's one structural claim: the vacuum that produces the four factors is a line in the carrier, $\operatorname{diag}(-3,1,1,1)$, together with the stage doublet. The line makes the sextet heavy and the doublet makes the right triplet heavy — so the group and the masses are the same event. A stage of zero width is a description and not a threshold: below $M_{\mathrm{VR}}$ the effective theory is $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$, and the six and the right triplet are integrated out at the scale that produced them.
 
-The twelve massless vectors are exact in the same sense: above the restructuring the fifteen directions of $\mathfrak{su}(4)$ are all massless, no vacuum having formed. At $M_{\mathrm{VR}}$ the kernel is nine — eight gluons and $B'$, heavy sextet excluded — and the three left vectors arrive with the stage doublet, so the count is twelve. The sextet is a bound and not a value, because $v_C$ is not fixed by the model; the bound is $250$ TeV, and it is what makes the restructuring scale a measured quantity rather than a parameter. And the couplings are the items needing an act of matching rather than a computation.
+The twelve massless vectors are exact in the same sense: above the restructuring the fifteen directions of $\mathfrak{su}(4)$ are all massless, no vacuum having formed. At $M_{\mathrm{VR}}$ the kernel is nine — eight gluons and $B'$, heavy sextet excluded — and the three left vectors arrive with the stage doublet, so the count is twelve. The sextet is a bound and not a value, because $v_C$ is not fixed by the model; the bound is $8.17\times10^{-15}$, and it is what makes the restructuring scale a measured quantity rather than a parameter. And the couplings are the items needing an act of matching rather than a computation.
 
 ### 2. The scale ledger
 
 | scale | status | value |
 | --- | --- | --- |
-| $M_{\mathrm{VR}}$ | fixed by $\alpha_4=\alpha_s$ | $2.50\times10^{2}$ TeV |
-| $v$ | measured | $246$ GeV |
+| $M_{\mathrm{VR}}$ | fixed by $\alpha_4=\alpha_s$ | $8.17\times10^{-15}$ |
+| $v$ | measured | $8.04\times10^{-18}$ |
 
 The ordering is forced, and the reason is separation of sectors: the two vacua act on disjoint factors — $\Xi$ on the strong group, $H$ on the electroweak group — so neither can undo the other, and the order is fixed by the scales alone. One condition fixes it: the field of each step must carry that step's index. (a) A field breaks a factor only if it transforms under it — with no index on the factor there is no generator to act on the vacuum, so nothing can be broken; $\Xi$ is a quartet of the $\mathbf{4}$ and a singlet under everything else, so it can break the strong group and nothing more, while $H$ is blind to the block and breaks the electroweak group, which is the Standard Model's step rather than this model's. (b) A field must be neutral under the factors broken earlier, or its vacuum tilts the previously fixed line and undoes the earlier step — $\Xi$ carries no electroweak index, so the vacuum that fixes the spatial line leaves the electroweak sector untouched.
 
@@ -50,7 +51,7 @@ $$
 
 The first arrow is the whole of $M_{\mathrm{VR}}$, and it is one event: nine of the fifteen directions are the kernel and stay massless, the other six take $32v_C^2$ and eat six of $\Xi$'s Goldstones, while the three left vectors arrive massless with the stage doublet and the three right vectors become heavy at the same scale. So the massless count is twelve at the stage, not nine. The rank rises from three to five and falls back to four in the same vacuum, because the right factor is broken there. The second arrow is $v$ and it is the Standard Model's: the weak bosons acquire mass from $H$, and the nine of the kernel plus the three left vectors become eight gluons, the photon, $W_\pm$ and $Z$ — nine massless at the bottom.
 
-And the values: the sextet's bound is $250\ \mathrm{TeV}$, which is $2.5\times10^2$ TeV; the weak scale is $80.4$ GeV; the ratio is $3.1\times10^3$, three and a half decades, and that is the whole of the hierarchy the first step is allowed to create.
+And the values: the sextet's bound is $8.17\times10^{-15}$, which is $8.17\times10^{-15}$; the weak scale is $2.63\times10^{-18}$; the ratio is $3.1\times10^3$, three and a half decades, and that is the whole of the hierarchy the first step is allowed to create.
 
 ### 3. The coupling at the matching
 
@@ -62,7 +63,7 @@ $$
 
 The first two are inheritance; the last two are matched only by the corpus's threshold assumption. Hypercharge is then the combination $Y=T_{3R}+\tfrac12(B-L)$, so $g_Y$ is fixed by $g_R$ and $g_{B-L}$.
 
-The corpus's condition and its failure, stated once: the natural boundary condition is equal couplings at the restructuring, $g_3=g_{B-L}=g_4$ — that condition fixes one number, the normalisation $\sin^2\theta_W=\tfrac38$ at $M_{\mathrm{VR}}$, and the corpus computes that the measured couplings are met four decades apart, $1.02\times10^{10}\ \mathrm{TeV}$ and $9.8\times10^{13}\ \mathrm{TeV}$, that is $1.0\times10^{13}$ GeV and $9.8\times10^{16}$ GeV — no single threshold satisfies it.
+The corpus's condition and its failure, stated once: the natural boundary condition is equal couplings at the restructuring, $g_3=g_{B-L}=g_4$ — that condition fixes one number, the normalisation $\sin^2\theta_W=\tfrac38$ at $M_{\mathrm{VR}}$, and the corpus computes that the measured couplings are met four decades apart, $3.33\times10^{-7}$ and $3.20\times10^{-3}$, that is $3.27\times10^{-7}$ and $3.20\times10^{-3}$ — no single threshold satisfies it.
 
 What the migration does about it: nothing, and that is the correct amount — the failure is a statement about unification, about whether one coupling at one scale can reproduce three measured ones, and the migration is a statement about origins; a construction that births a group does not have to unify its couplings, and pretending otherwise would be the overreach that makes a reframing look like a solution. What changes is only what the failure is a failure of: before, of the model's premise that $\mathrm{SU}(4)$ is the whole structure; after, the same premise with the electroweak couplings below $M_{\mathrm{VR}}$ being the Standard Model's — the failure remains exactly as computed.
 
@@ -83,8 +84,8 @@ The weak group is not passed down; it is born at the matching — above $M_{\mat
 
 | scale | what it is | how it is obtained |
 | --- | --- | --- |
-| $M_{\mathrm{VR}}\gtrsim250$ TeV | a floor on the restructuring | $K_L\to\mu e$, the sextet's own bound |
-| $\sim10^{13}$ GeV | where one coupling would reproduce the measured ones | the equal-coupling condition, which fails |
+| $M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$ | a floor on the restructuring | $K_L\to\mu e$, the sextet's own bound |
+| $\sim3.27\times10^{-7}$ | where one coupling would reproduce the measured ones | the equal-coupling condition, which fails |
 
 They differ by a factor of about forty million, and both are correct: the first is a lower bound from a flavour-changing decay, the second the scale a unification would prefer, and a restructuring anywhere between them satisfies the flavour bound and misses the unification preference. The rule that follows: when a statement depends on the scale, say which scale it uses — the confinement argument quoted three and a half decades, which is the most favourable case at the floor, and at the unification-preferred scale it is eleven decades; either way the composite route is closed, and the article says both numbers rather than the flattering one.
 
@@ -93,15 +94,15 @@ They differ by a factor of about forty million, and both are correct: the first 
 1. The group at $M_{\mathrm{VR}}$ is $\mathrm{SU}(3)_c\times\mathrm{U}(1)_{B-L}\times\mathrm{SU}(2)_L\times\mathrm{SU}(2)_R$ of rank five with twelve massless vectors, exact at that scale and of zero width; the interval has $\mathrm{SU}(3)_c\times\mathrm{SU}(2)_L\times\mathrm{U}(1)_Y$ of rank four.
 2. The same vacuum line that produces the group makes the sextet heavy at $32v_C^2$, and the stage doublet makes the right triplet heavy at the same scale, so the group and the masses are one event.
 3. The ordering $M_{\mathrm{VR}}>v$ follows from the multiplet list, since each step's field must carry that step's index and be neutral under earlier factors.
-4. The mega coupling $g_4$ is inherited by $g_3$ and $g_{B-L}$; $g_L$ and $g_R$ arrive with the stage doublet, and the equal-coupling condition fails by four decades: $1.0\times10^{13}$ GeV against $9.8\times10^{16}$ GeV.
-5. Every energy level sits at its own vacuum's scale, with the photon and gluons structurally massless, and the unification scale of $\sim10^{13}$ GeV is not the flavour floor of $250$ TeV.
+4. The mega coupling $g_4$ is inherited by $g_3$ and $g_{B-L}$; $g_L$ and $g_R$ arrive with the stage doublet, and the equal-coupling condition fails by four decades: $3.27\times10^{-7}$ against $3.20\times10^{-3}$.
+5. Every energy level sits at its own vacuum's scale, with the photon and gluons structurally massless, and the unification scale of $\sim3.27\times10^{-7}$ is not the flavour floor of $8.17\times10^{-15}$.
 
 ## One-Sentence Version
 
-At $M_{\mathrm{VR}}$ a group and a spectrum cross while the couplings are only matched — and the matching fails — so every mass traces to the vacuum that made it, from $16g_4^2v_C^2$ at $M_{\mathrm{VR}}$ to $g\,v$ at $246$ GeV.
+At $M_{\mathrm{VR}}$ a group and a spectrum cross while the couplings are only matched — and the matching fails — so every mass traces to the vacuum that made it, from $16g_4^2v_C^2$ at $M_{\mathrm{VR}}$ to $g\,v$ at $8.04\times10^{-18}$.
 
 ## What This Simplification Omits
 
 - The checks table, the "distinctions easy to lose" list, the summary, the notation table, the "what this section rests on" table and further reading; the provenance list of cited proofs.
 
-Kept: both boxes; the "not established" coupling caveat; the interface table with rank $5$ and twelve massless; the exactness and no-width paragraphs; the $15\to12\to12\to9$ count with $32v_C^2$ and the $250$ TeV bound; the two-scale table; conditions (a) and (b); the ordering-as-description paragraph; the budget displays $15\to12\to12\to9$ and $3\to5\to4\to3$; the $15-6=9$ kernel arithmetic; the rank-five-then-four statement; the $250\ \mathrm{TeV}$, $80.4$ GeV and $3.1\times10^3$ ratio; the $g_4\to(g_3,g_{B-L})$ display with $g_L,g_R$ free; the $\sin^2\theta_W=\tfrac38$ condition with $1.02\times10^{10}\ \mathrm{TeV}$, $9.8\times10^{13}\ \mathrm{TeV}$, $1.0\times10^{13}$ GeV and $9.8\times10^{16}$ GeV; the "nothing, and correctly" verdict; the energy-origin table; the two zeros; the three absences; the two-scale table with the forty-million factor; and the three-and-a-half against eleven decades rule.
+Kept: both boxes; the "not established" coupling caveat; the interface table with rank $5$ and twelve massless; the exactness and no-width paragraphs; the $15\to12\to12\to9$ count with $32v_C^2$ and the $8.17\times10^{-15}$ bound; the two-scale table; conditions (a) and (b); the ordering-as-description paragraph; the budget displays $15\to12\to12\to9$ and $3\to5\to4\to3$; the $15-6=9$ kernel arithmetic; the rank-five-then-four statement; the $8.17\times10^{-15}$, $2.63\times10^{-18}$ and $3.1\times10^3$ ratio; the $g_4\to(g_3,g_{B-L})$ display with $g_L,g_R$ free; the $\sin^2\theta_W=\tfrac38$ condition with $3.33\times10^{-7}$, $3.20\times10^{-3}$, $3.27\times10^{-7}$ and $3.20\times10^{-3}$; the "nothing, and correctly" verdict; the energy-origin table; the two zeros; the three absences; the two-scale table with the forty-million factor; and the three-and-a-half against eleven decades rule.
