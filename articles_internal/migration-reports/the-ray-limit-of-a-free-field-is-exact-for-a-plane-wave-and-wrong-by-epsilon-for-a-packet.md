@@ -1,6 +1,6 @@
 # the-ray-limit-of-a-free-field-is-exact-for-a-plane-wave-and-wrong-by-epsilon-for-a-packet
 
-Class A, **12 hard rows and **25 hard unit sites** (22 replacement strings)** (article 12/14, mirror 10/9). The first page in the migration written in
+Class A, **12 hard rows and 22 converted unit sites** (25 on the old instrument; three of them were `rad`, now kept) (article 12/14, mirror 10/9). The first page in the migration written in
 **lengths** — cm, mm, m — plus a phase in `rad`, and the second page whose prose spells a length in words.
 
 ## Values

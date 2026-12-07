@@ -239,8 +239,9 @@ Weinberg page carried $M_Z=1.6256\times10^{-25}$ **kg** — an SI mass that is t
 volts. The placeholder is now a private-use character; the old rule's measured cost over the whole corpus was
 **one file**, the Lorentz-rotation page, so the correction moves no other page's status.
 
-**Measured after the twentieth session** (four physics pairs, eight files: 25 + 25 + 25 + 26 = **101 hard unit sites**,
-all measured on the blobs at `2c06d2699`). Failing files 625 → **615**, failing pairs 314 → **310**, class A 50 → **46**
+**Measured after the twentieth session** (four physics pairs, eight files: 25 + 25 + 22 + 26 = **98 hard unit sites**,
+all measured on the blobs at `2c06d2699`; the same four measure 101 on the old instrument, the difference being three
+`rad` sites in the ray-limit pair). Failing files 625 → **615**, failing pairs 314 → **310**, class A 50 → **46**
 with its unit numbers 2 522 → **2 408** — 98 sites converted by the four pairs and 16 `rad` sites reclassified as `angle`
 (review), three of them in the ray-limit pair. Sweep hard rows 6 147 distinct (line, shape), 7 723 with multiplicity;
 files carrying the sentence 205 → **213**; the `angle` shape now reports **86**. **B and C move by one pair without work:**
@@ -925,7 +926,7 @@ node /tmp/ktx/check2.js articles_physics/<slug>.md
 
 Zero hard hits in both files, `checked N spans, 0 failed` in both. The sweep takes `--all` (whole scope), `--json <path>` (the audit trail), `--strict` (review hits count as failures) and `--scope` (the file list it would read).
 
-**Nine shapes, not five.** It reads a $\mathrm{...}$ unit token, a bare unit after math, a hybrid unit ($m$**$^{-3}$**), a unit word in prose, a unit in a header or caption, a per-unit symbol ($l_P^{2}\Box_\Phi$), a quotient over a Planck unit, $\hbar$, and the sentence. Its counter prints them in that order, so a clean pair reads `0 0 0 0 0 0 0 0 0`; anything else is read, not accepted. The last two fields — `mixed` and the review column — are a net for bare magnitudes in dense prose and are never a gate: 180 files trip it and 51 files carry nothing but review hits.
+**Nine shapes, not five.** It reads a $\mathrm{...}$ unit token, a bare unit after math, a hybrid unit ($m$**$^{-3}$**), a unit word in prose, a unit in a header or caption, a per-unit symbol ($l_P^{2}\Box_\Phi$), a quotient over a Planck unit, $\hbar$, and the sentence. Its counter prints them in that order, so a clean pair reads `0 0 0 0 0 0 0 0 0`; anything else is read, not accepted. The last two fields — `mixed` and the review column — are a net for bare magnitudes in dense prose and are never a gate: 180 files trip it and 51 files carry nothing but review hits. `angle` is a tenth field, and it is the one shape that is **definitionally** review: it reports `rad` and `sr`, which label a pure number (an arc over a radius) and are kept — 86 sites in the corpus, no gate.
 
 **The sentence is checked against the file, not the pair.** A mirror that carries no dimensional quantity reports `sentence: absent` and passes.
 
