@@ -2253,6 +2253,13 @@ with**, which is exactly why eight agents could report success on it while the l
 2. **The 58 open files holding ten or more working $c$'s** (1 125 sites), in descending order:
    `the-action-from-the-density-on-a-frame…` (34), `the-density-that-does-not-know-h…` (29),
    `the-renormalization-group-in-biquaternionic-form` (27), `covariant-qubit-channels` (27), and the rest of the block.
+   **One of them is not an ordinary item.** `the-action-from-the-density-on-a-frame…` is the gravity companion of
+   the pair just migrated, and its $c$ never stands alone: it stands beside $G$, in $c^{4}/16\pi G$, in
+   $8\pi G/c^{4}$, and in the GHY coefficient $\frac{1}{c}\frac{c^{4}}{8\pi G}$ — five dimension checks and one
+   convention paragraph whose subject is exactly which of the two terms carries the $c^{4}$. Migrating it means
+   migrating $G$ at the same time and in the same hand, and it cannot be done before
+   `the-exact-gravitational-action…` is migrated, because the two pages compare the same coefficient. It needs its
+   own pass; opening it as item two of a $c$ sweep would repeat the error this note was written to record.
 3. **`vacuum-value-normalization…` (65) stays blocked on §*D6***: it is the page that prescribes the opposite
    convention, and it is resolved by a header sentence or by archiving, never by converting its displays.
 4. **Queue 1, the 31 internal pages with a unit shape** — mechanical, and the whole of the 37 sweep failures except
