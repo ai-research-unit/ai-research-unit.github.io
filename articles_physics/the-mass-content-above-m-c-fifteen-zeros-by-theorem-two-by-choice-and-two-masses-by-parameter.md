@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** The phase has three sectors: fifteen connections, eight Weyl fields, and one Hermitian $4\times4$ scalar carrying sixteen real components. Which of them carries a mass, and on whose authority?
@@ -153,17 +155,17 @@ No article of the corpus computes the two masses, and this section does not comp
 **The bound.** The flavour-changing decay $K_{L}\to\mu e$ requires the restructuring scale to satisfy
 
 $$
-M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV},
+M_{\mathrm{VR}}\gtrsim8.17\times10^{-15},
 $$
 
 one-sided: a lower bound and never an upper one. Nothing in the corpus forbids the scale from being larger, and nothing forbids the scalar from being lighter than the scale.
 
-**The assumption.** Take the mass $m_{1}$ of the order of the only scale the phase has, $m_{1}\simeq M_{\mathrm{VR}}/c^{2}$. A scalar much lighter than that scale would itself be a tuning the corpus does not make — a second, unexplained hierarchy inside a phase that has one scale. The assumption is therefore an Occam reading and not a result.
+**The assumption.** Take the mass $m_{1}$ of the order of the only scale the phase has, $m_{1}\simeq M_{\mathrm{VR}}$. A scalar much lighter than that scale would itself be a tuning the corpus does not make — a second, unexplained hierarchy inside a phase that has one scale. The assumption is therefore an Occam reading and not a result.
 
-**The arithmetic.** With $m_{1}\simeq M_{\mathrm{VR}}/c^{2}$ and $M_{\mathrm{VR}}$ at its bound,
+**The arithmetic.** With $m_{1}\simeq M_{\mathrm{VR}}$ and $M_{\mathrm{VR}}$ at its bound,
 
 $$
-m_{1}\simeq\frac{250\ \mathrm{TeV}}{c^{2}}=4.5\times10^{-22}\ \mathrm{kg}.
+m_{1}\simeq8.17\times10^{-15}.
 $$
 
 The same number in the ratios the corpus uses, all dimensionless:
@@ -176,10 +178,10 @@ The same number in the ratios the corpus uses, all dimensionless:
 
 So the scalar of the phase weighs about two hundred and seventy thousand proton masses, five hundred million electron masses, and fourteen hundred times the heaviest quark. The third ratio is the one that decides whether any experiment can see it.
 
-The length that belongs to it. The wave number of that mass is $\nu_{m_{1}}=m_{1}c/h=2.0\times10^{20}\ \mathrm{m^{-1}}$, so its Compton wavelength is
+The length that belongs to it. The wave number of that mass is $\nu_{m_{1}}=m_{1}=8.17\times10^{-15}$, so its Compton wavelength is
 
 $$
-\lambda_{m_{1}}=\frac{1}{\nu_{m_{1}}}=5.0\times10^{-21}\ \mathrm{m},
+\lambda_{m_{1}}=\frac{1}{\nu_{m_{1}}}=1.224\times10^{14},
 $$
 
 four orders below a proton radius. A particle whose own wavelength is smaller than any hadron is not a constituent of anything the colliders have built, and no resonance at that scale has been seen.
@@ -192,9 +194,9 @@ Three caveats, and each of them is the reason the estimate is not a prediction.
 
 ## What This Does Not Say
 
-It does not say the model predicts a mass. The two constants are free, and every number in the previous section is arithmetic on a lower bound. A reader who quotes $4.5\times10^{-22}\ \mathrm{kg}$ as the model's scalar mass has quoted the bound, and the bound is one-sided.
+It does not say the model predicts a mass. The two constants are free, and every number in the previous section is arithmetic on a lower bound. A reader who quotes $8.17\times10^{-15}$ as the model's scalar mass has quoted the bound, and the bound is one-sided.
 
-It does not say the scalar is observable. The phase exists above a scale that no collider reaches; the content has no hadronic structure; and no collider built or planned carries the centre-of-mass energy at which a state of $4.5\times10^{-22}\ \mathrm{kg}$ could be pair-produced.
+It does not say the scalar is observable. The phase exists above a scale that no collider reaches; the content has no hadronic structure; and no collider built or planned carries the centre-of-mass energy at which a state of $8.17\times10^{-15}$ could be pair-produced.
 
 It does not say the sixteen decay. The corpus declares the potential even under $\Xi\to-\Xi$, which removes the three cubic monomials and the fifth quartic, so no vertex carries an odd number of scalars in the truncation the corpus writes. The scalars of this phase therefore do not decay into one another, and that is a statement about the declared potential and not about a computed lifetime.
 
@@ -212,10 +214,10 @@ And it does not say the masses are natural. The hierarchy question of this phase
 8. The mass splitting. On $\Xi=c\mathbb 1$, $(\operatorname{tr}\Xi)^{2}/\operatorname{tr}\Xi^{2}=(4c)^{2}/(4c^{2})=4=\operatorname{tr}\mathbb 1$.
 9. The canonical trace field. $\operatorname{tr}(\partial\Xi)^{2}=\tfrac14(\partial\operatorname{tr}\Xi)^{2}$, so $\tau=\operatorname{tr}\Xi/\sqrt2$.
 10. The ratio form. $m_{2}^{2}=\mu_{\Xi}+4\mu_{s}=m_{1}^{2}(1+4\rho)$ with $\rho=\mu_{s}/\mu_{\Xi}$; $\rho>0$ gives $m_{2}>m_{1}$.
-11. The bound. $250\ \mathrm{TeV}$, one-sided.
-12. The mass at the bound. $250\ \mathrm{TeV}$ divided by $c^{2}$ gives $4.5\times10^{-22}\ \mathrm{kg}$.
-13. The ratios. $4.5\times10^{-22}\ \mathrm{kg}$ over the proton mass $1.67\times10^{-27}\ \mathrm{kg}$ is $2.7\times10^{5}$; over the electron mass $9.11\times10^{-31}\ \mathrm{kg}$ is $4.9\times10^{8}$; over $3.08\times10^{-25}\ \mathrm{kg}$ is $1.4\times10^{3}$.
-14. The Compton wavelength. $\nu_{m_{1}}=m_{1}c/h=(4.5\times10^{-22}\times3.00\times10^{8})/6.63\times10^{-34}=2.0\times10^{20}\ \mathrm{m^{-1}}$, and $\lambda_{m_{1}}=1/\nu_{m_{1}}=5.0\times10^{-21}\ \mathrm{m}$.
+11. The bound. $8.17\times10^{-15}$, one-sided.
+12. The mass at the bound. $M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$ gives $m_{1}\simeq8.17\times10^{-15}$.
+13. The ratios. $8.17\times10^{-15}$ over the proton mass $3.061\times10^{-20}$ is $2.7\times10^{5}$; over the electron mass $1.670\times10^{-23}$ is $4.9\times10^{8}$; over $5.646\times10^{-18}$ is $1.4\times10^{3}$.
+14. The Compton wavelength. $\nu_{m_{1}}=m_{1}=8.17\times10^{-15}$, and $\lambda_{m_{1}}=1/\nu_{m_{1}}=1.224\times10^{14}$.
 15. The verdicts. Vector forbidden, fermion declined, scalar permitted twice; one theorem, one choice, one parameter.
 
 ## Summary
@@ -224,7 +226,7 @@ Three sectors, three kinds of answer. The fifteen connections are massless becau
 
 The scalar's two masses are one number repeated fifteen times and one number of its own. The fifteen traceless directions sit at $\mu_{\Xi}$ by the group's degeneracy; the trace sits at $\mu_{\Xi}+4\mu_{s}$, with the four equal to $\operatorname{tr}\mathbb 1$. Two numbers, one ratio $\rho=\mu_{s}/\mu_{\Xi}$, and $m_{2}>m_{1}$ by $\rho>0$.
 
-No number in this article is predicted. The two constants are free, the scale is bounded below and not fixed, and the one mass printed is arithmetic read at that bound: $4.5\times10^{-22}\ \mathrm{kg}$ if the scalar sits at $250\ \mathrm{TeV}$, with a Compton wavelength of $5.0\times10^{-21}\ \mathrm{m}$ and a ratio to the proton of $2.7\times10^{5}$.
+No number in this article is predicted. The two constants are free, the scale is bounded below and not fixed, and the one mass printed is arithmetic read at that bound: $8.17\times10^{-15}$ if the scalar sits at $8.17\times10^{-15}$, with a Compton wavelength of $1.224\times10^{14}$ and a ratio to the proton of $2.7\times10^{5}$.
 
 ## Summary of Notation
 
