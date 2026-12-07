@@ -11,7 +11,7 @@ The question is fair. Real spacetime works. General relativity describes gravity
 
 This article lays out the motivations. They are not proofs. They are structural hints — reasons to suspect that the real slice is a projection of something larger, and that the complex structure is doing work that the real formalism hides.
 
-Throughout, the symbol $c$ denotes the **speed of light in the medium**, $c = 1/\sqrt{\epsilon\mu}$, and $c_0$ denotes the **vacuum speed of light**, $c_0 = 1/\sqrt{\epsilon_0\mu_0}$. In vacuum, $c = c_0$. In a material medium, $c$ is the local speed of light, and it varies from point to point with the local electromagnetic properties. The symbol $v$ is reserved for particle and frame velocities.
+Throughout, the symbol $c$ denotes the **speed of light in the medium**, $c = 1/\sqrt{\epsilon\mu}$, and $c_0=1$ is the **vacuum speed of light**, with $\epsilon_0=\mu_0=1$ so that $\epsilon$ and $\mu$ are relative. In vacuum, $c = c_0$. In a material medium, $c$ is the local speed of light, and it varies from point to point with the local electromagnetic properties. The symbol $v$ is reserved for particle and frame velocities.
 
 ## What Minkowski Knew
 
@@ -197,7 +197,7 @@ The program claims neither that real spacetime is wrong, nor that the imaginary 
 | Symbol | Meaning |
 |---|---|
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium (local) |
-| $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | Speed of light in vacuum (global constant) |
+| $c_0 = 1$ | Speed of light in vacuum, the unit and a global constant |
 | $Q_t=i q'_t$ | Complex time coordinate (local) |
 | $Q_t=i q'_t$ | Complex time coordinate (vacuum) |
 | $v$ | Particle or frame velocity |

@@ -1,8 +1,12 @@
+# Internal Note: The Classical and the Quantum Are Two Derivatives of One Function
+
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
-**What this note is.** The corpus describes one system twice. Once it says where the field sits, and once it says what the fluctuations about that position do. The two accounts are conventionally called the classical description and the quantum one, and they are conventionally presented as two terms of an expansion: a leading weight and a correction. **This note shows that at the level of the free layer they are not that.** They are the two derivatives of a single function, taken in two directions, and the reason they do not mix is that there is no term in which they could.
+**The result, in one sentence.** The log-determinant of the product of the field's exponential and the fluctuation operator splits into two pieces, exactly, at every order: the trace of the field's log, and the log-determinant of the fluctuation operator. One is the classical description, the other the quantum one, and nothing is lost or approximated in the split. The equation is Section 5; the four sections before it are the objects it is written in.
 
-**Why the result is not stated here.** A formula that arrives before its objects is a claim a reader cannot price. This one has three objects underneath it: an action, the saddle of that action, and the operator that the saddle's second variation defines. Each is defined by the one before it. So the note is ordered as the calculation is, and the answer appears at Section 5, after the four sections that make it stateable:
+**What this note is.** The corpus describes one system twice. Once it says where the field sits, once it says what the fluctuations about that position do. The two accounts are conventionally called the classical and the quantum, and are conventionally presented as two terms of an expansion: a leading weight and a correction. **At the level of the free layer they are not that.** They are the two derivatives of a single function, taken in two directions, and the reason they do not mix is that there is no term in which they could.
+
+**Why the equation is not written here.** A formula that arrives before its objects is a claim a reader cannot price. This one has three objects underneath it: an action, the saddle of that action, and the operator that the saddle's second variation defines. Each is defined by the one before it, so the note is ordered as the calculation is. The equation stands at the head of Section 5, after the four sections that make it stateable:
 
 | section | what it establishes |
 |---|---|
@@ -18,7 +22,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ---
 
-## Scope and Notation
+## Notation
 
 **Scope.** This note is a companion to the corpus and is not self-contained. It uses the corpus's algebra, its two sectors and its norm, and it continues [The Log Is the Classical-Limit Operator](the-log-is-the-classical-limit-operator.html). It names no field with a single-letter Greek glyph; the letters are the corpus's.
 
@@ -85,7 +89,7 @@ and in units where the coupling counts the loops the two pieces sit at consecuti
 
 ## 2. The Action, and the Field It Acts On
 
-**The word, used twice, and the collision it causes.** The corpus writes *action* for two different objects. The **action of the algebra** is left multiplication of $\mathbb{B}$ on a carrier, $\Lambda_{\mathrm{id},a}=L_a$: a linear map. The **action of a field theory** is the functional
+**The word, used twice, and the collision it causes.** The corpus writes *action* for two different objects. The **action of the algebra** is left multiplication of the algebra on a carrier: a linear map. The **action of a field theory** is the functional
 
 $$
 S=\int \mathrm{d}^{4}x\;\mathcal L_{\mathrm{free}},
@@ -93,9 +97,9 @@ $$
 
 a number assigned to a field configuration. Nothing said of one transfers to the other, and every occurrence below is the second.
 
-**The three ingredients, named once.** A **density** $\mathcal L_{\mathrm{free}}$, a function of the field and its first derivatives at one event; a **domain**, the set of configurations on which the integral converges; and **stationarity**, the condition that the first variation vanish at fixed boundary data. The equation of motion is the content of the third read off the first, and no other object is needed to define it.
+**The three ingredients, named once.** A **density**, a function of the field and its first derivatives at one event; a **domain**, the set of configurations on which the integral converges; and **stationarity**, the condition that the first variation vanish at fixed boundary data. The equation of motion is the third read off the first, and no other object is needed to define it.
 
-**Why the free layer's equations are linear, and why that matters here.** Every term of $\mathcal L_{\mathrm{free}}$ is quadratic in the fields and of dimension four; that is the criterion that selects the layer. A quadratic density differentiates once into something linear, so the equation is linear **exactly, not as a limit**, and the theory has a single saddle per boundary datum. A single saddle is what makes the split of this note well posed at all: the second variation is taken at one point, and if there were a continuum of saddles there would be a continuum of operators $D$ and no single function to differentiate.
+**Why the free layer's equations are linear, and why that matters here.** Every term of the density is quadratic in the fields and of dimension four; that is the criterion that selects the layer. A quadratic density differentiates once into something linear, so the equation is linear **exactly, not as a limit**, and the theory has a single saddle per boundary datum. A single saddle is what makes the split of this note well posed at all: the second variation is taken at one point, and if there were a continuum of saddles there would be a continuum of operators $D$ and no single function to differentiate.
 
 **The instance everything is checked against.** On the centre of the algebra, with the value real,
 
@@ -107,7 +111,7 @@ $$
 
 With the value complex, $\Xi_t$, the density is the sum of the two real densities of the two coefficients and the equation is one complex equation carrying two real ones. The material sector repeats the structure with its own density and its own equation; nothing in this note depends on which of the three closures is used, only on the density being quadratic.
 
-**The field is carried in the log chart, and the substitution is free in one line.** The corpus writes $\tilde\Xi=e^{\tilde\Sigma}$ and does its work in $\tilde\Sigma$. The substitution is legitimate because of a single theorem: if $\Phi$ is a diffeomorphism of the field space, then $\delta S=0$ on the image is equivalent to $\delta(S\circ\Phi)=0$ on the source, since a diffeomorphism carries one stationary set onto the other. No computation with the density is needed and none can fail. The hypothesis is met on the $N$-regular locus, where the differential of the exponential, $X\mapsto\int_{0}^{1}e^{s\tilde\Sigma}Xe^{(1-s)\tilde\Sigma}\,\mathrm{d}s$, is invertible; it degenerates exactly where two eigenvalues of $\tilde\Sigma$ differ by a nonzero multiple of $2\pi i$, which is the wall already met in Section 4.
+**The field is carried in the log chart, and the substitution is free in one line.** The corpus writes the field as an exponential and does its work in the exponent. The substitution is legitimate because of a single theorem: a diffeomorphism of the field space carries stationary points to stationary points, so varying before and after the change of variable gives the same equations. No computation with the density is needed and none can fail. The hypothesis is met off the null cone, where the exponential is locally invertible; it degenerates exactly where two eigenvalues of the exponent differ by a nonzero multiple of $2\pi i$, which is the wall already met in Section 4.
 
 **What the action then looks like, and this is where the exponent structure enters.** Substituting the chart into the density and varying produces, on the centre with a real value,
 
@@ -150,13 +154,13 @@ $$
 
 **Four properties, each of which the algebra of Section 5 will need.**
 
-*It is an operator, not a number.* $D$ acts on the fluctuation space, which is functions of $x$ tensored with the internal algebra. Its determinant is therefore a functional determinant, one number per operator but computed from a spectrum rather than from a finite matrix. This is why the second factor is a logarithm of an operator while the first is a logarithm of a field.
+*It is an operator, not a number.* It acts on the fluctuation space, which is functions of position tensored with the internal algebra. Its determinant is therefore a functional determinant: one number per operator, computed from a spectrum rather than from a finite matrix. This is why the second factor is a logarithm of an operator while the first is a logarithm of a field.
 
-*Its spectrum is the fluctuation masses.* Diagonalising $D$ returns the mass squared of each mode, and the determinant is the product of those masses. A zero eigenvalue is a zero mode, a negative one an instability; both are statements about the spectrum of one operator and neither is a statement about the split.
+*Its spectrum is the fluctuation masses.* Diagonalising it returns the mass squared of each mode, and the determinant is the product of those masses. A zero eigenvalue is a zero mode, a negative one an instability; both are statements about the spectrum of one operator and neither is a statement about the split.
 
 *It is not integrated over and it is not dynamical.* Once the saddle is chosen, $D$ is fixed. It is a coefficient of the quadratic term, not a field.
 
-*It depends on the saddle, and therefore on the field.* Physically $D=D[\tilde\Xi]$, because the saddle is where the Hessian is evaluated and the saddle is the field. This is the point at which the word *independent* will need care: the independence proved in Section 5 is variational and not causal, and Section 5 states the distinction exactly.
+*It depends on the saddle, and therefore on the field.* Physically it is a functional of the field, because the saddle is where the Hessian is evaluated and the saddle is the field. This is where the word *independent* will need care: the independence proved in Section 5 is variational and not causal, and Section 5 states the distinction.
 
 **Three of them, with coefficients.**
 
@@ -168,9 +172,9 @@ $$
 
 The coefficients are not decoration: $\tfrac12$ is the Gaussian exponent for a real bosonic mode, and the sign flip for fermions is what makes the ghost and fermion determinants cancel against the bosonic ones in a gauge theory. They are stated here so that Section 5 can say precisely how little they matter to the split.
 
-**Two conventions, and the note uses the second.** Keep $D$ as the second variation and write $-\tfrac12\mathrm{Ld}(D_{B})$, which is the companion note's notation and what the Gaussian produces directly; or absorb the coefficient into the operator, so that the second factor is the operator whose determinant *is* the fluctuation contribution, which for bosons means $D=D_{B}^{-1/2}$ and for fermions $D=D_{F}$. The note uses the second, because the split then reads with unit coefficient and the coefficients become a remark rather than a bookkeeping burden.
+**Two conventions, and the note uses the second.** Keep the second variation as it is and write the bosonic contribution with a minus one-half in front, which is the companion note's notation and what the Gaussian produces directly; or absorb the coefficient into the operator, so that the second factor is the operator whose determinant *is* the fluctuation contribution. The note uses the second, because the split then reads with unit coefficient and the coefficients become a remark rather than a bookkeeping burden.
 
-**What is still missing, and what the next two sections supply.** Two objects are now in hand: $e^{\tilde\Sigma}$, a multiplication operator built from the field, and $D$, a differential operator built from the second variation. What is not yet in hand is the reason their log-determinants add. That reason is a small set of identities, one of which is false and looks usable, and it is the subject of Section 4; the consequence is Section 5.
+**What is still missing, and what the next two sections supply.** Two objects are now in hand: a multiplication operator built from the field, and a differential operator built from the second variation. What is not yet in hand is the reason their log-determinants add. That reason is a small set of identities, one of which is false and looks usable, and it is the subject of Section 4; the consequence is Section 5.
 
 ## 4. The Identities the Answer Uses, and the One That Is Not
 
@@ -185,7 +189,7 @@ The coefficients are not decoration: $\tfrac12$ is the Gaussian exponent for a r
 | **I5** | $\operatorname{tr}(XY)=\operatorname{tr}(YX)$, so $\operatorname{tr}[X,Y]=0$ | always | Section 10 and Section 14; the BCH step |
 | **I6** | $\operatorname{tr}(AB)\stackrel{?}{=}\operatorname{tr}(A)\operatorname{tr}(B)$ | **only at $n=1$** | **nowhere: it is false** |
 
-**This is the direct answer to what $\ln\det=\operatorname{tr}\ln$ is and where it is used.** It is I2: $\ln\det M=\operatorname{tr}\ln M$, with $\ln$ the principal matrix logarithm, measured at $1.4\times10^{-15}$. It is used in **two** places and in neither of them is it the product law. Everything the note says about the split rests on I1 and I3; I2 and I4 are what convert the result into the corpus's letters.
+**This is the direct answer to what the log-determinant identity is and where it is used.** It is I2, with the principal matrix logarithm, measured at $1.4\times10^{-15}$. It is used in **two** places and in neither of them is it the product law. Everything the note says about the split rests on I1 and I3; I2 and I4 are what convert the result into the corpus's letters.
 
 ### The branch condition, the only identity with a caveat
 
@@ -202,128 +206,71 @@ with $W$ the total winding number. Measured: $0.00$ with the spectrum inside the
 
 ## 5. The Result
 
-**Three objects appear and no more: two factors and one function.** They are named once here so that nothing below is ambiguous.
+**The equation, first.** Everything before this section exists to make the following line stateable, and everything after it is a reading of one half or the other.
+
+$$
+\boxed{\;\mathrm{Ld}\bigl(e^{\tilde\Sigma}D\bigr)=\underbrace{\operatorname{tr}\tilde\Sigma}_{\text{classical}}+\underbrace{\ln\det D}_{\text{quantum}}\;}
+$$
+
+The left side is one number: the log-determinant of one operator. The right side is two numbers, and they are the two descriptions. The equality is exact, holds at every order, and needs no expansion parameter.
+
+**The three objects, named once.**
 
 | symbol | role | in the corpus | type |
 |---|---|---|---|
-| $A$ | the first factor | $e^{\tilde\Sigma}$, the exponentiated material field | a multiplication operator |
+| $A$ | the first factor | $e^{\tilde\Sigma}$, the exponentiated field | a multiplication operator |
 | $B$ | the second factor | $D$, the fluctuation operator (Section 3) | a differential operator |
 | $M=AB$ | the product | $e^{\tilde\Sigma}D$ | the operator whose determinant is taken |
-| $\mathrm{Ld}(M)$ | the function of $M$ | $\ln\det M$, one complex number | a number, not an operator |
 
-**There is no third factor.** The decomposition has two factors and one function. Section 10 explains why the function, and not the operator, is the primary object.
+There is no third factor. The function of $M$ is its log-determinant, written $\mathrm{Ld}(M)$, and it is a number rather than an operator. Section 10 explains why the function, and not the operator, is the primary object.
 
-**Read as a function of two arguments.** Write $A=e^{\tilde\Sigma}$ and $B=D$, and treat $\mathrm{Ld}(AB)$ as a function on the pair $(A,B)$:
-
-$$
-\mathrm{Ld}(AB)=f(A)+g(B),\qquad f(A)=\mathrm{Ld}(A),\quad g(B)=\mathrm{Ld}(B).
-$$
-
-**That sentence is the entire algebraic structure.** A sum of a function of $A$ alone and a function of $B$ alone. Everything in Sections 6 to 9 follows from it and nothing else is used.
-
-**Theorem.** Let $A$ and $B$ be invertible and let $M=AB$ have spectrum avoiding $(-\infty,0]$. Then $\mathrm{Ld}(AB)=\mathrm{Ld}(A)+\mathrm{Ld}(B)$.
-
-*Proof.* Four equalities, two of them definitions:
+**The proof is four equalities, two of them definitions.** Let $A$ and $B$ be invertible with $AB$ invertible.
 
 $$
 \mathrm{Ld}(AB)\;\overset{\text{def}}{=}\;\ln\det(AB)\;\overset{\mathbf{I1}}{=}\;\ln\bigl(\det A\cdot\det B\bigr)\;\overset{\mathbf{I3}}{=}\;\ln\det A+\ln\det B\;\overset{\text{def}}{=}\;\mathrm{Ld}(A)+\mathrm{Ld}(B).
 $$
 
-Step two is I1. Step three is I3 applied to the two non-zero numbers $\det A$ and $\det B$; on the principal branch it holds up to an integer multiple of $2\pi i$, the integer being the winding of $\det A\det B$ about the origin, which the branch condition stated in Section 4 sets to zero. Steps one and four are the definition of $\mathrm{Ld}$. No trace, and no matrix logarithm, enters the proof of the product law at all. $\blacksquare$
+The second step is multiplicativity of the determinant; the third is the logarithm of a product of two nonzero numbers. **No trace and no matrix logarithm enter.** That is the point of Section 4's ledger: the product law rests on I1 and I3 alone.
 
-**Lemma.** $\mathrm{Ld}\bigl(e^{\tilde\Sigma}\bigr)=\operatorname{tr}\tilde\Sigma$, on the branch $\lvert\operatorname{Im}\lambda(\tilde\Sigma)\rvert<\pi$.
-
-*Proof.* I2 gives $\mathrm{Ld}(e^{\tilde\Sigma})=\operatorname{tr}\ln e^{\tilde\Sigma}$; I4 gives $\ln e^{\tilde\Sigma}=\tilde\Sigma$. Substituting the second into the first. $\blacksquare$
-
-**Corollary 1 (the decomposition).** $\mathrm{Ld}\bigl(e^{\tilde\Sigma}D\bigr)=\operatorname{tr}\tilde\Sigma+\ln\det D$.
-
-*Proof.* Apply the Theorem with $A=e^{\tilde\Sigma}$ and $B=D$, giving $\mathrm{Ld}(e^{\tilde\Sigma}D)=\mathrm{Ld}(e^{\tilde\Sigma})+\mathrm{Ld}(D)$. Replace the first term by the Lemma and the second by its definition $\mathrm{Ld}(D)=\ln\det D$. $\blacksquare$
-
-**Corollary 2 (no cross term).** $\dfrac{\partial^{2}}{\partial A\,\partial B}\,\mathrm{Ld}(AB)=0$ for every invertible $A,B$.
-
-*Proof.* By the Theorem, $\mathrm{Ld}(AB)=f(A)+g(B)$ with $f=\mathrm{Ld}$ and $g=\mathrm{Ld}$. Differentiate in $A$: the $g$ term is annihilated and $\partial f/\partial A$ carries no dependence on $B$. Differentiate that in $B$: zero. $\blacksquare$
-
-**What the two corollaries say together.** Corollary 1 is the decomposition; Corollary 2 is its independence. Neither is an expansion in a small parameter and neither is measured: both are consequences of the Theorem, which is four lines of algebra. The measurements further down confirm the code that evaluates these objects; they are not what establishes the result.
-
-**The single job each identity does, and nothing more.**
-
-| the job | the identity it needs | another route? |
-|---|---|---|
-| split the product | I1, I3 | no: $\det$ is the only multiplicative object |
-| evaluate the field factor | I2, I4 | no: this is the only route from a $\det$ to a $\operatorname{tr}$ |
-| evaluate the fluctuation factor | none | it is already a $\ln\det$ |
-| prove the cross term vanishes | I1, I3 (via the Theorem) | no: the vanishing is a property of a separated sum |
-| reorder the factors | I5 | no: I5 is the only reason $\mathrm{Ld}$ is symmetric |
-| relate $\operatorname{tr}(AB)$ to $\operatorname{tr}A\operatorname{tr}B$ | I6 | no, because I6 is false |
-
-**Why the chain must pass through the determinant and not through matrix logarithms.** The tempting shortcut is $\ln(AB)=\ln A+\ln B$, which would give the split in one step. **It is false for matrices**: $\lVert\ln(AB)-(\ln A+\ln B)\rVert=0.3077$ on random $n=4$ factors. The *trace* of the same expression is correct to $1.8\times10^{-15}$, because I5 collapses the ordering and I2 then applies. So the trace-level statement is rescued by I2 together with I5, while the matrix-level statement is simply wrong. That is why I1 sits where it does in the chain: $\det$ is multiplicative and $\ln$ is not.
-
-**Both factors are exponentials.** Every operator with spectrum avoiding $(-\infty,0]$ is the exponential of an element of the algebra:
+**Applying it to the two factors.** With $A=e^{\tilde\Sigma}$ and $B=D$,
 
 $$
-D=e^{\ln D},
+\mathrm{Ld}\bigl(e^{\tilde\Sigma}D\bigr)=\mathrm{Ld}\bigl(e^{\tilde\Sigma}\bigr)+\mathrm{Ld}(D)=\operatorname{tr}\tilde\Sigma+\ln\det D ,
 $$
 
-measured to $8.2\times10^{-15}$ on a random $n=4$ operator, with $\operatorname{tr}\ln D=\ln\det D$ to $1.9\times10^{-15}$. So the field contributes its exponent $\tilde\Sigma$ and the fluctuation contributes its exponent $\ln D$, and they are elements of the *same* algebra.
+where the last step is I2 followed by I4, on the branch condition of Section 4. This is the boxed line.
 
-**The finding can therefore be stated in its most compact form:**
+**The independence is a corollary, not an extra assumption.** The right side is a function of the field alone plus a function of the fluctuation alone. Differentiating a sum of two such terms in both arguments gives zero: the field derivative annihilates the fluctuation term and leaves something the fluctuation cannot see. So
+
+$$
+\frac{\partial^{2}}{\partial A\,\partial B}\,\mathrm{Ld}(AB)=0
+$$
+
+identically, in every dimension, for every pair. **The two descriptions do not mix because a separated sum has no mixed partial**, not because a cross term is small.
+
+**The same result in exponential form, which is the shortest way to write it.** Every operator whose spectrum avoids the negative axis is an exponential, $D=e^{\ln D}$, and the boxed line becomes
 
 $$
 \mathrm{Ld}\bigl(e^{\tilde\Sigma}\,e^{\ln D}\bigr)=\operatorname{tr}\tilde\Sigma+\operatorname{tr}\ln D .
 $$
 
-**The log-determinant of a product of two exponentials is the sum of the two exponents' traces.** This is exact although the two exponentials do not compose: $e^{\tilde\Sigma}e^{\ln D}\neq e^{\tilde\Sigma+\ln D}$, and at the matrix level the difference is large, $\lVert\ln(e^{\tilde\Sigma}e^{\ln D})-(\tilde\Sigma+\ln D)\rVert=4.8681$. The trace annihilates the entire Baker-Campbell-Hausdorff remainder, by I5, leaving $0.00$ at trace level. So the composition law fails as a matrix statement and holds as a trace statement, and the gap between them is precisely what Section 14 measures.
+**The log-determinant of a product of two exponentials is the sum of the two exponents' traces.** This is exact although the two exponentials do not compose as operators: their product is not the exponential of the sum of the exponents, and the discrepancy is large at operator level. The trace cannot see it, by I5.
 
-**Three meanings of $\ln D$, in increasing concreteness.**
+**What $\ln D$ means, in three senses.** The symbol is not decorative; each reading is used somewhere in the note.
 
 | sense | what $\ln D$ is | what its trace is |
 |---|---|---|
-| algebraic | the generator, the element whose exponential is $D$ | the one-loop effective action |
-| variational | the object Jacobi's formula differentiates: $\delta\ln D=D^{-1}\delta D$ | the one-point function, then the propagator |
-| analytic, proper time | $\ln D=-\int_{0}^{\infty}\dfrac{\mathrm{d}s}{s}\bigl(e^{-sD}-e^{-s\mu^{2}}\bigr)$ | the same, regularised |
+| algebraic | the generator whose exponential is $D$ | the one-loop effective action |
+| variational | what Jacobi's formula differentiates, $\delta\ln D=D^{-1}\delta D$ | the one-point function, then the propagator |
+| analytic | the proper-time integral of exponentials of $D$ | the same, regularised |
 
-**The proper-time line is the literal exponential representation of $\ln D$**: a logarithm written as an integral of exponentials of $D$. It also carries the seed of Section 12, because it cannot be written without the scale $\mu$: $\ln D$ is defined only up to an additive constant times the identity, that constant is a scale, and the trace of a scale is a divergence. **The scale that $\ln D$ intrinsically needs is the same scale a naive cutoff mishandles**, which is why a single proper-time cutoff on each factor grows a residual of $+145$ to $+677$ while regulating $D$ alone is exact. The non-multiplicativity of Section 12 is not an accident of the regulator; it is the ambiguity of $\ln D$ showing up in the arithmetic.
+The third reading matters for Section 12: a proper-time logarithm cannot be written without a scale, and the trace of a scale is a divergence. The regulator problem there is not an accident of the regulator; it is the ambiguity of $\ln D$ appearing in the arithmetic.
 
-**One structural consequence, and it closes the loop.** Since $\ln D$ exists, the fluctuation direction has the same kind of object as the field direction: an element of the algebra whose trace is a physical quantity. The classical and quantum descriptions are then two *traces of generators*, not a term and its correction, and the coefficient that distinguishes bosons from fermions from ghosts is a number multiplying a trace rather than a change of structure.
-
-### Three writings, and the fourth that fails
-
-**Because $\mathrm{Ld}=\operatorname{tr}\ln$ is I2, the decomposition can be stated at three levels, all correct.** With three factors:
-
-| level | the identity | measured |
-|---|---|---|
-| additive, log-determinant | $\mathrm{Ld}(ABC)=\mathrm{Ld}(A)+\mathrm{Ld}(B)+\mathrm{Ld}(C)$ | $6.3\times10^{-15}$ |
-| multiplicative, norm | $N(ABC)=N(A)\,N(B)\,N(C)$ | $5.2\times10^{-16}$, relative |
-| exponential, bare trace | $\mathrm{Ld}(e^{a}e^{b}e^{c})=\operatorname{tr}a+\operatorname{tr}b+\operatorname{tr}c$ | $4.2\times10^{-13}$ |
-
-**The exponential form is exact although $e^{a}e^{b}e^{c}\neq e^{a+b+c}$.** Every correction in the Baker-Campbell-Hausdorff series is a nested commutator, and I5 kills every commutator:
-
-$$
-\operatorname{tr}[X,Y]=0,\qquad \operatorname{tr}\bigl[X,[X,Y]\bigr]=0,\qquad \operatorname{tr}\bigl[Y,[X,[X,Y]]\bigr]=0,
-$$
-
-measured at $6.3\times10^{-15}$, $7.1\times10^{-15}$ and $2.9\times10^{-14}$. The whole BCH remainder is invisible to the trace, so the exponential form needs no ordering assumption at all. It is the cleanest of the three writings for the corpus, because it is a statement about the *exponents*, and the exponent is what the log variable is.
-
-**The fourth form fails, and it fails even when the factors commute.** Transposing "sum" into "product" and writing I6,
-
-$$
-\operatorname{tr}(AB)\stackrel{?}{=}\operatorname{tr}(A)\operatorname{tr}(B),
-$$
-
-gives $+15.633659-2.883757j$ against $+24.963020-9.093021j$ at $n=2$, a difference of $11.2068$; $55.5840$ at $n=3$; $31.0$ against $60.0$ for commuting diagonal factors; and $0$ against $1$ for orthogonal projectors. It holds at $n=1$ only, which is why it looks plausible: it is the one-dimensional shadow of a law that lives on the determinant.
-
-> **The product law belongs to $N$, not to $\operatorname{tr}$. The trace obeys no product law at all; it only ever appears inside an exponential.**
-
-**What this buys for Section 10.** The trace keeps only *cyclic* symmetry, since $\operatorname{tr}(ABC)=\operatorname{tr}(BCA)$ but $\operatorname{tr}(ABC)\neq\operatorname{tr}(ACB)$, the second differing by $15.063289$. The log promotes that to *full* symmetry, $\mathrm{Ld}(ABC)$ and $\mathrm{Ld}(ACB)$ agreeing to $7.5\times10^{-15}$, because $\ln$ turns a product into a sum and a sum is fully commutative. That is the mechanism behind the claim in Section 10 that the blindness is larger than the cyclic group, and behind the plaquette being the first object that a trace, unlike a determinant, can resolve.
-
-**Stated in the honest order, because the order matters.** $\mathrm{Ld}(AB)$ splits *because* the determinant is multiplicative (I1, I3); the Hessian is block-diagonal *because* it splits. So block-diagonality is a consequence of multiplicativity and not an independent fact. What this note adds is not a new identity but the use of the identity in a chart where it does work the additive chart cannot do, and Section 6 is where that is made precise.
-
-**Why the split is not a convention.** A convention would be one of several decompositions with the same content. Here there is exactly one pair $(f,g)$, fixed by the two factors, and neither function can be moved into the other. Section 6(e) shows that this uniqueness survives even a change of where the product is cut, which is the sense in which the split is well defined.
-
+**What this section does not claim.** That the two pieces are the whole of the answer to a physical question. They are the whole of the answer at quadratic order in the fluctuations, which is where the free layer lives. Interactions add further factors, and further factors add further log-determinants, one per factor. The split is exact because the number of factors is exact; it does not say how many factors there are.
 
 ## 6. Multiplicativity in Variational Language
 
-**What this section is for.** The identity $\mathrm{Ld}(AB)=\mathrm{Ld}(A)+\mathrm{Ld}(B)$ is a statement about a number. Its variational form is a statement about a one-form, and the one-form carries information the number does not: it says *in which directions* the identity holds exactly, and it says what happens when one varies one factor while the other is constrained. Three of the five claims of this note live here.
+**What this section is for.** The identity $\mathrm{Ld}(AB)=\mathrm{Ld}(A)+\mathrm{Ld}(B)$ is a statement about a number. Its variational form is a statement about how that number moves when the two factors are moved independently. and the one-form carries information the number does not: it says *in which directions* the identity holds exactly, and it says what happens when one varies one factor while the other is constrained. Three of the five claims of this note live here.
 
 **(a) The one-form.** For a one-parameter family $M(\epsilon)$ with $M(0)=M$,
 

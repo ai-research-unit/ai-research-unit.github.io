@@ -15,7 +15,7 @@ That construction is announced as a **metric**, and the word invites a specific 
 
 This article takes up that separate question. The result is short and sharp: **in a static medium the framework's local metric is exactly the optical metric**, to machine precision and with no extra assumption, and the two independent boundaries — motion and anisotropy — show exactly where the framework's single scalar $c$ runs out. A third boundary is more interesting than either: when $\epsilon\mu$ changes sign the interval changes its sign pattern, from one minus on the time to none, and that change is the Wick rotation of the local structure.
 
-Throughout, the algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, and central $i$. The material sector is $\mathbb{B}_{\Phi}$ with $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ and norm $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}=\sum_{\imath} Q_{\imath}^2$. The framework's local metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ on the four $Q_{\imath}$, and its interval is $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, whose one minus is the square of the $i$ in $Q_t=i q'_t$. Read in the time coordinate $t'$, with $r'_t=c\,t'$, it is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$. The medium speed is $c=1/\sqrt{\epsilon\mu}$, the vacuum speed $c_0=1/\sqrt{\epsilon_0\mu_0}$, and the refractive index $n=c_0/c$.
+Throughout, the algebra is $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with basis $e_t=1,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^2=-e_t$, and central $i$. The material sector is $\mathbb{B}_{\Phi}$ with $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ and norm $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}=\sum_{\imath} Q_{\imath}^2$. The framework's local metric is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$ on the four $Q_{\imath}$, and its interval is $(i\,dr'_t)^2+dr_x^2+dr_y^2+dr_z^2=-d{r'_{t}}^2+dr_x^2+dr_y^2+dr_z^2$, whose one minus is the square of the $i$ in $Q_t=i q'_t$. Read in the time coordinate $t'$, with $r'_t=c\,t'$, it is $-c^2\,d{t'}^2+dr_x^2+dr_y^2+dr_z^2$. The medium speed is $c=1/\sqrt{\epsilon\mu}$, the vacuum speed $c_0=1$, and the refractive index $n=c_0/c$.
 
 ## The Optical Metric of a Medium
 
@@ -116,10 +116,10 @@ Read further, the conformal factor is a **dilaton** shape: the scene at each poi
 2. **The rest metric.** At $v_{\imath}=(i,0,0,0)$ with $v_{\imath} v_{\imath}=-1$, $g_{\mathrm{J},tt}=1+(1-1/n^2)(-1)=1/n^2$, so the Gordon interval is $-(1/n^2)d{r'_t}^2+d\vec r^2$.
 3. **The cone.** $-(d{r'_t}^2/n^2)+d\vec r^2=0$ gives $|d\vec r/dr'_t|=1/n=c$, the medium's coordinate light speed.
 4. **The agreement.** With $n=c_0/c$, $c_0^2/n^2=c^2$; the framework's interval and Gordon's are the same quadratic form at $n=1.00$, $1.50$, $2.00$ and $3.30$, to $10^{-14}$ or better.
-5. **The scale identity.** $n=c_0/c=1/c$ at $c_0=1$, equivalently $c=1/n$: the algebra's single scale is the index.
+5. **The scale identity.** $n=1/c$, equivalently $c=1/n$: the algebra's single scale is the index.
 6. **The structural equality.** Gordon's static conformal factor $1/n^2=1/(\epsilon\mu)$ equals the framework's $dt'^2$ coefficient $c^2=1/(\epsilon\mu)$, which is why the agreement needs no extra assumption.
 7. **The length-coordinate form.** In $r'_t$ the interval is $-d{r'_t}^2+d\vec r^2$, with coefficient $1$ and no $c$; the medium appears only in the conversion $t'=r'_t/c$.
-8. **The aperture.** For $n=1.50$ and $c_0=1$, $c=1/n=0.666667$ on the algebraic cone and on the optical cone alike.
+8. **The aperture.** For $n=1.50$, $c=1/n=0.666667$ on the algebraic cone and on the optical cone alike.
 9. **The drag entry.** For $n=1.5$ and $v=0.3c_0$, $1-1/n^2=0.555556$ and $\gamma^2v=1.0989\times0.3=0.329670$, so $(1-1/n^2)\gamma^2v=0.183150$; the imaginary $v_t=i\gamma$ together with $Q_t=i q_t$ makes the interval coefficient $-0.183150$, the printed entry, while the framework's cross term is $0$ identically.
 10. **The sign pattern.** $\epsilon\mu>0$ gives $c^2>0$, one minus and inertia $(3,1)$; $\epsilon\mu<0$ gives $c^2<0$, no minus and inertia $(4,0)$.
 11. **The plasma point.** $\epsilon_r=1-\omega_p^2/\omega^2=-1$ at $\omega=\omega_p/\sqrt2$, so $c^2=1/(\epsilon\mu)<0$ and $n=1/c$ is imaginary.
@@ -143,7 +143,7 @@ The interpretation adds no prediction and no gravity. It is a repackaging of Gor
 | $i$ | Central scalar imaginary, $i^2=-1$ |
 | $\mathbb{B}_{\Phi}$ | Material sector, $\tilde R_\Phi=i r'_{t}\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ |
 | $\langle\tilde{Q}\rangle_{\natural}=\tilde{Q}\tilde{Q}^{\natural}=\sum_{\imath} Q_{\imath}^2$ | Biquaternion norm; null cone $N=0$ |
-| $c=1/\sqrt{\epsilon\mu}$, $c_0=1/\sqrt{\epsilon_0\mu_0}$ | Medium and vacuum speeds |
+| $c=1/\sqrt{\epsilon\mu}$, $c_0=1$ | Medium speed and vacuum speed, the latter the unit |
 | $n=c_0/c$ | Refractive index |
 | $\delta_{\imath\jmath}=(1,1,1,1)$, $Q_t=i q'_t$ | The one metric; the framework's interval is $-{r'_{t}}^2+r_x^2+r_y^2+r_z^2$ |
 | $g_{\mathrm{J},\imath\jmath}=\delta_{\imath\jmath}+(1-1/n^2)v_{\imath} v_{\jmath}$, $\sum_{\imath} v_{\imath} v_{\imath}=-1$ | Gordon's optical metric |

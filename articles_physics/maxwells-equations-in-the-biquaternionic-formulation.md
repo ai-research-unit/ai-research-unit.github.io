@@ -9,7 +9,7 @@ Maxwell's equations are the clearest illustration of why the biquaternionic form
 
 This article develops the biquaternionic formulation of Maxwell's equations in a material medium characterized by permittivity $\epsilon$ and permeability $\mu$, then takes the vacuum limit $\epsilon = \epsilon_0$, $\mu = \mu_0$. The presentation proceeds in the natural order: first the standard Maxwell equations in three-vector form, then the potential biquaternion $\tilde{A}_{\Phi}$, then the biquaternionic gradient $\tilde\nabla_\Phi$, then the field-strength biquaternion $\tilde{F}$, and finally the single biquaternionic equation that replaces the four standard Maxwell equations. It then works through the retarded Green's function, the three-vector and stationary forms, the structure, the fluid correspondence, the relation between the two formulations and the matrix route that sits inside it, the author's variant with its added scalar, the biquaternionic energy–momentum and the energy law it satisfies, the Lorentz transformation of the potential, the vacuum limit and the question of what is fundamental, the field bivector against the field operator, the vacuum equation read as a Cauchy–Riemann condition, the internal freedom that equation leaves, and the complexified extension; it closes with the frame basis operators that give the gamma names.
 
-Throughout this article, the symbol $c$ denotes the **speed of light in the medium**: $c = 1/\sqrt{\epsilon\mu}$. In vacuum, $c$ reduces to the constant vacuum speed of light $c_0 = 1/\sqrt{\epsilon_0\mu_0}$. The symbol $v$ (and $\vec v$) is reserved for particle and frame velocities; the fluid velocity is $\vec v_f$ and the boost velocity is $\vec v_b$. This convention keeps the notation consistent with relativistic mechanics, where $c$ is the speed of light and $v$ is a velocity.
+Throughout this article, the symbol $c$ denotes the **speed of light in the medium**: $c = 1/\sqrt{\epsilon\mu}$. In vacuum, $c$ reduces to the constant vacuum speed of light $c_0 = 1$. Here $\epsilon$ and $\mu$ are relative and $\epsilon_0=\mu_0=1$, so $c=1/\sqrt{\epsilon\mu}$ is a number and not a unit. The symbol $v$ (and $\vec v$) is reserved for particle and frame velocities; the fluid velocity is $\vec v_f$ and the boost velocity is $\vec v_b$. This convention keeps the notation consistent with relativistic mechanics, where $c$ is the speed of light and $v$ is a velocity.
 
 The algebra, its units and its central imaginary are those of *Algebra and Element Conventions*, §*The Base and Its Units*: the scalar $i$ is central, and a product of two factors of $i$ is a sign, so every display below is reduced with $i^2 = -1$ rather than left with a doubled $i$. The body is written in elements and in the products of the algebra; the one exception is the reported matrix display of *A fourth route* below, which is the object of that subsection and of nothing else. The gamma names appear only in *The Legacy Pauli Gamma Formulation*, where they name frame basis operators and where the same rule fixes their signs.
 
@@ -47,10 +47,10 @@ $$
 c = \frac{1}{\sqrt{\epsilon \mu}}.
 $$
 
-In vacuum this becomes
+In vacuum $\epsilon=\mu=1$ and the speed is the unit,
 
 $$
-c_0 = \frac{1}{\sqrt{\epsilon_0 \mu_0}}.
+c_0 = 1.
 $$
 
 The local speed of light $c$ is the factor that controls propagation in the medium, and it enters the equations in the same way for all media. In vacuum, $c = c_0$.
@@ -717,10 +717,10 @@ These are the standard Lorentz transformation formulas for the four-potential, o
 
 ## The Vacuum Limit
 
-In vacuum, $\epsilon = \epsilon_0$ and $\mu = \mu_0$, and the speed of light becomes
+In vacuum $\epsilon = \mu = 1$, and the speed of light is the unit,
 
 $$
-c_0 = \frac{1}{\sqrt{\epsilon_0 \mu_0}}.
+c_0 = 1.
 $$
 
 All the equations above carry over with the substitution $c \to c_0$, $\epsilon \to \epsilon_0$, $\mu \to \mu_0$. In particular, the field-strength biquaternion becomes
@@ -739,11 +739,7 @@ The complex time coordinate becomes $i r'_t$, recovering the familiar $i r'_t$ f
 
 ## The Question of What Is Fundamental
 
-In the standard view, $c_0$ is a fundamental constant of spacetime, and $\epsilon_0$ and $\mu_0$ are properties of the vacuum that are related to $c_0$ by
-
-$$
-c_0 = \frac{1}{\sqrt{\epsilon_0 \mu_0}}.
-$$
+In the standard view, $c_0$ is a fundamental constant of spacetime, and $\epsilon_0$ and $\mu_0$ are properties of the vacuum that are related to $c_0$ by the **SI** identity $c_0\sqrt{\epsilon_0\mu_0}=1$. In these units $\epsilon_0$ and $\mu_0$ are both one, so the identity reads $1\cdot1=1$ and constrains nothing: the question it settles in SI does not arise here, and the paragraph below is about the SI.
 
 In the material-medium view, $c$ is a derived quantity: it is determined by the properties $\epsilon$ and $\mu$ of the medium. In a fluid, the speed of sound is determined by the density and compressibility. By analogy, one may ask whether the speed of light in vacuum is determined by the electromagnetic properties $\epsilon_0$ and $\mu_0$ of the vacuum, rather than the other way around.
 
@@ -964,7 +960,7 @@ The energy and momentum of the field are carried by the Hermitian form $\tilde\S
 | $\epsilon, \mu$ | Permittivity and permeability of the medium |
 | $\epsilon_0, \mu_0$ | Permittivity and permeability of vacuum |
 | $c = 1/\sqrt{\epsilon\mu}$ | **Speed of light in the medium** |
-| $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | **Speed of light in vacuum** |
+| $c_0 = 1$ | **Speed of light in vacuum**, the unit; never printed as a factor |
 | $D_3 = \vec e_x\partial/\partial R_x+\vec e_y\partial/\partial R_y+\vec e_z\partial/\partial R_z$ | Three-dimensional Cauchy–Riemann operator (time-harmonic interpretation) |
 | $P(\vec\zeta,\omega)$ | Principal symbol of the eight-equation system of *The Author's Reading*, whose determinant gives the characteristic set |
 | $F, F^*, cF$ | Real field matrices of the matrix formulation and their complexification, $cF := F - iF^*$; the star here is the paper's dual matrix, not the Hermitian conjugate $\tilde Q^{*}$ of the algebra |
