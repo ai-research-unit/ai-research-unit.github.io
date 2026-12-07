@@ -15,7 +15,7 @@ The third claim is that the triviality is a statement about one action and not a
 
 The fourth claim is that the norm on the centre separates points and the spectrum does not. The norm is $N(Q_te_t)=Q_t^{2}$, which vanishes only at the origin, so every nonzero central element is invertible and the centre is a copy of the complex field inside the algebra. The second predicate goes the other way: the vector part vanishes identically, so the two eigenvalues coincide, and every element of the centre is spectrally degenerate. The centre is the extreme case of both predicates and in opposite directions, and it is the only carrier with that property.
 
-The fifth claim is that the closure adds exactly one degree of freedom, and that it is the phase. The line is a real amplitude; the centre is an amplitude and a phase. In the polar form $Q_t=re^{i\vartheta}$ the amplitude is the carrier and the angle is the added direction, and the two are the radial and angular coordinates of one complex number. A scalar field therefore has two real degrees of freedom at each event for a structural reason and not by choice.
+The fifth claim is that the closure adds exactly one degree of freedom, and that it is the phase. The line is a real amplitude; the centre is an amplitude and a phase. In the polar form $Q_t=\varrho e^{i\vartheta}$ the amplitude is the carrier and the angle is the added direction, and the two are the radial and angular coordinates of one complex number. A scalar field therefore has two real degrees of freedom at each event for a structural reason and not by choice.
 
 The sixth claim is that the centre is the only carrier that carries a continuous phase. A central phase $\exp(i\vartheta)$ multiplies the centre into itself for every $\vartheta$, because a central element commutes with everything; the same test on the material sector succeeds only at $\vartheta\equiv0$ and $\vartheta\equiv\pi$. Verified on a random anti-Hermitian element: the anti-Hermitian defect after multiplication by $\exp(i\vartheta)$ is $0$ at the two ends of the range and between $1.9$ and $6.4$ in between. Charge is therefore a property of this carrier and not of the others, and it is continuous here and discrete there.
 
@@ -25,7 +25,7 @@ The second objection is that the norm should be $\lvert Q_t\rvert^{2}$ and the a
 
 The third objection is that spin zero is a gap in the classification rather than a member of it. It is a member, and the algebra says so twice: the centre is a copy of $\mathbb{C}$ inside $\mathbb{B}$, and the trivial module of any group is its identity object. A gap would be a value the algebra cannot carry; spin zero is the value it carries most cheaply.
 
-The letters. The algebra is $\mathbb{B}$, real of dimension eight, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_{\imath}^{2}=-e_t$. The central imaginary is $i$, commuting with the units and satisfying $i^{2}=-e_t$; an element is $\tilde Q=Q_te_t+\vec Q$ with $Q_{\imath}$ complex. The star is ${}^{*}$, the natural conjugation is ${}^{\natural}$, the norm is $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, and $\mathrm{Sc}$ is the scalar part. The centre is $\mathbb{B}_C=\mathbb{C}e_t$; the carrier is the real line $\mathbb{R}e_t$; the sectors are $\mathbb{B}_\Psi=\{X^{*}=X\}$ and $\mathbb{B}_\Phi=\{X^{*}=-X\}$, the second being the material sector. The group of invertibles is $G=\{u:uu^{*}=e_t\}\cong\mathrm{U}(2)$, a unit real axis is $\vec u$, the generator is $A(\vec u)=\tfrac12\vec u$, and a rotor is $\tilde u=\cos\tfrac\theta2\,e_t+\sin\tfrac\theta2\,\vec u$. A scalar field value is $\xi e_t$ with $\xi$ complex, and its polar form is $\xi=re^{i\vartheta}$.
+The letters. The algebra is $\mathbb{B}$, real of dimension eight, with units $e_t,\vec e_x,\vec e_y,\vec e_z$, $e_t$ the identity and $\vec e_{\imath}^{2}=-e_t$. The central imaginary is $i$, commuting with the units and satisfying $i^{2}=-e_t$; an element is $\tilde Q=Q_te_t+\vec Q$ with $Q_{\imath}$ complex. The star is ${}^{*}$, the natural conjugation is ${}^{\natural}$, the norm is $N(\tilde Q)=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, and $\mathrm{Sc}$ is the scalar part. The centre is $\mathbb{B}_C=\mathbb{C}e_t$; the carrier is the real line $\mathbb{R}e_t$; the sectors are $\mathbb{B}_\Psi=\{X^{*}=X\}$ and $\mathbb{B}_\Phi=\{X^{*}=-X\}$, the second being the material sector. The group of invertibles is $G=\{u:uu^{*}=e_t\}\cong\mathrm{U}(2)$, a unit real axis is $\vec u$, the generator is $A(\vec u)=\tfrac12\vec u$, and a rotor is $\tilde u=\cos\tfrac\theta2\,e_t+\sin\tfrac\theta2\,\vec u$. A scalar field value is $\Xi_t e_t$ with $\Xi_t$ complex, and its polar form is $\Xi_t=\varrho e^{i\vartheta}$.
 
 Boundaries. The carrier, the closure, the character theorem, the two numbers and the multiplicity are *Introduction to the Spin-Zero Centre Subspace*; the norm, the two real forms, the isotropic lines and the polar form are *The Spin-Zero Centre Subspace and N Norm Regularity*; the double eigenvalue, the degenerate cone and the sector placement are *The Spin-Zero Centre Subspace and Spectral Regularity*; the list of three carriers and the four closure rules are *From the Spin to the Carriers and the Closures*; the two predicates and the four sectors are *Relations between the N Norm and Spectral Regularity and Degeneracy*; the multiplicativity of the norm and its vanishing on the non-invertible elements are *N-Regularity and N-Degeneracy in the Biquaternion Algebra*. The physics is read from *Spin Zero and the Centre: Why the Scalar Field Lies Outside the State Module*, *The Central Scalar Field: Classical Dynamics in the Biquaternion Centre*, *The Centre of the Biquaternion Algebra as the Classical Sector*, *The Extension of the Central Phase: The Centre Bounds the Symmetry Group* and *The Higgs Mechanism in Biquaternionic Form*. The other two carriers are read in *Introduction to the Spin-Half Bispinors Spaces* and *Introduction to the Spin-One Anti-Hermitian Subspace*, and the doubling of the phase belongs to *The Quadratic Map and the Singular Sets*. No dynamics, no potential, no mass value and no quantum postulate appear below.
 
@@ -59,7 +59,7 @@ The spectrum predicate. $B^{2}(Q_te_t)=0$ identically, so $\eta_{\pm}=Q_t$ and t
 
 The sector. Away from the origin the carrier lies in $\Sigma_{10}$: norm-regular and spectrally degenerate. It meets $\Sigma_{00}$ at the origin and meets neither $\Sigma_{01}$ nor $\Sigma_{11}$.
 
-The polar form. $Q_t=re^{i\vartheta}$ gives $N=r^{2}e^{2i\vartheta}$, so the amplitude is the square root of $\lvert N\rvert$ and the phase is half the argument of $N$.
+The polar form. $Q_t=\varrho e^{i\vartheta}$ gives $N=\varrho^{2}e^{2i\vartheta}$, so the amplitude is the square root of $\lvert N\rvert$ and the phase is half the argument of $N$.
 
 The two real forms. The real part of $N$ has inertia $(1,1)$ with the isotropic lines $\mathbb{R}(e_t\pm ie_t)$, and on those lines $N=\pm2i$ and not zero.
 
@@ -74,6 +74,20 @@ The central square. The gradient with central coefficients squares to a central 
 The two modes. The two real dimensions of the closure are the amplitude and the phase, and in the broken phase they are the radial mode and the angular one.
 
 The module. The simple module is $\mathbb{C}^{2}$, the action on it is irreducible, and no module of complex dimension one exists, so the scalar is a value of its carrier and not a ray of the module.
+
+## The Form of the Field
+
+The value. At each event the field is a point of the closure, so its value is a central element:
+
+$$
+\tilde\Xi(R)=\Xi_t(R)\,e_t,\qquad \Xi_t=\xi_t+i\xi_t'\in\mathbb{C},
+$$
+
+with $\xi_t$ and $\xi_t'$ the two real coefficients of the one complex number. Two real components, matching $\dim_\mathbb{R}\mathbb{C}e_t=2$. The tilde is kept where the value is an element of the algebra and dropped where only its slot is in question, so the same field appears as $\tilde\Xi$ in an equation of the algebra and as $\Xi_t$ in a formula about its coordinate; the subscript names the slot and not a role.
+
+What the form excludes. There is no vector part at any event, so the three coordinates $\Xi_x,\Xi_y,\Xi_z$ vanish identically. A value with a non-vanishing one of them is not on this rung, whatever its equation.
+
+The reality condition. A real $\Xi_t$ is a point of the fixed line $\mathbb{R}e_t$, an imaginary one a point of $\mathbb{R}(ie_t)$, and a complex one a point of the closure off both lines. The corpus's classical scalar is the first case and its charged scalar is the third, and §*The Sector Question* states why the second is the first with the label of $i$ moved.
 
 ## The Fixed Line and the Centre
 
@@ -186,36 +200,52 @@ The norm is not injective. Because $N(-Q_t)=N(Q_t)$, verified to $0$, the algebr
 The modulus is a different form. The Hermitian square is
 
 $$
-(\xi e_t)(\xi e_t)^{*}=\lvert\xi\rvert^{2}e_t ,
+(\Xi_t e_t)(\Xi_t e_t)^{*}=\lvert\Xi_t\rvert^{2}e_t ,
 $$
 
-real and non-negative, and it is the object a normalisation or a probability density uses. The two forms answer different questions: $N$ is the algebra's quadratic form, multiplicative and complex; $\lvert\xi\rvert^{2}$ is the Hilbert form, additive over independent values and real. The entry uses the first for the algebra and the second for the physics, and it does not identify them.
+real and non-negative, and it is the object a normalisation or a probability density uses. The two forms answer different questions: $N$ is the algebra's quadratic form, multiplicative and complex; $\lvert\Xi_t\rvert^{2}$ is the Hilbert form, additive over independent values and real. The entry uses the first for the algebra and the second for the physics, and it does not identify them.
 
 ## The Phase
 
-The polar form. Every complex $\xi$ is $re^{i\vartheta}$ with $r\ge0$ and real $\vartheta$. Then
+The polar form. Every complex $\Xi_t$ is $\varrho e^{i\vartheta}$ with $\varrho\ge0$ and real $\vartheta$. Then
 
 $$
-N(\xi e_t)=r^{2}e^{2i\vartheta},
+N(\Xi_t e_t)=\varrho^{2}e^{2i\vartheta},
 $$
 
 verified to $9\times10^{-16}$ on one hundred random values. The modulus of the norm is the square of the amplitude and the argument of the norm is twice the phase of the field.
 
-The half angle, on the scalar. The relation $\arg N=2\vartheta$ is a second occurrence of the halved angle that the rotor carries, and it occurs here with no rotation in sight. A quadratic quantity assigned to a value loses a sign: the norm of $\xi$ and the norm of $-\xi$ coincide, and the phase is recovered from the norm only up to $\pi$. So the phase is a coordinate on a circle of circumference $2\pi$ read through a map of degree two, and a value and its negative are the two preimages of one norm.
+The half angle, on the scalar. The relation $\arg N=2\vartheta$ is a second occurrence of the halved angle that the rotor carries, and it occurs here with no rotation in sight. A quadratic quantity assigned to a value loses a sign: the norm of $\Xi_t$ and the norm of $-\Xi_t$ coincide, and the phase is recovered from the norm only up to $\pi$. So the phase is a coordinate on a circle of circumference $2\pi$ read through a map of degree two, and a value and its negative are the two preimages of one norm.
 
 The one degree of freedom the closure adds. The carrier is the line, and a point of it is an amplitude $r$ together with a sign. The closure adds the perpendicular line $\mathbb{R}(ie_t)$, and a point of it is an angle. The closure is therefore not a doubling for symmetry's sake: it is the smallest complex space containing the carrier, and its second real direction is exactly the phase.
 
 The continuous phase. A central phase $\exp(i\vartheta)e_t$ multiplies a central value by a scalar and stays central for every $\vartheta$:
 
 $$
-\exp(i\vartheta)\,\xi e_t\in\mathbb{C}e_t\qquad\text{for all }\vartheta\in\mathbb{R}.
+\exp(i\vartheta)\,\Xi_t e_t\in\mathbb{C}e_t\qquad\text{for all }\vartheta\in\mathbb{R}.
 $$
 
 Verified for seven angles across the range. The same test on the material sector succeeds only at the two ends: for a random anti-Hermitian element multiplied by $\exp(i\vartheta)$, the anti-Hermitian defect is $0$ at $\vartheta=0$ and $\vartheta=\pi$ and between $1.9$ and $6.4$ at the interior angles. The centre carries a continuous phase; the material sector carries a sign.
 
 **The reading. A charge is a phase, and a phase that acts on a value is a one-parameter group of multiplications.** The carrier that admits the whole circle is the centre; the carrier that admits only $\pm1$ is the material sector; and the spin-half carrier admits the circle but through a projector, through the idempotent of its axis, which is why its charge is a different object. This is the algebraic content of the sentence that a scalar field is the field whose value can carry the circle of phases outright.
 
-The phase of the vacuum. The same circle is the set of minima of a scalar potential: if $V$ depends on $\lvert\xi\rvert$ alone, every point of $\lvert\xi\rvert=v/\sqrt{2}$ is a minimum and the phase is a coordinate along the circle of vacua. The algebra does not supply the potential, but it supplies the shape of the coordinate: a compact circle, hence a discrete label for the charge, and a radial direction that is not a phase at all. Both facts are used in the section on the vacuum.
+The phase of the vacuum. The same circle is the set of minima of a scalar potential: if $V$ depends on $\lvert\Xi_t\rvert$ alone, every point of $\lvert\Xi_t\rvert=v/\sqrt{2}$ is a minimum and the phase is a coordinate along the circle of vacua. The algebra does not supply the potential, but it supplies the shape of the coordinate: a compact circle, hence a discrete label for the charge, and a radial direction that is not a phase at all. Both facts are used in the section on the vacuum.
+
+## The Polar Decomposition
+
+The word. On the centre the complete polar decomposition of *The Polar Words* has two live slots and two fixed ones:
+
+$$
+\Xi_t\,e_t=\underbrace{\varrho}_{\lvert\Xi_t\rvert}\;\underbrace{e^{i\theta_{\mathrm{pha}}}}_{\theta_{\mathrm{pha}}=\arg\Xi_t}\;\underbrace{e_t}_{\tilde U_{\mathrm b}}\;\underbrace{(\pm e_t)}_{\tilde u_{\mathrm r}} .
+$$
+
+The boost is the identity and the rotor is a sign, because a central element has no direction to boost along and no axis to turn. What remains is the modulus and the argument of one complex number: the classical polar form of $\mathbb{C}$, two real parameters against the two the closure supplies.
+
+The count. $\varrho$ is $1$ real, $\theta_{\mathrm{pha}}$ is $1$, the boost contributes $0$ and the rotor $0$ apart from its sign. So $1+1+0+0=2=\dim_\mathbb{R}\mathbb{C}e_t$, and the four-factor word of the general element degenerates to the ordinary polar form.
+
+Two readings of the scale. The algebraic norm gives $\varrho=\lvert N\rvert^{1/2}$ and the Hermitian square gives $\varrho^{2}=\Xi_t\Xi_t^{*}$, and on this carrier the two agree, because $N=\Xi_t^{2}$ and $\lvert\Xi_t\rvert^{2}$ differ by the phase alone. The two closures that follow do not have this agreement, and their entries state which form supplies the scale where it does not.
+
+The sign the pair loses. The two-factor word $\varrho e^{i\theta_{\mathrm{pha}}}$ is not onto the closure. With the branch $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$ it reaches only the right half of the plane, and a value of negative real part is reached only by the four-factor word. The value $\Xi_t=-2$ has $\varrho=2$ and $\theta_{\mathrm{pha}}=0$, whose pair is $+2$; the minus is the rotor at angle $2\pi$, which is $-e_t$. The sign of the amplitude is exactly the datum the two-factor word cannot carry, and it is the same degree two that §*The Phase* records in $\arg N=2\vartheta$.
 
 ## The Sector Question
 
@@ -229,9 +259,9 @@ verified: $e_t$ is Hermitian and $ie_t$ is anti-Hermitian. A real scalar is a po
 
 **The declaration is not invariant.** A reader may ask whether the scalar field is material, on the ground that the gradient is. The question has no invariant content: $\mathbb{B}_\Phi=i\mathbb{B}_\Psi$ because $i$ is central and invertible, so the material and informational copies of a scalar field are the same field with the label of $i$ moved. To declare a scalar material is to declare that its value is imaginary, and that is a choice of phase and not a statement about the field.
 
-What conjugation does on the value. Complex conjugation reflects the imaginary line and fixes the real one, so in the polar form it sends $\xi=re^{i\vartheta}$ to $re^{-i\vartheta}$. On the centre this is the whole of charge conjugation: a reflection of the phase coordinate, with the amplitude untouched. A real scalar is a fixed point of that reflection and an imaginary scalar is sent to its negative, which is the algebraic statement that a real scalar is its own antiparticle and an imaginary one is not.
+What conjugation does on the value. Complex conjugation reflects the imaginary line and fixes the real one, so in the polar form it sends $\Xi_t=\varrho e^{i\vartheta}$ to $\varrho e^{-i\vartheta}$. On the centre this is the whole of charge conjugation: a reflection of the phase coordinate, with the amplitude untouched. A real scalar is a fixed point of that reflection and an imaginary scalar is sent to its negative, which is the algebraic statement that a real scalar is its own antiparticle and an imaginary one is not.
 
-The current, and the same statement in the physics. The conserved current of a complex central scalar is $\tilde J_\Phi=\tfrac i2\bigl(\xi^{*}\tilde\nabla_\Phi\xi-\xi\,\tilde\nabla_\Phi\xi^{*}\bigr)$, whose time component is the charge density; it vanishes identically when $\xi$ is real. The conservation is Noether's theorem applied to the central phase, and the vanishing is the sector statement of the previous paragraph, read at the level of the field rather than of the value.
+The current, and the same statement in the physics. The conserved current of a complex central scalar is $\tilde J_\Phi=\tfrac i2\bigl(\Xi_t^{*}\tilde\nabla_\Phi\Xi_t-\Xi_t\,\tilde\nabla_\Phi\Xi_t^{*}\bigr)$, whose time component is the charge density; it vanishes identically when $\Xi_t$ is real. The conservation is Noether's theorem applied to the central phase, and the vanishing is the sector statement of the previous paragraph, read at the level of the field rather than of the value.
 
 The classical sector. A real central scalar is also the corpus's classical sector: the value is a real number, the rotation fixes it, and the field has no internal degree of freedom for a preparation to select. The imaginary line is what makes the field charged, and the charge is what makes it non-classical in the sense the corpus uses the word. This is a reading of the sector split inside one carrier, and the entry states it as a reading and not as a theorem.
 
@@ -249,10 +279,10 @@ The operator chooses nothing. A biquaternion-valued field that obeys the central
 
 The spin chooses. A spin-zero field has one complex value at each event, and the algebra's copy of one complex number is the centre. The choice is made by the dimension of the value and by the action that fixes it, and it is a choice among subspaces the equation already permits.
 
-The restriction is free. For a central field $\tilde\Xi=\xi e_t$,
+The restriction is free. For a central field $\tilde\Xi=\Xi_t e_t$,
 
 $$
-\Box_\Phi(\xi e_t)=(\Box_\Phi\xi)\,e_t\in\mathbb{B}_C ,
+\Box_\Phi(\Xi_t e_t)=(\Box_\Phi\Xi_t)\,e_t\in\mathbb{B}_C ,
 $$
 
 so the centre is invariant and the restricted operator is the ordinary complex d'Alembertian. Closure is not an extra condition; it is one line, and the line is the centrality.
@@ -299,10 +329,10 @@ The reading. The scalar sector carries the framework's only exact continuous sym
 
 Two real dimensions, two modes. The closure has real dimension two and the carrier has one, so the closure supplies exactly one further real coordinate. At a nonzero value of a scalar field the pair $(r,\vartheta)$ is a radius and an angle, and the two are the two real degrees of freedom of a complex scalar. The algebra fixes that there are two and that one of them is periodic; it does not fix the potential, which decides which of the two is massive.
 
-The broken phase. If the potential depends on $\lvert\xi\rvert$ alone with a minimum at $\lvert\xi\rvert=v/\sqrt{2}$, every phase is a minimum and no phase is preferred. Writing
+The broken phase. If the potential depends on $\lvert\Xi_t\rvert$ alone with a minimum at $\lvert\Xi_t\rvert=v/\sqrt{2}$, every phase is a minimum and no phase is preferred. Writing
 
 $$
-\xi=\tfrac{1}{\sqrt{2}}\bigl(v+h\bigr)\,e^{i\vartheta_{\mathrm{gld}}},
+\Xi_t=\tfrac{1}{\sqrt{2}}\bigl(v+h\bigr)\,e^{i\vartheta_{\mathrm{gld}}},
 $$
 
 the radial field $h$ has the mass $m_h^{2}=2\beta v^{2}$ and the angular field has no potential at all. The angular mode is the would-be Goldstone boson, a coordinate on the circle of minima, and it is absorbed only by a carrier that gives the phase an event dependence, which the algebra does not supply.
@@ -315,13 +345,13 @@ What the carrier contributes. Three things, stated as the carrier's contribution
 
 A scalar is the carrier the rotations cannot touch. The adjoint action of every invertible element is the identity on the line, so no rotation moves a scalar value; a rotation moves the event, not the value. The warrant is the proposition and its converse, verified to $4.6\times10^{-16}$ and to a gap of $3.25$ between central and non-central elements. The boundary is that the statement is about the adjoint action: the left action does move central values out of the centre.
 
-An amplitude and a phase are the two real dimensions of the closure. The carrier supplies the amplitude and the closure adds the phase, and the polar form $\xi=re^{i\vartheta}$ with $N=r^{2}e^{2i\vartheta}$ is the exact statement of the split. The warrant is the identity to $9\times10^{-16}$. The boundary is that the phase is read from the norm only up to $\pi$, because the norm is quadratic.
+An amplitude and a phase are the two real dimensions of the closure. The carrier supplies the amplitude and the closure adds the phase, and the polar form $\Xi_t=\varrho e^{i\vartheta}$ with $N=\varrho^{2}e^{2i\vartheta}$ is the exact statement of the split. The warrant is the identity to $9\times10^{-16}$. The boundary is that the phase is read from the norm only up to $\pi$, because the norm is quadratic.
 
 Charge is the phase, and only this carrier carries a continuous one. A central phase preserves the centre for every angle and preserves the material sector only at $\pm1$; verified at seven angles, with the defect $0$ at the two ends and between $1.9$ and $6.4$ inside. The warrant is the two tests. The boundary is that the normalisation of the current is a convention, and that the algebra supplies the symmetry and not the unit of charge.
 
 The scalar is material only by a declaration of phase. The centre meets each sector in one real line, and the central $i$ exchanges them, so the material and informational copies are one field with the label moved. The warrant is the two intersections. The boundary is that the corpus's material convention $x_t=ict$ is a convention of the frame and not a theorem of the algebra.
 
-The algebraic norm is not the modulus. $N(\xi e_t)=\xi^{2}$ is complex, multiplicative and two-to-one; $\lvert\xi\rvert^{2}$ is the Hermitian square, real and non-negative. The warrant is $N(-\xi)=N(\xi)$ and $(\xi e_t)(\xi e_t)^{*}=\lvert\xi\rvert^{2}e_t$. The boundary is that the algebra's quadratic form is the right object for invertibility and the wrong one for probability.
+The algebraic norm is not the modulus. $N(\Xi_t e_t)=\Xi_t^{2}$ is complex, multiplicative and two-to-one; $\lvert\Xi_t\rvert^{2}$ is the Hermitian square, real and non-negative. The warrant is $N(-\Xi_t)=N(\Xi_t)$ and $(\Xi_t e_t)(\Xi_t e_t)^{*}=\lvert\Xi_t\rvert^{2}e_t$. The boundary is that the algebra's quadratic form is the right object for invertibility and the wrong one for probability.
 
 A scalar has a mass and no spectrum. Every nonzero central element is norm-regular and spectrally degenerate, so the centre away from the origin is $\Sigma_{10}$. The warrant is the vanishing of the vector part. The boundary is that mass here means a nonzero norm and not a dynamical mass, which is a parameter of the equation.
 
@@ -353,9 +383,9 @@ The square of the gradient is a scalar operator. Its coefficients are central, s
 
 The carrier of spin zero is the real line $\mathbb{R}e_t$, of real dimension one, and its closure is the centre $\mathbb{C}e_t$, of real dimension two. The adjoint action of every unit fixes the line pointwise, the generator is the zero operator, the spectrum is $\{0\}$ with multiplicity one on the line and two on the closure, the spin is $0$, the identity $2s+1=\dim_\mathbb{R}$ reads $1=1$, and a full turn has operator $+1$. The centre is the only invariant complex line, and the character theorem that proves it needs the invariance of the norm and the connectedness of the group of invertibles.
 
-The two predicates are extreme and opposite. The norm is $N(\xi e_t)=\xi^{2}$, whose zero locus in the centre is the origin alone, so every nonzero central element is invertible and the centre is a copy of the complex field inside the algebra. Its real part has inertia $(1,1)$ with the isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero. The vector part vanishes identically, so the two eigenvalues coincide and the whole centre is spectrally degenerate. Away from the origin the carrier lies in $\Sigma_{10}$: a mass and no spectrum.
+The two predicates are extreme and opposite. The norm is $N(\Xi_t e_t)=\Xi_t^{2}$, whose zero locus in the centre is the origin alone, so every nonzero central element is invertible and the centre is a copy of the complex field inside the algebra. Its real part has inertia $(1,1)$ with the isotropic lines $\mathbb{R}(e_t\pm ie_t)$, on which the norm is $\pm2i$ and not zero. The vector part vanishes identically, so the two eigenvalues coincide and the whole centre is spectrally degenerate. Away from the origin the carrier lies in $\Sigma_{10}$: a mass and no spectrum.
 
-The closure adds one real dimension and it is the phase. In the polar form the amplitude is the carrier and the angle is the added direction, and $N=r^{2}e^{2i\vartheta}$ makes the phase of the norm twice the phase of the field. A central phase preserves the centre for every angle; the material sector keeps only $\pm1$. The phase is the label the carrier carries, and the centre is the carrier that carries a continuous one.
+The closure adds one real dimension and it is the phase. In the polar form the amplitude is the carrier and the angle is the added direction, and $N=\varrho^{2}e^{2i\vartheta}$ makes the phase of the norm twice the phase of the field. A central phase preserves the centre for every angle; the material sector keeps only $\pm1$. The phase is the label the carrier carries, and the centre is the carrier that carries a continuous one.
 
 The operator does not choose. The second-order operator is central and real, so it preserves every subspace and four scalars obey it as well as one; the spin chooses, and the restriction to the centre is free. The square of the gradient preserves the centre, because every coefficient is central, and a scalar cannot carry a vector part in any term. The carrier is therefore a criterion on the writing of an equation, not only on its solutions.
 
@@ -383,7 +413,9 @@ Spin zero forbids an internal vector and everything built from one: the intrinsi
 | $B^{2}=Q_x^{2}+Q_y^{2}+Q_z^{2}$ | the discriminant, $B^{2}=0$ being spectral degeneracy |
 | $\eta_{\pm}=Q_t\pm iB$ | the two eigenvalues of an element |
 | $\Sigma_{ij}$ | the four sectors of the two predicates |
-| $\xi=re^{i\vartheta}$ | the value of a scalar field and its polar form |
+| $\Xi_t=\varrho e^{i\vartheta}$ | the value of a scalar field and its polar form |
+| $\tilde\Xi=\Xi_t e_t$ | the field, an element of the closure |
+| $\varrho$, $\theta_{\mathrm{pha}}$ | the scale and the phase, the two live slots of the polar word |
 | $\Box_\Phi$ | the central second-order operator |
 
 ## Further Reading

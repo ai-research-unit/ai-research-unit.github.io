@@ -155,6 +155,21 @@ Verification. With the axis $\vec e_z$ the residuals are: $\lVert\tilde\Pi_{\mat
 
 **What the plane is not.** The plane is not an ideal. It is a complex line inside the ideal, closed under multiplication by the axis and by every rotor about the axis, and not closed under multiplication by the rest of the algebra. The distinction between the line and the ideal is the distinction between the carrier and the first closure, and the next two sections are about that difference.
 
+## The Form of the Field
+
+The value. At each event the field is a point of the closure $S_+$, so its value lies in a minimal left ideal:
+
+$$
+\tilde\Xi_{\mathrm{sp}}(R)=\tilde\Xi(R)\,\tilde\Pi_{\mathrm{id},+}(\vec u_{\mathrm r}),\qquad
+\tilde\Pi_{\mathrm{id},+}=\tfrac12\bigl(e_t+i\vec u_{\mathrm r}\bigr),
+$$
+
+four real dimensions and complex dimension two. The idempotent sits on the right, so the value is in the ideal and the algebra multiplies it on the left; a right multiplication would take it out of the ideal, which is why the action of this rung is one-sided.
+
+On the carrier and on the closure. The carrier holds the elements $\digamma_{\mathrm{scl}}\tilde\Pi_{\mathrm{id},+}$ with $\digamma_{\mathrm{scl}}$ complex, a complex line of two real dimensions. The closure holds that line together with its image under the transverse axis, four real dimensions, so a field is a pair of complex numbers in the ideal's basis $\{\tilde\Pi_{\mathrm{id},+},\vec u_2\tilde\Pi_{\mathrm{id},+}\}$. The carrier is the state and the closure is the field, and §*The Plane Read as a State* keeps the two apart.
+
+Why the pair and not one number. The second complex number is not an extra amplitude: it is the transverse direction that the plane does not contain, and §*The First Closure* shows that no real two-dimensional subspace of the algebra is invariant under the whole rotation group. A field that took values in the carrier alone would have to choose an axis and keep it, and the axis is a frame and not a datum.
+
 ## Why the Plane Is Not a Carrier for the Group
 
 The failure. Take $\vec u_2$ a unit axis orthogonal to $\vec u$. Then
@@ -241,6 +256,24 @@ The corners. The four Peirce corners $\tilde\Pi_{\mathrm{id},\epsilon}\mathbb{B}
 The two steps are different in kind. The first step repairs an invariance: the plane was not preserved by the group, the ideal is. The second step completes a pair: the ideal was one of two, and the algebra is their sum. The first is forced by the requirement that the carrier be a module for the group. The second is forced by nothing; it is the statement that a four-component object is available and that physics uses it.
 
 The physics of the two steps. The first closure is the Weyl spinor: a field of two complex components that carries one chirality and one irreducible action. The second is the Dirac spinor: a field of four complex components that carries both chiralities and on which the mass operator can act. The dimension count of the physicist, two and four, is the complex dimension of the ideal and of the algebra. The algebra does not need the Dirac field; it contains it.
+
+## The Polar Decomposition, and Why the Algebraic One Fails
+
+The norm is dead on the ideal. Every element of $S_+$ is null, $N(\tilde\Xi_{\mathrm{sp}})=0$, because the ideal is totally isotropic and the norm and the polar form vanish on it and on its partner. The scale $\varrho$, which is the square root of the norm, therefore does not exist on this closure, and neither does the phase that the argument of the norm supplies. The complete polar decomposition of *The Polar Words* is stated for $N$-regular elements, and no nonzero element of $S_+$ is $N$-regular.
+
+What survives. The word is available in the Hermitian form instead of the algebraic one. Writing $\langle X,X\rangle_{*}=\sum_{\imath}\lvert X_{\imath}\rvert^{2}$, which is positive definite on the whole algebra, every nonzero element of the ideal has
+
+$$
+\tilde\Xi_{\mathrm{sp}}=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\hat X,\qquad
+\varrho=\bigl\langle\tilde\Xi_{\mathrm{sp}},\tilde\Xi_{\mathrm{sp}}\bigr\rangle_{*}^{1/2},\qquad
+\bigl\langle\hat X,\hat X\bigr\rangle_{*}=1 ,
+$$
+
+with $\hat X$ a unit spinor. The count is $1+1+2=4=\dim_\mathbb{R}S_+$: one for the scale, one for the phase, and two for the point of the Bloch sphere that $\hat X$ names once its phase is removed. The sphere is not an analogy here; §*The Plane Read as a State* identifies the set of idempotents with it, and the unit spinor is the element that carries it.
+
+Why the failure is here and only here. The three closures differ in which quadratic form is non-degenerate on them. The algebraic norm is non-degenerate away from its cone on the centre and on the material sector, and each of those entries writes the word in it. On the ideals the norm is identically zero and the Hermitian form takes over, so the failure is the total isotropy of the ideal and not a shortcoming of the chart. Read backwards, the identity $N(\tilde\Xi_{\mathrm{sp}})=0$ is the algebraic statement that a spinor has no invariant length.
+
+The two forms are not interchangeable. The Hermitian modulus is real and positive and the algebraic norm is complex and multiplicative, and the entry uses each for its own job: the norm for the nullity, the pairing and the mass, the Hermitian form for the normalisation and the weights. The polar word of this rung needs the second because the first has nothing to say, and that is the one place in the three closures where the choice is not free.
 
 ## The Two Numbers: the Norm and the Spectrum
 
@@ -515,6 +548,8 @@ The two ideals are the two spinor chiralities: they are the eigenspaces of $-iR_
 | $S_{\vec s}=\tfrac12(e_t+i\vec s_{\Psi})$ | a state of the informational sector, $\lvert\vec s_{\Psi}\rvert\le1$ |
 | $m$ | the mass coefficient of the Dirac pair |
 | $\mathcal N$, $\mathcal S$ | the null cone and the spectral-degenerate cone |
+| $\tilde\Xi_{\mathrm{sp}}=\tilde\Xi\,\tilde\Pi_{\mathrm{id},+}$ | the field, a point of the first closure |
+| $\varrho$, $\theta_{\mathrm{pha}}$, $\hat X$ | the scale, the phase and the unit spinor of the Hermitian polar word |
 
 ## Further Reading
 

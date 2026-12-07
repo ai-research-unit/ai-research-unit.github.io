@@ -99,6 +99,18 @@ $$
 
 because the norm there is $\lvert\vec v\rvert^{2}$ and the polar form is half the difference of the squares of the sum and of the pieces. So the triple is a Euclidean three-space with the group acting by rotations, and the invariant of that action is the length.
 
+## The Form of the Field
+
+The value. At each event the field is a point of the material sector:
+
+$$
+\tilde\Xi_\Phi(R)=i\,a(R)\,e_t+\vec v(R),\qquad a,v_x,v_y,v_z\in\mathbb{R},
+$$
+
+four real components, the time slot imaginary and the three space slots real. The imaginary time slot is not a convention: it is what anti-Hermiticity forces, $\tilde\Xi_\Phi^{*}=-\tilde\Xi_\Phi$, and it is the single real dimension that the closure adds to the triple.
+
+The two kinds of component. The triple is the spatial part $\vec v$ and the time slot is the scalar the closure supplies, so the field is a three-vector together with one number and not a four-vector with four equal slots. The invariant length is $N=-a^{2}+\lvert\vec v\rvert^{2}$, which splits the sector into a timelike region, a spacelike region and the cone between them; §*The Two Namings* states why the same four components are counted as three when the count is a count of spin states.
+
 ## The Action and the Weight Basis
 
 The group and its action. The elements of unit quaternionic norm form a group, and the action on the algebra is
@@ -300,6 +312,42 @@ And then the mass removes another. For the massless field the redundancy removes
 **The sector is not the carrier's double.** A reader might think that the fourth dimension is a second copy of the carrier. It is not: the added dimension is a different object, of different signs, carrying a different weight string, and fixed by the rotations. The closure adds a singlet and the carrier is the triplet; the two are not interchangeable and the entry names them separately everywhere.
 
 The reach is different for the two. The distinction is not only dimensional. The triple without its origin lies entirely in $\Sigma_{11}$, while the sector meets all four sectors: the line away from the origin is in $\Sigma_{10}$, the cone away from the origin is in $\Sigma_{01}$, the origin is in $\Sigma_{00}$, and the interior is in $\Sigma_{11}$. So the triple is the carrier of one regime and the sector is the carrier of the classification. That is the subject of a later section.
+
+## The Polar Decomposition on the Closure
+
+The word. On the material sector the four slots are live or fixed by the element itself:
+
+$$
+\tilde\Xi_\Phi=\varrho\,e^{i\theta_{\mathrm{pha}}}\,\tilde U_{\mathrm b}\bigl(\xi_{\mathrm{pot}},\vec u_{\mathrm b}\bigr)\,\tilde u_{\mathrm r},
+\qquad
+N(\tilde U_{\mathrm b})=N(\tilde u_{\mathrm r})=1 ,
+$$
+
+with the boost $\tilde U_{\mathrm b}=\cosh\tfrac{\xi_{\mathrm{pot}}}{2}e_t+i\sinh\tfrac{\xi_{\mathrm{pot}}}{2}\vec u_{\mathrm b}$. The word uses the polar form of the norm on the sector,
+
+$$
+B_\Phi\bigl(ia\,e_t+\vec u,\;ib\,e_t+\vec w\bigr)=-ab+\vec u\cdot\vec w ,
+$$
+
+whose restriction to the triple is the $\vec v\cdot\vec w$ of §*The Triple*: the Minkowski form is that object read on the closure. The element is $N$-regular off the null cone, which is the stated hypothesis of *The Polar Words*.
+
+The three branches. Write $\hat v=\vec v/\lvert\vec v\rvert$. For $a>0$ and $\lvert\vec v\rvert\neq a$:
+
+| branch | $\varrho$ | $\theta_{\mathrm{pha}}$ | $\xi_{\mathrm{pot}}$ | $\vec u_{\mathrm b}$ | $\tilde u_{\mathrm r}$ |
+| --- | --- | --- | --- | --- | --- |
+| $N<0$ | $\sqrt{a^{2}-\lvert\vec v\rvert^{2}}$ | $\pi/2$ | $2\operatorname{artanh}\frac{\lvert\vec v\rvert}{a}$ | $-\hat v$ | $+e_t$ |
+| $N>0$ | $\sqrt{\lvert\vec v\rvert^{2}-a^{2}}$ | $0$ | $-2\operatorname{artanh}\frac{a}{\lvert\vec v\rvert}$ | $+\hat v$ | $\hat v$ |
+| $a=0$ | $\lvert\vec v\rvert$ | $0$ | $0$ | — | $\hat v$ |
+
+The signs are the double cover, not a convention. In the timelike branch the phase $\pi/2$ multiplies the identity and the boost is taken about $-\hat v$, so the $i\cdot i$ of the product is what makes the space slots real; in the spacelike branch the phase is $0$ and the rotor is the pure unit quaternion $\hat v$, a rotation by $\pi$. A change of sign of $a$ moves the sign into the rotor and leaves $\varrho$ and the rapidity fixed, which is the same degree two that the centre carries.
+
+The phase is not a coordinate. On a real closure the only central phases that preserve the sector are $\pm1$, so $\theta_{\mathrm{pha}}$ takes the two values $0$ and $\pi/2$ and no others. It is the timelike/spacelike label written as a phase, and the continuous circle belongs to the centre and to the ideal and not to this sector. §*The Signs, and the Sign of One Term* reads the two values as the sign of the mass term.
+
+The rotor is determined. It is $+e_t$ in the timelike branch and $\hat v$ in the spacelike one, and in each case a function of the element; neither is free. So the sector carries no independent orientation, which is the algebraic form of the statement that the material closure has no spin: the three states of §*The Triple* are the three components of $\vec v$, and the rotor is spent representing the sign of $a$ and the direction of $\vec v$ rather than an internal frame.
+
+The null cone. At $\lvert\vec v\rvert=a$ the norm vanishes, $\varrho=0$, the rapidity diverges and the word does not exist. The locus is the light cone and not a defect of the chart: an element of it has no invariant length to take the square root of, which is the same exclusion the other two closures meet at their own null sets.
+
+The count. One for $\varrho$, none for the phase beyond its two-valued label, three for the boost and none for the rotor, so $1+3=4=\dim_\mathbb{R}\mathbb{B}_\Phi$. The missing $1$ and the missing $3$ of the general element are the two slots the sector's reality condition spends.
 
 ## The Two Numbers: the Norm and the Spectrum
 
@@ -510,6 +558,8 @@ The readings. Spin one is the adjoint representation, so the carrier is the alge
 | $\operatorname{Ad}_U(X)=UXU^{*}$ | the action of a Lorentz rotor of unit norm |
 | $\tilde U_{\mathrm b}$ | a boost rotor, $\cosh\tfrac{\xi_{\mathrm{pot}}}{2}e_t+i\sinh\tfrac{\xi_{\mathrm{pot}}}{2}\vec u_{\mathrm b}$ |
 | $\theta,\ \xi_{\mathrm{pot}}$ | the rotation angle and the boost rapidity |
+| $\tilde\Xi_\Phi=ia\,e_t+\vec v$ | the field, a point of the material sector |
+| $\varrho$, $\theta_{\mathrm{pha}}$ | the scale and the phase of the polar word, $\theta_{\mathrm{pha}}\in\{0,\pi/2\}$ |
 
 ## Further Reading
 
