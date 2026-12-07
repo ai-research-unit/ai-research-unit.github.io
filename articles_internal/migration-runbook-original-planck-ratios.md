@@ -95,9 +95,17 @@ first needs a decision between (a) the structural reading and (b) rewriting the 
 need a decision (there is no medium in it, so §*E* applies) and is queued with its six c-bearer sentences written out.
 Neither is blocked.
 
-**The instrument moved once**: a `\mathrm{}`/`\text{}` group inside a subscript is not a unit, applied to the table
-header path as well as to prose. It was `n_{\mathrm{dyn}}` read as the dyne. Ten files left the failing set, and all
-ten are edits, so the correction cost nothing in this session's count.
+**The instrument moved twice, on one fault.** A `\mathrm{}`/`\text{}` group inside a subscript is not a unit: it was
+`n_{\mathrm{dyn}}` read as the dyne, which made a degree table a "unit column". The exemption went into the sweep's
+header extractor and then into `migration_gate.py`, whose `TOKEN` rule still failed the page the sweep had just passed
+— **two instruments, one rule, and the pair had been committed between the two**, which is the reason a page is not
+done until both print zero. Ten files left the failing set, and all ten are edits, so the correction cost nothing in
+this session's count.
+
+**One typesetting rule, found the same way.** The gate reads a letter immediately after `\pi` as a missing
+multiplication, so the octet's five coefficient displays are written `2\pi\,r`. It is a real rule — `2\pi r` is a form
+a reader has to parse — and it is the only place in the corpus where `\pi` is multiplied by a variable rather than by
+a letter that closes a bracket.
 
 **Four numbers, four different questions, and the first session mixed them.** A *pair* fails if either file does; a
 *file* fails if it has a hard shape or a missing sentence; a *hit* is a line, so one file can carry dozens; and a
