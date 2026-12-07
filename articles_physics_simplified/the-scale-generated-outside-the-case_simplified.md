@@ -3,7 +3,9 @@
 ----> <a href="../articles_physics/the-scale-generated-outside-the-case.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** The running, $b_{0}=12$ and the Landau pole at $28.4$ GeV are printed in *What the Coefficient Is for*,
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The running, $b_{0}=12$ and the Landau pole at $9.2801\times10^{-19}$ are printed in *What the Coefficient Is for*,
 so this corner cannot be about them. What it adds is **where the case stops being the case**. The arithmetic is
 $M_{\mathrm{VR}}/M_{\mathrm{pole}}\approx8.8\times10^{3}$, which is $3.9$ decades of one-loop validity; below the
 pole the one-loop expression has nothing to say, and the confined, chirally broken phase lies outside the category.
@@ -18,7 +20,7 @@ $$
 The case is a truncation and not a value, so the scalar sector is the error bar on every comparison with the parent.
 The article's claim is about the extent of the description, not about the value of any number inside it.
 
-**The line, in numbers.** The imported boundary value is $1/g_{4}^{2}(M_{X})=1.370$ at $M_{X}=2.33\times10^{5}$ GeV;
+**The line, in numbers.** The imported boundary value is $1/g_{4}^{2}(M_{X})=1.370$ at $M_{X}=7.6136\times10^{-15}$;
 $0.0704$ e-folds of running take it to $1.3807$ at $M_{\mathrm{VR}}$, where $g_{4}=0.8511$ and $\alpha_{4}=0.0576$.
 The slope is $b_{0}/2\pi=1.9099$ in $1/\alpha_{4}$, and an e-fold moves $\alpha_{4}$ by about twelve per cent. The
 pole is where that line crosses zero, and no value of $g_{4}$ there is quoted.
@@ -48,7 +50,7 @@ pole is where that line crosses zero, and no value of $g_{4}$ there is quoted.
 
 ## What Is Not Claimed
 
-- It is not claimed that $28.4$ GeV is a prediction, or that a value of $g_{4}$ at the pole can be quoted. It is a
+- It is not claimed that $9.2801\times10^{-19}$ is a prediction, or that a value of $g_{4}$ at the pole can be quoted. It is a
   one-loop extrapolation, scheme-dependent in position and scheme-independent only in $b_{0}=12$.
 - It is not claimed that the case confines inside its phase, or that a confinement scale inside it is known. The
   corpus says the opposite, and no such number is printed.
@@ -56,5 +58,5 @@ pole is where that line crosses zero, and no value of $g_{4}$ there is quoted.
   crosses zero, and the width is the one-loop line's.
 - It is not claimed that the generated scale is the case's only number. It is the only one the case *generates*; the
   others are imported or belong to the phase below.
-- It is not claimed that the parent's pole at $16.7$ GeV and $4.2$ decades are more trustworthy. They are the same
+- It is not claimed that the parent's pole at $5.4569\times10^{-19}$ and $4.2$ decades are more trustworthy. They are the same
   kind of extrapolation, and only the coefficients $34/3$ and $12$ are scheme-independent.
