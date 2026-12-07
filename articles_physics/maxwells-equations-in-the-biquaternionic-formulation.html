@@ -77,7 +77,7 @@
 <h2 id="introduction">Introduction</h2>
 <p>Maxwell's equations are the clearest illustration of why the biquaternionic formulation is natural. In their biquaternionic form, they collapse into a single equation relating a biquaternionic field strength to a biquaternionic source. With the $i r'_t$ structure built into the Minkowski subspace, the biquaternionic structure becomes manifest, and the Lorentz invariance of electromagnetism appears as a rotor conjugation in the Minkowski subspace.</p>
 <p>This article develops the biquaternionic formulation of Maxwell's equations in a material medium characterized by permittivity $\epsilon$ and permeability $\mu$, then takes the vacuum limit $\epsilon = \epsilon_0$, $\mu = \mu_0$. The presentation proceeds in the natural order: first the standard Maxwell equations in three-vector form, then the potential biquaternion $\tilde{A}_{\Phi}$, then the biquaternionic gradient $\tilde\nabla_\Phi$, then the field-strength biquaternion $\tilde{F}$, and finally the single biquaternionic equation that replaces the four standard Maxwell equations. It then works through the retarded Green's function, the three-vector and stationary forms, the structure, the fluid correspondence, the relation between the two formulations and the matrix route that sits inside it, the author's variant with its added scalar, the biquaternionic energy–momentum and the energy law it satisfies, the Lorentz transformation of the potential, the vacuum limit and the question of what is fundamental, the field bivector against the field operator, the vacuum equation read as a Cauchy–Riemann condition, the internal freedom that equation leaves, and the complexified extension; it closes with the frame basis operators that give the gamma names.</p>
-<p>Throughout this article, the symbol $c$ denotes the <strong>speed of light in the medium</strong>: $c = 1/\sqrt{\epsilon\mu}$. In vacuum, $c$ reduces to the constant vacuum speed of light $c_0 = 1/\sqrt{\epsilon_0\mu_0}$. The symbol $v$ (and $\vec v$) is reserved for particle and frame velocities; the fluid velocity is $\vec v_f$ and the boost velocity is $\vec v_b$. This convention keeps the notation consistent with relativistic mechanics, where $c$ is the speed of light and $v$ is a velocity.</p>
+<p>Throughout this article, the symbol $c$ denotes the <strong>speed of light in the medium</strong>: $c = 1/\sqrt{\epsilon\mu}$. In vacuum, $c$ reduces to the constant vacuum speed of light $c_0 = 1$. Here $\epsilon$ and $\mu$ are relative and $\epsilon_0=\mu_0=1$, so $c=1/\sqrt{\epsilon\mu}$ is a number and not a unit. The symbol $v$ (and $\vec v$) is reserved for particle and frame velocities; the fluid velocity is $\vec v_f$ and the boost velocity is $\vec v_b$. This convention keeps the notation consistent with relativistic mechanics, where $c$ is the speed of light and $v$ is a velocity.</p>
 <p>The algebra, its units and its central imaginary are those of <em>Algebra and Element Conventions</em>, §<em>The Base and Its Units</em>: the scalar $i$ is central, and a product of two factors of $i$ is a sign, so every display below is reduced with $i^2 = -1$ rather than left with a doubled $i$. The body is written in elements and in the products of the algebra; the one exception is the reported matrix display of <em>A fourth route</em> below, which is the object of that subsection and of nothing else. The gamma names appear only in <em>The Legacy Pauli Gamma Formulation</em>, where they name frame basis operators and where the same rule fixes their signs.</p>
 <h2 id="maxwells-equations-in-a-material-medium">Maxwell's Equations in a Material Medium</h2>
 <p>In a linear, isotropic, non-dispersive medium characterized by permittivity $\epsilon$ and permeability $\mu$, Maxwell's equations in three-vector form are</p>
@@ -102,9 +102,9 @@ $$</p>
 <p>$$
 c = \frac{1}{\sqrt{\epsilon \mu}}.
 $$</p>
-<p>In vacuum this becomes</p>
+<p>In vacuum $\epsilon=\mu=1$ and the speed is the unit,</p>
 <p>$$
-c_0 = \frac{1}{\sqrt{\epsilon_0 \mu_0}}.
+c_0 = 1.
 $$</p>
 <p>The local speed of light $c$ is the factor that controls propagation in the medium, and it enters the equations in the same way for all media. In vacuum, $c = c_0$.</p>
 <p>The source fields $\rho$ and $\vec J$ are not independent: they satisfy the <strong>charge conservation law</strong></p>
@@ -538,9 +538,9 @@ $$</p>
 <p>These are the standard Lorentz transformation formulas for the four-potential, obtained from the rotor conjugation $\tilde{A}_{\Phi,2} = \tilde U\tilde{A}_{\Phi}\tilde U^{*}$. The same transformation law applies to the four-current $\tilde J_{\Phi}$ and to the biquaternionic energy–momentum $\tilde\Sigma_{\Psi}$. This confirms that the biquaternionic formulation is Lorentz-covariant, and it shows how the transformation laws look in biquaternionic form.</p>
 <p><strong>A one-sided alternative, and why it fails.</strong> One sometimes meets the one-sided formula $\tilde{A}_{\Phi,2} = (\gamma/c)\tilde{U}\tilde{A}_{\Phi}$ with $\tilde{U} = c + i\vec v_b$, in which the rotor multiplies on the left only. It does not reproduce the standard component formulas for a general boost, and it does not match the rotor-conjugation formulation established in the companion articles. The two-sided conjugation given above is the correct transformation.</p>
 <h2 id="the-vacuum-limit">The Vacuum Limit</h2>
-<p>In vacuum, $\epsilon = \epsilon_0$ and $\mu = \mu_0$, and the speed of light becomes</p>
+<p>In vacuum $\epsilon = \mu = 1$, and the speed of light is the unit,</p>
 <p>$$
-c_0 = \frac{1}{\sqrt{\epsilon_0 \mu_0}}.
+c_0 = 1.
 $$</p>
 <p>All the equations above carry over with the substitution $c \to c_0$, $\epsilon \to \epsilon_0$, $\mu \to \mu_0$. In particular, the field-strength biquaternion becomes</p>
 <p>$$
@@ -552,10 +552,7 @@ $$</p>
 $$</p>
 <p>The complex time coordinate becomes $i r'_t$, recovering the familiar $i r'_t$ form with the vacuum speed of light. The structure of the equations is unchanged. This is the content of the statement that the vacuum is a special case of a medium: the same equations describe both, with different values of $\epsilon$ and $\mu$.</p>
 <h2 id="the-question-of-what-is-fundamental">The Question of What Is Fundamental</h2>
-<p>In the standard view, $c_0$ is a fundamental constant of spacetime, and $\epsilon_0$ and $\mu_0$ are properties of the vacuum that are related to $c_0$ by</p>
-<p>$$
-c_0 = \frac{1}{\sqrt{\epsilon_0 \mu_0}}.
-$$</p>
+<p>In the standard view, $c_0$ is a fundamental constant of spacetime, and $\epsilon_0$ and $\mu_0$ are properties of the vacuum that are related to $c_0$ by the <strong>SI</strong> identity $c_0\sqrt{\epsilon_0\mu_0}=1$. In these units $\epsilon_0$ and $\mu_0$ are both one, so the identity reads $1\cdot1=1$ and constrains nothing: the question it settles in SI does not arise here, and the paragraph below is about the SI.</p>
 <p>In the material-medium view, $c$ is a derived quantity: it is determined by the properties $\epsilon$ and $\mu$ of the medium. In a fluid, the speed of sound is determined by the density and compressibility. By analogy, one may ask whether the speed of light in vacuum is determined by the electromagnetic properties $\epsilon_0$ and $\mu_0$ of the vacuum, rather than the other way around.</p>
 <p>This is a structural question, not a settled one. In the SI as revised in 2019, $c_0$ alone is defined exactly; $\mu_0$ is measured, with a relative uncertainty of order $10^{-10}$ fixed by that of the fine-structure constant, and $\epsilon_0 = 1/(\mu_0c_0^2)$ is derived from it. Before 2019 the pair was the other way round: $\mu_0$ was the defined constant and $\epsilon_0$ the derived one. But the choice of which constants are defined and which are derived is a matter of convention, not physics. The physical question is whether the vacuum has electromagnetic properties in the same sense that a material medium does, or whether $\epsilon_0$ and $\mu_0$ are merely conversion factors between unit systems.</p>
 <h2 id="the-field-bivector-and-the-field-operator">The Field Bivector and the Field Operator</h2>
@@ -785,8 +782,8 @@ $$</p>
 <td><strong>Speed of light in the medium</strong></td>
 </tr>
 <tr>
-<td>$c_0 = 1/\sqrt{\epsilon_0\mu_0}$</td>
-<td><strong>Speed of light in vacuum</strong></td>
+<td>$c_0 = 1$</td>
+<td><strong>Speed of light in vacuum</strong>, the unit; never printed as a factor</td>
 </tr>
 <tr>
 <td>$D_3 = \vec e_x\partial/\partial R_x+\vec e_y\partial/\partial R_y+\vec e_z\partial/\partial R_z$</td>

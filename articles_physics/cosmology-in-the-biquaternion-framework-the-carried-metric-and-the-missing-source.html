@@ -148,12 +148,12 @@ $$</p>
 <h3 id="the-frameworks-own-local-structure-cannot-write-a-scale-factor">The framework's own local structure cannot write a scale factor</h3>
 <p>The framework's own proposal for locality is the local scale $c = 1/\sqrt{\epsilon\mu}$ of the imaginary time axis, not the frame. In its derivative-rule interpretation (Reading B of <em>Curved Spacetime and the Biquaternion Framework</em>) it produces</p>
 <p>$$
-g_{\imath\jmath} = \mathrm{diag}\left(-c_{\mathrm{loc}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)^2, 1, 1, 1\right), \qquad c_{\mathrm{loc}} = c,
+g_{\imath\jmath} = \mathrm{diag}\left(-c(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)^2, 1, 1, 1\right),
 $$</p>
 <p>a class with one free function, no shift, and <strong>flat spatial slices</strong> $g_{ij} = \delta_{ij}$. Two consequences were recomputed here.</p>
 <ul>
-<li>A time-dependent local $c$ produces no expansion. For $c_{\mathrm{loc}} = c_{\mathrm{loc}}(r'_t)$, the metric $g = \mathrm{diag}(-c_{\mathrm{loc}}(r'_t)^2,1,1,1)$ is flat: the substitution $d\tau = c_{\mathrm{loc}}(r'_t)\,dr'_t$ turns it into $-d\tau^2 +dr_x^2+dr_y^2+dr_z^2$, and a direct computation for $c_{\mathrm{loc}} = 2 + \sin r'_t$ gives an identically vanishing Riemann tensor. A "local scale on the imaginary time axis" is a reparametrisation of time; it cannot produce a scale factor or a Hubble rate, because the spatial metric is untouched.</li>
-<li>A spatially varying local $c$ produces curvature, but not an FLRW metric. For $c_{\mathrm{loc}} = c_{\mathrm{loc}}(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ the class is genuinely curved — recomputed here on the independent case $c_{\mathrm{loc}} = 2 + \cos y$, where the Riemann tensor is nonzero, a statement independent of the Riemann sign convention, and the parent's closed forms read $\mathrm{Ric}_{00} = c_{\mathrm{loc}}\,\Delta_\Phi c_{\mathrm{loc}}$, $\mathrm{Ric}_{ij} = -\partial^2/\partial R_i\partial R_j c_{\mathrm{loc}}/c_{\mathrm{loc}}$, $R = -2\,\Delta_\Phi c_{\mathrm{loc}}/c_{\mathrm{loc}}$ in the corpus's curvature convention, the convention of <em>Curvature and Geodesics</em> and of the linearized-gravity and gravitational-wave articles — but the spatial slices remain flat, $g_{ij} = \delta_{ij}$, so no member is FLRW with a non-constant scale factor or non-zero spatial curvature. Within the class, Ricci-flatness forces $c_{\mathrm{loc}}$ to be affine in the spatial coordinates and the metric to be flat (the parent's result). The opposite Riemann inertia convention reverses every sign quoted here and nothing else; the convention is fixed once in the companion.</li>
+<li>A time-dependent local $c$ produces no expansion. For $c = c(r'_t)$, the metric $g = \mathrm{diag}(-c(r'_t)^2,1,1,1)$ is flat: the substitution $d\tau = c(r'_t)\,dr'_t$ turns it into $-d\tau^2 +dr_x^2+dr_y^2+dr_z^2$, and a direct computation for $c = 2 + \sin r'_t$ gives an identically vanishing Riemann tensor. A "local scale on the imaginary time axis" is a reparametrisation of time; it cannot produce a scale factor or a Hubble rate, because the spatial metric is untouched.</li>
+<li>A spatially varying local $c$ produces curvature, but not an FLRW metric. For $c = c(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)$ the class is genuinely curved — recomputed here on the independent case $c = 2 + \cos y$, where the Riemann tensor is nonzero, a statement independent of the Riemann sign convention, and the parent's closed forms read $\mathrm{Ric}_{00} = c\,\Delta_\Phi c$, $\mathrm{Ric}_{ij} = -\partial^2/\partial R_i\partial R_j c/c$, $R = -2\,\Delta_\Phi c/c$ in the corpus's curvature convention, the convention of <em>Curvature and Geodesics</em> and of the linearized-gravity and gravitational-wave articles — but the spatial slices remain flat, $g_{ij} = \delta_{ij}$, so no member is FLRW with a non-constant scale factor or non-zero spatial curvature. Within the class, Ricci-flatness forces $c$ to be affine in the spatial coordinates and the metric to be flat (the parent's result). The opposite Riemann inertia convention reverses every sign quoted here and nothing else; the convention is fixed once in the companion.</li>
 </ul>
 <p>The conclusion is a negative but an exact one: the framework's own locality device cannot produce the FLRW line element. If a cosmological metric enters the framework, it enters by the frame route, which abandons the local complex structure as the carrier of curvature.</p>
 <h3 id="the-two-sector-decomposition-survives-pointwise">The two-sector decomposition survives pointwise</h3>
@@ -393,7 +393,7 @@ $$</p>
 <td>inherited from the partition-function article</td>
 </tr>
 <tr>
-<td>$c_{\mathrm{loc}} = c = 1/\sqrt{\epsilon\mu}$</td>
+<td>$c = 1/\sqrt{\epsilon\mu}$</td>
 <td>local scale of the imaginary time axis, Reading B of the local-scale route</td>
 <td>inherited</td>
 </tr>
