@@ -30,7 +30,7 @@ The count is $1+1+3+3=8$ against the eight real components of an element, so the
 
 ### The Fibres
 
-At $\theta_{\mathrm{rpd}}=0$ the boost axis is free, and the element does not see it. The boost is $\cosh 0\,e_t+i\sinh 0\,\vec u_{\mathrm b}=e_t$ for every $\vec u_{\mathrm b}$, so a whole circle of parameter choices returns one element. The velocity is $-c^{2}$ times the inverse square of that boost, which is the same for all of them, so the fluid does not see the free axis either.
+At $\theta_{\mathrm{rpd}}=0$ the boost axis is free, and the element does not see it. The boost is $\cosh 0\,e_t+i\sinh 0\,\vec u_{\mathrm b}=e_t$ for every $\vec u_{\mathrm b}$, so a whole circle of parameter choices returns one element. The velocity is $-1$ times the inverse square of that boost, which is the same for all of them, so the fluid does not see the free axis either.
 
 At $\theta_{\mathrm{axr}}=0$ the rotor axis is free, and again the element does not see it. The rotor is $\cos 0\,e_t+\sin 0\,\vec u_{\mathrm r}=e_t$, and the spin direction is $\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}=\vec e_z$ for every axis. Checked on two axes: with $\vec u_{\mathrm r}=\vec e_x$ and with $\vec u_{\mathrm r}=\vec e_y$ the spin direction is $(0,0,1)$ in both cases, to every printed digit.
 
@@ -57,7 +57,7 @@ Three names for densities are in use in the corpus, and they carry two distinct 
 | density | value | what it is |
 | --- | --- | --- |
 | marker density | $\rho_{\mathrm{num}}=\varrho^{2}$ | the scale squared; nothing conserves it on its own |
-| charge density | $\gamma\rho_{\mathrm{num}}$ | the temporal slot of the current, $J^{0}/c$; conserved by the transport equation |
+| charge density | $\gamma\rho_{\mathrm{num}}$ | the temporal slot of the current, $J^{0}$; conserved by the transport equation |
 | Hermitian norm | $\gamma\rho_{\mathrm{num}}$ | the form $\langle\tilde\Xi\rangle_{*}$; a scalar under the algebra's conjugations, and equal to the charge density |
 
 The two coincide as numbers, so a reader may take either; what differs is the object's type, a component of a four-vector against a form on the algebra. The choice that moves a number is the first: $\rho_{\mathrm{num}}$ against $\gamma\rho_{\mathrm{num}}$, and the factor between them is the motion's time dilation.
@@ -68,7 +68,7 @@ The choice is forced by what one wants conserved and not by taste. For the scala
 
 ### The Velocity
 
-The velocity is the boost's or the phase gradient's, and the two agree only in form. For the spinor case the velocity is $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$, the boost's own four-velocity. For the scalar case the boost collapses to $e_t$ and the physical velocity is $\tilde P_{\Phi}/m=\tilde\nabla_\Phi S/m$.
+The velocity is the boost's or the phase gradient's, and the two agree only in form. For the spinor case the velocity is $\tilde V_{\Phi}=i\tilde U_{\Psi,\mathrm b}^{-2}$, the boost's own four-velocity. For the scalar case the boost collapses to $e_t$ and the physical velocity is $\tilde P_{\Phi}/m=\tilde\nabla_\Phi S/m$.
 
 The two are the same four-vector when the field is on shell, and they are defined on different data. The boost's velocity is read from the frame, the phase gradient's from the action, and the field equation is what ties them. Off shell the two are independent, which is why a fluid built on one is not the same object as a fluid built on the other.
 
@@ -171,7 +171,7 @@ On top of the word a fluid needs three choices: which density is conserved, how 
 | $\kappa=\vec u_{\mathrm b}\cdot\vec u_{\mathrm r}$ | Cosine between the two axes |
 | $\vec s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
 | $\Sigma_{\imath\jmath}$ | Spin generator |
-| $\nu_m=mc$ | Mass wave number |
+| $\nu_m=m$ | Mass wave number |
 
 ## Further Reading
 

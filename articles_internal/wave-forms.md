@@ -167,13 +167,13 @@ An exponent may be a sum of such angles, a difference, or a fixed multiple. What
 | $\theta_{\mathrm{act}}$ | $\frac{2\pi \mathrm{Re}\,S}{h}$, with $\kappa_{\mathrm{act}}=-\frac{2\pi \mathrm{Im}\,S}{h}$ beside it | the real part is taken before dividing |
 | $\theta_{\mathrm{evo}}$ | the flow parameter, $\theta_{\mathrm{evo}}\,\frac{2\pi \tilde H_\Psi}{h}$ | the generator is Hermitian |
 | $\theta_{\mathrm{cph}}$ | $Ϙ\,\frac{2\pi \Gamma}{h}$, the representative function | the charge and the representative function are real |
-| $\theta_{\mathrm{pwt}}$ | $\omega r'_t/c$ | a monochromatic frequency is real |
-| $\theta_{\mathrm{dua}}$ | the duality angle, $\vec N\mapsto\exp(-i\theta_{\mathrm{dua}})\vec N$ | $\vec E+i\,c\vec B$ is complex and the angle is its argument |
+| $\theta_{\mathrm{pwt}}$ | $\omega r'_t$ | a monochromatic frequency is real |
+| $\theta_{\mathrm{dua}}$ | the duality angle, $\vec N\mapsto\exp(-i\theta_{\mathrm{dua}})\vec N$ | $\vec E+i\,\vec B$ is complex and the angle is its argument |
 | $\theta_{\mathrm{axr}}$ | the axial phase, $G_N=\sigma\exp(i\theta_{\mathrm{cen}})+\bar\sigma\exp(i\theta_{\mathrm{axr}})$ | the two chiral halves are unit complex numbers |
 | $\theta_{\mathrm{vac}}$ | the vacuum angle, coefficient of the topological charge | the charge is an integer |
 | $\theta_{\mathrm{phs}}$ | $\frac{2\pi S_{\tilde\Xi}}{h}$, the phase of a spinor field | the action of the field over $\frac{h}{2\pi}$ |
 | $\theta_{\mathrm{azm}}$ | the azimuth on the polarization sphere or about an axis | an azimuth is an angle of a sphere or a circle |
-| $\theta_{\mathrm{rpd}}$ | the rapidity, $\tanh\theta_{\mathrm{rpd}}=v$ | a rapidity is real below $c$ |
+| $\theta_{\mathrm{rpd}}$ | the rapidity, $\tanh\theta_{\mathrm{rpd}}=v$ | a rapidity is real below the invariant speed |
 | $\theta_{\mathrm{rat}}$ | the rotation angle of a rotor | a rotation has one real angle |
 | $\theta_{\mathrm{spa}}$ | $2\pi\vec\nu_\Phi\cdot\vec r$, the spatial part of the plane-wave phase, and the scalar product $(\vec a,\vec r)$ when it stands in the exponent | a real wave vector dotted with a real position |
 | $\theta_{\mathrm{mat}}$ | $\omega_n\tau$, the Matsubara angle | $\omega_n=2\pi n/\mathcal B$ is real |
@@ -191,10 +191,10 @@ An exponent may be a sum of such angles, a difference, or a fixed multiple. What
 | $\theta_{\mathrm{axc}}$ | the angle between the field point and the axis | an angle of a spherical coordinate system |
 | $\theta_{\mathrm{stk}}$ | the Stokes angle | an angle of a rotation on the sphere |
 | $\theta_{\mathrm{bos}}$ | $\beta\,\xi_{\mathrm{scl}}$, the bosonization phase of a chiral half | the sine--Gordon coupling and the boson field are real |
-| $\theta_{\mathrm{fou}}$ | $2\pi\omega r'_t/c$ or $2\pi\langle r_x,\vec\nu_\Phi\rangle$, the Fourier angle in time or in space | a real frequency and a real interval, or a real pairing |
+| $\theta_{\mathrm{fou}}$ | $2\pi\omega r'_t$ or $2\pi\langle r_x,\vec\nu_\Phi\rangle$, the Fourier angle in time or in space | a real frequency and a real interval, or a real pairing |
 | $\theta_{\mathrm{msl}}$ | $\frac{\pi}{4}\operatorname{sgn}(d^2S/dx^2)$, the Maslov phase | a sign is $\pm1$ and $\pi/4$ is a real number |
 | $\theta_{\mathrm{shp}}$ | $\pi\nu_m(y-x)^{2}/\varepsilon_{\mathrm{stp}}$, the short-time phase | a real wave number, a squared real displacement and a real step |
-| $\theta_{\mathrm{prp}}$ | $(r'_t-r'_{t,0})\frac{2\pi}{h\,c}$, the coefficient of the Hamiltonian | the interval and $\frac{h}{2\pi} c$ are real, and the product with $H$ is dimensionless |
+| $\theta_{\mathrm{prp}}$ | $(r'_t-r'_{t,0})\frac{2\pi}{h}$, the coefficient of the Hamiltonian | the interval and $\frac{h}{2\pi}$ are real, and the product with $H$ is dimensionless |
 | $\theta_{\mathrm{gld}}$ | $\vartheta_{\mathrm{fld}}/v$ or $\vartheta_{\mathrm{fld}}/f$, the Goldstone angle | a real Goldstone field over a real scale, and the two share a dimension |
 | $\theta_{\mathrm{axn}}$ | $a/f_a$, the Peccei--Quinn angle | a real axion field and a real decay constant |
 | $\theta_{\mathrm{rot}}$ | $2\pi s$, the rotation phase of a braid | a real statistics parameter |
@@ -210,9 +210,9 @@ An exponent may be a sum of such angles, a difference, or a fixed multiple. What
 | $\theta_{\mathrm{gal}}$ | $m\vec v_b\cdot\vec r-\tfrac12m\lvert\vec v_b\rvert^2h_t$, the boost phase | mass, velocity, position and time |
 | $\theta_{\mathrm{frt}}$ | $\operatorname{Re}\zeta\,t$, the Fourier time angle | the real part of the frequency |
 | $\theta_{\mathrm{frx}}$ | $\zeta x$, the Fourier space angle | the transform variable on its real contour |
-| $\theta_{\mathrm{cou}}$ | $\frac{2\pi 1}{h}\big(\frac{m\lvert\vec r_{\mathrm{src}}-\vec r\rvert^2}{2\varepsilon_{\mathrm{stp}}}-\varepsilon_{\mathrm{stp}} V\big)$, the short-time angle | mass, displacement, step and potential |
+| $\theta_{\mathrm{cou}}$ | $\frac{2\pi}{h}\big(\frac{m\lvert\vec r_{\mathrm{src}}-\vec r\rvert^2}{2\varepsilon_{\mathrm{stp}}}-\varepsilon_{\mathrm{stp}} V\big)$, the short-time angle | mass, displacement, step and potential |
 | $\theta_{\mathrm{lgr}}$ | $\int d^4r\,B(\langle\tilde\nabla_\Phi,\tilde A_\Phi\rangle_\natural-\omega)$, the multiplier angle | the multiplier and the constraint are real |
-| $\theta_{\mathrm{src}}$ | $\langle\tilde J_{\Phi},\frac{2\pi \tilde{Ξ}\rangle}{h}$ or $\frac{2\pi 1}{h}\int J^*\xi_{\mathrm{cl}}$, the source angle | a real pairing or a real current over $\frac{h}{2\pi}$ |
+| $\theta_{\mathrm{src}}$ | $\langle\tilde J_{\Phi},\frac{2\pi \tilde{Ξ}\rangle}{h}$ or $\frac{2\pi}{h}\int J^*\xi_{\mathrm{cl}}$, the source angle | a real pairing or a real current over $\frac{h}{2\pi}$ |
 | $\theta_{\mathrm{anm}}$ | $2\int d^4r\,\alpha a$, the anomaly angle | the axial angle and the index density |
 | $\theta_{\mathrm{mod}}$ | $r'_t$, the modular flow parameter | the coordinate time is real and the modular generator is a logarithm, hence dimensionless |
 | $\theta_{\mathrm{unr}}$ | $2\pi s$, the excitation parameter of a boost | a real statistics parameter |
@@ -232,7 +232,7 @@ An exponent may be a sum of such angles, a difference, or a fixed multiple. What
 | $\theta_{\mathrm{axw}}$ | $2\pi\nu(r_z\cos\theta_{\mathrm{axc}}-r'_t)$, the X-wave phase | the wave number, the coordinates and the time are real |
 | $\theta_{\mathrm{cld}}$ | $-\eta\ln\sin^2(\theta_{\mathrm{sct}}/2)$, the Coulomb distortion | $\eta$ is real and the sine is positive |
 | $\theta_{\mathrm{trf}}$ | $-2\pi(\vec\nu_{\Phi,2}-\vec\nu_\Phi)\cdot\vec r$, the momentum-transfer phase | two real wave vectors and a real position |
-| $\theta_{\mathrm{dgp}}$ | $\frac{2\pi 1}{h\,c}E\,T$, the dynamical phase in the length convention | the energy, the duration and $\frac{h}{2\pi} c$ are real |
+| $\theta_{\mathrm{dgp}}$ | $\frac{2\pi}{h}E\,T$, the dynamical phase in the length convention | the energy, the duration and $\frac{h}{2\pi}$ are real |
 | $\theta_{\mathrm{rte}}$ | $\theta_{\mathrm{rat}}/2$, the exponent angle of a rotor | half of a real angle; the divisor is the fixed number two |
 | $\theta_{\mathrm{spp}}$ | $\theta_{\mathrm{pwt}}/2$, the spinor half-angle | half of a real angle; the divisor is the fixed number two |
 | $\theta_{\mathrm{wbn}}$ | the electroweak mixing angle, written $\sin^2\theta_{\mathrm{wbn}}$ | an angle of a unitary mixing, and its sine squared is real |
@@ -319,7 +319,7 @@ No row here can be patched, because a real number cannot replace an operator or 
 
 - $\theta_{\mathrm{cen}}$ is the central angle of a biquaternion, the phase that multiplies the identity.
 - $\theta_{\mathrm{rat}}$ is the rotation angle of a rotor; $\theta_{\mathrm{rte}}=\theta_{\mathrm{rat}}/2$ is the exponent angle of the rotor.
-- $\theta_{\mathrm{pwt}}$ is a real frequency times an interval over $c$; $\theta_{\mathrm{spp}}=\theta_{\mathrm{pwt}}/2$ is the spinor half-angle.
+- $\theta_{\mathrm{pwt}}$ is a real frequency times an interval; $\theta_{\mathrm{spp}}=\theta_{\mathrm{pwt}}/2$ is the spinor half-angle.
 - $\theta_{\mathrm{gld}}$ is a Goldstone field over the scale that breaks the symmetry: $\vartheta_{\mathrm{fld}}/v$ or $\vartheta_{\mathrm{fld}}/f$.
 - $\theta_{\mathrm{src}}$ is a source pairing over $\frac{h}{2\pi}$.
 - $\theta_{\mathrm{rst}}$ is the rest-energy phase, $2\pi\nu_mr'_t$; $\beta$ in its second form is the unit element $i\vec e_x$ of a right multiplication, not a speed.

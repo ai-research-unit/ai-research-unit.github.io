@@ -158,7 +158,7 @@ The last row is the phase distinction read at one loop, and it sharpens the pare
 
 ## The Vacuum Energy, and the Number Behind the Table
 
-**What the parent estimated.** The parent article tabulates the zero-point excess against the measured $\rho_{\Lambda}c^{2}=2.90\times10^{-125}$ at three cutoffs: $5.5\times10^{120}$ at the Planck scale, $9.1\times10^{53}$ at the electroweak scale, $4.0\times10^{41}$ at the QCD scale. Those are quartic-divergence estimates, and the article says so: the dependence on the cutoff is the point.
+**What the parent estimated.** The parent article tabulates the zero-point excess against the measured $\rho_{\Lambda}=2.90\times10^{-125}$ at three cutoffs: $5.5\times10^{120}$ at the Planck scale, $9.1\times10^{53}$ at the electroweak scale, $4.0\times10^{41}$ at the QCD scale. Those are quartic-divergence estimates, and the article says so: the dependence on the cutoff is the point.
 
 **What the determinant gives instead.** With the quartic divergence absorbed by $\Lambda$ and the quadratic one by $1/G$ — the same two absorptions the primordial article records — the finite remainder is
 
@@ -166,9 +166,9 @@ $$
 \rho_{\Lambda}^{(1)}=\frac{1}{64\pi^{2}}\sum_{i}n_{i}\,E_{i}^{4}\left(\ln\frac{E_{i}^{2}}{\mu^{2}}-c_{i}\right),
 $$
 
-with $E_{i}=m_{i}c^{2}$ the rest energy of field $i$. Written on the rest energy, every factor inside the bracket and every power of the prefactor is an energy, which is what the display needs; written on the mass alone it would be a statement that $c=1$.
+with $E_{i}=m_{i}$ the rest energy of field $i$, the same number as its mass. Every factor inside the bracket and every power of the prefactor is then an energy, which is what the display needs.
 
-and the sum is dominated by the heaviest field, which is the top: $n_{t}=12$ for colour times spin, with rest energy $E_{t}=m_{t}c^{2}=5.65\times10^{-18}$ — the mass itself is $m_{t}=5.65\times10^{-18}$ — and with the logarithm of order one,
+and the sum is dominated by the heaviest field, which is the top: $n_{t}=12$ for colour times spin, with rest energy and mass $E_{t}=m_{t}=5.65\times10^{-18}$, and with the logarithm of order one,
 
 $$
 \rho_{\Lambda}^{(1)}\approx\frac{12}{64\pi^{2}}\left(5.65\times10^{-18}\right)^{4}\approx1.94\times10^{-71},

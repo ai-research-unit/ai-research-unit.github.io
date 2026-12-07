@@ -54,7 +54,7 @@ The squared form carries the tree magnetic moment, $g=2$ exactly, and the axial 
 
 ### 6. The Klein step: kinematics without dynamics
 
-A potential step of height $V_{0}>2m_ec^{2}=3.340\times10^{-23}$ over a Compton wavelength $5.988\times10^{22}$ transmits a classical wave into the negative-energy branch. The transmission coefficient is computable without a loop. The *rate* at which a physical pair appears is not, because that is the loop amplitude. At $B_{\mathrm c}=5.12\times10^{-44}$, or $E_{\mathrm c}=5.12\times10^{-44}$, the deleted channel stops being a correction and the classical solution stops being the leading description; no laboratory field is within twelve orders of that.
+A potential step of height $V_{0}>2m_e=3.340\times10^{-23}$ over a Compton wavelength $5.988\times10^{22}$ transmits a classical wave into the negative-energy branch. The transmission coefficient is computable without a loop. The *rate* at which a physical pair appears is not, because that is the loop amplitude. At $B_{\mathrm c}=5.12\times10^{-44}$, or $E_{\mathrm c}=5.12\times10^{-44}$, the deleted channel stops being a correction and the classical solution stops being the leading description; no laboratory field is within twelve orders of that.
 
 ### 7. The chain, and the link it lacks
 
@@ -62,7 +62,7 @@ Density, propagator, vertex, amplitude, rate: every link is present at $\varepsi
 
 ### 8. Where the deletion stops being exact
 
-$B_{\mathrm c}=m_e^{2}c^{2}/(e/(2\pi))=5.12\times10^{-44}$ marks where the negative-energy solutions stop being inert. At a Klein step above $2m_ec^{2}$ the transmitted coefficient is below one, and the deficit is the pair-production amplitude the corner has deleted: correct as a solution of the equation, incomplete as physics. Zitterbewegung survives as an oscillation between two solutions and not as a transition between them.
+$B_{\mathrm c}=m_e^{2}/(e/(2\pi))=5.12\times10^{-44}$ marks where the negative-energy solutions stop being inert. At a Klein step above $2m_e$ the transmitted coefficient is below one, and the deficit is the pair-production amplitude the corner has deleted: correct as a solution of the equation, incomplete as physics. Zitterbewegung survives as an oscillation between two solutions and not as a transition between them.
 
 ## The Ledger in a Table
 

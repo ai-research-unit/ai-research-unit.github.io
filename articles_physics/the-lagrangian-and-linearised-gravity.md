@@ -15,9 +15,9 @@ What is not done. Nothing is quantised. There is no graviton operator, no Fock s
 
 ## Conventions
 
-**The conventions are the parent's, with one exception.** The interval's array is $\delta_{\imath\jmath}=\mathrm{diag}(-1,+1,+1,+1)$, and it is the one place in this article where a metric other than the corpus's $\delta_{\imath\jmath}=(1,1,1,1)$ is used: it is the interval's array, kept until the article is rewritten in the corpus's. It is in the length units of the material sector, with the interval $-c^{2}\mathrm{d}r'{}^{2}_{t}+\mathrm{d}r_x^{2}+\mathrm{d}r_y^{2}+\mathrm{d}r_z^{2}$. The perturbation is $h_{\imath\jmath}$, symmetric, with $\lvert h_{\imath\jmath}\rvert\ll1$; the trace is $h=\sum_{\imath}\delta_{\imath\imath}h_{\imath\imath}$ and the trace-reversed variable is $\bar h_{\imath\jmath}=h_{\imath\jmath}-\tfrac12\delta_{\imath\jmath}h$. A repeated low index is summed with the weight $\delta_{\imath\imath}$ of that index, so that $\partial_{\imath} h_{\imath\jmath}\partial_{\imath} h_{\imath\jmath}=\sum_{k,\imath,\jmath}\delta_{\rho\rho}\delta_{\imath\imath}\delta_{\jmath\jmath}(\partial_{\imath} h_{\imath\jmath})^{2}$; no index is raised.
+**The conventions are the parent's, with one exception.** The interval's array is $\delta_{\imath\jmath}=\mathrm{diag}(-1,+1,+1,+1)$, and it is the one place in this article where a metric other than the corpus's $\delta_{\imath\jmath}=(1,1,1,1)$ is used: it is the interval's array, kept until the article is rewritten in the corpus's. It is in the length units of the material sector, with the interval $-\mathrm{d}r'{}^{2}_{t}+\mathrm{d}r_x^{2}+\mathrm{d}r_y^{2}+\mathrm{d}r_z^{2}$. The perturbation is $h_{\imath\jmath}$, symmetric, with $\lvert h_{\imath\jmath}\rvert\ll1$; the trace is $h=\sum_{\imath}\delta_{\imath\imath}h_{\imath\imath}$ and the trace-reversed variable is $\bar h_{\imath\jmath}=h_{\imath\jmath}-\tfrac12\delta_{\imath\jmath}h$. A repeated low index is summed with the weight $\delta_{\imath\imath}$ of that index, so that $\partial_{\imath} h_{\imath\jmath}\partial_{\imath} h_{\imath\jmath}=\sum_{k,\imath,\jmath}\delta_{\rho\rho}\delta_{\imath\imath}\delta_{\jmath\jmath}(\partial_{\imath} h_{\imath\jmath})^{2}$; no index is raised.
 
-The frame perturbation is $\delta\tilde E_{\Phi,\imath}\in\mathbb{B}_\Phi$, related to the metric by $h_{\imath\jmath}=\langle\varepsilon_{\imath},\delta\tilde E_{\Phi,\jmath}\rangle_{\natural}+\langle\delta\tilde E_{\Phi,\imath},\varepsilon_{\jmath}\rangle_{\natural}$, the parent's dictionary. The gravitational constant enters once, through $\kappa^{2}=16\pi G/c^{4}$, and this article does not re-derive its normalisation: the Einstein–Hilbert normalisation is the gravity articles' and is quoted.
+The frame perturbation is $\delta\tilde E_{\Phi,\imath}\in\mathbb{B}_\Phi$, related to the metric by $h_{\imath\jmath}=\langle\varepsilon_{\imath},\delta\tilde E_{\Phi,\jmath}\rangle_{\natural}+\langle\delta\tilde E_{\Phi,\imath},\varepsilon_{\jmath}\rangle_{\natural}$, the parent's dictionary. The gravitational constant enters once, through $\kappa^{2}=16\pi G$, and this article does not re-derive its normalisation: the Einstein–Hilbert normalisation is the gravity articles' and is quoted.
 
 The literature's letters. Where the standard form of the action is quoted, it is quoted in the tensor dictionary that the parent supplies, and every step below is a step in that dictionary. The biquaternionic translation of the quadratic form is exact on the frame perturbation; the translation of the *non-linear* action is not, and that is the gap.
 
@@ -40,7 +40,7 @@ because the trace-reversed variable absorbs the two cross terms up to a surface 
 
 Its reality. In the frame perturbation the quadratic form is $\mathrm{Re}\,\mathrm{Sc}$ of a product of two derivatives of $\delta\tilde E_{\Phi}$, with the metric's signature carried by the frame; each factor is in $\mathbb{B}_\Phi$ and the pairing is real. That is the biquaternionic statement of the reality of $S^{(2)}$, and it is exact on the frame perturbation.
 
-Its normalisation, quoted. The factor $1/2\kappa^{2}$ is the expansion of $c^{4}/16\pi G$; it is the same constant that makes the Newtonian limit come out and it is fixed in the gravity articles. This article uses it and does not re-derive it, and says so because a reader could otherwise expect a derivation.
+Its normalisation, quoted. The factor $1/2\kappa^{2}$ is the expansion of $1/(16\pi G)$; it is the same constant that makes the Newtonian limit come out and it is fixed in the gravity articles. This article uses it and does not re-derive it, and says so because a reader could otherwise expect a derivation.
 
 **Why a quadratic action and not a linear one.** A linear action in $h$ would have a first variation that does not vanish at $h=0$, and $h=0$ is flat space, a solution. So the expansion starts at the second order, and the linearised theory's action is necessarily quadratic. That is the structural reason the graviton's action looks like a free field's and not like the Maxwell action's in $A$: it is a fluctuation's action.
 
@@ -119,7 +119,7 @@ S^{(2)}=\frac{1}{2\kappa^{2}}\int\mathrm{d}^{4}x\;\Bigl\{\tfrac12\,\partial_{\im
 \qquad
 \bar h_{\imath\jmath}=h_{\imath\jmath}-\tfrac12\delta_{\imath\jmath}h,
 \qquad
-\kappa^{2}=\frac{16\pi G}{c^{4}}.
+\kappa^{2}=16\pi G.
 $$
 
 ## Summary of Notation
@@ -132,7 +132,7 @@ $$
 | $\bar h_{\imath\jmath}=h_{\imath\jmath}-\tfrac12\delta_{\imath\jmath}h$ | Trace-reversed perturbation |
 | $\delta\tilde E_{\Phi,\imath}$ | Frame perturbation, the exact carrier |
 | $\zeta_{\imath}$ | Parameter of the linearised diffeomorphism |
-| $\kappa^{2}=16\pi G/c^{4}$ | Gravitational coupling |
+| $\kappa^{2}=16\pi G$ | Gravitational coupling |
 | $S^{(2)}$ | Quadratic (linearised) action |
 | $\delta G_{\imath\jmath}$ | Linearised Einstein tensor |
 

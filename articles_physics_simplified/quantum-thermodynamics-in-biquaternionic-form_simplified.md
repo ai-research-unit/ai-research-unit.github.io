@@ -72,7 +72,7 @@ $$
 F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t'),
 $$
 
-which by the Haag–Hugenholtz–Winnink theorem characterises the thermal state at inverse temperature $\beta$; the Gibbs state satisfies it, so the two are the same state, not two facts that happen to agree. The framework's contribution is the location: the analytic continuation is a shift in the complexified time plane whose imaginary direction is $\mathbb{B}_{\Phi}$'s time $i c t'$ and whose real direction is $\mathbb{B}_{\Psi}$'s, and
+which by the Haag–Hugenholtz–Winnink theorem characterises the thermal state at inverse temperature $\beta$; the Gibbs state satisfies it, so the two are the same state, not two facts that happen to agree. The framework's contribution is the location: the analytic continuation is a shift in the complexified time plane whose imaginary direction is $\mathbb{B}_{\Phi}$'s time $i t'$ and whose real direction is $\mathbb{B}_{\Psi}$'s, and
 
 $$
 H_{\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi,\beta}=\beta\tilde H_{\Psi}+(\log Z)e_t=\beta(\tilde H_{\Psi}-Fe_t)\in\mathbb{B}_{\Psi},

@@ -25,10 +25,10 @@ Write each field as $a(x)e^{2\pi iS(x)}$, with a slowly varying amplitude and a 
 
 ### 2. The phase equation is universal
 
-In the eikonal limit every carrier gives $g^{\mu\nu}\partial_\mu S\partial_\nu S=m^2c^2$, with $m=0$
+In the eikonal limit every carrier gives $g^{\mu\nu}\partial_\mu S\partial_\nu S=m^{2}$, with $m=0$
 for the photon and gluon. The mass and the spin enter only at the next order, so the phase does not know
 which carrier it belongs to. The universality is of the equation's form, not of its solution:
-$(\partial S-eA)^{2}=m^{2}c^{2}$ contains the charge and the mass, so a scalar and a photon share a phase
+$(\partial S-eA)^{2}=m^{2}$ contains the charge and the mass, so a scalar and a photon share a phase
 only when those agree.
 
 ### 3. Three transports

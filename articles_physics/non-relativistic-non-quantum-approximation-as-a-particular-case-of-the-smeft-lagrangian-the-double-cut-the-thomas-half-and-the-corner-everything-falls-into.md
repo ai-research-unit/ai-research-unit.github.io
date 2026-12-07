@@ -13,14 +13,14 @@ $$
 \boxed{\;
 \begin{aligned}
 &\varepsilon_{\mathrm{cls}}\to0\ \text{then}\ v\to0 &&\text{the order is the case}\\
-&H=\frac{p^{2}}{2m}+V(r)+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S &&\text{the Thomas half}\\
+&H=\frac{p^{2}}{2m}+V(r)+\frac{1}{2m^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S &&\text{the Thomas half}\\
 &\text{three collapses: one spinor component, electrostatics, no loops} &&\text{the ledger}\\
 &\text{every other category lands here in a limit} &&\text{the corner is the floor}
 \end{aligned}
 \;}
 $$
 
-The difficulty, and it is the same one the neighbouring quadrant has. The section writes the move as $\varepsilon_{\mathrm{cls}}\to0$, and the algebra carries no $\frac{1}{2\pi}$ to set to zero. The corpus's own article on the passage — [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html) — states why: at fixed mass a limit on $\frac{1}{2\pi}$ sends $\nu_m=mc\to\infty$ and *deepens* the mass term, and at fixed wavelength it collapses the shell onto $\beta\to0$, which is a member of the velocity family and not a second limit. So the first of the two moves is also a cut on the amplitude's gradient, $\epsilon=1/(2\pi\nu_\Phi L)$, and the second is the ratio $\beta=v/c$ that the corpus states as $\tilde V_\Phi=\gamma(ic\,e_t+\vec v)$ truncated by its own coefficients.
+The difficulty, and it is the same one the neighbouring quadrant has. The section writes the move as $\varepsilon_{\mathrm{cls}}\to0$, and the algebra carries no $\frac{1}{2\pi}$ to set to zero. The corpus's own article on the passage — [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html) — states why: at fixed mass a limit on $\frac{1}{2\pi}$ sends $\nu_m=m\to\infty$ and *deepens* the mass term, and at fixed wavelength it collapses the shell onto $\beta\to0$, which is a member of the velocity family and not a second limit. So the first of the two moves is also a cut on the amplitude's gradient, $\epsilon=1/(2\pi\nu_\Phi L)$, and the second is the ratio $\beta=v$ that the corpus states as $\tilde V_\Phi=\gamma(i\,e_t+\vec v)$ truncated by its own coefficients.
 
 The reconciliation in one sentence. The category is Case $3$ in the section's coordinate language and a **two-parameter truncation** in the corpus's own: $\epsilon$ for the amplitude and $\beta$ for the velocity, applied in that order, with the second unable to erase a term the first made visible.
 
@@ -52,7 +52,7 @@ $$
 \;\xrightarrow{\ \varepsilon_{\mathrm{cls}}\to0\ }\;
 \bar{\tilde\Xi}\bigl(i\sum_{\mu}\varepsilon_{\mu}\gamma_{\mu}D_{\mu}-m\bigr)\tilde\Xi\Big|_{\text{tree}}
 \;\xrightarrow{\ v\to0\ }\;
-\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^{2}}{2m}+V+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
+\tilde\Xi^\dagger\Bigl(\frac{\mathbf p^{2}}{2m}+V+\frac{1}{2m^{2}}\frac1r\frac{dV}{dr}\,\mathbf L\cdot\mathbf S\Bigr)\tilde\Xi .
 $$
 
 The first arrow leaves a classical spinning particle: a worldline, a four-velocity, a spin four-vector with $s\cdot u=0$, and the BMT equation for its precession. The second expands the BMT equation and the spin into powers of $v$, and the precession splits into two pieces with different origins and opposite signs:
@@ -101,7 +101,7 @@ The second collapse needs a qualification, and the qualification is the differen
 
 The first collapse carries the corner's most-quoted refusal. With the small component gone, there is no pair to create and no antiparticle to find, and this is what the section's table means when it says Case $4$ cannot reproduce pairs. Case $3$ has the same refusal for the same reason and adds the loop's, having cut both coordinates.
 
-One quantity survives the second collapse unchanged and it is worth naming, because it looks like an oversight. The speed $c$ does not vanish from the corner's equations: it appears in the coefficient $\frac{1}{2m^{2}c^{2}}$. The non-relativistic corner therefore carries $c$ in exactly the one place where the theory remembers having been relativistic, and the formula's structure is the mnemonic — the smaller the term, the larger the $c$ that suppresses it.
+One coefficient survives the second collapse unchanged and is worth naming, because it looks like an oversight. The term $\frac{1}{2m^{2}}$ is where the theory remembers having been relativistic, and the formula's structure is the mnemonic — the smaller the term, the larger the mass that suppresses it.
 
 ## A Term the Display Does Not Have
 
@@ -130,7 +130,7 @@ The corner derives one number that is widely believed to require quantisation, a
 
 $g=2$ is derived, as a ratio, and the derivation is algebraic. [The Classical Origin of $g=2$](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html) fixes the factor two as the double-cover factor of the biquaternion rotation rotor: the electromagnetic coupling is the phase of the central $\mathrm U(1)$ and acts with weight one, while the angular momentum couples to the rotation and acts with weight one half on an intrinsic spin and weight one on an orbital vector. The gyromagnetic ratio is the ratio of the two weights, and the ratio is two. Nothing in the argument uses $\frac{1}{2\pi}$, and the argument is present in the algebra before any quantisation.
 
-The magnitude is imported, and the import is $\frac{1}{2\pi}$. The moment's *size* — one Bohr magneton, $\mu_B=ec/(4\pi\nu_{m_e})$ — is not fixed by the classical algebra, which **has no $\frac{1}{2\pi}$**; it is taken from the quantum normalization. So the corner has the shape of the moment and not its scale, and the two claims are separate in the corpus's own accounting rather than collapsed into one.
+The magnitude is imported, and the import is $\frac{1}{2\pi}$. The moment's *size* — one Bohr magneton, $\mu_B=e/(4\pi\nu_{m_e})$ — is not fixed by the classical algebra, which **has no $\frac{1}{2\pi}$**; it is taken from the quantum normalization. So the corner has the shape of the moment and not its scale, and the two claims are separate in the corpus's own accounting rather than collapsed into one.
 
 | Quantity | At this corner |
 |---|---|
@@ -138,11 +138,10 @@ The magnitude is imported, and the import is $\frac{1}{2\pi}$. The moment's *siz
 | the magnitude $\mu_B$ | imported: needs $\frac{1}{2\pi}$, absent here |
 | the mass $m$ | a parameter, as everywhere |
 | the charge $q$ | a parameter, inherited from the projection |
-| $c$ | a conversion, surviving only inside $\frac{1}{2m^{2}c^{2}}$ |
 
 A reader should take the first row as the category's headline claim and the second as its honesty. The claim is that a number usually tabulated as a triumph of quantum field theory — $g\approx2$ — is a property of the rotation group, and the corpus's independent relativistic route agrees with it because both routes compute the same double-cover factor: the Dirac route dynamically, this one algebraically. The honesty is that the number's value is not the number's size, and only the second needs the quantum theory.
 
-And a third constant is not a parameter at all here. The kinetic term's mass and the potential's constants are parameters; $c$ is a conversion; $\frac{1}{2\pi}$ is absent. A count of the category's parameters is therefore $m$, $q$ and the potential's coefficients, and the striking entry is that $g$ is not among them — a corner that is asked to explain the magnetic moment has the ratio for free.
+And a third constant is not a parameter at all here. The kinetic term's mass and the potential's constants are parameters; $\frac{1}{2\pi}$ is absent. A count of the category's parameters is therefore $m$, $q$ and the potential's coefficients, and the striking entry is that $g$ is not among them — a corner that is asked to explain the magnetic moment has the ratio for free.
 
 ## What the Category Cannot Do
 
@@ -200,14 +199,14 @@ A reader should read these blocks as the answer to a question the lattice raises
 ## Checks
 
 1. The quadrant. Both coordinates cut, in the order $\frac{1}{2\pi}$ then $v$; the section's table writes "then", and this article is that order.
-2. The corner. $H=p^{2}/2m+V+\frac{1}{2m^{2}c^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S$.
+2. The corner. $H=p^{2}/2m+V+\frac{1}{2m^{2}}\frac1r\frac{dV}{dr}\mathbf L\cdot\mathbf S$.
 3. The two precessions. Larmor at $\mathcal O(v)$ and Thomas at $\mathcal O(v^{2})$, opposite in sign, summing to one half.
 4. The order. Reversed, the spin is Galilean, there is no comoving frame, and the coefficient is twice too large.
 5. The half is kinematic. It comes from the Lorentz group, so it is the same for a classical vector and a Pauli matrix.
 6. The terminality. Cases $2$ and $4$ both flow in; Case $3$ flows nowhere.
 7. The collapses. Spinor to one component; four curvatures to $\tfrac12(\nabla A_0)^{2}$; the loop sum struck.
 8. The magnetic field. Prescribed and not dynamical: $\vec B$ enters $-\vec\mu\cdot\vec B$, and no $\mathbf A$ propagates.
-9. The surviving $c$. It appears only in $\frac{1}{2m^{2}c^{2}}$, the term that records the removed relativity.
+9. The surviving coefficient. It appears only in $\frac{1}{2m^{2}}$, the term that records the removed relativity.
 10. The generation. The spin–orbit term is not a row of the census; the expansion of one row produces it.
 11. The rule. It is not a potential, so the selection rule against added potentials is not violated.
 12. $g=2$. Derived as the double-cover ratio; $\mu_B$ imported, because it needs $\frac{1}{2\pi}$.
@@ -235,8 +234,8 @@ Of the constants, $g=2$ is derived as the double-cover ratio of the rotor and th
 | $\beta=v$ | the velocity cut's ratio |
 | Thomas precession | the Wigner rotation of the comoving frame, $-\tfrac12$ of Larmor |
 | $g=2$ | the double-cover factor of the rotor; derived, not a parameter |
-| $\mu_B=ec/(4\pi\nu_{m_e})$ | the moment's magnitude; imported, since it needs $\frac{1}{2\pi}$ |
-| $\frac{1}{2m^{2}c^{2}}$ | the coefficient in which the corner's only $c$ survives |
+| $\mu_B=e/(4\pi\nu_{m_e})$ | the moment's magnitude; imported, since it needs $\frac{1}{2\pi}$ |
+| $\frac{1}{2m^{2}}$ | the coefficient that records the removed relativity |
 
 ## Further Reading
 

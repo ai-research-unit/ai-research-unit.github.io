@@ -39,8 +39,8 @@ what the four-component object keeps when the loop is removed.
 **Standing.** The density is the fixed one, with $D_\mu=\partial_\mu+ieA_\mu Q_f$, and the Dirac field is one
 four-component complex spinor per charged species. The charge conjugation matrix $C$ satisfies
 $C\gamma_\mu^{\mathrm T}C^{-1}=-\gamma_\mu$, and the mass term is the only structure that mixes the two chiral
-halves. The pair threshold is $2m_ec^{2}=3.340\times10^{-23}$, and the field at which the deleted production would become
-fast is $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, or $E_{\mathrm c}=cB_{\mathrm c}=5.12\times10^{-44}$.
+halves. The pair threshold is $2m_e=3.340\times10^{-23}$, and the field at which the deleted production would become
+fast is $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, or $E_{\mathrm c}=B_{\mathrm c}=5.12\times10^{-44}$.
 
 ## Fields, Representations and Admissible Terms
 
@@ -128,11 +128,11 @@ that the four components are all needed.
 
 **The Coulomb solutions.** In a $1/r$ potential the equation separates and gives the hydrogen spectrum with the
 fine structure at order $(Z\alpha)^{2}$. The negative-energy solutions are the states that continue the spectrum
-below $-mc^{2}$; they are square-integrable for $Z\alpha<1$ and become pathological at $Z\alpha>1$, where the
+below $-m$; they are square-integrable for $Z\alpha<1$ and become pathological at $Z\alpha>1$, where the
 point-Coulomb problem loses its self-adjointness. That pathology is the classical shadow of the pair channel, and
 the corner inherits it without being able to cure it.
 
-**The Klein step.** A potential step of height $V_{0}>2mc^{2}$ over a width of order the Compton wavelength
+**The Klein step.** A potential step of height $V_{0}>2m$ over a width of order the Compton wavelength
 transmits a wave into the negative-energy branch. The classical equation has a transmitted solution, and the
 transmission coefficient is computable without a loop. What the corner cannot compute is the *rate* at which a
 physical pair appears, because that rate is the loop amplitude. The distinction is the article's sharpest
@@ -177,21 +177,21 @@ solution is no longer the leading description. The corpus's $B_{\mathrm c}=5.12\
 it is the corner's own statement of where its deletion stops being small. No laboratory field is within twelve
 orders of magnitude of it.
 
-**The critical field's meaning.** $B_{\mathrm c}=m_e^{2}c^{2}/(e/(2\pi))=5.12\times10^{-44}$ is the field at
+**The critical field's meaning.** $B_{\mathrm c}=m_e^{2}/(e/(2\pi))=5.12\times10^{-44}$ is the field at
 which the cyclotron energy of the lowest Landau level equals the rest energy, and it is the corner's own number: it
-is built from $e$, $m_e$, $c$ and $1/(2\pi)$, and it marks where the four-component description's negative-energy
+is built from $e$, $m_e$ and $1/(2\pi)$, and it marks where the four-component description's negative-energy
 solutions can no longer be treated as inert. Below it the corner's deletion of the pair channel is exact; above it
 the deletion is still exact as a statement about the corner, but the corner is no longer a description of what a
 laboratory field does.
 
-**The Klein step read as a scattering problem.** A potential step of height above $2m_ec^{2}$ transmits a wave in
+**The Klein step read as a scattering problem.** A potential step of height above $2m_e$ transmits a wave in
 the classical solution with a coefficient below one, and the deficit has nowhere to go: in the quantised theory it is
 the pair-production amplitude, and in the corner it is a third channel the solution set does not contain. The
 corner's reflection coefficient is therefore correct as a solution of the equation and incomplete as physics, and
 the difference between the two readings is the deleted link stated as a number.
 
 **Zitterbewegung as a remainder.** The interference of a positive-energy and a negative-energy solution of the same
-momentum oscillates at $4\pi m_ec^{2}$, and the oscillation survives the corner because both solutions do. What
+momentum oscillates at $4\pi m_e$, and the oscillation survives the corner because both solutions do. What
 does not survive is any transition between them, so the corner's Zitterbewegung is a property of the four-component
 description and not of a process: a classical artefact of keeping four components without a pair channel.
 
@@ -211,12 +211,12 @@ spinor.
 
 1. The components. Four complex, unchanged by $\varepsilon_{\mathrm{cls}}\to0$.
 2. The branches. Two, $E=\pm\sqrt{\mathbf p^{2}+m^{2}}$, both retained as solutions.
-3. The pair threshold. $2m_ec^{2}=3.340\times10^{-23}$.
+3. The pair threshold. $2m_e=3.340\times10^{-23}$.
 4. The deleted object. The transition amplitude between branches, of order $\alpha$, not the states.
 5. The $C$-invariance. $C\bar\psi^{\mathrm T}$ solves the equation in $-A$; the antiparticle survives as a solution.
 6. The squared equation. $D^{2}+\tfrac{e}{2}\sigma_{\mu\nu}F_{\mu\nu}+m^{2}=0$, with $g=2$ at tree level.
 7. The axial divergence. $2im\bar\psi\gamma_5\psi$, a classical identity, no loop.
-8. The critical field. $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, $E_{\mathrm c}=cB_{\mathrm c}=5.12\times10^{-44}$.
+8. The critical field. $B_{\mathrm c}=m_e^{2}/e=5.12\times10^{-44}$, $E_{\mathrm c}=B_{\mathrm c}=5.12\times10^{-44}$.
 9. The Klein step. Height $V_{0}>3.340\times10^{-23}$ over a Compton wavelength $5.988\times10^{22}$.
 10. The Coulomb breakdown. $Z\alpha>1$ loses self-adjointness; the classical shadow of the pair channel.
 11. The energy's sign. Unbounded below for a field with both branches; the corner's price.
@@ -252,7 +252,7 @@ and a $C$-symmetric one, and the promotion is what resolves the split.
 | $C$ | the charge-conjugation matrix |
 | $D_\mu$ | $\partial_\mu+ieA_\mu Q_f$ |
 | $B_{\mathrm c}$ | $m_e^{2}/e=5.12\times10^{-44}$ |
-| $E_{\mathrm c}$ | $cB_{\mathrm c}=5.12\times10^{-44}$ |
+| $E_{\mathrm c}$ | $B_{\mathrm c}=5.12\times10^{-44}$ |
 | $u_s,v_s$ | positive- and negative-energy plane-wave spinors |
 | $\sigma_{\mu\nu}F_{\mu\nu}$ | the tree-level moment term |
 

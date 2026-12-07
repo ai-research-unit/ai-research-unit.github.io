@@ -33,7 +33,7 @@ What is not new. The semiclassical Dirac equation's WKB structure, the polarisat
 
 The restriction. The complete polar decomposition exists only for an $N$-regular element, $N(\tilde\Xi)\neq0$, and the parent's boxed statement says so. The limit is defined on that domain and nowhere else, and a node is where both the word and the spin's axis lose their meaning.
 
-Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$ and the boost and rotor real units; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\tilde\Upsilon_\Phi=i(\frac{E}{c})e_{t}+\vec p$; $\tilde P_\Phi=imc\,\tilde U_{\Psi,\mathrm b}^{-2}$ and $\tilde V_\Phi=\tilde P_\Phi/m=\gamma(ic\,e_{t}+\vec v)$; $\nu_m=mc$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $\nu_{\Phi}=\lvert\vec p\rvert$ and $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$.
+Conventions. Those of the polar parent: $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with $e_{t}=1$ and $\vec e_{\imath}^{2}=-e_{t}$; $\mathrm{Sc}$ the coefficient of $e_{t}$; the word $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ with $\varrho>0$ and the boost and rotor real units; $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$; $\tilde\Upsilon_\Phi=i(E)e_{t}+\vec p$; $\tilde P_\Phi=im\,\tilde U_{\Psi,\mathrm b}^{-2}$ and $\tilde V_\Phi=\tilde P_\Phi/m=\gamma(i\,e_{t}+\vec v)$; $\nu_m=m$; $\rho_{\mathrm{num}}=\varrho^{2}$; $\epsilon=1/(2\pi\nu_{\Phi}L)$ with $\nu_{\Phi}=\lvert\vec p\rvert$ and $L^{-1}=\lvert\vec\nabla_\Phi\ln \varrho\rvert$.
 
 ## The Word and the Four Brackets
 
@@ -51,12 +51,12 @@ The four brackets and their types, from the parent.
 The second bracket is the four-momentum, exactly. $\partial/\partial R_t=-i\partial/\partial r'_{t}$ and $\partial/\partial R_{\imath}=\partial/\partial r_{\imath}$, so
 
 $$
-\tilde\nabla_\Phi\theta_{\mathrm{pha}}=-i\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_{t}}e_{t}+\vec\nabla_\Phi\theta_{\mathrm{pha}}=i\frac{E}{c}e_{t}+\vec p=\tilde\Upsilon_\Phi ,
+\tilde\nabla_\Phi\theta_{\mathrm{pha}}=-i\frac{\partial\theta_{\mathrm{pha}}}{\partial r'_{t}}e_{t}+\vec\nabla_\Phi\theta_{\mathrm{pha}}=iE e_{t}+\vec p=\tilde\Upsilon_\Phi ,
 $$
 
-with $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ and $E=-\frac{1}{2\pi} c\,\partial\theta_{\mathrm{pha}}/\partial r'_{t}$. No factor is inserted by hand: the two temporal slots match because both are $i$ times a rate.
+with $\vec p=\frac{1}{2\pi}\nabla\theta_{\mathrm{pha}}$ and $E=-\frac{1}{2\pi} \,\partial\theta_{\mathrm{pha}}/\partial r'_{t}$. No factor is inserted by hand: the two temporal slots match because both are $i$ times a rate.
 
-The third bracket is the four-velocity, up to a factor of the boost. The parent's proposition is $\tilde V_\Phi=ic\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(ic\,e_{t}+\vec v)$, $\tilde P_\Phi=imc\,\tilde U_{\Psi,\mathrm b}^{-2}$, so the frame appears squared, once for the boost the word deposits and once for the four-vector's formation. The square is why the velocity has norm $-c^{2}$ exactly, $\langle\tilde V_\Phi\rangle_{\natural}=i^{2}c^{2}\tilde U_{\Psi,\mathrm b}^{-2}\tilde U_{\Psi,\mathrm b}^{2}=-c^{2}$.
+The third bracket is the four-velocity, up to a factor of the boost. The parent's proposition is $\tilde V_\Phi=i\,\tilde U_{\Psi,\mathrm b}^{-2}=\gamma(i\,e_{t}+\vec v)$, $\tilde P_\Phi=im\,\tilde U_{\Psi,\mathrm b}^{-2}$, so the frame appears squared, once for the boost the word deposits and once for the four-vector's formation. The square is why the velocity has norm $-1$ exactly, $\langle\tilde V_\Phi\rangle_{\natural}=i^{2}\tilde U_{\Psi,\mathrm b}^{-2}\tilde U_{\Psi,\mathrm b}^{2}=-1$.
 
 The fourth bracket is the spin's frame. The parent's display is
 
@@ -111,7 +111,7 @@ $$
 
 The mass term is the four-vector factor, which is the parent's section title and the algebra's own statement: the mass couples the two halves through the boost, and the boost is what the velocity is made of. **A massive field's two chiralities are related by its four-velocity.**
 
-The classical content. With $\vec p=\vec\nabla_\Phi S$, the shell is $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}$ and the velocity is $\vec v=c^{2}\vec p/E$, so the rays are the timelike geodesics of flat space. Order zero has produced the motion of a charged-free relativistic particle plus the statement that its spin is a polarisation of the frame.
+The classical content. With $\vec p=\vec\nabla_\Phi S$, the shell is $E^{2}-\lvert\vec p\rvert^{2}=m^{2}$ and the velocity is $\vec v=\vec p/E$, so the rays are the timelike geodesics of flat space. Order zero has produced the motion of a charged-free relativistic particle plus the statement that its spin is a polarisation of the frame.
 
 The polarisation condition is the part with no scalar counterpart. A Klein–Gordon field's order zero fixes the momentum and leaves the frame empty. Here the frame is the polarisation, and it is fixed up to the two branches and the two signs of the spin axis. That is why the Dirac limit needs a spin transport law at the next order and the scalar limits do not.
 
@@ -147,7 +147,7 @@ with $\vec\Omega_{\mathrm{sp}}$ the precession's angular velocity, whose two con
 
 Why the two laws are separate and why that is the family's structure. The boost and the rotor are two independent factors of the word, so their connections are two independent brackets, so their transport laws are two. **A reader who expects one equation at order one has counted the factors wrong**: four factors, four brackets, three laws at order one because the phase's is order zero.
 
-The current and the spin are exact and the limit does not produce them. $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi=ic\gamma\rho_{\mathrm{num}}\,e_{t}+\rho_{\mathrm{num}}\gamma\vec v$ and $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s$ are the parent's displays, valid for every field of the class. **They are not orders of an expansion**: the first is the density times a unit four-vector and the second is the density times a unit direction, and neither carries a derivative. The limit's role is to leave them standing while it orders everything that does carry one.
+The current and the spin are exact and the limit does not produce them. $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi=i\gamma\rho_{\mathrm{num}}\,e_{t}+\rho_{\mathrm{num}}\gamma\vec v$ and $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s$ are the parent's displays, valid for every field of the class. **They are not orders of an expansion**: the first is the density times a unit four-vector and the second is the density times a unit direction, and neither carries a derivative. The limit's role is to leave them standing while it orders everything that does carry one.
 
 ## Order Two: What a First-Order Equation Does Not Have
 
@@ -175,7 +175,7 @@ The logarithmic derivative was checked numerically. With $\varrho$, $\theta_{\ma
 
 The brackets' types were checked against the parent's table. The boost's contribution has zero scalar part because the boost is invertible; the rotor's is a real vector part; the phase's is central imaginary; the scale's is real central. All four were confirmed on the same test paths.
 
-The two norms were checked. $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ follows from $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ and the inverse of an invertible element, and $\vec u_s^{2}=-e_{t}$ from $\tilde u_{\mathrm r}\vec e_z^{2}\tilde u_{\mathrm r}^{-1}$. Both are identities and neither uses a plane wave.
+The two norms were checked. $\langle\tilde V_\Phi\rangle_{\natural}=-1$ follows from $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$ and the inverse of an invertible element, and $\vec u_s^{2}=-e_{t}$ from $\tilde u_{\mathrm r}\vec e_z^{2}\tilde u_{\mathrm r}^{-1}$. Both are identities and neither uses a plane wave.
 
 The mass-shell restatement was checked to be a restatement. With $\tilde\Upsilon_\Phi=i\nu_m\tilde M$ and $N(\tilde M)=1$, $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^{2}$ follows in one line, and the converse holds with $\tilde M=\tilde\Upsilon_\Phi/(2\pi i\nu_m)$. The parent's own objection is accepted and repeated: this is a definition read backwards, not a derived relation.
 
@@ -203,8 +203,8 @@ Order two is not a term of this equation at all: it is first order, so the quadr
 | $\tilde U_{\Psi,\mathrm b}$ | The boost, a real unit |
 | $\tilde u_{\mathrm r}$ | The rotor, a real unit |
 | $\mathcal A_{\imath}=\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$ | The logarithmic derivative; four brackets |
-| $\tilde\Upsilon_\Phi=i(\frac{E}{c})e_{t}+\vec p$ | The four-wavevector; the phase bracket |
-| $\tilde V_\Phi=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | The four-velocity |
+| $\tilde\Upsilon_\Phi=i(E)e_{t}+\vec p$ | The four-wavevector; the phase bracket |
+| $\tilde V_\Phi=i\tilde U_{\Psi,\mathrm b}^{-2}$ | The four-velocity |
 | $\mathcal B_\Psi=\tilde U_{\Psi,\mathrm b}^{-2}$ | The boost's inverse square; the chiral link |
 | $\tilde J_\Phi=\rho_{\mathrm{num}}\tilde V_\Phi$ | The current, exact |
 | $\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\vec u_s$, $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | The spin, exact |

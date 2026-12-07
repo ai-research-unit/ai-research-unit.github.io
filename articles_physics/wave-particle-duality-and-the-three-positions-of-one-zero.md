@@ -136,7 +136,7 @@ The circle is exact, and it is not a dispersion relation in disguise. It is the 
 
 The two halves of the arc are the two halves of the gap. Deepening the well moves the point along the arc: the frequency falls and the decay constant rises, reaches its maximum $\nu_m$ at $\nu_t^{\prime}=0$, and then falls again as the frequency goes negative. The midpoint of the gap is where the tail falls off fastest, and a reader who expects the fastest fall-off at the deepest binding will find it at zero energy instead.
 
-The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t/c$ for a length and $\omega r'_t$ for a time, so the angle is real.
+The angle is $\theta_{\mathrm{pwt}}$, a real frequency times a real interval, $\omega r'_t$ for a length and $\omega r'_t$ for a time, so the angle is real.
 
 ### The ceiling is the Compton wavelength
 
@@ -150,10 +150,10 @@ and the decay length of the asymptotic tail $1/(2\pi\kappa)$ cannot be shorter t
 
 This is the strongest statement the position makes, and it is not a statement about a potential. No well, however deep, can push a bound position off the circle, and no well can push it past $\kappa=\nu_m$ without the frequency ceasing to be real. A would-be state that needs $\kappa>\nu_m$ does not become a tighter bound state; it leaves the real-frequency slice altogether and lands in the third row of the table, where nothing is stationary. The ceiling is therefore a statement about the equation, not about the well.
 
-Hydrogen realises the ceiling exactly. For the Dirac ground state the decay constant of the upper component is $\kappa=\nu_m\mathfrak Z\alpha$, and the corpus's exact spectrum gives $E=mc^{2}\sqrt{1-(\mathfrak Z\alpha)^{2}}$; the two satisfy
+Hydrogen realises the ceiling exactly. For the Dirac ground state the decay constant of the upper component is $\kappa=\nu_m\mathfrak Z\alpha$, and the corpus's exact spectrum gives $E=m\sqrt{1-(\mathfrak Z\alpha)^{2}}$; the two satisfy
 
 $$
-E^{2}+\frac{1}{4\pi^{2}}c^{2}\kappa^{2}=m^{2}c^{4}
+E^{2}+\frac{1}{4\pi^{2}}\kappa^{2}=m^{2}
 $$
 
 identically, which is the circle with the factors restored. The ceiling $\kappa=\nu_m$ is then $\mathfrak Z\alpha=1$, and that is exactly the endpoint at which the corpus's hydrogen formula returns $E=0$ and loses its branch. The dive that article describes and the ceiling this one describes are one statement, and the circle is what makes them one.
@@ -168,9 +168,9 @@ $$
 
 which is a downward parabola in the plane of $\nu_{\mathrm{s}}$ against $\kappa$, and not a closed circle. It has no ceiling: the parabola has no end, so as the binding deepens, $\kappa$ grows without bound and the localisation length shrinks without bound.
 
-The two statements agree in the limit and differ in what they keep. Sending $c\to\infty$ sends $\nu_m\to\infty$, so the ceiling $\kappa\le \nu_m$ recedes to infinity and the circle opens into the parabola, to leading order in $\kappa/\nu_m$: the circle $\kappa^{2}=\nu_m^{2}-\nu_t^{\prime\,2}$ with $\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}}$ gives $\kappa^{2}=-2\nu_m\nu_{\mathrm{s}}-\nu_{\mathrm{s}}^{2}$, whose leading term is the half-line. The ceiling is a relativistic fact and the Galilean limit destroys it, which is the same thing *Wave–Particle Duality and the Galilean Limit* says about the second sheet: the limit truncates a degree, and a bound on the spectrum is what the truncated degree can no longer express.
+The two statements agree in the limit and differ in what they keep. In the limit $v\to0$ the ceiling $\kappa\le \nu_m$ lies far above the kinetic scale and the circle opens into the parabola, to leading order in $\kappa/\nu_m$: the circle $\kappa^{2}=\nu_m^{2}-\nu_t^{\prime\,2}$ with $\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}}$ gives $\kappa^{2}=-2\nu_m\nu_{\mathrm{s}}-\nu_{\mathrm{s}}^{2}$, whose leading term is the half-line. The ceiling is a relativistic fact and the Galilean limit destroys it, which is the same thing *Wave–Particle Duality and the Galilean Limit* says about the second sheet: the limit truncates a degree, and a bound on the spectrum is what the truncated degree can no longer express.
 
-A well shows the difference at once. The non-relativistic attractive delta potential of strength $\digamma_{\mathrm{pot}}<0$ has one bound state with $\kappa=\nu_m^{2}\lvert\digamma_{\mathrm{pot}}\rvert/(mc^{2})$, so $\nu_{\mathrm{s}}$ falls as $-\lvert\digamma_{\mathrm{pot}}\rvert^{2}$ and the binding strengthens without limit as the coupling grows. The same formula has no relativistic counterpart with a real frequency beyond $\kappa=\nu_m$, and the corpus's one-dimensional scattering article records the non-relativistic pole as the zero of $1+i\beta$ at $\beta=i$. The delta well is the cleanest place to see that the ceiling is a property of the relativistic symbol and not of the potential.
+A well shows the difference at once. The non-relativistic attractive delta potential of strength $\digamma_{\mathrm{pot}}<0$ has one bound state with $\kappa=\nu_m^{2}\lvert\digamma_{\mathrm{pot}}\rvert/(m)$, so $\nu_{\mathrm{s}}$ falls as $-\lvert\digamma_{\mathrm{pot}}\rvert^{2}$ and the binding strengthens without limit as the coupling grows. The same formula has no relativistic counterpart with a real frequency beyond $\kappa=\nu_m$, and the corpus's one-dimensional scattering article records the non-relativistic pole as the zero of $1+i\beta$ at $\beta=i$. The delta well is the cleanest place to see that the ceiling is a property of the relativistic symbol and not of the potential.
 
 ## Position Three: Off Both Axes
 
@@ -228,10 +228,10 @@ Two checks that the table is not a coincidence. First, every bound entry satisfi
 
 ### Two expressions, one identity
 
-The width is twice the imaginary part of the frequency, and this is a definition rather than a formula. The pole contributes the amplitude $e^{-i\theta_{\mathrm{pwt}}}$, so with $\nu_I\equiv\lvert\operatorname{Im}\nu_t^{\prime}\rvert>0$ the probability falls as $e^{-4\pi\nu_Ir'_t}$. Since $r'_t=ct$ and the probability is $e^{-2\pi \Gamma t}$,
+The width is twice the imaginary part of the frequency, and this is a definition rather than a formula. The pole contributes the amplitude $e^{-i\theta_{\mathrm{pwt}}}$, so with $\nu_I\equiv\lvert\operatorname{Im}\nu_t^{\prime}\rvert>0$ the probability falls as $e^{-4\pi\nu_Ir'_t}$. Since $r'_t=t$ and the probability is $e^{-2\pi \Gamma t}$,
 
 $$
-\boxed{\;\Gamma=2\,c\,\lvert\Im \nu_t^{\prime}\rvert\;}
+\boxed{\;\Gamma=2\,\lvert\Im \nu_t^{\prime}\rvert\;}
 $$
 
 A width is a distance from the real axis, measured in energy. Nothing in the definition mentions an integral, a density of states, or a continuum; the Golden Rule is how the width is *computed*, and this is what the computed number *is*.
@@ -242,9 +242,9 @@ $$
 \Im \nu_{\mathrm{s}}=\frac{\Re \nu_{\Phi}\,\Im \nu_{\Phi}}{\nu_m}=-\frac{\Re\nu_{\Phi}\,\alpha}{2\pi\nu_m},
 $$
 
-so $\Gamma=2\frac{1}{2\pi} c\,\Re\nu_{\Phi}\,\alpha/\nu_m=2\frac{1}{2\pi} v\alpha$ with $v=\Re\nu_{\Phi}/m$. The width is twice the momentum times the attenuation, which is the statement that a wave attenuated by $e^{-\alpha x}$ loses its probability over a length $1/(2\alpha)$, and the two forms are the same because $\nu_{\mathrm{s}}=\nu_{\Phi}^{2}/(2\nu_m)$ is a polynomial in $\nu_{\Phi}$. Verified on the table's first resonance: $\Gamma=2(7.21923)(2.29987)$ in units of $\frac{1}{4\pi^{2}}/(ma^{2})$ and $\lvert\Im(2\pi\nu_{\Phi}a)^{2}\rvert$ agree to a relative difference of exactly zero, as they must, since $\Im\bigl((2\pi\nu_{\Phi})^{2}\bigr)=8\pi^{2}\Re\nu_{\Phi}\,\Im\nu_{\Phi}$ identically, and dividing by $\digamma_{\mathrm{wll}}^{2}=100$ gives the table's $\Gamma/V_0=0.6641$, which is twice its $\lvert\Im E\rvert/V_0=0.3321$.
+so $\Gamma=2\frac{1}{2\pi} \,\Re\nu_{\Phi}\,\alpha/\nu_m=2\frac{1}{2\pi} v\alpha$ with $v=\Re\nu_{\Phi}/m$. The width is twice the momentum times the attenuation, which is the statement that a wave attenuated by $e^{-\alpha x}$ loses its probability over a length $1/(2\alpha)$, and the two forms are the same because $\nu_{\mathrm{s}}=\nu_{\Phi}^{2}/(2\nu_m)$ is a polynomial in $\nu_{\Phi}$. Verified on the table's first resonance: $\Gamma=2(7.21923)(2.29987)$ in units of $\frac{1}{4\pi^{2}}/(ma^{2})$ and $\lvert\Im(2\pi\nu_{\Phi}a)^{2}\rvert$ agree to a relative difference of exactly zero, as they must, since $\Im\bigl((2\pi\nu_{\Phi})^{2}\bigr)=8\pi^{2}\Re\nu_{\Phi}\,\Im\nu_{\Phi}$ identically, and dividing by $\digamma_{\mathrm{wll}}^{2}=100$ gives the table's $\Gamma/V_0=0.6641$, which is twice its $\lvert\Im E\rvert/V_0=0.3321$.
 
-In the relativistic variable the second form holds to first order, and the order is measured. With $\nu_t^{\prime}=\sqrt{\nu_{\Phi}^{2}+\nu_m^{2}}$ the chain rule gives $\Im \nu_t^{\prime}\approx(\Re \nu_{\Phi}/\nu_t^{\prime\,0})\Im \nu_{\Phi}$, hence $\Gamma\approx2\frac{1}{2\pi} v_g\alpha$ with $v_g=c\Re \nu_{\Phi}/\nu_t^{\prime\,0}$. At $\nu_{\Phi}=\nu_m$ and $\alpha=10^{-2}$ the exact imaginary part is $-7.071156\times10^{-3}$ against the first-order $-7.071068\times10^{-3}$, a relative difference of $1.25\times10^{-5}$; at $\alpha=10^{-3}$ the same quotient is $1.25\times10^{-7}$ and at $10^{-4}$ it is $1.25\times10^{-9}$. The error falls as $\alpha^{2}$, which is what a second-order term should do, and the exact form is the one without a small parameter.
+In the relativistic variable the second form holds to first order, and the order is measured. With $\nu_t^{\prime}=\sqrt{\nu_{\Phi}^{2}+\nu_m^{2}}$ the chain rule gives $\Im \nu_t^{\prime}\approx(\Re \nu_{\Phi}/\nu_t^{\prime\,0})\Im \nu_{\Phi}$, hence $\Gamma\approx2\frac{1}{2\pi} v_g\alpha$ with $v_g=\Re \nu_{\Phi}/\nu_t^{\prime\,0}$. At $\nu_{\Phi}=\nu_m$ and $\alpha=10^{-2}$ the exact imaginary part is $-7.071156\times10^{-3}$ against the first-order $-7.071068\times10^{-3}$, a relative difference of $1.25\times10^{-5}$; at $\alpha=10^{-3}$ the same quotient is $1.25\times10^{-7}$ and at $10^{-4}$ it is $1.25\times10^{-9}$. The error falls as $\alpha^{2}$, which is what a second-order term should do, and the exact form is the one without a small parameter.
 
 ### The quality factor, and the grade of the state
 
@@ -254,7 +254,7 @@ $$
 Q=\frac{\Re E}{2\lvert\Im E\rvert}=\frac{\Re E}{\Gamma}.
 $$
 
-The ratio has to be taken on the energy measured from the rest energy and not on the total. Relativistically $E=c\,\nu_t^{\prime}$, so $Q=\Re \nu_t^{\prime}/(2\lvert\Im \nu_t^{\prime}\rvert)$ outright; in the Galilean variable the total is $\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}}$ and the rest term $\nu_m$ is a real constant that neither oscillates nor decays, so the ratio is $Q=\Re \nu_{\mathrm{s}}/(2\lvert\Im \nu_{\mathrm{s}}\rvert)$ and $\nu_m$ cancels nothing because it is never there. The table below uses the Galilean form, and the two definitions differ by the factor $(\Re^{2}+\Im^{2})/\Re^{2}$ of the frequency: $0.705$ against $1.570$ for the table's first resonance. They agree for a narrow resonance and part company for a broad one, and the first row of the table is broad.
+The ratio has to be taken on the energy measured from the rest energy and not on the total. Relativistically $E=\nu_t^{\prime}$, so $Q=\Re \nu_t^{\prime}/(2\lvert\Im \nu_t^{\prime}\rvert)$ outright; in the Galilean variable the total is $\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}}$ and the rest term $\nu_m$ is a real constant that neither oscillates nor decays, so the ratio is $Q=\Re \nu_{\mathrm{s}}/(2\lvert\Im \nu_{\mathrm{s}}\rvert)$ and $\nu_m$ cancels nothing because it is never there. The table below uses the Galilean form, and the two definitions differ by the factor $(\Re^{2}+\Im^{2})/\Re^{2}$ of the frequency: $0.705$ against $1.570$ for the table's first resonance. They agree for a narrow resonance and part company for a broad one, and the first row of the table is broad.
 
 Over one period $1/\Re \nu_{\mathrm{s}}$ the amplitude falls by $e^{-\pi/Q}$, so $Q$ counts cycles per e-fold up to a factor $\pi$. $Q$ is infinite on the real axis and finite off it, so it separates the third position from the other two and says nothing about which of them a point occupies. What it does say is how far the third position is from being a state: $Q\gg1$ is a resonance that oscillates many times before it decays, $Q\ll1$ is a decay that never completes a cycle.
 
@@ -272,9 +272,9 @@ $$
 \bigl\lvert e^{2\pi i(\nu_{\Phi} x-\nu_t^{\prime}r'_t)}\bigr\rvert^{2}=e^{2\alpha x}\,e^{-4\pi\nu_Ir'_t} .
 $$
 
-Along the ray $x=v_gt$ the exponent is $\bigl(2\alpha v_g-4\pi\nu_Ic\bigr)t$, and $\Gamma=2\frac{1}{2\pi} v_g\alpha$ says exactly that the bracket vanishes. So the probability density of a resonance mode is constant along the outgoing ray, and falls only at fixed position. That is what a decaying source looks like from outside: a steady flux whose amplitude is set by the source's remaining probability, and not a wave that fades as it travels.
+Along the ray $x=v_gt$ the exponent is $\bigl(2\alpha v_g-4\pi\nu_I\bigr)t$, and $\Gamma=2\frac{1}{2\pi} v_g\alpha$ says exactly that the bracket vanishes. So the probability density of a resonance mode is constant along the outgoing ray, and falls only at fixed position. That is what a decaying source looks like from outside: a steady flux whose amplitude is set by the source's remaining probability, and not a wave that fades as it travels.
 
-The factor of two between the width and the imaginary part is the standard one and not a slip. *The Three Wavenumbers of a Particle* records $\nu_t^{\prime}(\Gamma)=\nu_m\Gamma/(mc^{2})=\frac{\Gamma}{c}=1/(c\tau)$ as the wave number of the width, and this article's $\lvert\Im \nu_t^{\prime}\rvert=\Gamma/(2\,c)$ is half of it. The reason is that the amplitude carries half the width and the probability carries all of it, which is the same reason the pole is written $E-i\Gamma/2$. Both numbers are correct and they name different things: one is the wave number of the width, the other the imaginary part of the frequency.
+The factor of two between the width and the imaginary part is the standard one and not a slip. *The Three Wavenumbers of a Particle* records $\nu_t^{\prime}(\Gamma)=\nu_m\Gamma/(m)=\Gamma=1/(\tau)$ as the wave number of the width, and this article's $\lvert\Im \nu_t^{\prime}\rvert=\Gamma/2$ is half of it. The reason is that the amplitude carries half the width and the probability carries all of it, which is the same reason the pole is written $E-i\Gamma/2$. Both numbers are correct and they name different things: one is the wave number of the width, the other the imaginary part of the frequency.
 
 The lifetime is the inverse of the width in the corpus's own units. $\tau=\frac{1}{2\pi \Gamma}$, which is the expression *The Unstable State and the Complex Energy Pole in Biquaternionic Form* uses, and it agrees with the definition here, the quotient of the two being the same constant. No new parameter enters: the lifetime is the reciprocal of the distance from the real axis.
 
@@ -309,7 +309,7 @@ The counterweight is that the selection is not obviously central. The determinan
 **The non-relativistic limit is a change of variable, and the change is what "affine" names.** Write the energy wave number as the rest value plus an excess,
 
 $$
-\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}},\qquad \nu_{\mathrm{s}}:=\frac{E-mc^{2}}{c},
+\nu_t^{\prime}=\nu_m+\nu_{\mathrm{s}},\qquad \nu_{\mathrm{s}}:=E-m,
 $$
 
 so $\nu_{\mathrm{s}}$ is the energy above rest in the corpus's units. In it the non-relativistic symbol is simple:
@@ -318,7 +318,7 @@ $$
 \sigma_{\mathrm{s}}(\nu_{\mathrm{s}},\vec\nu_\Phi)=\nu_{\mathrm{s}}-\frac{\nu_\Phi^{2}}{2\nu_m},
 $$
 
-and its zero is a **parabola** through the rest wave number, where the relativistic zero is a circle of radius $\nu_m$. Sending $c\to\infty$ sends $\nu_m\to\infty$, so the ceiling $\kappa\le\nu_m$ recedes and the circle opens into the parabola.
+and its zero is a **parabola** through the rest wave number, where the relativistic zero is a circle of radius $\nu_m$. In the limit $v\to0$ the ceiling $\kappa\le\nu_m$ lies far above the kinetic scale and the circle opens into the parabola.
 
 **The word affine is exact, and the test is homogeneity.** Under $\nu_{\mathrm{s}}\mapsto\gamma\nu_{\mathrm{s}}$, $\vec\nu_\Phi\mapsto\gamma\vec\nu_\Phi$ with $\gamma>0$ the first term scales as $\gamma$ and the second as $\gamma^{2}$. **No degree $n$ does both**, so the symbol is not homogeneous of any degree: it is a degree-one piece plus a degree-two piece. That is what the limit does — it replaces one homogeneous object by a sum of two, and the two degrees are the rest clock and the excess.
 
@@ -346,7 +346,7 @@ The bound positions lie on a circle of radius $\nu_m$. Verified to $2.2\times10^
 
 The resonance is the same zero off the axis. A determinant with the reflection symmetry $D(-\overline{\nu_{\Phi}})=\overline{D(\nu_{\Phi})}$ has its bound zeros on the fixed locus and its resonance zeros in pairs across it; one well of $\digamma_{\mathrm{wll}}=10$ has four of the first and a ladder of the second, all zeros of one analytic function. The retarded condition selects the decaying member, and that selection is the choice of sheet the corpus's unstable-state article describes, seen here as a choice between two positions of one zero rather than between two sheets of one pole.
 
-The width is a coordinate and not an integral. $\Gamma=2\frac{1}{2\pi} c\lvert\Im \nu_t^{\prime}\rvert$ by definition, $2\frac{1}{2\pi} v\alpha$ exactly in the non-relativistic variable, and $2\frac{1}{2\pi} v_g\alpha$ to first order relativistically with the error falling as $\alpha^{2}$. The two exponentials of a resonance cancel along the outgoing ray, so the probability density is steady in space and falls in time. The quality factor $\Re E/(2\lvert\Im E\rvert)=\Re E/\Gamma$ measures how much of a state the position is, and the table's ladder from $0.705$ to $1.626$ is a ladder of that measure.
+The width is a coordinate and not an integral. $\Gamma=2\frac{1}{2\pi} \lvert\Im \nu_t^{\prime}\rvert$ by definition, $2\frac{1}{2\pi} v\alpha$ exactly in the non-relativistic variable, and $2\frac{1}{2\pi} v_g\alpha$ to first order relativistically with the error falling as $\alpha^{2}$. The two exponentials of a resonance cancel along the outgoing ray, so the probability density is steady in space and falls in time. The quality factor $\Re E/(2\lvert\Im E\rvert)=\Re E/\Gamma$ measures how much of a state the position is, and the table's ladder from $0.705$ to $1.626$ is a ladder of that measure.
 
 The partition is a partition of the centre. The symbol is central, so its zero is a complex number of $\mathbb{B}_{C}$, and the three names denote a central point. What the algebra adds is that nothing non-central can move the point off its locus; what it does not add is the selection, which the potential makes.
 
@@ -356,15 +356,15 @@ The partition is a partition of the centre. The symbol is central, so its zero i
 |---|---|
 | $\sigma_{\mathcal{P}}$ | the symbol of the Klein–Gordon operator, $\nu_t^{\prime\,2}-\nu_{\Phi}^{2}-\nu_m^{2}$; a central complex number |
 | $\sigma_{\mathrm{s}}$ | the Schrödinger symbol, $\nu_{\mathrm{s}}-\nu_{\Phi}^{2}/(2\nu_m)$; affine in the energy |
-| $\nu_t^{\prime}$ | the energy wave number, $\frac{E}{c}$; the frequency of a mode |
+| $\nu_t^{\prime}$ | the energy wave number, $E$; the frequency of a mode |
 | $\nu_{\Phi}^{2}$ | the quadratic invariant $\vec\nu_\Phi\cdot\vec\nu_\Phi$, complex bilinear and not a modulus squared |
-| $\nu_{\mathrm{s}}$ | the energy above rest, $\nu_t^{\prime}-\nu_m=(E-mc^{2})\frac{1}{c}$ |
+| $\nu_{\mathrm{s}}$ | the energy above rest, $\nu_t^{\prime}-\nu_m=E-m$ |
 | $\nu_m$ | the mass wave number, $\nu_m$; the radius of the circle, and the ceiling on $\kappa$ |
 | $\vec\kappa$ | the decay vector, $\vec\nu_\Phi=i\vec\kappa$, with $\kappa=\sqrt{-\nu_{\Phi}^{2}}>0$ in the bound position |
 | $\digamma_{\mathrm{wll}}$ | the well strength, $2\pi a\sqrt{2mV_0}$; dimensionless, and the count of bound zeros is $\lfloor\digamma_{\mathrm{wll}}/\pi\rfloor+1$ |
 | $D(\nu_{\Phi})$ | the determinant of the outgoing matching condition; its zeros are the poles of $S$ |
 | $\alpha$ | the attenuation, $-\Im \nu_{\Phi}$; a decay constant in space |
-| $\Gamma$ | the width, $2\frac{1}{2\pi} c\lvert\Im \nu_t^{\prime}\rvert$; a decay constant in energy |
+| $\Gamma$ | the width, $2\frac{1}{2\pi} \lvert\Im \nu_t^{\prime}\rvert$; a decay constant in energy |
 | $Q$ | the quality factor, $\Re E/(2\lvert\Im E\rvert)=\Re E/\Gamma$, taken on the energy above rest; cycles per e-fold up to a factor $\pi$ |
 
 ## Further Reading

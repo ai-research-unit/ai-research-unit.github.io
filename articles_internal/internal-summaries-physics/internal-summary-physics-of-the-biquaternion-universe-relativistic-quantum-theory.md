@@ -12,7 +12,7 @@
 
 | Subsection | Settles |
 |---|---|
-| Generalities | the category as a particular case of the SMEFT Lagrangian selected by content and not by truncation, the four quadrants of $(\frac{1}{2\pi},v/c)$, and the content drawn from the projection and the free layer; then states, observables, spin, the three wavenumbers, the d'Alembertian, the action, the path integral, the measurement problem, helicity |
+| Generalities | the category as a particular case of the SMEFT Lagrangian selected by content and not by truncation, the four quadrants of $(\frac{1}{2\pi},v)$, and the content drawn from the projection and the free layer; then states, observables, spin, the three wavenumbers, the d'Alembertian, the action, the path integral, the measurement problem, helicity |
 | Spin 0 | the Klein–Gordon equation, its polar form, its variational and path-integral forms, the coupled case, the first-order root, the propagator |
 | Spin 1/2 | the Dirac equation, its polar form, the Gordon decomposition, minimal coupling, the antilinear structure, Foldy–Wouthuysen, Zitterbewegung, hydrogen, scattering |
 | Spin 1 | the Proca equation, the third polarisation, the ceiling at spin one, Rarita–Schwinger |
@@ -68,7 +68,7 @@ $$
 **The three wavenumbers.** One four-momentum, divided by $h$, gives three numbers:
 
 $$
-\tilde\Upsilon_\Phi=\tilde P_\Phi=i\,\nu_t^{\prime}\,e_t+\vec\nu_\Phi,\qquad \nu_t^{\prime}=E,\quad \vec\nu_\Phi=\vec p,\quad \nu_m=mc,
+\tilde\Upsilon_\Phi=\tilde P_\Phi=i\,\nu_t^{\prime}\,e_t+\vec\nu_\Phi,\qquad \nu_t^{\prime}=E,\quad \vec\nu_\Phi=\vec p,\quad \nu_m=m,
 $$
 
 $$
@@ -93,7 +93,7 @@ and it is central, so it commutes with left multiplication: $\Box_\Phi(\tilde Q_
 **The action and the stationary principle.** The relativistic action of the corpus is
 
 $$
-S=-mc\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}},
+S=-m\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}},
 $$
 
 and the field Lagrangian is
@@ -197,7 +197,7 @@ $$
 $$
 
 $$
-\nu_m=mc.
+\nu_m=m.
 $$
 
 **The non-trivial claims, four of them.**
@@ -273,18 +273,18 @@ The conjugate of the operator is the quaternion conjugate, not the operator of t
 **Foldy–Wouthuysen.** Split the Hamiltonian into an even part and an odd part with respect to the mass grading:
 
 $$
-H=\beta\bigl(mc^{2}+\beta O\bigr),\qquad H^{2}=m^{2}c^{4}+O^{2},\qquad O^{2}=c^{2}\vec p^{\,2}\ \text{free}.
+H=\beta\bigl(m+\beta O\bigr),\qquad H^{2}=m^{2}+O^{2},\qquad O^{2}=\vec p^{\,2}\ \text{free}.
 $$
 
-The FW transformation is the unitary that removes $O$ order by order; in the algebra it is a congruence by a rotation rotor. The eigenvalues are $\pm\sqrt{m^{2}c^{4}+c^{2}\vec p^{2}}$, the mass shell again.
+The FW transformation is the unitary that removes $O$ order by order; in the algebra it is a congruence by a rotation rotor. The eigenvalues are $\pm\sqrt{m^{2}+\vec p^{2}}$, the mass shell again.
 
-**Zitterbewegung.** The velocity operator is $\pm c$ on the two branches, so the position has a drift and a trembling term:
+**Zitterbewegung.** The velocity operator is $\pm 1$ on the two branches, so the position has a drift and a trembling term:
 
 $$
-\boxed{\;\vec r(r'_t)=\vec r(0)+\frac{c^{2}\vec p}{H}r'_t-\frac{i}{4\pi H}\bigl(e^{2i\theta_{\mathrm{evo}}}-1\bigr)\vec A\;}
+\boxed{\;\vec r(r'_t)=\vec r(0)+\frac{\vec p}{H}r'_t-\frac{i}{4\pi H}\bigl(e^{2i\theta_{\mathrm{evo}}}-1\bigr)\vec A\;}
 $$
 
-with $\theta_{\mathrm{evo}}=\mathrm{Sc}(\tilde H_\Psi)4\pi^{2} \,r'_t$ and $\vec A=\vec\alpha(0)-c\vec p/H$. Because $\{\alpha_k,H\}=2cp_k\,\mathrm{id}$, the velocity splits exactly into a drift and a trembling term, and the trembling frequency is $2\pi 2E$. The non-trivial point is that the frequency is twice the energy over $\frac{1}{2\pi}$: the interference is between the two branches.
+with $\theta_{\mathrm{evo}}=\mathrm{Sc}(\tilde H_\Psi)4\pi^{2} \,r'_t$ and $\vec A=\vec\alpha(0)-\vec p/H$. Because $\{\alpha_k,H\}=2p_k\,\mathrm{id}$, the velocity splits exactly into a drift and a trembling term, and the trembling frequency is $2\pi 2E$. The non-trivial point is that the frequency is twice the energy over $\frac{1}{2\pi}$: the interference is between the two branches.
 
 **The hydrogen atom.** The Dirac equation with the Coulomb potential $V(r)=-\kappa/r$, $\kappa=\mathfrak{Z}e^{2}/(4\pi\epsilon_0)$, gives the exact fine structure. The spin–orbit coupling is written with the spin generator
 
@@ -294,7 +294,7 @@ $$
 
 and the $\vec\pi$-expansion carries the relativistic kinetic correction, the Darwin term and the spin–orbit term in one bracket. The energy levels are the Dirac levels; the degeneracy in $\ell$ is lifted by the spin–orbit term.
 
-**The Klein paradox, the oscillator, pair creation.** The Klein paradox is the statement that a step potential higher than $2mc^{2}$ produces a transmitted current with the sign of the antiparticle; the algebraic reason is that the transmitted wave is a superposition with the *other* idempotent $\tilde\Pi_{\mathrm{id},+}$. The Dirac oscillator is the minimal coupling with a linear potential; its spectrum is equally spaced in the non-relativistic limit. Pair creation in a bounded region is the same idempotent flip in a time-dependent potential.
+**The Klein paradox, the oscillator, pair creation.** The Klein paradox is the statement that a step potential higher than $2m$ produces a transmitted current with the sign of the antiparticle; the algebraic reason is that the transmitted wave is a superposition with the *other* idempotent $\tilde\Pi_{\mathrm{id},+}$. The Dirac oscillator is the minimal coupling with a linear potential; its spectrum is equally spaced in the non-relativistic limit. Pair creation in a bounded region is the same idempotent flip in a time-dependent potential.
 
 **Scattering.** Compton, Møller and Bhabha are computed with the polarisation algebra of the photon, which is a bivector of $\mathbb{B}$; the trace theorems of the corpus replace the gamma-matrix traces.
 
@@ -433,7 +433,7 @@ and the monogamy inequality follows from the same determinant.
 
 The d'Alembertian is a product and it is central. The mass is the distance between the two chiral halves of the Dirac equation, and it is the only coupling between them. Chirality is a right multiplication because left multiplication is blind to it. The path-integral weight is a central element, $*$-unitary and not $\natural$-unitary. The Bell states are the primitive idempotents of the tensor algebra, and the multi-qubit obstruction is the absence of a tensor factorisation inside $\mathbb{B}$.
 
-**Three things the category refuses.** It does not quantise: the fields are one-particle fields, and the second quantisation is the next step, stated once as a postulate in *From the Field Equation to the Quantum Field* in *Biquaternion Universe Action* and applied in each field's own band — including the twenty-six applications this category now carries in its own `#### The quantum apparatus` slots. It does not derive $h$: $h$ enters through $\nu_m=mc$. It does not solve the measurement problem: it rewrites the collapse as a congruence and leaves the interpretation open.
+**Three things the category refuses.** It does not quantise: the fields are one-particle fields, and the second quantisation is the next step, stated once as a postulate in *From the Field Equation to the Quantum Field* in *Biquaternion Universe Action* and applied in each field's own band — including the twenty-six applications this category now carries in its own `#### The quantum apparatus` slots. It does not derive $h$: $h$ enters through $\nu_m=m$. It does not solve the measurement problem: it rewrites the collapse as a congruence and leaves the interpretation open.
 
 ## Summary of Notation
 

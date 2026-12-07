@@ -11,7 +11,7 @@ This article asks what the framework contributes to Dirac matter and, just as im
 
 The article is organised as follows. The next section explains why lattice electrons look relativistic and derives the Dirac cone. The third separates graphene's two isospins from the framework's two ideals and states the counting comparison. The fourth identifies the gap with the framework's mass. The fifth treats topological insulators, their edge states, the $\mathbb Z_2$ invariant and the surface Dirac cone, and cross-links the framework's Kramers article for the time-reversal structure. The sixth recalls Klein tunnelling in graphene $p$–$n$ junctions. The seventh separates transcription from framework-level content. The closing sections are the open questions, the summary, the notation table and the literature.
 
-The conventions are those of the companion articles: $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with units $e_t=1,\vec e_x,\vec e_y,\vec e_z$, central $i$, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the Hermitian and anti-Hermitian sectors, the biquaternion Dirac equation the linear chiral pair, and the mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}$.
+The conventions are those of the companion articles: $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ with units $e_t=1,\vec e_x,\vec e_y,\vec e_z$, central $i$, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ the Hermitian and anti-Hermitian sectors, the biquaternion Dirac equation the linear chiral pair, and the mass shell $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$.
 
 ## Why Lattice Electrons Look Relativistic
 
@@ -31,7 +31,7 @@ $$
 v_F \approx 3.34\times10^{-3} \approx \frac{1}{300}\;\;},
 $$
 
-acting on the two-component sublattice spinor. This is the massless Dirac equation in two spatial dimensions, with $v_F$ in place of $c$. Its energies are
+acting on the two-component sublattice spinor. This is the massless Dirac equation in two spatial dimensions, with $v_F$ in place of the invariant speed. Its energies are
 
 $$
 \boxed{\;E(\vec p) = \pm v_F|\vec p|\;},
@@ -84,7 +84,7 @@ This is the article's central caution. A construction that simply renames "left 
 
 ## The Gap and the Framework's Mass
 
-Where the framework *does* speak clearly is the gap. In the parent the mass term is the linear pair $\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$, in which the gradient is off-diagonal in the two components and $\nu_m$ is the coefficient relating them; in the two-sided dictionary the same term multiplies on the right by $\vec e_z$ and conjugates the coefficients. In graphene the same role is played by any perturbation that **breaks the sublattice symmetry**: a staggered on-site energy $\mathcal{G}_{\mathrm{gap}}$ on the two sublattices inserts $\mathcal{G}_{\mathrm{gap}}\sigma_z$ into the effective Hamiltonian and opens a gap $2\mathcal{G}_{\mathrm{gap}}$. Read in the framework's terms, this is the appearance of the mass: a term that relates the two components of the pair and lifts the cone from a point to a hyperboloid. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Where the framework *does* speak clearly is the gap. In the parent the mass term is the linear pair $\tilde\nabla_\Phi\tilde{Ξ}_{R} = 2\pi\nu_m\tilde{Ξ}_{L}$, $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L} = 2\pi\nu_m\tilde{Ξ}_{R}$, in which the gradient is off-diagonal in the two components and $\nu_m$ is the coefficient relating them; in the two-sided dictionary the same term multiplies on the right by $\vec e_z$ and conjugates the coefficients. In graphene the same role is played by any perturbation that **breaks the sublattice symmetry**: a staggered on-site energy $\mathcal{G}_{\mathrm{gap}}$ on the two sublattices inserts $\mathcal{G}_{\mathrm{gap}}\sigma_z$ into the effective Hamiltonian and opens a gap $2\mathcal{G}_{\mathrm{gap}}$. Read in the framework's terms, this is the appearance of the mass: a term that relates the two components of the pair and lifts the cone from a point to a hyperboloid. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 Two further gap-opening mechanisms have the same algebraic shape. The **Haldane mass** breaks time-reversal symmetry and gives a gapped state with a quantised Hall conductance but no net magnetic flux. The **Kane–Mele mass** is a spin-dependent, time-reversal-symmetric version, obtained in the framework by giving the two spin species opposite mass terms. In every case the algebraic statement is the same: the mass is the chirality-mixing term, and to make a topological insulator rather than a trivial one, one must introduce *two* such masses with opposite signs — or one must start from a material whose band ordering is already inverted. The framework names the term and does not choose its sign; the material does that.
 
@@ -127,7 +127,7 @@ Graphene's massless Dirac electrons show the Klein effect of the companion artic
 The low-energy equations of Dirac matter are the framework's Dirac equation with the parameters of the material, and the transcription is exact:
 
 - the two-component spinor is the framework's minimal ideal;
-- the kinetic term $v_F\boldsymbol{\sigma}\cdot\vec p$ is the framework's massless Dirac operator, with $c$ replaced by $v_F$;
+- the kinetic term $v_F\boldsymbol{\sigma}\cdot\vec p$ is the framework's massless Dirac operator, with the invariant speed replaced by $v_F$;
 - the linear dispersion $E=\pm v_F|\vec p|$ is the framework's mass shell in the massless limit;
 - the gap-opening perturbation is the framework's mass term, the coefficient relating the two components of the pair;
 - the helical edge states are the framework's spinor structure with the Kramers sign of the companion article;
@@ -185,7 +185,7 @@ where $A_{2k+1}$ carries $k$ pairs in addition to the original particle. The tru
 
 3. **The Haldane and Kane–Mele masses.** These are gap terms that are not the naive staggered potential. Do they have distinguishable framework-level marks — different members of the mass family, or genuinely different terms?
 
-4. **The Fermi velocity.** The framework's $c$ is structural. Is $v_F\approx c/300$ a quantity the framework can only accept, or does any of its structure constrain the ratio?
+4. **The Fermi velocity.** The framework's invariant speed is structural. Is $v_F\approx 1/300$ a quantity the framework can only accept, or does any of its structure constrain the ratio?
 
 5. **The many-body question.** Topological protection is a statement about a filled band. The framework's one-particle Dirac equation states the effective theory; the many-body filling is outside it, and the corpus has not yet treated a condensed-matter many-body system.
 
@@ -203,7 +203,7 @@ The biquaternion framework transcribes these equations exactly and locates two s
 |---|---|
 | $A$, $B$ | The two sublattices of the honeycomb cell |
 | $\boldsymbol{\sigma}$ | Pauli matrices acting on sublattice pseudospin |
-| $v_F \approx 3.34\times10^{-3}$ | Fermi velocity, replacing $c$ in the effective equation |
+| $v_F \approx 3.34\times10^{-3}$ | Fermi velocity, replacing the invariant speed in the effective equation |
 | $\gamma_0 \approx 9.15\times10^{-29}$ | Nearest-neighbour hopping of graphene |
 | $K_+$, $K_-$ | The two inequivalent zone corners (valleys) |
 | $g_v = 2$ | Valley degeneracy |
