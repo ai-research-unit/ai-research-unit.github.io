@@ -1,5 +1,7 @@
 # __Quantum Field Theory in the Corpus: The One-Particle Category, the Promotion, and the Imported Standard Model__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The result, first.** The corpus does contain quantum field theory. A second-quantised category of sixty-six article links follows the one-particle category that Kimi read. The sentence Kimi quotes is true of that one category and false of the corpus. It is a boundary marker, not a confession.
@@ -108,7 +110,7 @@ $$
 \mathcal L_{\mathrm{int}}=-\frac{\lambda}{4}\Bigl(\mathrm{Sc}(\tilde\Xi^*\tilde\Xi)\Bigr)^2 .
 $$
 
-The generating functional becomes a functional differential operator, the expansion in $\lambda$ is the standard perturbative series, the propagator is the inverse quadratic form, and the vertex is a central unit times the coupling. The loop expansion is the expansion in $\frac{h}{2\pi}$.
+The generating functional becomes a functional differential operator, the expansion in $\lambda$ is the standard perturbative series, the propagator is the inverse quadratic form, and the vertex is a central unit times the coupling. The loop expansion is the expansion in $\frac{1}{2\pi}$.
 
 **The S-matrix is written.** The S-matrix article fixes the interaction picture and the time-ordered exponential
 
@@ -250,7 +252,7 @@ A module over $\mathbb{B}\cong M_2(\mathbb{C})$ has even complex dimension. A co
 | The Lagrangian and Linearised Gravity | the quadratic action, the count ten minus four minus four | the graviton operator |
 | The Lagrangian and the Second Quantisation | the four steps from action to commutator, and which of them are taken | the promotion and the Fock space |
 
-**The bridge article is the direct answer to the criticism.** *The Lagrangian and the Second Quantisation: From the Action to the Commutator* states the route in four steps: the Peierls bracket from the action's Green functions, the Dirac bracket for the constrained cases, the promotion $\{\,,\,\}\to\frac{1}{i \frac{h}{2\pi}}[\,,\,]$, and the representation on a Fock space. It states that the family takes the first, inventories the second, and takes neither the third nor the fourth. It states that the promotion is a postulate and not a theorem. And it states, in the article and not only here, that the corpus's quantum-fields category performs the promotion and imports it rather than deriving it from these actions.
+**The bridge article is the direct answer to the criticism.** *The Lagrangian and the Second Quantisation: From the Action to the Commutator* states the route in four steps: the Peierls bracket from the action's Green functions, the Dirac bracket for the constrained cases, the promotion $\{\,,\,\}\to\frac{2\pi}{i}[\,,\,]$, and the representation on a Fock space. It states that the family takes the first, inventories the second, and takes neither the third nor the fourth. It states that the promotion is a postulate and not a theorem. And it states, in the article and not only here, that the corpus's quantum-fields category performs the promotion and imports it rather than deriving it from these actions.
 
 **What this changes in the verdict, and what it does not.** It changes the presentation: the absence is now a section of a public article, a row of a table, and the reason for a hub page, not a silence in a digest. It does not change the substance: the corpus still imports the quantisation, still has no native bosonic ladder, still derives no Standard Model. Kimi's objection survives at the level of derivation and is answered only at the level of coverage — and the two are now distinguished in the articles themselves, which is the most a note of this kind can do.
 

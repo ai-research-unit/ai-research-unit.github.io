@@ -1,5 +1,7 @@
 # __How Takabayasi Built the spin-half fluid__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **Takabayasi built the spin-half fluid by tensorizing the Dirac field, not by varying a Lagrangian.** He read the sixteen bilinears, reduced them to seven real quantities, added the phase through a derivative vector, and derived one condition on that vector's curl. The Lagrangian came later, as a compact re-derivation. The question is how the equations were found, and this is the answer.
@@ -129,7 +131,7 @@ v^\alpha w^\beta
 -\eta F_{{\imath}{\jmath}},
 $$
 
-with $\kappa=2\pi\nu_m$ the angular mass wave number, $\nu_m=\frac{mc}{h}$, and $\eta=e/(mc^2)$.
+with $\kappa=2\pi\nu_m$ the angular mass wave number, $\nu_m=mc$, and $\eta=e/(mc^2)$.
 
 **The condition is derived, not postulated.** It follows from the Dirac equation and the definitions of the bilinears. The paper derives it in the section on the kinematics of the $k$ vector. The derivation is algebraic once the Dirac equation is used.
 
@@ -316,7 +318,7 @@ The pressure is the trace of the stress:
 $$
 P=\frac{t^{\imath}_{\ {\imath}}}{3}
 =
-\frac{h c}{12\pi}\rho
+\frac{c}{12\pi}\rho
 \left\{
 \partial_{\imath}\theta\,w^{\imath}
 +

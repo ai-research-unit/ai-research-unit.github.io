@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-bound-that-becomes-zero_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** Corner five's small parameter is not a mass or a ratio of masses but the coupling itself, written
@@ -99,9 +101,9 @@ arithmetic, one structural — and the article states both rather than choosing.
 
 | scale | $1/\alpha_{4}$ | $2\pi/\alpha_{4}$ | the weight | at the value |
 | --- | --- | --- | --- | --- |
-| $M_{\mathrm{VR}}=2.5\times10^{5}\ \mathrm{GeV}$ | $17.3$ | $109$ | $6\times10^{-48}$ | $0$ |
-| $M_{X}=2.3\times10^{5}\ \mathrm{GeV}$ | $17.2$ | $108$ | $9.0\times10^{-48}$ | $0$ |
-| $M_{P}=1.22\times10^{19}\ \mathrm{GeV}$ | $74.2$ | $466$ | $8\times10^{-203}$ | $0$ |
+| $M_{\mathrm{VR}}=8.17\times10^{-15}$ | $17.3$ | $109$ | $6\times10^{-48}$ | $0$ |
+| $M_{X}=7.52\times10^{-15}$ | $17.2$ | $108$ | $9.0\times10^{-48}$ | $0$ |
+| $M_{P}=3.99\times10^{-1}$ | $74.2$ | $466$ | $8\times10^{-203}$ | $0$ |
 
 **What the last column costs.** In the parent the weight moves by a hundred and fifty-five orders across the window
 and remains a bound the whole way; at the value the column is one number repeated, and that number is zero. A table
@@ -277,7 +279,7 @@ at one end, deletion at the other.
 | $e^{-1/\alpha_{4}}$ | the loop series' floor at its optimal order |
 | $\pi_{3}(\mathrm{SU}(4))=\mathbb{Z}$ | the winding sectors' classification |
 | $\mu_{\Xi}$, $\mu_{s}$ | the two scalar mass parameters, fifteen and one |
-| $M_{X}$ | $2.33\times10^{5}$ GeV, where the weight is $9.0\times10^{-48}$ |
+| $M_{X}$ | $7.61\times10^{-15}$, where the weight is $9.0\times10^{-48}$ |
 
 ## Further Reading
 

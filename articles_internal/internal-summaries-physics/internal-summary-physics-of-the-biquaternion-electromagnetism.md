@@ -1,5 +1,7 @@
 # __Internal Summary of Electromagnetism in Pati–Salam Model__
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this file is.** A compressed map of the menu section *Biquaternion Universe Electromagnetism*, thirty-two articles counted from the anchors of `physics.md`, none of them renamed and not one equation rewritten. The menu restored the section as a category of its own after the Pati–Salam migration had briefly folded it into the particle-physics block, so the counting below is the section's own and not a share of a larger one. It gives the objects, the boxed equations and the non-trivial claims. No proofs: an agent re-derives them. Every formula is copied from the source article named in the section.
@@ -165,7 +167,7 @@ $$
 \boxed{\;ϙ=\frac{N}{4},\quad N\in\mathbb{Z}\;}
 $$
 
-and an induced causal geometry with $\vartheta=-\frac{h^{2}}{4\pi^{2}}q/(2c^{2}M^{2})$.
+and an induced causal geometry with $\vartheta=-\frac{q}{8\pi^{2}c^{2}M^{2}}$.
 
 *The electro-gravimagnetic programme* (Alexeyeva type) identifies magnetic charge with gravitational mass. Its non-trivial content is the stress pseudotensor and the Cauchy theory; its identification is marked as a hypothesis of the author and not a consequence of the algebra.
 

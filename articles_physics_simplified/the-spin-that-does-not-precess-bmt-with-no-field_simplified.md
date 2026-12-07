@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-spin-that-does-not-precess-bmt-with-no-field.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The Bargmann–Michel–Telegdi equation is $dS/d\tau=0$ when the field strength vanishes. The spin is one constant vector along a straight world line, helicity is conserved exactly, and the precession the slot is named for has nothing to act on. The corner prints zero — not a small frequency, a zero one.
 
 $$
@@ -44,8 +46,8 @@ Both the spin and the momentum are constant, so helicity is conserved exactly, w
 
 | effect | formula | at a field | here |
 |---|---|---|---|
-| precession | $\omega=(g/2)(eB/m)$ | $1.76\times10^{11}$ rad/s at $1$ T | $0$ |
-| muon anomaly | $\omega_a=a(eB/m)$ | $3.0\times10^{8}$ rad/s at $1.45$ T | $0$ |
+| precession | $\omega=(g/2)(eB/m)$ | $2.38\times10^{-32}$ at $1.16\times10^{-53}$ | $0$ |
+| muon anomaly | $\omega_a=a(eB/m)$ | $4.05\times10^{-35}$ at $1.69\times10^{-53}$ | $0$ |
 | Thomas | $\omega_T=av/(2c^{2})$ | nonzero when accelerated | $0$ |
 | spin–orbit splitting | BMT with the nuclear field | nonzero | $0$ |
 
