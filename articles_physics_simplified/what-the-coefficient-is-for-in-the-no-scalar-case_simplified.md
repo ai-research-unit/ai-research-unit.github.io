@@ -1,9 +1,11 @@
-# __What the Coefficient Is for in the No-Scalar Case: The Running, the Pole at Twenty-Eight GeV and No Confinement Above $M_{\mathrm{VR}}$ (simplified)__
+# __What the Coefficient Is for in the No-Scalar Case: The Running, the Pole at $9.2801\times10^{-19}$ and No Confinement Above $M_{\mathrm{VR}}$ (simplified)__
 
 ----> <a href="../articles_physics/what-the-coefficient-is-for-in-the-no-scalar-case.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** $b_{0}=12$ is the slope: the coupling falls, the Landau pole sits at $28.4$ GeV, and the phase does not
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** $b_{0}=12$ is the slope: the coupling falls, the Landau pole sits at $9.2801\times10^{-19}$, and the phase does not
 confine.
 
 ## The Load-Bearing Ideas
@@ -21,10 +23,10 @@ to four digits because the interval is $7$ per cent of an e-fold.
 ### 2. The pole
 
 $$
-M_{\mathrm{pole}}=M_{X}\exp\Bigl(-6.5797\times1.370\Bigr)\approx28.4\ \mathrm{GeV},
+M_{\mathrm{pole}}=M_{X}\exp\Bigl(-6.5797\times1.370\Bigr)\approx9.2801\times10^{-19},
 $$
 
-$3.9$ decades below $M_{\mathrm{VR}}$; the parent's $16.7$ GeV, $4.2$ decades. The case runs faster, so its pole
+$3.9$ decades below $M_{\mathrm{VR}}$; the parent's $5.4570\times10^{-19}$, $4.2$ decades. The case runs faster, so its pole
 is higher. The pole is where the one-loop approximation crosses zero — not a physical scale.
 
 ### 3. No confinement in the phase
@@ -34,7 +36,7 @@ $M_{\mathrm{VR}}$. Confinement is an infrared statement and the category's infra
 
 ### 4. Why not QCD
 
-QCD confines at $200$ MeV; the case's strong scale, if any, is at tens of GeV and below the boundary. Different
+QCD confines at $6.5353\times10^{-21}$; the case's strong scale, if any, is at $\sim10^{-18}$ and below the boundary. Different
 phases of different theories.
 
 ### 5. The content meter

@@ -1,4 +1,4 @@
-# __What the Coefficient Is for in the No-Scalar Case: The Running, the Pole at Twenty-Eight GeV and No Confinement Above $M_{\mathrm{VR}}$__
+# __What the Coefficient Is for in the No-Scalar Case: The Running, the Pole at $9.2801\times10^{-19}$ and No Confinement Above $M_{\mathrm{VR}}$__
 
 ----> <a
 href="../articles_physics_simplified/what-the-coefficient-is-for-in-the-no-scalar-case_simplified.html">Simplified
@@ -7,6 +7,8 @@ version of this article</a>
 
 ## Introduction
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The question.** What does $b_{0}=12$ do when it is put into the running coupling?
 
 **The answer.**
@@ -14,10 +16,10 @@ version of this article</a>
 $$
 \boxed{\;\frac{1}{g_{4}^{2}(\mu)}=\frac{1}{g_{4}^{2}(M_{X})}+\frac{b_{0}}{8\pi^{2}}\ln\frac{\mu}{M_{X}},
 \qquad b_{0}=12,\quad
-M_{\mathrm{pole}}\approx28.4\ \mathrm{GeV}.\;}
+M_{\mathrm{pole}}\approx9.2801\times10^{-19}.\;}
 $$
 
-The coupling falls with the scale; the one-loop Landau pole is at $28.4$ GeV, about $3.9$ decades below
+The coupling falls with the scale; the one-loop Landau pole is at $9.2801\times10^{-19}$, about $3.9$ decades below
 $M_{\mathrm{VR}}$; and the case does not confine inside its phase.
 
 **What the coefficient is for.** It is the slope. A coefficient without a running is a number; with the running it
@@ -42,10 +44,10 @@ $$
 so $1/\alpha_{4}$ rises with $\ln\mu$ at the slope $b_{0}/2\pi=1.9099$ and $1/g_{4}^{2}$ at the slope
 $b_{0}/8\pi^{2}=0.1520$.
 
-**The imported start.** $1/g_{4}^{2}(M_{X})=1.370$ at $M_{X}=2.33\times10^{5}$ GeV, the corpus's imported value.
+**The imported start.** $1/g_{4}^{2}(M_{X})=1.370$ at $M_{X}=7.6136\times10^{-15}$, the corpus's imported value.
 It is a boundary condition and not a prediction: the case says how the coupling moves and not where it starts.
 
-**The value at the boundary.** Between $M_{X}$ and $M_{\mathrm{VR}}=2.5\times10^{5}$ GeV the logarithm is
+**The value at the boundary.** Between $M_{X}$ and $M_{\mathrm{VR}}=8.1691\times10^{-15}$ the logarithm is
 $\ln(2.5/2.33)=0.0704$, so the change is $0.1520\times0.0704=0.0107$ and
 
 $$
@@ -67,10 +69,10 @@ $$
 =-6.5797\times1.370=-9.014,
 $$
 
-so $M_{\mathrm{pole}}=2.33\times10^{5}\,e^{-9.014}\approx28.4$ GeV.
+so $M_{\mathrm{pole}}=7.6136\times10^{-15}\,e^{-9.014}\approx9.2801\times10^{-19}$.
 
 **The parent's.** With $b_{0}=34/3$, the exponent is $-6.959\times1.370=-9.534$ and
-$M_{\mathrm{pole}}\approx16.7$ GeV. The case's coupling runs faster, so it reaches the pole at a higher scale: the
+$M_{\mathrm{pole}}\approx5.4570\times10^{-19}$. The case's coupling runs faster, so it reaches the pole at a higher scale: the
 case's pole is about $1.7$ times the parent's.
 
 **The decades.** $M_{\mathrm{VR}}/M_{\mathrm{pole}}=2.5\times10^{5}/28.4\approx8.8\times10^{3}$, so the pole is
@@ -87,15 +89,15 @@ neighbourhood and far beyond: nine e-folds, by the corpus's count, and the coupl
 confinement, no mass gap and no chiral condensate in the phase.
 
 **Why.** Confinement is a statement about the infrared, and the case's infrared is below $M_{\mathrm{VR}}$ and
-not described by the category. The pole's position, $28.4$ GeV, is a one-loop extrapolation, and the physics at
+not described by the category. The pole's position, $9.2801\times10^{-19}$, is a one-loop extrapolation, and the physics at
 and below it is the lattice's.
 
 **What would change it.** Nothing in the case's content: the group is fixed and the fermion number is declared.
 A different $N_{f}$ would move $b_{0}$ and could put the theory inside or outside a conformal window, and that
 is the lattice's question and not the case's assumption.
 
-**What the refusal protects.** It protects the case from being read as QCD. QCD confines at $200$ MeV, and the
-case's strong scale, if it has one, is at tens of GeV and below the boundary; the two are different phases of
+**What the refusal protects.** It protects the case from being read as QCD. QCD confines at $6.5353\times10^{-21}$, and the
+case's strong scale, if it has one, is at $\sim10^{-18}$ and below the boundary; the two are different phases of
 different theories, and the article says so.
 
 ## The Second Loop, and Where the Line Stops
@@ -113,7 +115,7 @@ the corpus's ladder uses.
 **The ratio.** $b_{1}/b_{0}=113/12\approx9.42$, against QCD's $26/7\approx3.71$. The case's second-order
 correction is therefore relatively larger than QCD's, and the one-loop line's extrapolation to the pole is a
 one-loop statement with a known direction of error: the two-loop term steepens the running, so the true crossing
-lies above $28.4$ GeV — nearer the boundary, not below it.
+lies above $9.2801\times10^{-19}$ — nearer the boundary, not below it.
 
 **The line's validity.** The expansion parameter is $b_{1}g^{2}/(8\pi^{2}b_{0})\ln(\mu/M_{X})$, and it reaches
 one at a scale above the pole. The one-loop line is a good approximation over the phase and a poor one at the
@@ -127,11 +129,11 @@ is a check on the content.
 
 | scale | value | what it is |
 |---|---|---|
-| $M_{X}$ | $2.33\times10^{5}$ GeV | the imported boundary condition's scale |
-| $M_{\mathrm{VR}}$ | $2.5\times10^{5}$ GeV | the restructuring scale, the phase's top |
-| $M_{\mathrm{pole}}$, case | $28.4$ GeV | the one-loop crossing of $1/g_{4}^{2}$ |
-| $M_{\mathrm{pole}}$, parent | $16.7$ GeV | the same crossing at $b_{0}=34/3$ |
-| $\Lambda_{\mathrm{QCD}}$ | $\approx0.2$ GeV | the comparison, and not the case's scale |
+| $M_{X}$ | $7.6136\times10^{-15}$ | the imported boundary condition's scale |
+| $M_{\mathrm{VR}}$ | $8.1691\times10^{-15}$ | the restructuring scale, the phase's top |
+| $M_{\mathrm{pole}}$, case | $9.2801\times10^{-19}$ | the one-loop crossing of $1/g_{4}^{2}$ |
+| $M_{\mathrm{pole}}$, parent | $5.4570\times10^{-19}$ | the same crossing at $b_{0}=34/3$ |
+| $\Lambda_{\mathrm{QCD}}$ | $\approx6.5353\times10^{-21}$ | the comparison, and not the case's scale |
 
 The table's two middle rows are the case's and its parent's, and their ratio is $1.70$: the faster running
 reaches zero sooner, and the two poles are one factor apart while the two coefficients are five per cent apart,
@@ -210,7 +212,7 @@ the Cross Section*'s.
 1. $1/g_{4}^{2}(\mu)=1/g_{4}^{2}(M_{X})+(12/8\pi^{2})\ln(\mu/M_{X})$.
 2. $b_{0}/8\pi^{2}=0.1520$; $b_{0}/2\pi=1.9099$.
 3. $1/g_{4}^{2}(M_{\mathrm{VR}})=1.3807$; $g_{4}=0.8511$; $\alpha_{4}=0.0576$.
-4. $M_{\mathrm{pole}}=28.4$ GeV; the parent's $16.7$ GeV.
+4. $M_{\mathrm{pole}}=9.2801\times10^{-19}$; the parent's $5.4570\times10^{-19}$.
 5. The pole is $3.9$ decades below $M_{\mathrm{VR}}$; the parent's $4.2$.
 6. No confinement in the phase: the coupling is small over nine e-folds.
 7. $12/(34/3)=18/17\approx1.0588$; a ratio of counts.
@@ -223,8 +225,8 @@ the Cross Section*'s.
 
 With $b_{0}=12$ the case's coupling falls at the slope $0.1520$ in $1/g_{4}^{2}$ per e-fold, from the imported
 $1.370$ at $M_{X}$ to $1.3807$ at $M_{\mathrm{VR}}$, where $g_{4}=0.8511$ and $\alpha_{4}=0.0576$ — the parent's
-value to four digits, because the interval is short. The one-loop Landau pole sits at $28.4$ GeV, $3.9$ decades
-below the boundary and $1.7$ times the parent's $16.7$ GeV, because the case's coupling runs faster. The phase
+value to four digits, because the interval is short. The one-loop Landau pole sits at $9.2801\times10^{-19}$, $3.9$ decades
+below the boundary and $1.7$ times the parent's $5.4570\times10^{-19}$, because the case's coupling runs faster. The phase
 does not confine: the coupling is perturbative over nine e-folds, and the infrared where confinement would happen
 lies below $M_{\mathrm{VR}}$ and outside the category. The ratio $18/17$ is the same number read as a content
 meter — a ratio of counts and not a mass.
@@ -236,7 +238,7 @@ meter — a ratio of counts and not a mass.
 | $b_{0}=12$ | the slope's numerator |
 | $0.1520$ | $b_{0}/8\pi^{2}$, the slope in $1/g^{2}$ |
 | $1.9099$ | $b_{0}/2\pi$, the slope in $1/\alpha$ |
-| $28.4$ GeV | the one-loop Landau pole |
+| $9.2801\times10^{-19}$ | the one-loop Landau pole |
 | $3.9$ | the decades between the pole and $M_{\mathrm{VR}}$ |
 | $18/17$ | the content meter |
 
