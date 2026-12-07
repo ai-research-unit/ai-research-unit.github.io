@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/interference-without-a-force-what-the-corner-deletes-and-what-survives-it.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Two paths in the layer are two straight lines, and the term between them is the cross term $2|A_1||A_2|\cos\Delta\varphi$. The corner keeps each intensity transport and the geometric phase difference, and deletes the cross term: in the strict ray limit the tubes are disjoint and the cross term is exactly zero. The fringes exist only where the diffraction spreads overlap, so the corner is exact precisely where the fringes are absent — a condition on the apparatus, not on the density.
 
 $$
@@ -19,7 +21,7 @@ $$
 $$
 
 The two intensities are kept: each is a ray tube with conserved flux. The phase difference is kept: it is
-$p\cdot(x_1-x_2)/\hbar$, computed exactly by the eikonal. The cross term is deleted in the region where the tubes
+$p\cdot(x_1-x_2)$, computed exactly by the eikonal. The cross term is deleted in the region where the tubes
 would have to diffract into each other.
 
 ### 2. The fringe spacing
@@ -30,8 +32,8 @@ $$
 \lambda=2\pi\lambda_m\ \text{(Compton)}\quad\text{or}\quad \lambda_{\mathrm{dB}}=2\pi\lambda_m\frac{c}{v}\ \text{(matter wave)}.
 $$
 
-At $L=1$ cm and $d=1$ mm the electron gives $2.43\times10^{-11}$ m with its Compton wavelength and
-$1.2\times10^{-8}$ m with its $1$ eV de Broglie wavelength. The corner's own parameter $\varepsilon$ enters through
+At $L=6.19\times10^{32}$ and $d=6.19\times10^{31}$ the electron gives $1.50\times10^{24}$ with its Compton wavelength and
+$7.42\times10^{26}$ with its de Broglie wavelength at $v=2.0\times10^{-3}$. The corner's own parameter $\varepsilon$ enters through
 the Compton length and must be multiplied by $c/v$ to give the pattern's wavelength: $\varepsilon$ alone does not
 print the spacing, and that is why the corner's edge is a statement about the apparatus.
 
@@ -50,13 +52,13 @@ a statement about the slits and the distance.
 
 ### 5. The numbers
 
-| case | $\lambda$ | spacing at $L=1$ cm, $d=1$ mm |
+| case | $\lambda$ | spacing at $L=6.19\times10^{32}$, $d=6.19\times10^{31}$ |
 |---|---|---|
-| electron | $2.43\times10^{-12}$ m | $2.43\times10^{-11}$ m |
-| top | $7.2\times10^{-18}$ m | $7.2\times10^{-17}$ m |
+| electron | $1.50\times10^{23}$ | $1.50\times10^{24}$ |
+| top | $4.45\times10^{17}$ | $4.45\times10^{18}$ |
 | photon | apparatus's | apparatus's (not this corner) |
 
-For the electron the spacing is tens of picometres with the Compton wavelength and ten nanometres with the de
+For the electron the spacing is $1.5\times10^{24}$ with the Compton wavelength and $7.4\times10^{26}$ with the de
 Broglie one; for the top it is smaller by the mass ratio. The corner is excellent for both when the beams are
 geometrically separated, and that is the condition the apparatus must meet.
 
