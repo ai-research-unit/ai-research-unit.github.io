@@ -100,6 +100,25 @@ RESIDUAL = re.compile(r"discrepanc|residual|matched|vanish|zero\s+to|agreement|t
                       r"verified|reproduc|finite[\s-]differenc", re.I)
 
 
+def residual_column(text, pos):
+    """True when the number sits in a table whose header names a residual column.
+
+    A tolerance table prints the header once ("| check | residual |") and then only
+    bare cells ("| $3\times10^{-18}$ |"), so the word is not on the row.
+    """
+    line_start = text.rfind("\n", 0, pos) + 1
+    start = line_start
+    block = []
+    while start > 0:
+        prev_start = text.rfind("\n", 0, start - 1) + 1
+        prev = text[prev_start:start]
+        if not prev.lstrip().startswith("|"):
+            break
+        block.append(prev)
+        start = prev_start
+    return any(re.search(r"\|\s*\**\s*(?:residual|residue|error)\b", row, re.I) for row in block)
+
+
 def has_quantity(text):
     """True when some Planck-scale number in the text is a quantity and not a residual."""
     for m in PLANCK_NUM.finditer(text):
@@ -109,8 +128,11 @@ def has_quantity(text):
         ls = text.rfind("\n", 0, m.start()) + 1
         le = text.find("\n", m.end())
         line = text[ls:le if le != -1 else len(text)]
-        if not RESIDUAL.search(line):
-            return True
+        if RESIDUAL.search(line):
+            continue
+        if line.lstrip().startswith("|") and residual_column(text, m.start()):
+            continue
+        return True
     return False
 BARE_MAG = re.compile(r"(?<![\\\w.^{])(?:[1-9]\d{1,6})(?:\.\d+)?(?![0-9}])(?!\s*\\(?:pi|times|alpha|gamma|beta|mu|Lambda))")
 
