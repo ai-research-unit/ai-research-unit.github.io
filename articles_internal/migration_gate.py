@@ -32,6 +32,7 @@ MANTISSA = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^")
 SUSPECT = [
     (re.compile(r"/\(\s*[A-Za-z]\\?[A-Za-z]*\^\{?2\}?\s*\)"), "a quotient by a square: did the base lose a factor?"),
     (re.compile(r"\\hbar"), "\\hbar is banned: the corpus writes h"),
+    (re.compile(r"\\frac\{\s*h\s*\}\{\s*\d*\s*\\pi"), "the action constant written as h: h=1, so the h goes and the pi stays"),
     (re.compile(r"(?<![A-Za-z\\])h\s*/\s*\(?2\\pi"), "h/2pi: the reduced constant is not written"),
     (re.compile(r"\\pi\s*[a-zA-Z]"), "a symbol immediately after \\pi: check the multiplication"),
     (re.compile(r"\^\{\}\^|\^\^"), "double superscript"),

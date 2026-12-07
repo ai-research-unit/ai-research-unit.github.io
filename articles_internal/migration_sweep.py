@@ -90,6 +90,17 @@ QUOTIENT = re.compile(
     r"(?:\\ell_\{?P\}?|(?:l|t|m|E|T|q|p|A|F|B|H)_\{?P\}?)"
 )
 HBAR = re.compile(r"\\hbar|\\frac\{\s*h\s*\}\{\s*2\s*\\pi(?:\s*\})?|h\s*/\s*\(?\s*2\s*\\pi")
+# The action constant written plainly.  h = 1 in these units, so a surviving h is
+# as much a failure as \hbar: E=hf reads E=f.  Only positions where h can be the
+# constant are read -- a product with c, \nu or f, a numerator over \pi, a value --
+# because the biquaternion component h and the Lie algebra \mathfrak h are letters
+# too.  Spans already claimed by HBAR are skipped, so nothing is counted twice.
+ACTION = re.compile(
+    r"\\frac\{\s*h\s*\}\{\s*\d*\s*\\pi"
+    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*\\,?\s*c(?![A-Za-z])"
+    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*\\,?\s*\\nu"
+    r"|(?<![A-Za-z\\_^'])(?<!\\mathrm\{)h\s*\\,?\s*f(?![A-Za-z])"
+    r"|2\s*\\pi\s*\\?,?\s*h(?![A-Za-z_])")
 # A single letter in parentheses is a function argument or an enumeration label
 # -- \beta(g), "kind (c)" -- so a parenthesised unit must be two characters or more.
 HEADER_UNIT = re.compile(
@@ -245,7 +256,7 @@ def sweep(path):
     hits = []          # (line, shape, excerpt, hard)
     counts = {k: 0 for k in
               ("token", "bare", "hybrid", "word", "header", "symbol",
-               "quotient", "hbar", "mixed", "angle")}
+               "quotient", "hbar", "action", "mixed", "angle")}
 
     def add(line, shape, excerpt, hard=True):
         hits.append((line, shape, excerpt.strip()[:160], hard))
@@ -387,9 +398,18 @@ def sweep(path):
         add(ln, "quotient", m.group(0) + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
 
     # 8. hbar and h/2pi
+    claimed = []
     for m in HBAR.finditer(text):
+        claimed.append((m.start(), m.end()))
         ln = line_of(text, m.start())
         add(ln, "hbar", m.group(0) + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
+
+    # 9. the action constant written as h, which is 1
+    for m in ACTION.finditer(text):
+        if any(s < m.end() and m.start() < e for s, e in claimed):
+            continue
+        ln = line_of(text, m.start())
+        add(ln, "action", m.group(0) + "  |  " + (lines[ln - 1] if ln <= len(lines) else ""))
 
     # 10. a row, a display or a paragraph holding both a Planck number and an
     #     SI magnitude.  Review only: a ratio such as 1/137.036 is legitimate.
@@ -444,7 +464,7 @@ def report(r, strict=False):
     c = r["counts"]
     print(f"   [token {c['token']}  bare {c['bare']}  hybrid {c['hybrid']}  "
           f"word {c['word']}  header {c['header']}  symbol {c['symbol']}  "
-          f"quotient {c['quotient']}  hbar {c['hbar']}  mixed {c['mixed']}  angle {c['angle']}]")
+          f"quotient {c['quotient']}  hbar {c['hbar']}  action {c['action']}  mixed {c['mixed']}  angle {c['angle']}]")
     state = r["sentence"]
     bad_sentence = (r["needs"] and state != "once")
     print(f"   sentence: {state}" + ("  NEEDED HERE" if bad_sentence else ""))

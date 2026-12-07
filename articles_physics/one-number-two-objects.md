@@ -33,7 +33,9 @@ the Phase Cannot Own*.
 
 ## The Number and Where It Is Quoted
 
-**The value.** The phase quotes $\alpha_{4}/\pi=1.85\%$ at $M_{X}=2.3\times10^{5}$ GeV and $0.43\%$ at the
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The value.** The phase quotes $\alpha_{4}/\pi=1.85\%$ at $M_{X}=7.5155\times10^{-15}$ and $0.43\%$ at the
 Planck mass. Both are $\alpha_{4}(\mu)/\pi$ evaluated at the scale named, with $\alpha_{4}$ run on the one-loop
 line $b_{0}=34/3$ from the anchor at $M_{X}$.
 
@@ -48,8 +50,8 @@ category for the number will find only this article's citation of it.
 
 | scale | $1/\alpha_{4}$ | $\alpha_{4}/\pi$ | what the percentage is |
 | --- | --- | --- | --- |
-| $M_{X}=2.3\times10^{5}$ GeV | $17.2$ | $1.85\%$ | the remainder at the anchor |
-| $M_{P}=1.22\times10^{19}$ GeV | $74.2$ | $0.43\%$ | the same remainder, smaller |
+| $M_{X}=7.5155\times10^{-15}$ | $17.2$ | $1.85\%$ | the remainder at the anchor |
+| $M_{P}=3.9865\times10^{-1}$ | $74.2$ | $0.43\%$ | the same remainder, smaller |
 
 **What the table says.** The number falls with the scale because $\alpha_{4}$ falls. Nothing in this case changes
 that trajectory: the deletion removes a mass coefficient, and a gauge coefficient does not read a mass. So the
@@ -58,7 +60,7 @@ number the case inherits is the phase's number, and the article's content is not
 ## Two Objects in One Category
 
 **The spectrum.** The tree quadratic form is $\mu_{\Xi}\operatorname{tr}\Xi^{2}$, and its curvature at $\Xi=0$ is
-$\mu_{\Xi}$ on all sixteen real components. That is a classical value: it exists at $h/2\pi=0$, it is the answer
+$\mu_{\Xi}$ on all sixteen real components. That is a classical value: it is what survives in the classical limit, it is the answer
 a tree computation gives, and it is the value the one-loop computation corrects. For the spectrum, the loop is a
 correction to something.
 
@@ -152,7 +154,7 @@ statement about what the number measures, not a new evaluation of it.
 | --- | --- |
 | $\alpha_{4}$ | $g_{4}^{2}/4\pi=0.0581$ at $M_{X}$ |
 | $\alpha_{4}/\pi$ | $1.85\%$ at $M_{X}$, $0.43\%$ at $M_{P}$ |
-| $M_{X}$ | $2.3\times10^{5}$ GeV, the anchor |
+| $M_{X}$ | $7.5155\times10^{-15}$, the anchor |
 | $\mu_{\Xi}$ | the surviving scalar mass, the spectrum's classical value |
 | $\mu_{s}$ | the deleted trace mass, zero here |
 | $B_{\lambda}$ | the quartic split, zero at tree |
