@@ -2,20 +2,22 @@
 
 Internal working note, 2026-12-06. Instructions for the agent doing the migration. One article pair at a time.
 
-## Status, 2026-12-07 — read this, then the rest
+## Status, 2026-12-07 (late) — read this, then the rest
 
-**The physics tree is migrated.** `migration_sweep.py --all` reads **2 230 files, 7 failing, 317 hard shapes — every
-one of the seven inside an exempt page**, and zero in either physics directory outside the two exempt pairs. The title
-and slug pass is closed (four pairs renamed, eight redirects). **What remains is not the physics corpus.** In order:
+**The physics tree is not migrated, and the claim that it was is withdrawn.** `migration_sweep.py --all` reads
+**2 230 files, 8 failing, 299 hard shapes**: **241 inside five exempt files**, and **58 in three files that are
+not exempt** — 56 in the primordial model's action pair, which now fails visibly, and 2 false positives in an internal
+note (§*The exemptions audited*). The title and slug pass is closed (four pairs renamed, eight redirects). In order:
 
 | # | remaining | size | what it needs |
 |---|---|---|---|
-| 1 | **the letter $c$** | **797 open files, 2 069 working sites, 2 907 names** (`migration_c_scan.py --all`); four pages and two repairs done on 2026-12-07 (§*The $c$ queue opened*) | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read |
-| 2 | **bare dimensionful numbers** | 543 `mixed` lines, none hard | a reader pass; the last thing to do, not the first |
-| 3 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
-| 4 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
-| 5 | **the seven exemptions** | 7 files | review debt: each reason is falsifiable in one sentence |
-| 6 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
+| 1 | **`the-complete-action-of-the-primordial-model`** | 40 + 16 hard shapes in the pair | three normalisations re-derived in the Planck units (`c/h`, `\sqrt{2\pi/hc}`, `2\pi S/h`) and one paragraph rewritten; it argues the opposite convention in §*Units*. The only physics page left that does |
+| 2 | **the letter $c$** | **796 open files, 2 005 working sites, 2 907 names** (`migration_c_scan.py --all`); seven pages closed 2026-12-07/08 (§*The $c$ queue opened*, §*Three more pairs*) | invisible to the sweep; **two in three open pages are names, not speeds** — the queue's unit is the page, and each is a read |
+| 3 | **bare dimensionful numbers** | 541 `mixed` lines, none hard | a reader pass; the last thing to do, not the first |
+| 4 | **seven dead `**Source.**` lines** | 7 sites | rewrite as history if wanted — a write, not a repoint (§*provenance*) |
+| 5 | **four absent link targets** | 7 sites | pages cited but not written; recorded, not papered over (§*provenance and links*) |
+| 6 | **the exemptions, now audited** | 5 files, 241 shapes | two earned, two rewritten, one pair withdrawn (§*The exemptions audited*) |
+| 7 | **the commit, and `migration_convert.py`** | — | a decision, not a task: force-add the converter or accept that a clone cannot reproduce these numbers |
 
 **The corpus is still being written.** One note (`the-classical-and-the-quantum-are-two-derivatives-of-one-function`)
 was rewritten at 19:21 after being converted at 19:12, and had to be converted a second time in the same hour; three
@@ -2650,6 +2652,67 @@ job down, and only then decide.** The census stays a census.
 converted; both times the page's prose and its second display disagreed. **A page is closed when `grep` finds no
 constant in it and its two ends agree** — not when the queue count falls.
 
+### Three more pairs, and the exemptions audited — 2026-12-07, late
+
+Three pairs were converted and one closed with no edit. The queue's own claim — *two open pages in three hold no
+speed* — was tested again, and again it held: the largest page in the queue needed 45 sites, the smallest needed none.
+
+| page | sites | what the letter was doing | what the conversion did |
+|---|---|---|---|
+| `the-action-from-the-density-on-a-frame-the-measure-the-boundary-and-the-dimension` + mirror | 45 | the whole page is the measure: `1/c` in nine displays, `c^{4}/16\pi G` in the Einstein–Hilbert normalisation, `8\pi G/c^{4}` in the field equation, `[1/c]=TL^{-1}` in the dimension chain | every `1/c` deleted, the `c^{4}` with it: `S=\int d^{4}r_{\Phi}\sqrt{|g|}\mathcal L`, `1/16\pi G`, `8\pi G\Theta`. `[S]` becomes `ML^{3}T^{-2}=1`, "an action times a velocity with the velocity one" — the exemplar's own sentence. §*The flat measure, in its two pieces* became *in its one piece*, because the second piece was the conversion. `G` stays a symbol; the corpus writes `8\pi G` in nine other pages and its value is one |
+| `the-renormalization-group-in-biquaternionic-form` + mirror | 11 | the wave biquaternion `i(E/c)e_t`, its norm `-E^{2}/c^{2}`, the mass shell `-m^{2}c^{2}`, the wave number `\nu_m=mc` | `iE e_t`, `-E^{2}`, `-m^{2}`, `\nu_m=m`. **The page's own `c=1/\sqrt{\epsilon\mu}` survives**, twice, as the medium's speed: after the conversion there is one `c` on the page and it is the named ratio, which is where the collision risk was |
+| `covariant-qubit-channels` | 0 | no speed anywhere: every `c` is `c=1-\digamma_{\mathrm{mix}}`, the mixing parameter of a channel | **no edit.** 27 census sites, 27 names |
+
+**The frame page's dimension chain had to change its answer, not just its symbols.** It counted `[1/c]` as a
+*conversion*, so `[S]` closed at `ML^{2}T^{-1}` and the GHY check ran to a four-letter product. With the conversion
+gone the chain closes at one, and the boundary term's check is `L^{-2}\cdot L^{-1}\cdot L^{3}=1`.
+
+**The exemptions were audited, and four of the seven were not exemptions.** §*E* already says "no exemption, the
+constant is 1"; the seven files carrying the `migration: dimensional audit` marker had never been read against that
+rule. Read now:
+
+| file | marker's reason | verdict |
+|---|---|---|
+| `the-density-that-does-not-know-h` + mirror | *"the subject is the passage between the six units and the ratios"* — **the vacuum note's sentence, copied verbatim** | **earned, reason rewritten.** The subject *is* the entry of the constant: every display asks where `\hbar` can stand. But 166 of its shapes were SI numerals (`197.327 MeV fm`, `3.862e-13 m`, `7.76e20 s^{-1}`), which are not the argument — they are the bridge. **Converted: the numerals are now `1`, `1/m_e`, `1/m_h`, `m_e`, and the table's "value" column is a ratio column.** 105 hard shapes became 0 bare/token/word, and the 74 that remain are the letter `\hbar` itself, which is the page's question |
+| `the-complete-action-of-the-primordial-model-the-integral-of-the-density` + mirror | the same copied sentence | **withdrawn.** Its subject is a model's action, not the passage between units, and its §*Units* says in so many words that "a shortcut that puts `h` at `2\pi` beside `c` at one is not allowed in this corpus". **That is a physics article arguing the banned convention.** The marker is replaced by a `pending, not exempt` note, and the pair **now fails the sweep (40 + 16)** so the debt is visible instead of green |
+| `vacuum-value-normalization-…` | *"the passage between the six units and the ratios"* | **earned** — it is the record of the scheme the Planck units replaced, marked superseded on 2026-12-07 |
+| `the-adiabatic-corner-…` | *"which constant moves"* — its own sentence | **earned**; unread, flagged |
+| `how-the-model-of-three-carriers-was-assembled-…` | *"how the convention was assembled"* — its own sentence | **earned**; unread, flagged |
+
+**The lesson is about markers, not pages.** A marker with a reason that is *copied* is a marker nobody wrote; a reason
+that is *falsifiable in one sentence* is checkable in one reading. Four files shared three words of boilerplate, and
+two of them were physics pairs with 241 of the corpus's 317 hard shapes inside them. **Any future exemption must name
+the display that would break if the constant were set to one.**
+
+**What the primordial pair needs, exactly.** Not a rewrite of its argument: three normalisations, each re-derived.
+(1) A mass to its wave number, `mc/h` → `m`. (2) A coupling to `\sqrt{2\pi/(hc)}` → `\sqrt{2\pi}`, and the sentence
+that says the Yukawa matrix and the gauge coupling share it. (3) The phase, `2\pi S/h` → `2\pi S`, and
+`S_{\theta_4}=(h/2\pi)\theta_4 n` → `\theta_4 n/2\pi`. Then the paragraph *"So the expression is not written in
+natural units"* inverts, and the grading table's `[h]` anchor becomes one. **It is a page, not a sweep**, and it is the
+first item of the queue for that reason.
+
+**One false positive, recorded.** The internal note `the-classical-and-the-quantum-are-two-derivatives-of-one-function`
+fails with 2 hard shapes at lines 228 and 230: `h` there is the **step of a finite difference** (`\varepsilon/h^{2}`
+in a residual table), not the constant of action. The `action` class matches `/h^{2}` and cannot tell the two apart.
+The file was being edited at 19:45, after the conversion at 19:12, so it is left alone and the false positive is
+recorded rather than papered over by renaming the author's step.
+
+**The reading at the end of the pass.**
+
+| reading | 2026-12-07 night | 2026-12-07, late |
+|---|---|---|
+| files in scope / failing | 2 230 / 7, all exempt | **2 230 / 8** — five exempt (241 shapes), three not (58) |
+| hard shapes | 317 | **299** |
+| `token` / `bare` / `word` / `hybrid` | 109 / 11 / 61 / 3 | **105 / 0 / 58 / 0** |
+| `hbar` / `action` / `mixed` | 243 / 43 / 543 | **243 / 47 / 541** |
+| files carrying the sentence | 613 | **619** |
+| $c$: open files / working sites / names | 797 / 2 069 / 2 907 | **796 / 2 005 / 2 907** |
+| dead deployed link targets / sites | 4 / 7 | **4 / 7** |
+
+**The `token` row is the one that matters.** It fell 109 → 105 and `bare` 11 → 0, and both movements are the
+density page's SI bridge: it was the only pair in the corpus still printing `MeV`, `fm`, `J`, `m` and `s^{-1}` inside
+a physics article. **The shape audit is now closed except for the one page whose subject is a constant.**
+
 ### What remains after the sweep reads zero — the seven items, in order
 
 The shape audit is closed. These are the things it cannot see, and they are the whole of the remaining work.
@@ -2674,14 +2737,17 @@ GeV") and the threshold pair ("The Threshold at 1.022 MeV") although both articl
 entry is a copy of a title, and nothing checks the copy against the original** — the build's `check_redirects()`
 checks only that a link resolves, and both of these do. That is a fourth blind spot, and it is the subject of item 7.
 
-**2. The letter $c$ — 797 open files, 2 069 working sites, 2 907 names — about 250 pages of real work.** Not one site
+**2. The letter $c$ — 796 open files, 2 005 working sites, 2 907 names — about 250 pages of real work.** Not one site
 is visible to `migration_sweep.py`; `migration_c_scan.py` is the only instrument that sees them. **The measurement of
 this pass is that two open pages in three hold no speed** (§*The $c$ queue opened*): the letter is a commutator
 constant, a coefficient, a matrix, an integration constant, a charge conjugation, a colour index or a central charge,
 and a substitution would damage the page. **Work it a page at a time, name the job the letter is doing, and write the
 job down before editing**; a page is closed when its last display agrees with its first, not when the count falls.
-`the-action-from-the-density-on-a-frame…` (34 sites) is the heaviest and is also the runbook's own worked example of
-keeping the unit speed as a *ratio* (§*D5*), so it is the next page and it is not a mechanical pass.
+`the-action-from-the-density-on-a-frame…` (34 sites) was the heaviest and was closed on 2026-12-07, late (§*Three more
+pairs*); it was **not** the runbook's worked example of keeping the unit speed as a ratio — that reading was wrong,
+and the page was the measure's own page, where the conversion is the subject and goes to one. The next heaviest are
+`electromagnetism-in-media-the-local-complex-structure-at-work` (174, legitimate medium `c`) and
+`velocity-space-as-hyperbolic-geometry-in-biquaternionic-form` (101).
 
 **3. A dimensionful number with no unit after it, and the $2\pi$ it hides in a letter.** The sweep matches a unit; it cannot match a bare
 `3\times10^{19}` that means a voltage, nor a `7` that means a coupling. Two things mitigate: the corpus converts
@@ -2705,9 +2771,12 @@ candidate table kept underneath as what the read started from. **A wrong pointer
 seven dead lines are the price of holding that line. The only remaining action, if it is ever wanted, is to *rewrite*
 those seven as history ("this section came from X, since merged into Y") — a write, not a repoint.
 
-**5. The seven exemptions are review debt, not work.** Each carries a written reason in its marker, and each reason
-is falsifiable in one sentence: the page's argument would die with the constant set to one. If a reader disagrees
-with one, that page is a rewrite, not a conversion, and the marker comes off first.
+**5. The exemptions — audited 2026-12-07, late, and the class was not clean.** Five files remain exempt and carry 241 of the
+corpus's 299 hard shapes; two of them are the density pair, whose SI numerals were converted anyway (166 shapes → 0,
+leaving the letter itself as the exemption), and three are notes whose reason is their own sentence. **Two files were
+not exemptions at all**: the primordial model's action pair carried the vacuum note's reason verbatim, argues the
+banned convention in §*Units*, and now **fails the sweep (56 shapes)** with a `pending, not exempt` note naming the
+three normalisations it needs (§*Three more pairs*). **A copied reason is a marker nobody wrote.**
 
 **6. The commit, and one file that no commit will carry.** Twelve notes, four root pages (`physics.md`,
 `physics_simplified.md` — the menu titles and their comment blocks) and this runbook are the working tree's changes;

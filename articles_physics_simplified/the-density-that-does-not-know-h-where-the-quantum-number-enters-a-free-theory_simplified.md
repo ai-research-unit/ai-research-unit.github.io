@@ -1,9 +1,11 @@
 # __The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory__
 
-<!-- migration: dimensional audit. The article's subject is the passage between the six units and the ratios, so it keeps the constants as symbols and the dimensions as letters; setting them to one would delete its argument. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
+<!-- migration: dimensional audit. The simplified version's subject is the entry of the constant of action: it asks where the constant can stand and answers that it stands only multiplied by the unit speed and divided into a mass, which in the Original Planck Units are one and one over the mass. The numerals are migrated; the letter is retained because setting it to one would delete the question. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
 
 ----> <a href="../articles_physics/the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 **Claim.** No row of the free density carries $h/2\pi$, and the omission is dimensional rather than conventional: every row has the same mass dimension, so restoring units multiplies every row by the same power of $\hbar$ and the power cancels in every ratio. What survives is $\hbar c$ and $\hbar/m_f$ — a conversion and a length. Nothing forms $\hbar$ alone, so nothing measures it. The corner prints no number.
 
@@ -21,12 +23,12 @@ Every kept row is quadratic in a field and of mass dimension four; the coefficie
 ### 2. The two surviving combinations
 
 $$
-\hbar c=197.327\ \mathrm{MeV\,fm},
+\hbar c=1,
 \qquad
-\frac{\hbar}{m_ec}=3.862\times10^{-13}\ \mathrm{m}.
+\frac{\hbar}{m_ec}=\frac{1}{m_e}.
 $$
 
-The first converts a length to an inverse energy, the second is the only theory-side length the layer owns. Both are $\hbar$ times something else. A quantity linear in $\hbar$ alone would have the dimensions of an action, and the layer has no second action to compare with.
+The first converts a length to an inverse energy and is the identity, the second is the only theory-side length the layer owns and is an inverse mass. Both are $\hbar$ times something else. A quantity linear in $\hbar$ alone would have the dimensions of an action, and the layer has no second action to compare with.
 
 ### 3. The layer measures phases, not actions
 
@@ -38,10 +40,10 @@ In the display $\alpha=e^{2}/(4\pi\epsilon_0\hbar c)$ is the dimensionless combi
 
 | quantity | formula | value |
 |---|---|---|
-| conversion | $\hbar c$ | $197.327$ MeV fm |
-| electron length | $\hbar/(m_ec)$ | $3.862\times10^{-13}$ m |
-| scalar length | $\hbar/(m_hc)$ | $1.576\times10^{-18}$ m |
-| electron frequency | $m_ec^{2}/\hbar$ | $7.76\times10^{20}$ s$^{-1}$ |
+| conversion | $\hbar c$ | $1$ |
+| electron length | $\hbar/(m_ec)$ | $1/m_e$ |
+| scalar length | $\hbar/(m_hc)$ | $1/m_h$ |
+| electron frequency | $m_ec^{2}/\hbar$ | $m_e$ |
 | the coupling | $e^{2}/(4\pi\epsilon_0\hbar c)$ | $0$ |
 
 ### 5. Why the de-gauging move did not change this

@@ -1,9 +1,11 @@
 # __The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory__
 
-<!-- migration: dimensional audit. The article's subject is the passage between the six units and the ratios, so it keeps the constants as symbols and the dimensions as letters; setting them to one would delete its argument. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
+<!-- migration: dimensional audit. The article's subject is the entry of the constant of action, not the units of the corpus: every display asks where the constant can stand, and the answer is that it stands only multiplied by the unit speed and divided into a mass, which in the Original Planck Units are one and one over the mass. The numerals that once carried the bridge are migrated; the letter is retained because setting it to one would delete the question the article answers. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
 
 ----> <a href="../articles_physics_simplified/the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## Introduction
 
@@ -11,8 +13,9 @@
 accident of the units the density is written in, or a statement about the layer? And if it is a statement, where
 does $h$ enter — because a theory that never mentions it cannot be a quantum theory at all.
 
-**The claim.** It is a statement, and the statement is dimensional. No row carries $h/2\pi$; restoring units gives
-every row the same power of it, and the power cancels in every ratio the layer can form. What survives is
+**The claim.** It is a statement, and the statement is dimensional. No row carries $h/2\pi$; every row has the same
+mass dimension, the constant of action is the unit in which that dimension is counted, and the power cancels in
+every ratio the layer can form. What survives is
 $\hbar c$, a conversion factor, and $\hbar/m_f$, a length. Nothing forms $\hbar$ alone, so nothing in the layer
 measures it: the ten masses and $c$ absorb it. The corner is invisible in every formula of the density. It changes
 what the formulas describe, not what they say.
@@ -84,12 +87,12 @@ proof that no independent $\hbar$ survives.
 **The two combinations.** Everything the layer computes is a function of the ten masses, $c$, and $\hbar$ through
 
 $$
-\hbar c=197.327\ \mathrm{MeV\,fm},
+\hbar c=1,
 \qquad
-\frac{\hbar}{m_fc}=3.862\times10^{-13}\ \mathrm{m}\ \text{for the electron}.
+\frac{\hbar}{m_fc}=\frac{1}{m_f}\ \text{for the electron}.
 $$
 
-The first converts a length to an inverse energy; the second is the only theory-side length the layer owns. Both are
+The first converts a length to an inverse energy, and the conversion is the identity: a length and an inverse energy are the same number. The second is the only theory-side length the layer owns, and it is the inverse of a mass. Both are
 $\hbar$ multiplied by something else. There is no third combination, and no combination in which $\hbar$ stands
 alone.
 
@@ -97,10 +100,10 @@ alone.
 
 | quantity | formula | value | the $\hbar$ in it |
 |---|---|---|---|
-| conversion | $\hbar c$ | $197.327$ MeV fm | $\hbar$ times $c$ |
-| electron length | $\hbar/(m_ec)$ | $3.862\times10^{-13}$ m | $\hbar$ over a mass |
-| scalar length | $\hbar/(m_hc)$ | $1.576\times10^{-18}$ m | $\hbar$ over a mass |
-| electron frequency | $m_ec^{2}/\hbar$ | $7.764\times10^{20}$ s$^{-1}$ | a mass over $\hbar$ |
+| conversion | $\hbar c$ | $1$ | $\hbar$ times $c$ |
+| electron length | $\hbar/(m_ec)$ | $1/m_e$ | $\hbar$ over a mass |
+| scalar length | $\hbar/(m_hc)$ | $1/m_h$ | $\hbar$ over a mass |
+| electron frequency | $m_ec^{2}/\hbar$ | $m_e$ | a mass over $\hbar$ |
 | the coupling | $e^{2}/(4\pi\epsilon_0\hbar c)$ | $0$ | $\hbar$ in a denominator, with $e=0$ |
 
 The last row is the article in one line: the only dimensionless number that would measure $\hbar$ is zero, and it is
@@ -151,8 +154,8 @@ compare with $2\pi$.
 
 **What the chain never does.** It never solves for $\hbar$. In the display a measurement of $\alpha$ at a known
 energy, combined with a measurement of $e$, would give $\hbar$; here $e$ and $\alpha$ are both zero, and the
-combination is empty. The layer's chain can give every mass in kilograms and every length in metres, and it will
-have used $\hbar$ twice as a conversion and measured it never.
+combination is empty. The layer's chain gives every mass as a count of the Planck mass and every length as a count of the
+Planck length, and it will have used $\hbar$ twice as a conversion and measured it never.
 
 **The corollary for the corner.** A corner needs a dimensionless coordinate. The only dimensionless coordinate the
 layer can build from $\hbar$ is $\hbar/(mL)$, which is $\varepsilon$ up to $2\pi$: the third corner of the plan.
@@ -207,12 +210,11 @@ the remainder is a constant added to the action, and a constant added to an acti
 
 1. The row count. $4$ curvature rows $+12$ fermion kinetic rows $+9$ fermion mass rows $+2$ Proca masses $+1$
    scalar kinetic $+1$ scalar mass $=29$; no row carries $\hbar$.
-2. The conversion. $\hbar c=(1.054572\times10^{-34})(2.997924\times10^{8})=3.1615\times10^{-26}$ J m
-   $=197.327$ MeV fm.
-3. The electron length. $\hbar c/(m_ec^{2})=3.862\times10^{-13}$ m, from
-   $3.1615\times10^{-26}/(8.187\times10^{-14})$, the denominator being $m_ec^{2}$ in joules.
-4. The scalar length. $3.862\times10^{-13}\times(0.511/125250)=1.576\times10^{-18}$ m.
-5. The frequency. $m_ec^{2}/\hbar=8.187\times10^{-14}/1.0546\times10^{-34}=7.76\times10^{20}$ s$^{-1}$.
+2. The conversion. $\hbar c=1$: a length and an inverse energy are the same number, so the conversion is the
+   identity and no numeral stands between the formula and its value.
+3. The electron length. $\hbar c/(m_ec^{2})=1/m_e$, the inverse of the mass the row carries.
+4. The scalar length. $1/m_h$, which is $1/m_e$ times the mass ratio $m_e/m_h=0.511/125250$.
+5. The frequency. $m_ec^{2}/\hbar=m_e$: a mass, which is the statement that a mass is a frequency.
 6. The coupling. $\alpha=e^{2}/(4\pi\epsilon_0\hbar c)$ with $e=0$ gives $\alpha=0$; the one $\hbar$-isolating
    combination measures zero.
 
@@ -236,7 +238,7 @@ absent, and the absence is the content.
 | $\mathcal L_{\mathrm{free}}$ | the twenty-nine-row density |
 | $m_f$ | a charged-fermion mass, one of the ten parameters |
 | $m_h$ | the scalar mass, the tenth parameter |
-| $\hbar c$ | $197.327$ MeV fm, the length-to-inverse-energy conversion |
+| $\hbar c$ | $1$, the length-to-inverse-energy conversion |
 | $\hbar/(m_fc)$ | the Compton length of the carrier |
 | $\alpha$ | $e^{2}/(4\pi\epsilon_0\hbar c)=0$, the one $\hbar$-isolating combination |
 | $\lambda_{\mathrm{dB}}$ | $h/p$, the de Broglie wavelength |

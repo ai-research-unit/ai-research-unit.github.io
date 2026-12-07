@@ -88,7 +88,7 @@ The exponent of $L$ closes as $-1+4=3$, the exponent of $T$ as $-2$, and the exp
 | operator | dimension | why | coefficient's dimension |
 | --- | --- | --- | --- |
 | $\sqrt{|g|}$ | $L^{0}$ | a determinant of a dimensionless array | — |
-| $R$ | $L^{-2}$ | $\Gamma$ carries $L^{-1}$, so $\partial\Gamma$ and $\Gamma^{2}$ do | $1/16\pi G$, i.e. $MLT^{-2}$ |
+| $R$ | $L^{-2}$ | $\Gamma$ carries $L^{-1}$, so $\partial\Gamma$ and $\Gamma^{2}$ do | $1/16\pi G$, i.e. $ML^{-3}T^{2}$, which is $L^{-2}$ |
 | $\Lambda$ | — | the constant itself | $ML^{-1}T^{-2}$, an energy density |
 | $R\operatorname{tr}\Xi^{2}$ | $L^{-4}$ | $R$ (two derivatives) times $\operatorname{tr}\Xi^{2}$ (two) | $\xi_{1}$, dimensionless |
 | $R\operatorname{tr}\Xi$ | $L^{-3}$ | $R$ times $\operatorname{tr}\Xi$ (one derivative) | $\xi_{R}$, of dimension one |

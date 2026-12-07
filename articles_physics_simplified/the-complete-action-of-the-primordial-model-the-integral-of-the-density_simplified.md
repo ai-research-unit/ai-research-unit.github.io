@@ -1,6 +1,6 @@
 # __The Complete Action of the Primordial Model: The Integral of the Density (simplified)__
 
-<!-- migration: dimensional audit. The article's subject is the passage between the six units and the ratios, so it keeps the constants as symbols and the dimensions as letters; setting them to one would delete its argument. Reported as EXEMPT by migration_sweep.py and migration_gate.py. -->
+<!-- migration: pending, not exempt. The article's Conventions states that the constants may not be set to one, and the dimension section carries that choice through three normalisations: a mass to its wave number (c over h), a coupling to the square root of 2 pi over h c, and the phase 2 pi S over h. Migrating it means re-deriving those three in the Original Planck Units, where all three are one, and rewriting the say-not-natural-units paragraph that argues the opposite. Recorded here so the gate reports the debt instead of a clean corpus. Do not cite this page as a precedent. -->
 
 ----> <a href="../articles_physics/the-complete-action-of-the-primordial-model-the-integral-of-the-density.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->

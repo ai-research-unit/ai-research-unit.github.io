@@ -35,7 +35,7 @@ The exponents close: $L$ as $-1+4=3$, $T$ as $-2$, $M$ as one, and $ML^{3}T^{-2}
 
 ### 4. The ledger is a dimension table
 
-Because the measure contributes nothing, every coefficient's dimension is the operator's dimension and nothing else. With $[R]=L^{-2}$: $\Lambda$ is an energy density; $1/16\pi G$ is $MLT^{-2}$, since $[1/G]=ML^{-3}T^{2}=L^{-2}$; $\xi$ is dimensionless; $\xi_{R}$ has dimension one and is therefore the *only* relevant matter–curvature coupling; the two $\xi R\operatorname{tr}\Xi^{2}$ channels and the curvature squares are four; $RF^{2}$ is six. Had $\sqrt{|g|}$ carried a dimension, all nine would shift together and "only one is relevant" would be an accident of the shift rather than a fact. The Einstein equation inherits the check: $[8\pi G\Theta]=L^{-2}=[\mathcal G]$.
+Because the measure contributes nothing, every coefficient's dimension is the operator's dimension and nothing else. With $[R]=L^{-2}$: $\Lambda$ is an energy density; $1/16\pi G$ is $ML^{-3}T^{2}$, which is $L^{-2}$, the inverse length squared that $R$ carries; $\xi$ is dimensionless; $\xi_{R}$ has dimension one and is therefore the *only* relevant matter–curvature coupling; the two $\xi R\operatorname{tr}\Xi^{2}$ channels and the curvature squares are four; $RF^{2}$ is six. Had $\sqrt{|g|}$ carried a dimension, all nine would shift together and "only one is relevant" would be an accident of the shift rather than a fact. The Einstein equation inherits the check: $[8\pi G\Theta]=L^{-2}=[\mathcal G]$.
 
 ### 5. The frame makes the boundary compulsory
 
