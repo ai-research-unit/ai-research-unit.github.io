@@ -30,7 +30,9 @@ $$
 \alpha_s(\mu)=\frac{\alpha_s(\mu_0)}{1+\dfrac{b_0\alpha_s(\mu_0)}{2\pi}\ln\dfrac{\mu}{\mu_0}} .
 $$
 
-$\alpha_s(M_Z)=0.1179$; $\Lambda_5=87\ \mathrm{MeV}$; the coupling falls from about $0.3$ at $2\ \mathrm{GeV}$ to about $0.09$ at $1\ \mathrm{TeV}$. Each number needs a scheme and an order.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+$\alpha_s(M_Z)=0.1179$; $\Lambda_5=2.8428\times10^{-21}$; the coupling falls from about $0.3$ at $6.5353\times10^{-20}$ to about $0.09$ at $3.2676\times10^{-17}$. Each number needs a scheme and an order.
 
 ### 5. Dimensional transmutation
 $\Lambda=\mu_0\exp(-2\pi/b_0\alpha_s(\mu_0))$. The scale is not a ninth parameter; it is what the coupling becomes.
@@ -51,7 +53,7 @@ The quark loop screens as in QED; the gluon's own self-coupling antiscreens, bec
 $b_1=102-\tfrac{38}{3}N_f$ at $N_c=3$, scheme-dependent, and known to four loops. The series is asymptotic; the optimal truncation depends on $\alpha_s$, and the sign of asymptotic freedom is already decided at one loop.
 
 ### 11. The running, numerically
-$1/\alpha_s$ is linear in $\ln\mu$ with slope $b_0/2\pi$; the inverse coupling runs from $0.1179$ at $M_Z$ to about $0.4$ at $1\ \mathrm{GeV}$; $\Lambda^{(5)}_{\overline{\mathrm{MS}}}\approx87\ \mathrm{MeV}$. The linearity over three decades is the coefficient's test.
+$1/\alpha_s$ is linear in $\ln\mu$ with slope $b_0/2\pi$; the inverse coupling runs from $0.1179$ at $M_Z$ to about $0.4$ at $3.2676\times10^{-20}$; $\Lambda^{(5)}_{\overline{\mathrm{MS}}}\approx2.8428\times10^{-21}$. The linearity over three decades is the coefficient's test.
 
 ## The One-Line Version
 Eleven minus two-thirds per flavour: the gluon and the ghost beat the quarks, and the theory is free in the ultraviolet. And the sign is the whole article: three diagrams, one residue, and a bracket whose positivity makes the theory asymptotically free.

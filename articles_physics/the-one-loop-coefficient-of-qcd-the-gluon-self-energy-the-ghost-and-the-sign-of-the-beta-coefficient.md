@@ -83,8 +83,10 @@ $$
 In $1/\alpha_s$ the running is a straight line in $\ln\mu$ with slope $b_0/2\pi$. Everything else about the coupling
 follows from that line.
 
-**The numbers.** $\alpha_s(M_Z)=0.1179$; $\Lambda_5=87\ \mathrm{MeV}$ in the five-flavour theory; the coupling falls
-from about $0.3$ at $2\ \mathrm{GeV}$ to about $0.09$ at $1\ \mathrm{TeV}$. Each number is quoted in a stated scheme
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The numbers.** $\alpha_s(M_Z)=0.1179$; $\Lambda_5=2.8428\times10^{-21}$ in the five-flavour theory; the coupling falls
+from about $0.3$ at $6.5353\times10^{-20}$ to about $0.09$ at $3.2676\times10^{-17}$. Each number is quoted in a stated scheme
 and at a stated order, and a number quoted without them is not a prediction.
 
 **Dimensional transmutation.** The classical theory has a dimensionless coupling and no scale. The quantum theory has
@@ -238,15 +240,15 @@ short-distance expansion, the semiclassical instanton calculus — depends on th
 **The solution at one loop.** $\alpha_s(\mu)=\dfrac{\alpha_s(\mu_0)}{1+\dfrac{b_0\alpha_s(\mu_0)}{2\pi}\ln(\mu/\mu_0)}$,
 with $b_0=11-\tfrac23N_f$ in the convention where the beta function is $-b_0\alpha_s^2/2\pi$.
 
-**The values.** $\alpha_s(M_Z)=0.1179\pm0.0010$; $\alpha_s(m_\tau)=0.33$; $\alpha_s(1\ \mathrm{GeV})\approx0.4$;
-$\alpha_s(10\ \mathrm{GeV})\approx0.18$. The table is the running made concrete, and the ratios are what the
+**The values.** $\alpha_s(M_Z)=0.1179\pm0.0010$; $\alpha_s(m_\tau)=0.33$; $\alpha_s(3.2676\times10^{-20})\approx0.4$;
+$\alpha_s(3.2676\times10^{-19})\approx0.18$. The table is the running made concrete, and the ratios are what the
 coefficient predicts.
 
 **The flavour thresholds.** The effective $N_f$ changes at $m_c$, $m_b$ and $m_t$, and the coupling's slope changes with
 it. A reader who runs across a threshold without changing $N_f$ gets an error of a few per cent, and the matching
 condition at the threshold is what fixes it.
 
-**$\Lambda$'s value.** $\Lambda_{\overline{\mathrm{MS}}}^{(5)}\approx87\ \mathrm{MeV}$ from the measured
+**$\Lambda$'s value.** $\Lambda_{\overline{\mathrm{MS}}}^{(5)}\approx2.8428\times10^{-21}$ from the measured
 $\alpha_s(M_Z)$. The number is the scale at which the one-loop coupling would diverge, and it is a scheme- and
 flavour-dependent quantity by construction.
 
@@ -254,7 +256,7 @@ flavour-dependent quantity by construction.
 the running's test. The consistency spans three orders of magnitude and is one of the category's strongest
 confirmations.
 
-**Where the numbers stop.** Below about $1\ \mathrm{GeV}$ the perturbative running is not a good description, and the
+**Where the numbers stop.** Below about $3.2676\times10^{-20}$ the perturbative running is not a good description, and the
 lattice or the effective theory replaces it. The boundary is the same one the effective-theory article states.
 
 ## Checks
@@ -274,8 +276,8 @@ ghost's in the physical combination. The check is that $b_0$ contains no $\zeta$
 **The two-loop check.** $b_1=102-\tfrac{38}{3}N_f$ at $N_c=3$; the coefficient is positive for $N_f\le16$ and the
 running remains asymptotically free. The check is the sign of the second coefficient.
 
-**The numerical check.** Running $\alpha_s(M_Z)=0.1179$ down to $1\ \mathrm{GeV}$ with $N_f=5\to4\to3$ gives
-$\alpha_s(1\ \mathrm{GeV})\approx0.4$, consistent with the low-energy determinations. The check spans the thresholds.
+**The numerical check.** Running $\alpha_s(M_Z)=0.1179$ down to $3.2676\times10^{-20}$ with $N_f=5\to4\to3$ gives
+$\alpha_s(3.2676\times10^{-20})\approx0.4$, consistent with the low-energy determinations. The check spans the thresholds.
 
 **The consistency check with the splitting functions.** The first moment of the splitting functions reproduces
 $b_0$, and the two computations use different objects. The agreement is the article's strongest internal check.
