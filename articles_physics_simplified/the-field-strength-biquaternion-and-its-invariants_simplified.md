@@ -11,7 +11,9 @@
 
 ### 1. The field strength is a pure vector with a split signature
 
-$\tilde F=\vec F=i\vec E-c\vec B=\sum_{\imath} F_{\imath}\vec e_{\imath}$ with $F_{\imath}=iE_{\imath}-cB_{\imath}$, and its scalar part vanishes identically, $\operatorname{Sc}(\tilde F)=0$, so $\tilde F$ is pure-vector. Each complex component combines an electric piece $iE_{\imath}$, purely imaginary, with a magnetic piece $-cB_{\imath}$, real — the electric field carrying the time index in the $ir_t^{\prime}$ convention. No medium factor sits inside the field: both halves are field strengths in volts per metre, $\vec E$ by definition and $c\vec B=c\mu\vec H=Z\vec H$ because $Z=c\mu$ is the wave impedance. And $\tilde F$ is not a four-vector: unlike the four-potential, whose scalar part is imaginary and vector part real, it is obtained from $\tilde A_\Phi=ia_t^{\prime}+\vec A$ by differentiation with the gradient.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+$\tilde F=\vec F=i\vec E-c\vec B=\sum_{\imath} F_{\imath}\vec e_{\imath}$ with $F_{\imath}=iE_{\imath}-cB_{\imath}$, and its scalar part vanishes identically, $\operatorname{Sc}(\tilde F)=0$, so $\tilde F$ is pure-vector. Each complex component combines an electric piece $iE_{\imath}$, purely imaginary, with a magnetic piece $-cB_{\imath}$, real — the electric field carrying the time index in the $ir_t^{\prime}$ convention. No medium factor sits inside the field: both halves are field strengths in the same unit, $\vec E$ by definition and $c\vec B=c\mu\vec H=Z\vec H$ because $Z=c\mu$ is the wave impedance. And $\tilde F$ is not a four-vector: unlike the four-potential, whose scalar part is imaginary and vector part real, it is obtained from $\tilde A_\Phi=ia_t^{\prime}+\vec A$ by differentiation with the gradient.
 
 ### 2. The norm is one complex number carrying the two invariants
 

@@ -17,7 +17,9 @@ Two features make the field strength worth treating separately. First, $\tilde{F
 
 This article is the declared foundation for three later articles on electromagnetism in media, on the Lorentz force, and on radiation from accelerated charges. It therefore fixes the field-strength notation once and for all. The **canonical objects** are: the field-strength biquaternion $\tilde{F} = i\vec E - c\,\vec B$; the electric and magnetic fields $\vec E$ and $\vec H$, together with the magnetic induction $\vec B = \mu\vec H$; the medium speed of light $c = 1/\sqrt{\epsilon\mu}$; the Riemann–Silberstein vector $\vec N = \vec E + ic\vec B$; the two invariants $I_1 = \vec E^2 - c^2\vec B^2$ and $I_2 = \vec E\cdot\vec B$; and the energy density $W$ and Poynting vector $\vec S$. Nothing in this list is new notation; the first three come unchanged from the Maxwell article, and the rest are assembled from them.
 
-The conventions are those of the read-list articles throughout: the algebra, the units, the conjugations and the product form are those of *Algebra and Element Conventions*, *Physics Units and Common Elements Conventions* and *Product and Form Conventions*; the gradient, the d'Alembertian and the derivative marks are those of *Operator and Calculus Conventions*; and none of them is restated here. The three-dimensional complex **vector part** of $\mathbb{B}$ is denoted by its components $\vec F=\sum_{\imath\in\{x,y,z\}} F_{\imath} \vec e_{\imath}$. The symbol $c$ always denotes the **speed of light in the medium**, $c=1/\sqrt{\epsilon\mu}$; in vacuum it reduces to $c_0=1/\sqrt{\epsilon_0\mu_0}$. The wave impedance is $Z=\sqrt{\mu/\epsilon}=c\mu$, and $\tilde F$ is a field in volts per metre, $\mathrm{V\,m^{-1}}$, in every medium.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The conventions are those of the read-list articles throughout: the algebra, the units, the conjugations and the product form are those of *Algebra and Element Conventions*, *Physics Units and Common Elements Conventions* and *Product and Form Conventions*; the gradient, the d'Alembertian and the derivative marks are those of *Operator and Calculus Conventions*; and none of them is restated here. The three-dimensional complex **vector part** of $\mathbb{B}$ is denoted by its components $\vec F=\sum_{\imath\in\{x,y,z\}} F_{\imath} \vec e_{\imath}$. The symbol $c$ always denotes the **speed of light in the medium**, $c=1/\sqrt{\epsilon\mu}$; in vacuum $\epsilon_0=\mu_0=1$ and the speed is $c_0=1$, the invariant speed. The wave impedance is $Z=\sqrt{\mu/\epsilon}=c\mu$, and $\tilde F$ is a field in the Planck field unit, the Planck force over the Planck charge, in every medium.
 
 ## The Field-Strength Biquaternion
 
@@ -38,7 +40,7 @@ $$
 
 so $\tilde{F}$ is a **pure-vector** biquaternion. Its three complex components $F_{\imath}$ each combine an electric and a magnetic piece: the electric contribution $iE_{\imath}$ is **purely imaginary** and the magnetic contribution $-cB_{\imath}$ is **real**. The factor of $i$ on the electric part is the same factor that appears in the complex time coordinate $i r'_t$. In the $i r'_t$ convention the time direction is the imaginary direction, and the electric field carries the time index of the field tensor, so it is the electric part that acquires the factor $i$ while the magnetic part remains real. This is the algebraic reason for the asymmetric appearance of $\tilde{F}$.
 
-The field is written with no medium factor in it. Its two halves are $i\vec E$ and $-c\vec B$, and both are field strengths in volts per metre: $\vec E$ by definition, and $c\vec B=c\mu\vec H=Z\vec H$ because $Z=\sqrt{\mu/\epsilon}=c\mu$ is the wave impedance. So $\tilde{F}$ has the unit $\mathrm{V\,m^{-1}}=\mathrm{kg\,m\,s^{-3}\,A^{-1}}$, the unit of an electric field, and it is a field and not the square root of an energy density. The medium enters where it belongs, in the energy density $W=\tfrac{\epsilon}{2}\|\tilde{F}\|^{2}=\tfrac12(\epsilon\vec E^{2}+\mu\vec H^{2})$, whose two terms are energy densities because $\epsilon$ carries the electric half and $\mu$ the magnetic one. The biquaternion norm computed below is a squared field, and the energy density is recovered from it by the factor $\epsilon$.
+The field is written with no medium factor in it. Its two halves are $i\vec E$ and $-c\vec B$, and both are field strengths in the same unit: $\vec E$ by definition, and $c\vec B=c\mu\vec H=Z\vec H$ because $Z=\sqrt{\mu/\epsilon}=c\mu$ is the wave impedance. So $\tilde{F}$ carries the Planck field unit in all its four slots, the unit of an electric field, and it is a field and not the square root of an energy density. The medium enters where it belongs, in the energy density $W=\tfrac{\epsilon}{2}\|\tilde{F}\|^{2}=\tfrac12(\epsilon\vec E^{2}+\mu\vec H^{2})$, whose two terms are energy densities because $\epsilon$ carries the electric half and $\mu$ the magnetic one. The biquaternion norm computed below is a squared field, and the energy density is recovered from it by the factor $\epsilon$.
 
 The field strength is not an independent object: it is obtained from the potential biquaternion $\tilde{A}_{\Phi} = i\,a'_t + \vec A$ by differentiation with the gradient $\tilde\nabla_\Phi$ of *Operator and Calculus Conventions*, §*The Gradient*, whose conjugate is $(\tilde\nabla_\Phi)^{\natural}$ and whose d'Alembertian is $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$. The construction is
 
@@ -46,7 +48,7 @@ $$
 \tilde{F} = c\,\Bigl((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi} - \mathrm{Sc}\!\left((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}\right)\Bigr).
 $$
 
-This is the vector part of $(\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}$ multiplied by the speed $c$. The gradient stands to the left of the potential. The product is the algebra product, and no operator beyond the gradient and its conjugate enters. The multiplication is not optional in any medium: $\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})=\frac{i}{c}\vec E-\vec B$ carries the unit of a magnetic flux density, the tesla, and $\tilde{F}$ carries the unit of an electric field, $\mathrm{V\,m^{-1}}$; the two differ by the factor $c$ in vacuum and in every medium.
+This is the vector part of $(\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi}$ multiplied by the speed $c$. The gradient stands to the left of the potential. The product is the algebra product, and no operator beyond the gradient and its conjugate enters. The multiplication is not optional in any medium: $\mathrm{Vect}((\tilde\nabla_\Phi)^{\natural}\tilde{A}_{\Phi})=\frac{i}{c}\vec E-\vec B$ carries the unit of a magnetic flux density, which is the Planck field unit divided by $c$, and $\tilde{F}$ carries the Planck field unit itself; the two differ by the factor $c$ in every medium, and in vacuum $c$ is $1$, so there they coincide.
 
 In tensor language the same object is the antisymmetric rank-two tensor
 
@@ -589,11 +591,11 @@ Finally, the invariants classify the field into null, electric, magnetic, and ge
 | $\mathbb{B}_{\Psi}, \mathbb{B}_{\Phi}$ | Hermitian and anti-Hermitian subspaces |
 | $\tilde\nabla_\Phi, (\tilde\nabla_\Phi)^{\natural}$ | Biquaternionic gradient and its quaternion conjugate |
 | $\Box_\Phi$ | The d'Alembertian, $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$, that of *Operator and Calculus Conventions* |
-| $\tilde{F} = i\vec E - c\vec B$ | Field-strength biquaternion (pure vector), in $\mathrm{V\,m^{-1}}$ |
+| $\tilde{F} = i\vec E - c\vec B$ | Field-strength biquaternion (pure vector), in the Planck field unit |
 | $\vec E, \vec H, \vec B = \mu\vec H$ | Electric field, magnetic field, magnetic induction |
 | $\epsilon, \mu$ | Permittivity and permeability of the medium |
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
-| $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | Speed of light in vacuum |
+| $c_0 = 1$ | Speed of light in vacuum, with $\epsilon_0=\mu_0=1$ |
 | $\langle\tilde{F}\rangle_{\natural} = \langle\tilde{F},\tilde{F}\rangle_{\natural} = \mathrm{Sc}(\tilde{F}\tilde{F}^{\natural}) = \sum_{\imath\in\{x,y,z\}} F_{\imath}^2$ | Biquaternion norm (complex scalar) |
 | $I_1 = \vec E^2 - c^2\vec B^2$ | First Lorentz invariant (scalar) |
 | $I_2 = \vec E\cdot\vec B$ | Second Lorentz invariant (pseudoscalar) |
