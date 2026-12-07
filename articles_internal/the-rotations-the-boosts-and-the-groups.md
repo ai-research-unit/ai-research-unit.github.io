@@ -2,6 +2,8 @@
 
 ## Introduction
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **This entry reads the eighteenth section of the mathematical category: the groups of the norm.** Six articles, one group and two actions. The group is the set of invertibles of the algebra, and the two actions are the two ways an invertible element can act on the algebra it belongs to. The mathematics states both actions and the groups each one generates: the adjoint, which preserves the product, and the congruence by the star, which preserves the two Hermitian sectors and the indefinite form. The entry reads the two actions against each other, which the mathematics does not do, and that comparison is the whole of its content. The one-sided actions by left and right multiplication are read with them, because they are what carries the element, and the reflections because they are the one family of isometries the two-sided action cannot reach.
 
 **The first claim is that there is one group and two actions, not two groups.** Every unit $\tilde U$ acts on the algebra by
@@ -373,7 +375,7 @@ $$
 $$
 with $\tilde U_{\mathrm b}$ Hermitian of norm one, hence a boost, and $\tilde U_{\mathrm{rot}}$ $*$-unitary, acting on the Hermitian sector by congruence as a rotation — the central phase inside it acts trivially there. Since $\mathrm{Cg}$ is a homomorphism, $\mathrm{Cg}_{\tilde U_1}\mathrm{Cg}_{\tilde U_2}=\mathrm{Cg}_{\tilde U_{\mathrm{rot}}}\mathrm{Cg}_{\tilde U_{\mathrm b}}$: the boost is performed first, the rotation second.
 
-Verified at rapidities $1.1$ and $0.9$ about $\vec e_x$ and $\vec e_y$: the dagger defect of the product is $2.5793$, against $4.5589$ for the single boost of rapidity $2$; the Hermitian factor is the boost of rapidity $1.518$ about $0.615\vec e_x+0.789\vec e_y$; and the compact factor is $0.978423-0.206613\vec e_z$, a rotation through $0.4162$ rad.
+Verified at rapidities $1.1$ and $0.9$ about $\vec e_x$ and $\vec e_y$: the dagger defect of the product is $2.5793$, against $4.5589$ for the single boost of rapidity $2$; the Hermitian factor is the boost of rapidity $1.518$ about $0.615\vec e_x+0.789\vec e_y$; and the compact factor is $0.978423-0.206613\vec e_z$, a rotation through $0.4162$.
 
 **The rotation is the Wigner rotation.** The angle is the one a single boost to the resultant velocity cannot account for, and it vanishes only for parallel and antiparallel axes. Interpreted physically, the composition of two changes of frame is not a third change of frame, and the excess is a rotation of the axes rather than an acceleration of the observer.
 
@@ -614,7 +616,7 @@ $$
 $$
 with universal covers $(\mathbb{B}^{\times})_{\mathrm{cov}}\cong\mathbb{R}\times S^{3}$ and $S^{3}$ its own cover. The Hurewicz theorem then gives $H_1(\mathbb{B}^{\times})\cong\mathbb{Z}$ and $H_1(\mathbb{B}^{\times}_1)=0$.
 
-The generator of the circle is the phase loop, and the norm sees it twice. The loop $\gamma(t)=\exp(2\pi i t)e_t$ has norm $\exp(4\pi i t)$, so the induced map on the fundamental group is multiplication by two, injective with image of index two. A loop in the compact group cannot wind the norm by an odd number. The double cover of the rotation group appears here as a degree, and the degree is a property of the norm, not of the parametrisation.
+The generator of the circle is the phase loop, and the norm sees it twice. The loop $\gamma(t)=\exp(2\pi\,i\,t)e_t$ has norm $\exp(4\pi\,i\,t)$, so the induced map on the fundamental group is multiplication by two, injective with image of index two. A loop in the compact group cannot wind the norm by an odd number. The double cover of the rotation group appears here as a degree, and the degree is a property of the norm, not of the parametrisation.
 
 ### The Quotients and the Two Covers
 

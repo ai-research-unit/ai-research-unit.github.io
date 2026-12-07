@@ -15,6 +15,10 @@ UNITS = ("kg g mg ug t km cm mm nm pm fm m s ms ns us ps fs min h yr kyr Myr Gyr
          "Pa Wb dyn rad sr atm barn nb pb fb mb").split()
 
 TOKEN = re.compile(r"(?<![_^{])\\mathrm\{(" + "|".join(UNITS) + r")\}")
+# An operator named in a roman letter is not a unit: `\\mathrm{J}_{0}` and `\\mathrm{J}(T)`
+# are the involution, while `\mathrm{J}` after a number is the joule.  Measured: eight files in
+# the corpus carry the subscripted form, and every unsubscripted `\mathrm{J}` is a joule.
+SCRIPT_J = re.compile(r"\\mathrm\{J\}(?=[_(])")
 PLACEHOLDER = "\ue000"
 BARE = re.compile(r"(?:" + PLACEHOLDER + r"|[0-9])\s*(" + "|".join(UNITS) + r")\b")
 SCALE = re.compile(r"\b(l|t|m|E|T|q|p|A|F|B|H)_[P]\b")
@@ -50,7 +54,8 @@ def main(path):
     print(f"== {p}")
 
     # 1. unit tokens
-    hits = [(i + 1, l) for i, l in enumerate(lines) if TOKEN.search(l)]
+    hits = [(i + 1, l) for i, l in enumerate(lines)
+            if TOKEN.search(SCRIPT_J.sub(lambda m: "#" * len(m.group(0)), l))]
     print(f"[1] unit tokens: {len(hits)}")
     for i, l in hits:
         print(f"    {i}: {l.strip()[:150]}")
