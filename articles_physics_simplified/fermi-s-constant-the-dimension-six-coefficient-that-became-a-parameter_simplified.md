@@ -3,13 +3,15 @@
 ----> <a href="../articles_physics/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** $G_F=1.166\times10^{-5}$ GeV$^{-2}$ is a dimension-six coefficient, and $G_F=1/(\sqrt2\,v^{2})$ makes it a function of $v$ rather than an independent number. The tower's leading entry became, by the matching, the most accurately measured parameter of the weak sector; the cut's first casualty is a parameter of the display.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** $G_F=1.74\times10^{33}$ is a dimension-six coefficient, and $G_F=1/(\sqrt2\,v^{2})$ makes it a function of $v$ rather than an independent number. The tower's leading entry became, by the matching, the most accurately measured parameter of the weak sector; the cut's first casualty is a parameter of the display.
 
 $$
 \boxed{\;
-G_F=1.166\times10^{-5}\ \mathrm{GeV}^{-2}=\frac{1}{\sqrt2\,v^{2}},
+G_F=1.74\times10^{33}=\frac{1}{\sqrt2\,v^{2}},
 \qquad
-v=246.22\ \mathrm{GeV}
+v=2.02\times10^{-17}
 \;}
 $$
 
@@ -17,18 +19,19 @@ $$
 
 ### 1. The number and its precision
 
-$G_F=1.1663787\times10^{-5}$ GeV$^{-2}$, measured to about half a part per million. It comes from the muon lifetime through $\Gamma_\mu=G_F^{2}m_\mu^{5}/(192\pi^{3})$, and it is the best-measured weak quantity.
+$G_F=1.7381\times10^{33}$, measured to about half a part per million. It comes from the muon lifetime through $\Gamma_\mu=G_F^{2}m_\mu^{5}/(192\pi^{3})$, and it is the best-measured weak quantity.
 
 ### 2. It is a dimension-six coefficient
 
 The four-fermion operators have coefficients of dimension $-2$, and $G_F$ is one of them. In the tower it
 is $c_6/\Lambda^{2}$, the low-energy residue of the $W$ exchange. A coefficient with dimension $-2$ cannot
-be fundamental, because its value changes with the unit: $1.166\times10^{-5}$ GeV $^{-2}$ is
-$1.166\times10^{-2}$ TeV $^{-2}$. Negative dimension is the tell that a particle was removed.
+be fundamental, because its value changes with the unit: the dimensionless $1.74\times10^{33}$ is the ratio
+$\Lambda^{2}/m_W^{2}$ of the unit squared to the scale of the physics, and it shrinks to whichever small number the
+chosen unit prints. The size of the dimensionless number is the tell that a particle was removed.
 
 ### 3. The matching makes it a function
 
-$G_F/\sqrt2=g^{2}/(8m_W^{2})$ and $m_W=gv/2$, so $G_F=1/(\sqrt2\,v^{2})$. With $v=246.22$ GeV the number comes out at $1.166\times10^{-5}$ GeV$^{-2}$.
+$G_F/\sqrt2=g^{2}/(8m_W^{2})$ and $m_W=gv/2$, so $G_F=1/(\sqrt2\,v^{2})$. With $v=2.02\times10^{-17}$ the number comes out at $1.74\times10^{33}$.
 
 ### 4. Measured better than its inputs
 
@@ -55,8 +58,8 @@ $v$ is a parameter of the display, and $G_F=1/(\sqrt2\,v^{2})$ survives as a fun
 
 The tower's leading dimension-six entry is the four-fermion operator, and its coefficient is the first thing
 the cut deletes. That is why $G_F$ is the cut's first casualty: a parameter of the old Fermi theory that the
-display does not carry as an input. The value names the scale it hides: $G_F=1/(\sqrt2\,v^{2})$ at $v=246$
-GeV, so the constant that sits beside $e$ and $\hbar$ is a mass in disguise.
+display does not carry as an input. The value names the scale it hides: $G_F=1/(\sqrt2\,v^{2})$ at $v=2.02\times10^{-17}$,
+so the constant that sits beside $e$ and the action constant is a mass in disguise.
 
 ## What Is Not Claimed
 
