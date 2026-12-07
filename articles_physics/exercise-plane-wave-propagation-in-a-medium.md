@@ -286,7 +286,7 @@ $$
 $$
 an envelope $\cos(\delta \nu_{\Phi}\,r_z-\delta\omega\,r'_t/c)$ modulating the carrier. The envelope's speed is $\delta\omega/\delta \nu_{\Phi}$, which tends to $v_g = d\omega/dk_\Phi$ as $\delta\omega\to0$. This shows that in a dispersive medium the physically transported energy moves at the group velocity, while the phase of the carrier moves at the phase velocity — a distinction the single-frequency statements of Problems 1–3 cannot display.
 
-**Solution (c).** In vacuum $\epsilon = \epsilon_0$, $\mu = \mu_0$, so $c = 1$, $Z = Z_0$, $n = 1$, and $dn/d\omega = 0$. Then the dispersion relation becomes $4\pi^{2}\nu_{\Phi}^2 = \omega^2$, the impedance relation becomes $\vec H_0 = Z_0^{-1}\vec u_\Phi\times\vec E_0$, the amplitude relation becomes $|\vec E_0| = Z_0|\vec H_0| = |\vec B_0|$, the nullness $\langle\tilde{F}_0\rangle_{\natural} = 0$ is unchanged, $v_p = v_g = 1$, and the gradient's temporal eigenvalue becomes $-\omega$. Every relation reduces to the vacuum statement of the parent articles by the substitution $c\to 1$, $Z\to Z_0$, as it must.
+**Solution (c).** In vacuum $\epsilon = \mu = 1$, so $c = 1$, $Z = 1$, $n = 1$, and $dn/d\omega = 0$. Then the dispersion relation becomes $4\pi^{2}\nu_{\Phi}^2 = \omega^2$, the impedance relation becomes $\vec H_0 = Z_0^{-1}\vec u_\Phi\times\vec E_0$, the amplitude relation becomes $|\vec E_0| = Z_0|\vec H_0| = |\vec B_0|$, the nullness $\langle\tilde{F}_0\rangle_{\natural} = 0$ is unchanged, $v_p = v_g = 1$, and the gradient's temporal eigenvalue becomes $-\omega$. Every relation reduces to the vacuum statement of the parent articles by the substitution $c\to 1$, $Z\to Z_0$, as it must.
 
 ## Problem 5: The Monochromatic and Stationary Field
 
@@ -405,7 +405,7 @@ The exercise confirms the parent's plane-wave results on cases the parent did no
 | $\vec E_0, \vec H_0, \vec B_0 = \mu\vec H_0$ | Complex amplitudes; $\vec B_0$ the magnetic induction amplitude |
 | $\epsilon, \mu$ | Permittivity and permeability of the medium |
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium; the vacuum value is one |
-| $Z = \sqrt{\mu/\epsilon}$, $Z_0$ | Wave impedance of the medium; in vacuum |
+| $Z = \sqrt{\mu/\epsilon}$ | Wave impedance of the medium; $1$ in vacuum |
 | $n(\omega) = 1/c(\omega)$ | Refractive index |
 | $\vec\nu_\Phi, \omega, \vec u_\Phi = \vec\nu_\Phi/\lvert\vec\nu_\Phi\rvert$ | Wavevector, angular frequency, unit wavevector |
 | $\tilde P_{\Phi} = \frac{i\omega}{c}e_t + 2\pi\vec\nu_\Phi$ | Four-wavevector biquaternion, in $\mathbb{B}_{\Phi}$ |

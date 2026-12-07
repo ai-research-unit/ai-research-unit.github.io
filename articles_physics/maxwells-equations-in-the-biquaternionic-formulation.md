@@ -7,7 +7,7 @@
 
 Maxwell's equations are the clearest illustration of why the biquaternionic formulation is natural. In their biquaternionic form, they collapse into a single equation relating a biquaternionic field strength to a biquaternionic source. With the $i r'_t$ structure built into the Minkowski subspace, the biquaternionic structure becomes manifest, and the Lorentz invariance of electromagnetism appears as a rotor conjugation in the Minkowski subspace.
 
-This article develops the biquaternionic formulation of Maxwell's equations in a material medium characterized by permittivity $\epsilon$ and permeability $\mu$, then takes the vacuum limit $\epsilon = \epsilon_0$, $\mu = \mu_0$. The presentation proceeds in the natural order: first the standard Maxwell equations in three-vector form, then the potential biquaternion $\tilde{A}_{\Phi}$, then the biquaternionic gradient $\tilde\nabla_\Phi$, then the field-strength biquaternion $\tilde{F}$, and finally the single biquaternionic equation that replaces the four standard Maxwell equations. It then works through the retarded Green's function, the three-vector and stationary forms, the structure, the fluid correspondence, the relation between the two formulations and the matrix route that sits inside it, the author's variant with its added scalar, the biquaternionic energy–momentum and the energy law it satisfies, the Lorentz transformation of the potential, the vacuum limit and the question of what is fundamental, the field bivector against the field operator, the vacuum equation read as a Cauchy–Riemann condition, the internal freedom that equation leaves, and the complexified extension; it closes with the frame basis operators that give the gamma names.
+This article develops the biquaternionic formulation of Maxwell's equations in a material medium characterized by permittivity $\epsilon$ and permeability $\mu$, then takes the vacuum limit $\epsilon = \mu = 1$. The presentation proceeds in the natural order: first the standard Maxwell equations in three-vector form, then the potential biquaternion $\tilde{A}_{\Phi}$, then the biquaternionic gradient $\tilde\nabla_\Phi$, then the field-strength biquaternion $\tilde{F}$, and finally the single biquaternionic equation that replaces the four standard Maxwell equations. It then works through the retarded Green's function, the three-vector and stationary forms, the structure, the fluid correspondence, the relation between the two formulations and the matrix route that sits inside it, the author's variant with its added scalar, the biquaternionic energy–momentum and the energy law it satisfies, the Lorentz transformation of the potential, the vacuum limit and the question of what is fundamental, the field bivector against the field operator, the vacuum equation read as a Cauchy–Riemann condition, the internal freedom that equation leaves, and the complexified extension; it closes with the frame basis operators that give the gamma names.
 
 Throughout this article, the symbol $c$ denotes the **speed of light in the medium**: $c = 1/\sqrt{\epsilon\mu}$. In vacuum, $c$ reduces to the constant vacuum speed of light $c_0 = 1$. The permittivity and the permeability are ratios to their Planck units, so $\epsilon$ and $\mu$ are pure numbers and $c=1/\sqrt{\epsilon\mu}$ is a number. The symbol $v$ (and $\vec v$) is reserved for particle and frame velocities; the fluid velocity is $\vec v_f$ and the boost velocity is $\vec v_b$. This convention keeps the notation consistent with relativistic mechanics, where $c$ is the speed of light and $v$ is a velocity.
 
@@ -47,13 +47,8 @@ $$
 c = \frac{1}{\sqrt{\epsilon \mu}}.
 $$
 
-In vacuum $\epsilon=\mu=1$ and the speed is the unit,
-
-$$
-c_0 = 1.
-$$
-
-The local speed of light $c$ is the factor that controls propagation in the medium, and it enters the equations in the same way for all media. In vacuum, $c = c_0$.
+In vacuum $\epsilon=\mu=1$ and the speed is the unit. The local speed of light $c$ is the factor that controls propagation in the medium, and it enters the equations in
+the same way for all media; in vacuum it is $1$.
 
 The source fields $\rho$ and $\vec J$ are not independent: they satisfy the **charge conservation law**
 
@@ -717,16 +712,11 @@ These are the standard Lorentz transformation formulas for the four-potential, o
 
 ## The Vacuum Limit
 
-In vacuum $\epsilon = \mu = 1$, and the speed of light is the unit,
+In vacuum $\epsilon = \mu = 1$, and the speed of light is the unit. All the equations above carry over on setting $\epsilon=\mu=1$, $c=1$. In particular, the
+field-strength biquaternion becomes
 
 $$
-c_0 = 1.
-$$
-
-All the equations above carry over with the substitution $c \to c_0$, $\epsilon \to \epsilon_0$, $\mu \to \mu_0$. In particular, the field-strength biquaternion becomes
-
-$$
-\tilde{F} = i\vec E - c_0\,\vec B,
+\tilde{F} = i\vec E - \vec B,
 $$
 
 and the potential biquaternion becomes
@@ -958,7 +948,7 @@ The energy and momentum of the field are carried by the Hermitian form $\tilde\S
 | $(\tilde\nabla_\Phi)^{\natural}$ | Quaternion conjugate gradient |
 | $\Box_\Phi$ | d'Alembertian, a scalar, the quaternionic norm of the gradient; $\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Box_\Phi\,e_t$ |
 | $\epsilon, \mu$ | Permittivity and permeability of the medium |
-| $\epsilon_0, \mu_0$ | Permittivity and permeability of vacuum |
+| $\epsilon_0, \mu_0$ | Permittivity and permeability of vacuum, both $1$ |
 | $c = 1/\sqrt{\epsilon\mu}$ | **Speed of light in the medium** |
 | $c_0 = 1$ | **Speed of light in vacuum**, the unit; never printed as a factor |
 | $D_3 = \vec e_x\partial/\partial R_x+\vec e_y\partial/\partial R_y+\vec e_z\partial/\partial R_z$ | Three-dimensional Cauchy–Riemann operator (time-harmonic interpretation) |

@@ -52,10 +52,12 @@ pass is done, and no page may claim it is.
 work** (§*The field strength is a medium object*), and the media family's numbers pass is **done**. What is left is
 real, and it is read one page at a time:
 
-- **two pages still carry the SI shapes the converted one had**, and they are the rump of the medium family:
-  `maxwells-equations-in-the-biquaternionic-formulation` (14 sites of $c_0$, $\epsilon_0$, $\mu_0$) and
-  `exercise-plane-wave-propagation-in-a-medium` (6). `velocity-space-…` and the chiral-media article are already clean
-  and were miscounted in the earlier queue; they need nothing;
+- **the medium family is now complete.** `maxwells-equations-in-the-biquaternionic-formulation` lost its two vacuous
+  $c_0=1$ displays, its $c\to c_0,\ \epsilon\to\epsilon_0,\ \mu\to\mu_0$ substitution and its $c_0\vec B$;
+  `exercise-plane-wave-propagation-in-a-medium` lost its $\epsilon=\epsilon_0$ vacuum substitution and its $Z_0$ row.
+  Two deliberate SI asides remain on the Maxwell parent — the 2019-redefinition paragraph and the $c_0\sqrt{\epsilon_0\mu_0}=1$
+  comparison — and they are about the SI, say so in the sentence, and print no value of a quantity in this corpus.
+  `velocity-space-…` and the chiral-media article were already clean and were miscounted in the earlier queue;
 - **the vacuum pages that print the medium form**: `the-self-dual-and-anti-self-dual-split…` (24 parent + 15 simplified),
   `exercise-duality-rotation…` (33 + 10), `the-vacuum-and-the-nilpotent-ladder` (8 + 4). Each is the photon's case: if
   the page sets $\epsilon=\mu=1$, its $c\vec B$ is a $\vec B$ and its $c$ is $1$;
