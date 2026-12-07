@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/spin-fluid-physics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 A fluid whose elements carry spin has a second conserved quantity, and its fluid physics is that of a fluid with two currents: the energy-momentum element and the spin element. The new thermodynamic variable is the spin polarization, whose conjugate intensive quantity is the spin potential $\mu_{\mathrm{spn}}$:
@@ -33,10 +35,10 @@ The fluid's stress is [The Local Thermal State of a Fluid](the-local-thermal-sta
 **The spin polarization is the rotor's generator, read as a thermodynamic variable.** With the rotor $\tilde u_{\mathrm r}$ of the polar form and its generator $\tilde\omega_\Psi=\tfrac12\omega_{k\jmath}\tilde e_{k\jmath}$ — the antisymmetric part of the algebra's basis, with $\upsilon<\jmath$ — the polarization element is proportional to the generator:
 
 $$
-\tilde S_{\Psi,k}=\frac{h}{4\pi}\,\tilde u_{\mathrm r}\,\tilde e_{k\jmath}\,\tilde u_{\mathrm r}^{\natural}\,\omega_{k\jmath},
+\tilde S_{\Psi,k}=\frac{1}{4\pi}\,\tilde u_{\mathrm r}\,\tilde e_{k\jmath}\,\tilde u_{\mathrm r}^{\natural}\,\omega_{k\jmath},
 $$
 
-the rotor conjugating the generator into the fluid's frame and the factor $\frac{h}{2\pi 2}$ making the components angular momenta. The display is the polar-form article's rotor read as a density: the spin element is what the rotor looks like when it is summed over a volume.
+the rotor conjugating the generator into the fluid's frame and the factor $\frac{1}{4\pi}$ making the components angular momenta. The display is the polar-form article's rotor read as a density: the spin element is what the rotor looks like when it is summed over a volume.
 
 Writing the six independent components $\omega_{k\jmath}=-\omega_{\jmath k}$ and the corresponding components $S_{\Psi,k,k\jmath}$ of the spin element, the article never raises an index; the pair $(\upsilon,\jmath)$ labels which rotation, and the array is antisymmetric in it. The spin tensor's components are the angular momentum density in the $\upsilon\jmath$ plane, and the flux of that component in the $k$ direction is written with $k$ last, so the current carries three labels: one for the direction of transport and two for the plane.
 
@@ -91,12 +93,12 @@ the antisymmetric part of the flow's gradient, built from the flow element's com
 Local equilibrium ties the two together, and the tie is the source of the spin-rotation coupling. In equilibrium a fluid element in a rotating flow is polarized in proportion to the rotation, with the standard result quoted:
 
 $$
-\mu_{\mathrm{eq},\mathrm{spn}}=\frac{hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}}{2},
+\mu_{\mathrm{eq},\mathrm{spn}}=\frac{f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}}{2},
 \qquad
 P_{\mathrm{pol}}=\tanh\left(\frac{\mu_{\mathrm{eq},\mathrm{spn}}}{k_B T}\right),
 $$
 
-with $\omega_{\mathrm{vrt},\mathrm{mag}}$ the magnitude of the rotation vector and $P_{\mathrm{pol}}$ the polarization of one element. At $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=19.75\ \mathrm{MeV}$ and $k_BT=150\ \mathrm{MeV}$ the polarization is $0.065\,738$, so a rotation fast by hadronic standards polarizes the fluid only weakly; at $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=65.823\ \mathrm{MeV}$ the polarization is $0.215\,946$. The relation is the equilibrium one and is used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation.
+with $\omega_{\mathrm{vrt},\mathrm{mag}}$ the magnitude of the rotation vector and $P_{\mathrm{pol}}$ the polarization of one element. At $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=6.454\times10^{-22}$ and $k_BT=4.901\times10^{-21}$ the polarization is $0.065\,738$, so a rotation fast by hadronic standards polarizes the fluid only weakly; at $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=2.151\times10^{-21}$ the polarization is $0.215\,946$. The relation is the equilibrium one and is used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation.
 
 With the polarization and the vorticity both present, the energy density gains
 
@@ -156,7 +158,7 @@ $$
 
 the relaxation-time approximation, which is the standard closure and is quoted as such. Its solution is exponential, and its content is one number: how long a polarized element remembers its polarization.
 
-With $\tau_{\mathrm{spn}}=1.6678\times10^{-24}\,\mathrm{s}=1.667\,820\,476\times10^{-24}\,\mathrm{s}$, the surviving fraction after $1.6678\times10^{-24}\,\mathrm{s}$ is $e^{-1}=0.367\,879$, after $3.3356\times10^{-24}\,\mathrm{s}$ it is $0.135\,335$, after $6.6713\times10^{-24}\,\mathrm{s}$ it is $0.018\,316$, and after $1.6678\times10^{-23}\,\mathrm{s}$ it is $4.540\times10^{-5}$. The polarization is gone after a few relaxation times, which is why spin fluid physics is a description of the early stage of a collision and not of its late stage.
+With $\tau_{\mathrm{spn}}=1.234\times10^{19}=1.23416\times10^{19}$, the surviving fraction after $1.234\times10^{19}$ is $e^{-1}=0.367\,879$, after $2.468\times10^{19}$ it is $0.135\,335$, after $4.937\times10^{19}$ it is $0.018\,316$, and after $1.234\times10^{20}$ it is $4.540\times10^{-5}$. The polarization is gone after a few relaxation times, which is why spin fluid physics is a description of the early stage of a collision and not of its late stage.
 
 The relaxation term contributes to $\sigma_{\mathrm{ent}}$ a piece proportional to the departure squared over $\tau_{\mathrm{spn}}T$, so the decay of the polarization heats the fluid, exactly as the decay of a shear does. The two channels — spin relaxation and shear — are separate squares of the same second law, and the article counts them separately.
 
@@ -209,7 +211,7 @@ The law is $J_{\Psi,\mathrm{spn},k}=-\kappa_{\mathrm{spn}}\partial_{\imath}\mu_{
 
 ## The Charged Spin-Half Fluid, and Where the Charge Enters
 
-**Charged spin-half fluid equations from the polar action differ from the free ones in exactly one place.** The phase's gradient becomes mechanical, $\partial_{\imath}\theta_{\mathrm{pha}}\mapsto\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi\varkappa}{h}A_{\imath}$, and every other object is copied from the free page: the continuity equation keeps its shape, the spin transport keeps its Lorentz term and its Frenkel condition, and the quantum stress keeps its divergence identity. **The chemical potential shifts by $eA_{0}$ and nothing else moves.**
+**Charged spin-half fluid equations from the polar action differ from the free ones in exactly one place.** The phase's gradient becomes mechanical, $\partial_{\imath}\theta_{\mathrm{pha}}\mapsto\partial_{\imath}\theta_{\mathrm{pha}}+2\pi\varkappa A_{\imath}$, and every other object is copied from the free page: the continuity equation keeps its shape, the spin transport keeps its Lorentz term and its Frenkel condition, and the quantum stress keeps its divergence identity. **The chemical potential shifts by $eA_{0}$ and nothing else moves.**
 
 **The count is one, and the polar action is where it is visible.** Written equation by equation, the substitution is absorbed into a different arrangement in each equation and leaves no trace; written as an action, the ledger of changed objects has a single entry. **That is why the fluid derivation is worth doing separately from the field derivation**: it exhibits the neutrality of the connection on the objects the fluid actually uses, and it shows that the charge couples to the phase and never to the amplitude.
 
@@ -219,17 +221,17 @@ Established, and standard. That a spin fluid's thermodynamics has two intensive 
 
 The spin element is the rotor's generator conjugated into the fluid's frame, so the polarization is a property of the rotor and not an independent field; the spin's contribution to the stress and to the entropy current is written on elements, with every index low; and the entropy inequality that constrains the spin channel inherits [The Local Entropy Current](the-local-entropy-current.html)'s Hermiticity declaration, so no fresh $\mathrm{Re}$ is written.
 
-Interpretation, and marked as such. That the spin element is $\tfrac{h}{4\pi}$ times the conjugated generator with the components read as angular momenta is the corpus's normalisation and not a derivation. That the relaxation is exponential is the relaxation-time approximation and is quoted, not derived.
+Interpretation, and marked as such. That the spin element is $\tfrac{1}{4\pi}$ times the conjugated generator with the components read as angular momenta is the corpus's normalisation and not a derivation. That the relaxation is exponential is the relaxation-time approximation and is quoted, not derived.
 
 **Not claimed.** That the transport coefficients have been computed — they have not. That the full index algebra of the spin stress has been written — it has not, and the article says so where the display is schematic. That the spin conservation law has been derived from the rotor's equation of motion — that is [Spin Conservation and the Frenkel Condition](spin-conservation-and-the-frenkel-condition.html)'s subject, and this article cites it. That the theory is causal — that is [Causal Dissipative Fluid Physics in Biquaternionic Form](causal-dissipative-fluid-physics-in-biquaternionic-form.html)'s, and the spin channel's hyperbolicity is asserted here on the strength of its relaxation equation rather than proved.
 
 ## Summary
 
-A spin fluid has two intensive variables. The spin potential $\mu_{\mathrm{spn}}$ is conjugate to the spin polarization, whose element is the rotor's generator conjugated into the fluid's frame, $\tilde S_{\Psi,k}=\tfrac{h}{4\pi}\tilde u_{\mathrm r}\tilde e_{k\jmath}\tilde u_{\mathrm r}^{\natural}\omega_{k\jmath}$, with the six components $\omega_{k\jmath}$ antisymmetric and every index low. The first law gains one term, $dw_{\mathrm{fl}}=Tds_{\mathrm{ent}}+\mu_{\mathrm{chm}}d\rho_{\mathrm{num}}+\tfrac12\omega_{k\jmath}dS_{\Psi,k,k\jmath}$, and the equation of state gains one argument.
+A spin fluid has two intensive variables. The spin potential $\mu_{\mathrm{spn}}$ is conjugate to the spin polarization, whose element is the rotor's generator conjugated into the fluid's frame, $\tilde S_{\Psi,k}=\tfrac{1}{4\pi}\tilde u_{\mathrm r}\tilde e_{k\jmath}\tilde u_{\mathrm r}^{\natural}\omega_{k\jmath}$, with the six components $\omega_{k\jmath}$ antisymmetric and every index low. The first law gains one term, $dw_{\mathrm{fl}}=Tds_{\mathrm{ent}}+\mu_{\mathrm{chm}}d\rho_{\mathrm{num}}+\tfrac12\omega_{k\jmath}dS_{\Psi,k,k\jmath}$, and the equation of state gains one argument.
 
-Rotational flow and spin gradients couple. The vorticity $\omega_{\mathrm{vrt},\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is not the polarization, and in equilibrium $\mu_{\mathrm{eq},\mathrm{spn}}=hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}/2$ with $P_{\mathrm{pol}}=\tanh(\mu_{\mathrm{eq},\mathrm{spn}}/k_BT)$, which is $0.065\,738$ at $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=19.75\ \mathrm{MeV}$ and $0.215\,946$ at $65.823\ \mathrm{MeV}$ for $k_BT=150\ \mathrm{MeV}$. The spin-rotation energy is $e_{\mathrm{rot}}=-\tfrac12\omega_{\mathrm{vrt},k\jmath}S_{\Psi,k,k\jmath}$ and the spin gradient contributes to the stress.
+Rotational flow and spin gradients couple. The vorticity $\omega_{\mathrm{vrt},\imath\jmath}=\partial_{\imath} v_{\Phi,\jmath}-\partial_{\jmath} v_{\Phi,\imath}$ is not the polarization, and in equilibrium $\mu_{\mathrm{eq},\mathrm{spn}}=f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}/2$ with $P_{\mathrm{pol}}=\tanh(\mu_{\mathrm{eq},\mathrm{spn}}/k_BT)$, which is $0.065\,738$ at $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=6.454\times10^{-22}$ and $0.215\,946$ at $2.151\times10^{-21}$ for $k_BT=4.901\times10^{-21}$. The spin-rotation energy is $e_{\mathrm{rot}}=-\tfrac12\omega_{\mathrm{vrt},k\jmath}S_{\Psi,k,k\jmath}$ and the spin gradient contributes to the stress.
 
-Spin diffusion is $J_{\Psi,\mathrm{spn},k}=-\kappa_{\mathrm{spn}}\partial_{\imath}\mu_{\mathrm{spn}}$, with the production $\sigma_{\mathrm{ent,spn}}=T^{-1}\kappa_{\mathrm{spn}}(\partial_{\imath}\mu_{\mathrm{spn}})(\partial_{\imath}\mu_{\mathrm{spn}})\ge0$, real by the inherited declaration. Spin relaxation drives the polarization to its equilibrium value on the time scale $\tau_{\mathrm{spn}}$; with $\tau_{\mathrm{spn}}=1.6678\times10^{-24}\,\mathrm{s}$ the surviving fraction is $0.367\,879$ after $1.6678\times10^{-24}\,\mathrm{s}$ and $4.540\times10^{-5}$ after $1.6678\times10^{-23}\,\mathrm{s}$.
+Spin diffusion is $J_{\Psi,\mathrm{spn},k}=-\kappa_{\mathrm{spn}}\partial_{\imath}\mu_{\mathrm{spn}}$, with the production $\sigma_{\mathrm{ent,spn}}=T^{-1}\kappa_{\mathrm{spn}}(\partial_{\imath}\mu_{\mathrm{spn}})(\partial_{\imath}\mu_{\mathrm{spn}})\ge0$, real by the inherited declaration. Spin relaxation drives the polarization to its equilibrium value on the time scale $\tau_{\mathrm{spn}}$; with $\tau_{\mathrm{spn}}=1.234\times10^{19}$ the surviving fraction is $0.367\,879$ after $1.234\times10^{19}$ and $4.540\times10^{-5}$ after $1.234\times10^{20}$.
 
 The caution is the article's centre: $\partial p_{\mathrm{th}}/\partial\omega_{k\jmath}\neq S_{\Psi,k\jmath}$ off the equilibrium surface, so the differential relations do not close — thirteen relations for fourteen unknowns — and the missing relation is the spin's constitutive one, not the equilibrium identity. Using the identity as a closure over-determines the system and turns the spin conservation laws into constraints on the flow; using it as the relaxation's fixed point is the method.
 
@@ -265,7 +267,7 @@ The caution is the article's centre: $\partial p_{\mathrm{th}}/\partial\omega_{k
 | $\sigma_{\mathrm{ent}}$, $\sigma_{\mathrm{ent,spn}}$ | Entropy production, its spin part |
 | $\tilde\Sigma_{\Psi,\mathrm{spn}}$ | Spin contribution to the stress |
 | $v_{\Phi,\jmath}$ | Components of the flow element |
-| $\frac{h}{2\pi}$, $k_B$, $c$ | Planck constant, Boltzmann constant, speed of light |
+| $k_B$, $c$ | Boltzmann constant, speed of light |
 
 ## Further Reading
 

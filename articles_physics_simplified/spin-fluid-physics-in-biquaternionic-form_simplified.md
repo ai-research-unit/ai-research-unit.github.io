@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/spin-fluid-physics-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** A fluid whose elements carry spin has a second conserved quantity and therefore two currents — the energy-momentum element and the spin element — and its new thermodynamic variable is the spin polarization $\omega_{k\jmath}$ (an antisymmetric array of six independent components: three rotations and three boosts), conjugate to the spin potential $\mu_{\mathrm{spn}}$; the article's most useful content is the caution that $\partial p_{\mathrm{th}}/\partial\omega_{k\jmath}\neq S_{\Psi,k\jmath}$ in general — the identity holds only on the equilibrium surface, and a closure that assumes it has assumed away the physics.
 
 ## The Load-Bearing Ideas
@@ -28,10 +30,10 @@ the quantum part unchanged because it depends on the density alone, the thermal 
 The polarization is the rotor's generator read as a thermodynamic variable. With the rotor $\tilde u_{\mathrm r}$ and its generator $\tilde\omega_\Psi=\tfrac12\omega_{k\jmath}\tilde e_{k\jmath}$ (the antisymmetric part of the algebra's basis),
 
 $$
-\tilde S_{\Psi,k}=\frac{h}{4\pi}\,\tilde u_{\mathrm r}\tilde e_{k\jmath}\tilde u_{\mathrm r}^{\natural}\,\omega_{k\jmath},
+\tilde S_{\Psi,k}=\frac{1}{4\pi}\,\tilde u_{\mathrm r}\tilde e_{k\jmath}\tilde u_{\mathrm r}^{\natural}\,\omega_{k\jmath},
 $$
 
-the rotor conjugating the generator into the fluid's frame and the factor $\frac{h}{2\pi\,2}$ making the components angular momenta — the spin element is what the rotor looks like when summed over a volume. Write $S_{\Psi,k\jmath}\equiv S_{\Psi,t,k\jmath}$: the two-index object is the angular momentum in the $\upsilon\jmath$ plane per unit proper volume, and the current carries three labels — one for the transport direction and two for the plane. Every thermodynamic relation uses the two-index density and every conservation or transport equation the three-index current, and the distinction is not bookkeeping: $\omega_{k\jmath}$ has two indices, so only the two-index object can be contracted with it. The rotor has norm one, so the spin element is regular as long as the rotor is; on the zero-divisor cone its quaternionic norm vanishes and the polarization has no inverse, and a fluid expansion around a degenerate polarization is not the same expansion. (The spin here is the rotor's; the Proca spin is a different representation — a two-form, the antisymmetric part of the bilinear, with rank two rather than one — and a reader who carries this article's polarization equation to the Proca rung will get the rank wrong.)
+the rotor conjugating the generator into the fluid's frame and the factor $\frac{1}{4\pi}$ making the components angular momenta — the spin element is what the rotor looks like when summed over a volume. Write $S_{\Psi,k\jmath}\equiv S_{\Psi,t,k\jmath}$: the two-index object is the angular momentum in the $\upsilon\jmath$ plane per unit proper volume, and the current carries three labels — one for the transport direction and two for the plane. Every thermodynamic relation uses the two-index density and every conservation or transport equation the three-index current, and the distinction is not bookkeeping: $\omega_{k\jmath}$ has two indices, so only the two-index object can be contracted with it. The rotor has norm one, so the spin element is regular as long as the rotor is; on the zero-divisor cone its quaternionic norm vanishes and the polarization has no inverse, and a fluid expansion around a degenerate polarization is not the same expansion. (The spin here is the rotor's; the Proca spin is a different representation — a two-form, the antisymmetric part of the bilinear, with rank two rather than one — and a reader who carries this article's polarization equation to the Proca rung will get the rank wrong.)
 
 ### 3. Rotation and polarization are different variables, tied only in equilibrium
 
@@ -42,10 +44,10 @@ $$
 is the antisymmetric part of the flow's gradient; the polarization $\omega_{k\jmath}$ says how the elements spin about their own centres. A fluid can rotate without polarized elements and be polarized without rotating, and the labels ($\mathrm{vrt}$ on the vorticity) keep the two apart. Local equilibrium ties them:
 
 $$
-\mu_{\mathrm{eq},\mathrm{spn}}=\frac{hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}}{2},\qquad P_{\mathrm{pol}}=\tanh\Bigl(\frac{\mu_{\mathrm{eq},\mathrm{spn}}}{k_BT}\Bigr),
+\mu_{\mathrm{eq},\mathrm{spn}}=\frac{f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}}{2},\qquad P_{\mathrm{pol}}=\tanh\Bigl(\frac{\mu_{\mathrm{eq},\mathrm{spn}}}{k_BT}\Bigr),
 $$
 
-with $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}$ the rotation vector's frequency magnitude and $P_{\mathrm{pol}}$ one element's polarization. At $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=19.75\ \mathrm{MeV}$ and $k_BT=150\ \mathrm{MeV}$ the polarization is $0.065\,738$ — a rotation fast by hadronic standards polarizes the fluid only weakly — and at $hf_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=65.823\ \mathrm{MeV}$ it is $0.215\,946$. The relation is the equilibrium one, used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation. The energy density gains the spin-rotation coupling $e_{\mathrm{rot}}=-\tfrac12\omega_{\mathrm{vrt},k\jmath}S_{\Psi,k\jmath}$ — a polarized element aligned with the rotation sits lower in energy, a misaligned one higher; the replacement of the angular velocity by the vorticity is valid only in local equilibrium.
+with $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}$ the rotation vector's frequency magnitude and $P_{\mathrm{pol}}$ one element's polarization. At $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=6.454\times10^{-22}$ and $k_BT=4.901\times10^{-21}$ the polarization is $0.065\,738$ — a rotation fast by hadronic standards polarizes the fluid only weakly — and at $f_{\mathrm{vrt},\mathrm{frq},\mathrm{mag}}=2.151\times10^{-21}$ it is $0.215\,946$. The relation is the equilibrium one, used only to identify the equilibrium polarization; off equilibrium the two differ by the polarization's own relaxation. The energy density gains the spin-rotation coupling $e_{\mathrm{rot}}=-\tfrac12\omega_{\mathrm{vrt},k\jmath}S_{\Psi,k\jmath}$ — a polarized element aligned with the rotation sits lower in energy, a misaligned one higher; the replacement of the angular velocity by the vorticity is valid only in local equilibrium.
 
 ### 4. Spin gradients feed the stress and the production
 
@@ -77,7 +79,7 @@ $$
 \frac{d}{dt}\bigl(S_{\Psi,k,k\jmath}-S_{\Psi,\mathrm{eq},k,k\jmath}\bigr)=-\frac{1}{\tau_{\mathrm{spn}}}\bigl(S_{\Psi,k,k\jmath}-S_{\Psi,\mathrm{eq},k,k\jmath}\bigr),
 $$
 
-the spin channel's answer to the shear's viscosity, whose content is one number: how long a polarized element remembers its polarization. With $\tau_{\mathrm{spn}}=1.6678\times10^{-24}\,\mathrm{s}=1.667\,820\,476\times10^{-24}\,\mathrm{s}$ the surviving fraction is $e^{-1}=0.367\,879$ after $1.6678\times10^{-24}\,\mathrm{s}$, $0.135\,335$ after $3.3356\times10^{-24}\,\mathrm{s}$, $0.018\,316$ after $6.6713\times10^{-24}\,\mathrm{s}$ and $4.540\times10^{-5}$ after $1.6678\times10^{-23}\,\mathrm{s}$ — the polarization is gone after a few relaxation times, which is why this is a description of the early stage of a collision and not its late stage. The relaxation term adds to $\sigma_{\mathrm{ent}}$ a piece proportional to the departure squared over $\tau_{\mathrm{spn}}T$, so the decay of the polarization heats the fluid as the decay of a shear does — separate squares of the same second law, counted separately. A first-order theory with a diffusive spin current and no relaxation is parabolic and acausal, exactly as first-order heat conduction is; $\tau_{\mathrm{spn}}$ is what makes the spin channel hyperbolic.
+the spin channel's answer to the shear's viscosity, whose content is one number: how long a polarized element remembers its polarization. With $\tau_{\mathrm{spn}}=1.234\times10^{19}=1.23416\times10^{19}$ the surviving fraction is $e^{-1}=0.367\,879$ after $1.234\times10^{19}$, $0.135\,335$ after $2.468\times10^{19}$, $0.018\,316$ after $4.937\times10^{19}$ and $4.540\times10^{-5}$ after $1.234\times10^{20}$ — the polarization is gone after a few relaxation times, which is why this is a description of the early stage of a collision and not its late stage. The relaxation term adds to $\sigma_{\mathrm{ent}}$ a piece proportional to the departure squared over $\tau_{\mathrm{spn}}T$, so the decay of the polarization heats the fluid as the decay of a shear does — separate squares of the same second law, counted separately. A first-order theory with a diffusive spin current and no relaxation is parabolic and acausal, exactly as first-order heat conduction is; $\tau_{\mathrm{spn}}$ is what makes the spin channel hyperbolic.
 
 ### 6. The caution: why the differential relations do not close
 
@@ -111,7 +113,7 @@ What the spin sector needs instead: a constitutive law $J_{\Psi,\mathrm{spn},k}=
 
 ### 7. The charged spin-half fluid, and where the charge enters
 
-The charged equations differ from the free ones in **one place**: $\partial_{\imath}\theta_{\mathrm{pha}}\mapsto\partial_{\imath}\theta_{\mathrm{pha}}+\frac{2\pi\varkappa}{h}A_{\imath}$, with $eA_0$ in the chemical potential. Continuity, spin transport and the quantum stress are **copied from the free page** — the charge couples to the phase, never to the amplitude.
+The charged equations differ from the free ones in **one place**: $\partial_{\imath}\theta_{\mathrm{pha}}\mapsto\partial_{\imath}\theta_{\mathrm{pha}}+2\pi\varkappa A_{\imath}$, with $eA_0$ in the chemical potential. Continuity, spin transport and the quantum stress are **copied from the free page** — the charge couples to the phase, never to the amplitude.
 
 ## What the Article Does Not Claim
 
@@ -124,8 +126,8 @@ The charged equations differ from the free ones in **one place**: $\partial_{\im
 
 1. A spin fluid has two currents and two intensive variables — temperature and the spin potential conjugate to the antisymmetric polarization — and its first law carries the extra term $\tfrac12\omega_{k\jmath}dS_{\Psi,k\jmath}$.
 2. The polarization is the rotor's generator read as a density, with a two-index density distinguished from a three-index current, and it is regular only while the rotor is on the non-degenerate part of the algebra.
-3. Vorticity and polarization are distinct variables, tied only in equilibrium where $\mu_{\mathrm{eq,spn}}=hf/2$ gives polarizations of $0.065\,738$ and $0.215\,946$ at the two quoted frequencies, and the spin-rotation coupling lowers the energy of an aligned element.
-4. A polarization gradient feeds the stress and produces entropy as a square with coefficient $\kappa_{\mathrm{spn}}$, the same coefficient that carries the diffusive current with $D_{\mathrm{spn}}=\kappa_{\mathrm{spn}}/\chi_{\mathrm{spn}}$, while the relaxation on $\tau_{\mathrm{spn}}=1.6678\times10^{-24}\,\mathrm{s}$ erases the polarization in a few relaxation times.
+3. Vorticity and polarization are distinct variables, tied only in equilibrium where $\mu_{\mathrm{eq,spn}}=f/2$ gives polarizations of $0.065\,738$ and $0.215\,946$ at the two quoted frequencies, and the spin-rotation coupling lowers the energy of an aligned element.
+4. A polarization gradient feeds the stress and produces entropy as a square with coefficient $\kappa_{\mathrm{spn}}$, the same coefficient that carries the diffusive current with $D_{\mathrm{spn}}=\kappa_{\mathrm{spn}}/\chi_{\mathrm{spn}}$, while the relaxation on $\tau_{\mathrm{spn}}=1.234\times10^{19}$ erases the polarization in a few relaxation times.
 5. The equilibrium identity $\partial p_{\mathrm{th}}/\partial\omega_{k\jmath}=S_{\Psi,k\jmath}$ cannot close the equations — the count leaves one relation missing, and substituting the identity over-determines the system by five — so the closure must come from a constitutive law and an Israel–Stewart relaxation equation for the spin current.
 
 ## One-Sentence Version
