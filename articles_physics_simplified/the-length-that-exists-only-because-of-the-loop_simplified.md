@@ -4,14 +4,14 @@
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
 **Claim.** The short-wavelength corner's parameter is $\varepsilon=\bar\lambda_{C}/\lambda$ with
-$\bar\lambda_{C}=\hbar/2\pi mc$, and the numerator needs a mass. At tree level all sixteen scalars have $m=0$, so the
+$\bar\lambda_{C}=1/4\pi^{2}mc$, and the numerator needs a mass. At tree level all sixteen scalars have $m=0$, so the
 numerator exists for none of them and $\varepsilon$ is undefined rather than small. At the one-loop minimum the masses
 are generated and $\varepsilon$ exists — but its numerator is then the output of the calculation $\varepsilon$ is
 meant to organise. And since a massless mode has no rest frame, the identity $\varepsilon=1/(\gamma\beta)$ is
 undefined at tree level on all sixteen.
 
 $$
-\boxed{\;\bar\lambda_{C}=\frac{\hbar}{2\pi mc}\ \text{needs an } m;\ \text{at tree level all sixteen have } m=0,\ \text{so } \varepsilon \text{ has no numerator — and at the minimum the numerator is itself the loop's output.}\;}
+\boxed{\;\bar\lambda_{C}=\frac{1}{4\pi^{2}mc}\ \text{needs an } m;\ \text{at tree level all sixteen have } m=0,\ \text{so } \varepsilon \text{ has no numerator — and at the minimum the numerator is itself the loop's output.}\;}
 $$
 
 A ratio of two lengths, in which the theory's length is a one-loop output: that is the whole difficulty. The corner
@@ -24,7 +24,7 @@ $V_{\mathrm{eff}}$.
 
 ## The Load-Bearing Ideas
 
-1. **The parameter is a mass ratio in disguise.** $\varepsilon=\hbar/2\pi mc\lambda$: the probe's length $\lambda$
+1. **The parameter is a mass ratio in disguise.** $\varepsilon=1/4\pi^{2}mc\lambda$: the probe's length $\lambda$
    always exists, and the theory's length $\bar\lambda_{C}$ is the one the corner is about.
 
 2. **"No Compton wavelength" is not "an infinite one".** With $m=0$ the expression has no value. An infinite

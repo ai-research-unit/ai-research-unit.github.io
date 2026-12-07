@@ -34,10 +34,10 @@ Maxwell's four equations collapse into one, $\tilde\nabla_{\Phi}\tilde F=-Z\tild
 The Schrödinger equation is
 
 $$
-i\frac{h}{2\pi}c\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi, \qquad \tilde H_{\Psi}=h_t e_t+i\vec h_{\Psi}\in\mathbb{B}_{\Psi},
+i\frac{1}{2\pi}c\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi, \qquad \tilde H_{\Psi}=h_t e_t+i\vec h_{\Psi}\in\mathbb{B}_{\Psi},
 $$
 
-with the Hamiltonian an element of the informational sector, the state $\tilde\Xi$ an element of the full algebra, and $h$ Planck's constant. Dividing by the central unit $i\frac{h}{2\pi}c$ gives a second writing, $\partial_{\tilde r'_t}\tilde\Xi=\frac{2\pi}{hc}(-i\tilde H_{\Psi})\tilde\Xi$ with $-i\tilde H_{\Psi}\in\mathbb{B}_{\Phi}$. The first writing names an observable, an energy in the informational sector; the second names a generator, an anti-Hermitian element of the material sector. They are one equation: the centrality of $i$ converts the one into the other exactly.
+with the Hamiltonian an element of the informational sector, the state $\tilde\Xi$ an element of the full algebra. Dividing by the central unit $i\frac{1}{2\pi}c$ gives a second writing, $\partial_{\tilde r'_t}\tilde\Xi=2\pi(-i\tilde H_{\Psi})\tilde\Xi$ with $-i\tilde H_{\Psi}\in\mathbb{B}_{\Phi}$. The first writing names an observable, an energy in the informational sector; the second names a generator, an anti-Hermitian element of the material sector. They are one equation: the centrality of $i$ converts the one into the other exactly.
 
 The Klein–Gordon equation is the same product squared, $\bigl(\tilde\nabla_{\Phi}(\tilde\nabla_{\Phi})^{\natural}-4\pi^{2}\nu_m^{2}\bigr)\tilde\Xi=0$ with $\nu_m=mc$ (the mass wave number). Since $\Box_{\Phi}$ is central and scalar, the one equation holds coefficient by coefficient and mixes no two. The Schrödinger equation is first order in $r'_t$ and singles out one branch; the Klein–Gordon equation is second order and keeps both, which is why the negative-frequency sector exists at all.
 

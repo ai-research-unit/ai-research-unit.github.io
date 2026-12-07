@@ -81,8 +81,8 @@ Differentiate the spin element along the flow, insert the rotor's equation, and 
 
 $$
 \partial_{\imath} S_{\Psi,k,k\jmath}
-=\partial_{\imath}\left(\varrho\,\frac{h}{4\pi}\,v_{\Phi,k}/c\right)\vec u_{s,k\jmath}
-+\varrho\,\frac{h}{4\pi}\,v_{\Phi,k}/c\ \partial_{\imath}\vec u_{s,k\jmath},
+=\partial_{\imath}\left(\varrho\,\frac{1}{4\pi}\,v_{\Phi,k}/c\right)\vec u_{s,k\jmath}
++\varrho\,\frac{1}{4\pi}\,v_{\Phi,k}/c\ \partial_{\imath}\vec u_{s,k\jmath},
 $$
 
 the product rule's two terms in the spatial slot. The first is the spin's advection with the density's change, and it vanishes for a conserved flow with constant density along the worldline; the second is the precession, and it is the commutator of the connection with the spin. The temporal slot contributes the same two terms with the density in place of the spatial current, and the corpus writes that slot as a derivative and never hides it inside a Greek index. Writing the full balance with the components low,
@@ -90,7 +90,7 @@ the product rule's two terms in the spatial slot. The first is the spin's advect
 $$
 \partial_{r'_t}S_{\Psi,t,k\jmath}+\partial_{\imath} S_{\Psi,k,k\jmath}=\tau_{k\jmath},
 \qquad
-S_{\Psi,t,k\jmath}=\varrho\,\frac{h}{4\pi}\,\vec u_{s,k\jmath},
+S_{\Psi,t,k\jmath}=\varrho\,\frac{1}{4\pi}\,\vec u_{s,k\jmath},
 $$
 
 the divergence of the spin current equals the torque. With the torque written out,
@@ -127,7 +127,7 @@ Why this is the natural condition and not an arbitrary one. A spinning particle'
 In the corpus's letters the Frenkel condition is automatic, and this is the article's central framework claim. The spin element is
 
 $$
-\tilde S_{\Psi}=\varrho\,\frac{h}{4\pi}\,i\vec u_s,
+\tilde S_{\Psi}=\varrho\,\frac{1}{4\pi}\,i\vec u_s,
 \qquad
 \vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural},
 \qquad
@@ -235,7 +235,7 @@ Supplies: the antisymmetric structure of the torque. The spin is antisymmetric i
 
 Does not supply: the connection's equation. $\vec\Omega_{\imath}$ is written and not derived; the equation that determines it is the dynamics of a specific field, and in the Dirac case it is the magnetic coupling that [The Classical Origin of g = 2 in Biquaternionic Form](larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html) writes. The conservation law's source is therefore determined only once $\vec\Omega_{\imath}$ is, which is the article's honest boundary.
 
-Does not supply: the value of the spin. That the spin element carries $\frac{h}{2\pi 2}$ is the corpus's normalisation for a spin-$\tfrac12$ field, quoted from the polar-form article; a different field would carry a different factor, and the algebra does not fix it.
+Does not supply: the value of the spin. That the spin element carries $\frac{1}{4\pi}$ is the corpus's normalisation for a spin-$\tfrac12$ field, quoted from the polar-form article; a different field would carry a different factor, and the algebra does not fix it.
 
 Does not supply: the Thomas precession, which the article mentions and does not derive. A spinning particle accelerated along a curved worldline precesses at a rate reduced by the Thomas factor
 
@@ -289,7 +289,7 @@ The honest limits are three. The connection's equation is not derived here; the 
 | $\vec e_z$ | Frame's third direction, used by the value test |
 | $\beta_{\mathrm{vel}}=\vec v$, $\gamma$ | Velocity and boost factor |
 | $\gamma^{2}/(\gamma+1)$ | Thomas factor |
-| $\frac{h}{2\pi}$ | Planck constant |
+| $\frac{1}{2\pi}$ | Planck constant |
 | $\langle\ \rangle_{\natural}$, $\mathrm{Sc}$ | Quaternionic norm, scalar part |
 | $\mathbb{B}$, $\mathbb{B}_\Phi$, $\mathbb{B}_\Psi$ | The algebra and its two sectors |
 

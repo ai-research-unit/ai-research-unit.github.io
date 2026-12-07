@@ -129,7 +129,7 @@ The pattern is worth naming, because it repeats at every level. One element on t
 The Schrödinger equation is
 
 $$
-i \frac{h}{2\pi} c\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi,
+i\frac{1}{2\pi}c\,\frac{\partial}{\partial r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi,
 \qquad
 \tilde H_{\Psi}=h_t e_t+i\vec h_{\Psi}\in\mathbb{B}_{\Psi},
 \qquad
@@ -138,12 +138,12 @@ $$
 
 with the Hamiltonian an element of the informational sector and the state an element of the full algebra ([The Schrödinger Equation in Biquaternionic Form](the-schrodinger-equation-in-biquaternionic-form.html)). The Hamiltonian is Hermitian, so the evolution operator $\exp(-i\theta_{\mathrm{evo}})$ is unitary in the algebra's own sense, and no Hilbert space is posited for it.
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{h}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
-Dividing by the central unit $i \frac{h}{2\pi} c$ gives a second writing of the same equation,
+Dividing by the central unit $i\frac{1}{2\pi}c$ gives a second writing of the same equation,
 
 $$
-\frac{\partial}{\partial r'_t}\tilde\Xi=\frac{2\pi}{h c}(-i\tilde H_{\Psi})\tilde\Xi,
+\frac{\partial}{\partial r'_t}\tilde\Xi=2\pi(-i\tilde H_{\Psi})\tilde\Xi,
 \qquad
 -i\tilde H_{\Psi}\in\mathbb{B}_{\Phi}.
 $$
@@ -230,7 +230,7 @@ $$
 \qquad
 \tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi},
 \qquad
-\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{h}{4\pi}i\,\vec u_s,
+\tilde S_{\Psi}=\rho_{\mathrm{num}}\frac{1}{4\pi}i\,\vec u_s,
 \qquad
 \vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}.
 $$
@@ -436,8 +436,8 @@ The strongest objection is that this is a reformulation. It is, and the corpus a
 | $\tilde V_{\Phi}=ic\tilde U_{\Psi,\mathrm b}^{-2}$ | Four-velocity, $\tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=-c^{2}$ |
 | $\tilde J_{\Phi}=\rho_{\mathrm{num}}\tilde V_{\Phi}$ | Current |
 | $\vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural}$ | Spin direction |
-| $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{h}{4\pi}i\vec u_s$ | Spin element |
-| $\tilde\Upsilon_{\Phi}=\tilde\nabla_{\Phi}\theta_{\mathrm{pha}}$ | Momentum element: four-momentum divided by $\frac{h}{2\pi}$ |
+| $\tilde S_{\Psi}=\rho_{\mathrm{num}}\tfrac{1}{4\pi}i\vec u_s$ | Spin element |
+| $\tilde\Upsilon_{\Phi}=\tilde\nabla_{\Phi}\theta_{\mathrm{pha}}$ | Momentum element: four-momentum divided by $\frac{1}{2\pi}$ |
 | $\tilde F=i(\vec E+ic\vec B)=i\vec E-c\vec B$ | Field strength element |
 | $\tilde\varsigma_{\Psi}$ | State of the informational sector, positive and of trace one |
 | $\ast$ | Star conjugation |

@@ -45,7 +45,7 @@ $$
 
 the standard statement that the pion mass-squared is the product of the explicit breaking $m_u+m_d$ and the condensate scale.
 
-The numerical check, with $m_\pi=4.5624\times10^{-21}$, $f_\pi=3.0098\times10^{-21}$ and $m_u+m_d=2.2876\times10^{-22}$: the relation defines $B_0=m_\pi^2/(m_u+m_d)=9.0972\times10^{-20}$ and hence $-\langle\bar{q}q\rangle=B_0f_\pi^2=8.2527\times10^{-61}$$, whose cube root is $9.3758\times10^{-21}$.
+The numerical check, with $m_\pi=4.5624\times10^{-21}$, $f_\pi=3.0098\times10^{-21}$ and $m_u+m_d=2.2876\times10^{-22}$: the relation defines $B_0=m_\pi^2/(m_u+m_d)=9.0972\times10^{-20}$ and hence $-\langle\bar{q}q\rangle=B_0f_\pi^2=8.2527\times10^{-61}$, whose cube root is $9.3758\times10^{-21}$.
 
 ### 3. The vector current is a Noether current; the axial one is not
 

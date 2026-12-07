@@ -5,7 +5,7 @@
 
 **Claim.** Because the Klein–Gordon operator $\Box_\Phi-4\pi^2\nu_m^2$ is a central scalar element, every Green's function is a central scalar times $e_t$ — the whole construction is the scalar construction tensored with the identity on the state module — and the framework's genuine contribution is to identify the light cone with the zero-divisor cone and the mass shell with a level set of the biquaternion norm, while the choice among the four kernels remains a physical boundary condition the algebra does not make.
 
-**Symbols:** $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^2/\partial r_t^{\prime 2}$; $\nu_m=mc/h$; $\tilde P_\Phi=i\frac{\omega}{c}e_t+2\pi\vec\nu_\Phi$; $\tilde R_\Phi=ir_t^{\prime}e_t+\vec r$; $\nu_t^{\prime}=\omega/(2\pi c)$; $N=-\omega^2/c^2+|\vec p|^2/(h^2/4\pi^2)$ the wave-number norm; $\Omega_{\vec p}=\sqrt{\vec p^2/(h^2/4\pi^2)+4\pi^2\nu_m^2}$; $r_x^2=-r_t^{\prime 2}+\vec r^2$ the invariant; $\mathrm{H}_{\mathrm{hvs}}$ the step function; $J_1$, $K_1$ the Bessel functions; $G_R$, $G_A$, $G_C$, $G_F$, $G_E$ the retarded, advanced, commutator, Feynman and Euclidean kernels.
+**Symbols:** $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi-\partial^2/\partial r_t^{\prime 2}$; $\nu_m=mc$; $\tilde P_\Phi=i\frac{\omega}{c}e_t+2\pi\vec\nu_\Phi$; $\tilde R_\Phi=ir_t^{\prime}e_t+\vec r$; $\nu_t^{\prime}=\omega/(2\pi c)$; $N=-\omega^2/c^2+|\vec p|^2/(h^2/4\pi^2)$ the wave-number norm; $\Omega_{\vec p}=\sqrt{4\pi^{2}\vec p^{2}+4\pi^2\nu_m^2}$; $r_x^2=-r_t^{\prime 2}+\vec r^2$ the invariant; $\mathrm{H}_{\mathrm{hvs}}$ the step function; $J_1$, $K_1$ the Bessel functions; $G_R$, $G_A$, $G_C$, $G_F$, $G_E$ the retarded, advanced, commutator, Feynman and Euclidean kernels.
 
 ## The Load-Bearing Ideas
 
@@ -13,20 +13,20 @@
 
 On a plane wave the substitution $\partial/\partial r_t^{\prime}\to-i\omega$ and $\partial/\partial R_\imath\to ik_\imath$ gives $\Box_\Phi\mapsto4\pi^2\nu_t^{\prime 2}-4\pi^2\nu_\Phi^2$, so $\Box_\Phi-4\pi^2\nu_m^2\mapsto4\pi^2(\nu_t^{\prime 2}-\nu_\Phi^2-\nu_m^2)$, vanishing precisely on the mass shell $\langle\tilde\Upsilon_\Phi\rangle_\natural=-\nu_m^2$, equivalently $\nu_t^{\prime 2}=\nu_\Phi^2+\nu_m^2$ — the level set of the biquaternion norm at the fixed negative value $-\nu_m^2$, a two-sheeted hyperboloid.
 
-The defining equation is fixed once: $(\Box_\Phi-4\pi^2\nu_m^2)G(\tilde R_\Phi)=-\delta^{(4)}(\tilde R_\Phi)$ with $\delta^{(4)}=\delta(r_t^{\prime})\delta^{(3)}(\vec r)$, the convolution using the physical measure $d^3y\,dr_{t,2}^{\prime}$; and the article works with $\Box_\Phi-4\pi^2\nu_m^2$ and never with $-\Box_\Phi+4\pi^2\nu_m^2$, so the momentum amplitude is $G(\omega,\vec p)=\frac{1}{\vec p^2/(h^2/4\pi^2)+4\pi^2\nu_m^2-\omega^2/c^2}=\frac{1}{N+4\pi^2\nu_m^2}$, with the pole at $N=-4\pi^2\nu_m^2$.
+The defining equation is fixed once: $(\Box_\Phi-4\pi^2\nu_m^2)G(\tilde R_\Phi)=-\delta^{(4)}(\tilde R_\Phi)$ with $\delta^{(4)}=\delta(r_t^{\prime})\delta^{(3)}(\vec r)$, the convolution using the physical measure $d^3y\,dr_{t,2}^{\prime}$; and the article works with $\Box_\Phi-4\pi^2\nu_m^2$ and never with $-\Box_\Phi+4\pi^2\nu_m^2$, so the momentum amplitude is $G(\omega,\vec p)=\frac{1}{4\pi^{2}\vec p^{2}+4\pi^2\nu_m^2-\omega^2/c^2}=\frac{1}{N+4\pi^2\nu_m^2}$, with the pole at $N=-4\pi^2\nu_m^2$.
 
 ### 2. The poles and the four prescriptions
 
-The denominator vanishes at $\omega=\pm\Omega_{\vec p}$, and the on-shell energy $\frac{h}{2\pi}c\Omega_{\vec p}=\sqrt{\vec p^2c^2+m^2c^4}$ is the usual relativistic energy; the four kernels differ only in how the real axis is deformed, and the displacements were checked explicitly with $\delta=\epsilon c/(2\Omega_{\vec p})$. The prescription, denominator and support are as follows.
+The denominator vanishes at $\omega=\pm\Omega_{\vec p}$, and the on-shell energy $\frac{1}{2\pi}c\Omega_{\vec p}=\sqrt{\vec p^2c^2+m^2c^4}$ is the usual relativistic energy; the four kernels differ only in how the real axis is deformed, and the displacements were checked explicitly with $\delta=\epsilon c/(2\Omega_{\vec p})$. The prescription, denominator and support are as follows.
 
 | Prescription | Denominator | Poles | Support |
 | --- | --- | --- | --- |
-| Retarded | $\vec p^2/(h^2/4\pi^2)+\nu_m^2-(\omega+i\epsilon)^2/c^2$ | $\omega=\pm c\Omega_{\vec p}-i\epsilon$ | future cone |
-| Advanced | $\vec p^2/(h^2/4\pi^2)+\nu_m^2-(\omega-i\epsilon)^2/c^2$ | $\omega=\pm c\Omega_{\vec p}+i\epsilon$ | past cone |
-| Feynman | $\vec p^2/(h^2/4\pi^2)+\nu_m^2-\omega^2/c^2-i\epsilon$ | $\omega=+c\Omega_{\vec p}-i\delta$, $\omega=-c\Omega_{\vec p}+i\delta$ | whole space, causal |
+| Retarded | $4\pi^{2}\vec p^{2}+\nu_m^2-(\omega+i\epsilon)^2/c^2$ | $\omega=\pm c\Omega_{\vec p}-i\epsilon$ | future cone |
+| Advanced | $4\pi^{2}\vec p^{2}+\nu_m^2-(\omega-i\epsilon)^2/c^2$ | $\omega=\pm c\Omega_{\vec p}+i\epsilon$ | past cone |
+| Feynman | $4\pi^{2}\vec p^{2}+\nu_m^2-\omega^2/c^2-i\epsilon$ | $\omega=+c\Omega_{\vec p}-i\delta$, $\omega=-c\Omega_{\vec p}+i\delta$ | whole space, causal |
 | Principal value | $\mathrm{P}\frac{1}{\Omega_{\vec p}^2-\omega^2/c^2}$ | on the axis | on the cone |
 
-The frequency integral for the retarded displacement gives $\frac{1}{2\pi}\int d\omega\frac{e^{-i\theta_{\mathrm{pwt}}}}{\vec p^2/(h^2/4\pi^2)+\nu_m^2-(\omega+i\epsilon)^2/c^2}=\mathrm{H}_{\mathrm{hvs}}(r_t^{\prime})c\frac{\sin(\Omega_{\vec p}r_t^{\prime})}{\Omega_{\vec p}}$, and vanishes for $r_t^{\prime}<0$ because the contour closes above — the retarded kernel has support only in the future. For the Feynman displacement both poles contribute and the result, $\frac{ic}{2\Omega_{\vec p}}e^{-i\theta_{\mathrm{prp}}}$, is even in $r_t^{\prime}$.
+The frequency integral for the retarded displacement gives $\frac{1}{2\pi}\int d\omega\frac{e^{-i\theta_{\mathrm{pwt}}}}{4\pi^{2}\vec p^{2}+\nu_m^2-(\omega+i\epsilon)^2/c^2}=\mathrm{H}_{\mathrm{hvs}}(r_t^{\prime})c\frac{\sin(\Omega_{\vec p}r_t^{\prime})}{\Omega_{\vec p}}$, and vanishes for $r_t^{\prime}<0$ because the contour closes above — the retarded kernel has support only in the future. For the Feynman displacement both poles contribute and the result, $\frac{ic}{2\Omega_{\vec p}}e^{-i\theta_{\mathrm{prp}}}$, is even in $r_t^{\prime}$.
 
 ### 3. The retarded kernel in position space
 
@@ -44,7 +44,7 @@ The commutator function is $G_C=G_R-G_A$, normalized so that $[\tilde\Xi(\tilde 
 
 ### 6. The Feynman propagator, the Euclidean kernel, and composition
 
-The Feynman propagator has its poles displaced to opposite sides; for spacelike separations it is the Wick-rotated Euclidean kernel, $G_E(\tilde Q_E)=\int\frac{d^4p_E}{h^4}\frac{e^{ip_E\cdot x_E}}{\vec p_E^2+4\pi^2\nu_m^2}=\frac{2\pi\nu_m}{4\pi^2\sqrt{\rho_E^2}}K_1(2\pi\nu_m\sqrt{\rho_E^2})$ with $\rho_E^2=x_E^2$, which decays exponentially at large spacelike separation with range $\nu_m=mc/h$, the Compton wavelength. Composition: $(\Box_\Phi-4\pi^2\nu_m^2)G_F=-\delta^{(4)}$ and $\int d^3y\,dr_{t,2}^{\prime}G_F(\tilde R_\Phi-\tilde R_{\Phi,2})[-(\Box_\Phi-4\pi^2\nu_m^2)]\delta^{(4)}(\tilde R_{\Phi,2}-\tilde Q_3)=\delta^{(4)}(\tilde R_\Phi-\tilde Q_3)$, the operator acting on the delta and not on a second propagator, so that two propagators with one operator insertion return a single propagator.
+The Feynman propagator has its poles displaced to opposite sides; for spacelike separations it is the Wick-rotated Euclidean kernel, $G_E(\tilde Q_E)=\int d^4p_E\frac{e^{ip_E\cdot x_E}}{\vec p_E^2+4\pi^2\nu_m^2}=\frac{2\pi\nu_m}{4\pi^2\sqrt{\rho_E^2}}K_1(2\pi\nu_m\sqrt{\rho_E^2})$ with $\rho_E^2=x_E^2$, which decays exponentially at large spacelike separation with range $\nu_m=mc$, the Compton wavelength. Composition: $(\Box_\Phi-4\pi^2\nu_m^2)G_F=-\delta^{(4)}$ and $\int d^3y\,dr_{t,2}^{\prime}G_F(\tilde R_\Phi-\tilde R_{\Phi,2})[-(\Box_\Phi-4\pi^2\nu_m^2)]\delta^{(4)}(\tilde R_{\Phi,2}-\tilde Q_3)=\delta^{(4)}(\tilde R_\Phi-\tilde Q_3)$, the operator acting on the delta and not on a second propagator, so that two propagators with one operator insertion return a single propagator.
 
 ### 7. The biquaternion reading
 

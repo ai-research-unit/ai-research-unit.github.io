@@ -19,10 +19,14 @@ Shapes it reads:
   8  hbar         \\hbar or h/2\\pi, which is 1/2\\pi when h is 1
   9  sentence     the convention sentence: exactly once, and only if needed
  10  mixed        a row or display holding both a Planck number and an SI one
+ 11  markup       a `$` parity break in prose, or an inline `$$`: the page
+                  prints its own LaTeX, so no unit count can call it migrated
 
 What it cannot see, and the reader must: a column headed "length in metres"
 whose cells are already numbers, a quantity whose dimension is named nowhere, a
-wrong Planck energy, and whether the prose still makes its claim.
+wrong Planck energy, and whether the prose still makes its claim.  Markup is
+half a render check: a lost brace (`j{:}+`) and a command glued to a capital
+(`16\\piM`) pass shape 11 and fail only KaTeX.
 """
 import json
 import pathlib
@@ -87,7 +91,9 @@ WORD_CTX = [
 BARE_TAIL = re.compile(r"\s*(?:\\,)?\s*(" + UNIT_ALT + r")(?![A-Za-z_^{$=(])")
 HYBRID = re.compile(r"(?<![A-Za-z0-9])(" + UNIT_ALT + r")\s*\$\s*\^\s*\{?\s*[-−]?\d")
 # M_{P} is the Planck mass, a scale name like M_X; the rest are units.
-SYMBOL = re.compile(r"\\ell_\{?P\}?|(?<![A-Za-z\\])(?:l|t|m|E|T|q|p|F|A|B|H)_\{?P\}?|(?<![A-Za-z\\])[A-LN-Z]_\{?\\mathrm\{P\}")
+# S is a unit (siemens) but S_{\mathrm{P}} in this corpus is a spin vector with a
+# polarisation label; the per-Planck letter set stops at R.
+SYMBOL = re.compile(r"\\ell_\{?P\}?|(?<![A-Za-z\\])(?:l|t|m|E|T|q|p|F|A|B|H)_\{?P\}?|(?<![A-Za-z\\])[A-LN-RT-Z]_\{?\\mathrm\{P\}")
 QUOTIENT = re.compile(
     r"(?:\\frac\{[^{}]*\}\{\s*|(?<![A-Za-z0-9])[A-Za-z0-9}\]]*\s*/\s*\(?\s*)"
     r"(?:\\ell_\{?P\}?|(?:l|t|m|E|T|q|p|A|F|B|H)_\{?P\}?)"
@@ -277,7 +283,8 @@ def sweep(path):
     hits = []          # (line, shape, excerpt, hard)
     counts = {k: 0 for k in
               ("token", "bare", "hybrid", "word", "header", "symbol",
-               "quotient", "hbar", "action", "mixed", "angle")}
+               "quotient", "hbar", "action", "mixed", "angle",
+               "markup")}
 
     def add(line, shape, excerpt, hard=True):
         hits.append((line, shape, excerpt.strip()[:160], hard))
@@ -452,11 +459,44 @@ def sweep(path):
                     add(i, "mixed", line, hard=False)
                     break
 
+    # 11. markup: a `$` parity break in prose, or an inline `$$`.
+    #     Both make the renderer swallow a paragraph; neither is a unit, so
+    #     this shape is the file's, not a site's.
+    fence = False
+    display = False
+    for i, line in enumerate(lines, 1):
+        s = line.strip()
+        core = s.lstrip("> ").strip()
+        if s.startswith("```"):
+            fence = not fence
+            continue
+        if fence:
+            continue
+        if display:
+            if core.endswith("$$") or core.count("$$") % 2:
+                display = False
+            continue
+        if core.startswith("$$"):
+            if core.endswith("$$") and len(core) > 4:
+                continue
+            display = True
+            continue
+        # A `$` inside an inline code span is a quotation of the character, not
+        # a delimiter; strip the spans before counting.
+        prose = re.sub(r"`[^`\n]*`", "", line)
+        if "$$" in prose:
+            add(i, "markup", "inline display delimiter | " + s)
+            continue
+        if len(re.findall(r"(?<!\\)\$", prose)) % 2:
+            add(i, "markup", "odd $ in prose | " + s)
+
     # 9. the convention sentence
     present = text.count(SENTENCE)
     # Only a real unit, or a number already written in Planck units, calls for
     # the sentence; a review-level hit is a question, not a dimension.
-    needs = any(h[3] and h[1] != "mixed" for h in hits) or has_quantity(text)
+    # Markup is not a unit: a `$` in the wrong place does not ask for the
+    # convention sentence.
+    needs = any(h[3] and h[1] not in ("mixed", "markup") for h in hits) or has_quantity(text)
     sentence_state = "once" if present == 1 else ("absent" if present == 0 else f"{present}x")
 
     bad_sentence = bool(needs) and present != 1

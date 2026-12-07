@@ -78,7 +78,7 @@ $$
 so the raising and lowering operators of the fundamental module are zero divisors of $\mathbb{B}$. The Casimir is the central element
 
 $$
-\tilde S_{\Psi}^2=\frac{3\,h^{2}}{16\pi^{2}}e_t ,
+\tilde S_{\Psi}^2=\frac{3}{16\pi^{2}}e_t ,
 $$
 
 the value $\frac{1}{4\pi^{2}}\,s\,(s+1)$ with $s=\tfrac12$. The spin eigenstates are the idempotents $\tilde\Pi_{\mathrm{id}}(\pm\vec u)=\tfrac12(e_t\pm i\vec u)$, on which $\sum_{\imath\in\{x,y,z\}} \vec u_{\imath}\tilde S_{\Psi,k}$ has the eigenvalues $\pm\frac{1}{4\pi}$. Under the isomorphism $\mathsf{M}_2$ of the companion articles, $\mathsf{M}_2(e_t)=I_2$, $\mathsf{M}_2(\vec e_{\imath})=-i\sigma_{\imath}$, and $\tilde S_{\Psi,k}$ maps to $\frac{1}{4\pi}\sigma_{\imath}$.
@@ -267,11 +267,11 @@ so the coupled idempotents of the fundamental coupling are the $\pm1$ spectral p
 
 ### The Casimir and the coupling term
 
-The coupling term of the total Casimir can be evaluated in closed form. With $\tilde S_{\Psi,k}^{(1)}\tilde S_{\Psi,k}^{(2)}=\frac{h^{2}}{16\pi^{2}}(i\vec e_{\imath})\otimes(i\vec e_{\imath})=-\frac{h^{2}}{16\pi^{2}}\,\vec e_{\imath}\otimes \vec e_{\imath}$ and no sum over $k$ on the right,
+The coupling term of the total Casimir can be evaluated in closed form. With $\tilde S_{\Psi,k}^{(1)}\tilde S_{\Psi,k}^{(2)}=\frac{1}{16\pi^{2}}(i\vec e_{\imath})\otimes(i\vec e_{\imath})=-\frac{1}{16\pi^{2}}\,\vec e_{\imath}\otimes \vec e_{\imath}$ and no sum over $k$ on the right,
 
 $$
-\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}^{(1)}\tilde S_{\Psi,k}^{(2)}=-\frac{h^{2}}{16\pi^{2}}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\otimes \vec e_{\imath}
-=\frac{h^{2}}{8\pi^{2}}F-\frac{h^{2}}{16\pi^{2}}\,e_t\otimes e_t ,
+\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}^{(1)}\tilde S_{\Psi,k}^{(2)}=-\frac{1}{16\pi^{2}}\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\otimes \vec e_{\imath}
+=\frac{1}{8\pi^{2}}F-\frac{1}{16\pi^{2}}\,e_t\otimes e_t ,
 $$
 
 using $\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\otimes \vec e_{\imath}=e_t\otimes e_t-2F$. The coupling term is therefore a **linear combination of the identity and the exchange operator**, which is the algebraic reason that the exchange operator commutes with the total angular momentum:
@@ -283,11 +283,11 @@ $$
 The total Casimir is
 
 $$
-\tilde S_{\Psi}^2=\frac{3\,h^{2}}{8\pi^{2}}e_t\otimes e_t+2\left(\frac{h^{2}}{8\pi^{2}}F-\frac{h^{2}}{16\pi^{2}}e_t\otimes e_t\right)
+\tilde S_{\Psi}^2=\frac{3}{8\pi^{2}}e_t\otimes e_t+2\left(\frac{1}{8\pi^{2}}F-\frac{1}{16\pi^{2}}e_t\otimes e_t\right)
 =\frac{1}{4\pi^{2}}\left(e_t\otimes e_t+F\right),
 $$
 
-where the central term is the sum of the two one-factor Casimirs, $\frac{3\,h^{2}}{16\pi^{2}}e_t\otimes e_t$ from each factor. Its eigenvalues on the two coupled subspaces follow from the eigenvalues of $F$:
+where the central term is the sum of the two one-factor Casimirs, $\frac{3}{16\pi^{2}}e_t\otimes e_t$ from each factor. Its eigenvalues on the two coupled subspaces follow from the eigenvalues of $F$:
 
 $$
 \tilde S_{\Psi}^2\big|_{s_{\mathrm{tot}}=1}=2\,\frac{1}{4\pi^{2}},\qquad  \tilde S_{\Psi}^2\big|_{s_{\mathrm{tot}}=0}=0 ,
@@ -433,7 +433,7 @@ The article established the following.
 - **The fundamental coupling.** The coupled idempotents are the symmetric and antisymmetric idempotents of the tensor square,
   $$\tilde\Pi_{\mathrm{id,sym}}=\tfrac14\left(3e_t\otimes e_t-\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\otimes \vec e_{\imath}\right),\qquad \tilde\Pi_{\mathrm{id,asym}}=\tfrac14\left(e_t\otimes e_t+\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\otimes \vec e_{\imath}\right),$$
   of traces $3$ and $1$; they are the $\pm1$ spectral projectors of the exchange operator $F=\tfrac12(e_t\otimes e_t-\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\otimes \vec e_{\imath})$, and the total Casimir is $\tilde S_{\Psi}^2=\frac{1}{4\pi^{2}}\,(e_t\otimes e_t+F)=2\,\frac{1}{4\pi^{2}}\,\tilde\Pi_{\mathrm{id,sym}}$.
-- **The coupling term.** $\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}^{(1)}\tilde S_{\Psi,k}^{(2)}=\frac{h^{2}}{8\pi^{2}}F-\frac{h^{2}}{16\pi^{2}}e_t\otimes e_t$, whence $[F,\tilde S_{\Psi,k}]=0$: the exchange operator is central in the coupled rotation algebra, which is why it is simultaneously diagonal with the coupled Casimir.
+- **The coupling term.** $\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}^{(1)}\tilde S_{\Psi,k}^{(2)}=\frac{1}{8\pi^{2}}F-\frac{1}{16\pi^{2}}e_t\otimes e_t$, whence $[F,\tilde S_{\Psi,k}]=0$: the exchange operator is central in the coupled rotation algebra, which is why it is simultaneously diagonal with the coupled Casimir.
 - **The transformation.** The Clebsch–Gordan transformation is the $*$-unitary element $U$ of $\mathbb{B}\otimes\mathbb{B}$ that diagonalises $\tilde S_{\Psi}^2$ and $\tilde S_{\Psi,3}$; it is not a product of one-factor unitaries, since it maps product states to entangled states.
 - **The triplet coupling.** For $1\otimes1$ the coupled states carry $s_{\mathrm{tot}}(s_{\mathrm{tot}}+1)=6,2,0$; the quintet is totally symmetric, the singlet totally antisymmetric, and the triplet antisymmetric in the two vector factors.
 - **Recursions and phase.** The coefficients satisfy the standard raising and lowering recursions, and the phase is fixed by the Condon–Shortley convention, in which the coefficient of the largest $s_{1z}$ is positive.

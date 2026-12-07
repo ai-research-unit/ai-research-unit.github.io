@@ -21,7 +21,7 @@ $$
 \bigl\langle T\,\xi_{\mathrm{fop},1}\cdots\xi_{\mathrm{fop},2m}\bigr\rangle_{t}=\sum_{\text{pairings }\pi}\mathrm{sgn}(\pi)\prod_{(i,j)\in\pi}\bigl\langle T\,\xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j}\bigr\rangle_{t},
 $$
 
-with $\mathrm{sgn}(\pi)=+1$ for bosons; the theorem is proved by induction from the canonical (anti)commutation relations and is cited as standard. Normal ordering is fixed by the two requirements that its vacuum expectation vanish and that $\xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j}={:}\xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j{:}+\mathcal{G}_{ij}e_{t}$ for $n=2$, with linearity — the second equation being the theorem at $n=2$ — and in the one-mode truncation the operation is realized by an element of $\mathbb{B}$: the normal-ordered product is obtained by anticommuting past $\tilde\Pi_{\mathrm{id},-}$, whose idempotent nature makes the result a finite polynomial.
+with $\mathrm{sgn}(\pi)=+1$ for bosons; the theorem is proved by induction from the canonical (anti)commutation relations and is cited as standard. Normal ordering is fixed by the two requirements that its vacuum expectation vanish and that $\xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j}={:}\xi_{\mathrm{fop},i}\xi_{\mathrm{fop},j}{:}+\mathcal{G}_{ij}e_{t}$ for $n=2$, with linearity — the second equation being the theorem at $n=2$ — and in the one-mode truncation the operation is realized by an element of $\mathbb{B}$: the normal-ordered product is obtained by anticommuting past $\tilde\Pi_{\mathrm{id},-}$, whose idempotent nature makes the result a finite polynomial.
 
 ### 2. The mode operators generate a real form of the algebra
 

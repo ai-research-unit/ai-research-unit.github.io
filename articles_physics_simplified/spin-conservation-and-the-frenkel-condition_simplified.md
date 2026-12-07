@@ -48,7 +48,7 @@ Why it is natural and not arbitrary: a spinning particle's spin is an angular mo
 ### 4. Why it is automatic in the algebra
 
 $$
-\tilde S_{\Psi}=\varrho\frac{h}{4\pi}i\vec u_s,\qquad \vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural},\qquad \vec u_s^{2}=-e_t,
+\tilde S_{\Psi}=\varrho\frac{1}{4\pi}i\vec u_s,\qquad \vec u_s=\tilde u_{\mathrm r}\vec e_z\tilde u_{\mathrm r}^{\natural},\qquad \vec u_s^{2}=-e_t,
 $$
 
 with the scalar slot empty, $\mathrm{Sc}(\tilde S_{\Psi})=0$, and the vector slot carrying $i$ times a real direction. A temporal component is precisely a scalar-slot component in the corpus's convention, so the vanishing of the scalar slot *is* the statement that the direction has no part along the time axis. The element carries a vector and the tensor needs a bivector, so the bivector is the dual of the direction with the flow:
@@ -84,7 +84,7 @@ an element whose scalar slot is the energy density and whose vector slot the mom
 ## What the Algebra Does Not Supply
 
 - The connection's equation — $\vec\Omega_{\imath}$ is written and not derived; the equation determining it is the dynamics of a specific field, and in the Dirac case the magnetic coupling; the conservation law's source is determined only once $\vec\Omega_{\imath}$ is, which is the article's honest boundary.
-- The value of the spin — the factor $\frac{h}{2\pi\,2}$ is the corpus's normalisation for a spin-$\tfrac12$ field, quoted; a different field would carry a different factor, and the algebra does not fix it; nor is the gyromagnetic ratio or the spin-orbit coupling supplied.
+- The value of the spin — the factor $\frac{1}{4\pi}$ is the corpus's normalisation for a spin-$\tfrac12$ field, quoted; a different field would carry a different factor, and the algebra does not fix it; nor is the gyromagnetic ratio or the spin-orbit coupling supplied.
 - The Thomas precession — mentioned, not derived: the rate is reduced by $\gamma^{2}/(\gamma+1)$, which tends to $\tfrac12$ at low speed and to $\gamma$ at high speed; evaluated, $0.500\,038$ at $\beta_{\mathrm{vel}}=0.01$, $0.503\,782$ at $0.1$, $0.618\,802$ at $0.5$ and $1.597\,725$ at $0.9$ — a kinematic consequence of composing boosts, written for completeness and not used in the conservation law.
 - The averaging that turns one element's spin into a fluid's polarization — whether the average preserves Frenkel in every frame is open.
 - The spin of any other rung — this is the Dirac rotor's: at the Proca rung the object is the antisymmetric part of $A^{*}_{\imath}A_{\jmath}$ and its conservation is the charged spin-one fluid's; at the matrix rung there is no single spin, the frame's rotation being an internal one — so the Frenkel condition's content is a statement about this carrier only.

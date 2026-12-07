@@ -100,7 +100,7 @@ $$
 
 Here $N$ is the norm of the wave number, $N=-\omega^{2}/c^{2}+\lvert\vec p\rvert^{2}/\frac{1}{4\pi^{2}}$, an inverse length squared, and the propagator's pole sits at $N=-4\pi^{2}\nu_m^{2}$, which is the mass shell. The measure is still written $d^3p$, so the letter $p$ names the momentum it integrates.
 
-The angle is $\theta_{\mathrm{pwp}}=\frac{p\cdot x}{h}=\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r$: a real four-momentum paired with a real position over $\frac{h}{2\pi}$, so the angle is real.
+The angle is $\theta_{\mathrm{pwp}}=2\pi p\cdot x=\omega r'_t-2\pi\vec\nu_\Phi\cdot\vec r$: a real four-momentum paired with a real position over $\frac{1}{2\pi}$, so the angle is real.
 
 The prescription that deforms the real axis is the whole of the difference between the four kernels. With the constants carried the amplitude above reduces at $\nu_m=0$ to $\frac{1}{\vec p^2/\frac{1}{4\pi^{2}}-\omega^2/c^{2}}$, whose contour integral is the exercise's retarded kernel.
 
@@ -114,7 +114,7 @@ $$
 \Omega_{\vec p}=\sqrt{\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}}.
 $$
 
-The on-shell energy is $\frac{h}{2\pi}\,c\,\Omega_{\vec p}=\sqrt{\vec p^{2}c^{2}+m^{2}c^{4}}$, the usual relativistic energy. The two poles sit on the real axis in the distributional sense, and the four standard prescriptions displace them into the complex plane in four ways. Each prescription defines a Green's function with a definite support and a definite interpretation.
+The on-shell energy is $\frac{1}{2\pi}c\,\Omega_{\vec p}=\sqrt{\vec p^{2}c^{2}+m^{2}c^{4}}$, the usual relativistic energy. The two poles sit on the real axis in the distributional sense, and the four standard prescriptions displace them into the complex plane in four ways. Each prescription defines a Green's function with a definite support and a definite interpretation.
 
 | Prescription | Denominator | Poles | Support |
 |---|---|---|---|
@@ -446,13 +446,13 @@ The algebra's contribution is the identification of the singular loci with the b
 | $\mathbb{B}_{\Phi},\mathbb{B}_{\Psi}$ | Material (anti-Hermitian) and informational (Hermitian) sectors |
 | $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ | Centre of $\mathbb{B}$; the scalar field's value space |
 | $\tilde R_\Phi=i r'_t\,e_t+r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ | Material coordinate, $\in\mathbb{B}_{\Phi}$ |
-| $\tilde P_{\Phi}=\frac{h}{2\pi}\,(i\omega/c\,e_t+2\pi\vec\nu_\Phi)$ | Material four-wavevector, $\in\mathbb{B}_{\Phi}$ |
+| $\tilde P_{\Phi}=\frac{1}{2\pi}\,(i\omega/c\,e_t+2\pi\vec\nu_\Phi)$ | Material four-wavevector, $\in\mathbb{B}_{\Phi}$ |
 | $\langle\tilde R_\Phi\rangle_{\natural}=\tilde R_\Phi\tilde{R}_\Phi^{\natural}$ | Biquaternion norm |
 | $\langle\tilde{Q}_1,\tilde{Q}_2\rangle_{*}=\mathrm{Sc}(\tilde{Q}_1\tilde{Q}_2^{*})$ | Hermitian form; real, positive definite |
 | $\tilde{P}_{\Phi,E}=ik_{\mathrm{eu},0}e_t+\vec p\in\mathbb{B}_{\Phi}$ | Euclidean material element; $\langle\tilde{P}_{\Phi,E},\tilde{P}_{\Phi,E}\rangle_{*}=\vec p_E^2$ |
 | $\tilde\nabla_\Phi=e_t\partial/\partial R_t+\sum_{\imath\in\{x,y,z\}} \vec e_{\imath}\partial/\partial R_{\imath}$ | Biquaternionic gradient |
 | $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=\Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | d'Alembertian, series convention |
-| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $2\pi\nu_m=\frac{2\pi mc}{h}$ is the angular mass wave number |
+| $1/(2\pi\nu_m)$ | The mass length, $\frac{1}{2\pi\nu_m}$; its reciprocal $2\pi\nu_m=2\pi mc$ is the angular mass wave number |
 | $\Omega_{\vec p}=\sqrt{\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}}$ | On-shell frequency, an inverse length |
 | $G(\omega,\vec p)=(\vec p^2/\frac{1}{4\pi^{2}}+4\pi^{2}\nu_m^{2}-\omega^2/c^{2})^{-1}$ | Momentum-space kernel, $(\Box_\Phi-4\pi^{2}\nu_m^{2})G=-\delta^{(4)}$ |
 | $G_R,G_A$ | Retarded and advanced Green's functions |
