@@ -112,7 +112,7 @@ The null cone of the biquaternion norm is the zero-divisor cone, and on the mate
 - [Helicity in Biquaternionic Form](helicity-in-biquaternionic-form.html) — the massless momentum as a zero divisor, rank one as factorisability, the little group and the helicity weights.
 - [The Hopf Fibration and the Biquaternion Bundle](../articles_maths/the-hopf-fibration-and-the-biquaternion-bundle.html) — the unit spinors over the sphere, the Hopf map and its winding numbers.
 - [The Fubini–Study Geometry and the Biquaternion Norm](the-fubini-study-geometry-and-the-biquaternion-norm.html) — the metric of the projective line and the transition probability of the pure states.
-- [The Null Four-Momentum: The Cone Derives $c$, the Mass Term Is Added](the-null-four-momentum.html) — the massless shell as the zero-divisor cone and the limits of the derivation.
+- [The Null Four-Momentum: The Cone Derives the Unit Speed, the Mass Term Is Added](the-null-four-momentum.html) — the massless shell as the zero-divisor cone and the limits of the derivation.
 - [Conventions in the Biquaternion Universe](algebra-and-element-conventions.html) — the central imaginary that carries a material element to the informational sector, where the rank-one Hermitian element lives.
 - [The Topology of the Zero-Divisor Cone](../articles_maths/the-topology-of-the-zero-divisor-cone.html) (mathematics) — the Segre embedding, the quadric $\mathbb{P}^1\times\mathbb{P}^1$, the two rulings and the link of the cone as an $S^1$-bundle over the projectivised cone $S^2\times S^2$.
 - [Biquaternion Rotations and Lorentz Transformations](../articles_maths/biquaternion-rotations-and-lorentz-transformations.html) — the Lorentz action on the lightlike directions and the null cone.
