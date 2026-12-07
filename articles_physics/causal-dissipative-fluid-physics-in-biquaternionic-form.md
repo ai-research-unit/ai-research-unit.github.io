@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/causal-dissipative-fluid-physics-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 The first-order theory of [The Local Entropy Current](the-local-entropy-current.html) is not a theory of anything that propagates, and the corrections that make it one are Israel–Stewart's.
@@ -81,7 +83,7 @@ $$
 
 the ratio of the relaxation time to the light-crossing time of the system's size $L$, which plays the role of the Knudsen number for the causal theory. The expansion is in this ratio, so the relaxation equation is a controlled correction while $\mathrm{Kn}_\tau\ll1$ and an uncontrolled model when it is not.
 
-Numbers, so that the statement has a scale. For $\tau_q=3.3356\times10^{-24}\,\mathrm{s}$ and a system of $L=1.0\times10^{-14}\,\mathrm{m}$, the ratio is $0.1$: the relaxation time is a tenth of the crossing time and the expansion is reasonable. For $L=2\times10^{-15}\,\mathrm{m}$ the ratio is $0.5$ and the expansion is marginal; for a system smaller than a few relaxation lengths the causal theory is the only one available and the expansion is not, which is the situation in which the corrections were invented.
+Numbers, so that the statement has a scale. For $\tau_q=2.468\times10^{19}$ and a system of $L=2.468\times10^{20}$, the ratio is $0.1$: the relaxation time is a tenth of the crossing time and the expansion is reasonable. For $L=4.937\times10^{19}$ the ratio is $0.5$ and the expansion is marginal; for a system smaller than a few relaxation lengths the causal theory is the only one available and the expansion is not, which is the situation in which the corrections were invented.
 
 What the ratio does not measure. It does not measure the accuracy of the transport coefficients, and it does not bound the front speed; causality is the separate condition of the next section, and the two conditions are independent. A theory can have a small $\mathrm{Kn}_\tau$ and be acausal if the diffusivity is too large, and a causal one with a large $\mathrm{Kn}_\tau$.
 
@@ -131,18 +133,18 @@ a condition on the relaxation time and not on the diffusivity alone. The article
 
 ### Numbers
 
-The front speed was evaluated at four pairs, and one of them is acausal, which is the point of the table. The diffusivity enters as the length $D_{\mathrm{th}}/c$, in fm, because $\sqrt{D_{\mathrm{th}}/\tau_{q}}$ is a speed only when the diffusivity carries its own length$^{2}$/time.
+The front speed was evaluated at four pairs, and one of them is acausal, which is the point of the table. The diffusivity enters as the length $D_{\mathrm{th}}/c$, because $\sqrt{D_{\mathrm{th}}/\tau_{q}}$ is a speed only when the diffusivity carries its own length$^{2}$/time.
 
-| $D_{\mathrm{th}}/c$ (fm) | $\tau_{q}$ (fm/$c$) | $v_{\mathrm{frt}}$ | verdict |
+| $D_{\mathrm{th}}/c$ | $\tau_{q}$ | $v_{\mathrm{frt}}$ | verdict |
 |---|---|---|---|
-| $0.1$ | $0.5$ | $0.4472$ | causal |
-| $0.2$ | $1.0$ | $0.4472$ | causal |
-| $0.5$ | $0.5$ | $1.0000$ | marginal |
-| $1.0$ | $0.5$ | $1.4142$ | acausal |
+| $2.468\times10^{18}$ | $1.234\times10^{19}$ | $0.4472$ | causal |
+| $4.937\times10^{18}$ | $2.468\times10^{19}$ | $0.4472$ | causal |
+| $1.234\times10^{19}$ | $1.234\times10^{19}$ | $1.0000$ | marginal |
+| $2.468\times10^{19}$ | $1.234\times10^{19}$ | $1.4142$ | acausal |
 
 The third row is the boundary and the fourth is past it, so the condition $D_{\mathrm{th}}\le\tau_q c^{2}$ is not a formality: a physical diffusivity with too short a relaxation time gives a theory whose fastest signal outruns light, and that is exactly the defect the first-order theory has in the limit $\tau_q\to0$.
 
-The dispersion, evaluated twice at $k=2\times10^{15}\,\mathrm{m^{-1}}$. With $D_{\mathrm{th}}/c=2\times10^{-16}\,\mathrm{m}$ and $\tau_{q}=3.3356\times10^{-24}\,\mathrm{s}$ the roots are $\omega=0.741\,620-0.500\,000\,i$ and its conjugate's negative, so the phase speed is $\mathrm{Re}\,\omega/k=0.370\,810\,c$ and the damping rate is $0.500\,000$ per $3.3356\times10^{-24}\,\mathrm{s}$. With $D_{\mathrm{th}}/c=5\times10^{-17}\,\mathrm{m}$ and the same $\tau_q$ the roots are $-0.276\,393\,i$ and $-0.723\,607\,i$, both purely imaginary, so the mode is over-damped and does not propagate at that wave number. The threshold between the two behaviours is $D_{\mathrm{th}}/c=6.25\times10^{-17}\,\mathrm{m}$ at $k=2\times10^{15}\,\mathrm{m^{-1}}$ and $\tau_q=3.3356\times10^{-24}\,\mathrm{s}$, which is $1/(4k^{2}\tau_q)$ and is the discriminant's zero.
+The dispersion, evaluated twice at $k=8.103\times10^{-20}$. With $D_{\mathrm{th}}/c=4.937\times10^{18}$ and $\tau_{q}=2.468\times10^{19}$ the roots are $\omega=0.741\,620-0.500\,000\,i$ and its conjugate's negative, so the phase speed is $\mathrm{Re}\,\omega/k=0.370\,810\,c$ and the damping rate is $0.500\,000$ per $2.468\times10^{19}$. With $D_{\mathrm{th}}/c=1.234\times10^{18}$ and the same $\tau_q$ the roots are $-0.276\,393\,i$ and $-0.723\,607\,i$, both purely imaginary, so the mode is over-damped and does not propagate at that wave number. The threshold between the two behaviours is $D_{\mathrm{th}}/c=1.543\times10^{18}$ at $k=8.103\times10^{-20}$ and $\tau_q=2.468\times10^{19}$, which is $1/(4k^{2}\tau_q)$ and is the discriminant's zero.
 
 What the numbers establish and what they do not. They establish that the relaxation equation has the two regimes and that the front speed is $\sqrt{D_{\mathrm{th}}/\tau_q}$; **they do not establish that a given fluid's coefficients satisfy the causality condition**, which is a statement about the fluid and not about the equation.
 
@@ -156,7 +158,7 @@ v_{\mathrm{frt,sh}}=\sqrt{\frac{\digamma_{\mathrm{vis}}}{m\,\rho_{\mathrm{num}}\
 v_{\mathrm{frt,bk}}=\sqrt{\frac{\zeta}{m\,\rho_{\mathrm{num}}\,\tau_{\Pi}}},
 $$
 
-with the mass $m$ in the denominator, and it is not decoration. A viscosity over a density is a kinematic viscosity only when the density is a *mass* density; $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$ is a number density, as the pressure of [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html) makes plain — $p_{\mathrm{qnt}}\sim(\frac{1}{4\pi^{2}}/m)(\rho_{\mathrm{num}}/L^{2})$ is a pressure only if $\rho_{\mathrm{num}}$ carries $1/\mathrm{length}^{3}$ — so for the scalar-rung fluid of this article, where the scalar bilinear equals the proper density, the mass density is $m\rho_{\mathrm{num}}$ and the kinematic viscosity is $\digamma_{\mathrm{vis}}/(m\rho_{\mathrm{num}})$; for a spinor superposition the mass density is $m\rho_{\mathrm{num}}\cos\theta$ of the Takabayasi article, and the two displays above carry that factor in place of $m\rho_{\mathrm{num}}$. A reader who drops the $m$ gets a front speed in units of $\sqrt{\mathrm{kg}}\,\mathrm{m/s}$ and will not notice it in a table of pure numbers. The heat channel needs no such factor because $D_{\mathrm{th}}=\kappa_{\mathrm{th}}/c_{V}$ is already a diffusivity, the heat capacity being per unit volume.
+with the mass $m$ in the denominator, and it is not decoration. A viscosity over a density is a kinematic viscosity only when the density is a *mass* density; $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$ is a number density, as the pressure of [The Equation of State in Biquaternion Form](the-equation-of-state-in-biquaternion-form.html) makes plain — $p_{\mathrm{qnt}}\sim(\frac{1}{4\pi^{2}}/m)(\rho_{\mathrm{num}}/L^{2})$ is a pressure only if $\rho_{\mathrm{num}}$ carries $1/\mathrm{length}^{3}$ — so for the scalar-rung fluid of this article, where the scalar bilinear equals the proper density, the mass density is $m\rho_{\mathrm{num}}$ and the kinematic viscosity is $\digamma_{\mathrm{vis}}/(m\rho_{\mathrm{num}})$; for a spinor superposition the mass density is $m\rho_{\mathrm{num}}\cos\theta$ of the Takabayasi article, and the two displays above carry that factor in place of $m\rho_{\mathrm{num}}$. A reader who drops the $m$ gets a front speed with the wrong dimensions and will not notice it in a table of pure numbers. The heat channel needs no such factor because $D_{\mathrm{th}}=\kappa_{\mathrm{th}}/c_{V}$ is already a diffusivity, the heat capacity being per unit volume.
 
 So each channel has its own causality condition and the theory is causal only if all three hold. The article writes the three because a single satisfied channel is the commonest way a causal claim is made falsely.
 
@@ -202,7 +204,7 @@ Interpretation, and there is none in this article beyond the transcription. The 
 
 The first-order theory's three algebraic relations make the shear, bulk and heat channels parabolic, so a signal travels unboundedly fast and the equilibrium is unstable against short wavelengths. The Israel–Stewart corrections replace them by three relaxation equations, $\tau_{\Pi}\dot\Pi+\Pi=-\zeta\theta$, $\tau_{\pi}\dot\pi_{k\jmath}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},k\jmath}$ and $\tau_{q}\dot q_{\imath}+q_{\imath}=-\kappa_{\mathrm{th}}\partial_{\imath} T$, with six coefficients instead of three and a system that is second order in time for the fluxes.
 
-The dispersion relation $\omega^{2}+(i/\tau_q)\omega-(D_{\mathrm{th}}/\tau_q)k^{2}=0$ gives two over-damped modes when $D_{\mathrm{th}}k^{2}\tau_q<\tfrac14$ and two propagating ones above it, with the asymptotic front speed $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$. Evaluated: $0.4472\,c$ for $(0.1,0.5)$ and $(0.2,1.0)$, $c$ exactly for $(0.5,0.5)$ and $1.4142\,c$ for $(1.0,0.5)$, so the causality condition $D_{\mathrm{th}}\le\tau_qc^{2}$ is a real constraint. At $k=2\times10^{15}\,\mathrm{m^{-1}}$ with $D_{\mathrm{th}}/c=2\times10^{-16}\,\mathrm{m}$ and $\tau_q=3.3356\times10^{-24}\,\mathrm{s}$ the root is $0.741\,620-0.500\,000\,i$, a phase speed of $0.370\,810\,c$; at $D_{\mathrm{th}}/c=5\times10^{-17}\,\mathrm{m}$ the roots are $-0.276\,393\,i$ and $-0.723\,607\,i$ and the mode is over-damped, with the threshold at $D_{\mathrm{th}}/c=6.25\times10^{-17}\,\mathrm{m}$.
+The dispersion relation $\omega^{2}+(i/\tau_q)\omega-(D_{\mathrm{th}}/\tau_q)k^{2}=0$ gives two over-damped modes when $D_{\mathrm{th}}k^{2}\tau_q<\tfrac14$ and two propagating ones above it, with the asymptotic front speed $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$. Evaluated: $0.4472\,c$ for $(2.468\times10^{18},1.234\times10^{19})$ and $(4.937\times10^{18},2.468\times10^{19})$, $c$ exactly for $(1.234\times10^{19},1.234\times10^{19})$ and $1.4142\,c$ for $(2.468\times10^{19},1.234\times10^{19})$, so the causality condition $D_{\mathrm{th}}\le\tau_qc^{2}$ is a real constraint. At $k=8.103\times10^{-20}$ with $D_{\mathrm{th}}/c=4.937\times10^{18}$ and $\tau_q=2.468\times10^{19}$ the root is $0.741\,620-0.500\,000\,i$, a phase speed of $0.370\,810\,c$; at $D_{\mathrm{th}}/c=1.234\times10^{18}$ the roots are $-0.276\,393\,i$ and $-0.723\,607\,i$ and the mode is over-damped, with the threshold at $D_{\mathrm{th}}/c=1.543\times10^{18}$.
 
 The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mathrm{fl}}=\Pi^{2}/(2\zeta\tau_{\Pi})+\pi_{k\jmath}\pi_{k\jmath}/(4\digamma_{\mathrm{vis}}\tau_{\pi})+q_{\imath}q_{\imath}/(2\kappa_{\mathrm{th}}\tau_{q})$, is positive definite — evaluated once at $\Pi=0.05$, $\pi=0.1$, $q=0.02$ with $\zeta=0.1$, $\digamma_{\mathrm{vis}}=0.2$, $\kappa_{\mathrm{th}}=0.05$ and all three relaxation times $1$, $1$ and $0.5$, the three terms are $0.012\,500$, $0.012\,500$ and $0.008\,000$ for a total of $0.033\,000$. The form is real by the Hermiticity declaration of [The Local Entropy Current](the-local-entropy-current.html), which this article inherits and does not repeat.
 
@@ -236,7 +238,7 @@ The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mat
 | $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$ | Proper density, a number density per unit volume |
 | $m$ | Mass of the field's quantum, so that $m\rho_{\mathrm{num}}$ is the mass density |
 | $T$, $\beta$ | Temperature, imaginary-time circumference |
-| $c$, $\frac{h}{2\pi}$ | Speed of light, Planck constant |
+| $c$ | Speed of light |
 | $e_t$ | Unit temporal direction |
 | $\gamma$ | Boost factor of the flow |
 | $\vec\beta_{\mathrm{vel}}=\vec v$ | Dimensionless velocity of the flow |
