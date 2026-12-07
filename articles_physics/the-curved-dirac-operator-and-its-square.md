@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-curved-dirac-operator-and-its-square_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 ## Introduction
 
 The curved Dirac equation is the one place in the curved-space programme where a calculation produces a number that can be checked against an independent derivation. The operator itself is short,
@@ -31,7 +33,7 @@ The square is the square of a basis operator, not of an algebra element. Squarin
 
 The equation is written on a background. It contains the frame and the connection and determines neither. There is no action here, no variation, and no Einstein equation.
 
-The conventions are inherited. $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^{2}=-e_t$, $\vec e_x\vec e_y=\vec e_z$; $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ are the anti-Hermitian and Hermitian subspaces under the star $^{*}$, which conjugates coefficients and negates vectors; ${}^{\natural}$ keeps the scalar and negates the vectors and is complex-linear; $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ and $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{\natural})$; $SU(2)$ is $\{\tilde U:\tilde U\tilde U^{\natural}=e_t\}$. The coordinates are $x_{\imath}=(r'_t,r_x,r_y,r_z)$, all four in metres, and $Q_t=i q'_t$.
+The conventions are inherited. $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$ with basis $e_t,\vec e_x,\vec e_y,\vec e_z$, $\vec e_{\imath}^{2}=-e_t$, $\vec e_x\vec e_y=\vec e_z$; $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ are the anti-Hermitian and Hermitian subspaces under the star $^{*}$, which conjugates coefficients and negates vectors; ${}^{\natural}$ keeps the scalar and negates the vectors and is complex-linear; $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ and $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}(\tilde Q_1\tilde Q_2^{\natural})$; $SU(2)$ is $\{\tilde U:\tilde U\tilde U^{\natural}=e_t\}$. The coordinates are $x_{\imath}=(r'_t,r_x,r_y,r_z)$, all four in the frame's length, and $Q_t=i q'_t$.
 
 ## The Two Derivatives, and Why They Are Different Objects
 
@@ -257,7 +259,7 @@ Minimal electromagnetic coupling adds a field-strength–spin term with the same
 | $D_{\imath}\tilde\Xi=\partial_{\imath}\tilde\Xi+\vec\Gamma_{\imath}\tilde\Xi$ | one-sided covariant derivative of the field |
 | $D_{\imath}\tilde Q=\partial_{\imath}\tilde Q+\vec\Gamma_{\imath}\tilde Q+\tilde Q\vec\Gamma_{\imath}^{*}$ | two-sided covariant derivative of a vector |
 | $\tilde F_{\imath} D_{\imath}$ | the curved Dirac operator |
-| $1/(2\pi\nu_m)=\frac{h}{2\pi mc}$ | mass length |
+| $1/(2\pi\,\nu_m)=\frac{1}{2\pi\,mc}$ | mass length |
 | $\Box_{g,\Phi}=\sum_{\imath,\jmath}G_{\imath\jmath}\nabla_{\imath}\nabla_{\jmath}$ | Laplace–Beltrami operator; $\vec\nabla_\Phi^{*}\vec\nabla_\Phi=-\Box_{g,\Phi}$ |
 | $\mathrm{Ric}$ | scalar curvature of the Gram metric |
 | $(\tilde F_{\imath} D_{\imath})^2=-\Box_{g,\Phi}+\tfrac14\mathrm{Ric}$ | Lichnerowicz square, taken on the basis operator |

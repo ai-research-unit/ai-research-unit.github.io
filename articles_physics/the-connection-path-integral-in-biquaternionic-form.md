@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-connection-path-integral-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 ## Introduction
 
 The functional integral is the series' general apparatus for the quantum theory of a field, and its general properties — the sum over field configurations weighted by $\exp(i\theta_{\mathrm{act}})$, the generating functional, the effective action — are treated in the subcategory devoted to them and are not repeated here. The present article does one thing: it specializes the functional integral to the **connection**. That specialization is not a matter of substituting one field for another, because the connection's functional integral is ill-defined as it stands. The action is invariant along orbits, the integrand is constant along those orbits, and the integral therefore contains an infinite factor — the volume of the symmetry group — for every orbit. Making the connection path integral finite is the work of the Faddeev–Popov construction, and it is that construction, in the biquaternion framework, that this article develops.
@@ -31,7 +33,7 @@ S[\tilde{A}_{\Phi}] = \int d^4r\left(-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmat
 = -\tfrac12\int d^4r\;\mathrm{Re}\,\mathrm{Sc}\!\left(\tilde{F}\tilde{F}^{\natural}\right),
 $$
 
-the second form being the bilinear writing of the companion article. The constants are carried. Every exponent is written $\frac{2\pi i}{h}S[\tilde{A}_{\Phi}]$, the action in $\mathrm{J\,s}$ divided by $\frac{h}{2\pi}$, so the exponent is a pure number without any unit being set to one; the coupling $\kappa=\frac{2\pi ϙ}{h}$ stands in the covariant derivative, and no charge is absorbed into the connection. The action depends on $\tilde{A}_{\Phi}$ only through $\tilde{F}$, and $\tilde{F}$ is invariant under the local transformation
+the second form being the bilinear writing of the companion article. The constants are carried. Every exponent is written $2\pi\,i\,S[\tilde{A}_{\Phi}]$, the action a pure number in these units, so the exponent is a pure number with $h=1$; the coupling $\kappa=2\pi\,ϙ$ stands in the covariant derivative, and no charge is absorbed into the connection. The action depends on $\tilde{A}_{\Phi}$ only through $\tilde{F}$, and $\tilde{F}$ is invariant under the local transformation
 
 $$
 \tilde{A}_{\Phi}\;\longmapsto\;\tilde{A}_{\Phi}^{\Gamma}=\tilde{A}_{\Phi}-\tilde\nabla_\Phi\Gamma,

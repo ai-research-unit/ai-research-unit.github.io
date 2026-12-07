@@ -1455,3 +1455,9 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | a report quotes hard, and says so | the reports' first drafts quoted the sweep's `TOTAL` row, a shape-sum including review; the table's numbers are hard. `length-contraction` is 15 hard rows and 20 unit sites, `the-relativistic-exchange…` 9 and 20. The pair header now names both |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
+
+## Instrument note: the hyphen (recorded with `the-curved-dirac-operator-and-its-square`)
+
+`in seconds` fired on "in second-hand accounts". The `WORD_CTX` patterns now close a unit word on a hyphen as well as on
+a letter, `(?!-?[A-Za-z])`, so compounds (`second-hand`, `metre-stick`) are prose and the prepositions, counts and
+numerals still license the unit reading. The corpus prints no compound unit adjectives, so no legitimate site is lost.

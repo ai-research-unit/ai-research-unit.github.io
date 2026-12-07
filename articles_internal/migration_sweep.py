@@ -64,13 +64,16 @@ WORD_UNAMB = (
 )
 # "a second" is the ordinal as often as the unit: only a number or a
 # preposition licenses it as a unit.
+# A hyphen closes a unit word's licence: "in second-hand accounts" is prose,
+# "a 10-metre rod" is not a quantity statement either.  The corpus does not
+# print compound unit adjectives, so the hyphen is read as a word boundary.
 WORD_CTX = [
-    re.compile(r"\b(?:in|per|into|from|expressed in|measured in)\s+" + WORD_SAFE + r"(?![A-Za-z])", re.I),
-    re.compile(r"\b(?:in|per)\s+" + WORD_SEC + r"(?![A-Za-z])", re.I),
+    re.compile(r"\b(?:in|per|into|from|expressed in|measured in)\s+" + WORD_SAFE + r"(?!-?[A-Za-z])", re.I),
+    re.compile(r"\b(?:in|per)\s+" + WORD_SEC + r"(?!-?[A-Za-z])", re.I),
     re.compile(r"\b(a|an|one|two|three|four|five|six|seven|eight|nine|ten|"
-               r"few|several|many)\s+(" + WORD_SAFE + r")(?![A-Za-z])", re.I),
+               r"few|several|many)\s+(" + WORD_SAFE + r")(?!-?[A-Za-z])", re.I),
     re.compile(r"\b\d[\d.,]*\s*(?:\\times\s*10\^\{?-?\d+\}?)?\s*(?:" + WORD_SAFE +
-               r"|" + WORD_SEC + r")(?![A-Za-z])", re.I),
+               r"|" + WORD_SEC + r")(?!-?[A-Za-z])", re.I),
     re.compile(r"\b" + WORD_UNAMB + r"(?![A-Za-z])", re.I),
     # A unit symbol in prose: "5 GeV", "at a GeV".  The eV family and the few
     # unambiguous length symbols only; a bare "g" or "T" would be a letter.

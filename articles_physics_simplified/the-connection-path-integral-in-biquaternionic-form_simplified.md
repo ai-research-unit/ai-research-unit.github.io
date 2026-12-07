@@ -16,7 +16,7 @@ Z=\int\mathcal{D}\tilde A_{\Phi}\exp(i\theta_{\mathrm{act}}),\qquad
 S[\tilde A_{\Phi}]=\int d^{4}r\Bigl(-\tfrac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\Bigr)=-\tfrac12\int d^{4}r\,\mathrm{Re}\,\mathrm{Sc}\bigl(\tilde F\tilde F^{\natural}\bigr),
 $$
 
-with every exponent written $\frac{2\pi i}{h}S$ so that it is a pure number, the coupling $\kappa=\frac{2\pi Q}{h}$ sitting in the covariant derivative and no charge absorbed into the connection. The action depends on $\tilde A_{\Phi}$ only through $\tilde F$, invariant under $\tilde A_{\Phi}\mapsto\tilde A_{\Phi}^{\Gamma}=\tilde A_{\Phi}-\tilde\nabla_{\Phi}\Gamma$, and the measure is invariant too since the transformation is a unit-Jacobian shift: $\mathcal{D}\tilde A_{\Phi}^{\Gamma}=\mathcal{D}\tilde A_{\Phi}$. Hence the integrand is constant on each orbit and
+with every exponent written $2\pi\,i\,S$ so that it is a pure number with $h=1$, the coupling $\kappa=2\pi\,Q$ sitting in the covariant derivative and no charge absorbed into the connection. The action depends on $\tilde A_{\Phi}$ only through $\tilde F$, invariant under $\tilde A_{\Phi}\mapsto\tilde A_{\Phi}^{\Gamma}=\tilde A_{\Phi}-\tilde\nabla_{\Phi}\Gamma$, and the measure is invariant too since the transformation is a unit-Jacobian shift: $\mathcal{D}\tilde A_{\Phi}^{\Gamma}=\mathcal{D}\tilde A_{\Phi}$. Hence the integrand is constant on each orbit and
 
 $$
 Z=\mathrm{Vol}(\mathcal{G})\times\int_{\text{orbits}}\mathcal{D}\tilde A_{\Phi,\mathrm{rep}}\exp(i\theta_{\mathrm{act}}),
