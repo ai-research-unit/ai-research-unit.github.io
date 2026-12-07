@@ -186,23 +186,25 @@ Why the ambiguity cannot be argued away. Three arguments are available and two f
 
 ## The Two Numbers That Set the Scale
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 The coupling is never isolated, and the reason is a ratio. For two protons,
 
 $$
-\frac{Gm_{p}^{2}}{e^{2}/(4\pi\epsilon_{0})}=8.1\times10^{-37},
+\frac{m_{p}^{2}}{e^{2}}=8.1\times10^{-37},
 \qquad
-\left(\frac{m_{p}}{M_{\mathrm{Pl}}}\right)^{2}=5.9\times10^{-39},
+m_{p}^{2}=9.39\times10^{-40},
 $$
 
 so at the energy of a single particle the gravitational contribution to any process is smaller than the electromagnetic one by thirty-six orders of magnitude. This is not a statement that the coupling is unmeasured; it is a statement that it is only ever measured in bulk. The measurements of the previous section are all of the aggregate, and the aggregate is where the coupling is visible.
 
-The vacuum energy is where the substitution visibly fails. The scalar potential's minimum contributes $\langle V\rangle$ to $\Theta$ and therefore to $\Lambda$, and the zero-point sums contribute $\pi\Lambda_{\mathrm{cut}}^{4}/(2h^{3}c^{3})$ per bosonic degree of freedom. Against the measured $\rho_{\Lambda}c^{2}=2.54\times10^{-47}\ \mathrm{GeV^{4}}$:
+The vacuum energy is where the substitution visibly fails. The scalar potential's minimum contributes $\langle V\rangle$ to $\Theta$ and therefore to $\Lambda$, and the zero-point sums contribute $\pi\Lambda_{\mathrm{cut}}^{4}/2$ per bosonic degree of freedom. Against the measured $\rho_{\Lambda}=2.896\times10^{-125}$:
 
 | cutoff | excess |
 | --- | --- |
-| Planck, $1.2\times10^{19}\ \mathrm{GeV}$ | $5.5\times10^{120}$ |
-| electroweak, $246\ \mathrm{GeV}$ | $9.1\times10^{53}$ |
-| QCD, $0.2\ \mathrm{GeV}$ | $4.0\times10^{41}$ |
+| Planck, $0.3921$ | $5.5\times10^{120}$ |
+| electroweak, $8.038\times10^{-18}$ | $9.1\times10^{53}$ |
+| QCD, $6.535\times10^{-21}$ | $4.0\times10^{41}$ |
 
 Three cutoffs and three answers, none of them acceptable. The dependence on the cutoff is the point: the substitution "put the Standard Model Lagrangian into the Einstein–Hilbert action" has no cutoff-free meaning for the vacuum, and this is the one place where a measurement contradicts the prescription rather than merely failing to test it. *Power Counting on a Frame* records the same fact from the other side: the cosmological constant is entry one of thirteen and is measured with no explanation.
 
