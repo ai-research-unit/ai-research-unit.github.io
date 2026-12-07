@@ -2230,6 +2230,42 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
+### The state now — 2026-12-06, evening
+
+Three numbers, and the third is the reason this section exists.
+
+| instrument | reading | what it sees |
+|---|---|---|
+| `migration_sweep.py --all` | 2 227 files, **37 failing**, 1 188 hard hits, 584 carrying the sentence | the unit shapes and the action constant |
+| `migration_c_scan.py --all` | 799 open files, **2 355 working sites**, 2 905 names | the letter $c$, which the sweep cannot see at all |
+| `check_redirects()` | 36 entries, **0 dead targets, 0 live sources** | the stubs the build publishes |
+
+The sweep did not move when the `the-complete-action-of-a-model…` pair was migrated, because that pair was already
+clean of unit tokens and of the action constant: its 91 letters were all the letter $c$, and the sweep has no shape
+that recognises $c$ as a constant. **The c queue is invisible to the instrument the rest of this note is measured
+with**, which is exactly why eight agents could report success on it while the letter stood.
+
+**What is left, in the order a session should take it.**
+
+1. **`the-three-wavenumbers-of-a-particle` pair** (141 + 30). Not a $c$ page alone: its text converts with
+   $h\,c=1.239\,842\times10^{3}\ \mathrm{eV\,nm}$ and $c\tau=7.80\ \mathrm{cm}$, so it is a $c$ page and a unit-shape page
+   and the pair is done when both passes are done in one hand. The largest single item in either queue.
+2. **The 58 open files holding ten or more working $c$'s** (1 125 sites), in descending order:
+   `the-action-from-the-density-on-a-frame…` (34), `the-density-that-does-not-know-h…` (29),
+   `the-renormalization-group-in-biquaternionic-form` (27), `covariant-qubit-channels` (27), and the rest of the block.
+3. **`vacuum-value-normalization…` (65) stays blocked on §*D6***: it is the page that prescribes the opposite
+   convention, and it is resolved by a header sentence or by archiving, never by converting its displays.
+4. **Queue 1, the 31 internal pages with a unit shape** — mechanical, and the whole of the 37 sweep failures except
+   six subject pairs.
+5. **Queue 4 (the action constant) and queue 5 (six subject files)** — decisions, then edits; queue 6 (five files,
+   41 of 124 brace sites) waits on queue 5.
+6. **The 89 provenance lines in `internal-summaries-physics/`** that still name a renamed source (§*D7*), and the
+   446 light $c$ files (one to nine sites each) and 295 zero-work files (one sentence each).
+
+**The honest reading of 37 failing files.** 31 are internal pages whose unit shapes are still in place and whose
+migration is mechanical; six are the subject pairs that need a decision about what the page is *for* before its
+displays can be rewritten. None of the 37 is the $c$ queue, and the $c$ queue is 799 files.
+
 ### A. Physics, a unit shape and no $\hbar$ — 43 pairs, 1 481 sites, and the 17-site pair is the floor
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
@@ -2488,8 +2524,8 @@ the page gives it, printing the evidence line that justifies the role.
 
 | role | files | letters | of which names | work | $c^{2}$ | $/c$ | what the role means |
 |---|---|---|---|---|---|---|---|
-| **open** | 804 | 5 356 | 2 905 | **2 451** | 167 | 94 | no declaration on the page: read it |
-| medium | 135 | 3 867 | 171 | 0 | 547 | 537 | the page declares $c=1/\sqrt{\epsilon\mu}$, $c_0=1$: the letter is the ratio, and it stays |
+| **open** | 799 | 5 260 | 2 905 | **2 355** | 154 | 85 | no declaration on the page: read it |
+| medium | 140 | 3 963 | 171 | 0 | 560 | 546 | the page declares $c=1/\sqrt{\epsilon\mu}$, $c_0=1$: the letter is the ratio, and it stays |
 | ghost | 58 | 834 | 461 | 0 | 19 | 18 | Faddeev–Popov, $\bar c$; not a speed |
 | field | 45 | 241 | 67 | 0 | 48 | 3 | the "$\,$above $mc$" family, $c$ a potential amplitude |
 | name | 8 | 115 | 16 | 99 | 6 | 0 | $c=\cos(\theta/2)$: the page is a rotation |
@@ -2499,8 +2535,8 @@ sessions carried as the queue: 547 of them, in pages that define $c$ as $1/\sqrt
 therefore already print a dimensionless ratio. And **names outnumber the letter itself in the open row**: 2 905 of
 5 356.
 
-The work concentrates. Of the 804 open files, **62 hold ten or more working $c$'s and 1 219 of the 2 451 sites**;
-447 hold between one and nine; **295 hold none once the names are removed**. A session that opens the 62 in
+The work concentrates. Of the 799 open files, **58 hold ten or more working $c$'s and 1 125 of the 2 355 sites**;
+446 hold between one and nine; **295 hold none once the names are removed**. A session that opens the 62 in
 descending order is opening the queue; the 447 are a read each, and most are one sentence.
 
 **Four traps, each found by opening a page, each of a kind no count can see.**
@@ -2528,10 +2564,27 @@ and $c\tau=7.80\ \mathrm{cm}$. Converting $\nu_m=m\,c/h$ to $\nu_m=m/h$ while le
 page asserting an SI value for a constant it has just removed. It is a $c$ page **and** a unit-shape page, and the
 pair is done when both passes are done in one hand.
 
-**The order this leaves.** `the-three-wavenumbers` pair (both passes), `the-complete-action-of-a-model…` pair (61 +
-30, the $h$ subject page), `the-electro-gravimagnetic-field-and-the-magnetic-charge-mass-hypothesis` (43),
-`the-action-from-the-density-on-a-frame…` (34), `the-renormalization-group-in-biquaternionic-form` (27),
-`covariant-qubit-channels` (27). The 295 zero-work files need one sentence each and no arithmetic.
+**One correction to the census itself, and it is the same lesson.** The $\frac{1}{\sqrt{\epsilon\mu}}$ spelling of
+the medium's speed was not in the detector, so
+`the-electro-gravimagnetic-field-and-the-magnetic-charge-mass-hypothesis` — a page that declares the medium in its
+third line and then uses the letter as the ratio for 43 sites — was ranked third in the queue. It is medium, not
+open. The detector now reads the `\frac{1}{}` form as well; the table above is re-run with it, and the ranking moved
+by five files.
+
+**What the pair looks like when it is done.** `the-complete-action-of-a-model…` (61 + 30) is the first of the two
+constant-carrying pages closed, and it closed by deleting the conversion rather than by rewriting it. The page's
+subject is the measure, so the letter was in the display, in the dimension chain, in the table of four pieces, in
+the five-check row, in the summary and in the notation table — every place a conversion can be *named*. With the
+unit speed at one, $r'_{t}=t'$ and the older writing's $d^{4}x$ and the material $d^{4}r_{\Phi}$ are one measure;
+$S=\int d^{4}r_{\Phi}\,\mathcal L$ with no factor in front; $[S]=ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2}$, which is an
+action times a velocity and the velocity is one, so the count still closes at $ML^{2}T^{-1}=1$. The two-constants
+section became *both of them one*, and the coefficient that read $mc$ is the mass, while $g\sqrt{c/(2\pi)}$ is
+$g/\sqrt{2\pi}$ — the $2\pi$ survives because the constant here is $h$ and not its reduced form. Five table rows and
+notation entries were deleted, not replaced: a conversion at one has no row.
+
+**The order this leaves.** `the-three-wavenumbers` pair (both passes, 141 + 30), `the-action-from-the-density-on-a-frame…`
+(34), `the-renormalization-group-in-biquaternionic-form` (27), `covariant-qubit-channels` (27), `the-density-that-does-not-know-h…`
+(29), and then the 58-file block. The 295 zero-work files need one sentence each and no arithmetic.
 
 ### D6. One internal page prescribes the opposite, and it is a blocker
 
@@ -2552,6 +2605,41 @@ should run past this file until it is resolved.** The two honest resolutions:
 
 What must not happen is the third option, which is what an automated pass would do: convert its displays to $c=1$
 and leave the six rules standing, so that the page contradicts itself in every paragraph.
+
+### D7. The redirect table: what was fabricated, and the check that closes it
+
+`AI_do_not_build.py` carries a `REDIRECTS` table — retired slug to live slug — and `prune_orphans()` treats every
+stub it writes as a published page, so nothing in the build could ever notice that a stub pointed nowhere. Eleven
+entries did. One hand edit had repointed them at pages that *exist* rather than at the pages their article became,
+which is a 404 wearing a move's clothing.
+
+The eleven split three ways when traced to the commit that deleted `the-large-coupling-corner-*` and its siblings:
+
+- **eight are genuine renames** and are kept — the destination had itself been renamed later, so the table needed the
+  new name: sixteen Weyl fields to eight, the one-matrix Yukawa sector to the one-number one, the tree-diagram ladder,
+  `integrating-out-matching…`, the Gaussian-to-amputated diagram expansion, and
+  `which-terms-survive-and-what-invariance-cannot-decide…`;
+- **two are articles that were cut, not renamed.** `strong-field-the-non-perturbative-corner` and
+  `strong-field-above-m-c-an-empty-corner-…` were made to point at `a-bound-is-not-an-error-bar…` and
+  `the-large-coupling-action…`: different subjects, and the stub told the reader the page had moved there. Both
+  entries are **deleted**, so the URL 404s honestly;
+- **one was the wrong successor.** `the-limits-of-the-expansion…` pointed at `integrating-out-matching…` by adjacency;
+  its content is `the-lagrangian-method-from-a-truncated-effective-lagrangian-to-the-feynman-diagram`. Corrected.
+
+`check_redirects()` now runs at the start of `main()` and of `write_redirects()` and stops the build, naming every
+offending entry, when a target has no source or when a source still exists (a stub that would shadow a live page).
+That is the whole repair: a table of 36 entries, 0 dead targets, 0 live sources, and a build that refuses the next
+one.
+
+**The links the repair exposed.** Two classes of stale slug live in the corpus itself:
+
+| class | occurrences | what they are | decision |
+|---|---|---|---|
+| `articles_internal/internal-summaries-physics/` provenance lines | 89 | "Source. `articles_physics/<old>.md`" for articles renamed since | a read each; six safe spellings fixed (SO(4), $k_B$, SU(2), $E(2)$, the modular Hamiltonian), the rest need the page's subject |
+| `articles_internal/audits/` and `archives/` | 98 | deliberate records of old names and old slugs | **left alone**: an audit that rewrites its own evidence is not an audit |
+
+The redirect table and these two classes are one lesson: a slug is a name, a name is a claim about identity, and
+nothing in the build checks the claim.
 
 ### E. The constant is the claim — no exemption, the constant is $1$
 

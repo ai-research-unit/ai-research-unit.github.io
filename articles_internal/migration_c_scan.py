@@ -55,7 +55,7 @@ MATH = re.compile(r"\$\$(.+?)\$\$|\$([^$]+)\$", re.S)
 # vacuum anchor is c_0 = 1 and c = c_0 in vacuum; a page that says so has its c
 # as the ratio c/c_0 and needs no edit.
 MEDIUM = re.compile(
-    r"1\s*/\s*\\sqrt\{\s*\\epsilon\s*\\mu\s*\}"
+    r"(?:\\frac\{\s*1\s*\}|1)\s*\{?\s*/?\s*\}?\s*\\sqrt\{\s*\\epsilon\s*\\mu\s*\}"
     r"|speed of light in the medium"
     r"|in the medium"
     r"|c\s*=\s*c_0"

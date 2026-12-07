@@ -12,18 +12,18 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 **The answer.**
 
 $$
-\boxed{\;S\equiv\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L,\qquad [S]=\text{action}=[h]=ML^{2}T^{-1}=1\;}
+\boxed{\;S\equiv\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L,\qquad [S]=\text{action}=[h]=ML^{2}T^{-1}=1\;}
 $$
 
-Three statements, and the article is their explanation. The integral is linear, so every count of the density survives it: the terms, the vertices, the spin blocks, the folded row groups and the parameters are counts of the integrand, and not one of them is a count of the integration. The dimension is fixed twice over — by the density, which is an energy per volume, and by the measure, which is four lengths with the conversion $1/c$ beside them — so the product carries the dimension of $h$, which is one, and the number $2\pi S$ is a pure number. And the integral is not a convenience: the functional, the variational principle, the phase and the boundary data exist only after it, and the density has none of them.
+Three statements, and the article is their explanation. The integral is linear, so every count of the density survives it: the terms, the vertices, the spin blocks, the folded row groups and the parameters are counts of the integrand, and not one of them is a count of the integration. The dimension is fixed twice over — by the density, which is an energy per volume, and by the measure, which is four lengths — so the product carries the dimension of $h$, which is one, and the number $2\pi S$ is a pure number. And the integral is not a convenience: the functional, the variational principle, the phase and the boundary data exist only after it, and the density has none of them.
 
-**Where the result sits.** The action written here is the general one. It becomes $S_{\mathrm{SM}}$ when the density is the Standard-Model one and $S_{\mathrm{PM}}$ when it is the primordial one, and the two model articles are instances of this article and not rivals to it: each writes its own rows, states its own count, and takes the measure, the conversion, the dimension and the recipe from here.
+**Where the result sits.** The action written here is the general one. It becomes $S_{\mathrm{SM}}$ when the density is the Standard-Model one and $S_{\mathrm{PM}}$ when it is the primordial one, and the two model articles are instances of this article and not rivals to it: each writes its own rows, states its own count, and takes the measure, the dimension and the recipe from here.
 
 What this article does not do. It does not choose a model: the four declarations, the filters and the closure count belong to the articles named in §*Conventions*, and this article begins after them with one density in hand. It does not add gravity: the measure is $d^{4}r_{\Phi}$ and not $\sqrt{|g|}\,d^{4}r_{\Phi}$, and the frame version — the same integral with $\sqrt{|g|}$ and the boundary it forces — is [The Action From the Density on a Frame: The Measure, the Boundary and the Dimension](the-action-from-the-density-on-a-frame-the-measure-the-boundary-and-the-dimension.html), of which the four model instances are [with the Standard Model](minimal-coupling-and-the-total-action-with-the-standard-model.html) and [with the Primordial Model](minimal-coupling-and-the-total-action-with-the-primordial-model.html), each with a [Standard Model](minimal-coupling-at-one-loop-the-standard-model-on-a-frame-the-running-vacuum-and-the-trace.html) and a [Primordial Model](minimal-coupling-at-one-loop-the-primordial-model-on-a-frame-the-curvature-potential-and-the-vacuum-energy.html) one-loop companion. And it does not quantise: the path integral is named only to say what the dimension is for.
 
 ## Conventions
 
-**Units.** Every quantity is a dimensionless ratio in the Original Planck Units, so $c=1$, $h=1$ and the action is a pure number. Time, length and mass keep their three names, $M$, $L$ and $T$, as a bookkeeping of exponents, and each name is the number one: a length is a count of Planck lengths and a mass a count of Planck masses. The count of §*The Dimension of the Integral* is therefore an exponent arithmetic that closes at one, and the check it makes is that the closure happens for any density and not for one model\'s. The constant of action is one and the reduced constant of action is $\frac{1}{2\pi}$.
+**Units.** Every quantity is a dimensionless ratio in the Original Planck Units: the unit speed, the action constant and the gravitational constant are all one, so an action is a pure number. Time, length and mass keep their three names, $M$, $L$ and $T$, as a bookkeeping of exponents, and each name is the number one: a length is a count of Planck lengths and a mass a count of Planck masses. The count of §*The Dimension of the Integral* is therefore an exponent arithmetic that closes at one, and the check it makes is that the closure happens for any density and not for one model\'s. The constant of action is one and the reduced constant of action is $\frac{1}{2\pi}$.
 
 The metric and the weight. The metric is the unit metric, $\delta_{\imath\jmath}=(1,1,1,1)$, with four coefficients all $+1$. The plain weight $\varepsilon=(1,-1,-1,-1)$ is a sign vector of the product and not a metric: it stands inside every sum that contracts a four-vector with itself, it carries no inverse and no determinant, and the one minus of the interval $-\langle\tilde R_\Phi\rangle_{\natural}=-r'^{2}_{t}+r_{x}^{2}+r_{y}^{2}+r_{z}^{2}$ is the square of the $i$ in the temporal coordinate, $Q_t=i r'_{t}$.
 
@@ -35,7 +35,7 @@ $$
 \vec r_\Phi=r_x\vec e_x+r_y\vec e_y+r_z\vec e_z ,
 $$
 
-and each of the four is a length, a count of Planck lengths. The temporal coordinate is the length $r'_{t}=c\,t'$ and not the time, so the measure carries $L^{4}$ and the seconds enter once, in front, as $S=(1/c)\int d^{4}r_{\Phi}\,\mathcal L$. The subscript $\Phi$ is the material sector's, because the measure multiplies the coordinates of $\tilde R_\Phi$ and nothing else.
+and each of the four is a length, a count of Planck lengths. The temporal coordinate is the length $r'_{t}=t'$, the same number as the time, so the measure carries $L^{4}$ and the seconds are already inside it: $S=\int d^{4}r_{\Phi}\,\mathcal L$. The subscript $\Phi$ is the material sector's, because the measure multiplies the coordinates of $\tilde R_\Phi$ and nothing else.
 
 **The point.** The fields are read at the point $r$ — the four material coordinates that the measure integrates — so a density is $\mathcal L(r)$ and the integrand is a function of one point. The corpus writes no $x$ for this point: $x$ names one space coordinate, the fourth slot is $r'_{t}$, and it is never written $x^{0}$.
 
@@ -61,10 +61,9 @@ Four things stand in that display, and each is a choice that the rest of the art
 |---|---|---|
 | $\mathcal L$ | one real scalar density on the material frame, an energy per volume | the four declarations and the filters; §*Conventions* |
 | $d^{4}r_{\Phi}$ | the volume element of the material four-position, four lengths | §*Conventions* |
-| $1/c$ | the conversion that turns a temporal length into a time | §*The Two Constants* |
 | $\Omega$ | the region integrated over, with its boundary $\partial\Omega$ | §*Boundary Terms and the Zero* |
 
-The older writing is the same number. With $d^{4}x=dt'\,d^{3}r=(dr'_{t}/c)\,d^{3}r=d^{4}r_{\Phi}/c$, the integral $\int d^{4}x\,\mathcal L$ and the integral $\frac{1}{c}\int d^{4}r_{\Phi}\,\mathcal L$ differ by nothing but the placement of the conversion: one counts a time and three lengths, the other counts four lengths and divides by $c$. **The corpus integrates in $d^{4}r_{\Phi}$**, because $r'_{t}$ is a coefficient of the element and the element keeps four lengths — and because a measure of four lengths is what makes the dimension check of §*The Dimension of the Integral* a count of four factors of one kind.
+The older writing is the same number. With $d^{4}x=dt'\,d^{3}r=(dr'_{t})\,d^{3}r=d^{4}r_{\Phi}$, the integral $\int d^{4}x\,\mathcal L$ and the integral $\int d^{4}r_{\Phi}\,\mathcal L$ are the same integral: one counts a time and three lengths, the other four lengths, and the two counts are the same count because the fourth coordinate is the time. **The corpus integrates in $d^{4}r_{\Phi}$**, because $r'_{t}$ is a coefficient of the element and the element keeps four lengths — and because a measure of four lengths is what makes the dimension check of §*The Dimension of the Integral* a count of four factors of one kind.
 
 The integral is linear, and that is the whole of the first statement. For any finite set of rows $\mathcal L=\sum_{k}\mathcal L^{(k)}$,
 
@@ -88,12 +87,6 @@ $$
 [d^{4}r_{\Phi}]=[dr'_{t}]\,[dr_{x}]\,[dr_{y}]\,[dr_{z}]=L^{4}.
 $$
 
-The conversion is what turns the temporal length into a time:
-
-$$
-[1/c]=TL^{-1}.
-$$
-
 The density is an energy per volume, and an energy is a mass times a velocity squared:
 
 $$
@@ -103,26 +96,26 @@ $$
 Therefore
 
 $$
-[S]=[1/c]\,[\mathcal L]\,[d^{4}r_{\Phi}]=TL^{-1}\cdot ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1}=1,
+[S]=[\mathcal L]\,[d^{4}r_{\Phi}]=ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2}=1,
 $$
 
-which is an action: an energy times a time, a momentum times a length. The exponents add and nothing else happens, and with $M=L=T=1$ the arithmetic closes at one, $[S]=1$. The conversion and the measure together are $L^{4}\cdot TL^{-1}=L^{3}T$, a volume times a time — the four-volume of the older writing — and they meet the density exactly as the four-volume did: the $L^{-1}$ of the density against the $L^{3}$ leaves $L^{2}$, the $T^{-2}$ against the $T$ leaves $T^{-1}$, and the mass stands alone; $ML^{2}T^{-1}$ is what the survivors multiply to, and at the Planck values it is one.
+which is an action: an energy times a time, a momentum times a length. The exponents add and nothing else happens, and with $M=L=T=1$ the arithmetic closes at one, $[S]=1$. The exponent is an action times a velocity because $L^{4}=L^{3}\cdot L$ and the one length is the time: the $L^{-1}$ of the density against the $L^{3}$ leaves $L^{2}$, the extra length is left over, the $T^{-2}$ stands, and the mass stands untouched. The velocity is the speed of light and it is one, so $ML^{3}T^{-2}$ is the action $ML^{2}T^{-1}$, and at the Planck values it is one.
 
 The number four appears twice and is a parameter neither time. Once as the four coordinates of $\tilde R_\Phi$, once in the length count of the density, where three inverse lengths are divided out. No row of any density is multiplied by four, and a reader who finds a four in a coefficient has found a group's dimension or a count of fields and not the measure.
 
-The same identity read as a count. Each of the three names is one, so the exponents are the whole content: four lengths against three inverse lengths leave one length, one inverse time against none leaves an inverse time, and the mass of the density is carried through untouched. $ML^{2}T^{-1}$ is what the three survivors multiply to, and the product is the action, which is one. A reader who drops the conversion $1/c$ instead finds $ML^{3}T^{-2}$, an action times a velocity — the velocity being the speed of light, which the division by $c$ removes because it is one.
+The same identity read as a count. Each of the three names is one, so the exponents are the whole content: four lengths against three inverse lengths leave one length, one inverse time against none leaves an inverse time, and the mass of the density is carried through untouched. $ML^{2}T^{-1}$ is what the three survivors multiply to, and the product is the action, which is one. A reader who divides by the unit speed once instead finds $ML^{2}T^{-1}$, the action — the same number, because the velocity removed is one.
 
 What the action is a unit of. The action is the dimension in which both $h$ and its reduced form $\frac{1}{2\pi}$ were quoted before the units were fixed, and they differed by the $2\pi$ and by nothing else; with $h=1$ the two numbers are $1$ and $\frac{1}{2\pi}$.
 
-The integral before the division by $c$. The conversion stands in front of the action and not in the measure, so it is worth reading the object that four lengths and a density make on their own:
+The integral is the action. There is no second object standing in front of it, because the conversion that once stood there is one:
 
 $$
-\int_{\Omega}d^{4}r_{\Phi}\,\mathcal L=c\,S,
+\int_{\Omega}d^{4}r_{\Phi}\,\mathcal L=S,
 \qquad
-\left[\int_{\Omega}d^{4}r_{\Phi}\,\mathcal L\right]=LT^{-1}\cdot ML^{2}T^{-1}=ML^{3}T^{-2}.
+\left[\int_{\Omega}d^{4}r_{\Phi}\,\mathcal L\right]=ML^{3}T^{-2}=ML^{2}T^{-1}=1.
 $$
 
-That is an action times a velocity, $[h]\,[c]$, and the same exponent is reached three other ways: an energy times a length, $ML^{2}T^{-2}\cdot L$; a mass times a velocity squared times a length, $M\cdot L^{2}T^{-2}\cdot L$; and the product $[S]\,[c]$ itself. The velocity in it is the speed of light and nothing else, and that is precisely what the division by $c$ removes, $c$ being one.
+The exponent $ML^{3}T^{-2}$ is an action times a velocity, and the same exponent is reached three other ways: an energy times a length, $ML^{2}T^{-2}\cdot L$; a mass times a velocity squared times a length, $M\cdot L^{2}T^{-2}\cdot L$; and the action times the unit speed. The velocity in it is the speed of light, and it is one, which is why the older writing could divide by it without changing the number.
 
 The two constants of action differ by $2\pi$ and by nothing else. The action quantum and its reduced form $\frac{1}{2\pi}$ both carry $ML^{2}T^{-1}=1$ and differ by $2\pi$ in value, so
 
@@ -152,16 +145,16 @@ so the equations of motion are the stationarity conditions of the integral and n
 
 The same dimension in another place. The canonical commutator $[q,p]=i\frac{1}{2\pi}$ multiplies a length by a momentum, and a momentum times a length is an action. [Similitudes Between the Poisson Bracket and the Quantum Commutator](similitudes-between-the-poisson-bracket-and-the-quantum-commutator.html) reads the product $q_ip_j$ the same way. The identity $[S]=[q][p]$ is therefore not special to field theory: it is the dimension of the phase-space cell, written as an integral over the material frame.
 
-The dimension four of a truncation is a different statement, and both are needed. A density whose rows are graded by mass, $[\mathcal L]=M^{4}$, is dimension four in the standard sense, and that grading is what fixes which rows a truncation keeps. The two statements are related by the two conversions, $c$ and the action constant, and neither implies the other: the mass grading says how many powers of mass stand in a row, and $[S]=ML^{2}T^{-1}=1$ says what the integral of the assembled density is. A sector states its rows by mass and the action states its value by $h$, and an article that carried only one of the two would be unable to say what the other measures.
+The dimension four of a truncation is a different statement, and both are needed. A density whose rows are graded by mass, $[\mathcal L]=M^{4}$, is dimension four in the standard sense, and that grading is what fixes which rows a truncation keeps. The two statements are related by the action constant, and the velocity is the identity, so neither implies the other: the mass grading says how many powers of mass stand in a row, and $[S]=ML^{2}T^{-1}=1$ says what the integral of the assembled density is. A sector states its rows by mass and the action states its value by $h$, and an article that carried only one of the two would be unable to say what the other measures.
 
-## The Two Constants
+## The Constants, Both of Them One
 
-Two constants stand in the display, and neither is a parameter of the algebra.
+Two constants are named in the older display, and both are the identity in the Original Planck Units. Neither is a parameter of the algebra.
 
-$c$ stands in the measure, and it is an exchange rate between a time and a length. $r'_{t}=c\,t'$ is a definition of the fourth coordinate, so $c$ is the speed of light in Planck units and is not a coupling: it multiplies no field and no row, and at $c=1$ the rate is the identity. $h$ stands in the phase, and it is an exchange rate between an action and a count. $2\pi S$ is the number of cycles in a configuration's phase, so $h$ is the action per cycle and is not a coupling either: it is one, so an action and its count are the same number. Each converts one thing into another and neither measures the strength of anything, which is why a density can be written without either of them and an action is read through both.
+The unit speed is the exchange rate between a time and a length, and it is one: $r'_{t}=t'$, so the fourth coordinate is the time and the rate is the identity. It is not a coupling — it multiplies no field and no row, and there is no conversion left for it to perform. $h$ is the exchange rate between an action and a count, and it is one too: $2\pi S$ is the number of cycles in a configuration's phase, so $h$ is the action per cycle, and an action and its count are the same number. A constant at one is not a simplification of a constant at some value; it is the statement that the two quantities it exchanges are measured in the same unit, which is what the units were chosen to arrange.
 
 
-Where each constant enters a row, and where neither does. No row of any density in this corpus is proportional to $h$ or to $c$: no term is a term in the constants. But two kinds of coefficient carry them as conversions. A mass enters a quadratic row as its wave number $mc$, so the constant stands in the coefficient as the unit of that conversion. A coupling enters a cubic row as $g\sqrt{c/(2\pi)}$ made dimensionless, so the constant stands there as the unit of that one. The parameters themselves — masses, couplings, the vacuum expectation value, the mixing angles — are free of both, and that is the corpus's statement that the density is a classical object and the constants are the units in which its quantum reading is expressed.
+Where each constant enters a row, and where neither does. No row of any density in this corpus is proportional to $h$ or to the unit speed: no term is a term in the constants. But two kinds of coefficient were once written through them. A mass entered a quadratic row as its wave number, the mass times the unit speed, and with the speed one that coefficient is the mass itself. A coupling entered a cubic row as $g\sqrt{1/(2\pi)}$ made dimensionless, and that is $g/\sqrt{2\pi}$: the $2\pi$ survives because the constant fixed here is $h$, not its reduced form, exactly as it survives in the phase. The parameters themselves — masses, couplings, the vacuum expectation value, the mixing angles — are free of both, and that is the corpus's statement that the density is a classical object and the constants are the units in which its quantum reading is expressed.
 
 ## What the Integral Adds
 
@@ -303,7 +296,7 @@ Each check is a way the display could be wrong, and each is a computation a read
 
 | check | what it tests | how it fails |
 |---|---|---|
-| the dimension | that $[S]=ML^{2}T^{-1}$ with $c$ and $h$ carried | a missing $1/c$ leaves $[c][S]$, an action times a velocity |
+| the dimension | that $[S]=ML^{2}T^{-1}=1$ with the four-length measure carried | a measure short of one length leaves an action times a velocity |
 | the counts | that the integral is linear and changes no count | a row that disappears, or a coefficient that moves |
 | the phase | that $2\pi S$ is a pure number | a factor of $2\pi$ in the wrong place, which changes cycles into radians |
 | the boundary | that a divergence moves the value and not the equation | a surface term dropped where the region is finite |
@@ -316,13 +309,13 @@ The first check is the one that is a dimension and not a convention, and it is s
 **The answer, once more.**
 
 $$
-S\equiv\frac{1}{c}\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L,
+S\equiv\int_{\Omega}d^{4}r_{\Phi}\;\mathcal L,
 \qquad
 [S]=\text{action}=[h]=ML^{2}T^{-1}=1.
 $$
 
-1. The integral is taken over four lengths and divided by $c$ once, because $r'_{t}=ct'$ is a length and the seconds enter in front. The older writing $\int d^{4}x\,\mathcal L$ is the same number with the conversion inside the measure.
-2. The dimension is fixed by three factors, $TL^{-1}\cdot ML^{-1}T^{-2}\cdot L^{4}=ML^{2}T^{-1}$, and every name in it is one, so the product is one and $2\pi S$ is a pure number.
+1. The integral is taken over four lengths, and $r'_{t}=t'$ is one of them, so the seconds are inside the measure and nothing stands in front. The older writing $\int d^{4}x\,\mathcal L$ is the same number: it is the same measure, one time and three lengths.
+2. The dimension is fixed by two factors, $ML^{-1}T^{-2}\cdot L^{4}=ML^{3}T^{-2}$, an action times a velocity; the velocity is one, so the product is $ML^{2}T^{-1}$, and every name in it is one, so $2\pi S$ is a pure number.
 3. The integral is linear, so every count of the density survives it: terms, vertices, spin blocks, folded row groups and parameters are counts of the integrand.
 4. The integral adds five things and no row: a functional, a variational principle, a phase, additivity over regions, and boundary data.
 5. A total derivative moves the value on a finite region and never the equation, so an action determines its density only up to a divergence, and its zero is declared and not derived.
@@ -336,10 +329,9 @@ $$
 |---|---|
 | $\mathcal L$ | the Lagrangian density: one real scalar on the material frame, of dimension $ML^{-1}T^{-2}$, an energy per volume |
 | $S$, $S[\tilde\Xi]$ | the action: the integral of $\mathcal L$ over $\Omega$, of dimension $ML^{2}T^{-1}$; a functional of the configuration |
-| $r_{\Phi}=(r'_{t},r_{x},r_{y},r_{z})$ | the material four-position, four lengths; $r'_{t}=ct'$ is the fourth, and the corpus writes no $x$ and no $x^{0}$ for it |
+| $r_{\Phi}=(r'_{t},r_{x},r_{y},r_{z})$ | the material four-position, four lengths; $r'_{t}=t'$ is the fourth, and the corpus writes no $x$ and no $x^{0}$ for it |
 | $\Omega$, $\partial\Omega$ | the region integrated over and its boundary; $n_{\imath}$ the outward normal, $d^{3}\sigma_{\imath}$ the surface element |
 | $d^{4}r_{\Phi}$ | the measure, of dimension $L^{4}$, written $dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ |
-| $1/c$ | the conversion carrying $TL^{-1}$; $c=1$, and it turns an energy times a length into an action |
 | $h$ and its reduced form | the action quantum, $1$, and the reduced action quantum, $\frac{1}{2\pi}$; $2\pi S$ is a pure number |
 | $\varepsilon=(1,-1,-1,-1)$ | the plain sign weight of the product, a sign vector and not a metric |
 | $\mathcal L^{(d)}$ | the rows of mass dimension $d$; $\mathcal L^{(4)}$ is the truncation |
