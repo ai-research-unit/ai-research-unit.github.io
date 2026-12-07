@@ -15,7 +15,8 @@ UNITS = ("kg g mg ug t km cm mm nm pm fm m s ms ns us ps fs min h yr kyr Myr Gyr
          "Pa Wb dyn rad sr atm barn nb pb fb mb").split()
 
 TOKEN = re.compile(r"(?<![_^{])\\mathrm\{(" + "|".join(UNITS) + r")\}")
-BARE = re.compile(r"(?:§|[0-9])\s*(" + "|".join(UNITS) + r")\b")
+PLACEHOLDER = "\ue000"
+BARE = re.compile(r"(?:" + PLACEHOLDER + r"|[0-9])\s*(" + "|".join(UNITS) + r")\b")
 SCALE = re.compile(r"\b(l|t|m|E|T|q|p|A|F|B|H)_[P]\b")
 QUOTIENT = re.compile(r"[A-Za-z0-9}\]]\s*/\s*\(?\s*(l|t|m|E|T|q|p|A|F|B|H)_\{?P\}?")
 MANTISSA = re.compile(r"\d(?:\.\d+)?\s*\\times\s*10\^")
@@ -57,8 +58,8 @@ def main(path):
 
     # 2. bare unit after a number or after a display, outside math
     prose = re.sub(r"\$\$[\s\S]+?\$\$",
-                   lambda m: "\n" * m.group(0).count("\n") + "§", text)
-    prose = re.sub(r"\$[^$\n]+?\$", "§", prose)
+                   lambda m: "\n" * m.group(0).count("\n") + PLACEHOLDER, text)
+    prose = re.sub(r"\$[^$\n]+?\$", PLACEHOLDER, prose)
     hits = []
     for i, l in enumerate(prose.splitlines()):
         if BARE.search(l):
