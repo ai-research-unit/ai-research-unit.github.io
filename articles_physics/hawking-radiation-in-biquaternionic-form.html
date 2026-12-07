@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Hawking Radiation in Biquaternionic Form — Biquaternion Universe</title>
-  <meta name="description" content="A black hole formed by collapse is not black. A quantum field on the collapsing background is not in a vacuum at late times: an observer far from the…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,17 +74,18 @@
 <p>----&gt; <a href="../articles_physics_simplified/hawking-radiation-in-biquaternionic-form_simplified.html">Simplified version of this article</a></p>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="introduction">Introduction</h2>
 <p>A black hole formed by collapse is not black. A quantum field on the collapsing background is not in a vacuum at late times: an observer far from the horizon finds quanta whose distribution is thermal, at the <strong>Hawking temperature</strong></p>
 <p>$$
-T =\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}},
+T =\frac{\kappa}{2\pi},
 $$</p>
-<p>where $\kappa$ is the <strong>surface gravity</strong> of the horizon and $\frac{h}{2\pi}$ is the action of one radian of phase, $c$ the speed of light and $k_B$ the Boltzmann constant. For the Schwarzschild horizon $\kappa=c^4/(4GM)$, so</p>
+<p>where $\kappa$ is the <strong>surface gravity</strong> of the horizon and the action of one radian of phase is $\frac{1}{2\pi}$; $c$ is the speed of light and $k_B$ the Boltzmann constant. For the Schwarzschild horizon $\kappa=1/(4GM)$, so</p>
 <p>$$
-T_{\mathrm H} =\frac{h\,c^{3}}{16\pi \,\pi\,G\,M\,k_{B}},
+T_{\mathrm H} =\frac{1}{8\pi G M},
 $$</p>
 <p>inversely proportional to the mass. This article develops that statement in the biquaternion algebra $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, in the notation of the companion articles, and states precisely its relation to the Unruh effect.</p>
-<p><strong>The relation is an identity, not an analogy.</strong> The Unruh effect and Hawking radiation are the <em>same</em> KMS statement seen in different coordinates. <em>The Unruh Effect in Biquaternionic Form</em> established that the Minkowski vacuum restricted to a Rindler wedge is a KMS state at inverse temperature $\beta=2\pi c/a$ with respect to the boost flow, where $a$ is the proper acceleration of the redshift-normalized boost; the temperature is $T=\frac{h\,a}{4\pi \,\pi\,c\,k_{B}}$. Hawking radiation is that same statement for the vacuum of a collapsing background restricted to the exterior of a black-hole horizon, with respect to the horizon-generating Killing flow, at inverse temperature $\beta=2\pi c/\kappa$, where $\kappa$ is the horizon's surface gravity. The two differ in which coordinates the horizon is drawn in, not in the structure of the statement. The near-horizon region of any non-extremal horizon <em>is</em> a Rindler wedge to leading order, with Rindler acceleration equal to the surface gravity; that is the sense in which the Unruh effect and Hawking radiation are one result.</p>
+<p><strong>The relation is an identity, not an analogy.</strong> The Unruh effect and Hawking radiation are the <em>same</em> KMS statement seen in different coordinates. <em>The Unruh Effect in Biquaternionic Form</em> established that the Minkowski vacuum restricted to a Rindler wedge is a KMS state at inverse temperature $\beta=2\pi c/a$ with respect to the boost flow, where $a$ is the proper acceleration of the redshift-normalized boost; the temperature is $T=\frac{a}{2\pi}$. Hawking radiation is that same statement for the vacuum of a collapsing background restricted to the exterior of a black-hole horizon, with respect to the horizon-generating Killing flow, at inverse temperature $\beta=2\pi/\kappa$, where $\kappa$ is the horizon's surface gravity. The two differ in which coordinates the horizon is drawn in, not in the structure of the statement. The near-horizon region of any non-extremal horizon <em>is</em> a Rindler wedge to leading order, with Rindler acceleration equal to the surface gravity; that is the sense in which the Unruh effect and Hawking radiation are one result.</p>
 <p><strong>The trap that hides the identity.</strong> The quantity $a$ in the Unruh formula is a proper acceleration, and the temptation is to carry it over to the black-hole horizon by computing the proper acceleration of a static observer there. That quantity <strong>diverges</strong> at the horizon and is not the Hawking temperature's argument. What enters is the surface gravity $\kappa$, which is the <em>redshifted</em> acceleration, finite at the horizon. Section "The Schwarzschild Horizon and Its Surface Gravity" computes both, shows that $a(r)\,\sqrt{f}\to\kappa$ while $a(r)\to\infty$, and states the identification in a form that uses the divergent quantity nowhere. The Hawking temperature is the Unruh temperature of the near-horizon static observer, redshifted from the horizon to infinity; the divergence of the local Unruh temperature is exactly cancelled by the redshift.</p>
 <p><strong>The trap that hides the derivation.</strong> Writing down a Planck spectrum and reading off a temperature is not a derivation of thermality. The thermal form comes from the <strong>mode mixing</strong> between the vacuum in the far past (the <em>in</em> vacuum) and the quanta detected in the far future (the <em>out</em> modes): the two sets of modes are related by a Bogoliubov transformation, and the coefficients of that transformation carry the exponential factor that produces the Planck distribution. The article exhibits the Bogoliubov transformation, derives the particle number as the squared negative-frequency coefficient, shows where the exponential $\exp(-2\pi\omega/\kappa)$ comes from (the logarithmic phase of the mode at the horizon), and obtains both the Bose–Einstein and Fermi–Dirac forms from the same exponential. Thermality is shown; it is not asserted.</p>
 <p>Three structures carry the effect, and their homes in the framework differ.</p>
@@ -95,7 +96,7 @@ $$</p>
 </ol>
 <p><strong>Relation to the sibling and the parent.</strong> <em>The Unruh Effect in Biquaternionic Form</em> is the nearest sibling, and this article does not rederive its result. It takes the sibling's KMS strip, its Planck factor, and its identification of the modular flow with the boost, and asks what changes when the boost's horizon is the horizon of a black hole rather than the edge of a Rindler wedge. What changes is the surface gravity and the global redshift; what does not change is the KMS statement. <em>The KMS Condition and the Biquaternion Framework</em> is the parent, and it leaves the same gap the sibling records: its modular Hamiltonian is finite-dimensional and does not extend to a field algebra; the identification of the modular flow with the horizon flow is imported. The gap is stated here rather than filled.</p>
 <ul>
-<li><strong>Established, and recomputed below.</strong> For Schwarzschild, the surface gravity is $\kappa=c^2 \frac{df}{dr}(r_s)/2=c^4/(4GM)$ with $f=1-r_s/r$, $r_s=2GM/c^2$; the static observer's proper acceleration is $a(r)=c^2 \frac{df}{dr}/(2\sqrt f)=GM/(r^2\sqrt f)$, which diverges at $r_s$, while its redshifted product $a(r)\sqrt f=c^2\frac{df}{dr}/2=GM/r^2$ tends to $\kappa$ as $r\to r_s$. The Euclidean Schwarzschild section is regular at the horizon only if the imaginary time has period $8\pi GM/c^3=2\pi c/\kappa=2\pi/\kappa_\omega$, which is the inverse Hawking temperature. Tractable pieces of the Bogoliubov formalism are recomputed: the coefficients' consistency relations, the particle number $\sum_i|\beta_{ji}|^2$, the branch-point factor $\exp(-\pi\omega/\kappa)$, the two-mode squeeze identity $\sinh^2 r=1/(\exp(2\pi\omega/\kappa)-1)$ with $\tanh r=\exp(-\pi\omega/\kappa)$, the Bose and Fermi geometric sums, and the $M^{-1}$ scaling of $T_{\mathrm H}$.</li>
+<li><strong>Established, and recomputed below.</strong> For Schwarzschild, the surface gravity is $\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$ with $f=1-r_s/r$, $r_s=2GM/c^2$; the static observer's proper acceleration is $a(r)=c^2 \frac{df}{dr}/(2\sqrt f)=GM/(r^2\sqrt f)$, which diverges at $r_s$, while its redshifted product $a(r)\sqrt f=c^2\frac{df}{dr}/2=GM/r^2$ tends to $\kappa$ as $r\to r_s$. The Euclidean Schwarzschild section is regular at the horizon only if the imaginary time has period $8\pi GM/c^3=2\pi c/\kappa=2\pi/\kappa_\omega$, which is the inverse Hawking temperature. Tractable pieces of the Bogoliubov formalism are recomputed: the coefficients' consistency relations, the particle number $\sum_i|\beta_{ji}|^2$, the branch-point factor $\exp(-\pi\omega/\kappa)$, the two-mode squeeze identity $\sinh^2 r=1/(\exp(2\pi\omega/\kappa)-1)$ with $\tanh r=\exp(-\pi\omega/\kappa)$, the Bose and Fermi geometric sums, and the $M^{-1}$ scaling of $T_{\mathrm H}$.</li>
 <li><strong>Standard, and imported.</strong> Hawking's calculation; the metric and its surface gravity; the Kruskal extension and the in/out mode decomposition; the identification of the horizon mode's analytic continuation with the Bogoliubov coefficient ratio; the Hartle–Hawking and Unruh vacua; the KMS characterization of thermal equilibrium; the Bisognano–Wichmann theorem.</li>
 <li><strong>Interpretation.</strong> Reading the KMS imaginary time as the intrinsic imaginary time of $\mathbb{B}_{\Phi}$; reading the local light cone as the zero-divisor cone; reading the modular Hamiltonian as the Hermitian generator in $\mathbb{B}_{\Psi}$. These are structural interpretations of the imported construction; the algebra is consistent with them and does not force them.</li>
 <li><strong>Gaps, left visible.</strong> The framework contains no black-hole geometry and generates no dynamics; the Schwarzschild metric is imported as a frame field that nothing selects. The framework does not derive the mode mixing, the exponential factor, or the KMS property; it houses them. Hawking radiation has never been observed, and no claim of observation is made here. The thermodynamics of the horizon — its entropy, its laws, its evaporation — is the subject of a separate planned article and is not developed here.</li>
@@ -134,7 +135,7 @@ $$</p>
 <p>$$
 a(r)\,\sqrt{f(r)} = \frac{c^2 \frac{df}{dr}(r)}{2} \;\xrightarrow[r\to r_s]{}\; \frac{c^2 \frac{df}{dr}(r_s)}{2} = \frac{c^2}{2r_s},
 $$</p>
-<p>which is finite. This product is the surface gravity in the acceleration normalization; it is computed next and used throughout. The divergence of $a(r)$ and the finiteness of $a(r)\sqrt f$ are the algebraic content of the statement that the Hawking temperature is the near-horizon Unruh temperature <em>redshifted to infinity</em>: the local Unruh temperature $\frac{h\,a\,r}{4\pi \,\pi\,c\,k_{B}}$ grows without bound as the horizon is approached, the redshift factor $\sqrt f$ shrinks without bound, and their product is the finite Hawking temperature.</p>
+<p>which is finite. This product is the surface gravity in the acceleration normalization; it is computed next and used throughout. The divergence of $a(r)$ and the finiteness of $a(r)\sqrt f$ are the algebraic content of the statement that the Hawking temperature is the near-horizon Unruh temperature <em>redshifted to infinity</em>: the local Unruh temperature $\frac{a\,r}{2\pi}$ grows without bound as the horizon is approached, the redshift factor $\sqrt f$ shrinks without bound, and their product is the finite Hawking temperature.</p>
 <h3 id="the-surface-gravity">The Surface Gravity</h3>
 <p>The <strong>surface gravity</strong> $\kappa$ of a Killing horizon generated by $\xi$ is defined on the horizon by the antisymmetric part of the derivative of $\xi$. Only two of the sixteen components are nonzero, and they are equal and opposite. With $\xi_{r'_t}=-fc^2$, $\partial\xi_r/\partial r'_t=0$ and $\partial\xi_{r'_t}/\partial r=-c^2\,df/dr$, and with $\Gamma_{r r'_t r'_t}=\tfrac12 fc^2\,df/dr$ and $\Gamma_{r'_t r\,r'_t}=\frac{1}{2f}df/dr$,</p>
 <p>$$
@@ -158,18 +159,18 @@ $$</p>
 $$</p>
 <p>which is the finite limit of $a(r)\sqrt f$ found above, and has the dimensions of an acceleration. The temperature formula of the Introduction uses this normalization,</p>
 <p>$$
-T =\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}} =\frac{h\,c^{3}}{16\pi \,\pi\,G\,M\,k_{B}},
+T =\frac{\kappa}{2\pi} =\frac{1}{8\pi G M},
 $$</p>
-<p>while in the frequency normalization the same temperature reads $T=\frac{h\,\kappa_{\omega}}{4\pi \,\pi\,k_{B}}$. The two normalizations are the only place a factor of $c$ can go wrong, and the article states which one is in use whenever $\kappa$ appears.</p>
+<p>while in the frequency normalization the same temperature reads $T=\frac{\kappa_\omega}{2\pi}$. The two normalizations are the only place a factor of $c$ can go wrong, and the article states which one is in use whenever $\kappa$ appears.</p>
 <p>$\kappa$ is constant over the horizon — the zeroth law of black-hole mechanics — which is why a single temperature characterizes the whole surface despite the observer-dependent divergence of $a(r)$ along it.</p>
-<h3 id="a-remark-on-the-unruh-value-math84">A Remark on the Unruh Value $\kappa_\omega=a/c$</h3>
-<p>The sibling article's Unruh temperature is $T=\frac{h\,a}{4\pi \,\pi\,c\,k_{B}}$ with $a$ the proper acceleration of the uniformly accelerated observer, and its surface gravity in the acceleration normalization is $\kappa=a$. In the frequency normalization the same Unruh value is $\kappa_\omega=a/c$. This is the sense in which the Unruh surface gravity may be quoted as $a/c$: it is the frequency-normalized value. With that understood, the Unruh statement and the Hawking statement have the <em>same</em> form,</p>
+<h3 id="a-remark-on-the-unruh-value-math84">A Remark on the Unruh Value $\kappa_\omega=a$</h3>
+<p>The sibling article's Unruh temperature is $T=\frac{a}{2\pi}$ with $a$ the proper acceleration of the uniformly accelerated observer, and its surface gravity in the acceleration normalization is $\kappa=a$. In the frequency normalization the same Unruh value is $\kappa_\omega=a$. This is the sense in which the Unruh surface gravity may be quoted as $a/c$: it is the frequency-normalized value. With that understood, the Unruh statement and the Hawking statement have the <em>same</em> form,</p>
 <p>$$
-T =\frac{h\,\kappa_{\omega}}{4\pi \,\pi\,k_{B}}\quad(\text{frequency normalization}),
+T =\frac{\kappa_\omega}{2\pi}\quad(\text{frequency normalization}),
 \qquad
-T =\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}\quad(\text{acceleration normalization}),
+T =\frac{\kappa}{2\pi}\quad(\text{acceleration normalization}),
 $$</p>
-<p>with $\kappa_\omega=a/c$ for the accelerated observer and $\kappa_\omega=c^3/(4GM)$ for the Schwarzschild horizon. The identification is therefore not a similarity of formulas; it is the same formula applied to the same kind of object, the surface gravity of a horizon.</p>
+<p>with $\kappa_\omega=a$ for the accelerated observer and $\kappa_\omega=c^3/(4GM)$ for the Schwarzschild horizon. The identification is therefore not a similarity of formulas; it is the same formula applied to the same kind of object, the surface gravity of a horizon.</p>
 <h2 id="the-near-horizon-region-and-the-unruh-identification">The Near-Horizon Region and the Unruh Identification</h2>
 <h3 id="the-near-horizon-limit-is-rindler">The Near-Horizon Limit Is Rindler</h3>
 <p>Let $r=r_s+x$ and expand the metric function near the horizon,</p>
@@ -192,17 +193,17 @@ ds^2_{(r'_t,r)} = -f c^2 d{r'_{t}}^2 + f^{-1}dr^2
 $$</p>
 <p>with $\kappa_\omega=c/(2r_s)$ the surface gravity in the frequency normalization. This is the Rindler metric of a uniformly accelerated frame, with Rindler time $\kappa_\omega r'_t/c$ and proper acceleration parameter equal to the surface gravity. The near-horizon region of the Schwarzschild horizon is therefore a Rindler wedge, and its horizon is the Rindler horizon; the angular part is a sphere of radius $r_s$ at leading order and does not affect the argument. This is the local statement that makes the identification of Hawking radiation with the Unruh effect exact rather than approximate.</p>
 <h3 id="the-same-kms-statement-in-different-coordinates">The Same KMS Statement in Different Coordinates</h3>
-<p>The sibling article's result, in the notation of this series, is this. The Minkowski vacuum restricted to the right Rindler wedge $R=\{x&gt;|r'_{t}|\}$ satisfies the KMS condition with respect to the boost flow at inverse temperature $\beta=2\pi c/a$ in the acceleration normalization, equivalently $\beta=2\pi/a_\omega$ with $a_\omega=a/c$ the frequency-normalized acceleration; the temperature is $T=\frac{h\,a}{4\pi \,\pi\,c\,k_{B}}$. The KMS condition is the parent's boundary relation $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ with the strip $0&lt;\mathrm{Im}\,t'&lt;\beta$.</p>
+<p>The sibling article's result, in the notation of this series, is this. The Minkowski vacuum restricted to the right Rindler wedge $R=\{x&gt;|r'_{t}|\}$ satisfies the KMS condition with respect to the boost flow at inverse temperature $\beta=2\pi c/a$ in the acceleration normalization, equivalently $\beta=2\pi/a_\omega$ with $a_\omega=a/c$ the frequency-normalized acceleration; the temperature is $T=\frac{a}{2\pi}$. The KMS condition is the parent's boundary relation $F_{\tilde Q_2\tilde Q_1}(t'+i\beta)=F_{\tilde Q_1\tilde Q_2}(-t')$ with the strip $0&lt;\mathrm{Im}\,t'&lt;\beta$.</p>
 <p>The Hawking statement is the same condition, stated on the same kind of flow. For the vacuum of a collapsing background — the <strong>Unruh vacuum</strong>, empty on past null infinity, or the <strong>Hartle–Hawking vacuum</strong>, regular on the horizon and thermal on both sides — restricted to the exterior region, the KMS condition holds with respect to the horizon-generating Killing flow $\partial/\partial r'_t$ at</p>
 <p>$$
-\beta = \frac{2\pi c}{\kappa} = \frac{2\pi}{\kappa_\omega},
+\beta = \frac{2\pi}{\kappa},
 \qquad
-T = \frac{h}{2\pi \beta\,k_B} = \frac{h\,\kappa_\omega}{4\pi \pi\,k_B} = \frac{h\,\kappa}{4\pi \pi\,c\,k_B}.
+T = \frac{1}{\beta} = \frac{\kappa_\omega}{2\pi} = \frac{\kappa}{2\pi}.
 $$</p>
-<p>The flow is the boost near the horizon established by the preceding subsection; the state is the vacuum of the imported quantization; the only differences from the Rindler case are the global metric and the value of the surface gravity. This is the precise sense in which <strong>the Unruh effect and Hawking radiation are the same KMS statement seen in different coordinates</strong>: Rindler coordinates cover the wedge and make the boost flow manifest; Schwarzschild coordinates cover the exterior and make $\partial/\partial r'_t$ manifest; in both, the state is KMS at inverse temperature $\beta=2\pi c/\kappa$, with $\kappa$ the acceleration-normalized surface gravity.</p>
+<p>The flow is the boost near the horizon established by the preceding subsection; the state is the vacuum of the imported quantization; the only differences from the Rindler case are the global metric and the value of the surface gravity. This is the precise sense in which <strong>the Unruh effect and Hawking radiation are the same KMS statement seen in different coordinates</strong>: Rindler coordinates cover the wedge and make the boost flow manifest; Schwarzschild coordinates cover the exterior and make $\partial/\partial r'_t$ manifest; in both, the state is KMS at inverse temperature $\beta=2\pi/\kappa$, with $\kappa$ the acceleration-normalized surface gravity.</p>
 <p>The identification can also be read locally, and this is the form that uses the divergence of $a(r)$ correctly. A static observer at radius $r$ has proper acceleration $a(r)=c^2\frac{df}{dr}/(2\sqrt f)$, which equals $\kappa/\sqrt{f(r)}$ at $r=r_s$ and is smaller elsewhere by the factor $(r_s/r)^2$. By the Unruh effect <em>as applied in the observer's local inertial frame</em>, the local temperature it registers is</p>
 <p>$$
-T_{\mathrm{loc}}(r) =\frac{h\,a\,r}{4\pi \,\pi\,c\,k_{B}} \;\xrightarrow[r\to  r_s]{}\;\frac{h\,\kappa}{4\pi \pi c\,k_B\sqrt{f(r)}},
+T_{\mathrm{loc}}(r) =\frac{a\,r}{2\pi} \;\xrightarrow[r\to  r_s]{}\;\frac{\kappa}{2\pi\sqrt{f(r)}},
 $$</p>
 <p>which grows without bound as $r\to r_s$; the Tolman temperature $T_{\mathrm H}/\sqrt{f(r)}$ agrees with it at the horizon and is the expression that is exact for the Hartle–Hawking state at every $r$. The temperature seen at infinity is the local temperature <strong>redshifted</strong> by the factor $\sqrt{f(r)}$ (the Tolman relation), and</p>
 <p>$$
@@ -216,9 +217,9 @@ F_{\tilde Q_2\tilde Q_1}(t'+i\beta) = F_{\tilde Q_1\tilde Q_2}(-t'),
 \qquad
 0&lt;\mathrm{Im}\,t'&lt;\beta,
 \qquad
-\beta=\frac{h}{2\pi k_{B}\,T},
+\beta=\frac{1}{T},
 $$</p>
-<p>and records two algebraic facts that this article uses unchanged: the imaginary time of the material sector is intrinsic ($\mathbb{B}_{\Phi}$'s time coordinate is $i r'_t$, not an analytic continuation), and the modular Hamiltonian $H_{\mathrm{modular}}=-\log\mathcal{M}_{\mathrm{mod}}$ is Hermitian, hence lies in the informational sector $\mathbb{B}_{\Psi}$. The temperature above is exactly $\beta=\frac{h}{2\pi k_{B}\,T}$, so the Hawking condition is the parent's condition with the width of the strip fixed by the surface gravity. The complexified direction in which the strip extends is the complexification of the Killing time along $\mathbb{B}_{\Phi}$; the modular generator is the Hermitian horizon-flow generator in $\mathbb{B}_{\Psi}$. This is the algebraic home the framework supplies: the <em>imaginary-time</em> structure of the thermal continuation is the material sector's own, and the <em>generator</em> of the flow is an informational-sector element. The framework does not supply the metric, the vacuum, or the KMS property itself.</p>
+<p>and records two algebraic facts that this article uses unchanged: the imaginary time of the material sector is intrinsic ($\mathbb{B}_{\Phi}$'s time coordinate is $i r'_t$, not an analytic continuation), and the modular Hamiltonian $H_{\mathrm{modular}}=-\log\mathcal{M}_{\mathrm{mod}}$ is Hermitian, hence lies in the informational sector $\mathbb{B}_{\Psi}$. The temperature above is exactly $\beta=\frac{1}{T}$, so the Hawking condition is the parent's condition with the width of the strip fixed by the surface gravity. The complexified direction in which the strip extends is the complexification of the Killing time along $\mathbb{B}_{\Phi}$; the modular generator is the Hermitian horizon-flow generator in $\mathbb{B}_{\Psi}$. This is the algebraic home the framework supplies: the <em>imaginary-time</em> structure of the thermal continuation is the material sector's own, and the <em>generator</em> of the flow is an informational-sector element. The framework does not supply the metric, the vacuum, or the KMS property itself.</p>
 <h2 id="what-the-framework-carries-and-what-it-imports">What the Framework Carries and What It Imports</h2>
 <p><strong>What it carries.</strong></p>
 <ul>
@@ -337,25 +338,25 @@ $$</p>
 <h3 id="restoring-the-constants-and-reading-off-the-temperature">Restoring the Constants and Reading Off the Temperature</h3>
 <p>The dimensionless exponent is</p>
 <p>$$
-\frac{hf_{\mathrm{frq}}}{k_B\,T} = \frac{2\pi\,\omega}{\kappa_\omega},
+\frac{f_{\mathrm{frq}}}{T} = \frac{2\pi\,\omega}{\kappa_\omega},
 $$</p>
-<p>with $T=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}$; equivalently, in the frequency normalization $T=\frac{h\,\kappa_{\omega}}{4\pi \,\pi\,k_{B}}$ and the exponent is $2\pi\omega/\kappa_\omega$. Thus the distribution</p>
+<p>with $T=\frac{\kappa}{2\pi}$; equivalently, in the frequency normalization $T=\frac{\kappa_\omega}{2\pi}$ and the exponent is $2\pi\omega/\kappa_\omega$. Thus the distribution</p>
 <p>$$
-n(\omega)=\frac{1}{\exp(\frac{hf_{\mathrm{frq}}}{k_{B}\,T})\mp1}
+n(\omega)=\frac{1}{\exp(\frac{f_{\mathrm{frq}}}{T})\mp1}
 $$</p>
 <p>is Planckian at the temperature determined by the surface gravity, and the two normalizations of $\kappa$ reproduce it. The temperature is not put in at this stage: it was fixed earlier by the exponential $\exp(-\pi\omega/\kappa)$ from the horizon, and the geometric sums merely exhibit the distribution that exponential implies.</p>
 <h3 id="the-same-statement-as-the-kms-condition">The Same Statement as the KMS Condition</h3>
 <p>The ratio of the emission and absorption coefficients, equivalently the ratio of the negative- and positive-frequency parts, is</p>
 <p>$$
-\exp(-2\pi\omega/\kappa)=\exp(-\frac{hf_{\mathrm{frq}}}{k_{B}\,T}),
+\exp(-2\pi\omega/\kappa)=\exp(-\frac{f_{\mathrm{frq}}}{T}),
 $$</p>
-<p>which is the <strong>detailed-balance</strong> relation of a thermal state and is the Fourier-space form of the KMS boundary relation $F(t'+i\beta)=F(-t')$ at $\beta=\frac{h}{2\pi k_{B}\,T}$. So the chain is: the horizon's branch point gives the exponential; the exponential gives the squeezed state; the squeezed state gives the geometric distribution; the distribution is the KMS/Planck one. Every link after the first is recomputed above; the first is the standard horizon-mode computation, and its result is the same analytic fact the sibling article derived in the correlator language. Thermality has been shown at each step, not asserted at the end.</p>
+<p>which is the <strong>detailed-balance</strong> relation of a thermal state and is the Fourier-space form of the KMS boundary relation $F(t'+i\beta)=F(-t')$ at $\beta=\frac{1}{T}$. So the chain is: the horizon's branch point gives the exponential; the exponential gives the squeezed state; the squeezed state gives the geometric distribution; the distribution is the KMS/Planck one. Every link after the first is recomputed above; the first is the standard horizon-mode computation, and its result is the same analytic fact the sibling article derived in the correlator language. Thermality has been shown at each step, not asserted at the end.</p>
 <h2 id="the-hawking-temperature">The Hawking Temperature</h2>
 <h3 id="the-formula">The Formula</h3>
 <p>Collecting the results, the temperature of the radiation from a non-extremal horizon is</p>
 <p>$$
-T_{\mathrm H}=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}
-=\frac{h\,\kappa_{\omega}}{4\pi \,\pi\,k_{B}},
+T_{\mathrm H}=\frac{\kappa}{2\pi}
+=\frac{\kappa_\omega}{2\pi},
 \qquad
 \kappa=\frac{c^2 \frac{df}{dr}(r_s)}{2}=\frac{c^4}{4GM},
 \qquad
@@ -363,7 +364,7 @@ T_{\mathrm H}=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}
 $$</p>
 <p>and for Schwarzschild</p>
 <p>$$
-\boxed{\;T_{\mathrm H}=\frac{h\,c^{3}}{16\pi \,\pi\,G\,M\,k_{B}}\;}.
+\boxed{\;T_{\mathrm H}=\frac{1}{8\pi G M}\;}.
 $$</p>
 <h3 id="independent-check-the-euclidean-period">Independent Check: the Euclidean Period</h3>
 <p>The temperature can be obtained a second time without computing the surface gravity from the proper acceleration, by asking when the Euclidean continuation of the metric is regular at the horizon. Continue $r'_t\to-ir'_t$, so that $d\tau=dr'_t$ is real and the line element becomes</p>
@@ -376,24 +377,24 @@ ds^2_{\mathrm E}\to d\rho^2+\rho^2\,d\!\left(\frac{c\,\tau}{2r_s}\right)^2+\ldot
 $$</p>
 <p>The $(\rho,\tau)$ part is the metric of a plane in polar coordinates — free of a conical singularity — precisely when the angular variable $c\tau/(2r_s)$ has period $2\pi$, that is when</p>
 <p>$$
-\tau\sim\tau+\frac{4\pi r_s}{c}=\frac{8\pi GM}{c^3}=\frac{2\pi}{\kappa_\omega}=\frac{2\pi c}{\kappa},
+\tau\sim\tau+\frac{4\pi r_s}{c}=\frac{8\pi GM}{c^3}=\frac{2\pi}{\kappa_\omega}=\frac{2\pi}{\kappa},
 $$</p>
 <p>and then the Euclidean section is a smooth manifold with a compact imaginary-time direction of circumference $\beta=8\pi GM/c^3$. The corresponding temperature is</p>
 <p>$$
-T=\frac{h}{2\pi k_{B}\,\beta}=\frac{h\,c^{3}}{16\pi \,\pi\,G\,M\,k_{B}},
+T=\frac{1}{\beta}=\frac{1}{8\pi G M},
 $$</p>
 <p>in agreement with the surface-gravity route. The two computations are independent: one differentiates the metric function on the horizon, the other asks for the periodicity of the Euclidean section; that they agree is a check on the whole construction and not a restatement.</p>
-<p>This is also the point where the framework's intrinsic imaginary time does real work. The circumference $\beta$ is a period along the <strong>imaginary time direction of $\mathbb{B}_{\Phi}$</strong>, the direction of the $i r'_t$ coefficient; the parent's KMS strip has width $\beta=\frac{h}{2\pi k_{B}\,T}$, and the Euclidean regularity condition fixes that width from the metric alone. The framework does not produce the periodicity, but it is the sector in which the periodicity is expressed as a geometric property of the material coordinate rather than as an analytic continuation introduced by hand. This was checked on the explicit near-horizon expansion: $f=\rho^2/(4r_s^2)$ and the coefficient $c\tau/(2r_s)$ reproduce $\beta=8\pi GM/c^3=2\pi c/\kappa$ exactly.</p>
+<p>This is also the point where the framework's intrinsic imaginary time does real work. The circumference $\beta$ is a period along the <strong>imaginary time direction of $\mathbb{B}_{\Phi}$</strong>, the direction of the $i r'_t$ coefficient; the parent's KMS strip has width $\beta=\frac{1}{T}$, and the Euclidean regularity condition fixes that width from the metric alone. The framework does not produce the periodicity, but it is the sector in which the periodicity is expressed as a geometric property of the material coordinate rather than as an analytic continuation introduced by hand. This was checked on the explicit near-horizon expansion: $f=\rho^2/(4r_s^2)$ and the coefficient $c\tau/(2r_s)$ reproduce $\beta=8\pi GM=2\pi/\kappa$ exactly.</p>
 <h3 id="independent-check-the-mass-scaling">Independent Check: the Mass Scaling</h3>
 <p>The Schwarzschild temperature is inversely proportional to the mass, $T_{\mathrm H}\propto 1/M$. The scaling was checked by evaluating the formula at masses chosen after the claim rather than at the mass that suggested it:</p>
 <p>$$
-T_{\mathrm H}(M_\odot)\approx 6.17\times10^{-8}\,\mathrm{K},
+T_{\mathrm H}(M_\odot)\approx 1.737\times10^{-40},
 \qquad
-T_{\mathrm H}(2M_\odot)\approx 3.09\times10^{-8}\,\mathrm{K},
+T_{\mathrm H}(2M_\odot)\approx 8.701\times10^{-41},
 \qquad
 \frac{T_{\mathrm H}(M_\odot)}{T_{\mathrm H}(2M_\odot)}=2.000,
 $$</p>
-<p>and for a primordial hole of mass $10^{12}\,\mathrm{kg}$, $T_{\mathrm H}\approx 1.23\times10^{11}\,\mathrm{K}$. The $M^{-1}$ scaling is a consistency check on the surface gravity: it uses only $r_s\propto M$ and $\kappa=c^2 \frac{df}{dr}(r_s)/2\propto 1/r_s\propto 1/M$. The same scaling has a <strong>physical interpretation</strong> that is worth stating but is <strong>not</strong> used as evidence here: the lighter the hole, the hotter it is, and the temperature of an astrophysical hole is far below the cosmic microwave background temperature, which is why the effect is invisible for stellar-mass and heavier black holes.</p>
+<p>and for a primordial hole of mass $1.833\times10^{19}$, $T_{\mathrm H}\approx 3.463\times10^{-22}$. The $M^{-1}$ scaling is a consistency check on the surface gravity: it uses only $r_s\propto M$ and $\kappa=c^2 \frac{df}{dr}(r_s)/2\propto 1/r_s\propto 1/M$. The same scaling has a <strong>physical interpretation</strong> that is worth stating but is <strong>not</strong> used as evidence here: the lighter the hole, the hotter it is, and the temperature of an astrophysical hole is far below the cosmic microwave background temperature, which is why the effect is invisible for stellar-mass and heavier black holes.</p>
 <h3 id="observational-status">Observational Status</h3>
 <p><strong>Hawking radiation has never been observed.</strong> No black hole has been observed to radiate thermally. For a solar-mass hole the temperature computed above is more than seven orders of magnitude below the temperature of the cosmic microwave background, so any emitted radiation is buried in the radiation falling in. The evidence for the effect is theoretical: it follows from the mode-mixing calculation, from the Euclidean regularity condition, and from several independent reformulations, all of which agree. Analogue-gravity experiments — sonic horizons in Bose–Einstein condensates, optical analogues — have reported thermal emission from their horizons, and those are genuine laboratory confirmations of the <em>kinematic</em> mechanism of mode mixing at a horizon, but they are not observations of gravitational Hawking radiation and are not treated as such here. The status is that of a robust theoretical prediction awaiting astronomical or gravitational-wave confirmation, not an established observation.</p>
 <h3 id="what-the-framework-does-not-add-here">What the Framework Does Not Add Here</h3>
@@ -401,11 +402,11 @@ $$</p>
 <h2 id="what-is-established-what-is-interpretation-and-the-gaps">What Is Established, What Is Interpretation, and the Gaps</h2>
 <p><strong>Established (physics).</strong></p>
 <ul>
-<li>The Hawking temperature $T=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}$, with $\kappa$ the surface gravity of the horizon; for Schwarzschild $\kappa=c^4/(4GM)$ and $T=\frac{h\,c^{3}}{16\pi \,\pi\,G\,M\,k_{B}}$.</li>
+<li>The Hawking temperature $T=\frac{\kappa}{2\pi}$, with $\kappa$ the surface gravity of the horizon; for Schwarzschild $\kappa=1/(4GM)$ and $T=\frac{1}{8\pi G M}$.</li>
 <li>The near-horizon geometry of a non-extremal horizon is Rindler with acceleration equal to the surface gravity, and the Hawking temperature is the near-horizon Unruh temperature redshifted to infinity.</li>
 <li>The Bogoliubov transformation between in and out modes, its consistency relations, and the particle number $\sum_i|\beta_{ji}|^2$ in the in-vacuum.</li>
 <li>The exponential ratio $|\beta/\alpha|=\exp(-\pi\omega/\kappa)$ from the analyticity of the horizon modes, and the resulting Planck distribution; the Bose–Einstein and Fermi–Dirac forms at the same temperature.</li>
-<li>The Euclidean regularity condition, period $\beta=8\pi GM/c^3=2\pi c/\kappa$, independent of the surface-gravity computation.</li>
+<li>The Euclidean regularity condition, period $\beta=8\pi GM=2\pi/\kappa$, independent of the surface-gravity computation.</li>
 <li>The $M^{-1}$ scaling of $T_{\mathrm H}$.</li>
 <li>The observational status: unobserved for gravitational black holes; analogue systems test the kinematic mechanism only.</li>
 </ul>
@@ -451,10 +452,10 @@ $$</p>
 </li>
 </ol>
 <h2 id="summary">Summary</h2>
-<p>A black hole formed by collapse radiates thermally at the Hawking temperature $T=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}$, where $\kappa$ is the surface gravity of the horizon; for Schwarzschild, $\kappa=c^2 \frac{df}{dr}(r_s)/2=c^4/(4GM)$ and $T=\frac{h\,c^{3}}{16\pi \,\pi\,G\,M\,k_{B}}$, inversely proportional to the mass.</p>
+<p>A black hole formed by collapse radiates thermally at the Hawking temperature $T=\frac{\kappa}{2\pi}$, where $\kappa$ is the surface gravity of the horizon; for Schwarzschild, $\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$ and $T=\frac{1}{8\pi G M}$, inversely proportional to the mass.</p>
 <p>The Unruh effect and Hawking radiation are the <strong>same KMS statement seen in different coordinates</strong>, not analogous phenomena. The Minkowski vacuum restricted to a Rindler wedge is KMS with respect to the boost flow at inverse temperature $2\pi c/a$; the vacuum of a collapsing background restricted to the exterior of a horizon is KMS with respect to the horizon-generating Killing flow at inverse temperature $2\pi c/\kappa$. The near-horizon region of a non-extremal horizon is a Rindler wedge with acceleration equal to the surface gravity, so Hawking radiation is the Unruh effect at the horizon's surface gravity, redshifted to infinity.</p>
 <p>The trap of confusing the proper acceleration with the surface gravity is stated and avoided: the static observer's proper acceleration $a(r)=c^2\frac{df}{dr}/(2\sqrt f)$ diverges at the horizon, while the redshifted product $a(r)\sqrt f=c^2\frac{df}{dr}/2=GM/r^2$ is finite and equals $\kappa$ at the horizon. The local Unruh temperature diverges; the redshift cancels it; the surface gravity is what remains.</p>
-<p>The trap of asserting the thermal spectrum is avoided by deriving it. The in and out modes are related by a Bogoliubov transformation; the negative-frequency coefficient $\beta_{ji}$ gives the particle number $\sum_i|\beta_{ji}|^2$; the horizon's branch point at $U=0$ produces the logarithmic phase $\exp(-i\theta_{\mathrm{pwt}})=(-U)^{i\omega/\kappa}$ and the exponential ratio $|\beta/\alpha|=\exp(-\pi\omega/\kappa)$; the in-vacuum is a two-mode squeezed state with that squeeze parameter; and the resulting geometric sums are exactly the Bose–Einstein and Fermi–Dirac distributions at temperature $\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}$. The temperature is checked independently against the Euclidean period $\beta=8\pi GM/c^3=2\pi c/\kappa$ and against the $M^{-1}$ scaling.</p>
+<p>The trap of asserting the thermal spectrum is avoided by deriving it. The in and out modes are related by a Bogoliubov transformation; the negative-frequency coefficient $\beta_{ji}$ gives the particle number $\sum_i|\beta_{ji}|^2$; the horizon's branch point at $U=0$ produces the logarithmic phase $\exp(-i\theta_{\mathrm{pwt}})=(-U)^{i\omega/\kappa}$ and the exponential ratio $|\beta/\alpha|=\exp(-\pi\omega/\kappa)$; the in-vacuum is a two-mode squeezed state with that squeeze parameter; and the resulting geometric sums are exactly the Bose–Einstein and Fermi–Dirac distributions at temperature $\frac{\kappa}{2\pi}$. The temperature is checked independently against the Euclidean period $\beta=8\pi GM=2\pi/\kappa$ and against the $M^{-1}$ scaling.</p>
 <p>The biquaternion framework supplies the algebraic home for the effect — the material sector $\mathbb{B}_{\Phi}$ for the field and its intrinsic imaginary time, the informational sector $\mathbb{B}_{\Psi}$ for the Hermitian modular generator, the zero-divisor cone for the local light cone — and it transcribes the Hawking calculation rather than deriving it. It contains no black-hole geometry and no dynamics, and it gives no correction to the standard temperature. Hawking radiation has never been observed; no claim of observation is made.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -522,19 +523,19 @@ $$</p>
 <td>Static observer's proper acceleration (diverges at $r_s$)</td>
 </tr>
 <tr>
-<td>$\kappa=c^2\frac{df}{dr}(r_s)/2=c^4/(4GM)$</td>
+<td>$\kappa=\frac{df}{dr}(r_s)/2=1/(4GM)$</td>
 <td>Surface gravity, acceleration normalization</td>
 </tr>
 <tr>
-<td>$\kappa_\omega=\kappa/c=c^3/(4GM)$</td>
+<td>$\kappa_\omega=\kappa=1/(4GM)$</td>
 <td>Surface gravity, frequency normalization</td>
 </tr>
 <tr>
-<td>$T_{\mathrm H}=\frac{h\,\kappa}{4\pi \,\pi\,c\,k_{B}}$</td>
+<td>$T_{\mathrm H}=\frac{\kappa}{2\pi}$</td>
 <td>Hawking temperature</td>
 </tr>
 <tr>
-<td>$\beta=\frac{h}{2\pi k_{B}\,T}$</td>
+<td>$\beta=\frac{1}{T}$</td>
 <td>Inverse temperature</td>
 </tr>
 <tr>

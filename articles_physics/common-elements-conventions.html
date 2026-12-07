@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Common Elements Conventions — Biquaternion Universe</title>
-  <meta name="description" content="This article collects the common elements: the glyphs and the objects a reader meets in every article, the quaternion and biquaternion families, the layer…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,6 +74,7 @@
 <p>----&gt; <a href="../articles_physics_simplified/common-elements-conventions_simplified.html">Simplified version of this article</a></p>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="introduction">Introduction</h2>
 <p>This article collects the common elements: the glyphs and the objects a reader meets in every article, the quaternion and biquaternion families, the layer glyphs, the gradient and the operators, the four-vectors and the currents, the fields, and the observables, states and quantum objects of the corpus.</p>
 <p>The physical units are in the companion article. <em>Physics Units and the Original Planck Units</em> fixes the five dimensions with their SI units, the rule that a display carries its whole dimension or none, and the Planck system the corpus declares and uses exclusively. This article assumes that ground and does not restate it: where a dimension appears here, it is the one the companion article assigns.</p>
@@ -143,15 +144,15 @@
 <td>$\tilde\pi$</td>
 <td>Canonical momentum</td>
 <td>$\tilde\pi_{\imath}=(p_{\imath}-\varkappa A_{\imath})e_t$, with the scalar part constrained or central</td>
-<td>$\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}$</td>
-<td>The canonical momentum of the canonical-quantization, Landau-level and quantum-gravity articles, $[\tilde\pi_x,\tilde\pi_y]=i \frac{h}{2\pi}\varkappa B_z e_t$. <strong>Untagged</strong>, because it is not a potent element, and the bare glyph now means this and nothing else</td>
+<td>The canonical momentum of the canonical-quantization, Landau-level and quantum-gravity articles, $[\tilde\pi_x,\tilde\pi_y]=i \frac{1}{2\pi}\varkappa B_z e_t$. <strong>Untagged</strong>, because it is not a potent element, and the bare glyph now means this and nothing else</td>
 </tr>
 <tr>
 <td>$\tilde{Ζ}$</td>
 <td>Root of a central value</td>
 <td>$Ζ_te_t+\vec{Ζ}$, with $\tilde{Ζ}^2=Q_te_t$, $Q_t$ central</td>
-<td>the root of the central value's unit, printed only when that unit is a square; $\mathrm{L}$ for a squared length, $1$ for a root of $1$</td>
+<td>the root of the central value's unit, printed only when that unit is a square; a ratio; $1$ for a root of $1$</td>
 <td>$\mathbb{B}$; $\mathbb{B}_{\Psi}$ for the roots $i\vec e_{\imath}$; $\mathbb{B}_{C}$ for $\pm i$</td>
 <td>For a root of $1$ the idempotents are $\tfrac12(e_t\pm\tilde{Ζ})$</td>
 </tr>
@@ -252,7 +253,7 @@ $$
 B_{\mathrm{right}}=\sqrt{\tilde U_{\mathrm{lor}}{}^{*}\tilde U_{\mathrm{lor}}}=\tilde u_{\mathrm r}^{-1}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}\neq\tilde U_{\Psi,\mathrm b}.
 
 $$</p>
-<p>The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{h}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+<p>The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 The two words are the left and the right polar decompositions of the same rotor. They share the rotation factor $\tilde u_{\mathrm r}$ and the Wigner angle; they differ in the boost, which has the same rapidity magnitude and the axis $\tilde u_{\mathrm r}^{-1}\vec u_{\mathrm b}\tilde u_{\mathrm r}$. Only the rotation factor and the Wigner angle are independent of the word, so a statement about "the boost factor" must name the word. The symbols $\tilde U_{\Psi,\mathrm b}$ and $B_{\mathrm{right}}$ are not interchangeable when the rotation axis is not parallel to the boost axis.</p>
 <p><strong>No hat accents.</strong> The series writes no hatted glyph, on an element of the algebra or anywhere else, and no hatted glyph is inherited from a neighbouring discipline. A unit direction carries the arrow, $\vec u_p$ along the momentum and $\vec e_x$ along the axis. A hat is not available for a new object, and an existing hatted symbol is rewritten without it: the positive polar factor is $\tilde Q_H$, the $*$-unitary polar factor is $\tilde Q_0=\tilde Q_H^{-1}\tilde Q$, and the normalised amplitude is $\tilde Q_{\mathrm n}=\tilde Q_H/\sqrt{2\langle\tilde Q_H,\tilde Q_H\rangle_{*}}$. The mathematical articles write Tate cohomology and profinite completions as $H^n_{\mathrm{Tate}}(G,M)$ and $G_{\mathrm{pf}}$.</p>
 <h3 id="the-gradient-and-the-operators">The Gradient and the Operators</h3>
@@ -272,17 +273,17 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde\nabla_\Phi$</td>
 <td>Biquaternionic gradient, one glyph in two coordinate sets</td>
 <td>$\tilde\nabla_\Phi=e_t\,\partial/\partial R_t+\vec e_x\,\partial/\partial R_x+\vec e_y\,\partial/\partial R_y+\vec e_z\,\partial/\partial R_z$ on the complex coordinates, which is $\tilde\nabla_\Phi=-i\,e_t\,\partial/\partial r'_t+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial r_{\imath}$ on the material coordinates, the tuple $(-i,1,1,1)$ on $r'_t,r_x,r_y,r_z$</td>
-<td>$\mathrm{L}^{-1}$</td>
+<td>a ratio</td>
 <td>Operator, $\mathbb{B}$-valued; anti-Hermitian, hence in $\mathbb{B}_{\Phi}$</td>
 <td>The anti-Hermitian part, $\tfrac12(\tilde\nabla_\Phi-\tilde\nabla_\Phi^{*})$, and the operator that differentiates the four material coordinates and no others. Its conjugate $(\tilde\nabla_\Phi)^{\natural}=-i\,e_t\,\partial/\partial r'_t-\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\,\partial/\partial r_{\imath}$ is the tuple $(-i,-1,-1,-1)$, anti-Hermitian with it, and is the second factor of $\Box_\Phi$</td>
 </tr>
 <tr>
 <td>$\tilde\nabla_{\mathrm{gco},\Phi}$</td>
 <td>Covariant gradient</td>
-<td>$\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+\frac{2\pi i\,ϙ}{h}\tilde A_{\Phi}=\sum_{\imath}  e_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}$, $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial/\partial R_{\imath}+\frac{2\pi i\,ϙ}{h}A_{\imath}$</td>
-<td>$\mathrm{L}^{-1}$</td>
+<td>$\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_{\Phi}=\sum_{\imath}  e_{\imath}\tilde\nabla_{\mathrm{gco},\Phi,\imath}$, $\tilde\nabla_{\mathrm{gco},\Phi,\imath}=\partial/\partial R_{\imath}+2\pi i\,ϙA_{\imath}$</td>
+<td>a ratio</td>
 <td>Operator, $\mathbb{B}$-valued</td>
-<td>The minimal coupling, covariant-derivative, minimal-coupling, Yang–Mills, instanton and Stueckelberg articles. It is the gradient with the coefficient replaced, not a derivative of its own: one index, one basis element, one coefficient per direction, and the basis untouched. Its conjugate is $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=\sum_{\imath} e_{\imath}^{\natural}\tilde\nabla_{\mathrm{gco},\Phi,\imath}$, the label before the involution. On the curvature it acts as $\tilde\nabla_{\mathrm{gco},\Phi}\tilde F=\tilde\nabla_\Phi\tilde F+\frac{2\pi i\,ϙ}{h}[\tilde A_{\Phi},\tilde F]$, the Yang–Mills current. The coupling is written $\frac{2\pi i\,ϙ}{h}$ throughout the series; the older articles write the same operator as $\tilde\nabla_\Phi+i\kappa\mathcal A$, with $\kappa=\frac{2\pi ϙ}{h}$ and $\mathcal A=\tilde A_{\Phi}$</td>
+<td>The minimal coupling, covariant-derivative, minimal-coupling, Yang–Mills, instanton and Stueckelberg articles. It is the gradient with the coefficient replaced, not a derivative of its own: one index, one basis element, one coefficient per direction, and the basis untouched. Its conjugate is $(\tilde\nabla_{\mathrm{gco},\Phi})^{\natural}=\sum_{\imath} e_{\imath}^{\natural}\tilde\nabla_{\mathrm{gco},\Phi,\imath}$, the label before the involution. On the curvature it acts as $\tilde\nabla_{\mathrm{gco},\Phi}\tilde F=\tilde\nabla_\Phi\tilde F+2\pi i\,ϙ[\tilde A_{\Phi},\tilde F]$, the Yang–Mills current. The coupling is written $2\pi i\,ϙ$ throughout the series; the older articles write the same operator as $\tilde\nabla_\Phi+i\kappa\mathcal A$, with $\kappa=2\pi ϙ$ and $\mathcal A=\tilde A_{\Phi}$</td>
 </tr>
 <tr>
 <td>$\tilde\Lambda_{\Phi,\mathrm{ret}}$</td>
@@ -290,7 +291,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde\Lambda_{\Phi,\mathrm{ret}}=\frac{1}{\kappa}(-ie_t+\vec u_R)=\frac{1}{\kappa}(-ie_t+u_{Rx}\vec e_x+u_{Ry}\vec e_y+u_{Rz}\vec e_z)=(\tilde\nabla_\Phi)^{\natural}r'_{\mathrm{ret},t}$, with $\kappa=1-\vec u_R\cdot\vec\beta$</td>
 <td>$1$</td>
 <td>$\mathbb{B}_{\Phi}$, null</td>
-<td>The gradient of the retarded time, also called the null retarded gradient: an element, not an operator, and $(\tilde\nabla_\Phi)^{\natural}\tilde Q=\tilde\Lambda_{\Phi,\mathrm{ret}}\,d\tilde Q/dr'_{\mathrm{ret},t}$ for a source depending on $r'_{\mathrm{ret},t}$ alone. The retarded time is a length here, so the coefficient is dimensionless and no factor of $c$ enters; read with the retarded time in seconds, the same coefficient is $\frac{1}{c\kappa}(-ie_t+\vec u_R)$ and carries $\mathrm{L}^{-1}\,\mathrm{T}$. It is a zero divisor, $\langle\tilde\Lambda_{\Phi,\mathrm{ret}}\rangle_{\natural}=0$, so it is null and not $*$-unitary at any $\kappa$. The $\kappa$ here is the retarded denominator, not the coupling of $\tilde\nabla_{\mathrm{gco},\Phi}$</td>
+<td>The gradient of the retarded time, also called the null retarded gradient: an element, not an operator, and $(\tilde\nabla_\Phi)^{\natural}\tilde Q=\tilde\Lambda_{\Phi,\mathrm{ret}}\,d\tilde Q/dr'_{\mathrm{ret},t}$ for a source depending on $r'_{\mathrm{ret},t}$ alone. The retarded time is a length here, so the coefficient is dimensionless and no factor of $c$ enters; read instead with the retarded time as a separate coordinate, the same coefficient carries the extra $1/c$. It is a zero divisor, $\langle\tilde\Lambda_{\Phi,\mathrm{ret}}\rangle_{\natural}=0$, so it is null and not $*$-unitary at any $\kappa$. The $\kappa$ here is the retarded denominator, not the coupling of $\tilde\nabla_{\mathrm{gco},\Phi}$</td>
 </tr>
 </tbody>
 </table></div>
@@ -311,15 +312,15 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde R_\Phi$</td>
 <td>Material four-position, the material part of $\tilde R$</td>
 <td>$\tilde R_\Phi=ir'_te_t+\vec r_\Phi=ir'_te_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z=r'_t(ie_t+\vec\beta)$, with $\vec r_\Phi=\int\vec\beta\,dr'_t$ and $\vec\beta=\vec v$</td>
-<td>$\mathrm{L}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The material part of the coordinate biquaternion, and the position of a world line; the translation displacement of the causality article is $\tilde{R}_{\Phi,\mathrm d}$ and of the Poincaré and conformal articles is $\tilde{R}_{\Phi,0}$. Its vector part is pure, $\vec r_\Phi=r_x\vec e_x+r_y\vec e_y+r_z\vec e_z$, and carries the arrow without the tilde. Earlier articles wrote the position as $\tilde Q$, which now denotes the general element; the second point of a convolution is $\tilde{R}_{\Phi,2}$</td>
 </tr>
 <tr>
 <td>$\tilde H_\Psi$</td>
 <td>Informational four-position, the informational part of $\tilde R$</td>
-<td>$\tilde H_\Psi=h_te_t+i\vec h_\Psi=h_te_t+i(h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z)$, with $h_t$ and $\vec h_\Psi$ real and in metres, $\langle\tilde H_\Psi\rangle_{\natural}=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$</td>
-<td>$\mathrm{L}$</td>
+<td>$\tilde H_\Psi=h_te_t+i\vec h_\Psi=h_te_t+i(h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z)$, with $h_t$ and $\vec h_\Psi$ real, $\langle\tilde H_\Psi\rangle_{\natural}=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Psi}$</td>
 <td>The informational part of the coordinate biquaternion, the four coordinates $h_t,h'_x,h'_y,h'_z$ and no others: Hermitian, with the temporal coefficient real and the three space coefficients imaginary. It is the complement of the row above and not a second spelling of it. $i\tilde R_\Phi=-r'_te_t+i\vec s_{\Psi,\Phi}$ is also Hermitian, and it carries the four material numbers in the informational slots, whereas this row carries the informational four. The letters are the glyph's own, $h_t$ and $h'_{\imath}$, with no second alphabet for the observable reading. Its discriminant $h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$ is of inertia $(1,3)$ and is not the interval of the material row</td>
 </tr>
@@ -327,15 +328,15 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde P_{\Phi}$</td>
 <td>Four-momentum</td>
 <td>$\tilde P_{\Phi}=ip'_te_t+\vec p_{\Phi}=ip'_te_t+p_x\vec e_x+p_y\vec e_y+p_z\vec e_z=i(E/c)e_t+\gamma m\vec v$, with $p'_t=E/c$, $p_{\imath}=\gamma m v_{\imath}$ and $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2c^2$</td>
-<td>$\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>$\tilde P_{\Phi}=m\tilde V_{\Phi}$; the letter is never generic. The temporal coefficient is a momentum and not a time, so the division by $c$ converts a quantity and not a coordinate, and it stays</td>
 </tr>
 <tr>
 <td>$\tilde\Upsilon_{\Phi}$</td>
 <td>Wave-number biquaternion; the four-momentum in inverse lengths</td>
-<td>$\tilde\Upsilon_{\Phi}=\frac{\tilde P_\Phi}{h}=i\nu_t^{\prime}e_t+\vec\nu_\Phi=i\nu_t^{\prime}e_t+\nu_{\Phi x}\vec e_x+\nu_{\Phi y}\vec e_y+\nu_{\Phi z}\vec e_z=i(\frac{E}{h\,c})e_t+\frac{\vec p_\Phi}{h}$, with $\nu_t^{\prime}=\frac{E}{h\,c}$ and $\vec\nu_\Phi=\frac{\vec p_\Phi}{h}$</td>
-<td>$\mathrm{L}^{-1}$</td>
+<td>$\tilde\Upsilon_{\Phi}=\tilde P_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi=i\nu_t^{\prime}e_t+\nu_{\Phi x}\vec e_x+\nu_{\Phi y}\vec e_y+\nu_{\Phi z}\vec e_z=i(E/c)e_t+\vec p_\Phi$, with $\nu_t^{\prime}=E/c$ and $\vec\nu_\Phi=\vec p_\Phi$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The quotient of the four-momentum by $h$; the element the gradient multiplies by and the d'Alembertian squares, $\tilde\nabla_\Phi\tilde{Ξ}=2\pi i\tilde\Upsilon_{\Phi}\tilde{Ξ}$ and $\Box_\Phi=-\,4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$ on a plane wave; its scalar coefficient gives $\nu_t^{\prime}$, the modulus of its vector part gives $\nu_{\Phi}$, and its own modulus gives $\nu_m$, which are the three wave numbers of <em>The Three Wavenumbers of a Particle</em></td>
 </tr>
@@ -343,7 +344,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde p$</td>
 <td>Canonical momentum quaternion</td>
 <td>$\tilde p=p_te_t+\vec p=p_te_t+p_x\vec e_x+p_y\vec e_y+p_z\vec e_z=\partial L/\partial(d\tilde q/dt')$, with $p_{\imath}\in\mathbb{R}$</td>
-<td>$\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{H}$</td>
 <td>Real quaternion with four components, scalar $p_t$ and vector $\vec p$; the Legendre conjugate of $\tilde q$. The maths articles bind it at the definition of a multiplication, $L_{\tilde p}(\tilde q_3)=\tilde p^{\natural}\tilde q_3$ for $\tilde p\in\mathbb{H}$; the letter is never generic</td>
 </tr>
@@ -351,15 +352,15 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde V_{\Phi}$</td>
 <td>Four-velocity</td>
 <td>$\tilde V_{\Phi}=iv'_te_t+\vec v_{\Phi}=iv'_te_t+v_x\vec e_x+v_y\vec e_y+v_z\vec e_z=v'_t(e_t+\vec\beta)$, with $v'_t=\gamma c=(1-\beta^2)^{-1/2}c$, $\vec v_{\Phi}=\gamma\vec v$, $\vec\beta=\vec v$ and $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^2$</td>
-<td>$\mathrm{L}\,\mathrm{T}^{-1}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
-<td>$\langle\tilde V_{\Phi}\rangle_{\natural}=-c^2$; both coefficients are speeds, and the temporal one is $d r'_t/d\tau$ with $\tau$ the proper time in seconds</td>
+<td>$\langle\tilde V_{\Phi}\rangle_{\natural}=-c^2$; both coefficients are speeds, and the temporal one is $d r'_t/d\tau$ with $\tau$ the proper time</td>
 </tr>
 <tr>
 <td>$\tilde Q_{\Phi}$</td>
 <td>Free material element</td>
 <td>$\tilde Q_{\Phi}=iq'_te_t+\vec Q_{\Phi}=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z=i(E/c)e_t+\vec p$, with $q'_t=E/c$</td>
-<td>$\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The argument of the mass-shell operator; it is not the particle's momentum and its norm is not fixed. The particle's momentum $\tilde P_{\Phi}$ is the fixed comparison point.</td>
 </tr>
@@ -367,7 +368,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\mathcal{M}(\tilde Q_{\Phi})$</td>
 <td>Mass-shell operator</td>
 <td>$\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}c^{2}$, with $N(\tilde P_{\Phi})=-m^{2}c^{2}$</td>
-<td>$\mathrm{M}^{2}\,\mathrm{L}^{2}\,\mathrm{T}^{-2}$</td>
+<td>a ratio</td>
 <td>central, $\mathbb{C}e_t$</td>
 <td>Real on real momenta; its zero set is the mass shell $N(\tilde Q_{\Phi})=-m^{2}c^{2}$, the inverse propagator $D_F=1/(\mathcal{M}-i\epsilon)$.</td>
 </tr>
@@ -375,7 +376,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$</td>
 <td>Four-force</td>
 <td>$\tilde{\mathcal F}_{\Phi,\mathrm{frc}}=if'_te_t+\vec f_{\Phi}=if'_te_t+f_x\vec e_x+f_y\vec e_y+f_z\vec e_z=d\tilde P_{\Phi}/d\tau=-\frac{ϙ}{c}\,P_{\mathbb{B}_{\Phi}}(\tilde V_{\Phi}\tilde F)$, with $f'_t=dp'_t/d\tau$, $\vec f_{\Phi}=d\vec p/d\tau$ and $p'_t=E/c$</td>
-<td>$\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The proper-time derivative of the four-momentum; the Lorentz-force article projects it onto the material sector, $P_{\mathbb{B}_{\Phi}}(\tilde Q)=\tfrac12(\tilde Q-\tilde Q^{*})$. The label $a$ numbers a particle, as in $\tilde{\mathcal F}_{\mathrm{frc},a}$</td>
 </tr>
@@ -391,7 +392,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde J_{\Phi}$</td>
 <td>Four-current; the Maxwell source; also the Noether current of a continuous symmetry; the programme's combined electro–gravimagnetic source</td>
 <td>$\tilde J_{\Phi}=ic\rho\,e_t+\vec J_{\Phi}=ic\rho\,e_t+J_x\vec e_x+J_y\vec e_y+J_z\vec e_z=\rho_0\tilde V_{\Phi}$, with $\rho=\gamma\rho_0$, $\vec J=\rho\vec v$ and $\langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural}=0$</td>
-<td>$\mathrm{Q}\,\mathrm{L}^{-2}\,\mathrm{T}^{-1}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$ for the Maxwell current; the programme's normalisation adds an $\mathbb{B}_{\Psi}$ magnetic source and is in neither sector when that source is nonzero</td>
 <td>$\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi})=0$; enters Maxwell as $Z\,\tilde J_{\Phi}$, so $\tilde\nabla_\Phi\tilde F=-Z\,\tilde J_{\Phi}$ with $Z=\sqrt{\mu/\epsilon}$ the wave impedance; the spatial part $\vec J$ is the current density. The axial current is $\tilde J_{\Phi,5}$. The electro-gravimagnetic programme writes the same glyph in its own normalisation, $\tilde J_{\Phi}=i\rho+\vec J$, whose magnetic part is its own; in terms of the Maxwell current $\tilde J_{\Phi}=ic\rho_Ee_t+\vec j_E$, the programme's current is $Z\,\tilde J_{\Phi}$ plus an element of $\mathbb{B}_{\Psi}$ carrying the magnetic charge density $\rho_H$ and current $\vec j_H$, and that added piece is the magnetic source. The lowercase form of the letter is not used</td>
 </tr>
@@ -399,7 +400,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde A_{\Phi}$</td>
 <td>Electromagnetic four-potential, abelian connection</td>
 <td>$\tilde A_{\Phi}=ia'_te_t+\vec A_{\Phi}=ia'_te_t+A_x\vec e_x+A_y\vec e_y+A_z\vec e_z=i(\xi_{\mathrm{scp}}/c)e_t+\vec A\in\mathbb{B}_{\Phi}$, modulo $\tilde A_{\Phi}\mapsto\tilde A_{\Phi}-\tilde\nabla_\Phi\chi$</td>
-<td>$\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-1}\,\mathrm{Q}^{-1}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>Its temporal parameter is $a'_t$, a real coefficient in the unit of $\vec A$, equal to $\xi_{\mathrm{scp}}/c$; the coefficient of $e_t$ is $A_t=i\,a'_t$, the general rule $A_t=a_t+i\,a'_t$ of <em>Algebra and Element Conventions</em>, §<em>The Elements and their Coefficients</em> holding with $a_t=0$. The potential of the minimal-coupling, hydrogen, Klein–Gordon, Hopf, quadrupole and self-dual articles; the tension biquaternion of the electro-gravimagnetic programme. In <em>The Stueckelberg Mechanism</em> the invariant combination $\tilde A_{\Phi,\mathrm u}=\tilde A_{\Phi}-\tilde\nabla_\Phi\xi_{\mathrm{cph}}$ is the connection in the unitary representative, with $\tilde A_{\Phi,\mathrm u}$ carrying this glyph</td>
 </tr>
@@ -407,7 +408,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde\Sigma_{\Psi}$</td>
 <td>Energy–momentum biquaternion</td>
 <td>$\tilde\Sigma_{\Psi}=we_t+\tfrac{i}{c}\vec S_{\mathrm P}=we_t+\tfrac{i}{c}(S_x\vec e_x+S_y\vec e_y+S_z\vec e_z)=\tfrac{\epsilon}{2}\tilde F\tilde F^{*}$ for the electromagnetic field, with $w=\tfrac12(\epsilon\vec E^2+\mu\vec H^2)=\tfrac{\epsilon}{2}\|\tilde F\|^{2}$ and $\vec S_{\mathrm P}=\vec E\times\vec H$; $\tilde\Sigma_{\Psi}=\tfrac12\tilde J_{\Phi,\mathrm{eg}}\circ\tilde J_{\Phi,\mathrm{eg}}^{*}$ for the programme's charge–current field, with $\tilde\Sigma_{\Psi,\Lambda}=\Lambda\Lambda^{*}$ and $\tilde\Sigma_{\Psi,\mathrm O}=\tfrac12\mathrm{O}\,\mathrm{O}^{*}$ for light and the photon cloud</td>
-<td>$\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-2}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Psi}$</td>
 <td>The energy–momentum element: the scalar part is the energy density and the vector part the flux, the time row of the stress–energy tensor, $T_{00}=-w$ and $T_{0k}=S_{\mathrm{P}\nu_{\Phi}}/c$. The element is Hermitian and the physical energy–momentum four-vector is its material reading, $-i\tilde\Sigma_{\Psi}=-iw e_t+\vec S_{\mathrm P}/c\in\mathbb{B}_{\Phi}$: the glyph is written once and the four-vector is the $\Phi$ multiple of it, not a second row. The capital is required by the case rule: the vector part is $i\vec S_{\mathrm P}/c$, imaginary, so the element is a biquaternion and not a real quaternion; the letter is also the source's, bound in the four programme articles</td>
 </tr>
@@ -415,7 +416,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde Q_{\Phi,\mathrm d}$</td>
 <td>Parameter of the linearized diffeomorphism</td>
 <td>$\tilde Q_{\Phi,\mathrm d}=iq'_te_t+\vec q_{\Phi}=iq'_te_t+q_x\vec e_x+q_y\vec e_y+q_z\vec e_z$, with $\zeta_{\jmath}=\langle\tilde Q_{\Phi,\mathrm d},\varepsilon_{\jmath}\rangle_{\natural}$; acts as $\delta\tilde E_{\Phi,\imath}\mapsto\delta\tilde E_{\Phi,\imath}-\partial_{\imath}\tilde Q_{\Phi,\mathrm d}$</td>
-<td>$\mathrm{L}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The image of the diffeomorphism vector, one element of $\mathbb{B}_{\Phi}$ whose four components remove four of the ten, $16=10+6\to6$. A parameter, not a connection, and written $\tilde Q_{\Phi,\mathrm d}$, not $\mathcal{M}_{\mathrm{mod}}$; the central scalar $\Gamma$ of $\tilde A_{\Phi}\mapsto\tilde A_{\Phi}-\tilde\nabla_\Phi\Gamma$ is the abelian case</td>
 </tr>
@@ -471,15 +472,15 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde F$</td>
 <td>Field strength</td>
 <td>$i\vec E-c\vec B$, scalar part zero</td>
-<td>$\mathrm{M}\,\mathrm{L}\,\mathrm{T}^{-2}\,\mathrm{Q}^{-1}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{V}$</td>
-<td>The one fixed field, in $\mathrm{V\,m^{-1}}$: it enters $\tilde\nabla_\Phi\tilde F=-Z\,\tilde J_{\Phi}$ and is never a generic field. A generic element-valued field is the $\xi$ family, written $\tilde{Ξ}$ and qualified by a caret where an article names its role; the derivation articles' $\tilde Q_{\mathrm f}$ follows the same rule. One bound use remains outside the field strength: <em>Fueter Theory for Quaternions</em> writes the Fueter–Sce construction $\tilde F=\Delta_\Phi^{(n-1)/2}f_{\mathrm{ax},0}$, a function bound at its definition. The dual in the tensor articles is $F_{\mathrm{dual}}$, tilde-free. The letters named <em>phi</em> and <em>psi</em>, in either case and in every variant, are not used: the scalar potential is the field $Ξ$, the spinor field is $\tilde{Ξ}$, and the rapidity is $\theta_{\mathrm{rpd}}$</td>
+<td>The one fixed field, in field units: it enters $\tilde\nabla_\Phi\tilde F=-Z\,\tilde J_{\Phi}$ and is never a generic field. A generic element-valued field is the $\xi$ family, written $\tilde{Ξ}$ and qualified by a caret where an article names its role; the derivation articles' $\tilde Q_{\mathrm f}$ follows the same rule. One bound use remains outside the field strength: <em>Fueter Theory for Quaternions</em> writes the Fueter–Sce construction $\tilde F=\Delta_\Phi^{(n-1)/2}f_{\mathrm{ax},0}$, a function bound at its definition. The dual in the tensor articles is $F_{\mathrm{dual}}$, tilde-free. The letters named <em>phi</em> and <em>psi</em>, in either case and in every variant, are not used: the scalar potential is the field $Ξ$, the spinor field is $\tilde{Ξ}$, and the rapidity is $\theta_{\mathrm{rpd}}$</td>
 </tr>
 <tr>
 <td>$\tilde{\mathcal F}$</td>
 <td>Power–force biquaternion</td>
-<td>$\tilde{\mathcal F}=i\,\epsilon\,\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$, with $\tilde J_{\Phi,\mathrm{eg}}=i\rho+\vec J$, $\rho=\rho_E/\epsilon-ic\rho_H$ and $\vec J=c\mu\vec j_E-i\vec j_H$, every entry in $\mathrm{V\,m^{-2}}$</td>
-<td>$\mathrm{M}\,\mathrm{L}^{-1}\,\mathrm{T}^{-3}$ as a power density; $\mathrm{M}\,\mathrm{L}^{-2}\,\mathrm{T}^{-2}$ as a force density</td>
+<td>$\tilde{\mathcal F}=i\,\epsilon\,\tilde J_{\Phi,\mathrm{eg}}\circ\tilde F_2$, with $\tilde J_{\Phi,\mathrm{eg}}=i\rho+\vec J$, $\rho=\rho_E/\epsilon-ic\rho_H$ and $\vec J=c\mu\vec j_E-i\vec j_H$, every entry a ratio</td>
+<td>a ratio throughout, as a power density and a force density</td>
 <td>$\mathbb{B}$; neither sector in general</td>
 <td>The scalar part is a power density and the vector part a force density, per unit volume: the density counterpart of the per-particle four-force $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$, and not $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$ itself. The scalar part is complex, which is why the glyph is a majuscule. The field strength of the other field of the mutual pair is $\tilde F_2$, the second of the pair, the first being $\tilde F_1=\tilde F$; the same numeral marks the field in the transformed frame, $\tilde F_2=\tilde U^{\natural}\tilde F\tilde U$, when an article contrasts the two frames. The numeral is a field label, not a derivative and not the dual $-i\tilde F$. The three fixing condition articles write the same glyph for the field strength or the non-abelian curvature, a second role</td>
 </tr>
@@ -495,14 +496,14 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde{G}_{\Phi,\tilde\nabla_\Phi}$</td>
 <td>Biquaternionic Green's function of the first-order operator</td>
 <td>$\tilde{G}_{\Phi,\tilde\nabla_\Phi}=(\tilde\nabla_\Phi)^{\natural}G_{\Box,\Phi}$</td>
-<td>$\mathrm{L}^{-3}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Phi}$</td>
 <td>The kernel that inverts $\tilde\nabla_\Phi$, with $\tilde\nabla_\Phi\tilde{G}_{\Phi,\tilde\nabla_\Phi}=-\delta^{(4)}$; its scalar part is imaginary and its vector part real. The subscript names the operator inverted, as $G_{\Box,\Phi}$ names $\Box_\Phi$; the numeral $\tilde G_1$ is not used, since there is no second kernel and $G_1$ is the boost generator of <em>The Unruh Effect in Biquaternionic Form</em>. The scalar kernel $G_{\Box,\Phi}$ and the scalar amplitudes $G(\omega,\vec p)$, $G_F(\omega,\vec p)$ take no tilde</td>
 </tr>
 <tr>
 <td>$\tilde Q_{\mathrm{amp}}$</td>
 <td>Constant amplitude of the central-phase plane wave</td>
-<td>$\tilde{Ξ}_{\tilde P_\Phi}(\tilde R_\Phi)=\tilde Q_{\mathrm{amp}}\exp\!\big(i\operatorname{Sc}(\tilde\Upsilon_{\Phi}\tilde R_\Phi^{\natural})\big)$, with $\tilde\Upsilon_{\Phi}=\frac{\tilde P_\Phi}{h}$, so that the exponent is a pure number</td>
+<td>$\tilde{Ξ}_{\tilde P_\Phi}(\tilde R_\Phi)=\tilde Q_{\mathrm{amp}}\exp\!\big(i\operatorname{Sc}(\tilde\Upsilon_{\Phi}\tilde R_\Phi^{\natural})\big)$, with $\tilde\Upsilon_{\Phi}=\tilde P_\Phi$, so that the exponent is a pure number</td>
 <td>that of $\tilde{Ξ}$</td>
 <td>$\mathbb{B}$</td>
 <td>The external-leg amplitude of <em>The LSZ Reduction Formula in Biquaternionic Form</em>, bound where it is introduced; a general element with a complex scalar part, hence the majuscule. It replaced the earlier $\tilde w$</td>
@@ -534,7 +535,7 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$\tilde H_\Psi$</td>
 <td>General Hermitian observable</td>
 <td>$\tilde H_\Psi=h_te_t+i\vec h_\Psi=h_te_t+i(h'_x\vec e_x+h'_y\vec e_y+h'_z\vec e_z)=\tfrac12(\tilde Q+\tilde Q^{*})$, with $h_t,h'_x,h'_y,h'_z\in\mathbb{R}$</td>
-<td>none fixed; $\mathrm{L}$ when the element is read as a position</td>
+<td>none fixed; a ratio when the element is read as a position</td>
 <td>$\mathbb{B}_{\Psi}$</td>
 <td>The Born pairing is $2\langle\tilde{Ϛ}_{\Psi},e_t\rangle_{*}$-normalised at $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi^{*})=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)$, read in the $2\times2$ image as $2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)$; the coefficients are $h_t,h'_x,h'_y,h'_z$, the same four the informational part of $\tilde R$ carries</td>
 </tr>
@@ -542,15 +543,15 @@ The two words are the left and the right polar decompositions of the same rotor.
 <td>$-i\tilde H_\Psi$</td>
 <td>Generator of the Schrödinger equation</td>
 <td>$-i\tilde H_\Psi=-ih_te_t+\vec h_\Psi=ih'_te_t+\vec h_\Psi$, with $h'_t=-h_t$: the anti-Hermitian generator, $-i$ times the observable $\tilde H_\Psi$</td>
-<td>that of $\tilde H_\Psi$; $\mathrm{L}^{-1}$ when divided by $\frac{h}{2\pi}\,c$</td>
+<td>that of $\tilde H_\Psi$; a ratio when divided by $\frac{1}{2\pi}\,c$</td>
 <td>$\mathbb{B}_{\Phi}$</td>
-<td>Not a second glyph: the observable's own, with $i$ in front. The generator of the second writing is $\partial_{r'_t}\tilde\Xi=(-i\tilde H_\Psi)\frac{2\pi \tilde\Xi}{h\,c}$; the division by $\frac{h}{2\pi}\,c$ is a change of unit and stays outside the glyph</td>
+<td>Not a second glyph: the observable's own, with $i$ in front. The generator of the second writing is $\partial_{r'_t}\tilde\Xi=(-i\tilde H_\Psi)\frac{2\pi \tilde\Xi}{c}$; the division by $\frac{1}{2\pi}\,c$ is a change of unit and stays outside the glyph</td>
 </tr>
 <tr>
 <td>$\tilde S_{\Psi}$</td>
 <td>Spin operators</td>
 <td>$\tilde S_{\Psi,k}=is\vec e_{\imath}=\tfrac{m\,c}{4\pi\nu_m}i\vec e_{\imath}$, with $s=\tfrac{m\,c}{4\pi\nu_m}$; summed over the three, $\sum_{\imath\in\{x,y,z\}}\tilde S_{\Psi,k}=\tfrac{m\,c}{4\pi\nu_m}i(\vec e_x+\vec e_y+\vec e_z)$, and $\tilde S_{\Psi,\pm}=\tfrac{m\,c}{4\pi\nu_m}(i\vec e_x\mp\vec e_y)$</td>
-<td>$\mathrm{M}\,\mathrm{L}^{2}\,\mathrm{T}^{-1}$</td>
+<td>a ratio</td>
 <td>$\mathbb{B}_{\Psi}$</td>
 <td>The vector slots of $\mathbb{B}_{\Psi}$. The total of several angular momenta is $\tilde S_{\Psi,\mathrm{tot},k}=\tilde L_{\imath}+\tilde S_{\Psi,k}$ or a sum of factor spins, never a bare $\tilde S_{\Psi}$</td>
 </tr>
@@ -584,11 +585,11 @@ The two words are the left and the right polar decompositions of the same rotor.
 <p><strong>The state takes the stigma, because the majuscule of rho is taken.</strong> The case rule asks a complex element for an upper-case glyph, and the upper-case rho is drawn as $P$ and names the four-momentum $\tilde P_{\Phi}$, which the series never writes otherwise. The state therefore takes a capital that names nothing else in the corpus, the <strong>stigma</strong> $Ϛ$ (U+03DA). The glyph is bound to the state and is never generic; no lowercase rho and no varrho spelling of it is written. Bare $\rho$ is not the state: it keeps its other roles, the charge density and the radial coordinate among them. The matrix image takes no tilde, as for every element. A state named for the operator that defines it carries that operator as the second element of the subscript, $\tilde{Ϛ}_{\Psi,Q}=\tilde Q\tilde Q^{*}/2\langle\tilde Q,\tilde Q\rangle_{*}$.</p>
 <p><strong>The quantum and relativistic coefficients carry a letter of their own.</strong> Five objects once shared one glyph behind different subscripts, and each now takes the letter of its object. The Kraus operator is $\tilde M_{\mathrm{kraus}}$, and the outcome label follows the word in the same subscript, $\tilde M_{\mathrm{kraus},y}$, $\tilde M_{\mathrm{kraus},l}$, $\tilde M_{\mathrm{kraus},1,2}$. The modular Hamiltonian is $\tilde H_{\Psi,\mathrm{modular}}=-\log\tilde{Ϛ}_{\Psi}$, and the state it is taken of follows the word, $\tilde H_{\Psi,\mathrm{modular},\sigma}$. The retarded-time gradient coefficient is $\tilde\Lambda_{\Phi,\mathrm{ret}}$. The four-force is $\tilde{\mathcal F}_{\Phi,\mathrm{frc}}$, the force member of the $\tilde{\mathcal F}$ family that also carries the power–force biquaternion, and a particle label follows the word, $\tilde{\mathcal F}_{\mathrm{frc},a}$. The null covector of the curved-spacetime article is $\tilde{\mathcal L}_{\Phi,\mathrm{null}}$, the null member of the $\tilde{\mathcal L}_{\Phi}$ family that also carries the future null four-vector of a pure state.</p>
 <p><strong>The word is what separates them, and it is written in full</strong>: a one-letter label on a shared glyph is a number in disguise, and a reader cannot tell which object a bare subscript names without a table. The bare letter $K$ names none of them: the propagation kernel is $G_{\mathrm{prop}}$, the oscillator kernel $G_{\mathrm{osc},\omega}$, the CTP entries $G_{\mathrm{ctp},\pm\pm}$, the boost generator $B_{\mathrm{boost},k}$, the Vekua and Cauchy-type operators $V_{\mathrm{vek},\alpha}$, the Maxwell kernel $\mathcal M_{\mathrm{maxw}}$, the kinetic energy $T_{\mathrm{kin},a}$ and the modified Bessel function $\mathrm{Ki}_{1}$. The Keldysh component is $G_{\mathrm{Kel}}$; the Kraus label is written in full on every Kraus operator, $M_{\mathrm{kraus},0}$, $M_{\mathrm{kraus},1}$, $M_{\mathrm{kraus},2}$. The tilde-free objects follow the same rule: the modular Hamiltonian is $H_{\mathrm{modular}}$, the kinetic operator $W_{\mathrm{kinetic}}=\Box_\Phi-4\pi^{2}\nu_m^{2}$, the Lorentz four-force $F_{\mathrm{lor},\imath}=ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$ and the contortion $N_{\mathrm{cont},k\imath\jmath}$, each with the label of its object after the word.</p>
-<p><strong>The wave number is $\tilde\Upsilon_{\Phi}$ and is always written with its subscript, and the letter $\mathrm{Kr}$ is the Krein form.</strong> The wave number is one element, defined by one division and by nothing else: $\tilde\Upsilon_{\Phi}=\frac{\tilde P_\Phi}{h}$, whose temporal coefficient is $\nu_t^{\prime}=\frac{E}{h\,c}$ and whose vector part is $\vec\nu_\Phi=\frac{\vec p_\Phi}{h}$, with $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_t^{\prime\,2}+\lvert\vec\nu_\Phi\rvert^{2}=-\nu_m^{2}$. The gradient acts by left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$ and the d'Alembertian by $-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$, so the wave number, the symbol of the gradient and the four-momentum read in inverse lengths are one object, and the three wave numbers of <em>The Three Wavenumbers of a Particle</em> are its scalar coefficient, the modulus of its vector part and its norm.</p>
-<p><strong>Two component-wise readings convert it and are not rival definitions.</strong> A display that writes the symbol by components writes $\nu_t^{\prime}-i\vec\nu_\Phi=-i\tilde\Upsilon_{\Phi}$, with $\nu_t^{\prime}=\omega/(2\pi c)$ and $\vec\nu_\Phi=\frac{\vec p}{h}$, both entries inverse lengths, and the norm reads $\nu_t^{\prime\,2}-\lvert\vec\nu_\Phi\rvert^{2}=\nu_m^{2}$; a display that keeps the coefficients momenta writes instead $-p_te_t+i\vec p=+i h\,\tilde\Upsilon_{\Phi}$, with $p_t=E/c$, and its norm reads $p_t^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}=h^{2}\nu_m^{2}$; the division by $h$ is the whole of the conversion between the two readings. The bare letter $\mathrm{Kr}$ is the fourth of the norms, $P$, $N$, $H$ and $\mathrm{Kr}$, the Krein form and its norm of <em>Norm and Pairing Conventions</em>; the two are read apart by the tilde, and neither is a generic element.</p>
+<p><strong>The wave number is $\tilde\Upsilon_{\Phi}$ and is always written with its subscript, and the letter $\mathrm{Kr}$ is the Krein form.</strong> The wave number is one element, defined by one division and by nothing else: $\tilde\Upsilon_{\Phi}=\tilde P_\Phi$, whose temporal coefficient is $\nu_t^{\prime}=E/c$ and whose vector part is $\vec\nu_\Phi=\vec p_\Phi$, with $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_t^{\prime\,2}+\lvert\vec\nu_\Phi\rvert^{2}=-\nu_m^{2}$. The gradient acts by left multiplication by $2\pi i\tilde\Upsilon_{\Phi}$ and the d'Alembertian by $-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$, so the wave number, the symbol of the gradient and the four-momentum read in inverse lengths are one object, and the three wave numbers of <em>The Three Wavenumbers of a Particle</em> are its scalar coefficient, the modulus of its vector part and its norm.</p>
+<p><strong>Two component-wise readings convert it and are not rival definitions.</strong> A display that writes the symbol by components writes $\nu_t^{\prime}-i\vec\nu_\Phi=-i\tilde\Upsilon_{\Phi}$, with $\nu_t^{\prime}=\omega/(2\pi c)$ and $\vec\nu_\Phi=\vec p$, both entries inverse lengths, and the norm reads $\nu_t^{\prime\,2}-\lvert\vec\nu_\Phi\rvert^{2}=\nu_m^{2}$; a display that keeps the coefficients momenta writes instead $-p_te_t+i\vec p=+i\,\tilde\Upsilon_{\Phi}$, with $p_t=E/c$, and its norm reads $p_t^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}=\nu_m^{2}$; the two readings coincide once the momenta are written in these units. The bare letter $\mathrm{Kr}$ is the fourth of the norms, $P$, $N$, $H$ and $\mathrm{Kr}$, the Krein form and its norm of <em>Norm and Pairing Conventions</em>; the two are read apart by the tilde, and neither is a generic element.</p>
 <h2 id="summary">Summary</h2>
 <p><strong>The units are in the companion article.</strong> <em>Physics Units and the Original Planck Units</em> fixes the five dimensions, the rule of the display, and the Planck system the corpus declares; this article does not repeat them.</p>
-<p>The coefficients of one element share one unit, and the default temporal slot is $i r'_t$ in metres, with $t'=r'_t/c$ and $g_{tt}=-c^{2}$ stated where an article uses the seconds. A dimensionless number carries no unit and no conversion; $S$ is read by its subscript and $\mu$ by context between the permeability and the direction label, the inverse length of a mass being written $\lambda_m^{-1}$. A mass is a kilogram, or a ratio of two masses written on the page, never a number of electronvolts and never an electronvolt divided by $c^{2}$; an energy in electronvolts stays legal, and the distinction between the two is the whole of the rule.</p>
+<p>The coefficients of one element share one scale, and the default temporal slot is $i r'_t$, with $t'=r'_t/c$ and $g_{tt}=-c^{2}$ stated where an article needs them. Every number is a ratio and carries no conversion; $S$ is read by its subscript and $\mu$ by context between the permeability and the direction label, the inverse length of a mass being written $\lambda_m^{-1}$. A mass is a ratio of two masses written on the page, never a count of energy units and never an energy unit divided by $c^{2}$; an energy is a ratio on the page too, and the distinction between mass and energy is the whole of the rule.</p>
 <p>The tilde-marked glyphs a reader meets in every article are collected here, with the role, the formula, the dimension, the space and the meaning of each. The collection is a closed list: no tilde is written on an array, no glyph is invented for an operator, which takes a label on an existing glyph instead of a letter of its own, and no letter is reused for a second object of the same layer. Each glyph is written once: the sector letter names the sector its element lies in, and the same four real numbers are not catalogued a second time under the other letter. The norms they are read against are fixed in <em>Norm and Pairing Conventions</em>, and the tilde-free glyphs are collected in <em>Algebra and Element Conventions</em>, §<em>Summary of Notation</em>.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
@@ -605,19 +606,19 @@ The two words are the left and the right polar decompositions of the same rotor.
 </tr>
 <tr>
 <td>$h_t$, $\vec h_\Psi$</td>
-<td>The informational coordinate, the other four of the eight, all four coefficients in metres; the two rows together are $\tilde R=\tilde R_\Phi+\tilde H_\Psi$</td>
+<td>The informational coordinate, the other four of the eight, all four coefficients on the same scale; the two rows together are $\tilde R=\tilde R_\Phi+\tilde H_\Psi$</td>
 </tr>
 <tr>
 <td>$\mu$</td>
 <td>Permeability in $c=1/\sqrt{\epsilon\mu}$, or direction label in $e_{\imath}$ and $Q_{\imath}$; read by context, and never the inverse length of a mass, which is $\nu_m$</td>
 </tr>
 <tr>
-<td>$\nu_m=\frac{m\,c}{h}$, $\nu_{\Phi}=\lvert\vec\nu_\Phi\rvert$, $\nu_t^{\prime}=\frac{E}{h\,c}$</td>
-<td>The three wave numbers of a particle, read off $\tilde\Upsilon_{\Phi}=\frac{\tilde P_\Phi}{h}$: the scalar coefficient carries the primed $t$, the vector part the sector letter $\Phi$, and the modulus of the element is $\nu_m$; none of them is ever bare, and the spatial index is $k$</td>
+<td>$\nu_m=m\,c$, $\nu_{\Phi}=\lvert\vec\nu_\Phi\rvert$, $\nu_t^{\prime}=E/c$</td>
+<td>The three wave numbers of a particle, read off $\tilde\Upsilon_{\Phi}=\tilde P_\Phi$: the scalar coefficient carries the primed $t$, the vector part the sector letter $\Phi$, and the modulus of the element is $\nu_m$; none of them is ever bare, and the spatial index is $k$</td>
 </tr>
 <tr>
-<td>$\tilde\Upsilon_{\Phi}=\frac{\tilde P_\Phi}{h}=i\nu_t^{\prime}e_t+\vec\nu_\Phi$</td>
-<td>The wave number itself; $\mathrm{L}^{-1}$; its norm is $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, the gradient multiplies by $2\pi i\tilde\Upsilon_{\Phi}$ and the d'Alembertian by $-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$; two component-wise readings, $\nu_t^{\prime}-i\vec\nu_\Phi$ and $-p_te_t+i\vec p$, are $-i\tilde\Upsilon_{\Phi}$ and $+i h\,\tilde\Upsilon_{\Phi}$</td>
+<td>$\tilde\Upsilon_{\Phi}=\tilde P_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$</td>
+<td>The wave number itself; a ratio; its norm is $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$, the gradient multiplies by $2\pi i\tilde\Upsilon_{\Phi}$ and the d'Alembertian by $-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}$; two component-wise readings, $\nu_t^{\prime}-i\vec\nu_\Phi$ and $-p_te_t+i\vec p$, are $-i\tilde\Upsilon_{\Phi}$ and $+i\,\tilde\Upsilon_{\Phi}$</td>
 </tr>
 <tr>
 <td>$\lambda_m=\frac{1}{\nu_m}$, $\lambda_\Phi=\frac{1}{\nu_{\Phi}}$, $\lambda_t=\frac{1}{\nu_t^{\prime}}$</td>

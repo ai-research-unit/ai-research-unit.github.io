@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Chain of Electrodynamics: The Propagators, the Generating Functional, and the Cross Section — Biquaternion Universe</title>
-  <meta name="description" content="What this article is. The chain slot of Biquaternion Universe Quantum Electrodynamics. It is the ladder from the action to the cross section, and it names…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,6 +74,7 @@
 <p>----&gt; <a href="../articles_physics_simplified/the-chain-of-electrodynamics-the-propagators-the-generating-functional-and-the-cross-section_simplified.html">Simplified version of this article</a></p>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="introduction">Introduction</h2>
 <p><strong>What this article is.</strong> The chain slot of <em>Biquaternion Universe Quantum Electrodynamics</em>. It is the ladder from the action
 to the cross section, and it names the rung each later article occupies.</p>
@@ -219,14 +220,14 @@ Z[J,\bar\eta,\eta]
 =\int\mathcal D A\,\mathcal D\psi\,\mathcal D\bar\psi\;
 \exp\Bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\Bigr),
 \qquad
-\theta_{\mathrm{act}}=\frac{2\pi S}{h},
+\theta_{\mathrm{act}}=2\pi S,
 \qquad
-\theta_{\mathrm{src}}=\frac{2\pi}{h}\Bigl(\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\Bigr).
+\theta_{\mathrm{src}}=2\pi\Bigl(\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\Bigr).
 $$</p>
 <p><strong>The two sources.</strong> $J$ couples to the photon and the Grassmann pair $\bar\eta,\eta$ to the fermion. The sources are
 external probes and not fields: nothing is added to the measure, and a dynamical source would make the object a
 two-field partition function.</p>
-<p><strong>The two angles are dimensionless for one reason.</strong> Each is an action divided by $h/2\pi$: $\theta_{\mathrm{act}}$ is
+<p><strong>The two angles are dimensionless for one reason.</strong> Each is an action divided by $1/(2\pi)$: $\theta_{\mathrm{act}}$ is
 the field action's, and $\theta_{\mathrm{src}}$ is the source pairing's, which is a bilinear form with the dimensions
 of an action. One constant makes both dimensionless, and that is why the chain prints no separate normalisation for
 the source.</p>
@@ -234,7 +235,7 @@ the source.</p>
 with no external point. The logarithm $W=-i\ln(Z/Z[0])$ removes the disconnected diagrams with several components, and
 the Legendre transform of $W$ is the effective action $\Gamma$. The chain is the three operations in that order.</p>
 <p><strong>The expansion.</strong> $Z$ is analytic in the sources about zero and its Taylor coefficients are the correlators. The
-$n$-th derivative brings down $n$ fields and $n$ factors of $2\pi/h$, and the correlator is the derivative with the
+$n$-th derivative brings down $n$ fields and $n$ factors of $2\pi$, and the correlator is the derivative with the
 factors divided out. <a href="the-generating-functional-of-electrodynamics-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional of Electrodynamics</a>
 carries the derivation, and <a href="the-generating-functional-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">The Generating Functional</a>
 states the general case.</p>
@@ -329,11 +330,11 @@ massless $2\to2$ cross section is in the amplitude and in $1/s$.</p>
 <p><strong>The numbers.</strong> For $e^{+}e^{-}\to\mu^{+}\mu^{-}$ the amplitude of <a href="the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes.html">The QED Feynman Rules</a>
 gives $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$, so</p>
 <p>$$
-\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
+\frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4(2\pi)^{2}s}\bigl(1+\cos^{2}\theta\bigr),
 \qquad
-\sigma=\frac{4\pi\alpha^{2}}{3s}=\frac{86.8\ \mathrm{nb}}{s/[\mathrm{GeV}^{2}]} .
+\sigma=\frac{4\pi\alpha^{2}}{3(2\pi)^{2}s}=\frac{5.65\times10^{-6}}{s} .
 $$</p>
-<p>The integral is elementary: $\int\mathrm d\Omega\,(1+\cos^{2}\theta)=16\pi/3$. At $\sqrt s=10$ GeV the number is $0.87$ nb.</p>
+<p>The integral is elementary: $\int\mathrm d\Omega\,(1+\cos^{2}\theta)=16\pi/3$. At $\sqrt s=3.27\times10^{-19}$ the number is $5.30\times10^{31}$.</p>
 <p><strong>The dimensions.</strong> In the unit-action convention $\mathcal M$ is dimensionless, $s$ has mass dimension two, and the
 cross section has dimension minus two — an area. The phase space supplies the remaining factors, and the
 bookkeeping is why the flux and the measure are written together rather than separately.</p>
@@ -363,7 +364,7 @@ objects, not the ladder.</p>
 <ol>
 <li>The rungs. Eight, each a functional of the one above.</li>
 <li>The sources. Two: $J$ for the photon and $\bar\eta,\eta$ for the fermion.</li>
-<li>The angle. $\theta=2\pi S/h$; the source pairing carries the same $2\pi/h$.</li>
+<li>The angle. $\theta=2\pi S$; the source pairing carries the same $2\pi$.</li>
 <li>The operations. Division removes the vacuum diagrams; the logarithm removes the disconnected ones.</li>
 <li>The propagators. Two; a third if the scalar is kept.</li>
 <li>The gauge parameter. $\xi$ cancels from physical amplitudes.</li>
@@ -373,7 +374,7 @@ objects, not the ladder.</p>
 <li>The parameters. None added by the chain.</li>
 <li>The free orders. $G_1=0$, $G_2=D$, $G_3=0$, $G_4$ the three pairings.</li>
 <li>The massless $2\to2$. Flux $1/(2s)$, $\mathrm d\Phi_2=\mathrm d\Omega/(32\pi^{2})$, so $\mathrm d\sigma/\mathrm d\Omega=|\mathcal M|^{2}/(64\pi^{2}s)$.</li>
-<li>The annihilation rate. $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ gives $\sigma=4\pi\alpha^{2}/(3s)=86.8\,\mathrm{nb}/s[\mathrm{GeV}^{2}]$.</li>
+<li>The annihilation rate. $\overline{|\mathcal M|^{2}}=ϙ^{4}(1+\cos^{2}\theta)$ gives $\sigma=4\pi\alpha^{2}/(3(2\pi)^{2}s)=5.65\times10^{-6}/s$.</li>
 <li>The optical theorem. $2\,\mathrm{Im}\,T=T^{\dagger}T$; empty at tree, filled by the $s$-channel cut at one loop.</li>
 </ol>
 <h2 id="summary">Summary</h2>
@@ -382,7 +383,7 @@ Each rung is a functional of the one above, and each discards what the next does
 <p>The abelian sector's chain has two sources, two propagators and one vertex, and its gauge parameter cancels from every
 physical amplitude. The $S$-matrix is the on-shell amputated correlator and the cross section is its square times the
 flux. The three numerical rungs are one formula: $\mathrm d\sigma/\mathrm d\Omega=|\mathcal M|^{2}/(64\pi^{2}s)$ for a
-massless $2\to2$ process, $4\pi\alpha^{2}/(3s)$ for annihilation.</p>
+massless $2\to2$ process, $4\pi\alpha^{2}/(3(2\pi)^{2}s)$ for annihilation.</p>
 <p>The loops are corrections to the objects the chain names, and the regulator slot renormalises the objects and not the
 ladder. Nothing in the chain adds a parameter, and the only place the chain meets the quantum is the optical
 theorem's imaginary part.</p>

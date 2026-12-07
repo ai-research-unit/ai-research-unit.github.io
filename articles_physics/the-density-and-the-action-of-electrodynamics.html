@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Density and the Action of Electrodynamics: Maxwell, Dirac, and the One Charge — Biquaternion Universe</title>
-  <meta name="description" content="What this article is. The density slot of Biquaternion Universe Quantum Electrodynamics. It writes the integrand and the functional, and it states which…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,6 +74,7 @@
 <p>----&gt; <a href="../articles_physics_simplified/the-density-and-the-action-of-electrodynamics_simplified.html">Simplified version of this article</a></p>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="introduction">Introduction</h2>
 <p><strong>What this article is.</strong> The density slot of <em>Biquaternion Universe Quantum Electrodynamics</em>. It writes the integrand and
 the functional, and it states which coefficient the gauge principle fixes and which it leaves to measurement.</p>
@@ -87,14 +88,14 @@ continued.</p>
 \mathcal L_{\mathrm{em}}
 =-\tfrac14 F_{\mu\nu}F_{\mu\nu}
 +\sum_{f\in\mathrm{ch}}\bar\psi_f\,i\gamma_\mu\partial_\mu\psi_f
--\frac{2\pi ϙ}{h}\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f
+-2\pi ϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f
 -\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f
 +\mathcal L_{\mathrm{scalar}}\;,\qquad
 \mathcal L_{\mathrm{scalar}}=(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
 -\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2}
 \;}
 $$</p>
-<p>with $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$.</p>
+<p>with $D_\mu=\partial_\mu+2\pi iϙA_\mu$.</p>
 <p><strong>What it does not do.</strong> It does not vary the density and it does not fix a gauge. The field-equation slot varies, and
 the gauge slot fixes. This article states the object those two slots act on.</p>
 <h2 id="the-density">The Density</h2>
@@ -202,7 +203,7 @@ most useful single object, because most confusions about the category come from 
 </table></div>
 <p><strong>Why the normalisations are not parameters.</strong> A coefficient fixed by a normalisation is fixed by a statement about
 what the field <em>is</em>: the canonical momentum of $A_{\imath}$ is $\vec E$, and the canonical anticommutator of $\psi_f$ is
-$h/2\pi$ times a delta function. Change the normalisation and the coefficient changes and the physics does not,
+$1/(2\pi)$ times a delta function. Change the normalisation and the coefficient changes and the physics does not,
 which is the definition of a convention. The $\tfrac14$ is the one that looks like a parameter and is not.</p>
 <p><strong>Why the masses are parameters.</strong> Nothing fixes them: they are the eigenvalues of a matrix the algebra does not
 determine, and the nine numbers are the content's input. A reader who asks why the density has nine masses and one
@@ -220,7 +221,7 @@ $$</p>
 <p>so $a=1$ is exactly the statement that the field's energy is $\tfrac12(\vec E^{2}+\vec B^{2})$ with no leftover factor.</p>
 <p><strong>The rescaling that moves $a$.</strong> Send $A_{\imath}\mapsto\lambda A_{\imath}$. Then $F\mapsto\lambda F$ and the curvature
 term becomes $-\tfrac{a\lambda^{2}}{4}F^{2}$; to restore $a=1$ one sends $a\mapsto a/\lambda^{2}$. But the covariant
-derivative contains $\kappa A_{\imath}$ with $\kappa=2\piϙ/h$, and $A_{\imath}$ appearing only in that product means the
+derivative contains $\kappa A_{\imath}$ with $\kappa=2\piϙ$, and $A_{\imath}$ appearing only in that product means the
 same rescaling sends $\kappa\mapsto\kappa/\lambda$. So</p>
 <p>$$
 A_{\imath}\mapsto\lambda A_{\imath},\qquad
@@ -260,8 +261,8 @@ S=\int\mathrm d^{4}r\;\mathcal L_{\mathrm{em}}
 =\frac{1}{c}\int\mathrm d^{4}r_{\Phi}\;\mathcal L_{\mathrm{em}} .
 $$</p>
 <p>The measure is the four-volume and the factor $1/c$ converts the material time to a length, which is the corpus's
-convention in the $\mathbb{B}_{\Phi}$ frame. The action is dimensionless once divided by $h$: the angle
-$\theta=2\pi S/h$ is the object the path integral exponentiates, and the factor $2\pi/h$ is the only place a quantum
+convention in the $\mathbb{B}_{\Phi}$ frame. The action is dimensionless in these units: the angle
+$\theta=2\pi S$ is the object the path integral exponentiates, and the factor $2\pi$ is the only place a quantum
 enters the classical density.</p>
 <p><strong>Why the action and not the density.</strong> The density is a function of the fields at a point; the action is a functional
 of the fields on the whole region. Variation, the Legendre transform and the continuation to imaginary time are
@@ -272,12 +273,12 @@ the boundary condition that the variation vanishes there. The $\theta$ term is a
 is the statement that it does not enter the equation of motion. The two facts are one: the action's boundary is where
 the total derivatives live.</p>
 <h2 id="minimal-coupling-is-forced">Minimal Coupling Is Forced</h2>
-<p>Replace the phase of the field by a local one, $\psi_f\mapsto e^{2\pi iQ_f\Lambda/h}\psi_f$. The kinetic term shifts
+<p>Replace the phase of the field by a local one, $\psi_f\mapsto e^{2\pi iQ_f\Lambda}\psi_f$. The kinetic term shifts
 by a term in $\partial_\mu\Lambda$, and the shift is cancelled exactly by</p>
 <p>$$
-A_\mu\longmapsto A_\mu-\frac{h}{2\pi ϙ}\partial_\mu\Lambda ,
+A_\mu\longmapsto A_\mu-\frac{1}{2\pi ϙ}\partial_\mu\Lambda ,
 $$</p>
-<p>because the derivative $\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ acting on the rotated field reproduces the rotation of
+<p>because the derivative $\partial_\mu+2\pi iϙA_\mu$ acting on the rotated field reproduces the rotation of
 the unrotated derivative. No other placement works: a coupling outside the derivative leaves a term in
 $\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a
 mismatch at order $ϙ^{2}$.</p>
@@ -285,19 +286,19 @@ mismatch at order $ϙ^{2}$.</p>
 and the constant it introduces is the charge that appears in the shift of the connection. The derivation is
 <a href="the-minimal-coupling-in-biquaternionic-form.html">The Minimal Coupling of the Biquaternion Dirac Field</a>'s,
 and it is repeated here only to fix the sign convention: this article uses
-$A\mapsto A-\frac{h}{2\pi ϙ}\partial\Lambda$ with $D=\partial+\frac{2\pi iϙ}{h}A$, and the pair is kept together.</p>
+$A\mapsto A-\frac{1}{2\pi ϙ}\partial\Lambda$ with $D=\partial+2\pi iϙA$, and the pair is kept together.</p>
 <h2 id="the-one-charge">The One Charge</h2>
 <p>The same $ϙ$ appears three times.</p>
-<p><strong>In the derivative.</strong> $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ fixes the coupling of the field to the connection.</p>
+<p><strong>In the derivative.</strong> $D_\mu=\partial_\mu+2\pi iϙA_\mu$ fixes the coupling of the field to the connection.</p>
 <p><strong>In the current.</strong> Varying the density with respect to $A_\mu$,</p>
 <p>$$
 J_\mu=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_\mu}
-=\frac{2\pi ϙ}{h}\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu Q_f\psi_f
+=2\pi ϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu Q_f\psi_f
 +\text{the scalar's two-derivative piece},
 $$</p>
-<p>and in the units where the action is measured in units of $h/2\pi$ the prefactor is one and $J_\mu$ takes the form
+<p>and in the units where the action is measured in units of $1/(2\pi)$ the prefactor is one and $J_\mu$ takes the form
 $ϙ\sum_f\bar\psi_f\gamma_\mu Q_f\psi_f$ that the rest of the category prints.</p>
-<p><strong>In the vertex.</strong> Expanding the derivative gives $-\frac{2\pi ϙ}{h}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f$, whose
+<p><strong>In the vertex.</strong> Expanding the derivative gives $-2\pi ϙ\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f$, whose
 coefficient is the same number.</p>
 <p><strong>Why the three are one.</strong> The equality is the Ward identity at tree level, and the identity is exact in the abelian
 sector. It is what makes the charge universal: a particle's coupling to the field, its contribution to the source and
@@ -331,10 +332,10 @@ states the complementarity: the two layers are not nested, and the crossing is a
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The Maxwell coefficient. $-\tfrac14$, with the energy $\tfrac12(\vec E^2+\vec B^2)$ positive.</li>
-<li>The vertex. $-\frac{2\pi ϙ}{h}$, from expanding the one derivative.</li>
+<li>The vertex. $-2\pi ϙ$, from expanding the one derivative.</li>
 <li>The three appearances. Derivative, current, vertex, one symbol.</li>
-<li>The covariant derivative. $\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ covariant under the stated shift.</li>
-<li>The action. Four-volume integral; $\theta=2\pi S/h$ dimensionless.</li>
+<li>The covariant derivative. $\partial_\mu+2\pi iϙA_\mu$ covariant under the stated shift.</li>
+<li>The action. Four-volume integral; $\theta=2\pi S$ dimensionless.</li>
 <li>The measure. $1/c$ in the material frame, converting time to length.</li>
 <li>The current. Conserved identically; the Maxwell source is the same object.</li>
 <li>The stress. Three positive terms for the physical signs; Maxwell traceless.</li>
@@ -376,7 +377,7 @@ number is the whole of the interaction.</p>
 </tr>
 <tr>
 <td>$D_\mu$</td>
-<td>$\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$</td>
+<td>$\partial_\mu+2\pi iϙA_\mu$</td>
 </tr>
 <tr>
 <td>$Q_f$</td>
@@ -392,11 +393,11 @@ number is the whole of the interaction.</p>
 </tr>
 <tr>
 <td>$\kappa$</td>
-<td>$2\piϙ/h$, the coupling in the derivative</td>
+<td>$2\piϙ$, the coupling in the derivative</td>
 </tr>
 <tr>
 <td>$\theta$</td>
-<td>$2\pi S/h$, the exponent's angle</td>
+<td>$2\pi S$, the exponent's angle</td>
 </tr>
 </tbody>
 </table></div>

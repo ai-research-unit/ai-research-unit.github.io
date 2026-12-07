@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The S-Matrix in Biquaternionic Form (simplified) — Biquaternion Universe</title>
-  <meta name="description" content="Claim. Conditional on the Fock article&#x27;s identification of a single fermionic mode, the S-matrix of that mode is a star-unitary element of, — which is the…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,6 +74,7 @@
 <p>----&gt; <a href="../articles_physics/the-s-matrix-in-biquaternionic-form.html">Full version of this article</a></p>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <p><strong>Claim.</strong> Conditional on the Fock article's identification of a single fermionic mode, the S-matrix of that mode is a <em>star-unitary</em> element of $\mathbb{B}$, $\tilde{\mathcal S}_{\Psi}\tilde{\mathcal S}_{\Psi}^{*}=e_{t}$ — which is the compact group $\mathrm{U}(2)$ and not the unit-norm condition $\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural}=1$ of the Lorentz rotors, the group $\mathrm{SL}(2,\mathbb{C})$ — and its transition probabilities are the element formula $2\,\mathrm{Sc}(\tilde\Pi_{\mathrm{id},f}\tilde{\mathcal S}_{\Psi}\tilde\varsigma_{\Psi,i}\tilde{\mathcal S}_{\Psi}^{*})$; the field's S-matrix is not an element of the algebra, and the algebra does not select the $i\epsilon$ contour.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-definition-and-the-three-places-the-algebra-enters">1. The definition, and the three places the algebra enters</h3>
@@ -114,11 +115,11 @@ $$</p>
 <p>$$
 \tilde{\mathcal S}_{\Psi}\tilde{\mathcal S}_{\Psi}^{\natural}=e^{i(\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1})}\bigl(\tilde\Pi_{\mathrm{id},+}+\tilde\Pi_{\mathrm{id},-}\bigr)=e^{i(\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1})}e_{t},
 $$</p>
-<p>unit only when $\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1}\in2\pi\mathbb{Z}$ — so a physical star-unitary S-matrix is generally not a Lorentz rotor and should not be assigned to $\mathrm{SU}(2)$ on the strength of the word; on $100$ random parameter pairs the star condition held, the commutation held, and the norm matched the phase to machine precision, with none of the $100$ having unit norm. In generator form, for Hermitian $\tilde H_{\Psi}$ and duration $\tau$, $\tilde{\mathcal S}_{\Psi}=e^{-i\theta_{\mathrm{evo}}\tilde H_{\Psi}}$ with $\theta_{\mathrm{evo}}=2\pi\tau/h$ is star-unitary automatically, and splitting $\tilde H_{\Psi}=h_{t}e_{t}+\tilde V_{\Phi,\mathrm{pu}}$ with $\tilde V_{\Phi,\mathrm{pu}}=i\vec h_{\Psi}$ gives</p>
+<p>unit only when $\theta_{\mathrm{phs},0}+\theta_{\mathrm{phs},1}\in2\pi\mathbb{Z}$ — so a physical star-unitary S-matrix is generally not a Lorentz rotor and should not be assigned to $\mathrm{SU}(2)$ on the strength of the word; on $100$ random parameter pairs the star condition held, the commutation held, and the norm matched the phase to machine precision, with none of the $100$ having unit norm. In generator form, for Hermitian $\tilde H_{\Psi}$ and duration $\tau$, $\tilde{\mathcal S}_{\Psi}=e^{-i\theta_{\mathrm{evo}}\tilde H_{\Psi}}$ with $\theta_{\mathrm{evo}}=2\pi\tau$ is star-unitary automatically, and splitting $\tilde H_{\Psi}=h_{t}e_{t}+\tilde V_{\Phi,\mathrm{pu}}$ with $\tilde V_{\Phi,\mathrm{pu}}=i\vec h_{\Psi}$ gives</p>
 <p>$$
-\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural}=\exp\Bigl(-2i\tau\,\mathrm{Sc}(\tilde H_{\Psi})\frac{2\pi}{h}\Bigr),
+\langle\tilde{\mathcal S}_{\Psi}\rangle_{\natural}=\exp\Bigl(-2i\tau\,\mathrm{Sc}(\tilde H_{\Psi})2\pi\Bigr),
 $$</p>
-<p>so the quaternionic norm is the exponential of the scalar part of the generator and equals $1$ whenever $\mathrm{Sc}(\tilde H_{\Psi})=0$, or at the special durations with $2\tau\mathrm{Sc}(\tilde H_{\Psi})2\pi/h\in2\pi\mathbb{Z}$ (e.g. $\tilde H_{\Psi}=\pi\tfrac{h}{2\pi}\,\mathrm{s^{-1}}e_{t}$ at $\tau=1\,\mathrm{s}$ gives $\tilde{\mathcal S}_{\Psi}=-e_{t}$, star-unitary with unit norm); verified numerically at $1$ to $10^{-15}$ for vanishing scalar part, and matching $e^{-2i\tau\mathrm{Sc}(\tilde H_{\Psi})2\pi/h}$ for $\mathrm{Sc}(\tilde H_{\Psi})=0.8\tfrac{h}{2\pi}\,\mathrm{s^{-1}}$ at $\tau=0.6\,\mathrm{s}$ and $1.7\,\mathrm{s}$, with the star condition holding throughout. The quaternionic norm is thus not a unitarity condition at all: it measures the scalar part of the generator, and unitarity is blind to it.</p>
+<p>so the quaternionic norm is the exponential of the scalar part of the generator and equals $1$ whenever $\mathrm{Sc}(\tilde H_{\Psi})=0$, or at the special durations with $2\tau\mathrm{Sc}(\tilde H_{\Psi})2\pi\in2\pi\mathbb{Z}$ (e.g. $\tilde H_{\Psi}=\tfrac12\times1.351\times10^{-43}e_{t}$ at $\tau=7.400\times10^{42}$ gives $\tilde{\mathcal S}_{\Psi}=-e_{t}$, star-unitary with unit norm); verified numerically at $1$ to $10^{-15}$ for vanishing scalar part, and matching $e^{-2i\tau\mathrm{Sc}(\tilde H_{\Psi})2\pi}$ for $\mathrm{Sc}(\tilde H_{\Psi})=1.72\times10^{-44}$ at $\tau=4.44\times10^{42}$ and $1.26\times10^{43}$, with the star condition holding throughout. The quaternionic norm is thus not a unitarity condition at all: it measures the scalar part of the generator, and unitarity is blind to it.</p>
 <h3 id="4-the-born-rule-for-the-s-matrix-element">4. The Born rule for the S-matrix element</h3>
 <p>For an initial positive element $\tilde\varsigma_{\Psi,i}\in\mathbb{B}_{\Psi}$ normalised by $\langle\tilde\varsigma_{\Psi,i},e_{t}\rangle_{*}=\tfrac12$ and a final pure state $\tilde\Pi_{\mathrm{id},f}$,</p>
 <p>$$
@@ -159,7 +160,7 @@ $$</p>
 <ul>
 <li>The introduction's inventory of companion results, the extended discussion of the contraction that builds a propagator (the two-sided multiplier form), the section separating what the algebra supplies from what it only transcribes, the open questions, the summary, the summary of notation, and the further reading.</li>
 </ul>
-<p>Kept: the definition with the Dyson series and the three points where the algebra enters; the two-unitarity table with dimensions and examples; the one-mode construction with the parity argument, the two-phase form, the norm computation, the $100$-pair check, the generator form with the norm formula and all numerical values ($10^{-15}$, $0.8$, $0.6$ s, $1.7$ s, $-e_{t}$); the Born formula with $0.141044665$ and $0.643582134$; the $2\,\mathrm{Im}\,\tilde T$ identity with $10^{-16}$ and the optical-theorem reading and caveat; the Dyson/propagator inheritances with the one-sided versus two-sided equation distinction; and the Cartan factor with the truncation reading.</p>
+<p>Kept: the definition with the Dyson series and the three points where the algebra enters; the two-unitarity table with dimensions and examples; the one-mode construction with the parity argument, the two-phase form, the norm computation, the $100$-pair check, the generator form with the norm formula and all numerical values ($10^{-15}$, $1.72\times10^{-44}$, $4.44\times10^{42}$, $1.26\times10^{43}$, $-e_{t}$); the Born formula with $0.141044665$ and $0.643582134$; the $2\,\mathrm{Im}\,\tilde T$ identity with $10^{-16}$ and the optical-theorem reading and caveat; the Dyson/propagator inheritances with the one-sided versus two-sided equation distinction; and the Cartan factor with the truncation reading.</p>
       </div>
     </main>
   </div>

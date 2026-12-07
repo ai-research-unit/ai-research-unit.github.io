@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length — Biquaternion Universe</title>
-  <meta name="description" content="The question. This is the Solutions slot of the composite corner, and its question is what length the corner&#x27;s screening produces. The Debye length is a…">
+  <title>Debye Screening: $\lambda_D$ and Where the Action Constant Re-enters a Classical Length — Biquaternion Universe</title>
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -70,26 +70,27 @@
   <div class="page-wrap">
     <main class="article">
       <div class="article-body">
-        <h1 id="debye-screening-math0-and-where-math1-re-enters-a-classical-length"><strong>Debye Screening: $\lambda_D$ and Where $h$ Re-enters a Classical Length</strong></h1>
+        <h1 id="debye-screening-math0-and-where-the-action-constant-re-enters-a-classical-length"><strong>Debye Screening: $\lambda_D$ and Where the Action Constant Re-enters a Classical Length</strong></h1>
 <p>----&gt; <a href="../articles_physics_simplified/debye-screening-the-debye-length-and-where-h-re-enters-a-classical-length_simplified.html">Simplified version of this article</a></p>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="introduction">Introduction</h2>
 <p><strong>The question.</strong> This is the <em>Solutions</em> slot of the composite corner, and its question is what length the corner's
 screening produces. The Debye length is a classical length: $\lambda_D=\sqrt{\epsilon_0kT/ne^{2}}$ contains no
-$h/2\pi$. The article asks where the constant re-enters, and the answer is the degeneracy.</p>
-<p><strong>The claim.</strong> The Debye length is classical and contains no $h/2\pi$, but the same screening formula, written
+power of the action constant. The article asks where the constant re-enters, and the answer is the degeneracy.</p>
+<p><strong>The claim.</strong> The Debye length is classical and contains no power of the action constant, but the same screening formula, written
 through the compressibility, becomes the Thomas–Fermi length when the gas is degenerate, and the Thomas–Fermi
-length contains $h$ explicitly: $\lambda_{TF}\propto h\,n^{-1/6}/\sqrt{m}$. The constant re-enters through the
+length contains the action constant explicitly: $\lambda_{TF}\propto n^{-1/6}/\sqrt{m}$. The constant re-enters through the
 density of states, and the crossover is at $kT\sim E_F$.</p>
 <p><strong>The answer.</strong></p>
 <p>$$
 \boxed{\;
-\lambda_D=\sqrt{\frac{\epsilon_0kT}{ne^{2}}}=6.9\times10^{-7}\ \mathrm{m}
-\quad(n=10^{20}\ \mathrm{m^{-3}},\ T=10^{4}\ \mathrm{K}),
+\lambda_D=\sqrt{\frac{\epsilon_0kT}{ne^{2}}}=1.70\times10^{28}
+\quad(n=6.65\times10^{-84},\ T=2.82\times10^{-29}),
 \qquad
-\lambda_{TF}=\sqrt{\frac{\epsilon_0E_F}{ne^{2}}}=1.0\times10^{-10}\ \mathrm{m}
-\quad(n=10^{28}\ \mathrm{m^{-3}})
+\lambda_{TF}=\sqrt{\frac{\epsilon_0E_F}{ne^{2}}}=2.47\times10^{24}
+\quad(n=6.65\times10^{-76})
 \;}
 $$</p>
 <p><strong>What this article is not.</strong> It is not the kinetic theory of screening, which needs the dielectric function; it is
@@ -97,7 +98,7 @@ not the plasma-frequency article, which is the corner's dynamical mode; and it i
 Debye length is wrong. It is the corner's length, its classicality, and the place where the constant comes back.</p>
 <p><strong>Standing.</strong> The charge is $e$, the mass $m_e$, the density $n$, the temperature $T$. The Debye length's value is
 for a laboratory plasma; the Thomas–Fermi length's is for a metal's conduction density with
-$E_F=(h^{2}/2m_e)(3n/8\pi)^{2/3}=1.8$ eV. The screening length is the inverse of the screening wavenumber,
+$E_F=(\frac{1}{2m_e})(3n/8\pi)^{2/3}=5.88\times10^{-29}$. The screening length is the inverse of the screening wavenumber,
 $k_s^{2}=\lambda_s^{-2}$.</p>
 <h2 id="the-solutions">The Solutions</h2>
 <p>The screened potential is the corner's solution, and its length comes from the charge's response.</p>
@@ -117,8 +118,8 @@ and the charge, because a denser or more strongly charged gas screens more effec
 response, $\delta n=\frac32n\,\delta\mu/E_F$, and the screening length becomes
 $\lambda_{TF}=\sqrt{\epsilon_0E_F/ne^{2}}$. The two lengths are the same formula with the thermal energy replaced by
 the Fermi energy.</p>
-<p><strong>Where $h$ enters.</strong> The Fermi energy contains $h$: $E_F\propto h^{2}n^{2/3}/m_e$. The Thomas–Fermi length is
-therefore $\lambda_{TF}\propto h\,n^{-1/6}/\sqrt{m_ee^{2}/\epsilon_0}$, and the constant is explicit. The Debye
+<p><strong>Where the action constant enters.</strong> The Fermi energy carries it: $E_F\propto n^{2/3}/m_e$. The Thomas–Fermi length is
+therefore $\lambda_{TF}\propto n^{-1/6}/\sqrt{m_ee^{2}/\epsilon_0}$, and the constant is explicit. The Debye
 length's classicality is the classicality of the Boltzmann factor, not of the screening formula.</p>
 <p><strong>The unified form.</strong> Both lengths are the inverse square root of the charge's response:
 $k_s^{2}=\frac{e^{2}}{\epsilon_0}\frac{\partial n}{\partial\mu}$, with $\partial n/\partial\mu=n/kT$ classical and
@@ -137,7 +138,7 @@ changes.</p>
 screening length is then independent of the test charge. For a strong test charge the response is nonlinear and the
 screening length becomes charge-dependent; the corner's linear theory is the weak-field limit, and the article
 states the condition.</p>
-<p><strong>The constant's reappearance.</strong> The field equation has no $h$; the constitutive relation does. That is the general
+<p><strong>The constant's reappearance.</strong> The field equation has no action constant; the constitutive relation does. That is the general
 structure of a classical field theory with a quantum equation of state, and the Debye–Thomas–Fermi pair is its
 simplest example: the same Green function, two responses, one of which contains the constant.</p>
 <h2 id="the-applications">The Applications</h2>
@@ -149,7 +150,7 @@ screening is its basis.</p>
 length, and the activity coefficients' logarithm is the corner's screened potential evaluated at contact. The
 application is the corner's with a different mass and charge.</p>
 <p><strong>The metal.</strong> The Thomas–Fermi length is the screening length of a metal's conduction electrons, and it sets the
-thickness of the surface charge layer. The length contains $h$, and the metal's screening is the corner's
+thickness of the surface charge layer. The length carries the action constant, and the metal's screening is the corner's
 constitutive relation with the degenerate response.</p>
 <p><strong>The semiconductor.</strong> The doping density and the temperature place the gas between the two regimes, and the
 screening length interpolates. The interpolation is the corner's formula with the full $\partial n/\partial\mu$, and
@@ -178,25 +179,25 @@ kinetic description, and it leaves the corner's formula as the long-wavelength l
 $kT/m_ec^{2}$ corrections. The deformation is the second collapse's undoings, and the corner's length is the
 non-relativistic limit.</p>
 <p><strong>The branch not taken.</strong> A theory in which the screening length is a pure number times a length in the density
-would have no equation of state and no $h$. The corner does not have that theory: its screening length is a
+would have no equation of state and no action constant. The corner does not have that theory: its screening length is a
 thermodynamic quantity, and the thermodynamics is where the constant lives.</p>
 <h2 id="the-chain">The Chain</h2>
-<p><strong>The chain's head.</strong> The corner's Poisson equation with a classical charge density. No $h/2\pi$ appears in the
+<p><strong>The chain's head.</strong> The corner's Poisson equation with a classical charge density. No power of the action constant appears in the
 equation, and that absence is the chain's starting point.</p>
 <p><strong>The chain's response.</strong> The electron gas's density responds to the potential through the Boltzmann factor, and the
 linearised response is the compressibility. The Boltzmann factor is classical, so the chain is classical through its
 second link.</p>
 <p><strong>The chain's length.</strong> Poisson's equation with the linear response gives
-$\lambda_D=(\epsilon_0kT/ne^{2})^{1/2}$, a length built from $e$, $n$, $T$ and $\epsilon_0$ with no $h$.
+$\lambda_D=(\epsilon_0kT/ne^{2})^{1/2}$, a length built from $e$, $n$, $T$ and $\epsilon_0$ with no action constant.
 The chain's output is therefore a classical length.</p>
 <p><strong>The chain's re-entry point.</strong> At degeneracy the Boltzmann response is replaced by the Fermi response, and the Fermi
-energy contains $h$: $E_F\propto h^{2}n^{2/3}/m_e$. The Thomas–Fermi length that results contains $h$, and the
+energy carries the action constant: $E_F\propto n^{2/3}/m_e$. The Thomas–Fermi length that results carries it, and the
 chain's classical output becomes a quantum one at the degeneracy's boundary.</p>
 <p><strong>The chain's lesson.</strong> A length can be classical in its mechanism and quantum in its regime. The Debye length's
 mechanism is Boltzmann's, and its regime's boundary is Fermi's, and the article's title names the seam between them.</p>
-<p><strong>The length's scale.</strong> For a laboratory plasma at $T=10^{4}$ K and $n=10^{18}\ \mathrm{m^{-3}}$, the Debye length is
-$2.2\times10^{-4}$ m; for the ionosphere it is of order a centimetre; for a metal's degenerate gas the Thomas–Fermi
-length is $5\times10^{-11}$ m. The formula is one, the regimes are three, and the constant's presence is the
+<p><strong>The length's scale.</strong> For a laboratory plasma at $T=2.82\times10^{-29}$ and $n=6.65\times10^{-86}$, the Debye length is
+$5.43\times10^{30}$; for the ionosphere it is of order $2.47\times10^{32}$; for a metal's degenerate gas the Thomas–Fermi
+length is $1.23\times10^{24}$. The formula is one, the regimes are three, and the constant's presence is the
 difference between the last and the first two.</p>
 <p><strong>The plasma parameter.</strong> The number of electrons in a Debye sphere, $N_D=n\lambda_D^{3}$, must be large for the
 screening picture to hold, and its inverse is the plasma's coupling. The corner's linearisation is the statement
@@ -216,22 +217,22 @@ rearranges. The dynamical screening's time scale is $1/\omega_p$, which is the p
 articles are the static and dynamic faces of one response.</p>
 <p><strong>The derivation's two lines.</strong> Gauss's law gives $\nabla^{2}\phi=-\rho/\epsilon_0$, the Boltzmann response gives
 $\rho=-e^{2}n\phi/(kT)$, and the two together give $\nabla^{2}\phi=\phi/\lambda_D^{2}$ with
-$\lambda_D^{2}=\epsilon_0kT/(ne^{2})$. The derivation is two lines and neither uses $h$.</p>
-<p><strong>The re-entry's precise point.</strong> The Fermi energy's $h^{2}$ is the whole quantum content, and it enters through the
+$\lambda_D^{2}=\epsilon_0kT/(ne^{2})$. The derivation is two lines and neither uses the action constant.</p>
+<p><strong>The re-entry's precise point.</strong> The Fermi energy's density dependence is the whole quantum content, and it enters through the
 compressibility $\partial n/\partial\mu$ rather than through the field equation. The Debye length is therefore a
 classical length whose quantum replacement shares its structure and differs in one constitutive coefficient.</p>
 <h2 id="checks">Checks</h2>
 <ol>
 <li>The Debye length. $\lambda_D=\sqrt{\epsilon_0kT/ne^{2}}$.</li>
-<li>The value. $6.9\times10^{-7}$ m at $n=10^{20}$ m$^{-3}$, $T=10^{4}$ K.</li>
+<li>The value. $1.70\times10^{28}$ at $n=6.65\times10^{-84}$, $T=2.82\times10^{-29}$.</li>
 <li>The screened potential. $\frac{q}{4\pi\epsilon_0r}e^{-r/\lambda_D}$.</li>
 <li>The response. $\delta n=n\,e\phi/kT$, the Boltzmann limit.</li>
-<li>The Thomas–Fermi length. $\sqrt{\epsilon_0E_F/ne^{2}}=1.0\times10^{-10}$ m at $n=10^{28}$ m$^{-3}$.</li>
-<li>The Fermi energy. $E_F=(h^{2}/2m_e)(3n/8\pi)^{2/3}=1.8$ eV.</li>
+<li>The Thomas–Fermi length. $\sqrt{\epsilon_0E_F/ne^{2}}=2.47\times10^{24}$ at $n=6.65\times10^{-76}$.</li>
+<li>The Fermi energy. $E_F=(\frac{1}{2m_e})(3n/8\pi)^{2/3}=5.88\times10^{-29}$.</li>
 <li>The degenerate response. $\delta n=\frac32n\,\delta\mu/E_F$.</li>
 <li>The unified form. $k_s^{2}=\frac{e^{2}}{\epsilon_0}\partial n/\partial\mu$.</li>
-<li>The $h$'s entry. Through $E_F\propto h^{2}n^{2/3}/m_e$.</li>
-<li>The scaling. $\lambda_{TF}\propto h\,n^{-1/6}/\sqrt{m_ee^{2}/\epsilon_0}$.</li>
+<li>The action constant's entry. Through $E_F\propto n^{2/3}/m_e$.</li>
+<li>The scaling. $\lambda_{TF}\propto n^{-1/6}/\sqrt{m_ee^{2}/\epsilon_0}$.</li>
 <li>The crossover. $kT\sim E_F$.</li>
 <li>The linearity condition. $e\phi\ll kT$ or $E_F$.</li>
 <li>The plasma parameter. The electrons per Debye sphere.</li>
@@ -240,8 +241,8 @@ classical length whose quantum replacement shares its structure and differs in o
 </ol>
 <h2 id="summary">Summary</h2>
 <p>The Debye length is the corner's classical screening length, $\sqrt{\epsilon_0kT/ne^{2}}$, and it contains no
-$h/2\pi$. The same formula written through the compressibility gives the Thomas–Fermi length when the gas is
-degenerate, and that length contains $h$ through the Fermi energy. The constant re-enters through the density of
+power of the action constant. The same formula written through the compressibility gives the Thomas–Fermi length when the gas is
+degenerate, and that length contains the action constant through the Fermi energy. The constant re-enters through the density of
 states, and the crossover is at $kT\sim E_F$.</p>
 <div class="table-scroll"><table>
 <thead>
@@ -264,11 +265,11 @@ states, and the crossover is at $kT\sim E_F$.</p>
 </tr>
 <tr>
 <td>value</td>
-<td>$6.9\times10^{-7}$ m</td>
-<td>$1.0\times10^{-10}$ m</td>
+<td>$1.70\times10^{28}$</td>
+<td>$2.47\times10^{24}$</td>
 </tr>
 <tr>
-<td>$h$</td>
+<td>action constant</td>
 <td>absent</td>
 <td>explicit</td>
 </tr>

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Chain After the Action: From the Integral to the Cross Section — Biquaternion Universe</title>
-  <meta name="description" content="What this page is. The eight rungs that turn the promoted field into a number a detector can compare with, in the order a computation uses them, and for…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,6 +74,7 @@
 <p>----&gt; <a href="../articles_physics_simplified/the-chain-after-the-action-from-the-integral-to-the-cross-section_simplified.html">Simplified version of this article</a></p>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="introduction">Introduction</h2>
 <p><strong>What this page is.</strong> The eight rungs that turn the promoted field into a number a detector can compare with, in the order a computation uses them, and for each rung one row: what it is a functional of, what the rung above must supply, what the rung below discards, and the corpus address where it is written. It is the twin of <a href="the-quantisation-hub-the-sixteen-articles-that-import-the-promotion.html">The Quantisation Hub</a>, which does the same job for the first half of the category and for the sixteen imported articles. The two pages are the category's map, one on each side of the promotion, and neither is a derivation.</p>
 <p><strong>Why the rungs and not the sections.</strong> A section is a place where an article is read; a rung is a step an object passes through. The sections after the promotion were cut along the rungs — <em>The Chain</em> collects the action, the integral and the connected functional, <em>The Diagram and the Cross Section</em> collects the diagram and the amplitude, <em>The Regulator and the Subtraction</em> collects the removal of the divergence — but a reader who wants the chain rather than the shelf does not get it from the section list: the coefficient that records a residue is two sections after the subtraction that produced it, so the reading order crosses a section boundary twice, and the amplitude's square, which is the only rung an experiment sees, has no section of its own at all.</p>
@@ -170,16 +171,16 @@ $$</p>
 <p><strong>What the rows make visible about order.</strong> Read down the supplied-by column, the chain is a single thread: nothing after row 2 exists without the measure, nothing after row 4 exists without the Legendre transform, nothing after row 6 exists without the mass shell. Read down the discard column, the chain is a sequence of subtractions, and the sequence is the reason the corpus's second half has twelve sections and not four.</p>
 <h2 id="two-rows-no-textbook-has">Two Rows No Textbook Has</h2>
 <p>The table could be written for any quantum field theory. Two of its entries could not, and they are the page's deposit.</p>
-<h3 id="the-single-factor-of-math18-in-every-exponent-and-never-twice">The single factor of $\frac{h}{2\pi}$, in every exponent and never twice</h3>
-<p>The corpus carries one quantum of action, written $\frac{h}{2\pi}$, and the chain's every exponent carries it as one factor. The action's angle is $\theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S/h$, the source's is $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$, and the rung-2 object is</p>
+<h3 id="the-single-factor-of-math18-in-every-exponent-and-never-twice">The single factor of $\frac{1}{2\pi}$, in every exponent and never twice</h3>
+<p>The corpus carries one quantum of action, written $\frac{1}{2\pi}$, and the chain's every exponent carries it as one factor. The action's angle is $\theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S$, the source's is $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle$, and the rung-2 object is</p>
 <p>$$
 Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),
 $$</p>
-<p>with both angles real, dimensionless, and divided by the same $h$. The connected functional is the logarithm with the same factor restored,</p>
+<p>with both angles real, dimensionless, and carrying the same $2\pi$. The connected functional is the logarithm with the same factor restored,</p>
 <p>$$
-W[\tilde J_{\Phi}]=-i\frac{h}{2\pi}\log Z[\tilde J_{\Phi}],
+W[\tilde J_{\Phi}]=-i\frac{1}{2\pi}\log Z[\tilde J_{\Phi}],
 $$</p>
-<p>so that $W$ carries the dimensions of an action and its source-derivative is a field. The loop expansion at rung 4 is an expansion in powers of $\frac{h}{2\pi}$, $\Gamma=S+\frac{h}{4\pi}\mathrm{Tr}\log S^{(2)}+O(\frac{1}{4\pi^{2}})$, and the amplitude at rung 7 carries the phase $e^{i\theta}$ with the same $\theta$. <strong>The failure mode the row exists to prevent is a second symbol</strong>: a display that writes $e^{iS/\hbar}$ beside a display that writes $e^{2\pi iS/h}$ uses two symbols for one constant and invites a factor of $2\pi$ into a result that never had one. The corpus's symbol is $\frac{h}{2\pi}$ throughout; $\hbar$ appears in no display of this chain, and $[\,\cdot\,]=[h]$ is a dimension statement and not a symbol.</p>
+<p>so that $W$ carries the dimensions of an action and its source-derivative is a field. The loop expansion at rung 4 is an expansion in powers of $\frac{1}{2\pi}$, $\Gamma=S+\frac{1}{4\pi}\mathrm{Tr}\log S^{(2)}+O(\frac{1}{4\pi^{2}})$, and the amplitude at rung 7 carries the phase $e^{i\theta}$ with the same $\theta$. <strong>The failure mode the row exists to prevent is a second normalisation</strong>: a display that writes $e^{iS}$ beside a display that writes $e^{2\pi iS}$ uses two normalisations for one constant and invites a factor of $2\pi$ into a result that never had one. The corpus writes $e^{2\pi iS}$ throughout; no display of this chain names a symbol for the constant, and $[\,\cdot\,]=[h]$ is a dimension statement and not a symbol.</p>
 <p>The row is not a convention note. It is the statement that the chain has exactly one place where the quantum enters, and that the place is the exponent at rung 2 — not the commutator at the promotion, which writes the same constant in a different chart. A reader who has followed the first half knows the constant from the bracket; the row says that the second half receives it at the integral and carries it unchanged to the cross section.</p>
 <h3 id="the-sector-split-that-factorises-five-rungs-and-not-the-last-three">The sector split that factorises five rungs and not the last three</h3>
 <p>The algebra's central kinetic operator preserves each sector, and the sectors are orthogonal under the real bilinear form. Every rung that is a functional of the field therefore factorises:</p>
@@ -195,7 +196,7 @@ $$</p>
 <p><strong>No bound state.</strong> Every rung from 6 onward puts a leg on the mass shell, and a bound state has no leg of that kind. The corpus's bound-state content is in the spin bands and in the strong-force particular cases, not in this chain, and the omission is structural: LSZ's amputation presupposes an asymptotic one-particle state.</p>
 <p><strong>No non-perturbative statement.</strong> The 1PI set is a Taylor expansion about a stationary point, and the expansion is the content of rung 5. A phase in which the expansion does not converge is not a rung the table can hold, and the corpus says so rather than pretending the column is complete.</p>
 <h2 id="summary">Summary</h2>
-<p>Eight rungs, one column, and for each rung what it is a functional of, what supplies it, what the next rung discards, and where it is written. Four functionals and an operation between each pair: integration, logarithm, Legendre transform. Four sets of numbers and a subtraction between each pair: amputation, the mass shell, the modulus squared. Two rows are the corpus's own — one factor of $\frac{h}{2\pi}$ in every exponent and never two, and the sector split that factorises five rungs and dies at the amplitude — and the rest is imported and labelled. The page is the twin of the quantisation hub and the index of the category's second half.</p>
+<p>Eight rungs, one column, and for each rung what it is a functional of, what supplies it, what the next rung discards, and where it is written. Four functionals and an operation between each pair: integration, logarithm, Legendre transform. Four sets of numbers and a subtraction between each pair: amputation, the mass shell, the modulus squared. Two rows are the corpus's own — one factor of $\frac{1}{2\pi}$ in every exponent and never two, and the sector split that factorises five rungs and dies at the amplitude — and the rest is imported and labelled. The page is the twin of the quantisation hub and the index of the category's second half.</p>
 <h2 id="summary-of-notation">Summary of Notation</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -215,7 +216,7 @@ $$</p>
 </tr>
 <tr>
 <td>$W[\tilde J_{\Phi}]$</td>
-<td>the connected generating functional, $-i\frac{h}{2\pi}\log Z$</td>
+<td>the connected generating functional, $-i\frac{1}{2\pi}\log Z$</td>
 </tr>
 <tr>
 <td>$\Gamma[\tilde\Xi_{\mathrm{cl}}]$</td>
@@ -239,7 +240,7 @@ $$</p>
 </tr>
 <tr>
 <td>$\theta_{\mathrm{act}},\theta_{\mathrm{src}}$</td>
-<td>the action's and the source's angles, both over $\frac{h}{2\pi}$</td>
+<td>the action's and the source's angles, both carrying the same $2\pi$</td>
 </tr>
 </tbody>
 </table></div>

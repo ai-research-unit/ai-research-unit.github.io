@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Generating Functional of Electrodynamics: The Source, the Vacuum Subtraction, and the Taylor Expansion (simplified) — Biquaternion Universe</title>
-  <meta name="description" content="with one source per field: division by removes the vacuum diagrams, the logarithm removes the disconnected ones, and the Taylor coefficients are the…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,11 +74,12 @@
 <p>----&gt; <a href="../articles_physics/the-generating-functional-of-electrodynamics-the-source-the-vacuum-subtraction-and-the-taylor-expansion.html">Full version of this article</a></p>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <p><strong>Claim.</strong> The generating functional is</p>
 <p>$$
 \boxed{\;
 Z[J,\bar\eta,\eta]=\int\mathcal D A\,\mathcal D\psi\,\mathcal D\bar\psi\;
-\exp\Bigl(\frac{2\pi i}{h}\bigl[S+\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\bigr]\Bigr)
+\exp\Bigl(2\pi i\bigl[S+\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\bigr]\Bigr)
 \;}
 $$</p>
 <p>with one source per field: division by $Z[0]$ removes the vacuum diagrams, the logarithm removes the disconnected ones, and the Taylor coefficients are the correlators. In the free case the integral is Gaussian, $Z_0[J,\bar\eta,\eta]=\exp\bigl[-\tfrac{i}{2}\langle J,DJ\rangle-i\langle\bar\eta,S\eta\rangle\bigr]$, the two propagators' quadratic forms exponentiated.</p>
@@ -94,10 +95,10 @@ $$</p>
 $$</p>
 <p>the one-point function and the propagator; the third derivative is the vertex and the fourth the connected scattering. In the free theory $W$ has no term beyond the quadratic, so $W^{(n)}=0$ for $n&gt;2$: the propagator is the whole connected content.</p>
 <h3 id="3-the-taylor-expansion-and-the-pairings">3. The Taylor expansion and the pairings</h3>
-<p>The functional derivatives bring down the fields, $\frac{\delta}{\delta J_\mu(x)}Z=\frac{2\pi i}{h}\langle A_\mu(x)\rangle Z$ and $\frac{\delta}{\delta\eta(x)}Z=\frac{2\pi i}{h}\langle\bar\psi(x)\rangle Z$, so the $n$-th derivative at zero source is the correlator times $(2\pi i/h)^{n}$:</p>
+<p>The functional derivatives bring down the fields, $\frac{\delta}{\delta J_\mu(x)}Z=2\pi i\langle A_\mu(x)\rangle Z$ and $\frac{\delta}{\delta\eta(x)}Z=2\pi i\langle\bar\psi(x)\rangle Z$, so the $n$-th derivative at zero source is the correlator times $(2\pi i)^{n}$:</p>
 <p>$$
 \langle\phi(x_1)\cdots\phi(x_n)\rangle
-=\Bigl(\frac{h}{2\pi i}\Bigr)^{n}
+=\Bigl(\frac{1}{2\pi i}\Bigr)^{n}
 \frac{1}{Z[0]}\,
 \frac{\delta^{n}Z}{\delta J(x_1)\cdots\delta J(x_n)}\Bigr|_{J=0}.
 $$</p>
@@ -144,9 +145,9 @@ $$</p>
 $$</p>
 <p>Inverting the first relation and differentiating once more gives $\Gamma^{(2)}W^{(2)}=1$, so the 1PI two-point function is the inverse of the full propagator. At tree order $\Gamma=S$, and the first correction is the functional determinant,</p>
 <p>$$
-\Gamma[\varphi]=S[\varphi]+\frac{h}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\varphi]+\cdots,
+\Gamma[\varphi]=S[\varphi]+\frac{1}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\varphi]+\cdots,
 $$</p>
-<p>with $h/4\pi$ the product of the bosonic $\tfrac12$ and the angle's $2\pi/h$. Only 1PI diagrams survive: a connected diagram that falls apart on cutting one line corrects a line already present at tree order. The expansion is in powers of $h/2\pi$, one per additional loop: Euler's $L=I-V+1$ makes each loop cost exactly one power, which is why weak-coupling and loop expansions differ.</p>
+<p>with $1/4\pi$ the product of the bosonic $\tfrac12$ and the inverse of the angle's $2\pi$. Only 1PI diagrams survive: a connected diagram that falls apart on cutting one line corrects a line already present at tree order. The expansion is in powers of $1/(2\pi)$, one per additional loop: Euler's $L=I-V+1$ makes each loop cost exactly one power, which is why weak-coupling and loop expansions differ.</p>
 <h3 id="5-the-free-case">5. The free case</h3>
 <p>The free integral is Gaussian and its value exact:</p>
 <p>$$
@@ -166,15 +167,15 @@ $$</p>
 <ol>
 <li>$Z$ is the integral of the exponentiated action with one source per field, and the photon's source is the external current, whose conservation is forced by gauge invariance.</li>
 <li>Division by $Z[0]$ removes the no-external-point diagrams, the logarithm turns products of clusters into sums, and $W$'s second derivative is the propagator.</li>
-<li>Each functional derivative brings one factor $2\pi i/h$, so the Taylor coefficients are the correlators, with $(2n-1)!!$ pairings in the free case and Grassmann degree $4N_f$.</li>
-<li>The Legendre transform gives the 1PI effective action, $\Gamma^{(2)}W^{(2)}=1$, with $\Gamma_{\mathrm{tree}}=S$ and a one-loop term $(h/4\pi)\mathrm{Tr}\ln S^{(2)}$.</li>
+<li>Each functional derivative brings one factor $2\pi i$, so the Taylor coefficients are the correlators, with $(2n-1)!!$ pairings in the free case and Grassmann degree $4N_f$.</li>
+<li>The Legendre transform gives the 1PI effective action, $\Gamma^{(2)}W^{(2)}=1$, with $\Gamma_{\mathrm{tree}}=S$ and a one-loop term $(1/4\pi)\mathrm{Tr}\ln S^{(2)}$.</li>
 <li>The free integral is Gaussian and exact, with signs and determinant powers fixed by the bosonic and fermionic statistics and the photon's gauge fixing.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
 <p>One integral of the exponentiated action with one source per field, divided by its vacuum value, logged, and Legendre-transformed, yields every correlator, connected correlator and 1PI correlator in turn, and in the free case it is an exact Gaussian in the two propagators.</p>
 <h2 id="what-this-simplification-omits">What This Simplification Omits</h2>
 <ul>
-<li>The conventions preamble (the metric $\delta_{\imath\jmath}$ with four $+1$, the weight $\varepsilon=(1,-1,-1,-1)$, the measure $\mathrm d^4r_\Phi$ with $1/c$, $ϙ^{2}/(4\pi)=\alpha$, $\kappa=2\piϙ/h$ and the angle $2\pi S/h$), the checks list, the summary, the notation table and the further reading.</li>
+<li>The conventions preamble (the metric $\delta_{\imath\jmath}$ with four $+1$, the weight $\varepsilon=(1,-1,-1,-1)$, the measure $\mathrm d^4r_\Phi$ with $1/c$, $ϙ^{2}/(4\pi)=\alpha$, $\kappa=2\piϙ$ and the angle $2\pi S$), the checks list, the summary, the notation table and the further reading.</li>
 </ul>
 <p>Kept: the boxed integral and the free Gaussian; the two-source counting, current equation, conservation condition and $Z_0[0]=1$ normalisation; the determinant exponents and the division-versus-logarithm distinction with $W$'s derivatives; the Taylor formula, the order table, the $(2n-1)!!$ pairings, the fourth-order decomposition and the Grassmann truncation; the Legendre relations, $\Gamma^{(2)}W^{(2)}=1$, the tree and one-loop terms and the loop-power argument; the free-case Gaussian, the gauge-fixed photon determinant and the determinant signs.</p>
       </div>

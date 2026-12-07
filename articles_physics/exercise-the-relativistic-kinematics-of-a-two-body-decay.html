@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Exercise: The Relativistic Kinematics of a Two-Body Decay — Biquaternion Universe</title>
-  <meta name="description" content="This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic kinematics of a two-body decay, using the…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,6 +74,7 @@
 <p>----&gt; <a href="../articles_physics_simplified/exercise-the-relativistic-kinematics-of-a-two-body-decay_simplified.html">Simplified version of this article</a></p>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="introduction">Introduction</h2>
 <p>This is one of the exercises in the relativity series. It is a set of worked problems in the relativistic kinematics of a two-body decay, using the framework and the notation of the companion article <em>The Relativistic Two-Body Problem in Biquaternionic Form</em>. That article is the parent of this exercise: it sets up the kinematics, and what follows applies it. Nothing new is introduced, and every result below is obtained from the tools already defined there.</p>
 <p><strong>What is assumed.</strong> The algebra, the sectors, the conjugations and the biquaternion norm are those of <em>Algebra and Element Conventions</em> and <em>Norm and Pairing Conventions</em>, and none is restated here. The four-momentum is $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = iE/c\,e_t + \vec p$ with $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$, the four-velocity $\tilde{V}_{\Phi}$ with $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, the rotor conjugation by the Lorentz rotor $\tilde U_{\mathrm{lor}}=\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ and the boost biquaternion are those of <em>Norm and Pairing Conventions</em> and <em>Operator and Calculus Conventions</em>, and the relative rapidity is $\theta_{\mathrm{rpd},\rm rel}$ with $\cosh\theta_{\mathrm{rpd},\rm rel} = -\langle\tilde{V}_{\Phi,1},\tilde{V}_{\Phi,2}\rangle/c^2$. Throughout, $c$ is the speed of light in the medium, $c = 1/\sqrt{\epsilon\mu}$, and $c_0$ is the vacuum value.</p>
@@ -319,38 +320,38 @@ $$
 and the <strong>maximum</strong> is $\theta = \pi$. For $\gamma \gg 1$, $\theta_{\min} \approx 2/\gamma$, the familiar collimation of the decay products into a cone of half-angle $1/\gamma$ about the parent's direction. Numerically $\theta_{\min} = 60.00^\circ$ at $\gamma = 2$ and $23.07^\circ$ at $\gamma = 5$, the latter within $0.7\%$ of $2/\gamma$ radians. For massive daughters the single-daughter formula of part (c) still holds (with $\beta_a^* &lt; 1$), but the opening angle is then a more complicated function of $\theta^*$.</p>
 <h2 id="problem-5-a-numerical-instance">Problem 5: A Numerical Instance</h2>
 <p><strong>Statement.</strong> Evaluate the two-body formulas for $K_{+} \to \pi_{+}\pi_{0}$, and for the limits $\pi_{0} \to \gamma\gamma$ (two massless daughters) and $\pi_{+} \to \mu_{+} \xi_{\mathrm{neu},\imath}$ (one massless daughter). Compare with the non-relativistic approximation.</p>
-<p><strong>Solution.</strong> We use the standard masses $m_{K_{+}} = 8.8006\times10^{-28}$ kg, $m_{\pi_{+}} = 2.4881\times10^{-28}$ kg, $m_{\pi_{0}} = 2.4062\times10^{-28}$ kg, $m_\mu = 1.8835\times10^{-28}$ kg, and quote energies in MeV and momenta in kg m s$^{-1}$, the invertibles every display below carries.</p>
+<p><strong>Solution.</strong> We use the standard masses $m_{K_{+}} = 1.6132\times10^{-20}$, $m_{\pi_{+}} = 4.5607\times10^{-21}$, $m_{\pi_{0}} = 4.4106\times10^{-21}$, $m_\mu = 3.4525\times10^{-21}$, and quote energies and momenta as the same dimensionless Planck ratio, which every display below carries.</p>
 <p>For $K_{+} \to \pi_{+}\pi_{0}$, with $M = m_{K_{+}}$, $m_1 = m_{\pi_{+}}$, $m_2 = m_{\pi_{0}}$:
 $$
-Q = 219.13\ \mathrm{MeV},
+Q = 7.1604\times10^{-21},
 $$
 $$
-E_1^* = E_{\pi_{+}}^* = 248.12\ \mathrm{MeV},
+E_1^* = E_{\pi_{+}}^* = 8.1077\times10^{-21},
 \qquad
-E_2^* = E_{\pi_{0}}^* = 245.56\ \mathrm{MeV},
+E_2^* = E_{\pi_{0}}^* = 8.0240\times10^{-21},
 \qquad
-E_1^* + E_2^* = 493.68\ \mathrm{MeV} = Mc^2,
+E_1^* + E_2^* = 1.6132\times10^{-20} = Mc^2,
 $$
 $$
-p^*c = 205.14\ \mathrm{MeV},
+p^*c = 6.7032\times10^{-21},
 \qquad
 v_{\pi_{+}}^*/c = 0.826783,
 \qquad
 v_{\pi_{0}}^*/c = 0.835384 .
 $$
-The kinetic energies are $T_{\mathrm{kin},\pi_{+}} = 108.55\ \mathrm{MeV}$ and $T_{\mathrm{kin},\pi_{0}} = 110.58\ \mathrm{MeV}$, whose sum is $219.13\ \mathrm{MeV}$ $= Q$, as required; the mass-shell residual $E_{\pi_{+}}^{*2} - m_{\pi_{+}}^2c^4 - p^{*2}c^2$ vanishes to round-off.</p>
-<p>The non-relativistic approximation of Problem 6 gives, with $\mu = m_1m_2/(m_1+m_2) = 68.618\ \mathrm{MeV}$,
+The kinetic energies are $T_{\mathrm{kin},\pi_{+}} = 3.5470\times10^{-21}$ and $T_{\mathrm{kin},\pi_{0}} = 3.6133\times10^{-21}$, whose sum is $7.1604\times10^{-21}$ $= Q$, as required; the mass-shell residual $E_{\pi_{+}}^{*2} - m_{\pi_{+}}^2c^4 - p^{*2}c^2$ vanishes to round-off.</p>
+<p>The non-relativistic approximation of Problem 6 gives, with $\mu = m_1m_2/(m_1+m_2) = 2.2422\times10^{-21}$,
 $$
-p^*_{\rm NR}c = \sqrt{2\mu Q} = 173.41\ \mathrm{MeV},
+p^*_{\rm NR}c = \sqrt{2\mu Q} = 5.6664\times10^{-21},
 $$
 which is low by $15.46\%$; and the partition $T_{\mathrm{kin},1}/Q$ is $0.495348$ exactly, against the approximation $m_2/(m_1+m_2) = 0.491634$, an error of $0.75\%$. The momentum formula is poor here because $Q/(m_1+m_2) \approx 0.80$, far from the non-relativistic regime.</p>
-<p>A decay with a smaller release, $\Lambda \to p\pi_{-}$ ($M = 1.9889\times10^{-27}$ kg, $m_p = 1.6726\times10^{-27}$ kg, $m_{\pi_{+}} = 2.4881\times10^{-28}$ kg, so $Q = 37.841\ \mathrm{MeV}$, only $3.51\%$ of the mass sum), illustrates the opposite regime:
+<p>A decay with a smaller release, $\Lambda \to p\pi_{-}$ ($M = 3.6457\times10^{-20}$, $m_p = 3.0659\times10^{-20}$, $m_{\pi_{+}} = 4.5607\times10^{-21}$, so $Q = 1.2365\times10^{-21}$, only $3.51\%$ of the mass sum), illustrates the opposite regime:
 $$
-E_p^* = 943.65\ \mathrm{MeV},
+E_p^* = 3.0835\times10^{-20},
 \qquad
-E_{\pi_{-}}^* = 172.04\ \mathrm{MeV},
+E_{\pi_{-}}^* = 5.6216\times10^{-21},
 \qquad
-p^*c = 100.58\ \mathrm{MeV},
+p^*c = 3.2866\times10^{-21},
 $$
 $$
 v_p^*/c = 0.106586,
@@ -361,23 +362,23 @@ v_{\pi_{-}}^*/c = 0.584645,
 \qquad
 \frac{m_{\pi_{-}}}{m_p+m_{\pi_{-}}} = 0.129491 .
 $$
-Here $\sqrt{2\mu Q} = 95.891\ \mathrm{MeV}$, low by $4.66\%$, and the partition is in error by $8.9\%$.</p>
-<p>The two limiting checks confirm the formula in the regime $\beta_a^* = 1$. For the massless decay $\pi_{0} \to \gamma\gamma$ ($M = m_{\pi_{0}} = 2.4062\times10^{-28}$ kg),
+Here $\sqrt{2\mu Q} = 3.1334\times10^{-21}$, low by $4.66\%$, and the partition is in error by $8.9\%$.</p>
+<p>The two limiting checks confirm the formula in the regime $\beta_a^* = 1$. For the massless decay $\pi_{0} \to \gamma\gamma$ ($M = m_{\pi_{0}} = 4.4106\times10^{-21}$),
 $$
-E_\gamma^* = p^*c = \frac{Mc^2}{2} = 67.49\ \mathrm{MeV},
+E_\gamma^* = p^*c = \frac{Mc^2}{2} = 2.2053\times10^{-21},
 \qquad Q = Mc^2 .
 $$
-For $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ with a massless neutrino ($M = m_{\pi_{+}} = 2.4881\times10^{-28}$ kg, $m_1 = m_\mu = 1.8835\times10^{-28}$ kg, $m_2 = 0$),
+For $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ with a massless neutrino ($M = m_{\pi_{+}} = 4.5607\times10^{-21}$, $m_1 = m_\mu = 3.4525\times10^{-21}$, $m_2 = 0$),
 $$
-E_{\imath}^* = 109.78\ \mathrm{MeV},
+E_{\imath}^* = 3.5872\times10^{-21},
 \qquad
-E_{\jmath}^* = 29.79\ \mathrm{MeV},
+E_{\jmath}^* = 9.7343\times10^{-22},
 \qquad
-p^*c = 29.79\ \mathrm{MeV},
+p^*c = 9.7343\times10^{-22},
 \qquad
 v_{\imath}^*/c = 0.271385,
 $$
-with $Q = 33.912\ \mathrm{MeV}$ and $T_{\mathrm{kin},\imath} = 4.1199\ \mathrm{MeV}$. In this decay $\mu = 0$, so the non-relativistic momentum formula $\sqrt{2\mu Q}$ vanishes and fails completely: a massless, necessarily ultrarelativistic daughter lies outside the non-relativistic limit.</p>
+with $Q = 1.1081\times10^{-21}$ and $T_{\mathrm{kin},\imath} = 1.3462\times10^{-22}$. In this decay $\mu = 0$, so the non-relativistic momentum formula $\sqrt{2\mu Q}$ vanishes and fails completely: a massless, necessarily ultrarelativistic daughter lies outside the non-relativistic limit.</p>
 <h2 id="problem-6-the-non-relativistic-limit">Problem 6: The Non-Relativistic Limit</h2>
 <p><strong>Statement.</strong> Expand the exact formulas of Problems 1 and 2 for $Q \ll (m_1+m_2)c^2$, recovering the Newtonian partition of the released energy, the momentum $p^* \approx \sqrt{2\mu Q}$, and Galilean velocity addition for the moving parent. Quantify the accuracy of the limit.</p>
 <p><strong>Solution.</strong> Write
@@ -439,7 +440,7 @@ because $\vec p_1^* = -\vec p_2^*$ implies $m_1\vec v_1^* + m_2\vec v_2^* = 0$ a
 <p><strong>Threshold and opening angle.</strong> The threshold is $M \ge m_1+m_2$; in the COM frame the opening angle is $\pi$, and for two massless daughters the lab opening angle has minimum $\theta_{\min} = \arccos(1 - 2/\gamma^2) \approx 2/\gamma$ at symmetric emission.</p>
 </li>
 <li>
-<p><strong>Numbers.</strong> For $K_{+} \to \pi_{+}\pi_{0}$ the exact values are $p^*c = 205.14\ \mathrm{MeV}$ and $T_{\mathrm{kin},\pi_{+}} = 108.55\ \mathrm{MeV}$, $T_{\mathrm{kin},\pi_{0}} = 110.58\ \mathrm{MeV}$; for $\Lambda \to p\pi_{-}$, $p^*c = 100.58\ \mathrm{MeV}$. The massless limits $\pi_{0} \to \gamma\gamma$ and $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ reproduce $E_\gamma^* = Mc^2/2$ and the standard pion-decay energies.</p>
+<p><strong>Numbers.</strong> For $K_{+} \to \pi_{+}\pi_{0}$ the exact values are $p^*c = 6.7032\times10^{-21}$ and $T_{\mathrm{kin},\pi_{+}} = 3.5470\times10^{-21}$, $T_{\mathrm{kin},\pi_{0}} = 3.6133\times10^{-21}$; for $\Lambda \to p\pi_{-}$, $p^*c = 3.2866\times10^{-21}$. The massless limits $\pi_{0} \to \gamma\gamma$ and $\pi_{+} \to \mu_{+}\xi_{\mathrm{neu},\imath}$ reproduce $E_\gamma^* = Mc^2/2$ and the standard pion-decay energies.</p>
 </li>
 <li>
 <p><strong>Non-relativistic limit.</strong> The exact formulas reduce to $K_a \approx (m_b/(m_1+m_2))Q$, $p^* \approx \sqrt{2\mu Q} = \mu v_{\rm rel}$, and Galilean velocity addition, with relative errors of order $Q/((m_1+m_2)c^2)$.</p>

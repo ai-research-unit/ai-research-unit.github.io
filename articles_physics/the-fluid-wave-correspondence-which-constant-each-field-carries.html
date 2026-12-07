@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Fluid–Wave Correspondence: Which Constant Each Field Carries — Biquaternion Universe</title>
-  <meta name="description" content="A wave equation carries one constant of dimension action per mass — when the wave equation is the quantum one, when it is a classical dispersion relation…">
+  <meta name="description" content="A wave equation carries one constant of action per mass — when the wave equation is the quantum one, when it is a classical dispersion relation — and the…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -75,16 +75,17 @@
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 <h2 id="introduction">Introduction</h2>
-<p>A wave equation carries one constant of dimension action per mass — $\frac{h}{2\pi}$ when the wave equation is the quantum one, $\sigma_{\mathrm{dsp}}$ when it is a classical dispersion relation — and the constant is what the map's exponential needs. A fluid carries no such constant, and its data never supply one. Where a wave equation is fundamental, the fluid is derived from it by the forward map, exactly and generally. Where a fluid equation is fundamental, no wave equation follows in general, and where one follows it is nonlinear. That asymmetry is not a technicality of the map; it is the statement that the two objects are not on the same footing.</p>
-<p>The article writes $\frac{h}{2\pi}$ wherever the constant appears, because the fields it examines are the ones where the wave equation is quantum. The slot is the same one the previous articles write $\sigma_{\mathrm{dsp}}$, and every statement below holds with either name in it.</p>
+<p>A wave equation carries one constant of action per mass — $1/(2\pi)$ when the wave equation is the quantum one, $\sigma_{\mathrm{dsp}}$ when it is a classical dispersion relation — and the constant is what the map's exponential needs. A fluid carries no such constant, and its data never supply one. Where a wave equation is fundamental, the fluid is derived from it by the forward map, exactly and generally. Where a fluid equation is fundamental, no wave equation follows in general, and where one follows it is nonlinear. That asymmetry is not a technicality of the map; it is the statement that the two objects are not on the same footing.</p>
+<p>The article writes $1/(2\pi)$ wherever the constant appears, because the fields it examines are the ones where the wave equation is quantum. The slot is the same one the previous articles write $\sigma_{\mathrm{dsp}}$, and every statement below holds with either name in it.</p>
 <p>The claim is narrow and it is testable field by field: in none of them is there a hidden linear Schrödinger, Klein–Gordon or Dirac equation, except in the cases where the wave equation is the fundamental object and the fluid is what it produces.</p>
 <p>A pressureless irrotational inviscid fluid with the second-gradient term <em>is</em> the reading of a free linear wave equation, so a counterexample exists and it has the smallest possible equation of state. The answer is that such a fluid is not an ordinary fluid: it has no pressure, no temperature and no entropy, and its only force is the Korteweg term, which is a second-gradient stress and not a law of state. It is the free field in fluid variables, and calling it an ordinary fluid is the error the objection makes.</p>
 <p>A viscous potential flow in one dimension is linearisable, exactly, by the Hopf–Cole transformation. What it linearises to is a diffusion equation and not a wave equation — the overdamped branch of a damped wave equation — so the objection establishes the section's qualified claim rather than refuting its unqualified one.</p>
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="the-two-directions">The Two Directions</h2>
-<p>The forward direction is exact and general. Every solution of a linear wave equation gives a fluid by $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{\frac{2\pi iS}{h}}$, away from the nodes. The amplitude $n_{\mathrm{num}}$ is defined by its square, $n_{\mathrm{num}}^{2}=\rho_{\mathrm{num}}$, because a root of a density is a half power of the base units and is never printed. The map is a rewriting, it loses nothing, and its only exception is the set where the density vanishes.</p>
+<p>The forward direction is exact and general. Every solution of a linear wave equation gives a fluid by $Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{2\pi iS}$, away from the nodes. The amplitude $n_{\mathrm{num}}$ is defined by its square, $n_{\mathrm{num}}^{2}=\rho_{\mathrm{num}}$, because a root of a density is a half power of the base units and is never printed. The map is a rewriting, it loses nothing, and its only exception is the set where the density vanishes.</p>
 <p>The reverse direction is conditional and its output is nonlinear. It is defined on barotropic irrotational inviscid flows that carry the quantum term, and on that class its output is</p>
 <p>$$
-i \frac{h}{2\pi}\,\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{hc}{8\pi^{2}\nu_m}\Delta_\PhiΞ_{\mathrm{wfn}}+V(\rho_{\mathrm{num}})Ξ_{\mathrm{wfn}} ,
+i \frac{1}{2\pi}\,\partial_{t'}Ξ_{\mathrm{wfn}}=-\frac{c}{8\pi^{2}\nu_m}\Delta_\PhiΞ_{\mathrm{wfn}}+V(\rho_{\mathrm{num}})Ξ_{\mathrm{wfn}} ,
 \qquad
 \frac{\mathrm{d}V}{\mathrm{d}\rho_{\mathrm{num}}}=\frac{1}{\rho_{\mathrm{num}}}\frac{\mathrm{d}p_{\mathrm{th}}}{\mathrm{d}\rho_{\mathrm{num}}} ,
 $$</p>
@@ -235,7 +236,7 @@ $$</p>
 </thead>
 <tbody>
 <tr>
-<td>$Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{\frac{2\pi iS}{h}}$</td>
+<td>$Ξ_{\mathrm{wfn}}=n_{\mathrm{num}}e^{2\pi iS}$</td>
 <td>Wave function; the field's reading</td>
 </tr>
 <tr>
@@ -244,7 +245,7 @@ $$</p>
 </tr>
 <tr>
 <td>$S$</td>
-<td>Action; the phase is $\frac{2\pi S}{h}$</td>
+<td>Action; the phase is $2\pi S$</td>
 </tr>
 <tr>
 <td>$V(\rho_{\mathrm{num}})$</td>
@@ -279,7 +280,7 @@ $$</p>
 <td>Spectral parameter of the scattering problem</td>
 </tr>
 <tr>
-<td>$\frac{h}{2\pi},\ m$</td>
+<td>$1/(2\pi),\ m$</td>
 <td>The two constants the wave equation carries</td>
 </tr>
 <tr>

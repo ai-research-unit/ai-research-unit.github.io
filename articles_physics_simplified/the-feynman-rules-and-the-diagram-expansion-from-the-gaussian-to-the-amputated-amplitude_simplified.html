@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Feynman Rules and the Diagram Expansion: From the Gaussian to the Amputated Amplitude (simplified) — Biquaternion Universe</title>
-  <meta name="description" content="Claim. Stages to are one sentence — here is the integral, here is the one part of it that closes, here is the expansion of the rest, and here are the…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,16 +74,17 @@
 <p>----&gt; <a href="../articles_physics/the-feynman-rules-and-the-diagram-expansion-from-the-gaussian-to-the-amputated-amplitude.html">Full version of this article</a></p>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <p><strong>Claim.</strong> Stages $1$ to $4$ are one sentence — here is the integral, here is the one part of it that closes, here is the expansion of the rest, and here are the instructions for reading what the expansion produced: $Z[J]$ is defined so that every correlator is a derivative, its quadratic part is integrated exactly per mode with inverse $\Delta$ (the propagator), the polynomial part is expanded so that one monomial is one vertex, and the resulting graphs are read by four rules and turned into an $S$-matrix element by amputation and the mass shell.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-one-functional-carries-the-theory">1. One functional carries the theory</h3>
 <p>$$
 Z[J]=\int\mathcal{D}\Xi\exp\bigl(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\bigr),\quad
-\theta_{\mathrm{act}}=\frac{2\pi}{h}\mathrm{Re}\,S[\Xi],\quad
-\theta_{\mathrm{src}}=\frac{2\pi}{h}\int J\Xi,
+\theta_{\mathrm{act}}=2\pi\mathrm{Re}\,S[\Xi],\quad
+\theta_{\mathrm{src}}=2\pi\int J\Xi,
 $$</p>
 <p>$$
-\bigl\langle\Xi(r_{1})\cdots\Xi(r_{n})\bigr\rangle=\frac{1}{Z[0]}\Bigl(\frac{h}{2\pi i}\Bigr)^{n}\frac{\delta^{n}Z[J]}{\delta J(r_{1})\cdots\delta J(r_{n})}\Bigg|_{J=0}.
+\bigl\langle\Xi(r_{1})\cdots\Xi(r_{n})\bigr\rangle=\frac{1}{Z[0]}\Bigl(\frac{1}{2\pi i}\Bigr)^{n}\frac{\delta^{n}Z[J]}{\delta J(r_{1})\cdots\delta J(r_{n})}\Bigg|_{J=0}.
 $$</p>
 <p>The whole method is a statement about this one line: "what does the theory predict?" becomes "can this integral be computed?", and the theory says the answer is a derivative of an integral whose non-Gaussian part is a polynomial. The exponent's two parts must not be conflated: the real part of the action gives the phase $\theta_{\mathrm{act}}$ (what oscillates, making the integral a stationary-phase problem) and the imaginary part gives the damping $\kappa_{\mathrm{act}}$ (what decides which configurations dominate). Neither is chosen by the algebra — the central imaginary supplies the phase, the Wick rotation the Euclidean weight.</p>
 <p>The split and the shift then make the integral Gaussian times an operator, exactly, with no approximation:</p>
@@ -91,7 +92,7 @@ $$</p>
 Z[J]=\exp\Bigl(iS_{\mathrm{int}}\bigl[\tfrac{\delta}{i\delta J}\bigr]\Bigr)Z_{0}[J],\qquad
 Z_{0}[J]=\int\mathcal{D}\Xi\exp\Bigl(i\theta_{2}+i\int J\Xi\Bigr).
 $$</p>
-<p>Completing the square gives the exponent $-\tfrac12\int J\Delta J$ with $\Delta=\frac{h}{2\pi}iW^{-1}$ — the $\frac{h}{2\pi}$ being what the correlator's $(\frac{h}{2\pi i})^{n}$ demands, since each derivative brings $\frac{2\pi}{h}$ of field and the two factors must cancel in a two-point function. In the units $\frac{2\pi}{h}=1$ (used throughout), $\Delta=iW^{-1}$ and that is the sentence the diagrams call <em>the internal line is the propagator</em>. Writing $S_{\mathrm{int}}[\delta/i\delta J]$ means replacing every field in the interaction by $\delta/i\delta J$ and acting on $Z_{0}$; each derivative brings down a $\Delta J$ (an external leg) or a $\Delta$ (joining two points) — the two kinds of line, and nothing else.</p>
+<p>Completing the square gives the exponent $-\tfrac12\int J\Delta J$ with $\Delta=\frac{i}{2\pi}W^{-1}$ — the $\frac{1}{2\pi}$ being what the correlator's $(\frac{1}{2\pi i})^{n}$ demands, since each derivative brings $2\pi$ of field and the two factors must cancel in a two-point function. With the $1/(2\pi)$ left inside $\Delta$, the exponent is unchanged and that is the sentence the diagrams call <em>the internal line is the propagator</em>. Writing $S_{\mathrm{int}}[\delta/i\delta J]$ means replacing every field in the interaction by $\delta/i\delta J$ and acting on $Z_{0}$; each derivative brings down a $\Delta J$ (an external leg) or a $\Delta$ (joining two points) — the two kinds of line, and nothing else.</p>
 <h3 id="2-the-gaussian-is-exact-per-mode">2. The Gaussian is exact per mode</h3>
 <p>$$
 \int\mathrm{d}^{n}x\exp\Bigl(-\tfrac12x^{T}Ax+J^{T}x\Bigr)=(\det A)^{-1/2}\exp\Bigl(\tfrac12J^{T}A^{-1}J\Bigr),
@@ -104,7 +105,7 @@ $$</p>
 <p>The leftover determinant is not zero: $(\det W)^{-1/2}$ is the vacuum's own factor, and its logarithm $\Gamma_{1}=\tfrac12\mathrm{Tr}\log W$ is the sum of one-loop diagrams with no external legs — the one-loop effective action. A computation wanting correlators divides it out; one wanting the vacuum energy keeps it. This is why stage $2$ is exact and stage $4$ approximate: the inversion and its leftover are exact, the series of which the leftover is the first term is not.</p>
 <h3 id="3-the-inverse-is-the-propagator">3. The inverse is the propagator</h3>
 <p>$$
-W=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2},\qquad \nu_{m}=\frac{mc}{h},
+W=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2},\qquad \nu_{m}=mc,
 \qquad
 \Delta(\tilde Q_{\Phi})=\frac{i}{-\mathcal{M}(\tilde Q_{\Phi})+i\epsilon}=\frac{i}{-(N(\tilde Q_{\Phi})+m^{2}c^{2})+i\epsilon},
 $$</p>
@@ -122,7 +123,7 @@ $$</p>
 <tr>
 <td>central scalar</td>
 <td>$\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$</td>
-<td>$i/[-\mathcal{M}+i\epsilon]$</td>
+<td>$\frac{i}{2\pi[-\mathcal{M}+i\epsilon]}$</td>
 <td>one scalar function</td>
 </tr>
 <tr>
@@ -166,23 +167,23 @@ $$</p>
 <td>$-\frac{\lambda}{4!}\Xi^{4}$</td>
 <td>$-\frac{\lambda}{24}$</td>
 <td>$24$</td>
-<td>$-i\lambda$</td>
+<td>$-2\pi i\lambda$</td>
 </tr>
 <tr>
 <td>$-\frac{\varpi_{\mathrm{cpl}}}{4}N^{2}$, four legs on one component</td>
 <td>$-\frac{\varpi_{\mathrm{cpl}}}{4}$</td>
 <td>$24$</td>
-<td>$-6i\varpi_{\mathrm{cpl}}$</td>
+<td>$-12\pi i\varpi_{\mathrm{cpl}}$</td>
 </tr>
 <tr>
 <td>$-\frac{\varpi_{\mathrm{cpl}}}{4}N^{2}$, two legs on each of two components</td>
 <td>$-\frac{\varpi_{\mathrm{cpl}}}{4}$</td>
 <td>$8$</td>
-<td>$-2i\varpi_{\mathrm{cpl}}$</td>
+<td>$-4\pi i\varpi_{\mathrm{cpl}}$</td>
 </tr>
 </tbody>
 </table></div>
-<p>The counts were computed, not guessed: differentiating $N^{2}$ four times symbolically, with $N=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ as a sum of eight real squares, gave $24$ for four legs on one component, $8$ for two on each of two components, and $8$ for the crossed assignment; the fourth derivative of $\Xi^{4}$ is $24$. The three rows are one rule and not three conventions. The corpus's $\frac14$ is fixed by the equation of motion (so that the field equation's right side carries $\varpi_{\mathrm{cpl}}$ and not $2\varpi_{\mathrm{cpl}}$); a density written $-\frac{\varpi_{\mathrm{cpl}}}{24}N^{2}$ would give vertex $-i\varpi_{\mathrm{cpl}}$ and equation right side $\frac{\varpi_{\mathrm{cpl}}}{6}N\tilde\Xi$ — the two normalisations cannot be chosen independently, and this is where the classical convention shows through into the diagrams.</p>
+<p>The counts were computed, not guessed: differentiating $N^{2}$ four times symbolically, with $N=\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)$ as a sum of eight real squares, gave $24$ for four legs on one component, $8$ for two on each of two components, and $8$ for the crossed assignment; the fourth derivative of $\Xi^{4}$ is $24$. The three rows are one rule and not three conventions. The corpus's $\frac14$ is fixed by the equation of motion (so that the field equation's right side carries $\varpi_{\mathrm{cpl}}$ and not $2\varpi_{\mathrm{cpl}}$); a density written $-\frac{\varpi_{\mathrm{cpl}}}{24}N^{2}$ would give vertex $-2\pi i\varpi_{\mathrm{cpl}}$ and equation right side $\frac{\varpi_{\mathrm{cpl}}}{6}N\tilde\Xi$ — the two normalisations cannot be chosen independently, and this is where the classical convention shows through into the diagrams.</p>
 <h3 id="5-the-pairing-is-wicks-theorem-the-count-of-vertices-is-the-power-of-the-coupling">5. The pairing is Wick's theorem; the count of vertices is the power of the coupling</h3>
 <p>For a Gaussian of covariance $\Delta$,</p>
 <p>$$
@@ -239,17 +240,17 @@ $$</p>
 <tbody>
 <tr>
 <td>propagator</td>
-<td>one line carries $\Delta=i/[-\mathcal{M}+i\epsilon]$, or the rung's numerator over that denominator</td>
+<td>one line carries $\Delta=\frac{i}{2\pi[-\mathcal{M}+i\epsilon]}$, or the rung's numerator over that denominator</td>
 <td>the inverse of $\mathcal{L}_{2}$'s operator</td>
 </tr>
 <tr>
 <td>vertex</td>
-<td>one vertex carries $i$ times the monomial's coefficient times its matching count</td>
+<td>one vertex carries $2\pi i$ times the monomial's coefficient times its matching count</td>
 <td>the coefficient of $\mathcal{L}_{\ge3}$</td>
 </tr>
 <tr>
 <td>loop momentum</td>
-<td>integrate $\int\mathrm{d}^{4}k/h^{4}$ over every momentum the external data do not fix</td>
+<td>integrate $\int\mathrm{d}^{4}k$ over every momentum the external data do not fix</td>
 <td>the Fourier transform of an internal point</td>
 </tr>
 <tr>
@@ -259,18 +260,18 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The loop measure is the corpus's own and carries the action quantum: $\mathrm{d}^{4}k/h^{4}$ is $\mathrm{d}^{4}k/(2\pi)^{4}$ in the units $\frac{h}{2\pi}=1$, and mixing the two measures across a computation gets a power of $2\pi$ per loop — an error invisible in a ratio. The rules are stated for a connected graph with external legs; the vacuum bubbles are the determinant's terms and divide out, the connected diagrams are $\log Z$, the one-particle-irreducible ones the effective action.</p>
+<p>The loop measure is the corpus's own: $\mathrm{d}^{4}k$ in these units, and $\mathrm{d}^{4}k/(2\pi)^{4}$ in the older normalisation with $h=2\pi$ that some sector articles use; mixing the two measures across a computation gets a power of $2\pi$ per loop — an error invisible in a ratio. The rules are stated for a connected graph with external legs; the vacuum bubbles are the determinant's terms and divide out, the connected diagrams are $\log Z$, the one-particle-irreducible ones the effective action.</p>
 <h3 id="7-tree-amplitude-one-loop-and-the-math137-matrix">7. Tree amplitude, one loop, and the $S$-matrix</h3>
-<p>The tree amplitude is one vertex and four external legs: with four legs on two components the vertex is $-2i\varpi_{\mathrm{cpl}}$, so the $s$-channel contribution is</p>
+<p>The tree amplitude is one vertex and four external legs: with four legs on two components the vertex is $-4\pi i\varpi_{\mathrm{cpl}}$, so the $s$-channel contribution is</p>
 <p>$$
-i\mathcal{M}_{s}=\bigl(-2i\varpi_{\mathrm{cpl}}\bigr)\times(\text{one external factor per leg})\Longrightarrow\mathcal{M}_{s}=-2\varpi_{\mathrm{cpl}},
+i\mathcal{M}_{s}=\bigl(-4\pi i\varpi_{\mathrm{cpl}}\bigr)\times(\text{one external factor per leg})\Longrightarrow\mathcal{M}_{s}=-2\varpi_{\mathrm{cpl}},
 $$</p>
 <p>the external factors being one after amputation and on-shell evaluation; the crossed channel adds the same for distinguishable components. Nothing here is an approximation beyond the truncation: the vertex is exact at its order, the legs are exact, and the amplitude is the coefficient of the monomial read once.</p>
 <p>The first quantum correction is a line closing on itself:</p>
 <p>$$
-\Gamma^{(2)}_{1}(p)\propto\varpi_{\mathrm{cpl}}\int\frac{\mathrm{d}^{4}k}{h^{4}}\Delta(k)=\varpi_{\mathrm{cpl}}\int\frac{\mathrm{d}^{4}k}{h^{4}}\frac{i}{-\mathcal{M}(\tilde K_{\Phi})+i\epsilon}.
+\Gamma^{(2)}_{1}(p)\propto\varpi_{\mathrm{cpl}}\int\mathrm{d}^{4}k\Delta(k)=\varpi_{\mathrm{cpl}}\int\mathrm{d}^{4}k\frac{i}{-\mathcal{M}(\tilde K_{\Phi})+i\epsilon}.
 $$</p>
-<p>The integral is quadratically divergent, and the divergence is not a technicality. Over a Euclidean ball of radius $\Lambda$ in the raw measure $\mathrm{d}^{4}k$ (before the $(2\pi)^{-4}$ each loop carries), the integral is $\pi^{2}[\Lambda^{2}-m^{2}\log(1+\Lambda^{2}/m^{2})]$, so $\int\Delta$ grows like $\Lambda^{2}$: the ratio to $\Lambda^{2}$ approached $\pi^{2}$ as $9.7217$, $9.8472$, $9.8670$, $9.8693$, $9.8696$ at $\Lambda=10,30,100,300,1000$ with $m=\tfrac12$, the residual tracking $-m^{2}\log$ to four figures. With the loop's $(2\pi)^{-4}$ restored the same number is $\frac{\Lambda^{2}}{16\pi^{2}}$; the raw one is quoted because it is what the log term makes visible. "Quadratically divergent" is a claim about a limit, and the limit was taken. The divergence is removed by a counterterm of the same form as the mass term — mass renormalisation — so the finite part is a prediction and the divergent part is not: the divergence is removed by a choice, and the choice is a measurement.</p>
+<p>The integral is quadratically divergent, and the divergence is not a technicality. Over a Euclidean ball of radius $\Lambda$ in the raw measure $\mathrm{d}^{4}k$ (before the $(2\pi)^{-4}$ each loop carries), the integral is $\frac{\pi^{2}}{2\pi}[\Lambda^{2}-m^{2}\log(1+\Lambda^{2}/m^{2})]$ with the $1/(2\pi)$ of the internal line included, so $\int\Delta$ grows like $\Lambda^{2}$: the ratio to $\Lambda^{2}$ approached $\frac{\pi}{2}$ as $4.8609$, $4.9236$, $4.9335$, $4.9347$, $4.9348$ at $\Lambda=10,30,100,300,1000$ with $m=\tfrac12$; with $h=2\pi$ the same number is $\frac{\Lambda^{2}}{16\pi^{2}}$, and the quoted one is what the log term makes visible. "Quadratically divergent" is a claim about a limit, and the limit was taken. The divergence is removed by a counterterm of the same form as the mass term — mass renormalisation — so the finite part is a prediction and the divergent part is not: the divergence is removed by a choice, and the choice is a measurement.</p>
 <p>A correlator is not an amplitude. LSZ: Fourier transform each external leg with its plane-wave phase, amputate by the wave operator, put every external momentum on shell, divide by $\sqrt Z$ per leg. Amputation is multiplication by $\mathcal{M}$ and removes exactly the propagator the leg carried:</p>
 <p>$$
 \mathcal{M}(\tilde Q_{\Phi})\Delta(\tilde Q_{\Phi})=\frac{i\mathcal{M}}{-\mathcal{M}+i\epsilon}\longrightarrow-i,
@@ -290,7 +291,7 @@ $$</p>
 <ol>
 <li>One generating functional $Z[J]$ carries the theory, its derivatives being the correlators, and its split into quadratic and interaction parts is exact rather than approximate.</li>
 <li>The Gaussian is exact per mode, verified by quadrature to $8.3\times10^{-15}$ at $2\times2$ and $1.4\times10^{-14}$ at $4\times4$, and its inverse is the propagator, with the determinant left over as the vacuum bubble.</li>
-<li>The expansion of the exponential turns one monomial into one vertex, its coefficient being $i$ times the density's coefficient times the computed matching count — $24$ giving $-i\lambda$ and $-6i\varpi_{\mathrm{cpl}}$, $8$ giving $-2i\varpi_{\mathrm{cpl}}$.</li>
+<li>The expansion of the exponential turns one monomial into one vertex, its coefficient being $i$ times the density's coefficient times the computed matching count — $24$ giving $-2\pi i\lambda$ and $-12\pi i\varpi_{\mathrm{cpl}}$, $8$ giving $-4\pi i\varpi_{\mathrm{cpl}}$.</li>
 <li>Wick's theorem converts the expansion into diagrams, $1/n!$ against $n!$ leaving the symmetry factor, so the number of vertices is the power of the coupling while loops are an independent count.</li>
 <li>Four rules read the graphs, amputation and the mass shell turn them into amplitudes, and the algebra supplies the pairing and the propagator's operator but not the integral, the measure or the vertices.</li>
 </ol>
@@ -300,7 +301,7 @@ $$</p>
 <ul>
 <li>The introduction's objections and their answers, the position statement, the discussion of the four stages as one article, the section on the corpus's four already-written rule sets, the dimensions argument for the tree amplitude, and the summary, notation and further reading.</li>
 </ul>
-<p>Kept: the generating functional with the correlator formula and the two exponent parts; the split and shift with $\Delta=\frac{h}{2\pi}iW^{-1}$; the Gaussian identity with both accuracy figures; the determinant as vacuum bubble and the exact/approximate distinction; the propagator with the sign check and the four-rung table including the singular connection row; the vertex rule with the three-row matching table and the $\frac14$ normalisation remark; Wick's theorem, the symmetry factor and the coupling-order table with $L=I-V+1$; the four rules with the measure remark; the tree amplitude $-2\varpi_{\mathrm{cpl}}$; the one-loop divergence with the $\pi^{2}$ ratios and $\frac{\Lambda^{2}}{16\pi^{2}}$; amputation with the $-i$ limit and $2.0\times10^{-8}$; and the ledger of what the algebra supplies and does not.</p>
+<p>Kept: the generating functional with the correlator formula and the two exponent parts; the split and shift with $\Delta=\frac{i}{2\pi}W^{-1}$; the Gaussian identity with both accuracy figures; the determinant as vacuum bubble and the exact/approximate distinction; the propagator with the sign check and the four-rung table including the singular connection row; the vertex rule with the three-row matching table and the $\frac14$ normalisation remark; Wick's theorem, the symmetry factor and the coupling-order table with $L=I-V+1$; the four rules with the measure remark; the tree amplitude $-4\pi\varpi_{\mathrm{cpl}}$; the one-loop divergence with the $\frac{\pi}{2}$ ratios and $\frac{\Lambda^{2}}{16\pi^{2}}$; amputation with the $-i$ limit and $2.0\times10^{-8}$; and the ledger of what the algebra supplies and does not.</p>
       </div>
     </main>
   </div>

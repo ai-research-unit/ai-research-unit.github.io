@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Energy and Information: Four Conservation Laws from One Identity — Biquaternion Universe</title>
-  <meta name="description" content="The corpus splits the biquaternion algebra into two real four-dimensional subspaces. The anti-Hermitian subspace carries the four-vectors, the interval…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,6 +74,7 @@
 <p>----&gt; <a href="../articles_physics_simplified/energy-and-information-four-conservation-laws-from-one-identity_simplified.html">Simplified version of this article</a></p>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="introduction">Introduction</h2>
 <p>The corpus splits the biquaternion algebra into two real four-dimensional subspaces. The anti-Hermitian subspace $\mathbb{B}_{\Phi}$ carries the four-vectors, the interval and the Lorentz action; the Hermitian subspace $\mathbb{B}_{\Psi}$ carries the states, the observables and the Born pairing. Multiplication by the central $i$ exchanges the two, and the framework's claim is that the first is the material sector and the second the informational one. Those names record a conjugation, not a dynamical role. The third section fixes the vocabulary: the anti-Hermitian sector is the sector of generators, and its flow is $*$-unitary.</p>
 <p>The algebra attaches two numbers to an element, the scalar part and the quaternionic norm, and the two sectors read them in opposite roles. On $\mathbb{B}_{\Phi}$ the scalar part carries the energy and the norm is the mass; on $\mathbb{B}_{\Psi}$ the scalar part carries the normalisation and the norm is the information. Conjugation by a $*$-unitary element fixes both numbers of whatever it acts on, and that one algebraic fact is the warrant of every conservation law below: energy and mass on the material side, normalisation and information on the informational side. The split is a duality of two readings of two operations, not a sum of two contributions to one number.</p>
@@ -345,7 +346,7 @@ $$</p>
 <p><strong>A falling probability is a measured fact.</strong> Fix a slot of the module and let $P(r'_t)$ be the probability that the system is still found in the state it started in. $P$ can fall. The fall is measured, and over the life of a resonance it does not reverse. It is not a disappearance: the probability has moved into the part of the system that the description does not follow, by entanglement with it. <em>Quantum Channels and the Reversible–Irreversible Dichotomy</em> calls irreversibility exactly the regime in which the sector is open and its states are entangled with an environment. The fall belongs to the physics; the omission belongs to the description.</p>
 <p><strong>The fall is real, and the exponential is only a window on it.</strong> <em>The Unstable State and the Complex Energy Pole</em> states the exact short-time law,</p>
 <p>$$
-P(r'_t)=1-\frac{(2\pi)^{2} \delta^{2}\,\tilde{H}_{\Psi}^{2}}{h^{2}}{r'_{t}}^{2}+O({r'_{t}}^{4}),
+P(r'_t)=1-(2\pi)^{2} \delta^{2}\,\tilde{H}_{\Psi}^{2}{r'_{t}}^{2}+O({r'_{t}}^{4}),
 $$</p>
 <p>so the survival probability starts from one with zero slope, and no exponential can reproduce that: $\exp(-\gamma r'_t)$ starts with slope $-\gamma$. The fall has three regimes, and only the middle one is exponential.</p>
 <div class="table-scroll"><table>
@@ -360,11 +361,11 @@ $$</p>
 <tr>
 <td>early</td>
 <td>$P=1-(\delta\tilde H_\Psi)^{2}{r'_{t}}^{2}/\frac{1}{4\pi^{2}}+O({r'_{t}}^{4})$</td>
-<td>${r'_t}\ll\frac{h}{2\pi \mathcal{E}_{\mathrm{shift}}\,\tilde{H}_{\Psi}}$</td>
+<td>${r'_t}\ll\frac{1}{2\pi \mathcal{E}_{\mathrm{shift}}\,\tilde{H}_{\Psi}}$</td>
 </tr>
 <tr>
 <td>intermediate</td>
-<td>$\exp(-\frac{2\pi \Gamma\,r'_{t}}{h\,c})$, as a fit</td>
+<td>$\exp(-2\pi \Gamma\,r'_{t})$, as a fit</td>
 <td>long against the inverse spectral width of the continuum, short against the onset of the long-time deviation</td>
 </tr>
 <tr>
@@ -374,7 +375,7 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The exponential $\exp(-\frac{2\pi \Gamma\,r'_{t}}{h\,c})$ is therefore a fit over an intermediate window, not the law. In the band model the quadratic coefficient is $(1-P)/{r'_{t}}^{2}=0.800$ against the predicted $g^{2}N=0.8$; at ${r'_t}=10^{-4}$ the exact deficit is $8.0\times10^{-9}$ against the exponential's $5.0\times10^{-5}$, a factor of $6287$. A band truncated to sixty levels shows partial revivals, from $0.032$ back to $0.65$ at the times set by the level spacing, which is why the continuum is a limit and not a large band. The decay has a shape. The exponential is the part of it that is quoted, and the word "monotonic" does not describe the shape either.</p>
+<p>The exponential $\exp(-2\pi \Gamma\,r'_{t})$ is therefore a fit over an intermediate window, not the law. In the band model the quadratic coefficient is $(1-P)/{r'_{t}}^{2}=0.800$ against the predicted $g^{2}N=0.8$; at ${r'_t}=10^{-4}$ the exact deficit is $8.0\times10^{-9}$ against the exponential's $5.0\times10^{-5}$, a factor of $6287$. A band truncated to sixty levels shows partial revivals, from $0.032$ back to $0.65$ at the times set by the level spacing, which is why the continuum is a limit and not a large band. The decay has a shape. The exponential is the part of it that is quoted, and the word "monotonic" does not describe the shape either.</p>
 <p><strong>An anti-Hermitian element does not make a probability fall.</strong> Take $\tilde Q=-\tilde Q^{*}$. Its spectrum is purely imaginary, and for real $r'_t$</p>
 <p>$$
 \bigl(\exp(r'_t\tilde Q)\bigr)^{*}\exp(r'_t\tilde Q)
@@ -390,7 +391,7 @@ $$</p>
 \lVert\rho\rVert^{2}\ge1,
 $$</p>
 <p>with equality exactly when $\tilde Q$ is normal. Only three numbers reach the norm, and they do different jobs: $\operatorname{Re}Q_t$ is a <strong>rate</strong>, $\operatorname{Im}B$ is an envelope rate, and $\lVert\rho\rVert^2$ is an <strong>amplitude</strong>, never a rate. That article puts it in one line: "a decay is a negative real part of $Q_t$ in the convention $e^{+\theta_{\mathrm{evo}}\tilde Q}$". The qualification is the whole point.</p>
-<p>Neither sector puts anything in the rate slot. For anti-Hermitian $\tilde Q$, $Q_t$ is purely imaginary and $\vec Q$ is real, so $\operatorname{Re}Q_t=0$ and $\rho$ is a real unit vector: the norm is exactly $1$ for every $\theta_{\mathrm{evo}}$. For Hermitian $\tilde H_\Psi$, its scalar coefficient is real but the corpus's flow carries the factor $-i$, $\exp(-\frac{2\pi i\,\theta_{\mathrm{evo}}\,\tilde H_\Psi}{h})$, and that factor moves the real scalar into the frequency slot: the norm is again exactly $1$. Checked on a hundred elements each, to $1.2\times10^{-14}$ and $5.6\times10^{-15}$. The factor of $i$ is therefore not decoration; it is what makes a real scalar a frequency rather than a rate, and removing it changes the physics from oscillation to dilation.</p>
+<p>Neither sector puts anything in the rate slot. For anti-Hermitian $\tilde Q$, $Q_t$ is purely imaginary and $\vec Q$ is real, so $\operatorname{Re}Q_t=0$ and $\rho$ is a real unit vector: the norm is exactly $1$ for every $\theta_{\mathrm{evo}}$. For Hermitian $\tilde H_\Psi$, its scalar coefficient is real but the corpus's flow carries the factor $-i$, $\exp(-2\pi i\,\theta_{\mathrm{evo}}\,\tilde H_\Psi)$, and that factor moves the real scalar into the frequency slot: the norm is again exactly $1$. Checked on a hundred elements each, to $1.2\times10^{-14}$ and $5.6\times10^{-15}$. The factor of $i$ is therefore not decoration; it is what makes a real scalar a frequency rather than a rate, and removing it changes the physics from oscillation to dilation.</p>
 <p>One case is worth stating, because it is the exception that fixes the rule: a single element can shrink the norm. Exponentiated without the $i$, a Hermitian element gives</p>
 <p>$$
 \bigl\langle e^{\theta_{\mathrm{evo}}\tilde H_\Psi}\bigr\rangle_*
@@ -424,13 +425,13 @@ $$</p>
 \frac{d}{dr'_t}\langle\tilde{Ξ}\rangle_*
 =-\langle\tilde{Ξ},\tilde\Gamma\tilde{Ξ}\rangle_*\le0,
 $$</p>
-<p>which follows from $\frac{d}{dr'_t}\langle\tilde{Ξ}\rangle_*=\langle\tilde{Ξ},(G^{*}+G)\tilde{Ξ}\rangle_*$ with $G=-i\tilde H_{\Psi,\mathrm{eff}}$ and $G^{*}+G=-\tilde\Gamma$; checked on a hundred random pairs, the finite-difference residual staying below $10^{-9}$. An indefinite $\tilde\Gamma$ with negative eigenvalues gives growth, so the anti-Hermitian part records loss, gain, or both, and the sign of $\tilde\Gamma$ decides which. The coefficient is a convention: carrying the term as $-i\tilde\Gamma'$ with $\frac{h}{2\pi}$ restored gives $-\frac{2\pi 2}{h}\langle\tilde{Ξ},\tilde\Gamma'\tilde{Ξ}\rangle_*$, the same statement with the rate rescaled; the corpus measures the action in units of $\frac{h}{2\pi}$ and the coefficient $\frac12$, which is what puts the pole at $z_\star=E_R-\frac{i}{2}\Gamma$ and the amplitude decay at $\exp(-\Gamma r'_t/2)$.</p>
+<p>which follows from $\frac{d}{dr'_t}\langle\tilde{Ξ}\rangle_*=\langle\tilde{Ξ},(G^{*}+G)\tilde{Ξ}\rangle_*$ with $G=-i\tilde H_{\Psi,\mathrm{eff}}$ and $G^{*}+G=-\tilde\Gamma$; checked on a hundred random pairs, the finite-difference residual staying below $10^{-9}$. An indefinite $\tilde\Gamma$ with negative eigenvalues gives growth, so the anti-Hermitian part records loss, gain, or both, and the sign of $\tilde\Gamma$ decides which. The coefficient is a convention: carrying the term as $-i\tilde\Gamma'$ with $\frac{1}{2\pi}$ restored gives $-4\pi\langle\tilde{Ξ},\tilde\Gamma'\tilde{Ξ}\rangle_*$, the same statement with the rate rescaled; the corpus measures the action in units of $\frac{1}{2\pi}$ and the coefficient $\frac12$, which is what puts the pole at $z_\star=E_R-\frac{i}{2}\Gamma$ and the amplitude decay at $\exp(-\Gamma r'_t/2)$.</p>
 <p>The shorthand must not be read as a new element of the algebra. It is the reduced description of one slot, valid on the branch where the eliminated channel has been dropped, and its complex coefficient carries the width of that branch. The pole it produces is the second-sheet pole, not a physical-sheet eigenvalue.</p>
 <p><strong>The rates are the poles.</strong> A mode of eigenvalue $w$ evolves by $\exp(-iwr'_t)$, so its squared norm grows as $\exp(2\operatorname{Im}(w)\,r'_t)$: the mode falls when $\operatorname{Im}w&lt;0$, at rate $-2\operatorname{Im}w$ on the squared norm and $-\operatorname{Im}w$ on the amplitude, which at $z_\star$ is $\frac{\Gamma}{2}$. Checked to $7.8\times10^{-16}$.</p>
 <p><strong>A full open system, and where the probability goes.</strong> If the environment is neither measured nor discarded but averaged over, the description is a map, and <em>Quantum Channels and the Reversible–Irreversible Dichotomy</em> writes it as</p>
 <p>$$
 \frac{d\tilde{Ϛ}_{\Psi}}{dr'_t}
-=-\frac{2\pi i}{h}\,[\tilde H_\Psi,\tilde{Ϛ}_{\Psi}]
+=-2\pi i\,[\tilde H_\Psi,\tilde{Ϛ}_{\Psi}]
 +\sum_{\imath\in\{x,y,z\}}\left(\tilde M_{\mathrm{kraus},k}\,\tilde{Ϛ}_{\Psi}\,\tilde M_{\mathrm{kraus},k}^{*}
 -\tfrac12\{\tilde M_{\mathrm{kraus},k}^{*}\tilde M_{\mathrm{kraus},k},\tilde{Ϛ}_{\Psi}\}\right).
 $$</p>
@@ -565,7 +566,7 @@ $$</p>
 S=-mc^2\tau,\qquad \tau=\int\frac{dt}{\gamma},\qquad \gamma=\cosh\theta_{\mathrm{rpd}} .
 $$</p>
 <p>The mass is the invariant coefficient and the frame factor is the conversion between coordinate time and proper time. The phase $\exp(i\theta_{\mathrm{act}})$ therefore carries the mass in its amplitude and the frame in its clock. This is the sharpest form of the split on the material side: <strong>the action is the mass times the proper time, and the frame information is the rate at which proper time is spent.</strong></p>
-<p>Throughout this article $\theta_{\mathrm{act}}:=\frac{2\pi \mathrm{Re}\,S}{h}$ is the angle of the action: it is real whenever the action is real, and it is the angle the wave form carries. The weight $\kappa_{\mathrm{act}}:=-\frac{2\pi \mathrm{Im}\,S}{h}$ accompanies it, zero for a real action and positive for a decaying amplitude, so that $\exp(i\theta_{\mathrm{act}})=\exp(i\theta_{\mathrm{act}})\exp(-\kappa_{\mathrm{act}})$. A complex action carries both factors; a real action carries the angle alone.</p>
+<p>Throughout this article $\theta_{\mathrm{act}}:=2\pi \mathrm{Re}\,S$ is the angle of the action: it is real whenever the action is real, and it is the angle the wave form carries. The weight $\kappa_{\mathrm{act}}:=-2\pi \mathrm{Im}\,S$ accompanies it, zero for a real action and positive for a decaying amplitude, so that $\exp(i\theta_{\mathrm{act}})=\exp(i\theta_{\mathrm{act}})\exp(-\kappa_{\mathrm{act}})$. A complex action carries both factors; a real action carries the angle alone.</p>
 <h3 id="mass-conservation-is-norm-conservation-of-the-total">Mass Conservation Is Norm Conservation of the Total</h3>
 <p>Mass is not conserved particle by particle, and the algebra says why. The norm is multiplicative under composition, the four-momenta add, and the two operations do not agree. For two four-momenta,</p>
 <p>$$
@@ -785,11 +786,11 @@ $$</p>
 <p>The swap is the content. On the material side the <strong>norm</strong> is fixed and the <strong>doubled scalar part</strong> varies; the particle has a definite mass and a frame-dependent energy. On the informational side that number is fixed and the <strong>norm</strong> varies; every state has unit total probability and the information varies from state to state. The same pair of operations, read with the roles exchanged, gives the two ledgers.</p>
 <p>The rest of this section sets the two ledgers side by side. It gives each one a set of examples, then says what the word "fixed" means on each side, and then puts the numbers together. The examples are chosen so that one number is held while the other runs.</p>
 <h3 id="the-material-ledger-the-doubled-scalar-part-is-a-frame-label">The Material Ledger: The Doubled Scalar Part Is a Frame Label</h3>
-<p><strong>One particle, two frames.</strong> A muon has $mc^2=105.66\ \mathrm{MeV}$. At rest its energy is $105.66\ \mathrm{MeV}$ and its rapidity is zero. At $E=10\ \mathrm{GeV}$ its rapidity is $\theta_{\mathrm{rpd}}=5.24$, because $\cosh\theta_{\mathrm{rpd}}=94.6$, and its momentum is $5.344\times10^{-18}\ \mathrm{kg\,m\,s^{-1}}$. The doubled scalar part grows by the factor $94.6$. The norm is the same number in both frames.</p>
+<p><strong>One particle, two frames.</strong> A muon has $mc^2=3.45\times10^{-21}$. At rest its energy is $3.45\times10^{-21}$ and its rapidity is zero. At $E=3.27\times10^{-19}$ its rapidity is $\theta_{\mathrm{rpd}}=5.24$, because $\cosh\theta_{\mathrm{rpd}}=94.6$, and its momentum is $3.27\times10^{-19}$. The doubled scalar part grows by the factor $94.6$. The norm is the same number in both frames.</p>
 <p>The eigenvalues show the mechanism. They are $imc\,e^{+\theta_{\mathrm{rpd}}}$ and $imc\,e^{-\theta_{\mathrm{rpd}}}$, and they move apart by the same factor in opposite directions. Their product is fixed by construction, and their sum is not. The doubled scalar part is the sum and the norm is the product, so one number moves and the other cannot. This is the whole ledger in one line of algebra.</p>
-<p><strong>Two particles, one energy.</strong> An electron and a proton at $E=1.6022\times10^{-10}\ \mathrm{J}$ have the same doubled scalar part, $2i(1.6022\times10^{-10}\ \mathrm{J})/c$. Their norms are $-2.61\times10^{5}\ \mathrm{keV^{2}}$ and $-8.8\times10^{5}\ \mathrm{MeV^{2}}$, a ratio of $3.4\times10^{6}$. That number does not tell the two particles apart. The norm does.</p>
+<p><strong>Two particles, one energy.</strong> An electron and a proton at $E=3.27\times10^{-20}$ have the same doubled scalar part, $2i(3.27\times10^{-20})/c$. Their norms are $-2.79\times10^{-46}$ and $-9.40\times10^{-40}$, a ratio of $3.4\times10^{6}$. That number does not tell the two particles apart. The norm does.</p>
 <p>So the doubled scalar part is not the material identity of the object. It records how much energy the frame assigns, and it is blind to which particle carries it. The mass is the number that survives the change of frame, and it is the number that names the particle.</p>
-<p><strong>One particle, every energy.</strong> A photon has zero norm at every energy. At $1\ \mathrm{eV}$ and at $1\ \mathrm{TeV}$ its doubled scalar parts differ by $10^{12}$, and its norm is zero in both cases. The invariant can sit on the boundary of the cone, where it separates nothing at all.</p>
+<p><strong>One particle, every energy.</strong> A photon has zero norm at every energy. At $3.27\times10^{-29}$ and at $3.27\times10^{-17}$ its doubled scalar parts differ by $10^{12}$, and its norm is zero in both cases. The invariant can sit on the boundary of the cone, where it separates nothing at all.</p>
 <p>On the null cone the separation is total. The doubled scalar part carries the whole description of the photon and the norm carries none of it. This is why a mass measurement cannot determine a momentum, and why the material ledger needs both numbers even though only one of them is invariant.</p>
 <p>The fixed number is the one that two observers agree on. The free number is the one they exchange when they compare notes. A boost is exactly that exchange, and it acts on the doubled scalar part alone.</p>
 <h3 id="the-informational-ledger-the-norm-is-a-state-label">The Informational Ledger: The Norm Is a State Label</h3>
@@ -862,38 +863,38 @@ $$</p>
 <tbody>
 <tr>
 <td>muon at rest</td>
-<td>$2i(1.6929\times10^{-11}\ \mathrm{J})/c$</td>
-<td>$-1.116\times10^{4}\ \mathrm{MeV^{2}}$</td>
+<td>$2i(3.45\times10^{-21})/c$</td>
+<td>$-1.19\times10^{-41}$</td>
 <td>—</td>
 </tr>
 <tr>
-<td>the same muon at $10\ \mathrm{GeV}$</td>
-<td>$2i(10\ \mathrm{GeV})/c$, $94.6$ times larger</td>
+<td>the same muon at $3.27\times10^{-19}$</td>
+<td>$2i(3.27\times10^{-19})/c$, $94.6$ times larger</td>
 <td>unchanged</td>
 <td>—</td>
 </tr>
 <tr>
-<td>photon at $1\ \mathrm{eV}$</td>
-<td>$2i(1\ \mathrm{eV})/c$</td>
+<td>photon at $3.27\times10^{-29}$</td>
+<td>$2i(3.27\times10^{-29})/c$</td>
 <td>$0$</td>
 <td>—</td>
 </tr>
 <tr>
-<td>photon at $1\ \mathrm{TeV}$</td>
-<td>$2i(1\ \mathrm{TeV})/c$, $10^{12}$ times larger</td>
+<td>photon at $3.27\times10^{-17}$</td>
+<td>$2i(3.27\times10^{-17})/c$, $10^{12}$ times larger</td>
 <td>$0$</td>
 <td>—</td>
 </tr>
 <tr>
-<td>electron at $1.6022\times10^{-10}\ \mathrm{J}$</td>
-<td>$2i(1.6022\times10^{-10}\ \mathrm{J})/c$</td>
-<td>$-2.61\times10^{5}\ \mathrm{keV^{2}}$</td>
+<td>electron at $3.27\times10^{-20}$</td>
+<td>$2i(3.27\times10^{-20})/c$</td>
+<td>$-2.79\times10^{-46}$</td>
 <td>—</td>
 </tr>
 <tr>
-<td>proton at $1.6022\times10^{-10}\ \mathrm{J}$</td>
-<td>$2i(1.6022\times10^{-10}\ \mathrm{J})/c$, the same</td>
-<td>$-8.8\times10^{5}\ \mathrm{MeV^{2}}$</td>
+<td>proton at $3.27\times10^{-20}$</td>
+<td>$2i(3.27\times10^{-20})/c$, the same</td>
+<td>$-9.40\times10^{-40}$</td>
 <td>—</td>
 </tr>
 <tr>
@@ -959,7 +960,7 @@ $$</p>
 <td>with the invertibles</td>
 </tr>
 <tr>
-<td>$\frac{h}{2\pi}$</td>
+<td>$\frac{1}{2\pi}$</td>
 <td>the phase $\exp(i\theta_{\mathrm{act}})$ and the spin generators</td>
 <td>imported</td>
 </tr>
@@ -975,50 +976,50 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>The bit is the only informational unit the algebra supplies. The carrier is the defining module of $\mathbb{B}\cong M_2(\mathbb{C})$, of complex dimension two, so at most two orthogonal states fit and the maximum entropy is $\log2$. That number is independent of $\frac{h}{2\pi}$. The Born rule contains no $\frac{h}{2\pi}$, and the state space contains no action. The material side carries $\frac{h}{2\pi}$ in its phase; the informational side does not.</p>
+<p>The bit is the only informational unit the algebra supplies. The carrier is the defining module of $\mathbb{B}\cong M_2(\mathbb{C})$, of complex dimension two, so at most two orthogonal states fit and the maximum entropy is $\log2$. That number is independent of $\frac{1}{2\pi}$. The Born rule contains no $\frac{1}{2\pi}$, and the state space contains no action. The material side carries $\frac{1}{2\pi}$ in its phase; the informational side does not.</p>
 <h3 id="four-candidate-readings-of-math501">Four Candidate Readings of $h_0$</h3>
-<p>If one insists on an $h_0$, four readings are available, and they have different dimensions.</p>
+<p>If one insists on an $h_0$, four readings are available, and they are quantities of different kinds.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>candidate</th>
 <th>formula</th>
-<th>dimensions</th>
+<th>quantity</th>
 <th>status</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>action per nat</td>
-<td>$h_0=\frac{h}{2\pi}$</td>
-<td>action</td>
+<td>$h_0=\frac{1}{2\pi}$</td>
+<td>an action</td>
 <td>a convention, $1$ nat $=1$ radian</td>
 </tr>
 <tr>
 <td>action per bit</td>
-<td>$h_0=\frac{h}{2\pi}\log2$</td>
-<td>action</td>
+<td>$h_0=\frac{\log2}{2\pi}$</td>
+<td>an action</td>
 <td>a convention joining two units</td>
 </tr>
 <tr>
 <td>Landauer quantum</td>
 <td>$h_0=k_BT\log2$</td>
-<td>energy</td>
+<td>an energy</td>
 <td>thermodynamic, temperature-dependent</td>
 </tr>
 <tr>
 <td>phase-space basis operator</td>
-<td>$h_0=h$</td>
-<td>action</td>
+<td>$h_0=1$</td>
+<td>an action</td>
 <td>semiclassical, one state per basis operator</td>
 </tr>
 </tbody>
 </table></div>
 <p>The first two are conventions: they join the phase unit to the information unit by a definition, and neither is forced by the algebra. The third is no constant of nature. It is the energy cost of erasure at a temperature, and it varies with the state of the bath. The fourth identifies a phase-space basis operator with a state, and it is imported from statistical mechanics.</p>
 <h3 id="the-verdict">The Verdict</h3>
-<p>The corpus has no $h_0$. The algebra fixes $c$ and the bit, and it imports $\frac{h}{2\pi}$ and $k_B$. A universal constant converting energy into information would be a new postulate, and the article records it as a proposal rather than a result.</p>
+<p>The corpus has no $h_0$. The algebra fixes $c$ and the bit, and it imports $\frac{1}{2\pi}$ and $k_B$. A universal constant converting energy into information would be a new postulate, and the article records it as a proposal rather than a result.</p>
 <p>The slot that a naive $h_0$ would occupy is already occupied twice, by two different rates. In mechanics the rate is $c^2$, and it is exact: $E=mc^2$ for a system at rest, and $E=mc^2\cosh\theta_{\mathrm{rpd}}$ for a particle in motion. In thermodynamics the rate is $T$, and it is a state variable: $Q_{\min}=k_BT\log2$ per bit erased. The two rates are not independent, because the thermal energy of a body contributes to its rest mass, and that is the double-counting objection of the previous section. A single $h_0$ would have to replace both, and the corpus gives no equation in which it would sit without changing one of them.</p>
-<p>What would fix $h_0$ is a derivation of $\frac{h}{2\pi}$ from the algebra. The corpus does not have one: $\frac{h}{2\pi}$ enters through the phase and the spin generators, and no algebraic condition selects its value. Absent that derivation, $h_0$ remains a name for a missing bridge, and the honest statement is the one the corpus already makes about its scales: the algebra supplies the arena and imports the dynamics.</p>
+<p>What would fix $h_0$ is a derivation of $\frac{1}{2\pi}$ from the algebra. The corpus does not have one: $\frac{1}{2\pi}$ enters through the phase and the spin generators, and no algebraic condition selects its value. Absent that derivation, $h_0$ remains a name for a missing bridge, and the honest statement is the one the corpus already makes about its scales: the algebra supplies the arena and imports the dynamics.</p>
 <h2 id="what-is-established-and-what-is-proposed">What Is Established and What Is Proposed</h2>
 <div class="table-scroll"><table>
 <thead>
@@ -1092,7 +1093,7 @@ $$</p>
 <tr>
 <td>the survival probability leaves one quadratically</td>
 <td>corpus result</td>
-<td>$P=1-\frac{(2\pi)^{2} \delta^{2}\,\tilde{H}_{\Psi}^{2}\,{r'_{t}}^{2}}{h^{2}}+O(r'{}^4_t)$; band model $(1-P)/r_t^{\prime 2}=0.800$ vs $g^2N=0.8$</td>
+<td>$P=1-(2\pi)^{2} \delta^{2}\,\tilde{H}_{\Psi}^{2}\,{r'_{t}}^{2}+O(r'{}^4_t)$; band model $(1-P)/r_t^{\prime 2}=0.800$ vs $g^2N=0.8$</td>
 </tr>
 <tr>
 <td>the exponential is an intermediate-time fit, not the law</td>
@@ -1117,7 +1118,7 @@ $$</p>
 <tr>
 <td>the decay rate of a mode is the imaginary part of its pole</td>
 <td>established</td>
-<td>$\lVert e^{-i\theta_{\mathrm{pwt}}}v\rVert^2=e^{2\operatorname{Im}(w)\frac{2\pi r'_t}{h\,c}}$; checked to $7.8\times10^{-16}$</td>
+<td>$\lVert e^{-i\theta_{\mathrm{pwt}}}v\rVert^2=e^{2\operatorname{Im}(w)2\pi r'_t}$; checked to $7.8\times10^{-16}$</td>
 </tr>
 <tr>
 <td>the Lindblad flow preserves the doubled scalar part</td>
@@ -1175,9 +1176,9 @@ $$</p>
 <li>Conservation is not invariance. The doubled scalar part is fixed by the $*$-unitary flow and moved by a boost, so energy is conserved and frame-dependent; the norm is fixed by both, so mass is conserved and frame-independent.</li>
 <li>The duality is the thesis: the norm is fixed and the doubled scalar part free on the material side, that number fixed and the norm free on the informational side.</li>
 <li>The two freedoms are of different kinds. On $\mathbb{B}_{\Phi}$ the free number is a frame label, and the Lorentz group moves it. On $\mathbb{B}_{\Psi}$ the reversible group fixes both numbers, and the norm moves only under a loss of information.</li>
-<li>The doubled scalar part identifies nothing on either side. An electron and a proton at $1\ \mathrm{GeV}$ share it, and so do a pure and a maximally mixed state. The norm is the identifying number of both ledgers.</li>
+<li>The doubled scalar part identifies nothing on either side. An electron and a proton at $3.27\times10^{-20}$ share it, and so do a pure and a maximally mixed state. The norm is the identifying number of both ledgers.</li>
 <li>The two sectors are separated by the sign of the discriminant: non-positive for the four-momentum, non-negative for the state.</li>
-<li>There is no $h_0$ in the corpus. The algebra supplies $c$ and the bit, and imports $\frac{h}{2\pi}$ and $k_B$. The two exchange rates the corpus does have are $c^2$ (mechanics) and $k_BT$ (thermodynamics).</li>
+<li>There is no $h_0$ in the corpus. The algebra supplies $c$ and the bit, and imports $\frac{1}{2\pi}$ and $k_B$. The two exchange rates the corpus does have are $c^2$ (mechanics) and $k_BT$ (thermodynamics).</li>
 <li>The slogan "energy equals mass plus information" is exact as a duality of readings, and false as an additive decomposition. The exact additive split is rest energy plus kinetic energy, $E=mc^2+T$.</li>
 </ul>
 <h2 id="summary-of-notation">Summary of Notation</h2>
@@ -1254,7 +1255,7 @@ $$</p>
 <td>the derivative-form generator, $G=-\frac12\tilde\Gamma-i\tilde H_\Psi$</td>
 </tr>
 <tr>
-<td>$c$, $\frac{h}{2\pi}$, $k_B$</td>
+<td>$c$, $\frac{1}{2\pi}$, $k_B$</td>
 <td>the cone scale, the imported action, the imported entropy unit</td>
 </tr>
 </tbody>

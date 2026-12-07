@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Electrodynamic Fluid: Three Carrier Charts, the Common Connection, and the Multi-Fluid Rule (simplified) — Biquaternion Universe</title>
-  <meta name="description" content="Claim. One charged fluid has three equivalent descriptions, and the gauge field enters the polar one as a shift of the phase gradient:,,, and with the…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,6 +74,7 @@
 <p>----&gt; <a href="../articles_physics/the-electrodynamic-fluid-three-charts-and-the-multi-fluid-rule.html">Full version of this article</a></p>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <p><strong>Claim.</strong> One charged fluid has three equivalent descriptions, and the gauge field enters the polar one as a shift of the phase gradient: $v_\mu=(1/m)(\partial_\mu\varsigma-ϙ A_\mu)$, $j_\mu=ϙ\,\psi^{\natural}\psi\,v_\mu$, $\partial_\mu j_\mu=0$, and $m v_\nu\partial_\nu v_\mu=ϙ F_{\mu\nu}v_\nu-\partial_\mu\Pi$ with $\Pi$ the pressure's contribution, $\partial_\mu\Pi=(1/n)\partial_\mu p$. Several species obey one rule: one flow each, one common field, one neutrality constraint.</p>
 <h2 id="the-load-bearing-ideas">The Load-Bearing Ideas</h2>
 <h3 id="1-the-three-charts">1. The three charts</h3>
@@ -110,11 +111,11 @@
 </table></div>
 <p>The map is a change of variables: the density is the amplitude squared, $n=\psi^{\natural}\psi$, so the amplitude is $\sqrt{n}$ and the density a modulus, not a signed quantity; the velocity is the phase's gradient shifted by the connection, $\vec v=(\nabla\varsigma-ϙ\vec A)/m$; and the Lagrangian labels are the velocity's integral curves, $\mathrm dX^{i}/\mathrm dt=v^{i}$, invertible as long as the flow has no caustic. In the polar word $\psi=\sqrt{n}\,U$ the modulus carries the density and $U^{\natural}U=1$ makes $\psi^{\natural}\psi$ phase-blind, which is why the charge density precedes any current.</p>
 <h3 id="2-the-connection">2. The connection</h3>
-<p>With $\psi=\sqrt{n}\,e^{2\pi i\varsigma/h}$, the covariant derivative becomes</p>
+<p>With $\psi=\sqrt{n}\,e^{2\pi i\varsigma}$, the covariant derivative becomes</p>
 <p>$$
-D_\mu\psi=e^{2\pi i\varsigma/h}\Bigl(\partial_\mu\sqrt{n}+\frac{2\pi i}{h}\bigl(\partial_\mu\varsigma-ϙ A_\mu\bigr)\sqrt{n}\Bigr),
+D_\mu\psi=e^{2\pi i\varsigma}\Bigl(\partial_\mu\sqrt{n}+2\pi i\bigl(\partial_\mu\varsigma-ϙ A_\mu\bigr)\sqrt{n}\Bigr),
 $$</p>
-<p>so the combination $\partial_\mu\varsigma-ϙ A_\mu$ is the gauge-invariant mechanical momentum and the velocity is it divided by the mass. A gauge transformation shifts phase and connection together: $\varsigma\mapsto\varsigma+ϙ\chi$ and $A_\mu\mapsto A_\mu+\partial_\mu\chi$ leave $\partial_\mu\varsigma-ϙ A_\mu$ fixed, so the momentum is invariant and the phase alone is not; a closed loop encloses $2\pi$ per flux quantum $h/ϙ$, which is $h/e=4.136\times10^{-15}\ \mathrm{Wb}$. The canonical momentum is $\partial\varsigma$, the mechanical one $\partial\varsigma-ϙ A$, and only the second is the velocity. The amplitude's gradient is not in the velocity: it enters the quantum potential $-(h/2\pi)^2(\nabla^2\sqrt{n})/(2m\sqrt{n})$, which the connection does not reach because it is built from the modulus.</p>
+<p>so the combination $\partial_\mu\varsigma-ϙ A_\mu$ is the gauge-invariant mechanical momentum and the velocity is it divided by the mass. A gauge transformation shifts phase and connection together: $\varsigma\mapsto\varsigma+ϙ\chi$ and $A_\mu\mapsto A_\mu+\partial_\mu\chi$ leave $\partial_\mu\varsigma-ϙ A_\mu$ fixed, so the momentum is invariant and the phase alone is not; a closed loop encloses $2\pi$ per flux quantum $1/ϙ$, which is the flux quantum $1/ϙ$. The canonical momentum is $\partial\varsigma$, the mechanical one $\partial\varsigma-ϙ A$, and only the second is the velocity. The amplitude's gradient is not in the velocity: it enters the quantum potential $-(1/(2\pi))^2(\nabla^2\sqrt{n})/(2m\sqrt{n})$, which the connection does not reach because it is built from the modulus.</p>
 <h3 id="3-what-the-connection-can-reach">3. What the connection can reach</h3>
 <p>For the scalar chart "minimal coupling shifts one slot" is one sentence: it moves the phase and leaves the modulus. The spin-half chart has four slots, and the sentence becomes a theorem of <strong>types</strong>. Dividing the covariant derivative of the word by the word gives four brackets of four irreducible types: real central (the density), central imaginary (the phase, hence the momentum), Hermitian (the boost, hence the rapidity and axis), and real vector part (the rotor, hence the spin direction). Minimal coupling adds a <strong>central</strong> element, and a central element is built from the first two types only; multiplying by it preserves type. <strong>So the connection reaches the phase and the boost and cannot reach the density or the rotor</strong> — at every order, at every field strength, and for any size or shape of the coupling.</p>
 <p>Four consequences: <strong>a force and no direct torque</strong> (a torque would need the rotor bracket, so the magnetic moment is not a rotor rotation in this chart); <strong>a coupling-blind spin direction</strong> (its kinematics is exact and survives the coupling); <strong>precession only as composition</strong> with the frame's transport — Thomas precession, not an applied torque; and <strong>no abelian coupling closes the spin-half chart</strong>, since a longer equation in the reachable brackets cannot constrain the unreachable ones. The reach is fixed by types, not by magnitude.</p>
@@ -168,7 +169,7 @@ $$</p>
 \qquad
 \vec\omega_c=\vec\omega+\frac{ϙ}{m}\vec B ,
 $$</p>
-<p>so for barotropic flow the right side vanishes and $\vec\omega_c$ is frozen into the flow. The field does not create vorticity; it adds a piece to the conserved circulation — Kelvin's theorem with the canonical momentum. For a degenerate electron gas $p=\frac15nmv_F^2$ and $\epsilon=nmc^2$, so $c_s^2=\mathrm dp/\mathrm d\epsilon=v_F^2/3$; at copper density $v_F=1.57\times10^{6}\ \mathrm{m\,s^{-1}}$ gives $c_s=9.1\times10^{5}\ \mathrm{m\,s^{-1}}$. The $\frac13$ is the same tracelessness that gives the photon gas $p=\epsilon/3$; a non-relativistic gas trades it for $\frac53$ and recovers $\frac13$ only as $v_F\to c$.</p>
+<p>so for barotropic flow the right side vanishes and $\vec\omega_c$ is frozen into the flow. The field does not create vorticity; it adds a piece to the conserved circulation — Kelvin's theorem with the canonical momentum. For a degenerate electron gas $p=\frac15nmv_F^2$ and $\epsilon=nmc^2$, so $c_s^2=\mathrm dp/\mathrm d\epsilon=v_F^2/3$; at copper density $v_F=5.237\times10^{-3}$ gives $c_s=3.035\times10^{-3}$. The $\frac13$ is the same tracelessness that gives the photon gas $p=\epsilon/3$; a non-relativistic gas trades it for $\frac53$ and recovers $\frac13$ only as $v_F\to c$.</p>
 <h3 id="6-the-multi-fluid-rule">6. The multi-fluid rule</h3>
 <p>Each species has its own density and velocity, $j_{f\mu}=ϙ Q_f n_f v_{f\mu}$; every species couples to the same $A_\mu$ with its own charge, so the field's source is $\sum_f j_{f\mu}$; and the total charge density vanishes on the scales described, $\sum_f Q_f n_f=0$, which gaps the longitudinal mode and makes the photon massive inside the medium. Displacing species $f$ by $\xi_f$ gives $m_f\ddot\xi_f=Q_fϙ\vec E$ and $\delta\rho_f=-ϙ Q_f n_f\nabla\cdot\xi_f$, so Poisson's law differentiated twice in time gives</p>
 <p>$$
@@ -176,12 +177,12 @@ $$</p>
 \qquad\Longrightarrow\qquad
 \omega_p^{2}=\sum_f\frac{ϙ^{2}Q_f^{2}n_f}{m_f},
 $$</p>
-<p>the frequencies adding in quadrature, one term per flow. For copper the electron term alone is $\omega_p=1.64\times10^{16}\ \mathrm{s^{-1}}$, that is $10.8\ \mathrm{eV}$ in units of $h$; the proton term is smaller by $\sqrt{m_e/m_p}=1/42.9$, contributing $3.8\times10^{14}\ \mathrm{s^{-1}}$.</p>
+<p>the frequencies adding in quadrature, one term per flow. For copper the electron term alone is $\omega_p=2.216\times10^{-27}$, that is $3.529\times10^{-28}$ as a frequency; the proton term is smaller by $\sqrt{m_e/m_p}=1/42.9$, contributing $5.135\times10^{-29}$.</p>
 <div class="table-scroll"><table>
 <thead>
 <tr>
 <th>species</th>
-<th>$n$ ($\mathrm{m^{-3}}$)</th>
+<th>$n$</th>
 <th>$Q_f$</th>
 <th>$m_f$</th>
 <th>$\omega_p/2\pi$</th>
@@ -190,22 +191,22 @@ $$</p>
 <tbody>
 <tr>
 <td>electron</td>
-<td>$8.5\times10^{28}$</td>
+<td>$5.652\times10^{-75}$</td>
 <td>$-1$</td>
 <td>$m_e$</td>
-<td>$2.6\times10^{15}\ \mathrm{Hz}$</td>
+<td>$3.527\times10^{-28}$</td>
 </tr>
 <tr>
 <td>proton</td>
-<td>$8.5\times10^{28}$</td>
+<td>$5.652\times10^{-75}$</td>
 <td>$+1$</td>
 <td>$1836\,m_e$</td>
-<td>$6.1\times10^{13}\ \mathrm{Hz}$</td>
+<td>$1.312\times10^{-30}$</td>
 </tr>
 </tbody>
 </table></div>
 <h3 id="7-the-screening-scales-and-the-limits">7. The screening scales and the limits</h3>
-<p>With the phase frozen, the London equation $\vec j=-(ϙ^2n/m)\vec A$ gives $\nabla^2\vec B=(ϙ^2n/m)\vec B$ and the penetration depth $\lambda=c/\omega_p$; at $n=8.5\times10^{28}\ \mathrm{m^{-3}}$ the plasma frequency is $\omega_p=1.64\times10^{16}\ \mathrm{s^{-1}}$ and $\lambda=1.8\times10^{-8}\ \mathrm{m}$. The neutrality constraint is exact above the Debye length $\lambda_D=\sqrt{\epsilon_0kT/(nϙ^2)}$, which at $T=10^4\ \mathrm{K}$ and $n=10^{20}\ \mathrm{m^{-3}}$ is $6.9\times10^{-7}\ \mathrm{m}$; below it thermal fluctuations violate the constraint and the longitudinal mode must be kept. When one species dominates, the rule reduces to one flow with the background's constraint and single-term plasma frequency and Debye length. The two-fluid model of superconductivity — two phases of one field — is a particular case of this rule, not the corpus's two-field model.</p>
+<p>With the phase frozen, the London equation $\vec j=-(ϙ^2n/m)\vec A$ gives $\nabla^2\vec B=(ϙ^2n/m)\vec B$ and the penetration depth $\lambda=c/\omega_p$; at $n=5.652\times10^{-75}$ the plasma frequency is $\omega_p=2.216\times10^{-27}$ and $\lambda=4.443\times10^{26}$. The neutrality constraint is exact above the Debye length $\lambda_D=\sqrt{\epsilon_0kT/(nϙ^2)}$, which at $T=2.816\times10^{-29}$ and $n=6.650\times10^{-84}$ is $1.703\times10^{28}$; below it thermal fluctuations violate the constraint and the longitudinal mode must be kept. When one species dominates, the rule reduces to one flow with the background's constraint and single-term plasma frequency and Debye length. The two-fluid model of superconductivity — two phases of one field — is a particular case of this rule, not the corpus's two-field model.</p>
 <h2 id="what-the-article-does-not-claim">What the Article Does Not Claim</h2>
 <ul>
 <li>It does not derive the fluid from the action; that is the Lagrangian-to-fluid article's job.</li>
@@ -218,7 +219,7 @@ $$</p>
 <li>One charged fluid has three charts — Eulerian, Lagrangian and polar — each making one identity trivial.</li>
 <li>The density is the amplitude squared, $n=\psi^{\natural}\psi$, and the velocity is the gauge-invariant phase gradient $(\partial\varsigma-ϙ A)/m$.</li>
 <li>Continuity, Euler with the Lorentz force and Maxwell with the fluid current close the system, with no $4\pi$ because $ϙ^2=4\pi\alpha$.</li>
-<li>The canonical vorticity $\vec\omega+(ϙ/m)\vec B$ is frozen, and the degenerate sound speed is $c_s=v_F/\sqrt3=9.1\times10^{5}\ \mathrm{m\,s^{-1}}$.</li>
+<li>The canonical vorticity $\vec\omega+(ϙ/m)\vec B$ is frozen, and the degenerate sound speed is $c_s=v_F/\sqrt3=3.035\times10^{-3}$.</li>
 <li>Several species obey one flow each, one common field and one neutrality constraint, with $\omega_p^2=\sumϙ^2Q_f^2n_f/m_f$.</li>
 </ol>
 <h2 id="one-sentence-version">One-Sentence Version</h2>
@@ -227,7 +228,7 @@ $$</p>
 <ul>
 <li>The derivation from the Lagrangian, the non-relativistic expansion, the stress-tensor projection, the two-fluid-model comparison in full, the checks list, the summary of notation, the summary, and the further reading.</li>
 </ul>
-<p>Kept: the boxed equations with $\Pi$; the three-chart table and the map $n=\psi^{\natural}\psi$, $\vec v=(\nabla\varsigma-ϙ\vec A)/m$; the covariant derivative, gauge invariance, flux quantum $h/e=4.136\times10^{-15}\ \mathrm{Wb}$ and quantum potential; continuity, Euler with the projector, Maxwell and the four-equation table; the frozen vorticity and $c_s=9.1\times10^{5}\ \mathrm{m\,s^{-1}}$; the multi-fluid rule with $\omega_p^2=\sumϙ^2Q_f^2n_f/m_f$, $1.64\times10^{16}\ \mathrm{s^{-1}}$, $10.8$ eV and the species table; and the London depth $1.8\times10^{-8}\ \mathrm{m}$ and Debye length $6.9\times10^{-7}\ \mathrm{m}$.</p>
+<p>Kept: the boxed equations with $\Pi$; the three-chart table and the map $n=\psi^{\natural}\psi$, $\vec v=(\nabla\varsigma-ϙ\vec A)/m$; the covariant derivative, gauge invariance, flux quantum the flux quantum $1/ϙ$ and quantum potential; continuity, Euler with the projector, Maxwell and the four-equation table; the frozen vorticity and $c_s=3.035\times10^{-3}$; the multi-fluid rule with $\omega_p^2=\sumϙ^2Q_f^2n_f/m_f$, $2.216\times10^{-27}$, $3.529\times10^{-28}$ and the species table; and the London depth $4.443\times10^{26}$ and Debye length $1.703\times10^{28}$.</p>
       </div>
     </main>
   </div>

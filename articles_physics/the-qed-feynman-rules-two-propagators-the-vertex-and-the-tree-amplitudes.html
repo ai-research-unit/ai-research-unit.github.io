@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The QED Feynman Rules: Two Propagators, the Vertex, and the Tree Amplitudes — Biquaternion Universe</title>
-  <meta name="description" content="What this article is. The diagram slot of Biquaternion Universe Quantum Electrodynamics. It reads the Feynman rules off the density, and it lists the tree…">
+  <meta name="description" content="We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no…">
   <link rel="stylesheet" href="../assets/css/base.css">
   <link rel="stylesheet" href="../assets/css/layout.css">
   <link rel="stylesheet" href="../assets/css/article.css">
@@ -74,13 +74,14 @@
 <p>----&gt; <a href="../articles_physics_simplified/the-qed-feynman-rules-two-propagators-the-vertex-and-the-tree-amplitudes_simplified.html">Simplified version of this article</a></p>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+<p>We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.</p>
 <h2 id="introduction">Introduction</h2>
 <p><strong>What this article is.</strong> The diagram slot of <em>Biquaternion Universe Quantum Electrodynamics</em>. It reads the Feynman rules off
 the density, and it lists the tree amplitudes they produce.</p>
 <p><strong>The claim.</strong> The rules are two propagators and one vertex, plus a second vertex if the scalar is kept. The tree
 amplitudes are Compton, Bhabha, Møller, Coulomb and pair annihilation, and crossing makes them one analytic function
 of the Mandelstam variables. The rules are exact at the order they are written, and they contain no loop.</p>
-<p><strong>The answer.</strong> With the action measured in units of $h/2\pi$ — so that the covariant derivative is
+<p><strong>The answer.</strong> With the action dimensionless in these units — so that the covariant derivative is
 $\partial_\mu+iϙ A_\mu$ — the rules are</p>
 <p>$$
 \boxed{\;
@@ -134,13 +135,13 @@ $$</p>
 </tr>
 </tbody>
 </table></div>
-<p>Restoring the quantum multiplies every vertex by $2\pi/h$ and leaves the propagators alone; the article prints the
-unit-action form and states the conversion once.</p>
+<p>The angle's $2\pi$ multiplies every vertex and no propagator; the article prints the rules in one
+form and states the counting once.</p>
 <p><strong>What it does not do.</strong> It does not evaluate a loop, and it does not renormalise. The regulator slot does both. The
 rules are the category's tree.</p>
 <p><strong>Standing.</strong> The metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the
-charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha\approx1/137.036$, and $h$ enters only through the angle
-$\theta=2\pi S/h$. The charge matrix is $Q=\mathrm{diag}(\tfrac23,\tfrac23,\tfrac23;-\tfrac13,-\tfrac13,-\tfrac13;-1,-1,-1)$,
+charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha\approx1/137.036$, and the action enters only through the angle
+$\theta=2\pi S$. The charge matrix is $Q=\mathrm{diag}(\tfrac23,\tfrac23,\tfrac23;-\tfrac13,-\tfrac13,-\tfrac13;-1,-1,-1)$,
 with the neutrinos' zero entries omitted.</p>
 <h2 id="the-input">The Input</h2>
 <p>The density is split into a quadratic part and an interaction part,</p>
@@ -176,9 +177,9 @@ $$</p>
 -iϙ\,\gamma_\mu Q ,
 $$</p>
 <p>with $Q$ the charge matrix and the same $ϙ$ that sits in the derivative. In the units the density slot prints,
-the vertex is $-i\frac{2\piϙ}{h}\gamma_\mu Q$; the two displays are one rule with the quantum restored.</p>
-<p><strong>Why the vertex has the factor it has.</strong> The exponent is $i(2\pi/h)S$, so expanding it to first order in the
-interaction brings a factor $i(2\pi/h)$ times $\mathcal L_{\mathrm{int}}$; the $-i$ of the rule is that $i$ combined
+the vertex is $-i\,2\piϙ\gamma_\mu Q$; the two displays are one rule, the first with the angle's $2\pi$ absorbed.</p>
+<p><strong>Why the vertex has the factor it has.</strong> The exponent is $i\,2\pi S$, so expanding it to first order in the
+interaction brings a factor $i\,2\pi$ times $\mathcal L_{\mathrm{int}}$; the $-i$ of the rule is that $i$ combined
 with the minus sign of $\mathcal L_{\mathrm{int}}$. Three functional derivatives — one with respect to each field —
 bring down the three fields and leave the coefficient $-iϙ\gamma_\mu Q$. Nothing else in the density is cubic,
 so nothing else can produce a vertex.</p>
@@ -259,7 +260,7 @@ vertex, read in the diagram language.</p>
 <p><strong>Why the scalar has one and the fermion does not.</strong> The scalar's kinetic term is quadratic in $D_\mu$, so squaring
 the derivative produces $A_\mu A_\mu$; the fermion's is linear in $\gamma_\mu D_\mu$, so the connection appears once
 and no second-order term exists to produce a seagull. The difference is the operator's order and not the charge's.</p>
-<h2 id="the-worked-amplitude-math90">The Worked Amplitude: $e^{+}e^{-}\to\mu^{+}\mu^{-}$</h2>
+<h2 id="the-worked-amplitude-math89">The Worked Amplitude: $e^{+}e^{-}\to\mu^{+}\mu^{-}$</h2>
 <p><strong>The one diagram.</strong> The process has a single $s$-channel photon, so the rules give it in one line:</p>
 <p>$$
 i\mathcal M=iϙ^{2}\;\bar v(p_2)\gamma_\mu u(p_1)\;\frac{1}{s}\;\bar u(p_3)\gamma_\mu v(p_4),
@@ -285,7 +286,7 @@ $ϙ^{4}=16\pi^{2}\alpha^{2}$,</p>
 <p>$$
 \frac{\mathrm d\sigma}{\mathrm d\Omega}=\frac{\alpha^{2}}{4s}\bigl(1+\cos^{2}\theta\bigr),
 \qquad
-\sigma=\frac{4\pi\alpha^{2}}{3s}=\frac{86.8\ \mathrm{nb}}{s/[\mathrm{GeV}^{2}]},
+\sigma=\frac{4\pi\alpha^{2}}{3s},
 $$</p>
 <p>and the total into all the charged species multiplies by $\sum_fQ_f^{2}=14/3$,
 $56\pi\alpha^{2}/(9s)$.</p>
@@ -300,8 +301,8 @@ i\mathcal M=-ϙ^{2}\,\epsilon^{*}_{\mu}(k')\epsilon_{\nu}(k)\;
 +\gamma_\nu\frac{i}{\gamma\cdot(p-k')-m}\gamma_\mu\right]u(p),
 $$</p>
 <p>and its spin-summed square is the Klein–Nishina cross section. At low energy it reduces to the Thomson value
-$\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=ϙ^{2}/(4\pi m)$; numerically $r_e=\alpha/m=2.82$ fm and
-$\sigma_{\mathrm T}=0.665$ b. <a href="the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html">Thomson and Compton Scattering</a>
+$\sigma_{\mathrm T}=8\pi r_e^{2}/3$ with $r_e=ϙ^{2}/(4\pi m)$; numerically $r_e=\alpha/m=6.96\times10^{19}$ and
+$\sigma_{\mathrm T}=4.05\times10^{40}$. <a href="the-tree-amplitudes-of-qed-compton-bhabha-moller-and-pair-annihilation.html">Thomson and Compton Scattering</a>
 carries the polarisation algebra.</p>
 <p><strong>Bhabha scattering</strong>, $e^{+}e^{-}\to e^{+}e^{-}$. The $s$-channel annihilation and the $t$-channel exchange, with a
 relative sign. The $t$-channel's $1/t$ is the forward peak, and the $s$-channel's $1/s$ is the annihilation's.
@@ -391,17 +392,17 @@ table fixes at tree, and none of them is a new rule.</p>
 <ol>
 <li>The propagators. Two, with the stated denominators and $i\epsilon$.</li>
 <li>The vertex. $-iϙ\gamma_\mu Q$, the charge of the derivative.</li>
-<li>The conversion. Restoring the quantum multiplies each vertex by $2\pi/h$.</li>
+<li>The conversion. The angle's $2\pi$ multiplies each vertex.</li>
 <li>The external legs. $u,\bar u,v,\bar v,\epsilon$; on shell, $p^{2}=m^{2}$ and $k\cdot\epsilon=0$.</li>
 <li>The signs. $-1$ per closed fermion loop and per exchange.</li>
 <li>The seagull. $2iϙ^{2}\delta_{\mu\nu}Q^{2}$ for the scalar only.</li>
-<li>The Compton amplitude. Two diagrams, $s$ and $u$; Thomson at low energy, $0.665$ b.</li>
+<li>The Compton amplitude. Two diagrams, $s$ and $u$; Thomson at low energy, $4.05\times10^{40}$.</li>
 <li>The Bhabha amplitude. $s$ and $t$; the $1/t$ forward peak.</li>
 <li>The Møller amplitude. $t$ and $u$ with the relative minus.</li>
 <li>The crossing. One function, five processes, one coupling.</li>
 <li>The muon-pair amplitude. $s$-channel only; $\sum\lvert\mathcal M\rvert^{2}=8ϙ^{4}(t^{2}+u^{2})/s^{2}$.</li>
 <li>The averaged square. $ϙ^{4}(1+\cos^{2}\theta)$; $\mathrm d\sigma/\mathrm d\Omega=\alpha^{2}(1+\cos^{2}\theta)/(4s)$.</li>
-<li>The rate. $\sigma=4\pi\alpha^{2}/(3s)=86.8\,\mathrm{nb}/s[\mathrm{GeV}^{2}]$; $56\pi\alpha^{2}/(9s)$ for all species.</li>
+<li>The rate. $\sigma=4\pi\alpha^{2}/(3s)$; $56\pi\alpha^{2}/(9s)$ for all species.</li>
 <li>The vertex's moment. Tree $g=2$; one loop $g-2=\alpha/\pi=0.0023193$, outside this table.</li>
 </ol>
 <h2 id="summary">Summary</h2>
