@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/schrodinger-fluid-equations-from-the-polar-action_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html) reads the wave equation and names a density, a velocity and a quantum potential. [The Lagrangian and the Schrödinger Equation in Polar Variables](../articles_internal/archives/Standard Model Approximations/the-lagrangian-and-the-schrodinger-equation-in-polar-variables.html) substitutes the polar word into the action and reports the flow. Neither writes the fluid's equations as the variations of a functional.
@@ -15,7 +17,7 @@ The agreement is not the point. The point is what each route can see. The equati
 
 **The strongest objection, stated before it is answered.** Madelung wrote this variational principle in 1927, and the polar companion says so in one sentence: "These are Madelung's pair read on a constant Hamiltonian." An article that varies a polar action and finds continuity and a quantum Hamilton–Jacobi equation is therefore either a restatement or a rediscovery.
 
-The answer has two parts. First, for the central class the objection holds and the article says so: that case is closed, standard, and cited. Second, the central class is the case in which the word collapses to $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ and four of the eight parameters are frozen. It cannot show the frame, and the frame is not decoration. The density of the biquaternionic field is $\varrho^{2}$, the charge density is $\gamma\varrho^{2}$ with $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the phase's conjugate momentum is $-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$. A chart in which the momentum of the phase is not the density is a chart in which the identification "phase momentum equals $-\frac{h}{2\pi}\rho_{\mathrm{num}}$" has already failed, and the failure is a statement about the fluid: the fluid's density is the proper density, and the phase moves the charge.
+The answer has two parts. First, for the central class the objection holds and the article says so: that case is closed, standard, and cited. Second, the central class is the case in which the word collapses to $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ and four of the eight parameters are frozen. It cannot show the frame, and the frame is not decoration. The density of the biquaternionic field is $\varrho^{2}$, the charge density is $\gamma\varrho^{2}$ with $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the phase's conjugate momentum is $-\frac{1}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}$. A chart in which the momentum of the phase is not the density is a chart in which the identification "phase momentum equals $-\frac{1}{2\pi}\rho_{\mathrm{num}}$" has already failed, and the failure is a statement about the fluid: the fluid's density is the proper density, and the phase moves the charge.
 
 **Position in the block.** This is the variational companion of [The Schrödinger Fluid](schrodinger-fluid-equations-from-the-polar-action.html), and the fluid-variable form of the action is the section above, so the two charts sit on one page. The difference between them is the chart: the section above writes the action in the fluid's two variables, $\varrho$ and $S_{\tilde\Xi}$, and this one writes it in the eight parameters of the complete word. The two-field chart is the central class of this one, and the six parameters it drops are the frame.
 
@@ -35,7 +37,7 @@ with $\varrho>0$, $\theta_{\mathrm{pha}}\in(-\pi/2,\pi/2]$, $\theta_{\mathrm{rpd
 
 The densities. The proper density is $\rho_{\mathrm{num}}=\varrho^{2}$, the Lorentz factor of the flow is $\gamma=\cosh\theta_{\mathrm{rpd}}$, and the charge density is $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$. The Hermitian norm is $2\,\mathrm{Sc}(\tilde\Xi^{*}\tilde\Xi)=2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$, which is twice the charge density; the factor is the corpus's normalization of the norm and not a second density.
 
-The action and the phase. The action variable is $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$, defined modulo $h$. The rotor's angular velocity is $\vec\Omega$ with $\partial_{t'}\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{-1}=\frac12\vec\Omega$, the space-frame convention of the polar companion. Time is $t'$ and the spatial derivative is $\vec\nabla_\Phi$; the potential is
+The action and the phase. The action variable is $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$, defined modulo $1$. The rotor's angular velocity is $\vec\Omega$ with $\partial_{t'}\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{-1}=\frac12\vec\Omega$, the space-frame convention of the polar companion. Time is $t'$ and the spatial derivative is $\vec\nabla_\Phi$; the potential is
 
 $$
 V=h_t\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}\,(\vec h_\Psi\cdot\vec u_{\mathrm b}),
@@ -50,13 +52,13 @@ The two settings, and the one this article uses. In the **constant setting** $\t
 The element action. The polar companion's starting point is
 
 $$
-S[\tilde\Xi,\tilde\Xi^{*}]=\int\mathrm{d}t'\,\mathrm{Sc}\Bigl[\frac{i h}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi\Bigr],
+S[\tilde\Xi,\tilde\Xi^{*}]=\int\mathrm{d}t'\,\mathrm{Sc}\Bigl[\frac{i}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\tilde\Xi^{*}\tilde H_\Psi\tilde\Xi\Bigr],
 $$
 
 in the constant setting. In the operator setting the Hamiltonian term is replaced by the gradient term of *The Lagrangian and the Coupled Schrödinger Equation in Polar Variables* with the connection set to zero,
 
 $$
-S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i h}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}(\partial_{\imath}\tilde\Xi)^{*}(\partial_{\imath}\tilde\Xi)\Bigr],
+S=\int\mathrm{d}t'\,\mathrm{d}^{3}x\;\mathrm{Sc}\Bigl[\frac{i}{4\pi}\bigl(\tilde\Xi^{*}\partial_{t'}\tilde\Xi-(\partial_{t'}\tilde\Xi^{*})\tilde\Xi\bigr)-\frac{c}{8\pi^{2}\nu_m}\sum_{\imath\in\{x,y,z\}}(\partial_{\imath}\tilde\Xi)^{*}(\partial_{\imath}\tilde\Xi)\Bigr],
 $$
 
 with $\nu_m=mc$.
@@ -71,10 +73,10 @@ and the logarithmic derivative is the sum of four objects: a real central scale 
 
 Two cases of the substitution, and they are different calculations.
 
-**The central class.** $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_t$, so the word is three parameters and the kinetic term is $-\frac{h}{2\pi}\varrho^{2}\dot\theta_{\mathrm{pha}}$. The action becomes Madelung's,
+**The central class.** $\theta_{\mathrm{rpd}}=0$ and $\tilde u_{\mathrm r}=\varepsilon e_t$, so the word is three parameters and the kinetic term is $-\frac{1}{2\pi}\varrho^{2}\dot\theta_{\mathrm{pha}}$. The action becomes Madelung's,
 
 $$
-\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{hc}{8\pi^{2}\nu_m}\bigl(\vec\nabla_\Phi\varrho\bigr)^{2},
+\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{c}{8\pi^{2}\nu_m}\bigl(\vec\nabla_\Phi\varrho\bigr)^{2},
 $$
 
 which is the display of the section above, arrived at from the polar action rather than assumed.
@@ -82,8 +84,8 @@ which is the display of the section above, arrived at from the polar action rath
 **The general word.** All four factors. The kinetic term is the polar companion's exact result,
 
 $$
-L=-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}
-+\frac{h}{4\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,(\vec\Omega\cdot\vec u_{\mathrm b})
+L=-\frac{1}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}\,\dot\theta_{\mathrm{pha}}
++\frac{1}{4\pi}\varrho^{2}\sinh\theta_{\mathrm{rpd}}\,(\vec\Omega\cdot\vec u_{\mathrm b})
 -\varrho^{2}V,
 $$
 
@@ -96,7 +98,7 @@ and the cross term is the part the central class cannot show. In the operator se
 **The four terms, and the one that carries the quantum effect.** In
 
 $$
-\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{hc}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2},
+\mathcal L_{\mathrm{fl}}=-\rho_{\mathrm{num}}\Bigl(\partial_{t'}S_{\tilde\Xi}+\frac{(\vec\nabla_\Phi S_{\tilde\Xi})^{2}}{2m}+V\Bigr)-\frac{c}{8\pi^{2}\nu_m}(\vec\nabla_\Phi\varrho)^{2},
 $$
 
 the terms are the phase's rate, the flow's kinetic energy, the external potential, and the density's gradient energy. **The coefficient of the last is fixed by the mass and by nothing else** — $\frac{1}{4\pi^{2}}/8m$ per unit of $(\vec\nabla_\Phi\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$ — so the gradient term has no free coupling to adjust, which is why it is a property of the chart and not a term one might switch off. **Two absences matter as much as the four presences**: there is no term in $\dot\varrho$, so the density carries no kinetic energy of its own, and none in $\vec\nabla_\Phi\theta$ outside the square, so the flow's energy is fixed by the phase's gradient and not by a separate current.
@@ -104,12 +106,12 @@ the terms are the phase's rate, the flow's kinetic energy, the external potentia
 **The quantum potential is the functional derivative of the gradient energy.** Write that term as the functional it is, using $\sum_\imath(\partial_\imath\varrho)^{2}=\tfrac14\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}/\rho_{\mathrm{num}}$,
 
 $$
-\mathcal E_{\mathrm{gr}}[\rho_{\mathrm{num}}]=-\frac{hc}{32\pi^{2}\nu_m}\int\frac{\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}}{\rho_{\mathrm{num}}},
+\mathcal E_{\mathrm{gr}}[\rho_{\mathrm{num}}]=-\frac{c}{32\pi^{2}\nu_m}\int\frac{\sum_\imath(\partial_\imath\rho_{\mathrm{num}})^{2}}{\rho_{\mathrm{num}}},
 \qquad
 \frac{\delta\mathcal E_{\mathrm{gr}}}{\delta\rho_{\mathrm{num}}}=Q,
 $$
 
-with $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. *Proof.* Varying the displayed form and integrating by parts once turns the two brackets into one, and what survives is $-\frac{hc}{8\pi^{2}\nu_m}\int\delta\rho_{\mathrm{num}}\,\Delta_\Phi\varrho/\varrho=\int\delta\rho_{\mathrm{num}}\,Q$. $\blacksquare$
+with $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ and the sign fixed by the minus the term carries in $\mathcal L_{\mathrm{fl}}$. *Proof.* Varying the displayed form and integrating by parts once turns the two brackets into one, and what survives is $-\frac{c}{8\pi^{2}\nu_m}\int\delta\rho_{\mathrm{num}}\,\Delta_\Phi\varrho/\varrho=\int\delta\rho_{\mathrm{num}}\,Q$. $\blacksquare$
 
 **Three readings follow, and none of them is a restatement.**
 
@@ -138,7 +140,7 @@ $$
 +\sum_{\imath}\partial_{\imath}\frac{\partial\mathcal L}{\partial(\partial_{\imath}\theta_{\mathrm{pha}})}=0 .
 $$
 
-The coefficient of the phase's rate is the phase momentum, $p_{\theta_{\mathrm{pha}}}=-\frac{h}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}=-\frac{h}{2\pi}\rho_{\mathrm{chg}}$, and the coefficient of its gradient is the current. On the central class the two coefficients are $-\rho_{\mathrm{num}}$ and $-\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi}/m$, and the equation is
+The coefficient of the phase's rate is the phase momentum, $p_{\theta_{\mathrm{pha}}}=-\frac{1}{2\pi}\varrho^{2}\cosh\theta_{\mathrm{rpd}}=-\frac{1}{2\pi}\rho_{\mathrm{chg}}$, and the coefficient of its gradient is the current. On the central class the two coefficients are $-\rho_{\mathrm{num}}$ and $-\rho_{\mathrm{num}}\vec\nabla_\Phi S_{\tilde\Xi}/m$, and the equation is
 
 $$
 \partial_{t'}\rho_{\mathrm{num}}+\vec\nabla_\Phi\cdot\bigl(\rho_{\mathrm{num}}\vec v\bigr)=0,
@@ -172,7 +174,7 @@ which is the quantum Hamilton–Jacobi equation. The derivation is one line and 
 
 **What the general word changes.** Two things, and they are the reason this article is not the two-field article.
 
-*The quantum potential keeps the Laplacian and the frame adds nothing to it.* The scale's gradient energy in the operator setting is $\frac{hc}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath}\varrho)^{2}$, which is the term that produces $Q$, and it is a term in the scale alone. No frame parameter enters it. The quantum potential of the biquaternionic Schrödinger field is therefore Madelung's, exactly, with no correction from the boost or the rotor. That is a checkable statement and the polar companion states its equation-route form.
+*The quantum potential keeps the Laplacian and the frame adds nothing to it.* The scale's gradient energy in the operator setting is $\frac{c}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath}\varrho)^{2}$, which is the term that produces $Q$, and it is a term in the scale alone. No frame parameter enters it. The quantum potential of the biquaternionic Schrödinger field is therefore Madelung's, exactly, with no correction from the boost or the rotor. That is a checkable statement and the polar companion states its equation-route form.
 
 *The frame enters the guidance through the potential, and the potential is the only place it enters.* $V$ depends on $\theta_{\mathrm{rpd}}$ and on $\vec u_{\mathrm{b}}$, so the scale's equation contains them, and the pair does not close without the frame's equations when $V$ is not a constant. This is the precise sense in which the biquaternionic field's fluid is a fluid with an internal frame: the guidance equation carries the frame's data in its potential, and the continuity equation does not.
 
@@ -184,7 +186,7 @@ The four remaining variations are the frame's, and the article states them and t
 
 **What the vanishing momenta mean in fluid words.** A coordinate whose momentum vanishes is a coordinate the action does not transport. The fluid's density and phase are transported; the frame's orientation is not. The frame is therefore not a fluid variable in the transport sense even where it is a fluid variable in the kinematic sense. That is the sharp difference between this rung and the spinor rung, where the rotor is transported and carries a spin current.
 
-**The one frame statement the fluid uses.** The flow's velocity is the boost's direction, and the boost's rapidity is the flow's Lorentz factor. The solution the polar companion reports — $\varrho$ and $\theta_{\mathrm{rpd}}$ constant, $\dot\theta_{\mathrm{pha}}=-\frac{2\pi h_t}{h}$, $\vec\Omega=\frac{4\pi\vec h_\Psi}{h}$, and the boost axis fixed in the rotor's frame — is the free flow read in the chart. The fluid reads it as: a uniform density, a uniform Lorentz factor, a phase advancing at the energy, and a frame turning at twice the Hamiltonian's vector part. No fluid equation is needed for any of it.
+**The one frame statement the fluid uses.** The flow's velocity is the boost's direction, and the boost's rapidity is the flow's Lorentz factor. The solution the polar companion reports — $\varrho$ and $\theta_{\mathrm{rpd}}$ constant, $\dot\theta_{\mathrm{pha}}=-2\pi h_t$, $\vec\Omega=4\pi\vec h_\Psi$, and the boost axis fixed in the rotor's frame — is the free flow read in the chart. The fluid reads it as: a uniform density, a uniform Lorentz factor, a phase advancing at the energy, and a frame turning at twice the Hamiltonian's vector part. No fluid equation is needed for any of it.
 
 ## The Constraints the Action Imposes: Four Vanishing Momenta
 
@@ -226,13 +228,13 @@ Three quantities disappear in passing from the second-order rung to this one, an
 
 **The reading, and the mistake it prevents.** Each row is a property of the **order of the equation** and not of the correspondence. The correspondence is the same at both rungs — an exact word, a reverse map defined on a class, and a Korteweg stress that makes the fluid a classical medium — so a reader who takes the relativistic fluid's two sheets, its $\gamma$ or its mass shell as features of the fluid-wave map will look for them here and conclude the map has failed. It has not: those three are what the second derivative was doing.
 
-**The limits are deletions, not changes of kind.** This fluid is the $\gamma\to1$ limit of the spin-zero fluid, and the pressureless Euler equation is its own $\varepsilon_{\mathrm{cls}}\to0$ limit, the quantum stress vanishing with $h^{2}/4\pi^{2}$. Each step deletes one structure and none changes the kind of object being described.
+**The limits are deletions, not changes of kind.** This fluid is the $\gamma\to1$ limit of the spin-zero fluid, and the pressureless Euler equation is its own $\varepsilon_{\mathrm{cls}}\to0$ limit, the quantum stress carrying the factor $1/(4\pi^{2})$. Each step deletes one structure and none changes the kind of object being described.
 
 ## The Noether Currents: Density, Energy and the Absence of a Charge
 
-**Translation invariance** gives the stress, and its time–time component is the energy density. On the central class the canonical tensor is the fluid's, with the dust term $\rho_{\mathrm{num}}m$ and the gradient energy contributing $-\frac{h^{2}}{8\pi^{2}m}\lvert\vec\nabla_\Phi\ln\varrho\rvert^{2}$ up to an improvement. The improvement matters and the corpus's *Quantum Stress Tensor of the Biquaternion Scalar Field* owns it.
+**Translation invariance** gives the stress, and its time–time component is the energy density. On the central class the canonical tensor is the fluid's, with the dust term $\rho_{\mathrm{num}}m$ and the gradient energy contributing $-\frac{1}{8\pi^{2}m}\lvert\vec\nabla_\Phi\ln\varrho\rvert^{2}$ up to an improvement. The improvement matters and the corpus's *Quantum Stress Tensor of the Biquaternion Scalar Field* owns it.
 
-**Phase invariance** gives the current, and the current is the one continuity conserves. The charge here is the phase's conjugate momentum, $-\frac{h}{2\pi}\rho_{\mathrm{chg}}$, which is the density times the Lorentz factor.
+**Phase invariance** gives the current, and the current is the one continuity conserves. The charge here is the phase's conjugate momentum, $-\frac{1}{2\pi}\rho_{\mathrm{chg}}$, which is the density times the Lorentz factor.
 
 **There is no separate spin current, and this is the difference from the rungs above.** The rotor is a coordinate whose momentum vanishes, so the action supplies no transport law for it and no conserved spin. A fluid whose rotor is not transported has no spin dynamics, and the Schrödinger fluid is such a fluid.
 
@@ -260,18 +262,18 @@ The polar action of the Schrödinger field, varied in its eight coordinates, giv
 | --- | --- |
 | $\tilde\Xi$ | the field; an $N$-regular biquaternion |
 | $\varrho>0$ | the scale |
-| $\theta_{\mathrm{pha}}$ | the central phase; $S_{\tilde\Xi}=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ |
+| $\theta_{\mathrm{pha}}$ | the central phase; $S_{\tilde\Xi}=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ |
 | $\theta_{\mathrm{rpd}}\ge0$ | the rapidity of the boost |
 | $\vec u_{\mathrm b}$, $\vec u_{\mathrm r}$ | boost axis and rotor axis, unit real vectors |
 | $\theta_{\mathrm{axr}}\in[0,2\pi]$ | the rotor's angle |
 | $\rho_{\mathrm{num}}=\varrho^{2}$ | proper density |
 | $\gamma=\cosh\theta_{\mathrm{rpd}}$ | Lorentz factor of the flow |
-| $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | charge density; $-\frac{h}{2\pi}$ times the phase momentum |
+| $\rho_{\mathrm{chg}}=\gamma\rho_{\mathrm{num}}$ | charge density; $-\frac{1}{2\pi}$ times the phase momentum |
 | $\mathcal A_{\imath}$ | $\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$, the four-type bracket |
 | $\vec\Omega$ | rotor's angular velocity, $\partial_{t'}\tilde u_{\mathrm r}\tilde u_{\mathrm r}^{-1}=\frac12\vec\Omega$ |
 | $V$ | polar potential, $h_t\cosh\theta_{\mathrm{rpd}}+\sinh\theta_{\mathrm{rpd}}(\vec h_\Psi\cdot\vec u_{\mathrm b})$ |
 | $Q$ | quantum potential, $-\frac{1}{4\pi^{2}}\Delta_\Phi\varrho/(2m\varrho)$ |
-| $\nu_m$ | $mc/h$ |
+| $\nu_m$ | $mc$ |
 
 ## Further Reading
 
