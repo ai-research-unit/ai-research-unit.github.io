@@ -5,7 +5,9 @@
 
 **Claim.** The framework reaches the $W$ and $Z$ layer by layer — their kinematics exactly, their masses only in the abelian sector and the charged mass imported, and their chiral coupling not at all — because the algebra carries $\mathrm{U}(2)$ and the adjoint action but its scalar carriers hold only the singlet and adjoint, not the fundamental the standard mechanism needs.
 
-**Symbols:** $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ the biquaternion algebra, $\mathbb{B}_\Phi$ its material sector, $W_{\imath a}$ ($a=1,2,3$) the $\mathrm{SU}(2)_L$ connections with coupling $g$, $B_\imath$ the $\mathrm{U}(1)_Y$ connection with coupling $g_{\mathrm Y}$, $T_a=\tfrac12\vec e_a$ the generators with structure constants $f_{abc}=2\varepsilon_{abc}$ in the unnormalised basis, $\theta_W$ the Weinberg angle, $v=246.22\ \mathrm{GeV}$ the vacuum value, and $\xi_{\mathrm{scl}}$ the Higgs doublet.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Symbols:** $\mathbb{B}=\mathbb{C}\otimes_\mathbb{R}\mathbb{H}$ the biquaternion algebra, $\mathbb{B}_\Phi$ its material sector, $W_{\imath a}$ ($a=1,2,3$) the $\mathrm{SU}(2)_L$ connections with coupling $g$, $B_\imath$ the $\mathrm{U}(1)_Y$ connection with coupling $g_{\mathrm Y}$, $T_a=\tfrac12\vec e_a$ the generators with structure constants $f_{abc}=2\varepsilon_{abc}$ in the unnormalised basis, $\theta_W$ the Weinberg angle, $v=8.0456\times10^{-18}$ the vacuum value, and $\xi_{\mathrm{scl}}$ the Higgs doublet.
 
 The transposed standard facts, which are the article's empirical input: $W_{\pm,\imath}=\frac{1}{\sqrt2}(W_{\imath1}\mp iW_{\imath2})$ of charge $\pm1$, the mixing $Z_\imath=\cos\theta_WW_{\imath3}-\sin\theta_WB_\imath$, $A_\imath=\sin\theta_WW_{\imath3}+\cos\theta_WB_\imath$ with $\tan\theta_W=g_{\mathrm Y}/g$, and
 
@@ -13,9 +15,9 @@ $$
 M_W=\frac{gv}{2},\qquad M_Z=\frac{\sqrt{g^2+g_{\mathrm Y}^2}\,v}{2}=\frac{M_W}{\cos\theta_W},\qquad M_\gamma=0,\qquad \rho\equiv\frac{M_W^2}{M_Z^2\cos^2\theta_W}=1,
 $$
 
-with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $\alpha=e^2/4\pi$, and $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2}$ giving $G_F=1.166\times10^{-5}\ \mathrm{GeV^{-2}}$ and $v=(\sqrt2\,G_F)^{-1/2}=3.9449\times10^{-8}$ J.
+with $e=g\sin\theta_W=g_{\mathrm Y}\cos\theta_W$, $\alpha=e^2/4\pi$, and $\frac{G_F}{\sqrt2}=\frac{g^2}{8M_W^2}=\frac{1}{2v^2}$ giving $G_F=1.0920\times10^{34}$ and $v=(\sqrt2\,G_F)^{-1/2}=8.0456\times10^{-18}$.
 
-Measured: $\rho=1.00038\pm0.00020$ with the on-shell angle, $M_W=1.4329\times10^{-25}\pm2.1\times10^{-29}$ kg, $M_Z=1.6256\times10^{-25}\pm3.7\times10^{-30}$ kg, and $\sin^2\theta_W=0.23122\pm0.00004$ in the $\overline{\mathrm{MS}}$ scheme — the tree relations being identities, and the difference from the measured masses the radiative correction $\delta r$.
+Measured: $\rho=1.00038\pm0.00020$ with the on-shell angle, $M_W=2.627\times10^{-18}\pm3.849\times10^{-22}$, $M_Z=2.980\times10^{-18}\pm6.782\times10^{-23}$, and $\sin^2\theta_W=0.23122\pm0.00004$ in the $\overline{\mathrm{MS}}$ scheme — the tree relations being identities, and the difference from the measured masses the radiative correction $\delta r$.
 
 A status note: the $W_R$ appears in the title because the pair is made local in the four-factor phase; the content of the article is unchanged, and the $W_R$'s mass ratios involve $g_4$ and $g_R$ and are not stated.
 
