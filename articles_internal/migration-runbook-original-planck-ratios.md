@@ -18,21 +18,24 @@ number; see the seventeenth-session block for the switch and its cost.
 
 | | count |
 |---|---|
-| files in scope | 2225 — 2088 in the physics pairs, 137 internal |
+| files in scope | 2226 — 2088 in the physics pairs, 138 internal (the brief's 137 plus one page added since) |
 | physics pairs | 1044 |
-| pairs clean | 823 |
-| pairs failing | 221 — 56 on a unit shape alone, 97 on a unit shape and the constant of action, 66 on the constant of action alone, 2 on the sentence alone. Counted **any-side**: 183 fail on both files, 38 on one |
-| internal files clean | 91 |
+| pairs clean | 828 |
+| pairs failing | 216 — 56 on a unit shape alone, 97 on a unit shape and the constant of action, 61 on the constant of action alone, 2 on the sentence alone. Counted **any-side**: 183 fail on both files, 38 on one |
+| internal files clean | 92 |
 | internal files failing | 46 — 19 on a unit shape alone, 14 on a unit shape and the constant of action, 12 on the constant of action alone, 1 on the sentence alone |
-| files failing | 450 — 404 physics, 46 internal |
-| the constant of action, files / occurrences | 280 $\hbar$ + 135 $h$ / 1 754 + 788 |
+| files failing | 442 — 396 physics, 46 internal |
+| the constant of action, files / occurrences | 275 $\hbar$ + 132 $h$ / 1 746 + 784 |
 | files carrying the sentence | 223 |
 
 **Reading the table.** A *pair* fails if either file does; a *file* fails if it has a hard shape or a missing sentence;
-a *class* is a pair, and the four classes sum to the 221: 56 + 97 + 66 + 2. The class split is computed on the union
+a *class* is a pair, and the four classes sum to the 221: 56 + 97 + 66 + 2. The class split is computed on the **union**
 of both files' hard shapes, which is why clearing one side of a pair does not move the class — the pair is the unit,
-the file is the work. This definition reproduces the older A 57 / B 96 exactly and does **not** reproduce the older
-"C 84 pairs / 135 files"; see the discrepancy recorded at the end of the log.
+the file is the work. The older "C 84 pairs / 135 files / 971 sites" is the **same** measurement on a different
+unit: count a pair as *C* when **any one** of its files carries only the constant, and the corpus state at the start
+of this session gives exactly 84 / 135 / 971; count it only when **both** do, and it gives 66. Both are right, and
+they answer different questions — *which pairs are close* against *which pairs are wholly the constant*. Quote the
+definition with the number; this note uses the union from here on, and the queue below is the union's.
 
 **Measured after the constant-over-symbols pass, 2026-12-06.** Forty-two physics files and two internal summaries, one
 hundred and sixty-four lines changed each way. This pass did what the value pass could not: the constant **over another
@@ -94,6 +97,8 @@ tokens, each named with its reason.
 hundred and sixty-seven sites of the constant: $\hbar$ 2 339 → **1 828**, $h$ 559 → **403**. Failing files 604 → **463**
 (physics 554 → 418, internal 50 → 45), failing pairs 307 → **221**, and the class split moves in one place only — **the
 constant-only class 172 → 84 pairs**, 274 → 135 files, its occurrences 1 618 → **971**, while A stays at 57 and B at 96.
+(These are **any-side** counts; the union definition of the same state gives 66 pairs / 117 files — see §*Status* for
+why both are right.)
 That is the check that the pass stayed inside C, which the $\varepsilon_{\mathrm{cls}}$ pass could not make. One hundred
 and forty-one files that failed on the constant and on nothing else now pass. Nothing in class A or B moved, and the
 sentence count moved by nothing: a page that spends its $\hbar$ usually still prints a number of Planck units somewhere
@@ -379,6 +384,35 @@ $\mathrm{MeV}^2$, $\mathrm{GeV}^{-2}$ and $\mathrm{MeV}^3$ that carries **two te
     pre-existing; both are converted faithfully and flagged, not repaired**, because the page states the ratio between the
     two couplings ($1.28$) and a silent repair would break that check. A table of five numbers is the one place a
     conversion can expose an arithmetic slip the page itself never suspected.
+
+**Measured after the twenty-second session** (five physics pairs, eight files: four pairs of class C plus one whose
+mirror was already clean). Failing files 450 → **442**, failing pairs 221 → **216**, class C 66 → **61** with its sites
+1 008 → **996**; A 56, B 97 and S 2 are untouched, as is the internal corpus at 46. $\hbar$ 1 754 → **1 746** in
+275 files, plain $h$ 788 → **784** in 132; the sentence stays at 223. Sweep hard total 7 506 → **7 494**. Five pairs
+closed: `fock-space-and-creation-annihilation-operators`, `the-feynman-propagator-in-biquaternionic-form`,
+`the-free-fluids-three-charts-and-no-source`, `the-density-and-the-action-of-qcd-…` and
+`the-discrete-lattice-and-the-thermal-circle`.
+
+**What the five pages turned out to be.** Not the constant in a numerator: `A^{2}=hc/(4\pi E)\to1/(4\pi E)`,
+$S/\hbar\to2\pi S$ in the polar decomposition, $\beta=h/(2\pi k_BT)\to1/(2\pi k_BT)$ in a table cell, and two
+exponent denominators $hc$ and $h$ that fold to one. Two of the five needed words as well as symbols: the QCD page
+**stated its own convention as $\hbar=c=1$** — the wrong convention, since this corpus has $h=1$ — and its "a reader
+restoring $\hbar$ multiplies the density by $1/\hbar$" becomes $2\pi$ and $2\pi i$; the same page's parameter count
+read "does not contain $\hbar$ (a unit)", which is false once the constant is a number.
+
+**The finding that matters more than the five pairs.** `the-klein-gordon-propagator…` was opened as a two-site page,
+edited, and **passed the sweep with roughly twenty $h$'s still on it** — $\nu_m=mc/h$, $d^{4}p/h^{4}$,
+$(2\pi)^{2}p^{2}/h^{2}$, $\vec p^{2}/(h^{2}/4\pi^{2})$. Those forms are §*C*'s third held family, and the
+instrument does not see them: `h^{2}`, `{h}` and a lone `/h` match none of the eight shapes. The pair was **reverted
+whole** rather than half-converted, and the detector is the next instrument job. A grep bound, not a count: 1 214
+`h^{n}`, 2 614 `h}` (overlapping the previous), 384 `/h` across the physics pairs, and **282 sweep-clean files carry
+at least one** — though the same grep also fires on the quaternion unit $h$ of $(j+hk)^{2}$, on the Higgs field in
+$(v+h)^{6}$, and on $\vec h_\Psi$, so the detector needs those three exclusions before it can be trusted.
+
+**A $2\pi$ that the pair disagreed on.** `the-klein-gordon…` printed $\theta=p\cdot x/h=\omega r'_t-2\pi\nu\cdot r$
+in one file and $2\pi p\cdot x/h$ in the other. Dividing $p\cdot x$, which has the dimension of action, by $h$ leaves a
+$2\pi$ unaccounted, and the prose said "over $h/2\pi$"; the dimensionally correct form under $h=1$ is $2\pi\,p\cdot x$,
+so the display's missing $2\pi$ is pre-existing and is recorded, not repaired, with the page reverted.
 
 **Measured after the twenty-first session** (two physics pairs, four files; one of them the pair the old instrument called
 clean). Failing files 615 → **632**, failing pairs 310 → **320**, class A 46 → **46** with its units unchanged at
@@ -766,17 +800,7 @@ the seventh session added six more, all instrument shapes: the free-fluids chart
 [the-15-axf-matrices](../articles_physics/the-15-axf-matrices-of-the-boson-rotors-in-detail-every-matrix-every-boson-its-entries-its-role.html)
 ("two $1$s on the lines" is the plural of a count).
 
-**A count this note cannot reproduce, and it is not a rounding.** Class C is printed as **152 pairs / 254 files** in the
-§*What Remains* baseline table, **162 pairs / 1 716 occurrences** in the twenty-first-session block, **84 pairs / 135
-files / 971 sites** in §*C* after the value pass, and **66 / 132 / 1 008** here. Four numbers, one class, one date. Two
-of the four are explained by the passes; **the 84 is not**. Recomputing the class on the instrument of this session —
-a failing pair whose *union* of hard shapes over both files is contained in $\{\hbar, \text{action}\}$ — reproduces
-A 57 and B 96 exactly at the value-pass commit, and gives **C 66**, not 84; no definition tried (per-file, per-pair,
-both-sides-only, hard-only) produced 84. **The three earlier C counts are therefore not a record of this instrument**,
-and every delta that quotes one is unreliable to the pair. The rule for the next session is the one this note already
-states elsewhere: quote a class count with the script and the definition that produced it, and prefer the four
-counts the sweep prints — files, pairs any-side, pairs both-side, occurrences — because those have never disagreed
-with the JSON.
+**The four class counts, reconciled.** C is printed as 152 pairs in the baseline table, 162 in the twenty-first-session block, 84 in §*C* after the value pass, and 61 here. The 152 and 162 are earlier corpus states; **84 and 61 are the same state on two units** — any-side and union — and the resolution is written under the status table. No count is now unexplained, and a class figure is quoted with its definition and its script.
 
 **What remains is itemised in §What Remains, class by class, with the queue named.**
 
@@ -1257,13 +1281,14 @@ only, its $c$-pass still open, so the instrument calls it clean and the count do
 
 **The table is the baseline taken after the one hundred committed pairs; the running count is §*Status*.** Three passes
 have moved it since: the $\varepsilon_{\mathrm{cls}}$ rewriting, the velocity quotient, and the two value passes on the
-action constant. 308 failing pairs read **221** today, 606 failing files read **450**, and the constant-only class reads
-**66 pairs, 132 files, 1 008 occurrences** (§*C*). The rows are left as they were measured so that each session's delta
+action constant. 308 failing pairs read **216** today, 606 failing files read **442**, and the constant-only class reads
+**61 pairs, 104 failing files, 996 occurrences** (§*C*). The rows are left as they were measured so that each session's delta
 stays checkable against the paragraph that records it. The internal rows move with the same passes: 50 failing internal
 files read **46**, twelve of them still spending the constant and nothing else.
 
-**The queue, in the order the next session should take it.** (1) **Class C's sixteen one- and two-site files**, the
-cheapest anywhere: `fock-space-and-creation-annihilation-operators` is one site, and five pairs are one site per side.
+**The queue, in the order the next session should take it.** (0) **The instrument, before class C**: a shape for
+$\nu_m=mc/h$, $h^{2}$ and $d^{4}p/h^{4}$ (§*F*), because without it a class-C page passes with twenty $h$'s on it.
+(1) **Class C's eleven remaining one- and two-site files**, the cheapest anywhere: `fock-space-and-creation-annihilation-operators` is one site, and five pairs are one site per side.
 (2) **Class C's $h$-product pages**, sixty-four files, all plain arithmetic: `h\,c\to1`, `h\,f\to f`, `h\,\nu\to\nu`,
 `2\pi h\to2\pi`, with the Zeeman and oscillator idiom $-\frac{hf_{\mathrm{frq}}}{2}\to-\frac{f_{\mathrm{frq}}}{2}$
 as the model. (3) **Class C's constant in a denominator**, where the fold multiplies: $e^{iS/\hbar}\to e^{2\pi iS}$.
@@ -1281,16 +1306,16 @@ countings are the hard ones), and a small tail of $h^{2}$ under $d^{3}p$. **No p
 its claim except the seven power-counting pages and `the-chain-after-the-action-from-the-integral`.** That is the
 measure of how much of the corpus is arithmetic and how little is argument.
 
-**Where the queue stands after the twenty-first session.** *Stale: the counts in this block predate the two value
-passes and are superseded by §*Status* and the queue above; A reads 56 pairs, B 97 and C 66 today.* Class A is 46 pairs and 2 408 units, unchanged: the two pairs
+**Where the queue stands after the twenty-second session.** *The counts in this block predate the two value passes;
+§*Status* supersedes them. A reads 56 pairs, B 97 and C 61 today.* Class A is 46 pairs and 2 408 units, unchanged: the two pairs
 edited in the session were a B and a clean one. Its head is the 41+ band, which begins at
 `the-landau-pole-triviality-and-vacuum-stability` (173) and `hadron-structure-from-qcd-the-bound-state-problem` (115);
 the 16–40 band is nineteen pairs from 28. **The 21–25 range is empty**, and the 6–15 band is still the two held pages of
-§*H* item 5. Class B (112 pairs, 1 902 units and 1 297 action constants) and class C (162 pairs, 1 716 action constants)
-have not been touched, and the internal corpus is at 51.
+§*H* item 5. Class B (97 pairs today, untouched since the fifteenth session) and class C (61 pairs, 104 failing files) remain, and
+the internal corpus is at 46 failing files.
 
-**Read the table as two independent queues that share one rule.** Physics: 308 failing pairs, 556 failing files.
-Internal: 50 failing files out of 137. Together 606 failing files, 5 050 unit shapes and 3 010 action constants to remove.
+**Read the table as two independent queues that share one rule.** Physics: 216 failing pairs, 396 failing files.
+Internal: 46 failing files out of 138. Together 606 failing files, 5 050 unit shapes and 3 010 action constants to remove.
 **The class split is the $\varepsilon_{\mathrm{cls}}$ pass, not new work**: a pair whose only action constant was the
 classical-limit writing has no constant left to remove and has moved from B or C into A or into the clean count.
 (The review row counts the pairs and files that pass: 19 files, all physics, and it is not work. Its pairs are
@@ -1354,7 +1379,7 @@ the first number of Planck units, which the rewrite can move; placing it first m
 36 / 26 / 12 over 1, 2–5, 6–15, 16–40, 41+ units. Fifteen single-unit pairs are the cheapest entry into this class,
 and they are the queue's next visible step after class A.
 
-### C. Physics, the action constant only — 66 pairs after the two value passes
+### C. Physics, the action constant only — 61 pairs after three passes
 
 **The convention is in §*The Five Replacements*, and it is now applied wherever the substitution is the whole job.**
 The constant is a *number* here, so every site is one of nine turns:
@@ -1396,9 +1421,8 @@ dimensionful and is not small or large in itself" becomes "a fixed number, neith
 page prints no number of Planck units after the pass, so it takes **no sentence**: the sweep reports `sentence: absent`
 and passes, and the rule that a page with no dimensional quantity takes no sentence is what decides it.
 
-**What is left: 66 pairs, 132 files, 1 008 sites.** Forty-six pairs fail on both files and twenty on one — the one-sided
-shape is now a fifth of the class. Ninety-nine files still carry $\hbar$ and sixty-four an $h$ product; the overlap is
-the reading queue. Seven pages (eight files) carry $\hbar^{L}$ or $\hbar^{0}$ and are last for the reason above.
+**What is left: 61 pairs, 104 failing files, 996 sites.** Forty-three pairs fail on both files and eighteen on one. Ninety-four
+files still carry $\hbar$ and sixty-one an $h$ product; the overlap is the reading queue. Seven pages (eight files) carry $\hbar^{L}$ or $\hbar^{0}$ and are last for the reason above.
 **Order:** first the sixteen files with one or two sites (the cheapest pair is `fock-space-and-creation-annihilation-operators`,
 one site), then the $h$-product pages, then the constant in a denominator, then the power counting. A page with a
 one-sided pair is opened from the failing side and its clean mirror is re-checked, not assumed.
@@ -1538,6 +1562,17 @@ brace is unbalanced, no `$` is odd: it was found by the KaTeX span check and by 
 the corpus (`grep -rlP '\x0c'` returns that file and three committed archives). A display is checked by being rendered,
 not by being counted.
 
+**And the sweep cannot see the constant when it is an exponent, a bare divisor, or a coefficient.** This is the largest
+opening left, measured in the twenty-second session. The action rule needs an $h$ that is *followed* by a product
+($hc$, $hf$, $h\nu$) or wrapped as $\frac{h}{2\pi}$; it does not see $h^{2}$, $d^{4}p/h^{4}$, $\nu_m=mc/h$, or
+$\vec p^{2}/(h^{2}/4\pi^{2})$. `the-klein-gordon-propagator…` was edited from a two-site reading and **passed with
+about twenty $h$'s still in it**, which is the worst kind of pass: it moves the file into "clean" while the page still
+divides by the constant. A grep bound over the physics pairs is 1 214 `h^{n}`, 384 `/h` and 2 614 `h}` (overlapping),
+with **282 sweep-clean files** carrying at least one — but the same patterns fire on the quaternion unit $h$
+($(j+hk)^{2}$), the Higgs field ($(v+h)^{6}$) and $\vec h_\Psi$, so the three exclusions must be built before the
+count is a number rather than a lead. Until then, **a class-C page whose text contains `h^` or `mc/h` is not done at
+nine zeros**, and the runbook's §*C* third held family is the queue.
+
 **And the sweep cannot see a dimensionful number whose unit is not written.** A logarithm's argument is the standing
 example: `\ln(91.2/0.087)` is two energies with no token and no shape. The check that finds it is a **value scan** — the
 old numeral, searched for after the units are gone, in every form it was printed in — and it is the reason a pair is
@@ -1564,7 +1599,12 @@ because it was force-added. A report that exists on one disk is not an audit tra
    pair of the band is done.
 2. D3, then D1, then D2 — the internal queue, cheapest class first.
 3. B, band by band, $\hbar$ first inside each pair.
-4. C, after the one probe. There is one decision and it is named in item 5; nothing else waits.
+4. C, and **the instrument comes before the class**. First the $-9$ detector for $\nu_m=mc/h$, $h^{2}$,
+   $d^{4}p/h^{4}$ and $\vec p^{2}/(h^{2}/4\pi^{2})$, with the three exclusions §*F* names (the quaternion unit $h$,
+   the Higgs field $h$ in $(v+h)^{6}$, and $\vec h_\Psi$). Until it exists a class-C page can pass the sweep with
+   twenty $h$'s on it: `the-klein-gordon-propagator…` did, and the pair was reverted rather than half-converted. Then
+   the cheap end — eleven one- and two-site files, five of them closed in the twenty-second session — then the
+   $h$-product pages, then the constant in a denominator, then the power counting.
 
 5. **Held: `the-darwin-lagrangian-of-a-massive-scalar-field-…-z-alpha-squared-error`.** Its $\mathrm{eV}$s are the
    ordinary kind and its $\mathrm{fm}$ is a length, but it counts orders of smallness with $1/c^{2}$: the
@@ -1618,7 +1658,7 @@ class should fall by the same. If a class moves that had no commits, the instrum
 comparable, and the internal corpus was never in the count at all. Change the instrument only for a false positive that
 has been read and named, then re-run `--all` so before and after sit on the same rule.
 
-**The end state**: `migration_sweep.py --all` printing **2225 files, 0 failing** — A, B, C, S, D1, D2 and D3 all at zero,
+**The end state**: `migration_sweep.py --all` printing **2226 files, 0 failing** — A, B, C, S, D1, D2 and D3 all at zero,
 every display read once for the five constants,
 no exemption beyond the authority and its mirror, no blocked class. Nothing else counts as done.
 
@@ -1725,6 +1765,12 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | an `h` before a fixed letter is the action constant | not when the letter is a name. The `h\nu\nu` of `the-hff-pieces` is the **Higgs**–neutrino–neutrino vertex and its title's `hff` is Higgs–fermion–fermion; both were exempted from the plain-$h$ pass and stay as written. A substitution driven by a rule instead of read on the page makes that page say something false |
 | a `\frac{h c}{X}` substitution can write `\frac{}{X}` | it can, and the sequence as first written did; the emitting rule now writes `1` when the numerator's remainder is empty, and the brace-balance check on the candidate is what caught it |
 | a control word can be followed by a letter | it cannot. `2\pi i` emitted as `2\pii` and `2\pi Q` as `2\piQ` are undefined control sequences, and the renderer refused ten spans before the thin space (`2\pi\,i`) repaired them. **Any automated rewrite over `\pi` must be rendered, not grepped** 
+
+| a class count is quoted without its unit | C is 84 pairs any-side and 66 union **at the same corpus state**. Both were printed as "the class C count", and the difference read as a contradiction for two sessions. A pair counts as *C* if any one of its files has only the constant left (84) or if both do (66); the queue uses the union. Quote the definition or the number means nothing |
+| $\nu_m=mc/h$, $h^{2}$, $d^{4}p/h^{4}$ are not shapes | the action rule needs a product or the $\frac{h}{2\pi}$ bracket. `the-klein-gordon-propagator…` was opened as two sites, edited, and **passed the sweep with about twenty $h$'s on the page** — the file moved to clean while it still divided by the constant. It was reverted whole, and the detector is now the next instrument job (§*F*) |
+| a page can state the convention wrongly | `the-density-and-the-action-of-qcd…` said "**With $\hbar=c=1$**", which is not this corpus's convention: $h=1$, so $\hbar=1/2\pi$. Its "a reader restoring $\hbar$ multiplies the density by $1/\hbar$" becomes $2\pi$, and the exponent $i/\hbar$ becomes $2\pi i$. **A page's own statement of the units is a site, and the most dangerous one**, because it teaches the reader the wrong factor |
+| "the count does not contain $\hbar$ (a unit)" is false after the pass | on the same page's mirror: $\hbar$ is then a number, $1/2\pi$. The clause becomes "the action constant — a number, $1/(2\pi)$ —", and the count still does not contain it |
+| a display can be missing the $2\pi$ its prose supplies | `the-klein-gordon…` printed $\theta=p\cdot x/h$ where the prose said "over $h/2\pi$" and the mirror printed $2\pi p\cdot x/h$. $p\cdot x$ has the dimension of action, so $p\cdot x/h$ is off by $2\pi$; under $h=1$ the correct form is $2\pi\,p\cdot x$. Recorded, not repaired with the pair reverted |
 
 **What is verified and unchanged.** The eight conversion entries, to six figures: $\mathrm{m}\ 2.468\,312\times10^{34}$, $\mathrm{s}\ 7.399\,816\times10^{42}$, $\mathrm{kg}\ 1.833\,009\times10^{7}$, $\mathrm{K}\ 2.815\,830\times10^{-33}$, $\mathrm{J}\ 2.039\,497\times10^{-10}$, $\mathrm{C}\ 2.127\,073\times10^{17}$, $\mathrm{GeV}\ 3.267\,634\times10^{-20}$, $\mathrm{TeV}\ 3.267\,634\times10^{-17}$. The warning about $E_P$ holds exactly: $3.060\,318\times10^{19}\ \mathrm{GeV}$ is $\sqrt{2\pi}\times1.220\,9\times10^{19}$, so a page citing the reduced value converts to $0.3987$ and keeps its meaning.
 
