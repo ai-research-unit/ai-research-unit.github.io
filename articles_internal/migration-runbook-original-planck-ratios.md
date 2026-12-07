@@ -12,6 +12,9 @@ Internal working note, 2026-12-06. Instructions for the agent doing the migratio
 
 ## Status, 2026-12-06
 
+**The table immediately below is the state *before* the six branches were merged; the post-merge measurement and
+its audit are at the end of this section.**
+
 Measured with `articles_internal/migration_sweep.py --all`, after the instrument
 corrections listed at the end of this note, and counted on the **hard flag** — a review-level hit is a question, not a
 number; see the seventeenth-session block for the switch and its cost.
@@ -1376,6 +1379,51 @@ Replacements*: 1 511 + 1 403 of them in the physics pairs and 176 + 224 internal
 and nothing is exempt** beyond the authority and its mirror (§*F*). The five constants are $1$ — $c=G=h=k_B=\epsilon_0=1$ — and a page whose *subject* is one of them is
 migrated like any other: [the local thermal structure](../articles_physics/the-local-thermal-structure-kb-as-the-scale-of-imaginary-time.html)
 sets $k_B=1$ and its claim is then a statement about the period, which is what the page was always about.
+**Both counts in this paragraph are pre-merge; the post-merge reading is the block below.**
+
+**The six branches, merged and audited.** `3d50f0e4`, `28f4ea5d`, `966f9031`, `39b9590b`, `5272d34a` and
+`2a672aef` are in `main` at `436d73457` — 294 distinct files, base `eb4282017` — and the audit commit is `2d43601b7`.
+Measured on that tree:
+
+| instrument | result |
+|---|---|
+| `migration_sweep.py --all` | **41 failing** — 35 internal, 6 physics — 1 219 hard hits, 584 files carrying the sentence |
+| `migration_gate.py` over the 294 | 885 hits, **all advisory rule 6**: 844 `\pi` followed by a symbol (a product, not a defect) and 27 quotients by a square; the five rule-1 and nine rule-2 hits are roman-letter labels (`\mathrm{SP}`, `\mathrm{e}`, `\mathrm{m}`) and the admitted `\mathrm{rad}` — no unit |
+| KaTeX over the 294, with the site's `\slashed` macro | **48 587 spans, 0 parse errors** |
+| value scan, 437 distinct (value, unit) pairs against `eb4282017` | **0 conversion errors**; one class unmatched, below |
+| the sentence | 294 of 294, once, and in the lead |
+| $h$ read over the 294 | **0 sites left** |
+
+**What the batches could not see, and the reading found.** The sweep's denominator rule stops at a brace (§*F*), so
+`\frac{2\pi\tau_{\mathrm{per}}}{h}` and `\tfrac{h^{2}}{16\pi^{2}}` scored clean on pages that printed them. Reading the
+294 found **22 sites in 15 files**: twenty are the phase angle $2\pi S/h$ — in *relativistic-mechanics*,
+*equilibrium-partition-function*, *the-thermodynamics-of-a-quantum-fluid*, *magnetic-resonance*,
+*energy-and-information*, *an-external-construction*, *the-path-integral*, *the-non-quantum-limit* — and the rest the
+mode cell $h^{3}$ in the fock-space pair. Removed, on both sides where the pair has a mirror. This is the class §*F*
+predicted and left unbuilt on purpose; the six batches reproduce it exactly, which is the queue's lesson: a page is
+read, not counted.
+
+**One class the value scan flags and does not resolve.** Twelve sites in seven files keep the SI equivalence
+$X\,\mathrm{GeV}^{-1}=Y$ fm (via $\hbar c=0.1973\ \mathrm{GeV\,fm}$) while the page's own formula is $1/E$ with
+$h=c=1$, which makes the length $2\pi$ longer. Three are arithmetically inconsistent whatever the convention:
+*why-the-top-quark* prints "the orbit time is $1/E_{\mathrm{bind}}=3.70\times10^{18}$" while $E_{\mathrm{bind}}=4.15\times10^{-20}$
+and $1/E=2.41\times10^{19}$; *electric-screening* prints "$\lambda_D=1/(g_sT)$ with $T=6.54\times10^{-21}$:
+$\lambda_D=1.51\times10^{19}$" while $1/(1.5\times6.54\times10^{-21})=1.02\times10^{20}$; and the same page's box,
+$\frac{4.87\times10^{18}}{1.5\times0.2\times1.0808}=1.51\times10^{19}$, has the $\hbar c$ length of $1\ \mathrm{GeV}^{-1}$
+as numerator and $T$ in GeV as $0.2$ while the text gives $T=6.54\times10^{-21}$. Both ratios are $\approx2\pi$. The
+fix is a physics decision — is a length here $1/E$ or $2\pi/E$ — so it belongs to the class-C queue, not to this audit.
+
+**One error in the brief, not in the corpus.** The brief's worked example, "electron mass $0.511\ \mathrm{MeV}\to
+3.070\times10^{-20}$", is the nucleon: $0.511\ \mathrm{MeV}\times3.2676\times10^{-23}=1.6698\times10^{-23}$, which is
+what the corpus writes ($m_e=1.669758\times10^{-23}$), and $3.070\times10^{-20}$ is $939.6\ \mathrm{MeV}$, the neutron
+of *three-gaps* and *the-neutron*. The factor $3.2676\times10^{-23}$ per MeV is right; the example's label is not.
+
+**And 41 failing is not the queue.** The six physics files the sweep reports are three pairs — *the-three-wavenumbers*,
+*the-density-that-does-not-know-h*, *the-complete-action-of-the-primordial-model*. Reading finds **155 $h$ sites in 32
+physics parent files** (excluding the units article, which is out of scope by name, and the $h\nu\nu$ Yukawa of
+*hff-pieces*): **91 of them in those three pairs**, and **64 in 29 pages**, most of the 64 being the one-line
+boilerplate $\theta_{\mathrm{act}}=2\pi\,\mathrm{Re}\,S/h$ that every article of the block carries. That is class C,
+and the count to move is the 26 pairs of §*C*, not the 41.
 
 ## The Core Operation
 
