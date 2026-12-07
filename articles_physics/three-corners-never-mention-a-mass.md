@@ -104,11 +104,11 @@ alone.
 
 ## Corner One: Silent in Its Parameter, Loud in Its Endpoint
 
-**The parameter.** The classical limit is $h/2\pi\to0$, and $h/2\pi$ contains no mass: it is Planck's constant over a
+**The parameter.** The classical limit is $\varepsilon_{\mathrm{cls}}\to0$, and $h/2\pi$ contains no mass: it is Planck's constant over a
 circumference, a statement about loops. A reader who checks only the parameter will certify corner $1$ as untouched,
 and the parameter's census is correct.
 
-**The endpoint.** The endpoint is not. At $h/2\pi\to0$ the corner keeps the sixteen tree masses — fifteen at
+**The endpoint.** The endpoint is not. At $\varepsilon_{\mathrm{cls}}\to0$ the corner keeps the sixteen tree masses — fifteen at
 $\mu_{\Xi}$ and the trace at $\mu_{\Xi}+4\mu_{s}$ — and that inventory is a function of the deleted constant.
 Substitute: fifteen at $0$ and one at $4\mu_{s}$. The corner's own summary sentence has changed, and it has changed in
 the part no parameter mentions.

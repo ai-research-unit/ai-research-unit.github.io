@@ -23,7 +23,7 @@ $\alpha_{4}/\pi$ has nothing left to be the remainder of. What follows is a chan
 state its own error bar in the parent's currency, and the coefficient that survives, $0.0570\lambda_{1}^{2}$, belongs
 to the scalar sector alone.
 
-**The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, one loop, the classical corner $h/2\pi\to0$ with the density
+**The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, one loop, the classical corner $\varepsilon_{\mathrm{cls}}\to0$ with the density
 held. The value is a value: not a limit taken along a trajectory, not a deletion of a row, and no measurement is held
 fixed, because above $M_{\mathrm{VR}}$ no mass is built from a coupling and there is no $gv$ to keep.
 

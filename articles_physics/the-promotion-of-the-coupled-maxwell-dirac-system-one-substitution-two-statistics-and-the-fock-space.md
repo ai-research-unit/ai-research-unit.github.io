@@ -73,7 +73,7 @@ its own, and the ordering is its only change to the product.
 **What the map is not.** It is not an algebra homomorphism: the ordering of a product is the ambiguity, and normal
 ordering is how the corpus records it. It is linear on the bracket as a bilinear operation, and it preserves the
 algebraic relations up to terms of order $h^{2}$. The factor is there so that the classical bracket is recovered as
-$h\to0$.
+$\varepsilon_{\mathrm{cls}}\to0$.
 
 **What it does not change.** The equation of motion. The promoted field obeys the same Maxwell and Dirac equations,
 now for operators. The promotion changes what the fields are, not what they are of. The one exception is the
@@ -295,9 +295,9 @@ the charge is the same charge. The promotion adds no field, no symmetry and no d
 against, and it is the object the thermodynamics traces over. [The Thermodynamics of Electrodynamics](the-electrodynamic-thermodynamics-the-photon-gas-the-pair-plasma-and-the-fock-space-trace.html)
 takes it as its starting point.
 
-**The classical limit.** Send $h\to0$. The substitution's factor $2\pi/(ih)$ diverges, so the commutator must vanish
+**The classical limit.** Send $\varepsilon_{\mathrm{cls}}\to0$. The substitution's factor $2\pi/(ih)$ diverges, so the commutator must vanish
 faster: the promoted fields commute to leading order, and the Poisson bracket is recovered from
-$[A,B]/(ih/2\pi)$. The promotion is a deformation with $h$ the parameter, and the classical theory is its $h\to0$
+$[A,B]/(ih/2\pi)$. The promotion is a deformation with $h$ the parameter, and the classical theory is its $\varepsilon_{\mathrm{cls}}\to0$
 end.
 
 ## Checks

@@ -144,7 +144,7 @@ The phase is a number, and the reason it is a number is that the promotion has n
 action of a free trajectory is quadratic, so the semiclassical approximation to the propagator is the propagator.
 
 **The phase oscillates faster as the corner approaches.** The propagator's phase is $S_{\mathrm{cl}}/\hbar$, so
-sending $h/2\pi\to0$ does not switch the phase off — it makes it oscillate infinitely fast, which is precisely why
+sending $\varepsilon_{\mathrm{cls}}\to0$ does not switch the phase off — it makes it oscillate infinitely fast, which is precisely why
 the stationary point dominates. The corner's mechanism is therefore an oscillation argument, and the free case is the
 one in which the argument is exact rather than asymptotic: there is one stationary point and no saddle competition.
 

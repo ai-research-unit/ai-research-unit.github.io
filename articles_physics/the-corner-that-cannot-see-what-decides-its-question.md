@@ -5,14 +5,14 @@
 
 ## Introduction
 
-**The question.** The classical limit $h/2\pi\to0$ is the first of the parent's limits. In this case it meets a
+**The question.** The classical limit $\varepsilon_{\mathrm{cls}}\to0$ is the first of the parent's limits. In this case it meets a
 category whose central question is a one-loop question: does the accidental $\mathrm{O}(16)$ of the surviving
 quadratic form survive the loop? What does the limit leave of that question?
 
 **The answer.**
 
 $$
-\boxed{\;h/2\pi\to0\ \text{deletes the logarithm and }4g_{4}^{2};\ \text{what remains is the quartic tuning surface, the weaker route.}\;}
+\boxed{\;\varepsilon_{\mathrm{cls}}\to0\ \text{deletes the logarithm and }4g_{4}^{2};\ \text{what remains is the quartic tuning surface, the weaker route.}\;}
 $$
 
 **The claim.** The split between the fifteen and the trace is decided by two terms. One is the logarithm
@@ -138,7 +138,7 @@ its question because the deciding objects are loop objects.
 
 | reading | verdict on $\mathrm{O}(16)$ | what it costs to be wrong |
 | --- | --- | --- |
-| classical, $h/2\pi\to0$ | holds, recoverable by one tuning | the gauge sector's contribution |
+| classical, $\varepsilon_{\mathrm{cls}}\to0$ | holds, recoverable by one tuning | the gauge sector's contribution |
 | quartic slice at one loop | holds on $\lambda_{1}+10\lambda_{3}+12\lambda_{4}=0$ | tuning of the quartics |
 | full one loop | fails untuned | nothing: it is the answer |
 
@@ -176,7 +176,7 @@ apart from its incorrect verdict.
 
 | symbol | meaning |
 | --- | --- |
-| $h/2\pi$ | the loop-counting parameter; the corner sends it to zero |
+| $\varepsilon_{\mathrm{cls}}$ | the loop-counting parameter; the corner sends it to zero |
 | $\mu_{\Xi}$ | the surviving scalar mass, row $4$, sixteen times |
 | $\mu_{s}$ | the deleted trace mass, row $5$, zero here |
 | $B_{\lambda}$ | the quartic split, $\frac{\mu_{\Xi}}{4\pi^{2}}(\ln\frac{\mu_{\Xi}}{\mu^{2}}-1)(\lambda_{1}+10\lambda_{3}+12\lambda_{4})$ |

@@ -226,7 +226,7 @@ Three quantities disappear in passing from the second-order rung to this one, an
 
 **The reading, and the mistake it prevents.** Each row is a property of the **order of the equation** and not of the correspondence. The correspondence is the same at both rungs — an exact word, a reverse map defined on a class, and a Korteweg stress that makes the fluid a classical medium — so a reader who takes the relativistic fluid's two sheets, its $\gamma$ or its mass shell as features of the fluid-wave map will look for them here and conclude the map has failed. It has not: those three are what the second derivative was doing.
 
-**The limits are deletions, not changes of kind.** This fluid is the $\gamma\to1$ limit of the spin-zero fluid, and the pressureless Euler equation is its own $h\to0$ limit, the quantum stress vanishing with $h^{2}/4\pi^{2}$. Each step deletes one structure and none changes the kind of object being described.
+**The limits are deletions, not changes of kind.** This fluid is the $\gamma\to1$ limit of the spin-zero fluid, and the pressureless Euler equation is its own $\varepsilon_{\mathrm{cls}}\to0$ limit, the quantum stress vanishing with $h^{2}/4\pi^{2}$. Each step deletes one structure and none changes the kind of object being described.
 
 ## The Noether Currents: Density, Energy and the Absence of a Charge
 

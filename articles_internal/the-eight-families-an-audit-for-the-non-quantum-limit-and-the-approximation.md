@@ -36,7 +36,7 @@ where $L$ is the length over which $A$ varies and $\nu_{\Phi}=\frac{|\vec p|}{h}
 
 **What fails, and the refusals are part of the definition.** The limit does not commute with superposition: the sum of two rays is not a ray. It does not select a subalgebra of $\mathbb{B}$, so it is not a contraction to the centre. It does not produce a state: a ray and a density are not elements of the module. At a caustic the amplitude diverges, $\varepsilon_{\mathrm{ad}}$ is not small, and the ray picture ends.
 
-**Three things the limit is not.** It is not $h\to0$ at fixed mass, which deepens the mass term, $\nu_m=\frac{mc}{h}\to\infty$, while it softens the bracket. It is not $h\to0$ at fixed wave number, which drives $\beta=|v|/c\to0$ and returns a member of the non-relativistic family. It is not the statement that the equation is classical, because a classical field equation is still a wave equation and still has rays to be found.
+**Three things the limit is not.** It is not $\varepsilon_{\mathrm{cls}}\to0$ at fixed mass, which deepens the mass term, $\nu_m=\frac{mc}{h}\to\infty$, while it softens the bracket. It is not $\varepsilon_{\mathrm{cls}}\to0$ at fixed wave number, which drives $\beta=|v|/c\to0$ and returns a member of the non-relativistic family. It is not the statement that the equation is classical, because a classical field equation is still a wave equation and still has rays to be found.
 
 ### The Non-Quantum Approximation
 

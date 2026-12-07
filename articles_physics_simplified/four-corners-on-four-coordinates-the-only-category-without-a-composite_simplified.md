@@ -15,8 +15,8 @@ $$
 
 | corner | coordinate | deleted term | number |
 |---|---|---|---|
-| classical | $\hbar$ | vacuum energy (a constant) | $0$ |
-| non-relativistic | $v/c$ | $p^{4}/8m^{3}$ | $v^{2}/4$ |
+| classical | $\varepsilon_{\mathrm{cls}}$ | vacuum energy (a constant) | $0$ |
+| non-relativistic | $v$ | $p^{4}/8m^{3}$ | $v^{2}/4$ |
 | short wavelength | $\varepsilon$ | packet diffraction | $6.1\times10^{-12}$ |
 | mean field | $1/N$ | quantum potential | $0.333$ |
 
@@ -31,7 +31,7 @@ pair of limits commutes.
 ### 3. The pairs
 
 Four coordinates give $\binom{4}{2}=6$ pairs, and none is a composite. In the display the pair
-$(v/c,\ \text{acceleration})$ is one, and it prints the $(Z\alpha)^{2}$ of the non-relativistic corner of a bound
+$(v,\ \text{acceleration})$ is one, and it prints the $(Z\alpha)^{2}$ of the non-relativistic corner of a bound
 state.
 
 ### 4. The comparison

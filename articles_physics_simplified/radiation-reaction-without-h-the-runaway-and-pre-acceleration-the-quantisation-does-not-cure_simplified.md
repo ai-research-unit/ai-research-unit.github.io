@@ -87,7 +87,7 @@ The electromagnetic mass diverges as $e^{2}/(rc^{2})$, and the observed mass is 
 
 ## One-Sentence Version
 
-The ALD runaway is an $e^{2}$ short-distance artefact that survives both $h\to0$ and the return of $h$, and only an extended charge removes it, which is the corpus's sharpest distinction between quantisation and regularisation.
+The ALD runaway is an $e^{2}$ short-distance artefact that survives both $\varepsilon_{\mathrm{cls}}\to0$ and the return of $h$, and only an extended charge removes it, which is the corpus's sharpest distinction between quantisation and regularisation.
 
 ## What This Simplification Omits
 

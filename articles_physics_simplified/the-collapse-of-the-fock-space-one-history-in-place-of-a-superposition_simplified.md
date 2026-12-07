@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** At $h/2\pi\to0$ the mode amplitudes become $c$-numbers and the number operator's commutator vanishes. With it vanishes the antisymmetric part of the two-point function, which is the transition amplitude. What survives is the symmetric part, a Green's function of the classical equation. That is why the propagator can be read on both sides of the corner and the cross section cannot.
+**Claim.** At $\varepsilon_{\mathrm{cls}}\to0$ the mode amplitudes become $c$-numbers and the number operator's commutator vanishes. With it vanishes the antisymmetric part of the two-point function, which is the transition amplitude. What survives is the symmetric part, a Green's function of the classical equation. That is why the propagator can be read on both sides of the corner and the cross section cannot.
 
 $$
 \boxed{\;G_2=\underbrace{\tfrac12\langle\{\phi(x),\phi(y)\}\rangle}_{\text{survives}}
@@ -21,7 +21,7 @@ $$
 [a_p,a_q^{\dagger}]=\hbar(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q).
 $$
 
-At $\hbar=0$ the amplitudes commute and can be diagonalised together. The tower of $n$-particle states becomes one representation in which every mode has a definite amplitude: one history.
+At $\varepsilon_{\mathrm{cls}}=0$ the amplitudes commute and can be diagonalised together. The tower of $n$-particle states becomes one representation in which every mode has a definite amplitude: one history.
 
 ### 2. It is not decoherence
 
@@ -90,7 +90,7 @@ a transition amplitude.
 ## Five-Sentence Summary
 
 1. The promotion puts all the quantum content into the mode commutator, which is proportional to $\hbar$.
-2. Sending $\hbar$ to zero makes the amplitudes commute and collapses the Fock space to one history.
+2. Sending $\varepsilon_{\mathrm{cls}}\to0$ makes the amplitudes commute and collapses the Fock space to one history.
 3. The two-point function splits into a symmetric Green's function and an antisymmetric transition amplitude.
 4. The antisymmetric part vanishes with $\hbar$; the symmetric part survives and is $\hbar$-free.
 5. So the propagator is readable on both sides and the cross section is not.

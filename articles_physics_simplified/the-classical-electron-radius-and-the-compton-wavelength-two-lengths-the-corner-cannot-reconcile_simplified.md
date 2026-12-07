@@ -31,7 +31,7 @@ No $h/2\pi$ appears: the corner has $e$, $m_e$ and $c$, and $r_e$ is what they m
 
 ### 2. The length it cannot build
 
-$\lambda_{m_e}=h/(m_ec)=2.426\times10^{-12}$ m contains $h/2\pi$ explicitly, and one radian of it is $3.862\times10^{-13}$ m. Sending $h/2\pi\to0$ sends it to zero, so the corner has no Compton scale at all. It has the spinor's algebra and not the spinor's length.
+$\lambda_{m_e}=h/(m_ec)=2.426\times10^{-12}$ m contains $h/2\pi$ explicitly, and one radian of it is $3.862\times10^{-13}$ m. Sending $\varepsilon_{\mathrm{cls}}\to0$ sends it to zero, so the corner has no Compton scale at all. It has the spinor's algebra and not the spinor's length.
 
 ### 3. The ladder
 

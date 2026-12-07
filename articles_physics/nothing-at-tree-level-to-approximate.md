@@ -11,7 +11,7 @@ tree level, and if none does, what exactly does the classical limit leave behind
 **The answer.**
 
 $$
-\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir},*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.\;}
+\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir},*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }\varepsilon_{\mathrm{cls}}=0.\;}
 $$
 
 **The claim.** Three objects exist only at one loop, and the classical limit deletes all three together: the

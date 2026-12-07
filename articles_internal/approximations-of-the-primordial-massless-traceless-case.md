@@ -31,7 +31,7 @@ uninteresting.
 
 | # | corner | the small parameter | contains $\mu_{\Xi}$? | what the test says |
 |---|---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | $h/2\pi$ | no | formula untouched — **see §3** |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | $\varepsilon_{\mathrm{cls}}$ | no | formula untouched — **see §3** |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ | **yes**, in the mass | loses its length at $\Xi=0$, regains it off it |
 | 3 | low-energy, $p/\Lambda\to0$ | $p/\Lambda$ | no | untouched |
 | 4 | mean-field, $1/N\to0$ | $1/N$ | no | untouched |
@@ -69,7 +69,7 @@ an exponential of a ratio of couplings, with $A$ the one-loop coefficient. There
 the tree potential is homogeneous, so $\partial_{\phi}V_{\text{tree}}=0$ holds identically on the zero set and the
 amplitude is undetermined.
 
-**So the classical limit keeps the spectrum and loses the condensate.** Set $h/2\pi\to0$ and what remains is fifteen
+**So the classical limit keeps the spectrum and loses the condensate.** Set $\varepsilon_{\mathrm{cls}}\to0$ and what remains is fifteen
 massless scalars, one at $4\mu_{s}$, and the symmetric vacuum $\Xi=0$. Nothing is wrong with that — it is a
 consistent model — but it is not the model this category is about. The orbit, the direction, $\phi_{*}$, the
 selection, the comparison of $\mathsf U_{\mathrm{dir}}$'s and $E$'s, the whole of the effective theory: none of it survives.
@@ -149,7 +149,7 @@ with the claim named so it can be checked against the corpus rather than taken o
 
 | # | approximation | claims worth an article | # |
 |---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | (a) the spectrum survives and the condensate does not — the loop *creates* the category's subject, so the corner empties the case while leaving its formulas intact; (b) $\alpha_{4}/\pi$ changes role: elsewhere the remainder on a classical result, here the magnitude of the effect that produces it; (c) a separate claim about budgets, that the case owes an error bar for its condensate while the point-not-limit rule excuses only the deletion | **3** |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | (a) the spectrum survives and the condensate does not — the loop *creates* the category's subject, so the corner empties the case while leaving its formulas intact; (b) $\alpha_{4}/\pi$ changes role: elsewhere the remainder on a classical result, here the magnitude of the effect that produces it; (c) a separate claim about budgets, that the case owes an error bar for its condensate while the point-not-limit rule excuses only the deletion | **3** |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ has no numerator for fifteen of sixteen at $\Xi=0$, and because a massless mode has no rest frame the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ — the number the parent prizes this corner for — is undefined there too; the corner that printed another corner's number prints none for fifteen components | **1** |
 | 3 | low-energy, $p/\Lambda\to0$ | the phase's relevant-parameter count halves: rows 4 and 5 are "the only ones of operator dimension two", so "nine marginal and two relevant" becomes nine marginal and **one** relevant, and the cut's second reading — no coefficient of negative mass dimension — is what makes the count exact rather than incidental | **1** |
 | 4 | mean-field, $1/N\to0$ | **nothing.** The massless bath, the radiation-like equation of state, $g_{*}=60$ and the trace's Boltzmann suppression are the thermodynamics article's, and the $25\%$ warning is untouched by a scalar mass | **0** |
@@ -179,9 +179,9 @@ Ten, in the order the count produces them.
 
 | # | slot | title | slug | the claim |
 |---|---|---|---|---|
-| 1 | The Effective Theory | *The Classical Limit Keeps the Spectrum and Loses the Condensate* | `the-classical-limit-keeps-the-spectrum-and-loses-the-condensate` | at $h/2\pi\to0$ the vacuum is $\Xi=0$, the spectrum is fifteen massless and one at $4\mu_{s}$, and there is no orbit to select: $\phi_{*}$ exists only through the one-loop coefficient $A$, so the corner empties the category's whole subject while leaving its formulas untouched |
+| 1 | The Effective Theory | *The Classical Limit Keeps the Spectrum and Loses the Condensate* | `the-classical-limit-keeps-the-spectrum-and-loses-the-condensate` | at $\varepsilon_{\mathrm{cls}}\to0$ the vacuum is $\Xi=0$, the spectrum is fifteen massless and one at $4\mu_{s}$, and there is no orbit to select: $\phi_{*}$ exists only through the one-loop coefficient $A$, so the corner empties the category's whole subject while leaving its formulas untouched |
 | 2 | What the Coefficient Is For | *The Error Bar Is the Loop's, Not the Deletion's* | `the-error-bar-is-the-loops-not-the-deletions` | the case owes no error bar for $\mu_{\Xi}=0$, which is exact and a fixed line, but it owes one for the condensate, which is a one-loop object carrying the two-loop remainder of a few per cent; the point-not-limit rule excuses the deletion and says nothing about the condensate |
-| 3 | The One-Loop Coefficient | *A Remainder Becomes a Cause: $\alpha_{4}/\pi$ at $h/2\pi\to0$* | `a-remainder-becomes-a-cause` | in four categories $\alpha_{4}/\pi=1.85\%$ is the remainder on a classical result; here the classical result contains no condensate at all, so the same number is the magnitude of the effect that produces the category's central answer, and it must not be read as a correction |
+| 3 | The One-Loop Coefficient | *A Remainder Becomes a Cause: $\alpha_{4}/\pi$ at $\varepsilon_{\mathrm{cls}}\to0$* | `a-remainder-becomes-a-cause` | in four categories $\alpha_{4}/\pi=1.85\%$ is the remainder on a classical result; here the classical result contains no condensate at all, so the same number is the magnitude of the effect that produces the category's central answer, and it must not be read as a correction |
 | 4 | The Solutions | *The Corner That Lost Its Length* | `the-corner-that-lost-its-length` | $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ needs a Compton wavelength, and fifteen of sixteen scalars have none at $\Xi=0$; because a massless mode has no rest frame the identity $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ that the parent prizes this corner for is undefined on the same fifteen, so the corner survives on one component and states nothing on the rest |
 | 5 | The Applications | *Nine Marginal and One Relevant* | `nine-marginal-and-one-relevant` | rows 4 and 5 are the only rows of operator dimension two, so deleting row 4 turns the phase's "nine marginal and two relevant" into nine marginal and one, and it is the cut's second reading — no coefficient of negative mass dimension — that makes the count exact rather than a coincidence |
 | 6 | The Applications | *Two Thresholds Become One* | `two-thresholds-become-one` | the parent states as exact that decoupling happens in two steps, at $\mu_{\Xi}+4\mu_{s}$ and at $\mu_{\Xi}$; with $\mu_{\Xi}=0$ the second step is at zero energy and never happens, and the surviving statement is a single threshold at $4\mu_{s}$ |

@@ -20,7 +20,7 @@ $$
 \;}
 $$
 
-The difficulty, and it is the reason this article exists. Case $2$ is written $h\to0$ throughout the section, and **this corpus cannot perform that operation**, because the algebra carries no $\frac{h}{2\pi}$ to set to zero: the constant enters only where an element is identified with a quantity. The section's own article on the passage — [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html) — shows that a limit on $\frac{h}{2\pi}$ at fixed mass is a limit on $1/\nu_m$, which **deepens** the mass term instead of removing it, and that at fixed wavelength it collapses the shell onto $\beta\to0$, which is a member of the velocity family and not a second limit. So the lattice's coordinate and the corpus's operation are not the same thing, and the placement of this category is only honest if the difference is stated.
+The difficulty, and it is the reason this article exists. Case $2$ is written as the constant sent to zero throughout the section, and **this corpus cannot perform that operation**, because the algebra carries no $\frac{h}{2\pi}$ to set to zero: the constant enters only where an element is identified with a quantity. The section's own article on the passage — [The Non-Quantum Limit of the Biquaternion Model](the-non-quantum-limit-of-the-biquaternion-model.html) — shows that a limit on $\frac{h}{2\pi}$ at fixed mass is a limit on $1/\nu_m$, which **deepens** the mass term instead of removing it, and that at fixed wavelength it collapses the shell onto $\beta\to0$, which is a member of the velocity family and not a second limit. So the lattice's coordinate and the corpus's operation are not the same thing, and the placement of this category is only honest if the difference is stated.
 
 The reconciliation in one sentence. The cut is made on the **amplitude's gradient** and not on a constant: a state written as an amplitude and a phase carries one dimensionless number, $\epsilon=1/(2\pi\nu_\Phi L)$ with $L$ the length over which the amplitude varies, and when $\epsilon$ is small the phase obeys the Hamilton–Jacobi equation alone while the amplitude obeys a transport equation. That is Case $2$ executed on solutions rather than on the Lagrangian's coefficients, and it is the corpus's answer to a coordinate it cannot move directly.
 
@@ -30,7 +30,7 @@ The reconciliation in one sentence. The cut is made on the **amplitude's gradien
 
 The four corners that share the pair of coordinates are the four quadrants of one plane, and this one is the quadrant with the loop cut.
 
-| | $h$ kept | $h\to0$ |
+| | $h$ kept | $\varepsilon_{\mathrm{cls}}\to0$ |
 |---|---|---|
 | $v/c$ kept | *Relativistic Quantum Theory*, Case $1$ | this category, Case $2$ |
 | $v/c\to0$ | *the non-relativistic limit*, Case $4$ | *the composite corner*, Case $3$ |
@@ -51,7 +51,7 @@ The cut is on a sum that is not a list of rows, and this is the sharpest stateme
 
 $$
 \mathcal L=\underbrace{\mathcal L^{(4)}}_{\text{the census}}+\sum_{n\ge1}\left(\frac{h}{2\pi}\right)^{n}\mathcal L_n
-\;\xrightarrow{\ h\to0\ }\;
+\;\xrightarrow{\ \varepsilon_{\mathrm{cls}}\to0\ }\;
 \mathcal L_{\mathrm{class}}=\mathcal L^{(4)} .
 $$
 
@@ -80,7 +80,7 @@ The algebra contains no $\frac{h}{2\pi}$, and the argument is three rows long.
 | the phase | $S_{\tilde\Xi}/h=\mathrm{Sc}(\tilde\Upsilon_\Phi\tilde R_\Phi^{\natural})$ | a pure number; nothing left to move |
 | the bracket | $[x,p]=i\frac{h}{2\pi}$ | it vanishes, giving the Poisson bracket |
 
-The three rows do not agree, and that is the whole argument. The third is the classical result one wants; the first is its opposite, since $\Box_\Phi-4\pi^2\nu_m^2$ stiffens until propagation is suppressed. **One knob cannot deliver both**, so the naive $h\to0$ is not the operation the section's coordinate names.
+The three rows do not agree, and that is the whole argument. The third is the classical result one wants; the first is its opposite, since $\Box_\Phi-4\pi^2\nu_m^2$ stiffens until propagation is suppressed. **One knob cannot deliver both**, so the naive variation of the constant is not the operation the section's coordinate names.
 
 What the corpus does instead is state the smallness as a gradient. The two inequalities are the truncation, and they are stated separately because they do different work:
 
@@ -100,7 +100,7 @@ The approximation needs a domain and the limit does not, because the truncated e
 
 And the classicality length is $\epsilon$'s, not the mass length's. The corpus is explicit: $\delta=\epsilon\lvert\vec p\rvert/(mc)<\epsilon$, so the limit implies the one-particle window and the window does not imply the limit. The two lengths differ by $1/(\gamma\beta)$, which is $99.995$ at the working point — so a reader who took $1/\nu_m$ as the classicality length would put the boundary at $3.86\times10^{-13}\ \mathrm{m}$ where the corpus puts it at $3.86\times10^{-11}\ \mathrm{m}$.
 
-The consequence for the lattice is exact and worth writing plainly: this section's coordinate is named $h\to0$ but the category's operation is $\epsilon\to0$. The name is the coordinate; the operation is the corpus's realization of it. An article in this category that says "$h\to0$" is using the coordinate's name, and one that says "$\epsilon\to0$" is naming what was computed, and both are correct.
+The consequence for the lattice is exact and worth writing plainly: this section's coordinate is named for the constant sent to zero, but the category's operation is $\epsilon\to0$. The name is the coordinate; the operation is the corpus's realization of it. An article that names the constant is using the section's name, and one that writes $\epsilon\to0$ is naming what was computed; the corpus writes the operation.
 
 ## The Ledger That Does Not Move
 
@@ -230,7 +230,7 @@ Of the constants, $c$ is derived from the multiplicativity of the norm, $m$ is a
 
 | Symbol | Meaning |
 |---|---|
-| Case $2$ | the corner with $h\to0$ alone; this category |
+| Case $2$ | the corner with $\varepsilon_{\mathrm{cls}}\to0$ alone; this category |
 | $\epsilon=1/(2\pi\nu_\Phi L)$ | the amplitude's inverse variation length; the corpus's truncation |
 | $L$ | the length over which the amplitude varies; supplied by the problem |
 | $\nu_m=mc/h$ | the mass wavenumber, the algebra's own number where a parameter count expects $\frac{h}{2\pi}$ |

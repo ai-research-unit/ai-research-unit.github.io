@@ -11,7 +11,7 @@ commute. The article asks which order is correct, and what the wrong order buys.
 
 **The claim.** The derivative cut must be taken before the loop cut. Taken in that order the tower's coefficients
 are the matched ones — the Pauli coefficient $a_e=\alpha/2\pi=1.1614\times10^{-3}$ and the anomaly's
-$e^{2}/4\pi^{2}$ — and $h/2\pi\to0$ afterwards deletes the loop's dynamics but not the numbers, which survive as
+$e^{2}/4\pi^{2}$ — and $\varepsilon_{\mathrm{cls}}\to0$ afterwards deletes the loop's dynamics but not the numbers, which survive as
 matched coefficients. Taken in the reverse order the loop is gone before it is ever cut, the anomaly is zero, and
 there is nothing to return to; the difference between the two answers is the whole anomalous moment.
 
@@ -19,7 +19,7 @@ there is nothing to return to; the difference between the two answers is the who
 
 $$
 \boxed{\;
-\frac{p}{\Lambda}\to0\ \text{then}\ \frac{h}{2\pi}\to0:\ \ \
+\frac{p}{\Lambda}\to0\ \text{then}\ \varepsilon_{\mathrm{cls}}\to0:\ \ \
 a_e=\frac{\alpha}{2\pi}=1.1614\times10^{-3},
 \quad
 \partial_\mu j^{\mu}_{5}=\frac{e^{2}}{4\pi^{2}}F\tilde F
@@ -28,7 +28,7 @@ a_e=\frac{\alpha}{2\pi}=1.1614\times10^{-3},
 $$
 $$
 \boxed{\;
-\frac{h}{2\pi}\to0\ \text{then}\ \frac{p}{\Lambda}\to0:\ \ \
+\varepsilon_{\mathrm{cls}}\to0\ \text{then}\ \frac{p}{\Lambda}\to0:\ \ \
 a_e=0,
 \quad
 \partial_\mu j^{\mu}_{5}=0
@@ -54,9 +54,9 @@ consequences.
 of the momentum dependence. The truncation preserves every symmetry that the full theory has, because each operator
 is built from the full theory's fields and symmetries.
 
-**The loop cut.** The loop cut is $h/2\pi\to0$: the closed fermion line is removed, and with it the triangle that
+**The loop cut.** The loop cut is $\varepsilon_{\mathrm{cls}}\to0$: the closed fermion line is removed, and with it the triangle that
 supplies both $a_e$ and the anomaly's coefficient. The cut is exact — it removes a whole class of diagrams and not
-a correction — which is why the ordered pair $(\frac{p}{\Lambda}\to0,\ \frac{h}{2\pi}\to0)$ and its reverse give
+a correction — which is why the ordered pair $(\frac{p}{\Lambda}\to0,\ \varepsilon_{\mathrm{cls}}\to0)$ and its reverse give
 two different theories and not two truncations of one. Where the loop is computed before the cut, rather than
 merely deleted, its regulator enters: a regulator that preserves the symmetry gives the same anomaly as the full
 theory, and a regulator that breaks it gives an extra term, because the would-be anomalous Ward identity is
@@ -64,7 +64,7 @@ violated by the regulator itself.
 
 **The two answers.** Taking the derivative cut first, the Pauli term and the $F\tilde F$ term are already in the
 operator list when the loop is deleted; their coefficients were matched while the antiparticle still existed at
-$\Lambda=m_e$, so $h/2\pi\to0$ leaves $a_e=\alpha/2\pi$ and $e^{2}/4\pi^{2}$ behind as numbers. Taking the loop cut
+$\Lambda=m_e$, so $\varepsilon_{\mathrm{cls}}\to0$ leaves $a_e=\alpha/2\pi$ and $e^{2}/4\pi^{2}$ behind as numbers. Taking the loop cut
 first, the coefficient of $F\tilde F$ is zero in the classical theory, $a_e$ is zero, and the derivative cut that
 follows has nothing to match them against: the numbers cannot be recovered, because the classical theory has no
 process that fixes them. The difference between the two answers is $\alpha/\pi=2.32\times10^{-3}$ for the moment
@@ -240,7 +240,7 @@ that the difference is the whole anomalous moment and not a correction to it.
 | symbol | meaning |
 |---|---|
 | $p/\Lambda$ | the derivative expansion's parameter |
-| $h/2\pi$ | the loop cut's coordinate; $h/2\pi\to0$ deletes the loop |
+| $\varepsilon_{\mathrm{cls}}$ | the loop cut's coordinate; $\varepsilon_{\mathrm{cls}}\to0$ deletes the loop |
 | $a_e$ | $\alpha/2\pi$, the coefficient the order buys or loses |
 | $c_{\mathrm{reg}}$ | the regulator's anomalous coefficient |
 | $F\tilde F$ | the pseudoscalar invariant |

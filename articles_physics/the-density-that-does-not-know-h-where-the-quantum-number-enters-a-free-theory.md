@@ -22,7 +22,7 @@ $$
 \hbar\ \text{enters only as}\ \hbar c\ \text{and}\ \hbar/m_f\ ;\qquad \text{no row prints it.}\;}
 $$
 
-**The four parts.** (1) The corner is $h/2\pi\to0$, the coordinate on which the loop expansion counts. (2) The term
+**The four parts.** (1) The corner is $\varepsilon_{\mathrm{cls}}\to0$, the coordinate on which the loop expansion counts. (2) The term
 it would have to touch is any row of $\mathcal L_{\mathrm{free}}$; it touches none, because a row's coefficient is a
 mass and not an action. (3) The number it prints is none, and the reason is that $\hbar$ is the unit in which the
 action is counted, not a quantity in the action. (4) What it refuses is a value for itself: there is no
@@ -131,7 +131,7 @@ unit, and the unit is what $\hbar$ converts. That is the arithmetic of the corne
 couplings, keeps the dimensionful masses, and leaves $\hbar$ as the conversion it always was.
 
 **The comparison with the strong sector.** There the coupling is a parameter and $\hbar$ multiplies its loops; the
-corner $h\to0$ is a genuine limit of a series in $\hbar\alpha_s$. Here the series has one term, so the corner has no
+corner $\varepsilon_{\mathrm{cls}}\to0$ is a genuine limit of a series in $\hbar\alpha_s$. Here the series has one term, so the corner has no
 series to limit. The difference is not one of degree. It is the difference between a series that is truncated and a
 series that has nothing after its first term.
 

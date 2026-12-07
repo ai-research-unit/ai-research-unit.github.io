@@ -11,7 +11,7 @@ the potential is homogeneous of degree four, $\partial_{\phi}V_{0}=0$ holds iden
 is preferred, and the spectrum is sixteen at zero.
 
 $$
-\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir},*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }h/2\pi=0.\;}
+\boxed{\;\phi_{*}^{4}=\mu^{4}e^{-1-2(f/A+c)},\qquad \mathsf U_{\mathrm{dir},*}\ \text{minimises}\ f/A+c-\ln A,\qquad m_{i}^{2}=\text{eigenvalues of }\partial^{2}V_{\mathrm{eff}};\ \text{none of the three exists at }\varepsilon_{\mathrm{cls}}=0.\;}
 $$
 
 The inventory is short because the potential is short: one function and three readings of it, with no fourth object

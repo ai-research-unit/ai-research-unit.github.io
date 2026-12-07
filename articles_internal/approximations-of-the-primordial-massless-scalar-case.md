@@ -47,7 +47,7 @@ transmutation has no input scale to transmute.
 
 | # | corner | the small parameter | at $\mu_{\Xi}=\mu_{s}=0$ | what becomes of the parameter |
 |---|---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | $h/2\pi$ | formula untouched, subject destroyed | the limit restores the dilatation exactly and deletes the only mechanism the case has — **§3** |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | $\varepsilon_{\mathrm{cls}}$ | formula untouched, subject destroyed | the limit restores the dilatation exactly and deletes the only mechanism the case has — **§3** |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ | no numerator at tree level | sixteen of sixteen have no Compton wavelength, and at the minimum the numerator is itself a loop object |
 | 3 | low-energy, $p/\Lambda\to0$ | $p/\Lambda$ | two relevant rows to none | the cut's second reading becomes the whole content of the ceiling |
 | 4 | mean-field, $1/N\to0$ | $1/N$ | untouched | $N=4$ is the group's, and the group has not moved |
@@ -73,7 +73,7 @@ scalar sector.
 
 This is the richest corner of the nine, and it carries three claims that a reader would check separately.
 
-**(a) The limit restores the symmetry the case exists to break.** At $h/2\pi\to0$ the dilatation is exact. Every
+**(a) The limit restores the symmetry the case exists to break.** At $\varepsilon_{\mathrm{cls}}\to0$ the dilatation is exact. Every
 coefficient of the surviving action is dimensionless, so the classical theory has no scale and no way to acquire
 one. The case's entire mechanism is the anomaly of that symmetry, and the anomaly is a loop effect. So the corner
 does not approximate the case's answer; it removes the premise the answer rests on. A remainder on a classical
@@ -162,7 +162,7 @@ the same amount.
 
 | # | approximation | claims worth an article | # |
 |---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | (a) the limit restores the dilatation, so the case's mechanism is deleted rather than approximated; (b) the condensate, the direction and the sixteen masses are all loop objects, so nothing survives at tree level; (c) $\alpha_{4}/\pi$ has no leading term to be a remainder of, so it is the whole effect | **3** |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | (a) the limit restores the dilatation, so the case's mechanism is deleted rather than approximated; (b) the condensate, the direction and the sixteen masses are all loop objects, so nothing survives at tree level; (c) $\alpha_{4}/\pi$ has no leading term to be a remainder of, so it is the whole effect | **3** |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ needs a Compton wavelength and sixteen of sixteen have none at tree level; at the one-loop minimum the numerator exists and is generated, so the corner's parameter is itself a loop quantity | **1** |
 | 3 | low-energy, $p/\Lambda\to0$ | rows $4$ and $5$ are the only rows of operator dimension two, so deleting both leaves nine marginal and **no** relevant, and the cut's second reading — no coefficient of negative mass dimension — becomes the same statement as the classical dilatation | **1** |
 | 4 | mean-field, $1/N\to0$ | nothing | **0** |
@@ -183,7 +183,7 @@ said it.
 
 | # | slot | title | slug | the claim |
 |---|---|---|---|---|
-| 1 | The Effective Theory | *The Corner That Restores the Symmetry the Case Exists to Break* | `the-corner-that-restores-the-symmetry-the-case-exists-to-break` | $h/2\pi\to0$ makes the dilatation exact, and the case's only source of scale is that symmetry's anomaly; the limit therefore deletes the mechanism rather than approximating its output |
+| 1 | The Effective Theory | *The Corner That Restores the Symmetry the Case Exists to Break* | `the-corner-that-restores-the-symmetry-the-case-exists-to-break` | $\varepsilon_{\mathrm{cls}}\to0$ makes the dilatation exact, and the case's only source of scale is that symmetry's anomaly; the limit therefore deletes the mechanism rather than approximating its output |
 | 2 | The Effective Theory | *Nothing at Tree Level to Approximate* | `nothing-at-tree-level-to-approximate` | $\phi_{*}$, $\mathsf U_{\mathrm{dir},*}$ and the sixteen masses are all one-loop objects, so the classical limit leaves a scale-free theory with sixteen flat directions and nothing for a potential to be a potential of |
 | 3 | What the Coefficient Is For | *One Point Eight Five Per Cent of Nothing* | `one-point-eight-five-per-cent-of-nothing` | $\alpha_{4}/\pi$ is a remainder only where a classical term exists; here the tree condensate is flat and the tree spectrum degenerate, so the same number is the whole effect and the correction reading reverses the relation |
 | 4 | The Solutions | *The Length That Exists Only Because of the Loop* | `the-length-that-exists-only-because-of-the-loop` | sixteen of sixteen have no Compton wavelength at tree level; at the one-loop minimum the numerator exists and is generated, so $\varepsilon_{\mathrm{ad}}$'s numerator is itself a loop quantity |

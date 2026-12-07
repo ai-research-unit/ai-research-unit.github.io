@@ -21,7 +21,7 @@ of the background: the coefficient in its place is thirty-one times smaller on t
 third times the gauge piece on the vacuum, so the corner's error grows on the branch the model occupies.
 
 **The scope.** Above $M_{\mathrm{VR}}$, at $g_{4}=0$, one loop, the first neglected term of the classical corner
-$h/2\pi\to0$ with the density held. The two backgrounds are the identity slice $\tfrac{\rho}{2}\mathbb 1$ and the
+$\varepsilon_{\mathrm{cls}}\to0$ with the density held. The two backgrounds are the identity slice $\tfrac{\rho}{2}\mathbb 1$ and the
 vacuum $vD$, and they are not interchangeable.
 
 **Position.** The approximations shelf of *Biquaternion Universe Primordial Model Force-Free*, in the
@@ -31,7 +31,7 @@ bar.
 
 ## The Corner, and What It Was Made Of
 
-**The corner.** The classical limit is $h/2\pi\to0$ at fixed density: the tree density plus its first quantum
+**The corner.** The classical limit is $\varepsilon_{\mathrm{cls}}\to0$ at fixed density: the tree density plus its first quantum
 correction, with the rest neglected. Its error is the first term left out. A corner is not a case — a case owes
 nothing — so this error bar does not vanish at $g_{4}=0$, and the article's subject is what happens to it.
 
@@ -306,7 +306,7 @@ where the deletion was. The article's numbers are this instance of that shape.
 | $\rho$ | the radial scalar coordinate on the identity background |
 | $vD$ | the vacuum, with $\operatorname{tr}D=0$ and $\lambda_{1}<0$ |
 | $\mathcal C$ | the one-loop coefficient on whichever background |
-| $h/2\pi$ | the classical corner's small parameter |
+| $\varepsilon_{\mathrm{cls}}$ | the classical corner's small parameter |
 
 ## Further Reading
 

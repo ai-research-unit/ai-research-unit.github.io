@@ -74,6 +74,8 @@ every quark flavour the phase has. The ratio diverges. The count is the number o
 **The thin-wall limit.** It needs a wall width over a bubble radius. The phase has one vacuum, $\Xi=0$, and no other
 stationary point, so there is no bubble wall to have a width. The count is the number of vacua, and it is one.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **The instanton gas.** It needs the weight $e^{-2\pi/\alpha_4}$ *and* a degeneracy between sectors. The weight exists —
 $9.0\times10^{-48}$ at $M_X$ — but $\theta_4$ is removable twice and multiplies a total derivative, so there is no
 angle to weight the sectors against one another. The count is the number of $\theta$ parameters, and it is zero. The
@@ -94,7 +96,7 @@ below $M_{\mathrm{VR}}$; above it there is no ratio to project.
 the ray has no length and degenerates to its endpoint. The count is the number of scales that could be held, and it is
 zero.
 
-**Classical relativity.** It is not a separate corner at all: the corpus uses that name for the $h/2\pi\to0$ corner,
+**Classical relativity.** It is not a separate corner at all: the corpus uses that name for the $\varepsilon_{\mathrm{cls}}\to0$ corner,
 which is the first of the nine. The count that keeps it from being a second corner is the number of metrics in the
 phase, and it is zero — the phase is written on flat space, and the metric arrives with the gravitational extension,
 not with the density.
@@ -112,7 +114,7 @@ count is the dimension deficit, and it is zero. This one is not a failure, and t
 | 6 | Knudsen | no distribution function | mean free path over $L$ |
 | 7 | electromagnetic projection | no proper ideal | $\alpha_1/\alpha_2$ |
 | 8 | de-gauging ray | no scale to hold | $g_4v$ at $g_4\to0$ |
-| 9 | classical relativity | no metric | a metric's $h\to0$ |
+| 9 | classical relativity | no metric | a metric's $\varepsilon_{\mathrm{cls}}\to0$ |
 | 10 | critical | $4-d=0$ | $4-d$ |
 
 **What the table is not.** It is not a table of absences, because the third column is a value and the fourth is a

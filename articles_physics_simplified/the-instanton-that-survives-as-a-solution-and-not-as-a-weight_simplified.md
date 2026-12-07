@@ -4,7 +4,7 @@
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
 **Claim.** A saddle point enters a path integral with weight $e^{-S/\hbar}$, and the exponent diverges as
-$h/2\pi\to0$. So the instanton **survives as a configuration and vanishes as a contribution**. The action
+$\varepsilon_{\mathrm{cls}}\to0$. So the instanton **survives as a configuration and vanishes as a contribution**. The action
 $S=8\pi^{2}/g_{4}^{2}$ is classical and untouched; the sixteen moduli and the eight fermionic zero modes are
 geometric and untouched; the theta weights $e^{i\theta_{4}\varkappa}$ are phases of unit modulus and survive. What
 dies is every tunnelling amplitude, every 't Hooft-induced process and every non-perturbative contribution to any

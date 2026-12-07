@@ -55,7 +55,7 @@ not a statement about this note's subject.
 
 | # | coordinate | small when | what vanishes with it | this Lagrangian's value |
 |---|---|---|---|---|
-| 1 | $h/2\pi$ | the loop is off | vacuum polarisation, the vertex correction, the running, the anomaly, every width | $\alpha/\pi=2.32\times10^{-3}$ |
+| 1 | $\varepsilon_{\mathrm{cls}}$ | the loop is off | vacuum polarisation, the vertex correction, the running, the anomaly, every width | $\alpha/\pi=2.32\times10^{-3}$ |
 | 2 | $v/c$, or $p^2/m^2$ | the fermion is slow | pairs, antiparticles, the small component; the positron into coefficients | $(Z\alpha)^2=5.3\times10^{-5}$ |
 | 3 | $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$ | the wavelength is short | interference, the wave-optical correction; the amplitude's second derivative | $Z\alpha=7.3\times10^{-3}$ |
 | 4 | $p/\Lambda$ | the momentum is low | every operator above dimension four | $(p/m_e)^4$, with $\Lambda=m_e$ named |
@@ -69,9 +69,9 @@ coordinate, and corner 3 moves it after the loop coordinate. The order is the co
 
 | # | corner | coordinates moved | endpoint | the number it prints |
 |---|---|---|---|---|
-| 1 | classical limit | $h/2\pi\to0$ | 0 | $\alpha/\pi=2.32\times10^{-3}$, a remainder |
+| 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | 0 | $\alpha/\pi=2.32\times10^{-3}$, a remainder |
 | 2 | non-relativistic QED | $v/c\to0$ | 0 | $(Z\alpha)^2=5.3\times10^{-5}$, a remainder |
-| 3 | classical non-relativistic | $h/2\pi\to0$ then $v/c\to0$ | $(0,0)$ | the exact $\tfrac12$, plus $(Z\alpha)^4=2.8\times10^{-9}$ |
+| 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$ | $(0,0)$ | the exact $\tfrac12$, plus $(Z\alpha)^4=2.8\times10^{-9}$ |
 | 4 | short wavelength | $\varepsilon_{\mathrm{ad}}\to0$ | 0 | $Z\alpha=7.3\times10^{-3}$, a remainder |
 | 5 | low energy | $p/\Lambda\to0$ | 0 | $(p/m_e)^4$, the one bar with a named cut |
 
@@ -88,9 +88,9 @@ Each corner below begins one step later, and no article in this note repeats wha
 
 | corner | archived article | what it already establishes |
 |---|---|---|
-| 1 | *Classical Relativity: The Corner with No Quanta* | $h\to0$ on this density; what a classical field equation is; the remainder $\alpha/\pi$ |
+| 1 | *Classical Relativity: The Corner with No Quanta* | $\varepsilon_{\mathrm{cls}}\to0$ on this density; what a classical field equation is; the remainder $\alpha/\pi$ |
 | 2 | *Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive* | the NRQED Lagrangian written out; the positron integrated out; $c_F$ and $c_D$ at order $1/m$ |
-| 3 | *Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$* | the order's content; the Thomas half derived; the naive coefficient's factor two |
+| 3 | *Classical Non-Relativistic: $\varepsilon_{\mathrm{cls}}\to0$ First, Then $v/c\to0$* | the order's content; the Thomas half derived; the naive coefficient's factor two |
 | 4 | *WKB and Eikonal: The Adiabatic Corner and the Spin That Precesses* | the phase, the trajectory, the BMT spin along it |
 | 5 | *Local and Low Energy: The Derivative Cut and the Fermi Theory* | the derivative cut as a truncation; the shape of the remainder |
 
@@ -101,7 +101,7 @@ Three further archived articles fix the machinery and are cited rather than repe
 measurement, and where the corner's own error bar stops it. That is the whole of what follows — and it is why corner 2
 carries nine articles and corner 3 five: the loop survives in one and not in the other.
 
-## 4. Corner 1: the classical limit, $h/2\pi\to0$ — seven articles
+## 4. Corner 1: the classical limit, $\varepsilon_{\mathrm{cls}}\to0$ — seven articles
 
 Every term of the density survives, because the density has no loop-induced term. What the corner removes is the
 correction to each coefficient. Seven articles, each priced.
@@ -109,11 +109,11 @@ correction to each coefficient. Seven articles, each priced.
 | slot | article | slug | the claim, and why it is only here |
 |---|---|---|---|
 | Origin of the Model | *The Direction the Remainder Grows: $\alpha/\pi$ at the Electron Mass and at $M_Z$* | `the-direction-the-remainder-grows-alpha-over-pi-at-the-electron-mass-and-at-m-z` | $2.32\times10^{-3}\to2.49\times10^{-3}$ across five decades of scale, growing because $b>0$; the primordial corner's remainder shrinks toward the UV and this one's grows, so “the classical limit” means opposite things on the two sides of $M_{\mathrm{VR}}$ |
-| Fields, Representations and Admissible Terms | *The Four-Component Spinor Without Pair Production: What $h/2\pi\to0$ Keeps and What It Only Deletes* | `the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes` | the negative-energy solutions are kept and their production is deleted, which is the difference from corner 2, where the states themselves go; the corner is not the Dirac theory with the loop off, it is the Dirac theory with no pair channel |
+| Fields, Representations and Admissible Terms | *The Four-Component Spinor Without Pair Production: What $\varepsilon_{\mathrm{cls}}\to0$ Keeps and What It Only Deletes* | `the-four-component-spinor-without-pair-production-what-the-classical-cut-keeps-and-what-it-only-deletes` | the negative-energy solutions are kept and their production is deleted, which is the difference from corner 2, where the states themselves go; the corner is not the Dirac theory with the loop off, it is the Dirac theory with no pair channel |
 | The Density and the Action from the Force | *The Deleted $F^4$ Tower: Euler–Heisenberg as the Only Piece the Classical Limit Removes* | `the-deleted-f-four-tower-euler-heisenberg-as-the-only-piece-the-classical-limit-removes` | the corner's sole deletion is loop-induced, of size $\alpha^2(F/F_{\mathrm c})^4$; at one tesla the deleted piece is $10^{-48}$ of the Maxwell term, so the corner is exact for every field a laboratory has made |
 | The One-Loop Coefficient | *The Empty Coefficients: No Beta, No Anomaly and a Charge That Does Not Run* | `the-empty-coefficients-no-beta-no-anomaly-and-a-charge-that-does-not-run` | three slots hold zero, and their emptiness is the corner's fingerprint: the $\beta$ slot, the anomaly's, the width's; $e$ is the Lagrangian's $e$ at every scale, which is why the corner needs no renormalisation group |
 | From the Fluid Equations to the Thermodynamic Equations | *The Rayleigh–Jeans Failure: Equipartition, Unbounded Modes and the Photon Gas the Corner Cannot Have* | `the-rayleigh-jeans-failure-equipartition-unbounded-modes-and-the-photon-gas-the-corner-cannot-have` | $u=8\pi\nu^2kT/c^3$ integrated over all $\nu$ diverges; the corner's thermodynamics fails by a mechanism and not by a correction, and the mechanism locates $h$ in the mode count rather than in the dynamics |
-| The Force on a Trajectory from the Guidance Equation | *Radiation Reaction Without $h$: The Runaway and Pre-Acceleration the Quantisation Does Not Cure* | `radiation-reaction-without-h-the-runaway-and-pre-acceleration-the-quantisation-does-not-cure` | the ALD pathology is $\mathcal O(e^2)$ and survives $h\to0$ *and* survives the return of $h$; the cure is the extended charge, not the quantum, which is the sharpest statement the corpus can make about the difference between quantisation and regularisation |
+| The Force on a Trajectory from the Guidance Equation | *Radiation Reaction Without $h$: The Runaway and Pre-Acceleration the Quantisation Does Not Cure* | `radiation-reaction-without-h-the-runaway-and-pre-acceleration-the-quantisation-does-not-cure` | the ALD pathology is $\mathcal O(e^2)$ and survives $\varepsilon_{\mathrm{cls}}\to0$ *and* survives the return of $h$; the cure is the extended charge, not the quantum, which is the sharpest statement the corpus can make about the difference between quantisation and regularisation |
 | Neighbouring Objects, Deformations and Branches Not Taken | *The Classical Electron Radius and the Compton Wavelength: Two Lengths the Corner Cannot Reconcile* | `the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile` | $r_e=2.818\times10^{-15}$ m is the corner's only length and $\lambda_{m_e}/(2\pi)=3.86\times10^{-13}$ m the one it cannot build; their ratio is $\alpha$, so the corner's missing length and its remainder are the same number |
 
 **What this corner no longer needs.** *The Chain*, *The Regulator and the Subtraction* and *The Diagram and the Cross
@@ -144,7 +144,7 @@ anywhere in the shelf.
 Non-Relativistic Case*; the Foldy–Wouthuysen transformation is *The Lagrangian and the Pauli Equation*; Stern–Gerlach,
 Landau levels, Compton at order $1/m$ and the fixed-$N$ Fock space are written.
 
-## 6. Corner 3: the composite, $h/2\pi\to0$ then $v/c\to0$ — five articles
+## 6. Corner 3: the composite, $\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$ — five articles
 
 The archived origin derives the Thomas half and the factor two. What it does not do is price the two collapses on this
 Lagrangian, and that is where the corner is still productive: it is the only corner whose deletions are *exact*, so
@@ -188,7 +188,7 @@ advantage: $\Lambda=m_e$ is a parameter of this Lagrangian, so the remainder is 
 | slot | article | slug | the claim, and why it is only here |
 |---|---|---|---|
 | Origin of the Model | *$\Lambda=m_e$ Against the Projection's $M_W$: Two Cuts That Must Not Be Confused* | `lambda-equals-the-electron-mass-against-the-projections-m-w-two-cuts-that-must-not-be-confused` | the category has two cuts and only one is a corner; the projection's decoupling at $M_W$ is how the density was reached, the electron's threshold is where its tower is truncated, and conflating them books the same number twice – the error this article exists to prevent |
-| The Promotion | *The Two Cuts' Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys* | `the-two-cuts-order-the-derivative-cut-before-epsilon-and-the-anomaly-it-buys` | cutting the tower first gives $a_e=\alpha/2\pi$; sending $h\to0$ first gives zero and no anomaly to return to; the difference between the two answers is the whole anomalous moment |
+| The Promotion | *The Two Cuts' Order: $p/\Lambda$ Before $h/2\pi$ and the Anomaly It Buys* | `the-two-cuts-order-the-derivative-cut-before-epsilon-and-the-anomaly-it-buys` | cutting the tower first gives $a_e=\alpha/2\pi$; sending $\varepsilon_{\mathrm{cls}}\to0$ first gives zero and no anomaly to return to; the difference between the two answers is the whole anomalous moment |
 | The Chain | *Matching the Electron Out: The Wilson Coefficients at $1/m$* | `matching-the-electron-out-the-wilson-coefficients-at-inverse-m` | the matching produces two coefficient sets, $2\alpha^2/45m_e^4$ and the four-fermion one, and the article states which diagrams feed which; the corner's chain is one step long, which is why its coefficient is exact |
 | The Diagram and the Cross Section | *The Box Behind the Four-Photon Vertex: Six Diagrams Contracted to One* | `the-box-behind-the-four-photon-vertex-six-diagrams-contracted-to-one` | the dimension-eight vertex *is* the one-loop box with the electron line shrunk to a point; the article shows the contraction and why the contact term has no imaginary part below the pair threshold |
 | The Effective Theory | *Dimension Six: Four-Fermion Operators Allowed, $F^3$ Forbidden* | `dimension-six-four-fermion-operators-allowed-f-cubed-forbidden` | the abelian selection rule admits $(\bar\psi\psi)^2/m^2$ and forbids $\operatorname{tr}F^3$; the corner's truncation deletes operators that *exist*, which is a different statement from a symmetry forbidding them, and the article keeps the two apart |
@@ -229,7 +229,7 @@ way, as above $M_{\mathrm{VR}}$.
 
 | # | corner | coordinate | endpoint | deleted or corrected | the number | articles |
 |---|---|---|---|---|---|---|
-| 1 | classical limit | $h/2\pi$ | 0 | every loop correction; the $F^4$ tower | $\alpha/\pi=2.32\times10^{-3}$ | 7 |
+| 1 | classical limit | $\varepsilon_{\mathrm{cls}}$ | 0 | every loop correction; the $F^4$ tower | $\alpha/\pi=2.32\times10^{-3}$ | 7 |
 | 2 | non-relativistic QED | $v/c$ | 0 | the small component, the pair; the positron into four coefficients | $(Z\alpha)^2=5.3\times10^{-5}$ | 9 |
 | 3 | classical non-relativistic | $h/2\pi$ then $v/c$ | $(0,0)$ | radiation, induction, the dynamical magnetic field | $\tfrac12$ exact, $(Z\alpha)^4=2.8\times10^{-9}$ | 5 |
 | 4 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | 0 | interference and the amplitude's second derivative | $Z\alpha=7.3\times10^{-3}$ | 5 |

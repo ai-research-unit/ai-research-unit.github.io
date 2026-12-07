@@ -31,8 +31,8 @@ Every article of the three categories gets exactly one verdict, and there are no
 
 | Category | Keeps | Cuts | Becomes |
 |---|---|---|---|
-| *Non Relativistic Approximation of Quantum Theory* | $h/2\pi$ | $v/c\to0$ | Standard Model → *Approximations* → **The non-relativistic limit** (C2) |
-| *Relativistic Non Quantum Approximation* | $v/c$ | $h/2\pi\to0$ | Standard Model → *Approximations* → **The classical limit** (C1) |
+| *Non Relativistic Approximation of Quantum Theory* | $\varepsilon_{\mathrm{cls}}$ | $v/c\to0$ | Standard Model → *Approximations* → **The non-relativistic limit** (C2) |
+| *Relativistic Non Quantum Approximation* | $v/c$ | $\varepsilon_{\mathrm{cls}}\to0$ | Standard Model → *Approximations* → **The classical limit** (C1) |
 | *Non Relativistic Non Quantum Approximation* | neither | both, $h/2\pi$ first | Standard Model → *Approximations* → **The composite corner** (C3) |
 
 Each heading keeps its three statement articles at the top, then the band's **worked ladder**, in the order the band had it. Nothing else changes for the $111$ that move: no slug, no URL, no simplified twin. The $54$ remaining files leave for the archive and leave the menu.
@@ -41,9 +41,9 @@ Each heading keeps its three statement articles at the top, then the band's **wo
 
 | Code | Receiver |
 |---|---|
-| **C1** | Standard Model → *Approximations* → The classical limit: $h/2\pi\to0$ |
+| **C1** | Standard Model → *Approximations* → The classical limit: $\varepsilon_{\mathrm{cls}}\to0$ |
 | **C2** | Standard Model → *Approximations* → The non-relativistic limit: $v/c\to0$ |
-| **C3** | Standard Model → *Approximations* → The composite: $h/2\pi\to0$ then $v/c\to0$ |
+| **C3** | Standard Model → *Approximations* → The composite: $\varepsilon_{\mathrm{cls}}\to0$ then $v\to0$ |
 | **Q-C1 … Q-C4** | QED → *Approximations* → the classical, non-relativistic, composite and short-wavelength corners |
 | **QCD-NEIGH** | QCD → *Neighbouring Objects, Deformations and Branches Not Taken* |
 | **SM-FIELDS** | Standard Model → *Fields, Representations and Admissible Terms* |
@@ -179,16 +179,16 @@ Each heading keeps its three statement articles at the top, then the band's **wo
 
 ## Category B: Relativistic Non Quantum Approximation — 35 articles
 
-*Corner 1, $h/2\pi\to0$ with $v/c$ kept.*
+*Corner 1, $\varepsilon_{\mathrm{cls}}\to0$ with $v/c$ kept.*
 
 35 articles: **22 move into the ladder**, **3 extract a section**, **10 stand below the ladder**.
 
 | Block | Articles | What it holds |
 |---|---:|---|
 | Generalities | 6 | the corner's identity, the particle, mechanics from the wave, the light cone, the null momentum, what the limit is |
-| Spin 1 | 7 | Proca at $h\to0$, its Green's function, its stiff fluid, its stress without a state |
-| Spin 1/2 | 10 | Dirac and Pauli at $h\to0$, Thomas, BMT, the spin transport, the thermal circle |
-| Spin 0 | 10 | Klein–Gordon at $h\to0$, the dust Green's function, the central force, the perfect fluid |
+| Spin 1 | 7 | Proca at $\varepsilon_{\mathrm{cls}}\to0$, its Green's function, its stiff fluid, its stress without a state |
+| Spin 1/2 | 10 | Dirac and Pauli at $\varepsilon_{\mathrm{cls}}\to0$, Thomas, BMT, the spin transport, the thermal circle |
+| Spin 0 | 10 | Klein–Gordon at $\varepsilon_{\mathrm{cls}}\to0$, the dust Green's function, the central force, the perfect fluid |
 | Informational | 2 | causality, relational time |
 
 | # | Article | Verdict | Destination | What is kept |

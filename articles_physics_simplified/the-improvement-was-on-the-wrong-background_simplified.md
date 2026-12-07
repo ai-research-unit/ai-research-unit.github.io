@@ -15,7 +15,7 @@ $$
 
 ### 1. The corner, and what it was made of
 
-The classical corner is $h/2\pi\to0$ at fixed density: the tree density plus its first quantum correction, with the
+The classical corner is $\varepsilon_{\mathrm{cls}}\to0$ at fixed density: the tree density plus its first quantum correction, with the
 rest neglected. Its error is the first term left out, and a corner is not a case, so the error does not vanish at
 $g_{4}=0$. At $g_{4}\neq0$ that first term has three sectors:
 

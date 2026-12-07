@@ -48,7 +48,7 @@ itself.
 | the parameter | kind | what is truncated | error owed |
 |---|---|---|---|
 | $\mu_{\Xi}=0$ | a point in a coefficient | nothing: no ratio is taken | none |
-| $h/2\pi\to0$ | a limit | every loop | one power of $\alpha_{4}$ |
+| $\varepsilon_{\mathrm{cls}}\to0$ | a limit | every loop | one power of $\alpha_{4}$ |
 | $E/\mu_{\Xi}\to0$ | a limit | the heavy mode's contributions | powers of $E/\mu_{\Xi}$ |
 | $\partial^{2}/m^{2}\to0$ | a limit | $Z(\rho)$, the kinetic field-dependence | $O(\partial^{2}/m^{2})$ |
 

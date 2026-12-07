@@ -33,11 +33,11 @@ invalidity. §9 states what all this forces in the naming. §10 is the checks.
 
 ## 1. The question, and the one-line answer
 
-One row of the note's table sends $h/2\pi$ to zero. The other sends a ratio of two lengths.
+One row of the note's table sends $\varepsilon_{\mathrm{cls}}$ to zero. The other sends a ratio of two lengths.
 
 | # | corner | the limit | what it removes |
 |---|---|---|---|
-| 1 | classical limit | $h/2\pi\to0$ | loops, running, anomalies, vacuum polarisation |
+| 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | loops, running, anomalies, vacuum polarisation |
 | 4 | short-wavelength limit | $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)\to0$ | interference between separated amplitudes |
 
 The endpoints agree, and that is the whole of the resemblance. Row 1's parameter is $\hbar$ itself, and its vanishing
@@ -745,7 +745,7 @@ construction.
 length, §2.3, and worse, it put $h$ where the small quantity belongs, which is how the corner came to be read as a
 limit on $\hbar$. The note now prints $\varepsilon_{\mathrm{ad}}\to0$ with $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)=h/(2\pi pL)$, and its
 prose in §4.4 reads "one radian of the phase's wavelength over the length on which the amplitude changes", with the
-sentence that $\hbar$ stays finite. Row 1 is the row that sends $\hbar$ to zero.
+sentence that $\hbar$ stays finite. Row 1 is the row that sends $\varepsilon_{\mathrm{cls}}$ to zero.
 
 **Row 1 cannot be called "the classical limit" while §4.4 calls row 4 "the best classical limit".** Both sentences
 cannot stand, and that one has gone: §4.4 now reads "the corner that gives the sharpest ray limit gives no quantum
@@ -760,7 +760,7 @@ row 1 in the coupling, and *less* quantum in the state.
 
 1. The parameter. $\varepsilon_{\mathrm{ad}}=\lambda_{\Phi}/(2\pi L)$ is dimensionless; $[h/(2\pi\partial S)]=\mathrm{m}$, which is
    why that writing is not used. §2.3.
-2. $\hbar$ is finite. $\varepsilon_{\mathrm{ad}}\to0$ at fixed $h$ by $L\to\infty$; row 1 is the row that sends $\hbar\to0$. §2.3.
+2. $\hbar$ is finite. $\varepsilon_{\mathrm{ad}}\to0$ at fixed $h$ by $L\to\infty$; row 1 is the row that sends $\varepsilon_{\mathrm{cls}}\to0$. §2.3.
 3. The curvature identity. $\left\lvert\partial^{2}S\right\rvert/\left\lvert\partial S\right\rvert=1/L$. §2.3.
 4. The numbers at the boundary. $\lambda_{\Phi}/(2\pi)=38.614\ \mathrm{pm}$ at $\beta=0.01$; $\varepsilon_{\mathrm{ad}}=1$ at
    $L=38.6\ \mathrm{pm}$. §2.4.

@@ -48,7 +48,7 @@ happens to the error bar as $\mu_{s}\to0$, and there is no such error bar to tra
 
 | # | corner | the small parameter | at $\mu_{s}=0$ | what becomes of the parameter |
 |---|---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | $h/2\pi$ | formula untouched, question made vacuous | $\mathrm{O}(16)$ is exact at tree, so the case's question is answered "yes" for the wrong reason — **§3** |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | $\varepsilon_{\mathrm{cls}}$ | formula untouched, question made vacuous | $\mathrm{O}(16)$ is exact at tree, so the case's question is answered "yes" for the wrong reason — **§3** |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ | one number instead of two | sixteen components share one mass, so the corner prints one value sixteen times — **§4** |
 | 2 | low-energy, $p/\Lambda\to0$ | $p/\Lambda$ | one relevant row survives | the surviving dimension-two operator is the $\mathrm{O}(16)$-invariant one — **§4** |
 | 3 | mean-field, $1/N\to0$ | $1/N$ | untouched | $N=4$ is the group's, and the group has not moved |
@@ -94,7 +94,7 @@ eight five per cent of nothing"**: there nothing had a classical value, and here
 
 **Why this corner is two articles and not three, while the massless-scalar corner was three.** There the origin
 article prints the *fact* that the dilatation is exact classically and anomalous at one loop, but not the corner's
-*conclusion* — that $h/2\pi\to0$ therefore deletes the case's only mechanism. The inference is the article, and it is
+*conclusion* — that $\varepsilon_{\mathrm{cls}}\to0$ therefore deletes the case's only mechanism. The inference is the article, and it is
 not printed anywhere. Here the origin article prints the fact *and* the nuance that goes with it ("not a symmetry of
 the model"), so the inference is printed too. **The rule is the same in both notes; the corpus's coverage is what
 differs.**
@@ -201,7 +201,7 @@ occurrence, corner 8 is *untouched*, and untouched has been read as "nothing to 
 
 | # | approximation | claims worth an article | # |
 |---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | (a) the two things that decide the split — the logarithm and $4g_{4}^{2}$ — do not exist at tree, so the corner cannot see what decides its own question; (b) one number, two objects: $\alpha_{4}/\pi$ is a genuine remainder on the spectrum and the entirety of the split. The tree's $\mathrm{O}(16)$ exactness is **withdrawn** as an article: the origin article already prints it | **2** |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | (a) the two things that decide the split — the logarithm and $4g_{4}^{2}$ — do not exist at tree, so the corner cannot see what decides its own question; (b) one number, two objects: $\alpha_{4}/\pi$ is a genuine remainder on the spectrum and the entirety of the split. The tree's $\mathrm{O}(16)$ exactness is **withdrawn** as an article: the origin article already prints it | **2** |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | the corner's output collapses from a two-valued function to a constant, with nothing absent: the deletion is visible as a degeneracy of the corner's own number | **1** |
 | 2 | low-energy, $p/\Lambda\to0$ | the surviving relevant operator is the $\mathrm{O}(16)$-invariant one, so the accidental symmetry is a property of the cut and not of the algebra — the count is shared with the massless-traceless case and cannot be the claim | **1** |
 | 3 | mean-field, $1/N\to0$ | nothing | **0** |

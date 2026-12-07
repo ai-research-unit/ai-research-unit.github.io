@@ -5,14 +5,14 @@
 
 ## Introduction
 
-**The question.** Send $h/2\pi\to0$ in the massless-traceless case. The corner removes the running, the one-loop
+**The question.** Send $\varepsilon_{\mathrm{cls}}\to0$ in the massless-traceless case. The corner removes the running, the one-loop
 potential and the trace anomaly, and it changes no row of the density. What is left, and is what is left still this
 category's model?
 
 **The answer.**
 
 $$
-\boxed{\;\text{at }h/2\pi\to0:\quad \Xi=0,\quad 15\ \text{at }k^{2}=0,\quad 1\ \text{at }k^{2}+4\mu_{s}=0,\quad \text{and no }\phi_{*},\ \text{no orbit},\ \text{no condensate.}\;}
+\boxed{\;\text{at }\varepsilon_{\mathrm{cls}}\to0:\quad \Xi=0,\quad 15\ \text{at }k^{2}=0,\quad 1\ \text{at }k^{2}+4\mu_{s}=0,\quad \text{and no }\phi_{*},\ \text{no orbit},\ \text{no condensate.}\;}
 $$
 
 **The claim.** The classical limit leaves a consistent model — the symmetric vacuum, fifteen massless scalars and one
@@ -34,11 +34,11 @@ number this corner prints into its new role.
 ## What the Corner Removes
 
 **The removal is not a deletion.** A loop is a correction to a coefficient and not a term of the density, so
-$h/2\pi\to0$ leaves eleven rows, seven types and ten constants, exactly as the one-loop theory does. The
+$\varepsilon_{\mathrm{cls}}\to0$ leaves eleven rows, seven types and ten constants, exactly as the one-loop theory does. The
 massless-traceless case has already spent its one deletion on row $4$; the classical corner spends nothing. That is
 why its ledger is trivial to state and its content is not.
 
-| object | at one loop | at $h/2\pi\to0$ |
+| object | at one loop | at $\varepsilon_{\mathrm{cls}}\to0$ |
 |---|---|---|
 | the running of $g_{4}$ with $b_{0}=34/3$ | present | absent |
 | the potential on $\phi^{4}\ln(\phi^{2}/\mu^{2})$ | present | absent |
@@ -176,7 +176,7 @@ $h/2\pi$ itself, and the corner does not make it small: it sets it to zero and r
 
 | corner | its parameter | what happens to the parameter here |
 |---|---|---|
-| classical | $h/2\pi$ | set to zero: a class of diagrams removed |
+| classical | $\varepsilon_{\mathrm{cls}}$ | set to zero: a class of diagrams removed |
 | short-wavelength | $\bar\lambda_{C}/\lambda$ | undefined on the fifteen |
 | low-energy | $p/\Lambda$ | untouched: the ledger is unchanged |
 | mean-field | $1/N$ | untouched: $N=4$ |

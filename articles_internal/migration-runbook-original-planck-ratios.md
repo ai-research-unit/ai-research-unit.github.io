@@ -20,14 +20,23 @@ number; see the seventeenth-session block for the switch and its cost.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 729 |
-| pairs failing | 315 — 43 on a unit shape alone, 112 on a unit shape and the constant of action, 160 on the constant of action alone, 0 on the sentence alone |
-| internal files clean | 86 |
-| internal files failing | 51 — 18 on a unit shape alone, 15 on a unit shape and the constant of action, 18 on the constant of action alone, 0 on the sentence alone |
-| files failing | 625 — 574 physics (two of them the sentence alone), 51 internal |
-| the constant of action, files / occurrences | 481 $\hbar$ + 129 $h$ / 2 705 + 568 |
+| pairs clean | 736 |
+| pairs failing | 308 — 57 on a unit shape alone, 99 on a unit shape and the constant of action, 152 on the constant of action alone, 0 on the sentence alone |
+| internal files clean | 87 |
+| internal files failing | 50 — 19 on a unit shape alone, 14 on a unit shape and the constant of action, 16 on the constant of action alone, 1 on the sentence alone |
+| files failing | 606 — 556 physics, 50 internal |
+| the constant of action, files / occurrences | 437 $\hbar$ + 129 $h$ / 2 442 + 568 |
 
-**Remeasured, 2026-12-06, before this session's edits** — the table above now reads 315 failing / 729 clean pairs and 625 failing files, not 320 / 724 / 632. No pair was edited between the two counts: the five pairs committed in the previous session had already moved the failing set and the table was not re-derived after them. The three pairs this session's $c$-pass touches (`the-darwin-lagrangian…`, `forty-six-of-sixty-two…`, `the-non-relativistic-limit…`) were **already sweep-clean** and sit inside the 729 — they are §*F*'s case exactly, because neither instrument reads a $c$.
+**Measured after the $\varepsilon_{\mathrm{cls}}$ propagation, 2026-12-06.** One hundred and thirty-three files
+edited, no pair accepted, and the numbers move only where the classical-limit writing was: failing files 625 → **606**,
+failing pairs 315 → **308**, the constant of action 2 705 → **2 442** occurrences, the unit shapes unchanged at
+4 909 + 738, internal 51 → **50** failing and 86 → **87** clean, sentence-bearing files 221 → **223**. Four hundred and
+forty-two sites of `$h/2\pi\to0$`, `$\hbar\to0$`, `$h\to0$` and their `=0` forms became
+$\varepsilon_{\mathrm{cls}}\to0$ (§*A Limit Is a Ratio*). Because $\hbar$ is one of the shapes the sweep counts,
+removing a limit site moves pairs between classes — A 43 → **57**, B 112 → **99**, C 160 → **152** — and one internal
+note now fails on the sentence alone, its only candidate number being the dimensionless weight $9.0\times10^{-48}$.
+
+**Remeasured before the $\varepsilon_{\mathrm{cls}}$ pass** — at that point the table read 315 failing / 729 clean pairs and 625 failing files, not 320 / 724 / 632. No pair was edited between the two counts: the five pairs committed in the previous session had already moved the failing set and the table was not re-derived after them. The three pairs this session's $c$-pass touches (`the-darwin-lagrangian…`, `forty-six-of-sixty-two…`, `the-non-relativistic-limit…`) were **already sweep-clean** and sit inside the 729 — they are §*F*'s case exactly, because neither instrument reads a $c$.
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
 Failing files 802 → **783**, failing pairs 404 → **391**, class A 141 → **127** pairs, 3399 → **3364** unit numbers.
@@ -780,13 +789,17 @@ difference is pages whose only $h$ is $\hbar$'s own numerator.
 | $\frac{h}{2\pi}\to\frac{1}{2\pi}$ | $\hbar$ is a number now | the same page's $\omega$ entry |
 | $hc\to1$ | $h=c=1$ | the exponent that loses its denominator |
 | $h\nu\to\nu$, $hf\to f$ | $E=h\nu$ | the energy entry, unchanged |
-| a limit $h/2\pi\to0$ | **write the limit in words** | the sentence that follows it |
+| a limit $h/2\pi\to0$ | $\varepsilon_{\mathrm{cls}}\equiv\frac{h/(2\pi)}{S}\to0$ | the page's own definition of the action it divides by |
+| a sentence that *varies the constant* | **write it in words** — "vary the constant down" | no letter is sent to zero, because $\hbar=1/(2\pi)$ is a value |
 
-**A limit in $\hbar$ is not a value, and this is the one substitution that is not arithmetic.** "It exists at
+**A limit is a ratio and not a value, and this is the one substitution that is not arithmetic.** "It exists at
 $h/2\pi=0$" is a classical limit written as a value of the constant; with $\hbar=1/(2\pi)$ the constant cannot be varied,
-so the statement becomes "it is what survives in the classical limit". The same holds for every semiclassical "$\hbar\to0$"
-in the corpus: **the letter is a bookkeeping device there and a number everywhere else**, and a bookkeeping device that has
-been given a value stops bookkeeping.
+so the statement becomes "it exists as $\varepsilon_{\mathrm{cls}}\to0$", where
+$\varepsilon_{\mathrm{cls}}=(h/2\pi)/S=\lambda_m/(2\pi L)$ is the action in units of the quantum, or the wavelength in
+units of the length (§*A Limit Is a Ratio*). The same holds for every semiclassical "$\hbar\to0$" in the corpus: **the
+letter is a bookkeeping device in the limit and a value everywhere else**, and what the limit varies is the quotient, not
+the constant. Where the sentence is about varying the constant — the algebra carrying no $\frac{h}{2\pi}$ to spend, a
+mass diverging as the constant falls — the letter is not a limit at all and the sentence is rewritten in words.
 
 **Scale names are not units, and a scale name stays.** The per-unit symbols are the lowercase ones —
 $\ell_P$, $l_P$, $t_P$, $m_P$, $E_P$, $T_P$, $p_P$, $q_P$, $F_P$, $A_P$, and the capitalised $S_{\mathrm{P}}$,
@@ -804,6 +817,43 @@ not measuring a length. Two consequences, both measured:
   is excluded explicitly in `SYMBOL`; the exclusion is a rule, not a convenience.
 
 **Their numeric values in SI go the same way.** $c=299\,792\,458\ \mathrm{m\,s^{-1}}$ becomes $c=1$, not $2.998\times10^{8}$ and not $1$ with the unit left standing.
+
+## A Limit Is a Ratio: $\varepsilon_{\mathrm{cls}}$
+
+**The corner the constant names is one ratio, read on three objects.** $\varepsilon_{\mathrm{cls}}=(h/2\pi)/S$ is the
+action in units of the quantum; read on a wavelength it is $\lambda_m/(2\pi L)$, the wavelength in units of the length;
+read on a phase it is the phase's own angle per radian. Every page that used to print $h/2\pi\to0$, $\hbar\to0$ or
+$h\to0$ for this corner now prints $\varepsilon_{\mathrm{cls}}\to0$, and the value of the constant stays $1/(2\pi)$
+where it is spent (§*C*).
+
+**The rewrite, measured.** Four hundred and forty-two sites in one hundred and thirty-three files — the two menus and
+this note included:
+
+| written before | written now | sites |
+|---|---|---|
+| $h/2\pi\to0$, $h/2\pi=0$, $\frac{h}{2\pi}\to0$, $\frac{h}{2\pi}=0$ | $\varepsilon_{\mathrm{cls}}\to0$, $\varepsilon_{\mathrm{cls}}=0$ | 237 |
+| $\hbar\to0$, $\hbar=0$ | $\varepsilon_{\mathrm{cls}}\to0$, $\varepsilon_{\mathrm{cls}}=0$ | 11 |
+| $h\to0$, $h\to0^{+}$ | $\varepsilon_{\mathrm{cls}}\to0$ | 120 |
+| $\lim_{h\to0}$, $\big|_{h\to0}$ | $\lim_{\varepsilon_{\mathrm{cls}}\to0}$, $\big|_{\varepsilon_{\mathrm{cls}}\to0}$ | 5 |
+| a table cell naming the coordinate "$h/2\pi$" | $\varepsilon_{\mathrm{cls}}$ | 21 |
+| "sends $h/2\pi$ to zero", "the coordinate is $\hbar$", "Case $2$ is written $h\to0$" | "sends $\varepsilon_{\mathrm{cls}}$ to zero", or the sentence in words | 48 |
+
+**Four things stay, and each is a rule.** (1) **A value is not a limit.** $\hbar=1/(2\pi)$ printed where it is spent —
+a commutator's prefactor, an energy's $\frac{h}{4\pi}\omega$, the spin quantum — is class C's work and keeps its number.
+(2) **A field is not the constant.** The informational sector's $h\to0_{\pm}$ in
+[the-informational-sector](../articles_physics/the-informational-sector-a-scalar-field-on-the-boundary-and-what-it-can-carry.html)
+is a component of a field, and it is the one `h→0` left in the physics corpus. (3) **A quotation is not a use.** Where the
+page reports what another text writes — "Case $2$ is written as the constant sent to zero throughout the section, and this
+corpus cannot perform that operation" — the notation is given in words, so that the sentence's own argument survives.
+(4) **A name is not a number.** $\varepsilon_{\mathrm{cls}}$ is an index, not a fourth independent corner; the
+[four-corners article](../articles_physics/four-corners-on-four-coordinates-the-only-category-without-a-composite.html)
+prints it as the first coordinate and says the first and the third read one parameter.
+
+**The check, one line.** `grep -rcE 'h/2\\pi\\to0|h/2\\pi=0|\\hbar\\to0|\\hbar=0'` over the two physics trees
+returns zero on every line, and over `articles_internal/` it returns the runbook's own quotes. `h\to0` returns one hit,
+the informational field above. The sweep cannot enforce this rule — $\varepsilon_{\mathrm{cls}}$ is not a unit and not an
+$\hbar$ — which is why the classes moved when the sites went: the instrument saw the old writing as a value of the
+constant and does not see the new one at all.
 
 ## The Four Deletions
 
@@ -1024,6 +1074,7 @@ The sweep is only worth the gate if it is quiet on finished files and loud on br
 
 - No $\mathrm{...}$ unit token, no bare unit after math, no hybrid unit, no unit word, no unit in a header, caption or section heading.
 - No $\hbar$, and no $h/2\pi$ left unfolded: $\hbar$ reads $1/2\pi$ where it stands alone, and the turn is cancelled where it is printed beside one.
+- No limit written as a value of the constant: the classical limit is $\varepsilon_{\mathrm{cls}}\to0$, and a sentence that varies the constant is written in words (§*A Limit Is a Ratio*).
 - No per-unit symbol in a display: no $l_P$, $t_P$, $m_P$, $E_P$, $T_P$, $q_P$, $p_P$, $F_P$, $A_P$.
 - No quotient over a Planck unit: no $m/m_P$, $E/E_P$, $r/l_P$, $Q/Q_P$.
 - Every quantity is a number; every rewritten display dimensions on both sides.
@@ -1069,18 +1120,18 @@ only, its $c$-pass still open, so the instrument calls it clean and the count do
 
 | class | pairs | files | numbers left | action constant left ($\hbar$ + $h$) |
 |---|---|---|---|---|
-| **A.** physics, a unit shape, no action constant | 46 | 91 | 2408 | 0 |
-| **B.** physics, a unit shape and the action constant | 112 | 216 | 1902 | 1297 |
-| **C.** physics, the action constant only | 162 | 274 | 0 | 1716 |
+| **A.** physics, a unit shape, no action constant | 57 | 111 | 2655 | 0 |
+| **B.** physics, a unit shape and the action constant | 99 | 191 | 1664 | 1255 |
+| **C.** physics, the action constant only | 152 | 254 | 0 | 1538 |
 | **S.** physics, the sentence alone | 0 | 0 | 0 | 0 |
-| **review only**, false positives read and dismissed | 21 | 42 | 0 | 0 |
-| **D1.** internal, a unit shape, no action constant | — | 18 | 337 | 0 |
-| **D2.** internal, a unit shape and the action constant | — | 15 | 366 | 138 |
-| **D3.** internal, the action constant only | — | 18 | 0 | 122 |
-| **S.** internal, the sentence alone | — | 0 | 0 | 0 |
-| clean | 724 | 1507 | — | — |
-| clean internal | — | 86 | — | — |
-| **total** | **1044** | **2225** | **4310** | **3273** |
+| **review only**, false positives read and dismissed | 41 | 82 | 0 | 0 |
+| **D1.** internal, a unit shape, no action constant | — | 19 | 357 | 0 |
+| **D2.** internal, a unit shape and the action constant | — | 14 | 374 | 108 |
+| **D3.** internal, the action constant only | — | 16 | 0 | 109 |
+| **S.** internal, the sentence alone | — | 1 | 0 | 0 |
+| clean | 736 | 1532 | — | — |
+| clean internal | — | 87 | — | — |
+| **total** | **1044** | **2225** | **5050** | **3010** |
 
 **Where the queue stands after the twenty-first session.** Class A is 46 pairs and 2 408 units, unchanged: the two pairs
 edited in the session were a B and a clean one. Its head is the 41+ band, which begins at
@@ -1089,13 +1140,25 @@ the 16–40 band is nineteen pairs from 28. **The 21–25 range is empty**, and 
 §*H* item 5. Class B (112 pairs, 1 902 units and 1 297 action constants) and class C (162 pairs, 1 716 action constants)
 have not been touched, and the internal corpus is at 51.
 
-**Read the table as two independent queues that share one rule.** Physics: 320 failing pairs, 581 failing files.
-Internal: 51 failing files out of 137. Together 632 failing files, 4 310 unit shapes and 3 273 action constants to remove.
+**Read the table as two independent queues that share one rule.** Physics: 308 failing pairs, 556 failing files.
+Internal: 50 failing files out of 137. Together 606 failing files, 5 050 unit shapes and 3 010 action constants to remove.
+**The class split is the $\varepsilon_{\mathrm{cls}}$ pass, not new work**: a pair whose only action constant was the
+classical-limit writing has no constant left to remove and has moved from B or C into A or into the clean count.
 (The review row counts the pairs and files that pass: 19 files, all physics, and it is not work. Its pairs are
 inside the 714 clean pairs, not additional to them. The clean row counts *files good*, 1487, which is not twice the
 clean pairs: 59 files are clean inside a pair whose other file still fails, and that is why 2×714 does not reach it.
 **One of the 714 is not migrated**: `forty-six-of-sixty-two-why-v-over-c-has-nothing-to-slow-down` passes the sweep
 with twenty-three $c$s in it, which is §*F*'s lesson stated as a number — a page can be clean and not be done.)
+**The $\varepsilon_{\mathrm{cls}}$ pass leaves four things open, and none of them is a unit.** (1) **$v/c$ is $v$**:
+with $c=1$ the quotient prints a division by one, so `$v/c$` in prose, tables and headings is `$v$`, and `$(v/c)^{2}$` is
+$v^{2}$. 518 sites in 151 files still print it; the three pairs the sixth session touched are done, and the sweep cannot
+see the rest because `AUX = {"c"}` makes $c$ invisible (§*F*). (2) **The values**: $\hbar=1/(2\pi)$ where it is spent,
+152 pairs, class C. (3) **One field**: $h\to0_{\pm}$ in the informational sector, which names a component and not the
+constant. (4) **One decision**: `approximations-of-the-primordial-massless-scalar-case` now fails on the sentence alone,
+its only candidate being the dimensionless weight $e^{-2\pi/\alpha_4}=9.0\times10^{-48}$; its six sibling notes are in
+the same state behind their own $\hbar$ work. Either the instrument stops reading a dimensionless weight as a Planck
+number, or the note takes a sentence that nothing in it calls for.
+
 **No further class exists; there is no exemption list and no blocked set** — a page whose subject is a constant is an
 A, B or C pair (§*E*) and is converted, because the constants are $1$.
 
@@ -1104,7 +1167,7 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 46 pairs, and the 16–40 band is the head
+### A. Physics, a unit shape and no $\hbar$ — 57 pairs, and the 16–40 band is the head
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
@@ -1134,14 +1197,14 @@ phenomenology series — running couplings, hadron structure, the Landau pole, t
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
 band counts the occurrences, not the difficulty.
 
-### B. Physics, a unit shape and $\hbar$ — 116 pairs, order inside the pair
+### B. Physics, a unit shape and $\hbar$ — 99 pairs, order inside the pair
 
 **$\hbar$ first, then the units, then the sentence.** The $\hbar$ pass rewrites displays, and the sentence must land at
 the first number of Planck units, which the rewrite can move; placing it first means moving it twice. Bands: 15 / 26 /
 36 / 26 / 12 over 1, 2–5, 6–15, 16–40, 41+ units. Fifteen single-unit pairs are the cheapest entry into this class,
 and they are the queue's next visible step after class A.
 
-### C. Physics, $\hbar$ only — 148 pairs, 1345 occurrences
+### C. Physics, $\hbar$ only — 152 pairs, 1 538 occurrences
 
 **Nothing is undecided here.** The convention is in §*The Five Replacements*: $h=1$, so $\hbar=1/2\pi$ printed and never
 $1$; $2\pi\hbar\to1$; $\hbar c\to1/(2\pi)$; $\hbar/2\to1/(4\pi)$. What remains is that it has not been applied to a
@@ -1155,7 +1218,7 @@ $\hbar$, a $2\pi\hbar$ that must fold, an $\hbar/2$, and an $\hbar c$.
 becomes $1$, and the $2\pi$ must not survive as $2\pi\cdot1/(2\pi)$. A blind substitution leaves a display that is
 arithmetically right and unreadable.
 
-### D. The internal articles — 54 failing files, no pairs, never counted before
+### D. The internal articles — 50 failing files, no pairs, never counted before
 
 **Nine are done**, one file per commit, and they set the pattern for the rest: a $\mathrm{J}$ bound, a radian, a
 $\mathrm{kg}$ mass, an $\mathrm{eV}$ energy, and five $\hbar$ sites written out as $\frac{h}{2\pi}$. The radian is
@@ -1198,8 +1261,8 @@ dangerous one, see §*Corrections*.
 it is the place to test any bulk method before applying it to the twenty others.
 
 The task names "the physics **and internal** articles corpus", and `articles_internal/` is in the sweep's scope
-(`**/*.md`, minus `archives/`, `audits/`, `migration-reports/`). It has **137 files, 54 failing**, 735 unit shapes,
-236 $\hbar$ and no sentence-only file; those numbers are inside the `--all` totals and
+(`**/*.md`, minus `archives/`, `audits/`, `migration-reports/`). It has **137 files, 50 failing**, 731 unit shapes,
+217 $\hbar$ and one sentence-only file; those numbers are inside the `--all` totals and
 outside the pair counts, which is why a pair-only report says "360 failing" while the sweep says 719 failing files.
 
 **No file here has a `_simplified` mirror**, so there is no pair to keep in step: **one file per commit**, and the
@@ -1208,10 +1271,10 @@ sentence — placed once, at the first number of Planck units, and absent if the
 
 | | files | numbers | $\hbar$ |
 |---|---|---|---|
-| D1. a unit shape, no $\hbar$ | 21 | 360 | 0 |
-| D2. a unit shape and $\hbar$ | 15 | 378 | 129 |
-| D3. $\hbar$ only | 18 | 0 | 107 |
-| S. the sentence alone | 0 | 0 | 0 |
+| D1. a unit shape, no $\hbar$ | 19 | 357 | 0 |
+| D2. a unit shape and $\hbar$ | 14 | 374 | 108 |
+| D3. $\hbar$ only | 16 | 0 | 109 |
+| S. the sentence alone | 1 | 0 | 0 |
 
 **Start with D3**: eighteen files, 107 occurrences, the rule already written — the cheapest work in the corpus and the
 right rehearsal for C. Then D1, then D2 ($\hbar$ first, as in B). The three largest are
@@ -1388,6 +1451,10 @@ None of these changes a rule. Each is a count or a label that the corpus contrad
 | "an equation that keeps $c$ has not been migrated" | true of the *anchor*, not of a letter that names a material speed. `the-lorentz-force-in-biquaternion-form` prints $c=1/\sqrt{\epsilon\mu}$ for a medium and $c_0=1/\sqrt{\epsilon_0\mu_0}$ for vacuum in two rows of its own table; deleting $c$ would assert $\epsilon\mu=1$ for every medium, which is the claim its density section exists to make. The constants deleted there are $c_0$, $\epsilon_0$, $\mu_0$; the letters stay. **The rule as written is too broad; the correct form is "delete $c$ where $c$ is the vacuum anchor".** |
 | the same letter can serve both speeds | it should not, and on that page it does: $c$ also sits inside $\gamma=1/\sqrt{1-\vec v^2/c^2}$, where special relativity wants the vacuum speed. Under the page's own convention the two coincide in vacuum and differ in a medium. The migration left it; a future reader should treat the $\gamma$ formulas as vacuum statements. |
 | a page's claim survives a unit deletion untouched | three pages needed the claim rewritten, not just the number: `the-newtonian-limit-closing-the-chain` ("it is what makes the chain end at the measured $G$" — with $G=1$ there is no measured $G$, so it ends at the measured potential), `the-lagrangian-and-the-nonlinear-sigma-model` ("real and dimensionful … $f^2$ has dimension of mass squared" → "real, the square of a mass"), and `the-subtraction-and-the-nineteen-parameters` (a count). **The read is for words that assert dimensionfulness or measurement, not only for units.** |
+| the classical limit is "$h/2\pi\to0$" | it is $\varepsilon_{\mathrm{cls}}\to0$: $\hbar=1/(2\pi)$ is a value and cannot be varied, so the limit is on the quotient $(h/2\pi)/S$. 442 sites in 133 files rewritten; §*A Limit Is a Ratio* |
+| the $\varepsilon_{\mathrm{cls}}$ campaign of `30a036506` is in the corpus | it was reverted. `fd00a73b3` ("Restore the physics corpus to its pre-migration state, keep two articles") set `articles_physics/` and `articles_physics_simplified/` back to `4e16d6a4e` and took 540 files with it, the $\varepsilon_{\mathrm{cls}}$ sites included; the survivors were five sites in `articles_internal/approximation-Quantum-Chromodynamics.md`. Re-applied here to 133 files, and the count of `h/2\pi\to0`, `h/2\pi=0`, `\hbar\to0`, `\hbar=0` in the physics trees is now **zero** |
+| `v/c` is a legal quotient when the sweep passes | it is not: $c=1$, so the quotient prints a division by one and $v$ **is** $\beta$. `AUX = {"c"}` in `migration_sweep.py` makes $c$ invisible, so 44 clean pages that print $v/c$ are clean because the instrument is blind. The "184 sites in 44 clean pages" argument for keeping it was circular. 518 sites in 151 files remain |
+| the sweep can check the corner once it is written as $\varepsilon_{\mathrm{cls}}$ | it cannot. The old writing was read as a value of the constant and failed class B or C; the new one is neither a unit nor an $\hbar$, so the check is the one-line grep in §*A Limit Is a Ratio*, and the pair classes move as the sites go |
 | the sentence is placed once per pair | once per **file that has a number**. `the-one-loop-coefficient-of-the-case-with-no-force`'s mirror carried no number before the edit and carried $5.56\times10^{-19}$ after it, so the edit created the trigger and the mirror needed its own sentence. The reverse case (mirror has no number, article does) is `the-thermodynamics-of-the-massless-scalar-case`. |
 | the mixed-scheme review is a defect | it is a heuristic: a Planck number next to small integers fires it. `the-eight-weyl-fields-above-m-c`'s mirror fires on "$g_*=44$; the electron mass $1.67\times10^{-23}$", where the neighbours are counts of states. Review hits are read and dismissed one at a time, and the dismissal is written in the report. |
 | **every prefix of $\mathrm{eV}$ is one decade step** | it is three. $\mathrm{eV}$ is $3.267\,634\times10^{-29}$, $\mathrm{keV}$ $10^{-26}$, $\mathrm{MeV}$ $10^{-23}$, $\mathrm{GeV}$ $10^{-20}$; the note's table lists only $\mathrm{GeV}$ and $\mathrm{TeV}$, and a run at $\mathrm{eV}$ written as $\mathrm{MeV}$ costs $10^{9}$. `structure-so-n-over-the-reals-in-physics` was first written $-4.44\times10^{-19}$ for $13.6\ \mathrm{eV}$ and is now $-4.44\times10^{-28}$; the joules cross-check ($13.6\ \mathrm{eV}=2.179\times10^{-18}\ \mathrm{J}$, $1\ \mathrm{J}=2.039\,497\times10^{-10}$) is what caught it, and every $\mathrm{eV}$-family conversion now carries that check in its report. |

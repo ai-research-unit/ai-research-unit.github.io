@@ -43,7 +43,7 @@ connection's sector — and anything built from the traceless part alone, becaus
 
 | # | limit | parameter | at $y'=0$ | which mechanism |
 |---|---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | $h/2\pi$ | unchanged | none: the remainder is $\alpha_{4}/\pi$ and the scalar's $9\lambda_{1}^{2}$, and neither holds a Yukawa |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | $\varepsilon_{\mathrm{cls}}$ | unchanged | none: the remainder is $\alpha_{4}/\pi$ and the scalar's $9\lambda_{1}^{2}$, and neither holds a Yukawa |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | $\varepsilon_{\mathrm{ad}}$ | unchanged | none: the ratio lives on the scalars |
 | 3 | low-energy, $p/\Lambda\to0$ | $p/\Lambda$ | unchanged | none: the cut is the premise, and the row is inside the eleven, not above them |
 | 4 | mean-field, $1/N\to0$ | $1/N$ | unchanged | none: $N=4$ is the group's |

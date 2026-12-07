@@ -17,7 +17,7 @@ Two statements and a substitution. The equation of state survives the non-quantu
 
 **The article's thesis.** The band is exact in its mechanics and empty in its statistics, and the substitution is precise: where the quantised band counts three polarisations, this one has a constraint and a longitudinal mode that is a functional of the transverse one.
 
-**The scope.** The Proca field with $h\to0$: four components, a primary constraint, the longitudinal mode determined. **No occupation numbers, no Fock space.**
+**The scope.** The Proca field with $\varepsilon_{\mathrm{cls}}\to0$: four components, a primary constraint, the longitudinal mode determined. **No occupation numbers, no Fock space.**
 
 **Position.** First of the three relativistic non-quantum thermal articles, all of which have fluid slots.
 

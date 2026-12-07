@@ -166,7 +166,7 @@ Standard Model could keep them apart only because it could not name $\Lambda$.
 | 6 | strong coupling | $1/\alpha_s\to0$ | 0 | none: the series is deleted |
 
 **The excess is one, and the test is the Standard Model's.** Two limits commute if a further order in the same
-coordinate restores what the wrong order lost. Send $h\to0$ first and the classical colour vector precesses; send
+coordinate restores what the wrong order lost. Send $\varepsilon_{\mathrm{cls}}\to0$ first and the classical colour vector precesses; send
 $v/c\to0$ first and a Galilean colour charge does not. Can a further order restore the precession? No: a Galilean
 boost is exact at every order in $v/c$, so no higher term brings back a frame that turns. That is an irrecoverable
 deficit, and it makes two corners out of two coordinates.
@@ -344,7 +344,7 @@ one theory.
 
 | # | corner | coordinate | endpoint | deleted or corrected | the number | articles |
 |---|---|---|---|---|---|---|
-| 1 | classical limit | $h/2\pi$ | 0 | every loop correction; the dimension-six tower | $\alpha_s/\pi=3.75\times10^{-2}$ | 6 |
+| 1 | classical limit | $\varepsilon_{\mathrm{cls}}$ | 0 | every loop correction; the dimension-six tower | $\alpha_s/\pi=3.75\times10^{-2}$ | 6 |
 | 2 | non-relativistic | $v/c$ | 0 | pairs, the small component, the magnetic exchange | $v^2=0.25$, $0.1$ | 6 |
 | 3 | classical non-relativistic | $\varepsilon_{\mathrm{cls}}$ then $v/c$ | $(0,0)$ | radiation, induction, the dynamical colour field | $\tfrac12$ exact, times a Casimir | 6 |
 | 4 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | 0 | interference and the longitudinal exchange | $\alpha_s\ln(1/x)$ | 5 |

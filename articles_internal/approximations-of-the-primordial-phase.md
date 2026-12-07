@@ -47,7 +47,7 @@ Five limits exist. Four are ordinary truncations; the fifth runs the other way.
 
 | limit | small parameter | what it discards |
 |---|---|---|
-| classical limit | h/2π → 0 | the running, the one-loop potential, the trace anomaly |
+| classical limit | ε_cls → 0 | the running, the one-loop potential, the trace anomaly |
 | short-wavelength limit | ε_ad → 0 | the amplitude's second derivative, and with it interference |
 | low-energy limit | p/Λ → 0 | every operator above dimension four |
 | mean-field limit | 1/N → 0 | the quantum potential, and with it the discrete spectrum |
@@ -240,7 +240,7 @@ the fluid's gradient expansion is "nowhere above M_VR": the fluid's variables ar
 distribution function to expand. The **critical** limit needs 4-d, and the dimension is four, so its endpoint is the
 massless-scalar case. The **de-gauging ray** needs g₄→0 at fixed g₄v, and there is no scale to hold, so it
 degenerates to the force-free case. The **electromagnetic projection** needs α₁/α₂, and one simple group has no
-proper ideal. **Classical relativity** is not a separate corner: the corpus uses that name for the h/2π→0 corner,
+proper ideal. **Classical relativity** is not a separate corner: the corpus uses that name for the ε_cls→0 corner,
 which is §2's first row, and it carries no metric. **Thomas–Fermi** needs a many-fermion limit, and eight Weyl fields is
 not one. **Large N_f** needs 1/N_f, and N_f=4 Dirac fields, eight Weyl, is fixed by the algebra. The
 **non-relativistic** limit on a population is §5, refused on three counts.
@@ -310,7 +310,7 @@ small-angle fine-tuning questions does not arise.
 
 | # | corner | the limit | endpoint | a property of | discarded | what it can state |
 |---|---|---|---|---|---|---|
-| 1 | classical limit | h/2π → 0 | 0 | a solution's loops | running, one-loop potential, anomaly | α₄/π: 1.85% to 0.43% |
+| 1 | classical limit | ε_cls → 0 | 0 | a solution's loops | running, one-loop potential, anomaly | α₄/π: 1.85% to 0.43% |
 | 2 | short-wavelength limit | ε_ad → 0 | 0 | a solution's variation | the amplitude's second derivative | ε_ad², with ε_ad = 1/(γβ) |
 | 3 | low-energy limit | p/Λ → 0 | 0 | a process's momentum | operators above dimension four | (E/Λ)², Λ unnamed |
 | 4 | mean-field limit | 1/N → 0 | 0 | the group, N = 4 | the quantum potential | 1/N = 25%, a warning |
@@ -384,7 +384,7 @@ limit inside which its single computed quantum number is exact.
 
 | # | limit | what it prints | a category of its own | the kind of meaning |
 |---|---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | $\alpha_4/\pi$: $1.85\%$ at $M_X$, $0.43\%$ at $M_P$ | *Tree Level*, five | an error bar on a borrowed number |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | $\alpha_4/\pi$: $1.85\%$ at $M_X$, $0.43\%$ at $M_P$ | *Tree Level*, five | an error bar on a borrowed number |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | $\varepsilon_{\mathrm{ad}}=1/(\gamma\beta)$ on the scalars | *WKB and Eikonal*, five | a name for another coordinate's number |
 | 3 | low-energy, $p/\Lambda\to0$ | $(E/\Lambda)^2=3.6\times10^{-28}$, unpaid | *Derivative Cut*, five | the premise of the display, written |
 | 4 | mean-field, $1/N\to0$ | $25\%$ and $6.25\%$ | *Mean Field*, five | a warning, written |

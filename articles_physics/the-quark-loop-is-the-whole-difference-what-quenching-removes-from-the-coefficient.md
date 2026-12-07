@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 1, the classical limit, coordinate $h/2\pi\to0$. The corner deletes all loops. The case called
+**The corner.** Corner 1, the classical limit, coordinate $\varepsilon_{\mathrm{cls}}\to0$. The corner deletes all loops. The case called
 quenching deletes a subset of them: it sets the fermion determinant to one and keeps the valence quark lines. The
 two deletions overlap, and the overlap is the whole of this article.
 

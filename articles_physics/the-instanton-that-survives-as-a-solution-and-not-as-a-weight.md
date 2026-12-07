@@ -6,7 +6,7 @@
 ## Introduction
 
 **The question.** The case's one non-perturbative object is the $\mathrm{SU}(4)$ instanton. What does the classical
-limit $h/2\pi\to0$ do to it: does it vanish with the loops, or does it survive with the solutions?
+limit $\varepsilon_{\mathrm{cls}}\to0$ do to it: does it vanish with the loops, or does it survive with the solutions?
 
 **The answer.**
 
@@ -16,7 +16,7 @@ $$
 $$
 
 **The claim.** A saddle point contributes to a path integral with weight $e^{-S/\hbar}$, and the exponent diverges as
-$h/2\pi\to0$. So the instanton **survives as a configuration and vanishes as a contribution**, and the two
+$\varepsilon_{\mathrm{cls}}\to0$. So the instanton **survives as a configuration and vanishes as a contribution**, and the two
 statements are not in tension: they are the two halves of one object's fate. The corner's removal of the instanton's
 physics and its removal of the pole are removals of *different kinds*. The pole disappears because there are no
 loops; the weight disappears because the loop count is the exponent. A reader who says "the classical corner keeps
@@ -49,7 +49,7 @@ parameter.
 exponent $S/\hbar$ does, and it is the only place the loop-counting parameter enters the leading weight. That
 asymmetry is the whole article: the corner can touch one factor and not the other.
 
-**The limit.** As $h/2\pi\to0$ at fixed $S>0$, the exponent diverges and the exponential tends to zero faster than any
+**The limit.** As $\varepsilon_{\mathrm{cls}}\to0$ at fixed $S>0$, the exponent diverges and the exponential tends to zero faster than any
 power. The Gaussian width about the saddle shrinks, the configuration remains a configuration, and its contribution
 to every sum over sectors tends to zero.
 
@@ -60,7 +60,7 @@ rescaling of one.
 
 ## Two Removals of Different Kinds
 
-**The pole.** The Landau pole is where $1/g_{4}^{2}(\mu)$, a one-loop expression, crosses zero. At $h/2\pi\to0$ there
+**The pole.** The Landau pole is where $1/g_{4}^{2}(\mu)$, a one-loop expression, crosses zero. At $\varepsilon_{\mathrm{cls}}\to0$ there
 is no one-loop expression to cross, so the pole is absent. It is absent because a coefficient's logarithm is absent.
 
 **The weight.** The weight is absent because the exponent is $1/\hbar$. It is not a coefficient at all: it is the
@@ -109,7 +109,7 @@ representation count and not a dynamical statement: it holds at any coupling, so
 modulus, so each is a phase and not a weight: the corner's $e^{-S/\hbar}$ argument does not apply to it. The theta
 vacuum survives as a sum of phases even though every tunnelling amplitude between its sectors has gone.
 
-| quantity | depends on $h/2\pi$? | at $h/2\pi\to0$ |
+| quantity | depends on $h/2\pi$? | at $\varepsilon_{\mathrm{cls}}\to0$ |
 | --- | --- | --- |
 | the configuration | no | survives |
 | $S=8\pi^{2}/g_{4}^{2}$ | no | survives |
@@ -134,7 +134,7 @@ removes the pole: the exponent $b_{0}$ is a one-loop coefficient. So the corner'
 removal but two of the same object read at different places — the weight in the sector sum and the measure in the
 size integral are both functions of $S/\hbar$ and of $b_{0}$, and both go.
 
-| quantity | tree level | one loop | at $h/2\pi\to0$ |
+| quantity | tree level | one loop | at $\varepsilon_{\mathrm{cls}}\to0$ |
 | --- | --- | --- | --- |
 | the action | $8\pi^{2}/g_{4}^{2}$ | unchanged | survives |
 | the size's measure | $\mathrm{d}\rho/\rho$ | $\mathrm{d}\rho/\rho\,(\rho\Lambda)^{12}$ | flat again |
@@ -174,7 +174,7 @@ lists do not overlap.
 existed in the case at all, because the rows that would have produced them are deleted. Keeping the two apart is
 necessary: a table that listed them together would credit the corner with a deletion the truncation performed.
 
-| process | exists in the case? | at $h/2\pi\to0$ |
+| process | exists in the case? | at $\varepsilon_{\mathrm{cls}}\to0$ |
 | --- | --- | --- |
 | tunnelling between topological sectors | yes, as a weight | vanishes |
 | the 't Hooft multi-fermion vertex | yes, built from the eight zero modes | vanishes as a contribution |
@@ -228,7 +228,7 @@ article's own claim.
 
 | symbol | meaning |
 | --- | --- |
-| $h/2\pi$ | the loop-counting parameter; the corner is $h/2\pi\to0$ |
+| $\varepsilon_{\mathrm{cls}}$ | the loop-counting parameter; the corner is $\varepsilon_{\mathrm{cls}}\to0$ |
 | $S$ | the instanton action, $8\pi^{2}/g_{4}^{2}$ |
 | $\varkappa$ | the topological charge of a sector |
 | $\theta_{4}$ | the theta angle, removable because the fermions are massless |

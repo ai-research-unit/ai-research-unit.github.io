@@ -22,7 +22,7 @@ $$
 +\underbrace{\tfrac12\langle[\phi(x),\phi(y)]\rangle}_{\text{vanishes with}\ \hbar,\ \text{the amplitude}}.\;}
 $$
 
-**The four parts.** (1) The corner is $h/2\pi\to0$; the coordinate is the one the commutator carries. (2) The term
+**The four parts.** (1) The corner is $\varepsilon_{\mathrm{cls}}\to0$; the coordinate is the one the commutator carries. (2) The term
 it deletes is the antisymmetric part of the two-point function, not a row of the density. (3) The number it prints is
 zero for that part, and the surviving part is $\hbar$-free. (4) What it refuses is a transition probability: without
 the antisymmetric part there is no amplitude, and without an amplitude the cross section has no numerator.
@@ -50,13 +50,13 @@ with $[a_p,a_q^{\dagger}]=\hbar\,(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q)$ for 
 fermion. The whole quantum content sits in the right-hand side: the field is a sum of operators whose only
 non-commutativity is $\hbar$.
 
-**The collapse.** Send $\hbar\to0$. The commutator vanishes, so $a_p$ and $a_q^{\dagger}$ commute and can both be
+**The collapse.** Send $\varepsilon_{\mathrm{cls}}\to0$. The commutator vanishes, so $a_p$ and $a_q^{\dagger}$ commute and can both be
 diagonalised; the Fock space, which was a tower of $n$-particle subspaces, becomes a single representation in which
 every mode has a definite amplitude. That is one history — one classical field configuration — in place of a
 superposition of occupation numbers.
 
 **The coherent-state reading.** A coherent state $|\alpha\rangle$ with $a|\alpha\rangle=\alpha|\alpha\rangle$ has
-width $\sqrt{\hbar}$ in the field; as $\hbar\to0$ it becomes a delta function on the classical configuration
+width $\sqrt{\hbar}$ in the field; as $\varepsilon_{\mathrm{cls}}\to0$ it becomes a delta function on the classical configuration
 $\phi_{\mathrm{cl}}$. The classical limit is the statement that the state becomes an eigenstate of the field with
 zero spread, and the eigenstate is the history.
 
@@ -192,7 +192,7 @@ boxed equation of the introduction makes in the language of the two-point functi
 ## Checks
 
 1. The commutator. $[a_p,a_q^{\dagger}]=\hbar(2\pi)^{3}\delta^{3}(\mathbf p-\mathbf q)$, so the mode algebra is
-   commutative at $\hbar=0$.
+   commutative at $\varepsilon_{\mathrm{cls}}=0$.
 2. The number operator. $[N,a_p]=-\hbar a_p\to0$, so $N$ becomes a $c$-number and the tower of $n$-particle states
    collapses to one label.
 3. The split. $G_2=\tfrac12\langle\{\phi\phi\}\rangle+\tfrac12\langle[\phi\phi]\rangle$; the second term is

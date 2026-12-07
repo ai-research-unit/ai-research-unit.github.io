@@ -70,7 +70,7 @@ $$
 
 and both factors are exact. "The classical solution" is therefore not the first term of a series; it is the object.
 
-$h/2\pi\to0$ does not pick one solution: it declares the space of solutions to be the answer. That space is linear, so
+$\varepsilon_{\mathrm{cls}}\to0$ does not pick one solution: it declares the space of solutions to be the answer. That space is linear, so
 superposition survives the corner, and the one history is a choice of initial data rather than a collapse.
 
 ### 8. The determinant is a function of the operator, not of the solution

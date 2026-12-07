@@ -25,7 +25,7 @@ The commutator is a derivation of a *noncommutative* algebra, with the same form
 
 Second, **the map that is supposed to relate them is not a homomorphism for products**. Writing $\operatorname{weyl}$ for a quantization map, one has $\operatorname{weyl}(f)\,\operatorname{weyl}(g) \neq \operatorname{weyl}(fg)$ in general. The two properties that would make the correspondence an isomorphism — products to products, brackets to brackets — are mutually inconsistent. The classical algebra is commutative and the quantum algebra is not, so no product-preserving map can send $\{q,p\}=1$ to $[q,p]=i\,\frac{h}{2\pi}$. What survives in place of an isomorphism is a **deformation**: the operator product is the classical product corrected by a series in $\frac{h}{2\pi}$ whose first term is the Poisson bracket itself, and the residual mismatch appears at order $\frac{h^{2}}{4\pi^{2}}$.
 
-The article verifies the correspondence on two independent pairs of observables — the canonical pair, and the components of angular momentum — and checks the normalization and the sign explicitly, since the sign of a bracket is the classic error. It then exhibits the failure twice: in the square of a single angular-momentum component, where the bracket correspondence is still exact and only the product fails, and in an explicit pair of cubic observables, where the bracket itself fails. It states the $h\to0$ limit carefully, and closes by locating the resemblance inside the biquaternion framework of the companion articles. That last location is a restricted one: the algebra $\mathbb{B}\cong M_2(\mathbb{C})$ is finite-dimensional, and it carries the angular-momentum bracket but not the canonical one.
+The article verifies the correspondence on two independent pairs of observables — the canonical pair, and the components of angular momentum — and checks the normalization and the sign explicitly, since the sign of a bracket is the classic error. It then exhibits the failure twice: in the square of a single angular-momentum component, where the bracket correspondence is still exact and only the product fails, and in an explicit pair of cubic observables, where the bracket itself fails. It states the $\varepsilon_{\mathrm{cls}}\to0$ limit carefully, and closes by locating the resemblance inside the biquaternion framework of the companion articles. That last location is a restricted one: the algebra $\mathbb{B}\cong M_2(\mathbb{C})$ is finite-dimensional, and it carries the angular-momentum bracket but not the canonical one.
 
 ## The Classical Bracket
 
@@ -272,24 +272,24 @@ $$
 $$
 is a *deformation* in the technical sense: the product changes, the underlying space does not, and the change is controlled by $\frac{h}{2\pi}$. What does **not** happen is an isomorphism: the Poisson algebra and the commutator algebra are not isomorphic as algebras, and the failure is exactly the ordering obstruction of the previous section. The deformation is the honest replacement for the isomorphism the notation suggests.
 
-## The $h\to0$ Limit
+## The $\varepsilon_{\mathrm{cls}}\to0$ Limit
 
-The phrase "$h\to0$" needs care, because $\frac{h}{2\pi}$ is a dimensionful constant and is not small or large in itself, and because the operators depend on $\frac{h}{2\pi}$.
+The limit is on a ratio and not on a constant. The corpus writes it $\varepsilon_{\mathrm{cls}}\equiv\frac{h/(2\pi)}{S}\to0$, the action in units of the quantum, because $\frac{h}{2\pi}$ is dimensionful and is not small or large in itself, and the operators depend on it.
 
 **The limit of the normalized bracket.** In the position representation $p_j=-i\,\frac{h}{2\pi}\partial/\partial q_j$ depends on $\frac{h}{2\pi}$, so the operators $f$ do too. The commutator is of order $\frac{h}{2\pi}$, and the normalized quantity $(\frac{1}{i\,\frac{h}{2\pi}})[f,g]$ has a finite limit in the following sense: for polynomial observables and Weyl quantization,
 $$
-\boxed{\;\lim_{h\to0}\operatorname{weyl}^{-1}\!\left(\frac{1}{i \frac{h}{2\pi}}[f,g]\right) = \{f,g\}\;},
+\boxed{\;\lim_{\varepsilon_{\mathrm{cls}}\to0}\operatorname{weyl}^{-1}\!\left(\frac{1}{i \frac{h}{2\pi}}[f,g]\right) = \{f,g\}\;},
 $$
 where $\operatorname{weyl}^{-1}$ is the Weyl symbol, read off the operator, and the approach is controlled by the Moyal bracket: the error is $O(\frac{h^{2}}{4\pi^{2}})$. So the Poisson bracket is the leading term of the deformation, and the correspondence becomes exact as a statement about leading terms.
 
-**Why the limit is formal.** What "$h\to0$" means is an expansion in the dimensionless ratio (typical action)$\frac{2\pi}{h}$, not a physical process in which a constant of nature is varied. The perturbative terms are the powers of that ratio. The limit is therefore asymptotic in character: it says that a quantum bracket is a classical bracket plus a series, not that classical mechanics is a regime in which the series' later terms are absent.
+**Why the limit is formal.** What "$\varepsilon_{\mathrm{cls}}\to0$" means is an expansion in the dimensionless ratio (typical action)$\frac{2\pi}{h}$, not a physical process in which a constant of nature is varied. The perturbative terms are the powers of that ratio. The limit is therefore asymptotic in character: it says that a quantum bracket is a classical bracket plus a series, not that classical mechanics is a regime in which the series' later terms are absent.
 
-**The limit is singular for the algebra.** However small the corrections are, they do not vanish for the fixed nonzero value of $\frac{h}{2\pi}$ that nature supplies, and — more importantly — they cannot be removed by a change of correspondence. There is no algebra isomorphism whose $h\to0$ limit is the Poisson algebra, because no quantization is a homomorphism (the previous section). The inverse problem, reconstructing the quantum algebra from the Poisson algebra, therefore has no unique solution; the freedom is the ordering ambiguity. The classical limit is thus a limit of a *deformation*, and the deformation's nontriviality — not its limit — is the physical content.
+**The limit is singular for the algebra.** However small the corrections are, they do not vanish for the fixed nonzero value of $\frac{h}{2\pi}$ that nature supplies, and — more importantly — they cannot be removed by a change of correspondence. There is no algebra isomorphism whose $\varepsilon_{\mathrm{cls}}\to0$ limit is the Poisson algebra, because no quantization is a homomorphism (the previous section). The inverse problem, reconstructing the quantum algebra from the Poisson algebra, therefore has no unique solution; the freedom is the ordering ambiguity. The classical limit is thus a limit of a *deformation*, and the deformation's nontriviality — not its limit — is the physical content.
 
 **Relation to the correspondence principle.** Bohr's correspondence principle states that quantum predictions merge with classical ones in the appropriate limit. The bracket correspondence is its infinitesimal, kinematic part: it matches the local structure of the two theories at a point of phase space. The order-$\frac{h^{2}}{4\pi^{2}}$ terms are why the merge is asymptotic rather than exact, and they are why taking the classical limit of a quantum system requires a limit of states or quantum numbers, not merely the substitution of brackets. Two familiar qualifications make the point.
 
 - **Ehrenfest.** The exact quantum statement is $d\langle  A\rangle/dr'_t = (\frac{1}{i\,\frac{h}{2\pi}})\langle[A,H]\rangle$. Replacing the right side by the classical bracket $\{A,H\}$ evaluated on the mean values is legitimate only to leading order; the corrections involve the higher moments of the state (the wave-packet spread) and vanish only in the regime in which that spread is negligible.
-- **Spin.** For angular momentum the bracket correspondence is exact, but the limit is nonetheless degenerate: with $S_{\imath}=(\frac{h}{4\pi})\sigma_{\imath}$ for spin-$\tfrac12$, sending $h\to0$ at fixed spin quantum number sends every spin observable to zero. A classical spin vector emerges only in the limit of large quantum number with $\frac{h}{2\pi}\,j$ held fixed. The bracket that matched exactly does not by itself produce a classical limit.
+- **Spin.** For angular momentum the bracket correspondence is exact, but the limit is nonetheless degenerate: with $S_{\imath}=(\frac{h}{4\pi})\sigma_{\imath}$ for spin-$\tfrac12$, the spin quantum number is fixed and the action is proportional to it, so $\varepsilon_{\mathrm{cls}}=(2\pi S_{\imath}/h)^{-1}=2/\sigma_{\imath}$ does not vanish; varying the constant at fixed $\sigma_{\imath}$ sends every spin observable to zero instead, and that is a property of the algebra's element and not a corner. A classical spin vector emerges only in the limit of large quantum number with $\frac{h}{2\pi}\,j$ held fixed. The bracket that matched exactly does not by itself produce a classical limit.
 
 ## The Resemblance in the Biquaternion Framework
 
@@ -339,7 +339,7 @@ The leading failure of the bracket correspondence is therefore at order $\frac{h
 $$
 \operatorname{weyl}\big(L_{\mathrm{orb},z}\big)\operatorname{weyl}\big(L_{\mathrm{orb},z}\big) = \operatorname{weyl}\Big(\big(L_{\mathrm{orb},z}\big)^2\Big) -\frac{h^{2}}{8\pi^{2}},
 $$
-so that the sum over the three components lies $\tfrac32\frac{h^{2}}{4\pi^{2}}$ below the Weyl image of $L^2$; no bracket detects the shift, because a constant has zero bracket with everything. The $h\to0$ limit is formal, dimensionful, and singular as an algebra statement: the Poisson algebra is the leading term of a deformation, not the $h=0$ fibre of an isomorphism, and recovering the quantum algebra from it requires choosing an ordering.
+so that the sum over the three components lies $\tfrac32\frac{h^{2}}{4\pi^{2}}$ below the Weyl image of $L^2$; no bracket detects the shift, because a constant has zero bracket with everything. The $\varepsilon_{\mathrm{cls}}\to0$ limit is formal, dimensionful, and singular as an algebra statement: the Poisson algebra is the leading term of a deformation, not the $h=0$ fibre of an isomorphism, and recovering the quantum algebra from it requires choosing an ordering.
 
 In the biquaternion framework, the observables are the Hermitian elements of $\mathbb{B}_{\Psi}$ and the commutator is the $\frac{h}{2\pi}$-free algebraic bracket $[\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2}]=-2(\vec h_{\Psi,1}\times\vec h_{\Psi,2})$. The framework realizes the angular-momentum correspondence exactly, with $\frac{h}{2\pi}$ entering through the identification $\tilde S_{\Psi,k}=(\frac{h}{4\pi})i\vec e_{\imath}$, and it cannot realize the canonical one, because the relation $[\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2}]=i\,\frac{h}{2\pi}\,e_{t}$ has no solution in $\mathbb{B}_{\Psi}$. The resemblance is real on the compact sector and absent on the sector that carries the deformation.
 
@@ -349,7 +349,7 @@ In the biquaternion framework, the observables are the Hermitian elements of $\m
 |---|---|
 | $\{f,g\}$ | Poisson bracket of classical observables |
 | $[f,g]$ | Commutator of quantum observables |
-| $\frac{h}{2\pi}$ | The action of one radian of phase (dimensionful; $h\to0$ is formal) |
+| $\frac{h}{2\pi}$ | The action of one radian of phase (dimensionful; $\varepsilon_{\mathrm{cls}}\to0$ is formal) |
 | $q_i, p_j$ | Canonical coordinates and momenta |
 | $\delta_{ij}, \epsilon_{\imath\jmath\ell}$ | Kronecker delta; Levi-Civita symbol |
 | $L_{\mathrm{orb},i}=\epsilon_{\imath\jmath\ell}q_jp_{\imath}$ | Orbital angular momentum components |

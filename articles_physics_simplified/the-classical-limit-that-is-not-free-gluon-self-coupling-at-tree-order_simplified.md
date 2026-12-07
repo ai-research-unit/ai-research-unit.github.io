@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 1 sends $h/2\pi$ to zero and deletes the loop corrections to the curvature square's coefficients, but it cannot delete the vertices inside $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$. Expanding the square gives a kinetic term, a three-gluon vertex of order $g_s$ and a four-gluon vertex of order $g_s^2$, none of them carrying $\hbar$. So the classical limit of this density is self-coupled Yang–Mills, not Maxwell, and the gluon's charge under its own group is $C_A/C_F=9/4$ times the quark's.
+**Claim.** Corner 1 sends $\varepsilon_{\mathrm{cls}}$ to zero and deletes the loop corrections to the curvature square's coefficients, but it cannot delete the vertices inside $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$. Expanding the square gives a kinetic term, a three-gluon vertex of order $g_s$ and a four-gluon vertex of order $g_s^2$, none of them carrying $\hbar$. So the classical limit of this density is self-coupled Yang–Mills, not Maxwell, and the gluon's charge under its own group is $C_A/C_F=9/4$ times the quark's.
 
 $$
 \boxed{\;\mathcal L_{\text{tree}}
@@ -18,7 +18,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 1, the classical limit |
-| coordinate | $h/2\pi\to0$ |
+| coordinate | $\varepsilon_{\mathrm{cls}}\to0$ |
 | term exploited | the $g_sf^{abc}$ and $g_s^2f^{abc}f^{ade}$ pieces of $\tfrac14G^a_{\mu\nu}G^a_{\mu\nu}$ |
 | number printed | $C_A/C_F=9/4=2.25$, and $\alpha_s=g_s^2/4\pi=0.1179$ |
 | refused | Maxwell, superposition, a free Fock space, the chargeless field |
@@ -52,7 +52,7 @@ Pure Yang–Mills at $N_f=0$ is the corner's clean statement: the curvature squa
 
 ### 9. Two tree vertices, no loop
 The density's expansion carries a three-gluon vertex of weight $g_sf^{abc}$ and a four-gluon vertex of weight
-$g_s^2f^{abe}f^{cde}$. Both are tree, neither is deleted by $h/2\pi\to0$, and the contact vertex's colour weight is
+$g_s^2f^{abe}f^{cde}$. Both are tree, neither is deleted by $\varepsilon_{\mathrm{cls}}\to0$, and the contact vertex's colour weight is
 $C_A=3$, so the four-gluon interaction is not suppressed against exchange.
 
 ### 10. The tree amplitude that is not small

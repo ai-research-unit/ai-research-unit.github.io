@@ -30,7 +30,7 @@ The worked instances went to the parent block of the same name: field equation (
 
 | # | Old category | Limit | Small parameter | Already in the menu? |
 |---:|---|---|---|---|
-| 1 | Tree Level | The classical limit | $h/2\pi\to0$ | yes, as a top-level category |
+| 1 | Tree Level | The classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | yes, as a top-level category |
 | 2 | WKB and Eikonal | The short-wavelength limit | $\varepsilon_{\mathrm{ad}}\to0$ | yes, as a top-level category |
 | 3 | Derivative Cut | The low-energy limit | $p/\Lambda\to0$ | **no heading in *Approximations*** |
 | 4 | Mean Field | The mean-field limit | $1/N\to0$ | **no heading in *Approximations*** |
@@ -50,7 +50,7 @@ The worked instances went to the parent block of the same name: field equation (
 
 | Code | Receiver | State |
 |---|---|---|
-| **A-CLASS** | *Approximations* → The classical limit: $h/2\pi\to0$ | `the-one-error-bar-the-phase-cannot-own` |
+| **A-CLASS** | *Approximations* → The classical limit: $\varepsilon_{\mathrm{cls}}\to0$ | `the-one-error-bar-the-phase-cannot-own` |
 | **A-SHORT** | *Approximations* → The short-wavelength limit: $\varepsilon_{\mathrm{ad}}\to0$ | `epsilon-is-one-over-gamma-beta-the-corner-that-prints-another-corner-s-number` |
 | **A-LOW** | *Approximations* → The low-energy limit: $p/\Lambda\to0$ | **heading to add**; old D3 is the statement article |
 | **A-MEAN** | *Approximations* → The mean-field limit: $1/N\to0$ | **heading to add**; old M1 is the statement article |
@@ -73,7 +73,7 @@ The worked instances went to the parent block of the same name: field equation (
 
 ## Category A: Tree Level (5 articles)
 
-*Limit 1, the classical limit $h/2\pi\to0$.*
+*Limit 1, the classical limit $\varepsilon_{\mathrm{cls}}\to0$.*
 
 ### Unique residue
 

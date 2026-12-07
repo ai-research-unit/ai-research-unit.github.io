@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-wigner-function-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The biquaternionic Wigner function is the standard $x$–$p$ Wigner transform of the field taken in the algebra — $\tilde W_\Xi(r,\vec p)=h^{-3}\int d^{3}s\,e^{-i\theta_{\mathrm{spa}}}\tilde\Xi^{*}(r-\vec s/2)\tilde\Xi(r+\vec s/2)$ ($h$ Planck's constant, $\theta_{\mathrm{spa}}=2\pi\vec\nu_\Phi\cdot\vec r$ the real spatial phase angle, $\tilde\Xi$ the field element, $\tilde\Xi^{*}$ its conjugate) — an element of $\mathbb{B}$ at each phase-space point, whose two marginal moments are the density and the current, and whose $h\to0$ limit is the phase-space density of the polar-form fluid on the mass shell.
+**Claim.** The biquaternionic Wigner function is the standard $x$–$p$ Wigner transform of the field taken in the algebra — $\tilde W_\Xi(r,\vec p)=h^{-3}\int d^{3}s\,e^{-i\theta_{\mathrm{spa}}}\tilde\Xi^{*}(r-\vec s/2)\tilde\Xi(r+\vec s/2)$ ($h$ Planck's constant, $\theta_{\mathrm{spa}}=2\pi\vec\nu_\Phi\cdot\vec r$ the real spatial phase angle, $\tilde\Xi$ the field element, $\tilde\Xi^{*}$ its conjugate) — an element of $\mathbb{B}$ at each phase-space point, whose two marginal moments are the density and the current, and whose $\varepsilon_{\mathrm{cls}}\to0$ limit is the phase-space density of the polar-form fluid on the mass shell.
 
 ## The Load-Bearing Ideas
 
@@ -84,10 +84,10 @@ $$
 $$
 
 $$
-\tilde W_\Xi\ \longrightarrow\ \rho_{\mathrm{num}}(r)\,\delta^{3}\bigl(\vec p-\vec\nabla_\Phi S_{\tilde\Xi}\bigr)\qquad(h\to0\ \text{at fixed}\ r,\vec p),
+\tilde W_\Xi\ \longrightarrow\ \rho_{\mathrm{num}}(r)\,\delta^{3}\bigl(\vec p-\vec\nabla_\Phi S_{\tilde\Xi}\bigr)\qquad(\varepsilon_{\mathrm{cls}}\to0\ \text{at fixed}\ r,\vec p),
 $$
 
-the fluid's phase-space density supported on the momentum the flow carries, hence on the mass shell — the fluid picture is the $h\to0$ limit of the Wigner picture and not an independent description, the correction controlled by the distribution's width divided by the potential's variation scale.
+the fluid's phase-space density supported on the momentum the flow carries, hence on the mass shell — the fluid picture is the $\varepsilon_{\mathrm{cls}}\to0$ limit of the Wigner picture and not an independent description, the correction controlled by the distribution's width divided by the potential's variation scale.
 
 The width is the quantum. For a normalised Gaussian of position width $\sigma$,
 
@@ -120,7 +120,7 @@ The peak agrees with $1/(\pi\frac{h}{2\pi})$ to the last digit a double can hold
 
 Established: the definition and its reduction to the standard transform in the fixed-unit case; the column table of the zeroth moment (scalar part the density at all four rungs, remainder the spin density, the polarization one rank higher, or the four partial densities); the zeroth and first moments as density and current, the first stated on the scalar part and justified by the vanishing commutator's scalar part; the temporal moment with the element's $i$ restored; the exact quadrature decomposition in the fixed-unit case; the classical limit; the Gaussian identity; and every number in the table.
 
-Interpretation: that the Wigner element mediates between the quantum state and the fluid, and that the fluid description is its $h\to0$ projection — both standard readings; the article's contribution is the letters and the explicit separation of what is imported from what is supplied. The imported column is the physics and is entirely standard; the supplied column is a set of spellings and one genuine addition, the rotor — and even that is an addition of *representation*, the standard treatment carrying the same information in a matrix. A reader who wants new predictions will not find them in this article.
+Interpretation: that the Wigner element mediates between the quantum state and the fluid, and that the fluid description is its $\varepsilon_{\mathrm{cls}}\to0$ projection — both standard readings; the article's contribution is the letters and the explicit separation of what is imported from what is supplied. The imported column is the physics and is entirely standard; the supplied column is a set of spellings and one genuine addition, the rotor — and even that is an addition of *representation*, the standard treatment carrying the same information in a matrix. A reader who wants new predictions will not find them in this article.
 
 Not claimed: that the Wigner element is non-negative; that the quadrature decomposition is basis-independent; that the Gaussian quantum-potential identity holds for general states; that the Dirac Wigner element has been constructed in these letters.
 
@@ -129,12 +129,12 @@ Not claimed: that the Wigner element is non-negative; that the quadrature decomp
 1. The biquaternionic Wigner function is the standard transform taken in the algebra, with the conjugate at the lower offset, the half-offset and the momentum kernel fixed by the plane-wave check that a real wave function cannot perform.
 2. Its zeroth moment is $\mathrm{Sc}[\tilde\Xi^{*}\tilde\Xi]=\lVert\tilde\Xi\rVert^{2}=\rho_{\mathrm{num}}$ exactly, its first moment the mass times the current read from the scalar part, and its temporal moment the same with the slot's $i$ restored.
 3. At indexed rungs the remainder of the zeroth moment carries spin density, polarization one rank higher, or four partial densities, so the density is column-independent only as the scalar part.
-4. The element splits exactly into the two quadratures' Wigner functions plus their cross term, and in the $h\to0$ limit it collapses to $\rho_{\mathrm{num}}\delta^{3}(\vec p-\vec\nabla_\Phi S_{\tilde\Xi})$ on the mass shell, with the Gaussian width equal to the quantum potential times the mass.
+4. The element splits exactly into the two quadratures' Wigner functions plus their cross term, and in the $\varepsilon_{\mathrm{cls}}\to0$ limit it collapses to $\rho_{\mathrm{num}}\delta^{3}(\vec p-\vec\nabla_\Phi S_{\tilde\Xi})$ on the mass shell, with the Gaussian width equal to the quantum potential times the mass.
 5. Non-Gaussian pure states are negative somewhere — minimum $-0.113\,359\,879\,579\,893\,8$ over $1.89\%$ of the grid for the first two oscillator levels superposed — so the fluid picture is a projection whose projected-out part is not zero and no equation of state can be exact.
 
 ## One-Sentence Version
 
-The biquaternionic Wigner element is the standard phase-space transform written as an algebra element, its scalar marginals are exactly the density and the current, its $h\to0$ limit is the fluid's shell-supported phase-space density with a Gaussian width equal to the quantum potential, and its negativity is the exact measure of what the fluid picture cannot capture.
+The biquaternionic Wigner element is the standard phase-space transform written as an algebra element, its scalar marginals are exactly the density and the current, its $\varepsilon_{\mathrm{cls}}\to0$ limit is the fluid's shell-supported phase-space density with a Gaussian width equal to the quantum potential, and its negativity is the exact measure of what the fluid picture cannot capture.
 
 ## What This Simplification Omits
 

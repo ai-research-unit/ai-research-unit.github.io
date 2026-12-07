@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 1, the classical limit, coordinate $h/2\pi\to0$. The two previous articles priced the move
+**The corner.** Corner 1, the classical limit, coordinate $\varepsilon_{\mathrm{cls}}\to0$. The two previous articles priced the move
 and described the kind of number it prints. This one asks what survives of the density when the move is taken, and
 the answer is not the free theory.
 
@@ -140,7 +140,7 @@ same cut in both theories; the difference is the size of what the cut leaves beh
 
 **Two tree vertices, no loop.** The density's expansion carries a three-gluon vertex of weight $g_s f^{abc}$ and a
 four-gluon vertex of weight $g_s^2 f^{abe}f^{cde}$. Both are tree: neither is a loop correction, and neither is deleted
-by $h/2\pi\to0$. The four-gluon vertex's colour weight is $C_A=3$, so the contact interaction is not suppressed
+by $\varepsilon_{\mathrm{cls}}\to0$. The four-gluon vertex's colour weight is $C_A=3$, so the contact interaction is not suppressed
 relative to exchange.
 
 **The counting that follows.** A tree amplitude with $n$ external gluons carries $g_s^{n-2}$ and a colour factor of

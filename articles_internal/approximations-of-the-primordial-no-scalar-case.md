@@ -49,7 +49,7 @@ may read a comparison as exact.**
 
 | # | corner | the small parameter | at no scalar | what becomes of the parameter |
 |---|---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | $h/2\pi$ | dynamics kept, scale removed | the corner is the case's **largest**, not its emptiest: everything the Solutions article says is classical — **§3** |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | $\varepsilon_{\mathrm{cls}}$ | dynamics kept, scale removed | the corner is the case's **largest**, not its emptiest: everything the Solutions article says is classical — **§3** |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | $\varepsilon_{\mathrm{ad}}=\bar\lambda_{C}/\lambda$ | no numerator, and no own scale either | the comparison length has to be imported, because the case has none — **§4** |
 | 3 | low-energy, $p/\Lambda\to0$ | $p/\Lambda$ | two marginal, **zero** relevant | the ceiling and the Lagrangian coincide, so the cut has nothing to cut — **§4** |
 | 4 | mean-field, $1/N\to0$ | $1/N$ | **refused**: $N_{c}=4$ is fixed | the corpus denies the derivative, large-$N$ and mass expansions and leaves only $g_{4}$'s — **§5** |
@@ -70,7 +70,7 @@ out; here the masses are not zeroed but absent, and the only number left is the 
 separate because a reader checks the first against the corpus's solution articles and the second against the running,
 and the two checks share no object.
 
-**(a) What it keeps.** At $h/2\pi\to0$ the theory is classical $\mathrm{SU}(4)$ Yang--Mills coupled to classical
+**(a) What it keeps.** At $\varepsilon_{\mathrm{cls}}\to0$ the theory is classical $\mathrm{SU}(4)$ Yang--Mills coupled to classical
 massless fermions, and that theory is not a residue — it is the corpus. The plane waves are solutions of the classical
 field equation; the Wong force is the classical guidance equation differentiated; the fluid equations are the
 classical conservation laws; and the instanton solves the classical equation with action $8\pi^{2}/g_{4}^{2}$. **So
@@ -226,7 +226,7 @@ weight. But that arithmetic is the thermodynamics article's, stated there in one
 
 | # | approximation | claims worth an article | # |
 |---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | (a) the corner keeps a full classical dynamics — plane waves, Wong, fluids, the instanton as a solution — and is the case's largest, not its emptiest; (b) it removes the only dimensionful number and every non-perturbative *contribution*, so the instanton survives as a configuration and dies as a weight | **2** |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | (a) the corner keeps a full classical dynamics — plane waves, Wong, fluids, the instanton as a solution — and is the case's largest, not its emptiest; (b) it removes the only dimensionful number and every non-perturbative *contribution*, so the instanton survives as a configuration and dies as a weight | **2** |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | no numerator on any of the forty-six states, and **no denominator either**: the comparison length is imported, so both halves of the ratio are external | **1** |
 | 3 | low-energy, $p/\Lambda\to0$ | two marginal and zero relevant, so the ceiling coincides with the Lagrangian and the cut has nothing to cut; distinct from the massless-scalar version, where the display still held a scalar | **1** |
 | 4 | mean-field, $1/N\to0$ | **refused, and the refusal is exhaustive**: the corpus denies the derivative, large-$N$ and mass expansions, leaving only $g_{4}$'s, which fails where the physics is. The external $1/4$ is the price of importing one | **1** |
@@ -257,7 +257,7 @@ chiral symmetry the leaf article calls exact. That is a different kind of claim 
 
 | # | slot | title | slug | the claim |
 |---|---|---|---|---|
-| 1 | The Solutions | *The Case Whose Dynamics Is Classical and Whose Scale Is Not* | `the-case-whose-dynamics-is-classical-and-whose-scale-is-not` | at $h/2\pi\to0$ the plane waves, the Wong force, the fluids and the instanton all survive, because they solve classical equations; only the running, the pole and the condensate leave |
+| 1 | The Solutions | *The Case Whose Dynamics Is Classical and Whose Scale Is Not* | `the-case-whose-dynamics-is-classical-and-whose-scale-is-not` | at $\varepsilon_{\mathrm{cls}}\to0$ the plane waves, the Wong force, the fluids and the instanton all survive, because they solve classical equations; only the running, the pole and the condensate leave |
 | 2 | The Solutions | *The Instanton That Survives as a Solution and Not as a Weight* | `the-instanton-that-survives-as-a-solution-and-not-as-a-weight` | a saddle's weight is $e^{-S/\hbar}$, so the corner keeps the configuration and deletes every contribution to it — the two removals are of different kinds |
 | 3 | The Particles and the Lengths | *The Denominator Is Imported* | `the-denominator-is-imported` | the forty-six states have no Compton wavelength and the case has no scale of its own, so both halves of $\varepsilon_{\mathrm{ad}}$ are external |
 | 4 | The Applications | *The Ceiling That Coincides With the Lagrangian* | `the-ceiling-that-coincides-with-the-lagrangian` | two marginal and zero relevant operators, so the truncation has nothing above row $2$; scale invariance at tree is the operator list itself |

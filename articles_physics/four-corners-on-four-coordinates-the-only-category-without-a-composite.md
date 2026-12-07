@@ -20,7 +20,7 @@ $$
 \text{the excess is the Thomas composite, and it needs}\ \mathbf a\neq0.\;}
 $$
 
-**The four parts.** (1) The corner set is $\{\hbar,\ v/c,\ \varepsilon,\ 1/N\}$, four coordinates and four
+**The four parts.** (1) The corner set is $\{\varepsilon_{\mathrm{cls}},\ v,\ \varepsilon,\ 1/N\}$, four coordinates and four
 corners. (2) The terms they delete are, in order, the vacuum energy, $p^{4}/8m^{3}$, the packet's diffraction and
 the quantum potential. (3) The numbers they print are $0$, $v^{2}/4$, $6.1\times10^{-12}$ and $0.333$. (4) What the
 layer refuses is a composite: with no acceleration the two limits of any pair commute, so the pair is an
@@ -38,12 +38,12 @@ The four coordinates are the four ways the layer can be scaled, and each has a c
 
 | corner | coordinate | deleted or corrected term | number printed |
 |---|---|---|---|
-| classical limit | $\hbar$ | the vacuum energy, a constant | $0$ |
-| non-relativistic | $v/c$ | $p^{4}/8m^{3}$ | $v^{2}/4$ |
+| classical limit | $\varepsilon_{\mathrm{cls}}$ | the vacuum energy, a constant | $0$ |
+| non-relativistic | $v$ | $p^{4}/8m^{3}$ | $v^{2}/4$ |
 | short wavelength | $\varepsilon$ | the packet's diffraction | $6.1\times10^{-12}$ |
 | mean field | $1/N$ | the quantum potential $\mathcal Q$ | $0.333$ |
 
-**What a coordinate is.** A parameter that can be varied while the content is held fixed: $\hbar$ in the density,
+**What a coordinate is.** A parameter that can be varied while the content is held fixed: $\varepsilon_{\mathrm{cls}}$ in the density,
 $v$ in the solution, $\lambda_m/L$ in the apparatus, $N$ in the colour label. Each is a knob the layer does not
 have, which is why each is a corner and not a parameter.
 
@@ -60,10 +60,10 @@ and the next two sections say why.
 The count is an informational statement: each corner's distance is a number, and the numbers do not multiply into a
 fifth.
 
-**The distances.** $\hbar\to0$ gives $0$; $v/c\to0$ gives $v^{2}/4$; $\varepsilon\to0$ gives
+**The distances.** $\varepsilon_{\mathrm{cls}}\to0$ gives $0$; $v\to0$ gives $v^{2}/4$; $\varepsilon\to0$ gives
 $6.1\times10^{-12}$; $1/N\to0$ gives $0.333$. Four numbers, four corners.
 
-**The composites that would exist.** The Thomas composite is the pair $(v/c,\ \text{acceleration})$. In the display
+**The composites that would exist.** The Thomas composite is the pair $(v,\ \text{acceleration})$. In the display
 the acceleration is supplied by a force, and the pair does not commute. Here the second coordinate is absent, so the
 pair is one corner and not two.
 
@@ -127,10 +127,10 @@ is the sharpest statement the density can make about them.
 
 The four corners are the cases, and each is a coordinate with a deletion.
 
-**The action.** $\hbar\to0$ deletes a constant. It is the only corner whose deletion does not appear in any
+**The action.** $\varepsilon_{\mathrm{cls}}\to0$ deletes a constant. It is the only corner whose deletion does not appear in any
 observable, which is why its number is $0$ and not a small quantity.
 
-**The speed.** $v/c\to0$ deletes the tower's tail. Its number is the coordinate squared over four, with no
+**The speed.** $v\to0$ deletes the tower's tail. Its number is the coordinate squared over four, with no
 coefficient from the layer.
 
 **The length.** $\varepsilon\to0$ deletes the packet's diffraction. Its number is $6.1\times10^{-12}$ for the
@@ -199,8 +199,8 @@ category uses to justify its extra corner.
 
 | symbol | meaning |
 |---|---|
-| $\hbar$ | the action |
-| $v/c$ | the speed |
+| $\varepsilon_{\mathrm{cls}}$ | the action |
+| $v$ | the speed |
 | $\varepsilon$ | $\lambda_m/(2\pi L)$, the length |
 | $1/N$ | the multiplicity's reciprocal |
 | $\mathbf a$ | the acceleration, zero here |

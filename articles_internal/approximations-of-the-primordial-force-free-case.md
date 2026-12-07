@@ -38,7 +38,7 @@ note's real result, and it is not the one the archived note reports.
 
 | # | limit | small parameter | at $g_{4}=0$ | why |
 |---|---|---|---|---|
-| 1 | classical, $h/2\pi\to0$ | $h/2\pi$ | **moves, and reverses** | the gauge determinant is field-independent, so the gauge loop is absent, not small: $\alpha_{4}/\pi$ drops out and the quartic–Yukawa term replaces it — smaller by $31$ on the identity background, larger by $3.3$ on the vacuum |
+| 1 | classical, $\varepsilon_{\mathrm{cls}}\to0$ | $\varepsilon_{\mathrm{cls}}$ | **moves, and reverses** | the gauge determinant is field-independent, so the gauge loop is absent, not small: $\alpha_{4}/\pi$ drops out and the quartic–Yukawa term replaces it — smaller by $31$ on the identity background, larger by $3.3$ on the vacuum |
 | 2 | short-wavelength, $\varepsilon_{\mathrm{ad}}\to0$ | $\varepsilon_{\mathrm{ad}}$ | unchanged | $\varepsilon_{\mathrm{ad}}$ is a property of the scalars, and the scalars' rows are untouched |
 | 3 | low-energy, $p/\Lambda\to0$ | $p/\Lambda$ | unchanged | the cut is the display's premise at both values; it is not a corner of the case either |
 | 4 | mean-field, $1/N\to0$ | $1/N$ | unchanged | $N=4$ is the group's, and the group is the same group |

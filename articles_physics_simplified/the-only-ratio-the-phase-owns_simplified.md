@@ -17,7 +17,7 @@ $$
 
 | limit | small parameter | from a process? |
 |---|---|---|
-| classical | $h/2\pi$ | the constant, not the value |
+| classical | $\varepsilon_{\mathrm{cls}}$ | the ratio, not a value of the constant |
 | short-wavelength | $\varepsilon$ | no, a velocity |
 | low-energy | $p/\Lambda$ | yes, a momentum |
 | mean-field | $1/N$ | no, the group, and $N=4$ |

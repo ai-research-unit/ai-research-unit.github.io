@@ -5,7 +5,7 @@
 
 ## Introduction
 
-**The corner.** Corner 1 again, the classical limit, coordinate $h/2\pi\to0$. The previous article priced the move:
+**The corner.** Corner 1 again, the classical limit, coordinate $\varepsilon_{\mathrm{cls}}\to0$. The previous article priced the move:
 $\alpha_s/\pi=3.75\times10^{-2}$. This one asks what kind of a number that price is, and the answer is that it is a
 weight and never a remainder.
 

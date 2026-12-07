@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-classical-limit-keeps-the-spectrum-and-loses-the-condensate.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
-**Claim.** At $h/2\pi\to0$ the massless-traceless case leaves a consistent model: the vacuum $\Xi=0$, fifteen
+**Claim.** At $\varepsilon_{\mathrm{cls}}\to0$ the massless-traceless case leaves a consistent model: the vacuum $\Xi=0$, fifteen
 massless scalars and one mode at $4\mu_{s}$. It is not this category's model, because the case's whole subject is
 which orbit the vacuum takes, and an orbit presupposes a nonzero amplitude $\phi_{*}$. The amplitude exists only
 through the one-loop potential, so the corner keeps every formula it touches and removes everything the case is
@@ -11,7 +11,7 @@ about. The inversion is exact and worth saying plainly: the corner is at once th
 adds no number, and the most informative, since its emptiness is the proof that the case is loop-generated.
 
 $$
-\boxed{\;\text{at }h/2\pi\to0:\quad \Xi=0,\quad 15\ \text{at }k^{2}=0,\quad 1\ \text{at }k^{2}+4\mu_{s}=0,\quad \text{and no }\phi_{*},\ \text{no orbit},\ \text{no condensate.}\;}
+\boxed{\;\text{at }\varepsilon_{\mathrm{cls}}\to0:\quad \Xi=0,\quad 15\ \text{at }k^{2}=0,\quad 1\ \text{at }k^{2}+4\mu_{s}=0,\quad \text{and no }\phi_{*},\ \text{no orbit},\ \text{no condensate.}\;}
 $$
 
 **What the corner is asked to do.** Take every loop in the theory away and ask whether the answer survives. It does,
@@ -37,7 +37,7 @@ is a property of the class of diagrams and not a defect of the model.
 ## The Load-Bearing Ideas
 
 1. **The corner deletes no row.** A loop corrects a coefficient; it is not a term of the density. So eleven rows,
-   seven types and ten constants survive $h/2\pi\to0$. What disappears is the running with $b_{0}=34/3$, the
+   seven types and ten constants survive $\varepsilon_{\mathrm{cls}}\to0$. What disappears is the running with $b_{0}=34/3$, the
    potential on $\phi^{4}\ln(\phi^{2}/\mu^{2})$, and the trace anomaly.
 
 2. **The spectrum was never a loop object.** Fifteen at $k^{2}=0$ and one at $k^{2}+4\mu_{s}=0$ are the tree

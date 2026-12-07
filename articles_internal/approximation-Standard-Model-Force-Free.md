@@ -59,7 +59,7 @@ version of an interacting theory; several of the theory's instruments have nothi
 
 | # | Standard Model corner | coordinate | verdict here | why |
 |---|---|---|---|---|
-| 1 | classical limit | $h/2\pi\to0$ | **survives, with a remainder that is a constant** | there is no diagram to draw, so the only $\hbar$-dependent piece is the Gaussian determinant; it shifts no row, and every quantity built from the rows is exact |
+| 1 | classical limit | $\varepsilon_{\mathrm{cls}}\to0$ | **survives, with a remainder that is a constant** | there is no diagram to draw, so the only $\hbar$-dependent piece is the Gaussian determinant; it shifts no row, and every quantity built from the rows is exact |
 | 2 | non-relativistic limit | $v/c\to0$ | **survives, and cannot print a value** | the free reduction gives $m+p^2/2m-p^4/8m^3$; the Darwin, spin–orbit and magnetic terms all vanish with the field, and the remainder $v^2/4$ has no theory-side coefficient |
 | 3 | classical non-relativistic | $h/2\pi$ then $v/c$ | **dies** | the $\tfrac12$ is Thomas precession, and precession needs an acceleration; with no force the two limits commute and the composite is their intersection |
 | 4 | short-wavelength limit | $\varepsilon_{\mathrm{ad}}\to0$ | **survives on sixteen of twenty-five carriers** | a ratio needs a theory-side length, and the nine massless vectors have none; on the massive ones the corner is the ray limit, exact for a plane wave |
@@ -74,7 +74,7 @@ its strong-coupling corner was empty above $M_{\mathrm{VR}}$ and full in the str
 empty but written with a denominator of zero.
 
 **Why the composite dies, exactly.** The Standard Model's argument for seven corners from six coordinates is that
-$h\to0$ then $v/c\to0$ gives a spin–orbit coefficient of $\tfrac12$ while the reverse order gives $1$, and no higher
+$\varepsilon_{\mathrm{cls}}\to0$ then $v/c\to0$ gives a spin–orbit coefficient of $\tfrac12$ while the reverse order gives $1$, and no higher
 order restores the missing factor because a Galilean boost is exact at every order in $v/c$. The factor of $\tfrac12$
 is Thomas precession, and Thomas precession is what a spin does when its frame is accelerated. In this layer nothing
 is accelerated: the world lines are straight. The two limits therefore commute, the composite is the intersection of
@@ -114,7 +114,7 @@ fails for a sharper reason than in the Standard Model.
 
 | # | coordinate | small when | what goes with it | the layer's value |
 |---|---|---|---|---|
-| 1 | $h/2\pi$ | one history replaces a superposition | the Fock structure; nothing in the density | no value: the remainder is a constant |
+| 1 | $\varepsilon_{\mathrm{cls}}$ | one history replaces a superposition | the Fock structure; nothing in the density | no value: the remainder is a constant |
 | 2 | $v/c$ | the carrier is slow | pairs, the small component, the kinetic tower above $p^2/2m$ | the formula $v^2/4$; no theory-side value |
 | 3 | $\varepsilon_{\mathrm{ad}}=\lambda_m/(2\pi L)$ | the wavelength is short against the envelope | interference between separated paths | $6.1\times10^{-12}$ for the electron at $L=1$ cm |
 | 4 | $1/N$ | the count is large | the quantum potential, and nothing else | $1/N=0.333$, a counting |
@@ -123,7 +123,7 @@ fails for a sharper reason than in the Standard Model.
 
 | # | corner | what it prints | the kind of number |
 |---|---|---|---|
-| 1 | $h/2\pi\to0$ | $0$ | an exact zero: the remainder is a constant |
+| 1 | $\varepsilon_{\mathrm{cls}}\to0$ | $0$ | an exact zero: the remainder is a constant |
 | 2 | $v/c\to0$ | $v^2/4$ | a formula with no coefficient |
 | 3 | $\varepsilon_{\mathrm{ad}}\to0$ | $6.1\times10^{-12}$ | a bar that carries the length $L$ |
 | 4 | $1/N\to0$ | $0.333$ | a counting |
@@ -168,7 +168,7 @@ says why that difference is the only place the corner is observable at all.
 **Nothing below repeats a derivation.** Each of the twenty-two states a number, an edge, a restriction of domain or
 a lost independence that the shelf does not have.
 
-## 6. Corner 1: the classical limit, $h/2\pi\to0$ — four articles
+## 6. Corner 1: the classical limit, $\varepsilon_{\mathrm{cls}}\to0$ — four articles
 
 The corner cannot delete a term, because no row of the density carries $\hbar$. What it does is change the space of
 solutions, and what it leaves behind is a constant.
@@ -177,7 +177,7 @@ solutions, and what it leaves behind is a constant.
 |---|---|---|---|
 | Origin of the Model | *The First Neglected Term Is a Constant: What a Free Theory's Loop Expansion Leaves* | `the-first-neglected-term-is-a-constant-what-a-free-theory-s-loop-expansion-leaves` | with no vertex there is no diagram to draw, so the only $h/2\pi$-dependent piece of the layer is the Gaussian determinant, which is the vacuum energy: it shifts no row, no mass and no propagator, so every quantity built from the rows is exact at order zero and the corner's remainder is a constant, observable only as a difference between two boundary conditions and not as a truncation error |
 | The Density and the Action from the Force | *The Density That Does Not Know $h$: Where the Quantum Number Enters a Free Theory* | `the-density-that-does-not-know-h-where-the-quantum-number-enters-a-free-theory` | no kept row carries $h/2\pi$ and no vertex multiplies it, so the constant survives only inside the combinations $\hbar c$ and $\hbar/m_f$: nothing in the layer measures $\hbar$ alone, the ten masses and $c$ absorb it, and the corner is therefore invisible in every formula of the density — it is a change of what the formulas describe, not of what they say |
-| Fields, Representations and Admissible Terms | *The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields* | `the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields` | the anticommutator vanishes with the commutator, so the classical limit of the twelve Dirac fields is twelve Grassmann-valued fields and not twelve commuting ones: the spin-statistics distinction survives $h/2\pi\to0$ intact, and the corner therefore does not erase the one structural difference between the twelve bosonic and the twelve fermionic carrier fields |
+| Fields, Representations and Admissible Terms | *The Classical Limit Does Not Make Fermions Commute: Grassmann Numbers and Twelve Dirac Fields* | `the-classical-limit-does-not-make-fermions-commute-grassmann-numbers-and-twelve-dirac-fields` | the anticommutator vanishes with the commutator, so the classical limit of the twelve Dirac fields is twelve Grassmann-valued fields and not twelve commuting ones: the spin-statistics distinction survives $\varepsilon_{\mathrm{cls}}\to0$ intact, and the corner therefore does not erase the one structural difference between the twelve bosonic and the twelve fermionic carrier fields |
 | The Promotion | *The Collapse of the Fock Space: One History in Place of a Superposition* | `the-collapse-of-the-fock-space-one-history-in-place-of-a-superposition` | the mode amplitudes become $c$-numbers and the number operator's commutator goes to zero: the antisymmetric part of the two-point function, which is the transition amplitude, vanishes with it, and what survives is the symmetric part, a Green's function of the classical equation — which is why the free propagator can be read on both sides of the corner and the cross section cannot |
 
 **What this corner no longer needs.** $\beta=0$ and the exactness are *The Zero Coefficient*; the vacuum energy and
@@ -286,7 +286,7 @@ coefficients would be constants rather than running quantities.
 
 | # | corner | coordinate | endpoint | deleted or corrected | the number | articles |
 |---|---|---|---|---|---|---|
-| 1 | classical limit | $h/2\pi$ | 0 | the Fock structure; nothing in the density | $0$, exact | 4 |
+| 1 | classical limit | $\varepsilon_{\mathrm{cls}}$ | 0 | the Fock structure; nothing in the density | $0$, exact | 4 |
 | 2 | non-relativistic | $v/c$ | 0 | pairs, the small component, $p^4/8m^3$ and above | $v^2/4$, no value | 5 |
 | 3 | short wavelength | $\varepsilon_{\mathrm{ad}}$ | 0 | interference; the diffraction of a packet | $6.1\times10^{-12}$ at $1$ cm | 4 |
 | 4 | mean-field | $1/N$ | 0 | the quantum potential | $0.333$, a counting | 4 |

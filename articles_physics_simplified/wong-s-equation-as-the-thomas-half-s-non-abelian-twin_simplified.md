@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/wong-s-equation-as-the-thomas-half-s-non-abelian-twin.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** Corner 3, after $h/2\pi\to0$ and $v/c\to0$, describes a trajectory by a colour Lorentz force plus a charge precession. The spin's precession in the same limit carries a Thomas half, $\tfrac12$, from the accelerating frame; the colour's carries none, because a colour charge defines no rest frame. The twin is structural: same shape, different coefficient, and the $\tfrac12$ and the $C_A/C_F$ ratio cannot be swapped.
+**Claim.** Corner 3, after $\varepsilon_{\mathrm{cls}}\to0$ and $v/c\to0$, describes a trajectory by a colour Lorentz force plus a charge precession. The spin's precession in the same limit carries a Thomas half, $\tfrac12$, from the accelerating frame; the colour's carries none, because a colour charge defines no rest frame. The twin is structural: same shape, different coefficient, and the $\tfrac12$ and the $C_A/C_F$ ratio cannot be swapped.
 
 $$
 \boxed{\;\frac{dp^\mu}{d\tau}=g_sT^aF^{a\mu\nu}u_\nu,\qquad \frac{dQ^a}{d\tau}=-g_sf^{abc}u^\mu A^b_\mu Q^c;
@@ -15,7 +15,7 @@ $$
 | item | answer |
 |---|---|
 | corner | 3, the composite |
-| coordinates | $h/2\pi\to0$, then $v/c\to0$ |
+| coordinates | $\varepsilon_{\mathrm{cls}}\to0$, then $v/c\to0$ |
 | term exploited | the colour Lorentz force and the charge precession |
 | number printed | Thomas $\tfrac12$ against colour $1$; $C_A/C_F=\tfrac94$ |
 | refused | transferring the half to colour, identifying the frequencies, a smooth abelian limit |

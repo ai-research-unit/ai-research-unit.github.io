@@ -11,7 +11,7 @@ relativistic theory has four slots — the beta function, the anomalous dimensio
 the corner fills all four with zero. The article asks what kind of zero each one is, because they are not all the
 same zero.
 
-**The claim.** Three slots hold zero at $h/2\pi\to0$ — the $\beta$ function, the anomalous dimension and every
+**The claim.** Three slots hold zero at $\varepsilon_{\mathrm{cls}}\to0$ — the $\beta$ function, the anomalous dimension and every
 decay width — and the anomaly's slot holds a coefficient the corner can neither compute nor move, so it is empty in
 a different sense. The charge is the Lagrangian's $e$ at every scale, which is why the corner needs no
 renormalisation group, no subtraction and no scale.
@@ -20,11 +20,11 @@ renormalisation group, no subtraction and no scale.
 
 $$
 \boxed{\;
-\beta(\alpha)\Big|_{h\to0}=0,
+\beta(\alpha)\Big|_{\varepsilon_{\mathrm{cls}}\to0}=0,
 \qquad
-\gamma_m\Big|_{h\to0}=0,
+\gamma_m\Big|_{\varepsilon_{\mathrm{cls}}\to0}=0,
 \qquad
-\Gamma\Big|_{h\to0}=0,
+\Gamma\Big|_{\varepsilon_{\mathrm{cls}}\to0}=0,
 \qquad
 e(\mu)=e\ \text{for every }\mu
 \;}
@@ -35,7 +35,7 @@ the running article; it is not the anomaly's calculation, which belongs to corne
 statement that these numbers are zero in the theory. It is the ledger of what the corner's emptiness is, slot by
 slot.
 
-**Standing.** The density is the fixed Maxwell–Dirac one with one charge $e$. The corner sends $h/2\pi\to0$ at
+**Standing.** The density is the fixed Maxwell–Dirac one with one charge $e$. The corner sends $\varepsilon_{\mathrm{cls}}\to0$ at
 fixed $e$ and fixed masses. The full theory's values, quoted for contrast, are
 $\beta(\alpha)=\frac{2}{3\pi}\alpha^{2}=1.13\times10^{-5}$ at the electron mass, $\gamma_m=3\alpha/2\pi=3.48\times10^{-3}$
 and the axial anomaly's coefficient, which is exact and is not a power series in $\alpha$.
@@ -172,7 +172,7 @@ That economy is the reason the article states them together rather than one at a
 renormalisation-group equation, coupling at the next scale. The corner's chain is density, tree amplitude, cross
 section: the second link of the first chain has no counterpart, and the third link is a constant.
 
-**What the deletion leaves standing.** The Ward identity $Z_1=Z_2$ survives at $h/2\pi\to0$ as an identity among
+**What the deletion leaves standing.** The Ward identity $Z_1=Z_2$ survives at $\varepsilon_{\mathrm{cls}}\to0$ as an identity among
 the tree vertices, and it is why the corner has one charge and not two. The identity is a consequence of gauge
 invariance and not of the loop, so the corner keeps it while losing the anomalous dimensions it would otherwise
 relate.
