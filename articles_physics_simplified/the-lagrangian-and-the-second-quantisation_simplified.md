@@ -35,8 +35,8 @@ $$
 is the Peierls bracket; for a conjugate pair the same construction gives $\{\xi_{\mathrm{pot}}(x),\pi(y)\}=\partial_{y_{0}}G(x,y)$, a delta function at equal times. The hand check for the scalar: for $\mathcal{D}=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$ the difference of Green functions is the Pauli–Jordan function
 
 $$
-G(x,y)=\int\mathrm{d}^{3}\nu_{\Phi}\;\frac{\sin(\omega_{\mathrm{mode},m}\Delta r'^{0}/c)}{\omega_{\mathrm{mode},m}}\,e^{2\pi i\vec\nu_{\Phi}\cdot(\vec r-\vec r')},\qquad
-\omega_{\mathrm{mode},m}=c\sqrt{4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_{m}^{2}},
+G(x,y)=\int\mathrm{d}^{3}\nu_{\Phi}\;\frac{\sin(\omega_{\mathrm{mode},m}\Delta r'^{0})}{\omega_{\mathrm{mode},m}}\,e^{2\pi i\vec\nu_{\Phi}\cdot(\vec r-\vec r')},\qquad
+\omega_{\mathrm{mode},m}=\sqrt{4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_{m}^{2}},
 $$
 
 which vanishes at $\Delta r'^{0}=0$ and whose time derivative there is $\delta^{3}(\vec r-\vec r')$, so $\{\xi_{\mathrm{pot}}(\vec r),\xi_{\mathrm{pot}}(\vec r')\}=0$ and $\{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')$ — the canonical bracket is *derived* from the action's Green functions, not assumed. The Peierls bracket is used rather than the naive Poisson bracket of the momenta because it is defined on solutions and not on initial data, so it is invariant under field redefinitions and exists even when the Legendre transform is degenerate — for the corpus's first-order actions that is a necessity, not a convenience, since the momenta are constrained and the naive bracket would be inconsistent.

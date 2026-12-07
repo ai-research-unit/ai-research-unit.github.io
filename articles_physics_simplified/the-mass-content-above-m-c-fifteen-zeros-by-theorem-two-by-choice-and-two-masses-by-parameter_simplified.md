@@ -80,7 +80,7 @@ $$
 
 which is $2.7\times10^5$ proton masses, $4.9\times10^8$ electron masses and $1.4\times10^3$ times the heaviest quark; the third ratio is the one that decides whether any experiment can see it. Its wave number is $\nu_{m_1}=m_1=8.17\times10^{-15}$, so its Compton wavelength is $\lambda_{m_1}=1.224\times10^{14}$ — four orders below a proton radius, so a particle whose own wavelength is smaller than any hadron is not a constituent of anything the colliders have built, and no resonance at that scale has been seen.
 
-Three caveats, each the reason the estimate is not a prediction: the scale is a bound, and a larger $M_{\mathrm{VR}}$ scales $m_1$ up in proportion, so the numbers above are the smallest the reading allows; the scalar may be lighter, since nothing forbids $m_1\ll M_{\mathrm{VR}}/c^2$ and the corpus simply does not make the tuning; and the second mass is the first times $\sqrt{1+4\rho}$, so if $\rho$ is of order one the table describes both, while if $\rho\gg1$ the singlet is heavier by the square root of $\rho$.
+Three caveats, each the reason the estimate is not a prediction: the scale is a bound, and a larger $M_{\mathrm{VR}}$ scales $m_1$ up in proportion, so the numbers above are the smallest the reading allows; the scalar may be lighter, since nothing forbids $m_1\ll M_{\mathrm{VR}}$ and the corpus simply does not make the tuning; and the second mass is the first times $\sqrt{1+4\rho}$, so if $\rho$ is of order one the table describes both, while if $\rho\gg1$ the singlet is heavier by the square root of $\rho$.
 
 ### 6. What the article does not say
 

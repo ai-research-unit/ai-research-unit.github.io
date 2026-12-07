@@ -9,7 +9,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 $$
 \boxed{\;
-E_{\mathrm{bind}}=\frac{1}{2}\cdot\frac{\alpha^{2}m_ec^{2}}{2}=2.222\times10^{-28}
+E_{\mathrm{bind}}=\frac{1}{2}\cdot\frac{\alpha^{2}m_e}{2}=2.222\times10^{-28}
 \quad(m_{\mathrm{red}}=m_e/2),
 \qquad
 \Gamma_{\mathrm{ann}},\ C\ \text{are}\ \mathcal O(1)\ \text{outside}
@@ -23,7 +23,7 @@ $$
 The non-relativistic two-body Coulomb problem knows the two masses only through the reduced mass. For two particles of mass $m_e$ that is $m_e/2$, and the ground-state binding is half of hydrogen's:
 
 $$
-E_{\mathrm{bind}}=\frac{(m_e/2)\alpha^{2}c^{2}}{2}=\frac{4.444\times10^{-28}}{2}=2.222\times10^{-28},
+E_{\mathrm{bind}}=\frac{(m_e/2)\alpha^{2}}{2}=\frac{4.444\times10^{-28}}{2}=2.222\times10^{-28},
 \qquad
 2a_0=2.611\times10^{24}.
 $$
@@ -64,7 +64,7 @@ The corner supplies the Coulomb binding against which the relativistic and radia
 | quantity | value |
 |---|---|
 | reduced mass | $m_e/2$ |
-| binding | $\alpha^{2}m_ec^{2}/4=2.222\times10^{-28}$ |
+| binding | $\alpha^{2}m_e/4=2.222\times10^{-28}$ |
 | size | $2a_0=2.611\times10^{24}$ |
 | correction's order | $(Z\alpha)^{2}=5.3\times10^{-5}$ |
 | para lifetime | $9.250\times10^{32}$ (not the corner's) |

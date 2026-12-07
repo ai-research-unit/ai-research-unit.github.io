@@ -39,18 +39,18 @@ $$
 **The same expression on the material sector is the interval.** There the element is anti-Hermitian and reads
 
 $$
-\tilde P_\Phi=i\frac{E}{c}\,e_t+\vec p,\qquad \vec p\in\mathbb{R}^{3},
+\tilde P_\Phi=iE\,e_t+\vec p,\qquad \vec p\in\mathbb{R}^{3},
 $$
 
 so the same sum of squares gives
 
 $$
 \tilde P_\Phi\tilde P_\Phi^{\natural}=N(\tilde P_\Phi)
-=\Bigl(i\frac{E}{c}\Bigr)^{2}+\lvert\vec p\rvert^{2}
-=-\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2}.
+=\Bigl(iE\Bigr)^{2}+\lvert\vec p\rvert^{2}
+=-E^{2}+\lvert\vec p\rvert^{2}.
 $$
 
-**The norm is the only symbol the display needs.** On shell it is $N=-m^{2}c^{2}$, which is the mass-shell condition $\tilde P_\Phi\tilde P_\Phi^{\natural}=-m^{2}c^{2}$, and the sign is legible without a gloss: the coefficient carries the $i$, so the $i^{2}$ of $Q_t=iE/c$ is on the page.
+**The norm is the only symbol the display needs.** On shell it is $N=-m^{2}$, which is the mass-shell condition $\tilde P_\Phi\tilde P_\Phi^{\natural}=-m^{2}$, and the sign is legible without a gloss: the coefficient carries the $i$, so the $i^{2}$ of $Q_t=iE$ is on the page.
 
 **The norm is the only symbol for that number, here and in the two conventions articles.** A second letter would place a minus between two real squares with no $i$ in view, so the display alone would not show where the sign comes from, and read apart from its bridge sentence it would look like a second metric. The series has one metric, $\delta_{{\imath}{\jmath}}$, and it writes the norm.
 
@@ -71,10 +71,10 @@ $$
 because $i$ is central and its square is $-1$. So an informational element that is the $i$-multiple of a material one carries the opposite value:
 
 $$
-N(i\tilde P_\Phi)=-N(\tilde P_\Phi)=+m^{2}c^{2}.
+N(i\tilde P_\Phi)=-N(\tilde P_\Phi)=+m^{2}.
 $$
 
-**The mirror statement, in words.** An informational element carries the mass squared of its material mirror, with a plus sign. On shell the material element has $N=-m^{2}c^{2}$ and its mirror has $N=+m^{2}c^{2}$. The two are one number and one sign, and the sign says which sector the element lives in.
+**The mirror statement, in words.** An informational element carries the mass squared of its material mirror, with a plus sign. On shell the material element has $N=-m^{2}$ and its mirror has $N=+m^{2}$. The two are one number and one sign, and the sign says which sector the element lives in.
 
 **The corpus's own phrasing.** *Energy and Information* writes that the quaternionic form *is indefinite on both sectors and has inertia $(3,1)$ on $\mathbb{B}_{\Phi}$ and $(1,3)$ on $\mathbb{B}_{\Psi}$*. That is the statement of this section, in the vocabulary of forms.
 
@@ -300,7 +300,7 @@ so $N$ depends on the radius alone, it is largest at the centre, and it vanishes
 
 ### The Radius Is a Speed
 
-**The coordinate that fills the ball is a speed, and the corpus fixes that reading.** The radius is a hyperbolic tangent, $r=\lvert\vec s_\Psi\rvert=\tanh\rho$, the centre is the rest frame, the boundary is $c$, and a boost is a hyperbolic translation. Then
+**The coordinate that fills the ball is a speed, and the corpus fixes that reading.** The radius is a hyperbolic tangent, $r=\lvert\vec s_\Psi\rvert=\tanh\rho$, the centre is the rest frame, the boundary is the unit speed, and a boost is a hyperbolic translation. Then
 
 $$
 \gamma=\cosh\rho=\frac{1}{\sqrt{1-\lvert\vec s_\Psi\rvert^{2}}},\qquad
@@ -457,17 +457,17 @@ because $N(\tilde Q^{*})=\overline{N(\tilde Q)}$. The multiplier is a non-negati
 
 ### The Material Side: $m=0$ Is the Entry Fee
 
-**A massive element has a fixed negative norm, and no boost moves it.** On shell $\tilde P_\Phi\tilde P_\Phi^{\natural}=-m^{2}c^{2}$. With $E=\gamma mc^{2}$ and $\vec p=\gamma m\vec v$ the two terms cancel identically,
+**A massive element has a fixed negative norm, and no boost moves it.** On shell $\tilde P_\Phi\tilde P_\Phi^{\natural}=-m^{2}$. With $E=\gamma m$ and $\vec p=\gamma m\vec v$ the two terms cancel identically,
 
 $$
--\frac{E^{2}}{c^{2}}+\lvert\vec p\rvert^{2}
-=-\gamma^{2}m^{2}c^{2}\Bigl(1-v^{2}\Bigr)
-=-m^{2}c^{2},
+-E^{2}+\lvert\vec p\rvert^{2}
+=-\gamma^{2}m^{2}\Bigl(1-v^{2}\Bigr)
+=-m^{2},
 $$
 
 for every $\gamma$. The class is fixed by $m$ and by nothing the frame does.
 
-**The boundary is not approached. It is entered.** $E=\gamma mc^{2}$ diverges as $v\to c$, so a massive element would need unbounded energy to arrive, and it never does. The element on the cone is the one with $m=0$, and there $\gamma$ is undefined: the photon is on the boundary for every momentum, and no massive particle is near it at any energy.
+**The boundary is not approached. It is entered.** $E=\gamma m$ diverges as $v\to 1$, so a massive element would need unbounded energy to arrive, and it never does. The element on the cone is the one with $m=0$, and there $\gamma$ is undefined: the photon is on the boundary for every momentum, and no massive particle is near it at any energy.
 
 ### The Informational Side: One Cone, One Fee
 
@@ -578,7 +578,7 @@ $$
 
 so the entropy and every derivative of it vanish at $T=0$: the state arrives at the boundary flat to all orders. The specific heat $C=k_Bx^{2}\mathrm{sech}^{2}x$ vanishes at both ends, with the Schottky maximum $0.439\,k_B$ at $x=1.1997$ — the corpus article's numbers, quoted and not recomputed here.
 
-**Read with §*The Ideal Boundary*, cooling is a motion toward the boundary that stops strictly short of it.** Purity and absolute zero are one limit, and the reason no preparation reaches the one is the reason no boost reaches $c$.
+**Read with §*The Ideal Boundary*, cooling is a motion toward the boundary that stops strictly short of it.** Purity and absolute zero are one limit, and the reason no preparation reaches the one is the reason no boost reaches the unit speed.
 
 ### What the Reading Costs
 
@@ -683,8 +683,8 @@ Two hundred of two hundred random pairs fail. In one draw $\mathcal H(A)=9.79$ a
 | | material sector, $\mathbb{B}_{\Phi}$ | informational sector, $\mathbb{B}_{\Psi}$ |
 | --- | --- | --- |
 | the element | four-momentum $\tilde P_\Phi$ | state $\tilde{Ϛ}_\Psi$ |
-| $2\,\mathrm{Sc}$ | $2iE/c$, free (the frame) | $1$, fixed (normalisation) |
-| the norm $N$ | $-m^{2}c^{2}$, fixed | $\tfrac14\bigl(1-\lvert\vec s_\Psi\rvert^{2}\bigr)$, free |
+| $2\,\mathrm{Sc}$ | $2iE$, free (the frame) | $1$, fixed (normalisation) |
+| the norm $N$ | $-m^{2}$, fixed | $\tfrac14\bigl(1-\lvert\vec s_\Psi\rvert^{2}\bigr)$, free |
 | what moves it | the boost | coarse-graining only |
 | $N=0$ | the light cone | the pure states |
 | invariant under | congruence of norm one | $*$-unitary conjugation |
@@ -703,9 +703,9 @@ Two hundred of two hundred random pairs fail. In one draw $\mathcal H(A)=9.79$ a
 
 | | material, $\mathbb{B}_{\Phi}$ | informational, $\mathbb{B}_{\Psi}$ |
 | --- | --- | --- |
-| pinned by the definition of the object | $N=-m^{2}c^{2}$, the mass shell | $2\,\mathrm{Sc}=1$, the normalisation |
+| pinned by the definition of the object | $N=-m^{2}$, the mass shell | $2\,\mathrm{Sc}=1$, the normalisation |
 | $N$ of the element under a congruence | fixed | fixed |
-| $2\,\mathrm{Sc}$ of the element under a congruence | runs, $2iE/c$ | runs |
+| $2\,\mathrm{Sc}$ of the element under a congruence | runs, $2iE$ | runs |
 | does the group preserve the pinned coordinate? | yes | no |
 | what the sector's own reading does | stays put: $m$ does not run | must re-pin, and then runs |
 
@@ -723,7 +723,7 @@ Two hundred of two hundred random pairs fail. In one draw $\mathcal H(A)=9.79$ a
 
 **The mirror is therefore near and not perfect, and the imperfection is the subject's sharpest asymmetry.** In the material sector the coordinate the definition pins is also the coordinate the group preserves; in the informational sector it is not. Mass is pinned twice, by the definition and by the group. Normalisation is pinned once, by the definition alone, and the group spends it.
 
-**Verified.** On shell, $N=-m^{2}c^{2}$ at nine rapidities from $-2$ to $2$ to $1.8\times10^{-14}$ while $E/c$ runs from $1.60$ to $8.74$; a congruence with $\lvert N(U)\rvert=1$ preserves $N(\tilde{Ϛ}_\Psi)$ to $2.2\times10^{-16}$ while $2\,\mathrm{Sc}$ moves; and the re-pinned radius follows velocity addition to $3.3\times10^{-16}$.
+**Verified.** On shell, $N=-m^{2}$ at nine rapidities from $-2$ to $2$ to $1.8\times10^{-14}$ while $E$ runs from $1.60$ to $8.74$; a congruence with $\lvert N(U)\rvert=1$ preserves $N(\tilde{Ϛ}_\Psi)$ to $2.2\times10^{-16}$ while $2\,\mathrm{Sc}$ moves; and the re-pinned radius follows velocity addition to $3.3\times10^{-16}$.
 
 ## Two Traps
 
@@ -737,7 +737,7 @@ $$
 
 which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every positive multiple of the state, so it is a property of the state and not of the representative.
 
-**This also settles an apparent conflict between two uses of one symbol.** $N=-m^{2}c^{2}$ is a mass squared in the material reading and $N=\tfrac14\bigl(1-\lvert\vec s_\Psi\rvert^{2}\bigr)$ is an impurity at most $\tfrac14$ in the informational one. They are not two definitions. They are one form, read on two planes, in two sectors, with two different objects held fixed.
+**This also settles an apparent conflict between two uses of one symbol.** $N=-m^{2}$ is a mass squared in the material reading and $N=\tfrac14\bigl(1-\lvert\vec s_\Psi\rvert^{2}\bigr)$ is an impurity at most $\tfrac14$ in the informational one. They are not two definitions. They are one form, read on two planes, in two sectors, with two different objects held fixed.
 
 ## The Sign as Classifier
 
@@ -749,7 +749,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | $N=0$ | pure; the boundary of the cone |
 | $N<0$ | not a state: one eigenvalue is negative |
 
-**This is the mirror of the material reading.** A physical particle has $N<0$ there, because the mass shell is $N=-m^{2}c^{2}$. The same cone, read from the other side: the interior of the material cone is the region of negative $N$ and the interior of the state cone is the region of positive $N$.
+**This is the mirror of the material reading.** A physical particle has $N<0$ there, because the mass shell is $N=-m^{2}$. The same cone, read from the other side: the interior of the material cone is the region of negative $N$ and the interior of the state cone is the region of positive $N$.
 
 ## What Is Forced and What Is Dictionary
 
@@ -849,8 +849,8 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | $2\,\mathrm{Sc}\,\tilde Q$ | the normalisation; equal to the matrix trace of $\mathsf M_2(\tilde Q)$, the factor two being the dimension of the image |
 | $\tilde Q_\Psi=h_t e_t+i\vec h_\Psi$ | a Hermitian element of $\mathbb{B}_{\Psi}$; $h_t$ and $\vec h_\Psi$ real |
 | $N=h_t^{2}-\lvert\vec h_\Psi\rvert^{2}$ | the norm on the informational sector; real, inertia $(1,3)$, excess $-2$ |
-| $\tilde P_\Phi=iE/c\,e_t+\vec p$ | the four-momentum of the material sector |
-| $-E^{2}/c^{2}+\lvert\vec p\rvert^{2}$ | the norm there; real, inertia $(3,1)$, excess $+2$ |
+| $\tilde P_\Phi=iE\,e_t+\vec p$ | the four-momentum of the material sector |
+| $-E^{2}+\lvert\vec p\rvert^{2}$ | the norm there; real, inertia $(3,1)$, excess $+2$ |
 | $N(i\tilde Q)=-N(\tilde Q)$ | the switch between the sectors |
 | $\tilde{Ϛ}_\Psi=\tfrac12\bigl(e_t+i\vec s_\Psi\bigr)$ | a state; the Bloch vector $\vec s_\Psi$, $\lvert\vec s_\Psi\rvert\le1$; $2\,\mathrm{Sc}\,\tilde{Ϛ}_\Psi=1$ |
 | $N=\tfrac14\bigl(1-\lvert\vec s_\Psi\rvert^{2}\bigr)=\lambda_+\lambda_-$ | the impurity on the slice |
@@ -885,7 +885,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 | *Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary* | the polar split $U=LR$: $R$ unitary and Bures-isometric, $L$ Hermitian and Bures-distorting; trace preservation as the dividing line, so the three-way equivalence of Bures isometry, slice preservation and unitarity; the pole moving, the purity order reversing, the third law invisible and the conformal class surviving | *Biquaternion Universe Relativity* › *The Lorentz Transformation on the Informational Sector* › *Observables, states and forms*, after *The Lorentz Group on the Bloch Ball* | **written:** `articles_physics/bures-isometries-of-the-bloch-ball.md` |
 | *The Wigner Angle of Two Boosts: Closed Form, Axis and Composition* | the closed form for $\Omega$; the axis $\pm\vec u_1\times\vec u_2$; that the number is shared because it is a property of $\mathbb{B}$; the gyrogroup reading | *Biquaternion Universe Relativity* › *The Lorentz Transformation* › *The decompositions and the kinds of transformation* | **written:** `articles_physics/the-wigner-angle-of-two-boosts.md` |
 | *The Gibbs Path Is Not a Group Orbit* | thermalisation excluded from the reversible group; the channel as the only possible generator; a thermodynamics of states rather than of motions | *Biquaternion Universe Relativity* › *The Lorentz Transformation on the Informational Sector* › *Thermality* | **written:** `articles_physics/the-gibbs-path-is-not-a-group-orbit.md` |
-| *Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound* | $\theta=\beta\lvert\vec h_\Psi\rvert$ as the rapidity of the thermal family; the family as one renormalised congruence orbit of the centre; rapidities add and radii compose; the unreachability of $T=0$ and of $c$ as one bound | *Biquaternion Universe Relativity* › *The Lorentz Transformation on the Informational Sector* › *Thermality* | **written:** `articles_physics/inverse-temperature-as-a-rapidity.md` |
+| *Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound* | $\theta=\beta\lvert\vec h_\Psi\rvert$ as the rapidity of the thermal family; the family as one renormalised congruence orbit of the centre; rapidities add and radii compose; the unreachability of $T=0$ and of the unit speed as one bound | *Biquaternion Universe Relativity* › *The Lorentz Transformation on the Informational Sector* › *Thermality* | **written:** `articles_physics/inverse-temperature-as-a-rapidity.md` |
 | *Impurity in a Boosted Frame: The Invariant and the Read Value* | that a congruence takes a state off its slice, and that the re-pinned impurity runs by velocity addition while $N$ of the element does not | *Biquaternion Universe Relativity* › *The Lorentz Transformation on the Informational Sector* › *Thermality*, adjacent to the two above | **written:** `articles_physics/impurity-in-a-boosted-frame.md` |
 | *The Wigner Rotation in a Single State and in a Traced Pair* | that no single state registers $R$; that only a comparison does; and what follows for frame-dependent entanglement | *Biquaternion Universe Relativity* › *The Lorentz Transformation on the Informational Sector* › *The action on the ball* | **written:** `articles_physics/the-wigner-rotation-in-a-single-state-and-in-a-traced-pair.md` |
 | a section in *Quantum Thermodynamics in Biquaternionic Form* | the third law as the unattainability of the pure boundary: the three formulations, which one is proved and which imported, and the degenerate Hamiltonian with its residual entropy | *Relativistic Quantum Thermodynamics* › *The Ledger*, after *The Thermodynamics of a Quantum Fluid* | **written:** §*The Third Law in Three Formulations* in `articles_physics/quantum-thermodynamics-in-biquaternionic-form.md` — the Nernst form proved and shown to be $S=-N\log N+N+O(N^{2}\log N)$, unattainability imported and identified with the Gibbs path lying on no orbit, the absolute-entropy form refuted by $\vec h_\Psi=0$ giving $N=\tfrac14$ and $S=\log2$ at every $\beta$ |
@@ -910,7 +910,7 @@ which is $1-\lvert\vec s_\Psi\rvert^{2}$ on the slice and is unchanged on every 
 2. *Bures Isometries of the Bloch Ball: Rotations, the Slice and the Conformal Boundary.* A theorem with a short proof and a large consequence, and it closes the question of what the hemisphere is for.
 3. *The Wigner Angle of Two Boosts.* The closed form, the axis and the shared number.
 4. *The Gibbs Path Is Not a Group Orbit.* The non-orbit theorem and the necessity of a channel.
-5. *Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound.* The renormalised orbit, the addition law and the one bound shared by $T=0$ and $c$.
+5. *Inverse Temperature as a Rapidity: Translation, Addition and the Common Bound.* The renormalised orbit, the addition law and the one bound shared by $T=0$ and the unit speed.
 6. *Impurity in a Boosted Frame.* What a boosted observer measures, and why the number runs while $N$ does not.
 7. *The Wigner Rotation in a Single State and in a Traced Pair.* Short, and it prevents the error of reading $R$ off a single state.
 8. *The Third Law in Three Formulations.* Now a section in *Quantum Thermodynamics in Biquaternionic Form*: the rate laws an article would have proved are in 5 and 9.

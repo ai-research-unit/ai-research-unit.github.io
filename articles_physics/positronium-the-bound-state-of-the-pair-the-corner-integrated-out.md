@@ -20,7 +20,7 @@ rather than $(Z\alpha)^{2}$. The corner is right about the energy and wrong abou
 
 $$
 \boxed{\;
-E_{\mathrm{bind}}=\frac{1}{2}\cdot\frac{\alpha^{2}m_ec^{2}}{2}=2.222\times10^{-28}
+E_{\mathrm{bind}}=\frac{1}{2}\cdot\frac{\alpha^{2}m_e}{2}=2.222\times10^{-28}
 \quad\text{(reduced mass }m_e/2\text{)},
 \qquad
 \Gamma_{\mathrm{ann}}\ \text{and}\ C\ \text{are}\ \mathcal O(1)\ \text{outside}
@@ -47,7 +47,7 @@ two masses only through the reduced mass. For two particles of mass $m_e$ the re
 binding of the ground state is
 
 $$
-E_{\mathrm{bind}}=\frac{(m_e/2)\alpha^{2}c^{2}}{2}=\frac{1}{2}\cdot4.444\times10^{-28}=2.222\times10^{-28}.
+E_{\mathrm{bind}}=\frac{(m_e/2)\alpha^{2}}{2}=\frac{1}{2}\cdot4.444\times10^{-28}=2.222\times10^{-28}.
 $$
 
 The corner's Schrödinger equation does not know that the two particles are a particle and an antiparticle; it knows
@@ -141,7 +141,7 @@ properties.
 ## The Field Equation
 
 **The two-body equation.** The corner's field equation for the pair is the Schrödinger equation with the reduced mass
-$m_e/2$, so every binding is half the hydrogen binding at the same coupling: $\tfrac12\alpha^{2}(m_e/2)c^{2}=2.222\times10^{-28}$.
+$m_e/2$, so every binding is half the hydrogen binding at the same coupling: $\tfrac12\alpha^{2}(m_e/2)=2.222\times10^{-28}$.
 The factor of one half in the mass and the factor of one half in the energy are the same factor of one half, and
 confusing them is the standard error about positronium.
 
@@ -167,7 +167,7 @@ subtraction is the same matching the four-coefficient article performs, applied 
 in an $s$-state is finite while its loop corrections are not. The divergence is absorbed at the matching scale, and
 the absorbed piece is the coefficient's scheme dependence.
 
-**The widths' order.** The annihilation widths are of order $\alpha^{5}m_ec^{2}$: two powers for the two-photon
+**The widths' order.** The annihilation widths are of order $\alpha^{5}m_e$: two powers for the two-photon
 amplitude, three for the Coulomb wavefunction's value at the origin. The corner produces the wavefunction and not the
 amplitude, so it produces the scaling and not the rate.
 
@@ -176,7 +176,7 @@ coefficient is fixed, and the fixing is the whole of the subtraction. The corner
 finite theory whose one input is the residue of the channel it deleted.
 
 **The factor of one half, counted.** The Rydberg for a two-body system at coupling $\alpha$ is
-$\tfrac12\alpha^{2}(m_e/2)c^{2}$, and $\alpha^{2}m_ec^{2}/4=2.222\times10^{-28}$. Hydrogen's $4.444\times10^{-28}$ is twice that, and the
+$\tfrac12\alpha^{2}(m_e/2)$, and $\alpha^{2}m_e/4=2.222\times10^{-28}$. Hydrogen's $4.444\times10^{-28}$ is twice that, and the
 ratio of two is the reduced mass's ratio to the electron's mass, not a dynamical suppression.
 
 **The correction's order.** The annihilation and relativistic corrections are of relative order $\alpha^{2}$, which
@@ -185,7 +185,7 @@ total to four significant figures, and its error bar is the fine structure's, wh
 corner carries everywhere.
 
 **What the widths are not.** The widths are not corrections to the binding: they are the state's decay rate, of order
-$\alpha^{5}m_ec^{2}$, and they require the two-photon or three-photon amplitude the corner does not have. The corner
+$\alpha^{5}m_e$, and they require the two-photon or three-photon amplitude the corner does not have. The corner
 can state the scaling and cannot state the rate, and the two statements are independent.
 
 **The ground state's two lifetimes.** Para-positronium's two-photon lifetime is $9.250\times10^{32}$ and

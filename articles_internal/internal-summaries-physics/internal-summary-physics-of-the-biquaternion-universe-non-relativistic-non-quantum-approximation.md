@@ -4,7 +4,7 @@
 
 **What this file is.** A compressed map of the category *Biquaternion Universe Non Relativistic Non Quantum Approximation*, twenty-five articles. It gives the objects, the boxed equations and the non-trivial claims. No proofs: an agent re-derives them. Every formula is copied from the source article named in the section.
 
-**What the category does.** It keeps the algebra and drops both $\frac{h}{2\pi}$ and $1/c$. What remains is classical mechanics, classical rotation, classical electromagnetism and classical thermodynamics, written in $\mathbb{B}$. It is the ground floor of the physics corpus, and every later category returns to it in a limit.
+**What the category does.** It keeps the algebra and drops $\frac{h}{2\pi}$; the non-relativistic side is the slow-motion limit $v\to0$. What remains is classical mechanics, classical rotation, classical electromagnetism and classical thermodynamics, written in $\mathbb{B}$. It is the ground floor of the physics corpus, and every later category returns to it in a limit.
 
 **The two structural gains of the algebra at this level.** The phase space is one quaternion, with the metric as the real part and the symplectic form as the imaginary part. The rotation is one rotor, with the angular velocity as $\tilde u^{\natural}d\tilde u/dr'_t$ and no Euler angles.
 
@@ -73,17 +73,17 @@ $$
 $$
 
 $$
-\boxed{\;\vec\omega_b=+2c\,\tilde u^{\natural}\frac{d\tilde u}{dr'_t},\qquad
-\vec\omega_s=+2c\,\frac{d\tilde u}{dr'_t}\tilde u^{\natural}\;}
+\boxed{\;\vec\omega_b=+2\,\tilde u^{\natural}\frac{d\tilde u}{dr'_t},\qquad
+\vec\omega_s=+2\,\frac{d\tilde u}{dr'_t}\tilde u^{\natural}\;}
 $$
 
 $$
-c\,I\frac{d\vec\omega}{dr'_t}+\vec\omega\times I\vec\omega=\vec\tau,
+I\frac{d\vec\omega}{dr'_t}+\vec\omega\times I\vec\omega=\vec\tau,
 \qquad
-c\,I_1\dot\omega_1=(I_2-I_3)\omega_2\omega_3+\tau_1\quad\text{and cyclic.}
+I_1\dot\omega_1=(I_2-I_3)\omega_2\omega_3+\tau_1\quad\text{and cyclic.}
 $$
 
-**The non-trivial claim.** The angular velocity is the logarithmic derivative of the rotor, and the Euler equations are the statement that the derivative of the rotor has a vanishing scalar part. The body frame and the space frame are the two sides of one derivative: $d\tilde u=\tilde u\,\vec\omega_b\,dr'_t/(2c)=\vec\omega_s\,\tilde u\,dr'_t/(2c)$.
+**The non-trivial claim.** The angular velocity is the logarithmic derivative of the rotor, and the Euler equations are the statement that the derivative of the rotor has a vanishing scalar part. The body frame and the space frame are the two sides of one derivative: $d\tilde u=\tilde u\,\vec\omega_b\,dr'_t/2=\vec\omega_s\,\tilde u\,dr'_t/2$.
 
 **Hannay's angles.**
 
@@ -235,7 +235,7 @@ $$
 
 $$
 \{f,g\}\leftrightarrow\frac{1}{i \frac{h}{2\pi}}[f,g],\qquad
-\vec\omega_b=2c\,\tilde u^{\natural}\dot{\tilde u},\qquad
+\vec\omega_b=2\,\tilde u^{\natural}\dot{\tilde u},\qquad
 \mathcal S=h\bigl(\sqrt{1-4\,\mathrm{Sc}\langle\tilde{Ϛ}_\Psi\rangle_{\natural}}\bigr).
 $$
 

@@ -28,10 +28,10 @@ The conventions are those of the companion articles. The biquaternion algebra is
 $$
 \Lambda = \exp\!\left(+\frac{\theta_{\mathrm{rpd}}}{2}\,i\vec u_{\mathrm b}\right)
 = \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b},
-\qquad \Lambda\,\tilde{V}_{\Phi,\mathrm{lab}}\,\Lambda^{*} = ic\,e_t ,
+\qquad \Lambda\,\tilde{V}_{\Phi,\mathrm{lab}}\,\Lambda^{*} = i\,e_t ,
 $$
 
-with $\tilde{V}_{\Phi,\mathrm{lab}} = \gamma(ic\,e_t + \vec v)$ and $\vec u_{\mathrm b} = \vec u_v$. This is the convention of the companion article on the Lorentz transformation, and it is used consistently below.
+with $\tilde{V}_{\Phi,\mathrm{lab}} = \gamma(i\,e_t + \vec v)$ and $\vec u_{\mathrm b} = \vec u_v$. This is the convention of the companion article on the Lorentz transformation, and it is used consistently below.
 
 ## The Rotor as a Group Action on the Algebra
 
@@ -155,7 +155,7 @@ $$
 
 So: **on the coadjoint orbit, $SU(2)$ action and the Hamiltonian flow of the corresponding linear Hamiltonian are the same one-parameter group.** The map $G \mapsto H_G$ is a linear isomorphism from the compact Lie algebra $\mathrm{SU}(2)$ (the scalar-free real pure quaternions) onto the space of linear functions $\mathrm{span}\{S_1, S_2, S_3\}$ on the orbit, and it intertwines the exponential map of $SU(2)$ with the Hamiltonian flow. This is the exact sense of the similitude.
 
-Read in the other direction, this is the free rotor's geodesic flow seen on the orbit. The one-parameter subgroups $\tilde u_{\mathrm r}(r'_t)=\tilde u_{\mathrm r}(0)\exp(+\tfrac12\vec\omega_br'_t/c)$ that the companion article *The Non-Quantum Limit of the Action Principle and the Lagrangian* obtains by extremising the rotor action are the integral curves of $H_G$, which is **linear** in the orbit coordinate $\vec S$. The generator is not the Legendre transform of the kinetic energy: that is the quadratic Casimir $\tfrac12\vec S\cdot\vec S$, which has vanishing bracket with every $S_i$ and therefore generates no flow at all — it is a constant of the motion, not a generator. That article's free particle is the other extreme, an abelian carrier whose Hamiltonian is quadratic in the momentum, $H=\langle\tilde p\rangle_{\natural}/2m$. The geodesic flow is Hamiltonian at both ends; what differs between the ends is the carrier.
+Read in the other direction, this is the free rotor's geodesic flow seen on the orbit. The one-parameter subgroups $\tilde u_{\mathrm r}(r'_t)=\tilde u_{\mathrm r}(0)\exp(+\tfrac12\vec\omega_br'_t)$ that the companion article *The Non-Quantum Limit of the Action Principle and the Lagrangian* obtains by extremising the rotor action are the integral curves of $H_G$, which is **linear** in the orbit coordinate $\vec S$. The generator is not the Legendre transform of the kinetic energy: that is the quadratic Casimir $\tfrac12\vec S\cdot\vec S$, which has vanishing bracket with every $S_i$ and therefore generates no flow at all — it is a constant of the motion, not a generator. That article's free particle is the other extreme, an abelian carrier whose Hamiltonian is quadratic in the momentum, $H=\langle\tilde p\rangle_{\natural}/2m$. The geodesic flow is Hamiltonian at both ends; what differs between the ends is the carrier.
 
 ## The Rotor Normalisation and Its Counterpart
 
@@ -209,7 +209,7 @@ $$
 \Lambda \;=\; \exp\!\left(+\frac{\theta_{\mathrm{rpd}}}{2}\,i\vec u_{\mathrm b}\right) \;=\; \cosh\frac{\theta_{\mathrm{rpd}}}{2} + i\sinh\frac{\theta_{\mathrm{rpd}}}{2}\,\vec u_{\mathrm b} ,
 $$
 
-which satisfies $\langle \Lambda\rangle_{\natural} = e_t$ and is Hermitian, $\Lambda^{*} = \Lambda$. Acting on the laboratory four-velocity $\tilde{V}_{\Phi,\mathrm{lab}} = \gamma(ic\,e_t + \vec v)$ with $\vec u_{\mathrm b} = \vec u_v$, it gives the rest-frame four-velocity, $\Lambda\,\tilde{V}_{\Phi,\mathrm{lab}}\,\Lambda^{*} = ic\,e_t$; verified at $v = 0.3$ and $v = 0.6$ (the transformed time component is $3.000i = ic$ with $c = 3$, and the spatial part vanishes at the $10^{-16}$ level). The rotor conjugation by a boost also preserves $\mathbb{B}_{\Phi}$ and the biquaternion norm, as it must.
+which satisfies $\langle \Lambda\rangle_{\natural} = e_t$ and is Hermitian, $\Lambda^{*} = \Lambda$. Acting on the laboratory four-velocity $\tilde{V}_{\Phi,\mathrm{lab}} = \gamma(i\,e_t + \vec v)$ with $\vec u_{\mathrm b} = \vec u_v$, it gives the rest-frame four-velocity, $\Lambda\,\tilde{V}_{\Phi,\mathrm{lab}}\,\Lambda^{*} = i\,e_t$; verified at $v = 0.3$ and $v = 0.6$ (the transformed time component is $i$, and the spatial part vanishes at the $10^{-16}$ level). The rotor conjugation by a boost also preserves $\mathbb{B}_{\Phi}$ and the biquaternion norm, as it must.
 
 The generator of this rotor is $G = \tfrac{1}{2} i\vec u_{\mathrm b}$ (so that $\Lambda = \exp(\theta_{\mathrm{rpd}} G)$), which lies in the **scalar-free part of $\mathbb{B}_{\Psi}$**, not in $\mathbb{B}_{\Phi}$. Its action on the algebra is the anticommutator $\zeta_G(\tilde{Q}) = GX + XG$, which, as computed above, is **not a derivation** of $\mathbb{B}$: the Leibniz defect is $0.51$ on a representative case, and the finite map $\rho(\Lambda)$ is not an algebra automorphism (defect $0.62$). So in the boost sector the rotor is still a group action on the algebra and still preserves the biquaternion norm, but it is an action by linear maps that are **not algebra automorphisms**, generated by a linear map that is **not a derivation**.
 
@@ -225,14 +225,14 @@ The same distinction appears in the companion treatment of the Lorentz group: th
 
 ## Where the Resemblance Breaks (4): Free Motion and Translation
 
-The most basic non-rotor Hamiltonian flow is free motion. On the phase plane $(q,p)$ with $H=p^{2}/(2mc^{2})$, the flow is the **shear**
+The most basic non-rotor Hamiltonian flow is free motion. On the phase plane $(q,p)$ with $H=p^{2}/(2m)$, the flow is the **shear**
 
 
 $$
 (q, p) \;\longmapsto\; \left(q + \frac{p}{m}r'_t,\; p\right),
 $$
 
-which translates by an amount proportional to the momentum. Represent a material four-vector as $\tilde R_\Phi = ic\,e_t + q\,\vec e_x$, with biquaternion norm $\langle\tilde R_\Phi\rangle_{\natural} = -c^2 + q^2$. The shear changes $q$, hence changes $\langle\cdot\rangle_{\natural}$: with $c = 3$, $q = 1$, $p/m = 0.7$, the biquaternion norm moves from $-8.0000$ at $r'_t = 0$ to $-7.1775$ at $r'_t = 0.5$ and $-6.1100$ at $r'_t = 1.0$. A rotor conjugation preserves the biquaternion norm, so this flow is **not** any rotor conjugation — not a rotor flow, and not even a norm-preserving map.
+which translates by an amount proportional to the momentum. Represent a material four-vector as $\tilde R_\Phi = i\,e_t + q\,\vec e_x$, with biquaternion norm $\langle\tilde R_\Phi\rangle_{\natural} = -1 + q^2$. The shear changes $q$, hence changes $\langle\cdot\rangle_{\natural}$: with $q = 1$ and $p/m = 0.7$, the biquaternion norm moves from $0.0000$ at $r'_t = 0$ to $0.8225$ at $r'_t = 0.5$ and $1.8900$ at $r'_t = 1.0$. A rotor conjugation preserves the biquaternion norm, so this flow is **not** any rotor conjugation — not a rotor flow, and not even a norm-preserving map.
 
 The obstruction is the one identified in the companion article on the Poincaré group: a rotor conjugation is linear in $\tilde{Q}$ and fixes the origin, $\Lambda\,0\,\Lambda^{*} = 0$, while a translation is affine and moves the origin. No unit-norm biquaternion generates a shift, and the dimension count settles it as well: the restricted Poincaré group has ten real dimensions and $SU(2)$ six. Correspondingly, the generator of a translation, $\partial/\partial R_{\imath}$, is a derivation of the algebra of functions but is **not an inner derivation** of $\mathbb{B}$ — the same failure as in the non-linear example, in a sharper form: there the generator was the inner derivation of a point-dependent element of the algebra, here it is not the inner derivation of any element at all. The free-particle Hamiltonian flow is thus a canonical flow with no rotor behind it: the two constructions, which coincide on the compact orbit for linear Hamiltonians, part company already at the level of the simplest free system.
 

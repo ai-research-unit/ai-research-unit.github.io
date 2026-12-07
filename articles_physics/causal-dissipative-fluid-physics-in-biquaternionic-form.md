@@ -55,7 +55,7 @@ $$
 \tau_{q}\,\frac{dq_{\imath}}{d\tau}+q_{\imath}=-\kappa_{\mathrm{th}}\,\partial_{\imath} T ,
 $$
 
-the displays at the head of the article, with $\tau$ the proper time along the flow and every index low. The derivative is the comoving one, $\frac{d}{d\tau}=v_{\Phi,\imath}\partial_{\imath}$ in components — no factor of $c$, because a velocity times a gradient is already a rate: $v_{\Phi,t}\partial_t=ic\gamma\,(-i\partial/\partial r'_t)=c\gamma\,\partial/\partial r'_t$ and $v_{\Phi,k}\partial_{\imath}$ together give $\gamma(c\,\partial/\partial r'_t+\vec v\cdot\vec\nabla_\Phi)=\gamma\,d/dt$, which is $d/d\tau$ for a flow of Lorentz factor $\gamma$. A reader who inserts a $c$ here will find the relaxation times off by that factor against the front speeds of the next section, which are built from $\sqrt{D_{\mathrm{th}}/\tau_q}$ with $D_{\mathrm{th}}$ a diffusivity.
+the displays at the head of the article, with $\tau$ the proper time along the flow and every index low. The derivative is the comoving one, $\frac{d}{d\tau}=v_{\Phi,\imath}\partial_{\imath}$ in components — no extra factor, because a velocity times a gradient is already a rate: $v_{\Phi,t}\partial_t=i\gamma\,(-i\partial/\partial r'_t)=\gamma\,\partial/\partial r'_t$ and $v_{\Phi,k}\partial_{\imath}$ together give $\gamma(\partial/\partial r'_t+\vec v\cdot\vec\nabla_\Phi)=\gamma\,d/dt$, which is $d/d\tau$ for a flow of Lorentz factor $\gamma$. A reader who inserts a separate factor here will find the relaxation times off against the front speeds of the next section, which are built from $\sqrt{D_{\mathrm{th}}/\tau_q}$ with $D_{\mathrm{th}}$ a diffusivity.
 
 The relaxation time is a transport coefficient of the same standing as the viscosity, and the second law constrains it: the production's new terms are quadratic in the fluxes and divided by the relaxation times, so a positive production requires the relaxation times to be positive as well as the coefficients.
 
@@ -78,7 +78,7 @@ Does not change: the entropy current's form. [The Local Entropy Current](the-loc
 A relaxation time is a microscopic time, and the theory is a fluid-physical one only while it is short against the macroscopic time.
 
 $$
-\mathrm{Kn}_{\tau}=\frac{\tau_{q}}{L/c},
+\mathrm{Kn}_{\tau}=\frac{\tau_{q}}{L},
 $$
 
 the ratio of the relaxation time to the light-crossing time of the system's size $L$, which plays the role of the Knudsen number for the causal theory. The expansion is in this ratio, so the relaxation equation is a controlled correction while $\mathrm{Kn}_\tau\ll1$ and an uncontrolled model when it is not.
@@ -93,7 +93,7 @@ Not necessarily a mean free time. In a kinetic derivation it is of the order of 
 
 Not a cutoff. The relaxation equation is a differential equation, not a modification of the spectrum above some wave number; the theory has modes at every wave number and the front speed is what limits their propagation, which is why the causal statement is a statement about the dispersion relation's asymptotics and not about a truncation.
 
-Not a free parameter. The second law fixes its sign and the causality condition bounds it below by $D_{\mathrm{th}}/c^{2}$; so a fit that yields a relaxation time below that bound yields a theory that is not causal, and the bound is the article's one predictive statement about the coefficient.
+Not a free parameter. The second law fixes its sign and the causality condition bounds it below by $D_{\mathrm{th}}$; so a fit that yields a relaxation time below that bound yields a theory that is not causal, and the bound is the article's one predictive statement about the coefficient.
 
 ## Causal Propagation
 
@@ -123,28 +123,28 @@ $$
 v_{\mathrm{frt}}=\sqrt{\frac{D_{\mathrm{th}}}{\tau_{q}}} ,
 $$
 
-the speed at which the shortest wavelengths travel and therefore the fastest signal the theory permits. **Causality is the statement $v_{\mathrm{frt}}\le c$**, which is the inequality
+the speed at which the shortest wavelengths travel and therefore the fastest signal the theory permits. **Causality is the statement $v_{\mathrm{frt}}\le 1$**, which is the inequality
 
 $$
-D_{\mathrm{th}}\le\tau_{q}\,c^{2},
+D_{\mathrm{th}}\le\tau_{q},
 $$
 
 a condition on the relaxation time and not on the diffusivity alone. The article states it as the theory's causality condition and notes that it is a constraint the second law does not supply — the entropy inequality fixes signs, and causality fixes magnitudes.
 
 ### Numbers
 
-The front speed was evaluated at four pairs, and one of them is acausal, which is the point of the table. The diffusivity enters as the length $D_{\mathrm{th}}/c$, because $\sqrt{D_{\mathrm{th}}/\tau_{q}}$ is a speed only when the diffusivity carries its own length$^{2}$/time.
+The front speed was evaluated at four pairs, and one of them is acausal, which is the point of the table. The diffusivity and the relaxation time set it, $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_{q}}$.
 
-| $D_{\mathrm{th}}/c$ | $\tau_{q}$ | $v_{\mathrm{frt}}$ | verdict |
+| $D_{\mathrm{th}}$ | $\tau_{q}$ | $v_{\mathrm{frt}}$ | verdict |
 |---|---|---|---|
 | $2.468\times10^{18}$ | $1.234\times10^{19}$ | $0.4472$ | causal |
 | $4.937\times10^{18}$ | $2.468\times10^{19}$ | $0.4472$ | causal |
 | $1.234\times10^{19}$ | $1.234\times10^{19}$ | $1.0000$ | marginal |
 | $2.468\times10^{19}$ | $1.234\times10^{19}$ | $1.4142$ | acausal |
 
-The third row is the boundary and the fourth is past it, so the condition $D_{\mathrm{th}}\le\tau_q c^{2}$ is not a formality: a physical diffusivity with too short a relaxation time gives a theory whose fastest signal outruns light, and that is exactly the defect the first-order theory has in the limit $\tau_q\to0$.
+The third row is the boundary and the fourth is past it, so the condition $D_{\mathrm{th}}\le\tau_q$ is not a formality: a physical diffusivity with too short a relaxation time gives a theory whose fastest signal outruns light, and that is exactly the defect the first-order theory has in the limit $\tau_q\to0$.
 
-The dispersion, evaluated twice at $k=8.103\times10^{-20}$. With $D_{\mathrm{th}}/c=4.937\times10^{18}$ and $\tau_{q}=2.468\times10^{19}$ the roots are $\omega=0.741\,620-0.500\,000\,i$ and its conjugate's negative, so the phase speed is $\mathrm{Re}\,\omega/k=0.370\,810\,c$ and the damping rate is $0.500\,000$ per $2.468\times10^{19}$. With $D_{\mathrm{th}}/c=1.234\times10^{18}$ and the same $\tau_q$ the roots are $-0.276\,393\,i$ and $-0.723\,607\,i$, both purely imaginary, so the mode is over-damped and does not propagate at that wave number. The threshold between the two behaviours is $D_{\mathrm{th}}/c=1.543\times10^{18}$ at $k=8.103\times10^{-20}$ and $\tau_q=2.468\times10^{19}$, which is $1/(4k^{2}\tau_q)$ and is the discriminant's zero.
+The dispersion, evaluated twice at $k=8.103\times10^{-20}$. With $D_{\mathrm{th}}=4.937\times10^{18}$ and $\tau_{q}=2.468\times10^{19}$ the roots are $\omega=0.741\,620-0.500\,000\,i$ and its conjugate's negative, so the phase speed is $\mathrm{Re}\,\omega/k=0.370\,810$ and the damping rate is $0.500\,000$ per $2.468\times10^{19}$. With $D_{\mathrm{th}}=1.234\times10^{18}$ and the same $\tau_q$ the roots are $-0.276\,393\,i$ and $-0.723\,607\,i$, both purely imaginary, so the mode is over-damped and does not propagate at that wave number. The threshold between the two behaviours is $D_{\mathrm{th}}=1.543\times10^{18}$ at $k=8.103\times10^{-20}$ and $\tau_q=2.468\times10^{19}$, which is $1/(4k^{2}\tau_q)$ and is the discriminant's zero.
 
 What the numbers establish and what they do not. They establish that the relaxation equation has the two regimes and that the front speed is $\sqrt{D_{\mathrm{th}}/\tau_q}$; **they do not establish that a given fluid's coefficients satisfy the causality condition**, which is a statement about the fluid and not about the equation.
 
@@ -162,7 +162,7 @@ with the mass $m$ in the denominator, and it is not decoration. A viscosity over
 
 So each channel has its own causality condition and the theory is causal only if all three hold. The article writes the three because a single satisfied channel is the commonest way a causal claim is made falsely.
 
-The combined condition, in one line. With $v_{\mathrm{snd}}$ the sound speed, the Israel–Stewart system is causal when the three front speeds and the sound speed are all at most $c$; the sound speed's own bound is the equation of state's and not the relaxation's, and the article does not conflate the two.
+The combined condition, in one line. With $v_{\mathrm{snd}}$ the sound speed, the Israel–Stewart system is causal when the three front speeds and the sound speed are all at most the unit speed; the sound speed's own bound is the equation of state's and not the relaxation's, and the article does not conflate the two.
 
 ## Positivity and Stability
 
@@ -192,7 +192,7 @@ The stability statement, in its final form. The causal theory is stable, causal 
 
 ## What Is Established and What Is Interpretation
 
-Established, and standard. That the first-order theory is parabolic, acausal and unstable; that the Israel–Stewart relaxation equations restore hyperbolicity; that the front speed of each channel is the square root of a diffusivity over a relaxation time; that causality is the condition that those speeds not exceed $c$; that the equilibrium is stable when the energy's second variation is positive definite in the fluxes; that the first-order theory is the singular limit of the causal one.
+Established, and standard. That the first-order theory is parabolic, acausal and unstable; that the Israel–Stewart relaxation equations restore hyperbolicity; that the front speed of each channel is the square root of a diffusivity over a relaxation time; that causality is the condition that those speeds not exceed the unit speed; that the equilibrium is stable when the energy's second variation is positive definite in the fluxes; that the first-order theory is the singular limit of the causal one.
 
 What the corpus contributes, and it is only notation. The relaxation equations written on elements with every index low; the comoving derivative written as a contraction with the flow's components; and the inheritance of the entropy article's Hermiticity declaration, so that the positivity section writes no fresh $\mathrm{Re}$. No new physics is claimed, and the article's transcription sentence says so.
 
@@ -204,7 +204,7 @@ Interpretation, and there is none in this article beyond the transcription. The 
 
 The first-order theory's three algebraic relations make the shear, bulk and heat channels parabolic, so a signal travels unboundedly fast and the equilibrium is unstable against short wavelengths. The Israel–Stewart corrections replace them by three relaxation equations, $\tau_{\Pi}\dot\Pi+\Pi=-\zeta\theta$, $\tau_{\pi}\dot\pi_{k\jmath}+\pi_{k\jmath}=-2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},k\jmath}$ and $\tau_{q}\dot q_{\imath}+q_{\imath}=-\kappa_{\mathrm{th}}\partial_{\imath} T$, with six coefficients instead of three and a system that is second order in time for the fluxes.
 
-The dispersion relation $\omega^{2}+(i/\tau_q)\omega-(D_{\mathrm{th}}/\tau_q)k^{2}=0$ gives two over-damped modes when $D_{\mathrm{th}}k^{2}\tau_q<\tfrac14$ and two propagating ones above it, with the asymptotic front speed $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$. Evaluated: $0.4472\,c$ for $(2.468\times10^{18},1.234\times10^{19})$ and $(4.937\times10^{18},2.468\times10^{19})$, $c$ exactly for $(1.234\times10^{19},1.234\times10^{19})$ and $1.4142\,c$ for $(2.468\times10^{19},1.234\times10^{19})$, so the causality condition $D_{\mathrm{th}}\le\tau_qc^{2}$ is a real constraint. At $k=8.103\times10^{-20}$ with $D_{\mathrm{th}}/c=4.937\times10^{18}$ and $\tau_q=2.468\times10^{19}$ the root is $0.741\,620-0.500\,000\,i$, a phase speed of $0.370\,810\,c$; at $D_{\mathrm{th}}/c=1.234\times10^{18}$ the roots are $-0.276\,393\,i$ and $-0.723\,607\,i$ and the mode is over-damped, with the threshold at $D_{\mathrm{th}}/c=1.543\times10^{18}$.
+The dispersion relation $\omega^{2}+(i/\tau_q)\omega-(D_{\mathrm{th}}/\tau_q)k^{2}=0$ gives two over-damped modes when $D_{\mathrm{th}}k^{2}\tau_q<\tfrac14$ and two propagating ones above it, with the asymptotic front speed $v_{\mathrm{frt}}=\sqrt{D_{\mathrm{th}}/\tau_q}$. Evaluated: $0.4472$ for $(2.468\times10^{18},1.234\times10^{19})$ and $(4.937\times10^{18},2.468\times10^{19})$, $1$ exactly for $(1.234\times10^{19},1.234\times10^{19})$ and $1.4142$ for $(2.468\times10^{19},1.234\times10^{19})$, so the causality condition $D_{\mathrm{th}}\le\tau_q$ is a real constraint. At $k=8.103\times10^{-20}$ with $D_{\mathrm{th}}=4.937\times10^{18}$ and $\tau_q=2.468\times10^{19}$ the root is $0.741\,620-0.500\,000\,i$, a phase speed of $0.370\,810$; at $D_{\mathrm{th}}=1.234\times10^{18}$ the roots are $-0.276\,393\,i$ and $-0.723\,607\,i$ and the mode is over-damped, with the threshold at $D_{\mathrm{th}}=1.543\times10^{18}$.
 
 The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mathrm{fl}}=\Pi^{2}/(2\zeta\tau_{\Pi})+\pi_{k\jmath}\pi_{k\jmath}/(4\digamma_{\mathrm{vis}}\tau_{\pi})+q_{\imath}q_{\imath}/(2\kappa_{\mathrm{th}}\tau_{q})$, is positive definite — evaluated once at $\Pi=0.05$, $\pi=0.1$, $q=0.02$ with $\zeta=0.1$, $\digamma_{\mathrm{vis}}=0.2$, $\kappa_{\mathrm{th}}=0.05$ and all three relaxation times $1$, $1$ and $0.5$, the three terms are $0.012\,500$, $0.012\,500$ and $0.008\,000$ for a total of $0.033\,000$. The form is real by the Hermiticity declaration of [The Local Entropy Current](the-local-entropy-current.html), which this article inherits and does not repeat.
 
@@ -228,7 +228,7 @@ The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mat
 | $\omega$, $k$ | Frequency and wave number |
 | $v_{\mathrm{frt}}$, $v_{\mathrm{frt,sh}}$, $v_{\mathrm{frt,bk}}$ | Front speeds of the three channels |
 | $v_{\mathrm{snd}}$ | Sound speed |
-| $\mathrm{Kn}_{\tau}=\tau_{q}/(L/c)$ | Relaxation time against the crossing time |
+| $\mathrm{Kn}_{\tau}=\tau_{q}/L$ | Relaxation time against the crossing time |
 | $L$ | System size |
 | $\delta^{2}w_{\mathrm{fl}}$ | Second variation of the energy density |
 | $w_{\mathrm{fl}}$, $p_{\mathrm{eff}}$ | Energy density, effective pressure |
@@ -238,7 +238,6 @@ The equilibrium is stable when the energy's second variation, $\delta^{2}w_{\mat
 | $\rho_{\mathrm{num}}=\lVert\tilde\Xi\rVert^{2}$ | Proper density, a number density per unit volume |
 | $m$ | Mass of the field's quantum, so that $m\rho_{\mathrm{num}}$ is the mass density |
 | $T$, $\beta$ | Temperature, imaginary-time circumference |
-| $c$ | Speed of light |
 | $e_t$ | Unit temporal direction |
 | $\gamma$ | Boost factor of the flow |
 | $\vec\beta_{\mathrm{vel}}=\vec v$ | Dimensionless velocity of the flow |
