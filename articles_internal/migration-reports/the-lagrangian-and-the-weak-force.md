@@ -24,10 +24,11 @@ exactly what the migration forbids, and it is also *inconsistent with its own ar
 is right in SI ($80.378\times10^{9}\times1.602\,177\times10^{-19}=1.2878\times10^{-8}$ J) and wrong for this corpus in
 both directions. It is now $2.6265\times10^{-18}$, and the article and mirror agree.
 
-**This is the first held-page class the runbook did not have: a pair that was migrated on one side only, in the wrong
-system.** A sweep cannot see it — `J` is a unit token only if the file also has `\mathrm{J}`, and the number was in a
-sentence with the unit after a number, which the bare-unit check reads as prose. It was found by reading the page's
-symbol line.
+**A pair migrated on one side only, in the wrong system.** The value arrived in commit `d4184367a`, before this
+session's queue; the article beside it still read GeV. The sweep does flag it — `bare 8: J`, a number followed by a
+unit word outside math — so it was visible in every sweep of the last two sessions and was never opened, because the
+sweep reports a count and a line, not a pair. The lesson for the queue is the one the runbook now states: a `bare` hit
+in a *mirror* means the mirror and its article disagree, and the article is the authority.
 
 ## The two constants are consistent, and the check closes
 
