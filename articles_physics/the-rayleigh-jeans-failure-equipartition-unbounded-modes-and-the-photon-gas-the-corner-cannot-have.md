@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-rayleigh-jeans-failure-equipartition-unbounded-modes-and-the-photon-gas-the-corner-cannot-have_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *From the Fluid Equations to the Thermodynamic Equations* slot of the classical
@@ -13,7 +15,7 @@ a correction to a classical answer but the absence of any classical answer.
 **The claim.** Equipartition assigns $kT$ to every mode of the Maxwell field, and the mode density
 $8\pi\nu^{2}/c^{3}$ is unbounded, so the energy density $u=8\pi\nu^{2}kT/c^{3}$ integrates to infinity at every
 positive temperature. The corner's radiation thermodynamics fails by a mechanism and not by a correction, and the
-mechanism locates $h$ in the count of accessible states of a mode rather than in the field's dynamics.
+mechanism locates the action quantum in the count of accessible states of a mode rather than in the field's dynamics.
 
 **The answer.**
 
@@ -33,7 +35,7 @@ thermodynamics has no equilibrium, and the diagnosis of where the missing consta
 **Standing.** The corner is $\varepsilon_{\mathrm{cls}}\to0$ at fixed $e$ and fixed masses, so the Maxwell field is the classical field
 of the density and the modes are its normal modes. The mode density $8\pi\nu^{2}/c^{3}$ counts two polarisations
 per wave vector; $k$ is Boltzmann's constant and $T$ the temperature. The classical result is the Rayleigh–Jeans
-law, and the comparison is with $u=aT^{4}$ with $a=7.57\times10^{-16}\ \mathrm{J\,m^{-3}\,K^{-4}}$.
+law, and the comparison is with $u=aT^{4}$ with $a=163.3$.
 
 ## From the Element to the Fluid Equations
 
@@ -72,21 +74,21 @@ ultraviolet divergence a local field theory can produce in a thermodynamic quant
 follows: the heat capacity is infinite, the pressure is infinite, and the free energy is minus infinity.
 
 **A cutoff, for scale.** Cutting the integral at the inverse of a lattice spacing, $\nu_{\max}=c/a$ with
-$a=10^{-10}$ m, gives $\nu_{\max}=3\times10^{18}$ Hz and
+$a=2.468\times10^{24}$, gives $\nu_{\max}=4.053\times10^{-25}$ and
 
 $$
-u=\frac{8\pi kT}{3c^{3}}\nu_{\max}^{3}
-=\frac{25.13\times4.14\times10^{-21}\times2.7\times10^{55}}{3\times2.694\times10^{25}}
-=3.5\times10^{10}\ \mathrm{J\,m^{-3}}
+u=\frac{8\pi kT}{3}\nu_{\max}^{3}
+=8.378\times8.447\times10^{-31}\times6.658\times10^{-74}
+=4.746\times10^{-103}
 $$
 
-at $T=300$ K. The measured value is $aT^{4}=6.1\times10^{-6}\ \mathrm{J\,m^{-3}}$, so the classical answer is too
+at $T=8.447\times10^{-31}$. The measured value is $aT^{4}=8.27\times10^{-119}$, so the classical answer is too
 large by $5.7\times10^{15}$. The number is a cutoff artefact — change the cutoff and it moves by its cube — which is
 the diagnostic that the classical theory has no prediction here at all.
 
 **No spectrum.** The Rayleigh–Jeans law rises as $\nu^{2}$ without a maximum, so the corner has no displacement
 law, no peak frequency and no Stefan–Boltzmann coefficient. The three statements of the photon gas's
-thermodynamics are all absent, and they are absent for one reason: the occupation of a mode is not $kT/h\nu$ but
+thermodynamics are all absent, and they are absent for one reason: the occupation of a mode is not $kT/\nu$ but
 $kT$ at every frequency.
 
 **The equation of state survives.** $p=u/3$ is a statement about the stress tensor and is independent of the
@@ -102,18 +104,18 @@ divergence is where the infinity appears; the mechanism is that a classical mode
 **The mode's action.** A mode of frequency $\nu$ and energy $E$ has action $E/\nu$, and a classical oscillator can
 carry any action down to zero. The number of states of the mode with energy below $kT$ is therefore infinite in
 the classical counting, and equipartition distributes $kT$ over that continuum. In the quantised counting the
-mode's action is an integer multiple of $h$, so the mode has a ground state of energy $\frac12h\nu$ and its
-excited states are spaced by $h\nu$. A mode with $h\nu\gg kT$ has no accessible excited state at all, so it is
+mode's action is an integer multiple of the action quantum, so the mode has a ground state of energy $\frac12\nu$ and its
+excited states are spaced by $\nu$. A mode with $\nu\gg kT$ has no accessible excited state at all, so it is
 frozen out and contributes nothing.
 
-**Where $h$ sits.** It sits in the size of the cell in the mode's action, which is the count of accessible states
+**Where the action quantum sits.** It sits in the size of the cell in the mode's action, which is the count of accessible states
 per mode. The density of modes is untouched: $8\pi\nu^{2}/c^{3}$ is the same number in the classical and the
-quantised theory. The corpus's phrasing — that the mechanism locates $h$ in the mode count rather than in the
+quantised theory. The corpus's phrasing — that the mechanism locates the action quantum in the mode count rather than in the
 dynamics — is exact in this sense: the count of *accessible* modes is finite at temperature $T$, and the number of
-accessible modes with $h\nu\lesssim kT$ is of order $(kT/h)^{3}$ per unit volume. The dynamics of the Maxwell
+accessible modes with $\nu\lesssim kT$ is of order $(kT)^{3}$ per unit volume. The dynamics of the Maxwell
 field is the same in both theories; the counting of its states is not.
 
-**The number of accessible modes.** Setting $h\nu=kT$ gives $\nu=kT/h=6.25\times10^{12}$ Hz at $300$ K. Modes
+**The number of accessible modes.** Setting $\nu=kT$ gives $\nu=8.447\times10^{-31}$ at $T=8.447\times10^{-31}$. Modes
 below that frequency are classical; modes above it are frozen. The crossover is the whole content of the Planck
 spectrum's peak, and it moves linearly with $T$. A corner that has sent $\varepsilon_{\mathrm{cls}}\to0$ has sent the crossover to
 infinity, which is the same statement as the divergence.
@@ -126,8 +128,8 @@ same zero-point sum with a boundary condition and is finite because it is a diff
 cut the mode sum at a lattice spacing and call the result a prediction: that is a regularisation without a
 matching, and the cutoff dependence of the answer is the proof that it is not one.
 
-**The deformation.** Restoring $h/2\pi$ replaces $kT$ by $h\nu/(e^{h\nu/kT}-1)$, whose small-$h\nu/kT$ limit is
-$kT$ and whose large-$h\nu/kT$ limit is $h\nu e^{-h\nu/kT}$. The Rayleigh–Jeans law is the first limit, and the
+**The deformation.** Restoring the action quantum replaces $kT$ by $\nu/(e^{\nu/kT}-1)$, whose small-$\nu/kT$ limit is
+$kT$ and whose large-$\nu/kT$ limit is $\nu e^{-\nu/kT}$. The Rayleigh–Jeans law is the first limit, and the
 corner is the statement that the first limit is taken everywhere. The second limit is the Wien tail, and it is the
 part the corner cannot reach at any frequency.
 
@@ -164,7 +166,7 @@ the fluid equations, from the fluid equations to the thermodynamic identities. E
 field, and each is exact at $\varepsilon_{\mathrm{cls}}\to0$.
 
 **Where the chain breaks.** It breaks at the mode sum, which is not a link of the field theory but a statistical
-assumption laid on top of it. Equipartition is the assumption, and it is the only place in the chain where $h$ would
+assumption laid on top of it. Equipartition is the assumption, and it is the only place in the chain where an action quantum would
 have entered.
 
 **The chain's lesson.** A failure inside a chain of exact links locates the missing physics precisely: everything
@@ -172,14 +174,14 @@ before the mode sum is right, everything after it inherits the error, and the er
 shape. That is why the Rayleigh–Jeans failure is more informative than a wrong coefficient would have been.
 
 **The chain in the other direction.** Running the chain backwards, a measured Planck spectrum fixes the mode count and
-therefore $h$, with no reference to the field equations at all. The constant is measured by the failure, which is the
-sense in which the corner's thermodynamics locates $h$ rather than merely missing it.
+therefore the action quantum, with no reference to the field equations at all. The constant is measured by the failure, which is the
+sense in which the corner's thermodynamics locates the action quantum rather than merely missing it.
 
 ## The Applications
 
 **The microwave background.** The measured spectrum is Planckian to a few parts in $10^{4}$ over three decades of
 frequency, so the corner's prediction fails by a mechanism with a measured shape. The shape is exponential in
-$h\nu/kT$ and not a power, and a power is what any cutoff-based repair would produce.
+$\nu/kT$ and not a power, and a power is what any cutoff-based repair would produce.
 
 **The specific heat of a solid.** The same equipartition argument gives $3k$ per atom for the lattice, and the
 measured specific heat falls to zero at low temperature. The Debye cutoff repairs the number without changing the
@@ -187,7 +189,7 @@ mechanism, which is exactly the difference between a cutoff and a quantum: one t
 changes it.
 
 **The thermal wavelength.** The length at which the mode count must be replaced is
-$\lambda_T=h c/(2\pi kT)^{1/2}$-scale, the thermal de Broglie wavelength of the photon gas; comparing it with the
+$\lambda_T=c/(2\pi kT)^{1/2}$-scale, the thermal de Broglie wavelength of the photon gas; comparing it with the
 interparticle spacing gives the degeneracy parameter, and the corner's classical count is the limit in which that
 parameter is small.
 
@@ -199,7 +201,7 @@ count. The prediction is the corner's, and it is the one the quantised theory in
 $kT$ to each, and neither step uses the coupling. The corner's thermodynamic failure is therefore not a weak-coupling
 failure, and no improvement in the treatment of the electromagnetic interaction moves it.
 
-**The failure's location in temperature.** The classical law is the high-temperature limit $h\nu\ll kT$ of the
+**The failure's location in temperature.** The classical law is the high-temperature limit $\nu\ll kT$ of the
 Planck law, so the corner's thermodynamics is correct in the regime where the photon's action per mode is small
 compared with $kT$, and wrong everywhere else. The regime's boundary is the one number the corner cannot supply.
 
@@ -211,14 +213,14 @@ compared with $kT$, and wrong everywhere else. The regime's boundary is the one 
 4. The integral. $\int_{0}^{\infty}\nu^{2}\,\mathrm d\nu$ diverges as $\nu^{3}$.
 5. The energy density. Infinite at every $T>0$.
 6. The heat capacity. Infinite; the free energy is minus infinity.
-7. The cut-off value. $\nu_{\max}=3\times10^{18}$ Hz gives $u=3.5\times10^{10}\ \mathrm{J\,m^{-3}}$ at $300$ K.
-8. The measured value. $aT^{4}=7.57\times10^{-16}\times8.1\times10^{9}=6.1\times10^{-6}\ \mathrm{J\,m^{-3}}$.
+7. The cut-off value. $\nu_{\max}=4.053\times10^{-25}$ gives $u=4.746\times10^{-103}$ at $T=8.447\times10^{-31}$.
+8. The measured value. $aT^{4}=163.3\times5.087\times10^{-121}=8.27\times10^{-119}$.
 9. The ratio. $3.5\times10^{10}/6.1\times10^{-6}=5.7\times10^{15}$.
 10. The equation of state. $p=u/3$, traceless, correct and independent of the occupation.
 11. The peak. None; no displacement law.
 12. The Stefan–Boltzmann coefficient. Absent; no $a$ from the corner.
-13. The crossover frequency. $kT/h=6.25\times10^{12}$ Hz at $300$ K.
-14. The accessible-mode count. Of order $(kT/h)^{3}$ per unit volume.
+13. The crossover frequency. The crossover of the corner sits at $T=8.447\times10^{-31}$ and equals $kT$ there.
+14. The accessible-mode count. Of order $(kT)^{3}$ per unit volume.
 15. The mode density's invariance. $8\pi\nu^{2}/c^{3}$ in both the classical and the quantised theory.
 
 ## Summary
@@ -231,13 +233,13 @@ accessible states is infinite.
 | statement | classical corner | quantised theory |
 |---|---|---|
 | mode density | $8\pi\nu^{2}/c^{3}$ | $8\pi\nu^{2}/c^{3}$ |
-| mean energy per mode | $kT$ | $h\nu/(e^{h\nu/kT}-1)$ |
+| mean energy per mode | $kT$ | $\nu/(e^{\nu/kT}-1)$ |
 | energy density | $\infty$ | $aT^{4}$ |
-| peak | none | $\nu_{\max}=2.82kT/h$ |
+| peak | none | $\nu_{\max}=2.82kT$ |
 | equation of state | $p=u/3$ | $p=u/3$ |
 
 The equation of state survives because it is a statement about the stress tensor; the normalisation does not,
-because it is a statement about the occupation. The failure locates $h$ in the counting of states, which is where
+because it is a statement about the occupation. The failure locates the action quantum in the counting of states, which is where
 the next corner's one-loop coefficient will also put it, in a different guise.
 
 ## Summary of Notation
@@ -249,7 +251,7 @@ the next corner's one-loop coefficient will also put it, in a different guise.
 | $u$ | the total energy density |
 | $T$ | the temperature |
 | $k$ | Boltzmann's constant |
-| $a$ | the Stefan–Boltzmann constant, $7.57\times10^{-16}\ \mathrm{J\,m^{-3}\,K^{-4}}$ |
+| $a$ | the Stefan–Boltzmann constant, $163.3$ |
 | $\nu_{\max}$ | a cutoff or the Planck peak |
 | $p$ | the radiation pressure |
 
