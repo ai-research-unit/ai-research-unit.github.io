@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-chain-after-the-action-from-the-integral-to-the-cross-section_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this page is.** The eight rungs that turn the promoted field into a number a detector can compare with, in the order a computation uses them, and for each rung one row: what it is a functional of, what the rung above must supply, what the rung below discards, and the corpus address where it is written. It is the twin of [The Quantisation Hub](the-quantisation-hub-the-sixteen-articles-that-import-the-promotion.html), which does the same job for the first half of the category and for the sixteen imported articles. The two pages are the category's map, one on each side of the promotion, and neither is a derivation.
@@ -47,21 +49,21 @@ Two of the addresses are not in this category, and both are named rather than li
 
 The table could be written for any quantum field theory. Two of its entries could not, and they are the page's deposit.
 
-### The single factor of $\frac{h}{2\pi}$, in every exponent and never twice
+### The single factor of $\frac{1}{2\pi}$, in every exponent and never twice
 
-The corpus carries one quantum of action, written $\frac{h}{2\pi}$, and the chain's every exponent carries it as one factor. The action's angle is $\theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S/h$, the source's is $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle/h$, and the rung-2 object is
+The corpus carries one quantum of action, written $\frac{1}{2\pi}$, and the chain's every exponent carries it as one factor. The action's angle is $\theta_{\mathrm{act}}:=2\pi\,\mathrm{Re}\,S$, the source's is $\theta_{\mathrm{src}}:=2\pi\langle\tilde J_{\Phi},\tilde\Xi\rangle$, and the rung-2 object is
 
 $$
 Z[\tilde J_{\Phi}]=\int\mathcal{D}\tilde\Xi\;\exp\big(i\theta_{\mathrm{act}}+i\theta_{\mathrm{src}}\big),
 $$
 
-with both angles real, dimensionless, and divided by the same $h$. The connected functional is the logarithm with the same factor restored,
+with both angles real, dimensionless, and carrying the same $2\pi$. The connected functional is the logarithm with the same factor restored,
 
 $$
-W[\tilde J_{\Phi}]=-i\frac{h}{2\pi}\log Z[\tilde J_{\Phi}],
+W[\tilde J_{\Phi}]=-i\frac{1}{2\pi}\log Z[\tilde J_{\Phi}],
 $$
 
-so that $W$ carries the dimensions of an action and its source-derivative is a field. The loop expansion at rung 4 is an expansion in powers of $\frac{h}{2\pi}$, $\Gamma=S+\frac{h}{4\pi}\mathrm{Tr}\log S^{(2)}+O(\frac{1}{4\pi^{2}})$, and the amplitude at rung 7 carries the phase $e^{i\theta}$ with the same $\theta$. **The failure mode the row exists to prevent is a second symbol**: a display that writes $e^{iS/\hbar}$ beside a display that writes $e^{2\pi iS/h}$ uses two symbols for one constant and invites a factor of $2\pi$ into a result that never had one. The corpus's symbol is $\frac{h}{2\pi}$ throughout; $\hbar$ appears in no display of this chain, and $[\,\cdot\,]=[h]$ is a dimension statement and not a symbol.
+so that $W$ carries the dimensions of an action and its source-derivative is a field. The loop expansion at rung 4 is an expansion in powers of $\frac{1}{2\pi}$, $\Gamma=S+\frac{1}{4\pi}\mathrm{Tr}\log S^{(2)}+O(\frac{1}{4\pi^{2}})$, and the amplitude at rung 7 carries the phase $e^{i\theta}$ with the same $\theta$. **The failure mode the row exists to prevent is a second normalisation**: a display that writes $e^{iS}$ beside a display that writes $e^{2\pi iS}$ uses two normalisations for one constant and invites a factor of $2\pi$ into a result that never had one. The corpus writes $e^{2\pi iS}$ throughout; no display of this chain names a symbol for the constant, and $[\,\cdot\,]=[h]$ is a dimension statement and not a symbol.
 
 The row is not a convention note. It is the statement that the chain has exactly one place where the quantum enters, and that the place is the exponent at rung 2 — not the commutator at the promotion, which writes the same constant in a different chart. A reader who has followed the first half knows the constant from the bracket; the row says that the second half receives it at the integral and carries it unchanged to the cross section.
 
@@ -89,7 +91,7 @@ This is the second thing a generic treatment cannot state, because a generic tre
 
 ## Summary
 
-Eight rungs, one column, and for each rung what it is a functional of, what supplies it, what the next rung discards, and where it is written. Four functionals and an operation between each pair: integration, logarithm, Legendre transform. Four sets of numbers and a subtraction between each pair: amputation, the mass shell, the modulus squared. Two rows are the corpus's own — one factor of $\frac{h}{2\pi}$ in every exponent and never two, and the sector split that factorises five rungs and dies at the amplitude — and the rest is imported and labelled. The page is the twin of the quantisation hub and the index of the category's second half.
+Eight rungs, one column, and for each rung what it is a functional of, what supplies it, what the next rung discards, and where it is written. Four functionals and an operation between each pair: integration, logarithm, Legendre transform. Four sets of numbers and a subtraction between each pair: amputation, the mass shell, the modulus squared. Two rows are the corpus's own — one factor of $\frac{1}{2\pi}$ in every exponent and never two, and the sector split that factorises five rungs and dies at the amplitude — and the rest is imported and labelled. The page is the twin of the quantisation hub and the index of the category's second half.
 
 ## Summary of Notation
 
@@ -97,13 +99,13 @@ Eight rungs, one column, and for each rung what it is a functional of, what supp
 |---|---|
 | $S[\tilde\Xi]$ | the action, a real scalar functional of the field configuration |
 | $Z[\tilde J_{\Phi}]$ | the generating functional, a functional of the source |
-| $W[\tilde J_{\Phi}]$ | the connected generating functional, $-i\frac{h}{2\pi}\log Z$ |
+| $W[\tilde J_{\Phi}]$ | the connected generating functional, $-i\frac{1}{2\pi}\log Z$ |
 | $\Gamma[\tilde\Xi_{\mathrm{cl}}]$ | the effective action, the Legendre transform of $W$ |
 | $\Gamma^{(n)}$ | the 1PI correlators, the Taylor coefficients of $\Gamma$ |
 | $\mathcal M$ | the amputated amplitude, the 1PI set on the mass shell |
 | $S_{\mathrm{matrix}}$ | the $S$-matrix element |
 | $\sigma$ | the cross section, the modulus squared with flux and phase space |
-| $\theta_{\mathrm{act}},\theta_{\mathrm{src}}$ | the action's and the source's angles, both over $\frac{h}{2\pi}$ |
+| $\theta_{\mathrm{act}},\theta_{\mathrm{src}}$ | the action's and the source's angles, both carrying the same $2\pi$ |
 
 ## Further Reading
 

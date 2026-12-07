@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-density-and-the-action-of-electrodynamics_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this article is.** The density slot of *Biquaternion Universe Quantum Electrodynamics*. It writes the integrand and
@@ -20,7 +22,7 @@ $$
 \mathcal L_{\mathrm{em}}
 =-\tfrac14 F_{\mu\nu}F_{\mu\nu}
 +\sum_{f\in\mathrm{ch}}\bar\psi_f\,i\gamma_\mu\partial_\mu\psi_f
--\frac{2\pi ϙ}{h}\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f
+-2\pi ϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f
 -\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f
 +\mathcal L_{\mathrm{scalar}}\;,\qquad
 \mathcal L_{\mathrm{scalar}}=(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi
@@ -28,7 +30,7 @@ $$
 \;}
 $$
 
-with $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$.
+with $D_\mu=\partial_\mu+2\pi iϙA_\mu$.
 
 **What it does not do.** It does not vary the density and it does not fix a gauge. The field-equation slot varies, and
 the gauge slot fixes. This article states the object those two slots act on.
@@ -116,7 +118,7 @@ most useful single object, because most confusions about the category come from 
 
 **Why the normalisations are not parameters.** A coefficient fixed by a normalisation is fixed by a statement about
 what the field *is*: the canonical momentum of $A_{\imath}$ is $\vec E$, and the canonical anticommutator of $\psi_f$ is
-$h/2\pi$ times a delta function. Change the normalisation and the coefficient changes and the physics does not,
+$1/(2\pi)$ times a delta function. Change the normalisation and the coefficient changes and the physics does not,
 which is the definition of a convention. The $\tfrac14$ is the one that looks like a parameter and is not.
 
 **Why the masses are parameters.** Nothing fixes them: they are the eigenvalues of a matrix the algebra does not
@@ -141,7 +143,7 @@ so $a=1$ is exactly the statement that the field's energy is $\tfrac12(\vec E^{2
 
 **The rescaling that moves $a$.** Send $A_{\imath}\mapsto\lambda A_{\imath}$. Then $F\mapsto\lambda F$ and the curvature
 term becomes $-\tfrac{a\lambda^{2}}{4}F^{2}$; to restore $a=1$ one sends $a\mapsto a/\lambda^{2}$. But the covariant
-derivative contains $\kappa A_{\imath}$ with $\kappa=2\piϙ/h$, and $A_{\imath}$ appearing only in that product means the
+derivative contains $\kappa A_{\imath}$ with $\kappa=2\piϙ$, and $A_{\imath}$ appearing only in that product means the
 same rescaling sends $\kappa\mapsto\kappa/\lambda$. So
 
 $$
@@ -195,8 +197,8 @@ S=\int\mathrm d^{4}r\;\mathcal L_{\mathrm{em}}
 $$
 
 The measure is the four-volume and the factor $1/c$ converts the material time to a length, which is the corpus's
-convention in the $\mathbb{B}_{\Phi}$ frame. The action is dimensionless once divided by $h$: the angle
-$\theta=2\pi S/h$ is the object the path integral exponentiates, and the factor $2\pi/h$ is the only place a quantum
+convention in the $\mathbb{B}_{\Phi}$ frame. The action is dimensionless in these units: the angle
+$\theta=2\pi S$ is the object the path integral exponentiates, and the factor $2\pi$ is the only place a quantum
 enters the classical density.
 
 **Why the action and not the density.** The density is a function of the fields at a point; the action is a functional
@@ -211,14 +213,14 @@ the total derivatives live.
 
 ## Minimal Coupling Is Forced
 
-Replace the phase of the field by a local one, $\psi_f\mapsto e^{2\pi iQ_f\Lambda/h}\psi_f$. The kinetic term shifts
+Replace the phase of the field by a local one, $\psi_f\mapsto e^{2\pi iQ_f\Lambda}\psi_f$. The kinetic term shifts
 by a term in $\partial_\mu\Lambda$, and the shift is cancelled exactly by
 
 $$
-A_\mu\longmapsto A_\mu-\frac{h}{2\pi ϙ}\partial_\mu\Lambda ,
+A_\mu\longmapsto A_\mu-\frac{1}{2\pi ϙ}\partial_\mu\Lambda ,
 $$
 
-because the derivative $\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ acting on the rotated field reproduces the rotation of
+because the derivative $\partial_\mu+2\pi iϙA_\mu$ acting on the rotated field reproduces the rotation of
 the unrotated derivative. No other placement works: a coupling outside the derivative leaves a term in
 $\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a
 mismatch at order $ϙ^{2}$.
@@ -227,26 +229,26 @@ mismatch at order $ϙ^{2}$.
 and the constant it introduces is the charge that appears in the shift of the connection. The derivation is
 [The Minimal Coupling of the Biquaternion Dirac Field](the-minimal-coupling-in-biquaternionic-form.html)'s,
 and it is repeated here only to fix the sign convention: this article uses
-$A\mapsto A-\frac{h}{2\pi ϙ}\partial\Lambda$ with $D=\partial+\frac{2\pi iϙ}{h}A$, and the pair is kept together.
+$A\mapsto A-\frac{1}{2\pi ϙ}\partial\Lambda$ with $D=\partial+2\pi iϙA$, and the pair is kept together.
 
 ## The One Charge
 
 The same $ϙ$ appears three times.
 
-**In the derivative.** $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ fixes the coupling of the field to the connection.
+**In the derivative.** $D_\mu=\partial_\mu+2\pi iϙA_\mu$ fixes the coupling of the field to the connection.
 
 **In the current.** Varying the density with respect to $A_\mu$,
 
 $$
 J_\mu=-\frac{\partial\mathcal L_{\mathrm{em}}}{\partial A_\mu}
-=\frac{2\pi ϙ}{h}\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu Q_f\psi_f
+=2\pi ϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu Q_f\psi_f
 +\text{the scalar's two-derivative piece},
 $$
 
-and in the units where the action is measured in units of $h/2\pi$ the prefactor is one and $J_\mu$ takes the form
+and in the units where the action is measured in units of $1/(2\pi)$ the prefactor is one and $J_\mu$ takes the form
 $ϙ\sum_f\bar\psi_f\gamma_\mu Q_f\psi_f$ that the rest of the category prints.
 
-**In the vertex.** Expanding the derivative gives $-\frac{2\pi ϙ}{h}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f$, whose
+**In the vertex.** Expanding the derivative gives $-2\pi ϙ\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f$, whose
 coefficient is the same number.
 
 **Why the three are one.** The equality is the Ward identity at tree level, and the identity is exact in the abelian
@@ -290,10 +292,10 @@ states the complementarity: the two layers are not nested, and the crossing is a
 ## Checks
 
 1. The Maxwell coefficient. $-\tfrac14$, with the energy $\tfrac12(\vec E^2+\vec B^2)$ positive.
-2. The vertex. $-\frac{2\pi ϙ}{h}$, from expanding the one derivative.
+2. The vertex. $-2\pi ϙ$, from expanding the one derivative.
 3. The three appearances. Derivative, current, vertex, one symbol.
-4. The covariant derivative. $\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ covariant under the stated shift.
-5. The action. Four-volume integral; $\theta=2\pi S/h$ dimensionless.
+4. The covariant derivative. $\partial_\mu+2\pi iϙA_\mu$ covariant under the stated shift.
+5. The action. Four-volume integral; $\theta=2\pi S$ dimensionless.
 6. The measure. $1/c$ in the material frame, converting time to length.
 7. The current. Conserved identically; the Maxwell source is the same object.
 8. The stress. Three positive terms for the physical signs; Maxwell traceless.
@@ -323,12 +325,12 @@ number is the whole of the interaction.
 | $\mathcal L_{\mathrm{em}}$ | the density of the category |
 | $S$ | the action, the four-volume integral of the density |
 | $ϙ$ | the one charge; $ϙ=-e$ for the electron |
-| $D_\mu$ | $\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$ |
+| $D_\mu$ | $\partial_\mu+2\pi iϙA_\mu$ |
 | $Q_f$ | the charge of species $f$ in units of $ϙ$ |
 | $J_\mu$ | $-\partial\mathcal L/\partial A_\mu$, the source |
 | $\varpi_{\mathrm{cpl}}$ | the scalar quartic coupling |
-| $\kappa$ | $2\piϙ/h$, the coupling in the derivative |
-| $\theta$ | $2\pi S/h$, the exponent's angle |
+| $\kappa$ | $2\piϙ$, the coupling in the derivative |
+| $\theta$ | $2\pi S$, the exponent's angle |
 
 ## Further Reading
 

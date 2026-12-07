@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-generating-functional-of-electrodynamics-the-source-the-vacuum-subtraction-and-the-taylor-expansion_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **What this article is.** The abelian generating functional in full: its definition, its two sources, the vacuum
@@ -18,7 +20,7 @@ quadratic forms.
 $$
 \boxed{\;
 Z[J,\bar\eta,\eta]=\int\mathcal D A\,\mathcal D\psi\,\mathcal D\bar\psi\;
-\exp\Bigl(\frac{2\pi i}{h}\bigl[S+\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\bigr]\Bigr)
+\exp\Bigl(2\pi i\bigl[S+\langle J,A\rangle+\langle\bar\eta,\psi\rangle+\langle\bar\psi,\eta\rangle\bigr]\Bigr)
 \;}
 $$
 
@@ -30,8 +32,8 @@ loop's business, and it does not renormalise. It defines the object and computes
 
 **Standing.** The conventions are the corpus's: the metric is $\delta_{\imath\jmath}$ with four $+1$, the weight is
 $\varepsilon=(1,-1,-1,-1)$, the measure is $\mathrm d^4r_\Phi$ with the action's $1/c$ in front, the charge is
-$ϙ$ with $ϙ^{2}/(4\pi)=\alpha$ and with $\kappa=\frac{2\piϙ}{h}$ as the covariant derivative's
-coefficient, and $h$ enters only through the angle $\theta=2\pi S/h$.
+$ϙ$ with $ϙ^{2}/(4\pi)=\alpha$ and with $\kappa=2\piϙ$ as the covariant derivative's
+coefficient, and the constant of action enters only through the angle $\theta=2\pi S$.
 
 ## The Definition
 
@@ -85,17 +87,17 @@ no-external-point piece only; the products that survive are the logarithm's busi
 The functional derivatives bring down the fields:
 
 $$
-\frac{\delta}{\delta J_\mu(x)}Z=\frac{2\pi i}{h}\langle A_\mu(x)\rangle Z,
+\frac{\delta}{\delta J_\mu(x)}Z=2\pi i\langle A_\mu(x)\rangle Z,
 \qquad
-\frac{\delta}{\delta\eta(x)}Z=\frac{2\pi i}{h}\langle\bar\psi(x)\rangle Z .
+\frac{\delta}{\delta\eta(x)}Z=2\pi i\langle\bar\psi(x)\rangle Z .
 $$
 
-The $n$-th derivative at zero source is the $n$-point correlator times $(2\pi i/h)^{n}$, and the correlators are the
+The $n$-th derivative at zero source is the $n$-point correlator times $(2\pi i)^{n}$, and the correlators are the
 Taylor coefficients:
 
 $$
 \langle\phi(x_1)\cdots\phi(x_n)\rangle
-=\Bigl(\frac{h}{2\pi i}\Bigr)^{n}
+=\Bigl(\frac{1}{2\pi i}\Bigr)^{n}
 \frac{1}{Z[0]}\,
 \frac{\delta^{n}Z}{\delta J(x_1)\cdots\delta J(x_n)}\Bigr|_{J=0},
 $$
@@ -186,10 +188,10 @@ returns the quadratic form and the quadratic form is the free action. The first 
 determinant,
 
 $$
-\Gamma[\varphi]=S[\varphi]+\frac{h}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\varphi]+\cdots,
+\Gamma[\varphi]=S[\varphi]+\frac{1}{4\pi}\,\mathrm{Tr}\ln S^{(2)}[\varphi]+\cdots,
 $$
 
-with $h/4\pi$ the product of the bosonic $\tfrac12$ and the angle's $2\pi/h$.
+with $1/4\pi$ the product of the bosonic $\tfrac12$ and the inverse of the angle's $2\pi$.
 [The Effective Action](the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion.html)
 carries the derivation and [The Functional Determinant](the-functional-determinant-in-biquaternionic-form.html) the
 determinant.
@@ -198,7 +200,7 @@ determinant.
 correction to a line, and the line is already an object of $\Gamma$'s tree. The transform subtracts those pieces, so
 the derivatives of $\Gamma$ are the diagrams that do not fall apart, and each propagator is counted once.
 
-**The loop is a power of $h/2\pi$.** The series above is in powers of $h/2\pi$, and the power is the loop number minus
+**The loop is a power of $1/(2\pi)$.** The series above is in powers of $1/(2\pi)$, and the power is the loop number minus
 one: Euler's relation $L=I-V+1$ for a diagram with $I$ internal lines and $V$ vertices makes each additional loop cost
 exactly one more power. The expansion parameter is therefore not the coupling — the coupling sits in the vertices and
 does not order the series — and that is why a weak-coupling expansion and a loop expansion are different statements
@@ -254,16 +256,16 @@ convention, and the amplitudes' independence of it is the amputation's statement
 ## Checks
 
 1. The integral. Three field variables, two sources; a third source if the scalar is kept.
-2. The exponent. $2\pi/h$ times the action and the same $2\pi/h$ times the source pairing; one constant $h$.
+2. The exponent. $2\pi$ times the action and the same $2\pi$ times the source pairing; one normalisation and not two.
 3. The source. $\sum_\nu\varepsilon_\nu\partial_\nu F_{\nu\mu}=J_\mu$; gauge invariance forces $\sum_\mu\varepsilon_\mu\partial_\mu J_\mu=0$.
 4. The division. $Z/Z[0]$ keeps the diagrams with at least one external point.
 5. The logarithm. $Z_{A\cup B}=Z_AZ_B$ gives $W_{A\cup B}=W_A+W_B$, so $W$ is the connected sum.
-6. The Taylor coefficient. One factor $2\pi i/h$ per external field.
+6. The Taylor coefficient. One factor $2\pi i$ per external field.
 7. The pairings. $(2n-1)!!=1,3,15$ for $n=1,2,3$.
 8. The fourth order. Three products plus one connected part; the free connected part is zero.
 9. The Grassmann degree. Four in each source per Dirac species, $4N_f$ for $N_f$ species.
 10. The Legendre pair. $\Gamma^{(2)}W^{(2)}=1$; and $\Gamma_{\mathrm{tree}}=S$.
-11. The one-loop term. $h/4\pi=\tfrac12\cdot h/2\pi$, times $\mathrm{Tr}\ln S^{(2)}$.
+11. The one-loop term. $1/4\pi=\tfrac12\cdot 1/(2\pi)$, times $\mathrm{Tr}\ln S^{(2)}$.
 12. The free photon. $-\tfrac{i}{2}\langle J,DJ\rangle$; the bosonic determinant to the power $-\tfrac12$.
 13. The free fermion. $-i\langle\bar\eta,S\eta\rangle$; the fermionic determinant to the power $+1$.
 14. The gauge. The unfixed longitudinal eigenvalue is zero; the fixing makes it $k^{2}/\xi$, so $\det=(k^{2})^{4}/\xi$ per mode.

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/squeezing-beyond-the-biquaternion-algebra.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Squeezing inside the algebra is central — $S(\zeta)=\exp[\frac12(\bar\zeta a^{2}-\zeta a^{\dagger 2})]$ is a $*$-unitary central element acting on a module element as $S\otimes I_2$ — so it squeezes the envelope and cannot squeeze the module; contraction, deformation, enlargement and completion all take the operation outside $\mathbb{B}$. Three boundaries, each a different kind of "beyond".
 
 **Symbols:** $m$ the mass; $\omega$ the frequency; $a$, $a^{\dagger}$ the central ladder operators with $[a,a^{\dagger}]=e_t$; $\zeta=r\exp(i\theta_{\mathrm{sqz}})$ the squeeze parameter, $r$ the squeeze rapidity and $\theta_{\mathrm{sqz}}$ the squeeze angle; $\delta x^{2}$, $\delta p^{2}$ the quadrature variances; $\mathsf{M}_2$ the matrix isomorphism with $\mathsf{M}_2(i\vec e_\imath)=-i\sigma_\imath$; $E_1,E_2,E_3$ the rescaled generators; $\epsilon$ the contraction parameter; $q$ the deformation parameter; $\theta_{\mathrm{rat}}$ the rotation angle.
@@ -11,11 +13,11 @@
 
 ### 1. The squeeze is central, hence blind to the module
 
-Both $x$ and $p=-i\frac{h}{2\pi}\partial/\partial r_x$ are central, so $a$ and $a^{\dagger}$ are central and $S(\zeta)=\exp[\frac12(\bar\zeta a^{2}-\zeta a^{\dagger 2})]$, with $\zeta=r\exp(i\theta_{\mathrm{sqz}})$, is a central element whose generator is anti-Hermitian; $SS^{*}=e_t$, so it is a central $*$-unitary, not a unit-norm rotor. It acts as $\tilde\Xi\mapsto S\tilde\Xi=S\otimes I_2\tilde\Xi$: it changes the envelope and leaves the module orientation exactly as it was, as a global phase.
+Both $x$ and $p=-i\frac{1}{2\pi}\partial/\partial r_x$ are central, so $a$ and $a^{\dagger}$ are central and $S(\zeta)=\exp[\frac12(\bar\zeta a^{2}-\zeta a^{\dagger 2})]$, with $\zeta=r\exp(i\theta_{\mathrm{sqz}})$, is a central element whose generator is anti-Hermitian; $SS^{*}=e_t$, so it is a central $*$-unitary, not a unit-norm rotor. It acts as $\tilde\Xi\mapsto S\tilde\Xi=S\otimes I_2\tilde\Xi$: it changes the envelope and leaves the module orientation exactly as it was, as a global phase.
 
 ### 2. The Bogoliubov transformation and the minimum-uncertainty product
 
-The central algebra gives the boxed Bogoliubov transformation $S^{*}aS=a\cosh r-\exp(i\theta_{\mathrm{sqz}})\sinh r\,a^{\dagger}$ and its conjugate; for real $\zeta$ it reduces to the pure dilation $S^{*}xS=\exp(-r)x$, $S^{*}pS=\exp(r)p$, and for $\theta_{\mathrm{sqz}}=\pi/2$ to a rotation–dilation mixing $x$ and $p$. The squeezed vacuum is the Gaussian $\tilde\Xi_r(x)=(\frac{m\omega}{\pi\frac{h}{2\pi}})^{1/4}\exp(r/2)\exp[-\frac{m\omega}{2\frac{h}{2\pi}}\exp(2r)x^{2}]$ up to a phase, with $\delta x^{2}=\frac{h}{4\pi\omega m}\exp(-2r)$, $\delta p^{2}=\frac{hm\omega}{4\pi}\exp(2r)$, and $\delta x\,\delta p=\frac{h}{4\pi}$: a minimum-uncertainty state at every $r$, since squeezing redistributes uncertainty but cannot reduce the product. Verified numerically by direct quadrature: at $r=0.5$, $\delta x^{2}=0.18393972$, $\delta p^{2}=1.35914091$, $\delta x\delta p=0.50000000$; at $r=0.7$, $0.12329848$, $2.02759998$, $0.50000000$ — the closed forms to eight decimals. Squeezes compose by adding rapidities in the same direction, $S(r_1\vec u)S(r_2\vec u)=S((r_1+r_2)\vec u)$, and the two-mode operator $S_{12}(\zeta)=\exp[\bar\zeta a_1a_2-\zeta a_1^{\dagger}a_2^{\dagger}]$ has a central generator and creates the standard entangled two-mode state: it is the strongest central correlation available.
+The central algebra gives the boxed Bogoliubov transformation $S^{*}aS=a\cosh r-\exp(i\theta_{\mathrm{sqz}})\sinh r\,a^{\dagger}$ and its conjugate; for real $\zeta$ it reduces to the pure dilation $S^{*}xS=\exp(-r)x$, $S^{*}pS=\exp(r)p$, and for $\theta_{\mathrm{sqz}}=\pi/2$ to a rotation–dilation mixing $x$ and $p$. The squeezed vacuum is the Gaussian $\tilde\Xi_r(x)=(2m\omega)^{1/4}\exp(r/2)\exp[-\pi m\omega\exp(2r)x^{2}]$ up to a phase, with $\delta x^{2}=\frac{1}{4\pi\omega m}\exp(-2r)$, $\delta p^{2}=\frac{m\omega}{4\pi}\exp(2r)$, and $\delta x\,\delta p=\frac{1}{4\pi}$: a minimum-uncertainty state at every $r$, since squeezing redistributes uncertainty but cannot reduce the product. Verified numerically by direct quadrature: at $r=0.5$, $\delta x^{2}=0.02927492$, $\delta p^{2}=0.21631399$, $\delta x\delta p=0.07957747$; at $r=0.7$, $0.01962356$, $0.32270256$, $0.07957747$ — the closed forms to eight decimals. Squeezes compose by adding rapidities in the same direction, $S(r_1\vec u)S(r_2\vec u)=S((r_1+r_2)\vec u)$, and the two-mode operator $S_{12}(\zeta)=\exp[\bar\zeta a_1a_2-\zeta a_1^{\dagger}a_2^{\dagger}]$ has a central generator and creates the standard entangled two-mode state: it is the strongest central correlation available.
 
 ### 3. Module squeezing needs a non-central generator
 
@@ -44,7 +46,7 @@ A q-deformation replaces commutators by q-commutators, $[J_3,J_\pm]=\pm J_\pm$, 
 ## Five-Sentence Summary
 
 1. The squeeze operator is central, so it dilates the envelope and leaves the module as a global phase.
-2. It gives the Bogoliubov transformation and a minimum-uncertainty state with product $\frac{h}{4\pi}$ at every rapidity.
+2. It gives the Bogoliubov transformation and a minimum-uncertainty state with product $\frac{1}{4\pi}$ at every rapidity.
 3. Module squeezing would need a non-central generator and is therefore spin squeezing, not available here.
 4. Contraction degenerates the algebra and the biquaternion norm together, producing zero divisors.
 5. Deformation, enlargement and completion each leave the class where the norm, sectors and trace are defined.

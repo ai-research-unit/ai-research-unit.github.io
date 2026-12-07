@@ -2,6 +2,8 @@
 
 ----> <a href="../articles_physics_simplified/the-promotion-of-the-coupled-maxwell-dirac-system-one-substitution-two-statistics-and-the-fock-space_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 
 ## Introduction
 
@@ -16,14 +18,12 @@ anticommutator and the exclusion principle. The Fock space and the vacuum are th
 **The answer.**
 
 $$
-\boxed{\;\{\,,\,\}\longrightarrow\frac{2\pi}{ih}[\,,\,]_{\pm},
+\boxed{\;\{\,,\,\}\longrightarrow\frac{2\pi}{i}[\,,\,]_{\pm},
 \qquad
-[A,B]_{\pm}=AB\pm BA,
-\qquad
-\frac{2\pi}{h}=\frac{1}{\hbar}\;}
+[A,B]_{\pm}=AB\pm BA\;}
 $$
 
-The factor is the inverse quantum. The corpus writes it as $2\pi/h$ and never writes $\hbar$.
+The factor is the inverse quantum, $2\pi$ in the Original Planck Units, and the corpus writes it so.
 
 **What it does not do.** It does not derive the substitution, and it does not choose the sign for a given field. It
 states the rule, applies it to the two carriers of the category, and computes the vacuum and the Fock space.
@@ -37,14 +37,14 @@ has **two** parameters, not one, and the mass's single appearance is the fingerp
 protects.
 
 **Standing.** The conventions are those of *Algebra and Element Conventions*: the metric is $\delta_{\mu\nu}$ with four
-$+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and the quantum is $2\pi/h$
-throughout. The coupling is $2\piϙ/h$, so the interaction term is $-(2\piϙ/h)\bar\psi\tilde A_\Phi\psi$ and the vertex
-is $-iϙ\gamma_\mu$ once the $2\pi/h$ is absorbed into the charge's definition.
+$+1$, the weight is $(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and the quantum is $2\pi$
+throughout. The coupling is $2\piϙ$, so the interaction term is $-(2\piϙ)\bar\psi\tilde A_\Phi\psi$ and the vertex
+is $-iϙ\gamma_\mu$ once the $2\pi$ is absorbed into the charge's definition.
 
 ## The Substitution
 
-**Why the factor.** The canonical pair obeys $[q,p]=ih/2\pi$ in the corpus's units. Multiplying the classical bracket
-by $ih/2\pi$ reproduces that value, so the factor is fixed by the one commutation relation every other one is
+**Why the factor.** The canonical pair obeys $[q,p]=i/(2\pi)$ in the corpus's units. Multiplying the classical bracket
+by $i/(2\pi)$ reproduces that value, so the factor is fixed by the one commutation relation every other one is
 modelled on.
 
 **Why the sign is not free.** The bracket of two classical observables is antisymmetric for commuting fields and
@@ -64,8 +64,8 @@ Two even fields give $AB-BA$, the commutator; two odd fields give $AB+BA$, the a
 field give the commutator again. A fermion bilinear is even, so the two sectors commute and the Fock space is their
 tensor product. The statistics is the parity's, and the bracket is one bracket with the sign the parity supplies.
 
-**The coupling is not promoted.** The interaction term is $-(2\piϙ/h)\bar\psi\tilde A_\Phi\psi$, and the promotion
-changes the fields in it, not its coefficient. The $2\pi/h$ in the coupling and the $2\pi/h$ in the bracket are the
+**The coupling is not promoted.** The interaction term is $-(2\piϙ)\bar\psi\tilde A_\Phi\psi$, and the promotion
+changes the fields in it, not its coefficient. The $2\pi$ in the coupling and the $2\pi$ in the bracket are the
 same constant in two places, and they are not multiplied: a vertex is an operator insertion and a bracket is a
 commutator. This is why the promoted vertex is the classical one, $-iϙ\gamma_\mu$: the promotion adds no vertex of
 its own, and the ordering is its only change to the product.
@@ -86,7 +86,7 @@ ordering: the Hamiltonian is normal-ordered, and the ordering is where the vacuu
 | state space | the solution space | the Fock space on $\lvert 0\rangle$ | yes |
 | vacuum energy | zero, or an arbitrary constant | the zero-point sum, subtracted | yes, by the subtraction |
 | ordering | irrelevant | normal ordering, a sign per fermion transposition | yes, new |
-| parameters and vertex | $2\piϙ/h$, $m$ | the same | no |
+| parameters and vertex | $2\piϙ$, $m$ | the same | no |
 | statistics | not defined | Bose–Einstein or Fermi–Dirac | yes, new |
 
 **Reading the table.** Two rows are unchanged and five change, and the five are one change: the fields become
@@ -116,14 +116,14 @@ $$
 $A_0=0$,
 
 $$
-[A_i(x,t),\Pi_j(y,t)]=i\frac{h}{2\pi}\,\delta_{ij}\,\delta^{(3)}(x-y).
+[A_i(x,t),\Pi_j(y,t)]=i\frac{1}{2\pi}\,\delta_{ij}\,\delta^{(3)}(x-y).
 $$
 
 The coefficient is the inverse quantum. The substitution replaces the classical bracket by $2\pi/(ih)$ times the
-commutator; solving for the commutator multiplies the classical bracket by $ih/2\pi$, and
+commutator; solving for the commutator multiplies the classical bracket by $i/(2\pi)$, and
 $\{A_i,\Pi_j\}=\delta_{ij}\delta^{(3)}$ gives the relation above. The factor appears once per canonical pair.
 
-**The expansion reproduces it.** The mode expansion carries one factor $\sqrt{h/2\pi}$ per mode, the time derivative
+**The expansion reproduces it.** The mode expansion carries one factor $\sqrt{\frac{1}{2\pi}}$ per mode, the time derivative
 brings $-i\omega$ and cancels the $1/(2\omega)$ of the measure, the polarisation sum is
 $\sum_r\sigma_{\mathrm{met},r}\epsilon_{ri}\epsilon_{rj}=\delta_{ij}$, and the momentum integral is
 $\int\mathrm d^3k\,e^{i\vec k\cdot(\vec x-\vec y)}/(2\pi)^3=\delta^{(3)}(\vec x-\vec y)$. The product is the bracket
@@ -171,10 +171,10 @@ $$
 
 with all other anticommutators vanishing.
 
-**The field's normalisation and the cell.** The mode operators carry $h^3\delta^{(3)}$, so the field carries
-$h^{-3/2}$ per mode and the product is the bare $\delta_{ij}\delta^{(3)}$ of the equal-time relation. The $h^3$ is the
-phase-space cell: one mode per volume $h^3$ of $(\vec x,\vec p)$, which is the density the classical counting already
-uses — the number of modes in a box of volume $V$ and momentum range $\mathrm d^3p$ is $V\,\mathrm d^3p/h^3$.
+**The field's normalisation and the cell.** The mode operators carry $\delta^{(3)}$, so the field carries
+a unit per mode and the product is the bare $\delta_{ij}\delta^{(3)}$ of the equal-time relation. The cell is the
+phase-space cell: one mode per unit volume of $(\vec x,\vec p)$, which is the density the classical counting already
+uses — the number of modes in a box of volume $V$ and momentum range $\mathrm d^3p$ is $V\,\mathrm d^3p$.
 
 **The Grassmann sign.** The classical Dirac field is Grassmann-valued, so its bracket is symmetric under exchange.
 Promoting it with the anticommutator preserves that symmetry, and the same sign is what gives the exclusion, which the
@@ -241,12 +241,12 @@ $$
 **The normal ordering.** It moves the annihilation operators to the right and sets the vacuum energy to zero. It is
 the promotion's only subtraction, and it is exact because the promoted system is still the free one plus one vertex.
 
-**The vacuum energy, counted.** Before ordering the photon's zero-point sum is $\sum_{\text{modes}}\tfrac12h\nu$,
+**The vacuum energy, counted.** Before ordering the photon's zero-point sum is $\sum_{\text{modes}}\tfrac12\nu$,
 quartically divergent, and the fermion's is negative because the filled sea contributes with the opposite sign,
-$E_0=-\sum_r\int\mathrm d^3p\,E_{\vec p}$ with $h^3\delta^{(3)}(0)=V$. Normal ordering moves every $a^{\dagger}$ to
+$E_0=-\sum_r\int\mathrm d^3p\,E_{\vec p}$ with $\delta^{(3)}(0)=V$. Normal ordering moves every $a^{\dagger}$ to
 the left of every $a$, with a sign per fermion transposition, and sets the constant to zero. The subtraction is a
 choice of the zero and not a cancellation: a change of boundary conditions changes the mode count and leaves the
-finite residual, the Casimir energy $-\pi hc/(1440L^3)$ per unit area at separation $L$.
+finite residual, the Casimir energy $-\pi/(1440L^3)$ per unit area at separation $L$.
 
 **What the ordering does not do.** It does not change the equations of motion, because a c-number commutes with every
 operator, and it does not change the algebra. It changes only the constant, which is why the promotion's one
@@ -266,7 +266,7 @@ $$
 \underbrace{\tilde A_\Phi\mapsto\tilde A_\Phi-\tfrac{h}{2\pi ϙ}\tilde\nabla_\Phi\Gamma}_{\text{the local transformation}} .
 $$
 
-**The three appearances are two, plus one that is forced.** The derivative carries $ϙ$ **once upward** and the transformation carries it **once downward**, and the two powers are reciprocal because the transformation must undo the derivative's shift: the derivative's $+ \frac{2\pi i\,ϙ}{h}\tilde A_\Phi$ meets the shift $-\frac{h}{2\pi ϙ}\tilde\nabla_\Phi\Gamma$ and their product is $-i\tilde\nabla_\Phi\Gamma$, cancelling the field's phase rotation **with no $ϙ$ left over**. A theory in which the two powers were not reciprocal would not have a group action, and the invariance would fail at second order in $\Gamma$. So the transformation's appearance is not independent evidence: **it is the derivative's appearance read backwards**, and the over-determination is what makes the count checkable by reading three lines.
+**The three appearances are two, plus one that is forced.** The derivative carries $ϙ$ **once upward** and the transformation carries it **once downward**, and the two powers are reciprocal because the transformation must undo the derivative's shift: the derivative's $+ 2\pi i\,ϙ\tilde A_\Phi$ meets the shift $-\frac{1}{2\pi ϙ}\tilde\nabla_\Phi\Gamma$ and their product is $-i\tilde\nabla_\Phi\Gamma$, cancelling the field's phase rotation **with no $ϙ$ left over**. A theory in which the two powers were not reciprocal would not have a group action, and the invariance would fail at second order in $\Gamma$. So the transformation's appearance is not independent evidence: **it is the derivative's appearance read backwards**, and the over-determination is what makes the count checkable by reading three lines.
 
 **The current's appearance is the independent one, and it is a physical statement.** Nothing in the local phase forces the connection to multiply $\varrho^{2}\cosh\theta_{\mathrm{rpd}}$; a different source would give a different theory with the same symmetry algebra. So of the three, **two are algebra and one is physics**, and "one constant" means that the physics one and the algebra two are the same symbol. That coincidence is the content of the claim, and it is why the claim is falsifiable rather than tautological.
 
@@ -297,24 +297,24 @@ takes it as its starting point.
 
 **The classical limit.** Send $\varepsilon_{\mathrm{cls}}\to0$. The substitution's factor $2\pi/(ih)$ diverges, so the commutator must vanish
 faster: the promoted fields commute to leading order, and the Poisson bracket is recovered from
-$[A,B]/(ih/2\pi)$. The promotion is a deformation with $h$ the parameter, and the classical theory is its $\varepsilon_{\mathrm{cls}}\to0$
+$[A,B]/(i/(2\pi))$. The promotion is a deformation with $h$ the parameter, and the classical theory is its $\varepsilon_{\mathrm{cls}}\to0$
 end.
 
 ## Checks
 
-1. The factor. $2\pi/(ih)$, the inverse quantum, with no $\hbar$ written.
+1. The factor. $2\pi/i$, the inverse quantum, written directly.
 2. The sign. Antisymmetric bracket to commutator; symmetric to anticommutator.
-3. The canonical pair. $[q,p]=ih/2\pi$ reproduced.
+3. The canonical pair. $[q,p]=i/(2\pi)$ reproduced.
 4. The photon's modes. Four, with $\sigma_{\mathrm{met}}=(-1,+1,+1,+1)$.
-5. The photon's bracket. $[A_i,\Pi_j]=i(h/2\pi)\delta_{ij}\delta^{(3)}$ at equal times.
+5. The photon's bracket. $[A_i,\Pi_j]=i\frac{1}{2\pi}\delta_{ij}\delta^{(3)}$ at equal times.
 6. The physical subspace. Two transverse polarisations after Gupta–Bleuler.
 7. The fermion's modes. Anticommutators with $h^{3}\delta^{(3)}$.
-8. The cell. $h^3$ per mode; $V\,\mathrm d^3p/h^3$ modes in the box.
+8. The cell. one mode per unit cell; $V\,\mathrm d^3p$ modes in the box.
 9. The energy sign. $a^\dagger a-b^\dagger b$ for the commutator; $a^\dagger a+b^\dagger b$ for the anticommutator.
 10. The three requirements. Energy bounded, microcausality, positivity.
 11. The exclusion. $(a_r^{\dagger})^{2}=0$ from the algebra.
 12. The vacuum. Annihilated by every $a$ and every $b$; unique.
-13. The ordering. Zero-point sum subtracted; Casimir $-\pi hc/(1440L^3)$.
+13. The ordering. Zero-point sum subtracted; Casimir $-\pi/(1440L^3)$.
 14. The parameters. Unchanged by the promotion — two of them, $ϙ$ and $\nu_m$, and not one.
 15. The appearances of the coupling. Three — the covariant derivative, the current, the local transformation — with the derivative's power and the transformation's reciprocal, so the third is forced by the first.
 16. The independent appearance. The current's: the source is not fixed by the phase symmetry, so "one constant" is a statement of physics and not of algebra.
@@ -331,8 +331,8 @@ The vacuum and the Fock space are the promotion's products, and they are the obj
 The promotion adds no parameter, no field and no dynamics: it changes what the fields are, and the statistics is the
 only new content.
 
-**What the two computations show.** The photon's bracket carries $h/2\pi$ per pair and its mode sum reproduces the
-equal-time delta; the fermion's carries $h^3$ per mode, the cell, and its anticommutator gives the exclusion. The
+**What the two computations show.** The photon's bracket carries $\frac{1}{2\pi}$ per pair and its mode sum reproduces the
+equal-time delta; the fermion's carries one mode per unit cell, the cell, and its anticommutator gives the exclusion. The
 graded bracket's two signs are the two statistics, the normal ordering is the one subtraction, and the equations of
 motion, the parameters and the vertex are unchanged.
 
@@ -343,7 +343,7 @@ motion, the parameters and the vertex are unchanged.
 | symbol | meaning |
 |---|---|
 | $[\,,\,]_{\pm}$ | commutator ($-$) or anticommutator ($+$) |
-| $2\pi/h$ | the inverse quantum, written $1/\hbar$ elsewhere |
+| $2\pi$ | the inverse quantum |
 | $a_r,a_r^{\dagger}$ | photon annihilation and creation operators, mode $r$ |
 | $b_r,b_r^{\dagger}$ | antifermion annihilation and creation operators |
 | $\sigma_{\mathrm{met}}$ | the metric sign of the four photon modes, $(-1,+1,+1,+1)$ |

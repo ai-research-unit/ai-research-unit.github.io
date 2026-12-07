@@ -1,9 +1,11 @@
-# __The $\frac{h}{2\pi}$ Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping (simplified)__
+# __The Action-Quantum Expansion of the Wigner Function: The Kinetic Equation and Its Relativistic Bookkeeping (simplified)__
 
 ----> <a href="../articles_physics/relativistic-wigner-function-and-quantum-kinetics.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** The Wigner element of the scalar field satisfies the exact Moyal-bracket equation $\partial_tW=\frac{4\pi}{h}\sin\!\bigl(\frac{h}{4\pi}\Lambda\bigr)(HW)$ ($h$ Planck's constant, $\Lambda$ the antisymmetric bidifferential operator below, $H$ the Hamiltonian symbol, $W$ the Wigner element), whose expansion has exactly two load-bearing terms: the classical drift, and a correction at order $\frac{1}{4\pi^{2}}$ that is a third momentum derivative weighted by the third derivative of the potential — the first place the transport equation departs from the classical one, and the first moment it touches is the third, not the density, velocity or pressure.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**Claim.** The Wigner element of the scalar field satisfies the exact Moyal-bracket equation $\partial_tW=4\pi\sin\!\bigl(\frac{\Lambda}{4\pi}\bigr)(HW)$ ($\Lambda$ the antisymmetric bidifferential operator below, $H$ the Hamiltonian symbol, $W$ the Wigner element), whose expansion has exactly two load-bearing terms: the classical drift, and a correction at order $\frac{1}{4\pi^{2}}$ that is a third momentum derivative weighted by the third derivative of the potential — the first place the transport equation departs from the classical one, and the first moment it touches is the third, not the density, velocity or pressure.
 
 ## The Load-Bearing Ideas
 
@@ -12,17 +14,17 @@
 With $H=\lvert\vec u_p\rvert^{2}/2m+V(\vec u_r)$ ($m$ the mass, $V$ the potential) and symbol $H(r,\vec p)=\lvert\vec p\rvert^{2}/(2m)+V(r)$,
 
 $$
-\frac{\partial W}{\partial t}=\frac{4\pi}{h}\sin\!\Bigl(\frac{h}{4\pi}\Lambda\Bigr)(HW),\qquad \Lambda=\overleftarrow{\frac{\partial}{\partial r_{\imath}}}\overrightarrow{\frac{\partial}{\partial p_{\imath}}}-\overleftarrow{\frac{\partial}{\partial p_{\imath}}}\overrightarrow{\frac{\partial}{\partial r_{\imath}}},
+\frac{\partial W}{\partial t}=4\pi\sin\!\Bigl(\frac{\Lambda}{4\pi}\Bigr)(HW),\qquad \Lambda=\overleftarrow{\frac{\partial}{\partial r_{\imath}}}\overrightarrow{\frac{\partial}{\partial p_{\imath}}}-\overleftarrow{\frac{\partial}{\partial p_{\imath}}}\overrightarrow{\frac{\partial}{\partial r_{\imath}}},
 $$
 
-all indices low. The sine is what makes the equation exact — it is the whole of the difference between quantum and classical transport — and nothing is dropped in the display; what is dropped later is dropped explicitly and with a stated reason. The counting: each application of $\Lambda$ brings one power of $\frac{h}{2\pi}$ because one of its two derivatives must fall on $W$, which varies on the state's phase-space scale $\delta r\,\delta p\sim\frac{h}{2\pi}$ near the uncertainty limit; so the series is in the smallness of the state relative to the potential's variation scale — the gradient expansion — and not in a numeric small parameter. Hence: the series terminates at finite order for a polynomial potential, and the first correction is not universal — a state spread over a region where the potential is quadratic has no correction at any order.
+all indices low. The sine is what makes the equation exact — it is the whole of the difference between quantum and classical transport — and nothing is dropped in the display; what is dropped later is dropped explicitly and with a stated reason. The counting: each application of $\Lambda$ brings one power of the action quantum, $\frac{1}{2\pi}$, because one of its two derivatives must fall on $W$, which varies on the state's phase-space scale $\delta r\,\delta p\sim\frac{1}{2\pi}$ near the uncertainty limit; so the series is in the smallness of the state relative to the potential's variation scale — the gradient expansion — and not in a numeric small parameter. Hence: the series terminates at finite order for a polynomial potential, and the first correction is not universal — a state spread over a region where the potential is quadratic has no correction at any order.
 
 ### 2. The third-order term is an exact identity, not an approximation
 
-From $\sin z=z-z^{3}/6+\cdots$ with $z=\frac{h}{2\pi}\Lambda/2$,
+From $\sin z=z-z^{3}/6+\cdots$ with $z=\frac{\Lambda}{4\pi}$,
 
 $$
-\frac{4\pi}{h}\sin\!\Bigl(\frac{h}{4\pi}\Lambda\Bigr)=\Lambda-\frac{h^{2}}{96\pi^{2}}\Lambda^{3}+\mathcal{O}\Bigl(\frac{h^{4}}{(2\pi)^{4}}\Bigr).
+4\pi\sin\!\Bigl(\frac{\Lambda}{4\pi}\Bigr)=\Lambda-\frac{1}{96\pi^{2}}\Lambda^{3}+\mathcal{O}\Bigl(\frac{1}{(2\pi)^{4}}\Bigr).
 $$
 
 Checked symbolically, not remembered: applying the bidifferential operator three times to $(H,W)$ with a general symbol $W(r,\vec p)$, only one of the eight ordered terms survives, because every term in which position and momentum derivatives fall on the same side mixes them, and a mixed third derivative of a separable Hamiltonian vanishes:
@@ -34,7 +36,7 @@ $$
 the identity exact rather than leading — a computer-algebra evaluation of the four surviving monomials returns $\Lambda^{3}(H,W)-V'''\partial_{p}^{3}W=0$ as an identity in $W$. The reason is the separability of $H$: a third derivative carrying both a position and a momentum derivative is zero, since position derivatives must fall on $V$ and momentum derivatives on $\lvert\vec p\rvert^{2}/(2m)$. The same argument repeats at every order, giving
 
 $$
-\frac{4\pi}{h}\sin\Bigl(\frac{h\Lambda}{4\pi}\Bigr)(H,W)=\Lambda(H,W)-\frac{h^{2}}{96\pi^{2}}V'''\frac{\partial^{3}W}{\partial p_{\imath}^{3}}+\frac{h^{4}}{30720\pi^{4}}V^{(5)}\frac{\partial^{5}W}{\partial p_{\imath}^{5}}+\mathcal{O}\Bigl(\frac{h^{6}}{(2\pi)^{6}}\Bigr),
+4\pi\sin\Bigl(\frac{\Lambda}{4\pi}\Bigr)(H,W)=\Lambda(H,W)-\frac{1}{96\pi^{2}}V'''\frac{\partial^{3}W}{\partial p_{\imath}^{3}}+\frac{1}{30720\pi^{4}}V^{(5)}\frac{\partial^{5}W}{\partial p_{\imath}^{5}}+\mathcal{O}\Bigl(\frac{1}{(2\pi)^{6}}\Bigr),
 $$
 
 with the sine's coefficients $\tfrac{1}{3!\,2^{2}}$ and $\tfrac{1}{5!\,2^{4}}$, the fifth-order identity $\Lambda^{5}(H,W)=V^{(5)}\partial_p^{5}W$ checked the same way. So the expansion terminates for a potential whose fifth and higher odd derivatives vanish — a polynomial of degree at most four: a harmonic potential has $V'''=0$ and the classical equation is exact; a quartic has $V'''$ constant and $V^{(5)}=0$ and the one correction is exact; a general potential has every order.
@@ -60,7 +62,7 @@ the same rule that gives $E=-c\,\partial S_{\tilde\Xi}/\partial r'_t$; a reader 
 ### 4. The order-$\frac{1}{4\pi^{2}}$ term: what it does and what it cannot touch
 
 $$
-\frac{\partial W}{\partial t}+\frac{p_{\imath}}{m}\frac{\partial W}{\partial r_{\imath}}-\frac{\partial V}{\partial r_{\imath}}\frac{\partial W}{\partial p_{\imath}}=-\frac{h^{2}}{96\pi^{2}}\frac{\partial^{3}V}{\partial r_{\imath}^{3}}\frac{\partial^{3}W}{\partial p_{\imath}^{3}}+\mathcal{O}\Bigl(\frac{h^{4}}{(2\pi)^{4}}\Bigr).
+\frac{\partial W}{\partial t}+\frac{p_{\imath}}{m}\frac{\partial W}{\partial r_{\imath}}-\frac{\partial V}{\partial r_{\imath}}\frac{\partial W}{\partial p_{\imath}}=-\frac{1}{96\pi^{2}}\frac{\partial^{3}V}{\partial r_{\imath}^{3}}\frac{\partial^{3}W}{\partial p_{\imath}^{3}}+\mathcal{O}\Bigl(\frac{1}{(2\pi)^{4}}\Bigr).
 $$
 
 Three readings, in increasing order of interpretation: it is a third momentum derivative, so it is a *spreading* term — it redistributes density among momenta without creating or destroying any; it is weighted by $V'''$, so it vanishes wherever the potential is locally quadratic; it is the phase-space form of the quantum force — the Bohm force $-\vec\nabla_\Phi Q_{\mathrm{qnt}}$ ($Q_{\mathrm{qnt}}$ the quantum potential) and this term are the same $\frac{1}{4\pi^{2}}$ seen on the shell and off it, stated as an interpretation, the mapping being a computation this article does not carry out.
@@ -79,14 +81,14 @@ So the zeroth, first and second moments of the equation are exactly the classica
 Exactness for a quadratic potential: with $V=\tfrac12m\omega^{2}r_{\imath}^{2}$ the third derivative is zero and every higher term vanishes too, so the classical drift equation is the exact quantum equation — visible without expansion in the oscillator ground state
 
 $$
-W_0(r,\vec p)=\frac{1}{\pi\frac{h}{2\pi}}\exp\!\Bigl(-\frac{2\pi m\omega\,r_{\imath}^{2}}{h}-\frac{p_{\imath}^{2}}{m\omega\frac{h}{2\pi}}\Bigr),
+W_0(r,\vec p)=2\exp\!\Bigl(-2\pi m\omega\,r_{\imath}^{2}-\frac{2\pi p_{\imath}^{2}}{m\omega}\Bigr),
 $$
 
-whose variances are $\sigma^{2}=\frac{h}{4\pi m\omega}$, $\sigma_{p}^{2}=m\omega\frac{h}{4\pi}$, and whose drift terms cancel identically because the two coefficients are $-\frac{4\pi p_{\imath}\omega r_{\imath}}{h}$ and $+\frac{4\pi p_{\imath}\omega r_{\imath}}{h}$ — in the units of the check, $\sigma^{2}=\sigma_{p}^{2}=1/2$, $1/(m\sigma^{2})=2$ and $m\omega^{2}/\sigma_{p}^{2}=2$. A factor of two anywhere in the drift display would leave $2$ against $1$ or $2$ against $4$, and the residual would be a non-zero multiple of $W_0$.
+whose variances are $\sigma^{2}=\frac{1}{4\pi m\omega}$, $\sigma_{p}^{2}=m\omega\frac{1}{4\pi}$, and whose drift terms cancel identically because the two coefficients are $-4\pi p_{\imath}\omega r_{\imath}$ and $+4\pi p_{\imath}\omega r_{\imath}$ — in the units of the check, $\sigma^{2}=\sigma_{p}^{2}=\frac{1}{4\pi}$, $1/(m\sigma^{2})=4\pi$ and $m\omega^{2}/\sigma_{p}^{2}=4\pi$. A factor of two anywhere in the drift display would leave $2$ against $1$ or $2$ against $4$, and the residual would be a non-zero multiple of $W_0$.
 
 ### 5. The two $\frac{1}{4\pi^{2}}$'s are one fact
 
-This is the article's central observation. The Wigner element is defined off the mass shell, and the states populate a shell whose width is the quantum potential; the polar form modifies it to $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ with $Q_{\mathrm{qnt}}=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}$ ($\nu_m$ the mass frequency, $\Box_\Phi$ the spatial Laplacian), so the shell's width is itself of order $\frac{1}{4\pi^{2}}$. The kinetic correction and the shell broadening are therefore two readings of one fact: the state is not a point in phase space — the on-shell reading says the energy at momentum $\vec p$ differs from the classical value by $Q_{\mathrm{qnt}}$, the off-shell reading says the density is not supported on the classical shell. The equation-of-state article uses the first for the pressure and this one the second for transport; the two must agree, and they do: in equilibrium the distribution depends on momentum only through $E$, and the correction's odd moments integrate to zero over a symmetric distribution — so the equilibrium heat flow is zero, as it must be, and no spurious equilibrium current appears.
+This is the article's central observation. The Wigner element is defined off the mass shell, and the states populate a shell whose width is the quantum potential; the polar form modifies it to $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$ with $Q_{\mathrm{qnt}}=-\frac{1}{8\pi^{2}\nu_m}\frac{\Box_\Phi\lVert\tilde\Xi\rVert}{\lVert\tilde\Xi\rVert}$ ($\nu_m$ the mass frequency, $\Box_\Phi$ the spatial Laplacian), so the shell's width is itself of order $\frac{1}{4\pi^{2}}$. The kinetic correction and the shell broadening are therefore two readings of one fact: the state is not a point in phase space — the on-shell reading says the energy at momentum $\vec p$ differs from the classical value by $Q_{\mathrm{qnt}}$, the off-shell reading says the density is not supported on the classical shell. The equation-of-state article uses the first for the pressure and this one the second for transport; the two must agree, and they do: in equilibrium the distribution depends on momentum only through $E$, and the correction's odd moments integrate to zero over a symmetric distribution — so the equilibrium heat flow is zero, as it must be, and no spurious equilibrium current appears.
 
 ### 6. Relativistic bookkeeping, and what the correction is not
 
@@ -100,7 +102,7 @@ no component raised; the two factors of the temporal term are separately imagina
 
 Temperature: nothing in the free equation knows about temperature; it enters through the state, as the boundary condition selecting the thermal solution (the KMS condition), not in the operator — the drift and the correction are the same at every temperature.
 
-Three things the term is not. Not a collision term: a collision term is an integral operator from the self-energy, changes the particle number in a phase-space cell and drives to equilibrium; this is a third-order differential operator that conserves number, momentum and energy exactly and is present in the *free* equation with no interaction and no bath — and since a collision term is the only place entropy production can enter, the entropy of a collisionless quantum fluid is conserved at this order, not increased. Not the whole quantum correction to transport: it is the leading gradient term of the free equation; collision-width, off-shell self-energy and $\frac{h}{2\pi}$-corrections to the collision integral belong to the Kadanoff–Baym structure — this is the "quantum Vlasov" correction, the one surviving when the collision integral is switched off. Not a thermal pressure: it redistributes momentum at fixed particle number, while a thermal pressure does work at fixed entropy and changes the density — same dimensions, different symmetries.
+Three things the term is not. Not a collision term: a collision term is an integral operator from the self-energy, changes the particle number in a phase-space cell and drives to equilibrium; this is a third-order differential operator that conserves number, momentum and energy exactly and is present in the *free* equation with no interaction and no bath — and since a collision term is the only place entropy production can enter, the entropy of a collisionless quantum fluid is conserved at this order, not increased. Not the whole quantum correction to transport: it is the leading gradient term of the free equation; collision-width, off-shell self-energy and action-quantum corrections to the collision integral belong to the Kadanoff–Baym structure — this is the "quantum Vlasov" correction, the one surviving when the collision integral is switched off. Not a thermal pressure: it redistributes momentum at fixed particle number, while a thermal pressure does work at fixed entropy and changes the density — same dimensions, different symmetries.
 
 ## What the Article Does Not Claim
 
@@ -114,7 +116,7 @@ Three things the term is not. Not a collision term: a collision term is an integ
 
 1. The Wigner element obeys the exact Moyal-bracket equation, and for a Hamiltonian at most quadratic in momentum its third-order term is exactly $V'''\partial_p^{3}W$, so at order $\frac{1}{4\pi^{2}}$ the expansion is exact.
 2. At order zero the equation is the classical drift along the flow, incompressible because the drift field is divergenceless, with the temporal derivative carrying the factor $c$ that the length coordinate $r'_t$ requires.
-3. The correction $-\frac{h^{2}}{96\pi^{2}}V'''\partial_p^{3}W$ is a total momentum derivative, so the zeroth, first and second moments are untouched, the continuity equation is exact, and its third moment $-6\rho_{\mathrm{num}}$ places the quantum correction in the heat flow.
+3. The correction $-\frac{1}{96\pi^{2}}V'''\partial_p^{3}W$ is a total momentum derivative, so the zeroth, first and second moments are untouched, the continuity equation is exact, and its third moment $-6\rho_{\mathrm{num}}$ places the quantum correction in the heat flow.
 4. It vanishes for a quadratic potential, so the classical equation is exactly the quantum one there, checked on the oscillator ground state where the drift coefficients cancel to give $2$ against $2$.
 5. The $\frac{1}{4\pi^{2}}$ of the kinetic correction and that of the shell broadening by $Q_{\mathrm{qnt}}$ are one fact — the state is not a point in phase space — and because the term is not a collision term the collisionless entropy is conserved rather than produced.
 

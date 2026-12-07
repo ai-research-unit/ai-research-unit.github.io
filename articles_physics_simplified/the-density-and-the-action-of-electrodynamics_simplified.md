@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-density-and-the-action-of-electrodynamics.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The density is Maxwell plus the minimally coupled Dirac term plus an optional scalar, with one charge $ϙ$ in the derivative, the current and the vertex; the action is its four-volume integral, $S=\frac1c\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}}$, the object varied, exponentiated and continued.
 
 ## The Load-Bearing Ideas
@@ -10,12 +12,12 @@
 ### 1. The density
 
 $$
-\mathcal L_{\mathrm{em}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_{f\in\mathrm{ch}}\bar\psi_f i\gamma_\mu\partial_\mu\psi_f-\frac{2\piϙ}{h}\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f+\mathcal L_{\mathrm{scalar}},
+\mathcal L_{\mathrm{em}}=-\tfrac14F_{\mu\nu}F_{\mu\nu}+\sum_{f\in\mathrm{ch}}\bar\psi_f i\gamma_\mu\partial_\mu\psi_f-2\piϙ\sum_{f\in\mathrm{ch}}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f-\sum_{f\in\mathrm{ch}}m_f\bar\psi_f\psi_f+\mathcal L_{\mathrm{scalar}},
 $$
 $$
 \mathcal L_{\mathrm{scalar}}=(D_\mu\Xi)^{\natural}(D_\mu\Xi)-m_0^{2}\Xi^{\natural}\Xi-\tfrac{\varpi_{\mathrm{cpl}}}{4}\bigl(\mathrm{Sc}(\Xi^{\natural}\Xi)\bigr)^{2},
 $$
-with $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$. Since $F^{2}=2(\vec B^{2}-\vec E^{2})$, the $-\tfrac14$ makes the energy $\tfrac12(\vec E^{2}+\vec B^{2})$ positive; the mass is the only term pairing the chiralities; the scalar's coefficients are $1$, $-m_0^{2}$ and $-\varpi_{\mathrm{cpl}}/4$. No $A_\mu A_\mu$, $F^{3}$, $F^{4}$, four-fermion or magnetic-moment term appears: each absence is the fields slot's theorem. The kinetic and vertex terms are printed separately because the quadratic part and the interaction part must be separated before a propagator and a vertex can be read off; written with the covariant derivative they are one line. That pairing is why the massive theory has no separate chiral conservation law and the massless one does. The scalar line is optional, and when it is present it carries the same charge in the derivative and adds a second vertex, the seagull.
+with $D_\mu=\partial_\mu+2\pi iϙA_\mu$. Since $F^{2}=2(\vec B^{2}-\vec E^{2})$, the $-\tfrac14$ makes the energy $\tfrac12(\vec E^{2}+\vec B^{2})$ positive; the mass is the only term pairing the chiralities; the scalar's coefficients are $1$, $-m_0^{2}$ and $-\varpi_{\mathrm{cpl}}/4$. No $A_\mu A_\mu$, $F^{3}$, $F^{4}$, four-fermion or magnetic-moment term appears: each absence is the fields slot's theorem. The kinetic and vertex terms are printed separately because the quadratic part and the interaction part must be separated before a propagator and a vertex can be read off; written with the covariant derivative they are one line. That pairing is why the massive theory has no separate chiral conservation law and the massless one does. The scalar line is optional, and when it is present it carries the same charge in the derivative and adds a second vertex, the seagull.
 
 ### 2. The status of each coefficient
 
@@ -28,7 +30,7 @@ with $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$. Since $F^{2}=2(\vec B^{2}-\ve
 | $m_0$, $\varpi_{\mathrm{cpl}}$ | optional | scalar kept |
 | $\theta$ | omitted | total derivative |
 
-A normalisation is fixed by the field's definition — $A_\mu$'s momentum is $\vec E$, $\psi_f$'s anticommutator is $h/2\pi$ times a delta — so changing it changes convention, not physics. The masses are eigenvalues nothing fixes; $\theta$'s coefficient no local experiment measures. A coefficient fixed by a normalisation is fixed by a statement about what the field is: the canonical momentum of $A_\mu$ is $\vec E$, and the canonical anticommutator of $\psi_f$ is $h/2\pi$ times a delta function. Change the normalisation and the coefficient changes and the physics does not, which is the definition of a convention. The $\tfrac14$ is the one that looks like a parameter and is not. A reader who asks why the density has nine masses and one charge has found the asymmetry between the gauge sector and the matter sector: the gauge principle fixes the couplings' structure and leaves the masses free.
+A normalisation is fixed by the field's definition — $A_\mu$'s momentum is $\vec E$, $\psi_f$'s anticommutator is $1/(2\pi)$ times a delta — so changing it changes convention, not physics. The masses are eigenvalues nothing fixes; $\theta$'s coefficient no local experiment measures. A coefficient fixed by a normalisation is fixed by a statement about what the field is: the canonical momentum of $A_\mu$ is $\vec E$, and the canonical anticommutator of $\psi_f$ is $1/(2\pi)$ times a delta function. Change the normalisation and the coefficient changes and the physics does not, which is the definition of a convention. The $\tfrac14$ is the one that looks like a parameter and is not. A reader who asks why the density has nine masses and one charge has found the asymmetry between the gauge sector and the matter sector: the gauge principle fixes the couplings' structure and leaves the masses free.
 
 ### 3. Why the curvature's coefficient is not a parameter
 
@@ -36,7 +38,7 @@ With coefficient $a$, $\mathcal L=-\tfrac{a}{4}F^{2}+\cdots$, the momentum is $\
 $$
 \mathcal H=\frac{\Pi_i\Pi_i}{2a}+\frac{a}{2}B_iB_i=\frac{a}{2}\bigl(\vec E^{2}+\vec B^{2}\bigr),
 $$
-so $a=1$ means the energy is $\tfrac12(\vec E^{2}+\vec B^{2})$. Under $A_\mu\mapsto\lambda A_\mu$, $F\mapsto\lambda F$ and the curvature term is $-\tfrac{a\lambda^{2}}{4}F^{2}$; but the covariant derivative contains $\kappa A_\mu$ with $\kappa=2\piϙ/h$, so
+so $a=1$ means the energy is $\tfrac12(\vec E^{2}+\vec B^{2})$. Under $A_\mu\mapsto\lambda A_\mu$, $F\mapsto\lambda F$ and the curvature term is $-\tfrac{a\lambda^{2}}{4}F^{2}$; but the covariant derivative contains $\kappa A_\mu$ with $\kappa=2\piϙ$, so
 $$
 A_\mu\mapsto\lambda A_\mu,\qquad a\mapsto a/\lambda^{2},\qquad \kappa\mapsto\kappa/\lambda,\qquad a^{1/2}\kappa\ \text{invariant}.
 $$
@@ -55,11 +57,11 @@ The first is kept; the second is omitted as a total derivative, whose integral i
 $$
 S=\int\mathrm d^{4}r\,\mathcal L_{\mathrm{em}}=\frac1c\int\mathrm d^{4}r_{\Phi}\,\mathcal L_{\mathrm{em}},
 $$
-with $\theta=2\pi S/h$ dimensionless; the $\theta$ term is a surface term at every order. Minimal coupling is forced: under $\psi_f\mapsto e^{2\pi iQ_f\Lambda/h}\psi_f$ the kinetic term shifts by $\partial_\mu\Lambda$, and exactly one shift cancels it,
+with $\theta=2\pi S$ dimensionless; the $\theta$ term is a surface term at every order. Minimal coupling is forced: under $\psi_f\mapsto e^{2\pi iQ_f\Lambda}\psi_f$ the kinetic term shifts by $\partial_\mu\Lambda$, and exactly one shift cancels it,
 $$
-A_\mu\longmapsto A_\mu-\frac{h}{2\piϙ}\partial_\mu\Lambda,
+A_\mu\longmapsto A_\mu-\frac{1}{2\piϙ}\partial_\mu\Lambda,
 $$
-with $D_\mu=\partial_\mu+\frac{2\pi iϙ}{h}A_\mu$; a coupling outside the derivative or with another power leaves an uncancelled term. The same $ϙ$ appears in the derivative, the current $J_\mu=-\partial\mathcal L/\partial A_\mu=\frac{2\piϙ}{h}\sum_f\bar\psi_f\gamma_\mu Q_f\psi_f$ plus the scalar's piece, and the vertex $-\frac{2\piϙ}{h}\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f$. Their equality is the tree-level Ward identity, making the charge universal: a particle's coupling to the field, its contribution to the source and its response to the potential are one number and not three. $ϙ=-e$, with $e^{2}/(4\pi)=\alpha$, and the sign is the content's, not the algebra's. Minimal coupling is moreover forced: a coupling outside the derivative leaves a term in $\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a mismatch at order $ϙ^{2}$.
+with $D_\mu=\partial_\mu+2\pi iϙA_\mu$; a coupling outside the derivative or with another power leaves an uncancelled term. The same $ϙ$ appears in the derivative, the current $J_\mu=-\partial\mathcal L/\partial A_\mu=2\piϙ\sum_f\bar\psi_f\gamma_\mu Q_f\psi_f$ plus the scalar's piece, and the vertex $-2\piϙ\bar\psi_f\gamma_\mu A_\mu Q_f\psi_f$. Their equality is the tree-level Ward identity, making the charge universal: a particle's coupling to the field, its contribution to the source and its response to the potential are one number and not three. $ϙ=-e$, with $e^{2}/(4\pi)=\alpha$, and the sign is the content's, not the algebra's. Minimal coupling is moreover forced: a coupling outside the derivative leaves a term in $\partial_\mu\Lambda$ that no shift of $A_\mu$ absorbs, and a coupling with a different power of $A_\mu$ leaves a mismatch at order $ϙ^{2}$.
 
 ### 6. The current, the stress, and the free layer
 

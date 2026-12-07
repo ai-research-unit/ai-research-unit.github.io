@@ -2,6 +2,8 @@
 
 ----> <a href="../articles_physics_simplified/the-schrodinger-equation-in-biquaternionic-polar-variables_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 
 ## Introduction
 
@@ -10,7 +12,7 @@ This article writes the biquaternionic Schrödinger equation in the polar variab
 The Schrödinger equation of this corpus is one element of $\mathbb{B}$ acting on another by left multiplication. *The Schrödinger Equation in Biquaternionic Form* writes it as
 
 $$
-i \frac{h}{2\pi}\,\frac{\partial}{\partial t'}\tilde\Xi=\tilde H_\Psi\,\tilde\Xi,
+i \frac{1}{2\pi}\,\frac{\partial}{\partial t'}\tilde\Xi=\tilde H_\Psi\,\tilde\Xi,
 \qquad
 \tilde H_\Psi=h_t\,e_t+i\vec h_\Psi\in\mathbb{B}_{\Psi},
 $$
@@ -19,7 +21,7 @@ and states what the equation does not need: no column, no minimal left ideal, no
 
 Two settings, and they are not the same equation. In §*The Equation in Polar Variables* the Hamiltonian is a constant element, $\tilde H_\Psi=h_t\,e_t+i\vec h_\Psi$ with $h_t$ and $\vec h_\Psi$ fixed numbers, so the equation is an ordinary differential equation in $t'$ and its solution is the closed form $\tilde Q(t')=\exp(-i\theta_{\mathrm{evo}})$. In §*The Central Field* the Hamiltonian is the standard operator, $\tilde H_\Psi=H\,e_t$ with $H=-\frac{1}{4\pi^{2}}\Delta_\Phi/2m+V$, so the equation is the ordinary Schrödinger equation, a partial differential equation, and its solution is not a finite product of exponentials. The first setting is where the flow of the word is read, and it closes because a constant element supplies two numbers. The second is where Madelung's pair is read, and it closes because a central field supplies one scale and one phase. Nothing below transfers a result from one setting to the other.
 
-The angle is $\theta_{\mathrm{evo}}=\frac{2\pi h_t t'}{h}$, the scalar part of the Hamiltonian times the interval over $\frac{h}{2\pi}$. The exponent $-\frac{2\pi i\tilde H_\Psi t'}{h}$ is anti-Hermitian, not the Hamiltonian, and that is what makes it unitary: a purely imaginary scalar part makes the phase a real angle, and a real vector part makes the rotor a unit rotor.
+The angle is $\theta_{\mathrm{evo}}=2\pi h_t t'$, the scalar part of the Hamiltonian times the interval over $\frac{1}{2\pi}$. The exponent $-2\pi i\tilde H_\Psi t'$ is anti-Hermitian, not the Hamiltonian, and that is what makes it unitary: a purely imaginary scalar part makes the phase a real angle, and a real vector part makes the rotor a unit rotor.
 
 This article substitutes a parametrisation of that one element into that one equation and reads what comes out. The parametrisation is the complete polar decomposition (*The Complete Polar Decomposition of an N-Regular Biquaternion*), in the exponential form it takes in *The Complete Polar Decomposition of an N-Regular Biquaternion*:
 
@@ -43,9 +45,9 @@ and it fails on every $N$-degenerate element. The three conditions are one condi
 
 The condition is the whole of the qualification, and it is weak. The cone is a set of measure zero and it is not the carrier: a generic element of $\mathbb{B}$ is invertible, and the flow preserves the cone, so a field is invertible at every event or at none (§*The Domain*). Nothing has to be excluded in advance and no carrier has to be declared. The polar word of this equation is therefore a parametrisation of the field itself, with no ideal, no projector and no axis behind it.
 
-**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ are the anti-Hermitian and Hermitian fixed subspaces; $\natural$ is quaternion conjugation and $*$ the Hermitian one; $\mathrm{Sc}$ is the coefficient of $e_t$. Time is written $t'$ and the parent's material length is $r'_t=c\,t'$, so $\partial/\partial r'_t=c^{-1}\partial/\partial t'$ and the parent's $i \frac{h}{2\pi} c\,\partial/\partial r'_t$ is $i \frac{h}{2\pi}\,\partial/\partial t'$; the two forms are used interchangeably and $\frac{h}{2\pi}$ is written explicitly in both.
+**Conventions.** The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with $e_t=1$ and $\vec e_{\imath}^{2}=-e_t$; $i$ is the central scalar imaginary; $\mathbb{B}_{C}=\operatorname{span}_{\mathbb{R}}\{e_t,ie_t\}$ is the centre; $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$ are the anti-Hermitian and Hermitian fixed subspaces; $\natural$ is quaternion conjugation and $*$ the Hermitian one; $\mathrm{Sc}$ is the coefficient of $e_t$. Time is written $t'$ and the parent's material length is $r'_t=c\,t'$, so $\partial/\partial r'_t=c^{-1}\partial/\partial t'$ and the parent's $i \frac{1}{2\pi}\,\partial/\partial r'_t$ is $i \frac{1}{2\pi}\,\partial/\partial t'$; the two forms are used interchangeably and $\frac{1}{2\pi}$ is written explicitly in both.
 
-No wave number is used in this article, and that is deliberate. A letter $k$ earns its place only where a mass, a momentum or an energy is absorbed by it, as $\nu_m=mc$ absorbs the mass in the Dirac and Klein–Gordon equations. Here nothing is absorbed: the constant that multiplies the time derivative is $\frac{h}{2\pi}$, and the mass enters only through the operator $\tilde H_\Psi$ and, in the central case, through the kinetic term $|\vec\nabla_\Phi S|^{2}/2m$. Writing $\nu_m$ would require the composite $mc^{2}/\nu_m$, in which $m$ cancels and only $\frac{h}{2\pi} c$ survives, so the letter would hide the constant instead of naming a physical wave number. Every $\frac{h}{2\pi}$ below is therefore the action of one radian of phase and nothing else.
+No wave number is used in this article, and that is deliberate. A letter $k$ earns its place only where a mass, a momentum or an energy is absorbed by it, as $\nu_m=mc$ absorbs the mass in the Dirac and Klein–Gordon equations. Here nothing is absorbed: the constant that multiplies the time derivative is $\frac{1}{2\pi}$, and the mass enters only through the operator $\tilde H_\Psi$ and, in the central case, through the kinetic term $|\vec\nabla_\Phi S|^{2}/2m$. Writing $\nu_m$ would require the composite $mc^{2}/\nu_m$, in which $m$ cancels and only $\frac{1}{2\pi}$ survives, so the letter would hide the constant instead of naming a physical wave number. Every $\frac{1}{2\pi}$ below is therefore the action of one radian of phase and nothing else.
 
 Two points of discipline come first, because both are ways of losing the alignment.
 
@@ -124,10 +126,10 @@ $$
 +\tilde u_{\mathrm r}^{-1}\partial_{t'}\tilde u_{\mathrm r}\right],
 $$
 
-so that the equation $i \frac{h}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ becomes
+so that the equation $i \frac{1}{2\pi}\,\partial_{t'}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ becomes
 
 $$
-i \frac{h}{2\pi}\left[\tfrac12\partial_{t'}\ln \varrho^{2}+i\partial_{t'}\theta_{\mathrm{pha}}
+i \frac{1}{2\pi}\left[\tfrac12\partial_{t'}\ln \varrho^{2}+i\partial_{t'}\theta_{\mathrm{pha}}
 +\tilde u_{\mathrm r}^{-1}\bigl(\tilde U_{\Psi,\mathrm b}^{-1}\partial_{t'}\tilde U_{\Psi,\mathrm b}\bigr)\tilde u_{\mathrm r}
 +\tilde u_{\mathrm r}^{-1}\partial_{t'}\tilde u_{\mathrm r}\right]=\tilde\Xi^{-1}\tilde H_\Psi\tilde\Xi .
 $$
@@ -141,21 +143,21 @@ The four brackets are a real scale term, a central imaginary phase term, a Hermi
 The parent's solution, for a Hamiltonian that is a constant element, is
 
 $$
-\tilde Q(t')=\exp\Bigl(-i\frac{2\pi \tilde H_\Psi t'}{h}\Bigr)
-=\exp\Bigl(-i\frac{2\pi h_t t'}{h}\Bigr)\Bigl(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi\Bigr),
+\tilde Q(t')=\exp\Bigl(-i2\pi \tilde H_\Psi t'\Bigr)
+=\exp\Bigl(-i2\pi h_t t'\Bigr)\Bigl(\cos\theta\,e_t+\sin\theta\,\vec u_\Psi\Bigr),
 \qquad
-\theta=\frac{2\pi |\vec h_\Psi|\,t'}{h},
+\theta=2\pi |\vec h_\Psi|\,t',
 $$
 
-where $\vec u_\Psi=\vec h_\Psi/|\vec h_\Psi|$ when $\vec h_\Psi\neq0$, and the constant is $\frac{h}{2\pi}$ alone because the variable is the time $t'$ and not the material length $r'_t=c\,t'$. Its word is
+where $\vec u_\Psi=\vec h_\Psi/|\vec h_\Psi|$ when $\vec h_\Psi\neq0$, and the constant is $\frac{1}{2\pi}$ alone because the variable is the time $t'$ and not the material length $r'_t=c\,t'$. Its word is
 
 $$
-\boxed{\;\tilde Q(t')=e^{i\theta_{\mathrm{pha},Q}}\tilde u_Q,\qquad r_Q=1,\qquad \tilde U_{\Psi,\mathrm b,Q}=e_t,\qquad \theta_{\mathrm{pha},Q}=-\frac{2\pi h_t t'}{h},\qquad \theta_{\mathrm{axr},Q}=\frac{2\pi 2|\vec h_\Psi|t'}{h},\;}
+\boxed{\;\tilde Q(t')=e^{i\theta_{\mathrm{pha},Q}}\tilde u_Q,\qquad r_Q=1,\qquad \tilde U_{\Psi,\mathrm b,Q}=e_t,\qquad \theta_{\mathrm{pha},Q}=-2\pi h_t t',\qquad \theta_{\mathrm{axr},Q}=4\pi|\vec h_\Psi|t',\;}
 $$
 
 so the propagator's word is frozen in the scale and the rapidity, at $1$ and $0$, carries no data in the boost's axis, and takes the rotor's axis from the Hamiltonian: only the phase and the rotor's angle run. The scale is one and the boost is the identity for one reason: $\tilde Q\tilde Q^{*}=e_t$, because the two factors of the parent's closed form are a central phase and a real rotor and nothing else. The Hermitian part of the propagator is therefore trivial and its word has nothing to read from it. What remains is the central phase and the rotor, which is the parent's real unit quaternion with its half-angle made explicit.
 
-The factor of two is the word's, not the parent's. The parent writes $\cos\theta\,e_t+\sin\theta\,\vec u_\Psi$ with $\theta=|\vec h_\Psi|\frac{2\pi t'}{h}$. That quaternion is a rotation through $2\theta$ about $\vec u_\Psi$, so its rotor angle is $\theta_{\mathrm{axr}}=2\theta=2|\vec h_\Psi|\frac{2\pi t'}{h}$. No factor has been inserted: the same element is read once as a half-angle and once as an angle.
+The factor of two is the word's, not the parent's. The parent writes $\cos\theta\,e_t+\sin\theta\,\vec u_\Psi$ with $\theta=|\vec h_\Psi|2\pi t'$. That quaternion is a rotation through $2\theta$ about $\vec u_\Psi$, so its rotor angle is $\theta_{\mathrm{axr}}=2\theta=2|\vec h_\Psi|2\pi t'$. No factor has been inserted: the same element is read once as a half-angle and once as an angle.
 
 ### The field's scale and rapidity are constants
 
@@ -181,7 +183,7 @@ The scale is a constant of the motion. $\varrho(t')=\varrho(0)$.
 The rapidity is a constant of the motion, and the boost is not. $\theta_{\mathrm{rpd}}(t')=\theta_{\mathrm{rpd}}(0)$, because conjugation preserves the $e_t$ coefficient. The axis does not stay, because it is a vector and the rotor turns vectors:
 
 $$
-\frac{d\vec u_{\mathrm b}}{dt'}=\frac{2\pi 2}{h}\,\vec h_\Psi\times\vec u_{\mathrm b},
+\frac{d\vec u_{\mathrm b}}{dt'}=4\pi\,\vec h_\Psi\times\vec u_{\mathrm b},
 $$
 
 The boost axis runs at the gap, the rate at which every carried direction runs, so the boost of the field's word is not a constant of the motion: its rapidity is an invariant and its axis is a frame datum.
@@ -197,7 +199,7 @@ The eigenvalues of the symbol are the two numbers $h_t-|\vec h_\Psi|$ and $h_t+|
 The phase runs at the mean. The phase of the evolved field is $\theta_{\mathrm{pha}}(0)+\theta_{\mathrm{pha},Q}(t')$, so
 
 $$
-\frac{d\theta_{\mathrm{pha}}}{dt'}=-\frac{2\pi h_t}{h},
+\frac{d\theta_{\mathrm{pha}}}{dt'}=-2\pi h_t,
 $$
 
 The central phase of the field advances at minus the mean of the two eigenvalues.
@@ -205,19 +207,19 @@ The central phase of the field advances at minus the mean of the two eigenvalues
 Every carried direction runs at the gap. Differentiating $\vec u_s(t')=\tilde u_Q\vec u_s(0)\tilde u_Q^{\natural}$ gives
 
 $$
-\frac{d\vec u_s}{dt'}=\frac{2\pi 2}{h}\,\vec h_\Psi\times\vec u_s,
+\frac{d\vec u_s}{dt'}=4\pi\,\vec h_\Psi\times\vec u_s,
 $$
 
-The angular velocity is $2|\vec h_\Psi|\frac{2\pi}{h}$, which is the gap between the eigenvalues and not half of it, because a direction turns at twice the half-angle. In the word's own parameter the half-angle runs at half the gap: $d\theta_{\mathrm{axr}}/dt'=2|\vec h_\Psi|\frac{2\pi}{h}$ for the rotor angle, that is $|\vec h_\Psi|\frac{2\pi}{h}$ for its half. The boost's axis is one more direction carried in this way, and its precession obeys the same law (§*The field's scale and rapidity are constants*).
+The angular velocity is $2|\vec h_\Psi|2\pi$, which is the gap between the eigenvalues and not half of it, because a direction turns at twice the half-angle. In the word's own parameter the half-angle runs at half the gap: $d\theta_{\mathrm{axr}}/dt'=2|\vec h_\Psi|2\pi$ for the rotor angle, that is $|\vec h_\Psi|2\pi$ for its half. The boost's axis is one more direction carried in this way, and its precession obeys the same law (§*The field's scale and rapidity are constants*).
 
 The two rates are therefore the mean and the half-gap, and there are no others. The Hamiltonian supplies two numbers, the mean and the gap, and the word has exactly two frequencies to spend them on: the central phase runs at the mean, and the rotor's angle at the gap with its half-angle at half the gap. What remains in the word adds no third frequency. The scale and the rapidity are frozen, and the two axes are not frozen but carried: the rotor's axis and the boost's axis precess at the gap, which is the rate the rotor already has.
 
 ### The half turn
 
-At the time $\theta=\pi$, that is $|\vec h_\Psi|t'=\pi \frac{h}{2\pi}$, the propagator's rotor is $-e_t$ and
+At the time $\theta=\pi$, that is $|\vec h_\Psi|t'=\frac{1}{2}$, the propagator's rotor is $-e_t$ and
 
 $$
-\tilde\Xi(t')=-\exp\Bigl(-i\frac{2\pi h_t t'}{h}\Bigr)\tilde\Xi(0),
+\tilde\Xi(t')=-\exp\Bigl(-i2\pi h_t t'\Bigr)\tilde\Xi(0),
 $$
 
 The field returns to minus itself up to the central phase: the sign is the rotor's and the phase is the centre's. This is the one place where the two rates separate by inspection, because the phase has advanced by $h_t\pi/|\vec h_\Psi|$ while the rotor has advanced by exactly a half turn.
@@ -238,7 +240,7 @@ $$
 \varrho=|\Xi_t|,\qquad \varrho\,e^{i\theta_{\mathrm{pha}}}=\pm\Xi_t,\qquad \varepsilon=\frac{\Xi_t}{\varrho\,e^{i\theta_{\mathrm{pha}}}}=\pm1,\qquad \tilde U_{\Psi,\mathrm b}=e_t,\qquad \tilde u_{\mathrm r}=\varepsilon e_t,\qquad \theta_{\mathrm{pha}}=\arg(\varrho\,e^{i\theta_{\mathrm{pha}}}),
 $$
 
-where $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is the principal square root of $N=\Xi_t^{2}$ and $\varepsilon$ its branch. The sign of the rotor is the sign of the modulus: the half-turn branch of the angle is carried by $\varepsilon$ and not by a free choice. A central field's word is therefore a scale, a phase and a sign, and three of the four factors have collapsed. This is exactly Madelung's pair, with $A=\varrho$ and $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$.
+where $\varrho\,e^{i\theta_{\mathrm{pha}}}$ is the principal square root of $N=\Xi_t^{2}$ and $\varepsilon$ its branch. The sign of the rotor is the sign of the modulus: the half-turn branch of the angle is carried by $\varepsilon$ and not by a free choice. A central field's word is therefore a scale, a phase and a sign, and three of the four factors have collapsed. This is exactly Madelung's pair, with $A=\varrho$ and $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$.
 
 The central class is not invariant under a general Hamiltonian. If $\vec h_\Psi\neq0$ then $\tilde H_\Psi\tilde\Xi$ has a vector part, so a central field is carried off the centre at once; the class is invariant exactly when the Hamiltonian is central.
 
@@ -246,7 +248,7 @@ No topological defect is left over. The field has eight real components, the wor
 
 ### The exact pair
 
-For a central field the equation is the ordinary one-component equation, and the word's two real functions satisfy a pair that is exact and not an approximation. Write $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ and $\tilde H_\Psi=V\,e_t$, with $S=\frac{h}{2\pi}\theta_{\mathrm{pha}}$ the action. Substituting into the equation and separating the real and the imaginary parts gives
+For a central field the equation is the ordinary one-component equation, and the word's two real functions satisfy a pair that is exact and not an approximation. Write $\tilde\Xi=\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ and $\tilde H_\Psi=V\,e_t$, with $S=\frac{1}{2\pi}\theta_{\mathrm{pha}}$ the action. Substituting into the equation and separating the real and the imaginary parts gives
 
 $$
 \boxed{\;\frac{\partial S}{\partial t'}+\frac{|\vec\nabla_\Phi S|^{2}}{2m}+V+Q=0,\qquad
@@ -256,7 +258,7 @@ $$
 with the quantum potential
 
 $$
-Q=-\frac{hc}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho}.
+Q=-\frac{1}{8\pi^{2}\nu_m}\frac{\Delta_\Phi \varrho}{\varrho}.
 $$
 
 The first is a Hamilton–Jacobi equation with one extra term, and the second is a continuity equation for the density $\rho_{\mathrm{num}}=\varrho^{2}$. Together they are the standard Madelung fluid: the first is the guidance equation of the de Broglie–Bohm reading, with $Q$ the term that separates it from classical Hamilton–Jacobi, and the second is the conservation of the density along the guidance flow. Takabayasi read the same pair as a fluid formulation and Bohm as a trajectory theory; the polar word is the biquaternionic reading of it.
@@ -322,7 +324,7 @@ Madelung's pair is one case, and the case is characterised. The central field is
 
 The Schrödinger equation is one element of $\mathbb{B}$ acting on another by left multiplication, and the polar word of the second element is substituted into it. The word exists exactly on the invertibles of the algebra, which is the complement of the zero-divisor cone; a generic field is invertible and the flow preserves the cone, so the word exists for all time or for none.
 
-The propagator's word is a central phase times a rotor, with the scale frozen at $1$, the rapidity at $0$ and the boost's axis carrying no data: only the phase and the rotor's angle move. The field's own scale and rapidity are constants of the motion, and they are the only two: the phase and the rotor's angle run, the rotor's axis and the boost's axis precess at the gap, and the flow moves six of the eight parameters. The phase runs at minus the mean of the Hamiltonian's two eigenvalues and the rotor's half-angle at half their gap; a direction the field carries runs at the gap, $d\vec u_s/dt'=\frac{2\pi 2\vec h_\Psi\times\vec u_s}{h}$.
+The propagator's word is a central phase times a rotor, with the scale frozen at $1$, the rapidity at $0$ and the boost's axis carrying no data: only the phase and the rotor's angle move. The field's own scale and rapidity are constants of the motion, and they are the only two: the phase and the rotor's angle run, the rotor's axis and the boost's axis precess at the gap, and the flow moves six of the eight parameters. The phase runs at minus the mean of the Hamiltonian's two eigenvalues and the rotor's half-angle at half their gap; a direction the field carries runs at the gap, $d\vec u_s/dt'=4\pi\vec h_\Psi\times\vec u_s$.
 
 The two norms read different factors: the quaternionic norm is $\varrho^{2}e^{2i\theta_{\mathrm{pha}}}$ and reads the scale and the phase, and the Hermitian norm is $2\varrho^{2}\cosh\theta_{\mathrm{rpd}}$ and reads the scale and the boost. Neither reads the rotor.
 
@@ -352,7 +354,7 @@ A central field's word collapses to a scale, a phase and a sign, and that case i
 | $\varrho\,e^{i\theta_{\mathrm{pha}}}$ | Modulus of the norm; the principal square root of $\langle\tilde\Xi\rangle_{\natural}$ |
 | $\varepsilon=\Xi_t/(\varrho\,e^{i\theta_{\mathrm{pha}}})=\pm1$ | Branch of the modulus; on a central field the rotor is $\varepsilon e_t$ |
 | $\tilde Q(t')=\exp(-i\theta_{\mathrm{evo}})=e^{i\theta_{\mathrm{pha},Q}}\tilde u_Q$ | The propagator and its word |
-| $\theta=\frac{2\pi \lvert\vec h_\Psi\rvert t'}{h}$ | The parent's angle; the rotor's half-angle |
+| $\theta=2\pi \lvert\vec h_\Psi\rvert t'$ | The parent's angle; the rotor's half-angle |
 | $\tilde u_Q=\cos\theta\,e_t+\sin\theta\,\vec u_\Psi$ | The propagator's rotor |
 | $\rho_{\mathrm{num}}=2\,\mathrm{Sc}(\tilde\Xi^{\dagger}\tilde\Xi)$ | Density (Hermitian norm) |
 | $Q=-\frac{1}{4\pi^{2}}\Delta_\Phi \varrho/(2m\varrho)$ | Quantum potential |
