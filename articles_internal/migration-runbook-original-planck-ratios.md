@@ -1470,6 +1470,49 @@ queue. The $c$ queue is two and a half thousand clear sites, it is invisible to 
 migration now stands. **It is not a sweep**: $mc^{2}\to m$ is right where the page is about a rest energy and wrong
 where $c$ is the medium's speed, and each page decides.
 
+## The $c$ queue, dispatched: eight agents, 523 files
+
+**The queue was split by weight, not by file count**, because a page with forty $c^{2}$ sites is not a page with two.
+The screen is `/tmp/cqueue/scan.py`: it counts $c^{2}$, $c^{3}$, $c\,t'$, `/c` and bare $c$ inside math spans, over
+the 2 226 in scope, excluding the units article by name and the three subject pairs (they are §*Three pairs*, not this
+queue). Result: **528 files carry a strong shape; 523 dispatch, 36 of them internal.**
+
+| agent | files | weight | physics | mirrors | internal |
+|---|---|---|---|---|---|
+| 01 | 62 | 1 897 | 33 | 22 | 7 |
+| 02 | 63 | 1 897 | 32 | 26 | 5 |
+| 03 | 65 | 1 897 | 31 | 26 | 8 |
+| 04 | 67 | 1 895 | 34 | 28 | 5 |
+| 05 | 63 | 1 895 | 34 | 26 | 3 |
+| 06 | 67 | 1 896 | 37 | 27 | 3 |
+| 07 | 66 | 1 896 | 36 | 26 | 4 |
+| 08 | 70 | 1 896 | 39 | 30 | 1 |
+
+**A pair goes to one agent**, so the two sides of a mirror are converted by one reading and cannot disagree. The weight
+is `2·(c² + c³ + c t' + /c) + bare`, and it is level to within two tenths of a percent across the eight.
+
+**The brief is `/tmp/cqueue/BRIEF.md` and it carries the four rulings this note had not written down.**
+
+1. **`c_{0} → 1` and `c/c_{0}` → the medium ratio `c`.** A page that distinguishes the vacuum value from the material
+   one keeps a `c`, but it is the ratio and it now means $\sqrt{\epsilon\mu}$ inverted, not $2.998\times10^{8}$.
+2. **`c → ∞` (the Galilean corner) becomes `v → 0`.** The constant is a value and cannot be varied; the corner is
+   slow motion. This is the same ruling as $\varepsilon_{\mathrm{cls}}$ and it now has a home.
+3. **A sentence that states a value of `c` in words is a site.** "A third of the speed of light" is a number and a
+   unit in prose, and the unit scan never saw it either.
+4. **`2GM/c^{2} → 2GM` keeps `G`.** The pass is `c` and only `c`; $G$, $k_B$, $\epsilon_0$ are the next queues and a
+   page converted here may still fail on them. That is expected and not a defect.
+
+**The gate each agent runs on its own manifest**, and the reason each line is there: `scan.py` for the count, which is
+a counter and not a judge; `migration_sweep.py` for **regression only** — it is blind to `c` and cannot score this
+work, but it does catch a broken $h$ or a damaged unit token left by a careless edit; and `check2.js`, because the
+defect this corpus pays for repeatedly is the letter swallowed by a removed fraction.
+
+**Merge order, and what is checked at the merge.** Eight branches, one commit each, disjoint file sets — so the merge
+is a fast-forward per branch with no conflict by construction, and a conflict is itself the finding (a file in two
+manifests). The merge runs `scan.py` over the 523 for the residual, `migration_sweep.py --all` for the corpus
+regression, and `check2.js` over every touched file. **The residual is not expected to be zero**: the medium lines and
+the names are held, and the report of this pass is the list of survivors with reasons, not a zero.
+
 ## Three pairs that are not migration work
 
 **The three physics pairs the sweep still fails are pages whose subject is the constant**, and reading them settles
