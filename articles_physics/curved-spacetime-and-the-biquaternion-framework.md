@@ -21,7 +21,7 @@ One family of frames deserves separate mention, because it is the one in which t
 
 The article closes by separating what has been constructed from what remains unbuilt. The separation is stark: the kinematical fibre of tetrad gravity is present, its dynamics is absent, and the informational sector $\mathbb{B}_{\Psi}$ has no curved-space treatment at all.
 
-The conventions are inherited from the read-list articles and none is redefined. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ satisfying $\vec e_{\imath}^2 = -e_t$ and $\vec e_x \vec e_y = \vec e_z$, and scalar imaginary $i$, with $i^2=-1$, commuting with the quaternion units. The anti-Hermitian and Hermitian subspaces are $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, the real-quaternion subspace is $\mathbb{B}_{H}$, and the biquaternion norm is $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$. $SU(2)$ is $\{\tilde U : \tilde U\tilde U^{\natural} = e_t\} \cong SL(2,\mathbb{C})$, acting on $\mathbb{B}_{\Phi}$ by rotor conjugation $\tilde{Q} \mapsto \tilde U\tilde{Q}\tilde U^{*}$, with covering homomorphism $\mathrm{Ad}$ onto $SO^+(1,3)$ and kernel $\{\pm e_t\}$. For two observables of the informational sector the plain form is $\langle\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2}\rangle=\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2})$, read as the bilinear pairing $2\,\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2}^{*})$. Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium and $c_0$ the vacuum speed.
+The conventions are inherited from the read-list articles and none is redefined. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, with basis $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ satisfying $\vec e_{\imath}^2 = -e_t$ and $\vec e_x \vec e_y = \vec e_z$, and scalar imaginary $i$, with $i^2=-1$, commuting with the quaternion units. The anti-Hermitian and Hermitian subspaces are $\mathbb{B}_{\Phi}$ and $\mathbb{B}_{\Psi}$, the real-quaternion subspace is $\mathbb{B}_{H}$, and the biquaternion norm is $\langle\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural}$. $SU(2)$ is $\{\tilde U : \tilde U\tilde U^{\natural} = e_t\} \cong SL(2,\mathbb{C})$, acting on $\mathbb{B}_{\Phi}$ by rotor conjugation $\tilde{Q} \mapsto \tilde U\tilde{Q}\tilde U^{*}$, with covering homomorphism $\mathrm{Ad}$ onto $SO^+(1,3)$ and kernel $\{\pm e_t\}$. For two observables of the informational sector the plain form is $\langle\tilde{H}_{\Psi,1},\tilde{H}_{\Psi,2}\rangle=\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2})$, read as the bilinear pairing $2\,\mathrm{Sc}(\tilde{H}_{\Psi,1}\tilde{H}_{\Psi,2}^{*})$. Throughout, $c = 1/\sqrt{\epsilon\mu}$ is the speed of light in the medium; the vacuum speed is the unit value.
 
 Two conventions govern the indices, and they are stated once. Every spacetime index is low. A repeated Greek label is a sum. The signs of the interval are written, not implied: the one minus of the material sector is the square of the $i$ in $Q_t=i q'_t$, made once on the time slot. Where the old pair was a contraction — one index up and one down — it is written as a plain sum over the four $Q_{\imath}$, whose only coefficient is the unit metric $\delta_{\imath\jmath}=(1,1,1,1)$; where the object was defined by lowering, the dynamical $g_{\imath\jmath}$ of the frame field stays inside it, as in the dual frame $\tilde F_{\imath} = g_{\imath\jmath}\tilde E_{\Phi,\jmath}$ and the inverse vierbein $e_{\imath a}$. The one exception is the external arena: $\epsilon_{\imath}$ with $\epsilon_0=1$, $\epsilon_{\imath}=-1$ is the C-space interval of the review, whose signs $(+,-,-,-)$ are that source's own and are stated where it is used. Where the old pair was a pairing and not a metric contraction — a coordinate differential against a derivative or a frame, as in $\tilde E_{\Phi,\imath} dx_{\imath}$, $\partial/\partial x_{\imath}$, and $F_{\mathrm{inf},\imath}\partial/\partial x_{\imath}$ — the sum is plain and no sign vector appears. Latin labels $a,b,c,d$ and $i,j,k$ are frame labels, not spacetime indices: they are never lowered by $g$, and, like every other component, they are written low; a frame slot is never raised. Where slots of different kinds meet the order is fixed: in $e_{\imath a}$ the world slot comes first and the frame slot second; in $\omega_{\imath ba}$ the world slot, then the frame row, then the frame column; in $S_{\alpha\beta\imath\jmath}$ the generator pair, then the row and the column. A dual basis is written with a different letter, never by raising: $\varsigma_{\imath}$ is dual to $s_{\imath}$, and $\tilde F_{\imath}$ is dual to $\tilde E_{\Phi,\imath}$.
 
@@ -84,7 +84,7 @@ $$
 \partial/\partial R_t = -i\,\partial/\partial r'_t .
 $$
 
-The framework's phrasing is that the complex structure is local "in the same spirit as the metric in general relativity", and that the $i r'_t$ convention of Minkowski space is the vacuum limit $c \to c_0$ of a more general local structure.
+The framework's phrasing is that the complex structure is local "in the same spirit as the metric in general relativity", and that the $i r'_t$ convention of Minkowski space is the vacuum limit of a more general local structure.
 
 It is at this point that a genuine ambiguity appears, and it should be stated before anything is computed from it.
 
@@ -150,14 +150,14 @@ There is a further conceptual gap along this route, independent of the calculati
 **A wider class exists, and vacuum depends on the spatial leg.** The class above is what one free function writes by itself, but a frame field is not confined to it: allowing the radial leg of the frame to vary along with the time leg widens the class, and a spatially stretched $c$-metric is its natural member. An external programme takes exactly that step. A. Waser reads gravitation as the effect of a spatially varying speed of light and fixes the profile by its own force law: setting $F_g=-mc\,\vec\nabla_\Phi c=-m\nabla(c^2/2)$ equal to Newton's $-GMm/r^2$ gives the profile, and the model then works with the line element,
 
 $$
-c=c_0 f(r),\qquad f(r)=\exp(-r_s/(2r)),\qquad r_s=\frac{2GM}{c_0^2},
+c=f(r),\qquad f(r)=\exp(-r_s/(2r)),\qquad r_s=2GM,
 $$
 
 $$
-ds^2=-f(r)^2 c_0^2\,d{r'_{t}}^2+\frac{dr^2+r^2\,d\Omega^2}{f(r)^2}.
+ds^2=-f(r)^2\,d{r'_{t}}^2+\frac{dr^2+r^2\,d\Omega^2}{f(r)^2}.
 $$
 
-The profile agrees with the local-scale route's $c^2=c_0^2(1-r_s/r)$ to first order in $r_s/r$, and the inverse squaring of the spatial part is a separate posit. At the profile the author actually derives, $f^2=\exp(-r_s/r)$, the computation returns a non-vanishing Ricci tensor, with
+The profile agrees with the local-scale route's $c^2=1-r_s/r$ to first order in $r_s/r$, and the inverse squaring of the spatial part is a separate posit. At the profile the author actually derives, $f^2=\exp(-r_s/r)$, the computation returns a non-vanishing Ricci tensor, with
 
 $$
 \mathrm{Ric}_{00}=0,\qquad
@@ -165,7 +165,7 @@ $$
 \mathrm{Ric}=-\frac{r_s^2\,e^{-r_s/r}}{2r^4},
 $$
 
-in the corpus's curvature convention, all three vanishing as $r\to\infty$. Truncated at first order, $f^2=1-r_s/r$, the line element is the isotropic weak-field form $ds^2=-(1-r_s/r)c_0^2d{r'_{t}}^2+(1+r_s/r)(dr^2+r^2d\Omega^2)$; that expansion **is** the Schwarzschild exterior to first order in $r_s/r$, and it is Ricci-flat to that order. The family's own line element with the truncated profile left unexpanded, $ds^2=-(1-r_s/r)c_0^2d{r'_{t}}^2+(dr^2+r^2d\Omega^2)/(1-r_s/r)$, is a different metric and is not Ricci-flat: it has $\mathrm{Ric}_{00}=-r_s^2/(2r^4)$ and $\mathrm{Ric}_{11}=-r_s^2/\bigl(r^2(r-r_s)^2\bigr)$. The classical tests the paper then computes are those of the first-order truncation.
+in the corpus's curvature convention, all three vanishing as $r\to\infty$. Truncated at first order, $f^2=1-r_s/r$, the line element is the isotropic weak-field form $ds^2=-(1-r_s/r)d{r'_{t}}^2+(1+r_s/r)(dr^2+r^2d\Omega^2)$; that expansion **is** the Schwarzschild exterior to first order in $r_s/r$, and it is Ricci-flat to that order. The family's own line element with the truncated profile left unexpanded, $ds^2=-(1-r_s/r)d{r'_{t}}^2+(dr^2+r^2d\Omega^2)/(1-r_s/r)$, is a different metric and is not Ricci-flat: it has $\mathrm{Ric}_{00}=-r_s^2/(2r^4)$ and $\mathrm{Ric}_{11}=-r_s^2/\bigl(r^2(r-r_s)^2\bigr)$. The classical tests the paper then computes are those of the first-order truncation.
 
 The same computation settles what the instance can and cannot show. Within Waser's family, where the spatial part is forced to follow the time profile, the Ricci tensor has only two independent components,
 
@@ -177,7 +177,7 @@ $$
 the other two follow from these, $\mathrm{Ric}_{22}=(r^2/f^4)\,\mathrm{Ric}_{00}$ and $\mathrm{Ric}_{33}=\sin^2\theta\,\mathrm{Ric}_{22}$, so $\mathrm{Ric}_{\imath\jmath}=0$ forces ${f'}^2=0$: the inverse-squared spatial part does not restore a non-flat vacuum member, it removes it. Free the radial leg instead, keeping the same profile $f^2=1-r_s/r$,
 
 $$
-ds^2=-f^2c_0^2\,d{r'_{t}}^2+\frac{dr^2}{f^2}+r^2\,d\Omega^2 ,
+ds^2=-f^2\,d{r'_{t}}^2+\frac{dr^2}{f^2}+r^2\,d\Omega^2 ,
 $$
 
 and the line element is exactly the Schwarzschild exterior and exactly Ricci-flat. That contrast is the instance's real content. The metric class can hold a vacuum solution, but only as its two-function member, with the spatial leg chosen freely; the one-function member, in which the spatial leg follows the time leg, cannot. And in either case the profile is fixed by fitting Newton's law, not by the algebra. (The programme's one prediction not shared with general relativity is a screening of the static field, sized in *The Empirical Status of the Biquaternion Framework*.)
@@ -597,7 +597,7 @@ What is missing is not a technical detail but the theory. Nothing determines the
 | $\tilde U \in SL(2,\mathbb{C})$ | Unit-norm biquaternion (Lorentz rotor) |
 | $\tilde{Q} \mapsto \tilde U\tilde{Q}\tilde U^{*}$ | Rotor conjugation (four-vector action) |
 | $\mathrm{Ad} : SL(2,\mathbb{C}) \to SO^+(1,3)$ | Two-to-one covering homomorphism, kernel $\{\pm e_t\}$ |
-| $c = 1/\sqrt{\epsilon\mu}$, $c_0$ | Speed of light in the medium; in vacuum |
+| $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium |
 | $i r'_t$ | Local imaginary time coordinate, material sector |
 | $\tilde\nabla_\Phi = e_t\partial/\partial R_t+\sum_{\imath\in\{x,y,z\}}\,\vec e_{\imath}\partial/\partial R_{\imath}$ | Biquaternionic gradient, $Q_t=i q'_t$; needs a global chart |
 | $\tilde{E}_{\Phi,\imath}(x) \in \mathbb{B}_{\Phi}$ | Frame field (tetrad): $d\tilde R_\Phi = \sum_{\imath}\tilde{E}_{\Phi,\imath} dx_{\imath}$ |

@@ -117,12 +117,12 @@ Take a plane wave with a central phase and a vector amplitude,
 $$
 \vec u=\vec\epsilon\,e^{i\theta_{\mathrm{pwp}}},
 \qquad
-\theta_{\mathrm{pwp}}=(\omega/c)\,r'_t-2\pi\,\vec\nu\cdot\vec r,
+\theta_{\mathrm{pwp}}=\omega\,r'_t-2\pi\,\vec\nu\cdot\vec r,
 \qquad
 \vec\epsilon=\sum_{\imath}\epsilon_{\imath}\vec e_{\imath},
 $$
 
-in the convention of the companion articles: $r'_t=c\,t'$ is the temporal length, $t'$ the clock written $t$ below, $\vec\nu$ the wave number vector and $\vec k=2\pi\vec\nu$ the angular wavevector, so that $\theta_{\mathrm{pwp}}=\vec k\cdot\vec r-\omega t$. The phase is central and the amplitude is material: the frequency and the wavevector are central data, and the polarization is the only material direction the wave carries. Substitution gives
+in the convention of the companion articles: $r'_t=t'$ is the temporal length, $t'$ the clock written $t$ below, $\vec\nu$ the wave number vector and $\vec k=2\pi\vec\nu$ the angular wavevector, so that $\theta_{\mathrm{pwp}}=\vec k\cdot\vec r-\omega t$. The phase is central and the amplitude is material: the frequency and the wavevector are central data, and the polarization is the only material direction the wave carries. Substitution gives
 
 $$
 \rho\omega^{2}\vec\epsilon=\mu k^{2}\vec\epsilon+\bigl(K+\tfrac13\mu\bigr)\vec k\,(\vec k\cdot\vec\epsilon).
@@ -225,7 +225,7 @@ The algebra supplies the count, the decomposition and the degeneracy; the materi
 | $\mathcal{E}=\tfrac12K\theta^{2}+\mu\Sigma_{\imath\jmath}\Sigma_{\imath\jmath}$ | Elastic energy density |
 | $\sigma_{\imath\jmath}=K\theta\delta_{\imath\jmath}+2\mu\Sigma_{\imath\jmath}$ | Stress |
 | $\vec\nu$, $\vec k=2\pi\vec\nu$ | Wave number vector; angular wavevector |
-| $\theta_{\mathrm{pwp}}=(\omega/c)r'_t-2\pi\vec\nu\cdot\vec r$ | Plane-wave phase |
+| $\theta_{\mathrm{pwp}}=\omega r'_t-2\pi\vec\nu\cdot\vec r$ | Plane-wave phase |
 | $\vec\epsilon$ | Polarization amplitude of unit norm |
 | $c_{T}=\sqrt{\mu/\rho}$ | Transverse speed; two polarizations |
 | $c_{L}=\sqrt{(K+\tfrac43\mu)/\rho}$ | Longitudinal speed; one polarization |

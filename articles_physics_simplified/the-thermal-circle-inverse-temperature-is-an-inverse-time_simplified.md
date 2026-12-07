@@ -56,12 +56,12 @@ a property of a particular two-level system, not the definition of $\beta$: a se
 What the trace over a loop gives and does not: $Z(\beta)=2\cosh\frac{\beta\omega}{2}$ is the sum of the two eigenvalues of the translation $U(-i\beta)$ — a trace of a translation, not of a periodic function; $U(-i\beta)$ is Hermitian positive and does not come back at $\tau=-i\beta$. What is periodic is the thermal correlation function, of period $\beta\frac{1}{2\pi}$, and the correct statement is the KMS one:
 
 $$
-F_{AB}\bigl(t'+i\beta\tfrac{h}{2\pi}\bigr)=F_{BA}(t'),\qquad t'=r'_t/c,
+F_{AB}\bigl(t'+i\beta\tfrac{h}{2\pi}\bigr)=F_{BA}(t'),\qquad t'=r'_t,
 $$
 
 closing the imaginary axis into a circle of circumference $\beta\frac{1}{2\pi}$ — the periodicity is a property of the state and holds at every temperature, while the free flow's periodicity is a property of the spectrum, at a different number.
 
-Where a circumference is forced rather than chosen: in a two-level system $\beta$ is free and the circle whatever length the reservoir sets, so the geometry is a picture; the case where it does the work is a horizon — the boost's orbit closes in imaginary time with period $2\pi$ in the rapidity, regularity of the Euclidean chart fixes that period, and $\beta=2\pi c/a$ follows ($c$ the speed of light, $a$ the acceleration). There the circumference is computed; here it is given. The two statements are one formula, $T\propto1/\beta$, read once as a theorem and once as a definition.
+Where a circumference is forced rather than chosen: in a two-level system $\beta$ is free and the circle whatever length the reservoir sets, so the geometry is a picture; the case where it does the work is a horizon — the boost's orbit closes in imaginary time with period $2\pi$ in the rapidity, regularity of the Euclidean chart fixes that period, and $\beta=2\pi/a$ follows ($a$ the acceleration). There the circumference is computed; here it is given. The two statements are one formula, $T\propto1/\beta$, read once as a theorem and once as a definition.
 
 Where the circle is absent: for a boost the generator is a pure vector and the element $e^{\theta\tilde n/2}$ is real with $\tilde n^{2}=-1$, so the flow is $e^{\theta}$ and $e^{-\theta}$ — a hyperbola, not a circle; there is no period and the parameter is a rapidity. The same algebra supplies a compact flow on one slice and a non-compact flow on the other.
 

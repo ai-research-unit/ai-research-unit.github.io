@@ -51,17 +51,17 @@ The leftover determinant is not zero: $(\det W)^{-1/2}$ is the vacuum's own fact
 ### 3. The inverse is the propagator
 
 $$
-W=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2},\qquad \nu_{m}=mc,
+W=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2},\qquad \nu_{m}=m,
 \qquad
-\Delta(\tilde Q_{\Phi})=\frac{i}{-\mathcal{M}(\tilde Q_{\Phi})+i\epsilon}=\frac{i}{-(N(\tilde Q_{\Phi})+m^{2}c^{2})+i\epsilon},
+\Delta(\tilde Q_{\Phi})=\frac{i}{-\mathcal{M}(\tilde Q_{\Phi})+i\epsilon}=\frac{i}{-(N(\tilde Q_{\Phi})+m^{2})+i\epsilon},
 $$
 
-with $\mathcal{M}$ the mass-shell operator $N+m^{2}c^{2}$. The sign was checked, because the whole chain hangs on it: with $N(\tilde Q_{\Phi})=-E^{2}/c^{2}+\vec p^{\,2}$ and $p_{0}=E/c$, $-\mathcal{M}=p_{0}^{2}-\vec p^{\,2}-m^{2}c^{2}$, the standard $p^{2}-m^{2}$ in the $(+,-,-,-)$ convention. A reader who writes $i/[\mathcal{M}+i\epsilon]$ instead has the pole on the wrong side of the axis and the wrong sign in every loop.
+with $\mathcal{M}$ the mass-shell operator $N+m^{2}$. The sign was checked, because the whole chain hangs on it: with $N(\tilde Q_{\Phi})=-E^{2}+\vec p^{\,2}$ and $p_{0}=E$, $-\mathcal{M}=p_{0}^{2}-\vec p^{\,2}-m^{2}$, the standard $p^{2}-m^{2}$ in the $(+,-,-,-)$ convention. A reader who writes $i/[\mathcal{M}+i\epsilon]$ instead has the pole on the wrong side of the axis and the wrong sign in every loop.
 
 | rung | the operator $W$ | the propagator | what the inverse is |
 |---|---|---|---|
 | central scalar | $\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$ | $\frac{i}{2\pi[-\mathcal{M}+i\epsilon]}$ | one scalar function |
-| Dirac | the action $\mathcal{A}_{p}$ | $i(\mathcal{A}_{p}+mc)/[-\mathcal{M}+i\epsilon]$ | a rank-two spin sum |
+| Dirac | the action $\mathcal{A}_{p}$ | $i(\mathcal{A}_{p}+m)/[-\mathcal{M}+i\epsilon]$ | a rank-two spin sum |
 | connection, unfixed | $p^{2}\delta_{\imath\jmath}-p_{\imath}p_{\jmath}$ | none: singular on $p$ | nothing, until the representative is fixed |
 | connection, fixed | the $R_{\xi}$ kernel | the transverse part plus the $\zeta$ part | one matrix, invertible |
 
@@ -141,7 +141,7 @@ $$
 \mathcal{M}(\tilde Q_{\Phi})\Delta(\tilde Q_{\Phi})=\frac{i\mathcal{M}}{-\mathcal{M}+i\epsilon}\longrightarrow-i,
 $$
 
-the residual being $\frac{\epsilon}{\lvert\mathcal{M}\rvert}$, computed on one hundred random off-shell values with $\epsilon=10^{-8}$ and never exceeding $2.0\times10^{-8}$. The overall $-i$ is the external-state convention (a factor $-1$ per leg relative to the standard wave operator, a convention and not a discrepancy). The residue $Z$ is removed by the $Z^{-1/2}$ per leg, so no $Z$ survives; on shell the amplitude is the amputated correlator with $N(\tilde Q_{\Phi})=-m^{2}c^{2}$.
+the residual being $\frac{\epsilon}{\lvert\mathcal{M}\rvert}$, computed on one hundred random off-shell values with $\epsilon=10^{-8}$ and never exceeding $2.0\times10^{-8}$. The overall $-i$ is the external-state convention (a factor $-1$ per leg relative to the standard wave operator, a convention and not a discrepancy). The residue $Z$ is removed by the $Z^{-1/2}$ per leg, so no $Z$ survives; on shell the amplitude is the amputated correlator with $N(\tilde Q_{\Phi})=-m^{2}$.
 
 ### 8. What the rules do not give, and what the algebra supplies
 

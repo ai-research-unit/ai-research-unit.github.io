@@ -15,7 +15,7 @@ The question naturally arises whether electromagnetic waves can form shocks. Thi
 
 This article treats the three regimes. The first is the one relevant to the linear biquaternion Maxwell equations of the companion article; the other two require nonlinear or material extensions of those equations. The article is honest about which results are established and which are the subject of ongoing research.
 
-The biquaternionic gradient $\tilde\nabla_\Phi$, the field-strength biquaternion $\tilde{F}$, the four-current $\tilde J_{\Phi}$, and the wave equation $\Box_\Phi\tilde{F} = -Z\,(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}$ are assumed from the companion article on Maxwell's equations. The conventions are those of that article: $\tilde\nabla_\Phi = e_t \partial/\partial R_t + \vec e_x \partial/\partial R_x + \vec e_y \partial/\partial R_y + \vec e_z \partial/\partial R_z$, and $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$. Throughout, the symbol $c$ denotes the **speed of light in the medium**, $c = 1/\sqrt{\epsilon\mu}$, and $c_0$ denotes the **vacuum speed of light**, $c_0 = 1/\sqrt{\epsilon_0\mu_0}$. In vacuum, $c = c_0$.
+The biquaternionic gradient $\tilde\nabla_\Phi$, the field-strength biquaternion $\tilde{F}$, the four-current $\tilde J_{\Phi}$, and the wave equation $\Box_\Phi\tilde{F} = -Z\,(\tilde\nabla_\Phi)^{\natural}\tilde{J}_{\Phi}$ are assumed from the companion article on Maxwell's equations. The conventions are those of that article: $\tilde\nabla_\Phi = e_t \partial/\partial R_t + \vec e_x \partial/\partial R_x + \vec e_y \partial/\partial R_y + \vec e_z \partial/\partial R_z$, and $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}= \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$. Throughout, the symbol $c$ denotes the **speed of light in the medium**, $c = 1/\sqrt{\epsilon\mu}$; in vacuum it takes the unit value.
 
 ## Why Linear Vacuum Maxwell Has No Shocks
 
@@ -36,7 +36,7 @@ $$
 Applying $(\tilde\nabla_\Phi)^{\natural}$ to both sides and using $\Box_\Phi = (\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi$ gives the wave equation
 
 $$
-\Box_\Phi \tilde{F} = 0, \qquad \Box_\Phi = \Delta_\Phi - \frac{1}{c_0^2}\frac{\partial^2}{\partial {r'_{t}}^2}.
+\Box_\Phi \tilde{F} = 0, \qquad \Box_\Phi = \Delta_\Phi - \frac{\partial^2}{\partial {r'_{t}}^2}.
 $$
 
 This is a **linear, constant-coefficient, hyperbolic** equation. Two structural features follow.
@@ -46,10 +46,10 @@ Feature 1: The equation is linear. If $\tilde{F}_1$ and $\tilde{F}_2$ are soluti
 Feature 2: The characteristics are the light cone. The characteristic equation of the wave operator $\Box_\Phi$ is
 
 $$
-\left(\frac{\digamma_{\mathrm{wav},4}}{c_0}\right)^2 - \|\digamma_{\mathrm{wav}}\|^2 = 0,
+\digamma_{\mathrm{wav},4}^2 - \|\digamma_{\mathrm{wav}}\|^2 = 0,
 $$
 
-i.e., $\digamma_{\mathrm{wav},4} = \pm c_0\|\digamma_{\mathrm{wav}}\|$. The characteristic surfaces are the light cones. The Cauchy problem with data on a non-characteristic surface is well-posed, and the solution propagates along the characteristics at the speed $c_0$.
+i.e., $\digamma_{\mathrm{wav},4} = \pm\|\digamma_{\mathrm{wav}}\|$. The characteristic surfaces are the light cones. The Cauchy problem with data on a non-characteristic surface is well-posed, and the solution propagates along the characteristics at unit speed.
 
 ### The Propagation of Smoothness
 
@@ -229,7 +229,7 @@ $$
 n = n_0 + n_2 I,
 $$
 
-where $I = |\vec E|^2$ is the intensity and $n_2$ is the nonlinear refractive index. The local phase velocity $c(I) = c_0/n(I)$ depends on the intensity.
+where $I = |\vec E|^2$ is the intensity and $n_2$ is the nonlinear refractive index. The local phase velocity $c(I) = 1/n(I)$ depends on the intensity.
 
 ### Steepening and Shock Formation
 
@@ -274,7 +274,7 @@ The key nonlinearity is the coupling of the field to the plasma current. The cur
 Shock electromagnetic waves in plasma take several forms:
 
 - Collisionless shocks. These occur in the solar wind and in astrophysical plasmas. The shock is maintained by plasma instabilities rather than by particle collisions.
-- Relativistic shocks. These occur in gamma-ray bursts and active galactic nuclei, where the shock speed is close to $c_0$.
+- Relativistic shocks. These occur in gamma-ray bursts and active galactic nuclei, where the shock speed approaches the unit value.
 - Electrostatic shocks. These are localized electric field structures that propagate through a plasma, observed by satellites in the Earth's magnetosphere.
 
 Each of these is an established phenomenon, with a substantial literature. The biquaternion framework can be used to describe the **electromagnetic** aspects of these shocks, but the **plasma dynamics** must be added separately.
@@ -394,7 +394,7 @@ These are open questions, and they are the subject of ongoing research in nonlin
 
 ## Checks
 
-1. **The characteristics.** $(\digamma_{\mathrm{wav},4}/c_0)^2-\|\digamma_{\mathrm{wav}}\|^2=0$ reads $\digamma_{\mathrm{wav},4}=\pm c_0\|\digamma_{\mathrm{wav}}\|$: two sheets, the light cone.
+1. **The characteristics.** $\digamma_{\mathrm{wav},4}^2-\|\digamma_{\mathrm{wav}}\|^2=0$ reads $\digamma_{\mathrm{wav},4}=\pm\|\digamma_{\mathrm{wav}}\|$: two sheets, the light cone.
 2. **The two cases of the jump.** $\tilde U_{\mathrm n}[\tilde{F}]_S=0$ with $\tilde U_{\mathrm n}$ invertible forces $[\tilde{F}]_S=0$; on a characteristic surface $\tilde U_{\mathrm n}\tilde U_{\mathrm n}^{\natural}=0$ makes it a zero divisor and leaves a non-trivial kernel.
 3. **The normal.** $\tilde U_{\mathrm n}=i\digamma_{\mathrm{wav},t}e_t+\vec u$ with $\digamma_{\mathrm{wav},t}^2+|\vec u|^2=1$; a spatial surface has $\digamma_{\mathrm{wav},t}=0$ and $\tilde U_{\mathrm n}=\vec u$.
 4. **The joint system.** Substituting $c[\vec B]=\vec u\times[\vec E]$ into $[\vec E]=c[\vec B]\times\vec u$ returns $\vec u(\vec u\cdot[\vec E])$ subtracted from $[\vec E]$, so the pair is consistent exactly when $(\vec u,[\vec E])=0$.
@@ -422,13 +422,13 @@ The treatment of shock electromagnetic waves in the biquaternion framework is th
 | Symbol | Meaning |
 |---|---|
 | $c = 1/\sqrt{\epsilon\mu}$ | Speed of light in the medium (local) |
-| $c_0 = 1/\sqrt{\epsilon_0\mu_0}$ | Speed of light in vacuum (global constant) |
+
 | $\tilde\nabla_\Phi = e_t\partial/\partial R_t + \sum_{\imath} \vec e_{\imath} \partial/\partial R_{\imath}$ | Biquaternionic gradient |
 | $\Box_\Phi = \Delta_\Phi - \partial^2/\partial {r^{\prime}_t}^2$ | d'Alembertian |
 | $\tilde U_{\mathrm n}$ | Unit normal to the surface, $i\digamma_{\mathrm{wav},t} e_t + \vec u$ in the $i r'_t$ convention; the spatial case is the pure $\vec u$ |
 | $[\tilde{F}]_S$ | Jump of $\tilde{F}$ across the surface $S$ |
 | $\tilde J_{\Phi,\mathrm{eg}} = i\rho + \vec J$ | Charge–current biquaternion of the electro-gravimagnetic programme |
-| $\rho = \rho_E/\epsilon - i\,c\,\rho_H$ | Combined complex charge density |
+| $\rho = \rho_E/\epsilon - i\,\rho_H$ | Combined complex charge density |
 | $\vec J = Z\,\vec j_E - i\,\vec j_H$ | Combined complex current |
 | $\vec m$ | Unit normal to the charge–current front |
 | $[\vec E]_{F_t}, [\vec H]_{F_t}$ | Jumps of the electric and magnetic fields across the wave front |

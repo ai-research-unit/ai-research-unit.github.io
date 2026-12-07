@@ -55,7 +55,7 @@ $$
 $$
 and along a one-parameter path of forty-nine rapidities the worst deviation is $1.4\times10^{-14}$. The reason is structural: the congruence preserves the quaternionic norm because $\lvert\tilde U\rvert=1$, and the norm is the Minkowski length of $(\tfrac12t,\tfrac12\vec s)$ up to a quarter.
 
-This is the mirror of mass, and the mirror is exact. In the material sector the invariant of the Lorentz group is $m^{2}c^{2}$, the norm of the momentum biquaternion; in the informational sector the invariant of the same group is $N$, the norm of the state biquaternion. Neither depends on the frame, both are quadratic, and both fix a hyperboloid: $N=\mathrm{const}$ is the statement that the state lies on a sphere of the ball, exactly as $m=\mathrm{const}$ is the statement that the momentum lies on a mass shell.
+This is the mirror of mass, and the mirror is exact. In the material sector the invariant of the Lorentz group is $m^{2}$, the norm of the momentum biquaternion; in the informational sector the invariant of the same group is $N$, the norm of the state biquaternion. Neither depends on the frame, both are quadratic, and both fix a hyperboloid: $N=\mathrm{const}$ is the statement that the state lies on a sphere of the ball, exactly as $m=\mathrm{const}$ is the statement that the momentum lies on a mass shell.
 
 The consequence is a prohibition with content. $N\ge0$ for every state and $N=0$ exactly on the pure ones. Since $N$ is invariant, **no boost turns a mixed state into a pure one, and none turns a pure state into a mixed one**. The check at three rapidities returns $\lvert\vec s'\rvert=1.000000000000000$ for a pure state, with $N'$ at the level of $10^{-17}$ and of either sign, which is the arithmetic zero.
 

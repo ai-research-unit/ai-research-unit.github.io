@@ -11,7 +11,7 @@ What this article is, and why its title is about a model. A model, in this corpu
 
 The equations of the relativistic framework can be reached in two ways. They can be written down, as the operator article writes the d'Alembertian and the spin articles write their wave equations, or they can be **derived** from a single scalar functional by the requirement that it be stationary. This article takes the second route: it fixes the biquaternionic action, states the stationary-action principle in the form the algebra requires, and derives from it the free-particle worldline, the coupling to an external potential, the second-order field equation, and the Maxwell and first-order actions. The result is the variational counterpart of the operator article: where that article establishes the operator and its kernels, this one shows that the operator is what stationarity produces.
 
-Two features of the framework shape the principle. First, an action must be a **real scalar**, and a biquaternion-valued Lagrangian is not a scalar until it is paired. The pairings available are the ones the involution lattice supplies — the real part of the scalar part, $\mathrm{Re}\,\mathrm{Sc}$, for a bilinear invariant, and the Hermitian form $\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})$ for a complex field — and the choice of pairing is the choice of which equation the variation returns. Second, the free-particle action is built from the **biquaternion norm**, $S = -mc\int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}$, so that the invariant interval, the four-velocity normalisation, and the mass shell are all statements about $\langle\cdot\rangle_{\natural}$. The field action is built from the same biquaternion norm with the gradient inserted, $\mathrm{Sc}[((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*})(\tilde\nabla_\Phi\tilde{Ξ})]$, and this is why its Euler–Lagrange equation is the d'Alembertian equation of the operator article. The variational and the operator routes meet at the biquaternion norm.
+Two features of the framework shape the principle. First, an action must be a **real scalar**, and a biquaternion-valued Lagrangian is not a scalar until it is paired. The pairings available are the ones the involution lattice supplies — the real part of the scalar part, $\mathrm{Re}\,\mathrm{Sc}$, for a bilinear invariant, and the Hermitian form $\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})$ for a complex field — and the choice of pairing is the choice of which equation the variation returns. Second, the free-particle action is built from the **biquaternion norm**, $S = -m\int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}$, so that the invariant interval, the four-velocity normalisation, and the mass shell are all statements about $\langle\cdot\rangle_{\natural}$. The field action is built from the same biquaternion norm with the gradient inserted, $\mathrm{Sc}[((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*})(\tilde\nabla_\Phi\tilde{Ξ})]$, and this is why its Euler–Lagrange equation is the d'Alembertian equation of the operator article. The variational and the operator routes meet at the biquaternion norm.
 
 The scope of the worked case is relativistic. §*The Four Declarations*, §*The Shape* and §*The Order Bound* have no scope: they hold of every rung, which is what makes them the general statement. What follows from here is the scalar column of a relativistic theory. The non-relativistic action belongs to the non-relativistic theory; the classical relativistic particle, its light cone, and the Lorentz group as biquaternion-norm automorphisms belong to the non-quantum relativistic theory; and the spin-specific equations belong to the spin articles. What is established here is the common functional apparatus of the scalar column: the free-particle action and its coupling, the real field Lagrangian, the biquaternionic Euler–Lagrange equation, and the symmetry statements. The conserved current and the stress–energy tensor that follow from the symmetries are developed in the companion article on Noether's theorem, which this article supplies the action for.
 
@@ -54,7 +54,7 @@ $$
 | quaternionic, bilinear | $\langle\tilde Q_1,\tilde Q_2\rangle_{\natural}=\mathrm{Sc}\bigl(\tilde Q_1^{\natural}\tilde Q_2\bigr)$ | $N=\sum_{\imath}Q_{\imath}^{2}$ | $(4,4)$, indefinite |
 | Hermitian | $\langle\tilde Q_1,\tilde Q_2\rangle_{*}=\mathrm{Sc}\bigl(\tilde Q_1\tilde Q_2^{*}\bigr)$ | $H=\sum_{\imath}\lvert Q_{\imath}\rvert^{2}$ | $(8,0)$, definite |
 
-**The units.** $m$ is a mass, $c$ a speed, $ϙ$ a charge, and $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$, four lengths — the fourth coordinate is the length $r'_{t}=ct'$ and not a time, so a four-volume carries $L^{4}$ and the seconds enter once, in front, as $1/c$. The mass enters the field theory as an inverse length, the **mass parameter** $m_0:=mc$, whose square carries the dimensions of the d'Alembertian, and the **mass wave number** $\nu_m:=m_0/(2\pi)$ counts the same parameter per radian, with inverse $1/m_0$ the reduced length. A plane wave carries a spatial wave number $\vec\nu_\Phi$ and an angular frequency $\omega$, and its angle is $\theta_{\mathrm{pwp}}=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t/c$, real because $\omega$ and $\vec\nu_\Phi$ are.
+**The units.** $m$ is a mass, $ϙ$ a charge, and $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$, four lengths — the fourth coordinate is the length $r'_{t}=t'$ and not a time, so a four-volume carries $L^{4}$ and no factor stands in front. The mass enters the field theory as an inverse length, the **mass parameter** $m_0:=m$, whose square carries the dimensions of the d'Alembertian, and the **mass wave number** $\nu_m:=m_0/(2\pi)$ counts the same parameter per radian, with inverse $1/m_0$ the reduced length. A plane wave carries a spatial wave number $\vec\nu_\Phi$ and an angular frequency $\omega$, and its angle is $\theta_{\mathrm{pwp}}=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t$, real because $\omega$ and $\vec\nu_\Phi$ are.
 
 ## The Four Declarations
 
@@ -120,7 +120,7 @@ The second is what the corpus does with the higher-derivative terms it does writ
 
 An action is a real functional of the fields,
 $$
-S[\tilde{Ξ}] = \frac{1}{c}\int_{\Omega} \mathcal{L}\bigl(\tilde{Ξ}, \partial/\partial R_{\imath}\tilde{Ξ}\bigr)\,d^{4}r_{\Phi} ,
+S[\tilde{Ξ}] = \int_{\Omega} \mathcal{L}\bigl(\tilde{Ξ}, \partial/\partial R_{\imath}\tilde{Ξ}\bigr)\,d^{4}r_{\Phi} ,
 $$
 and the principle is that the physical field is a stationary point,
 $$
@@ -174,7 +174,7 @@ together with the four equations obtained by varying $\Xi_\rho$ instead. Because
 **The compact form.** Every functional in this article is a sum of products of one factor in $\tilde\Xi$ or its gradient with one factor in $\tilde\Xi^{*}$ or its gradient, paired by $\mathrm{Sc}$. For such a functional the variation collapses to one scalar,
 
 $$
-\delta S=\frac{1}{c}\int_{\Omega} 2\,\mathrm{Re}\,\mathrm{Sc}\bigl[\delta\tilde\Xi^{*}\,\mathcal E\bigr]\,d^{4}r_{\Phi} ,
+\delta S=\int_{\Omega} 2\,\mathrm{Re}\,\mathrm{Sc}\bigl[\delta\tilde\Xi^{*}\,\mathcal E\bigr]\,d^{4}r_{\Phi} ,
 \qquad
 \mathcal E:=\frac{\partial}{\partial R_{\imath}}\frac{\partial\mathcal L}{\partial\bigl(\partial\tilde\Xi^{*}/\partial R_{\imath}\bigr)}-\frac{\partial\mathcal L}{\partial\tilde\Xi^{*}} ,
 $$
@@ -184,8 +184,8 @@ and stationarity for every $\delta\tilde\Xi^{*}$ is $\mathcal E=0$, because $\ma
 **The worked case.** For the quadratic functional of §*The Relativistic Field*, $\mathcal L=+\sum_{\imath}(\partial_{\imath}\xi^{*})(\partial_{\imath}\xi)+m_0^{2}\xi^{*}\xi$ with $m_0:=2\pi\nu_m$, the two steps are one derivative and one integration by parts,
 
 $$
-\delta S=\frac{1}{c}\int_{\Omega} d^{4}r_{\Phi}\sum_{\imath}(\partial_{\imath}\delta\xi^{*})(\partial_{\imath}\xi)+\frac{m_0^{2}}{c}\int_{\Omega} d^{4}r_{\Phi}\,\delta\xi^{*}\xi
-=-\frac{1}{c}\int_{\Omega} d^{4}r_{\Phi}\,\delta\xi^{*}\Bigl(\sum_{\imath}\partial_{\imath}^{2}\xi-m_0^{2}\xi\Bigr) ,
+\delta S=\int_{\Omega} d^{4}r_{\Phi}\sum_{\imath}(\partial_{\imath}\delta\xi^{*})(\partial_{\imath}\xi)+m_0^{2}\int_{\Omega} d^{4}r_{\Phi}\,\delta\xi^{*}\xi
+=-\int_{\Omega} d^{4}r_{\Phi}\,\delta\xi^{*}\Bigl(\sum_{\imath}\partial_{\imath}^{2}\xi-m_0^{2}\xi\Bigr) ,
 $$
 
 the second equality discarding the surface term of §*The boundary term and the choice of Green's function*. So stationarity is $\sum_{\imath}\partial_{\imath}^{2}\xi-m_0^{2}\xi=0$, that is $(\Box_\Phi-m_0^{2})\xi=0$ by the identification $\sum_{\imath}\partial_{\imath}^{2}=\Box_\Phi$ of the conventions. **Nothing else is used**: no assumption about the algebra beyond the product, and no sign that is not the i of the temporal coordinate.
@@ -212,7 +212,7 @@ The tensor is **not** $\delta_{\imath\jmath}\delta_{\rho\sigma}$, and §*The gen
 Carrying the integration by parts without discarding the surface term leaves
 
 $$
-\delta S=\frac{1}{c}\int_{\Omega}\bigl(\text{Euler–Lagrange}\bigr)\,\delta\tilde\Xi^{*}\,d^{4}r_{\Phi}+\frac{1}{c}\oint_{\partial\Omega}\sum_{\imath}\mathrm{Sc}\Bigl[\overline{\bigl(\partial\tilde\Xi/\partial R_{\imath}\bigr)}\,\delta\tilde\Xi^{*}\Bigr]n_{\imath}\,d\Sigma ,
+\delta S=\int_{\Omega}\bigl(\text{Euler–Lagrange}\bigr)\,\delta\tilde\Xi^{*}\,d^{4}r_{\Phi}+\oint_{\partial\Omega}\sum_{\imath}\mathrm{Sc}\Bigl[\overline{\bigl(\partial\tilde\Xi/\partial R_{\imath}\bigr)}\,\delta\tilde\Xi^{*}\Bigr]n_{\imath}\,d\Sigma ,
 $$
 
 and the two terms say different things: the first vanishes for interior variations and gives the equation, the second vanishes for the variations the problem admits and gives the boundary condition. One word covers three different objects here, and they should be kept apart.
@@ -231,13 +231,13 @@ The chain the operator article draws is therefore half a chain of the action and
 
 The action of a free relativistic particle is the proper time along its worldline, measured in units of the rest energy,
 $$
-S = -mc\int\sqrt{-\,d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}} = -mc\int\sqrt{-\,\langle d\tilde R_\Phi\rangle_{\natural}} ,
+S = -m\int\sqrt{-\,d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}} = -m\int\sqrt{-\,\langle d\tilde R_\Phi\rangle_{\natural}} ,
 $$
-with $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ the four-position biquaternion. With $d\tilde R_\Phi = (ic\,e_t + d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dr'_t)\,dr'_t$ the integrand is the invariant interval, and parametrising by the coordinate time gives the standard Lagrangian
+with $\tilde R_\Phi = i r'_t\,e_t + r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z$ the four-position biquaternion. With $d\tilde R_\Phi = (i\,e_t + d(r_x\,\vec e_x+r_y\,\vec e_y+r_z\,\vec e_z)/dr'_t)\,dr'_t$ the integrand is the invariant interval, and parametrising by the coordinate time gives the standard Lagrangian
 $$
 \boxed{\;
-S = -mc^2\int\frac{dr'_t}{\gamma} = \int \mathrm{Lag}\,dr'_t , \qquad
-\mathrm{Lag} = -mc^2\sqrt{1 - \vec v^{2}} , \qquad \gamma = \frac{1}{\sqrt{1-\vec v^{2}}}\;},
+S = -m\int\frac{dr'_t}{\gamma} = \int \mathrm{Lag}\,dr'_t , \qquad
+\mathrm{Lag} = -m\sqrt{1 - \vec v^{2}} , \qquad \gamma = \frac{1}{\sqrt{1-\vec v^{2}}}\;},
 $$
 as the companion *Relativistic Mechanics in Biquaternionic Form* records. The reduction from the invariant to the standard Lagrangian was checked at three velocities, the two expressions agreeing to six decimal places in each case. The integrand is built from the biquaternion norm of the displacement, which is what makes the action a Lorentz scalar: a rotor acts on $d\tilde R_\Phi$ and its conjugate in the same way, and $\langle d\tilde R_\Phi\rangle_{\natural}$ is invariant.
 
@@ -247,18 +247,18 @@ Parametrising by proper time and writing $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\ta
 $$
 \tilde{V}_{\Phi} = \gamma\bigl(ic\,e_t + \vec v\bigr) \in \mathbb{B}_{\Phi} ,
 \qquad
-\langle\tilde{V}_{\Phi}\rangle_{\natural} = \gamma^2\bigl(-c^2 + \vec v^2\bigr) = -c^2 .
+\langle\tilde{V}_{\Phi}\rangle_{\natural} = \gamma^2\bigl(-1 + \vec v^2\bigr) = -1 .
 $$
-The normalisation is the algebraic content of the free action: the worldline is the level set $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, and the variation of the action is a variation of the biquaternion norm along that level set.
+The normalisation is the algebraic content of the free action: the worldline is the level set $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, and the variation of the action is a variation of the biquaternion norm along that level set.
 
 ### The worldline Euler–Lagrange equation
 
-Written in terms of the proper-time parametrisation, the action is $S = -mc\int\sqrt{-\langle\tilde{V}_{\Phi}\rangle_{\natural}}\,d\tau$ with the constraint $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$, and the two are equivalent because the square root of a constant is a constant. A variation $\tilde R_\Phi\to\tilde R_\Phi+\delta\tilde R_\Phi$ changes the integrand to first order by
+Written in terms of the proper-time parametrisation, the action is $S = -m\int\sqrt{-\langle\tilde{V}_{\Phi}\rangle_{\natural}}\,d\tau$ with the constraint $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$, and the two are equivalent because the square root of a constant is a constant. A variation $\tilde R_\Phi\to\tilde R_\Phi+\delta\tilde R_\Phi$ changes the integrand to first order by
 $$
 \delta\sqrt{-\langle\tilde{V}_{\Phi}\rangle_{\natural}} = \frac{-2\,\mathrm{Sc}\bigl(\overline{\tilde{V}_{\Phi}}\,\delta\tilde{V}_{\Phi}\bigr)}{2\sqrt{-\langle\tilde{V}_{\Phi}\rangle_{\natural}}}
-= -\frac{1}{c}\,\mathrm{Sc}\bigl(\overline{\tilde{V}_{\Phi}}\,\delta\tilde{V}_{\Phi}\bigr) ,
+= -\mathrm{Sc}\bigl(\overline{\tilde{V}_{\Phi}}\,\delta\tilde{V}_{\Phi}\bigr) ,
 $$
-using $\delta \langle\tilde{V}_{\Phi}\rangle_{\natural} = 2\,\mathrm{Sc}(\overline{\tilde{V}_{\Phi}}\,\delta\tilde{V}_{\Phi})$ and $-\langle\tilde{V}_{\Phi}\rangle_{\natural} = \langle\tilde{V}_{\Phi},\tilde{V}_{\Phi}\rangle_{\natural} = c^2$. The variation of $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\tau$ is a total proper-time derivative, $\delta\tilde{V}_{\Phi} = d(\delta\tilde R_\Phi)/d\tau$, so the integration by parts gives
+using $\delta \langle\tilde{V}_{\Phi}\rangle_{\natural} = 2\,\mathrm{Sc}(\overline{\tilde{V}_{\Phi}}\,\delta\tilde{V}_{\Phi})$ and $-\langle\tilde{V}_{\Phi}\rangle_{\natural} = \langle\tilde{V}_{\Phi},\tilde{V}_{\Phi}\rangle_{\natural} = 1$. The variation of $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\tau$ is a total proper-time derivative, $\delta\tilde{V}_{\Phi} = d(\delta\tilde R_\Phi)/d\tau$, so the integration by parts gives
 $$
 \delta S = -m\int \mathrm{Sc}\!\left(\overline{\frac{d\tilde{V}_{\Phi}}{d\tau}}\,\delta\tilde R_\Phi\right)d\tau ,
 $$
@@ -273,10 +273,10 @@ the straight worldline. A discrete check confirms it: stationarity of the discre
 The coupling of a charge $ϙ$ to an external four-potential $\tilde{A}_{\Phi}=i\,a'_t\,e_t+\vec A$ is fixed **once, here**, and every later display in the article uses this convention:
 $$
 \boxed{\;S_{\mathrm{int}}=-ϙ\int\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{d\tilde R_\Phi}\bigr)
-=-ϙ\int\bigl(a'_t\,c\,dr'_t-\vec A\cdot d\vec r\bigr)
+=-ϙ\int\bigl(a'_t\,dr'_t-\vec A\cdot d\vec r\bigr)
 =\int\bigl(-ϙ\xi\,dr'_t+ϙ\vec A\cdot d\vec r\bigr)\;}
 $$
-with $\xi:=c\,a'_t$ the scalar potential, so that the laboratory Lagrangian of the coupled particle is $-ϙ\xi+ϙ\vec A\cdot\vec v$: the potential energy enters with the sign the Lorentz force requires, and the vector term with the sign that makes the conjugate momentum $\vec p+ϙ\vec A$.
+with $\xi:=a'_t$ the scalar potential, so that the laboratory Lagrangian of the coupled particle is $-ϙ\xi+ϙ\vec A\cdot\vec v$: the potential energy enters with the sign the Lorentz force requires, and the vector term with the sign that makes the conjugate momentum $\vec p+ϙ\vec A$.
 
 Why the bar and not the quaternion conjugate. The two ways of pairing the line element differ by a sign, $\mathrm{Sc}(\tilde{A}_{\Phi}^{\natural}\,d\tilde R_\Phi)=-\mathrm{Sc}(\tilde{A}_{\Phi}\,\overline{d\tilde R_\Phi})$, so writing one where the other belongs reverses both the potential energy and the canonical momentum — which is the same as reversing the charge. The convention above is the one in which $ϙ$ is the charge of the Lorentz force, and the alternative is recoverable by $\tilde A_{\Phi}\to-\tilde A_{\Phi}$ and is not used again.
 
@@ -292,12 +292,12 @@ with $F_{\imath\jmath} = \partial/\partial R_{\imath} A_{\jmath} - \partial/\par
 
 The interaction term separates the two momenta, and the variation says which is which. With the convention just fixed, and the covariant derivative of [The Minimal Coupling in Biquaternionic Form](the-minimal-coupling-in-biquaternionic-form.html), the action of a charge in a prescribed potential is
 $$
-S=-mc\int\sqrt{-\langle \tilde V_{\Phi}\rangle_{\natural}}\,d\tau-ϙ\int\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{\tilde V_{\Phi}}\bigr)\,d\tau ,
+S=-m\int\sqrt{-\langle \tilde V_{\Phi}\rangle_{\natural}}\,d\tau-ϙ\int\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{\tilde V_{\Phi}}\bigr)\,d\tau ,
 \qquad \tilde V_{\Phi}:=\frac{d\tilde R_\Phi}{d\tau} ,
 $$
 so the Lagrangian is the free one plus the coupling,
 $$
-\mathrm{Lag}=-mc\sqrt{-\langle \tilde V_{\Phi}\rangle_{\natural}}-ϙ\,\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{\tilde V_{\Phi}}\bigr) .
+\mathrm{Lag}=-m\sqrt{-\langle \tilde V_{\Phi}\rangle_{\natural}}-ϙ\,\mathrm{Sc}\bigl(\tilde{A}_{\Phi}\,\overline{\tilde V_{\Phi}}\bigr) .
 $$
 The conjugate momentum is the element $\tilde P_{\Phi,\mathrm{can}}$ defined by $\delta\mathrm{Lag}=\langle\tilde P_{\Phi,\mathrm{can}},\delta\tilde V_{\Phi}\rangle_{\natural}$. The free term contributes $m\tilde V_{\Phi}=\tilde P_{\Phi}$ by the polarisation computed in §*The worldline Euler–Lagrange equation*, and the coupling contributes the same functional differentiated once, which is $ϙ\tilde A_{\Phi}$ with the sign of the boxed convention above, so
 $$
@@ -309,11 +309,11 @@ $$
 
 The momentum conjugate to $\tilde R_\Phi$ is $\tilde{P}_{\Phi} = \partial \mathrm{Lag}/\partial\left(d\tilde R_\Phi/d\tau\right) = m\tilde{V}_{\Phi}$, so that
 $$
-\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = m\gamma\bigl(ic\,e_t + \vec v\bigr) = i\,\frac{E}{c}\,e_t + \vec p ,
+\tilde{P}_{\Phi} = m\tilde{V}_{\Phi} = m\gamma\bigl(ic\,e_t + \vec v\bigr) = i\,E\,e_t + \vec p ,
 \qquad
-\langle\tilde{P}_{\Phi}\rangle_{\natural} = \gamma^2\bigl(-m^2c^2 + m^2\vec v^2\bigr) = -m^2c^2 .
+\langle\tilde{P}_{\Phi}\rangle_{\natural} = \gamma^2\bigl(-m^2 + m^2\vec v^2\bigr) = -m^2 .
 $$
-The mass shell is the biquaternion-norm statement $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$, which was verified on a random on-shell momentum to machine precision, and it is the particle counterpart of the field symbol condition of the operator article. The four-momentum lies in $\mathbb{B}_{\Phi}$ and so does the four-force, both requiring the material sector of the involution lattice; the mass shell is the single scalar invariant the sector carries.
+The mass shell is the biquaternion-norm statement $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$, which was verified on a random on-shell momentum to machine precision, and it is the particle counterpart of the field symbol condition of the operator article. The four-momentum lies in $\mathbb{B}_{\Phi}$ and so does the four-force, both requiring the material sector of the involution lattice; the mass shell is the single scalar invariant the sector carries.
 
 ## The Relativistic Field
 
@@ -322,7 +322,7 @@ The mass shell is the biquaternion-norm statement $\langle\tilde{P}_{\Phi}\rangl
 For a complex field the framework uses the Hermitian pairing, and the relativistic scalar field of the series is the complex biquaternion $\tilde{Ξ} = \xi\,e_t \in \mathbb{B}_{C}$. Its action is
 $$
 \boxed{\;
-S[\tilde{Ξ}] = \frac{1}{c}\int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi} ,
+S[\tilde{Ξ}] = \int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi} ,
 \qquad
 \mathcal{L} = +\,\mathrm{Sc}\!\left[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde{Ξ}\bigr)\right] + (2\pi\nu_m)^{2}\,\mathrm{Sc}\!\left[\tilde{Ξ}^{*}\tilde{Ξ}\right]\;},
 $$
@@ -376,38 +376,38 @@ The centrality of the mass is the structural point to carry forward. The compani
 
 On a plane-wave field $\tilde{Ξ} = \tilde{Ξ}_0\exp(i\theta_{\mathrm{pwp}})$ the Lagrangian's variation returns the mass shell as the symbol condition of the operator article,
 $$
-\Box_\Phi \to  \frac{\omega^2}{c^2} - 4\pi^{2}\nu_{\Phi}^{2} = (2\pi\nu_m)^{2} ,
+\Box_\Phi \to  \omega^2 - 4\pi^{2}\nu_{\Phi}^{2} = (2\pi\nu_m)^{2} ,
 \qquad
-\omega^2 = c^{2}\,4\pi^{2}\nu_{\Phi}^{2} + (2\pi\nu_m)^{2}c^2 ,
+\omega^2 = 4\pi^{2}\nu_{\Phi}^{2} + (2\pi\nu_m)^{2} ,
 $$
-the standard relativistic dispersion relation. The check was made on the symbol directly: acting with $\Box_\Phi$ on the plane wave and dividing by the wave function returns $\omega^2/c^2 - \vec\nu_\Phi^2$ to the accuracy of the difference scheme, and the mass shell is the level set $(\nu_m)^{2}$ of that symbol. In biquaternion-norm language the mass shell is the statement that the four-momentum's norm is $-m^2c^2$,
+the standard relativistic dispersion relation. The check was made on the symbol directly: acting with $\Box_\Phi$ on the plane wave and dividing by the wave function returns $\omega^2 - \vec\nu_\Phi^2$ to the accuracy of the difference scheme, and the mass shell is the level set $(\nu_m)^{2}$ of that symbol. In biquaternion-norm language the mass shell is the statement that the four-momentum's norm is $-m^2$,
 $$
-\langle\tilde P_{\Phi}\rangle_{\natural}  = -(2\pi\nu_m)^{2} , \qquad \tilde P_{\Phi} = i\,\frac{\omega}{c}\,e_t + 2\pi\vec\nu_\Phi ,
+\langle\tilde P_{\Phi}\rangle_{\natural}  = -(2\pi\nu_m)^{2} , \qquad \tilde P_{\Phi} = i\,\omega\,e_t + 2\pi\vec\nu_\Phi ,
 $$
-which is the field-theoretic counterpart of the particle's $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$ and was verified on a random on-shell momentum. The particle and the field therefore sit on the same biquaternion-norm shell, one for the four-momentum and one for the wave four-vector, and the action is what puts them there.
+which is the field-theoretic counterpart of the particle's $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$ and was verified on a random on-shell momentum. The particle and the field therefore sit on the same biquaternion-norm shell, one for the four-momentum and one for the wave four-vector, and the action is what puts them there.
 
-Here $\theta_{\mathrm{pwp}}:=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t/c\in\mathbb{R}$ is the plane-wave angle: $\omega$ and $\vec\nu_\Phi$ are real, so the exponent is $i$ times a real number and the wave form is $\exp(i\theta_{\mathrm{pwp}})$ wherever it is quoted.
+Here $\theta_{\mathrm{pwp}}:=2\pi\vec\nu_\Phi\cdot\vec r-\omega r'_t\in\mathbb{R}$ is the plane-wave angle: $\omega$ and $\vec\nu_\Phi$ are real, so the exponent is $i$ times a real number and the wave form is $\exp(i\theta_{\mathrm{pwp}})$ wherever it is quoted.
 
-Three features of the sign structure are worth extracting. In the real coordinates the kinetic term is $-|\partial\xi/\partial r'_t|^2+|\vec\nabla\xi|^2$, whose relative sign is the metric's and not the pairing's, and it is that relative sign plus the mass term's $+$ that put the mass shell at $\omega^2 = c^{2}\,4\pi^{2}\nu_{\Phi}^{2} + (2\pi\nu_m)^{2}c^2$ in the equation $(\Box_\Phi-m_0^{2})\tilde\Xi=0$; and the whole Lagrangian is real, because $\mathcal{L}$ is built from the Hermitian pairing and the biquaternion norm. The relative sign of the two terms is what fixes the equation; the overall sign is what fixes the sign of the energy and of the conserved current, and it is the same overall sign in the companion Noether article. Changing the relative sign of the two terms would change the equation to $(\Box_\Phi + (2\pi\nu_m)^{2})\tilde{Ξ} = 0$, a different equation, whose mass shell would be $\omega^2 = c^{2}\,4\pi^{2}\nu_{\Phi}^{2} - (2\pi\nu_m)^{2}c^2$ rather than the physical one.
+Three features of the sign structure are worth extracting. In the real coordinates the kinetic term is $-|\partial\xi/\partial r'_t|^2+|\vec\nabla\xi|^2$, whose relative sign is the metric's and not the pairing's, and it is that relative sign plus the mass term's $+$ that put the mass shell at $\omega^2 = 4\pi^{2}\nu_{\Phi}^{2} + (2\pi\nu_m)^{2}$ in the equation $(\Box_\Phi-m_0^{2})\tilde\Xi=0$; and the whole Lagrangian is real, because $\mathcal{L}$ is built from the Hermitian pairing and the biquaternion norm. The relative sign of the two terms is what fixes the equation; the overall sign is what fixes the sign of the energy and of the conserved current, and it is the same overall sign in the companion Noether article. Changing the relative sign of the two terms would change the equation to $(\Box_\Phi + (2\pi\nu_m)^{2})\tilde{Ξ} = 0$, a different equation, whose mass shell would be $\omega^2 = 4\pi^{2}\nu_{\Phi}^{2} - (2\pi\nu_m)^{2}$ rather than the physical one.
 
 ### The Maxwell action
 
 For the electromagnetic field the action is the standard one,
 $$
-S_{\mathrm{Maxwell}} = -\frac{1}{4c}\int_{\Omega} \sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\,d^{4}r_{\Phi} ,
+S_{\mathrm{Maxwell}} = -\frac{1}{4}\int_{\Omega} \sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath}\,d^{4}r_{\Phi} ,
 $$
-and in terms of the field-strength biquaternion $\tilde{F} = i\vec E - c\vec B$ of the companion *Maxwell's Equations in the Biquaternionic Formulation* its Lagrangian density is the biquaternion norm
+and in terms of the field-strength biquaternion $\tilde{F} = i\vec E - \vec B$ of the companion *Maxwell's Equations in the Biquaternionic Formulation* its Lagrangian density is the biquaternion norm
 $$
 \boxed{\;
 \mathcal{L}_{\mathrm{Maxwell}} = -\frac12\,\mathrm{Re}\,\mathrm{Sc}\!\left(\langle\tilde{F}\rangle_{\natural}\right) ,
 \qquad
 \langle\tilde{F}\rangle_{\natural} = -\epsilon\,\vec E^2 + \mu\,\vec H^2 - 2i\sqrt{\epsilon\mu}\,\vec E\cdot\vec H\;},
 $$
-so that the real and imaginary parts of the single complex invariant carry the two classical invariants, $\mathrm{Re}\,\langle\tilde{F}\rangle_{\natural} = -(\epsilon\vec E^2 - \mu\vec H^2)$ and $\mathrm{Im}\,\langle\tilde{F}\rangle_{\natural} = -2\sqrt{\epsilon\mu}\,\vec E\cdot\vec H$; with the overall minus sign the Lagrangian is $-\frac12\mathrm{Re}\,\langle\tilde{F}\rangle_{\natural} = \frac12(\epsilon\vec E^2 - \mu\vec H^2)$, the standard Maxwell density. The identity holds for every field, since $\langle\tilde F\rangle_\natural=\tilde F\tilde F^{\natural}=\vec F\cdot\vec F$ is the bilinear form of the pure element $\vec F=i\vec E-c\vec B$, and $\vec F\cdot\vec F$ expands into exactly those two invariants.
+so that the real and imaginary parts of the single complex invariant carry the two classical invariants, $\mathrm{Re}\,\langle\tilde{F}\rangle_{\natural} = -(\epsilon\vec E^2 - \mu\vec H^2)$ and $\mathrm{Im}\,\langle\tilde{F}\rangle_{\natural} = -2\sqrt{\epsilon\mu}\,\vec E\cdot\vec H$; with the overall minus sign the Lagrangian is $-\frac12\mathrm{Re}\,\langle\tilde{F}\rangle_{\natural} = \frac12(\epsilon\vec E^2 - \mu\vec H^2)$, the standard Maxwell density. The identity holds for every field, since $\langle\tilde F\rangle_\natural=\tilde F\tilde F^{\natural}=\vec F\cdot\vec F$ is the bilinear form of the pure element $\vec F=i\vec E-\vec B$, and $\vec F\cdot\vec F$ expands into exactly those two invariants.
 
-The variation, with the two steps written out. Since $\tilde F=c\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}\bigr)$ is linear in the potential, $\delta\mathcal L_{\mathrm{Maxwell}}=-\frac12\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta F_{\imath\jmath}$ and $\delta F_{\imath\jmath}=\partial_{\imath}\delta A_{\jmath}-\partial_{\jmath}\delta A_{\imath}$. One integration by parts gives
+The variation, with the two steps written out. Since $\tilde F=\bigl((\tilde\nabla_\Phi)^{\natural}\tilde A_\Phi-\mathrm{Sc}\bigr)$ is linear in the potential, $\delta\mathcal L_{\mathrm{Maxwell}}=-\frac12\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta F_{\imath\jmath}$ and $\delta F_{\imath\jmath}=\partial_{\imath}\delta A_{\jmath}-\partial_{\jmath}\delta A_{\imath}$. One integration by parts gives
 $$
-\delta S_{\mathrm{Maxwell}}=\frac{1}{c}\int_{\Omega}\sum_{\imath,\jmath}\Bigl(\partial_{\imath} F_{\imath\jmath}\Bigr)\delta A_{\jmath}\,d^{4}r_{\Phi}-\frac{1}{c}\oint_{\partial\Omega}\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta A_{\jmath}\,n_{\imath}\,d\Sigma ,
+\delta S_{\mathrm{Maxwell}}=\int_{\Omega}\sum_{\imath,\jmath}\Bigl(\partial_{\imath} F_{\imath\jmath}\Bigr)\delta A_{\jmath}\,d^{4}r_{\Phi}-\oint_{\partial\Omega}\sum_{\imath,\jmath}F_{\imath\jmath}\,\delta A_{\jmath}\,n_{\imath}\,d\Sigma ,
 $$
 so stationarity for variations vanishing on the surface is $\sum_{\imath}\partial_{\imath} F_{\imath\jmath}=0$: the inhomogeneous Maxwell pair with zero source. The other pair is not an equation of motion. $\partial_{\imath} F_{\jmath\sigma}+\partial_{\jmath} F_{\sigma\imath}+\partial_\sigma F_{\imath\jmath}=0$ is the Bianchi identity, and it holds because $\tilde F$ is a curl of $\tilde A_\Phi$ and not because of any stationarity — a fact the companion *The Minimal Coupling in Biquaternionic Form* states for the same reason. The surface term is the flux of the field through the boundary, and the data it fixes — the incoming and outgoing radiation — is the classical boundary condition of §*The Stationary-Action Principle*.
 
@@ -415,7 +415,7 @@ so stationarity for variations vanishing on the surface is $\sum_{\imath}\partia
 
 The Dirac and massless Maxwell actions are first order, and their Lagrangians are built from the gradient rather than from the d'Alembertian. **The explicit functional is the companion's**, and it is worth writing here because it is the one place where the two parts of an element carry different derivatives:
 $$
-S_{\mathrm{Dirac}}=\frac{\mathcal{N}}{c}\int_{\Omega} d^{4}r_{\Phi}\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr] ,
+S_{\mathrm{Dirac}}=\mathcal{N}\int_{\Omega} d^{4}r_{\Phi}\;\mathrm{Re}\,\mathrm{Sc}\Bigl[\tilde\Xi_L^{*}\,\tilde\nabla_\Phi^{\natural}\tilde\Xi_L+\tilde\Xi_R^{*}\,\tilde\nabla_\Phi\tilde\Xi_R-2\pi\nu_m\bigl(\tilde\Xi_L^{*}\tilde\Xi_R+\tilde\Xi_R^{*}\tilde\Xi_L\bigr)\Bigr] ,
 $$
 with $\tilde\Xi=\tilde\Xi_L+\tilde\Xi_R$ the two parts of one element. The prefactor $\mathcal{N}$ is an overall normalisation of the density: it multiplies the action and not the equation, and its value belongs to the quantum: it is fixed where the action quantum is declared, and nowhere earlier. The two kinetic terms are diagonal in the parts and carry conjugate gradients; the mass term is off-diagonal, which is what makes it a chirality flip rather than a modulus.
 
@@ -496,7 +496,7 @@ $$
 $$
 which follows from its multiplicativity. The biquaternion norm of a product factorises,
 $$
-\langle\tilde Q_3\tilde{Q}_1\rangle_{\natural} = \tilde Q_3\tilde{Q}_1\,(\tilde Q_3\tilde{Q}_1)^{\natural} = \tilde Q_3\tilde{Q}_1\tilde{Q}_1^{\natural}\tilde Q_3^{\natural} = \tilde Q_3\,\langle\tilde{Q}_1\rangle_{\natural}\,\tilde Q_3^{\natural} = \langle\tilde Q_3\rangle_{\natural}\langle\tilde{Q}_1\rangle_{\natural} ,
+\langle\tilde Q_3\tilde{Q}_1\rangle_{\natural} = \tilde Q_3\tilde{Q}_(\tilde Q_3\tilde{Q}_1)^{\natural} = \tilde Q_3\tilde{Q}_1\tilde{Q}_1^{\natural}\tilde Q_3^{\natural} = \tilde Q_3\,\langle\tilde{Q}_1\rangle_{\natural}\,\tilde Q_3^{\natural} = \langle\tilde Q_3\rangle_{\natural}\langle\tilde{Q}_1\rangle_{\natural} ,
 $$
 because $\langle\tilde{Q}_1\rangle_{\natural}$ is a central scalar; and the dagger of an element carries the conjugate norm, $\langle\tilde Q_3^{*}\rangle_{\natural} = \overline{\langle\tilde Q_3\rangle_{\natural}}$. Hence
 $$
@@ -531,7 +531,7 @@ Collecting the algebraic content, five statements distinguish the biquaternionic
 
 First, the action is the biquaternion norm's polarisation and the Hermitian form's diagonal. The free particle's integrand is $\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}$, the free field's kinetic term is $\mathrm{Sc}[((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*})(\tilde\nabla_\Phi\tilde{Ξ})]$, and the mass term is $\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ})$. Every ingredient is one of the lattice's two pairings applied to the field or its gradient, so the action is fixed once the lattice is fixed.
 
-Second, the equations of motion are the operator's equations. Varying the particle action gives the straight worldline and the mass shell $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$; varying the field action gives $\Box_\Phi\tilde{Ξ} - (2\pi\nu_m)^{2}\tilde{Ξ} = 0$, whose $\Box_\Phi$ is the biquaternion norm of the gradient and whose adjoint is itself by the lattice. The variational route does not produce a different operator; it produces the same operator from a scalar, which is the strongest statement that the operator is the natural one.
+Second, the equations of motion are the operator's equations. Varying the particle action gives the straight worldline and the mass shell $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$; varying the field action gives $\Box_\Phi\tilde{Ξ} - (2\pi\nu_m)^{2}\tilde{Ξ} = 0$, whose $\Box_\Phi$ is the biquaternion norm of the gradient and whose adjoint is itself by the lattice. The variational route does not produce a different operator; it produces the same operator from a scalar, which is the strongest statement that the operator is the natural one.
 
 Third, **the mass is a norm**. Both the particle mass shell and the field mass term are the biquaternion norm on the relevant object — on the four-momentum, and on the field. The companion *The Dirac Equation in Biquaternionic Form* fixes the mass term as the linear chirality-off-diagonal coupling for the first-order field; for the second-order field it is the quadratic norm, and the two are the two faces of the same $\langle\cdot\rangle_{\natural}$.
 
@@ -543,20 +543,20 @@ The variational and the operator routes are two views of one structure. The acti
 
 ## Summary
 
-The relativistic action of the framework is a real scalar functional, $S = \frac{1}{c}\int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi}$, and the stationary-action principle, $\delta S = 0$ for variations vanishing on the boundary, derives the equations of motion from it. Reality and Lorentz invariance require the Lagrangian to be built from the framework's two invariant pairings, the bilinear $\mathrm{Sc}(\tilde Q_3^{\natural}\tilde{Q}_1) = \langle\tilde Q_3,\tilde{Q}_1\rangle_{\natural}$ and the Hermitian $\mathrm{Sc}(\tilde Q_3\tilde Q_1^{*})$; the elementary variation $\delta\,\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ}) = 2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Ξ}^{*}\delta\tilde{Ξ})$ was verified on random biquaternions.
+The relativistic action of the framework is a real scalar functional, $S = \int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi}$, and the stationary-action principle, $\delta S = 0$ for variations vanishing on the boundary, derives the equations of motion from it. Reality and Lorentz invariance require the Lagrangian to be built from the framework's two invariant pairings, the bilinear $\mathrm{Sc}(\tilde Q_3^{\natural}\tilde{Q}_1) = \langle\tilde Q_3,\tilde{Q}_1\rangle_{\natural}$ and the Hermitian $\mathrm{Sc}(\tilde Q_3\tilde Q_1^{*})$; the elementary variation $\delta\,\mathrm{Sc}(\tilde{Ξ}^{*}\tilde{Ξ}) = 2\,\mathrm{Re}\,\mathrm{Sc}(\tilde{Ξ}^{*}\delta\tilde{Ξ})$ was verified on random biquaternions.
 
 The principle is a system, not one equation. Reality makes the Lagrangian a function of the field and its conjugate, so stationarity is a pair of conjugate equations read componentwise; for a central field the four components collapse to one, and for a general element they are four coupled equations with the constant tensor $\mathsf{K}$ between them. The Hermitian pairing is definite on the field; the kinetic term is nevertheless indefinite, because the contraction of two gradients carries the metric, and the overall minus in front of it is what leaves the energy positive. The boundary term selects the classical boundary condition and, with it, the causal kernels; the $i\epsilon$ prescription is a contour and not a fourth set of data.
 
 The particle action is
 $$
-S = -mc\int\sqrt{-\,\langle d\tilde R_\Phi\rangle_{\natural}} = -mc^2\int\frac{dr'_t}{\gamma} ,
-\qquad \mathrm{Lag} = -mc^2\sqrt{1-\vec v^{2}} ,
+S = -m\int\sqrt{-\,\langle d\tilde R_\Phi\rangle_{\natural}} = -m\int\frac{dr'_t}{\gamma} ,
+\qquad \mathrm{Lag} = -m\sqrt{1-\vec v^{2}} ,
 $$
-whose four-velocity obeys $\langle\tilde{V}_{\Phi}\rangle_{\natural} = \langle\tilde{V}_{\Phi},\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ and whose canonical momentum obeys the mass shell $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$; the reduction to the standard Lagrangian was checked at three velocities, the worldline stationarity by a discrete functional derivative, and the mass shell to machine precision. Coupling to an external potential gives the Lorentz force in component form, $m\,du_{\imath}/d\tau = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$; the index-free biquaternion product form of that force remains the open question flagged by the companion article on relativistic mechanics.
+whose four-velocity obeys $\langle\tilde{V}_{\Phi}\rangle_{\natural} = \langle\tilde{V}_{\Phi},\tilde{V}_{\Phi}\rangle_{\natural} = -1$ and whose canonical momentum obeys the mass shell $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$; the reduction to the standard Lagrangian was checked at three velocities, the worldline stationarity by a discrete functional derivative, and the mass shell to machine precision. Coupling to an external potential gives the Lorentz force in component form, $m\,du_{\imath}/d\tau = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$; the index-free biquaternion product form of that force remains the open question flagged by the companion article on relativistic mechanics.
 
 The field action is
 $$
-S = \frac{1}{c}\int_{\Omega}\left\{+\,\mathrm{Sc}\!\left[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde{Ξ}\bigr)\right] + (2\pi\nu_m)^{2}\,\mathrm{Sc}\!\left[\tilde{Ξ}^{*}\tilde{Ξ}\right]\right\}d^{4}r_{\Phi} ,
+S = \int_{\Omega}\left\{+\,\mathrm{Sc}\!\left[\bigl((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*}\bigr)\bigl(\tilde\nabla_\Phi\tilde{Ξ}\bigr)\right] + (2\pi\nu_m)^{2}\,\mathrm{Sc}\!\left[\tilde{Ξ}^{*}\tilde{Ξ}\right]\right\}d^{4}r_{\Phi} ,
 $$
 whose Euler–Lagrange equation is $(\Box_\Phi - (2\pi\nu_m)^{2})\tilde{Ξ} = 0$ with $\Box_\Phi = \tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$, derived componentwise in §*The biquaternionic Euler–Lagrange equation* and checked on a discrete grid to second order, the residual falling by $4.00$ on the finest doubling. The Maxwell Lagrangian is the biquaternion norm of the field-strength biquaternion, $\mathcal{L}_{\mathrm{Maxwell}} = -\frac12\mathrm{Re}\,\mathrm{Sc}(\langle\tilde{F}\rangle_{\natural})$, whose one complex invariant carries both classical invariants, and the first-order Dirac and Maxwell actions are functionals of $(\tilde\nabla_\Phi)^{\natural}$ whose Euler–Lagrange operators are the first-order kernels of the operator article.
 
@@ -566,26 +566,26 @@ The symmetries of the action are the central phase, giving the material-sector c
 
 | Symbol | Meaning |
 |---|---|
-| $S = \frac{1}{c}\int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi}$ | Action; a real Lorentz scalar, of dimension $ML^{2}T^{-1}$ |
-| $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ | The measure: four lengths, of dimension $L^{4}$; the fourth coordinate is $r'_{t}=ct'$ and not a time |
-| $1/c$ | The conversion $TL^{-1}$ that stands once in front of the action and turns an energy times a length into an action |
+| $S = \int_{\Omega}\mathcal{L}\,d^{4}r_{\Phi}$ | Action; a real Lorentz scalar, of dimension $ML^{2}T^{-1}$ |
+| $d^{4}r_{\Phi}=dr'_{t}\,dr_{x}\,dr_{y}\,dr_{z}$ | The measure: four lengths, of dimension $L^{4}$; the fourth coordinate is $r'_{t}=t'$ and not a time |
+| $1$ | The conversion $TL^{-1}$ that stands once in front of the action and turns an energy times a length into an action |
 | $[\mathcal L]=ML^{-1}T^{-2}$ | The density's dimension: an energy per volume |
 | $\delta S = 0$ | Stationary-action principle; variations vanish on the boundary |
 | $\langle d\tilde R_\Phi\rangle_{\natural} = d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}$ | Quaternionic norm of the displacement; $=-dr'^2_t+d\vec r^{2}$ |
-| $S = -mc\int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}$ | Free relativistic particle action |
-| $\mathrm{Lag} = -mc^2\sqrt{1-\vec v^{2}}$ | Standard relativistic Lagrangian |
-| $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\tau$, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -c^2$ | Four-velocity and its normalisation |
-| $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2c^2$ | Four-momentum and the mass shell |
+| $S = -m\int\sqrt{-\langle d\tilde R_\Phi\rangle_{\natural}}$ | Free relativistic particle action |
+| $\mathrm{Lag} = -m\sqrt{1-\vec v^{2}}$ | Standard relativistic Lagrangian |
+| $\tilde{V}_{\Phi} = d\tilde R_\Phi/d\tau$, $\langle\tilde{V}_{\Phi}\rangle_{\natural} = -1$ | Four-velocity and its normalisation |
+| $\tilde{P}_{\Phi} = m\tilde{V}_{\Phi}$, $\langle\tilde{P}_{\Phi}\rangle_{\natural} = -m^2$ | Four-momentum and the mass shell |
 | $\tilde{A}_{\Phi} = i\,a'_t\,e_t + \vec A$ | External four-potential |
 | $m\,du_{\imath}/d\tau = ϙ\sum_{\jmath} F_{\imath\jmath}v_{\jmath}$ | Lorentz force; component form, standard |
 | $\mathcal{L} = +\mathrm{Sc}[((\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}^{*})(\tilde\nabla_\Phi\tilde{Ξ})] + (2\pi\nu_m)^{2}\mathrm{Sc}[\tilde{Ξ}^{*}\tilde{Ξ}]$ | Scalar field Lagrangian; the overall sign is the one for which $T_{00}>0$ |
 | $\mathsf{K}_{\imath\rho\jmath\sigma} = \mathrm{Sc}(e_{\imath}^{\natural}e_\rho e_{\jmath} e_\sigma)$ | Kinetic tensor of a general element; $64$ of $256$ entries nonzero, $48$ with $\rho\neq\sigma$, not $\delta_{\imath\jmath}\delta_{\rho\sigma}$ |
-| $S_{\mathrm{int}} = -ϙ\int\mathrm{Sc}(\tilde A_\Phi\,\overline{d\tilde R_\Phi})$ | Coupling of a charge to an external potential; $=-ϙ\int(a'_t c\,dr'_t-\vec A\cdot d\vec r)$ |
+| $S_{\mathrm{int}} = -ϙ\int\mathrm{Sc}(\tilde A_\Phi\,\overline{d\tilde R_\Phi})$ | Coupling of a charge to an external potential; $=-ϙ\int(a'_t\,dr'_t-\vec A\cdot d\vec r)$ |
 | $\tilde P_{\Phi,\mathrm{can}} = \tilde P_{\Phi}+ϙ\tilde A_{\Phi}$ | Canonical four-momentum, in the convention of the coupling |
-| $m_0 = 2\pi\nu_m = mc$ | The mass parameter, the mass in the units of the d'Alembertian |
+| $m_0 = 2\pi\nu_m = m$ | The mass parameter, the mass in the units of the d'Alembertian |
 | $R_t = ir'_t$, $\partial/\partial R_t = -i\partial/\partial r'_t$ | Imaginary temporal coordinate and the sign it carries |
 | $(\Box_\Phi - (2\pi\nu_m)^{2})\tilde{Ξ} = 0$, $\frac{1}{2\pi\nu_m}$ | Klein–Gordon equation from the variation |
-| $\tilde{F} = i\vec E - c\vec B$ | Field-strength biquaternion |
+| $\tilde{F} = i\vec E - \vec B$ | Field-strength biquaternion |
 | $\mathcal{L}_{\mathrm{Maxwell}} = -\frac14\sum_{\imath,\jmath}F_{\imath\jmath}F_{\imath\jmath} = -\frac12\mathrm{Re}\,\mathrm{Sc}(\langle\tilde{F}\rangle_{\natural})$ | Maxwell Lagrangian as a norm |
 | $\tilde{J}_{\Phi} = i[(\tilde\nabla_\Phi\tilde{Ξ}^{*})\tilde{Ξ} - \tilde{Ξ}^{*}(\tilde\nabla_\Phi\tilde{Ξ})]$ | Conserved material-sector current; $\rho>0$ on a positive-frequency wave |
 | $T_{\imath\jmath} = -(\partial/\partial R_{\imath}\xi^*)\partial/\partial R_{\jmath}\xi - (\partial/\partial R_{\imath}\xi)\partial/\partial R_{\jmath}\xi^* - \delta_{\imath\jmath}\mathcal{L}$ | Stress–energy tensor |

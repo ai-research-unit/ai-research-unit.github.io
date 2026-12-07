@@ -97,32 +97,32 @@ The determinant is what is left over, and it is not zero. $(\det W)^{-1/2}$ is t
 The quadratic operator is inverted exactly, and its inverse is called the propagator. In the corpus's chart the scalar's operator is
 
 $$
-W=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2},\qquad \nu_{m}=mc,
+W=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2},\qquad \nu_{m}=m,
 $$
 
-and its momentum-space symbol is $-\mathcal M(\tilde Q_{\Phi})$, with $\mathcal M$ the mass-shell operator $N(\tilde Q_{\Phi})+m^{2}c^{2}$. The propagator is therefore
+and its momentum-space symbol is $-\mathcal M(\tilde Q_{\Phi})$, with $\mathcal M$ the mass-shell operator $N(\tilde Q_{\Phi})+m^{2}$. The propagator is therefore
 
 $$
 \Delta(\tilde Q_{\Phi})=\frac{i}{-\mathcal M(\tilde Q_{\Phi})+i\epsilon}
-=\frac{i}{-\bigl(N(\tilde Q_{\Phi})+m^{2}c^{2}\bigr)+i\epsilon}.
+=\frac{i}{-\bigl(N(\tilde Q_{\Phi})+m^{2}\bigr)+i\epsilon}.
 $$
 
-The sign was checked, because the whole chain hangs on it. With $N(\tilde Q_{\Phi})=-\frac{E^{2}}{c^{2}}+\vec p^{\,2}$ and $p_{0}=\frac{E}{c}$,
+The sign was checked, because the whole chain hangs on it. With $N(\tilde Q_{\Phi})=-E^{2}+\vec p^{\,2}$ and $p_{0}=E$,
 
 $$
--\mathcal M(\tilde Q_{\Phi})=-N(\tilde Q_{\Phi})-m^{2}c^{2}=p_{0}^{2}-\vec p^{\,2}-m^{2}c^{2},
+-\mathcal M(\tilde Q_{\Phi})=-N(\tilde Q_{\Phi})-m^{2}=p_{0}^{2}-\vec p^{\,2}-m^{2},
 $$
 
 which is the standard $p^{2}-m^{2}$ in the $(+,-,-,-)$ convention. The sign is the one the corpus's [Feynman propagator article](the-feynman-propagator-in-biquaternionic-form.html) displays, and the displayed formula and the inversion agree. A reader who writes $i/[\mathcal M+i\epsilon]$ instead has the pole on the wrong side of the axis and the wrong sign in every loop.
 
 The free propagation is the whole content of the quadratic part. Nothing else is claimed: $\mathcal L_{2}$ inverts to $\Delta$, and $\Delta$ is what a line means. The mass, the wave operator and the $i\epsilon$ all sit in the one operator, and the propagator is what remains when it is inverted.
 
-The fermion's inverse is the same inversion with a numerator. For the Dirac field the operator's symbol is the action $\mathcal A_{p}$, whose inverse is $(\mathcal A_{p}+mc)/(-\mathcal M+i\epsilon)$; the numerator is the spin sum, and its rank is two. [The Feynman Propagator](the-feynman-propagator-in-biquaternionic-form.html) writes the element form, and [The LSZ Reduction Formula](the-lsz-reduction-formula-in-biquaternionic-form.html) shows that the residue is the spin sum and not a scalar.
+The fermion's inverse is the same inversion with a numerator. For the Dirac field the operator's symbol is the action $\mathcal A_{p}$, whose inverse is $(\mathcal A_{p}+m)/(-\mathcal M+i\epsilon)$; the numerator is the spin sum, and its rank is two. [The Feynman Propagator](the-feynman-propagator-in-biquaternionic-form.html) writes the element form, and [The LSZ Reduction Formula](the-lsz-reduction-formula-in-biquaternionic-form.html) shows that the residue is the spin sum and not a scalar.
 
 | rung | the operator $W$ | the propagator | what the inverse is |
 |---|---|---|---|
 | central scalar | $\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$ | $\frac{i}{2\pi[-\mathcal M+i\epsilon]}$ | one scalar function |
-| Dirac | the action $\mathcal A_{p}$ | $i(\mathcal A_{p}+mc)/[-\mathcal M+i\epsilon]$ | a rank-two spin sum |
+| Dirac | the action $\mathcal A_{p}$ | $i(\mathcal A_{p}+m)/[-\mathcal M+i\epsilon]$ | a rank-two spin sum |
 | connection, unfixed | $p^{2}\delta_{\imath\jmath}-p_{\imath}p_{\jmath}$ | none: singular on $p$ | nothing, until the representative is fixed |
 | connection, fixed | the $R_{\xi}$ kernel | the transverse part plus the $\zeta$ part | one matrix, invertible |
 
@@ -280,7 +280,7 @@ $$
 
 and the residual is $\frac{\epsilon}{|\mathcal M|}$, which was computed on one hundred random off-shell values with $\epsilon=10^{-8}$ and never exceeded $2.0\times10^{-8}$. The overall $-i$ is the external-state convention that the corpus's LSZ article records: relative to the standard wave operator the amputation carries a factor $-1$ per leg, and the factor is a convention and not a discrepancy.
 
-The residue is the wave-function renormalisation, and it cancels out of the amplitude. Writing the two-point function near the pole as $Z/\mathcal M$ plus a regular part, the residue $Z$ is what the leg's overlap contributes; the formula's $Z^{-1/2}$ per leg removes it, so no $Z$ survives. On the shell the amplitude is the amputated correlator with the external momenta at $N(\tilde Q_{\Phi})=-m^{2}c^{2}$.
+The residue is the wave-function renormalisation, and it cancels out of the amplitude. Writing the two-point function near the pole as $Z/\mathcal M$ plus a regular part, the residue $Z$ is what the leg's overlap contributes; the formula's $Z^{-1/2}$ per leg removes it, so no $Z$ survives. On the shell the amplitude is the amputated correlator with the external momenta at $N(\tilde Q_{\Phi})=-m^{2}$.
 
 The four operations do not commute with a constraint, and the corpus's matrix rung is where that matters. At the matrix rung the fifteen Gauss laws mean not every external leg is a physical state, so amputation and the on-shell condition do not commute with the constraint; [the LSZ article](the-lsz-reduction-formula-in-biquaternionic-form.html) states that the vector and matrix reductions are not written and why.
 
@@ -337,7 +337,7 @@ The vertex is not an algebraic object either, and pretending otherwise would be 
 
 Stage $1$ defines the object and stage $2$ computes its quadratic part. The generating functional $Z[J]$ carries the theory, and every correlator is a derivative of it. Writing $S=S_{2}+S_{\mathrm{int}}$ factors the integral into an operator acting on a Gaussian, and the Gaussian is exact per mode: its inverse is the propagator, and its determinant is the vacuum's one-loop factor.
 
-The propagator is the inverse of the quadratic operator, and its sign is the one the corpus displays. With $W=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$ the symbol is $-\mathcal M$, so $\Delta=\frac{i}{2\pi[-\mathcal M+i\epsilon]}$ and $-\mathcal M=p_{0}^{2}-\vec p^{\,2}-m^{2}c^{2}$. The Gaussian identity was checked by exact quadrature to $8.3\times10^{-15}$ in dimension two. The stage's one failure is structural: an unfixed connection's kernel annihilates the momentum and has no inverse, and the zero mode is the orbit.
+The propagator is the inverse of the quadratic operator, and its sign is the one the corpus displays. With $W=\Box_{\Phi}-4\pi^{2}\nu_{m}^{2}$ the symbol is $-\mathcal M$, so $\Delta=\frac{i}{2\pi[-\mathcal M+i\epsilon]}$ and $-\mathcal M=p_{0}^{2}-\vec p^{\,2}-m^{2}$. The Gaussian identity was checked by exact quadrature to $8.3\times10^{-15}$ in dimension two. The stage's one failure is structural: an unfixed connection's kernel annihilates the momentum and has no inverse, and the zero mode is the orbit.
 
 Stage $3$ expands the interaction and pairs the fields. Each factor of $S_{\mathrm{int}}$ costs one power of the coupling; each monomial becomes one local vertex with the monomial's coefficient; each functional derivative brings down a field; and Wick's theorem sums over the pairings, which are the lines. One rule covers every vertex — $2\pi i$ times the coefficient times the number of complete matchings — and the corpus's $N^{2}$ gave $24$ matchings for four legs on one component and $8$ for two legs on each of two, hence $-12\pi i\varpi_{\mathrm{cpl}}$ and $-4\pi i\varpi_{\mathrm{cpl}}$. The $1/n!$ cancels the vertex orderings and leaves the symmetry factor, and the number of vertices is the order in the coupling.
 
@@ -354,7 +354,7 @@ Amputation and the shell make the amplitude. Multiplication by $\mathcal M$ retu
 | $Z[J]$, $Z_{0}[J]$ | the generating functional, and its Gaussian part |
 | $\theta_{\mathrm{act}}$, $\kappa_{\mathrm{act}}$ | the action angle and the damping, from $\mathrm{Re}\,S$ and $\mathrm{Im}\,S$ |
 | $W$ | the quadratic operator, $\Delta=W^{-1}$ |
-| $p_{0}$, $\vec p$ | the wave biquaternion's components, $p_{0}=\frac{E}{c}$ |
+| $p_{0}$, $\vec p$ | the wave biquaternion's components, $p_{0}=E$ |
 | $\epsilon$ | the infinitesimal that fixes the pole's side |
 | $\zeta$ | the gauge-fixing parameter of the $R_{\xi}$ family |
 | $S_{\mathrm{int}}$ | $\int\mathcal L_{\ge3}$ |

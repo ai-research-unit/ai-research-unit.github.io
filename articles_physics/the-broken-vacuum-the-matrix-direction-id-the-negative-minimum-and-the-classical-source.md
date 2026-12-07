@@ -303,7 +303,7 @@ It does not solve the cosmological-constant problem. The classical term is negat
 | contribution below VR | sign | magnitude |
 | --- | --- | --- |
 | classical Higgs depth | negative | $1.3681\times10^{-70}$ |
-| zero-point sum | by species | cutoff-dependent, $\pi\Lambda_{\mathrm{cut}}^{4}/(2h^{3}c^{3})$ per boson, opposite per fermion |
+| zero-point sum | by species | cutoff-dependent, $\pi\Lambda_{\mathrm{cut}}^{4}/(2h^{3})$ per boson, opposite per fermion |
 | QCD anomaly at nonzero $F$ | quantum | not computed at the vacuum |
 | measured vacuum energy | positive | $2.8958\times10^{-125}$ |
 

@@ -135,19 +135,19 @@ $$
 \omega=-i\digamma_{\mathrm{kin}}k^{2},
 $$
 
-a purely imaginary frequency. A mode of a wave equation is $\omega=\pm ck$, real. The first decays at a rate proportional to $k^{2}$ and does not oscillate; the second oscillates and does not decay. No solution of the heat equation interferes in the sense a wave interferes, because interference is the addition of two phases and a decaying amplitude has no phase to add.
+a purely imaginary frequency. A mode of a wave equation is $\omega=\pm k$, real. The first decays at a rate proportional to $k^{2}$ and does not oscillate; the second oscillates and does not decay. No solution of the heat equation interferes in the sense a wave interferes, because interference is the addition of two phases and a decaying amplitude has no phase to add.
 
-The kernel shows the same thing from the other side. The heat kernel is positive everywhere for $t'>0$, so a disturbance at one point is felt everywhere immediately, with an amplitude that decays. A wave equation's kernel is supported on the cone: a disturbance is felt at a point only after the wave has had time to arrive. The two kernels are different objects and no change of variables turns one into the other. What the positive kernel costs is causality — an infinite signal speed — and the fault is the instantaneity and not the sign of the viscosity: a relaxation time in the stress makes the fluxes inertial and the system hyperbolic, with front speed $\sqrt{\digamma_{\mathrm{kin}}/\tau}$ bounded by $c$ when $\digamma_{\mathrm{kin}}\le\tau c^{2}$.
+The kernel shows the same thing from the other side. The heat kernel is positive everywhere for $t'>0$, so a disturbance at one point is felt everywhere immediately, with an amplitude that decays. A wave equation's kernel is supported on the cone: a disturbance is felt at a point only after the wave has had time to arrive. The two kernels are different objects and no change of variables turns one into the other. What the positive kernel costs is causality — an infinite signal speed — and the fault is the instantaneity and not the sign of the viscosity: a relaxation time in the stress makes the fluxes inertial and the system hyperbolic, with front speed $\sqrt{\digamma_{\mathrm{kin}}/\tau}$ bounded by the light speed when $\digamma_{\mathrm{kin}}\le\tau$.
 
 The heat equation is the overdamped limit of a damped wave equation. Take
 
 $$
-\partial_{t'}^{2}u+\frac{1}{\tau_{\mathrm{dmp}}}\partial_{t'}u=c^{2}\Delta_\Phi u ,
+\partial_{t'}^{2}u+\frac{1}{\tau_{\mathrm{dmp}}}\partial_{t'}u=\Delta_\Phi u ,
 $$
 
-a wave equation with a friction term of relaxation time $\tau_{\mathrm{dmp}}$. For disturbances slow on the scale $\tau_{\mathrm{dmp}}$ the second derivative is negligible against the first and the equation closes to $\partial_{t'}u=\tau_{\mathrm{dmp}}c^{2}\Delta_\Phi u$, which is the heat equation with $\digamma_{\mathrm{kin}}=\tau_{\mathrm{dmp}}c^{2}$.
+a wave equation with a friction term of relaxation time $\tau_{\mathrm{dmp}}$. For disturbances slow on the scale $\tau_{\mathrm{dmp}}$ the second derivative is negligible against the first and the equation closes to $\partial_{t'}u=\tau_{\mathrm{dmp}}\Delta_\Phi u$, which is the heat equation with $\digamma_{\mathrm{kin}}=\tau_{\mathrm{dmp}}$.
 
-The limit is a statement about spectra, and it is why the exception is real but narrow. A damped wave equation has complex frequencies, $\omega=-i/(2\tau_{\mathrm{dmp}})\pm\sqrt{c^{2}k^{2}-1/(4\tau_{\mathrm{dmp}}^{2})}$, so it oscillates while it decays and its over-damped branch does not. At long wavelength the branch that survives is the diffusive one, and at short wavelength the two branches are the two waves. So the heat equation is the long-wavelength face of a wave equation, not a different equation reached from a different fluid.
+The limit is a statement about spectra, and it is why the exception is real but narrow. A damped wave equation has complex frequencies, $\omega=-i/(2\tau_{\mathrm{dmp}})\pm\sqrt{1k^{2}-1/(4\tau_{\mathrm{dmp}}^{2})}$, so it oscillates while it decays and its over-damped branch does not. At long wavelength the branch that survives is the diffusive one, and at short wavelength the two branches are the two waves. So the heat equation is the long-wavelength face of a wave equation, not a different equation reached from a different fluid.
 
 **So the exception confirms the thesis instead of breaking it.** A viscous flow does have a linear equivalent, and the equivalent is a diffusion equation, which is the overdamped face of a damped wave equation. What viscosity removes is the sustained oscillation, and with it the phase that a wave reading needs. The claim the section needs is therefore the one it has been making: no linear *wave* equivalent that stays oscillatory.
 
@@ -171,7 +171,7 @@ The count does not see viscosity. A viscous fluid carries the same four data as 
 
 In one dimension the obstruction is removable and the result is linear: the Hopf–Cole transformation carries Burgers' equation into the heat equation, exactly, with the kernel giving $u=x/t'$. In three dimensions it does so only for potential flow.
 
-The heat equation is not a wave equation. Its frequency is $-i\digamma_{\mathrm{kin}}k^{2}$, purely imaginary; its kernel is positive rather than cone-supported; and it is the long-wavelength branch of a damped wave equation, $\digamma_{\mathrm{kin}}=\tau_{\mathrm{dmp}}c^{2}$.
+The heat equation is not a wave equation. Its frequency is $-i\digamma_{\mathrm{kin}}k^{2}$, purely imaginary; its kernel is positive rather than cone-supported; and it is the long-wavelength branch of a damped wave equation, $\digamma_{\mathrm{kin}}=\tau_{\mathrm{dmp}}$.
 
 ## Summary of Notation
 

@@ -150,7 +150,7 @@ The base is the material sector at every rung, and that is what the $\Phi$ means
 | Schrödinger | $\mathbb{B}_\Phi$: one complex scalar | $\vec\nabla_\Phi S/m$ | in |
 | Klein–Gordon | $\mathbb{B}_\Phi$ | $\partial_{\imath}S/m$ | in |
 | Proca | $\mathbb{B}_\Phi$: four real | $A_{\imath}/\varrho$ | in |
-| Dirac | the bispinor ideal, eight real | $ic\tilde U_{\Psi,\mathrm b}^{-2}$ | in — the *variables* are, though the fibre is not $\mathbb{B}_\Phi$ |
+| Dirac | the bispinor ideal, eight real | $i\tilde U_{\Psi,\mathrm b}^{-2}$ | in — the *variables* are, though the fibre is not $\mathbb{B}_\Phi$ |
 | $\mathrm{SU}(4)$ | $\mathrm{Herm}(4)$: sixteen real | $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}\in\mathfrak{u}(4)$ | on |
 
 The test is one line: is the fluid's velocity a section of the base's own tangent bundle — an element of $\mathbb{B}_\Phi$ at each point? At the four lower rungs it is: Proca's velocity is the field's own direction, Dirac's is a $\mathbb{B}_\Phi$ element with a $\mathbb{B}_\Phi$-valued current even though the field is a bispinor, and the scalars' are the gradient's vector part. At the primordial rung it is not. $\Omega_{\imath}$ is $\mathfrak{u}(4)$-valued, and no map carries it into $\mathbb{B}_\Phi$: the fibre is $\mathrm{Herm}(4)$, sixteen real, twice the algebra's eight and not a sector of it.
@@ -206,8 +206,8 @@ Each rung walks the same five steps with a different word, and the slots are fil
 | rung | polar word | density | velocity | vorticity | continuity | density's own equation |
 | --- | --- | --- | --- | --- | --- | --- |
 | Schrödinger | $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ | $\rho_{\mathrm{num}}=\varrho^{2}$ | $\vec\nabla_\Phi S/m$, a gradient | zero identically — the curl of a gradient | $\partial_{t'}\rho_{\mathrm{num}}+\vec\nabla_\Phi\!\cdot\!(\rho_{\mathrm{num}}\vec v)=0$, strict | guidance with the quantum potential $Q_{\mathrm{qnt}}$ |
-| Klein–Gordon | $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ | $\rho_{\mathrm{num}}=\varrho^{2}$ | $\partial_{\imath}S/m$, a four-gradient | zero identically in the covariant sense | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\rho_{\mathrm{num}}V_{\Phi,\imath})=0$, strict | the mass shell, $\sum_{\imath}V_{\imath}V_{\imath}=-c^{2}-2Q_{\mathrm{qnt}}/m$ |
-| Dirac | $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | $\rho_{\mathrm{num}}$, a factor of the word | $ic\tilde U_{\Psi,\mathrm b}^{-2}$, a unit element | the frame's Maurer–Cartan form, an identity, no dynamics | the phase's equation, strict, conserving the bilinear $\tilde J$ | an algebraic constraint — four vanishing momenta |
+| Klein–Gordon | $\varrho\,e^{i\theta_{\mathrm{pha}}}\varepsilon e_t$ | $\rho_{\mathrm{num}}=\varrho^{2}$ | $\partial_{\imath}S/m$, a four-gradient | zero identically in the covariant sense | $\sum_{\imath}\varepsilon_{\imath}\partial_{\imath}(\rho_{\mathrm{num}}V_{\Phi,\imath})=0$, strict | the mass shell, $\sum_{\imath}V_{\imath}V_{\imath}=-1-2Q_{\mathrm{qnt}}/m$ |
+| Dirac | $\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ | $\rho_{\mathrm{num}}$, a factor of the word | $i\tilde U_{\Psi,\mathrm b}^{-2}$, a unit element | the frame's Maurer–Cartan form, an identity, no dynamics | the phase's equation, strict, conserving the bilinear $\tilde J$ | an algebraic constraint — four vanishing momenta |
 | Proca | $\varepsilon\,i\,\varrho\,\tilde U_{\Psi,\mathrm b}$ | $\varrho=\sqrt{-A^{2}}$, the field's own norm | $A_{\imath}/\varrho$, the field's direction | $\varrho\,\omega=F-\mathrm{d}\varrho\wedge u$, the covariant curl of the current | the Lorenz condition, and the divergence of the field equation is an identity | the Lorenz/longitudinal slot — "not a fluid equation" |
 | $\mathrm{SU}(4)$ | $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, four eigenvalues and a frame | $\rho_{k}$, four signed labels | $\Omega_{\imath}=U_{\mathrm{frm}}^{\dagger}D_{\imath}U_{\mathrm{frm}}$ | the connection's curvature, fifteen components, dynamical | $D\!\cdot\!j=0$, an identity whose ordinary form fails | the eigenvalue wave equation with the centrifugal source |
 
@@ -342,7 +342,7 @@ Third, the precise place where each claim can be attacked. The table of §*Which
 
 - *The gradient energy.* $-\dfrac{1}{8\pi^{2}\nu_m}\sum_{\imath}(\partial_{\imath}\varrho)^{2}$, unchanged: it carries the amplitude, and the connection acts on the phase.
 - *The quantum potential and the quantum stress.* $Q_{\mathrm{qnt}}$ and $\sigma_{Q,ij}$ are functions of $\varrho$ and its derivatives, and the identity $\partial_j\sigma_{Q,j\imath}=-\rho_{\mathrm{num}}\partial_{\imath}Q_{\mathrm{qnt}}$ holds in the same letters.
-- *The right-hand side of the mass shell.* $-c^{2}-2Q_{\mathrm{qnt}}/m$ is the free display's; the coupling's only trace in the shell is that the velocity beside it is mechanical.
+- *The right-hand side of the mass shell.* $-1-2Q_{\mathrm{qnt}}/m$ is the free display's; the coupling's only trace in the shell is that the velocity beside it is mechanical.
 
 **The count is the content.** A term added to the action changes the number of objects; a substitution in a variable cannot. **That is exactly the difference between "the charge couples" and "the equation changed", and it is invisible to an account written equation by equation**, because each equation is a different arrangement of the same objects and every arrangement absorbs the substitution without comment. The action states it in one line: the ledger of what the coupling touches has one entry, and the other three columns are copied from the free page.
 
@@ -383,7 +383,7 @@ The primordial rung is the strong case because it is the same decomposition at $
 | $\tilde\Xi$ | the field element of $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, one per event — the object at the eight rungs |
 | $\varrho$ | the amplitude, $\varrho>0$ real; the density's square root at the scalar rungs |
 | $\theta_{\mathrm{pha}}$ | the phase, a central imaginary coordinate; the action is $\frac{1}{2\pi}\theta_{\mathrm{pha}}$ |
-| $\tilde U_{\Psi,\mathrm b}$ | the boost, Hermitian positive; the four-velocity is $ic\tilde U_{\Psi,\mathrm b}^{-2}$ |
+| $\tilde U_{\Psi,\mathrm b}$ | the boost, Hermitian positive; the four-velocity is $i\tilde U_{\Psi,\mathrm b}^{-2}$ |
 | $\tilde u_{\mathrm r}$ | the rotor, real unitary; the spin direction |
 | $\mathcal A_{\imath}$ | $\tilde\Xi^{-1}\partial_{\imath}\tilde\Xi$, the logarithmic derivative, of four algebraic types |
 | $U_{\mathrm{frm}}$ | the polar frame of $\Xi=U_{\mathrm{frm}}PU_{\mathrm{frm}}^{\dagger}$, twelve physical parameters; a decomposition and not a symmetry, absent from $D_{\imath}$ |

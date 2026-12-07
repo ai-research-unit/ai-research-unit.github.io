@@ -22,9 +22,9 @@ That is the sharpest statement the corpus can make about the difference between 
 $$
 \boxed{\;
 m a_{\mu}=F_{\mu}^{\ \mathrm{ext}}+\frac{e^{2}}{6\pi}\Bigl(\ddot a_{\mu}
-+\frac{a^{2}}{c^{2}}a_{\mu}\Bigr),
++a^{2}a_{\mu}\Bigr),
 \qquad
-\tau_{0}\equiv\frac{e^{2}}{6\pi mc^{3}}=6.27\times10^{-24}\ \mathrm s,
+\tau_{0}\equiv\frac{e^{2}}{6\pi m}=6.27\times10^{-24}\ \mathrm s,
 \qquad
 a(t)\propto e^{t/\tau_{0}}\ \text{for }F=0
 \;}
@@ -35,8 +35,8 @@ carries; it is not the classical self-energy, which is the mass renormalisation'
 quantum theory has runaway solutions. It is the attribution of the pathology to a coordinate, and the identification
 of the move that removes it.
 
-**Standing.** The charge is $e$, the mass $m_e$, and the speed $c$. The radiation-reaction time is
-$\tau_{0}=e^{2}/(6\pi mc^{3})=2r_e/(3c)=4.640\times10^{19}$ with $r_e=6.955\times10^{19}$. The ALD equation is
+**Standing.** The charge is $e$ and the mass $m_e$. The radiation-reaction time is
+$\tau_{0}=e^{2}/(6\pi m)=2r_e/(3)=4.640\times10^{19}$ with $r_e=6.955\times10^{19}$. The ALD equation is
 written in the Landau–Lifshitz form unless the third derivative is being discussed explicitly. The frequency
 $1/\tau_{0}=2.162\times10^{-20}$ corresponds to $1/(2\pi\tau_{0})=3.431\times10^{-21}$.
 
@@ -48,8 +48,7 @@ charge's own retarded field.
 **The self-force's expansion.** The retarded Liénard–Wiechert field of a point charge is singular on the charge's
 world line. Expanding it about the world line in the charge's radius gives a $1/r^{2}$ piece that renormalises the
 mass, a $1/r$ piece that vanishes by symmetry, and a finite piece proportional to the third derivative of the
-position. The third-derivative term is the radiation reaction, and its coefficient is $e^{2}/6\pi$ in units with
-$c=1$.
+position. The third-derivative term is the radiation reaction, and its coefficient is $e^{2}/6\pi$.
 
 **Where the action quantum would enter.** Nowhere. The expansion uses the classical field, the classical trajectory and the
 classical charge; the action quantum does not appear at any step. The radiation-reaction force is therefore present at
@@ -73,7 +72,7 @@ initial data that the theory licenses: the physical solution is a set of measure
 **Pre-acceleration.** A force switched on at $t=0$ produces, in the physical solution, an acceleration before
 $t=0$ over a time of order $\tau_{0}$. The effect is acausal, and its duration is the same $\tau_{0}$.
 
-**The size of the acausality.** $\tau_{0}=4.640\times10^{19}$ corresponds to a length $c\tau_{0}=4.640\times10^{19}$,
+**The size of the acausality.** $\tau_{0}=4.640\times10^{19}$ corresponds to a length $\tau_{0}=4.640\times10^{19}$,
 which is two thirds of the classical electron radius. The pre-acceleration therefore extends over a distance
 smaller than any structure the classical theory resolves, and that is the clue to the cure.
 
@@ -90,7 +89,7 @@ attribution.
 
 **The synchrotron.** The radiation-reaction force's leading effect is the radiation damping of the orbit, and for
 an electron in a magnetic field the damping time is long compared with $\tau_{0}$ by the ratio of the energy to
-$mc^{2}$. The classical calculation is accurate and the quantum correction is a fractional change of order
+$m$. The classical calculation is accurate and the quantum correction is a fractional change of order
 $\alpha/\pi$ times the recoil parameter, which is the corner's remainder in a different guise.
 
 **The beam.** In a linear accelerator the radiation reaction is the beamstrahlung, and its classical description is
@@ -105,7 +104,7 @@ and it is the same short distance.
 **What the quantum does.** It gives the electron a width and a form factor at the Compton wavelength, and it makes
 the trajectory an approximate object rather than an observable. It does not change the coefficient of the third
 derivative, which is fixed by gauge invariance and the charge. The classical limit of the quantum theory is the
-ALD equation, with the runaway, for motions slow compared with $mc^{2}$ but fast compared with $\tau_{0}^{-1}$.
+ALD equation, with the runaway, for motions slow compared with $m$ but fast compared with $\tau_{0}^{-1}$.
 There is no window in which the quantum has removed the third derivative and the classical limit has not restored
 it.
 
@@ -131,7 +130,7 @@ quantisation except through the width and the form factor the quantised theory a
 
 ## The Regulator and the Subtraction
 
-**The divergence that is subtracted.** The electromagnetic mass of a point charge diverges as $e^{2}/(r c^{2})$ as
+**The divergence that is subtracted.** The electromagnetic mass of a point charge diverges as $e^{2}/(r )$ as
 the radius $r\to0$, and the observed mass is the sum of a bare mass and that divergent piece. The subtraction is
 classical, it predates the quantum theory, and it is the same subtraction the quantised theory performs with a
 different regulator.
@@ -141,7 +140,7 @@ equation — plus a remainder of order $r$ that vanishes only in the point limit
 in the limit and approximate at every finite radius, which is the opposite of the usual renormalisation pattern.
 
 **The regulator's choice.** An extended charge of radius $r$ regulates the self-force and removes the runaway, at
-the price of a rigid body's own degrees of freedom and of an acausality at the light-crossing time $r/c$. A point
+the price of a rigid body's own degrees of freedom and of an acausality at the light-crossing time $r$. A point
 charge with order reduction regulates the equation instead, at the price of a small violation of the exact
 equation's solutions. Neither regulator is a quantum.
 
@@ -187,7 +186,7 @@ short-distance artefact, so it is removed by the second and not by the first. A 
 charge without regularising it would have both the runaway and the quantum.
 
 **The two pathologies, in one number.** Both the runaway and the pre-acceleration grow with $\tau_{0}$, and
-$\tau_{0}=4.640\times10^{19}$ is fixed by $e$, $m_e$ and $c$ alone. A smaller charge or a larger mass shrinks
+$\tau_{0}=4.640\times10^{19}$ is fixed by $e$ and $m_e$ alone. A smaller charge or a larger mass shrinks
 both, and no value of the action quantum touches either; the pathologies are therefore properties of the classical
 electromagnetic mass and not of the classical limit's accuracy.
 
@@ -205,8 +204,8 @@ modifies is the charge's own width and the high-frequency end of the spectrum, b
 
 ## Checks
 
-1. The radiation-reaction time. $\tau_{0}=e^{2}/(6\pi mc^{3})=4.640\times10^{19}$.
-2. The length. $c\tau_{0}=4.640\times10^{19}$, two thirds of $r_e=6.955\times10^{19}$.
+1. The radiation-reaction time. $\tau_{0}=e^{2}/(6\pi m)=4.640\times10^{19}$.
+2. The length. $\tau_{0}=4.640\times10^{19}$, two thirds of $r_e=6.955\times10^{19}$.
 3. The runaway. $a\propto e^{t/\tau_{0}}$ for $F=0$.
 4. The pre-acceleration. Of order $\tau_{0}$ before a switched-on force.
 5. The order. Third; three initial data; one unphysical branch.
@@ -232,7 +231,7 @@ regularisation parameter.
 | statement | value |
 |---|---|
 | $\tau_{0}$ | $4.640\times10^{19}$ |
-| $c\tau_{0}$ | $4.640\times10^{19}$ |
+| $\tau_{0}$ | $4.640\times10^{19}$ |
 | runaway | $e^{t/\tau_{0}}$ |
 | order | third |
 | cure | extended charge, radius $R$ |
@@ -246,7 +245,7 @@ lives below the theory's resolution is not cured by discretising the action.
 | symbol | meaning |
 |---|---|
 | $a_{\mu}$ | the four-acceleration |
-| $\tau_{0}$ | $e^{2}/(6\pi mc^{3})$, the radiation-reaction time |
+| $\tau_{0}$ | $e^{2}/(6\pi m)$, the radiation-reaction time |
 | $r_e$ | $6.955\times10^{19}$, the classical electron radius |
 | $F(\omega R)$ | the form factor of an extended charge |
 | $R$ | the charge's radius, the regularisation parameter |
