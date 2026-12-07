@@ -117,7 +117,9 @@ electromagnetic loop, and each is priced by the same pair. The process decides t
 does not decide which is larger.
 
 
-**The scale decides the pair.** A process whose strong loop is read at $1$ GeV and whose electromagnetic loop is
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The scale decides the pair.** A process whose strong loop is read at $3.27\times10^{-20}$ and whose electromagnetic loop is
 read at the electron mass carries a ratio near $100$, not $16.2$. A process at the $Z$ pole carries $16.2$. The pair
 of remainders is a function of the process's own scales, so "the strong sector spends the budget" is a statement
 about the electroweak-scale processes this corpus mostly discusses. At any scale where the strong coupling is above
@@ -148,7 +150,7 @@ remainders equal.
 **The counterfactual.** The budget would be electromagnetic if the strong coupling were the smaller. At the $Z$ mass
 it is not; at a scale far above the top it still is not, because asymptotic freedom makes $\alpha_s$ fall only
 logarithmically. There is no accessible scale at which $3.75\times10^{-2}$ becomes smaller than $2.32\times10^{-3}$
-except inside the strong sector's own far ultraviolet, where the expansion in $h/2\pi$ has long since been replaced
+except inside the strong sector's own far ultraviolet, where the expansion in $\frac{1}{2\pi}$ has long since been replaced
 by the expansion in $1/\alpha_s$.
 
 **The rule.** Quote the larger. A calculation that reports an electromagnetic error and omits the strong one has

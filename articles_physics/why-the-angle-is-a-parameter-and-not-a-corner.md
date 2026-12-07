@@ -54,7 +54,9 @@ count needs.
 
 ## The Solutions
 
-**The bound.** $\theta<10^{-10}$; the neutron's electric dipole moment is bounded at $10^{-26}\ e\ \mathrm{cm}$, and the
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The bound.** $\theta<10^{-10}$; the neutron's electric dipole moment is bounded at $8.4\times10^{4}$, and the
 angle's contribution is proportional to $\theta$.
 
 **The winding's numbers.** The topological charge is an integer; the angle multiplies it, so the vacuum's energy is
@@ -125,7 +127,7 @@ coordinate.
 ## Checks
 
 1. **The bound.** $\theta<10^{-10}$.
-2. **The dipole moment's bound.** $10^{-26}\ e\ \mathrm{cm}$, and the angle's contribution scales with $\theta$.
+2. **The dipole moment's bound.** $8.4\times10^{4}$, and the angle's contribution scales with $\theta$.
 3. **The periodicity.** The vacuum energy is periodic with period $2\pi$ in $\theta$.
 4. **The winding.** The topological charge is an integer, so the angle multiplies an integer.
 5. **The corner's other number.** $1/0.1179=8.48$.

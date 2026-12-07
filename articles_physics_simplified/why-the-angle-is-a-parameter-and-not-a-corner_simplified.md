@@ -34,8 +34,10 @@ A coefficient multiplying an integer labels the vacuum's sectors; it does not ru
 ### 4. Why it is not a corner
 Corners are limits of coordinates. $\theta\to0$ is a fine-tuning, since nothing in the density prefers zero.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ### 5. The bound
-$\theta<10^{-10}$ from the neutron's electric dipole moment, $10^{-26}\ e\ \mathrm{cm}$. The smallness is the strong CP problem.
+$\theta<10^{-10}$ from the neutron's electric dipole moment, $8.4\times10^{4}$. The smallness is the strong CP problem.
 
 ### 6. The periodicity
 The vacuum energy is periodic in $\theta$ with period $2\pi$, because the winding is an integer.

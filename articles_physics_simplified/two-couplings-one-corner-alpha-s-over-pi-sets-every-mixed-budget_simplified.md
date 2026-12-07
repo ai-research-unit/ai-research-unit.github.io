@@ -55,11 +55,13 @@ The table is the whole budget: three rows, two independent remainders, and a tot
 
 ### 5. Precision does not transfer
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 A decade of improvement in the electromagnetic term brings it to $2.32\times10^{-4}$ and the total to
 $3.754\times10^{-2}$: a $0.16\%$ change. The strong term is untouched because it is a different coupling at
 a different scale, and the limit of infinite electromagnetic precision is a budget that is entirely strong.
 Precision transfers only when the same loop carries both relics at the same scale; at the $Z$ the
-electromagnetic relic is $2.32\times10^{-3}$ and at $1$ GeV the strong one has grown to about $0.1$, so the
+electromagnetic relic is $2.32\times10^{-3}$ and at $3.27\times10^{-20}$ the strong one has grown to about $0.1$, so the
 ratio is a function of the scale rather than a constant of the pair.
 
 ### 6. The refusals
