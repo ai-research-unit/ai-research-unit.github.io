@@ -17,9 +17,11 @@ than for want of a symbol.
 
 **The answer.**
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
 \boxed{\;\frac{p^{4}/8m^{3}}{p^{2}/2m}=\frac{p^{2}}{4m^{2}}=\frac{v^{2}}{4}\ \text{with no coefficient from the layer};\qquad
-\text{at}\ 1\ \mathrm{eV},\ \frac{v^{2}}{4}=9.8\times10^{-7}\ \text{for the electron}.\;}
+\text{at}\ 3.2676\times10^{-29},\ \frac{v^{2}}{4}=9.8\times10^{-7}\ \text{for the electron}.\;}
 $$
 
 **The four parts.** (1) The corner is $v/c\to0$; the coordinate is the carrier's speed, and the speed is set by the
@@ -30,7 +32,7 @@ corpus supplies.
 
 **Standing.** The expansion is the one of [the Foldy–Wouthuysen
 article](../articles_physics/foldy-wouthuysen-without-a-field-the-four-terms-that-survive-and-the-three-that-do-not.html);
-the carriers are the twelve Dirac fields with the nine charged masses; $c=2.998\times10^{8}$ m/s is in the arena.
+the carriers are the twelve Dirac fields with the nine charged masses; $c=1$ in these units is in the arena.
 The QED comparison uses $p=Z\alpha m_ec$ for the hydrogen ground state, with $Z=1$ and $\alpha=7.297\times10^{-3}$.
 
 ## The Density and the Action from the Force
@@ -97,10 +99,10 @@ through the carrier rather than through the corner.
 
 The applications are the places where the formula is evaluated, and each evaluation borrows its number from outside.
 
-**The electron at one electronvolt.** $T=1$ eV, $mc^{2}=0.511$ MeV, so $v/c=1.98\times10^{-3}$ and
+**The electron at $3.2676\times10^{-29}$.** $T=3.2676\times10^{-29}$, $mc^{2}=1.6698\times10^{-23}$, so $v/c=1.98\times10^{-3}$ and
 $v^{2}/4=9.8\times10^{-7}$. The number is small and it is not the layer's.
 
-**The top at one electronvolt.** $mc^{2}=173$ GeV, so $v/c=3.40\times10^{-6}$ and $v^{2}/4=2.9\times10^{-12}$.
+**The top at $3.2676\times10^{-29}$.** $mc^{2}=5.653\times10^{-18}$, so $v/c=3.40\times10^{-6}$ and $v^{2}/4=2.9\times10^{-12}$.
 The same formula, a different process, a different number.
 
 **The atomic case.** A hydrogen electron has $v/c=\alpha=7.3\times10^{-3}$ and $v^{2}/4=1.3\times10^{-5}$. The
@@ -179,8 +181,8 @@ statement about a chosen solution and never about the layer.
 ## Checks
 
 1. The ratio. $(p^{4}/8m^{3})/(p^{2}/2m)=p^{2}/4m^{2}$, and $p=mv$ at leading order gives $v^{2}/4$.
-2. The electron at $1$ eV. $v/c=\sqrt{2(1)/(0.511\times10^{6})}=1.98\times10^{-3}$, so $v^{2}/4=9.8\times10^{-7}$.
-3. The top at $1$ eV. $v/c=\sqrt{2/(1.73\times10^{11})}=3.40\times10^{-6}$, so $v^{2}/4=2.9\times10^{-12}$.
+2. The electron at $3.2676\times10^{-29}$. $v/c=\sqrt{2(3.2676\times10^{-29})/(1.6698\times10^{-23})}=1.98\times10^{-3}$, so $v^{2}/4=9.8\times10^{-7}$.
+3. The top at $3.2676\times10^{-29}$. $v/c=\sqrt{2(3.2676\times10^{-29})/(5.653\times10^{-18})}=3.40\times10^{-6}$, so $v^{2}/4=2.9\times10^{-12}$.
 4. QED's value. $p=Z\alpha m$ gives $p^{2}/4m^{2}=(Z\alpha)^{2}/4=1.33\times10^{-5}$, of the order of the fine
    structure's $5.3\times10^{-5}$.
 5. The parameters. The ten are nine masses and $m_h$; $c$ is not among them, and $v$ is not a parameter at all.
@@ -205,7 +207,7 @@ a formula, and the formula is the whole of what it can print.
 | $p$ | the carrier's momentum, a property of the solution |
 | $m$ | the carrier mass, one of the nine |
 | $v$ | the carrier speed |
-| $c$ | $2.998\times10^{8}$ m/s, in the arena |
+| $c$ | $1$, in the arena |
 | $Z$ | the nuclear charge, absent here |
 | $\alpha$ | $7.297\times10^{-3}$, zero in the layer |
 | $\mathbf v$ | the guidance velocity, $\nabla S/m$ |

@@ -5,9 +5,11 @@
 
 **Claim.** The first term the non-relativistic corner deletes is $p^{4}/8m^{3}$, and its relative size is $p^{2}/4m^{2}=v^{2}/4$. The coefficient is fixed by the layer; the variable is not in the layer. QED printed $(Z\alpha)^{2}$ because a Coulomb problem supplied $Z$, but here there is no potential and the theory supplies only $c$, which is in the arena and none of the ten parameters. So the corner prints a formula and no value: the first budget in the corpus empty for want of a quantity rather than a symbol.
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 $$
 \boxed{\;\frac{p^{4}/8m^{3}}{p^{2}/2m}=\frac{p^{2}}{4m^{2}}=\frac{v^{2}}{4};\qquad
-\frac{v^{2}}{4}=9.8\times10^{-7}\ \text{for the electron at}\ 1\ \mathrm{eV}.\;}
+\frac{v^{2}}{4}=9.8\times10^{-7}\ \text{for the electron at}\ 3.2676\times10^{-29}.\;}
 $$
 
 ## The Load-Bearing Ideas
@@ -34,10 +36,10 @@ of the same order as the fine structure's $(Z\alpha)^{2}=5.3\times10^{-5}$. The 
 
 There is no force, so no binding energy sets $v$. The only candidates are boundary conditions — a beam energy, a box, a thermal bath — and each is a property of the apparatus. At fixed kinetic energy $v/c=\sqrt{2T/mc^{2}}$: the mass is the one theory-side input, and it enters through the carrier, not through the corner.
 
-| carrier at $1$ eV | $mc^{2}$ | $v/c$ | $v^{2}/4$ |
+| carrier at $3.2676\times10^{-29}$ | $mc^{2}$ | $v/c$ | $v^{2}/4$ |
 |---|---|---|---|
-| electron | $0.511$ MeV | $1.98\times10^{-3}$ | $9.8\times10^{-7}$ |
-| top | $173$ GeV | $3.40\times10^{-6}$ | $2.9\times10^{-12}$ |
+| electron | $1.6698\times10^{-23}$ | $1.98\times10^{-3}$ | $9.8\times10^{-7}$ |
+| top | $5.653\times10^{-18}$ | $3.40\times10^{-6}$ | $2.9\times10^{-12}$ |
 
 ### 4. Four kinds of budget
 
