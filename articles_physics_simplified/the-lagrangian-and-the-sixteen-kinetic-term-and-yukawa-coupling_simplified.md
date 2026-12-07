@@ -46,7 +46,9 @@ With $\Xi=\Xi_0+\delta\Xi$ and $\Xi_0=v_CD$, the Yukawa term becomes a mass term
 
 So a lepton and a down-type quark have masses in the ratio $3:1$, which is $m_e=3m_d$ **with no identification to make**: one coefficient multiplies all four lines and the ratio is the ratio of two diagonal entries of $D$. The one condition is a traceless condensate, which the potential supplies only for $\lambda_{5}=-\lambda_{1}$; otherwise the ratio is a one-parameter function of the trace. An earlier reading needed the lepton and the down quark to sit in the same copy of a doubled content; at $\mathbf4\oplus\bar{\mathbf4}$ there is no copy, so the prediction is forced.
 
-The number: with $m_d=8.33\times10^{-30}\ \mathrm{kg}$ and $m_e=9.109\times10^{-31}\ \mathrm{kg}$ at the scales where they are quoted (the conversion is $1\ \mathrm{MeV}=1.782\,661\,921\times10^{-30}\ \mathrm{kg}$),
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The number: with $m_d=1.5269\times10^{-22}$ and $m_e=1.6697\times10^{-23}$ at the scales where they are quoted,
 
 $$
 \frac{3m_d}{m_e}=\frac{3\times4.67}{0.511}=27.4,
@@ -58,7 +60,7 @@ so the model says $1$ and the world says $27.4$ — a refutation by a factor of 
 
 The eight numbers belong to the doubling: at $M_{\mathrm{VR}}$ the condensate's doublet index makes each structure $2\times2$ and the pair carries $16-8=8$.
 
-And the scale is not a prediction. $v_C=68\ \mathrm{TeV}$ comes from the matching $M_X=4g_4v_C$, the three Yukawa numbers are free, and the lightness of the observed fermions is an input the model reproduces by small entries and does not explain.
+And the scale is not a prediction. $v_C=2.2220\times10^{-15}$ comes from the matching $M_X=4g_4v_C$, the three Yukawa numbers are free, and the lightness of the observed fermions is an input the model reproduces by small entries and does not explain.
 
 ## Five-Sentence Summary
 
@@ -66,7 +68,7 @@ And the scale is not a prediction. $v_C=68\ \mathrm{TeV}$ comes from the matchin
 2. The Yukawa operator exists only as a trace, because $\bar{\mathbf4}\otimes(\mathbf{15}\oplus\mathbf1)\otimes\mathbf4$ has one singlet and $\bar{\mathbf4}\otimes\mathbf4\otimes\mathbf4$ has none.
 3. The matter carries one index, so the block is two complex coefficients, four real numbers and one axial rotation: three.
 4. The condensate's entries $(-3,1,1,1)$ give $3:1$ with no identification to make, so $m_e=3m_d$ is forced at the traceless point and wrong by $27.4$.
-5. The scale is not predicted: $v_C=68\ \mathrm{TeV}$ is matched, the three Yukawa numbers are free, and the lightness of fermions is an input.
+5. The scale is not predicted: $v_C=2.2220\times10^{-15}$ is matched, the three Yukawa numbers are free, and the lightness of fermions is an input.
 
 ## One-Sentence Version
 
