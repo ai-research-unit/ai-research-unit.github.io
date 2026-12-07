@@ -3,13 +3,15 @@
 ----> <a href="../articles_physics_simplified/wave-particle-duality-and-the-fourier-transform_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 The paradox is a change of basis mistaken for a change of object. A quantum object is said to behave sometimes as a wave and sometimes as a particle. The two descriptions are Fourier transforms of each other, and a Fourier transform is unitary. Nothing is created and nothing is destroyed when a state is written one way or the other, so there is nothing for an object to switch between. There is one object and two bases.
 
 This article is the general statement, and that is why it opens the free layer rather than sitting inside a quantum section. It contains no result about any particular particle. It states the property that the particle articles use, and it says where in the algebra the property comes from. It is filed above both quantum sections because its two cleanest instances sit on either side of the split: the Schrödinger equation is non-relativistic and the Klein–Gordon equation is not, and the transform treats them alike.
 
-What is standard. The position–momentum Fourier pair, the de Broglie identification $p=h\,\nu_{\Phi}$, the uncertainty relation as a bandwidth theorem, the plane wave and the delta function as the two extremes, and the diagonalisation of the derivative by the transform are textbook material and are flagged as such throughout. They are given in *Derivatives, Fields and Transforms*, which owns the transform and its symbol, and they are not re-derived here.
+What is standard. The position–momentum Fourier pair, the de Broglie identification $p=\nu_{\Phi}$, the uncertainty relation as a bandwidth theorem, the plane wave and the delta function as the two extremes, and the diagonalisation of the derivative by the transform are textbook material and are flagged as such throughout. They are given in *Derivatives, Fields and Transforms*, which owns the transform and its symbol, and they are not re-derived here.
 
 What is the algebra's. The textbook has two quadratic structures as well — the inner product on Hilbert space and the dispersion relation on momentum space. In the textbook the two live on different spaces and are related by Plancherel, which is the statement that the inner product of two states equals the inner product of their transforms; the textbook compares two spaces and never presents the inner product and the dispersion relation as two forms on one object. Here it does: both are defined on every element of $\mathbb{B}$, and both can be evaluated on the same element. That is what makes the comparison possible, and it is not idle: the first is positive definite on the state module while the second vanishes there identically, so the two arms cannot rest on one form. **That distinctness, on a single algebra, is the structural content the corpus adds**, and it is what makes the duality two readings of two forms rather than two readings of one.
 
@@ -93,7 +95,7 @@ $$
 \rho=\frac{i}{4\pi\nu_m}\left(\tilde\Xi^{*}\partial_{r'_t}\tilde\Xi-\tilde\Xi\,\partial_{r'_t}\tilde\Xi^{*}\right),
 $$
 
-and it is not positive definite: the positive- and negative-frequency branches carry $\pm\frac{hf_{\mathrm{frq}}}{m\,c^{2}}\lvert N\rvert^{2}$.
+and it is not positive definite: the positive- and negative-frequency branches carry $\pm\frac{f_{\mathrm{frq}}}{m\,c^{2}}\lvert N\rvert^{2}$.
 
 
 That equation is the particle statement. It says that a number is conserved: whatever leaves one region enters the next, and none is created. The number is the count of the thing the field describes, and the count is what a detector registers. Nothing in the equation refers to a wavelength, a phase or an interference pattern. The density is Hermitian and lies in $\mathbb{B}_{\Psi}$; the current is a real spatial vector and lies in $\mathbb{B}_{\Phi}$.
@@ -178,24 +180,24 @@ Numerical check, on periodic data so that the spectral derivatives are exact. On
 One substitution turns the quantum equation into the classical relation. In the corpus's form the equation is
 
 $$
-i\,\frac{h}{2\pi}\,c\partial_{r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi ,
+\frac{i}{2\pi}\,c\partial_{r'_t}\tilde\Xi=\tilde H_{\Psi}\tilde\Xi ,
 $$
 
-which with $r'_t=c\,t$ and $\frac{h}{2\pi}=m\,c/(2\pi\nu_m)$ reads $i \frac{h}{2\pi}\,\partial_{t}Ξ_{\mathrm{wfn}}=HΞ_{\mathrm{wfn}}$. For the scalar case with a constant potential,
+which with $r'_t=c\,t$ and $\frac{1}{2\pi}=m\,c/(2\pi\nu_m)$ reads $\frac{i}{2\pi}\,\partial_{t}Ξ_{\mathrm{wfn}}=HΞ_{\mathrm{wfn}}$. For the scalar case with a constant potential,
 
 $$
-i \frac{h}{2\pi}\,\partial_{t}Ξ_{\mathrm{wfn}}=-\frac{hc}{8\pi^{2}\nu_m}\vec\nabla_\Phi^{2}Ξ_{\mathrm{wfn}}+VΞ_{\mathrm{wfn}}
+\frac{i}{2\pi}\,\partial_{t}Ξ_{\mathrm{wfn}}=-\frac{c}{8\pi^{2}\nu_m}\vec\nabla_\Phi^{2}Ξ_{\mathrm{wfn}}+VΞ_{\mathrm{wfn}}
 \quad\longmapsto\quad
- hf_{\mathrm{frq}}=\frac{h^{2}\,\nu_{\Phi}^{2}}{2m}+V .
+ f_{\mathrm{frq}}=\frac{\nu_{\Phi}^{2}}{2m}+V .
 $$
 
-Divide by $\frac{h}{2\pi}$ and the quantum has disappeared from the equation. What is left is
+Divide by $\frac{1}{2\pi}$ and the quantum has disappeared from the equation. What is left is
 
 $$
 E=\frac{p^{2}}{2m}+V ,
 $$
 
-the classical energy–momentum relation, with $E=hf_{\mathrm{frq}}$ and $p=h\,\nu_{\Phi}$. One point of bookkeeping, because the corpus counts energy from a different zero: $\omega$ here is the non-relativistic frequency, measured from the rest energy. Written against $\nu_t^{\prime}=\frac{E}{h\,c}$, which includes the rest energy, the same symbol reads
+the classical energy–momentum relation, with $E=f_{\mathrm{frq}}$ and $p=\nu_{\Phi}$. One point of bookkeeping, because the corpus counts energy from a different zero: $\omega$ here is the non-relativistic frequency, measured from the rest energy. Written against $\nu_t^{\prime}=\frac{E}{c}$, which includes the rest energy, the same symbol reads
 
 $$
 \nu_t^{\prime}-\nu_m-\frac{\nu_{\Phi}^{2}}{2\nu_m}=0
@@ -227,7 +229,7 @@ $$
 
 and that is the whole of the dispersion theory of the free field. Nothing is expanded, nothing is truncated, and no limit is taken: the hyperbola is the level set, exactly, at every value of the wave number.
 
-Putting $E$, $\vec p$ and $m$ back gives the mass shell, and the only work is clearing $\frac{1}{4\pi^{2}}$ and $c^{2}$. With $\nu_t^{\prime}=\frac{E}{h\,c}$ and $\vec\nu_{\Phi}=\frac{\vec p}{h}$ the display becomes
+Putting $E$, $\vec p$ and $m$ back gives the mass shell, and the only work is clearing $\frac{1}{4\pi^{2}}$ and $c^{2}$. With $\nu_t^{\prime}=\frac{E}{c}$ and $\vec\nu_{\Phi}=\vec p$ the display becomes
 
 $$
 \frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}
@@ -235,9 +237,9 @@ $$
 E^{2}-\lvert\vec p\rvert^{2}c^{2}=m^{2}c^{4}.
 $$
 
-The same triangle is obtained from the other side, and the two derivations share no step. *The Three Wavenumbers of a Particle* divides the four-momentum by $h$, $\tilde\Upsilon_{\Phi}=\frac{\tilde P_{\Phi}}{h}$, and reads the three numbers off the quotient: the coordinates are $\frac{E}{h\,c}$ and $\frac{\vec p}{h}$, and the third is the value the element's norm must take, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$. That is the particle arm computing the norm, and it lands on the same hyperbola the wave arm fixes. The two derivations meet because they are the two arms of one identity, and the meeting is what this article is about.
+The same triangle is obtained from the other side, and the two derivations share no step. *The Three Wavenumbers of a Particle* divides the four-momentum by $h$, $\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}$, and reads the three numbers off the quotient: the coordinates are $\frac{E}{c}$ and $\vec p$, and the third is the value the element's norm must take, $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_m^{2}$. That is the particle arm computing the norm, and it lands on the same hyperbola the wave arm fixes. The two derivations meet because they are the two arms of one identity, and the meeting is what this article is about.
 
-The three numbers are the same kind of number, which is the point of writing them as one element. $\nu_t^{\prime}$, $\lvert\vec\nu_{\Phi}\rvert$ and $\nu_m$ are all inverse lengths, all coordinates or coefficients of one element of $\mathbb{B}$, and the mass shell is the statement that the first two form a right triangle with the third. Putting $h$ and $c$ back rescales the coordinates — $\nu_t^{\prime}$ becomes $\frac{E}{h\,c}$, $\lvert\vec\nu_{\Phi}\rvert$ becomes $\frac{\lvert\vec p\rvert}{h}$ — and leaves the form $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_t^{\prime\,2}+\nu_{\Phi}^{2}$ exactly as it was. A reader who expects the structure to change with the units will look for it in the wrong place.
+The three numbers are the same kind of number, which is the point of writing them as one element. $\nu_t^{\prime}$, $\lvert\vec\nu_{\Phi}\rvert$ and $\nu_m$ are all inverse lengths, all coordinates or coefficients of one element of $\mathbb{B}$, and the mass shell is the statement that the first two form a right triangle with the third. Putting $c$ back rescales the time coordinate — $\nu_t^{\prime}$ becomes $\frac{E}{c}$ and $\lvert\vec\nu_{\Phi}\rvert$ is $\lvert\vec p\rvert$ — and leaves the form $\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=-\nu_t^{\prime\,2}+\nu_{\Phi}^{2}$ exactly as it was. A reader who expects the structure to change with the units will look for it in the wrong place.
 
 ## Where the Transcription Stops
 
@@ -273,7 +275,7 @@ That asymmetry is the point of this article. The wave equation degrades: droppin
 
 So the non-quantum limit obtains particle conservation a second time, by a different route. One route is the flow of the exact continuity equation, which the limit does not touch. The other is the ray picture, in which trajectories are the characteristics of that flow. The article records that a trajectory is a single characteristic of the flow rather than the flow itself, which is the same statement: the count survives the limit and the phase does not.
 
-The numbers are the article's own. For the electron at $\beta=0.01$ the mass wave number is $\nu_m=4.121484\times10^{11}\ \mathrm{m^{-1}}$ and the momentum wave number is $\nu_{\Phi}=4.121845\times10^{9}\ \mathrm{m^{-1}}$, so at $L=1\times10^{-9}\ \mathrm{m}$ the parameter is $\epsilon=3.86\times10^{-2}$. The Gaussian ratio agrees with a fourth-order difference of the quantum term at one hundred values to $1.4\times10^{-6}$, so the term that is dropped is measured rather than asserted.
+The numbers are the article's own. For the electron at $\beta=0.01$ the mass wave number is $\nu_m=1.670\times10^{-23}$ and the momentum wave number is $\nu_{\Phi}=1.670\times10^{-25}$, so at $L=2.468\times10^{25}$ the parameter is $\epsilon=3.86\times10^{-2}$. The Gaussian ratio agrees with a fourth-order difference of the quantum term at one hundred values to $1.4\times10^{-6}$, so the term that is dropped is measured rather than asserted.
 
 One caution, because the two words are not synonyms, and the corpus is careful about it. The non-quantum article states the two removals as one: the limit takes a wave to its rays *and the second partition with it*, so the removal belongs to the propagation rather than to the description. *The Quantum–Classical Divide in the Biquaternion Framework* supplies the count that the removal matches — two projective measurements for the quantum case, one measurement plus one $*$-unitary filtering for the classical one — and it says nothing about wavelengths. This article does not derive either statement from the other, and it does not need to, because the two are separate. One distinction is worth making explicit here: the identity is exact on both sides of the limit, and the physical realisation is not. The transform relation between the two forms holds whatever the state, before and after the limit, because it is an algebraic identity and no limit touches it. What the limit changes is which arm a state occupies: a ray sits on the particle arm with no wave arm in reach. So the exactness claimed throughout this article is the exactness of the identity, and it should not be read as the claim that a classical ray still carries both arms.
 
@@ -329,7 +331,7 @@ The density carries as many derivatives as the equation has time derivatives, mi
 
 The transform is the switch between them. It turns the divergence into the dot product $\omega\tilde\rho-2\pi\vec\nu_{\Phi}\cdot\tilde{\vec J}=0$, verified to $4.4\times10^{-17}$, and it turns the operator into the number $-4\pi^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}-4\pi^{2}\nu_m^{2}$, verified to $1.0\times10^{-13}$ on the massless cone and exactly on the commensurate modes $3,4,5$.
 
-The Schrödinger case is the elementary instance, and the one exception. One substitution gives $E=p^{2}/(2m)+V$ from $i \frac{h}{2\pi}\partial_{t}Ξ_{\mathrm{wfn}}=HΞ_{\mathrm{wfn}}$, with the operator identity closing at $4.1\times10^{-14}$ and the group velocity read off a packet centroid to $6.3\times10^{-12}$. Its symbol is affine rather than quadratic, so here the wave arm is a level set of an affine function and reading it as a mass shell costs a quartic correction.
+The Schrödinger case is the elementary instance, and the one exception. One substitution gives $E=p^{2}/(2m)+V$ from $\frac{i}{2\pi}\partial_{t}Ξ_{\mathrm{wfn}}=HΞ_{\mathrm{wfn}}$, with the operator identity closing at $4.1\times10^{-14}$ and the group velocity read off a packet centroid to $6.3\times10^{-12}$. Its symbol is affine rather than quadratic, so here the wave arm is a level set of an affine function and reading it as a mass shell costs a quartic correction.
 
 The transcription is algebraic exactly when the coefficients are constant. Constancy, not centrality, is the boundary: a constant non-central potential passes through and merely translates the shell, a varying coefficient gives a convolution and no multiplier, and a periodic one gives a finite matrix.
 
@@ -362,9 +364,9 @@ The checks, in one place. Each residual below verifies one claim, and the claim 
 | $ (\tilde\nabla_\Phi)^{\natural} $ | its conjugate, whose product with it is $\Box_\Phi$ |
 | $ \Box_\Phi $ | the d'Alembertian in the material coordinates |
 | $ \tilde\Upsilon_{\Phi} $ | the wave-number element $i \nu_t^{\prime}e_{t}+\vec\nu_{\Phi}$ |
-| $ \nu_t^{\prime} $ | energy wave number, $\frac{E}{h\,c}=\omega/(2\pi c)$ |
+| $ \nu_t^{\prime} $ | energy wave number, $\frac{E}{c}=\omega/(2\pi c)$ |
 | $ \omega $ | angular frequency, the transform variable conjugate to $t$ |
-| $ \vec\nu_{\Phi} $ | momentum wave number, $\frac{\vec p}{h}$ |
+| $ \vec\nu_{\Phi} $ | momentum wave number, $\vec p$ |
 | $ \nu_{\Phi} $ | its modulus |
 | $ \nu_m $ | mass wave number, $\nu_m$ |
 | $ \tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural} $ | the quaternion norm of the wave number, $ -\nu_t^{\prime\,2}+\nu_{\Phi}^{2} $, and $ -\nu_m^{2} $ on shell; the symbol of the d'Alembertian |

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-mass-content-above-m-c-fifteen-zeros-by-theorem-two-by-choice-and-two-masses-by-parameter.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** Of the phase's three sectors the fifteen connections are massless by theorem, the eight Weyl fields are massless by choice, and the sixteen-component scalar carries two masses by parameter — three verdicts of three different kinds, and the difference of kinds matters more than the numbers.
 
 | sector | count | spin | mass | why |
@@ -67,23 +69,23 @@ Two numbers reduce to one scale and one ratio, no field redefinition removes $\r
 No article of the corpus computes the two masses and this one does not either; what can be done is arithmetic on the one scale the phase has, bounded from below. The bound: $K_L\to\mu e$ requires
 
 $$
-M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV},
+M_{\mathrm{VR}}\gtrsim8.17\times10^{-15},
 $$
 
-one-sided — a lower bound and never an upper one. The assumption: take $m_1\simeq M_{\mathrm{VR}}/c^2$, since a scalar much lighter would itself be a tuning the corpus does not make — an Occam reading and not a result. The arithmetic:
+one-sided — a lower bound and never an upper one. The assumption: take $m_1\simeq M_{\mathrm{VR}}$, since a scalar much lighter would itself be a tuning the corpus does not make — an Occam reading and not a result. The arithmetic:
 
 $$
-m_1\simeq\frac{250\ \mathrm{TeV}}{c^2}=4.5\times10^{-22}\ \mathrm{kg},
+m_1\simeq8.17\times10^{-15},
 $$
 
-which is $2.7\times10^5$ proton masses, $4.9\times10^8$ electron masses and $1.4\times10^3$ times the heaviest quark; the third ratio is the one that decides whether any experiment can see it. Its wave number is $\nu_{m_1}=m_1c/h=2.0\times10^{20}\ \mathrm{m^{-1}}$, so its Compton wavelength is $\lambda_{m_1}=5.0\times10^{-21}\ \mathrm{m}$ — four orders below a proton radius, so a particle whose own wavelength is smaller than any hadron is not a constituent of anything the colliders have built, and no resonance at that scale has been seen.
+which is $2.7\times10^5$ proton masses, $4.9\times10^8$ electron masses and $1.4\times10^3$ times the heaviest quark; the third ratio is the one that decides whether any experiment can see it. Its wave number is $\nu_{m_1}=m_1=8.17\times10^{-15}$, so its Compton wavelength is $\lambda_{m_1}=1.224\times10^{14}$ — four orders below a proton radius, so a particle whose own wavelength is smaller than any hadron is not a constituent of anything the colliders have built, and no resonance at that scale has been seen.
 
 Three caveats, each the reason the estimate is not a prediction: the scale is a bound, and a larger $M_{\mathrm{VR}}$ scales $m_1$ up in proportion, so the numbers above are the smallest the reading allows; the scalar may be lighter, since nothing forbids $m_1\ll M_{\mathrm{VR}}/c^2$ and the corpus simply does not make the tuning; and the second mass is the first times $\sqrt{1+4\rho}$, so if $\rho$ is of order one the table describes both, while if $\rho\gg1$ the singlet is heavier by the square root of $\rho$.
 
 ### 6. What the article does not say
 
-- It does not say the model predicts a mass: the two constants are free and every number above is arithmetic on a lower bound; a reader who quotes $4.5\times10^{-22}\ \mathrm{kg}$ as the model's scalar mass has quoted the bound, and the bound is one-sided.
-- It does not say the scalar is observable: the phase exists above a scale no collider reaches, the content has no hadronic structure, and no collider built or planned carries the energy to pair-produce a $4.5\times10^{-22}\ \mathrm{kg}$ state.
+- It does not say the model predicts a mass: the two constants are free and every number above is arithmetic on a lower bound; a reader who quotes $8.17\times10^{-15}$ as the model's scalar mass has quoted the bound, and the bound is one-sided.
+- It does not say the scalar is observable: the phase exists above a scale no collider reaches, the content has no hadronic structure, and no collider built or planned carries the energy to pair-produce a $8.17\times10^{-15}$ state.
 - It does not say the sixteen decay: the corpus declares the potential even under $\Xi\to-\Xi$, which removes the three cubic monomials and the fifth quartic, so no vertex carries an odd number of scalars — the scalars of this phase do not decay into one another, a statement about the declared potential and not a computed lifetime.
 - And it does not say the masses are natural: nothing protects $\mu_\Xi$ from corrections at the scale of the theory, the corpus claims no solution, and this article invents none.
 
@@ -95,11 +97,11 @@ Every statement holds at $E>M_{\mathrm{VR}}$, where the group is $\mathrm{SU}(4)
 2. The fifteen are massless by theorem, since the shift in the gauge transformation contributes a term linear in $A_{\imath}$ that no quadratic can cancel, and the degeneracy at zero is exact because the symmetry protects all fifteen at once.
 3. The sixteen are massless by choice: $\mathbf{4}\otimes\bar{\mathbf{4}}$ contains a singlet, so an invariant mass with two physical values exists, and it is set to zero — as is the Yukawa contribution, the vacuum being zero — with vector-like content the reason no symmetry forbids it.
 4. The scalar has exactly two quadratic invariants, giving the traceless fifteen a mass squared $\mu_\Xi$ and the trace field $\tau$ a mass squared $\mu_\Xi+4\mu_s$, with $m_2=m_1\sqrt{1+4\rho}$ and $m_2>m_1$ a theorem because $\mu_s>0$.
-5. Reading $m_1$ at the bound $M_{\mathrm{VR}}\gtrsim250\ \mathrm{TeV}$ gives $4.5\times10^{-22}\ \mathrm{kg}$ and a Compton wavelength $5.0\times10^{-21}\ \mathrm{m}$, an estimate of a bound and not a prediction, with the scalars neither observable at any collider nor able to decay into one another.
+5. Reading $m_1$ at the bound $M_{\mathrm{VR}}\gtrsim8.17\times10^{-15}$ gives $8.17\times10^{-15}$ and a Compton wavelength $1.224\times10^{14}$, an estimate of a bound and not a prediction, with the scalars neither observable at any collider nor able to decay into one another.
 
 ## One-Sentence Version
 
-Fifteen zeros by gauge theorem, two zeros by explicit choice and two masses by free parameter sum the phase's mass content, with the only printed number, $4.5\times10^{-22}\ \mathrm{kg}$, being arithmetic on a one-sided bound and not a prediction.
+Fifteen zeros by gauge theorem, two zeros by explicit choice and two masses by free parameter sum the phase's mass content, with the only printed number, $8.17\times10^{-15}$, being arithmetic on a one-sided bound and not a prediction.
 
 ## What This Simplification Omits
 

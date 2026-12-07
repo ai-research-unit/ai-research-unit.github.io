@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/two-ratios-that-are-not-one-the-wavelength-ratio-of-the-photon-and-the-compton-wavelength-of-the-electron.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The short-wavelength corner's parameter is $\varepsilon=\lambda_\gamma/L$, the photon's wavelength over the potential's scale, and it vanishes. The electron's ratio over the same scale is $\lambda_{m_e}/(2\pi L)=Z\alpha=7.3\times10^{-3}$, which does not vanish and is the coefficient of the eikonal's remainder; and $\lambda_\gamma/\lambda_{m_e}=E_\gamma/m_ec^{2}$ is a third ratio, which is the photon's softness.
 
 $$
@@ -36,17 +38,17 @@ The identity is $\alpha=\lambda_{m_e}/(2\pi a_0)$ read backwards: it is exact be
 $$
 \frac{\lambda_\gamma}{\lambda_{m_e}}=\frac{E_\gamma}{m_ec^{2}},
 \qquad
-\lambda_{m_e}=2.426\times10^{-12}\ \mathrm{m}.
+\lambda_{m_e}=5.989\times10^{22}.
 $$
 
-A $1$ keV photon has $\lambda_\gamma=1.24\times10^{-9}$ m and ratio $2\times10^{-3}$; a $1$ MeV photon has $1.24\times10^{-12}$ m and ratio $2$; a $1$ GeV photon has ratio $2\times10^{3}$.
+A photon of energy $3.268\times10^{-26}$ has $\lambda_\gamma=3.061\times10^{25}$ and ratio $2\times10^{-3}$; a photon of energy $3.268\times10^{-23}$ has $3.061\times10^{22}$ and ratio $2$; a photon of energy $3.268\times10^{-20}$ has ratio $2\times10^{3}$.
 
 ### 4. Why they are not one
 
 | target | eikonal needs | $E_\gamma$ | Compton ratio |
 |---|---|---|---|
-| atom, $a_0=5.3\times10^{-11}$ m | $\lambda_\gamma\ll a_0$ | $\gtrsim$ keV | $2\times10^{-3}$ |
-| nucleus, $L\sim5\times10^{-15}$ m | $\lambda_\gamma\ll L$ | $\gg250$ MeV | $\gtrsim500$ |
+| atom, $a_0=1.308\times10^{24}$ | $\lambda_\gamma\ll a_0$ | $\gtrsim3.268\times10^{-26}$ | $2\times10^{-3}$ |
+| nucleus, $L\sim1.234\times10^{20}$ | $\lambda_\gamma\ll L$ | $\gg8.169\times10^{-21}$ | $\gtrsim500$ |
 
 For a nuclear target the eikonal is reached only at energies where the Compton ratio is in the hundreds; the two ratios vanish in different limits, and the corner is the first.
 
@@ -64,10 +66,10 @@ The density supplies three lengths at different links: the field's wavelength (t
 
 ## The Two Ratios
 
-| carrier | ratio | value in a $1$ cm field |
+| carrier | ratio | value in a $2.468\times10^{32}$ field |
 |---|---|---|
 | photon, optical | $\lambda/(2\pi L)$ | $3.8\times10^{-5}$ |
-| electron, $1$ GeV | $\lambda_{m_e}/(2\pi L)\,c/(\gamma v)$ | $5.4\times10^{-17}$ |
+| electron, $3.268\times10^{-20}$ | $\lambda_{m_e}/(2\pi L)\,c/(\gamma v)$ | $5.4\times10^{-17}$ |
 
 The two are never equal for a massive carrier: equality needs $\gamma v=c$, which the mass forbids. The ratio of the two ratios is the carrier's $\gamma$ in units of the mass.
 

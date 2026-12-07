@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/wave-particle-duality-and-the-fourier-transform.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The paradox is a change of basis mistaken for a change of object: the wave and particle descriptions are Fourier transforms of each other, the transform is unitary, and the duality is the statement that one form of the algebra gives a conserved count in space and time while the other gives a fixed surface in wave-number space.
 
 **Symbols:** $\tilde\nabla_\Phi$ the biquaternion gradient; $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}$ the d'Alembertian; $\tilde\Upsilon_\Phi=i\nu_t^{\prime}e_t+\vec\nu_\Phi$ the wave-number element, with $\nu_t^{\prime}$ the time wave number, $\vec\nu_\Phi$ the spatial wave number and $\nu_m$ the mass wave number, all inverse lengths; $\natural$ the quaternion conjugate; $\mathrm{Sc}$ the scalar part; $\rho$ and $\vec J$ the density and current; $\omega$ the angular frequency; $\tilde\Xi$ the state; $\theta_{\mathrm{pwt}}$, $\theta_{\mathrm{rst}}$, $\theta_{\mathrm{pha}}$ the plane-wave, rest and phase angles; $\epsilon$ the degradation parameter; $L$ a length.
@@ -46,11 +48,11 @@ Neither image is an equation for the state alone, because the transform of $\rho
 
 ### 4. The Schrödinger case, and the one place the wave arm is not a level set
 
-With $\frac{h}{2\pi}=mc/(2\pi\nu_m)$ and $r'_t=ct$, the corpus's $i\frac{h}{2\pi}c\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ becomes, for a constant potential, $i\frac{h}{2\pi}\partial_t\Xi_{\mathrm{wfn}}=-\frac{hc}{8\pi^2\nu_m}\vec\nabla_\Phi^2\Xi_{\mathrm{wfn}}+V\Xi_{\mathrm{wfn}}\mapsto hf_{\mathrm{frq}}=\frac{h^2\nu_\Phi^2}{2m}+V$, and dividing by $\frac{h}{2\pi}$ leaves $E=p^2/(2m)+V$ with $E=hf_{\mathrm{frq}}$ and $p=h\nu_\Phi$.
+With $\frac{1}{2\pi}=mc/(2\pi\nu_m)$ and $r'_t=ct$, the corpus's $\frac{i}{2\pi}c\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ becomes, for a constant potential, $\frac{i}{2\pi}\partial_t\Xi_{\mathrm{wfn}}=-\frac{c}{8\pi^2\nu_m}\vec\nabla_\Phi^2\Xi_{\mathrm{wfn}}+V\Xi_{\mathrm{wfn}}\mapsto f_{\mathrm{frq}}=\frac{\nu_\Phi^2}{2m}+V$, and dividing by $\frac{1}{2\pi}$ leaves $E=p^2/(2m)+V$ with $E=f_{\mathrm{frq}}$ and $p=\nu_\Phi$.
 
 The bookkeeping: the corpus counts energy from the rest energy, so $\nu_t^{\prime}-\nu_m-\frac{\nu_\Phi^2}{2\nu_m}=0\iff E-mc^2=\frac{p^2}{2m}+V$, obtained by dividing the rest clock out with $e^{i\theta_{\mathrm{pha}}}=e^{-i\theta_{\mathrm{rst}}}\chi$ and $\theta_{\mathrm{rst}}=2\pi\nu_mr'_t$.
 
-This is the one place where the wave arm is not a level set of a norm: the symbol is affine — one term linear in $\nu_t^{\prime}$ beside a term quadratic in $\nu_\Phi$ — while every quaternion norm is homogeneous of degree two in all four slots. The relation is true of a classical particle, a plane wave and every mode of the quantum field; what distinguishes the quantum case is not the relation but what it constrains. The relativistic case is the same move with a different symbol: $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi=0$ gives $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2\iff\nu_t^{\prime2}-\nu_\Phi^2=\nu_m^2$, and with $\nu_t^{\prime}=\frac{E}{hc}$ and $\vec\nu_\Phi=\frac{\vec p}{h}$ this is $\frac{E^2}{c^2}-|\vec p|^2=m^2c^2$, nothing expanded and no limit taken.
+This is the one place where the wave arm is not a level set of a norm: the symbol is affine — one term linear in $\nu_t^{\prime}$ beside a term quadratic in $\nu_\Phi$ — while every quaternion norm is homogeneous of degree two in all four slots. The relation is true of a classical particle, a plane wave and every mode of the quantum field; what distinguishes the quantum case is not the relation but what it constrains. The relativistic case is the same move with a different symbol: $(\Box_\Phi-4\pi^2\nu_m^2)\tilde\Xi=0$ gives $\tilde\Upsilon_\Phi\tilde\Upsilon_\Phi^{\natural}=-\nu_m^2\iff\nu_t^{\prime2}-\nu_\Phi^2=\nu_m^2$, and with $\nu_t^{\prime}=\frac{E}{c}$ and $\vec\nu_\Phi=\vec p$ this is $\frac{E^2}{c^2}-|\vec p|^2=m^2c^2$, nothing expanded and no limit taken.
 
 ### 5. Where the transcription stops, and the accuracy it reaches
 
@@ -72,7 +74,7 @@ The accuracy: the arithmetic closes at $4.4\times10^{-17}$ and the operator iden
 
 With the state written as amplitude and phase, dropping the quantum potential $Q$ turns a second-order equation into a first-order one, and the parameter measuring the degradation is $\epsilon=1/(2\pi\nu_\Phi L)$, while the conservation law does not degrade at all — it was not an approximation of the wave description but the element description, which does not depend on the phase.
 
-For the electron at $\beta=0.01$, $\nu_m=4.121484\times10^{11}\ \mathrm{m^{-1}}$ and $\nu_\Phi=4.121845\times10^{9}\ \mathrm{m^{-1}}$, so at $L=1\times10^{-9}$ m the parameter is $\epsilon=3.86\times10^{-2}$; the Gaussian ratio agrees with a fourth-order difference of the quantum term at one hundred values to $1.4\times10^{-6}$, so the term that is dropped is measured rather than asserted.
+For the electron at $\beta=0.01$, $\nu_m=1.670\times10^{-23}$ and $\nu_\Phi=1.670\times10^{-25}$, so at $L=2.468\times10^{25}$ the parameter is $\epsilon=3.86\times10^{-2}$; the Gaussian ratio agrees with a fourth-order difference of the quantum term at one hundred values to $1.4\times10^{-6}$, so the term that is dropped is measured rather than asserted.
 
 The count survives the limit and the phase does not; a trajectory is a single characteristic of the flow, not the flow itself.
 

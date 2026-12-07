@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** For a classical magnetic moment tied to an angular momentum, $\vec\mu=\gamma\vec S$, the torque equation becomes the Larmor equation $d\vec\mu/dr_t'=\frac{\gamma}{c}\vec\mu\times\vec B=\frac{1}{2c}[\vec\mu,\vec\omega_G]$ with $\vec\omega_G=\gamma\vec B$, and its solution is the rotor conjugation $\vec\mu(r_t')=\tilde u_L\vec\mu(0)\tilde u_L^{*}$ — the same rotor the quantum treatment uses.
 
 **Symbols:** $\vec\mu$ the magnetic moment, a pure real quaternion; $\vec j$ the current density, $\vec r$ position, $I$ current, $\vec A$ vector area; $\vec B$ the magnetic field, $B$ its magnitude, $\vec u_B=\vec B/B$; $\vec S$ angular momentum, $\gamma$ the gyromagnetic ratio, $g$ the gyromagnetic factor, $ϙ$ the charge, $m$ the mass; $r_t'=ct$ the material time, $c$ light speed; $E$ energy, $\vec\tau$ torque; $\vec\omega_L=-\gamma\vec B$ the Larmor angular velocity, $\omega_L=\lvert\gamma\rvert B$; $\vec\omega_G=\gamma\vec B$ the Larmor generator; $\tilde u_L$ the Larmor rotor; $\vec\Omega$ a frame's angular velocity; $\theta_{\mathrm{mgn}}$ the angle between moment and field; $\mu_B$ the Bohr magneton; $\nu_{m_e}$ the electron mass wave number.
@@ -27,7 +29,7 @@ In a frame rotating at $\vec\Omega$, $d\vec\mu/dr_t'=\frac{1}{2c}[\vec\Omega,\ve
 
 ### 5. The gyromagnetic ratio and the two values of $g$
 
-$\vec\mu=\gamma\vec S$ with $\gamma=g\frac{ϙ}{2m}$; a purely orbital or convective current gives $\gamma=\frac{ϙ}{2m}$, that is $g=1$, while an intrinsic moment gives $\gamma=\frac{ϙ}{m}$, that is $g=2$ — and for the electron the magnitude per unit spin is the Bohr magneton $\mu_B=\frac{ec/\nu_{m_e}}{2}=5.7884\times10^{-5}\ \mathrm{eV\,T^{-1}}$, with $1/(2\pi\nu_{m_e})=\frac{h}{2\pi m_ec}$ the electron mass length. For a rigid rotor with proportional charge and mass densities the moment and angular momentum are related by the ratio of the two inertia tensors, $\vec\mu=(ϙ/2m)\vec L$. The quantum treatment agrees because it is the same rotor: the classical moment lives in $\mathbb{B}_H$ as a real pure quaternion rotated by $\tilde u_L$, and the angle there is the scalar part of $\tilde H_\Psi$ times the interval over $\frac{h}{2\pi}c$ — the generator anti-Hermitian, its scalar part purely imaginary, so the angle is real.
+$\vec\mu=\gamma\vec S$ with $\gamma=g\frac{ϙ}{2m}$; a purely orbital or convective current gives $\gamma=\frac{ϙ}{2m}$, that is $g=1$, while an intrinsic moment gives $\gamma=\frac{ϙ}{m}$, that is $g=2$ — and for the electron the magnitude per unit spin is the Bohr magneton $\mu_B=\frac{ec/\nu_{m_e}}{2}=1.624\times10^{20}$, with $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_ec}$ the electron mass length. For a rigid rotor with proportional charge and mass densities the moment and angular momentum are related by the ratio of the two inertia tensors, $\vec\mu=(ϙ/2m)\vec L$. The quantum treatment agrees because it is the same rotor: the classical moment lives in $\mathbb{B}_H$ as a real pure quaternion rotated by $\tilde u_L$, and the angle there is the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}c$ — the generator anti-Hermitian, its scalar part purely imaginary, so the angle is real.
 
 ### 6. Why the intrinsic value is two: a ratio of two weights
 
@@ -37,15 +39,15 @@ $$\frac{\mu}{L}=\frac{ϙ}{2m}\cdot\frac{w_{\mathrm{U}(1)}}{w_{\mathrm{rot}}},$$
 
 so the orbital case ($1/1$) gives $g=1$ and the intrinsic case ($1/\tfrac12$) gives $g=2$: **one formula, both values, no dynamics in either.**
 
-**The same half twice.** The generator on the two-dimensional module is the half-unit $g_\imath=-\tfrac12\vec e_\imath$, so the coefficient is $\theta/2$ against a rotation angle $\theta$; multiplying by the sector-exchanging $i$ gives $\tilde S_{\Psi,k}=\frac{h}{4\pi}i\vec e_\imath$ with eigenvalues $\pm\frac{h}{4\pi}$ — which is why the intrinsic angular momentum comes in units of $\frac{h}{4\pi}$ and not $\frac{h}{2\pi}$.
+**The same half twice.** The generator on the two-dimensional module is the half-unit $g_\imath=-\tfrac12\vec e_\imath$, so the coefficient is $\theta/2$ against a rotation angle $\theta$; multiplying by the sector-exchanging $i$ gives $\tilde S_{\Psi,k}=\frac{1}{4\pi}i\vec e_\imath$ with eigenvalues $\pm\frac{1}{4\pi}$ — which is why the intrinsic angular momentum comes in units of $\frac{1}{4\pi}$ and not $\frac{1}{2\pi}$.
 
 **The honest negative result.** $g=2$ *is* attainably convective: a body with charge on the equator ($\mathcal M_{zz}=ϙa^2$) and mass $\tfrac58$ uniformly through the sphere with $\tfrac38$ on a thin shell has $I_{zz}=\tfrac12 ma^2$, exactly the condition. So the weight argument does not *forbid* a convective $2$; it distinguishes the intrinsic two from an engineered one — without it, an intrinsic $g=2$ could be blamed on an inertia tensor.
 
-**Ratio, not scale.** The algebra fixes $\mu/S$ and hence $g$; it does not fix the scale, which needs $\frac{h}{2\pi}$ and the mass. $\mu_B$ is imported normalisation.
+**Ratio, not scale.** The algebra fixes $\mu/S$ and hence $g$; it does not fix the scale, which needs $\frac{1}{2\pi}$ and the mass. $\mu_B$ is imported normalisation.
 
 ## What the Article Does Not Claim
 
-It does not claim the theorem extends to a medium with several gyromagnetic ratios: the rest frame is not shared. It does not claim the theorem changes the moment: it is a statement about the frame, and the moment's magnitude is invariant. It does not claim $g=2$ for a *generic* orbital current: that gives $g=1$; it does claim that a specially engineered distribution can also give $2$, so the weight argument is used to distinguish the intrinsic value and not to forbid the convective one. It does not claim a quantum derivation: the moment and precession are classical and non-quantum throughout, and the agreement with the quantum treatment is an agreement of the same rotor, not a quantisation. It does not claim the moment's magnitude from the classical algebra: $\mu_B$ is the quoted measured value, and its derivation needs the $h/2\pi$ the band lacks.
+It does not claim the theorem extends to a medium with several gyromagnetic ratios: the rest frame is not shared. It does not claim the theorem changes the moment: it is a statement about the frame, and the moment's magnitude is invariant. It does not claim $g=2$ for a *generic* orbital current: that gives $g=1$; it does claim that a specially engineered distribution can also give $2$, so the weight argument is used to distinguish the intrinsic value and not to forbid the convective one. It does not claim a quantum derivation: the moment and precession are classical and non-quantum throughout, and the agreement with the quantum treatment is an agreement of the same rotor, not a quantisation. It does not claim the moment's magnitude from the classical algebra: $\mu_B$ is the quoted measured value, and its derivation needs the $1/(2\pi)$ the band lacks.
 
 ## Five-Sentence Summary
 
@@ -53,7 +55,7 @@ It does not claim the theorem extends to a medium with several gyromagnetic rati
 2. The torque equation becomes the Larmor equation, whose commutator form is an inner derivation generated by $\vec\omega_G=\gamma\vec B$.
 3. The solution is a rotor conjugation whose rotor sweeps half the angle the moment turns, the double-cover half-angle.
 4. The Larmor theorem says a frame rotating at $\vec\omega_L=-\gamma\vec B$ sees the moment at rest, exactly for one $\gamma$ only.
-5. The gyromagnetic ratio gives $g=1$ for orbital and $g=2$ for intrinsic moments, with $\mu_B=5.7884\times10^{-5}\ \mathrm{eV\,T^{-1}}$ for the electron.
+5. The gyromagnetic ratio gives $g=1$ for orbital and $g=2$ for intrinsic moments, with $\mu_B=1.624\times10^{20}$ for the electron.
 
 ## One-Sentence Version
 
@@ -63,4 +65,4 @@ A classical magnetic moment's precession is a rotor conjugation solving the Larm
 
 - The moment-of-a-current-distribution details and the rigid-rotor and spin subsections; the explicit rotor algebra derivation; the notation table and further reading; the summary's itemised restatement.
 
-Kept: the claim; the symbol list; the moment definition; the energy and torque from one product; the conservation statements; the Larmor equation, commutator form and direct solution; the rotor solution and half angle; the Larmor theorem with its single-$\gamma$ qualification; the gyromagnetic ratio, both $g$ values and $\mu_B$; $g$ as the ratio $w_{\mathrm{U}(1)}/w_{\mathrm{rot}}$ with the double cover giving the half, the half-unit generator and $\pm\frac{h}{4\pi}$, the engineered $\tfrac58$/$\tfrac38$ distribution that also gives $g=2$, and the ratio-not-scale bound; the quantum agreement; every non-claim.
+Kept: the claim; the symbol list; the moment definition; the energy and torque from one product; the conservation statements; the Larmor equation, commutator form and direct solution; the rotor solution and half angle; the Larmor theorem with its single-$\gamma$ qualification; the gyromagnetic ratio, both $g$ values and $\mu_B$; $g$ as the ratio $w_{\mathrm{U}(1)}/w_{\mathrm{rot}}$ with the double cover giving the half, the half-unit generator and $\pm\frac{1}{4\pi}$, the engineered $\tfrac58$/$\tfrac38$ distribution that also gives $g=2$, and the ratio-not-scale bound; the quantum agreement; every non-claim.

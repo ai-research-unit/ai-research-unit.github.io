@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-planar-limit-and-the-two-small-parameters-at-n-equals-three_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The corner.** Corner 5, the planar corner, coordinate $1/N\to0$ with $N_c=3$ imported. 't Hooft's limit takes the
@@ -56,11 +58,11 @@ article's inheritance.
 
 ## The Solutions
 
-**The meson's numbers.** Mass $N^0$: the $\rho$ at $0.776$ GeV does not move as $N$ grows. Width $N^{-1}$: at $N=3$ the
+**The meson's numbers.** Mass $N^0$: the $\rho$ at $2.536\times10^{-20}$ does not move as $N$ grows. Width $N^{-1}$: at $N=3$ the
 $1/N$ suppression is $0.333$, so a width computed at leading order has a thirty-three per cent correction.
 
-**The baryon's numbers.** Mass $N^1$: $0.94$ GeV at $N=3$ means $0.313$ GeV per quark, and the same number at $N=5$
-would give $1.57$ GeV for a five-quark baryon.
+**The baryon's numbers.** Mass $N^1$: $3.072\times10^{-20}$ at $N=3$ means $1.023\times10^{-20}$ per quark, and the same number at $N=5$
+would give $5.130\times10^{-20}$ for a five-quark baryon.
 
 **The genus expansion's terms.** Planar: order one. Non-planar: order $1/N^2=0.111$. Two non-planar: $0.012$. So the
 series' terms fall as $0.111^k$, which is a geometric series with ratio $0.111$: convergent-looking, and yet the
@@ -93,7 +95,7 @@ a limit, and its predictions are exact in the limit and approximate at $N=3$.
 
 **The $1/N$ counting against the coupling.** The two small parameters are not on the same footing: $1/N$ counts graphs
 and $\alpha_s$ counts loops, so a graph can be planar and have many loops. That is why the planar limit does not make
-the theory classical, and why the corner is a corner of the colour group and not of $h/2\pi$.
+the theory classical, and why the corner is a corner of the colour group and not of $1/(2\pi)$.
 
 **What the effective theory refuses.** A numerically accurate $N=3$ theory. The expansion's first correction is a third
 and the coupling is $4.44$, so the planar result is a leading term in a series whose next term is not small. The article
@@ -130,8 +132,8 @@ planar structure is a property of $N\ge2$.
 2. **The coupling's combination.** $g_s^2=4\pi\times0.1179=1.4815$; times $3$ is $4.444$.
 3. **The non-planar suppression.** $1/N^2=0.1111$.
 4. **The meson's width correction.** $1/N=0.333$: a third of the leading term.
-5. **The baryon's per-quark mass.** $0.94/3=0.313$ GeV.
-6. **The five-colour extrapolation.** $5\times0.313=1.57$ GeV.
+5. **The baryon's per-quark mass.** $3.072\times10^{-20}/3=1.023\times10^{-20}$.
+6. **The five-colour extrapolation.** $5\times1.023\times10^{-20}=5.130\times10^{-20}$.
 
 ## Summary
 

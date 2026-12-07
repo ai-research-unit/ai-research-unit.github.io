@@ -3,13 +3,15 @@
 ----> <a href="../articles_physics/the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The eikonal parameter is $\varepsilon=\lambda_\Phi/(2\pi L)$, a theory wavelength over an apparatus length. Young's fringe spacing is $\Delta y=\lambda L/d$, which equals $(2\pi L^{2}/d)\varepsilon$: the same ratio read in the detector. The corner is exact exactly when the fringes are unresolved, so its error is measurable and its edge is in the apparatus.
 
 $$
 \boxed{\;
 \varepsilon=\frac{\lambda_\Phi}{2\pi L}=8\times10^{-8},
 \qquad
-\Delta y=\frac{\lambda L}{d}=0.5\ \mathrm{mm},
+\Delta y=\frac{\lambda L}{d}=1.234\times10^{31},
 \qquad
 \Delta y=\frac{2\pi L^{2}}{d}\,\varepsilon
 \;}
@@ -19,14 +21,14 @@ $$
 
 ### 1. The parameter on a bench
 
-For green light at $500$ nm and a one-metre apparatus, $\varepsilon=5\times10^{-7}/(2\pi)=8\times10^{-8}$ .
+For green light at a wavelength of $1.234\times10^{28}$ and an apparatus of length $2.468\times10^{34}$, $\varepsilon=5\times10^{-7}/(2\pi)=8\times10^{-8}$ .
 The phase changes by $8\times10^{-8}$ of a cycle over the apparatus, and the corner is excellent. The bench
-does not work at every scale: a $100$ eV electron has $\lambda=0.12$ nm and its fringes are $120$ nm apart,
+does not work at every scale: an electron of energy $3.268\times10^{-27}$ has $\lambda=2.962\times10^{24}$ and its fringes are $2.962\times10^{27}$ apart,
 so the apparatus shrinks as the carrier gets heavier while the parameter falls by four orders.
 
 ### 2. The fringe spacing
 
-Slits separated by $d$ at distance $L$ give $\Delta y=\lambda L/d$. For $\lambda=500$ nm, $L=1$ m and $d=1$ mm, the spacing is $0.5$ mm, and the angular spacing is $\lambda/d=5\times10^{-4}$ rad.
+Slits separated by $d$ at distance $L$ give $\Delta y=\lambda L/d$. For $\lambda=1.234\times10^{28}$, $L=2.468\times10^{34}$ and $d=2.468\times10^{31}$, the spacing is $1.234\times10^{31}$, and the angular spacing is $\lambda/d=5\times10^{-4}$ rad.
 
 ### 3. The same ratio
 
@@ -41,17 +43,17 @@ $\lambda\to0$ at fixed geometry, and the other limit deletes the interference in
 
 ### 5. The edge is a resolution
 
-The criterion is $\Delta y<\delta y$, so $\varepsilon<d\,\delta y/(2\pi L^{2})$. For $d=1$ mm,
-$\delta y=10$ $\mu$ m and $L=1$ m, the bound is $1.6\times10^{-9}$. The bench's $8\times10^{-8}$ is above
+The criterion is $\Delta y<\delta y$, so $\varepsilon<d\,\delta y/(2\pi L^{2})$. For $d=2.468\times10^{31}$,
+$\delta y=2.468\times10^{29}$ and $L=2.468\times10^{34}$, the bound is $1.6\times10^{-9}$. The bench's $8\times10^{-8}$ is above
 it, so the fringes are seen. The apparatus has its own $\varepsilon$ : a mirror flat to $\lambda/10$ is a
 wave-optics object, so the corner is exact only where the bench's imperfections are smaller than the
 wavelength.
 
-| regime | $\varepsilon$ | $\Delta y$ at $L=1$ m, $d=1$ mm | what is seen |
+| regime | $\varepsilon$ | $\Delta y$ at $L=2.468\times10^{34}$, $d=2.468\times10^{31}$ | what is seen |
 |---|---|---|---|
-| ray exact | $8\times10^{-11}$ | $0.5$ $\mu$m | unresolved |
-| marginal | $1.6\times10^{-9}$ | $10$ $\mu$m | at the limit |
-| wave optics | $8\times10^{-8}$ | $0.5$ mm | resolved |
+| ray exact | $8\times10^{-11}$ | $1.234\times10^{28}$ | unresolved |
+| marginal | $1.6\times10^{-9}$ | $2.468\times10^{29}$ | at the limit |
+| wave optics | $8\times10^{-8}$ | $1.234\times10^{31}$ | resolved |
 
 ### 6. A fringe count measures the corner
 
@@ -70,8 +72,8 @@ The corner refuses "the spacing is the parameter" (it is the parameter times $2\
 
 ## Five-Sentence Summary
 
-1. The eikonal parameter is $\varepsilon=\lambda_\Phi/(2\pi L)=8\times10^{-8}$ for a metre-long bench.
-2. Young's spacing is $\Delta y=\lambda L/d=0.5$ mm.
+1. The eikonal parameter is $\varepsilon=\lambda_\Phi/(2\pi L)=8\times10^{-8}$ for a bench of length $2.468\times10^{34}$.
+2. Young's spacing is $\Delta y=\lambda L/d=1.234\times10^{31}$.
 3. The two are related by $\Delta y=(2\pi L^{2}/d)\varepsilon$.
 4. The corner is exact when the spacing is below the detector's resolution.
 5. The fringe count measures both the spacing and the corner's error.

@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 A magnetic moment placed in a magnetic field experiences a torque, and a torque on a moment that is rigidly tied to an angular momentum makes the momentum precess. This is the **Larmor precession**, and it is the simplest motion of an intrinsic magnetic moment. Its frequency, the **Larmor frequency** $\omega_L = |\gamma|B$, is fixed by the gyromagnetic ratio $\gamma$ of the system, and it is the quantity on which magnetic resonance, the Einstein–de Haas and Barnett effects, and the classical account of the gyromagnetic factor all rest.
@@ -11,7 +13,7 @@ This article treats the magnetic moment and its precession as **classical** and 
 
 The biquaternion algebra contributes three things to the classical subject, and they are the reason the article is in this framework rather than in three-vector notation. First, the moment and the field are both pure real quaternions, and a **single quaternion product** yields the two bilinears of the magnetic coupling at once: its scalar part is the energy $-\vec\mu\cdot\vec B$, and its vector part is the torque $\vec\mu\times\vec B$. Second, the precession equation acquires the form of a **commutator**, $d\vec\mu/dr'_t = \tfrac{1}{2}[\vec\mu,\vec\omega_G]$, which is the classical Poisson-bracket evolution realized inside the algebra. Third, the solution is a **rotor conjugation**, $\vec\mu(r'_t) = \tilde u(r'_t)\,\vec\mu(0)\,\tilde u(r'_t)^{*}$, with a unit real quaternion whose half-angle is the same half-angle that appears throughout the series. The third point is what ties this article to the two that follow it: the rotor is the same object in the classical and in the spin-$\tfrac{1}{2}$ description, which is why the classical moment and the intrinsic moment obey the same precession law.
 
-The conventions are those of the foundational articles. The clock is the material length $r'_t=c\,t$, so a precession equation reads $d\vec\mu/dr'_t=c^{-1}\gamma\,\vec\mu\times\vec B$ and the rotor's phase is $\gamma B r'_t/(2c)$; $\vec\omega_L=-\gamma\vec B$ and $\vec\omega_G$ are angular frequencies in $\mathrm{rad\,s^{-1}}$. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$, and the scalar imaginary is $i$ (central, $i^2 = -1$). The material sector is the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ and the informational sector is the Hermitian subspace $\mathbb{B}_{\Psi}$, with $\mathbb{B} = \mathbb{B}_{\Phi} \oplus \mathbb{B}_{\Psi}$. The real-quaternion subspace $\mathbb{B}_{H}$ is the fixed space of complex conjugation, the home of the rotation rotors. The magnetic induction is $\vec B = \mu\vec H$, and the field strength is written in the canonical form $\tilde{F} = i\vec E - c\vec B$ of the article *The Field-Strength Biquaternion and Its Invariants*.
+The conventions are those of the foundational articles. The clock is the material length $r'_t=c\,t$, so a precession equation reads $d\vec\mu/dr'_t=c^{-1}\gamma\,\vec\mu\times\vec B$ and the rotor's phase is $\gamma B r'_t/(2c)$; $\vec\omega_L=-\gamma\vec B$ and $\vec\omega_G$ are angular frequencies in $\mathrm{rad}$. The biquaternion algebra is $\mathbb{B} = \mathbb{C}\otimes_\mathbb{R}\mathbb{H}$, the quaternion basis is $e_t = 1, \vec e_x, \vec e_y, \vec e_z$ with $\vec e_{\imath}^2 = -e_t$, and the scalar imaginary is $i$ (central, $i^2 = -1$). The material sector is the anti-Hermitian subspace $\mathbb{B}_{\Phi}$ and the informational sector is the Hermitian subspace $\mathbb{B}_{\Psi}$, with $\mathbb{B} = \mathbb{B}_{\Phi} \oplus \mathbb{B}_{\Psi}$. The real-quaternion subspace $\mathbb{B}_{H}$ is the fixed space of complex conjugation, the home of the rotation rotors. The magnetic induction is $\vec B = \mu\vec H$, and the field strength is written in the canonical form $\tilde{F} = i\vec E - c\vec B$ of the article *The Field-Strength Biquaternion and Its Invariants*.
 
 ## The Magnetic Moment of a Current Distribution
 
@@ -190,7 +192,7 @@ $$
 c\,dS_{i}/dr'_t = \{S_i,H\} = -\gamma B_j\,\{S_i,S_j\} = -\gamma B_j\,\epsilon_{\imath\jmath\ell}S_{\imath} = \gamma\,(\vec S\times\vec B)_i,
 $$
 
-which is the Larmor equation again. The biquaternion commutator $\tfrac{1}{2}[\vec\mu,\vec\omega_G]$ is that Poisson bracket written in the algebra, and it is the same bracket that the quantum article realizes as $[\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}] =i\,\frac{h}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k}$.
+which is the Larmor equation again. The biquaternion commutator $\tfrac{1}{2}[\vec\mu,\vec\omega_G]$ is that Poisson bracket written in the algebra, and it is the same bracket that the quantum article realizes as $[\tilde{S}_{\Psi,i},\tilde{S}_{\Psi,j}] =i\,\frac{1}{2\pi}\,\epsilon_{\imath\jmath\ell}\,\tilde{S}_{\Psi,k}$.
 
 ### The Time-Dependence of the Moment
 
@@ -261,7 +263,7 @@ The angle swept by the rotor in time $r'_t$ is $\gamma B r'_t/2$, while the mome
 
 ### The Sign and the Field Direction
 
-The rotor $\tilde u_L(r'_t)$ rotates by the angle $-\gamma B r'_t$ about $\vec u_B$. For a proton, whose $\gamma$ is positive, the moment precesses in the negative sense about the field — clockwise when the field points toward the viewer — which is the standard Larmor sense. The inertia of the moment, in other words, carries it past the field direction rather than dragging it back, and the motion is a precession and not an alignment. The numerical values of the Larmor frequency are the standard ones: $\gamma_p/2\pi = 4.2577\times10^{7}$ s$^{-1}$ T$^{-1}$ for the proton, so that a field of $1$ T gives $\omega_L = 2.6752\times10^{8}$ s$^{-1}$, and $\gamma_e/2\pi = 2.8025\times10^{10}$ s$^{-1}$ T$^{-1}$ for the electron's spin.
+The rotor $\tilde u_L(r'_t)$ rotates by the angle $-\gamma B r'_t$ about $\vec u_B$. For a proton, whose $\gamma$ is positive, the moment precesses in the negative sense about the field — clockwise when the field points toward the viewer — which is the standard Larmor sense. The inertia of the moment, in other words, carries it past the field direction rather than dragging it back, and the motion is a precession and not an alignment. The numerical values of the Larmor frequency are the standard ones: $\gamma_p/2\pi = 4.941\times10^{17}$ for the proton, so that a field of $1.165\times10^{-53}$ gives $\omega_L = 3.615\times10^{-35}$, and $\gamma_e/2\pi = 3.252\times10^{20}$ for the electron's spin.
 
 ## The Larmor Theorem
 
@@ -317,10 +319,10 @@ $$
 where $ϙ$ and $m$ are the charge and mass of the carrier. For a purely orbital or convective current, the classical theorem of the next article gives $\gamma = ϙ/2m$, that is $g = 1$; for an intrinsic moment, the same articles give $\gamma = ϙ/m$, that is $g = 2$. The Larmor frequency is then $\omega_L = |g|\,|ϙ|B/2m$ for the spin, and one Bohr magneton,
 
 $$
-\mu_B = \frac{e c1/\nu_{m_e}}{2} = 9.274010\times10^{-24}\ \text{J T}^{-1},
+\mu_B = \frac{e c1/\nu_{m_e}}{2} = 1.624\times10^{20},
 $$
 
-Here $1/(2\pi\nu_{m_e})=\frac{h}{2\pi m_ec}$ is the electron mass length.
+Here $1/(2\pi\nu_{m_e})=\frac{1}{2\pi m_ec}$ is the electron mass length.
 
 per unit spin for the electron.
 
@@ -353,12 +355,12 @@ $$
 **The half shows up twice, and the two appearances are the same half.** The generator acting on the two-dimensional module is the half-unit $g_{\imath}=-\tfrac12\vec e_{\imath}$, with $[g_i,g_j]=-\varepsilon_{\imath\jmath\ell}g_{\imath}$, so a rotation through $\theta$ is $\exp(-\theta\sum_\imath\vec u_\imath g_\imath)$: the coefficient of the generator is $\theta/2$ while the rotation angle is $\theta$. The observable intrinsic angular momentum is that generator multiplied by the sector-exchanging $i$,
 
 $$
-\tilde S_{\Psi,k}=-\,i\frac{h}{2\pi}g_{\imath}=\frac{h}{4\pi}i\vec e_{\imath},
+\tilde S_{\Psi,k}=-\,i\frac{1}{2\pi}g_{\imath}=\frac{1}{4\pi}i\vec e_{\imath},
 \qquad
-[\,\tilde S_{\Psi,i},\tilde S_{\Psi,j}\,]=i\frac{h}{2\pi}\varepsilon_{\imath\jmath\ell}\tilde S_{\Psi,k},
+[\,\tilde S_{\Psi,i},\tilde S_{\Psi,j}\,]=i\frac{1}{2\pi}\varepsilon_{\imath\jmath\ell}\tilde S_{\Psi,k},
 $$
 
-whose eigenvalues are $\pm\frac{h}{4\pi}$. **The half in the generator is the half-integer weight, and it is why the intrinsic angular momentum comes in units of $\frac{h}{4\pi}$ and not $\frac{h}{2\pi}$.**
+whose eigenvalues are $\pm\frac{1}{4\pi}$. **The half in the generator is the half-integer weight, and it is why the intrinsic angular momentum comes in units of $\frac{1}{4\pi}$ and not $\frac{1}{2\pi}$.**
 
 **The negative result that keeps the claim honest.** $g=2$ is *attainable* by a convective distribution, and the corpus should say so rather than let the weight argument look like a prohibition. The general condition is $\mathcal M_{zz}=2\frac{ϙ}{m}I_{zz}$ for rotation about an axis; take a body whose charge sits on the equator of a sphere of radius $a$, so $\mathcal M_{zz}=ϙa^2$, and distribute the mass as
 
@@ -368,12 +370,12 @@ $$
 
 that is, $\tfrac58$ uniformly through the sphere and $\tfrac38$ on a thin shell. The number $\tfrac58$ is exact, and it shows what the double-cover argument is *for*: a distribution can be engineered to give $g=2$, and the weight argument is what distinguishes the intrinsic two from that. **Without it, an intrinsic $g=2$ could be blamed on an inertia tensor; with it, the two are different objects that happen to share a number.**
 
-**What the argument fixes, and what it does not.** It fixes the **ratio** $\mu/S$, and therefore $g$, because both quantities are carried by the same algebra and their weights are algebraically determined. It does not fix the **scale** of the moment: the proportionality between the angular momentum and the numerical moment involves $\frac{h}{2\pi}$ and the mass, and neither is algebraic. The algebra supplies the factor two, not the Bohr magneton $\mu_B=ec/(4\pi\nu_{m_e})$ — the scale is imported quantum normalisation. A reader who takes the boxed $g=2$ as a derivation of the electron's moment has taken the ratio for the scale.
+**What the argument fixes, and what it does not.** It fixes the **ratio** $\mu/S$, and therefore $g$, because both quantities are carried by the same algebra and their weights are algebraically determined. It does not fix the **scale** of the moment: the proportionality between the angular momentum and the numerical moment involves $\frac{1}{2\pi}$ and the mass, and neither is algebraic. The algebra supplies the factor two, not the Bohr magneton $\mu_B=ec/(4\pi\nu_{m_e})$ — the scale is imported quantum normalisation. A reader who takes the boxed $g=2$ as a derivation of the electron's moment has taken the ratio for the scale.
 
 ## Relation to the Quantum Treatment
 
 
-The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{h}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
+The angle is $\theta_{\mathrm{evo}}$, the scalar part of $\tilde H_\Psi$ times the interval over $\frac{1}{2\pi}\,c$: the generator is anti-Hermitian, so its scalar part is purely imaginary and the angle is real.
 
 The two treatments agree because they are the same rotor. The classical moment of this article lives in $\mathbb{B}_{H}$ as a real pure quaternion and is rotated by $\tilde u_L(r'_t) = \exp(-\tfrac{1}{2}\gamma B r'_t\,\vec u_{B,k} \vec e_{\imath})$; the quantum state lives in $\mathbb{B}_{\Psi}$ and is rotated by $\tilde{U}(r'_t)$, whose vector part is the same unit real quaternion. The factor $i$ that separates the two representatives is the sector exchange, not a physical difference. What the quantum treatment adds is the Born rule and the state; what this article adds is that the precession needs neither, because the moment of a classical current distribution obeys the same Larmor equation as the mean spin. The two are different derivations of one motion, and the classical one is the subject of this subcategory.
 

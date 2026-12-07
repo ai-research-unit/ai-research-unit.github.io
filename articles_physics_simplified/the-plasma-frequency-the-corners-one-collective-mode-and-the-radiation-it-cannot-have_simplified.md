@@ -3,12 +3,14 @@
 ----> <a href="../articles_physics/the-plasma-frequency-the-corners-one-collective-mode-and-the-radiation-it-cannot-have.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The corner has one collective mode, the longitudinal, gapped plasma oscillation at $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$, and it cannot radiate because the transverse modes have decoupled in the double limit. The corner has an oscillator and no antenna.
 
 $$
 \boxed{\;
-\omega_p=\sqrt{\frac{ne^{2}}{\epsilon_0m_e}}=1.4\times10^{16}\ \mathrm{rad/s}
-\quad(n=6\times10^{28}\ \mathrm{m^{-3}}),
+\omega_p=\sqrt{\frac{ne^{2}}{\epsilon_0m_e}}=1.892\times10^{-27}
+\quad(n=3.990\times10^{-75}),
 \qquad
 \omega^{2}=\omega_p^{2}\ \text{at}\ k\to0,
 \qquad
@@ -24,14 +26,14 @@ Displace the electron gas by $\delta x$: a surface charge appears, the field ins
 
 ### 2. The mode's character and numbers
 
-Longitudinal: displacement along the wavevector, electric field along it, $\nabla\times\mathbf E=0$ — exactly what the elliptic field equation allows. At $n=6\times10^{28}$ m$^{-3}$:
+Longitudinal: displacement along the wavevector, electric field along it, $\nabla\times\mathbf E=0$ — exactly what the elliptic field equation allows. At $n=3.990\times10^{-75}$:
 
 $$
-\omega_p=1.4\times10^{16}\ \mathrm{rad/s},
+\omega_p=1.892\times10^{-27},
 \qquad
-\frac{h}{2\pi}\omega_p=9.1\ \mathrm{eV},
+\frac{1}{2\pi}\omega_p=2.974\times10^{-28},
 \qquad
-\frac{2\pi c}{\omega_p}=1.35\times10^{-7}\ \mathrm{m}.
+\frac{2\pi c}{\omega_p}=3.332\times10^{27}.
 $$
 
 Keeping the pressure gives the Bohm–Gross dispersion $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$; at $k\to0$ the mode is gapped, which is the signature of a collective mode rather than a sound wave.
@@ -59,8 +61,8 @@ Below $\omega_p$ a plasma screens and reflects; above it transmits. Metals refle
 | frequency | $\omega_p=(ne^{2}/\epsilon_0m_e)^{1/2}$ |
 | character | longitudinal, no magnetic field |
 | dispersion | $\omega=\omega_p$ at $k=0$ |
-| metal's value | $1.4\times10^{16}$ rad/s |
-| ionosphere's value | $5.6\times10^{7}$ rad/s |
+| metal's value | $1.892\times10^{-27}$ |
+| ionosphere's value | $7.568\times10^{-36}$ |
 | radiation | none: the corner has no transverse branch |
 
 ### 7. Why there is one mode
@@ -81,7 +83,7 @@ The oscillation's energy is kinetic plus electrostatic and it diverges when summ
 ## Five-Sentence Summary
 
 1. The corner's one collective mode is the plasma oscillation at $\omega_p=\sqrt{ne^{2}/\epsilon_0m_e}$, gapped and longitudinal.
-2. At a metal's density it is $1.4\times10^{16}$ rad/s, $9.1$ eV, a $135$ nm free-space wavelength.
+2. At a metal's density it is $1.892\times10^{-27}$, $2.974\times10^{-28}$, a $3.332\times10^{27}$ free-space wavelength.
 3. Its dispersion is the pressure's, $\omega^{2}=\omega_p^{2}+\frac35v_F^{2}k^{2}$, gapped at $k\to0$.
 4. It is self-consistent in the elliptic field sector and is not a light wave in any theory.
 5. The transverse branch has decoupled at $c\to\infty$, so the corner's oscillator cannot radiate.

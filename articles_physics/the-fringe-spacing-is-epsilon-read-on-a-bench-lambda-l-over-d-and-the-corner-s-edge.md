@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-fringe-spacing-is-epsilon-read-on-a-bench-lambda-l-over-d-and-the-corner-s-edge_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the *The Applications* sub-slot of the short-wavelength limit, corner 4. The corner's
@@ -19,7 +21,7 @@ $$
 \boxed{\;
 \varepsilon=\frac{\lambda_\Phi}{2\pi L}=8\times10^{-8},
 \qquad
-\Delta y=\frac{\lambda L}{d}=0.5\ \mathrm{mm},
+\Delta y=\frac{\lambda L}{d}=1.234\times10^{31},
 \qquad
 \Delta y=\frac{2\pi L^{2}}{d}\,\varepsilon
 \;}
@@ -30,19 +32,19 @@ double-slit article. It is not a claim that the fringe spacing *is* $\varepsilon
 geometric factor. It is not a claim that the corner's edge is fundamental; the edge is the detector's resolution.
 
 **Standing.** The density is $\mathcal L^{(4)}$: eight lines, forty-nine rows, nineteen parameters. The parameters
-used are the photon wavelength $\lambda=500$ nm and the apparatus values $L=1$ m, $d=1$ mm. The values assumed are
-a detector resolution of about $10$ $\mu$m and an eikonal parameter $\varepsilon=8\times10^{-8}$.
+used are the photon wavelength $\lambda=1.234\times10^{28}$ and the apparatus values $L=2.468\times10^{34}$, $d=2.468\times10^{31}$. The values assumed are
+a detector resolution of about $2.468\times10^{29}$ and an eikonal parameter $\varepsilon=8\times10^{-8}$.
 
 ## The Corner on a Bench
 
 The short-wavelength corner is the statement that the phase varies slowly over the apparatus. On a bench that
 statement becomes a number.
 
-**The parameter.** Write the field as $a e^{iS/\hbar}$ and let $\lambda_\Phi=2\pi\hbar/|\nabla S|$ be the local
+**The parameter.** Write the field as $a e^{2\pi iS}$ and let $\lambda_\Phi=1/|\nabla S|$ be the local
 wavelength of the phase. The corner's parameter is $\varepsilon=\lambda_\Phi/(2\pi L)$, where $L$ is the length over
 which the apparatus changes the phase.
 
-**The number.** For green light at $500$ nm and a one-metre apparatus, the parameter is $5\times10^{-7}$ divided by
+**The number.** For green light at a wavelength of $1.234\times10^{28}$ and an apparatus of length $2.468\times10^{34}$, the parameter is $5\times10^{-7}$ divided by
 $2\pi$, which is $8\times10^{-8}$. The corner is excellent: the phase changes by that fraction of a cycle over the
 apparatus.
 
@@ -53,9 +55,9 @@ transport can be solved at leading order. The assertion is about the ratio, not 
 them is the fringe spacing, which is the ratio multiplied by a geometric length.
 
 **The bench in numbers.** The same ratio can be read at three very different scales. For green light, a slit
-separation of $1$ mm and a screen at $1$ m, the parameter is $8\times10^{-8}$ and the fringes are half a millimetre
-apart. For an electron beam of $100$ eV, $\lambda=0.12$ nm, and with the same geometry the fringes are $1.2\times10^{-7}$ m apart: the bench has moved from millimetres to nanometres while the parameter has fallen by four orders.
-For a neutron beam at thermal energy the wavelength is $0.18$ nm and the geometry has to be microns. The corner is the
+separation of $2.468\times10^{31}$ and a screen at $2.468\times10^{34}$, the parameter is $8\times10^{-8}$ and the fringes are $1.234\times10^{31}$
+apart. For an electron beam of $3.268\times10^{-27}$, $\lambda=2.962\times10^{24}$, and with the same geometry the fringes are $2.962\times10^{27}$ apart: the bench has moved from larger to smaller spacings while the parameter has fallen by four orders.
+For a neutron beam at thermal energy the wavelength is $4.443\times10^{24}$ and the geometry has to shrink. The corner is the
 same corner; the bench shrinks as the carrier gets heavier.
 
 ## The Fringe Spacing
@@ -71,7 +73,7 @@ $$
 \Delta y=\frac{\lambda L}{d}.
 $$
 
-For $\lambda=500$ nm, $L=1$ m and $d=1$ mm, $\Delta y=5\times10^{-4}$ m, or $0.5$ mm.
+For $\lambda=1.234\times10^{28}$, $L=2.468\times10^{34}$ and $d=2.468\times10^{31}$, $\Delta y=1.234\times10^{31}$.
 
 **The angle.** The angular spacing is $\theta=\lambda/d=5\times10^{-4}$ rad. The eikonal (ray) limit is
 $\theta\to0$, which is $\lambda/d\to0$: the fringes become infinitely fine.
@@ -114,11 +116,11 @@ is a length printed by the apparatus, and the experimenter can read it without a
 
 **The table.** The three regimes, with numbers.
 
-| regime | $\varepsilon$ | $\Delta y$ at $L=1$ m, $d=1$ mm | what is seen |
+| regime | $\varepsilon$ | $\Delta y$ at $L=2.468\times10^{34}$, $d=2.468\times10^{31}$ | what is seen |
 |---|---|---|---|
-| ray exact | $8\times10^{-11}$ | $0.5$ $\mu$m | unresolved, ray exact |
-| marginal | $1.6\times10^{-9}$ | $10$ $\mu$m | at the resolution limit |
-| wave optics | $8\times10^{-8}$ | $0.5$ mm | resolved, ray fails |
+| ray exact | $8\times10^{-11}$ | $1.234\times10^{28}$ | unresolved, ray exact |
+| marginal | $1.6\times10^{-9}$ | $2.468\times10^{29}$ | at the resolution limit |
+| wave optics | $8\times10^{-8}$ | $1.234\times10^{31}$ | resolved, ray fails |
 
 The table's point is that $\varepsilon$ alone does not decide: the geometric factor $L^{2}/d$ does. A small
 $\varepsilon$ with a large apparatus can still resolve fringes.
@@ -134,7 +136,7 @@ apparatus is the thing being measured.
 The relation is operational: counting fringes measures the corner's parameter.
 
 **The count.** Across a detector of width $W$ the number of fringes is $N=W/\Delta y=Wd/(2\pi L^{2}\varepsilon)$.
-For $W=1$ cm, $d=1$ mm, $L=1$ m and $\varepsilon=8\times10^{-8}$, the count is $N=20$.
+For $W=2.468\times10^{32}$, $d=2.468\times10^{31}$, $L=2.468\times10^{34}$ and $\varepsilon=8\times10^{-8}$, the count is $N=20$.
 
 **The inversion.** Measuring $N$ gives $\varepsilon=Wd/(2\pi L^{2}N)$. The corner's parameter is read off a fringe
 count, with no theoretical input beyond the geometry.
@@ -160,7 +162,7 @@ $$
 
 The right-hand side contains only apparatus numbers.
 
-**The numbers.** For $d=1$ mm, $\delta y=10$ $\mu$m and $L=1$ m, the bound is
+**The numbers.** For $d=2.468\times10^{31}$, $\delta y=2.468\times10^{29}$ and $L=2.468\times10^{34}$, the bound is
 $\varepsilon<1.6\times10^{-9}$. The bench's $\varepsilon=8\times10^{-8}$ is above it, which is why the fringes are
 seen.
 
@@ -172,8 +174,8 @@ corner's edge is a matching scale; this corner's edge is a resolution. The three
 only this one is under the experimenter's control.
 
 **What the bench cannot reach.** A bench cannot send $\varepsilon$ to zero, because the wavelength is fixed by the
-source and the geometry is bounded by the room. With $L\le10$ m and $d\ge\lambda$ the fringe spacing cannot exceed
-$10$ m, and with a detector of millimetre pixels the usable range is perhaps six orders. The corner is asymptotic and
+source and the geometry is bounded by the room. With $L\le2.468\times10^{35}$ and $d\ge\lambda$ the fringe spacing cannot exceed
+$2.468\times10^{35}$, and with a detector of pixel size $2.468\times10^{31}$ the usable range is perhaps six orders. The corner is asymptotic and
 no bench reaches it. What the bench can do is show the approach: the fringes widen as $\varepsilon$ grows, and the
 approach is visible, which is more than most corners offer.
 
@@ -194,7 +196,7 @@ factor is not one, and it can be large.
 **It refuses "small $\varepsilon$ means no fringes".** Small $\varepsilon$ means fine fringes, which a coarse detector
 cannot resolve. The fringes are always there; the question is whether the apparatus sees them.
 
-**What remains.** The corner's parameter is $8\times10^{-8}$, the fringe spacing is $0.5$ mm, and the relation between
+**What remains.** The corner's parameter is $8\times10^{-8}$, the fringe spacing is $1.234\times10^{31}$, and the relation between
 them is a geometric factor. The corner's error is measurable, and its edge is on the bench.
 
 ## What This Article Adds

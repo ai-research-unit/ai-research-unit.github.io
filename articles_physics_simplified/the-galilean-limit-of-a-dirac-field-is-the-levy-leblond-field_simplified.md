@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-galilean-limit-of-a-dirac-field-is-the-levy-leblond-field.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** $v\to0$ of the free Dirac equation gives a four-component equation first order in space and time. The two-component Schrödinger equation needs the small component eliminated first. So the non-relativistic limit of a spin-$\tfrac12$ carrier is not Schrödinger's equation, and the difference is a factor of two in the component count.
 
 $$
@@ -20,7 +22,7 @@ Four components go in and four come out. One of them stops being dynamical and b
 $$
 \chi=\frac{\boldsymbol\sigma\cdot\mathbf p}{2m}\varphi,
 \qquad
-i\hbar\frac{\partial\varphi}{\partial t}=-\frac{\hbar^{2}}{2m}\nabla^{2}\varphi .
+\frac{i}{2\pi}\frac{\partial\varphi}{\partial t}=-\frac{1}{8\pi^{2}m}\nabla^{2}\varphi .
 $$
 
 The pair $(\varphi,\chi)$ solves a first-order four-component system. The two-component equation is the result of a further step, not of the limit.
@@ -39,7 +41,7 @@ with no $p^{4}$ correction. The corrections belong to the unreduced four-compone
 
 ### 4. The rest-energy phase
 
-The factor $e^{-imc^{2}t/\hbar}$ oscillates at $m_ec^{2}/\hbar=7.76\times10^{20}$ s$^{-1}$ for the electron. It is removed, not set to zero: in an interference between two mass eigenstates it would be observable.
+The factor $e^{-2\pi imc^{2}t}$ oscillates at $2\pi m_ec^{2}=1.049\times10^{-22}$ for the electron. It is removed, not set to zero: in an interference between two mass eigenstates it would be observable.
 
 ### 5. The antiparticle is what is lost
 
@@ -59,7 +61,7 @@ A reader who says "twelve Schrödinger fields" has halved the layer's content. T
 
 The Galilei group is the $c\to\infty$ contraction of Poincaré, and in the contraction the mass becomes a central
 charge, $[K_{i},P_{j}]=iM\delta_{ij}$, that no Galilean transformation can change. A boost therefore multiplies the
-wave function by $\exp(i(m\mathbf u\cdot\mathbf x-\tfrac12mu^{2}t)/\hbar)$, whose phase depends on $m$: a
+wave function by $\exp(2\pi i(m\mathbf u\cdot\mathbf x-\tfrac12mu^{2}t))$, whose phase depends on $m$: a
 superposition of two masses is not boost invariant. That is Bargmann's superselection rule, and the relativistic
 theory does not make it.
 

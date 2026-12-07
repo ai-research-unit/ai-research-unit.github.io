@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics_simplified/the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 ## Introduction
 
 **The question.** This is the effective-theory slot of *Biquaternion Universe Quantum Electrodynamics*, and its question is
@@ -24,7 +26,7 @@ $$
 \qquad
 F=\tfrac12\bigl(\vec B^{2}-\vec E^{2}\bigr),\quad G=\vec E\cdot\vec B,
 \qquad
-B_{\mathrm c}=\frac{m^{2}}{ϙ}=4.4\times10^{9}\ \mathrm{T}
+B_{\mathrm c}=\frac{m^{2}}{ϙ}=5.12\times10^{-44}
 \;}
 $$
 
@@ -35,7 +37,7 @@ include the hadronic contributions, which are an input. The effective theory is 
 
 **Standing.** The conventions are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*: the
 metric carries four $+1$, the weight is $\varepsilon=(1,-1,-1,-1)$, the charge is $ϙ$ with $ϙ^{2}/(4\pi)=\alpha$, and
-$h$ enters only through the angle $\theta=2\pi S/h$. The fields are the classical background fields, and the
+$h$ enters only through the angle $\theta=2\pi S$. The fields are the classical background fields, and the
 effective action is the fermion determinant's logarithm.
 
 ## The Cut
@@ -66,7 +68,7 @@ theory's logic.
 **Why the cut is at the electron's mass.** The lightest charged species sets it. Above the muon the muon's box
 contributes too, and the coefficient becomes a sum over the species lighter than the scale, each weighted by
 $Q_f^{4}/m_f^{4}$. The sum is dominated by the electron: the muon's weight is smaller by
-$(m_e/m_\mu)^{4}=(0.511/105.66)^{4}=5.5\times10^{-10}$, nine orders of magnitude, and the tau's is smaller again.
+$(m_e/m_\mu)^{4}=(1.670\times10^{-23}/3.453\times10^{-21})^{4}=5.5\times10^{-10}$, nine orders of magnitude, and the tau's is smaller again.
 
 **The matching, in one sentence.** The cut is not a truncation of the full theory's answers; it is a rewriting of them
 in which the heavy loop is solved once and stored in the coefficients, and the matching fixes the coefficients so that
@@ -107,8 +109,8 @@ factor distinguishes the two loops at this order.
 
 **The magnitude.** With $\alpha=1/137.036$ the prefactor is
 $\frac{2\alpha^{2}}{45}=2.37\times10^{-6}$, so the density is $2.37\times10^{-6}$ times $F^{4}$ in units of $m_e^{4}$.
-In MeV units, $m_e=0.511$ MeV and $m_e^{4}=0.0682\ \mathrm{MeV}^{4}$, so the coefficient is
-$3.5\times10^{-5}\ \mathrm{MeV}^{-4}$. The smallness is the statement that the vacuum's nonlinearity is quartic in the fields:
+In Planck units, $m_e=1.670\times10^{-23}$ and $m_e^{4}=7.775\times10^{-92}$, so the coefficient is
+$3.07\times10^{85}$. The smallness is the statement that the vacuum's nonlinearity is quartic in the fields:
 two powers of $\alpha$ and four inverse powers of the electron mass.
 
 **Why the result is exact at this order.** The expansion is in $F/F_{\mathrm c}$ with $F_{\mathrm c}=m^{2}/ϙ$ the
@@ -178,14 +180,14 @@ $$
 =1.55\times10^{-4}\Bigl(\frac{B}{B_{\mathrm c}}\Bigr)^{2},
 $$
 
-so at the critical field the difference is $1.5\times10^{-4}$, and at a laboratory field of $1$ T it is
-$1.55\times10^{-4}\times(1/4.4\times10^{9})^{2}=8\times10^{-24}$, which is why the effect has not been seen in the
+so at the critical field the difference is $1.5\times10^{-4}$, and at a laboratory field $B=1.16\times10^{-53}$ it is
+$1.55\times10^{-4}(B/B_{\mathrm c})^{2}=8\times10^{-24}$, which is why the effect has not been seen in the
 laboratory.
 
-**The critical field.** $B_{\mathrm c}=m^{2}/ϙ=4.4\times10^{9}$ T is where the expansion parameter is one and the
+**The critical field.** $B_{\mathrm c}=m^{2}/ϙ=5.12\times10^{-44}$ is where the expansion parameter is one and the
 effective theory stops being an expansion. Above it the pair production's imaginary part dominates, and the effective
 theory's real part is no longer the whole story. The number follows from the electron's mass and charge:
-$B_{\mathrm c}=m_e^{2}c^{2}/(e\hbar)=(9.11\times10^{-31})^{2}(3.00\times10^{8})^{2}/(1.60\times10^{-19}\times1.055\times10^{-34})=4.4\times10^{9}$ T.
+$B_{\mathrm c}=m_e^{2}c^{2}/(e/(2\pi))=5.12\times10^{-44}$.
 It is the field at which the cyclotron energy equals the rest energy, and it is the natural unit of the expansion.
 
 **A material medium.** A dielectric background can be written as a modification of the constitutive relations, and the
@@ -210,7 +212,7 @@ The $n$-th term is the $n$-pair amplitude: the proper-time integral is periodic 
 
 **Why the sign is measurable in principle.** The sums differ. In the small-field limit the scalar's series is $\pi^{2}/6=1.644934$ times the prefactor and the fermion's is $\pi^{2}/12=0.822467$; the ratio is two, which is exactly the spin degeneracy, so the *alternation* carries no net suppression at leading order — it changes the series' structure and its next terms, not the leading coefficient.
 
-**The scale.** $E_c=m^{2}c^{3}/(q\hbar)\approx1.32\times10^{18}$ V/m for the electron, and the exponential's argument is $\pi E_c/E$. At $E=E_c$ the one-pair term is $e^{-\pi}\approx0.043$ and the series converges slowly; below it the exponential suppresses every term. The rate is non-perturbative — $e^{-1/q}$, which no power series in $q$ can produce — and the *form*, not the number, is what the quantised field predicts.
+**The scale.** $E_c=m^{2}c^{3}/(q/(2\pi))=5.12\times10^{-44}$ for the electron, and the exponential's argument is $\pi E_c/E$. At $E=E_c$ the one-pair term is $e^{-\pi}\approx0.043$ and the series converges slowly; below it the exponential suppresses every term. The rate is non-perturbative — $e^{-1/q}$, which no power series in $q$ can produce — and the *form*, not the number, is what the quantised field predicts.
 
 **What this adds to the effective theory.** The derivative cut of this article truncates the effective action at a fixed order in derivatives. The imaginary part is not a derivative term at all: it is the statement that the truncated effective theory has a *decay channel*, and the channel's statistics dependence is fixed before any cut is chosen.
 
@@ -237,7 +239,7 @@ truncation would be used.
 4. The ratio. $4:7$.
 5. The scalar. A quarter of the fermion's.
 6. The prefactor. $2\alpha^{2}/45=2.37\times10^{-6}$.
-7. The critical field. $m^{2}/ϙ=4.4\times10^{9}$ T.
+7. The critical field. $m^{2}/ϙ=5.12\times10^{-44}$.
 8. The birefringence. $\Delta n\simeq1.55\times10^{-4}(B/B_{\mathrm c})^{2}$.
 9. The matching. Three entries; no charge shift.
 10. The operators. $F^{4}$ and $F^{2}G^{2}$ at dimension eight; $F^{6}$ at twelve.
@@ -251,7 +253,7 @@ truncation would be used.
 Below the electron mass the category is Maxwell plus Euler–Heisenberg: $F^{2}$ and $G^{2}$ squared, with coefficient
 $\alpha^{2}/m^{4}$ and ratio $4:7$. The ratio is the trace algebra's, and the scalar gives a quarter.
 
-The effective theory's predictions are vacuum birefringence and the critical field $4.4\times10^{9}$ T. Its matching
+The effective theory's predictions are vacuum birefringence and the critical field $5.12\times10^{-44}$. Its matching
 shifts no charge, and its failures are pair production above the threshold and the hadronic input. The coefficient
 $2\alpha^{2}/45m^{4}$ is small because it carries two powers of $\alpha$ and four inverse powers of the electron mass,
 and the ratio $4:7$ is the part of the answer that the trace computes.
