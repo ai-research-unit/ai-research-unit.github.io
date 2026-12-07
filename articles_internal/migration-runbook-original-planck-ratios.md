@@ -19,11 +19,11 @@ corrections listed at the end of this note.
 |---|---|
 | files in scope | 2225 — 2088 in the physics pairs, 137 internal |
 | physics pairs | 1044 |
-| pairs clean | 679 |
-| pairs failing | 365 — 101 on a unit shape alone, 115 on a unit shape and $\hbar$, 149 on $\hbar$ alone, 0 on the sentence alone |
+| pairs clean | 681 |
+| pairs failing | 363 — 99 on a unit shape alone, 115 on a unit shape and $\hbar$, 149 on $\hbar$ alone, 0 on the sentence alone |
 | internal files clean | 75 |
 | internal files failing | 62 — 24 on a unit shape alone, 18 on a unit shape and $\hbar$, 20 on $\hbar$ alone, 0 on the sentence alone |
-| files failing | 737 — 675 physics, 62 internal |
+| files failing | 733 — 671 physics, 62 internal |
 | $\hbar$-bearing files / occurrences | 487 / 2711 |
 
 **Measured after the eighth session** (13 pairs, all class A: 11 edited, 2 verified clean without an edit).
@@ -39,10 +39,10 @@ is the check that this session stayed inside one class. Files carrying the sente
 correction was committed, the plural suffix, listed at the end of this note. The class-A band table now reads
 10 / 32 / 43 / 26 over 2–5 / 6–15 / 16–40 / 41+, and the two-to-five band still holds the front of the queue.
 
-**Measured after the tenth session** (ten pairs edited, all class A; one internal class closed by the instrument).
-Failing files 754 → **737**, failing pairs 375 → **365**, class A 111 → **101**, its unit numbers 3308 → **3262**;
+**Measured after the tenth session** (twelve pairs edited, all class A; one internal class closed by the instrument).
+Failing files 754 → **733**, failing pairs 375 → **363**, class A 111 → **99**, its unit numbers 3308 → **3250**;
 class B and class C again untouched to the pair and to the occurrence — 115 / 1956 / 1125 and 149 / 0 / 1345. Files
-carrying the sentence 94 → **106**. Internal 63 → **62** failing, 74 → **75** clean, and the fall is the
+carrying the sentence 94 → **107**. Internal 63 → **62** failing, 74 → **75** clean, and the fall is the
 *only* change the instrument made: `structure-SU2-worked-cases` was the class-S file, and its one "quantity" is a
 residual in a tolerance table (`| check | residual |` … `| $3\times10^{-18}$ |`). The file has no unit, no $\hbar$ and
 no dimensional number, so it belongs in the clean count and takes no sentence — the correction is in the
@@ -50,7 +50,7 @@ instrument, not in the page, and it is listed at the end of this note.
 
 **Four numbers, four different questions, and the first session mixed them.** A *pair* fails if either file does; a
 *file* fails if it has a hard shape or a missing sentence; a *hit* is a line, so one file can carry dozens; and a
-*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 737  hard hits 6956  with sentence 106`), and the JSON
+*class* is a pair, not a file. The sweep now prints all four (`files 2225  failing 733  hard hits 6942  with sentence 107`), and the JSON
 carries `fail` per file. Any count quoted without saying which of the four it is has been the source of every
 disagreement in this note.
 
@@ -60,9 +60,9 @@ those the fifth (`f9812855` … `5b0ba4f2`), the eight after those the sixth (`e
 (`bdf66287e` … `583626995`, plus `b92211bd9` and `633708212`), and the thirteen of the eighth
 (`295f70b8b` … `3e6ef1ec4`, with the two instrument commits `866ba31c1` and `e8dd7d9c6` before them).
 The ninth session's fourteen pairs came in six commits, `c8402274a` … `bd1bb3ad9`, with the instrument commit
-`390897973` between the fourth and the fifth of them. The tenth session's ten pairs came in ten commits,
-`07bbbdfe0` … `f72365c11`, and the instrument correction that closed class S follows them. **Eighty-five pairs in
-all.** Reports in `articles_internal/migration-reports/`.
+`390897973` between the fourth and the fifth of them. The tenth session's twelve pairs came in twelve commits,
+`07bbbdfe0` … `e23a2f3b6`, with the instrument correction that closed class S (`7a074f03b`) between the tenth and
+the eleventh of them. **Eighty-seven pairs in all.** Reports in `articles_internal/migration-reports/`.
 
 | pair | what moved |
 |---|---|
@@ -544,7 +544,7 @@ the eighty-five committed pairs. Two corpora, and the second one is the omission
 
 | class | pairs | files | numbers left | $\hbar$ left |
 |---|---|---|---|---|
-| **A.** physics, a unit shape, no $\hbar$ | 101 | 201 | 3262 | 0 |
+| **A.** physics, a unit shape, no $\hbar$ | 99 | 197 | 3250 | 0 |
 | **B.** physics, a unit shape and $\hbar$ | 115 | 220 | 1956 | 1125 |
 | **C.** physics, $\hbar$ only | 149 | 254 | 0 | 1345 |
 | **S.** physics, the sentence alone | 0 | 0 | 0 | 0 |
@@ -553,15 +553,15 @@ the eighty-five committed pairs. Two corpora, and the second one is the omission
 | **D2.** internal, a unit shape and $\hbar$ | — | 18 | 379 | 154 |
 | **D3.** internal, $\hbar$ only | — | 20 | 0 | 87 |
 | **S.** internal, the sentence alone | — | 0 | 0 | 0 |
-| clean | 679 | 1416 | — | — |
+| clean | 681 | 1418 | — | — |
 | clean internal | — | 75 | — | — |
-| **total** | **1044** | **2225** | **5978** | **2711** |
+| **total** | **1044** | **2225** | **5966** | **2711** |
 
-**Read the table as two independent queues that share one rule.** Physics: 365 failing pairs, 675 failing files.
-Internal: 62 failing files out of 137. Together 737 failing files, 5978 unit shapes and 2711 $\hbar$ to remove.
-(The review row counts the pairs and files that pass; it is not work. Its 21 pairs are inside the 679 clean pairs,
+**Read the table as two independent queues that share one rule.** Physics: 363 failing pairs, 671 failing files.
+Internal: 62 failing files out of 137. Together 733 failing files, 5966 unit shapes and 2711 $\hbar$ to remove.
+(The review row counts the pairs and files that pass; it is not work. Its 21 pairs are inside the 681 clean pairs,
 not additional to them. The clean row counts *files good*, 1397, which is not twice the clean pairs: 59 files are
-clean inside a pair whose other file still fails, and that is why 2×679 does not reach it.)
+clean inside a pair whose other file still fails, and that is why 2×681 does not reach it.)
 **No further class exists; there is no exemption list and no blocked set** — a page whose subject is a constant is an
 A, B or C pair (§*E*) and is converted, because the constants are $1$.
 
@@ -570,11 +570,11 @@ scale ($10^{-18}$ and beyond, or $10^{+30}$ and beyond) and carry no unit at all
 All 26 pairs are clean, thirteen of them committed in the seventh session, and the class is at 0. What the class taught is in §*Corrections*:
 two of its pages print Planck-scale numbers that are round-off, and the sentence there is true but uncalled for.
 
-### A. Physics, a unit shape and no $\hbar$ — 101 pairs, and the two-to-five band is empty
+### A. Physics, a unit shape and no $\hbar$ — 99 pairs, and the two-to-five band is empty
 
 | units in the pair | 1 | 2–5 | 6–15 | 16–40 | 41+ |
 |---|---|---|---|---|---|
-| pairs | 0 | 0 | 32 | 43 | 26 |
+| pairs | 0 | 0 | 30 | 43 | 26 |
 
 **No pair in this class has a single unit any more.** Nineteen singletons are closed: eleven migrated, seven that the
 instrument had been falsely failing, and the last — `the-conformal-group-in-biquaternionic-form` — whose "unit" was the
@@ -586,7 +586,7 @@ established is the one to repeat in every band: find the value in the table or t
 delete the unit, place the sentence at the first Planck number *in each file that has one*, and commit the pair. Five
 of them needed a claim rewritten as well, and §*Corrections* names them.
 
-**The remaining 101 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
+**The remaining 99 are the same routine at length**, in band order. A pair of 63 numbers is one page read carefully,
 not 63 operations. The 26 pairs in the 41+ band are the class's largest single item and its most uniform: they are the
 phenomenology series — running couplings, hadron structure, the Landau pole, the Lamb shift, the proton radius, the
 PMNS matrix, the tree amplitudes — where every page quotes its scales in $\mathrm{GeV}$ and $\mathrm{MeV}$ and the
@@ -644,7 +644,7 @@ it is the place to test any bulk method before applying it to the twenty-three o
 The task names "the physics **and internal** articles corpus", and `articles_internal/` is in the sweep's scope
 (`**/*.md`, minus `archives/`, `audits/`, `migration-reports/`). It has **137 files, 62 failing**, 760 unit shapes,
 241 $\hbar$ and no sentence-only file; those numbers are inside the `--all` totals and
-outside the pair counts, which is why a pair-only report says "365 failing" while the sweep says 737 failing files.
+outside the pair counts, which is why a pair-only report says "363 failing" while the sweep says 733 failing files.
 
 **No file here has a `_simplified` mirror**, so there is no pair to keep in step: **one file per commit**, and the
 report file is named after the file, not after a pair. Everything else is §*Per-Article Steps* unchanged, including the
@@ -733,8 +733,8 @@ because it was force-added. A report that exists on one disk is not an audit tra
 
 ### H. The order, and the check that the queue is moving
 
-1. A, band by band — S is closed, and so are the class-A singletons and the whole two-to-five band, so the **32**
-   six-to-fifteen-unit pairs come first. (`the-bures-isometries-of-the-bloch-ball` is the head of the queue.)
+1. A, band by band — S is closed, and so are the class-A singletons and the whole two-to-five band, so the **30**
+   six-to-fifteen-unit pairs come first. (`the-darwin-lagrangian` is the head of the queue.)
 2. D3, then D1, then D2 — the internal queue, cheapest class first.
 3. B, band by band, $\hbar$ first inside each pair.
 4. C, after the one probe. There is no step 5: nothing waits on a decision.
