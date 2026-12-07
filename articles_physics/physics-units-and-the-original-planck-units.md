@@ -44,7 +44,7 @@ The second part is the Planck layer. **The corpus uses Planck's set of 1899, bui
 
 **The temporal coordinate is a length in the default writing.** The material position is $\tilde R_\Phi=i r'_t\,e_t+\vec r_\Phi$ with $r'_t$ in metres, and the four coefficients of an element are lengths. The seconds are $t'=r'_t/c$, and $c$ is the only conversion between the two writings; an article that reads a clock states it where the temporal slot is used.
 
-**A wavelength is one full turn of the phase, and it keeps its own letter.** The corpus writes $\lambda_m=1/\nu_m=h/(mc)$, $\lambda_\Phi=h/p_\Phi$ and $\lambda_t=h\,c/E$. The radian form of the same phase gets no letter of its own; it is written where the radian is meant, with the quotient on the page, so that a reader can check a phase against it. A letter for the quotient would hide the quotient under the text, where no reader could reach it.
+**A wavelength is one full turn of the phase, and it keeps its own letter.** With $h=1$ and $c=1$ the corpus writes $\lambda_m=1/\nu_m=1/m$, $\lambda_\Phi=1/p_\Phi$ and $\lambda_t=1/E$. The radian form of the same phase gets no letter of its own; it is written where the radian is meant, with the quotient on the page, so that a reader can check a phase against it. A letter for the quotient would hide the quotient under the text, where no reader could reach it.
 
 ## The Original Planck Units: The 1899 Set
 
@@ -269,9 +269,8 @@ converted like any other dimensioned object — which is why a frequency is conv
 
 ## Summary
 
-**An angle stays.** `rad` names a ratio of two lengths, so it is a label on a pure number and is kept; a frequency is an inverse time and is converted. **$\hbar$ is not a setting either.** The set anchors on $h=1$, and the reduced constant is $h/2\pi=1/(2\pi)$: a page
-that prints $\hbar$ prints that number, and a page that prints $h$ prints nothing, because $h$ is $1$ and a factor of
-one is not written.
+**An angle stays.** `rad` names a ratio of two lengths, so it is a label on a pure number and is kept; a frequency is an inverse time and is converted. **The reduced constant is not a setting either.** The set anchors on $h=1$, and the reduced constant is $1/(2\pi)$: a page that prints the reduced glyph prints that
+number, and a page that prints $h$ prints nothing, because a factor of one is not written.
 
 **Five dimensions.** Length, time, mass, temperature and charge, with $\mathrm{L}$, $\mathrm{T}$, $\mathrm{M}$, $\Theta$ and $\mathrm{Q}$ written only in tables; every other dimension is a product of powers of them. A display carries its whole dimension or none, a conversion goes through a constant on the page, and a pure number is the only argument a transcendental function may take.
 
