@@ -64,9 +64,11 @@ The $CP$ statement, exactly: the sector is real in this basis — the structure 
 | $m_u/m_d$ | $1$, degenerate | $0.47$ | wrong |
 | $m_u/m_c$ | no generation index | $0.0022$ | absent |
 | spatial degeneracy | exact | exact | holds |
+
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 | $CP$ violation | $0$ | $J\approx3\times10^{-5}$ | absent |
 
-$m_e=9.109\times10^{-31}$ kg and $m_d\simeq8.4\times10^{-30}$ kg at the renormalisation scale $2$ GeV give $0.109$; the model gives $3$; the ratio of the two is $27.4$. The reason is structural and cannot be repaired inside the model: the factor three is the ratio of the diagonal's entries, $-3$ against $+1$, and it is the same number that makes the leptoquark heavy — a model whose lepton and quark masses differ by a fixed factor has no freedom left to fix them. What a remedy would have to add, stated as a requirement and not a promise: a second condensate, so the lepton line and the spatial lines can receive different factors; a second Yukawa number, so a phase can survive; and a generation index, so a hierarchy can exist — none of the three is in this model, and the claim is only that the three are necessary.
+$m_e=1.670\times10^{-23}$ and $m_d\simeq1.5\times10^{-22}$ at the renormalisation scale $6.535\times10^{-20}$ give $0.109$; the model gives $3$; the ratio of the two is $27.4$. The reason is structural and cannot be repaired inside the model: the factor three is the ratio of the diagonal's entries, $-3$ against $+1$, and it is the same number that makes the leptoquark heavy — a model whose lepton and quark masses differ by a fixed factor has no freedom left to fix them. What a remedy would have to add, stated as a requirement and not a promise: a second condensate, so the lepton line and the spatial lines can receive different factors; a second Yukawa number, so a phase can survive; and a generation index, so a hierarchy can exist — none of the three is in this model, and the claim is only that the three are necessary.
 
 ### 6. Neutrinos
 
@@ -75,7 +77,7 @@ The neutrino is a Dirac fermion here and its mass is tied to the up quark's: the
 ## What the Sector Does Not Do
 
 - No three generations: the model has four lines and no family label, so a sentence about $m_\mu/m_e$ has no referent here.
-- No loop and no running: the masses are tree-level and defined at the scale of the scalar; comparing with $m_d(2\ \mathrm{GeV})$ imports a renormalisation-group evolution the model does not contain, and the factor $27$ survives it, since the evolution moves $m_d$ by tens of per cent, not by a factor of thirty.
+- No loop and no running: the masses are tree-level and defined at the scale of the scalar; comparing with $m_d(6.535\times10^{-20})$ imports a renormalisation-group evolution the model does not contain, and the factor $27$ survives it, since the evolution moves $m_d$ by tens of per cent, not by a factor of thirty.
 - No hadronic physics: $m_d$ is a Lagrangian parameter and no lattice input is used, so the comparison is at the level of parameters, which is the only level at which the model makes a statement.
 
 ## Five-Sentence Summary

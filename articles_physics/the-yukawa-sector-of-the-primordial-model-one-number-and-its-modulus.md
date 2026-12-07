@@ -101,7 +101,9 @@ The sector makes exactly one ratio prediction, and the measurement rejects it.
 | spatial degeneracy | exact | exact | holds |
 | $CP$ violation | $0$ | $J\approx3\times10^{-5}$ | absent |
 
-The first row is the one to quote. $m_{e}=9.109\times10^{-31}$ kg and $m_{d}\simeq8.379\times10^{-30}$ kg at $2$ GeV give $0.109$; the model gives $3$; the ratio of the two is $27.4$. The arithmetic is three lines and the conclusion is not negotiable.
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+The first row is the one to quote. $m_{e}=1.670\times10^{-23}$ and $m_{d}\simeq1.536\times10^{-22}$ at $6.535\times10^{-20}$ give $0.109$; the model gives $3$; the ratio of the two is $27.4$. The arithmetic is three lines and the conclusion is not negotiable.
 
 The reason is structural and cannot be repaired inside the model. The factor three is the ratio of the condensate's entries, $-3$ against $+1$, and it is the same number that makes the leptoquark heavy.
 
@@ -121,7 +123,7 @@ There is no see-saw within the matrix content and no light neutrino from it. $m_
 
 **No three generations.** The model has four lines and no family label. The three generations are not in this model, and a sentence about $m_{\mu}/m_{e}$ has no referent here.
 
-No loop and no running. The masses above are tree-level and defined at the scale of the condensate. A comparison with $m_{d}(2\,\text{GeV})$ imports a renormalisation-group evolution the model does not contain, and the factor $27$ survives it: the evolution moves $m_d$ by tens of per cent, not by a factor of thirty.
+No loop and no running. The masses above are tree-level and defined at the scale of the condensate. A comparison with $m_{d}(6.535\times10^{-20})$ imports a renormalisation-group evolution the model does not contain, and the factor $27$ survives it: the evolution moves $m_d$ by tens of per cent, not by a factor of thirty.
 
 **No hadronic physics.** $m_{d}$ is a Lagrangian parameter and no lattice input is used. The comparison is at the level of parameters, which is the only level at which the model makes a statement.
 
