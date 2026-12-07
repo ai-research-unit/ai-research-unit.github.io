@@ -9,6 +9,7 @@ $$
 \boxed{\;\frac{dp^\mu}{d\tau}=g_sT^aF^{a\mu\nu}u_\nu,\qquad \frac{dQ^a}{d\tau}=-g_sf^{abc}u^\mu A^b_\mu Q^c;
 \qquad \omega_{\text{colour}}=g_sB,\quad \omega_{\text{spin}}\sim\frac{g_sB}{2m}\;}
 $$
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 
 ## The Corner in Brief
 
@@ -38,7 +39,7 @@ A colour charge does not define a rest frame; its rotation is a gauge transforma
 $\tfrac12$ belongs to the spin; $C_A/C_F$ belongs to the colour. Moving either to the other errs by a factor of order two.
 
 ### 6. The frequencies
-At $g_s=1.5$, $B=0.5\ \mathrm{GeV}^2$: $\omega_{\text{colour}}=0.75$ GeV, $\omega_{\text{spin}}=0.25$ GeV at $m=1.5$ GeV. The ratio is $2m$: mass slows the spin and not the colour.
+At $g_s=1.5$, $B=5.34\times10^{-40}$: $\omega_{\text{colour}}=2.45\times10^{-20}$, $\omega_{\text{spin}}=8.17\times10^{-21}$ at $m=4.90\times10^{-20}$. The ratio is $3$: mass slows the spin and not the colour.
 
 ### 7. The abelian limit is not smooth
 At $f^{abc}=0$ the colour precession vanishes while the Thomas half survives. The twin exists only non-abelianly.
@@ -58,7 +59,7 @@ A gluon's charge precesses with adjoint generators, scaling the frequency by $C_
 1. Wong's equation is a force plus a precession, and the precession is the non-abelian twin of the spin's.
 2. The spin carries a Thomas half from its accelerating frame; the colour carries none.
 3. The $\tfrac12$ and the $C_A/C_F$ ratio are separately booked and cannot be exchanged.
-4. At hadronic values the colour precession is $0.75$ GeV against the spin's $0.25$ GeV.
+4. At hadronic values the colour precession is $2.45\times10^{-20}$ against the spin's $8.17\times10^{-21}$.
 5. The corner refuses the transfer of the half, the identification of frequencies, and a smooth abelian limit.
 
 ## One-Sentence Version
