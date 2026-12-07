@@ -389,8 +389,9 @@ $\mathrm{MeV}^2$, $\mathrm{GeV}^{-2}$ and $\mathrm{MeV}^3$ that carries **two te
 pair accepted, nine pairs gained). Failing files 442 → **458**, failing pairs 216 → **224**, class C 61 → **69** with its
 sites 996 → **1 526**, A 56 → **52**, B 97 → **101**, S 2 unchanged, clean pairs 828 → **820**; internal 46 → **49**
 failing. $\hbar$ stays at **1 746** in 275 files — this session never touched it — and plain $h$ 784 → **1 896** in 217,
-the growth being the instrument's, not the corpus's. Hard distinct 7 494 → **6 644**, with multiplicity 8 606. Sentences
-223, unchanged.
+the growth being the instrument's, not the corpus's. Hard rows 7 494 → **6 644** — read 8 704 at the moment all three
+shapes were in and nothing had been written, so the pass removed 2 060 rows from a corpus that the instrument had just
+grown by 1 210. Sentences 223, unchanged.
 
 **The instrument this session was the work.** The twenty-second block ended on a grep bound: 1 214 `h^{n}`, 2 614 `h}`,
 384 `/h`, 282 sweep-clean files carrying at least one, and the three exclusions (the quaternion unit $h$, the Higgs field
