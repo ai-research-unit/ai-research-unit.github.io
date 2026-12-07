@@ -21,7 +21,7 @@ A convention is not a description. Nothing in the algebra forces $\theta$ rather
 | $\lambda$ | a wavelength, $\lambda=1/\nu$ | $\lambda_m$, $\lambda_\Phi$, $\lambda_t$ |
 | $\eta$ | an eigenvalue | $\eta$, $\eta_\pm$, $\eta_{1,2}$, $\eta_1\dots\eta_N$, $\eta_i$, $\eta_n$, conjugate $\bar\eta$ |
 | $i$ | the scalar imaginary, $i^{2}=-1$ | — |
-| $c$ | the speed of light, $t'=r'_t/c$ | $c_{\mathrm{loc}}$ for a local value |
+| $c$ | the speed of light, $t'=r'_t$ | $c_{\mathrm{loc}}$ for a local value |
 | $\Phi$ | the material sector | $\mathbb{B}_\Phi$, $\tilde Q_\Phi$, $\tilde\nabla_\Phi$, $\lambda_\Phi$ |
 | $\Psi$ | the informational sector | $\mathbb{B}_\Psi$, $\tilde\Psi$ carriers, "the $\Psi$ slice" |
 | $\tau$ | the proper time, $q_t$ read along a world line | a lifetime keeps the letter with the system as subscript |

@@ -19,7 +19,7 @@ because $e\le\min(g,g_{\mathrm Y})$; the two restrictions cannot be replaced by 
 discrete. The union is not derivable from either parent, and its one constructive step is a single covariant
 derivative applied to all three carriers, which is what makes "one charge" a property of the object rather than an
 assumption about the world. The integral of that density is the general display with $\mathcal L=\mathcal L_{\text{Model}}$
-and $\mathrm{d}^4r=\mathrm{d}^4r_\Phi/c$: it preserves the five lines, three carriers and four numbers and raises the
+and $\mathrm{d}^4r=\mathrm{d}^4r_\Phi$: it preserves the five lines, three carriers and four numbers and raises the
 dimension to $[h]$, adding the functional, the variational principle, the phase and the boundary and no row.
 
 **What this note is not.** It is not a new derivation: every step below is quoted from an article that owns it, and
@@ -32,7 +32,7 @@ It does not re-check the physics. It does not touch the public articles. And it 
 to one density. It states the boxed result
 
 $$
-S\equiv\frac{1}{c}\int d^{4}r_{\Phi}\;\mathcal L,
+S\equiv\int d^{4}r_{\Phi}\;\mathcal L,
 \qquad
 [S]=\text{action}=\left[\frac{h}{2\pi}\right]=[h]=ML^{2}T^{-1},
 $$
@@ -76,20 +76,19 @@ action is a functional of a configuration over a region. Everything that needs m
 boundary, the phase, the Legendre transform — begins at the integral. This is the first article's content and it is
 not repeated here.
 
-**The measure, in two writings.** The corpus integrates in $\mathrm{d}^{4}r_{\Phi}$, four lengths, with the conversion
-$1/c$ in front. The Model and QED write $\mathrm{d}^{4}r$, the four-volume, with no conversion in front. They are the
+**The measure, in two writings.** The corpus integrates in $\mathrm{d}^{4}r_{\Phi}$, four lengths, with the conversion, which is one here, in front. The Model and QED write $\mathrm{d}^{4}r$, the four-volume, with no conversion in front. They are the
 same number:
 
 $$
-\mathrm{d}^{4}r=\mathrm{d}t'\,\mathrm{d}^{3}r=\frac{\mathrm{d}r'_{t}}{c}\,\mathrm{d}^{3}r
-=\frac{\mathrm{d}^{4}r_{\Phi}}{c},
+\mathrm{d}^{4}r=\mathrm{d}t'\,\mathrm{d}^{3}r=\mathrm{d}r'_{t}\,\mathrm{d}^{3}r
+=\mathrm{d}^{4}r_{\Phi},
 \qquad
-\int\mathrm{d}^{4}r\;\mathcal L=\frac{1}{c}\int\mathrm{d}^{4}r_{\Phi}\;\mathcal L .
+\int\mathrm{d}^{4}r\;\mathcal L=\int\mathrm{d}^{4}r_{\Phi}\;\mathcal L .
 $$
 
 So the Model's display is the general display with the conversion already divided out. This is worth stating because
 the two articles write the same measure with two symbols, and a reader comparing them line by line will otherwise
-think a factor of $c$ has been lost.
+think a conversion has been lost.
 
 **Which object fixes what.** The division of labour is exact and worth a table, because it is the answer to "which
 article owns which half".
@@ -206,7 +205,7 @@ zero. The Model's branch sets the vector mass to zero and keeps the quartic.
 | $q$ | every covariant derivative | $M^{1/2}L^{1/2}=[e]\,[h]$ | free, measured |
 | $m_{1/2}$ | $\bar\psi\psi$, through $2\pi\nu_{1/2}$ | $M$ | free, measured |
 | $m_0$ | $\tilde\Xi^{\natural}\tilde\Xi$, through $4\pi^{2}\nu_0^{2}$ | $M$ | free, unmeasured |
-| $\varpi_{\mathrm{cpl}}$ | $(\mathrm{Sc}\,\tilde\Xi^{\natural}\tilde\Xi)^{2}$ | $M^{-1}L^{-3}T^{2}=1/(\hbar c)$ | free; sign fixed positive |
+| $\varpi_{\mathrm{cpl}}$ | $(\mathrm{Sc}\,\tilde\Xi^{\natural}\tilde\Xi)^{2}$ | $M^{-1}L^{-3}T^{2}=1/\hbar$ | free; sign fixed positive |
 | $m_1$ | $\tilde A\tilde A^{\natural}$ | $M$ | $0$ in this branch |
 
 **Why four and not five.** The two branches are the two ways to print four from five. The Model keeps the quartic and
@@ -214,8 +213,8 @@ sets $m_1=0$, because its photon is the Maxwell field; the parent ledger keeps t
 zero, because its scalar sector is a doublet. *Four Numbers, Two Units, and the Fifth Number the Other Branch Needs*
 states both counts and the rule that produces them; the Model's article prints only its own.
 
-**The two units.** $h$ and $c$ multiply no row. $h$ appears in $2\pi q/h$ and in the mass frequencies $mc/h$; $c$
-appears inside $\tilde F$ and in the relation between $r'_{t}$ and $t'$. The census test is the one the action
+**The two units.** $h$ multiplies no row and $c$ is one. $h$ appears in $2\pi q/h$ and in the mass frequencies $m/h$; $c$
+is the conversion between $r'_{t}$ and $t'$. The census test is the one the action
 articles use: a parameter multiplies a row's coefficient, a unit does not. So the functional has four parameters and
 two unit conversions, and a count of six would be a count in the wrong kind.
 
@@ -292,7 +291,7 @@ has two real components, and the $\tfrac12$ is absorbed into the pair. The row i
 same coefficient; the degree-of-freedom count has doubled. That is open point **O4**, and it is the reason the
 Model's scalar carries "the particle and its antiparticle" as two polarisations.
 
-*The mass as a wave number.* $2\pi\nu_{1/2}$ and $4\pi^{2}\nu_0^{2}$ are $m_{1/2}c/\hbar$ and $(m_0c/\hbar)^{2}$ with
+*The mass as a wave number.* $2\pi\nu_{1/2}$ and $4\pi^{2}\nu_0^{2}$ are $m_{1/2}/\hbar$ and $(m_0/\hbar)^{2}$ with
 $\hbar=h/2\pi$. The corpus refuses to name $\hbar$, so the mass enters as a frequency and the $2\pi$'s are carried
 explicitly. This is not a choice of units; it is the bookkeeping that makes $\bar\psi\psi$ — dimension $MT^{-2}$ in the
 corpus's grading — close on an energy density when multiplied by an inverse length.
@@ -312,11 +311,11 @@ two terms and not a new structure.
 
 ## 8. The Integral Applied
 
-**The display.** With $\mathcal L_{\text{Model}}$ the five-line expression and $\mathrm{d}^{4}r=\mathrm{d}^{4}r_\Phi/c$,
+**The display.** With $\mathcal L_{\text{Model}}$ the five-line expression and $\mathrm{d}^{4}r=\mathrm{d}^{4}r_\Phi$,
 
 $$
 S_{\text{Model}}=\int\mathrm{d}^{4}r\;\mathcal L_{\text{Model}}
-=\frac{1}{c}\int\mathrm{d}^{4}r_{\Phi}\;\mathcal L_{\text{Model}} .
+=\int\mathrm{d}^{4}r_{\Phi}\;\mathcal L_{\text{Model}} .
 $$
 
 **What the integral preserves.** The five lines, the three carriers and the four printed numbers. Linearity forbids the
@@ -342,10 +341,10 @@ article that does is *A Particular Case of the SMEFT Lagrangian*.
 
 ## 9. Checks
 
-Each check is arithmetic a reader can repeat. All are made with $c$ and $h$ carried.
+Each check is arithmetic a reader can repeat. All are made with $h$ carried.
 
-1. **One constant of action, four disguises.** $2\pi\nu_{1/2}=m_{1/2}c/\hbar$,
-   $4\pi^{2}\nu_0^{2}=(m_0c/\hbar)^{2}$, $2\pi q/h=q/\hbar$, and the phase $e^{2\pi iS/h}=e^{iS/\hbar}$, with
+1. **One constant of action, four disguises.** $2\pi\nu_{1/2}=m_{1/2}/\hbar$,
+   $4\pi^{2}\nu_0^{2}=(m_0/\hbar)^{2}$, $2\pi q/h=q/\hbar$, and the phase $e^{2\pi iS/h}=e^{iS/\hbar}$, with
    $\hbar=h/2\pi$. The Model writes every $2\pi$ explicitly and never names $\hbar$. That is the corpus's convention
    and it is internally consistent — except in the phase, which is **O1**.
 2. **The row arithmetic.** $5+1+43=49$, and the sibling ledger's $5+3+41=49$. The difference is rows $48$–$49$, which
@@ -356,13 +355,13 @@ Each check is arithmetic a reader can repeat. All are made with $c$ and $h$ carr
    the count of parameters, and the two units are not in it.
 5. **The arity in $q$.** $q^{0}$ free, $q^{1}$ three-point, $q^{2}$ seagull, and nothing higher. Three vertex types
    from one constant.
-6. **The measure dictionary.** $\mathrm{d}^{4}r=\mathrm{d}^{4}r_\Phi/c$, so
-   $\int\mathrm{d}^{4}r\,\mathcal L=(1/c)\int\mathrm{d}^{4}r_\Phi\,\mathcal L$; the conversion stands once, and
+6. **The measure dictionary.** $\mathrm{d}^{4}r=\mathrm{d}^{4}r_\Phi$, so
+   $\int\mathrm{d}^{4}r\,\mathcal L=\int\mathrm{d}^{4}r_\Phi\,\mathcal L$; the conversion stands once, and
    $[\mathrm{d}^{4}r]=L^{3}T$.
 7. **The mass terms close.** $[\bar\psi\psi]=MT^{-2}$ and $[2\pi\nu]=L^{-1}$, so the row is $ML^{-1}T^{-2}$;
    $[\tilde\Xi^{\natural}\tilde\Xi]=MLT^{-2}$ and $[4\pi^{2}\nu^{2}]=L^{-2}$, so that row closes too.
 8. **The quartic closes.** $[(\mathrm{Sc}\,\tilde\Xi^{\natural}\tilde\Xi)^{2}]=M^{2}L^{2}T^{-4}$ and
-   $[\varpi_{\mathrm{cpl}}]=M^{-1}L^{-3}T^{2}=1/(\hbar c)$, so the row is $ML^{-1}T^{-2}$.
+   $[\varpi_{\mathrm{cpl}}]=M^{-1}L^{-3}T^{2}=1/\hbar$, so the row is $ML^{-1}T^{-2}$.
 
 ## 10. Open Points
 
@@ -396,7 +395,7 @@ outside the census. *Action:* say so, once, where the five lines are counted.
 
 **O6. The quartic's dimension, recomputed.** *Four Numbers* gives $\varpi_{\mathrm{cpl}}$ the dimension
 $(\text{field})^{-2}(\text{length})^{-4}$. With $[\tilde\Xi]=M^{1/2}L^{1/2}T^{-1}$ that is $M^{-1}L^{-5}T^{2}$, while
-the monomial fixes $M^{-1}L^{-3}T^{2}=1/(\hbar c)$ — a difference of $L^{-2}$. *Action:* confirm which is intended;
+the monomial fixes $M^{-1}L^{-3}T^{2}=1/\hbar$ — a difference of $L^{-2}$. *Action:* confirm which is intended;
 the monomial's value is the one the row check accepts.
 
 **O7. Two fives, and they are different lists.** The Model's "five terms" counts lines; *Four Numbers*' "five
@@ -409,11 +408,11 @@ claim.
 | Symbol | Meaning |
 |---|---|
 | $\mathcal L_{\text{Model}}$ | the five-line density of *The Model: One Lagrangian, Three Carriers, and One Charge* |
-| $S_{\text{Model}}$ | its integral, $(1/c)\int\mathrm{d}^{4}r_\Phi\,\mathcal L_{\text{Model}}$ |
-| $\mathrm{d}^{4}r$ | the four-volume element of the Model's and QED's writing, $\mathrm{d}^{4}r_\Phi/c$, dimension $L^{3}T$ |
+| $S_{\text{Model}}$ | its integral, $\int\mathrm{d}^{4}r_\Phi\,\mathcal L_{\text{Model}}$ |
+| $\mathrm{d}^{4}r$ | the four-volume element of the Model's and QED's writing, $\mathrm{d}^{4}r_\Phi$, dimension $L^{3}T$ |
 | $\mathrm{d}^{4}r_\Phi$ | the corpus's measure, four lengths, dimension $L^{4}$ |
 | $\tilde\nabla_{\mathrm{gco},\Phi}$ | $\tilde\nabla_\Phi+\frac{2\pi iq}{h}\tilde A_\Phi$, the one covariant derivative |
-| $\nu_{1/2},\ \nu_0$ | $m_{1/2}c/h$, $m_0c/h$; $2\pi\nu=mc/\hbar$ |
-| $\varpi_{\mathrm{cpl}}$ | the quartic coupling, $1/(\hbar c)$ in the corpus's grading |
+| $\nu_{1/2},\ \nu_0$ | $m_{1/2}/h$, $m_0/h$; $2\pi\nu=m/\hbar$ |
+| $\varpi_{\mathrm{cpl}}$ | the quartic coupling, $1/\hbar$ in the corpus's grading |
 | $\hbar$ | written $h/2\pi$ everywhere in the corpus and named here only because this note is internal |
 | $5+1+43$ | the census arithmetic of this branch; the sibling's is $5+3+41$ |

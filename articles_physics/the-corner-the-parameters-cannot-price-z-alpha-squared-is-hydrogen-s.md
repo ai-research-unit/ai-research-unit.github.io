@@ -23,7 +23,7 @@ $$
 \boxed{\;
 (Z\alpha)^{2}=5.3\times10^{-5},
 \qquad
-4.444\times10^{-28}=\frac{Z^{2}\alpha^{2}m_ec^{2}}{2},
+4.444\times10^{-28}=\frac{Z^{2}\alpha^{2}m_e}{2},
 \qquad
 \frac{4.444\times10^{-28}}{3.065\times10^{-20}}=1.4\times10^{-8}
 \;}
@@ -43,14 +43,14 @@ does carry.
 
 The non-relativistic corner is reached by $v\to0$, and in a hydrogenic atom the velocity is fixed by the coupling.
 
-**The velocity.** A Coulomb bound state has $v=Z\alpha c$ in the Bohr model, and the virial theorem makes the same
+**The velocity.** A Coulomb bound state has $v=Z\alpha$ in the Bohr model, and the virial theorem makes the same
 statement for the expectation values. For hydrogen, $v=7.3\times10^{-3}$ and $(v)^{2}=5.3\times10^{-5}$. The
 corner is turned by a factor $2\times10^{4}$ in the squared ratio, which is why hydrogen is the corner's showcase.
 
 **The energy.** The binding energy is
 
 $$
-E_n=-\frac{Z^{2}\alpha^{2}m_ec^{2}}{2n^{2}},
+E_n=-\frac{Z^{2}\alpha^{2}m_e}{2n^{2}},
 $$
 
 so the ground state sits $4.444\times10^{-28}$ below the threshold. The same $\alpha^{2}$ appears in the energy and in the
@@ -91,8 +91,7 @@ corrections, not the object they correct, and that distinction is the article's 
 The corner's value is not a property of the density. It is a property of a solution of the density's equations, and
 the solution needs an object the density does not contain.
 
-**What $(Z\alpha)^{2}$ is.** It is the square of the ratio of two velocities: the electron's orbital velocity and the
-speed of light. The orbital velocity is set by the binding potential, and the binding potential is set by the proton's
+**What $(Z\alpha)^{2}$ is.** It is the square of the electron's orbital velocity, the speed of light being one. The orbital velocity is set by the binding potential, and the binding potential is set by the proton's
 charge. The number therefore depends on the proton, and the proton is not one of the nineteen parameters.
 
 **What the density supplies.** The density supplies the electron field, the photon field, the charge $e$ and the
@@ -152,7 +151,7 @@ a reader mistakes it for a table of accuracies.
 
 The proton is imported once as a charge and once as a mass, and the second import is the larger of the two.
 
-**The reduced mass.** The Rydberg is not $\alpha^{2}m_ec^{2}/2$ but $\alpha^{2}\mu c^{2}/2$, with
+**The reduced mass.** The Rydberg is not $\alpha^{2}m_e/2$ but $\alpha^{2}\mu/2$, with
 $\mu=m_em_p/(m_e+m_p)$. The correction is
 
 $$

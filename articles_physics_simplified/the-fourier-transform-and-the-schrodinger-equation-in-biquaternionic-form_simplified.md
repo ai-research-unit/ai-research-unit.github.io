@@ -25,7 +25,7 @@ Replacing $i$ by $\tilde Z$ with $\tilde Z^{2}=-e_t$ sends the symbol to $\sigma
 
 ### 4. The zero set is two points, not a shell, and it is even about the mean
 
-A first-order equation has no dispersion surface: the symbol depends on $\omega$ alone, because the constant setting carries no spatial derivative, so its zero set is a subset of the real line. The Klein–Gordon symbol is $\nu_t'^{2}-\nu_\Phi^{2}-\nu_m^{2}$ with $2\pi\nu_t'=\omega/c$ and its zero set is a two-sheeted hyperboloid; the first-order equation's dispersion relation defines the frequency rather than constraining the field. The count agrees: the symbol is one element times one number, four complex conditions on four complex unknowns, so a fifth condition would have nothing to be.
+A first-order equation has no dispersion surface: the symbol depends on $\omega$ alone, because the constant setting carries no spatial derivative, so its zero set is a subset of the real line. The Klein–Gordon symbol is $\nu_t'^{2}-\nu_\Phi^{2}-\nu_m^{2}$ with $2\pi\nu_t'=\omega$ and its zero set is a two-sheeted hyperboloid; the first-order equation's dispersion relation defines the frequency rather than constraining the field. The count agrees: the symbol is one element times one number, four complex conditions on four complex unknowns, so a fifth condition would have nothing to be.
 
 | Equation | Order in time | Symbol's $\omega$-dependence | Symmetry of the zero set | Partner of a mode at $\omega$ |
 | --- | --- | --- | --- | --- |
@@ -33,7 +33,7 @@ A first-order equation has no dispersion surface: the symbol depends on $\omega$
 | Klein–Gordon | second | quadratic | $\omega\mapsto-\omega$ | $-\omega$ |
 | Dirac | second | quadratic through the norm | $\omega\mapsto-\omega$ | $-\omega$ |
 
-The determinant is a quadratic in $(f_{\mathrm{frq}}-h_t)^{2}$, so it is even about $\omega=2\pi h_t$ and not about zero, and the symmetry is exact for every Hermitian $\tilde H_\Psi$. With $h_t=0.4$, $\lvert\vec h_\Psi\rvert=0.616441$ and the frequency in units of $\nu_mc$, the zeros are at $\omega=-1.3599$ and $\omega=6.3865$; at $\omega=1.2$ the determinant is $0.1131$ and at $\omega=-1.2$ it is $0.0009$. The table is not a statement that negative-frequency solutions of the second-order equations are particles; it is about zero sets. It explains why the Schrödinger equation has no pair creation: the mirror of a solution is not a solution of the same equation unless $\omega$ maps to itself; when $h_t=0$ the symmetry does become $\omega\mapsto-\omega$, the closest the first-order case comes to the second-order one.
+The determinant is a quadratic in $(f_{\mathrm{frq}}-h_t)^{2}$, so it is even about $\omega=2\pi h_t$ and not about zero, and the symmetry is exact for every Hermitian $\tilde H_\Psi$. With $h_t=0.4$, $\lvert\vec h_\Psi\rvert=0.616441$ and the frequency in units of $\nu_m$, the zeros are at $\omega=-1.3599$ and $\omega=6.3865$; at $\omega=1.2$ the determinant is $0.1131$ and at $\omega=-1.2$ it is $0.0009$. The table is not a statement that negative-frequency solutions of the second-order equations are particles; it is about zero sets. It explains why the Schrödinger equation has no pair creation: the mirror of a solution is not a solution of the same equation unless $\omega$ maps to itself; when $h_t=0$ the symmetry does become $\omega\mapsto-\omega$, the closest the first-order case comes to the second-order one.
 
 ### 5. The count of poles, and what the transform does not do
 

@@ -39,8 +39,8 @@ $$
 $$
 
 $$
-\boxed{\;c^{2}d\tau^{2}=-\langle d\tilde R_\Phi\rangle_{\natural}
-=c^{2}d{r'_t}^{2}-\bigl(dr_x^{2}+dr_y^{2}+dr_z^{2}\bigr)\;}
+\boxed{\;d\tau^{2}=-\langle d\tilde R_\Phi\rangle_{\natural}
+=d{r'_t}^{2}-\bigl(dr_x^{2}+dr_y^{2}+dr_z^{2}\bigr)\;}
 $$
 
 $$
@@ -50,28 +50,28 @@ $$
 **The four-velocity and the rapidity.**
 
 $$
-\boxed{\;\tilde V_\Phi=\frac{d\tilde R_\Phi}{d\tau}=\gamma\bigl(ic\,e_t+\vec v\bigr)\;}
+\boxed{\;\tilde V_\Phi=\frac{d\tilde R_\Phi}{d\tau}=\gamma\bigl(i\,e_t+\vec v\bigr)\;}
 $$
 
 $$
-\langle\tilde V_\Phi\rangle_{\natural}=\gamma^{2}\bigl(-c^{2}+\vec v^{2}\bigr)=-c^{2},
+\langle\tilde V_\Phi\rangle_{\natural}=\gamma^{2}\bigl(-1+\vec v^{2}\bigr)=-1,
 $$
 
 $$
-v=c\tanh\theta_{\mathrm{rpd}},\qquad \gamma=\cosh\theta_{\mathrm{rpd}},\qquad \gamma v=c\sinh\theta_{\mathrm{rpd}} .
+v=\tanh\theta_{\mathrm{rpd}},\qquad \gamma=\cosh\theta_{\mathrm{rpd}},\qquad \gamma v=\sinh\theta_{\mathrm{rpd}} .
 $$
 
-**The non-trivial claim.** The unit-norm condition on the four-velocity is the statement $\gamma^{2}(1-v^{2}/c^{2})=1$, and it is *one* equation. The rapidity is the logarithm of the two eigenvalues of the velocity, so the additive parameter of the boost is spectral.
+**The non-trivial claim.** The unit-norm condition on the four-velocity is the statement $\gamma^{2}(1-v^{2})=1$, and it is *one* equation. The rapidity is the logarithm of the two eigenvalues of the velocity, so the additive parameter of the boost is spectral.
 
 **The particle's momentum and mass.**
 
 $$
-\tilde P_\Phi=m\tilde V_\Phi=i\frac{E}{c}e_t+\vec p,\qquad
-\boxed{\;m^{2}c^{2}=-\langle\tilde P_\Phi\rangle_{\natural}\;}
+\tilde P_\Phi=m\tilde V_\Phi=iE e_t+\vec p,\qquad
+\boxed{\;m^{2}=-\langle\tilde P_\Phi\rangle_{\natural}\;}
 $$
 
 $$
-\tilde P_\Phi=2i\frac{E}{c}\tilde\Pi_{\mathrm{id}}(-\vec u),\qquad \tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u).
+\tilde P_\Phi=2iE\tilde\Pi_{\mathrm{id}}(-\vec u),\qquad \tilde\Pi_{\mathrm{id}}(\vec u)=\tfrac12(e_t+i\vec u).
 $$
 
 **The non-trivial claim.** The mass is the norm, and the norm of a null momentum is zero. For the null case the mass term is not supplied by the cone: the corpus states explicitly what the cone derives (the dispersion relation at $m=0$) and what must be added (the identification of $E$ with a frequency, and therefore $\frac{1}{2\pi}$).
@@ -79,18 +79,18 @@ $$
 **The action, and the Hamilton–Jacobi equation.**
 
 $$
-S=-mc\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}},\qquad
+S=-m\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}},\qquad
 \tilde p\,\tilde\Xi=\bigl(\vec\nabla_\Phi S-i \frac{1}{2\pi}\vec\nabla_\Phi\ln A\bigr)\tilde\Xi,
 $$
 
 $$
-\boxed{\;\frac{E^{2}}{c^{2}}-|\vec p|^{2}=m^{2}c^{2}\;}
+\boxed{\;E^{2}-|\vec p|^{2}=m^{2}\;}
 $$
 
 and with minimal coupling,
 
 $$
-\boxed{\;\frac{1}{c^{2}}\bigl(\partial_tS+ϙ\digamma_{\mathrm{pot}}\bigr)^{2}-\bigl|\nabla S-ϙ\vec A\bigr|^{2}=m^{2}c^{2}\;}
+\boxed{\;\bigl(\partial_tS+ϙ\digamma_{\mathrm{pot}}\bigr)^{2}-\bigl|\nabla S-ϙ\vec A\bigr|^{2}=m^{2}\;}
 $$
 
 **The Lorentz force, and where it comes from.** Differentiating the Hamilton–Jacobi equation along the trajectory:
@@ -109,7 +109,7 @@ $$
 **Stress–energy and the field action.**
 
 $$
-S[\tilde\Xi]=\int\mathcal L\,d^{4}r,\qquad d^{4}r=c\,dr'_t\,dr_x\,dr_y\,dr_z,\qquad \sum_{\imath}\partial_{\imath} T_{{\imath}{\jmath}}=0,
+S[\tilde\Xi]=\int\mathcal L\,d^{4}r,\qquad d^{4}r=dr'_t\,dr_x\,dr_y\,dr_z,\qquad \sum_{\imath}\partial_{\imath} T_{{\imath}{\jmath}}=0,
 $$
 
 $$
@@ -141,7 +141,7 @@ and the orbit lies in a plane. In the algebra the plane is a two-dimensional sub
 $$
 \frac{1}{2m}\langle\vec\nabla_\Phi S\rangle_{\natural}=E-V
 \quad\text{relativistically:}\quad
-\frac{(\partial_tS)^{2}}{c^{2}}-|\nabla S|^{2}=m^{2}c^{2},
+(\partial_tS)^{2}-|\nabla S|^{2}=m^{2},
 $$
 
 and the corpus writes the four variants (plain and coupled, with and without the variational principle) with the same result. The coupled case adds a mass matrix; its diagonalisation is a congruence, so the two mass eigenstates are the two eigenvalues.
@@ -163,7 +163,7 @@ $$
 and the small-acceleration limit gives the standard rate
 
 $$
-\vec\omega_T=\frac{1}{c^{2}}\frac{\gamma^{2}}{\gamma+1}\,\vec a\times\vec v .
+\vec\omega_T=\frac{\gamma^{2}}{\gamma+1}\,\vec a\times\vec v .
 $$
 
 **The non-trivial claim.** Thomas precession is not a dynamical effect. It is the non-closure of the boost subgroup, and it appears in the algebra as the rotation factor of the product of two boost rotors:
@@ -175,13 +175,13 @@ $$
 **The classical spinning particle.** The Bargmann–Michel–Telegdi equation is
 
 $$
-\boxed{\;\frac{dS_{\imath}}{d\tau}=\frac{ϙ}{m}\Bigl[\frac{g}{2}\sum_{\jmath} F_{{\imath}{\jmath}}S_{\jmath}-\Bigl(\frac{g}{2}-1\Bigr)\frac{1}{c^{2}}v_{\imath} B\Bigr],\qquad B=\sum_{\lambda,{\jmath}}S_\lambda F_{\lambda{\jmath}}v_{\jmath}\;}
+\boxed{\;\frac{dS_{\imath}}{d\tau}=\frac{ϙ}{m}\Bigl[\frac{g}{2}\sum_{\jmath} F_{{\imath}{\jmath}}S_{\jmath}-\Bigl(\frac{g}{2}-1\Bigr)v_{\imath} B\Bigr],\qquad B=\sum_{\lambda,{\jmath}}S_\lambda F_{\lambda{\jmath}}v_{\jmath}\;}
 $$
 
 and in the algebra
 
 $$
-\frac{d\tilde S_\Psi}{d\tau}=\frac{ϙ}{m}\Bigl[\frac{g}{2}\mathrm F(\tilde S_\Psi)-\Bigl(\frac{g}{2}-1\Bigr)\frac{1}{c^{2}}\bigl\langle\tilde S_\Psi,\mathrm F(\tilde V_\Phi)\bigr\rangle\tilde V_\Phi\Bigr],
+\frac{d\tilde S_\Psi}{d\tau}=\frac{ϙ}{m}\Bigl[\frac{g}{2}\mathrm F(\tilde S_\Psi)-\Bigl(\frac{g}{2}-1\Bigr)\bigl\langle\tilde S_\Psi,\mathrm F(\tilde V_\Phi)\bigr\rangle\tilde V_\Phi\Bigr],
 $$
 
 $$
@@ -193,7 +193,7 @@ $$
 **The Dirac limits.** The non-quantum limit of the polar Dirac equation gives the same Hamilton–Jacobi equation as the scalar case, plus a spin transport equation:
 
 $$
-\tilde\nabla_\Phi\tilde\Xi=2\pi 1\Bigl(\frac{\partial_tS_{\tilde\Xi}}{c}e_t+i\nabla S_{\tilde\Xi}\Bigr)\tilde\Xi+O(\varepsilon_{\mathrm{ad}}).
+\tilde\nabla_\Phi\tilde\Xi=2\pi 1\Bigl(\partial_tS_{\tilde\Xi}e_t+i\nabla S_{\tilde\Xi}\Bigr)\tilde\Xi+O(\varepsilon_{\mathrm{ad}}).
 $$
 
 The spin does not enter the trajectory at leading order; it enters at the next order, as the BMT equation above.
@@ -229,7 +229,7 @@ $$
 **Causality as an information barrier.**
 
 $$
-\langle\tilde Q_{qp}\rangle_{\natural}=-c^{2}(\delta r'_t)^{2}+|\delta\vec r|^{2},\qquad
+\langle\tilde Q_{qp}\rangle_{\natural}=-(\delta r'_t)^{2}+|\delta\vec r|^{2},\qquad
 p\preceq q\iff \langle\tilde Q_{qp}\rangle_{\natural}\le0\ \text{and}\ \delta r'_t\ge0 .
 $$
 
@@ -245,7 +245,7 @@ A signal that travels on the cone carries a null element, and a null element ann
 
 $$
 z=h_t+i\,r'_t,\qquad
-\boxed{\;z\mapsto iz=-r'_t+i\,ct\;}
+\boxed{\;z\mapsto iz=-r'_t+i\,t\;}
 $$
 
 $$
@@ -265,13 +265,13 @@ $$
 **The category in six formulas.**
 
 $$
-c^{2}d\tau^{2}=-\langle d\tilde R_\Phi\rangle_{\natural},\qquad
-\tilde V_\Phi=\gamma(ic\,e_t+\vec v),\qquad
-m^{2}c^{2}=-\langle\tilde P_\Phi\rangle_{\natural},
+d\tau^{2}=-\langle d\tilde R_\Phi\rangle_{\natural},\qquad
+\tilde V_\Phi=\gamma(i\,e_t+\vec v),\qquad
+m^{2}=-\langle\tilde P_\Phi\rangle_{\natural},
 $$
 
 $$
-\frac{E^{2}}{c^{2}}-|\vec p|^{2}=m^{2}c^{2},\qquad
+E^{2}-|\vec p|^{2}=m^{2},\qquad
 \frac{d\vec\pi}{dt}=ϙ(\vec E+\vec v\times\vec B),\qquad
 \sum_{\imath}\partial_{\imath} T_{{\imath}{\jmath}}=0 .
 $$

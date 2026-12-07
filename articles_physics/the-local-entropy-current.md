@@ -29,10 +29,10 @@ What the current is not. It is not the entropy functional's gradient, and it is 
 
 ### The definition
 
-The entropy current is the proper entropy density carried along the flow, and the flow element supplies the direction. With the flow element of [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html), $\tilde V_\Phi=\gamma c\left(ie_t+\vec\beta_{\mathrm{vel}}\right)$, and with $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$, the entropy current is the element
+The entropy current is the proper entropy density carried along the flow, and the flow element supplies the direction. With the flow element of [The Local Thermal State of a Fluid](the-local-thermal-state-of-a-fluid.html), $\tilde V_\Phi=\gamma\left(ie_t+\vec\beta_{\mathrm{vel}}\right)$, and with $\langle\tilde V_\Phi\rangle_{\natural}=-1$, the entropy current is the element
 
 $$
-\tilde J_{\Phi,\mathrm{ent}}=\frac{s_{\mathrm{ent}}}{c}\,\gamma c\left(e_t+\vec\beta_{\mathrm{vel}}\right)
+\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right)
 =s_{\mathrm{ent}}\,\gamma\left(e_t+\vec\beta_{\mathrm{vel}}\right),
 $$
 
@@ -140,7 +140,7 @@ For a pure shear, $\theta=0$ and $\partial_{\imath} T=0$, so $\sigma_{\mathrm{en
 
 On the solutions of the polar form the entropy density of the state is zero — the state is pure — so the entropy current of this article is the zero element and the second law reads $0\ge0$. **A reader who expects $Q_{\mathrm{qnt}}$ to appear as a source in the production will not find it**, and the absence is a statement: gradient corrections do not dissipate.
 
-The conservation of the stress is a separate equation from the second law. With $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$ and with the quantum part of the stress included, the conservation law is
+The conservation of the stress is a separate equation from the second law. With $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ and with the quantum part of the stress included, the conservation law is
 
 $$
 \mathrm{Sc}\left((\tilde\nabla_\Phi)^{\natural}\tilde\Sigma_\Psi\right)=0
@@ -149,7 +149,7 @@ $$
 on the fields that solve the equation of motion, and it holds *because* the flow obeys the mass shell that $Q_{\mathrm{qnt}}$ modifies,
 
 $$
-\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2m\,Q_{\mathrm{qnt}},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2m\,Q_{\mathrm{qnt}},
 $$
 
 quoted from [The Klein–Gordon Equation in Biquaternionic Polar Variables](../articles_internal/archives/Relativistic%20Quantum%20Theory/the-klein-gordon-equation-in-biquaternionic-polar-variables.html). **The quantum potential appears in the mass shell and not in the production**, and that placement is the content of the polar-form article's derivation: the correction is what the flow has to satisfy, not what the flow leaks.
@@ -204,7 +204,7 @@ The self-contraction is the proper entropy density squared, $J_{\Phi,\mathrm{ent
 
 The second law is one divergence, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde J_{\Phi,\mathrm{ent}})=\partial_t(s_{\mathrm{ent}}\gamma)+\partial_{\imath}(s_{\mathrm{ent}}\gamma\beta_{\mathrm{vel},k})=\sigma_{\mathrm{ent}}\ge0$. An ideal fluid has $\sigma_{\mathrm{ent}}=0$ because $\sigma_{\mathrm{spc}}$ is constant along the flow; off equilibrium the production is $\sigma_{\mathrm{ent}}=T^{-1}(\zeta\theta^{2}+2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},\imath\jmath}\sigma_{\mathrm{sh},\imath\jmath}+\kappa_{\mathrm{th}}\partial_{\imath} T\,\partial_{\imath} T/T)$ plus relaxation terms, a sum of squares whose sign is the non-negativity of the transport coefficients. Evaluated once at $T=2$, the three terms of the bracket are $\zeta\theta^{2}=0.025\,000$, $2\digamma_{\mathrm{vis}}\sigma_{\mathrm{sh},\imath\jmath}\sigma_{\mathrm{sh},\imath\jmath}=0.120\,000$ and $\kappa_{\mathrm{th}}\partial_{\imath} T\,\partial_{\imath} T/T=0.010\,000$, which is $\sigma_{\mathrm{ent}}=0.077\,500$ after the division by $T$.
 
-The quantum part does not enter the production. It enters the mass shell, $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}}$, and the stress is conserved on the flows that obey it; the pure state has no entropy, so its current vanishes and the second law is saturated. Entropy from a quantum fluid comes from friction between the component that carries the quantum stress and the component that carries the entropy, which is [The Two-Fluid Model in Biquaternionic Form](the-two-fluid-model-in-biquaternionic-form.html)'s subject and is not derived here.
+The quantum part does not enter the production. It enters the mass shell, $E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}}$, and the stress is conserved on the flows that obey it; the pure state has no entropy, so its current vanishes and the second law is saturated. Entropy from a quantum fluid comes from friction between the component that carries the quantum stress and the component that carries the entropy, which is [The Two-Fluid Model in Biquaternionic Form](the-two-fluid-model-in-biquaternionic-form.html)'s subject and is not derived here.
 
 The functional of [Coarse-Graining and the Biquaternion Entropy Functional](coarse-graining-and-the-biquaternion-entropy-functional.html) is cited and not duplicated: it owns the state's entropy, this article owns the field's current, and the Hermiticity declaration made here is inherited by [Causal Dissipative Fluid Physics in Biquaternionic Form](causal-dissipative-fluid-physics-in-biquaternionic-form.html), which writes no fresh $\mathrm{Re}$.
 
@@ -219,7 +219,7 @@ The functional of [Coarse-Graining and the Biquaternion Entropy Functional](coar
 | $\sigma_{\mathrm{spc}}$ | Entropy per particle |
 | $\sigma_{\mathrm{ent}}$ | Entropy production |
 | $n_{\mathrm{num}}$, $\tilde J_{\Phi,\mathrm{num}}$ | Number density and particle current |
-| $\tilde V_\Phi$ | Flow element, $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$ |
+| $\tilde V_\Phi$ | Flow element, $\langle\tilde V_\Phi\rangle_{\natural}=-1$ |
 | $\vec\beta_{\mathrm{vel}}=\vec v$ | Dimensionless velocity |
 | $\gamma=(1-\beta_{\mathrm{vel}}^{2})^{-1/2}$ | Boost factor |
 | $\langle\ \rangle_{\natural}$ | Quaternionic norm, $\langle\tilde Q\rangle_{\natural}=Q_t^{2}+Q_x^{2}+Q_y^{2}+Q_z^{2}$, a sum of squares |
@@ -228,14 +228,14 @@ The functional of [Coarse-Graining and the Biquaternion Entropy Functional](coar
 | $\mathrm{Sc}$ | Scalar part |
 | $(\tilde\nabla_\Phi)^{\natural}$ | The algebra's divergence operator |
 | $\tilde Q^{*}$ | The conjugation; $\tilde Q^{*}=\tilde Q$ is Hermiticity |
-| $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$ | Energy–momentum element |
+| $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ | Energy–momentum element |
 | $w_{\mathrm{fl}}$, $p_{\mathrm{th}}$ | Energy density, thermal pressure |
 | $Q_{\mathrm{qnt}}$ | Quantum potential, with the minus sign |
 | $\zeta$, $\digamma_{\mathrm{vis}}$, $\kappa_{\mathrm{th}}$ | Bulk viscosity, shear viscosity, conductivity |
 | $\theta=\partial_{\imath} v_{\Phi,\imath}$ | Expansion |
 | $\sigma_{\mathrm{sh},\imath\jmath}$ | Shear of the flow, indices low |
 | $T$ | Temperature |
-| $E$, $\vec p$, $m$, $c$ | Energy, momentum, mass, speed of light |
+| $E$, $\vec p$, $m$ | Energy, momentum, mass |
 | $\tilde\beta_\Phi$ | Thermal element, for contrast |
 | $\mathcal{S}(\tilde{Ϛ}_\Psi)$ | Entropy functional, cited from the coarse-graining article |
 

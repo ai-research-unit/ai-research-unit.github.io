@@ -41,7 +41,7 @@ Steps 1 and 2 create the work; steps 3 and 4 return the device to its initial st
 The gas is a material system. Its energy, and the heat it exchanges with the bath, are carried by the material sector: the four-momentum
 
 $$
-\tilde{P}_{\Phi} = i\,\frac{E}{c}\,e_t + \vec p \in \mathbb{B}_{\Phi} ,
+\tilde{P}_{\Phi} = i\,E\,e_t + \vec p \in \mathbb{B}_{\Phi} ,
 $$
 
 whose timelike component is the energy. The heat $\mathcal{Q}$ delivered to the bath is a change of that component, and the bath's entropy change is $\mathcal{Q}/T$ by the Clausius relation.
@@ -290,7 +290,7 @@ with equality for the perfect demon, which breaks even at $k_BT\log2$ extracted 
 | $\langle\tilde{Q}\rangle_{\natural} = \langle\tilde{Q},\tilde{Q}\rangle_{\natural} = \tilde{Q}\tilde{Q}^{\natural} = \sum_{\imath} Q_{\imath}^2$ | Biquaternion norm |
 | $\mathcal{S}(\tilde{Ϛ}_{\Psi}) = -2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\log\tilde{Ϛ}_{\Psi}) = h(|\vec s_{\Psi}|)$ | Entropy functional (nats) |
 | $h(x) = -\tfrac{1+x}{2}\log\tfrac{1+x}{2} - \tfrac{1-x}{2}\log\tfrac{1-x}{2} = H_2\!\left(\tfrac{1-x}{2}\right)$ | Binary entropy, bias argument: $h(0)=\log 2$, $h(1)=0$ |
-| $\tilde{P}_{\Phi} = i(E/c)e_t + \vec p$ | Material four-momentum (gas, bath) |
+| $\tilde{P}_{\Phi} = iE e_t + \vec p$ | Material four-momentum (gas, bath) |
 | $\mathcal{Q}$, $T$, $k_B$ | Heat, temperature, Boltzmann constant |
 | $\tilde u$, $\tilde u\tilde u^{*} = e_t$ | Rotor (algebraic representative of the reversible steps) |
 | $Ξ_{\vec u}$ | Idempotent projection onto the pointer basis (registration) |

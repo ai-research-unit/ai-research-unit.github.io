@@ -119,7 +119,7 @@ equivalently, since $W_{\mathrm{kinetic}}$ is central and the expectation is lin
 $$
 \big(\Box_\Phi-4\pi^{2}\nu_m^{2}\big)\,\big\langle\tilde{Ξ}\big\rangle=-\tfrac12\Big\langle\frac{\delta S_{\mathrm{int}}}{\delta\tilde{Ξ}}\Big\rangle .
 $$
-The free case is the statement that the expectation of the free field solves the classical equation, and the interaction contributes the source term on the right. The algebra's content is that the operator acting is the central $\Box_\Phi-4\pi^{2}\nu_m^{2}$ of the series conventions, so that in momentum space the equation is the algebraic one $\mathcal M(\tilde P_{\Phi})\langle\tilde{Ξ}(k)\rangle=\cdots$ with $\mathcal  M(\tilde P_{\Phi})=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}$ and $\tilde P_{\Phi}=iE e_t+\vec p$ — the central mass-shell operator of *The Feynman Propagator in Biquaternionic Form* and of the functional-integral article. Nothing about the equation is new; what is new is the operator's address in the algebra, the centre, and the module on which the expectation is taken.
+The free case is the statement that the expectation of the free field solves the classical equation, and the interaction contributes the source term on the right. The algebra's content is that the operator acting is the central $\Box_\Phi-4\pi^{2}\nu_m^{2}$ of the series conventions, so that in momentum space the equation is the algebraic one $\mathcal M(\tilde P_{\Phi})\langle\tilde{Ξ}(k)\rangle=\cdots$ with $\mathcal  M(\tilde P_{\Phi})=\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}$ and $\tilde P_{\Phi}=iE e_t+\vec p$ — the central mass-shell operator of *The Feynman Propagator in Biquaternionic Form* and of the functional-integral article. Nothing about the equation is new; what is new is the operator's address in the algebra, the centre, and the module on which the expectation is taken.
 
 ### The Connection and the Fermion
 
@@ -133,7 +133,7 @@ with the connection content carried by the Slavnov–Taylor identities rather th
 $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},\qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} ,
 $$
-of *The Dirac Equation in Biquaternionic Form*. The variation of the fermionic action therefore couples the two chiral halves $S$ and $S_{\mathrm{c}}$, and the corresponding Schwinger–Dyson hierarchy mixes the chiralities: the equation of motion of $\tilde{Ξ}_{L}$ carries the mass times $\tilde{Ξ}_{R}$ and conversely, so the contact terms inherit the off-diagonal structure. This is the same non-central feature that makes the one-loop effective action mix the chiralities in *The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion*, and it is the algebraic origin of the axial Ward identity's anomalous right-hand side below. The Grassmann-valued functional integral and its determinant are the subject of *The Fermionic Path Integral in Biquaternionic Form* and are used and not rebuilt. Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+of *The Dirac Equation in Biquaternionic Form*. The variation of the fermionic action therefore couples the two chiral halves $S$ and $S_{\mathrm{c}}$, and the corresponding Schwinger–Dyson hierarchy mixes the chiralities: the equation of motion of $\tilde{Ξ}_{L}$ carries the mass times $\tilde{Ξ}_{R}$ and conversely, so the contact terms inherit the off-diagonal structure. This is the same non-central feature that makes the one-loop effective action mix the chiralities in *The Effective Action: The Legendre Transform, the 1PI Correlators and the Quantum Equation of Motion*, and it is the algebraic origin of the axial Ward identity's anomalous right-hand side below. The Grassmann-valued functional integral and its determinant are the subject of *The Fermionic Path Integral in Biquaternionic Form* and are used and not rebuilt. Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 ## The Ward–Takahashi Identities
 
@@ -143,7 +143,7 @@ Let $Q$ be a derivation generating a one-parameter group of transformations of t
 $$
 Q S=\int d^4r\;\langle\tilde\nabla_\Phi,\tilde J_{\Phi}\rangle_{\natural}(r_x)
 $$
-with $d^4r=d^4x=c\,d^4r_\Phi$ the older measure, so the $1/c$ of the frame action is carried by the measure. Here $\tilde J_{\Phi}$ is some current — that is, $QS$ is a total divergence, so that the transformation is a symmetry of the bulk action up to a boundary term. Take $F$ in the working identity and replace the generic variation by the symmetry variation $Q$:
+with $d^4r=d^4x=d^4r_\Phi$ the older measure, so the conversion of the frame action is carried by the measure. Here $\tilde J_{\Phi}$ is some current — that is, $QS$ is a total divergence, so that the transformation is a symmetry of the bulk action up to a boundary term. Take $F$ in the working identity and replace the generic variation by the symmetry variation $Q$:
 $$
 0=\int\mathcal{D}\tilde{Ξ}\;Q\Big(F\,\exp(i\theta_{\mathrm{act}})\Big)
 =\int\mathcal{D}\tilde{Ξ}\;\exp(i\theta_{\mathrm{act}})\Big(QF+2\pi iF\,QS\Big),

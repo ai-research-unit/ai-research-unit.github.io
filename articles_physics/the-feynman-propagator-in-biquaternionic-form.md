@@ -7,7 +7,7 @@
 
 The companion article *Canonical Quantization of the Biquaternion Dirac Field* quantizes the biquaternion Dirac field: it promotes the field to an operator-valued distribution, imposes the equal-time anticommutators, expands the field in its plane-wave solutions, and builds the Fock space. It closes with an explicit accounting of what is standard and what remains open, and it concludes that the construction is a transcription of ordinary canonical quantization rather than a derivation from the algebra $\mathbb{B}$.
 
-The four-momentum is $\tilde P_{\Phi}=i(E/c)\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^\natural= -m^{2}\,c^{2}$ on the mass shell with $\nu_m=mc$ the mass wave number.
+The four-momentum is $\tilde P_{\Phi}=iE\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^\natural= -m^{2}$ on the mass shell with $\nu_m=m$ the mass wave number.
 
 The dynamics is the one-sided chiral pair
 
@@ -15,7 +15,7 @@ $$
 \tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L},\qquad (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R} .
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 The framework carries two equations called the Dirac equation, and they must not be read as one. The pair displayed above is the first: it is the definition. The gradient acts by left multiplication, the field is the element $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ of $\mathbb{B}$, and the mass is the off-diagonal pairing of the two parts named by the subscript, $L$ and $R$ (*Special Element Conventions*, §*The Chirality Convention*).
 
@@ -45,11 +45,11 @@ with $T$ the fermionic time-ordering operator. The adjoint of the field enters a
 
 The two-point function is where the boundary condition of the theory is stored. Its momentum-space amplitude is not a function but a distribution, and what makes it the *Feynman* amplitude rather than the retarded or advanced one is a contour prescription in the complex energy plane — the $i\epsilon$.
 
-The specific question this article asks is a question about the algebra. The biquaternion framework already carries a complex structure: the scalar imaginary $i$ is central and fixed (*Algebra and Element Conventions*), it is what turns the material time coordinate into $i r'_t$, and it is what lets the mass shell be written as the single quadratic condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}$ whose two roots in the energy are the positive- and negative-frequency branches (the particle and antiparticle modes in the standard interpretation). The Feynman prescription is also an insertion of $i$: $m^2\mapsto m^2-i\epsilon$. Are these the same $i$ doing the same work? Is the contour deformation the algebra's own complex structure, or is it an independent analytic input that the algebra can only write down?
+The specific question this article asks is a question about the algebra. The biquaternion framework already carries a complex structure: the scalar imaginary $i$ is central and fixed (*Algebra and Element Conventions*), it is what turns the material time coordinate into $i r'_t$, and it is what lets the mass shell be written as the single quadratic condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$ whose two roots in the energy are the positive- and negative-frequency branches (the particle and antiparticle modes in the standard interpretation). The Feynman prescription is also an insertion of $i$: $m^2\mapsto m^2-i\epsilon$. Are these the same $i$ doing the same work? Is the contour deformation the algebra's own complex structure, or is it an independent analytic input that the algebra can only write down?
 
 We answer this on a concrete case, by computing the pole structure and the contour explicitly and by recomputing every displayed formula on a momentum chosen for the purpose. The finding is stated at the outset because it is the article's content.
 
-**The algebra supplies the complex plane in which the contour is drawn, and a natural notation for the prescription — the deformed mass-shell scalar $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}-i\epsilon$, whose added term $-i\epsilon\,e_t$ is a central element along the $i r'_t$ axis of the material sector — but it does not select the contour.**
+**The algebra supplies the complex plane in which the contour is drawn, and a natural notation for the prescription — the deformed mass-shell scalar $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon$, whose added term $-i\epsilon\,e_t$ is a central element along the $i r'_t$ axis of the material sector — but it does not select the contour.**
 
 The deformation's *axis* is algebraically natural; its *orientation*, which is what distinguishes the Feynman propagator from the retarded and advanced ones, is an analytic boundary condition. In this problem the algebra adds notation and a home for the $i\epsilon$, not the physics that fixes it. If that is all it adds, we say so.
 
@@ -67,7 +67,7 @@ where $A_{\vec p}^{2}=\frac{1}{4\pi E_{\vec p}}$, a length: the mode amplitude i
 
 Here $\theta_{\mathrm{pwp}}:=2\pi p\cdot x=\omega_{\vec p}r'_t-\vec p\cdot\vec r$ is the plane-wave angle in momentum notation: $p$ and $x$ are real, so the exponent is $i$ times a real number and the mode factor is a phase of modulus one.
 
-with $E_{\vec p}=+\sqrt{\vec p^{\,2}c^2+m^{2}\,c^{4}}$, and with $\tilde w^{(r)}$ and $\tilde v^{(r)}$ the plane-wave elements of that momentum: the two solutions of the chiral pair and their two negative-frequency partners, each an element of $\mathbb{B}$. Its adjoint is the Hermitian conjugate $\tilde{Ξ}_{\mathrm{fop}}^*(x)$, carried with the same fixed pair $i\,\vec e_x$. That pair sits inside the time-ordered product, between the adjoint field and the test element, and the contraction over the two solutions consumes it: what acts on the test element is the kernel $\mathcal{A}_p+mc$ derived below, and no basis operator survives in the amplitude.
+with $E_{\vec p}=+\sqrt{\vec p^{\,2}+m^{2}}$, and with $\tilde w^{(r)}$ and $\tilde v^{(r)}$ the plane-wave elements of that momentum: the two solutions of the chiral pair and their two negative-frequency partners, each an element of $\mathbb{B}$. Its adjoint is the Hermitian conjugate $\tilde{Ξ}_{\mathrm{fop}}^*(x)$, carried with the same fixed pair $i\,\vec e_x$. That pair sits inside the time-ordered product, between the adjoint field and the test element, and the contraction over the two solutions consumes it: what acts on the test element is the kernel $\mathcal{A}_p+m$ derived below, and no basis operator survives in the amplitude.
 
 **The momentum action.** The four frame basis operators of *Frame and Metric Conventions*, written out as actions instead of as basis operators, are
 
@@ -120,18 +120,18 @@ $$
 =h^{3}\delta_{rs}\delta^{(3)}(\vec p-\vec p^{\,\prime}),
 $$
 
-with all other anticommutators vanishing. The plane-wave elements of the parent article obey the normalizations it records there, and the two sums over its two solutions are the numerators of this article, read as actions on $\mathbb{B}$: the positive-frequency sum is the momentum action shifted up by the mass, $\mathcal{A}_p+mc$, and the negative-frequency sum is the same action shifted down, $\mathcal{A}_p-mc$, both on shell.
+with all other anticommutators vanishing. The plane-wave elements of the parent article obey the normalizations it records there, and the two sums over its two solutions are the numerators of this article, read as actions on $\mathbb{B}$: the positive-frequency sum is the momentum action shifted up by the mass, $\mathcal{A}_p+m$, and the negative-frequency sum is the same action shifted down, $\mathcal{A}_p-m$, both on shell.
 
 The separation angle is $\theta_{\mathrm{sep}}=p\cdot(x-y)\,2\pi$, real because the momentum and the separation are real. Contracting the mode operators against the vacuum gives the two elementary two-point actions. The **positive-frequency** piece is
 
 $$
-W_+(x-y):\ \tilde Q\ \longmapsto\ \int\!\frac{d^3p}{h^{3}}\frac{1}{2E_{\vec p}}\,\big(\mathcal{A}_{p}(\tilde Q)+mc\tilde Q\big)\,\exp(-i\theta_{\mathrm{sep}}),
+W_+(x-y):\ \tilde Q\ \longmapsto\ \int\!\frac{d^3p}{h^{3}}\frac{1}{2E_{\vec p}}\,\big(\mathcal{A}_{p}(\tilde Q)+m\tilde Q\big)\,\exp(-i\theta_{\mathrm{sep}}),
 $$
 
 in which only the $a_{\mathrm{fop}} a_{\mathrm{fop}}^{\dagger}$ contraction survives, and the **negative-frequency** piece is
 
 $$
-W_-(x-y):\ \tilde Q\ \longmapsto\ \int\!\frac{d^3p}{h^{3}}\frac{1}{2E_{\vec p}}\,\big(\mathcal{A}_{p}(\tilde Q)-mc\tilde Q\big)\,\exp(+i\theta_{\mathrm{sep}}),
+W_-(x-y):\ \tilde Q\ \longmapsto\ \int\!\frac{d^3p}{h^{3}}\frac{1}{2E_{\vec p}}\,\big(\mathcal{A}_{p}(\tilde Q)-m\tilde Q\big)\,\exp(+i\theta_{\mathrm{sep}}),
 $$
 
 in which only $b_{\mathrm{fop}} b_{\mathrm{fop}}^{\dagger}$ survives. In both expressions the momentum action is on shell, because the free mode expansion contains the on-shell modes and nothing else. These two objects are not yet the propagator; each is a boundary value of an analytic function, and it is the time ordering that combines them into $S_F$.
@@ -150,7 +150,7 @@ The two $\mathrm{H}_{\mathrm{hvs}}$ functions can be represented by a single fou
 
 $$
 \boxed{\;S_F(x-y):\ \tilde Q\longmapsto i\int\!\frac{d^4p}{h^{4}}\;
-\exp(-i\theta_{\mathrm{pwp}})\frac{\mathcal{A}_p(\tilde Q)+mc\tilde Q}{-\big(N(\tilde Q_{\Phi})+m^{2}\,c^{2}\big)+i\epsilon},
+\exp(-i\theta_{\mathrm{pwp}})\frac{\mathcal{A}_p(\tilde Q)+m\tilde Q}{-\big(N(\tilde Q_{\Phi})+m^{2}\big)+i\epsilon},
 \qquad \epsilon\to0^+\;}.
 $$
 
@@ -159,66 +159,66 @@ The action is written by what it does, so the display carries the test element a
 Write the $p_0$ integral at fixed $\vec p$, and put $\delta t=x_0-y_0$ and $\delta\vec s_{\Psi}=\vec s_{\Psi}-\vec y$. Since
 
 $$
--\big(N(\tilde Q_{\Phi})+m^{2}\,c^{2}\big)=p_0^2-\vec p^2-m^{2}\,c^{2}=p_0^2-\frac{E_{\vec p}^2}{c^{2}},
+-\big(N(\tilde Q_{\Phi})+m^{2}\big)=p_0^2-\vec p^2-m^{2}=p_0^2-E_{\vec p}^2,
 $$
 
 the integrand has poles where
 
 $$
-\boxed{\;p_0^2-\frac{E_{\vec p}^2}{c^{2}}+i\epsilon=0,
+\boxed{\;p_0^2-E_{\vec p}^2+i\epsilon=0,
 \qquad\text{i.e.}\qquad
-p_0=\pm\sqrt{\frac{E_{\vec p}^2}{c^{2}}-i\epsilon}
-=\pm\Big(\frac{E_{\vec p}}{c}-\frac{i\epsilon\,c}{2E_{\vec p}}\Big)+O(\epsilon^2)\;}.
+p_0=\pm\sqrt{E_{\vec p}^2-i\epsilon}
+=\pm\Big(E_{\vec p}-\frac{i\epsilon}{2E_{\vec p}}\Big)+O(\epsilon^2)\;}.
 $$
 
-The sign is worth fixing once explicitly. Let $p_0=E_{\vec p}/c+\delta$. Then the denominator is $2(E_{\vec p}/c)\,\delta+i\epsilon$, and it vanishes at $\delta=-i\epsilon\,c/(2E_{\vec p})$, which is **below** the axis. At $p_0=-E_{\vec p}/c+\delta$ the denominator is $-2(E_{\vec p}/c)\,\delta+i\epsilon$, and it vanishes at $\delta=+i\epsilon\,c/(2E_{\vec p})$, which is **above** it.
+The sign is worth fixing once explicitly. Let $p_0=E_{\vec p}+\delta$. Then the denominator is $2(E_{\vec p})\,\delta+i\epsilon$, and it vanishes at $\delta=-i\epsilon/(2E_{\vec p})$, which is **below** the axis. At $p_0=-E_{\vec p}+\delta$ the denominator is $-2(E_{\vec p})\,\delta+i\epsilon$, and it vanishes at $\delta=+i\epsilon/(2E_{\vec p})$, which is **above** it.
 
 This is the whole content of the prescription: the two poles are displaced in *opposite* directions. The decay of $\exp(-ip_0\delta t)$ then selects one pole or the other:
 
-- for $\delta t>0$, close the contour in the lower half-plane and pick up the pole at $+E_{\vec p}/c$;
-- for $\delta t<0$, close in the upper half-plane and pick up the pole at $-E_{\vec p}/c$.
+- for $\delta t>0$, close the contour in the lower half-plane and pick up the pole at $+E_{\vec p}$;
+- for $\delta t<0$, close in the upper half-plane and pick up the pole at $-E_{\vec p}$.
 
-Write $p_+=(E_{\vec p}/c,\vec p)$ and $p_-=(-E_{\vec p}/c,\vec p)$. The residues are
+Write $p_+=(E_{\vec p},\vec p)$ and $p_-=(-E_{\vec p},\vec p)$. The residues are
 
 $$
-\mathrm{Res}_{p_0=+E_{\vec p}/c}\frac{\mathcal{A}_p(\tilde Q)+mc\tilde Q}{p_0^2-E_{\vec p}^2/c^{2}}
-=\frac{\mathcal{A}_{p_+}(\tilde Q)+mc\tilde Q}{2E_{\vec p}/c},
+\mathrm{Res}_{p_0=+E_{\vec p}}\frac{\mathcal{A}_p(\tilde Q)+m\tilde Q}{p_0^2-E_{\vec p}^2}
+=\frac{\mathcal{A}_{p_+}(\tilde Q)+m\tilde Q}{2E_{\vec p}},
 \qquad
-\mathrm{Res}_{p_0=-E_{\vec p}/c}\frac{\mathcal{A}_p(\tilde Q)+mc\tilde Q}{p_0^2-E_{\vec p}^2/c^{2}}
-=\frac{\mathcal{A}_{p_-}(\tilde Q)+mc\tilde Q}{-2E_{\vec p}/c}.
+\mathrm{Res}_{p_0=-E_{\vec p}}\frac{\mathcal{A}_p(\tilde Q)+m\tilde Q}{p_0^2-E_{\vec p}^2}
+=\frac{\mathcal{A}_{p_-}(\tilde Q)+m\tilde Q}{-2E_{\vec p}}.
 $$
 
 The contour contributes $-2\pi i$ when it closes below and $+2\pi i$ when it closes above. With the residues above and the overall factor $i$ of $S_F$, the two cases are
 
 $$
-\delta t>0:\quad i\,(-2\pi i)\,\frac{\mathcal{A}_{p_+}(\tilde Q)+mc\tilde Q}{2E_{\vec p}/c}
-=2\pi\,\frac{\mathcal{A}_{p_+}(\tilde Q)+mc\tilde Q}{2E_{\vec p}/c},
+\delta t>0:\quad i\,(-2\pi i)\,\frac{\mathcal{A}_{p_+}(\tilde Q)+m\tilde Q}{2E_{\vec p}}
+=2\pi\,\frac{\mathcal{A}_{p_+}(\tilde Q)+m\tilde Q}{2E_{\vec p}},
 $$
 
 $$
-\delta t<0:\quad i\,(+2\pi i)\,\frac{\mathcal{A}_{p_-}(\tilde Q)+mc\tilde Q}{-2E_{\vec p}/c}
-=2\pi\,\frac{\mathcal{A}_{p_-}(\tilde Q)+mc\tilde Q}{2E_{\vec p}/c},
+\delta t<0:\quad i\,(+2\pi i)\,\frac{\mathcal{A}_{p_-}(\tilde Q)+m\tilde Q}{-2E_{\vec p}}
+=2\pi\,\frac{\mathcal{A}_{p_-}(\tilde Q)+m\tilde Q}{2E_{\vec p}},
 $$
 
 in both lines the product of the two imaginary units being $i^2=-1$.
 
-Both carry the same **positive** weight: the sign of the half-plane and the sign inside the residue cancel, and the $2\pi$ cancels against the $1/(2\pi)$ of the $p_0$ measure, leaving $c/(2E_{\vec p})$, which is the normalisation of $W_\pm$. The fermionic minus is therefore not in the contour, and it must come from the numerator. For $\delta t>0$ the $p_0$ integral is already the positive-frequency integrand of $W_+$. For $\delta t<0$ it is
+Both carry the same **positive** weight: the sign of the half-plane and the sign inside the residue cancel, and the $2\pi$ cancels against the $1/(2\pi)$ of the $p_0$ measure, leaving $1/(2E_{\vec p})$, which is the normalisation of $W_\pm$. The fermionic minus is therefore not in the contour, and it must come from the numerator. For $\delta t>0$ the $p_0$ integral is already the positive-frequency integrand of $W_+$. For $\delta t<0$ it is
 
 $$
-\frac{\mathcal{A}_{p_-}(\tilde Q)+mc\tilde Q}{2E_{\vec p}/c}\,\exp\!\big(+2\pi\,iE_{\vec p}\delta h_t+2\pi\,i\vec p\cdot\delta\vec s_{\Psi}\big).
+\frac{\mathcal{A}_{p_-}(\tilde Q)+m\tilde Q}{2E_{\vec p}}\,\exp\!\big(+2\pi\,iE_{\vec p}\delta h_t+2\pi\,i\vec p\cdot\delta\vec s_{\Psi}\big).
 $$
 
 Now flip the integration variable, $\vec p\to-\vec p$: the measure and $E_{\vec p}$ are unchanged, and the spatial phase reverses. The action is linear in the four-momentum, so flipping all four components flips its sign,
 
 $$
-\mathcal{A}_{(-E_{\vec p}/c,-\vec p)}=-\mathcal{A}_{(E_{\vec p}/c,\vec p)},
+\mathcal{A}_{(-E_{\vec p},-\vec p)}=-\mathcal{A}_{(E_{\vec p},\vec p)},
 $$
 
 and the numerator of the flipped expression becomes
 
 $$
-\mathcal{A}_{(-E_{\vec p}/c,-\vec p)}(\tilde Q)+mc\tilde Q
-=-\big(\mathcal{A}_{(E_{\vec p}/c,\vec p)}(\tilde Q)-mc\tilde Q\big),
+\mathcal{A}_{(-E_{\vec p},-\vec p)}(\tilde Q)+m\tilde Q
+=-\big(\mathcal{A}_{(E_{\vec p},\vec p)}(\tilde Q)-m\tilde Q\big),
 $$
 
 which is the negative-frequency numerator of $W_-$ with a minus. The single covariant expression, with its single factor of $i$ in front, therefore reproduces both the time ordering and the fermionic minus.
@@ -227,12 +227,12 @@ Three things are conflated in the phrase "the $i\epsilon$ does the time ordering
 
 1. The $i\epsilon$ fixes which pole lies in which half-plane; that is the boundary condition, and its sign is the choice of propagator.
 2. The overall $i$ fixes the normalization of the amplitude relative to the two $\mathrm{H}_{\mathrm{hvs}}$ terms.
-3. The minus in front of $W_-$ is carried by the numerator, through the two numerators $\mathcal{A}_p+mc$ and $\mathcal{A}_p-mc$. It is the two-point form of the anticommutation, and it has no counterpart in the scalar case, where the two residues share one numerator and the time-ordered combination is $\mathrm{H}_{\mathrm{hvs}}W_++\mathrm{H}_{\mathrm{hvs}}W_-$.
+3. The minus in front of $W_-$ is carried by the numerator, through the two numerators $\mathcal{A}_p+m$ and $\mathcal{A}_p-m$. It is the two-point form of the anticommutation, and it has no counterpart in the scalar case, where the two residues share one numerator and the time-ordered combination is $\mathrm{H}_{\mathrm{hvs}}W_++\mathrm{H}_{\mathrm{hvs}}W_-$.
 
-**A recomputation on a case chosen for it.** Take $m\,c^{2}=0.7$ and $\vec p=(0.3,-0.9,1.1)\,m\,c$, so that $|\vec p|=1.4525839046\,m\,c$ and $E_{\vec p}=1.6124515497\,m\,c^{2}$; every momentum below is quoted in units of $m\,c$ and every energy in units of $m\,c^{2}$. Applying the four coordinate actions twice on a hundred random elements, the identity $\mathcal{A}_p^2=-N(\tilde Q_{\Phi})\,\mathrm{id}$ holds to better than $10^{-14}$ and $(\mathcal{A}_p-mc)(\mathcal{A}_p+mc)=-\big(N(\tilde Q_{\Phi})+m^{2}\,c^{2}\big)\,\mathrm{id}=-\mathcal{M}(\tilde Q_{\Phi})\,\mathrm{id}$ to the same, the anticommutator $\{G_{\imath},G_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}\,\mathrm{id}$ holds exactly on the grid tested, and $\mathcal{A}_{-p}=-\mathcal{A}_p$ exactly. The identity
+**A recomputation on a case chosen for it.** Take $m=0.7$ and $\vec p=(0.3,-0.9,1.1)\,m$, so that $|\vec p|=1.4525839046\,m$ and $E_{\vec p}=1.6124515497\,m$; every momentum below is quoted in units of $m$ and every energy in units of $m$. Applying the four coordinate actions twice on a hundred random elements, the identity $\mathcal{A}_p^2=-N(\tilde Q_{\Phi})\,\mathrm{id}$ holds to better than $10^{-14}$ and $(\mathcal{A}_p-m)(\mathcal{A}_p+m)=-\big(N(\tilde Q_{\Phi})+m^{2}\big)\,\mathrm{id}=-\mathcal{M}(\tilde Q_{\Phi})\,\mathrm{id}$ to the same, the anticommutator $\{G_{\imath},G_{\jmath}\}=2\varepsilon_{\imath}\delta_{\imath\jmath}\,\mathrm{id}$ holds exactly on the grid tested, and $\mathcal{A}_{-p}=-\mathcal{A}_p$ exactly. The identity
 
 $$
-(\mathcal{A}_p-mc)(\mathcal{A}_p+mc)=\mathcal{A}_p^2-m^{2}c^{2}\,\mathrm{id}=-\big(N(\tilde Q_{\Phi})+m^{2}\,c^{2}\big)\,\mathrm{id}
+(\mathcal{A}_p-m)(\mathcal{A}_p+m)=\mathcal{A}_p^2-m^{2}\,\mathrm{id}=-\big(N(\tilde Q_{\Phi})+m^{2}\big)\,\mathrm{id}
 $$
 
 is not a coincidence: it is the square of the action derived above, and it holds for off-shell $p$ as well. For $\epsilon=10^{-3}$ the Feynman poles come out at
@@ -243,7 +243,7 @@ p_0=+1.61245158-i\,3.101\times10^{-4}
 p_0=-1.61245158+i\,3.101\times10^{-4},
 $$
 
-that is, one on each side of the real axis, at the distance $\epsilon\,c/(2E_{\vec p})$ the boxed display predicts.
+that is, one on each side of the real axis, at the distance $\epsilon/(2E_{\vec p})$ the boxed display predicts.
 
 ## Feynman, Retarded, and Advanced: What Selects the Contour
 
@@ -251,9 +251,9 @@ The pole structure makes the choice of propagator explicit. Three prescriptions 
 
 | Prescription | Denominator | Poles (to first order in $\epsilon$) |
 |---|---|---|
-| Feynman | $p_0^2-E_{\vec p}^2/c^{2}+i\epsilon$ | $\pm E_{\vec p}/c\mp i\epsilon\,c/(2E_{\vec p})$ (opposite sides) |
-| Retarded | $(p_0+i\epsilon)^2-E_{\vec p}^2/c^{2}$ | $\pm E_{\vec p}/c-i\epsilon$ (both below) |
-| Advanced | $(p_0-i\epsilon)^2-E_{\vec p}^2/c^{2}$ | $\pm E_{\vec p}/c+i\epsilon$ (both above) |
+| Feynman | $p_0^2-E_{\vec p}^2+i\epsilon$ | $\pm E_{\vec p}\mp i\epsilon/(2E_{\vec p})$ (opposite sides) |
+| Retarded | $(p_0+i\epsilon)^2-E_{\vec p}^2$ | $\pm E_{\vec p}-i\epsilon$ (both below) |
+| Advanced | $(p_0-i\epsilon)^2-E_{\vec p}^2$ | $\pm E_{\vec p}+i\epsilon$ (both above) |
 
 The three are distinguished by whether the displacements are **opposite** (Feynman) or **common** (retarded and advanced). The displacement in the first row is smaller by the factor $2E_{\vec p}$ because that prescription shifts the denominator by $i\epsilon$ while the other two shift $p_0$ by $\pm i\epsilon$; only the pattern of sides matters for the contour. For $\epsilon=10^{-3}$ and the same momentum, the retarded poles are at $1.61245124-i\,10^{-3}$ and $-1.61245124-i\,10^{-3}$, and the advanced poles at the same points with $+i\,10^{-3}$: both on the same side, as the table states. Closing the contour then shows at once why the retarded propagator vanishes for $x_0-y_0<0$ and the advanced one for $x_0-y_0>0$: with both poles on one side, one of the two half-planes contains no pole.
 
@@ -263,48 +263,48 @@ This is the physical content of the $i\epsilon$, and it is exactly the content t
 
 ## The Biquaternion Form of the Prescription
 
-The Feynman denominator has a compact biquaternion form. With the four-momentum biquaternion $\tilde P_{\Phi}=i(E/c)\,e_t+\vec p$, where $E$ is the energy and $p_0=E/c$ is the variable the contour integral runs over, the quaternion conjugate is $\tilde P_{\Phi}^{\natural}=i(E/c)\,e_t-\vec p$, and the quaternion product is
+The Feynman denominator has a compact biquaternion form. With the four-momentum biquaternion $\tilde P_{\Phi}=iE\,e_t+\vec p$, where $E$ is the energy and $p_0=E$ is the variable the contour integral runs over, the quaternion conjugate is $\tilde P_{\Phi}^{\natural}=iE\,e_t-\vec p$, and the quaternion product is
 
 $$
-\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=(iE/c)^2+\vec p^2=-E^{2}/c^{2}+\vec p^{\,2}=N .
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=(iE)^2+\vec p^2=-E^{2}+\vec p^{\,2}=N .
 $$
 
-Two signs enter, and they come from two different places. The scalar one is $i^2=-1$, which takes $(iE/c)^2$ to $-E^2/c^2$. The vector one is a **plus**: the vector part multiplies $-\vec p$, and $\vec p\,(-\vec p)=+\vec p^2$, because the quaternion square of a vector is $\vec p\,\vec p=-\vec p^2$ with $\vec p^2=p_x^2+p_y^2+p_z^2$ the Euclidean square. The last step is $N=-E^{2}/c^{2}+\vec p^{\,2}$.
+Two signs enter, and they come from two different places. The scalar one is $i^2=-1$, which takes $(iE)^2$ to $-E^2$. The vector one is a **plus**: the vector part multiplies $-\vec p$, and $\vec p\,(-\vec p)=+\vec p^2$, because the quaternion square of a vector is $\vec p\,\vec p=-\vec p^2$ with $\vec p^2=p_x^2+p_y^2+p_z^2$ the Euclidean square. The last step is $N=-E^{2}+\vec p^{\,2}$.
 
 The mass shell is then the single algebraic condition
 
 $$
-\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}\,\Longleftrightarrow\,-E^2/c^2+\vec p^{\,2}=-m^{2}\,c^{2}
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,\Longleftrightarrow\,-E^2+\vec p^{\,2}=-m^{2}
 \;\Longleftrightarrow\;
-E^{2}=\vec p^{\,2}c^2+m^{2}\,c^{4},
+E^{2}=\vec p^{\,2}+m^{2},
 $$
 
 whose two frequency branches $E=\pm E_{\vec p}$ are the two poles $p_\pm$ of section *The Pole Structure and the Contour*. Substituting $N(\tilde Q_{\Phi})=\tilde Q_{\Phi}\tilde Q_{\Phi}^{\natural}$ in the amplitude gives the biquaternion form,
 
 $$
-\boxed{\;S_F(p):\ \tilde{Q}\,\longmapsto-\frac{i\big(\mathcal{A}_p(\tilde Q)+mc\tilde Q\big)}{N(\tilde Q_{\Phi})+m^{2}\,c^{2}-i\epsilon}
-\;=\;-\,\frac{i\big(\mathcal{A}_p(\tilde Q)+mc\tilde Q\big)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}-i\epsilon}\;},
+\boxed{\;S_F(p):\ \tilde{Q}\,\longmapsto-\frac{i\big(\mathcal{A}_p(\tilde Q)+m\tilde Q\big)}{N(\tilde Q_{\Phi})+m^{2}-i\epsilon}
+\;=\;-\,\frac{i\big(\mathcal{A}_p(\tilde Q)+m\tilde Q\big)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon}\;},
 $$
 
-the denominator being the **deformed mass-shell operator** $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}\,c^{2}$, shifted by $-i\epsilon$. The two slots are distinct objects: $\tilde Q_{\Phi}\in\mathbb{B}_{\Phi}$ is the free element at which the operator is read, and $\tilde P_{\Phi}=m\tilde V_{\Phi}$ is the particle's own momentum, fixed, with $\langle\tilde V_{\Phi}\rangle_{\natural}=-c^{2}$ and $N(\tilde P_{\Phi})=-m^{2}c^{2}$. Everything the propagator does happens at a free $\tilde Q_{\Phi}$: the pole is the zero set $N(\tilde Q_{\Phi})=-m^{2}c^{2}$, a three-dimensional level set, and not a property of the fixed datum. The prescription is thus a deformation of the scalar on which the mass shell is defined, not an addition to the algebra.
+the denominator being the **deformed mass-shell operator** $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}$, shifted by $-i\epsilon$. The two slots are distinct objects: $\tilde Q_{\Phi}\in\mathbb{B}_{\Phi}$ is the free element at which the operator is read, and $\tilde P_{\Phi}=m\tilde V_{\Phi}$ is the particle's own momentum, fixed, with $\langle\tilde V_{\Phi}\rangle_{\natural}=-1$ and $N(\tilde P_{\Phi})=-m^{2}$. Everything the propagator does happens at a free $\tilde Q_{\Phi}$: the pole is the zero set $N(\tilde Q_{\Phi})=-m^{2}$, a three-dimensional level set, and not a property of the fixed datum. The prescription is thus a deformation of the scalar on which the mass shell is defined, not an addition to the algebra.
 
 The shift has a natural algebraic home. The deformation is $-i\epsilon\,e_t$: a central element, purely imaginary as a scalar coefficient and with no vector part. Being anti-Hermitian it lies on the material side, and being central it lies in $\mathbb{B}_{C}=\mathbb{C}e_t$. Since $\epsilon$ is real, $-i\epsilon\,e_t=-\epsilon\,(ie_t)$, so it is a **real** multiple of the $i r'_t$ direction, the direction in which the framework writes the material time. Both statements describe one element: the shift is imaginary relative to the scalar unit $e_t$ and real relative to the time direction $ie_t$, exactly as $Q_t=i q'_t$ is.
 
 One caveat belongs here, because it is the kind of sign that hides in prose. The Feynman term is **added to the scalar** $\mathcal{M}(\tilde Q_{\Phi})$, and as an element it is anti-Hermitian. Displacing the four-momentum biquaternion is a different operation. With $\tilde P_{\Phi}\to\tilde P_{\Phi}+\delta e_t$,
 
 $$
-\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}\;\longmapsto\;N+2i(E/c)\delta+\delta^2 ,
+\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}\;\longmapsto\;N+2iE\delta+\delta^2 ,
 $$
 
-so reproducing the term requires $\delta=-\epsilon c/(2E)$, which is **real**: the equivalent displacement of the momentum runs along the Hermitian direction, not the material one. The two readings agree on the pole positions to first order in $\epsilon$ and disagree on which sector the deformation lives in. The article's claim is the first: $\tilde P_{\Phi}$ is not displaced, the central scalar is, and it is that added term which lies in $\mathbb{B}_{\Phi}$. Read as a displacement of the momentum, the $i\epsilon$ would sit in the informational sector, because $\tilde P_{\Phi}$ carries its energy through $i$.
+so reproducing the term requires $\delta=-\epsilon/(2E)$, which is **real**: the equivalent displacement of the momentum runs along the Hermitian direction, not the material one. The two readings agree on the pole positions to first order in $\epsilon$ and disagree on which sector the deformation lives in. The article's claim is the first: $\tilde P_{\Phi}$ is not displaced, the central scalar is, and it is that added term which lies in $\mathbb{B}_{\Phi}$. Read as a displacement of the momentum, the $i\epsilon$ would sit in the informational sector, because $\tilde P_{\Phi}$ carries its energy through $i$.
 
 The algebra therefore does three things here, and it is worth separating them:
 
 1. It provides the complex plane in which the contour is drawn — the coefficient complex structure of $\mathbb{B}_{C}$.
 2. It locates the direction of the added term, the $i r'_t$ axis of $\mathbb{B}_{\Phi}$.
-3. It makes the undeformed mass shell a single algebraic condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}$, so that the two poles are the two branches of one equation rather than two unrelated objects.
+3. It makes the undeformed mass shell a single algebraic condition $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$, so that the two poles are the two branches of one equation rather than two unrelated objects.
 
-What it does not do is choose the orientation. Replacing $\epsilon$ by $-\epsilon$ reverses the pole displacements, turning the Feynman propagator into the anti-Feynman one; replacing the opposite displacement by a common one gives the retarded or advanced propagator. All three denominators are built from the same $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}$ and the same central $i$. The algebra cannot tell them apart, because the difference is not in the algebra; it is in which half-plane the contour closes, equivalently in which boundary condition defines the distribution. The $i\epsilon$ is therefore written *with* the algebra's complex structure and *lives in* its material sector, but it is not *produced* by either. The algebra names the axis; the physics chooses the direction.
+What it does not do is choose the orientation. Replacing $\epsilon$ by $-\epsilon$ reverses the pole displacements, turning the Feynman propagator into the anti-Feynman one; replacing the opposite displacement by a common one gives the retarded or advanced propagator. All three denominators are built from the same $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}$ and the same central $i$. The algebra cannot tell them apart, because the difference is not in the algebra; it is in which half-plane the contour closes, equivalently in which boundary condition defines the distribution. The $i\epsilon$ is therefore written *with* the algebra's complex structure and *lives in* its material sector, but it is not *produced* by either. The algebra names the axis; the physics chooses the direction.
 
 The closest the complex structure comes to doing real work is the Wick rotation. On the material sector the d'Alembertian reads
 
@@ -324,7 +324,7 @@ But the selection is still analytic, not algebraic. The step "continue the uniqu
 
 ## The Propagator as a Distribution
 
-It matters that $S_F$ is a distribution, and not only because the statement is true. The integral defining it converges for no real $p$ on the mass shell; the mass shell is precisely the pole set, and the unregulated amplitude $(\mathcal{A}_p+mc)/\big(-\mathcal{M}(\tilde Q_{\Phi})\big)$ is undefined there. The $i\epsilon$ is what turns the algebraic inverse of $\mathcal{A}_p-mc$ off the mass shell into a distributional inverse on all of momentum space.
+It matters that $S_F$ is a distribution, and not only because the statement is true. The integral defining it converges for no real $p$ on the mass shell; the mass shell is precisely the pole set, and the unregulated amplitude $(\mathcal{A}_p+m)/\big(-\mathcal{M}(\tilde Q_{\Phi})\big)$ is undefined there. The $i\epsilon$ is what turns the algebraic inverse of $\mathcal{A}_p-m$ off the mass shell into a distributional inverse on all of momentum space.
 
 The two-point action of the chiral pair is the pair of two kernels, and it satisfies, in the distributional sense,
 
@@ -348,7 +348,7 @@ At finite temperature the time-ordered two-point function is not given by a vacu
 
 **Standard field theory, transcribed.** The mode expansion and the mode anticommutators of the companion article; the two elementary two-point actions $W_+$ and $W_-$ and their numerators; the covariant representation of $S_F$ with its contour; the identification of the pole displacements with the Feynman, retarded, and advanced propagators; the distributional equation $(\Box_\Phi-4\pi^{2}\nu_m^{2})S_F=i\delta$; and the finite-temperature reduction to the Matsubara sum. None of this is new, and none of it depends on the biquaternion structure beyond the kinematical conventions already fixed by the read-list articles.
 
-**What the biquaternion notation provides.** The deformed mass-shell scalar $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}-i\epsilon$; the pole set as the two branches of one algebraic condition; and a place for the added term in the centre $\mathbb{B}_{C}$, along the $i r'_t$ axis of the material sector $\mathbb{B}_{\Phi}$ — a place, not a necessity, for the reason recorded above.
+**What the biquaternion notation provides.** The deformed mass-shell scalar $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon$; the pole set as the two branches of one algebraic condition; and a place for the added term in the centre $\mathbb{B}_{C}$, along the $i r'_t$ axis of the material sector $\mathbb{B}_{\Phi}$ — a place, not a necessity, for the reason recorded above.
 
 **What remains open in the framework.**
 
@@ -408,17 +408,17 @@ $$
 Its content is the contour prescription, and the prescription is fixed by time ordering together with the fermionic anticommutation sign:
 
 $$
-S_F(x-y):\ \tilde Q\longmapsto -i\int\!\frac{d^4p}{h^{4}}\,\exp(-i\theta_{\mathrm{pwp}})\frac{\mathcal{A}_p(\tilde Q)+mc\tilde Q}{N(\tilde Q_{\Phi})+m^{2}\,c^{2}-i\epsilon},
+S_F(x-y):\ \tilde Q\longmapsto -i\int\!\frac{d^4p}{h^{4}}\,\exp(-i\theta_{\mathrm{pwp}})\frac{\mathcal{A}_p(\tilde Q)+m\tilde Q}{N(\tilde Q_{\Phi})+m^{2}-i\epsilon},
 \qquad
 \mathcal{A}_p:\ \tilde Q\longmapsto i p_0\tilde Q\,\vec e_x-i\sum_{\imath\in\{x,y,z\}} p_{\imath}\,\vec e_{\imath}\,\tilde Q\,\vec e_y .
 $$
 
-The $p_0$ integral has poles at $p_0=\pm\big(E_{\vec p}-i\epsilon/2E_{\vec p}\big)$: the positive pole below the real axis and the negative pole above it. Closing below for $x_0-y_0>0$ and above for $x_0-y_0<0$ gives the two branches with the same positive weight $1/(2E_{\vec p})$, the sign of the half-plane cancelling the sign inside the residue and the $2\pi$ cancelling the measure; the fermionic relative minus is carried by the numerator: after $\vec p\to-\vec p$ the negative-frequency numerator obeys $\mathcal{A}_{(-E_{\vec p},-\vec p)}(\tilde Q)+mc\tilde Q=-(\mathcal{A}_{(E_{\vec p},\vec p)}(\tilde Q)-mc\tilde Q)$, which is the two-point form of the anticommutation.
+The $p_0$ integral has poles at $p_0=\pm\big(E_{\vec p}-i\epsilon/2E_{\vec p}\big)$: the positive pole below the real axis and the negative pole above it. Closing below for $x_0-y_0>0$ and above for $x_0-y_0<0$ gives the two branches with the same positive weight $1/(2E_{\vec p})$, the sign of the half-plane cancelling the sign inside the residue and the $2\pi$ cancelling the measure; the fermionic relative minus is carried by the numerator: after $\vec p\to-\vec p$ the negative-frequency numerator obeys $\mathcal{A}_{(-E_{\vec p},-\vec p)}(\tilde Q)+m\tilde Q=-(\mathcal{A}_{(E_{\vec p},\vec p)}(\tilde Q)-m\tilde Q)$, which is the two-point form of the anticommutation.
 
-Writing the four-momentum biquaternion $\tilde P_{\Phi}=i(E/c)\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$, the propagator amplitude becomes
+Writing the four-momentum biquaternion $\tilde P_{\Phi}=iE\,e_t+\vec p$, so that $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$, the propagator amplitude becomes
 
 $$
-S_F(p):\ \tilde Q\longmapsto-\frac{i\big(\mathcal{A}_p(\tilde Q)+mc\tilde Q\big)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}\,c^{2}-i\epsilon},
+S_F(p):\ \tilde Q\longmapsto-\frac{i\big(\mathcal{A}_p(\tilde Q)+m\tilde Q\big)}{\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}+m^{2}-i\epsilon},
 $$
 
 and the prescription is a deformation of the mass-shell scalar. The added term $-i\epsilon\,e_t$ is central and lies along the $i r'_t$ axis of the material sector $\mathbb{B}_{\Phi}$; read instead as a displacement of $\tilde P_{\Phi}$, the same shift would be Hermitian, so what is fixed is the place of the term, not a direction of the momentum. The Feynman, retarded, and advanced propagators differ only in whether the two pole displacements are opposite or common; the algebra provides the complex plane and the axis of the added term but not its orientation, which is a boundary condition on the distributional inverse. The algebra therefore adds notation and a natural home for the $i\epsilon$, not the selection of the Feynman contour.
@@ -444,14 +444,14 @@ and the prescription is a deformation of the mass-shell scalar. The added term $
 | $\tilde{Ξ}=\tilde{Ξ}_{L}+\tilde{Ξ}_{R}$ | The biquaternion Dirac field, an element of $\mathbb{B}$, split into the two parts named by the subscript |
 | $\tilde{Ξ}^*$, $\tilde{Ξ}^*i\vec e_x$ | The Hermitian conjugate of the field, and the adjoint it forms with the fixed timelike basis operator |
 | $\tilde w^{(r)}(\vec p)$, $\tilde v^{(r)}(\vec p)$ | The plane-wave elements of the two frequency branches |
-| $\mathcal{A}_p+mc$, $\mathcal{A}_p-mc$ | The two numerators, on shell: the map form of the two sums over the solutions |
-| $p=(E,\vec p)$, $p_\pm=(\pm E_{\vec p},\vec p)$, $N=-E^{2}/c^{2}+\vec p^{\,2}$ | Four-momentum, the two pole momenta, and the Lorentz square |
+| $\mathcal{A}_p+m$, $\mathcal{A}_p-m$ | The two numerators, on shell: the map form of the two sums over the solutions |
+| $p=(E,\vec p)$, $p_\pm=(\pm E_{\vec p},\vec p)$, $N=-E^{2}+\vec p^{\,2}$ | Four-momentum, the two pole momenta, and the Lorentz square |
 | $\tilde{Ξ}_{\mathrm{fop}}$, $a_{\mathrm{fop},r}(\vec p)$, $b_{\mathrm{fop},r}(\vec p)$ | Quantized field; particle and antiparticle modes |
 | $W_\pm(x-y)$ | Positive- and negative-frequency two-point actions |
 | $S_F(x-y)$ | Feynman propagator, an action on $\mathbb{B}$ |
-| $\tilde P_{\Phi}=i(E/c)\,e_t+\vec p$ | Four-momentum biquaternion, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ |
-| $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}\,c^{2}$ | Biquaternion mass-shell condition |
-| $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}\,c^{2}$ | Mass-shell operator; Feynman shift $\mathcal{M}(\tilde Q_{\Phi})-i\epsilon\,e_t$ |
+| $\tilde P_{\Phi}=iE\,e_t+\vec p$ | Four-momentum biquaternion, $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ |
+| $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}= -m^{2}$ | Biquaternion mass-shell condition |
+| $\mathcal{M}(\tilde Q_{\Phi})=N(\tilde Q_{\Phi})-N(\tilde P_{\Phi})=N(\tilde Q_{\Phi})+m^{2}$ | Mass-shell operator; Feynman shift $\mathcal{M}(\tilde Q_{\Phi})-i\epsilon\,e_t$ |
 | $\beta=1/(k_BT)$, $\omega_\beta$, $\alpha_{t'}$ | Inverse temperature, thermal state, Heisenberg evolution |
 | $F_{AB}(t'+i\beta)=F_{BA}(-t')$ | KMS condition |
 | $\omega_n=(2n+1)\pi/\beta$ | Fermionic Matsubara frequencies |

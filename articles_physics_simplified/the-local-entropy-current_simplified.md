@@ -9,10 +9,10 @@
 
 ### 1. The current, and the one $i$ it has dropped
 
-With the flow element $\tilde V_\Phi=\gamma c\,(ie_t+\vec\beta_{\mathrm{vel}})$ of norm $\langle\tilde V_\Phi\rangle_{\natural}=-c^{2}$,
+With the flow element $\tilde V_\Phi=\gamma\,(ie_t+\vec\beta_{\mathrm{vel}})$ of norm $\langle\tilde V_\Phi\rangle_{\natural}=-1$,
 
 $$
-\tilde J_{\Phi,\mathrm{ent}}=\frac{s_{\mathrm{ent}}}{c}\,\gamma c\bigl(e_t+\vec\beta_{\mathrm{vel}}\bigr),\qquad J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\gamma,\quad J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\gamma\beta_{\mathrm{vel},k},
+\tilde J_{\Phi,\mathrm{ent}}=s_{\mathrm{ent}}\,\gamma\bigl(e_t+\vec\beta_{\mathrm{vel}}\bigr),\qquad J_{\Phi,\mathrm{ent},t}=s_{\mathrm{ent}}\gamma,\quad J_{\Phi,\mathrm{ent},k}=s_{\mathrm{ent}}\gamma\beta_{\mathrm{vel},k},
 $$
 
 every index low: the temporal component is the density, the spatial ones the flux. The factor $i$ the flow element carries has been dropped in passing from the flow to the current, and that is the whole of the construction: a displacement is imaginary in its temporal slot because the corpus measures imaginary time, while a *density* is a real number per unit proper volume and its slot is real. The flow element and the current therefore differ by exactly one $i$, and that difference is what the Hermiticity declaration formalises. (The thermal element of the moving-frame article, $\tilde\beta_\Phi=\beta\gamma(ie_t+\vec\beta_{\mathrm{vel}})$, is the same direction with the same $\gamma$ but anti-Hermitian, being a displacement along imaginary time — a reader with both in view will not confuse a period with an entropy.)
@@ -75,10 +75,10 @@ Evaluated once, with $\zeta=0.1$, $\theta=0.5$, $\digamma_{\mathrm{vis}}=0.2$, $
 
 ### 6. The quantum part enters the constraint, not the production
 
-On the solutions of the polar form the state is pure, so its entropy density is zero, the entropy current is the zero element and the second law reads $0\ge0$. A reader who expects $Q_{\mathrm{qnt}}$ to appear as a source in the production will not find it, and the absence is a statement: gradient corrections do not dissipate. Stress conservation is a separate equation: with $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+\tfrac{i}{c}\vec S_{\mathrm P}$ ($w_{\mathrm{fl}}$ the energy density, $\vec S_{\mathrm P}$ the momentum flux) and the quantum part of the stress included, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde\Sigma_\Psi)=0$ on the fields solving the equation of motion, and it holds *because* the flow obeys the mass shell that $Q_{\mathrm{qnt}}$ modifies,
+On the solutions of the polar form the state is pure, so its entropy density is zero, the entropy current is the zero element and the second law reads $0\ge0$. A reader who expects $Q_{\mathrm{qnt}}$ to appear as a source in the production will not find it, and the absence is a statement: gradient corrections do not dissipate. Stress conservation is a separate equation: with $\tilde\Sigma_\Psi=w_{\mathrm{fl}}e_t+i\vec S_{\mathrm P}$ ($w_{\mathrm{fl}}$ the energy density, $\vec S_{\mathrm P}$ the momentum flux) and the quantum part of the stress included, $\mathrm{Sc}((\tilde\nabla_\Phi)^{\natural}\tilde\Sigma_\Psi)=0$ on the fields solving the equation of motion, and it holds *because* the flow obeys the mass shell that $Q_{\mathrm{qnt}}$ modifies,
 
 $$
-\frac{E^{2}}{c^{2}}-\lvert\vec p\rvert^{2}=m^{2}c^{2}+2mQ_{\mathrm{qnt}},
+E^{2}-\lvert\vec p\rvert^{2}=m^{2}+2mQ_{\mathrm{qnt}},
 $$
 
 so the quantum potential appears in the shell and not in the production — the correction is what the flow has to satisfy, not what the flow leaks. The quantum term changes which flows conserve the stress; it does not change how much entropy a given flow produces.

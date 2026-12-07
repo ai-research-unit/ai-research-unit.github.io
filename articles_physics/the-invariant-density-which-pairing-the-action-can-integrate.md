@@ -21,7 +21,7 @@ $$
 S=\int d^4r\;\mathcal{L}, \qquad \mathcal{L}\in\mathbb{R},
 $$
 
-with $d^4r=d^4x=c\,d^4r_\Phi$ the older measure, so the frame article's $1/c$ is carried by the measure, and $\mathcal{L}$ a real scalar function. **A biquaternion carries eight real numbers**, so a candidate density that is an element and not a scalar is eight densities at once, and nothing in the theory says how to add them. Only the scalar part, and only its real part, survives the requirement, and that is why the corpus writes every Lagrangian as a scalar part or a trace and never as a bare element.
+with $d^4r=d^4x=d^4r_\Phi$ the older measure, so the frame article's conversion is carried by the measure, and $\mathcal{L}$ a real scalar function. **A biquaternion carries eight real numbers**, so a candidate density that is an element and not a scalar is eight densities at once, and nothing in the theory says how to add them. Only the scalar part, and only its real part, survives the requirement, and that is why the corpus writes every Lagrangian as a scalar part or a trace and never as a bare element.
 
 It must be invariant, because a local transformation is a redundancy and not a change. If $\tilde Q(R)$ is a group element that depends on the point, then the field's representative moves,
 

@@ -47,10 +47,10 @@ which is one continuous and one discrete label.
 
 ### Timelike
 
-$N=-m^{2}c^{2}<0$ with $p_0>0$: the future hyperboloid, a three-dimensional sheet. This is the momentum space of a massive particle, and the label is the mass.
+$N=-m^{2}<0$ with $p_0>0$: the future hyperboloid, a three-dimensional sheet. This is the momentum space of a massive particle, and the label is the mass.
 
 $$
-\mathcal{O}_{m}=\{p:N=-m^{2}c^{2},\ p_0>0\}\cong\mathbb{H}^{3}.
+\mathcal{O}_{m}=\{p:N=-m^{2},\ p_0>0\}\cong\mathbb{H}^{3}.
 $$
 
 ### Null
@@ -93,7 +93,7 @@ The common shorthand "the two Casimirs label the orbit" is a compression of this
 
 | orbit | $C_1$ | $C_2$ |
 |---|---|---|
-| timelike | $m^{2}c^{2}$ | $m^{2}c^{2}\,j(j+1)$, with $j$ the spin |
+| timelike | $m^{2}$ | $m^{2}\,j(j+1)$, with $j$ the spin |
 | null | $0$ | $0$ for all physical representations |
 | spacelike | $-\mu^{2}$ | takes both signs |
 
