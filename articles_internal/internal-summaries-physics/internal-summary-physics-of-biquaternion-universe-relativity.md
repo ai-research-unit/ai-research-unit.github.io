@@ -226,7 +226,7 @@ $$
 **The rotor from the four-velocity, and the rotor from two momenta.** These two closed forms are the ones to remember, because they remove every square root that a matrix formulation carries:
 
 $$
-\tilde U_{\Psi,\mathrm b}=\sqrt{-\frac{i}{c}\tilde V_{\Phi}^{\natural}},
+\tilde U_{\Psi,\mathrm b}=\sqrt{-i\tilde V_{\Phi}^{\natural}},
 $$
 
 $$
@@ -386,7 +386,7 @@ $$
 **The proper time.**
 
 $$
-d\tau=\frac{1}{c}\sqrt{-N(d\tilde R_{\Phi})}=\sqrt{dr_t'{}^{2}-\frac{dr_x^{2}+dr_y^{2}+dr_z^{2}}{c^{2}}}.
+d\tau=\sqrt{-N(d\tilde R_{\Phi})}=\sqrt{dr_t'{}^{2}-\left(dr_x^{2}+dr_y^{2}+dr_z^{2}\right)}.
 $$
 
 **The seven four-vectors.** Position, velocity, momentum, potential, current, force and spin are seven costumes of one object; the reason is that the sector has one shape and the group acts on it once.
@@ -396,7 +396,7 @@ $$
 **The mass shell as a level set**, and the two modes:
 
 $$
-\lambda_\pm=i\left(\frac{E}{c}\pm B\right),\qquad \nu_\pm=\frac{E}{c}\pm|\vec p|=mc\,e^{\pm\theta_{\mathrm{rpd}}},
+\lambda_\pm=i\left(E\pm B\right),\qquad \nu_\pm=E\pm|\vec p|=m\,e^{\pm\theta_{\mathrm{rpd}}},
 $$
 
 $$
@@ -405,7 +405,7 @@ $$
 
 **The non-trivial claim.** The two eigenvalues of a four-momentum are a Doppler pair, and their ratio is $e^{2\theta_{\mathrm{rpd}}}$. The frame transformation is the spectral decomposition into the two null directions of the momentum.
 
-**The rest frame and the exceptional point.** At the rest frame $B^{2}=0$ while $N=-m^{2}c^{2}\neq0$: the element is non-null and its spatial part is nilpotent. The two descriptions fail there in opposite ways, and the polar decomposition degenerates.
+**The rest frame and the exceptional point.** At the rest frame $B^{2}=0$ while $N=-m^{2}\neq0$: the element is non-null and its spatial part is nilpotent. The two descriptions fail there in opposite ways, and the polar decomposition degenerates.
 
 **The members of *The Lorentz Transformation on the Material Sector* without a block.** `the-region-of-mass-in-motion`, `the-massless-regime`, `the-field-strength-as-the-sum-of-two-self-dual-halves`, `the-dirac-pair-and-the-mass-term`, `the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase`, `the-little-group-of-a-massive-particle-su2`, `the-little-group-of-a-null-momentum-e2`, `the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form`, `the-relativistic-two-body-problem-in-biquaternionic-form`, `exercise-boosting-a-four-velocity-and-rapidity-composition`, `exercise-the-thomas-precession`, `exercise-the-relativistic-doppler-effect`, `exercise-four-momentum-conservation-in-a-collision`, `exercise-the-relativistic-kinematics-of-a-two-body-decay`. They contribute structure and exercises, not a claim this file states separately, so they are listed rather than blocked.
 
@@ -433,7 +433,7 @@ $$
 
 $$
 (N,\ \operatorname{sign}p_0),\qquad
-\mathcal{O}_{m}=\{p:N=-m^{2}c^{2},p_0>0\}\cong\mathbb{H}^{3},\qquad
+\mathcal{O}_{m}=\{p:N=-m^{2},p_0>0\}\cong\mathbb{H}^{3},\qquad
 \mathcal{O}_{0}=\{p:N=0,p_0>0\}\cong\mathbb{R}_{>0}\times S^{2},
 $$
 
@@ -463,23 +463,23 @@ $$
 **Velocity, momentum, mass shell.**
 
 $$
-\tilde V_{\Phi}=\gamma\bigl(ic\,e_t+\vec v\bigr),\qquad \tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=-c^{2},
+\tilde V_{\Phi}=\gamma\bigl(i\,e_t+\vec v\bigr),\qquad \tilde V_{\Phi}\tilde V_{\Phi}^{\natural}=-1,
 $$
 
 $$
-\tilde P_{\Phi}=m\tilde V_{\Phi}=i\frac{E}{c}e_t+\vec p,\qquad \tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}c^{2}.
+\tilde P_{\Phi}=m\tilde V_{\Phi}=iE e_t+\vec p,\qquad \tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}.
 $$
 
 **The eigenspinor.** The Lorentz rotor of a particle is a function of proper time, and it obeys
 
 $$
-\tilde U_{\Psi,\mathrm b}=\sqrt{-\frac{i}{c}\tilde V_{\Phi}^{\natural}},\qquad \tilde U_{\Psi,\mathrm b}^{2}=\gamma+i\gamma\frac{\vec v}{c}.
+\tilde U_{\Psi,\mathrm b}=\sqrt{-i\tilde V_{\Phi}^{\natural}},\qquad \tilde U_{\Psi,\mathrm b}^{2}=\gamma+i\gamma\vec v.
 $$
 
 **The action, named and not derived.** The two displays below are the formulas this category lists at the end of *Relativistic Mechanics*; their variation, and the Euler–Lagrange machinery behind it, are in the Apparatus module, §*The Action and the Variation*. **This category states the objects and their motion and derives no variation.**
 
 $$
-S=-mc\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}},\qquad
+S=-m\int\sqrt{-d\tilde R_\Phi\,d\tilde R_\Phi^{\natural}},\qquad
 \mathcal L=+\mathrm{Sc}\bigl[((\tilde\nabla_\Phi)^{\natural}\tilde\Xi^{*})(\tilde\nabla_\Phi\tilde\Xi)\bigr]+4\pi^{2}\nu_m^{2}\mathrm{Sc}\bigl[\tilde\Xi^{*}\tilde\Xi\bigr].
 $$
 
@@ -569,7 +569,7 @@ The Curie law for the radius is recovered with an error of order $\Theta^{2}/3$,
 | preserved | interval $N$ | Hermitian form only up to scale |
 | spectrum | Doppler pair | radii $\tanh\Theta$ |
 | group element of unit norm | Lorentz transformation | rotation only |
-| $\tau=2Q_t$ | $2iE/c$ | $\cosh\theta_{\mathrm{rpd}}$ on the slice |
+| $\tau=2Q_t$ | $2iE$ | $\cosh\theta_{\mathrm{rpd}}$ on the slice |
 
 **The sector map and its exact parts.** The map that carries a material element to its Hermitian representative is exact on the two parts separately; it does not commute with the product, and the defect is the commutator, which lands in the other sector. An agent that assumes the map is an algebra homomorphism produces a wrong conservation law.
 
@@ -588,7 +588,7 @@ P=-H,\ \mathrm{Kr}=-N\ \text{on }\mathbb{B}_{\Phi};\qquad P=H,\ \mathrm{Kr}=N\ \
 $$
 
 $$
-\tilde U_{\Psi,\mathrm b}=\exp\Bigl(\frac{\theta_{\mathrm{rpd}}}{2}i\vec u_{\mathrm b}\Bigr),\qquad \tilde Q_2=\tilde U\,\tilde Q\,\tilde U^{*},\qquad \tilde U_{\Psi,\mathrm b}=\sqrt{-\frac{i}{c}\tilde V_{\Phi}^{\natural}};
+\tilde U_{\Psi,\mathrm b}=\exp\Bigl(\frac{\theta_{\mathrm{rpd}}}{2}i\vec u_{\mathrm b}\Bigr),\qquad \tilde Q_2=\tilde U\,\tilde Q\,\tilde U^{*},\qquad \tilde U_{\Psi,\mathrm b}=\sqrt{-i\tilde V_{\Phi}^{\natural}};
 $$
 
 $$
@@ -596,7 +596,7 @@ $$
 $$
 
 $$
-\tilde V_{\Phi}=\gamma(ic\,e_t+\vec v),\quad \tilde P_{\Phi}=m\tilde V_{\Phi},\quad \tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2}c^{2};
+\tilde V_{\Phi}=\gamma(i\,e_t+\vec v),\quad \tilde P_{\Phi}=m\tilde V_{\Phi},\quad \tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=-m^{2};
 $$
 
 $$

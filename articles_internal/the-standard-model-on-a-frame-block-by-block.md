@@ -20,7 +20,7 @@ Putting a density on a frame is four moves.
 
 **Derivative.** A gauge-charged derivative keeps its gauge connection and, if the field is also a spinor, gains the spin connection. Nothing else is added.
 
-**Gravity's own term.** $S_{\mathrm{grav}}=\frac{c^{4}}{16\pi G}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric.
+**Gravity's own term.** $S_{\mathrm{grav}}=\frac{1}{16\pi G}\int d^{4}x\sqrt{|g|}\,R$, with $R$ the scalar curvature of the Gram metric.
 
 The fourth move is not part of minimal coupling. Minimal coupling is a rule for matter: it says how to place a matter Lagrangian on a frame that is given, and it says nothing about the frame's own dynamics. The Einstein–Hilbert term is added because the frame is now a dynamical variable, and its coefficient is Newton's constant, not anything in the Standard Model. Merging the four moves into one sentence produces the false conclusion that minimal coupling predicts gravity.
 
@@ -229,7 +229,7 @@ which is identically zero for a pure quartic and $-m^{2}\phi^{2}$ for a mass. So
 $$
 \boxed{
 \begin{aligned}
-S_{\downarrow}=\int d^{4}x\,\sqrt{|g|}\Big[&\frac{c^{4}}{16\pi G}\big(R-2\Lambda\big)+\alpha_{1}R^{2}+\alpha_{2}R_{\imath\jmath}R^{\imath\jmath}\\
+S_{\downarrow}=\int d^{4}x\,\sqrt{|g|}\Big[&\frac{1}{16\pi G}\big(R-2\Lambda\big)+\alpha_{1}R^{2}+\alpha_{2}R_{\imath\jmath}R^{\imath\jmath}\\
 &+\mathcal L_{1}+\mathcal L_{1/2}+\mathcal L_{0}+\mathcal L_{1/2\otimes0}+\mathcal L_{1,\mathrm{top}}+\xi R\,H^{\dagger}H\Big],
 \end{aligned}}
 $$
@@ -325,7 +325,7 @@ The gauge currents behave the same way with one distinction worth keeping. A non
 
 The two writings are the same theory, and the difference between them is the cosmological-constant problem in miniature: the depth of the Higgs potential is either a stress of the vacuum or a constant in the gravitational action. Above $M_{\mathrm{VR}}$ this ambiguity does not arise, because $V(0)=0$ in both forms and the vacuum's classical stress is zero either way. That is the structural difference between the phases — below, the zero is a choice of where to put a constant; above, it is a property of the potential.
 
-**The quantum vacuum, and the failure that is quantitative rather than interpretive.** The zero-point sums contribute $\pi\Lambda_{\mathrm{cut}}^{4}/(2c^{3})$ per bosonic degree of freedom, and against the measured $\rho_{\Lambda}c^{2}=2.90\times10^{-125}$:
+**The quantum vacuum, and the failure that is quantitative rather than interpretive.** The zero-point sums contribute $\pi\Lambda_{\mathrm{cut}}^{4}/2$ per bosonic degree of freedom, and against the measured $\rho_{\Lambda}=2.90\times10^{-125}$:
 
 | cutoff | excess |
 |---|---|

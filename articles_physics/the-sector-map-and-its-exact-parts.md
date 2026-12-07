@@ -82,7 +82,7 @@ $$
 \langle J\tilde Q\rangle_\natural=\left(i\tilde Q\right)\left(i\tilde Q\right)^{\natural}=i^{2}\,\tilde Q\tilde Q^{\natural}=-\langle\tilde Q\rangle_\natural .
 $$
 
-Since the norm is a sum of four squares of the coefficients, the identity says that the complexified interval is negated. On the material slice the physical interval is this norm at a negative real value, $\langle\tilde P_\Phi\rangle_\natural=-m^{2}c^{2}$; on the informational slice the same polynomial at a positive value is what the corpus calls an indefinite weight and never a state.
+Since the norm is a sum of four squares of the coefficients, the identity says that the complexified interval is negated. On the material slice the physical interval is this norm at a negative real value, $\langle\tilde P_\Phi\rangle_\natural=-m^{2}$; on the informational slice the same polynomial at a positive value is what the corpus calls an indefinite weight and never a state.
 
 The Hermitian form is preserved. For the same element,
 
@@ -104,27 +104,27 @@ $$
 J\left(i\,r'_t\,e_t+r_x\vec e_x+r_y\vec e_y+r_z\vec e_z\right)=-r'_t\,e_t+i\left(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z\right).
 $$
 
-This is the informational element $c t'\,e_t+i\left(x'\vec e_x+y'\vec e_y+z'\vec e_z\right)$ with
+This is the informational element $t'\,e_t+i\left(x'\vec e_x+y'\vec e_y+z'\vec e_z\right)$ with
 
 $$
-c t'=-r'_t,\qquad x'=r_x,\qquad y'=r_y,\qquad z'=r_z .
+t'=-r'_t,\qquad x'=r_x,\qquad y'=r_y,\qquad z'=r_z .
 $$
 
-**So the map moves the $i$ and flips the time.** The material coordinate carries the imaginary unit on the temporal coefficient; the image carries it on the three spatial coefficients and carries the temporal coefficient real. This is the corpus's Wick rotation stated as a map of elements rather than as a substitution, and the sign on $c t'$ is the sign of the norm flip computed above, not a separate convention.
+**So the map moves the $i$ and flips the time.** The material coordinate carries the imaginary unit on the temporal coefficient; the image carries it on the three spatial coefficients and carries the temporal coefficient real. This is the corpus's Wick rotation stated as a map of elements rather than as a substitution, and the sign on $t'$ is the sign of the norm flip computed above, not a separate convention.
 
 The inertias are the two signatures. With $\delta_{\imath\jmath}=(1,1,1,1)$ the interval is a contraction with the unit metric on each side, and the two readings are
 
 $$
-\langle\tilde R_\Phi\rangle_\natural=-c^{2}{t'}^{2}+r_x^{2}+r_y^{2}+r_z^{2},
+\langle\tilde R_\Phi\rangle_\natural=-{t'}^{2}+r_x^{2}+r_y^{2}+r_z^{2},
 \qquad
-\langle J\tilde R_\Phi\rangle_\natural=c^{2}{t'}^{2}-{x'}^{2}-{y'}^{2}-{z'}^{2},
+\langle J\tilde R_\Phi\rangle_\natural={t'}^{2}-{x'}^{2}-{y'}^{2}-{z'}^{2},
 $$
 
 of inertia $(3,1)$ and $(1,3)$. One metric, one tuple of signs, two inertias, and the difference is the minus sign of the map. A reader who wants the two signatures from two matrices has to choose two; a reader who takes them from one map chooses once.
 
 ## What the Map Does Not Carry
 
-A four-vector is not a state, and the map does not pretend otherwise. A state is $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$, of trace one and radius below one. The image of a four-momentum is $J(\tilde P_\Phi)$, of Hermitian form $H(\tilde P_\Phi)$ and of norm $+m^{2}c^{2}$; normalising it by its trace gives an element of the informational slice, and that element is not the state of the particle. It is the element whose vector part is the spatial momentum scaled by the energy, and the corpus's conventions call it a generator, not a state.
+A four-vector is not a state, and the map does not pretend otherwise. A state is $\tilde{Ϛ}_\Psi=\tfrac12(e_t+i\vec s_\Psi)$, of trace one and radius below one. The image of a four-momentum is $J(\tilde P_\Phi)$, of Hermitian form $H(\tilde P_\Phi)$ and of norm $+m^{2}$; normalising it by its trace gives an element of the informational slice, and that element is not the state of the particle. It is the element whose vector part is the spatial momentum scaled by the energy, and the corpus's conventions call it a generator, not a state.
 
 The Born weight is not the interval. The weight of an observable $\tilde A$ in a state is $\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde A)$, and it is a probability only after the state and the observable are placed in the same slice. $J$ carries one slice to the other, so it carries the *algebra* of the pairing, and it does not carry the interpretation: a probability and an interval are different functionals of the same elements.
 

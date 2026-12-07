@@ -12,7 +12,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 ### 1. One field, one temperature, two flows
 
 $$
-\tilde V_{\Phi,\mathrm{sup}}=\frac{\tilde P_{\Phi,\mathrm{sup}}}{m},\qquad \tilde V_{\Phi,\mathrm{nrm}}=\frac{\tilde P_{\Phi,\mathrm{nrm}}}{m},\qquad \langle\tilde V_{\Phi,\mathrm{sup}}\rangle_{\natural}=\langle\tilde V_{\Phi,\mathrm{nrm}}\rangle_{\natural}=-c^{2},
+\tilde V_{\Phi,\mathrm{sup}}=\frac{\tilde P_{\Phi,\mathrm{sup}}}{m},\qquad \tilde V_{\Phi,\mathrm{nrm}}=\frac{\tilde P_{\Phi,\mathrm{nrm}}}{m},\qquad \langle\tilde V_{\Phi,\mathrm{sup}}\rangle_{\natural}=\langle\tilde V_{\Phi,\mathrm{nrm}}\rangle_{\natural}=-1,
 $$
 
 two flows from two momentum elements over the mass $m$, both with the corpus's normalisation. The density splits
@@ -34,7 +34,7 @@ $$
 an element whose norm the two normalisations do not fix:
 
 $$
-\langle\tilde W_\Phi\rangle_{\natural}=2c^{2}\bigl(\gamma_{\mathrm{nrm}}\gamma_{\mathrm{sup}}(1-\vec\beta_{\mathrm{nrm}}\cdot\vec\beta_{\mathrm{sup}})-1\bigr),
+\langle\tilde W_\Phi\rangle_{\natural}=2\bigl(\gamma_{\mathrm{nrm}}\gamma_{\mathrm{sup}}(1-\vec\beta_{\mathrm{nrm}}\cdot\vec\beta_{\mathrm{sup}})-1\bigr),
 $$
 
 the cross term being $\mathrm{Sc}(\tilde V_1\tilde V_2^{\natural})$ and not $\mathrm{Sc}(\tilde V_1\tilde V_2)$ — the quaternionic norm is a sum of squares, so it expands with a plus on the spatial contraction while the plain product's scalar part carries a minus. The relative element's size measures how far the two flows are from coinciding, vanishes exactly at coincidence, and is non-negative for two future-directed flows since $\gamma_1\gamma_2(1-\vec\beta_1\cdot\vec\beta_2)\ge1$ — checked on twenty thousand random pairs with no negative value found.
@@ -79,12 +79,12 @@ $$
 \sigma_{\mathrm{ent}}=-\frac{1}{T}\mathrm{Sc}\bigl(\tilde F_{\Phi,\mathrm{fr}}\tilde W_\Phi\bigr)=\frac{1}{T}\frac{\rho_{\mathrm{num,sup}}\rho_{\mathrm{num,nrm}}}{\rho_{\mathrm{num}}}B_{\mathrm{frc}}\bigl(\lvert\vec w\rvert^{2}-w_t^{2}\bigr)\ \ge0,
 $$
 
-the minus being forced and not chosen: $\mathrm{Sc}(\tilde W_\Phi^{2})=w_t^{2}-\lvert\vec w\rvert^{2}$ is negative for this element, because the temporal coefficient is imaginary and the spatial part real, so a production written without the minus would be negative for a positive coefficient. The dissipated quantity is $\lvert\vec w\rvert^{2}-w_t^{2}=c^{2}(\gamma_{\mathrm{nrm}}-\gamma_{\mathrm{sup}})^{2}+\lvert\vec w\rvert^{2}$ — a sum of two squares, positive, vanishing at coincidence, the first the relativistic correction and the second the square of the difference of the two current densities. Damping of the relative motion heats the normal component, and the heat is exactly the kinetic energy of the relative drift — the standard mutual-friction mechanism of the helium literature in the corpus's letters.
+the minus being forced and not chosen: $\mathrm{Sc}(\tilde W_\Phi^{2})=w_t^{2}-\lvert\vec w\rvert^{2}$ is negative for this element, because the temporal coefficient is imaginary and the spatial part real, so a production written without the minus would be negative for a positive coefficient. The dissipated quantity is $\lvert\vec w\rvert^{2}-w_t^{2}=(\gamma_{\mathrm{nrm}}-\gamma_{\mathrm{sup}})^{2}+\lvert\vec w\rvert^{2}$ — a sum of two squares, positive, vanishing at coincidence, the first the relativistic correction and the second the square of the difference of the two current densities. Damping of the relative motion heats the normal component, and the heat is exactly the kinetic energy of the relative drift — the standard mutual-friction mechanism of the helium literature in the corpus's letters.
 
-The sign convention, stated once: the norm of the relative element is quadratic in the relative motion but it is not the relative speed — for two collinear flows it is $2c^{2}(\cosh\delta\theta-1)$, which is $c^{2}(\delta\theta)^{2}$ to leading order. The helium literature states its friction law on $w^{2}=\lvert\vec v_{\mathrm{nrm}}-\vec v_{\mathrm{sup}}\rvert^{2}$, a different quantity: the element's spatial part is $\vec W_\Phi=\gamma_{\mathrm{nrm}}\vec v_{\mathrm{nrm}}-\gamma_{\mathrm{sup}}\vec v_{\mathrm{sup}}$, a difference of current densities and not of velocities. The two coincide only non-relativistically, and the ratio
+The sign convention, stated once: the norm of the relative element is quadratic in the relative motion but it is not the relative speed — for two collinear flows it is $2(\cosh\delta\theta-1)$, which is $(\delta\theta)^{2}$ to leading order. The helium literature states its friction law on $w^{2}=\lvert\vec v_{\mathrm{nrm}}-\vec v_{\mathrm{sup}}\rvert^{2}$, a different quantity: the element's spatial part is $\vec W_\Phi=\gamma_{\mathrm{nrm}}\vec v_{\mathrm{nrm}}-\gamma_{\mathrm{sup}}\vec v_{\mathrm{sup}}$, a difference of current densities and not of velocities. The two coincide only non-relativistically, and the ratio
 
 $$
-\frac{\lvert\vec w\rvert^{2}-w_t^{2}}{\lvert\vec v_{\mathrm{nrm}}-\vec v_{\mathrm{sup}}\rvert^{2}}=1.041\ \text{at }(0.1c,\,0.101c),\qquad =3.366\ \text{at }(0.5c,\,0.55c)
+\frac{\lvert\vec w\rvert^{2}-w_t^{2}}{\lvert\vec v_{\mathrm{nrm}}-\vec v_{\mathrm{sup}}\rvert^{2}}=1.041\ \text{at }(0.1,\,0.101),\qquad =3.366\ \text{at }(0.5,\,0.55)
 $$
 
 shows how quickly they part: the first close to one, the second already three times one. So the literature's form $\sigma_{\mathrm{ent}}=\frac{1}{T}\frac{\rho_{\mathrm{num,sup}}\rho_{\mathrm{num,nrm}}}{\rho_{\mathrm{num}}}B_{\mathrm{frc}}w^{2}$ is used in the arithmetic and the exact one in the structural statements; a reader who takes the literature's for the exact statement has a production wrong by that ratio at relativistic relative speeds.

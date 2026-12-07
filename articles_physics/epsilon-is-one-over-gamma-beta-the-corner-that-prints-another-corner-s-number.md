@@ -13,7 +13,7 @@ prints. What does $\varepsilon\to0$ print, and is it a number the phase did not 
 
 **The claim.** On the sixteen scalars the adiabatic ratio is a ratio of two lengths, and only one of them belongs to
 the field. The Compton wavelength is fixed by the mass; the second length is the mode's own, fixed by its momentum.
-Their ratio is $mc/p$, which is $1/(\gamma\beta)$, which is the reciprocal of the velocity coordinate. So the
+Their ratio is $m/p$, which is $1/(\gamma\beta)$, which is the reciprocal of the velocity coordinate. So the
 short-wavelength corner and the velocity ratio are not two coordinates. They are one coordinate on the only field
 that has a length. The corner is not empty — it keeps the eikonal phase and the amplitude transport — but its small
 parameter is borrowed, and the spin it is accused of losing was never available to lose.
@@ -22,7 +22,7 @@ parameter is borrowed, and the spin it is accused of losing was never available 
 
 $$
 \boxed{\;\varepsilon=\frac{\lambda}{\bar\lambda_C}=\frac{\lambda\,|\partial^{2}S|}{|\partial S|^{2}}
-=\frac{mc}{p}=\frac{1}{\gamma\beta}\quad\text{on the sixteen scalars},\qquad
+=\frac{m}{p}=\frac{1}{\gamma\beta}\quad\text{on the sixteen scalars},\qquad
 \bar\lambda_C=1.23\times10^{14}\ \text{at }M_{\mathrm{VR}}\;}
 $$
 
@@ -48,14 +48,14 @@ Two coordinates are on the table.
 - The **adiabatic ratio** $\varepsilon=\lambda\,|\partial^{2}S|/|\partial S|^{2}=\lambda/L$ compares the mode's
   wavelength $\lambda$ with the length $L$ over which the amplitude varies. It is the short-wavelength corner's
   coordinate, and the corner is good when it is small.
-- The **velocity ratio** $\beta=v$ compares the mode's speed with the speed of light. It is the non-relativistic
+- The **velocity ratio** $\beta=v$ is the mode's speed as a fraction of the unit speed. It is the non-relativistic
   corner's coordinate, and that corner is good when it is small.
 
 They are not obviously the same number. One is a ratio of lengths; the other is a ratio of speeds. The claim is that
 on the phase's only massive field they are the same number read in two units.
 
 **The bridge is the Compton wavelength.** A massive field supplies one length that a massless field does not:
-$\bar\lambda_C=1/(2\pi mc)$. It is the only length in the phase that is not supplied by the process, and its existence
+$\bar\lambda_C=1/(2\pi m)$. It is the only length in the phase that is not supplied by the process, and its existence
 is what makes the bridge possible. Put $L=\bar\lambda_C$ and $\varepsilon$ becomes a pure number the phase owns.
 
 ## Why the Scalars Are the Only Field With a Ruler
@@ -67,7 +67,7 @@ differently.
 |---|---|---|---|---|
 | connections | $15\times2$ states | $0$, by gauge invariance | none | no: no mass, no potential, no $L$ |
 | Weyl fields | $8\times2$ states | $0$, by choice | none | no: no rest frame, no $L$ |
-| scalars | $16$ | $\mu_\Xi$ fifteen times, $\mu_\Xi+4\mu_s$ once | $\bar\lambda_C=1/(2\pi mc)$ | yes, and the same for all sixteen |
+| scalars | $16$ | $\mu_\Xi$ fifteen times, $\mu_\Xi+4\mu_s$ once | $\bar\lambda_C=1/(2\pi m)$ | yes, and the same for all sixteen |
 
 The first row's "no" is overdetermined: a massless connection has no Compton wavelength, and above $M_{\mathrm{VR}}$
 the only background that would give it a potential breaks $\mathrm{SU}(4)$, so there is no $L$ either. The eikonal
@@ -94,17 +94,17 @@ $$
 \qquad
 \lambda=\frac{1}{2\pi p},
 \qquad
-L=\bar\lambda_C=\frac{1}{2\pi mc},
+L=\bar\lambda_C=\frac{1}{2\pi m},
 \qquad\Longrightarrow\qquad
-\varepsilon=\frac{\lambda}{\bar\lambda_C}=\frac{mc}{p}.
+\varepsilon=\frac{\lambda}{\bar\lambda_C}=\frac{m}{p}.
 $$
 
 The first equality is the corner's definition with the variation scale set by the Compton length, because that is the
 only length the field supplies. The second is the de Broglie relation written in the corpus's reduced units. The
 third is the definition of the Compton wavelength. The three together give the middle expression in the box.
 
-**Why $mc/p$ is $1/(\gamma\beta)$.** The momentum of a particle of mass $m$ at speed $v=\beta c$ is
-$p=\gamma mv=\gamma mc\beta$, so $p/(mc)=\gamma\beta$ and its reciprocal is $mc/p=1/(\gamma\beta)$. The identity is
+**Why $m/p$ is $1/(\gamma\beta)$.** The momentum of a particle of mass $m$ at speed $v=\beta$ is
+$p=\gamma mv=\gamma m\beta$, so $p/m=\gamma\beta$ and its reciprocal is $m/p=1/(\gamma\beta)$. The identity is
 not an approximation and holds at every speed.
 
 **The direction of the limit.** $\varepsilon\to0$ is $p\to\infty$, which is $\beta\to1$: the short-wavelength corner
@@ -191,14 +191,14 @@ was taken.
 amplitudes add with a phase. That loss is real, it is priced by $\varepsilon^{2}$, and it is the only loss the corner
 owns.
 
-## The Corner's Edge Is the Momentum $p=mc$
+## The Corner's Edge Is the Momentum $p=m$
 
 The map $\beta\mapsto\varepsilon$ is monotone, so the corner has exactly one edge: the velocity at which
 $\varepsilon=1$.
 
 **Where it falls.** $\varepsilon=1$ means $\gamma\beta=1$, which is
 $\beta/\sqrt{1-\beta^{2}}=1$, which is $\beta^{2}=1-\beta^{2}$, which is $\beta=1/\sqrt{2}=0.7071$. At that velocity
-$\gamma=\sqrt{2}$ and $p=mc$, and since $\lambda$ is the reduced de Broglie length $1/(2\pi p)$, the edge is exactly the
+$\gamma=\sqrt{2}$ and $p=m$, and since $\lambda$ is the reduced de Broglie length $1/(2\pi p)$, the edge is exactly the
 statement $\lambda=\bar\lambda_C$.
 
 | $\beta$ | $\gamma\beta$ | $\varepsilon$ | $\varepsilon^{2}$ | which side of the edge |
@@ -208,9 +208,9 @@ statement $\lambda=\bar\lambda_C$.
 | $0.9$ | $2.06$ | $0.484$ | $0.23$ | short wavelength: corner works, at $23\%$ |
 | $0.99$ | $7.02$ | $0.1425$ | $0.020$ | corner good to $2\%$ |
 
-**Why the edge is a momentum and not a velocity.** The phase has one length, $\bar\lambda_C=1/(2\pi\mu_\Xi c)$, and one
+**Why the edge is a momentum and not a velocity.** The phase has one length, $\bar\lambda_C=1/(2\pi\mu_\Xi)$, and one
 dynamical scale, the momentum. The condition "the wavelength is short compared with the only length available" is
-$p\gg mc$, and it is a condition on momentum. That it can be rewritten as $\beta>1/\sqrt{2}$ is the article's subject:
+$p\gg m$, and it is a condition on momentum. That it can be rewritten as $\beta>1/\sqrt{2}$ is the article's subject:
 the momentum condition and a velocity condition are the same condition because the mass is the only conversion
 factor.
 
@@ -233,8 +233,8 @@ Their Compton wavelengths differ. Their adiabatic ratios do not:
 
 | scalar direction | multiplicity | $\bar\lambda_C$ | $\varepsilon$ at $\beta=0.9$ |
 |---|---|---|---|
-| traceless, $\mu_\Xi$ | $15$ | $1/(2\pi\mu_\Xi c)$ | $0.484$ |
-| trace, $\mu_\Xi+4\mu_s$ | $1$ | $1/(2\pi(\mu_\Xi+4\mu_s)c)$ | $0.484$ |
+| traceless, $\mu_\Xi$ | $15$ | $1/(2\pi\mu_\Xi)$ | $0.484$ |
+| trace, $\mu_\Xi+4\mu_s$ | $1$ | $1/(2\pi(\mu_\Xi+4\mu_s))$ | $0.484$ |
 
 **What that means for the two-threshold row.** The decoupling limit of that row is run by $E/\mu_\Xi$, which is
 sensitive to which eigenvalue is being crossed. The adiabatic corner is run by $1/(\gamma\beta)$, which is not. So the
@@ -243,7 +243,7 @@ therefore cannot say which of them has been integrated out. That is not a defect
 decoupling article needs a different ratio, and the difference between the two ratios is the difference between a
 kinematic coordinate and a mass ratio.
 
-**Why the blindness is exact.** $\varepsilon=mc/p$ cancels the mass against the momentum only if the momentum is the
+**Why the blindness is exact.** $\varepsilon=m/p$ cancels the mass against the momentum only if the momentum is the
 same for every species. In a bath at temperature $T$ the typical momentum is the same for all relativistic species,
 and for a species at rest the momentum is zero for all of them. So the cancellation is not an approximation; it holds
 wherever the corner is applied uniformly.
@@ -258,7 +258,7 @@ The corner's error is $\varepsilon^{2}$ and not $\varepsilon$, and the reason is
 leans on it.
 
 **The transport equation.** Write the scalar's field as $A\,e^{2\pi iS}$ with $A$ and $\partial S$ slowly varying.
-The leading order gives the eikonal equation $(\partial S)^{2}=m^{2}c^{2}$; the next order gives a transport equation
+The leading order gives the eikonal equation $(\partial S)^{2}=m^{2}$; the next order gives a transport equation
 for $A$. That equation is a divergence, $\partial\cdot(A^{2}\partial S)=0$, which is conservation of a current and not
 a dynamical equation for the amplitude.
 
@@ -315,7 +315,7 @@ wavelength, one ratio.
 |---|---|
 | $\varepsilon$ | the adiabatic ratio, $\lambda\,\lvert\partial^{2}S\rvert/\lvert\partial S\rvert^{2}$ |
 | $\lambda$ | the mode's reduced de Broglie length, $1/(2\pi p)$ |
-| $\bar\lambda_C$ | the reduced Compton wavelength, $1/(2\pi mc)$ |
+| $\bar\lambda_C$ | the reduced Compton wavelength, $1/(2\pi m)$ |
 | $L$ | the length over which the amplitude varies |
 | $\beta$ | $v$ |
 | $\gamma$ | $(1-\beta^{2})^{-1/2}$ |

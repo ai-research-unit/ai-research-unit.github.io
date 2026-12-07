@@ -23,7 +23,7 @@ What this article is not. It is not a derivation of the promotion — the promot
 
 ## Conventions
 
-The conventions are the family's, and one more. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the actions are the family's, element-form or chart-form as the article in question writes them; $\frac{1}{2\pi}$ is the constant that converts an action's units into a rate; $\nu_m=mc$; the measure is $\mathrm{d}^{4}r$; the pairing is the one the field's article uses. The gauge articles of the section above write the covariant derivative with a single coupling, $\tilde\nabla_\Phi+i\kappa\tilde{A}_{\Phi}$; here that coupling is resolved, $\kappa=2\pi\varkappa$ with $\varkappa$ the charge, and their formulas are the ones the bands below write as $2\pi i\varkappa\tilde{A}_{\Phi}$.
+The conventions are the family's, and one more. The algebra is $\mathbb{B}=\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$; the actions are the family's, element-form or chart-form as the article in question writes them; $\frac{1}{2\pi}$ is the constant that converts an action's units into a rate; $\nu_m=m$; the measure is $\mathrm{d}^{4}r$; the pairing is the one the field's article uses. The gauge articles of the section above write the covariant derivative with a single coupling, $\tilde\nabla_\Phi+i\kappa\tilde{A}_{\Phi}$; here that coupling is resolved, $\kappa=2\pi\varkappa$ with $\varkappa$ the charge, and their formulas are the ones the bands below write as $2\pi i\varkappa\tilde{A}_{\Phi}$.
 
 The addition is the bracket's notation. For a field $\xi_{\mathrm{pot}}$ and its conjugate $\pi$ — in the corpus's terms the two members of the conjugate pair — the equal-time bracket is written $\{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')$, and the general bracket of two functionals is written $\{F,G\}$. The Green functions are $G_{R}$ (retarded: support in the forward cone) and $G_{A}$ (advanced: support in the backward cone), and the fundamental object of the Peierls construction is their difference $G=G_{R}-G_{A}$, whose support is the full light cone.
 
@@ -60,9 +60,9 @@ is the Peierls bracket: the difference of the two Green functions is the classic
 The hand check for the scalar. For $\mathcal{D}=\Box_\Phi-4\pi^{2}\nu_m^{2}$ the difference of the Green functions is the Pauli–Jordan function,
 
 $$
-G(x,y)=\int\mathrm{d}^{3}\nu_{\Phi}\;\frac{\sin\bigl(\omega_{\mathrm{mode},m}\,\Delta r'{}^{0}/c\bigr)}{\omega_{\mathrm{mode},m}}\,e^{2\pi i\vec\nu_{\Phi}\cdot(\vec r-\vec r')},
+G(x,y)=\int\mathrm{d}^{3}\nu_{\Phi}\;\frac{\sin\bigl(\omega_{\mathrm{mode},m}\,\Delta r'{}^{0}\bigr)}{\omega_{\mathrm{mode},m}}\,e^{2\pi i\vec\nu_{\Phi}\cdot(\vec r-\vec r')},
 \qquad
-\omega_{\mathrm{mode},m}=c\sqrt{4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^{2}},
+\omega_{\mathrm{mode},m}=\sqrt{4\pi^{2}\nu_{\Phi}^{2}+4\pi^{2}\nu_m^{2}},
 $$
 
 which vanishes at $\Delta r'{}^{0}=0$ and whose time derivative there is $\delta^{3}(\vec r-\vec r')$. So $\{\xi_{\mathrm{pot}}(\vec r),\xi_{\mathrm{pot}}(\vec r')\}=0$ and $\{\xi_{\mathrm{pot}}(\vec r),\pi(\vec r')\}=\delta^{3}(\vec r-\vec r')$: the canonical bracket is *derived* from the action's Green functions, not assumed. That derivation is the first step of the route, and it is the one the corpus's quadratic actions make available.

@@ -7,7 +7,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 **Claim.** The biquaternionic Schrödinger equation $i\frac{1}{2\pi}\,\partial_{r'_t}\tilde\Xi=\tilde H_\Psi\tilde\Xi$ with $\tilde H_\Psi=h_te_t+i\vec h_\Psi\in\mathbb B_\Psi$ and $\tilde\Xi\in\mathbb B$ has two writings — one naming the observable, one naming the generator — and only the central $i$ keeps both available at once, because it is the one root of $-e_t$ that is the complex structure of the carrier rather than a rotation axis.
 
-**Symbols:** $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ the biquaternions; $e_t=1$, $\vec e_x,\vec e_y,\vec e_z$ the quaternion units with $\vec e_\imath^{2}=-e_t$; $i$ the central scalar imaginary; $\mathbb B_\Psi$ the Hermitian sector, $\mathbb B_\Phi$ the anti-Hermitian one; $\tilde H_\Psi$ the observable; $h_t$ its scalar part and $\vec h_\Psi$ its vector part; $r'_t=ct'$; $\tilde Q$ the propagator; $\theta$ the rotation angle; $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$; $\rho_{\mathrm{num}}$ the density; $\tilde\varsigma_\Psi$ the unit-trace state; $\mathrm{Sc}$ the scalar part.
+**Symbols:** $\mathbb B=\mathbb C\otimes_{\mathbb R}\mathbb H$ the biquaternions; $e_t=1$, $\vec e_x,\vec e_y,\vec e_z$ the quaternion units with $\vec e_\imath^{2}=-e_t$; $i$ the central scalar imaginary; $\mathbb B_\Psi$ the Hermitian sector, $\mathbb B_\Phi$ the anti-Hermitian one; $\tilde H_\Psi$ the observable; $h_t$ its scalar part and $\vec h_\Psi$ its vector part; $r'_t=t'$; $\tilde Q$ the propagator; $\theta$ the rotation angle; $\vec u_\Psi=\vec h_\Psi/\lvert\vec h_\Psi\rvert$; $\rho_{\mathrm{num}}$ the density; $\tilde\varsigma_\Psi$ the unit-trace state; $\mathrm{Sc}$ the scalar part.
 
 ## The Load-Bearing Ideas
 

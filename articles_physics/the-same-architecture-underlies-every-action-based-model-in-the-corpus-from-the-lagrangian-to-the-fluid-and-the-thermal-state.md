@@ -158,7 +158,7 @@ This is the first article of *Biquaternion Universe Generic Model*. It precedes 
 | symbol | meaning |
 |---|---|
 | $\mathbb{B}$ | the biquaternion algebra $\mathbb{C}\otimes_{\mathbb{R}}\mathbb{H}$, with central $i$ |
-| $\mathbb{B}_{\Phi}$ | the material sector, the four-dimensional real subspace of elements $i c t' e_t+\vec r$ |
+| $\mathbb{B}_{\Phi}$ | the material sector, the four-dimensional real subspace of elements $i t' e_t+\vec r$ |
 | $\mathbb{B}_{\Psi}$ | the informational sector, the Hermitian elements |
 | carrier | one of the three value spaces: scalar $\mathbb{R}e_t$, spinor $\Sigma(\vec u)$, vector $\mathfrak{k}$, of dimensions $1$, $2$, $3$ |
 | closure | the centre, the spinor space or the material sector, of dimensions $2$, $4$, $4$; a closure is not a carrier |

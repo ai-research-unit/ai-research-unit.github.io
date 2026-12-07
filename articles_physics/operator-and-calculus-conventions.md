@@ -105,7 +105,7 @@ $e^{\varsigma_{\mathrm{exm}}}$, $2^\nu_{\Phi}$ and $(-1)^\nu_{\Phi}$ are powers,
 
 ### The Derivative Marks
 
-No dot. No derivative is written with a dot. The total derivative with respect to a parameter is written with a fraction and the parameter named: $\frac{d}{dt'}$ for the clock of the material coordinate, $\frac{d}{dh_t}$ for informational time, $\frac{d}{d\tau}$ for proper time, $\frac{d}{dt'_{\mathrm{ret}}}$ for the retarded clock; inline, the same derivative is written $d\xi/dt'$. A derivative against the material coordinate itself keeps its $c$ and is written $c\,d\xi/dr'_t$, since $r'_t=c\,t'$; a bare $d\xi/dr'_t$ that is meant as a rate has set $c=1$. The partial derivative is written $\frac{\partial}{\partial r'_t}$ or, inline, $\partial/\partial r'_t$. A higher derivative is written $\frac{d^2}{d{r'_{t}}^2}$, $\frac{\partial^2}{\partial {r'_{t}}^2}$. The derivative binds to its whole argument, so a power is written outside a bracket, $\left(\frac{d\xi}{dr'_t}\right)^2$, never as $\frac{d\xi^2}{dr'_t}$.
+No dot. No derivative is written with a dot. The total derivative with respect to a parameter is written with a fraction and the parameter named: $\frac{d}{dt'}$ for the clock of the material coordinate, $\frac{d}{dh_t}$ for informational time, $\frac{d}{d\tau}$ for proper time, $\frac{d}{dt'_{\mathrm{ret}}}$ for the retarded clock; inline, the same derivative is written $d\xi/dt'$. A derivative against the material coordinate is a rate and is written $d\xi/dr'_t$, since $r'_t=t'$ in these units. The partial derivative is written $\frac{\partial}{\partial r'_t}$ or, inline, $\partial/\partial r'_t$. A higher derivative is written $\frac{d^2}{d{r'_{t}}^2}$, $\frac{\partial^2}{\partial {r'_{t}}^2}$. The derivative binds to its whole argument, so a power is written outside a bracket, $\left(\frac{d\xi}{dr'_t}\right)^2$, never as $\frac{d\xi^2}{dr'_t}$.
 
 **The prime marks the imaginary part, and nothing else.** The prime belongs to a coefficient: it marks the imaginary part of a complex number, $r'_{\imath}$ of $R_{\imath} = r_{\imath} + ir'_{\imath}$, the part that carries the $i$. It is not a derivative mark, and it is not a label of an element, a field or a coupling. A derivative is written with $d$ or $\partial$ and its variable named: a function of one variable is differentiated as $df/dx$, never as $f'$, and a second derivative as $d^2f/dx^2$ or $\partial^2f/\partial x^2$, never with a repeated prime or a repeated subscript.
 
@@ -214,7 +214,7 @@ The operators, in one table:
 
 The product. The general plain bilinear product is one of the four of *Product and Form Conventions*, §*The Twelve Products and Their Names*. On the gradient, with an element-valued field $\tilde Q_{\mathrm f}=Q_{\mathrm{f}t}e_t+\vec Q_{\mathrm f}$, it is read with $\mathrm{Sc}(e_{\imath} e_{\jmath})=\varepsilon_{\imath}\delta_{\imath\jmath}$ and $\vec e_j \vec e_{\imath}=-\delta_{j\imath}e_t+\epsilon_{j\imath l}\vec e_l$, so that the three spatial units carry the field back onto the scalar unit.
 
-A product is algebra-valued, and this one holds the divergence, the gradient and the curl of the field in a single object; for the field strength $\tilde F$ the equation $\tilde\nabla_\Phi\tilde F=-Z\tilde J_{\Phi}$, with $\tilde J_{\Phi}=ic\rho\,e_t+\vec J$, is the series' Maxwell equation. Read on the material parameters, $\vec\nabla_\Phi$ is the physical spatial gradient, so the space part is the ordinary one and the time part carries the factor $-i$:
+A product is algebra-valued, and this one holds the divergence, the gradient and the curl of the field in a single object; for the field strength $\tilde F$ the equation $\tilde\nabla_\Phi\tilde F=-Z\tilde J_{\Phi}$, with $\tilde J_{\Phi}=i\rho\,e_t+\vec J$, is the series' Maxwell equation. Read on the material parameters, $\vec\nabla_\Phi$ is the physical spatial gradient, so the space part is the ordinary one and the time part carries the factor $-i$:
 
 $$
 \tilde\nabla_\Phi\tilde Q_{\mathrm f}=\Bigl(-i\frac{\partial Q_{\mathrm{f}t}}{\partial r'_t}-\vec\nabla_\Phi\cdot\vec Q_{\mathrm f}\Bigr)e_t-i\frac{\partial\vec Q_{\mathrm f}}{\partial r'_t}+\vec\nabla_\Phi Q_{\mathrm{f}t}+\vec\nabla_\Phi\times\vec Q_{\mathrm f} .
@@ -445,7 +445,7 @@ $$
 (\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\,\tilde{Ξ}_{R},
 $$
 
-with $\nu_m=m\,c$ the mass wave number, the inverse of the mass length. Every component equation of the series is a coordinate form of these two and not a second dynamics.
+with $\nu_m=m$ the mass wave number, the inverse of the mass length. Every component equation of the series is a coordinate form of these two and not a second dynamics.
 
 The mass is the coupling. Each line multiplies one chiral part and returns a multiple of the other. $\nu_m$ is real and central, it commutes with both gradients, and it is the only term of either line that names the other part. The massless limit is the same two lines at $\nu_m=0$, and each line then involves one part alone.
 
@@ -461,7 +461,7 @@ $$
 
 that is $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}_{R}=0$ and $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}_{L}=0$. Each part obeys the Klein–Gordon equation on its own, with the same second-order operator.
 
-The symbol. On a plane wave the gradient acts as left multiplication by the wave element, $\tilde\nabla_\Phi\mapsto 2\pi i\tilde\Upsilon_{\Phi}$ with $h\,\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=i(E/c)e_t+\vec p$, so that $-h^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=E^{2}/c^{2}-\lvert\vec p\rvert^{2}=-N$, the four-momentum being $p_0=E/c$. The symbol of the two equations is the two lines with each gradient read at its plane-wave value and the common factor $2\pi$ divided out,
+The symbol. On a plane wave the gradient acts as left multiplication by the wave element, $\tilde\nabla_\Phi\mapsto 2\pi i\tilde\Upsilon_{\Phi}$ with $h\,\tilde\Upsilon_{\Phi}=\tilde P_{\Phi}=i(E)e_t+\vec p$, so that $-h^{2}\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}=E^{2}-\lvert\vec p\rvert^{2}=-N$, the four-momentum being $p_0=E$. The symbol of the two equations is the two lines with each gradient read at its plane-wave value and the common factor $2\pi$ divided out,
 
 $$
 i\tilde\Upsilon_{\Phi}\,w_R=\nu_m\,w_L,
@@ -469,7 +469,7 @@ i\tilde\Upsilon_{\Phi}\,w_R=\nu_m\,w_L,
 i\tilde\Upsilon_{\Phi}^{\natural}\,w_L=\nu_m\,w_R,
 $$
 
-and the two lines share one condition. Composing them returns $-\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}w=\nu_m^{2}w$, that is $E^{2}/c^{2}-\lvert\vec p\rvert^{2}=m^{2}c^{2}$, so the symbol is singular exactly on $N=-m^{2}c^{2}$ and nowhere else.
+and the two lines share one condition. Composing them returns $-\tilde\Upsilon_{\Phi}\tilde\Upsilon_{\Phi}^{\natural}w=\nu_m^{2}w$, that is $E^{2}-\lvert\vec p\rvert^{2}=m^{2}$, so the symbol is singular exactly on $N=-m^{2}$ and nowhere else.
 
 The inverse is one scalar and two kernels. With $G$ the Green's function of the d'Alembertian, $(\Box_\Phi-4\pi^{2}\nu_m^{2})G=\delta$, the solution of the two lines with a source is the pair of kernels
 
@@ -559,7 +559,7 @@ An operator whose letter is the letter of an element is that element: the tilde 
 
 A subscript is a component or a label, never a derivative; every partial derivative is written with $\partial$ and its variable. A caret is a power and never a label: every label, coordinate, component, basis vector, frame basis operator and sign symbol is written low, and a contraction is a form with the sign vector. Every derivative is written against a material parameter, $\partial/\partial r'_t$ or $\partial/\partial r_{\imath}$, with no factor of two and no dilation in front. Every derivative operator carries the subscript $\Phi$: the gradient $\tilde\nabla_\Phi$, its conjugate $(\tilde\nabla_\Phi)^{\natural}$, the spatial gradient $\vec\nabla_\Phi$, the Laplacian $\Delta_\Phi$ and the d'Alembertian $\Box_\Phi$. None of the five is ever written without it, and no glyph of the corpus names a gradient, a Laplacian or a d'Alembertian of the informational part.
 
-The gradient is $\tilde\nabla_\Phi$, not pure: by slot it splits into a Hermitian temporal term and an anti-Hermitian spatial sum. The four parameters it differentiates are the material ones, $\tilde\nabla_\Phi=-i\,e_t\partial_{r'_t}+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial_{r_k}$, and the subscript is the only mark it carries. No glyph of the corpus carries a derivative on any other set of coordinates. The d'Alembertian is $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$, and every article uses this one operator with the mass equation $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}=0$, where $\nu_m^{2}$ is written $\nu_m^{2}$ with $\nu_m=m\,c$. The covariant gradient is the same sum with the coefficient replaced, $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_{\Phi}$, and it carries a label rather than a letter of its own.
+The gradient is $\tilde\nabla_\Phi$, not pure: by slot it splits into a Hermitian temporal term and an anti-Hermitian spatial sum. The four parameters it differentiates are the material ones, $\tilde\nabla_\Phi=-i\,e_t\partial_{r'_t}+\sum_{\imath\in\{x,y,z\}}\vec e_{\imath}\partial_{r_k}$, and the subscript is the only mark it carries. No glyph of the corpus carries a derivative on any other set of coordinates. The d'Alembertian is $\Box_\Phi=\tilde\nabla_\Phi(\tilde\nabla_\Phi)^{\natural}=(\tilde\nabla_\Phi)^{\natural}\tilde\nabla_\Phi=\Delta_\Phi-\partial^2/\partial {r'_{t}}^2$, and every article uses this one operator with the mass equation $(\Box_\Phi-4\pi^{2}\nu_m^{2})\tilde{Ξ}=0$, where $\nu_m^{2}$ is written $\nu_m^{2}$ with $\nu_m=m$. The covariant gradient is the same sum with the coefficient replaced, $\tilde\nabla_{\mathrm{gco},\Phi}=\tilde\nabla_\Phi+2\pi i\,ϙ\tilde A_{\Phi}$, and it carries a label rather than a letter of its own.
 
 The gradient and its conjugate act on two chiral parts, and the series writes the dynamics as two equations, $\tilde\nabla_\Phi\tilde{Ξ}_{R}=2\pi\nu_m\tilde{Ξ}_{L}$ and $(\tilde\nabla_\Phi)^{\natural}\tilde{Ξ}_{L}=2\pi\nu_m\tilde{Ξ}_{R}$, of §*The Two First-Order Equations and Their Symbol*. The pair operator $\mathbb{D}$ is not allowed: it hides the adjoint, the metric and the signs, and its square is $\Box_\Phi$ on each part only after composing the two lines. A subscript names a part and not a slice: $\tilde\nabla_\Phi$ is the anti-Hermitian part, which keeps the imaginary time and the real space numbers (*The Gradient*).
 

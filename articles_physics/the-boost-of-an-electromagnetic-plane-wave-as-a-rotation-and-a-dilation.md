@@ -7,15 +7,15 @@
 
 A Lorentz boost acts on a plane wave in three apparently different ways: it shifts the frequency by the Doppler factor, it alters the propagation direction by aberration, and it rotates the polarisation. In the biquaternion algebra these are a single operation. The wave element and the field amplitude of a null wave are carried by a **spatial rotation composed with a dilation**, and the rotation and the dilation are the same for both.
 
-The result is due to William E. Baylis (*Relativity in Introductory Physics*, Can. J. Phys. **82** (2004) 853–873, arXiv:physics/0406158), who derived it in the algebra of physical space and flagged it as the paper's new result on the boost of a wave. The present article states it in the conventions of this series and verifies it. Two objects enter: the **wave biquaternion** $\tilde P_{\Phi}$, which is a null element of the material sector and whose coefficient of $i$ is the frequency, and the **field-strength biquaternion** $\tilde{F}$ of *The Field-Strength Biquaternion and Its Invariants*, which is a null pure vector. Written for a wave of direction $\vec u_\Phi$, wave speed $c$ and angular frequency $\omega$,
+The result is due to William E. Baylis (*Relativity in Introductory Physics*, Can. J. Phys. **82** (2004) 853–873, arXiv:physics/0406158), who derived it in the algebra of physical space and flagged it as the paper's new result on the boost of a wave. The present article states it in the conventions of this series and verifies it. Two objects enter: the **wave biquaternion** $\tilde P_{\Phi}$, which is a null element of the material sector and whose coefficient of $i$ is the frequency, and the **field-strength biquaternion** $\tilde{F}$ of *The Field-Strength Biquaternion and Its Invariants*, which is a null pure vector. Written for a wave of direction $\vec u_\Phi$ and angular frequency $\omega$,
 
 $$
-\tilde P_{\Phi} = \frac{\omega}{c}\left(i + \vec u_\Phi\right),
+\tilde P_{\Phi} = \omega\left(i + \vec u_\Phi\right),
 \qquad
 \langle\tilde P_{\Phi}\rangle_{\natural} = 0 ,
 $$
 
-which is the four-wavevector $\tilde P_{\Phi} = \frac{i\omega}{c}e_t + 2\pi\vec\nu_\Phi$ of the plane-wave exercise written with $2\pi\vec\nu_\Phi = \frac{\omega}{c}\vec u_\Phi$. The claim is that for a boost with Lorentz rotor $\tilde U_{\Psi,\mathrm b} = \cosh\frac{w}{2} + i\sinh\frac{w}{2}\vec u$ (Hermitian, of unit norm, $w$ the rapidity and $\vec u$ the boost direction) there is a **unit real quaternion** $\tilde{u}$ and a positive scalar $\exp(d)$ for which
+which is the four-wavevector $\tilde P_{\Phi} = i\omega\,e_t + 2\pi\vec\nu_\Phi$ of the plane-wave exercise written with $2\pi\vec\nu_\Phi = \omega\vec u_\Phi$. The claim is that for a boost with Lorentz rotor $\tilde U_{\Psi,\mathrm b} = \cosh\frac{w}{2} + i\sinh\frac{w}{2}\vec u$ (Hermitian, of unit norm, $w$ the rapidity and $\vec u$ the boost direction) there is a **unit real quaternion** $\tilde{u}$ and a positive scalar $\exp(d)$ for which
 
 $$
 \tilde P_{\Phi,2} \;=\; \tilde U_{\Psi,\mathrm b}\,\tilde P_{\Phi}\,\tilde U_{\Psi,\mathrm b}^{*} \;=\; \exp(d)\,\tilde{u}\,\tilde P_{\Phi}\,\tilde{u}^{*},
@@ -25,7 +25,7 @@ $$
 
 Since $\tilde{u}$ is a real quaternion, $\tilde{u}^{*} = \tilde{u}^{-1}$ and the action $\tilde{u}\,\cdot\,\tilde{u}^{*}$ is a **rotation of physical space**; the scalar $\exp(d)$ is a dilation. A boost of a wave, then, is not a mixture of three effects but a similarity of Euclidean three-space, the same one acting on the wave element and on the field.
 
-The conventions are those of the companion articles: the algebra, the invertibles, the sectors and the conjugations are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*, and none is restated here. A **real vector** is $\vec v=v_1\vec e_x+v_2\vec e_y+v_3\vec e_z$ with the $v_{\imath}$ real; the arrow denotes a pure element, so a unit vector is written $\vec u_\Phi$ with $\vec u_\Phi\vec u_\Phi=-e_t$. The material sector $\mathbb{B}_{\Phi}$ carries the four-vectors and the Hermitian sector $\mathbb{B}_{\Psi}$ the boost rotors. The field is taken in vacuum, $c=c_0$, where the source-free Maxwell system is Lorentz covariant and the field strength transforms in the bivector representation $\tilde{F}\mapsto\tilde U_{\Psi,\mathrm b}^{\natural}\tilde{F}\tilde U_{\Psi,\mathrm b}$ (*Exercise: Duality Rotation and the Riemann–Silberstein Vector*, Problem 5); the field-strength normalization cancels from the statement, which is homogeneous in $\tilde{F}$. Throughout, $\vec v$ is reserved for particle and frame velocities.
+The conventions are those of the companion articles: the algebra, the invertibles, the sectors and the conjugations are those of *Algebra and Element Conventions* and *Frame and Metric Conventions*, and none is restated here. A **real vector** is $\vec v=v_1\vec e_x+v_2\vec e_y+v_3\vec e_z$ with the $v_{\imath}$ real; the arrow denotes a pure element, so a unit vector is written $\vec u_\Phi$ with $\vec u_\Phi\vec u_\Phi=-e_t$. The material sector $\mathbb{B}_{\Phi}$ carries the four-vectors and the Hermitian sector $\mathbb{B}_{\Psi}$ the boost rotors. The field is taken in vacuum, where the source-free Maxwell system is Lorentz covariant and the field strength transforms in the bivector representation $\tilde{F}\mapsto\tilde U_{\Psi,\mathrm b}^{\natural}\tilde{F}\tilde U_{\Psi,\mathrm b}$ (*Exercise: Duality Rotation and the Riemann–Silberstein Vector*, Problem 5); the field-strength normalization cancels from the statement, which is homogeneous in $\tilde{F}$. Throughout, $\vec v$ is reserved for particle and frame velocities.
 
 ## The Null Wave Element and the Pacwoman Property
 
@@ -45,11 +45,11 @@ $$
 \left(i\vec u_\Phi\right)\left(e_t + i\vec u_\Phi\right) \;=\; \left(e_t + i\vec u_\Phi\right)\left(i\vec u_\Phi\right) \;=\; e_t + i\vec u_\Phi.
 $$
 
-**The nullity of the wave element.** The lemma is why $\tilde P_{\Phi} = \frac{\omega}{c}(i+\vec u_\Phi)$ has vanishing norm. Indeed $\tilde P_{\Phi}^{\natural} = \frac{\omega}{c}(i-\vec u_\Phi)$ and
+**The nullity of the wave element.** The lemma is why $\tilde P_{\Phi} = \omega(i+\vec u_\Phi)$ has vanishing norm. Indeed $\tilde P_{\Phi}^{\natural} = \omega(i-\vec u_\Phi)$ and
 
 $$
-\langle\tilde P_{\Phi}\rangle_{\natural} = \tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = \frac{\omega^2}{c^2}\left(i+\vec u_\Phi\right)\left(i-\vec u_\Phi\right)
-= \frac{\omega^2}{c^2}\left(i^2 - \vec u_\Phi\vec u_\Phi\right) = \frac{\omega^2}{c^2}\left(-1 + 1\right) = 0,
+\langle\tilde P_{\Phi}\rangle_{\natural} = \tilde P_{\Phi}\tilde P_{\Phi}^{\natural} = \omega^2\left(i+\vec u_\Phi\right)\left(i-\vec u_\Phi\right)
+= \omega^2\left(i^2 - \vec u_\Phi\vec u_\Phi\right) = \omega^2\left(-1 + 1\right) = 0,
 $$
 
 because $\vec u_\Phi\vec u_\Phi = -e_t$. The null element is a zero divisor of $\mathbb{B}$ (*N-Regularity and N-Degeneracy in the Biquaternion Algebra*, §*The Zero Divisors*, *The Light Cone as the Biquaternion Zero-Divisor Cone*), and this is the algebraic form of the statement that light has no rest frame.
@@ -175,7 +175,7 @@ $$
 \tilde U_{\Psi,\mathrm b}^{\natural}\,\tilde{F}\,\tilde U_{\Psi,\mathrm b} \;=\; \exp(d)\,\tilde{u}\,\tilde{F}\,\tilde{u}^{*} .
 $$
 
-The verification is direct: writing the wave amplitude as $\tilde{F}_0 = i\,\vec E_0 - c_0\,\vec B_0$ with $\vec E_0\perp\vec u_\Phi$ and $\vec H_0 = Z_0^{-1}\vec u_\Phi\times\vec E_0$, the identity holds for both polarisations of the wave and hence, the map being linear in $\tilde{F}$, for every null field of that wave. The same computation gives the field of the boosted wave in the frame in which the wave element is the one computed above.
+The verification is direct: writing the wave amplitude as $\tilde{F}_0 = i\,\vec E_0 - \vec B_0$ with $\vec E_0\perp\vec u_\Phi$ and $\vec H_0 = Z_0^{-1}\vec u_\Phi\times\vec E_0$, the identity holds for both polarisations of the wave and hence, the map being linear in $\tilde{F}$, for every null field of that wave. The same computation gives the field of the boosted wave in the frame in which the wave element is the one computed above.
 
 Two consequences deserve recording. First, the electric and magnetic fields are rotated and rescaled by the same $\tilde{u}$ and $\exp(d)$, so the polarisation direction, the propagation direction and the polarisation ellipse are carried by a single Euclidean similarity; this is why the boost of a plane wave can be drawn as a rotation of the wave's triad rather than as a mixing of field components. Second, because the field stays null, the boosted wave is still a radiation field and no Lorentz frame can make either field vanish — the null type of the invariant classification is preserved, as the field-strength article requires.
 
@@ -195,7 +195,7 @@ A second caution is the medium. The identity is an identity of the vacuum algebr
 ## Checks
 
 1. **The pacwoman.** $\vec u_\Phi(i+\vec u_\Phi)=i\vec u_\Phi+\vec u_\Phi^2=i\vec u_\Phi-e_t=i(i+\vec u_\Phi)$, the three forms equal.
-2. **The nullity.** $\langle\tilde P_{\Phi}\rangle_{\natural}=\frac{\omega^2}{c^2}(i^2-\vec u_\Phi^2)=\frac{\omega^2}{c^2}(-1+1)=0$.
+2. **The nullity.** $\langle\tilde P_{\Phi}\rangle_{\natural}=\omega^2(i^2-\vec u_\Phi^2)=\omega^2(-1+1)=0$.
 3. **The flagpole's square.** $(e_t+i\vec u_\Phi)^2=e_t+2i\vec u_\Phi+\vec u_\Phi^2=2(e_t+i\vec u_\Phi)=2\tilde\Pi_{\mathrm{id}}$, and $\tilde\Pi_{\mathrm{id}}^2=\tfrac14(e_t+2i\vec u_\Phi+\vec u_\Phi^2)=\tilde\Pi_{\mathrm{id}}$.
 4. **The norm of the factor.** $\tilde D\tilde D^{\natural}=(\cosh\tfrac w2-\sinh\tfrac w2\cos\theta_{\mathrm{wav}})^2+\sinh^2\tfrac w2\sin^2\theta_{\mathrm{wav}}=\cosh w-\sinh w\cos\theta_{\mathrm{wav}}$, the cross terms cancelling.
 5. **The dilation.** With $\tilde D=\exp(d/2)\tilde u$ that norm is $\exp(d)=\cosh w-\sinh w\cos\theta_{\mathrm{wav}}$; transversely $\cos\theta_{\mathrm{wav}}=0$ gives $\exp(d)=\cosh w=\gamma$.
@@ -244,8 +244,8 @@ Transversely the dilation is $\gamma$ — the transverse Doppler factor — and 
 | $\mathbb{B}$, $e_t = 1, \vec e_{\imath}$ | Biquaternion algebra, quaternion basis with $\vec e_{\imath}^2 = -e_t$ |
 | $i$ | Scalar imaginary, $i^2 = -1$, central |
 | $\mathbb{B}_{H}$, $\mathbb{B}_{\Psi}$ and $\mathbb{B}_{\Phi}$ | Real-quaternion, Hermitian and anti-Hermitian subspaces |
-| $\vec\nu_\Phi = \nu_{\Phi}\vec u_\Phi = \frac{\omega}{c}\vec u_\Phi$ | Wavevector, $2\pi\nu_{\Phi} = \omega/c$, $\vec u_\Phi$ its unit direction |
-| $\tilde P_{\Phi} = \frac{\omega}{c}(i+\vec u_\Phi)$ | Wave biquaternion (four-wavevector), null, $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ |
+| $\vec\nu_\Phi = \nu_{\Phi}\vec u_\Phi = \omega\vec u_\Phi$ | Wavevector, $2\pi\nu_{\Phi} = \omega$, $\vec u_\Phi$ its unit direction |
+| $\tilde P_{\Phi} = \omega(i+\vec u_\Phi)$ | Wave biquaternion (four-wavevector), null, $\langle\tilde P_{\Phi}\rangle_{\natural} = 0$ |
 | $\tilde{F}$ | Field-strength biquaternion, pure vector, null for a plane wave, $\tilde P_{\Phi}\tilde{F}=0$ |
 | $\tilde U_{\Psi,\mathrm b} = \cosh\frac{w}{2} + i\sinh\frac{w}{2}\vec u$ | Boost rotor, Hermitian, unit norm; $w$ rapidity, $\vec u$ boost direction |
 | $\tilde{u} = \cos\frac{\theta}{2} + \sin\frac{\theta}{2}\vec u_b$ | Spatial rotation rotor, unit real quaternion |
@@ -254,7 +254,6 @@ Transversely the dilation is $\gamma$ — the transverse Doppler factor — and 
 | $\theta_{\mathrm{wav}}$ | Angle between $\vec u$ and $\vec u_\Phi$, $\cos\theta_{\mathrm{wav}} = \vec u\cdot\vec u_\Phi$ |
 | $\vec u_e = (\vec u-\cos\theta_{\mathrm{wav}}\,\vec u_\Phi)/\sin\theta_{\mathrm{wav}}$ | Unit in-plane vector transverse to $\vec u_\Phi$, pointing toward $\vec u$ |
 | $\theta$ | Rotation angle, $\tan\frac{\theta}{2} = \frac{\sinh\frac{w}{2}\sin\theta_{\mathrm{wav}}}{\cosh\frac{w}{2}-\sinh\frac{w}{2}\cos\theta_{\mathrm{wav}}}$ |
-| $c = c_0$ | Vacuum speed of light (the field statement is a vacuum statement) |
 
 ## Further Reading
 

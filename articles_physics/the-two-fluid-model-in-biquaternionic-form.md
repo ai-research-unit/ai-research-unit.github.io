@@ -14,7 +14,7 @@ $$
 \qquad
 \tilde V_{\Phi,\mathrm{nrm}}=\frac{\tilde P_{\Phi,\mathrm{nrm}}}{m},
 \qquad
-\langle\tilde V_{\Phi,\mathrm{sup}}\rangle_{\natural}=\langle\tilde V_{\Phi,\mathrm{nrm}}\rangle_{\natural}=-c^{2},
+\langle\tilde V_{\Phi,\mathrm{sup}}\rangle_{\natural}=\langle\tilde V_{\Phi,\mathrm{nrm}}\rangle_{\natural}=-1,
 $$
 
 and the whole of the model is the statement that they are two, that only one of them carries the entropy current of [The Local Entropy Current](the-local-entropy-current.html), and that they exchange momentum.
@@ -61,7 +61,7 @@ $$
 \langle\tilde W_\Phi\rangle_{\natural}
 =\langle\tilde V_{\Phi,\mathrm{nrm}}\rangle_{\natural}+\langle\tilde V_{\Phi,\mathrm{sup}}\rangle_{\natural}
 -2\sum_{\imath} v_{\Phi,\mathrm{nrm},\imath}\,v_{\Phi,\mathrm{sup},\imath}
-=2c^{2}\left(\gamma_{\mathrm{nrm}}\gamma_{\mathrm{sup}}\left(1-\vec\beta_{\mathrm{nrm}}\cdot\vec\beta_{\mathrm{sup}}\right)-1\right),
+=2\left(\gamma_{\mathrm{nrm}}\gamma_{\mathrm{sup}}\left(1-\vec\beta_{\mathrm{nrm}}\cdot\vec\beta_{\mathrm{sup}}\right)-1\right),
 $$
 
 the cross term being $\mathrm{Sc}(\tilde V_1\tilde V_2^{\natural})$ and not $\mathrm{Sc}(\tilde V_1\tilde V_2)$: the quaternionic norm is a sum of squares, so it expands with a plus on the spatial contraction, and the plain product's scalar part carries a minus there. The relative element's size measures how far the two flows are from coinciding, it vanishes exactly at coincidence, and it is non-negative for two future-directed flows, since $\gamma_1\gamma_2(1-\vec\beta_1\cdot\vec\beta_2)\ge1$ for any pair of unit future timelike directions — checked on a hundred random pairs, with no negative value found. That is the object that all the dissipation is proportional to.
@@ -149,14 +149,14 @@ $$
 =\frac{1}{T}\,\frac{\rho_{\mathrm{num,sup}}\,\rho_{\mathrm{num,nrm}}}{\rho_{\mathrm{num}}}\,B_{\mathrm{frc}}\left(\lvert\vec w\rvert^{2}-w_t^{2}\right)\ \ge 0,
 $$
 
-the minus being forced and not chosen. The plain product's scalar part is $\mathrm{Sc}(\tilde W_\Phi^{2})=w_t^{2}-\lvert\vec w\rvert^{2}$, which is negative for this element, because the temporal coefficient is imaginary and the spatial part real; a production written without the minus would therefore be negative for a positive coefficient. The scalar part is real for a reason worth naming: the temporal coefficients of both factors are imaginary and their spatial ones real, so $F_{\Phi,\mathrm{fr},t}W_{\Phi,t}$ is a product of two imaginary numbers and $\vec F_{\Phi,\mathrm{fr}}\cdot\vec W_\Phi$ a product of two real ones. That product is negative, $\mathrm{Sc}(\tilde F\tilde W)=(\rho_{\mathrm{num,sup}}\rho_{\mathrm{num,nrm}}/\rho)B_{\mathrm{frc}}\left[w_t^{2}-\lvert\vec w\rvert^{2}\right]$, which is why the display carries the minus: the dissipated quantity is $\lvert\vec w\rvert^{2}-w_t^{2}=c^{2}(\gamma_{\mathrm{nrm}}-\gamma_{\mathrm{sup}})^{2}+\lvert\vec w\rvert^{2}$, a sum of two squares, positive and vanishing at coincidence, the first being the relativistic correction and the second the square of the difference of the two current densities. Damping of the relative motion heats the normal component, and the heat is exactly the kinetic energy of the relative drift — that is the physical content of the display, and it is the standard mutual-friction mechanism of the helium literature quoted into the corpus's letters.
+the minus being forced and not chosen. The plain product's scalar part is $\mathrm{Sc}(\tilde W_\Phi^{2})=w_t^{2}-\lvert\vec w\rvert^{2}$, which is negative for this element, because the temporal coefficient is imaginary and the spatial part real; a production written without the minus would therefore be negative for a positive coefficient. The scalar part is real for a reason worth naming: the temporal coefficients of both factors are imaginary and their spatial ones real, so $F_{\Phi,\mathrm{fr},t}W_{\Phi,t}$ is a product of two imaginary numbers and $\vec F_{\Phi,\mathrm{fr}}\cdot\vec W_\Phi$ a product of two real ones. That product is negative, $\mathrm{Sc}(\tilde F\tilde W)=(\rho_{\mathrm{num,sup}}\rho_{\mathrm{num,nrm}}/\rho)B_{\mathrm{frc}}\left[w_t^{2}-\lvert\vec w\rvert^{2}\right]$, which is why the display carries the minus: the dissipated quantity is $\lvert\vec w\rvert^{2}-w_t^{2}=(\gamma_{\mathrm{nrm}}-\gamma_{\mathrm{sup}})^{2}+\lvert\vec w\rvert^{2}$, a sum of two squares, positive and vanishing at coincidence, the first being the relativistic correction and the second the square of the difference of the two current densities. Damping of the relative motion heats the normal component, and the heat is exactly the kinetic energy of the relative drift — that is the physical content of the display, and it is the standard mutual-friction mechanism of the helium literature quoted into the corpus's letters.
 
-The sign convention, stated once and used everywhere. The norm of the relative element is quadratic in the relative motion but it is not the relative speed: for two collinear flows it is $2c^{2}(\cosh\delta\theta-1)$, which is $c^{2}(\delta\theta)^{2}$ to leading order and not $\lvert\vec w\rvert^{2}$. The helium literature states its friction law on the relative speed $w^{2}=\lvert\vec v_{\mathrm{nrm}}-\vec v_{\mathrm{sup}}\rvert^{2}$, and that quantity is a different one from $\lvert\vec w\rvert^{2}$: the element's spatial part is $\vec W_\Phi=\gamma_{\mathrm{nrm}}\vec v_{\mathrm{nrm}}-\gamma_{\mathrm{sup}}\vec v_{\mathrm{sup}}$, a difference of current densities and not of velocities. The two coincide only in the non-relativistic limit, which is the limit in which the two $\gamma$'s may be treated as one:
+The sign convention, stated once and used everywhere. The norm of the relative element is quadratic in the relative motion but it is not the relative speed: for two collinear flows it is $2(\cosh\delta\theta-1)$, which is $(\delta\theta)^{2}$ to leading order and not $\lvert\vec w\rvert^{2}$. The helium literature states its friction law on the relative speed $w^{2}=\lvert\vec v_{\mathrm{nrm}}-\vec v_{\mathrm{sup}}\rvert^{2}$, and that quantity is a different one from $\lvert\vec w\rvert^{2}$: the element's spatial part is $\vec W_\Phi=\gamma_{\mathrm{nrm}}\vec v_{\mathrm{nrm}}-\gamma_{\mathrm{sup}}\vec v_{\mathrm{sup}}$, a difference of current densities and not of velocities. The two coincide only in the non-relativistic limit, which is the limit in which the two $\gamma$'s may be treated as one:
 
 $$
 \frac{\lvert\vec w\rvert^{2}-w_t^{2}}{\lvert\vec v_{\mathrm{nrm}}-\vec v_{\mathrm{sup}}\rvert^{2}}
-=1.041\quad\text{at }(0.1c,\,0.101c),\qquad
-=3.366\quad\text{at }(0.5c,\,0.55c),
+=1.041\quad\text{at }(0.1,\,0.101),\qquad
+=3.366\quad\text{at }(0.5,\,0.55),
 $$
 
 the first ratio being close to one and the second already three times one. So the display below is the literature's form and not the corpus's, and its use is confined to the arithmetic:
@@ -276,7 +276,7 @@ Interpretation, and marked as such. That the entropy density is a function of th
 
 ## Summary
 
-The two-fluid model writes two flow elements, $\tilde V_{\Phi,\mathrm{sup}}=\tilde P_{\Phi,\mathrm{sup}}/m$ and $\tilde V_{\Phi,\mathrm{nrm}}=\tilde P_{\Phi,\mathrm{nrm}}/m$, each with $\langle\tilde V\rangle_{\natural}=-c^{2}$, built from a split $\rho_{\mathrm{num}}=\rho_{\mathrm{num,sup}}+\rho_{\mathrm{num,nrm}}$ of the proper density. The relative element $\tilde W_\Phi=\tilde V_{\Phi,\mathrm{nrm}}-\tilde V_{\Phi,\mathrm{sup}}$ vanishes exactly when the two components move together, which is the equilibrium condition and the state in which no entropy is produced.
+The two-fluid model writes two flow elements, $\tilde V_{\Phi,\mathrm{sup}}=\tilde P_{\Phi,\mathrm{sup}}/m$ and $\tilde V_{\Phi,\mathrm{nrm}}=\tilde P_{\Phi,\mathrm{nrm}}/m$, each with $\langle\tilde V\rangle_{\natural}=-1$, built from a split $\rho_{\mathrm{num}}=\rho_{\mathrm{num,sup}}+\rho_{\mathrm{num,nrm}}$ of the proper density. The relative element $\tilde W_\Phi=\tilde V_{\Phi,\mathrm{nrm}}-\tilde V_{\Phi,\mathrm{sup}}$ vanishes exactly when the two components move together, which is the equilibrium condition and the state in which no entropy is produced.
 
 The condensate carries no entropy, $s_{\mathrm{ent,sup}}=0$, because it is a pure state and the corpus's functional vanishes there; it carries the quantum stress instead, with $p_{\mathrm{qnt}}$ its pressure. The normal component carries all the entropy, $s_{\mathrm{ent,nrm}}=s_{\mathrm{ent}}$, and its equations are the single-fluid equations read on its own flow. Neither component's stress is conserved alone: $(\tilde\nabla_\Phi)^{\natural}\tilde\Sigma_{\Psi,\mathrm{nrm}}=\tilde F_{\Phi,\mathrm{fr}}=-(\tilde\nabla_\Phi)^{\natural}\tilde\Sigma_{\Psi,\mathrm{sup}}$, and only the sum is conserved.
 
@@ -317,7 +317,7 @@ The $T\to0$ limit is exact and shown in four displays: $\rho_{\mathrm{num}}\to\r
 | $Q_{\mathrm{qnt}}$, $p_{\mathrm{qnt}}$ | Quantum potential and quantum pressure |
 | $\gamma_{\mathrm{sup}}$, $\gamma_{\mathrm{nrm}}$ | Boost factors of the two components |
 | $\langle\ \rangle_{\natural}$, $\mathrm{Sc}$ | Quaternionic norm, scalar part |
-| $\frac{1}{2\pi}$, $m$, $c$ | Reduced action quantum, mass, speed of light |
+| $\frac{1}{2\pi}$, $m$ | Reduced action quantum, mass |
 
 ## Further Reading
 

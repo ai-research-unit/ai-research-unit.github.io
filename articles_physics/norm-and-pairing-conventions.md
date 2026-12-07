@@ -184,7 +184,7 @@ The modulus is the square root of the **quaternionic** norm, and it is not the s
 | $\langle\tilde Q\rangle_{\natural}=\tilde Q\tilde Q^{\natural}$ | quaternionic norm | $Q_t^2+Q_x^2+Q_y^2+Q_z^2$, complex | the modulus, $\varrho\,e^{i\theta_{\mathrm{pha}}}=\sqrt{\langle\tilde Q\rangle_{\natural}}$ on the principal branch; multiplicative; vanishing is the cone |
 | $\langle\tilde Q\rangle_{*}=\mathrm{Sc}(\tilde Q\tilde Q^{*})$ | Hermitian norm | $\lvert Q_t\rvert^2+\lvert Q_x\rvert^2+\lvert Q_y\rvert^2+\lvert Q_z\rvert^2$, real and non-negative | the total size; it carries the topology and never enters the existence condition of the word |
 
-**Two warnings.** First, a square root of the Hermitian norm is the **topological norm**, not the polar modulus: the polar modulus is complex and the topological norm is real, so the two are not interchangeable. Second, the polar articles write $E^2=\sum_{\imath}\lvert Q_{\imath}\rvert^2$ for the Hermitian norm. That $E$ is not the physical energy: for a four-momentum it is $m^2c^2\cosh 2\theta_{\mathrm{rpd}}$ in the notation below, not $m^2c^4\cosh^2\theta_{\mathrm{rpd}}$. A formula that needs the energy takes it from the four-momentum, not from this $E^2$.
+**Two warnings.** First, a square root of the Hermitian norm is the **topological norm**, not the polar modulus: the polar modulus is complex and the topological norm is real, so the two are not interchangeable. Second, the polar articles write $E^2=\sum_{\imath}\lvert Q_{\imath}\rvert^2$ for the Hermitian norm. That $E$ is not the physical energy: for a four-momentum it is $m^2\cosh 2\theta_{\mathrm{rpd}}$ in the notation below, not $m^2\cosh^2\theta_{\mathrm{rpd}}$. A formula that needs the energy takes it from the four-momentum, not from this $E^2$.
 
 ### The Four Objects Called a Boost
 
@@ -203,16 +203,16 @@ The fourth factor of the word, $\tilde u_{\mathrm r}$, is a rotation and not a b
 
 ### The Four-Momentum
 
-Let $\tilde P_{\Phi}=i(E/c)e_t+\vec p$ with $E=mc^2\cosh\theta_{\mathrm{rpd}}$ and $\vec p=mc\sinh\theta_{\mathrm{rpd}}\,\vec u_p$, so that $\theta_{\mathrm{rpd}}$ is the kinematic rapidity. Then
+Let $\tilde P_{\Phi}=i(E)e_t+\vec p$ with $E=m\cosh\theta_{\mathrm{rpd}}$ and $\vec p=m\sinh\theta_{\mathrm{rpd}}\,\vec u_p$, so that $\theta_{\mathrm{rpd}}$ is the kinematic rapidity. Then
 
 $$
-\tilde P_{\Phi}=imc\,\mathcal B_{\Psi},\qquad \mathcal B_{\Psi}=e^{-i\theta_{\mathrm{rpd}}\vec u_p},\qquad \varrho\,e^{i\theta_{\mathrm{pha}}}=imc,\qquad \Theta=-i\theta_{\mathrm{rpd}},\qquad \vec U=\vec u_p,
+\tilde P_{\Phi}=im\,\mathcal B_{\Psi},\qquad \mathcal B_{\Psi}=e^{-i\theta_{\mathrm{rpd}}\vec u_p},\qquad \varrho\,e^{i\theta_{\mathrm{pha}}}=im,\qquad \Theta=-i\theta_{\mathrm{rpd}},\qquad \vec U=\vec u_p,
 $$
 
 with $B=\sqrt{\langle\vec Q,\vec Q\rangle_{\natural}}=\lvert\vec p\rvert$, and the eigenvalues are
 
 $$
-\eta_{\pm}=Q_t\pm iB=imc\,e^{\pm\theta_{\mathrm{rpd}}}=\varrho\,e^{i\theta_{\mathrm{pha}}}\,e^{\pm i\Theta}.
+\eta_{\pm}=Q_t\pm iB=im\,e^{\pm\theta_{\mathrm{rpd}}}=\varrho\,e^{i\theta_{\mathrm{pha}}}\,e^{\pm i\Theta}.
 $$
 
 The factor $\mathcal B_{\Psi}=e^{-i\theta_{\mathrm{rpd}}\vec u_p}$ is not a phase either, and the eigenvalues just written say so: with $\vec u_p^2=-e_t$ the argument squares to $+\theta_{\mathrm{rpd}}^2e_t$, so
@@ -225,7 +225,7 @@ Its scalar part is $\cosh\theta_{\mathrm{rpd}}$, real and at least one, and the 
 
 The word's parameter here is $\theta_{\mathrm{rpd},w}=2\theta_{\mathrm{rpd}}$, and the third factor of the word is $\mathcal B_{\Psi}$, whose axis is $-\vec u_p$. The frame rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})$ has the axis $+\vec u_p$.
 
-**Three errors to avoid.** Writing $\Theta=+i\theta_{\mathrm{rpd}}$ swaps the two eigenvalues. Writing $\theta_{\mathrm{rpd}}$ for the word parameter when the element is a four-vector halves the word's rapidity, because $\theta_{\mathrm{rpd},w}=2\theta_{\mathrm{rpd}}$. Taking the frame rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})$ for the four-vector factor gives $imc\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})$, a four-vector of rapidity $\theta_{\mathrm{rpd}}/2$. The Hamilton axis $\vec U=\vec Q/B$ points along the momentum; the word's axis in $\mathcal B_{\Psi}$ points opposite it, because $\mathcal B_{\Psi}=e^{-i\theta_{\mathrm{rpd}}\vec u_p}$ is a boost of rapidity $\theta_{\mathrm{rpd}}$ about $-\vec u_p$.
+**Three errors to avoid.** Writing $\Theta=+i\theta_{\mathrm{rpd}}$ swaps the two eigenvalues. Writing $\theta_{\mathrm{rpd}}$ for the word parameter when the element is a four-vector halves the word's rapidity, because $\theta_{\mathrm{rpd},w}=2\theta_{\mathrm{rpd}}$. Taking the frame rotor $\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})$ for the four-vector factor gives $im\,\tilde U_{\Psi,\mathrm b}(\theta_{\mathrm{rpd}})$, a four-vector of rapidity $\theta_{\mathrm{rpd}}/2$. The Hamilton axis $\vec U=\vec Q/B$ points along the momentum; the word's axis in $\mathcal B_{\Psi}$ points opposite it, because $\mathcal B_{\Psi}=e^{-i\theta_{\mathrm{rpd}}\vec u_p}$ is a boost of rapidity $\theta_{\mathrm{rpd}}$ about $-\vec u_p$.
 
 ### The Trace and the Normalised State
 
@@ -273,7 +273,7 @@ The tangent equation on the domain of the word. The equation $\tan\theta_{\mathr
 
 Each form has a norm, and each norm takes one letter, $P$, $N$, $H$ or $\mathrm{Kr}$, used with two arguments for the form and with one for the norm. Regular and degenerate are qualified by the letter, because only the $N$ pair gives the unit partition, and the unqualified word regular is spectral. Norm one is fixed layer by layer by the unitary convention, and for the biquaternion layer it is $N$ and no other; the star-unitary condition is a different condition, and only $N$ decides invertibility. The letter $u$ names a unit element and nothing else.
 
-The polar word is $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ on the complement of the zero-divisor cone. It is a section of the word map, not of the exponential. The modulus is the square root of the quaternionic norm, not of the Hermitian one; the Hermitian norm is the topological norm and never enters the existence condition. Four objects carry the word *boost*, and the factor of two between the frame rotor and the four-vector factor is the most common error in the corpus; for a four-momentum $\varrho\,e^{i\theta_{\mathrm{pha}}}=imc$, $\Theta=-i\theta_{\mathrm{rpd}}$ and the word parameter is $\theta_{\mathrm{rpd},w}=2\theta_{\mathrm{rpd}}$.
+The polar word is $\tilde Q=\varrho\,e^{i\theta_{\mathrm{pha}}}\tilde U_{\Psi,\mathrm b}\tilde u_{\mathrm r}$ on the complement of the zero-divisor cone. It is a section of the word map, not of the exponential. The modulus is the square root of the quaternionic norm, not of the Hermitian one; the Hermitian norm is the topological norm and never enters the existence condition. Four objects carry the word *boost*, and the factor of two between the frame rotor and the four-vector factor is the most common error in the corpus; for a four-momentum $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$, $\Theta=-i\theta_{\mathrm{rpd}}$ and the word parameter is $\theta_{\mathrm{rpd},w}=2\theta_{\mathrm{rpd}}$.
 
 The trace of the $2\times2$ image is $2\,\mathrm{Sc}\tilde Q=2Q_t$, and the factor two is forced and cancels in the Born ratio; a normalised state has normalised. The three pairings are three bracketings of one word, and their domains are not nested: the quaternion construction can fail where the word exists, the Hamilton pairing can fail where both exist, and the Cartan pairing is the widest off the cone.
 
@@ -286,7 +286,7 @@ The trace of the $2\times2$ image is $2\,\mathrm{Sc}\tilde Q=2Q_t$, and the fact
 | $H(\tilde Q)=\mathrm{Sc}(\tilde Q\tilde Q^{*})$ | The Hermitian norm, real and non-negative |
 | $\lVert\tilde Q\rVert$ | The base norm, the square root of the Hermitian norm; bare on an element, and replaced by $\langle\mathsf M\rangle_*^{1/2}$ on a matrix |
 | $Ξ$-regular, $Ξ$-degenerate | $Ξ(\tilde Q)\neq0$ and $Ξ(\tilde Q)=0$; only the $N$ pair is the unit partition |
-| $\varrho\,e^{i\theta_{\mathrm{pha}}},\Theta,\vec U,B$ | The Hamilton data of the complete polar decomposition; $\varrho\,e^{i\theta_{\mathrm{pha}}}=imc$, $\Theta=-i\theta_{\mathrm{rpd}}$, $\vec U=\vec u_p$, $B=\lvert\vec p\rvert$ for a four-momentum |
+| $\varrho\,e^{i\theta_{\mathrm{pha}}},\Theta,\vec U,B$ | The Hamilton data of the complete polar decomposition; $\varrho\,e^{i\theta_{\mathrm{pha}}}=im$, $\Theta=-i\theta_{\mathrm{rpd}}$, $\vec U=\vec u_p$, $B=\lvert\vec p\rvert$ for a four-momentum |
 | $\theta_{\mathrm{rpd}}$, $\theta_{\mathrm{rpd},w}$ | The kinematic rapidity and the word parameter, $\theta_{\mathrm{rpd},w}=2\theta_{\mathrm{rpd}}$ for a four-vector |
 | $\tilde U_{\Psi,\mathrm b}$, $\mathcal B_{\Psi}$ | The frame rotor and the four-vector factor $\mathcal B_{\Psi}=\tilde U_{\Psi,\mathrm b}^{-2}$ |
 | $p=2\,\mathrm{Sc}(\tilde{Ϛ}_{\Psi}\tilde H_\Psi)/2\,\mathrm{Sc}\tilde{Ϛ}_{\Psi}$ | The Born weight, a ratio in which the factor two cancels |

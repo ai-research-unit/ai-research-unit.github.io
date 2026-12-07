@@ -150,7 +150,7 @@ $$
 **The wave equation.**
 
 $$
-\boxed{\;\Box_\Phi\bar h_{{\imath}{\jmath}}=-\frac{16\pi G}{c^{4}}T_{{\imath}{\jmath}},\qquad\text{and in vacuum}\qquad \Box_\Phi\bar h_{{\imath}{\jmath}}=0\;}
+\boxed{\;\Box_\Phi\bar h_{{\imath}{\jmath}}=-16\pi G\,T_{{\imath}{\jmath}},\qquad\text{and in vacuum}\qquad \Box_\Phi\bar h_{{\imath}{\jmath}}=0\;}
 $$
 
 **The residual redundancy.**
@@ -162,7 +162,7 @@ $$
 
 **The non-trivial claim.** The harmonic condition does not exhaust the representative freedom: it leaves four functions, one per coordinate direction, each satisfying the same wave equation. So the physical content is a *quotient*: two metrics are the same state when they differ by a harmonic vector. The count is $10\to6\to2$, and each arrow is justified — the first by the four harmonic conditions, the second by the four residual redundancy functions.
 
-**What the count does and does not give.** The count is recomputed inside the framework, and the two surviving components are the transverse-traceless ones. What is *not* framework content is the reading of those components as helicities $\pm2$, the identification of the polarisation content as physics, and the coupling prefactors $8\pi G/c^{4}$ and $G/5c^{5}$. Those are transcribed standard theory, and the articles say so one by one.
+**What the count does and does not give.** The count is recomputed inside the framework, and the two surviving components are the transverse-traceless ones. What is *not* framework content is the reading of those components as helicities $\pm2$, the identification of the polarisation content as physics, and the coupling prefactors $8\pi G$ and $G/5$. Those are transcribed standard theory, and the articles say so one by one.
 
 **Waves on the frame.** The perturbation of the frame field is
 
@@ -214,7 +214,7 @@ Here $Ϙ$ is the charge in the article's own notation — koppa, chosen so as no
 
 **Surface gravity and the thermal coefficients sit between the layers.** $\kappa$ needs a Killing field, and $T=\kappa/2\pi$, $S=A/4$ need a quantum of action. The framework hosts the surface and the area and transcribes the temperature and the entropy. That is the whole ledger of the horizon article: one and a half layers of three.
 
-**The thermal circle, and the two widths.** On a Killing horizon the KMS condition has two widths, and they must not be conflated. The flow's width is $\beta_H=2\pi c/\kappa$, a single number. The observer's width is $\beta(x)=\beta_H\ell(x)$, the flow's width times the lapse, so $T(x)=T_H/\ell(x)$ — Tolman's law with the lapse in place of the light speed. The lapse vanishes at the horizon, so the observer's circle collapses and the observer's temperature diverges while the flow's width stays finite. The modular parameter is $s=r'_t/\beta_H$: one turn of the modular flow is one turn of the thermal circle, and the KMS periodicity $\sigma_{s+1}=\sigma_s$ is the compactness of the imaginary direction with circumference $\beta_H$. The Euclidean regularity period $8\pi GM/c^{3}$ equals $\beta_H$; with $r_s=1$ both are $4\pi=12.566\,370\,614$. This article is standard relativistic thermodynamics written in the corpus's letters, with no framework interpretation claimed, and it is the reason the quantum-gravity article can offer a horizon temperature without quantising a metric.
+**The thermal circle, and the two widths.** On a Killing horizon the KMS condition has two widths, and they must not be conflated. The flow's width is $\beta_H=2\pi/\kappa$, a single number. The observer's width is $\beta(x)=\beta_H\ell(x)$, the flow's width times the lapse, so $T(x)=T_H/\ell(x)$ — Tolman's law with the lapse in place of the light speed. The lapse vanishes at the horizon, so the observer's circle collapses and the observer's temperature diverges while the flow's width stays finite. The modular parameter is $s=r'_t/\beta_H$: one turn of the modular flow is one turn of the thermal circle, and the KMS periodicity $\sigma_{s+1}=\sigma_s$ is the compactness of the imaginary direction with circumference $\beta_H$. The Euclidean regularity period $8\pi GM$ equals $\beta_H$; with $r_s=1$ both are $4\pi=12.566\,370\,614$. This article is standard relativistic thermodynamics written in the corpus's letters, with no framework interpretation claimed, and it is the reason the quantum-gravity article can offer a horizon temperature without quantising a metric.
 
 **Source.** `articles_physics/black-hole-thermodynamics-in-biquaternionic-form.md`, `articles_physics/hawking-radiation-in-biquaternionic-form.md`, `articles_physics/horizons-without-a-global-structure.md`, `articles_physics/curved-spacetime-kms-and-modular-flow.md`.
 
@@ -282,7 +282,7 @@ $$
 
 **Conservation is a consequence.** No conservation postulate is needed, and the corpus's one identity gives four laws from one Noether statement on the hypothesis of a constant translation — a symmetry of the flat frame and not of a general one. On a frame the two divergences separate: the ordinary one is the force density, the covariant one is the law, and the reconciliation is in Riemann normal coordinates.
 
-**The chain closes at Newton.** $\rho\to\bar h_{00}=4GM/(c^{2}r)\to h_{00}=r_{s}/r\to g_{00}=-(1-r_{s}/r)\to\xi_{\mathrm{grv}}=-GM/r$, with $r_{s}=2GM/c^{2}$. The trace reversal is one operation applied once, and it gives $\gamma=1$ for free: the framework reproduces the static weak field identically to general relativity, and the post-Newtonian parameter is not posited.
+**The chain closes at Newton.** $\rho\to\bar h_{00}=4GM/r\to h_{00}=r_{s}/r\to g_{00}=-(1-r_{s}/r)\to\xi_{\mathrm{grv}}=-GM/r$, with $r_{s}=2GM$. The trace reversal is one operation applied once, and it gives $\gamma=1$ for free: the framework reproduces the static weak field identically to general relativity, and the post-Newtonian parameter is not posited.
 
 *Articles.* `matter-into-the-frame-the-variation-that-defines-the-source`, `the-scalar-sector-on-a-frame`, `the-maxwell-sector-on-a-frame`, `the-dirac-sector-on-a-frame`, `conservation-as-a-consequence`, `the-newtonian-limit-closing-the-chain`.
 
@@ -335,7 +335,7 @@ $$
 $$
 \mathrm{diag}\bigl(-N^{2},a^{2},a^{2},a^{2}\bigr),\qquad
 \frac{6k}{a^{2}},\qquad
-\Box_\Phi\bar h_{{\imath}{\jmath}}=-\frac{16\pi G}{c^{4}}T_{{\imath}{\jmath}},
+\Box_\Phi\bar h_{{\imath}{\jmath}}=-16\pi G\,T_{{\imath}{\jmath}},
 $$
 
 $$
@@ -365,7 +365,7 @@ $$
 | $P_{ij,k l}$ | transverse-traceless projector on $V\odot V$ |
 | $\kappa$ | surface gravity |
 | $Ϙ$ | charge, in koppa to avoid the biquaternion $Q$ |
-| $\beta_H$, $\ell(x)$ | flow width $2\pi c/\kappa$ and lapse; the observer's width is their product |
+| $\beta_H$, $\ell(x)$ | flow width $2\pi/\kappa$ and lapse; the observer's width is their product |
 | $\tilde\Pi_{\mathrm{id},1,2}$, $x$, $y$ | NP tetrad in the letters |
 
 ## Further Reading

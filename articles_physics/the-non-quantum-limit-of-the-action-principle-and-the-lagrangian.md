@@ -56,7 +56,7 @@ The standard Lagrangian and Hamiltonian formalism is recalled here in the form t
 
 The formalism is not an independent postulate. It follows from **D'Alembert's principle of virtual work** — the infinitesimal virtual work done by the impressed forces across displacements consistent with the constraints vanishes, which is the statement that the constraint forces do no work. Eliminating those forces is what allows the constraints to be absorbed into the geometry of the coordinates: a system of $\mathcal N$ constituents in three dimensions with $\kappa$ independent constraints has $3\mathcal N-\kappa$ **degrees of freedom**, described by the same number of **generalized coordinates** $q_i$, one per degree of freedom. These are not curvilinear coordinates. The number of curvilinear coordinates is the dimension of the position space — three, for three-dimensional space — whereas the number of generalized coordinates is the number of degrees of freedom, which constraints reduce and additional constituents raise; the two counts need not agree. A constraint expressible as $\vec r=\vec r(q,r'_t)$ holding for all $r'_t$ is **holonomic**; it is **scleronomic** when the relation carries no explicit time and **rheonomic** when it does. The Lagrange equation obtained below is the generalized form of Newton's second law that results, and the stationary-action statement is its equivalent formulation in integral form.
 
-Let a system have $n$ generalized coordinates $q=(q_1,\dots,q_n)$ and velocities $dq/dt'$, where $t'=r'_t/c$ and $r'_t$ the temporal coordinate. The **Lagrangian** is a smooth real function $\mathrm{Lag}(q,dq/dt',r'_t)$, and the **action** is the functional
+Let a system have $n$ generalized coordinates $q=(q_1,\dots,q_n)$ and velocities $dq/dt'$, where $t'=r'_t$ and $r'_t$ the temporal coordinate. The **Lagrangian** is a smooth real function $\mathrm{Lag}(q,dq/dt',r'_t)$, and the **action** is the functional
 
 $$
 S[q]=\int_{t'_1}^{t'_2}\mathrm{Lag}(q,dq/dt',r'_t)\,dt' .
@@ -235,17 +235,17 @@ with $d\tilde q/dt'$ eliminated in favour of $\tilde p$ using the inverse of $\t
 **Free particle.** With $\tilde p=m\,d\tilde q/dt'$ one has $\mathrm{Sc}(\tilde p^{\natural}d\tilde q/dt')=m\langle d\tilde q/dt'\rangle_{\natural}=2T$, and
 
 $$
-H_0=\frac{\langle\tilde p\rangle_{\natural}1/(mc) c}{4\pi  \frac{1}{2\pi}}=\frac{\tilde p\,\tilde p^{\natural}1/(mc) c}{4\pi  \frac{1}{2\pi}}=\frac{1/(mc) c}{4\pi  \frac{1}{2\pi}}\sum_{\imath\in\{t,x,y,z\}}p_{\imath}^2 ,
+H_0=\frac{\langle\tilde p\rangle_{\natural}1/m}{4\pi  \frac{1}{2\pi}}=\frac{\tilde p\,\tilde p^{\natural}1/m}{4\pi  \frac{1}{2\pi}}=\frac{1/m}{4\pi  \frac{1}{2\pi}}\sum_{\imath\in\{t,x,y,z\}}p_{\imath}^2 ,
 $$
 
 Here $\frac{1}{2\pi\nu_m}$ is the mass length.
 
-the free Hamiltonian, which reduces to the kinetic term $\vec p^2\frac{1}{2\pi (mc) c}/(2\frac{1}{2\pi})$ for a pure-vector momentum, $p_t=0$. The structural statement is the mirror of the one for $L_0$: **the free Hamiltonian is the biquaternion norm of the momentum, divided by $2m$.** The biquaternion norm thus appears at both ends of the Legendre transform, once on velocity and once on momentum, because the Legendre transform of a quadratic form is again a quadratic form, with the mass inverted.
+the free Hamiltonian, which reduces to the kinetic term $\vec p^2\frac{1}{2\pi m}/(2\frac{1}{2\pi})$ for a pure-vector momentum, $p_t=0$. The structural statement is the mirror of the one for $L_0$: **the free Hamiltonian is the biquaternion norm of the momentum, divided by $2m$.** The biquaternion norm thus appears at both ends of the Legendre transform, once on velocity and once on momentum, because the Legendre transform of a quadratic form is again a quadratic form, with the mass inverted.
 
 **Harmonic oscillator.** For $\mathrm{Lag}=\tfrac{1}{2}m\langle d\tilde q/dt'\rangle_{\natural}-\tfrac{1}{2}m\omega^2\langle\tilde q\rangle_{\natural}$ the momentum is again $\tilde p=m\,d\tilde q/dt'$ and
 
 $$
-H=\frac{\langle\tilde p\rangle_{\natural}1/(mc) c}{4\pi  \frac{1}{2\pi}}+\frac{m\omega^2}{2}\langle\tilde q\rangle_{\natural}.
+H=\frac{\langle\tilde p\rangle_{\natural}1/m}{4\pi  \frac{1}{2\pi}}+\frac{m\omega^2}{2}\langle\tilde q\rangle_{\natural}.
 $$
 
 The Hamiltonian is a sum of two biquaternion norms with positive coefficients, one in the momentum and one in the coordinate. Its level sets $H=E$ are ellipsoids in the eight-dimensional real phase space.
@@ -350,10 +350,10 @@ $$
 a bireal — that is, Hermitian — biquaternion whose scalar part is the Hamiltonian and whose vector part carries the canonical momentum. For $n$ point particles in a time-independent external field it is assembled from the four-momenta and the potential,
 
 $$
-\Pi = \sum_n P_n + ϙ_n A(X_n), \qquad P_n = [E_n\,;\,-ic\vec p_n], \qquad A = [\xi_{\mathrm{scp}}\,;\,-i\vec A],
+\Pi = \sum_n P_n + ϙ_n A(X_n), \qquad P_n = [E_n\,;\,-i\vec p_n], \qquad A = [\xi_{\mathrm{scp}}\,;\,-i\vec A],
 $$
 
-in the source's notation, with $ϙ_n$ the charge of the $n$-th particle and $A$ the four-potential; the scalar part is the Hamiltonian $H=E+ϙ\xi_{\mathrm{scp}}$ and the vector part the canonical momentum $\vec\pi=\vec p-q\vec A$. Up to the central factor $-i$ — the corpus's placement of the time component in the scalar slot — the four-momenta here are the corpus's four-momentum $\tilde P_{\Phi}$, and the source's mass-shell statement $|P|^2=m^{2}c^{2}$ is the corpus's $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2c^2$.
+in the source's notation, with $ϙ_n$ the charge of the $n$-th particle and $A$ the four-potential; the scalar part is the Hamiltonian $H=E+ϙ\xi_{\mathrm{scp}}$ and the vector part the canonical momentum $\vec\pi=\vec p-q\vec A$. Up to the central factor $-i$ — the corpus's placement of the time component in the scalar slot — the four-momenta here are the corpus's four-momentum $\tilde P_{\Phi}$, and the source's mass-shell statement $|P|^2=m^{2}$ is the corpus's $\langle\tilde P_{\Phi}\rangle_{\natural}=-m^2$.
 
 The reason to introduce the object is the action. The source's **action postulate** is
 
@@ -481,7 +481,7 @@ The transcription is exact within its domain, and the domain is worth stating pl
 
 ### The Configuration-Space Action
 
-For a real-quaternion configuration $\tilde q(r'_t)$ of a system with Lagrangian $\mathrm{Lag}(\tilde q,d\tilde q/dt',r'_t)$, where $t'=r'_t/c$, the action is the central-valued functional
+For a real-quaternion configuration $\tilde q(r'_t)$ of a system with Lagrangian $\mathrm{Lag}(\tilde q,d\tilde q/dt',r'_t)$, where $t'=r'_t$, the action is the central-valued functional
 
 $$
 S[\tilde q]=\int_{t'_1}^{t'_2}\mathrm{Lag}(\tilde q,d\tilde q/dt',r'_t)\,dt' .
@@ -513,10 +513,10 @@ The principle as written assumes the applied forces derive from a potential, and
 It is worth being precise about what is lost, because the natural summary — a non-conservative force is the gradient of nothing, so no Lagrangian contains it — is too strong. What is true is that no *potential* contains it, so no Lagrangian of the form $T-V$ does. A Lagrangian may still exist, at a price: the damped linear oscillator has the explicitly time-dependent
 
 $$
-L_t=\exp(\gamma r'_t/c)\left(\tfrac12\left(dq/dt'\right)^{2}-\tfrac12\omega_0^2q^2\right),
+L_t=\exp(\gamma r'_t)\left(\tfrac12\left(dq/dt'\right)^{2}-\tfrac12\omega_0^2q^2\right),
 $$
 
-whose Euler–Lagrange equation is $d^2q/d{t'}^2+\gamma\,dq/dt'+\omega_0^2q=0$, with $t'=r'_t/c$; the residual of its left-hand side vanishes to $1.3\times10^{-9}$ along the analytic damped solution. The price is that $L_t$ is neither $T-V$ nor invariant under time translation, so the quantity it would call the energy is not conserved. The plain framework can be made to hold, but it stops being one in which energy means what it meant.
+whose Euler–Lagrange equation is $d^2q/d{t'}^2+\gamma\,dq/dt'+\omega_0^2q=0$, with $t'=r'_t$; the residual of its left-hand side vanishes to $1.3\times10^{-9}$ along the analytic damped solution. The price is that $L_t$ is neither $T-V$ nor invariant under time translation, so the quantity it would call the energy is not conserved. The plain framework can be made to hold, but it stops being one in which energy means what it meant.
 
 **Herglotz's principle** is the systematic alternative, and it changes what the action *is* rather than adding a term to it. The action is defined not by the integral $\int \mathrm{Lag}\,dt'$ but as the solution of the differential equation
 
@@ -537,13 +537,13 @@ $$
 \mathrm{Lag}=\tfrac12\left(dq/dt'\right)^{2}-\tfrac12\omega_0^2q^2-\gamma S,\qquad \,dS/dt'=\mathrm{Lag} ,
 $$
 
-the equation of motion is $d^2q/d{t'}^2+\gamma\,dq/dt'+\omega_0^2q=0$, with $t'=r'_t/c$, matching the analytic damped solution to $1.7\times10^{-14}$, while the same $\mathrm{Lag}$ evaluated on the *undamped* motion leaves a residual of $0.30$. The $S$-dependence is what produces the damping, and the check separates the two motions rather than confirming both.
+the equation of motion is $d^2q/d{t'}^2+\gamma\,dq/dt'+\omega_0^2q=0$, with $t'=r'_t$, matching the analytic damped solution to $1.7\times10^{-14}$, while the same $\mathrm{Lag}$ evaluated on the *undamped* motion leaves a residual of $0.30$. The $S$-dependence is what produces the damping, and the check separates the two motions rather than confirming both.
 
 **What replaces the energy.** Dissipation does not remove the conservation law; it weights it. For a time-translation symmetry the conserved quantity acquires the exponential of $\int\partial \mathrm{Lag}/\partial S$,
 
 $$
-\exp(\gamma r'_t/c)\left(\mathrm{Lag}-dq/dt'\,\frac{\partial \mathrm{Lag}}{\partial\left(dq/dt'\right)}\right)
-=-\exp(\gamma r'_t/c)\left(\tfrac12\left(dq/dt'\right)^{2}+\tfrac12\omega_0^2q^2+\gamma S\right),
+\exp(\gamma r'_t)\left(\mathrm{Lag}-dq/dt'\,\frac{\partial \mathrm{Lag}}{\partial\left(dq/dt'\right)}\right)
+=-\exp(\gamma r'_t)\left(\tfrac12\left(dq/dt'\right)^{2}+\tfrac12\omega_0^2q^2+\gamma S\right),
 $$
 
 which for the damped oscillator is conserved to $3.0\times10^{-14}$ while the plain energy $\tfrac12\left(dq/dt'\right)^{2}+\tfrac12\omega_0^2q^2$ decays from $0.500$ to $0.075$. In Hamiltonian form the same structure is a **contact** Hamiltonian system on the extended space $(\tilde q,\tilde p,S)$. The momentum and Hamiltonian are the usual Legendre data, $p_i=\partial \mathrm{Lag}/\partial\left(dq_{i}/dt'\right)$ and $H=\sum_ip_i\,dq_{i}/dt'-\mathrm{Lag}$, and the equations
@@ -687,10 +687,10 @@ is the energy of a curve in the positive-definite metric that the biquaternion n
 The geodesic interpretation has a Hamiltonian form, and it is the same statement. On the cotangent bundle the biquaternion-norm metric induces the Hamiltonian
 
 $$
-H(\tilde q,\tilde p)=\frac{1}{2\,m}\sum_{\imath}  p_{\imath} p_{\imath}=\frac{\langle\tilde p\rangle_{\natural} c}{2\,m\,c},
+H(\tilde q,\tilde p)=\frac{1}{2\,m}\sum_{\imath}  p_{\imath} p_{\imath}=\frac{\langle\tilde p\rangle_{\natural}}{2\,m},
 $$
 
-Here $\nu_m=mc$ is the mass wave number, the inverse of the mass length.
+Here $\nu_m=m$ is the mass wave number, the inverse of the mass length.
 
 the two forms agreeing because the biquaternion-norm metric is Euclidean in the basis $e_{\imath}$, so that the inverse metric is the metric itself. Hamilton's equations for it are $d\tilde q/dt'=\partial H/\partial\tilde p=\tilde p/m$ and $d\tilde p/dt'=0$, whose solutions are the straight lines found above: the geodesic flow of the biquaternion norm **is** a Hamiltonian flow, its Hamiltonian is the Legendre transform of the free action, and $H=\langle\tilde p\rangle_{\natural}/2m$ is conserved along it. This is the flat case of the general statement that a geodesic flow is the Hamiltonian flow of the quadratic form built from the inverse metric. It is the abelian counterpart of the correspondence the companion article *Similitudes Between Biquaternion Rotors and Hamiltonian Flow* establishes on the coadjoint orbit: the free particle is the case in which the carrier is abelian and the metric flat.
 
@@ -722,10 +722,10 @@ $$
 the **geodesic equation on the group**. Writing $\\vec\\varsigma_{\mathrm{acc}}=\tilde u^{\natural}d\tilde u/dt'$, a real pure quaternion by the constraint — its scalar part is $\tfrac{1}{2}\tfrac{d}{dt'}\langle\tilde u\rangle_{\natural} = \langle\tilde u,\tilde u\rangle_{\natural}=0$ — one has $\tilde u^{\natural}d^2\tilde u/d{r'_{t}}^2=d\\vec\\varsigma_{\mathrm{acc}}/dt'+\\vec\\varsigma_{\mathrm{acc}}^2$ with $\\vec\\varsigma_{\mathrm{acc}}^2$ a real scalar; the equation therefore says that the vector part of $d\\vec\\varsigma_{\mathrm{acc}}/dt'$ vanishes, and since $\\vec\\varsigma_{\mathrm{acc}}$ is pure real for all $r'_t$ this is $d\\vec\\varsigma_{\mathrm{acc}}/dt'=0$. Equivalently, the equation with the constraint is $\frac{d}{dt'}(\tilde u^{\natural}d\tilde u/dt')=0$: the **body angular velocity is constant**. Its solutions are the one-parameter subgroups, and the **classical rotor path is**
 
 $$
-\boxed{\;\tilde u(r'_t)=\tilde u(0)\,\exp\!\left(+\tfrac{1}{2}\vec\omega_b r'_t/c\right),\qquad \vec\omega_b\in\mathbb{B}_{H}\cap\mathbb{B}_{\Phi}\;},
+\boxed{\;\tilde u(r'_t)=\tilde u(0)\,\exp\!\left(+\tfrac{1}{2}\vec\omega_b r'_t\right),\qquad \vec\omega_b\in\mathbb{B}_{H}\cap\mathbb{B}_{\Phi}\;},
 $$
 
-with $\vec\omega_b$ constant in the body frame. This is the free rigid body's motion, and it is derived here purely from the stationarity of the rotor action. The same calculation with the body-frame angular velocity replaced by the space-frame one gives the equivalent form $\tilde u(r'_t)=\exp(+\tfrac12\vec\omega_s r'_t/c)\tilde u(0)$. The rigid-body article takes this result as its starting point and adds the inertia and the torque.
+with $\vec\omega_b$ constant in the body frame. This is the free rigid body's motion, and it is derived here purely from the stationarity of the rotor action. The same calculation with the body-frame angular velocity replaced by the space-frame one gives the equivalent form $\tilde u(r'_t)=\exp(+\tfrac12\vec\omega_s r'_t)\tilde u(0)$. The rigid-body article takes this result as its starting point and adds the inertia and the torque.
 
 The rotor action is the second reason the biquaternion formulation is useful for the action principle: it is a functional on a noncommutative group, its extremals are the geodesics, and the algebra computes them in closed form.
 
@@ -787,11 +787,11 @@ $$
 \frac{\det\mathcal{J}(T)}{\det\mathcal{J}(T_0)}=\frac{T}{T_0}\;\propto\;T ,
 $$
 
-per real component, with $m_0=1$ and $T_0$ the reference length: the determinant is quoted against that reference because the regularised determinant carries a dimension and only the ratio is a number. The determinant is therefore **linear** in $T$, and the fluctuation factor — its inverse square root — falls as the inverse square root of $T$ per real component. That is the standard free-particle van Vleck factor: the free propagator's prefactor in one dimension is $\sqrt{m\,c\big/\big(i\,T\big)}$, a reciprocal length that falls as the inverse square root of $T$ (the $c$ belongs there because $T$ is a length and not a time; without it the radicand is not a squared reciprocal length). The free path has no conjugate points, and there is no Maslov phase. The computation is the standard one; the biquaternion formulation contributes the observation that the second variation is the Hessian of the biquaternion norm, so the classical stability problem and the biquaternion-norm geometry are the same problem.
+per real component, with $m_0=1$ and $T_0$ the reference length: the determinant is quoted against that reference because the regularised determinant carries a dimension and only the ratio is a number. The determinant is therefore **linear** in $T$, and the fluctuation factor — its inverse square root — falls as the inverse square root of $T$ per real component. That is the standard free-particle van Vleck factor: the free propagator's prefactor in one dimension is $\sqrt{m\big/\big(i\,T\big)}$, a reciprocal length that falls as the inverse square root of $T$ (in these units the mass carries the reciprocal length, so $T$ being a length leaves a squared reciprocal length). The free path has no conjugate points, and there is no Maslov phase. The computation is the standard one; the biquaternion formulation contributes the observation that the second variation is the Hessian of the biquaternion norm, so the classical stability problem and the biquaternion-norm geometry are the same problem.
 
 ### Rotor Paths and the Geometric Phase of the Sum
 
-The rotor action of the preceding section adds a feature that a scalar configuration cannot show. Its critical points are the one-parameter subgroups $\tilde u(r'_t)=\tilde u(0)\exp(+\tfrac12\vec\omega_br'_t/c)$, and about each of them the fluctuation operator is again built from the biquaternion norm. $SU(2)$ is the unit sphere $S^3$, compact and simply connected, with $\pi_1(S^3)=0$; the fundamental group $\mathbb{Z}_2$ belongs to the quotient $SO(3)=S^3/\{\pm e_t\}$, and the distinction matters here. Two statements follow, and they must be kept apart. First, the critical paths joining a given pair of endpoints are not unique. The geodesics of a bi-invariant metric on a group are its one-parameter subgroups, so a geodesic from $\tilde u_1$ to $\tilde u_2$ is a solution of $\exp(X)=\tilde u_1^{-1}\tilde u_2$; the solution is unique while the geodesic distance is below $\pi$, and at distance $\pi$ a whole two-sphere of directions qualifies, so the stationary-phase sum runs over a family. Second, a closed loop of rotations lifts to two rotor paths, one closed and one ending at $-e_t$, so the rotor path remembers a sign that the rotation path forgets. That sign, and not a homotopy class of $S^3$, is the source of the double-valuedness. The transport of a rotor along a path is a parallel transport for a connection on the group, and the failure of the transport to be path-independent is its **holonomy**: the extra group element picked up around a closed loop. That holonomy, and the Hannay angle that an adiabatic classical system accumulates because of it, is the subject of the companion article *Hannay's Angles and the Classical Geometric Phase in Biquaternionic Form*; it is a classical geometric phase, and the rotor action is the classical object whose stationary-phase sum carries it.
+The rotor action of the preceding section adds a feature that a scalar configuration cannot show. Its critical points are the one-parameter subgroups $\tilde u(r'_t)=\tilde u(0)\exp(+\tfrac12\vec\omega_br'_t)$, and about each of them the fluctuation operator is again built from the biquaternion norm. $SU(2)$ is the unit sphere $S^3$, compact and simply connected, with $\pi_1(S^3)=0$; the fundamental group $\mathbb{Z}_2$ belongs to the quotient $SO(3)=S^3/\{\pm e_t\}$, and the distinction matters here. Two statements follow, and they must be kept apart. First, the critical paths joining a given pair of endpoints are not unique. The geodesics of a bi-invariant metric on a group are its one-parameter subgroups, so a geodesic from $\tilde u_1$ to $\tilde u_2$ is a solution of $\exp(X)=\tilde u_1^{-1}\tilde u_2$; the solution is unique while the geodesic distance is below $\pi$, and at distance $\pi$ a whole two-sphere of directions qualifies, so the stationary-phase sum runs over a family. Second, a closed loop of rotations lifts to two rotor paths, one closed and one ending at $-e_t$, so the rotor path remembers a sign that the rotation path forgets. That sign, and not a homotopy class of $S^3$, is the source of the double-valuedness. The transport of a rotor along a path is a parallel transport for a connection on the group, and the failure of the transport to be path-independent is its **holonomy**: the extra group element picked up around a closed loop. That holonomy, and the Hannay angle that an adiabatic classical system accumulates because of it, is the subject of the companion article *Hannay's Angles and the Classical Geometric Phase in Biquaternionic Form*; it is a classical geometric phase, and the rotor action is the classical object whose stationary-phase sum carries it.
 
 ## The Hamilton–Jacobi Equation and the Classical Phase
 
@@ -841,7 +841,7 @@ The principle itself adds the following.
 - Its first variation is the sum of a bulk term and a boundary term. The bulk term vanishes for all variations exactly when the quaternion Euler–Lagrange equation $\frac{d}{dt'}\partial \mathrm{Lag}/\partial\left(d\tilde q/dt'\right)-\partial \mathrm{Lag}/\partial\tilde q=0$ holds. The boundary term is the symplectic potential $\varpi=\mathrm{Sc}(\tilde p^{\natural}\,d\tilde q)$, and on shell $dS=\varpi_2-\varpi_1$: the action generates the canonical transformation between its endpoints.
 - The phase-space action $\int[\mathrm{Sc}(\tilde p^{\natural}d\tilde q/dt')-H]dr'_t$ has Hamilton's equations as its critical-point equations.
 - The second variation defines the Jacobi operator $\mathcal{J}\delta\tilde q=-m\,\delta\,d^2\tilde q/d{r'_{t}}^2-\frac{d^2V}{d\tilde q^2}\,\delta\tilde q$ and the geodesic-deviation equation $md^2\zeta/d{r'_{t}}^2+\frac{d^2V}{d\tilde q^2}\,\zeta=0$; conjugate points are where the classical extremum ceases to be a strict minimum.
-- The free rotor action $\frac{\digamma_{\mathrm{inr}}}{2}\int \langle\,d\tilde u/dt'\rangle_{\natural}dr'_t$ on the group of unit quaternions has the geodesic equation $\mathrm{Ve}(d^2\tilde u/d{r'_{t}}^2\tilde u^{\natural})=0$, whose solutions are the one-parameter subgroups $\tilde u(r'_t)=\tilde u(0)\exp(+\tfrac12\vec\omega_br'_t/c)$: the free rigid body's motion.
+- The free rotor action $\frac{\digamma_{\mathrm{inr}}}{2}\int \langle\,d\tilde u/dt'\rangle_{\natural}dr'_t$ on the group of unit quaternions has the geodesic equation $\mathrm{Ve}(d^2\tilde u/d{r'_{t}}^2\tilde u^{\natural})=0$, whose solutions are the one-parameter subgroups $\tilde u(r'_t)=\tilde u(0)\exp(+\tfrac12\vec\omega_br'_t)$: the free rigid body's motion.
 - The stationary-phase lemma evaluates an oscillatory sum over trajectories as a sum over the critical points of the action, weighted by $\exp(i\theta_{\mathrm{act}})$ and the fluctuation factor. The classical content is the identification of the critical points with the classical paths; the statement is a theorem about an integral and is not a quantisation.
 - The action as a function of its endpoint is Hamilton's principal function, and its eikonal equation is the Hamilton–Jacobi equation $\partial/\partial r'_t\,W+H(\tilde q,\partial W/\partial\tilde q)=0$.
 

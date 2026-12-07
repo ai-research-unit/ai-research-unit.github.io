@@ -3,7 +3,7 @@
 ----> <a href="../articles_physics/the-invariant-measure-on-the-mass-shell.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
-**Claim.** A mass shell is a homogeneous space $G/G_{\tilde P}$ (the group $G$ modulo the stabiliser of the momentum $\tilde P$), and because the group and its little groups are unimodular it carries an invariant measure — the density $d^{3}p/(2E)$ on the hyperboloid, or equivalently the four-dimensional integral $d^{4}p\,\delta(N+m^{2}c^{2})\,\mathrm{H}_{\mathrm{hvs}}(p_0)$, with every Lorentz-invariant momentum integral written with it.
+**Claim.** A mass shell is a homogeneous space $G/G_{\tilde P}$ (the group $G$ modulo the stabiliser of the momentum $\tilde P$), and because the group and its little groups are unimodular it carries an invariant measure — the density $d^{3}p/(2E)$ on the hyperboloid, or equivalently the four-dimensional integral $d^{4}p\,\delta(N+m^{2})\,\mathrm{H}_{\mathrm{hvs}}(p_0)$, with every Lorentz-invariant momentum integral written with it.
 
 ## The Load-Bearing Ideas
 
@@ -25,30 +25,30 @@ $$
 \frac{d^{3}p}{2E}
 $$
 
-is invariant, and everything else in the article is a consequence of this one identity. Here $E$ denotes $p_t$, the temporal coefficient of the momentum, so the four-momentum is $(E,\vec p)$ and the interval is $N=-E^{2}+\lvert\vec p\rvert^{2}=-m^{2}c^{2}$; the energy is $cE$, the boost law then needs no factor of $c$, the velocity $\vec v=\vec p/E$ is in units of $c$, and the factor $\tfrac{1}{2E}$ is the delta function's Jacobian.
+is invariant, and everything else in the article is a consequence of this one identity. Here $E$ denotes $p_t$, the temporal coefficient of the momentum, so the four-momentum is $(E,\vec p)$ and the interval is $N=-E^{2}+\lvert\vec p\rvert^{2}=-m^{2}$; the energy is $E$, the boost law then needs no conversion factor, the velocity $\vec v=\vec p/E$ is in units of the unit speed, and the factor $\tfrac{1}{2E}$ is the delta function's Jacobian.
 
 ### 3. Three coordinate forms of the same density
 
 | coordinates | density | invariant? |
 |---|---|---|
 | $\vec p$ | $d^{3}p/(2E)$ | yes |
-| $\vec v$ | $m^{2}c^{2}d^{3}v/2(1-v^{2})^{2}$ | yes |
+| $\vec v$ | $m^{2}d^{3}v/2(1-v^{2})^{2}$ | yes |
 | $E,\Omega$ | $\tfrac12\,p\,dE\,d\Omega$ | yes in the angular part only |
 
-The invariant volume on the hyperboloid is $d\mu=d^{3}p/(2p_0)$ at $p_0=E_{\vec p}=\sqrt{m^{2}c^{2}+\lvert\vec p\rvert^{2}}$: positive, smooth on the interior of the orbit, of infinite total volume, as it must be for a non-compact space of finite dimension. In the velocity form the check at $\vec v=(0.3,0.4,0.5)$, with velocity in units of $c$ and momentum in units of $mc$, gives both the Jacobian over $E$ and $m^{2}c^{2}/(1-\lvert\vec v\rvert^{2})^{2}$ as $4.000000000$; the denominator is the square of the reciprocal Lorentz factor, i.e. the hyperbolic volume form of the velocity ball — the ball with the metric of constant negative curvature. In the energy–angle form the derivation is one line: with $p=\lvert\vec p\rvert$, $d^{3}p=p^{2}dp\,d\Omega$ and $p\,dp=E\,dE$, the second because $\lvert\vec p\rvert^{2}=E^{2}-m^{2}c^{2}$. The third row's caveat is the point: $d\Omega$ alone is invariant under rotations but not under boosts, and $E$ transforms under boosts, so the factorisation is useful only for rotation-invariant integrands — though the angular part is the round measure on the sky, which is why the sky's measure is the one an observer integrates over in the cosmic microwave background.
+The invariant volume on the hyperboloid is $d\mu=d^{3}p/(2p_0)$ at $p_0=E_{\vec p}=\sqrt{m^{2}+\lvert\vec p\rvert^{2}}$: positive, smooth on the interior of the orbit, of infinite total volume, as it must be for a non-compact space of finite dimension. In the velocity form the check at $\vec v=(0.3,0.4,0.5)$, with velocity in units of the unit speed and momentum in units of $m$, gives both the Jacobian over $E$ and $m^{2}/(1-\lvert\vec v\rvert^{2})^{2}$ as $4.000000000$; the denominator is the square of the reciprocal Lorentz factor, i.e. the hyperbolic volume form of the velocity ball — the ball with the metric of constant negative curvature. In the energy–angle form the derivation is one line: with $p=\lvert\vec p\rvert$, $d^{3}p=p^{2}dp\,d\Omega$ and $p\,dp=E\,dE$, the second because $\lvert\vec p\rvert^{2}=E^{2}-m^{2}$. The third row's caveat is the point: $d\Omega$ alone is invariant under rotations but not under boosts, and $E$ transforms under boosts, so the factorisation is useful only for rotation-invariant integrands — though the angular part is the round measure on the sky, which is why the sky's measure is the one an observer integrates over in the cosmic microwave background.
 
 ### 4. The four-dimensional form, and why $\tfrac{1}{2E}$ is not a convention
 
 The same integral in four dimensions is
 
 $$
-\int d^{4}p\;\delta\bigl(N(\tilde Q_\Phi)+m^{2}c^{2}\bigr)\,\mathrm{H}_{\mathrm{hvs}}(p_0)\,f(p)=\int\frac{d^{3}p}{2E_{\vec p}}\,f(E_{\vec p},\vec p),
+\int d^{4}p\;\delta\bigl(N(\tilde Q_\Phi)+m^{2}\bigr)\,\mathrm{H}_{\mathrm{hvs}}(p_0)\,f(p)=\int\frac{d^{3}p}{2E_{\vec p}}\,f(E_{\vec p},\vec p),
 $$
 
-with $N(\tilde Q_\Phi)=-p_0^{2}+\lvert\vec p\rvert^{2}$ on the free material element and $\mathrm{H}_{\mathrm{hvs}}$ the Heaviside step that keeps the energy positive. The particle's own momentum is the fixed comparison point with $N(\tilde P_\Phi)=-m^{2}c^{2}$, so the delta's argument is $\mathcal M(\tilde Q_\Phi)=N(\tilde Q_\Phi)-N(\tilde P_\Phi)$ and the shell it selects is $N(\tilde Q_\Phi)=-m^{2}c^{2}$. The root contributes the factor,
+with $N(\tilde Q_\Phi)=-p_0^{2}+\lvert\vec p\rvert^{2}$ on the free material element and $\mathrm{H}_{\mathrm{hvs}}$ the Heaviside step that keeps the energy positive. The particle's own momentum is the fixed comparison point with $N(\tilde P_\Phi)=-m^{2}$, so the delta's argument is $\mathcal M(\tilde Q_\Phi)=N(\tilde Q_\Phi)-N(\tilde P_\Phi)$ and the shell it selects is $N(\tilde Q_\Phi)=-m^{2}$. The root contributes the factor,
 
 $$
-\delta\bigl(N(\tilde Q_\Phi)+m^{2}c^{2}\bigr)=\frac{1}{2E}\Bigl[\delta\bigl(p_0-E\bigr)+\delta\bigl(p_0+E\bigr)\Bigr],
+\delta\bigl(N(\tilde Q_\Phi)+m^{2}\bigr)=\frac{1}{2E}\Bigl[\delta\bigl(p_0-E\bigr)+\delta\bigl(p_0+E\bigr)\Bigr],
 $$
 
 and the step function keeps the positive-energy root; so the $\tfrac{1}{2E}$ is the Jacobian of the delta function and *not* a convention — the convention is only whether one writes it inside or outside. The simplest invariant integral is $\int\frac{d^{3}p}{2E_{\vec p}}e^{-ip\cdot x}$, the positive-frequency part of the invariant delta function; its invariance follows from the measure's, and although it does not vanish outside the light cone (it decays exponentially), its antisymmetric combination does — the commutator is supported on the light cone and vanishes at spacelike separation, which is the microcausality statement, and it too follows from the measure's invariance.
@@ -69,7 +69,7 @@ The vertex. At $p=0$ the orbit degenerates to a point and its stabiliser is the 
 
 The null orbit. On it $E=\lvert\vec p\rvert$, so $d^{3}p/(2E)$ is singular at the vertex and not integrable there; the correct statement keeps the vertex out and uses $d^{4}p\,\delta(N)\,\mathrm{H}_{\mathrm{hvs}}(p_0)$, which on the cone becomes $\tfrac12E\,dE\,d\Omega$ with $E>0$ — a genuine density, since $E$ is now the radial coordinate of the cone. So the massless measure exists and is well behaved away from the vertex; what fails is the *massive* form's limit, because the massive form's $E$ does not vanish as $m\to0$.
 
-The boundary between them. As $m\to0$ the normalisation $m^{2}c^{2}/2$ of the velocity form vanishes, so the massive measure degenerates to zero on the velocity ball and the whole mass moves to the boundary — the measure-theoretic form of the statement that a massless particle is not a limit of massive ones with a finite mass.
+The boundary between them. As $m\to0$ the normalisation $m^{2}/2$ of the velocity form vanishes, so the massive measure degenerates to zero on the velocity ball and the whole mass moves to the boundary — the measure-theoretic form of the statement that a massless particle is not a limit of massive ones with a finite mass.
 
 The spacelike orbit. There the measure is $d^{3}p/(2\lvert p_3\rvert)$ with $p_3$ the chosen coordinate, because the one-sheeted hyperboloid meets each line of constant $(p_0,p_1,p_2)$ twice and $\delta(N-\mu^{2})$ has two roots, at $p_3=\pm\sqrt{\mu^{2}+p_0^{2}-p_1^{2}-p_2^{2}}$; the step function is replaced by a choice of branch. The construction is the same and the physical interpretation is different.
 
@@ -85,8 +85,8 @@ The spacelike orbit. There the measure is $d^{3}p/(2\lvert p_3\rvert)$ with $p_3
 
 1. A mass shell is the homogeneous space $G/G_{\tilde P}$, and unimodularity of the group and its little groups is what guarantees an invariant measure on it.
 2. In momentum coordinates that measure is $d^{3}p/(2E)$, whose invariance is the Jacobian identity $\det(\partial\vec p'/\partial\vec p)=E'/E$, verified to twelve digits.
-3. The same density appears as $m^{2}c^{2}d^{3}v/2(1-v^{2})^{2}$ in velocity and as $\tfrac12p\,dE\,d\Omega$ in energy and angle, the last invariant in its angular part only.
-4. The four-dimensional form $d^{4}p\,\delta(N+m^{2}c^{2})\mathrm{H}_{\mathrm{hvs}}(p_0)$ is the same measure, with $\tfrac{1}{2E}$ the delta function's Jacobian, and the corpus normalises states covariantly so that the identity is $\int\frac{d^{3}p}{2E}|p\rangle\langle p|$.
+3. The same density appears as $m^{2}d^{3}v/2(1-v^{2})^{2}$ in velocity and as $\tfrac12p\,dE\,d\Omega$ in energy and angle, the last invariant in its angular part only.
+4. The four-dimensional form $d^{4}p\,\delta(N+m^{2})\mathrm{H}_{\mathrm{hvs}}(p_0)$ is the same measure, with $\tfrac{1}{2E}$ the delta function's Jacobian, and the corpus normalises states covariantly so that the identity is $\int\frac{d^{3}p}{2E}|p\rangle\langle p|$.
 5. The vertex is a degenerate orbit, the null orbit needs the cone form, the spacelike orbit needs a branch choice, and the massive measure degenerates to zero as $m\to0$.
 
 ## One-Sentence Version
@@ -97,4 +97,4 @@ The invariant measure on a mass shell exists because the orbit is a quotient by 
 
 - The cross-references to the Wigner-classification, little-group, null-cone and aberration articles, the derivations of the quotient dimensions, and the Summary of Notation and Further Reading.
 
-Kept: the quotient construction and fibre description; all three orbits with their stabilisers, quotients and $6-3=3$ dimension count; the invariance definition in both forms; the boost law, the Jacobian identity and the twelve-digit check with $1.556186218$ at $E=1.224745$; the $E=p_t$ reading with $N=-E^{2}+\lvert\vec p\rvert^{2}=-m^{2}c^{2}$ and the dimensional remarks; the three-row table with its third-row caveat; $d\mu$ with $E_{\vec p}$, positivity, smoothness and infinite volume; the velocity form with the $4.000000000$ check at $\vec v=(0.3,0.4,0.5)$ and the hyperbolic metric; the energy–angle derivation and the sky remark; the four-dimensional form with $\mathcal M(\tilde Q_\Phi)$, the root decomposition and the step function; the two-point function, the exponential decay and the commutator's support; all three normalisation conventions with $N_{\vec p}^{2}=2E_{\vec p}$; the identity operator; the per-leg $2E$ error warning; the dimension $M^{2}L^{2}T^{-2}$; the vertex, null-orbit, boundary and spacelike cases with $d^{3}p/(2\lvert p_3\rvert)$ and both roots; and all five disclaimers.
+Kept: the quotient construction and fibre description; all three orbits with their stabilisers, quotients and $6-3=3$ dimension count; the invariance definition in both forms; the boost law, the Jacobian identity and the twelve-digit check with $1.556186218$ at $E=1.224745$; the $E=p_t$ reading with $N=-E^{2}+\lvert\vec p\rvert^{2}=-m^{2}$ and the dimensional remarks; the three-row table with its third-row caveat; $d\mu$ with $E_{\vec p}$, positivity, smoothness and infinite volume; the velocity form with the $4.000000000$ check at $\vec v=(0.3,0.4,0.5)$ and the hyperbolic metric; the energy–angle derivation and the sky remark; the four-dimensional form with $\mathcal M(\tilde Q_\Phi)$, the root decomposition and the step function; the two-point function, the exponential decay and the commutator's support; all three normalisation conventions with $N_{\vec p}^{2}=2E_{\vec p}$; the identity operator; the per-leg $2E$ error warning; the dimension $M^{2}L^{2}T^{-2}$; the vertex, null-orbit, boundary and spacelike cases with $d^{3}p/(2\lvert p_3\rvert)$ and both roots; and all five disclaimers.

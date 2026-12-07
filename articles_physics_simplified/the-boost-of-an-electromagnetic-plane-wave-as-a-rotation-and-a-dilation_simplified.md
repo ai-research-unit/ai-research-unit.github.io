@@ -5,13 +5,13 @@
 
 **Claim.** A Lorentz boost acting on a plane wave is, in the biquaternion algebra, exactly a rotation of physical space times a dilation: $\tilde P_{\Phi,2}=\exp(d)\tilde u\tilde P_\Phi\tilde u^*$ with $\exp(d)=\cosh w-\cos\theta_{\mathrm{wav}}\sinh w$ — so the Doppler shift, aberration and polarisation rotation are one formula, not three effects.
 
-**Symbols:** $\tilde P_\Phi=\frac{\omega}{c}(i+\vec u_\Phi)$ the null wave element, with $\omega$ the angular frequency and $\vec u_\Phi$ the unit propagation direction; $\tilde U_{\Psi,\mathrm b}=\cosh\frac w2+i\sinh\frac w2\vec u$ the boost rotor of rapidity $w$ along the unit real vector $\vec u$ (pointing opposite to the velocity); $\theta_{\mathrm{wav}}$ the angle between $\vec u$ and $\vec u_\Phi$; $\tilde D$ the real-quaternion factor; $\exp(d)$ the dilation, $\tilde u$ a unit real quaternion (a rotation rotor); $\tilde F$ the null field strength.
+**Symbols:** $\tilde P_\Phi=\omega(i+\vec u_\Phi)$ the null wave element, with $\omega$ the angular frequency and $\vec u_\Phi$ the unit propagation direction; $\tilde U_{\Psi,\mathrm b}=\cosh\frac w2+i\sinh\frac w2\vec u$ the boost rotor of rapidity $w$ along the unit real vector $\vec u$ (pointing opposite to the velocity); $\theta_{\mathrm{wav}}$ the angle between $\vec u$ and $\vec u_\Phi$; $\tilde D$ the real-quaternion factor; $\exp(d)$ the dilation, $\tilde u$ a unit real quaternion (a rotation rotor); $\tilde F$ the null field strength.
 
 ## The Load-Bearing Ideas
 
 ### 1. The pacwoman lemma
 
-A null element of the form $i+\vec u_\Phi$ "gobbles" factors of $\vec u_\Phi$: for unit real $\vec u_\Phi$, $\vec u_\Phi(i+\vec u_\Phi)=(i+\vec u_\Phi)\vec u_\Phi=i(i+\vec u_\Phi)$, because $\vec u_\Phi\vec u_\Phi=-e_t$ and $i$ is central. In other words right multiplication by $\vec u_\Phi$ acts on $i+\vec u_\Phi$ exactly as multiplication by the scalar $i$ does. This is why the wave element is null: $\tilde P_\Phi^\natural=\frac{\omega}{c}(i-\vec u_\Phi)$ and $\langle\tilde P_\Phi\rangle_\natural=\frac{\omega^2}{c^2}(i+\vec u_\Phi)(i-\vec u_\Phi)=\frac{\omega^2}{c^2}(i^2-\vec u_\Phi\vec u_\Phi)=\frac{\omega^2}{c^2}(-1+1)=0$. Geometrically the element $e_t+i\vec u_\Phi$ is a null flag — a lightlike direction together with a plane containing it — with the direction as flagpole, and the flagpole is also a pure state.
+A null element of the form $i+\vec u_\Phi$ "gobbles" factors of $\vec u_\Phi$: for unit real $\vec u_\Phi$, $\vec u_\Phi(i+\vec u_\Phi)=(i+\vec u_\Phi)\vec u_\Phi=i(i+\vec u_\Phi)$, because $\vec u_\Phi\vec u_\Phi=-e_t$ and $i$ is central. In other words right multiplication by $\vec u_\Phi$ acts on $i+\vec u_\Phi$ exactly as multiplication by the scalar $i$ does. This is why the wave element is null: $\tilde P_\Phi^\natural=\omega(i-\vec u_\Phi)$ and $\langle\tilde P_\Phi\rangle_\natural=\omega^2(i+\vec u_\Phi)(i-\vec u_\Phi)=\omega^2(i^2-\vec u_\Phi\vec u_\Phi)=\omega^2(-1+1)=0$. Geometrically the element $e_t+i\vec u_\Phi$ is a null flag — a lightlike direction together with a plane containing it — with the direction as flagpole, and the flagpole is also a pure state.
 
 ### 2. The boost factors into a real quaternion
 
@@ -32,7 +32,7 @@ The transverse dilation is the transverse Doppler factor: a wave crossing the bo
 
 ### 5. The field transforms the same way
 
-The field strength of a source-free plane wave is a null pure vector tied to the wave element by the annihilation condition $\tilde P_\Phi\tilde F=0$, and under the same boost $\tilde U_{\Psi,\mathrm b}^\natural\tilde F\tilde U_{\Psi,\mathrm b}=\exp(d)\tilde u\tilde F\tilde u^*$. The verification is direct: with $\tilde F_0=i\vec E_0-c_0\vec B_0$, $\vec E_0\perp\vec u_\Phi$ and $\vec H_0=Z_0^{-1}\vec u_\Phi\times\vec E_0$, the identity holds for both polarisations. The consequence is that the electric and magnetic fields are rotated and rescaled by the same $\tilde u$ and $\exp(d)$, so the polarisation direction, the propagation direction and the polarisation ellipse are all carried by the same rotation, and the Poynting vector and energy density inherit the same similarity.
+The field strength of a source-free plane wave is a null pure vector tied to the wave element by the annihilation condition $\tilde P_\Phi\tilde F=0$, and under the same boost $\tilde U_{\Psi,\mathrm b}^\natural\tilde F\tilde U_{\Psi,\mathrm b}=\exp(d)\tilde u\tilde F\tilde u^*$. The verification is direct: with $\tilde F_0=i\vec E_0-\vec B_0$, $\vec E_0\perp\vec u_\Phi$ and $\vec H_0=Z_0^{-1}\vec u_\Phi\times\vec E_0$, the identity holds for both polarisations. The consequence is that the electric and magnetic fields are rotated and rescaled by the same $\tilde u$ and $\exp(d)$, so the polarisation direction, the propagation direction and the polarisation ellipse are all carried by the same rotation, and the Poynting vector and energy density inherit the same similarity.
 
 ### 6. What the identity does not say
 
@@ -46,7 +46,7 @@ The rotation $\tilde u$ is a rotation of physical space, not a Lorentz transform
 
 ## Five-Sentence Summary
 
-1. The plane wave is the null element $\frac{\omega}{c}(i+\vec u_\Phi)$, whose nullity follows from the pacwoman lemma $\vec u_\Phi(i+\vec u_\Phi)=i(i+\vec u_\Phi)$.
+1. The plane wave is the null element $\omega(i+\vec u_\Phi)$, whose nullity follows from the pacwoman lemma $\vec u_\Phi(i+\vec u_\Phi)=i(i+\vec u_\Phi)$.
 2. A boost multiplies that element by the real quaternion $\tilde D=\cosh\frac w2+\sinh\frac w2\vec u\vec u_\Phi$, which contains no null factor.
 3. Every positive-norm real quaternion factors as $\exp(d/2)\tilde u$, giving $\exp(d)=\cosh w-\cos\theta_{\mathrm{wav}}\sinh w$, the Doppler factor, and a rotation rotor $\tilde u$.
 4. The rotation is about $\vec u\times\vec u_\Phi$ with $\tan\frac\theta2=\frac{\sinh\frac w2\sin\theta_{\mathrm{wav}}}{\cosh\frac w2-\sinh\frac w2\cos\theta_{\mathrm{wav}}}$, and it reproduces aberration; transverse boosts give $\gamma$ and $\tanh\frac w2$, parallel boosts give a pure dilation $\exp(\mp w)$.

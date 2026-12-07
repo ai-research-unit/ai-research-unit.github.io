@@ -189,7 +189,7 @@ four orders below a proton radius. A particle whose own wavelength is smaller th
 Three caveats, and each of them is the reason the estimate is not a prediction.
 
 - The scale is a bound. A larger $M_{\mathrm{VR}}$ scales $m_{1}$ up in proportion; the numbers above are the smallest the reading allows.
-- The scalar may be lighter. Nothing forbids $m_{1}\ll M_{\mathrm{VR}}/c^{2}$; the corpus simply does not make the tuning, and a lighter scalar is a choice available to the model and not a prediction of it.
+- The scalar may be lighter. Nothing forbids $m_{1}\ll M_{\mathrm{VR}}$; the corpus simply does not make the tuning, and a lighter scalar is a choice available to the model and not a prediction of it.
 - The second mass is the first times $\sqrt{1+4\rho}$. If $\rho$ is of order one, $m_{2}$ is within a factor of a few of $m_{1}$ and the table above describes both; if $\rho\gg1$, the singlet is the heavier of the two by the square root of $\rho$.
 
 ## What This Does Not Say
@@ -239,7 +239,7 @@ No number in this article is predicted. The two constants are free, the scale is
 | $\chi_{a}$ | the fifteen components of $\Xi_{0}=\chi_{a}t_{a}$ |
 | $\mu_{\Xi}$, $\mu_{s}$ | the two mass-squared coefficients, both positive in the phase |
 | $\rho$ | $\mu_{s}/\mu_{\Xi}$, the phase's one dimensionless scalar number |
-| $m_{1}$, $m_{2}$ | the masses with $m_{1}^{2}c^{4}=\mu_{\Xi}$ and $m_{2}^{2}c^{4}=\mu_{\Xi}+4\mu_{s}$ |
+| $m_{1}$, $m_{2}$ | the masses with $m_{1}^{2}=\mu_{\Xi}$ and $m_{2}^{2}=\mu_{\Xi}+4\mu_{s}$ |
 | $m_{\alpha\beta}$ | the fermion mass matrix in the copy index, set to zero; two singular values |
 | $M_{\mathrm{VR}}$ | the restructuring scale, bounded below, not fixed |
 

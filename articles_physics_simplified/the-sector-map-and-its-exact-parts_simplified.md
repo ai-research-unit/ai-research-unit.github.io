@@ -25,7 +25,7 @@ $J:\mathbb{B}_\Phi\to\mathbb{B}_\Psi$, $J(\tilde Q)=i\tilde Q$, is real-linear, 
 
 The action is carried. For $\tilde U$ of unit norm and $\tilde Q\in\mathbb{B}_\Phi$, $J(\tilde U\tilde Q\tilde U^{*})=i\tilde U\tilde Q\tilde U^{*}=\tilde U(i\tilde Q)\tilde U^{*}$, because $i$ is central and fixed by the star; a Lorentz transformation on one slice is the *same* element on the other, the orbits agreeing up to $J$, so every statement about the group — the six generators, the two Casimirs, the Cartan decomposition, the Wigner angle — is proved once for both slices.
 
-The quaternionic norm changes sign. $\langle J\tilde Q\rangle_{\natural}=(i\tilde Q)(i\tilde Q)^{\natural}=i^{2}\tilde Q\tilde Q^{\natural}=-\langle\tilde Q\rangle_{\natural}$; the norm being a sum of four squares, the complexified interval is negated, and the flip from inertia $(3,1)$ to $(1,3)$ is this identity read on the coordinates. On the material slice the physical interval is the norm at a negative value, $\langle\tilde P_\Phi\rangle_{\natural}=-m^{2}c^{2}$; on the informational slice the same polynomial at a positive value is an indefinite weight and never a state.
+The quaternionic norm changes sign. $\langle J\tilde Q\rangle_{\natural}=(i\tilde Q)(i\tilde Q)^{\natural}=i^{2}\tilde Q\tilde Q^{\natural}=-\langle\tilde Q\rangle_{\natural}$; the norm being a sum of four squares, the complexified interval is negated, and the flip from inertia $(3,1)$ to $(1,3)$ is this identity read on the coordinates. On the material slice the physical interval is the norm at a negative value, $\langle\tilde P_\Phi\rangle_{\natural}=-m^{2}$; on the informational slice the same polynomial at a positive value is an indefinite weight and never a state.
 
 The Hermitian form is preserved. $H(J\tilde Q)=\mathrm{Sc}\bigl((i\tilde Q)(i\tilde Q)^{*}\bigr)=\mathrm{Sc}\bigl(i\tilde Q\cdot(-i\tilde Q^{*})\bigr)=\mathrm{Sc}(\tilde Q\tilde Q^{*})=H(\tilde Q)$, the two factors of $i$ multiplying to one — the precise sense in which the amplitude of one sector and the weight of the other are one computation. The pair of statements is the corpus's asymmetry in one line: on the material side the physical scalar is the negated one, on the informational side the preserved one, so the interval is indefinite and the weight definite — two signs of one map, not a convention.
 
@@ -35,13 +35,13 @@ The trace is not preserved either: $\mathrm{Sc}(i\tilde Q)=i\,\mathrm{Sc}(\tilde
 
 ### 4. The coordinate dictionary is a Wick rotation of elements
 
-Writing the material element as $\tilde R_\Phi=i\,r'_t e_t+\vec r$ and applying $J$ gives $-r'_t e_t+i(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z)$, which is the informational element $ct'e_t+i(x'\vec e_x+y'\vec e_y+z'\vec e_z)$ with
+Writing the material element as $\tilde R_\Phi=i\,r'_t e_t+\vec r$ and applying $J$ gives $-r'_t e_t+i(r_x\vec e_x+r_y\vec e_y+r_z\vec e_z)$, which is the informational element $t'e_t+i(x'\vec e_x+y'\vec e_y+z'\vec e_z)$ with
 
 $$
-ct'=-r'_t,\qquad x'=r_x,\qquad y'=r_y,\qquad z'=r_z :
+t'=-r'_t,\qquad x'=r_x,\qquad y'=r_y,\qquad z'=r_z :
 $$
 
-the map moves the $i$ from the temporal coefficient to the spatial ones and flips the time, and that flip is the sign of the norm computed above, not a separate convention. The two readings of the interval are then $\langle\tilde R_\Phi\rangle_{\natural}=-c^{2}t'^{2}+r_x^{2}+r_y^{2}+r_z^{2}$ and $\langle J\tilde R_\Phi\rangle_{\natural}=c^{2}t'^{2}-x'^{2}-y'^{2}-z'^{2}$, of inertia $(3,1)$ and $(1,3)$ — one metric, one tuple of signs, two inertias, the difference being the minus sign of the map.
+the map moves the $i$ from the temporal coefficient to the spatial ones and flips the time, and that flip is the sign of the norm computed above, not a separate convention. The two readings of the interval are then $\langle\tilde R_\Phi\rangle_{\natural}=-t'^{2}+r_x^{2}+r_y^{2}+r_z^{2}$ and $\langle J\tilde R_\Phi\rangle_{\natural}=t'^{2}-x'^{2}-y'^{2}-z'^{2}$, of inertia $(3,1)$ and $(1,3)$ — one metric, one tuple of signs, two inertias, the difference being the minus sign of the map.
 
 | object | under $J$ |
 |---|---|
@@ -57,7 +57,7 @@ the map moves the $i$ from the temporal coefficient to the spatial ones and flip
 
 ### 5. What the map does not carry
 
-A four-vector is not a state. A state is $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$, of trace one and radius below one; the image of a four-momentum is $J(\tilde P_\Phi)$, of Hermitian form $H(\tilde P_\Phi)$ and norm $+m^{2}c^{2}$, and normalising it by its trace gives an element whose vector part is the spatial momentum scaled by the energy — a generator, not the state of the particle. The Born weight is not the interval: the weight of an observable is $\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde A)$, a probability only after state and observable are placed in the same slice, and $J$ carries the algebra of the pairing and not the interpretation. And composition is the casualty: because $J$ reverses the product, it cannot carry "the product of these two elements is the evolution", so a reader who composes across the map must insert a sign of $(-1)$ per factor — compare invariants across the map, never compose across it.
+A four-vector is not a state. A state is $\tilde{Ϛ}_\Psi=\frac12(e_t+i\vec s_\Psi)$, of trace one and radius below one; the image of a four-momentum is $J(\tilde P_\Phi)$, of Hermitian form $H(\tilde P_\Phi)$ and norm $+m^{2}$, and normalising it by its trace gives an element whose vector part is the spatial momentum scaled by the energy — a generator, not the state of the particle. The Born weight is not the interval: the weight of an observable is $\mathrm{Sc}(\tilde{Ϛ}_\Psi\tilde A)$, a probability only after state and observable are placed in the same slice, and $J$ carries the algebra of the pairing and not the interpretation. And composition is the casualty: because $J$ reverses the product, it cannot carry "the product of these two elements is the evolution", so a reader who composes across the map must insert a sign of $(-1)$ per factor — compare invariants across the map, never compose across it.
 
 ## What the Article Does Not Claim
 
