@@ -38,7 +38,7 @@ pass is done, and no page may claim it is.
 
 **What remains is not the migration; it is the letter $c$ and the reader's pass.** In order:
 
-### What remains, ranked, at `5543cfc7d`
+### What remains, ranked, at `23301d3c6` (2026-12-07 session)
 
 | # | remaining | size | what it needs |
 |---|---|---|---|
@@ -79,6 +79,14 @@ real, and it is read one page at a time:
 **The instrument's remaining blind spot** is the unbraced `\mathrm m` (§*Three more pairs*). The second, `h` used as a
 finite-difference step, is closed by renaming the step to `\eta` (§*The density pair converted*), and the third, a
 wrong numeral behind nine zeros, is answered only by the page's own arithmetic checks.
+
+**What the 2026-12-07 session settled.** Five commits, and three of them closed queue items that were not work:
+`5543cfc7d` (the field strength is a medium object; the photon is a vacuum page and now prints the vacuum form; the
+$\epsilon_r,\mu_r$ doublet retired), `8217e58df` (the medium family finished), the self-dual split conversion, and
+`23301d3c6` (this table). The units gate closed before the session and still reads zero; the letter-$c$ census moved
+from 1 916 to 1 870 working sites, and only a minority of what it counts is work. **The honest summary is that the
+migration is complete for every quantity that carries a unit and incomplete for the letter $c$, where most of what
+remains is a decision about which page is a medium page, not a substitution.**
 
 **A zero is a snapshot.** Re-run the sweep at the head of every session: two of the notes converted in these passes were
 being edited while they were migrated — the three-carriers note arrived with half its substitutions applied — and
