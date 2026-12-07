@@ -176,6 +176,8 @@ The factor $\tfrac12$ is the "Thomas half". It is not put in by hand: it is the 
 
 ## Problem 3: The Sign, Checked Where It Is Visible
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Statement.** The vector equation (5) has a sign, and the sign is the whole content of the statement that the rotation is about $\vec a\times\vec v$ rather than $\vec v\times\vec a$.
 
 **(a)** Show that a collinear geometry ($\vec a\parallel\vec v$), and equally a single boost, gives $\vec\omega_T=0$ and therefore cannot distinguish the two signs.
@@ -208,11 +210,11 @@ $$
 $$
 which is the direction of $\vec a\times\vec v=a\,\vec e_y\times v\,\vec e_x=-av\,\vec e_z$. The sign in (16) is therefore not a convention chosen at the end: it is what the parent's own formula produces, once the composition order is the one in (1).
 
-For $v=0.6c$ and $a$ such that $av/c^{2}=|a\times v|/c^{2}=0.6\ \mathrm{s^{-1}}$, $\gamma=1.25$, $\gamma^2/(\gamma+1)=0.694444$, and
+For $v=0.6c$ and $a$ such that $av/c^{2}=|a\times v|/c^{2}=8.11\times10^{-44}$, $\gamma=1.25$, $\gamma^2/(\gamma+1)=0.694444$, and
 $$
-\boxed{\;|\vec\omega_T|=0.694444\times0.6=0.4166667\ \text{rad per unit lab time},\qquad \text{direction }-\vec e_z\;}.
+\boxed{\;|\vec\omega_T|=0.694444\times8.11\times10^{-44}=5.63\times10^{-44}\;,\qquad \text{direction }-\vec e_z\;}.
 $$
-The parent's formula (4) evaluated on the same step gives $c\,\theta_W/dr'_t=0.41666667\ \mathrm{rad\,s^{-1}}$, to the printed digits.
+The parent's formula (4) evaluated on the same step gives $\theta_W/dr'_t=5.63\times10^{-44}$, to the printed digits.
 
 **(c)** The reverse-order rotor is $\tilde U_{\mathrm{int,rev}}=\tilde U_{\vec v}^{-1}\tilde U_{\vec v+d\vec v}$. To first order in $dr'_t$ its rotation factor is $\tilde{u}^{-1}$: the same angle $\theta_W$ with the opposite axis. Equation (5) then reads $-\frac{\gamma^2}{\gamma+1}\frac{\vec a\times\vec v}{c^{2}}$, and the circular result of Problem 4 reverses its sense, becoming prograde instead of retrograde. The collinear check of (a) is blind to this; the non-collinear computation of (b) is not.
 
