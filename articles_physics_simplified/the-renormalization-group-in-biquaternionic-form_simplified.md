@@ -3,6 +3,8 @@
 ----> <a href="../articles_physics/the-renormalization-group-in-biquaternionic-form.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
 **Claim.** The renormalization group — couplings that run with the scale, and fixed points that organize the flow — is transcribed unchanged in the biquaternion framework, and what the algebra adds is exactly one thing: a *canonical home for the regulator*, because the biquaternion norm $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}=N$ (the wave biquaternion's central scalar) becomes the Euclidean momentum squared $\nu_{\mathrm{eu}}^{2}\ge0$, making a sharp cutoff a condition on a central scalar — which is sector-blind, cannot give the two sectors different scales, and breaks local invariance.
 
 ## The Load-Bearing Ideas
@@ -27,7 +29,7 @@ In this framework the scale $\mu$, the couplings $g_{i}$, and the beta functions
 
 ### 3. The regulator: two routes to the same positive cutoff
 
-The biquaternion norm of a general $\tilde Q=2\pi\nu_{t}'e_{t}+2\pi\nu_{\Phi x}\vec e_{x}+2\pi\nu_{\Phi y}\vec e_{y}+2\pi\nu_{\Phi z}\vec e_{z}$ is $\tilde Q\tilde Q^{\natural}=4\pi^{2}\nu_{t}'^{2}+k_{1}^{2}+k_{2}^{2}+k_{3}^{2}$, a complex scalar times $e_{t}$ with no vector part — hence central, commuting with every element. The plus signs come from each coefficient being squared, not from positivity: for the physical wave biquaternion $\tilde P_{\Phi}=i(E/c)e_{t}+\vec p$ the norm is $-E^{2}/c^{2}+\vec p^{\,2}$, negative for timelike momenta.
+The biquaternion norm of a general $\tilde Q=2\pi\nu_{t}'e_{t}+2\pi\nu_{\Phi x}\vec e_{x}+2\pi\nu_{\Phi y}\vec e_{y}+2\pi\nu_{\Phi z}\vec e_{z}$ is $\tilde Q\tilde Q^{\natural}=4\pi^{2}\nu_{t}'^{2}+k_{1}^{2}+k_{2}^{2}+k_{3}^{2}$, a complex scalar times $e_{t}$ with no vector part — hence central, commuting with every element. The plus signs come from each coefficient being squared, not from positivity: for the physical wave biquaternion $\tilde P_{\Phi}=iE\,e_{t}+\vec p$ the norm is $-E^{2}+\vec p^{\,2}$, negative for timelike momenta.
 
 The standard route makes it positive by the Wick rotation $E\to i\nu_{\mathrm{eu},0}$, giving $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}\to(2\pi\nu_{\mathrm{eu},0})^{2}+\vec p^{\,2}=4\pi^{2}\nu_{\mathrm{eu}}^{2}\ge0$, so a sharp cutoff at $\Lambda$ is $\tilde P_{\Phi}\tilde P_{\Phi}^{\natural}\le\Lambda^{2}$. The alternative route needs no rotation: the material element $\tilde P_{\Phi,E}=2\pi i\nu_{\mathrm{eu},0}e_{t}+\vec p\in\mathbb{B}_{\Phi}$ has Hermitian form
 
@@ -45,7 +47,7 @@ Both are external to the algebra: the sharp cutoff lives on the mode measure, wh
 
 ### 5. Two explicit shell integrations, with opposite beta-function signs
 
-For a single real scalar with $S=\int d^{4}r[\tfrac12(\partial\xi)^{2}+\tfrac12m_{0}^{2}\xi^{2}+\tfrac{\varpi_{\mathrm{cpl}}}{4!}\xi^{4}]$, where the mass enters as the invariant $m_{0}^{2}\equiv4\pi^{2}\nu_{m}^{2}$ with $\nu_{m}=mc$ (never a bare $m^{2}$ beside a wave number), splitting $\xi=\xi_{<}+\xi_{>}$ with $\xi_{>}$ in the shell $\Lambda/b<\lvert k\rvert<\Lambda$ and using two vertices $-(\varpi_{\mathrm{cpl}})$ from $(\varpi_{\mathrm{cpl}}/4!)\xi^{4}$ gives the one-loop 1PI four-point function
+For a single real scalar with $S=\int d^{4}r[\tfrac12(\partial\xi)^{2}+\tfrac12m_{0}^{2}\xi^{2}+\tfrac{\varpi_{\mathrm{cpl}}}{4!}\xi^{4}]$, where the mass enters as the invariant $m_{0}^{2}\equiv4\pi^{2}\nu_{m}^{2}$ with $\nu_{m}=m$ (never a bare $m^{2}$ beside a wave number), splitting $\xi=\xi_{<}+\xi_{>}$ with $\xi_{>}$ in the shell $\Lambda/b<\lvert k\rvert<\Lambda$ and using two vertices $-(\varpi_{\mathrm{cpl}})$ from $(\varpi_{\mathrm{cpl}}/4!)\xi^{4}$ gives the one-loop 1PI four-point function
 
 $$
 \Gamma^{(4)}_{\text{1-loop}}(p)=\tfrac12\cdot3\,(-\varpi_{\mathrm{cpl}})^{2}I_{>}(p),\qquad
