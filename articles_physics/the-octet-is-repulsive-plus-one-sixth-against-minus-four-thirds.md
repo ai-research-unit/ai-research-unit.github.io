@@ -169,6 +169,6 @@ version of confinement, arriving as an algebraic statement.
 
 - [Colour–Coulomb](../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html). The singlet channel derived.
 - [The Field Equation of QCD](../articles_physics/the-field-equation-of-qcd-the-yang-mills-equation-with-a-colour-current.html). The equation solved statically.
-- [The Hyperfine Splitting as a Corner-Only Number](../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails.html). The singlet spectroscopy.
+- [The Hyperfine Splitting as a Corner-Only Number](../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails.html). The singlet spectroscopy.
 - [Confinement and the Loss of Partonic Information](../articles_physics/confinement-and-the-loss-of-partonic-information-in-biquaternionic-form.html). What the corner's singlet-only spectrum is a shadow of.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and corner 2's field-equation slot.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 2's field-equation slot.

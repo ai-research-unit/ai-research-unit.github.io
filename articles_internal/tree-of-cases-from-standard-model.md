@@ -633,7 +633,7 @@ subcomponents survive.
 
 ## Further Reading
 
-- [Study of the Standard Model Lagrangian: The Five Spin Blocks, Their Alternative Writings, and What Each Writing Shows](study-SM-Lagrangian.md). The decomposition used here.
+- [Study of the Standard Model Lagrangian: The Five Spin Blocks, Their Alternative Writings, and What Each Writing Shows](study-SM-Lagrangian.html). The decomposition used here.
 - [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html). The older row census, retained only as a historical reference.
 - [The Complete Action of the Standard Model](../articles_physics/the-complete-action-of-the-standard-model-the-integral-of-the-density.html). The integral of the density.
 - [The Electromagnetic Projection](../articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html). The electrodynamics case.

@@ -161,5 +161,5 @@ reason is a number rather than a principle.
 - [The Corner Whose Expansion Parameter Is Another Corner's](../articles_physics/the-corner-whose-expansion-parameter-is-another-corner-s-v-against-alpha-s.html). Where $v^2$ comes from.
 - [Colour–Coulomb](../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html). The potential whose binding is priced here.
 - [The Particular Cases of QCD](../articles_physics/the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-and-heavy-quarks.html). The heavy-quark case.
-- [The Hyperfine Splitting as a Corner-Only Number](../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails.html). The corner at work where a state exists.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and the neighbouring objects of corner 2.
+- [The Hyperfine Splitting as a Corner-Only Number](../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails.html). The corner at work where a state exists.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and the neighbouring objects of corner 2.

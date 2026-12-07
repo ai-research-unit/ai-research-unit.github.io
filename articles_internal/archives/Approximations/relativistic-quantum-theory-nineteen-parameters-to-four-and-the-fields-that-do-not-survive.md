@@ -1,6 +1,6 @@
 # __Relativistic Quantum Theory: Nineteen Parameters to Four, and the Fields That Do Not Survive__
 
-----> <a href="../articles_physics_simplified/relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive_simplified.html">Simplified version of this article</a>
+----> <a href="relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

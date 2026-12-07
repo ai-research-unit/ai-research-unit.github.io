@@ -122,7 +122,7 @@ $$
 
 **The members without a block.** The generalities of the non-quantum limit: mechanics read off the Dirac wave, the light cone as the zero-divisor cone, and the null four-momentum: `relativistic-mechanics-from-the-dirac-wave`, `the-light-cone-as-the-biquaternion-zero-divisor-cone`, `the-null-four-momentum`. Each is reachable here; none carries a claim the section states separately, so they are named rather than blocked.
 
-**Source.** `articles_physics/the-relativistic-particle-in-biquaternionic-form.md`, `articles_physics/relativistic-mechanics-from-the-dirac-wave-the-non-quantum-limit-in-biquaternionic-form.md`, `articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.md`, `articles_physics/hamiltonian-field-theory-in-biquaternionic-form.md`, `articles_physics/the-non-quantum-limit-of-the-biquaternion-model.md`, `articles_physics/the-null-four-momentum-what-the-cone-derives-and-what-must-be-added.md`.
+**Source.** `articles_internal/archives/Standard Model Approximations/the-relativistic-particle-in-biquaternionic-form.md`, `articles_physics/relativistic-mechanics-from-the-dirac-wave.md`, `articles_physics/stress-energy-conservation-laws-and-the-field-action-in-biquaternionic-form.md`, `articles_physics/hamiltonian-field-theory-in-biquaternionic-form.md`, `articles_physics/the-non-quantum-limit-of-the-biquaternion-model.md`, `articles_physics/the-null-four-momentum.md`.
 
 ## 2. Spin Zero Origin
 
@@ -148,7 +148,7 @@ and the corpus writes the four variants (plain and coupled, with and without the
 
 **The members without a block.** The scalar sector: the Lagrangian and the central scalar field, the Lagrangian and the Klein–Gordon equation, the coupled Klein–Gordon equation, and its Lagrangian: `the-lagrangian-and-the-central-scalar-field`, `the-lagrangian-and-the-klein-gordon-equation-in-the-non-quantum-limit`, `the-coupled-klein-gordon-equation-in-the-non-quantum-limit`, `the-lagrangian-and-the-coupled-klein-gordon-equation-in-the-non-quantum-limit`. Each is reachable here; none carries a claim the section states separately, so they are named rather than blocked.
 
-**Source.** `articles_physics/the-relativistic-central-force-problem-in-biquaternionic-form.md`, `articles_physics/the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.md`, `articles_physics/the-klein-gordon-equation-in-the-non-quantum-limit.md`.
+**Source.** `articles_physics/the-relativistic-central-force-problem-in-biquaternionic-form.md`, `articles_internal/archives/Standard Model Approximations/the-central-scalar-field-classical-dynamics-in-the-biquaternion-centre.md`, `articles_physics/the-klein-gordon-equation-in-the-non-quantum-limit.md`.
 
 ## 3. Spin Half Origin
 
@@ -200,7 +200,7 @@ The spin does not enter the trajectory at leading order; it enters at the next o
 
 **The members without a block.** The Dirac sector: the Lagrangian and the Dirac equation, the Lagrangian and the Pauli equation, the coupled Dirac equation, and the Lagrangian of the coupled Dirac equation: `the-lagrangian-and-the-dirac-equation-in-the-non-quantum-limit`, `the-lagrangian-and-the-pauli-equation`, `the-coupled-dirac-equation-in-the-non-quantum-limit`, `the-lagrangian-and-the-coupled-dirac-equation-in-the-non-quantum-limit`. Each is reachable here; none carries a claim the section states separately, so they are named rather than blocked.
 
-**Source.** `articles_physics/thomas-precession-as-a-biquaternion-rotor-effect.md`, `articles_physics/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.md`, `articles_physics/the-dirac-equation-in-the-non-quantum-limit.md`.
+**Source.** `articles_internal/archives/Standard Model Approximations/thomas-precession-as-a-biquaternion-rotor-effect.md`, `articles_internal/archives/Standard Model Approximations/the-classical-spinning-particle-the-bargmann-michel-telegdi-equation-in-biquaternionic-form.md`, `articles_physics/the-dirac-equation-in-the-non-quantum-limit.md`.
 
 ## 4. Spin One Origin
 
@@ -222,7 +222,7 @@ $$
 
 **The members without a block.** The Proca sector: the Lagrangian and the Proca equation, the coupled Proca equation, and the Lagrangian of the coupled Proca equation: `the-lagrangian-and-the-proca-equation-in-the-non-quantum-limit`, `the-coupled-proca-equation-in-the-non-quantum-limit`, `the-lagrangian-and-the-coupled-proca-equation-in-the-non-quantum-limit`. Each is reachable here; none carries a claim the section states separately, so they are named rather than blocked.
 
-**Source.** `articles_physics/the-proca-equation-in-the-non-quantum-limit.md`.
+**Source.** `articles_internal/archives/Standard Model Approximations/the-proca-equation-in-the-non-quantum-limit.md`.
 
 ## 5. Informational Aspects
 

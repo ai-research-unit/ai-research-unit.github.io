@@ -246,6 +246,6 @@ meter — a ratio of counts and not a mass.
 
 - [The Primordial Coupling: $b_0=\tfrac{34}{3}$, Asymptotic Freedom, and $\alpha_4$ Falling to $0.0135$](the-primordial-coupling.html). The parent's running.
 - [No Confinement Above $M_{\mathrm{VR}}$: Nine E-Folds of Perturbative Coupling](no-confinement-above-m-c.html). Why the phase is perturbative.
-- [The Pole at Seventeen GeV, and Why the Phase Does Not Confine](the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html). The parent's pole.
+- [The Pole at $5.56\times10^{-19}$, and Why the Phase Does Not Confine](the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine.html). The parent's pole.
 - [The Coefficient at Work: The Strong Running, the Landau Pole and the Content Meter](the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter.html). The same three uses.
 - [The Direction of the Running: What the Sign of $b_0$ Says, and What It Does Not](the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not.html). The sign's content.

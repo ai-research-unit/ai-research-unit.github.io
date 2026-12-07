@@ -1,6 +1,6 @@
 # __The Large-Coupling Corner Above $M_{\mathrm{VR}}$: An Empty Corner, the Removable Angle, and the Weight Between $10^{-47}$ and $10^{-202}$ (simplified)__
 
-----> <a href="../articles_physics/the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html">Full version of this article</a>
+----> <a href="the-large-coupling-corner-above-m-c-the-removable-angle-and-the-weight-between-ten-to-the-minus-forty-seven-and-ten-to-the-minus-two-hundred-and-two.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Above $M_{\mathrm{VR}}$ the non-perturbative corner exists and is empty — the phase is asymptotically free, so the coupling is smallest where the phase is best defined, and the non-perturbative weight is a number the phase can compute and cannot use:

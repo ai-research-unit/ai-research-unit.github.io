@@ -20,7 +20,7 @@ $$
 \;}
 $$
 
-Why this case is not the previous one, though both cut the velocity. [Classical Non-Relativistic](classical-non-relativistic-planck-first-then-velocity.html) cuts the same coordinate and reaches a spin–orbit coefficient that is a **classical kinematic fact**, one half of the naive value. Here the coefficient that multiplies the magnetic moment is $1+\alpha/\pi+\cdots$, and the Lamb shift is a loop that survives the velocity cut. **Same coordinate, different order, different theory** — and this article's subject is what that difference does to the ledger.
+Why this case is not the previous one, though both cut the velocity. [Classical Non-Relativistic](../Approximations/classical-non-relativistic-planck-first-then-velocity.html) cuts the same coordinate and reaches a spin–orbit coefficient that is a **classical kinematic fact**, one half of the naive value. Here the coefficient that multiplies the magnetic moment is $1+\alpha/\pi+\cdots$, and the Lamb shift is a loop that survives the velocity cut. **Same coordinate, different order, different theory** — and this article's subject is what that difference does to the ledger.
 
 The three findings that make this corner unlike the other three quadrants.
 
@@ -47,7 +47,7 @@ Two checks, and the first is the one a reader is likely to get wrong.
 
 *The row.* No article here uses $\Box_\Phi$. The kinetic operator is $\mathbf D^2/2m$ plus corrections, the field equation for the spin-$0$ sector is the Schrödinger equation, and time is a parameter rather than a coordinate on the cone.
 
-The corner and the category differ by scope, as in every quadrant, and the difference is largest here. [Quantum Non-Relativistic](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html) states Case $4$ for the fermion row and the Maxwell row and stops: that is NRQED, an effective theory of electrons, photons and nuclei. This category is far larger than that — spin $1$ with the generalised Bloch ball and the qutrit obstruction, spin $\tfrac12$ with Stern–Gerlach, resonance, Zeeman and Stark, geometric phases, Majorana, spin squeezing, angular-momentum addition and the Wigner–Eckart theorem, spin $0$ with the Schrödinger equation and its standard solved problems, and an information block on entropy, POVMs, contextuality, Bell, discord, no-cloning, decoherence, channels, gates and error correction.
+The corner and the category differ by scope, as in every quadrant, and the difference is largest here. [Quantum Non-Relativistic](../Approximations/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html) states Case $4$ for the fermion row and the Maxwell row and stops: that is NRQED, an effective theory of electrons, photons and nuclei. This category is far larger than that — spin $1$ with the generalised Bloch ball and the qutrit obstruction, spin $\tfrac12$ with Stern–Gerlach, resonance, Zeeman and Stark, geometric phases, Majorana, spin squeezing, angular-momentum addition and the Wigner–Eckart theorem, spin $0$ with the Schrödinger equation and its standard solved problems, and an information block on entropy, POVMs, contextuality, Bell, discord, no-cloning, decoherence, channels, gates and error correction.
 
 That scope is a consequence of the quadrant and not an accident of editorial history. Quantum information is a **non-relativistic** subject: no protocol needs the antiparticle, and none needs a loop. So the quadrant that keeps $\frac{h}{2\pi}$ and cuts $v/c$ is exactly the quadrant in which the information-theoretic content of the corpus lives, and a category containing Bell, CHSH and no-cloning is the natural occupant of that quadrant rather than a departure from it.
 
@@ -246,13 +246,13 @@ $\frac{h}{2\pi}$ is an **axiom** here, and that is what makes the category's inf
 
 ## Further Reading
 
-- [Quantum Non-Relativistic: $v/c\to0$ Alone](quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The same corner for the display's fermion and Maxwell rows: NRQED, three routes, and the exponential.
-- [Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$](classical-non-relativistic-planck-first-then-velocity.html). The same coordinate in the other order, and the Thomas half that the other order destroys.
+- [Quantum Non-Relativistic: $v/c\to0$ Alone](../Approximations/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html). The same corner for the display's fermion and Maxwell rows: NRQED, three routes, and the exponential.
+- [Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$](../Approximations/classical-non-relativistic-planck-first-then-velocity.html). The same coordinate in the other order, and the Thomas half that the other order destroys.
 - [Non Relativistic Non Quantum Approximation as a Particular Case of the SMEFT Lagrangian](../../../articles_physics/non-relativistic-non-quantum-approximation-as-a-particular-case-of-the-smeft-lagrangian-the-double-cut-the-thomas-half-and-the-corner-everything-falls-into.html). The neighbouring quadrant, and the corner borrowed here by arithmetic.
-- [Relativistic Quantum Theory: Nineteen Parameters to Four](relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html). The quadrant above, and the parent this one cuts.
-- [The Approximation Lattice](the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Case $4$ among the eight, and the non-commutation with Case $2$.
-- [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The error rule this corner is the exception to.
-- [Local and Low Energy: The Derivative Cut](local-and-low-energy-the-derivative-cut.html). The other corner that works by deleting a field, and the other place an exponential appears.
+- [Relativistic Quantum Theory: Nineteen Parameters to Four](../Approximations/relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html). The quadrant above, and the parent this one cuts.
+- [The Approximation Lattice](../Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html). Case $4$ among the eight, and the non-commutation with Case $2$.
+- [The Discipline of a Limit](../Approximations/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html). The error rule this corner is the exception to.
+- [Local and Low Energy: The Derivative Cut](../Approximations/local-and-low-energy-the-derivative-cut.html). The other corner that works by deleting a field, and the other place an exponential appears.
 - [The Quantum–Classical Divide](../../../articles_physics/the-quantum-classical-divide-in-the-biquaternion-framework.html). The criterion as a count of partitions, and why classicality is not $h\to0$.
 - [The Biquaternion Framework and the Canonical Commutation Relation](../../../articles_physics/the-biquaternion-framework-and-the-canonical-commutation-relation-an-independent-axiom.html). $\frac{h}{2\pi}$ as an axiom rather than a constant.
 - [The Qutrit Problem](../../../articles_physics/the-qutrit-problem-three-level-systems-outside-the-biquaternion-algebra.html). The algebra's edge, and the category's negative result about its own framework.

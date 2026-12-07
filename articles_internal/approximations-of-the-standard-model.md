@@ -421,7 +421,7 @@ corner, and the one process where the corner is unavailable for the carrier that
 | slot | title | slug | the claim |
 |---|---|---|---|
 | The Applications | *The Corner the Parameters Cannot Price: $(Z\alpha)^2$ Is Hydrogen's, and Hydrogen Is Not in the Density* | `the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s` | the corner's value $5.3\times10^{-5}$ is a fact about a bound state bound by $4.4439\times10^{-28}$ inside a carrier of $3.065\times10^{-20}$, a ratio $1.4\times10^{-8}$ that none of the nineteen parameters fixes: the best-tested corner in physics is the one this density cannot state without leaving itself, and the missing object is the proton |
-| The Applications | *The Threshold at One Point Zero Two Two: The Corner's Edge Is a Particle Threshold* | `the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold` | the corner deletes pairs, so it has an upper edge as well as a small parameter: above $2m_ec^2=3.3395\times10^{-23}$ the deleted antiparticle returns and the expansion is not inaccurate but inapplicable, the one corner in the corpus whose ceiling is a particle threshold rather than a matching scale |
+| The Applications | *The Threshold at One Point Zero Two Two: The Corner's Edge Is a Particle Threshold* | `the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold` | the corner deletes pairs, so it has an upper edge as well as a small parameter: above $2m_ec^2=3.3395\times10^{-23}$ the deleted antiparticle returns and the expansion is not inaccurate but inapplicable, the one corner in the corpus whose ceiling is a particle threshold rather than a matching scale |
 | Neighbouring Objects, Deformations and Branches Not Taken | *The Muon at $\gamma=29.3$: One Coordinate, Two Verdicts* | `the-muon-at-gamma-equals-twenty-nine-point-three-one-coordinate-two-verdicts` | a muon in a storage ring at $\gamma=29.3$ has $v=0.99942$, so the same particle that supplies the most precise test of the loop corner sits $0.06\%$ from the speed of light and outside the velocity corner entirely: the corner's availability is a property of the process and not of the carrier, which is why an error bar quoted without its process is not an error bar |
 
 ### 14.3 Corner 3, the composite — three articles
@@ -543,18 +543,18 @@ restrictions, which move the parameter count.
 
 ## Further reading
 
-[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.md). The companion above
+[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The companion above
 $M_{\mathrm{VR}}$, and §12's other column.
 
-[The Approximations of Quantum Electrodynamics](approximation-Quantum-Electrodynamics.md). The same audit for the
+[The Approximations of Quantum Electrodynamics](approximation-Quantum-Electrodynamics.html). The same audit for the
 electrodynamic category: five corners on four coordinates, and the corner articles this note's §14 borrows the shape
 of.
 
-[The Approximations of Quantum Chromodynamics](approximation-Quantum-Chromodynamics.md). The same audit for the
+[The Approximations of Quantum Chromodynamics](approximation-Quantum-Chromodynamics.html). The same audit for the
 strong sector: six corners on five coordinates, the 34 titles, and §15's record of the $\Lambda$ disagreement this
 note's §16 corrects.
 
-[The Approximations of the Force-Free Layer](approximation-Standard-Model-Force-Free.md). The same audit after
+[The Approximations of the Force-Free Layer](approximation-Standard-Model-Force-Free.html). The same audit after
 de-gauging: four corners on four coordinates and no composite, which is the number §5's excess is measured against.
 
 [The Complete Lagrangian Density of the Standard Model](../articles_physics/the-complete-lagrangian-density-of-the-standard-model.html).

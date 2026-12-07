@@ -1,6 +1,6 @@
 # __Local and Low Energy: The Derivative Cut and the Fermi Theory (simplified)__
 
-----> <a href="../articles_physics/local-and-low-energy-the-derivative-cut.html">Full version of this article</a>
+----> <a href="local-and-low-energy-the-derivative-cut.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Move the derivative coordinate, $p/\Lambda\to0$ (momentum over the heavy scale), and keep everything else: every operator of dimension five and above is suppressed by a power of $\Lambda$, so the theory reduces to the renormalisable one — the eight lines, forty-nine rows, nineteen parameters — which is the corner this category has been written in from the beginning.

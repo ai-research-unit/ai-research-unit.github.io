@@ -1,6 +1,6 @@
 # __The Coordinates of an Approximation: Ratios, Not Parameters__
 
-----> <a href="../articles_physics_simplified/the-coordinates-of-an-approximation-ratios-not-parameters_simplified.html">Simplified version of this article</a>
+----> <a href="the-coordinates-of-an-approximation-ratios-not-parameters_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

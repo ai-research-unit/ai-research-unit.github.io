@@ -1,6 +1,6 @@
 # __The Discipline of a Limit: Truncation, Error Bar, Arrow and Check__
 
-----> <a href="../articles_physics_simplified/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check_simplified.html">Simplified version of this article</a>
+----> <a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

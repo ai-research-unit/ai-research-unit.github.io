@@ -56,7 +56,7 @@ decades, $1.7$ times, $9.014$, $6.959$, $8\pi^2$, and the displayed running equa
 
 ## An open item, recorded and not acted on
 
-The page's last line links to `the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine`, whose **title** is "The Pole
+The page's last line links to `the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine`, whose **title** is "The Pole
 at Seventeen GeV". The link text and that page's title carry a unit in words, and the **file name** carries `gev`. The
 migration can change a title; it cannot change a file name without breaking every link. Left as printed here; see the
 runbook's open list.

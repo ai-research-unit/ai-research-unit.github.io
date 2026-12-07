@@ -221,7 +221,7 @@ and none is populated.
 
 ## Further reading
 
-[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.md). The same nine one value
+[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The same nine one value
 over, and the budget this note compares against.
 
 [The Particular Cases of the Case With No Force](../articles_physics/the-particular-cases-of-the-case-with-no-force-the-coupling-branch-and-its-four-leaves.html).

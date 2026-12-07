@@ -221,4 +221,4 @@ vector, and corner 6 lives entirely in the region where the nonlinear terms are 
 - [The Solutions of QCD](../articles_physics/the-solutions-of-qcd-instantons-the-theta-vacuum-and-the-solitons.html). The small set of closed-form solutions.
 - [The Sixteenfold Weight](../articles_physics/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus.html). The price of the cut this article takes.
 - [The Particular Cases of QCD](../articles_physics/the-particular-cases-of-qcd-pure-yang-mills-the-chiral-limit-and-heavy-quarks.html). Pure Yang–Mills and de-gauging.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and the corner this article belongs to.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and the corner this article belongs to.

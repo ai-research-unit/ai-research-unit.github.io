@@ -255,7 +255,7 @@ general observable and $(Z\alpha)^{6}$ for the energy after three orders.
 
 - [Four Coefficients at the Electron Mass](four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term.html). The table this article orders.
 - [The Hydrogen Atom in Biquaternionic Form](the-hydrogen-atom-in-biquaternionic-form-the-non-relativistic-case.html). The levels the three orders shift.
-- [The Lamb Shift in Three Terms](the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html). The $1/m^{2}$ order at its precision frontier.
+- [The Lamb Shift in Three Terms](the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total.html). The $1/m^{2}$ order at its precision frontier.
 - [The Positron Returned as a Coefficient](the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html). Why the loop inside the coefficients is larger than the order spacing.
 - [The Lagrangian and the Pauli Equation](the-lagrangian-and-the-pauli-equation.html). The reduction whose series this article orders.
 - [The Promotion of the Coupled Maxwell–Dirac System](the-promotion-of-the-coupled-maxwell-dirac-system-one-substitution-two-statistics-and-the-fock-space.html). The restoration that makes the loop inside the coefficients.

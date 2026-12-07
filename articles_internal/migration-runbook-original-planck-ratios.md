@@ -1079,7 +1079,7 @@ conversion table that had to be deleted); `the-one-error-bar-the-phase-cannot-ow
 inside the subscript, `g_{\pi\,NN}`, which is typography and not physics. Gate `[6]` 7 → 0 and 2 → 0, sweep unchanged —
 the same signature as the exchange pair's five hits.
 
-**An open item, named.** `the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine` carries a unit in its **file
+**An open item, named.** `the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine` carries a unit in its **file
 name**, its **title**, and in every **link text** that points at it. A title can be migrated; a file name cannot, without
 breaking every inbound link and the sitemap. It is the first page in the corpus where the unit is part of the address,
 and it needs a decision before that pair is opened.
@@ -1240,7 +1240,7 @@ instrument commit `831bd1701` carried inside the third of them and five internal
 | [what-the-coefficient-is-for-in-the-case-with-no-force](../articles_physics/what-the-coefficient-is-for-in-the-case-with-no-force.html) | $17\ \mathrm{GeV}$ ×3 |
 | [the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter](../articles_physics/the-coefficient-at-work-the-strong-running-the-landau-pole-and-the-content-meter.html) | $1.5$, $2$, $30\ \mathrm{GeV}$, $10\ \mathrm{TeV}$, four $\Lambda_Q$ in MeV |
 | [one-number-one-line-turning-a-single-imported-coupling-into-every-scale-in-the-phase](../articles_physics/one-number-one-line-turning-a-single-imported-coupling-into-every-scale-in-the-phase.html) | $M_X$, $M_P$, $10^{7}\ \mathrm{GeV}$ ×6, $1\ \mathrm{TeV}$ ×5, $17\ \mathrm{GeV}$ ×4 |
-| [the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine](../articles_physics/the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html) | $17$, $16.8$, $0.8$, $29$, $2.0\times10^{3}\ \mathrm{GeV}$, $M_{\mathrm{VR}}$, $0.09$, $0.21\ \mathrm{GeV}$ |
+| [the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine](../articles_physics/the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine.html) | $17$, $16.8$, $0.8$, $29$, $2.0\times10^{3}\ \mathrm{GeV}$, $M_{\mathrm{VR}}$, $0.09$, $0.21\ \mathrm{GeV}$ |
 | [the-boson-classification-grid](../articles_physics/classification-of-the-bosons-in-the-primordial-model-one-grid-fifteen-generators-nine-massless-six-heavy.html) | $250\ \mathrm{TeV}$ |
 | [four-coefficients-at-the-electron-mass](../articles_physics/four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term.html) | $0.511\ \mathrm{MeV}$ |
 | [alpha-s-log-one-over-x](../articles_physics/alpha-s-log-one-over-x-the-remainder-that-grows-with-the-energy.html) | $1\ \mathrm{GeV}$ |
@@ -1847,7 +1847,8 @@ and both took the sentence, because a named Planck unit is the reader's first co
 
 **A bare magnitude takes its unit from the nearest antecedent, and moves with it.** "Divergence at $17$" after
 "the pole at $17\ \mathrm{GeV}$" is $17$ in GeV; when the antecedent is converted the bare one is converted with it
-(`the-pole-at-seventeen-gev`: "divergence at $5.56\times10^{-19}$", and the two bare "$0.21$" cells for
+(`the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen`: "divergence at $5.56\times10^{-19}$", and the
+two bare "$0.21$" cells for
 $\Lambda_{\overline{\mathrm{MS}}}$). A sweep cannot see this; only the read does.
 
 **A squared or cubed unit uses the squared or cubed entry**, not a multiplied row: $(3.267\,634\times10^{-20})^{2}=1.067\,744\times10^{-39}$ per $\mathrm{GeV^{2}}$.
@@ -2014,7 +2015,7 @@ The sweep is only worth the gate if it is quiet on finished files and loud on br
 | shape | article | hits |
 |---|---|---|
 | token | [the-three-wavenumbers-of-a-particle](../articles_physics/the-three-wavenumbers-of-a-particle.html) | 222 |
-| bare | [the-lamb-shift-in-three-terms](../articles_physics/the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html) | 53 |
+| bare | [the-lamb-shift-in-three-terms](../articles_physics/the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total.html) | 53 |
 | hybrid | [fermi-s-constant](../articles_physics/fermi-s-constant-the-dimension-six-coefficient-that-became-a-parameter.html) | 13 |
 | word | [the-local-complex-structure-and-the-speed-of-light](../articles_physics/the-local-complex-structure-and-the-speed-of-light.html) | 24 |
 | header | [asymptotic-freedom-and-the-running-of-the-strong-coupling](../articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html) | 3 |
@@ -2236,9 +2237,9 @@ Three numbers, and the third is the reason this section exists.
 
 | instrument | reading | what it sees |
 |---|---|---|
-| `migration_sweep.py --all` | 2 228 files, **0 failing outside the exemption**, 0 hard hits there, 611 carrying the sentence | the unit shapes and the action constant |
+| `migration_sweep.py --all` | 2 229 files, **0 failing outside the exemption**, 0 hard hits there, 611 carrying the sentence | the unit shapes and the action constant |
 | `migration_c_scan.py --all` | 799 open files, **2 113 working sites**, 2 905 names | the letter $c$, which the sweep cannot see at all |
-| `check_redirects()` | 36 entries, **0 dead targets, 0 live sources** | the stubs the build publishes |
+| `check_redirects()` | 44 entries, **0 dead targets, 0 live sources** | the stubs the build publishes |
 
 **The sweep now reads zero outside the exemption.** Seven files are exempt — four physics files (the two exempt
 pairs) and three internal notes (`the-adiabatic-corner…`, `how-the-model-of-three-carriers-was-assembled…`,
@@ -2274,7 +2275,8 @@ with**, which is exactly why eight agents could report success on it while the l
    converted by hand or exempted with a written reason; the sweep reads zero outside the seven exempt pages.
 5. **Queue 4 (the action constant) and queue 5 (six subject files)** — decisions, then edits; queue 6 (five files,
    41 of 124 brace sites) waits on queue 5.
-6. **The 89 provenance lines in `internal-summaries-physics/`** that still name a renamed source (§*D7*), and the
+6. **The provenance lines in `internal-summaries-physics/`** that still name a renamed source (§*D7*) — 74 sites
+   in 72 slugs after this pass, listed with candidates in `migration-reports/provenance-candidates.md` — and the
    446 light $c$ files (one to nine sites each) and 295 zero-work files (one sentence each).
 
 **The honest reading, now.** Nothing fails the shape audit outside the seven exempt pages. That is a statement about
@@ -2367,22 +2369,113 @@ visible: every exponent-carrying unit is a `token` hit, and every token count is
   inside an article title or a link text, or the letter $c$. The first two are recorded below as remaining work; the
   third is `migration_c_scan.py`.
 
-### What remains after the sweep reads zero — the six items, in order
+### The title, the menus and the provenance — 2026-12-06, late night
+
+Four things were finished after the internal pass, all of them in the class the sweep cannot see.
+
+1. **The title, and then the slug — the slug decision was reversed the next day.** The pole pair's H1 and tab title
+   now carry the Planck value; the five link texts, the two menu entries and four editorial comments moved with it.
+   The first pass left the file name alone on a precedent that does not exist — see §*The four slugs* below, where the
+   four unit-bearing slugs were renamed to their titles and eight redirect stubs were added. **A slug is prose too.**
+2. **Four stale menu titles.** Two pairs of menu entries still printed the pre-migration titles of articles whose H1s
+   had long since been converted (the pole at "Twenty-Eight GeV", the threshold at "1.022 MeV"). The build cannot
+   catch this: the link resolves, the file exists, and the text is prose.
+3. **The root pages themselves.** `physics.md` and `physics_simplified.md` were converted (43 machine lines each, 18
+   and 17 hand lines) and `maths.md`/`index.md` were checked and needed nothing. Two tooling defects were found in the
+   doing and are written into item 7: **the hertz family in `FACTOR` held the reciprocal of the right factor**, and
+   **`AFTER` reads a plural `s` as a unit**.
+4. **The provenance lines.** Twelve of the 84 dead `**Source.**` slugs were title-shortened renames that a prefix match
+   decides — 21 sites repointed — and the other 72 are now written out with their three best candidates in
+   `migration-reports/provenance-candidates.md`.
+
+The audit reading did not move, and that is the point: three of these four items are invisible to it.
+
+### The four slugs — 2026-12-07
+
+**The rule, stated once.** A slug is prose. When a title is converted the slug follows it in the same pass, and the old
+address keeps resolving through a redirect stub. The earlier note argued the opposite — that the file name is a stable
+address and only the H1 is prose — and the argument is wrong on the corpus's own evidence: the two examples it cited,
+the hyperfine pair's `…-113-mev-…` and the Lamb pair's `…-minus-27-mhz-…`, were not a precedent for keeping a slug but
+two pieces of the same unfinished rename. A reader who lands on `the-pole-at-seventeen-gev` reads a number the page no
+longer contains, in the one place a search engine quotes.
+
+**Four pairs carried a unit word in the slug.** All four are now named for their titles. Numerals are spelled, which is
+the corpus's existing habit (`one-point-zero-two-two`, `twenty-nine-point-three-one`, `one-point-eight-five-per-cent`).
+
+| was | now |
+|---|---|
+| `the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine` | `the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine` |
+| `the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold` | `the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold` |
+| `the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails` | `the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails` |
+| `the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total` | `the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total` |
+
+**What moved with each one.** Eight files (four pairs, `git mv`, no copy left behind), 39 files rewritten — every
+inbound link in `articles_physics/`, `articles_physics_simplified/`, the internal notes, both menu pages and the four
+sitemaps — and **eight redirect stubs**, one per file, in `REDIRECTS` (§*D7*). The table is now 44 entries, and
+`check_redirects()` passes: 0 dead targets, 0 live sources. The build was run afterwards: 4 743 URLs, the four old
+pages rewritten as meta-refresh stubs with `rel=canonical` at the new slug, the one stale report page under
+`migration-reports/` pruned as an orphan, and **0 dead links** to any of the four new pages across the deployed tree.
+
+**The scan that finds the class, for the next pass.** The sweep reads unit *tokens in prose*; a unit inside a slug is
+invisible to it. The check is a set intersection over the stem:
+
+```bash
+python3 - <<'PY'
+import pathlib
+bad={'gev','mev','tev','kev','ev','hz','khz','mhz','ghz','thz','kg','fm','nm','pm','cm','mm','um','ms','ns','ps','fs'}
+for d in ('articles_physics','articles_physics_simplified'):
+    for p in sorted(pathlib.Path(d).glob('*.md')):
+        if bad & set(p.stem.replace('_simplified','').split('-')): print(p)
+PY
+```
+
+It reads zero now. **It must stay a set intersection on hyphen-separated words**, not a substring search: `ev` sits
+inside `eleven` and `seven`, `ms` inside `terms` and `systems`, `cm` inside `semiclassical`, `ps` inside `steps`, and
+`kg` inside `background`. Run as a substring match the same check flags roughly a third of both directories; run on
+split words it flags exactly the four that were wrong.
+
+**Two places deliberately not rewritten.** `articles_internal/audits/` and `articles_internal/archives/` keep the old
+slugs: an audit that rewrites the names it audited is not an audit, and an archived page keeps the address it was
+archived at. Both classes still resolve, the audits because they are text, the archives because their pages exist.
+
+**The readings at the end of the pass.** Three instruments, one build, one link crawl:
+
+| reading | before | after |
+|---|---|---|
+| files in scope / failing (`migration_sweep.py --all`) | 2 229 / 8 | **2 229 / 7, all exempt** |
+| hard shapes | 319 | **317, all inside exempt pages** |
+| files carrying the convention sentence | 611 | **612** |
+| `check_redirects()` | 36 entries | **44, 0 dead, 0 shadowing** |
+| deployed pages | 4 743 | **4 743** (four renames, four stubs, one orphan pruned) |
+| dead links to the four new pages | — | **0** |
+
+The eighth failing file was `the-log-is-the-classical-limit-operator.md`, a new internal note with no convention
+sentence and one `$\hbar$` in a phrase about loop order. It took the sentence and reads "one loop order" now — the
+constant was doing no work there, so the page no longer needs the exemption question asked of it.
+
+### What remains after the sweep reads zero — the seven items, in order
 
 The shape audit is closed. These are the things it cannot see, and they are the whole of the remaining work.
 
-**1. The one heading with an energy unit in it.** `the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine` and
-its `_simplified` twin are the only two files in the corpus whose *title* carries a unit — "Seventeen GeV" — and five
-pages link to them by that title. Renaming is not a find-and-replace: the file name, the H1, the five link texts, the
-menu entry and the redirect table (§*D7*) move together, and the mirror pair moves in one hand. A title is also the
-one place where the unit is *doing work* — the article is about a pole at seventeen GeV — so the replacement must be
-the Planck value the article already prints for that pole, not a deletion.
+**1. The one heading with an energy unit — closed, and closed again the hard way.** The pair's H1 and title read *The
+Pole at $5.56\times10^{-19}$, and Why the Phase Does Not Confine* in both mirrors, and the five pages that link to it
+by title carry the same words. **The slug was renamed to match on 2026-12-07**, together with the other three
+unit-bearing slugs — see §*The four slugs*. The earlier reading that a slug may lag its title was wrong and is
+retracted: the two examples it leaned on (the hyperfine and Lamb pairs) were not a precedent but the same debt.
 
 | item | count | note |
 |---|---|---|
-| files whose H1 carries an energy unit | 2 | the pair above |
+| files whose H1 carried an energy unit | 2 | converted, and their slugs renamed with them |
+| slugs renamed | 4 pairs | §*The four slugs* |
 | link texts carrying it | 5 | `one-number-one-line…`, `the-direction-of-the-running…`, `the-restructuring-of-the-primordial-model…`, `what-the-coefficient-is-for…`, `the-coefficient-at-work…` |
-| redirect entries to add | 2 | one per mirror |
+| menu entries carrying it | 2 | `physics.md`, `physics_simplified.md`, plus their two editorial comments |
+| redirect entries added | 8 | one per file, four pairs, §*D7* |
+
+**Two more menu entries were stale in the same way and are fixed.** `physics.md` and `physics_simplified.md` still
+carried the pre-migration titles of `what-the-coefficient-is-for-in-the-no-scalar-case` ("the Pole at Twenty-Eight
+GeV") and the threshold pair ("The Threshold at 1.022 MeV") although both articles' H1s had been converted. **A menu
+entry is a copy of a title, and nothing checks the copy against the original** — the build's `check_redirects()`
+checks only that a link resolves, and both of these do. That is a fourth blind spot, and it is the subject of item 7.
 
 **2. The letter $c$ — 799 open files, 2 113 working sites, 2 905 names.** Not one of them is visible to
 `migration_sweep.py`; `migration_c_scan.py` is the only instrument that sees them, and its counts moved from 2 355 to
@@ -2396,21 +2489,69 @@ numbers with their units at the point of measurement, and the `mixed` shape flag
 magnitude and an SI-sized one for review (544 such lines, none of them hard). A reader pass over those 544 lines is
 the only way to close this, and it is the last thing to do, not the first.
 
-**4. The 89 provenance lines** in `internal-summaries-physics/` that name a source renamed in an earlier sweep
-(§*D7*). Each is a one-line edit and the list is already written.
+**4. The provenance lines** in `internal-summaries-physics/` that name a source renamed in an earlier sweep
+(§*D7*) — **88 sites in 84 slugs when this pass started; 74 sites in 72 slugs now.** Twelve were title-shortened
+renames that a prefix match decides without a subject read, and they are done: `…-the-non-quantum-limit-in-biquaternionic-form`
+→ `relativistic-mechanics-from-the-dirac-wave`, the two Klein–Gordon slugs → `the-klein-gordon-equation-in-the-non-quantum-limit`,
+the hydrogen atom's "relativistic case" → "non-relativistic case", and eight more of the same shape. The remaining 72
+each need the citing section's subject, and they are written out with their three best candidates (Jaccard over slug
+words) in `migration-reports/provenance-candidates.md`: read the row, accept the candidate the section is about, and
+leave the row alone if none is. **A wrong pointer is worse than a dead one**, which is why this is a read and not a
+script.
 
 **5. The seven exemptions are review debt, not work.** Each carries a written reason in its marker, and each reason
 is falsifiable in one sentence: the page's argument would die with the constant set to one. If a reader disagrees
 with one, that page is a rewrite, not a conversion, and the marker comes off first.
 
-**6. The commit, and one file that no commit will carry.** Twelve notes and this runbook are the working tree's
-changes; the earlier batch is already snapshotted (`48c5b45d3`). **`migration_convert.py` is untracked**: `.gitignore`
+**6. The commit, and one file that no commit will carry.** Twelve notes, four root pages (`physics.md`,
+`physics_simplified.md` — the menu titles and their comment blocks) and this runbook are the working tree's changes;
+the earlier batch is already snapshotted (`48c5b45d3`). **`migration_convert.py` is untracked**: `.gitignore`
 names `articles_internal/` in full — *"Internal review work - confidential, never published, never committed"* — and
 only `migration_sweep.py`, `migration_gate.py` and `migration_c_scan.py` were added before the rule, so they survive a
 fresh clone and the converter does not. Every factor in this note lives in that file. Either force-add it
 (`git add -f`) as the other three instruments were, or accept that a clean checkout cannot reproduce a single number
 here. That is a decision, not a task, and it is the only one in this list that costs nothing to make now and
-everything to make later.
+everything to make later. **The four root pages are not internals**: `physics.md`, `physics_simplified.md`, `maths.md`
+and `index.md` are published source and their edits this pass belong in the commit.
+
+**7. The four root pages — converted, and outside the instrument.** `physics.md` (1 235 editorial comments),
+`physics_simplified.md` and `maths.md` are the menu pages: a title, a link and a prose comment per article, written
+before the migration and never swept, because `migration_sweep.scope()` covers the three article directories only.
+This pass ran the converter on them and hand-fixed what it would not decide. The yield:
+
+| page | changed lines | of which by hand | what the hand did |
+|---|---|---|---|
+| `physics.md` | 56 (43 machine, 18 hand) | 18 | the pole/threshold/coefficient titles and their four comments; `\mathrm{kg\,m\,s^{-1}}` → `0.3986`; the $1\ \mathrm{s}$ prefactor of a $T^{-2}$ formula absorbed into its mantissa ($2.42\to1.7909\times10^{43}$); two prose durations; three frequencies, after the factor bug below |
+| `physics_simplified.md` | 51 (43 machine, 17 hand) | 17 | the same, minus the one formula that lives only in the long page |
+| `maths.md`, `index.md` | 0 | 0 | no energy unit in either; `\mathrm{s}` here is a superscript label, not a second |
+
+**Two defects surfaced in this pass, both in the tooling, both now closed.**
+
+- **`FACTOR` had the hertz family inverted.** `Hz`, `kHz`, `MHz`, `GHz`, `THz` held the reciprocal of the right factor
+  (`7.4004e42` where `1.3513e-43` belongs), so the Uehling term's `27 MHz` converted to `$-1.9981\times10^{38}$` — right sign, right
+  digits, seventy-four decades out. The corpus was not damaged: the migrated Lamb-shift pair carries the correct
+  `$-3.6487\times10^{-36}$`, converted by hand before the table existed, and no article's frequency came through the
+  rule. The three menu sites were corrected to the article's own values and the table now carries the reciprocal with
+  a comment saying why. **A reciprocal is the one place a factor table can be wrong and still look right**, so a
+  frequency site is now a hand check, not a rule.
+- **`AFTER` matched a plural `s`.** `$\mathbb{Z}/2$s` ("the corpus's distinct $\mathbb{Z}/2$s") became
+  `$\mathbb{Z}/1.4801\times10^{43}$`: `NUM` + `$` + `s` is exactly the shape `$v=27$ s` takes. Reverted by hand in
+  both menu pages. The class is any one-letter unit after a closing `$` — `s`, `m`, `K`, `J` — and the converter
+  cannot tell it from a possessive. **Check a single-letter conversion's left neighbour before believing it.**
+
+The check that reproduces this pass is two lines and needs no new instrument:
+
+```bash
+python3 articles_internal/migration_convert.py physics.md physics_simplified.md maths.md index.md
+grep -nE '\b(GeV|MeV|TeV|keV|kg|fm)\b|\\mathrm\{(m|s|K|Hz)\}' physics.md physics_simplified.md maths.md index.md
+```
+
+The first prints every site it changed and every one it refuses; the second must print nothing but the four label
+sites listed above (`\mathrm{s}` as a superscript, `\mathrm{J}_{rfl}` as a reflection operator). **What the root pages
+still carry, deliberately:** 74 `hbar` shapes and 52 `action` shapes in `physics.md`'s comments, because those comments
+describe articles whose subject *is* the constant — "the action, equation in three charts", "with $h/2\pi$ kept" —
+and converting the note would misdescribe the page. That is the exemption logic of item 5, applied to a comment
+instead of an article, and it is written here so the next sweep does not read it as residue.
 
 **What is *not* remaining, though the note's own class counts still read as if it were.** §A, §B and §C count 43 + 85
 + 26 physics pairs by unit shape. Those counts were taken on the hard flag before the physics corpus was converted,
@@ -2785,11 +2926,16 @@ offending entry, when a target has no source or when a source still exists (a st
 That is the whole repair: a table of 36 entries, 0 dead targets, 0 live sources, and a build that refuses the next
 one.
 
+**The four renamed slugs added eight entries on 2026-12-07** — the pole, the threshold, the hyperfine and the Lamb
+pair, one entry per file in each of `physics` and `physics_simplified` (§*The four slugs*). They are ordinary renames:
+the destination exists, the source does not, and `check_redirects()` accepts them without a note. The table now stands
+at 44 entries, every one of them checked at the start of `main()`.
+
 **The links the repair exposed.** Two classes of stale slug live in the corpus itself:
 
 | class | occurrences | what they are | decision |
 |---|---|---|---|
-| `articles_internal/internal-summaries-physics/` provenance lines | 89 | "Source. `articles_physics/<old>.md`" for articles renamed since | a read each; six safe spellings fixed (SO(4), $k_B$, SU(2), $E(2)$, the modular Hamiltonian), the rest need the page's subject |
+| `articles_internal/internal-summaries-physics/` provenance lines | 89 | "Source. `articles_physics/<old>.md`" for articles renamed since | a read each; six safe spellings fixed (SO(4), $k_B$, SU(2), $E(2)$, the modular Hamiltonian), twelve title-shortened renames repointed 2026-12-06 (88 sites → 74), the remaining 72 need the page's subject and are listed in `migration-reports/provenance-candidates.md` |
 | `articles_internal/audits/` and `archives/` | 98 | deliberate records of old names and old slugs | **left alone**: an audit that rewrites its own evidence is not an audit |
 
 The redirect table and these two classes are one lesson: a slug is a name, a name is a claim about identity, and

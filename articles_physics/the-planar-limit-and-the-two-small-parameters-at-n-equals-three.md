@@ -162,5 +162,5 @@ a prediction. The bookkeeping is exact; the convergence is not, and the differen
 - [The OZI Rule](../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html). The limit's most famous consequence.
 - [The Baryon as $N$ Quarks](../articles_physics/the-baryon-as-n-quarks-why-only-one-mass-grows.html). The $N^1$ sector.
 - [What the Planar Limit Does Not Do](../articles_physics/what-the-planar-limit-does-not-do-confinement-at-n-equals-three.html). The limit's boundary.
-- [Mean Field: The Large $N$ Corner](../articles_internal/archives/Approximations/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.md). The same corner in another category.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and corner 5's origin slot.
+- [Mean Field: The Large $N$ Corner](../articles_internal/archives/Approximations/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html). The same corner in another category.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 5's origin slot.

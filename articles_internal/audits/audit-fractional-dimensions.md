@@ -1,10 +1,10 @@
 # __Audit: The Fractional Dimensions__
 
-*Status.* **Counted, and nearly finished.** This file was §9 of [the SI audit](audit-SI.md) and was split off because it answers a different question. The SI audit asks whether a quantity is written in the SI base units; this one asks whether a unit is raised to a power that no base unit can take, and what a corpus does instead. One article of 679 still carries the defect, at line 385 of the uniformly-moving-charge exercise.
+*Status.* **Counted, and nearly finished.** This file was §9 of [the SI audit](audit-SI.html) and was split off because it answers a different question. The SI audit asks whether a quantity is written in the SI base units; this one asks whether a unit is raised to a power that no base unit can take, and what a corpus does instead. One article of 679 still carries the defect, at line 385 of the uniformly-moving-charge exercise.
 
 *What this file is for.* It holds the scan, the two families, the argument that fixes the option, the substitution table, the register of the 75 articles and the gates, so that a later reader can re-run the same scan and read the same number.
 
-**The corpus printed 1040 square roots of a quantity whose SI dimension carries a half exponent, in 89 articles; 973 of them are gone and 7 remain, all false positives.** The rule of [§1 of the SI audit](audit-SI.md) does not forbid them: a half power of a base unit hides no constant, and *Physics Units and Common Elements Conventions*, §*A root obeys the rule of its radicand*, says so in as many words when it calls $\mathrm{kg}^{1/2}$ legal. The objection is of another kind. A quantity with a half exponent is not a quantity anyone measures, and a display that carries one cannot be read against the table of [§3 of the SI audit](audit-SI.md) without squaring it in the head. This section measures the class and names the one change of definition that empties nine tenths of it.
+**The corpus printed 1040 square roots of a quantity whose SI dimension carries a half exponent, in 89 articles; 973 of them are gone and 7 remain, all false positives.** The rule of [§1 of the SI audit](audit-SI.html) does not forbid them: a half power of a base unit hides no constant, and *Physics Units and Common Elements Conventions*, §*A root obeys the rule of its radicand*, says so in as many words when it calls $\mathrm{kg}^{1/2}$ legal. The objection is of another kind. A quantity with a half exponent is not a quantity anyone measures, and a display that carries one cannot be read against the table of [§3 of the SI audit](audit-SI.html) without squaring it in the head. This section measures the class and names the one change of definition that empties nine tenths of it.
 
 ## 1. The Scan
 
@@ -125,7 +125,7 @@ grep -rn  'Sigma_{\\Psi} *= *\\frac{1}{2}' articles_physics/*.md | wc -l   # 7e:
 
 Gate 7e is the only one that needs a reader rather than a string: `\Sigma_{\Psi}=\frac{1}{2}` is legal when the scalar part is printed as $W/\epsilon$ and wrong when printed as $W$, and *Exercise Plane Wave Propagation in a Medium* is the legal case. Braces are not a grep either: the span is extracted between dollars and the depth of `{` over `}` counted, with `\left`, `\right`, `\{` and `\}` removed first.
 
-**The order of work.** The rule article first, because it legislates for the rest: *Physics Units and Common Elements Conventions* states the unit $\mathrm{V\,m^{-1}}$ and drops $\mathrm{kg}^{1/2}$ from the legal list. Then the field-strength article, which is done and is the pilot. Then the media article (140), the Maxwell article (91), the Lorentz-force article (74), and the rest of the register by weight. Gates 1 to 6 of [§7 of the SI audit](audit-SI.md) run unchanged after each article.
+**The order of work.** The rule article first, because it legislates for the rest: *Physics Units and Common Elements Conventions* states the unit $\mathrm{V\,m^{-1}}$ and drops $\mathrm{kg}^{1/2}$ from the legal list. Then the field-strength article, which is done and is the pilot. Then the media article (140), the Maxwell article (91), the Lorentz-force article (74), and the rest of the register by weight. Gates 1 to 6 of [§7 of the SI audit](audit-SI.html) run unchanged after each article.
 
 ## 10. The Register
 

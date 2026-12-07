@@ -247,4 +247,4 @@ of this plan that involves a loop carries this weight, which is why the note cal
 - [The Classical Limit That Is Not Free](../articles_physics/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order.html). The vertices the corner keeps.
 - [What the Coefficient Is For in QCD](../articles_physics/what-the-coefficient-is-for-in-qcd-the-running-the-scale-and-the-content-meter.html). The trace anomaly and the proton mass.
 - [The Symbols in the Running](../articles_physics/the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html). Where the $4\pi$ and the factor of $\pi$ come from.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan this article belongs to.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan this article belongs to.

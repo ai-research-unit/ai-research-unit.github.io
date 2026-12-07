@@ -1,6 +1,6 @@
-# __The Pole at Seventeen GeV, and Why the Phase Does Not Confine__
+# __The Pole at $5.56\times10^{-19}$, and Why the Phase Does Not Confine__
 
-----> <a href="../articles_physics_simplified/the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

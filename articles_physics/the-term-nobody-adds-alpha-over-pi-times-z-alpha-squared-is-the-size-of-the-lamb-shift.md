@@ -225,7 +225,7 @@ that this is $39\%$ of the Lamb shift. The one thing this article adds is that m
 
 ## Further Reading
 
-- [The Lamb Shift in Three Terms: Uehling $-3.649\times10^{-36}$, Vertex $+1.374\times10^{-34}$ and the Sign of the Total](../articles_physics/the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html). The decomposition this article multiplies.
+- [The Lamb Shift in Three Terms: Uehling $-3.649\times10^{-36}$, Vertex $+1.374\times10^{-34}$ and the Sign of the Total](../articles_physics/the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total.html). The decomposition this article multiplies.
 - [Two Couplings, One Corner: $\alpha_s/\pi$ Sets Every Mixed Budget](../articles_physics/two-couplings-one-corner-alpha-s-over-pi-sets-every-mixed-budget.html). The same product in a different sector.
 - [The Corner's Error Bar Is Its Best Measurement: $a_e=\alpha/2\pi$ at $99.85\%$](../articles_physics/the-corner-s-error-bar-is-its-best-measurement-a-e-equals-alpha-over-two-pi.html). The loop weight the product uses.
 - [$Z\alpha$ Is Two Things at Once: Curvature and Velocity, Equal Only in a Coulomb Problem](../articles_physics/z-alpha-is-two-things-at-once-curvature-and-velocity-equal-only-in-a-coulomb-problem.html). The coordinate whose square enters the product.

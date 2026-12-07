@@ -233,7 +233,7 @@ $Z$ is a knob and the quark's mass is not.
 | The Density and the Action from the Force | *Colour–Coulomb: $C_F=\tfrac43$ and the Potential That Sets the Tower* | `colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower` | every coefficient of the non-relativistic tower is the abelian one multiplied by $C_F=\tfrac43$, so the corner's whole content is one number: the strong charge of a triplet is four thirds of a unit colour charge, not one |
 | Fields, Representations and Admissible Terms | *Four Coefficients and One Casimir: The NRQCD Table for a Coloured Carrier* | `four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier` | the four matched coefficients keep their QED values and acquire colour factors, so the corner buys its precision at the price of a Casimir per coefficient rather than a charge per coefficient |
 | Neighbouring Objects, Deformations and Branches Not Taken | *Why the Top Quark Has No Velocity Limit: A Lifetime Against a Binding Energy* | `why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy` | $\Gamma_t=4.5746\times10^{-20}$ against a level spacing of order $\Lambda$, so the top decays before it can be bound and the coordinate has no content to act on: the corner is available on two of the six flavours and refused on the third heavy one |
-| The Applications | *The Hyperfine Splitting as a Corner-Only Number: $3.6924\times10^{-21}$ and the Scaling That Fails* | `the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails` | $M(J/\psi)-M(\eta_c)=3.6924\times10^{-21}$ against $M(\Upsilon)-M(\eta_b)\approx1.9606\times10^{-21}$, a ratio of $1.9$ where a $1/m^2$ law predicts $(m_b/m_c)^2=10.8$: the corner supplies the operator and cannot supply the wavefunction at the origin, which is the sharpest statement of where it stops |
+| The Applications | *The Hyperfine Splitting as a Corner-Only Number: $3.6924\times10^{-21}$ and the Scaling That Fails* | `the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails` | $M(J/\psi)-M(\eta_c)=3.6924\times10^{-21}$ against $M(\Upsilon)-M(\eta_b)\approx1.9606\times10^{-21}$, a ratio of $1.9$ where a $1/m^2$ law predicts $(m_b/m_c)^2=10.8$: the corner supplies the operator and cannot supply the wavefunction at the origin, which is the sharpest statement of where it stops |
 | The Field Equation | *The Octet Is Repulsive: $+\tfrac16$ Against $-\tfrac43$* | `the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds` | the same corner that binds the singlet at $-\tfrac43\alpha_s/r$ repels the octet at $+\tfrac16\alpha_s/r$, and no abelian theory can produce a sign flip from the same exchange because a $\mathrm{U}(1)$ charge has no second channel |
 
 **What this corner no longer needs.** The Foldy–Wouthuysen reduction and the Pauli equation are written for the
@@ -434,15 +434,15 @@ projection, the decoupling at the order of the display, and the transcription in
 
 ## Further reading
 
-[The Approximations of the Standard Model](approximations-of-the-standard-model.md). The seven corners and twelve
+[The Approximations of the Standard Model](approximations-of-the-standard-model.html). The seven corners and twelve
 refusals audited in §2 and §3.
-[The Approximations of Quantum Electrodynamics](approximation-Quantum-Electrodynamics.md). The abelian comparison, and
+[The Approximations of Quantum Electrodynamics](approximation-Quantum-Electrodynamics.html). The abelian comparison, and
 the corner this density loses.
-[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.md). The same job above
+[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The same job above
 $M_{\mathrm{VR}}$, where the strong-coupling corner is empty and here it is full.
-[The Approximation Lattice](archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.md).
+[The Approximation Lattice](archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
 The six coordinates and the two non-commutations.
-[The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.md).
+[The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses](archives/Approximations/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html).
 Corner 6's origin article.
 [Origin of the Model: The Strong Projection and the Colour Wall](../articles_physics/origin-of-the-model-the-strong-projection-and-the-colour-wall.html).
 The two axes, and $C_F$, $C_A$, $T_R$.

@@ -171,10 +171,10 @@ one. "**Absent, not small**" is the corpus's phrase for a contribution that is z
 
 ## Further reading
 
-[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.md). The nine limits and their
+[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The nine limits and their
 budget one value over.
 
-[The Approximations of the Primordial Force-Free Case](approximations-of-the-primordial-force-free-case.md). The
+[The Approximations of the Primordial Force-Free Case](approximations-of-the-primordial-force-free-case.html). The
 same nine for a case that edits a value instead of deleting a row.
 
 [The Thermodynamics of the Traceless-Yukawa Case](../articles_physics/the-thermodynamics-of-the-traceless-yukawa-case.html).

@@ -201,8 +201,8 @@ the matching between any two of them costs exactly the term the substitution was
 ## Further Reading
 
 - [The Origin of the Model in QCD](../articles_physics/origin-of-the-model-the-strong-projection-and-the-colour-wall.html). Where the category's model comes from.
-- [Mean Field: The Large $N$ Corner](../articles_internal/archives/Approximations/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.md). The $1/N$ discipline this article inherits.
+- [Mean Field: The Large $N$ Corner](../articles_internal/archives/Approximations/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html). The $1/N$ discipline this article inherits.
 - [Hadron Structure From QCD](../articles_physics/hadron-structure-from-qcd-the-bound-state-problem.html). The lattice's spectrum and the bound-state problem.
 - [Colour–Coulomb](../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html). The coefficient none of the substitutes prints.
 - [The Regulator and the Subtraction of QCD](../articles_physics/the-regulator-and-the-subtraction-of-qcd-the-lattice-the-slavnov-taylor-identity-and-the-gribov-question.html). The lattice's regulator and its scheme.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and the substitutes corner 2 invites.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and the substitutes corner 2 invites.

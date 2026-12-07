@@ -158,4 +158,4 @@ weight is a saddle's, the ambiguity a truncation's, and nineteen orders separate
 - [The Three Substitutes and None General](../articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html). The corner's other non-perturbative numbers.
 - [Instantons and Solitons](../articles_physics/instantons-and-solitons-in-biquaternionic-form.html). The objects whose weight is the first exponential.
 - [Dimensional Transmutation Makes Two Coordinates One](../articles_physics/dimensional-transmutation-makes-two-coordinates-one.html). The corner's scale.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and corner 6's solutions slot.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 6's solutions slot.

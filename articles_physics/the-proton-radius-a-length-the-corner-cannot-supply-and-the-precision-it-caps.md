@@ -248,7 +248,7 @@ outside; its quantitative statement is that the slot's uncertainty is the limiti
 
 ## Further Reading
 
-- [The Lamb Shift in Three Terms](the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html). The loop terms the radius competes with.
+- [The Lamb Shift in Three Terms](the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total.html). The loop terms the radius competes with.
 - [The Lamb Log](the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged.html). The structure that survives the degeneracy's cancellation.
 - [The Classical Electron Radius and the Compton Wavelength](the-classical-electron-radius-and-the-compton-wavelength-two-lengths-the-corner-cannot-reconcile.html). The corner's own lengths, beside the hadronic one.
 - [Positronium](positronium-the-bound-state-of-the-pair-the-corner-integrated-out.html). The bound state with no hadronic input.

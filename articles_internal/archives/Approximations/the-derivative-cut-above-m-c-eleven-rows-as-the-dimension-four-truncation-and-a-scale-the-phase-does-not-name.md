@@ -1,6 +1,6 @@
 # __The Derivative Cut Above $M_{\mathrm{VR}}$: Eleven Rows as the Dimension-Four Truncation, and a Scale the Phase Does Not Name__
 
-----> <a href="../articles_physics_simplified/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name_simplified.html">Simplified version of this article</a>
+----> <a href="the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

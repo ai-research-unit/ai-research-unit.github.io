@@ -602,5 +602,5 @@ add, because the six zeros and the forbidden vector mass are a longer ledger.
 - [The Primordial Potential](../articles_physics/the-primordial-potential-one-symmetric-minimum-above-m-c.html). The symmetric minimum and the branch that leaves it.
 - [The Two Masses Above $M_{\mathrm{VR}}$](../articles_physics/the-two-masses-above-m-c-one-traceless-block-one-trace-and-no-third.html). Rows $4$ and $5$, and the $4\mu_{s}$.
 - [The Yukawa Block Above $M_{\mathrm{VR}}$](../articles_physics/the-yukawa-block-above-m-c-two-matrices-eight-numbers-and-no-phase.html). Rows $10$ and $11$, and the three numbers.
-- [Reducing the Complete Standard Model Density to Its Cases](tree-of-cases-from-standard-model.md). The same reduction below $M_{\mathrm{VR}}$, where the field list is a freedom.
-- [The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.md). The other axis: five corners in external parameters, and the two numbers that exist — one error bar, one bound.
+- [Reducing the Complete Standard Model Density to Its Cases](tree-of-cases-from-standard-model.html). The same reduction below $M_{\mathrm{VR}}$, where the field list is a freedom.
+- [The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The other axis: five corners in external parameters, and the two numbers that exist — one error bar, one bound.

@@ -1,6 +1,6 @@
 # __Tree Level Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, and the Error $\alpha_4/\pi$ Between $0.43\%$ and $1.85\%$ (simplified)__
 
-----> <a href="../articles_physics/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html">Full version of this article</a>
+----> <a href="tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The classical corner takes $h\to0$ and moves nothing else, and above $M_{\mathrm{VR}}$ that move is the identity on the display — it deletes no row, no vertex and no field,

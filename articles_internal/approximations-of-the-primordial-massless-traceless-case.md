@@ -228,13 +228,13 @@ $b_{0}=34/3$. The case is defined **above $M_{\mathrm{VR}}$**, where $\Xi=0$ and
 
 ## Further reading
 
-[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.md). The nine, and the
+[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The nine, and the
 classical corner's role as the phase's only error bar — the role this note shows inverting.
 
-[The Approximations of the Primordial Force-Free Case](approximations-of-the-primordial-force-free-case.md). The
+[The Approximations of the Primordial Force-Free Case](approximations-of-the-primordial-force-free-case.html). The
 same nine for a value change, where the audit needed arithmetic.
 
-[The Approximations of the Primordial Traceless-Yukawa Case](approximations-of-the-primordial-traceless-yukawa-case.md).
+[The Approximations of the Primordial Traceless-Yukawa Case](approximations-of-the-primordial-traceless-yukawa-case.html).
 The same nine for a row whose coefficient multiplies the trace.
 
 [The Effective Theory of the Massless-Traceless Case](../articles_physics/the-effective-theory-of-the-massless-traceless-case.html).

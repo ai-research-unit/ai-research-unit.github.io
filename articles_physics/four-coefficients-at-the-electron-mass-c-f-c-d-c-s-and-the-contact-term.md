@@ -250,6 +250,6 @@ coefficient's.
 - [The Lagrangian and the Pauli Equation](the-lagrangian-and-the-pauli-equation.html). The reduction that produces the tree coefficients.
 - [The Positron Returned as a Coefficient](the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out.html). Why the one-loop values exist at all.
 - [Three Orders of One Expansion](three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment.html). The same table read as a series.
-- [The Lamb Shift in Three Terms](the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total.html). $c_D$ at work.
+- [The Lamb Shift in Three Terms](the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total.html). $c_D$ at work.
 - [The Cutoff at $m_e$](the-cutoff-at-m-e-the-positron-threshold-as-the-corners-own-error-bar.html). Where the contact term's divergence goes.
 - [The One-Loop Coefficient](the-one-loop-coefficient-of-electrodynamics-vacuum-polarisation-the-vertex-and-the-running.html). The loop the coefficients are matched to.

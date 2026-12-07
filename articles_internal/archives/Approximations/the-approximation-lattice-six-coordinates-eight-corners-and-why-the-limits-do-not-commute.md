@@ -1,6 +1,6 @@
 # __The Approximation Lattice: Six Coordinates, Eight Corners, and Why the Limits Do Not Commute__
 
-----> <a href="../articles_physics_simplified/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute_simplified.html">Simplified version of this article</a>
+----> <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

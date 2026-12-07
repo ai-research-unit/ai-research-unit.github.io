@@ -1,6 +1,6 @@
 # __Mean Field Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants, and the Trace That Only the Scalar Sector Fills (simplified)__
 
-----> <a href="../articles_physics/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html">Full version of this article</a>
+----> <a href="mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The large-$N$ corner transfers above $M_{\mathrm{VR}}$ with a worse expansion parameter and with no order parameter:

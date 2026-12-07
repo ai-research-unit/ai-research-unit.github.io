@@ -1,6 +1,6 @@
 # __When a Limit Is Not a Corner: One-Sided, Void, Swallowed and Reversed__
 
-----> <a href="../articles_physics_simplified/when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed_simplified.html">Simplified version of this article</a>
+----> <a href="when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

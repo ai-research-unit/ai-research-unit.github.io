@@ -1,6 +1,6 @@
 # __The Large-Coupling Corner: The Non-Perturbative Limit and What It Refuses (simplified)__
 
-----> <a href="../articles_physics/the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html">Full version of this article</a>
+----> <a href="the-large-coupling-corner-the-non-perturbative-limit-and-what-it-refuses.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Every other corner is reached by sending a coordinate to zero; this one is reached by refusing to — the coupling is not small, so the expansion in $\alpha_s$ (the strong coupling) does not exist, and the objects that survive are the ones that cannot be expanded: solitons, instantons, condensates and confinement.

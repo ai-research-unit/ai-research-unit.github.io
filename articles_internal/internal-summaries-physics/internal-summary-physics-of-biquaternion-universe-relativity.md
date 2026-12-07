@@ -44,7 +44,7 @@ $$
 
 **The non-trivial claim.** The six subspaces are exactly six, and the three decompositions of the algebra are exactly three. An agent that invents a seventh is quoting a decomposition that does not exist.
 
-**Source.** `articles_physics/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.md`, `articles_physics/the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.md` (maths side).
+**Source.** `articles_physics/the-algebraic-vocabulary-element-conjugations-six-subspaces-and-two-ledgers.md`, `articles_maths/the-element-the-coordinates-and-the-conjugations-in-the-biquaternion-algebra.md` (maths side).
 
 ## 2. The Four Products, the Four Forms, the Four Norms
 
@@ -327,7 +327,7 @@ $$
 
 **The non-trivial limits.** The Wigner angle grows to the angle between the boost axes as both rapidities go to infinity. It vanishes both when the axes are parallel and when one rapidity vanishes.
 
-**Source.** `articles_physics/the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation.md`, `articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md`, `articles_physics/the-four-kinds-of-frame-transformation.md`, `articles_physics/composition-of-two-boosts-the-commutator-table-and-non-additivity.md`, `articles_physics/the-wigner-angle-of-two-boosts-closed-form-axis-and-composition.md`.
+**Source.** `articles_physics/the-cartan-decomposition-every-lorentz-transformation-as-a-boost-and-a-rotation.md`, `articles_physics/the-spectrum-of-a-lorentz-rotor-what-two-eigenvalues-leave-undetermined.md`, `articles_physics/the-four-kinds-of-frame-transformation.md`, `articles_physics/composition-of-two-boosts-the-commutator-table-and-non-additivity.md`, `articles_physics/the-wigner-angle-of-two-boosts.md`.
 
 ## 9. The Representations
 
@@ -345,7 +345,7 @@ $$
 
 **$P$ and $T$.** Parity and time reversal are the two conjugations combined with the reality condition, and they fix which labels are realised.
 
-**Source.** `articles_physics/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.md`, `articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.md`, `articles_physics/the-field-strength-as-1-0-oplus-0-1.md`, `articles_physics/the-finite-dimensional-representations-and-their-unitarity-defect.md`, `articles_physics/the-principal-series-and-the-complementary-series.md`, `articles_physics/p-t-and-the-representation-labels.md`.
+**Source.** `articles_physics/the-spinor-representation-of-the-lorentz-group-in-biquaternionic-form.md`, `articles_physics/the-spinor-module-in-biquaternionic-form-and-its-lorentz-action.md`, `articles_physics/the-field-strength-as-the-sum-of-two-self-dual-halves.md`, `articles_physics/the-finite-dimensional-representations-and-their-unitarity-defect.md`, `articles_physics/the-principal-series-and-the-complementary-series.md`, `articles_physics/p-t-and-the-representation-labels.md`.
 
 ## 10. The Larger Groups
 
@@ -409,7 +409,7 @@ $$
 
 **The members of *The Lorentz Transformation on the Material Sector* without a block.** `the-region-of-mass-in-motion`, `the-massless-regime`, `the-field-strength-as-the-sum-of-two-self-dual-halves`, `the-dirac-pair-and-the-mass-term`, `the-celestial-sphere-of-the-null-cone-null-directions-chirality-and-the-phase`, `the-little-group-of-a-massive-particle-su2`, `the-little-group-of-a-null-momentum-e2`, `the-non-relativistic-limit-of-relativistic-mechanics-in-biquaternionic-form`, `the-relativistic-two-body-problem-in-biquaternionic-form`, `exercise-boosting-a-four-velocity-and-rapidity-composition`, `exercise-the-thomas-precession`, `exercise-the-relativistic-doppler-effect`, `exercise-four-momentum-conservation-in-a-collision`, `exercise-the-relativistic-kinematics-of-a-two-body-decay`. They contribute structure and exercises, not a claim this file states separately, so they are listed rather than blocked.
 
-**Source.** `articles_physics/four-vectors-and-the-interval.md`, `articles_physics/mass-in-motion-the-region-of-both-invariants.md`, `articles_physics/the-null-cone-the-massless-boundary.md`, `articles_physics/the-rest-frame-and-the-exceptional-point.md`, `articles_physics/the-invariant-measure-on-the-mass-shell.md`, `articles_physics/paravectors-and-the-geometry-of-spacetime.md`.
+**Source.** `articles_physics/four-vectors-and-the-interval.md`, `articles_physics/the-region-of-mass-in-motion.md`, `articles_physics/the-null-cone-the-massless-boundary.md`, `articles_physics/the-rest-frame-and-the-exceptional-point.md`, `articles_physics/the-invariant-measure-on-the-mass-shell.md`, `articles_physics/paravectors-and-the-geometry-of-spacetime.md`.
 
 ## 12. The Observer
 
@@ -492,7 +492,7 @@ $$
 
 **The non-trivial claim.** The conserved current is one biquaternion, and its scalar part is the continuity equation while its vector part is the spatial flux. The centre phase $\tilde\Xi\mapsto e^{i\theta_{\mathrm{cen}}}\tilde\Xi$ generates the charge.
 
-**Source.** `articles_physics/relativistic-mechanics-in-biquaternionic-form.md`, `articles_physics/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.md`, `articles_physics/the-relativistic-particle-in-an-external-field-in-biquaternionic-form.md`. **The two that left:** `noethers-theorem-in-biquaternionic-form` and `the-lagrangian-of-a-model-four-declarations-fix-one-density` moved to the Apparatus module, whose summary carries the theorem and the stationary-action principle; the second is the article that §*The Action* of the mechanics article now points to.
+**Source.** `articles_physics/relativistic-mechanics-in-biquaternionic-form.md`, `articles_physics/the-eigenspinor-the-lorentz-rotor-as-a-function-of-proper-time.md`, `articles_internal/archives/Relativistic Quantum Theory/the-relativistic-particle-in-an-external-field-in-biquaternionic-form.md`. **The two that left:** `noethers-theorem-in-biquaternionic-form` and `the-lagrangian-of-a-model-four-declarations-fix-one-density` moved to the Apparatus module, whose summary carries the theorem and the stationary-action principle; the second is the article that §*The Action* of the mechanics article now points to.
 
 ## 15. The Informational Sector
 
@@ -556,7 +556,7 @@ The Curie law for the radius is recovered with an error of order $\Theta^{2}/3$,
 
 **The members of *The Lorentz Transformation on the Informational Sector* without a block.** `the-lorentz-group-on-the-bloch-ball`, `bures-isometries-of-the-bloch-ball`, `the-exceptional-point-of-a-boosted-state`, `the-wigner-rotation-in-a-single-state-and-in-a-traced-pair`, `the-informational-reading-of-the-wigner-angle`, `impurity-in-a-boosted-frame`, `inverse-temperature-as-a-rapidity`, `curies-law-for-the-bloch-radius-expansion-error-and-saturation`, `the-thermal-circle-inverse-temperature-is-an-inverse-time`. They contribute structure and exercises, not a claim this file states separately, so they are listed rather than blocked.
 
-**Source.** `articles_physics/states-observables-and-the-born-weight.md`, `articles_physics/the-lorentz-group-on-the-bloch-ball-projective-action-and-two-metrics.md`, `articles_physics/the-fubini-study-geometry-and-the-biquaternion-norm.md`, `articles_physics/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.md`, `articles_physics/inverse-temperature-as-a-rapidity-translation-addition-and-the-common-bound.md`, `articles_physics/the-gibbs-path-is-not-a-group-orbit.md`, `articles_physics/curies-law-for-the-bloch-radius-expansion-error-and-saturation-expansion-error-and-saturation.md`.
+**Source.** `articles_physics/states-observables-and-the-born-weight.md`, `articles_physics/the-lorentz-group-on-the-bloch-ball.md`, `articles_physics/the-fubini-study-geometry-and-the-biquaternion-norm.md`, `articles_physics/the-wigner-rotation-and-the-information-content-of-a-boost-in-biquaternionic-form.md`, `articles_physics/inverse-temperature-as-a-rapidity.md`, `articles_physics/the-gibbs-path-is-not-a-group-orbit.md`, `articles_physics/curies-law-for-the-bloch-radius-expansion-error-and-saturation.md`.
 
 ## 16. The Comparison of the Two Readings
 

@@ -221,4 +221,4 @@ refusal is the statement that those are two different licences.
 - [The Classical Limit That Is Not Free](../articles_physics/the-classical-limit-that-is-not-free-gluon-self-coupling-at-tree-order.html). The vertices the tower is built from.
 - [The Effective Theory of QCD](../articles_physics/the-effective-theory-of-qcd-chiral-perturbation-theory-the-derivative-cut-and-the-matching-at-the-qcd-scale.html). The derivative cut and the matching.
 - [Asymptotic Freedom and the Running of the Strong Coupling](../articles_physics/asymptotic-freedom-and-the-running-of-the-strong-coupling.html). $\Lambda$ with its subscript, and the computed scale.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and why the Standard Model's tower becomes a matching here.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and why the Standard Model's tower becomes a matching here.

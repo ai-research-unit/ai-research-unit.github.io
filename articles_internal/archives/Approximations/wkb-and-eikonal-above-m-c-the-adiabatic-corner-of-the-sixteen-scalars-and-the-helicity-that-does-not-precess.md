@@ -1,6 +1,6 @@
 # __WKB and Eikonal Above $M_{\mathrm{VR}}$: The Adiabatic Corner of the Sixteen Scalars, and the Helicity That Does Not Precess__
 
-----> <a href="../articles_physics_simplified/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess_simplified.html">Simplified version of this article</a>
+----> <a href="wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

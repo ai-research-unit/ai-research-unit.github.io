@@ -1,6 +1,6 @@
 # __Local and Low Energy: The Derivative Cut and the Fermi Theory__
 
-----> <a href="../articles_physics_simplified/local-and-low-energy-the-derivative-cut_simplified.html">Simplified version of this article</a>
+----> <a href="local-and-low-energy-the-derivative-cut_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

@@ -171,4 +171,4 @@ $g_s^2/(4\pi)$ is not small. The formula survives there; the derivation does not
 - [The QCD Thermodynamics](../articles_physics/the-qcd-thermodynamics-the-quark-gluon-plasma-the-confinement-transition-and-the-equation-of-state.html). The thermodynamic input.
 - [The Ledger of Two Collapses](../articles_physics/the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess.html). The corner's element.
 - [Wong's Equation as the Thomas Half's Non-Abelian Twin](../articles_physics/wong-s-equation-as-the-thomas-half-s-non-abelian-twin.html). The cubic-order precession.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and corner 3's fluid slot.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 3's fluid slot.

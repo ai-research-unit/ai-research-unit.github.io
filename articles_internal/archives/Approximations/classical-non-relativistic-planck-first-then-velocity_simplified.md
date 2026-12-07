@@ -1,6 +1,6 @@
 # __Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$ (simplified)__
 
-----> <a href="../articles_physics/classical-non-relativistic-planck-first-then-velocity.html">Full version of this article</a>
+----> <a href="classical-non-relativistic-planck-first-then-velocity.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Move two coordinates, and move them in this order — $h\to0$ (the constant of action) first, then $v/c\to0$ (the velocity over the speed of light) — and the result is Newtonian mechanics with a spin, whose spin–orbit coupling carries one half of the coefficient a naive substitution gives:

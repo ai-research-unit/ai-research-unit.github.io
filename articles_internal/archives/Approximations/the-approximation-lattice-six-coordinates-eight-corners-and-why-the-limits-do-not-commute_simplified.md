@@ -1,6 +1,6 @@
 # __The Approximation Lattice: Six Coordinates, Eight Corners, and Why the Limits Do Not Commute (simplified)__
 
-----> <a href="../articles_physics/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">Full version of this article</a>
+----> <a href="the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The complete Lagrangian is one point in a space of theories, and every calculable statement in physics is a different point reached from it by shrinking one or more of six independent coordinates, giving eight named corners — one of them the origin — and at least two pairs of limits that do not commute.

@@ -1,6 +1,6 @@
 # __The Derivative Cut Above $M_{\mathrm{VR}}$: Eleven Rows as the Dimension-Four Truncation, and a Scale the Phase Does Not Name (simplified)__
 
-----> <a href="../articles_physics/the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html">Full version of this article</a>
+----> <a href="the-derivative-cut-above-m-c-eleven-rows-as-the-dimension-four-truncation-and-a-scale-the-phase-does-not-name.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The derivative cut is not a corner of the phase beside the others but the premise of the whole category — the condition under which the eleven rows are the entire story rather than the first term of one:

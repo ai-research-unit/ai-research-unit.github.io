@@ -1,6 +1,6 @@
 # __Mean Field: The Large-$N$ Corner and the Fluid That Comes Out__
 
-----> <a href="../articles_physics_simplified/mean-field-the-large-n-corner-and-the-fluid-that-comes-out_simplified.html">Simplified version of this article</a>
+----> <a href="mean-field-the-large-n-corner-and-the-fluid-that-comes-out_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

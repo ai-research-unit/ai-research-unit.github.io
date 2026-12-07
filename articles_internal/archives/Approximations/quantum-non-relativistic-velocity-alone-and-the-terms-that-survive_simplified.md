@@ -1,6 +1,6 @@
 # __Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive (simplified)__
 
-----> <a href="../articles_physics/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html">Full version of this article</a>
+----> <a href="quantum-non-relativistic-velocity-alone-and-the-terms-that-survive.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Move the velocity coordinate and leave the loop coordinate alone, and the result is non-relativistic quantum electrodynamics — electrons, photons and nuclei, in which the electron may still radiate, still carry an anomalous moment and still be bound, but in which the positron has been integrated out:

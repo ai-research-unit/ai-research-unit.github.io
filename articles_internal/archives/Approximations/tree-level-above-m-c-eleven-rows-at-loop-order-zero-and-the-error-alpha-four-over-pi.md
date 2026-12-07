@@ -1,6 +1,6 @@
 # __Tree Level Above $M_{\mathrm{VR}}$: Eleven Rows at Loop Order Zero, and the Error $\alpha_4/\pi$ Between $0.43\%$ and $1.85\%$__
 
-----> <a href="../articles_physics_simplified/tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi_simplified.html">Simplified version of this article</a>
+----> <a href="tree-level-above-m-c-eleven-rows-at-loop-order-zero-and-the-error-alpha-four-over-pi_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

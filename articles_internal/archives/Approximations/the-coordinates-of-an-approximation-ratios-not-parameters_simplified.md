@@ -1,6 +1,6 @@
 # __The Coordinates of an Approximation: Ratios, Not Parameters (simplified)__
 
-----> <a href="../articles_physics/the-coordinates-of-an-approximation-ratios-not-parameters.html">Full version of this article</a>
+----> <a href="the-coordinates-of-an-approximation-ratios-not-parameters.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** *The coordinates of an approximation are ratios, not parameters.* A parameter is a number the theory is given; a coordinate is a comparison between two things it already contains, and only the comparison can be small. Sending a parameter to zero is exact; sending a ratio to zero is a limit and owes an error bar.

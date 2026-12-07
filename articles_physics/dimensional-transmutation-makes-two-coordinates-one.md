@@ -161,4 +161,4 @@ and the article prints both.
 - [The One-Loop Coefficient of QCD](../articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html). The $b_0$ that does the transmuting.
 - [The Weight and the Ambiguity](../articles_physics/the-weight-and-the-ambiguity-the-instanton-against-the-renormalon.html). The corner's two exponentials.
 - [The Three Substitutes and None General](../articles_physics/the-three-substitutes-and-none-general-symmetry-lattice-and-large-n.html). The corner's other accounting.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and corner 6's origin slot.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 6's origin slot.

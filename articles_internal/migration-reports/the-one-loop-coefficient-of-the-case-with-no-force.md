@@ -11,7 +11,7 @@ Class A, three numbers.
 | the $17$ GeV pole (mirror) | the $5.56\times10^{-19}$ pole | mirror, §*What the zero is not* |
 
 17 x 3.267 634e-20 = 5.555e-19, written $5.56\times10^{-19}$ as on every other page of the running set
-(`the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine`, `the-direction-of-the-running`,
+(`the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine`, `the-direction-of-the-running`,
 `what-the-coefficient-is-for-in-the-case-with-no-force`).
 
 ## Constants replaced

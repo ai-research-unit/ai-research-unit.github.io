@@ -1,6 +1,6 @@
 # __Classical Non-Relativistic: $h\to0$ First, Then $v/c\to0$__
 
-----> <a href="../articles_physics_simplified/classical-non-relativistic-planck-first-then-velocity_simplified.html">Simplified version of this article</a>
+----> <a href="classical-non-relativistic-planck-first-then-velocity_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

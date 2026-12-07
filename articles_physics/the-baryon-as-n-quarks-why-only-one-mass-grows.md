@@ -160,4 +160,4 @@ constituent-count effect, and the epsilon tensor is where the count comes from.
 - [The OZI Rule](../articles_physics/the-ozi-rule-a-theorem-at-n-equals-infinity-and-a-rule-at-n-equals-three.html). The meson sector's rule.
 - [What the Planar Limit Does Not Do](../articles_physics/what-the-planar-limit-does-not-do-confinement-at-n-equals-three.html). The limit's boundary.
 - [Hadron Structure From QCD](../articles_physics/hadron-structure-from-qcd-the-bound-state-problem.html). The bound-state problem the droplet evades.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and corner 5's field slot.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 5's field slot.

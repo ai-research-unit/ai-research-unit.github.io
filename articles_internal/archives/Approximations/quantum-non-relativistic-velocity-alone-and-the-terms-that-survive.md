@@ -1,6 +1,6 @@
 # __Quantum Non-Relativistic: $v/c\to0$ Alone, and the Terms That Survive__
 
-----> <a href="../articles_physics_simplified/quantum-non-relativistic-velocity-alone-and-the-terms-that-survive_simplified.html">Simplified version of this article</a>
+----> <a href="quantum-non-relativistic-velocity-alone-and-the-terms-that-survive_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

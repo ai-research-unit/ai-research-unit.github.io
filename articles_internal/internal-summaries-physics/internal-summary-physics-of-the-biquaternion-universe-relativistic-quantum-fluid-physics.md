@@ -169,7 +169,7 @@ $$
 
 **The members without a block.** The spin-zero fluid in its ten forms: five for the field that is not Schrödinger and five for the Schrödinger fluid, each with its Lagrangian, its Fourier transform and its charged pair: `the-lagrangian-and-the-spin-zero-fluid`, `the-fourier-transform-and-the-spin-zero-fluid`, `the-charged-spin-zero-fluid`, `the-lagrangian-and-the-charged-spin-zero-fluid`, `the-fourier-transform-and-the-charged-spin-zero-fluid`, `the-lagrangian-and-the-schrodinger-fluid`, `the-fourier-transform-and-the-schrodinger-fluid`, `the-charged-schrodinger-fluid`, `the-lagrangian-and-the-charged-schrodinger-fluid`, `the-fourier-transform-and-the-charged-schrodinger-fluid`. Each is reachable here; none carries a claim the section states separately, so they are named rather than blocked.
 
-**Source.** `articles_physics/the-spin-zero-fluid.md`, `articles_physics/the-quantum-stress-tensor-of-the-biquaternion-scalar-field.md`, `articles_physics/the-nodal-set-and-quantized-circulation.md`, `articles_physics/the-charged-spin-zero-fluid-vorticity-is-the-field-strength.md`, `articles_physics/the-schrodinger-fluid.md`.
+**Source.** `articles_internal/archives/Relativistic Quantum Theory/the-spin-zero-fluid.md`, `articles_internal/archives/Relativistic Quantum Theory/the-quantum-stress-tensor-of-the-biquaternion-scalar-field.md`, `articles_internal/archives/Relativistic Quantum Theory/the-nodal-set-and-quantized-circulation.md`, `articles_internal/archives/Relativistic Quantum Theory/the-charged-spin-zero-fluid.md`, `articles_internal/archives/Relativistic Quantum Theory/the-schrodinger-fluid.md`.
 
 ## 3. Spin One Half
 
@@ -225,7 +225,7 @@ $$
 
 **The members without a block.** The spin-half fluid in its four forms — the Lagrangian, the Fourier transform with one mode per bracket of four, the charged Lagrangian and the charged Fourier transform: `the-lagrangian-and-the-spin-half-fluid`, `the-fourier-transform-and-the-spin-half-fluid-one-mode-occupies-one-bracket-of-four`, `the-lagrangian-and-the-charged-spin-half-fluid`, `the-fourier-transform-and-the-charged-spin-half-fluid`. Each is reachable here; none carries a claim the section states separately, so they are named rather than blocked.
 
-**Source.** `articles_physics/the-spin-half-fluid-and-the-takabayasi-correspondence.md`, `articles_physics/the-spin-half-fluid-of-the-biquaternion-dirac-field.md`, `articles_physics/the-spin-half-energy-momentum-tensor.md`, `articles_physics/the-charged-spin-half-fluid-charge-couples-to-the-lorentz-force-spin-does-not.md`.
+**Source.** `articles_internal/archives/Relativistic Quantum Theory/the-spin-half-fluid-and-the-takabayasi-correspondence.md`, `articles_internal/archives/Relativistic Quantum Theory/the-spin-half-fluid-of-the-biquaternion-dirac-field.md`, `articles_internal/archives/Relativistic Quantum Theory/the-spin-half-energy-momentum-tensor.md`, `articles_internal/archives/Relativistic Quantum Theory/the-charged-spin-half-fluid-charge-couples-to-the-lorentz-force-spin-does-not.md`.
 
 ## 4. Spin One and Above
 
@@ -235,7 +235,7 @@ $$
 
 **The members without a block.** The spin-one fluid in its five forms — the Lagrangian, the Fourier transform, the charged field, the charged Lagrangian and the charged Fourier transform: `the-lagrangian-and-the-spin-one-fluid`, `the-fourier-transform-and-the-spin-one-fluid`, `the-charged-spin-one-fluid`, `the-lagrangian-and-the-charged-spin-one-fluid`, `the-fourier-transform-and-the-charged-spin-one-fluid`. Each is reachable here; none carries a claim the section states separately, so they are named rather than blocked.
 
-**Source.** `articles_physics/the-spin-one-fluid.md`, `articles_physics/the-charged-spin-one-fluid-three-currents-and-a-compressibility.md`.
+**Source.** `articles_internal/archives/Relativistic Quantum Theory/the-spin-one-fluid.md`, `articles_internal/archives/Charged-Proca/the-charged-spin-one-fluid.md`.
 
 ## 5. The Algebra of the Reading
 

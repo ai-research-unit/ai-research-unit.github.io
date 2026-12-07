@@ -1,6 +1,6 @@
 # __The Discipline of a Limit: Truncation, Error Bar, Arrow and Check (simplified)__
 
-----> <a href="../articles_physics/the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">Full version of this article</a>
+----> <a href="the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Every corner of the approximation lattice is reached by discarding something from the eight-line Lagrangian, every discard costs a known amount, and four requirements make that cost explicit — a truncation with its error, an arrow, a known check and a named failure — so that a calculation omitting any of them is a claim rather than a result.

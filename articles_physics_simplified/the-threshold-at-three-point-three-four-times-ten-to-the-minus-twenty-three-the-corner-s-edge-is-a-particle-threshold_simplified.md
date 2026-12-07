@@ -1,6 +1,6 @@
 # __The Threshold at $3.34\times10^{-23}$: The Corner's Edge Is a Particle Threshold__
 
-----> <a href="../articles_physics/the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold.html">Full version of this article</a>
+----> <a href="../articles_physics/the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is a simplified version. -->
 
 **Claim.** The non-relativistic corner deletes pairs, so it has an upper edge: above $2m_e=3.34\times10^{-23}$ the deleted antiparticle becomes real and the expansion is inapplicable, not merely inaccurate. It is the one corner in the corpus whose ceiling is a particle threshold rather than a matching scale.

@@ -163,4 +163,4 @@ cross section absorption. The exponent is the algebra's, and the algebra is not 
 - [The Glauber Gluon](../articles_physics/the-glauber-gluon-the-mode-the-corner-keeps-and-the-coulomb-one-it-drops.html). The exchanges that build the lines.
 - [The Octet Is Repulsive](../articles_physics/the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds.html). The octet's other appearance.
 - [Jets: The QCD Cross Section and the Infrared Structure](../articles_physics/jets-the-qcd-cross-section-and-the-infrared-structure.html). The cross section's structure.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and corner 4's cross-section slot.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 4's cross-section slot.

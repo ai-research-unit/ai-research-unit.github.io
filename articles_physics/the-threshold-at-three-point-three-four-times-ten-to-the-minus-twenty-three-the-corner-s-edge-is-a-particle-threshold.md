@@ -1,6 +1,6 @@
 # __The Threshold at $3.34\times10^{-23}$: The Corner's Edge Is a Particle Threshold__
 
-----> <a href="../articles_physics_simplified/the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold_simplified.html">Simplified version of this article</a>
+----> <a href="../articles_physics_simplified/the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
 

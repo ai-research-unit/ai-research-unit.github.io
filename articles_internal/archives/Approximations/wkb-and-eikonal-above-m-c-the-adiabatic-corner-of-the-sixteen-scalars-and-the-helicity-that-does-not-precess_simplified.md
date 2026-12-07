@@ -1,6 +1,6 @@
 # __WKB and Eikonal Above $M_{\mathrm{VR}}$: The Adiabatic Corner of the Sixteen Scalars, and the Helicity That Does Not Precess (simplified)__
 
-----> <a href="../articles_physics/wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">Full version of this article</a>
+----> <a href="wkb-and-eikonal-above-m-c-the-adiabatic-corner-of-the-sixteen-scalars-and-the-helicity-that-does-not-precess.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** The adiabatic corner moves two coordinates together and produces three things — a phase carried along a trajectory, an amplitude transported by the current, and a spin precessed by the BMT equation — and above $M_{\mathrm{VR}}$ the first two survive for the scalar sector while the third does not exist, a massless fermion having no rest frame:

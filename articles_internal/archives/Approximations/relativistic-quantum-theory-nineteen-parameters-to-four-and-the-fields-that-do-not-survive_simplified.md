@@ -1,6 +1,6 @@
 # __Relativistic Quantum Theory: Nineteen Parameters to Four, and the Fields That Do Not Survive (simplified)__
 
-----> <a href="../articles_physics/relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html">Full version of this article</a>
+----> <a href="relativistic-quantum-theory-nineteen-parameters-to-four-and-the-fields-that-do-not-survive.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Relativistic quantum theory is not reached by a limit but by a restriction — the field list is cut and no parameter's value changes — so of the display's forty-nine rows five survive with their constants, three are borrowed with a freed constant, and forty-one are absent:

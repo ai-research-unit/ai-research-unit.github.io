@@ -1,6 +1,6 @@
 # __Mean Field: The Large-$N$ Corner and the Fluid That Comes Out (simplified)__
 
-----> <a href="../articles_physics/mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html">Full version of this article</a>
+----> <a href="mean-field-the-large-n-corner-and-the-fluid-that-comes-out.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Move two coordinates together — $1/N\to0$ ($N$ the number of constituents or colours) and the gradient, meaning the density varies slowly compared with the inter-particle or coherence scale — and the quantum field becomes a fluid: the variables are a density, a velocity and a spin, the equations are continuity, Euler and spin transport, and the quantum potential, the term that produces interference, is discarded by construction.

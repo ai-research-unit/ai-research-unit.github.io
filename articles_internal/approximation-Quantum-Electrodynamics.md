@@ -135,7 +135,7 @@ anywhere in the shelf.
 | Fields, Representations and Admissible Terms | *Four Coefficients at the Electron Mass: $c_F$, $c_D$, $c_S$ and the Contact Term* | `four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term` | the table with its values, $c_F=1+\alpha/\pi$, and the remainder $(Z\alpha)^2$; the corner's content *is* these four numbers, and no other corner has a coefficient that is a measured quantity |
 | The Density and the Action from the Force | *The Positron Returned as a Coefficient: What the Antiparticle Costs When It Is Integrated Out* | `the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out` | the pair is deleted and its trace survives in $c_F$'s $\alpha/\pi$ and in the contact term; the corner buys a two-component field at the price of a coefficient only a loop could have produced – the commerce corner 3 cannot make |
 | The Density and the Action from the Force | *Three Orders of One Expansion: Darwin, Spin–Orbit and the Magnetic Moment* | `three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment` | $\mathbf p^4/8m^3$, $\nabla\!\cdot\!\mathbf E$ and $\boldsymbol\sigma\!\cdot\!\mathbf B$ are one series in three orders, each tested by a different measurement – fine structure, the Lamb shift and $a_e$; the article separates what one experiment can and cannot fix |
-| The Applications | *The Lamb Shift in Three Terms: Uehling $-1.9981\times10^{38}$, Vertex $+7.5262\times10^{39}$ and the Sign of the Total* | `the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total` | the total is $+7.6964\times10^{39}$ and its sign is the vertex's; the vacuum polarisation screens and the vertex anti-screens at the same order, which is the one place in QED where the sign of a correction had to be measured rather than guessed |
+| The Applications | *The Lamb Shift in Three Terms: Uehling $-1.9981\times10^{38}$, Vertex $+7.5262\times10^{39}$ and the Sign of the Total* | `the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total` | the total is $+7.6964\times10^{39}$ and its sign is the vertex's; the vacuum polarisation screens and the vertex anti-screens at the same order, which is the one place in QED where the sign of a correction had to be measured rather than guessed |
 | The One-Loop Coefficient | *The Lamb Log: $\alpha\log(m/\Delta E)$, the Scaling $(Z\alpha)^5$ and the Beta Inherited Unchanged* | `the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged` | the corner's one-loop number runs with $b=\frac{2}{3\pi}\sum Q^2$, the coefficient the relativistic theory has; the reduction changes the log's argument and not the log's slope |
 | The Gauge Promotion, the Anomaly and the Axioms | *The Anomaly the Corner Cannot Compute: A Triangle That Needs the Deleted Antiparticle* | `the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle` | the corner can carry the anomaly coefficient and cannot produce it; the triangle's fermion line is closed by the antiparticle the corner integrated out, so the corner *matches* $a_e$'s $\alpha/2\pi$ from below and derives none of it |
 | Neighbouring Objects, Deformations and Branches Not Taken | *Positronium: The Bound State of the Pair the Corner Integrated Out* | `positronium-the-bound-state-of-the-pair-the-corner-integrated-out` | $2.222\times10^{-28}$ of binding between a particle and the antiparticle the corner deleted; the corner's error on such a state is not $(Z\alpha)^2$ but of order one, the sharpest statement of the corner's boundary |
@@ -279,15 +279,15 @@ $\mathrm{U}(1)_{\mathrm{em}}$, the decoupling at $M_W$ and the de-gauging to the
 
 ## Further reading
 
-[The Approximations of the Standard Model](approximations-of-the-standard-model.md). The seven corners of the
+[The Approximations of the Standard Model](approximations-of-the-standard-model.html). The seven corners of the
 49-row display, of which this note's five survive the restriction to one abelian group.
-[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.md). The same job above
+[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The same job above
 $M_{\mathrm{VR}}$, where the corner that fails is $v\to0$.
-[The Approximation Lattice](archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.md).
+[The Approximation Lattice](archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
 The six coordinates and why the limits do not commute.
-[The Electromagnetic Projection](../articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.md).
+[The Electromagnetic Projection](../articles_physics/the-electromagnetic-projection-nineteen-parameters-to-ten-and-why-no-coupling-limit-reaches-the-photon.html).
 The two axes, and $e\le\min(g,g_{\mathrm Y})$.
-[The Density and the Action of Electrodynamics](../articles_physics/the-density-and-the-action-of-electrodynamics.md).
+[The Density and the Action of Electrodynamics](../articles_physics/the-density-and-the-action-of-electrodynamics.html).
 The fixed Lagrangian every corner acts on.
-[The Electrodynamic Effective Theory](../articles_physics/the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.md).
+[The Electrodynamic Effective Theory](../articles_physics/the-electrodynamic-effective-theory-euler-heisenberg-the-derivative-cut-and-the-media-background.html).
 Corner 5's number, its birefringence and its critical field.

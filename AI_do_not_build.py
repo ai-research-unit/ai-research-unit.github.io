@@ -127,6 +127,23 @@ REDIRECTS = {
         "the-complete-lagrangian-density-of-the-standard-model",
     ("physics_simplified", "the-complete-lagrangian-density-of-the-standard-model-forty-seven-terms-fifty-three-vertices-five-spin-blocks-and-nineteen-parameters_simplified"):
         "the-complete-lagrangian-density-of-the-standard-model_simplified",
+    # the four unit-bearing slugs caught up with their converted titles
+    ("physics", "the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine"):
+        "the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine",
+    ("physics_simplified", "the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine_simplified"):
+        "the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine_simplified",
+    ("physics", "the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold"):
+        "the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold",
+    ("physics_simplified", "the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold_simplified"):
+        "the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold_simplified",
+    ("physics", "the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails"):
+        "the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails",
+    ("physics_simplified", "the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails_simplified"):
+        "the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails_simplified",
+    ("physics", "the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total"):
+        "the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total",
+    ("physics_simplified", "the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total_simplified"):
+        "the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total_simplified",
 }
 
 REDIRECT_STUB = """<!DOCTYPE html>

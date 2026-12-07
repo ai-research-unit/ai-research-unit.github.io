@@ -1,6 +1,6 @@
 # __WKB and Eikonal: The Adiabatic Corner and the Spin That Precesses (simplified)__
 
-----> <a href="../articles_physics/wkb-and-eikonal-the-adiabatic-corner.html">Full version of this article</a>
+----> <a href="wkb-and-eikonal-the-adiabatic-corner.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Move two coordinates at once — the loop order and the adiabatic ratio, meaning the action varies rapidly compared with the wavelength — and the wave equation becomes a phase carried along a trajectory, giving the WKB approximation in bound systems and the eikonal approximation in scattering: one phase, one trajectory, one spin that precesses.

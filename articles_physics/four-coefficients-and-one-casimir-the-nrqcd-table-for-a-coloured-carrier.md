@@ -180,6 +180,6 @@ The first two are algebra, the third is confinement arriving as a boundary condi
 
 - [Colour–Coulomb](../articles_physics/colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower.html). The potential the table's operators correct.
 - [The Fields and Admissible Terms of QCD](../articles_physics/the-fields-and-admissible-terms-of-qcd-the-octet-the-triplet-and-the-dimension-four-list.html). The relativistic list this one descends from.
-- [The Hyperfine Splitting as a Corner-Only Number](../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails.html). $c_F$'s first measured consequence.
+- [The Hyperfine Splitting as a Corner-Only Number](../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails.html). $c_F$'s first measured consequence.
 - [The Effective Theory of QCD](../articles_physics/the-effective-theory-of-qcd-chiral-perturbation-theory-the-derivative-cut-and-the-matching-at-the-qcd-scale.html). Matching, done at a different cut.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and corner 2's field slot.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and corner 2's field slot.

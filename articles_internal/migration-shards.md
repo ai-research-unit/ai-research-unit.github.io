@@ -298,7 +298,7 @@ directories, `git status` is clean, and the per-shard report is written.
 - `the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not`
 - `one-number-one-line-turning-a-single-imported-coupling-into-every-scale-in-the-phase`
 - `the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace`
-- `the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine`
+- `the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine`
 - `the-content-meter-and-the-size-of-the-truncation`
 - `the-effective-action-the-legendre-transform-the-1pi-correlators-and-the-quantum-equation-of-motion`
 - `integrating-out-matching-and-the-dictionary-from-one-member-of-the-family-to-another`
@@ -814,7 +814,7 @@ directories, `git status` is clean, and the per-shard report is written.
 - `colour-coulomb-c-f-equals-four-thirds-and-the-potential-that-sets-the-tower`
 - `four-coefficients-and-one-casimir-the-nrqcd-table-for-a-coloured-carrier`
 - `why-the-top-quark-has-no-velocity-limit-a-lifetime-against-a-binding-energy`
-- `the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails`
+- `the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails`
 - `the-octet-is-repulsive-plus-one-sixth-against-minus-four-thirds`
 - `the-ledger-of-two-collapses-in-a-non-abelian-theory-terms-that-survive-and-charges-that-precess`
 - `wong-s-equation-as-the-thomas-half-s-non-abelian-twin`
@@ -913,7 +913,7 @@ directories, `git status` is clean, and the per-shard report is written.
 - `four-coefficients-at-the-electron-mass-c-f-c-d-c-s-and-the-contact-term`
 - `the-positron-returned-as-a-coefficient-what-the-antiparticle-costs-when-it-is-integrated-out`
 - `three-orders-of-one-expansion-darwin-spin-orbit-and-the-magnetic-moment`
-- `the-lamb-shift-in-three-terms-uehling-minus-27-mhz-vertex-plus-1017-mhz-and-the-sign-of-the-total`
+- `the-lamb-shift-in-three-terms-uehling-minus-three-point-six-four-eight-seven-times-ten-to-the-minus-thirty-six-vertex-plus-one-point-three-seven-four-four-times-ten-to-the-minus-thirty-four-and-the-sign-of-the-total`
 - `the-lamb-log-the-scaling-z-alpha-to-the-fifth-and-the-beta-inherited-unchanged`
 - `the-anomaly-the-corner-cannot-compute-a-triangle-that-needs-the-deleted-antiparticle`
 - `positronium-the-bound-state-of-the-pair-the-corner-integrated-out`
@@ -1155,7 +1155,7 @@ directories, `git status` is clean, and the per-shard report is written.
 - `the-klein-gordon-equation-in-the-non-quantum-limit`
 - `the-quantum-apparatus-of-a-non-quantum-scalar-the-greens-function-of-irrotational-dust`
 - `the-corner-the-parameters-cannot-price-z-alpha-squared-is-hydrogen-s`
-- `the-threshold-at-one-point-zero-two-two-mev-the-corner-s-edge-is-a-particle-threshold`
+- `the-threshold-at-three-point-three-four-times-ten-to-the-minus-twenty-three-the-corner-s-edge-is-a-particle-threshold`
 
 ### Shard 15.4 — 50 articles, lines 153 to 202
 

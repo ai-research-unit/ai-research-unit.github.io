@@ -490,7 +490,7 @@ fifteen times and μ_Ξ+4μ_s once; and Λ is the tower's scale, a process's cut
 
 ## Further reading
 
-[The Approximations of the Standard Model](approximations-of-the-standard-model.md). The companion, and §12's other
+[The Approximations of the Standard Model](approximations-of-the-standard-model.html). The companion, and §12's other
 column.
 
 [Particular Cases and Approximations in the Primordial Phase](../articles_physics/the-particular-cases-in-the-primordial-phase-and-what-the-standard-model-adds.html).

@@ -1,6 +1,6 @@
 # __Mean Field Above $M_{\mathrm{VR}}$: One Quarter, Two Invariants, and the Trace That Only the Scalar Sector Fills__
 
-----> <a href="../articles_physics_simplified/mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills_simplified.html">Simplified version of this article</a>
+----> <a href="mean-field-above-m-c-one-quarter-two-invariants-and-the-trace-that-only-the-scalar-sector-fills_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction

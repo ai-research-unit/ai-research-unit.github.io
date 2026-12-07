@@ -263,7 +263,7 @@ $$
 
 **The non-trivial claims.** No Wick rotation is performed: imaginary time is a coordinate of the algebra, not an analytic continuation. The Gibbs path is a transversal to the unitary orbits, not one of them. The Curie law for the Bloch radius is recovered with an error of order $\Theta^{2}/3$, and it saturates.
 
-**Source.** `articles_physics/inverse-temperature-as-a-rapidity-translation-addition-and-the-common-bound.md`, `articles_physics/the-gibbs-path-is-not-a-group-orbit.md`, `articles_physics/curies-law-for-the-bloch-radius-expansion-error-and-saturation-expansion-error-and-saturation.md`, `articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.md`.
+**Source.** `articles_physics/inverse-temperature-as-a-rapidity.md`, `articles_physics/the-gibbs-path-is-not-a-group-orbit.md`, `articles_physics/curies-law-for-the-bloch-radius-expansion-error-and-saturation.md`, `articles_physics/the-thermal-circle-inverse-temperature-is-an-inverse-time.md`.
 
 ## 9. One Identity, Four Conservation Laws
 
@@ -306,7 +306,7 @@ $$
 
 **The two traps.** $\mathcal{N}=0$ means *pure* on one plane and *null* on the other. The Hermitian form gives $\tfrac12$ on both an idempotent and the centre, so a value of $\tfrac12$ does not identify a state.
 
-**Source.** `articles_physics/the-mass-shell-and-the-scalar-part-what-a-congruence-preserves.md`.
+**Source.** `articles_physics/the-mass-shell-and-the-scalar-part.md`.
 
 ## 11. The AXF Display
 
@@ -406,7 +406,7 @@ and explains why agreement is not confirmation. Candidate tests are listed, and 
 
 **The ceiling.** No $\mathfrak{su}(3)$ from the vector units; no gravitational dynamics derived; no arrow of time; no measurement problem solved. The two-sector reading organises these programmes; it does not close them.
 
-**Source.** `articles_physics/the-empirical-status-of-the-biquaternion-framework.md`, `articles_physics/why-biquaternions.md`.
+**Source.** `articles_internal/archives/Relativistic Quantum Theory/the-empirical-status-of-the-biquaternion-framework.md`, `articles_physics/why-biquaternions.md`.
 
 ## Summary
 

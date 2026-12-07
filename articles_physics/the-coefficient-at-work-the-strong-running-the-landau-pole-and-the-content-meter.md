@@ -99,5 +99,5 @@ The coefficient is the scale dependence of a coupling. It turns one measurement 
 - [The Symbols in the Running](the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html). What each symbol in the equation means.
 - [The Direction of the Running](the-direction-of-the-running-what-the-sign-of-b-zero-says-and-what-it-does-not.html). The sign and the two claims it does and does not license.
 - [The Trace Anomaly](the-trace-anomaly-the-same-coefficient-read-as-a-quantum-trace.html). The same coefficient read as a quantum trace.
-- [The Pole at Seventeen GeV](the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html). The Landau pole and the confinement contrast.
+- [The Pole at $5.56\times10^{-19}$](the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine.html). The Landau pole and the confinement contrast.
 - [The Primordial Coupling](the-primordial-coupling.html). The other coefficient, its content and its boundary.

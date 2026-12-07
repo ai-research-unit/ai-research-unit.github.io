@@ -66,7 +66,7 @@ That is the computation behind the corpus's Planck-scale number: one imported va
 
 **An intermediate scale, as a check — and as a warning.** At $3.27\times10^{-13}$, inside the phase and above the matching point, $\ln(3.27\times10^{-13}/7.61\times10^{-15})=3.759$ and the shift is $+0.540$, so $1/g_4^{2}(3.27\times10^{-13})=1.910$ and $g_4^{2}=0.524$: smaller than at $M_X$, as $b_0>0$ requires, and monotone, which is the whole of the one-loop statement. Continuing the same line to $3.27\times10^{-17}$ gives $1/g^{2}=0.587$ and $g_4^{2}=1.704$ — arithmetic that is correct and physics that is not, because $3.27\times10^{-17}$ lies two and a half decades below $M_{\mathrm{VR}}$. The number is quoted here only to be labelled: below the boundary the line has no referent, which is the subject of the next section.
 
-**The line read backwards.** The same equation locates where $1/g^{2}$ would vanish: $\ln\frac{\mu}{M_X}=-\frac{8\pi^{2}}{b_0}\cdot\frac{1}{g_4^{2}(M_X)}=-9.541$, giving $\mu=5.56\times10^{-19}$. [The pole article](the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html) is about why that number is arithmetic and not a scale of nature; here it is only the statement that the line is straight and can be continued in both directions.
+**The line read backwards.** The same equation locates where $1/g^{2}$ would vanish: $\ln\frac{\mu}{M_X}=-\frac{8\pi^{2}}{b_0}\cdot\frac{1}{g_4^{2}(M_X)}=-9.541$, giving $\mu=5.56\times10^{-19}$. [The pole article](the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine.html) is about why that number is arithmetic and not a scale of nature; here it is only the statement that the line is straight and can be continued in both directions.
 
 ## What One Imported Number Buys
 
@@ -115,7 +115,7 @@ What one anchored value buys is the whole line and every ratio on it; what it do
 
 - [The Symbols in the Running](the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html). The quantities being integrated.
 - [The Primordial Coupling](the-primordial-coupling.html). The same computation in its model context, with the matching ledger.
-- [The Pole at Seventeen GeV](the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html). The line continued the other way.
+- [The Pole at $5.56\times10^{-19}$](the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine.html). The line continued the other way.
 - [The Content Meter and the Size of the Truncation](the-content-meter-and-the-size-of-the-truncation.html). The two uncertainties that dominate the import's.
 - [Asymptotic Freedom and the Running of the Strong Force](asymptotic-freedom-and-the-running-of-the-strong-coupling.html). The same line, measured.
 

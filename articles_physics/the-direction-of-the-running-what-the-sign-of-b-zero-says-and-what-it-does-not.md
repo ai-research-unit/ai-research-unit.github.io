@@ -55,7 +55,7 @@ $$
 \frac{1}{g^{2}(\mu)}=\frac{1}{g^{2}(\mu_0)}+\frac{b_0}{8\pi^{2}}\ln\frac{\mu}{\mu_0},
 $$
 
-so for $b_0>0$ the reciprocal $1/g^{2}$ decreases as $\mu$ *decreases* and the line crosses zero somewhere below $\mu_0$: the coupling diverges in the infrared extrapolation. For $b_0<0$ the same line crosses zero above $\mu_0$: the Landau pole is in the ultraviolet. The sign of $b_0$ therefore decides not only which way the coupling goes but which end of the line is a boundary. [The pole article](the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html) computes both ends for the corpus's numbers.
+so for $b_0>0$ the reciprocal $1/g^{2}$ decreases as $\mu$ *decreases* and the line crosses zero somewhere below $\mu_0$: the coupling diverges in the infrared extrapolation. For $b_0<0$ the same line crosses zero above $\mu_0$: the Landau pole is in the ultraviolet. The sign of $b_0$ therefore decides not only which way the coupling goes but which end of the line is a boundary. [The pole article](the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine.html) computes both ends for the corpus's numbers.
 
 **Two: the existence of a perturbative window at high energy.** Positive $b_0$ means that at sufficiently high scales the coupling is small and the loop expansion improves with energy. That is what makes a computation at $M_X$ or $M_P$ legitimate while one at the phase boundary is only barely so. The corpus uses this in the opposite direction from the usual worry: its least trustworthy scale is the *lowest* one.
 
@@ -77,7 +77,7 @@ We work in the Original Planck Units, so every equation is written in dimensionl
 
 ## The Corpus's Two Sentences, Reconciled
 
-**"Asymptotically free, therefore no confinement above $M_{\mathrm{VR}}$."** The inference is valid here, but not because asymptotic freedom forbids confinement. It is valid because the phase *ends* — at $M_{\mathrm{VR}}$ the group and the content change, so the $\mathrm{SU}(4)$ line is not the theory's line below that scale — and because at the boundary the coupling is small: $g_4^{2}=0.730$, so $g_4^{2}/16\pi^{2}=0.0046$ and one-loop perturbation theory is good to a few per cent. Two facts, neither of them the sign alone: the boundary exists, and the coupling is small there. [The pole article](the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html) makes the second quantitative.
+**"Asymptotically free, therefore no confinement above $M_{\mathrm{VR}}$."** The inference is valid here, but not because asymptotic freedom forbids confinement. It is valid because the phase *ends* — at $M_{\mathrm{VR}}$ the group and the content change, so the $\mathrm{SU}(4)$ line is not the theory's line below that scale — and because at the boundary the coupling is small: $g_4^{2}=0.730$, so $g_4^{2}/16\pi^{2}=0.0046$ and one-loop perturbation theory is good to a few per cent. Two facts, neither of them the sign alone: the boundary exists, and the coupling is small there. [The pole article](the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine.html) makes the second quantitative.
 
 **"$\mathrm{SU}(3)$ confines."** True, and it is a statement about the low-energy theory, not about $b_0=7$. The corpus quotes it as the contrast case: the same arithmetic, a different fate, because the theory exists at the scale where the coupling is strong.
 
@@ -113,7 +113,7 @@ The inference the corpus must not make, and does not make once the two sentences
 - [The Symbols in the Running](the-symbols-in-the-running-g-mu-g-zero-and-where-the-four-pi-comes-from.html). What $g$, $\mu$ and the loop factor are, and the bare coupling underneath.
 - [The One-Loop Coefficient](the-one-loop-coefficient-one-formula-four-inputs-and-the-groups-it-serves.html). The three terms whose competition is the sign.
 - [Assembling the Coefficient](assembling-the-coefficient-a-check-ladder-that-is-not-self-certifying.html). The flavour edge, at seven contents.
-- [The Pole at Seventeen GeV](the-pole-at-seventeen-gev-and-why-the-phase-does-not-confine.html). Where the divergence sits, and why it is not a scale of the theory.
+- [The Pole at $5.56\times10^{-19}$](the-pole-at-five-point-five-six-times-ten-to-the-minus-nineteen-and-why-the-phase-does-not-confine.html). Where the divergence sits, and why it is not a scale of the theory.
 - [Asymptotic Freedom and the Running of the Strong Force](asymptotic-freedom-and-the-running-of-the-strong-coupling.html). The $\mathrm{SU}(3)$ case, where the same sign confines.
 
 ## A Remark on $\beta$ and $\alpha$

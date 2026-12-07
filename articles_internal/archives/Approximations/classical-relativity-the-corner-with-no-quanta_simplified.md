@@ -1,6 +1,6 @@
 # __Classical Relativity: The Corner with No Quanta (simplified)__
 
-----> <a href="../articles_physics/classical-relativity-the-corner-with-no-quanta.html">Full version of this article</a>
+----> <a href="classical-relativity-the-corner-with-no-quanta.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** Move one coordinate, $h\to0$ ($h$ the constant of action), and nothing else, and the complete Lagrangian becomes a set of classical field equations, one per sector — Yang–Mills and Maxwell for the gauge fields, Proca for the massive vectors, a nonlinear Klein–Gordon equation for the scalar, and the Dirac equation read as a classical spinning particle for the fermions — while relativity survives in full, spin survives and antiparticles survive.

@@ -103,7 +103,7 @@ which is the polar decomposition of the matrix, and in the algebra it is the Car
 
 **One member without a block.** `the-non-quantum-limit-of-the-action-principle-and-the-lagrangian` states the action principle that the equations of the section come from; it is named here because its content is the section's premise, not a claim the section adds.
 
-**Source.** `articles_physics/the-lagrangian-and-hamiltonian-mechanics.md`, `articles_physics/the-symplectic-form-and-the-biquaternion-norm-cone.md`, `articles_physics/similitudes-between-the-poisson-bracket-and-the-quantum-commutator.md`, `articles_physics/rigid-body-dynamics-and-the-biquaternion-rotor.md`, `articles_physics/hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.md`, `articles_physics/pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form.md`, `articles_physics/the-polar-decomposition-of-a-jones-matrix-diattenuation-retardance-and-polarizers.md`.
+**Source.** `articles_physics/the-lagrangian-and-hamiltonian-mechanics.md`, `articles_physics/the-symplectic-form-and-the-biquaternion-norm-cone.md`, `articles_physics/similitudes-between-the-poisson-bracket-and-the-quantum-commutator.md`, `articles_internal/archives/Standard Model Approximations/rigid-body-dynamics-and-the-biquaternion-rotor.md`, `articles_physics/hannays-angles-and-the-classical-geometric-phase-in-biquaternionic-form.md`, `articles_physics/pancharatnams-phase-and-the-polarization-sphere-in-biquaternionic-form.md`, `articles_internal/archives/Standard Model Approximations/the-polar-decomposition-of-a-jones-matrix-diattenuation-retardance-and-polarizers.md`.
 
 ## 2. Effects Without Intrinsic Magnetism
 
@@ -166,7 +166,7 @@ $$
 
 **The vector carrier of the menu.** The menu's one article of the vector-carrier subsection, `the-elastic-displacement-field-in-a-classical-solid-three-polarizations-at-two-speeds`, is the spin-one origin without magnetism: the displacement is a material vector, the gradient splits $3\otimes3=1\oplus3\oplus5$ into dilatation, local rotation and shear, and the two elastic branches give three polarisations at two speeds with the local rotation free. It is listed rather than blocked because it demonstrates the section's carrier on a classical solid and adds no claim the section does not already carry.
 
-**Source.** `articles_physics/larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.md`, `articles_physics/the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.md`, `articles_physics/the-classical-origin-of-g-2-in-biquaternionic-form.md`.
+**Source.** `articles_physics/larmor-precession-and-the-classical-magnetic-moment-in-biquaternionic-form.md`, `articles_physics/the-einstein-de-haas-and-barnett-effects-in-biquaternionic-form.md`, `articles_internal/archives/Relativistic Quantum Theory/the-classical-origin-of-g-2-in-biquaternionic-form.md`.
 
 ## 4. The Ceiling: Multipoles Above the Dipole, Recorded
 
@@ -223,7 +223,7 @@ $$
 
 **Maxwell's demon.** The demon measures and then acts; the measurement costs at least $k_BT\log2$ per bit when the record is erased, and the books balance. The algebra contributes the accounting: the record is an element of $\mathbb{B}_\Psi$, the erasure is a projection, and the energy is the scalar part of a material element.
 
-**Source.** `articles_physics/coarse-graining-and-the-biquaternion-entropy-functional.md`, `articles_physics/fisher-information-and-the-biquaternion-norm.md`, `articles_physics/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework.md`, `articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.md`, `articles_physics/maxwells-demon-and-the-informational-sector-in-biquaternionic-form.md`.
+**Source.** `articles_physics/coarse-graining-and-the-biquaternion-entropy-functional.md`, `articles_internal/archives/Standard Model Approximations/fisher-information-and-the-biquaternion-norm.md`, `articles_internal/archives/Standard Model Approximations/the-lyapunov-exponent-and-information-loss-in-the-biquaternion-framework.md`, `articles_physics/landauers-principle-and-the-material-informational-exchange-in-biquaternionic-form.md`, `articles_physics/maxwells-demon-and-the-informational-sector-in-biquaternionic-form.md`.
 
 ## Summary
 

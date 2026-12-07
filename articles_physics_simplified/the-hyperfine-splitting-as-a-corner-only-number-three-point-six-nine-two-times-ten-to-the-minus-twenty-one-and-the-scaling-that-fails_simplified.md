@@ -1,6 +1,6 @@
 # __The Hyperfine Splitting as a Corner-Only Number: $3.692\times10^{-21}$ and the Scaling That Fails__
 
-----> <a href="../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-113-mev-and-the-scaling-that-fails.html">Full version of this article</a>
+----> <a href="../articles_physics/the-hyperfine-splitting-as-a-corner-only-number-three-point-six-nine-two-times-ten-to-the-minus-twenty-one-and-the-scaling-that-fails.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.

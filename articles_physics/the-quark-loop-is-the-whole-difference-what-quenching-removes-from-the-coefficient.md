@@ -205,4 +205,4 @@ flavours it removes more than a third of the running.
 - [The One-Loop Coefficient of QCD](../articles_physics/the-one-loop-coefficient-of-qcd-the-gluon-self-energy-the-ghost-and-the-sign-of-the-beta-coefficient.html). The three diagrams this article separates.
 - [What the Coefficient Is For in QCD](../articles_physics/what-the-coefficient-is-for-in-qcd-the-running-the-scale-and-the-content-meter.html). The content meter and the trace anomaly.
 - [The Sixteenfold Weight](../articles_physics/the-sixteenfold-weight-alpha-s-over-pi-and-the-worst-classical-limit-in-the-corpus.html). The corner whose error this case is compared with.
-- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.md). The plan, and the mapping of the cases onto the corners.
+- [The Approximations of Quantum Chromodynamics](../articles_internal/approximation-Quantum-Chromodynamics.html). The plan, and the mapping of the cases onto the corners.

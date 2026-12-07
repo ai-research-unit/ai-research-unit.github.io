@@ -1,6 +1,6 @@
 # __When a Limit Is Not a Corner: One-Sided, Void, Swallowed and Reversed (simplified)__
 
-----> <a href="../articles_physics/when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed.html">Full version of this article</a>
+----> <a href="when-a-limit-is-not-a-corner-one-sided-void-swallowed-and-reversed.html">Full version of this article</a>
 <!-- link back to the full physics article, of which this is the simplified version. -->
 
 **Claim.** [The Discipline of a Limit](the-discipline-of-a-limit-truncation-error-bar-arrow-and-check.html) states the four obligations of a limit that works. This article states the four ways a limit fails to be a corner at all — and none of them is a degree of inaccuracy: each is a reason the result is not a result.

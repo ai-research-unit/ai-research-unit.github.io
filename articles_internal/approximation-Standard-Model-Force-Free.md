@@ -370,15 +370,15 @@ $g$, $g_{\mathrm Y}$ and $v$, and $\theta_W$ is the reading $M_W/M_Z=0.881$. $1/
 
 ## Further reading
 
-[The Approximations of the Standard Model](approximations-of-the-standard-model.md). The seven corners and twelve
+[The Approximations of the Standard Model](approximations-of-the-standard-model.html). The seven corners and twelve
 refusals audited in §2 and §3.
-[The Approximations of Quantum Electrodynamics](approximation-Quantum-Electrodynamics.md). The interacting sibling
+[The Approximations of Quantum Electrodynamics](approximation-Quantum-Electrodynamics.html). The interacting sibling
 whose corner this layer cannot have, and the comparison §13's second line draws.
-[The Approximations of Quantum Chromodynamics](approximation-Quantum-Chromodynamics.md). The other interacting
+[The Approximations of Quantum Chromodynamics](approximation-Quantum-Chromodynamics.html). The other interacting
 sibling, and the corner that is undefinable here.
-[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.md). The same job above
+[The Approximations of the Primordial Phase](approximations-of-the-primordial-phase.html). The same job above
 $M_{\mathrm{VR}}$, where no coupling is small either.
-[The Approximation Lattice](archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.md).
+[The Approximation Lattice](archives/Approximations/the-approximation-lattice-six-coordinates-eight-corners-and-why-the-limits-do-not-commute.html).
 The six coordinates and the two non-commutations — the second of which this layer does not have.
 [The De-Gauging of the Standard Model Display](../articles_physics/origin-of-the-model-the-de-gauging.html). The
 ray, the counts and the four leaves.

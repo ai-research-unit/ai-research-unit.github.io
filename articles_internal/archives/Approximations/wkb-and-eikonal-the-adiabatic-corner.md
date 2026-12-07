@@ -1,6 +1,6 @@
 # __WKB and Eikonal: The Adiabatic Corner and the Spin That Precesses__
 
-----> <a href="../articles_physics_simplified/wkb-and-eikonal-the-adiabatic-corner_simplified.html">Simplified version of this article</a>
+----> <a href="wkb-and-eikonal-the-adiabatic-corner_simplified.html">Simplified version of this article</a>
 <!-- link to the simplified version of this article; the same article, stripped to its load-bearing ideas. -->
 
 ## Introduction
