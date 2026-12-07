@@ -246,7 +246,9 @@ and the optical theorem identifies $2\,\mathrm{Im}\,\mathcal M$ with the sum ove
 prescription is part of the amplitude, not a calculational afterthought: a continuation that crossed the cut on the
 wrong side would give the complex conjugate's region and the wrong sign of the imaginary part.
 
-**The numbers.** At $\sqrt{s}=1\ \mathrm{GeV}$ the $e^{+}e^{-}$ threshold $4m^{2}=1.04\times10^{-6}\ \mathrm{GeV}^{2}$
+We work in the Original Planck Units, so every equation is written in dimensionless ratios in those units, with the ratio implicit in the letter, and no dimensionful number survives.
+
+**The numbers.** At $\sqrt{s}=3.268\times10^{-20}$ the $e^{+}e^{-}$ threshold $4m^{2}=1.110\times10^{-45}$
 is six orders of magnitude below $s$, so the cut is effectively at the origin and the logarithm $\ln(s/m^{2})=15.2$ is
 the whole effect of the mass. At a threshold the cross section is not analytic: the phase space vanishes like
 $p_{\mathrm{cm}}$, and the amplitude's branch point is the statement.
@@ -258,8 +260,8 @@ $\overline{|\mathcal M|^{2}}(\lambda s,\lambda t,\lambda u)=\overline{|\mathcal 
 then scales as $1/s$, because $\mathrm d\sigma/\mathrm d\Omega=\overline{|\mathcal M|^{2}}/(64\pi^{2}s)$ and the
 numerator is scale-free. This is why every massless curve in the companion articles is a function of angles alone.
 
-**The high-energy limit.** At finite mass the corrections are powers of $m^{2}/s$: at $\sqrt{s}=1\ \mathrm{GeV}$ with
-$m=0.511\ \mathrm{MeV}$ the ratio is $2.6\times10^{-7}$, and at $91.2\ \mathrm{GeV}$ it is $3.1\times10^{-11}$. The
+**The high-energy limit.** At finite mass the corrections are powers of $m^{2}/s$: at $\sqrt{s}=3.268\times10^{-20}$ with
+$m=1.670\times10^{-23}$ the ratio is $2.6\times10^{-7}$, and at $2.980\times10^{-18}$ it is $3.1\times10^{-11}$. The
 massive formulae of Møller and Bhabha reduce to the massless ones term by term, and the reduction is the statement
 that the same three invariants satisfy $s+t+u=0$ in the limit.
 
